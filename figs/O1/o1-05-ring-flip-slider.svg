@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
-<!-- figure o1-05-ring-flip-slider from figs/O1/o1-05-ring-flip-slider.py, function ring_flip; no label -->
-<metadata id="m3-figure">{"name": "o1-05-ring-flip-slider", "source": "figs/O1/o1-05-ring-flip-slider.py", "function": "ring_flip", "labels": [], "sha256": "106a7611cdc8ffc061802928c953d427dde4532b5918d297054a82705b5f491a", "kind": "molecule-3d", "alt": "Three models of methylcyclohexane. In the first chair the methyl group stands upright over the ring. In the twist form the ring is bent. In the second chair the methyl group points outward."}</metadata>
+<!-- figure o1-05-ring-flip-slider from figs/O1/o1-05-ring-flip-slider.py, function ring_flip; fig:trn-ring-flip -->
+<metadata id="m3-figure">{"name": "o1-05-ring-flip-slider", "source": "figs/O1/o1-05-ring-flip-slider.py", "function": "ring_flip", "labels": ["fig:trn-ring-flip"], "sha256": "dc22c9a30ac4a488708eae7bd07d95c37514b6e8d1c709ae359a2e1674ac131b", "kind": "molecule-3d", "alt": "Three models of methylcyclohexane. In the first chair the methyl group stands upright over the ring. In the twist form the ring is bent. In the second chair the methyl group points outward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

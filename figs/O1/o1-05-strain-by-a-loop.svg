@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.36pt" height="176.47pt" viewBox="0 0 302.36 176.47">
-<!-- figure o1-05-strain-by-a-loop from figs/O1/o1-05-strain-by-a-loop.py, function loop; no label -->
-<metadata id="m3-figure">{"name": "o1-05-strain-by-a-loop", "source": "figs/O1/o1-05-strain-by-a-loop.py", "function": "loop", "labels": [], "sha256": "0123a8c407c5a2c61620d60ea29cf58a3b176b387c61ed298099b1304e95f65a", "kind": "drawing", "alt": "Two levels on a scale of the heat of formation. One cyclopropane and three ethane stand at minus 198.7 kilojoules, three propane at minus 314.1. The arrow between them is 115.4 kilojoules."}</metadata>
+<!-- figure o1-05-strain-by-a-loop from figs/O1/o1-05-strain-by-a-loop.py, function loop; fig:trn-loop -->
+<metadata id="m3-figure">{"name": "o1-05-strain-by-a-loop", "source": "figs/O1/o1-05-strain-by-a-loop.py", "function": "loop", "labels": ["fig:trn-loop"], "sha256": "661bda341c7cc8de0a89b85a9345b700758ae1ce4ec14ac27f710fbabd2f23cc", "kind": "drawing", "alt": "Two levels on a scale of the heat of formation. One cyclopropane and three ethane stand at minus 198.7 kilojoules, three propane at minus 314.1. The arrow between them is 115.4 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,13 +6,13 @@ A chain of carbon atoms can turn at each bond. What happens when its two ends jo
 
 ## Weigh the ring against a chain {#sec:trn-weigh-a-ring}
 
-We need a fair comparison: two sets of molecules with the same atoms and the same kinds of bonds, one set with a ring and one without. Three molecules of propane have the same atoms as one cyclopropane and three molecules of ethane. Both sets have six C-C bonds and 24 C-H bonds. If a ring cost nothing, both sets would have about the same energy.
+We need a fair comparison: two sets of molecules with the same atoms and the same kinds of bonds, one set with a ring and one without. Three molecules of propane have the same atoms as one cyclopropane and three molecules of ethane. Both sets have six C-C bonds and 24 C-H bonds. If a ring cost nothing, both sets would have about the same energy. @fig:trn-loop shows what the measured heats say.
 
 ::: figure fig:trn-loop {fig=o1-05-strain-by-a-loop width=0.8}
 Two sets with the same atoms and the same bonds, on the scale of the heats of formation. The set with the ring stands higher.
 :::
 
-::: definition def:trn-ring-strain (Ring strain)
+::: definition def:trn-ring-strain (Ring strain) {lean="none: a definition by a comparison of measured heats"}
 The **ring strain** of a ring is the energy by which it stands above a chain of the same groups. The groups of the chain have their usual angles and are staggered. We give it for one mole of rings.
 :::
 
@@ -33,7 +33,7 @@ The check shows the short way. Each CH₂ group in a free chain counts −20.7 k
 Ring strain for each CH₂ group, from the heats of formation of the gases [@linstrom2026]. The whole ring has 115, 109, 27, 1, 27 and 40 kJ/mol, from three atoms to eight.
 :::
 
-The ring of six has almost no strain, and the rings of three and four have a lot of it. The zero of this scale is a convention: with another chain for comparison, a table gives cyclohexane 5 kJ/mol instead of 1 [@wikipediaringstrain2026]. The order of the rings stays the same.
+The ring of six has almost no strain, and the rings of three and four have the most. The zero of this scale is a convention: with another chain for comparison, a table gives cyclohexane 5 kJ/mol instead of 1 [@wikipediaringstrain2026]. The order of the rings stays the same.
 
 ## A good idea that was half right {#sec:trn-old-theory}
 
@@ -43,7 +43,7 @@ Why does size matter? Adolf von Baeyer had an answer that is easy to draw. Four 
 Four flat rings. The broken lines at the lowest corner open by 109.5°.
 :::
 
-A triangle has 60° and is wrong by 49.5°. A square is wrong by 19.5°, and a pentagon by only 1.5°. So far this fits the bars. But the idea goes on: a flat ring of six would have 120° and be too wide, and each larger ring would be worse. The ring of five should be the best of all.
+A triangle has 60° and is wrong by 49.5°. A square is wrong by 19.5°, and a pentagon by only 1.5°. So far this fits the bars. But the idea goes on: a flat ring of six would have 120° and be too wide, and each larger ring would be worse. The ring of five should be the best of all. In @fig:trn-old-theory this forecast stands on the left.
 
 ::: figure fig:trn-old-theory {fig=o1-05-half-the-old-theory width=1}
 Left, what the flat rings foretell. Right, how the ring of six gets away from it.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="162.07pt" viewBox="0 0 302.5 162.07">
-<!-- figure o1-05-nineteen-to-one from figs/O1/o1-05-nineteen-to-one.py, function nineteen; no label -->
-<metadata id="m3-figure">{"name": "o1-05-nineteen-to-one", "source": "figs/O1/o1-05-nineteen-to-one.py", "function": "nineteen", "labels": [], "sha256": "2fe5427c671cce0fdb1d67f5d2b22fdc318c2afe34a64bbd99f3ec7c53548f99", "kind": "particles", "alt": "Four rows of five small chairs. In nineteen of them the marked group points outward. In one, in the third row, it stands upright."}</metadata>
+<!-- figure o1-05-nineteen-to-one from figs/O1/o1-05-nineteen-to-one.py, function nineteen; fig:trn-nineteen -->
+<metadata id="m3-figure">{"name": "o1-05-nineteen-to-one", "source": "figs/O1/o1-05-nineteen-to-one.py", "function": "nineteen", "labels": ["fig:trn-nineteen"], "sha256": "a98bd43be304627c45f48cf841a593682bd592b034bb28ddb4b2391f97ac9f6c", "kind": "particles", "alt": "Four rows of five small chairs. In nineteen of them the marked group points outward. In one, in the third row, it stands upright."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 30 1.98 L 76 1.98 L 76 39 L 30 39 Z M 30 1.98 "/>

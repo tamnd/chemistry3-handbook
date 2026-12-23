@@ -62,10 +62,10 @@ Look here when your table is full.
 
 - **Three and four.** Their ends are 10 cm apart, and a bond needs 6. To close such a ring you would have to bend the angles by force. This is the strain that you saw in @fig:trn-strain-bars.
 - **Five.** The ends miss each other by half a centimetre. That is Baeyer's best ring, and with clay you would call it perfect. Clay cannot show you the second bill, for it knows nothing about hydrogens that hide each other.
-- **Six.** In the flat chain ball 6 wants the place of ball 1. A flat ring of six does not close with this angle.
+- **Six.** In the flat chain ball 6 falls on the place of ball 1. A flat ring of six does not close with this angle.
 - **The chair.** Lift every second ball, and the same six balls with the same angle fit without force. You have repeated Sachse's step of 1890.
 
-If a distance is wrong by up to half a centimetre, do not look for a deep reason. An error of 3° at one corner can do this.
+If a distance is wrong by up to half a centimetre, you need no other reason than this: an error of 3° at one corner can do this.
 
 ## It did not work?
 

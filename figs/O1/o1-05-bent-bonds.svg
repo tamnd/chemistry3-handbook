@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
-<!-- figure o1-05-bent-bonds from figs/O1/o1-05-bent-bonds.py, function bent_bonds; no label -->
-<metadata id="m3-figure">{"name": "o1-05-bent-bonds", "source": "figs/O1/o1-05-bent-bonds.py", "function": "bent_bonds", "labels": [], "sha256": "baa1bae9c063b6f29c8594a9c54f841da3c33ac3f5ee9ec0616462ff5adf7463", "kind": "orbital", "alt": "On the left two carbon atoms of ethane: two drops of charge meet on the straight line between the atoms. On the right the triangle of cyclopropane: at each carbon atom two drops open by 104 degrees, wider than the corner of 60, so that they meet outside the lines between the atoms."}</metadata>
+<!-- figure o1-05-bent-bonds from figs/O1/o1-05-bent-bonds.py, function bent_bonds; fig:trn-bent-bonds -->
+<metadata id="m3-figure">{"name": "o1-05-bent-bonds", "source": "figs/O1/o1-05-bent-bonds.py", "function": "bent_bonds", "labels": ["fig:trn-bent-bonds"], "sha256": "b8c617dbaaa87d5d68a0b853f04e0526e0c4b0f931588af5e417e2a38b59507e", "kind": "orbital", "alt": "On the left two carbon atoms of ethane: two drops of charge meet on the straight line between the atoms. On the right the triangle of cyclopropane: at each carbon atom two drops open by 104 degrees, wider than the corner of 60, so that they meet outside the lines between the atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

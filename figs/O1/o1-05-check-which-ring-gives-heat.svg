@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="122.47pt" viewBox="0 0 302.5 122.47">
-<!-- figure o1-05-check-which-ring-gives-heat from figs/O1/o1-05-check-which-ring-gives-heat.py, function check_heat; no label -->
-<metadata id="m3-figure">{"name": "o1-05-check-which-ring-gives-heat", "source": "figs/O1/o1-05-check-which-ring-gives-heat.py", "function": "check_heat", "labels": [], "sha256": "75c5c53c4fed1297de80a226b4ce44657417b698780d8c0f4c00d07f3e12d448", "kind": "drawing", "alt": "Four rings with the letters A to D: a hexagon, a triangle, a pentagon and a square. Under them stand four heats in kilojoules for each mole of CH2, in the order of size: 659, 664, 686 and 697."}</metadata>
+<!-- figure o1-05-check-which-ring-gives-heat from figs/O1/o1-05-check-which-ring-gives-heat.py, function check_heat; fig:trn-check-heat -->
+<metadata id="m3-figure">{"name": "o1-05-check-which-ring-gives-heat", "source": "figs/O1/o1-05-check-which-ring-gives-heat.py", "function": "check_heat", "labels": ["fig:trn-check-heat"], "sha256": "48bff8930ab468d5e5bd9dc2339dad74c9b737f4985b5e0a4fec1d2c38c6df81", "kind": "drawing", "alt": "Four rings with the letters A to D: a hexagon, a triangle, a pentagon and a square. Under them stand four heats in kilojoules for each mole of CH2, in the order of size: 659, 664, 686 and 697."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure o1-05-gauche-close-look from figs/O1/o1-05-gauche-close-look.py, function gauche_close; fig:trn-gauche-close -->
-<metadata id="m3-figure">{"name": "o1-05-gauche-close-look", "source": "figs/O1/o1-05-gauche-close-look.py", "function": "gauche_close", "labels": ["fig:trn-gauche-close"], "sha256": "b1f7439b129ad099260b7cabc23faccd2d0506eaa3af72d675b2b016ead49447", "kind": "molecule-3d", "alt": "Two models of butane. In the gauche shape a dashed line joins two hydrogen atoms of the two ends, 1.87 ångströms from each other. In the anti shape the nearest two are 4.32 ångströms from each other."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-gauche-close-look", "source": "figs/O1/o1-05-gauche-close-look.py", "function": "gauche_close", "labels": ["fig:trn-gauche-close"], "sha256": "17ccc005f53ce2a6300c50c8228379ae38f9a9080894c162b843aac2ec6926cc", "kind": "molecule-3d", "alt": "Two models of butane. In the gauche shape a dashed line joins two hydrogen atoms of the two ends, 1.87 ångströms from each other. In the anti shape the nearest two are 4.32 ångströms from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

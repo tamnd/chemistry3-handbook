@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
-<!-- figure o1-05-half-the-old-theory from figs/O1/o1-05-half-the-old-theory.py, function old_theory; no label -->
-<metadata id="m3-figure">{"name": "o1-05-half-the-old-theory", "source": "figs/O1/o1-05-half-the-old-theory.py", "function": "old_theory", "labels": [], "sha256": "e9fe560116c5d47c8fe05219be59b2916114ddd6f06fd1b2ad3cb7e6f10a175c", "kind": "story", "alt": "On the left bars of the wrong part of each corner if rings were flat: 49.5 degrees for three carbon atoms, 19.5 for four, 1.5 for five, 10.5 for six, 19.1 for seven and 25.5 for eight. The first three are marked as right in their order and the last three as wrong. On the right a chair, whose corners all have 109.5 degrees."}</metadata>
+<!-- figure o1-05-half-the-old-theory from figs/O1/o1-05-half-the-old-theory.py, function old_theory; fig:trn-old-theory -->
+<metadata id="m3-figure">{"name": "o1-05-half-the-old-theory", "source": "figs/O1/o1-05-half-the-old-theory.py", "function": "old_theory", "labels": ["fig:trn-old-theory"], "sha256": "d6208c2aa1edab8a27077c9014d4b42ab22e212d06f40b1970fe6e5eabf8c5cc", "kind": "story", "alt": "On the left bars of the wrong part of each corner if rings were flat: 49.5 degrees for three carbon atoms, 19.5 for four, 1.5 for five, 10.5 for six, 19.1 for seven and 25.5 for eight. The first three are marked as right in their order and the last three as wrong. On the right a chair, whose corners all have 109.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

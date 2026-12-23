@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="152.72pt" viewBox="0 0 386.72 152.72">
 <!-- figure o1-05-tert-butyl-lock from figs/O1/o1-05-tert-butyl-lock.py, function anchor; fig:trn-anchor -->
-<metadata id="m3-figure">{"name": "o1-05-tert-butyl-lock", "source": "figs/O1/o1-05-tert-butyl-lock.py", "function": "anchor", "labels": ["fig:trn-anchor"], "sha256": "786a17a3f84e714dd87e5cfe2a77057c68acce6e4922bac2102f2b6e82a0a7aa", "kind": "molecule-3d", "alt": "Two views of a model of tert-butylcyclohexane. From the side, the chair and at its right end the large group, which points outward. From above, the six corners of the ring and the group beside it, with three methyl groups."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-tert-butyl-lock", "source": "figs/O1/o1-05-tert-butyl-lock.py", "function": "anchor", "labels": ["fig:trn-anchor"], "sha256": "c6bd0496559a54e09a06bdf63e912f4e9c1ccacf23b2e15039e798ca4770dccb", "kind": "molecule-3d", "alt": "Two views of a model of tert-butylcyclohexane. From the side, the chair and at its right end the large group, which points outward. From above, the six corners of the ring and the group beside it, with three methyl groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -84,7 +84,7 @@ Stearic acid has a chain of 18 carbon atoms. Cholesterol has 27 carbon atoms, an
 4. Explain in two sentences, for a reader who knows no chemistry, why one of them is a rope and the other one a board.
 :::
 
-::: exercise exr:trn-three-judgements {level=2 kind=judge}
+::: exercise exr:trn-three-judgements {level=2 kind=context}
 Three students write about methylcyclohexane and its relatives. Say for each sentence whether it is right, half right or wrong, and repair it.
 
 1. "In *trans*-1,3-dimethylcyclohexane both groups can be outward."

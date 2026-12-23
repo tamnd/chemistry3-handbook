@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
-<!-- figure o1-05-flat-angles from figs/O1/o1-05-flat-angles.py, function flat_angles; no label -->
-<metadata id="m3-figure">{"name": "o1-05-flat-angles", "source": "figs/O1/o1-05-flat-angles.py", "function": "flat_angles", "labels": [], "sha256": "78d7961a62e372caacb51b78f3c50fdab75c5eb9845cc3e22c067aaa753c2a36", "kind": "drawing", "alt": "A flat triangle, square, pentagon and hexagon with the corner angles 60, 90, 108 and 120 degrees. At the lowest corner two broken lines open by 109.5 degrees. The corners are 49.5 and 19.5 and 1.5 degrees too narrow, and the last is 10.5 degrees too wide."}</metadata>
+<!-- figure o1-05-flat-angles from figs/O1/o1-05-flat-angles.py, function flat_angles; fig:trn-flat-angles -->
+<metadata id="m3-figure">{"name": "o1-05-flat-angles", "source": "figs/O1/o1-05-flat-angles.py", "function": "flat_angles", "labels": ["fig:trn-flat-angles"], "sha256": "d52f5f9e1ffb3b41ac07ee686d2175f29a9a6388a2bef6024fdb4fe6af5abbcb", "kind": "drawing", "alt": "A flat triangle, square, pentagon and hexagon with the corner angles 60, 90, 108 and 120 degrees. At the lowest corner two broken lines open by 109.5 degrees. The corners are 49.5 and 19.5 and 1.5 degrees too narrow, and the last is 10.5 degrees too wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

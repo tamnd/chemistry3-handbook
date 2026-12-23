@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.01pt" height="136.87pt" viewBox="0 0 376.01 136.87">
-<!-- figure o1-05-flip-in-five-frames from figs/O1/o1-05-flip-in-five-frames.py, function five_frames; no label -->
-<metadata id="m3-figure">{"name": "o1-05-flip-in-five-frames", "source": "figs/O1/o1-05-flip-in-five-frames.py", "function": "five_frames", "labels": [], "sha256": "673efaf554ced69d4a36d35dae0e6b10c938107a116d2db635a37535733ee9bd", "kind": "drawing", "alt": "Five drawings of a ring of six carbon atoms with a methyl group: a chair with the group upright, a half-chair, a twist form, a second half-chair, and the other chair with the group outward. The turn angle of one marked bond goes from minus 60 to plus 60 degrees."}</metadata>
+<!-- figure o1-05-flip-in-five-frames from figs/O1/o1-05-flip-in-five-frames.py, function five_frames; fig:trn-five-frames -->
+<metadata id="m3-figure">{"name": "o1-05-flip-in-five-frames", "source": "figs/O1/o1-05-flip-in-five-frames.py", "function": "five_frames", "labels": ["fig:trn-five-frames"], "sha256": "b03abd05b0827df9bf5b7cb5f18e77f33006c9464ca8bacde89b1995e6b5672e", "kind": "drawing", "alt": "Five drawings of a ring of six carbon atoms with a methyl group: a chair with the group upright, a half-chair, a twist form, a second half-chair, and the other chair with the group outward. The turn angle of one marked bond goes from minus 60 to plus 60 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

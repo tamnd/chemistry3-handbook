@@ -18,13 +18,13 @@ The boat is famous because it is easy to build from a kit. But it is the top of 
 
 How rare is the twist form? Its weight at 25 °C is $\mathrm{e}^{-21/2.48}$, which is about one in 4800. The usual table says "less than 0.1 percent", and this fits.
 
-The hill of 43 kJ/mol is 3.4 times as high as the one of ethane. So the flip is much slower than the turning of a chain, but it is still fast for us: about a hundred thousand flips in a second at room temperature. In the warm no one can sort the two chairs into two bottles, and @law:trn-one-population holds for them.
+The hill of 43 kJ/mol is 3.4 times as high as the one of ethane. So the flip is much slower than the turning of a chain, but it is still fast for us: about a hundred thousand flips in a second at room temperature. In the warm no one can sort the two chairs into two bottles, and @law:trn-one-population holds for them. @fig:trn-five-frames follows one ring through a flip.
 
 ::: figure fig:trn-five-frames {fig=o1-05-flip-in-five-frames width=1}
 A flip of methylcyclohexane in five frames. The numbers are the turn angle of the thick bond. Follow the methyl group: it stays on the upper side of the ring.
 :::
 
-Look at the methyl group in @fig:trn-five-frames. It starts upright and ends outward. But it is *up* all the time, on the upper side of its carbon atom. A flip exchanges upright and outward, and it never exchanges up and down. If up and down changed, a bond would have to break. In @fig:trn-ring-flip you see the same with all atoms.
+Look at the methyl group. It starts upright and ends outward. But it is *up* all the time, on the upper side of its carbon atom. A flip exchanges upright and outward, and it never exchanges up and down. If up and down changed, a bond would have to break. In @fig:trn-ring-flip you see the same with all atoms.
 
 ::: figure fig:trn-ring-flip {fig=o1-05-ring-flip-slider width=1}
 Models of the first chair, a twist form and the last chair of methylcyclohexane. A circle marks the carbon atom of the methyl group.
@@ -52,7 +52,7 @@ $$ \mathrm{e}^{\frac{\qty{7.3}{kJ/mol}}{\const[4]{R} \times \qty{298.15}{K}}} = 
 Of 20 molecules 19 have the group outward, which is $19/20 = 95$ percent. At 172 K the same line gives
 $$ \mathrm{e}^{\frac{\qty{7.3}{kJ/mol}}{\const[4]{R} \times \qty{172}{K}}} = 165. $$
 
-*Check.* In the cold the lower shape must win more clearly, and it does. The measured ratio at 172 K was 164 to 1 [@booth1976].
+*Check.* @fig:trn-nineteen shows the 19 and the one. In the cold the share of the lower shape must be larger, and it is. The measured ratio at 172 K was 164 to 1 [@booth1976].
 :::
 
 ::: figure fig:trn-nineteen {fig=o1-05-nineteen-to-one width=0.8}
@@ -71,13 +71,13 @@ What the upright place costs a group on a ring of six carbon atoms, from two tab
 
 The list has some surprises. Bromine is much larger than fluorine and still costs little, because its bond is long and holds it far from the ring. An ethyl group costs hardly more than a methyl group, for it can turn its end away. The group C(CH₃)₃ cannot do this. Whatever way it turns, one of its methyl groups points into the ring. It pays 20.5 kJ/mol.
 
-Two tables differ in such numbers. This one has 7.1 for the methyl group, and the paper above has 7.3. Take the size seriously, and do not trust the last digit.
+Two tables differ in such numbers. This one has 7.1 for the methyl group, and the paper above has 7.3. Take the size seriously, and do not trust the last digit. @fig:trn-share-energy turns such prices into shares.
 
 ::: figure fig:trn-share-energy {fig=o1-05-share-against-energy width=1}
 From the cost to the share, at 25 °C. The curve is @eq:trn-share for two shapes.
 :::
 
-@fig:trn-share-energy turns the prices into shares. An OH group is outward in 81 percent of the molecules, and it stands upright in nearly every fifth one. A cost of 9 kJ/mol already gives 97 percent. Above that the curve is almost flat: more cost changes the share only a little.
+Read three points of the curve. An OH group is outward in 81 percent of the molecules, and it stands upright in nearly every fifth one. A cost of 9 kJ/mol already gives 97 percent. Above that the curve is almost flat: more cost changes the share only a little.
 
 ::: check chk:trn-chair
 1. @fig:trn-check-chair has four chairs with one group each. Which of them is the *common* chair of its molecule, and which is the rare one?

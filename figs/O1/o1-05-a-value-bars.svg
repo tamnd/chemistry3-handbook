@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="194.47pt" viewBox="0 0 302.5 194.47">
-<!-- figure o1-05-a-value-bars from figs/O1/o1-05-a-value-bars.py, function a_values; no label -->
-<metadata id="m3-figure">{"name": "o1-05-a-value-bars", "source": "figs/O1/o1-05-a-value-bars.py", "function": "a_values", "labels": [], "sha256": "614acdd907ab4c948446511a64cdf9a37a76dcc877ae9b1cce2ac4541c39acb7", "kind": "graph", "alt": "Lying bars of the cost of the upright place in kilojoules per mole: F 0.6, Br 1.6, Cl 1.8, OCH3 2.5, OH 3.6, NH2 6.7, CH3 7.1, CH(CH3)2 9.2 and C(CH3)3 20.5."}</metadata>
+<!-- figure o1-05-a-value-bars from figs/O1/o1-05-a-value-bars.py, function a_values; fig:trn-a-values -->
+<metadata id="m3-figure">{"name": "o1-05-a-value-bars", "source": "figs/O1/o1-05-a-value-bars.py", "function": "a_values", "labels": ["fig:trn-a-values"], "sha256": "36da3b4568302676a79bc0e64e7d0ea78e9328796864a45a05c531bf7ba81ad8", "kind": "graph", "alt": "Lying bars of the cost of the upright place in kilojoules per mole: F 0.6, Br 1.6, Cl 1.8, OCH3 2.5, OH 3.6, NH2 6.7, CH3 7.1, CH(CH3)2 9.2 and C(CH3)3 20.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

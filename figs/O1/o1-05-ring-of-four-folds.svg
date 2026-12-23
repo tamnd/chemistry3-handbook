@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure o1-05-ring-of-four-folds from figs/O1/o1-05-ring-of-four-folds.py, function folds; no label -->
-<metadata id="m3-figure">{"name": "o1-05-ring-of-four-folds", "source": "figs/O1/o1-05-ring-of-four-folds.py", "function": "folds", "labels": [], "sha256": "7522c05f9bff00cf924327f105bcc5c8a2f427efa2ba84c397bb0a00f3968a2c", "kind": "molecule-3d", "alt": "Two models of the carbon atoms as balls and sticks, seen nearly from the side. In cyclobutane the ring of four carbon atoms is folded along a line from corner to corner. In cyclopentane one of the five corners stands above the others."}</metadata>
+<!-- figure o1-05-ring-of-four-folds from figs/O1/o1-05-ring-of-four-folds.py, function folds; fig:trn-folds -->
+<metadata id="m3-figure">{"name": "o1-05-ring-of-four-folds", "source": "figs/O1/o1-05-ring-of-four-folds.py", "function": "folds", "labels": ["fig:trn-folds"], "sha256": "593f5d4b70b339eb5b62509bda3169890f779da3c3a37078250a644ca0630e0f", "kind": "molecule-3d", "alt": "Two models of the carbon atoms as balls and sticks, seen nearly from the side. In cyclobutane the ring of four carbon atoms is folded along a line from corner to corner. In cyclopentane one of the five corners stands above the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,13 +11,13 @@ It shows one. The atoms and their bonds are the same in all six circles, and onl
 
 Reading drawings of molecules in space is hard for many students. One study asked 170 students in Algeria, who wanted to become teachers of physical sciences, about such drawings, and the circle of Newman was among them [@boukhechem2011]. (We read the abstract only.)
 
-What helps is one question: which bond must I *break* to come from the first drawing to the second? If the answer is "none, I only turn", both drawings show one molecule.
+What helps is one question: which bond must I *break* to come from the first drawing to the second? If the answer is "none, I only turn", both drawings show one molecule. The six circles of @sec:trn-butane come from one another by turns only.
 :::
 
 ::: misconception mis:trn-two-bottles (Anti and gauche in two bottles)
 A company wants to sell pure anti butane, because it has the lowest energy. What does it have to do?
 
-It can do nothing that lasts. It would have to sort the molecules, and the first ones would turn again long before the next ones are sorted. @law:trn-one-population says it: at room temperature all conformers that pass into each other quickly are one substance, with one boiling point and one label.
+It can do nothing that lasts, as you saw in @sec:trn-shares. It would have to sort the molecules, and the first ones would turn again long before the next ones are sorted. @law:trn-one-population says it: at room temperature all conformers that pass into each other quickly are one substance, with one boiling point and one label.
 
 Do not make the rule too strong. It speaks about hills and about temperature. At 172 K the two chairs of methylcyclohexane give two signals, as in @fig:trn-cold-signal. And the two decalins of @fig:trn-decalins are two substances at any temperature, for no turn leads from one to the other. We looked for a study that counts how many students make this mistake and found none.
 :::
@@ -31,5 +31,5 @@ The drawing of hexane, and ten simulated molecules of hexane at 25 °C with a fi
 
 About three or four: $0.698^3 = 0.34$. The zigzag is the best single shape, and most of the molecules have another one. A molecule does not stay in a valley. Its neighbours push it all the time, and now and then a push carries it over the hill.
 
-The drawing is not wrong. It is the shape with the largest share, and it is easy to read. Add in your mind what the paper cannot show: "this one, and many others, for a moment each". We know of no study that counts this mistake.
+A wire that chance bends shows the same in @lab:trn-wire-chain. The drawing is not wrong. It is the shape with the largest share, and it is easy to read. Add in your mind what the paper cannot show: "this one, and many others, for a moment each". We know of no study that counts this mistake.
 :::

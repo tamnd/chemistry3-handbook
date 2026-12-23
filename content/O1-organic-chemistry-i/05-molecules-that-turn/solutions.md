@@ -99,10 +99,10 @@ Eclipsed 20.8, 20.8 and 17.8, staggered 7.6, 3.8 and 3.8 kJ/mol. The shares are 
 The weights are $\mathrm{e}^{-3.8/2.479} = 0.216$ for the crowded form and 1 for each of the other two, when you count from the lowest valley. That gives $0.216/2.216 = 9.7$ percent and two times 45.1.
 
 The curve has three hills of nearly equal height, one shallow valley between the two highest hills, and two deep valleys.
-:::
 
 ::: figure fig:trn-answer-sums {fig=o1-05-answer-sums width=1}
 For @exr:trn-methylbutane. The six stops of 2-methylbutane with their sums in kJ/mol.
+:::
 :::
 
 ::: answer exr:trn-menthols
