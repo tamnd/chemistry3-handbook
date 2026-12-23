@@ -616,6 +616,7 @@
 - id: stationary-phase
   term:
     en: stationary phase
+    vi: pha tĩnh
   forms:
     en: [stationary phases]
   home: F2/09-following-a-reaction/01-spots-that-walk
@@ -623,6 +624,7 @@
 - id: mobile-phase
   term:
     en: mobile phase
+    vi: pha động
   forms:
     en: [mobile phases]
   home: F2/09-following-a-reaction/01-spots-that-walk
@@ -630,11 +632,13 @@
 - id: chromatography
   term:
     en: chromatography
+    vi: sắc kí
   home: F2/09-following-a-reaction/01-spots-that-walk
   prerequisites: [stationary-phase, mobile-phase]
 - id: retention-factor
   term:
     en: retention factor
+    vi: hệ số lưu giữ
   forms:
     en: [retention factors]
   home: F2/09-following-a-reaction/02-a-number-for-a-spot
@@ -642,6 +646,7 @@
 - id: thin-layer-chromatography
   term:
     en: thin-layer chromatography
+    vi: sắc kí lớp mỏng
   home: F2/09-following-a-reaction/03-a-plate-of-silica
   prerequisites: [chromatography, retention-factor]
 

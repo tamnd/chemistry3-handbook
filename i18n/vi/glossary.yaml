@@ -627,6 +627,46 @@ entries:
     home: F2
     source: choice of this project
     note: "for a wet solvent, not chất hút ẩm in the desiccator. No textbook was opened for this term yet"
+  - en: chromatography
+    vi: sắc kí
+    home: F2
+    source: choice of this project
+    note: "paper, plate and column are sắc kí giấy, sắc kí lớp mỏng, sắc kí cột. No textbook was opened for this term yet"
+  - en: stationary phase
+    vi: pha tĩnh
+    home: F2
+    source: choice of this project
+    note: "what stands still. No textbook was opened for this term yet"
+  - en: mobile phase
+    vi: pha động
+    home: F2
+    source: choice of this project
+    note: "what flows. No textbook was opened for this term yet"
+  - en: retention factor
+    vi: hệ số lưu giữ
+    home: F2
+    source: choice of this project
+    note: "the way of the spot over the way of the front. No textbook was opened for this term yet"
+  - en: thin-layer chromatography
+    vi: sắc kí lớp mỏng
+    home: F2
+    source: choice of this project
+    note: "the plate is bản mỏng, a lane is làn, a spot is vết. No textbook was opened for this term yet"
+  - en: solvent front
+    vi: mép trước
+    home: F2
+    source: choice of this project
+    note: "the wet edge of the liquid. No textbook was opened for this term yet"
+  - en: start line
+    vi: vạch xuất phát
+    home: F2
+    source: choice of this project
+    note: "drawn with a pencil. No textbook was opened for this term yet"
+  - en: developing chamber
+    vi: bình chạy
+    home: F2
+    source: choice of this project
+    note: "to develop is to run, chạy. No textbook was opened for this term yet"
   - en: near miss
     vi: lần suýt gặp nạn
     home: F2
