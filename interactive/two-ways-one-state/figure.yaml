@@ -2,7 +2,7 @@
 # figs/P3/p3-01-two-ways-one-state.py.
 inputs:
   - key: way
-    label: {en: "Way (1 warms first, 2 expands first)", vi: "Đường (1 đun nóng trước, 2 giãn nở trước)"}
+    label: {en: "Way (1 warms first, 2 expands first)", vi: "Đường (1 đun nóng trước, 2 nở ra trước)"}
     min: 1
     max: 2
     step: 1
@@ -34,10 +34,10 @@ readout:
 say:
   warms:
     en: "The piston is locked and the gas gets warmer. Heat enters, no work crosses, and the energy grows."
-    vi: "Pít-tông bị khoá và khí nóng lên. Nhiệt đi vào, không có công, và năng lượng tăng."
+    vi: "Pit-tông bị khoá và khí nóng lên. Nhiệt đi vào, không có công, và năng lượng tăng."
   grows:
     en: "The gas expands at a constant temperature. Its energy does not change: what enters as heat leaves as work."
-    vi: "Khí giãn nở ở nhiệt độ không đổi. Năng lượng của nó không đổi: nhiệt đi vào bao nhiêu thì công đi ra bấy nhiêu."
+    vi: "Khí nở ra ở nhiệt độ không đổi. Năng lượng của khí không đổi: nhiệt đi vào bao nhiêu thì công đi ra bấy nhiêu."
   one:
     en: "The end of way 1. The energy has changed by 748 J. Now take way 2 and compare all three numbers."
     vi: "Hết đường 1. Năng lượng đã tăng 748 J. Bây giờ hãy đi đường 2 và so sánh cả ba con số."
