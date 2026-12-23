@@ -6,7 +6,7 @@ from _p2_06 import LEFT26, MARK, N2O5, T26, left26, time26
 from chb.figlib import WIDE, figure
 from chb.figlib import physics as pl
 
-START = float(LEFT26[0])                               # mmHg, the first reading, at 3 min
+START = float(LEFT26[0])                               # mmHg, the first point, at 3 min
 LEVELS = [START / 2 ** n for n in range(4)]
 TIMES = [time26(p) for p in LEVELS]                    # min, read between two lines of the table
 STEPS = [b - a for a, b in zip(TIMES, TIMES[1:], strict=False)]
@@ -14,7 +14,7 @@ assert START == 258.4 and [round(s, 1) for s in STEPS] == [7.5, 7.6, 7.8]
 
 
 @figure("p2-06-halves", size=(WIDE, 2.9), aspect="auto", kind="graph",
-        alt="A graph of the pressure of N2O5 that is left against time. From the first reading, 258.4 mmHg at 3 minutes, "
+        alt="A graph of the pressure of N2O5 that is left against time. From the first point, 258.4 mmHg at 3 minutes, "
             "three stairs go down to 129.2, 64.6 and 32.3 mmHg. Each stair is half as high as the one before, and "
             "each is about as wide: 7.5, 7.6 and 7.8 minutes.")
 def halves(c):

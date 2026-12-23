@@ -49,7 +49,7 @@ The table in @sec:fas-vitamin-c has five glasses with the same iodide. Take $x =
 :::
 
 ::: exercise exr:fas-run-11 {level=2 kind=data}
-Here are ten readings of run 11 at 35 °C: the $\ce{N2O5}$ that is left [@daniels1921, Table II].
+Here are ten points of run 11 at 35 °C: the $\ce{N2O5}$ that is left [@daniels1921, Table II].
 
 | Time, min | 10 | 40 | 80 | 120 | 160 | 200 | 240 | 280 | 320 | 360 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

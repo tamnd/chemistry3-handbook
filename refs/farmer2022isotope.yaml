@@ -1,0 +1,12 @@
+key: farmer2022isotope
+type: web
+authors: [Steven Farmer, Dietmar Kennepohl, Layne Morsch, Tim Soderberg, William Reusch]
+title: "The E2 Reaction and the Deuterium Isotope Effect"
+publisher: "LibreTexts, Organic Chemistry (Morsch et al.)"
+year: 2022
+url: "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_(Morsch_et_al.)/11%3A_Reactions_of_Alkyl_Halides-_Nucleophilic_Substitutions_and_Eliminations/11.08%3A_The_E2_Reaction_and_the_Deuterium_Isotope_Effect"
+accessed: 2026-12-23
+open: true
+note: "Last changed on 25 September 2022, licence CC BY-SA 4.0. The E2 step, its shape, and the factor 6.7 for 2-bromopropane with heavy hydrogen and sodium ethoxide. The page says that (2S,3R)-2-bromo-2,3-diphenylbutane gives the Z alkene. Our own drawing and a program for hands both give E."
+uses:
+  - "O1/09: The factor of the heavy hydrogen."
