@@ -1,0 +1,5 @@
+"$\\mathrm{turns}$": "$\\text{số lần lật}$"
+"nothing is lost": "không mất gì"
+"one simulation": "một lượt mô phỏng"
+"other losses": "phần mất khác đi"
+"The rise of the temperature against the number of turns. A straight line shows the largest possible rise: 0.63 kelvin after 100 turns and 1.26 after 200. The simulated points lie below it, at 0.5 and 0.8. Two grey bars show the range of the simulation: 0.35 to 0.55 after 100 turns, and 0.6 to 1.0 after 200.": "Độ ấm thêm theo số lần lật. Một đường thẳng cho giá trị lớn nhất có thể: 0,63 kelvin sau 100 lần và 1,26 sau 200 lần. Các điểm mô phỏng nằm dưới đường ấy, ở 0,5 và 0,8. Hai vạch xám cho thấy khoảng của mô phỏng: 0,35 đến 0,55 sau 100 lần, và 0,6 đến 1,0 sau 200 lần."

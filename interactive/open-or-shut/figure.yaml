@@ -2,7 +2,7 @@
 # figs/P3/p3-02-open-or-shut.py.
 inputs:
   - key: lid
-    label: {en: "Piston (1 locked, 2 free)", vi: "Pít-tông (1 khoá, 2 tự do)"}
+    label: {en: "Piston (1 locked, 2 free)", vi: "Pit-tông (1 khoá, 2 tự do)"}
     min: 1
     max: 2
     step: 1
@@ -33,7 +33,7 @@ say:
     vi: "Một mol nitơ ở 300 K. Hãy chọn nó nóng thêm bao nhiêu."
   locked:
     en: "The piston cannot move, so there is no work. All the heat stays in the gas."
-    vi: "Pít-tông không chuyển động được nên không có công. Toàn bộ nhiệt ở lại trong khí."
+    vi: "Pit-tông không chuyển động được nên không có công. Toàn bộ nhiệt ở lại trong khí."
   free:
     en: "The gas lifts the piston and pushes the air back. This costs 8.4 J more for each kelvin, and the energy of the gas grows as before."
     vi: "Khí nâng pít-tông và đẩy không khí bên ngoài. Việc này tốn thêm 8,4 J cho mỗi kelvin, còn năng lượng của khí tăng như trước."
