@@ -25,5 +25,5 @@ It fits the white, and that is why it is so easy to believe. The measurement say
 ::: misconception mis:sun-water-resistant (Water resistant means that it stays on)
 A label says *water resistant*. Does one put it on once and swim until evening?
 
-The words mean that the number was still measured after 40 or after 80 minutes in water, and nothing is said about a towel [@fdasunscreen2026]. In 2025 a study showed invented labels to 3363 adults in an experiment on the internet. Of the people whose label did not say when to put it on again, 48 percent knew the two hours. With a line about it on the front of the pack it was 70 percent [@nicholson2025]. So the knowledge fits on one line, and it is missing on many bottles. @sec:sun-again has the rule and its reason.
+The words mean that the number was still measured after 40 or after 80 minutes in water, and nothing is said about a towel [@fdasunscreen2026]. In 2025 a study showed invented labels to 3363 adults in an experiment on the internet. Of the people whose label did not say when to put it on again, 48 percent knew the two hours. With words or a small picture about it on the front of the pack it was 70 percent [@nicholson2025]. So the knowledge fits on a small place. @sec:sun-again has the rule and its reason.
 :::

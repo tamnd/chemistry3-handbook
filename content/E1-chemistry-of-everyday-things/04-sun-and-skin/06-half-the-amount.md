@@ -17,10 +17,10 @@ The data are what the five texts say about themselves. We read the summaries of 
 | Faurschou and Wulf 2007 [@faurschou2007] | 20 | 4 | 0.5, 1, 2, 4 | exponential growth; 1 mg gives the square root, 0.5 mg the fourth root, 4 mg nearly the square |
 | Kim and others 2010 [@kim2010spf] | 15 | 30 and 35 | 0.5, 1, 1.5, 2 | most likely exponential growth; hard to predict at 0.5 mg |
 | Teramura and others 2012 [@teramura2012] | not in the summary | not in the summary | 0.5, 1, 2 | a logarithmic curve |
-| Bimczok and others 2007 [@bimczok2007] | not in the summary; three centres | not in the summary; three products | 0.5, 1, 2 | linear, so on a straight line |
+| Bimczok and others 2007 [@bimczok2007] | not in the summary; three centres | not in the summary; three products | 0.5, 1, 2 | linear in the amount; no formula |
 | European Commission 2006 [@eusunscreen2006] | none, it is a text of advice | any | half of 2 | the protection may fall by as much as two thirds |
 
-Two of these rules can be turned into numbers. On a straight line half the amount has half of the number. On a curve with exponential growth half the amount has the square root of the number, and a quarter has the fourth root, which is the square root of the square root.
+Two of these rules can be turned into numbers. For "linear" we take the simplest straight line, on which half the amount has half of the number. This is our reading and not a word of the study. On a curve with exponential growth half the amount has the square root of the number, and a quarter has the fourth root, which is the square root of the square root.
 
 1. **Fill the page.** Copy @fig:sun-lab-page. Write into its table how many people each text had, which creams and which amounts. Where the summary does not say it, write "not said" and not a guess.
 2. **Two rules for 30.** Work out the number for 0.5 mg and 1 mg by the straight line, and then by the root. Write all of them into the first table below.
@@ -54,7 +54,7 @@ For the cream for 4 the straight line gives 1, 2, 4 and 8. The root gives 1.4, 2
 
 One sentence that all five allow is this: with less cream than in the test the film protects less than the number says, and the loss is large enough to matter. Perhaps yours is better. "Half the cream is half the number" is not allowed, and "half the cream is the square root" is not allowed either.
 
-**What can be wrong?** The summaries are short, and the full papers may say more. The rule of the root comes from a flat film. Real films have hills, and @ex:sun-uneven shows how much that changes. The lamps, the creams and the hands were different in each study. Any of these can bend the curve.
+**What can be wrong?** The summaries are short, and the full papers may say more. Our straight line must fail near zero: skin without cream has the number 1 and not 0. For the cream for 4 the line gives 1 at 0.5 mg already, which is no protection at all, and below that it gives numbers that cannot be. A straight line that starts at 1 would give 15.5 in place of 15 for half of the film for 30. The rule of the root comes from a flat film. Real films have hills, and @ex:sun-uneven shows how much that changes. The lamps, the creams and the hands were different in each study. Any of these can bend the curve.
 
 **What your data rule out.** They rule out that the label holds for any amount. Not one of the texts says that a thin film keeps its number.
 

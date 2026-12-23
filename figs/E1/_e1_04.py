@@ -9,6 +9,7 @@ import math
 from _e1 import page, polar, tint
 from _e1_05 import lines, quad, say
 from _e1_11 import cross, photon, rgb, tick
+from _e1_12 import person, rod
 
 from chb.figlib import BACK, FILL, MAIN
 
@@ -79,6 +80,19 @@ def film(c, x0, x1, y0, y1, fill=CREAMFILL):
     quad(c, x0, y0, x1, y1, fill=fill, colour=CREAM, width=0.8)
 
 
+def covered(c, o, s, cloth="#1D4ED8", legs="#475569"):
+    """A person with a shirt with long sleeves and with long trousers: only the head, the hands and the feet are bare."""
+    person(c, o, s)
+
+    def t(pts):
+        return [(o[0] + s * x, o[1] + s * y) for x, y in pts]
+    for m in (1, -1):
+        c.path(t(rod((m * 0.45, 3.3), 270 + m * 2, 2.72, 0.42)), closed=True, color="muted", width=0.7, fill=tint(legs, 0.6), layer=FILL)
+        c.path(t(rod((m * 1.0, 5.78), 270 + m * 11, 2.35, 0.3)), closed=True, color="muted", width=0.7, fill=tint(cloth, 0.75), layer=FILL)
+    c.path(t([(-0.95, 6.08), (-0.35, 6.08), (0, 5.8), (0.35, 6.08), (0.95, 6.08), (1.2, 5.75), (0.95, 4.7), (1.02, 2.75), (-1.02, 2.75), (-0.95, 4.7), (-1.2, 5.75)]),
+           closed=True, color="muted", width=0.7, fill=tint(cloth, 0.75), layer=FILL)
+
+
 def spoon(c, p, s=0.5, fill=CREAMFILL):
     """A teaspoon from above, with cream in it; its bowl at p, its handle to the right."""
     bowl = [(p[0] + 0.72 * s * math.cos(t), p[1] + 0.46 * s * math.sin(t)) for t in (2 * math.pi * k / 40 for k in range(40))]
@@ -87,5 +101,5 @@ def spoon(c, p, s=0.5, fill=CREAMFILL):
 
 
 __all__ = ["AMBER", "AVO", "BACK", "BLUE", "CREAM", "CREAMFILL", "ENERGY", "FILL", "GREEN", "GREY", "OCR", "OMC", "SKIN", "SKINLINE", "SUN", "SUNLINE", "TEAL", "UVA", "UVB",
-           "UVC", "VIS", "cross", "dose", "energy", "film", "ground", "height_of_sun", "hills", "index", "lines", "number", "page", "photon", "polar", "quad", "redness",
+           "UVC", "VIS", "covered", "cross", "dose", "energy", "film", "ground", "height_of_sun", "hills", "index", "lines", "number", "page", "photon", "polar", "quad", "redness",
            "rgb", "say", "spoon", "sun", "tick", "tint"]

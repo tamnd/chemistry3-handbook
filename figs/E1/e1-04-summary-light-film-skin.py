@@ -1,14 +1,13 @@
 """E1, Chapter 4, fig:sun-summary. The light, the molecule, the number, the film and what you decide, in five pictures."""
 
-from _e1_04 import CREAM, CREAMFILL, OCR, SKIN, UVA, UVB, ground, hills, lines, page, photon, polar, sun, tint
-from _e1_12 import person
+from _e1_04 import CREAM, CREAMFILL, OCR, SKIN, UVA, UVB, covered, ground, hills, lines, page, photon, polar, sun, tint
 
 from chb.figlib import BACK, FILL, FULL, figure
 
 
 @figure("e1-04-summary-light-film-skin", size=(FULL, 2.4), kind="drawing",
         alt="Five pictures in a row, joined by a line. The sun with a wave of UVB and one of UVA: 300 and 360 nm. A flat molecule that takes one photon. A bar of which one thirtieth passes: SPF 30. A thin film on "
-            "the hills of skin: the thin places decide. A person with a hat and a long shirt: shade, cloth, cream.")
+            "the hills of skin: the thin places decide. A person with a hat, long sleeves and long trousers: shade, cloth, cream.")
 def story(c):
     page(c, FULL, 2.4)
     y = 2.05
@@ -34,7 +33,7 @@ def story(c):
     c.path([(top[0][0], 3.98), (top[-1][0], 3.98)], color=CREAM, width=1.0)
     ground(c, top, 2.8, SKIN)
     x = xs[4]
-    person(c, (x, 2.5), 0.29, dress=tint("#1D4ED8", 0.75))
+    covered(c, (x, 2.5), 0.29)
     c.path([(x - 0.42, 4.75), (x + 0.42, 4.75)], color="ink", width=2.2)
     c.path([(x - 0.2, 4.77), (x - 0.15, 4.98), (x + 0.15, 4.98), (x + 0.2, 4.77)], closed=True, color="ink", width=0.9, fill="#E7D3A1")
     for k, words in enumerate((("light you cannot", "see arrives"), ("a molecule", "takes a photon"), ("the label tells", "one ratio"), ("thin places", "decide"), ("shade, cloth,", "then cream"))):

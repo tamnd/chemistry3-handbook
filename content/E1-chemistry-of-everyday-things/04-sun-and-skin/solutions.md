@@ -88,7 +88,7 @@ The mistake is in "stops the ultraviolet light". The glass stops the UVB, which 
 ::: solution exr:sun-driver
 The man has seen two things, and both are true: the arm is not red, and it is brown. The first says that hardly any UVB came through the window. The second says that something else did come through. Warmth does not make skin brown, or a cook would be brown from the oven. It was the UVA, and the test for the UVA factor of a cream uses this same darkening.
 
-His arm is a small instrument. It says that the side window of his van lets UVA through. Section 1 has the numbers for cars: the side windows were not all as good as the windscreen. So the missing redness is no sign that nothing arrives.
+His arm is a small instrument. It says that the side window of his van lets UVA through. @sec:sun-glass has the numbers for cars: the side windows were not all as good as the windscreen. So the missing redness is no sign that nothing arrives.
 :::
 
 ## Two ideas at once
@@ -106,7 +106,7 @@ The uneven film for 30, half by half, and the flat film with the same cream.
 
 For 50 the thin half lets $\sqrt{1/50} = 0.141$ through. The thick half has one and a half times the absorbance, so it lets $0.141 \times 0.141 \times 0.141 = 0.0028$ through. The mean is $(0.141 + 0.0028)/2 = 0.072$, and the number is $1/0.072 = 13.9$.
 
-The thick half can save at most the 3 percent that the flat film had let through there. The thin half loses 15 percent more than before. A small gain does not pay for a large loss.
+The thick half of the film for 50 can save at most the 2 percent that the flat film had let through there. The thin half loses 12 percent more than before. A small gain does not pay for a large loss.
 :::
 
 ::: answer exr:sun-family-bottle
@@ -118,7 +118,7 @@ One round: 36 g for an adult by @ex:sun-spoons. A child of eight has perhaps hal
 
 How many rounds? Two at the start, then one at twelve and one at two. This makes four, and 430 g. Each swim with a towel after it asks for one more. With two swims it is 650 g. So the day needs between two and more than three bottles.
 
-With a shirt, a hat and long trousers only the face, the neck, the lower arms and the lower legs are left, about a third of the skin. Then 430 g become 140 g, less than one bottle. If the family is in the shade from eleven to three, it needs even less. The estimate shows why most people use too little: nobody buys three bottles for a day.
+With shirts, hats and knee-long trousers only the face, the neck, the lower arms and the lower legs are left, about a third of the skin. Then 430 g become 140 g, less than one bottle. If the family is in the shade from eleven to three, it needs even less. The estimate shows why most people use too little: nobody buys three bottles for a day.
 :::
 
 ::: answer exr:sun-four-films
@@ -126,7 +126,7 @@ At 300 nm: P 3, Q 91, R 32 and S 25 percent. At 380 nm: P 100, Q 25, R 100 and S
 :::
 
 ::: solution exr:sun-four-films
-At 300 nm the heights are 1.55 for P, 0.04 for Q, 0.5 for R and 0.6 for S. With $10^{-A}$ this is 3, 91, 32 and 25 percent. At 380 nm P and R are at zero, Q is at 0.6 and S at 0.3. That is 100, 100, 25 and 50 percent. If you read a height a little differently, your percent may differ by 3 or so.
+At 300 nm the heights are 1.55 for P, 0.04 for Q, 0.5 for R and 0.6 for S. With $10^{-A}$ this is 3, 91, 32 and 25 percent. At 380 nm P and R are at zero, Q is at 0.6 and S at 0.3. That is 100 percent for P, 25 for Q, 100 for R and 50 for S. If you read a height a little differently, your percent may differ by 3 or so.
 
 A molecule with a row of double bonds has one wave that fits best, so its curve is a hill. A mineral has a threshold: all photons above a certain energy are taken, and none below it. The curve of S is flat and then falls to zero in a short step, as a threshold does.
 

@@ -21,12 +21,14 @@ def bottle(c):
     say(c, 3.5, 6.6, r"\textbf{SUN LOTION}")
     say(c, 3.5, 5.75, r"\textbf{SPF 30}", size="large")
     say(c, 3.5, 5.15, "high protection")
-    c.circle((2.5, 4.05), 0.5, color="ink", width=1.2, fill="white")
-    say(c, 2.5, 4.05, "UVA")
-    jar(c, 4.4, 3.95, "12M")
-    quad(c, 1.55, 0.5, 5.45, 3.0, fill="white", colour="muted", width=0.5)
-    lines(c, 1.7, 2.7, ("Ingredients: Aqua,", "Octocrylene, Butyl", "Methoxydibenzoyl-", "methane, Glycerin,", "200 mL"), pos="right", step=0.46)
+    c.circle((4.5, 4.05), 0.5, color="ink", width=1.2, fill="white")
+    say(c, 4.5, 4.05, "UVA")
+    jar(c, 2.5, 3.95, "12M")
+    quad(c, 1.55, 0.95, 5.45, 3.0, fill="white", colour="muted", width=0.5)
+    lines(c, 1.7, 2.7, ("Ingredients: Aqua,", "Octocrylene, Butyl", "Methoxydibenzoyl-", "methane, Glycerin"), pos="right", step=0.46)
+    say(c, 3.5, 0.58, "200 mL")
+    c.path([(2.5, 3.42), (2.6, 3.25), (5.85, 3.25)], color=TEAL, width=0.8)
     for y0, y, words in ((5.75, 6.75, ("the ratio of two doses, for", "2 mg on each square centimetre")), (4.05, 5.0, ("UVA in a circle: protection of", "at least one third of the SPF")),
-                         (3.95, 3.25, ("the open jar: good for 12", "months after the first opening")), (2.2, 1.5, ("the filters, by the names", "of the law"))):
-        c.path([(5.85 if y0 > 5 else 5.85, y0), (6.7, y - 0.2)], color=TEAL, width=0.8)
+                         (3.25, 3.25, ("the open jar: good for 12", "months after the first opening")), (2.2, 1.5, ("the filters, by the names", "of the law"))):
+        c.path([(5.05 if y0 == 4.05 else 5.85, y0), (6.7, y - 0.2)], color=TEAL, width=0.8)
         lines(c, 6.85, y, words, pos="right")

@@ -62,7 +62,7 @@ The way through the air for a sun that stands 65 degrees high and for a sun that
 People who forecast the weather put the burning part of the light into one number, the *UV index*. The higher it is, the more reddening light arrives in each second. @fig:sun-day shows it over a clear day in June, calculated with a formula from the height of the sun and the ozone [@madronich2007].
 
 ::: figure fig:sun-day {fig=e1-04-day-of-uv width=1}
-The UV index on a clear day in June at 45 degrees north, by the hour of the sun. Calculated for a middle amount of ozone. A clock with summer time shows noon of the sun one hour later or more.
+The UV index on a clear day in June at 45 degrees north, by the hour of the sun. Calculated for a middle amount of ozone. The formula is good for a sun higher than about 30 degrees, so both ends of the curve are rough. A clock with summer time shows noon of the sun one hour later or more.
 :::
 
 The four hours round noon bring 55 percent of the whole day. Now read what two health authorities say, and you see where their hours come from. The NHS in the United Kingdom tells people to spend time in the shade between 11 in the morning and 3 in the afternoon, from March to October. It says that from a UV index of 3 on one should think about protection [@nhssun2026]. The FDA in the United States says to limit the time in the sun between 10 and 2 [@fdasunscreen2026]. These are the hours of the hill in the picture, read from two clocks.
@@ -93,11 +93,11 @@ How do we know which waves redden the skin? People have tried it with lamps, one
 How strongly each wavelength reddens skin, on a scale on which each step down is a factor of ten. Beside it: the share of the UVB in the ultraviolet light on the ground, and its share in the redness.
 :::
 
-Multiply this curve by the sunlight on the ground, and you get a surprise. UVB is 3 percent of the ultraviolet light that arrives, and it makes 68 percent of the redness. The other third comes from UVA, which is weak in each photon and strong in number. So a cream that stops only UVB would take most of the redness away. It would also take away the warning, while the UVA goes on into the deeper layer. Keep this in mind for the two signs on the bottle.
+Multiply this curve by the sunlight on the ground, and you get a surprise. UVB is 3 percent of the ultraviolet light that arrives, and it makes 68 percent of the redness. (This is for one standard spectrum, with the sun a little less than half way up the sky. When it stands higher, the share is larger.) The other third comes from UVA, which is weak in each photon and strong in number. So a cream that stops only UVB would take most of the redness away. It would also take away the warning, while the UVA goes on into the deeper layer. Keep this in mind for the two signs on the bottle.
 
 ::: check chk:light-you-cannot-see
 1. Put these in order of the energy of one photon: green light, UVA, red light, UVB.
-2. A lamp for a stage gives only visible light. It is so bright that you must turn away, and it gives no sunburn. Why not?
+2. A lamp for a stage gives visible light and warmth, and no ultraviolet light. It is so bright that you must turn away, and it gives no sunburn. Why not?
 3. It is six in the evening in June, sunny and warm. The UV index is below 1. What has happened to the UVB on its way to you?
 4. Why does a curtain fade behind glass while a person behind the same glass hardly becomes red?
 :::
