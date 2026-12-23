@@ -8,20 +8,23 @@ import math
 R = 8.314462618e-3                       # kJ/(mol K)
 YEAR = 365.25 * 86400                    # seconds
 
-# Table A, the new acids: pKa and the table that has it. "class": a rounded value for a class of substances. The acids of O1 are in
-# figs/O1/_o1_numbers.py; do not mix the rows of two tables in one computation
+# Table A, the new acids: pKa and its source. The whole numbers are rounded values for a class of substances. The acids of O1 are in
+# figs/O1/_o1_numbers.py. "source missing": print no number from this row before it has a source
 PKA = {
     "1,3-diketone": (9, "class"), "3-oxo ester": (11, "class"), "1,3-diester": (13, "class"), "aldehyde": (17, "class"),
-    "ketone": (19, "class"), "thioester": (21, "class"), "ester": (25, "class"), "nitrile": (25, "class"),
-    "dialkylamide": (30, "class"), "dialkylamine N-H": (36, "class"), "pyridinium": (5.25, "open text 24.1"),
-    "imidazolium": (6.95, "open text 24.1"), "pyrrolinium": (0.4, "open text 24.1"), "trimethylammonium": (9.80, "iupac2026"),
-    "methylammonium": (10.66, "O1"), "ammonium": (9.25, "O1"), "ammonia N-H": (35, "O1"), "water": (14.00, "O1"), "ethanol": (15.9, "O1"),
-    "acetic acid": (4.76, "O1"), "phenol": (9.99, "O1")}
-ANILINIUM = {"4-amino": 6.15, "4-methoxy": 5.34, "4-methyl": 5.08, "none": 4.63, "4-chloro": 3.98, "4-bromo": 3.86, "4-cyano": 1.74,
-             "4-nitro": 1.00}            # open text, Table 24.2
+    "ketone": (19, "class"), "thioester": (21, "source missing"), "ester": (25, "class"),
+    "pentane-2,4-dione": (8.95, "iupac2026"), "ethyl 3-oxobutanoate": (10.68, "iupac2026"), "diethyl propanedioate": (13.3, "Bell 1959"),
+    "ethanal": (16.7, "Reich"), "1-phenylethanone": (18.3, "Reich"), "acetone": (19.3, "O1"), "ethyl acetate": (25.6, "Amyes 1996"),
+    "acetonitrile": (25, "Pearson 1953"), "acetamide C-H": (28.4, "Richard 2002"), "di(propan-2-yl)amine N-H": (36, "Reich"),
+    "pyridinium": (5.23, "iupac2026"), "imidazolium": (6.95, "iupac2026"), "pyrrole with a proton": (0.4, "source missing"),
+    "trimethylammonium": (9.80, "iupac2026"), "methylammonium": (10.66, "O1"), "ammonium": (9.25, "O1"), "ammonia N-H": (35, "O1"),
+    "water": (14.00, "O1"), "ethanol": (15.9, "O1"), "acetic acid": (4.76, "O1"), "phenol": (9.99, "O1")}
+ANILINIUM = {"4-amino": 6.16, "4-methoxy": 5.34, "4-methyl": 5.08, "none": 4.60, "4-chloro": 3.98, "4-bromo": 3.86, "4-cyano": 1.74,
+             "4-nitro": 1.02}            # iupac2026, the records are in Table A of the plan
 
-# Table B: water on C=O at 25 °C, hydrate over carbonyl form. The first papers of the first three are not opened yet
-HYDRATION = {"methanal": 2000.0, "ethanal": 1.0, "acetone": 0.001, "pyruvic acid": 1.5, "2-oxoglutaric acid": 1.0}
+# Table B: water on C=O at 25 °C, hydrate over carbonyl form. The first four are the preferred values in Table 1 of Doussin and Monod 2013
+# (10.5194/acp-13-11625-2013), read by the writer of Chapter 2. 2-oxoglutaric acid (about 1) is out: its source is missing
+HYDRATION = {"methanal": 2000.0, "ethanal": 1.2, "acetone": 0.0020, "pyruvic acid": 1.4}
 
 # Table C: rate constants of hydrolysis at pH 7 and 25 °C in 1/s (Mabey and Mill 1978)
 HYDROLYSIS = {
@@ -51,13 +54,14 @@ DOZENS = (
     ("a fatty acid grows by two carbons: the joining step", 7, "E* L"), ("a thiol adds to an enone at the far end", 8, "A"),
     ("a 1,3-diester, a base and an enone join at the far end", 8, "H E"))
 
-# Table G: bands of retinal in nm; the first two are open. Table H: specific rotations
+# Table G: bands of retinal in nm; the first two are open. Table H: specific rotations at 20 °C
+# (glucose: Isbell and Pigman 1937, Table 3) and the shares of fructose in heavy water at 20 °C (Barclay 2012)
 BAND = {"retinal": (380, "open"), "retinal, imine with a proton": (440, "open"), "rhodopsin": (498, "")}
-TURN = {"alpha-glucose": 112.2, "beta-glucose": 18.7, "glucose at equilibrium": 52.6, "sucrose": 66.5, "fructose": -92.0}
-FRUCTOSE = {"beta six-ring": 68.0, "alpha six-ring": 2.7, "beta five-ring": 22.4, "alpha five-ring": 6.2, "open": 0.5}
+TURN = {"alpha-glucose": 112.2, "beta-glucose": 18.7, "glucose at equilibrium": 52.7, "sucrose": 66.5, "fructose": -92.0}
+FRUCTOSE = {"beta six-ring": 68.2, "alpha six-ring": 2.7, "beta five-ring": 22.4, "alpha five-ring": 6.2, "open": 0.5}
 
-# Chapter 1: the dipole moment of methanal and the length of its C=O (Nelson, Lide and Maryott 1967; the length from the plan, Section 5.1)
-METHANAL = {"dipole_D": 2.330, "length_A": 1.208}
+# Chapter 1: the dipole moment of methanal (Nelson, Lide and Maryott 1967) and the length of its C=O (CCCBDB)
+METHANAL = {"dipole_D": 2.33, "length_A": 1.205}
 DEBYE = 3.33564e-30                      # C m
 CHARGE = 1.602176634e-19                 # C
 

@@ -15,7 +15,11 @@ Each reaction of this volume gets a word. Its letters are the moves, in the orde
 | H | take the proton | a base takes a hydrogen atom from the carbon atom beside C=O |
 | E | the enolate attacks | the carbon atom beside C=O gives a pair to a partner |
 
-So "A, L" is a group that adds and another one that leaves, and this is what happens to an ester in water. The letters stand in small coloured squares, and never in a formula. Protons that go on and off oxygen and nitrogen are not in the word. They are fast, they come between all moves, and the figures show them in grey. The full mechanisms draw each of them.
+So "A, L" is a group that adds and another one that leaves, and this is what happens to an ester in water. The letters stand in small coloured squares, and never in a formula. Protons that go on and off oxygen and nitrogen are not in the word. They are fast, they come between all moves, and the figures show them in grey. The full mechanisms draw each of them. @fig:o2-word is such a full mechanism.
+
+::: figure fig:o2-word {fig=o2-00-word-of-a-reaction width=1}
+An ester and hydroxide, step by step. Blue marks the atom that comes, teal the carbon atom of C=O and brown the atom that goes. Read the letter above each arrow. The last step moves a proton, is grey and has no letter.
+:::
 
 You know another set of four from Volume F4, where an arrow makes a bond, breaks one, and so on. Those are the moves of one arrow. The four moves here are larger, and each one has one, two or three arrows.
 
