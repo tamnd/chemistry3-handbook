@@ -23,7 +23,7 @@ Up to now we asked what happens when the net goes on for ever. Now go the other 
 Inside a crystal each atom has all its neighbours. At the surface some are missing. In a stone that you can hold this does not matter, because almost all atoms are inside. But cut the stone smaller and smaller. In @fig:gia-cut-the-cube you do it step by step.
 
 ::: figure fig:gia-cut-the-cube {fig=s14-11-cut-the-cube width=1 interactive=cut-the-cube}
-Cubes of atoms, each cut from the one before. The dark atoms are on the surface. The smaller the cube, the larger their share.
+Cuts through the middle of three cubes of atoms. The dark atoms are on the surface. The numbers count the whole cube: the smaller it is, the larger the share of the surface.
 :::
 
 ::: example ex:gia-surface (Who sits on the surface?)

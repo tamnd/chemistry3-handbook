@@ -60,7 +60,7 @@ A dark field, a strip that lifts it, and the fold that splits it. Each new print
 Compare each print with the fields in @fig:gia-lab-tape-greys. Choose the field that is nearest, and fill in the table.
 
 ::: figure fig:gia-lab-tape-greys {fig=s14-11-lab-tape-greys width=1}
-What a sum expects, if each fold gives half of the layers to the new print. We drew this figure with a program, and it is no photograph. We took a start of 300 layers.
+What a sum expects, if each fold gives half of the layers to the new print. We drew this figure with a program, and it is no photograph. We took a start of 300 layers, and 2.3 % of the light lost in each layer [@wikipediagraphene2026].
 :::
 
 | Print | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
@@ -91,4 +91,4 @@ The number 1 in 256 is a *sum*. You have not measured a thickness. In a real pri
 
 - Use a hard pencil, such as 2H. It has more clay. Is print 0 paler? How many folds are left?
 - Press the *same* print on clean paper instead of tape. Does paper split the flakes as well as tape does?
-- Rub a soft pencil field with a finger of a paper tissue, and lift it then. Do the flakes lie flatter, and does the print shine more?
+- Rub a soft pencil field with a paper tissue, and lift it then. Do the flakes lie flatter, and does the print shine more?

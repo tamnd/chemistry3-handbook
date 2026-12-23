@@ -3,7 +3,7 @@ title: Giants
 ---
 
 ::: figure fig:gia-price-list {fig=s14-11-price-list-of-carbon width=1}
-Three goods made of carbon, with prices of 2025 in the United States [@usgsgraphite2026; @usgsdiamond2026]. The lead of a pencil is graphite mixed with clay. Photographs: pencils, Daniel M German, CC BY 3.0; graphite, Rob Lavinsky, iRocks.com, CC BY-SA 3.0; diamonds, James St. John, CC BY 2.0.
+Three goods made of carbon. The two prices are of 2025 in the United States [@usgsgraphite2026; @usgsdiamond2026]. The lead of a pencil is graphite mixed with clay. Photographs: pencils, Daniel M German, CC BY 3.0; graphite, Rob Lavinsky, iRocks.com, CC BY-SA 3.0; diamonds, James St. John, CC BY 2.0.
 :::
 
 Buy one gram of graphite from a mine, the grey stuff in your pencil. You pay a tenth of a cent. Now buy one gram of small rough diamonds, the kind that a factory puts on its saws. You pay more than 30 dollars. That is over 30,000 times as much, and nobody has cut or polished anything yet (@fig:gia-price-list).

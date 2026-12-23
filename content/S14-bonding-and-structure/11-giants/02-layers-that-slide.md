@@ -67,7 +67,7 @@ One carbon atom in diamond and one in graphite. The fourth electron of diamond s
 Electrons that belong to the whole layer can move through the whole layer. So graphite conducts, and diamond does not. But the cloud of one layer hardly touches the cloud of the next. Then the current should run well along the layers, and badly from layer to layer. This is a prediction that you can test with a meter, and people have done it. @fig:gia-conducts shows the numbers.
 
 ::: figure fig:gia-conducts {fig=s14-11-conducts-along-not-across width=1}
-How well six solids conduct, from [@wikipediaconductivity2026]. Each step on the scale is a factor of 1000. Along its layers graphite conducts about 600 to 900 times as well as across them.
+How well five solids conduct, from [@wikipediaconductivity2026]. Each step on the scale is a factor of 1000. Along its layers graphite conducts about 600 to 900 times as well as across them.
 :::
 
 Copper is better still, by a factor of 200 to 300. So wires are made of copper. But graphite conducts, does not melt and does not rust, and so it leads the current in many batteries.
