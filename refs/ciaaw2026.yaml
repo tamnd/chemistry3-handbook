@@ -12,4 +12,5 @@ uses:
   F5/01: "The masses of the elements in the first program, by way of elements.yaml."
   S15/03: The atomic masses on the tiles, in four digits.
   S15/06: "The atomic masses in all sums, in four digits."
+  S15/07: "The atomic masses in all sums, in four digits."
   S15/08: "The atomic masses in all sums, in four digits."

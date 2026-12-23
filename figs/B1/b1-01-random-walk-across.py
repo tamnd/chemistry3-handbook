@@ -31,7 +31,7 @@ assert abs(math.sqrt(np.mean(many ** 2)) / typical(400) - 1) < 0.03             
 
 
 @figure("b1-01-random-walk-across", size=(FULL, 2.3), kind="particles",
-        alt="Three squares of one scale with the crooked path of one protein after 1, 4 and 16 parts of the time. An open circle marks the start and a dot the end. A dashed circle marks the typical distance. It is 1, 2 and 4 units wide, and the path has turned back on itself many times.")
+        alt="Three squares of one scale with the crooked path of one protein after 1, 4 and 16 parts of the time. An open circle marks the start and a dot the end. A dashed circle marks the typical distance. Its radius is 1, 2 and 4 units, and the path has turned back on itself many times.")
 def f(c):
     page(c, FULL, 2.3)
     for k, m in enumerate((1, 4, 16)):

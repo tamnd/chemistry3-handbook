@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure a1-06-curve-repaired from figs/A1/a1-06-curve-repaired.py, function repaired; fig:act-repaired -->
-<metadata id="m3-figure">{"name": "a1-06-curve-repaired", "source": "figs/A1/a1-06-curve-repaired.py", "function": "repaired", "labels": ["fig:act-repaired"], "sha256": "6890be673f6b987b24fdaf9cca45a2c7e977cdca92ba6e109c1b0ebbb37c5b8b", "kind": "graph", "alt": "The pH of phthalate against the millilitres of sodium hydroxide with nineteen measured dots. The dashed upper curve has the constants of the table. The solid lower curve is corrected for the crowd at each point and goes through all dots."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-curve-repaired", "source": "figs/A1/a1-06-curve-repaired.py", "function": "repaired", "labels": ["fig:act-repaired"], "sha256": "71926726c86f62a05290e18914a2e01152ca016d3b44941aa945cecbb8d808c9", "kind": "graph", "alt": "The pH of phthalate against the millilitres of sodium hydroxide with nineteen measured dots. The dashed upper curve has the constants of the table. The solid lower curve is corrected for the crowd at each point and goes through all dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

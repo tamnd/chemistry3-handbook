@@ -20,7 +20,7 @@ The values add up to 44.0094. How do the uncertainties add? The carbon and the o
 What is the molar mass of carbon dioxide, and how sure is it?
 
 *Solve.* The oxygen brings $2\times 0.00021 = 0.00043$, computed before rounding. With the carbon this is
-$$ u = \sqrt{0.00058^2 + 0.00043^2} = 0.0007. $$
+$$ u = \sqrt{\qty{0.00058}{}^2 + \qty{0.00043}{}^2} = \qty{0.0007}{}. $$
 So the molar mass is 44.0094 g/mol with an uncertainty of 0.0007 g/mol.
 
 *Another way.* Forget the shapes and add the ends. The lightest carbon with the lightest oxygen gives 44.0077, and the heaviest pair gives 44.0111 (@fig:awt-carbon-dioxide-interval). The middle is 44.0094 again, and 0.0007 fits well inside. A report on uncertainty takes the same example and gets the same two numbers [@possolo2015, example E8].
@@ -48,7 +48,7 @@ A chemist looks for the concentration of a solution of sodium hydroxide. She wei
 She weighed 408.4 mg of the acid. The label promises a purity of 0.9995. The burette gave 20.00 mL. What is the concentration, and which doubt is the largest?
 
 *The value.* The molar mass is 204.2206 g/mol, so
-$$ c = \frac{0.9995\times\qty{408.4}{mg}}{\qty{204.2206}{mg/mmol}\times\qty{20.00}{mL}} = \qty{0.09994}{mmol/mL}, $$
+$$ c = \frac{\qty{0.9995}{}\times\qty{408.4}{mg}}{\qty{204.2206}{mg/mmol}\times\qty{20.00}{mL}} = \qty{0.09994}{mmol/mL}, $$
 and this is 0.09994 mol/L.
 
 *The doubts.* Everything here is multiplied or divided. Then a doubt of one percent in any factor gives one percent in the result, so we compare uncertainties divided by their values. The first three lines are assumptions of ours, of a size that is usual for such work.

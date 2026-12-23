@@ -1,2 +1,3 @@
 - Added: the frame of volume B1, Biochemistry (`status: draft`), with its 42 concepts, its signs and quantities, 42 Vietnamese terms that are choices of this project, and the shared helpers for its figures: four colours of groups with a sign for each, the colours of the families, chains of beads, maps of paths and the shared numbers.
 - Added: drafts of the five pages in front of B1, the answers to its test and its table of signs. The figures of these pages, the tables, the glossary and the credits follow with the chapters.
+- Fixed: Four numbers of the plan of B1, after the sources of its first chapter were opened: how fast a protein wanders in a cell, the haemoglobin of a red cell, the width of an egg cell and the time in which the model bacterium doubles.

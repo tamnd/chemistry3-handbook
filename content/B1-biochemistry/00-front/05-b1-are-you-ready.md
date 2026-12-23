@@ -2,7 +2,7 @@
 title: Are you ready?
 ---
 
-Twelve questions, about twenty minutes, one sheet of paper. Seven come from Volume P2, three from Volume O1 and two from Volume P1. Each one ends with the place to read again. The answers are in @sec:b1-answers. Write yours down first.
+Twelve questions, about twenty minutes, one sheet of paper. Six come from Volume P2, three from Volume O1 and three from Volume P1. Each one ends with the place to read again. The answers are in @sec:b1-answers. Write yours down first.
 
 **Counting**
 

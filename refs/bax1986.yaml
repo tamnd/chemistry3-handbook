@@ -1,0 +1,16 @@
+key: bax1986
+type: article
+authors:
+  - "Ad Bax"
+  - "Michael F. Summers"
+title: "Proton and carbon-13 assignments from sensitivity-enhanced detection of heteronuclear multiple-bond connectivity by 2D multiple quantum NMR"
+journal: "Journal of the American Chemical Society"
+volume: "108"
+number: "8"
+year: 1986
+pages: "2093-2094"
+doi: "10.1021/ja00268a061"
+open: false
+note: "Only the title and the bibliographic record were read."
+uses:
+  A2/10: "Where and when the HMBC experiment was published. The title only."
