@@ -16,9 +16,9 @@ Each price of sodium divided by the one before it. Without a leap the price grow
 
 ::: example ex:tea-sodium (Two leaps in a list)
 The first three prices of sodium are 5.139, 47.29 and 71.62 eV. The steps are
-$$ \frac{47.29}{5.139} = 9.20 \quad\text{and}\quad \frac{71.62}{47.29} = 1.51. $$
+$$ \frac{\qty{47.29}{}}{\qty{5.139}{}} = \qty{9.20}{} \quad\text{and}\quad \frac{\qty{71.62}{}}{\qty{47.29}{}} = \qty{1.51}{}. $$
 The first step is a leap and the second one is not. Farther on, the ninth price is 299.9 eV and the tenth is 1465 eV:
-$$ \frac{1465}{299.9} = 4.885. $$
+$$ \frac{1465}{\qty{299.9}{}} = \qty{4.885}{}. $$
 That is the second leap. So the eleven electrons stand in groups of 1, 8 and 2, counted from the outside.
 :::
 
@@ -72,7 +72,7 @@ You know even more here. The list ends after six prices. If these are all, the a
 The first four prices of an atom are 7.6, 15.0, 80.1 and 109 eV. The atom stands in the row of sodium. Which one is it?
 
 The steps are
-$$ \frac{15.0}{7.6} = 2.0, \qquad \frac{80.1}{15.0} = 5.3, \qquad \frac{109}{80.1} = 1.4. $$
+$$ \frac{\qty{15.0}{}}{\qty{7.6}{}} = \qty{2.0}{}, \qquad \frac{\qty{80.1}{}}{\qty{15.0}{}} = \qty{5.3}{}, \qquad \frac{109}{\qty{80.1}{}} = \qty{1.4}{}. $$
 The leap comes after the second electron. So there are two outer electrons. In the row of sodium the shells are then 2, 8, 2, and that is 12 electrons. The element with 12 protons is magnesium.
 
 Without the words "in the row of sodium" you could not be sure. Beryllium and calcium have two outer electrons as well.

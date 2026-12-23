@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a1-14-map-of-the-volume from figs/A1/a1-14-map-of-the-volume.py, function atlas; fig:qua-map -->
-<metadata id="m3-figure">{"name": "a1-14-map-of-the-volume", "source": "figs/A1/a1-14-map-of-the-volume.py", "function": "atlas", "labels": ["fig:qua-map"], "sha256": "0ea49999e3397c4edc09b4da1b7d0867cd60960fb03ebabd1eb8d755df5494cc", "kind": "drawing", "alt": "The strip of the seven verbs. Below ask and sample is Chapter 1, below prepare and separate 2, below measure 5, 7, 8, 9, 10 and 12, below compare 3, 4, 6, 11 and 13, below tell 14. An arrow above the strip goes from tell back to ask with the words: and after the rain?"}</metadata>
+<metadata id="m3-figure">{"name": "a1-14-map-of-the-volume", "source": "figs/A1/a1-14-map-of-the-volume.py", "function": "atlas", "labels": ["fig:qua-map"], "sha256": "48c53c4b7572e29a1c13f4c8787a57fe118d8d895173999ab1c57fa841f20ad4", "kind": "drawing", "alt": "The strip of the seven verbs. Below ask and sample is Chapter 1, below prepare and separate 2, below measure 5, 7, 8, 9, 10 and 12, below compare 3, 4, 6 and 11, below tell 13 and 14. An arrow above the strip goes from tell back to ask with the words: and after the rain?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -139,8 +139,8 @@
 <path fill="#eff3fc" d="M 8.72 64.41 L 110.83 64.41 L 110.83 84.05 L 8.72 84.05 Z M 8.72 64.41 "/>
 <path fill="#eff3fc" d="M 111.31 64.41 L 213.45 64.41 L 213.45 84.05 L 111.31 84.05 Z M 111.31 64.41 "/>
 <path fill="#eff3fc" d="M 213.9 64.41 L 264.74 64.41 L 264.74 159.4 L 213.9 159.4 Z M 213.9 64.41 "/>
-<path fill="#eff3fc" d="M 265.2 64.41 L 316.04 64.41 L 316.04 144.34 L 265.2 144.34 Z M 265.2 64.41 "/>
-<path fill="#eff3fc" d="M 316.52 64.41 L 367.33 64.41 L 367.33 84.05 L 316.52 84.05 Z M 316.52 64.41 "/>
+<path fill="#eff3fc" d="M 265.2 64.41 L 316.04 64.41 L 316.04 129.27 L 265.2 129.27 Z M 265.2 64.41 "/>
+<path fill="#eff3fc" d="M 316.52 64.41 L 367.33 64.41 L 367.33 99.12 L 316.52 99.12 Z M 316.52 64.41 "/>
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 344.58 -33.73 L 344.58 -18.88 L 35.86 -18.88 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 35.86 -18.88 L 35.86 -30.75 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
 <path fill="#1f2328" stroke-width="0.985" stroke="#1f2328" stroke-miterlimit="10" d="M 4.39 0 L 1.63 1.01 L 2.56 0 L 1.63 -1.01 Z M 4.39 0 " transform="matrix(0, 0.997, 0.997, 0, 34.125, 30.897)"/>
@@ -410,29 +410,29 @@
 <use xlink:href="#glyph-0-14" x="311.052" y="121.766"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="272.433" y="136.83"/>
-<use xlink:href="#glyph-1-7" x="277.028" y="136.83"/>
+<use xlink:href="#glyph-1-0" x="323.729" y="76.575"/>
+<use xlink:href="#glyph-1-7" x="328.324" y="76.575"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="283.858" y="136.83"/>
-<use xlink:href="#glyph-0-9" x="288.265" y="136.83"/>
-<use xlink:href="#glyph-0-15" x="293.012" y="136.83"/>
-<use xlink:href="#glyph-0-16" x="297.536" y="136.83"/>
-<use xlink:href="#glyph-0-6" x="302.005" y="136.83"/>
-<use xlink:href="#glyph-0-8" x="306.001" y="136.83"/>
+<use xlink:href="#glyph-0-18" x="335.154" y="76.575"/>
+<use xlink:href="#glyph-0-9" x="339.561" y="76.575"/>
+<use xlink:href="#glyph-0-15" x="344.308" y="76.575"/>
+<use xlink:href="#glyph-0-16" x="348.831" y="76.575"/>
+<use xlink:href="#glyph-0-6" x="353.301" y="76.575"/>
+<use xlink:href="#glyph-0-8" x="357.297" y="76.575"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="323.443" y="76.575"/>
-<use xlink:href="#glyph-1-8" x="328.038" y="76.575"/>
+<use xlink:href="#glyph-1-0" x="323.443" y="91.639"/>
+<use xlink:href="#glyph-1-8" x="328.038" y="91.639"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="334.868" y="76.575"/>
-<use xlink:href="#glyph-0-9" x="339.364" y="76.575"/>
-<use xlink:href="#glyph-0-0" x="344.111" y="76.575"/>
-<use xlink:href="#glyph-0-5" x="348.196" y="76.575"/>
-<use xlink:href="#glyph-0-13" x="350.556" y="76.575"/>
-<use xlink:href="#glyph-0-8" x="352.979" y="76.575"/>
-<use xlink:href="#glyph-0-21" x="355.804" y="76.575"/>
+<use xlink:href="#glyph-0-12" x="334.868" y="91.639"/>
+<use xlink:href="#glyph-0-9" x="339.364" y="91.639"/>
+<use xlink:href="#glyph-0-0" x="344.111" y="91.639"/>
+<use xlink:href="#glyph-0-5" x="348.196" y="91.639"/>
+<use xlink:href="#glyph-0-13" x="350.556" y="91.639"/>
+<use xlink:href="#glyph-0-8" x="352.979" y="91.639"/>
+<use xlink:href="#glyph-0-21" x="355.804" y="91.639"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-22" x="150.268" y="15.501"/>

@@ -16,7 +16,7 @@ You could fill it at the hatch, where the maize is easy to reach. You could ask 
 
 People who learn chemistry often meet analysis at the instrument, because that is where the photographs are taken. This volume begins earlier. A number at the end of an analysis is an answer, so there must have been a question. And the thing that was measured was a small part of something large, so somebody must have chosen that part. If the question or the choice is wrong, then nothing that happens afterwards can repair it.
 
-@fig:qst-look-here has the whole way on one strip. The strip will stand at the head of every chapter of this volume, and one field of it will be in colour.
+@fig:qst-look-here has the whole way on one strip. The strip comes back through this volume, and then the field that a chapter works on is in colour.
 
 ::: figure fig:qst-look-here {fig=a1-01-look-here-first width=1}
 The seven verbs of an analysis. This chapter is about the first two.
