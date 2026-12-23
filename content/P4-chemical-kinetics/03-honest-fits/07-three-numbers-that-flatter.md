@@ -27,5 +27,5 @@ What the program sees and what it does not. Each step outwards adds something, a
 ::: misconception mis:hon-line-more-exact (A straight line is more exact than a curve)
 Two students have the same readings. One draws a line of logarithms, and the other fits the curve. Whose constant is better?
 
-If all readings have the same error, that of the curve. The line gives the late points too many votes (@sec:hon-who-turns-the-line). In an invented test we made 2000 runs with $k$ = 0.100 per minute, 15 points each and an error of 2 percent of the start. The curve gave 0.100 with a standard deviation of 0.003. The plain line gave 0.103 with 0.009, three times as wide and a little off. A straight line is good for the eye, and that is a different job.
+If all readings have the same error, that of the curve. The line gives the late points too many votes (@sec:hon-who-turns-the-line). In an invented test we made 2000 runs with $k$ = 0.100 per minute, one reading every 2 minutes from minute 2 to minute 30, and an error of 2 percent of the start. The curve gave 0.100 with a standard deviation of 0.003. The plain line gave 0.102 with 0.009, three times as wide and a little off. In 17 runs a late reading fell below zero. It has no logarithm, and the line had to leave it out. A straight line is good for the eye, and that is a different job.
 :::

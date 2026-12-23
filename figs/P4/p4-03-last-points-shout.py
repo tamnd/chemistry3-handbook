@@ -16,14 +16,13 @@ def shout(c):
     page(c, FULL, 2.2)
     for x0, res, sizes, name, colour in ((1.25, NOTE1.r, [2.6] * 16, "equal votes, k = 0.0900", USED),
                                          (8.05, WLINE.r, [max(0.75, 3.6 * math.sqrt(w)) for w in W], "earned votes, k = 0.0914", FORWARD)):
-        f = frame(c, (0, 40), (-0.04, 0.1), (x0, 0.95, x0 + 4.6, 4.6))
-        f.axes("t", "", "", xticks=(0, 10, 20, 30, 40), yticks=(-0.04, 0, 0.04, 0.08), over=0.2,
+        f = frame(c, (0, 40), (-0.04, 0.1), (x0, 0.95, x0 + 4.15, 4.6))
+        f.axes("t", "", "min", xticks=(0, 10, 20, 30, 40), yticks=(-0.04, 0, 0.04, 0.08), over=0.2,
                yticklabels=("-0.04", "0", "0.04", "0.08"))
         zero(c, f)
         for t, r, s in zip(T26, res, sizes, strict=True):
             c.segment(f(t, 0), f(t, r), color="muted", width=0.5)
             c.point(f(t, r), color=colour, r=s)
         c.circle(f(38, res[-1]), 0.17, width=0.8)
-        c.text(f(20, 0.088), "t in minutes", pos="center", color="muted") if x0 > 5 else None
         c.text((x0 - 0.3, 5.3), name, pos="right", gap=0, color=colour)
     c.text((1.45, 4.75), "residual of the logarithm", pos="right", gap=0, color="muted")

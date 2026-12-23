@@ -5,7 +5,7 @@ from _p4_03 import BACK, FORWARD, FULL, card, lines, page, tint
 from chb.figlib import figure
 
 SIX = (("number", "k = 0.090 ± 0.003 per minute"), ("what", "N₂O₅ in the gas, 55 °C, order one"), ("data", "2 runs; run 26: 16 readings, 22 to 97 percent"),
-       ("fit", "the curve, equal weights, end free"), ("the ±", "scatter between runs, 13 runs"), ("readings", "J. Am. Chem. Soc. 1921, page 63"))
+       ("fit", "mean of the steps, with the end of the paper"), ("the ±", "scatter between runs, 13 runs"), ("readings", "J. Am. Chem. Soc. 1921, page 63"))
 
 
 @figure("p4-03-report-of-a-constant", size=(FULL, 2.3), kind="story",

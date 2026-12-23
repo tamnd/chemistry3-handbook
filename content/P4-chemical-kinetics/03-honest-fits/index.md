@@ -12,7 +12,7 @@ The notes say 0.0900, 0.0914, 0.0923 and 0.0973 per minute. That is a spread of 
 
 We checked the arithmetic, and it is right four times. So who is right about the constant?
 
-In Chapter 1 you turned a signal into an amount, and in Chapter 2 you asked which law the amounts follow. This chapter asks how much you may believe of the number at the end. It has a sober message and a cheerful one. The number behind the ± is smaller than the truth in most reports. And with 16 old readings and some patience you can find out by how much, and why.
+In Chapter 1 you turned a signal into an amount, and in Chapter 2 you asked which law the amounts follow. This chapter asks how much you may believe of the number at the end. It has a sober message and a cheerful one. The number behind the ± is often smaller than the truth. And with 16 old readings and some patience you can find out by how much, and why.
 
 ::: figure fig:hon-three-views {fig=p4-03-three-views-one-table width=1}
 Three views of one run. What you see: a brown gas in a warm bulb and a gauge. What is there: fewer and fewer molecules of $\ce{N2O5}$, each with the same chance in the next minute. What you write: a curve with two numbers in it, and the gaps between the curve and the points.

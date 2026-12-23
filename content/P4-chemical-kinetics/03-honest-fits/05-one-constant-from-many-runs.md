@@ -2,13 +2,15 @@
 title: One constant from many runs
 ---
 
-Daniels and Johnston did not stop after one bulb. At 45 °C they have three runs: 0.0309, 0.0293 and 0.0294 per minute (page 70). One run is good to about 0.3 percent, if you believe the scatter around its curve. The first and the second differ by 5 percent.
+Daniels and Johnston did not stop after one bulb. At 45 °C they have three runs: 0.0309, 0.0293 and 0.0294 per minute (page 70). Each is the constant of the paper: the mean of the constants from one reading to the next, with the start of the paper. One run is good to about 0.3 percent, if you believe the scatter around its curve. The first and the second differ by 5 percent.
 
 That is not bad work. It is what repetition is for. A second bulb has another filling, another day, another hand on the stopwatch, and all that was constant *within* the first run and wrong there is now free to differ.
 
 ::: figure fig:hon-within-and-between {fig=p4-03-within-and-between width=1}
 Thirteen runs at five temperatures, each as its distance from the mean of its group [@daniels1921]. The small bars are 0.3 percent, the scatter inside run 26 that a program prints. We put them on every run to compare. The runs differ by far more than their bars.
 :::
+
+Two things about this table must be said. The paper has a fourteenth run, number 25 at 65 °C, with only 32.6 mmHg at the start. Its constant is 0.345 per minute, 18 percent above the mean of the other two. The authors left it out of their mean, and we do too, so our scatter is that of the thirteen runs in their means. And one run at 25 °C stands as 0.00801 in the table on page 70 and as 0.00201 in the full table before it. Only the second one gives the printed mean, so we use it.
 
 ## Two kinds of scatter {#sec:hon-two-kinds}
 
@@ -40,7 +42,7 @@ Two runs can agree by luck. Look at the whole figure: at 65 °C the two runs are
 
 We take the larger one. It is a choice, and we say that it is one. Somebody can object that slow runs at low temperature are harder than fast ones, so that 5 percent is too much at 55 °C. This may be true. Two runs cannot show it.
 
-So here is the last line of our story. From run 26 we have 0.0916 ± 0.0006 per minute. For the *constant at 55 °C*, the thing that somebody in another town would measure, we write 0.090 ± 0.003 per minute, from two runs, with the scatter of all five temperatures. The four notes said 0.0003 and 0.0002. The truth about the world was ten times wider, and it was never on that sheet of paper.
+So here is the last line of our story. From run 26 we have 0.0916 ± 0.0006 per minute. For the *constant at 55 °C*, the thing that somebody in another town would measure, we write 0.090 ± 0.003 per minute, from two runs, with the scatter of all five temperatures. It is the mean of the two constants of the paper, 0.0909 and 0.0892, because we have fitted only one of these runs ourselves. So line 4 of the report in @fig:hon-report-of-a-constant must name the method of the paper, and not our curve. The four notes said 0.0003 and 0.0002. The truth about the world was ten times wider, and it was never on that sheet of paper.
 
 Where do the 5 percent come from? We do not know. The bath cannot be the cause, if it was as good as the authors say: 0.03 °C (page 65) changes this constant by 0.35 percent. Perhaps it is the filling, or the end pressure, or the hand that drew the curve.
 

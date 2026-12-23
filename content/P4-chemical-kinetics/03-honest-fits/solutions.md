@@ -114,7 +114,7 @@ Subtract, and the end $E$ drops out:
 $$ x(t+T) - x(t) = -A\,\mathrm{e}^{-k(t+T)} + A\,\mathrm{e}^{-kt} = A\,(1-\mathrm{e}^{-kT})\,\mathrm{e}^{-kt}. $$
 The factor $A(1-\mathrm{e}^{-kT})$ is the same for all points. So the logarithm of the gain is a constant minus $kt$.
 
-For run 26 the time between the two gains is 26 minutes, and $\ln(122.8/11.0) = 2.413$. This gives $k = 2.413/26 = 0.0928$ per minute. With all eight gains that the table allows, 122.8, 101.2, 84.2, 70.2, 49.3, 33.4, 23.3 and 11.0, and the weight of the square for each, it is 0.0925.
+For run 26 the time between the two gains is 26 minutes, and $\ln(122.8/11.0) = 2.413$. This gives $k = 2.413/26 = 0.0928$ per minute. With all eight gains that the table allows, 122.8, 101.2, 84.2, 70.2, 49.3, 33.4, 23.3 and 11.0, it is 0.0923 with the weight of the square for each, and 0.0925 with equal weights.
 
 If $T$ is small, the two readings are nearly equal. The gain is then a small difference of two large numbers, and it has the errors of both. Then you take the logarithm of a number that is mostly noise, and the whole of @sec:what-a-logarithm-does comes back.
 :::
@@ -176,7 +176,7 @@ as small as possible. (The integral of $\delta^2$ by itself has no limit, but it
 $$ \frac{a}{2k} + \frac{b}{4k^2} = \frac{\delta}{k}, \qquad \frac{a}{4k^2} + \frac{b}{4k^3} = \frac{\delta}{k^2}. $$
 Multiply the first by $2k$ and the second by $4k^2$. Then $a + b/2k = 2\delta$ and $a + b/k = 4\delta$. The difference gives $b = 4k\delta$, and so $a = 0$. With $b = -c_0\,\delta k$ this is $\delta k/k = -4\,\delta/c_0$.
 
-A shorter run gives less. By computer, for 1 percent in the end, $k$ moves by 1.6 percent when $kT = 1$, by 2.9 percent when $kT = 3$, and by 3.7 percent when $kT = 5$. The plain line has 1.7, 5.6 and 22 percent for the same runs. It has no limit, because in @eq:hon-end-moves-k each point pulls with $1/c_i$, and this grows without end when $c_i$ goes to zero. The longer you wait, the worse it becomes.
+A shorter run gives less. By computer, with many readings and for 1 percent in the end, $k$ moves by 1.6 percent when $kT = 1$, by 2.9 percent when $kT = 3$, and by 3.7 percent when $kT = 5$. The plain line has 1.7, 5.6 and 22 percent for the same runs. It has no limit, because in @eq:hon-end-moves-k each point pulls with $1/c_i$, and this grows without end when $c_i$ goes to zero. The longer you wait, the worse it becomes.
 :::
 
 ::: answer exr:hon-drifting-baseline

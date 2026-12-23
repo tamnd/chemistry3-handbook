@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure p4-03-summary-fit from figs/P4/p4-03-summary-fit.py, function six; fig:hon-summary-fit -->
-<metadata id="m3-figure">{"name": "p4-03-summary-fit", "source": "figs/P4/p4-03-summary-fit.py", "function": "six", "labels": ["fig:hon-summary-fit"], "sha256": "1aa1a7b7dadc2888ffa0bb81311bbd80509cd7d0ae9c9a65215938a7767a4873", "kind": "graph", "alt": "Six rows with a question to the left and the answer of run 26 to the right. What error has each reading: 1 mmHg, the same for all. Do the weights fit this error: equal for x, c squared for ln c. What is left over: no bow with order one. Did you wait long enough: 97 percent had reacted. Who told you the end: nobody, it is free, 331.0. How far apart are the runs: 5 percent, so plus or minus 0.003."}</metadata>
+<metadata id="m3-figure">{"name": "p4-03-summary-fit", "source": "figs/P4/p4-03-summary-fit.py", "function": "six", "labels": ["fig:hon-summary-fit"], "sha256": "2d3a1bf4936e83e97db11204ecf39c8c77ca22f68dac1c2f51c0666553c183e1", "kind": "graph", "alt": "Six rows with a question to the left and the answer of run 26 to the right. What error has each reading: 1 mmHg, the same for all. Do the weights fit this error: equal for x, c squared for ln c. What is left over: no bow with order one. Did you wait long enough: 97 percent had reacted. Who told you the end: the paper, as a 17th reading, and the fit gives 331.0. How far apart are the runs: 5 percent, so plus or minus 0.003."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -546,45 +546,49 @@
 <use xlink:href="#glyph-0-14" x="99.076" y="136.49"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="215.999" y="136.49"/>
-<use xlink:href="#glyph-0-7" x="220.834" y="136.49"/>
-<use xlink:href="#glyph-0-31" x="225.33" y="136.49"/>
+<use xlink:href="#glyph-0-4" x="215.999" y="136.463"/>
+<use xlink:href="#glyph-0-2" x="218.818" y="136.463"/>
+<use xlink:href="#glyph-0-5" x="223.617" y="136.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="229.817" y="136.49"/>
+<use xlink:href="#glyph-0-36" x="229.834" y="136.463"/>
+<use xlink:href="#glyph-0-3" x="234.464" y="136.463"/>
+<use xlink:href="#glyph-0-36" x="238.541" y="136.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="234.375" y="136.49"/>
-<use xlink:href="#glyph-0-33" x="238.889" y="136.49"/>
-<use xlink:href="#glyph-0-38" x="243.482" y="136.49"/>
+<use xlink:href="#glyph-0-5" x="243.233" y="136.463"/>
+<use xlink:href="#glyph-0-6" x="247.22" y="136.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="248.558" y="136.49"/>
-<use xlink:href="#glyph-0-4" x="250.976" y="136.49"/>
+<use xlink:href="#glyph-0-17" x="250.021" y="136.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="256.024" y="136.49"/>
-<use xlink:href="#glyph-0-8" x="258.442" y="136.49"/>
+<use xlink:href="#glyph-0-3" x="254.205" y="136.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="264.151" y="136.49"/>
-<use xlink:href="#glyph-0-6" x="266.916" y="136.49"/>
+<use xlink:href="#glyph-0-0" x="260.511" y="136.463"/>
+<use xlink:href="#glyph-0-35" x="264.659" y="136.463"/>
+<use xlink:href="#glyph-0-4" x="268.807" y="136.463"/>
+<use xlink:href="#glyph-0-2" x="271.626" y="136.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="270.172" y="136.49"/>
+<use xlink:href="#glyph-0-6" x="278.655" y="136.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="274.213" y="136.49"/>
+<use xlink:href="#glyph-0-5" x="281.911" y="136.463"/>
+<use xlink:href="#glyph-0-3" x="285.899" y="136.463"/>
+<use xlink:href="#glyph-0-10" x="289.975" y="136.463"/>
+<use xlink:href="#glyph-0-11" x="294.489" y="136.463"/>
+<use xlink:href="#glyph-0-12" x="296.906" y="136.463"/>
+<use xlink:href="#glyph-0-13" x="301.741" y="136.463"/>
+<use xlink:href="#glyph-0-38" x="306.201" y="136.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="278.12" y="136.49"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-28" x="282.304" y="136.49"/>
-<use xlink:href="#glyph-0-28" x="286.452" y="136.49"/>
-<use xlink:href="#glyph-0-0" x="290.6" y="136.49"/>
-<use xlink:href="#glyph-0-39" x="294.747" y="136.49"/>
-<use xlink:href="#glyph-0-40" x="296.71" y="136.49"/>
+<use xlink:href="#glyph-0-28" x="311.268" y="136.463"/>
+<use xlink:href="#glyph-0-28" x="315.416" y="136.463"/>
+<use xlink:href="#glyph-0-0" x="319.564" y="136.463"/>
+<use xlink:href="#glyph-0-39" x="323.712" y="136.463"/>
+<use xlink:href="#glyph-0-40" x="325.674" y="136.463"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-41" x="13.12" y="164.682"/>

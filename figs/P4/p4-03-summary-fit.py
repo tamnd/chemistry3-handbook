@@ -6,13 +6,13 @@ from chb.figlib import figure
 
 ROWS = (("What error has each reading?", "1 mmHg, the same for all"), ("Do the weights fit this error?", "equal for x, c² for ln c"),
         ("What is left over?", "no bow with order one"), ("Did you wait long enough?", "97 percent had reacted"),
-        ("Who told you the end?", "nobody: it is free, 331.0"), ("How far apart are the runs?", "5 percent, so ± 0.003"))
+        ("Who told you the end?", "the paper, a 17th reading: 331.0"), ("How far apart are the runs?", "5 percent, so ± 0.003"))
 
 
 @figure("p4-03-summary-fit", size=(FULL, 2.55), kind="graph",
         alt="Six rows with a question to the left and the answer of run 26 to the right. What error has each reading: 1 mmHg, the same for all. Do the "
             "weights fit this error: equal for x, c squared for ln c. What is left over: no bow with order one. Did you wait long enough: 97 percent had "
-            "reacted. Who told you the end: nobody, it is free, 331.0. How far apart are the runs: 5 percent, so plus or minus 0.003.")
+            "reacted. Who told you the end: the paper, as a 17th reading, and the fit gives 331.0. How far apart are the runs: 5 percent, so plus or minus 0.003.")
 def six(c):
     page(c, FULL, 2.55)
     for i, (q, a) in enumerate(ROWS):
