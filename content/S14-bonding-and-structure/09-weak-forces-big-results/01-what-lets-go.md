@@ -75,7 +75,7 @@ Water at three temperatures. On a screen you can change the temperature yourself
 ::: misconception mis:gec-bonds-break-in-boiling (Boiling breaks the bonds)
 "When water boils, the heat breaks the bonds between H and O." In a study in Germany this was the most common wrong idea about boiling in grades 11 to 13 [@schmidt2009]. One reason is the word *bond*. Many books also use it for the hold between molecules, so the pupil hears "bonds break" and thinks of the lines in the drawing.
 
-Two facts speak against it. The lid gets wet (@fig:gec-lid). And the price is 21 times too high (@ex:gec-boil-or-break).
+Two facts speak against it. The lid gets wet (@fig:gec-lid). And the price is 21 times too high (@sec:gec-two-prices).
 :::
 
 ## Strong inside says nothing about between {#sec:gec-strong-inside}

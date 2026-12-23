@@ -81,7 +81,7 @@ Fluorine, $\ce{F2}$, and ethane, $\ce{C2H6}$, both have 18 electrons. Fluorine b
 :::
 
 ::: misconception mis:gec-kind-of-bond (The force between molecules is a kind of covalent bond)
-In a study with drawings at least 55 of 100 students put the forces between molecules *inside* one molecule [@cooper2015]. The names invite this mistake. But no electron is shared here. Each argon atom keeps its 18 electrons. The two clouds only shift a little, and they do it together. @fig:gec-argon-valley shows how far apart the two prices are.
+In a study with drawings at least 55 of 100 students put the forces between molecules *inside* one molecule [@cooper2015]. The names invite this mistake. But no electron is shared here. Each argon atom keeps its 18 electrons. The two clouds only shift a little, and they do it together. @sec:gec-shallow-valley shows how far apart the two prices are.
 :::
 
 ::: check chk:gec-pull-for-everybody

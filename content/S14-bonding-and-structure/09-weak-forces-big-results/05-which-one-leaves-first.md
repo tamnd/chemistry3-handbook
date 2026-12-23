@@ -60,7 +60,7 @@ The cloth is wrapped once around the tip of the probe. The probe lies across an 
 **Then alcohol.**
 
 6. Tie the second, dry cloth to the probe. Write down the temperature again as minute 0.
-7. Both of you put on the glasses, and look once more: window open, no flame. The adult pours 5 mL of rubbing alcohol into its cup, closes the bottle and puts it away.
+7. Both of you put on the glasses, and read the first point of the safety box once more, aloud. Is each word of it true in this room? If so, the adult pours 5 mL of rubbing alcohol into its cup, closes the bottle and puts it away.
 8. The adult dips the cloth into the alcohol, lets it drip into the cup, lays the probe across the stand and puts a saucer on the cup with the alcohol.
 9. Read each minute for ten minutes, as before. Keep your face away from the cloth.
 10. The adult clears the table, as the safety box says.
