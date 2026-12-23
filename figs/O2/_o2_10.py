@@ -8,6 +8,7 @@ import re
 
 import numpy as np
 from _o2 import CENTRE, IN, OUT, POOR, RICH, STRUT, tint
+from _o2 import bent as _bent
 
 from chb.figlib import elements
 from chb.figlib.molecules import _write
@@ -66,6 +67,9 @@ def turned(group):
 def group(c, p, letters, side="right", colour=None):
     """A group with the atom of its bond at p. side is where the rest goes. Gives the width of the letters behind p."""
     p = np.asarray(p, float)
+    if letters == "+":
+        c.label(p, "+", pos="center")
+        return 0.25
     row = tokens(letters if side == "right" else turned(letters))
     ink = lambda s: colour or (elements.word_colour(s) if s.isalpha() and s not in ("E", "R", "C") else "ink")
     whole = sum(w for *_, w in row)
@@ -156,9 +160,9 @@ class Ring:
         self.c.circle(self[k], r, color=None, fill=tint(colour, k_tint), layer=FILL)
 
 
-def arenium(c, x, y, place, k, guest=None, b=0.62, newcomer="E", at=1, colour=None, far=1.0, four=None, plus_far=0.36):
+def arenium(c, x, y, place, k, guest=None, b=0.62, newcomer="E", at=1, colour=None, far=1.0, inside=False, plus_far=0.36):
     """One drawing (k = 0, 1, 2) of the ion with a newcomer at a place and a guest at the place `at`. k = 3 is the fourth one, where a pair of the guest
-    makes a double bond with the ring; four is then the group as it is written with its plus, and the place must be ortho or para."""
+    makes a double bond with the ring, and the place must be ortho or para. inside puts the plus of the atom `at` into the ring."""
     if k < 3:
         spot, double = ion(place)[k]
     else:
@@ -167,8 +171,10 @@ def arenium(c, x, y, place, k, guest=None, b=0.62, newcomer="E", at=1, colour=No
     r.two(place, newcomer)
     if guest:
         r.head = r.guest(at, guest, colour, far, double=k == 3)
-    if k < 3:
-        (r.plus_in if guest and spot == at else r.plus)(*((spot,) if guest and spot == at else (spot, plus_far)))
+    if k < 3 and spot == at and (guest or inside):
+        r.plus_in(spot)
+    elif k < 3:
+        r.plus(spot, plus_far)
     return r
 
 
@@ -226,5 +232,77 @@ def block(c, p, q, width, colour, head=2.6, fill=None):
     c.polygon([p + width / 2 * n, m + width / 2 * n, m + w * n, q, m - w * n, m - width / 2 * n, p - width / 2 * n], color=colour, width=0.5, fill=fill or colour)
 
 
-__all__ = ["CENTRE", "CM", "FACTOR", "GREY", "IN", "KEKULE", "OUT", "POOR", "RICH", "Ring", "SECOND", "arenium", "axes", "block", "group", "heading", "ion", "pair",
-           "panel", "plus", "same", "say", "shares", "smooth", "speed", "tag", "tint"]
+def arrow(c, p, q, top="", low="", colour="ink", width=0.8, dash="solid"):
+    """The arrow of a reaction, with words above and below its middle."""
+    c.path([p, q], color=colour, width=width, arrow="->", dash=dash)
+    x, y = (p[0] + q[0]) / 2, (p[1] + q[1]) / 2
+    if top:
+        say(c, x, y + 0.26, top)
+    if low:
+        say(c, x, y - 0.28, low)
+
+
+def line(c, *places, colour="ink", width=0.9):
+    for p, q in zip(places[:-1], places[1:], strict=True):
+        c.segment(p, q, color=colour, width=width)
+
+
+def to_letter(c, p, q, letters, colour="ink", ink=None, side="right", double=False, width=0.9):
+    """A bond from the corner p to the letters at q."""
+    p, q = np.asarray(p, float), np.asarray(q, float)
+    u = (q - p) / np.linalg.norm(q - p)
+    n = 0.04 * np.array([-u[1], u[0]]) if double else np.zeros(2)
+    for s in (1, -1) if double else (1,):
+        c.segment(p + s * n, q - 0.17 * u + s * n, color=colour, width=width)
+    group(c, q, letters, side, ink)
+
+
+def umbrella(c, r, k, colour="ink", width=0.9):
+    """The tert-butyl group as sticks at the atom k of a ring. Gives its middle atom."""
+    q = r.out(k)
+    line(c, r[k], q, colour=colour, width=width)
+    t = math.atan2(r.unit(k)[1], r.unit(k)[0])
+    for d in (-75, 0, 75):
+        a = t + math.radians(d)
+        line(c, q, q + 0.8 * r.b * np.array([math.cos(a), math.sin(a)]), colour=colour, width=width)
+    return q
+
+
+def chain(c, r, k, turn=1, ketone=False, colour="ink", width=0.9):
+    """The chain C-CH(CH3)2 at the atom k of a ring, with C=O (ketone) or CH2 at the ring."""
+    q = r.out(k)
+    m = q + r.b * r.unit(k + turn)
+    line(c, r[k], q, m, m + r.b * r.unit(k), colour=colour, width=width)
+    line(c, m, m + r.b * r.unit(k + 2 * turn), colour=colour, width=width)
+    if ketone:
+        to_letter(c, q, q + r.b * r.unit(k - turn), "O", colour, double=True, width=width)
+    return q
+
+
+def benzoyl(c, r, k, turn=1, ketone=True, colour="ink", width=0.9):
+    """A second ring at the atom k of a ring, behind C=O (ketone) or behind CH2. Gives the atom between the rings and the second ring."""
+    q = r.out(k)
+    u = r.unit(k + turn)
+    line(c, r[k], q, q + r.b * u, colour=colour, width=width)
+    o = q + 2 * r.b * u
+    second = Ring(c, *o, r.b, colour=colour, width=width)
+    if ketone:
+        to_letter(c, q, q + r.b * r.unit(k - turn), "O", colour, double=True, width=width)
+    return q, second
+
+
+def wavy(c, p, q, waves=2, high=0.06, colour=GREY):
+    """A chain that goes on from p to q."""
+    p, q = np.asarray(p, float), np.asarray(q, float)
+    u = q - p
+    n = np.array([-u[1], u[0]]) / np.linalg.norm(u)
+    c.path([p + s * u + high * math.sin(2 * math.pi * waves * s) * n for s in np.linspace(0, 1, 16 * waves + 1)], color=colour, width=1.0)
+
+
+def bent(c, p, q, rise=0.4, colour="accent", width=0.9):
+    """A curved arrow drawn by hand, for the sign of a pull or a push. The arrows of a step come from mechanisms/."""
+    _bent(c, p, q, rise, colour, False, width)
+
+
+__all__ = ["CENTRE", "CM", "FACTOR", "GREY", "IN", "KEKULE", "OUT", "POOR", "RICH", "Ring", "SECOND", "arenium", "arrow", "axes", "bent", "benzoyl", "block",
+           "chain", "group", "heading", "ion", "line", "pair", "panel", "plus", "same", "say", "shares", "smooth", "speed", "tag", "tint", "to_letter", "umbrella", "wavy"]

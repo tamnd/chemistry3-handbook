@@ -5,7 +5,7 @@ from _o2_10 import CENTRE, arenium, ion, panel, same, say, tint
 
 from chb.figlib import FULL, figure
 
-H = 3.55
+H = 3.6
 B = 0.55
 
 
@@ -14,7 +14,7 @@ B = 0.55
 def nine(c):
     page(c, FULL, H)
     for i, (name, place) in enumerate((("ortho", 2), ("meta", 3), ("para", 4))):
-        y = 7.35 - 3.0 * i
+        y = 7.6 - 3.03 * i
         say(c, 0.1, y, r"\textit{" + name + "}", pos="right")
         for k in range(3):
             x = 3.2 + 3.95 * k

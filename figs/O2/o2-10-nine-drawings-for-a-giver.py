@@ -5,8 +5,8 @@ from _o2_10 import CENTRE, POOR, arenium, ion, pair, panel, plus, same, say, tin
 
 from chb.figlib import FULL, figure
 
-H = 3.55
-B = 0.55
+H = 3.6
+B = 0.53
 
 
 @figure("o2-10-nine-drawings-for-a-giver", size=(FULL, H), aspect="auto", kind="structure",
@@ -14,17 +14,17 @@ B = 0.55
 def giver(c):
     page(c, FULL, H)
     for i, (name, place) in enumerate((("ortho", 2), ("meta", 3), ("para", 4))):
-        y = 7.35 - 3.0 * i
+        y = 7.5 - 3.03 * i
         say(c, 0.05, y, r"\textit{" + name + "}", pos="right")
         order = [0, 1, 2] if name == "meta" else sorted(range(3), key=lambda k, p=place: ion(p)[k][0] == 1) + [3]
         for n, k in enumerate(order):
             x = 2.45 + 3.05 * n
             if k == 3:
-                panel(c, x - 1.05, y - 1.38, x + 1.65, y + 1.4, CENTRE, tint(CENTRE, 0.92), 1.2)
-            r = arenium(c, x, y - 0.12, place, k, "OCH3", B, colour=None, four=True)
+                panel(c, x - 1.05, y - 1.38, x + 1.65, y + 1.52, CENTRE, tint(CENTRE, 0.92), 1.2)
+            r = arenium(c, x, y - 0.14, place, k, "OCH3", B, colour=None)
             pair(c, r.head, 180)
             if k == 3:
-                plus(c, r.head + (-0.02, 0.32), POOR)
+                plus(c, r.head + (0.0, 0.3), POOR)
             else:
                 pair(c, r.head, 90)
             if n:

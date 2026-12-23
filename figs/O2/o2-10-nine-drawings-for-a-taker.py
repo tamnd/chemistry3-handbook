@@ -1,11 +1,11 @@
 """O2, Chapter 10, fig:dir-taker. Methyl benzoate and a newcomer E: the plus beside the poor carbon atom of C=O at ortho and para, and never at meta."""
 
-from _o2 import OUT, cross, page
-from _o2_10 import POOR, arenium, group, ion, panel, same, say, tint
+from _o2 import cross, page
+from _o2_10 import OUT, POOR, arenium, group, ion, panel, same, say, tint
 
 from chb.figlib import FULL, figure
 
-H = 3.55
+H = 3.6
 B = 0.52
 
 
@@ -14,7 +14,7 @@ B = 0.52
 def taker(c):
     page(c, FULL, H)
     for i, (name, place) in enumerate((("ortho", 2), ("meta", 3), ("para", 4))):
-        y = 7.35 - 3.0 * i
+        y = 7.55 - 3.03 * i
         say(c, 0.1, y, r"\textit{" + name + "}", pos="right")
         for k in range(3):
             x = 3.0 + 3.95 * k
@@ -22,7 +22,7 @@ def taker(c):
             if bad:
                 panel(c, x - 1.4, y - 1.4, x + 1.75, y + 1.42, OUT, tint(OUT, 0.92), 1.2)
                 cross(c, x + 1.45, y - 1.1)
-            r = arenium(c, x, y - 0.3, place, k, None, B)
+            r = arenium(c, x, y - 0.26, place, k, None, B, inside=True)
             top = r.out(1, 0.95)
             c.segment(r[1], top, color="ink", width=0.9)
             for s in (-0.04, 0.04):
@@ -31,7 +31,5 @@ def taker(c):
             c.segment(top, top + (0.33, 0.19), color="ink", width=0.9)
             group(c, top + (0.5, 0.29), "OCH3", "right")
             c.label(top + (0.33, -0.1), r"\delta+", pos="center", color=POOR)
-            if bad:
-                r.plus_in(1)
             if k:
-                same(c, x - 1.95, y - 0.3)
+                same(c, x - 1.95, y - 0.26)

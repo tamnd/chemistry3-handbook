@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o2-10-arenium-three-drawings from figs/O2/o2-10-arenium-three-drawings.py, function three; fig:dir-three-drawings -->
-<metadata id="m3-figure">{"name": "o2-10-arenium-three-drawings", "source": "figs/O2/o2-10-arenium-three-drawings.py", "function": "three", "labels": ["fig:dir-three-drawings"], "sha256": "63fbd82415729f9ae4db6d31c9f7128c395dfc1776488e728565fec36298f35a", "kind": "structure", "alt": "Three drawings of one ion with double-headed arrows between them. The carbon atom 1 at the top holds E and H. In the first drawing the plus is on carbon atom 2 with double bonds from 3 to 4 and from 5 to 6, in the second on 4, in the third on 6."}</metadata>
+<metadata id="m3-figure">{"name": "o2-10-arenium-three-drawings", "source": "figs/O2/o2-10-arenium-three-drawings.py", "function": "three", "labels": ["fig:dir-three-drawings"], "sha256": "215fada02ec26b9fc774b144dde29b72de14a24e77500dd8462d60b701bdbf29", "kind": "structure", "alt": "Three drawings of one ion with double-headed arrows between them. The carbon atom 1 at the top holds E and H. In the first drawing the plus is on carbon atom 2 with double bonds from 3 to 4 and from 5 to 6, in the second on 4, in the third on 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
