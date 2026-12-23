@@ -3,7 +3,7 @@ title: Oxygen and Sulfur
 ---
 
 ::: figure fig:sul-opening {fig=i1-10-opening-one-tube width=1}
-One closed tube of sulfur at four temperatures, each time a moment after it was turned upside down. Drawn from measured viscosities [@theilig1982]. The tube is a thought: nobody turned it for this page.
+One closed tube of sulfur at four temperatures, each time half a minute after it was turned upside down. Drawn from measured viscosities [@theilig1982]. The tube is a thought: nobody turned it for this page.
 :::
 
 In a laboratory with a hood, a chemist looks at a closed tube of sulfur. At 120 °C the yellow powder has become a yellow liquid, and it runs down the glass nearly as oil does. At 188 °C the same liquid is orange. You turn the tube upside down in your mind. The liquid hangs in the upper end, and the gas climbs up into it by about a tenth of a millimetre in a second. Then the chemist heats on. At 315 °C the sulfur is red and runs again.

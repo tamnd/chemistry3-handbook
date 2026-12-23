@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.29pt" height="183.67pt" viewBox="0 0 360.29 183.67">
 <!-- figure i1-10-check-hold-the-tube from figs/I1/i1-10-opening.py, function check; fig:sul-check-tube -->
-<metadata id="m3-figure">{"name": "i1-10-check-hold-the-tube", "source": "figs/I1/i1-10-opening.py", "function": "check", "labels": ["fig:sul-check-tube"], "sha256": "86ca600753f49c4280818c129324a1d223d4e8530dad916b45c99bcd328f87a5", "kind": "drawing", "alt": "Four closed tubes with the letters A to D, one minute after they were turned over. A: an orange liquid in the upper end, and the gas has climbed 8 millimetres up into it. B: a yellow liquid at the bottom. C: a red liquid at the bottom. D: an orange liquid in the upper end, and the gas has climbed 16 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "i1-10-check-hold-the-tube", "source": "figs/I1/i1-10-opening.py", "function": "check", "labels": ["fig:sul-check-tube"], "sha256": "aee719e3ddd540c5be776c04164bdaa9dfc3611ff933986beaa927189293a25c", "kind": "drawing", "alt": "Four closed tubes with the letters A to D, one minute after they were turned over. A: an orange liquid in the upper end, and the gas has climbed 8 millimetres up into it. B: a yellow liquid at the bottom. C: a red liquid at the bottom. D: an orange liquid in the upper end, and the gas has climbed 16 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

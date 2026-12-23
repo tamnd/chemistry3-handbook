@@ -22,7 +22,7 @@ inputs:
     start: 20
 readout:
   - key: d
-    label: {en: "Between the first marked atom and its marked neighbour, or the last in the row", vi: "Khoảng cách từ nguyên tử đánh dấu đầu tiên đến nguyên tử đánh dấu bên cạnh, hoặc đến nguyên tử cuối dãy"}
+    label: {en: "Distance: two marked neighbours, or the two ends of the row", vi: "Khoảng cách: hai nguyên tử đánh dấu cạnh nhau, hoặc hai đầu của dãy"}
     unit: "pm"
     digits: 1
 say:

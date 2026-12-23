@@ -27,7 +27,7 @@ readout:
     digits: 0
 say:
   real:
-    en: "Here the molecule stands when it is free, as a gas. All four atoms never lie in one plane."
+    en: "Here the molecule stands when it is free, as a gas. Its four atoms do not lie in one plane."
     vi: "Phân tử tự do, ở thể khí, có hình dạng này. Bốn nguyên tử không cùng nằm trên một mặt phẳng."
   shut:
     en: "The book is nearly shut. The two hydrogen atoms are as near to each other as they can be. The free molecule is not like this."

@@ -1,4 +1,4 @@
-"""I1, Chapter 10, the opening and Section 2: tubes of liquid sulfur a moment after they were turned upside down."""
+"""I1, Chapter 10, the opening and Section 2: tubes of sulfur half a minute or a minute after they were turned upside down."""
 
 import math
 
@@ -38,15 +38,15 @@ def hanging(c, x, y, colour, thick, up, length=4.2, r=0.42):
 
 @figure("i1-10-opening-one-tube", size=(FULL, 2.75), kind="drawing",
         alt="Four closed glass tubes in a row, each marked as just turned over. At 20 degrees Celsius a yellow powder has fallen to the lower end. At "
-            "120 a thin yellow liquid lies at the bottom. At 188 a thick orange liquid still hangs in the upper end. At 315 a red liquid lies at the bottom, "
-            "with a last thin stream from above.")
+            "120 a thin yellow liquid lies at the bottom. At 188 a thick orange liquid still hangs in the upper end. At 315 a red liquid "
+            "lies at the bottom.")
 def opening(c):
     page(c, FULL, 2.75)
     rows = ((1.75, "20", "solid", YELLOW, ()), (5.05, "120", "runs", YELLOW, ((0, 1.7, 1),)),
-            (8.35, "188", "creeps", ORANGE, ()), (11.65, "315", "runs", RED, ((0, 1.35, 1), (1.3, 3.75, 0.16), (3.55, 4.2, 1))))
+            (8.35, "188", "creeps", ORANGE, ()), (11.65, "315", "runs", RED, ((0, 1.7, 1),)))
     for x, t, words, colour, liquid in rows:
         if words == "creeps":
-            hanging(c, x, 1.35, colour, 1.7, 0.3)
+            hanging(c, x, 1.35, colour, 1.7, 30 * SLOW * 0.42 / 5)      # half a minute
         tube(c, x, 1.35, liquid=liquid, colour=colour)
         turned(c, x, 5.95)
         c.label((x, 0.95), rf"{t}\,^\circ\mathrm{{C}}", pos="center", gap=0, size="normalsize")
