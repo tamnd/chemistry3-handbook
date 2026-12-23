@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 2
 readout:
-  - key: yes
+  - key: people
     label: {en: "People of 20 who say smoother", vi: "Số người trong 20 người nói mịn hơn"}
     digits: 0
   - key: share
@@ -43,14 +43,14 @@ say:
 # interval is the one of Wilson with 95 percent confidence; for 205 of 400 it is 46 to 56, near the rule of thumb 51 plus or minus 5.
 checks:
   - in: {test: 1}
-    out: {yes: 11, share: 55, all: 55.0, low: 34.20820083075997, high: 74.18049791429071, say: first}
+    out: {people: 11, share: 55, all: 55.0, low: 34.20820083075997, high: 74.18049791429071, say: first}
   - in: {test: 2}
-    out: {yes: 15, share: 75, all: 65.0, low: 49.50559699353738, high: 77.86566682895086, say: lucky}
+    out: {people: 15, share: 75, all: 65.0, low: 49.50559699353738, high: 77.86566682895086, say: lucky}
   - in: {test: 3}
-    out: {yes: 7, share: 35, all: 55.0, low: 42.4917145489815, high: 66.90654614623918, say: unlucky}
+    out: {people: 7, share: 35, all: 55.0, low: 42.4917145489815, high: 66.90654614623918, say: unlucky}
   - in: {test: 8}
-    out: {yes: 11, share: 55, all: 50.625, low: 42.954717125099286, high: 58.26597407908818, say: plain}
+    out: {people: 11, share: 55, all: 50.625, low: 42.954717125099286, high: 58.26597407908818, say: plain}
   - in: {test: 14}
-    out: {yes: 13, share: 65, all: 50.714285714285715, low: 44.88835138708591, high: 56.520885313947346, say: lucky}
+    out: {people: 13, share: 65, all: 50.714285714285715, low: 44.88835138708591, high: 56.520885313947346, say: lucky}
   - in: {test: 20}
-    out: {yes: 12, share: 60, all: 51.25, low: 46.3629805456242, high: 56.11323785287659, say: end}
+    out: {people: 12, share: 60, all: 51.25, low: 46.3629805456242, high: 56.11323785287659, say: end}

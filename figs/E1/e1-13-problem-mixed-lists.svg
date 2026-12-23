@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
-<!-- figure e1-13-problem-mixed-lists from figs/E1/e1-13-problem-mixed-lists.py, function lists; no label -->
-<metadata id="m3-figure">{"name": "e1-13-problem-mixed-lists", "source": "figs/E1/e1-13-problem-mixed-lists.py", "function": "lists", "labels": [], "sha256": "a5ceb816c6647c8d7e01ebc6ef306c727e7c84223c2a90b9cd383ffa27a74f7b", "kind": "drawing", "alt": "Three packs called A, B and C. A: anionic surfactants 5 percent or over but less than 15 percent, perfume, Limonene, preservative. B: Aqua, Glycerin, Cetearyl Alcohol, Urea, Parfum, Phenoxyethanol, Citral. C: water, onions 31 percent, wheat flour, cream from milk, salt, yeast extract, celery seed, pepper, with wheat, milk and celery in bold."}</metadata>
+<!-- figure e1-13-problem-mixed-lists from figs/E1/e1-13-problem-mixed-lists.py, function lists; fig:cla-exr-lists -->
+<metadata id="m3-figure">{"name": "e1-13-problem-mixed-lists", "source": "figs/E1/e1-13-problem-mixed-lists.py", "function": "lists", "labels": ["fig:cla-exr-lists"], "sha256": "a5ceb816c6647c8d7e01ebc6ef306c727e7c84223c2a90b9cd383ffa27a74f7b", "kind": "drawing", "alt": "Three packs called A, B and C. A: anionic surfactants 5 percent or over but less than 15 percent, perfume, Limonene, preservative. B: Aqua, Glycerin, Cetearyl Alcohol, Urea, Parfum, Phenoxyethanol, Citral. C: water, onions 31 percent, wheat flour, cream from milk, salt, yeast extract, celery seed, pepper, with wheat, milk and celery in bold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

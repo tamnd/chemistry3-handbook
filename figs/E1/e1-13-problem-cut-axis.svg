@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.45pt" height="154.87pt" viewBox="0 0 294.45 154.87">
-<!-- figure e1-13-problem-cut-axis from figs/E1/e1-13-problem-cut-axis.py, function bars; no label -->
-<metadata id="m3-figure">{"name": "e1-13-problem-cut-axis", "source": "figs/E1/e1-13-problem-cut-axis.py", "function": "bars", "labels": [], "sha256": "b337226467c2cd73bfc4554a75ff3503d011a37ec9ef206d6a75df622eb7fc18", "kind": "graph", "alt": "Four bars on an axis from 86 to 94: A 88, B 90, C 91 and ours 93. The bar called ours is coloured and is 3.5 times as high as the bar of A."}</metadata>
+<!-- figure e1-13-problem-cut-axis from figs/E1/e1-13-problem-cut-axis.py, function bars; fig:cla-exr-cut-axis -->
+<metadata id="m3-figure">{"name": "e1-13-problem-cut-axis", "source": "figs/E1/e1-13-problem-cut-axis.py", "function": "bars", "labels": ["fig:cla-exr-cut-axis"], "sha256": "b337226467c2cd73bfc4554a75ff3503d011a37ec9ef206d6a75df622eb7fc18", "kind": "graph", "alt": "Four bars on an axis from 86 to 94: A 88, B 90, C 91 and ours 93. The bar called ours is coloured and is 3.5 times as high as the bar of A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

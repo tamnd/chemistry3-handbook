@@ -19,7 +19,7 @@ chbFigure("twenty-people-again", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var yes = TESTS[v.test - 1], all = sum(v.test), l = wilson(all, 20 * v.test);
-      return { yes: yes, share: 5 * yes, all: 5 * all / v.test, low: l[0], high: l[1],
+      return { people: yes, share: 5 * yes, all: 5 * all / v.test, low: l[0], high: l[1],
                say: v.test === 20 ? "end" : yes >= 13 ? "lucky" : yes <= 7 ? "unlucky" : v.test === 1 ? "first" : "plain" };
     },
     draw: function (v, m, t) {
@@ -46,9 +46,9 @@ chbFigure("twenty-people-again", (function () {
       }
       if (v.test > 1) out.push('<polyline points="' + line.join(" ") + '" fill="none" stroke-width="2.2" style="' + ink("stroke", OCHRE) + '"/>');
       out.push('<text class="lab" x="39" y="' + (FLOOR + 17) + '" text-anchor="end">' + words[0] + "</text>");
-      out.push('<text class="lab" x="44" y="' + (FLOOR + 44) + '">' + words[2] + ": " + m.yes + " / 20</text>");
+      out.push('<text class="lab" x="44" y="' + (FLOOR + 44) + '">' + words[2] + ": " + m.people + " / 20</text>");
       for (k = 0; k < 20; k++) {
-        x = 53 + 17.4 * k; y = FLOOR + 66; on = k < m.yes;
+        x = 53 + 17.4 * k; y = FLOOR + 66; on = k < m.people;
         out.push('<circle cx="' + x + '" cy="' + y + '" r="7.6" stroke-width="1.2" style="' + (on ? ink("fill", TEAL, 45) : "fill:none") + ";" + ink("stroke", on ? TEAL : INK) + '"/>');
         out.push('<path d="' + (on ? "M" + (x - 3.6) + " " + (y + 1.5) + "Q" + x + " " + (y + 6.5) + " " + (x + 3.6) + " " + (y + 1.5)
                                    : "M" + (x - 3.4) + " " + (y + 3) + "H" + (x + 3.4)) + '" fill="none" stroke-width="1.2" style="' + ink("stroke", INK) + '"/>');

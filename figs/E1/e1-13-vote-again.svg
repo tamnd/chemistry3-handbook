@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure e1-13-vote-again from figs/E1/e1-13-vote-again.py, function packs; no label -->
-<metadata id="m3-figure">{"name": "e1-13-vote-again", "source": "figs/E1/e1-13-vote-again.py", "function": "packs", "labels": [], "sha256": "fc85405407205fd6e20d3079b5da0c7ec501dc785856433ff90b637740cdcba4", "kind": "drawing", "alt": "The three packs of the first page: chemical-free, 100 percent natural, clinically tested. Under each stand a short verdict and five empty stars. The verdicts are: false for each pack; says where from, not how safe; tested how, and what came out?"}</metadata>
+<!-- figure e1-13-vote-again from figs/E1/e1-13-vote-again.py, function packs; fig:cla-vote-again -->
+<metadata id="m3-figure">{"name": "e1-13-vote-again", "source": "figs/E1/e1-13-vote-again.py", "function": "packs", "labels": ["fig:cla-vote-again"], "sha256": "fc85405407205fd6e20d3079b5da0c7ec501dc785856433ff90b637740cdcba4", "kind": "drawing", "alt": "The three packs of the first page: chemical-free, 100 percent natural, clinically tested. Under each stand a short verdict and five empty stars. The verdicts are: false for each pack; says where from, not how safe; tested how, and what came out?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

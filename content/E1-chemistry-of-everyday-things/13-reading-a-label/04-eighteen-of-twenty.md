@@ -26,7 +26,7 @@ You are not one of the twenty. You would like to know what share of *all* people
 *Does that make sense?* Ten times the people gave a stretch that is about a third as long. The upper end stays under 100 percent, because two people said no.
 :::
 
-So the pack could also say: "Somewhere between 7 and nearly 10 of 10 people would say this." That is still a good result. It is less exact than it sounds.
+So the pack could also say: "Somewhere between 7 and nearly 10 of 10 people would say this." That is still a good result. It is less exact than it sounds. @fig:cla-interval-by-people shows what more people would change.
 
 ::: figure fig:cla-interval-by-people {fig=e1-13-interval-by-people width=1}
 Four tests with the same result, 90 percent. The dot is the result, and the bar is the interval with 95 percent confidence. Below each bar is what the rule of thumb gives.
@@ -54,7 +54,7 @@ Here is the trap. A maker who does ten such tests gets 13 or more at least once 
 
 18 of 20 is far more than a coin would give. In a throw of twenty coins it comes once in about 5000 throws. So the twenty did feel something. Was it the cream?
 
-Each cream has water and fat in it, and these can make skin feel smoother without anything new. Or winter ended in the third week. And a person who got a free pot and a friendly question often finds something nice to say. To take all this away, you need a second group.
+Each cream has water and fat in it, and these can make skin feel smoother without anything new. Or winter ended in the third week. And a person who got a free pot and a friendly question often finds something nice to say. To take all this away, you need a second group. It is one of the things that are missing in @fig:cla-who-was-not-asked.
 
 ::: figure fig:cla-who-was-not-asked {fig=e1-13-who-was-not-asked width=1}
 Two invented groups. Both used a cream for four weeks, and only one cream had the new substance X in it. Nobody knew who had which.
@@ -66,7 +66,7 @@ Chemists know this second group well. A *blank* is a sample that goes through al
 
 ## Better than what? {#sec:cla-better-than-what}
 
-"Now with more shine!" Under it stand two bars, and the new one is more than twice as high as the old one. Look at the axis before you look at the bars.
+"Now with more shine!" Under it stand two bars, and the new one is more than twice as high as the old one. In @fig:cla-better-than-what look at the axis before you look at the bars.
 
 ::: figure fig:cla-better-than-what {fig=e1-13-better-than-what width=1}
 The same two invented numbers twice, 62 and 65. On the left the axis begins at 60. On the right it begins at 0.

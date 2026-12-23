@@ -10,7 +10,7 @@ The **ingredient list** of a product has the names of the substances and mixture
 
 "On purpose" is a part of the rule. A trace that came along with a raw material is no ingredient, and it does not stand in the list [@eucosmetics2026].
 
-::: law law:cla-order (The order of the list) {lean="none: a rule of the law of the European Union, and not a mathematical statement"}
+::: law law:cla-order (The order of the list) {evidence=lab:cla-three-labels lean="none: a rule of the law of the European Union, and not a mathematical statement"}
 The ingredients of a cosmetic stand in falling order of their mass, as they were weighed in. Below 1 percent the order is free, but these ingredients come after all those above 1 percent. Only colours may stand in any order at the end, however much of them there is [@eucosmetics2026].
 :::
 

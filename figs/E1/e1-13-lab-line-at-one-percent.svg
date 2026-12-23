@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.04pt" height="243.97pt" viewBox="0 0 372.04 243.97">
-<!-- figure e1-13-lab-line-at-one-percent from figs/E1/e1-13-lab-line-at-one-percent.py, function label; no label -->
-<metadata id="m3-figure">{"name": "e1-13-lab-line-at-one-percent", "source": "figs/E1/e1-13-lab-line-at-one-percent.py", "function": "label", "labels": [], "sha256": "bdc0dd9ee32aabe837980910daf6bd453ce5bea20ba01cb9c24f5f56617733c5", "kind": "drawing", "alt": "The back of an invented shampoo with 14 names, one in each line, and a job beside twelve of them. A dashed red line is drawn over Phenoxyethanol, the seventh name. A note says: the clue, at most 1 percent of this one. The names under the line are at most 1 percent too, and six stand over it."}</metadata>
+<!-- figure e1-13-lab-line-at-one-percent from figs/E1/e1-13-lab-line-at-one-percent.py, function label; fig:cla-lab-line -->
+<metadata id="m3-figure">{"name": "e1-13-lab-line-at-one-percent", "source": "figs/E1/e1-13-lab-line-at-one-percent.py", "function": "label", "labels": ["fig:cla-lab-line"], "sha256": "bdc0dd9ee32aabe837980910daf6bd453ce5bea20ba01cb9c24f5f56617733c5", "kind": "drawing", "alt": "The back of an invented shampoo with 14 names, one in each line, and a job beside twelve of them. A dashed red line is drawn over Phenoxyethanol, the seventh name. A note says: the clue, at most 1 percent of this one. The names under the line are at most 1 percent too, and six stand over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

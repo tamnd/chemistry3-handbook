@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure e1-13-summary-back-front-dose from figs/E1/e1-13-summary-back-front-dose.py, function idea; no label -->
-<metadata id="m3-figure">{"name": "e1-13-summary-back-front-dose", "source": "figs/E1/e1-13-summary-back-front-dose.py", "function": "idea", "labels": [], "sha256": "f7833fbf9fc87adba5c22a2c9b379d2adb375f9a5331e646130773803585a8b5", "kind": "map", "alt": "A map. From a pack three arrows go to the back, the front and the use at home. The back leads to: most comes first, down to 1 percent. The front leads to: a claim becomes a question with four parts, and then to: how many people, and a second group. The use leads to: hazard, can it; and to: risk, how much and how likely."}</metadata>
+<!-- figure e1-13-summary-back-front-dose from figs/E1/e1-13-summary-back-front-dose.py, function idea; fig:cla-summary -->
+<metadata id="m3-figure">{"name": "e1-13-summary-back-front-dose", "source": "figs/E1/e1-13-summary-back-front-dose.py", "function": "idea", "labels": ["fig:cla-summary"], "sha256": "f7833fbf9fc87adba5c22a2c9b379d2adb375f9a5331e646130773803585a8b5", "kind": "map", "alt": "A map. From a pack three arrows go to the back, the front and the use at home. The back leads to: most comes first, down to 1 percent. The front leads to: a claim becomes a question with four parts, and then to: how many people, and a second group. The use leads to: hazard, can it; and to: risk, how much and how likely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

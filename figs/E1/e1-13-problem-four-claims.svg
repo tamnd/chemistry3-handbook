@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
-<!-- figure e1-13-problem-four-claims from figs/E1/e1-13-problem-four-claims.py, function claims; no label -->
-<metadata id="m3-figure">{"name": "e1-13-problem-four-claims", "source": "figs/E1/e1-13-problem-four-claims.py", "function": "claims", "labels": [], "sha256": "f433dec4c427887f45c02e88e662b89ecb43123d99940a438bc7735f83dfe33e", "kind": "drawing", "alt": "Four packs. A soap says with 5 percent olive oil. A cream says for a new you. A toothpaste says 9 of 10 users are happy. A shower gel says free from gluten."}</metadata>
+<!-- figure e1-13-problem-four-claims from figs/E1/e1-13-problem-four-claims.py, function claims; fig:cla-exr-claims -->
+<metadata id="m3-figure">{"name": "e1-13-problem-four-claims", "source": "figs/E1/e1-13-problem-four-claims.py", "function": "claims", "labels": ["fig:cla-exr-claims"], "sha256": "f433dec4c427887f45c02e88e662b89ecb43123d99940a438bc7735f83dfe33e", "kind": "drawing", "alt": "Four packs. A soap says with 5 percent olive oil. A cream says for a new you. A toothpaste says 9 of 10 users are happy. A shower gel says free from gluten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

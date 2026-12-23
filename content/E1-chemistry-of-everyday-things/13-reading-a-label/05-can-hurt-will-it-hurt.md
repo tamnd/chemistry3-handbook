@@ -2,7 +2,7 @@
 title: Can it hurt, will it hurt?
 ---
 
-A lion lives in the zoo of your town. Is it dangerous? A child says "yes, look at the teeth". The keeper says "no, look at the cage". They are both right, and they have answered two questions.
+A lion lives in the zoo of your town. Is it dangerous? A child says "yes, look at the teeth". The keeper says "no, look at the cage". They are both right, and they have answered two questions (@fig:cla-lion-and-cage).
 
 ::: figure fig:cla-lion-and-cage {fig=e1-13-lion-and-cage width=1}
 The same lion twice. What it can do is the same in both pictures. How likely it is that it does it is not.
@@ -24,7 +24,7 @@ A sign names a kind of harm and gives no mark for it (@sec:lbl-not-a-grade). Two
 
 ## Two words, or none {#sec:cla-signal-words}
 
-Beside the signs can stand one of two words. *Danger* is the stronger one, and *Warning* is the weaker one. A label with "Danger" does not have "Warning" as well [@clp2026, Article 20].
+Beside the signs can stand one of two words. *Danger* is the stronger one, and *Warning* is the weaker one. A label with "Danger" does not have "Warning" as well [@clp2026, Article 20]. In @fig:cla-signal-words the two stand beside the case without a word.
 
 ::: figure fig:cla-signal-words {fig=e1-13-signal-words width=1}
 Three invented cleaners for one house: one with "Danger", one with "Warning", and one with no signal word.
@@ -36,7 +36,7 @@ What about "eco" and "mild" beside a red sign? For products with hazards the law
 
 ## A strong sign and a small risk {#sec:cla-strong-and-small}
 
-Now put the two questions together, for two bottles in one bathroom.
+Now put the two questions together, for two bottles in one bathroom (@fig:cla-strong-sign-small-risk).
 
 ::: figure fig:cla-strong-sign-small-risk {fig=e1-13-strong-sign-small-risk width=1}
 Two invented bottles. On the left a strong cleaner in its first bottle, closed and in a locked cupboard. On the right a mild one without a lid, on the edge of the bath, where a small child is.
@@ -76,7 +76,7 @@ A cup of filter coffee of 200 mL has about 90 mg of caffeine. What part of the a
 *Does that make sense?* The same cup in a smaller body is more. This is why the amounts are given for each kilogram.
 :::
 
-This works in the other direction too. Can water be too much?
+This works in the other direction too. Can water be too much? @fig:cla-water-and-air-too has two things that nobody can live without.
 
 ::: figure fig:cla-water-and-air-too {fig=e1-13-water-and-air-too width=1}
 Two things that nobody can live without, each in three amounts. There is no number on purpose.
@@ -88,7 +88,7 @@ There is a mistake on each side. The first one is "natural, so I can take as muc
 
 ## No sign does not mean safe {#sec:cla-no-sign}
 
-Look at the back of a shampoo or a lipstick. There is no red sign. Is there nothing in it that could irritate an eye?
+Look at the back of a shampoo or a lipstick. There is no red sign. Is there nothing in it that could irritate an eye? @fig:cla-no-sign puts two bottles side by side.
 
 ::: figure fig:cla-no-sign {fig=e1-13-no-sign-does-not-mean-safe width=1}
 Two invented bottles with nearly the same washing substance, under two laws. The left one shows signs, and the right one has the full list and a warning in words.
@@ -113,7 +113,7 @@ A cleaner for the home in the United States has a signal word from a list of thr
 Two small drawings on cosmetics are about time, and people mix them up (@fig:cla-date-and-open-jar).
 
 ::: figure fig:cla-date-and-open-jar {fig=e1-13-date-and-open-jar width=1}
-An hourglass or the words "best used before" stand with a date. The open jar stands with a number of months, and its clock starts when you open the pack.
+An hourglass or the words "best used before the end of" stand with a date. The open jar says how many months, and its clock starts when you open the pack.
 :::
 
 A cosmetic that keeps for 30 months or less has a date. One that keeps longer needs no date. It has the open jar with, for example, "12 M": twelve months after opening [@eucosmetics2026]. The jar cannot know when you opened it. A pen can. Many people write the month on the bottom of the pack.

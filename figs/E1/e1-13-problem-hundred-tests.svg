@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure e1-13-problem-hundred-tests from figs/E1/e1-13-problem-hundred-tests.py, function chart; no label -->
-<metadata id="m3-figure">{"name": "e1-13-problem-hundred-tests", "source": "figs/E1/e1-13-problem-hundred-tests.py", "function": "chart", "labels": [], "sha256": "62a5241cea47ba8ef8e0120d1a261c792523c377de9434045e7a2a20bf3ca8e1", "kind": "graph", "alt": "A bar chart of a hundred tests with twenty people each. The bars from 4 to 15 people who say yes have the heights 1, 2, 5, 7, 12, 15, 18, 18, 8, 8, 5, 1."}</metadata>
+<!-- figure e1-13-problem-hundred-tests from figs/E1/e1-13-problem-hundred-tests.py, function chart; fig:cla-exr-hundred -->
+<metadata id="m3-figure">{"name": "e1-13-problem-hundred-tests", "source": "figs/E1/e1-13-problem-hundred-tests.py", "function": "chart", "labels": ["fig:cla-exr-hundred"], "sha256": "62a5241cea47ba8ef8e0120d1a261c792523c377de9434045e7a2a20bf3ca8e1", "kind": "graph", "alt": "A bar chart of a hundred tests with twenty people each. The bars from 4 to 15 people who say yes have the heights 1, 2, 5, 7, 12, 15, 18, 18, 8, 8, 5, 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

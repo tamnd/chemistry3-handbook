@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.88pt" height="252.87pt" viewBox="0 0 369.88 252.87">
-<!-- figure e1-13-your-three-packs from figs/E1/e1-13-your-three-packs.py, function form; no label -->
-<metadata id="m3-figure">{"name": "e1-13-your-three-packs", "source": "figs/E1/e1-13-your-three-packs.py", "function": "form", "labels": [], "sha256": "4604deffd258f9e5afd923b619c43e7f39335bfa5c424660bc05c17a09b6ee20", "kind": "graph", "alt": "An empty form with three columns: pack 1, pack 2 and pack 3. The rows are: what is it, names in the list, the line is at name, eight names with jobs, one claim, as a question. At the foot of each column is a small square: from left to right how likely, from bottom to top what it can do."}</metadata>
+<!-- figure e1-13-your-three-packs from figs/E1/e1-13-your-three-packs.py, function form; fig:cla-your-three-packs -->
+<metadata id="m3-figure">{"name": "e1-13-your-three-packs", "source": "figs/E1/e1-13-your-three-packs.py", "function": "form", "labels": ["fig:cla-your-three-packs"], "sha256": "4604deffd258f9e5afd923b619c43e7f39335bfa5c424660bc05c17a09b6ee20", "kind": "graph", "alt": "An empty form with three columns: pack 1, pack 2 and pack 3. The rows are: what is it, names in the list, the line is at name, eight names with jobs, one claim, as a question. At the foot of each column is a small square: from left to right how likely, from bottom to top what it can do."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

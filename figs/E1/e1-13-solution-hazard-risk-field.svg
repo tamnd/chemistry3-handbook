@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
-<!-- figure e1-13-solution-hazard-risk-field from figs/E1/e1-13-solution-hazard-risk-field.py, function field; no label -->
-<metadata id="m3-figure">{"name": "e1-13-solution-hazard-risk-field", "source": "figs/E1/e1-13-solution-hazard-risk-field.py", "function": "field", "labels": [], "sha256": "c86ff2bcd7377378e62f0dd933d2d138d02a61c4f1a9e3aca6a95a7255d54979", "kind": "graph", "alt": "A field with two axes without numbers: from left to right how likely, from bottom to top what it can do. Spray A by the flame and spray B in the cool lie at the same height, B at the left and A at the right. Drain cleaner locked away is highest and at the left. A bathroom cleaner without a lid is in the middle and at the right. Dish liquid is low, and a glass of water is lowest."}</metadata>
+<!-- figure e1-13-solution-hazard-risk-field from figs/E1/e1-13-solution-hazard-risk-field.py, function field; fig:cla-sol-field -->
+<metadata id="m3-figure">{"name": "e1-13-solution-hazard-risk-field", "source": "figs/E1/e1-13-solution-hazard-risk-field.py", "function": "field", "labels": ["fig:cla-sol-field"], "sha256": "c86ff2bcd7377378e62f0dd933d2d138d02a61c4f1a9e3aca6a95a7255d54979", "kind": "graph", "alt": "A field with two axes without numbers: from left to right how likely, from bottom to top what it can do. Spray A by the flame and spray B in the cool lie at the same height, B at the left and A at the right. Drain cleaner locked away is highest and at the left. A bathroom cleaner without a lid is in the middle and at the right. Dish liquid is low, and a glass of water is lowest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
