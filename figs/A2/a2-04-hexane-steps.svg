@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="227.07pt" viewBox="0 0 378.1 227.07">
 <!-- figure a2-04-hexane-steps from figs/A2/a2-04-hexane-steps.py, function steps; fig:frg-hexane-steps -->
-<metadata id="m3-figure">{"name": "a2-04-hexane-steps", "source": "figs/A2/a2-04-hexane-steps.py", "function": "steps", "labels": ["fig:frg-hexane-steps"], "sha256": "8e0a800fbad937036a4c72aff2ca80cfe163ec2bcf42c555b5fb5052cae57196", "kind": "spectrum", "alt": "Above, the chain of hexane in six boxes along the mass axis, each as wide as its mass. Dashed lines go from the bonds down to the measured bars of the pieces at 29, 43, 57 and 71, which are in colour. The bars between them, as 41, 42 and 56, are grey. The bar at 57 is the tallest, the one at 71 is a stump, and the molecular ion stands at 86."}</metadata>
+<metadata id="m3-figure">{"name": "a2-04-hexane-steps", "source": "figs/A2/a2-04-hexane-steps.py", "function": "steps", "labels": ["fig:frg-hexane-steps"], "sha256": "e3beea63951432b47915332c818251c481799ecf6ffb893d168511205aea5987", "kind": "spectrum", "alt": "Above, the chain of hexane in six boxes along the mass axis, each as wide as its mass. Dashed lines go from the bonds down to the measured bars of the pieces at 29, 43, 57 and 71, which are in colour. The bars between them, as 41, 42 and 56, are grey. The bar at 57 is the tallest, the one at 71 is a stump, and the molecular ion stands at 86."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -160,7 +160,6 @@
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 11.25 -189.9 L 370.04 -189.9 " transform="matrix(0.996, 0, 0, -0.996, -1.419, 2.547)"/>
-<path fill="#b45309" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 15.28 -94.79 L 18.28 -94.79 L 18.28 -85.04 L 15.28 -85.04 Z M 15.28 -94.79 " transform="matrix(0.996, 0, 0, -0.996, -1.419, 2.547)"/>
 <path fill="none" stroke-width="2.391" stroke="#6b7280" stroke-miterlimit="10" d="M 118.97 -189.9 L 118.97 -166.59 " transform="matrix(0.996, 0, 0, -0.996, -1.419, 2.547)"/>
 <path fill="none" stroke-width="2.391" stroke="#6b7280" stroke-miterlimit="10" d="M 123 -189.9 L 123 -184.37 " transform="matrix(0.996, 0, 0, -0.996, -1.419, 2.547)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 127.02 -189.9 L 127.02 -154.4 " transform="matrix(0.996, 0, 0, -0.996, -1.419, 2.547)"/>

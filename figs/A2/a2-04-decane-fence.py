@@ -10,7 +10,7 @@ from _a2_04 import FULL, GREY, ION, LOST, figure, mass, page, record, tex, words
 def fence(c):
     page(c, FULL, 2.9)
     peaks = record("DECANE", 5)
-    s = mass(c, (0.3, 13.1, 1.1, 5.7), (), 20, 150, range(20, 151, 10))
+    s = mass(c, (0.3, 13.1, 1.1, 5.7), (), 20, 150, range(20, 151, 10), mark=False)
     high = {}
     for m, h in peaks:
         n = round(m)

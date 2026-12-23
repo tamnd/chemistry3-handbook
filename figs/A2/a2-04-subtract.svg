@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="227.07pt" viewBox="0 0 378.1 227.07">
 <!-- figure a2-04-subtract from figs/A2/a2-04-subtract.py, function subtract; fig:frg-subtract -->
-<metadata id="m3-figure">{"name": "a2-04-subtract", "source": "figs/A2/a2-04-subtract.py", "function": "subtract", "labels": ["fig:frg-subtract"], "sha256": "9716ef8576acb04d35a42764dc70ae31b5bd444c14cc2e47e95eedac4dfe1b1a", "kind": "spectrum", "alt": "The measured mass spectrum of hexane with bars from 27 to 86. Above it four arrows start at 86, the molecular ion, and go to the left: 15, a methyl group, to 71; 29, an ethyl group, to 57; 43, a propyl group, to 43; and 57, a butyl group, to 29."}</metadata>
+<metadata id="m3-figure">{"name": "a2-04-subtract", "source": "figs/A2/a2-04-subtract.py", "function": "subtract", "labels": ["fig:frg-subtract"], "sha256": "a41ded7ee478f8895f75539d262cb7eb4908d127b54be4727a7f583926b8fdff", "kind": "spectrum", "alt": "The measured mass spectrum of hexane with bars from 27 to 86. Above it four arrows start at 86, the molecular ion, and go to the left: 15, a methyl group, to 71; 29, an ethyl group, to 57; 43, a propyl group, to 43; and 57, a butyl group, to 29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,7 +106,6 @@
 </g>
 </defs>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 15.39 -189.9 L 364.48 -189.9 " transform="matrix(0.996, 0, 0, -0.996, -1.419, 2.547)"/>
-<path fill="#b45309" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 19.45 -105.59 L 22.45 -105.59 L 22.45 -95.87 L 19.45 -95.87 Z M 19.45 -105.59 " transform="matrix(0.996, 0, 0, -0.996, -1.419, 2.547)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 49.46 -189.9 L 49.46 -168.97 " transform="matrix(0.996, 0, 0, -0.996, -1.419, 2.547)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 54.34 -189.9 L 54.34 -184.93 " transform="matrix(0.996, 0, 0, -0.996, -1.419, 2.547)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 59.22 -189.9 L 59.22 -158.06 " transform="matrix(0.996, 0, 0, -0.996, -1.419, 2.547)"/>

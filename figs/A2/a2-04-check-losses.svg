@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure a2-04-check-losses from figs/A2/a2-04-check-losses.py, function losses; fig:frg-check-losses -->
-<metadata id="m3-figure">{"name": "a2-04-check-losses", "source": "figs/A2/a2-04-check-losses.py", "function": "losses", "labels": ["fig:frg-check-losses"], "sha256": "3a1ab2dea56bdce2d64ca3124e80794d73c6c8ef2579d5c79852f66183f01020", "kind": "spectrum", "alt": "The formula of methyl butanoate, and below it five bars: 43 with 100, 59 with 26, 71 with 55, 74 with 77 and 87 with 19. At 102 a dashed line marks the place of the molecular ion, which is not in the list."}</metadata>
+<metadata id="m3-figure">{"name": "a2-04-check-losses", "source": "figs/A2/a2-04-check-losses.py", "function": "losses", "labels": ["fig:frg-check-losses"], "sha256": "02f1023e75f5b7f41232fdec6b27ff9b930ac18a148cfbd284c7635f2f3c40b4", "kind": "spectrum", "alt": "The formula of methyl butanoate, and below it five bars: 43 with 100, 59 with 26, 71 with 55, 74 with 77 and 87 with 19. At 102 a dashed line marks the place of the molecular ion, which is not in the list."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,7 +103,6 @@
 </g>
 </defs>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 11.34 -151.77 L 368.51 -151.77 " transform="matrix(0.996, 0, 0, -0.996, 3.092, 2.551)"/>
-<path fill="#b45309" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 15.48 -59.07 L 18.54 -59.07 L 18.54 -48.87 L 15.48 -48.87 Z M 15.48 -59.07 " transform="matrix(0.996, 0, 0, -0.996, 3.092, 2.551)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 46.06 -151.77 L 46.06 -48.3 " transform="matrix(0.996, 0, 0, -0.996, 3.092, 2.551)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 125.44 -151.77 L 125.44 -124.87 " transform="matrix(0.996, 0, 0, -0.996, 3.092, 2.551)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 184.96 -151.77 L 184.96 -94.85 " transform="matrix(0.996, 0, 0, -0.996, 3.092, 2.551)"/>

@@ -24,7 +24,7 @@ chbFigure("break-slider", (function () {
       PEAKS.forEach(function (p) {
         var lit = p[0] === m.left || p[0] === m.right, y = BASE - TALL * p[1] / 100;
         out.push(line(x(p[0]), BASE, x(p[0]), y, "stroke-width:" + (lit ? 5 : 3.4) + ";" + (lit ? ink("stroke", ION) : "stroke:#6B7280;stroke-opacity:0.6")));
-        if (lit) out.push(word(x(p[0]), y - 7, p[0] + " (" + p[1] + ")", ION));
+        if (lit) out.push(word(x(p[0]) + (p[0] === 43 ? 26 : 0), p[0] === 43 ? y + 4 : y - 7, p[0] + " (" + p[1] + ")", ION));
       });
       if (m.left === 15 || m.right === 15) out.push(line(x(15), BASE, x(15), BASE - 34, "stroke:#6B7280;stroke-width:1.4;stroke-dasharray:3 3"), word(x(15), BASE - 40, "15 ?"));
       out.push(line(x(0), BASE, x(92), BASE, "stroke:var(--ink, #1a1a1a);stroke-width:1.2"));

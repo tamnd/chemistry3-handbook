@@ -10,7 +10,7 @@ THREE = (("1,1-dichloroethene", "1-1-dichloroethene", "1_1_DICHLOROETHENE"),
 @figure("a2-04-three-dichloroethenes", size=(FULL, 3.5), aspect="auto", kind="spectrum",
         alt="Three mass spectra, one under another, of 1,1-dichloroethene, (Z)-1,2-dichloroethene and (E)-1,2-dichloroethene. Each has its "
             "tallest bar at 61 with a third of it at 63, a group at 96, 98 and 100 and a small bar at 26. Only the heights at 96 and 98 "
-            "differ a little: 60, 80 and 70 at 96.")
+            "differ a little: 60, 80 and 71 at 96.")
 def three(c):
     page(c, FULL, 3.5)
     for k, (name, file, data) in enumerate(THREE):

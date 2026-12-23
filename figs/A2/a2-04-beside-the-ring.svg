@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure a2-04-beside-the-ring from figs/A2/a2-04-beside-the-ring.py, function ring; fig:frg-beside-the-ring -->
-<metadata id="m3-figure">{"name": "a2-04-beside-the-ring", "source": "figs/A2/a2-04-beside-the-ring.py", "function": "ring", "labels": ["fig:frg-beside-the-ring"], "sha256": "c7541fd832d5b0988b4b6593f59090909310689d752332dda7959ad995464df9", "kind": "spectrum", "alt": "The measured mass spectrum of toluene: 91 with 100, 92 with 56, 65 with 11 and small bars below. An empty place is marked at 77. Above stand toluene and, after the loss of one hydrogen atom, two drawings of the ion at 91 with the sign for resonance between them: the charge on the CH2 group, and the charge on the ring beside it."}</metadata>
+<metadata id="m3-figure">{"name": "a2-04-beside-the-ring", "source": "figs/A2/a2-04-beside-the-ring.py", "function": "ring", "labels": ["fig:frg-beside-the-ring"], "sha256": "f8278f0d0141e3f61e3ef655085b06ace3ed66868fb8060f428f61f3ebb50adf", "kind": "spectrum", "alt": "The measured mass spectrum of toluene: 91 with 100, 92 with 56, 65 with 11 and small bars below. An empty place is marked at 77. Above stand toluene and, after the loss of one hydrogen atom, two drawings of the ion at 91 with the sign for resonance between them: the charge on the CH2 group, and the charge on the ring beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -100,7 +100,6 @@
 </g>
 </defs>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 8.5 -202.17 L 371.34 -202.17 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="#b45309" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 12.64 -129.32 L 15.7 -129.32 L 15.7 -119.11 L 12.64 -119.11 Z M 12.64 -129.32 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 36.99 -202.17 L 36.99 -197.21 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 105.02 -202.17 L 105.02 -198.46 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 173.06 -202.17 L 173.06 -197.12 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>

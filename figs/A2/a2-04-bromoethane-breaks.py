@@ -10,7 +10,7 @@ from _a2_04 import FULL, GREY, LOST, figure, mass, page, record, tex, words
 def bromo(c):
     page(c, FULL, 2.9)
     peaks = record("BROMOETHANE", 4)
-    s = mass(c, (0.3, 13.1, 1.1, 5.0), peaks, 20, 116, range(20, 117, 10))
+    s = mass(c, (0.3, 13.1, 1.1, 5.0), peaks, 20, 116, range(20, 117, 10), mark=False)
     high = {round(m): h / 100 for m, h in peaks}
     for a, b in ((79, 81), (93, 95), (108, 110)):
         y = s.y(max(high[a], high[b])) + 0.2

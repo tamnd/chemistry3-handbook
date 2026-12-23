@@ -12,7 +12,7 @@ CUTS = {29: "C2H5", 43: "C3H7", 57: "C4H9", 71: "C5H11"}
 def steps(c):
     page(c, FULL, 3.2)
     peaks = record("N_HEXANE", 4)
-    s = mass(c, (0.25, 13.2, 1.1, 5.0), (), 0, 90, range(0, 91, 10))
+    s = mass(c, (0.25, 13.2, 1.1, 5.0), (), 0, 90, range(0, 91, 10), mark=False)
     for m, h in peaks:
         s.bar(m, h / 100, ION if round(m) in CUTS else "ink" if round(m) == 86 else GREY, width=2.4)
     high = {round(m): h / 100 for m, h in peaks}

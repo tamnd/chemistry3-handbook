@@ -49,7 +49,7 @@ Toluene, three views. You see two tall sticks. In the instrument an ion loses a 
 
 Why does the ethyl group get the charge more often than bromine?
 
-Compare what the charge costs. To pull an electron from a free ethyl radical takes 8.12 eV. To pull one from a bromine atom takes 11.81 eV [@linstrom2026]. All the rest is the same in both ways: the same ion at the beginning, the same bond broken, the same atoms at the end. So the way to $\ce{C2H5+}$ is cheaper by the difference, 3.70 eV or 357 kJ/mol. That is about the energy of a whole bond.
+Compare what the charge costs. To pull an electron from a free ethyl radical takes 8.12 eV. To pull one from a bromine atom takes 11.81 eV [@linstrom2026]. All the rest is the same in both ways: the same ion at the beginning, the same bond broken, the same atoms at the end. So the way to $\ce{C2H5+}$ is cheaper by the difference, 3.69 eV or 356 kJ/mol. That is about the energy of a whole bond.
 
 | Piece | Energy to make its ion, eV | Mass of the ion |
 | --- | --- | --- |
@@ -102,7 +102,7 @@ So we expect the tall peaks where a break is *cheap*. Either the bond is weak, a
 1. Which ions can form, and at which whole numbers would you find them?
 2. For each break, which of the two do you expect to be taller? Use the table.
 3. The record that we use begins at mass 19. Which of your ions can you not see in it?
-4. The record has 29.0032 (100), 44.0262 (94) and 43.0185 (52). Which ion is which?
+4. The record has 29.0032 (100), 44.0262 (95) and 43.0185 (52). Which ion is which?
 :::
 
 ::: figure fig:frg-check-which-ion {fig=a2-04-check-which-ion width=1}

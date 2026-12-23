@@ -9,7 +9,7 @@ from _a2_04 import FULL, figure, mass, page, put, record
 def chloro(c):
     page(c, FULL, 2.7)
     peaks = record("CHLOROETHANE", 5)
-    s = mass(c, (0.3, 13.1, 1.25, 5.8), peaks, 22, 70, range(25, 71, 5))
+    s = mass(c, (0.3, 13.1, 1.25, 5.8), peaks, 22, 70, range(25, 71, 5), mark=False)
     for m, h in peaks:
         n = round(m)
         s.name(m, h / 100, str(n), dx={27: -0.15, 29: 0.15, 63: -0.1}.get(n, 0))

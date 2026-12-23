@@ -11,7 +11,7 @@ GAPS = ((71, "CH3"), (57, "C2H5"), (43, "C3H7"), (29, "C4H9"))
 def subtract(c):
     page(c, FULL, 3.2)
     peaks = record("N_HEXANE", 5)
-    s = mass(c, (0.4, 13.0, 1.1, 4.6), peaks, 20, 92, (20, 30, 40, 50, 60, 70, 80, 90))
+    s = mass(c, (0.4, 13.0, 1.1, 4.6), peaks, 20, 92, (20, 30, 40, 50, 60, 70, 80, 90), mark=False)
     high = {round(m): h / 100 for m, h in peaks}
     for m, dx in ((29, 0), (43, 0), (57, 0), (71, 0), (86, 0)):
         s.name(m, high[m], str(m), dx=dx)

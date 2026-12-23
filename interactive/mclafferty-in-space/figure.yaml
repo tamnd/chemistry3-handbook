@@ -23,7 +23,7 @@ inputs:
     start: 12
 readout:
   - key: oh
-    label: {en: "From the oxygen atom to the hydrogen atom, in this model", vi: "Từ nguyên tử oxi đến nguyên tử hiđro, trong mô hình này"}
+    label: {en: "From the oxygen atom to the hydrogen atom, in this model", vi: "Từ nguyên tử oxygen đến nguyên tử hydrogen, trong mô hình này"}
     unit: "pm"
     digits: 0
   - key: mass
@@ -33,13 +33,13 @@ readout:
 say:
   before:
     en: "Oxygen, carbon 1, 2, 3 and 4 and one hydrogen atom stand in a ring. The ring is bent like a chair and not flat."
-    vi: "Oxi, cacbon 1, 2, 3, 4 và một nguyên tử hiđro đứng thành vòng. Vòng gấp như chiếc ghế chứ không phẳng."
+    vi: "Oxygen, carbon 1, 2, 3, 4 và một nguyên tử hydrogen đứng thành vòng. Vòng gấp như chiếc ghế chứ không phẳng."
   jump:
     en: "The hydrogen atom sits on the oxygen atom now. Nothing has left, so the mass is the same and no peak shows this step."
-    vi: "Nguyên tử hiđro giờ nằm trên nguyên tử oxi. Chưa có gì rời đi, nên khối lượng vẫn thế và không đỉnh nào cho thấy bước này."
+    vi: "Nguyên tử hydrogen giờ nằm trên nguyên tử oxygen. Chưa có gì rời đi, nên khối lượng vẫn thế và không đỉnh nào cho thấy bước này."
   apart:
     en: "The bond between carbon 2 and 3 is open. Ethene leaves with 28, and the ion at 44 stays."
-    vi: "Liên kết giữa cacbon 2 và 3 đã đứt. Eten rời đi với 28, và ion ở 44 ở lại."
+    vi: "Liên kết giữa carbon 2 và 3 đã đứt. Ethene rời đi với 28, và ion ở 44 ở lại."
 # By hand: the places of O and H in figure.js are 1.93, 0.48 and 0.32 apart, and the root of 3.7249 + 0.2304 + 0.1024 is 2.0145. The bond O-H is set to 97 pm.
 checks:
   - in: {step: 0, turn: 0, tilt: 12}

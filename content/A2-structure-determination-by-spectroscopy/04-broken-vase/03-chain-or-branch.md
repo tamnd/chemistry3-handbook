@@ -47,6 +47,8 @@ So the fence says "a chain", and its smooth fall to the right says "no branch". 
 
 *Read the result.* Both tall peaks come from cuts *at the branch*. There the charge finds the best place.
 
+*And 42?* It has 89 and is the second tallest bar. It is even, so it is not one cut: $72 - 42 = 30$, and ethane, $\ce{C2H6}$, left as a whole molecule. A tall 41 (84) stands beside it, which is 43 without two hydrogen atoms. Both can be explained, but they do not say where the branch is.
+
 *Check with the rule of Stevenson.* The cut between carbon 2 and 3 has two sides, $\ce{(CH3)2CH}$ with 7.37 eV and $\ce{C2H5}$ with 8.12 eV. The first is cheaper, so 43 should be taller than 29. It is, 100 against 29.
 :::
 

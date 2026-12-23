@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.47pt" viewBox="0 0 378.1 205.47">
 <!-- figure a2-04-decane-fence from figs/A2/a2-04-decane-fence.py, function fence; fig:frg-decane-fence -->
-<metadata id="m3-figure">{"name": "a2-04-decane-fence", "source": "figs/A2/a2-04-decane-fence.py", "function": "fence", "labels": ["fig:frg-decane-fence"], "sha256": "881dd3406e5e500cbda3c6fe336d413b3497e14e8da201c249b6186adea96a7c", "kind": "spectrum", "alt": "The measured mass spectrum of decane. The coloured bars stand at 29, 43, 57, 71, 85, 99 and 113, each 14 from the next, with heights 16, 100, 90, 50, 26, 11 and 6. At 127 a dashed empty place marks the missing picket. The molecular ion at 142 has 11. Grey bars stand between the pickets."}</metadata>
+<metadata id="m3-figure">{"name": "a2-04-decane-fence", "source": "figs/A2/a2-04-decane-fence.py", "function": "fence", "labels": ["fig:frg-decane-fence"], "sha256": "a8f986d2e6ce0dfbbfff100b22ce1a0e04c9f5970fc507f50540ec6bddade7d3", "kind": "spectrum", "alt": "The measured mass spectrum of decane. The coloured bars stand at 29, 43, 57, 71, 85, 99 and 113, each 14 from the next, with heights 16, 100, 90, 50, 26, 11 and 6. At 127 a dashed empty place marks the missing picket. The molecular ion at 142 has 11. Grey bars stand between the pickets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,7 +103,6 @@
 </g>
 </defs>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 12.64 -168.41 L 367.26 -168.41 " transform="matrix(0.997, 0, 0, -0.997, -1.707, 2.55)"/>
-<path fill="#b45309" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 16.67 -54.99 L 19.67 -54.99 L 19.67 -45.3 L 16.67 -45.3 Z M 16.67 -54.99 " transform="matrix(0.997, 0, 0, -0.997, -1.707, 2.55)"/>
 <path fill="none" stroke-width="2.391" stroke="#6b7280" stroke-miterlimit="10" d="M 31.8 -168.41 L 31.8 -150.38 " transform="matrix(0.997, 0, 0, -0.997, -1.707, 2.55)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 37.28 -168.41 L 37.28 -148.11 " transform="matrix(0.997, 0, 0, -0.997, -1.707, 2.55)"/>
 <path fill="none" stroke-width="2.391" stroke="#6b7280" stroke-miterlimit="10" d="M 64.52 -168.41 L 64.52 -134.45 " transform="matrix(0.997, 0, 0, -0.997, -1.707, 2.55)"/>

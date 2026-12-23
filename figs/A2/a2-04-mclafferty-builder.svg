@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure a2-04-mclafferty-builder from figs/A2/a2-04-mclafferty-builder.py, function builder; fig:frg-builder -->
-<metadata id="m3-figure">{"name": "a2-04-mclafferty-builder", "source": "figs/A2/a2-04-mclafferty-builder.py", "function": "builder", "labels": ["fig:frg-builder"], "sha256": "c900ca51648dce1caf720740bc962909b9a45d15571e421a034ef4fde79aff24", "kind": "structure", "alt": "Four rows, each with a formula, a dashed cut between carbon 2 and carbon 3, the ion that stays and the alkene that leaves. Hexanal: 44 stays and C4H8 leaves. Hexan-2-one: 58 stays and C3H6 leaves. Methyl butanoate: 74 stays and C2H4 leaves. 2-Methylbutanal: 58 stays and C2H4 leaves."}</metadata>
+<metadata id="m3-figure">{"name": "a2-04-mclafferty-builder", "source": "figs/A2/a2-04-mclafferty-builder.py", "function": "builder", "labels": ["fig:frg-builder"], "sha256": "8aa5b6c531f7a66eafcb3762c57ee26c75c934e917bf74d6575fd782f9aa28c5", "kind": "structure", "alt": "Four rows, each with a formula, a dashed cut between carbon 2 and carbon 3, the ion that stays and the alkene that leaves. Hexanal: 44 stays and C4H8 leaves. Hexan-2-one: 58 stays and C3H6 leaves. Methyl butanoate: 74 stays and C2H4 leaves. 2-Methylbutanal: 58 stays and C2H4 leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -153,13 +153,13 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 184.43 -176.63 L 197.27 -169.23 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
 <path fill="none" stroke-width="1.295" stroke="#be123c" stroke-dasharray="1.494 0.996" stroke-miterlimit="10" d="M 141.34 -164.02 L 129.43 -184.65 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
 <path fill="none" stroke-width="0.598" stroke="#c9ced6" stroke-miterlimit="10" d="M 2.83 -135.78 L 377.01 -135.78 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 171.04 -208.26 L 161.15 -202.56 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 169.6 -210.79 L 159.7 -205.06 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 160.44 -203.82 L 145.7 -212.32 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 145.7 -212.32 L 130.99 -203.82 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 145.7 -212.32 L 145.7 -229.32 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 145.7 -229.32 L 160.44 -237.83 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
-<path fill="none" stroke-width="1.295" stroke="#be123c" stroke-dasharray="1.494 0.996" stroke-miterlimit="10" d="M 133.8 -220.82 L 157.61 -220.82 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 170.28 -212.29 L 160.9 -206.85 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 168.89 -214.7 L 159.48 -209.28 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 160.19 -208.06 L 145.96 -216.29 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 145.96 -216.29 L 131.73 -208.06 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 145.96 -216.29 L 145.96 -232.73 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 145.96 -232.73 L 160.19 -240.95 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
+<path fill="none" stroke-width="1.295" stroke="#be123c" stroke-dasharray="1.494 0.996" stroke-miterlimit="10" d="M 134.05 -224.51 L 157.86 -224.51 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
 <path fill="none" stroke-width="0.598" stroke="#c9ced6" stroke-miterlimit="10" d="M 2.83 -192.48 L 377.01 -192.48 " transform="matrix(0.997, 0, 0, -0.997, 3.071, 2.552)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="28.92" y="17.166"/>
@@ -455,19 +455,19 @@
 <use xlink:href="#glyph-0-18" x="75.994" y="224.804"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-21" x="174.492" y="217.027"/>
+<use xlink:href="#glyph-0-21" x="173.757" y="220.982"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="160.889" y="200.227"/>
+<use xlink:href="#glyph-0-12" x="160.635" y="204.464"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="152.809" y="220.143"/>
+<use xlink:href="#glyph-0-22" x="153.064" y="224.098"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-23" x="139.589" y="237.094"/>
+<use xlink:href="#glyph-0-23" x="139.842" y="240.483"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="167.499" y="245.568"/>
+<use xlink:href="#glyph-0-13" x="167.245" y="248.676"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-24" x="244.005" y="224.804"/>

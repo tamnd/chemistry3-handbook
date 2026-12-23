@@ -9,7 +9,7 @@ from _a2_04 import FULL, GREY, SINGLE, figure, mass, page, put, words
 def losses(c):
     page(c, FULL, 2.6)
     peaks = SINGLE["methyl butanoate"]
-    s = mass(c, (0.4, 13.0, 1.25, 4.9), peaks, 36, 108, range(40, 109, 10), names={m: f"{m} ({h})" for m, h in peaks if m not in (71, 74)})
+    s = mass(c, (0.4, 13.0, 1.25, 4.9), peaks, 36, 108, range(40, 109, 10), names={m: f"{m} ({h})" for m, h in peaks if m not in (71, 74)}, mark=False)
     s.name(71, 0.55, "71 (55)", dx=-0.35)
     s.name(74, 0.77, "74 (77)", dx=0.1)
     s.bar(102, 0.75, colour=GREY, width=1.2, dash="densely dashed")

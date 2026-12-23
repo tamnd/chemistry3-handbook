@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.47pt" viewBox="0 0 378.1 205.47">
 <!-- figure a2-04-bromoethane-breaks from figs/A2/a2-04-bromoethane-breaks.py, function bromo; fig:frg-bromoethane -->
-<metadata id="m3-figure">{"name": "a2-04-bromoethane-breaks", "source": "figs/A2/a2-04-bromoethane-breaks.py", "function": "bromo", "labels": ["fig:frg-bromoethane"], "sha256": "0bd1a85e8af6b00b8a6584443088d7ef3103ca5352bd4fb888bfa6cf8bbf8d40", "kind": "spectrum", "alt": "The measured mass spectrum of bromoethane. Pairs of bars stand at 108 and 110, at 93 and 95 and at 79 and 81, each pair under one bracket. A single tall bar stands at 29 without a partner at 31. An arrow from 108 to 29 says that 79, a bromine atom, left, and a short arrow from 108 to 93 says that 15, a methyl group, left."}</metadata>
+<metadata id="m3-figure">{"name": "a2-04-bromoethane-breaks", "source": "figs/A2/a2-04-bromoethane-breaks.py", "function": "bromo", "labels": ["fig:frg-bromoethane"], "sha256": "f23c476815fd07d49b0bebf3f64a67f1bed97247c5f36b425b7f27b8b19a1ffb", "kind": "spectrum", "alt": "The measured mass spectrum of bromoethane. Pairs of bars stand at 108 and 110, at 93 and 95 and at 79 and 81, each pair under one bracket. A single tall bar stands at 29 without a partner at 31. An arrow from 108 to 29 says that 79, a bromine atom, left, and a short arrow from 108 to 93 says that 15, a methyl group, left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -133,7 +133,6 @@
 </g>
 </defs>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 12.64 -168.41 L 367.26 -168.41 " transform="matrix(0.997, 0, 0, -0.997, -1.707, 2.55)"/>
-<path fill="#b45309" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 16.67 -73.82 L 19.67 -73.82 L 19.67 -64.12 L 16.67 -64.12 Z M 16.67 -73.82 " transform="matrix(0.997, 0, 0, -0.997, -1.707, 2.55)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 34.84 -168.41 L 34.84 -146.58 " transform="matrix(0.997, 0, 0, -0.997, -1.707, 2.55)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 38.58 -168.41 L 38.58 -103.35 " transform="matrix(0.997, 0, 0, -0.997, -1.707, 2.55)"/>
 <path fill="none" stroke-width="2.391" stroke="#b45309" stroke-miterlimit="10" d="M 42.29 -168.41 L 42.29 -154.46 " transform="matrix(0.997, 0, 0, -0.997, -1.707, 2.55)"/>

@@ -3,6 +3,7 @@
 from _a2_04 import FULL, GREY, ION, cross, figure, hook, mass, page, record, tex, words
 
 STORY = {39: "C3H3", 51: "C4H3", 63: "C5H3", 65: "C5H5", 89: "C7H5", 91: "C7H7", 92: "C7H8", 93: "C7H8 ?"}
+PLACES = (0.6, 1.5, 2.4, 2.95, 3.5, 4.55, 5.5, 6.04)  # of the words, so that no line crosses another one
 THREE = {91: "base peak", 92: "whole", 65: "a ring"}
 
 
@@ -13,14 +14,14 @@ def wrong(c):
     page(c, FULL, 2.9)
     peaks = [(m, h) for m, h in record("TOLUENE", 3)]
     c.segment((6.73, 0.3), (6.73, 7.1), color="light", width=0.6)
-    for x0, all_of_them in ((0.25, True), (7.0, False)):
+    for x0, all_of_them in ((0.15, True), (7.0, False)):
         s = mass(c, (x0, x0 + 6.1, 1.1, 4.4), (), 34, 98, range(40, 98, 10), mark=False)
         high = {round(m): h / 100 for m, h in peaks}
         for n, h in high.items():
             s.bar(n, h, "ink" if all_of_them else ION if n in THREE else GREY, width=2.2)
         if all_of_them:
             for k, (n, f) in enumerate(STORY.items()):
-                x, y = x0 + 0.45 + 0.74 * k, 5.35 + 0.55 * (k % 2)
+                x, y = x0 + PLACES[k], 5.35 + 0.55 * (k in (1, 3, 6))
                 c.segment((s.x(n), s.y(high.get(n, 0)) + 0.05), (x, y - 0.25), color=GREY, width=0.5)
                 words(c, x, y, tex(f, "+" if "?" not in f else ""))
             cross(c, x0 + 0.3, 6.8, 0.19)

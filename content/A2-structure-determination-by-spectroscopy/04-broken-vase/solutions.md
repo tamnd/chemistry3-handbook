@@ -144,7 +144,7 @@ Butan-2-ol is still here. The other three have no way to a tall 45.
 1. Butan-1-ol and 2-methylpropan-1-ol have $\ce{CH2-OH}$ with one group $\ce{C3H7}$ on it. When it leaves, 31 stays. Butan-2-ol has $\ce{CH3}$ and $\ce{C2H5}$. When $\ce{C2H5}$ leaves, 45 stays, and when $\ce{CH3}$ leaves, 59. 2-Methylpropan-2-ol has three $\ce{CH3}$ groups. When one leaves, 59 stays.
 2. Butan-1-ol: expected 31, excluded because the base peak is 45. Butan-2-ol: expected 45 and 59, still here. 2-Methylpropan-1-ol: expected 31 and 43, excluded for the same reason. 2-Methylpropan-2-ol: expected 59, excluded because 45 is five times as tall as 59, and no cut beside its oxygen gives 45.
 3. Nothing. The two hands have the same bonds and the same pieces (@sec:frg-xylenes).
-4. No. An alcohol breaks so easily beside its oxygen atom that the molecular ion is small or missing in all four.
+4. No. An alcohol breaks so easily beside its oxygen atom that the molecular ion is small or missing. In the WebBook it has 14 in 2-methylpropan-1-ol, about 1 in butan-1-ol, less than 1 in butan-2-ol, and 2-methylpropan-2-ol has none [@linstrom2026]. All four are small beside a base peak of 100, and none of them can carry a verdict.
 :::
 
 ## An evening each
@@ -175,9 +175,9 @@ About 5 of 100. The simple model predicts 0.5 of 100 for decane, and that is fiv
 
 ::: solution exr:frg-whole
 1. Many guess 23, because the bar has 23. But 23 is a part of the tallest bar and not of all bars.
-2. The heights add up to 458, and with the small ones to about 473. Whole molecules stand at 86 and, with one carbon-13 atom, at 87: 24. $24/473 = 0.051$, so 5 of 100.
+2. The heights add up to 459, and with the small ones to about 474. Whole molecules stand at 86 and, with one carbon-13 atom, at 87: 25. $25/474 = 0.053$, so 5 of 100.
 3. Smaller. The ions at 15 and at 1 are not counted, and they are all pieces. A few whole ions may also break or get lost on the way, and we cannot see that.
-4. Hexane has five C-C bonds, so $p^5 = 0.051$ and $p = 0.55$. Decane has nine: $0.55^9 = 0.0046$. So 0.5 of 100.
+4. Hexane has five C-C bonds, so $p^5 = 0.053$ and $p = 0.556$. Decane has nine: $0.556^9 = 0.0051$. So 0.5 of 100.
 5. In the model each new bond is one more danger, and it does not matter how many others there are. In the ion the extra energy is shared by all atoms. In a longer chain each bond gets less of it. So decane breaks more often than hexane, but not as often as the model says. The bonds are not independent.
 :::
 
@@ -193,8 +193,8 @@ All three have 1, 1, 1, 1, 2, 2, 3, 4. With seven carbon atoms it is 2,2-dimethy
 1. 3,3-Dimethylheptane: the four $\ce{CH3}$ groups give 1, 1, 1, 1. The cut between carbon 2 and 3 gives 2, and along the long side come 4, 3 and 2. 3,4-Dimethylheptane: again four ones, then 2, 4, 3 and 2. 4-Ethyl-2-methylhexane: four ones, two $\ce{C2H5}$ groups with 2 and 2, then 3 and 4.
 2. Both have the list 1, 1, 1, 1, 2, 3. In 2,2-dimethylpentane the cut between carbon 2 and 3 gives 3. In 2,3-dimethylpentane the cut between the same two gives 3 as well. A computer that went through all nine shapes of $\ce{C7H16}$ found no other pair.
 3. A piece with one carbon atom has one neighbour only, so it was an end. In an alkane each end is a $\ce{CH3}$ group.
-4. 3,3-Dimethylheptane has $\ce{CH3}$, $\ce{CH3}$, $\ce{C2H5}$ and $\ce{C4H9}$ on one carbon atom. The largest one leaves more easily, so we expect a tall loss of 57, and 71 stays. In 3,4-dimethylheptane the two branches are neighbours. The cut between them gives 57 and 71, and there are also losses of 29 and 43. 4-Ethyl-2-methylhexane can lose 29, 57 and, at its other branch, 43 and 15. We have no measured spectrum of the three, so these are expectations and nothing more.
-5. No. 71 fits all three. A tall 71 with hardly anything at 85 would fit the first one best. For the rest a carbon spectrum is the better witness, because it counts the different kinds of carbon atoms (Chapter 6).
+4. 3,3-Dimethylheptane has $\ce{CH3}$, $\ce{CH3}$, $\ce{C2H5}$ and $\ce{C4H9}$ on one carbon atom. The largest one leaves more easily: $\ce{C4H9}$ (57) leaves, and we expect a tall ion at 71. When $\ce{C2H5}$ (29) leaves, the ion stands at 99. In 3,4-dimethylheptane the two branches are neighbours. The cut between them has $\ce{C4H9}$ on one side and $\ce{C5H11}$ on the other, so ions at 57 and 71 are possible. When $\ce{C3H7}$ (43) leaves from carbon 4, the ion stands at 85, and when $\ce{C2H5}$ leaves from carbon 3, at 99. In 4-ethyl-2-methylhexane carbon 4 carries two $\ce{C2H5}$ groups and a $\ce{C4H9}$ group. $\ce{C4H9}$ (57) leaves, ion at 71, or $\ce{C2H5}$, ion at 99. At the other branch, carbon 2, the heavy piece $\ce{C6H13}$ (85) leaves, and $\ce{(CH3)2CH+}$ stands at 43. We have no measured spectrum of the three, so these are expectations and nothing more.
+5. No. An ion at 71 can come from all three, and one at 99 as well. A tall 85 would speak for 3,4-dimethylheptane, because only there one cut at a branch gives it. But 43 and 57 appear in nearly all alkanes, and a missing 85 is a weak clue. So no peak is sure. For the rest a carbon spectrum is the better witness, because it counts the different kinds of carbon atoms (Chapter 6).
 :::
 
 ::: hint exr:frg-ester-or-not
@@ -225,7 +225,7 @@ The report is silent about its base peak. Propylbenzene explains it, with a loss
 1. The mass and the formula. $\ce{C9H12}$ has 120, and four rings and double bonds fit a ring of benzene.
 2. The base peak, 91. 1,3,5-Trimethylbenzene has C-H bonds, bonds between ring and $\ce{CH3}$, and the ring. One cut gives 119, 105 or nothing that leaves. For 91 a piece of 29 must go, and no piece of 29 hangs on this molecule. In its own spectrum in the WebBook 105 is the base peak, and 91 has 8.
 3. Propylbenzene, $\ce{C6H5-CH2-CH2-CH3}$. The bond beside the bond to the ring breaks, $\ce{C2H5}$ leaves, and the benzyl ion stays.
-4. $120 - 92 = 28$, ethene. A hydrogen atom from the end of the chain jumps to the ring, to the carbon atom beside the chain. Count the atoms: hydrogen, three of the chain and two of the ring are six. Then the chain breaks as in a McLafferty rearrangement. This jump is known for rings with a longer chain [@wikipediamassinterpretation2026]. With three carbon atoms the chain can barely reach, and the peak stays small.
+4. $120 - 92 = 28$, ethene. A hydrogen atom from the end of the chain jumps to the ring, to the carbon atom beside the chain. Count the atoms: hydrogen, three of the chain and two of the ring are six. Then the chain breaks as in a McLafferty rearrangement. This jump is known for rings with a longer chain [@wikipediamassinterpretation2026]. Here the peak stays small. In propylbenzene the hydrogen atom must come from a $\ce{CH3}$ group, and ethene leaves. In a longer chain it comes from a $\ce{CH2}$ group, and a larger alkene leaves. Both of these cost less.
 5. Three $\ce{CH3}$ groups (three ways), one $\ce{C2H5}$ and one $\ce{CH3}$ (three ways), a propyl group, or the branched $\ce{(CH3)2CH}$. Where a $\ce{CH3}$ can leave from beside the ring, we expect 105. Only the propyl group has a $\ce{C2H5}$ at the right place. So of these eight one is left. But $\ce{C9H12}$ has suspects without a ring of benzene too, and nobody has looked at them. A good report says so.
 6. For example: "The base peak at 91 is a loss of 29, and our suspect cannot explain it."
 :::

@@ -33,7 +33,7 @@ chbFigure("mclafferty-in-space", (function () {
         parts.push({ z: p.z + 0.05, svg: '<text class="lab" x="' + t.f2(p.x + 20 * p.f) + '" y="' + t.f2(p.y + 25 * p.f) + '" style="font-size:14px;font-weight:bold">' + (k + 1) + "</text>" });
       });
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(parts) + (v.step === 2 ?
-        '<text class="lab" x="24" y="318" style="fill:color-mix(in srgb, ' + ION + ' 78%, var(--ink, #1a1a1a))">' + (vi ? "44, ion" : "44, the ion") + '</text><text class="lab" text-anchor="end" x="436" y="318" style="fill:color-mix(in srgb, ' + LOST + ' 78%, var(--ink, #1a1a1a))">' + (vi ? "28, eten" : "28, ethene") + "</text>" : "");
+        '<text class="lab" x="24" y="318" style="fill:color-mix(in srgb, ' + ION + ' 78%, var(--ink, #1a1a1a))">' + (vi ? "44, ion" : "44, the ion") + '</text><text class="lab" text-anchor="end" x="436" y="318" style="fill:color-mix(in srgb, ' + LOST + ' 78%, var(--ink, #1a1a1a))">' + (vi ? "28, ethene" : "28, ethene") + "</text>" : "");
     }
   };
 })());

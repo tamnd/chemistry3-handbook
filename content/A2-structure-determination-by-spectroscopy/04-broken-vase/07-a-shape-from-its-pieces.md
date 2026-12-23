@@ -59,19 +59,21 @@ Read this part when you have drawn your two shapes.
 
 The shape of @fig:frg-lab-strips gives the list 11, 11, 11, 10, 10, 9, 8 and 7. So what left was 1, 1, 1, 2, 2, 3, 4 and 5. There are three ones, so there are at least three ends, and a straight chain has only two. That excludes the straight chain. Did you see that already?
 
-But which branched shape is it? We let a computer count all chains of twelve members, straight and branched, with at most four neighbours for each member. Two shapes that differ only by a bend count as one. There are 355. **Of these, 72 fit the eight numbers.** Did you guess that many?
+But which branched shape is it? We let a computer lay all shapes that keep the rule of step 1. Two shapes that differ only by a bend count as one. There are 209. **Of these, 59 fit the eight numbers.** Did you guess that many?
 
 Now let the drawer tell you the three missing cuts as well. In our shape they are 1, 2 and 3. With all eleven numbers 3 shapes are left. Three, and not one. More cuts do not help, because there are no more lines.
 
 | | Counted by computer |
 | --- | --- |
-| Shapes of twelve squares | 355 |
-| Different lists of eleven numbers | 187 |
-| Shapes that share their list with no other shape | 105 |
-| Shapes that fit our eight numbers | 72 |
+| Shapes of twelve squares | 209 |
+| Different lists of eleven numbers | 132 |
+| Shapes that share their list with no other shape | 87 |
+| Shapes that fit our eight numbers | 59 |
 | Shapes that fit all eleven numbers of our shape | 3 |
 
-This is what a mass spectrum does to a chemist. The list strikes out 283 of 355 suspects, and that is a good day's work. It does not leave a single one.
+This is what a mass spectrum does to a chemist. The list strikes out 150 of 209 suspects, and that is a good day's work. It does not leave a single one.
+
+Real chains are worse. Paper squares get in each other's way, and a crowded branch has no place on the sheet. Carbon atoms have more room. Twelve of them make 355 chains, with at most four neighbours for each, and 72 of these fit our eight numbers.
 
 ## It did not work?
 
@@ -92,5 +94,5 @@ These are the causes that we expect.
 
 The same lab again, with the same safety box.
 
-- **The smallest twins.** Take seven squares. There is exactly one pair of shapes with the same list of six numbers. Find it. (The solution is in @exr:frg-one-list.)
+- **The smallest twins.** Take seven squares. There are eight shapes, and exactly one pair of them has the same list of six numbers. Find it. (The solution is in @exr:frg-one-list.)
 - **A square with a mark.** Colour one square at an end, and always write down the piece that has the coloured square. Does the list get better? In a molecule an oxygen atom does this work.

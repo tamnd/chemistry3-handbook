@@ -10,7 +10,7 @@ from _a2_04 import FULL, GREY, ION, LOST, figure, mass, molecules, page, put, re
 def ring(c):
     page(c, FULL, 3.3)
     peaks = record("TOLUENE", 3)
-    s = mass(c, (0.3, 13.1, 1.25, 4.2), peaks, 34, 98, range(40, 98, 10))
+    s = mass(c, (0.3, 13.1, 1.25, 4.2), peaks, 34, 98, range(40, 98, 10), mark=False)
     high = {round(m): h / 100 for m, h in peaks}
     s.name(91, high[91], "91", colour=ION, dx=-0.08)
     s.name(92, high[92], "92", dx=0.24)

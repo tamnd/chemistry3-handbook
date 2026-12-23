@@ -148,7 +148,7 @@ How many of a hundred molecules of hexane arrive whole? The record has these hei
 
 | 27 | 28 | 29 | 39 | 41 | 42 | 43 | 55 | 56 | 57 | 58 | 71 | 86 | 87 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 22 | 5 | 34 | 13 | 77 | 31 | 59 | 8 | 74 | 100 | 5 | 6 | 23 | 1 |
+| 22 | 5 | 34 | 13 | 77 | 31 | 59 | 8 | 74 | 100 | 5 | 6 | 23 | 2 |
 
 1. Guess first: 2, 5, 10 or 25?
 2. Every ion that arrives counts once. Estimate the part of the ions that arrive whole. Which two peaks do you count?

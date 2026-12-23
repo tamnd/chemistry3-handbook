@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure a2-04-three-dichloroethenes from figs/A2/a2-04-three-dichloroethenes.py, function three; fig:frg-dichloroethenes -->
-<metadata id="m3-figure">{"name": "a2-04-three-dichloroethenes", "source": "figs/A2/a2-04-three-dichloroethenes.py", "function": "three", "labels": ["fig:frg-dichloroethenes"], "sha256": "6ea00437f07c30b80cf9ed445bbc345781bf06ac19211fb8c57ac7d398ffdb9d", "kind": "spectrum", "alt": "Three mass spectra, one under another, of 1,1-dichloroethene, (Z)-1,2-dichloroethene and (E)-1,2-dichloroethene. Each has its tallest bar at 61 with a third of it at 63, a group at 96, 98 and 100 and a small bar at 26. Only the heights at 96 and 98 differ a little: 60, 80 and 70 at 96."}</metadata>
+<metadata id="m3-figure">{"name": "a2-04-three-dichloroethenes", "source": "figs/A2/a2-04-three-dichloroethenes.py", "function": "three", "labels": ["fig:frg-dichloroethenes"], "sha256": "62f8f93e1fd6a346d740f0cad6288c86c21e7e3902cae1e5efb3da5294d044b2", "kind": "spectrum", "alt": "Three mass spectra, one under another, of 1,1-dichloroethene, (Z)-1,2-dichloroethene and (E)-1,2-dichloroethene. Each has its tallest bar at 61 with a third of it at 63, a group at 96, 98 and 100 and a small bar at 26. Only the heights at 96 and 98 differ a little: 60, 80 and 71 at 96."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,7 +15,7 @@ Three measured spectra. Cover the names and try to tell them apart. Peaks below 
 | | 61 | 96 | 98 | 63 | 26 |
 | --- | --- | --- | --- | --- | --- |
 | 1,1-dichloroethene | 100 | 60 | 38 | 32 | 13 |
-| (*E*)-1,2-dichloroethene | 100 | 70 | 45 | 32 | 17 |
+| (*E*)-1,2-dichloroethene | 100 | 71 | 45 | 32 | 17 |
 | (*Z*)-1,2-dichloroethene | 100 | 80 | 51 | 32 | 15 |
 
 Each has the twins of two chlorine atoms at the top, 96 and 98. Each loses one chlorine atom, $96 - 61 = 35$, and the ion at 61 has a twin of one chlorine at 63. The peaks are the same, one by one. Only the heights differ a little.

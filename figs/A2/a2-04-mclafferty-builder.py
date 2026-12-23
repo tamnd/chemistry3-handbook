@@ -20,7 +20,7 @@ def builder(c):
     for k, (name, file, chain, stays, ion, leaves, gone) in enumerate(ROWS):
         y = 7.1 - 2.0 * k
         words(c, 1.6, y, name)
-        d = put(c, file, 5.4, y, 0.6 if k == 3 else 0.72)
+        d = put(c, file, 5.4, y - (0.13 if k == 3 else 0), 0.58 if k == 3 else 0.72)
         count(c, d, chain)
         back = {n: a for a, n in chain.items()}
         cut(c, d.atom(back[2]), d.atom(back[3]), 0.42)
