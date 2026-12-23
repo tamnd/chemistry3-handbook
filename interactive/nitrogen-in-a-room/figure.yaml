@@ -23,7 +23,7 @@ readout:
     unit: "m³"
     digits: 1
   - key: oxygen
-    label: {en: "Oxygen in the air", vi: "Oxy trong không khí"}
+    label: {en: "Oxygen in the air", vi: "Oxygen trong không khí"}
     unit: "%"
     digits: 1
 say:

@@ -40,7 +40,7 @@ say:
     vi: "Muối ăn tách thành hai ion. Nó được tính hơi ít hơn 2, vì các ion giữ lấy nhau."
   three:
     en: "Calcium chloride falls into three ions. Near 1 mol/kg it counts as more than 3, because its ions hold much water."
-    vi: "Canxi clorua tách thành ba ion. Gần 1 mol/kg nó được tính hơn 3, vì các ion của nó giữ nhiều nước."
+    vi: "Calcium chloride tách thành ba ion. Gần 1 mol/kg nó được tính hơn 3, vì các ion của nó giữ nhiều nước."
 # computed again in Python from the same table
 checks:
   - in: {s: 1, b: 0.1}

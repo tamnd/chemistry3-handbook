@@ -18,10 +18,10 @@ say:
     vi: "Hai hàng ủng hộ lithium: một electron ngoài cùng, và có thể mang điện tích cộng một. Sáu hàng nói không."
   halogen:
     en: "Three rows are for fluorine: one electron short, a gas of pairs, and a salt with sodium. Five rows say no."
-    vi: "Ba hàng ủng hộ fluor: thiếu một electron, là khí gồm các cặp, và tạo muối với natri. Năm hàng nói không."
+    vi: "Ba hàng ủng hộ fluorine: thiếu một electron, là khí gồm các cặp, và tạo muối với natri. Năm hàng nói không."
   apart:
     en: "Three rows are numbers that make hydrogen neither a metal nor a halogen. No place wins more than three."
-    vi: "Ba hàng là những con số khiến hydro không phải kim loại, cũng không phải halogen. Không chỗ nào được quá ba hàng."
+    vi: "Ba hàng là những con số khiến hydrogen không phải kim loại, cũng không phải halogen. Không chỗ nào được quá ba hàng."
 # Counted in the table: 2 + 3 + 3 = 8.
 checks:
   - in: {place: 1}

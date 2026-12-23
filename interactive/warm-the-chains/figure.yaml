@@ -33,7 +33,7 @@ say:
     vi: "Các tinh thể cũng đã chảy. Nhựa thành chất lỏng."
   breaks:
     en: "So hot, PVC does not only get soft. Its chains can fall apart, and they give off a harmful gas, hydrogen chloride. Nobody heats plastic at home to try this."
-    vi: "Ở nhiệt độ này PVC không chỉ mềm ra. Các mạch có thể đứt gãy và thải ra khí độc hại là hiđro clorua. Không ai đun nóng nhựa ở nhà để thử điều này."
+    vi: "Ở nhiệt độ này PVC không chỉ mềm ra. Các mạch có thể đứt gãy và thải ra khí độc hại là hydrogen chloride. Không ai đun nóng nhựa ở nhà để thử điều này."
 # PVC: above about 150 °C its chains can begin to lose hydrogen chloride (tomaszewska2021).
 # By hand, from the table of the source: PLA 62 and 160, HDPE minus 110 and 128, PP minus 20 and 163, PS 100, PET 75 and 253.
 checks:

@@ -1,0 +1,1 @@
+- Changed: the Vietnamese words of 73 moving figures and of one still figure now have the same names as the pages: "acid", "base", "carbon", "chlorine", "oxygen", "ion sodium", "copper(II) sulfate". Before, they showed older Vietnamese spellings beside a page with today's names.

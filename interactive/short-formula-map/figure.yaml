@@ -3,7 +3,7 @@
 # figs/F1/f1-12-where-it-holds.py. The start is ethanoic acid with 0.001 mol/L.
 inputs:
   - key: pk
-    label: {en: "pKa of the acid", vi: "pKa của axit"}
+    label: {en: "pKa of the acid", vi: "pKa của acid"}
     min: 2
     max: 12
     step: 0.01
@@ -31,7 +31,7 @@ say:
     vi: "Sai chưa đến 5 phần trăm, nhưng không phải vì các số hạng đã bỏ là nhỏ. Một số hạng đẩy kết quả lên, số hạng kia kéo xuống, và ở đây chúng gần triệt tiêu nhau."
   split:
     en: "Too high by {off} percent: too much of the acid has split. Go up, or to the right."
-    vi: "Cao hơn {off} phần trăm: axit đã phân li quá nhiều. Hãy đi lên trên hoặc sang phải."
+    vi: "Cao hơn {off} phần trăm: acid đã phân li quá nhiều. Hãy đi lên trên hoặc sang phải."
   water:
     en: "Too low by {off} percent: the water brings a good part of the oxonium. Go up, or to the left."
     vi: "Thấp hơn {off} phần trăm: nước đóng góp một phần đáng kể ion oxonium. Hãy đi lên trên hoặc sang trái."

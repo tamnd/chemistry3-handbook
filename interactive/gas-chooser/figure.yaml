@@ -26,13 +26,13 @@ readout:
 say:
   little:
     en: "Too little acid. More acid gives more gas now, and more baking soda gives none."
-    vi: "Quá ít axit. Lúc này thêm axit thì có thêm khí, còn thêm baking soda thì không."
+    vi: "Quá ít acid. Lúc này thêm acid thì có thêm khí, còn thêm baking soda thì không."
   right:
     en: "You are at the corner: hardly anything is left over. Double both and see what the gas does."
     vi: "Bạn đang ở góc gãy: hầu như không còn thừa gì. Hãy tăng gấp đôi cả hai và xem lượng khí thay đổi thế nào."
   much:
     en: "Too much acid. The gas stays the same, and the cake gets sour."
-    vi: "Quá nhiều axit. Lượng khí không đổi, còn bánh thì chua."
+    vi: "Quá nhiều acid. Lượng khí không đổi, còn bánh thì chua."
 # By hand: 5 g / 84.007 = 0.05952 mol; times 24.465 = 1.456 L; it needs 0.05952 * 188.177 = 11.200 g. 5 g of acid are 0.02657 mol: 0.650 L, and 5 - 2.232 = 2.768 g are left.
 checks:
   - in: {soda: 5, acid: 11.2}
