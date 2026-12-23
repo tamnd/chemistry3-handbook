@@ -41,7 +41,7 @@ If the hill is so high, why does a candle burn at all? Because of the match. It 
 Left, at room temperature, hardly a molecule gets over the hill. In the middle, a flame lifts a few of them. Right, the heat of these few lifts the next ones, and the flame of the match is not needed any more.
 :::
 
-This also tells you how a fire ends. Without heat, no new molecule gets over. Without oxygen, nobody is there to meet, and so a flame under a glass goes out. (Water is for burning wood. On burning oil it is dangerous: it sinks, boils at once and throws the burning oil about. If a pan burns at home, do not move it and do not fight the fire. If it is safe, turn off the heat; then leave the room, close the door, warn the others and call the emergency number [@lfbpanfires2026].) The oil itself is as rich in energy as it was before.
+This also tells you how a fire ends. Without heat, no new molecule gets over. Without oxygen, nobody is there to meet, and so a flame under a glass goes out. (Water is for burning wood. On burning oil it is dangerous: it sinks, boils at once and throws the burning oil about. If a pan burns at home, do not move it and do not fight the fire. If it is safe, turn off the heat. Then leave the room, close the door, warn the others and call the emergency number [@lfbpanfires2026].) The oil itself is as rich in energy as it was before.
 
 How rich is it? Let us take one drop.
 

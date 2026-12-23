@@ -18,11 +18,13 @@ The place where the thread breaks is often early. The reactions seem to be the h
 
 ## Six weeks, half an hour a day
 
+@fig:o1-week-plan shows the whole plan on one page.
+
 ::: figure fig:o1-week-plan {fig=o1-00-week-plan width=1}
 A plan for six weeks with 30 minutes on six days of each week. That is 18 hours. The upper part says what to read, and the lower part says what each day is for.
 :::
 
-Four rules go with @fig:o1-week-plan.
+Four rules go with it.
 
 1. **Stop after half an hour**, also in the middle of a section. Tomorrow you begin with the drawing on which you stopped.
 2. **On day 4 the book stays closed.** Take an empty sheet and draw the reactions of the last three days from memory, with the lone pairs and the arrows. Then open the book and repair the sheet with the second colour. The second colour is the result of the day.

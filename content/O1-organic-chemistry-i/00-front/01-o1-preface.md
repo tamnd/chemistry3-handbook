@@ -18,7 +18,7 @@ The questions come one after another. First you learn to see a molecule in a few
 
 - Read a line drawing as a molecule: its hidden hydrogen atoms, its lone pairs, and the places that are rich or poor in electrons.
 - Draw the curved arrows of a step, and find the mistake in an arrow that somebody else drew.
-- Say how a molecule turns, which shape it likes least, and if it has a mirror image that is another substance.
+- Say how a molecule turns, which of its shapes costs the most energy, and if it has a mirror image that is another substance.
 - Draw the energy profile of a reaction and read from it what is slow, what comes out, and what a warmer flask changes.
 - Foretell what a simple organic molecule does with a given partner, with the shape of the product, and say how sure you are.
 - Take a target molecule apart on paper and plan two or three steps that lead to it.

@@ -40,7 +40,7 @@ Eight rules for the kitchen table. The text gives the reason for each one.
 7. **Ask about allergies first.** Milk, oils, spices, lemon, soap, carrot, beans and the latex in rubber make some people ill. A person who is allergic to one of them does not do this lab and does not sit at its table.
 8. **The number on the wall.** Find the number of the poison centre of your country before the first lab, and write it here: ______. Write the emergency number beside it: ______.
 
-Two rules belong to one lab each. **Nothing under oil is kept.** Vegetables, garlic or water under oil can grow a poison that nobody sees or smells [@cdcbotulism2026], so the glasses with the carrot stand for one day and then go into the bin. **Never look at the sun through the film.** It makes the light weaker to your eye, and it does not protect the eye.
+Two rules belong to one lab each. **Nothing under oil is kept.** Vegetables, garlic or water under oil can grow a poison that nobody sees or smells [@cdcbotulism2026]. So the glasses with the carrot stand for one day, and then their content goes into the bin. **Never look at the sun through the film.** It makes the light weaker to your eye, and it does not protect the eye.
 
 **The screen and the syrup.** In the lab of Chapter 6 a phone or a tablet stands behind a glass of syrup. It runs on its battery, with no cable in it, and it lies in a closed plastic bag.
 

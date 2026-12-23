@@ -37,7 +37,7 @@ Each picture leaves something out. The arrows show no shape and no speed. The cu
 
 ## Colours that mean something
 
-In the pictures of an exchange, **blue** is the partner that comes, **teal** is the carbon atom in the middle, and **brown** is the group that goes. In the maps of charge, red is rich in electrons and blue is poor. Each caption says which of the two you see. No meaning hangs on a colour alone: a letter, a number or a line says the same.
+In the pictures of an exchange, **blue** is the partner that comes, **teal** is the carbon atom in the middle, and **brown** is the group that goes. In the maps of charge, red is rich in electrons and blue is poor. Each caption says which of the two you see. No meaning hangs on a colour by itself: a letter, a number or a line says the same.
 
 ## The boxes
 
