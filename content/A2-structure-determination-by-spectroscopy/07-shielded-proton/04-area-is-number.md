@@ -42,7 +42,7 @@ Five signals and five areas. The areas come from the computer and have no unit. 
 
 Here is a real spectrum that does not behave. 1,4-Dimethylbenzene has 4 hydrogens on the ring and 6 in the two $\ce{CH3}$ groups. Its two signals should have the areas 4 and 6. We added up the area in record 834 and found 4 to 7.6. The people who made the record wrote 4 to 7, with an uncertainty of 0.5 [@bmrb2026].
 
-Was the sample dirty? Look at how the measurement goes. The instrument gives the protons a push and listens. Then it does the same again, and adds up what it hears. After a push the protons are out of order, and they need time until they are all back in line. This is called relaxation. For many protons the time is about a second, and for some it is several [@wikipedianmr2026]. If the next push comes too early, a part of the crowd is still on the way back and does not take part. The signal is too small.
+Was the sample dirty? Look at how the measurement goes. The instrument gives the protons a push and listens. Then it does the same again, and adds up what it hears. After a push the protons are out of order, and they need time until they are all back in line. This is called relaxation. For many protons the time is about a second [@wikipedianmr2026]. If the next push comes too early, a part of the crowd is still on the way back and does not take part. The signal is too small.
 
 If all protons were equally slow, the ratios would still be right. But they are not. In a $\ce{CH3}$ group three hydrogens sit close together, and each is a small magnet that disturbs the other two. That helps them to get back in line. The hydrogens on the ring of this molecule have fewer such neighbours. They need longer, and so they lose more.
 

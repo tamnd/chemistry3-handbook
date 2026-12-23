@@ -22,13 +22,13 @@ Table: The ruler of the protons: shift in ppm of a hydrogen on the carbon atom b
 Do not learn it by heart. Look for the order in it.
 
 - *Down the table* the neighbour pulls more. A chain does little, and oxygen does much.
-- *Across the table*, from $\ce{CH3}$ to $\ce{CH}$, each hydrogen that is replaced by carbon adds 0.3 to 0.8 ppm. Carbon pulls a little harder than hydrogen does.
+- *Across the table*, from $\ce{CH3}$ to $\ce{CH}$, each hydrogen that is replaced by carbon adds 0.1 to 0.9 ppm. Carbon pulls a little harder than hydrogen does.
 - *The oxygen of an ester* pulls harder than the one of an alcohol. The C=O next to it pulls at the same oxygen atom, so this oxygen takes more from the other side.
 
-Some hydrogens do not sit beside a group. They are a part of it. Hydrogens on a C=C stand between about 4.8 and 7.7 ppm. Those on a ring of benzene stand between about 6.4 and 8.1. The hydrogen of an aldehyde is near 9.5 on a chain and near 10 on a ring. And the hydrogens on oxygen and nitrogen have no fixed place at all. They can stand almost anywhere, and Chapter 9 makes a case of them.
+Some hydrogens do not sit beside a group. They are a part of it. In the records that this volume uses, hydrogens on a C=C stand between about 4.8 and 7.7 ppm, and those on a ring of benzene between about 6.4 and 8.1. The hydrogen of an aldehyde is near 9.5 on a chain and near 10 on a ring. And the hydrogens on oxygen and nitrogen have no fixed place at all. They can stand almost anywhere, and Chapter 9 makes a case of them.
 
 ::: figure fig:shi-map-of-protons {fig=a2-07-map-of-protons width=1}
-The sheet as a map. Each bar is the land of one group, and the borders are not sharp. The arrow says which way the electrons go. The land of the rings lies far to the left, and electronegativity does not explain it. @sec:shi-round-the-ring does.
+The sheet as a map. Each bar is the land of one group, and the borders are not sharp. The arrow says which way a signal goes when a neighbour pulls electrons away. The land of the rings lies far to the left, and electronegativity does not explain it. @sec:shi-round-the-ring does.
 :::
 
 The map also strikes things out. No signal between 9 and 10.5 ppm? Then an aldehyde has a hard time on the list. Nothing between 6 and 9? Then a benzene ring with hydrogens is excluded. An *empty* land is a strong clue, often stronger than a full one, because a signal at 3.5 has many explanations.
@@ -44,9 +44,9 @@ In each of these molecules one $\ce{CH2}$ stands between two groups. Guess first
 
 *Linoleic acid.* The $\ce{CH2}$ between two C=C: $1.3 + 0.7 + 0.7 = 2.7$. Measured: 2.77.
 
-*Cinnamyl alcohol*, $\ce{C6H5-CH=CH-CH2-OH}$. Between a C=C and an OH: $1.3 + 0.7 + 2.2 = 4.2$. Measured: 4.25.
+*3-Phenylprop-2-en-1-ol* (cinnamyl alcohol), $\ce{C6H5-CH=CH-CH2-OH}$. Between a C=C and an OH: $1.3 + 0.7 + 2.2 = 4.2$. Measured: 4.25.
 
-*4-Hydroxybenzyl alcohol*, $\ce{HO-C6H4-CH2-OH}$. Between a ring and an OH: $1.3 + 1.3 + 2.2 = 4.8$. Measured: 4.62.
+*4-(Hydroxymethyl)phenol* (4-hydroxybenzyl alcohol), $\ce{HO-C6H4-CH2-OH}$. Between a ring and an OH: $1.3 + 1.3 + 2.2 = 4.8$. Measured: 4.62.
 
 *Ethyl 3-oxobutanoate*, $\ce{CH3-CO-CH2-CO-O-C2H5}$. Between two C=O, one of a ketone and one of an ester: $1.3 + 0.9 + 0.9 = 3.1$. The table has no line for the C=O of an ester, so we took 2.2 for both. Measured: 3.46.
 

@@ -40,7 +40,7 @@ The other two went to other rooms.
 | | OH | - | 8.20 |
 
 1. *Compute.* Find the move of each hydrogen: second solvent less first solvent. Keep the sign.
-2. *Draw.* Make a line of points for the moves, from −0.4 to +0.2 ppm. Use one sign for hydrogens on carbon in a ring, one for hydrogens of $\ce{CH3}$ groups and one for CHO. Which move does not fit on your paper?
+2. *Draw.* Make a line of points for the moves, from +0.2 ppm at the left end to −0.4 ppm at the right end. So a move to a larger shift goes to the left, as on every sheet. Use one sign for hydrogens on carbon in a ring, one for hydrogens of $\ce{CH3}$ groups and one for CHO. Which move does not fit on your paper?
 3. *Look.* Which kind of hydrogen moves most? By what factor?
 4. *Explain.* Molecules of DMSO, $\ce{(CH3)2SO}$, have an oxygen atom with a large negative charge. $\ce{CDCl3}$ has nothing like it. What happens to the hydrogen of an OH?
 5. *Decide.* You compare a signal of an unknown at 7.26 in $\ce{CDCl3}$ with a record in DMSO that has 7.19. Do you strike the suspect out? And if the solvent is the same in both?

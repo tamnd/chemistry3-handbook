@@ -8,10 +8,6 @@ title: Notes
 The first people who measured nuclei in magnets hoped for one exact frequency for each kind of nucleus. Then they found that it changes with the molecule. For the physicists this was a disappointment, because the electrons spoiled their numbers. For the chemists it was the beginning of a tool. About 1951 S. S. Dharmatti was one of the first who used the peaks to find the structure of compounds [@wikipedianmr2026].
 :::
 
-::: note {for=history}
-John Pople wrote about the proton signals of hydrocarbons in 1956 [@pople1956]. We have not read this paper, only its title.
-:::
-
 ## Where it is used today
 
 Each proton spectrum in a laboratory is read in the two ways of this chapter, place and area. The places are compared with collections. The one that we used, the BMRB, is an open store for magnetic resonance data of the molecules of life, and it is a core archive of the Worldwide Protein Data Bank [@hoch2023]. Most of it is about large molecules. The small ones help people to say what is in a mixture from a cell or a plant.

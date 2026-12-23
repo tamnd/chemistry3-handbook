@@ -31,7 +31,7 @@ def steps(c):
         path += [(s.x(u), s.y(low + unit * r * scale)) for u, r in zip(X, run, strict=True)]
         top = low + unit * a
         wide = word == 9.2
-        c.text((s.x((lo + hi) / 2) + (-0.75 if wide else 0), s.y(top - (unit * a / 2 if wide else 0)) + (0 if wide else 0.3)), STRUT + f"{word}")
+        c.text((s.x((lo + hi) / 2) + (0.6 if wide else 0), s.y(top - (unit * a / 2 if wide else 0)) + (0 if wide else 0.3)), STRUT + f"{word}")
         low = top
     path.append((s.x(0.4), s.y(low)))
     c.path(path, color="ink", width=1.1)

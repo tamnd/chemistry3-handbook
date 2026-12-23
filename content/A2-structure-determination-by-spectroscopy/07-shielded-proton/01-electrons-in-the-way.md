@@ -29,7 +29,7 @@ So the nucleus never feels the whole field. It feels what the cloud leaves.
 ::: definition def:shi-nuclear-shielding (Shielding of a nucleus) {lean="none: a name for a measured ratio"}
 The electrons round a nucleus make a small field against the field $B_0$ of the magnet. The nucleus feels only
 $$ B = B_0\,(1 - \sigma) . $$ {#eq:shi-shielded-field}
-The number $\sigma$ is the **shielding of a nucleus**. It has no unit, and it belongs to one place in one molecule. More electrons round the nucleus mean a larger $\sigma$.
+The number $\sigma$ is the **shielding of a nucleus**. It has no unit, and it belongs to one place in one molecule. For a proton, more electrons round it mean a larger $\sigma$.
 :::
 
 How large is it? For the protons in water the shielding is known well: $25.67 \times 10^{-6}$ [@codata2022]. In a magnet of 9.40 T the cloud takes away 0.00024 T, about five times the field of the Earth. A compass needle would notice it, and it is only 26 millionths of the magnet. Now you see why Chapter 6 needed an instrument that can tell parts of a million, and why it gave the shift in ppm.
@@ -56,7 +56,7 @@ You can write the last step as a formula. The shift $\delta$ compares the freque
 $$ \delta = \frac{\sigma_\mathrm{ref} - \sigma}{1 - \sigma_\mathrm{ref}} \approx \sigma_\mathrm{ref} - \sigma , $$ {#eq:shi-shift-from-shielding}
 because $1 - \sigma_\mathrm{ref}$ is 1 to better than one part in ten thousand. *The shift is the shielding that is missing.*
 
-Test it with water. In heavy water its signal stands at 4.79 ppm [@fulmer2010]. So the protons of the reference have a shielding of about $25.7 + 4.8 = 30.5$ ppm. A proton with no electron at all would then stand near 30 ppm, far outside the sheet. No proton in a molecule gets there. Even a strong neighbour takes only a part of the crowd away.
+Test it with water. In heavy water its signal stands at 4.79 ppm [@fulmer2010]. So the protons of the reference have a shielding of about $25.7 + 4.8 = 30.5$ ppm. A proton with no electron at all would then stand near 30 ppm, far outside the sheet. No neighbour takes the whole crowd away, and nearly all protons stay below 12 ppm.
 
 You will meet two old words in papers. In the first instruments people changed the field and kept the frequency. A well shielded proton needed a stronger field, so the right side was called *upfield* and the left side *downfield*. The instruments have changed, and the words have stayed. This book says "to the right" and "to the left".
 
@@ -72,7 +72,7 @@ Which neighbours pull? You know it from P1. The electronegativity says how stron
 | $\ce{CH3F}$ | 3.98 | 4.3 |
 
 ::: figure fig:shi-halogens {fig=a2-07-halogens-in-a-row width=1 interactive=pull-of-the-neighbour}
-More pull, more to the left. The four halogens lie on a straight line. Carbon and oxygen do not lie on it. On the screen you change the pull, and the signal walks along the axis.
+More pull, more to the left. The four halogens lie on a straight line. Oxygen lies close to it, and carbon lies far from it. On the screen you change the pull, and the signal walks along the axis.
 :::
 
 The four points lie on a line. Do you trust it? Then ask it for something that it has not seen. For a $\ce{CH3}$ beside another carbon atom (electronegativity 2.55) the line gives 2.0, and the measured value on a chain is 0.8. For oxygen (3.44) it gives 3.4, and an alcohol has 3.3. So the direction is right in every case, and the straight line is a gift of the four halogens. Electronegativity is not the whole story. The electrons of the neighbour itself also move in the field of the magnet, and a large atom like iodine has many of them.

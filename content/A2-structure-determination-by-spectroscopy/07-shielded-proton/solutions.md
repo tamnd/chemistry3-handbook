@@ -65,7 +65,7 @@ title: Answers
 ## Two ideas at once
 
 ::: solution exr:shi-strike-out-esters
-1. Both sheets have three signals. Propyl methanoate has four kinds of hydrogen (H-CO, $\ce{OCH2}$, $\ce{CH2}$, $\ce{CH3}$), so it is struck out twice.
+1. Both sheets have three signals. Propyl methanoate has four kinds of hydrogen (H-CO, $\ce{OCH2}$, $\ce{CH2}$, $\ce{CH3}$), so it is struck out on both sheets.
 2. The areas are 2, 3 and 3. Propan-2-yl methanoate would have 1, 1 and 6, so it is struck out, too. Ethyl ethanoate and methyl propanoate both have 2, 3 and 3. The areas cannot tell them apart.
 3. Ethyl ethanoate: $\ce{OCH2}$ 4.1, $\ce{CH3-CO}$ 2.1, $\ce{CH3}$ 0.8 to 1.3. It fits the upper sheet (4.12, 2.05, 1.26) and not the lower one. Methyl propanoate: $\ce{OCH3}$ 3.6, $\ce{CH2-CO}$ 2.2, $\ce{CH3}$ 0.8 to 1.2. It fits the lower sheet (3.67, 2.32, 1.15).
 4. The one on the left. If the hydrogens on the carbon beside oxygen are two, it is the first suspect. If they are three, it is the second. Here place and area work together. The words for the file are "of the four suspects only this one is still on the list".

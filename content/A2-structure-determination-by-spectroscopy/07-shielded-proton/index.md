@@ -13,7 +13,7 @@ Then other people measured the same substance in another tube. Again five answer
 All protons are the same. They have the same mass, the same charge and the same small magnet inside. So why do they answer at different places at all? And what does a proton know about the electrons of its neighbours?
 
 ::: figure fig:shi-field {fig=a2-07-field-neighbour width=1}
-The question of this chapter is one of the fourteen: what surrounds it? Below the strip, one proton is asked in three molecules, and it gives three answers.
+The question of this chapter is one of the fourteen: what is around it? Below the strip, one proton is asked in three molecules, and it gives three answers.
 :::
 
 You will follow the electrons round a proton, and you will learn to go from a neighbour to a number and back. Then you will use the one thing in a proton spectrum that does not depend on neighbours at all: the area. It counts hydrogens, and it can weigh a mixture. On the way you will meet a ring in which some hydrogens stand on the wrong side of zero. And at the end you will know what happened to the vanillin.

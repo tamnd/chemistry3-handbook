@@ -47,4 +47,4 @@ How to lay the ruler: zero on the reference, and read at the middle of the trian
 
 ## Change one thing {#sec:shi-ruler-change}
 
-Suppose that you counted one square too many under the signal of cyclohexane on sheet D. What does the share become? And if you count one too many under the $\ce{CH3}$ signal? Which signal should you count twice? A small signal with a small number of protons is a bad scale, and a large one is a good scale. This is how one chooses the signal to weigh with in a real sheet as well.
+Suppose that you counted one square too many under the signal of cyclohexane on sheet D. What does the share become? And if you count one too many under the $\ce{CH3}$ signal? With 13 squares in place of 12 the share is $3/(3 + 1.08)$, or 73 percent. With 19 in place of 18 it is $3.17/(3.17 + 1)$, or 76 percent. Which signal should you count twice? A small signal with a small number of protons is a bad scale, and a large one is a good scale. This is how one chooses the signal to weigh with in a real sheet as well.
