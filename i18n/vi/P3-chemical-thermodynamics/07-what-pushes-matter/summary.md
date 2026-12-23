@@ -15,8 +15,8 @@ Một đại lượng và bốn cách dùng: đọc nó như một độ dốc, 
 1. Thế hoá học $\mu_\mathrm{B}$ là độ biến thiên của năng lượng Gibbs khi thêm một mol B nữa, trong khi nhiệt độ, áp suất và mọi lượng chất khác giữ nguyên (@def:pot-chemical-potential).
 2. Vật chất tự đi từ nơi có $\mu$ cao hơn đến nơi có $\mu$ thấp hơn, và nó dừng khi hai bên bằng nhau (@law:pot-downhill). "Từ nơi nhiều đến nơi ít" chỉ đúng khi môi trường như nhau.
 3. Năng lượng Gibbs của một hỗn hợp là tổng của các lượng chất nhân với thế hoá học của chúng, không còn dư số hạng nào.
-4. Với một chất khí, $\mu$ tăng theo logarit của áp suất riêng của nó, và trong dung dịch loãng thì theo logarit của nồng độ. Mỗi lần gấp mười là 5,71 kJ/mol ở 25 °C.
-5. Các chất khí tự trộn vào nhau vì cuối cùng mỗi chất có áp suất riêng thấp hơn. Hai căn phòng chứa cùng một chất khí thì không được lợi gì.
+4. Với một chất khí, $\mu$ tăng theo logarit của áp suất riêng phần của nó, và trong dung dịch loãng thì theo logarit của nồng độ. Mỗi lần gấp mười là 5,71 kJ/mol ở 25 °C.
+5. Các chất khí tự trộn vào nhau vì cuối cùng mỗi chất có áp suất riêng phần thấp hơn. Hai căn phòng chứa cùng một chất khí thì không được lợi gì.
 6. Mỗi đại lượng gấp đôi cùng với hệ đều có một phần cho mỗi chất. Tiếp tuyến của đường cong cho một mol hỗn hợp cho cả hai phần ở hai đầu của nó.
 7. Trong một hỗn hợp ở nhiệt độ và áp suất không đổi, các $\mu$ của những chất trong đó không thể thay đổi độc lập với nhau (@der:pot-gibbs-duhem).
 8. Với một ion, điện áp thêm vào $zF\varphi$, và trên một ngọn đồi, độ cao thêm vào $Mgh$.
