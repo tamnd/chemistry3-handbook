@@ -15,13 +15,13 @@ inputs:
     start: 10
 readout:
   - key: soda
-    label: {en: "Washing soda, g", vi: "Natri cacbonat (soda giặt), g"}
+    label: {en: "Washing soda, g", vi: "Sodium carbonate (soda giặt), g"}
     digits: 2
   - key: zeolite
-    label: {en: "Zeolite A, g", vi: "Zeolit A, g"}
+    label: {en: "Zeolite A, g", vi: "Zeolite A, g"}
     digits: 2
   - key: citrate
-    label: {en: "Sodium citrate, g", vi: "Natri xitrat, g"}
+    label: {en: "Sodium citrate, g", vi: "Sodium citrate, g"}
     digits: 2
   - key: soap
     label: {en: "Soap lost without a builder, g", vi: "Xà phòng mất đi khi không có chất làm mềm, g"}
@@ -29,7 +29,7 @@ readout:
 say:
   none:
     en: "There is no calcium here, so no builder is needed and no soap is lost."
-    vi: "Nước này không có canxi, nên không cần chất làm mềm và không mất xà phòng."
+    vi: "Nước này không có calcium, nên không cần chất làm mềm và không mất xà phòng."
   soft:
     en: "Soft water. The builder has little to do, and most of the dose is there for the dirt."
     vi: "Nước mềm. Chất làm mềm có ít việc, phần lớn bột giặt dùng cho vết bẩn."

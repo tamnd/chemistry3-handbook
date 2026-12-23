@@ -18,7 +18,7 @@ readout:
     label: {en: "Of the first gas is left: one part in", vi: "Khí ban đầu còn lại: một phần trong"}
     digits: 0
   - key: left
-    label: {en: "Oxygen left from one litre of air", vi: "Oxy còn lại từ một lít không khí"}
+    label: {en: "Oxygen left from one litre of air", vi: "Oxygen còn lại từ một lít không khí"}
     unit: "nmol"
     digits: 1
 say:

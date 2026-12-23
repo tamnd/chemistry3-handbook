@@ -11,7 +11,7 @@ inputs:
     start: 0.04
 readout:
   - key: he
-    label: {en: "Boiling water by helium", vi: "Nước sôi theo heli"}
+    label: {en: "Boiling water by helium", vi: "Nước sôi theo helium"}
     unit: "K"
     digits: 2
   - key: n2
@@ -19,7 +19,7 @@ readout:
     unit: "K"
     digits: 2
   - key: co2
-    label: {en: "Boiling water by carbon dioxide", vi: "Nước sôi theo cacbon đioxit"}
+    label: {en: "Boiling water by carbon dioxide", vi: "Nước sôi theo carbon dioxide"}
     unit: "K"
     digits: 2
 say:

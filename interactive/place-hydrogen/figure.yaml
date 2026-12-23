@@ -2,7 +2,7 @@
 # and counts the rows that speak for this place. The still picture is figs/I1/i1-04-eight-properties.py (in i1-04-three-places.py).
 inputs:
   - key: place
-    label: {en: "Place: 1 over lithium, 2 over fluorine, 3 apart", vi: "Chỗ: 1 trên lithium, 2 trên fluor, 3 đứng riêng"}
+    label: {en: "Place: 1 over lithium, 2 over fluorine, 3 apart", vi: "Chỗ: 1 trên lithium, 2 trên fluorine, 3 đứng riêng"}
     min: 1
     max: 3
     step: 1

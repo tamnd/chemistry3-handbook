@@ -25,13 +25,13 @@ say:
     vi: "Acid lấy được đá vôi, còn kính và thép chịu được acid loãng. Chỉ dùng một mình nó, không bao giờ để gặp thuốc tẩy."
   holder:
     en: "A chelator holds the iron, and the water takes it away. Read the back first: is hydrofluoric acid in it? Then leave the pack. It never meets bleach."
-    vi: "Chất tạo chelat giữ lấy sắt và nước cuốn đi. Hãy đọc mặt sau trước: có acid hydrofluoric không? Nếu có thì hãy để gói đó lại. Không bao giờ để nó gặp thuốc tẩy."
+    vi: "Chất tạo chelate giữ lấy sắt và nước cuốn đi. Hãy đọc mặt sau trước: có hydrofluoric acid không? Nếu có thì hãy để gói đó lại. Không bao giờ để nó gặp thuốc tẩy."
   marble:
     en: "No. Marble is made of the same substance as limescale, so what takes the crust or the rust takes the floor too. Water, dish soap and a cloth."
     vi: "Không. Đá hoa cùng chất với cặn vôi, nên thứ lấy được cặn hay gỉ cũng ăn mòn mặt đá. Chỉ dùng nước, nước rửa bát và khăn."
   cloth:
     en: "It can fit, but the colour of the cloth is a substance too. The label must name the cloth. No chlorine bleach on rust."
-    vi: "Có thể hợp, nhưng màu vải cũng là một chất. Nhãn phải ghi rõ loại vải. Không dùng thuốc tẩy clo cho vết gỉ."
+    vi: "Có thể hợp, nhưng màu vải cũng là một chất. Nhãn phải ghi rõ loại vải. Không dùng thuốc tẩy chlorine cho vết gỉ."
   crust:
     en: "An acid can fit, but the cloth and its dye are substances too. The label must name the cloth, and the acid never meets bleach."
     vi: "Acid có thể hợp, nhưng vải và màu vải cũng là chất. Nhãn phải ghi rõ loại vải, và acid không bao giờ được gặp thuốc tẩy."
