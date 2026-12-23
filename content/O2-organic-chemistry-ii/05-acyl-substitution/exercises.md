@@ -101,7 +101,7 @@ For @exr:acy-three-from-a-curve. The curve is computed from three constants in t
 :::
 
 ::: exercise exr:acy-why-not {level=2 kind=context}
-**Why not?** A student has an amide and wants the acid chloride. His plan is one line: "Amide + chloride ion → acid chloride. Chloride is a nucleophile, and the word is A L."
+**Why not?** A student has an amide and would like to have the acid chloride. His plan is one line: "Amide + chloride ion → acid chloride. Chloride is a nucleophile, and the word is A L."
 
 - *(a)* Draw the intermediate that he hopes for. The word is right. Where does the plan fail?
 - *(b)* He adds a strong acid, so that the nitrogen atom can leave as ammonia. That repairs one fault. Which fault is left? Use the ladder.

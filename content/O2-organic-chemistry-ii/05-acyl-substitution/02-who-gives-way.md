@@ -37,7 +37,7 @@ The numbers are those of the table of Volume O1, rounded. From the first line to
 
 Two warnings belong to this table. First, $\ce{NH2-}$ almost never leaves in water. Before it has to, it picks up a proton, and then it leaves as ammonia. That is a big help, and an acid gives it. Second, the table is about leaving, and in the last section you saw that the slow step can be the way in. Then the gift of the neighbour counts and the table does not.
 
-Do the two reasons ever disagree? For these compounds they do not. The neighbour that lends its pair well is also the one that leaves badly, and this is no accident. Both times you ask the same question: how much does the atom mind if its pair is shared with somebody else, or not shared at all? So we cannot tell from the order alone which of the two reasons did the work. We can only say that they pull on the same rope.
+Do the two reasons ever disagree? For these compounds they do not. The neighbour that lends its pair well is also the one that leaves badly, and this is no accident. Both times you ask the same question: how much does the atom mind if its pair is shared with somebody else, or not shared at all? So we cannot tell from the order which of the two reasons did the work. We can only say that they pull on the same rope.
 
 ## The ladder {#sec:acy-ladder}
 

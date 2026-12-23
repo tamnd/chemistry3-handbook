@@ -24,7 +24,7 @@ Then the pair at the oxygen atom comes back, the C=O is made again, and now some
 Ethyl acetate and a hydroxide ion. The first arrow of the left drawing is the pair that comes in, and the second one makes room. In the middle all four neighbours are there. On the right the pair of the oxygen atom has come back, and the group with the brown oxygen atom is gone.
 :::
 
-Take a minute for @fig:acy-in-then-out and follow one thing only: the oxygen atom of the C=O. It gets a pair, holds it for a very short time, and gives it back. It is like the friend who holds your bag while you change your coat.
+Take a minute for @fig:acy-in-then-out and follow one thing only: the oxygen atom of the C=O. It gets a pair, holds it for a moment, and gives it back. It is like the friend who holds your bag while you change your coat.
 
 The molecule in the middle has a name, and so has the whole act.
 
@@ -68,7 +68,7 @@ What a middle can do with the mark. Eight esters start, all marked. Some go forw
 
 And this is what was found. The ester that was taken out before the end had lost a part of its heavy oxygen, with acid and also with base [@columbiaacyl2026]. An ester that nobody has touched cannot lose an atom. Something came in, stayed long enough to change places, and went out again. The middle exists.
 
-One more mark tells which bond is cut. Put the heavy oxygen on the *other* side, between the C=O and the ethyl group of ethyl propanoate, and let hydroxide finish the work. All of it could end up in the acid, or all of it in the ethanol. It was found in the ethanol [@columbiaacyl2026]. So the cut is between the C=O and the oxygen atom, just where move L makes it. <!-- chb:allow N007 the place is the point -->
+One more mark tells which bond is cut. Put the heavy oxygen on the *other* side, between the C=O and the ethyl group of ethyl propanoate, and let hydroxide finish the work. All of it could end up in the acid, or all of it in the ethanol. It was found in the ethanol [@columbiaacyl2026]. So the cut is between the C=O and the oxygen atom, at the place where move L makes it.
 
 ::: example ex:acy-which-oxygen (Where did the hydroxide go?)
 *Ethyl propanoate is cut by hydroxide that is made of heavy oxygen, and the ester itself has only common oxygen. Where is the heavy oxygen at the end, if nothing turns back on the way?*

@@ -42,7 +42,7 @@ A piece of nylon 6,6. One link is marked, and to the left and to the right of it
 
 The long molecule in @fig:acy-nylon is a [[polymer>|polymer]], here a polyamide. It is made of two units with six carbon atoms each, so its name is nylon 6,6 [@wikipedianylon662026]. For each link one molecule of water has gone.
 
-You know the link already. It is the C=O with a nitrogen atom beside it, the most patient link that a neutral neighbour can make. That is what one wants in a rope.
+You know the link already. It is the C=O with a nitrogen atom beside it, the most patient link that a neutral neighbour can make. That is what one asks of a rope.
 
 Wool has the same link. There the units are amino acids, and each unit brings one acid group and one amine group of its own. A protein is a polyamide that was made by a sheep.
 
@@ -54,7 +54,7 @@ Take alcohols with two $\ce{OH}$ groups in the place of the amines, and the link
 A drink bottle and one of its links. One unit has a benzene ring with a C=O at two ends, the other one has two carbon atoms. The bottle is one kind of molecule from the neck to the base, some thousands of links long in each chain.
 :::
 
-Do you worry about the bottle now? An ester waits for years and not for centuries, and there is water inside. But the water is outside of the plastic, and the plastic lets very little of it in. An ester link in the middle of the wall never meets a partner. The numbers of @sec:acy-clock are for single molecules *in* water. For a solid they are the wrong clock.
+Do you worry about the bottle now? An ester waits for years and not for centuries, and there is water inside. But the water is outside of the plastic, and the plastic lets hardly any of it in. An ester link in the middle of the wall never meets a partner. The numbers of @sec:acy-clock are for single molecules *in* water. For a solid they are the wrong clock.
 
 The ester link has a good side, too. What can be opened can be made again. If a bottle is cut at all its ester links, you get back the two units, clean them, and build a new bottle (@fig:acy-bottle-back). Some factories do this. A bacterium found in 2016 does it too. It has an enzyme for this link and lives on the pieces [@wikipediapolyester2026].
 
@@ -70,7 +70,7 @@ Two bonds at a C=O, one atom of difference. One holds a wound for a few weeks, a
 1. In @fig:acy-check-link mark each acyl link, and draw a box around each unit.
 2. For each chain say what comes out when water opens all links.
 3. Acetic acid and an amine give a salt. Why do acetic acid and ethanol not do the same?
-4. A friend wants to make nylon from the two units in water of pH 7, "because an amide is lower on the ladder". Which two things has he forgotten?
+4. A friend hopes to make nylon from the two units in water of pH 7, "because an amide is lower on the ladder". Which two things has he forgotten?
 :::
 
 ::: figure fig:acy-check-link {fig=o2-05-check-mark-the-link width=1}

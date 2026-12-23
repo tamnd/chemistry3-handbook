@@ -198,7 +198,7 @@ At pH 8.1 the hydroxide has $10^{-5.9}$ mol/L. For (b), one in ten is open when 
 | ------------------ | ---: | ---: | ------ |
 | ethyl acetate | 1.4 × 10⁻⁷ | 9 days | yes |
 | propan-2-yl acetate | 3.3 × 10⁻⁸ | 37 days | yes |
-| *tert*-butyl acetate | 1.9 × 10⁻⁹ | 1.8 years | not quite |
+| *tert*-butyl acetate | 1.9 × 10⁻⁹ | 1.8 years | no |
 | phenyl acetate | 1.8 × 10⁻⁶ | 16 hours | yes |
 | N-methylacetamide | 6.9 × 10⁻¹² | 480 years | not at all |
 

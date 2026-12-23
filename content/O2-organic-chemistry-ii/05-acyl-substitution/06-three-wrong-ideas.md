@@ -7,7 +7,7 @@ Each of these ideas starts from something true. In each box, stop after the ques
 ::: misconception mis:acy-one-arrow (Out while the other comes in)
 A student draws hydroxide and ethyl acetate. One arrow goes from the hydroxide to the carbon atom, and one goes from the bond to the ethoxide. What is missing?
 
-The C=O. In this drawing it does nothing, and the reaction becomes an SN2 at a flat carbon atom (@fig:acy-error-sn2). But the ester that is left over loses its marked oxygen atom, and that needs a middle in which the C=O has opened (@sec:acy-heavy-oxygen). Two moves are not a more careful way to draw one move. They are another story, with a valley. We found no study that counted this very drawing. Two studies come near. Students who drew energy profiles mixed up tops and valleys [@popova2018], and students who drew arrows made many kinds of errors with the electrons that move [@flynn2017].
+The C=O. In this drawing it does nothing, and the reaction becomes an SN2 at a flat carbon atom (@fig:acy-error-sn2). But the ester that is left over loses its marked oxygen atom, and that needs a middle in which the C=O has opened (@sec:acy-heavy-oxygen). Two moves are not a more careful way to draw one move. They are another story, with a valley. We found no study that counted this drawing. Two studies come near. Students who drew energy profiles mixed up tops and valleys [@popova2018], and students who drew arrows made many kinds of errors with the electrons that move [@flynn2017].
 :::
 
 ::: figure fig:acy-error-sn2 {fig=o2-05-error-sn2-on-carbonyl width=0.95}

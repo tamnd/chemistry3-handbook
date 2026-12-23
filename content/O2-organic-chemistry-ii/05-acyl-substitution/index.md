@@ -10,7 +10,7 @@ Somebody clears a bathroom shelf. At the back stands an old bottle of aspirin ta
 
 (Nobody takes such tablets. Old medicines go back to a pharmacy, and all medicines are kept where children cannot reach them.)
 
-The smell is a message. Vinegar is ethanoic acid (acetic acid) in water, and nobody had put this acid into the tablets. Aspirin is an ester. In damp air some of its molecules have met water and come apart into two pieces, and acetic acid is one of the pieces [@wikipediaaspirin2026]. The wool has a very similar bond, thousands of times in each of its long molecules. Wool met the same damp air. Its bonds held.
+The smell is a message. Vinegar is ethanoic acid (acetic acid) in water, and nobody had put this acid into the tablets. Aspirin is an ester. In damp air some of its molecules have met water and come apart into two pieces, and acetic acid is one of the pieces [@wikipediaaspirin2026]. The wool has the same kind of bond, thousands of times in each of its long molecules. Wool met the same damp air. Its bonds held.
 
 Look at the two bonds in @fig:acy-opening. A C=O group and one neighbour: that is all there is to see. The neighbour is oxygen in one molecule and nitrogen in the other. Can one atom make the difference between a bottle that gives up and a jumper that you can pass on to your children?
 
@@ -32,7 +32,7 @@ After this chapter you can:
 2. A reaction of the first order has the constant $k = \qty{1.0e-3}{1/s}$. When is half of the substance gone?
 3. The nitrogen atom of an amide has a lone pair. Why do we draw two pictures of the molecule with a double-headed arrow between them, and where is the pair?
 
-The answers are these. In question 1 it is chloride. It is the base of a very strong acid, while hydroxide is the base of water, with p$K_\mathrm{a}$ = 14.00. The stronger the acid, the better its base leaves (@sec:sub-leaver). In question 2 the time is $0.693/k = \qty{693}{s}$, about twelve minutes (@eq:fas-half-life). In question 3 the pair is spread over nitrogen, carbon and oxygen. One drawing with fixed pairs cannot show this, so we need two (@sec:whe-homes). If question 1 was hard, read the page "One page of Volume O1" at the front of this book.
+The answers are these. In question 1 it is chloride. It is the base of one of the strongest acids, while hydroxide is the base of water, with p$K_\mathrm{a}$ = 14.00. The stronger the acid, the better its base leaves (@sec:sub-leaver). In question 2 the time is $0.693/k = \qty{693}{s}$, about twelve minutes (@eq:fas-half-life). In question 3 the pair is spread over nitrogen, carbon and oxygen. One drawing with fixed pairs cannot show this, so we need two (@sec:whe-homes). If question 1 was hard, read the page "One page of Volume O1" at the front of this book.
 
 ## Predict
 

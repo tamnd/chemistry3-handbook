@@ -2,7 +2,7 @@
 title: An Ester, Both Ways
 ---
 
-You can walk the same road to an ester and away from it. This section goes both ways, first with an acid as the helper and then with a base. The two helpers look like twins, and they end in very different places.
+You can walk the same road to an ester and away from it. This section goes both ways, first with an acid as the helper and then with a base. The two helpers look like twins, and they end in two different places.
 
 ## With an acid as the helper {#sec:acy-with-acid}
 
@@ -131,7 +131,7 @@ Fats are esters too. A fat molecule has one glycerol part with three arms, and a
 A fat, cut at its three ester bonds. Glycerol goes away, and three carboxylate ions with long chains are left. These ions are soap. The drawing shows which bond opens, and it is no recipe.
 :::
 
-Each piece that comes off is a carboxylate ion with a long tail. Its head likes the company of water, and its tail does not fit in there. This is soap, and Volume E1 tells what it does with a dirty shirt. The hydrolysis of an ester with a base has its old name from here, *saponification*, from the Latin word for soap [@wikipediasaponification2026].
+Each piece that comes off is a carboxylate ion with a long tail. Its head is at home in water, and its tail does not fit in there. This is soap, and Volume E1 tells what it does with a dirty shirt. The hydrolysis of an ester with a base has its old name from here, *saponification*, from the Latin word for soap [@wikipediasaponification2026].
 
 This is a drawing, and nobody makes soap from fat and a strong base at home after this page. A strong base cuts esters wherever it finds them. The outer skin and the front of an eye have no label that says "not for you".
 
