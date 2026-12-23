@@ -40,7 +40,7 @@ We read only the abstracts of the four studies.
 
 ## Where it goes
 
-Chapter 10 takes the 103 degrees and finds the hydrogen bond. Chapter 11 puts all kinds of solids side by side. Why oil and water do not mix is a question for S17. P1, Chapter 14, has the pull as a law with the sixth power of the distance (@sec:clouds-that-lean) and the numbers for two dipoles (@sec:poles-that-turn).
+Chapter 10 takes the 103 degrees and finds the hydrogen bond. Chapter 11 puts all kinds of solids side by side. Why oil and water do not mix is a question for S16. P1, Chapter 14, has the pull as a law with the sixth power of the distance (@sec:clouds-that-lean) and the numbers for two dipoles (@sec:poles-that-turn).
 
 ## Talk about it
 

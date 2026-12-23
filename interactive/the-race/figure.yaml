@@ -1,0 +1,51 @@
+# A2, chapter 2. Four ions with one charge each on a track of 1 m, with t = L sqrt(m / (2 z e U)). The still picture is
+# figs/A2/a2-02-the-race.py.
+inputs:
+  - key: voltage
+    label: {en: "Voltage in V", vi: "Hiệu điện thế, V"}
+    min: 1000
+    max: 5000
+    step: 500
+    start: 3000
+  - key: moment
+    label: {en: "Time after the start in µs", vi: "Thời gian sau lúc xuất phát, µs"}
+    min: 0
+    max: 18
+    step: 0.5
+    start: 6
+readout:
+  - key: first
+    label: {en: "Arrival of 43 u in µs", vi: "Ion 43 u đến đích sau, µs"}
+    digits: 2
+  - key: last
+    label: {en: "Arrival of 58 u in µs", vi: "Ion 58 u đến đích sau, µs"}
+    digits: 2
+  - key: gap
+    label: {en: "Gap between 43 u and 44 u in ns", vi: "Khoảng cách giữa 43 u và 44 u, ns"}
+    digits: 0
+say:
+  start:
+    en: "All four got the same energy and stand at the start. Move the time."
+    vi: "Cả bốn ion nhận cùng một năng lượng và đang ở vạch xuất phát. Hãy kéo thanh thời gian."
+  run:
+    en: "The lightest ion is in front, and the heaviest one is far behind. Nobody has arrived yet."
+    vi: "Ion nhẹ nhất dẫn đầu, còn ion nặng nhất ở xa phía sau. Chưa ion nào đến đích."
+  some:
+    en: "Ions that have arrived: {n}. Each one leaves a mark at its own time."
+    vi: "Số ion đã đến đích: {n}. Mỗi ion để lại một vạch ở đúng thời điểm của nó."
+  all:
+    en: "All four are in. The marks for 43 u, 44 u and 45 u stand close together: the gap from 43 u to 44 u is {gap} ns. A higher voltage makes it smaller."
+    vi: "Cả bốn ion đã đến. Các vạch của 43 u, 44 u và 45 u nằm sát nhau: 43 u và 44 u chỉ cách nhau {gap} ns. Hiệu điện thế càng cao thì khoảng này càng nhỏ."
+# By a separate program with the CODATA values of u and e: 1000 V gives 14.928, 15.100, 17.337 µs; 3000 V gives 8.618, 8.718, 10.009 µs;
+# 5000 V gives 6.676, 6.753, 7.753 µs for 43, 44 and 58 u.
+checks:
+  - in: {voltage: 3000, moment: 0}
+    out: {first: 8.618425955358, last: 10.009392594753, gap: 99.638292274534, say: start}
+  - in: {voltage: 3000, moment: 6}
+    out: {first: 8.618425955358, last: 10.009392594753, gap: 99.638292274534, say: run}
+  - in: {voltage: 3000, moment: 9}
+    out: {first: 8.618425955358, last: 10.009392594753, gap: 99.638292274534, say: some}
+  - in: {voltage: 1000, moment: 18}
+    out: {first: 14.927551635950, last: 17.336776527015, gap: 172.578584598890, say: all}
+  - in: {voltage: 5000, moment: 7}
+    out: {first: 6.675804039125, last: 7.753242165026, gap: 77.179489324763, say: some}
