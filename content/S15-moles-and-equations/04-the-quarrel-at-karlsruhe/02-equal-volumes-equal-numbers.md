@@ -61,10 +61,10 @@ One doubt stays. A half could be more than one atom, because the volumes say onl
 
 ## How many times as heavy? {#sec:kar-against-hydrogen}
 
-Avogadro's idea does a second job, and it is a job for each day in the laboratory. If two equal bottles have the same number of molecules, the scale compares single molecules. Put another gas into the second bottle of @fig:kar-swap-the-gas and see.
+Avogadro's idea does a second job, and it is a job for each day in the laboratory. If two equal bottles have the same number of molecules, the scale compares single molecules. Put another gas beside the hydrogen, as in @fig:kar-swap-the-gas, and see.
 
 ::: figure fig:kar-swap-the-gas {fig=s15-04-swap-the-gas width=1 interactive=swap-the-gas}
-Two bottles of one litre at 25 °C and 1 bar. The left one always has hydrogen. The scale shows the mass of the gas, without the bottle. The last line says how many times the right gas is as heavy as the left one. The masses are from a table of measured gases [@webbook2026].
+Bottles of one litre at 25 °C and 1 bar. The first one always has hydrogen. The scale shows the mass of the gas, without the bottle. The last line says how many times a gas is as heavy as the hydrogen. The masses are from a table of measured gases [@webbook2026].
 :::
 
 ::: definition def:kar-relative-gas-density (Relative gas density) {lean="none: a definition, with nothing to prove"}

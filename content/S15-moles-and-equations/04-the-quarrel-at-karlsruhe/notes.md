@@ -37,5 +37,5 @@ Section 2.4 of volume P1 has the same two steps with more numbers, and it says w
 ## Talk about it
 
 1. Fifty years lay between Avogadro's idea and its use by many. What could have made it faster?
-2. The chemists of 1860 could not agree, and they still met for three days. Was it worth the journey?
+2. The chemists of 1860 could not agree, and they still met for three days. Was it worth the long way?
 3. Is there a question today on which all people agree about the measured facts and still fight about what they mean?

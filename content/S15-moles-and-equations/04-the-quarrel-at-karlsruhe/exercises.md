@@ -65,7 +65,10 @@ A gas is 14 times as heavy as hydrogen. @ex:kar-fourteen-times has three candida
 ::: exercise exr:kar-a-table-with-thirteen {level=3 kind=data views=true}
 @fig:kar-no-half-step has eight compounds of carbon. A friend says that one atom of carbon has the number 13. Another says 24, and a third one says 6.
 
-(a) Which of the eight rows break with 13? (b) Which break with 24? (c) Which break with 6? (d) Why do we take 12 and not 6?
+(a) Which of the eight rows break with 13?
+(b) Which break with 24?
+(c) Which break with 6?
+(d) Why do we take 12 and not 6?
 :::
 
 ::: exercise exr:kar-air-of-a-city {level=3 kind=estimation}
@@ -83,7 +86,11 @@ Suppose that Cannizzaro had found only gases with two or four atoms of carbon in
 ::: exercise exr:kar-what-a-vote-can-do {level=3 kind=context}
 Sort these questions into two lists: "people can settle it by a vote" and "a vote cannot settle it".
 
-(a) Does the sign for oxygen get a bar? (b) How many atoms of hydrogen are in a molecule of water? (c) What number do we call a mole? (d) How many molecules are in one litre of a gas at 25 °C and 1 bar? (e) Do we give half a molecule of hydrogen the number 1?
+(a) Does the sign for oxygen get a bar?
+(b) How many atoms of hydrogen are in a molecule of water?
+(c) What number do we call a mole?
+(d) How many molecules are in one litre of a gas at 25 °C and 1 bar?
+(e) Do we give half a molecule of hydrogen the number 1?
 
 What do the questions of each list have in common?
 :::

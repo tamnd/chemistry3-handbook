@@ -16,7 +16,7 @@ In September 1860 chemists from many countries came to the town of Karlsruhe to 
 
 After this chapter you can:
 
-- show that the masses alone fit two formulas for water;
+- show that the masses by themselves fit two formulas for water;
 - say what equal volumes of gases have in common;
 - say which litres show that a molecule of hydrogen has two halves, and which litres then give H₂O;
 - find the molar mass of a gas from how many times it is as heavy as hydrogen or air;

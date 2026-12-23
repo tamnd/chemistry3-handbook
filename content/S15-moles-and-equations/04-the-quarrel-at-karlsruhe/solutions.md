@@ -114,7 +114,10 @@ In C₂H₄ carbon has 24 of 28 units: 24/28 = 0.857, or 86 percent. In CO it ha
 ::: solution exr:kar-a-table-with-thirteen
 *Hint.* Divide each share by the number of your friend. A row breaks when the result is not a whole number.
 
-(a) 12/13, 24/13, 36/13 and 48/13 are not whole numbers. Carbon monoxide would have less than one atom. A weighing with a doubt of one percent does not help, because 12 and 13 are eight percent apart. (b) 12/24 is one half, and 36/24 is one and a half. The rows with 24 and 48 stay good. (c) 12, 24, 36 and 48 are 2, 4, 6 and 8 times 6. (d) With 6, carbon would come in pairs in each row. The law of atoms takes the largest number that divides all shares, and this is 12. A gas with 6 or 18 of carbon would change it, and nobody has found one.
+(a) 12/13, 24/13, 36/13 and 48/13 are not whole numbers. Carbon monoxide would have less than one atom. A weighing with a doubt of one percent does not help, because 12 and 13 are eight percent apart.
+(b) 12/24 is one half, and 36/24 is one and a half. The rows with 24 and 48 stay good.
+(c) 12, 24, 36 and 48 are 2, 4, 6 and 8 times 6.
+(d) With 6, carbon would come in pairs in each row. The law of atoms takes the largest number that divides all shares, and this is 12. A gas with 6 or 18 of carbon would change it, and nobody has found one.
 :::
 
 ::: answer exr:kar-air-of-a-city

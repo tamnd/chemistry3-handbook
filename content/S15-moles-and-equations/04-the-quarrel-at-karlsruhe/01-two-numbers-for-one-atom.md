@@ -27,6 +27,10 @@ $$ \frac{\qty{88.8}{g}}{\qty{11.2}{g}} = 7.9. $$
 **Check in your head.** 1 to 8 and 2 to 16 are the same ratio. Both cards agree with the scale.
 :::
 
+::: informal (In this book we say)
+A *mass ratio* says how many grams of one element go with one gram of the other. A *formula* says how many atoms go together. You need one more fact to go from the first to the second.
+:::
+
 @fig:kar-two-ways-to-share shows the same masses as particles. On the left the oxygen atoms are light, and there are as many of them as hydrogen atoms. On the right they are twice as heavy, and there are half as many. The total mass is the same.
 
 ::: figure fig:kar-two-ways-to-share {fig=s15-04-two-ways-to-share width=1}
@@ -34,10 +38,6 @@ The same 72 units of water, drawn from each card. Left: eight molecules of HO, w
 :::
 
 You can go on. The formula HO₂ fits the scale too, if you give the oxygen atom the right number. Each formula has its own number, and each number has its own formula. The scale gives one fact, and you ask it for two.
-
-::: informal (In this book we say)
-A *mass ratio* says how many grams of one element go with one gram of the other. A *formula* says how many atoms go together. You need one more fact to go from the first to the second.
-:::
 
 ## One step further: a wrong number runs on {#sec:kar-wrong-number}
 
