@@ -1,0 +1,12 @@
+key: usgsprices2013
+type: report
+title: "Metal Prices in the United States Through 2010"
+publisher: U.S. Geological Survey, Scientific Investigations Report 2012-5188
+year: 2013
+doi: 10.3133/sir20125188
+url: https://pubs.usgs.gov/sir/2012/5188/
+accessed: 2026-12-23
+open: true
+note: Yearly mean prices in dollars of each year, by the staff of the National Minerals Information Center. Many old years have no value.
+uses:
+  I1/07: "The price of aluminium from 1850 to 2010, and that of zinc in 1887."
