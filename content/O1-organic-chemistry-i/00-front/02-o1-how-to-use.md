@@ -65,4 +65,4 @@ Read the safety box of a home lab from its first to its last line before you put
 
 ## Figures that move
 
-In the reader on the website, 44 figures of this volume move. You turn a molecule, you pull a hill up or down, or you choose a partner and see where the arrow goes. In the PDF and in the EPUB they stand still, and the text never needs the movement.
+In the reader on the website, 51 figures of this volume move. You turn a molecule, you pull a hill up or down, or you choose a partner and see where the arrow goes. In the PDF and in the EPUB they stand still, and the text never needs the movement.
