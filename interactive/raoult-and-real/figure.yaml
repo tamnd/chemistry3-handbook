@@ -3,7 +3,7 @@
 # this pair of coefficients. The still picture has three measured mixtures: figs/P3/p3-10-raoult-and-real.py.
 inputs:
   - key: g
-    label: {en: "Coefficient of both at half and half, <var>γ</var>", vi: "Hệ số hoạt độ của cả hai khi trộn một nửa với một nửa, <var>γ</var>"}
+    label: {en: "Two invented liquids. Coefficient of both at half and half, <var>γ</var>", vi: "Hai chất lỏng giả định. Hệ số hoạt độ của cả hai khi trộn một nửa với một nửa, <var>γ</var>"}
     min: 0.6
     max: 1.6
     step: 0.05
