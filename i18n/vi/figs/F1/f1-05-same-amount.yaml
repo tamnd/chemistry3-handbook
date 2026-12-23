@@ -1,0 +1,5 @@
+"injection": "mũi tiêm"
+"tablet": "viên nén"
+"concentration (mg/L)": "nồng độ (mg/L)"
+"time (h)": "thời gian (h)"
+"The concentration of a drug in milligrams per litre against the time in hours. After the injection it starts at 12.5 and falls to half in 4 hours. After the tablet it climbs from zero to a top of 8.4 after about 2 hours, crosses the first curve and then stays above it. Both areas are 72.": "Nồng độ của một thứ thuốc tính bằng miligam trên lít theo thời gian tính bằng giờ. Sau mũi tiêm, nó bắt đầu ở 12,5 và còn một nửa sau 4 giờ. Sau viên nén, nó leo từ không đến chỗ cao nhất là 8,4 sau khoảng 2 giờ, cắt đường thứ nhất rồi nằm trên đường ấy. Cả hai diện tích đều là 72."
