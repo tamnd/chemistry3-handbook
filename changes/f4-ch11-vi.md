@@ -1,0 +1,2 @@
+- Added: Chapter 11 of F4, "Left and Right", in Vietnamese, with the Vietnamese labels of 53 figures.
+- Fixed: in F4 Chapter 11 the description of the answer figure for tartaric acid says now that both OH groups are on a broken wedge, in English and in Vietnamese.

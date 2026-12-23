@@ -82,7 +82,11 @@ A simulated part two with 10, 20 and 50 mL, for a scale that shows 1.5 percent t
 | Coin by itself, g | 7.5 | |
 | Display after 10, 20 and 50 mL, g | 10.1, 20.3, 50.7 | |
 
-For question 4 you can use the coins once more. In a country with the euro, ten coins of one euro have a mass of about 75.2 g (@sec:what-repeating-cannot-do). The scale meets the coins without the syringe. If it shows 1.5 percent too much there as well, it is the scale.
+For question 4 you can use the coins once more. In a country with the euro, ten coins of one euro have a mass of about 75.2 g (@sec:what-repeating-cannot-do). The scale meets the coins without the syringe. If it shows 1.5 percent too much there as well, it is the scale (@fig:tru-lab-two-suspects).
+
+::: figure fig:tru-lab-two-suspects {fig=f3-04-lab-two-suspects width=1}
+Two tests of one scale. The syringe and the scale both have a part in the first one, and only the scale has a part in the second. A fault that shows up in both belongs to the scale. The displays are simulated for a scale that shows 1.5 percent too much.
+:::
 
 ## It did not work?
 

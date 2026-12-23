@@ -77,7 +77,11 @@ We want the density of pure water near 20 °C, and a doubt of \qty{0.05}{kg/m^3}
 
 From 19 to 21 °C the density falls from 998.41 to \qty{998.00}{kg/m^3}. That is \qty{0.41}{kg/m^3} for two degrees, or \qty{0.21}{kg/m^3} for one. A doubt of \qty{0.05}{kg/m^3} therefore allows
 $$ \frac{\qty{0.05}{kg/m^3}}{\qty{0.21}{kg/m^3}} = 0.24 $$
-of a degree. So "at 20 °C" is good enough only if the thermometer and the water agree to about a quarter of a degree.
+of a degree. So "at 20 °C" is good enough only if the thermometer and the water agree to about a quarter of a degree. @fig:val-how-sharp reads the same from the line.
+:::
+
+::: figure fig:val-how-sharp {fig=f3-01-how-sharp width=0.8}
+The density read backwards. A doubt of \qty{0.05}{kg/m^3} on the upright axis goes to the line and comes down as a strip of 0.24 degrees. Data: [@nistfluid2026].
 :::
 
 This is the other way to use the idea. First decide how sure the result must be. Then you can compute how sharp each condition in the description has to be, and which ones you may forget. In the same example, does it matter if the pressure of the air changes with the weather? Hardly: a change by a twentieth of an atmosphere moves the density of water by about \qty{0.002}{kg/m^3}.

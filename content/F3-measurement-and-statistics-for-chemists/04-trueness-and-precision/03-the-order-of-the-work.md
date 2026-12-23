@@ -20,6 +20,12 @@ Before we blame the apparatus, we must hear the other side. Maybe nothing happen
 
 Suppose that nothing changed between the rounds. Then both results of a pair come from the same crowd, and it does not matter which of them was made first. So the first is the higher one as often as the second. That is the toss of a coin. The question now reads: if you toss a coin 46 times, how often does one side come up 38 times or more?
 
+Before we count for 46 pairs, look at five. There all the rows fit on one page, and you can count them with a finger (@fig:tru-signs-of-five).
+
+::: figure fig:tru-signs-of-five {fig=f3-04-signs-of-five width=1}
+All $2^5 = 32$ rows of signs that five pairs can give, sorted by the number of ups. If nothing changed, each row is as likely as each other one. The two frames hold the rows with one up or fewer and those with one down or fewer. They are $6 + 6 = 12$ of 32 rows, so four against one says next to nothing.
+:::
+
 ::: derivation der:tru-signs (The chance of a one-sided count)
 We use only the direction of each difference and not its size.
 
