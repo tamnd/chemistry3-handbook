@@ -15,7 +15,7 @@ inputs:
     step: 1
     start: 0
 readout:
-  - key: off
+  - key: above
     label: {en: "Your point above the line", vi: "Điểm của bạn cao hơn đường thẳng"}
     unit: "degrees"
     digits: 0
@@ -35,10 +35,10 @@ say:
 # From a second program (numpy, a straight line through the three points).
 checks:
   - in: {guess: 0, show: 0}
-    out: {off: 92.68666666666658, say: high}
+    out: {above: 92.68666666666658, say: high}
   - in: {guess: -95, show: 0}
-    out: {off: -2.313333333333418, say: near}
+    out: {above: -2.313333333333418, say: near}
   - in: {guess: -150, show: 0}
-    out: {off: -57.31333333333342, say: low}
+    out: {above: -57.31333333333342, say: low}
   - in: {guess: -95, show: 1}
-    out: {off: -2.313333333333418, gap: 192.68666666666658, say: shown}
+    out: {above: -2.313333333333418, gap: 192.68666666666658, say: shown}

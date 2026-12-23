@@ -59,9 +59,7 @@ Ask two questions about each pair: is there an H on N, O or F, and does the othe
 - E, hydrogen fluoride and hydrogen fluoride: yes.
 
 @fig:ice-solution-pairs shows the lines.
-:::
 
-::: solution exr:ice-which-pairs
 ::: figure fig:ice-solution-pairs {fig=s14-10-solution-which-pairs width=1}
 The five pairs with their dotted lines. In B and D there is none.
 :::
@@ -120,7 +118,7 @@ The five pairs with their dotted lines. In B and D there is none.
 :::
 
 ::: solution exr:ice-three-methyls
-(a) Methanol: $6 + 8 + 4 = 18$. Methanethiol: $6 + 16 + 4 = 26$. Fluoromethane: $6 + 9 + 3 = 18$. By size alone $\ce{CH3SH}$ comes first. It boils 84 degrees higher than $\ce{CH3F}$, and this fits.
+(a) Methanol: $6 + 8 + 4 = 18$. Methanethiol: $6 + 16 + 4 = 26$. Fluoromethane: $6 + 9 + 3 = 18$. By size only, $\ce{CH3SH}$ comes first. It boils 84 degrees higher than $\ce{CH3F}$, and this fits.
 
 (b) In methanol one H sits on O, and the O has lone pairs. It has eight electrons fewer than $\ce{CH3SH}$, and it still boils 59 degrees higher. Sulfur is not one of the three elements of @mod:ice-hydrogen-bond.
 
@@ -277,7 +275,7 @@ For (c): how many neighbours can a molecule have in an open net, and how many li
 ::: solution exr:ice-sea-of-ammonia
 (a) $0.817 > 0.732$, so the solid is denser and sinks.
 
-(b) One gram needs $1/0.732 = 1.366$ cm³ as a liquid and $1/0.817 = 1.224$ cm³ as a solid. $(1.366 - 1.224)/1.366 = 0.104$, so 10 percent. The two numbers were not measured at the same temperature, −76 and −79 °C, and this changes the result very little.
+(b) One gram needs $1/0.732 = 1.366$ cm³ as a liquid and $1/0.817 = 1.224$ cm³ as a solid. $(1.366 - 1.224)/1.366 = 0.104$, so 10 percent. The two numbers were not measured at the same temperature, −76 and −79 °C, and this changes the result only a little.
 
 (c) In the net of ice each molecule gives two H and takes two, and all four lines are strong and straight. Ammonia has one lone pair for its three H. It cannot build a net with four straight lines at each molecule. In the solid the one pair serves three neighbours with weak, bent lines, and the molecules can lie closer together.
 

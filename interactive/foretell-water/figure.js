@@ -12,7 +12,7 @@ chbFigure("foretell-water", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var off = v.guess - onLine(2);
-      return { off: off, gap: MEASURED - onLine(2), say: v.show ? "shown" : Math.abs(off) <= 5 ? "near" : off > 0 ? "high" : "low" };
+      return { above: off, gap: MEASURED - onLine(2), say: v.show ? "shown" : Math.abs(off) <= 5 ? "near" : off > 0 ? "high" : "low" };
     },
     draw: function (v, m, t) {
       function to(a, b, c, d) { return "M" + t.f2(a) + " " + t.f2(b) + "L" + t.f2(c) + " " + t.f2(d); }
