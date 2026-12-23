@@ -1498,14 +1498,6 @@
     en: [pair distribution functions]
   home: P6/11-the-structure-of-a-liquid
   prerequisites: [pair-potential]
-- id: coordination-number
-  term:
-    en: coordination number
-    vi: số phối trí
-  forms:
-    en: [coordination numbers]
-  home: P6/11-the-structure-of-a-liquid
-  prerequisites: [pair-distribution-function]
 - id: potential-of-mean-force
   term:
     en: potential of mean force
