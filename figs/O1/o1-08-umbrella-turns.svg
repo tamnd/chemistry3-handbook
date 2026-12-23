@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure o1-08-umbrella-turns from figs/O1/o1-08-umbrella-turns.py, function umbrella_turns; fig:sub-umbrella -->
-<metadata id="m3-figure">{"name": "o1-08-umbrella-turns", "source": "figs/O1/o1-08-umbrella-turns.py", "function": "umbrella_turns", "labels": ["fig:sub-umbrella"], "sha256": "a8df24c6e06c3ca166cabf56c484f79170825e0e9f4575652e8308f2a79b5d0f", "kind": "drawing", "alt": "Five moments from left to right. A blue ball O comes from the left to a dark carbon ball with three white hydrogen balls and a brown ball Br on the right. The three hydrogen balls lean to the left in the first moment, they stand upright in the middle one, and they lean to the right in the last one, where Br is far away."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-umbrella-turns", "source": "figs/O1/o1-08-umbrella-turns.py", "function": "umbrella_turns", "labels": ["fig:sub-umbrella"], "sha256": "f552ed958daa97471ee4b1994cbc2e871bbd70edf3cffd2d0056d4ba8e19ef50", "kind": "drawing", "alt": "Five moments from left to right. A blue ball O comes from the left to a dark carbon ball with three white hydrogen balls and a brown ball Br on the right. The three hydrogen balls lean to the left in the first moment, they stand upright in the middle one, and they lean to the right in the last one, where Br is far away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

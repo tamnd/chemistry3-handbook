@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure o1-08-two-clocks-run from figs/O1/o1-08-two-clocks-run.py, function two_clocks_run; fig:sub-clocks-run -->
-<metadata id="m3-figure">{"name": "o1-08-two-clocks-run", "source": "figs/O1/o1-08-two-clocks-run.py", "function": "two_clocks_run", "labels": ["fig:sub-clocks-run"], "sha256": "952c52362309e029c35d609e761f368655b8be0d456672093f65da39d57ebda3", "kind": "drawing", "alt": "Sixty molecules in six rows. Forty-two are blue and have the iodine on the right, eighteen are red and have it on the left. Twenty-four have a filled, new iodine. Below, two bars: new iodine 40 percent, rotation that is left 40 percent, with a mark at 37 percent for the rule."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-two-clocks-run", "source": "figs/O1/o1-08-two-clocks-run.py", "function": "two_clocks_run", "labels": ["fig:sub-clocks-run"], "sha256": "ca106b77b466a70880a3ca59801c1dd4bfe73b2556707b2efc277f90eb9f5131", "kind": "drawing", "alt": "Sixty molecules in six rows. Forty-two are blue and have the iodine on the right, eighteen are red and have it on the left. Twenty-four have a filled, new iodine. Below, two bars: new iodine 40 percent, rotation that is left 40 percent, with a mark at 37 percent for the rule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
