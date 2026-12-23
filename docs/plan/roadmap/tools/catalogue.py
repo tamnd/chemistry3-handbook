@@ -114,7 +114,7 @@ A15|Lab on a Chip, Wearables and Diagnostics|research||380|A7,B1|||9,80
 A16|Chemical Imaging|research||380|A5,A9|||73,9
 A17|Nontarget Analysis and the Exposome|research||380|A10|||4,80,59
 A18|Chemistry at Synchrotrons and X-ray Lasers|research||400|A6,A8||E5|73,75,79
-I1|Main Group Chemistry|undergraduate|2|440|P2|||78
+I1|Main Group Chemistry|undergraduate|2|751|P2|||78
 I2|Coordination Chemistry|undergraduate|3|440|I1,F7|||78
 I3|Organometallic Chemistry|undergraduate|4|440|I2,O2|||29
 I4|Bioinorganic Chemistry|graduate||450|I2,B1|||78,6
@@ -355,6 +355,7 @@ PAGES_FROM_DRAFTS = {
  "S1": "counted in the draft of the whole volume in 14 pt type: 11 chapters 232, front matter 16, back matter with the index 21, solutions 28 (docs/plan/volumes/S1.md, section 2.4).",
  "S2": "counted in the draft of the whole volume in 14 pt type: 11 chapters 252, front matter 16, back matter with the index 15, solutions 26 (docs/plan/volumes/S2.md, section 2.4).",
  "F3": "counted in the draft of the whole volume: 13 chapters 612, front matter 18, back matter with the index 18, solutions 50 (docs/plan/volumes/F3.md, section 2.3).",
+ "I1": "counted in the draft of the whole volume: 14 chapters 640, front matter 24, back matter with the index 25, solutions 62 (docs/plan/volumes/I1.md, section 2.3).",
  "O1": "counted in the draft of the whole volume: 14 chapters 650, solutions 78, index 2; front and back matter 30 from the plan (docs/plan/volumes/O1.md, section 2.3).",
  "P3": "from drafts of all chapters: 14 chapters 680, solutions 60 from their words, index 2; front and back matter 30 from the plan (docs/plan/volumes/P3.md, section 2.3).",
  "P4": "counted in the draft of the whole volume: 15 chapters 652, front matter 18, back matter with the index 23, solutions 58 (docs/plan/volumes/P4.md, section 2.3).",
