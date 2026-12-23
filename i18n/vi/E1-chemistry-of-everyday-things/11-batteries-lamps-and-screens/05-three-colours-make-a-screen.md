@@ -20,7 +20,7 @@ Trắng là đỏ, lục và lam, cả ba đều sáng. Xám cũng thế, với 
 
 Đó có phải là mẹo của nhà sản xuất không? Đó là mẹo của chính mắt bạn. Ở phía sau của mắt có ba loại tế bào nhìn màu, gọi là tế bào nón. Một loại đáp lại mạnh nhất với sóng dài, một loại với sóng trung bình và một loại với sóng ngắn. Điều bạn gọi là màu chính là ba loại ấy đáp lại mạnh yếu ra sao so với nhau [@rodscones2026].
 
-Ánh sáng vàng thật ở 580 nm làm các tế bào nón loại dài và loại trung bình đáp lại, còn loại ngắn thì im lặng. Ánh sáng đỏ cùng với ánh sáng lục cũng làm y như thế (@fig:led-yellow-that-is-not-there). Bộ não nhận được cùng một tin nhắn hai lần, và nó không thể biết rằng có hai người gửi.
+Ánh sáng vàng thật ở 580 nm làm các tế bào nón loại dài và loại vừa đáp lại, còn loại ngắn thì im lặng. Ánh sáng đỏ cùng với ánh sáng lục cũng làm y như thế (@fig:led-yellow-that-is-not-there). Bộ não nhận được cùng một tin nhắn hai lần, và nó không thể biết rằng có hai người gửi.
 
 ::: figure fig:led-yellow-that-is-not-there {fig=e1-11-yellow-that-is-not-there width=1}
 Hai ánh sáng khác nhau và một tin nhắn. Ở trên: chỉ một ánh sáng vàng. Ở dưới: đỏ và lục. Chiều cao của các cột cho thấy mỗi loại tế bào nón đáp lại mạnh đến đâu, vẽ phỏng chừng.

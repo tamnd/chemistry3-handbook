@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Nó giữ chất lỏng cách xa carbon, nên chất lỏng không tiếp tục phân huỷ. Nó được xây bằng lithium, và phần lithium này không đi đâu nữa.
 2. Trong viên pin cũ, lithium đã mất hẳn. Trong viên pin lạnh, lithium còn đủ cả nhưng các ion chậm, và hơi ấm làm điện thoại tỉnh lại.
 3. Nó còn chứa 92 phần trăm. Nó mất nhiều hơn trong một trăm lần sạc đầu, 5 phần trăm, còn trong một trăm lần thứ hai thì mất 3 phần trăm.
-4. Bạn không sạc nó, không ép nó và không chọc thủng nó. Nếu nó nguội, một người lớn đặt nó ở chỗ mát, xa những thứ cháy được, rồi hỏi nhà sản xuất, cửa hàng hoặc nơi thu gom rác. Nếu nó nóng, kêu xì xì, có mùi, rò rỉ, bốc khói hoặc cháy thì không ai cầm nó lên. Mọi người đi ra ngoài, và bạn gọi số cấp cứu. Ở Việt Nam, khi có cháy hãy gọi 114, và nếu không gọi được thì gọi 113.
+4. Bạn không sạc nó, không ép nó và không chọc thủng nó. Nếu nó nguội, một người lớn đặt nó ở chỗ mát, xa những thứ cháy được, rồi hỏi nhà sản xuất, cửa hàng hoặc nơi thu gom rác. Nếu nó nóng, kêu xì xì, có mùi, rò rỉ, bốc khói hoặc cháy thì không ai cầm nó lên. Mọi người đi ra ngoài, và bạn gọi số cấp cứu. Ở Việt Nam, khi pin nóng, kêu xì xì, có mùi, rò rỉ, bốc khói hoặc cháy, hãy gọi 114, kể cả khi chưa thấy lửa, và nếu không gọi được thì gọi 113.
 :::
 
 ::: answer chk:light-from-a-crystal
