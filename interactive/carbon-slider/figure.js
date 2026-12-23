@@ -43,7 +43,7 @@ chbFigure("carbon-slider", (function () {
         out.push(text("num", x, Y(high, 100) - 4, high < 10 ? t.num(high, 1) : t.num(high, 0)));
       });
       out.push(text("lab", 6, 16, vi ? "% của vạch cao nhất" : "% of the tallest bar", "start"));
-      out.push(text("lab", (X0 + X1) / 2, FOOT + 34, vi ? "số nguyên tử cacbon nặng trong ion" : "number of heavy carbon atoms in the ion"));
+      out.push(text("lab", (X0 + X1) / 2, FOOT + 34, vi ? "số nguyên tử carbon nặng trong ion" : "number of heavy carbon atoms in the ion"));
       return out.join("");
     }
   };

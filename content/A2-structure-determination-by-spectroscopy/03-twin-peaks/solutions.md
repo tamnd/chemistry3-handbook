@@ -10,6 +10,8 @@ Write your own answer first, also when you are not sure. Then read. A wrong line
 1. A has one chlorine atom, 100 to 32. B has one bromine atom, with two bars of nearly the same height.
 2. Pair D, at 27 and 29. A chlorine atom needs at least 35 u and a bromine atom 79 u, so there is no room for them. These are two different ions of chloroethane, $\ce{C2H3^+}$ and $\ce{C2H5^+}$. Two units apart is not enough. Look at the masses, too.
 3. Pair C with 4.7 percent: sulfur. Section 4 comes back to it.
+
+The records of MassBank have the endings CHLOROETHANE (A and D), H_1211 (B) and COS (C).
 :::
 
 ::: answer chk:twp-how-many
@@ -91,7 +93,7 @@ One chlorine and one bromine atom; $\ce{C2BrClF2}$.
 1. $77.2 : 100 : 22.6$ is measured, and one of each gives $77.4 : 100 : 24.1$.
 2. At 141 and 143 are twins, so bromine is there, and 35 was lost: the chlorine atom. At 126, 128 and 130 both halogens are there, and 50 was lost: $\ce{CF2}$. At 97 and 99 the ratio is 100 : 32, so only chlorine is there, and 79 was lost: the bromine atom.
 3. $1.8/1.08 = 1.7$, so two.
-4. $176 - 79 - 35 = 62$, and two carbon atoms leave 38, which is two fluorine atoms. Fluorine leaves no mark, because it has one stable isotope. You found it only from masses. The substance is 1-bromo-1-chloro-2,2-difluoroethene. We found no line of hazards for it in PubChem [@pubchem2026]. That is a hole in the list and does not mean that the substance is harmless.
+4. $176 - 79 - 35 = 62$, and two carbon atoms leave 38, which is two fluorine atoms. Fluorine leaves no mark, because it has one stable isotope. You found it only from masses. The substance is 1-bromo-1-chloro-2,2-difluoroethene, and the record is MSBNK-Empa_Air_Pollution-EAP__CBRCLCF2. We found no line of hazards for it in PubChem [@pubchem2026]. That is a hole in the list and does not mean that the substance is harmless.
 :::
 
 ::: answer exr:twp-sulfur-or-carbon
@@ -200,7 +202,7 @@ The verdict falls. A molecule with 23 carbon atoms *and* a sulfur atom would hav
 
 ::: solution exr:twp-break-it
 1. $25.4/1.08 = 23.5$, so 23 or 24 carbon atoms. They give $\frac{23 \cdot 22}{2} \times 0.0108^2$, or 3.0 percent at M+2, and 3.2 for 24. The program forgot them.
-2. Left are 1.1 to 1.3 percent. One oxygen atom gives 0.21, so five to seven of them can explain it. A sulfur atom needs 4.5 and does not fit in.
-3. First stack: 3.0 from ¹³C twice, 1.2 from ¹⁸O, and 0.1 from pairs such as ¹³C with ¹⁷O. Second stack: 3.0 from ¹³C, 4.5 from ³⁴S and 0.2 from ¹³C with ³³S, together 7.6. The second one is much taller than the bar.
+2. Left are 1.1 to 1.3 percent. One oxygen atom gives 0.21, so five or six of them can explain it. A sulfur atom needs 4.5 and does not fit in.
+3. First stack: 3.0 from ¹³C twice, 1.2 from ¹⁸O, and 0.1 from pairs such as ¹³C with ¹⁷O. Second stack: 3.0 from ¹³C, 4.5 from ³⁴S and 0.2 from ¹³C with ³³S, together 7.6 if you round only at the end. The second one is much taller than the bar.
 4. The exact mass. The step from M to M+2 is 2.0067 u for two ¹³C, 2.0042 u for ¹⁸O and 1.9958 u for ³⁴S. The mass of M itself helps too: the formula behind the numbers, $\ce{C23H28O6}$, has its ion at 400.1880 u. The formula is invented as an example, and we did not ask which substances have it.
 :::

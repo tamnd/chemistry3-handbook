@@ -43,7 +43,7 @@ Four molecular ions without a halogen and without sulfur. The heights of M+1 are
 ## Two ideas at once
 
 ::: exercise exr:twp-how-many-bromines {level=2 kind=data}
-Another gas from the collection of Empa. The heights are in percent of the tallest peak [@empaei2025].
+Another gas from the collection of Empa. The heights are in percent of the tallest peak [@empaei2025]. We left out some smaller peaks.
 
 | $m/z$ | 50 | 79 | 81 | 129 | 131 | 189 | 191 | 193 | 208 | 210 | 212 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Another gas from the collection of Empa. The heights are in percent of the talle
 :::
 
 ::: figure fig:twp-cluster {fig=a2-03-problem-cluster width=1}
-For @exr:twp-lost-one. Each group is named by its lightest peak. The heights are in percent of the tallest peak of the record. Measured: Empa, record MSBNK-Empa_Air_Pollution-EAP__CBRCLCF2 of MassBank, CC BY; we drew the bars again from the list, show four groups and left out the others.
+For @exr:twp-lost-one. Each group is named by its lightest peak. The heights are in percent of the tallest peak of the record. Measured: Empa, a record of MassBank, CC BY; its name is in the solution. We drew the bars again from the list, show four groups and left out the others.
 :::
 
 ::: exercise exr:twp-sulfur-or-carbon {level=2 kind=context}

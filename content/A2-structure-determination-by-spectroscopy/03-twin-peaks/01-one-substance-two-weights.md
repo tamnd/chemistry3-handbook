@@ -74,5 +74,5 @@ This small table is all that you need for the chapter. The big numbers at M+2 fi
 :::
 
 ::: figure fig:twp-check-halogen {fig=a2-03-check-which-halogen width=1}
-Four pairs for @chk:twp-which-halogen. In each pair the taller bar is set to 100. Measured: Empa, records with the endings CHLOROETHANE (A and D), H_1211 (B) and COS (C) of MassBank, CC BY; we drew the bars again from the lists.
+Four pairs for @chk:twp-which-halogen. In each pair the taller bar is set to 100. Measured: Empa, three records of MassBank, CC BY; their names are in the answers. We drew the bars again from the lists.
 :::

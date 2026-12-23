@@ -2,13 +2,13 @@
 # Shares of the heavy isotopes from the NIST table (data/A2/halogen-shares). The still picture is figs/A2/a2-03-pattern-builder.py.
 inputs:
   - key: cl
-    label: {en: "Chlorine atoms", vi: "Số nguyên tử clo"}
+    label: {en: "Chlorine atoms", vi: "Số nguyên tử chlorine"}
     min: 0
     max: 4
     step: 1
     start: 2
   - key: br
-    label: {en: "Bromine atoms", vi: "Số nguyên tử brom"}
+    label: {en: "Bromine atoms", vi: "Số nguyên tử bromine"}
     min: 0
     max: 4
     step: 1
@@ -35,13 +35,13 @@ say:
     vi: "Không có nguyên tử halogen nào, và chỉ có một vạch. Hãy thêm một nguyên tử và xem vạch tách ra."
   chlorine:
     en: "Only chlorine. The light weight is three times as common as the heavy one, so the first bars are the tall ones. With four atoms the second bar passes the first."
-    vi: "Chỉ có clo. Loại nhẹ nhiều gấp ba loại nặng, nên các vạch đầu là các vạch cao. Với bốn nguyên tử, vạch thứ hai vượt vạch thứ nhất."
+    vi: "Chỉ có chlorine. Loại nhẹ nhiều gấp ba loại nặng, nên các vạch đầu là các vạch cao. Với bốn nguyên tử, vạch thứ hai vượt vạch thứ nhất."
   bromine:
     en: "Only bromine. Both weights are nearly equally common, so the left half and the right half of the pattern are nearly the same."
-    vi: "Chỉ có brom. Hai loại nặng và nhẹ nhiều gần bằng nhau, nên nửa trái và nửa phải của dãy vạch gần như giống nhau."
+    vi: "Chỉ có bromine. Hai loại nặng và nhẹ nhiều gần bằng nhau, nên nửa trái và nửa phải của dãy vạch gần như giống nhau."
   mixed:
     en: "Both halogens. The bars stand two units apart as before, and chlorine pulls the pattern to the light side."
-    vi: "Có cả hai halogen. Các vạch vẫn cách nhau hai đơn vị, và clo kéo dãy vạch về phía nhẹ."
+    vi: "Có cả hai halogen. Các vạch vẫn cách nhau hai đơn vị, và chlorine kéo dãy vạch về phía nhẹ."
 checks:
   - in: {cl: 0, br: 0}
     out: {m0: 100, m2: 0, m4: 0, bars: 1, say: empty}

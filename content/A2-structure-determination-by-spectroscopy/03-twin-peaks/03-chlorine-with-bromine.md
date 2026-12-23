@@ -38,7 +38,7 @@ Four groups of one gas, $\ce{CBrClF2}$. From the right: both halogens, bromine o
 - 85 and 87 with 100 : 32. Chlorine is in, and bromine has gone, $164 - 85 = 79$.
 - 79 and 81 with 100 : 100. This is the bromine atom itself as an ion.
 
-You have just taken a molecule apart with two signatures and three subtractions. You know that it has one chlorine and one bromine atom, and that each of them can leave without the other. The rest, 50 u, has no pattern at all. That fits with carbon and two atoms of fluorine, the element with one isotope.
+You have taken a molecule apart with two signatures and three subtractions. You know that it has one chlorine and one bromine atom, and that each of them can leave without the other. The rest, 50 u, has no pattern at all. That fits with carbon and two atoms of fluorine, the element with one isotope.
 
 This gas was filled into fire extinguishers under the name halon 1211. It hurts the ozone layer [@epaods2026], and most countries have not made any new one since 1994 [@wikipediahalon2026]. It can make you drowsy and can hurt organs [@pubchem2026]. The laboratory at Empa keeps watch for such gases in the air.
 

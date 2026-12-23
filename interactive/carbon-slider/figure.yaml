@@ -2,7 +2,7 @@
 # Share of carbon-13 from the NIST table (data/A2/halogen-shares). The still picture is figs/A2/a2-03-carbon-slider.py.
 inputs:
   - key: atoms
-    label: {en: "Carbon atoms", vi: "Số nguyên tử cacbon"}
+    label: {en: "Carbon atoms", vi: "Số nguyên tử carbon"}
     min: 1
     max: 120
     step: 1
@@ -13,7 +13,7 @@ readout:
     unit: "%"
     digits: 1
   - key: none13
-    label: {en: "Ions without carbon-13", vi: "Ion không có cacbon-13"}
+    label: {en: "Ions without carbon-13", vi: "Ion không có carbon-13"}
     unit: "%"
     digits: 1
   - key: top
@@ -25,10 +25,10 @@ say:
     vi: "Một phân tử nhỏ. Vạch M+1 thấp, và vạch M+2 còn dưới 1 phần trăm."
   middle:
     en: "M is still the tallest bar. M+1 grows by about 1.1 percent of M with each carbon atom, and M+2 grows faster and faster."
-    vi: "M vẫn là vạch cao nhất. Mỗi nguyên tử cacbon làm M+1 tăng thêm khoảng 1,1 phần trăm của M, còn M+2 tăng ngày càng nhanh."
+    vi: "M vẫn là vạch cao nhất. Mỗi nguyên tử carbon làm M+1 tăng thêm khoảng 1,1 phần trăm của M, còn M+2 tăng ngày càng nhanh."
   large:
     en: "From 93 carbon atoms on, the most common ion has one heavy carbon atom. M is no longer the tallest bar."
-    vi: "Từ 93 nguyên tử cacbon trở lên, ion nhiều nhất có một nguyên tử cacbon nặng. M không còn là vạch cao nhất nữa."
+    vi: "Từ 93 nguyên tử carbon trở lên, ion nhiều nhất có một nguyên tử carbon nặng. M không còn là vạch cao nhất nữa."
 checks:
   - in: {atoms: 1}
     out: {ratio: 1.0815728293, none13: 98.93, top: 0, say: small}

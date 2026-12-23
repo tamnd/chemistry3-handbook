@@ -50,7 +50,7 @@ chbFigure("toss-and-stack", (function () {
         out.push(text("num", x + 28, Math.min(y, Y(h, 100)) - 2, t.num(h, 1) + " %", "start"));
         out.push(text("num", x, FOOT + 15, j));
       });
-      out.push(text("lab", (X0 + X1) / 2, FOOT + 34, vi ? "số nguyên tử clo nặng trong phân tử" : "number of heavy chlorine atoms in the molecule"));
+      out.push(text("lab", (X0 + X1) / 2, FOOT + 34, vi ? "số nguyên tử chlorine nặng trong phân tử" : "number of heavy chlorine atoms in the molecule"));
       out.push(text("lab", 6, 16, vi ? "% số phân tử, vòng tròn: giá trị tính được" : "% of the molecules, rings: computed", "start"));
       return out.join("");
     }

@@ -48,7 +48,7 @@ One round of the game. Draw a card, look, put it back, mix, and draw again. The 
 
 ## Compare {#sec:twp-lab-compare}
 
-The numbers after the ± are the scatter of chance, $\sqrt{N P (1-P)}$ with $N = 100$ pairs (@eq:cha-spread). In about two games of three, a pile lies within this range. @fig:twp-lab-hundred shows the ranges.
+The numbers after the ± are the scatter of chance, $\sqrt{N P (1-P)}$ with $N = 100$ pairs (@eq:cha-spread). In about two games of three, a pile lies within this range. @fig:twp-lab-hundred shows the ranges, and one game that a program played. Two of its three piles lie outside their range, with 50 and 43 pairs. That is no fault of the program. The two numbers belong together: pairs that are missing in one pile must turn up in another.
 
 ::: figure fig:twp-lab-hundred {fig=a2-03-lab-hundred-draws width=1}
 What 100 pairs of cards should give. Bars: computed for a share of one quarter. The line on each bar goes one spread up and one spread down. Dots: one game, simulated by a program. Crosses: the shares of real dichlorine and dichloromethane.

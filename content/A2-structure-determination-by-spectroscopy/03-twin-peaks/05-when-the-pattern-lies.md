@@ -27,7 +27,7 @@ The record says, in percent of the tallest: 47 (7.15), 48 (3.38), 49 (8.03), 50 
 The bar is explained within 0.06 points, and one carbon atom is enough. The even bars go the same way: $\ce{CHCl^{.+}}$ at 48 brings 1.08 to 50, so the molecular ion has 98.9 there. At 52 the sum is 31.6, and the record has 33.1. That is 1.5 points too much, and we do not know why.
 :::
 
-The sign that warns you: *there are peaks at M−1, M−2 or M−3, and the ion has a chlorine or bromine atom.* Then M+1 is a sum, and the number of carbon atoms that you read is too large. Without a halogen atom the same peaks do little harm, because their heavy versions are rare. The bar at 95 of bromomethane is of this kind. Nearly all of it is $\ce{CH2Br^+}$ with ⁸¹Br, which has lost one hydrogen atom.
+The sign that warns you: *there are peaks at M−1, M−2 or M−3, and the ion has a chlorine or bromine atom.* Then M+1 is a sum, and the number of carbon atoms that you read is too large. Without a halogen atom the same peaks do little harm, because their heavy versions are rare. The bar at 95 of bromomethane is of this kind. Most of it is $\ce{CH2Br^+}$ with ⁸¹Br, which has lost one hydrogen atom.
 
 ## Overlap {#sec:twp-overlap}
 

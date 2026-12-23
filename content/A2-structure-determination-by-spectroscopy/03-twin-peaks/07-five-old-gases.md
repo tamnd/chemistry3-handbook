@@ -14,7 +14,7 @@ Can you find the halogens in each group of peaks without looking at the names? A
 
 ::: lab lab:twp-five-halons (Five records, five signatures) {kind=data data=empa-ei}
 
-The heights are in percent of the tallest peak in the record [@empaei2025]. Small peaks are left out.
+The heights are in percent of the tallest peak in the record [@empaei2025]. We left out some of the smaller peaks, also a few that belong to a group.
 
 | Record | Peaks, as $m/z$ (height) |
 | --- | --- |
@@ -27,15 +27,15 @@ The heights are in percent of the tallest peak in the record [@empaei2025]. Smal
 1. *Look.* Put a bracket around each group whose peaks are two units apart. How many groups do you find?
 2. *Compare.* Write the halogens beside each group. Use @fig:twp-family.
 3. *Calculate.* The mass of the lightest peak less the halogens leaves a rest. Which atoms are in the rest?
-4. *Look.* Two of the five records do not have their molecular ion in this table. Which two?
-5. *Calculate.* Set the first peak of a group to 100. Compute how high the second and the third should be. Where is the measured height more than two points of the record's scale away?
-6. *Decide.* Do the large misses go up or down? Are they on the light side or on the heavy side of their group?
+4. *Look.* Which records do not have their molecular ion in this table?
+5. *Calculate.* Set the *first* peak of each group to 100. Compute how high the others in the group should be. Where is the measured height more than two points away on this scale?
+6. *Decide.* Do the large misses go up or down? What would you expect if only chance in counting made them?
 
 :::
 
 ## Compare {#sec:twp-halons-compare}
 
-**The groups.** Record A has two groups, B two, C three, D three and E four. That makes fourteen. Two of them need care. In A, 47 and 49 are no pair: 49 is much taller than 47, and with 51 it makes the group of one chlorine atom. So 47 is a bar whose partner is hidden under 49.
+**The groups.** Record A has two groups, B two, C three, D three and E four. That makes fourteen. One place needs care. In A, 47 and 49 are no pair: 49 is much taller than 47, and with 51 it makes the group of one chlorine atom. So 47 is a bar whose partner is hidden under 49.
 
 **The signatures.**
 
@@ -54,9 +54,9 @@ The heights are in percent of the tallest peak in the record [@empaei2025]. Smal
 
 **The rests.** $83 - 70 = 13$ is CH. $117 - 105 = 12$ is C. $85 - 35 = 50$ is $\ce{CF2}$. $145 - 79 - 35 = 31$ is CF.
 
-**The missing molecules.** Trichloromethane has 118 for its lightest molecule, and tetrachloromethane has 152. Neither is in the table. The record of trichloromethane has a few weak peaks near 118, each below 2 percent, and one of the problems peels them. Record E lacks its molecule as well, with 164, so the right answer to question 4 is *three* and not two. Did you trust the question or the numbers?
+**The missing molecules.** Trichloromethane has 118 for its lightest molecule, and tetrachloromethane has 152. Neither is in the table. The record of trichloromethane has a few weak peaks near 118, each below 2 percent, and one of the problems peels them. Record E lacks its molecule as well, with 164. So the answer to question 4 is B, C and E.
 
-**The misses.** Three peaks are off by more than two points when you compare them within their group: 119 of C, 176 of D and 131 of E. All three are too *high*, and all three are on the heavy side. We do not know the cause. Chance in counting would push some up and some down. Three times up is no strong sign, but it is a reason to ask the people at the instrument. For your work it means that a ratio can be wrong by four or five points in a good record. The number of halogen atoms does not change by that.
+**The misses.** With the first peak of the group at 100, three peaks are off by more than two points. In C, 119 has 100.4 in place of 96.0. In D, 176 has 102.5 in place of 94.6. In E, 131 has 101.6 in place of 97.3. All three are too *high*, and we do not know the cause. That they are heavier than the first peak says nothing: we set the first peak to 100, so it cannot miss. Chance in counting would push some up and some down. Three times up is no strong sign, but it is a reason to ask the people at the instrument. For your work it means that a ratio can be wrong by four to eight points in a good record. The number of halogen atoms does not change by that.
 
 ## Change one thing {#sec:twp-halons-change}
 
