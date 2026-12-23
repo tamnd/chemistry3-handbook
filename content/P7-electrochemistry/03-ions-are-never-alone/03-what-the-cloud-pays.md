@@ -50,7 +50,7 @@ What are the activity coefficients of $\ce{Mg^2+}$ and of $\ce{La^3+}$ at the io
 
 *Solution.* The exponent of the single charge is −0.1174. For two charges it is four times as large, −0.470, and $\gamma = 0.625$. For three charges it is nine times as large, −1.057, and $\gamma = 0.35$.
 
-*Look at the sizes.* An ion with three charges counts for a third in a solution that looks like tap water. The theory is at its limit here, as you saw in @sec:com-straight-line. The next page corrects the 0.35 to 0.40.
+*Look at the sizes.* An ion with three charges counts for a third in a solution that looks like tap water. The theory is at its limit here, as you saw in @sec:com-straight-line. The next section corrects the 0.35 to 0.40.
 :::
 
 ::: figure fig:com-charges-two-and-three {fig=p7-03-charges-two-and-three width=1}

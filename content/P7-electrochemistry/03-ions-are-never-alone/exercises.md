@@ -47,7 +47,7 @@ Somebody counts 10,000 simulated pictures of one plus ion in a salt with single 
 | --- | --- | --- | --- | --- | --- | --- |
 | surplus | 1413 | 2374 | 2081 | 1518 | 1015 | 644 |
 
-(a) Draw the sum from the ion out to $r$ as a curve. To which number must it go, and why? (b) Between which distances is the Debye length? Use that the ball with this radius holds 26 percent of the cloud. (c) Which concentration is it? (d) Draw what you would see in one single picture.
+Four tasks with this table. (a) Draw the sum from the ion out to $r$ as a curve. To which number must it go, and why? (b) Between which distances is the Debye length? Use that the ball with this radius holds 26 percent of the cloud. (c) Which concentration is it? (d) Draw what you would see in one single picture.
 :::
 
 ::: figure fig:com-problem-shells {fig=p7-03-problem-shells width=0.9}

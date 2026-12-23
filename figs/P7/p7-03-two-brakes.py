@@ -10,8 +10,8 @@ from _p7_numbers import E_CHARGE, EPS_0, F, K_B, N_A
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
-SHOWN = {"KCl": ("KCl", "above"), "NaCl": ("NaCl", "below left"), "AgNO3": ("AgNO_3", "below right"), "NH4Cl": ("NH_4Cl", "above"), "HCl": ("HCl", "right"),
-         "HNO3": ("HNO_3", "left"), "CH3COONa": ("CH_3COONa", "above")}
+SHOWN = {"KCl": ("KCl", "above"), "NaCl": ("NaCl", "below"), "AgNO3": ("AgNO_3", "below right"), "NH4Cl": ("NH_4Cl", "above"), "HCl": ("HCl", "below"),
+         "HNO3": ("HNO_3", "right"), "CH3COONa": ("CH_3COONa", "above")}
 
 
 def eps(celsius):
@@ -55,4 +55,4 @@ def two(c):
         words, side = SHOWN[k]
         p = f(TABLE[k][0.0], TABLE[k][0.0] - TABLE[k][2.0])
         measured(c, [p])
-        c.label(p, rf"\mathrm{{{words}}}", pos=side, gap=4)
+        c.label(p, rf"\mathrm{{{words}}}", pos=side, gap=9 if words == "AgNO_3" else 4)

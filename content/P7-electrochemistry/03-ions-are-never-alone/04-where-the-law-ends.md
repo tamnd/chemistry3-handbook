@@ -21,7 +21,7 @@ The product $Ba\sqrt{I_m}$ is the ratio $a/\lambda_\mathrm{D}$.
 The correction is a ratio of lengths again. If $a$ is a tenth of $\lambda_\mathrm{D}$, it takes a tenth from the exponent. So you can say, without any experiment, where the limiting law must fail: *where the cloud is not much larger than the ions.* With $a = \qty{0.5}{nm}$ this begins at some thousandths of a mole.
 
 ::: figure fig:com-add-a-size {fig=p7-03-add-a-size width=1}
-The law with three sizes, against the root of the ionic strength. At the left edge all curves have the slope of the limiting law. The dots are hydrochloric acid and potassium nitrate [@hamer1972].
+The law with three sizes, against the root of the ionic strength. At the left edge all curves have the slope of the limiting law. The dots are hydrochloric acid, and the squares are potassium nitrate [@hamer1972].
 :::
 
 ::: example ex:com-four-formulas (Four numbers for one acid)

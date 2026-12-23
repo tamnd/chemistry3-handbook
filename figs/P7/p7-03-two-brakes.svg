@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p7-03-two-brakes from figs/P7/p7-03-two-brakes.py, function two; fig:com-two-brakes -->
-<metadata id="m3-figure">{"name": "p7-03-two-brakes", "source": "figs/P7/p7-03-two-brakes.py", "function": "two", "labels": ["fig:com-two-brakes"], "sha256": "9a2dcd354e4a9b4636a8de74c12093163cb7b4f742a2e37575836836ddf1fc0c", "kind": "graph", "alt": "The loss at 2 mmol/L against the molar conductivity at the limit, from 0 to 400. A straight line starts at 2.3 and rises to 6.4. A dashed line stays at 2.3, the part of the wind. Seven dots from sodium acetate near 80 to hydrochloric acid near 380 lie on the line or near it. Ammonium chloride lies 1.0 above it."}</metadata>
+<metadata id="m3-figure">{"name": "p7-03-two-brakes", "source": "figs/P7/p7-03-two-brakes.py", "function": "two", "labels": ["fig:com-two-brakes"], "sha256": "822533ff71cc8767c6075f91c69756966a8086c95eb16bb2e26501d71a0022c7", "kind": "graph", "alt": "The loss at 2 mmol/L against the molar conductivity at the limit, from 0 to 400. A straight line starts at 2.3 and rises to 6.4. A dashed line stays at 2.3, the part of the wind. Seven dots from sodium acetate near 80 to hydrochloric acid near 380 lie on the line or near it. Ammonium chloride lies 1.0 above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -318,19 +318,19 @@
 <use xlink:href="#glyph-3-6" x="130.158" y="88.39"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-21" x="88.935" y="112.384"/>
-<use xlink:href="#glyph-3-8" x="95.18" y="112.384"/>
-<use xlink:href="#glyph-3-20" x="99.263" y="112.384"/>
-<use xlink:href="#glyph-3-6" x="105.035" y="112.384"/>
+<use xlink:href="#glyph-3-21" x="102.649" y="113.542"/>
+<use xlink:href="#glyph-3-8" x="108.894" y="113.542"/>
+<use xlink:href="#glyph-3-20" x="112.977" y="113.542"/>
+<use xlink:href="#glyph-3-6" x="118.749" y="113.542"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-22" x="120.797" y="108.27"/>
-<use xlink:href="#glyph-3-23" x="127.006" y="108.27"/>
-<use xlink:href="#glyph-3-21" x="131.474" y="108.27"/>
-<use xlink:href="#glyph-3-24" x="137.719" y="108.27"/>
+<use xlink:href="#glyph-3-22" x="124.299" y="111.772"/>
+<use xlink:href="#glyph-3-23" x="130.509" y="111.772"/>
+<use xlink:href="#glyph-3-21" x="134.976" y="111.772"/>
+<use xlink:href="#glyph-3-24" x="141.221" y="111.772"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="143.991" y="110.146"/>
+<use xlink:href="#glyph-4-1" x="147.493" y="113.649"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-20" x="69.693" y="90.3"/>
@@ -358,16 +358,16 @@
 <use xlink:href="#glyph-3-6" x="135.978" y="71.592"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-25" x="293.015" y="67.198"/>
-<use xlink:href="#glyph-3-20" x="299.537" y="67.198"/>
-<use xlink:href="#glyph-3-6" x="305.309" y="67.198"/>
+<use xlink:href="#glyph-3-25" x="280.018" y="76.031"/>
+<use xlink:href="#glyph-3-20" x="286.54" y="76.031"/>
+<use xlink:href="#glyph-3-6" x="292.312" y="76.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-25" x="258.097" y="58.611"/>
-<use xlink:href="#glyph-3-21" x="264.619" y="58.611"/>
-<use xlink:href="#glyph-3-24" x="270.865" y="58.611"/>
+<use xlink:href="#glyph-3-25" x="291.715" y="58.611"/>
+<use xlink:href="#glyph-3-21" x="298.238" y="58.611"/>
+<use xlink:href="#glyph-3-24" x="304.483" y="58.611"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="277.137" y="60.487"/>
+<use xlink:href="#glyph-4-1" x="310.755" y="60.487"/>
 </g>
 </svg>
