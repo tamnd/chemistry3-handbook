@@ -28,7 +28,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 
 :::
 
-**You need.** One clear cup of soft plastic (250 mL). A small jug with a little cold water (150 mL). A strip of paper tape, a plastic plate, a plastic bowl, a larger jug, a towel. A sheet of paper and a pencil. It takes ten minutes today, a night, and a quarter of an hour tomorrow.
+**You need.** One clear cup of soft plastic (250 mL). A small jug with a little cold water (150 mL). A strip of paper tape, a plastic plate, a plastic bowl, a larger jug, a towel. A sheet of paper and a pencil. It takes ten minutes today, a night, and half an hour tomorrow.
 
 1. Pour the water from the small jug into the cup. The cup stands on the table.
 2. The grown-up puts the tape on the outside of the cup. Its top edge is at the top of the water.
@@ -40,7 +40,7 @@ Pour, mark the line, and then the freezer.
 
 4. The next day the grown-up sets the cup on the table. Look at the line from the side. Look at the edge of the ice and at its middle.
 5. Draw the cup, the line and the ice.
-6. The grown-up lets the ice wait, until it is loose in the cup. Read a page in between.
+6. The grown-up lets the ice wait, until it is loose in the cup. Read a story for a quarter of an hour.
 7. The grown-up fills the bowl with cold water and lays the block on the water.
 8. Look from the side. How much of the ice is over the water?
 
@@ -59,7 +59,7 @@ Perhaps the ice has a small hill in the middle. The water often freezes from the
 And in the bowl? Only a little of the ice was over the water. Most of it was under the water.
 
 ::: note {for=parents}
-Ask: Did we add water? Do not say: You see, I was right. At the edge the ice stands only about 4 mm over the line, and in the bowl only about 4 mm are over the water. These numbers are our calculation, and nobody has measured them for this book. If you see nothing at the edge, look at the middle. If the middle is still water, the night was too short.
+Ask: Did we add water? Do not say: You see, I was right. At the edge the ice stands only about 4 mm over the line, and less when there is a hill in the middle. In the bowl only about 4 mm are over the water. These numbers are our calculation, and nobody has measured them for this book. If you see nothing at the edge, look at the middle. If the middle is still water, the night was too short.
 :::
 
 ::: check chk:the-line-on-the-cup
