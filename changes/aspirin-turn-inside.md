@@ -1,1 +1,0 @@
-- Fixed: the moving figure of aspirin (P1, Chapter 3) stays inside its picture at each turn. The atoms at the ends were cut off.
