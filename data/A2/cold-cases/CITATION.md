@@ -55,7 +55,7 @@ Protons at 400 MHz and carbon at 100 MHz. Each DOI begins with `10.14272/` and e
 ## Files
 
 - `extract/bmrb-lines.csv`: the lists "1D 1H" and "1D 13C" of the 22 records, with the heights that the records give. "line" is a single line, "peak" is a whole signal with one shift. The OH of file 17 at 11.47 ppm stands only in the list of whole signals.
-- `extract/chemotion.csv`: the description of each spectrum, word for word. The descriptions of the proton and carbon spectra have no heights.
+- `extract/chemotion.csv`: the description of each spectrum, word for word. Only the long dash of a range is a hyphen here. The descriptions of the proton and carbon spectra have no heights.
 - `extract/spots.csv`: four HMBC maps and four COSY maps, read by us from the raw files `2rr` of the records. A height is the largest value in a small window around the place where a spot would be, without its sign, divided by the noise of the map. The noise is 1.4826 times the median of all heights without their signs. The table has all places, also the empty ones.
 - `extract/signals.csv`: the sheets of the book. We typed them: a comb of several lines is one signal with its step in Hz, and the lines of the solvent are left out. `fetch.py` looks for each signal in the tables above.
 

@@ -8,7 +8,7 @@ usage:
 This program and CITATION.md tell which record belongs to which file. If you want to solve the files, read them later.
 
 extract/bmrb-lines.csv   the measured lines of the 22 files from the BMRB, with their heights
-extract/chemotion.csv    the descriptions of the 12 substances from the Chemotion Repository, word for word
+extract/chemotion.csv    the descriptions of the 12 substances from the Chemotion Repository, word for word (a hyphen for each long dash)
 extract/spots.csv        the heights of the places in the maps of four files, in units of the noise
 extract/signals.csv      the sheets of the book, typed by us; this program compares them with the first two tables
 """
@@ -42,10 +42,10 @@ CARBONS = {23: [175.8, 159.7, 145.5, 130.5, 120.4, 115.9, 20.8], 25: [168.1, 134
 PRINTED = {
     ("first case", "mass"): "166 (26)|124 (100)|166.0623", ("first case", "infrared"): "3357|1725",
     ("first case", "carbon"): "170.3 (C|156.5 (C|151.3 (C|140.8 (C|114.4 (CH)|114.1 (CH)|106.4 (CH)|21.5 (CH3)|21.3 (CH3)",
-    ("first case", "proton"): "6.48–6.46 (m, 2H)|6.36 (t, J = 1.7 Hz, 1H)|5.65 (br|2.28 (s, 3H)|2.27 (s, 3H)",
+    ("first case", "proton"): "6.48-6.46 (m, 2H)|6.36 (t, J = 1.7 Hz, 1H)|5.65 (br|2.28 (s, 3H)|2.27 (s, 3H)",
     ("second case", "mass"): "208 (|166 (|124 (|208.0728", ("second case", "infrared"): "1762",
     ("second case", "carbon"): "169.2 (|151.0 (|140.5 (|119.8 (|112.6 (|21.5 (|21.2 (",
-    ("second case", "proton"): "6.80–6.79 (m, 2H)|6.72 (t, J = 1.8 Hz, 1H)|2.35 (s, 3H)|2.27 (s, 6H)",
+    ("second case", "proton"): "6.80-6.79 (m, 2H)|6.72 (t, J = 1.8 Hz, 1H)|2.35 (s, 3H)|2.27 (s, 6H)",
     ("sealed case", "mass"): "236 (6)|194 (35)|152 (93)|137 (100)|236.0681",
     ("sealed case", "infrared"): "1765 (vs)|1684 (vs)|1604 (s)|1579|1366|1248|1186|1149|1119|1013",
     ("sealed case", "carbon"): "196.4 (|169.1 (|168.4 (|154.1 (|150.2 (|131.5 (|128.2 (|119.2 (|117.5 (|29.5 (|21.2 (",
@@ -108,7 +108,7 @@ def descriptions(folder):
                 a = json.loads(ask("https://api.datacite.org/dois/" + doi))["data"]["attributes"]
                 if a["rightsList"][0]["rightsIdentifier"] != "cc-by-4.0":
                     fault(f"another licence: {doi}")
-                table.append([case, witness, doi, " ".join(a["descriptions"][0]["description"].split())])
+                table.append([case, witness, doi, " ".join(a["descriptions"][0]["description"].split()).replace("\u2013", "-")])
         write(path, ["case", "witness", "doi", "description"], table)
 
 
@@ -196,7 +196,7 @@ def check():
             wide = 0.06 if r["witness"] == "carbon" else 0.02
             if not any(min(ends) - wide <= v <= max(ends) + wide for v in lines[key]):
                 fault(f"file {key}: no line at {r['shift']}")
-        elif r["shift"].replace(" to ", "\u2013") not in texts[key].split("δ", 1)[1]:
+        elif r["shift"].replace(" to ", "-") not in texts[key].split("δ", 1)[1]:
             fault(f"file {key}: {r['shift']} is not in the description")
     if len(sheets) != 60:
         fault("signals.csv does not have two witnesses for thirty files")
