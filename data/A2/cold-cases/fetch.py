@@ -196,7 +196,7 @@ def check():
             wide = 0.06 if r["witness"] == "carbon" else 0.02
             if not any(min(ends) - wide <= v <= max(ends) + wide for v in lines[key]):
                 fault(f"file {key}: no line at {r['shift']}")
-        elif r["shift"].replace(" to ", "–") not in texts[key].split("δ", 1)[1]:
+        elif r["shift"].replace(" to ", "\u2013") not in texts[key].split("δ", 1)[1]:
             fault(f"file {key}: {r['shift']} is not in the description")
     if len(sheets) != 60:
         fault("signals.csv does not have two witnesses for thirty files")
