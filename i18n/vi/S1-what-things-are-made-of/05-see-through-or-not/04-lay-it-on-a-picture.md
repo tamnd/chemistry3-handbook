@@ -1,7 +1,7 @@
 ---
 title: Đặt lên bức tranh
 source: content/S1-what-things-are-made-of/05-see-through-or-not/04-lay-it-on-a-picture.md
-source_hash: 7a51f99e
+source_hash: 324b7ff6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

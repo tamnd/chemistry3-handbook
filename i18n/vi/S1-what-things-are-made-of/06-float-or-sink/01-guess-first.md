@@ -1,7 +1,7 @@
 ---
 title: Đoán trước đã
 source: content/S1-what-things-are-made-of/06-float-or-sink/01-guess-first.md
-source_hash: 00885c53
+source_hash: 9c9b3437
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

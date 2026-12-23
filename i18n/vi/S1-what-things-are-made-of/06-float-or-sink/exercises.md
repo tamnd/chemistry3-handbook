@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S1-what-things-are-made-of/06-float-or-sink/exercises.md
-source_hash: 6319a5fc
+source_hash: 070b577c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
