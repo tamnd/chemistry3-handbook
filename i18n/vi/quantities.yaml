@@ -249,3 +249,32 @@ resonance integral between two neighbours: tích phân cộng hưởng giữa ha
 bond order between two atoms: bậc liên kết giữa hai nguyên tử
 number of electrons at an atom: số electron tại một nguyên tử
 energy of an orbital: năng lượng của một orbital
+
+# P6 Statistical Thermodynamics
+
+number of ways: số cách
+number of molecules in level i: số phân tử ở mức i
+share of level i: tỉ phần của mức i
+energy of a level of one molecule: năng lượng của một mức của một phân tử
+number of states with one energy: số trạng thái có cùng năng lượng
+Boltzmann constant: hằng số Boltzmann
+sum over the states of one molecule: tổng thống kê của một phân tử
+sum over the states of the whole sample: tổng thống kê của cả mẫu
+thermal wavelength: bước sóng nhiệt
+characteristic temperature of turning: nhiệt độ đặc trưng của chuyển động quay
+characteristic temperature of shaking: nhiệt độ đặc trưng của dao động
+characteristic temperature of Debye: nhiệt độ Debye
+symmetry number: số đối xứng
+constant of rotation as a wave number: hằng số quay tính bằng số sóng
+wave number of a vibration: số sóng của dao động
+difference of the lowest levels of products and reactants: hiệu các mức thấp nhất của sản phẩm và chất phản ứng
+energy of a pair of molecules: thế năng của một cặp phân tử
+number of molecules in one volume: số phân tử trong một đơn vị thể tích
+standard deviation of a count: độ lệch chuẩn của một số đếm
+price of a pair of neighbours: năng lượng của một cặp lân cận
+mean mark of a grid: giá trị trung bình của các dấu trên lưới
+length of a link: chiều dài một mắt xích
+force on a chain: lực kéo chuỗi
+work on the sample: công thực hiện lên mẫu
+sum over the states at the top without the motion over it: tổng thống kê ở đỉnh, không kể chuyển động qua đỉnh
+diameter of a hard ball: đường kính quả cầu cứng
