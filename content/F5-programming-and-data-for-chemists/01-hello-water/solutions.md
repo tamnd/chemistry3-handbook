@@ -126,7 +126,7 @@ Count the characters first, and do not forget the brackets and the space. Then a
 
 (b) "*The sign `^`:* it stands at most once, behind the last group, when no bracket is open. Behind it come digits or none, and then `+` or `-`, and nothing after that. The digits are the size of the charge; if there are none, it is 1." The result goes into a box of its own with the kind `int`, and not into the list of atoms. `Na^+` is then +1, and `SO4^2-` is −2.
 
-(c) The atoms have 96.056 g/mol. Two moles of electrons add $2 \times 0.000549 = \qty{0.0011}{g}$, so the ion has 96.057. The third decimal of the sum changes by one. For work with a balance this does not matter. The atomic weight of sulfur alone is open by 0.02, about 20 times as much as the two electrons. For the mass of a single ion in a mass spectrometer, where each atom is one known isotope, they do matter.
+(c) The atoms have 96.056 g/mol. Two moles of electrons add $2 \times 0.000549 = \qty{0.0011}{g}$, so the ion has 96.057. The third decimal of the sum changes by one. For work with a balance this does not matter. The atomic weight of sulfur is open by 0.02, and that is about 20 times as much as the two electrons. For the mass of a single ion in a mass spectrometer, where each atom is one known isotope, they do matter.
 :::
 
 ::: answer exr:hlo-off-by-seventeen
