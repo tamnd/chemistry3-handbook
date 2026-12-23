@@ -28,5 +28,5 @@ Ask: What is it made of now? Do not say: Powder is something else. The sugar of 
 
 ::: check chk:lump-grains-powder
 1. Which pieces are bigger, those of grains or those of powder?
-2. What is the powder of grandfather made of?
+2. What is the powder of Grandfather made of?
 :::
