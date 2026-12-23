@@ -25,7 +25,7 @@ Now read @fig:ine-group-12 slowly. The density climbs, as it should. But look at
 ## The metal that lets go {#sec:ine-falls}
 
 ::: figure fig:ine-three-views {fig=i1-13-three-views-mercury width=1}
-Mercury in three views: a drop in a closed glass, atoms that slide past each other, and the symbol with the shells.
+Mercury in three views: a drop in a laboratory glass, atoms that slide past each other, and the symbol with the shells. Photograph: see the list of pictures.
 :::
 
 A metal holds together because its atoms share their outer electrons (@sec:bon-pool). So the heat that turns one mole of metal into single atoms tells you how strongly they share. For zinc it is 131 kJ/mol, for cadmium 112, for mercury 61. Tungsten, six places before mercury in the same row, melts at 3680 K. Mercury melts at 234 K, which is −39 °C.
@@ -40,10 +40,10 @@ So the first question has become a sharper one: why does mercury hold its s elec
 
 ## An ion of two atoms {#sec:ine-pair-of-atoms}
 
-Mercury has one more habit that zinc and cadmium do not show in water. The white mineral *calomel* has the formula $\ce{Hg2Cl2}$ and not $\ce{HgCl}$. X-rays show why. In its crystal the metal atoms stand in pairs, 253 pm apart [@kars2012]. In the liquid metal, which is no more than a crowd, nothing joins just two of them.
+Mercury has one more habit that zinc and cadmium do not show in water. The white mineral *calomel* has the formula $\ce{Hg2Cl2}$ and not $\ce{HgCl}$. X-rays show why. In its crystal the metal atoms stand in pairs, 253 pm apart [@kars2012]. The nearest mercury atom of another pair is 431 pm away. In the liquid metal, which is no more than a crowd, nothing joins just two of them.
 
 ::: figure fig:ine-two-atoms {fig=i1-13-two-atoms-one-ion width=1 interactive=turn-two-atoms}
-Calomel. Two mercury atoms are bonded to each other, and one chlorine sits at each end. All four atoms are on one line. Distances: [@kars2012; @handbookcalomel].
+Calomel. Two mercury atoms are bonded to each other, and one chlorine sits at each end. All four atoms are on one line. Distances: [@kars2012; @wikipediacalomel2026].
 :::
 
 Each mercury atom in $\ce{Hg2^2+}$ has given one s electron away, and the two that are left make a bond between the two atoms. No other ion of two metal atoms is in this volume. It lives near an edge, though. From the Gibbs energies of the ions you find
@@ -56,8 +56,8 @@ This is a disproportionation (@def:fro-disproportionation), and it goes uphill, 
 Water stands over a drop of mercury and holds $\ce{Hg2^2+}$. Which part of it has turned into $\ce{Hg^2+}$?
 
 The metal is a pure liquid and does not count, so $K = [\ce{Hg^2+}]/[\ce{Hg2^2+}]$. With $\Delta G^\circ = -RT\ln K$,
-$$ K = \exp\!\left(-\frac{\qty{10880}{J/mol}}{\qty{8.314}{J/(mol.K)} \times \qty{298.15}{K}}\right) = 0.0124. $$
-For each 80 pairs there is one $\ce{Hg^2+}$. The number is good to about one digit. An error of 1 kJ/mol in $\Delta G^\circ$ moves it by half.
+$$ \frac{\Delta G^\circ}{RT} = \frac{10880}{8.314 \times 298.15} = 4.39, \qquad \mathrm{e}^{-4.39} = 0.0124. $$
+This is $K$. For each 80 pairs there is one $\ce{Hg^2+}$. The number is good to about one digit. An error of 1 kJ/mol in $\Delta G^\circ$ moves it by half.
 :::
 
 ## Metals in mercury {#sec:ine-amalgam}

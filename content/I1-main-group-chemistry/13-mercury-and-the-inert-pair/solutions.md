@@ -99,7 +99,7 @@ The label says 150 g of fish. $150 \times 0.350 = \qty{52.5}{\micro g}$. The adv
 
 With sardines: $150 \times 0.013 = \qty{2.0}{\micro g}$, and that is 2 percent.
 
-So one such tin in a week is inside the advice for this person, and two are at its edge. The value is a mean, and a single fish can have more. This is a line that an expert group has drawn with a margin, and not a border between healthy and ill. It is not enough for a woman who is pregnant or breastfeeds, and for a small child. They need the list of kinds of @sec:ine-fish, or the one of their own country, and a doctor or midwife knows it. The sum says which fish to choose. It does not say to leave fish out.
+So one such tin in a week is inside the advice for this person. Two are over it: 105 µg, or 109 percent. The value is a mean, and a single fish can have more. This is a line that an expert group has drawn with a margin, and not a border between healthy and ill. It is not enough for a woman who is pregnant or breastfeeds, and for a small child. They need the list of kinds of @sec:ine-fish, or the one of their own country, and a doctor or midwife knows it. The sum says which fish to choose. It does not say to leave fish out.
 :::
 
 ::: answer exr:ine-lamp-in-a-room
@@ -113,7 +113,7 @@ $4000/30 = \qty{133}{\micro g/m^3}$, and $133/0.3 \approx 440$.
 
 *Why it does not allow the child to stay.* An upper bound is a mean for the whole room. Vapour is not spread evenly, and close to the pieces, near the floor, there is more. That is where children and animals are. *Why it does not close the room for good.* The 0.3 is for every day of many years, and a room that has been aired does not stay as it was. There are other limits, such as 50 µg/m³ from an office for safety at work [@atsdrmercury2024]. Those are for healthy adults in their working hours, and not for a home.
 
-So the sum tells you that it is worth doing the right thing, and the steps are the same whatever the sum says. The environment agency of the United States gives them in this order [@epacfl2026]. People and pets leave the room, and it is aired for 5 to 10 minutes through a window or a door to the outside. A central heating with a fan is shut off. An adult picks up the pieces and the powder with stiff paper, then with sticky tape, then with damp paper towels, and closes everything in a glass with a lid. No vacuum cleaner. The glass goes outdoors at once, and the waste office of the town says where to bring it. The room is aired for some hours more. Questions go to the poison centre.
+So the sum tells you that it is worth doing the right thing, and the steps are the same whatever the sum says. The environment agency of the United States gives them in this order [@epacfl2026]. People and pets leave the room, and it is aired for 5 to 10 minutes through a window or a door to the outside. A central heating with a fan is shut off. An adult picks up the pieces and the powder with stiff paper, then with sticky tape, then with damp paper towels, and closes everything in a glass with a lid. No vacuum cleaner. The glass goes outdoors at once, and the waste office of the town says where to bring it. The room is aired for some hours more. Questions go to the poison centre. One thing we add to the list: the adult wears gloves, because of the sharp glass.
 :::
 
 ::: answer exr:ine-two-ligands

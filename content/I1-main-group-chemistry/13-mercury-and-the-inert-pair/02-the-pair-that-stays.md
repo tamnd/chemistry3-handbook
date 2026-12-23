@@ -9,7 +9,7 @@ Take a mercury atom and count: 80 electrons. Now count the ions $\ce{Tl+}$, $\ce
 Aluminium has three outer electrons and gives three. Thallium stands three places lower in the same group and mostly gives one. You know the pattern from lead (@sec:sil-lead-two). It runs through three groups.
 
 ::: figure fig:ine-two-below {fig=i1-13-two-below width=1}
-Groups 13, 14 and 15. The large number is the oxidation number of the more stable everyday compounds, the small one is the other choice. At the bottom, the large number is two lower than at the top.
+Groups 13, 14 and 15. The large number is the oxidation number of the more stable everyday compounds, the small one is the other choice. Arsenic and antimony use both numbers in everyday compounds, so both are large. At the bottom, the large number is two lower than at the top.
 :::
 
 ::: definition def:ine-inert-pair-effect (The inert pair effect) {lean="none: a definition, with nothing to prove"}
@@ -39,7 +39,7 @@ Nothing dramatic happens at lead. The step down has become shorter, by half, and
 The first reason that comes to mind: lead holds the last two electrons more firmly than tin. Look at the prices. The third and the fourth electron together cost 6874 kJ/mol for tin and 7166 for lead. That fits. But a reason must fit everywhere.
 
 ::: figure fig:ine-not-ionization {fig=i1-13-ionization-is-not-all width=1}
-The price of the last two electrons in groups 13, 14 and 15. The highest point of group 14 is germanium, and germanium keeps the oxidation number +4. Data: [@kramida2024].
+The price of the last two electrons in groups 13, 14 and 15. The highest point of group 14 is germanium, and germanium keeps the oxidation number +4. The open circle, antimony, is an estimate. Data: [@kramida2024].
 :::
 
 It does not fit germanium. There the two electrons cost 7697, more than for lead, and germanium stays at +4 all the same. In group 13, gallium is the most expensive one with 4944, against 4851 for thallium. Yet gallium is a metal of three and thallium one of one. So the price of the electrons is a part of the story and not the whole.
@@ -75,7 +75,7 @@ Left, crossed out: two electrons locked away for good. Right: a balance. The pri
 Lead can have both numbers in one solid. The red pigment *minium* is $\ce{Pb3O4}$. Two of its lead atoms have the number +2, and one has +4: $2 \times 2 + 4 = 8$, which balances four oxygens. The white pigment is a basic carbonate with +2 only.
 
 ::: figure fig:ine-pigments {fig=i1-13-red-lead-and-white-lead width=1}
-Red lead, and a face that Johannes Vermeer painted about 1665. The pale skin is lead white. The pink where the light falls has vermilion too, a sulfide of mercury [@vanloon2019].
+Red lead, and a face that Johannes Vermeer painted about 1665. The pale skin is lead white. The pink where the light falls has vermilion too, a sulfide of mercury [@vanloon2019]. Photographs: see the list of pictures.
 :::
 
 Vermeer mixed his whites with care. In 2018 a team looked at this face with X-rays and under the microscope. Lead white is in every layer of the skin, and its lead fits the ores of the Peak District in England [@vanloon2019]. Both pigments harm people who breathe or swallow their dust. That is why nobody but a trained person works on old paint (@sec:sil-lead-wall).
@@ -84,8 +84,10 @@ Vermeer mixed his whites with care. In 2018 a team looked at this face with X-ra
 
 Bismuth has the number 83, one more than lead, and it is heavier. It mostly gives three electrons and keeps the pair. Yet it is the exception among the heavy ones: a compound of $\ce{Bi^3+}$ is the pink medicine that pharmacies sell for an upset stomach. So the weight of an atom does not make a poison. What counts is what its ion does in a body.
 
+It is still a medicine, with a leaflet. The other half of the compound is a salicylate, a relative of aspirin. So people who may not take aspirin do not take it. Children and teenagers take it only if a doctor says so. Anybody who takes other medicines asks first [@medlineplusbismuth2016].
+
 ::: figure fig:ine-bismuth {fig=i1-13-bismuth-crystal width=0.95}
-Bismuth. Left, a crystal grown from the melt. Its colours come from a thin skin of oxide, as on a soap film. Right, tablets with a bismuth compound.
+Bismuth. Left, a crystal grown from the melt. Its colours come from a thin skin of oxide, as on a soap film. Right, the white powder is the bismuth compound of the pink medicine. Photographs: see the list of pictures.
 :::
 
 ::: figure fig:ine-check-oxides {fig=i1-13-check-which-oxide width=0.85}

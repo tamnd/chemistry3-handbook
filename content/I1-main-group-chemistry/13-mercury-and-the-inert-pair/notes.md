@@ -30,7 +30,7 @@ The third is fear. After a lesson on Minamata some learners will not eat fish, a
 - *Ionization energies.* From the database of the National Institute of Standards and Technology [@kramida2024]. The fifth one of antimony is an estimate there. We draw it and mark it.
 - *Melting points.* From two free tables [@robie1995; @narayana2024]. Thallium and the metals from lanthanum to osmium are missing in them, and so in @fig:ine-row-melts.
 - *Mercury from mines.* The years 1900 to 2022 are from one table of the Geological Survey [@usgsds140]. Its report of 2025 marks the numbers of the newest years as estimates. China has more than four fifths of them [@usgsmercury2025].
-- *Mercury in calomel.* The pair of 253 pm is a value of a paper that collects older measurements [@kars2012], and the cell is from the Handbook of Mineralogy [@handbookcalomel].
+- *Mercury in calomel.* The pair of 253 pm is a value of a paper that collects older measurements [@kars2012], and the cell is from the Handbook of Mineralogy [@handbookcalomel]. The 243 pm from mercury to chlorine are from an encyclopedia, and we did not read the paper behind them [@wikipediacalomel2026]. The 431 pm to the next pair are computed from the cell.
 - *Speed and shrink.* Our own arithmetic. The number behind them, 137.036, is rounded.
 - *The accident of the chemist.* From a report of a health agency. Of the medical paper on it we read the abstract only [@siegler1999].
 - *The melting of mercury* without relativity, 339 K, is a sum of a measured value and a calculated difference of 105 K [@calvo2013]. We read the abstract of that paper only.

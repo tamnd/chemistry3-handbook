@@ -47,7 +47,7 @@ def the_map(c):
             else:
                 c.circle(p, 0.15, fill=colour, width=0.7)
             star = r"^{*}" if "(g)" in low else ""
-            c.label(p, rf"\mathrm{{{s}}}{star}", pos="above" if s != "Pb" else "right" if square else "left", gap=6 if s != "Pb" else 8, size="footnotesize")
+            c.label(p, rf"\mathrm{{{s}}}{star}", pos="above" if s != "Pb" else "right" if square else "below", gap=6 if s != "Pb" or not square else 8, size="footnotesize")
             y = foot[1] - 0.2 if s == "Pb" and square else p[1] - 0.12 if s == "Pb" else (foot[1] + p[1]) / 2 + (0.5 if s == "Ge" else 0)
             c.label((p[0], y), say(a - b, printed).replace("-", "{-}"), pos="right", gap=6 if s != "Pb" else 8, size="footnotesize", color=colour)
     rect(c, 9.6, 7.45, 9.86, 7.71, fill=UP, width=0.7)

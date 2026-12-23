@@ -3,7 +3,7 @@ title: Mercury and the Inert Pair
 ---
 
 ::: figure fig:ine-opening {fig=i1-13-opening-roof-rod-drop width=1}
-Three metals of one group at the temperature of a room. Zinc makes a roof in Paris, cadmium a rod, and mercury a drop in a closed glass.
+Three metals of one group at the temperature of a room. Zinc makes a roof in Paris, cadmium a rod, and mercury a drop in a glass. Photographs: see the list of pictures.
 :::
 
 Zinc is a solid. You can stand on it: many roofs of Paris are zinc. Cadmium, one place below, is a solid too, a grey-white one. Go down one more place, and the metal runs. For a long time mercury filled thermometers, because it is a liquid on a winter day and still a liquid in boiling water.

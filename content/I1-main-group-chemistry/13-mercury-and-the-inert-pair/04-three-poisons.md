@@ -44,7 +44,7 @@ Methylmercury in one lake, Little Rock Lake, each time as a multiple of what the
 
 In that lake the fish had about three million times as much methylmercury as the water, weight for weight. This is also why big hunters have the most. In shops in the United States the mean for sardines is 0.013 millionths of the weight, and for swordfish 0.995 [@fdafishlevels2022].
 
-Now do not draw the wrong conclusion. Fish is good food. It has what a growing brain needs. The question is only *which* fish. The health authority of the United States gives this advice [@fdafish2024]. Women who are pregnant or breastfeed eat two to three portions of about 110 g a week from a list of kinds with little mercury, such as salmon, sardine or cod. Children eat two portions a week from the same list, and the portion grows with the child. Both leave out the big hunters: king mackerel, marlin, shark, swordfish, orange roughy, bigeye tuna, and tilefish from the Gulf of Mexico. Your own country may have another list, since it has other fish. Ask there, and not in a chemistry book.
+Now do not draw the wrong conclusion. Fish is good food. It has what a growing brain needs. The question is only *which* fish. The health authority of the United States gives this advice [@fdafish2024]. Women who are pregnant, who may become so, or who breastfeed eat two to three portions of about 110 g a week from a list of kinds with little mercury, such as salmon, sardine or cod. Children eat two portions a week from the same list, and the portion grows with the child. Both leave out the big hunters: king mackerel, marlin, shark, swordfish, orange roughy, bigeye tuna, and tilefish from the Gulf of Mexico. Your own country may have another list, since it has other fish. Ask there, and not in a chemistry book.
 
 ## Who breathes it today {#sec:ine-today}
 
@@ -74,14 +74,15 @@ From the bay to the treaty. From the first patient to the day when the treaty ca
 
 ## If an old thermometer breaks {#sec:ine-thermometer}
 
-Some homes still have a glass thermometer with a silver line. A line of another colour is not mercury. If the line is silver and nothing on the glass says "mercury free", treat it as mercury [@epathermometer2026]. An unbroken one goes to the collection point for hazardous waste, and a digital one takes its place. Old people may tell you how they rolled the drops in their hands as children. That was a mistake, and nobody had warned them. No one plays with the drops, and no one touches them.
+Some homes still have a glass thermometer with a silver line. A line of another colour is not mercury. If the line is silver and nothing on the glass says "mercury free", treat it as mercury [@epathermometer2026]. An unbroken one goes in a closed box to the collection point for hazardous waste, and a digital one takes its place. Old people may tell you how they rolled the drops in their hands as children. That was a mistake, and nobody had warned them. No one plays with the drops, and no one touches them.
 
 ::: pitfall pit:ine-broken-thermometer (When a mercury thermometer has broken)
 The metal gives off a vapour that you neither see nor smell. The first steps are about people and not about the floor. They are the ones of the environment agency of the United States [@epathermometer2026].
 
-- **First: people out.** Everybody else leaves the room, children and animals first of all. Nobody walks through the drops, for shoes carry them through the house.
+- **First: people out.** Everybody else leaves the room, children and animals first of all. Nobody walks through the drops, for shoes and clothes carry them through the house.
 - **Then: air.** Open the windows and doors to the outside, and shut the doors to the rest of the house.
-- **Then: call the poison centre.** It says what comes next in your country, and who takes the mercury. An adult does what it says. Children do not help.
+- **Then: call the poison centre.** It says what comes next in your country, and who takes the mercury. An adult does what it says. Children do not help. If the thermometer broke in somebody's mouth, call at once.
+- **More mercury than in one thermometer?** Then these steps are not enough. Call, and begin nothing.
 - **Never a vacuum cleaner.** It blows the mercury into the air.
 - **Never a broom.** It breaks the drops into smaller ones and spreads them.
 - **Never the sink or the toilet.** The metal stays in the pipe or goes into the river.
