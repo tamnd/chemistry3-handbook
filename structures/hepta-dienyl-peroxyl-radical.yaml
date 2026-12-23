@@ -1,0 +1,18 @@
+id: hepta-dienyl-peroxyl-radical
+name: hepta-3,5-dien-2-ylperoxyl radical
+formula: C7H11O2
+charge: 0
+smiles: 'C/C=C\C=C\C(C)O[O]'
+open: [9]
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [2.309, 0.778]
+    - [2.309, -0.222]
+    - [1.443, -0.722]
+    - [0.577, -0.222]
+    - [-0.289, -0.722]
+    - [-1.155, -0.222]
+    - [-2.021, -0.722]
+    - [-1.155, 0.778]
+    - [-2.021, 1.278]

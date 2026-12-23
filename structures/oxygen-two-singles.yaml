@@ -1,0 +1,11 @@
+id: oxygen-two-singles
+name: oxygen, drawn with its two single electrons
+formula: O2
+charge: 0
+smiles: "[O][O]"
+open: [1, 2]
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.5, 0]
+    - [0.5, 0]
