@@ -32,7 +32,7 @@ This is a model with a kitchen colour. It says nothing about how to clean any re
 **What you need.** Red cabbage, 100 g. A clear glass or cup that holds 300 mL, with straight sides. A measuring jug. A small cup on which you mark the heights of 20 mL and of 40 mL, with 20 g and 40 g of water on a kitchen scale. Eight small clear cups of one kind, two litres of tap water, a spoon, a pen, white paper, and safety glasses for everybody. @fig:wdg-lab shows the table.
 
 ::: figure fig:wdg-lab {fig=e2-01-lab-wash-out width=1}
-What stands on the table. Left: the glass, which is the box. In the middle the marked cup, which takes a fifth out and brings a fifth in. Right: the scale of six cups, and below it the samples of the rounds. The colours are our drawing and no photograph.
+What stands on the table. Left: the glass, which is the box. In the middle the marked cup, which takes a fifth out and brings a fifth in. Right: the scale of six cups, and below it the sample of one round. The colours are our drawing and no photograph.
 :::
 
 **The juice.** The adult cuts 100 g of red cabbage into small pieces and pours 250 mL of warm water on it. Stir, wait for half an hour, and pour the juice through a coffee filter.

@@ -27,7 +27,7 @@ Write down before you start: which of these groups gives off the most methane? S
 | **sum of the sources, printed** | 669 [512 to 849] | 575 [553 to 586] |
 | destroyed in the air | 602 [496 to 747] | 521 [485 to 532] |
 | taken up by soils | 31 [11 to 49] | 35 |
-| **sum of the sinks, printed** | 633 [507 to 796] | 554 [550 to 567] |
+| **sum of the sinks, printed** | 633 [507 to 796] | 554 [520 to 567] |
 | **growth in the air, measured** | 20.9 [20.1 to 21.7] | 20.9 |
 
 **What to do.**

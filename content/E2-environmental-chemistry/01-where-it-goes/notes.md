@@ -23,7 +23,7 @@ The long row of the methane begins in 1983. Since then people at many places by 
 - **1 ppb of methane is 2.75 Tg.** The number is from Saunois and colleagues [@saunois2025]. A plain count of moles gives 2.84.
 - **The growth of the methane.** The numbers of each year are typed from the page of the NOAA of 16 December 2026 and stand in `data/E2/greenhouse-index`. The last ones can still change by a little, because new samples come in.
 - **The mean of 1830 ppb.** This is the mean for the years 2010 to 2019. We computed it backward from the mean of 2025 and the growth of each year.
-- **The budget.** The brackets are the lowest and the highest result among the studies. They are not a standard deviation, and we never use them as one.
+- **The budget.** The brackets are the lowest and the highest result among the studies. They are not a standard deviation, and we never use them as one. For the sum of the sinks from above the paper prints two ranges in two rows, 520 to 567 and 550 to 567. We took the first, because its two parts add up to it.
 - **Sulfate, dust, soot and sea salt.** The times are the means of sixteen models, and the models differ much [@textor2006]. We read the summary of the paper only.
 - **6700 tonnes of mercury out of the sea and the soil** is our own difference of numbers from two studies. Take it as "more than one half of what comes in".
 - **One box.** To take the whole air as one box is our choice for this chapter. Turner and colleagues used two [@turner2017], and E5 uses more.
