@@ -1,0 +1,10 @@
+key: empaei2025
+type: web
+title: "Electron ionization spectra of the folder Empa_Air_Pollution in MassBank"
+authors: [Alina Begley, Lionel Constantin, Myriam Guillevic, Paul Schlauri, Livia Schneider, Stefan Reimann]
+publisher: "Empa, Air Pollution and Environmental Technology"
+year: 2025
+url: https://github.com/MassBank/MassBank-data/tree/a35b0885ace0b48a497650695c31893d10a3b032/Empa_Air_Pollution
+accessed: 2026-12-23
+open: true
+note: "28 of the 107 records were read. The licence in each record is CC BY without a version. The records have dates from 25 November 2025 to 26 October 2026, and the year here is that of the first ones. Instrument: gas chromatograph Agilent 7890B with a time-of-flight analyser of Tofwerk, 70 eV, resolution 3000. The copies are in data/A2/empa-ei."

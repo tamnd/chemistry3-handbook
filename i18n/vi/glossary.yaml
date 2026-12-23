@@ -415,6 +415,41 @@ entries:
     home: F1
     source: GDPT 2018
     note: the word of school geometry; the handbook uses it for the angle between two planes of bonds too
+  - en: eigenvalue
+    vi: giá trị riêng
+    home: F1
+    source: choice of this project
+    note: "the number that belongs to a direction a matrix keeps. No textbook was opened for this term yet"
+  - en: eigenvector
+    vi: vectơ riêng
+    home: F1
+    source: choice of this project
+    note: "the text of F1 also says mũi tên giữ nguyên hướng. No textbook was opened for this term yet"
+  - en: determinant
+    vi: định thức
+    home: F1
+    source: choice of this project
+    note: "the word that stands in Slater determinant too. No textbook was opened for this term yet"
+  - en: symmetric stretch
+    vi: dao động kéo dãn đối xứng
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: antisymmetric stretch
+    vi: dao động kéo dãn phản đối xứng
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: bending vibration
+    vi: dao động uốn
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: coupling
+    vi: sự ghép
+    home: F1
+    source: choice of this project
+    note: "of two pendulums, of two motions or of two orbitals. No textbook was opened for this term yet"
   - en: vector product
     vi: tích có hướng
     home: F1
