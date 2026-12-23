@@ -1179,6 +1179,21 @@ entries:
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: dispersion force
+    vi: lực phân tán
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: dipole-dipole force
+    vi: lực lưỡng cực-lưỡng cực
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: surface tension
+    vi: sức căng bề mặt
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P2 General Chemistry: Reactions and Energy
   - en: solution
     vi: dung dịch

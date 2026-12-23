@@ -1,0 +1,38 @@
+# S2, chapter 8. The child chooses for each of three parts of the way through the air much water or less water, and sees that all six arms
+# change alike. The rule is grown() of figs/S2/_s2_08.py, and the still picture is figs/S2/s2-08-grow-an-arm.py.
+inputs:
+  - key: first
+    label: {en: "First part of the way: less or much water", vi: "Đoạn đường đầu: ít hay nhiều nước"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: second
+    label: {en: "Second part: less or much water", vi: "Đoạn thứ hai: ít hay nhiều nước"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: third
+    label: {en: "Third part: less or much water", vi: "Đoạn thứ ba: ít hay nhiều nước"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+say:
+  wide:
+    en: "Less water in the air: the arms are short and wide. All six grow alike."
+    vi: "Trong không khí có ít nước: các cánh ngắn và rộng. Cả sáu cánh mọc giống nhau."
+  mixed:
+    en: "Look at one arm from the middle to the tip. It shows the way that the crystal took."
+    vi: "Hãy nhìn một cánh từ giữa ra ngoài. Nó cho thấy con đường mà tinh thể đã đi."
+  long:
+    en: "Much water in the air: the arms are long, with many branches. All six grow alike."
+    vi: "Trong không khí có nhiều nước: các cánh dài và có nhiều nhánh. Cả sáu cánh mọc giống nhau."
+checks:
+  - in: {first: 0, second: 0, third: 0}
+    out: {long: 0.67, branches: 0, say: wide}
+  - in: {first: 1, second: 0, third: 1}
+    out: {long: 1.05, branches: 24, say: mixed}
+  - in: {first: 1, second: 1, third: 1}
+    out: {long: 1.24, branches: 36, say: long}
