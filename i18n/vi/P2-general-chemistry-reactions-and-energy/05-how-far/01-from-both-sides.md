@@ -30,7 +30,7 @@ $$ \ce{N2O4(g) <=> 2NO2(g)}. $$ {#eq:far-split}
 @fig:far-three-views-n2o4 cho thấy trong ống ở 25 °C có gì khi nó đã yên. Cứ 16 phân tử $\ce{N2O4}$ mà nó có khi lạnh thì 13 còn nguyên và 3 đã tách. Ta sẽ tính điều này ở @sec:far-equation.
 
 ::: figure fig:far-three-views-n2o4 {fig=p2-05-three-views-n2o4 width=1}
-Ống khí đã yên ở 25 °C và 1 bar. Hộp ở giữa chứa 13 cặp và 6 phân tử đơn. Nitơ màu xanh, oxygen màu đỏ. Trong chất khí thật, các phân tử ở cách nhau xa hơn nhiều.
+Ống khí đã yên ở 25 °C và 1 bar. Hộp ở giữa chứa 13 cặp và 6 phân tử đơn. Nitơ màu xanh lam, oxygen màu đỏ. Trong chất khí thật, các phân tử ở cách nhau xa hơn nhiều.
 :::
 
 Hình dạng của phân tử trong @fig:far-n2o4-3d cho biết vì sao nó mở ra dễ như thế. Hai nửa của $\ce{N2O4}$ chỉ dính với nhau bằng một liên kết giữa hai nguyên tử nitơ. Liên kết ấy dài 178 pm [@nistgeometry2022]. Cũng loại liên kết ấy, trong hydrazine $\ce{N2H4}$ nó dài 145 pm. Liên kết dài là liên kết yếu: mở một mol các liên kết này tốn 57 kJ, còn phần lớn các liên kết cần đến vài trăm.

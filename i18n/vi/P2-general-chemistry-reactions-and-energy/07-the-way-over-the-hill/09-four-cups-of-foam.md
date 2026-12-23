@@ -52,7 +52,7 @@ Mọi thứ cho bốn cốc, vẽ cùng một tỉ lệ. Các số dưới cốc
 1. Cân các thứ vào bốn cốc nhỏ. A nhận 5 g men gốc và 15 g nước, B nhận 10 g và 10 g, còn C nhận 20 g và không có nước. D nhận tinh bột trong phần nước của nó.
 2. Cân 20 g peroxide vào cốc cao A. Đặt cốc nhỏ A lên cân bên cạnh nó và ghi khối lượng của cả hai cùng nhau. Nếu cân không đủ chỗ thì cân lần lượt từng cốc rồi cộng lại.
 3. Bấm giờ và trút hết cốc nhỏ vào cốc cao trong một lần. Sau đó để cốc đứng yên.
-4. Ghi thời gian khi bọt lên đến vạch của bạn. Đây là số đọc quan trọng nhất. Một đoạn phim quay bằng điện thoại sẽ giúp ích.
+4. Ghi thời gian khi bọt lên đến vạch của bạn. Đây là số đo quan trọng nhất. Một đoạn phim quay bằng điện thoại sẽ giúp ích.
 5. Áp một cái thước vào mặt ngoài cốc. Đọc từ bên cạnh, không bao giờ đọc từ phía trên, và ghi độ cao của bọt tính từ mặt chất lỏng, vào các lúc ghi trong bảng.
 6. Sau 15 phút, đặt lại cả hai cốc lên cân, kể cả cốc đã trút hết. Hiệu của hai khối lượng là độ hao.
 7. Làm như vậy với B, C và D.
@@ -78,7 +78,7 @@ Mọi thứ cho bốn cốc, vẽ cùng một tỉ lệ. Các số dưới cốc
 | Thời gian để cao 1 cm, của bạn, s | | | | |
 | Độ hao, của bạn, g | | | | |
 
-Trong các con số này, lượng oxygen được tính từ nhãn chai. Phần còn lại là phỏng đoán của chúng tôi: một nửa peroxide mất đi sau 120, 60 và 30 s, bong bóng tồn tại khoảng hai phút, 0,05 g nước bay hơi, và độ tản mát của các số đọc. Vì vậy bọt của bạn có thể trông khác.
+Trong các con số này, lượng oxygen được tính từ nhãn chai. Phần còn lại là phỏng đoán của chúng tôi: một nửa peroxide mất đi sau 120, 60 và 30 s, bong bóng tồn tại khoảng hai phút, 0,05 g nước bay hơi, và độ phân tán của các số đo. Vì vậy bọt của bạn có thể trông khác.
 
 :::
 
@@ -106,13 +106,13 @@ $$ n(\ce{O2}) = \qty{8.8}{mmol}, \qquad m(\ce{O2}) = \qty{8.8e-3}{} \times \qty{
 **Mô phỏng.** (a) Bọt trong bốn cốc. (b) Độ hao của mỗi cốc trong 15 phút. Đường liền là lượng oxygen mà nhãn chai hứa, cộng với 0,05 g nước bay hơi. Đường nét đứt cho thấy điều sẽ xảy ra nếu bốn lần men cho bốn lần oxygen. Hãy vẽ các điểm của bạn bên cạnh các điểm của chúng tôi.
 :::
 
-**Độ bất định.** Cân bỏ túi đọc đến 0,01 g, và mỗi kết quả cần bốn số đọc, hai số cho cốc ấy và hai số cho cốc D. Như thế là 0,02 g. Bạn thấy bọt chạm vạch chính xác đến chừng một giây. Đó là 2 phần trăm với cốc A và 11 phần trăm với cốc C. Bấm giờ chậm hay rót lệch tay có thể làm sai thêm. Nếu có thời gian, hãy làm lại cốc A và cốc C. Men gốc và lượng peroxide trong danh sách đủ cho việc đó.
+**Độ không đảm bảo.** Cân bỏ túi đọc đến 0,01 g, và mỗi kết quả cần bốn số đo, hai số cho cốc ấy và hai số cho cốc D. Như thế là 0,02 g. Bạn thấy bọt chạm vạch chính xác đến chừng một giây. Đó là 2 phần trăm với cốc A và 11 phần trăm với cốc C. Bấm giờ chậm hay rót lệch tay có thể làm sai thêm. Nếu có thời gian, hãy làm lại cốc A và cốc C. Men gốc và lượng peroxide trong danh sách đủ cho việc đó.
 
 **Dữ liệu của bạn loại bỏ điều gì.** Bây giờ ba câu sau đây có thể bị bác bỏ.
 
 - "Gấp đôi men thì được gấp đôi oxygen." Nếu thế thì cốc C phải mất gấp bốn lần cốc A, hơn 1 g. Nếu hai cốc giống nhau trong khoảng 0,03 g thì câu này sai.
 - "Bọt cao nhất thì có nhiều oxygen nhất." Bọt ở cốc C cao gấp đôi cốc A, mà hai cốc mất như nhau. Độ cao là một cuộc đua giữa khí đang sinh ra và bong bóng đang vỡ.
-- "Bột mịn nào cũng làm được, vì khí hình thành trên các hạt xù xì." Cốc D có các hạt mà không có bọt. Điều này chưa chứng minh rằng enzyme là thủ phạm. Nó chỉ gạt đi một câu trả lời khác.
+- "Bột mịn nào cũng làm được, vì khí hình thành trên các hạt xù xì." Cốc D có các hạt mà không có bọt. Điều này chưa chứng minh rằng chính enzyme làm việc này. Nó chỉ gạt đi một câu trả lời khác.
 
 **Những sai số mà làm lại cũng không lộ ra.** Nhãn chai có thể sai, và khi ấy mọi cốc đều mất quá ít. Các cốc ấm bay hơi nhanh hơn cốc D, nên phần oxygen bay đi tính ra hơi lớn. Những giọt bắn ra ngoài còn làm nó lớn thêm. Oxygen trong phần bọt chưa xẹp làm nó nhỏ đi, nhưng chưa đến 0,03 g, vì khí này chỉ nặng hơn một chút so với phần không khí mà nó đẩy ra. Với mỗi sai số ấy, hãy nói nó có thể cứu câu nào trong ba câu của bạn.
 
@@ -133,4 +133,4 @@ Chưa có bạn đọc nào gửi kết quả về, nên đây là những nguy�
 ## Thay đổi một điều
 
 - **Men có bị tiêu thụ không?** Khi cốc C đã hết sủi bọt, rót vào đó 20 g peroxide mới rồi đo lại. Nếu men đã bị tiêu thụ thì sẽ không có gì xảy ra. Nó có nhanh như lần đầu không? Peroxide làm hỏng catalase, và bây giờ trong cốc có nhiều nước hơn.
-- Với phần men gốc còn lại, làm lại cốc A với một nửa lượng peroxide, và 10 g nước thay cho nửa kia. Vẫn theo khung an toàn ở trên. Trong hai số đọc, thời gian và độ hao, số nào thay đổi? Hãy quyết định trước khi rót.
+- Với phần men gốc còn lại, làm lại cốc A với một nửa lượng peroxide, và 10 g nước thay cho nửa kia. Vẫn theo khung an toàn ở trên. Trong hai số đo, thời gian và độ hao, số nào thay đổi? Hãy quyết định trước khi rót.

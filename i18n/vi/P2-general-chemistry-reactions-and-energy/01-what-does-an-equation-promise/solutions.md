@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/solutions.md
-source_hash: 617e36fe
+source_hash: d6bdf9ce
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:balancing-is-linear
 1. Với $a$ propane, $b$ oxygen, $c$ carbon dioxide và $d$ nước: $c = 3a$, $2d = 8a$ và $2b = 2c + d$. Lấy $a = 1$ thì được $\ce{C3H8 + 5O2 -> 3CO2 + 4H2O}$.
 2. Chia cho 3, số lớn nhất mà mọi số đều chia hết: $\ce{2H2 + O2 -> 2H2O}$. Dấu trừ đặt hydrogen và oxygen ở vế trái.
-3. Dòng của carbon nói rằng $\ce{CO}$ có số không, vì không chất nào khác có carbon. Khi đó oxygen của $\ce{Fe2O3}$ không có chỗ nào để đi. Còn thiếu $\ce{CO2}$: $\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}$.
+3. Hàng của carbon nói rằng $\ce{CO}$ có số không, vì không chất nào khác có carbon. Khi đó oxygen của $\ce{Fe2O3}$ không có chỗ nào để đi. Còn thiếu $\ce{CO2}$: $\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}$.
 4. Ba: Cu, Ag và điện tích. Chúng nói $\nu_1 + \nu_3 = 0$, $\nu_2 + \nu_4 = 0$ và $\nu_2 + 2\nu_3 = 0$. Còn một số tự do. Với $\nu_1 = -1$, nghiệm là $(-1, -2, 1, 2)$.
 5. Lấy phương trình thứ hai trừ phương trình thứ nhất, viết thành số có dấu: $4\,\ce{H2O2}$, $-2\,\ce{O2}$ và $-4\,\ce{H2O}$. Đọc theo chiều ngược lại, bạn có $\ce{2H2O2 -> 2H2O + O2}$, hai lần. Peroxide tự tách thành nước và oxygen, cả khi trong cốc không có permanganate. Đây là phản ứng thứ hai ẩn trong phép đếm.
 :::
@@ -141,7 +141,7 @@ Một methane không tìm được oxygen.
 :::
 
 ::: answer exr:eqp-friend-with-iron
-Ở điện tích: +9 bên trái và +5 bên phải. $\ce{MnO4- + 5Fe^2+ + 8H+ -> Mn^2+ + 5Fe^3+ + 4H2O}$. Năm electron đi từ sắt sang mangan.
+Ở điện tích: +9 bên trái và +5 bên phải. $\ce{MnO4- + 5Fe^2+ + 8H+ -> Mn^2+ + 5Fe^3+ + 4H2O}$. Năm electron đi từ sắt sang manganese.
 :::
 
 ::: solution exr:eqp-friend-with-iron
@@ -193,7 +193,7 @@ Không. Đá vôi tinh khiết cho nhiều nhất 0,560 tấn. Trong 0,62 tấn 
 :::
 
 ::: solution exr:eqp-lime
-$56{,}08/100{,}09 = 0{,}560$. Không lò nào vượt được số này, vì phần còn lại là $\ce{CO2}$. Nếu ra hơn 0,56 thì có một phần chưa mất khí. Hoặc là một ít đá vôi đi qua lò mà chưa bị nung, hoặc là từ đầu trong đá đã có cát hay đất sét. Cả hai trường hợp đều mất 0,38 t, trong khi đá vôi tinh khiết mất 0,440 t. Vậy trong một tấn đá chỉ có $0{,}38/0{,}440 = 86$ phần trăm đã thành vôi và khí. Hãy hỏi trong đá có bao nhiêu $\ce{CaCO3}$, và trong sản phẩm còn lại bao nhiêu.
+$56{,}08/100{,}09 = 0{,}560$. Không lò nào vượt được số này, vì phần còn lại là $\ce{CO2}$. Nếu ra hơn 0,56 thì có một phần chưa mất khí. Hoặc là một ít đá vôi đi qua lò mà chưa bị nung, hoặc là từ đầu trong đá đã có cát hay đất sét. Cả hai trường hợp đều mất 0,38 tấn, trong khi đá vôi tinh khiết mất 0,440 tấn. Vậy trong một tấn đá chỉ có $0{,}38/0{,}440 = 86$ phần trăm đã thành vôi và khí. Hãy hỏi trong đá có bao nhiêu $\ce{CaCO3}$, và trong sản phẩm còn lại bao nhiêu.
 :::
 
 ::: answer exr:eqp-exhaust
@@ -233,7 +233,7 @@ Có sáu chất: ethanol, oxygen, $\ce{CO2}$, $\ce{CO}$, nước và carbon. Ba 
 :::
 
 ::: answer exr:eqp-windows
-$-1{,}96$, $-2{,}19$, $-2{,}10$ và $-2{,}07$. Trung bình là $-2{,}08 \pm 0{,}05$. Một đường thẳng qua cả 32 năm cho $-2{,}15$. Sự khác nhau này không phải là lỗi. Một đường ngắn không thấy những bước nhảy từ đoạn này sang đoạn sau, và điểm giữa của bốn đoạn cũng nằm trên một đường thẳng có độ dốc $-2{,}16$. Con số $\pm 0{,}05$ chứa độ tản mát của bốn đoạn. Nó không chứa phần thay đổi khi bạn đổi cách làm, nên hãy ghi cách làm bên cạnh con số.
+$-1{,}96$, $-2{,}19$, $-2{,}10$ và $-2{,}07$. Trung bình là $-2{,}08 \pm 0{,}05$. Một đường thẳng qua cả 32 năm cho $-2{,}15$. Sự khác nhau này không phải là lỗi. Một đường ngắn không thấy những bước nhảy từ đoạn này sang đoạn sau, và điểm giữa của bốn đoạn cũng nằm trên một đường thẳng có độ dốc $-2{,}16$. Con số $\pm 0{,}05$ chứa độ phân tán của bốn đoạn. Nó không chứa phần thay đổi khi bạn đổi cách làm, nên hãy ghi cách làm bên cạnh con số.
 :::
 
 ::: hint exr:eqp-windows

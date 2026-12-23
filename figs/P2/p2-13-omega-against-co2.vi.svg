@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.65pt" height="191.95pt" viewBox="0 0 379.65 191.95">
 <!-- figure p2-13-omega-against-co2 from figs/P2/p2-13-omega-against-co2.py, function omega_against_co2; fig:sea-omega-against-co2 -->
-<metadata id="m3-figure">{"name": "p2-13-omega-against-co2", "source": "figs/P2/p2-13-omega-against-co2.py", "function": "omega_against_co2", "labels": ["fig:sea-omega-against-co2"], "sha256": "601200689fa5300c8bfe3dd22da6506dd7d2c6d41ddd12003e9ca8024bad44d9", "kind": "graph", "sidecar": "ed77297f2e649571f6dc4431d855e99b4f6863d4dca6e9b3e24bedf8347bb8c0", "alt": "A falling curve that gets flatter. Saturation of aragonite at 25 degrees against the carbon dioxide of the air from 200 to 2200 microatmospheres. Dots: 1800 with 4.2, 1988 with 3.8, 2023 with 3.3, then 560 with 2.7 and 800 with 2.1. The curve meets the line of 1 near 1970. Below this line aragonite dissolves."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-omega-against-co2", "source": "figs/P2/p2-13-omega-against-co2.py", "function": "omega_against_co2", "labels": ["fig:sea-omega-against-co2"], "sha256": "601200689fa5300c8bfe3dd22da6506dd7d2c6d41ddd12003e9ca8024bad44d9", "kind": "graph", "sidecar": "94be26ee3e3738a1086bfc03b3b5ccf7200336e3a8b92e5fe03dd18d6fbea321", "alt": "A falling curve that gets flatter. Saturation of aragonite at 25 degrees against the carbon dioxide of the air from 200 to 2200 microatmospheres. Dots: 1800 with 4.2, 1988 with 3.8, 2023 with 3.3, then 560 with 2.7 and 800 with 2.1. The curve meets the line of 1 near 1970. Below this line aragonite dissolves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

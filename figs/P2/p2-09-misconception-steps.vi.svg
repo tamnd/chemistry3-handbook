@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.07pt" height="185.86pt" viewBox="0 0 375.07 185.86">
 <!-- figure p2-09-misconception-steps from figs/P2/p2-09-misconception-steps.py, function misconception_steps; fig:buf-misconception-steps -->
-<metadata id="m3-figure">{"name": "p2-09-misconception-steps", "source": "figs/P2/p2-09-misconception-steps.py", "function": "misconception_steps", "labels": ["fig:buf-misconception-steps"], "sha256": "2b31fbb87fa3627aa716e4c31eb281c6c863cebef5d49aefea116355817ddb7c", "kind": "graph", "sidecar": "2deeb3f01f173cc253d77c987972b65ec8547b5014169b17221570f75bce237c", "alt": "Twelve bars, one for each millimole of strong acid that goes into 100 mL with 10 mmol of ethanoic acid and 10 mmol of ethanoate. The first bars are 0.09 high. The bars grow slowly to 0.20 at the eighth millimole, then 0.31, 0.76 and 0.75 at the ninth, tenth and eleventh, and 0.29 at the twelfth. No bar is zero."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-misconception-steps", "source": "figs/P2/p2-09-misconception-steps.py", "function": "misconception_steps", "labels": ["fig:buf-misconception-steps"], "sha256": "2b31fbb87fa3627aa716e4c31eb281c6c863cebef5d49aefea116355817ddb7c", "kind": "graph", "sidecar": "95900ef050f4ce11a6c0ece8695fb255ba1fa92c90d52cc987d49ab55c4ea419", "alt": "Twelve bars, one for each millimole of strong acid that goes into 100 mL with 10 mmol of ethanoic acid and 10 mmol of ethanoate. The first bars are 0.09 high. The bars grow slowly to 0.20 at the eighth millimole, then 0.31, 0.76 and 0.75 at the ninth, tenth and eleventh, and 0.29 at the twelfth. No bar is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
