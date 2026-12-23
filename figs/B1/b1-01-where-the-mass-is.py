@@ -3,7 +3,6 @@
 from _b1 import DNA, FAMILIES, LIPID, PROTEIN, REST, RNA, STRUT, WATER, page, tint
 from _b1_01 import frame
 from _b1_numbers import CELL, DRY
-
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK
 

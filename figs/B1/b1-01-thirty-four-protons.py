@@ -5,7 +5,6 @@ import numpy as np
 from _b1 import STRUT, page
 from _b1_01 import frame, protons, rod
 from _b1_numbers import BUFFER, CELL, PH_CELL, copies, with_proton
-
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK
 

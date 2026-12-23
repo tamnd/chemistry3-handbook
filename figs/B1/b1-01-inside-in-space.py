@@ -3,7 +3,6 @@ scale, seen from far away, so that all balls have one size. Places at random wit
 
 from _b1 import PROTEIN, page, tint
 from _b1_01 import ACROSS, bar, cube_30, turned
-
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK, MAIN, MARK
 

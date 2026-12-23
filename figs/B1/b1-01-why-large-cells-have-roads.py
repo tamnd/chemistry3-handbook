@@ -3,7 +3,6 @@
 import numpy as np
 from _b1 import STRUT, page
 from _b1_01 import crossing, rod
-
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import FILL
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure b1-01-cell-against-crust from figs/B1/b1-01-cell-against-crust.py, function f; fig:cel-crust -->
-<metadata id="m3-figure">{"name": "b1-01-cell-against-crust", "source": "figs/B1/b1-01-cell-against-crust.py", "function": "f", "labels": ["fig:cel-crust"], "sha256": "8a5a3c441515ddc10e6186cd744d27524e6b248768f4a3cdd52756df3add2960", "kind": "graph", "alt": "Two fields of one hundred squares, one for each atom. The human body: 63 H, 26 O, 10 C and 1 N. The crust of the Earth: 60 O, 21 Si, 6 Al and 13 of all other elements together."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-cell-against-crust", "source": "figs/B1/b1-01-cell-against-crust.py", "function": "f", "labels": ["fig:cel-crust"], "sha256": "96963e47ca95ddce90af42ac97953e354175508177578b58683d877452298b62", "kind": "graph", "alt": "Two fields of one hundred squares, one for each atom. The human body: 63 H, 26 O, 10 C and 1 N. The crust of the Earth: 60 O, 21 Si, 6 Al and 13 of all other elements together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

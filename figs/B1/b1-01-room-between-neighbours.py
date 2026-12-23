@@ -2,7 +2,6 @@
 
 from _b1 import STRUT, page
 from _b1_01 import ACROSS, COUNT, WATER_WIDTH, WET, ball, bar
-
 from chb.figlib import FULL, figure
 
 FAR = COUNT["spacing"]

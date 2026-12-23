@@ -3,8 +3,18 @@ ribosomes, proteins in water, molecules of water. Each frame is 2.4 times as wid
 
 import numpy as np
 from _b1 import STRUT, page
-from _b1_01 import ACROSS, RIBOSOME, WATER_WIDTH, ball, bar, ribosome, rod, scatter, water, wet
-
+from _b1_01 import (
+    ACROSS,
+    RIBOSOME,
+    WATER_WIDTH,
+    ball,
+    bar,
+    ribosome,
+    rod,
+    scatter,
+    water,
+    wet,
+)
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK, FILL
 

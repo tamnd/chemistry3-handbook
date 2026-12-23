@@ -6,7 +6,6 @@ import math
 import numpy as np
 from _b1 import PROTEIN, STRUT, page
 from _b1_01 import ACROSS, RIBOSOME, SIDE, ball, bar, frame, ribosome, square_50
-
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK, FILL
 

@@ -3,7 +3,6 @@
 from _b1 import STRUT, page
 from _b1_01 import protons, rod
 from _b1_numbers import CELL, copies
-
 from chb.figlib import FULL, figure
 
 ROWS = [(7.2, 34), (7.5, 17), (7.8, 9)]

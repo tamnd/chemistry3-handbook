@@ -3,7 +3,6 @@ circle of 84 mm beside it."""
 
 from _b1 import STRUT, page
 from _b1_01 import ACROSS, RIBOSOME, SIDE, ball, bar, frame, ribosome, scatter
-
 from chb.figlib import FULL, figure
 
 W, H = 0.95 * FULL, 2.8

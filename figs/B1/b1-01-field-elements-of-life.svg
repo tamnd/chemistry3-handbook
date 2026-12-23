@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure b1-01-field-elements-of-life from figs/B1/b1-01-field-elements-of-life.py, function f; fig:cel-elements -->
-<metadata id="m3-figure">{"name": "b1-01-field-elements-of-life", "source": "figs/B1/b1-01-field-elements-of-life.py", "function": "f", "labels": ["fig:cel-elements"], "sha256": "2e03546ffaf82ae0617e6b833b4a7044eb49b7aa7843ec069c25191793526f32", "kind": "periodic-table", "alt": "The periodic table with empty tiles. Six tiles have the full colour of their element: hydrogen, carbon, nitrogen, oxygen, phosphorus and sulfur. Thirteen have a pale colour: sodium, magnesium, chlorine, potassium, calcium, manganese, iron, cobalt, copper, zinc, selenium, molybdenum and iodine."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-field-elements-of-life", "source": "figs/B1/b1-01-field-elements-of-life.py", "function": "f", "labels": ["fig:cel-elements"], "sha256": "8098c2f4ee7f315d975f9cce67196e03a75adb6f80955adb687d19eb0a2c2c6d", "kind": "periodic-table", "alt": "The periodic table with empty tiles. Six tiles have the full colour of their element: hydrogen, carbon, nitrogen, oxygen, phosphorus and sulfur. Thirteen have a pale colour: sodium, magnesium, chlorine, potassium, calcium, manganese, iron, cobalt, copper, zinc, selenium, molybdenum and iodine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

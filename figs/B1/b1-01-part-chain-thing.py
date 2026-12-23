@@ -4,7 +4,6 @@ import math
 
 from _b1 import DNA, LIPID, PROTEIN, STRUT, blob, page, tint
 from _b1_01 import lipid
-
 from chb.figlib import FULL, figure
 
 SUGAR = "#4D7C0F"
@@ -84,7 +83,7 @@ def f(c):
         for r, s, h in ((0.62, -1, 0.042), (0.3, 1, 0.032)):
             if s == 1 and k % 2:
                 continue
-            p = (X[2] + r * math.cos(a), y - 0.17 + r * math.sin(a))
-            q = (X[2] + (r + s * 0.14) * math.cos(a), y - 0.17 + (r + s * 0.14) * math.sin(a))
+            p = (X[2] + r * math.cos(a), y - 0.08 + r * math.sin(a))
+            q = (X[2] + (r + s * 0.14) * math.cos(a), y - 0.08 + (r + s * 0.14) * math.sin(a))
             c.segment(p, q, color="#B45309", width=0.9)
             c.circle(p, h, n=14, fill=LIPID, color=None)

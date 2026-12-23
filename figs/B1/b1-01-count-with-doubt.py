@@ -3,7 +3,6 @@
 from _b1 import PROTEIN, STRUT, page, tint
 from _b1_01 import COUNT
 from _b1_numbers import CELL
-
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK
 

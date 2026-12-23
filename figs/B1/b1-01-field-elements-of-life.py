@@ -1,7 +1,6 @@
 """B1, Chapter 1, fig:cel-elements. The periodic table with the six elements of the large molecules in full colour and thirteen more in pale."""
 
 from _b1 import STRUT, page, tint
-
 from chb.figlib import FULL, figure
 from chb.figlib.elements import SYMBOLS, element
 from chb.figlib.ptable import cell

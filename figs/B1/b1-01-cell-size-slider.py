@@ -7,7 +7,6 @@ import numpy as np
 from _b1 import PROTEIN, STRUT, page
 from _b1_01 import bar
 from _b1_numbers import NA
-
 from chb.figlib import FULL, figure
 
 S = 0.31                                              # cm for 1 µm

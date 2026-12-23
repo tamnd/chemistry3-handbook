@@ -3,7 +3,6 @@
 from _b1 import STRUT, page
 from _b1_01 import ACROSS, COUNT, ball, crossing, frame, rod
 from _b1_numbers import CELL, NA, PH_CELL, copies
-
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK
 

@@ -5,7 +5,6 @@ import math
 from _b1 import DNA, LIPID, PROTEIN, REST, RNA, STRUT, page
 from _b1_01 import COUNT, WET
 from _b1_numbers import CELL, DRY, NA, copies
-
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK
 
@@ -25,7 +24,7 @@ X0, STEP = 3.35, 0.74                                 # the place of 1, and cm f
 def f(c):
     page(c, FULL, 2.45)
     low, high = 1.0, 6.0
-    for k in range(0, 12):
+    for k in range(12):
         x = X0 + STEP * k
         c.segment((x, low), (x, high), color="light", width=0.6, layer=BACK)
         if k % 2 == 0:

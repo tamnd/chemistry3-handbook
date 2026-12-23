@@ -3,7 +3,6 @@ water as dots of 1.1 mm."""
 
 from _b1 import STRUT, page
 from _b1_01 import ACROSS, NEXT_WATER, WATER_WIDTH, WET, ball, bar, wet
-
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK
 

@@ -1,7 +1,6 @@
 """B1, Chapter 1, fig:cel-crust. One hundred atoms of a human body and one hundred of the crust of the Earth, each as a square."""
 
 from _b1 import STRUT, page
-
 from chb.figlib import FULL, figure
 from chb.figlib.elements import element
 

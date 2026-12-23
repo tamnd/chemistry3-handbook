@@ -3,7 +3,6 @@ Places at random with a fixed seed, sizes and numbers to scale."""
 
 from _b1 import STRUT, page
 from _b1_01 import SIDE, bar, crowd, square_50
-
 from chb.figlib import FULL, figure
 
 S = 4.2 / SIDE                                        # cm for 1 nm

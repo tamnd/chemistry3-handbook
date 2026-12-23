@@ -4,7 +4,6 @@ import math
 
 from _b1 import STRUT, page
 from _b1_numbers import NA
-
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK
 

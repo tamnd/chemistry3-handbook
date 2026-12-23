@@ -6,9 +6,8 @@ All lengths of the crowd are nanometres and each function takes the scale in cen
 import math
 
 import numpy as np
-from _b1 import PROTEIN, RNA, STRUT, WATER, tint
+from _b1 import LIPID, OILY, PROTEIN, RNA, STRUT, WATER, tint
 from _b1_numbers import cell_counts
-
 from chb.figlib.elements import atom
 from chb.figlib.tikz import BACK, FILL, MAIN
 
@@ -189,7 +188,6 @@ def wavy(c, drawn, n, half=0.26, waves=2.5):
 
 def lipid(c, x, y, up=True, head=0.09, tail=0.42, colour=None, width=1.1):
     """A lipid as a head at (x, y) and two tails, which go down when up is true."""
-    from _b1 import LIPID, OILY
     s = -1 if up else 1
     for d in (-0.4 * head, 0.4 * head):
         c.path([(x + d * 1.4 + 0.12 * head * math.sin(2.2 * k), y + s * (head + tail * k / 5)) for k in range(6)], color=OILY, width=width)

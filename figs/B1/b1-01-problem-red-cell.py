@@ -6,7 +6,6 @@ import math
 import numpy as np
 from _b1 import page
 from _b1_01 import bar, crowd, frame, scatter
-
 from chb.figlib import FULL, figure
 
 W, H = 0.95 * FULL, 2.2

@@ -5,7 +5,6 @@ import math
 from _b1 import PROTEIN, STRUT, page
 from _b1_01 import ACROSS, COUNT, NEXT_WATER, WATER_WIDTH, ball, water, wet
 from _b1_numbers import PROTEIN_RESIDUES
-
 from chb.figlib import FULL, figure
 
 COLOURS = "real"

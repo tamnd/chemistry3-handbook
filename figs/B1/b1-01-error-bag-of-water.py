@@ -4,7 +4,6 @@ ten times fewer proteins and for the true number."""
 import numpy as np
 from _b1 import DNA, STRUT, blob, cross, hook, page
 from _b1_01 import ACROSS, COUNT, SIDE, bar, crowd, square_50
-
 from chb.figlib import FULL, figure
 
 GAP = (0.9e9 / COUNT["protein"]) ** (1 / 3) - ACROSS

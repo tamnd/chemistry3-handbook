@@ -2,7 +2,6 @@
 
 from _b1 import STRUT, page
 from _b1_numbers import NA
-
 from chb.figlib import FULL, figure
 
 W = 0.9 * FULL

@@ -2,7 +2,6 @@
 
 from _b1 import STRUT, page
 from _b1_01 import wavy
-
 from chb.figlib import FULL, figure, molecules
 
 COLOURS = "real"

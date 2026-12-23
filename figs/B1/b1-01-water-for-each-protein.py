@@ -6,7 +6,6 @@ import math
 from _b1 import PROTEIN, STRUT, WATER, page, tint
 from _b1_01 import ACROSS, COUNT, NEXT_WATER, WATER_WIDTH, ball, bar, frame, wet
 from _b1_numbers import NA, PROTEIN_MASS, WATER_MASS
-
 from chb.figlib import FULL, figure
 
 EACH = COUNT["each"]
