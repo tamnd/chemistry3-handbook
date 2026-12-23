@@ -14,7 +14,7 @@
 #
 # Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
 #
-# Fruit, flour, the tea candle, the coin, the dice, the beads, the dry beans, the foil, the tea bag, the balloon, the plastic mirror, the paper straw, potting soil, rain water, cress seeds and the dry leaf are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
+# Fruit, flour, the tea candle, the coin, the dice, the beads, the dry beans, the foil, the tea bag, the balloon, the plastic mirror, the paper straw, potting soil, rain water, cress seeds, the dry leaf and the mask are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
 
 # The kitchen kit: elementary and up
 
@@ -474,7 +474,7 @@ potting-soil:
   adult: true
   buy: {en: "a garden shop, in a closed bag with a label", vi: "cửa hàng cây cảnh, loại đóng bao kín có nhãn"}
   disposal: {en: "the waste bin, in a closed bag; never the sink", vi: "thùng rác, trong túi buộc kín; không đổ vào bồn rửa"}
-  note: "Bought in its bag, never dug up: soil from a garden or a street can hold lead and germs from animals. Potting soil can hold the bacterium Legionella longbeachae, which causes a disease of the lungs when its dust or its drops are breathed in. So the warning on the bag is read first. An adult opens the bag outdoors or at an open window, with the face away from it, and makes the soil damp at once, so that no dust rises. Gloves are worn, and a mask of the kind P2, N95 or FFP2 while dry soil is handled. Water is poured gently and not sprayed. Nobody eats, drinks or smokes at the work, and hands are washed with soap afterwards. The bag is kept closed, cool and out of the sun. Not for a person who is pregnant, who smokes, who has a weak immune system or a disease of the lungs. Sources: healthdirect Australia, Legionnaires' disease, reviewed May 2026; Better Health Channel, Victoria, Legionnaires' disease, reviewed 26 November 2026, both read on 24 December 2026. The amount and the list of persons are decisions of this project."
+  note: "Bought in its bag, never dug up: soil from a garden or a street can hold lead and germs from animals. Potting soil can hold the bacterium Legionella longbeachae, which causes a disease of the lungs when its dust or its drops are breathed in. So the warning on the bag is read first. All steps with loose soil are the work of an adult with gloves and a mask of the kind FFP2, P2 or N95 (mask-ffp2): the adult opens the bag outdoors or at an open window, with the face away from it, makes the soil damp at once and fills the pots. A child comes only to the filled, damp pot. Water is poured gently and not sprayed. Nobody eats, drinks or smokes at the work, and hands are washed with soap afterwards. The bag is kept closed, cool and out of the sun. Not for a person who is 50 years or older, who is pregnant, who smokes or drinks heavily, who has a weak immune system or a transplant, or who has a disease of the lungs, the heart, the liver or the kidneys, diabetes or cancer: neither as the adult who does the work nor as a helper. The disease usually begins 2 to 10 days after the breathing in. Whoever has a fever or a cough or is short of breath in the two weeks after the work goes to a doctor at once and says that it was potting soil. Sources: healthdirect Australia, Legionnaires' disease, reviewed May 2026; Better Health Channel, Victoria, Legionnaires' disease, reviewed 26 November 2026, both read on 24 December 2026. The amount, the two weeks, and pregnancy in the list are decisions of this project."
 rain-water:
   name: {en: "rain water", vi: "nước mưa"}
   words: {en: ["rain water", "rainwater"], vi: ["nước mưa"]}
@@ -646,6 +646,16 @@ safety-glasses:
   buy: {en: "a hardware shop", vi: "cửa hàng kim khí"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
   note: "Protection has no upper limit. The materials of a lab name enough for each person who takes part, the adult and the helper too: 1 piece for each."
+mask-ffp2:
+  name: {en: "mask of the kind FFP2, P2 or N95", vi: "khẩu trang loại FFP2, P2 hoặc N95"}
+  words: {en: ["FFP2 mask", "FFP2 masks", "N95 mask", "P2 mask"], vi: ["khẩu trang FFP2", "khẩu trang N95"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 1 piece}
+  adult: true
+  buy: {en: "a pharmacy or a hardware shop", vi: "nhà thuốc hoặc cửa hàng kim khí"}
+  disposal: {en: "the waste bin, after one lab", vi: "thùng rác, sau một lần làm thí nghiệm"}
+  note: "An adult wears it for all work with loose potting soil. It is not made for the face of a child, so a child does no step that needs it. It sits close on the nose and the cheeks. It holds back dust and drops, and no gas: it is never a reason to do a step that makes a gas or a vapour. A person who has trouble with the breath under it takes it off and leaves the work to another adult."
 
 # The measuring kit: middle and up
 
