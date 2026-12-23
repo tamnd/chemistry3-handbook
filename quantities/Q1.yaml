@@ -57,6 +57,46 @@
   dim: 1
   unit: 1
   home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: b
+  name: length of the bell curve of a spring
+  dim: L
+  unit: m
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: x
+  name: distance from the lowest point of the valley
+  dim: L
+  unit: m
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: \epsilon
+  name: energy in units of the step
+  dim: 1
+  unit: 1
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: \tilde\omega_\mathrm{e}
+  name: wavenumber of a vibration at the lowest point
+  dim: L^-1
+  unit: 1/m
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: M
+  name: number of the part of the angular momentum
+  dim: 1
+  unit: 1
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: B
+  name: constant of a turning molecule
+  dim: T^-1
+  unit: 1/s
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: D
+  name: how much a turning bond gives way
+  dim: T^-1
+  unit: 1/s
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: L_z
+  name: part of the angular momentum along an axis
+  dim: M L^2 T^-1
+  unit: J s
+  home: Q1/04-molecules-that-vibrate-and-turn
 - symbol: J
   name: number of the turn
   dim: 1
