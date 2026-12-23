@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o2-03-slow-step-changes from figs/O2/o2-03-slow-step-changes.py, function slow_step; fig:imi-slow-step -->
-<metadata id="m3-figure">{"name": "o2-03-slow-step-changes", "source": "figs/O2/o2-03-slow-step-changes.py", "function": "slow_step", "labels": ["fig:imi-slow-step"], "sha256": "9be6ae23505e6554514943f9ccc9533660cf88ae8b0d8b21c47e7e6b51919f9b", "kind": "energy-profile", "alt": "Two energy curves, each with two passes and a valley between them. Left, pH 1: the first pass, the attack, is the higher one, by 11 kilojoules per mole, and the start lies deep, because the amine has a proton. Right, pH 7: the second pass, the loss of water, is the higher one, by 23 kilojoules per mole. The highest pass of each curve has a dot."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-slow-step-changes", "source": "figs/O2/o2-03-slow-step-changes.py", "function": "slow_step", "labels": ["fig:imi-slow-step"], "sha256": "317f87b88c5fd1a9121475566df411b8cee98a188edb623930d43d1cef99f585", "kind": "energy-profile", "alt": "Two energy curves, each with two passes and a valley between them. Left, pH 1: the first pass, the attack, is the higher one, by 11 kilojoules per mole, and the start lies deep, because the amine has a proton. Right, pH 7: the second pass, the loss of water, is the higher one, by 23 kilojoules per mole. The highest pass of each curve has a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -133,23 +133,23 @@
 <use xlink:href="#glyph-0-2" x="28.709" y="17.257"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="42.103" y="36.175"/>
-<use xlink:href="#glyph-0-4" x="44.93" y="36.175"/>
-<use xlink:href="#glyph-0-5" x="49.742" y="36.175"/>
+<use xlink:href="#glyph-0-3" x="42.103" y="44.829"/>
+<use xlink:href="#glyph-0-4" x="44.93" y="44.829"/>
+<use xlink:href="#glyph-0-5" x="49.742" y="44.829"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="55.977" y="36.175"/>
-<use xlink:href="#glyph-0-7" x="59.466" y="36.175"/>
-<use xlink:href="#glyph-0-8" x="61.827" y="36.175"/>
+<use xlink:href="#glyph-0-6" x="55.977" y="44.829"/>
+<use xlink:href="#glyph-0-7" x="59.466" y="44.829"/>
+<use xlink:href="#glyph-0-8" x="61.827" y="44.829"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="66.282" y="36.175"/>
+<use xlink:href="#glyph-0-9" x="66.282" y="44.829"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="75.191" y="36.175"/>
-<use xlink:href="#glyph-0-3" x="78.68" y="36.175"/>
-<use xlink:href="#glyph-0-5" x="81.506" y="36.175"/>
-<use xlink:href="#glyph-0-0" x="85.505" y="36.175"/>
+<use xlink:href="#glyph-0-6" x="75.191" y="44.829"/>
+<use xlink:href="#glyph-0-3" x="78.68" y="44.829"/>
+<use xlink:href="#glyph-0-5" x="81.506" y="44.829"/>
+<use xlink:href="#glyph-0-0" x="85.505" y="44.829"/>
 </g>
 <g fill="#ffffff">
 <use xlink:href="#glyph-1-0" x="62.816" y="69.36"/>

@@ -14,7 +14,7 @@ def three_waves(c):
     page(c, FULL, H)
     at = axes(c, (0.9, 1.2, 12.9, 4.9), (300, 620), (0, 1.1), range(300, 601, 50), (), "wavelength in nm", "")
     x = np.linspace(300, 620, 321)
-    for nm, colour, dash, rows, dx in ((380, OUT, "dashdot", ("no proton", "380"), -0.6), (440, IN, "dashed", ("proton,", "in solution", "440"), 0),
+    for nm, colour, dash, rows, dx in ((380, OUT, "dash dot", ("no proton", "380"), -0.6), (440, IN, "dashed", ("proton,", "in solution", "440"), 0),
                                        (498, "accent", "solid", ("proton,", "in the pocket", "498"), 0.5)):
         c.path([at(a, b) for a, b in zip(x, band(x, nm), strict=True)], color=colour, width=1.5, dash=dash)
         p = at(nm, 1)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-03-bell-of-the-ph from figs/O2/o2-03-bell-of-the-ph.py, function bell; fig:imi-bell -->
-<metadata id="m3-figure">{"name": "o2-03-bell-of-the-ph", "source": "figs/O2/o2-03-bell-of-the-ph.py", "function": "bell", "labels": ["fig:imi-bell"], "sha256": "9145a181dcaa742130e516bfab16877115ce482e29835ffac1becd884b9adc8c", "kind": "graph", "alt": "A graph with the pH from 0 to 10 across and the rate up, in parts of its largest value. The curve is a bell with its top at pH 4.5. At pH 3 and at pH 6, marked with dashed lines, it has about half of its height, and at pH 1.5 and 7.5 it is almost at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-bell-of-the-ph", "source": "figs/O2/o2-03-bell-of-the-ph.py", "function": "bell", "labels": ["fig:imi-bell"], "sha256": "7c7ee66ffb52da1e0a8325cba309cc78c346985ae3c918ab0a45b36e801d7cb2", "kind": "graph", "alt": "A graph with the pH from 0 to 10 across and the rate up, in parts of its largest value. The curve is a bell with its top at pH 4.5. At pH 3 and at pH 6, marked with dashed lines, it has about half of its height, and at pH 1.5 and 7.5 it is almost at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

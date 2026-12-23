@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o2-03-two-needs from figs/O2/o2-03-two-needs.py, function two_needs; fig:imi-two-needs -->
-<metadata id="m3-figure">{"name": "o2-03-two-needs", "source": "figs/O2/o2-03-two-needs.py", "function": "two_needs", "labels": ["fig:imi-two-needs"], "sha256": "05ea5bb1f828ec6d41e35ef8a596733481f8552ec11793d7eddc48131e040ed6", "kind": "graph", "alt": "A graph with the pH from 0 to 10 across and the rate up, in powers of ten from ten to the minus eight to one. The line of the attack rises from the left and is flat after pH 6. The line of the loss of water is flat on the left and falls after pH 6. They cross at pH 3. The lower one of the two is dark at each pH, and its top is near pH 4.5."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-two-needs", "source": "figs/O2/o2-03-two-needs.py", "function": "two_needs", "labels": ["fig:imi-two-needs"], "sha256": "839986c07214fa99acd7fd0969b43b894f0c2d3436eed853c499b39353360666", "kind": "graph", "alt": "A graph with the pH from 0 to 10 across and the rate up, in powers of ten from ten to the minus eight to one. The line of the attack rises from the left and is flat after pH 6. The line of the loss of water is flat on the left and falls after pH 6. They cross at pH 3. The lower one of the two is dark at each pH, and its top is near pH 4.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

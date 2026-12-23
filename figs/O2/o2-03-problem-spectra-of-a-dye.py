@@ -24,7 +24,7 @@ def bands(c):
     low = float(curve(425.0, 460, 1.0) / curve(425.0, 390, 1.0))
     assert curve(460.0, 390, low) < 0.01
     # each curve has its pH at its higher top
-    for ph, dash, place in ((5.5, "solid", (460, 1.06)), (6.2, "dashed", (460, 0.74)), (7.0, "solid", (390, 0.62)), (7.8, "dashdot", (390, 1.04)),
+    for ph, dash, place in ((5.5, "solid", (460, 1.06)), (6.2, "dashed", (460, 0.74)), (7.0, "solid", (390, 0.62)), (7.8, "dash dot", (390, 1.04)),
                             (8.5, "dotted", (390, 1.57))):
         f = 1 / (1 + 10 ** (ph - 7.0))
         colour = "accent" if ph == 7.0 else "ink"
