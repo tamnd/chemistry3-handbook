@@ -1,0 +1,11 @@
+key: wikipediaglucose2026
+type: web
+title: "Glucose"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Glucose
+accessed: 2026-12-24
+open: true
+note: "The version of 13 December 2026. The crystals of glucose from water have one molecule of water each. The open form is a small part."
+uses:
+  O2/13: "Crystals of glucose and its open form."

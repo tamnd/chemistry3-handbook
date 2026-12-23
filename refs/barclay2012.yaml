@@ -1,0 +1,14 @@
+key: barclay2012
+type: article
+authors: [Thomas Barclay, Milena Ginic-Markovic, Martin R. Johnston, Peter Cooper, Nikolai Petrovsky]
+title: "Observation of the keto tautomer of D-fructose in D2O using 1H NMR spectroscopy"
+journal: "Carbohydrate Research"
+volume: 347
+number: "1"
+year: 2012
+pages: "136-141"
+doi: 10.1016/j.carres.2011.11.003
+open: false
+note: "We read the abstract, which has the five shares in heavy water at 20 degrees Celsius. We have not read the paper."
+uses:
+  O2/13: "The shares of the four rings and the open chain of fructose."

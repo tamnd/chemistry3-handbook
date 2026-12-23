@@ -1,0 +1,16 @@
+key: kalaus2021
+type: article
+authors: [Hubert Kalaus, Alexander Reichetseder, Verena Scheibelreiter, Florian Rudroff, Christian Stanetty, Marko D. Mihovilovic]
+title: "A Kinetic Photometric Assay for the Quantification of the Open-Chain Content of Aldoses"
+journal: "European Journal of Organic Chemistry"
+volume: 2021
+number: "18"
+year: 2021
+pages: "2589-2593"
+doi: 10.1002/ejoc.202001641
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8252792/
+accessed: 2026-12-24
+open: true
+note: "Table 2 has the open share of sugars, measured in two ways. Licence CC BY 4.0."
+uses:
+  O2/13: "The share of the open chain in glucose, mannose, galactose and idose in water."
