@@ -26,7 +26,7 @@ Chapter 10 needs the third body to end a chain. Chapter 12 goes into water, wher
 
 ## Other books
 
-For a second voice take the chapters on kinetics in *Chemical Principles* by Atkins, Jones and Laverman [@atkins2016]. The curves and their formula are explained on two pages at the beginning of the evaluation [@atkinson2004, pages 1468 and 1469], which is free to read. The papers of Rice and Ramsperger [@rice1927], of Kassel [@kassel1928] and of Troe [@troe1983] are the roots of this formula. We know their titles, and of the last one the abstract.
+For a second voice take the chapters on kinetics in *Chemical Principles* by Atkins, Jones and Laverman [@atkins2016]. The curves and their formula are explained on two pages at the beginning of the evaluation [@atkinson2004, pages 1468 and 1469], which is free to read. The papers of Rice and Ramsperger [@rice1927], of Kassel [@kassel1928] and of Troe [@troe1983] are the roots of this formula. We know their titles, and of the last one the abstract. Hinshelwood wrote before them that many springs make hot molecules more common [@hinshelwood1926]. Of his paper, too, we read only the abstract.
 
 ## Talk about it
 

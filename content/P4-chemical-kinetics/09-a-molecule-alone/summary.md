@@ -15,7 +15,7 @@ The chapter on one page. A partner gives the energy, the molecule keeps it for a
 - *Lower and wider.* Hot molecules are not all alike. So the true curve lies below the simple law in the middle and needs more powers of ten (@sec:alo-lower-and-wider).
 - *Springs.* The energy must come to one place. Each further spring makes this less likely (@law:alo-springs). So large molecules wait long, and their centre is at a low pressure (@sec:alo-centre-moves).
 - *Third body.* Two that join have too much energy. Somebody must take it (@def:alo-third-body). Opening and joining have the same curve (@eq:alo-same-curve).
-- *A whole is not a step.* The decay of $\ce{N2O5}$ kept its order down to 1 Pa, because its opening had become rare long before it became the slow part (@eq:alo-waits-again).
+- *A whole is not a step.* The decay of $\ce{N2O5}$ kept its order down to a few pascals, because its opening had become rare long before it became the slow part (@eq:alo-waits-again).
 
 ## The formulas and their limits
 

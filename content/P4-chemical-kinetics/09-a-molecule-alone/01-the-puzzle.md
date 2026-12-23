@@ -23,7 +23,7 @@ Order one means that the constant does not depend on how much gas there is. In 1
 | 45 °C | 45.4 | $5.15 \times 10^{-4}$ |
 | 45 °C | 46.4 | $4.90 \times 10^{-4}$ |
 
-At 65 °C the pressure goes up by a factor of 21. A step of two partners would make this constant 21 times as large. It gets a little *smaller*, by 15 percent, and the thinnest gas is the hardest to measure. So the gas is of order one, as far as these runs can tell (@fig:alo-order-one-over-a-range).
+At 65 °C the pressure goes up by a factor of more than 20. A step of two partners would make this constant more than 20 times as large. It gets a little *smaller*, by 15 percent, and the thinnest gas is the hardest to measure. So the gas is of order one, as far as these runs can tell (@fig:alo-order-one-over-a-range).
 
 ::: figure fig:alo-order-one-over-a-range {fig=p4-09-order-one-over-a-range width=0.9}
 The constants of 1921 against the start pressure, each divided by the mean of its temperature. Dots: measured [@daniels1921]. The grey line shows what a step of two partners would do.
@@ -67,7 +67,7 @@ It is a good idea, because it explains all that was known, and because you can t
 *The gas of 1921* waits for 8 hours. The light is too weak by a factor of a million.
 :::
 
-There is a second test, and you do not need a laboratory for it. Put the flask in the sun. The sun sends $3.5 \times 10^{21}$ portions of this kind in a second to each square metre. That is $4 \times 10^{13}$ times what the walls send. If light from the walls takes 8 hours, sunlight must do it in less than a nanosecond (@fig:alo-light-from-the-walls). Nothing of the sort is seen.
+There is a second test, and you do not need a laboratory for it. Put the flask in the sun. The sun sends $3.5 \times 10^{21}$ portions of this kind in a second to each square metre. That is $1.6 \times 10^{14}$ times what the walls send to the same square metre. The walls shine from all sides and the sun from one, so for a molecule it is still $4 \times 10^{13}$ times as much. If light from the walls takes 8 hours, sunlight must do it in less than a nanosecond (@fig:alo-light-from-the-walls). Nothing of the sort is seen.
 
 ::: figure fig:alo-light-from-the-walls {fig=p4-09-light-from-the-walls width=1}
 The idea of 1919 and two tests. The numbers are portions of light below 1155 nm, on one square metre in one second. Computed for a glowing body at 25 °C and for the sun above the air.

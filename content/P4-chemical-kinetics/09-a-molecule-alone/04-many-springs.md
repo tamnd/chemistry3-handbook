@@ -97,7 +97,7 @@ Go back to the two clocks. The centre of the fall-off is the pressure at which b
 A long wait needs few hits. Left, a small molecule in a dense gas. Right, a large one in a thin gas. Both are at the centre of their fall-off.
 :::
 
-So *the larger the molecule, the lower the centre.* With real numbers you will see this in the next section. For molecules of three atoms the centre is above ten times the pressure of the air. For five atoms it is half of it or less. For large molecules you would have to pump long and hard, and their steps have order one in every ordinary flask. This is why the puzzle of 1920 was a puzzle: the chemists worked with middle-sized molecules in dense gas.
+So *the larger the molecule, the lower the centre.* With real numbers you will see this in the next section. For molecules of three atoms the centre is above ten times the pressure of the air. For the one molecule of five atoms in the table it is half of it. For large molecules you would have to pump long and hard, and their steps have order one in every ordinary flask. This is why the puzzle of 1920 was a puzzle: the chemists worked with middle-sized molecules in dense gas.
 
 There is a second effect, and it goes the same way. Many springs make hot molecules *more common*. With one spring the share with more than $E_0$ is $\mathrm{e}^{-E_0/RT}$. With $s$ springs there are more ways to hold the energy, and for a high threshold the share is larger by about
 $$ \frac{1}{(s-1)!}\left(\frac{E_0}{RT}\right)^{s-1}. $$ {#eq:alo-more-common}
@@ -105,7 +105,7 @@ $$ \frac{1}{(s-1)!}\left(\frac{E_0}{RT}\right)^{s-1}. $$ {#eq:alo-more-common}
 ::: example ex:alo-many-carriers (More hot ones than Arrhenius thought)
 *Let $E_0/RT = 40$. By which factor do 3, 5 and 8 springs help?* For 3 springs it is $40^2/2 = 800$. For 5 springs it is $40^4/24 = 1.1 \times 10^5$, and for 8 it is $40^7/5040 = 3.3 \times 10^7$.
 
-*Is this seen?* For $\ce{N2O5}$ in nitrogen a gift comes with every $2.3 \times 10^9$th hit, that is a share of $4 \times 10^{-10}$. The bare exponential, with $E_0/RT = 37$, is $7 \times 10^{-17}$. So the gifts are six *million* times as common as with one spring. The factor of @eq:alo-more-common has this size for 7 to 8 springs.
+*Is this seen?* For $\ce{N2O5}$ in nitrogen a gift comes with every $2.3 \times 10^9$th hit, that is a share of $4 \times 10^{-10}$. The bare exponential, with $E_0/RT = 37.2$, is $7 \times 10^{-17}$. So the gifts are six *million* times as common as with one spring. The factor of @eq:alo-more-common has this size for 7 to 8 springs.
 
 *But* the shape of the curve asks for 5 or 6, and the molecule has 15 ways to swing. One number $s$ cannot do all the work. The portions of the stiff springs are too large to be handed round at room temperature, so these springs stand aside. A better theory counts the true portions of each spring (P14).
 :::

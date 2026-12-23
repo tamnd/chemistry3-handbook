@@ -21,7 +21,7 @@ There is no point at which it "begins". The centre is a useful mark because you 
 ::: example ex:alo-n2o5 (A curve with five points)
 *Find the centre for $\ce{N2O5}$ in nitrogen at 25 °C, and the constant at five pressures.* Use the two limits of @ex:alo-gift.
 
-*Centre.* $[\mathrm{M}] = 0.070/76 = \qty{9.3e-4}{mol/L}$. As a pressure this is $9.3 \times 10^{-4} \times 1000 \times 8.314 \times 298 = \qty{2.3e3}{Pa}$.
+*Centre.* $[\mathrm{M}] = 0.0703/75.9 = \qty{9.3e-4}{mol/L}$. As a pressure this is $9.3 \times 10^{-4} \times 1000 \times 8.314 \times 298 = \qty{2.3e3}{Pa}$.
 
 *Constants.* Write $x = k_0[\mathrm{M}]/k_\infty$. Then the law is $k/k_\infty = x/(1 + x)$. At $10^4$ Pa we have $x = 10\,000/2300 = 4.35$, and so $k/k_\infty = 0.813$. In the same way the others follow. The last two columns come from the whole recommended curve.
 
@@ -92,17 +92,17 @@ The air gives us the fall-off for nothing. Go up, and the pressure sinks by a fa
 The opening of $\ce{N2O5}$ at the ground, at 12 km and at 30 km. Each curve belongs to the temperature of its height, and the dot shows the pressure there. Computed for the standard atmosphere.
 :::
 
-At the ground the molecule waits 78 seconds. At 12 km, where it is −56 °C, it waits for ten months. At 30 km it is three months, and at 40 km two days, because there the air is warm again. So the temperature wins, by far. And the pressure? At the ground the constant is 0.66 of its limit. At 12 km it is still 0.64, although the air there is five times as thin. The cold makes the limit fall faster than the gifts, and this moves the centre down as well. Above 12 km it no longer gets colder, and now the fall-off shows: 0.48 at 20 km, 0.24 at 30 km, 0.09 at 40 km.
+At the ground the molecule waits 78 seconds. At 12 km, where it is −57 °C, it waits for ten months. At 30 km it is three months, and at 40 km two days, because there the air is warm again. So the temperature wins, by far. And the pressure? At the ground the constant is 0.66 of its limit. At 12 km it is still 0.64, although the air there is five times as thin. The cold makes the limit fall faster than the gifts, and this moves the centre down as well. Above 12 km it no longer gets colder, and now the fall-off shows: 0.48 at 20 km, 0.24 at 30 km, 0.09 at 40 km.
 
 ::: figure fig:alo-pressure-slider {fig=p4-09-pressure-slider width=0.95 interactive=pressure-slider}
-On the web page you go up from the ground to 40 km. The page shows the pressure, the temperature, the constant and the share of the limit. Computed for the standard atmosphere.
+On the web page you go up from the ground to 40 km. The page shows the pressure, the temperature, the mean wait of a molecule and the share of the limit. Computed for the standard atmosphere.
 :::
 
 If somebody takes the constant of the limit for a model of the air at 30 km, the answer is wrong by a factor of four. Those who compute the ozone layer need the whole curve, and this is why the parameters in this chapter come from a group that serves the science of the air.
 
 ## Why it came so late {#sec:alo-why-so-late}
 
-Now to the promise of 1922. The order must change if you pump long enough. The chemists of the time had $\ce{N2O5}$, and they pumped. Ramsperger and Tolman saw no change down to 27 Pa. At this pressure @fig:alo-fall-off-curve has the opening at less than a hundredth of its limit.
+Now to the promise of 1922. The order must change if you pump long enough. The chemists of the time had $\ce{N2O5}$, and they pumped. Ramsperger and Tolman saw no change down to 27 Pa. At this pressure @fig:alo-fall-off-curve has the opening at less than a hundredth of its limit. In their flask the partner was $\ce{N2O5}$ itself, a better one, and it was perhaps at 3 percent.
 
 In 1930 they went lower, in a flask of 45 litres at 40 °C, down to a hundred-thousandth of the pressure of the air [@ramsperger1930]. At last something fell. Here are their means. We computed the last column with @eq:alo-broad, and it belongs to the next paragraphs.
 
@@ -132,7 +132,7 @@ Put in numbers for 40 °C. The first wait is 63 minutes. At 1 bar an opening com
 
 *And at 0.75 Pa?* $63/(63 + 33) = 0.66$. They found 0.71.
 
-*What is put in?* The constant for nitrogen as partner is known, but there was no nitrogen in the flask. We took $\ce{N2O5}$ and its products to be 5.5 times as good as nitrogen, because this fits best. With 4 the computed shares are 0.70 and 0.59, still not far away. With 1 they are 0.39 and 0.27, and this does not fit.
+*What is put in?* The constant for nitrogen as partner is known, but there was no nitrogen in the flask. We took $\ce{N2O5}$ and its products to be 5.5 times as good as nitrogen, because all values from 5 to 7 fit well. With 4 the computed shares are 0.70 and 0.59, still not far away. With 1 they are 0.39 and 0.27, and this does not fit.
 :::
 
 So the theory of 1922 was right about the opening. The chemists looked at the whole and asked about a part. The cure is to make every opening *count*. Add $\ce{NO}$, which takes each $\ce{NO3}$ at once, before it can close. Then the rate of the whole is the rate of the opening. Harold Johnston and Robert Mills did this about 1950, and they followed the opening over a range of $10^5$ in pressure. Johnston wrote later that it was the first time that both limits of one such reaction were seen at one temperature [@johnston2001].

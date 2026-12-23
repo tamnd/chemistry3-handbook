@@ -19,7 +19,7 @@ A flask holds 1 Pa of a gas A, far down in the thin region. Four things are done
 - *(a)* 200 Pa of argon come in.
 - *(b)* The gas is pressed into half the space.
 - *(c)* The walls are painted black, at the same temperature.
-- *(d)* First $10^7$ Pa of nitrogen come in, and then as much helium.
+- *(d)* First $10^7$ Pa of nitrogen come in, enough for the level part of the curve. Then as much helium comes in.
 
 For each case draw a picture of the gas with a few hits. Then mark the step on a copy of @fig:alo-two-limits with an arrow. Say what happens to the constant of A in (d) when the helium comes.
 :::
@@ -134,11 +134,11 @@ Estimate the centre from the two clocks. Let a hot molecule have $E = 1.5\,E_0$,
 :::
 
 ::: exercise exr:alo-five-points {level=3 kind=data}
-Five constants of an invented gas, each with an error of about 5 percent.
+Five constants of an invented gas at 25 °C, each with an error of up to 5 percent.
 
 | $p$, Pa | 30 | 300 | 3000 | $3 \times 10^4$ | $3 \times 10^5$ |
 | --- | --- | --- | --- | --- | --- |
-| $k$, 1/s | 0.0093 | 0.069 | 0.36 | 0.99 | 1.9 |
+| $k$, 1/s | 0.0097 | 0.074 | 0.37 | 1.08 | 1.55 |
 
 - *(a)* Fit the law of Lindemann, by hand on paper with powers of ten or with a spreadsheet. Look at the distances of the five points from your best curve, with their signs. What do you see?
 - *(b)* Now fit @eq:alo-broad with $F_\mathrm{c} = 0.5$, and then with 0.4 and 0.3. What are $k_0$ and $k_\infty$ in each case?

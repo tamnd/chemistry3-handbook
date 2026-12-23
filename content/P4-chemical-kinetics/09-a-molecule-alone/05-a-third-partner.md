@@ -37,7 +37,7 @@ $$ \frac{k_\text{join}}{k_\text{open}} = K(T) \quad\text{at every pressure.} $$ 
 If the opening falls to a tenth in a thin gas, the joining falls to a tenth as well. Both have *the same curve*, the same centre, the same shape. This is the reason why the ratio stayed in @eq:alo-waits-again.
 
 ::: figure fig:alo-way-back-is-the-same {fig=p4-09-way-back-is-the-same width=1}
-The film forwards and backwards. The opening and the joining of $\ce{N2O5}$ in nitrogen at 27 °C, each divided by its limit. Two sets of parameters, and one curve. Computed from [@atkinson2004].
+The film forwards and backwards. The opening and the joining of $\ce{N2O5}$ in nitrogen at 27 °C, each divided by its limit. Two sets of parameters, and within 8 percent one curve. Computed from [@atkinson2004].
 :::
 
 For the joining the two limits have another order. In a dense gas each hot pair is caught, and the rate is $k_\infty[\mathrm{A}][\mathrm{B}]$, order two. In a thin gas the catching is rare, and the rate is $k_0[\mathrm{A}][\mathrm{B}][\mathrm{M}]$, order three. Remember the sentence of P2 that events of three partners are rare. Here you see what order three can mean. Nobody needs to meet two others at the same moment. Two meet, stay for a while, and a third comes.
@@ -72,7 +72,7 @@ so the atom lives for 14 millionths of a second.
 
 *How often did it meet $\ce{O2}$ in this time?* With $2.9 \times 10^{-10}\ \mathrm{cm^3/s}$ for all meetings it met one $1.5 \times 10^{9}$ times in a second. So it had 20,000 meetings before one held. Two that fit perfectly come together 20,000 times in vain.
 
-*At 30 km.* The pressure is 1200 Pa and the temperature is −47 °C. Both concentrations are about 65 times smaller, and the cold makes $k_0$ twice as large. The atom lives for 29 *milliseconds*, two thousand times longer.
+*At 30 km.* The pressure is 1170 Pa and the temperature is −47 °C. Both concentrations are about 65 times smaller, and the cold makes $k_0$ twice as large. The atom lives for 29 *milliseconds*, two thousand times longer.
 :::
 
 This is one of the reasons why the air has its ozone in the middle. High up there are many atoms, and they find no third partner. Near the ground a partner is always there, and there are few atoms. P9 tells the whole story with all steps, and E5 looks at the layer as a part of the Earth.
@@ -89,7 +89,7 @@ Three numbers, all as $k_0$ divided by the $k_0$ of nitrogen:
 
 - *Helium*: 0.5, for $\ce{HO + HO}$ and for $\ce{HO + NO2}$. In @sec:alo-helium we took this value for $\ce{N2O5}$ too. That is a guess by likeness and not a measurement.
 - *Water*: about 10, for $\ce{H + O2}$ at 377 °C, from one study with a large error.
-- *$\ce{N2O5}$ for itself*: between 4 and 6. We found this in @ex:alo-late, by a fit.
+- *$\ce{N2O5}$ for itself*: between 5 and 7, and 4 is not far away. We found this in @ex:alo-late, by a fit.
 
 Nitrogen itself is no perfect partner. The group reckons that a hit of nitrogen does about three tenths of what a perfect one would do [@atkinson2004, page 1469]. So the short words "each hit takes the energy away" in @ex:alo-gift were too short. It takes about three hits. The hot molecule then stays hot for three times as long as we said, some 20 ns.
 

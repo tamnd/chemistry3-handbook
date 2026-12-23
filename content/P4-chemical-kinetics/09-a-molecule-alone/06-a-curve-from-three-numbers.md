@@ -62,8 +62,8 @@ Do your own work first. These are our numbers. The number $N$ of @eq:alo-broad i
 | 10 | 0.00435 | 0.0043 | 0.78 | 0.0034 |
 
 - **One half:** at $2.3 \times 10^3$ Pa for the simple law, and at $3.0 \times 10^4$ Pa for the recommended curve.
-- **From 10 to 90 percent:** the simple law needs a factor of 81 in pressure, from 260 Pa to $2.1 \times 10^4$ Pa. The recommended curve goes from 780 Pa to about $2 \times 10^7$ Pa. That is a factor of 28,000. Did you guess so much?
-- **The flask:** with $\beta = 1$ the shares are 0.74, 0.72, 0.48, 0.39, 0.36, 0.32 and 0.27, all too low. With $\beta = 5$ they are 0.93, 0.92, 0.81, 0.75, 0.72, 0.69 and 0.64. The typical distance from the runs is then 0.07, about as large as the scatter of the runs. Everything between 4 and 7 is nearly as good.
+- **From 10 to 90 percent:** the simple law needs a factor of 81 in pressure, from 260 Pa to $2.1 \times 10^4$ Pa. The recommended curve goes from 780 Pa to about $2 \times 10^7$ Pa. That is a factor of nearly 30,000. Did you guess so much?
+- **The flask:** with $\beta = 1$ the shares are 0.74, 0.72, 0.48, 0.39, 0.36, 0.32 and 0.27, all too low. With $\beta = 5$ they are 0.93, 0.92, 0.81, 0.75, 0.72, 0.69 and 0.64. The typical distance from the runs is then 0.08, about as large as the scatter of the runs. With 6 or 7 it is 0.07, and with 4 it is 0.10. So 5 to 7 fits, and 4 is not far away.
 
 ::: pitfall pit:alo-limit-from-the-air (A limit that nobody has seen)
 At the pressure of the air this step is at 65 percent of its limit, and 90 percent needs 200 times the pressure of the air. So $k_\infty$ was not read off in a dense gas. It comes from a curve that was drawn on, with a theory that says how the curve goes. The uncertainty says it: ± 0.3 in the logarithm is a factor of two. When you see a limit in a table, ask how near anybody has been.

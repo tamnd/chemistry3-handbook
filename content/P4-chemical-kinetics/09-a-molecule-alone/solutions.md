@@ -186,13 +186,13 @@ Look at the points at the two ends first. For the law of Lindemann the two ends 
 :::
 
 ::: answer exr:alo-five-points
-*(a)* Our best fit has $k_0 = 600$ L/(mol s) and $k_\infty = 1.5$ per second. The curve misses the points by −25, +1, +30, +21 and −28 percent. The signs are not mixed: low at both ends and high in the middle. The errors are five times as large as they should be. The law is too narrow for this gas.
+*(a)* Our best fit has $k_0 = 660$ L/(mol s) and $k_\infty = 1.3$ per second. The curve misses the points by −19, +1, +35, +6 and −15 percent. The signs are not mixed: low at both ends and high in the middle. The errors are several times as large as they should be. The law is too narrow for this gas.
 
-*(b)* With 0.5: 820 and 2.2, and the points are missed by 6 percent. With 0.4: 920 and 2.7, missed by 4 percent. With 0.3: 1100 and 3.5, missed by 6 percent. (The points were made with 900, 2.0 and 0.5.)
+*(b)* With 0.5: 910 and 2.0, and the points are missed by 3 percent. With 0.4: 1040 and 2.4, missed by 7 percent. With 0.3: 1240 and 3.0, missed by 12 percent. So 0.5 is the best of the three. (The points were made with 900, 2.0 and 0.5, and then moved by up to 4 percent.)
 
-*(c)* $k_0$, to about 15 percent. The first point is near the thin limit. The last one is only at 70 to 90 percent of the dense limit, and how much is missing depends on $F_\mathrm{c}$.
+*(c)* $k_0$, but only a little. From fit to fit it changes by a factor of 1.4, and $k_\infty$ by a factor of 1.5. No point is on a limit. The first one has 65 to 88 percent of the thin limit, and the last one has 51 to 78 percent of the dense limit. How much is missing depends on $F_\mathrm{c}$.
 
-*(d)* At a higher pressure, $3 \times 10^6$ Pa or more. A further point in the middle would help with $F_\mathrm{c}$, but the limit is what is not known.
+*(d)* At a higher pressure, $3 \times 10^6$ Pa or more. A further point in the middle would help with $F_\mathrm{c}$, but the dense limit is what we know least.
 :::
 
 ::: hint exr:alo-light-or-hits
