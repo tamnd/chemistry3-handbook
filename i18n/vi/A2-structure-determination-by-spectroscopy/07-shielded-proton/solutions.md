@@ -85,7 +85,7 @@ reviewed_by: ""
 ::: solution exr:shi-a-line-of-water
 1. 7,05 (4 H) và 2,25 (6 H) thuộc về phân tử. 3,33 là nước, và 2,50 là phần sót của dung môi.
 2. Nước đã vào ống, nhiều khả năng nhất là từ không khí.
-3. Trên cả hai tờ, một hydrogen của phân tử có diện tích 1. Nước có hai hydrogen. Hôm thứ Hai, cứ mỗi phân tử thì có $1.0/2 = 0.5$ phân tử nước, một tuần sau là $5.0/2 = 2.5$.
+3. Trên cả hai tờ, một hydrogen của phân tử có diện tích 1. Nước có hai hydrogen. Hôm thứ Hai, cứ mỗi phân tử thì có $1{,}0/2 = 0{,}5$ phân tử nước, một tuần sau là $5{,}0/2 = 2{,}5$.
 4. Cô đã cộng $4 + 5 + 6 = 15$. Chỉ cần nhìn bảng các dung môi là cô đã tránh được, và quy tắc chẵn lẻ cũng cứu được cô: tám nguyên tử carbon mà không có gì khác thì không thể giữ một số lẻ hydrogen. Cách tốt nhất là đo một tờ thứ hai trong một dung môi khác.
 :::
 
@@ -129,7 +129,7 @@ Trong thời gian $t$, proton quay $\nu_\mathrm{A}\,p\,t$ vòng khi ở A. Ở B
 1. Trong thời gian $t$ nó quay $\nu_\mathrm{A} p t + \nu_\mathrm{B}(1 - p)t$ vòng, nên tần số trung bình là $p\nu_\mathrm{A} + (1 - p)\nu_\mathrm{B}$. Trừ đi $\nu_\mathrm{ref}$ rồi chia cho $\nu_0$, và $\delta$ cũng có trung bình như vậy. Một lần dừng phải ngắn đến mức hai tần số không kịp lệch nhịp nhau: ngắn hơn nhiều so với $1/|\nu_\mathrm{A} - \nu_\mathrm{B}|$.
 2. $9{,}25 - p \times 12{,}15 = 5{,}45$, vậy $p = 3{,}80/12{,}15 = 0{,}313$.
 3. Nó phải là $6/18 = 0{,}333$, vì cả mười tám hydrogen đều tham gia như nhau. Vậy con số 0,313 không thể là một phần thời gian. Hai chỗ đã dời đi từ −60 °C đến 120 °C. Nếu cả hai dời đi một đoạn như nhau thì đoạn ấy là 0,25 ppm.
-4. $9{,}46 = 0{,}71 \times 9{,}77 + 0{,}29\,\delta_\mathrm{ion}$ cho $\delta_\mathrm{ion} = 9{,}77 - 0{,}31/0{,}29 = 8{,}70$ ppm. Nếu bản thân nước đưa CHO sang phải thì phần còn lại cho ion ít hơn, và ion đứng xa hơn về bên trái so với 8,70. Trong @lab:shi-two-solvents, CHO của một phân tử tương tự dời đi 0,19 giữa DMSO và nước.
+4. $9{,}46 = 0{,}71 \times 9{,}77 + 0{,}29\,\delta_\text{ion}$ cho $\delta_\text{ion} = 9{,}77 - 0{,}31/0{,}29 = 8{,}70$ ppm. Nếu bản thân nước đưa CHO sang phải thì phần còn lại cho ion ít hơn, và ion đứng xa hơn về bên trái so với 8,70. Trong @lab:shi-two-solvents, CHO của một phân tử tương tự dời đi 0,19 giữa DMSO và nước.
 :::
 
 ::: hint exr:shi-not-enough-rest
@@ -140,7 +140,7 @@ Viết $y = M_0 - M$. Hàm nào tỉ lệ với tốc độ của chính nó? V�
 1. $y = M_0 - M$ tuân theo $\mathrm{d}y/\mathrm{d}t = -y/T_1$, nên $y = M_0 e^{-t/T_1}$, vì $y = M_0$ khi $t = 0$. Khi ấy $M = M_0(1 - e^{-t/T_1})$. Tín hiệu sau cú đẩy kế tiếp tỉ lệ với $M$.
 2. 0,632; 0,865; 0,950 và 0,993. Sau năm lần $T_1$, phần còn thiếu chưa đến một phần trăm.
 3. $1 - e^{-t/T_1} \approx t/T_1$. Tỉ số diện tích là tỉ số của các số proton, nhân với $T_1$ của nhóm *kia* chia cho $T_1$ của nhóm mình. Khi ấy nó kể về sự nghỉ nhiều hơn là về số lượng.
-4. Tính cho mỗi proton, vòng có $4/4 = 1$ và các nhóm $\ce{CH3}$ có $7{,}6/6 = 1{,}27$. Vậy vòng cho thấy phần $1/1{,}27 = 0{,}79$. Từ $1 - e^{-3.5/T_1} = 0.79$ suy ra $T_1 = 3{,}5/1{,}56 = 2{,}2$ s.
+4. Tính cho mỗi proton, vòng có $4/4 = 1$ và các nhóm $\ce{CH3}$ có $7{,}6/6 = 1{,}27$. Vậy vòng cho thấy phần $1/1{,}27 = 0{,}79$. Từ $1 - e^{-3{,}5/T_1} = 0{,}79$ suy ra $T_1 = 3{,}5/1{,}56 = 2{,}2$ s.
 5. Không. Nó dựa trên giả định về các nhóm $\ce{CH3}$, trên những diện tích có độ không chắc khoảng một phần mười, và trên phỏng đoán rằng sự nghỉ là lí do duy nhất. Muốn đo $T_1$, người ta thay đổi khoảng nghỉ rồi xem các diện tích. Nhưng 2,2 s là một độ lớn thường gặp, nên phỏng đoán ấy không ngớ ngẩn.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A2-structure-determination-by-spectroscopy/09-vanishing-signal/notes.md
-source_hash: 6eb799ec
+source_hash: 10de413b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Chương trình làm yếu vạch của nước được dùng hằng ngày cho 
 
 ## Chương này dẫn đến đâu
 
-Chương 10 chuyển sang các nguyên tử carbon, và ở đó không ai đổi chỗ. Trong Chương 12, một tấm bản đồ cho thấy hydrogen nào ngồi trên nguyên tử carbon nào, và một hydrogen trên oxygen không có dấu chéo nào trên đó. Trong Chương 13, bạn ghép mọi nhân chứng lại với nhau, và bản tính sổ của @sec:exh-count là dòng đầu tiên của mỗi hồ sơ. Dạng của các vạch, từ đầu chậm đến đầu nhanh, được tính trong tập P15.
+Trong Chương 10, một tấm bản đồ cho thấy hydrogen nào ngồi trên nguyên tử carbon nào, và một hydrogen trên oxygen không có đốm nào trên đó. Trong Chương 14, bạn ghép mọi nhân chứng lại với nhau, và bản tính sổ của @sec:exh-count là dòng đầu tiên của mỗi hồ sơ. Dạng của các vạch, từ đầu chậm đến đầu nhanh, được tính trong tập P15.
 
 ## Những cuốn sách khác
 

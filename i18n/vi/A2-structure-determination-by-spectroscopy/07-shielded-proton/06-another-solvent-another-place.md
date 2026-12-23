@@ -35,11 +35,11 @@ Một độ chuyển dịch thuộc về một phân tử trong một dung môi.
 Vì sao CHO và hydrogen cạnh OH dời đi nhiều nhất? Còn một lí do thứ hai, và đó là hoá học. OH của vanillin ngồi trên một vòng, như OH của phenol, và nó là một acid yếu. $\mathrm{p}K_\mathrm{a}$ của nó là 7,78 [@wikipediavanillin2026]. Dung dịch đệm giữ pH ở 7,4. Bao nhiêu phần vanillin đã mất proton của OH?
 
 ::: example ex:shi-vanillin (Hai loại vanillin trong một ống)
-Tỉ số giữa ion và phân tử nguyên vẹn là $10^{\mathrm{pH} - \mathrm{p}K_\mathrm{a}} = 10^{7.4 - 7.78} = 0.42$ (@eq:buf-ratio). Vậy trong 1,42 phần có 0,42 phần là ion, tức là 29 phần trăm.
+Tỉ số giữa ion và phân tử nguyên vẹn là $10^{\mathrm{pH} - \mathrm{p}K_\mathrm{a}} = 10^{7{,}4 - 7{,}78} = 0{,}42$ (@eq:buf-ratio). Vậy trong 1,42 phần có 0,42 phần là ion, tức là 29 phần trăm.
 
 $\ce{O^-}$ của ion đẩy electron vào vòng nhiều hơn OH. Nhiều electron hơn nghĩa là chắn nhiều hơn, nên vòng và nhóm ở phía bên kia đi sang phải. Cả ba bước dời không gần 0 trong bảng đều đi sang phải.
 
-Nhưng vì sao có một tín hiệu CHO mà không phải hai, một của phân tử và một của ion? Lí do giống như ở annulene nóng. Trong thời gian đo, proton đi qua đi lại nhiều lần giữa các phân tử và nước, và máy thấy giá trị trung bình. Nếu ion có chỗ riêng ở $\delta_\mathrm{ion}$ thì tín hiệu đứng ở $0.71\,\delta_\mathrm{molecule} + 0.29\,\delta_\mathrm{ion}$.
+Nhưng vì sao có một tín hiệu CHO mà không phải hai, một của phân tử và một của ion? Lí do giống như ở annulene nóng. Trong thời gian đo, proton đi qua đi lại nhiều lần giữa các phân tử và nước, và máy thấy giá trị trung bình. Nếu ion có chỗ riêng ở $\delta_\text{ion}$ thì tín hiệu đứng ở $0{,}71\,\delta_\text{phân tử} + 0{,}29\,\delta_\text{ion}$.
 
 *Cẩn thận.* Chúng tôi không nói được trong 0,31 ppm có bao nhiêu là do dung môi và bao nhiêu là do ion. Muốn biết thì phải có người đo trong nước ở pH 4, khi gần như mọi phân tử vanillin còn giữ proton. Không bản ghi nào của bộ sưu tập làm điều đó.
 :::

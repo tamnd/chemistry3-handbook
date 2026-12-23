@@ -20,7 +20,7 @@ The program that weakens the water is used every day for samples from living thi
 
 ## Where it goes
 
-Chapter 10 turns to the carbon atoms, and there nobody swaps. In Chapter 12 a map shows which hydrogen sits on which carbon atom, and a hydrogen on oxygen has no cross on it. In Chapter 13 you put all witnesses together, and the account of @sec:exh-count is the first line of every file. The form of the lines, from the slow end to the fast one, is computed in volume P15.
+In Chapter 10 a map shows which hydrogen sits on which carbon atom, and a hydrogen on oxygen has no spot on it. In Chapter 14 you put all witnesses together, and the account of @sec:exh-count is the first line of every file. The form of the lines, from the slow end to the fast one, is computed in volume P15.
 
 ## Read on
 
