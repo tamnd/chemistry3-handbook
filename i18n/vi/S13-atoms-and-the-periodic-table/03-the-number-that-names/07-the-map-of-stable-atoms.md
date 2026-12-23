@@ -45,7 +45,7 @@ Bảng này cho số khối của mọi nguyên tử mà thiên nhiên có, vớ
 
 1. Vẽ hai trục. $Z$ đi sang phải từ 0 đến 20, và $N$ đi lên từ 0 đến 28. Mỗi ô vuông của tờ giấy là một bước.
 2. Với mỗi số khối, tính $N = A - Z$ rồi vẽ một chấm. Vẽ một ngôi sao nhỏ cho hai loại phân rã.
-3. Kẻ một đường thẳng qua mọi điểm có $N = Z$. Có bao nhiêu chấm nằm trên đường ấy? Bao nhiêu chấm nằm dưới nó?
+3. Kẻ một vạch thẳng qua mọi điểm có $N = Z$. Có bao nhiêu chấm nằm trên vạch ấy? Bao nhiêu chấm nằm dưới nó?
 4. Có bao nhiêu nguyên tố chỉ có một nguyên tử bền? Viết ra số proton của chúng. Trừ một số ra, những số còn lại có điểm gì chung?
 5. Tìm một độ cao $N$ không có chấm nào.
 

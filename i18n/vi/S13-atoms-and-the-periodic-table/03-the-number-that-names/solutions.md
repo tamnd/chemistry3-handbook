@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:same-name-other-mass
 1. Có. Cả hai đều có 17 proton. Chúng là chlorine-35 và chlorine-37.
 2. Không. Số proton khác nhau, nên chúng là hai nguyên tố: argon và calcium.
-3. Mỗi phân tử có kích thước gần như cũ mà khối lượng lớn hơn. Vậy cùng một chỗ chứa nhiều khối lượng hơn, và đá ấy đặc hơn nước.
+3. Mỗi phân tử có kích thước gần như cũ mà khối lượng lớn hơn. Vậy cùng một chỗ chứa nhiều khối lượng hơn, và đá ấy có khối lượng riêng lớn hơn nước.
 :::
 
 ::: answer chk:electrons-come-and-go

@@ -29,7 +29,7 @@ Một nguyên tử chlorine nhận vào một electron. Số proton giữ nguyê
 @fig:zed-charge-seesaw có các proton ở bên trái và các electron ở bên phải. Hãy dịch chuyển các electron và đọc điện tích. Bập bênh nằm ngang khi hai số đếm bằng nhau.
 
 ::: figure fig:zed-charge-seesaw {fig=s13-03-charge-seesaw interactive=charge-seesaw width=1}
-Một ion natri và một ion chloride trên bập bênh. Nó so sánh số điện tích. Nó không so sánh khối lượng.
+Một ion sodium và một ion chloride trên bập bênh. Nó so sánh số điện tích. Nó không so sánh khối lượng.
 :::
 
 Hình ảnh này sai ở một điểm. Bập bênh thật nghiêng theo sức nặng, mà electron thì hầu như chẳng nặng gì. Ở đây mỗi hạt thay cho một điện tích.
@@ -76,7 +76,7 @@ Năm hạt, mỗi hạt có mười electron. Các hạt nhân được vẽ to 
 
 Hãy nhìn @fig:zed-five-with-ten từ trái sang phải. Các electron giữ nguyên, còn phần dương ở chính giữa thì lớn dần. Chương 7 hỏi vì sao mười là con số mà bạn gặp nhiều lần đến thế.
 
-Bạn gặp ion ở đâu? Muối ăn gồm các ion natri và các ion chloride. Trên nhãn một chai nước khoáng có danh sách các ion. Ngọn lửa của cây nến có vài ion, còn một tia chớp thì có rất nhiều.
+Bạn gặp ion ở đâu? Muối ăn gồm các ion sodium và các ion chloride. Trên nhãn một chai nước khoáng có danh sách các ion. Ngọn lửa của cây nến có vài ion, còn một tia chớp thì có rất nhiều.
 
 @fig:zed-atom-or-ion là một bài thử cho đôi mắt. Trong bốn hình có hai hình là ion. Hãy che đáp án lại rồi đếm.
 
