@@ -5,10 +5,10 @@ chbFigure("grow-the-bones", (function () {
   var VERB = { en: ["ask", "sample", "prepare", "separate", "measure", "compare", "tell"], vi: ["hỏi", "lấy mẫu", "chuẩn bị", "tách", "đo", "so sánh", "trả lời"] };
   var BONE = [
     { en: "iodine", vi: "iodine", x: 160, up: 1, ink: "#7C3AED", arm: 124 }, { en: "end point", vi: "điểm cuối", x: 320, up: 1, ink: "#0369A1", arm: 122 },
-    { en: "glass", vi: "thủy tinh", x: 160, up: -1, ink: "#57606A", arm: 124 }, { en: "repeats", vi: "lặp lại", x: 320, up: -1, ink: "#0F766E", arm: 122 },
+    { en: "glass", vi: "thuỷ tinh", x: 160, up: -1, ink: "#57606A", arm: 124 }, { en: "repeats", vi: "lặp lại", x: 320, up: -1, ink: "#0F766E", arm: 122 },
   ];
   var CAUSE = [
-    [6, 0, "the salt", "muối chuẩn"], [6, 0, "scatter of the runs", "độ tản các lần đo"], [6, 0, "glass, comparison", "thủy tinh, so sánh"], [6, 0, "the time", "thời gian"],
+    [6, 0, "the salt", "muối chuẩn"], [6, 0, "scatter of the runs", "độ phân tán"], [6, 0, "glass, comparison", "thuỷ tinh, so sánh"], [6, 0, "the time", "thời gian"],
     [5, 1, "the liquid is cloudy", "chất lỏng đục"], [5, 1, "the person's eye", "mắt người đo"],
     [3, 2, "the flask", "bình định mức"], [3, 2, "the pipette", "pipet"], [5, 2, "marks of the burette", "vạch của buret"],
     [2, 3, "the tablets", "các viên thuốc"], [5, 3, "the last drop", "giọt cuối"], [5, 3, "the scale", "cách đọc thang"],

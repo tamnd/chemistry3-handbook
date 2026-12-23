@@ -9,7 +9,7 @@ inputs:
   - key: left
     label: {en: "A verb that you walk past without a look (0 = none)", vi: "Động từ mà bạn đi qua mà không nhìn (0 = không có)"}
     min: 0
-    max: 7
+    max: 6
     step: 1
     start: 0
 readout:
@@ -34,13 +34,13 @@ say:
     vi: "Lấy mẫu: các viên thuốc khác nhau. Đó là xương lớn đầu tiên, và không kí hiệu nào trong phương trình cho thấy nó."
   prepare:
     en: "Prepare: the flask and the pipette hang on the bone of the glass. A part of the vitamin may be lost, and this has no number yet."
-    vi: "Chuẩn bị: bình định mức và pipet gắn vào xương dụng cụ thủy tinh. Một phần vitamin có thể bị mất, và điều này chưa có con số."
+    vi: "Chuẩn bị: bình định mức và pipet gắn vào xương dụng cụ thuỷ tinh. Một phần vitamin có thể bị mất, và điều này chưa có con số."
   separate:
     en: "Separate: nothing is separated, so other substances may take iodine too. This has no number yet."
     vi: "Tách: không có gì được tách ra, nên các chất khác cũng có thể lấy iodine. Điều này chưa có con số."
   measure:
     en: "Measure: the end point gets its bone, and glass and repeats get new small ones."
-    vi: "Đo: điểm cuối có xương của nó, còn dụng cụ thủy tinh và các lần lặp lại có thêm xương nhỏ."
+    vi: "Đo: điểm cuối có xương của nó, còn dụng cụ thuỷ tinh và các lần lặp lại có thêm xương nhỏ."
   compare:
     en: "Compare: the iodine has its number from a chain of links, and each link is a small bone."
     vi: "So sánh: con số của iodine đến từ một chuỗi mắt xích, và mỗi mắt xích là một xương nhỏ."

@@ -1,7 +1,7 @@
 /* A1, chapter 13: four sources of doubt in percent, one of them made better, and the total as the root of the sum of the squares. */
 chbFigure("choose-what-to-buy", (function () {
   var W = 420, H = 300, U = [0.3, 0.6, 0.1, 0.4], INK = ["#7C3AED", "#0369A1", "#57606A", "#0F766E"];
-  var NAME = { en: ["iodine", "end point", "glass", "repeats"], vi: ["iodine", "điểm cuối", "thủy tinh", "lặp lại"] };
+  var NAME = { en: ["iodine", "end point", "glass", "repeats"], vi: ["iodine", "điểm cuối", "thuỷ tinh", "lặp lại"] };
   var X0 = 44, X1 = 404, Y0 = 256, Y1 = 158, LOW = 0.4, TOP = 0.85, BAR = 96, LONG = 330;
 
   function root(u) { return Math.sqrt(u.reduce(function (s, a) { return s + a * a; }, 0)); }
@@ -15,7 +15,7 @@ chbFigure("choose-what-to-buy", (function () {
       var u = better(v.step, v.times), total = root(u), today = root(U), floor = root(U.filter(function (a, i) { return i !== v.step - 1; }));
       var largest = u.indexOf(Math.max.apply(null, u)) === v.step - 1;
       return { total: total, gain: 100 * (1 - total / today), floor: floor,
-        say: v.times === 1 ? "today" : today - total < 0.02 ? "nothing" : total - floor < 0.01 ? "floor" : largest ? "good" : "next" };
+        say: v.times === 1 ? "today" : today - floor < 0.02 ? "nothing" : total - floor < 0.01 ? "floor" : largest ? "good" : "next" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", f2 = t.f2, u = better(v.step, v.times), out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k, d = "", ink = INK[v.step - 1];
@@ -31,7 +31,7 @@ chbFigure("choose-what-to-buy", (function () {
       text(X0 - 30, 142, vi ? "tổng, %" : "total, %");
       for (k = 5; k <= 8; k++) {
         out.push('<path class="grid" d="M' + X0 + " " + f2(Y(k / 10)) + "H" + X1 + '"/>');
-        text(X0 - 6, Y(k / 10) + 4, "0." + k, "end", "num");
+        text(X0 - 6, Y(k / 10) + 4, t.num(k / 10, 1), "end", "num");
       }
       for (k = 1; k <= 10; k++) { out.push('<path class="tick" d="M' + f2(X(k)) + " " + Y0 + 'v4"/>'); text(X(k), Y0 + 16, k, "middle", "num"); }
       out.push('<path class="axis" d="M' + X0 + " " + (Y1 - 6) + "V" + Y0 + "H" + X1 + '"/>');

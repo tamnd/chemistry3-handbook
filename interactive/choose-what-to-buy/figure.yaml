@@ -1,7 +1,7 @@
 # A1, chapter 13. One of the four sources gets better, and the total follows. The still picture is figs/A1/a1-13-price-and-gain.py. The four numbers are invented.
 inputs:
   - key: step
-    label: {en: "Source: 1 iodine, 2 end point, 3 glass, 4 repeats", vi: "Nguồn: 1 iodine, 2 điểm cuối, 3 thủy tinh, 4 lặp lại"}
+    label: {en: "Source: 1 iodine, 2 end point, 3 glass, 4 repeats", vi: "Nguồn: 1 iodine, 2 điểm cuối, 3 thuỷ tinh, 4 lặp lại"}
     min: 1
     max: 4
     step: 1
@@ -36,8 +36,8 @@ say:
     en: "This helps, and the source is still the largest one. Go on with it."
     vi: "Cách này có ích, và nguồn này vẫn là nguồn lớn nhất. Hãy tiếp tục với nó."
   next:
-    en: "This helps. But another source is the largest one now, and the next money belongs there."
-    vi: "Cách này có ích. Nhưng bây giờ một nguồn khác là lớn nhất, và khoản tiền tiếp theo nên dành cho nó."
+    en: "This helps. But another source is the largest one, and the next money belongs there."
+    vi: "Cách này có ích. Nhưng một nguồn khác là lớn nhất, và khoản tiền tiếp theo nên dành cho nó."
   floor:
     en: "The curve is flat here: the other three sources make the floor. Stop, and look for another source."
     vi: "Ở đây đường cong đã phẳng: ba nguồn kia tạo thành mức sàn. Hãy dừng lại và tìm nguồn khác."
@@ -61,6 +61,8 @@ checks:
     out: {total: 0.7297259759663212, gain: 7.32470837693926, floor: 0.7280109889280518, say: floor}
   - in: {step: 1, times: 2}
     out: {total: 0.7433034373659253, gain: 5.600369054849342, floor: 0.7280109889280518, say: next}
+  - in: {step: 1, times: 1.2}
+    out: {total: 0.7697402159170326, gain: 2.2428948213828015, floor: 0.7280109889280518, say: next}
   - in: {step: 4, times: 2}
     out: {total: 0.7071067811865476, gain: 10.197348986612543, floor: 0.6782329983125268, say: next}
   - in: {step: 4, times: 10}
