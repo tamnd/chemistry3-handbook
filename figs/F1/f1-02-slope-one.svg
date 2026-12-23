@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.01pt" height="138.25pt" viewBox="0 0 373.01 138.25">
 <!-- figure f1-02-slope-one from figs/F1/f1-02-slope-one.py, function slope_one; fig:lgs-slope-one -->
-<metadata id="m3-figure">{"name": "f1-02-slope-one", "source": "figs/F1/f1-02-slope-one.py", "function": "slope_one", "labels": ["fig:lgs-slope-one"], "sha256": "df663f502c7a4402fadf532f9765bcc42661abb723348af0c4afa9dcf77cc363", "kind": "graph", "alt": "Three graphs near x equal to 0. The curves of 2, e and 3 to the power x all go through 1 at x = 0. Their tangents there rise by 0.69, by 1.00 and by 1.10 for one step to the right."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-slope-one", "source": "figs/F1/f1-02-slope-one.py", "function": "slope_one", "labels": ["fig:lgs-slope-one"], "sha256": "a78e80820ea62df928f8c84597e4b9a94d1e1fddec92be0174fb5fc70a075be8", "kind": "graph", "alt": "Three graphs near x equal to 0. The curves of 2, e and 3 to the power x all go through 1 at x = 0. Their tangents there rise by 0.69, by 1.00 and by 1.10 for one step to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

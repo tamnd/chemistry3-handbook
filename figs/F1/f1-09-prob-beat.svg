@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.76pt" height="133.27pt" viewBox="0 0 374.76 133.27">
 <!-- figure f1-09-prob-beat from figs/F1/f1-09-prob-beat.py, function prob_beat; fig:eig-prob-beat -->
-<metadata id="m3-figure">{"name": "f1-09-prob-beat", "source": "figs/F1/f1-09-prob-beat.py", "function": "prob_beat", "labels": ["fig:eig-prob-beat"], "sha256": "5f2b7a1c8f8ef6cb6206ea22d0106e232212e2e4fe2e5ca943bcd0ebfe3f6335", "kind": "graph", "alt": "A fast swing against the time from 0 to 80 seconds. It starts with 5 centimetres to each side, dies down to nothing at 20 seconds, is full again at 40, and is nothing again at 60."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-prob-beat", "source": "figs/F1/f1-09-prob-beat.py", "function": "prob_beat", "labels": ["fig:eig-prob-beat"], "sha256": "751c72037645c5b6890d06b6f4297d174e9599bbcb4cbe08fde22cfe055dd7e2", "kind": "graph", "alt": "A fast swing against the time from 0 to 80 seconds. It starts with 5 centimetres to each side, dies down to nothing at 20 seconds, is full again at 40, and is nothing again at 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

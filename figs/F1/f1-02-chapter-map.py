@@ -9,12 +9,12 @@ from chb.figlib import physics as ph
 
 
 @figure("f1-02-chapter-map", size=(FULL, 3.3), kind="drawing",
-        alt="In the middle a ruler from 1 to 1,000 with three equal arcs, each a factor of ten. Around it are six small pictures: a row of three glasses "
+        alt="In the middle a ruler from 1 to 1000 with three equal arcs, each a factor of ten. Around it are six small pictures: a row of three glasses "
             "with fewer and fewer dots, the scale of pH, two glasses that each stop half of the light, a curve that halves again and again, "
             "a straight line of ln y against the time, and an energy that sets a constant K.")
 def chapter_map(c):
     y = 6.3
-    at = ruler(c, 6.0, y, 3.0, 0, 3, color=GREEN, names=("1", "10", "100", r"1{,}000"))
+    at = ruler(c, 6.0, y, 3.0, 0, 3, color=GREEN, names=("1", "10", "100", r"1000"))
     for k in range(3):
         arc(c, at(10 ** k) + 0.1, at(10 ** (k + 1)) - 0.1, y + 0.25, 0.75)
         c.label(((at(10 ** k) + at(10 ** (k + 1))) / 2, y + 1.0), r"\times 10", pos="above", gap=2, color=RED, size="footnotesize")

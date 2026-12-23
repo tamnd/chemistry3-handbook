@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.43pt" height="169.5pt" viewBox="0 0 357.43 169.5">
 <!-- figure f3-06-slope-carries from figs/F3/f3-06-slope-carries.py, function slope_carries; fig:prp-slope-carries -->
-<metadata id="m3-figure">{"name": "f3-06-slope-carries", "source": "figs/F3/f3-06-slope-carries.py", "function": "slope_carries", "labels": ["fig:prp-slope-carries"], "sha256": "8d07c6edcda3e070b34db7e0dac419f877a8b6a5d661be06e8e3d0c541ce29cb", "kind": "graph", "alt": "The same rising curve two times. A step of plus or minus 0.4 at x equal to 1, where the curve is steep, gives plus or minus 1.22 at the side. The same step at 6.5, where it is flat, gives only 0.08."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-slope-carries", "source": "figs/F3/f3-06-slope-carries.py", "function": "slope_carries", "labels": ["fig:prp-slope-carries"], "sha256": "22d8df2286fc9bdf0462aeda903a77aad4fe729f29e09fc2f951ee377e9a4337", "kind": "graph", "alt": "The same rising curve two times. A step of plus or minus 0.4 at x equal to 1, where the curve is steep, gives plus or minus 1.22 at the side. The same step at 6.5, where it is flat, gives only 0.08."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

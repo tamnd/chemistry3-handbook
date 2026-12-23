@@ -17,7 +17,7 @@ title: Solutions
 2. $\log_{10} 9 = 2 \times 0.477 = 0.954$, because $9 = 3^2$. $\log_{10} 30 = 1 + 0.477 = 1.477$. $\log_{10}\frac13 = -0.477$.
 3. $-6.70 = -7 + 0.30$, so the number is $2.0\times10^{-7}$.
 4. From one to a million there are 6 steps of ten, and $6/0.301 = 19.9$, so 20 rounds. From a thousand to a million there are 3 steps, and $3/0.301 = 9.97$, so 10 rounds. It is the quotient that counts, and not where you begin.
-5. $1{,}000 - 10 = 990$, and its logarithm is 2.996. The writer was thinking of the rule for a quotient. $\log_{10}(1{,}000/10)$ is $3 - 1 = 2$.
+5. $1000 - 10 = 990$, and its logarithm is 2.996. The writer was thinking of the rule for a quotient. $\log_{10}(1000/10)$ is $3 - 1 = 2$.
 :::
 
 ::: answer chk:the-logarithm-of-a-quantity
@@ -25,7 +25,7 @@ title: Solutions
 2. Acid B. The p turns the sign, so the smaller $\mathrm{p}K_\mathrm{a}$ belongs to the larger $K_\mathrm{a}$. The difference is 2.0, and so the factor is 100.
 3. The same ions have twice the space, so $[\ce{H+}]$ is half and the pH rises by 0.30, to 2.30. With nine litres of water the volume is ten times as large, and the pH is 3.00.
 4. $A = \log_{10}(100/20) = \log_{10} 5 = 0.70$. Two of them let through 20 % of 20 %, which is 4 %. Together they have $A = 1.40$, and $10^{-1.40} = 0.040$.
-5. $\log_{10} 1{,}000 = 3$, so $\Delta_\mathrm{r}G^\circ = -3 \times \qty{5.708}{kJ/mol} = \qty{-17.1}{kJ/mol}$.
+5. $\log_{10} 1000 = 3$, so $\Delta_\mathrm{r}G^\circ = -3 \times \qty{5.708}{kJ/mol} = \qty{-17.1}{kJ/mol}$.
 :::
 
 ::: answer chk:the-number-e
@@ -113,7 +113,7 @@ $30.0/5.708 = 5.256$ steps of ten. The energy is negative, so $K$ is larger than
 :::
 
 ::: answer exr:lgs-two-in-one
-Sample C. Its half-lives are 20 h and 2.0 h. At the start 100 of the 1,000 counts belong to the slow kind.
+Sample C. Its half-lives are 20 h and 2.0 h. At the start 100 of the 1000 counts belong to the slow kind.
 :::
 
 ::: solution exr:lgs-two-in-one
@@ -165,7 +165,7 @@ The error of $\ln p_2 - \ln p_1$ is $\sqrt{2} \times 0.01 = 0.0141$. The slope d
 :::
 
 ::: solution exr:lgs-loud
-$10 \log_{10} 10 = 10$ and $10 \log_{10} 2 = 3.0$. Two machines give twice the intensity, so $70 + 3 = 73$ dB, and not 140. Adding two decibel values is the same mistake as taking the mean of two pH values: it treats counts of factors as amounts. 30 dB is a factor of 1,000, and so are 3 steps of pH. One pH step is as long as 10 dB, and it runs in the other direction.
+$10 \log_{10} 10 = 10$ and $10 \log_{10} 2 = 3.0$. Two machines give twice the intensity, so $70 + 3 = 73$ dB, and not 140. Adding two decibel values is the same mistake as taking the mean of two pH values: it treats counts of factors as amounts. 30 dB is a factor of 1000, and so are 3 steps of pH. One pH step is as long as 10 dB, and it runs in the other direction.
 :::
 
 ::: answer exr:lgs-no-other-base

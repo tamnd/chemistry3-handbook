@@ -456,6 +456,11 @@ entries:
     home: F4
     source: GDPT 2018
     note: "the word of the programme for complexes; for alkenes the programme says đồng phân hình học (cis, trans)"
+  - en: formula unit
+    vi: đơn vị công thức
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
@@ -1081,6 +1086,81 @@ entries:
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: oxonium ion
+    vi: ion oxonium
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: conjugate acid
+    vi: acid liên hợp
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: conjugate base
+    vi: base liên hợp
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: amphoteric
+    vi: lưỡng tính
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: autoionization of water
+    vi: sự tự ion hoá của nước
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ion product of water
+    vi: tích số ion của nước
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: strong acid
+    vi: acid mạnh
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: weak acid
+    vi: acid yếu
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: strong base
+    vi: base mạnh
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: weak base
+    vi: base yếu
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: base constant
+    vi: hằng số base
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: carbonic acid
+    vi: carbonic acid
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: concentrated
+    vi: đặc
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: dilute
+    vi: loãng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: hue
+    vi: góc màu
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học
@@ -1191,6 +1271,186 @@ entries:
     vi: tác nhân electrophile
     home: O1
     source: university textbooks
+  - en: carbon skeleton
+    vi: mạch carbon
+    home: O1
+    source: choice of this project
+    note: "the chain and the rings of carbon atoms. No textbook was opened for this term yet"
+  - en: organic compound
+    vi: hợp chất hữu cơ
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: homologous series
+    vi: dãy đồng đẳng
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: inductive effect
+    vi: hiệu ứng cảm ứng
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: torsional strain
+    vi: sức căng xoắn
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steric hindrance
+    vi: án ngữ không gian
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ring strain
+    vi: sức căng vòng
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: stereocentre
+    vi: trung tâm lập thể
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: enantiomers
+    vi: đồng phân đối quang
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: racemate
+    vi: hỗn hợp racemic
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: specific rotation
+    vi: độ quay cực riêng
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: enantiomeric excess
+    vi: lượng dư đối quang
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: energy profile
+    vi: giản đồ năng lượng của phản ứng
+    home: O1
+    source: choice of this project
+    note: "in short: giản đồ năng lượng. No textbook was opened for this term yet"
+  - en: carbocation
+    vi: carbocation
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: carbanion
+    vi: carbanion
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hyperconjugation
+    vi: siêu liên hợp
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hammond postulate
+    vi: định đề Hammond
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: leaving group
+    vi: nhóm rời
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nucleophilic substitution
+    vi: phản ứng thế nucleophile
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Walden inversion
+    vi: nghịch đảo Walden
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: elimination reaction
+    vi: phản ứng tách
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: regioselectivity
+    vi: tính chọn lọc vị trí
+    home: O1
+    source: choice of this project
+    note: "some books write chọn lọc vùng. No textbook was opened for this term yet"
+  - en: Zaitsev rule
+    vi: quy tắc Zaitsev
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: kinetic isotope effect
+    vi: hiệu ứng đồng vị động học
+    home: O1
+    source: choice of this project
+    note: "the effect on a rate. No textbook was opened for this term yet"
+  - en: addition reaction
+    vi: phản ứng cộng
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Markovnikov rule
+    vi: quy tắc Markovnikov
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: stereospecific
+    vi: đặc thù lập thể
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: rearrangement
+    vi: sự chuyển vị
+    home: O1
+    source: choice of this project
+    note: "the carbon skeleton or a hydrogen moves. No textbook was opened for this term yet"
+  - en: conjugation
+    vi: sự liên hợp
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: kinetic control
+    vi: kiểm soát động học
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermodynamic control
+    vi: kiểm soát nhiệt động
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: homolysis
+    vi: sự phân cắt đồng li
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radical
+    vi: gốc tự do
+    home: O1
+    source: choice of this project
+    note: "a particle with a single electron. No textbook was opened for this term yet"
+  - en: chain reaction
+    vi: phản ứng dây chuyền
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: antioxidant
+    vi: chất chống oxy hoá
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: epoxide
+    vi: epoxide
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # O2 Organic Chemistry II
   - en: aromaticity
     vi: tính thơm

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="128.33pt" viewBox="0 0 377.86 128.33">
 <!-- figure f1-02-times-or-plus from figs/F1/f1-02-times-or-plus.py, function times_or_plus; fig:lgs-times-or-plus -->
-<metadata id="m3-figure">{"name": "f1-02-times-or-plus", "source": "figs/F1/f1-02-times-or-plus.py", "function": "times_or_plus", "labels": ["fig:lgs-times-or-plus"], "sha256": "9ee9c3d8b23a63f9dec87caf6af664a2c3d209b286c9f08002f94f3ab22bb691", "kind": "graph", "alt": "Four boxes for pH 6, 5, 4 and 3 with 1, 10, 100 and 1,000 dots. An arrow with times ten leads from each box to the next."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-times-or-plus", "source": "figs/F1/f1-02-times-or-plus.py", "function": "times_or_plus", "labels": ["fig:lgs-times-or-plus"], "sha256": "4e1057bbfa38c3db39649d2caf1e52ca0ae74a5b9c64a7e396c6186d5247eb4e", "kind": "graph", "alt": "Four boxes for pH 6, 5, 4 and 3 with 1, 10, 100 and 1000 dots. An arrow with times ten leads from each box to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

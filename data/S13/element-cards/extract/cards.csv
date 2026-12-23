@@ -1,0 +1,56 @@
+Z,symbol,radius_pm,density_g_per_cm3,gas_density_g_per_L,form,density_source,melting_K,melting_source,boiling_K,boiling_source
+1,H,31,,0.0899,gas H2,computed,13.80,robie1995,20.27,robie1995
+2,He,28,,0.1786,gas He,computed,,,4.216,rossini1952
+3,Li,128,0.5332,,,robie1995,453.61,narayana2024,1617.2,narayana2024
+4,Be,96,1.847,,,robie1995,1560,robie1995,,
+5,B,84,2.465,,,robie1995,2350,robie1995,,
+6,C,76,2.267,,graphite,robie1995,,,,
+7,N,71,,1.250,gas N2,computed,63.14,robie1995,77.35,robie1995
+8,O,66,,1.428,gas O2,computed,54.35,robie1995,90.18,robie1995
+9,F,57,,1.695,gas F2,computed,53.48,robie1995,84.95,robie1995
+10,Ne,58,,0.9003,gas Ne,computed,24.57,rossini1952,27.10,linstrom2026
+11,Na,166,0.9656,,,robie1995,370.93,narayana2024,1156.09,narayana2024
+12,Mg,141,1.737,,,robie1995,923,robie1995,1366.1,robie1995
+13,Al,121,2.698,,,robie1995,933.5,robie1995,,
+14,Si,111,2.330,,,robie1995,1685,robie1995,,
+15,P,107,1.79,,white,robie1995,317.3,robie1995,553,rossini1952
+16,S,105,2.067,,orthorhombic,robie1995,388.36,robie1995,717.76,rossini1952
+17,Cl,102,,3.163,gas Cl2,computed,172.16,robie1995,239.1,robie1995
+18,Ar,106,,1.782,gas Ar,computed,83.85,rossini1952,87.29,rossini1952
+19,K,203,0.8619,,,robie1995,336.84,narayana2024,1030.87,narayana2024
+20,Ca,176,1.530,,,robie1995,1115,robie1995,1774,robie1995
+21,Sc,170,2.989,,,hubbell2004,,,,
+22,Ti,160,4.504,,,robie1995,1939,robie1995,,
+23,V,153,6.101,,,robie1995,2175,robie1995,,
+24,Cr,139,7.191,,,robie1995,2130,robie1995,2945,robie1995
+25,Mn,139,7.470,,,robie1995,1517,robie1995,2335,robie1995
+26,Fe,132,7.875,,,robie1995,1809,robie1995,,
+27,Co,126,8.836,,,robie1995,1768,robie1995,,
+28,Ni,124,8.909,,,robie1995,1728,robie1995,,
+29,Cu,132,8.934,,,robie1995,1357.8,robie1995,,
+30,Zn,122,7.137,,,robie1995,692.7,robie1995,1180.2,robie1995
+31,Ga,122,5.907,,,swanson1953,302.94,rossini1952,,
+32,Ge,120,5.327,,,robie1995,1211.4,robie1995,3107,robie1995
+33,As,119,5.780,,,robie1995,,,,
+34,Se,120,4.809,,,robie1995,494,robie1995,,
+35,Br,120,2.928,,liquid,robie1995,265.9,robie1995,332.5,robie1995
+36,Kr,116,,3.739,gas Kr,computed,115.95,rossini1952,119.93,rossini1952
+37,Rb,220,1.532,,,hubbell2004,312.46,narayana2024,960,narayana2024
+38,Sr,195,2.583,,,robie1995,1050,robie1995,1685,robie1995
+47,Ag,145,10.50,,,robie1995,1234.9,robie1995,,
+48,Cd,144,8.644,,,robie1995,594.18,robie1995,1039,robie1995
+49,In,142,7.286,,,swanson1954,430,rossini1952,,
+50,Sn,139,7.287,,white,robie1995,505.1,robie1995,2876,robie1995
+51,Sb,139,6.698,,,robie1995,904,robie1995,1860,robie1995
+52,Te,138,6.230,,,robie1995,723,robie1995,,
+53,I,139,4.949,,,robie1995,386.8,robie1995,457.7,robie1995
+54,Xe,140,,5.858,gas Xe,computed,161.3,rossini1952,165.1,rossini1952
+55,Cs,244,1.906,,,robie1995,301.66,narayana2024,941.4,narayana2024
+56,Ba,215,3.594,,,robie1995,1002,robie1995,2169,robie1995
+79,Au,136,19.28,,,robie1995,1336.15,robie1995,,
+80,Hg,132,13.53,,liquid,robie1995,234.32,robie1995,629.0,robie1995
+81,Tl,145,11.72,,,hubbell2004,,,,
+82,Pb,146,11.34,,,robie1995,600.65,robie1995,2021,robie1995
+83,Bi,148,9.807,,,robie1995,544.52,robie1995,1835,robie1995
+86,Rn,150,,9.905,gas Rn,computed,202,rossini1952,211,rossini1952
+87,Fr,260,,,,,300,narayana2024,936,narayana2024

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.35pt" height="181.47pt" viewBox="0 0 338.35 181.47">
 <!-- figure f3-06-difference-gets-worse from figs/F3/f3-06-difference-gets-worse.py, function difference_gets_worse; fig:prp-difference-gets-worse -->
-<metadata id="m3-figure">{"name": "f3-06-difference-gets-worse", "source": "figs/F3/f3-06-difference-gets-worse.py", "function": "difference_gets_worse", "labels": ["fig:prp-difference-gets-worse"], "sha256": "8467af973c5c48c5dc6e43f5e623292df7bc08cce4a6768b7231cd274710395c", "kind": "graph", "alt": "A curve of the uncertainty of a difference in percent, against the size of the second number in percent of the first. It starts at 0.1, is 0.2 at 50 percent and 1.3 at 90 percent, and shoots up to 14 at 99 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-difference-gets-worse", "source": "figs/F3/f3-06-difference-gets-worse.py", "function": "difference_gets_worse", "labels": ["fig:prp-difference-gets-worse"], "sha256": "ad30457aeefe241bd5de005ca244d4df500b9b25bcbe5ee1751c44177d63d382", "kind": "graph", "alt": "A curve of the uncertainty of a difference in percent, against the size of the second number in percent of the first. It starts at 0.1, is 0.2 at 50 percent and 1.3 at 90 percent, and shoots up to 14 at 99 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

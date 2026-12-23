@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-Two equal bonds, and two numbers in the table: 1,333 and 2,349 cm⁻¹. Where does the second number come from? Each number belongs to a motion of the whole molecule, and the two motions are the arrows that a small table of numbers keeps. @fig:eig-chapter-map puts the four tables of this chapter side by side. The question to them was always the same one. *Which arrows keep their direction?*
+Two equal bonds, and two numbers in the table: 1333 and 2349 cm⁻¹. Where does the second number come from? Each number belongs to a motion of the whole molecule, and the two motions are the arrows that a small table of numbers keeps. @fig:eig-chapter-map puts the four tables of this chapter side by side. The question to them was always the same one. *Which arrows keep their direction?*
 
 ::: figure fig:eig-chapter-map {fig=f1-09-chapter-map width=1}
 Four tables, the two directions that each one keeps, and what the eigenvalue means. Only the symmetric ones have a right angle.

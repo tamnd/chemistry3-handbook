@@ -53,7 +53,7 @@ Three samples were counted for 40 hours. @fig:lgs-prob-paper has their counts pe
 
 | Time, h | 0 | 1 | 2 | 3 | 4 | 6 | 8 | 10 | 20 | 30 | 40 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Counts per minute | 1,000 | 733 | 543 | 408 | 312 | 194 | 132 | 99 | 51 | 35 | 25 |
+| Counts per minute | 1000 | 733 | 543 | 408 | 312 | 194 | 132 | 99 | 51 | 35 | 25 |
 
 Find both half-lives. Begin at the late end, where only one kind is left.
 :::

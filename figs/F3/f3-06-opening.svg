@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.71pt" height="104.26pt" viewBox="0 0 358.71 104.26">
 <!-- figure f3-06-opening from figs/F3/f3-06-opening.py, function opening; fig:prp-opening -->
-<metadata id="m3-figure">{"name": "f3-06-opening", "source": "figs/F3/f3-06-opening.py", "function": "opening", "labels": ["fig:prp-opening"], "sha256": "2c11457b69e832b536108dce60df1c673d2480c15d13c7590378ff11a034a695", "kind": "graph", "alt": "Two long bars that look equally long: nitrogen from the air, 2.3102 grams, and from compounds, 2.2995 grams. To the right a lens shows the ends of both, 100 times larger. There the first bar is longer by 0.0107 grams. The range at the end of the first is too small to see, and that of the second is about a tenth of the gap on both sides together. Data: rayleigh-1894."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-opening", "source": "figs/F3/f3-06-opening.py", "function": "opening", "labels": ["fig:prp-opening"], "sha256": "1cf9e338c7e44588840629b7c7d11a15a79451419dc2c95db46e34abf50d05a3", "kind": "graph", "alt": "Two long bars that look equally long: nitrogen from the air, 2.3102 grams, and from compounds, 2.2995 grams. To the right a lens shows the ends of both, 100 times larger. There the first bar is longer by 0.0107 grams. The range at the end of the first is too small to see, and that of the second is about a tenth of the gap on both sides together. Data: rayleigh-1894."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

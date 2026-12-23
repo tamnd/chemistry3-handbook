@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.03pt" height="213.03pt" viewBox="0 0 213.03 213.03">
 <!-- figure f1-02-mirror from figs/F1/f1-02-mirror.py, function mirror; fig:lgs-mirror -->
-<metadata id="m3-figure">{"name": "f1-02-mirror", "source": "figs/F1/f1-02-mirror.py", "function": "mirror", "labels": ["fig:lgs-mirror"], "sha256": "ba7d0829c25a729b006bdf4dac3a79f93997f64e75fd39d6fd8e712bc39cbfe5", "kind": "graph", "alt": "The curve of ten to the power x rises steeply through (0, 1) and (0.30, 2). The curve of the logarithm of x is its mirror image in the diagonal and goes through (1, 0) and (2, 0.30). A dashed line joins each pair of points across the diagonal."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-mirror", "source": "figs/F1/f1-02-mirror.py", "function": "mirror", "labels": ["fig:lgs-mirror"], "sha256": "be9b89c7c039f2fc551c28ad7ec5e481ace15e57401a8c67291554c45e43f745", "kind": "graph", "alt": "The curve of ten to the power x rises steeply through (0, 1) and (0.30, 2). The curve of the logarithm of x is its mirror image in the diagonal and goes through (1, 0) and (2, 0.30). A dashed line joins each pair of points across the diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

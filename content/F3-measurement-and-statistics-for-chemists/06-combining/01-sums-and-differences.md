@@ -32,7 +32,7 @@ $$ (e_x \pm e_y)^2 = e_x^2 + e_y^2 \pm 2\,e_x e_y. $$ {#eq:prp-cross}
 5. So the last term is gone, and with it the only place where the sign $\pm$ stood.
 :::
 
-In Chapter 3 we had this rule for readings that scatter, as @eq:sca-squares-add. Nothing in the four steps asks where an error comes from. It may be the scatter of a hand, a mark on a flask or a guess about a room. Only step 4 asks for something: the causes must be separate. Later in this chapter we shall take this away and see what happens.
+In Chapter 3 we had this rule for readings that scatter, as @eq:sca-squares-add. Nothing in these steps asks where an error comes from. It may be the scatter of a hand, a mark on a flask or a guess about a room. Only step 4 asks for something: the causes must be separate. @sec:prp-shared takes this away and looks at what happens.
 
 For the water in the jug the rule gives $\sqrt{0.29^2 + 0.29^2} = 0.41$ g, so the water has $507.0 \pm 0.4$ g. That is less than 0.1 percent, and it does no harm.
 

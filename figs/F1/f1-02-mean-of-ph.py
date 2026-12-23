@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("f1-02-mean-of-ph", size=(FULL, 2.2), kind="graph",
-        alt="Two rulers. On the upper one, the hydrogen ions in micromoles per litre from 0 to 1,000, pH 5 stands at 10, pH 3 at 1,000 and the "
+        alt="Two rulers. On the upper one, the hydrogen ions in micromoles per litre from 0 to 1000, pH 5 stands at 10, pH 3 at 1000 and the "
             "mixture at 505, in the middle. On the lower ruler, of pH from 5 to 3, the mixture stands at 3.30, near pH 3, and the middle is pH 4.")
 def mean_of_ph(c):
     x0, wide = 4.6, 14.0
@@ -16,7 +16,7 @@ def mean_of_ph(c):
     for k in range(0, 1001, 100):
         c.tick((x0 + wide * k / 1000, y), (0, 1), length=5 if k % 500 == 0 else 3, color=BLUE, width=0.8)
         if k % 500 == 0:
-            c.label((x0 + wide * k / 1000, y), "1{,}000" if k == 1000 else str(k), pos="below", size="footnotesize", gap=5, tick=True)
+            c.label((x0 + wide * k / 1000, y), "1000" if k == 1000 else str(k), pos="below", size="footnotesize", gap=5, tick=True)
     z = 1.6
     c.text((0, z), "pH", pos="right", gap=0, color=GREEN)
     at = ruler(c, x0, z, wide / 2, -5, -3, color=GREEN, names=("5", "4", "3"))

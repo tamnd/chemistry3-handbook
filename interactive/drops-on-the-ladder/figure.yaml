@@ -1,0 +1,56 @@
+# S13, chapter 5. The steps 1 to 6 of the hydrogen atom in eV, from the NIST Atomic Spectra Database, rounded to two figures after
+# the point. The energy of a packet is the difference of two steps, and its wavelength in nm is 1240 divided by it. The steps are
+# drawn with equal gaps. A drop is seen when its wavelength is from 390 to 720 nm.
+inputs:
+  - key: from
+    label: {en: "The electron begins on step", vi: "Electron bắt đầu ở bậc"}
+    min: 1
+    max: 6
+    step: 1
+    start: 3
+  - key: to
+    label: {en: "The electron ends on step", vi: "Electron kết thúc ở bậc"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: energy
+    label: {en: "Energy of the packet", vi: "Năng lượng của gói"}
+    unit: "eV"
+    digits: 2
+  - key: wave
+    label: {en: "Wavelength", vi: "Bước sóng"}
+    unit: "nm"
+    digits: 0
+say:
+  none:
+    en: "The electron stays where it is. No packet, no line."
+    vi: "Electron ở yên tại chỗ. Không có gói, không có vạch."
+  up:
+    en: "The electron goes up. The atom has to take in a packet with this energy."
+    vi: "Electron đi lên. Nguyên tử phải nhận vào một gói có năng lượng này."
+  ultraviolet:
+    en: "The packet is ultraviolet. Your eye does not see it."
+    vi: "Gói này là tử ngoại. Mắt bạn không thấy nó."
+  infrared:
+    en: "The packet is infrared. Your eye does not see it."
+    vi: "Gói này là hồng ngoại. Mắt bạn không thấy nó."
+  seen:
+    en: "You can see this line. It is one of the four."
+    vi: "Bạn thấy được vạch này. Nó là một trong bốn vạch."
+# By hand: 3.40 - 1.51 = 1.89 and 1240 / 1.89 = 656.08; 13.6 - 3.40 = 10.2 and 1240 / 10.2 = 121.57; 1.51 - 0.85 = 0.66 and
+# 1240 / 0.66 = 1878.79; 3.40 - 0.85 = 2.55 and 1240 / 2.55 = 486.27.
+checks:
+  - in: {from: 3, to: 2}
+    out: {energy: 1.89, wave: 656.0846561, say: seen}
+  - in: {from: 4, to: 2}
+    out: {energy: 2.55, wave: 486.2745098, say: seen}
+  - in: {from: 2, to: 1}
+    out: {energy: 10.2, wave: 121.5686275, say: ultraviolet}
+  - in: {from: 4, to: 3}
+    out: {energy: 0.66, wave: 1878.7878788, say: infrared}
+  - in: {from: 1, to: 2}
+    out: {energy: 10.2, wave: 121.5686275, say: up}
+  - in: {from: 5, to: 5}
+    out: {energy: 0, wave: 0, say: none}

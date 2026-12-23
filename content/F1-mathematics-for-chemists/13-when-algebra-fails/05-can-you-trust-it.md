@@ -26,7 +26,7 @@ Four tests for a computed number. Read the last column too.
 The chain in steps of 2 minutes. On the right, what goes from B to C arrives in C and is not taken out of B.
 :::
 
-But remember the walk that exploded in @sec:num-still-rules. It said $-11\,068$ for R and $+11\,068$ for P, and its sum was 1.000. A sum tests the bookkeeping and nothing else.
+But remember the walk that exploded in @sec:num-still-rules. It said $-11{,}068$ for R and $+11{,}068$ for P, and its sum was 1.000. A sum tests the bookkeeping and nothing else.
 
 **Half the step.** You know this one from @rem:num-two-runs. It also works where no formula is at hand. Take the chain again, but now B can only go on when *two* B meet. Then the rate is proportional to the square of B, and the trick of @sec:two-steps-in-a-row does not work any more. The steps do not care.
 

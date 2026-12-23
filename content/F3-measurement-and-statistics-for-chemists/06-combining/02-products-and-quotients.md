@@ -42,8 +42,9 @@ Think about what happens in the real ball. It is a little wider than you believe
 ::: derivation der:prp-power (The rule for powers) {lean="none: the case b = a of der:prp-product, used again and again"}
 1. If $d$ is off by the fraction $a$, then $d \cdot d$ is off by $a + a = 2a$, by @eq:prp-product. The next factor makes it $3a$.
 2. So $d^n$ is off by $n$ times the fraction $a$. This holds for each error that $d$ could have, so it holds for the typical one:
-$$ \frac{u(d^n)}{d^n} = n\,\frac{u(d)}{d}. $$ {#eq:prp-power}
+$$ \frac{u(d^n)}{d^n} = |n|\,\frac{u(d)}{d}. $$ {#eq:prp-power}
 3. Read it backwards for a root. If $y = \sqrt{x}$, then $x = y^2$ has twice the percent of $y$. So the root has half the percent of $x$.
+4. For $1/d$ the power is $-1$, and the result is off by $-a$, by step 3 of @der:prp-product. The error changes its direction and keeps its size. So $|n|$ in the rule is $n$ without its sign.
 :::
 
 ::: example ex:prp-ball (A steel ball)
@@ -92,7 +93,7 @@ A jug has 142 g, and with water up to its mark 649 g. Each display has $u = 0.29
 *Back again.* $\rho = 507/500 = 1.014$ g/mL, and 1.46 percent of this is 0.015 g/mL.
 :::
 
-What happens if somebody takes the wrong money? With percent in the difference, the jug would have $0.29/142 = 0.20$ percent and the full jug 0.04 percent. Together that is 0.21 percent of 507 g, or 1.06 g, more than twice the true value. In another case it would be far too small. In the opening of this chapter, percent would give 0.02 in place of 4.6.
+What happens if somebody takes the wrong money? With percent in the difference, the jug would have $0.29/142 = 0.20$ percent and the full jug 0.04 percent. Together that is 0.21 percent of 507 g, or 1.06 g, more than twice the right 0.41 g. In another case it would be far too small. In the opening of this chapter, percent would give 0.02 in place of 4.6.
 
 There is one trap in this step-by-step way. It works only if each input appears *once*. In $\frac{x}{x + y}$ the letter $x$ stands above and below the line, and if $x$ is too large, both are too large. Then the steps share a cause, and the squares are wrong. The next section has a method that does not fall into this trap.
 

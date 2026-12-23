@@ -43,11 +43,11 @@ How good is it for 100 coins? The table has the chances in percent.
 | 20 | 0.0023 | 0.0027 |
 
 ::: example ex:cha-friend (The friend with 10,000 coins)
-In @sec:big-numbers somebody threw 10,000 coins and had 5,036 heads. How likely is exactly this number, and how likely is exactly 5,000?
+In @sec:big-numbers somebody threw 10,000 coins and had 5036 heads. How likely is exactly this number, and how likely is exactly 5000?
 
 No pocket calculator gives $10{,}000!$. The bell does it in one line. With $\sigma = 50$ the top is $1/(50\sqrt{2\pi}) = 0.80\,\%$. At $j = 36$ the factor is $\mathrm{e}^{-36^2/(2 \cdot 50^2)} = 0.77$, and the chance is 0.62 %.
 
-*Look back.* The result of the friend is nearly as likely as the best one. For 5,500 heads the exponent is $-50$, and the factor is $2\times10^{-22}$.
+*Look back.* The result of the friend is nearly as likely as the best one. For 5500 heads the exponent is $-50$, and the factor is $2\times10^{-22}$.
 :::
 
 ## A walk without a plan {#sec:cha-walk}

@@ -1,0 +1,48 @@
+# S13, chapter 2. From a gold ring to the nucleus of one of its atoms: each step makes the frame ten times narrower.
+# Widths: frame 30 mm at step 0, atom 0.000 000 257 mm, nucleus 1.404 x 10^-11 mm. The still picture is figs/S13/s13-02-zoom-ring-to-nucleus.py.
+inputs:
+  - key: steps
+    label: {en: "Steps of ten", vi: "Số bước mười lần"}
+    min: 0
+    max: 12
+    step: 1
+    start: 0
+readout:
+  - key: atoms
+    label: {en: "Gold atoms side by side in the frame", vi: "Số nguyên tử vàng xếp hàng trong khung"}
+    digits: 0
+  - key: nuclei
+    label: {en: "Nuclei side by side in the frame", vi: "Số hạt nhân xếp hàng trong khung"}
+    digits: 0
+say:
+  ring:
+    en: "A gold ring, 2 cm wide. The frame is 3 cm wide."
+    vi: "Một chiếc nhẫn vàng rộng 2 cm. Khung rộng 3 cm."
+  gold:
+    en: "Gold, and no atoms to see yet. Go on."
+    vi: "Chỉ thấy vàng, chưa thấy nguyên tử. Đi tiếp."
+  atoms:
+    en: "Now the atoms show, side by side."
+    vi: "Bây giờ thấy các nguyên tử nằm cạnh nhau."
+  atom:
+    en: "One atom fills the frame. Its nucleus is still much too small to draw."
+    vi: "Một nguyên tử lấp đầy khung. Hạt nhân của nó vẫn quá nhỏ để vẽ."
+  inside:
+    en: "You are inside the atom. A few electrons here and there, and nothing else."
+    vi: "Bạn đang ở bên trong nguyên tử. Vài electron đây đó, ngoài ra không có gì."
+  dot:
+    en: "There it is: a dot in the middle."
+    vi: "Nó đây: một chấm ở giữa."
+  nucleus:
+    en: "The nucleus at last. It took four steps from the whole atom to here."
+    vi: "Cuối cùng cũng thấy hạt nhân. Từ cả nguyên tử đến đây mất bốn bước."
+# By hand: 30/2.57e-7 = 117 million; 30e-8/2.57e-7 = 1.17; 30e-12/1.404e-11 = 2.14; 30e-7/2.57e-7 = 11.7.
+checks:
+  - in: {steps: 0}
+    out: {atoms: 116731518, nuclei: 2136752136752, say: ring}
+  - in: {steps: 7}
+    out: {atoms: 12, nuclei: 213675, say: atoms}
+  - in: {steps: 8}
+    out: {atoms: 1, nuclei: 21368, say: atom}
+  - in: {steps: 12}
+    out: {atoms: 0, nuclei: 2, say: nucleus}

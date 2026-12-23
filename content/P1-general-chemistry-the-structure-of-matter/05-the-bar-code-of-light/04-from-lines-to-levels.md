@@ -33,7 +33,7 @@ Now the dark places in the spectrum have a reason. A colour is missing when no t
 
 The rule of the last section gives the levels as well. Look at its shape: two terms, and one is taken from the other.
 
-::: derivation der:lin-ladder (The ladder of hydrogen) {lean="none: a line of algebra and a choice of the zero"}
+::: derivation der:lin-ladder (The ladder of hydrogen)
 Multiply the law in @eq:lin-rydberg by $hc$. On the left stands $hc/\lambda$, the energy of the packet:
 $$ h\nu = \frac{hcR_\mathrm{H}}{n_1^2} - \frac{hcR_\mathrm{H}}{n_2^2}. $$
 Compare this with @eq:lin-jump. The upper level has the larger number $n_2$, and it enters the difference with a plus. So we have to read the second term as $E_\text{upper} = -hcR_\mathrm{H}/n_2^2$, and the first as $E_\text{lower} = -hcR_\mathrm{H}/n_1^2$. The constant in front is
@@ -43,6 +43,10 @@ $$ E_n = -\frac{\qty{13.598}{eV}}{n^2}, \qquad n = 1, 2, 3, \ldots $$ {#eq:lin-l
 :::
 
 One thing in this step was a choice. You can add the same energy to all levels, and no line moves, because the lines know only differences (@fig:lin-shift-the-zero). We chose zero for the level with $n$ without end. You will soon see what that zero means.
+
+::: lean der:lin-ladder
+**A computer checked this.** Lean checked that no other ladder gives these lines, once the levels with large $n$ come as near to zero as you like. It also checked why the lines of one series crowd. The higher a jump starts, the more energy it gives. All jumps down to the level $n_1$ stay below $hcR_\mathrm{H}/n_1^2$, and they come as near to this limit as you like. @eq:lin-jump and @eq:lin-rydberg went in as they are, for all whole numbers. That hydrogen obeys them is not a part of the proof. Only the measured lines can show that.
+:::
 
 ::: figure fig:lin-shift-the-zero {fig=p1-05-shift-the-zero width=0.85}
 One ladder with two choices of the zero. All four numbers beside the levels are different. The arrows are the same, and only the arrows can be measured with a grating.

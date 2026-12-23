@@ -26,7 +26,7 @@ def lab_groups(c):
         c.curve(f.pts(first - nu, line(nu).real), color=colour, width=1.3)
         for v in range(first - 36, first + 1):
             if v % 10 == 0:
-                c.text(f(first - v, 0), f"{v:,}".replace("-", "−"), pos="below", gap=4, tick=True)
+                c.text(f(first - v, 0), str(v).replace("-", "−"), pos="below", gap=4, tick=True)
         for v in (0, 0.2, 0.4, 0.6, 0.8):
             c.text(f(0, v), f"{v:g}", pos="left", gap=3, tick=True)
         c.text((x0 + 3.2, -1.0), "Hz", pos="center", gap=0)

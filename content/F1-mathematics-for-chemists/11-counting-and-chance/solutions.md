@@ -24,7 +24,7 @@ title: Solutions
 1. $\sigma = \sqrt{10^6}/2 = 500$ heads. That is 0.05 % of the million throws.
 2. $1/\sqrt{\bar k} = 10^{-4}$ needs $\bar k = 10^8$, a hundred million ions.
 3. The volume is $100/(2.43\times10^{25}\ \mathrm{m^{-3}}) = 4.1\times10^{-24}\ \mathrm{m^3}$, and the edge is its cube root, 16 nm. The pressure strays by $1/\sqrt{100} = 10\,\%$.
-4. The new throws bring 500, so 1,020 of 2,000, or 51 %. He knows that the share goes to one half, and he thinks that the number must do so too.
+4. The new throws bring 500, so 1020 of 2000, or 51 %. He knows that the share goes to one half, and he thinks that the number must do so too.
 5. $50\ln 50 - 50 = 145.60$. The error is 2.88, a little less than the 3.22 at 100. As a share it is 1.9 %, twice as large as the 0.9 % at 100.
 :::
 

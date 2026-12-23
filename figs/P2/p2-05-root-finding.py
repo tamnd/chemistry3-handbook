@@ -14,7 +14,7 @@ assert all(b[1] > a[1] for a, b in zip(PTS, PTS[1:], strict=False))        # it 
 
 
 @figure("p2-05-root-finding", size=(WIDE, 2.5), aspect="auto", kind="graph",
-        alt="The quotient on a log scale from 0.001 to 10000 against the extent from 0 to 1 mole. The curve comes up from minus "
+        alt="The quotient on a log scale from 0.001 to 10,000 against the extent from 0 to 1 mole. The curve comes up from minus "
             "infinity at 0, grows all the way, and goes up without a limit at 1. It crosses the level K = 55 once, at 0.94.")
 def root_finding(c):
     pl.plot_frame(c, 0, 1, LOW, HIGH, x="x", y="", xunit="mol", xticks=(0, 0.2, 0.4, 0.6, 0.8, 1), yticks=())

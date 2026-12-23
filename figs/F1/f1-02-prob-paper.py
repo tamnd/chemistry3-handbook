@@ -23,12 +23,12 @@ assert [round(100 * 2 ** (-t / 20)) for t in (1, 2, 3, 4, 6, 8)] == [97, 93, 90,
 
 
 @figure("f1-02-prob-paper", size=(FULL, 3.0), kind="graph",
-        alt="A semi-logarithmic plot of counts per minute from 10 to 1,000 against the time from 0 to 40 hours. Samples A and B are straight "
+        alt="A semi-logarithmic plot of counts per minute from 10 to 1000 against the time from 0 to 40 hours. Samples A and B are straight "
             "lines. Sample C falls steeply at first, bends between 5 and 15 hours, and then falls slowly.")
 def prob_paper(c):
     f = ph.Frame(c, (0, 40), (1, 3.05), box=(0, 0, 18.6, 9.6))
     log_lines(c, f, 1, 3)
-    f.axes("t", r"\text{counts per minute}", r"\mathrm{h}", "", xticks=range(0, 41, 10), yticks=(1, 2, 3), yticklabels=("10", "100", r"1{,}000"),
+    f.axes("t", r"\text{counts per minute}", r"\mathrm{h}", "", xticks=range(0, 41, 10), yticks=(1, 2, 3), yticklabels=("10", "100", r"1000"),
            over=0.25)
     for fn, colour, name in ((a, BLUE, "A"), (b, GREEN, "B"), (mixed, VIOLET, "C")):
         c.curve(f.fn(lambda t, fn=fn: lg(fn(t)), 0, 40, n=200), color=colour, width=1.8)

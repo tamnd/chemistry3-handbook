@@ -100,7 +100,7 @@ A finger: 2.6 cm in a thousand years. Ten metres last about 390,000 years.
 :::
 
 ::: solution exr:sto-hill
-On a square metre, 0.5 m of water is 500 L, and $500 \times 0.139 = 69.5$ g of limestone. That is $69.5/2.71 = \qty{25.6}{cm^3}$, spread over \qty{10000}{cm^2}: 0.0026 cm, or 0.026 mm in a year. In 1000 years it is 2.6 cm, and ten metres take $10\,000/0.0256 = 390\,000$ years. How much rain falls, how much goes back into the air and how much gas the soil holds are guesses, so take the size and not the digits.
+On a square metre, 0.5 m of water is 500 L, and $500 \times 0.139 = 69.5$ g of limestone. That is $69.5/2.71 = \qty{25.6}{cm^3}$, spread over \qty{10000}{cm^2}: 0.0026 cm, or 0.026 mm in a year. In 1000 years it is 2.6 cm, and ten metres take $10{,}000/0.0256 = 390{,}000$ years. How much rain falls, how much goes back into the air and how much gas the soil holds are guesses, so take the size and not the digits.
 :::
 
 ::: answer exr:sto-read-the-curve
@@ -126,7 +126,7 @@ Carbonate is the base of a weak acid. In the stomach it takes protons, the gas l
 :::
 
 ::: answer exr:sto-sea-magnesium
-At pH 9.1. At pH 11 only about one part in 8,000 is left.
+At pH 9.1. At pH 11 only about one part in 8000 is left.
 :::
 
 ::: solution exr:sto-sea-magnesium
@@ -224,5 +224,5 @@ Where both solids lie, one calcium concentration must fulfil both laws. Divide t
 :::
 
 ::: answer exr:sto-gypsum-into-limestone
-$\ce{CaSO4.2H2O(s) + CO3^2-(aq) -> CaCO3(s) + SO4^2-(aq) + 2H2O(l)}$. Both solids can last together only at $[\ce{SO4^2-}]/[\ce{CO3^2-}] = 2.6 \times 10^{-5}/3.3 \times 10^{-9} = 7.9 \times 10^3$. The gypsum is 5.81 mmol. If all of it turns, 5.8 mmol of sulfate and 4.2 mmol of carbonate are in the water, a ratio of 1.4. This is far below 7,900, so no gypsum is left. There are 0.58 g of calcite, and about $8 \times 10^{-8}$ mol/L of free calcium. The way back stops nearly at once: in \qty{1}{mol/L} of sulfate the first $1.3 \times 10^{-4}$ mol/L of carbonate that come out of the stone already make the ratio 7,900. Take the carbonate away with an acid, and it goes on.
+$\ce{CaSO4.2H2O(s) + CO3^2-(aq) -> CaCO3(s) + SO4^2-(aq) + 2H2O(l)}$. Both solids can last together only at $[\ce{SO4^2-}]/[\ce{CO3^2-}] = 2.6 \times 10^{-5}/3.3 \times 10^{-9} = 7.9 \times 10^3$. The gypsum is 5.81 mmol. If all of it turns, 5.8 mmol of sulfate and 4.2 mmol of carbonate are in the water, a ratio of 1.4. This is far below 7900, so no gypsum is left. There are 0.58 g of calcite, and about $8 \times 10^{-8}$ mol/L of free calcium. The way back stops nearly at once: in \qty{1}{mol/L} of sulfate the first $1.3 \times 10^{-4}$ mol/L of carbonate that come out of the stone already make the ratio 7900. Take the carbonate away with an acid, and it goes on.
 :::

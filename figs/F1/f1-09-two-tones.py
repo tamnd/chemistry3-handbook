@@ -21,7 +21,7 @@ def two_tones(c):
     c.text((11.7, -0.95), "wavenumber (cm⁻¹)", pos="left", gap=0)
     for v, colour, pos in ((SYM, KEEP, "left"), (ANTI, OTHER, "right")):
         c.segment((x(v), 0), (x(v), 0.95), color=colour, width=2.6)
-        c.text((x(v), 0.75), f"{v:,}", pos=pos, gap=5, color=colour)
+        c.text((x(v), 0.75), str(v), pos=pos, gap=5, color=colour)
     m = (x(SYM) + x(ANTI)) / 2
     px = co2(c, m, 2.5, (0, 0, 0), gap=1.7, scale=1.15)
     for a, b in zip(px, px[1:], strict=False):

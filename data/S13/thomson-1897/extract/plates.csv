@@ -1,0 +1,8 @@
+gas,cathode,shift,path,magnet,plates,length_cm,mass_per_charge_1e-7,speed_cm_s
+Air,aluminium,8,110,5.5,1.5e10,5,1.3,2.8e9
+Air,aluminium,9.5,110,5.4,1.5e10,5,1.1,2.8e9
+Air,aluminium,13,110,6.6,1.5e10,5,1.2,2.3e9
+Hydrogen,aluminium,9,110,6.3,1.5e10,5,1.5,2.5e9
+Carbonic acid,aluminium,11,110,6.9,1.5e10,5,1.5,2.2e9
+Air,platinum,6,110,5,1.8e10,5,1.3,3.6e9
+Air,platinum,7,110,3.6,1e10,5,1.1,2.8e9

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.9pt" height="188.84pt" viewBox="0 0 331.9 188.84">
 <!-- figure f3-06-ph-step from figs/F3/f3-06-ph-step.py, function ph_step; fig:prp-ph-step -->
-<metadata id="m3-figure">{"name": "f3-06-ph-step", "source": "figs/F3/f3-06-ph-step.py", "function": "ph_step", "labels": ["fig:prp-ph-step"], "sha256": "2b2afaa24f3e8eead6ff7c2881b8caacc0adf0fe311a01ed32e5a400996d07b9", "kind": "graph", "alt": "A falling curve of the concentration of hydrogen ions against pH from 4.20 to 4.40. A blue piece of the lower axis from 4.28 to 4.32 goes up to the curve and across to a red piece of the side axis from 4.79 to 5.25."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-ph-step", "source": "figs/F3/f3-06-ph-step.py", "function": "ph_step", "labels": ["fig:prp-ph-step"], "sha256": "d297f2601418073a8a7855cc542b5b821c564462f65cf92d4995f8c51af03272", "kind": "graph", "alt": "A falling curve of the concentration of hydrogen ions against pH from 4.20 to 4.40. A blue piece of the lower axis from 4.28 to 4.32 goes up to the curve and across to a red piece of the side axis from 4.79 to 5.25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
