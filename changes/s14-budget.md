@@ -1,0 +1,1 @@
+- Changed: The page budget of S14 is counted in the draft of the whole volume: 534 pages, of which 442 are the twelve chapters, 40 the front matter, the back matter and the index, and 52 the solutions.
