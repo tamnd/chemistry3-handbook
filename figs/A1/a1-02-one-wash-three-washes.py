@@ -20,7 +20,7 @@ assert round(left(1) - left(3), 1) == 8.4 and round(left(3) - left(6), 1) == 1.2
 
 @figure("a1-02-one-wash-three-washes", size=(FULL, H), aspect="auto", kind="graph",
         alt="Four bars that lie on their sides: the salt that is left in the sand. One portion of 60 millilitres leaves 10.0 percent, two of 30 leave 3.3, three of 20 leave 1.6, six of "
-            "10 leave 0.44. The small drops before the bars show the portions.")
+            "10 leave 0.44. The small boxes before the bars show the portions.")
 def bars(c):
     page(c, FULL, H)
     k, x0 = 0.8, 4.6

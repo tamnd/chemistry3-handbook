@@ -9,7 +9,7 @@ Everything is in the solution now: the analyte, and all the others. You ask a qu
 A mineral water holds calcium and magnesium. You want to know the calcium, and Chapter 7 will give you a partner that grips a calcium ion and holds it. It is an excellent partner. But it grips a magnesium ion as well (@fig:sep-two-answer).
 
 ::: figure fig:sep-two-answer {fig=a1-02-two-answer-one-asks width=1}
-The partner looks for calcium and takes magnesium too. From the amount of the partner alone, nobody can tell the two apart.
+The partner looks for calcium and takes magnesium too. The amount of the partner cannot tell the two apart.
 :::
 
 ::: definition def:sep-interference (Interference) {lean="none: a definition, with nothing to prove"}
@@ -40,7 +40,7 @@ This one is a real case from a textbook: fluoride hides aluminium and leaves the
 
 A word on the danger. Fluorides are poisonous when they are swallowed [@pubchem2026], and together with an acid they make hydrofluoric acid. This acid is one of the worst substances in any laboratory, because it goes through the skin and harms the body deep inside. A laboratory that uses fluoride as a mask has rules for it that are written down, and trained people. At home a mask of this kind has no place, and no lab of this book uses one.
 
-A good mask has to pass two tests. It must hold the neighbour *more strongly* than the partner does. And it must leave the *analyte* alone. Oxalate fails the second one here, because it binds aluminium and iron alike. A mask that hides both is a curtain in front of the whole stage. Chapter 7 puts numbers to "more strongly".
+A good mask has to pass two tests. It must hold the neighbour *more strongly* than the partner does. And it must not touch the *analyte*. Oxalate fails the second one here, because it binds aluminium and iron alike. A mask that hides both is a curtain in front of the whole stage. Chapter 7 puts numbers to "more strongly".
 
 ## Take it out {#sec:sep-take-out}
 

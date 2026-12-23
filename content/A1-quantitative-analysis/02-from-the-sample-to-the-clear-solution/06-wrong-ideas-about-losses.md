@@ -7,7 +7,7 @@ title: Three Wrong Ideas
 
 Look at @fig:sep-error-spilled. A loss that you can see is the smallest worry, because you know about it and start again. The losses of this chapter make no puddle. They sit in the film between the grains, in the paper, on the wall, in the air above a warm beaker.
 
-We found no study about this idea, only teachers who know it well. A scale finds these losses, and a known addition finds them, and care alone does not (@sec:sep-film, @sec:sep-recovery).
+We found no study about this idea. A scale finds these losses, and a known addition finds them, and care by itself does not (@sec:sep-film, @sec:sep-recovery).
 :::
 
 ::: figure fig:sep-error-spilled {fig=a1-02-error-nothing-spilled width=1}

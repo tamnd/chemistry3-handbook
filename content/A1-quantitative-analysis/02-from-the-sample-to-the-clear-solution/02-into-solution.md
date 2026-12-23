@@ -2,7 +2,7 @@
 title: Into Solution
 ---
 
-Most methods of this volume want a clear liquid. A burette cannot find a proton inside a stone, and light cannot count what sits in the middle of a grain. So the sample has to open. Salt opens with water alone. Glass laughs at water, or windows would not last. What decides?
+Most methods of this volume want a clear liquid. A burette cannot find a proton inside a stone, and light cannot count what sits in the middle of a grain. So the sample has to open. Salt opens with plain water. Glass laughs at water, or windows would not last. What decides?
 
 ## Four doors {#sec:sep-four-doors}
 

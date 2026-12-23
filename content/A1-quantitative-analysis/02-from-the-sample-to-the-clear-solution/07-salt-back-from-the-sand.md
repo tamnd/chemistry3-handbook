@@ -26,7 +26,7 @@ Read this first. The dangers are sand in an eye, a wet floor, a small battery, a
 - **The sand** is washed play sand with grains that you can see. Never take fine quartz powder, because its dust harms the lungs. Pour the sand slowly and from low above the cup, and do not blow at it. Wipe up what falls with a wet cloth.
 - **The floor:** wipe up water at once, because a wet floor is slippery. Take plastic things, and no glass.
 - **Nobody eats the salt or tastes the water.** Much salt at once is poisonous, for a small child or an animal above all [@poisoncontrolsalt2026]. If somebody has drunk from the salt water or eaten from the crust, call the poison centre at once, and do not make the person vomit.
-- **The plates that dry** have a label, "Lab. Salt. Do not eat". For all the days they stand where no child and no animal can reach them. A label alone is not enough, because a small child cannot read it.
+- **The plates that dry** have a label, "Lab. Salt. Do not eat". For all the days they stand where no child and no animal can reach them. A label is not enough, because a small child cannot read it.
 - **The scale:** it can have a button battery in it. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If somebody has perhaps swallowed one, call the emergency number of your country at once.
 - **Nothing is heated.** No oven, no stove, no hair dryer and no candle. The air does the work.
 - **In an eye:** rinse at once with a lot of running water, and call the poison centre while you rinse.

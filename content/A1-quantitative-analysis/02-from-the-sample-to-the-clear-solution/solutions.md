@@ -31,7 +31,7 @@ title: Answers
 ::: answer chk:sep-who-interferes
 1. In the first and the third. The partner grips both ions: hide the magnesium or take it out. The scale weighs everything: the sugar has to be separated. In the second pair the light asks only calcium.
 2. A separation. The sand leaves the solution.
-3. Either the neighbour is already completely hidden and the analyte is left alone, or this mask does not touch the neighbour at all. To find out, a chemist adds some of the neighbour and looks if the result moves.
+3. Either the neighbour is already completely hidden and the analyte is not touched, or this mask does not touch the neighbour at all. To find out, a chemist adds some of the neighbour and looks if the result moves.
 :::
 
 ## First steps
@@ -98,10 +98,10 @@ The portion held $(9.2 - 0.8)/0.84 = 10.0$ µg, and the content is $10.0/0.40 = 
 3. $62 + 24 + 9.0 + 3.4 = 98.4$ mg have left, so 1.6 mg are left by this sum. The law gives $100 \times 0.38^4 = 2.1$ mg. The two differ because each cup was rounded. A small rest from a difference of large numbers is always uncertain.
 4. $100 \times 0.38^5 = 0.8$ mg. @fig:sep-tea-answer shows the line.
 5. No. The law speaks of the colour that this water can take. What is bound firmly in the leaf was never part of the sum. Another door would find it.
-:::
 
 ::: figure fig:sep-tea-answer {fig=a1-02-answer-tea-washes width=1}
-For @exr:sep-tea-washes. What is still in the leaves, on a scale of equal factors.
+What is still in the leaves after each cup, on a scale of equal factors. The points are computed with $f = 0.38$.
+:::
 :::
 
 ::: answer exr:sep-three-soils
@@ -111,7 +111,7 @@ For @exr:sep-tea-washes. What is still in the leaves, on a scale of equal factor
 ::: solution exr:sep-three-soils
 1. The stronger the door, the more it opens.
 2. A root reaches what sits loosely. Rain takes what water takes. The rock is the total.
-3. *Water:* the film between the grains keeps a share, and very fine clay may run through the filter and count as dissolved. *Weak solution:* the result depends on the time and on the shaking, and the film keeps a share here, too. *Melt:* the flux and the crucible bring traces in, and some of the glass can stay on the wall.
+3. *Water:* the film between the grains keeps a share, and the finest clay may run through the filter and count as dissolved. *Weak solution:* the result depends on the time and on the shaking, and the film keeps a share here, too. *Melt:* the flux and the crucible bring traces in, and some of the glass can stay on the wall.
 4. For example: "How many milligrams of phosphorus does this solution take from one kilogram of the dry soil in one hour, at 20 °C?" The way is a part of the question here.
 :::
 
@@ -155,9 +155,11 @@ Call the analyte 100.
 2. 10.0, 3.3, 1.6, 0.93, 0.62, 0.44 and 0.20 percent. 3. Nothing runs off. 4. For example three or four.
 :::
 
-::: solution exr:sep-how-to-share-the-water
-*Hint:* the first portion meets a dry solid, and all others meet a film.
+::: hint exr:sep-how-to-share-the-water
+The first portion meets a dry solid, and all others meet a film.
+:::
 
+::: solution exr:sep-how-to-share-the-water
 1. After the first portion the salt is dissolved in $v$, and $r$ of it stay: the share is $r/v$. Each later portion $v$ mixes with the film $r$, and $r$ of $r + v$ stay. There are $n - 1$ of these.
 2. For $n = 4$, $v = 15$ mL and the share is $0.4 \times (6/21)^3 = 0.0093$. For $n = 5$: $0.5 \times (6/18)^4 = 0.0062$. For $n = 6$: $0.6 \times (6/16)^5 = 0.0044$. For $n = 10$: $1 \times (6/12)^9 = 0.0020$.
 3. With $v = r$ the first portion only wets the solid, and nothing runs off. With a smaller $v$ the share $r/v$ would be larger than 1, which has no sense. The solid then needs more than one portion to be wet at all.
@@ -168,9 +170,11 @@ Call the analyte 100.
 1. $\mathrm{d}m = -(m/r)\,\mathrm{d}V$. 2. $m = m_0\,e^{-V/r}$. 3. $4.6\,r$. 4. $8.6\,r$. 5. Real water does not mix evenly.
 :::
 
-::: solution exr:sep-steady-stream
-*Hint:* what runs out has the concentration of the film, $m/r$.
+::: hint exr:sep-steady-stream
+What runs out has the concentration of the film, $m/r$.
+:::
 
+::: solution exr:sep-steady-stream
 1. The volume $\mathrm{d}V$ takes the amount $(m/r)\,\mathrm{d}V$ with it, and fresh water brings nothing. So $\mathrm{d}m = -(m/r)\,\mathrm{d}V$.
 2. $\mathrm{d}m/m = -\mathrm{d}V/r$, so $\ln(m/m_0) = -V/r$.
 3. $V/r = \ln 100 = 4.6$.
@@ -182,9 +186,11 @@ Call the analyte 100.
 1. About 9 mL. 2. About 0.09 g. 3. About 7 mg; about 2 mg. 4. The thickness of the film.
 :::
 
-::: solution exr:sep-rinse-a-plate
-*Hint:* the volume of a film is its area times its thickness.
+::: hint exr:sep-rinse-a-plate
+The volume of a film is its area times its thickness.
+:::
 
+::: solution exr:sep-rinse-a-plate
 1. One side has $\pi \times (\qty{12}{cm})^2 = \qty{452}{cm^2}$, both have about 900 cm². Times 0.01 cm this is 9 mL.
 2. $\qty{0.009}{L} \times \qty{10}{g/L} = \qty{0.09}{g}$.
 3. One rinse leaves $9/109 = 0.083$ of it, 7 mg. Two rinses leave $(9/59)^2 = 0.023$, 2 mg.
@@ -195,9 +201,11 @@ Call the analyte 100.
 1. 4 units and 14 units. 2. 100 percent; the report says 4, the truth is 10. 3. After four hours nothing more comes in this way. 4. A reference material.
 :::
 
-::: solution exr:sep-two-places
-*Hint:* count the full dots and the rings apart from each other.
+::: hint exr:sep-two-places
+Count the full dots and the rings apart from each other.
+:::
 
+::: solution exr:sep-two-places
 1. Without the addition the acid takes 4 of the 10 own units. With it, it takes the same 4 and all 10 rings, so 14.
 2. $R = (14 - 4)/10 = 100$ percent. The report gives 4 units, corrected or not. The grain held 10. So the method finds 40 percent, and its witness says 100.
 3. The longer the acid works, the more comes out. So one hour was too short. From four hours on, the row stands still at 7.9. It tells you that *this way* brings no more. It does not tell you that nothing is left: here 2.1 units are still inside.
@@ -209,9 +217,11 @@ Call the analyte 100.
 One good plan: the mass of iron in one tablet; twenty tablets as one powder, 0.15 g portions, an oxidising acid in a closed vessel; a blank and an addition of about 1.4 mg. The blank does not matter here. It would matter for the tap water.
 :::
 
-::: solution exr:sep-plan-a-tablet
-*Hint:* begin with the sentence on the label.
+::: hint exr:sep-plan-a-tablet
+Begin with the sentence on the label.
+:::
 
+::: solution exr:sep-plan-a-tablet
 1. The label speaks of one tablet. So the content of the powder is changed to milligrams per tablet with the mean mass of a tablet. The powder may take water from the air, so tablets and powder are weighed on the same day, in closed glasses.
 2. Twenty tablets are weighed together and ground to one powder. A portion of 0.15 g is a tenth of a tablet and holds about 1.4 mg of iron. The tablet has a binder and perhaps a coat, so water is not enough. In a laboratory, trained people open it with an oxidising acid in a closed vessel.
 3. *Grinding:* powder stays in the mill, and steel can bring iron in. A mortar of a hard stone is better. *Opening:* a grain that stays closed holds iron back; the acid brings traces. *Filtering:* the film on the filter keeps a share, so it is washed three to five times. *Filling up the flask:* drops on the wall, so the vessel is rinsed into the flask.

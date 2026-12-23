@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.04pt" height="151.27pt" viewBox="0 0 368.04 151.27">
 <!-- figure a1-02-one-wash-three-washes from figs/A1/a1-02-one-wash-three-washes.py, function bars; fig:sep-one-three -->
-<metadata id="m3-figure">{"name": "a1-02-one-wash-three-washes", "source": "figs/A1/a1-02-one-wash-three-washes.py", "function": "bars", "labels": ["fig:sep-one-three"], "sha256": "ea53885167fb4de5557d38cb4f51dfd73b2b84ae967a4ff3225d60d0584a3074", "kind": "graph", "alt": "Four bars that lie on their sides: the salt that is left in the sand. One portion of 60 millilitres leaves 10.0 percent, two of 30 leave 3.3, three of 20 leave 1.6, six of 10 leave 0.44. The small drops before the bars show the portions."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-one-wash-three-washes", "source": "figs/A1/a1-02-one-wash-three-washes.py", "function": "bars", "labels": ["fig:sep-one-three"], "sha256": "09e755c8c1c8a572eca18ecf053eeaf0295dd94a2426131831956752935d01fb", "kind": "graph", "alt": "Four bars that lie on their sides: the salt that is left in the sand. One portion of 60 millilitres leaves 10.0 percent, two of 30 leave 3.3, three of 20 leave 1.6, six of 10 leave 0.44. The small boxes before the bars show the portions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -261,53 +261,53 @@
 <use xlink:href="#glyph-0-17" x="219.272" y="12.991"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-12" x="233.801" y="63.601"/>
+<use xlink:href="#glyph-0-12" x="233.801" y="91.586"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-11" x="240.404" y="63.601"/>
+<use xlink:href="#glyph-0-11" x="240.404" y="91.586"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-14" x="244.893" y="63.601"/>
-<use xlink:href="#glyph-0-19" x="248.212" y="63.601"/>
-<use xlink:href="#glyph-0-10" x="251.032" y="63.601"/>
+<use xlink:href="#glyph-0-14" x="244.893" y="91.586"/>
+<use xlink:href="#glyph-0-19" x="248.212" y="91.586"/>
+<use xlink:href="#glyph-0-10" x="251.032" y="91.586"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-19" x="258.063" y="63.601"/>
-<use xlink:href="#glyph-0-10" x="260.883" y="63.601"/>
-<use xlink:href="#glyph-0-15" x="265.684" y="63.601"/>
+<use xlink:href="#glyph-0-19" x="258.063" y="91.586"/>
+<use xlink:href="#glyph-0-10" x="260.883" y="91.586"/>
+<use xlink:href="#glyph-0-15" x="265.684" y="91.586"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-12" x="271.903" y="63.601"/>
+<use xlink:href="#glyph-0-12" x="271.903" y="91.586"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-11" x="278.507" y="63.601"/>
-<use xlink:href="#glyph-0-14" x="283.004" y="63.601"/>
-<use xlink:href="#glyph-0-23" x="286.324" y="63.601"/>
+<use xlink:href="#glyph-0-11" x="278.507" y="91.586"/>
+<use xlink:href="#glyph-0-14" x="283.004" y="91.586"/>
+<use xlink:href="#glyph-0-23" x="286.324" y="91.586"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="233.801" y="115.565"/>
-<use xlink:href="#glyph-0-20" x="236.157" y="115.565"/>
-<use xlink:href="#glyph-0-19" x="238.575" y="115.565"/>
-<use xlink:href="#glyph-0-19" x="241.395" y="115.565"/>
-<use xlink:href="#glyph-0-18" x="244.214" y="115.565"/>
-<use xlink:href="#glyph-0-15" x="246.57" y="115.565"/>
+<use xlink:href="#glyph-0-18" x="233.801" y="119.543"/>
+<use xlink:href="#glyph-0-20" x="236.157" y="119.543"/>
+<use xlink:href="#glyph-0-19" x="238.575" y="119.543"/>
+<use xlink:href="#glyph-0-19" x="241.395" y="119.543"/>
+<use xlink:href="#glyph-0-18" x="244.214" y="119.543"/>
+<use xlink:href="#glyph-0-15" x="246.57" y="119.543"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-3" x="252.79" y="115.565"/>
-<use xlink:href="#glyph-0-11" x="259.839" y="115.565"/>
-<use xlink:href="#glyph-0-14" x="264.337" y="115.565"/>
+<use xlink:href="#glyph-0-3" x="252.79" y="119.543"/>
+<use xlink:href="#glyph-0-11" x="259.839" y="119.543"/>
+<use xlink:href="#glyph-0-14" x="264.337" y="119.543"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-15" x="267.594" y="115.565"/>
+<use xlink:href="#glyph-0-15" x="267.594" y="119.543"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="273.804" y="115.565"/>
-<use xlink:href="#glyph-0-11" x="276.624" y="115.565"/>
+<use xlink:href="#glyph-0-19" x="273.804" y="119.543"/>
+<use xlink:href="#glyph-0-11" x="276.624" y="119.543"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-15" x="283.352" y="115.565"/>
-<use xlink:href="#glyph-0-13" x="287.341" y="115.565"/>
-<use xlink:href="#glyph-0-14" x="291.419" y="115.565"/>
-<use xlink:href="#glyph-0-22" x="294.738" y="115.565"/>
+<use xlink:href="#glyph-0-15" x="283.352" y="119.543"/>
+<use xlink:href="#glyph-0-13" x="287.341" y="119.543"/>
+<use xlink:href="#glyph-0-14" x="291.419" y="119.543"/>
+<use xlink:href="#glyph-0-22" x="294.738" y="119.543"/>
 </g>
 </svg>

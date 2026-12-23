@@ -20,7 +20,7 @@ $$ 0.95^4 = 0.815, \qquad 0.98^5 = 0.904 . $$
 So 81.5 percent arrive with the first method and 90.4 percent with the second one.
 :::
 
-The second method has one step more and still brings more home. And note the direction. Scatter goes up and down, so it gets smaller when you take a mean. A loss goes only down. Ten careful repeats of a method that loses 18 percent give a beautiful mean that is 18 percent too low.
+The second method has one step more and still brings more home. And note the direction. Scatter goes up and down, so it gets smaller when you take a mean. A loss goes only down. Ten careful repeats of a method that loses 18 percent give a steady mean that is 18 percent too low.
 
 @fig:sep-loss-builder lets one step get worse while the others stay.
 
