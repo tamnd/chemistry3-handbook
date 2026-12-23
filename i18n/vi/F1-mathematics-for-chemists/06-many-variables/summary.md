@@ -25,7 +25,7 @@ Bốn ý của chương, và câu cần hỏi ở mỗi ý.
 
 | Công thức | Số | Đúng khi |
 | ------------------------ | ------------ | ------------------------------ |
-| $\mathrm{d}p = \left(\frac{\partial p}{\partial T}\right)_V \mathrm{d}T + \left(\frac{\partial p}{\partial V}\right)_T \mathrm{d}V$ | @eq:var-total | trong giới hạn của các bước nhỏ, trên một mặt không có gờ |
+| $\mathrm{d}p = \left(\frac{\partial p}{\partial T}\right)_V \mathrm{d}T + \left(\frac{\partial p}{\partial V}\right)_T \mathrm{d}V$ | @eq:var-total | trong giới hạn của các bước nhỏ, trên một mặt không có góc gãy |
 | ba độ dốc nối thành vòng cho $-1$ | @eq:var-cyclic | hai trong ba đại lượng quyết định đại lượng thứ ba |
 | $\left(\frac{\partial p}{\partial T}\right)_V = \alpha_V/\kappa_T$ | @eq:var-bottle | với mọi chất tinh khiết; các con số thay đổi theo trạng thái |
 | thứ tự của hai độ dốc không quan trọng | @eq:var-schwarz | các độ dốc thứ hai không có bước nhảy |

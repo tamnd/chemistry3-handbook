@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.78pt" height="120.47pt" viewBox="0 0 261.78 120.47">
 <!-- figure f1-06-how-to-read from figs/F1/f1-06-how-to-read.py, function how_to_read; fig:var-how-to-read -->
-<metadata id="m3-figure">{"name": "f1-06-how-to-read", "source": "figs/F1/f1-06-how-to-read.py", "function": "how_to_read", "labels": ["fig:var-how-to-read"], "sha256": "4be0aa3ecdee8545fb0276ec8e368a83c445739e35d1a0f1cf1dd85cb13829f8", "kind": "drawing", "sidecar": "2240f58b4ba5ed6501f07f999da2cb4f6973b8f251bba761d637432651cf4015", "alt": "The partial derivative of p with respect to T at constant V, equal to 4.16 millibar per kelvin. Four notes point at its parts. The p above is the height that you read. The T below is the input that you move. The V behind the bracket is the input that you hold. The number has the unit of the height over the unit of the input."}</metadata>
+<metadata id="m3-figure">{"name": "f1-06-how-to-read", "source": "figs/F1/f1-06-how-to-read.py", "function": "how_to_read", "labels": ["fig:var-how-to-read"], "sha256": "4be0aa3ecdee8545fb0276ec8e368a83c445739e35d1a0f1cf1dd85cb13829f8", "kind": "drawing", "sidecar": "5777ce9e492226d4300984ce9442fabe2ba1a53ae106e0d26bdf1d8c9c799d70", "alt": "The partial derivative of p with respect to T at constant V, equal to 4.16 millibar per kelvin. Four notes point at its parts. The p above is the height that you read. The T below is the input that you move. The V behind the bracket is the input that you hold. The number has the unit of the height over the unit of the input."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,12 +117,6 @@
 </g>
 <g id="glyph-3-20">
 <path d="M 1.94 0.09 C 2.28 0.09 2.7 -0.09 3.14 -0.45 C 3.19 -0.48 3.27 -0.5 3.28 -0.44 C 3.3 -0.22 3.38 0.09 3.38 0.09 C 3.44 0.11 3.48 0.11 3.55 0.09 C 3.73 -0.08 4.05 -0.2 4.59 -0.27 C 4.64 -0.33 4.64 -0.45 4.59 -0.52 C 4.03 -0.55 3.94 -0.72 3.94 -1.16 L 3.94 -2.88 C 3.94 -3.05 3.97 -3.39 3.97 -3.61 C 4.34 -3.69 4.5 -3.98 4.5 -4.22 C 4.5 -4.64 4.28 -5 3.94 -5 C 3.69 -5 3.53 -4.88 3.53 -4.66 C 3.53 -4.48 3.66 -4.28 3.97 -4.28 C 4.12 -4.27 4.2 -4.19 4.2 -4.09 C 4.2 -3.98 4 -3.86 3.84 -3.84 C 3.78 -3.83 3.69 -3.83 3.59 -3.83 C 3.31 -3.83 2.98 -3.84 2.69 -3.84 C 2.62 -3.8 2.62 -3.61 2.69 -3.55 C 3.12 -3.53 3.23 -3.42 3.23 -2.83 L 3.23 -1.11 C 3.23 -0.94 3.22 -0.86 3.09 -0.77 C 2.77 -0.47 2.42 -0.33 2.2 -0.33 C 1.94 -0.33 1.48 -0.45 1.48 -1.25 L 1.48 -2.88 C 1.48 -3.14 1.53 -3.8 1.53 -3.8 C 1.53 -3.81 1.5 -3.84 1.45 -3.84 C 1.41 -3.84 1.28 -3.83 1.14 -3.83 C 0.86 -3.83 0.53 -3.84 0.23 -3.84 C 0.17 -3.8 0.17 -3.61 0.23 -3.55 C 0.66 -3.52 0.78 -3.42 0.78 -2.84 L 0.78 -1.12 C 0.78 -0.52 1.05 0.09 1.94 0.09 Z M 2.66 -5.11 C 2.48 -5.11 2.33 -5.17 2.19 -5.28 C 2 -5.41 1.81 -5.58 1.55 -5.58 C 1.16 -5.58 0.95 -5.23 0.83 -4.7 C 0.89 -4.66 0.97 -4.64 1.08 -4.67 C 1.16 -4.95 1.25 -5.09 1.48 -5.09 C 1.62 -5.09 1.8 -5.02 1.97 -4.92 C 2.16 -4.8 2.34 -4.64 2.53 -4.64 C 2.94 -4.64 3.2 -4.98 3.31 -5.52 C 3.25 -5.56 3.17 -5.58 3.06 -5.58 C 2.94 -5.2 2.84 -5.11 2.66 -5.11 Z M 2.66 -5.11 "/>
-</g>
-<g id="glyph-3-21">
-<path d="M 1.56 -3.19 C 1.55 -3.55 1.55 -3.78 1.5 -3.88 C 1.48 -3.92 1.47 -3.94 1.39 -3.94 C 1.14 -3.84 0.91 -3.77 0.3 -3.69 C 0.28 -3.62 0.3 -3.48 0.31 -3.44 C 0.8 -3.39 0.89 -3.34 0.89 -2.83 L 0.89 -1.09 C 0.89 -0.34 0.78 -0.31 0.23 -0.28 C 0.17 -0.22 0.17 -0.03 0.23 0.02 C 0.55 0.02 0.89 0 1.25 0 C 1.61 0 2.02 0.02 2.33 0.02 C 2.38 -0.03 2.38 -0.22 2.33 -0.28 C 1.7 -0.33 1.59 -0.34 1.59 -1.09 L 1.59 -2.33 C 1.59 -2.56 1.7 -2.77 1.81 -2.92 C 1.91 -3.06 2.11 -3.36 2.22 -3.36 C 2.3 -3.36 2.38 -3.34 2.45 -3.25 C 2.52 -3.16 2.62 -3.05 2.78 -3.05 C 2.98 -3.05 3.19 -3.27 3.19 -3.48 C 3.19 -3.66 3.03 -3.92 2.66 -3.92 C 2.23 -3.92 1.88 -3.53 1.67 -3.17 C 1.61 -3.08 1.56 -3.16 1.56 -3.19 Z M 1.56 -3.19 "/>
-</g>
-<g id="glyph-3-22">
-<path d="M 3.44 -0.83 C 3.11 -0.48 2.86 -0.34 2.34 -0.34 C 2.02 -0.34 1.64 -0.53 1.36 -0.98 C 1.19 -1.28 1.08 -1.69 1.08 -2.22 L 3.45 -2.19 C 3.56 -2.19 3.62 -2.25 3.62 -2.34 C 3.62 -3.09 3.36 -3.91 2.11 -3.91 C 1.34 -3.91 0.33 -3.16 0.33 -1.8 C 0.33 -1.3 0.45 -0.83 0.75 -0.48 C 1.05 -0.12 1.47 0.09 2.11 0.09 C 2.8 0.09 3.28 -0.22 3.62 -0.69 C 3.61 -0.78 3.55 -0.83 3.44 -0.83 Z M 1.11 -2.52 C 1.28 -3.53 1.91 -3.61 2.11 -3.61 C 2.45 -3.61 2.86 -3.42 2.86 -2.67 C 2.86 -2.59 2.81 -2.55 2.72 -2.55 Z M 2.22 -5.89 C 2.12 -5.92 2.03 -5.91 1.94 -5.89 C 1.67 -5.48 1.27 -5 0.95 -4.64 C 1 -4.56 1.06 -4.5 1.14 -4.48 C 1.48 -4.69 1.78 -4.94 2.06 -5.23 C 2.34 -4.95 2.66 -4.7 2.98 -4.48 C 3.06 -4.5 3.16 -4.58 3.19 -4.64 C 2.88 -5 2.48 -5.47 2.22 -5.89 Z M 2.22 -5.89 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -279,21 +273,26 @@
 <use xlink:href="#glyph-3-4" x="184.715" y="9.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-14" x="191.446" y="9.854"/>
-<use xlink:href="#glyph-3-21" x="194.267" y="9.854"/>
-<use xlink:href="#glyph-3-22" x="197.588" y="9.854"/>
-<use xlink:href="#glyph-3-9" x="201.578" y="9.854"/>
+<use xlink:href="#glyph-3-2" x="191.446" y="9.854"/>
+<use xlink:href="#glyph-3-15" x="195.267" y="9.854"/>
+<use xlink:href="#glyph-3-18" x="200.069" y="9.854"/>
+<use xlink:href="#glyph-3-3" x="202.489" y="9.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="208.648" y="9.854"/>
-<use xlink:href="#glyph-3-11" x="213.166" y="9.854"/>
-<use xlink:href="#glyph-3-12" x="217.245" y="9.854"/>
+<use xlink:href="#glyph-3-2" x="208.8" y="9.854"/>
+<use xlink:href="#glyph-3-15" x="212.621" y="9.854"/>
+<use xlink:href="#glyph-3-4" x="217.424" y="9.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-13" x="224.217" y="9.854"/>
-<use xlink:href="#glyph-3-6" x="228.654" y="9.854"/>
+<use xlink:href="#glyph-3-0" x="224.155" y="9.854"/>
+<use xlink:href="#glyph-3-11" x="228.672" y="9.854"/>
+<use xlink:href="#glyph-3-12" x="232.752" y="9.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="232.823" y="9.854"/>
+<use xlink:href="#glyph-3-13" x="239.724" y="9.854"/>
+<use xlink:href="#glyph-3-6" x="244.16" y="9.854"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-4" x="248.329" y="9.854"/>
 </g>
 </svg>

@@ -171,7 +171,7 @@ $\left(\frac{\partial p}{\partial T}\right)_V = p/T$ = 3,661 mbar/K, và 373,1 K
 :::
 
 ::: solution exr:var-gas-thermometer
-Thuỷ tinh giữ thể tích và chỗ hàn kín giữ lượng chất, nên $p$ là một số nhân với $T$. Độ dốc là $1000{,}0/273{,}16 = 3{,}661$ mbar/K. Nước sôi có $1366/3{,}661 = 373{,}1$ K. Nếu bầu nóng to hơn một phần nghìn thì áp suất thấp hơn một phần nghìn. Trong một bầu cứng, nó đã là 1367,4 mbar, tức là 373,5 K. Ai muốn chính xác đến phần trăm của một kelvin thì phải hiệu chỉnh cho thuỷ tinh.
+Thuỷ tinh giữ thể tích và chỗ hàn kín giữ lượng chất, nên $p$ là một số nhân với $T$. Độ dốc là $1000{,}0/273{,}16 = 3{,}661$ mbar/K. Nước sôi có $1366/3{,}661 = 373{,}1$ K. Nếu bầu nóng to hơn một phần nghìn thì áp suất thấp hơn một phần nghìn. Nếu bầu cứng thì áp suất sẽ là 1367,4 mbar, tức là 373,5 K. Ai muốn chính xác đến phần trăm của một kelvin thì phải hiệu chỉnh cho thuỷ tinh.
 :::
 
 ::: answer exr:var-van-der-waals
