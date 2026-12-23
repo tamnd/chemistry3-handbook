@@ -1,0 +1,54 @@
+# O1, chapter 14. The map of the volume with its 26 ways. The reader picks a box to start from and a box to reach, and the shortest walks light up.
+# The boxes are 1 alkane, 2 alkene, 3 haloalkane, 4 alkyne, 5 diene, 6 alcohol, 7 epoxide, 8 ether, 9 with C=O. The door out of the map
+# (N, S or CN) is no choice. The still picture is figs/O1/o1-14-map-full.py. A walk is a count of boxes on paper and no instruction.
+inputs:
+  - key: from
+    label: {en: "Start: box", vi: "Bắt đầu: ô"}
+    unit: ""
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+  - key: to
+    label: {en: "Target: box", vi: "Đích: ô"}
+    unit: ""
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+readout:
+  - key: steps
+    label: {en: "Arrows on the shortest walk", vi: "Số mũi tên trên đường ngắn nhất"}
+    unit: ""
+    digits: 0
+  - key: walks
+    label: {en: "Different walks with so few arrows", vi: "Số đường khác nhau với chừng ấy mũi tên"}
+    unit: ""
+    digits: 0
+say:
+  same:
+    en: "The start and the target are one box, so the whole map is lit. Pick two boxes, but find the walk with your finger before you look."
+    vi: "Điểm bắt đầu và đích là cùng một ô, nên cả bản đồ sáng lên. Hãy chọn hai ô, nhưng dò đường bằng ngón tay trước khi nhìn."
+  none:
+    en: "In this volume no walk leads there. Either no arrow leaves the start box, or no arrow comes in at the target from another box."
+    vi: "Trong tập này không có đường nào đến đó. Hoặc không mũi tên nào rời ô bắt đầu, hoặc không mũi tên nào từ ô khác đi vào đích."
+  one:
+    en: "One arrow is enough. If two or three numbers sit on the arrow, ask which of them gives the molecule that you want."
+    vi: "Một mũi tên là đủ. Nếu trên mũi tên có hai hay ba số, hãy hỏi số nào cho đúng phân tử mà bạn cần."
+  more:
+    en: "This is the only walk with so few arrows. The map counts boxes. Whether your own molecule can go this way, the five questions must say."
+    vi: "Đây là đường duy nhất với chừng ấy mũi tên. Bản đồ chỉ đếm số ô. Phân tử của bạn có đi được đường này không thì năm câu hỏi phải trả lời."
+  two:
+    en: "More than one walk has so few arrows. Compare what each arrow needs, and take the walk where you are surest of the main product."
+    vi: "Có hơn một đường với chừng ấy mũi tên. Hãy so sánh điều kiện của từng mũi tên, rồi chọn đường mà bạn chắc nhất về sản phẩm chính."
+checks:
+  - in: {from: 1, to: 1}
+    out: {steps: 0, walks: 0, say: same}
+  - in: {from: 1, to: 7}
+    out: {steps: 3, walks: 1, say: more}
+  - in: {from: 4, to: 3}
+    out: {steps: 2, walks: 2, say: two}
+  - in: {from: 2, to: 6}
+    out: {steps: 1, walks: 1, say: one}
+  - in: {from: 8, to: 1}
+    out: {steps: 0, walks: 0, say: none}
