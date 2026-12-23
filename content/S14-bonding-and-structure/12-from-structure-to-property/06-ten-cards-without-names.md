@@ -53,7 +53,7 @@ The axes for part two. The dashed line stands at 300 °C, as in the first questi
 | I | naphthalene, $\ce{C10H8}$ | small molecules | melts at 80 °C |
 | J | lithium fluoride, $\ce{LiF}$ | ions | dark when dry, and the melt conducts |
 
-**Five cards are fair.** A, B, F, I and J give the right answer when you follow @fig:des-path-of-questions. If one of these is wrong on your sheet, go back to the line that led you away.
+**Six cards are fair.** A, B, E, F, I and J give the right answer when you follow @fig:des-path-of-questions. If one of these is wrong on your sheet, go back to the line that led you away.
 
 **Card C is a trap.** Its melt conducts, so the path says ions. But the dry solid conducts "a little", and no dry salt does this. Germanium stands under silicon in the periodic table, and it has the same net. When it melts, the net falls apart, and the liquid conducts like a metal [@rhim2001].
 
@@ -61,7 +61,7 @@ The axes for part two. The dashed line stands at 300 °C, as in the first questi
 
 **Card D cannot be decided.** You met this card in @sec:des-two-that-fit. The right answer to it is "not sure". It is mostly ions, but you cannot know this from the card.
 
-**Card E has a formula that deceives.** Mercury is a metal, and chlorine is not. With the formula you would have guessed ions. The card had no formula, and so it led you to the right place.
+**Card E has a formula that deceives.** Mercury is a metal, and chlorine is not. With the formula you would have guessed ions. The card had no formula, and so it led you to the right place, but only by 23 degrees.
 
 **Card H lies between.** Zinc chloride melts at about 290 °C, just under our line, and the path says small molecules. But it boils only at 732 °C. In the thirty no substance with small molecules stays liquid over so many degrees. The melt conducts, but about a thousand times less than molten table salt [@janz1968]. "Not sure" is the best answer.
 

@@ -77,7 +77,7 @@ A white solid melts at 801 °C. The dry solid does not conduct, and the melt doe
 Does the table hold for many substances, or only for the four that we chose? For this chapter we collected thirty: ten with molecules, eight with ions, seven metals, four giant nets and one that fits nowhere. Most of the temperatures are from the records of PubChem [@pubchem2026], and we compared them with older tables [@rossini1952; @robie1995; @schneider1963]. @fig:des-melting-of-thirty shows where each solid ends.
 
 ::: figure fig:des-melting-of-thirty {fig=s14-12-melting-of-thirty width=1 interactive=slide-the-temperature}
-The temperature at which each of the thirty solids melts. An open ring means that the solid goes to gas or breaks up and does not melt. The grey part of the upper graph is drawn wider in the lower one. On the web you slide the temperature, and each substance shows if it is solid, liquid or gas.
+The temperature at which each of the thirty solids melts. An open ring means that the solid goes to gas or breaks up and does not melt. The ring around the point of ammonia is dry ice, at nearly the same place. The grey part of the upper graph is drawn wider in the lower one. On the web you slide the temperature, and each substance shows if it is solid, liquid or gas.
 :::
 
 All ten substances with small molecules stand on the left, and the last of them is sugar at 186 °C. No solid made of ions melts below 300 °C here. This part of the table holds.

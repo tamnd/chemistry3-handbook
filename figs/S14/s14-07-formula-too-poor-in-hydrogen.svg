@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure s14-07-formula-too-poor-in-hydrogen from figs/S14/s14-07-formula-too-poor-in-hydrogen.py, function poor; fig:rng-too-poor -->
-<metadata id="m3-figure">{"name": "s14-07-formula-too-poor-in-hydrogen", "source": "figs/S14/s14-07-formula-too-poor-in-hydrogen.py", "function": "poor", "labels": ["fig:rng-too-poor"], "sha256": "ae3776eb9bcb497133231fa75bcf047eba01f657b354403ebba8ede7fb081a7f", "kind": "structure", "alt": "Two rows of six carbon atoms. Left, hexane: a hydrogen atom above and below each carbon atom and one at each end, fourteen in all. Right, only the six hydrogen atoms above the carbon atoms are there. Eight dashed circles show the places that stay free."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-formula-too-poor-in-hydrogen", "source": "figs/S14/s14-07-formula-too-poor-in-hydrogen.py", "function": "poor", "labels": ["fig:rng-too-poor"], "sha256": "36117a80dcc6d81bfc510a7557477e760486668ed725ba6e5e6e7a423d9e19e8", "kind": "structure", "alt": "Two rows of six carbon atoms. Left, hexane: a hydrogen atom above and below each carbon atom and one at each end, fourteen in all. Right, only the six hydrogen atoms above the carbon atoms are there. Eight dashed circles show the places that stay free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

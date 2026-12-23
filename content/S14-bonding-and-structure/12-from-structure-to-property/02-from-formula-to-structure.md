@@ -9,7 +9,7 @@ Often you have no solid in front of you. You have a formula in a book. Can you s
 You can, with the periodic table. Look up the elements of the formula in @fig:des-formula-first-guess. Are they metals or non-metals?
 
 ::: figure fig:des-formula-first-guess {fig=s14-12-formula-first-guess width=1}
-The first guess. Find the elements of a formula, and see from which side they come. The line between metals and non-metals is an agreement, and the elements beside it are often in doubt.
+The first guess. Find the elements of a formula, and see from which side they come. The four elements in thick frames can build a giant net. The three in dashed frames are metals, but their chlorides do not behave like table salt. The line between metals and non-metals is an agreement, and the elements beside it are often in doubt.
 :::
 
 - A metal with a non-metal: guess ions. An example is $\ce{CaF2}$.

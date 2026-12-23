@@ -8,7 +8,7 @@ from chb.figlib.physics import Frame
 ROWS = ("molecular", "ionic", "metallic", "giant", "between")
 NAMED = {"SiO2": 1, "C": 1, "W": 1, "Fe": 1, "Cu": -1, "Al": 1, "MgO": 1, "CaF2": 1, "NaF": -1, "NaCl": 1, "Si": 1, "SiC": 1, "AgCl": -1, "NH4Cl": 1,
          "Na": 1}
-LOW = {"N2": 1, "CH4": -1, "CH3OH": (1, -0.45), "NH3": -1, "SnCl4": 1, "H2O": -1, "I2": 1, "C12H22O11": 1, "Hg": 1, "Ga": -1, "Na": -1, "AlCl3": 1, "CO2": (1, 0.12), "S8": -1}
+LOW = {"N2": 1, "CH4": -1, "CH3OH": (1, -0.45), "NH3": -1, "SnCl4": (1, 0.12), "H2O": -1, "I2": 1, "C12H22O11": 1, "Hg": 1, "Ga": -1, "Na": -1, "AlCl3": 1, "CO2": (1, 0.12), "S8": -1}
 
 
 def dots(c, f, names, shown):
@@ -20,7 +20,8 @@ def dots(c, f, names, shown):
         p = f(t, y)
         colour = COLOUR[r["kind"]]
         solid = r["melts_C"] is not None
-        c.circle(p, 0.095, color=colour, fill=colour if solid else "white", width=1.1)
+        # dry ice (-78.5) and ammonia (-78) share a place, so the ring of dry ice goes round the point
+        c.circle(p, 0.17 if r["formula"] == "CO2" and names is LOW else 0.095, color=colour, fill=colour if solid else "white", width=1.1)
         s = names.get(r["formula"])
         if s:
             s, dx = s if isinstance(s, tuple) else (s, 0.0)

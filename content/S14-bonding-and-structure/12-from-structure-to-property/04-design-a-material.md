@@ -56,7 +56,7 @@ Here is the way for every job.
 4. Write a test, and the sentence "I am wrong if".
 5. Ask what the structure cannot tell you: Does it burn or rust? Is it a poison? What does it cost, and where does it go when it is broken?
 
-The fifth point is the one that is forgotten most often. Asbestos is a mineral of fine fibres that does not burn and keeps heat out. For these two points it was a good answer, and it went into many houses. But its dust harms the lungs. In Britain doctors named the illness of a worker in 1924, and a report went to Parliament in 1930. Yet the last use in Britain was banned only in 1999, and older houses can still contain it [@wikipediaasbestos2026]. The fifth question had been asked early, and too few people acted on the answer.
+The fifth point is the one that is forgotten most often. Asbestos is a mineral of fine fibres that does not burn and keeps heat out. For these two points it was a good answer, and it went into many houses. But its dust harms the lungs. In Britain the illness was first diagnosed in 1924, and a report went to Parliament in 1930. Yet the last use in Britain was banned only in 1999, and older houses can still contain it [@wikipediaasbestos2026]. The fifth question had been asked early, and too few people acted on the answer.
 
 ::: check chk:des-design-a-material
 1. Why does the handle of a pan need another structure than the pan?

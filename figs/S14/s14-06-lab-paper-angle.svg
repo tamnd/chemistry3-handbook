@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure s14-06-lab-paper-angle from figs/S14/s14-06-lab-paper-angle.py, function paper; fig:shp-lab-paper-angle -->
-<metadata id="m3-figure">{"name": "s14-06-lab-paper-angle", "source": "figs/S14/s14-06-lab-paper-angle.py", "function": "paper", "labels": ["fig:shp-lab-paper-angle"], "sha256": "5cf7dda3fc8bac9304231f06056dad28502b855e9cfa4830a1e8e60e5fd4970a", "kind": "drawing", "alt": "Left, a corner of a sheet of paper with 90 degrees. Middle, a paper triangle with a base of 14.1 centimetres, a height of 5.0 centimetres and 109.5 degrees at the top. Right, two balloons tied at one point, with the triangle behind them and its top at the knot. The edges of the triangle lie along the middle lines of the balloons."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-lab-paper-angle", "source": "figs/S14/s14-06-lab-paper-angle.py", "function": "paper", "labels": ["fig:shp-lab-paper-angle"], "sha256": "b512f8cdeaa529e54e8518ad1551b2a3ee5300e309185dc46f188198dd213f18", "kind": "drawing", "alt": "Left, a corner of a sheet of paper with 90 degrees. Middle, a paper triangle with a base of 14.1 centimetres, a height of 5.0 centimetres and 109.5 degrees at the top. Right, two balloons tied at one point, with the triangle behind them and its top at the knot. The edges of the triangle lie along the middle lines of the balloons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

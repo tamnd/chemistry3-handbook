@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="152.72pt" viewBox="0 0 386.72 152.72">
 <!-- figure s14-06-ethanoic-acid from figs/S14/s14-06-ethanoic-acid.py, function acid; fig:shp-ethanoic-acid -->
-<metadata id="m3-figure">{"name": "s14-06-ethanoic-acid", "source": "figs/S14/s14-06-ethanoic-acid.py", "function": "acid", "labels": ["fig:shp-ethanoic-acid"], "sha256": "e9771f761b3e57cee7c4c52f2f21d5fef60a0cf9a6c5a0d8252a7f0233dad5b1", "kind": "molecule-3d", "alt": "Left, the Lewis structure of ethanoic acid. Right, the model. Behind the first carbon there is a pale orange tetrahedron through its three H and the second carbon. Behind the second carbon there is a pale green triangle through C, O and O."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-ethanoic-acid", "source": "figs/S14/s14-06-ethanoic-acid.py", "function": "acid", "labels": ["fig:shp-ethanoic-acid"], "sha256": "41a6527b19a5ca88a6d130e47034dc03b0a10bbee35e0628be6d8c3bd9d4c172", "kind": "molecule-3d", "alt": "Left, the Lewis structure of ethanoic acid. Right, the model. Behind the first carbon there is a pale orange tetrahedron through its three H and the second carbon. Behind the second carbon there is a pale green triangle through C, O and O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

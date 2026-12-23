@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure s14-06-summary-count-groups from figs/S14/s14-06-summary-count-groups.py, function steps; fig:shp-summary-count-groups -->
-<metadata id="m3-figure">{"name": "s14-06-summary-count-groups", "source": "figs/S14/s14-06-summary-count-groups.py", "function": "steps", "labels": ["fig:shp-summary-count-groups"], "sha256": "121dd135df49144483e1e15a1a954cc28d244c3c4de4548117600c14b6abd972", "kind": "molecule-3d", "alt": "Six boxes with water. 1, draw: the Lewis structure. 2, count: a ring round O, two bonds and two lone pairs make four groups. 3, part: four groups in space with two orange drops. 4, name: only the atoms, bent. 5, angle: 104.5 degrees, a little less than 109.5. 6, poles: two bond arrows and their sum, 1.85 D."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-summary-count-groups", "source": "figs/S14/s14-06-summary-count-groups.py", "function": "steps", "labels": ["fig:shp-summary-count-groups"], "sha256": "1f7f2fbdcedd435c2f9d72e207b0291ac5d5eced28765b74602aea352af19aab", "kind": "molecule-3d", "alt": "Six boxes with water. 1, draw: the Lewis structure. 2, count: a ring round O, two bonds and two lone pairs make four groups. 3, part: four groups in space with two orange drops. 4, name: only the atoms, bent. 5, angle: 104.5 degrees, a little less than 109.5. 6, poles: two bond arrows and their sum, 1.85 D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

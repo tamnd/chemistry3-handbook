@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s14-12-melting-of-thirty from figs/S14/s14-12-melting-of-thirty.py, function melting; fig:des-melting-of-thirty -->
-<metadata id="m3-figure">{"name": "s14-12-melting-of-thirty", "source": "figs/S14/s14-12-melting-of-thirty.py", "function": "melting", "labels": ["fig:des-melting-of-thirty"], "sha256": "0d1f57669559623b7f692b111553ac3f9e930df3377e2b92cc59be715ba62b26", "kind": "graph", "alt": "Two graphs of the temperature at which the solid ends. In the upper one, from minus 300 to 4000 degrees Celsius, the ten molecular substances crowd under 200 degrees. The ionic ones run from 338 to 2852, the metals from minus 39 to 3410, the giant ones from 1410 to 3642. The lower graph enlarges minus 250 to 350 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s14-12-melting-of-thirty", "source": "figs/S14/s14-12-melting-of-thirty.py", "function": "melting", "labels": ["fig:des-melting-of-thirty"], "sha256": "39b52b2eaba0d8e2ef73c0cc72cce9d0cb6d527717379d8cd6fc920e331589c8", "kind": "graph", "alt": "Two graphs of the temperature at which the solid ends. In the upper one, from minus 300 to 4000 degrees Celsius, the ten molecular substances crowd under 200 degrees. The ionic ones run from 338 to 2852, the metals from minus 39 to 3410, the giant ones from 1410 to 3642. The lower graph enlarges minus 250 to 350 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -192,7 +192,7 @@
 <path fill="#ffffff" stroke-width="1.096" stroke="#4b5563" stroke-miterlimit="10" d="M 243.16 -110.92 C 243.16 -109.48 241.99 -108.31 240.55 -108.31 C 239.11 -108.31 237.94 -109.48 237.94 -110.92 C 237.94 -112.36 239.11 -113.53 240.55 -113.53 C 241.99 -113.53 243.16 -112.36 243.16 -110.92 Z M 243.16 -110.92 " transform="matrix(0.998, 0, 0, -0.998, -2.301, 2.551)"/>
 <path fill="#1d4ed8" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 59.33 -163.22 C 59.33 -161.78 58.16 -160.61 56.72 -160.61 C 55.28 -160.61 54.12 -161.78 54.12 -163.22 C 54.12 -164.66 55.28 -165.83 56.72 -165.83 C 58.16 -165.83 59.33 -164.66 59.33 -163.22 Z M 59.33 -163.22 " transform="matrix(0.998, 0, 0, -0.998, -2.301, 2.551)"/>
 <path fill="#1d4ed8" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 72.94 -163.22 C 72.94 -161.78 71.77 -160.61 70.33 -160.61 C 68.89 -160.61 67.72 -161.78 67.72 -163.22 C 67.72 -164.66 68.89 -165.83 70.33 -165.83 C 71.77 -165.83 72.94 -164.66 72.94 -163.22 Z M 72.94 -163.22 " transform="matrix(0.998, 0, 0, -0.998, -2.301, 2.551)"/>
-<path fill="#ffffff" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 125.86 -163.22 C 125.86 -161.78 124.69 -160.61 123.25 -160.61 C 121.81 -160.61 120.64 -161.78 120.64 -163.22 C 120.64 -164.66 121.81 -165.83 123.25 -165.83 C 124.69 -165.83 125.86 -164.66 125.86 -163.22 Z M 125.86 -163.22 " transform="matrix(0.998, 0, 0, -0.998, -2.301, 2.551)"/>
+<path fill="#ffffff" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 127.9 -163.22 C 127.9 -160.65 125.82 -158.57 123.25 -158.57 C 120.68 -158.57 118.6 -160.65 118.6 -163.22 C 118.6 -165.79 120.68 -167.87 123.25 -167.87 C 125.82 -167.87 127.9 -165.79 127.9 -163.22 Z M 127.9 -163.22 " transform="matrix(0.998, 0, 0, -0.998, -2.301, 2.551)"/>
 <path fill="#1d4ed8" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 125.86 -163.22 C 125.86 -161.78 124.69 -160.61 123.25 -160.61 C 121.81 -160.61 120.64 -161.78 120.64 -163.22 C 120.64 -164.66 121.81 -165.83 123.25 -165.83 C 124.69 -165.83 125.86 -164.66 125.86 -163.22 Z M 125.86 -163.22 " transform="matrix(0.998, 0, 0, -0.998, -2.301, 2.551)"/>
 <path fill="#1d4ed8" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 115.8 -163.22 C 115.8 -161.78 114.63 -160.61 113.19 -160.61 C 111.75 -160.61 110.58 -161.78 110.58 -163.22 C 110.58 -164.66 111.75 -165.83 113.19 -165.83 C 114.63 -165.83 115.8 -164.66 115.8 -163.22 Z M 115.8 -163.22 " transform="matrix(0.998, 0, 0, -0.998, -2.301, 2.551)"/>
 <path fill="#1d4ed8" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 165.2 -163.22 C 165.2 -161.78 164.04 -160.61 162.6 -160.61 C 161.16 -160.61 159.99 -161.78 159.99 -163.22 C 159.99 -164.66 161.16 -165.83 162.6 -165.83 C 164.04 -165.83 165.2 -164.66 165.2 -163.22 Z M 165.2 -163.22 " transform="matrix(0.998, 0, 0, -0.998, -2.301, 2.551)"/>
@@ -497,13 +497,13 @@
 <use xlink:href="#glyph-1-17" x="260.259" y="158.21"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-13" x="133.045" y="158.449"/>
-<use xlink:href="#glyph-1-18" x="137.385" y="158.449"/>
-<use xlink:href="#glyph-1-2" x="142.234" y="158.449"/>
-<use xlink:href="#glyph-1-3" x="148.014" y="158.449"/>
+<use xlink:href="#glyph-1-13" x="136.298" y="158.449"/>
+<use xlink:href="#glyph-1-18" x="140.638" y="158.449"/>
+<use xlink:href="#glyph-1-2" x="145.487" y="158.449"/>
+<use xlink:href="#glyph-1-3" x="151.267" y="158.449"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-1" x="150.376" y="160.328"/>
+<use xlink:href="#glyph-2-1" x="153.629" y="160.328"/>
 </g>
 <g fill="#86198f">
 <use xlink:href="#glyph-1-8" x="240.498" y="205.979"/>

@@ -7,7 +7,7 @@ A shortcut saves time, and often it even ends at the right place. That is why it
 ::: misconception mis:des-molecules-everywhere (Every compound is made of molecules)
 *"Water has molecules of water, so salt has molecules of salt and sand has molecules of sand."* When students in Greece and Turkey answered questions about table salt, many held that one sodium and one chloride belong together [@taber2012].
 
-Here is the question. All five solids in @fig:des-misconception-white-crystal-is-salt are white crystals, and four of them are compounds with a formula in every book. In which of them can you find one small group of atoms that belongs together and ends?
+Here is the question. All five solids in @fig:des-misconception-white-crystal-is-salt are white crystals. All five are compounds, and each has a formula in every book. In which of them can you find one small group of atoms that belongs together and ends?
 
 In snow and in sugar you can. In table salt you find ions in all directions and no pair. In quartz the net goes on to the edge of the crystal. So a formula tells you how many atoms of each element there are. It does not tell you that they form a molecule. The tests in @sec:des-ask-four do.
 :::

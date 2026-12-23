@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure s14-06-hide-the-pairs from figs/S14/s14-06-hide-the-pairs.py, function hide; fig:shp-hide-the-pairs -->
-<metadata id="m3-figure">{"name": "s14-06-hide-the-pairs", "source": "figs/S14/s14-06-hide-the-pairs.py", "function": "hide", "labels": ["fig:shp-hide-the-pairs"], "sha256": "2b9af6cc9fcaab942dd62f686cc56706c779a07144f084fd9e180e1fccaab834", "kind": "molecule-3d", "alt": "Two rows of three models: methane, ammonia and water. In the upper row there are only atoms: a tetrahedron, a low pyramid and a bent molecule. In the lower row orange drops stand for the lone pairs: none in methane, one in ammonia, two in water."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-hide-the-pairs", "source": "figs/S14/s14-06-hide-the-pairs.py", "function": "hide", "labels": ["fig:shp-hide-the-pairs"], "sha256": "c40dee451a4d638d277e13fd6869534631fcf7052b64901f8fcb048dd84f8688", "kind": "molecule-3d", "alt": "Two rows of three models: methane, ammonia and water. In the upper row there are only atoms: a tetrahedron, a low pyramid and a bent molecule. In the lower row orange drops stand for the lone pairs: none in methane, one in ammonia, two in water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
