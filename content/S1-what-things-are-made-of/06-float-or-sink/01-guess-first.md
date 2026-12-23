@@ -2,7 +2,7 @@
 title: Guess first
 ---
 
-"Wait!" says grandfather. "Guess first. Then we look."
+"Wait!" says Grandfather. "Guess first. Then we look."
 
 A guess is a bet. You can lose it with a smile.
 

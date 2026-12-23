@@ -1,0 +1,52 @@
+# I1, chapter 12. Xenon tetrafluoride to turn, with or without its two lone pairs. The bond length 195 pm is that of the text. The drops
+# are signs for the pairs, not their true shape. The readout is how high the square looks, in percent of its width: 100 * |sin tilt|.
+# The still picture is figs/I1/i1-12-lines-and-squares.py, xef4-square.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+  - key: pairs
+    label: {en: "Lone pairs: 0 hidden, 1 shown", vi: "Cặp electron riêng: 0 ẩn, 1 hiện"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: high
+    label: {en: "Height of the square, compared with its width", vi: "Chiều cao của hình vuông so với chiều rộng"}
+    unit: "%"
+    digits: 0
+  - key: angle
+    label: {en: "True angle between neighbours", vi: "Góc thật giữa hai liên kết cạnh nhau"}
+    unit: "°"
+    digits: 0
+say:
+  above:
+    en: "Nearly from above: a square, and one lone pair stands in front of xenon."
+    vi: "Nhìn gần như từ trên xuống: một hình vuông, và một cặp electron riêng đứng trước xenon."
+  between:
+    en: "From here the square looks like a diamond or a flat box. The true angles are still 90 degrees."
+    vi: "Từ đây hình vuông trông như hình thoi hoặc một hộp dẹt. Các góc thật vẫn là 90 độ."
+  side:
+    en: "From the side: the square is hardly more than a line. The two lone pairs stand on opposite sides of it."
+    vi: "Nhìn từ bên cạnh: hình vuông chỉ còn gần như một đường thẳng. Hai cặp electron riêng đứng ở hai phía của nó."
+# From a second program (Python), with sin² = (1 - cos 2x)/2.
+checks:
+  - in: {turn: 20, tilt: 90, pairs: 1}
+    out: {high: 100.0, angle: 90, say: above}
+  - in: {turn: 20, tilt: 0, pairs: 1}
+    out: {high: 0.0, angle: 90, say: side}
+  - in: {turn: -40, tilt: 30, pairs: 0}
+    out: {high: 49.99999999999999, angle: 90, say: between}
+  - in: {turn: 0, tilt: -60, pairs: 1}
+    out: {high: 86.60254037844386, angle: 90, say: above}
