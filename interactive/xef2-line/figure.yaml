@@ -1,0 +1,48 @@
+# I1, chapter 12. Xenon difluoride to turn, with the belt of three lone pairs. The bond length 197 pm is that of the text. The drops
+# are signs for the pairs, not their true shape. The readout is the length on the page without perspective: 2 * 197 pm times the
+# square root of cos² turn + sin² turn * sin² tilt. The still picture is figs/I1/i1-12-lines-and-squares.py, xef2-line.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: seen
+    label: {en: "Length from F to F, as you see it", vi: "Khoảng cách từ F đến F, như bạn thấy"}
+    unit: "pm"
+    digits: 0
+  - key: angle
+    label: {en: "True angle F, Xe, F", vi: "Góc thật F, Xe, F"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "From the side: a straight line. Count the lone pairs on the belt."
+    vi: "Nhìn từ bên cạnh: một đường thẳng. Hãy đếm các cặp electron riêng trên vành đai."
+  between:
+    en: "The line looks shorter, but the molecule has not changed. Only your place has."
+    vi: "Đường thẳng trông ngắn lại, nhưng phân tử không đổi. Chỉ có chỗ đứng của bạn đổi."
+  end:
+    en: "Nearly from the end: one fluorine atom covers xenon, and the three lone pairs stand around it at 120 degrees."
+    vi: "Nhìn gần như từ đầu mút: một nguyên tử flo che khuất xenon, và ba cặp electron riêng đứng quanh nó, cách nhau 120 độ."
+# From a second program (Python), with |sin turn * cos tilt| as the part along the line of sight.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {seen: 394.0, angle: 180, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {seen: 0.0, angle: 180, say: end}
+  - in: {turn: 45, tilt: 30}
+    out: {seen: 311.4843495265854, angle: 180, say: between}
+  - in: {turn: 80, tilt: 10}
+    out: {seen: 96.02462581722038, angle: 180, say: end}
+  - in: {turn: 90, tilt: 90}
+    out: {seen: 394.0, angle: 180, say: side}

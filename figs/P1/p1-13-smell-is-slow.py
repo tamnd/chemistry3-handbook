@@ -46,7 +46,7 @@ assert abs(WAY[-1][1]) < 1e-9 and round(FAR, 1) == 1.5
 
 @figure("p1-13-smell-is-slow", size=(FULL, 2.7), kind="drawing",
         alt="The way of one molecule through 400 hits, a tangled line in all directions. An arrow from its start to its "
-            "end is short beside the whole length of the line. A bar shows one micrometre.")
+            "end is short beside the whole length of the line. A bar shows half a micrometre.")
 def smell_is_slow(c):
     p = [(float(a), float(b)) for a, b in WAY]
     c.path(p, color=AIR, width=0.55)

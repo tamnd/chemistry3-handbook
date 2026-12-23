@@ -147,6 +147,11 @@ rate constant when the partners are together: hằng số tốc độ khi hai h�
 ionic strength: lực ion
 first concentration of a model that oscillates, without a unit: nồng độ thứ nhất của mô hình dao động, không có đơn vị
 second concentration of a model that oscillates, without a unit: nồng độ thứ hai của mô hình dao động, không có đơn vị
+number of a substance in one event of a step, positive when it is made: hệ số của một chất trong một sự kiện của bước, dương khi chất được tạo ra
+how often a step runs for one turn of the equation: số lần một bước xảy ra cho mỗi lượt của phương trình
+rate constant of a step in which three partners meet: hằng số tốc độ của bước có ba hạt gặp nhau
+equilibrium constant of the splitting of iodine, as a concentration: hằng số cân bằng của phản ứng tách iodine, tính theo nồng độ
+part of the hydrogen iodide that is split: phần hydrogen iodide đã bị phân huỷ
 
 # E1 Chemistry of Everyday Things
 
@@ -196,3 +201,34 @@ shortest distance between two ions in a crystal: khoảng cách ngắn nhất gi
 Madelung constant: hằng số Madelung
 Born exponent: số mũ Born
 oxidation number on the axis of a Frost diagram: số oxi hoá trên trục của giản đồ Frost
+
+# Q1 Quantum Chemistry
+
+average kinetic energy: động năng trung bình
+average potential energy: thế năng trung bình
+potential energy at a place: thế năng tại một điểm
+length of the box: chiều dài hộp
+number of a level: số thứ tự của mức
+fall of the function in a wall: độ giảm của hàm sóng trong tường
+momentum: động lượng
+wave number: số sóng
+force constant of a bond: hằng số lực của liên kết
+angular frequency: tần số góc
+number of the vibration: số lượng tử dao động
+number of the turn: số lượng tử quay
+moment of inertia: moment quán tính
+distance of two nuclei: khoảng cách giữa hai hạt nhân
+radial distribution: phân bố theo bán kính
+overlap of two functions: độ xen phủ của hai hàm
+energy integral between two functions: tích phân năng lượng giữa hai hàm
+Coulomb integral: tích phân Coulomb
+exchange integral: tích phân trao đổi
+exponent of a function of an atom: số mũ của hàm nguyên tử
+exponent of a bell curve: số mũ của hàm Gauss
+polarizability: độ phân cực hoá
+electric field: cường độ điện trường
+energy integral of one atom: tích phân năng lượng của một nguyên tử
+resonance integral between two neighbours: tích phân cộng hưởng giữa hai nguyên tử cạnh nhau
+bond order between two atoms: bậc liên kết giữa hai nguyên tử
+number of electrons at an atom: số electron tại một nguyên tử
+energy of an orbital: năng lượng của một orbital

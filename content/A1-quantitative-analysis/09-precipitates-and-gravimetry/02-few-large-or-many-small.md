@@ -12,14 +12,14 @@ Once a seed is there, everything is easier. An ion that comes along needs no com
 
 So each ion that has to leave the solution has two ways: help to start a new crystal, or join an old one (@fig:grv-seeds). If most of them join, you get few large crystals. If most of them start something new, you get a crowd of small ones.
 
-::: figure fig:grv-seeds {fig=a1-09-seeds-or-growth width=1}
-The same 72 pairs of ions. (a) In a crowded solution many seeds begin at once, and none finds enough ions to get large. (b) In a solution that is hardly too full two seeds begin, and they get everything.
+::: figure fig:grv-seeds {fig=a1-09-seeds-or-growth interactive=slow-or-fast width=1}
+The same 72 pairs of ions. (a) In a crowded solution many seeds begin at once, and none finds enough ions to get large. (b) In a solution that is hardly too full two seeds begin, and they get everything. In the web edition you can choose how fast the two solutions come together. The numbers of crystals are chosen for the picture.
 :::
 
 What makes the difference is the crowd. We need a number for it.
 
 ::: definition def:grv-supersaturation-ratio (Supersaturation ratio) {lean="none: a definition, with nothing to prove"}
-Let $Q$ be the concentration of the dissolved solid in the moment of mixing, before anything has fallen. Let $S$ be its solubility. The **supersaturation ratio** is
+Let $Q$ be the concentration of the dissolved solid at the moment of mixing, before anything has fallen. Let $S$ be its solubility. The **supersaturation ratio** is
 $$ \mathrm{RSS} = \frac{Q - S}{S} . $$ {#eq:grv-rss}
 It says how many times the solubility is there too much. Many books call it *relative supersaturation*, and the three letters come from this name.
 :::

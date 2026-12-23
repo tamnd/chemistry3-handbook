@@ -9,8 +9,10 @@ year: 2004
 pages: 1461-1738
 doi: 10.5194/acp-4-1461-2004
 open: true
-note: Rate constants of gases, compared and judged by a group of IUPAC. We read the introduction to the falloff curves and the pages on 2 NO + O2 (1573), NO + O3 (1574), NO + NO3 (1580), N2O4 (1586 and 1587), NO2 + NO3 (1588), N2O5 (1589 to 1592) and the light of NO3 (1611).
+note: Rate constants of gases, compared and judged by a group of IUPAC. We read the introduction to the falloff curves (1468 and 1469) and the pages on O + O2 (1473), H + O2 (1504), HO + HO (1516 and 1517), O + NO (1533), O + NO2 (1536 and 1537), HO + NO (1551 and 1552), HO + NO2 (1554 and 1555), 2 NO + O2 (1573), NO + O3 (1574), NO + NO3 (1580), N2O4 (1586 and 1587), NO2 + NO3 (1588), N2O5 (1589 to 1592) and the light of NO3 (1611).
 uses:
+  P4/04: "The constants of O + O3, NO + O3 and O + NO2 at 25 °C, pages 1463 and 1464."
   P4/05: "The constant of 2 NO + O2 from 270 to 600 K, page 1573."
   P4/06: The constants of NO3 with NO2 and with NO, and the light that NO3 takes in.
   P4/07: "The constants of nine reactions: the summary table (1462 to 1465), the part on uncertainties (1471) and the pages 1475, 1507, 1512, 1521, 1543, 1573, 1574, 1582 and 1670."
+  P4/09: "The formula of the fall-off, the opening of N2O5 (1591 and 1592), and the constants of the joining steps."

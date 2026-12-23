@@ -20,7 +20,7 @@ The list has one number. Four gases that have nothing to do with each other stre
 
 Now walk the line backward. Take 100 mL of air at 0 °C. In 100 degrees it grows by 36.71 mL, so each degree adds 0.3671 mL. If you cool it, each degree takes 0.3671 mL away. After how many degrees is nothing left?
 
-$$ \frac{100}{0.3671} = 272.4. $$
+$$ \frac{100}{\qty{0.3671}{}} = \qty{272.4}{}. $$
 
 At 272.4 degrees below zero the line reaches the volume zero. Start with half as much air, or with more, and you arrive at the same place, as @fig:gas-to-absolute-zero shows. With Regnault's number for hydrogen it is 273.1 degrees.
 

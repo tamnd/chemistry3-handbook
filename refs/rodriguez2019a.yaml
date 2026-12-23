@@ -1,0 +1,14 @@
+key: rodriguez2019a
+type: article
+authors: [Jon-Marc G. Rodriguez, Nicholas P. Hux, Sven J. Philips, Marcy H. Towns]
+title: "Michaelis-Menten Graphs, Lineweaver-Burk Plots, and Reaction Schemes: Investigating Introductory Biochemistry Students' Conceptions of Representations in Enzyme Kinetics"
+journal: Journal of Chemical Education
+volume: 96
+number: 9
+year: 2019
+pages: 1833-1845
+doi: 10.1021/acs.jchemed.9b00396
+open: false
+note: Interviews with 14 students of biochemistry in their second year. We read the abstract in the library ERIC (EJ1228173).
+uses:
+  P4/11: "Students know what the two constants of an enzyme mean, and need help to connect the pictures with the idea."
