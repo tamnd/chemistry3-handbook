@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p4-10-error-rate-of-the-start from figs/P4/p4-10-error-rate-of-the-start.py, function bars; fig:whl-error-rate-of-the-start -->
-<metadata id="m3-figure">{"name": "p4-10-error-rate-of-the-start", "source": "figs/P4/p4-10-error-rate-of-the-start.py", "function": "bars", "labels": ["fig:whl-error-rate-of-the-start"], "sha256": "98d0fe7fe2a9541d8c8c6c604ae8779c00aaf3ea97a1f431e482004e05397cf5", "kind": "graph", "alt": "Two pairs of bars for the rate of the product. Left, the wrong idea: 1 before, and 4 with four times the starts. Right, a chain with ends in pairs: 1 before, and 2 with four times the starts."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-error-rate-of-the-start", "source": "figs/P4/p4-10-error-rate-of-the-start.py", "function": "bars", "labels": ["fig:whl-error-rate-of-the-start"], "sha256": "f17d5c497e575abfae1e936542b4ff581a1154023f377df56993524cd8be897e", "kind": "graph", "alt": "Two pairs of bars for the rate of the product. Left, the wrong idea: 1 before, and 4 with four times the starts. Right, a chain with ends in pairs: 1 before, and 2 with four times the starts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -40,5 +40,5 @@ def trace(c):
     c.text(f(60, RUN[-1][1] * 1e6), "with a trace", pos="right", gap=5, color=BACK)
     y = f(0, 70)[1]
     c.path([(f(0, 0)[0] + 0.05, y), (f(30, 0)[0] - 0.05, y)], width=0.8, arrow="<->")
-    c.text((f(15, 0)[0], y), "the wait", pos="above", gap=3)
+    c.text((f(25, 0)[0], y), "the wait", pos="above", gap=3)
     lines(c, f(60, 0)[0] + 0.18, 2.35, "computed,", "invented", pos="right", color="muted")

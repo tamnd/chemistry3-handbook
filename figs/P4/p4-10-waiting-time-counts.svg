@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.81pt" height="169.27pt" viewBox="0 0 295.81 169.27">
 <!-- figure p4-10-waiting-time-counts from figs/P4/p4-10-waiting-time-counts.py, function waiting; fig:whl-waiting -->
-<metadata id="m3-figure">{"name": "p4-10-waiting-time-counts", "source": "figs/P4/p4-10-waiting-time-counts.py", "function": "waiting", "labels": ["fig:whl-waiting"], "sha256": "bf7432161a6e399ce1ed14f9cc1737bee08c1dc150fbf50a84d3980edacd945e", "kind": "graph", "alt": "The wait in minutes against the amount of the inhibitor from 0 to 8 micromol per litre. A straight line through zero. At 3.6 micromol per litre the wait is 30 minutes, and at 7.2 it is 60."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-waiting-time-counts", "source": "figs/P4/p4-10-waiting-time-counts.py", "function": "waiting", "labels": ["fig:whl-waiting"], "sha256": "d90060956784799700244f6c5ee2e35c90707d41d91c381a1504f601b1b64e08", "kind": "graph", "alt": "The wait in minutes against the amount of the inhibitor from 0 to 8 micromol per litre. A straight line through zero. At 3.6 micromol per litre the wait is 30 minutes, and at 7.2 it is 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p4-10-steady-or-runaway from figs/P4/p4-10-steady-or-runaway.py, function runaway; fig:whl-runaway -->
-<metadata id="m3-figure">{"name": "p4-10-steady-or-runaway", "source": "figs/P4/p4-10-steady-or-runaway.py", "function": "runaway", "labels": ["fig:whl-runaway"], "sha256": "88e8cecf06e0432399f7c81bc04b0fb79a528d35e3a17e93f1168bd057b38bcf", "kind": "graph", "alt": "The number of carriers on an axis of factors of ten, from one tenth to 100,000, against the time from 0 to 50. For the difference minus 1 the line lies flat at 1, for minus 0.1 it bends to 10, for 0 it reaches 50, for 0.1 it goes up straight to about 1500, and for 1 it leaves the top at the time 11.5."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-steady-or-runaway", "source": "figs/P4/p4-10-steady-or-runaway.py", "function": "runaway", "labels": ["fig:whl-runaway"], "sha256": "9e24727152db730eb56ed93c715a8e6d2614da633419f5d3f90eb361b29f5b84", "kind": "graph", "alt": "The number of carriers on an axis of factors of ten, from one tenth to 100,000, against the time from 0 to 50. For the difference minus 1 the line lies flat at 1, for minus 0.1 it bends to 10, for 0 it reaches 50, for 0.1 it goes up straight to about 1500, and for 1 it leaves the top at the time 11.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

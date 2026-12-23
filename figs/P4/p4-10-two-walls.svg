@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.02pt" height="198.07pt" viewBox="0 0 298.02 198.07">
 <!-- figure p4-10-two-walls from figs/P4/p4-10-two-walls.py, function walls; fig:whl-map -->
-<metadata id="m3-figure">{"name": "p4-10-two-walls", "source": "figs/P4/p4-10-two-walls.py", "function": "walls", "labels": ["fig:whl-map"], "sha256": "d625c58c3a2dc10a34edca69b0d3849f6cbc740bc32b45fe3a2acddc7da24f39", "kind": "phase-map", "alt": "A map with the pressure from 0 to 8 and the branch number from 0 to 8. The border falls to its lowest point at pressure 2 and value 3 and rises again. Above it: runs away. Under it: quiet. The dashed line at 5 crosses the border at 1 and at 4.83."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-two-walls", "source": "figs/P4/p4-10-two-walls.py", "function": "walls", "labels": ["fig:whl-map"], "sha256": "16a3eb3aa966047f410eacd72897e30b8df01869729517808fa6634162c5a59d", "kind": "phase-map", "alt": "A map with the pressure from 0 to 8 and the branch number from 0 to 8. The border falls to its lowest point at pressure 2 and value 3 and rises again. Above it: runs away. Under it: quiet. The dashed line at 5 crosses the border at 1 and at 4.83."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

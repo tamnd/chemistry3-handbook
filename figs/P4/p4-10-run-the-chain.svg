@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-10-run-the-chain from figs/P4/p4-10-run-the-chain.py, function run; fig:whl-run -->
-<metadata id="m3-figure">{"name": "p4-10-run-the-chain", "source": "figs/P4/p4-10-run-the-chain.py", "function": "run", "labels": ["fig:whl-run"], "sha256": "dbd7d9375ccf2c556db09f5a04173a65ec295e570c9a023b4030f3840b786d15", "kind": "particles", "alt": "Three boxes. After 0 turns there are 6 molecules of hydrogen, 6 of bromine, none of hydrogen bromide and one bromine atom. After 1 turn there are 5, 5 and 2, and one bromine atom. After 4 turns there are 2, 2 and 8, and still one bromine atom."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-run-the-chain", "source": "figs/P4/p4-10-run-the-chain.py", "function": "run", "labels": ["fig:whl-run"], "sha256": "77d917a9c98be65eabcd83d6ba117588866fa17935eb5177a19c8e1b0487977d", "kind": "particles", "alt": "Three boxes. After 0 turns there are 6 molecules of hydrogen, 6 of bromine, none of hydrogen bromide and one bromine atom. After 1 turn there are 5, 5 and 2, and one bromine atom. After 4 turns there are 2, 2 and 8, and still one bromine atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

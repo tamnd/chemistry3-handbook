@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="140.47pt" viewBox="0 0 292.75 140.47">
 <!-- figure p4-10-why-not-the-other-end from figs/P4/p4-10-why-not-the-other-end.py, function few; fig:whl-which-end -->
-<metadata id="m3-figure">{"name": "p4-10-why-not-the-other-end", "source": "figs/P4/p4-10-why-not-the-other-end.py", "function": "few", "labels": ["fig:whl-which-end"], "sha256": "5424ea427d77ab32febf5ca743ed319eea762e31a3b697a0ea960193d5467a5f", "kind": "graph", "alt": "An axis of concentrations in powers of ten, from 10 to the minus 18 to 1 mol/L, one step for a factor of a million. Hydrogen and bromine molecules are near 0.01, bromine atoms near 10 to the minus 8, hydrogen atoms near 10 to the minus 14.5. The distance between the two atoms is a factor of more than four million."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-why-not-the-other-end", "source": "figs/P4/p4-10-why-not-the-other-end.py", "function": "few", "labels": ["fig:whl-which-end"], "sha256": "b34c81bf0ad44a78696ed4162f9ad4cd16f125ed897e1112170cb9f4e2028e96", "kind": "graph", "alt": "An axis of concentrations in powers of ten, from 10 to the minus 18 to 1 mol/L, one step for a factor of a million. Hydrogen and bromine molecules are near 0.01, bromine atoms near 10 to the minus 8, hydrogen atoms near 10 to the minus 14.5. The distance between the two atoms is a factor of more than four million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

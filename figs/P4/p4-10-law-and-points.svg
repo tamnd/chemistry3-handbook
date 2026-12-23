@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p4-10-law-and-points from figs/P4/p4-10-law-and-points.py, function rate; fig:whl-law-and-points -->
-<metadata id="m3-figure">{"name": "p4-10-law-and-points", "source": "figs/P4/p4-10-law-and-points.py", "function": "rate", "labels": ["fig:whl-law-and-points"], "sha256": "20f759116fe42f3248a66888aeca9130652fa0e80b64d51fc624d78630964d1c", "kind": "graph", "alt": "The rate, one thousand times x per minute, against the time in series 1. Eight points fall from 4.6 to 0.5. The full line of the law goes from 5.2 at the start through the points. The dashed line without the brake starts at the same place and stays above, about twice as high at the end."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-law-and-points", "source": "figs/P4/p4-10-law-and-points.py", "function": "rate", "labels": ["fig:whl-law-and-points"], "sha256": "e3ae4a61448be994ff4855562c43ad8afb8a45949a716663b5942d6d863ceae2", "kind": "graph", "alt": "The rate, one thousand times x per minute, against the time in series 1. Eight points fall from 4.6 to 0.5. The full line of the law goes from 5.2 at the start through the points. The dashed line without the brake starts at the same place and stays above, about twice as high at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -224,25 +224,25 @@
 <use xlink:href="#glyph-2-7" x="97.305" y="25.433"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-8" x="192.815" y="95.52"/>
-<use xlink:href="#glyph-2-1" x="199.482" y="95.52"/>
-<use xlink:href="#glyph-2-9" x="201.9" y="95.52"/>
-<use xlink:href="#glyph-2-10" x="204.721" y="95.52"/>
-<use xlink:href="#glyph-2-11" x="209.522" y="95.52"/>
-<use xlink:href="#glyph-2-12" x="214.02" y="95.52"/>
-<use xlink:href="#glyph-2-9" x="218.759" y="95.52"/>
+<use xlink:href="#glyph-2-8" x="289.704" y="144.02"/>
+<use xlink:href="#glyph-2-1" x="296.37" y="144.02"/>
+<use xlink:href="#glyph-2-9" x="298.789" y="144.02"/>
+<use xlink:href="#glyph-2-10" x="301.609" y="144.02"/>
+<use xlink:href="#glyph-2-11" x="306.41" y="144.02"/>
+<use xlink:href="#glyph-2-12" x="310.908" y="144.02"/>
+<use xlink:href="#glyph-2-9" x="315.647" y="144.02"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-9" x="223.81" y="95.52"/>
-<use xlink:href="#glyph-2-10" x="226.63" y="95.52"/>
-<use xlink:href="#glyph-2-13" x="231.432" y="95.52"/>
+<use xlink:href="#glyph-2-9" x="289.704" y="155.367"/>
+<use xlink:href="#glyph-2-10" x="292.524" y="155.367"/>
+<use xlink:href="#glyph-2-13" x="297.325" y="155.367"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-14" x="237.652" y="95.52"/>
-<use xlink:href="#glyph-2-15" x="242.052" y="95.52"/>
-<use xlink:href="#glyph-2-16" x="245.372" y="95.52"/>
-<use xlink:href="#glyph-2-17" x="249.45" y="95.52"/>
-<use xlink:href="#glyph-2-13" x="254.019" y="95.52"/>
+<use xlink:href="#glyph-2-14" x="303.545" y="155.367"/>
+<use xlink:href="#glyph-2-15" x="307.945" y="155.367"/>
+<use xlink:href="#glyph-2-16" x="311.265" y="155.367"/>
+<use xlink:href="#glyph-2-17" x="315.344" y="155.367"/>
+<use xlink:href="#glyph-2-13" x="319.913" y="155.367"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-2-9" x="44.944" y="140.724"/>

@@ -22,7 +22,7 @@ chbFigure("brighter-lamp", (function () {
       var out = [], vi = t.lang === "vi", k = 16;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       [[36, m.starts, "#B45309", vi ? "khởi đầu" : "starts", 0], [80, m.carriers, "#86198F", vi ? "hạt mang" : "carriers", 2],
-        [124, m.length, "#1D4ED8", vi ? "độ dài mạch" : "chain length", 2]].forEach(function (b) {
+        [124, m.length, "#1D4ED8", vi ? "số vòng" : "chain length", 2]].forEach(function (b) {
         out.push('<rect x="120" y="' + (b[0] - 12) + '" width="' + t.f2(k * b[1]) + '" height="24" stroke-width="1" fill-opacity="0.35" ' + ink("stroke", b[2]) + ' fill="' + b[2] + '"/>');
         out.push(text("lab", 112, b[0] + 4, b[3], "end"), text("lab", 120 + k * Math.max(b[1], 1) + 7, b[0] + 4, t.num(b[1], b[4]), "start"));
       });

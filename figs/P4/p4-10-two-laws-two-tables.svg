@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.84pt" height="183.67pt" viewBox="0 0 369.84 183.67">
 <!-- figure p4-10-two-laws-two-tables from figs/P4/p4-10-two-laws-two-tables.py, function two; fig:whl-two-laws -->
-<metadata id="m3-figure">{"name": "p4-10-two-laws-two-tables", "source": "figs/P4/p4-10-two-laws-two-tables.py", "function": "two", "labels": ["fig:whl-two-laws"], "sha256": "c0d0d4f2dc8d531b4baa148f3883af22768134727854e92afb0277d9eb1f92aa", "kind": "graph", "alt": "Two graphs of the rate for each unit of hydrogen against the halogen. Left, iodine: a straight line through zero, and four times as much halogen gives four times the rate. Right, bromine: eight measured points on a curve that bends like a root, and four times as much gives twice the rate."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-two-laws-two-tables", "source": "figs/P4/p4-10-two-laws-two-tables.py", "function": "two", "labels": ["fig:whl-two-laws"], "sha256": "05d98a45fffcb2386938db186dc4331407faba00cda6f9dd724ff7766f150d28", "kind": "graph", "alt": "Two graphs of the rate for each unit of hydrogen against the halogen. Left, iodine: a straight line through zero, and four times as much halogen gives four times the rate. Right, bromine: eight measured points on a curve that bends like a root, and four times as much gives twice the rate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

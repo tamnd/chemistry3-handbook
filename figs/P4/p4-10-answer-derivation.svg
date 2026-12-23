@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-10-answer-derivation from figs/P4/p4-10-answer-derivation.py, function fork; fig:whl-answer-derivation -->
-<metadata id="m3-figure">{"name": "p4-10-answer-derivation", "source": "figs/P4/p4-10-answer-derivation.py", "function": "fork", "labels": ["fig:whl-answer-derivation"], "sha256": "9e7529a07d6d1f8602862a71dbd4a0313fc0ab3e5e2eda253d65b756da487133", "kind": "mechanism", "alt": "The carrier R stands on the left. An upper way with X2 gives the product RX and the atom X. A lower way with Y2 gives RY and the atom Y. Both atoms take a hydrogen atom from RH and give R again."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-answer-derivation", "source": "figs/P4/p4-10-answer-derivation.py", "function": "fork", "labels": ["fig:whl-answer-derivation"], "sha256": "77e610b6e3337ef47db1ee215803bbf196a42162e16c0b2304307e9fd2e48a25", "kind": "mechanism", "alt": "The carrier R stands on the left. An upper way with X2 gives the product RX and the atom X. A lower way with Y2 gives RY and the atom Y. Both atoms take a hydrogen atom from RH and give R again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

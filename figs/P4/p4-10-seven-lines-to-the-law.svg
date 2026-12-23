@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p4-10-seven-lines-to-the-law from figs/P4/p4-10-seven-lines-to-the-law.py, function lines7; fig:whl-lines -->
-<metadata id="m3-figure">{"name": "p4-10-seven-lines-to-the-law", "source": "figs/P4/p4-10-seven-lines-to-the-law.py", "function": "lines7", "labels": ["fig:whl-lines"], "sha256": "217de883d9f32a6afeb896d8be68f0d3a730e2c7b49159cfd72530a364ff3f6e", "kind": "map", "alt": "A map of the derivation. Left column: line 1, the balance of the hydrogen atoms, leads to line 2, the concentration of the hydrogen atoms. Right column: line 3, the balance of the bromine atoms, leads to line 4, their concentration as a root. Both go into the rate, k3 times H times Br2, in lines 5 and 6. The result in line 7 is the law with the root above and the sum below."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-seven-lines-to-the-law", "source": "figs/P4/p4-10-seven-lines-to-the-law.py", "function": "lines7", "labels": ["fig:whl-lines"], "sha256": "7d9d9f2b1c2b0f1d0eaedc83f3aba2c77c0914650eefef7b58ef578bf806d80c", "kind": "map", "alt": "A map of the derivation. Left column: line 1, the balance of the hydrogen atoms, leads to line 2, the concentration of the hydrogen atoms. Right column: line 3, the balance of the bromine atoms, leads to line 4, their concentration as a root. Both go into the rate, k3 times H times Br2, in lines 5 and 6. The result in line 7 is the law with the root above and the sum below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p4-10-summary-chain-kinetics from figs/P4/p4-10-summary-chain-kinetics.py, function whole; fig:whl-summary -->
-<metadata id="m3-figure">{"name": "p4-10-summary-chain-kinetics", "source": "figs/P4/p4-10-summary-chain-kinetics.py", "function": "whole", "labels": ["fig:whl-summary"], "sha256": "b6c6f6ab6d998ef88bc935c01dfea05310135fd58fe59c1fec75f45f0c6d07df", "kind": "mechanism", "alt": "In the middle a ring with the words the turn. On its left the start brings carriers. On its right the end takes them away in pairs. From the upper left the partners go in, and to the upper right the product comes out. Under the ring there are two boxes: the brake turns back, and a branch makes two carriers of one."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-summary-chain-kinetics", "source": "figs/P4/p4-10-summary-chain-kinetics.py", "function": "whole", "labels": ["fig:whl-summary"], "sha256": "8c42c6b145cae0f13ba50308bac65f17cbd9def7a574eef53d429d084780cd13", "kind": "mechanism", "alt": "In the middle a ring with the words the turn. On its left the start brings carriers. On its right the end takes them away in pairs. From the upper left the partners go in, and to the upper right the product comes out. Under the ring there are two boxes: the brake turns back, and a branch makes two carriers of one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

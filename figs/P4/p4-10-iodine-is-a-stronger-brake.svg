@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure p4-10-iodine-is-a-stronger-brake from figs/P4/p4-10-iodine-is-a-stronger-brake.py, function gases; fig:whl-list -->
-<metadata id="m3-figure">{"name": "p4-10-iodine-is-a-stronger-brake", "source": "figs/P4/p4-10-iodine-is-a-stronger-brake.py", "function": "gases", "labels": ["fig:whl-list"], "sha256": "a36794bb9439ae25cbfc31913ebd112e3138e20b9feefb3c754a6bcd472679a9", "kind": "graph", "alt": "Five gases that were added, by the weight of the molecule and by the effect. Water vapour with 18, air with 30 and carbon tetrachloride with 154 g/mol had no effect. Hydrogen bromide with 81 was a strong brake, and iodine with 254 a stronger one."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-iodine-is-a-stronger-brake", "source": "figs/P4/p4-10-iodine-is-a-stronger-brake.py", "function": "gases", "labels": ["fig:whl-list"], "sha256": "c0ca9534eedca6eb11d90d13613954047aa7d5a0f2e51cd7eb04bde5c9f5acb7", "kind": "graph", "alt": "Five gases that were added, by the weight of the molecule and by the effect. Water vapour with 18, air with 30 and carbon tetrachloride with 154 g/mol had no effect. Hydrogen bromide with 81 was a strong brake, and iodine with 254 a stronger one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

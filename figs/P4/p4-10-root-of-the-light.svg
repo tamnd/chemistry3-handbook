@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.44pt" height="176.47pt" viewBox="0 0 296.44 176.47">
 <!-- figure p4-10-root-of-the-light from figs/P4/p4-10-root-of-the-light.py, function root; fig:whl-root-light -->
-<metadata id="m3-figure">{"name": "p4-10-root-of-the-light", "source": "figs/P4/p4-10-root-of-the-light.py", "function": "root", "labels": ["fig:whl-root-light"], "sha256": "843bb3c985f632b95c2b1d9033b89d858ce3de80a9102f5f792fe3a519233b01", "kind": "graph", "alt": "The rate against the light, both as multiples of the first value, from 0 to 5. The full line is a root: at 4 times the light it is at 2 times the rate. The dashed straight line is at 4 there."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-root-of-the-light", "source": "figs/P4/p4-10-root-of-the-light.py", "function": "root", "labels": ["fig:whl-root-light"], "sha256": "8d8053c80cd43acb1976b35dc22cce18c5d0f31908e97c8e57b53f5b9c075601", "kind": "graph", "alt": "The rate against the light, both as multiples of the first value, from 0 to 5. The full line is a root: at 4 times the light it is at 2 times the rate. The dashed straight line is at 4 there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

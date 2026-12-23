@@ -96,7 +96,7 @@ Compute the order in the light between each two neighbours. Then assume that a c
 :::
 
 ::: exercise exr:whl-just-wins {level=3 kind=derivation}
-What happens exactly at the border? Show from @eq:whl-growth that $n = r_\mathrm{i}t$ for $\varphi \to 0$. Show that for a small $\varphi$ the number leaves this line by the part $\varphi t/2$ at first. After which time can you tell $\varphi$ = +0.01 from $\varphi$ = −0.01, if you can count the carriers to 5 percent? How long does it take to a million carriers for $\varphi$ = 0.1, 0.2 and 1, with one start in each unit of time? Which is the better warning, the number of the carriers now or the way it changes?
+What happens exactly at the border? Show from @eq:whl-growth that $n = \sigma t$ for $\varphi \to 0$. Show that for a small $\varphi$ the number leaves this line by the part $\varphi t/2$ at first. After which time can you tell $\varphi$ = +0.01 from $\varphi$ = −0.01, if you can count the carriers to 5 percent? How long does it take to a million carriers for $\varphi$ = 0.1, 0.2 and 1, if one carrier is born in each unit of time? Which is the better warning, the number of the carriers now or the way it changes?
 :::
 
 ::: exercise exr:whl-critical-line {level=3 kind=derivation}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.73pt" height="176.47pt" viewBox="0 0 375.73 176.47">
 <!-- figure p4-10-three-views-chain from figs/P4/p4-10-three-views-chain.py, function views; fig:whl-three-views -->
-<metadata id="m3-figure">{"name": "p4-10-three-views-chain", "source": "figs/P4/p4-10-three-views-chain.py", "function": "views", "labels": ["fig:whl-three-views"], "sha256": "2a5392e7ca8578a1151987d27864324b609890c7b12cc7e082a035a4bc18d563", "kind": "three-views", "alt": "Three pictures. Left, two glass bulbs: the red-brown colour of bromine is strong at first and pale later. Middle, single atoms among molecules: a bromine atom, a hydrogen atom and a bromine atom again, with molecules of hydrogen, bromine and hydrogen bromide beside the way. Right, eight measured points of the product against the time on a curve that gets flatter."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-three-views-chain", "source": "figs/P4/p4-10-three-views-chain.py", "function": "views", "labels": ["fig:whl-three-views"], "sha256": "91703779ce8ab6aaf4fe8ad65f36890ba0c86f005448967866c8da7c19350b6e", "kind": "three-views", "alt": "Three pictures. Left, two glass bulbs: the red-brown colour of bromine is strong at first and pale later. Middle, single atoms among molecules: a bromine atom, a hydrogen atom and a bromine atom again, with molecules of hydrogen, bromine and hydrogen bromide beside the way. Right, eight measured points of the product against the time on a curve that gets flatter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

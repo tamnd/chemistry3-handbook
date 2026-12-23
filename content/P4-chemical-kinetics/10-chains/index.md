@@ -2,7 +2,7 @@
 title: Chains
 ---
 
-In 1907 two chemists in Leipzig print a small table. Hydrogen and bromine make hydrogen bromide, $\ce{H2 + Br2 -> 2HBr}$, in the dark of a warm bath. They run the reaction five times. Each time there is the same amount of hydrogen, the same amount of bromine, and the same time, 25 minutes. Only one thing is different: from the third run on, some hydrogen bromide is there from the beginning. @fig:whl-opening shows the five runs.
+In 1907 two chemists in Leipzig print a small table. Hydrogen and bromine make hydrogen bromide, $\ce{H2 + Br2 -> 2HBr}$, in the dark of a hot bath. They run the reaction five times. Each time there is the same amount of hydrogen, the same amount of bromine, and the same time, 25 minutes. Only one thing is different: from the third run on, some hydrogen bromide is there from the beginning. @fig:whl-opening shows the five runs.
 
 ::: figure fig:whl-opening {fig=p4-10-opening-table-1907 width=1}
 The five runs of 1907. The upper bar of each pair is the product that was put in at the start. The lower bar is what the reaction made in 25 minutes. Data: [@bodenstein1907], Table 7.
@@ -34,7 +34,7 @@ After this chapter you can:
 ## Are you ready?
 
 1. Chlorine atoms turn methane into chloromethane. What makes this a chain reaction?
-2. A substance X is made at a constant speed, and it is used up at a rate of $k[\mathrm{X}]$. At which concentration does X stop to change?
+2. A substance X is made at a constant speed, and it is used up at a rate of $k[\mathrm{X}]$. At which concentration does X stop changing?
 3. An acid A has a rate law of order one half in A. You take four times as much A. How much faster is the reaction?
 
 The answers are these. In question 1 a chlorine atom is used up in one step and made again in the next, so the two steps repeat (@def:rad-chain-reaction in O1, Chapter 12). In question 2 it stops when as much goes as comes, at $[\mathrm{X}] = r_\mathrm{made}/k$. This is a *steady state*, and Chapter 6 has its story. In question 3 it is twice as fast, because $4^{1/2} = 2$ (@def:fas-order in P2). If question 1 was new to you, read @sec:rad-wheel first. If question 2 was hard, think of a bath with an open tap and an open drain: the water rises until as much runs out as runs in.

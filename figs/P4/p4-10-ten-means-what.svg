@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.72pt" height="180.07pt" viewBox="0 0 296.72 180.07">
 <!-- figure p4-10-ten-means-what from figs/P4/p4-10-ten-means-what.py, function ten; fig:whl-ten -->
-<metadata id="m3-figure">{"name": "p4-10-ten-means-what", "source": "figs/P4/p4-10-ten-means-what.py", "function": "ten", "labels": ["fig:whl-ten"], "sha256": "a47d1aca8723ddf98e454851b4c594d21426d63d7b709dd4b7e321c7b015ae33", "kind": "graph", "alt": "The part of the hydrogen atoms that goes on with bromine, in percent, against the hydrogen bromide for each bromine molecule from 0 to 30. It falls from 100 to 50 at ten to one, to 38 at sixteen to one, and to 25 at thirty to one. The rest goes back."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-ten-means-what", "source": "figs/P4/p4-10-ten-means-what.py", "function": "ten", "labels": ["fig:whl-ten"], "sha256": "bc645b95d23e25dbdec8d8158c071a9d9663e73bad908106ee7e4af43c0483ab", "kind": "graph", "alt": "The part of the hydrogen atoms that goes on with bromine, in percent, against the hydrogen bromide for each bromine molecule from 0 to 30. It falls from 100 to 50 at ten to one, to 38 at sixteen to one, and to 25 at thirty to one. The rest goes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

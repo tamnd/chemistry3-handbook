@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-10-problem-plastic-chain from figs/P4/p4-10-problem-plastic-chain.py, function plastic; fig:whl-problem-plastic-chain -->
-<metadata id="m3-figure">{"name": "p4-10-problem-plastic-chain", "source": "figs/P4/p4-10-problem-plastic-chain.py", "function": "plastic", "labels": ["fig:whl-problem-plastic-chain"], "sha256": "584955b4bd5e624b1b9b5651cc284b4e1f511a9a540395cd4232fc8411d5e49f", "kind": "mechanism", "alt": "Three rows. Start: the starter of two halves S opens into two radicals S. Turn: one half S with three balls M and a single electron takes up one more M, and the electron is at the new end. End: two chains with four balls each, end to end, join into one molecule."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-problem-plastic-chain", "source": "figs/P4/p4-10-problem-plastic-chain.py", "function": "plastic", "labels": ["fig:whl-problem-plastic-chain"], "sha256": "017502ad10705ae5c265d2d4a86ad46cd500aa79457b11e50af8ab069deedd85", "kind": "mechanism", "alt": "Three rows. Start: the starter of two halves S opens into two radicals S. Turn: one half S with three balls M and a single electron takes up one more M, and the electron is at the new end. End: two chains with four balls each, end to end, join into one molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

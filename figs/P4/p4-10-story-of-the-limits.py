@@ -4,7 +4,7 @@ from _p4_10 import BACK, FORWARD, FULL, GREY, HIDDEN, card, lines, page, tint
 
 from chb.figlib import figure
 
-STOPS = ((1.35, "18th century", GREY, ("phosphorus glows", "in air, and not", "in pure oxygen")),
+STOPS = ((1.35, "18th century", GREY, ("phosphorus", "glows in air, not", "in pure oxygen")),
          (4.0, "1923", HIDDEN, ("Christiansen and", "Kramers: one", "carrier gives two")),
          (6.7, "1926", BACK, ("Khariton, Valta:", "a sharp border.", "Bodenstein: it", "must be wrong")),
          (9.4, "then", BACK, ("Semenov and", "Hinshelwood: a", "second border at", "high pressure")),

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p4-10-tree-against-line from figs/P4/p4-10-tree-against-line.py, function tree; fig:whl-tree -->
-<metadata id="m3-figure">{"name": "p4-10-tree-against-line", "source": "figs/P4/p4-10-tree-against-line.py", "function": "tree", "labels": ["fig:whl-tree"], "sha256": "4fd88cfeaa8821032e50573d5c50ff78ffdadea24a6adc5e8ba69e1071e72a9b", "kind": "drawing", "alt": "Left, one carrier in each of five rows under each other. Right, a tree with 1, 2, 4, 8 and 16 carriers in the rows. In the middle stand the rounds from 0 to 4."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-tree-against-line", "source": "figs/P4/p4-10-tree-against-line.py", "function": "tree", "labels": ["fig:whl-tree"], "sha256": "1dd2a567ef0314cd01f2ebf284c6a9f1d76a6dce751f40b51ade9c596362aaf4", "kind": "drawing", "alt": "Left, one carrier in each of five rows under each other. Right, a tree with 1, 2, 4, 8 and 16 carriers in the rows. In the middle stand the rounds from 0 to 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

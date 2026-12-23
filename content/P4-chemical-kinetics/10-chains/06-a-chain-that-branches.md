@@ -23,11 +23,13 @@ But each carrier can also find its end. So it is a race. Do more carriers come f
 ## The race {#sec:whl-race}
 
 ::: law law:whl-growth (Growth of the carriers) {lean="none: a model with constant numbers"}
-Let $r_\mathrm{i}$ carriers come from starts in each unit of time, and let each carrier add $\varphi$ to the number in this time. Then
-$$ \frac{\mathrm{d}n}{\mathrm{d}t} = r_\mathrm{i} + \varphi n, \qquad n = \frac{r_\mathrm{i}}{\varphi}\left(e^{\varphi t} - 1\right). $$ {#eq:whl-growth}
+Let the starts give $\sigma$ (say *sigma*) carriers in each unit of time, and let each carrier add $\varphi$ to the number in this time. Then
+$$ \frac{\mathrm{d}n}{\mathrm{d}t} = \sigma + \varphi n, \qquad n = \frac{\sigma}{\varphi}\left(e^{\varphi t} - 1\right). $$ {#eq:whl-growth}
 :::
 
-One letter decides all. If $\varphi$ is negative, the exponential fades, and $n$ settles at $r_\mathrm{i}/|\varphi|$. This is the old steady state. If $\varphi$ is positive, there is no level at all. And the change from the first case to the second does not need much.
+Here $\sigma$ counts carriers and not starts: a start that gives two carriers counts as two.
+
+One letter decides all, and it is $\varphi$. If $\varphi$ is negative, the exponential fades, and $n$ settles at $\sigma/|\varphi|$. This is the old steady state. If $\varphi$ is positive, there is no level at all. And the change from the first case to the second does not need much.
 
 ::: example ex:whl-growth (Five differences)
 One carrier is born in each unit of time. How many are there after 10, 20 and 50 units?
@@ -38,7 +40,7 @@ One carrier is born in each unit of time. How many are there after 10, 20 and 50
 | −0.1 | 6.3 | 8.6 | 9.9 |
 | 0 | 10 | 20 | 50 |
 | 0.1 | 17 | 64 | 1474 |
-| 1 | 22,026 | 490 million | 5 × 10²¹ |
+| 1 | 22,025 | 490 million | 5 × 10²¹ |
 
 *Look at the second and the fourth line.* At time 10 they are 6 and 17, and you might take them for the same kind of thing. At time 50 one is at rest at 10, and the other has gone past a thousand and will never rest. Between them is a small change of $\varphi$ through zero.
 :::

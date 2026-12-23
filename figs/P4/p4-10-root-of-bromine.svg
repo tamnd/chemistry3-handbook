@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.44pt" height="176.47pt" viewBox="0 0 296.44 176.47">
 <!-- figure p4-10-root-of-bromine from figs/P4/p4-10-root-of-bromine.py, function root; fig:whl-root -->
-<metadata id="m3-figure">{"name": "p4-10-root-of-bromine", "source": "figs/P4/p4-10-root-of-bromine.py", "function": "root", "labels": ["fig:whl-root"], "sha256": "14e2369b981d1a743ffd25344ae7a55e7fc376e88a498e4a6e92dbb34f854d80", "kind": "graph", "alt": "The rate for each unit of hydrogen at the start of eight series, times 1000, against the square root of the bromine from 0 to 0.9. The eight points lie close to a straight line through zero with the slope 16.7."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-root-of-bromine", "source": "figs/P4/p4-10-root-of-bromine.py", "function": "root", "labels": ["fig:whl-root"], "sha256": "013b774f66b5e03f15c3236ba909d25ffc7d1d5aff2f28b575c2c794272e871e", "kind": "graph", "alt": "The rate for each unit of hydrogen at the start of eight series, times 1000, against the square root of the bromine from 0 to 0.9. The eight points lie close to a straight line through zero with the slope 16.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

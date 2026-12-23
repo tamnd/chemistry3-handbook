@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="122.47pt" viewBox="0 0 302.5 122.47">
 <!-- figure p4-10-light-starts-it from figs/P4/p4-10-light-starts-it.py, function light; fig:whl-light -->
-<metadata id="m3-figure">{"name": "p4-10-light-starts-it", "source": "figs/P4/p4-10-light-starts-it.py", "function": "light", "labels": ["fig:whl-light"], "sha256": "1ea63117cb174d606b9fd9be44021293261fb7212e0ff1c01f5ce1bfe1b3e087", "kind": "mechanism", "alt": "A wave of light comes from the left and meets a bromine molecule. Behind it two bromine atoms fly apart, one up and one down, and each has an electron without a partner."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-light-starts-it", "source": "figs/P4/p4-10-light-starts-it.py", "function": "light", "labels": ["fig:whl-light"], "sha256": "80f4330d3a6e24d235aa4f5df2db15065ab1d596a222a2647fc4652c5590f202", "kind": "mechanism", "alt": "A wave of light comes from the left and meets a bromine molecule. Behind it two bromine atoms fly apart, one up and one down, and each has an electron without a partner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

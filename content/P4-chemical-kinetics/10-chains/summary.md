@@ -26,7 +26,7 @@ A chain on one page. The start brings carriers, the turn makes the product, the 
 | $N_\mathrm{c} = r/r_\mathrm{i}$ | @eq:whl-chain-length | a steady state |
 | $r \propto \sqrt{I}$ | @eq:whl-root-light | light starts it, and two carriers make an end |
 | $t_\mathrm{wait} = [\mathrm{In}]_0/(2r_\mathrm{i})$ | @eq:whl-wait | two carriers for a start, one inhibitor for each carrier |
-| $n = \frac{r_\mathrm{i}}{\varphi}(e^{\varphi t} - 1)$ | @eq:whl-growth | $\varphi$ and $r_\mathrm{i}$ stay constant, so not for long |
+| $n = \frac{\sigma}{\varphi}(e^{\varphi t} - 1)$ | @eq:whl-growth | $\varphi$ and $\sigma$ stay constant, so not for long |
 
 The first line was found from measurements. The second to the fifth follow from a list of steps, and they are as good as the list. The last one is a model, and in a real gas its two numbers change while the reaction runs.
 
@@ -42,6 +42,7 @@ The first line was found from measurements. The second to the fifth follow from 
 | $r_\mathrm{i}$ | rate of the starts, mol/(L s) | @sec:turns-for-each-start |
 | $I$, $k_\mathrm{e}$ | light that is swallowed, mol/(L s), and the constant of the end | @sec:turns-for-each-start |
 | $t_\mathrm{wait}$ | waiting time, s | @sec:brakes |
+| $\sigma$ | carriers that the starts give in one unit of time | @sec:a-chain-that-branches |
 | $\varphi$ | branches minus ends for one carrier in one unit of time | @sec:a-chain-that-branches |
 | $\beta$, $\omega$, $\tau$ | branches, ends at the wall and ends with a partner in the model | @sec:a-chain-that-branches |
 
@@ -52,6 +53,6 @@ Answer them with the book closed, a day from now. If one does not come, go to th
 1. How can a product slow a reaction that does not run back? (@sec:the-wheel)
 2. Where does the root of the bromine come from, and where the sum under the line? (@sec:the-steady-state-solves-it)
 3. Four times the light: how much faster is the reaction, and how long are the chains? (@sec:turns-for-each-start)
-4. Why is a trace enough to hold a chain, and why does it stop to work all at once? (@sec:brakes)
+4. Why is a trace enough to hold a chain, and why does it stop working all at once? (@sec:brakes)
 5. Two chains have $\varphi$ = −0.1 and +0.1. When can you first tell them apart? (@sec:a-chain-that-branches)
 6. What do the numbers of 1907 prove, and what do they leave open? (@sec:the-tables-of-1907)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure p4-10-two-hidden-two-equations from figs/P4/p4-10-two-hidden-two-equations.py, function baths; fig:whl-pipes -->
-<metadata id="m3-figure">{"name": "p4-10-two-hidden-two-equations", "source": "figs/P4/p4-10-two-hidden-two-equations.py", "function": "baths", "labels": ["fig:whl-pipes"], "sha256": "c4ef064de006dd80f5421958f25171cf4eaf59ae38ceae9a100bc22cc171befe", "kind": "drawing", "alt": "Two baths. The upper one holds the hydrogen atoms: step 2 brings them, steps 3 and minus 2 take them away. The lower one holds the bromine atoms: the start brings two at a time and the end takes two at a time. Beside the lower bath a loop: the turn takes one bromine atom out and puts one back."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-two-hidden-two-equations", "source": "figs/P4/p4-10-two-hidden-two-equations.py", "function": "baths", "labels": ["fig:whl-pipes"], "sha256": "f5f568c833c5080e14b79cdefc5de68f66dd347d8fe60ed7cd6e4cc52688be4f", "kind": "drawing", "alt": "Two baths. The upper one holds the hydrogen atoms: step 2 brings them, steps 3 and minus 2 take them away. The lower one holds the bromine atoms: the start brings two at a time and the end takes two at a time. Beside the lower bath a loop: the turn takes one bromine atom out and puts one back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

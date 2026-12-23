@@ -75,7 +75,7 @@ Two series with their laws. Left, series 1 with little bromine: the dashed line 
 :::
 
 ::: pitfall pit:whl-table-that-fits-less (A table that fits less well)
-Put the five runs with bromide into the law. Take the $k$ that gives 0.1192 without bromide, and read the column of the paper as molecules. The law then gives 0.1016, 0.0966 and 0.0906 for the last three, and the paper has 0.1068, 0.0916 and 0.0806. Read as pairs it gives 0.0888, 0.0815 and 0.0736. *Neither reading fits.* The page does not say which one is meant, and it gives no temperature for these runs. So use this table for the direction only. If you had seen only the good series, you would think that the law is better than it is.
+Put the five runs of @fig:whl-opening into the law. Both gases start at 0.450 in the units of the paper, and the bromide of the last three is 0.920, 1.250 and 1.692. Take the $k$ that gives 0.1192 without bromide, and read the column of the paper as molecules. The law then gives 0.1016, 0.0966 and 0.0906 for the last three, and the paper has 0.1068, 0.0916 and 0.0806. Read as pairs it gives 0.0888, 0.0815 and 0.0736. *Neither reading fits.* The page does not say which one is meant, and it gives no temperature for these runs. So use this table for the direction only. If you had seen only the good series, you would think that the law is better than it is.
 :::
 
 There is one more place where the paper does not agree with itself. For series 14 one table prints 0.2250 for both gases and another prints 0.2400. With 0.2400 the constants of the paper come out as they are printed, and with 0.2250 they do not. So we took 0.2400. You can only find such a slip when somebody prints the readings and not only the result.

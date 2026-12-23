@@ -17,7 +17,7 @@ Three chains with one start each. The first makes 3 turns and the second 12. The
 
 ## Two hundred turns in the dark {#sec:whl-two-hundred}
 
-How long was the chain in Leipzig? The turns are easy. At the start of the first series the law gives $r$ = $\qty{3.9e-6}{mol/(L.s)}$. For the ends you must know how often two bromine atoms meet and *stay* together. Later measurements with light gave a hint: about one in a thousand of the collisions between bromine atoms ends with a molecule [@hinshelwood1929, page 86]. The others fly apart again, because no third partner was there to take the energy.
+How long was the chain in Leipzig? The turns are easy. At the start of the first series the law gives $r$ = $\qty{3.9e-6}{mol/(L.s)}$. For the ends you must know how often two bromine atoms meet and *stay* together. Later measurements with light gave a hint: about one in a thousand of the collisions between bromine atoms ends with a molecule [@hinshelwood1929, page 87]. The others fly apart again, because no third partner was there to take the energy.
 
 ::: estimate est:whl-two-hundred (From collisions to a length)
 Atoms of bromine at 301 °C, with a diameter of 0.37 nm, have $\qty{1.4e11}{L/(mol.s)}$ as the constant of their collisions with each other. (Chapter 7 shows how to get it. We chose the diameter from the size of the atom.) One in a thousand counts, so the ends have a rate of about

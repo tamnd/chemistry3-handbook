@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p4-10-fit-the-brake from figs/P4/p4-10-fit-the-brake.py, function fit; fig:whl-fit -->
-<metadata id="m3-figure">{"name": "p4-10-fit-the-brake", "source": "figs/P4/p4-10-fit-the-brake.py", "function": "fit", "labels": ["fig:whl-fit"], "sha256": "543c4b4babf6c35a8b12756cb911df92d0c533fa275843281660df0cdb7ce006", "kind": "graph", "alt": "The part x that has reacted against the time from 0 to 150 minutes. Eight measured points of series 1 lie on the full line of the law with the number 10. The dashed line without a brake runs above them, to 0.289. The dotted line with the number 2 runs below them, to about 0.22."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-fit-the-brake", "source": "figs/P4/p4-10-fit-the-brake.py", "function": "fit", "labels": ["fig:whl-fit"], "sha256": "49b462a33d5b8d613f48d77b15cbdf022e65a266f4311f9b75534392344f8ede", "kind": "graph", "alt": "The part x that has reacted against the time from 0 to 150 minutes. Eight measured points of series 1 lie on the full line of the law with the number 10. The dashed line without a brake runs above them, to 0.289. The dotted line with the number 2 runs below them, to about 0.22."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

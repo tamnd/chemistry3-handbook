@@ -4,14 +4,14 @@ title: Brakes
 
 A trace of the right substance can hold a chain still. A trace of the wrong one does nothing at all. What makes the difference?
 
-Look back at the list of 1907. The best brake there was not the product. It was iodine. Bodenstein and Lind added a little, and the reaction needed four to twelve times as long (@fig:whl-list). They could only write it down. With the wheel you can guess the reason. *Something must happen to the carriers.* Later Bodenstein and Müller found what: iodine and bromine make iodine bromide, $\ce{I2 + Br2 <=> 2IBr}$, and so there are fewer bromine atoms [@hinshelwood1929, page 85].
+Look back at the list of 1907. The best brake there was not the product. It was iodine. Bodenstein and Lind added a little, and the reaction needed four to twelve times as long (@fig:whl-list). They could only write it down. With the wheel you can guess the reason. *Something must happen to the carriers.* But to which one? Bodenstein and Müller first thought that iodine catches the hydrogen atoms. In 1926 Müller found another reason. Iodine and bromine make iodine bromide, $\ce{I2 + Br2 <=> 2IBr}$, and so there are fewer bromine atoms [@hinshelwood1929, page 88].
 
 There are two ways to hold a wheel. You can turn it back, like the hydrogen bromide. Or you can take the carrier away, and then the whole chain is gone. @fig:whl-takes shows the second way.
 
 ## Take the carrier {#sec:whl-take}
 
 ::: figure fig:whl-takes {fig=p4-10-brake-takes-the-carrier width=1}
-An antioxidant in oil. The carrier takes a hydrogen atom from it and becomes a molecule that does not go on with the chain. The antioxidant is now a radical, but a lazy one: it does not go on with the chain.
+An antioxidant in oil. The carrier takes a hydrogen atom from it and becomes a molecule, and that is no carrier any more. The antioxidant is now a radical, but a lazy one: it does not go on with the chain.
 :::
 
 ::: definition def:whl-inhibitor (Inhibitor) {lean="none: a definition, with nothing to prove"}
@@ -45,7 +45,7 @@ An invented chain in a solution has $r_\mathrm{i}$ = $\qty{1.0e-9}{mol/(L.s)}$. 
 
 *How large is this trace?* If there is 1 mol/L of the substance that reacts, it is one molecule in 280,000.
 
-*How slow is the wait?* We chose the same constant for "carrier meets inhibitor" as for "carrier meets carrier". At the start there are only 0.6 percent of the free number of carriers, and the reaction runs at 0.6 percent of its speed. When the inhibitor gets less, this goes up slowly, and then within a few minutes it goes up to the full speed.
+*How slow is the wait?* We chose the same constant for "carrier meets inhibitor" as for "carrier meets carrier", $\qty{1.0e7}{L/(mol.s)}$. At the start there are only 0.6 percent of the free number of carriers, and the reaction runs at 0.6 percent of its speed. When the inhibitor gets less, this goes up slowly, and then within a few minutes it goes up to the full speed.
 :::
 
 ::: figure fig:whl-waiting {fig=p4-10-waiting-time-counts width=0.8}

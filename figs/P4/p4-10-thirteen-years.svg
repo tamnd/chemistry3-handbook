@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.24pt" height="165.67pt" viewBox="0 0 367.24 165.67">
 <!-- figure p4-10-thirteen-years from figs/P4/p4-10-thirteen-years.py, function years; fig:whl-thirteen -->
-<metadata id="m3-figure">{"name": "p4-10-thirteen-years", "source": "figs/P4/p4-10-thirteen-years.py", "function": "years", "labels": ["fig:whl-thirteen"], "sha256": "feed8b6d4f9cc6233b9675b0425c731584d8e293e01eff535eeee2661c3c7366", "kind": "map", "alt": "A line of years. 1899, Bodenstein: iodine has a simple law. 1907, Bodenstein and Lind: a law with a brake. 1913, Bodenstein: chains, for light. 1919, Christiansen: the wheel. 1924, Bodenstein: the test with light. After a gap, 1956: the Nobel Prize for chains."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-thirteen-years", "source": "figs/P4/p4-10-thirteen-years.py", "function": "years", "labels": ["fig:whl-thirteen"], "sha256": "7ae34aa36e14aa1819edb679355464d6ff0db930b4c7dc9d6e6078b3bf038c08", "kind": "map", "alt": "A line of years. 1899, Bodenstein: iodine has a simple law. 1907, Bodenstein and Lind: a law with a brake. 1913, Bodenstein: chains, for light. 1919, Christiansen: the wheel. 1924, Bodenstein: the test with light. After a gap, 1956: the Nobel Prize for chains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

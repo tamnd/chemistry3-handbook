@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure p4-10-check-brake from figs/P4/p4-10-check-brake.py, function check; fig:whl-check-brake -->
-<metadata id="m3-figure">{"name": "p4-10-check-brake", "source": "figs/P4/p4-10-check-brake.py", "function": "check", "labels": ["fig:whl-check-brake"], "sha256": "858a9ae2b8a3d6710e82cb5fc5327b475b2cd4e0b9a3623711944a3dd7634da7", "kind": "graph", "alt": "Three graphs of product against time with the same dashed free run. A: nothing for four units of time, then a line as steep as the free one. B: slower from the start and flatter and flatter, without a wait. C: the line lies on the free run. All are invented."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-check-brake", "source": "figs/P4/p4-10-check-brake.py", "function": "check", "labels": ["fig:whl-check-brake"], "sha256": "52320b4dc4bb765ed1ec07f6e2861f5646c10fdb4a87e52b0d5ea32f223e0c96", "kind": "graph", "alt": "Three graphs of product against time with the same dashed free run. A: nothing for four units of time, then a line as steep as the free one. B: slower from the start and flatter and flatter, without a wait. C: the line lies on the free run. All are invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

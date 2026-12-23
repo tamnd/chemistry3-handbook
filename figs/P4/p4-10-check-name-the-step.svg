@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p4-10-check-name-the-step from figs/P4/p4-10-check-name-the-step.py, function name; fig:whl-check-name -->
-<metadata id="m3-figure">{"name": "p4-10-check-name-the-step", "source": "figs/P4/p4-10-check-name-the-step.py", "function": "name", "labels": ["fig:whl-check-name"], "sha256": "dc8738f7b4c03a18fb7d9564816110a418498491b26ebd17547af238f8c273ed", "kind": "mechanism", "alt": "Four invented steps. (a) A carrier R and a molecule X2 give RX and a carrier X. (b) Two carriers X and a partner M give X2 and M. (c) A carrier X and a molecule RX give X2 and a carrier R. (d) A molecule X2 and M give two carriers X and M."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-check-name-the-step", "source": "figs/P4/p4-10-check-name-the-step.py", "function": "name", "labels": ["fig:whl-check-name"], "sha256": "c9d5a4951f2e34a540776394b379189d90e024274c4418efd31a2d9f912e84fe", "kind": "mechanism", "alt": "Four invented steps. (a) A carrier R and a molecule X2 give RX and a carrier X. (b) Two carriers X and a partner M give X2 and M. (c) A carrier X and a molecule RX give X2 and a carrier R. (d) A molecule X2 and M give two carriers X and M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure p4-10-difference-dial from figs/P4/p4-10-difference-dial.py, function dial; fig:whl-dial -->
-<metadata id="m3-figure">{"name": "p4-10-difference-dial", "source": "figs/P4/p4-10-difference-dial.py", "function": "dial", "labels": ["fig:whl-dial"], "sha256": "3cbc3e4871a1364c2f9abe474ad0d7032a9b8a25345c36832ae61ab8b754c777", "kind": "drawing", "alt": "Three settings. Branches 1 and ends 2: the difference is minus 1 and the level is 1. Branches 1.9 and ends 2: the difference is minus 0.1 and the level is 10. Branches 2.1 and ends 2: the difference is 0.1 and there is no level."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-difference-dial", "source": "figs/P4/p4-10-difference-dial.py", "function": "dial", "labels": ["fig:whl-dial"], "sha256": "e49871b3436a317b1aa56cd7c7bf9172daf5237251925b604ba8ebbee765da1c", "kind": "drawing", "alt": "Three settings. Branches 1 and ends 2: the difference is minus 1 and the level is 1. Branches 1.9 and ends 2: the difference is minus 0.1 and the level is 10. Branches 2.1 and ends 2: the difference is 0.1 and there is no level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

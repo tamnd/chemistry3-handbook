@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.48pt" height="205.27pt" viewBox="0 0 298.48 205.27">
 <!-- figure p4-10-account-of-one-turn from figs/P4/p4-10-account-of-one-turn.py, function account; fig:whl-account -->
-<metadata id="m3-figure">{"name": "p4-10-account-of-one-turn", "source": "figs/P4/p4-10-account-of-one-turn.py", "function": "account", "labels": ["fig:whl-account"], "sha256": "52db4e6ebd4d39d35e271ee205418b853b603a2e108658ceb39a283957fd5520", "kind": "energy-profile", "alt": "Three levels of energy in kJ/mol. The start with a bromine atom, hydrogen and bromine is at 0. After the first step, with hydrogen bromide, a hydrogen atom and bromine, it is 69.8 higher, behind a small hill. After the second step, with two hydrogen bromide and a bromine atom, it is at minus 103.5. That is a fall of 173.3."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-account-of-one-turn", "source": "figs/P4/p4-10-account-of-one-turn.py", "function": "account", "labels": ["fig:whl-account"], "sha256": "ad0a593e42876c52afb2bad8cd1268a2d4ab999f26b32a44a77320ca13a0c269", "kind": "energy-profile", "alt": "Three levels of energy in kJ/mol. The start with a bromine atom, hydrogen and bromine is at 0. After the first step, with hydrogen bromide, a hydrogen atom and bromine, it is 69.8 higher, behind a small hill. After the second step, with two hydrogen bromide and a bromine atom, it is at minus 103.5. That is a fall of 173.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.81pt" height="169.27pt" viewBox="0 0 295.81 169.27">
 <!-- figure p4-10-check-order-half from figs/P4/p4-10-check-order-half.py, function half; fig:whl-check-half -->
-<metadata id="m3-figure">{"name": "p4-10-check-order-half", "source": "figs/P4/p4-10-check-order-half.py", "function": "half", "labels": ["fig:whl-check-half"], "sha256": "f5a48ad1064e924d0f7dbf9cb5752eb162077ac20014dd18febf992e117fcc60", "kind": "graph", "alt": "The rate against the concentration of an invented substance. Both axes go up in factors of two: the concentration 1, 2, 4, 8 and 16, the rate 1, 2 and 4. Five open rings lie on a straight line, and it ends at the concentration 16 and the rate 4."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-check-order-half", "source": "figs/P4/p4-10-check-order-half.py", "function": "half", "labels": ["fig:whl-check-half"], "sha256": "05a13d6efdbb1cab56f7aeb252f51efce5a6375f7d067ae1b57879f08bc37dc8", "kind": "graph", "alt": "The rate against the concentration of an invented substance. Both axes go up in factors of two: the concentration 1, 2, 4, 8 and 16, the rate 1, 2 and 4. Five open rings lie on a straight line, and it ends at the concentration 16 and the rate 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,17 +124,17 @@
 <use xlink:href="#glyph-1-3" x="45.763" y="22.401"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-7" x="151.772" y="118.503"/>
-<use xlink:href="#glyph-1-2" x="154.191" y="118.503"/>
-<use xlink:href="#glyph-1-8" x="159.03" y="118.503"/>
+<use xlink:href="#glyph-1-7" x="221.967" y="98.012"/>
+<use xlink:href="#glyph-1-2" x="224.387" y="98.012"/>
+<use xlink:href="#glyph-1-8" x="229.226" y="98.012"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-3" x="163.405" y="118.503"/>
-<use xlink:href="#glyph-1-2" x="167.395" y="118.503"/>
-<use xlink:href="#glyph-1-4" x="172.234" y="118.503"/>
-<use xlink:href="#glyph-1-3" x="175.056" y="118.503"/>
+<use xlink:href="#glyph-1-3" x="233.6" y="98.012"/>
+<use xlink:href="#glyph-1-2" x="237.591" y="98.012"/>
+<use xlink:href="#glyph-1-4" x="242.43" y="98.012"/>
+<use xlink:href="#glyph-1-3" x="245.251" y="98.012"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-9" x="179.1" y="118.503"/>
+<use xlink:href="#glyph-1-9" x="249.296" y="98.012"/>
 </g>
 </svg>

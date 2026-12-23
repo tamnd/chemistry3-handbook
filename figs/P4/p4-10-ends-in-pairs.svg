@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p4-10-ends-in-pairs from figs/P4/p4-10-ends-in-pairs.py, function pairs; fig:whl-pairs -->
-<metadata id="m3-figure">{"name": "p4-10-ends-in-pairs", "source": "figs/P4/p4-10-ends-in-pairs.py", "function": "pairs", "labels": ["fig:whl-pairs"], "sha256": "e2c75f1095004673e9478c50b5731ccc7266bc5d2a41ea1a15661a08460f64db", "kind": "particles", "alt": "Two boxes of the same size. The left one has 4 carriers and 6 lines between them. The right one has 8 carriers and 28 lines."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-ends-in-pairs", "source": "figs/P4/p4-10-ends-in-pairs.py", "function": "pairs", "labels": ["fig:whl-pairs"], "sha256": "7a7b2458d7391771372281c3b91ab141aee9aa8e335f1eed4d276eaa4f7bff44", "kind": "particles", "alt": "Two boxes of the same size. The left one has 4 carriers and 6 lines between them. The right one has 8 carriers and 28 lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

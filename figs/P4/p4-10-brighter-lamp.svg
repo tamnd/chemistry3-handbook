@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-10-brighter-lamp from figs/P4/p4-10-brighter-lamp.py, function lamp; fig:whl-lamp -->
-<metadata id="m3-figure">{"name": "p4-10-brighter-lamp", "source": "figs/P4/p4-10-brighter-lamp.py", "function": "lamp", "labels": ["fig:whl-lamp"], "sha256": "6dbe7c6f29e4cfc129fb1ca52b3e2e7d129037b2f32ec730d8c9cfc5ce418136", "kind": "graph", "alt": "Three groups of three bars. Lamp 1: starts 1, carriers 1, chain length 1. Lamp 4 times as bright: starts 4, carriers 2, chain length one half. Lamp 16 times as bright: starts 16, carriers 4, chain length one quarter."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-brighter-lamp", "source": "figs/P4/p4-10-brighter-lamp.py", "function": "lamp", "labels": ["fig:whl-lamp"], "sha256": "d536b17641b3004ee66b14f30dafcd10b8a38cf65eb7c5ea912765b0e9d73401", "kind": "graph", "alt": "Three groups of three bars. Lamp 1: starts 1, carriers 1, chain length 1. Lamp 4 times as bright: starts 4, carriers 2, chain length one half. Lamp 16 times as bright: starts 16, carriers 4, chain length one quarter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

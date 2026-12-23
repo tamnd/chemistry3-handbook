@@ -77,7 +77,7 @@ The number of carriers goes with the root of the light, $\sqrt{9} = 3$, and the 
 :::
 
 ::: solution exr:whl-length-from-rates
-The turns are $6.0 \times 10^{-7}/2 = 3.0 \times 10^{-7}$ mol/(L s), because one turn makes two P. The starts are $2.0 \times 10^{-9}$. So $N_\mathrm{c} = 150$. A start gives two carriers, and each makes 75 turns. Who forgets the 2 of the product gets 300.
+The turns are $6.0 \times 10^{-7}/2 = 3.0 \times 10^{-7}$ mol/(L s), because one turn makes two P. The starts are $2.0 \times 10^{-9}$. So $N_\mathrm{c} = 150$. A start gives two carriers, and each makes 75 turns. If you forget the 2 of the product, you get 300.
 :::
 
 ::: answer exr:whl-start-and-end
@@ -119,7 +119,7 @@ $r = \frac{2k_1k_2}{k_\mathrm{w}}\,\frac{[\mathrm{M}][\mathrm{H_2}][\mathrm{Br_2
 :::
 
 ::: solution exr:whl-one-at-the-wall
-Lines 1 and 2 of @der:whl-1907 stay, and so does the brake. Line 3 is new: $2k_1[\mathrm{Br_2}][\mathrm{M}] = k_\mathrm{w}[\mathrm{Br}]$. So $[\mathrm{Br}] = 2k_1[\mathrm{Br_2}][\mathrm{M}]/k_\mathrm{w}$, and the law of the answer follows. *As a graph:* the old law gives a bent line, and four times the bromine gives twice the rate. The new law gives a straight line for the same M, and four times gives four times. *As a box:* with 4 and 8 carriers the ends at the wall double. The ends in pairs go from 6 to 28 possible pairs. *Against the proposal* speak three things of 1907. The order at the start is 0.49 and not 1. A foreign gas, which is an M, did nothing, and here it would make the reaction faster. More glass did nothing, and here it would make it slower.
+Lines 1 and 2 of @der:whl-1907 stay, and so does the brake. Line 3 is new: $2k_1[\mathrm{Br_2}][\mathrm{M}] = k_\mathrm{w}[\mathrm{Br}]$. So $[\mathrm{Br}] = 2k_1[\mathrm{Br_2}][\mathrm{M}]/k_\mathrm{w}$, and the law of the answer follows. *As a graph:* the old law gives a bent line, and four times the bromine gives twice the rate. The new law gives a straight line for the same M, and four times gives four times. *As a box:* with 4 and 8 carriers the ends at the wall double. The ends in pairs go from 6 to 28 possible pairs. *Against the proposal* speak three things of 1907. The order at the start is 0.49 and not 1. A foreign gas, which is an M, did nothing, and here it would make the reaction faster. More glass did nothing, and here it would make it slower. *One thing is missing in the proposal.* A wall that joins atoms to pairs also splits pairs into atoms. In the dark the two balance, and then the wall does not change $[\mathrm{Br}]$ at all. So the new law needs starts from outside, for example from light.
 :::
 
 ::: answer exr:whl-which-is-dead
@@ -181,7 +181,7 @@ After about 5 units of time. A million carriers are there after 115, 61 and 14 u
 :::
 
 ::: solution exr:whl-just-wins
-With the series for $e^{\varphi t}$ you get $n = r_\mathrm{i}t\,(1 + \varphi t/2 + \ldots)$. For $\varphi \to 0$ only $r_\mathrm{i}t$ is left: neither a level nor an exponential, but a straight line. The first correction is $\varphi t/2$. The two numbers for +0.01 and −0.01 differ by the part $\varphi t = 0.01t$, and this is 5 percent at $t$ = 5. There are 5.13 and 4.88 carriers then. At $t$ = 100 there are 172 and 63. *A million:* $t = \ln(1 + 10^6\varphi)/\varphi$, which gives 115, 61 and 13.8. Twice the $\varphi$ is nearly half the time. The number by itself warns badly, because a high level a little below the border can be larger than a young runaway. The change warns better: in a chain that settles the growth gets slower with time, and in a runaway it gets faster.
+With the series for $e^{\varphi t}$ you get $n = \sigma t\,(1 + \varphi t/2 + \ldots)$. For $\varphi \to 0$ only $\sigma t$ is left: neither a level nor an exponential, but a straight line. The first correction is $\varphi t/2$. The two numbers for +0.01 and −0.01 differ by the part $\varphi t = 0.01t$, and this is 5 percent at $t$ = 5. There are 5.13 and 4.88 carriers then. At $t$ = 100 there are 172 and 63. *A million:* $t = \ln(1 + 10^6\varphi)/\varphi$, which gives 115, 61 and 13.8. Twice the $\varphi$ is nearly half the time. The number by itself warns badly, because a high level a little below the border can be larger than a young runaway. The change warns better: in a chain that settles the growth gets slower with time, and in a runaway it gets faster.
 :::
 
 ::: hint exr:whl-critical-line
@@ -205,5 +205,5 @@ The light. It changes the start and leaves the rest, so it separates the two hal
 :::
 
 ::: solution exr:whl-next-in-1907
-There is more than one good answer. *More foreign gases:* the columns are the gas and $x$ after the same time. Three of them had done nothing already, so another "nothing" teaches little. *Much more bromide:* the columns are the bromide, the bromine and the rate. If the rate goes on falling like one over the bromide, the sum under the line is right far away from where it was found. If it stops to fall, there is a way past the brake. This tests the law and not the steps. *Light:* the columns are the light, the gases and the rate. If the brake stays the same and only the upper half changes, the start and the brake are two separate things. Every idea in which the bromide spoils the *start* is dead then. If the brake changes too, the wheel is in trouble. Bodenstein and Lütkemeyer made such a table in 1924 (@sec:whl-the-test). *Choose the table that can hurt your own idea.*
+There is more than one good answer. *More foreign gases:* the columns are the gas and $x$ after the same time. Three of them had done nothing already, so another "nothing" teaches little. *Much more bromide:* the columns are the bromide, the bromine and the rate. If the rate goes on falling like one over the bromide, the sum under the line is right far away from where it was found. If it stops falling, there is a way past the brake. This tests the law and not the steps. *Light:* the columns are the light, the gases and the rate. If the brake stays the same and only the upper half changes, the start and the brake are two separate things. Every idea in which the bromide spoils the *start* is dead then. If the brake changes too, the wheel is in trouble. Bodenstein and Lütkemeyer made such a table in 1924 (@sec:whl-the-test). *Choose the table that can hurt your own idea.*
 :::
