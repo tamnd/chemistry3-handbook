@@ -1,0 +1,11 @@
+# A methyl radical and oxygen each give one electron. The new particle is a radical too.
+id: oxygen-and-a-methyl-radical
+name: oxygen and a methyl radical
+states:
+  - smiles: "[CH3:1].[O:2][O:3]"
+    xy: {1: [0, 0], 2: [1.9, 0], 3: [3.0, 0]}
+    arrows:
+      - {from: 1, to: 1-2, electrons: 1}
+      - {from: 2, to: 1-2, electrons: 1}
+  - smiles: "[CH3:1][O:2][O:3]"
+    xy: {1: [0, 0], 2: [1.1, 0], 3: [2.2, 0]}

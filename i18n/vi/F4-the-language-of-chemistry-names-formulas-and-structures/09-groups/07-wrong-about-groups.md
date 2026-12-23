@@ -21,7 +21,7 @@ Bột thông cống có sodium hydroxide, và dung dịch của nó có tính ba
 
 Không, rượu vang chua, còn ethanol tinh khiết trong nước tinh khiết cho một dung dịch không có tính acid cũng không có tính base. @fig:grp-three-ohs cho thấy lí do. Trong sodium hydroxide, OH là một *ion*, $\ce{OH-}$, và trong nước nó bơi một mình. Chính ion ấy làm cho dung dịch có tính base. Trong ethanol, OH được một carbon giữ (@sec:grp-one-number), bằng một liên kết mà nước không phá được. Còn trong ethanoic acid, vẫn hai chữ ấy lại làm điều ngược hẳn. Ở đó, C=O bên cạnh giúp H rời đi, và dung dịch trở nên chua.
 
-Công thức của ethanol thường viết là $\ce{C2H5OH}$, và đứng cạnh $\ce{NaOH}$ trên bảng thì hai công thức trông như anh em. Các cái tên phân biệt chúng: hydr*oxide* cho ion, *hydroxy* hoặc *-ol* cho nhóm chức. (Các thầy cô có gặp chỗ nhầm này. Chúng tôi đã tìm một nghiên cứu có đếm nó và không thấy.)
+Công thức của ethanol thường viết là $\ce{C2H5OH}$, và đứng cạnh $\ce{NaOH}$ trên bảng thì hai công thức trông như anh em. Các cái tên phân biệt chúng: hydr*oxide* cho ion, *hydroxy* hoặc *-ol* cho nhóm chức. (Nhiều thầy cô đã gặp chỗ nhầm này. Chúng tôi đã tìm một nghiên cứu có đếm nó và không thấy.)
 :::
 
 ::: figure fig:grp-three-ohs {fig=f4-09-three-ohs width=1}
@@ -33,5 +33,5 @@ Trong danh sách thành phần trên một chai nước chanh có 2-hydroxypropa
 
 Từ dài là acid của quả chanh. Từ ngắn là một chất độc (@sec:grp-one-number). Một tên hệ thống dài ra theo số bộ phận mà người ta phải tả, và độ dài của nó chỉ nói có thế. Chính cơ thể bạn cũng đầy những tên dài. Đường trong máu bạn, khi viết ở dạng mạch hở, có một cái tên gồm 43 chữ và dấu: (2*R*,3*S*,4*R*,5*R*)-2,3,4,5,6-pentahydroxyhexanal.
 
-Một cuộc khảo sát ở Thụy Sĩ cho thấy những điều mà người ta liên tưởng đến khi nghe cụm từ "chất hoá học" phần lớn là xấu [@saleh2019]. (Chúng tôi chỉ đọc phần tóm tắt.) Bây giờ bạn ở vào một vị trí tốt hơn phần lớn những người được hỏi. Bạn có thể tách cái từ đáng sợ ấy ra, vẽ nó, và nhận ra một người quen cũ. Còn một chất có hại cho bạn hay không, và ở lượng nào, thì được ghi ở phần cảnh báo nguy hiểm của nhãn, chứ không bao giờ nằm ở đuôi của một cái tên.
+Một cuộc khảo sát ở Thuỵ Sĩ cho thấy những điều mà người ta liên tưởng đến khi nghe cụm từ "chất hoá học" phần lớn là xấu [@saleh2019]. (Chúng tôi chỉ đọc phần tóm tắt.) Bây giờ bạn ở vào một vị trí tốt hơn phần lớn những người được hỏi. Bạn có thể tách cái từ đáng sợ ấy ra, vẽ nó, và nhận ra một người quen cũ. Còn một chất có hại cho bạn hay không, và ở lượng nào, thì được ghi ở phần cảnh báo nguy hiểm của nhãn, chứ không bao giờ nằm ở đuôi của một cái tên.
 :::
