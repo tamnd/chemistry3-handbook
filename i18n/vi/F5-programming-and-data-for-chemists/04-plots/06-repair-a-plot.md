@@ -26,7 +26,7 @@ Hãy ghi lại điều bạn đoán trước khi bắt đầu: ______ lỗi.
 
 1. Lấy năm phút và một cây bút chì. Hãy viết mỗi lỗi của @fig:plt-bad trên một dòng riêng: cái gì sai, và vì nó người ta sẽ tin nhầm điều gì.
 2. Viết ra chữ cho cả hai trục, có đơn vị.
-3. Chọn cửa sổ. Những năm nào, và những con số nào? Có lí do gì để cần số không không?
+3. Chọn cửa sổ. Những năm nào, và những con số nào? Có lí do gì để cần số 0 không?
 4. Chọn vạch chia bằng @alg:plt-ticks, nhiều nhất 8 vạch cho mỗi trục.
 
 **Với máy tính.**

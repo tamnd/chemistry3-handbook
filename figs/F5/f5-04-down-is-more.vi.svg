@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure f5-04-down-is-more from figs/F5/f5-04-place.py, function down_is_more; fig:plt-down -->
-<metadata id="m3-figure">{"name": "f5-04-down-is-more", "source": "figs/F5/f5-04-place.py", "function": "down_is_more", "labels": ["fig:plt-down"], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "drawing", "sidecar": "8d68cef625d07ae257df6a46ca2e8463725e64cd94dd9e18085a0cdc16eb9062", "alt": "A sheet of 480 by 370 pixels with an axis on its left. On the outside the pixels are counted from 0 at the top to 370 at the bottom. On the axis the absorbance goes from 0 at the bottom, pixel 320, up to 0.25, pixel 20. The point 0.15 stands at pixel 140."}</metadata>
+<metadata id="m3-figure">{"name": "f5-04-down-is-more", "source": "figs/F5/f5-04-place.py", "function": "down_is_more", "labels": ["fig:plt-down"], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "drawing", "sidecar": "f15dbf69e02ad80dab3109b9b55266556b07e042ff95702733729e1884d9a01a", "alt": "A sheet of 480 by 370 pixels with an axis on its left. On the outside the pixels are counted from 0 at the top to 370 at the bottom. On the axis the absorbance goes from 0 at the bottom, pixel 320, up to 0.25, pixel 20. The point 0.15 stands at pixel 140."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

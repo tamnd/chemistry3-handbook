@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure f5-04-bank-to-45 from figs/F5/f5-04-place.py, function bank; fig:plt-shapes -->
-<metadata id="m3-figure">{"name": "f5-04-bank-to-45", "source": "figs/F5/f5-04-place.py", "function": "bank", "labels": ["fig:plt-shapes"], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "graph", "sidecar": "8d68cef625d07ae257df6a46ca2e8463725e64cd94dd9e18085a0cdc16eb9062", "alt": "The oxygen in the air at Mauna Loa, 35 yearly means from 1991 to 2025, in three frames with the same window. In a low and wide frame the points fall slowly, in a square frame they fall at about 45 degrees, and in a high and narrow frame they seem to fall off a cliff."}</metadata>
+<metadata id="m3-figure">{"name": "f5-04-bank-to-45", "source": "figs/F5/f5-04-place.py", "function": "bank", "labels": ["fig:plt-shapes"], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "graph", "sidecar": "f15dbf69e02ad80dab3109b9b55266556b07e042ff95702733729e1884d9a01a", "alt": "The oxygen in the air at Mauna Loa, 35 yearly means from 1991 to 2025, in three frames with the same window. In a low and wide frame the points fall slowly, in a square frame they fall at about 45 degrees, and in a high and narrow frame they seem to fall off a cliff."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure f5-04-plot-in-text from figs/F5/f5-04-place.py, function plot_in_text; fig:plt-in-text -->
-<metadata id="m3-figure">{"name": "f5-04-plot-in-text", "source": "figs/F5/f5-04-place.py", "function": "plot_in_text", "labels": ["fig:plt-in-text"], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "drawing", "sidecar": "8d68cef625d07ae257df6a46ca2e8463725e64cd94dd9e18085a0cdc16eb9062", "alt": "A sheet with twelve lines of text. Each line begins with a time from 5 to 60 seconds and a stroke. A star stands farther to the right when the absorbance is larger, so the stars run from the upper right to the lower left."}</metadata>
+<metadata id="m3-figure">{"name": "f5-04-plot-in-text", "source": "figs/F5/f5-04-place.py", "function": "plot_in_text", "labels": ["fig:plt-in-text"], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "drawing", "sidecar": "f15dbf69e02ad80dab3109b9b55266556b07e042ff95702733729e1884d9a01a", "alt": "A sheet with twelve lines of text. Each line begins with a time from 5 to 60 seconds and a stroke. A star stands farther to the right when the absorbance is larger, so the stars run from the upper right to the lower left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

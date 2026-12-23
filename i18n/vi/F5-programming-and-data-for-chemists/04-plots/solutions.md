@@ -160,17 +160,17 @@ Sáu giá trị của con sông vẽ thành điểm, ở đúng năm của chún
 :::
 
 ::: solution exr:plt-points-or-bars
-(a) Lượng chất có số không tự nhiên, và câu hỏi là gấp mấy lần. Cột bắt đầu từ số không cho thấy điều đó (@law:plt-bar-from-zero).
+(a) Với những lượng như thế, số 0 là chỗ bắt đầu tự nhiên, và câu hỏi là gấp mấy lần. Cột bắt đầu từ số không cho thấy điều đó (@law:plt-bar-from-zero).
 
 (b) Có tám số đo, vậy hãy vẽ tám điểm trong hai cột dọc, với trung bình là những vạch ngắn.
 
 (c) 3600 số đo nằm sát nhau đến mức trông như một đường. Ở đây một nét mảnh là công bằng, vì máy đã đọc từng giây và không có gì nấp giữa các điểm.
 
-(d) Câu hỏi là có phải *mỗi* mẫu đều tốt lên không. Hãy nối hai điểm của từng mẫu. Hai cột với hai trung bình sẽ giấu đi một mẫu đã xấu đi.
+(d) Câu hỏi là có phải mẫu *nào* cũng tốt lên không. Hãy nối hai điểm của từng mẫu. Hai cột với hai trung bình sẽ giấu đi một mẫu đã xấu đi.
 
 (e) Một con số là một câu, không phải một đồ thị.
 
-(f) Không ai nhìn được 2000 điểm riêng rẽ trong một cột dọc. Hãy chia khối lượng thành những bước nhỏ, và vẽ một cột cho số viên thuốc trong mỗi bước. Các cột này bắt đầu ở số không. Ở đây bạn thấy ngay có một đống hay hai đống.
+(f) Không ai nhìn được 2000 điểm riêng rẽ trong một cột dọc. Hãy chia khối lượng thành những bước nhỏ, và vẽ một cột cho số viên thuốc trong mỗi bước. Các cột này bắt đầu ở số không. Ở đây bạn thấy ngay có một đám hay hai đám.
 :::
 
 ::: answer exr:plt-text-plot
@@ -222,7 +222,7 @@ Với (a), hãy viết ra bốn khoảng cách đến trung bình, bình phươn
 
 (d) Ở một nhóm có hai chỗ có vòng tròn, chỗ nào cũng là hai vòng trùng nhau, ở 8,27 và 11,73. Ở nhóm kia, ba vòng nằm sát nhau dưới 10, và một vòng nằm cao hẳn lên trên. Cái cột bên cạnh cả hai nhóm dừng ở 10 và có một vạch từ 8 đến 12.
 
-(e) Bạn không biết có bao nhiêu đống, không biết có số đo nào nằm xa các số khác không, cũng không biết có bao nhiêu số đo. Theo (b), danh sách *nào* cũng đưa về được hai con số này. Vậy hai con số ấy không loại trừ được hình dạng nào cả.
+(e) Bạn không biết có bao nhiêu đám, không biết có số đo nào nằm xa các số khác không, cũng không biết có bao nhiêu số đo. Theo (b), danh sách *nào* cũng đưa về được hai con số này. Vậy hai con số ấy không loại trừ được hình dạng nào cả.
 :::
 
 ::: hint exr:plt-how-many-points

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure f5-04-letters-and-patterns from figs/F5/f5-04-colour.py, function patterns; fig:plt-patterns -->
-<metadata id="m3-figure">{"name": "f5-04-letters-and-patterns", "source": "figs/F5/f5-04-colour.py", "function": "patterns", "labels": ["fig:plt-patterns"], "sha256": "1554caceef245789cbb2c3c60cef5431c76de7b3c27dbbce142a5cc5dcf82516", "kind": "graph", "sidecar": "99ce9ab0b3ac130e5878446a6c64e535b8ba1e279207dc638d3cc92ee9d71010", "alt": "The same three curves twice. On the left a key in the corner names three colours. On the right each curve has its name at its end and a pattern of its own, solid, dashed and dotted, and there is no key."}</metadata>
+<metadata id="m3-figure">{"name": "f5-04-letters-and-patterns", "source": "figs/F5/f5-04-colour.py", "function": "patterns", "labels": ["fig:plt-patterns"], "sha256": "1554caceef245789cbb2c3c60cef5431c76de7b3c27dbbce142a5cc5dcf82516", "kind": "graph", "sidecar": "fa7c44e109474da55aec184a40886fd334cdc562c5196cc4d27358e2624e69b3", "alt": "The same three curves twice. On the left a key in the corner names three colours. On the right each curve has its name at its end and a pattern of its own, solid, dashed and dotted, and there is no key."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

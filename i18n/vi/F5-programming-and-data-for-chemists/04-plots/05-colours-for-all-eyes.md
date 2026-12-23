@@ -95,7 +95,7 @@ Quy tắc thì ngắn: nếu màu đứng thay cho những con số có thứ t�
 Mắt có ba loại tế bào để nhìn màu, gọi là *tế bào nón*. Ở một số người, một loại bị thiếu hoặc làm việc khác đi, và khi đó một số màu trông giống nhau. Khoảng 8 trong 100 người nam và 1 trong 200 người nữ có đôi mắt như thế [@crameri2020]. Trong một buổi giảng có năm mươi người nam thì chừng bốn người như vậy.
 
 ::: figure fig:plt-eyes {fig=f5-04-eyes-of-others width=1 interactive=eyes-of-others}
-Ba đường cong màu đỏ sẫm, xanh lục sẫm và xanh lam: như mắt thường thấy, như một đôi mắt không có tế bào nón nhạy với xanh lục sẽ thấy, và trong màu xám. Trên trang mạng, bạn chọn đôi mắt, và đổi sang màu đen, cam và xanh lam. Các màu được tính bằng một mô hình đã công bố [@machado2009].
+Ba đường cong màu đỏ sẫm, xanh lục sẫm và xanh lam: như mắt của đa số người thấy, như một đôi mắt không có tế bào nón nhạy với xanh lục sẽ thấy, và trong màu xám. Trên trang mạng, bạn chọn đôi mắt, và đổi sang màu đen, cam và xanh lam. Các màu được tính bằng một mô hình đã công bố [@machado2009].
 :::
 
 Ở hình giữa của @fig:plt-eyes, đỏ và xanh lục đã thành cùng một màu nâu. Người có đôi mắt như thế nghe "đường đỏ nằm trên đường xanh lục" mà không có gì để nhìn theo.
@@ -108,7 +108,7 @@ Ba đường cong màu đỏ sẫm, xanh lục sẫm và xanh lam: như mắt th
 
 Hình này là kết quả của phép tính, và chưa có ai có đôi mắt như vậy nhìn thử hình này giúp chúng tôi. Nếu bạn quen một người có đôi mắt như thế, hãy đưa hình cho người ấy xem và hỏi.
 
-## Nhiều hơn một màu {#sec:plt-patterns}
+## Không chỉ dựa vào màu {#sec:plt-patterns}
 
 Có một cách chắc hơn việc chọn màu tốt hơn: điều gì cũng nói hai lần.
 

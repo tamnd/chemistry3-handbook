@@ -25,7 +25,7 @@ readout:
 say:
   flat:
     en: "Now it looks as if almost nothing happened. The first number says that the absorbance still falls by {fall} %."
-    vi: "Giờ trông như hầu như chẳng có gì xảy ra. Số thứ nhất cho biết độ hấp thụ vẫn giảm {fall} %."
+    vi: "Giờ trông như thể chẳng có gì xảy ra. Số thứ nhất cho biết độ hấp thụ vẫn giảm {fall} %."
   middle:
     en: "The fall takes about half of the height. The eye sees a curve, and both ends can be read."
     vi: "Đường cong đi xuống chừng một nửa chiều cao. Mắt thấy được chỗ cong, và đọc được cả hai đầu."

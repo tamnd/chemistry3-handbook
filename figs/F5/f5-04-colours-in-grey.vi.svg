@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure f5-04-colours-in-grey from figs/F5/f5-04-colour.py, function in_grey; fig:plt-grey -->
-<metadata id="m3-figure">{"name": "f5-04-colours-in-grey", "source": "figs/F5/f5-04-colour.py", "function": "in_grey", "labels": ["fig:plt-grey"], "sha256": "1554caceef245789cbb2c3c60cef5431c76de7b3c27dbbce142a5cc5dcf82516", "kind": "graph", "sidecar": "99ce9ab0b3ac130e5878446a6c64e535b8ba1e279207dc638d3cc92ee9d71010", "alt": "Six colours in a row and below each one the grey of the same lightness. Yellow 97 is nearly white, full green 88 and full red 53 are light and middle, and dark red 40, dark green 46 and blue 39 are nearly the same grey."}</metadata>
+<metadata id="m3-figure">{"name": "f5-04-colours-in-grey", "source": "figs/F5/f5-04-colour.py", "function": "in_grey", "labels": ["fig:plt-grey"], "sha256": "1554caceef245789cbb2c3c60cef5431c76de7b3c27dbbce142a5cc5dcf82516", "kind": "graph", "sidecar": "fa7c44e109474da55aec184a40886fd334cdc562c5196cc4d27358e2624e69b3", "alt": "Six colours in a row and below each one the grey of the same lightness. Yellow 97 is nearly white, full green 88 and full red 53 are light and middle, and dark red 40, dark green 46 and blue 39 are nearly the same grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

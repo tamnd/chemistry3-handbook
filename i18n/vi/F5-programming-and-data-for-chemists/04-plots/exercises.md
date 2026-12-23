@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn làm được cả 15 bài với bút chì, thước kẻ và máy tính bỏ túi, không bài nào cần máy tính lớn. Các con số, công ty, bài báo và bạn bè đều được bịa ra cho những bài này, trừ oxygen trong @exr:plt-oxygen-two-ways.
+Bạn làm được cả 15 bài với bút chì, thước kẻ và máy tính bỏ túi, không bài nào cần mở máy tính. Các con số, công ty, bài báo và bạn bè đều được bịa ra cho những bài này, trừ oxygen trong @exr:plt-oxygen-two-ways.
 
 ## Những bước đầu tiên
 
@@ -39,7 +39,7 @@ Mười hai chiếc cốc được rót đầy từ cùng một chai phẩm màu
 
 (b) Hãy vẽ hai trong số các cốc, đúng như bạn thấy chúng trên bàn. Một cốc cho 0,140, cốc kia cho 0,160. Bằng mắt, bạn có phân biệt được chúng không?
 
-(c) Hãy vẽ một hộp nhỏ, cùng kích thước, lấy từ mỗi cốc trong hai cốc ấy, mỗi phân tử phẩm màu là một chấm. Cho cốc nhạt hơn 14 chấm.
+(c) Hãy vẽ một hộp nhỏ, cùng kích thước, lấy từ mỗi cốc trong hai cốc ấy, mỗi phân tử phẩm màu là một chấm. Hãy cho 14 chấm vào hộp của cốc nhạt hơn.
 
 (d) Hãy vẽ trung bình thành một điểm, với thanh cho biết các *cốc* khác nhau bao nhiêu. Viết chú thích.
 
