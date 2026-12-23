@@ -1,0 +1,11 @@
+key: nobelchemistry1999
+type: web
+title: "The Nobel Prize in Chemistry 1999: Press release"
+publisher: The Royal Swedish Academy of Sciences
+year: 1999
+url: https://www.nobelprize.org/prizes/chemistry/1999/press-release/
+accessed: 2026-12-23
+open: true
+note: What Ahmed Zewail saw with flashes of some tens of femtoseconds, and how a detour over mirrors makes the delay.
+uses:
+  P4/13: "The mirrors, the bond in ICN and the packet in sodium iodide, in Section 5."
