@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a2-01-burnt-sample from figs/A2/a2-01-burnt-sample.py, function burnt; fig:clu-burnt -->
-<metadata id="m3-figure">{"name": "a2-01-burnt-sample", "source": "figs/A2/a2-01-burnt-sample.py", "function": "burnt", "labels": ["fig:clu-burnt"], "sha256": "e45715eaac829ccaaa382a8bcd9262988e6a7ef4f918efef011a5dc631cb6705", "kind": "apparatus", "alt": "From left to right: 0.2904 g of the liquid burn in pure oxygen in a closed tube. The gas passes a first tube that keeps the water and becomes 0.2702 g heavier, and a second tube that keeps the carbon dioxide and becomes 0.6601 g heavier. Below: water gives H, carbon dioxide gives C, and O is the rest."}</metadata>
+<metadata id="m3-figure">{"name": "a2-01-burnt-sample", "source": "figs/A2/a2-01-burnt-sample.py", "function": "burnt", "labels": ["fig:clu-burnt"], "sha256": "537ca0d8bd78d01db22deedda6735101c321c02a3af5cc7d7eb2795c3470c46e", "kind": "apparatus", "alt": "From left to right: 0.2904 g of the liquid in a small boat burn in pure oxygen in a closed tube. The gas passes a first tube that keeps the water and becomes 0.2702 g heavier, and a second tube that keeps the carbon dioxide and becomes 0.6601 g heavier. Below: water gives H, carbon dioxide gives C, and O is the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,8 +124,9 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 109.59 -83.65 L 111.74 -83.37 L 113.76 -82.57 L 115.48 -81.27 L 116.79 -79.6 L 117.64 -77.64 L 117.92 -75.54 L 117.92 -51.28 L 117.64 -49.18 L 116.79 -47.23 L 115.48 -45.55 L 113.76 -44.25 L 111.74 -43.46 L 109.59 -43.17 L 29.25 -43.17 L 27.1 -43.46 L 25.09 -44.25 L 23.38 -45.55 L 22.05 -47.23 L 21.23 -49.18 L 20.95 -51.28 L 20.95 -75.54 L 21.23 -77.64 L 22.05 -79.6 L 23.38 -81.27 L 25.09 -82.57 L 27.1 -83.37 L 29.25 -83.65 Z M 109.59 -83.65 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
 </g>
-<path fill="#d3d5d9" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 48.64 -75.54 L 51.42 -66.64 L 84.67 -66.64 L 87.42 -75.54 Z M 48.64 -75.54 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
-<path fill="#f9c56d" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 58.34 -66.11 L 55.59 -58.03 L 66.64 -47.23 L 72.2 -53.97 L 79.12 -58.03 L 76.37 -66.11 Z M 58.34 -66.11 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
+<path fill="#d2dcf7" stroke-width="0.598" stroke="#1d4ed8" stroke-miterlimit="10" d="M 50.32 -71.52 L 88.56 -71.52 L 84.67 -78.26 L 54.2 -78.26 Z M 50.32 -71.52 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 48.64 -66.64 L 54.2 -78.26 L 84.67 -78.26 L 90.2 -66.64 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
+<path fill="#f9c56d" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 63.89 -68.8 L 59.73 -61.26 L 68.03 -48.56 L 73.59 -55.85 L 78.58 -62.05 L 74.98 -68.8 Z M 63.89 -68.8 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 4.31 -63.41 L 17.88 -63.41 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
 </g>

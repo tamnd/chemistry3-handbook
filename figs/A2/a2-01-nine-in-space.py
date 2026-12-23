@@ -11,7 +11,7 @@ from chb import molecule as mo
 from chb.figlib import FULL, figure, models, molecules
 
 H = 3.4
-TURN = {1: (140, 20), 2: (-40, -10), 3: (140, 0), 4: (-40, -20), 5: (0, -10), 6: (130, 0), 7: (150, 50), 8: (-140, -50), 9: (-160, -20)}   # no atom hides another one
+TURN = {1: (140, 20), 2: (-40, -10), 3: (140, 0), 4: (-40, -20), 5: (0, -10), 6: (130, 0), 7: (150, 50), 8: (140, 20), 9: (-160, -20)}   # no atom hides another one
 
 
 @figure("a2-01-nine-in-space", size=(FULL, H), aspect="auto", kind="molecule-3d",

@@ -8,6 +8,7 @@ This lab needs no liquid. Two bottles stand in it only on paper, and all numbers
 
 You know the two names now: propanone and propanal. Here are eight properties of each. With which of them could somebody tell one *labelled* liquid from the other? And which of them would still help if there were no names at all?
 
+<!-- chb:allow H004 the lab is on paper; water is here only a line of a table and nobody uses it -->
 ::: lab lab:clu-kitchen-table (Eight numbers for two liquids) {kind=activity materials=none}
 
 | Property | Propanone | Propanal |
@@ -15,7 +16,7 @@ You know the two names now: propanone and propanal. Here are eight properties of
 | 1. boiling point | 56.08 °C | 48 °C; 49 °C |
 | 2. melting point | −94.9 °C | −80 °C; −81 °C |
 | 3. density | 0.791 g/mL; 0.7845 g/mL (20 °C) | 0.805 g/mL (20 °C); 0.8657 g/mL (25 °C) |
-| 4. water | mixes in every ratio | 20 g in 100 mL; 306 g in 1 L; "mixes" |
+| 4. water | mixes in every ratio | 5 to 10 g in 100 mL; 20 g in 100 mL; 306 g in 1 L; "mixes" |
 | 5. refractive index | 1.3588 (20 °C) | 1.3646 (19 °C) |
 | 6. surface tension, 20 °C | 23.7 mN/m | 23.4 mN/m |
 | 7. heat of burning, liquid | 1789 kJ/mol | 1822.7 kJ/mol |

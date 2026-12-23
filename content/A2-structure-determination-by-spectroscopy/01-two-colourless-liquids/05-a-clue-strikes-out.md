@@ -23,7 +23,7 @@ Write the suspects across the top of a page, and one clue in each line. Then ask
 
 *Clue 2, infrared: a strong band at 1715 cm⁻¹* [@wikipediaacetonedata2026]. In Chapter 5 you will see that a C=O bond swings near this place, and that no other bond of our nine does. Only 1 and 2 have a C=O. Number 1 is struck out already, so number 2 is the only one that stays.
 
-*Clue 3, infrared: no wide band above 3100 cm⁻¹.* An OH would show itself there with a wide band. This clue strikes out 3, 4, 5 and 7. All of them are gone already, so it adds nothing new. But it could have said no, and it did not.
+*Clue 3, infrared: no strong and wide band above 3100 cm⁻¹.* The list has one weak band there, at 3414 cm⁻¹, and 78 percent of the light come through it. The OH of a liquid would take far more of the light, and over a wide range. This clue strikes out 3, 4, 5 and 7. All of them are gone already, so it adds nothing new. But it could have said no, and it did not.
 
 *Clue 4, proton: one line* at 2.16, and nothing else [@pubchemacetone2026]. All six hydrogen atoms are of one kind. Only number 2 is like this.
 

@@ -174,13 +174,13 @@ Silicon goes with carbon and phosphorus with nitrogen. $\ce{SF6}$ has $D = 0$ wi
 :::
 
 ::: answer exr:clu-growth
-A carbon atom more makes the list about three times as long, and an oxygen atom more about three or four times. $\ce{C5H10O}$ has 74 molecules. For $\ce{C10H20O}$ we estimate about 15 000, or about 85 hours of drawing.
+A carbon atom more makes the list about three times as long, and an oxygen atom more three to five times. $\ce{C5H10O}$ has 74 molecules. For $\ce{C10H20O}$ we estimate about 15,000, or about 85 hours of drawing.
 :::
 
 ::: hint exr:clu-growth
 1. Divide each number by the one above it, and each number on the right by its neighbour on the left. The factors are not the same, so write a range.
 2. The last factor for one more carbon atom was 2.9. Multiply once.
-3. Now multiply six times from $\ce{C4H8O}$ with a factor that does not change. It is an estimate: the true factor may drift, and nobody has counted here. A day has 86 400 seconds.
+3. Now multiply six times from $\ce{C4H8O}$ with a factor that does not change. It is an estimate: the true factor may drift, and nobody has counted here. A day has 86,400 seconds.
 4. You will not write all suspects. You need clues that build pieces, such as "a benzene ring with one arm", and not only clues that strike out. The later chapters collect them.
 :::
 

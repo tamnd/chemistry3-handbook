@@ -29,7 +29,7 @@ chbFigure("unsaturation-builder", (function () {
         out.push('<circle cx="' + t.f2(p[0]) + '" cy="' + p[1] + '" r="14" fill="' + (full ? ink : "none") + '" fill-opacity="0.15" stroke="' + ink + '" stroke-width="1.6"' + (full ? "" : ' stroke-dasharray="4 3"') + "/>");
         if (full) text(p[0], p[1] + 5, i < v.h ? "H" : "X", 14, ink);
       }
-      text(W / 2, 222, m.d < 0 ? (vi ? "quá nhiều H" : "too many H") : "D = " + (m.places - v.h - v.x) + "/2 = " + (vi ? String(m.d).replace(".", ",") : m.d), 16, m.say === "half" || m.say === "over" ? RED : null);
+      text(W / 2, 222, m.d < 0 ? (vi ? "quá nhiều H" : "too many H") + (v.x ? (vi ? " và X" : " and X") : "") : "D = " + (m.places - v.h - v.x) + "/2 = " + (vi ? String(m.d).replace(".", ",") : m.d), 16, m.say === "half" || m.say === "over" ? RED : null);
       return out.join("");
     },
   };

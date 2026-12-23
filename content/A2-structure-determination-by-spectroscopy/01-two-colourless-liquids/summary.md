@@ -20,7 +20,8 @@ The way of each case in this volume, from the percent to the verdict. The last a
 
 | You see | It may be | What helps |
 | --- | --- | --- |
-| a ratio such as 2.5 to 2.5 to 1 | the two hydrogens of water were forgotten, or the sample was wet | compute again, then dry the sample and burn it again |
+| a ratio such as 2.5 to 2.5 to 1 | the two hydrogens of water were forgotten | compute again |
+| a ratio such as 2.73 to 5.64 to 1 | the sample was wet, or an element was forgotten | dry the sample, burn it again, and ask for nitrogen |
 | $D$ is 3.5 | a slip, an ion, or an electron without a partner | look for a forgotten nitrogen first |
 | a list that never ends | the same molecules, turned round | write who is joined to whom, or give the names |
 | a list without a ring | $D$ was read as "double bonds" | say both words: rings and extra bonds |

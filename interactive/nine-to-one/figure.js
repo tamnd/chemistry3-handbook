@@ -51,8 +51,8 @@ chbFigure("nine-to-one", (function () {
         text(x + 13, y + 16, i + 1, 12, GREY);
         text(x + w / 2, y + 90, NAMES[i], 12, k ? GREY : null);
         for (var j = 0; j < k; j++) {
-          var a = x + w - 13 - 14 * j, b = y + 12;
-          out.push('<path d="M' + (a - 4) + " " + (b - 4) + "l8 8m0 -8l-8 8" + '" fill="none" stroke="' + CROSS + '" stroke-width="2.2" stroke-linecap="round"/>');
+          var a = x + w - 11 - 11 * j, b = y + 9;
+          out.push('<path d="M' + (a - 3) + " " + (b - 3) + "l6 6m0 -6l-6 6" + '" fill="none" stroke="' + CROSS + '" stroke-width="2" stroke-linecap="round"/>');
         }
       });
       return out.join("");

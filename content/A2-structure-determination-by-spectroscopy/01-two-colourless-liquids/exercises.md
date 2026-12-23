@@ -149,7 +149,7 @@ A program counted the molecules for some formulas with $D = 1$:
 You are asked to plan the cheapest set of questions that parts all seven suspects of $\ce{C4H10O}$ (@fig:clu-seven). You may ask: is there an OH? How many kinds of carbon atoms are there? How many $\ce{CH3}$ groups are there?
 
 1. Turn each drawing into a line of a table with three answers.
-2. A question with two answers makes two boxes. How many boxes do you get from each pair of questions? Which pair is out for this reason, before you look at any molecule?
+2. A question with two answers makes two boxes. How many boxes do you get from each pair of questions? Which pairs are out for this reason, before you look at any molecule?
 3. One pair has enough boxes. Show that it still does not part the seven.
 4. Do all three questions together do it?
 :::
