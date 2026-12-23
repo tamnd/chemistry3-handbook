@@ -22,7 +22,7 @@ title: Solutions
 1. Only the first one, 1-bromo-3-methoxypropane. Its oxygen atom is an ether and has no proton.
 2. 2-Bromoethanol: the reagent gets the proton of an OH group. 6-Bromohexan-2-one: the reagent joins a C=O group. 3-Bromopropanoic acid: the reagent gets the proton of the acid, for this is the fastest step.
 3. 6-Bromohexan-2-one. Its C=O group becomes an acetal, which has no proton on oxygen and no C=O.
-4. It is $10^{60 - 35} = 10^{25}$.
+4. It is $10^{56 - 35} = 10^{21}$.
 :::
 
 ::: answer chk:gri-which-group
@@ -109,13 +109,13 @@ For question 5 look at heptan-4-ol. It has H and two equal propyl groups. The tw
 :::
 
 ::: answer exr:gri-water-with-ammonia
-1. With ethanol about $10^{44}$, with ammonia $10^{25}$. 2. With water $10^{11}$, with ammonia $10^{-10}$. 3. No. 4. Ammonia. Water and ethanol destroy it.
+1. With ethanol about $10^{40}$, with ammonia $10^{21}$. 2. With water $10^{11}$, with ammonia $10^{-10}$. 3. No. 4. Ammonia. Water and ethanol destroy it.
 :::
 
 ::: solution exr:gri-water-with-ammonia
 Use @eq:gri-dry-glass with the acid that gives the proton in the place of water.
 
-1. $10^{60 - 15.93} = 10^{44}$ and $10^{60 - 35} = 10^{25}$.
+1. $10^{56 - 15.93} = 10^{40}$ and $10^{56 - 35} = 10^{21}$.
 2. $10^{25 - 14} = 10^{11}$ and $10^{25 - 35} = 10^{-10}$.
 3. A shift of 5 units makes the smallest of the large constants $10^{6}$, and this is still nearly complete. The last one becomes at most $10^{-5}$, and this is still nearly nothing.
 4. The liquid must be a weaker acid than ethyne. Ammonia is, with 35. An ether has no proton on oxygen, so it can hold the anion as well.

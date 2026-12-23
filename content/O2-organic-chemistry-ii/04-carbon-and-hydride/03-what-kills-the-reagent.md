@@ -17,15 +17,15 @@ You can compute the size of this with one line. O1 has a box for it: a proton go
 
 $$ K = \frac{K_\mathrm{a}(\ce{H2O})}{K_\mathrm{a}(\ce{RH})} = 10^{\,\mathrm{p}K_\mathrm{a}(\ce{RH}) - \mathrm{p}K_\mathrm{a}(\ce{H2O})}. $$ {#eq:gri-dry-glass}
 
-*Where it ends.* The reagent is not a free carbanion. The metal holds the pair in part, so the true constant is smaller. It would have to be smaller by more than forty powers of ten to change the answer.
+*Where it ends.* The reagent is not a free carbanion. The metal holds the pair in part, so the true constant is smaller. It would have to be smaller by about forty powers of ten to change the answer.
 :::
 
 ::: example ex:gri-water
-**A number with 46 zeros.** *Water has a p$K_\mathrm{a}$ of 14.00. For methane O1 gives about 60 (@sec:whe-orbital). How large is the constant of the methyl group with water?*
+**A number with 42 zeros.** *Water has a p$K_\mathrm{a}$ of 14.00, and methane one of about 56 [@wikipediacarbanion2026]. How large is the constant of the methyl group with water?*
 
-*Solution.* By @eq:gri-dry-glass it is $K = 10^{60 - 14} = 10^{46}$.
+*Solution.* By @eq:gri-dry-glass it is $K = 10^{56 - 14} = 10^{42}$.
 
-*How sure is this?* The 60 is an estimate, for nobody can measure such a weak acid in water. Another table gives about 56 in another solvent [@wikipediacarbanion2026]. Then the constant is $10^{42}$. The two differ by a factor of 10,000, and the answer is the same: at the end no reagent is left as long as there is water.
+*How sure is this?* The 56 is an estimate, for nobody can measure such a weak acid in water. Suppose that it is wrong by 4 units and should be 60. Then the constant is $10^{46}$. The two differ by a factor of 10,000, and the answer is the same: at the end no reagent is left as long as there is water.
 
 *Check.* One mole has $6 \times 10^{23}$ molecules. With a constant of this size, less than one molecule of a whole mole would stay. A number like this means "all of it", and nothing finer.
 :::

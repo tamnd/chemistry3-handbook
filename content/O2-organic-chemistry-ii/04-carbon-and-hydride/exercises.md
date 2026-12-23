@@ -59,7 +59,7 @@ For each change say whether a hydride brings it about, a proton, or neither. Cou
 :::
 
 ::: exercise exr:gri-water-with-ammonia {level=2 kind=computation}
-Treat the reagents as free anions, as in @der:gri-dry-glass. The p$K_\mathrm{a}$ values are: methane about 60, ethyne 25, ammonia 35, ethanol 15.93, water 14.00.
+Treat the reagents as free anions, as in @der:gri-dry-glass. The p$K_\mathrm{a}$ values are: methane about 56, ethyne 25, ammonia 35, ethanol 15.93, water 14.00.
 
 1. Compute the constants of $\ce{CH3-}$ with ethanol and with ammonia.
 2. Now take the anion of ethyne, $\ce{HC#C-}$. Compute its constants with water and with ammonia.

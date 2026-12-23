@@ -7,12 +7,12 @@ from _o2_numbers import PKA
 from chb.figlib import FULL, figure
 
 H = 3.2
-STEPS = ((60.0, r"\mathrm{CH_4}", "methane", "about 60", 0.0), (35.0, r"\mathrm{NH_3}", "ammonia", "35", 0.0), (19.3, r"\mathrm{(CH_3)_2C{=}O}", "acetone", "19.3", 0.35),
+STEPS = ((56.0, r"\mathrm{CH_4}", "methane", "about 56", 0.0), (35.0, r"\mathrm{NH_3}", "ammonia", "35", 0.0), (19.3, r"\mathrm{(CH_3)_2C{=}O}", "acetone", "19.3", 0.35),
          (15.93, r"\mathrm{C_2H_5OH}", "ethanol", "15.93", 0.0), (14.0, r"\mathrm{H_2O}", "water", "14.00", -0.38))
 
 
 @figure("o2-04-ladder-of-carbon-acids", size=(FULL, H), kind="graph",
-        alt="A ladder with an axis of pKa from 10 to 65. The steps are methane at about 60, ammonia at 35, acetone at 19.3, ethanol at 15.93 and water at 14.00. An arrow from the step of methane "
+        alt="A ladder with an axis of pKa from 10 to 65. The steps are methane at about 56, ammonia at 35, acetone at 19.3, ethanol at 15.93 and water at 14.00. An arrow from the step of methane "
             "leads down past all others with the words: takes a proton from each of them.")
 def ladder(c):
     page(c, FULL, H)
@@ -30,7 +30,7 @@ def ladder(c):
         c.label((5.75, y + shift), formula, pos="center", color=colour)
         say(c, 7.0, y + shift, name, pos="right")
         say(c, 9.95, y + shift, words, pos="left")
-    c.arrow((10.7, at(58)), (10.7, at(14)), color="#BE123C", width=1.6)
+    c.arrow((10.7, at(54)), (10.7, at(14)), color="#BE123C", width=1.6)
     say(c, 10.95, at(47), "its base takes", "mutedtext", "right")
     say(c, 10.95, at(47) - 0.45, "a proton from", "mutedtext", "right")
     say(c, 10.95, at(47) - 0.9, "each of them", "mutedtext", "right")
