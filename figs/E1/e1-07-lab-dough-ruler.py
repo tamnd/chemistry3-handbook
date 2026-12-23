@@ -6,8 +6,8 @@ from _e1_07 import CRUST, DOUGH, bubbles, page
 
 from chb.figlib import BACK, FILL, WIDE, figure, tint
 
-H = 2.75
-FIRST, NOW, FOOT, LEFT, RIGHT = 1.9, 4.3, 0.5, 3.2, 6.6               # cm on the page, 1 cm is 1 cm
+H = 2.35
+FIRST, NOW, FOOT, LEFT, RIGHT = 1.5, 3.9, 0.1, 3.2, 6.6               # cm on the page, 1 cm is 1 cm
 MARKS = (0.0, 0.3, 0.9, 1.7, 2.4)                                    # cm above the first mark, an example
 assert round(NOW - FIRST, 1) == MARKS[-1]
 
@@ -20,8 +20,8 @@ def lab_dough_ruler(c):
     top = [(LEFT + (RIGHT - LEFT) * t / 24, NOW + 0.75 * math.sin(math.pi * t / 24)) for t in range(25)]
     c.path([(LEFT, FOOT), (RIGHT, FOOT), *top[::-1]], closed=True, color=CRUST, width=0.8, fill=tint(DOUGH, 0.62), layer=BACK)
     bubbles(c, lambda p, q, r: LEFT + 0.5 + r < p < RIGHT - r - 0.05 and FOOT + r + 0.06 < q < NOW - r, (LEFT, FOOT, RIGHT, NOW), 60, (0.05, 0.15), 4, colour=CRUST)
-    c.path([(LEFT - 0.05, 6.7), (LEFT, 6.6), (LEFT, FOOT), (RIGHT, FOOT), (RIGHT, 6.6), (RIGHT + 0.05, 6.7)], width=1.3)
-    c.path([(LEFT + 0.05, FOOT + 0.1), (LEFT + 0.45, FOOT + 0.1), (LEFT + 0.45, 6.4), (LEFT + 0.05, 6.4)], closed=True, color="muted", width=0.5, fill="white", layer=FILL)
+    c.path([(LEFT - 0.05, 5.8), (LEFT, 5.7), (LEFT, FOOT), (RIGHT, FOOT), (RIGHT, 5.7), (RIGHT + 0.05, 5.8)], width=1.3)
+    c.path([(LEFT + 0.05, FOOT + 0.1), (LEFT + 0.45, FOOT + 0.1), (LEFT + 0.45, 5.6), (LEFT + 0.05, 5.6)], closed=True, color="muted", width=0.5, fill="white", layer=FILL)
     for m in MARKS:
         c.segment((LEFT + 0.05, FIRST + m), (LEFT + 0.45, FIRST + m), color="#BE123C", width=1.3)
     a, b = 1.9, 2.8
@@ -35,5 +35,5 @@ def lab_dough_ruler(c):
         c.text((7.2, FIRST + m), words, pos="right", gap=3, color="#BE123C")
     c.segment((4.9, NOW + 0.75), (7.2, NOW + 0.95), color="muted", width=0.7)
     c.text((7.2, NOW + 0.95), "the hill: not here", pos="right", gap=3, color="mutedtext")
-    c.text((7.2, 6.35), "no lid", pos="right", gap=3, color="mutedtext")
+    c.text((7.2, 5.6), "no lid", pos="right", gap=3, color="mutedtext")
     c.text((1.7, FIRST + 2.0), "cm", pos="left", gap=1)
