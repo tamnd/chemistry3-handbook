@@ -1,0 +1,78 @@
+# A1, chapter 13. The bones of the vitamin C in a tablet grow with the walk along the seven verbs. The still picture is figs/A1/a1-13-bones-of-a-result.py.
+inputs:
+  - key: verb
+    label: {en: "Verbs that you have passed", vi: "Số động từ đã đi qua"}
+    min: 0
+    max: 7
+    step: 1
+    start: 2
+  - key: left
+    label: {en: "A verb that you walk past without a look (0 = none)", vi: "Động từ mà bạn đi qua mà không nhìn (0 = không có)"}
+    min: 0
+    max: 7
+    step: 1
+    start: 0
+readout:
+  - key: large
+    label: {en: "Large bones", vi: "Số xương lớn"}
+    digits: 0
+  - key: small
+    label: {en: "Small bones", vi: "Số xương nhỏ"}
+    digits: 0
+  - key: none
+    label: {en: "Doubts without a number", vi: "Số điều nghi ngờ chưa có con số"}
+    digits: 0
+say:
+  start:
+    en: "Only the result stands here. Go to the first verb."
+    vi: "Ở đây mới chỉ có kết quả. Hãy đi đến động từ thứ nhất."
+  ask:
+    en: "Ask: another box can differ from this one. Nobody has a number for it yet."
+    vi: "Hỏi: một hộp khác có thể không giống hộp này. Chưa ai có con số cho điều đó."
+  sample:
+    en: "Sample: the tablets differ. This gives the first large bone, and no symbol of the equation shows it."
+    vi: "Lấy mẫu: các viên thuốc khác nhau. Đó là xương lớn đầu tiên, và không kí hiệu nào trong phương trình cho thấy nó."
+  prepare:
+    en: "Prepare: the flask and the pipette hang on the bone of the glass. A part of the vitamin may be lost, and this has no number yet."
+    vi: "Chuẩn bị: bình định mức và pipet gắn vào xương dụng cụ thủy tinh. Một phần vitamin có thể bị mất, và điều này chưa có con số."
+  separate:
+    en: "Separate: nothing is separated, so other substances may take iodine too. This has no number yet."
+    vi: "Tách: không có gì được tách ra, nên các chất khác cũng có thể lấy iodine. Điều này chưa có con số."
+  measure:
+    en: "Measure: the end point gets its bone, and glass and repeats get new small ones."
+    vi: "Đo: điểm cuối có xương của nó, còn dụng cụ thủy tinh và các lần lặp lại có thêm xương nhỏ."
+  compare:
+    en: "Compare: the iodine has its number from a chain of links, and each link is a small bone."
+    vi: "So sánh: con số của iodine đến từ một chuỗi mắt xích, và mỗi mắt xích là một xương nhỏ."
+  tell:
+    en: "Tell: with one rounding at the end, no bone is added. The drawing is complete."
+    vi: "Trả lời: nếu chỉ làm tròn một lần ở cuối thì không thêm xương nào. Hình vẽ đã đủ."
+  left:
+    en: "One verb had no look. The drawing seems complete all the same, and nothing in it tells you what is missing."
+    vi: "Có một động từ không được nhìn đến. Hình vẽ trông vẫn đầy đủ, và không có gì trong đó cho bạn biết điều gì còn thiếu."
+# The bones of each verb were counted a second time, as sets in a Python program, from the text of the section.
+checks:
+  - in: {verb: 0, left: 0}
+    out: {large: 0, small: 0, none: 0, say: start}
+  - in: {verb: 1, left: 0}
+    out: {large: 0, small: 0, none: 1, say: ask}
+  - in: {verb: 2, left: 0}
+    out: {large: 1, small: 1, none: 1, say: sample}
+  - in: {verb: 3, left: 0}
+    out: {large: 2, small: 3, none: 2, say: prepare}
+  - in: {verb: 4, left: 0}
+    out: {large: 2, small: 3, none: 3, say: separate}
+  - in: {verb: 5, left: 0}
+    out: {large: 3, small: 8, none: 3, say: measure}
+  - in: {verb: 6, left: 0}
+    out: {large: 4, small: 12, none: 3, say: compare}
+  - in: {verb: 7, left: 0}
+    out: {large: 4, small: 12, none: 3, say: tell}
+  - in: {verb: 7, left: 2}
+    out: {large: 4, small: 11, none: 3, say: left}
+  - in: {verb: 7, left: 3}
+    out: {large: 4, small: 10, none: 2, say: left}
+  - in: {verb: 7, left: 6}
+    out: {large: 3, small: 8, none: 3, say: left}
+  - in: {verb: 4, left: 6}
+    out: {large: 2, small: 3, none: 3, say: separate}
