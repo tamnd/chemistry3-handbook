@@ -33,7 +33,7 @@ The Technical Note prints its own values for these ions, and this folder does no
 
 ## The edition of 1982
 
-The chapter cites single values from that edition: D. D. Wagman and others, *The NBS Tables of Chemical Thermodynamic Properties*, Journal of Physical and Chemical Reference Data, volume 11, supplement 2. Its tables have a copyright notice, so no table of it is here. `fetch.py --check` compares the 28 ions that the chapter needs with the ones that it builds. They agree within 0.6 kJ/mol, with five exceptions: the ions of aluminium (0.8), Na2+ (1.0) and the iodide ion (2.5), which the edition of 1982 prints without a decimal.
+The chapter cites single values from that edition: D. D. Wagman and others, *The NBS Tables of Chemical Thermodynamic Properties*, Journal of Physical and Chemical Reference Data, volume 11, supplement 2. Its tables have a copyright notice, so no table of it is here. `fetch.py --check` compares the 28 ions that the chapter needs with the ones that it builds. They agree within 0.6 kJ/mol, with six exceptions: the three ions of aluminium (0.8), Ne+ (0.8), Na2+ (1.0) and the iodide ion (2.5). The edition of 1982 prints Ne+ and the iodide ion without a decimal.
 
 ## Uncertainty
 

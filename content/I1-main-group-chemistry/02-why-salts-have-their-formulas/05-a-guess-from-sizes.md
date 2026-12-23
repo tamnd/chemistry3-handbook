@@ -52,6 +52,8 @@ $$ E_\mathrm{latt} \approx 121380 \times \frac{3 \times 2}{283.8} \times \left(1
 The ladder of $\ce{CaCl2}$ has 2255. That it is so close is luck. For $\ce{MgCl2}$ the formula gives 2478, and the ladder 2524.
 :::
 
+For salt you now have more than one estimate, so keep them apart. Born and Landé gave 753, with $n = 8$ and the measured distance. The short formula gives 756 with the same measured 282.0 pm. With the sum of the two sizes, 279.0 pm, it gives 762. The ladder stands at 787, and no estimate comes closer than 3 percent.
+
 Now go back to the salt that is not there. In Section 2.2 its lattice was a loan. Ask the short formula instead how small $\ce{Na^2+}$ would have to be. To reach the 4711 kJ/mol that $\ce{NaCl2}$ needs, $r$ has to be 103 pm. But the chloride ion by itself has 180. Even an ion $\ce{Na^2+}$ without any size would not do. So the verdict stands without a loan.
 
 ## First the charge, then the size {#sec:cyc-charge-first}

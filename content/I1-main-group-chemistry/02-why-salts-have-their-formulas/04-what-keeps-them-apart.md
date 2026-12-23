@@ -53,7 +53,7 @@ What does the push do, all in all? It takes back one eighth, 108 kJ/mol. The pul
 
 ## How sudden is the push? {#sec:cyc-how-sudden}
 
-Where does the 8 come from? The question is how sudden the push is, and you can ask the crystal: press it. @fig:cyc-exponent-makes-the-wall shows two valleys with the same bottom, one for a soft push and one for a hard one. The harder the push, the steeper the wall on the left. A crystal in a steep valley gives way less under pressure.
+Where does the 8 come from? The question is how sudden the push is, and you can ask the crystal: press it. @fig:cyc-exponent-makes-the-wall shows three valleys with their bottom at the same distance, from a soft push to a hard one. The harder the push, the steeper the wall on the left. A crystal in a steep valley gives way less under pressure.
 
 ::: figure fig:cyc-exponent-makes-the-wall {fig=i1-02-exponent-makes-the-wall width=0.9}
 Three valleys for salt with the exponents 5, 8 and 12. All have their bottom at 282.0 pm. The larger the exponent, the deeper and the narrower the valley.
