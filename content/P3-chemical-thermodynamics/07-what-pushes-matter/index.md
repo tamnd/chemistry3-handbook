@@ -10,7 +10,7 @@ For more than a hundred years, governments had a problem with a drink. They want
 
 In Washington, Nathan Osborne, Elmer McKelvy and Henry Bearce made a new one. They dried alcohol until the last trace of water was gone, weighed it into water, and measured the density of 24 mixtures and pure liquids. In the end they could think of no reason for an error larger than 0.00004 g/mL [@osborne1913, page 428]. We will use their page in this chapter, with 101 rows, one for each percent.
 
-The table hides a small scandal. Take half a litre of water and half a litre of alcohol, both at 20 °C. The table gives the mass of each, 499.1 g and 394.7 g. It also gives the density of the mixture that they make, 0.92652 g/mL. Divide, and the volume is 965 mL. Not a litre. On paper, 35 mL are gone, as in @fig:pot-opening-three-cylinders.
+The table hides a small scandal. Think of half a litre of water and half a litre of alcohol, both at 20 °C. The table gives the mass of each, 499.1 g and 394.7 g. It also gives the density of the mixture that they make, 0.92652 g/mL. Divide, and the volume is 965 mL. Not a litre. On paper, 35 mL are gone, as in @fig:pot-opening-three-cylinders.
 
 Nothing was spilled, and nothing went into the air. The mass is still 893.8 g. So the litre did not lose matter, it lost room. Whose room was it? Was the alcohol squeezed, or the water, or both? The question sounds silly, because in the mixture nobody can point at the water and say "this part is yours". And yet it has an answer, with a number for each of the two.
 

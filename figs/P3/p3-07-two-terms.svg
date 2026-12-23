@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p3-07-two-terms from figs/P3/p3-07-two-terms.py, function two; fig:pot-two-terms -->
-<metadata id="m3-figure">{"name": "p3-07-two-terms", "source": "figs/P3/p3-07-two-terms.py", "function": "two", "labels": ["fig:pot-two-terms"], "sha256": "1f183b9034ef3c8a676b34e6f2d6029e81629d417382f2806fd9b892ec17ee64", "kind": "energy-profile", "alt": "Steps of an energy from the inside of a cell to the outside. From the level of sodium inside, a bar goes up by 6.4 kJ/mol for the concentration, 12 to 145 mmol/L. On it stands a bar of 6.8 for the voltage, 70 mV. The level outside is 13.2 kJ/mol higher."}</metadata>
+<metadata id="m3-figure">{"name": "p3-07-two-terms", "source": "figs/P3/p3-07-two-terms.py", "function": "two", "labels": ["fig:pot-two-terms"], "sha256": "e6d2541e6a15021b4a41b7d13eff98599718918279751842ba5da94060317bea", "kind": "energy-profile", "alt": "Steps of an energy from the inside of a cell to the outside. From the level of sodium inside, a bar goes up by 6.4 kJ/mol for the concentration, 12 to 145 mmol/L. On it stands a bar of 6.8 for the voltage, 70 mV. The level outside is 13.2 kJ/mol higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
