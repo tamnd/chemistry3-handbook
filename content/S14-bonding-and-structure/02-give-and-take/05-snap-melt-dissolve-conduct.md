@@ -87,7 +87,7 @@ In both crystals each ion has six neighbours. So we may compare one pair with on
 *Salt.* The charges are 1 and 1, and the distance is 282.0 pm.
 
 *Magnesium oxide.* The charges are 2 and 2, so the energy is $2 \times 2 = 4$ times as much at the same distance. The distance is only 210.7 pm [@swanson1953a], and this gives one more factor:
-$$ 4 \times \frac{282.0}{210.7} = 5.35. $$
+$$ 4 \times \frac{\qty{282.0}{}}{\qty{210.7}{}} = \qty{5.35}{}. $$
 The pull of one pair is worth 5.35 times as much energy. In salt it is 5.11 eV, and in magnesium oxide 27.3 eV.
 
 Most of it comes from the charges, and only a small part from the distance. The melting point on the scale that starts at absolute zero is 1074 K for salt and about 3100 K for magnesium oxide. It grows, but it does not grow 5.35 times. The rule foretells the order. It does not foretell the number.

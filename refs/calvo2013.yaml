@@ -1,0 +1,15 @@
+key: calvo2013
+type: article
+authors: [Florent Calvo, Elke Pahl, Michael Wormit, Peter Schwerdtfeger]
+title: "Evidence for Low-Temperature Melting of Mercury owing to Relativity"
+journal: Angewandte Chemie International Edition
+number: 29
+volume: 52
+year: 2013
+pages: 7583-7585
+doi: 10.1002/anie.201302742
+accessed: 2026-12-23
+open: false
+note: "Only the abstract was read, in an open catalogue of papers."
+uses:
+  I1/13: "Relativity takes 105 K off the calculated melting temperature."

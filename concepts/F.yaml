@@ -280,6 +280,7 @@
 - id: signal-word
   term:
     en: signal word
+    vi: từ cảnh báo
   forms:
     en: [signal words]
   home: F2/02-reading-the-label/02-words-and-numbers
@@ -287,6 +288,7 @@
 - id: hazard-statement
   term:
     en: hazard statement
+    vi: câu cảnh báo nguy cơ
   forms:
     en: [hazard statements]
   home: F2/02-reading-the-label/02-words-and-numbers
@@ -294,6 +296,7 @@
 - id: safety-data-sheet
   term:
     en: safety data sheet
+    vi: phiếu an toàn hoá chất
   forms:
     en: [safety data sheets]
   home: F2/02-reading-the-label/03-sixteen-sections
@@ -301,6 +304,7 @@
 - id: flammable-range
   term:
     en: flammable range
+    vi: khoảng bắt cháy
   forms:
     en: [flammable ranges]
   home: F2/02-reading-the-label/04-when-a-vapour-burns
@@ -308,6 +312,7 @@
 - id: flash-point
   term:
     en: flash point
+    vi: điểm chớp cháy
   forms:
     en: [flash points]
   home: F2/02-reading-the-label/04-when-a-vapour-burns
@@ -315,6 +320,7 @@
 - id: personal-protective-equipment
   term:
     en: personal protective equipment
+    vi: phương tiện bảo vệ cá nhân
   forms:
     en: [PPE]
   home: F2/03-eyes-hands-and-air/01-two-eyes
@@ -322,6 +328,7 @@
 - id: breakthrough-time
   term:
     en: breakthrough time
+    vi: thời gian thấm qua
   forms:
     en: [breakthrough times]
   home: F2/03-eyes-hands-and-air/02-what-a-glove-knows
@@ -329,6 +336,7 @@
 - id: fume-hood
   term:
     en: fume hood
+    vi: tủ hút
   forms:
     en: [fume hoods, hood, hoods]
   home: F2/03-eyes-hands-and-air/03-a-wall-of-air
@@ -336,6 +344,7 @@
 - id: air-change
   term:
     en: air change
+    vi: lần thay khí
   forms:
     en: [air changes]
   home: F2/03-eyes-hands-and-air/03-a-wall-of-air
@@ -343,6 +352,7 @@
 - id: hierarchy-of-controls
   term:
     en: hierarchy of controls
+    vi: thứ bậc các biện pháp kiểm soát
   forms:
     en: []
   home: F2/03-eyes-hands-and-air/04-the-ladder
@@ -414,6 +424,7 @@
     en: [dilutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
   prerequisites: [solution]
+  first_met: S15
 - id: standard-solution
   term:
     en: standard solution
@@ -663,6 +674,7 @@
     en: [mass fractions]
   home: F3/02-the-units-of-chemistry/03-how-much-is-in-it
   prerequisites: []
+  first_met: S15
 - id: histogram
   term:
     en: histogram
@@ -783,6 +795,7 @@
     en: [significant digit]
   home: F3/07-reporting/01-digits-follow-the-doubt
   prerequisites: []
+  first_met: S15
 - id: t-test
   term:
     en: t-test

@@ -30,10 +30,10 @@ readout:
 say:
   empty:
     en: "An empty pan. All the heat goes into the metal, and nothing stops the climb."
-    vi: "Chảo không. Toàn bộ nhiệt đi vào kim loại, và không có gì ngăn nhiệt độ tăng."
+    vi: "Chảo rỗng. Toàn bộ nhiệt đi vào kim loại, và không có gì ngăn nhiệt độ tăng."
   short:
     en: "An empty pan, and less than two minutes. Nobody walks away from a pan like this."
-    vi: "Chảo không, và chưa đến hai phút. Đừng rời khỏi một cái chảo như thế."
+    vi: "Chảo rỗng, và chưa đến hai phút. Đừng rời khỏi một cái chảo như thế."
   water:
     en: "The water holds the pan at 100 °C. When the last drop is gone, the climb goes on."
     vi: "Nước giữ chảo ở 100 °C. Khi giọt cuối cùng bay hơi hết, nhiệt độ lại tăng tiếp."
