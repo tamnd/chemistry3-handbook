@@ -1,0 +1,2 @@
+- Added: The frame of volume S14, Bonding and Structure: the notation and the quantities of the volume, 14 new concepts with their Vietnamese terms, and the first helpers for its figures.
+- Changed: The school volume where a reader first meets bond energy, dipole moments, electron groups, resonance, spread electrons, the weak forces, and σ and π bonds is S14.
