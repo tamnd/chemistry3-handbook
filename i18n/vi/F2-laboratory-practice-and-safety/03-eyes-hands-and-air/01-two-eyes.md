@@ -62,7 +62,7 @@ Một giờ bên bàn thí nghiệm, làm ví dụ. Các thanh ở trên là vi�
 
 Phần lớn mọi người nói "lúc đun ấm dung dịch". Trên @fig:eha-when-to-put-on, đó là một dấu trong năm dấu. Một dấu khác nằm ở lúc rửa dụng cụ, khi công việc tưởng như đã xong. Nước đang chảy, thuỷ tinh thì trơn, và không ai còn biết trong bình còn sót lại gì. Hai dấu hoàn toàn không thuộc về việc của bạn. Chúng thuộc về người bên cạnh, và người ấy không báo trước cho bạn.
 
-Vì thế, quy tắc này không có ngoại lệ nào để phải học. Kính đeo vào từ ở cửa, và tháo ra khi mọi người trong phòng đã làm xong. Kính đẩy lên trán thì chỉ bảo vệ được cái trán.
+Vì thế, quy tắc này không có ngoại lệ nào để phải học. Đeo kính ngay từ cửa, và chỉ tháo ra khi mọi người trong phòng đã làm xong. Kính đẩy lên trán thì chỉ bảo vệ được cái trán.
 
 ## Rồi từng phút đều đáng giá {#sec:eha-minutes}
 
