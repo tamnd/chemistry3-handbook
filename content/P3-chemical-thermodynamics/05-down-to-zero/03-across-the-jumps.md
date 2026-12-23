@@ -34,7 +34,7 @@ Look at the left end of the water. Its curve does not start at zero. It starts a
 
 ## Boiling costs nearly the same for all {#sec:low-trouton}
 
-There is a second surprise in the stairs. The step of boiling is 84 for butadiene. For argon it is 74, and for benzene 87. These substances look very different. Argon boils at 87 K, and benzene at 353 K. @fig:low-trouton has twelve liquids.
+There is a second surprise in the stairs. The step of boiling is 84 for butadiene. For argon it is 74, and for benzene 87. These substances look nothing alike. Argon boils at 87 K, and benzene at 353 K. @fig:low-trouton has twelve liquids.
 
 ::: figure fig:low-trouton {fig=p3-05-boiling-jumps-alike width=1}
 The jump of the entropy at the normal boiling point. Many liquids lie in a band from 72 to 87 J/(mol K). Computed from the heats and temperatures of [@webbook2026; @scott1945].
