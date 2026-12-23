@@ -7,6 +7,7 @@ One substance that helps itself gives one steep rise and then an end. For a swin
 ## One feeds on the other {#sec:osc-one-feeds}
 
 Take A as an endless meadow. X are rabbits that graze on it. Y are foxes that hunt the rabbits. Foxes die at their own pace. In formulas:
+<!-- chb:allow Q002 a scheme with letters: the last step turns one substance into another -->
 $$ \ce{A + X -> 2X}, \qquad \ce{X + Y -> 2Y}, \qquad \ce{Y -> P}. $$ {#eq:osc-lotka-steps}
 
 ::: figure fig:osc-two-equations {fig=p4-14-two-equations width=1}

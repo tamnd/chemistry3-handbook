@@ -4,7 +4,7 @@ title: With a teacher
 
 **For a school or university laboratory only.** This page tells what a class sees. It leaves out the liquids and their amounts, the times and the steps, and it is not enough to do the work. Nobody has done this demonstration for the book. The working instructions and the safety plan come from the laboratory.
 
-::: lab lab:osc-in-class (A liquid that swings) {kind=supervised}
+::: lab lab:osc-in-class (A liquid that swings) {kind=supervised data=bz-cell}
 
 **What it shows.** A reaction can go back and forth in its colour while it goes one way in its energy.
 
@@ -32,6 +32,7 @@ Waves in a dish, seen from above. The corners are places where two waves met.
 1. Write down the times of the sudden change, and take the differences.
 2. Do the rounds get longer or shorter?
 3. How far apart are the times of two watchers for the same change?
+4. No show today? Do the same with the record of @lab:osc-five-runs.
 
 :::
 

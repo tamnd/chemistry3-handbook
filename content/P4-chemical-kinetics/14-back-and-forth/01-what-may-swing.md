@@ -33,6 +33,7 @@ It does not. Take a day of walking down from a mountain hut. Your height above t
 In a mixture the way is the same. The Gibbs energy is the height. A hidden substance, present in small amounts, is the step to the left and right. While much fuel burns slowly, a trace of something else can rise and fall, as long as the total goes down.
 
 Is this only a nice picture? We should build a case and check it. Here are three steps, each with its reverse, so that a real state of rest exists:
+<!-- chb:allow Q002 a scheme with letters: the last step turns one substance into another -->
 $$ \ce{A + X <=> 2X}, \qquad \ce{X + Y <=> 2Y}, \qquad \ce{Y <=> P}. $$
 
 X makes more X from the fuel A. Y makes more Y from X. And Y turns into the product P. @sec:two-equations-of-lotka looks at this set closely. For now we let a program take it forward in small steps of time. It starts with 0.96 of A and 0.02 each of X and Y, and each step has an equilibrium constant of 1000.

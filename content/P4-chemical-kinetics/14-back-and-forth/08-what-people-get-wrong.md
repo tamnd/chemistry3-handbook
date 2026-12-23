@@ -7,7 +7,7 @@ Three sentences that you will hear when somebody shows this reaction. We found n
 ::: misconception mis:osc-through-equilibrium (It swings through its equilibrium)
 "The mixture swings about its equilibrium, like a pendulum, and settles there in the end."
 
-A pendulum has a mass that carries it through the lowest place. A mixture has none. In a closed vessel the Gibbs energy falls in each moment, so the mixture can never pass its state of rest and come back (@law:osc-no-crossing). In our model the hidden substance X swings between 0.01 and 0.02, and its balance lies at 0.000001. It swings *ten thousand times above* its balance.
+A pendulum has a mass that carries it through the lowest place. A mixture has none. In a closed vessel the Gibbs energy falls in each moment, so the mixture can never pass its state of rest and come back (@law:osc-no-crossing). In our model the hidden substance X swings between 0.01 and 0.02, and its balance lies at 0.000001. It swings *ten thousand times above* its balance (@sec:osc-read-again).
 
 **Where the idea comes from.** The word "back and forth", and the drawing of a double arrow.
 
@@ -31,7 +31,7 @@ The law speaks of the whole mixture and all its amounts, and never of one number
 ::: misconception mis:osc-for-ever (It runs for ever)
 "The rounds are all alike, so it can go on without end."
 
-The rounds look alike, and the gauge of the fuel does not. In the closed vessel of our model there is 83 percent left in round 2, 54 percent in round 5 and 26 percent in round 9. The rounds get slower, and then they die. The real record drifts too: its rounds change by a fifth in a quarter of an hour. Only a vessel that is fed goes on.
+The rounds look alike, and the gauge of the fuel does not. In the closed vessel of our model there is 83 percent left in round 2, 54 percent in round 5 and 26 percent in round 9. The rounds get slower, and then they die. The real record drifts too: its rounds change by a fifth in a quarter of an hour. Only a vessel that is fed goes on (@sec:osc-closed-and-open).
 
 **Where the idea comes from.** A film shows ten rounds, and the camera stops before the reaction does.
 

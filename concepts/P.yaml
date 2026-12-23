@@ -1327,7 +1327,7 @@
   term:
     en: autocatalysis
     vi: tự xúc tác
-  home: P4/14-back-and-forth
+  home: P4/14-back-and-forth/02-a-product-that-helps-itself
   prerequisites: [catalyst]
 - id: oscillating-reaction
   term:
@@ -1335,16 +1335,16 @@
     vi: phản ứng dao động
   forms:
     en: [oscillating reactions]
-  home: P4/14-back-and-forth
-  prerequisites: [autocatalysis, steady-state-approximation]
+  home: P4/14-back-and-forth/01-what-may-swing
+  prerequisites: [steady-state-approximation]
 - id: limit-cycle
   term:
     en: limit cycle
     vi: chu trình giới hạn
   forms:
     en: [limit cycles]
-  home: P4/14-back-and-forth
-  prerequisites: [oscillating-reaction]
+  home: P4/14-back-and-forth/04-a-loop-that-all-ways-reach
+  prerequisites: [autocatalysis, oscillating-reaction]
 
 # P7 Electrochemistry
 - id: nernst-equation
