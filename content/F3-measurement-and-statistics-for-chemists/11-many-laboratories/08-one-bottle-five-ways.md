@@ -54,9 +54,17 @@ One labelled bottle, five ways to find a volume, and one scale for all. The vess
 
 1. Dry your vessel, and look if the empty scale shows zero.
 2. Fill a volume of salt water in your own way, and find its mass with the scale. In the ways 1, 2 and 5 set the scale to zero with the dry cup on it, and pour the salt water into the cup. In the ways 3 and 4 weigh the vessel empty and full.
-3. Stand the large bottle in the bowl, and pour the used salt water back into it through the funnel. One litre is not enough for all fifteen measurements, and a drop that is lost does not change the density. Tap water does change it. So in way 3 let the small bottle drain well after the tap water, before the salt water goes in.
-4. Compute the density, mass divided by volume, with three digits after the point. In way 3 divide the mass of the salt water by the mass of the tap water, and multiply by 0.998 g/mL.
+3. Stand the large bottle in the bowl, and pour the used salt water back into it through the funnel. @fig:man-lab-round-of-the-water shows its round. One litre is not enough for all fifteen measurements, and a drop that is lost does not change the density. Tap water does change it. So in way 3 let the small bottle drain well after the tap water, before the salt water goes in.
+4. Compute the density, mass divided by volume, with three digits after the point. In way 3 divide the mass of the salt water by the mass of the tap water, and multiply by 0.998 g/mL (@fig:man-lab-way-three).
 5. Write the three results on your paper, and fold it. Show it to nobody before all five have finished.
+
+::: figure fig:man-lab-round-of-the-water {fig=f3-11-lab-round-of-the-water width=1}
+The round of the salt water in the ways 1, 2 and 5. In the ways 3 and 4 your vessel stands on the scale itself. Afterwards all salt water goes back into the bottle, and no tap water goes with it.
+:::
+
+::: figure fig:man-lab-way-three {fig=f3-11-lab-way-three width=1}
+The small bottle of way 3 on the scale: empty and dry, full to the brim with tap water, and full to the brim with salt water. Let it drain well before the salt water goes in. The 0.998 g/mL is the density of water at 20 °C.
+:::
 
 Every result counts, also one that you do not like. If something went wrong, write beside the number what it was.
 

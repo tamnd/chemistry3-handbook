@@ -148,7 +148,7 @@ Trong một ngày, giọt nước rơi $30\ \text{µm} \times 86\,400 = 2{,}6$ m
 :::
 
 ::: solution exr:ato-five-planes
-Các phần là $170/200 = 0{,}85$, $146/170 = 0{,}86$, $116/146 = 0{,}79$ và $100/116 = 0{,}86$. Chúng tản mát quanh 0,84. Từ mức thấp nhất lên mức cao nhất, số hạt còn một nửa, nên độ cao giảm nửa chừng 100 µm. Đường thẳng qua cả năm logarit có độ dốc $-0{,}00707$ cho mỗi micrômét, và $0{,}693/0{,}00707 = 98$ µm.
+Các phần là $170/200 = 0{,}85$, $146/170 = 0{,}86$, $116/146 = 0{,}79$ và $100/116 = 0{,}86$. Chúng phân tán quanh 0,84. Từ mức thấp nhất lên mức cao nhất, số hạt còn một nửa, nên độ cao giảm nửa chừng 100 µm. Đường thẳng qua cả năm logarit có độ dốc $-0{,}00707$ cho mỗi micrômét, và $0{,}693/0{,}00707 = 98$ µm.
 
 Nếu chỉ thể tích là quan trọng thì độ cao giảm nửa là $29{,}3 \times (0{,}212/0{,}14)^3 = 29{,}3 \times 3{,}47 = 102$ µm. Hai số khớp nhau trong vòng 4 phần trăm. Độ cao giảm nửa đi theo luỹ thừa bậc ba của bán kính, đúng như phải thế nếu cái quyết định là trọng lượng của hạt. Phép thử này chẳng cần đến giá trị nào của $N_\mathrm{A}$.
 

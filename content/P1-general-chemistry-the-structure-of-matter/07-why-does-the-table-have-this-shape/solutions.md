@@ -262,7 +262,7 @@ The table has $E(\mathrm{dd}) - E(\mathrm{ds}) = 0.60$ eV, so $J_\mathrm{dd} - J
 For the atom with three outer electrons:
 $$ E(\mathrm{dss}) = 2\Delta + J_\mathrm{ss} + 2J_\mathrm{ds}, \qquad E(\mathrm{dds}) = \Delta + J_\mathrm{dd} + 2J_\mathrm{ds}. $$
 The difference is
-$$ E(\mathrm{dss}) - E(\mathrm{dds}) = \Delta + (J_\mathrm{ss} - J_\mathrm{ds}) - (J_\mathrm{dd} - J_\mathrm{ds}) = 3.17 - 1.71 - 3.77 = -2.31\ \text{eV}. $$
+$$ E(\mathrm{dss}) - E(\mathrm{dds}) = \Delta + (J_\mathrm{ss} - J_\mathrm{ds}) - (J_\mathrm{dd} - J_\mathrm{ds}) = \qty{3.17}{} - \qty{1.71}{} - \qty{3.77}{} = \qty{-2.31}{eV}. $$
 It is negative. So the third electron goes into 4s, though one electron by itself would sit in 3d. This is the riddle of the table of scandium in @sec:per-iron-ions, and four numbers are enough to solve it.
 
 The measured difference is 1.43 eV and not 2.31. The model keeps each push and the price $\Delta$ the same in the ion and in the atom. But with one electron more, all outer clouds grow wider, and both the prices and the pushes become smaller. The levels belong to one atom with its own electrons. The model knows this in part, and it pays for the part that it leaves out.

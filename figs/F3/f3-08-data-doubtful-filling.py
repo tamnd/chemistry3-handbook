@@ -12,7 +12,7 @@ assert ODD == 2.31163 and list(ELECTRIC.values()) == [2.30956] and len(SUMMER) =
 REST = SUMMER + FROM_AIR + list(ELECTRIC.values())
 assert f"{mean(REST):.5f} {mean([*REST, ODD]):.5f}" == "2.31012 2.31023"
 assert f"{1000 * deviation(REST):.2f} {1000 * deviation([*REST, ODD]):.2f}" == "0.21 0.45" and f"{1000 * (ODD - mean(FROM_AIR)):.1f}" == "1.5"
-GROUPS = [("summer of 1892, copper", SUMMER, MADE), ("winter of 1893, iron", FROM_AIR, AIR), ("treated with electricity", list(ELECTRIC.values()), OTHER)]
+GROUPS = [("summer of 1892, copper", SUMMER, MADE), ("1893 and 1894, iron", FROM_AIR, AIR), ("treated with electricity", list(ELECTRIC.values()), OTHER)]
 
 
 @figure("f3-08-data-doubtful-filling", size=(FULL, 1.95), aspect="auto", kind="graph",
