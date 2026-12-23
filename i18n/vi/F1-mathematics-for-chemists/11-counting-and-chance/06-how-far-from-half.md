@@ -20,7 +20,7 @@ Bạn cần 20 đồng xu cùng loại, một cái cốc nhựa đựng vừa ch
 
 ::: safety {}
 
-- **Đồng xu có thể mắc trong họng trẻ nhỏ.** Vì vậy hãy làm bài này ở nơi không có trẻ dưới sáu tuổi trong phòng, và không ai cho đồng xu vào miệng. Nếu có người đã nuốt đồng xu, hãy gọi ngay số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
+- **Đồng xu có thể mắc trong họng trẻ nhỏ.** Vì vậy hãy làm bài này ở nơi không có trẻ dưới sáu tuổi trong phòng, và không ai cho đồng xu vào miệng. Nếu có người bị hóc hoặc đã nuốt đồng xu, hãy gọi ngay số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 - **Cái cốc:** hãy dùng cốc nhựa, không dùng cốc thuỷ tinh, vì đồng xu có thể làm vỡ thuỷ tinh.
 - **Tay:** đồng xu đã qua tay rất nhiều người. Làm xong hãy rửa tay, và không ăn ở bàn này.
 - **Mắt:** ở đây không cần kính bảo hộ, vì không có gì bắn hay văng ra được.
