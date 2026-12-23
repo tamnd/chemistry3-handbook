@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/exercises.md
-source_hash: 5185990e
+source_hash: d4d1941c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một sao là bước đầu tiên. Hai sao cần hai ý. Ba sao có thể mất cả một buổi tối, và bài nào cũng có gợi ý trong phần lời giải. Hãy đoán luỹ thừa của mười trước khi tính, và viết điều bạn đoán ra giấy. Với mọi chất khí, lấy 25 °C và \qty{1}{bar}. Nguyên tử khối có trong bảng của tập S15. Đây là những giá trị bạn hay cần. Nguyên tử nhẹ: H 1,008; C 12,011; N 14,007; O 15,999; Na 22,990; Cl 35,45. Kim loại: Fe 55,845; Cu 63,546; Ag 107,87; Au 196,97. Tất cả tính bằng u.
+Một sao là bước đầu tiên. Hai sao cần hai ý. Ba sao có thể mất cả một buổi tối, và bài nào cũng có gợi ý trong phần lời giải. Hãy đoán luỹ thừa của mười trước khi tính, và viết điều bạn đoán ra giấy. Với mọi chất khí, lấy 25 °C và \qty{1}{bar}. Nguyên tử khối có trong @sec:p1-tables. Đây là những giá trị bạn hay cần. Nguyên tử nhẹ: H 1,008; C 12,011; N 14,007; O 15,999; Na 22,990; Cl 35,45. Kim loại: Fe 55,845; Cu 63,546; Ag 107,87; Au 196,97. Tất cả tính bằng u.
 
 ## Những bước đầu tiên
 
@@ -106,8 +106,8 @@ Hãy dùng @eq:mol-battery để chỉ ra một sai sót làm gì với kết qu
 
 ::: exercise exr:mol-room-of-one {level=2 kind=derivation}
 Hãy tưởng tượng một chất rắn hoặc chất lỏng được cắt thành những khối lập phương nhỏ bằng nhau, mỗi phân tử một khối. Chứng tỏ rằng cạnh của một khối như thế là
-$$ a = \left(\frac{M}{\varrho\,N_\mathrm{A}}\right)^{1/3}, $$
-trong đó $\varrho$ là khối lượng riêng. Tính nó cho nước, với $\varrho = 0{,}997$ g/cm³, và cho sắt, với 7,87 g/cm³. Với chất khí, công thức trở thành gì, và bạn được bao nhiêu ở 25 °C và \qty{1}{bar}? Ba con số ấy cho bạn biết gì về hai trạng thái ấy của chất?
+$$ a = \left(\frac{M}{\rho\,N_\mathrm{A}}\right)^{1/3}, $$
+trong đó $\rho$ là khối lượng riêng. Tính nó cho nước, với $\rho = 0{,}997$ g/cm³, và cho sắt, với 7,87 g/cm³. Với chất khí, công thức trở thành gì, và bạn được bao nhiêu ở 25 °C và \qty{1}{bar}? Ba con số ấy cho bạn biết gì về hai trạng thái ấy của chất?
 :::
 
 ## Cho một buổi tối dài
