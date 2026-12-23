@@ -61,7 +61,7 @@ Does this ring a bell? The tables of heats put the zero of phosphorus at the whi
 
 ## What sits on a matchbox {#sec:pho-matchbox}
 
-::: figure fig:pho-matchbox {fig=i1-09-matchbox width=0.5}
+::: figure fig:pho-matchbox {fig=i1-09-matchbox width=0.35}
 The strip on the side of a box of safety matches, seen close. The red phosphorus is in this strip.
 :::
 
