@@ -45,12 +45,12 @@ say:
 # The checks come from the energies of the program of the data folder, in eV from two free atoms.
 checks:
   - in: {x: 0}
-    out: {ionic: 1, near: -3.484845, middle: -0.878387, far: 5.569892, say: first}
+    out: {ionic: 1, near: -3.4848446202, middle: -0.87838705126, far: 5.5698916473, say: first}
   - in: {x: 0.8}
-    out: {ionic: 0.2, near: -4.009858, middle: -2.14188, far: 0.407347, say: after}
+    out: {ionic: 0.2, near: -4.0098575701, middle: -2.1418800439, far: 0.40734707332, say: after}
   - in: {x: 0.74}
     out: {ionic: 0.26, say: best}
   - in: {x: 0.4}
     out: {ionic: 0.6, say: before}
   - in: {x: 1}
-    out: {ionic: 0, near: -3.753204, middle: -1.904269, far: -0.013872, say: second}
+    out: {ionic: 0, near: -3.7532044608, middle: -1.9042687439, far: -0.01387226093, say: second}

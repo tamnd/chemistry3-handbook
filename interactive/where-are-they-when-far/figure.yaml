@@ -31,12 +31,12 @@ say:
 # The checks come from data/Q1/h2-five-functions/extract/halves.csv, column atoms, and from its program.
 checks:
   - in: {d: 1.4}
-    out: {first: 50, second: 39.2365018, say: near}
+    out: {first: 50, second: 39.2365018437, say: near}
   - in: {d: 0.6}
-    out: {second: 47.8290411, say: near}
+    out: {second: 47.8290411169, say: near}
   - in: {d: 3}
-    out: {second: 15.8232286, say: between}
+    out: {second: 15.8232286136, say: between}
   - in: {d: 5}
-    out: {second: 2.77098671, say: far}
+    out: {second: 2.77098671437, say: far}
   - in: {d: 8}
-    out: {first: 50, second: 0.17275, say: far}
+    out: {first: 50, second: 0.17275000084, say: far}

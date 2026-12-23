@@ -2,9 +2,9 @@
 chbFigure("mix-by-hand", (function () {
   var W = 400, H = 240, FIRST = "#A21CAF", SECOND = "#15803D", MIXED = "#0E7490", HILL = "#1D4ED8", EV = 27.211386;
   // distance; energy areas of the covalent terms, between both kinds, and of the ionic terms; overlaps (one size for each distance)
-  var AT = [["near", 1.4, -5.3903418, -5.1329899, -5.0100141, 2.9102163, 2.6984682],
-            ["middle", 2.5, -3.4902098, -2.6687422, -2.930787, 2.3743237, 1.7304883],
-            ["far", 6, -2.3395547, -0.2284091, -1.4233946, 2.0044567, 0.1888222]];
+  var AT = [["near", 1.4, -5.39034182, -5.1329898846, -5.01001410036, 2.91021634808, 2.69846822933],
+            ["middle", 2.5, -3.49020975501, -2.66874223423, -2.93078703767, 2.37432370723, 1.73048827151],
+            ["far", 6, -2.33955471502, -0.228409092954, -1.42339457535, 2.0044567291, 0.188822225394]];
 
   function mix(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 80%, var(--ink, #1a1a1a))"'; }
   function text(x, y, s, anchor) { return '<text class="lab" x="' + x + '" y="' + y + '" text-anchor="' + (anchor || "middle") + '">' + s + "</text>"; }
