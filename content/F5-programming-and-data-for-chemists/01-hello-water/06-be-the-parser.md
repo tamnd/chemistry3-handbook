@@ -68,10 +68,10 @@ The table in the middle of strip 2. The lower saucer has Al 1, the upper one O 1
 @fig:hlo-lab-cards shows the table in the middle of a game, and @fig:hlo-lab-table shows how strip 2 goes, if every step names its rule.
 
 ::: figure fig:hlo-lab-table {fig=f5-01-lab-parser-table width=1}
-A filled table for $\ce{Al(OH)3}$. The third column has the number of the rule.
+A filled table for $\ce{Al(OH)3}$. The third column has the numbers of the rules.
 :::
 
-**What you should find.** The first four strips work. Strip 1 gives C 1 and O 2. Strip 2 gives Al 1, O 3, H 3. Strip 3 gives Mg 1, H 2, C 2, O 6. Strip 4 gives C 6, H 18, Si 2, O 1, and you need all three saucers for it. At strip 5 you are stuck at place 7, because no rule has a word about the dot. Strip 6 is different. A rule fits each of its characters. But when the strip is over, two saucers stand on the table and not one, and the last sentence of the rules is not true.
+**What you should find.** The first four strips work. Strip 1 gives C 1 and O 2. Strip 2 gives Al 1, O 3, H 3. Strip 3 gives Mg 1, H 2, C 2, O 6. Strip 4 gives C 6, H 18, Si 2, O 1, and you need all three saucers for it. At strip 5 you are stuck at place 7, because no rule has a word about the dot. Strip 6 is different. A rule fits each of its characters. But when the strip is over, two saucers stand on the table and not one, and at the end there should be one. That stands under the rules in @alg:hlo-parse, and not on your card.
 
 So a set of rules can fail in two ways. It meets something that it does not know, or it comes to its end and something is left over. A good program watches for both.
 
