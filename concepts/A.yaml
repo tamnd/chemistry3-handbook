@@ -114,6 +114,7 @@
     en: [equivalence points]
   home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration]
+  first_met: S15
 - id: end-point
   term:
     en: end point
@@ -332,7 +333,7 @@
     vi: ion phân tử
   forms:
     en: [molecular ions]
-  home: A2/02-missing-mass
+  home: A2/02-missing-mass/01-weigh-by-racing
   prerequisites: [mass-spectrum, radical]
 - id: base-peak
   term:
@@ -340,7 +341,7 @@
     vi: pic cơ sở
   forms:
     en: [base peaks]
-  home: A2/02-missing-mass
+  home: A2/02-missing-mass/02-read-the-sticks
   prerequisites: [mass-spectrum]
 - id: exact-mass
   term:
@@ -348,19 +349,19 @@
     vi: khối lượng chính xác
   forms:
     en: [exact masses]
-  home: A2/02-missing-mass
+  home: A2/02-missing-mass/03-four-decimals
   prerequisites: [isotope, molecular-ion]
 - id: mass-resolving-power
   term:
     en: resolving power of a mass spectrometer
     vi: năng suất phân giải khối
-  home: A2/02-missing-mass
+  home: A2/02-missing-mass/03-four-decimals
   prerequisites: [exact-mass]
 - id: nitrogen-rule
   term:
     en: nitrogen rule
     vi: quy tắc nitơ
-  home: A2/02-missing-mass
+  home: A2/02-missing-mass/05-odd-and-even
   prerequisites: [molecular-ion]
 - id: isotope-pattern
   term:
@@ -368,7 +369,7 @@
     vi: cụm pic đồng vị
   forms:
     en: [isotope patterns]
-  home: A2/03-twin-peaks
+  home: A2/03-twin-peaks/01-one-substance-two-weights
   prerequisites: [isotope-share, molecular-ion]
 - id: fragment-ion
   term:
@@ -376,7 +377,7 @@
     vi: ion mảnh
   forms:
     en: [fragment ions]
-  home: A2/04-broken-vase
+  home: A2/04-broken-vase/01-the-charge-stays-on-one-side
   prerequisites: [molecular-ion]
 - id: neutral-loss
   term:
@@ -384,7 +385,7 @@
     vi: phần trung hoà bị mất
   forms:
     en: [neutral losses]
-  home: A2/04-broken-vase
+  home: A2/04-broken-vase/02-the-weight-of-what-left
   prerequisites: [fragment-ion]
 - id: mclafferty-rearrangement
   term:
@@ -392,7 +393,7 @@
     vi: chuyển vị McLafferty
   forms:
     en: [McLafferty rearrangements]
-  home: A2/04-broken-vase
+  home: A2/04-broken-vase/04-a-hydrogen-that-jumps
   prerequisites: [fragment-ion]
 - id: infrared-spectrum
   term:

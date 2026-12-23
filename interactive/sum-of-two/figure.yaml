@@ -25,7 +25,7 @@ readout:
 say:
   same:
     en: "Same direction. This is the one angle at which the lengths add."
-    vi: "Cùng hướng. Đây là góc duy nhất mà hai độ dài cộng được với nhau."
+    vi: "Cùng hướng. Chỉ ở góc này, độ dài của tổng mới bằng hai độ dài cộng lại."
   shorter:
     en: "The sum is shorter than the two lengths together."
     vi: "Tổng ngắn hơn hai độ dài cộng lại."

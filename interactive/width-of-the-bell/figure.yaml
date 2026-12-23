@@ -1,0 +1,42 @@
+# Q1, chapter 7. One bell for hydrogen beside the right function, and its energy of motion, its pull and their sum against the
+# exponent, in hartree. The still picture is figs/Q1/q1-07-width-of-the-bell.py.
+inputs:
+  - key: g
+    label: {en: "Exponent of the bell, <var>g</var>, in 1/bohr²", vi: "Số mũ của hình chuông, <var>g</var>, theo 1/bohr²"}
+    min: 0.02
+    max: 1.5
+    step: 0.01
+    start: 0.6
+readout:
+  - key: motion
+    label: {en: "Energy of motion", vi: "Năng lượng chuyển động"}
+    unit: "Eh"
+    digits: 3
+  - key: pull
+    label: {en: "Energy of the pull", vi: "Năng lượng hút"}
+    unit: "Eh"
+    digits: 3
+  - key: sum
+    label: {en: "Sum", vi: "Tổng"}
+    unit: "Eh"
+    digits: 4
+say:
+  narrow:
+    en: "The bell is too narrow. Its motion costs more than the pull gives back."
+    vi: "Hình chuông quá hẹp. Chuyển động tốn nhiều hơn phần lực hút trả lại."
+  best:
+    en: "This is the best bell. Its sum is −0.424, and the right energy is −0.500."
+    vi: "Đây là hình chuông tốt nhất. Tổng là −0,424, còn năng lượng đúng là −0,500."
+  wide:
+    en: "The bell is too wide. The electron moves slowly, but it is far from the nucleus."
+    vi: "Hình chuông quá rộng. Electron chuyển động chậm, nhưng nó ở xa hạt nhân."
+# By hand: the motion is 3g/2 and the pull is -2 sqrt(2g/pi). At g = 0.6 they are 0.9 and -2 sqrt(0.38197) = -1.23608.
+# At g = 0.28 they are 0.42 and -2 sqrt(0.178254) = -0.84440. At g = 0.02 they are 0.03 and -2 sqrt(0.0127324) = -0.22568.
+# The checks have more digits than the sums by hand; a program found them by integration, apart from the figure.
+checks:
+  - in: {g: 0.6}
+    out: {motion: 0.9, pull: -1.23607744647, sum: -0.33607744647, say: narrow}
+  - in: {g: 0.28}
+    out: {motion: 0.42, pull: -0.84440164913, sum: -0.42440164913, say: best}
+  - in: {g: 0.02}
+    out: {motion: 0.03, pull: -0.22567583342, sum: -0.19567583342, say: wide}

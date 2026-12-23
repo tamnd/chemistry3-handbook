@@ -1,0 +1,14 @@
+key: gusten2019
+type: article
+authors: [R. Güsten, H. Wiesemeyer, D. Neufeld, K. M. Menten, U. U. Graf, K. Jacobs, B. Klein, O. Ricken, C. Risacher, J. Stutzki]
+title: "Astrophysical detection of the helium hydride ion HeH+"
+journal: Nature
+volume: 568
+year: 2019
+pages: 357-359
+doi: 10.1038/s41586-019-1090-x
+url: https://arxiv.org/abs/1904.09581
+open: true
+note: "The first sure sign of the ion outside the laboratory, from its line at 149.1 micrometres in the nebula NGC 7027. We read the abstract."
+uses:
+  Q1/13: "The ion in the sky, and the laboratory work of 1925."
