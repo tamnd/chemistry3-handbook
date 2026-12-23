@@ -1,0 +1,4 @@
+"readings in each group": "số đọc trong mỗi nhóm"
+"gap divided by $s$": "chênh lệch chia cho $s$"
+"the rule $16\\,(s/\\mathrm{gap})^2$": "$16\\,(s/\\text{chênh lệch})^2$"
+"A falling straight row of six dots. At a gap of a quarter of s it takes 253 readings in each group, at half of s 64, at three quarters 29, at one s 17, at one and a half 9 and at two s 6.": "Sáu chấm trên một đường thẳng đi xuống. Khi chênh lệch bằng một phần tư s thì cần 253 số đọc trong mỗi nhóm, bằng nửa s thì 64, bằng ba phần tư s thì 29, bằng một s thì 17, bằng một rưỡi s thì 9 và bằng hai s thì 6."
