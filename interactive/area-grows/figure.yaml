@@ -10,7 +10,7 @@ inputs:
     start: 170
 readout:
   - key: height
-    label: {en: "Height at the end, on the left", vi: "Chiều cao tại điểm cuối, hình trái"}
+    label: {en: "Height at the end, on the left", vi: "Độ cao ở điểm cuối, hình trái"}
     unit: "J/K"
     digits: 1
   - key: area
@@ -18,7 +18,7 @@ readout:
     unit: "J"
     digits: 0
   - key: slope
-    label: {en: "Slope of the curve on the right", vi: "Độ dốc của đường cong hình phải"}
+    label: {en: "Slope of the curve on the right", vi: "Độ dốc của đường cong, hình phải"}
     unit: "J/K"
     digits: 1
 say:
@@ -27,7 +27,7 @@ say:
     vi: "Ở đây đường cong bên trái còn thấp. Một bước sang phải thêm một dải thấp, và diện tích tăng chậm."
   middle:
     en: "Move the end and look at the two numbers in J/K. The height on the left is the slope on the right."
-    vi: "Hãy dời điểm cuối và xem hai số có đơn vị J/K. Chiều cao ở hình trái là độ dốc ở hình phải."
+    vi: "Hãy dời điểm cuối và xem hai con số có đơn vị J/K. Độ cao ở hình trái là độ dốc ở hình phải."
   end:
     en: "The curve on the left is high now. The same step adds a high strip, and the area grows fast."
     vi: "Bây giờ đường cong bên trái đã cao. Cùng một bước ấy thêm một dải cao, và diện tích tăng nhanh."

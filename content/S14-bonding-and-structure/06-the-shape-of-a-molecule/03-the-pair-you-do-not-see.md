@@ -60,6 +60,18 @@ Three atoms around one: *"That is always a flat triangle."* In a Turkish study s
 Both halves are needed. A written test for 243 students of grades 11 and 12 looked for wrong ideas about bonds, and the shape of molecules was one of its six topics [@peterson1989]. The cure is a short sentence: *all groups push, and all groups count.* @sec:shp-hide-the-pairs shows how to use it.
 :::
 
+## Measured without seeing {#sec:shp-measured-without-seeing}
+
+This chapter compares each forecast with a measured angle. How can you measure an angle in a thing that nobody can see? For molecules that fly free in a gas there are two ways. One reads from microwaves how the molecules turn. The other one sends fast electrons through the gas [@wikipediagaselectrondiffraction2026]. @fig:shp-rings-from-a-gas shows it.
+
+::: figure fig:shp-rings-from-a-gas {fig=s14-06-rings-from-a-gas width=1}
+Rings from a gas. The electrons cross a thin stream of sulfur dioxide in a box without air. A cold trap freezes the gas after its work. The stream and the molecules are drawn much too large.
+:::
+
+The nozzle has a hole of about 0.2 mm. The gas falls through the beam and freezes in the trap at −196 °C, so the box stays empty. Moving electrons behave like waves, and P1, Chapter 6, has the experiment that shows it. Each atom of a molecule sends out a small part of the wave, and these parts meet on the plate. In some directions they help each other, and there you find a ring.
+
+The molecules lie in all directions, so the rings do not show a shape. They tell you only how far the atoms are from each other, each pair of them. But this is enough! Take sulfur dioxide, $\ce{SO2}$. From S to each O it is 143 pm, and from O to O it is 247 pm. Draw a triangle with sides of 7.2 cm, 7.2 cm and 12.4 cm, where 1 cm stands for 20 pm. There is only one such triangle. Your protractor shows close to 120° at S, and the table says 119.5° [@nistgeometry2022].
+
 ## Where it misses {#sec:shp-where-it-misses}
 
 Methane has 109.5°, ammonia 106.7° and water 104.5° [@nistgeometry2022]. With each lone pair the angle gets a little smaller. Why?

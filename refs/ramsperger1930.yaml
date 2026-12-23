@@ -1,0 +1,14 @@
+key: ramsperger1930
+type: article
+authors: [Herman C. Ramsperger, Richard C. Tolman]
+title: "The Rate of Decomposition of Nitrogen Pentoxide at Very Low Pressures"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 16
+number: 1
+year: 1930
+pages: 6-13
+doi: 10.1073/pnas.16.1.6
+open: true
+note: "Seven runs of the decay of N2O5 at 40 degrees Celsius, from 6.3 down to 0.75 Pa. We read the pages."
+uses:
+  P4/09: "The table of seven runs, the test with glass tubes, and what the authors say about their result."

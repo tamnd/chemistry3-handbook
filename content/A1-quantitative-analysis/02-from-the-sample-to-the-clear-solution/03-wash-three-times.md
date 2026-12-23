@@ -68,8 +68,8 @@ The salt that stays when the same 60 mL are shared into one, two, three or six p
 
 From one portion to three you gain 8.4 percent of the salt, and from three to six 1.2 percent. And there is a limit from below: a portion must be large enough to reach all of the sand and to mix with the film. A spoonful wets the middle and runs through a channel. So the habit of the laboratory is *three to five portions*, and now you know that it is no superstition. @fig:sep-wash-row shows how the sand gets pale.
 
-::: figure fig:sep-wash-row {fig=a1-02-wash-slider width=1}
-Three beds of sand, each with 60 mL of water: in one portion, in two, in three. The colour is the salt that is still in the film.
+::: figure fig:sep-wash-row {fig=a1-02-wash-slider interactive=wash-slider width=1}
+Three beds of sand, each with 60 mL of water: in one portion, in two, in three. The colour is the salt that is still in the film. In the web edition you can choose the number of portions and what the sand holds back.
 :::
 
 ## When washing takes too much {#sec:sep-too-much}

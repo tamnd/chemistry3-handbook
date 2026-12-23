@@ -1,0 +1,51 @@
+# I1, chapter 6. Salts of one metal ion and one anion with two charges each. The crystal is the short formula of chapter 2,
+# 121380 * 2 * 4 / r * (1 - 34.5 / r) with r = metal + anion, and the water pays 609157 / (metal + 142.5), fitted to magnesium and barium.
+# Both in kJ/mol and pm. Entropy is left out, so the bars show a direction and no solubility. The still picture is
+# figs/I1/i1-06-solid-or-dissolved.py.
+inputs:
+  - key: metal
+    label: {en: "Metal, from magnesium to barium", vi: "Kim loại, từ magnesi đến bari"}
+    min: 0
+    max: 3
+    step: 1
+    start: 3
+  - key: anion
+    label: {en: "Radius of the anion, pm", vi: "Bán kính của anion, pm"}
+    min: 130
+    max: 260
+    step: 1
+    start: 137
+readout:
+  - key: crystal
+    label: {en: "The crystal pays less by", vi: "Tinh thể trả ít hơn"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: water
+    label: {en: "The water pays less by", vi: "Nước trả ít hơn"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  start:
+    en: "This is magnesium itself, so both bars are zero. Choose a larger metal."
+    vi: "Đây chính là magnesi, nên cả hai thanh đều bằng không. Hãy chọn kim loại lớn hơn."
+  better:
+    en: "The crystal loses more than the water. With this small anion the salt of the larger metal dissolves better."
+    vi: "Tinh thể mất nhiều hơn nước. Với anion nhỏ này, muối của kim loại lớn hơn tan tốt hơn."
+  worse:
+    en: "The water loses more than the crystal. With this large anion the salt of the larger metal dissolves less."
+    vi: "Nước mất nhiều hơn tinh thể. Với anion lớn này, muối của kim loại lớn hơn tan kém hơn."
+  close:
+    en: "The bars are nearly equal. Here the entropy, which is left out, can decide."
+    vi: "Hai thanh gần bằng nhau. Ở đây entropy, vốn không được tính, có thể quyết định."
+# By hand: 609157 / 216.5 = 2813.7 and 609157 / 277.5 = 2195.2, so the water pays 618.5 less for barium.
+checks:
+  - in: {metal: 3, anion: 137}
+    out: {crystal: 732.424143943, water: 618.497838254, say: better}
+  - in: {metal: 3, anion: 230}
+    out: {crystal: 422.787011012, water: 618.497838254, say: worse}
+  - in: {metal: 3, anion: 170}
+    out: {crystal: 593.362590701, water: 618.497838254, say: close}
+  - in: {metal: 0, anion: 137}
+    out: {crystal: 0, water: 0, say: start}
+  - in: {metal: 1, anion: 137}
+    out: {crystal: 397.195879752, water: 342.433046485, say: better}
