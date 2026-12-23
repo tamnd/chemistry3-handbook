@@ -1,0 +1,51 @@
+# P3, chapter 6. The rule (dS/dp) at constant T = -(dV/dT) at constant p on one mole of liquid water. The slope at t is (V(t + 1) - V(t - 1))/2 K. Between two pressures of the table the mean of the
+# two slopes counts, and the pieces are added up: 1 to 100, 100 to 200, 200 to 500, 500 to 1000 bar. The entropies of the table are in the same files, data/P3/water-squeezed.
+# The still picture is figs/P3/p3-06-ruler-for-entropy.py.
+inputs:
+  - key: k
+    label: {en: "Pressure: 1 is 100 bar, 2 is 200, 3 is 500, 4 is 1000", vi: "Áp suất: 1 là 100 bar, 2 là 200, 3 là 500, 4 là 1000"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: t
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: 2
+    max: 60
+    step: 1
+    start: 25
+readout:
+  - key: low
+    label: {en: "Slope at 1 bar, cm³/K", vi: "Độ dốc ở 1 bar, cm³/K"}
+    digits: 5
+  - key: high
+    label: {en: "Slope at the higher pressure, cm³/K", vi: "Độ dốc ở áp suất cao hơn, cm³/K"}
+    digits: 5
+  - key: ruler
+    label: {en: "Change of the entropy from the slopes, J/K", vi: "Biến thiên entropy từ các độ dốc, J/K"}
+    digits: 4
+  - key: table
+    label: {en: "The same from the table, J/K", vi: "Cũng số đó từ bảng, J/K"}
+    digits: 4
+say:
+  gain:
+    en: "Cold water shrinks when it gets warmer. So it gains entropy when it is pressed."
+    vi: "Nước lạnh co lại khi ấm lên. Vì vậy nó được thêm entropy khi bị nén."
+  cool:
+    en: "The slope is small, so the pressed water loses only a little entropy."
+    vi: "Độ dốc nhỏ, nên nước bị nén chỉ mất một ít entropy."
+  warm:
+    en: "Warm water swells faster. The slope is larger, and so is the loss of entropy."
+    vi: "Nước ấm nở nhanh hơn. Độ dốc lớn hơn, và phần entropy mất đi cũng lớn hơn."
+# By hand: at 25 °C and 100 bar the mean slope is 0.004734 cm3/K, times -99 bar and 0.1 J per bar cm3 is -0.0469 J/K.
+checks:
+  - in: {k: 1, t: 25}
+    out: {p: 100, low: 0.004650, high: 0.004820, ruler: -0.0468765000, table: -0.046900, say: warm}
+  - in: {k: 1, t: 2}
+    out: {p: 100, low: -0.000590, high: 0.000015, ruler: 0.0028462500, table: 0.002770, say: gain}
+  - in: {k: 2, t: 10}
+    out: {p: 200, low: 0.001585, high: 0.002385, ruler: -0.0396210000, table: -0.039660, say: cool}
+  - in: {k: 3, t: 40}
+    out: {p: 500, low: 0.007000, high: 0.007125, ruler: -0.3522740000, table: -0.352310, say: warm}
+  - in: {k: 4, t: 60}
+    out: {p: 1000, low: 0.009585, high: 0.008695, ruler: -0.9078477500, table: -0.907200, say: warm}

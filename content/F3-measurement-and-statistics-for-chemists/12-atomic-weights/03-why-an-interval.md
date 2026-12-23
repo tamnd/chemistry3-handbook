@@ -35,9 +35,13 @@ The interval of hydrogen goes from 1.00784 to 1.00811. How many heavy atoms are 
 | Heavy atoms in a million | about 15 | 156 | about 283 |
 | $\delta$ | about $-900$ ‰ | 0 | about $+820$ ‰ |
 
-*Look back.* The deltas can only be round numbers. The ends are printed with five decimals, and half a unit of the last one is already 32 ‰. From one end to the other the number of heavy atoms grows by a factor of nearly 20, and the atomic weight by 0.03 percent. Both are true. The heavy atoms are so few that even this hardly moves the mean.
+*Look back.* The deltas can only be round numbers. The ends are printed with five decimals, and half a unit of the last one is already 32 ‰. From one end to the other the number of heavy atoms grows by a factor of nearly 20, and the atomic weight by 0.03 percent. Both are true. The heavy atoms are so few that even this hardly moves the mean. @fig:awt-heavy-atoms-at-the-ends shows both.
 
 *A gap that we leave open.* The survey of 2002 stops at $-836$ ‰ on one side, close to the lower end. On the other side its table ends with $+180$ ‰, in the hydrogen of the air, and this is only 1.00801. The text of the survey tells of one strange water from a well in a French gas field, with $+375$ ‰, and even this is only 1.00804 [@usgsranges2002, p. 5]. So a material near the upper end came later. We found no open page that names it.
+:::
+
+::: figure fig:awt-heavy-atoms-at-the-ends {fig=f3-12-heavy-atoms-at-the-ends width=1}
+The heavy atoms in a million hydrogen atoms, at the two ends of the interval and in the standard water. The other atoms are not drawn. The bars below show the three atomic weights. They do differ, by less than the line around a bar is thick.
 :::
 
 ## Measured well, and still wide {#sec:awt-measure-or-nature}

@@ -1,0 +1,3 @@
+- Added: Chapter 10 of volume P2 in Vietnamese, "Khi nào thì hòn đá tan?", with its 49 figures, its home lab, its problems and its solutions.
+- Added: terms for the solubility product, the saturation ratio, complexes and the titration curve in the Vietnamese glossary.
+- Changed: decimals in the displayed equations of Chapter 10 of volume P2 are written so that each language prints its own decimal sign.

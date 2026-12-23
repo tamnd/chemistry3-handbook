@@ -1,7 +1,7 @@
 # Citation
 
 - P. J. Linstrom and W. G. Mallard (editors), *NIST Chemistry WebBook, Standard Reference Database 69*, National Institute of Standards and Technology. *Thermophysical Properties of Fluid Systems*, <https://webbook.nist.gov/chemistry/fluid/>, saturation tables of water, carbon dioxide, ammonia and propane, and the pages *Phase change data* of ethanol and carbon dioxide, read on 2026-12-23. The book references are `nistvapour2026` and `nistphase2026`.
-- International Association for the Properties of Water and Steam, IAPWS R14-08(2011), *Revised Release on the Pressure along the Melting and Sublimation Curves of Ordinary Water Substance* (2011), <https://iapws.org/technical-guidance/release/MeltSub>. The book reference is `iapws2011`.
+- International Association for the Properties of Water and Steam, IAPWS R14-08(2011), *Revised Release on the Pressure along the Melting and Sublimation Curves of Ordinary Water Substance* (2011), <https://iapws.org/technical-guidance/release/MeltSub>. The book reference is `iapwsmelting2011`.
 - Alexander Findlay, *The Phase Rule and Its Applications*, Longmans, Green and Co., 1904, pages 26 and 31, <https://www.gutenberg.org/ebooks/34457>. The book reference is `findlay1904`.
 
 ## Files

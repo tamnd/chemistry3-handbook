@@ -7,3 +7,5 @@ url: https://webbook.nist.gov/chemistry/
 accessed: 2026-12-23
 open: true
 note: The constants of the vapour pressure of liquid ethanol (from Ambrose and Sprake, 1970) and of solid carbon dioxide (from Giauque and Egan, 1937), the triple point of carbon dioxide at 216.58 K and 5.185 bar, its heat of sublimation of 25.2 kJ/mol at 195 K, and the melting of benzene at 278.64 K with 9.87 kJ/mol. The year is the year of reading.
+uses:
+  P3/09: The vapour lines of ethanol and of dry ice, and the corner of carbon dioxide.

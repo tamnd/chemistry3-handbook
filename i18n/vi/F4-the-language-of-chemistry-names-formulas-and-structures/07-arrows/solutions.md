@@ -103,7 +103,7 @@ Cứ 1000 phân tử thì khoảng 5, 45 và 360 phân tử. Ở cả ba trườ
 
 ::: solution exr:arr-thinner-vinegar
 1. $0{,}0046 \times 1000 = 4{,}6$, vậy là khoảng 5. Rồi $0{,}045 \times 1000 = 45$ và $0{,}36 \times 1000 = 360$.
-2. Trong cả ba hỗn hợp, chưa đến một nửa số phân tử bị tách. Bên trái có nhiều hơn, nên nửa dưới, nửa chỉ sang trái, dài hơn. Sau mỗi lần pha loãng, nó dài hơn nửa kia ít đi. Nó không đổi bên.
+2. Trong cả ba hỗn hợp, chưa đến một nửa số phân tử bị tách. Bên trái có nhiều hơn, nên nửa dưới, nửa chỉ sang trái, dài hơn. Sau mỗi lần pha loãng, hai nửa bớt chênh nhau. Nửa dài hơn vẫn là nửa chỉ sang trái.
 3. Trong tất cả, vì cả ba đều đang cân bằng. Độ dài của một nửa cho biết bên nào đông, không cho biết đám đông ấy chuyển động nhanh bao nhiêu.
 :::
 
@@ -183,7 +183,7 @@ C, D, A, B. Ammonium và hydroxide tạo ra ammonia và nước.
 ::: solution exr:arr-hooks
 1. Nguyên tử chlorine có 7 electron và methane có 8, vậy là 15. Ở bên phải, HCl có 8 và $\ce{CH3}$ có 7. Con số ấy lẻ, nên không thể xếp hết các electron thành cặp. Phải có một sản phẩm mang electron độc thân, và đó là $\ce{CH3}$.
 2. Liên kết C-H mở ra ở giữa, và liên kết mới H-Cl nhận từ mỗi bên một electron. Mũi tên nửa đầu thứ nhất bắt đầu ở electron độc thân của chlorine và kết thúc giữa Cl và H. Mũi tên thứ hai bắt đầu ở liên kết C-H và kết thúc ở cùng chỗ ấy. Mũi tên thứ ba cũng bắt đầu ở liên kết C-H và kết thúc ở carbon. Hai mũi tên rời liên kết cũ, và hai mũi tên gặp nhau ở liên kết mới.
-3. Mũi tên đầy đủ chuyển một cặp và không làm mất gì, nên vẫn có 15 electron và tổng điện tích là 0. Bây giờ hãy đếm xem mỗi nguyên tử sở hữu bao nhiêu. Chlorine giữ hai cặp tự do, electron độc thân và một nửa của liên kết mới, $4 + 1 + 1 = 6$. Nó mang đến 7, vậy điện tích của nó là +1. Carbon sở hữu nửa của ba liên kết và một cặp tự do, $3 + 2 = 5$. Nó mang đến 4, vậy điện tích của nó là −1. Hình vẽ cho $\ce{HCl+}$ và $\ce{CH3-}$. Nó qua được định luật ở @sec:arr-proton-step mà vẫn kể một câu chuyện khác với phương trình. Cũng như với phân tử chlorine, phép đếm không chọn giúp ta giữa hai cách đều có thể xảy ra.
+3. Mũi tên đầy đủ chuyển một cặp và không làm mất gì, nên vẫn có 15 electron và tổng điện tích là 0. Bây giờ hãy đếm xem mỗi nguyên tử sở hữu bao nhiêu. Chlorine giữ hai cặp tự do, electron độc thân và một nửa của liên kết mới, $4 + 1 + 1 = 6$. Nó mang đến 7, vậy điện tích của nó là +1. Carbon sở hữu nửa của ba liên kết và một cặp tự do, $3 + 2 = 5$. Nó mang đến 4, vậy điện tích của nó là −1. Hình vẽ cho $\ce{HCl+}$ và $\ce{CH3-}$. Nó qua được định luật ở @sec:arr-proton-step mà vẫn kể một câu chuyện khác với phương trình. Cũng như với phân tử chlorine, phép đếm không cho biết cách nào trong hai cách mới thật sự xảy ra.
 :::
 
 ## Cho một buổi tối dài

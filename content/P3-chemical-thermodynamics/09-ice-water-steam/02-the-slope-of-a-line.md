@@ -35,7 +35,7 @@ This is the **Clapeyron equation**. Look at what is not in it. There is no gas l
 Now the ice. Melting takes $\Delta H = 6010$ J/mol. The volume goes from 19.65 to 18.02 cm³ for a mole, so $\Delta V = -1.634$ cm³/mol. The slope is
 $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{\qty{6010}{J/mol}}{\qty{273.15}{K} \times (\qty{-1.634e-6}{m^3/mol})} = \qty{-13.5}{MPa/K}. $$ {#eq:ice-minus-13}
 
-You need 13.5 MPa, or 133 atm, to lower the melting point by a single kelvin. Turned round, 1 atm lowers it by 0.0075 K. For 8.1 atm that is 0.061 K, and for 16.8 atm it is 0.126 K. William Thomson read 0.059 and 0.129. The international formula for the melting line of today starts with a slope of −13.46 MPa/K [@iapws2011].
+You need 13.5 MPa, or 133 atm, to lower the melting point by a single kelvin. Turned round, 1 atm lowers it by 0.0075 K. For 8.1 atm that is 0.061 K, and for 16.8 atm it is 0.126 K. William Thomson read 0.059 and 0.129. The international formula for the melting line of today starts with a slope of −13.46 MPa/K [@iapwsmelting2011].
 
 ::: figure fig:ice-slope-moves {fig=p3-09-line-slope width=1 interactive=p3-line-slope}
 Four borders and their slopes. The sign of $\Delta V$ decides whether the line leans right or left. A small $\Delta V$ makes it steep. In the moving figure you choose $\Delta S$ and $\Delta V$ and see the line turn.
@@ -68,7 +68,7 @@ A skater of 75 kg stands on one blade. About 8.0 cm² of the blade touch the ice
 
 - *The pressure.* The weight is $75 \times 9.81 = 736$ N, so $p = 736/(8.0 \times 10^{-4}) = 9.2 \times 10^5$ Pa, or 0.92 MPa.
 - *The shift.* With the slope of @eq:ice-minus-13 the melting point goes down by $0.92/13.5 = 0.068$ K.
-- *What the ice would need.* Let the ice of the rink have −5 °C. The melting line reaches −5 °C at 60 MPa [@iapws2011]. This is the weight of 65 such skaters on one blade.
+- *What the ice would need.* Let the ice of the rink have −5 °C. The melting line reaches −5 °C at 60 MPa [@iapwsmelting2011]. This is the weight of 65 such skaters on one blade.
 
 So the weight is not the reason. It would do for ice of −0.05 °C, and no rink is run that warm.
 :::
@@ -85,7 +85,7 @@ Now more weight. Under a glacier the ice carries all the ice above it. A height 
 Two kilometres of ice, not to scale. At the foot the pressure is 18 MPa and the melting point −1.3 °C.
 :::
 
-You could ask how far a straight line can be trusted. The slope itself changes, for ice and water are pressed together a little and $\Delta H$ is not constant. The straight line says 135 MPa for −10 °C. Measured is 110 MPa [@iapws2011]. For one or two degrees use the slope; for ten take the curve.
+You could ask how far a straight line can be trusted. The slope itself changes, for ice and water are pressed together a little and $\Delta H$ is not constant. The straight line says 135 MPa for −10 °C. Measured is 110 MPa [@iapwsmelting2011]. For one or two degrees use the slope; for ten take the curve.
 
 ::: check chk:ice-slope
 @fig:ice-check-slope has the melting lines of three invented substances.

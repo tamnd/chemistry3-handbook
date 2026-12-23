@@ -9,7 +9,7 @@ Three laboratories far apart cool a sealed glass vessel with pure water until ic
 Put all the borders of water into one picture with $T$ and $p$ (@fig:ice-map). The pressure goes over many powers of ten, so its axis is logarithmic.
 
 ::: figure fig:ice-map {fig=p3-09-phase-map-freedom width=1 interactive=p3-phase-map}
-The phase diagram of water. In a field one phase is lowest, on a line two are equal, and at the corner all three. In the moving figure you push the point and see how many of the two numbers are still yours. Data: [@nistvapour2026; @iapws2011].
+The phase diagram of water. In a field one phase is lowest, on a line two are equal, and at the corner all three. In the moving figure you push the point and see how many of the two numbers are still yours. Data: [@nistvapour2026; @iapwsmelting2011].
 :::
 
 Read it in three steps.
@@ -22,7 +22,7 @@ Read it in three steps.
 The **triple point** of a pure substance is the one pair of temperature and pressure at which solid, liquid and vapour stay side by side in balance. The name is also used for the corner of any other three phases of one substance.
 :::
 
-For water it lies at 273.16 K and 611.657 Pa, or 0.0061 bar [@iapws2011]. That is not the 0 °C of the ice in your kitchen, which is 273.15 K. There a full atmosphere presses on the ice, and the melting line leans to the left. The pressure moves the point by 0.0075 K. The rest of the 0.01 K comes from a little air in the water, and Chapter 11 has the reason.
+For water it lies at 273.16 K and 611.657 Pa, or 0.0061 bar [@iapwsmelting2011]. That is not the 0 °C of the ice in your kitchen, which is 273.15 K. There a full atmosphere presses on the ice, and the melting line leans to the left. The pressure moves the point by 0.0075 K. The rest of the 0.01 K comes from a little air in the water, and Chapter 11 has the reason.
 
 ::: figure fig:ice-cell {fig=p3-09-fixed-point width=0.85}
 A triple point cell. Pure water, its vapour and a coat of ice stand together in a sealed glass. A thermometer goes into the tube in the middle. It stands at 273.16 K for as long as all three are there.
@@ -54,7 +54,7 @@ Sulfur between 80 and 180 °C. Monoclinic sulfur has a small country with three 
 
 ## Count the freedoms {#sec:ice-freedom}
 
-In Chapter 1 you needed two numbers to fix the state of a pure gas, and you were promised a count for everything else. Here it is. J. Willard Gibbs found it in the years 1875 to 1878 [@gibbs1906].
+In Chapter 1 you needed two numbers to fix the state of a pure gas, and you were promised a count for everything else. Here it is. J. Willard Gibbs found it in the years 1875 to 1878 [@gibbs1906; @findlay1904].
 
 A *component* is a substance whose amount you can choose for yourself. Water has one component, salt water has two. The number of components is $C$ and the number of phases is $P$. A *freedom* is a condition that you may change without losing a phase: the temperature, the pressure, or the composition of a phase. The number of freedoms is $\mathcal{F}$.
 
@@ -90,10 +90,10 @@ Count the components with care when the substances react. In a lime kiln there a
 
 ## More ice than one {#sec:ice-high-ice}
 
-What happens to ice if you go on pressing? The melting line leans to the left until 251.165 K and 208.6 MPa. There a second kind of ice begins, ice III, with a new corner. From there on the melting line leans to the *right*, since the new ices are denser than water. At 632 MPa it is back at 0 °C, and the next form, ice VI, melts at 81.9 °C when the pressure is 2216 MPa [@iapws2011]. This is ice that would burn your hand.
+What happens to ice if you go on pressing? The melting line leans to the left until 251.165 K and 208.6 MPa. There a second kind of ice begins, ice III, with a new corner. From there on the melting line leans to the *right*, since the new ices are denser than water. At 632 MPa it is back at 0 °C, and the next form, ice VI, melts at 81.9 °C when the pressure is 2216 MPa [@iapwsmelting2011]. This is ice that would burn your hand.
 
 ::: figure fig:ice-high {fig=p3-09-high-ice width=1}
-The melting line of water up to 1 GPa, in the numbers of the international release. Each dot is a triple point with two kinds of ice and water. The dashed parts are straight lines between the dots. Data: [@iapws2011].
+The melting line of water up to 1 GPa, in the numbers of the international release. Each dot is a triple point with two kinds of ice and water. The dashed parts are straight lines between the dots. Data: [@iapwsmelting2011].
 :::
 
 ::: check chk:ice-freedom

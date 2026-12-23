@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o1-05-decane-ball from figs/O1/o1-05-decane-ball.py, function decane_ball; fig:trn-decane -->
-<metadata id="m3-figure">{"name": "o1-05-decane-ball", "source": "figs/O1/o1-05-decane-ball.py", "function": "decane_ball", "labels": ["fig:trn-decane"], "sha256": "0f2286bfab43c93c0ee9aeb74c097bb2da752eba663f04643b2e861a948af286", "kind": "molecule-3d", "alt": "Four models of one molecule of decane with ten carbon atoms. The first is a stretched zigzag with 11.3 ångströms between the ends. The others have two, three and four gauche bonds, and their ends are 7.7, 8.0 and 4.6 ångströms apart. The last one is a small ball."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-decane-ball", "source": "figs/O1/o1-05-decane-ball.py", "function": "decane_ball", "labels": ["fig:trn-decane"], "sha256": "7dc943882e5fdff583f643e996e3cd745fd487f102b3f7d6b1e5d202e8323e0e", "kind": "molecule-3d", "alt": "Four models of one molecule of decane with ten carbon atoms. The first is a stretched zigzag with 11.3 ångströms between the ends. The others have two, three and four gauche bonds, and their ends are 7.7, 8.0 and 4.6 ångströms apart. The last one is a small ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,17 @@
+id: hepta-dienyl-hydroperoxide
+name: hepta-3,5-dien-2-yl hydroperoxide
+formula: C7H12O2
+charge: 0
+smiles: 'C/C=C\C=C\C(C)OO'
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [2.309, 0.778]
+    - [2.309, -0.222]
+    - [1.443, -0.722]
+    - [0.577, -0.222]
+    - [-0.289, -0.722]
+    - [-1.155, -0.222]
+    - [-2.021, -0.722]
+    - [-1.155, 0.778]
+    - [-2.021, 1.278]

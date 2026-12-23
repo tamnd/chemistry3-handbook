@@ -15,7 +15,7 @@ Phần lớn là không. Nhà hoá học giỏi ngày nào cũng gặp chuyện 
 ::: definition def:lim-yield (Hiệu suất) {lean="none: một định nghĩa, không có gì để chứng minh"}
 **Hiệu suất** của một sản phẩm là khối lượng thu được chia cho khối lượng mà chất phản ứng hết có thể cho:
 $$ \text{hiệu suất} = \frac{m_\text{thu được}}{m_\text{hứa}}. $$ {#eq:lim-yield}
-Người ta thường viết nó bằng phần trăm.
+Người ta thường viết nó bằng phần trăm. Sách giáo khoa gọi khối lượng được hứa là khối lượng tính theo lí thuyết.
 :::
 
 Bạn có thể chia lượng chất thay cho khối lượng mà vẫn được cùng con số, vì trên và dưới vạch phân số là cùng một chất.
@@ -48,7 +48,7 @@ Khối lượng mà salicylic acid đã hứa, và khối lượng nằm trên c
 :::
 
 - **Nó chưa từng tạo thành.** Phản ứng bị dừng quá sớm, hoặc thuộc loại không đi đến cùng. Tập P2 nói về cả hai chuyện.
-- **Nó đã thành chất khác.** Nhiều phản ứng có một phản ứng hàng xóm, dùng chính những chất tham gia ấy. Ngọn lửa thiếu không khí là một ví dụ.
+- **Nó đã thành chất khác.** Nhiều phản ứng có một phản ứng phụ đi kèm, dùng chính những chất tham gia ấy. Ngọn lửa thiếu không khí là một ví dụ.
 - **Nó bị bỏ lại.** Một ít sản phẩm ở lại trong chất lỏng, một ít trên giấy lọc, một ít trên thành cốc.
 
 Một báo cáo tốt nêu con số và những cái tên dễ xảy ra nhất. "Hiệu suất là 80 phần trăm. Một phần ở lại trong chất lỏng, vì tinh thể được rửa bằng nước." Viết như thế có giá trị hơn một hiệu suất 97 phần trăm mà không kèm lời nào.

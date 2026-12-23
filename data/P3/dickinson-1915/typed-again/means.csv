@@ -1,0 +1,5 @@
+page,substance,heat_cal_per_g,uncertainty,kind
+251,naphthalene,9622,2,weighted mean
+252,benzoic acid,6329,2,weighted mean
+252,sucrose,3949,2,weighted mean
+237,calorie of 20 degrees,4.181,,joules

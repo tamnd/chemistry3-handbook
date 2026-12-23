@@ -287,7 +287,7 @@ $$ d = \sqrt{L^2 + 2r^2(1 - \cos\varphi)}. $$
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | $d$ thay đổi khi xoay một độ, tính bằng Å | 0,0107 | 0,0112 | 0,0113 | 0,0111 | 0,0106 |
 
-Giá trị lớn nhất ở 78°. Phần dưới dấu căn thì đúng là thay đổi nhanh nhất ở 90°. Nhưng khi số dưới dấu căn đã lớn thì căn tăng chậm hơn, nên cùng một bước dưới dấu căn, ở 90° đáng giá ít hơn ở 78°. Từ 60° đến 100°, đường cong gần như thẳng, và vì thế trong bài chỉ cần viết "gần 80°".
+Giá trị lớn nhất ở 78°. Phần dưới dấu căn thì đúng là thay đổi nhanh nhất ở 90°. Nhưng khi số dưới dấu căn đã lớn thì căn tăng chậm hơn, nên cùng một bước tăng dưới dấu căn thì ở 90° làm căn tăng ít hơn ở 78°. Từ 60° đến 100°, đường cong gần như thẳng, và vì thế trong bài chỉ cần viết "gần 80°".
 :::
 
 ::: answer exr:dep-decane

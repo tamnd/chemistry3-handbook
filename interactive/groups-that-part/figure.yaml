@@ -1,0 +1,71 @@
+# S14, chapter 6. Two to six groups around one atom move apart, step by step. The rule is that of points-on-a-sphere. The still
+# picture is figs/S14/s14-06-groups-that-part.py.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Number of groups", vi: "Số nhóm"}
+    min: 2
+    max: 6
+    step: 1
+    start: 3
+  - key: steps
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 200
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 24
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: angle
+    label: {en: "Smallest angle between two groups", vi: "Góc nhỏ nhất giữa hai nhóm"}
+    unit: "°"
+    digits: 1
+say:
+  start:
+    en: "All groups start on one side of the atom. Take a few steps, and watch the smallest angle grow."
+    vi: "Mọi nhóm bắt đầu ở cùng một phía của nguyên tử. Hãy đi vài bước và xem góc nhỏ nhất lớn lên."
+  way:
+    en: "The groups still move apart. Go on to 200 steps."
+    vi: "Các nhóm vẫn đang tách xa nhau. Hãy đi tiếp tới 200 bước."
+  two:
+    en: "Two groups end on one line, across from each other: 180°."
+    vi: "Hai nhóm dừng trên một đường thẳng, ở hai phía đối diện: 180°."
+  three:
+    en: "Three groups end in one plane, with 120° between them. Turn them until you see the plane from its edge."
+    vi: "Ba nhóm dừng trong một mặt phẳng, cách nhau 120°. Hãy xoay để nhìn mặt phẳng đó từ cạnh của nó."
+  four:
+    en: "Four groups end in the corners of a tetrahedron: 109.5°. No plane holds all four."
+    vi: "Bốn nhóm dừng ở các đỉnh của một tứ diện: 109,5°. Không mặt phẳng nào chứa cả bốn nhóm."
+  five:
+    en: "Five groups end in a double pyramid: three in a triangle, one on top and one below."
+    vi: "Năm nhóm dừng ở một lưỡng tháp: ba nhóm tạo thành tam giác, một nhóm ở trên và một nhóm ở dưới."
+  six:
+    en: "Six groups end in an octahedron. Each has four neighbours at 90°."
+    vi: "Sáu nhóm dừng ở một bát diện. Mỗi nhóm có bốn nhóm lân cận ở 90°."
+# From a second program (plain Python, the same rule). The best angles are 180, 120, 109.471, 90 and 90 degrees.
+checks:
+  - in: {n: 4, steps: 0}
+    out: {angle: 43.23801722709883, say: start}
+  - in: {n: 4, steps: 6}
+    out: {angle: 83.33700010737921, say: way}
+  - in: {n: 2, steps: 200}
+    out: {angle: 179.82036189711968, say: two}
+  - in: {n: 3, steps: 200}
+    out: {angle: 119.99999963970976, say: three}
+  - in: {n: 4, steps: 200}
+    out: {angle: 109.47118772785448, say: four}
+  - in: {n: 5, steps: 200}
+    out: {angle: 89.90503477600839, say: five}
+  - in: {n: 6, steps: 200}
+    out: {angle: 89.99994914167335, say: six}

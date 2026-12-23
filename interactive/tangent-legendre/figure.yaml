@@ -1,0 +1,39 @@
+# P3, chapter 6. One mole of argon in a rigid flask: U = 3/2 R T, and S counted from 100 K is 3/2 R ln(T/100 K). The slope of U(S) is T and the foot of the tangent is A = U - TS.
+# The still picture is figs/P3/p3-06-tangent-legendre.py.
+inputs:
+  - key: t
+    label: {en: "Temperature, K", vi: "Nhiệt độ, K"}
+    min: 100
+    max: 500
+    step: 10
+    start: 300
+readout:
+  - key: u
+    label: {en: "Energy U, J", vi: "Năng lượng U, J"}
+    digits: 0
+  - key: s
+    label: {en: "Entropy S from 100 K on, J/K", vi: "Entropy S kể từ 100 K, J/K"}
+    digits: 2
+  - key: a
+    label: {en: "Foot of the tangent A, J", vi: "Chân của tiếp tuyến A, J"}
+    digits: 0
+say:
+  above:
+    en: "The curve is flat here, and the foot lies above zero. Make it warmer and watch the foot."
+    vi: "Ở đây đường cong thoải, và chân nằm trên số không. Hãy làm ấm lên và nhìn chân tiếp tuyến."
+  below:
+    en: "The slope is the temperature. The point climbs when it gets warmer, and the foot goes down."
+    vi: "Độ dốc là nhiệt độ. Khi ấm lên, điểm đi lên còn chân tiếp tuyến đi xuống."
+  deep:
+    en: "The warmer the flask, the steeper the tangent and the deeper its foot. Compare the foot with U minus T times S."
+    vi: "Bình càng ấm, tiếp tuyến càng dốc và chân càng sâu. Hãy so chân với U trừ T nhân S."
+# By hand: at 300 K, U = 12.4717 x 300 = 3741.5 J, S = 12.4717 x ln 3 = 13.702 J/K, A = 3741.5 - 4110.5 = -369 J.
+checks:
+  - in: {t: 100}
+    out: {u: 1247.169392700, s: 0.0000000000, a: 1247.169392700, say: above}
+  - in: {t: 200}
+    out: {u: 2494.338785400, s: 8.6447194823, a: 765.394888939, say: above}
+  - in: {t: 300}
+    out: {u: 3741.508178100, s: 13.7015562087, a: -368.958684513, say: below}
+  - in: {t: 500}
+    out: {u: 6235.846963500, s: 20.0724170384, a: -3800.361555694, say: deep}

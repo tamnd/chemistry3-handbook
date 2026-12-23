@@ -1,0 +1,6 @@
+"\\textbf{groups at 1, 2, 3}": "\\textbf{nhóm ở 1, 2, 3}"
+"\\textbf{groups at 1, 3, 5}": "\\textbf{nhóm ở 1, 3, 5}"
+"\\textbf{groups at 1, 2, 4}": "\\textbf{nhóm ở 1, 2, 4}"
+"4 rings": "4 vòng"
+"2 rings": "2 vòng"
+"Ten hexagons with X, Y and Z at three corners, one for each heap. Three have the groups at 1, 2, 3, six at 1, 2, 4, and one at 1, 3, 5. Frames join the heaps that become one when X and Y are the same group: a frame of two and a frame of one for 1, 2, 3, three frames of two for 1, 2, 4, and a frame of one for 1, 3, 5. That makes six frames.": "Mười hình lục giác có X, Y và Z ở ba đỉnh, mỗi hình cho một chồng. Ba hình có các nhóm ở 1, 2, 3, sáu hình ở 1, 2, 4, và một hình ở 1, 3, 5. Các khung nối những chồng gộp thành một khi X và Y là cùng một nhóm: một khung hai hình và một khung một hình cho 1, 2, 3, ba khung hai hình cho 1, 2, 4, và một khung một hình cho 1, 3, 5. Tất cả là sáu khung."

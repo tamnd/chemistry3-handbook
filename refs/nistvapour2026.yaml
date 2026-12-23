@@ -7,3 +7,5 @@ url: https://webbook.nist.gov/chemistry/fluid/
 accessed: 2026-12-23
 open: true
 note: The pressure, the volumes and the enthalpies of a liquid and of its vapour side by side, for water from 273.16 K to 645 K, for the other three from the triple point or 185 K upward. The rows are in data/P3/vapour-lines. The year is the year of reading.
+uses:
+  P3/09: The vapour lines of water, carbon dioxide and ammonia, and the heats and volumes along them.

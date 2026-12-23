@@ -1,0 +1,50 @@
+# P3, chapter 7. The electrochemical potential of an ion with z = +1 on the two sides of a wall at 37 °C.
+# out minus in = RT ln(c_out/c_in) - F V, where V is the potential of the inside against the outside.
+# The still picture is figs/P3/p3-07-wall-with-ions.py.
+inputs:
+  - key: mv
+    label: {en: "Inside against outside (mV)", vi: "Bên trong so với bên ngoài (mV)"}
+    min: -130
+    max: 130
+    step: 0.5
+    start: -60
+  - key: s
+    label: {en: "log(<var>c</var><sub>out</sub>/<var>c</var><sub>in</sub>)", vi: "log(<var>c</var><sub>ngoài</sub>/<var>c</var><sub>trong</sub>)"}
+    min: -2
+    max: 2
+    step: 0.5
+    start: 1
+readout:
+  - key: conc
+    label: {en: "From the concentrations, on the way out", vi: "Phần do nồng độ, trên đường ra"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: volt
+    label: {en: "From the voltage, on the way out", vi: "Phần do điện áp, trên đường ra"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: sum
+    label: {en: "Together", vi: "Cộng lại"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  comes:
+    en: "The outside lies higher. By itself the ion comes in."
+    vi: "Bên ngoài ở mức cao hơn. Ion tự đi vào."
+  goes:
+    en: "The inside lies higher. By itself the ion goes out."
+    vi: "Bên trong ở mức cao hơn. Ion tự đi ra."
+  rest:
+    en: "The two parts cancel. The ion rests, although the concentrations differ."
+    vi: "Hai phần triệt tiêu nhau. Ion đứng yên, dù hai nồng độ khác nhau."
+  plain:
+    en: "Equal concentrations and no voltage: nothing pushes."
+    vi: "Nồng độ bằng nhau và không có điện áp: không có gì đẩy."
+# By hand: RT = 2.5788 kJ/mol at 37 °C, times ln 10 is 5.938. For 60 mV: 96485 x 0.060 = 5789 J/mol.
+checks:
+  - in: {mv: -60, s: 1}
+    out: {conc: 5.937746594595614, volt: 5.789119927200001, sum: 11.726866521795614, say: comes}
+  - in: {mv: 61.5, s: 1}
+    out: {conc: 5.937746594595614, volt: -5.933847925380001, sum: 0.003898669215613104, say: rest}
+  - in: {mv: 80, s: 1}
+    out: {conc: 5.937746594595614, volt: -7.718826569600001, sum: -1.7810799750043866, say: goes}

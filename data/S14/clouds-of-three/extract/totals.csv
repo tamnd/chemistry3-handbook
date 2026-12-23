@@ -1,0 +1,4 @@
+molecule,electrons,outside_40_pm,middle_e_per_nm3,middle_pbe
+n2,14.0000,8.408,4819.9,4771.1
+o2,16.0000,9.224,3609.2,3590.3
+co2,22.0000,12.767,3677.1,3640.0

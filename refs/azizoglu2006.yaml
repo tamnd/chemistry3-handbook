@@ -9,4 +9,6 @@ year: 2006
 pages: "947"
 doi: 10.1021/ed083p947
 open: false
-note: We read the title only. It supports no claim on what learners think, and it is here as a place to look.
+note: Only the title was seen, at Crossref.
+uses:
+  P3/09: A study of what future teachers think of the balance of phases, named for its subject by its title only.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.01pt" height="168.08pt" viewBox="0 0 342.01 168.08">
 <!-- figure p1-02-error-budget from figs/P1/p1-02-error-budget.py, function error_budget; fig:mol-error-budget -->
-<metadata id="m3-figure">{"name": "p1-02-error-budget", "source": "figs/P1/p1-02-error-budget.py", "function": "error_budget", "labels": ["fig:mol-error-budget"], "sha256": "55ae636842b814955070c283d768c607a92065a941b4676e8e644e01a6472769", "kind": "graph", "sidecar": "2a50df39c7865145cf8fedce1ae6fab16b5cc088caf4bfaa482116178638977a", "alt": "Five bars for the part of each reading in the error of the result: volume 2.1 percent, current 2.0, temperature 1.1, pressure 1.0 and time 0.3. Below a line, a darker bar for all together has 3.3 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-error-budget", "source": "figs/P1/p1-02-error-budget.py", "function": "error_budget", "labels": ["fig:mol-error-budget"], "sha256": "55ae636842b814955070c283d768c607a92065a941b4676e8e644e01a6472769", "kind": "graph", "sidecar": "5859ae9b38888fb7a29e110bd877a6bbb6b3bd55a909a2f8efc480644c92172c", "alt": "Five bars for the part of each reading in the error of the result: volume 2.1 percent, current 2.0, temperature 1.1, pressure 1.0 and time 0.3. Below a line, a darker bar for all together has 3.3 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

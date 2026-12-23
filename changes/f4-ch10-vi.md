@@ -1,0 +1,2 @@
+- Added: Chapter 10 of F4, "Rings and trivial names", in Vietnamese, with the Vietnamese labels of 49 figures.
+- Fixed: repairs in the Vietnamese text of Chapters 6, 7 and 9 of F4 after a second reading.

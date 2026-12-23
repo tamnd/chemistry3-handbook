@@ -1,5 +1,5 @@
 title: Mendeleev's Cards
-budget: 33
+budget: 46   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
 concepts: [periodic-table, group-of-the-table, period-of-the-table]
 figures:
   - s13-08-forecast-1871
@@ -20,6 +20,7 @@ figures:
   - s13-08-hole-under-silicon
   - s13-08-table-1869
   - s13-08-question-marks-of-1869
+  - s13-08-try-it-on-selenium
   - s13-08-guess-from-neighbours
   - s13-08-germanium-found
   - s13-08-forecast-and-find
