@@ -66,15 +66,15 @@ Molecules: 1, 3, 2, 3. Moles: 1, 3, 2, 3. The words change, and the numbers do n
 N₂ + 2 O₂ → 2 NO₂.
 :::
 
-::: solution exr:lou-boxes
+:::: solution exr:lou-boxes
 The first box has 2 N₂ and 4 O₂. The second box has 4 NO₂. So 2 N₂ + 4 O₂ → 4 NO₂. All three numbers can be divided by two: N₂ + 2 O₂ → 2 NO₂.
 
 The count: N 2 and 2, O 4 and 4. The left half of @fig:lou-solution-boxes shows it.
-:::
 
 ::: figure fig:lou-solution-boxes {fig=s15-06-solution-boxes width=1}
 On the left the boxes of @exr:lou-boxes with their equation, parted into two equal groups. On the right the drawing for @exr:lou-six-molecules.
 :::
+::::
 
 ::: answer exr:lou-eight-grams
 4.4 g.
