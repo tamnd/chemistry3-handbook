@@ -78,7 +78,7 @@ This is useful for more than sugar. If you want something to *last* in water, yo
 
 ## What the proton does there {#sec:hel-proton-first}
 
-Why should a proton help at all? Look at @fig:hel-proton-first. An ester is a molecule with the group $\ce{-CO-O-}$. Water can take it apart, but water is a weak partner, and the carbon atom does not pull at it much. Now a proton sits down on the oxygen of the $\ce{C=O}$. This oxygen pulls harder at its pair, the carbon gets more positive, and water comes in more easily. At the end the proton leaves. It was a guest.
+Why should a proton help at all? Look at @fig:hel-proton-first. In an ester the carbon of a $\ce{C=O}$ holds one more oxygen, and this one leads on to another carbon. Water can take it apart, but water is a weak partner, and the carbon atom does not pull at it much. Now a proton sits down on the oxygen of the $\ce{C=O}$. This oxygen pulls harder at its pair, the carbon gets more positive, and water comes in more easily. At the end the proton leaves. It was a guest.
 
 ::: figure fig:hel-proton-first {fig=p4-11-proton-first width=1}
 The first two steps of the acid way of an ester with water. First the proton comes, fast, and it can go again as fast. Then the water comes in, and this is slow. Each arrow is one pair of electrons. The steps after this are fast and are left out.

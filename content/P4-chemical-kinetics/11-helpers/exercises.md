@@ -59,8 +59,9 @@ Find $r_\mathrm{max}$ and $K_\mathrm{M}$ with a ruler and with $[\mathrm{S}]/r_0
 ::: exercise exr:hel-does-it-close {level=2 kind=derivation}
 The wanted reaction is $\ce{X + Y -> X^+ + Y^-}$. Three people propose circles with a metal. Which ones close? What is wrong with the others?
 
-- *(a)* $\ce{M^{3+} + X -> M^{2+} + X^+}$, then $\ce{M^{2+} + Y -> M^{3+} + Y^-}$.
-- *(b)* $\ce{M^{2+} + X -> M^{+} + X^+}$, then $\ce{M^{+} + Y -> M^{3+} + Y^-}$.
+<!-- chb:allow Q003 the problem asks the reader to find the fault in the charge -->
+- *(a)* $\ce{M^{2+} + X -> M^{+} + X^+}$, then $\ce{M^{+} + Y -> M^{3+} + Y^-}$.
+- *(b)* $\ce{M^{3+} + X -> M^{2+} + X^+}$, then $\ce{M^{2+} + Y -> M^{3+} + Y^-}$.
 - *(c)* $\ce{M^{3+} + X -> M^{2+} + X^+}$, then $\ce{M^{2+} + X -> M^{+} + X^+}$, then $\ce{M^{+} + 2Y -> M^{3+} + 2Y^-}$.
 
 For *(c)* write the time of one turn, with the constants $k_1$, $k_2$ and $k_3$. Let the last step have the rate $k_3[\mathrm{M^+}][\mathrm{Y}]$. How many X does one turn use?

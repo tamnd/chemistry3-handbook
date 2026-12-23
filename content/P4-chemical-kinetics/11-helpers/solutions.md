@@ -101,11 +101,11 @@ $[\mathrm{S}]/r_0$ is 1.16, 1.51, 1.98, 3.03, 5.99 and 10.99. The line has the s
 :::
 
 ::: answer exr:hel-does-it-close
-(a) and (c) close. (b) does not. One turn of (c) uses two X.
+(b) and (c) close. (a) does not. One turn of (c) uses two X.
 :::
 
 ::: solution exr:hel-does-it-close
-*(a)* One electron on, one off, and the metal is back. The sum is the wanted equation. *(b)* In the second step the metal goes from +1 to +3 and gives away *two* electrons, but only one Y takes one. An electron is lost. Count the charge: +1 before, and 3 − 1 = +2 after. The first step also begins with $\ce{M^{2+}}$, and the second ends with $\ce{M^{3+}}$, so the metal does not come back. *(c)* Two electrons on, two off, and the sum is twice the wanted equation.
+*(a)* In the second step the metal goes from +1 to +3 and gives away *two* electrons, but only one Y takes one. An electron is lost. Count the charge: +1 before, and 3 − 1 = +2 after. The first step also begins with $\ce{M^{2+}}$, and the second ends with $\ce{M^{3+}}$, so the metal does not come back. *(b)* One electron on, one off, and the metal is back. The sum is the wanted equation. *(c)* Two electrons on, two off, and the sum is twice the wanted equation.
 
 The turn of (c) has three waits:
 $$ t_\mathrm{turn} = \frac{1}{k_1[\mathrm{X}]} + \frac{1}{k_2[\mathrm{X}]} + \frac{1}{k_3[\mathrm{Y}]}. $$
