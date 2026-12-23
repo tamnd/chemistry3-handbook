@@ -37,7 +37,7 @@ Ca(OH2 cannot be read: position 3: this bracket is never closed
 Water cannot be read: position 1: found "Wa", which is no element
 ```
 
-For `Water` it makes no guess. It could guess, but none of its guesses would be worth your time.
+For `Water` it has no question. It tries one small change here too, but `WAter` cannot be read either, and so it keeps silent.
 :::
 
 ::: figure fig:hlo-finger {fig=f5-01-finger-at-the-fault width=1}
@@ -131,7 +131,7 @@ Why does the order of the elements matter in a sum? In algebra it does not. In a
 74.09200000000001
 ```
 
-The 1 at the end is no chemistry. It comes from the rounding inside the machine. We print three decimals with `fmt.Printf`, where `%.3f` means "a number with three digits after the point", and the stray digit is gone. Three decimals is also what the atomic weights can carry (@def:rep-significant-digits).
+The 1 at the end is no chemistry. It comes from the rounding inside the machine. We print three decimals with `fmt.Printf`, where `%.3f` means "a number with three digits after the point", and the stray digit is gone. We print three so that you can compare two sums, and not because the last one is known. The atomic weight of calcium alone is open by 0.004, so already the third decimal of this mass is in doubt (@sec:awt-molar-mass-line).
 
 Now everything goes together. A list of four labels, one round, two questions about an error:
 

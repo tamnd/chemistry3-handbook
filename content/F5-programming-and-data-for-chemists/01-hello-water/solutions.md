@@ -22,7 +22,7 @@ title: Solutions
 1. C is wrong. The O was written on the lower list. Rule 4 says: add it to the *top* list.
 2. One. The bracket is closed by then. The list has N 2, H 8, and at the end C 1, O 3 as well.
 3. Three lists, and one list.
-4. All formulas without a bracket will do: $\ce{H2O}$, $\ce{CO2}$, sugar $\ce{C12H22O11}$, baking soda $\ce{NaHCO3}$, chalk $\ce{CaCO3}$. So a kitchen would never show you the mistake.
+4. All formulas without a bracket will do: $\ce{H2O}$, $\ce{CO2}$, sugar $\ce{C12H22O11}$, baking soda $\ce{NaHCO3}$, chalk $\ce{CaCO3}$. So a kitchen will hardly ever show you the mistake.
 :::
 
 ::: answer chk:a-dot-and-two-bytes
@@ -98,7 +98,7 @@ Count the characters first, and do not forget the brackets and the space. Then a
 :::
 
 ::: solution exr:hlo-largest-ten
-(a) Two brackets and one letter take three characters, and seven are left for digits. The two numbers multiply. With four and three digits you get $9999 \times 999 = 9{,}989{,}001$. If you share the seven digits as six and one, it is only $999{,}999 \times 9 = 8{,}999{,}991$. The product is largest when the two numbers have nearly the same length.
+(a) Two brackets and one letter take three characters, and seven are left for digits. The two numbers multiply. With four and three digits you get $9999 \times 999 = 9{,}989{,}001$. If you share the seven digits as six and one, it is only $999{,}999 \times 9 = 8{,}999{,}991$. The product is largest when the two numbers have nearly the same length. If you also use the dot, you win one atom more: `H·9999H999` has ten characters and counts $1 + 9999 \times 999 = 9{,}989{,}002$.
 
 (b) One letter and nine digits: 999,999,999, a hundred times more than in (a). Our program refuses this one, because its limit is six digits.
 
@@ -106,7 +106,7 @@ Count the characters first, and do not forget the brackets and the space. Then a
 :::
 
 ::: answer exr:hlo-square-brackets
-(a) Rules 5, 6 and 3 must name both kinds of brackets. (b) Not without more work: the program must write down which kind was opened. (c) 267.469 g/mol.
+(a) Rules 5 and 6 must name both kinds of brackets. (b) Not without more work: the program must write down which kind was opened. (c) 267.469 g/mol.
 :::
 
 ::: solution exr:hlo-square-brackets
@@ -126,7 +126,7 @@ Count the characters first, and do not forget the brackets and the space. Then a
 
 (b) "*The sign `^`:* it stands at most once, behind the last group, when no bracket is open. Behind it come digits or none, and then `+` or `-`, and nothing after that. The digits are the size of the charge; if there are none, it is 1." The result goes into a box of its own with the kind `int`, and not into the list of atoms. `Na^+` is then +1, and `SO4^2-` is −2.
 
-(c) The atoms have 96.056 g/mol. Two moles of electrons add $2 \times 0.000549 = \qty{0.0011}{g}$, so the ion has 96.057. The third decimal changes by one. For work with a balance this does not matter. For the exact masses of a mass spectrometer it does.
+(c) The atoms have 96.056 g/mol. Two moles of electrons add $2 \times 0.000549 = \qty{0.0011}{g}$, so the ion has 96.057. The third decimal of the sum changes by one. For work with a balance this does not matter. The atomic weight of sulfur alone is open by 0.02, about 20 times as much as the two electrons. For the mass of a single ion in a mass spectrometer, where each atom is one known isotope, they do matter.
 :::
 
 ::: answer exr:hlo-off-by-seventeen
@@ -182,7 +182,7 @@ In (a), replace the leftmost word that can still be replaced. In (c), ask what i
 :::
 
 ::: solution exr:hlo-grammar
-(a) Replace one word at a time:
+(a) Replace one word at a time. In the last two lines we replace two and three words at once, to save room:
 
 ```text
 formula
@@ -221,7 +221,7 @@ The water is what lies between the two masses. In (c), take 100 g of the crystal
 (a) Call the program with the whole formula, and then with the part before the dot. Take the difference, divide it by the first number, and multiply by 100. For blue vitriol:
 $$ \frac{249.677 - 159.602}{249.677} \times 100 = 36.08. $$
 
-(b) $(246.466 - 120.361)/246.466 = 0.5117$, and $(322.186 - 142.036)/322.186 = 0.5591$. More than half of these crystals is water, and they are dry to the hand.
+(b) $(246.466 - 120.361)/246.466 = 0.5117$, and $(322.186 - 142.036)/322.186 = 0.5591$. More than half of these crystals is water, and they look dry.
 
 (c) One mole lost $0.289 \times 249.677 = \qty{72.2}{g}$, and $72.2/18.015 = 4.0$. Four waters have left, and one has stayed: $\ce{CuSO4.H2O}$, with 177.617 g/mol.
 :::
