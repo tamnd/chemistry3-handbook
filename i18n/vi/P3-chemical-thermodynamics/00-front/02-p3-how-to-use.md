@@ -52,10 +52,10 @@ Có hai kiểu bài tập là của riêng tập này.
 **Ranh giới ở đâu?** Có người viết ra một bản sổ, và trông nó có vẻ sai. Thường thì nó đúng, nhưng cho một hệ khác. @fig:p3-the-border là bài đầu tiên. Hãy thử nó trước khi đọc tiếp.
 
 ::: figure fig:p3-the-border {fig=p3-00-the-border width=1}
-Một phút với một chiếc điện thoại và một cục sạc dự phòng trong túi. Ở (a), đường biên đi quanh điện thoại, còn ở (b), nó đi quanh cả hai. Các con số là tự đặt ra.
+Một phút với một chiếc điện thoại và một cục sạc dự phòng trong túi. Ở (a), ranh giới đi quanh điện thoại, còn ở (b), nó đi quanh cả hai. Các con số là tự đặt ra.
 :::
 
-Năng lượng bên trong tăng 80 J hay giảm 20 J? Cả hai. Sợi cáp đi qua đường biên thứ nhất, nên 100 J của nó là công đi vào, và 20 J rời đi dưới dạng nhiệt. Sợi cáp nằm *bên trong* đường biên thứ hai. Không có gì đi qua đường biên này, trừ nhiệt. Điện thoại được thêm 80 J, cục sạc mất 100 J, và cả hai cùng nhau mất 20 J. Hai người cãi nhau về một con số như thế có thể đều đúng, chỉ là chưa ai nói con số ấy thuộc về cái gì. Khi một bài tập trong sách này có vẻ có hai đáp án, trước hết hãy vẽ đường biên.
+Năng lượng bên trong tăng 80 J hay giảm 20 J? Cả hai. Sợi cáp đi qua ranh giới thứ nhất, nên 100 J của nó là công đi vào, và 20 J rời đi dưới dạng nhiệt. Sợi cáp nằm *bên trong* ranh giới thứ hai. Không có gì đi qua ranh giới này, trừ nhiệt. Điện thoại được thêm 80 J, cục sạc mất 100 J, và cả hai cùng nhau mất 20 J. Hai người cãi nhau về một con số như thế có thể đều đúng, chỉ là chưa ai nói con số ấy thuộc về cái gì. Khi một bài tập trong sách này có vẻ có hai đáp án, trước hết hãy vẽ ranh giới.
 
 ## Con số và dấu
 

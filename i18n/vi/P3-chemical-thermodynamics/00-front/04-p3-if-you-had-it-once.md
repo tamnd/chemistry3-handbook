@@ -20,7 +20,7 @@ Không chỉ có mình bạn như thế. Hai trang này dành cho bạn.
 - **$\Delta G$ và $\Delta G^\circ$ bị đọc như một chữ.** Vòng tròn nhỏ chỉ một hỗn hợp gần như không bao giờ có thật. @sec:gib-standard-or-actual và @sec:ext-q-and-k tách chúng ra.
 - **Người ta nhớ một quy tắc, còn giới hạn của nó thì không.** Trong 33 giáo viên hoá học ở Hồng Kông, phần lớn trả lời sai ba câu hỏi về quy tắc của Le Chatelier [@cheung2009]. Quy tắc ấy cũng không sai. Nó chỉ không nói gì ở cái góc mà các câu hỏi đứng (@sec:sqz-rule).
 
-Hãy nhìn lại danh sách ấy lần nữa. Không ý nào trong năm ý là lỗi tính toán. Ở ý nào cũng có một người tính rất giỏi mà không nói con số ấy thuộc về *cái gì*. Vì vậy cuốn sách này làm ba việc chậm hơn khoá học ngày trước của bạn. Nó vẽ đường biên trước tiên. Lần nào nó cũng nói cái gì được giữ không đổi. Và nó viết giới hạn của một công thức ngay bên cạnh công thức.
+Hãy nhìn lại danh sách ấy lần nữa. Không ý nào trong năm ý là lỗi tính toán. Ở ý nào cũng có một người tính rất giỏi mà không nói con số ấy thuộc về *cái gì*. Vì vậy cuốn sách này làm ba việc chậm hơn khoá học ngày trước của bạn. Nó vẽ ranh giới trước tiên. Lần nào nó cũng nói cái gì được giữ không đổi. Và nó viết giới hạn của một công thức ngay bên cạnh công thức.
 
 ## $\Delta G$ là gì {#sec:p3-what-g-is}
 
@@ -40,4 +40,4 @@ Kế hoạch cho tám tuần. Các số ở giữa là số mục: 4.2 là mục
 
 Hãy bỏ qua mọi mục không có trong kế hoạch, và cả các bài tập hai sao và ba sao. Những trang về các ý nghĩ sai thì ngắn, và trang của Chương 2 và Chương 12 rất hợp để đọc trên xe buýt. Đến tuần thứ tám, bạn tính con số trong lời nói đầu. Sau đó, hãy đọc các Chương 8 đến 11 và Chương 14 tuỳ ý bạn, mỗi buổi tối một câu hỏi mà bạn có về chất khí, nước đá, hỗn hợp, muối hay kim loại.
 
-Còn tờ công thức cũ thì sao? Hãy lấy nó ra vào cuối tuần thứ tám. Bên cạnh mỗi dòng, hãy viết đường biên nằm ở đâu, cái gì được giữ không đổi, và khi nào dòng ấy sai. Nếu bạn làm được việc đó, thì bạn không chỉ thi đỗ.
+Còn tờ công thức cũ thì sao? Hãy lấy nó ra vào cuối tuần thứ tám. Bên cạnh mỗi dòng, hãy viết ranh giới nằm ở đâu, cái gì được giữ không đổi, và khi nào dòng ấy sai. Nếu bạn làm được việc đó, thì bạn không chỉ thi đỗ.

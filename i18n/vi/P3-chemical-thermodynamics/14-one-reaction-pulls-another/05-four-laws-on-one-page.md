@@ -22,7 +22,7 @@ Sự ghép là một trong những chữ bị dùng sai nhiều nhất của ho�
 Lời khẳng định cuối cần được nhìn lại lần nữa, vì cái lò có vẻ là một ví dụ cho nó. Than củi cháy dưới một nồi quặng quả có cho nhiệt. Nếu nồi đậy kín thì quặng nóng lên và tách ra một ít, đúng đến mức mà đường của nó trên bản đồ cho phép, và không hơn. Cũng than ấy mà nằm *trong* nồi thì cho một thứ khác: một đối tác cho oxygen (@fig:cou-fire-is-not-a-pump).
 
 ::: figure fig:cou-fire-is-not-a-pump {fig=p3-14-fire-is-not-a-pump width=1}
-Hai cách dùng cùng một thứ than. Bên trái: chỉ có nhiệt đi qua đường biên của nồi, và quặng vẫn là quặng. Bên phải: than ở bên trong, và oxygen có chỗ để đi.
+Hai cách dùng cùng một thứ than. Bên trái: chỉ có nhiệt đi qua ranh giới của nồi, và quặng vẫn là quặng. Bên phải: than ở bên trong, và oxygen có chỗ để đi.
 :::
 
 Vậy một cái lò đốt than vì hai lí do. Một phần than giữ cho chỗ ấy nóng, và phần kia lấy oxygen đi. Nhiệt cũng có thể trả tiền cho một bước hoá học bằng đường vòng, qua một máy hơi nước và một máy phát điện. Khi đó vật chung là electron, và cái máy chỉ giữ lại được phần nhiệt mà Chương 4 cho phép.
@@ -34,7 +34,7 @@ Tập này có bốn định luật. Đây là một câu cho mỗi định lu�
 | Định luật | Trong một câu | Nó cấm điều gì |
 | --- | --- | --- |
 | thứ không | Hai vật cùng cân bằng nhiệt với một vật thứ ba thì cân bằng nhiệt với nhau. | hai nhiệt độ trong một vật đang nằm yên |
-| thứ nhất | Năng lượng không tự sinh ra và không mất đi; nó đi qua đường biên dưới dạng nhiệt, công, hoặc cùng với vật chất. | một cái máy chạy mà không lấy gì vào |
+| thứ nhất | Năng lượng không tự sinh ra và không mất đi; nó đi qua ranh giới dưới dạng nhiệt, công, hoặc cùng với vật chất. | một cái máy chạy mà không lấy gì vào |
 | thứ hai | Entropy của một vật cùng với môi trường của nó không bao giờ giảm. | một cốc nước lạnh sôi lên nhờ lấy nhiệt của căn phòng |
 | thứ ba | Entropy của một tinh thể hoàn hảo tiến về 0 khi nhiệt độ tiến về 0 K. | đi đến 0 K sau một số bước hữu hạn |
 
@@ -44,7 +44,7 @@ Bạn có thể thấy cả bốn cùng làm việc trong một đường của 
 Một đường của bản đồ, đường của kẽm từ 298 đến 1000 K, và điều mà mỗi định luật trong bốn định luật cho nó.
 :::
 
-Ta đã giữ nhiệt độ và áp suất không đổi, và công duy nhất là công của thể tích. Khi đó, định luật thứ hai nói rằng năng lượng Gibbs của những gì ở bên trong đường biên không bao giờ tăng. Trang nào của chương này cũng dùng nó ở dạng ấy. Với một hỗn hợp thì điều này cho ra *một* dấu, dấu của tổng mọi điều có thể cùng xảy ra. Vì vậy một phản ứng kéo được một phản ứng khác, và cũng vì vậy nó không làm được việc ấy từ bên ngoài.
+Ta đã giữ nhiệt độ và áp suất không đổi, và công duy nhất là công của thể tích. Khi đó, định luật thứ hai nói rằng năng lượng Gibbs của những gì ở bên trong ranh giới không bao giờ tăng. Trang nào của chương này cũng dùng nó ở dạng ấy. Với một hỗn hợp thì điều này cho ra *một* dấu, dấu của tổng mọi điều có thể cùng xảy ra. Vì vậy một phản ứng kéo được một phản ứng khác, và cũng vì vậy nó không làm được việc ấy từ bên ngoài.
 
 ## Điều các định luật không nói {#sec:cou-not-said}
 
@@ -58,7 +58,7 @@ Bốn định luật không biết gì về phân tử. Giả sử vật chất 
 
 | Bạn hỏi | Hãy dùng | Chương |
 | --- | --- | --- |
-| Năng lượng đã đi đâu? | một đường biên và một bản kê nhiệt và công | 2 |
+| Năng lượng đã đi đâu? | một ranh giới và một bản kê nhiệt và công | 2 |
 | Phản ứng này cho bao nhiêu nhiệt? | các enthalpy tạo thành, cộng lại cùng với dấu của chúng | 3 |
 | Rốt cuộc điều này có tự xảy ra được không? | entropy của mọi thứ gộp lại | 4 |
 | Entropy trong một bảng từ đâu mà có? | các nhiệt dung, cộng dồn từ chỗ lạnh lên | 5 |
