@@ -2195,6 +2195,11 @@ entries:
     home: A1
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  - en: sampling constant
+    vi: hằng số lấy mẫu
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
   - en: recovery
     vi: độ thu hồi
     home: A1
