@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="145.52pt" viewBox="0 0 311.12 145.52">
 <!-- figure s14-06-cross-against-tetrahedron from figs/S14/s14-06-cross-against-tetrahedron.py, function cross_tetra; fig:shp-cross-against-tetrahedron -->
-<metadata id="m3-figure">{"name": "s14-06-cross-against-tetrahedron", "source": "figs/S14/s14-06-cross-against-tetrahedron.py", "function": "cross_tetra", "labels": ["fig:shp-cross-against-tetrahedron"], "sha256": "8666d0302f534df191bedbadcb6c1d4a9d6506d35347de7ff123beb31c721f28", "kind": "molecule-3d", "alt": "Left, four balls X round a ball A in a flat cross that lies in a pale disc, with 90 degrees between neighbours and empty room above and below. Right, four balls X round A in the four directions of a tetrahedron, with 109.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-cross-against-tetrahedron", "source": "figs/S14/s14-06-cross-against-tetrahedron.py", "function": "cross_tetra", "labels": ["fig:shp-cross-against-tetrahedron"], "sha256": "2d9c78c2aa1ada0ada55218021e4257ed0d832379959cb7735b19509fdab044c", "kind": "molecule-3d", "alt": "Left, four balls X round a ball A in a flat cross that lies in a pale disc, with 90 degrees between neighbours and empty room above and below. Right, four balls X round A in the four directions of a tetrahedron, with 109.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
