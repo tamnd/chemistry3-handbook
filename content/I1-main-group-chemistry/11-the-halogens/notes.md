@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 The story of fluorine is told in most books as a list of heroes. Look at who stands in the list. All of them had a laboratory and a name, and we do not know who washed their dishes. The letters of Ampère and the notes of Davy are quoted here from a modern history [@wisniak2002], and we did not see the letters themselves. For Nicklès and for the last months of Moissan we followed a magazine of the Science History Institute [@sciencehistoryfluorine2026].
 
-The story of perbromate is shorter, and one can read it from titles: "Non-existent compounds" in 1963 [@dasent1963], "Synthesis of perbromates" in 1968 [@appelman1968], "Nonexistent compounds. Two case histories" in 1973 [@appelman1973]. Of these papers, and of the one on the crystal [@siegel1969], we read the titles only. We do not know what the first author wrote about bromine. If you can open his paper, look it up.
+The story of perbromate is shorter, and one can read it from titles: "Non-existent compounds" in 1963 [@dasent1963], "Synthesis of perbromates" in 1968 [@appelman1968], "Nonexistent compounds. Two case histories" in 1973 [@appelman1973]. For this chapter we read only the titles of these papers and of the one on the crystal [@siegel1969]. We do not know what the first author wrote about bromine. If you can open his paper, look it up.
 
 The two cities of Section 11.5 are often told as the victory of chlorine. In Pittsburgh the sand filter came first, and most of the fall came with it. The deaths of each year [@phillips2020] and the years of the filters [@vanderslott2019], put side by side, make this visible.
 :::

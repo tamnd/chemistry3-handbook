@@ -4,11 +4,13 @@ authors: [Evan H. Appelman]
 title: "Synthesis of perbromates"
 journal: Journal of the American Chemical Society
 volume: 90
-number: 7
+number: "7"
 year: 1968
-pages: "1900-1901"
+pages: 1900-1901
 doi: 10.1021/ja01009a040
 open: false
-note: "Only the title was read. This book does not tell the way."
+accessed: 2026-12-23
+note: Only the abstract was read, for the year and the author. This book does not describe how the substance is made.
 uses:
+  I1/01: The year in which the ion was found.
   I1/11: "The year in which perbromate was reported."
