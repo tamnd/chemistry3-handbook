@@ -1,0 +1,12 @@
+id: ethane-1-2-diol
+name: ethane-1,2-diol
+formula: C2H6O2
+charge: 0
+smiles: "OCCO"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.299, -0.25]
+    - [0.433, 0.25]
+    - [-0.433, -0.25]
+    - [-1.299, 0.25]

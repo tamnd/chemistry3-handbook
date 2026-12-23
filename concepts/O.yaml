@@ -58,32 +58,32 @@
     vi: cấu dạng
   forms:
     en: [conformations]
-  home: O1/05-molecules-that-turn
+  home: O1/05-molecules-that-turn/01-a-bond-that-turns
   prerequisites: [covalent-bond]
 - id: conformer
   term:
     en: conformer
   forms:
     en: [conformers]
-  home: O1/05-molecules-that-turn
+  home: O1/05-molecules-that-turn/01-a-bond-that-turns
   prerequisites: [conformation]
 - id: torsional-strain
   term:
     en: torsional strain
     vi: sức căng xoắn
-  home: O1/05-molecules-that-turn
+  home: O1/05-molecules-that-turn/01-a-bond-that-turns
   prerequisites: [conformation]
 - id: steric-hindrance
   term:
     en: steric hindrance
     vi: án ngữ không gian
-  home: O1/05-molecules-that-turn
+  home: O1/05-molecules-that-turn/02-the-curve-of-butane
   prerequisites: [conformation]
 - id: ring-strain
   term:
     en: ring strain
     vi: sức căng vòng
-  home: O1/05-molecules-that-turn
+  home: O1/05-molecules-that-turn/04-rings-under-strain
   prerequisites: [torsional-strain]
 - id: chirality
   term:
@@ -396,7 +396,7 @@
     vi: epoxide
   forms:
     en: [epoxides]
-  home: O1/13-alcohols-ethers-and-epoxides
+  home: O1/13-alcohols-ethers-and-epoxides/05-a-ring-of-three
   prerequisites: [functional-group]
 
 # O2 Organic Chemistry II

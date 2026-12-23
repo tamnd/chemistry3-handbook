@@ -4,7 +4,7 @@ title: Inside Out
 
 A strong wind gets under an umbrella. The ribs go flat, and then they stand up on the other side. The umbrella has the same parts as before, but it is turned inside out. Could a molecule do this?
 
-Look at @fig:sub-three-panels. It shows one SN2 act in three ways. The numbers 1, 2 and 3 are the same moments in all three rows.
+Look at @fig:sub-three-panels. It shows one SN2 act in three ways. The substance is bromomethane, a poisonous gas [@epa2026methylbromide], and only trained people work with it. The numbers 1, 2 and 3 are the same moments in all three rows.
 
 ::: figure fig:sub-three-panels {fig=o1-08-three-panels-sn2 width=1}
 A hydroxide ion and bromomethane: the arrows, the energy and the view in space. For the same bromide with the ethoxide ion, a close relative of hydroxide, the hill is 84 kJ/mol high [@dostrovsky1946]. The height of the right end is drawn by eye. In the lowest row only the oxygen atom of the hydroxide ion is drawn.

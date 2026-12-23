@@ -1,0 +1,1 @@
+- Fixed: Numbers in the plan of A1, found by its second reader: the points of three titration curves, the change of citric acid in salt water, the detection limit with its factor named, and the count of bad kernels in a ship.

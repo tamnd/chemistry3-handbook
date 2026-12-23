@@ -35,7 +35,7 @@ The names of the substances are those of today. The papers say β-n-octyl bromid
 ## Uncertainty
 
 - **The value for the pure bromide is itself a calculation.** Page 1199 finds 33.8 in four steps. The highest measured value is 32.5, so the true one is not lower. 38.1 and 35.1 are upper limits that rest on assumptions, and an ether gives 33.8. Every excess of 2-bromooctane that somebody calculates with it has this uncertainty.
-- For 1-phenylethyl chloride no value for one hand was known. The paper says so on page 1204 and uses the highest value, 53.8 degrees at 10 cm. So the excess of a chloride is too high if the true value is higher.
+- For 1-phenylethyl chloride no value for one hand was known. The paper says so on page 1204 and uses the highest value, 53.8 degrees at 10 cm. So the excess of a chloride is too high if the true value is higher. It is higher: R. L. Burwell and A. D. Shields put it between 109 and 133 degrees in 1953 (`burwell1953`). With their limits a chloride of 1937 has less than half of the excess that it seems to have, and what the product kept is 2.0 to 2.5 times as much as the paper says.
 - The rotation of the octanol was not read from the alcohol. The authors measured its hydrogen phthalate in ethanol and calculated the alcohol from it (pages 1198 and 1201).
 - Runs 1a and 1b are the same experiment with two chlorides, and they give 9.3 and 6.1 degrees for the standard chloride. So a single number of this table is good to about a third of its value when it is small.
 - Three printed numbers do not follow from their neighbours to the last digit. From 2.54 and 24.54 we get 3.50 and the page has 3.46. For runs 7 and 9a we get 48.5 and 36.3, and the page has 48.2 and 36.2. We typed what is printed.
