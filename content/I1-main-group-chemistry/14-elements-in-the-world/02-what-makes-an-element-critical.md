@@ -17,7 +17,7 @@ Why is this so? Lead has ores. Somewhere water or heat has brought it together, 
 ::: misconception mis:cri-rare (Rare means critical)
 *"An element is in danger when there is little of it in the Earth."*
 
-Iodine is one of the scarcest elements of this volume in the rock, about 0.5 g in a tonne. Yet the salt with iodine is in every shop. Phosphorus is two thousand times more common, and the European Union has it on its list of critical materials. What counts is who digs, whether there is another way, and how much hangs on it. We found no study that asked how many people hold the wrong idea.
+Iodine is one of the scarcest elements of this volume in the rock, about 0.5 g in a tonne. Yet the salt with iodine is in every shop. Phosphorus is two thousand times more common, and the European Union has it on its list of critical materials. What counts is who digs, whether there is another way, and how much hangs on it (@sec:cri-two-axes). We found no study that asked how many people hold the wrong idea.
 :::
 
 ::: example ex:cri-mined-2024 (What came out of the ground in 2024)

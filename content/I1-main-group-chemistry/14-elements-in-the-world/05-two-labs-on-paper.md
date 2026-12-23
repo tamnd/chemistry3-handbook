@@ -70,11 +70,11 @@ The numbers for helium, in million cubic metres: United States 81, Qatar 64, Rus
 Two orders of the same twelve elements. Left, list A with three measures. Right, list B with two. A line that crosses many others belongs to an element whose place depends on the choice.
 :::
 
-**Helium.** The sum is 185, and the shares are 0.44, 0.35, 0.09, 0.06, 0.03, 0.02 and 0.02. The squares add up to 0.32, as with three equal countries.
+**Helium.** The sum is 185, and the shares are 0.44, 0.35, 0.09, 0.06, 0.03, 0.02 and 0.02. The squares add up to 0.32, or 0.33 if you square the rounded shares. That is about the same as three equal countries.
 
 **List A.** Ga 8.8, S 7.0, I 6.7, He 6.6, In 6.2, P 4.2, K 3.9, Sb 2.9, F 2.5, Li 1.9, Al 1.2, Sn 0.4.
 
-**List B.** Ga 8.2, I 7.6, P 6.3, K 5.9, S 5.5, He 5.0, In 4.3, F 3.8, Li 2.8, Sb 1.9, Al 1.9, Sn 0.7.
+**List B.** Ga 8.2, I 7.6, P 6.2, K 5.9, S 5.5, He 5.0, In 4.3, F 3.8, Li 2.8, Sb 1.9, Al 1.9, Sn 0.7.
 
 Gallium is first in both, and tin is last in both. Sulfur falls from the second place to the fifth, because it lives from coming along. Phosphorus climbs from the sixth place to the third. Between these ends you can move an element by two or three places without telling a lie.
 

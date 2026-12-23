@@ -44,6 +44,12 @@ And the other side? A field does not keep all that it is given. Rain takes nitra
 Left: people, as thirty heads, and the share that lives on nitrogen from factories. Right: nitrogen and phosphorus that rivers bring to the sea, in 1900 and in 2000. Data: [@fowler2013; @beusen2016]. The numbers for the rivers come from a model.
 :::
 
+::: misconception mis:cri-natural (What comes from nature is harmless)
+*"Manure is natural, so it does no harm to the lake. Only the fertilizer from the factory does."*
+
+A nitrate ion from manure and one from a sack are the same ion. A lake cannot tell them apart, and neither can the algae. What differs is what else is in the heap, and how fast it is set free. An atom keeps no memory of where it came from (@sec:cri-not-used-up). In a study in Switzerland many people held natural substances for harmless and synthetic ones for harmful [@saleh2019].
+:::
+
 Fertilizers also have to be stored with care. Ammonium nitrate is one of them, and stores of it have exploded, so in many countries laws say how it may be kept.
 
 "Stop the fertilizer" and "use as much as you like" are both bad answers. Between them lies the work: the right amount, at the right time, near the root. In your own words, who pays when a field gets twice what it needs? The farmer pays for the sack, and the fisherman pays for the rest.
@@ -93,7 +99,7 @@ So "one day we will only recycle" is true for a world in which the use no longer
 ::: misconception mis:cri-date (Reserves over use give the year when it ends)
 *"The reserves of lithium last for 125 years, so in 2150 there is no more."*
 
-The division is right: 30 million tonnes over 240,000 tonnes a year is 125 years [@usgslithium2025]. But the same division gave 221 years in the edition of 2020. In five years a hundred years went by. The use had tripled, and the reserves had grown as well, from 17 to 30 million tonnes. A reserve is what is known and pays today. It is a list in a drawer, and not the bottom of a barrel. We found no study of this idea in class.
+The division is right: 30 million tonnes over 240,000 tonnes a year is 125 years [@usgslithium2025]. But the same division gave 221 years in the edition of 2020. In five years a hundred years went by. The use had tripled, and the reserves had grown as well, from 17 to 30 million tonnes. A reserve is what is known and pays today. It is a list in a drawer, and not the bottom of a barrel. Ask how patient the store is, as in @sec:cri-how-long, and not when it ends. We found no study of this idea in class.
 :::
 
 ::: figure fig:cri-runs-out {fig=i1-14-misconception-runs-out width=0.95}
