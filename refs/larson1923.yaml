@@ -12,3 +12,5 @@ url: https://archive.org/details/dli.ernet.229538
 accessed: 2026-12-22
 open: true
 note: Measured percentages of ammonia at equilibrium from 325 to 1000 °C and from 10 to 100 atm, reached from both sides. Read in a scan of volume 45 at the Internet Archive.
+uses:
+  P3/05: "Eight yields at 10 atm from 325 to 500 °C, from which the slope of the Gibbs energy follows."

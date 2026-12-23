@@ -1,0 +1,12 @@
+key: lewis1923
+type: book
+authors: [Gilbert Newton Lewis, Merle Randall]
+title: "Thermodynamics and the Free Energy of Chemical Substances"
+publisher: McGraw-Hill
+year: 1923
+url: https://archive.org/details/dli.ernet.4529
+accessed: 2026-12-23
+open: true
+note: "The textbook that brought entropy and the Gibbs energy to chemists. Chapter 31 has the third law and the tests of it. Read in a scan at the Internet Archive."
+uses:
+  P3/05: "The two crystals of tin (page 450) and the crystal and the glass of glycerol (page 444)."
