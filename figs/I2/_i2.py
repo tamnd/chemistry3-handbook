@@ -12,9 +12,9 @@ from chb.figlib import boxes, tint
 
 METAL, DISC = "#475569", "#CBD5E1"                 # the metal: its line and its disc
 INSIDE, OUTSIDE = "#1D4ED8", "#B45309"             # a ligand, inside the bracket; an ion outside
-AIMS, BETWEEN = "#BE123C", "#0F6868"               # an orbital that aims at a ligand; one that aims between
+AIMS, BETWEEN = "#7C3AED", "#0F6868"               # an orbital that aims at a ligand; one that aims between
 FREED = "#0E7490"                                  # water that was held and is free now
-RIGHT, WRONG = "#0F6868", "#BE123C"
+RIGHT, WRONG = "#15803D", "#BE123C"                # only for the hook and the cross, so not the colours of the shelves
 STRUT = r"\strut "                                 # keeps the words of a row on one line
 
 LINES = ("formula", "neighbours and shape", "oxidation number", "d electrons", "gap", "spin", "strongest constant", "one ligand stays")

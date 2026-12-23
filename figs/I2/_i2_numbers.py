@@ -2,6 +2,9 @@
 A figure takes its number from here, so that a corrected value changes on every page. Correct a number here and in the plan in the
 same pull request, and say from which source. Table J, the characters, is _i2_symmetry.py.
 
+Left out, because a figure needs more than one number of them or the plan still has to look something up: the hexol ion of Table B, the heats
+of copper with ammonia and with en (Table F has them without a clear strength).
+
 A constant always has its ionic strength beside it. Never take the difference of two constants of different strengths.
 
 Run the file to check it: the moments, the humps, the times and the heights are worked out again.
@@ -23,6 +26,7 @@ SALTS = (
     ("K[Co(NO2)4(NH3)2]", 2, 99.3, 1000), ("K[PtCl3(NH3)]", 2, 106.8, 1000), ("K[PtCl5(NH3)]", 2, 108.5, 125),
     ("[Co(NO2)3(NH3)3]", 0, 7.4, 500), ("cis-[PtCl2(NH3)2]", 0, 1.17, 1000), ("trans-[PtCl4(NH3)2]", 0, 3.52, 1000),
     ("cis-[PtCl4(NH3)2]", 0, 6.99, 1000))
+NOT_FIRST = {"trans-[PtCl2(NH3)2]": 22.4}       # it dissolves so slowly that the water had to be warmed: no reading at once, so no count of ions
 SLOW = {"cis-[PtCl2(NH3)2]": ((0, 1.17), (30, 11.03), (180, 21.87)), "trans-[PtCl4(NH3)2]": ((0, 3.52), (60, 33.40)),
         "cis-[PtCl4(NH3)2]": ((0, 6.99), (15, 20.52)), "K[PtCl5(NH3)]": ((0, 108.5), (360, 211.8)),
         # the green salt in 500 L; the last value has no time in the paper
@@ -76,7 +80,8 @@ CHROMIUM_BANDS = {"[Cr(H2O)6]3+": (17000, 24000), "emerald": (16260, 23700), "ru
 ORDER = ("I-", "Br-", "Cl-", "F-", "C2O4 2-", "H2O", "NH3", "en", "CN-", "CO")      # the ligands of this volume, from small to large gap
 
 # Table D: International Critical Tables 6 (1929), pages 357 to 360. Salt: (molar mass for one metal, unpaired electrons, correction for the
-# closed shells in 1e-6 cm^3/mol (an estimate), ((kelvin, specific susceptibility in 1e-6 cm^3/g), ...))
+# closed shells in 1e-6 cm^3/mol (an estimate), ((kelvin, specific susceptibility in 1e-6 cm^3/g), ...)). The table gives no temperature for the
+# nitrate of chromium: 293 K is an assumption, and a caption says so
 MAGNETS = {
     "(NH4)2Mn(SO4)2.6H2O": (391.22, 5, -200, ((14.9, 756), (20.4, 547), (77.4, 141.4), (169.2, 65.6), (289.8, 37.8))),
     "(NH4)2Fe(SO4)2.6H2O": (392.13, 4, -200, ((14.6, 547), (77.2, 121.6), (290.4, 32.6))),
@@ -85,10 +90,13 @@ MAGNETS = {
     "CuSO4.5H2O": (249.68, 1, -120, ((291, 5.9),)),
     "(NH4)Fe(SO4)2.12H2O": (482.18, 5, -240, ((14.8, 598), (290.2, 30.4))),
     "K3[Fe(CN)6]": (329.24, 1, -130, ((125, 14.43), (294, 7.08))),
+    "Cr(NO3)3.9H2O": (400.15, 3, -160, ((293, 13.75),)),
     "Gd2(SO4)3.8H2O": (373.40, 7, -140, ((290, 72.9),))}
-MOMENTS = {"(NH4)2Mn(SO4)2.6H2O": (5.94, 5.91, 5.86, 5.91, 5.89), "(NH4)2Fe(SO4)2.6H2O": (5.00, 5.44, 5.49),
-           "(NH4)2Co(SO4)2.6H2O": (3.89, 4.39, 4.89), "(NH4)2Ni(SO4)2.6H2O": (3.09, 3.12, 3.23, 3.18), "CuSO4.5H2O": (1.93,),
-           "(NH4)Fe(SO4)2.12H2O": (5.83, 5.88), "K3[Fe(CN)6]": (2.21, 2.41), "Gd2(SO4)3.8H2O": (7.97,)}      # as the plan has them
+NONMAGNETIC = {"K4[Fe(CN)6].3H2O": -0.42, "[Co(NH3)6]Cl3": -0.38, "Fe(CO)5": -0.40, "K2[PtCl4]": -0.356}    # 1e-6 cm^3/g, no unpaired electron
+MOMENTS = {"(NH4)2Mn(SO4)2.6H2O": (5.94, 5.91, 5.86, 5.92, 5.89), "(NH4)2Fe(SO4)2.6H2O": (5.01, 5.44, 5.49),
+           "(NH4)2Co(SO4)2.6H2O": (3.88, 4.39, 4.89), "(NH4)2Ni(SO4)2.6H2O": (3.10, 3.12, 3.23, 3.18), "CuSO4.5H2O": (1.93,),
+           "(NH4)Fe(SO4)2.12H2O": (5.84, 5.88), "K3[Fe(CN)6]": (2.21, 2.41), "Gd2(SO4)3.8H2O": (7.97,),
+           "Cr(NO3)3.9H2O": (3.64,)}
 
 # Table E: heats of formation in kJ/mol at 298.15 K (wagman1982): the ion in the gas and in water. V and Ti have no value in water
 IONS = {"Ca": (1925.90, -542.83), "Cr": (2655.71, -143.5), "Mn": (2519.69, -220.75), "Fe": (2749.93, -89.1), "Co": (2844.20, -58.2),
@@ -106,15 +114,21 @@ BETA = {
 HEAT = {("Ni", "NH3", 2): (-102.5, -171.1), ("Ni", "en", 1): (-117.6, -44.8)}                           # kJ/mol and J/(K mol)
 FIRST_EN = {"Mn": 2.74, "Fe": 4.26, "Co": 5.5, "Ni": 7.32, "Cu": 10.5, "Zn": 5.66}                      # I = 0, PHREEQC
 EDTA = {"Mg": 10.57, "Ca": 12.42, "Mn": 15.6, "Fe(II)": 16.0, "Co": 18.17, "Ni": 20.1, "Cu": 20.5, "Zn": 18.0, "Al": 19.1, "Fe(III)": 27.7}
+CU_NH3_FOURTH = 12.6                                                         # log beta_4 of copper with ammonia at I = 1; the first three are for I = 0
+CYCLAM, OPEN_CHAIN = {"Ni": (22.2, -100.8), "Cu": (28.1, -135.6)}, {"Ni": (16.0, -70.7), "Cu": (23.2, -110.9)}
+# log K and heat in kJ/mol, 2,3,2-tet at I = 1. For cyclam the strength lies between 0.1 and 1 and is to look up before a difference is taken
+CROWN_HEAT, CRYPTAND_HEAT = {"K": -24.7}, {"K": -47.3}                       # kJ/mol
 CROWN = {"Na": 0.80, "K": 2.06, "Rb": 1.56, "Cs": 0.95, "Ba": 3.81}                                     # 18-crown-6, I = 0
 CRYPTAND = {"Na": 4.0, "K": 5.5, "Ba": 9.6}                                                             # [2.2.2], I = 0.1
 
-# Table G: log K_1 of halides at 25 °C (NIST SRD 46), F, Cl, Br, I. STRENGTH has the ionic strength where it is not 1.0
+# Table G: log K_1 of halides (NIST SRD 46), F, Cl, Br, I. STRENGTH has the ionic strength where it is not 1.0, CELSIUS the temperature where
+# it is not 25
 HALIDES = {
     "Al3+": (6.09, None, None, None), "Fe3+": (5.15, 0.63, -0.3, None), "In3+": (3.70, 2.20, 1.93, 0.99), "Cu2+": (0.9, -0.2, -0.64, None),
     "Zn2+": (0.6, -0.3, -0.50, -1.5), "Pb2+": (1.44, 0.90, 1.08, 1.4), "Bi3+": (None, 2.4, 2.22, 3.63), "Cd2+": (0.6, 1.35, 1.56, 1.89),
     "Ag+": (-0.32, 3.36, 4.3, 8.1), "Pd2+": (None, 4.47, 5.17, 6.08), "Hg2+": (1.03, 6.74, 9.07, 12.87)}
 STRENGTH = {"In3+": (1, 1, 1, 2), "Zn2+": (1, 1, 2, 3), "Bi3+": (1, 1, 1, 0.5), "Ag+": (1, 1, 0.1, 4), "Hg2+": (0.5, 0.5, 0.5, 0.5)}
+CELSIUS = {"In3+": (25, 20, 20, 25)}
 MERCURY_HEAT = (4.2, -23.0, -42.3, -75.3)                                    # kJ/mol at I = 0.5; the first is less certain
 ALUMINIUM_FLUORIDE = {"I": 0.1, "logK": 6.42, "heat": 4.6, "entropy": 138.5}
 
@@ -129,7 +143,7 @@ FORMS = {"MA5B": ((1, 1), (1, 1), (1, 1)), "MA4B2": ((2, 2), (4, 3), (3, 3)), "M
 
 
 def moment(salt, k):
-    """The moment in Bohr magnetons from the reading number k of a salt of Table D."""
+    """The moment in Bohr magnetons from the reading number k of a salt of Table D. 2.828 is a number for cgs units: chi in cm^3/mol, T in K."""
     mass, _, shells, readings = MAGNETS[salt]
     kelvin, chi = readings[k]
     return 2.828 * math.sqrt((chi * mass - shells) * 1e-6 * kelvin)
@@ -170,7 +184,7 @@ def nanometres(wavenumber):
 def check():
     for salt, printed in MOMENTS.items():
         for k, value in enumerate(printed):
-            assert abs(moment(salt, k) - value) < 0.016, (salt, k, moment(salt, k), value)
+            assert abs(moment(salt, k) - value) <= 0.0051, (salt, k, moment(salt, k), value)
     for metal, value in HUMPS.items():
         assert abs(below_the_lines(metal) - value) < 0.6, (metal, below_the_lines(metal))
     for metal, value in {"Cr": 100, "Fe": 50, "Co": 89, "Ni": 122, "Cu": 89}.items():
@@ -184,6 +198,8 @@ def check():
     assert abs(energy(9.05) - (heat - T0 * entropy / 1000)) < 0.4
     a = ALUMINIUM_FLUORIDE
     assert abs(energy(a["logK"]) - (a["heat"] - T0 * a["entropy"] / 1000)) < 0.1
+    for row in (*STRENGTH.values(), *CELSIUS.values()):
+        assert len(row) == 4
     assert round(energy(HALIDES["Hg2+"][3]) - energy(HALIDES["Hg2+"][1])) == -35
     assert round(GAP["[Ti(H2O)6]3+"][0] * KJ) == 243 and round(nanometres(20300)) == 493
 

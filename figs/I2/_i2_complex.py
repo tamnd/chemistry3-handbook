@@ -199,7 +199,8 @@ def bridge(c, p, q, about, r=0.34, colour="#1D4ED8", bulge=1.45, width=1.6):
 
 
 def check():
-    """The count of forms for MA4B2 and MA3B3 on the places of this file: hexagon 3 and 3, prism 3 and 3, octahedron 2 and 2."""
+    """The count of forms for MA4B2 and MA3B3 on the places of this file: hexagon 3 and 3, prism 3 and 3, octahedron 2 and 2.
+    Mirror images count as one here. FORMS in _i2_numbers.py also counts them as two, and the prism then has 4 and 4."""
     from itertools import combinations
     # each frame as points of an ideal shape in space. Two forms are one when all the distances between the marked places agree
     h = [(math.sin(k * math.pi / 3), math.cos(k * math.pi / 3), 0) for k in range(6)]
