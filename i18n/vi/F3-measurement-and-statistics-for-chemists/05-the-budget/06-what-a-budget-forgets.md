@@ -22,7 +22,7 @@ Năm 1913 Robert Millikan công bố giá trị của ông cho điện tích c�
 - khoảng cách giữa hai vạch ngắm trong kính ngắm: nhiều nhất 0,1 phần trăm.
 
 ::: figure fig:bud-millikan-drop {fig=f3-05-millikan-drop width=0.9}
-Chỗ nằm của bốn điều chưa chắc. Một giọt dầu rơi qua không khí giữa hai bản, rồi một điện áp kéo nó lên lại. Người quan sát đo thời gian giọt đi từ vạch ngắm này đến vạch ngắm kia. Cả 58 giọt đều đi qua cùng không khí, giữa cùng hai bản. Hình không theo tỉ lệ.
+Bốn điều chưa chắc nằm ở đâu. Một giọt dầu rơi qua không khí giữa hai bản, rồi một điện áp kéo nó lên lại. Người quan sát đo thời gian giọt đi từ vạch ngắm này đến vạch ngắm kia. Cả 58 giọt đều đi qua cùng không khí, giữa cùng hai bản. Hình không theo tỉ lệ.
 :::
 
 Rồi ông lấy căn bậc hai của tổng các bình phương, như ta đã làm. Bốn dòng 0,1 cho $\sqrt{4} \times 0{,}1 = 0{,}2$ phần trăm. Kết quả của ông là 4,774 ± 0,009 theo đơn vị thời ấy, tức $10^{-10}$ đơn vị tĩnh điện. Đó là một bảng thành phần mẫu mực. Ông thấy rằng đo lại không giúp gì cho ông. Ông tìm những cái đẩy chung, gọi tên chúng, và cho mỗi cái một độ lớn cùng một lí do.
@@ -60,7 +60,7 @@ Vì sao năm con đường lại cùng dẫn đến một giá trị sai? Ngày 
 
 ## Ba phép thử {#sec:bud-three-tests}
 
-Điều gì có thể cho thấy dòng bị thiếu sớm hơn? Có ba phép thử, và mỗi phép thử đều mù với một điều gì đó.
+Điều gì có thể cho thấy dòng bị thiếu sớm hơn? Có ba phép thử, và mỗi phép thử đều có một điều nó không nhìn thấy.
 
 **Một giá trị đã biết.** Bạn làm công việc của mình trên một vật mà giá trị đã biết, rồi xem giá trị ấy có nằm trong khoảng của bạn không. Suốt chương này ta đã làm như thế. @fig:bud-known-value-inside gom bốn kết quả lại. Nếu giá trị đã biết nằm ngoài, cách hai hay ba lần $u$ của bạn, thì có một dòng bị thiếu hoặc quá nhỏ.
 
@@ -96,5 +96,5 @@ Còn nếu một phép thử không qua thì sao? Cách rẻ tiền là kéo dà
 1. Millikan đưa ra các giới hạn 0,1 phần trăm và cộng chúng như các bình phương. Hãy coi mỗi giới hạn là một hình phẳng. Khi đó độ không đảm bảo đo chuẩn của ông là bao nhiêu, và chỗ chênh gấp mấy lần nó?
 2. Mười lần đổ đầy một cái ca phân tán 0,9 phần trăm, đúng như nói trước. Điều nào sau đây vẫn có thể xảy ra: một vạch sai, một cái cân sai, một con mắt lúc nào cũng đặt quá cao?
 3. Kết quả của bạn có giá trị đã biết nằm trong khoảng, còn của bạn mình thì không. Phép đo của bạn có tốt hơn không?
-4. Hai phòng thí nghiệm đo cùng một mẫu nước bằng cùng một kiểu máy và cho kết quả khớp nhau. Đó là phép thử nào, và nó mù với điều gì?
+4. Hai phòng thí nghiệm đo cùng một mẫu nước bằng cùng một kiểu máy và cho kết quả khớp nhau. Đó là phép thử nào, và nó không nhìn thấy điều gì?
 :::
