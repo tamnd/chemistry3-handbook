@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s13-05-lab-film-or-disc from figs/S13/s13-05-lab-film-or-disc.py, function ways; fig:fla-lab-film-or-disc -->
-<metadata id="m3-figure">{"name": "s13-05-lab-film-or-disc", "source": "figs/S13/s13-05-lab-film-or-disc.py", "function": "ways", "labels": ["fig:fla-lab-film-or-disc"], "sha256": "f3a7af6a9b27386b2774d7e2e1c8f5a44badd76d271d60b23ae45fd43aa1c573", "kind": "drawing", "alt": "Left: light from a slit goes through a film. One part goes straight on, and beside it the light spreads into violet, blue, green, yellow and red. Right: a whole disc is held flat like a plate below the eye. Light from a lamp with a cover, two metres away, comes from it to the eye in colours."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-lab-film-or-disc", "source": "figs/S13/s13-05-lab-film-or-disc.py", "function": "ways", "labels": ["fig:fla-lab-film-or-disc"], "sha256": "969c2ec866f9b443286460b195b7f2d4e9a079915137e019da799e02c3e3be84", "kind": "drawing", "alt": "Left: light from a slit goes through a film. One part goes straight on, and beside it the light spreads into violet, blue, green, yellow and red. Right: a whole disc is held flat like a plate below the eye. Light from a lamp with a cover, two metres away, comes from it to the eye in colours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

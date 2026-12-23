@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure s13-05-match-the-lamp from figs/S13/s13-05-match-the-lamp.py, function match; fig:fla-match-the-lamp -->
-<metadata id="m3-figure">{"name": "s13-05-match-the-lamp", "source": "figs/S13/s13-05-match-the-lamp.py", "function": "match", "labels": ["fig:fla-match-the-lamp"], "sha256": "1bb91fbc3b5eb5674dd7791e9c47b7918064487f01f2dc9f7b5ae5f164f1c46c", "kind": "spectrum", "alt": "Above, an unknown lamp with a line at 405, one at 436, one at 546 and two close together near 578 nanometres. Below, the lines of hydrogen, helium and mercury. Only those of mercury stand under the lines of the lamp."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-match-the-lamp", "source": "figs/S13/s13-05-match-the-lamp.py", "function": "match", "labels": ["fig:fla-match-the-lamp"], "sha256": "c42ed0e21221eff523cb475a2b70683ed8b69b11871d7a0ec83726a6df28741d", "kind": "spectrum", "alt": "Above, an unknown lamp with a line at 405, one at 436, one at 546 and two close together near 578 nanometres. Below, the lines of hydrogen, helium and mercury. Only those of mercury stand under the lines of the lamp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

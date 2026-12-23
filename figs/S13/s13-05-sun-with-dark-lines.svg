@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure s13-05-sun-with-dark-lines from figs/S13/s13-05-sun-with-dark-lines.py, function sun; fig:fla-sun-with-dark-lines -->
-<metadata id="m3-figure">{"name": "s13-05-sun-with-dark-lines", "source": "figs/S13/s13-05-sun-with-dark-lines.py", "function": "sun", "labels": ["fig:fla-sun-with-dark-lines"], "sha256": "37853aa8ae31d76e5875a81df2bc1ab31807755cec977d413c8879ed88e8b8fc", "kind": "spectrum", "alt": "Above, a band of all colours, the light of the Sun, with five dark lines at 410, 434, 486, 589 and 656 nanometres. Below it, two dark strips with bright lines: hydrogen has four of the places and sodium has the one at 589."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-sun-with-dark-lines", "source": "figs/S13/s13-05-sun-with-dark-lines.py", "function": "sun", "labels": ["fig:fla-sun-with-dark-lines"], "sha256": "44830bbb5eb040f75cda99fae81e32aee53034598590e871a0edfdfbbc2721cd", "kind": "spectrum", "alt": "Above, a band of all colours, the light of the Sun, with five dark lines at 410, 434, 486, 589 and 656 nanometres. Below it, two dark strips with bright lines: hydrogen has four of the places and sodium has the one at 589."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

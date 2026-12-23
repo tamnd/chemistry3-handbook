@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.79pt" height="162.07pt" viewBox="0 0 366.79 162.07">
 <!-- figure s13-05-steps-get-closer from figs/S13/s13-05-steps-get-closer.py, function closer; fig:fla-steps-get-closer -->
-<metadata id="m3-figure">{"name": "s13-05-steps-get-closer", "source": "figs/S13/s13-05-steps-get-closer.py", "function": "closer", "labels": ["fig:fla-steps-get-closer"], "sha256": "82da9b5fbc4a37265a5fb51bfe695b0d3f38cfb3dbc5d6ea9cfb929fa5e945d2", "kind": "drawing", "alt": "A bar of 13.6 electronvolts from step 1 of hydrogen to the place where the electron is free. The piece from step 1 to step 2 takes 10.2 of it, and the piece to step 3 takes 1.89. The last 1.51 electronvolts are drawn again, larger: 0.66 to step 4, 0.31 to step 5, 0.16 to step 6 and 0.38 for all the steps after it."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-steps-get-closer", "source": "figs/S13/s13-05-steps-get-closer.py", "function": "closer", "labels": ["fig:fla-steps-get-closer"], "sha256": "5c64fe64dac3bd8ee4288ecb893b39444946f4db932fe218963547870964df6a", "kind": "drawing", "alt": "A bar of 13.6 electronvolts from step 1 of hydrogen to the place where the electron is free. The piece from step 1 to step 2 takes 10.2 of it, and the piece to step 3 takes 1.89. The last 1.51 electronvolts are drawn again, larger: 0.66 to step 4, 0.31 to step 5, 0.16 to step 6 and 0.38 for all the steps after it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

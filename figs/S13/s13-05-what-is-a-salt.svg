@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.43pt" height="151.27pt" viewBox="0 0 365.43 151.27">
 <!-- figure s13-05-what-is-a-salt from figs/S13/s13-05-what-is-a-salt.py, function salt; fig:fla-what-is-a-salt -->
-<metadata id="m3-figure">{"name": "s13-05-what-is-a-salt", "source": "figs/S13/s13-05-what-is-a-salt.py", "function": "salt", "labels": ["fig:fla-what-is-a-salt"], "sha256": "33bb8e57a74b50edceadd75b88346263d9bc31da3626f85461db6bf5cea0d9ca", "kind": "particles", "alt": "Two flat pieces of crystal. On the left six sodium ions with charge plus 1 and six chloride ions with charge minus 1 stand by turns like the fields of a chess board: plus 6 and minus 6 give zero. On the right four calcium ions with charge 2 plus stand among eight chloride ions: plus 8 and minus 8 give zero."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-what-is-a-salt", "source": "figs/S13/s13-05-what-is-a-salt.py", "function": "salt", "labels": ["fig:fla-what-is-a-salt"], "sha256": "143b39cbe3904cf1d7ee9ce7dfc3eaafb38dd81753b766f32b3c82e2bbb278ac", "kind": "particles", "alt": "Two flat pieces of crystal. On the left six sodium ions with charge plus 1 and six chloride ions with charge minus 1 stand by turns like the fields of a chess board: plus 6 and minus 6 give zero. On the right four calcium ions with charge 2 plus stand among eight chloride ions: plus 8 and minus 8 give zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

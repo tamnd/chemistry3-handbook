@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s13-05-problem-unknown-star from figs/S13/s13-05-problem-unknown-star.py, function star; fig:fla-problem-unknown-star -->
-<metadata id="m3-figure">{"name": "s13-05-problem-unknown-star", "source": "figs/S13/s13-05-problem-unknown-star.py", "function": "star", "labels": ["fig:fla-problem-unknown-star"], "sha256": "49173ec0d76c021eb02ce64310029163b6b1f0e2c273ec48184823272632b326", "kind": "spectrum", "alt": "A band of all colours with six dark lines at 410, 423, 434, 486, 589 and 656 nanometres. Below it the bright lines of hydrogen, helium, sodium and mercury on the same axis."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-problem-unknown-star", "source": "figs/S13/s13-05-problem-unknown-star.py", "function": "star", "labels": ["fig:fla-problem-unknown-star"], "sha256": "a5b2cf9fa31ffa6a2cc39fc33d25caa8f870b0bfe5388ee2ac088b335d7c3166", "kind": "spectrum", "alt": "A band of all colours with six dark lines at 410, 423, 434, 486, 589 and 656 nanometres. Below it the bright lines of hydrogen, helium, sodium and mercury on the same axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

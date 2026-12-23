@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure s13-05-drops-on-the-ladder from figs/S13/s13-05-drops-on-the-ladder.py, function drops; fig:fla-drops-on-the-ladder -->
-<metadata id="m3-figure">{"name": "s13-05-drops-on-the-ladder", "source": "figs/S13/s13-05-drops-on-the-ladder.py", "function": "drops", "labels": ["fig:fla-drops-on-the-ladder"], "sha256": "a3a52d5462508c5d072da0d2f7715bf6bc97a3c7a9d58696e07af18194a232fd", "kind": "energy-profile", "alt": "Six steps of hydrogen, drawn with equal gaps. Fifteen arrows go down, sorted by the step where they end: five end on step 1 and are ultraviolet, four end on step 2 and have the colours red, blue green, blue and violet, three end on step 3, two on step 4 and one on step 5, and these six are infrared."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-drops-on-the-ladder", "source": "figs/S13/s13-05-drops-on-the-ladder.py", "function": "drops", "labels": ["fig:fla-drops-on-the-ladder"], "sha256": "6d6bdd8b9506e4203fef2617b57fd08f3538c2b5c3a66cd2ce46b98eae710885", "kind": "energy-profile", "alt": "Six steps of hydrogen, drawn with equal gaps. Fifteen arrows go down, sorted by the step where they end: five end on step 1 and are ultraviolet, four end on step 2 and have the colours red, blue green, blue and violet, three end on step 3, two on step 4 and one on step 5, and these six are infrared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s13-05-line-is-not-a-level from figs/S13/s13-05-line-is-not-a-level.py, function lines; fig:fla-line-is-not-a-level -->
-<metadata id="m3-figure">{"name": "s13-05-line-is-not-a-level", "source": "figs/S13/s13-05-line-is-not-a-level.py", "function": "lines", "labels": ["fig:fla-line-is-not-a-level"], "sha256": "bd15ad26e0fa27a7d80ccee5ba69a1abd38a0e07134bff1a77b1194fc5d7be63", "kind": "energy-profile", "alt": "Two atoms. The left one has steps at 0 and 2 electronvolts, one arrow down, and one line at 2 on the scale of packets below it. The right one has steps at 0, 2 and 3 electronvolts, three arrows down, and three lines, at 1, 2 and 3 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-line-is-not-a-level", "source": "figs/S13/s13-05-line-is-not-a-level.py", "function": "lines", "labels": ["fig:fla-line-is-not-a-level"], "sha256": "2c57deaea2a0f378228221348968528446f543b2dd18f27ba30b9d5fb1051bfd", "kind": "energy-profile", "alt": "Two atoms. The left one has steps at 0 and 2 electronvolts, one arrow down, and one line at 2 on the scale of packets below it. The right one has steps at 0, 2 and 3 electronvolts, three arrows down, and three lines, at 1, 2 and 3 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

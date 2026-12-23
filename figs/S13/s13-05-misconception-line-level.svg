@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.26pt" height="185.12pt" viewBox="0 0 369.26 185.12">
 <!-- figure s13-05-misconception-line-level from figs/S13/s13-05-misconception-line-level.py, function pair; fig:fla-misconception-line-level -->
-<metadata id="m3-figure">{"name": "s13-05-misconception-line-level", "source": "figs/S13/s13-05-misconception-line-level.py", "function": "pair", "labels": ["fig:fla-misconception-line-level"], "sha256": "71c70cf3e76af6f8183a59ef9198f786c82041a26a7ded92b5f1d9571c92c240", "kind": "energy-profile", "alt": "Two drawings for the same four lines of hydrogen. The wrong one, with a cross, has four steps, one for each line, and no arrows. The right one, with a tick, has the five steps 2 to 6 and four arrows that end on step 2, one arrow for each line."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-misconception-line-level", "source": "figs/S13/s13-05-misconception-line-level.py", "function": "pair", "labels": ["fig:fla-misconception-line-level"], "sha256": "aeec855a4413baf871de169116f332b0cb17fe1c64d3a2731599454dc3f38cae", "kind": "energy-profile", "alt": "Two drawings for the same four lines of hydrogen. The wrong one, with a cross, has four steps, one for each line, and no arrows. The right one, with a tick, has the five steps 2 to 6 and four arrows that end on step 2, one arrow for each line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

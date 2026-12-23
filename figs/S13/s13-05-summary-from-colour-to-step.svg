@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.62pt" height="133.27pt" viewBox="0 0 363.62 133.27">
 <!-- figure s13-05-summary-from-colour-to-step from figs/S13/s13-05-summary-from-colour-to-step.py, function way; fig:fla-summary-from-colour-to-step -->
-<metadata id="m3-figure">{"name": "s13-05-summary-from-colour-to-step", "source": "figs/S13/s13-05-summary-from-colour-to-step.py", "function": "way", "labels": ["fig:fla-summary-from-colour-to-step"], "sha256": "1b1db6133996334871e03aa17d46a3589af25b3fdecdaa991027df039a977efb", "kind": "map", "alt": "Four boxes in a row, joined by arrows. The colour yellow leads by a spectroscope to the wavelength, 589 nanometres. The wavelength leads, with 1240 divided by it, to the energy of one packet, 2.11 electronvolts. The energy is the difference of two steps in the atom, drawn as two lines with an arrow down."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-summary-from-colour-to-step", "source": "figs/S13/s13-05-summary-from-colour-to-step.py", "function": "way", "labels": ["fig:fla-summary-from-colour-to-step"], "sha256": "e25994f3e4315bb212c14bba1fd6e3032cc45976a57aa770101965481b049973", "kind": "map", "alt": "Four boxes in a row, joined by arrows. The colour yellow leads by a spectroscope to the wavelength, 589 nanometres. The wavelength leads, with 1240 divided by it, to the energy of one packet, 2.11 electronvolts. The energy is the difference of two steps in the atom, drawn as two lines with an arrow down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

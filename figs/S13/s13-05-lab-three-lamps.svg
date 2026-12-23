@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure s13-05-lab-three-lamps from figs/S13/s13-05-lab-three-lamps.py, function lamps; fig:fla-lab-three-lamps -->
-<metadata id="m3-figure">{"name": "s13-05-lab-three-lamps", "source": "figs/S13/s13-05-lab-three-lamps.py", "function": "lamps", "labels": ["fig:fla-lab-three-lamps"], "sha256": "e3d4a01a388fd64e4b499208ad5ca5af18b18e8f6bee50f4075262db59b8613d", "kind": "graph", "alt": "Three small graphs of brightness from 0 to 3 at violet, blue, blue green, green, yellow, orange and red. The lamp with a hot wire has light at all seven, and it grows toward the red. The white LED lamp has a strong blue, a weak blue green and strong green and yellow. The sodium lamp has only yellow."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-lab-three-lamps", "source": "figs/S13/s13-05-lab-three-lamps.py", "function": "lamps", "labels": ["fig:fla-lab-three-lamps"], "sha256": "68894cc20e4d7cd3262e8c4570a754b1c54812bce19c37bf57e4ca027afaaa0e", "kind": "graph", "alt": "Three small graphs of brightness from 0 to 3 at violet, blue, blue green, green, yellow, orange and red. The lamp with a hot wire has light at all seven, and it grows toward the red. The white LED lamp has a strong blue, a weak blue green and strong green and yellow. The sodium lamp has only yellow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

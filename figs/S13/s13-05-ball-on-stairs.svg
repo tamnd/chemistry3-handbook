@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s13-05-ball-on-stairs from figs/S13/s13-05-ball-on-stairs.py, function stairs; fig:fla-ball-on-stairs -->
-<metadata id="m3-figure">{"name": "s13-05-ball-on-stairs", "source": "figs/S13/s13-05-ball-on-stairs.py", "function": "stairs", "labels": ["fig:fla-ball-on-stairs"], "sha256": "6d87f0e9efa2029efa7c6ea3a1fdfbdf1583f303e78e8c55aff5a28eb34f3b92", "kind": "drawing", "alt": "On the left a slope with a peg, and a ball that lies against it halfway up; pale balls show other places. On the right a staircase with three steps of unequal height and a ball on the middle one. Lines go from the three steps to a scale at the side, which has three marks only."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-ball-on-stairs", "source": "figs/S13/s13-05-ball-on-stairs.py", "function": "stairs", "labels": ["fig:fla-ball-on-stairs"], "sha256": "7d2b60b604e8196f4aecdf66ea7891371a84ca5367a63187aaf1ef5bb325b358", "kind": "drawing", "alt": "On the left a slope with a peg, and a ball that lies against it halfway up; pale balls show other places. On the right a staircase with three steps of unequal height and a ball on the middle one. Lines go from the three steps to a scale at the side, which has three marks only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

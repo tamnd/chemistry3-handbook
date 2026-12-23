@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure s13-05-hydrogen-four-lines from figs/S13/s13-05-hydrogen-four-lines.py, function four; fig:fla-hydrogen-four-lines -->
-<metadata id="m3-figure">{"name": "s13-05-hydrogen-four-lines", "source": "figs/S13/s13-05-hydrogen-four-lines.py", "function": "four", "labels": ["fig:fla-hydrogen-four-lines"], "sha256": "906621aeddd4b6f1dd425ebfc27c0c9799ab3762e50763a7c2f1d39361c1d8ba", "kind": "spectrum", "alt": "A dark strip with the four lines of hydrogen: violet at 410 nanometres, blue at 434, blue green at 486 and red at 656. Below it, the gaps from line to line: 24, 52 and 170 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-hydrogen-four-lines", "source": "figs/S13/s13-05-hydrogen-four-lines.py", "function": "four", "labels": ["fig:fla-hydrogen-four-lines"], "sha256": "8515ea48cc2c2f67dcfd07b0ff6f6d0aedde774f1fc273fb5e4687763210214c", "kind": "spectrum", "alt": "A dark strip with the four lines of hydrogen: violet at 410 nanometres, blue at 434, blue green at 486 and red at 656. Below it, the gaps from line to line: 24, 52 and 170 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

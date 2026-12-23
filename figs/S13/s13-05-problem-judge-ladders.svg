@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.84pt" height="161.22pt" viewBox="0 0 364.84 161.22">
 <!-- figure s13-05-problem-judge-ladders from figs/S13/s13-05-problem-judge-ladders.py, function ladders; fig:fla-problem-judge-ladders -->
-<metadata id="m3-figure">{"name": "s13-05-problem-judge-ladders", "source": "figs/S13/s13-05-problem-judge-ladders.py", "function": "ladders", "labels": ["fig:fla-problem-judge-ladders"], "sha256": "5bc020af7f9025ca639683b5e8ddbf8cec2d62d2d86645e3c03c4095258e1f48", "kind": "energy-profile", "alt": "Left, three packets of light with 1.0, 1.5 and 2.5 electronvolts. Then three ladders. A has steps at 0, 1.0, 1.5 and 2.5. B has steps at 0, 1.0 and 2.5. C has steps at 0, 1.5 and 2.5 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-problem-judge-ladders", "source": "figs/S13/s13-05-problem-judge-ladders.py", "function": "ladders", "labels": ["fig:fla-problem-judge-ladders"], "sha256": "aa711dd74f45f681eb09e9072fe9ee30668bc4b29ced60157226a4b86986e92c", "kind": "energy-profile", "alt": "Left, three packets of light with 1.0, 1.5 and 2.5 electronvolts. Then three ladders. A has steps at 0, 1.0, 1.5 and 2.5. B has steps at 0, 1.0 and 2.5. C has steps at 0, 1.5 and 2.5 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

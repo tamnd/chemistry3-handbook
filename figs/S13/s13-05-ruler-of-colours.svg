@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure s13-05-ruler-of-colours from figs/S13/s13-05-ruler-of-colours.py, function ruler; fig:fla-ruler-of-colours -->
-<metadata id="m3-figure">{"name": "s13-05-ruler-of-colours", "source": "figs/S13/s13-05-ruler-of-colours.py", "function": "ruler", "labels": ["fig:fla-ruler-of-colours"], "sha256": "c4c7c8823ca97c6ef10c6702d760d24d4e7a37b2b646c31fc427f3d9653dea6f", "kind": "spectrum", "alt": "A band of all colours over an axis from 390 to 720 nanometres. From left to right the names violet, blue, green, yellow, orange and red stand over it."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-ruler-of-colours", "source": "figs/S13/s13-05-ruler-of-colours.py", "function": "ruler", "labels": ["fig:fla-ruler-of-colours"], "sha256": "fdfb8fd41f0b013846ff42124934a86ea811e95e0b248503374416fef18a3241", "kind": "spectrum", "alt": "A band of all colours over an axis from 390 to 720 nanometres. From left to right the names violet, blue, green, yellow, orange and red stand over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

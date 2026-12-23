@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure s13-05-one-wave-on-a-ruler from figs/S13/s13-05-one-wave-on-a-ruler.py, function waves; fig:fla-one-wave-on-a-ruler -->
-<metadata id="m3-figure">{"name": "s13-05-one-wave-on-a-ruler", "source": "figs/S13/s13-05-one-wave-on-a-ruler.py", "function": "waves", "labels": ["fig:fla-one-wave-on-a-ruler"], "sha256": "3e2bd51c4127facc30991442447df7f64175882be501ff90f0dd8b147ee56f7d", "kind": "drawing", "alt": "Three wavy lines, one under the other, over a ruler from 0 to 2000 nanometres. The blue wave repeats after 436 nanometres, the yellow one after 589 and the red one after 671. A double arrow over each shows the way from one crest to the next."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-one-wave-on-a-ruler", "source": "figs/S13/s13-05-one-wave-on-a-ruler.py", "function": "waves", "labels": ["fig:fla-one-wave-on-a-ruler"], "sha256": "bb124fc3e811236d62b97f4be544c5be4b122fdfbf0502f0700edc2d673342b3", "kind": "drawing", "alt": "Three wavy lines, one under the other, over a ruler from 0 to 2000 nanometres. The blue wave repeats after 436 nanometres, the yellow one after 589 and the red one after 671. A double arrow over each shows the way from one crest to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

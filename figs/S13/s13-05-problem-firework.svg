@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s13-05-problem-firework from figs/S13/s13-05-problem-firework.py, function sky; fig:fla-problem-firework -->
-<metadata id="m3-figure">{"name": "s13-05-problem-firework", "source": "figs/S13/s13-05-problem-firework.py", "function": "sky", "labels": ["fig:fla-problem-firework"], "sha256": "58617b605bcd7d253f4ff1a8d1c955a07df1b2a87875a3f73422999671de58ce", "kind": "drawing", "alt": "A night sky over the roofs of a town with three round bursts of sparks. The left one is red, the one in the middle is yellow and the right one is purple."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-problem-firework", "source": "figs/S13/s13-05-problem-firework.py", "function": "sky", "labels": ["fig:fla-problem-firework"], "sha256": "db5f9eff42c188a7b0a71bd7dca34b923fbf20716f838063e4c53f4205a63174", "kind": "drawing", "alt": "A night sky over the roofs of a town with three round bursts of sparks. The left one is red, the one in the middle is yellow and the right one is purple."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
