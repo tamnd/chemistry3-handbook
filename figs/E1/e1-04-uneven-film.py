@@ -20,7 +20,7 @@ assert [round(left(s), 1) for s in (0, 0.5, 1)] == [30.0, 10.6, 2.0]
 def uneven(c):
     page(c, FULL, 2.8)
     f = ph.Frame(c, (0, 1), (0, 32), box=(1.1, 1.0, 7.3, 6.2))
-    f.axes("", "", xticks=(0, 0.25, 0.5, 0.75, 1), yticks=(0, 10, 20, 30), xticklabels=("0", "1/4", "1/2", "3/4", "all"))
+    f.axes("", "", xticks=(0, 0.25, 0.5, 0.75, 1), yticks=(0, 10, 20, 30), xticklabels=("0", "1/4", "1/2", "3/4", "1"))
     c.path([f(k / 100, left(k / 100)) for k in range(101)], color=UVB, width=2.0)
     say(c, 4.2, 0.25, "part of the cream that moves to the other half")
     say(c, 0.4, 6.75, "number of the film", pos="right")
