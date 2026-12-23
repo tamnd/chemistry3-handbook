@@ -9,3 +9,5 @@ url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Ch
 accessed: 2026-12-23
 open: true
 note: "The values are for 25 °C and zero ionic strength, unless the table says otherwise. Licence CC BY-NC-SA 4.0: only numbers are taken."
+uses:
+  F5/09: "The constant of acetic acid."
