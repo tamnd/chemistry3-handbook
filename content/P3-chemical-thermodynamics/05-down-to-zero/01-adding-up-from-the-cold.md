@@ -10,7 +10,7 @@ The powder hangs in a vacuum, and it is at 88.5 K. You switch the heater on for 
 $$ \frac{\qty{117.1}{J}}{\qty{0.6489}{mol}} = \qty{180.5}{J/mol} $$
 for 3.00 K, and its heat capacity is $180.5/3.00 = 60.2$ J/(mol K).
 
-::: figure fig:low-pulse {fig=p3-05-one-heat-pulse width=0.9}
+::: figure fig:low-pulse {fig=p3-05-one-heat-pulse width=1}
 One push of heat. The thermometer is quiet before and after it. The points are simulated for the sample of 1951, without the metal vessel around it.
 :::
 
@@ -31,7 +31,7 @@ With steps as small as 3 K at 90 K, the middle does it well. The exact sum diffe
 
 @fig:low-cp has the heat capacity of benzoic acid from zero to 410 K. It grows all the way. At 395.52 K the crystal melts, and we come back to that.
 
-::: figure fig:low-cp {fig=p3-05-cp-of-benzoic-acid width=0.95}
+::: figure fig:low-cp {fig=p3-05-cp-of-benzoic-acid width=1}
 The heat capacity of benzoic acid. Below 13 K nobody measured, and the curve is dashed there. Values from [@furukawa1951].
 :::
 

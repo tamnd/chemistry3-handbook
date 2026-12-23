@@ -17,7 +17,7 @@ Liquid ammonia boils at 239.8 K under the pressure of the air and takes 23.33 kJ
 :::
 
 ::: exercise exr:low-rank {level=1 kind=context}
-Put these five into a row by their entropy for one mole at 25 °C, without a table: a diamond, the helium of a balloon, liquid water, the sugar of a sugar bowl, the carbon dioxide that you breathe out. Give one reason for each neighbour in your row. Look at @fig:low-entropy-table and @fig:low-size if you get stuck.
+Put these five into a row by their entropy for one mole at 25 °C, without a table. They are a diamond, the helium of a balloon, liquid water, the sugar of a sugar bowl, and the carbon dioxide that you breathe out. Give one reason for each neighbour in your row. Look at @fig:low-entropy-table and @fig:low-size if you get stuck.
 :::
 
 ::: exercise exr:low-two-solids {level=1 kind=data views=true}
@@ -58,7 +58,7 @@ Near zero a crystal of flat layers can have $C_p = aT^2$, and the electrons of a
 First guess the sign of $\Delta S^\circ$ at 25 °C, and only then compute it.
 
 1. $\ce{2CO(g) + O2(g) -> 2CO2(g)}$
-2. $\ce{C(graphite) + O2(g) -> CO2(g)}$
+2. $\ce{C(s) + O2(g) -> CO2(g)}$, with graphite
 3. $\ce{H2O(l) -> H2O(g)}$
 
 For which reaction is $\Delta G$ nearly the same at all temperatures?

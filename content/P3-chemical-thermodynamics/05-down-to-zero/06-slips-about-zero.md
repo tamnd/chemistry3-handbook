@@ -23,7 +23,7 @@ Judith Bennett and Mustafa Sözbilir asked 91 students of chemistry about entrop
 ::: misconception mis:low-stillness (At zero not everything stands still)
 "At 0 K all motion stops." Is it true?
 
-It is not. At 0 K every shaking is in its lowest state, and the lowest state is not rest. Each atom of a crystal still has a little motion that nobody can take away, the *zero-point motion* (@fig:low-stillness). What becomes zero at 0 K is something else: the *choice*. There is one state and no other, so $W = 1$ and $S = 0$. An army that marches in step has no choice either, and it does not stand still.
+It is not. At 0 K every shaking is in its lowest state, and the lowest state is not rest. Each atom of a crystal still has a little motion that nobody can take away, the *zero-point motion* (@fig:low-stillness). What becomes zero at 0 K is something else: the *choice*. There is one state and no other, so $W = 1$ and $S = 0$ (@sec:low-third-law). An army that marches in step has no choice either, and it does not stand still.
 
 So say it like this: at 0 K a perfect crystal has nothing left to give away as heat. We found no study that counts this slip. The reason for the last bit of motion is in volume P5.
 :::

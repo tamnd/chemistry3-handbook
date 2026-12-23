@@ -140,7 +140,7 @@ The slope of $\Delta G$ is $-\Delta S$. For reaction 2 it is nearly zero. So the
 :::
 
 ::: answer exr:low-co-judge
-The 4.6 is a gap between two good measurements. It is smaller than 5.76 because the choice is not quite free. More than 5.76 would need a third choice.
+The 4.6 is a gap between two good measurements. It is smaller than 5.76 because the choice is not completely free. More than 5.76 would need a third choice.
 :::
 
 ::: solution exr:low-co-judge

@@ -18,8 +18,8 @@ You draw a curve, count the squares under it, and turn the count into an entropy
 
 - **Who is there:** an adult is with you for the second part, with the scissors and the scale. No child under six years is at the table, and none is left near it without an adult. Animals stay away.
 - **Scissors:** sit down while you cut. Keep the points away from you and from others. Put the scissors away before you weigh.
-- **The scale runs on its battery and never on a cable.** A pocket scale can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
-- **At the end** the paper goes into the waste paper.
+- **The scale runs on its battery and never on a cable.** A pocket scale can have a button battery in it. A small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
+- **Afterwards:** the paper goes into the waste paper.
 
 :::
 

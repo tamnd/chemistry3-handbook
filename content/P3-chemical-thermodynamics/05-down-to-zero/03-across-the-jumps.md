@@ -14,7 +14,7 @@ $$ \frac{\qty{18000}{J/mol}}{\qty{395.52}{K}} = \qty{45.51}{J/(mol K)}. $$
 Before the jump the crystal has 215.19 J/(mol K), the sum from zero. After it the liquid has $215.19 + 45.51 = 260.70$ J/(mol K). *How sure is it?* The heat is known to 100 J/mol, so the jump is known to 0.25 J/(mol K). This one push brings more error than all the small ones before it.
 :::
 
-::: figure fig:low-melt-jump {fig=p3-05-jump-at-melting width=0.85}
+::: figure fig:low-melt-jump {fig=p3-05-jump-at-melting width=1}
 The entropy of benzoic acid around its melting point. The jump has no width. The liquid goes on a little steeper, because its heat capacity is larger.
 :::
 
@@ -52,7 +52,7 @@ The third law says that all perfect crystals start at the same height. How do yo
 
 You go around. Tin has two crystals. The white one is the metal that you know. The grey one is the stable one in the cold. @fig:low-round-trip has the way. Start with grey tin near zero. Warm it to 25 °C, and count its area. Let it turn into white tin at 25 °C, and find the entropy of this change from its heat and its Gibbs energy. Then cool the white tin back to zero, and count its area backwards. If the law is right, you are back at the height where you started.
 
-::: figure fig:low-round-trip {fig=p3-05-third-law-test width=0.95}
+::: figure fig:low-round-trip {fig=p3-05-third-law-test width=1}
 The round trip with tin, in J/(mol K). Three sides are measured. The fourth side is at 0 K, and the law says that it is zero.
 :::
 
@@ -68,7 +68,7 @@ In 1923 Gilbert Lewis and Merle Randall had the measurements of Brønsted for it
 The sum is −0.3 J/(mol K). *That is less than one percent of the long sides.* So the two crystals have the same entropy at 0 K, within the error of the measurements.
 :::
 
-::: figure fig:low-two-tins {fig=p3-05-two-crystals-one-element width=0.85}
+::: figure fig:low-two-tins {fig=p3-05-two-crystals-one-element width=1}
 Two crystals of tin, two curves, one start. The ends are measured. The shape between them is drawn with a simple model of a crystal.
 :::
 
@@ -83,6 +83,6 @@ One trip with tin would not be enough for a law. Lewis and Randall list many mor
 4. In @ex:low-tin the middle line would be 0 if the change had no heat and no Gibbs energy. What would you say then about the two areas?
 :::
 
-::: figure fig:low-check-stairs {fig=p3-05-check-stairs width=0.85}
+::: figure fig:low-check-stairs {fig=p3-05-check-stairs width=1}
 For @chk:low-stairs. The entropy of one mole of an invented substance.
 :::

@@ -55,4 +55,4 @@ The part below 100 K is 62 of 270, which is 23 percent. The jump of melting give
 - Suppose that the three scientists had no colder bath than liquid nitrogen, 77 K. They would have to start there with the rule of one third. $C_p$ at 77 K is 54.45 J/(mol K). How much of the entropy would they lose? The table has 46.93 at 77 K.
 - Suppose that they stopped at 20 K. How much would they lose then?
 
-The answers: a third of 54.45 is 18.15, so 28.8 J/(mol K) would be missing, 17 percent of the value at 25 °C; and a third of 11.00 is 3.67, where the table has 4.47, so 0.8 J/(mol K) would be missing. The liquid hydrogen in @fig:low-opening is there for a reason.
+The answers: a third of 54.45 is 18.15. So 28.8 J/(mol K) would be missing, 17 percent of the value at 25 °C. A third of 11.00 is 3.67, and the table has 4.47. So 0.8 J/(mol K) would be missing. The liquid hydrogen in @fig:low-opening is there for a reason.

@@ -22,7 +22,7 @@ Sixteen substances on one scale, in J/(mol K) at 25 °C. The gases stand high, a
 
 Why does lead have 64.8 and diamond only 2.4? Both are elements, and both are crystals. Look at how their atoms shake. In lead a heavy atom hangs on weak springs. It shakes slowly, and a slow shaking takes small packets of energy. So even in the cold there are many packets to hand out, and many ways to do it. In diamond a light atom hangs on stiff springs. It shakes fast, and one packet is so large that at 25 °C most of the shakings have none (@fig:low-heavy-soft).
 
-::: figure fig:low-heavy-soft {fig=p3-05-heavy-soft-hard width=0.95}
+::: figure fig:low-heavy-soft {fig=p3-05-heavy-soft-hard width=1}
 Two crystals at 25 °C. The springs of lead are soft and its atoms are heavy, so the energy comes in many small packets. Diamond is hard and light, and its packets are few and large. The number of packets is drawn as an idea.
 :::
 
@@ -32,7 +32,7 @@ For gases the mass has its own rule. @fig:low-size has 13 gases. The five noble 
 $$ \tfrac{3}{2} \times 8.314 \times \ln 32.8 = \qty{43.5}{J/(mol K)}. $$
 The table has $169.69 - 126.15 = 43.5$.
 
-::: figure fig:low-size {fig=p3-05-entropy-and-size width=0.95}
+::: figure fig:low-size {fig=p3-05-entropy-and-size width=1}
 The entropy of gases at 25 °C against the mass of one mole. The line belongs to gases of single atoms. All other molecules lie above it, because they can turn and shake too. Values from [@cox1989].
 :::
 
@@ -54,7 +54,7 @@ $$ \Delta S^\circ = 2 \times 192.77 - 191.609 - 3 \times 130.680 = \qty{-198.11}
 *Is the sign right?* Four moles of gas become two. A mole of small gas molecules has about 100 to 200 J/(mol K), so two moles less cost a few hundred. The sign and the size are what you expect.
 :::
 
-::: figure fig:low-reaction-bars {fig=p3-05-reaction-entropy-bars width=0.95}
+::: figure fig:low-reaction-bars {fig=p3-05-reaction-entropy-bars width=1}
 Before and after. Most of the entropy of the left side is in the three moles of hydrogen. Computed from [@cox1989].
 :::
 
