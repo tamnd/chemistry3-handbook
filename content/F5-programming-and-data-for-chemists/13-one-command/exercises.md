@@ -155,7 +155,7 @@ A folder is about acetic acid in water, 0.020 mol/L. Five programs of this volum
 
 (c) *Chapter 8.* In the same glass an ester makes more acid, in three hours. The protons go to and fro, and a small push on them dies out with a speed of $5 \times 10^{7}$ per second (a rounded, invented value). How long may a step of Euler be, and how many steps are three hours? What do you do in place of this?
 
-(d) *Chapter 7.* An infrared record of the solution was read in steps of 4.0 µm. A band of the acid is at 1700 per centimetre. Where does it stand in the spectrum?
+(d) *Chapter 7.* An infrared record of the solution was read in steps of 4.0 µm of the path difference. A band of the acid is at 1700 per centimetre. Where does it stand in the spectrum?
 
 (e) *Chapter 12.* In another table the constant is 4.757. Which of your four answers change if the program takes this one? What should the folder say about the constant?
 :::

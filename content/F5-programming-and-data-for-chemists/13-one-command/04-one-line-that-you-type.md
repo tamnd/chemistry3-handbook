@@ -222,7 +222,7 @@ law, whole runs        K_M     29.8 +- 2.3    paper 31 +- 3
 made/skip1/rates.csv: its checksum begins with d3d10791, and this is not in F5/data/13-made.txt; is it another version?
 ```
 
-Four files of the five would be others too, since each start is another reading now. The program stops at the first one that it finds. It does not say that your choice is bad. It says that this is not the table of the book, and it leaves the thinking to you.
+With this choice four of the five files come out different, since each run now starts at another reading. The program stops at the first one that it finds. It does not say that your choice is bad. It says that this is not the table of the book, and it leaves the thinking to you.
 
 ## The same, or true? {#sec:onc-same-or-true}
 
