@@ -15,7 +15,7 @@ One gas, three desks and a drawing board. You have set letters and books side by
 - *Caloric* was one of these two. A good rule let it in, because the rule never asked for a weight.
 
 ::: figure fig:tpo-summary {fig=f6-05-summary-three-people width=1}
-Four people and what each of them gave: the gas, the news, the meaning and the picture. The row at the foot has what each of them did not see or did not say.
+Four people and what each of them gave: the gas, the news, the meaning and the picture. The row at the foot has what each of them did not see, or did not say loudly.
 :::
 
 ## What goes wrong, and what helps

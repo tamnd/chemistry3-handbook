@@ -49,7 +49,7 @@ For @exr:tpo-other-calx. How much of 100 parts of a calx is oxygen? The bars com
 :::
 
 ::: exercise exr:tpo-three-views (Forty-five grains, seen three times) {level=2 kind=computation views=true}
-@fig:tpo-three-views shows the red powder in three ways. The middle box has only a few particles of very many.
+@fig:tpo-three-views shows the red powder in three ways. The middle box has only a few particles of a huge number.
 
 1. Write the equation of the change, with the smallest whole numbers.
 2. Count in the middle box: how many atoms of each kind are there before and after? What has changed, and what has not?
@@ -143,7 +143,7 @@ For @exr:tpo-two-diaries. Two pages about the same powder. Invented for this pro
 :::
 
 ::: exercise exr:tpo-one-prize (One prize, three desks) {level=3 kind=context}
-Imagine that an academy in the year 1790 has one prize "for the discovery of the vital air". It has to choose among Scheele, Priestley and Lavoisier, and it may share the prize.
+Imagine that an academy in the year 1790 has one prize "for the discovery of the new air". It has to choose among Scheele, Priestley and Lavoisier, and it may share the prize.
 
 1. Write the case *for* each of them in two sentences. Each case must have a date and a source of this chapter.
 2. Write the strongest sentence *against* each of them.

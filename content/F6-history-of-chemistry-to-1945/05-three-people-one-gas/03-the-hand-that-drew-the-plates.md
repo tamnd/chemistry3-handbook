@@ -12,7 +12,7 @@ Plate IV of the *Traité élémentaire de chimie*, 1789, after a copy in the Cou
 
 Marie-Anne Paulze Lavoisier had learned to draw from the painter Jacques-Louis David, and she had learned to cut a plate as well [@kawashima2008]. What does the book say of her? In the long preface Lavoisier thanks nobody by name for the plates. But bound into the second volume is a report of the Royal Society of Medicine from February 1789, by two members who had to say whether the book was good. There we read, in our words: "The plates at the end of the work have been engraved with care by the person who has already given us the translation of Kirwan, and who knows how to join the study of letters with that of the arts and the sciences" [@lavoisier1789, volume 2, page 649].
 
-*The person.* The two members knew very well who she was, and all their readers knew it. They praise her, and they do not say her name. So for more than two hundred years the only place in the book that names her is the corner that one has to look for.
+*The person.* The two members knew who she was, and all their readers knew it. They praise her, and they do not say her name. So for more than two hundred years the only place in the book that names her is the corner that one has to look for.
 
 ## Read a picture like a sentence {#sec:tpo-read-plate}
 
@@ -40,9 +40,9 @@ What does Fig. 2 of Plate IV say, and what does it not say?
 *Check.* Cover the drawing and read only the text. You find each of the three gaps closed. But you do not find in the text how the furnace door looks. The two do different work, and neither of them is the servant of the other.
 :::
 
-A picture can also be wrong, and then it is wrong in a very definite way. That is its strength. In the preface to the English edition Kerr confesses an error in Plate XI. A gas goes there through a row of bottles, to be washed in a liquid. The tubes that bring the gas have to dip into the liquid, and the tubes that lead it away have to end above it. On the plate it is the other way round. The English engraver had copied the plate strictly, with the error in it, and nobody saw it until somebody translated the text that belongs to it [@lavoisier1790, preface of the translator].
+A picture can also be wrong, and then it is wrong in a definite way. That is its strength. In the preface to the English edition Kerr confesses an error in Plate XI. A gas goes there through a row of bottles, to be washed in a liquid. The tubes that bring the gas have to dip into the liquid, and the tubes that lead it away have to end above it. On the plate it is the other way round. The English engraver had copied the plate strictly, with the error in it, and nobody saw it until somebody translated the text that belongs to it [@lavoisier1790, preface of the translator].
 
-Think about who saw it: a person who had the words and the picture side by side. The words alone had not shown it, and the picture alone had fooled a skilled engraver.
+Think about who saw it: a person who had the words and the picture side by side. The words by themselves had not shown it, and the picture by itself had fooled a skilled engraver.
 
 ::: check chk:tpo-plate
 @fig:tpo-check-plate shows two bottles. A gas comes from the left. In which bottle does it go *through* the liquid? What happens in the other one?
@@ -68,7 +68,7 @@ We do not know how long she worked on the thirteen. Neither do we know who made 
 
 There is one picture in which she has drawn herself.
 
-::: figure fig:tpo-desk {fig=f6-05-she-at-the-desk width=1}
+::: figure fig:tpo-desk {fig=f6-05-she-at-the-desk width=0.9}
 An experiment on breathing in the house of the Lavoisiers, about 1790, after a drawing by Marie-Anne Paulze Lavoisier. She sits at the right with the pen. The print was made much later from her drawing. Wellcome Collection.
 :::
 

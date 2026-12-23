@@ -25,7 +25,7 @@ Two heats and two waters. The outer ice is a guard. Only the water of the inner 
 Ice that guards ice: this is the whole trick. A Swede, Johan Carl Wilcke, had thought of melting snow for this purpose before them, and he had given it up, because the room always melted some of the snow as well. Lavoisier and Laplace learned of it after they had read their paper to the Academy, and they put it into a footnote. The idea was his before it was ours, they say, and the outer jacket is what we have added [@lavoisierlaplace1783]. Compare this footnote with the sentence on the three discoverers in @sec:tpo-letter.
 
 ::: example ex:tpo-how-tall (How tall is the machine?)
-The plate has a scale. Three feet on it are as long as 447 dots of our picture, and the machine is 510 dots high from the lid to the floor. How tall was it? And how wide was the cage, which has 81 dots?
+The plate has a scale. Three feet on it are as long as 447 dots of a copy with 1100 dots from side to side, and the machine is 510 dots high from the lid to the floor. How tall was it? And how wide was the cage, which has 81 dots?
 
 *One foot.* $447/3 = 149$ dots. The old French foot has 12 inches of 2.71 cm, that is 32.5 cm.
 
@@ -98,7 +98,7 @@ For @chk:tpo-ice. Three fuels: the bar is the heat from the ice of 1789, the lin
 
 So the machine gave one result that was too low, one that was too high, and one that was right. Is the right one skill or luck?
 
-We can ask the authors. In the paper of 1783 they say about the charcoal, in our words: "We could do only one experiment on the heat that is set free in this burning." They say that it was done under rather good conditions, but that they will not be sure of it until they have done it again several times. And they add what they are really offering: less the result than the method [@lavoisierlaplace1783].
+We can ask the authors. In the paper of 1783 they say about the charcoal, in our words: "We could do only one experiment on the heat that is set free in this burning." They say that it was done under rather good conditions, but that they will not be sure of it until they have done it again several times. And they add what they have to offer: less the result than the method [@lavoisierlaplace1783].
 
 There is one more reason for care. For this single experiment we have found three numbers. The paper of 1783 has 6 pounds and 2 ounces of ice for one ounce of charcoal, which is a ratio of 98. The book of 1789 has 96 pounds and 6 ounces on page 68, and 96 pounds and 8 ounces on page 103. They lie close together, and the book does not say why they are not the same.
 
@@ -136,7 +136,7 @@ In ten hours the guinea pig melted 13 ounces, 1 *gros* and 13 1/2 grains of ice,
 The same fixed air, and nearly the same ice. The left bar is the glowing charcoal, the right bar is the guinea pig. The gap has two reasons, and they knew one of them.
 :::
 
-They looked for the missing part. The feet and ears of the animal had become colder in the machine, and this heat was no new heat. Some water of its breath had run into the vessel. So they say that one should take off an ounce or two, or even more. Then the agreement is very good. Their sentence has become famous, and here it is in our words: "So breathing is a burning, very slow, it is true, but otherwise perfectly like that of charcoal" [@lavoisierlaplace1783].
+They looked for the missing part. The feet and ears of the animal had become colder in the machine, and this heat was no new heat. Some water of its breath had run into the vessel. So they say that one should take off an ounce or two, or even more. Then the two numbers lie close together. Their sentence has become famous, and here it is in our words: "So breathing is a burning, a slow one, it is true, but otherwise perfectly like that of charcoal" [@lavoisierlaplace1783].
 
 ::: remark rem:tpo-today-breath (What we know today)
 The sentence was right in the main point and wrong in two details. The burning is not in the lungs, as they thought. It goes on in the cells of the whole body, and the blood carries the gases. And the food is not pure carbon. It has hydrogen in it, which burns to water and gives heat without any fixed air. For glucose the heat is 468 kJ for each mole of carbon dioxide [@nistglucose2026], and for charcoal it is 393.5. With glucose the 224 grains would stand for 12.4 ounces of ice, and that is 94 percent of what they found.

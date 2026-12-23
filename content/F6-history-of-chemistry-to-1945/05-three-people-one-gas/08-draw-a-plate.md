@@ -49,4 +49,4 @@ What do we expect? The way of the water will be right, and the way of the air wi
 
 ## Change one thing {#sec:tpo-draw-change}
 
-Let the other person draw the thing again from your drawing alone, without having seen it. Then put the copy beside the real one. Which line has changed, and which *fault* of yours has been copied with care? This happened to a plate of 1789 as well: @sec:tpo-read-plate tells of a mistake that the English engraver copied line by line.
+Let the other person draw the thing again from your drawing, without having seen the thing. Then put the copy beside the real one. Which line has changed, and which *fault* of yours has been copied with care? This happened to a plate of 1789 as well: @sec:tpo-read-plate tells of a mistake that the English engraver copied line by line.

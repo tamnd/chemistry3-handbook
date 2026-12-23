@@ -5,7 +5,7 @@ title: Answers
 ## The checks
 
 ::: answer chk:tpo-first
-"Scheele discovered oxygen first" uses the first meaning, to make it, and it is true there. It is false for the second meaning, because his book came out in 1777, and for the third, because he took the gas for one of two parts of air that make heat together. "Priestley was the first to discover oxygen" is true for the second meaning, with 1775, and false for the other two. "Lavoisier discovered oxygen" is true for the third meaning only. "Three people discovered oxygen at the same time" is false in each of the three meanings: the years of the making lie apart, and so do those of the telling and of the understanding.
+"Scheele discovered oxygen first" uses the first meaning, to make it, and it is true there. It is false for the second meaning, because his book came out in 1777, and for the third. He saw that the gas is a part of the air, but he thought that a fire turns it into heat. "Priestley was the first to discover oxygen" is true for the second meaning, with 1775, and false for the other two. "Lavoisier discovered oxygen" is true for the third meaning only. "Three people discovered oxygen at the same time" is false in each of the three meanings: the years of the making lie apart, and so do those of the telling and of the understanding.
 :::
 
 ::: answer chk:tpo-close

@@ -4,7 +4,7 @@ title: The Balance of the Red Powder
 
 ## Forty-five grains {#sec:tpo-forty-five}
 
-The red powder is a calx, as Chapter 4 calls it: it forms on a metal in hot air. Here the metal is mercury. This calx has a gift that the calx of iron or of lead has not. Heat alone turns it back into the metal, without charcoal. So nothing else is in the vessel, and nothing else can take a part in the sum.
+The red powder is a calx, as Chapter 4 calls it: it forms on a metal in hot air. Here the metal is mercury. This calx has a gift that the calx of iron or of lead has not. Heat, and nothing else, turns it back into the metal, without charcoal. So nothing else is in the vessel, and nothing else can take a part in the sum.
 
 Lavoisier went both ways with it, and he put numbers on both.
 
@@ -84,7 +84,7 @@ A gas has no colour here, no smell and no taste. But it has a weight and a volum
 
 *Today.* At 20 °C and normal pressure oxygen has 1.33 g/L, air has 1.20 g/L, and carbon dioxide has 1.83 g/L.
 
-*Check.* The heavy gas is out. But "7 to 8" has room for oxygen *and* for air. From the density alone Lavoisier could not say that this gas is something else than common air. What did say it was the candle.
+*Check.* The heavy gas is out. But "7 to 8" has room for oxygen *and* for air. From nothing but the density Lavoisier could not say that this gas is something else than common air. What did say it was the candle.
 :::
 
 Is this a surprise? The whole world says that Lavoisier won with the balance. In this experiment the balance shows that something went into the metal and came out again, and how much. It does not show what. In the data lab you will see how large the room is that the weights leave, and you will meet an experiment of the same book, with iron, that seems to do better.

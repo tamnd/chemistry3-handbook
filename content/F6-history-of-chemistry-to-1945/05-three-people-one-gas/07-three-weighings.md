@@ -6,7 +6,7 @@ title: Three Weighings
 
 In @sec:tpo-name-by-weight the red powder gave a gas, and the density of the gas could be the one of oxygen or the one of air. Was this bad luck? Here are two more experiments of the same man. You will need a pencil, and a spreadsheet makes it quicker.
 
-*Your guess.* One of the three experiments below names the gas clearly, one names the wrong gas, and one cannot decide. Which one is which? Look only at the size of the numbers: ______
+*Your guess.* One of the three experiments below names the right gas, one names the wrong gas, and one cannot decide. Which one is which? Look only at the size of the numbers: ______
 
 ::: lab lab:tpo-forty-five-grains (Which gas was it?) {kind=data data=traite-1789}
 
@@ -48,7 +48,7 @@ The sheet for the lab. The line of experiment A is filled in up to the third ste
 
 **B is sharp and wrong.** Here the amounts are twelve times larger, and the band is narrow. It says carbon dioxide, and the gas was oxygen. How can that be? By the volume, 78 cubic inches of oxygen weigh about 39 grains. But 54 grains were missing. So 15 grains went somewhere else, perhaps as small drops of metal that nobody found. Lavoisier says himself that he lays the *whole* loss of weight on the gas. The doubt of one grain that we allowed was a doubt about the balance. The fault was not in the balance.
 
-He was not deceived, by the way. He shook the gas with lime water, and it did not turn milky, as it does with fixed air. An animal lived in it, and a candle burned more brightly [@lavoisier1775]. The weight alone would have led him to the wrong gas, and three other tests held him back.
+He was not deceived, by the way. He shook the gas with lime water, and it did not turn milky, as it does with fixed air. An animal lived in it, and a candle burned more brightly [@lavoisier1775]. The weight by itself would have led him to the wrong gas, and three other tests held him back.
 
 **C is best, and perhaps too good.** 35 grains in 70 inches make half a grain for each inch, and this is oxygen and not air. But read the page once more. The volume goes down, he writes, by about 70 cubic inches "at the rate of half a grain" for each cubic inch. Did he measure the 70, or did he divide 35 by one half? The sentence can be read in both ways. If he computed it, then experiment C does not know anything about the gas. It only gives back what was put in. We do not know which it was.
 

@@ -42,6 +42,7 @@ Why did he put them there? Because his rule let them in. Nobody had taken light 
 
 Now read what he writes under the table. It is one of the best paragraphs of the book, because he attacks his own list.
 
+<!-- chb:allow W002 the words of the source -->
 > it is impossible to say where it is to end; and these things we at present suppose simple may soon be found quite otherwise. All we dare venture to affirm of any substance is, that it must be considered as simple in the present state of our knowledge, and so far as chemical analysis has hitherto been able to show.
 >
 > [@lavoisier1790, part II, section I]
@@ -51,7 +52,7 @@ Then he says who will go first. The earths are the only substances in the table 
 Two things are left out of the table, and he says it. Potash and soda are missing "because they are evidently compound substances", though nobody knows what is in them.
 
 ::: figure fig:tpo-earths-fall {fig=f6-05-earths-fall-one-by-one width=1}
-Eight lines of the list and the years in which the element behind each of them was in somebody's hand. The two at the top were never on the list. The blue marks have a source; the dashed line is the year of the list.
+Eight lines of the list, and the years in which somebody had the element behind each of them and knew it. The two at the top were never on the list. The blue marks have a source; the dashed line is the year of the list.
 :::
 
 The tool that he did not have was the electric battery. In 1807 Humphry Davy used it in London to get two metals out of potash and soda [@davy1808], and within a year he had the metals of lime, magnesia and barytes [@lindahalldavy2026]. Silicon followed in 1823 and aluminium in 1824 [@wikipediasilicon2026; @wikipediaaluminium2026]. All five earths had fallen, 35 years after the guess. Of the three radicals, boron was set free from 1808 on [@wikipediaelementtimeline2026], and fluorine kept its secret until 1886 [@nobelmoissan1906].
