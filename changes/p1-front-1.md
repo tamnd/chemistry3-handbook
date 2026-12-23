@@ -1,1 +1,0 @@
-- Added: the front matter of P1: a preface, how to use the book with three ways through it, the kit and the safety page, the constants and units with a guide to the uncertainty of a value, and a test of fifteen questions with its answers at the back.
