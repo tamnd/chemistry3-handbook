@@ -1,0 +1,53 @@
+# A1, chapter 5. 25.00 mL of ethanoic acid with 0.100 mol/L (pKa 4.757), and strong base with 0.100 mol/L. A drop is 0.05 mL.
+# The still picture is figs/A1/a1-05-one-drop-one-point.py.
+inputs:
+  - key: v
+    label: {en: "Base added", vi: "Thể tích bazơ thêm vào"}
+    unit: "mL"
+    min: 0
+    max: 30
+    step: 0.1
+    start: 12.5
+readout:
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    unit: ""
+    digits: 2
+  - key: acid
+    label: {en: "Molecules left", vi: "Phân tử còn lại"}
+    unit: "%"
+    digits: 2
+  - key: drop
+    label: {en: "One more drop moves the pH by", vi: "Thêm một giọt, pH tăng"}
+    unit: ""
+    digits: 2
+say:
+  start:
+    en: "No base is in the flask yet. Nearly all of the acid is there as molecules."
+    vi: "Trong bình chưa có bazơ. Hầu hết axit còn ở dạng phân tử."
+  work:
+    en: "Each drop turns the same number of molecules into ions, and the pH moves little."
+    vi: "Mỗi giọt biến cùng một số phân tử thành ion, và pH thay đổi ít."
+  near:
+    en: "Few molecules are left. A drop takes a larger and larger part of them, so the pH climbs faster and faster."
+    vi: "Phân tử còn rất ít. Mỗi giọt lấy đi một phần càng lúc càng lớn, nên pH tăng càng lúc càng nhanh."
+  equal:
+    en: "The equivalence point. The base is as much as the acid was, and nearly everything is ions."
+    vi: "Điểm tương đương. Lượng bazơ bằng lượng axit ban đầu, và hầu như tất cả là ion."
+  after:
+    en: "No acid is left to take the new hydroxide. It stays free and sets the pH."
+    vi: "Không còn axit để nhận hydroxide mới. Nó ở dạng tự do và quyết định pH."
+# By another way: the balance of the charges with the constants, halved 170 times on [H3O+] with 50 digits.
+checks:
+  - in: {v: 0}
+    out: {ph: 2.88137244, acid: 98.6859026, drop: 0.03366532752, say: start}
+  - in: {v: 12.5}
+    out: {ph: 4.757455476, acid: 49.97378067, drop: 0.003471358639, say: work}
+  - in: {v: 24.9}
+    out: {ph: 7.153042831, acid: 0.4001436054, drop: 0.3009752633, say: near}
+  - in: {v: 25}
+    out: {ph: 8.728037781, acid: 0.01068847626, drop: 1.272765461, say: equal}
+  - in: {v: 25.1}
+    out: {ph: 10.30047291, acid: 0.0002861052655, drop: 0.1754856941, say: after}
+  - in: {v: 30}
+    out: {ph: 11.95860745, acid: 6.286262632e-06, drop: 0.0039267374, say: after}
