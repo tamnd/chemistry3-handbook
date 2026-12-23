@@ -33,7 +33,7 @@ chbFigure("lever-in-your-hand", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var b = v.d * 1000 / R / 1000;
-      return { fac: Math.exp(b * XM), off: 100 * (Math.exp(Math.abs(b) * (P[4] - XM)) - 1), e: E0 + v.d, say: v.d === 0 ? "fit" : Math.abs(v.d) <= 1 ? "near" : "far" };
+      return { fac: Math.exp(b * XM), dev: 100 * (Math.exp(Math.abs(b) * (P[4] - XM)) - 1), e: E0 + v.d, say: v.d === 0 ? "fit" : Math.abs(v.d) <= 1 ? "near" : "far" };
     },
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", f;
@@ -45,7 +45,7 @@ chbFigure("lever-in-your-hand", (function () {
       P.forEach(function (p, i) { out.push(dot(f.X(p), f.Y(Math.log(KS[i])), 2.6, "#334155")); });
       out.push('<circle fill="none" r="7" stroke-width="1.2" ' + ink("stroke", "#86198F") + ' cx="' + f.X(XM).toFixed(1) + '" cy="' + f.Y(YM).toFixed(1) + '"/>');
       out.push(dot(f.X(0), f.Y(ln(m.e, 0)), 4, "#86198F"));
-      out.push(text("num", 300, 62, vi ? "ở điểm ngoài cùng" : "at the outer points", "start"), text("lab", 300, 80, (vi ? "lệch đến " : "up to ") + t.num(m.off, 0) + " %" + (vi ? "" : " off"), "start"));
+      out.push(text("num", 300, 62, vi ? "ở điểm ngoài cùng" : "at the outer points", "start"), text("lab", 300, 80, (vi ? "lệch đến " : "up to ") + t.num(m.dev, 0) + " %" + (vi ? "" : " off"), "start"));
       out.push(text("num", 300, 122, vi ? "ở mép trái" : "at the left edge", "start"), text("lab", 300, 140, vi ? '<tspan class="it">A</tspan> bằng ' + t.num(m.fac, 2) + " lần" : '<tspan class="it">A</tspan> times ' + t.num(m.fac, 2), "start"));
       return out.join("");
     },

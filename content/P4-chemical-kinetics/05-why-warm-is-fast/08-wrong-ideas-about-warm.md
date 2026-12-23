@@ -7,7 +7,7 @@ Stop after each question and answer it before you read on. Two of these ideas co
 ::: misconception mis:war-lower-barrier (Warmth does not lower the barrier)
 A flask is warmed from 25 to 35 °C, and the reaction gets twice as fast. What happened to the activation energy?
 
-Nothing. One of the teachers wrote: "Temperature enables the rate of reaction to increase by lowering the activation energy" [@kolomuc2011, page 91]. It sounds right, because less barrier would also give more speed. But look at @fig:war-error-lower-barrier. The path from start to end belongs to the molecules, and they do not change when the bath gets warmer. What changes is how many molecules have enough energy. If warmth lowered the hill, the slope of the line would not be the same at every temperature, and for $\ce{N2O5}$ it is, over 40 degrees. A *catalyst* is what gives another path with a lower hill (Chapter 11).
+Nothing. One of the teachers wrote: "Temperature enables the rate of reaction to increase by lowering the activation energy" [@kolomuc2011, page 91]. It sounds right, because less barrier would also give more speed. But look at @fig:war-error-lower-barrier. The path from start to end belongs to the molecules, and they do not change when the bath gets warmer. What changes is how many molecules have enough energy (@sec:what-arrhenius-saw). If warmth lowered the hill, the slope of the line would not be the same at every temperature, and for $\ce{N2O5}$ it is, over 40 degrees. A *catalyst* is what gives another path with a lower hill (Chapter 11).
 :::
 
 ::: figure fig:war-error-lower-barrier {fig=p4-05-error-lower-barrier width=0.85}
@@ -27,17 +27,17 @@ Meetings in the same short time at 25 and at 35 °C. There are 200 and 203. The 
 ::: misconception mis:war-hot-is-fast (A reaction that gives out heat is not faster)
 Reaction one gives out 100 kJ/mol. Reaction two takes up 50. Both are at 25 °C. Which one is faster?
 
-You cannot know. In the study, 13 percent of the teachers gave a wrong rule here, for example "Exothermic reactions are faster than endothermic reactions" [@kolomuc2011, page 90]. The heat is the distance between start and end, and the slope is about what lies between them. Candle wax gives out a lot of heat when it burns, and a candle can stand on a shelf for years. One thing in the idea is true, and it is another thing: a reaction that gives out heat can warm its *own* flask, and then it gets faster and faster. That is an effect of the temperature and not of the heat as such.
+You cannot know. In the study, 13 percent of the teachers gave a wrong rule here, for example "Exothermic reactions are faster than endothermic reactions" [@kolomuc2011, page 90]. The heat is the distance between start and end, and the slope is about what lies between them (@sec:what-the-slope-means). Candle wax gives out a lot of heat when it burns, and a candle can stand on a shelf for years. One thing in the idea is true, and it is another thing: a reaction that gives out heat can warm its *own* flask, and then it gets faster and faster. That is an effect of the temperature and not of the heat as such.
 :::
 
 ::: misconception mis:war-slow-is-steep (A slow reaction need not be steep)
 Two reactions run at 25 °C. The first is a thousand times slower than the second. Does it have the larger activation energy?
 
-Not for sure. A rate has two numbers in it, and a small $A$ makes a reaction slow as well as a large $E_\mathrm{a}$ does. Only *two temperatures* tell you the slope. If ten degrees change the slow one by a factor of 1.3, it is slow because it has few chances, and not because the hill is high. (We found no study on this idea.)
+Not for sure. A rate has two numbers in it, and a small $A$ makes a reaction slow as well as a large $E_\mathrm{a}$ does. Only *two temperatures* tell you the slope (@sec:slope-and-factor-are-tied). If ten degrees change the slow one by a factor of 1.3, it is slow because it has few chances, and not because the hill is high. (We found no study on this idea.)
 :::
 
 ::: misconception mis:war-colder-always-slower (Colder is not slower for every reaction)
 You cool a flask by ten degrees. Must the reaction get slower?
 
-Nearly always, and not by any law of nature. $\ce{2NO + O2}$ gets faster when it is cooled (@ex:war-below-zero). A dough that was too hot can also do better in a cooler place, if its yeast is still alive. When a slope is below zero, look for a balance in front that gives out heat. (We found no study on this idea.)
+Nearly always, and not by any law of nature. $\ce{2NO + O2}$ gets faster when it is cooled (@ex:war-below-zero). A dough that was too hot can also do better in a cooler place, if its yeast is still alive. When a slope is below zero, look for a balance in front that gives out heat (@sec:war-below-zero). (We found no study on this idea.)
 :::
