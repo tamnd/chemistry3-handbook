@@ -22,7 +22,7 @@ Hãy viết phỏng đoán của bạn trước khi bắt đầu: cái sai của
 
 ::: lab lab:fit-syringe (Một ống tiêm nói sai thế nào) {kind=home kit=kitchen,pharmacy,measuring materials="water, syringe 2 pieces, safety-glasses 1 piece"}
 
-Bạn cân mười lần bơm, mỗi vạch từ 1 đến 10 mL một lần, rồi vẽ đường thẳng. Sau đó bạn lập kế hoạch cho mười lần nữa. Việc này mất chưa đến một giờ.
+Bạn cân mười lần bơm, mỗi vạch từ 1 đến 10 mL một lần, rồi vẽ đồ thị. Sau đó bạn lập kế hoạch cho mười lần nữa. Việc này mất chưa đến một giờ.
 
 ::: safety
 
@@ -58,7 +58,7 @@ Bật cân và chờ năm phút. Rồi bơm một lần không tính, để đ�
 **Mười lần bơm.** Lấy các vạch theo thứ tự này: 7, 2, 10, 5, 1, 8, 4, 9, 3, 6 mL. Nếu bạn đi từ 1 đến 10 thì mọi thứ trôi dần đều trông như độ dốc (@sec:fit-ends-hide). Trong một thứ tự xáo trộn, nó trông như phân tán, và phân tán thì bạn thấy được (@fig:fit-lab-mixed-order). Lần bơm nào cũng tính, kể cả lần bạn không thích. Nếu bạn thấy một bọt khí hay một giọt bị mất, hãy ghi vào hàng ấy. @fig:fit-lab-three-fills cho thấy ba trong mười lần.
 
 ::: figure fig:fit-lab-mixed-order {fig=f3-09-lab-mixed-order width=1}
-Mười lần bơm của một ống tiêm đúng, trên giấy, với một sai số tăng thêm 0,02 g sau mỗi lần. (a) Đi từ 1 đến 10 mL, sai số tăng theo vạch, và độ dốc ra lớn hơn thật 0,02 g/mL. (b) Theo thứ tự của chúng tôi, đường thẳng vẫn nằm ngang.
+Mười lần bơm của một ống tiêm đúng, trên giấy, với một sai số tăng thêm 0,02 g sau mỗi lần. (a) Đi từ 1 đến 10 mL, sai số tăng theo vạch, và độ dốc ra lớn hơn thật 0,02 g/mL. (b) Theo thứ tự của chúng tôi, đồ thị vẫn nằm ngang.
 :::
 
 ::: figure fig:fit-lab-three-fills {fig=f3-09-lab-three-fills width=1}
