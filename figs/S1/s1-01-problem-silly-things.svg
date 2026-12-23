@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure s1-01-problem-silly-things from figs/S1/s1-01-problem-silly-things.py, function problem_silly_things; fig:cho-problem-silly-things -->
-<metadata id="m3-figure">{"name": "s1-01-problem-silly-things", "source": "figs/S1/s1-01-problem-silly-things.py", "function": "problem_silly_things", "labels": ["fig:cho-problem-silly-things"], "sha256": "2b926d443e5f47e054ccc61cd7648bc536bac97ffe42fa21a1e935ec030c3055", "kind": "drawing", "alt": "Four silly things. A window with wood in place of glass. A pillow of grey stone. A boot of white paper with blue lines. An umbrella of pink wool."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-problem-silly-things", "source": "figs/S1/s1-01-problem-silly-things.py", "function": "problem_silly_things", "labels": ["fig:cho-problem-silly-things"], "sha256": "3772865b2dcd30ecdffa962f1420e6e7971ddfb4345ba4e0f74683cd0abb1751", "kind": "drawing", "alt": "Four silly things. A window with wood in place of glass. A pillow of grey stone. A boot of white paper with blue lines. An umbrella of pink wool."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

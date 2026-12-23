@@ -15,10 +15,10 @@ Many graphs have "$D$ ($10^{-9}$ m²/s)" or "$D$ in $10^{-9}$ m²/s" instead. Th
 ## A slope has a unit {#sec:uni-slope-unit}
 
 How fast does $D$ grow when the water gets warmer? Take two points of the graph, at 20 °C and at 40 °C. The slope is the rise divided by the run:
-$$ \frac{3.240 - 2.022}{40 - 20} = 0.0609. $$
+$$ \frac{\qty{3.240}{} - \qty{2.022}{}}{40 - 20} = \qty{0.0609}{}. $$
 
 What is this number? The rise was read on an axis in units of $10^{-9}$ m²/s, and the run on an axis in degrees Celsius. A step of one degree Celsius is a step of one kelvin. So put both units back:
-$$ \text{slope} = \frac{1.218 \times 10^{-9}\,\mathrm{m^2/s}}{20\,\mathrm{K}} = 6.09 \times 10^{-11}\,\frac{\mathrm{m^2}}{\mathrm{s\,K}}. $$
+$$ \text{slope} = \frac{\qty{1.218}{} \times 10^{-9}\,\mathrm{m^2/s}}{20\,\mathrm{K}} = \qty{6.09}{} \times 10^{-11}\,\frac{\mathrm{m^2}}{\mathrm{s\,K}}. $$
 
 For each kelvin $D$ grows by about $0.06 \times 10^{-9}$ m²/s. The unit of a slope is *the unit of the vertical axis divided by the unit of the horizontal axis*. @fig:uni-slope-with-unit has the two sides of the triangle, each with its unit.
 
@@ -38,7 +38,7 @@ It looks strange, but it follows the rule. Multiply the quantity $1/T$ by $10^3$
 *On an axis* $10^3\,\mathrm{K}/T$ *a point stands at 3.10. Which temperature is it? And where is 25 °C?*
 
 Write the name of the axis equal to the number, and solve for $T$:
-$$ \frac{10^3\,\mathrm{K}}{T} = 3.10, \qquad T = \frac{1000\,\mathrm{K}}{3.10} = 322.6\,\mathrm{K}. $$
+$$ \frac{10^3\,\mathrm{K}}{T} = \qty{3.10}{}, \qquad T = \frac{1000\,\mathrm{K}}{\qty{3.10}{}} = \qty{322.6}{}\,\mathrm{K}. $$
 That is 49.4 °C. For 25 °C the number is $1000/298.15 = 3.354$.
 
 *Test:* The point at 3.10 is to the left of 3.354, and it is warmer. This must be so, because a large $T$ gives a small $1/T$.
@@ -53,13 +53,13 @@ Three rulers for one temperature. The first two are shifted against each other. 
 ## The thousand that got lost {#sec:uni-lost-thousand}
 
 Now a slope on such an axis. Take the natural logarithm of $D$, the key ln on your calculator, or rather the logarithm of the number $D/(10^{-9}\,\mathrm{m^2/s})$. Chapter 2 tells what this logarithm is, and @sec:the-logarithm-of-a-quantity there has the reason for the division. From 20 to 40 °C it goes from 0.704 to 1.176, and the axis below goes from 3.411 to 3.193:
-$$ \frac{1.1756 - 0.7041}{3.1934 - 3.4112} = -2.16. $$
+$$ \frac{\qty{1.1756}{} - \qty{0.7041}{}}{\qty{3.1934}{} - \qty{3.4112}{}} = -\qty{2.16}{}. $$
 
 The vertical axis has no unit now. But what is the unit of $-2.16$? Look at the name of the horizontal axis. One step of 1 on it is a step of $1/T$ by $10^{-3}\,\mathrm{K^{-1}}$. So the slope against $1/T$ is
-$$ \frac{-2.16}{10^{-3}\,\mathrm{K^{-1}}} = -2.16 \times 10^{3}\,\mathrm{K}. $$
+$$ \frac{-\qty{2.16}{}}{10^{-3}\,\mathrm{K^{-1}}} = -\qty{2.16}{} \times 10^{3}\,\mathrm{K}. $$
 
 It is a temperature. Multiply it by the gas constant in J/(mol K), and the kelvin cancels:
-$$ 2.16 \times 10^{3}\,\mathrm{K} \times 8.314\,\frac{\mathrm{J}}{\mathrm{mol\,K}} = 18.0\,\frac{\mathrm{kJ}}{\mathrm{mol}}. $$
+$$ \qty{2.16}{} \times 10^{3}\,\mathrm{K} \times \qty{8.314}{}\,\frac{\mathrm{J}}{\mathrm{mol\,K}} = \qty{18.0}{}\,\frac{\mathrm{kJ}}{\mathrm{mol}}. $$
 This energy says how strongly the wandering of the molecules speeds up with the temperature, between 20 and 40 °C. In P2 the same way of reading gives the activation energy of a reaction (@sec:the-line-of-arrhenius).
 
 Forget the thousand, and you have 18 J/mol. That is a common mistake with a loud alarm. At 25 °C the energy $RT$ of the random motion is 2479 J/mol. A hill of 18 J/mol would be no hill at all, and warming would hardly change $D$. But the table says that $D$ grows by more than half between 20 and 40 °C.
@@ -91,7 +91,7 @@ And the unit? The heat capacity of water is 4.18 J/(g K) in one book and 4.18 J/
 *A gas in a closed box is warmed from 25 °C to 35 °C. By which factor does its pressure grow?*
 
 In $pV = nRT$ stands $T$ itself. So
-$$ \frac{p_2}{p_1} = \frac{T_2}{T_1} = \frac{308.15\,\mathrm{K}}{298.15\,\mathrm{K}} = 1.034. $$
+$$ \frac{p_2}{p_1} = \frac{T_2}{T_1} = \frac{\qty{308.15}{}\,\mathrm{K}}{\qty{298.15}{}\,\mathrm{K}} = \qty{1.034}{}. $$
 The pressure grows by 3.4 percent.
 
 *Test:* With degrees Celsius the factor would be $35/25 = 1.4$. Then a box that is warmed from 1 °C to 35 °C would get 35 times the pressure, and from 0 °C no answer would exist. A gas does not know where people have put the zero of a scale.

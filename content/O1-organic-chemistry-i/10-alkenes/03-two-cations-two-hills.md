@@ -32,13 +32,13 @@ Follow the pair. The cloud lies over two carbon atoms, and the proton can go to 
 
 You know the order from the head of the volume: tertiary, secondary, primary. How large are the steps? In the gas one can measure how much heat comes out when a proton joins a molecule. With ethene it is 680.5 kJ/mol, and a primary cation forms. With propene it is 751.6, and with 2-methylpropene, which gives a tertiary cation, it is 802.1 kJ/mol [@linstrom2026]. So one more alkyl group is worth about 70 kJ/mol at first, and then about 50. These numbers are not pure steps between cations: they also hold the small differences between the alkenes, and in the gas the cation from ethene has a bridge.
 
-In a liquid the steps are smaller, because the neighbours help each cation, and they help the poorest one most. But compare 70 with the 6.5 kJ/mol between the products. That is another world. In @fig:alk-two-hills you see both ways as a drawing in the style of Chapter 7: one valley at the start, and two hills.
+In a liquid the steps are smaller, because the neighbours help each cation, and they help the poorest one most. But compare 70 with the 6.5 kJ/mol between the products. That is another world. In @fig:alk-two-hills you see both ways, drawn like the two hills of @sec:hil-two-hills: one valley at the start, and two ways out.
 
 ::: figure fig:alk-two-hills {fig=o1-10-two-hills-from-propene width=1}
 Two ways out of one valley. The first hill of each way leads to a cation. The better cation lies lower, and the hill before it is lower too. The ends are measured heats, and the hills and the valleys of the cations are drawn.
 :::
 
-Why does a lower cation have a lower hill? The step to the cation goes up. The top of a hill lies near the higher side, so at the top the molecule is already nearly a cation (Chapter 7). What helps the cation, helps the top. And the ratio of the two products follows from the difference of the two tops. A difference of 8.6 kJ/mol is enough for 97 to 3. That is only a small part of the 71.
+Why does a lower cation have a lower hill? The step to the cation goes up. The top of a hill lies near the higher side, so at the top the molecule is already nearly a cation (@sec:hil-near-in-height). What helps the cation, helps the top. And the ratio of the two products follows from the difference of the two tops. A difference of 8.6 kJ/mol is enough for 97 to 3. That is only a small part of the 71.
 
 @fig:alk-hbr-steps has the arrows of the way that wins. In step 1 the pair of the cloud takes the proton, and the old pair of $\ce{H-Br}$ stays with bromine. In step 2 a lone pair of the bromide ion goes to the poor carbon atom.
 

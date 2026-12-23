@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s1-02-paint-hides from figs/S1/s1-02-paint-hides.py, function paint_hides; fig:mat-paint-hides -->
-<metadata id="m3-figure">{"name": "s1-02-paint-hides", "source": "figs/S1/s1-02-paint-hides.py", "function": "paint_hides", "labels": ["fig:mat-paint-hides"], "sha256": "3ae78b8b90827ef332d9de90c99c505e729e2d49c2f620a0e683dd9d4f757742", "kind": "drawing", "alt": "A large red spoon lies on a table. At its tip and at the end of its handle the red paint has gone, and brown wood with lines looks out. Mai and Teddy stand behind the table and look at it."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-paint-hides", "source": "figs/S1/s1-02-paint-hides.py", "function": "paint_hides", "labels": ["fig:mat-paint-hides"], "sha256": "d0675b1f6cffa9c9c01aecd8306e8f80618438e68eb367e02f72b87e2c504eb6", "kind": "drawing", "alt": "A large red spoon lies on a table. At its tip and at the end of its handle the red paint has gone, and brown wood with lines looks out. Mai and Teddy stand behind the table and look at it."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.58 79 L 364.65 79 L 364.65 166.56 L 2.58 166.56 Z M 2.58 79 "/>

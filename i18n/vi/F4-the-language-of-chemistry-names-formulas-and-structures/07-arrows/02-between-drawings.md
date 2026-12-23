@@ -39,7 +39,7 @@ Bây giờ hãy đếm hình thứ nhất. Có 3 vạch từ carbon đến hydro
 Dấu này có hai đầu nhọn, nên ta dễ đọc nó thành một chuyển động qua lại. Giả sử đúng như thế. Khi ấy, lúc nào ion cũng có một liên kết dài và một liên kết ngắn, và hai liên kết cứ đổi chỗ cho nhau. @fig:arr-time-line cho biết một chiếc đồng hồ sẽ thấy gì.
 
 ::: figure fig:arr-time-line {fig=f4-07-time-line-of-two-signs width=1}
-Bên trái: một ống bắt đầu với 100 phân tử $\ce{N2O4}$. Các con số thay đổi cho đến khi đạt cân bằng, và sau đó sự trao đổi vẫn tiếp tục. Bên phải: một liên kết của ion acetate. Đường đứt nét vẽ một liên kết nhảy qua lại giữa hai độ dài của acetic acid, và không ion nào làm như thế.
+Bên trái: một ống bắt đầu với 100 phân tử $\ce{N2O4}$. Các con số thay đổi cho đến khi đạt cân bằng, và sau đó sự trao đổi vẫn tiếp tục. Bên phải: một liên kết của ion acetate. Đường nét đứt vẽ một liên kết nhảy qua lại giữa hai độ dài của acetic acid, và không ion nào làm như thế.
 :::
 
 Bên trái là hai loại phân tử, một loại màu nâu và một loại không màu. Trong ống lạnh, hầu hết là $\ce{N2O4}$, còn trong ống nóng, hầu hết là $\ce{NO2}$. Bên phải chỉ có một đường nằm ngang. Bạn không thể đổ đầy một cái chai chỉ bằng hình vẽ thứ nhất, và làm lạnh cũng chẳng giúp được gì.
