@@ -33,7 +33,7 @@ Five open cups stand in a freezer, and every half hour somebody stirs them and m
 
 :::
 
-**Get ready.** @fig:osm-lab-cups has the set-up.
+**Get ready.** @fig:osm-lab-cups has the set-up. The ice in the list is the ice that grows in the cups. Bring no other ice to the table.
 
 ::: figure fig:osm-lab-cups {fig=p3-11-lab-five-cups width=1}
 Five open cups on a tray, each with 100 g of water. The cups differ in the salt and in nothing else. The thermometer goes from cup to cup and is wiped in between.

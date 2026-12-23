@@ -7,7 +7,7 @@ Four sentences that you will hear. Each of them has a grain of truth in it. Look
 ::: misconception mis:osm-salt-warms (Salt warms the ice)
 "The salt makes the ice warm, and so it melts." It sounds right, because melting and warming go together on every other day.
 
-Put a thermometer into both cups (@fig:osm-salt-warms). The salted ice melts faster, and it is the *colder* one. Table salt does not bring heat. It even takes up a little when it dissolves (@sec:osm-cold-cup has the rest of the bill). What it changes is the place where ice and liquid are in balance. At −5 °C ice melts in strong brine for the same reason for which it melts at +5 °C in pure water: the water has the lower $\mu$. (We found no study that counts this slip.)
+Somebody holds a thermometer in each of two cups of ice, one plain and one with salt (@fig:osm-salt-warms). These cups are only told here, because salted ice is cold enough to injure the skin. The salted ice melts faster, and it is the *colder* one. Table salt does not bring heat. It even takes up a little when it dissolves (@sec:osm-cold-cup has the rest of the bill). What it changes is the place where ice and liquid are in balance. At −5 °C ice melts in strong brine for the same reason for which it melts at +5 °C in pure water: the water has the lower $\mu$. (We found no study that counts this slip.)
 :::
 
 ::: figure fig:osm-salt-warms {fig=p3-11-misconception-salt-warms width=0.95}
@@ -37,5 +37,5 @@ Two walls. The left one lets only water pass, and one side rises. The right one 
 :::
 
 ::: misconception mis:osm-more-is-colder (The more salt, the lower the freezing point)
-Up to 23.3 percent this is right. Beyond it the brine cannot get stronger in the cold, and salt comes out. Pour in as much as you like: the last liquid is always gone at −21.1 °C. Whoever needs a colder brine must take another salt (@sec:osm-truck). (We found no study that counts this slip.)
+Up to 23.3 percent this is right. Beyond it the brine cannot get stronger in the cold, and salt comes out. However much goes in: the last liquid is always gone at −21.1 °C. Whoever needs a colder brine must take another salt (@sec:osm-truck). (We found no study that counts this slip.)
 :::

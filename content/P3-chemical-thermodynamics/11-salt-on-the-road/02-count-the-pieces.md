@@ -80,7 +80,7 @@ The last row is read from the table of Hall and Sherrill [@hall1928]. The rule i
 
 ## Weigh a molecule with a thermometer {#sec:osm-molar-mass}
 
-Now use the count for something else. You have a white powder, and you do not know the mass of its molecules. Dissolve 10 g in 100 g of water and look when it freezes. The lowering gives the number of moles, and you know the grams. So one mole has the mass
+Now use the count for something else. A chemist has a white powder and does not know the mass of its molecules. She dissolves 10 g in 100 g of water and looks when it freezes. The lowering gives the number of moles, and she knows the grams. So one mole has the mass
 
 $$ M = \frac{K_\mathrm{f} \times \qty{100}{g/kg}}{\Delta T}. $$
 

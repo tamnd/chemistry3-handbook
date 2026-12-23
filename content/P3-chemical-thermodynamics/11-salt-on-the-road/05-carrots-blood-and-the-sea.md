@@ -6,7 +6,7 @@ A carrot from the back of the fridge is soft. A night in plain water makes it ha
 
 ## The strength of a carrot {#sec:osm-carrot}
 
-Cut equal sticks, weigh them, and lay each one into sugar water of another strength. After some hours weigh them again. A stick in plain water has become heavier, and a stick in strong sugar water has become lighter. Somewhere between them there is a strength at which the mass stays the same (@fig:osm-carrot).
+Somebody cuts equal sticks, weighs them, and lays each one into sugar water of another strength. After some hours the sticks are weighed again. (@lab:osm-carrot has the safe way to do it.) A stick in plain water has become heavier, and a stick in strong sugar water has become lighter. Somewhere between them there is a strength at which the mass stays the same (@fig:osm-carrot).
 
 ::: figure fig:osm-carrot {fig=p3-11-carrot-crossing width=0.95 interactive=p3-carrot-crossing}
 How the mass of a stick changes in sugar water. The numbers are invented for this drawing, they are not measured. The line crosses zero at 0.35 mol/L.

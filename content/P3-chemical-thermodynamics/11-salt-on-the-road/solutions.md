@@ -175,7 +175,7 @@ The temperature speaks for boiling, by a factor of 1.4. The entropy speaks again
 ::: solution exr:osm-sea-thirst
 1. $\mu - \mu^* = -RT \times 0.00969\,\Delta T$, and $RT = \qty{2579}{J/mol}$ at 37 °C. Blood: $-2579 \times 0.00543 = \qty{-14}{J/mol}$. Sea water: $-2579 \times 0.0186 = \qty{-48}{J/mol}$. The lake has $0.1/58.4 = \qty{0.0017}{mol/L}$ of salt and twice as many ions. Its lowering is 0.0064 K, and this gives −0.16 J/mol.
 2. Water goes to the lower $\mu$, so out of the blood and into the gut.
-3. The lowering must go from 1.92 to 0.56 K, so the liquid must grow by the factor $1.92/0.56 = 3.4$. One litre needs 2.4 L of pure water. If nobody drinks them, they come from the body. So sea water is no drink, and it makes a thirsty person worse off. The lake is on the other side of blood, and its water goes in.
+3. The lowering must go from 1.92 to 0.56 K, so the liquid must grow by the factor $1.92/0.56 = 3.4$. One litre needs 2.4 L of pure water. If nobody drinks them, they come from the body. So sea water is no drink, and it makes a thirsty person worse off. The lake is on the other side of blood, and its water goes in. That says nothing about germs, and lake water can hold them.
 :::
 
 ::: answer exr:osm-heavy-molecule
