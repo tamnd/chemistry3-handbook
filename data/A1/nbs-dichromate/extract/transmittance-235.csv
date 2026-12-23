@@ -1,0 +1,8 @@
+position,sample,transmittance_percent,absorbance
+2,cell with the solvent,88.925,0.05097
+4,solution 1,50.060,0.30051
+6,solution 2,28.375,0.54705
+8,solution 3,15.872,0.79936
+10,solution 4,8.932,1.04903
+12,solution 5,4.958,1.30463
+14,metal filter,27.593,0.55919

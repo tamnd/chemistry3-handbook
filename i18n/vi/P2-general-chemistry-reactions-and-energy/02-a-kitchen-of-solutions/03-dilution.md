@@ -39,7 +39,7 @@ Các phòng thí nghiệm làm việc đúng như thế. Một dung dịch đặ
 
 ## Một phần mười, rồi lại một phần mười {#sec:sol-again-and-again}
 
-Hãy trở lại với hàng cốc. Mỗi bước cho dung dịch một khoảng không gấp mười, nên mỗi bước chia nồng độ cho mười.
+Hãy trở lại với hàng cốc. Mỗi bước cho dung dịch chỗ rộng gấp mười, nên mỗi bước chia nồng độ cho mười.
 
 ::: derivation der:sol-serial (Một dãy pha loãng) {lean="none: tích của n thừa số bằng nhau"}
 Ở mỗi bước, thể tích tăng cùng một số lần $f$. Theo @eq:sol-dilution, bước đầu cho $c_1 = c_0/f$, bước thứ hai cho $c_2 = c_1/f = c_0/f^2$, và sau $s$ bước

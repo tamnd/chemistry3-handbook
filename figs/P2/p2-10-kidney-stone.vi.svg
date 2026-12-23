@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.55pt" height="120.28pt" viewBox="0 0 378.55 120.28">
 <!-- figure p2-10-kidney-stone from figs/P2/p2-10-kidney-stone.py, function kidney; fig:sto-kidney -->
-<metadata id="m3-figure">{"name": "p2-10-kidney-stone", "source": "figs/P2/p2-10-kidney-stone.py", "function": "kidney", "labels": ["fig:sto-kidney"], "sha256": "d81493229e12cb69607daab4d2ca6c6210f846f8556d94da1015b53ee73ecf71", "kind": "graph", "sidecar": "03c50aa682acae4b8f7c1b4fa13f553159bfbcae607d23ffe3bf86183dde71b1", "alt": "Six flat bars on an axis of the saturation ratio from 0 to 3, two for each of three studies. The bars of people with stones have their middle at 1.54, 1.64 and 1.97. Those of people without stones have it at 1.10, 1.03 and 1.37. A dashed line stands at 1, and all six middles are to the right of it."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-kidney-stone", "source": "figs/P2/p2-10-kidney-stone.py", "function": "kidney", "labels": ["fig:sto-kidney"], "sha256": "d81493229e12cb69607daab4d2ca6c6210f846f8556d94da1015b53ee73ecf71", "kind": "graph", "sidecar": "9119e2e68b1df82687880f724d804afc810d7e5e4770b6fa6ebfd3fa27ab0366", "alt": "Six flat bars on an axis of the saturation ratio from 0 to 3, two for each of three studies. The bars of people with stones have their middle at 1.54, 1.64 and 1.97. Those of people without stones have it at 1.10, 1.03 and 1.37. A dashed line stands at 1, and all six middles are to the right of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

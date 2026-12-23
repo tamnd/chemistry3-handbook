@@ -1,0 +1,20 @@
+what,t_C,value,unit,page
+vapour pressure of water,0,4.618,mmHg,31
+vapour pressure of water,-2,3.995,mmHg,31
+vapour pressure of water,-4,3.450,mmHg,31
+vapour pressure of water,-8,2.558,mmHg,31
+vapour pressure of water,-10,2.197,mmHg,31
+vapour pressure of water,-15,1.492,mmHg,31
+vapour pressure of water,-20,1.005,mmHg,31
+vapour pressure of ice,0,4.602,mmHg,31
+vapour pressure of ice,-2,3.925,mmHg,31
+vapour pressure of ice,-4,3.334,mmHg,31
+vapour pressure of ice,-8,2.379,mmHg,31
+vapour pressure of ice,-10,1.999,mmHg,31
+vapour pressure of ice,-15,1.279,mmHg,31
+vapour pressure of ice,-20,0.806,mmHg,31
+pressure at which ice melts,-5,615,kgf/cm2,26
+pressure at which ice melts,-10,1155,kgf/cm2,26
+pressure at which ice melts,-15,1625,kgf/cm2,26
+pressure at which ice melts,-20,2042,kgf/cm2,26
+pressure at which ice melts,-22.1,2200,kgf/cm2,26

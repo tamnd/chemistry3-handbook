@@ -1,0 +1,48 @@
+# A1, chapter 11. Additions of 0 to 4 mg/L to one soup. The grey mark on the axis is what is in the soup, the ring is what the
+# line says. The still picture is figs/A1/a1-11-additions-slider.py.
+inputs:
+  - key: b
+    label: {en: "Slope in this soup, L/mg (in water 0.050)", vi: "Độ dốc trong món canh này, L/mg (trong nước là 0,050)"}
+    min: 0.01
+    max: 0.06
+    step: 0.001
+    start: 0.03
+  - key: c
+    label: {en: "Dye in the soup, mg/L", vi: "Phẩm màu trong canh, mg/L"}
+    min: 0
+    max: 4
+    step: 0.1
+    start: 2
+  - key: up
+    label: {en: "Signal that the soup itself adds to each glass", vi: "Tín hiệu mà chính món canh thêm vào mỗi cốc"}
+    min: 0
+    max: 0.04
+    step: 0.005
+    start: 0
+readout:
+  - key: zero
+    label: {en: "Signal without an addition", vi: "Tín hiệu khi chưa thêm"}
+    unit: ""
+    digits: 3
+  - key: found
+    label: {en: "Found by running back to the axis", vi: "Kết quả khi kéo đường về trục"}
+    unit: "mg/L"
+    digits: 2
+say:
+  same:
+    en: "Whatever the slope is, the line runs back to what is in the soup."
+    vi: "Độ dốc là bao nhiêu cũng được: đường thẳng luôn kéo về đúng lượng có trong canh."
+  shift:
+    en: "The soup adds a signal of its own to each glass. The ring no longer lies on the grey mark, and more additions do not help."
+    vi: "Món canh thêm tín hiệu của riêng nó vào mỗi cốc. Vòng tròn không còn nằm trên vạch xám, và thêm nhiều lần nữa cũng không giúp được."
+  empty:
+    en: "Nothing is in the soup, and the line runs through zero."
+    vi: "Trong canh không có gì, và đường thẳng đi qua gốc."
+# By hand: (0.04 * 2 + 0.02) / 0.04 = 2.5.
+checks:
+  - in: {b: 0.045, c: 2, up: 0}
+    out: {zero: 0.09, found: 2, say: same}
+  - in: {b: 0.04, c: 2, up: 0.02}
+    out: {zero: 0.1, found: 2.5, say: shift}
+  - in: {b: 0.02, c: 0, up: 0}
+    out: {found: 0, say: empty}

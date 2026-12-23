@@ -45,7 +45,7 @@ You work with an adult. One of you lets the drops fall, and the other one counts
 - **The scale:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Oil on the floor is slippery.** Wipe it up at once.
 - **Throw away:** the rubbing alcohol and the water go down the sink with much water. Wipe up the oil with paper, and put it into the waste bin, not into the sink. Rinse paper that is wet with rubbing alcohol under the tap before it goes into the bin.
-- **In an eye:** take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].
+- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **If something goes wrong, or somebody has swallowed some of it, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::

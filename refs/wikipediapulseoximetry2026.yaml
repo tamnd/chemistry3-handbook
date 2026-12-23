@@ -1,0 +1,11 @@
+key: wikipediapulseoximetry2026
+type: web
+title: "Pulse oximetry"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Pulse_oximetry"
+accessed: 2026-12-23
+open: true
+note: "The two wavelengths, 660 and 940 nm, and how the part of the light that changes with the pulse is separated."
+uses:
+  A1/10: "How a clip on a finger measures the oxygen in the blood."
