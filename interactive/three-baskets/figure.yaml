@@ -1,0 +1,53 @@
+# S1, chapter 10. The child guesses the basket of each thing and then moves on; the thing falls into its basket. The still picture is
+# figs/S1/s1-10-three-baskets.py, with all nine things.
+inputs:
+  - key: things
+    label: {en: "Put the next thing in", vi: "Bỏ đồ vật tiếp theo vào giỏ"}
+    min: 0
+    max: 9
+    step: 1
+    start: 0
+readout:
+  - key: count
+    label: {en: "Things in the baskets", vi: "Số đồ vật trong giỏ"}
+    digits: 0
+say:
+  start:
+    en: "Three baskets: a tree, a sheep and a hill. A spoon of wood stands on top. Where does it go? Guess, then move on."
+    vi: "Ba cái giỏ: cây, cừu và quả đồi. Phía trên là một cái thìa gỗ. Nó vào giỏ nào? Hãy đoán, rồi đi tiếp."
+  spoon:
+    en: "The spoon is made of wood. Wood comes from a tree. Now the jumper of wool!"
+    vi: "Cái thìa làm bằng gỗ. Gỗ lấy từ cây. Bây giờ đến cái áo len!"
+  jumper:
+    en: "The wool grew on a sheep. Now the drinking glass!"
+    vi: "Len mọc trên con cừu. Bây giờ đến cái cốc thủy tinh!"
+  glass:
+    en: "Glass begins with sand from the ground. Now the shirt of cotton!"
+    vi: "Thủy tinh bắt đầu từ cát trong đất. Bây giờ đến cái áo vải bông!"
+  shirt:
+    en: "Cotton grows on a bush. Now the metal pan!"
+    vi: "Bông mọc trên cây bông. Bây giờ đến cái chảo kim loại!"
+  pan:
+    en: "Metal begins with rock from the ground. Now the leather shoe!"
+    vi: "Kim loại bắt đầu từ đá trong đất. Bây giờ đến chiếc giày da!"
+  shoe:
+    en: "Leather was the skin of an animal. Now the paper book!"
+    vi: "Da giày từng là da của một con vật. Bây giờ đến quyển sách giấy!"
+  book:
+    en: "Paper is made from wood. Now the cup!"
+    vi: "Giấy làm từ gỗ. Bây giờ đến cái tách!"
+  cup:
+    en: "The cup began as clay from the ground. Now the plastic bottle!"
+    vi: "Cái tách bắt đầu từ đất sét. Bây giờ đến cái chai nhựa!"
+  bottle:
+    en: "Most plastic begins with oil or gas from the ground. All nine things are in their baskets."
+    vi: "Phần lớn nhựa bắt đầu từ dầu hoặc khí trong lòng đất. Cả chín đồ vật đã nằm trong giỏ."
+checks:
+  - in: {things: 0}
+    out: {count: 0, plant: 0, animal: 0, ground: 0, say: start}
+  - in: {things: 1}
+    out: {count: 1, plant: 1, animal: 0, ground: 0, say: spoon}
+  - in: {things: 5}
+    out: {count: 5, plant: 2, animal: 1, ground: 2, say: pan}
+  - in: {things: 9}
+    out: {count: 9, plant: 3, animal: 2, ground: 4, say: bottle}
