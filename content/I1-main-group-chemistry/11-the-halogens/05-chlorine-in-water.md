@@ -47,7 +47,7 @@ What the United States allow in drinking water, in milligrams in one litre. Each
 
 What strikes you in @fig:hal-scale-of-limits? The trihalomethanes may reach only a fiftieth of what chlorine may. A limit like this is not a border between healthy and ill. Somebody has weighed two harms against each other. Too little chlorine, and people may fall ill within days. Too much, or in brown water, and a few of a large number may fall ill after decades. A good limit keeps both small, and it changes when better studies come.
 
-Fluoride is in the same table, and in most waters it comes from the rocks and not from people. A little of it protects teeth, much of it harms bones. So here, too, a limit has a reason, and it is not the reason of the hydrofluoric acid in @sec:hal-hf-harm.
+Fluoride is in the same table, and it comes from the rocks, from factories, or people add it for the teeth [@epadrinking2026]. A little of it protects teeth, much of it harms bones. So here, too, a limit has a reason, and it is not the reason of the hydrofluoric acid in @sec:hal-hf-harm.
 
 **This is work for a waterworks.** People there measure the water every day and know what is in it. No part of this section is an instruction to treat water at home. In a home the substance stands in a bottle of bleach, thousands of times stronger than in the tap. Never mix bleach with any other cleaner, and use it only as the label says. Section 3.4 has the reason and two accidents.
 
@@ -63,7 +63,7 @@ Count electrons. The atoms of chlorine gas come in pairs and have 17 electrons e
 Left, the wrong picture: small molecules of chlorine hidden in salt. Right, what is there: ions, each with 18 electrons.
 :::
 
-The slip has a twin. "Fluoride" on a tube of toothpaste is not fluorine. The pairs of names, chlorine and chloride, iodine and iodide, are three letters apart, and an electron.
+The slip has a twin. "Fluoride" on a tube of toothpaste is not fluorine. The pairs of names, chlorine and chloride, iodine and iodide, are one letter apart, and one electron.
 
 ::: figure fig:hal-check-two-lines {fig=i1-11-check-two-lines width=0.9}
 For the check: deaths from an illness in two invented cities. City B began to add chlorine in year 6, and city A never did.

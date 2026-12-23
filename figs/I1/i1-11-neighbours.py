@@ -6,7 +6,7 @@ from chb.figlib import figure
 
 RING = [(math.sin(math.radians(20 + 72 * k)), 0.0, math.cos(math.radians(20 + 72 * k))) for k in range(5)]
 SHAPES = {  # name: the middle, the ends, bonds, lone pairs, own places (bonds first) or None
-    "ClF": ("Cl", "F", 1, 3, [(-1, 0, 0), *[(1 / 3, 0.943 * math.cos(math.radians(a)), 0.943 * math.sin(math.radians(a))) for a in (20, 140, 260)]]),
+    "ClF": ("Cl", "F", 1, 3, [(-1, 0, 0), *[(1 / 3, 0.943 * math.cos(math.radians(a)), 0.943 * math.sin(math.radians(a))) for a in (0, 120, 240)]]),
     "ClF3": ("Cl", "F", 3, 2, None), "BrF5": ("Br", "F", 5, 1, None), "ICl4": ("I", "Cl", 4, 2, None),
     "IF7": ("I", "F", 7, 0, [(0, 1, 0), (0, -1, 0), *RING])}
 TEX = {"ClF": r"\mathrm{ClF}", "ClF3": r"\mathrm{ClF_3}", "BrF5": r"\mathrm{BrF_5}", "ICl4": r"\mathrm{ICl_4^-}", "IF7": r"\mathrm{IF_7}"}

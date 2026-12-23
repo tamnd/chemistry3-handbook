@@ -62,11 +62,11 @@ The atoms get larger down the column. Their centres move apart, from 141 pm in $
 The highest filled and the lowest empty level of the four molecules. Only the distance between the two is to scale. All filled levels are drawn at one height.
 :::
 
-The photon does more than lift an electron. The orbital above pushes the atoms apart, so the molecule breaks. This shows in the numbers. To pull $\ce{Cl2}$ apart into two atoms costs 243 kJ/mol, and light below 492 nm brings at least this much. Light of the band at 330 nm brings 363. The rest becomes speed. P4 has a chapter on what such atoms can start.
+The photon does more than lift an electron. The orbital above pushes the atoms apart, so the molecule of chlorine breaks. This shows in the numbers. To pull $\ce{Cl2}$ apart into two atoms costs 243 kJ/mol, and light below 492 nm brings at least this much. Light of the band at 330 nm brings 363. The rest becomes speed. P4 has a chapter on what such atoms can start.
 
 ## One iodine, two colours {#sec:hal-two-liquids}
 
-Iodine vapour is violet. Dissolve the element, and the colour depends on the liquid. In liquids made of carbon and hydrogen only, it stays violet as in the bulb. In water and in alcohols it turns brown [@wikipediaiodine2026]. Here no new element was made. When the liquid goes away, the same dark crystals come back.
+Iodine vapour is violet. Dissolve the element, and the colour depends on the liquid. In a liquid like hexane it stays violet as in the bulb. In water and in alcohols it turns brown [@wikipediaiodine2026]. Here no new element was made. When the liquid goes away, the same dark crystals come back.
 
 ::: figure fig:hal-iodine-in-two-liquids {fig=i1-11-iodine-in-two-liquids width=0.95}
 The same molecule in two liquids. On the left nothing touches the empty orbital, and iodine is violet as in the gas. On the right a lone pair of oxygen leans on it, the step gets larger, and the colour is brown. Drawn, and not something to try: iodine stains and harms.
@@ -78,7 +78,7 @@ The same molecule in two liquids. On the left nothing touches the empty orbital,
 
 Below iodine stands astatine. What colour has it? Nobody knows, because nobody has ever seen a piece. All its atoms fall apart. Of the isotope that lasts longest, half is gone after 8.1 hours. The whole Earth has about 0.07 g of it at any time, always new and always on its way out [@rothe2013].
 
-And yet two of its numbers are known to six digits. A beam of single atoms and three lasers are enough. To take one electron from an astatine atom costs 9.31751 eV [@rothe2013]. To give one to it pays 2.41578 eV [@leimbach2020]. The sample for the first number weighed 70 nanograms, less than a grain of dust.
+And yet two of its numbers are known to six digits. A beam of single atoms and three lasers are enough. To take one electron from an astatine atom costs 9.31751 eV [@rothe2013]. To give one to it pays 2.41578 eV [@leimbach2020]. Before that work, all that was known about astatine and light came from one sample of 70 nanograms, less than a grain of dust [@rothe2013].
 
 ::: figure fig:hal-astatine {fig=i1-11-astatine width=0.95}
 What is known of the fifth halogen. Left: how fast it goes. Right: the energy to take one electron from a single atom. The last point is astatine, and there is no point for its colour.

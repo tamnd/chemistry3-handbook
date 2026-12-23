@@ -65,7 +65,7 @@ The whole Earth has about 0.07 g of astatine at any time. How many atoms is that
 :::
 
 ::: exercise exr:hal-two-cities-again {level=2 kind=data}
-@fig:hal-problem-two-ways shows the deaths of Pittsburgh from @fig:hal-typhoid twice, on two kinds of axes. On the right each step up is a factor of ten. In which picture does the filter look like the hero, and in which does the time after 1912 look important? The rate fell from 108 to 22 in the two years after 1907, and from 8 to 1 in the eleven years after 1920. Compare the two falls as differences and as factors. Which comparison would you print in a newspaper?
+@fig:hal-problem-two-ways shows the deaths of Pittsburgh from @fig:hal-typhoid twice, on two kinds of axes. On the right each step up is a factor of ten. In which picture does the filter look like the hero, and in which does the time after 1920 look important? The rate fell from 108 to 22 in the two years after 1907, and from 8 to 1 in the eleven years after 1920. Compare the two falls as differences and as factors. Which comparison would you print in a newspaper?
 :::
 
 ::: figure fig:hal-problem-two-ways {fig=i1-11-problem-two-ways width=1}

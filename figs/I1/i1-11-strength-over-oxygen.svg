@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.38pt" height="240.54pt" viewBox="0 0 353.38 240.54">
 <!-- figure i1-11-strength-over-oxygen from figs/I1/i1-11-four-acids.py, function strength; fig:hal-strength-over-oxygen -->
-<metadata id="m3-figure">{"name": "i1-11-strength-over-oxygen", "source": "figs/I1/i1-11-four-acids.py", "function": "strength", "labels": ["fig:hal-strength-over-oxygen"], "sha256": "19abda109c62a002a42bba1d86ca47f0b56857f14c396cc827b62567e1f6cd27", "kind": "graph", "alt": "The pKa of thirteen acids over the number of bare oxygens, with the line 8 minus 5 n. With none: HIO 10.62, H3AsO3 9.23, HBrO 8.58, HClO 7.55. With one: HNO2 3.22, H3AsO4 2.25, H3PO4 2.15, HClO2 1.98, H2SO3 1.77. With two: the ion hydrogen sulfate 1.99, HIO3 0.81, HClO3 about minus 2.7. With three: HClO4 about minus 10."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-strength-over-oxygen", "source": "figs/I1/i1-11-four-acids.py", "function": "strength", "labels": ["fig:hal-strength-over-oxygen"], "sha256": "0d72d5ff4a23bfcc09fd9d150ff08c9f04ae8dea94b6d17f32f5aeadc941278a", "kind": "graph", "alt": "The pKa of thirteen acids over the number of bare oxygens, with the line 8 minus 5 n. With none: HIO 10.62, H3AsO3 9.23, HBrO 8.58, HClO 7.55. With one: HNO2 3.22, H3AsO4 2.25, H3PO4 2.15, HClO2 1.98, H2SO3 1.77. With two: HIO3 0.81, HClO3 about minus 2.7. With three: HClO4 about minus 10, and far above the line the ion hydrogen sulfate, 1.99."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -166,12 +166,12 @@
 <path fill="#0f6868" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 137.79 -100.97 C 137.79 -99.47 136.57 -98.25 135.07 -98.25 C 133.57 -98.25 132.35 -99.47 132.35 -100.97 C 132.35 -102.47 133.57 -103.69 135.07 -103.69 C 136.57 -103.69 137.79 -102.47 137.79 -100.97 Z M 137.79 -100.97 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 132.35 -102.59 L 116.25 -131.47 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
 <path fill="#1f2328" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 137.79 -102.59 C 137.79 -101.08 136.57 -99.87 135.07 -99.87 C 133.57 -99.87 132.35 -101.08 132.35 -102.59 C 132.35 -104.09 133.57 -105.31 135.07 -105.31 C 136.57 -105.31 137.79 -104.09 137.79 -102.59 Z M 137.79 -102.59 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 222.3 -100.88 L 234.28 -96.21 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
-<path fill="#1f2328" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 222.3 -100.88 C 222.3 -99.39 221.08 -98.16 219.57 -98.16 C 218.07 -98.16 216.85 -99.39 216.85 -100.88 C 216.85 -102.39 218.07 -103.61 219.57 -103.61 C 221.08 -103.61 222.3 -102.39 222.3 -100.88 Z M 222.3 -100.88 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 222.3 -109.93 L 234.28 -110.41 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
 <path fill="#6d28d9" stroke-width="1.196" stroke="#6d28d9" stroke-miterlimit="10" d="M 222.3 -109.93 C 222.3 -108.43 221.08 -107.21 219.57 -107.21 C 218.07 -107.21 216.85 -108.43 216.85 -109.93 C 216.85 -111.43 218.07 -112.65 219.57 -112.65 C 221.08 -112.65 222.3 -111.43 222.3 -109.93 Z M 222.3 -109.93 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 216.85 -136.86 L 204.86 -138.39 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
 <path fill="#ffffff" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 222.3 -136.86 C 222.3 -135.36 221.08 -134.14 219.57 -134.14 C 218.07 -134.14 216.85 -135.36 216.85 -136.86 C 216.85 -138.36 218.07 -139.58 219.57 -139.58 C 221.08 -139.58 222.3 -138.36 222.3 -136.86 Z M 222.3 -136.86 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 301.35 -100.88 L 289.36 -96.21 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
+<path fill="#1f2328" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 306.8 -100.88 C 306.8 -99.39 305.58 -98.16 304.08 -98.16 C 302.58 -98.16 301.35 -99.39 301.35 -100.88 C 301.35 -102.39 302.58 -103.61 304.08 -103.61 C 305.58 -103.61 306.8 -102.39 306.8 -100.88 Z M 306.8 -100.88 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 301.35 -192.81 L 289.36 -192.81 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
 <path fill="#ffffff" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 306.8 -192.81 C 306.8 -191.31 305.58 -190.09 304.08 -190.09 C 302.58 -190.09 301.35 -191.31 301.35 -192.81 C 301.35 -194.32 302.58 -195.54 304.08 -195.54 C 305.58 -195.54 306.8 -194.32 306.8 -192.81 Z M 306.8 -192.81 " transform="matrix(0.998, 0, 0, -0.998, -4.349, 2.559)"/>
 <g fill="#1f2328">
@@ -378,17 +378,6 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="105.104" y="137.634"/>
 </g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-23" x="232.821" y="100.217"/>
-<use xlink:href="#glyph-1-32" x="239.354" y="100.217"/>
-<use xlink:href="#glyph-1-25" x="243.695" y="100.217"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="249.977" y="96.861"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="249.977" y="102.827"/>
-</g>
 <g fill="#6d28d9">
 <use xlink:href="#glyph-1-23" x="232.821" y="114.733"/>
 <use xlink:href="#glyph-1-24" x="239.354" y="114.733"/>
@@ -405,6 +394,17 @@
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-2-1" x="193.519" y="144.716"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-23" x="259.612" y="100.217"/>
+<use xlink:href="#glyph-1-32" x="266.145" y="100.217"/>
+<use xlink:href="#glyph-1-25" x="270.485" y="100.217"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-0" x="276.767" y="96.861"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-3" x="276.767" y="102.827"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-1-23" x="256.9" y="197.183"/>

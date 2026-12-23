@@ -144,11 +144,11 @@ def levels(c):
 
 
 @figure("i1-11-iodine-in-two-liquids", size=(5.03, 2.5), kind="particles",
-        alt="Two closed tubes. Left, iodine in a liquid of carbon and hydrogen is violet: the molecule has nothing at its ends, and the step is short. Right, iodine in alcohol is "
+        alt="Two closed tubes. Left, iodine in hexane is violet: the molecule has nothing at its ends, and the step is short. Right, iodine in alcohol is "
             "brown: a lone pair of an oxygen atom leans on one end of the molecule, the empty level is pushed up, and the step is longer.")
 def two_liquids(c):
     page(c, 5.03, 2.5)
-    for k, (gas, words, head, col) in enumerate((("#9A5BC4", "in carbon and hydrogen", "violet", "#6D28D9"), ("#9A5A22", "in alcohol", "brown", "#8A4B12"))):
+    for k, (gas, words, head, col) in enumerate((("#9A5BC4", "in hexane", "violet", "#6D28D9"), ("#9A5A22", "in alcohol", "brown", "#8A4B12"))):
         x = 0.35 + 6.4 * k
         c.rounded_rect(x, 1.35, x + 1.0, 5.2, 0.4, color="ink", fill="white", width=1.1)
         c.rounded_rect(x + 0.05, 1.4, x + 0.95, 4.2, 0.35, color=None, fill=gas)

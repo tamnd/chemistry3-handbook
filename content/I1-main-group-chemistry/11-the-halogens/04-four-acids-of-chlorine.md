@@ -71,7 +71,7 @@ Compare this with the central atom. The acids $\ce{HClO}$, $\ce{HBrO}$ and $\ce{
 
 Look at the points of @fig:hal-strength-over-oxygen that lie far from the line.
 
-- *The charge was there before.* The ion $\ce{HSO4-}$ has two bare oxygens and should be at −2. It is at 1.99. It has to send a positive proton away from an ion that is negative already. The rule is for acids without a charge.
+- *The charge was there before.* The ion $\ce{HSO4-}$ has three bare oxygens, so the count says −7. It is at 1.99, nine units off. It has to send a positive proton away from an ion that is negative already. The rule is for acids without a charge.
 - *The central atom is large and pulls weakly.* $\ce{HIO}$ is at 10.62, more than two units above the line, and $\ce{HIO3}$ at 0.81, nearly three above it.
 - *The formula hides something.* What a table calls sulfurous acid, $\ce{H2SO3}$, is almost only $\ce{SO2}$ among water molecules. The number 1.77 is right for the bottle, but it does not belong to a molecule with two $\ce{OH}$ groups. For some acids of phosphorus the count goes wrong too, since they have a hydrogen on the phosphorus itself.
 

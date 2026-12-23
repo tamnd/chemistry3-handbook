@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure i1-11-typhoid-and-the-year from figs/I1/i1-11-chlorine-in-water.py, function typhoid; fig:hal-typhoid -->
-<metadata id="m3-figure">{"name": "i1-11-typhoid-and-the-year", "source": "figs/I1/i1-11-chlorine-in-water.py", "function": "typhoid", "labels": ["fig:hal-typhoid"], "sha256": "ab779e944e3a052b426d9d387e85b1ac85b53b6964d3c660e3069fc976406abc", "kind": "graph", "alt": "Deaths from typhoid for each 100,000 people and year, 1900 to 1931. Pittsburgh: about 100 until 1907, then 22 in 1909 after the sand filter of 1908, 30 in 1910 when chlorine began, 8 in 1920 and 1 in 1931. Milwaukee, without a filter: below 20, a jump to 40 in 1910 when chlorine began, 13 in 1916, 5 in 1920 and 0 in 1931."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-typhoid-and-the-year", "source": "figs/I1/i1-11-chlorine-in-water.py", "function": "typhoid", "labels": ["fig:hal-typhoid"], "sha256": "9f29997198212040c6971858677a07f45b6b767471a746f9dfbaba6d9b28c186", "kind": "graph", "alt": "Deaths from typhoid for each 100,000 people and year, 1900 to 1931. Pittsburgh: about 100 until 1907, then 22 in 1909 after the sand filter of 1908, 30 in 1910 when chlorine began, 8 in 1920 and 1 in 1931. Milwaukee, without a filter: below 20, a jump to 40 in 1910 when chlorine began, 13 in 1916, 5 in 1920 and 0 in 1931."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -356,8 +356,8 @@
 <use xlink:href="#glyph-1-18" x="71.291" y="173.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-19" x="79.214" y="149.42"/>
-<use xlink:href="#glyph-1-16" x="83.377" y="149.42"/>
+<use xlink:href="#glyph-1-19" x="83.29" y="149.42"/>
+<use xlink:href="#glyph-1-16" x="87.453" y="149.42"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-17" x="122.705" y="173.592"/>

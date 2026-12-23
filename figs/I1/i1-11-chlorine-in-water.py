@@ -24,7 +24,7 @@ def typhoid(c):
         f.curve((list(YEARS), list(v)), color=RED, width=1.6)
         for t, h in zip(YEARS, v, strict=True):
             c.circle(tuple(f(t, h)), 0.055, color=RED, fill=RED)
-        for t, dx, dy in ((1907, -0.4, 0.05), (1909, 0.0, -0.33), (1910, 0.27, 0.2), (1920, 0.05, 0.32)) if name == "Pittsburgh" else ((1909, -0.25, 0.25), (1910, 0.35, 0.05), (1916, 0.1, 0.3), (1920, 0.1, 0.32)):
+        for t, dx, dy in ((1907, -0.4, 0.05), (1909, 0.0, -0.33), (1910, 0.42, 0.2), (1920, 0.05, 0.32)) if name == "Pittsburgh" else ((1909, -0.25, 0.25), (1910, 0.35, 0.05), (1916, 0.1, 0.3), (1920, 0.1, 0.32)):
             label(c, *(f(t, v[t - 1900]) + np.array([dx, dy])), str(v[t - 1900]), "ink", "center")
     label(c, 0.05, 7.55, "deaths for each 100,000 people", "muted")
     label(c, 13.3, 0.25, "year", "ink", "left")

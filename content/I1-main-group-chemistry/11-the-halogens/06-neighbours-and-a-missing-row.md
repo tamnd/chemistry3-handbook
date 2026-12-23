@@ -41,7 +41,7 @@ Iodine is the heaviest element that everybody needs. Your thyroid, a small gland
 Sea water and sea fish have iodine. Soil far from the sea may have little. Around the Great Lakes of America a hundred years ago, 26 to 70 percent of the children had a goitre that one could see. On 1 May 1924 the first salt with a trace of iodine stood in the shops of Michigan [@leung2012].
 
 ::: figure fig:hal-iodine-in-salt {fig=i1-11-iodine-in-salt width=0.95}
-An invented label, and what one gram of this salt holds: 25 millionths of a gram of iodine, as part of an ion. The crystal beside it is drawn to the count: one iodine on about 87,000 pairs of sodium and chloride.
+An invented label, and what one gram of this salt holds: 25 millionths of a gram of iodine, as part of an ion. The crystal beside it is drawn to the count: one iodine on about 87,000 pairs of sodium and chloride. Drawing it as an iodide ion in the place of a chloride is a simple choice, and shows the count and not the true place.
 :::
 
 Why salt? Everybody eats some of it, nobody eats much more of it on one day than on another, and it was cheap to add. In the salt of @fig:hal-iodine-in-salt the iodine is not the violet element. It is iodide or iodate, and you see and taste nothing of it. Nobody should change the amount or take iodine without a doctor. Too much also harms the gland [@nhsiodine2026].

@@ -16,7 +16,7 @@ def four_acids(c):
     for n in range(4):
         x = 1.75 + 3.3 * n
         atoms, bonds, lone = oxoacid(n)
-        molecule(c, atoms, bonds, lone, turn=28, tilt=16, scale=0.74, at=(x - 0.1, 3.95))
+        molecule(c, atoms, bonds, lone, turn=(20, 28, 28, 28)[n], tilt=16, scale=0.74, at=(x - 0.1, 3.95))
         c.label((x, 1.6), FORMULA[n], pos="center", gap=0, color=HUE["Cl"])
         label(c, x, 1.08, NAMES[n] + " acid", "ink", "center")
         label(c, x, 0.55, f"{n} bare oxygen" + ("" if n == 1 else "s"), GOLD, "center")
@@ -27,12 +27,12 @@ def four_acids(c):
 
 MEASURED = ((0, 10.62, r"\mathrm{HIO}", "I"), (0, 9.23, r"\mathrm{H_3AsO_3}", ""), (0, 8.58, r"\mathrm{HBrO}", "Br"), (0, 7.55, r"\mathrm{HClO}", "Cl"),
             (1, 3.22, r"\mathrm{HNO_2}", ""), (1, 2.25, r"\mathrm{H_3AsO_4}", ""), (1, 2.15, r"\mathrm{H_3PO_4}", ""), (1, 1.98, r"\mathrm{HClO_2}", "Cl"), (1, 1.77, r"\mathrm{H_2SO_3}", ""),
-            (2, 1.99, r"\mathrm{HSO_4^-}", ""), (2, 0.81, r"\mathrm{HIO_3}", "I"), (2, -2.7, r"\mathrm{HClO_3}", "Cl"), (3, -10, r"\mathrm{HClO_4}", "Cl"))
+            (2, 0.81, r"\mathrm{HIO_3}", "I"), (2, -2.7, r"\mathrm{HClO_3}", "Cl"), (3, 1.99, r"\mathrm{HSO_4^-}", ""), (3, -10, r"\mathrm{HClO_4}", "Cl"))
 
 
 @figure("i1-11-strength-over-oxygen", size=(5.03, 3.4), kind="graph",
         alt="The pKa of thirteen acids over the number of bare oxygens, with the line 8 minus 5 n. With none: HIO 10.62, H3AsO3 9.23, HBrO 8.58, HClO 7.55. With one: HNO2 3.22, H3AsO4 2.25, H3PO4 2.15, "
-            "HClO2 1.98, H2SO3 1.77. With two: the ion hydrogen sulfate 1.99, HIO3 0.81, HClO3 about minus 2.7. With three: HClO4 about minus 10.")
+            "HClO2 1.98, H2SO3 1.77. With two: HIO3 0.81, HClO3 about minus 2.7. With three: HClO4 about minus 10, and far above the line the ion hydrogen sulfate, 1.99.")
 def strength(c):
     page(c, 5.03, 3.4)
     f = frame(c, (0, 3), (-12, 12), (1.6, 1.0, 10.9, 7.75))
@@ -50,7 +50,7 @@ def strength(c):
     label(c, 12.6, 7.0, "weak", "muted", "left")
     label(c, 12.6, 1.6, "strong", "muted", "left")
     c.arrow((12.3, 6.6), (12.3, 2.0), color="muted", width=0.8)
-    spots = {0: [11.3, 9.95, 8.6, 7.2], 1: [3.6, 2.2, 0.8, -0.6, -2.0], 2: [2.6, 0.75, -2.9], 3: [-10]}
+    spots = {0: [11.3, 9.95, 8.6, 7.2], 1: [3.6, 2.2, 0.8, -0.6, -2.0], 2: [0.75, -2.9], 3: [2.6, -10]}
     for n in range(4):
         for (_, v, name, x), h in zip([m for m in MEASURED if m[0] == n], spots[n], strict=True):
             p, col = f(n, v), HUE.get(x, "ink")

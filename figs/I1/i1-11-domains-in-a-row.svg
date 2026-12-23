@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure i1-11-domains-in-a-row from figs/I1/i1-11-neighbours.py, function in_a_row; fig:hal-domains-in-a-row -->
-<metadata id="m3-figure">{"name": "i1-11-domains-in-a-row", "source": "figs/I1/i1-11-neighbours.py", "function": "in_a_row", "labels": ["fig:hal-domains-in-a-row"], "sha256": "18dd814c529d4389421ed60ec86dfe44427bcb9f571e5ab0cc4fc8aacc9a09a9", "kind": "graph", "alt": "Five molecules sorted by the number of pairs round the middle atom. ClF has 4 pairs, 1 bond and 3 lone pairs, a line. ClF3 has 5, 3 and 2, a T. BrF5 has 6, 5 and 1, a pyramid on a square. The ion ICl4 minus has 6, 4 and 2, a square. IF7 has 7 bonds and no lone pair, two pyramids on a ring."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-domains-in-a-row", "source": "figs/I1/i1-11-neighbours.py", "function": "in_a_row", "labels": ["fig:hal-domains-in-a-row"], "sha256": "dd47c0734c4bb613c0f4ad382063fca433975c2456d9865dd33e7205bbc6d556", "kind": "graph", "alt": "Five molecules sorted by the number of pairs round the middle atom. ClF has 4 pairs, 1 bond and 3 lone pairs, a line. ClF3 has 5, 3 and 2, a T. BrF5 has 6, 5 and 1, a pyramid on a square. The ion ICl4 minus has 6, 4 and 2, a square. IF7 has 7 bonds and no lone pair, two pyramids on a ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
