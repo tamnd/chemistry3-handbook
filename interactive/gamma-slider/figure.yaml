@@ -1,0 +1,50 @@
+# A1, chapter 6. The activity coefficient by the limiting law, 10^(-0.509 z^2 sqrt(I)), and by the rule of Davies, 10^(-0.509 z^2 (sqrt(I)/(1 + sqrt(I)) - 0.30 I)).
+# By hand, z = 2 and I = 0.01: the root is 0.1; limiting 10^(-0.2036) = 0.6258; Davies 0.0909 - 0.003 = 0.0879 and 10^(-0.17898) = 0.6622.
+# The dots for one charge are table salt as Hamer and Wu (1972) give it, per kilogram of water; the reference of the book is hamer1972.
+inputs:
+  - key: z
+    label: {en: "Charges of the ion", vi: "Số điện tích của ion"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: i
+    label: {en: "Ionic strength, mol/L", vi: "Lực ion, mol/L"}
+    min: 0.001
+    max: 1
+    step: 0.001
+    start: 0.1
+readout:
+  - key: davies
+    label: {en: "γ, rule of Davies", vi: "γ, quy tắc Davies"}
+    unit: ""
+    digits: 3
+  - key: law
+    label: {en: "γ, limiting law", vi: "γ, định luật giới hạn"}
+    unit: ""
+    digits: 3
+  - key: gap
+    label: {en: "The limiting law is lower by", vi: "Định luật giới hạn thấp hơn"}
+    unit: "%"
+    digits: 1
+say:
+  same:
+    en: "Here the two rules agree within 2 percent. The short one will do."
+    vi: "Ở đây hai quy tắc khớp nhau trong khoảng 2 phần trăm. Dùng quy tắc ngắn là đủ."
+  part:
+    en: "The two rules part. Take the rule of Davies."
+    vi: "Hai quy tắc bắt đầu tách nhau. Hãy dùng quy tắc Davies."
+  far:
+    en: "Above 0.5 mol/L the rule of Davies goes up too early. Trust a measurement here."
+    vi: "Trên 0,5 mol/L, đường Davies đi lên quá sớm. Ở đây hãy tin vào số đo."
+checks:
+  - in: {z: 1, i: 0.001}
+    out: {davies: 0.9650506422971322, law: 0.9636160094164827, gap: 0.14865881828072247, say: same}
+  - in: {z: 1, i: 0.1}
+    out: {davies: 0.7815939439468335, law: 0.6903034868534962, gap: 11.680036392342764, say: part}
+  - in: {z: 2, i: 0.01}
+    out: {davies: 0.6622425646010726, law: 0.6257487633544405, gap: 5.51063963528462, say: part}
+  - in: {z: 3, i: 0.1}
+    out: {davies: 0.10885056082471879, law: 0.03559267293865959, gap: 67.30134170280097, say: part}
+  - in: {z: 1, i: 1}
+    out: {davies: 0.7910428328190835, law: 0.309741929921658, gap: 60.84384851603883, say: far}
