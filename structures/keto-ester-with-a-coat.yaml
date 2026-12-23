@@ -1,0 +1,22 @@
+id: keto-ester-with-a-coat
+name: methyl 4-oxocyclohexane-1-carboxylate with its ketone as a ring acetal
+formula: C10H16O4
+charge: 0
+smiles: "O1CCOC12CCC(CC2)C(=O)OC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.949, 0.12]
+    - [2.619, 0.863]
+    - [2.119, 1.729]
+    - [1.14, 1.521]
+    - [1.036, 0.527]
+    - [0.17, 1.027]
+    - [-0.696, 0.527]
+    - [-0.696, -0.473]
+    - [0.17, -0.973]
+    - [1.036, -0.473]
+    - [-1.562, -0.973]
+    - [-1.562, -1.973]
+    - [-2.428, -0.473]
+    - [-3.294, -0.973]

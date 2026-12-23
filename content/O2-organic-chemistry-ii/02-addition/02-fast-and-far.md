@@ -55,7 +55,7 @@ The hill of ethanal with a catalyst and without it. The pass comes down and the 
 In the drawing of the energy it takes one look. @fig:add-lower-pass has two passes and one pair of valleys. The speed depends on the pass, and the shares depend on the valleys. A catalyst works at the pass only.
 
 ::: misconception mis:add-catalyst-moves-the-end
-"With more acid you get more hydrate." In interviews and tests, many students think that a catalyst moves the end of a reaction. P2, Chapter 7, has the studies, and they are about simpler reactions. We found none about C=O. The thought comes from a true observation: with acid there is more product *after one second*. Ask the question a second time for the next morning. Then both glasses have the same shares.
+"With more acid you get more hydrate." In interviews and tests, many students think that a catalyst moves the end of a reaction. P2, Chapter 7, has the studies, and they are about simpler reactions. We found none about C=O. The thought comes from a true observation: with acid there is more product *after one second*. Ask the question a second time for the next morning. Then both glasses have the same shares, for the reason in @sec:add-end-stays.
 :::
 
 ## A hydrate that nobody sees {#sec:add-heavy-oxygen}

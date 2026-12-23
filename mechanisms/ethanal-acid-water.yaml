@@ -1,0 +1,28 @@
+# Ethanal takes up water with the help of an acid. The oxygen atom of C=O takes a proton from the oxonium ion, another water
+# molecule comes to the carbon atom, and a third one takes a proton away.
+id: ethanal-acid-water
+name: ethanal, an oxonium ion and water give the hydrate and an oxonium ion
+states:
+  - smiles: "[CH3:1][CH:2]=[O:3].[H:5][O+:6]([H:7])[H:8]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 5: [1.5, 1.0], 6: [2.5, 1.0], 7: [3.0, 1.866], 8: [3.0, 0.134]}
+    arrows:
+      - {from: 3, to: 3-5}
+      - {from: 5-6, to: 6}
+    then: "<=>"
+  - smiles: "[CH3:1][CH:2]=[O+:3][H:5].[O:9]([H:10])[H:11]"
+    leaves: [6, 7, 8]
+    enters: [9, 10, 11]
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 5: [0.866, 1.5], 9: [2.1, -0.5], 10: [2.6, 0.366], 11: [2.6, -1.366]}
+    arrows:
+      - {from: 9, to: 9-2}
+      - {from: 2-3, to: 3}
+    then: "<=>"
+  - smiles: "[CH3:1][CH:2]([O:3][H:5])[O+:9]([H:10])[H:11].[O:12]([H:13])[H:14]"
+    enters: [12, 13, 14]
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 5: [0.866, 1.5], 9: [0.9, -0.5], 10: [1.9, -0.5], 11: [0.7, -1.45], 12: [3.3, -0.5], 13: [3.8, 0.366], 14: [3.8, -1.366]}
+    arrows:
+      - {from: 12, to: 12-10}
+      - {from: 9-10, to: 9}
+    then: "<=>"
+  - smiles: "[CH3:1][CH:2]([O:3][H:5])[O:9][H:11].[H:10][O+:12]([H:13])[H:14]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 5: [0.866, 1.5], 9: [0.9, -0.5], 11: [0.7, -1.45], 10: [2.3, -0.5], 12: [3.3, -0.5], 13: [3.8, 0.366], 14: [3.8, -1.366]}

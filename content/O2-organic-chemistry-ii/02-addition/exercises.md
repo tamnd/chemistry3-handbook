@@ -104,7 +104,7 @@ In @sec:add-heavy-oxygen acetone exchanged its oxygen atom with the constant $2.
 :::
 
 ::: exercise exr:add-why-not-a-base {level=2 kind=context}
-**Why not?** A student wants to make an acetal from benzaldehyde and methanol. The student is afraid of strong acids and writes a plan with sodium methoxide, a strong base, in place of the acid.
+**Why not?** A student wants to make an acetal from cyclohexanecarbaldehyde (a ring of six with a $\ce{CHO}$ group) and methanol. The student is afraid of strong acids and writes a plan with sodium methoxide, a strong base, in place of the acid.
 
 1. How far does the plan go? Draw the last particle that can be made.
 2. Which step is not possible, and why?

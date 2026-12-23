@@ -1,0 +1,11 @@
+# Two drawings of one ion, and not two states in time. A lone pair of the oxygen atom becomes the second line of a bond.
+id: ethoxyethyl-cation-two-drawings
+name: the two drawings of the 1-ethoxyethyl cation
+states:
+  - smiles: "[CH3:1][CH+:2][O:3][CH2:4][CH3:5]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5], 4: [1.732, 0], 5: [2.598, -0.5]}
+    arrows:
+      - {from: 3, to: 2-3}
+    then: "<->"
+  - smiles: "[CH3:1][CH:2]=[O+:3][CH2:4][CH3:5]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5], 4: [1.732, 0], 5: [2.598, -0.5]}

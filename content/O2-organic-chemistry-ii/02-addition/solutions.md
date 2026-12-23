@@ -144,9 +144,9 @@ In line 2 you walk the other way. Both $\ce{OCH3}$ groups leave as methanol, and
 :::
 
 ::: solution exr:add-why-not-a-base
-1. Methoxide comes in at C=O, move A, and the negative oxygen atom can take a proton from methanol. This gives $\ce{C6H5-CH(OH)-OCH3}$.
+1. Methoxide comes in at C=O, move A, and the negative oxygen atom can take a proton from methanol. This gives $\ce{C6H11-CH(OH)-OCH3}$.
 2. For the acetal the OH group must go. In a base it can only go as $\ce{HO-}$, or as $\ce{O^2-}$ from the ion, and both are strong bases that do not leave. There is no acid that puts a proton on it.
-3. No. Waiting helps when a way is slow. Here the way over the cation is missing. The hemiacetal goes back to benzaldehyde and methanol, again and again.
+3. No. Waiting helps when a way is slow. Here the way over the cation is missing. The hemiacetal goes back to the aldehyde and methanol, again and again.
 4. A trace of a strong acid in the place of the base. Water has to be caught, too, if much acetal is wanted, but that is about the amount and not about the way.
 :::
 

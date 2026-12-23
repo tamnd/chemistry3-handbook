@@ -92,7 +92,7 @@ What do you have to do to get the aldehyde back? Nothing new. Read the frames of
 What about a base? Look for a frame where it could help. An acetal has no proton that a base would want. Its OR groups could only leave as $\ce{RO-}$, a strong base, and they do not. So an acetal in a base just stays as it is. For the next section this is the most useful sentence on the page.
 
 ::: misconception mis:add-strong-base-in-acid
-"The alcohol loses its proton first and then attacks as $\ce{RO-}$." @fig:add-error-rom has this frame. It looks natural, because an ion with a negative charge attacks well. But there is a strong acid in the same flask. An ion $\ce{RO-}$ would take a proton from it at once. Alcohol attacks as it is, and gives its proton away *afterward*. We found no study with a number for this error. It is the frame that you should look for first in your own drawings.
+"The alcohol loses its proton first and then attacks as $\ce{RO-}$." @fig:add-error-rom has this frame. It looks natural, because an ion with a negative charge attacks well. But there is a strong acid in the same flask. An ion $\ce{RO-}$ would take a proton from it at once. Alcohol attacks as it is, and gives its proton away *afterward*, as in @sec:add-seven-frames. We found no study with a number for this error. It is the frame that you should look for first in your own drawings.
 :::
 
 ::: figure fig:add-error-rom {fig=o2-02-error-rom-minus-in-acid width=1}
@@ -100,7 +100,7 @@ Left: a wrong frame, with a strong base and a strong acid in one flask. Right: t
 :::
 
 ::: misconception mis:add-acid-used-up
-"The acid is used up, for it gives its proton away." Count the protons in the seven frames. Two times a proton goes on, and two times a proton goes off. At the end the ion $\ce{CH3CH2OH2+}$ is there again. And a second thought of this kind: "Every step needs its own reagent." Here seven steps need one acid and one alcohol, in one flask. We know of no study on either of the two.
+"The acid is used up, for it gives its proton away." Count the protons in the seven frames of @sec:add-seven-frames. Two times a proton goes on, and two times a proton goes off. At the end the ion $\ce{CH3CH2OH2+}$ is there again. And a second thought of this kind: "Every step needs its own reagent." Here seven steps need one acid and one alcohol, in one flask. We know of no study on either of the two.
 :::
 
 There is one more thing to say about the bottle. An acetal has carbon atoms with C-O-C bonds, like an ether, and next to such an oxygen atom sit hydrogen atoms that air can attack. So the rule for the shelf that you know from O1, Chapter 13, holds for acetals too: a date on the bottle, and no old bottles.

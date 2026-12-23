@@ -32,7 +32,7 @@ The open form of glucose closes. The oxygen atom at carbon atom 5 gives its pair
 
 The oxygen atom at carbon atom 5 gives a ring of six: five carbon atoms and one oxygen atom. The oxygen atom at carbon atom 4 would give a ring of five. Rings of five and six have little strain, as you know from O1, Chapter 5. An OH group nearer to C=O would give a ring of three or four atoms, and these are under strain. One farther away has to find its way from a longer chain, and that happens less often.
 
-In the ring, carbon atom 1 has one OH group and one OR group. So the ring of glucose is a hemiacetal, and R is the rest of its own chain. Move the parts of @fig:add-glucose-turn and look at this atom from more than one side.
+In the ring, carbon atom 1 has one OH group and one OR group. So the ring of glucose is a hemiacetal, and R is the rest of its own chain. On the web page you can turn the two models of @fig:add-glucose-turn. Look at this atom from more than one side.
 
 ::: figure fig:add-glucose-turn {fig=o2-02-glucose-open-and-ring width=1 interactive=glucose-closes-turn}
 Glucose open and closed, as models with all atoms. The bond that is new in the ring is drawn darker. Carbon atom 1 has the number.
