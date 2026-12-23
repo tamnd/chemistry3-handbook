@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
 <!-- figure o1-10-long-chain-of-many from figs/O1/o1-10-long-chain-of-many.py, function chain; fig:alk-long-chain -->
-<metadata id="m3-figure">{"name": "o1-10-long-chain-of-many", "source": "figs/O1/o1-10-long-chain-of-many.py", "function": "chain", "labels": ["fig:alk-long-chain"], "sha256": "c1e2853e290385c94814f901c0d63288393276705c714360e5c427684dd5e556", "kind": "drawing", "alt": "Above, seven separate molecules of ethene, drawn as short double lines. Below, one zigzag chain of fourteen carbon atoms, in which the pairs that were one molecule are blue and the new bonds between them are ochre. Dots at the ends show that it goes on."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-long-chain-of-many", "source": "figs/O1/o1-10-long-chain-of-many.py", "function": "chain", "labels": ["fig:alk-long-chain"], "sha256": "3052b8ea6fceb934591c6f7a01f2ccf3cdb4256f7abd33f6448a60341389ce00", "kind": "drawing", "alt": "Above, seven separate molecules of ethene, drawn as short double lines. Below, one zigzag chain of fourteen carbon atoms, in which the pairs that were one molecule are blue and the new bonds between them are ochre. Dots at the ends show that it goes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

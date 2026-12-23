@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e1-10-paint-taken-apart from figs/E1/e1-10-paint-taken-apart.py, function can; fig:glu-paint-taken-apart -->
-<metadata id="m3-figure">{"name": "e1-10-paint-taken-apart", "source": "figs/E1/e1-10-paint-taken-apart.py", "function": "can", "labels": ["fig:glu-paint-taken-apart"], "sha256": "67c1e114d6d1ea49ba18647cad7787203256456ff42d7b0542f3b2777a791ccc", "kind": "drawing", "alt": "A can whose contents are drawn as layers, from the top: binder 26 parts, pigment 6, filler 8, water 59, helpers 1, a thin line at the bottom. A line goes from each layer to its name, its number and its task. A bracket round the upper three says: 40 parts stay on the wall. A bracket round the lower two says: 60 parts leave it, or are hardly there."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-paint-taken-apart", "source": "figs/E1/e1-10-paint-taken-apart.py", "function": "can", "labels": ["fig:glu-paint-taken-apart"], "sha256": "8ef53bfe42c8f7e086454d6c6647bdefe8b6e842ced6b9136a55132031121b01", "kind": "drawing", "alt": "A can whose contents are drawn as layers, from the top: binder 26 parts, pigment 6, filler 8, water 59, helpers 1, a thin line at the bottom. A line goes from each layer to its name, its number and its task. A bracket round the upper three says: 40 parts stay on the wall. A bracket round the lower two says: 60 parts leave it, or are hardly there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

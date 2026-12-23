@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o1-11-lengths-and-strengths from figs/O1/o1-11-lengths-and-strengths.py, function lengths; fig:cjg-lengths -->
-<metadata id="m3-figure">{"name": "o1-11-lengths-and-strengths", "source": "figs/O1/o1-11-lengths-and-strengths.py", "function": "lengths", "labels": ["fig:cjg-lengths"], "sha256": "db239859587f22503c78d6ab3b3e60bea008313b6e797e419817e4330a808752", "kind": "graph", "alt": "Three rows. Ethane: a bond of 153 picometres, 377 kilojoules per mole. Ethene: 134 picometres, 728. Ethyne: 120 picometres, 965. The bar of the strength is cut into the first bond of 377, a second step of 351 and a third step of 237."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-lengths-and-strengths", "source": "figs/O1/o1-11-lengths-and-strengths.py", "function": "lengths", "labels": ["fig:cjg-lengths"], "sha256": "0c126f6dd626c4780b2881125870ba84ce7873c36ff3ac86fcabfb8a3667f6e9", "kind": "graph", "alt": "Three rows. Ethane: a bond of 153 picometres, 377 kilojoules per mole. Ethene: 134 picometres, 728. Ethyne: 120 picometres, 965. The bar of the strength is cut into the first bond of 377, a second step of 351 and a third step of 237."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

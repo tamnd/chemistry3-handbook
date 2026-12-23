@@ -148,7 +148,7 @@ On the right one. $n = 1.5$. When $c$ doubles, the rate grows 2.8 times.
 
 ::: solution exr:lgs-which-power
 On ordinary axes you see only that the curve bends up. On the other paper the points lie on a line, and its slope is $n$. From the first and the last column:
-$$ n = \frac{\log_{10}(56.6/0.63)}{\log_{10}(200/10)} = \frac{1.954}{1.301} = 1.50. $$
+$$ n = \frac{\log_{10}(\qty{56.6}{}/\qty{0.63}{})}{\log_{10}(200/10)} = \frac{\qty{1.954}{}}{\qty{1.301}{}} = \qty{1.50}{}. $$
 With a ruler you go one step of ten to the right, and one and a half steps up. For the doubling, $2^{1.5} = 2.83$, and the table has $1.79/0.63 = 2.8$ and $56.6/20.0 = 2.8$. A power need not be a whole number.
 :::
 

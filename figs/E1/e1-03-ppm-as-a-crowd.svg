@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure e1-03-ppm-as-a-crowd from figs/E1/e1-03-ppm-as-a-crowd.py, function crowd; fig:tee-crowd -->
-<metadata id="m3-figure">{"name": "e1-03-ppm-as-a-crowd", "source": "figs/E1/e1-03-ppm-as-a-crowd.py", "function": "crowd", "labels": ["fig:tee-crowd"], "sha256": "c7698ca40c8a6e59f3fcf714a9ea4f9bfc492ba889c2a2277f02871fa3264324", "kind": "drawing", "alt": "A block of 690 small seats in 15 rows of 46. One of them is red, the others are grey. One in 690 is the same share as 1450 in a million."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-ppm-as-a-crowd", "source": "figs/E1/e1-03-ppm-as-a-crowd.py", "function": "crowd", "labels": ["fig:tee-crowd"], "sha256": "426c3828fa761c558d33a6c938d27fb62023c47f6c2d7c5390341392a442ca23", "kind": "drawing", "alt": "A block of 690 small seats in 15 rows of 46. One of them is red, the others are grey. One in 690 is the same share as 1450 in a million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

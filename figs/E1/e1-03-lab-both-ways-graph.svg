@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.35pt" height="176.47pt" viewBox="0 0 354.35 176.47">
 <!-- figure e1-03-lab-both-ways-graph from figs/E1/e1-03-lab-both-ways-graph.py, function both; fig:tee-lab-graph -->
-<metadata id="m3-figure">{"name": "e1-03-lab-both-ways-graph", "source": "figs/E1/e1-03-lab-both-ways-graph.py", "function": "both", "labels": ["fig:tee-lab-graph"], "sha256": "82a91efcc39537da56766fa123e99bbf365ebf1d33aefa7ab5ea9bf74fdd0c56", "kind": "graph", "alt": "The nine points in two graphs. On the left, with the amounts, they climb from near zero to 36 at the acid end. On the right, with the logarithms, they lie close to a straight grey line from 1.6 down to minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-lab-both-ways-graph", "source": "figs/E1/e1-03-lab-both-ways-graph.py", "function": "both", "labels": ["fig:tee-lab-graph"], "sha256": "7557fdcad3228cb08dd8edac62c9dcf7eb3a4ffca0dfc9652cf778c3805043e7", "kind": "graph", "alt": "The nine points in two graphs. On the left, with the amounts, they climb from near zero to 36 at the acid end. On the right, with the logarithms, they lie close to a straight grey line from 1.6 down to minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

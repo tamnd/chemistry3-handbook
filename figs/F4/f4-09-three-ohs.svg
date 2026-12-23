@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="210.32pt" viewBox="0 0 386.72 210.32">
 <!-- figure f4-09-three-ohs from figs/F4/f4-09-three-ohs.py, function three_ohs; fig:grp-three-ohs -->
-<metadata id="m3-figure">{"name": "f4-09-three-ohs", "source": "figs/F4/f4-09-three-ohs.py", "function": "three_ohs", "labels": ["fig:grp-three-ohs"], "sha256": "c910b97b0c306b13af68fff90942ae0355fe2b868e033c7f8fa5be33ae0912ea", "kind": "structure", "alt": "Three columns. Sodium hydroxide: in water the ions Na+ and OH- are apart, and the solution is basic. Ethanol: the OH stays on its carbon, and the solution is neither basic nor sour. Ethanoic acid: the H of the OH leaves as H+, the rest keeps a minus charge, and the solution is sour."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-three-ohs", "source": "figs/F4/f4-09-three-ohs.py", "function": "three_ohs", "labels": ["fig:grp-three-ohs"], "sha256": "8edb11741eb522268a9921b73105166ca6f1ff45c8a01e9330f44f6dc55a51e8", "kind": "structure", "alt": "Three columns. Sodium hydroxide: in water the ions Na+ and OH- are apart, and the solution is basic. Ethanol: the OH stays on its carbon, and the solution is neither basic nor sour. Ethanoic acid: the H of the OH leaves as H+, the rest keeps a minus charge, and the solution is sour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
