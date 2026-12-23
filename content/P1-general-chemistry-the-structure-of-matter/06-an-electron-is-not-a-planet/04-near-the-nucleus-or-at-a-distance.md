@@ -41,9 +41,9 @@ $$ 1 - \mathrm{e}^{-2x}\,(1 + 2x + 2x^2). $$ {#eq:orb-inside}
 
 ::: example ex:orb-inside (Within one, two and four Bohr radii)
 For $x = 1$ the share is
-$$ 1 - 5\,\mathrm{e}^{-2} = 0.323. $$
+$$ 1 - 5\,\mathrm{e}^{-2} = \qty{0.323}{}. $$
 So only 32.3 percent of the dots lie within the radius of Bohr's circle. For $x = 2$ the bracket is $1 + 4 + 8 = 13$, and the share is
-$$ 1 - 13\,\mathrm{e}^{-4} = 0.762. $$
+$$ 1 - 13\,\mathrm{e}^{-4} = \qty{0.762}{}. $$
 For $x = 4$ it is $1 - 41\,\mathrm{e}^{-8} = 0.986$.
 :::
 

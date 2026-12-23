@@ -49,14 +49,14 @@ $$ E_n = -\frac{\qty{13.598}{eV}}{n^2}, \qquad n = 1, 2, 3, \ldots $$ {#eq:lin-l
 Trong bước này có một điều là do ta chọn. Bạn có thể cộng cùng một năng lượng vào mọi mức mà không vạch nào dịch chuyển, vì các vạch chỉ biết đến hiệu (@fig:lin-shift-the-zero). Ta đã chọn số không cho mức có $n$ lớn vô cùng. Lát nữa bạn sẽ thấy số không ấy có ý nghĩa gì.
 
 ::: lean der:lin-ladder
-**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra rằng không có cái thang nào khác cho những vạch này, một khi các mức có $n$ lớn tiến gần đến không bao nhiêu tuỳ ý. Nó cũng kiểm tra vì sao các vạch của một dãy chen chúc lại. Bước nhảy bắt đầu càng cao thì cho càng nhiều năng lượng. Mọi bước nhảy xuống mức $n_1$ đều ở dưới $hcR_\mathrm{H}/n_1^2$, và chúng tiến gần đến giới hạn này bao nhiêu tuỳ ý. @eq:lin-jump và @eq:lin-rydberg được đưa vào nguyên như thế, cho mọi số nguyên dương. Việc hydrogen tuân theo chúng không nằm trong chứng minh. Điều đó chỉ các vạch đo được mới cho thấy.
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra rằng không có cái thang nào khác cho những vạch này, một khi các mức có $n$ lớn tiến gần số 0 đến mức nào cũng được. Nó cũng kiểm tra vì sao các vạch của một dãy chen chúc lại. Bước nhảy bắt đầu càng cao thì cho càng nhiều năng lượng. Mọi bước nhảy xuống mức $n_1$ đều ở dưới $hcR_\mathrm{H}/n_1^2$, và chúng tiến gần giới hạn này đến mức nào cũng được. @eq:lin-jump và @eq:lin-rydberg được đưa vào nguyên như thế, cho mọi số nguyên dương. Việc hydrogen tuân theo chúng không nằm trong chứng minh. Điều đó chỉ các vạch đo được mới cho thấy.
 :::
 
 ::: figure fig:lin-shift-the-zero {fig=p1-05-shift-the-zero width=0.85}
 Một cái thang với hai cách chọn số không. Cả bốn con số bên cạnh các mức đều khác nhau. Các mũi tên thì giống nhau, và chỉ các mũi tên mới đo được bằng cách tử.
 :::
 
-Sáu mức đầu tiên là $-13{,}598$, $-3{,}400$, $-1{,}511$, $-0{,}850$, $-0{,}544$ và $-0{,}378$ eV. Dấu trừ rất dễ làm ta nhầm. $-1{,}511$ *lớn hơn* $-3{,}400$, cũng như 2 độ dưới không ấm hơn 3 độ dưới không. @fig:lin-lines-over-levels treo bốn vạch bạn thấy được lên trên các bước nhảy của chúng.
+Sáu mức đầu tiên là $-13{,}598$, $-3{,}400$, $-1{,}511$, $-0{,}850$, $-0{,}544$ và $-0{,}378$ eV. Dấu trừ rất dễ làm ta nhầm. $-1{,}511$ *lớn hơn* $-3{,}400$, cũng như âm 2 độ thì ấm hơn âm 3 độ. @fig:lin-lines-over-levels treo bốn vạch bạn thấy được lên trên các bước nhảy của chúng.
 
 ::: figure fig:lin-lines-over-levels {fig=p1-05-lines-over-levels width=1}
 Dải ở trên cho màu, cái thang cho năng lượng. Mũi tên nào cũng đứng dưới vạch của nó, và số bên cạnh là năng lượng tính bằng eV. Mức $n = 1$ nằm rất xa bên dưới mép hình này, thấp hơn mức 2 tới 10,2 eV.
@@ -140,7 +140,7 @@ func ladder(levels, lines []float64, more int) []float64 {
 
 `levels` chứa các mức đã tìm được cho đến lúc này. Hàm ngắn `unexplained` cho biết những vạch chưa phải là hiệu của hai mức nào trong số đó. Toàn bộ chương trình nằm trong thư mục `examples/P1/levels-from-lines` ở kho mã của sách.
 
-Với ba vạch này có hai đáp án. Một cái thang có các mức ở 0; 1,89 và 12,09 eV, cái kia ở 0; 10,20 và 12,09 eV. Cái thứ hai là hydrogen. Cái thứ nhất cũng là cái thang ấy lộn ngược, và nó cho các vạch y như vậy, vì các hiệu y như vậy. Thế là các vạch của một ngọn đèn không nói được cho bạn biết đầu nào ở trên. Vạch tối thì nói được. Hydrogen lạnh nhận 10,20 và 12,09 eV và để 1,89 eV đi qua. Các nguyên tử của nó đứng ở mức mà từ đó hai bước lớn bắt đầu, và đó là mức thấp nhất.
+Với ba vạch này có hai đáp án. Một cái thang có các mức ở 0; 1,89 và 12,09 eV, cái kia ở 0; 10,20 và 12,09 eV. Cái thứ hai là hydrogen. Cái thứ nhất cũng là cái thang ấy lộn ngược, và nó cho các vạch y như vậy, vì các hiệu y như vậy. Vậy các vạch của một ngọn đèn không cho bạn biết đầu nào ở trên. Vạch tối thì cho biết. Hydrogen lạnh nhận 10,20 và 12,09 eV và để 1,89 eV đi qua. Các nguyên tử của nó đứng ở mức mà từ đó hai bước lớn bắt đầu, và đó là mức thấp nhất.
 
 ::: check chk:from-lines-to-levels
 1. Một photon đưa hydrogen từ mức 1 lên mức 4. Nó phải có năng lượng bao nhiêu? Khi đi xuống, những nguyên tử như thế có thể cho bao nhiêu vạch khác nhau?

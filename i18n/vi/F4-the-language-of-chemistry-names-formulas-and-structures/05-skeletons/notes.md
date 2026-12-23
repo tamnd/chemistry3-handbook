@@ -22,11 +22,11 @@ Tờ hướng dẫn dài của một loại thuốc, tờ viết cho bác sĩ, t
 
 Máy tính cũng đọc và viết khung. Với máy tính, một khung là một danh sách nguyên tử và một danh sách liên kết, còn các hydrogen ẩn được tính bằng chính quy tắc bạn đã biết. Một chương trình tốt đếm liên kết ngay trong lúc bạn vẽ, và đánh dấu carbon nào có năm.
 
-## Chương này dẫn đến đâu
+## Từ đây đi tiếp
 
 Chương 6 thêm chiều thứ ba, bằng nét nêm đậm và nét nêm đứt. Ở Chương 7, các cặp electron tự do trở lại, và các mũi tên cho biết electron đi đâu. Các Chương 8 đến 10 đặt tên cho từng khung, còn Chương 12 biến khung thành một dòng chữ. Tập O1 viết bằng ngôn ngữ này ngay từ trang đầu, và ở đó bạn học cách thoáng nhìn đã nhận ra các nhóm nguyên tử. Còn câu hỏi vì sao sáu electron của benzene thuộc về cả vòng thì dành cho Tập P1.
 
-## Các sách khác
+## Những cuốn sách khác
 
 Cuốn sách mở của Flowers và các tác giả khác có một chương về hoá học hữu cơ, với các khung phân tử và bài tập [@flowers2019]. Chúng tôi không lấy bài tập nào ở đó.
 

@@ -51,7 +51,7 @@ Một hạt alpha bay thẳng vào giữa thì chậm dần, đứng yên trong 
 ::: derivation der:nuc-closest-approach (Hạt bay thẳng vào giữa quay lại ở đâu) {lean="none: giải một phương trình để tìm khoảng cách, không có bước nào cần chứng minh"}
 Ở xa, hạt chỉ có năng lượng chuyển động $E_\mathrm{k}$. Nó là một nguyên tử helium đã mất cả hai electron, nên điện tích của nó là $2e$. Phần giữa có điện tích $Ze$. Phần giữa nặng nên đứng yên. Đưa hai điện tích lại gần nhau đến khoảng cách $r$ thì tốn năng lượng
 $$ E = \frac{1}{4\pi\varepsilon_0}\,\frac{(2e)(Ze)}{r}. $$
-Ở điểm quay lại, tốc độ bằng không, nên toàn bộ $E_\mathrm{k}$ lúc này đã chuyển sang dạng ấy. Cho hai năng lượng bằng nhau rồi giải ra khoảng cách:
+Ở điểm quay lại, tốc độ bằng không, nên toàn bộ $E_\mathrm{k}$ lúc này đã thành năng lượng đẩy nhau ấy. Cho hai năng lượng bằng nhau rồi giải ra khoảng cách:
 $$ r = \frac{1}{4\pi\varepsilon_0}\,\frac{2Ze^2}{E_\mathrm{k}}. $$ {#eq:nuc-closest-approach}
 Các electron không làm thay đổi gì đáng kể ở đây. Điểm quay lại gần phần giữa đến mức hầu như mọi electron đều ở xa hơn.
 :::
@@ -71,7 +71,7 @@ $$ r = \frac{158 \times (\const{e})^2}{4\pi \times \const{epsilon_0} \times E_\m
 Năng lượng, tính bằng MeV, cần để đưa một hạt alpha đến một khoảng cách nào đó tính từ giữa nguyên tử vàng (tính được). Hạt vượt qua được quả cầu 60 fm, có đỉnh ở 5,7 MeV. Quả cầu to bằng nguyên tử có đỉnh 0,0027 MeV, quá thấp nên không vẽ được trong hình này.
 :::
 
-Đỉnh đồi của nguyên tử phình to là 2,7 phần nghìn MeV. Hạt có năng lượng gấp gần 3000 lần, nên nó hầu như không chậm lại. Đây là con số mà phần mở đầu chương đã hứa. Muốn ngọn đồi chặn được hạt, bán kính quả cầu phải dưới $1{,}5 \times 29{,}6 = 44$ fm. Vậy một hạt quay ngược thẳng lại nói với bạn rằng: điện tích nằm gọn trong một chỗ nhỏ hơn thế.
+Với nguyên tử có điện tích trải đều, đỉnh đồi chỉ là 2,7 phần nghìn MeV. Hạt có năng lượng gấp gần 3000 lần, nên nó hầu như không chậm lại. Đây là con số mà phần mở đầu chương đã hứa. Muốn ngọn đồi chặn được hạt, bán kính quả cầu phải dưới $1{,}5 \times 29{,}6 = 44$ fm. Vậy một hạt quay ngược thẳng lại nói với bạn rằng: điện tích nằm gọn trong một chỗ nhỏ hơn thế.
 
 ## Một viên bi giữa công viên {#sec:nuc-a-marble-in-a-park}
 

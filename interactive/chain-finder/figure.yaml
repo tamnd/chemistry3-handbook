@@ -2,13 +2,13 @@
 # carbons. The still picture is figs/F4/f4-08-chain-finder.py.
 inputs:
   - key: a
-    label: {en: "First end (1 = A, 2 = B, 3 = C, 4 = D)", vi: "Đầu thứ nhất (1 = A, 2 = B, 3 = C, 4 = D)"}
+    label: {en: "First end (1 = A, 2 = B, 3 = C, 4 = D)", vi: "Đầu mút thứ nhất (1 = A, 2 = B, 3 = C, 4 = D)"}
     min: 1
     max: 4
     step: 1
     start: 2
   - key: b
-    label: {en: "Second end (1 = A, 2 = B, 3 = C, 4 = D)", vi: "Đầu thứ hai (1 = A, 2 = B, 3 = C, 4 = D)"}
+    label: {en: "Second end (1 = A, 2 = B, 3 = C, 4 = D)", vi: "Đầu mút thứ hai (1 = A, 2 = B, 3 = C, 4 = D)"}
     min: 1
     max: 4
     step: 1
@@ -23,7 +23,7 @@ readout:
 say:
   same:
     en: "Both marks are at one end, so there is no way to walk. Move one of them."
-    vi: "Cả hai dấu ở cùng một đầu nên không có đường nào để đi. Hãy dời một dấu."
+    vi: "Cả hai dấu ở cùng một đầu mút nên không có đường nào để đi. Hãy dời một dấu."
   shorter:
     en: "Your way has {length} carbons, and {left} are left over. Another way is longer. Which?"
     vi: "Đường này có {length} carbon, còn lại {left}. Có một đường khác dài hơn. Đường nào?"

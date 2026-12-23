@@ -1,0 +1,54 @@
+# O1, chapter 12. The number of the hydrogen atoms of each kind times the rate for each gives the shares of the products.
+# The still picture is figs/O1/o1-12-share-from-hydrogens.py.
+inputs:
+  - key: pick
+    label: {en: "1 propane, 2 butane, 3 2-methylpropane, 4 2-methylbutane", vi: "1 propane, 2 butane, 3 2-methylpropane, 4 2-methylbutane"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: second
+    label: {en: "Rate for a secondary hydrogen", vi: "Tốc độ cho một hydrogen bậc hai"}
+    min: 1
+    max: 100
+    step: 0.1
+    start: 3.8
+  - key: third
+    label: {en: "Rate for a tertiary hydrogen", vi: "Tốc độ cho một hydrogen bậc ba"}
+    min: 1
+    max: 1000
+    step: 1
+    start: 5
+readout:
+  - key: primary
+    label: {en: "Halogen on a primary carbon, percent", vi: "Phần trăm halogen ở carbon bậc một"}
+    digits: 1
+  - key: secondary
+    label: {en: "On a secondary carbon, percent", vi: "Phần trăm ở carbon bậc hai"}
+    digits: 1
+  - key: tertiary
+    label: {en: "On a tertiary carbon, percent", vi: "Phần trăm ở carbon bậc ba"}
+    digits: 1
+say:
+  many:
+    en: "The primary hydrogens are the slowest, but there are many of them. Together they win."
+    vi: "Hydrogen bậc một phản ứng chậm nhất, nhưng có nhiều. Gộp lại, chúng thắng."
+  easy:
+    en: "The hydrogens that go more easily win here, although there are fewer of them."
+    vi: "Ở đây những hydrogen dễ rời đi hơn thắng, dù chúng ít hơn."
+  pure:
+    en: "One place takes more than 95 percent. So choosy is bromine."
+    vi: "Một vị trí chiếm hơn 95 phần trăm. Bromine kén chọn đến mức ấy."
+# By hand: propane 6 and 2 x 3.8 = 7.6, of 13.6. 2-Methylpropane 9 and 5, of 14. 2-Methylbutane 9, 7.6 and 5, of 21.6.
+# Propane with 97: 6 and 194, of 200. Butane with the rates 1: 6 and 4, of 10.
+checks:
+  - in: {pick: 1, second: 3.8, third: 5}
+    out: {primary: 44.11764705882353, secondary: 55.88235294117647, tertiary: 0, say: easy}
+  - in: {pick: 2, second: 1, third: 1}
+    out: {primary: 60, secondary: 40, tertiary: 0, say: many}
+  - in: {pick: 3, second: 3.8, third: 5}
+    out: {primary: 64.28571428571429, secondary: 0, tertiary: 35.714285714285715, say: many}
+  - in: {pick: 4, second: 3.8, third: 5}
+    out: {primary: 41.66666666666667, secondary: 35.18518518518518, tertiary: 23.148148148148145, say: many}
+  - in: {pick: 1, second: 97, third: 5}
+    out: {primary: 3, secondary: 97, tertiary: 0, say: pure}

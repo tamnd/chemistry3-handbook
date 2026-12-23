@@ -11,7 +11,7 @@ Chuyện ánh sáng và mức năng lượng đầy những từ có nghĩa th�
 ::: misconception mis:lin-each-line-is-a-level (Bốn vạch không phải là bốn mức)
 Một quang phổ có ba vạch. Bạn cần ít nhất mấy mức?
 
-Ba mức có thể đã đủ. Nếu chúng cách nhau những khoảng khác nhau thì chúng tạo thành ba cặp, và mỗi cặp cho một vạch. Rất dễ bị cuốn theo ý vẽ mỗi vạch một mức. Nhưng vạch nào cũng có hai đầu, nên hãy hỏi cả hai (@fig:lin-lines-are-not-levels, trong @sec:lin-how-many-levels).
+Ba mức có thể đã đủ. Nếu chúng cách nhau những khoảng khác nhau thì chúng tạo thành ba cặp, và mỗi cặp cho một vạch. Ta rất dễ vẽ mỗi vạch một mức. Nhưng vạch nào cũng có hai đầu, nên hãy hỏi cả hai (@fig:lin-lines-are-not-levels, trong @sec:lin-how-many-levels).
 :::
 
 ::: misconception mis:lin-electron-on-a-circle (Electron không chạy trên vòng tròn của Bohr)
@@ -23,7 +23,7 @@ Không. Một bài tổng quan 74 bài báo về dạy học cho thấy học si
 ::: misconception mis:lin-strong-lamp-large-packets (Đèn mạnh có nhiều gói hơn, không phải gói lớn hơn)
 Một ngọn đèn đỏ mạnh lên mười lần. Năng lượng của một photon của nó thay đổi thế nào?
 
-Không thay đổi. Màu quyết định cỡ của gói, còn độ mạnh của đèn là số gói trong một giây. Vì thế ánh sáng đỏ mạnh gấp mười cũng không giải phóng electron nào khỏi sodium, mà một ngọn đèn tím yếu làm được ngay (@fig:lin-photoelectric-setup, trong @sec:lin-weak-lamp-wins).
+Không thay đổi. Màu quyết định cỡ của gói, còn độ mạnh của đèn là số gói trong một giây. Vì thế ánh sáng đỏ mạnh gấp mười cũng không giải phóng electron nào khỏi natri, mà một ngọn đèn tím yếu làm được ngay (@fig:lin-photoelectric-setup, trong @sec:lin-weak-lamp-wins).
 :::
 
 ::: misconception mis:lin-minus-is-less (Mức ở −1,5 eV nằm trên mức ở −3,4 eV)

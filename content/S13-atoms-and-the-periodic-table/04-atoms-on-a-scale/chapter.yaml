@@ -1,5 +1,5 @@
 title: Atoms on a Scale
-budget: 32
+budget: 36   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
 concepts: [relative-atomic-mass, isotope-share]
 figures:
   - s13-04-poster-cell-chlorine

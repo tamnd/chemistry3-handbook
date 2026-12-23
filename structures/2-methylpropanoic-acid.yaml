@@ -1,0 +1,14 @@
+id: 2-methylpropanoic-acid
+name: 2-methylpropanoic acid
+formula: C4H8O2
+charge: 0
+smiles: "CC(C)C(=O)O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.433, 1.25]
+    - [-0.433, 0.25]
+    - [-1.299, -0.25]
+    - [0.433, -0.25]
+    - [1.299, 0.25]
+    - [0.433, -1.25]
