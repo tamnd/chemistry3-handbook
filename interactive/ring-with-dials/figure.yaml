@@ -1,0 +1,65 @@
+# P4, chapter 4. The reader sets five constants of the ring A, B, C. The sixth, from A to C, is computed from detailed balance, and so are
+# the amounts at rest and the streams. All constants are invented. The still picture is figs/P4/p4-04-ring-with-dials.py.
+inputs:
+  - key: ab
+    label: {en: "From A to B (per second)", vi: "Từ A sang B (mỗi giây)"}
+    min: 0.05
+    max: 1
+    step: 0.05
+    start: 0.8
+  - key: ba
+    label: {en: "From B to A (per second)", vi: "Từ B sang A (mỗi giây)"}
+    min: 0.05
+    max: 1
+    step: 0.05
+    start: 0.2
+  - key: bc
+    label: {en: "From B to C (per second)", vi: "Từ B sang C (mỗi giây)"}
+    min: 0.05
+    max: 1
+    step: 0.05
+    start: 0.3
+  - key: cb
+    label: {en: "From C to B (per second)", vi: "Từ C sang B (mỗi giây)"}
+    min: 0.05
+    max: 1
+    step: 0.05
+    start: 0.6
+  - key: ca
+    label: {en: "From C to A (per second)", vi: "Từ C sang A (mỗi giây)"}
+    min: 0.05
+    max: 1
+    step: 0.05
+    start: 0.1
+readout:
+  - key: ac
+    label: {en: "From A to C, computed", vi: "Từ A sang C, tính ra"}
+    unit: "1/s"
+    digits: 3
+  - key: a
+    label: {en: "Share of A at rest", vi: "Phần của A khi đã yên"}
+    unit: "%"
+    digits: 0
+  - key: b
+    label: {en: "Share of B at rest", vi: "Phần của B khi đã yên"}
+    unit: "%"
+    digits: 0
+  - key: c
+    label: {en: "Share of C at rest", vi: "Phần của C khi đã yên"}
+    unit: "%"
+    digits: 0
+say:
+  ring:
+    en: "The ring demands {ac} for the way from A to C. With any other value a stream would run round the ring for ever. At rest there are {a} A, {b} B and {c} C."
+    vi: "Vòng tròn đòi hỏi {ac} cho đường từ A sang C. Với giá trị khác, sẽ có một dòng chạy mãi quanh vòng. Khi đã yên có {a} A, {b} B và {c} C."
+  fast:
+    en: "The ring demands {ac} for the way from A to C, more than any dial can give. At rest there are {a} A, {b} B and {c} C."
+    vi: "Vòng tròn đòi hỏi {ac} cho đường từ A sang C, lớn hơn mọi giá trị mà thanh trượt có thể cho. Khi đã yên có {a} A, {b} B và {c} C."
+# By hand: 0.80 x 0.30 x 0.10 / (0.20 x 0.60) = 0.20, and A : B : C = 1 : 4 : 2.
+checks:
+  - in: {ab: 0.8, ba: 0.2, bc: 0.3, cb: 0.6, ca: 0.1}
+    out: {ac: 0.2, a: 14.285714285714286, b: 57.142857142857146, c: 28.571428571428573, say: ring}
+  - in: {ab: 1, ba: 0.5, bc: 1, cb: 0.5, ca: 0.5}
+    out: {ac: 2, a: 14.285714285714286, b: 28.571428571428573, c: 57.142857142857146, say: fast}
+  - in: {ab: 0.5, ba: 0.5, bc: 0.5, cb: 0.5, ca: 0.5}
+    out: {ac: 0.5, a: 33.333333333333336, b: 33.333333333333336, c: 33.333333333333336, say: ring}

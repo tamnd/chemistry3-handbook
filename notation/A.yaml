@@ -231,7 +231,7 @@ symbols:
     local: true
   - latex: '\Delta'
     macro: ""
-    meaning: "surplus of oxonium over hydroxide in the flask, h minus the ion product of water divided by h"
+    meaning: "surplus of hydronium over hydroxide in the flask, h minus the ion product of water divided by h"
     concept: titration-curve
     volume: A1/05-acid-base-titration
     local: true

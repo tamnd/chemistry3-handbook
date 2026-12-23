@@ -1,0 +1,14 @@
+key: anderson1974
+type: article
+authors: [James B. Anderson]
+title: Mechanism of the bimolecular(?) hydrogen-iodine reaction
+journal: The Journal of Chemical Physics
+volume: 61
+number: 8
+year: 1974
+pages: 3390-3393
+doi: 10.1063/1.1682503
+open: false
+note: Computed paths of the atoms. The abstract says that the old textbooks may have been correct, and that the reaction goes with pairs of iodine atoms a little below or a little above the energy at which they part. We read the abstract.
+uses:
+  P4/04: Why the paper of 1967 did not end the question about hydrogen and iodine.

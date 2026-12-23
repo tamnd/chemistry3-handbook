@@ -1,0 +1,14 @@
+key: parker1971
+type: report
+authors: [V. B. Parker, D. D. Wagman, W. H. Evans]
+title: "Selected Values of Chemical Thermodynamic Properties: Tables for the Alkaline Earth Elements (Elements 92 through 97 in the Standard Order of Arrangement)"
+publisher: National Bureau of Standards, Washington, D.C.
+number: Technical Note 270-6
+year: 1971
+doi: 10.6028/NBS.TN.270-6
+url: https://doi.org/10.6028/NBS.TN.270-6
+open: true
+accessed: 2026-12-23
+note: Enthalpies of formation in kcal/mol and entropies in cal/(K mol) at 298.15 K.
+uses:
+  I1/01: The heats of formation and entropies of the carbonates and oxides of magnesium and calcium.

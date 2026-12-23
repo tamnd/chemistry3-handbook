@@ -32,7 +32,7 @@ Then came a reasonable thought. The tests of the new solid needed more than one 
 This is a sum on paper, about any solid that can give off heat. The limit was 100 mg, and the batch was about 10 g. The factor is
 $$ \frac{\qty{10}{g}}{\qty{0.10}{g}} = 100. $$
 So there is 100 times as much heat that can come out. Can it also get away 100 times as fast? Heat leaves through the surface. If a lump keeps its shape and has 100 times the volume, each of its sides is $100^{1/3} = 4.64$ times as long, and its surface is $100^{2/3} = 21.5$ times as large. For each gram the surface is
-$$ \frac{21.5}{100} = 0.22 $$
+$$ \frac{\qty{21.5}{}}{100} = \qty{0.22}{} $$
 of what it was. You know this from the table: a large potato is still hot when a small one is cold.
 
 A larger amount is therefore a different task. What was seen with 100 mg says little about 10 g, and a sheet that was written for the one is not a sheet for the other.
