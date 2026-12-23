@@ -54,7 +54,7 @@ Look at @fig:pul-dip-oxygen again. If nitrogen were a special case, it would sta
 
 ::: example ex:pul-dips (Two steps in one row, and two foretold)
 In the units of most tables the four values of the second row are 899.5 kJ/mol for Be, 800.6 for B, 1402.3 for N and 1313.9 for O. The steps down are
-$$ 899.5 - 800.6 = \qty{98.9}{kJ/mol} \quad\text{and}\quad 1402.3 - 1313.9 = \qty{88.4}{kJ/mol}. $$
+$$ \qty{899.5}{} - \qty{800.6}{} = \qty{98.9}{kJ/mol} \quad\text{and}\quad \qty{1402.3}{} - \qty{1313.9}{} = \qty{88.4}{kJ/mol}. $$
 
 Where are the steps in the third row? The first must come when 3p begins, from magnesium to aluminium. The second must come when 3p gets its fourth electron, from phosphorus to sulfur. The measured values agree: 737.7 falls to 577.5, and 1011.8 falls to 999.6.
 

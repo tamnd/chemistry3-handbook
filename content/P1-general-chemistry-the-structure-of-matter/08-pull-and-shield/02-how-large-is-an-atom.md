@@ -122,7 +122,7 @@ Now you can check your prediction from the start of the chapter.
 
 ::: example ex:pul-same-electrons (Four ions with ten electrons)
 $\ce{O^2-}$, $\ce{F-}$, $\ce{Na+}$ and $\ce{Mg^2+}$ all have the configuration 1s²2s²2p⁶. @fig:pul-ions-same-electrons shows them. For an electron in the outer shell the others hide the same amount in each of them:
-$$ \sigma = 7 \times 0.35 + 2 \times 0.85 = 4.15. $$
+$$ \sigma = 7 \times \qty{0.35}{} + 2 \times \qty{0.85}{} = \qty{4.15}{}. $$
 
 Only the nucleus is different. With 8, 9, 11 and 12 protons the pull that is left is 3.85, 4.85, 6.85 and 7.85. The shell is the same, so the strongest pull makes the smallest ion. The order from large to small is
 $$ \ce{O^2-} > \ce{F-} > \ce{Na+} > \ce{Mg^2+}. $$
