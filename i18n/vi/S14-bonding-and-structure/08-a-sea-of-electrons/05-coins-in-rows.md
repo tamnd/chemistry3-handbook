@@ -55,13 +55,13 @@ Ba cách xếp của phần đầu: những vòng quanh một đồng xu, hàng 
 **Hai cách xếp.**
 
 4. Đặt bốn đồng xu thành một hàng thẳng, và đo hàng ấy. Chia cho bốn. Đó là bề rộng $w$ của một đồng xu.
-5. Xếp bốn hàng vuông, mỗi hàng bốn đồng. Hàng thứ nhất nằm sát thành khay.
-6. Đo từ thành khay đến mép xa của hàng thứ tư. Gọi đó là chiều cao $h$.
+5. Xếp bốn hàng vuông, mỗi hàng bốn đồng. Hàng thứ nhất nằm sát mép khay.
+6. Đo từ mép khay đến mép xa của hàng thứ tư. Gọi đó là chiều cao $h$.
 7. Dời các hàng để mỗi đồng xu nằm vào một chỗ trũng của hàng trước. Đo lại $h$.
 
 **Cú đẩy.**
 
-8. Đặt bảy đồng xu bằng nhau thành một hàng thẳng sát thành khay. Đồng cuối cùng chạm vào góc khay bên phải.
+8. Đặt bảy đồng xu bằng nhau thành một hàng thẳng sát mép khay. Đồng cuối cùng chạm vào góc khay bên phải.
 9. Đặt bốn đồng xu vào các chỗ trũng, ở đầu bên trái.
 10. Đặt một cây thước dọc theo mép xa của bốn đồng xu ấy. Giữ nó nhẹ tay, để nó nhường được.
 11. Dùng cây thước thứ hai đẩy chậm bốn đồng xu sang phải. Nhìn xem cây thước thứ nhất dời ra bao xa.
