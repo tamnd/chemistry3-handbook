@@ -22,9 +22,9 @@ Chín hàng của bảng, có một cột trống dành cho bạn. Các lượng
 
 1. **Vẽ.** Đặt pH trên trục nằm ngang, từ 3,5 đến 6,5, và calcium trên trục đứng, từ 0 đến 40 mmol/L. Ghi chín điểm vào. Bạn đọc được gì ở bốn điểm bên phải?
 2. **Gấp lại.** Tính log₁₀ của mỗi lượng calcium và viết vào cột trống. Ví dụ: $\log_{10} 0{,}718 = -0{,}14$. Vẽ một đồ thị mới với cột này trên trục đứng, từ −1 đến 2.
-3. **Nhìn.** Đặt thước lên các điểm. Chúng có nằm trên một đường thẳng không? Chỗ nào chúng ở trên, và chỗ nào ở dưới đường ấy?
+3. **Nhìn.** Đặt thước lên các điểm. Chúng có nằm thẳng hàng dọc theo thước không? Chỗ nào chúng ở trên, và chỗ nào ở dưới mép thước?
 4. **Ba bậc.** Tìm số lần cho đúng một bậc pH ở ba chỗ: từ 6,390 đến 5,411, từ 5,411 đến 4,365, và từ 4,789 đến 3,765. Các bậc không đúng bằng một, nên hãy dùng $\text{số lần} = (\text{tỉ số})^{1/\text{bậc}}$.
-5. **Ba thức uống.** Trong một nghiên cứu ở Nhật Bản, một loại sữa chua uống có pH 3,9, trà lúa mạch 6,1 và một loại nước uống thể thao 3,3 [@sato2021]. Hãy đọc trên đồ thị thứ hai xem một dung dịch có pH ấy chứa được bao nhiêu calcium. Với thức uống nào trong ba thứ, trên giấy của bạn không có câu trả lời?
+5. **Ba thức uống.** Trong một nghiên cứu ở Nhật Bản, một loại sữa chua uống có pH 3,9, trà lúa mạch 6,1 và một loại đồ uống thể thao 3,3 [@sato2021]. Hãy đọc trên đồ thị thứ hai xem một dung dịch có pH ấy chứa được bao nhiêu calcium. Với thức uống nào trong ba thứ, trên giấy của bạn không có câu trả lời?
 6. **Nói xem nó có nghĩa gì.** Đáp số cho sữa chua uống có cho bạn biết nó hoà tan bao nhiêu phần của một chiếc răng không? Hãy nêu hai lí do cho câu trả lời.
 
 :::
