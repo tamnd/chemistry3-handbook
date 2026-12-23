@@ -45,7 +45,7 @@ You have a quarter of an hour left. Do you read the sample again, or do you make
 | Readings $M$ of the sample | 1 | 2 | 3 | 5 | 10 | no end |
 | --- | --: | --: | --: | --: | --: | --: |
 | $u$ in mg/L, 6 glasses in the line | 0.026 | 0.020 | 0.017 | 0.015 | 0.012 | 0.010 |
-| $u$ in mg/L, 12 glasses in the line | 0.025 | 0.018 | 0.015 | 0.013 | 0.010 | 0.007 |
+| $u$ in mg/L, 12 glasses in the line | 0.025 | 0.018 | 0.016 | 0.013 | 0.010 | 0.007 |
 
 The first two extra readings bring much. After that you pay more and more for less and less, and below 0.010 you do not come at all. This last bit belongs to the line, and no reading of the sample can touch it (@fig:cal-more).
 

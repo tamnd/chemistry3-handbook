@@ -7,7 +7,7 @@ from _a1_11 import STRUT, page
 from chb.figlib import FULL, figure
 
 COLOURS = "real"
-PARTNERS = 30
+PARTNERS = 24
 
 
 def dye(c, x, y, free=True):
@@ -17,7 +17,7 @@ def dye(c, x, y, free=True):
 def partner(c, x, y, full):
     """A partner is a grey crescent; a held dye lies in its notch."""
     a = np.radians(np.linspace(35, 325, 18))
-    r = 0.2
+    r = 0.18
     c.path([(x + r * np.cos(t), y + r * np.sin(t)) for t in a], color="#6B7280", width=2.4)
     if full:
         dye(c, x + 0.02, y, False)
@@ -25,7 +25,7 @@ def partner(c, x, y, full):
 
 def box(c, x0, y0, w, h, free, held, partners, seed, ground):
     c.polygon([(x0, y0), (x0 + w, y0), (x0 + w, y0 + h), (x0, y0 + h)], fill=ground, color="light", width=0.8)
-    at = places(free + partners, (x0 + 0.28, y0 + 0.28, x0 + w - 0.28, y0 + h - 0.28), 0.44, seed)
+    at = places(free + partners, (x0 + 0.28, y0 + 0.28, x0 + w - 0.28, y0 + h - 0.28), 0.42, seed)
     for k, (x, y) in enumerate(at):
         if k < free:
             dye(c, x, y)

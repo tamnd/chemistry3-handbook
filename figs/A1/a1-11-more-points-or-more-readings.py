@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure
 SIX = lambda m: back(4.6, m, 6, 5, 70, 0.0012, 0.05)
 TWELVE = lambda m: back(4.6, m, 12, 5, 140, 0.0012, 0.05)
 assert [round(SIX(m), 3) for m in (1, 2, 3, 5, 10, None)] == [0.026, 0.020, 0.017, 0.015, 0.012, 0.010]
-assert [round(TWELVE(m), 3) for m in (1, 2, 3, 5, 10, None)] == [0.025, 0.018, 0.015, 0.013, 0.010, 0.007]
+assert [round(TWELVE(m), 3) for m in (1, 2, 3, 5, 10, None)] == [0.025, 0.018, 0.016, 0.013, 0.010, 0.007]
 
 
 @figure("a1-11-more-points-or-more-readings", size=(FULL, 2.4), aspect="auto", kind="graph",

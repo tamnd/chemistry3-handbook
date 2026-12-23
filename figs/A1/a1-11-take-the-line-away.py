@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 X, Y = pontius()
 P, Q, *_ = best(X, Y)
-STEPS = ((0.0, "nothing taken away", (0, 2.4), (0, 1, 2), None), (0.99, "99 percent of the line", (0, 0.024), (0, 0.01, 0.02), None),
+STEPS = ((0.0, "nothing taken away", (0, 2.4), (0, 1, 2), None), (0.99, "99 percent of the line", (-0.005, 0.024), (0, 0.01, 0.02), None),
          (1.0, "the whole line", (-0.005, 0.005), (-0.004, 0, 0.004), ("$-0.004$", "0", "0.004")))
 
 
