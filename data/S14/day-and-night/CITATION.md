@@ -10,3 +10,10 @@ M. Palecki, I. Durre, S. Applequist, A. Arguez and J. Lawrimore, *U.S. Hourly Cl
 | `imperial_C` | USW00003144, Imperial County Airport | 32.83 degrees north, 115.58 west | 17.7 m below the sea |
 
 `extract/hours.csv` has one line for each hour of the day, in the time of the station. Each number is the mean temperature of the years 1991 to 2020 for this hour, in degrees Celsius.
+
+## Uncertainty
+
+- The table of the source has one decimal and gives no error for these values.
+- Each value is a mean of thirty years. A single 15 July can be many degrees warmer or colder, and the table does not show by how much.
+- Each column is one place, an airport. The heights differ by 22 m, and this changes the temperature by about 0.1 degrees, far less than the difference in the figure.
+- The desert has more differences from the coast than the distance to the water: clouds, wind and dry air. The notes of Chapter 10 say so.
