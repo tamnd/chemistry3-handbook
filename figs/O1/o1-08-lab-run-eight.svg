@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure o1-08-lab-run-eight from figs/O1/o1-08-lab-run-eight.py, function run_eight; fig:sub-lab-run-eight -->
-<metadata id="m3-figure">{"name": "o1-08-lab-run-eight", "source": "figs/O1/o1-08-lab-run-eight.py", "function": "run_eight", "labels": ["fig:sub-lab-run-eight"], "sha256": "78f721da3db66f2bfad5d0e8b4f8b9559109bf0048fde49d33330f1a7cd34bf0", "kind": "graph", "alt": "A graph of ln of the angle against the time in seconds, with nine points that fall on a straight line from 0.39 at the start to -2.12 at 5360 seconds. Two dashed lines start at the same place. The one for turned coins is steep and runs through the points, or a little below them. The one for thrown coins falls half as fast and ends at -0.94, far above the points. A mark shows that half of the rotation is gone at 1480 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-lab-run-eight", "source": "figs/O1/o1-08-lab-run-eight.py", "function": "run_eight", "labels": ["fig:sub-lab-run-eight"], "sha256": "114f319320866a712adcfe6dc7f2f17804aa64d4ca07fa3abd6b9529d259c36e", "kind": "graph", "alt": "A graph of ln of the angle against the time in seconds, with nine points that fall on a straight line from 0.39 at the start to -2.12 at 5360 seconds. Two dashed lines start at the same place. The one for turned coins is steep and runs through the points, or a little below them. The one for thrown coins falls half as fast and ends at -0.94, far above the points. A mark shows that half of the rotation is gone at 1480 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

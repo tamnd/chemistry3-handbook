@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o1-05-opening-lighter from figs/O1/o1-05-opening-lighter.py, function opening; fig:trn-opening -->
-<metadata id="m3-figure">{"name": "o1-05-opening-lighter", "source": "figs/O1/o1-05-opening-lighter.py", "function": "opening", "labels": ["fig:trn-opening"], "sha256": "dc7483885c674ffa58cdf1a2e1011e47f0a18d197d3d815f485275b42a9e6104", "kind": "drawing", "alt": "A drawing of a transparent lighter, two thirds full of a clear liquid. An arrow leads to ten small pictures of butane molecules, each a chain of four carbon atoms with its hydrogens, turned in space in ten ways. Some chains are stretched and some are bent."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-opening-lighter", "source": "figs/O1/o1-05-opening-lighter.py", "function": "opening", "labels": ["fig:trn-opening"], "sha256": "bce7a12a2f4ca70fc612179b0d59df6ca6f2fff150bfc3c305dde823a3958676", "kind": "drawing", "alt": "A drawing of a transparent lighter, two thirds full of a clear liquid. An arrow leads to ten small pictures of butane molecules, each a chain of four carbon atoms with its hydrogens, turned in space in ten ways. Some chains are stretched and some are bent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

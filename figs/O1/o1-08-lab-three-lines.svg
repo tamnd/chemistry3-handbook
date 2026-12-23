@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure o1-08-lab-three-lines from figs/O1/o1-08-lab-three-lines.py, function three_lines; fig:sub-lab-three-lines -->
-<metadata id="m3-figure">{"name": "o1-08-lab-three-lines", "source": "figs/O1/o1-08-lab-three-lines.py", "function": "three_lines", "labels": ["fig:sub-lab-three-lines"], "sha256": "dd29a7fa1f259195ba96d2dd5b2c784782d231dc7408ef0f43dbd72906f44980", "kind": "graph", "alt": "Four graphs of a rate constant against the amount of the partner. A: three points on a line that starts at zero and rises. B: three points on a level line at 1.54. C: six points on a rising line that seems to start at zero. The corner of C up to 0.1 mol/L: four points on a rising line that starts at 0.25."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-lab-three-lines", "source": "figs/O1/o1-08-lab-three-lines.py", "function": "three_lines", "labels": ["fig:sub-lab-three-lines"], "sha256": "b982d68571eb28b5bd5a954caa3ddc20706929b08bc355413128b473ccc12908", "kind": "graph", "alt": "Four graphs of a rate constant against the amount of the partner. A: three points on a line that starts at zero and rises. B: three points on a level line at 1.54. C: six points on a rising line that seems to start at zero. The corner of C up to 0.1 mol/L: four points on a rising line that starts at 0.25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

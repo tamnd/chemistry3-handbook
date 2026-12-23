@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o1-02-same-group-two-frames from figs/O1/o1-02-same-group-two-frames.py, function same_group_two_frames; fig:drw-two-frames -->
-<metadata id="m3-figure">{"name": "o1-02-same-group-two-frames", "source": "figs/O1/o1-02-same-group-two-frames.py", "function": "same_group_two_frames", "labels": ["fig:drw-two-frames"], "sha256": "3f6755ab91b5b298fc0aea88777b91c90504df80b5dae7c3c8d9e07e42bda8c9", "kind": "structure", "alt": "On the left ethanoic acid, a corner with COOH. On the right cholic acid, four joined rings with three OH and a chain that ends in COOH. The same red band lies under the acid group of both."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-same-group-two-frames", "source": "figs/O1/o1-02-same-group-two-frames.py", "function": "same_group_two_frames", "labels": ["fig:drw-two-frames"], "sha256": "1f6e49525b8c8a663c264704d4fe4ebc53ae10f8e3800c541518a51ee63a10d4", "kind": "structure", "alt": "On the left ethanoic acid, a corner with COOH. On the right cholic acid, four joined rings with three OH and a chain that ends in COOH. The same red band lies under the acid group of both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
