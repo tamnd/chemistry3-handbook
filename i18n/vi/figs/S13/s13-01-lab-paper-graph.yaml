@@ -1,0 +1,4 @@
+"$\\text{rubs}$": "$\\text{số lần cọ}$"
+"$\\text{bits of paper that hang}$": "$\\text{số mẩu giấy treo trên bóng}$"
+"simulated, not measured": "số liệu mô phỏng"
+"An example graph, simulated. The mean number of bits over the number of rubs: 0 at 0 rubs, about 5 at 5, about 10 at 10, 17 at 20 and 19 at 40 rubs. A bar at each point goes from the smallest to the largest count. The line rises first and then gets flat.": "Một đồ thị ví dụ, số liệu mô phỏng. Số mẩu giấy trung bình theo số lần cọ: 0 khi chưa cọ, khoảng 5 với 5 lần, khoảng 10 với 10 lần, 17 với 20 lần và 19 với 40 lần. Ở mỗi điểm có một vạch đứng đi từ số đếm nhỏ nhất đến số đếm lớn nhất. Đồ thị lúc đầu đi lên rồi nằm ngang dần."
