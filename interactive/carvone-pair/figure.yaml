@@ -33,13 +33,13 @@ readout:
 say:
   mirror:
     en: "Each molecule is the mirror image of the other. They turn in opposite ways, as you and your image do."
-    vi: "Mỗi phân tử là ảnh gương của phân tử kia. Chúng xoay ngược chiều nhau, giống như bạn và ảnh của bạn trong gương."
+    vi: "Mỗi phân tử là ảnh trong gương của phân tử kia. Chúng xoay ngược chiều nhau, giống như bạn và ảnh của bạn trong gương."
   one:
     en: "The left molecule stands still. Turn the right one until it looks like the left one, and watch the misfit. It never becomes zero."
     vi: "Phân tử bên trái đứng yên. Hãy xoay phân tử bên phải cho giống phân tử bên trái và theo dõi độ lệch. Độ lệch không bao giờ bằng không."
   laid:
     en: "Here the (S) molecule, in teal, lies as near as it can to the (R) one. The two do not match. Hydrogen atoms are left out."
-    vi: "Ở đây phân tử (S), màu xanh ngọc, nằm sát nhất có thể với phân tử (R). Hai phân tử vẫn không trùng nhau. Các nguyên tử hydrogen không được vẽ."
+    vi: "Ở đây phân tử (S), màu xanh lục, nằm sát nhất có thể với phân tử (R). Hai phân tử vẫn không trùng nhau. Các nguyên tử hydrogen không được vẽ."
 # The values come from numpy (the method of Kabsch) and from the same turns written in Python, apart from the figure.
 checks:
   - in: {show: 2, turn: 0, tilt: 0}

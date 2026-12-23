@@ -905,7 +905,7 @@
     vi: quá trình thuận nghịch
   forms:
     en: [reversible processes, reversible path, reversible paths]
-  home: P3/04-the-one-way-street
+  home: P3/04-the-one-way-street/02-the-slowest-path
   prerequisites: [thermal-equilibrium, internal-energy]
 - id: heat-engine
   term:
@@ -913,7 +913,7 @@
     vi: động cơ nhiệt
   forms:
     en: [heat engines]
-  home: P3/04-the-one-way-street
+  home: P3/04-the-one-way-street/03-carnot
   prerequisites: [reversible-process]
 - id: third-law-of-thermodynamics
   term:
