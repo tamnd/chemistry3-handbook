@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.62pt" height="170.59pt" viewBox="0 0 301.62 170.59">
 <!-- figure f3-04-one-flask-or-five from figs/F3/f3-04-one-flask-or-five.py, function one_flask_or_five; fig:tru-one-flask-or-five -->
-<metadata id="m3-figure">{"name": "f3-04-one-flask-or-five", "source": "figs/F3/f3-04-one-flask-or-five.py", "function": "one_flask_or_five", "labels": ["fig:tru-one-flask-or-five"], "sha256": "c00bde1a01160de0cb22ed9e2969c5a908eedfa432950161b9c459a2e4da1ccc", "kind": "drawing", "sidecar": "9ec802757774ee75a4bfdb0f52417952cde0ea271ee971e386f2db84699775a6", "alt": "Two plans. Ana: one flask of base solution, and lines from it to five results. Ben: five flasks, one for each day from Monday to Friday, and one line from each flask to one result."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-one-flask-or-five", "source": "figs/F3/f3-04-one-flask-or-five.py", "function": "one_flask_or_five", "labels": ["fig:tru-one-flask-or-five"], "sha256": "c00bde1a01160de0cb22ed9e2969c5a908eedfa432950161b9c459a2e4da1ccc", "kind": "drawing", "sidecar": "22fde52f6479f0b7e945808337a819e47fd7de623ab89b25ce604bff72dc9c9f", "alt": "Two plans. Ana: one flask of base solution, and lines from it to five results. Ben: five flasks, one for each day from Monday to Friday, and one line from each flask to one result."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

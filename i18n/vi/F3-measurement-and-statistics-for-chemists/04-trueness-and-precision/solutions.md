@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:how-to-find-a-bias
 1. Hai số hiện cộng lại được 105,5 g, bằng số hiện của cả hai. Vậy số không là đúng, trong chừng mực các số hiện được làm tròn. Phép thử không nói gì về hệ số.
-2. Lấy nước không có clo, chẳng hạn nước cất, bỏ cùng loại viên thuốc thử vào cùng lượng nước, rồi đọc màu trong cùng cái ống sau cùng một thời gian.
+2. Lấy nước không có chlorine, chẳng hạn nước cất, bỏ cùng loại viên thuốc thử vào cùng lượng nước, rồi đọc màu trong cùng cái ống sau cùng một thời gian.
 3. Một thuốc thử hút gì đó từ không khí hay từ cái chai của nó, một bình không còn được rửa kĩ, hoặc số không của máy dời đi. Nêu được hai điều là đủ.
 4. Một độ chệch của pipet. Nếu nó cho 9,9 mL thay vì 10 mL thì cả hai khối lượng riêng cùng sai đi 1 phần trăm.
 :::
@@ -66,7 +66,7 @@ Hãy hỏi mỗi hàng hai câu. Nó rộng hay hẹp? Hàng 1 và 4 rộng, hà
 :::
 
 ::: solution exr:tru-colour-blank
-Mẫu trắng có trong số hiện của giếng và cả trong số hiện của dung dịch chuẩn, vậy hãy trừ nó khỏi cả hai. Giếng có $0{,}318 - 0{,}042 = 0{,}276$, dung dịch chuẩn có $0{,}502 - 0{,}042 = 0{,}460$. Vậy lượng nitrat là $10{,}0 \times 0{,}276/0{,}460 = 6{,}0$ mg/L. Không có mẫu trắng thì được $10{,}0 \times 0{,}318/0{,}502 = 6{,}33$ mg/L. Sai số không phải là 0,042/0,276, tức 15 phần trăm, vì mẫu trắng bị quên cũng làm dung dịch chuẩn lớn quá. Với một cái giếng có ít nitrat thì tệ hơn nhiều. Một mẫu không có chút nitrat nào sẽ trông như có 0,8 mg/L.
+Mẫu trắng có trong số hiện của giếng và cả trong số hiện của dung dịch chuẩn, vậy hãy trừ nó khỏi cả hai. Giếng có $0{,}318 - 0{,}042 = 0{,}276$, dung dịch chuẩn có $0{,}502 - 0{,}042 = 0{,}460$. Vậy lượng nitrate là $10{,}0 \times 0{,}276/0{,}460 = 6{,}0$ mg/L. Không có mẫu trắng thì được $10{,}0 \times 0{,}318/0{,}502 = 6{,}33$ mg/L. Sai số không phải là 0,042/0,276, tức 15 phần trăm, vì mẫu trắng bị quên cũng làm dung dịch chuẩn lớn quá. Với một cái giếng có ít nitrate thì tệ hơn nhiều. Một mẫu không có chút nitrate nào sẽ trông như có 0,8 mg/L.
 :::
 
 ::: answer exr:tru-ten-of-twelve

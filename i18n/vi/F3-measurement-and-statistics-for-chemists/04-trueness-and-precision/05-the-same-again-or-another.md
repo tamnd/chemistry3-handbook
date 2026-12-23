@@ -13,17 +13,17 @@ Hai sinh viên tìm lượng acid trong cùng một chai nước táo, tính b�
 | Ana | 6,41; 6,43; 6,42; 6,40; 6,44 | 6,42 | 0,016 |
 | Ben | 6,36; 6,47; 6,42; 6,31; 6,49 | 6,41 | 0,075 |
 
-Độ phân tán của Ana nhỏ hơn gần năm lần. Cô ấy làm tốt hơn Ben chăng? Trước hết hãy hỏi họ đã làm thế nào. Ana pha dung dịch bazơ vào thứ Hai rồi dùng nó chuẩn độ năm lần trước bữa trưa. Ben chuẩn độ mỗi ngày một lần trong tuần, và sáng nào anh cũng pha một dung dịch bazơ mới. Cái cân và cái bình dùng để pha dung dịch này có những sai số nhỏ của riêng chúng, và trong các kết quả của Ben thì mỗi ngày chúng lại mới. Ana chỉ có một dung dịch. Dung dịch ấy sai chỗ nào thì chỗ sai ấy có mặt trong cả năm kết quả của cô, và @sec:sca-shared-push đã cho ta biết rằng $s$ không chứa nó. @fig:tru-one-flask-or-five vẽ hai kế hoạch.
+Độ phân tán của Ana nhỏ hơn gần năm lần. Cô ấy làm tốt hơn Ben chăng? Trước hết hãy hỏi họ đã làm thế nào. Ana pha dung dịch base vào thứ Hai rồi dùng nó chuẩn độ năm lần trước bữa trưa. Ben chuẩn độ mỗi ngày một lần trong tuần, và sáng nào anh cũng pha một dung dịch base mới. Cái cân và cái bình dùng để pha dung dịch này có những sai số nhỏ của riêng chúng, và trong các kết quả của Ben thì mỗi ngày chúng lại mới. Ana chỉ có một dung dịch. Dung dịch ấy sai chỗ nào thì chỗ sai ấy có mặt trong cả năm kết quả của cô, và @sec:sca-shared-push đã cho ta biết rằng $s$ không chứa nó. @fig:tru-one-flask-or-five vẽ hai kế hoạch.
 
 ::: figure fig:tru-one-flask-or-five {fig=f3-04-one-flask-or-five width=0.85}
-Năm kết quả có gì chung. Mọi kết quả của Ana, tính bằng g/L, treo vào một bình dung dịch bazơ. Mỗi kết quả của Ben có một bình riêng.
+Năm kết quả có gì chung. Mọi kết quả của Ana, tính bằng g/L, treo vào một bình dung dịch base. Mỗi kết quả của Ben có một bình riêng.
 :::
 
 Vậy cả hai con số đều đúng, và chúng trả lời hai câu hỏi khác nhau. $s$ của Ana cho biết một lần chuẩn độ lặp lại chính nó tốt đến đâu trong một buổi sáng. $s$ của Ben cho biết cả phương pháp lặp lại chính nó tốt đến đâu từ ngày này sang ngày khác.
 
 ## Ba cỡ phân tán {#sec:tru-three-sizes}
 
-Nếu chai nước táo ấy đi đến năm phòng thí nghiệm thì sao? Mỗi phòng có người của mình, cân của mình và chai bazơ của mình. Họ báo cáo 6,21; 6,48; 6,62; 6,35 và 6,54 g/L, với $s = 0{,}16$ g/L. Ở @fig:tru-three-sizes-of-scatter bạn thấy cả ba nhóm. Không ai làm nhầm gì cả, thế mà độ phân tán tăng mười lần từ trên xuống dưới.
+Nếu chai nước táo ấy đi đến năm phòng thí nghiệm thì sao? Mỗi phòng có người của mình, cân của mình và chai base của mình. Họ báo cáo 6,21; 6,48; 6,62; 6,35 và 6,54 g/L, với $s = 0{,}16$ g/L. Ở @fig:tru-three-sizes-of-scatter bạn thấy cả ba nhóm. Không ai làm nhầm gì cả, thế mà độ phân tán tăng mười lần từ trên xuống dưới.
 
 ::: figure fig:tru-three-sizes-of-scatter {fig=f3-04-three-sizes-of-scatter width=0.9}
 Một chai nước táo và một phương pháp. Giữa hai kết quả càng có nhiều thứ được phép thay đổi thì chúng càng phân tán rộng. Thanh dưới mỗi nhóm vươn ra một độ lệch chuẩn về mỗi phía của trung bình. Các con số là do chúng tôi đặt ra.
@@ -98,7 +98,7 @@ Một lần phân tích đơn lẻ phân tán 0,0026 phần trăm trong một v�
 Bây giờ đến cái bẫy. Công thức nhận mọi cặp, kể cả những cặp không phải là lặp lại thật. Nếu bạn cân một phần, hoà tan nó, rồi đọc màu của dung dịch hai lần, thì hai kết quả ấy có chung lần cân, cái bình và dung dịch. Chúng khớp nhau rất đẹp, và @fig:tru-duplicates-lie cho thấy điều đó đáng giá bao nhiêu.
 
 ::: figure fig:tru-duplicates-lie {fig=f3-04-duplicates-lie width=1}
-Hiệu mô phỏng của các cặp với 20 thứ nước táo, tính bằng g/L. Bên trái, hai lần chuẩn độ làm liền nhau; bên phải, giữa chúng là một tuần và một dung dịch bazơ mới. Độ phân tán trong một buổi sáng và từ ngày này sang ngày khác lấy của hai sinh viên.
+Hiệu mô phỏng của các cặp với 20 thứ nước táo, tính bằng g/L. Bên trái, hai lần chuẩn độ làm liền nhau; bên phải, giữa chúng là một tuần và một dung dịch base mới. Độ phân tán trong một buổi sáng và từ ngày này sang ngày khác lấy của hai sinh viên.
 :::
 
 Một cặp chỉ cho thấy những gì đã mới ở lần thứ hai. Vậy hãy bắt đầu mẫu kép càng sớm trong công việc càng tốt, với một phần mới lấy từ chai. Tốt nhất là nhờ người khác trộn nó vào giữa các mẫu dưới một cái tên khác. Nếu bạn biết kết quả trước là 6,42 thì bạn sẽ đọc vạch chia hơi thiên về con số ấy, mà không hề nhận ra.
@@ -116,7 +116,7 @@ Một cái nhãn hay một bài báo ghi "6,42 ± 0,02 g/L". Trước khi dùng 
 
 Hãy nhìn dòng cuối. Ngay cả năm phòng thí nghiệm cũng không hứa hẹn độ đúng. Nếu tất cả đều lấy nitơ từ không khí thì tất cả đều cân luôn cả argon.
 
-Và khi chính bạn viết báo cáo, hãy thêm nửa câu làm cho $s$ của bạn dùng được: "năm phần, một buổi sáng, một dung dịch bazơ". Nó tốn của bạn mươi chữ, và thiếu nó thì không ai phân biệt được Ana với Ben.
+Và khi chính bạn viết báo cáo, hãy thêm nửa câu làm cho $s$ của bạn dùng được: "năm phần, một buổi sáng, một dung dịch base". Nó tốn của bạn mươi chữ, và thiếu nó thì không ai phân biệt được Ana với Ben.
 
 ::: check chk:the-same-again-or-another
 1. Một y tá đo huyết áp của bạn ba lần trong năm phút, và các giá trị khớp nhau. Bác sĩ của bạn đòi giá trị của bảy buổi sáng. Mỗi người thấy độ phân tán nào?

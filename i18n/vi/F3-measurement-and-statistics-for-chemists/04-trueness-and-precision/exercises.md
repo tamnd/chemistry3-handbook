@@ -23,7 +23,7 @@ Câu này nói về độ chụm, về độ đúng, hay không về cái nào? 
 :::
 
 ::: exercise exr:tru-colour-blank {level=1 kind=computation}
-Một phép thử màu tìm nitrat trong nước. Màu càng đậm thì số hiện càng cao, và số hiện tỉ lệ thuận với lượng nitrat. @fig:tru-problem-colour-blank có ba số hiện: 0,042 cho mẫu trắng, 0,318 cho một cái giếng và 0,502 cho dung dịch chuẩn 10,0 mg/L. Dung dịch chuẩn được pha bằng cùng thứ nước và cùng các thuốc thử như mẫu trắng. Hãy tìm lượng nitrat trong giếng, và cho biết bạn sẽ sai bao nhiêu nếu không có mẫu trắng.
+Một phép thử màu tìm nitrate trong nước. Màu càng đậm thì số hiện càng cao, và số hiện tỉ lệ thuận với lượng nitrate. @fig:tru-problem-colour-blank có ba số hiện: 0,042 cho mẫu trắng, 0,318 cho một cái giếng và 0,502 cho dung dịch chuẩn 10,0 mg/L. Dung dịch chuẩn được pha bằng cùng thứ nước và cùng các thuốc thử như mẫu trắng. Hãy tìm lượng nitrate trong giếng, và cho biết bạn sẽ sai bao nhiêu nếu không có mẫu trắng.
 :::
 
 ::: figure fig:tru-problem-colour-blank {fig=f3-04-problem-colour-blank width=0.8}
