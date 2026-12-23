@@ -1,5 +1,5 @@
 # F5, chapter 7. The record of a lamp, the sum of one wave for each colour (eq:fou-interferogram), while the mirror goes from -30 to 30 micrometres.
-# One colour: 1000 per cm. Two: 1000 and 1100. Many: 500 to 3500 in steps of 50, highest at 1000. The still picture is figs/F5/f5-07-mirror.py.
+# One colour: 1000 per cm. Two: 1000 and 1100. Many: 500 to 3500 in steps of 50, highest at 1500. The still picture is figs/F5/f5-07-mirror.py.
 inputs:
   - key: mirror
     label: {en: "Place of the mirror, micrometres", vi: "Vị trí của gương, micrômét"}
