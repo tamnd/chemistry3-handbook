@@ -15,7 +15,7 @@ for title, chapters in PARTS:
     for n in chapters:
         Y[n] = y
         y -= ROW
-COLS = ((7.75, ANALYTE, "the whole", "book"), (9.75, PRODUCT, "I have to", "judge results"), (12.0, INDICATOR, "before the course", "with the burette"))
+COLS = ((7.5, ANALYTE, "the whole", "book"), (9.4, PRODUCT, "I have to", "judge results"), (12.1, INDICATOR, "before the course", "with the burette"))
 
 
 @figure("a1-00-chapter-graph", size=(FULL, 3.6), aspect="auto", kind="map",

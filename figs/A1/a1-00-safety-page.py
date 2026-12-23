@@ -32,7 +32,7 @@ def cup(c, x, y, w, h, full=0.55, fill="#BFD9EC"):
 
 
 @figure("a1-00-safety-page", size=(FULL, 2.9), kind="drawing",
-        alt="Eight small pictures. A small child, crossed out. A large person behind a table with a cup. Safety glasses. A pocket scale from below, with a screw on the lid of its battery. Two open cups with labels. A spoon and a mouth, "
+        alt="Eight small pictures. A small child, crossed out. A large person behind a table with a cup. Safety glasses. A pocket scale from below, with a screw on the lid of its battery. Two open cups with labels. A spoon, "
             "crossed out. A bottle of a cleaning product, crossed out. A sheet with a line for the poison centre and a line for the emergency number.")
 def eight(c):
     at = [(2.1 + 3.55 * (i % 4), 5.4 - 3.7 * (i // 4)) for i in range(8)]
@@ -75,9 +75,9 @@ def eight(c):
         c.text((x + s * 0.68, y - 0.17), t, size="small", gap=0)
 
     x, y = mid[5]
-    c.polygon([(x - 0.72 + 0.27 * math.cos(math.radians(a)), y + 0.36 * math.sin(math.radians(a))) for a in range(0, 360, 12)], fill="white", color=EDGE, width=1.3)
-    c.path([(x - 0.45, y), (x + 0.75, y)], color=EDGE, width=2.6)
-    c.polygon([(x - 0.72 + 0.17 * math.cos(math.radians(a)), y + 0.05 + 0.2 * math.sin(math.radians(a))) for a in range(0, 360, 12)], fill="#F6F3E6", color=EDGE, width=0.6)
+    c.polygon([(x - 0.52 + 0.27 * math.cos(math.radians(a)), y + 0.36 * math.sin(math.radians(a))) for a in range(0, 360, 12)], fill="white", color=EDGE, width=1.3)
+    c.path([(x - 0.25, y), (x + 0.8, y)], color=EDGE, width=2.6)
+    c.polygon([(x - 0.52 + 0.17 * math.cos(math.radians(a)), y + 0.05 + 0.2 * math.sin(math.radians(a))) for a in range(0, 360, 12)], fill="#F6F3E6", color=EDGE, width=0.6)
     no(c, x, y)
 
     x, y = mid[6]
