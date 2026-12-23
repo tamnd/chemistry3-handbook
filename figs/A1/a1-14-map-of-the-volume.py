@@ -9,7 +9,7 @@ HOME = {"ask": ((1, "question"),), "sample": ((2, "solution"),), "prepare": ((3,
 assert sorted(n for v in HOME.values() for n, _ in v) == list(range(1, 15))
 
 
-@figure("a1-14-map-of-the-volume", size=(FULL, 2.5), aspect="auto", kind="diagram",
+@figure("a1-14-map-of-the-volume", size=(FULL, 2.5), aspect="auto", kind="drawing",
         alt="The strip of the seven verbs. Below ask is Chapter 1, below sample 2, below prepare 3 and 4, below separate 9, below measure 5, 7, 8, 10 and 12, below compare 6, 11 and 13, below tell 14. An arrow above the strip goes "
             "from tell back to ask with the words: and after the rain?")
 def atlas(c):

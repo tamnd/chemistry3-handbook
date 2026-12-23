@@ -27,8 +27,8 @@ def once(c):
     words(c, (1.95, 3.0), r"\textbf{TESTED ONCE}", colour="#1F5FA8")
     words(c, (1.95, 2.35), "good for ever", colour="#1F5FA8")
     c.segment((0.35, 1.6), (3.55, 3.7), color=WRONG, width=2.4)
-    f = ph.Frame(c, (1974.4, 1988.8), (-52, 62), box=(5.0, 1.05, 13.2, 5.5))
-    f.axes("", "", "", "", xticks=(1976, 1980, 1984, 1988), yticks=(-40, -20, 0, 20, 40, 60), yticklabels=("$-40$", "$-20$", "0", "20", "40", "60"), grid=True, over=0.05)
+    f = ph.Frame(c, (1974.4, 1988.8), (-64, 62), box=(5.0, 1.05, 13.2, 5.5))
+    f.axes("", "", "", "", xticks=(1976, 1980, 1984, 1988), yticks=(-60, -40, -20, 0, 20, 40, 60), yticklabels=("$-60$", "$-40$", "$-20$", "0", "20", "40", "60"), grid=True, over=0.05)
     c.segment(f(1974.4, 0), f(1988.8, 0), color="ink", width=1.0)
     for y, (m, u) in MEANS.items():
         c.segment(f(y, m - u), f(y, m + u), color=ANALYTE, width=1.6)

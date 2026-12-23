@@ -18,14 +18,14 @@ def erase(c):
         g = Chart(c, (x + 0.35, 2.35, x + 6.05, 5.45), 10, reach=4.6)
         if k:
             g.points(VALUES, r=0.09)
-            words(c, (x + 0.4, 1.9), "8 May: a bubble in the burette.", pos="right")
-            words(c, (x + 0.4, 1.4), "Repeated the same day: inside. (Anna)", pos="right")
-            c.arrow((x + 4.62, 2.1), (g.x(8), g.y(3.9) - 0.3), color="muted", width=0.9)
+            words(c, (x + 0.4, 1.75), "8 May: a bubble in the burette.", pos="right")
+            words(c, (x + 0.4, 1.25), "Repeated the same day: inside. (Anna)", pos="right")
+            c.arrow((g.x(8), 2.12), (g.x(8), g.y(3.9) - 0.3), color="muted", width=0.9)
         else:
             g.points(VALUES[:7], r=0.09)
             g.points(VALUES[8:], first=9, r=0.09)
             px, py = g.x(8), g.y(3.9)
             for j in range(7):
                 c.segment((px - 0.4 + 0.1 * j, py - 0.22 + 0.03 * (j % 2)), (px - 0.2 + 0.1 * j, py + 0.2 - 0.04 * (j % 3)), color="#C9CDD3", width=2.6)
-            words(c, (x + 0.4, 1.9), "8 May: no entry.", pos="right", colour="mutedtext")
+            words(c, (x + 0.4, 1.75), "8 May: no entry.", pos="right", colour="mutedtext")
         (hook if k else cross)(c, x + 3.2, 0.33, r=0.2)

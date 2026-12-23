@@ -6,7 +6,7 @@ from _a1_ideas import box, link
 from chb.figlib import FULL, figure
 
 
-@figure("a1-14-what-to-do-now", size=(FULL, 2.6), aspect="auto", kind="diagram",
+@figure("a1-14-what-to-do-now", size=(FULL, 2.6), aspect="auto", kind="drawing",
         alt="Boxes with arrows. A point outside leads to stop: no result leaves the house. Then look for a slip and for what is new. Then repeat with a fresh control bottle. If it lies inside and the slip is "
             "found, go on. If it lies outside, the method has changed: look for the cause. Both ways end at: write; the point stays on the chart.")
 def now(c):

@@ -14,7 +14,7 @@ ROWS = (("Is there less than 50 mg/L in the well?", "the family says what it wil
         ("value, range, and the word for the family", "a colleague reads it and says it back"))
 
 
-@figure("a1-14-seven-verbs-one-page", size=(FULL, 3.35), aspect="auto", kind="diagram",
+@figure("a1-14-seven-verbs-one-page", size=(FULL, 3.35), aspect="auto", kind="drawing",
         alt="A sheet with seven rows, one for each verb, and two columns: what we do, and how we know that it worked. For example: measure, a colour read with light; a control sample of 40 milligram in a litre and a blank go along.")
 def plan(c):
     page(c, FULL, 3.35)

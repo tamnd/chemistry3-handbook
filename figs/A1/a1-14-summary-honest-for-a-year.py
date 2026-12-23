@@ -8,7 +8,7 @@ PARTS = ((0.1, "1. Test", "before the first day", "finds: a method that does", "
          (6.8, "3. Compare", "a few times a year", "finds: that you are wrong", "every day", INDICATOR), (10.15, "4. Tell", "each time", "finds: that the answer is", "for another question", PRODUCT))
 
 
-@figure("a1-14-summary-honest-for-a-year", size=(FULL, 2.6), aspect="auto", kind="diagram",
+@figure("a1-14-summary-honest-for-a-year", size=(FULL, 2.6), aspect="auto", kind="drawing",
         alt="Four fields with arrows from one to the next and an arrow back below. Test, before the first day: finds a method that does not fit the question. Chart, every day: finds that today is not like before. Compare, a few times a "
             "year: finds that you are wrong every day. Tell, each time: finds that the answer is for another question.")
 def year(c):

@@ -20,9 +20,9 @@ def table(c):
     c.polygon([(4.7, 0.98), (5.6, 0.98), (5.6, 1.1), (4.7, 1.1)], fill=METAL, color="ink", width=0.7)
     words(c, (5.15, 1.45), "the coin", colour="mutedtext")
     paper(c, 6.3, 1.15, 3.7, 4.3, fold=0.4, fill="#FFFEFA")
-    words(c, (6.5, 5.08), r"\textbf{day}\quad bottle\quad coin", pos="right")
-    for k in range(20):
-        y = 4.72 - 0.17 * k
+    words(c, (6.5, 5.08), r"\textbf{day\quad bottle\quad coin}", pos="right")
+    for k in range(17):
+        y = 3.2 - 0.115 * k
         c.segment((6.5, y), (9.8, y), color="light", width=0.7)
     for k, row in enumerate(("1\\quad\\ 62.41\\quad\\ 7.50", "2\\quad\\ 62.40\\quad\\ 7.49", "3\\quad\\ 62.42\\quad\\ 7.50")):
         words(c, (6.62, 4.53 - 0.51 * k), row, pos="right")

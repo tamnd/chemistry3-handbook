@@ -9,7 +9,7 @@ FOR = (("the chemist", ANALYTE, ("Nitrate in well water,", "sample of 4 May:", r
        ("the mother", PRODUCT, (r"\textbf{The water of 4 May is}", r"\textbf{below the limit} of 50.", "We found 38, surely", "between 34 and 42. After", "heavy rain it can change.", "Then let us test again.")))
 
 
-@figure("a1-14-three-sentences", size=(FULL, 2.3), aspect="auto", kind="diagram",
+@figure("a1-14-three-sentences", size=(FULL, 2.3), aspect="auto", kind="drawing",
         alt="Three letters. For the chemist: 38 plus or minus 4 milligram in a litre with k equal to 2, method and control sample. For the judge: bottle 17 with its hands, 38, between 34 and 42, below the limit. For the mother: the "
             "water of 4 May is below the limit of 50, we found 38, between 34 and 42, and after heavy rain it can change.")
 def three(c):

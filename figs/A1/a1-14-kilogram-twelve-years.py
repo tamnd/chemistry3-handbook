@@ -6,8 +6,8 @@ from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
 ROWS, S = kilogram()
-OUT = [t for t, v in ROWS if t > 1985 and abs(v) > 3 * S]
-assert [round(t, 2) for t in OUT] == [1986.51, 1987.02]
+OUT = [(t, v) for t, v in ROWS if t > 1985 and abs(v) > 3 * S]
+assert [round(t, 2) for t, _ in OUT] == [1986.51, 1987.02]
 
 
 @figure("a1-14-kilogram-twelve-years", size=(FULL, 2.6), aspect="auto", kind="graph",
@@ -23,7 +23,7 @@ def years(c):
     for k in (-3, 0, 3):
         c.segment(f(1975.5, k * S), f(1988.8, k * S), color=LIMIT if k else "ink", width=1.2 if k else 0.8)
     for t, v in ROWS:
-        out = t in OUT
+        out = (t, v) in OUT
         c.circle(f(t, v), 0.055, n=14, fill=LIMIT if out else ANALYTE, color=None)
         if out:
             c.circle(f(t, v), 0.13, n=24, color=LIMIT, width=1.0)

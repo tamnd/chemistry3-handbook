@@ -26,17 +26,13 @@ def cannot(c):
         words(c, (x + 5.7, 0.5), "what is there", pos="left", colour="mutedtext")
         words(c, (x + 0.12, 5.35), "what is found", pos="right", colour="mutedtext")
         if k == 0:
-            lo = lambda t: 15 - 4 + (20 + 8) / 20 * (t - 15)
-            hi = lambda t: 15 + 4 + (20 - 8) / 20 * (t - 15)
-            mid = 25
-            top, low = lo, hi
-            left = [tuple(f(t, max(0, min(top(t), low(t))))) for t in (2, mid, 77)]
-            right = [tuple(f(t, max(top(t), low(t)))) for t in (77, mid, 2)]
-            c.polygon(left + right, fill=tint(WRONG, 0.86), color=None)
+            top = ((2, 11.2), (15, 19), (35, 39), (77, 97.8))          # the outermost lines that go through both bars of 4
+            low = ((77, 56.2), (35, 31), (15, 11), (7.1, 0), (2, 0))
+            c.polygon([tuple(f(*p)) for p in top + low], fill=tint(WRONG, 0.86), color=None)
             for t in (15, 35):
                 c.segment(f(t, t - 4), f(t, t + 4), color=TITRANT, width=1.6)
                 square(c, f(t, t))
-            c.arrow(f(77, low(77)), f(77, top(77)), color=WRONG, width=1.4, both=True)
+            c.arrow(f(77, 56.2), f(77, 97.8), color=WRONG, width=1.4, both=True)
             words(c, tuple(f(79, 60)), "the sample", pos="right", colour=WRONG)
             words(c, tuple(f(79, 52)), "is somewhere", pos="right", colour=WRONG)
             words(c, tuple(f(79, 44)), "here", pos="right", colour=WRONG)

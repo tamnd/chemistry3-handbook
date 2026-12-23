@@ -32,5 +32,5 @@ def count(c):
     words(c, (0.85, g.y(3)), "$+3s$", pos="left", colour=LIMIT)
     words(c, (0.85, g.y(-3)), "$-3s$", pos="left", colour=LIMIT)
     y = g.y(VALUES[DAY - 1])
-    words(c, (g.x(DAY) - 0.25, y), "nothing was wrong on this day", pos="left", colour=LIMIT)
+    words(c, (g.x(DAY) - 0.25, y - 0.12), "nothing was wrong on this day", pos="left", colour=LIMIT)
     words(c, (13.2, 0.18), "working day", pos="left", colour="mutedtext")

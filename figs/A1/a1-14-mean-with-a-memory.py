@@ -8,7 +8,7 @@ VOTES = [0.2 * 0.8 ** k for k in range(14)]
 assert round(sum(VOTES), 2) == 0.96
 
 
-@figure("a1-14-mean-with-a-memory", size=(FULL, 2.2), aspect="auto", kind="diagram",
+@figure("a1-14-mean-with-a-memory", size=(FULL, 2.2), aspect="auto", kind="drawing",
         alt="Fourteen bars in the order of the days, today on the right. Today has 0.20 of the vote, yesterday 0.16, then 0.13, 0.10, 0.08 and so on, down to 0.01 thirteen days ago. An arrow says that all older days together have "
             "0.04.")
 def votes(c):

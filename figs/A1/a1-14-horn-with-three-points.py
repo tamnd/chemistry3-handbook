@@ -22,12 +22,12 @@ assert (round(rsd(0.5), 1), round(rsd(5e-4), 1), round(rsd(SERUM))) == (2.2, 6.3
             "45. Marked: a vitamin tablet at 2, a juice at 6 and a serum at 11 percent. A dot at 10.8 percent is the scatter of the nine laboratories.")
 def horn(c):
     page(c, FULL, 2.6)
-    f = ph.Frame(c, (0, 9), (-50, 50), box=(1.5, 1.35, 13.1, 5.95))
+    f = ph.Frame(c, (0, 9), (-50, 50), box=(1.5, 1.35, 12.4, 5.95))
     xs = [9 * k / 120 for k in range(121)]
     up = f.pts(xs, [rsd(10 ** -x) for x in xs])
     low = f.pts(xs, [-rsd(10 ** -x) for x in xs])
     c.polygon([tuple(p) for p in up] + [tuple(p) for p in reversed(low)], fill=tint(GREY, 0.88), color=None)
-    f.axes("", "", "", "", xticks=(0, 3, 6, 9), xticklabels=("1", "1 in 1000", "1 in a million", "1 in a billion"), yticks=(-40, -20, 0, 20, 40),
+    f.axes("", "", "", "", xticks=(0, 3, 6, 9), xticklabels=("1", r"\text{1 in 1000}", r"\text{1 in a million}", r"\text{1 in a billion}"), yticks=(-40, -20, 0, 20, 40),
            yticklabels=("$-40$", "$-20$", "0", "$+20$", "$+40$"), grid=False, over=0.05)
     c.segment(f(0, 0), f(9, 0), color="ink", width=0.8)
     c.curve(up, color=GREY, width=2.0)

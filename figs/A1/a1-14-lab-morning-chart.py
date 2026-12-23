@@ -32,6 +32,6 @@ def mornings(c):
     for k in range(1, 6):
         c.segment((1.5, 0.95 + 2.75 * k / 6), (13.2, 0.95 + 2.75 * k / 6), color="ink" if k == 3 else "light", width=0.9 if k == 3 else 0.5)
     words(c, (1.35, 2.32), "middle", pos="left")
-    words(c, (0.1, 7.05), "gram", pos="right", colour="mutedtext")
+    words(c, (0.1, 7.75), "gram", pos="right", colour="mutedtext")
     words(c, (1.35, 3.4), "yours", pos="left", colour="mutedtext")
     words(c, (13.2, 0.2), "morning", pos="left", colour="mutedtext")

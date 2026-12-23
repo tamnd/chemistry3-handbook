@@ -9,7 +9,7 @@ WAYS = (("weigh a solid", "Ch. 9", "more than 1 percent", "days", METAL), ("titr
         ("use an electrode", "Ch. 12", "0.1 mg/L and more", "minutes", ANALYTE), ("use a test strip", "Ch. 10", "yes, no, or about", "a minute", PRODUCT))
 
 
-@figure("a1-14-choose-the-method", size=(FULL, 3.1), aspect="auto", kind="diagram",
+@figure("a1-14-choose-the-method", size=(FULL, 3.1), aspect="auto", kind="drawing",
         alt="Four fields with questions: how much, in what, what price, how soon. An arrow leads from them to a table with five methods: weigh a solid, more than one percent, days; titrate, more than 0.1 percent, an hour; read a "
             "colour, one milligram in a litre or less, an hour; use an electrode, minutes; use a test strip, a minute.")
 def choose(c):

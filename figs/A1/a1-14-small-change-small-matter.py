@@ -15,8 +15,8 @@ assert round(5 * LOSS, 2) == 1.60
 def change(c):
     page(c, FULL, 2.3)
     for x0, x1, xr, ticks, labels, curve, ink, head, under in (
-            (1.1, 6.4, (0, 3), (0, 1, 2, 3), ("0", "1", "2", "3"), [(0.5, 50), (3, 50)], PRODUCT, "it does not care", "starch, times the usual"),
-            (7.9, 13.0, (0, 10), (0, 5, 10), ("0", "5", "10"), [(0, 50), (10, 50 - 10 * LOSS)], WRONG, "it does", "minutes in the open flask")):
+            (1.1, 6.4, (0, 3), (0, 1, 2, 3), ("0", "1", "2", "3"), [(0.5, 50), (3, 50)], PRODUCT, "no change", "starch, times the usual"),
+            (7.9, 13.0, (0, 10), (0, 5, 10), ("0", "5", "10"), [(0, 50), (10, 50 - 10 * LOSS)], WRONG, "a change", "minutes in the open flask")):
         f = ph.Frame(c, xr, (46, 51), box=(x0, 1.15, x1, 5.0))
         f.axes("", "", "", "", xticks=ticks, xticklabels=labels, yticks=(46, 48, 50), grid=True, over=0.15)
         c.curve(f.pts(*zip(*curve, strict=True)), color=ink, width=2.4)

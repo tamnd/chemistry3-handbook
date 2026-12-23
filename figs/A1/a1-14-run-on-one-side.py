@@ -31,4 +31,4 @@ def run(c):
             c.rounded_rect(g.x(10) - 0.17, g.y(0) + 0.05, g.x(18) + 0.17, g.y(2.45), 0.15, fill=tint(TITRANT, 0.8), color=TITRANT, width=1.0)
         g.points(values, r=0.08)
         words(c, (x + 3.25, 4.85), ("at peace: such a row is rare", "after a shift: nine in a row")[k])
-        words(c, (x + 3.25, 0.35), ("0.4 percent", "21 percent")[k], colour="mutedtext")
+        words(c, (x + 3.25, 0.35), ("chance of nine in a row: 0.4 percent", "chance of nine in a row: 21 percent")[k], colour="mutedtext")

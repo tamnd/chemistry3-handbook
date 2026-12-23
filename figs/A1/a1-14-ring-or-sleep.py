@@ -16,7 +16,7 @@ def days(limit, shift=0.0):
     return 1 / (BELL.cdf(-limit - shift) + 1 - BELL.cdf(limit - shift))
 
 
-assert (round(days(3)), round(days(2)), round(days(3, 1)), round(days(2, 1), 1)) == (370, 22, 44, 6.3)
+assert (round(days(3)), round(days(2)), round(days(3, 1)), round(days(2, 1), 1)) == (370, 22, 44, 6.2)
 
 
 @figure("a1-14-ring-or-sleep", size=(FULL, 2.45), aspect="auto", kind="graph",

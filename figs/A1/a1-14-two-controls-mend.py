@@ -26,7 +26,7 @@ def mend(c):
         c.segment(f(0, a), f(1, b), color=ink if lab in names else "#C3C9D1", width=1.8 if lab in names else 0.9)
         for x, v in ((0, a), (1, b)):
             c.circle(f(x, v), 0.11 if lab in names else 0.08, n=22, fill=ink, color=None)
-    for lab, da, db in (("MI", 0, -0.1), ("MJ", 0, -0.35), ("MN", 0.2, 0)):
+    for lab, da, db in (("MI", 0, 0.25), ("MJ", 0, -0.1), ("MN", 0.2, 0)):
         a, b = ROWS[lab]
         words(c, tuple(f(0, a) + (-0.25, da)), f"{lab} {a:.1f}", pos="left", colour=names[lab])
         words(c, tuple(f(1, b) + (0.25, db)), f"{b:.1f} {lab}", pos="right", colour=names[lab])
@@ -36,4 +36,4 @@ def mend(c):
     words(c, (9.8, 0.5), "mean 56.5, scatter 4.2 percent", colour="mutedtext")
     words(c, (0.1, 5.6), "vitamin C, µmol/L", pos="right", colour="mutedtext")
     words(c, (4.05, f(0, 54.1)[1]), "the other six", pos="left", colour="mutedtext")
-    words(c, (9.55, f(0, 53.2)[1]), "the other six", pos="right", colour="mutedtext")
+    words(c, (9.55, f(0, 51.6)[1]), "the other six", pos="right", colour="mutedtext")

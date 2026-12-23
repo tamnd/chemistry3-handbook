@@ -19,6 +19,6 @@ def answer(c):
     x = (g.x(12) + g.x(13)) / 2
     c.segment((x, 1.15), (x, 5.35), color=TITRANT, width=1.4, dash="dashed")
     words(c, (x, 5.6), "day 13: new bottle of standard", colour=TITRANT)
-    for v, a, b, t, dy in ((ONE, 1, 12, "$50.00 \\pm 0.09$", -1.35), (TWO, 13, 24, "$51.10 \\pm 0.09$", 0.95)):
+    for v, a, b, t, dy in ((ONE, 1, 12, "$50.00 \\pm 0.09$", -1.35), (TWO, 13, 24, "$51.10 \\pm 0.09$", -0.85)):
         c.segment((g.x(a) - 0.15, g.y(v)), (g.x(b) + 0.15, g.y(v)), color=TITRANT, width=2.6)
         words(c, ((g.x(a) + g.x(b)) / 2, g.y(v) + dy), t, colour=TITRANT)
