@@ -28,7 +28,7 @@ Chương 3 nói về kính bảo hộ, găng tay và không khí lưu thông mà
 
 Nguồn thứ hai tốt nhất là chính bộ luật. Ai cũng đọc được miễn phí, và nếu biết bắt đầu từ đâu thì nó dễ đọc hơn bạn tưởng [@clp2026]. Annex V có chín hình cảnh báo cùng những mối nguy hiểm thuộc về mỗi hình, còn Annex III có mọi câu H bằng các ngôn ngữ của Liên minh. Cơ quan an toàn và sức khoẻ lao động của Anh có một trang ngắn về phiếu an toàn hoá chất, viết cho những người phải dùng phiếu [@hsesds2026]. Uỷ ban An toàn Hoá chất Hoa Kỳ có những bài học từ các tai nạn năm 2014 trên trang của mình [@csb2014].
 
-Luật của Liên minh không có bản tiếng Việt. Lời tiếng Việt của các câu H trong chương này theo Phụ lục XV của Thông tư 01/2026/TT-BCT của Bộ Công Thương, và chúng tôi đọc thông tư ấy ở một bản đăng lại. Có một câu chúng tôi viết đầy đủ hơn bảng của thông tư, là câu H304 trên nhãn dầu thắp đèn: chúng tôi thêm "và đi vào đường hô hấp", vì tổn hại xảy ra ở phổi. Các câu P và các câu EUH do chúng tôi tự dịch.
+Luật của Liên minh không có bản tiếng Việt. Lời tiếng Việt của các câu H trong chương này theo Phụ lục XV của Thông tư 01/2026/TT-BCT của Bộ Công Thương, và chúng tôi đọc thông tư ấy ở một bản đăng lại. Có hai câu chúng tôi viết đầy đủ hơn bảng của thông tư. Ở câu H304 trên nhãn dầu thắp đèn, chúng tôi thêm "và đi vào đường hô hấp", vì tổn hại xảy ra ở phổi. Câu H272 trong bảng là "Có thể cháy mạnh; chất oxi hoá". Chúng tôi viết "Có thể làm lửa cháy mạnh hơn", vì chính chất ấy không cháy. Các câu P và các câu EUH do chúng tôi tự dịch.
 
 ## Cùng trao đổi
 

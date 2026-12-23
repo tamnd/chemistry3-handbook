@@ -106,7 +106,7 @@ Acetone trong một cái đĩa để hở, nhìn theo ba cách. Các phân tử 
 
 Trên bàn, bạn chẳng thấy gì cả. Cái đĩa đứng đó, chất lỏng vơi dần, và có mùi. @fig:lbl-three-views-vapour cho thấy điều mắt bỏ sót: lúc nào cũng có những phân tử rời chất lỏng, và chúng không ở lại phía trên đĩa.
 
-Chúng đi đâu? Phân tử acetone có khối lượng mol 58 g/mol, còn không khí trung bình là 29 g/mol. Vậy hơi acetone đặc gấp đôi không khí. Hỗn hợp phía trên chất lỏng, có 24 % hơi, vẫn nặng gấp khoảng 1,2 lần không khí. Trong căn phòng lặng gió, nó chìm xuống. Nó tràn qua mép bàn rồi chảy dọc theo sàn, hơi giống nước, và có thể đến một chỗ có lửa. Khi ấy ngọn lửa chạy ngược suốt con đường, xuyên qua đám hơi, về đến cái chai đang mở. Thẻ an toàn của acetone có một dòng cho chuyện này: "có thể bắt cháy từ xa" [@pubchem2026, compound 180].
+Chúng đi đâu? Phân tử acetone có khối lượng mol 58 g/mol, còn không khí trung bình là 29 g/mol. Vậy hơi acetone nặng gấp đôi không khí. Hỗn hợp phía trên chất lỏng, có 24 % hơi, vẫn nặng gấp khoảng 1,2 lần không khí. Trong căn phòng lặng gió, nó chìm xuống. Nó tràn qua mép bàn rồi chảy dọc theo sàn, hơi giống nước, và có thể đến một chỗ có lửa. Khi ấy ngọn lửa chạy ngược suốt con đường, xuyên qua đám hơi, về đến cái chai đang mở. Thẻ an toàn của acetone có một dòng cho chuyện này: "có thể bắt cháy từ xa" [@pubchem2026, compound 180].
 
 ::: figure fig:lbl-vapour-runs-low {fig=f2-02-vapour-runs-low width=1}
 Hơi nặng hơn không khí, vẽ màu xanh để bạn nhìn thấy. Trong căn phòng thật thì không nhìn thấy nó, và trên đường đi nó còn trộn với không khí.
