@@ -87,7 +87,7 @@ Hai cách làm ánh sáng xoè ra. Phim để ánh sáng đi qua, còn đĩa CD 
 **Bạn thấy:** điều @fig:fla-lab-three-lamps cho thấy, nếu kế hoạch của chúng tôi đúng.
 
 ::: figure fig:fla-lab-three-lamps {fig=s13-05-lab-three-lamps width=1}
-Điều chúng tôi chờ đợi ở ba ngọn đèn. Chúng tôi vẽ các thanh theo những quang phổ đã công bố [@hong2022] và theo các vạch của natri. Đây là hình phác chứ không phải phép đo.
+Điều chúng tôi dự đoán ở ba ngọn đèn. Chúng tôi vẽ các thanh theo những quang phổ đã công bố [@hong2022] và theo các vạch của natri. Đây là hình phác chứ không phải phép đo.
 :::
 
 Ngọn đèn có dây nóng có mọi màu và không có khoảng trống. Đèn LED trắng có một phần xanh lam mạnh, rồi một chỗ yếu ở vùng xanh lam lục, rồi một dải rộng. Với mắt bạn thì cả hai đều trắng. Vậy câu trả lời là không.

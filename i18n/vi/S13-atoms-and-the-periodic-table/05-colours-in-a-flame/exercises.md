@@ -26,7 +26,7 @@ Trong một cột đèn giao thông, đèn đỏ có bước sóng gần 630 nm 
 Một vạch đỏ ở 650 nm, và một vạch khác màu xanh lam ở 450 nm. Tính năng lượng một gói của mỗi vạch. Rồi với mỗi vạch, vẽ hai bậc và một mũi tên. Dùng 2 cm cho mỗi electronvolt.
 :::
 
-## Hai ý cùng lúc
+## Hai ý cùng một lúc
 
 ::: exercise exr:fla-four-steps {level=2 kind=derivation}
 Một nguyên tử có bốn bậc, và mọi khoảng cách giữa chúng đều khác nhau. Hãy vẽ các bậc và mọi lần rơi có thể có. Nguyên tử này có thể cho bao nhiêu vạch? Với năm bậc thì bao nhiêu? Hãy tìm một quy tắc không cần hình vẽ.
@@ -75,7 +75,7 @@ Cả bốn vạch của hydrogen mà bạn thấy được đều kết thúc �
 :::
 
 ::: exercise exr:fla-packets-per-second {level=3 kind=estimation}
-Một ngọn đèn vàng phát ra 1 joule ánh sáng trong mỗi giây, tất cả ở 589 nm. Bao nhiêu gói rời ngọn đèn trong một giây? Trước hết hãy đoán: một nghìn, một tỉ hay nhiều hơn? Một electronvolt là $1{,}6 \times 10^{-19}$ J. Trên Trái Đất có khoảng 8 tỉ người. Nếu họ chia nhau các gói của một giây thì mỗi người được bao nhiêu gói?
+Một ngọn đèn vàng phát ra 1 jun ánh sáng trong mỗi giây, tất cả ở 589 nm. Bao nhiêu gói rời ngọn đèn trong một giây? Trước hết hãy đoán: một nghìn, một tỉ hay nhiều hơn? Một electronvolt là $1{,}6 \times 10^{-19}$ J. Trên Trái Đất có khoảng 8 tỉ người. Nếu họ chia nhau các gói của một giây thì mỗi người được bao nhiêu gói?
 :::
 
 ::: exercise exr:fla-iron-and-neon {level=3 kind=context}

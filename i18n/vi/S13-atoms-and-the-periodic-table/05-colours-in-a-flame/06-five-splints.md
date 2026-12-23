@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chỉ dành cho phòng thí nghiệm của trường, có thầy cô.** Trang này cho biết thí nghiệm cho thấy điều gì và đọc kết quả thế nào. Hướng dẫn thao tác và kế hoạch an toàn là của trường bạn. Các số đọc dưới đây do chúng tôi đặt ra từ những bảng của chương này, và không ai đo chúng cả.
+**Chỉ dành cho phòng thí nghiệm của trường, có thầy cô.** Trang này cho biết thí nghiệm cho thấy điều gì và đọc kết quả thế nào. Hướng dẫn thao tác và kế hoạch an toàn là của trường bạn. Các số liệu dưới đây do chúng tôi đặt ra từ những bảng của chương này, và không ai đo chúng cả.
 
 ::: lab lab:fla-flame-colours (Năm ngọn lửa không tên) {kind=supervised data=five-flames}
 
@@ -28,7 +28,7 @@ reviewed_by: ""
 
 :::
 
-**Các số đọc.** Các kim loại nằm trong số lithium, natri, kali, calcium, strontium và đồng.
+**Các số liệu.** Các kim loại nằm trong số lithium, natri, kali, calcium, strontium và đồng.
 
 | Ngọn lửa | Mắt bạn nói | Kính quang phổ cho thấy |
 | ---- | ---------------- | -------------------------------------- |
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 **Việc của bạn.**
 
-1. Gọi tên kim loại của mỗi ngọn lửa. Nói rõ số đọc nào đã quyết định điều ấy.
+1. Gọi tên kim loại của mỗi ngọn lửa. Nói rõ số liệu nào đã quyết định điều ấy.
 2. Ngọn lửa 2 và 3 trông giống nhau. Cái thước cho thấy điều gì mà mắt không thấy?
 3. Có hai ngọn lửa có vạch ở 589 nm mà không phải là ngọn lửa của muối natri. Vạch ấy vào đó bằng cách nào?
 4. Với một ngọn lửa, kính quang phổ chỉ làm cho điều đoán lúc đầu vững hơn. Ngọn lửa nào, và bạn cần thêm gì để chắc chắn?

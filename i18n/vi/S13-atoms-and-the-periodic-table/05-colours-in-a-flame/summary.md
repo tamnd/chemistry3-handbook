@@ -10,7 +10,7 @@ Bạn bắt đầu với bảy ngọn lửa không tên. Bây giờ bạn đọc
 
 - *Màu đi theo kim loại.* Thay bạn đi cùng trong muối thì màu vẫn giữ nguyên. Thay kim loại thì màu thay đổi (@sec:fla-keep-one-change-the-other). Đồng đi với chlorine cho thấy đây là một quy tắc chứ không phải một định luật.
 - *Muối không cháy.* Khí đốt cháy và cho năng lượng. Các nguyên tử kim loại trả năng lượng ấy ra thành ánh sáng (@sec:fla-hot-is-not-burning).
-- *Màu có một độ dài.* Bước sóng của màu vàng của natri là 589 nm. Dây kim loại nóng sáng cho mọi màu, còn một chất khí loãng gồm những nguyên tử riêng lẻ thì cho các vạch (@def:fla-line-spectrum).
+- *Màu có một chiều dài.* Bước sóng của màu vàng của natri là 589 nm. Dây kim loại nóng sáng cho mọi màu, còn một chất khí loãng gồm những nguyên tử riêng lẻ thì cho các vạch (@def:fla-line-spectrum).
 - *Một nguyên tố, một danh sách.* Danh sách các vạch cho biết tên của nguyên tố. Mọi vạch mạnh phải có mặt, và không vạch nào được còn dư (@sec:fla-which-lamp-is-it).
 - *Ánh sáng đi thành từng gói.* Lấy 1240 chia cho bước sóng tính bằng nm, và bạn có năng lượng của một gói tính bằng eV (@law:fla-packet).
 - *Một vạch là một lần rơi.* Electron chỉ có thể có một số năng lượng nhất định. Vạch cho biết hiệu của hai bậc, chứ không cho biết một bậc (@mod:fla-steps).

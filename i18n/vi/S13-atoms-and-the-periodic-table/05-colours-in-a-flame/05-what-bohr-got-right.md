@@ -44,7 +44,7 @@ Một người bạn vẽ hydrogen với ba vòng tròn, và một electron trê
 
 ## Bốn vạch, năm bậc {#sec:fla-four-lines-five-steps}
 
-Có một lỗi về quang phổ phổ biến đến mức người ta đã nghiên cứu nó. Hơn một nghìn sinh viên đại học được hỏi về những bậc nằm sau các vạch của một quang phổ [@ivanjek2015]. Nhiều người thấy khó phân biệt vạch với bậc.
+Có một lỗi về quang phổ hay gặp đến mức người ta đã nghiên cứu nó. Hơn một nghìn sinh viên đại học được hỏi về những bậc nằm sau các vạch của một quang phổ [@ivanjek2015]. Nhiều người thấy khó phân biệt vạch với bậc.
 
 ::: misconception mis:fla-a-line-is-a-step (Mỗi vạch là một bậc?)
 Một vạch là *hiệu* của hai bậc. @fig:fla-misconception-line-level có bốn vạch: chúng cần năm bậc. Những nghiên cứu khác thấy cùng khó khăn ấy ở người học và cả ở giáo viên [@savallalemany2016]. Ở @sec:fla-a-line-is-not-a-step, bạn tự đếm được điều này.

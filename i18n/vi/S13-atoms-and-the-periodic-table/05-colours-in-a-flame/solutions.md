@@ -157,11 +157,11 @@ Khoảng $3 \times 10^{18}$ gói. Mỗi người trên Trái Đất sẽ đượ
 :::
 
 ::: hint exr:fla-packets-per-second
-Một gói có 2,11 eV. Hãy đổi ra joule. Rồi hỏi bao nhiêu phần nhỏ như thế thì thành 1 joule. Cuối cùng chia cho $8 \times 10^9$.
+Một gói có 2,11 eV. Hãy đổi ra jun. Rồi hỏi bao nhiêu phần nhỏ như thế thì thành 1 jun. Cuối cùng chia cho $8 \times 10^9$.
 :::
 
 ::: solution exr:fla-packets-per-second
-Một gói có $2{,}11 \times 1{,}6 \times 10^{-19} = 3{,}38 \times 10^{-19}$ J. Một joule có $1/(3{,}38 \times 10^{-19}) = 2{,}96 \times 10^{18}$ gói như vậy. Chia cho $8 \times 10^9$ người thì được $3{,}7 \times 10^8$. Vậy không lạ gì khi ánh đèn trông liền một dải chứ không như những giọt mưa.
+Một gói có $2{,}11 \times 1{,}6 \times 10^{-19} = 3{,}38 \times 10^{-19}$ J. Một jun có $1/(3{,}38 \times 10^{-19}) = 2{,}96 \times 10^{18}$ gói như vậy. Chia cho $8 \times 10^9$ người thì được $3{,}7 \times 10^8$. Vậy không lạ gì khi ánh đèn trông liền một dải chứ không như những giọt mưa.
 :::
 
 ::: answer exr:fla-iron-and-neon
