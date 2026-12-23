@@ -1,0 +1,4 @@
+"simulated": "mô phỏng"
+"rise in K": "độ tăng, tính bằng K"
+"time in seconds": "thời gian, tính bằng giây"
+"Simulated rise in kelvin against time in seconds. The readings go from 0.000 at 0 s to 0.043 at 300 s, rise fast, and climb slowly from 1.767 at 660 s to 1.790 at 960 s. The time 345 s is marked.": "Độ tăng mô phỏng, tính bằng kelvin, theo thời gian tính bằng giây. Các số đo đi từ 0,000 ở 0 s đến 0,043 ở 300 s, tăng nhanh, rồi lên chậm từ 1,767 ở 660 s đến 1,790 ở 960 s. Thời điểm 345 s được đánh dấu."

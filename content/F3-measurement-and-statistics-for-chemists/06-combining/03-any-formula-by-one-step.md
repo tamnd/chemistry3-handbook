@@ -99,7 +99,7 @@ $$ k = A\, e^{-\frac{E_\mathrm{a}}{RT}}. $$
 A reaction has $E_\mathrm{a} = \qty{50}{kJ/mol}$. How much does its rate change if the bath is 1 K warmer than 25 °C?
 
 *One step.* The factor $A$ cancels when we divide:
-$$ \frac{k(\qty{299.15}{K})}{k(\qty{298.15}{K})} = \exp\left[\frac{50{,}000}{8.314}\left(\frac{1}{298.15} - \frac{1}{299.15}\right)\right] = 1.070. $$
+$$ \frac{k(\qty{299.15}{K})}{k(\qty{298.15}{K})} = \exp\left[\frac{\qty{50000}{}}{\qty{8.314}{}}\left(\frac{1}{\qty{298.15}{}} - \frac{1}{\qty{299.15}{}}\right)\right] = \qty{1.070}{}. $$
 One kelvin makes the reaction 7 percent faster.
 :::
 

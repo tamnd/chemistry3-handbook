@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure s13-12-twenty-atoms-two-thousand from figs/S13/s13-12-twenty-atoms-two-thousand.py, function two; fig:dec-twenty-atoms-two-thousand -->
-<metadata id="m3-figure">{"name": "s13-12-twenty-atoms-two-thousand", "source": "figs/S13/s13-12-twenty-atoms-two-thousand.py", "function": "two", "labels": ["fig:dec-twenty-atoms-two-thousand"], "sha256": "2ce1c26066d1c5adbc4b6caee4a2807e70ad883f8910a78a7bbdf331994f6e1a", "kind": "graph", "sidecar": "ec457eeba14b2fd3bef2ccc34b81933e253344743600835009ef8a8dcd1c501e", "alt": "Two graphs of the share that is left against the time in half-lives. With 20 atoms the line falls in rough steps: 10 atoms are left after one half-life, 3 after two, 1 after three. With 2000 atoms the line lies on the smooth curve of the rule, with 996, 504 and 252 atoms."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-twenty-atoms-two-thousand", "source": "figs/S13/s13-12-twenty-atoms-two-thousand.py", "function": "two", "labels": ["fig:dec-twenty-atoms-two-thousand"], "sha256": "2ce1c26066d1c5adbc4b6caee4a2807e70ad883f8910a78a7bbdf331994f6e1a", "kind": "graph", "sidecar": "c67561414226f69f7181b32b6e02c0b92bb2e20ea6e2e2c670c9ccba503d2f54", "alt": "Two graphs of the share that is left against the time in half-lives. With 20 atoms the line falls in rough steps: 10 atoms are left after one half-life, 3 after two, 1 after three. With 2000 atoms the line lies on the smooth curve of the rule, with 996, 504 and 252 atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
