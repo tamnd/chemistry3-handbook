@@ -1468,6 +1468,87 @@ entries:
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: fit
+    vi: phép khớp
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: non-linear fit
+    vi: phép khớp phi tuyến
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fitting
+    vi: khớp đường cong
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: starting value
+    vi: giá trị đầu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: false minimum
+    vi: cực tiểu giả
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: overfitting
+    vi: quá khớp
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: sum of squares
+    vi: tổng bình phương
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: miss (of a curve)
+    vi: độ lệch
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: free number (of a model)
+    vi: số tự do
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: polynomial
+    vi: đa thức
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: forecast
+    vi: dự báo
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: simulated
+    vi: mô phỏng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: seed (of random numbers)
+    vi: hạt giống
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: signal
+    vi: tín hiệu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: frequency
+    vi: tần số
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bootstrap
+    vi: bootstrap
+    kept: true
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất

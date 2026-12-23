@@ -1315,6 +1315,7 @@
 - id: nonlinear-fit
   term:
     en: non-linear fit
+    vi: phép khớp phi tuyến
   forms:
     en: [non-linear fits]
   home: F5/05-fitting/02-walk-downhill
@@ -1322,6 +1323,7 @@
 - id: starting-values
   term:
     en: starting value
+    vi: giá trị đầu
   forms:
     en: [starting values]
   home: F5/05-fitting/03-where-you-start
@@ -1329,6 +1331,7 @@
 - id: false-minimum
   term:
     en: false minimum
+    vi: cực tiểu giả
   forms:
     en: [false minima]
   home: F5/05-fitting/03-where-you-start
@@ -1336,11 +1339,13 @@
 - id: overfitting
   term:
     en: overfitting
+    vi: quá khớp
   home: F5/05-fitting/04-two-models-one-curve
   prerequisites: [least-squares, residual]
 - id: bootstrap
   term:
     en: bootstrap
+    vi: bootstrap
   home: F5/05-fitting/05-draw-from-your-own-runs
   prerequisites: [standard-uncertainty]
 - id: baseline
