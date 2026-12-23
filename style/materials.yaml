@@ -280,6 +280,16 @@ aluminium-foil:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the metal recycling, or the waste bin", vi: "thùng tái chế kim loại, hoặc thùng rác"}
   note: "Dry foil, for weighing and measuring only, in sheets of up to 30 cm by 30 cm. Its edge can cut the skin: an adult cuts it with scissors, or the reader wears a glove, and nobody runs a finger along the edge. It never goes into a liquid, into a microwave oven or near a socket or a battery."
+rubber-band:
+  name: {en: "rubber band", vi: "dây chun"}
+  words: {en: ["rubber band", "rubber bands"], vi: ["dây chun", "dây thun"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 20 pieces}
+  adult: true
+  buy: {en: "a food shop, or a shop for school things", vi: "cửa hàng thực phẩm, hoặc cửa hàng văn phòng phẩm"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "Of natural rubber. Not for a person with an allergy to latex, and not in a home where such a person lives. Not in a room with a child under six years, because a small band can choke a child. Safety glasses for each person in the room as soon as a band is stretched. An old band can snap: nobody stretches it by hand, the face stays away from its line, and it is never stretched until it breaks. A load on a band is at most 200 g, is soft, and hangs a few centimetres above a table, with no hand or foot below it."
 tea-bag:
   name: {en: "tea bag", vi: "trà túi lọc"}
   words: {en: ["tea bag", "tea bags"], vi: ["trà túi lọc", "túi trà"]}
