@@ -18,7 +18,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 - **The freezer** is only for you. No glass and nothing closed goes in, because it can burst.
 - **The blocks:** one large block for each cup, never an ice cube, because a small piece can close the windpipe. No ice goes to the mouth.
 - **Before a hand touches the ice,** it lies on the plate until it is wet, because ice straight from the freezer can stick to skin. Then the child touches it once, with dry fingers. A child whose skin gets worse in the cold, or whose fingers turn white, only looks.
-- **Cold fingers** go into warm water, not hot, and nobody rubs them. Hard, white or blue skin, or blisters: call the emergency number [@nhsfrostbite2026].
+- **The fingers:** cold fingers go into warm water, not hot, and nobody rubs them. Hard, white or blue skin, or blisters: call the emergency number [@nhsfrostbite2026].
 - **The hour:** the two cups stand high up and far back, out of reach of every child, or you stay in the room. All ice goes into the sink after one hour, and sooner when a block breaks or is smaller than half. Only you touch the pieces.
 - **The place** is away from sockets, lamps, phones and heaters. Wipe up water on the floor at once, because a wet floor is slippery.
 - **Safety glasses:** nobody needs them, because nobody hits the ice and nothing splashes.
@@ -34,7 +34,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 3. Touch one block with dry fingers and count to three. Take your hand away and dry it. How did the ice feel?
 
 ::: figure fig:thw-lab-cups-steps-1 {fig=s2-02-lab-cups-steps-1 width=1}
-Make the ice, let it wait, touch it once.
+Fill three cups, let the ice wait, touch it once.
 :::
 
 4. The grown-up puts one block into each wide cup. One cup stays bare on the table.
@@ -61,7 +61,7 @@ The refrigerator is a cold place, so there the ice melts slowly. The bare cup an
 Do you see the same water in both? Then the hour was too short, or the sock is thin. Say what you see. That is a good answer too.
 
 ::: note {for=parents}
-Ask: Which cup kept the ice? Do not say: You see, I was right. The bare block gives perhaps 20 to 35 mL of water in the hour. That is our calculation, and nobody has measured it for this book. Nobody knows yet if the sock makes a difference that a child can see after an hour.
+Ask: Which cup kept the ice? Do not say: You see, I was right. The bare block gives perhaps 20 to 50 mL of water in the hour. That is our calculation, and nobody has measured it for this book. Nobody knows yet if the sock makes a difference that a child can see after an hour.
 :::
 
 ::: check chk:three-cups
