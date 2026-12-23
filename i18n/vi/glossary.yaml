@@ -951,6 +951,11 @@ entries:
     vi: trung vị
     home: F3
     source: GDPT 2018
+  - en: median absolute deviation
+    vi: độ lệch tuyệt đối trung vị
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: histogram
     vi: biểu đồ tần số
     home: F3
