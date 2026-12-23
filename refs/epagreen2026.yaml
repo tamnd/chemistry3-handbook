@@ -1,0 +1,11 @@
+key: epagreen2026
+type: web
+title: Basics of Green Chemistry
+publisher: U.S. Environmental Protection Agency
+year: 2026
+url: https://www.epa.gov/greenchemistry/basics-green-chemistry
+accessed: 2026-12-24
+open: true
+note: "The list of the twelve principles. Read: the second one, maximize atom economy, with the words waste few or no atoms. The year is the year of reading."
+uses:
+  S15/08: "The atom economy as the second of twelve rules."

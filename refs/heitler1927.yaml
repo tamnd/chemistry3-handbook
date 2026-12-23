@@ -1,0 +1,13 @@
+key: heitler1927
+type: article
+authors: [Walter Heitler, Fritz London]
+title: "Wechselwirkung neutraler Atome und homöopolare Bindung nach der Quantenmechanik"
+journal: Zeitschrift für Physik
+volume: 44
+year: 1927
+pages: 455-472
+doi: 10.1007/bf01397394
+open: false
+note: "The first calculation of the bond of hydrogen with one electron at each atom. We read the title only."
+uses:
+  Q1/11: "The year and the authors of the second picture."
