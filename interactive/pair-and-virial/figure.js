@@ -37,7 +37,7 @@ chbFigure("pair-and-virial", (function () {
       out.push('<line class="axis" x1="' + X(0.2) + '" y1="' + Y(0) + '" x2="' + X(1) + '" y2="' + Y(0) + '"/>', text("num", X(0.2) - 6, Y(0) + 3.5, "0", "end"));
       [0.4, 0.6, 0.8, 1].forEach(function (d) { out.push('<line class="tick" x1="' + t.f2(X(d)) + '" y1="' + Y0 + '" x2="' + t.f2(X(d)) + '" y2="' + (Y0 + 4) + '"/>', text("num", X(d), Y0 + 16, t.num(d, 1))); });
       out.push('<polyline fill="none" style="stroke:var(--ink, #1a1a1a)" stroke-width="2" points="' + line.join(" ") + '"/>');
-      out.push('<text class="lab" style="fill:#1d4ed8" x="' + t.f2(X(0.62)) + '" y="' + t.f2(Y(0) - 22) + '">' + (vi ? "hút" : "pull") + "</text>");
+      out.push('<text class="lab" style="fill:#1d4ed8" x="' + t.f2(X(0.7)) + '" y="' + t.f2(Y(0) - 34) + '">' + (vi ? "hút" : "pull") + "</text>");
       out.push('<text class="lab" style="fill:#be123c" x="' + t.f2(X(0.42)) + '" y="' + t.f2(Y(0) + 40) + '">' + (vi ? "đẩy" : "push") + "</text>");
       out.push('<line class="axis" x1="' + A(0) + '" y1="' + Y0 + '" x2="' + A(1000) + '" y2="' + Y0 + '"/><line class="axis" x1="' + A(0) + '" y1="' + Y1 + '" x2="' + A(0) + '" y2="' + Y0 + '"/>');
       [-100, -50, 0, 50].forEach(function (b) { out.push('<line class="grid" x1="' + A(0) + '" y1="' + t.f2(B(b)) + '" x2="' + A(1000) + '" y2="' + t.f2(B(b)) + '"/>', text("num", A(0) - 6, B(b) + 3.5, String(b).replace("-", "−"), "end")); });

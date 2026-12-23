@@ -2,7 +2,7 @@
    scale of powers from 0.046 to 0.42 L/mol and the pressure from 35 to 110 bar, both as numbers in thousandths. It is the net of
    figs/P3/p3-08-pvt-surface-3d.py, from data/P3/real-gases. See figure.yaml. */
 chbFigure("pvt-surface-3d", (function () {
-  var S = chbSpace, W = 440, H = 320, V0 = 0.046, V1 = 0.42, T0 = 286.25, T1 = 321.25, NL = 8, NF = 8, TC = 304.1282;
+  var S = chbSpace, W = 440, H = 350, V0 = 0.046, V1 = 0.42, T0 = 286.25, T1 = 321.25, NL = 8, NF = 8, TC = 304.1282;
   var NET = [
     [286.25, [[22, 1000], [27, 853], [32, 720], [37, 601], [41, 496], [46, 402], [51, 318], [56, 245], [60, 181], [157, 181], [255, 181], [352, 181], [449, 181], [546, 181], [643, 181], [740, 181], [837, 181], [849, 174], [860, 166], [872, 159], [884, 151], [895, 143], [907, 135], [918, 127], [930, 119], [942, 110], [953, 102], [965, 93], [977, 85], [988, 76], [1000, 68]]],
     [290, [[34, 1000], [39, 856], [45, 729], [50, 617], [56, 520], [62, 435], [67, 361], [73, 297], [78, 242], [165, 242], [253, 242], [340, 242], [427, 242], [514, 242], [602, 242], [689, 242], [776, 242], [792, 233], [808, 223], [824, 212], [840, 201], [856, 190], [872, 179], [888, 167], [904, 155], [920, 143], [936, 131], [952, 119], [968, 106], [984, 94], [1000, 81]]],
@@ -26,7 +26,7 @@ chbFigure("pvt-surface-3d", (function () {
       return { c: T - 273.15, wide: under ? vol(b[0]) - vol(a[0]) : 0, say: under ? "flat" : T < TC + 0.001 ? "top" : "smooth" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 215, cy: 165, scale: 25 }, all = [], vi = t.lang === "vi", n = NET[0][1].length, i, k;
+      var o = { turn: v.turn, tilt: v.tilt, cx: 215, cy: 175, scale: 29 }, all = [], vi = t.lang === "vi", n = NET[0][1].length, i, k;
       function at(x, T, p) { return S.place([8 * (x / 1000 - 0.5), 5 * (p / 1000 - 0.45), -7 * ((T - T0) / (T1 - T0) - 0.5)], o, true); }
       function xy(q) { return t.f2(q.x) + "," + t.f2(q.y); }
       function word(q, s, dx, dy) { return '<text class="lab" x="' + t.f2(q.x + dx) + '" y="' + t.f2(q.y + dy) + '" text-anchor="middle">' + s + "</text>"; }
@@ -41,16 +41,20 @@ chbFigure("pvt-surface-3d", (function () {
         if (k !== v.k) return;
         for (i = 0; i + 1 < n; i++) {
           var a = P[k][i], b = P[k][i + 1];
-          all.push({ z: (a.z + b.z) / 2 + 0.25, svg: '<line style="stroke:#be123c" stroke-width="2.6" stroke-linecap="round" x1="' + t.f2(a.x) + '" y1="' + t.f2(a.y) + '" x2="' + t.f2(b.x) + '" y2="' + t.f2(b.y) + '"/>' });
+          all.push({ z: (a.z + b.z) / 2 + 0.7, svg: '<line style="stroke:#be123c" stroke-width="2.6" stroke-linecap="round" x1="' + t.f2(a.x) + '" y1="' + t.f2(a.y) + '" x2="' + t.f2(b.x) + '" y2="' + t.f2(b.y) + '"/>' });
         }
       });
-      var A = at(0, T0, 0), X = at(1000, T0, 0), Y = at(0, T1, 0), Z = at(0, T0, 1000), D = at(1000, T1, 0), out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
+      var side = v.turn > 0, along = Math.cos(v.turn * Math.PI / 180), across = Math.abs(Math.sin(v.turn * Math.PI / 180));
+      var A = at(0, T0, 0), X = at(1000, T0, 0), Y = at(0, T1, 0), D = at(1000, T1, 0), F = side ? Y : A, Z = at(0, side ? T1 : T0, 1000), out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       out.push('<polygon fill="none" style="stroke:var(--ink, #1a1a1a)" stroke-width="0.8" points="' + [A, X, D, Y].map(xy).join(" ") + '"/>');
-      all.push({ z: A.z, svg: '<line style="stroke:var(--ink, #1a1a1a)" stroke-width="1" x1="' + t.f2(A.x) + '" y1="' + t.f2(A.y) + '" x2="' + t.f2(Z.x) + '" y2="' + t.f2(Z.y) + '"/>' });
+      all.push({ z: F.z, svg: '<line style="stroke:var(--ink, #1a1a1a)" stroke-width="1" x1="' + t.f2(F.x) + '" y1="' + t.f2(F.y) + '" x2="' + t.f2(Z.x) + '" y2="' + t.f2(Z.y) + '"/>' });
       var top = at(NET[6][1][NL][0], TC, NET[6][1][NL][1]);
-      all.push({ z: top.z + 0.5, svg: '<circle style="fill:var(--ink, #1a1a1a)" cx="' + t.f2(top.x) + '" cy="' + t.f2(top.y) + '" r="4.5"/>' });
+      all.push({ z: top.z + 1, svg: '<circle style="fill:var(--ink, #1a1a1a)" cx="' + t.f2(top.x) + '" cy="' + t.f2(top.y) + '" r="4.5"/>' });
       out.push(S.paint(all));
-      out.push(word(at(500, T0, 0), vi ? "thể tích" : "volume", 0, 20), word(at(1000, (T0 + T1) / 2, 0), vi ? "nhiệt độ" : "temperature", 16, 20), word(Z, vi ? "áp suất" : "pressure", 0, -8));
+      function far(p, q) { return Math.abs(p.x - q.x) + Math.abs(p.y - q.y) > 30; }        // an axis that we see from its end gets no name
+      if (far(A, X)) out.push(word(at(500, T0, 0), vi ? "thể tích" : "volume", (side ? 44 : -44) * across, 6 + 16 * along));
+      if (far(A, Y)) out.push(word(at(side ? 0 : 1000, (T0 + T1) / 2, 0), vi ? "nhiệt độ" : "temperature", (side ? -52 : 52) * along, 4 + 18 * across));
+      if (far(F, Z)) out.push(word(Z, vi ? "áp suất" : "pressure", 0, -8));
       return out.join("");
     },
   };

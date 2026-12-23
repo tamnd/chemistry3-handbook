@@ -12,7 +12,7 @@ Before you start, write down a guess: he is wrong by about ______ percent.
 
 ::: lab lab:fug-andrews (The first corner of the line) {kind=data data=P3/andrews-1869 materials=none}
 
-**What you know.** The volume has a unit of its own. The gas filled 17,000 parts at 0 °C and 1 atm, and there one mole has 22.26 L. The temperature is 13.1 °C. $R = 0.083145$ L bar/(mol K), and 1 atm is 1.01325 bar.
+**What you know.** The volume has a unit of its own. The gas filled 17,000 parts at 0 °C and 1 atm, and there one mole has 22.26 L. The temperature is 13.1 °C. $R = 0.083145$ L bar/(mol K), and 1 atm is 1.01325 bar. The readings are in @fig:fug-andrews-table.
 
 ::: figure fig:fug-andrews-table {fig=p3-08-lab-andrews-table width=1}
 Fourteen readings at 13.1 °C: the pressure on the air gauge and the volume of the carbon dioxide in parts.

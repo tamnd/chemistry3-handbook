@@ -79,6 +79,8 @@ $$ \frac{a}{\const[4]{R} \times b} = \qty{426}{K}. $$
 Measured is 325 K [@nistgas2026]. The equation makes the pull too strong, as you saw at 300 K.
 :::
 
+@fig:fug-boyle-table compares four gases.
+
 ::: figure fig:fug-boyle-table {fig=p3-08-boyle-temperatures width=0.95}
 The temperature at which a gas looks ideal at low pressure, by van der Waals and measured. Room temperature is far above it for helium and far below it for carbon dioxide.
 :::

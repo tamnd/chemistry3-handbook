@@ -34,8 +34,8 @@ chbFigure("equal-areas", (function () {
       out.push('<polyline fill="none" style="stroke:var(--ink, #1a1a1a)" stroke-width="2.2" points="' + run(0.45, 3.6, 700) + '"/>');
       out.push('<line style="stroke:var(--ink, #1a1a1a)" stroke-width="1.4" stroke-dasharray="6 4" x1="' + X0 + '" y1="' + t.f2(Y(v.p)) + '" x2="' + X1 + '" y2="' + t.f2(Y(v.p)) + '"/>');
       for (q = 0; q < 3; q++) if (m.cuts[q] <= 3.6) out.push('<circle style="fill:var(--ink, #1a1a1a)" cx="' + t.f2(X(m.cuts[q])) + '" cy="' + t.f2(Y(v.p)) + '" r="4"/>');
-      out.push(text("lab", 8, 20, vi ? "áp suất, <tspan class=\"it\">p</tspan>/<tspan class=\"it\">p</tspan>c" : "pressure, <tspan class=\"it\">p</tspan>/<tspan class=\"it\">p</tspan>c", "start"));
-      out.push(text("lab", X1, Y0 + 34, vi ? "thể tích, <tspan class=\"it\">V</tspan>/<tspan class=\"it\">V</tspan>c" : "volume, <tspan class=\"it\">V</tspan>/<tspan class=\"it\">V</tspan>c", "end"));
+      out.push(text("lab", 8, 20, vi ? "áp suất, <tspan class=\"it\">p</tspan>/<tspan class=\"it\">p</tspan><tspan dy=\"4\" font-size=\"9\">c</tspan>" : "pressure, <tspan class=\"it\">p</tspan>/<tspan class=\"it\">p</tspan><tspan dy=\"4\" font-size=\"9\">c</tspan>", "start"));
+      out.push(text("lab", X1, Y0 + 34, vi ? "thể tích, <tspan class=\"it\">V</tspan>/<tspan class=\"it\">V</tspan><tspan dy=\"4\" font-size=\"9\">c</tspan>" : "volume, <tspan class=\"it\">V</tspan>/<tspan class=\"it\">V</tspan><tspan dy=\"4\" font-size=\"9\">c</tspan>", "end"));
       return out.join("");
     },
   };

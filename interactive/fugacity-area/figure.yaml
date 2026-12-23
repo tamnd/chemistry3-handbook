@@ -28,4 +28,10 @@ say:
   end:
     en: "At 100 bar the gas has the chemical potential of an ideal gas at 62 bar."
     vi: "Ở 100 bar, khí này có thế hóa học bằng của khí lý tưởng ở 62 bar."
-checks: []
+checks:
+  - in: {p: 0}
+    out: {area: 0, phi: 1, f: 0, say: none}
+  - in: {p: 50}
+    out: {area: -0.21058024999999997, phi: 0.8101140408929037, f: 40.50570204464519, say: some}
+  - in: {p: 100}
+    out: {area: -0.47503124999999996, phi: 0.6218656228606572, f: 62.186562286065715, say: end}

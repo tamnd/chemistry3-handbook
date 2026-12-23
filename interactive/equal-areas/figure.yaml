@@ -29,4 +29,10 @@ say:
     en: "The two areas are equal. Liquid and gas have the same chemical potential here, so this is the pressure of boiling."
     vi: "Hai diện tích bằng nhau. Ở đây chất lỏng và khí có cùng thế hóa học, nên đây là áp suất sôi."
 # By another program (the lab of section 8.7): 0.0494 and 0.0994 at 0.62, 0.0618 and 0.0618 at 0.647, 0.0737 and 0.0355 at 0.67.
-checks: []
+checks:
+  - in: {p: 0.62}
+    out: {under: 0.04943985105700094, over: 0.09935036025350874, d: -0.0499105091965078, say: gas}
+  - in: {p: 0.647}
+    out: {under: 0.06175345024648249, over: 0.061750573547990406, d: 2.8766984920824967e-06, say: same}
+  - in: {p: 0.67}
+    out: {under: 0.0736496636516148, over: 0.03553740489584345, d: 0.038112258755771344, say: liquid}

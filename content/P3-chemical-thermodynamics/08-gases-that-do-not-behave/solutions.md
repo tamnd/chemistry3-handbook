@@ -91,13 +91,13 @@ The factor in front is $p_\mathrm{c}$.
 :::
 
 ::: answer exr:fug-steel-bottle
-154.5, 121.7 and 125.2 bar. The errors are +21, −5 and −2 percent.
+154.6, 121.7 and 125.2 bar. The errors are +21, −5 and −2 percent.
 :::
 
 ::: solution exr:fug-steel-bottle
 $1000/16.04 = 62.3$ mol, so $V_\mathrm{m} = 0.1604$ L/mol.
 
-- Ideal: $24.79/0.1604 = 154.5$ bar, 21 percent too high.
+- Ideal: $24.79/0.1604 = 154.6$ bar, 21 percent too high.
 - Van der Waals: $24.79/0.1174 - 2.303/0.02574 = 211.2 - 89.5 = 121.7$ bar, 5 percent too low.
 - Peng and Robinson: $V_\mathrm{m}^2 + 2bV_\mathrm{m} - b^2 = 0.03362$, so $24.79/0.1336 - 2.029/0.03362 = 185.5 - 60.3 = 125.2$ bar, 2 percent too low.
 
