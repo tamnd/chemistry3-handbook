@@ -32,7 +32,7 @@ def valley_of_platinum(c):
         for n in shown:
             c.circle(g(top - n, data[n]), 0.1, fill=HUE, color=HUE, width=0.5)
             words = f"{data[n]:g}"
-            dx, dy, side = {6: (0.2, 0.05, "right"), 4: (0.2, 0.2, "right"), 2: (0.0, 0.38, "center"), 1: (-0.2, 0.15, "left"),
+            dx, dy, side = {6: (0.2, 0.05, "right"), 4: (0.2, 0.2, "right"), 2: (0.0, 0.68, "center"), 1: (-0.2, 0.15, "left"),
                             0: (-0.22, 0.22, "left")}[n]
             p = g(top - n, data[n])
             c.text((p[0] + dx, p[1] + dy), words, pos=side, gap=0, color=HUE)

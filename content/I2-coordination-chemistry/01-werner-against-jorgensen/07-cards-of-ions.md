@@ -19,11 +19,11 @@ The lab takes about 45 minutes, by yourself or with a second person. If you are 
 - **Scissors:** sit down while you cut, and keep the points away from you and from others. You can also tear the paper along the ruler, and then you need no scissors.
 - **Throw away:** the snippets go into the waste paper.
 - **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, get medical help.
-- Everything here is paper. No salt is needed, and nothing in this lab is a reason to get one.
+- Everything here is paper. No chemical is needed, and nothing in this lab is a reason to get one.
 
 :::
 
-**The cards.** Make two sets like the one in @fig:wer-cards, one for each side: 1 metal card, 6 cards with $\ce{NH3}$ and 4 cards with Cl. On the back of the metal card write a 3 for cobalt. For platinum you write 2 or 4 there, as the salt needs it.
+**The cards.** Make two sets like the one in @fig:wer-cards, one for each side: 1 metal card, 6 cards with $\ce{NH3}$ and 4 cards with Cl. On the back of the metal card write a 3 for cobalt. For platinum you write 2 or 4 there, as the table says.
 
 **The rule of the chain.** The metal has as many arms as the number on its back.
 
@@ -39,7 +39,7 @@ The lab takes about 45 minutes, by yourself or with a second person. If you are 
 
 **Move it.** Push the metal card slowly across the table. Everything that is tight goes with it. Count what stays, add one for the piece with the metal, and write the number of ions into the table. If nothing stays and the piece has no charge, write 0.
 
-| Salt | Metal, number | $\ce{NH3}$ | Cl | Ions, chain | Ions, bracket |
+| Number | Metal, hands | $\ce{NH3}$ | Cl | Ions, chain | Ions, bracket |
 | --- | --- | --- | --- | --- | --- |
 | 1 | cobalt, 3 | 6 | 3 | | |
 | 2 | cobalt, 3 | 5 | 3 | | |

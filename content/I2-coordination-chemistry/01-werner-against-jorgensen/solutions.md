@@ -112,10 +112,10 @@ W is $\ce{K2[PtCl6]}$, X is $\ce{[PtCl4(NH3)2]}$, Y is $\ce{[Pt(NH3)6]Cl4}$, Z i
 *The balance.* $\ce{[PtCl4(NH3)2]}$ has $195.1 + 4 \times 35.45 + 2 \times 17.03 = 371.0$ g/mol. The ammonia is $34.06/371.0 = 9.2$ percent. That is X. (Y has 23 percent.)
 
 *The missing two.* $\ce{[PtCl(NH3)5]Cl3}$ has four ions, as the yellow bromide has with 427. $\ce{[PtCl3(NH3)3]Cl}$ has two ions, so about 100. @fig:wer-answer-valley shows both as open rings. An estimate of "about 400" and "about 100" is good enough, because Z shows that these platinum salts can stand below the value of the cobalt salts.
-:::
 
 ::: figure fig:wer-answer-valley {fig=i2-01-answer-valley width=1}
 The answer to @exr:wer-unknown-platinum. Full points are measured. The open rings are our forecast from other salts with four and with two ions, and nobody measured them for this figure.
+:::
 :::
 
 ::: answer exr:wer-percent-apart

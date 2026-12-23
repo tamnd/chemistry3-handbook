@@ -24,8 +24,8 @@ def three_ammonia_two_theories(c):
         mid, y = (x0 + x1) / 2, 3.6
         c.text((mid, 6.0), rf"\strut {title}", gap=0, color="muted")
         if arms:
-            chain(c, x0 + (0.95 if arms[2] == 3 else 1.1), y, "Co", ("NO2",) * 3, arms, ways=(UP2, DOWN2, (1, 0)) if arms[1] == 0 else
-                  ((0, 1), (0, -1), (1, 0)), step=0.84, r=0.37, rm=0.35)
+            chain(c, x0 + (1.12 if arms[2] == 3 else 1.1), y, "Co", ("NO2",) * 3, arms, ways=(UP2, DOWN2, (1, 0)) if arms[1] == 0 else
+                  ((0, 1), (0, -1), (1, 0)), step=0.78, r=0.34, rm=0.33)
             ions = 1 + loose(arms)
         else:
             octahedron(c, mid, y, "Co", ["NO2", "NH3", "NO2", "NH3", "NH3", "NO2"], s=1.12, r=0.37, m=0.33)

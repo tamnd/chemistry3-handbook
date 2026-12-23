@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure
 
 COLOURS = "real"
 WATER = ((1.0, 5.4), (2.6, 6.2), (0.9, 2.4), (2.2, 0.9), (5.6, 0.55), (9.3, 6.3), (11.0, 5.5), (12.5, 6.1), (9.3, 1.1), (12.4, 0.9), (11.0, 2.3),
-         (12.6, 3.6), (0.8, 4.0))
+         (12.9, 2.75), (0.8, 4.0))
 
 
 @figure("i2-01-inside-and-outside", size=(FULL, 2.75), aspect="auto", kind="particles",

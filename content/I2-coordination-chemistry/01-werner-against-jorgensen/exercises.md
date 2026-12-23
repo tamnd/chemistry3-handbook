@@ -83,7 +83,7 @@ For each: what does the chain foretell, and what the bracket? Then say which one
 :::
 
 ::: exercise exr:wer-passport {level=2 kind=context}
-**Fill the passport** of the large ion in the purple salt. It has eight lines: the formula; the coordination number and the shape; the oxidation number of the metal; the number of d electrons; the gap; the spin; the strongest constant; the time of exchange.
+*Fill the passport* of the large ion in the purple salt. It has eight lines: the formula; the coordination number and the shape; the oxidation number of the metal; the number of d electrons; the gap; the spin; the strongest constant; the time of exchange.
 
 1. Fill in what this chapter has given you. For the rest write "open".
 2. One line is half full. Which one, and what is missing?

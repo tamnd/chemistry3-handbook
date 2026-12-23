@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-01-same-parts-four-colours from figs/I2/i2-01-same-parts-four-colours.py, function same_parts_four_colours; fig:wer-same-parts -->
-<metadata id="m3-figure">{"name": "i2-01-same-parts-four-colours", "source": "figs/I2/i2-01-same-parts-four-colours.py", "function": "same_parts_four_colours", "labels": ["fig:wer-same-parts"], "sha256": "9cbb2d2d32be63d7946212ac9579ef0d2dbd0d38e300c634da09a5ccba4ab8cc", "kind": "story", "alt": "Four boxes, one for each salt. Each has one cobalt and three chlorine. The box of the yellow salt has six ammonia, the rose one five ammonia and one water, the purple one five ammonia, and the green one four ammonia."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-same-parts-four-colours", "source": "figs/I2/i2-01-same-parts-four-colours.py", "function": "same_parts_four_colours", "labels": ["fig:wer-same-parts"], "sha256": "1402614eb7682832146c9ce627ec92b7c04d4e48ffe754ba3200dbfe44efd705", "kind": "story", "alt": "Four boxes, one for each salt. Each has one cobalt and three chlorine. The box of the yellow salt has six ammonia, the rose one five ammonia and one water, the purple one five ammonia, and the green one four ammonia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -183,18 +183,18 @@
 <path fill="#cbdafa" stroke-width="1.096" stroke="#2563eb" stroke-miterlimit="10" d="M 361.17 -91.76 C 361.17 -86.39 356.7 -82.04 351.19 -82.04 C 345.68 -82.04 341.21 -86.39 341.21 -91.76 C 341.21 -97.13 345.68 -101.48 351.19 -101.48 C 356.7 -101.48 361.17 -97.13 361.17 -91.76 Z M 361.17 -91.76 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
 <path fill="#cbdafa" stroke-width="1.096" stroke="#2563eb" stroke-miterlimit="10" d="M 314.06 -114.69 C 314.06 -109.32 309.59 -104.97 304.08 -104.97 C 298.56 -104.97 294.1 -109.32 294.1 -114.69 C 294.1 -120.06 298.56 -124.41 304.08 -124.41 C 309.59 -124.41 314.06 -120.06 314.06 -114.69 Z M 314.06 -114.69 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="36.891" y="18.875"/>
+<use xlink:href="#glyph-0-0" x="36.891" y="18.978"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="41.432" y="18.875"/>
+<use xlink:href="#glyph-0-1" x="41.432" y="18.978"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="45.419" y="18.875"/>
-<use xlink:href="#glyph-0-2" x="47.779" y="18.875"/>
-<use xlink:href="#glyph-0-3" x="50.139" y="18.875"/>
+<use xlink:href="#glyph-0-2" x="45.419" y="18.978"/>
+<use xlink:href="#glyph-0-2" x="47.779" y="18.978"/>
+<use xlink:href="#glyph-0-3" x="50.139" y="18.978"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="54.591" y="18.875"/>
+<use xlink:href="#glyph-0-4" x="54.591" y="18.978"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="44.506" y="42.796"/>
@@ -273,14 +273,14 @@
 <use xlink:href="#glyph-3-0" x="66.389" y="149.193"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="133.447" y="18.723"/>
+<use xlink:href="#glyph-0-11" x="133.447" y="18.978"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="136.71" y="18.723"/>
+<use xlink:href="#glyph-0-3" x="136.71" y="18.978"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="141.206" y="18.723"/>
-<use xlink:href="#glyph-0-1" x="144.693" y="18.723"/>
+<use xlink:href="#glyph-0-12" x="141.206" y="18.978"/>
+<use xlink:href="#glyph-0-1" x="144.693" y="18.978"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="136.499" y="42.796"/>
@@ -378,12 +378,12 @@
 <use xlink:href="#glyph-0-11" x="163.832" y="160.768"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="221.206" y="18.867"/>
-<use xlink:href="#glyph-0-19" x="225.846" y="18.867"/>
-<use xlink:href="#glyph-0-11" x="230.593" y="18.867"/>
-<use xlink:href="#glyph-0-18" x="233.919" y="18.867"/>
-<use xlink:href="#glyph-0-2" x="238.558" y="18.867"/>
-<use xlink:href="#glyph-0-1" x="240.918" y="18.867"/>
+<use xlink:href="#glyph-0-18" x="221.206" y="18.978"/>
+<use xlink:href="#glyph-0-19" x="225.846" y="18.978"/>
+<use xlink:href="#glyph-0-11" x="230.593" y="18.978"/>
+<use xlink:href="#glyph-0-18" x="233.919" y="18.978"/>
+<use xlink:href="#glyph-0-2" x="238.558" y="18.978"/>
+<use xlink:href="#glyph-0-1" x="240.918" y="18.978"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="228.491" y="42.796"/>
@@ -455,15 +455,15 @@
 <use xlink:href="#glyph-3-0" x="250.374" y="149.193"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="314.713" y="17.794"/>
-<use xlink:href="#glyph-0-11" x="319.183" y="17.794"/>
+<use xlink:href="#glyph-0-20" x="314.713" y="18.978"/>
+<use xlink:href="#glyph-0-11" x="319.183" y="18.978"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="322.446" y="17.794"/>
+<use xlink:href="#glyph-0-1" x="322.446" y="18.978"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="326.495" y="17.794"/>
-<use xlink:href="#glyph-0-15" x="330.491" y="17.794"/>
+<use xlink:href="#glyph-0-1" x="326.495" y="18.978"/>
+<use xlink:href="#glyph-0-15" x="330.491" y="18.978"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="320.456" y="42.796"/>

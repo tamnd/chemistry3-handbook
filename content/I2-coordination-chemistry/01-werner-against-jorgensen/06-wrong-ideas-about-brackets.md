@@ -25,5 +25,5 @@ Sreenivasulu and Subramaniam asked 140 university students open questions about 
 ::: misconception mis:wer-needle-shows-shape (Werner proved the octahedron with the conductivity)
 It sounds convincing. Six neighbours, so an octahedron, and the needle confirmed it.
 
-The needle confirmed a *number*. Six neighbours can stand at the corners of a flat hexagon, at the corners of a prism or at the corners of an octahedron. All three give the same ions, so all three give the same µ. An experiment that gives the same answer for three pictures cannot choose one of them (@rem:wer-agree). Werner knew that. For the shape he needed another kind of evidence, and it is the subject of Chapter 3.
+The needle confirmed a *number*. Six neighbours can stand at the corners of a flat hexagon, at the corners of a prism or at the corners of an octahedron. All three give the same ions, so all three give the same µ. An experiment that gives the same answer for three pictures cannot choose one of them (@rem:wer-agree). Werner knew that. For the shape he needed another kind of evidence, and it is the subject of Chapter 3 (@sec:wer-open).
 :::
