@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.86pt" height="116.51pt" viewBox="0 0 362.86 116.51">
-<!-- figure f3-08-data-gap-of-each-choice from figs/F3/f3-08-data-gap-of-each-choice.py, function gap_of_each_choice; no label -->
-<metadata id="m3-figure">{"name": "f3-08-data-gap-of-each-choice", "source": "figs/F3/f3-08-data-gap-of-each-choice.py", "function": "gap_of_each_choice", "labels": [], "sha256": "7e55927b53eef9a96bc67ad3c2f3757d9efd83628f691814bc05f9442e7eb02a", "kind": "graph", "alt": "Four dots with short bars in four rows, on an axis from 0 to 12 milligrams. They stand almost under one another: 10.64, 10.69, 10.52 and 10.41 milligrams, each with a bar of about half a milligram to both sides. Zero is far to the left."}</metadata>
+<!-- figure f3-08-data-gap-of-each-choice from figs/F3/f3-08-data-gap-of-each-choice.py, function gap_of_each_choice; fig:two-data-gap-of-each-choice -->
+<metadata id="m3-figure">{"name": "f3-08-data-gap-of-each-choice", "source": "figs/F3/f3-08-data-gap-of-each-choice.py", "function": "gap_of_each_choice", "labels": ["fig:two-data-gap-of-each-choice"], "sha256": "7e55927b53eef9a96bc67ad3c2f3757d9efd83628f691814bc05f9442e7eb02a", "kind": "graph", "alt": "Four dots with short bars in four rows, on an axis from 0 to 12 milligrams. They stand almost under one another: 10.64, 10.69, 10.52 and 10.41 milligrams, each with a bar of about half a milligram to both sides. Zero is far to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

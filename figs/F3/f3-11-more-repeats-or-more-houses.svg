@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.77pt" height="158.9pt" viewBox="0 0 361.77 158.9">
-<!-- figure f3-11-more-repeats-or-more-houses from figs/F3/f3-11-more-repeats-or-more-houses.py, function more_repeats_or_more_houses; no label -->
-<metadata id="m3-figure">{"name": "f3-11-more-repeats-or-more-houses", "source": "figs/F3/f3-11-more-repeats-or-more-houses.py", "function": "more_repeats_or_more_houses", "labels": [], "sha256": "3079632abadd0bd354eca6c572fc3bbfce12b365b391c72bec4d3f9c7786d526", "kind": "graph", "alt": "The uncertainty of the common value against the number of results, from 9 to 108. With more repeats in the same nine laboratories the dots stay near 9 milligrams per kilogram. With one result from each of more laboratories they fall to 2.7."}</metadata>
+<!-- figure f3-11-more-repeats-or-more-houses from figs/F3/f3-11-more-repeats-or-more-houses.py, function more_repeats_or_more_houses; fig:man-more-repeats-or-more-houses -->
+<metadata id="m3-figure">{"name": "f3-11-more-repeats-or-more-houses", "source": "figs/F3/f3-11-more-repeats-or-more-houses.py", "function": "more_repeats_or_more_houses", "labels": ["fig:man-more-repeats-or-more-houses"], "sha256": "3079632abadd0bd354eca6c572fc3bbfce12b365b391c72bec4d3f9c7786d526", "kind": "graph", "alt": "The uncertainty of the common value against the number of results, from 9 to 108. With more repeats in the same nine laboratories the dots stay near 9 milligrams per kilogram. With one result from each of more laboratories they fall to 2.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

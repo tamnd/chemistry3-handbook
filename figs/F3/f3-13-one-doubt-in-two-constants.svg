@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.88pt" height="191.28pt" viewBox="0 0 285.88 191.28">
-<!-- figure f3-13-one-doubt-in-two-constants from figs/F3/f3-13-one-doubt-in-two-constants.py, function one_doubt_in_two_constants; no label -->
-<metadata id="m3-figure">{"name": "f3-13-one-doubt-in-two-constants", "source": "figs/F3/f3-13-one-doubt-in-two-constants.py", "function": "one_doubt_in_two_constants", "labels": [], "sha256": "5b5d55212e8b1b8eeedf5c98902994ab346aceb81969805ed629635241c4a4c0", "kind": "graph", "alt": "A square with the Planck constant to the right and the Avogadro constant upwards, both from minus 20 to 20 parts in a thousand million. Many dots lie on a thin line from the upper left to the lower right. For one constant the cloud reaches 10 to each side, and for the product 0.45. A ring in the middle is the pair that was fixed."}</metadata>
+<!-- figure f3-13-one-doubt-in-two-constants from figs/F3/f3-13-one-doubt-in-two-constants.py, function one_doubt_in_two_constants; fig:con-one-doubt-in-two-constants -->
+<metadata id="m3-figure">{"name": "f3-13-one-doubt-in-two-constants", "source": "figs/F3/f3-13-one-doubt-in-two-constants.py", "function": "one_doubt_in_two_constants", "labels": ["fig:con-one-doubt-in-two-constants"], "sha256": "5b5d55212e8b1b8eeedf5c98902994ab346aceb81969805ed629635241c4a4c0", "kind": "graph", "alt": "A square with the Planck constant to the right and the Avogadro constant upwards, both from minus 20 to 20 parts in a thousand million. Many dots lie on a thin line from the upper left to the lower right. For one constant the cloud reaches 10 to each side, and for the product 0.45. A ring in the middle is the pair that was fixed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.17pt" height="108.5pt" viewBox="0 0 377.17 108.5">
-<!-- figure f3-11-honest-bar from figs/F3/f3-11-honest-bar.py, function honest_bar; no label -->
-<metadata id="m3-figure">{"name": "f3-11-honest-bar", "source": "figs/F3/f3-11-honest-bar.py", "function": "honest_bar", "labels": [], "sha256": "0489b2f0a03a262076ee76852cbd74d36afb41b8c0d83086e044da4f2f4fce1f", "kind": "graph", "alt": "One mean, 141 milligrams per kilogram, drawn two times. With the bar of its own three results, 0.6, it is far from the certified value of 130.9. With the bar of the trial, 13.5, the certified value lies inside the bar."}</metadata>
+<!-- figure f3-11-honest-bar from figs/F3/f3-11-honest-bar.py, function honest_bar; fig:man-honest-bar -->
+<metadata id="m3-figure">{"name": "f3-11-honest-bar", "source": "figs/F3/f3-11-honest-bar.py", "function": "honest_bar", "labels": ["fig:man-honest-bar"], "sha256": "0489b2f0a03a262076ee76852cbd74d36afb41b8c0d83086e044da4f2f4fce1f", "kind": "graph", "alt": "One mean, 141 milligrams per kilogram, drawn two times. With the bar of its own three results, 0.6, it is far from the certified value of 130.9. With the bar of the trial, 13.5, the certified value lies inside the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.75pt" height="166.09pt" viewBox="0 0 360.75 166.09">
-<!-- figure f3-11-best-votes from figs/F3/f3-11-best-votes.py, function best_votes; no label -->
-<metadata id="m3-figure">{"name": "f3-11-best-votes", "source": "figs/F3/f3-11-best-votes.py", "function": "best_votes", "labels": [], "sha256": "c689907275904ac0d54529dc87d6eeeec34735307b7884458bcd575cf07aad70", "kind": "graph", "alt": "The uncertainty of the common value against the share of the votes that the better balance gets. The curve starts at 0.2 gram for no share, falls to a flat floor of 0.09 at four fifths, and rises to 0.1 for all votes."}</metadata>
+<!-- figure f3-11-best-votes from figs/F3/f3-11-best-votes.py, function best_votes; fig:man-best-votes -->
+<metadata id="m3-figure">{"name": "f3-11-best-votes", "source": "figs/F3/f3-11-best-votes.py", "function": "best_votes", "labels": ["fig:man-best-votes"], "sha256": "c689907275904ac0d54529dc87d6eeeec34735307b7884458bcd575cf07aad70", "kind": "graph", "alt": "The uncertainty of the common value against the share of the votes that the better balance gets. The curve starts at 0.2 gram for no share, falls to a flat floor of 0.09 at four fifths, and rises to 0.1 for all votes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

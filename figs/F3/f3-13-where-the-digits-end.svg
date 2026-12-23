@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.05pt" viewBox="0 0 378.1 115.05">
-<!-- figure f3-13-where-the-digits-end from figs/F3/f3-13-where-the-digits-end.py, function where_the_digits_end; no label -->
-<metadata id="m3-figure">{"name": "f3-13-where-the-digits-end", "source": "figs/F3/f3-13-where-the-digits-end.py", "function": "where_the_digits_end", "labels": [], "sha256": "e5369862fe6e541710204ee12803e7a2af54c63bd76dbeb9298974c480bc40fa", "kind": "drawing", "alt": "Two rows of digits in cells. The mass of the electron has eleven digits, 9.1093837139, and the last two, 39, are shaded. The constant of gravitation has six digits, 6.67430, and the last two, 30, are shaded. Under the shaded cells stands how far they may be off: 28 and 15."}</metadata>
+<!-- figure f3-13-where-the-digits-end from figs/F3/f3-13-where-the-digits-end.py, function where_the_digits_end; fig:con-where-the-digits-end -->
+<metadata id="m3-figure">{"name": "f3-13-where-the-digits-end", "source": "figs/F3/f3-13-where-the-digits-end.py", "function": "where_the_digits_end", "labels": ["fig:con-where-the-digits-end"], "sha256": "e5369862fe6e541710204ee12803e7a2af54c63bd76dbeb9298974c480bc40fa", "kind": "drawing", "alt": "Two rows of digits in cells. The mass of the electron has eleven digits, 9.1093837139, and the last two, 39, are shaded. The constant of gravitation has six digits, 6.67430, and the last two, 30, are shaded. Under the shaded cells stands how far they may be off: 28 and 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

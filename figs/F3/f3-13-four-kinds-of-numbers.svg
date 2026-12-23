@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.68pt" height="163.68pt" viewBox="0 0 374.68 163.68">
-<!-- figure f3-13-four-kinds-of-numbers from figs/F3/f3-13-four-kinds-of-numbers.py, function four_kinds_of_numbers; no label -->
-<metadata id="m3-figure">{"name": "f3-13-four-kinds-of-numbers", "source": "figs/F3/f3-13-four-kinds-of-numbers.py", "function": "four_kinds_of_numbers", "labels": [], "sha256": "51671dcc21e5a46ef7bd935483b1526911b20ca87747da2178c8a844d888c4f5", "kind": "drawing", "alt": "Four cards side by side. The Avogadro constant is exact by definition and needs nothing beside it. The standard acceleration is agreed upon and needs the word standard. The constant of gravitation is measured, has two digits in brackets, and needs the year of the table. The density of water has two values, and needs its temperature."}</metadata>
+<!-- figure f3-13-four-kinds-of-numbers from figs/F3/f3-13-four-kinds-of-numbers.py, function four_kinds_of_numbers; fig:con-four-kinds-of-numbers -->
+<metadata id="m3-figure">{"name": "f3-13-four-kinds-of-numbers", "source": "figs/F3/f3-13-four-kinds-of-numbers.py", "function": "four_kinds_of_numbers", "labels": ["fig:con-four-kinds-of-numbers"], "sha256": "51671dcc21e5a46ef7bd935483b1526911b20ca87747da2178c8a844d888c4f5", "kind": "drawing", "alt": "Four cards side by side. The Avogadro constant is exact by definition and needs nothing beside it. The standard acceleration is agreed upon and needs the word standard. The constant of gravitation is measured, has two digits in brackets, and needs the year of the table. The density of water has two values, and needs its temperature."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.02pt" height="191.28pt" viewBox="0 0 362.02 191.28">
-<!-- figure f3-08-plan-two-bells from figs/F3/f3-08-plan-two-bells.py, function plan_two_bells; no label -->
-<metadata id="m3-figure">{"name": "f3-08-plan-two-bells", "source": "figs/F3/f3-08-plan-two-bells.py", "function": "plan_two_bells", "labels": [], "sha256": "91a8dd6bba31a770dd0a0d2317d9c5273d3cbc0d272f9b29c3f15d7983b01037", "kind": "graph", "alt": "Two bells one above the other on one axis, the gap found divided by u. The upper bell stands over zero, and the parts beyond minus 1.96 and plus 1.96 are marked: together 5 of 100. The lower bell stands over 2.80. The part below 1.96 is marked, 20 of 100 missed, and 80 of 100 lie above the limit."}</metadata>
+<!-- figure f3-08-plan-two-bells from figs/F3/f3-08-plan-two-bells.py, function plan_two_bells; fig:two-plan-two-bells -->
+<metadata id="m3-figure">{"name": "f3-08-plan-two-bells", "source": "figs/F3/f3-08-plan-two-bells.py", "function": "plan_two_bells", "labels": ["fig:two-plan-two-bells"], "sha256": "91a8dd6bba31a770dd0a0d2317d9c5273d3cbc0d272f9b29c3f15d7983b01037", "kind": "graph", "alt": "Two bells one above the other on one axis, the gap found divided by u. The upper bell stands over zero, and the parts beyond minus 1.96 and plus 1.96 are marked: together 5 of 100. The lower bell stands over 2.80. The part below 1.96 is marked, 20 of 100 missed, and 80 of 100 lie above the limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.17pt" height="109.5pt" viewBox="0 0 377.17 109.5">
-<!-- figure f3-11-which-report from figs/F3/f3-11-which-report.py, function which_report; no label -->
-<metadata id="m3-figure">{"name": "f3-11-which-report", "source": "figs/F3/f3-11-which-report.py", "function": "which_report", "labels": [], "sha256": "87581c97e9369b9789086a291736cf1262d74160dacdaa5f80f2cef22141bcae", "kind": "graph", "alt": "Two panels with the same six dots. L118 has three dots close together, at 140, 141 and 142, and L123 has three that are far apart, at 122, 129 and 143. In the right panel a line for the certified value goes through 130.9. The mean of L123 lies on it, and the mean of L118 lies 10 above it."}</metadata>
+<!-- figure f3-11-which-report from figs/F3/f3-11-which-report.py, function which_report; fig:man-which-report -->
+<metadata id="m3-figure">{"name": "f3-11-which-report", "source": "figs/F3/f3-11-which-report.py", "function": "which_report", "labels": ["fig:man-which-report"], "sha256": "87581c97e9369b9789086a291736cf1262d74160dacdaa5f80f2cef22141bcae", "kind": "graph", "alt": "Two panels with the same six dots. L118 has three dots close together, at 140, 141 and 142, and L123 has three that are far apart, at 122, 129 and 143. In the right panel a line for the certified value goes through 130.9. The mean of L123 lies on it, and the mean of L118 lies 10 above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

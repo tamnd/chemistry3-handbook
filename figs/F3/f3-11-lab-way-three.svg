@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="174.66pt" viewBox="0 0 378.1 174.66">
-<!-- figure f3-11-lab-way-three from figs/F3/f3-11-lab-way-three.py, function way_three; no label -->
-<metadata id="m3-figure">{"name": "f3-11-lab-way-three", "source": "figs/F3/f3-11-lab-way-three.py", "function": "way_three", "labels": [], "sha256": "77997c7d030c3e503752ddb4c66757fcf8ad2f3a967a3f8a2afe87a1fd34536c", "kind": "apparatus", "alt": "The same small bottle on a kitchen scale three times: empty, full to the brim with tap water, and full to the brim with salt water. It has the label salt water, do not drink. Below stands the density: the mass of the salt water, m2 minus m0, divided by the mass of the tap water, m1 minus m0, times 0.998 grams per millilitre."}</metadata>
+<!-- figure f3-11-lab-way-three from figs/F3/f3-11-lab-way-three.py, function way_three; fig:man-lab-way-three -->
+<metadata id="m3-figure">{"name": "f3-11-lab-way-three", "source": "figs/F3/f3-11-lab-way-three.py", "function": "way_three", "labels": ["fig:man-lab-way-three"], "sha256": "77997c7d030c3e503752ddb4c66757fcf8ad2f3a967a3f8a2afe87a1fd34536c", "kind": "apparatus", "alt": "The same small bottle on a kitchen scale three times: empty, full to the brim with tap water, and full to the brim with salt water. It has the label salt water, do not drink. Below stands the density: the mass of the salt water, m2 minus m0, divided by the mass of the tap water, m1 minus m0, times 0.998 grams per millilitre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

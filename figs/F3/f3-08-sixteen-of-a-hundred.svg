@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.84pt" height="135.26pt" viewBox="0 0 251.84 135.26">
-<!-- figure f3-08-sixteen-of-a-hundred from figs/F3/f3-08-sixteen-of-a-hundred.py, function sixteen_of_a_hundred; no label -->
-<metadata id="m3-figure">{"name": "f3-08-sixteen-of-a-hundred", "source": "figs/F3/f3-08-sixteen-of-a-hundred.py", "function": "sixteen_of_a_hundred", "labels": [], "sha256": "789700773e318c85e6f838c634d3fd9aeca01728752d060eeac10eaf98211b20", "kind": "drawing", "alt": "A field of ten by ten squares. Sixteen of them are dark and have a dot, and they have found the gap. The other 84 are pale and say: no difference found."}</metadata>
+<!-- figure f3-08-sixteen-of-a-hundred from figs/F3/f3-08-sixteen-of-a-hundred.py, function sixteen_of_a_hundred; fig:two-sixteen-of-a-hundred -->
+<metadata id="m3-figure">{"name": "f3-08-sixteen-of-a-hundred", "source": "figs/F3/f3-08-sixteen-of-a-hundred.py", "function": "sixteen_of_a_hundred", "labels": ["fig:two-sixteen-of-a-hundred"], "sha256": "789700773e318c85e6f838c634d3fd9aeca01728752d060eeac10eaf98211b20", "kind": "drawing", "alt": "A field of ten by ten squares. Sixteen of them are dark and have a dot, and they have found the gap. The other 84 are pale and say: no difference found."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="179.57pt" viewBox="0 0 359.79 179.57">
-<!-- figure f3-11-where-the-28-comes-from from figs/F3/f3-11-where-the-28-comes-from.py, function where_the_28_comes_from; no label -->
-<metadata id="m3-figure">{"name": "f3-11-where-the-28-comes-from", "source": "figs/F3/f3-11-where-the-28-comes-from.py", "function": "where_the_28_comes_from", "labels": [], "sha256": "c2a7de39ca889fee3228fb2a9d65ae2958b7149150e61f8a485b00573a48b29f", "kind": "graph", "alt": "Two bells one above the other, on one axis in units of s. The upper one, for one result, has the width 1. The lower one, for the difference of two results, is wider and lower, and its width is 1.41. Between minus 2.8 and 2.8 it is shaded, and there lie 95 of 100 differences."}</metadata>
+<!-- figure f3-11-where-the-28-comes-from from figs/F3/f3-11-where-the-28-comes-from.py, function where_the_28_comes_from; fig:man-where-the-28-comes-from -->
+<metadata id="m3-figure">{"name": "f3-11-where-the-28-comes-from", "source": "figs/F3/f3-11-where-the-28-comes-from.py", "function": "where_the_28_comes_from", "labels": ["fig:man-where-the-28-comes-from"], "sha256": "c2a7de39ca889fee3228fb2a9d65ae2958b7149150e61f8a485b00573a48b29f", "kind": "graph", "alt": "Two bells one above the other, on one axis in units of s. The upper one, for one result, has the width 1. The lower one, for the difference of two results, is wider and lower, and its width is 1.41. Between minus 2.8 and 2.8 it is shaded, and there lie 95 of 100 differences."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

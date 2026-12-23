@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="132.79pt" viewBox="0 0 378.1 132.79">
-<!-- figure f3-13-lab-leaning-books from figs/F3/f3-13-lab-leaning-books.py, function lab_leaning_books; no label -->
-<metadata id="m3-figure">{"name": "f3-13-lab-leaning-books", "source": "figs/F3/f3-13-lab-leaning-books.py", "function": "lab_leaning_books", "labels": [], "sha256": "1fef446dc038ef06d70e4e359af4df66a9883a57d25a5de5f6c8391ac257c6f4", "kind": "apparatus", "alt": "Two drawings of a ball of clay between two books. On the left the books stand upright, and the distance between them is D. On the right both books lean outwards. They still touch the ball, but the distance read above the ball is larger: D plus 0.3 millimetres."}</metadata>
+<!-- figure f3-13-lab-leaning-books from figs/F3/f3-13-lab-leaning-books.py, function lab_leaning_books; fig:con-lab-leaning-books -->
+<metadata id="m3-figure">{"name": "f3-13-lab-leaning-books", "source": "figs/F3/f3-13-lab-leaning-books.py", "function": "lab_leaning_books", "labels": ["fig:con-lab-leaning-books"], "sha256": "1fef446dc038ef06d70e4e359af4df66a9883a57d25a5de5f6c8391ac257c6f4", "kind": "apparatus", "alt": "Two drawings of a ball of clay between two books. On the left the books stand upright, and the distance between them is D. On the right both books lean outwards. They still touch the ball, but the distance read above the ball is larger: D plus 0.3 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

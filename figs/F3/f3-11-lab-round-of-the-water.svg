@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.36pt" viewBox="0 0 378.1 187.36">
-<!-- figure f3-11-lab-round-of-the-water from figs/F3/f3-11-lab-round-of-the-water.py, function round_of_the_water; no label -->
-<metadata id="m3-figure">{"name": "f3-11-lab-round-of-the-water", "source": "figs/F3/f3-11-lab-round-of-the-water.py", "function": "round_of_the_water", "labels": [], "sha256": "285359921530088125fb1a882757acad20f693407f3ce4523f4a9a424bb364d8", "kind": "apparatus", "alt": "A large open bottle with the label salt water, do not drink, stands in a bowl, with a funnel in its neck. Arrows go from the bottle to a measuring jug, from the jug to a cup on a kitchen scale, and from the cup back into the funnel. A crossed arrow from a drop of tap water shows that no tap water goes into the bottle. A pair of safety glasses is drawn above."}</metadata>
+<!-- figure f3-11-lab-round-of-the-water from figs/F3/f3-11-lab-round-of-the-water.py, function round_of_the_water; fig:man-lab-round-of-the-water -->
+<metadata id="m3-figure">{"name": "f3-11-lab-round-of-the-water", "source": "figs/F3/f3-11-lab-round-of-the-water.py", "function": "round_of_the_water", "labels": ["fig:man-lab-round-of-the-water"], "sha256": "285359921530088125fb1a882757acad20f693407f3ce4523f4a9a424bb364d8", "kind": "apparatus", "alt": "A large open bottle with the label salt water, do not drink, stands in a bowl, with a funnel in its neck. Arrows go from the bottle to a measuring jug, from the jug to a cup on a kitchen scale, and from the cup back into the funnel. A crossed arrow from a drop of tap water shows that no tap water goes into the bottle. A pair of safety glasses is drawn above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

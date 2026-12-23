@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.1pt" height="216.48pt" viewBox="0 0 361.1 216.48">
-<!-- figure f3-13-when-the-search-stops from figs/F3/f3-13-when-the-search-stops.py, function when_the_search_stops; no label -->
-<metadata id="m3-figure">{"name": "f3-13-when-the-search-stops", "source": "figs/F3/f3-13-when-the-search-stops.py", "function": "when_the_search_stops", "labels": [], "sha256": "fa11c6546d0e49bc41dbef0e88174ec96ead7eed060aecee08b52edcb9a937e5", "kind": "graph", "alt": "Two heaps of one hundred dots each, on one axis from 4 to 7 percent. A dashed line at 5.0 is the label, and a full line at 5.4 is the true value. The upper heap stands round the true value. The lower heap is higher and stands between the label and the true value."}</metadata>
+<!-- figure f3-13-when-the-search-stops from figs/F3/f3-13-when-the-search-stops.py, function when_the_search_stops; fig:con-when-the-search-stops -->
+<metadata id="m3-figure">{"name": "f3-13-when-the-search-stops", "source": "figs/F3/f3-13-when-the-search-stops.py", "function": "when_the_search_stops", "labels": ["fig:con-when-the-search-stops"], "sha256": "fa11c6546d0e49bc41dbef0e88174ec96ead7eed060aecee08b52edcb9a937e5", "kind": "graph", "alt": "Two heaps of one hundred dots each, on one axis from 4 to 7 percent. A dashed line at 5.0 is the label, and a full line at 5.4 is the true value. The upper heap stands round the true value. The lower heap is higher and stands between the label and the true value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

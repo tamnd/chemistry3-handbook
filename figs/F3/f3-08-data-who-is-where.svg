@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="191.39pt" viewBox="0 0 366.37 191.39">
-<!-- figure f3-08-data-who-is-where from figs/F3/f3-08-data-who-is-where.py, function who_is_where; no label -->
-<metadata id="m3-figure">{"name": "f3-08-data-who-is-where", "source": "figs/F3/f3-08-data-who-is-where.py", "function": "who_is_where", "labels": [], "sha256": "07a75e0f65e8453edbf61838b4870c70c1e80298c7a9326c6c93e75760616def", "kind": "drawing", "alt": "Twenty-four cards in four rows and four columns. Air: five cards with hot copper, four with hot iron, three with ferrous hydrate, two with hot iron and electricity. Nitric oxide: four with hot iron. Nitrous oxide: two with hot iron and two with electricity. Ammonium nitrite: two with hot iron. Bars under the air mark the groups: (a) copper against iron and hydrate together, (b) copper against iron, (c) iron against hydrate. Under nitrous oxide: (d) the two pairs."}</metadata>
+<!-- figure f3-08-data-who-is-where from figs/F3/f3-08-data-who-is-where.py, function who_is_where; fig:two-data-who-is-where -->
+<metadata id="m3-figure">{"name": "f3-08-data-who-is-where", "source": "figs/F3/f3-08-data-who-is-where.py", "function": "who_is_where", "labels": ["fig:two-data-who-is-where"], "sha256": "07a75e0f65e8453edbf61838b4870c70c1e80298c7a9326c6c93e75760616def", "kind": "drawing", "alt": "Twenty-four cards in four rows and four columns. Air: five cards with hot copper, four with hot iron, three with ferrous hydrate, two with hot iron and electricity. Nitric oxide: four with hot iron. Nitrous oxide: two with hot iron and two with electricity. Ammonium nitrite: two with hot iron. Bars under the air mark the groups: (a) copper against iron and hydrate together, (b) copper against iron, (c) iron against hydrate. Under nitrous oxide: (d) the two pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
