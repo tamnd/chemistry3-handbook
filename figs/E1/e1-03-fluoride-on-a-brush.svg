@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-03-fluoride-on-a-brush from figs/E1/e1-03-fluoride-on-a-brush.py, function brush; fig:tee-brush -->
-<metadata id="m3-figure">{"name": "e1-03-fluoride-on-a-brush", "source": "figs/E1/e1-03-fluoride-on-a-brush.py", "function": "brush", "labels": ["fig:tee-brush"], "sha256": "1944553274cb92b954ca5128aafe3cc6192f83c5cbf44a789658730b323af31c", "kind": "graph", "alt": "Four bars. A smear has 0.04 milligrams of fluoride with 1000 ppm and 0.06 with 1450 ppm. A pea has 0.25 with 1000 ppm and 0.36 with 1450 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-fluoride-on-a-brush", "source": "figs/E1/e1-03-fluoride-on-a-brush.py", "function": "brush", "labels": ["fig:tee-brush"], "sha256": "8969bf6e4b7c732c42740b3aaa1ea6011b96c5a5a65b694ca52a91dad2393790", "kind": "graph", "alt": "Four bars. A smear has 0.04 milligrams of fluoride with 1000 ppm and 0.06 with 1450 ppm. A pea has 0.25 with 1000 ppm and 0.36 with 1450 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

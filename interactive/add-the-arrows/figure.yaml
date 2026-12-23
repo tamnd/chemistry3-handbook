@@ -1,0 +1,43 @@
+# S14, chapter 5. Bend a molecule with two equal bonds. The two arrows go from the minus end to the plus end of each bond, and the
+# reader walks along them. The still picture is figs/S14/s14-05-add-the-arrows.py.
+inputs:
+  - key: angle
+    label: {en: "Angle between the two bonds, degrees", vi: "Góc giữa hai liên kết, độ"}
+    min: 90
+    max: 180
+    step: 1
+    start: 180
+  - key: size
+    label: {en: "Arrow of one bond, debye", vi: "Mũi tên của một liên kết, debye"}
+    min: 0.5
+    max: 2.5
+    step: 0.1
+    start: 1.5
+readout:
+  - key: sum
+    label: {en: "Sum of the two arrows", vi: "Tổng của hai mũi tên"}
+    unit: "D"
+    digits: 2
+say:
+  zero:
+    en: "The two steps lead you out and back. Nothing is left, so this molecule has polar bonds and no ends."
+    vi: "Hai bước đưa bạn đi rồi quay về. Không còn gì, nên phân tử này có liên kết phân cực nhưng không có hai đầu."
+  short:
+    en: "Something is left, and it is shorter than one step. The molecule has two ends."
+    vi: "Còn lại một đoạn, ngắn hơn một bước. Phân tử có hai đầu."
+  same:
+    en: "The sum is as long as one step. The two steps and the sum make a triangle with three equal sides."
+    vi: "Tổng dài bằng một bước. Hai bước và tổng tạo thành một tam giác đều."
+  long:
+    en: "The sum is longer than one step. The molecule has two ends, like water with its 104.5°."
+    vi: "Tổng dài hơn một bước. Phân tử có hai đầu, như nước với góc 104,5°."
+# By hand: the sum is 2 s cos(angle/2). 180: 0. 120: s. 90: s times the square root of 2.
+checks:
+  - in: {angle: 180, size: 1.5}
+    out: {sum: 0, say: zero}
+  - in: {angle: 120, size: 1.5}
+    out: {sum: 1.5, say: same}
+  - in: {angle: 90, size: 2}
+    out: {sum: 2.8284271247461903, say: long}
+  - in: {angle: 150, size: 2}
+    out: {sum: 1.0352761804100832, say: short}

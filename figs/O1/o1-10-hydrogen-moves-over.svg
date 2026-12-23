@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o1-10-hydrogen-moves-over from figs/O1/o1-10-hydrogen-moves-over.py, function moves; fig:alk-hydrogen-moves -->
-<metadata id="m3-figure">{"name": "o1-10-hydrogen-moves-over", "source": "figs/O1/o1-10-hydrogen-moves-over.py", "function": "moves", "labels": ["fig:alk-hydrogen-moves"], "sha256": "b7f918e820e7bd72c283a91bd209f52d0b3ff371b7323b27efd8b66242371e55", "kind": "mechanism", "alt": "Four states. First, 3-methylbut-1-ene and hydrogen chloride with two arrows. Second, a cation with the plus sign beside the branched carbon atom, secondary, and an arrow from the bond of a hydrogen atom to the poor place. Third, the hydrogen atom has moved and the plus sign is on the branched carbon atom, tertiary; the chloride ion comes. Fourth, 2-chloro-2-methylbutane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-hydrogen-moves-over", "source": "figs/O1/o1-10-hydrogen-moves-over.py", "function": "moves", "labels": ["fig:alk-hydrogen-moves"], "sha256": "250a182b0bac511ac119cb84743fd79fb2875ff74ded4f0b307f03f1417aea94", "kind": "mechanism", "alt": "Four states. First, 3-methylbut-1-ene and hydrogen chloride with two arrows. Second, a cation with the plus sign beside the branched carbon atom, secondary, and an arrow from the bond of a hydrogen atom to the poor place. Third, the hydrogen atom has moved and the plus sign is on the branched carbon atom, tertiary; the chloride ion comes. Fourth, 2-chloro-2-methylbutane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

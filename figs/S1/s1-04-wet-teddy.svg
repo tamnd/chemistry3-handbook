@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s1-04-wet-teddy from figs/S1/s1-04-wet-teddy.py, function wet_teddy; fig:wet-teddy -->
-<metadata id="m3-figure">{"name": "s1-04-wet-teddy", "source": "figs/S1/s1-04-wet-teddy.py", "function": "wet_teddy", "labels": ["fig:wet-teddy"], "sha256": "a45370012e7639b95a51147430f3c36251fd2f9cf70fa5822073ae99cdcd3109", "kind": "story", "alt": "It rains from grey clouds. Teddy stands in a puddle and looks sad. His coat of white kitchen paper is wet. It has grey spots and holes, and pieces of it lie in the puddle. Mai and Sam stand beside him under a large red umbrella and look at him."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-wet-teddy", "source": "figs/S1/s1-04-wet-teddy.py", "function": "wet_teddy", "labels": ["fig:wet-teddy"], "sha256": "127e814964ec26737d5b5c58455c121255ed55a2c03bd5bb7b2878418315e825", "kind": "story", "alt": "It rains from grey clouds. Teddy stands in a puddle and looks sad. His coat of white kitchen paper is wet. It has grey spots and holes, and pieces of it lie in the puddle. Mai and Sam stand beside him under a large red umbrella and look at him."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.2 2 L 371 2 L 371 245.96 L 2.2 245.96 Z M 2.2 2 "/>

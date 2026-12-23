@@ -1008,7 +1008,7 @@
     vi: pha
   forms:
     en: [phases]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/01-two-phases-one-potential
   prerequisites: [state-function]
 - id: phase-diagram
   term:
@@ -1016,7 +1016,7 @@
     vi: giản đồ pha
   forms:
     en: [phase diagrams]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/01-two-phases-one-potential
   prerequisites: [phase, chemical-potential]
 - id: triple-point
   term:
@@ -1024,7 +1024,7 @@
     vi: điểm ba
   forms:
     en: [triple points]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/04-maps-and-freedom
   prerequisites: [phase-diagram]
 - id: phase-rule
   term:
@@ -1032,7 +1032,7 @@
     vi: quy tắc pha
   forms:
     en: [rule of phases]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/04-maps-and-freedom
   prerequisites: [phase-diagram]
 - id: clapeyron-equation
   term:
@@ -1040,7 +1040,7 @@
     vi: phương trình Clapeyron
   forms:
     en: [equation of Clapeyron]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/02-the-slope-of-a-line
   prerequisites: [phase-diagram]
 - id: vapour-pressure
   term:
@@ -1048,7 +1048,7 @@
     vi: áp suất hơi
   forms:
     en: [vapour pressures]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/03-the-vapour-line
   prerequisites: [phase-diagram]
 - id: activity
   term:
@@ -1126,14 +1126,14 @@
     vi: giản đồ Ellingham
   forms:
     en: [Ellingham diagrams, diagram of Ellingham]
-  home: P3/14-one-reaction-pulls-another
+  home: P3/14-one-reaction-pulls-another/02-a-map-of-oxides
   prerequisites: [gibbs-energy, chemical-equilibrium]
 - id: coupled-reactions
   term:
     en: coupled reactions
   forms:
     en: [coupled reaction]
-  home: P3/14-one-reaction-pulls-another
+  home: P3/14-one-reaction-pulls-another/01-add-two-reactions
   prerequisites: [equilibrium-constant]
 
 # P4 Chemical Kinetics
@@ -1143,13 +1143,13 @@
     vi: định luật tốc độ dạng tích phân
   forms:
     en: [integrated rate laws]
-  home: P4/02-the-shape-of-a-fading-line
+  home: P4/02-the-shape-of-a-fading-line/02-one-law-for-every-order
   prerequisites: [order-of-reaction]
 - id: steady-state-approximation
   term:
     en: steady-state approximation
     vi: phép gần đúng trạng thái dừng
-  home: P4/06-the-ingredient-that-you-never-see
+  home: P4/06-the-ingredient-that-you-never-see/02-the-steady-state
   prerequisites: [reaction-mechanism]
 - id: transition-state
   term:
@@ -1171,7 +1171,7 @@
   term:
     en: isolation method
     vi: phương pháp cô lập
-  home: P4/02-the-shape-of-a-fading-line
+  home: P4/02-the-shape-of-a-fading-line/03-one-partner-in-excess
   prerequisites: [order-of-reaction]
 - id: molecularity
   term:
@@ -1191,13 +1191,13 @@
     vi: cân bằng nhanh ở bước đầu
   forms:
     en: [pre-equilibria]
-  home: P4/06-the-ingredient-that-you-never-see
+  home: P4/06-the-ingredient-that-you-never-see/03-the-fast-first-balance
   prerequisites: [reaction-mechanism, detailed-balance]
 - id: rate-control
   term:
-    en: rate control
+    en: degree of rate control
     vi: mức kiểm soát tốc độ
-  home: P4/06-the-ingredient-that-you-never-see
+  home: P4/06-the-ingredient-that-you-never-see/04-which-step-controls
   prerequisites: [rate-determining-step]
 - id: collision-frequency
   term:
@@ -1205,7 +1205,7 @@
     vi: tần số va chạm
   forms:
     en: [collision frequencies]
-  home: P4/07-counting-collisions
+  home: P4/07-counting-collisions/01-one-molecule-on-its-way
   prerequisites: [rate-constant]
 - id: steric-factor
   term:
@@ -1213,7 +1213,7 @@
     vi: thừa số không gian
   forms:
     en: [steric factors]
-  home: P4/07-counting-collisions
+  home: P4/07-counting-collisions/04-the-steric-factor
   prerequisites: [collision-frequency, activation-energy]
 - id: eyring-equation
   term:
@@ -1265,13 +1265,13 @@
     vi: độ dài dây chuyền
   forms:
     en: [chain lengths]
-  home: P4/10-chains
+  home: P4/10-chains/04-turns-for-each-start
   prerequisites: [chain-reaction]
 - id: chain-branching
   term:
     en: chain branching
     vi: phân nhánh dây chuyền
-  home: P4/10-chains
+  home: P4/10-chains/06-a-chain-that-branches
   prerequisites: [chain-length]
 - id: inhibitor
   term:
@@ -1279,7 +1279,7 @@
     vi: chất ức chế
   forms:
     en: [inhibitors]
-  home: P4/10-chains
+  home: P4/10-chains/05-brakes
   prerequisites: [chain-length]
 - id: cage-effect
   term:

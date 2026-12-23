@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.1pt" height="185.91pt" viewBox="0 0 303.1 185.91">
 <!-- figure p2-06-spread-of-the-switch from figs/P2/p2-06-spread-of-the-switch.py, function spread_of_the_switch; fig:fas-spread-of-the-switch -->
-<metadata id="m3-figure">{"name": "p2-06-spread-of-the-switch", "source": "figs/P2/p2-06-spread-of-the-switch.py", "function": "spread_of_the_switch", "labels": ["fig:fas-spread-of-the-switch"], "sha256": "0b42ae52f36523873415a41417dbff65c5d61c04eeba683181d6b273e7bd9319", "kind": "graph", "sidecar": "11430f773d1cd08dbf19013f7995143b9d1d0f72b096754a1ae5bd2855e55d10", "alt": "A graph with two log axes. The spread of the time of the switch falls from 53 seconds in a box with 5 molecules of vitamin C to 3.4 seconds in a box with 1280. The five points lie on a straight line: four times as many molecules, one half of the spread."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-spread-of-the-switch", "source": "figs/P2/p2-06-spread-of-the-switch.py", "function": "spread_of_the_switch", "labels": ["fig:fas-spread-of-the-switch"], "sha256": "0b42ae52f36523873415a41417dbff65c5d61c04eeba683181d6b273e7bd9319", "kind": "graph", "sidecar": "4be140a10d752fa64242e9fd8d0bb58a94d3a6652bebd77d06dbd85624cc5476", "alt": "A graph with two log axes. The spread of the time of the switch falls from 53 seconds in a box with 5 molecules of vitamin C to 3.4 seconds in a box with 1280. The five points lie on a straight line: four times as many molecules, one half of the spread."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

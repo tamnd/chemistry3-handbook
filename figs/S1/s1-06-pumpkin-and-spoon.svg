@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s1-06-pumpkin-and-spoon from figs/S1/s1-06-pumpkin-and-spoon.py, function pumpkin_and_spoon; fig:flo-pumpkin-and-spoon -->
-<metadata id="m3-figure">{"name": "s1-06-pumpkin-and-spoon", "source": "figs/S1/s1-06-pumpkin-and-spoon.py", "function": "pumpkin_and_spoon", "labels": ["fig:flo-pumpkin-and-spoon"], "sha256": "c31de849cb405b57397643545dba708f66a908e38c7f427277890db1b1c083cf", "kind": "story", "alt": "Sam stands on the floor beside a table and holds up a small metal spoon. The grandfather stands behind the table and holds a huge orange pumpkin in both hands. On the table stands a clear tub with water."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-pumpkin-and-spoon", "source": "figs/S1/s1-06-pumpkin-and-spoon.py", "function": "pumpkin_and_spoon", "labels": ["fig:flo-pumpkin-and-spoon"], "sha256": "58bf3cf0f60803d9d3f691858d67ba9150c32e816b0f2d1479054eb01957b46a", "kind": "story", "alt": "Sam stands on the floor beside a table and holds up a small metal spoon. The grandfather stands behind the table and holds a huge orange pumpkin in both hands. On the table stands a clear tub with water."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 103 146 L 371.05 146 L 371.05 201 L 103 201 Z M 103 146 "/>

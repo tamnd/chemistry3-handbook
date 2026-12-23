@@ -1,0 +1,5 @@
+phases,T_K,p_MPa
+ice Ih + ice III + liquid,251.165,208.566
+ice III + ice V + liquid,256.164,350.1
+ice V + ice VI + liquid,273.31,632.4
+ice VI + ice VII + liquid,355,2216

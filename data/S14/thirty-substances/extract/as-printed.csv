@@ -1,0 +1,143 @@
+substance,compound,field,printed
+nitrogen,947,melts,-210.01 °C
+nitrogen,947,gas,-195.79 °C
+nitrogen,947,density,0.804 (liquid)
+nitrogen,947,water,absorbs 1.6 vol nitrogen at 20 °C
+methane,297,melts,-182.566 °C
+methane,297,gas,-161.50 °C
+methane,297,water,22 mg/L at 25 °C
+carbon dioxide,280,gas,-78.464 °C (sublimes)
+carbon dioxide,280,density,1.56
+carbon dioxide,280,water,88 at 20 °C
+ammonia,222,melts,-77.7 °C
+ammonia,222,gas,-33.35 °C at 760 mm Hg
+ammonia,222,density,0.6818 at -33.35 °C
+ammonia,222,water,34% at 20 °C
+methanol,887,melts,-97.8 °C
+methanol,887,gas,64.7 °C at 760 mm Hg
+methanol,887,density,0.7866 at 25 °C
+methanol,887,water,Miscible with water at 25 °C
+water,962,melts,0 °C
+water,962,gas,99.974 °C
+water,962,density,0.9950 g/cu cm at 25 °C
+sulfur,5362487,melts,115.21 °C /Sulfur (monoclinic)/
+sulfur,5362487,gas,444.61 °C
+sulfur,5362487,density,2.07 g/cu cm
+sulfur,5362487,water,Solubility in water: none
+iodine,807,melts,113.7 °C
+iodine,807,gas,184.4 °C
+iodine,807,density,4.93 (solid at 20 °C)
+iodine,807,water,g/100ml at 20 °C: 0.03
+sugar,5988,melts,185.5 °C
+sugar,5988,density,1.5805 g/cu cm
+sugar,5988,water,g/100ml at 25 °C: 200
+tin(IV) chloride,24287,melts,-33 °C
+tin(IV) chloride,24287,gas,114.15 °C
+tin(IV) chloride,24287,density,Relative density (water = 1): 2.26
+tin(IV) chloride,24287,water,Solubility in water: reaction
+aluminium chloride,24012,gas,sublimes readily at 178 °C
+aluminium chloride,24012,density,2.48
+aluminium chloride,24012,water,Solubility in water: reaction
+sodium chloride,5234,melts,800.7 °C
+sodium chloride,5234,gas,1465 °C
+sodium chloride,5234,density,2.17 at 25 °C
+sodium chloride,5234,water,36.0 g/100 g
+potassium chloride,4873,density,1.988 g/cu cm
+potassium chloride,4873,water,35.5 g/100 g
+potassium bromide,253877,gas,1435 °C
+potassium bromide,253877,density,2.74 g/cu cm
+potassium bromide,253877,water,67.8 g/100 g
+sodium fluoride,5235,gas,1704 °C
+sodium fluoride,5235,density,2.78
+sodium fluoride,5235,water,4.0 g/100 ml
+calcium fluoride,84512,gas,2500 °C
+calcium fluoride,84512,density,3.18
+calcium fluoride,84512,water,0.0017 g/100 g
+magnesium oxide,14792,gas,"3,600 °C"
+magnesium oxide,14792,density,3.6 g/cu cm
+magnesium oxide,14792,water,86 mg/L at 30 °C
+silver chloride,24561,melts,455 °C
+silver chloride,24561,gas,1547 °C
+silver chloride,24561,density,5.56
+ammonium chloride,25517,gas,338 °C (sublimes)
+ammonium chloride,25517,density,1.519 g/cu cm
+ammonium chloride,25517,water,39.5 g/100 g
+mercury,23931,melts,-38.87 °C
+mercury,23931,gas,356.73 °C
+mercury,23931,density,13.534 @ 25 °C
+mercury,23931,water,Solubility in water: none
+gallium,5360835,melts,29.78 °C
+gallium,5360835,gas,Approx 2400 °C
+gallium,5360835,density,5.9037 @ 29.65 °C (solid)
+sodium,5360545,melts,97.82 °C
+sodium,5360545,gas,881.4 °C
+sodium,5360545,density,0.968 g/cu cm
+sodium,5360545,water,Solubility in water: reaction
+aluminium,5359268,melts,660 °C
+aluminium,5359268,gas,2327 °C
+aluminium,5359268,density,2.70
+aluminium,5359268,water,Insoluble in water.
+copper,23978,melts,1083 °C
+copper,23978,gas,2595 °C
+copper,23978,density,8.94
+copper,23978,water,Solubility in water: none
+iron,23925,melts,"1,538 °C"
+iron,23925,gas,"2,861 °C"
+iron,23925,density,7.87 g/cu cm
+tungsten,23964,melts,3410 °C
+tungsten,23964,gas,5900 °C @ 760 mm Hg
+tungsten,23964,density,19.3 g/cm³
+tungsten,23964,water,Solubility in water: none
+graphite,5462310,gas,Sublimes at 3642 °C
+graphite,5462310,water,Solubility in water: none
+silicon,5461123,melts,1410 °C
+silicon,5461123,gas,3265 °C
+silicon,5461123,density,2.33 g/cu cm
+silicon,5461123,water,practically insoluble in water
+quartz,24261,melts,1710 °C
+quartz,24261,gas,2230 °C
+quartz,24261,density,2.648 /alpha-Quartz/
+quartz,24261,water,Solubility in water: none
+silicon carbide,9863,gas,2600 °C
+silicon carbide,9863,density,3.23
+silicon carbide,9863,water,Solubility in water: none
+potassium iodide,4875,melts,681 °C
+potassium iodide,4875,gas,1323 °C
+potassium iodide,4875,density,3.12 g/cu cm
+potassium iodide,4875,water,148 g/100 g
+urea,1176,melts,132.70 °C
+urea,1176,gas,Decomposes
+urea,1176,density,1.3230 @ 20 °C
+urea,1176,water,5.45X10+5 mg/l
+germanium,6326954,melts,937.2 °C
+germanium,6326954,gas,2700 °C
+germanium,6326954,density,5.323 @ 25 °C
+germanium,6326954,water,INSOL IN WATER
+aluminium oxide,9989226,melts,2054 °C
+aluminium oxide,9989226,gas,3000 °C
+aluminium oxide,9989226,density,3.97 g/cm³
+aluminium oxide,9989226,water,Solubility in water: none
+mercury(II) chloride,24085,melts,277 °C
+mercury(II) chloride,24085,gas,302 °C
+mercury(II) chloride,24085,density,5.6 @ 20 °C
+mercury(II) chloride,24085,water,6.9 g/100 cc water
+tin,5352426,melts,231.9 °C
+tin,5352426,gas,2507 °C
+tin,5352426,density,7.265 (white)
+tin,5352426,water,Solubility in water: none
+boron,5462311,melts,"2,075 °C"
+boron,5462311,gas,"4,000 °C"
+boron,5462311,density,2.35 g/cu cm
+boron,5462311,water,Insoluble in water
+zinc chloride,5727,melts,Approximately 290 °C
+zinc chloride,5727,gas,732 °C
+zinc chloride,5727,density,2.907 at 25 °C
+zinc chloride,5727,water,432 g/100 g
+naphthalene,931,melts,80.2 °C
+naphthalene,931,gas,217.9 deg  C
+naphthalene,931,density,1.162 at 20 °C
+naphthalene,931,water,31 mg/L
+lithium fluoride,224478,melts,848.2 °C
+lithium fluoride,224478,gas,1673 °C
+lithium fluoride,224478,density,2.640 g/cu cm
+lithium fluoride,224478,water,0.134 g/100 g

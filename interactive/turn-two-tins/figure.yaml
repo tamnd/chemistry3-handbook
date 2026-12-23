@@ -1,0 +1,51 @@
+# I1, chapter 8. White tin and grey tin to turn, at one scale: all atoms within 500 pm of the dark one. The edges of the cells are white
+# tin a = 583.1 and c = 318.2 pm (refs/swanson1953.yaml), grey tin a = 648.9 pm (refs/swanson1953a.yaml).
+# The still picture is figs/I1/i1-08-tin.py, two-tins.
+uses: space
+inputs:
+  - key: solid
+    label: {en: "Solid: 0 white tin, 1 grey tin", vi: "Chất rắn: 0 thiếc trắng, 1 thiếc xám"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 24
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 14
+readout:
+  - key: near
+    label: {en: "Nearest neighbours of the dark atom", vi: "Số nguyên tử gần nguyên tử sẫm màu nhất"}
+    digits: 0
+  - key: d
+    label: {en: "Distance to them", vi: "Khoảng cách tới chúng"}
+    unit: "pm"
+    digits: 0
+  - key: count
+    label: {en: "Atoms within 500 pm, with the dark one", vi: "Số nguyên tử trong phạm vi 500 pm, kể cả nguyên tử sẫm màu"}
+    digits: 0
+  - key: rho
+    label: {en: "Density", vi: "Khối lượng riêng"}
+    unit: "g/cm³"
+    digits: 2
+say:
+  white:
+    en: "White tin: four neighbours, and two more almost as near, on the thin sticks at 318 pm. The atoms fill the space well."
+    vi: "Thiếc trắng: bốn nguyên tử lân cận, và thêm hai nguyên tử gần như thế, trên các thanh mảnh ở 318 pm. Các nguyên tử lấp không gian khá kín."
+  grey:
+    en: "Grey tin: four neighbours, nearer than in white tin, at the corners of a tetrahedron. Between them there is empty space."
+    vi: "Thiếc xám: bốn nguyên tử lân cận, gần hơn so với thiếc trắng, ở các đỉnh của một tứ diện. Giữa chúng là khoảng trống."
+# From a second program (Python). By hand for grey tin: 8 x 118.71 g in 6.02214e23 cells of 6.489^3 = 273.2 cubic angstroms is 5.77 g/cm3.
+checks:
+  - in: {solid: 0, turn: 24, tilt: 14}
+    out: {near: 4, d: 302.2078837489188, count: 23, rho: 7.288029733245613, say: white}
+  - in: {solid: 1, turn: 24, tilt: 14}
+    out: {near: 4, d: 280.9819422578611, count: 17, rho: 5.7715580365841515, say: grey}

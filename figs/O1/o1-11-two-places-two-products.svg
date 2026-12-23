@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure o1-11-two-places-two-products from figs/O1/o1-11-two-places-two-products.py, function products; fig:cjg-two-products -->
-<metadata id="m3-figure">{"name": "o1-11-two-places-two-products", "source": "figs/O1/o1-11-two-places-two-products.py", "function": "products", "labels": ["fig:cjg-two-products"], "sha256": "b95775e05231c126b222373b5edff45ceaba1f02bc423a806e981411d976ebc8", "kind": "mechanism", "alt": "Two rows. Above, bromide gives its pair to the second carbon, beside the new hydrogen: 3-bromobut-1-ene, 1,2-addition. Below, it gives the pair to the fourth carbon: (E)-1-bromobut-2-ene, 1,4-addition."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-two-places-two-products", "source": "figs/O1/o1-11-two-places-two-products.py", "function": "products", "labels": ["fig:cjg-two-products"], "sha256": "1d27e129bdcdda5c90067b1b27a672ab0e5daa41bc302aee01c37edad2c665dd", "kind": "mechanism", "alt": "Two rows. Above, bromide gives its pair to the second carbon, beside the new hydrogen: 3-bromobut-1-ene, 1,2-addition. Below, it gives the pair to the fourth carbon: (E)-1-bromobut-2-ene, 1,4-addition."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

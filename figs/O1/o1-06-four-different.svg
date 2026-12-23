@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="136.87pt" viewBox="0 0 377.96 136.87">
 <!-- figure o1-06-four-different from figs/O1/o1-06-four-different.py, function four; fig:mir-four-different -->
-<metadata id="m3-figure">{"name": "o1-06-four-different", "source": "figs/O1/o1-06-four-different.py", "function": "four", "labels": ["fig:mir-four-different"], "sha256": "e50498c5662cabb9435caf305de276b1d242abfea921aada8155cbd76c682502", "kind": "structure", "alt": "Two skeletons with a ring round one carbon atom. In 2-bromopropane this atom has the groups Br, H, CH3 and CH3, so two are equal. In 2-bromobutane it has Br, H, CH3 and CH2CH3, so all four are different."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-four-different", "source": "figs/O1/o1-06-four-different.py", "function": "four", "labels": ["fig:mir-four-different"], "sha256": "e5f5d82d1d401097662ab1ec3493c3fdb1708e5b4a45a7d392d3b88265193106", "kind": "structure", "alt": "Two skeletons with a ring round one carbon atom. In 2-bromopropane this atom has the groups Br, H, CH3 and CH3, so two are equal. In 2-bromobutane it has Br, H, CH3 and CH2CH3, so all four are different."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

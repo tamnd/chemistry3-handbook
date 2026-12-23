@@ -14,7 +14,7 @@ Write your prediction before you start. With four balloons, the distances betwee
 
 ::: example ex:sha-tip-distance (From a length to an angle)
 Each balloon is $L = \qty{18.0}{cm}$ long from the knot to the tip, and two tips are $t = \qty{29.0}{cm}$ apart. The two balloons and the line between the tips make a triangle with two equal sides, as in @fig:sha-tip-triangle. Cut it in half. Then half of $t$ stands across from half of the angle:
-$$ \sin\frac{\theta}{2} = \frac{t}{2L} = \frac{29.0}{36.0} = 0.806, \qquad \frac{\theta}{2} = 53.7^\circ, \qquad \theta = 107^\circ. $$
+$$ \sin\frac{\theta}{2} = \frac{t}{2L} = \frac{\qty{29.0}{}}{\qty{36.0}{}} = \qty{0.806}{}, \qquad \frac{\theta}{2} = \qty{53.7}{}^\circ, \qquad \theta = 107^\circ. $$
 How good is this? Balloons are soft, so let $t$ be wrong by 1 cm. With 30.0 cm you get 113°. One centimetre is worth about 5° here. That is enough to tell a tetrahedron from a square. It is not enough to tell ammonia from methane.
 :::
 

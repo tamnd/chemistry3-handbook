@@ -46,7 +46,7 @@ Hai phân tử của khí màu nâu $\ce{NO2}$ ghép lại thành một phân t�
 :::
 
 ::: figure fig:hea-problem-three-ladders {fig=p2-03-problem-three-ladders width=1}
-Cho @exr:hea-three-ladders. Ba chiếc thang cho cùng một phản ứng, tính bằng kJ/mol. Cả ba vẽ cùng một tỉ lệ.
+Dùng cho @exr:hea-three-ladders. Ba chiếc thang cho cùng một phản ứng, tính bằng kJ/mol. Cả ba vẽ cùng một tỉ lệ.
 :::
 
 ::: exercise exr:hea-peroxide-two-routes {level=1 kind=computation}
@@ -71,13 +71,13 @@ Túi giữ ấm tay là một túi vải đựng bột sắt. Không khí đi qu
 :::
 
 ::: figure fig:hea-problem-hand-warmer {fig=p2-03-problem-hand-warmer width=0.8}
-Cho @exr:hea-hand-warmer. Công suất của một túi giữ ấm tay trong tám giờ. Đường này là tự nghĩ ra, gồm các đoạn thẳng để bạn tính được diện tích.
+Dùng cho @exr:hea-hand-warmer. Công suất của một túi giữ ấm tay trong tám giờ. Đường này do chúng tôi đặt ra, gồm các đoạn thẳng để bạn tính được diện tích.
 :::
 
 ## Hai ý cùng một lúc
 
 ::: exercise exr:hea-correct-a-cup {level=2 kind=computation}
-@fig:hea-problem-cold-cup có các số đọc nhiệt kế của một chiếc cốc trong đó 10,0 g potassium nitrate (kali nitrat), $\ce{KNO3}$, tan ra. Muối và nước nặng tổng cộng 100 g, và cốc là chiếc cốc của @sec:hea-leak, nên $C_p$ là 433 J/K. Các số đọc là:
+@fig:hea-problem-cold-cup có các số chỉ của nhiệt kế trong một chiếc cốc, ở đó 10,0 g potassium nitrate (kali nitrat), $\ce{KNO3}$, tan ra. Muối và nước nặng tổng cộng 100 g, và cốc là chiếc cốc của @sec:hea-leak, nên $C_p$ là 433 J/K. Các số đo là:
 
 | Thời gian, s | 0 | 30 | 60 | 90 | 120 | 150 | 180 | 210 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
@@ -87,13 +87,13 @@ Cho @exr:hea-hand-warmer. Công suất của một túi giữ ấm tay trong tá
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | °C | 15,0 | 15,1 | 15,3 | 15,3 | 15,5 | 15,5 | 15,6 |
 
-1. Tìm $\Delta H$ từ số đọc thấp nhất. Khối lượng mol là 101,10 g/mol.
-2. Bây giờ kéo đường thẳng ngược về, dùng các số đọc từ 150 s trở đi, và tìm lại $\Delta H$.
+1. Tìm $\Delta H$ từ số đo thấp nhất. Khối lượng mol là 101,10 g/mol.
+2. Bây giờ kéo đường thẳng ngược về, dùng các số đo từ 150 s trở đi, và tìm lại $\Delta H$.
 3. Bảng có $+34{,}89$ kJ/mol. Con số nào của bạn gần hơn, và vì sao con số thứ nhất nhất định phải quá nhỏ?
 :::
 
 ::: figure fig:hea-problem-cold-cup {fig=p2-03-problem-cold-cup width=1}
-Cho @exr:hea-correct-a-cup. Nhiệt độ trong một chiếc cốc có muối đang tan. **Mô phỏng**, với độ tản mát 0,05 K, và đọc đến 0,1 K.
+Dùng cho @exr:hea-correct-a-cup. Nhiệt độ trong một chiếc cốc có muối đang tan. **Mô phỏng**, với độ phân tán 0,05 K, và đọc đến 0,1 K.
 :::
 
 ::: exercise exr:hea-hess-honest {level=2 kind=data}
@@ -124,7 +124,7 @@ Bao nhiêu nhiệt đi ra khi copper sulfate trắng nhận nước và hoá xan
 :::
 
 ::: figure fig:hea-problem-copper-cups {fig=p2-03-problem-copper-cups width=1}
-Cho @exr:hea-dry-copper-sulfate. Bên trái là bột trắng, bên phải là tinh thể xanh, mỗi thứ vẽ trước và sau. Các số đọc là tự nghĩ ra, gần với điều mà bảng tiên đoán.
+Dùng cho @exr:hea-dry-copper-sulfate. Bên trái là bột trắng, bên phải là tinh thể xanh, mỗi thứ vẽ trước và sau. Các số liệu do chúng tôi đặt ra, gần với điều mà bảng tiên đoán.
 :::
 
 ::: exercise exr:hea-candle-match {level=2 kind=estimation}
@@ -150,7 +150,7 @@ Một tờ quảng cáo viết: "Lò đun nước sưởi bằng gas của chún
 :::
 
 ::: figure fig:hea-problem-carbon-monoxide {fig=p2-03-problem-carbon-monoxide width=1}
-Cho @exr:hea-strong-and-burns. Khí trong một chiếc hộp kín, trước và sau tia lửa điện. Màu đen là carbon, màu đỏ là oxygen.
+Dùng cho @exr:hea-strong-and-burns. Khí trong một chiếc hộp kín, trước và sau tia lửa điện. Màu đen là carbon, màu đỏ là oxygen.
 :::
 
 ::: exercise exr:hea-real-cold-pack {level=2 kind=data}
@@ -163,7 +163,7 @@ Con số 25,69 kJ/mol của túi lạnh là dành cho một dung dịch có nhi�
 :::
 
 ::: figure fig:hea-problem-strong-pack {fig=p2-03-problem-strong-pack width=0.8}
-Cho @exr:hea-real-cold-pack. Nhiệt mà ammonium nitrate nhận vào, theo lượng nước mà nó có. Tính từ các enthalpy tạo thành trong [@wagman1968, page 68].
+Dùng cho @exr:hea-real-cold-pack. Nhiệt mà ammonium nitrate nhận vào, theo lượng nước mà nó có. Tính từ các enthalpy tạo thành trong [@wagman1968, page 68].
 :::
 
 ::: exercise exr:hea-new-row {level=2 kind=data}
@@ -190,14 +190,14 @@ Gọi $\theta$ là phần nhiệt độ của cốc cao hơn nhiệt độ phòn
 :::
 
 ::: figure fig:hea-problem-slow-cup {fig=p2-03-problem-slow-cup width=0.85}
-Cho @exr:hea-slow-reaction. Phần nhiệt độ cao hơn căn phòng, trong một chiếc cốc có phản ứng chậm và rò nhiều, tính từ công thức ở phần 2. Chỗ rò được vẽ lớn hơn nhiều so với cốc của ta.
+Dùng cho @exr:hea-slow-reaction. Phần nhiệt độ cao hơn căn phòng, trong một chiếc cốc có phản ứng chậm và rò nhiều, tính từ công thức ở phần 2. Chỗ rò được vẽ lớn hơn nhiều so với cốc của ta.
 :::
 
 ::: exercise exr:hea-how-good-a-lid {level=3 kind=computation}
 Với một cái nắp tốt hơn, bạn có khỏi phải kẻ đường thẳng không? Hãy dùng công thức của @exr:hea-slow-reaction và đặt $x = \lambda/k$.
 
 1. Chứng tỏ rằng nhiệt độ cao nhất là $\theta_\mathrm{max} = \theta_0\,x^{x/(1-x)}$. Cốc peroxide đạt đến đó lúc nào, và lúc ấy nó cho thấy bao nhiêu phần của $\theta_0$?
-2. Bạn muốn số đọc cao nhất đúng đến 1 phần trăm. $x$ được phép lớn đến đâu? Bạn sẽ phải thử vài giá trị bằng máy tính bỏ túi.
+2. Bạn muốn số đo cao nhất đúng đến 1 phần trăm. $x$ được phép lớn đến đâu? Bạn sẽ phải thử vài giá trị bằng máy tính bỏ túi.
 3. Cái nắp phải tốt hơn bao nhiêu lần? Còn một cách thứ hai để đạt cùng $x$ ấy, chỉ tốn vài nghìn đồng. Đó là cách nào?
 :::
 
@@ -214,10 +214,10 @@ Một ngọn lửa có thể nóng đến đâu? Giả sử toàn bộ nhiệt c
 ::: exercise exr:hea-rossini-joule {level=3 kind=data}
 Những sai lầm nào thì lặp lại một trăm lần cũng không tìm ra? Trong @lab:hea-rossini, ngọn lửa thì trung thực còn đơn vị jun thì không. Rossini làm ấm cùng một thùng nước, một lần bằng dây đốt điện và một lần bằng ngọn lửa. Trong một lần đo với dây đốt điện, dòng điện là 0,969952 A, hiệu điện thế 57,6717 V và thời gian 780,000 s, và nhiệt độ tăng 2,77626 K.
 
-1. Lần chạy này cho nhiệt dung bao nhiêu?
+1. Lần đo này cho nhiệt dung bao nhiêu?
 2. Hãy viết nhiệt của ngọn lửa theo năng lượng $E$ của dây đốt điện và hai độ tăng $\Delta T_1$ (dây đốt điện) và $\Delta T_2$ (ngọn lửa). Nhiệt kế chỉ 1,001 kelvin cho mỗi kelvin thật. Sai số của nhiệt của ngọn lửa lớn bao nhiêu? Ông còn không cần biết đại lượng nào khác nữa?
 3. Vôn lấy từ một pin chuẩn, còn ampe là vôn chia cho một điện trở chuẩn. Vậy $E$ đi theo (vôn)² chia ôm. Các vật chuẩn của cơ quan ấy có 1,00033 vôn của chúng ta và 1,000495 ôm của chúng ta [@nbs1947]. Đơn vị jun của năm 1931 bằng bao nhiêu jun của chúng ta?
 4. Rossini lấy 1,0004 cho con số này. Với 285 775 J/mol, phần chênh ấy làm lệch bao nhiêu jun trong một mol nước? Nếu một mình pin chuẩn phải giải thích tất cả, nó phải sai bao nhiêu?
-5. Độ tản mát của Loạt I là $s = 55$ J/mol. Bao nhiêu lần đo sẽ đưa sai số chuẩn xuống 5 J/mol? Chúng có cho thấy sai lầm ở phần 4 không?
+5. Độ phân tán của Loạt I là $s = 55$ J/mol. Bao nhiêu lần đo sẽ đưa sai số chuẩn xuống 5 J/mol? Chúng có cho thấy sai lầm ở phần 4 không?
 6. Đây là ba sai lầm nữa. Chiếc cân chỉ thừa 0,01 phần trăm. Tia lửa điện lần nào cũng cho nhiều hơn ông nghĩ 1 J. Que khuấy có ngày chạy nhanh hơn một chút. Hai sai lầm đầu lớn bao nhiêu, tính bằng J/mol, nếu một lần đo tạo ra 0,1587 mol nước? Phép lặp cho thấy sai lầm nào trong ba?
 :::
