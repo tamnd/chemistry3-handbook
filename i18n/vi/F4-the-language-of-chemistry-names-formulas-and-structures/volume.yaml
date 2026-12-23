@@ -1,0 +1,33 @@
+code: F4
+title: "Ngôn ngữ của hoá học: tên gọi, công thức và cấu tạo"
+description: >-
+  Một thứ bột trắng có cả chục cái tên, và một cái tên có thể giấu hai chất khác nhau. Tập này dạy ngôn ngữ mà các nhà hoá học dùng để không ai lấy nhầm chai: kí hiệu, công thức, hình vẽ, tên hệ thống, và những dòng chữ ngắn mà máy tính đọc được. Bạn bắt đầu với những tấm nhãn trong bếp nhà mình. Đến cuối sách, bạn cầm một trong bốn thứ là tên, công thức, hình vẽ hoặc dòng chữ, và viết ra ba thứ còn lại, cho sáu mươi chất, từ muối nở đến caffeine và cisplatin.
+slug: the-language-of-chemistry-names-formulas-and-structures
+level: undergraduate
+year: 1
+budget: 780
+prerequisites: [S21]
+math3: []
+phys3: []
+cas: [20, 21, 78]
+units: SI
+lean_lib: F4
+status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
+chapters:
+  - 01-why-names-fail
+  - 02-symbols-and-formulas
+  - 03-ions-and-salts
+  - 04-complexes
+  - 05-skeletons
+  - 06-drawing-in-depth
+  - 07-arrows
+  - 08-chains-and-branches
+  - 09-groups
+  - 10-rings-and-trivial-names
+  - 11-left-and-right
+  - 12-lines-for-computers
+  - 13-names-in-the-world
+source: content/F4-the-language-of-chemistry-names-formulas-and-structures/volume.yaml
+source_hash: a491938c
+translator: agent:vi-2026-12
+reviewed_by: ""

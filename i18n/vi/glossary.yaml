@@ -415,6 +415,41 @@ entries:
     home: F1
     source: GDPT 2018
     note: the word of school geometry; the handbook uses it for the angle between two planes of bonds too
+  - en: eigenvalue
+    vi: giá trị riêng
+    home: F1
+    source: choice of this project
+    note: "the number that belongs to a direction a matrix keeps. No textbook was opened for this term yet"
+  - en: eigenvector
+    vi: vectơ riêng
+    home: F1
+    source: choice of this project
+    note: "the text of F1 also says mũi tên giữ nguyên hướng. No textbook was opened for this term yet"
+  - en: determinant
+    vi: định thức
+    home: F1
+    source: choice of this project
+    note: "the word that stands in Slater determinant too. No textbook was opened for this term yet"
+  - en: symmetric stretch
+    vi: dao động kéo dãn đối xứng
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: antisymmetric stretch
+    vi: dao động kéo dãn phản đối xứng
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: bending vibration
+    vi: dao động uốn
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: coupling
+    vi: sự ghép
+    home: F1
+    source: choice of this project
+    note: "of two pendulums, of two motions or of two orbitals. No textbook was opened for this term yet"
   - en: vector product
     vi: tích có hướng
     home: F1
@@ -531,7 +566,7 @@ entries:
     vi: câu cảnh báo nguy cơ
     home: F2
     source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
-    note: "the text says câu cảnh báo for short. The sentences H200 to H420 are those of the circular, with the spelling of this project"
+    note: "the text says câu cảnh báo for short. The sentences H200 to H420 are those of the circular, with the spelling of this project. H272 and H304 are fuller than in the circular, and the notes of F2 Chapter 2 say why"
   - en: precautionary statement
     vi: câu phòng ngừa
     home: F2
@@ -557,6 +592,36 @@ entries:
     home: F2
     source: choice of this project
     note: "an acid as it is sold for a laboratory. No textbook was opened for this term yet"
+  - en: personal protective equipment
+    vi: phương tiện bảo vệ cá nhân
+    home: F2
+    source: choice of this project
+    note: "the text says đồ bảo hộ for short. Safety glasses are kính bảo hộ gọng, goggles are kính bảo hộ kín. No textbook was opened for this term yet"
+  - en: breakthrough time
+    vi: thời gian thấm qua
+    home: F2
+    source: choice of this project
+    note: "of a glove; permeation is sự thấm. No textbook was opened for this term yet"
+  - en: fume hood
+    vi: tủ hút
+    home: F2
+    source: choice of this project
+    note: "its sash is cửa kính, its baffle is vách chắn, its opening is cửa tủ. No textbook was opened for this term yet"
+  - en: face speed
+    vi: tốc độ khí ở cửa tủ
+    home: F2
+    source: choice of this project
+    note: "the mean speed of the air in the opening of a hood. No textbook was opened for this term yet"
+  - en: air change
+    vi: lần thay khí
+    home: F2
+    source: choice of this project
+    note: "once the volume of a room, in fresh air. No textbook was opened for this term yet"
+  - en: hierarchy of controls
+    vi: thứ bậc các biện pháp kiểm soát
+    home: F2
+    source: choice of this project
+    note: "the text says cái thang, and bậc for one step. No textbook was opened for this term yet"
   # F3 Measurement and Statistics for Chemists
   - en: measurand
     vi: đại lượng đo
@@ -2447,6 +2512,11 @@ entries:
     note: "No textbook was opened for this term yet"
   - en: sampling error
     vi: sai số lấy mẫu
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: sampling constant
+    vi: hằng số lấy mẫu
     home: A1
     source: choice of this project
     note: "No textbook was opened for this term yet"

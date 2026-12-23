@@ -67,7 +67,7 @@ The dark corner is one tenth of the field. Three samples from it have a mean of 
 
 The tempting way is the mean of the nine samples: $(3 \cdot 200 + 6 \cdot 40)/9 = 93$ mg/kg. But the corner has a third of the samples and only a tenth of the ground. Give each part the weight of its ground:
 
-$$ 0.1 \cdot 200 + 0.9 \cdot 40 = 56 \text{ mg/kg.} $$
+$$ \qty{0.1}{} \cdot 200 + \qty{0.9}{} \cdot 40 = 56 \text{ mg/kg.} $$
 
 The first number would be too high by two thirds. It is a sampling error that was made at the desk, after all nine bags had come home safely.
 :::

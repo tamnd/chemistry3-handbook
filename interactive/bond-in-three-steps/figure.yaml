@@ -1,0 +1,46 @@
+# Q1, chapter 10. One electron and two protons 2 bohr apart. Step 0: the 1s function of one free atom. Step 1: the sum of two unchanged
+# functions. Step 2: the same sum with the best exponent, 1.2387. Step 3: the exact function (data/Q1/h2plus-exact). The kinetic and the
+# potential energy, with the push of the protons in the second one, are counted from the free atom with a far proton, in eV.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 3
+    step: 1
+    start: 2
+readout:
+  - key: kinetic
+    label: {en: "Kinetic energy", vi: "Động năng"}
+    unit: "eV"
+    digits: 2
+  - key: potential
+    label: {en: "Potential energy", vi: "Thế năng"}
+    unit: "eV"
+    digits: 2
+  - key: sum
+    label: {en: "Sum of both", vi: "Tổng của hai phần"}
+    unit: "eV"
+    digits: 2
+say:
+  free:
+    en: "One atom, and a proton far away. All energies are counted from here."
+    vi: "Một nguyên tử, và một proton ở xa. Mọi năng lượng được tính từ đây."
+  share:
+    en: "Share. The electron has two atoms for itself. The kinetic energy falls, and the potential energy rises."
+    vi: "Chia chung. Electron có hai nguyên tử cho riêng mình. Động năng giảm, còn thế năng tăng."
+  shrink:
+    en: "Shrink. Both functions become narrower. Now the signs are turned round: the kinetic energy is high and the potential energy low."
+    vi: "Co lại. Cả hai hàm hẹp hơn. Bây giờ dấu đảo ngược: động năng cao và thế năng thấp."
+  settle:
+    en: "Settle. The charge leans to the middle. This is the exact answer, 2.79 eV below the separate parts."
+    vi: "Ổn định. Điện tích nghiêng vào giữa. Đây là đáp số chính xác, thấp hơn các phần tách rời 2.79 eV."
+# The checks come from data/Q1/h2plus-exact.
+checks:
+  - in: {step: 0}
+    out: {kinetic: 0, potential: 0, sum: 0, say: free}
+  - in: {step: 1}
+    out: {kinetic: -3.095089803, potential: 1.631892888, sum: -1.463196915, say: share}
+  - in: {step: 2}
+    out: {kinetic: 2.370821022, potential: -4.724768962, sum: -2.35394794, say: shrink}
+  - in: {step: 3}
+    out: {kinetic: 2.777146707, potential: -5.569965812, sum: -2.792819105, say: settle}
