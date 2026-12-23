@@ -1,0 +1,11 @@
+title: Cân và đong
+budget: 48
+concepts: [tare, weighing-by-difference, meniscus, parallax, to-contain-to-deliver, buoyancy-correction]
+figures: [f2-04-ten-pours, f2-04-ten-marks-on-a-line, f2-04-balance-with-doors, f2-04-what-moves-the-pan, f2-04-warm-flask-reads-light, f2-04-drift-and-spread, f2-04-tare-and-net, f2-04-check-three-displays, f2-04-honey-by-difference, f2-04-boat-left-over, f2-04-bottle-twice, f2-04-share-of-the-step, f2-04-solid-that-drinks-air, f2-04-spoon-and-tap, f2-04-water-climbs-glass, f2-04-lowest-point, f2-04-card-behind, f2-04-eye-and-meniscus, f2-04-ring-as-an-ellipse, f2-04-tenth-of-a-division, f2-04-dark-liquids, f2-04-read-these-six, f2-04-five-tools, f2-04-one-millimetre, f2-04-tool-and-share, f2-04-in-and-out, f2-04-filler-never-the-mouth, f2-04-pipette-in-five, f2-04-last-drop, f2-04-syringe-for-a-millilitre, f2-04-burette-parts, f2-04-two-readings, f2-04-bubble-in-the-tip, f2-04-two-hands, f2-04-half-a-drop, f2-04-water-on-the-pan, f2-04-density-of-water, f2-04-air-pushes-too, f2-04-three-views-water, f2-04-three-suspects, f2-04-problem-four-scales, f2-04-problem-eye-below, f2-04-problem-which-tool, f2-04-summary-choose-a-tool, f2-04-lab-scales-one, f2-04-lab-scales-two, f2-04-lab-two-readers, f2-04-lab-flask-marks, f2-04-lab-ten-pours-setup, f2-04-lab-ten-pours-result]
+sims: [pour]
+data: [flask-tolerances]
+sources: [cgpm1901, cgpm1964, hughes1959, lembeck1974, nist2006gmp3, nist2019gmp10, poisoncontrolbattery2026, williams2024]
+source: content/F2-laboratory-practice-and-safety/04-weighing-and-volume/chapter.yaml
+source_hash: c9f1358f
+translator: agent:vi-2026-12
+reviewed_by: ""

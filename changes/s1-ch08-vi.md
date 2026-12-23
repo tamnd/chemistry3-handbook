@@ -1,0 +1,1 @@
+- Added: Chapter 8 of S1, "Squash, Bend, Twist, Stretch", in Vietnamese, with the Vietnamese labels of 17 figures.

@@ -1,0 +1,49 @@
+# A2, chapter 7. A mixture of a substance with one CH3 group (3 protons) and one with three equal CH3 groups (9 protons). The places are invented.
+# The still picture is figs/A2/a2-07-mixture.py.
+inputs:
+  - key: first
+    label: {en: "Molecules with 3 protons", vi: "Số phân tử có 3 proton"}
+    min: 1
+    max: 12
+    step: 1
+    start: 10
+  - key: second
+    label: {en: "Molecules with 9 protons", vi: "Số phân tử có 9 proton"}
+    min: 1
+    max: 12
+    step: 1
+    start: 5
+readout:
+  - key: one
+    label: {en: "Area of the first", vi: "Diện tích của chất thứ nhất"}
+    digits: 0
+  - key: two
+    label: {en: "Area of the second", vi: "Diện tích của chất thứ hai"}
+    digits: 0
+  - key: share
+    label: {en: "Share of the first, by molecules", vi: "Phần của chất thứ nhất, tính theo số phân tử"}
+    unit: "%"
+    digits: 1
+say:
+  equal:
+    en: "Equal areas. Yet there are three molecules of the first for each one of the second."
+    vi: "Hai diện tích bằng nhau. Thế mà cứ ba phân tử chất thứ nhất mới có một phân tử chất thứ hai."
+  first:
+    en: "The first has the larger area, and it has more than three times as many molecules."
+    vi: "Chất thứ nhất có diện tích lớn hơn, và số phân tử của nó nhiều hơn gấp ba."
+  trap:
+    en: "The trap: the second has the larger area, and the first has more molecules."
+    vi: "Cái bẫy: chất thứ hai có diện tích lớn hơn, nhưng chất thứ nhất có nhiều phân tử hơn."
+  second:
+    en: "The second has the larger area, and there are at least as many molecules of it."
+    vi: "Chất thứ hai có diện tích lớn hơn, và số phân tử của nó cũng không ít hơn."
+# By hand: 3 x 10 = 30, 9 x 5 = 45, 10/15 = 66.67 %.
+checks:
+  - in: {first: 10, second: 5}
+    out: {one: 30, two: 45, share: 66.666666667, say: trap}
+  - in: {first: 9, second: 3}
+    out: {one: 27, two: 27, share: 75, say: equal}
+  - in: {first: 12, second: 1}
+    out: {one: 36, two: 9, share: 92.307692308, say: first}
+  - in: {first: 5, second: 5}
+    out: {one: 15, two: 45, share: 50, say: second}

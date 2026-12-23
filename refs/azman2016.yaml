@@ -1,0 +1,16 @@
+key: azman2016
+type: article
+authors:
+  - "Adam M. Azman"
+  - "John J. Esteb"
+title: "A Coin-Flipping Analogy and Web App for Teaching Spin-Spin Splitting in 1H NMR Spectroscopy"
+journal: "Journal of Chemical Education"
+volume: "93"
+number: "8"
+year: 2016
+pages: "1478-1482"
+doi: "10.1021/acs.jchemed.6b00133"
+open: false
+note: "Only the abstract was read."
+uses:
+  A2/08: "A class with coins and a web page against a class with a usual lecture: equally good with whole spectra, better on where the splitting comes from. The abstract only."

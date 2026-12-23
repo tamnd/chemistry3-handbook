@@ -360,6 +360,7 @@
 - id: tare
   term:
     en: tare
+    vi: bì
   forms:
     en: [tares, tared]
   home: F2/04-weighing-and-volume/01-a-balance-and-its-air
@@ -367,11 +368,13 @@
 - id: weighing-by-difference
   term:
     en: weighing by difference
+    vi: cân lấy hiệu
   home: F2/04-weighing-and-volume/02-by-difference
   prerequisites: [tare]
 - id: meniscus
   term:
     en: meniscus
+    vi: mặt khum
   forms:
     en: [menisci]
   home: F2/04-weighing-and-volume/03-the-curve-of-the-water
@@ -379,11 +382,13 @@
 - id: parallax
   term:
     en: parallax
+    vi: thị sai
   home: F2/04-weighing-and-volume/03-the-curve-of-the-water
   prerequisites: [meniscus]
 - id: to-contain-to-deliver
   term:
     en: to contain
+    vi: để chứa
   forms:
     en: [to deliver]
   home: F2/04-weighing-and-volume/04-the-tool-for-the-job
@@ -391,11 +396,13 @@
 - id: buoyancy-correction
   term:
     en: buoyancy correction
+    vi: hiệu chỉnh lực đẩy của không khí
   home: F2/04-weighing-and-volume/06-water-is-the-judge
   prerequisites: []
 - id: quantitative-transfer
   term:
     en: quantitative transfer
+    vi: chuyển định lượng
   forms:
     en: [quantitative transfers]
   home: F2/05-making-a-solution/01-weigh-dissolve-rinse-fill
@@ -436,11 +443,13 @@
 - id: reflux
   term:
     en: reflux
+    vi: hồi lưu
   home: F2/06-heat-cold-and-stirring/03-boil-and-lose-nothing
   prerequisites: [heating-bath]
 - id: heating-bath
   term:
     en: heating bath
+    vi: bể gia nhiệt
   forms:
     en: [heating baths]
   home: F2/06-heat-cold-and-stirring/01-heat-comes-from-one-side
@@ -448,11 +457,13 @@
 - id: accumulation-of-reagent
   term:
     en: accumulation
+    vi: sự tích tụ chất phản ứng
   home: F2/06-heat-cold-and-stirring/05-heat-that-comes-late
   prerequisites: []
 - id: scale-up
   term:
     en: scale-up
+    vi: tăng quy mô
   home: F2/06-heat-cold-and-stirring/05-heat-that-comes-late
   prerequisites: [accumulation-of-reagent]
 - id: recrystallization
