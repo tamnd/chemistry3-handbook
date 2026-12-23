@@ -22,7 +22,7 @@ Năm điểm nằm giữa $2{,}957 \times 10^{-3}$ và $3{,}354 \times 10^{-3}\ 
 
 Nó vung đi bao nhiêu? Đường thẳng xoay quanh điểm giữa của các điểm. Nếu $E_\mathrm{a}$ tăng 1 kJ/mol thì $\ln A$ tăng
 $$ \frac{1000}{\qty{8.314}{}} \times \qty{3.149e-3}{} = \qty{0.379}{}, $$
-và $A$ tăng theo thừa số $\mathrm{e}^{0{,}379} = 1{,}46$. Một kilojoule ở độ dốc đáng giá 46 phần trăm ở thừa số. Đó là toàn bộ bí mật của hai nhóm.
+và $A$ tăng theo thừa số $\mathrm{e}^{0{,}379} = 1{,}46$. Một kilôjun ở độ dốc đáng giá 46 phần trăm ở thừa số. Đó là toàn bộ bí mật của hai nhóm.
 
 ::: example ex:war-n2o5 (Độ dốc, thừa số và mối buộc giữa chúng)
 Năm điểm của năm 1921 cho điều gì, nếu năm logarit có trọng số bằng nhau?
@@ -31,7 +31,7 @@ Các công thức là của F3 (@eq:fit-slope, @der:fit-slope-error, @eq:fit-con
 
 - Độ dốc: $E_\mathrm{a} = 103{,}6 \pm 1{,}0$ kJ/mol. Đó là một con số tốt, 1 phần trăm.
 - Thừa số: $\ln(A\,\mathrm{s}) = 31{,}5 \pm 0{,}4$. Vậy $A$ là $\qty{4.8e13}{s^{-1}}$, nhưng thay 4,8 bằng số nào từ 3,3 đến 7,2 cũng tốt như thế.
-- Mối buộc: sai số của hai số đi cùng nhau. Con số đo điều này, hệ số tương quan, là $-0{,}999$ giữa độ dốc của đường thẳng và độ cao của nó ở mép. Nếu rào năng lượng thật cao hơn một kilojoule thì $\ln A$ thật cao hơn 0,38, gần như chắc chắn.
+- Mối buộc: sai số của hai số đi cùng nhau. Con số đo điều này, hệ số tương quan, là $-0{,}999$ giữa độ dốc của đường thẳng và độ cao của nó ở mép. Nếu rào năng lượng thật cao hơn một kilôjun thì $\ln A$ thật cao hơn 0,38, gần như chắc chắn.
 
 Mỗi dấu ± ở đây là một độ không đảm bảo đo chuẩn lấy từ năm điểm. Với ba khoảng cách tự do, một khoảng bắt được giá trị thật 95 lần trong một trăm thì rộng gấp 3,2 lần (F3, @sec:fit-n-minus-two).
 :::
@@ -84,7 +84,7 @@ Theo @eq:war-centred, $1/273{,}15 - 1/317{,}52 = 5{,}116 \times 10^{-4}\ \mathrm
 
 *Nếu bạn quên mối buộc.* Hãy coi $A$ và $E_\mathrm{a}$ là hai số độc lập, và độ không đảm bảo đo tính ra là 0,61, tức là thừa số 1,8. Vẫn những dữ liệu ấy, mà nghi ngờ nhiều gấp chín lần, từ chỗ không có gì.
 
-*Câu trả lời của năm 1921.* Các tác giả có một giá trị ở 0 °C, cho $\ce{N2O5}$ rắn: $\qty{7.9e-7}{s^{-1}}$. Nó nằm trên đường thẳng 5 phần trăm, ở hẳn bên trong dải.
+*Câu trả lời của năm 1921.* Các tác giả có một giá trị ở 0 °C, cho $\ce{N2O5}$ rắn: $\qty{7.9e-7}{s^{-1}}$. Nó cao hơn đường thẳng 5 phần trăm, ở hẳn bên trong dải.
 :::
 
 Điều này có chứng tỏ chất rắn phản ứng giống như chất khí không? Không. Nó nói rằng năm điểm trong chất khí không phân biệt được hai thứ ấy. Một dải là một công cụ hay, vì nó cũng cho bạn biết khi nào bạn *không* được phép ngạc nhiên.

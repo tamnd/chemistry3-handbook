@@ -14,7 +14,7 @@ Hai que phát sáng, một đường thẳng, và bốn câu hỏi đặt cho n�
 
 - *Vì sao ấm thì nhanh.* Mười độ làm các lần gặp nhiều lên 1,7 phần trăm. Chúng có thể làm phần các lần gặp đủ mạnh tăng gấp đôi. Tác dụng thứ hai mới là lí do (@sec:what-arrhenius-saw).
 - *Mười độ.* "Nhanh gấp đôi" là đúng với 53 kJ/mol ở gần 25 °C. Thừa số lớn lên theo độ dốc và nhỏ đi ở nhiệt độ cao hơn (@ex:war-ten-degrees).
-- *Độ dốc và thừa số.* Chúng đến từ cùng những điểm, và sai số của chúng đi cùng nhau. Thêm một kilojoule ở độ dốc thì thừa số lớn gấp khoảng 1,5 lần. Hãy cho hằng số ở điểm giữa, và mối buộc biến mất (@der:war-centred-line).
+- *Độ dốc và thừa số.* Chúng đến từ cùng những điểm, và sai số của chúng đi cùng nhau. Thêm một kilôjun ở độ dốc thì thừa số lớn gấp khoảng 1,5 lần. Hãy cho hằng số ở điểm giữa, và mối buộc biến mất (@der:war-centred-line).
 - *Dự báo.* Dải nói đường thẳng chắc chắn đến đâu, chừng nào định luật còn tiếp tục. Nó không báo trước được cho bạn chỗ định luật chấm dứt.
 - *Ý nghĩa.* Năng lượng hoạt hoá là năng lượng trung bình của các phân tử có phản ứng, trừ đi trung bình của tất cả (@law:war-tolman). Nó thuộc về một mẫu chất và một nhiệt độ. Nó không phải là năng lượng của một phân tử, và nó không đúng bằng độ cao của một ngọn đồi.
 - *Những chỗ cong.* Song song thì cong lên, nối tiếp nhau thì cong xuống. Một chất xúc tác chết dần làm đường ấy quay đầu. Các hằng số nhân với nhau còn các độ dốc cộng lại, và tổng có thể nhỏ hơn 0 (@sec:war-read-a-bend).
