@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure a2-06-kinds-in-space from figs/A2/a2-06-kinds-in-space.py, function space; fig:cnm-space -->
-<metadata id="m3-figure">{"name": "a2-06-kinds-in-space", "source": "figs/A2/a2-06-kinds-in-space.py", "function": "space", "labels": ["fig:cnm-space"], "sha256": "e9b8d9519cd0fc0655bc51e6dc033f133cb60c7e7dcabc45349bb3a1da83718e", "kind": "molecule-3d", "alt": "The three dimethylbenzenes as balls and sticks, seen a little from the side. The balls of carbon have a letter for their kind: a to d in the 1,2 one, a to e in the 1,3 one, a to c in the 1,4 one."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-kinds-in-space", "source": "figs/A2/a2-06-kinds-in-space.py", "function": "space", "labels": ["fig:cnm-space"], "sha256": "a3bab53a5d84ae3907ce3e9017f289099a78fe88acd743a9ad23938c1568a57c", "kind": "molecule-3d", "alt": "The three dimethylbenzenes as balls and sticks, seen a little from the side. The balls of carbon have a letter for their kind: a to d in the 1,2 one, a to e in the 1,3 one, a to c in the 1,4 one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

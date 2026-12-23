@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure a2-06-check-count-lines from figs/A2/a2-06-check-count-lines.py, function check_count; fig:cnm-check-count -->
-<metadata id="m3-figure">{"name": "a2-06-check-count-lines", "source": "figs/A2/a2-06-check-count-lines.py", "function": "check_count", "labels": ["fig:cnm-check-count"], "sha256": "759a9981cdf0bd377cbeb9c90fd95b3e97398e296856a852bd35f34096193ce0", "kind": "structure", "alt": "Six molecules with their names: propan-2-ol, cyclohexanone, methoxybenzene, ethylbenzene, camphor and naphthalene."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-check-count-lines", "source": "figs/A2/a2-06-check-count-lines.py", "function": "check_count", "labels": ["fig:cnm-check-count"], "sha256": "497e6b781f59e979a3d077f819c07dedc6bac897cc1e7f7c16322ea3a86e8a40", "kind": "structure", "alt": "Six molecules with their names: propan-2-ol, cyclohexanone, methoxybenzene, ethylbenzene, camphor and naphthalene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

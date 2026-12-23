@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure a2-06-count-builder from figs/A2/a2-06-count-builder.py, function builder; fig:cnm-count-builder -->
-<metadata id="m3-figure">{"name": "a2-06-count-builder", "source": "figs/A2/a2-06-count-builder.py", "function": "builder", "labels": ["fig:cnm-count-builder"], "sha256": "7eb6d311ed379e8b20d80fc0500322e5c83c20863067d59571c5a1ae8ebd5076", "kind": "structure", "alt": "Four benzene rings in a row with arrows between them. No group: all six ring atoms have the letter a. One group R: four letters. Two groups side by side: three letters. Three groups side by side: four letters."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-count-builder", "source": "figs/A2/a2-06-count-builder.py", "function": "builder", "labels": ["fig:cnm-count-builder"], "sha256": "85dcf9ee076e88b279f09121b83a6d57fbdd95f3356ada6915f7609eda28bad9", "kind": "structure", "alt": "Four benzene rings in a row with arrows between them. No group: all six ring atoms have the letter a. One group R: four letters. Two groups side by side: three letters. Three groups side by side: four letters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

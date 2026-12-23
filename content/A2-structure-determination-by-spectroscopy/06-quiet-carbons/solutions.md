@@ -99,7 +99,7 @@ Pentan-3-ol and 2,2-dimethylpropan-1-ol are struck out by the count. After the s
 :::
 
 ::: solution exr:cnm-strike-out
-1. Pentan-1-ol 5, pentan-2-ol 5, pentan-3-ol 3, 2-methylbutan-1-ol 5, 3-methylbutan-1-ol 4, 2-methylbutan-2-ol 4, 2,2-dimethylpropan-1-ol 3. For 3-methylbutan-2-ol you probably wrote 4. Its measured list has five lines, 72.69, 35.08, 19.93, 18.15 and 18.06 [@pubchem3methyl2butanol2026]. The two $\ce{CH3}$ on the $\ce{CH}$ are not equivalent, and Chapter 12 has the reason.
+1. Pentan-1-ol 5, pentan-2-ol 5, pentan-3-ol 3, 2-methylbutan-1-ol 5, 3-methylbutan-1-ol 4, 2-methylbutan-2-ol 4, 2,2-dimethylpropan-1-ol 3. The measured lists of the three with 5 have five lines each [@pubchem1pentanol2026; @pubchem2pentanol2026; @pubchem2methyl1butanol2026]. For 3-methylbutan-2-ol you probably wrote 4. Its measured list has five lines, 72.69, 35.08, 19.93, 18.15 and 18.06 [@pubchem3methyl2butanol2026]. The two $\ce{CH3}$ on the $\ce{CH}$ are not equivalent, and Chapter 12 has the reason.
 2. *Struck out,* because three kinds cannot give four lines: pentan-3-ol and 2,2-dimethylpropan-1-ol. *Fits:* 3-methylbutan-1-ol and 2-methylbutan-2-ol. *In difficulty,* because one line would have to hide: pentan-1-ol, pentan-2-ol, 2-methylbutan-1-ol and 3-methylbutan-2-ol.
 3. The line at 71 is in the zone of one oxygen, so it is the carbon with the OH. It has no hydrogen on it. In the list of eight only 2-methylbutan-2-ol has its OH on such a carbon. No other suspect is left.
 4. Yes. Seven of the eight have at least one hydrogen atom on the carbon with the OH. One good question can be worth more than a count, and you only know which one when you have the list of suspects in front of you.

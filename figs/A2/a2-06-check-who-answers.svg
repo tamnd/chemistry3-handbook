@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="72.07pt" viewBox="0 0 378.1 72.07">
 <!-- figure a2-06-check-who-answers from figs/A2/a2-06-check-who-answers.py, function who; fig:cnm-check-who -->
-<metadata id="m3-figure">{"name": "a2-06-check-who-answers", "source": "figs/A2/a2-06-check-who-answers.py", "function": "who", "labels": ["fig:cnm-check-who"], "sha256": "2ec016622c3019281ffa1c7aba0db9c51afca20c0557f1f0fe0e70eeaeddbbc3", "kind": "drawing", "alt": "Six cards with a nucleus and its spin: hydrogen-1 one half, hydrogen-2 one, carbon-12 zero, carbon-13 one half, nitrogen-14 one, oxygen-16 zero."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-check-who-answers", "source": "figs/A2/a2-06-check-who-answers.py", "function": "who", "labels": ["fig:cnm-check-who"], "sha256": "6e064d661bb944751b07f925d8a3ea261b3421fcf9d925a89e4580cc27c1802b", "kind": "drawing", "alt": "Six cards with a nucleus and its spin: hydrogen-1 one half, hydrogen-2 one, carbon-12 zero, carbon-13 one half, nitrogen-14 one, oxygen-16 zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

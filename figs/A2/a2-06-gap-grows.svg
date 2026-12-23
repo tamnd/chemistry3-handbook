@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.87pt" viewBox="0 0 378.1 183.87">
 <!-- figure a2-06-gap-grows from figs/A2/a2-06-gap-grows.py, function gap_grows; fig:cnm-gap-grows -->
-<metadata id="m3-figure">{"name": "a2-06-gap-grows", "source": "figs/A2/a2-06-gap-grows.py", "function": "gap_grows", "labels": ["fig:cnm-gap-grows"], "sha256": "014683fd2fc7d19cd72b1e1e6ef83dff457a43971b33344916b55459a17ff6ca", "kind": "graph", "alt": "A graph of frequency in megahertz against field in tesla, from 0 to 12 tesla. Two straight lines from zero: the proton is steep, carbon has a quarter of the slope. At 9.40 tesla the marks stand at 400 and 101 megahertz."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-gap-grows", "source": "figs/A2/a2-06-gap-grows.py", "function": "gap_grows", "labels": ["fig:cnm-gap-grows"], "sha256": "f4d805f249a10418ca45486e4e7ecd07112db48450c838a36baeabbc5c685959", "kind": "graph", "alt": "A graph of frequency in megahertz against field in tesla, from 0 to 12 tesla. Two straight lines from zero: the proton is steep, carbon has a quarter of the slope. At 9.40 tesla the marks stand at 400 and 101 megahertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

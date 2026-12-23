@@ -25,8 +25,8 @@ def ruler(c):
         y = 4.2 if row else 3.45
         a, b = s.x(left) + 0.03, s.x(right) - 0.03
         c.rounded_rect(a, y, b, y + 0.55, 0.08, color=CARBON if row else GREY, width=1.0, fill=tint(CARBON if row else GREY, 0.8))
-        c.text(((a + b) / 2, y + 0.27), rf"\strut {right} to {left}")
         if row:
+            c.text(((a + b) / 2, y + 0.27), rf"\strut {right} to {left}")
             lines(c, (a + b) / 2, 5.05 + 0.42 * len(name), name)
         else:
-            lines(c, a - 0.1, y + 0.27, name, pos="left")
+            lines(c, a - 0.1, y + 0.27, [f"{name[0]}, {right} to {left}"], pos="left")

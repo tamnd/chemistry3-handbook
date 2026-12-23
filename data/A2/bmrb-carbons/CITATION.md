@@ -26,7 +26,7 @@ The instruments had a field of 11.7 T, on which protons answer near 500 MHz and 
 
 The records give no uncertainty for a shift. Two lists have the same line twice, some hundredths of a ppm apart, where the measured curve has one line: 19.762 and 19.740 in 000526, and the CH3 line in 000515, 000540 and 000554.
 
-- In record 000554 the list lies 2.68 ppm too high. In its measured curve the lines stand at 137.79, 129.91, 128.16, 126.03 and 21.35, and the three lines of CDCl3 stand at 77.0, where they belong. The list has 140.47, 132.59, 130.84, 128.71 and 24.04. The book uses this record as a problem on a shifted ruler.
+- In record 000554 the list lies 2.68 ppm too high. In its measured curve the lines stand at 137.79, 129.91, 128.16, 126.03 and 21.35, and the three lines of CDCl3 stand at 77.0, where they belong. The list has 140.47, 132.59, 130.84, 128.71, and for the CH3 two entries, 24.039 and 24.024; the book takes their mean, 24.03. The book uses this record as a problem on a shifted ruler.
 - The same curve has two narrow spikes at 94.2 and 67.0 that fit no carbon atom of the substance. We do not know where they come from.
 - The spectrum DEPT90 of 001138 has small lines at 111.7, 42.0 and 22.8, about a fifth as high as those of the CH groups. They belong to CH2 groups, which should be quiet there. The list of the record leaves them out.
 - Heights are no numbers of atoms. This is the subject of Section 6.5 of the chapter.

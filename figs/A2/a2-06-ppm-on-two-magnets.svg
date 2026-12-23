@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="230.47pt" viewBox="0 0 378.1 230.47">
 <!-- figure a2-06-ppm-on-two-magnets from figs/A2/a2-06-ppm-on-two-magnets.py, function two_magnets; fig:cnm-two-magnets -->
-<metadata id="m3-figure">{"name": "a2-06-ppm-on-two-magnets", "source": "figs/A2/a2-06-ppm-on-two-magnets.py", "function": "two_magnets", "labels": ["fig:cnm-two-magnets"], "sha256": "0e5144b7c70e9b318c69a8d1aca596c779411d9a056b40680faf20914a6793af", "kind": "graph", "alt": "Three lines on two magnets. In kilohertz from the reference they stand at 13.55, 12.97 and 2.11 for 9.40 tesla and at 16.93, 16.21 and 2.64 for 11.7 tesla, so all lines move to the left. In ppm both magnets give 134.70, 128.92 and 20.98, one exactly above the other."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-ppm-on-two-magnets", "source": "figs/A2/a2-06-ppm-on-two-magnets.py", "function": "two_magnets", "labels": ["fig:cnm-two-magnets"], "sha256": "3a9ea307b62e1b0456bc849cbcdbd1ed930cccc41197cbc8e34939feeb9b5368", "kind": "graph", "alt": "Three lines on two magnets. In kilohertz from the reference they stand at 13.55, 12.97 and 2.11 for 9.40 tesla and at 16.93, 16.21 and 2.64 for 11.7 tesla, so all lines move to the left. In ppm both magnets give 134.70, 128.92 and 20.98, one exactly above the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

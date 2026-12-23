@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.87pt" viewBox="0 0 378.1 165.87">
 <!-- figure a2-06-reference-line from figs/A2/a2-06-reference-line.py, function reference; fig:cnm-reference -->
-<metadata id="m3-figure">{"name": "a2-06-reference-line", "source": "figs/A2/a2-06-reference-line.py", "function": "reference", "labels": ["fig:cnm-reference"], "sha256": "acc692202a08cf19d8386570330dc7db8b25b052052736df38b8bbd893345635", "kind": "spectrum", "alt": "Two pieces of a measured carbon spectrum. Left, from 80 to 70 ppm: three high grey lines of the solvent at 77.3, 77.0 and 76.8, and a lower line of the sample at 73.5. Right, from 3 to minus 3 ppm and drawn 20 times higher: one line at 0, the reference."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-reference-line", "source": "figs/A2/a2-06-reference-line.py", "function": "reference", "labels": ["fig:cnm-reference"], "sha256": "6a990fed8dc52e78dfe6e3f7cf8886ec5cbc67fbd184a1b5655ef13003987d23", "kind": "spectrum", "alt": "Two pieces of a measured carbon spectrum. Left, from 80 to 70 ppm: three high grey lines of the solvent at 77.3, 77.0 and 76.8, and a lower line of the sample at 73.5. Right, from 3 to minus 3 ppm and drawn 20 times higher: one line at 0, the reference."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

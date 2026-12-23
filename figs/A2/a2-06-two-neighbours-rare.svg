@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure a2-06-two-neighbours-rare from figs/A2/a2-06-two-neighbours-rare.py, function rare; fig:cnm-rare -->
-<metadata id="m3-figure">{"name": "a2-06-two-neighbours-rare", "source": "figs/A2/a2-06-two-neighbours-rare.py", "function": "rare", "labels": ["fig:cnm-rare"], "sha256": "6dbf99808c256cf6e64d4a5a90f78fa44d0efd6b999c87d9f10b95f45627a460", "kind": "particles", "alt": "A hundred small molecules, each of two dots joined by a line. Two of them have one dark dot, all other dots are pale. No molecule has two dark dots."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-two-neighbours-rare", "source": "figs/A2/a2-06-two-neighbours-rare.py", "function": "rare", "labels": ["fig:cnm-rare"], "sha256": "a037d8ce622e4a53c7eb5021564d97719d2b91e6d30c922eace0afe9ba531bde", "kind": "particles", "alt": "A hundred small molecules, each of two dots joined by a line. Two of them have one dark dot, all other dots are pale. No molecule has two dark dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

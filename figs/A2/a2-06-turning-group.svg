@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure a2-06-turning-group from figs/A2/a2-06-turning-group.py, function turning; fig:cnm-turning -->
-<metadata id="m3-figure">{"name": "a2-06-turning-group", "source": "figs/A2/a2-06-turning-group.py", "function": "turning", "labels": ["fig:cnm-turning"], "sha256": "111725e22a942a5975381eef1ee20eb872a739f7d21308f60ac314d5a1a5e68b", "kind": "structure", "alt": "Left: a benzene ring with a CH(CH3)2 group and a dashed mirror line along the molecule. The two methyl groups above and below the line have the same letter a. Right: three methyl groups around one carbon, a third of a circle apart, all with the letter a, and a curved arrow from each to the next."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-turning-group", "source": "figs/A2/a2-06-turning-group.py", "function": "turning", "labels": ["fig:cnm-turning"], "sha256": "ee731146c33dc4979d8d0f4eb45a82bf22454f64d235eb41fed1b2711c3fafd1", "kind": "structure", "alt": "Left: a benzene ring with a CH(CH3)2 group and a dashed mirror line along the molecule. The two methyl groups above and below the line have the same letter a. Right: three methyl groups around one carbon, a third of a circle apart, all with the letter a, and a curved arrow from each to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

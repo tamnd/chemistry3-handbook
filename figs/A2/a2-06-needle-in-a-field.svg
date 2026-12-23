@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.75pt" height="172.87pt" viewBox="0 0 375.75 172.87">
 <!-- figure a2-06-needle-in-a-field from figs/A2/a2-06-needle-in-a-field.py, function needle; fig:cnm-needle -->
-<metadata id="m3-figure">{"name": "a2-06-needle-in-a-field", "source": "figs/A2/a2-06-needle-in-a-field.py", "function": "needle", "labels": ["fig:cnm-needle"], "sha256": "d9aaae3506fb07f706be9908d63bdbef3a83f6f49742cece88ddefc05f4ade65", "kind": "drawing", "alt": "Two pictures side by side. In a weak field the two levels of energy lie close together, in a field three times stronger they lie three times as far apart. On the lower level the arrow of the nucleus points with the field, on the upper level against it. The distance is marked Delta E."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-needle-in-a-field", "source": "figs/A2/a2-06-needle-in-a-field.py", "function": "needle", "labels": ["fig:cnm-needle"], "sha256": "fdee65536d6f269de5c40cba58496162ae640e771b2c3bbdea750834de5d954d", "kind": "drawing", "alt": "Two pictures side by side. In a weak field the two levels of energy lie close together, in a field three times stronger they lie three times as far apart. On the lower level the arrow of the nucleus points with the field, on the upper level against it. The distance is marked Delta E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

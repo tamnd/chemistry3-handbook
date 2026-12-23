@@ -35,7 +35,6 @@ def fold(c):
     x = 7.7                                                                    # the folded sheet: the right half lies behind the left one
     c.polygon([(x - 1.85, y0 + 0.15), (x, y0), (x, y1), (x - 1.85, y1 + 0.15)], color=GREY, width=0.9, fill=tint(GREY, 0.9))
     c.polygon([(x - 2.0, y0), (x, y0), (x, y1), (x - 2.0, y1)], color=GREY, width=0.9, fill=tint(GREY, 0.96))
-    chain(c, x + 0.05, y + 0.08, (0, 1), colour="muted")
     chain(c, x, y, (0, 1))
     c.segment((x - 0.87 * B, y - 0.5 * B), (x, y), width=1.2)
     c.segment((x - 0.05, y + 0.02), (x - 0.05, y + 0.62), width=1.0)

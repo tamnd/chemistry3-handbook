@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure a2-06-push-and-listen from figs/A2/a2-06-push-and-listen.py, function push; fig:cnm-push -->
-<metadata id="m3-figure">{"name": "a2-06-push-and-listen", "source": "figs/A2/a2-06-push-and-listen.py", "function": "push", "labels": ["fig:cnm-push"], "sha256": "24caeffad3db74f1339bead36cdb7f8aa42653e4a5fa499a60a1f6c50e2d6c30", "kind": "drawing", "alt": "Four pictures in a row with arrows between them. A short burst of a wave, the push. A wave with two frequencies that dies away, the ringing. A box, the computer. Two lines, the spectrum."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-push-and-listen", "source": "figs/A2/a2-06-push-and-listen.py", "function": "push", "labels": ["fig:cnm-push"], "sha256": "18559f11e2e00ef9b629362848de7b915cda9093e73f025c957c9bcd0cc6539f", "kind": "drawing", "alt": "Four pictures in a row with arrows between them. A short burst of a wave, the push. A wave with two frequencies that dies away, the ringing. A box, the computer. Two lines, the spectrum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

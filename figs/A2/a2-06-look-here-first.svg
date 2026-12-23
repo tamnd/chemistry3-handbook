@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure a2-06-look-here-first from figs/A2/a2-06-look-here-first.py, function look_here; fig:cnm-look-here -->
-<metadata id="m3-figure">{"name": "a2-06-look-here-first", "source": "figs/A2/a2-06-look-here-first.py", "function": "look_here", "labels": ["fig:cnm-look-here"], "sha256": "e7b383762b87be62aad875c3ba7e723dc3942580c4bdd8999aa80eb817c31936", "kind": "particles", "alt": "A hundred dots in five rows of twenty. Ninety-nine are pale and one, in the fourteenth column, is dark. The words say: silent, 99, and answers, 1."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-look-here-first", "source": "figs/A2/a2-06-look-here-first.py", "function": "look_here", "labels": ["fig:cnm-look-here"], "sha256": "ea4d4223c320f0c0adec2b009b02d7a93c63742913e076a5378560dcb90592b6", "kind": "particles", "alt": "A hundred dots in five rows of twenty. Ninety-nine are pale and one, in the fourteenth column, is dark. The words say: silent, 99, and answers, 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

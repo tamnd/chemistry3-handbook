@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.67pt" viewBox="0 0 378.1 104.67">
 <!-- figure a2-06-check-zone from figs/A2/a2-06-check-zone.py, function check_zone; fig:cnm-check-zone -->
-<metadata id="m3-figure">{"name": "a2-06-check-zone", "source": "figs/A2/a2-06-check-zone.py", "function": "check_zone", "labels": ["fig:cnm-check-zone"], "sha256": "333c184fbb14b352adeb16f823d2147432a8f38b95f3231cd31228888815c66d", "kind": "spectrum", "alt": "Five lines of one height on a ruler from 220 to 0 ppm, at 192.1, 169.53, 134.70, 73.51 and 20.98."}</metadata>
+<metadata id="m3-figure">{"name": "a2-06-check-zone", "source": "figs/A2/a2-06-check-zone.py", "function": "check_zone", "labels": ["fig:cnm-check-zone"], "sha256": "fa2096ea5fdfff97dd3db41f0404a6c455ea2628744311f88eb699544a29471e", "kind": "spectrum", "alt": "Five lines of one height on a ruler from 220 to 0 ppm, at 192.1, 169.53, 134.70, 73.51 and 20.98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

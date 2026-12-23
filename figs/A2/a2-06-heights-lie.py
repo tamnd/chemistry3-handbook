@@ -20,7 +20,7 @@ def heights(c):
     page(c, FULL, H)
     g = Graph(c, (1.2, 5.6, 1.15, 5.7), (0, 5), (0, 1200), (0, 1, 2, 3, 4, 5), (0, 400, 800, 1200), "atoms in the kind", "height, record 834")
     c.segment(g.at(0, 0), g.at(4, 1037), color="muted", width=0.8, dash="dashed")
-    for n, h, at, side in zip(ATOMS, XYLENE, ("134.70", "128.92", "20.98"), ("right", "right", "left"), strict=True):
+    for n, h, at, side in zip(ATOMS, XYLENE, ("134.70", "128.92", "20.98"), ("right", "right", "right"), strict=True):
         c.circle(g.at(n, h), 0.1, color=CARBON, fill=CARBON)
         words(c, g.x(n) + (0.15 if side == "right" else -0.15), g.y(h) + (0 if side == "right" else 0.1), at, "mutedtext", pos=side, gap=0)
     r = Graph(c, (7.1, 13.2, 1.15, 5.7), (0, 10), (0, 6), (), (0, 1, 2, 3, 4, 5, 6), "", "height, record 1138")

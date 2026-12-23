@@ -7,7 +7,7 @@ from _a2_spectra import carbon
 
 from chb.figlib import FULL, figure
 
-H = 2.6
+H = 2.7
 HEIGHT = [float(q["height"]) for q in rows("bmrb-carbons/extract/lines.csv") if q["record"] == "bmse000834"]
 SEEM = [f"{8 * h / sum(HEIGHT):.1f}" for h in HEIGHT]
 assert SEEM == ["1.0", "5.3", "1.8"]
@@ -18,7 +18,7 @@ assert SEEM == ["1.0", "5.3", "1.8"]
             "numbers, 2, 4 and 2 atoms.")
 def error(c):
     page(c, FULL, H)
-    s = carbon(c, (0.4, 6.4, 1.15, 4.6), [(v, h / max(HEIGHT)) for v, h in zip(PARA, HEIGHT, strict=True)], left=160, ticks=(150, 100, 50, 0), mark=False)
+    s = carbon(c, (0.4, 6.4, 1.25, 4.6), [(v, h / max(HEIGHT)) for v, h in zip(PARA, HEIGHT, strict=True)], left=160, ticks=(150, 100, 50, 0), mark=False)
     for v, h, w, dx in zip(PARA, HEIGHT, SEEM, (-0.35, 0, 0), strict=True):
         s.name(v, h / max(HEIGHT), w, dx=dx)
     cross(c, 0.6, 6.1, 0.18)

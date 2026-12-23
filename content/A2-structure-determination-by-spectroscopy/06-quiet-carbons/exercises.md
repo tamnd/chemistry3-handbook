@@ -77,7 +77,7 @@ For @exr:cnm-slipped-ruler. Above the curve of the record, below the lines of it
 :::
 
 ::: exercise exr:cnm-slipped-ruler {level=2 kind=data}
-*A ruler that slipped.* The record of 1,3-dimethylbenzene has a curve and a list. In the curve the lines stand at 137.79, 129.91, 128.16, 126.03 and 21.35. The list says 140.47, 132.59, 130.84, 128.71 and 24.03.
+*A ruler that slipped.* The record of 1,3-dimethylbenzene has a curve and a list. In the curve the lines stand at 137.79, 129.91, 128.16, 126.03 and 21.35. The list says 140.47, 132.59, 130.84, 128.71 and 24.03. (It has the line of the $\ce{CH3}$ twice, as 24.039 and 24.024, and we took the mean.)
 
 1. Subtract line by line. What do you see?
 2. Which of the two has its zero in the wrong place? One thing in @fig:cnm-slipped decides it.

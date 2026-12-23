@@ -23,5 +23,5 @@ def table(c):
             x = 1.9 + 3.3 * k
             n = len(ring(c, x, y, 0.85, groups, rdisc=0.18))
             assert n == want[k]
-            words(c, x, y - 1.8, f"{n} lines")
+            words(c, x, y - 1.92, f"{n} lines")
     lines(c, 11.8, 2.75, ("R and S are", "two different", "groups"), "mutedtext")

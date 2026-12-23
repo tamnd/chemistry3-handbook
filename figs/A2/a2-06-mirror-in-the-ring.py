@@ -14,16 +14,16 @@ WORDS = (("the two CH$_3$", 2), ("the ring atoms that carry them", 2), ("the oth
             "and the other four ring atoms c.")
 def mirror(c):
     page(c, FULL, H)
-    x, y = 3.6, 3.0
+    x, y = 3.2, 3.0
     d = draw(c, "1-4-xylene", x, y, 1.3, 30)
     kinds = carbon_kinds(d.mol)
     assert [len(k) for k in kinds] == [n for _, n in WORDS]
-    c.segment((x - 3.5, y), (x + 3.5, y), color="muted", width=0.9, dash="dashed")
+    c.segment((x - 3.15, y), (x + 3.15, y), color="muted", width=0.9, dash="dashed")
     c.segment((x, y - 2.4), (x, y + 2.4), color="muted", width=0.9, dash="dashed")
     words(c, x + 0.15, 5.6, "mirror", "mutedtext", pos="right", gap=0)
-    words(c, 0.05, y + 0.3, "mirror", "mutedtext", pos="right", gap=0)
+    words(c, 0.05, y - 0.5, "mirror", "mutedtext", pos="right", gap=0)
     mark(c, d, kinds, 0.22)
     for k, (w, n) in enumerate(WORDS):
-        disc(c, 7.35, 4.1 - 0.75 * k, k, 0.22)
-        words(c, 7.75, 4.1 - 0.75 * k, f"{w}: {n} atoms", pos="right", gap=0)
-    words(c, 7.15, 1.6, "8 atoms, 3 kinds", pos="right", gap=0)
+        disc(c, 6.75, 4.1 - 0.75 * k, k, 0.22)
+        words(c, 7.15, 4.1 - 0.75 * k, f"{w}: {n} atoms", pos="right", gap=0)
+    words(c, 6.55, 1.6, "8 atoms, 3 kinds", pos="right", gap=0)
