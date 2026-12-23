@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.18pt" height="223.27pt" viewBox="0 0 372.18 223.27">
 <!-- figure e1-06-summary-skin-net-coat from figs/E1/e1-06-summary-skin-net-coat.py, function lanes; fig:pan-summary-map -->
-<metadata id="m3-figure">{"name": "e1-06-summary-skin-net-coat", "source": "figs/E1/e1-06-summary-skin-net-coat.py", "function": "lanes", "labels": ["fig:pan-summary-map"], "sha256": "a4b8f66464584fa22a9008477898bed1d2e9dce2c4f472b3098d0e7c78620ed8", "kind": "graph", "sidecar": "b8da43decb49ef583d2701f3571be329dfea18737da81abae554a73a5bd74b8e", "alt": "Three lanes from top to bottom. A skin on stainless steel and aluminium grows by itself, a scratch closes again, and food holds on, so it needs a hot pan and some fat. A net on iron with old oil is made by a cook, a scratch needs oil and an oven, and it takes no long bath and no long sour sauce. A coat of PTFE is made in a factory, a deep scratch is the end of the pan, and it is never empty on the heat."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-summary-skin-net-coat", "source": "figs/E1/e1-06-summary-skin-net-coat.py", "function": "lanes", "labels": ["fig:pan-summary-map"], "sha256": "a4b8f66464584fa22a9008477898bed1d2e9dce2c4f472b3098d0e7c78620ed8", "kind": "graph", "sidecar": "e1195dba06fcbe46aadc4eaa5e572598d68494dfb1d9128bec5f54439f5f62c7", "alt": "Three lanes from top to bottom. A skin on stainless steel and aluminium grows by itself, a scratch closes again, and food holds on, so it needs a hot pan and some fat. A net on iron with old oil is made by a cook, a scratch needs oil and an oven, and it takes no long bath and no long sour sauce. A coat of PTFE is made in a factory, a deep scratch is the end of the pan, and it is never empty on the heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -367,30 +367,30 @@
 <use xlink:href="#glyph-0-30" x="93.089" y="186.578"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="25.43" y="197.993"/>
-<use xlink:href="#glyph-0-6" x="29.255" y="197.993"/>
-<use xlink:href="#glyph-0-31" x="34.063" y="197.993"/>
-<use xlink:href="#glyph-0-23" x="38.147" y="197.993"/>
+<use xlink:href="#glyph-0-17" x="23.888" y="197.993"/>
+<use xlink:href="#glyph-0-6" x="27.713" y="197.993"/>
+<use xlink:href="#glyph-0-31" x="32.521" y="197.993"/>
+<use xlink:href="#glyph-0-23" x="36.606" y="197.993"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="44.886" y="197.993"/>
-<use xlink:href="#glyph-0-32" x="49.73" y="197.993"/>
-<use xlink:href="#glyph-0-10" x="54.234" y="197.993"/>
-<use xlink:href="#glyph-0-11" x="59.078" y="197.993"/>
-<use xlink:href="#glyph-0-13" x="63.547" y="197.993"/>
+<use xlink:href="#glyph-0-10" x="43.344" y="197.993"/>
+<use xlink:href="#glyph-0-32" x="48.188" y="197.993"/>
+<use xlink:href="#glyph-0-10" x="52.693" y="197.993"/>
+<use xlink:href="#glyph-0-11" x="57.536" y="197.993"/>
+<use xlink:href="#glyph-0-13" x="62.005" y="197.993"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-24" x="67.747" y="197.993"/>
-<use xlink:href="#glyph-0-5" x="70.169" y="197.993"/>
+<use xlink:href="#glyph-0-17" x="66.206" y="197.993"/>
+<use xlink:href="#glyph-0-32" x="70.031" y="197.993"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="75.228" y="197.993"/>
-<use xlink:href="#glyph-0-33" x="79.75" y="197.993"/>
-<use xlink:href="#glyph-0-34" x="83.834" y="197.993"/>
+<use xlink:href="#glyph-0-3" x="76.769" y="197.993"/>
+<use xlink:href="#glyph-0-33" x="81.291" y="197.993"/>
+<use xlink:href="#glyph-0-34" x="85.376" y="197.993"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="90.814" y="197.993"/>
-<use xlink:href="#glyph-0-35" x="97.874" y="197.993"/>
+<use xlink:href="#glyph-0-14" x="92.356" y="197.993"/>
+<use xlink:href="#glyph-0-35" x="99.416" y="197.993"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="170.564" y="18.069"/>

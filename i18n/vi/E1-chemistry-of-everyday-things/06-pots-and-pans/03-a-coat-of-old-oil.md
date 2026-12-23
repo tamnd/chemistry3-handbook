@@ -45,7 +45,7 @@ $$ \frac{\qty{0.5}{cm^3}}{\qty{452}{cm^2}} = \qty{0.0011}{cm} = \qty{0.011}{mm}.
 
 Một lớp màng mỏng đúng là thứ người nấu ăn cần. Oxygen chỉ đến từ phía trên, và trong một lớp màng mỏng nó không phải đi xa.
 
-Lớp áo này có giúp thức ăn khỏi dính không? Phần lớn người nấu ăn nói là có, và một số tác giả nêu lí do cho điều đó. Nó che lớp oxide của sắt, và nó lấp những lỗ nhỏ trên mặt gang. Nhưng một nhà hoá học vẽ một tấm hình lớn về chuyện này cho một tạp chí, về sau đã phải sửa lại: chưa ai chứng minh được rằng chính tấm lưới làm cho chảo không dính [@brunning2024]. Có thể phần lớn công lao là của dầu mỡ mới, thứ đi cùng mỗi bữa ăn. Vậy hãy coi đây là một câu hỏi còn mở trong bếp nhà bạn. Còn việc lớp áo giữ nước cách xa sắt thì không còn là câu hỏi nữa.
+Lớp áo này có giúp thức ăn khỏi dính không? Phần lớn người nấu ăn nói là có, và một số tác giả nêu lí do cho điều đó. Nó che lớp oxide của sắt, và nó lấp những lỗ nhỏ trên mặt gang. Nhưng một nhà hoá học vẽ một tấm hình lớn về chuyện này cho một tạp chí, về sau đã phải sửa lại: chưa ai chứng minh được rằng chính tấm lưới làm cho chảo không dính [@brunning2024]. Có thể một phần đáng kể công lao là của dầu mỡ mới, thứ đi cùng mỗi bữa ăn. Vậy hãy coi đây là một câu hỏi còn mở trong bếp nhà bạn. Còn việc lớp áo giữ nước cách xa sắt thì không còn là câu hỏi nữa.
 
 ## Xà phòng và cái chảo cũ {#sec:pan-coat-names}
 

@@ -56,7 +56,7 @@ Hai người cần khoảng nửa giờ. Mười phút đầu dành cho việc �
 **Phần ba, đọc kết quả.**
 
 7. Phóng to từng bức ảnh trên màn hình, và đọc bề rộng của giọt nước chính xác đến nửa milimét. Nếu giọt không tròn, hãy đo hai lần, theo chiều dài và chiều ngang, rồi lấy số ở giữa.
-8. Với mỗi bề rộng, đọc góc trên đường cong ở @fig:pan-lab-width.
+8. Với mỗi bề rộng, đọc góc trên nét cong ở @fig:pan-lab-width.
 9. Điền một hàng cho mỗi bề mặt.
 
 | Bề mặt | Bề rộng 1, mm | Bề rộng 2, mm | Bề rộng 3, mm | Trung bình, mm | Góc |

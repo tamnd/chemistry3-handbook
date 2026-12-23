@@ -200,7 +200,7 @@ Sáu dòng trên một cái hộp, dùng cho @exr:pan-free-of. Cái chảo và c
 :::
 
 ::: exercise exr:pan-heavier-in-a-year {level=3 kind=data}
-Một cái chảo gang mới được tôi dầu, rồi được dùng và xoa dầu mỗi tuần. Cứ bốn tuần, chủ của nó rửa, lau khô và đặt nó lên một cái cân có bước nhảy 1 g (@fig:pan-problem-year). Các số chỉ là tự nghĩ ra.
+Một cái chảo gang mới được tôi dầu, rồi được dùng và xoa dầu mỗi tuần. Cứ bốn tuần, chủ của nó rửa, lau khô và đặt nó lên một cái cân có độ chia 1 g (@fig:pan-problem-year). Các số chỉ là tự nghĩ ra.
 
 (a) Sau một năm, chảo nặng thêm bao nhiêu? Cái gì đã đến với nó, và từ đâu?
 

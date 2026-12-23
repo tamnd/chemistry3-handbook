@@ -28,11 +28,11 @@ Nhóm này nấu 200 g cà chua với lượng nước vừa đủ để canh c�
 ::: lab lab:pan-iron (Một giờ canh cà chua) {kind=activity materials=none}
 
 1. **Vẽ.** Đặt thời gian lên trục nằm ngang, từ 0 đến 60 phút, và lượng sắt lên trục đứng, từ 0 đến 7 mg. Chấm sáu điểm, và thêm một điểm cho lúc bắt đầu.
-2. **Báo trước.** Trước khi nấu canh, nhóm đã đo lượng sắt đi vào một acid yếu. Từ đó họ báo trước 0,106 mg trong mỗi kilôgam cho mỗi phút. Hãy vẽ đường thẳng ấy. Nó nói gì cho 60 phút?
-3. **So sánh.** Các điểm nằm trên đường thẳng ở đâu, và nằm dưới ở đâu? Điểm cuối cách đường ấy bao xa, tính bằng phần trăm của giá trị đo được?
+2. **Báo trước.** Trước khi nấu canh, nhóm đã đo lượng sắt đi vào một acid yếu. Từ đó họ báo trước 0,106 mg trong mỗi kilôgam cho mỗi phút. Hãy vẽ nét thẳng ấy. Nó nói gì cho 60 phút?
+3. **So sánh.** Các điểm nằm trên nét thẳng ở đâu, và nằm dưới ở đâu? Điểm cuối cách nét ấy bao xa, tính bằng phần trăm của giá trị đo được?
 4. **Nhìn các bước.** Tính xem mỗi mười phút có thêm bao nhiêu sắt. Viết sáu con số thành một hàng.
 5. **Tìm một lí do.** Các con số ở bước 4 không bằng nhau cả. Hãy nghĩ đến @law:pan-skin-stops, và viết một câu.
-6. **Đi tiếp, nếu bạn dám.** Sau ba giờ, trong canh có bao nhiêu sắt? Hãy đưa ra hai câu trả lời, một từ đường thẳng và một từ các bước cuối. Bạn dám bảo vệ câu nào?
+6. **Đi tiếp, nếu bạn dám.** Sau ba giờ, trong canh có bao nhiêu sắt? Hãy đưa ra hai câu trả lời, một từ nét thẳng và một từ các bước cuối. Bạn dám bảo vệ câu nào?
 7. **Ba cái núm.** @fig:pan-tomato đã cho thấy cái nồi có vai trò. Với acid yếu, nhóm còn vặn từng cái núm khác. Từ 50 °C lên 97 °C, lượng sắt mỗi phút tăng thành 2,1 lần. Từ pH 6 xuống pH 3, nó tăng thành 1,5 lần. Ở pH 3 có số ion hydrogen gấp bao nhiêu lần ở pH 6? Điều này cho bạn biết gì?
 
 :::
