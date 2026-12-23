@@ -1,0 +1,54 @@
+# A1, chapter 3. A base with 100.6 mmol in a litre stands in a bottle without a stopper. Carbon dioxide (425 ppm) comes down by diffusion through
+# still air in a neck that is 2 cm wide and 5 cm long, and the base takes up all that arrives. An indicator at pH 8.3 misses one proton for each
+# molecule of the gas, and one near pH 4 misses nothing. The neck is the same for each size. The still picture is figs/A1/a1-03-age-of-a-base.py.
+inputs:
+  - key: days
+    label: {en: "Days without a stopper", vi: "Số ngày không nút"}
+    unit: ""
+    min: 0
+    max: 60
+    step: 1
+    start: 30
+  - key: size
+    label: {en: "Base in the bottle", vi: "Lượng base trong chai"}
+    unit: "L"
+    min: 0.25
+    max: 5
+    step: 0.25
+    start: 1
+readout:
+  - key: gas
+    label: {en: "Carbon dioxide that came in", vi: "Carbon dioxide đã vào"}
+    unit: "mmol"
+    digits: 2
+  - key: early
+    label: {en: "Found with an indicator at pH 8.3", vi: "Đo được với chất chỉ thị ở pH 8,3"}
+    unit: "%"
+    digits: 1
+  - key: late
+    label: {en: "Found with an indicator near pH 4", vi: "Đo được với chất chỉ thị gần pH 4"}
+    unit: "%"
+    digits: 1
+say:
+  fresh:
+    en: "The first day. Both indicators give the same answer."
+    vi: "Ngày đầu tiên. Hai chất chỉ thị cho cùng một câu trả lời."
+  hidden:
+    en: "The two answers differ by less than the doubt of a burette. Nobody would see it."
+    vi: "Hai câu trả lời khác nhau ít hơn độ không chắc của buret. Không ai nhận ra được."
+  seen:
+    en: "A careful titration sees the gap. Its size tells how much carbon dioxide came in."
+    vi: "Một phép chuẩn độ cẩn thận sẽ thấy khoảng cách này. Độ lớn của nó cho biết bao nhiêu carbon dioxide đã vào."
+  far:
+    en: "The two answers are more than 5 percent apart. This label is a story from an earlier day."
+    vi: "Hai câu trả lời cách nhau hơn 5 phần trăm. Nhãn này kể chuyện của một ngày đã qua."
+# By hand: 16 mm2/s x 314 mm2 x 0.0174 mol/m3 / 50 mm is 0.151 mmol a day; 30 days are 4.5 mmol, and 4.5 of 100.6 is 4.5 percent.
+checks:
+  - in: {days: 30, size: 1}
+    out: {gas: 4.52659275747639, early: 95.50040481364177, late: 100, say: seen}
+  - in: {days: 60, size: 0.25}
+    out: {gas: 9.05318551495278, early: 64.00323850913406, late: 100, say: far}
+  - in: {days: 3, size: 5}
+    out: {gas: 0.452659275747639, early: 99.91000809627283, late: 100, say: hidden}
+  - in: {days: 0, size: 2}
+    out: {gas: 0, early: 100, late: 100, say: fresh}

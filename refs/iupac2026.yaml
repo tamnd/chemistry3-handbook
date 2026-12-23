@@ -8,3 +8,5 @@ year: 2026
 url: https://doi.org/10.5281/zenodo.7236452
 open: true
 note: The constants of acids and bases in water from three collections of IUPAC, by Serjeant and Dempsey and by Perrin, with method and temperature. Copyright of IUPAC, licence CC BY-NC 4.0, reproduced by permission of IUPAC. We cite single values. Described in RSC Advances 16, 21397 (2026).
+uses:
+  A1/06: "The constants of citric and phthalic acid at 0, 0.1 and 1.0 mol/L of salt."
