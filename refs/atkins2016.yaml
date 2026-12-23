@@ -9,6 +9,7 @@ isbn: 978-1-4641-8395-9
 open: false
 note: A first university course that builds each idea from the atom up. A second voice for every chapter of P1 and P2.
 uses:
+  P4/04: "A second voice on elementary steps and mechanisms."
   P4/06: "A second voice on the steady state. The chapter takes no number from it."
   P4/10: "A second voice on chain reactions. The chapter takes no number from it."
   P4/11: "A second voice on catalysis. The chapter takes no number from it."
