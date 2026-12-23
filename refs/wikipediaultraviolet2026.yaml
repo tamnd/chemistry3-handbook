@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Ultraviolet
 accessed: 2026-12-23
 open: true
 note: "For window glass, which lets about 90 percent of the light above 350 nm through and stops over 90 percent of the light below 300 nm."
+uses:
+  A2/05: "Light below 200 nm is taken up by the oxygen of the air."

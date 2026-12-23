@@ -1,0 +1,16 @@
+id: benzene-1-4-diol
+name: benzene-1,4-diol (hydroquinone)
+formula: C6H6O2
+charge: 0
+smiles: "Oc1ccc(O)cc1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [2.000, 0.000]
+    - [1.000, 0.000]
+    - [0.500, 0.866]
+    - [-0.500, 0.866]
+    - [-1.000, 0.000]
+    - [-2.000, 0.000]
+    - [-0.500, -0.866]
+    - [0.500, -0.866]
