@@ -11,7 +11,7 @@
     vi: chất phân tích
   forms:
     en: [analytes]
-  home: A1/01-the-question-before-the-balance
+  home: A1/01-the-question-before-the-balance/01-what-do-you-want-to-know
   prerequisites: [mixture]
 - id: matrix-of-a-sample
   term:
@@ -19,7 +19,7 @@
     vi: nền mẫu
   forms:
     en: [matrix of the sample]
-  home: A1/01-the-question-before-the-balance
+  home: A1/01-the-question-before-the-balance/01-what-do-you-want-to-know
   prerequisites: [analyte]
 - id: representative-sample
   term:
@@ -27,7 +27,7 @@
     vi: mẫu đại diện
   forms:
     en: [representative samples]
-  home: A1/01-the-question-before-the-balance
+  home: A1/01-the-question-before-the-balance/03-a-spoon-for-a-ship
   prerequisites: [analyte]
 - id: sampling-error
   term:
@@ -35,14 +35,14 @@
     vi: sai số lấy mẫu
   forms:
     en: [sampling errors]
-  home: A1/01-the-question-before-the-balance
+  home: A1/01-the-question-before-the-balance/03-a-spoon-for-a-ship
   prerequisites: [representative-sample, standard-deviation]
 - id: sampling-constant
   term:
     en: sampling constant
   forms:
     en: [sampling constants]
-  home: A1/01-the-question-before-the-balance
+  home: A1/01-the-question-before-the-balance/04-how-many-grains
   prerequisites: [sampling-error]
 - id: recovery
   term:

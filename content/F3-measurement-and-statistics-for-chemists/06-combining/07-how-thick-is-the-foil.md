@@ -79,7 +79,11 @@ Three views of one sheet. You see an area and feel nearly no mass. The atoms lie
 | steps of the display | 0.01 g, two times | read from the display | 0.11 | yes |
 | **together, one sheet** | | | **1.24** | |
 
-Look at the two lines about length. Your eye is new at each end, so the two sides are separate there: $\sqrt{2} \times 0.19 = 0.27$ percent. But the ruler is the same for both sides. If it is too long, it is too long two times, and we count $2 \times 0.096 = 0.19$ percent. One tool, one line (@sec:prp-one-cell). @fig:prp-lab-budget has all the lines.
+Look at the two lines about length. Your eye is new at each end, so the two sides are separate there: $\sqrt{2} \times 0.19 = 0.27$ percent. But the ruler is the same for both sides. If it is too long, it is too long two times, and we count $2 \times 0.096 = 0.19$ percent. One tool, one line (@sec:prp-one-cell). @fig:prp-lab-ends-and-ruler shows the two cases, and @fig:prp-lab-budget has all the lines.
+
+::: figure fig:prp-lab-ends-and-ruler {fig=f3-06-lab-ends-and-ruler width=1}
+The two lines about length, for one sheet. (a) The eye sets the ends of each side anew, and the same ruler lies along both sides. (b) The two errors of the ends know nothing of each other, so they add like the sides of a right angle. (c) The error of the ruler comes two times with the same sign, so the two lengths add in a line. Both sums are in percent and to one scale.
+:::
 
 ::: figure fig:prp-lab-budget {fig=f3-06-lab-budget width=0.85}
 The lines of the budget for one sheet, in percent of the thickness, and their total. Without the scale only 0.45 percent would be left.

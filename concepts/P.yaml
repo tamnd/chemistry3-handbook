@@ -889,7 +889,7 @@
     vi: nội năng
   forms:
     en: [internal energies]
-  home: P3/02-where-did-the-energy-go
+  home: P3/02-where-did-the-energy-go/02-one-account
   prerequisites: [state-function]
 - id: heat-capacity
   term:
@@ -897,7 +897,7 @@
     vi: nhiệt dung
   forms:
     en: [heat capacities]
-  home: P3/02-where-did-the-energy-go
+  home: P3/02-where-did-the-energy-go/04-two-heat-capacities
   prerequisites: [internal-energy, enthalpy]
 - id: reversible-process
   term:
@@ -1165,7 +1165,7 @@
     vi: tốc độ đầu
   forms:
     en: [initial rates]
-  home: P4/01-what-is-a-rate
+  home: P4/01-what-is-a-rate/04-the-first-minutes
   prerequisites: [rate-of-reaction]
 - id: isolation-method
   term:

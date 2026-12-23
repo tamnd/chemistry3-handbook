@@ -31,6 +31,18 @@ symbols:
     concept: ""
     volume: A1/01-the-question-before-the-balance
     local: true
+  - latex: n
+    macro: ""
+    meaning: "number of samples"
+    concept: ""
+    volume: A1/01-the-question-before-the-balance
+    local: true
+  - latex: P_0
+    macro: ""
+    meaning: "chance that a sample holds none of the pieces of one sort"
+    concept: ""
+    volume: A1/01-the-question-before-the-balance
+    local: true
   - latex: 's_\mathrm{samp}'
     macro: ""
     meaning: "scatter that comes from the sampling, as a standard deviation"

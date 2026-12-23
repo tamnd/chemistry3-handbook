@@ -12,6 +12,16 @@
   dim: 1
   unit: 1
   home: A1/01-the-question-before-the-balance
+- symbol: n
+  name: number of samples
+  dim: 1
+  unit: 1
+  home: A1/01-the-question-before-the-balance
+- symbol: P_0
+  name: chance that a sample holds none of the pieces of one sort
+  dim: 1
+  unit: 1
+  home: A1/01-the-question-before-the-balance
 - symbol: s_\mathrm{samp}
   name: scatter of the sampling
   dim: 1
