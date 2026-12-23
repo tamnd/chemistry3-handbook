@@ -1,0 +1,39 @@
+# F5, chapter 5. Each dot is one bag: 18 runs of an enzyme drawn with putting back, and the pair K_M and V that a fit finds for them. The 300
+# pairs are computed from the readings of Frere and others (2023), CC BY 4.0, data/P4/frere-enzyme. The first five are the bags of the text.
+# The still picture is in figs/F5/f5-05-runs.py.
+inputs:
+  - key: bags
+    label: {en: "Bags drawn", vi: "Số túi đã rút"}
+    min: 1
+    max: 300
+    step: 1
+    start: 300
+readout:
+  - key: uk
+    label: {en: "Scatter of <var>K</var><sub>M</sub> (program: 0.45)", vi: "Độ tản mát của <var>K</var><sub>M</sub> (chương trình: 0,45)"}
+    unit: "µmol/L"
+    digits: 2
+  - key: uv
+    label: {en: "Scatter of <var>V</var> (program: 0.004)", vi: "Độ tản mát của <var>V</var> (chương trình: 0,004)"}
+    unit: "µmol/(L s)"
+    digits: 3
+say:
+  first:
+    en: "One bag gives one pair. It says nothing about the scatter yet. Draw the next one."
+    vi: "Một túi cho một cặp số. Nó chưa nói gì về độ tản mát. Hãy rút túi tiếp theo."
+  few:
+    en: "With a few bags the scatter still jumps. Go on, and watch the two numbers settle."
+    vi: "Với vài túi, độ tản mát còn nhảy nhiều. Hãy rút tiếp và xem hai con số ổn định dần."
+  many:
+    en: "The cloud is long and thin: a large K comes with a large V. The small cross covers only its middle."
+    vi: "Đám mây dài và hẹp: K lớn đi cùng V lớn. Dấu cộng nhỏ chỉ che được phần giữa."
+# The checks come from another program (Python, 60 digits), from the same 300 pairs. The five bags of the text give the first pair of numbers.
+checks:
+  - in: {bags: 5}
+    out: {uk: 2.36384618789, uv: 0.02938758241162, say: few}
+  - in: {bags: 30}
+    out: {uk: 2.297456634989, uv: 0.02263181592259, say: many}
+  - in: {bags: 300}
+    out: {uk: 2.323716268029, uv: 0.02365843015248, say: many}
+  - in: {bags: 1}
+    out: {uk: 0, uv: 0, say: first}

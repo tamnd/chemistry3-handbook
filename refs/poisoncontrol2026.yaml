@@ -16,6 +16,7 @@ uses:
   A1/10: "First aid for the eye, in the lab with two depths of tea."
   A1/11: "First aid for the eye, in the labs with food colour."
   A1/12: "First aid for an eye, on the supervised page: water, and a call while the water runs."
+  A2/05: "Rinse the eye at once and for at least 15 to 20 minutes, in the lab with red water."
   I1/02: "First aid for the eye, in the lab with salt crystals."
   I1/06: First aid for the eye, in the lab with an eggshell.
   I1/10: "First aid for the eye, in the lab with the fizzy cabbage."
@@ -26,4 +27,5 @@ uses:
   S14/12: What to do when a grain or a drop gets into an eye in the home lab.
   S15/03: "First aid for a grain in an eye, in the lab with four cups."
   S15/06: "First aid for vinegar in an eye, in the lab with soda and vinegar."
+  S15/07: "First aid for vinegar in an eye, in the lab with five cups."
   S15/08: "First aid for salt in an eye, in the lab with a plate of salt water."

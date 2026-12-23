@@ -58,7 +58,7 @@ chbFigure("hundred-intervals", (function () {
       });
       out.push('<text class="lab" x="' + X0 + '" y="' + (H - 10) + '">' + (vi ? "một trăm nhà hoá học" : "a hundred chemists") + "</text>");
       out.push('<text class="lab" x="' + X1 + '" y="' + (H - 10) + '" text-anchor="end" style="' + ink("fill", MISS) + '">' +
-        m.miss + (vi ? " khoảng trượt giá trị đúng" : " miss the true value") + "</text>");
+        m.miss + (vi ? " khoảng trượt giá trị thật" : " miss the true value") + "</text>");
       return out.join("");
     },
   };

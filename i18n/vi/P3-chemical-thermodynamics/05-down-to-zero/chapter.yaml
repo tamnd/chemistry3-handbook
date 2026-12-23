@@ -1,0 +1,11 @@
+title: "Xuống đến số không"
+budget: 42
+concepts: [residual-entropy, standard-entropy, third-law-of-thermodynamics]
+figures: [p3-05-area-from-cold, p3-05-boiling-jumps-alike, p3-05-carbon-monoxide-two-ways, p3-05-check-continue-the-curve, p3-05-check-sign, p3-05-check-stairs, p3-05-check-which-area, p3-05-check-which-keeps, p3-05-cold-atoms, p3-05-cold-end, p3-05-cp-of-benzoic-acid, p3-05-cp-over-t, p3-05-entropy-and-size, p3-05-entropy-table, p3-05-freeze-in-or-order, p3-05-giauque-1936, p3-05-heavy-soft-hard, p3-05-how-small-is-the-rest, p3-05-ice-rule-3d, p3-05-ice-two-numbers, p3-05-jump-at-melting, p3-05-lab-curve-to-cut, p3-05-lab-scale-and-scissors, p3-05-metal-has-a-line, p3-05-misconception-zero-is-stillness, p3-05-never-at-zero, p3-05-one-heat-pulse, p3-05-one-third, p3-05-opening-cryostat, p3-05-problem-glass, p3-05-problem-hot-end, p3-05-problem-two-solids, p3-05-r-ln-w-ladder, p3-05-reaction-entropy-bars, p3-05-slope-check, p3-05-stairs-of-entropy, p3-05-strips-and-table, p3-05-summary-down-to-zero, p3-05-third-law-test, p3-05-three-views-cold-crystal, p3-05-two-crystals-one-element, p3-05-who-keeps-a-rest]
+sources: [bennett2007, cox1989, feistel2006, furukawa1951, giauque1930, giauque1936, giauque1949, iapws2009, janaf1998, kauzmann1948, kozliak2008, larson1923, lewis1923, linstrom2026, nsrds1968, poisoncontrolbattery2026, rao1972, robie1995, scott1945, webbook2026]
+sims: []
+data: [P3/benzoic-acid-1951, P3/butadiene-1945]
+source: content/P3-chemical-thermodynamics/05-down-to-zero/chapter.yaml
+source_hash: ea4cd829
+translator: agent:vi-2026-12
+reviewed_by: ""

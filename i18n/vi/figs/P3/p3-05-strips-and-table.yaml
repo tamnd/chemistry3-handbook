@@ -1,0 +1,6 @@
+"strip": "dải"
+"sum": "tổng"
+"table": "bảng"
+"$C_{p,\\mathrm{m}}/T$ \\strut in J/(mol K$^2$)": "$C_{p,\\mathrm{m}}/T$, \\strut J/(mol K$^2$)"
+"temperature in K": "nhiệt độ, tính bằng kelvin"
+"The curve of heat capacity over temperature with ten strips of 30 K. Their areas are 11.76, 23.84, 21.41, 18.81, 17.15, 16.13, 15.51, 15.14, 14.94 and 14.81. The sum ends at 169.50, and the table has 168.49.": "Đường cong nhiệt dung chia cho nhiệt độ với mười dải 30 K. Diện tích của chúng là 11,76; 23,84; 21,41; 18,81; 17,15; 16,13; 15,51; 15,14; 14,94 và 14,81. Tổng cuối cùng là 169,50, còn bảng có 168,49."
