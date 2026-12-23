@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:a-formula-and-its-inputs
-1. Bề dày = chiều cao của chồng giấy / 100. Các nhánh con: vạch không của thước, mắt đặt ở đỉnh chồng giấy, không khí giữa các tờ, đếm nhầm. Ba nhánh nào cũng được.
+1. Độ dày = chiều cao của xấp giấy / 100. Các nhánh con: vạch không của thước, mắt đặt ở đỉnh xấp giấy, không khí giữa các tờ, đếm nhầm. Ba nhánh nào cũng được.
 2. Áp suất của không khí. Nước sôi ở nhiệt độ thấp hơn khi không khí ép yếu hơn, nên một báo cáo không có áp suất (hoặc độ cao so với mực nước biển) thì chưa đủ.
 3. Vì 1 mới chỉ là giá trị tốt nhất. Vạch có thể nằm sai chỗ, và hệ số ấy để dành một chỗ cho điều chưa chắc này. Không có nó thì chẳng ai nhớ đến các vạch.
 4. Câu thứ nhất và câu thứ ba. Gõ sai một con số và lẫn mẫu là lỗi làm nhầm. Ta sửa chúng, và chúng không có dòng nào.
@@ -47,7 +47,7 @@ reviewed_by: ""
 1. Mỗi dòng là $0{,}1/\sqrt{3} = 0{,}058$ phần trăm, và bốn dòng cho 0,12 phần trăm. Chỗ chênh 0,61 phần trăm lớn hơn năm lần con số này.
 2. Cả ba. Một vạch sai, một cái cân sai và một con mắt lúc nào cũng đặt quá cao đều như nhau trong mỗi lần đổ, nên độ phân tán không cho thấy chúng.
 3. Từ điều này thì không biết được. Nếu khoảng của bạn rộng, nó dễ bắt được giá trị đã biết. Trước hết hãy so sánh hai bảng thành phần.
-4. Đó là một con đường khác, nhưng là một con đường ngắn. Hai phòng thí nghiệm có chung kiểu máy, nhà sản xuất và phương pháp, và phép thử mù với tất cả những gì đến từ đó.
+4. Đó là một con đường khác, nhưng là một con đường ngắn. Hai phòng thí nghiệm có chung kiểu máy, nhà sản xuất và phương pháp, và phép thử không nhìn thấy những gì đến từ đó.
 :::
 
 ::: answer chk:wrong-ideas-about-budgets
