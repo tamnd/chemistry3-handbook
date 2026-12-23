@@ -14,7 +14,7 @@ Một chấm sáng lên ở gần mép trái. Rồi một chấm ở giữa. R�
 Cùng một màn ảnh sau 10, 200, 3000 và 50 000 electron. Các chấm này do một chương trình vẽ ra từ bình phương của một sóng ở sau hai khe. Chúng không phải là ảnh chụp của thí nghiệm.
 :::
 
-Trong P1, bạn đã thấy một lần chạy với 6235 electron (@fig:orb-one-dot-at-a-time). Ở đó, có được các vân là ta hài lòng. Bây giờ hãy nhìn lại các chấm. Đồng xu cũng xử sự như vậy: không ai biết lần tung kế tiếp ra gì, mà ai cũng biết tỉ số sau mười nghìn lần. Nhưng đồng xu có hai mặt, và bạn xem được chúng trước khi tung. Còn electron, trước khi có cái chấm của mình, nó có gì?
+Trong P1, bạn đã thấy một lần chạy với 6235 electron (@fig:orb-one-dot-at-a-time). Ở đó, có được các vân là ta hài lòng. Bây giờ hãy nhìn lại các chấm. Đồng xu cũng xử sự như vậy: không ai biết lần tung kế tiếp ra gì, mà ai cũng biết mỗi mặt ra chừng bao nhiêu lần sau mười nghìn lần tung. Nhưng đồng xu có hai mặt, và bạn xem được chúng trước khi tung. Còn electron, trước khi có cái chấm của mình, nó có gì?
 
 Chương này nói chính xác lí thuyết biết gì trước chấm đầu tiên, và không biết gì. Trong chương có ít chất và nhiều phép tính nhỏ. Bạn đã giải cái hộp ở Chương 2, nên trong tay bạn có sẵn một bộ hàm sóng để hỏi. Trung bình thì electron ở đâu? Nó nhanh đến đâu? Trong femtô giây tới, đám mây sẽ ra sao? Với mỗi câu hỏi, trước tiên ta tính bằng tay một trường hợp. Rồi ta nhìn lại việc mình vừa làm, và chỉ đến lúc ấy nó mới thành quy tắc. Ở cuối chương có sáu quy tắc trên một trang, và phần còn lại của tập này không cần thêm quy tắc nào.
 

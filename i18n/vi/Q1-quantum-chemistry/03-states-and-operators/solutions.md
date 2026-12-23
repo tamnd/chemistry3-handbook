@@ -68,7 +68,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ope-read-the-list
-*(a)* Các xác suất là 0,09, 0,36 và 0,55, nên các phần góp có độ lớn 0,30, 0,60 và 0,74.
+*(a)* Các xác suất là 0,09; 0,36 và 0,55, nên các phần góp có độ lớn 0,30; 0,60 và 0,74.
 
 *(b)* $(45 \times 0{,}376 + 180 \times 1{,}504 + 275 \times 3{,}384)/500 = 2{,}44$ eV. Không electron nào có năng lượng ấy.
 
@@ -168,7 +168,7 @@ Với xác suất $P$ cho mức trên, trung bình là $E_1 + P(E_j - E_1)$. V�
 
 *(c)* $\sqrt{0{,}553 \times 0{,}447} \times 1{,}128 = 0{,}56$ eV, và $\sqrt{0{,}207 \times 0{,}793} \times 3{,}008 = 1{,}22$ eV. Trạng thái thứ nhất gần hơn, và vẫn còn xa mới là xác định.
 
-*(d)* Không. Các mức là 0,376, 1,504, 3,384 eV và cứ thế.
+*(d)* Không. Các mức là 0,376; 1,504; 3,384 eV và cứ thế.
 
 *(e)* $\langle E\rangle = \sum_j P_jE_j \ge \sum_j P_jE_1 = E_1$, vì mỗi năng lượng ít nhất bằng $E_1$ và các xác suất cộng lại bằng một. Dòng ngắn này là toàn bộ ý tưởng của Chương 7.
 :::
@@ -180,7 +180,7 @@ Trong khi kim của mức 1 quay một vòng thì kim của mức $j$ quay $j^2$
 ::: answer exr:ope-back-at-the-start
 *(a)* Sau $h/E_1$, kim của mức $j$ đã quay đúng $j^2$ vòng. Mọi kim chỉ như lúc đầu. Với 1 nm, thời gian ấy là 11,0 fs.
 
-*(b)* Sau một nửa thời gian, $j$ chẵn đã quay một số nguyên vòng, vì $j^2/2$ là số nguyên. $j$ lẻ còn dư nửa vòng và đổi dấu. Bây giờ hãy nhìn ảnh trong gương: $\psi_j(L - x)$ là $\psi_j(x)$ với $j$ lẻ và $-\psi_j(x)$ với $j$ chẵn. Vậy sau $t_1/2$, trạng thái là ảnh trong gương của lúc đầu, nhân với −1. Đám mây là ảnh trong gương.
+*(b)* Sau một nửa thời gian, kim của mức $j$ chẵn đã quay một số nguyên vòng, vì $j^2/2$ là số nguyên. Kim của mức $j$ lẻ còn dư nửa vòng và đổi dấu. Bây giờ hãy nhìn ảnh trong gương: $\psi_j(L - x)$ là $\psi_j(x)$ với $j$ lẻ và $-\psi_j(x)$ với $j$ chẵn. Vậy sau $t_1/2$, trạng thái là ảnh trong gương của lúc đầu, nhân với −1. Đám mây là ảnh trong gương.
 
 *(c)* Ngọn đồi ở $L/4$, rồi ở $3L/4$, rồi lại ở $L/4$. Kim của các mức 1, 2 và 3 ở $t_1/2$ cho thấy điều này. Mức 1 chỉ ngược lại, mức 2 chỉ như lúc đầu, và mức 3 chỉ ngược lại. Ở giữa các thời điểm ấy, đám mây có nhiều ngọn đồi.
 
