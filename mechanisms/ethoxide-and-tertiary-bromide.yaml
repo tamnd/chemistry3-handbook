@@ -1,0 +1,13 @@
+# One elimination step: the ethoxide ion takes a proton from a neighbour carbon atom, the pair of that bond becomes the double bond, and
+# the bromide ion leaves on the other side.
+id: ethoxide-and-tertiary-bromide
+name: the ethoxide ion and 2-bromo-2-methylpropane
+states:
+  - smiles: "[CH3:1][CH2:9][O-:2].[H:3][CH2:4][C:5]([CH3:6])([CH3:7])[Br:8]"
+    xy: {1: [-1.73, 1.5], 9: [-0.87, 2.0], 2: [0, 1.5], 3: [1.7, 1.0], 4: [1.7, 0], 5: [2.7, 0], 6: [3.2, 0.866], 7: [3.7, 0], 8: [2.7, -1.15]}
+    arrows:
+      - {from: 2, to: 2-3}
+      - {from: 3-4, to: 4-5}
+      - {from: 5-8, to: 8}
+  - smiles: "[CH3:1][CH2:9][O:2][H:3].[CH2:4]=[C:5]([CH3:6])[CH3:7].[Br-:8]"
+    xy: {1: [-1.73, 1.5], 9: [-0.87, 2.0], 2: [0, 1.5], 3: [0.87, 2.0], 4: [1.7, 0], 5: [2.7, 0], 6: [3.2, 0.866], 7: [3.2, -0.866], 8: [1.5, -1.15]}

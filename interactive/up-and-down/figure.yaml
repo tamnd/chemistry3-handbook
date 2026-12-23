@@ -16,12 +16,12 @@ readout:
     label: {en: "Viscosity (mPa s)", vi: "Độ nhớt (mPa s)"}
     digits: 3
   - key: length
-    label: {en: "Length made from both (nm)", vi: "Độ dài tạo từ hai số đó (nm)"}
+    label: {en: "Length made from both (nm)", vi: "Độ dài ghép từ cả hai (nm)"}
     digits: 2
 say:
   start:
     en: "Here all three have the value of 0 °C, so all three points stand at 1."
-    vi: "Ở đây cả ba đều có giá trị tại 0 °C, nên cả ba điểm nằm ở mức 1."
+    vi: "Ở đây cả ba đều có giá trị của 0 °C, nên cả ba điểm nằm ở số 1."
   apart:
     en: "One goes up and one goes down. The length has moved by less than 15 percent."
     vi: "Một đại lượng tăng, một đại lượng giảm. Độ dài chỉ thay đổi chưa đến 15 phần trăm."

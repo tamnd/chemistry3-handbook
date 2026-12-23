@@ -1,11 +1,11 @@
 /* P2, chapter 6: a line through two points of the curve and the tangent between them. The curve is the fit of run 26 of
-   Daniels and Johnston (1921), and the dots are their readings; see figure.yaml. The colours are those of the chapter
+   Daniels and Johnston (1921), and the dots are the points of their table; see figure.yaml. The colours are those of the chapter
    (figs/P2/_p2_06.py), mixed with the ink of the page so that they are light on a dark page. */
 chbFigure("tangent-on-curve", (function () {
   var W = 400, H = 226, GAS = "#4C7391";
   var P0 = 335.34594973652946, K = 0.09002401104994329;       // mmHg, 1/min
   var READ = [[3, 258.4], [4, 236.3], [5, 215.4], [6, 196.1], [7, 179.4], [8, 163.3], [9, 148.5], [10, 135.6], [12, 113.5],
-    [14, 94.9], [16, 79.1], [18, 65.4], [22, 45.6], [26, 32], [30, 22.3]];   // min, mmHg: the readings up to 30 min
+    [14, 94.9], [16, 79.1], [18, 65.4], [22, 45.6], [26, 32], [30, 22.3]];   // min, mmHg: the points up to 30 min
   var X0 = 40, X1 = 372, Y0 = 188, Y1 = 22, END = 30, TOP = 350;
 
   function p(t) { return P0 * Math.exp(-K * t); }

@@ -8,15 +8,15 @@ from chb.figlib import physics as pl
 
 
 def average(t1, t2):
-    """The two readings and the average rate between them (mmHg/min)."""
+    """The two points and the average rate between them (mmHg/min)."""
     p1, p2 = (float(LEFT26[list(T26).index(t)]) for t in (t1, t2))
     return p1, p2, (p1 - p2) / (t2 - t1)
 
 
 @figure("p2-06-two-averages", size=(WIDE, 2.7), aspect="auto", kind="graph",
         alt="A graph of the pressure of N2O5 against time. The points fall fast at first and then slowly. A straight "
-            "line joins the readings at 3 and 9 minutes, with the slope 18.3 mmHg per minute. A second line joins the "
-            "readings at 22 and 30 minutes, with the slope 2.9 mmHg per minute.")
+            "line joins the points at 3 and 9 minutes, with the slope 18.3 mmHg per minute. A second line joins the "
+            "points at 22 and 30 minutes, with the slope 2.9 mmHg per minute.")
 def two_averages(c):
     pl.plot_frame(c, 0, 40, 0, 300, x="t", y="p", xunit="min", yunit="mmHg", xticks=range(0, 41, 10),
                   yticks=range(0, 301, 100))

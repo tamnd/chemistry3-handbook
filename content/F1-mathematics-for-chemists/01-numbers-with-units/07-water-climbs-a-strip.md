@@ -74,7 +74,7 @@ It is not. In @sec:the-units-check-the-equation each molecule went its own way, 
 ## A length again {#sec:uni-strip-length}
 
 What decides the number? The pull comes from the surface tension $\gamma$ (@def:sti-surface-tension), and the brake is the viscosity $\eta$. Divide them, and look at the units:
-$$ \frac{\gamma}{\eta} = \frac{0.0720\,\mathrm{N/m}}{0.890\times10^{-3}\,\mathrm{Pa\,s}} = 81\,\frac{\mathrm{m}}{\mathrm{s}}. $$ {#eq:uni-pull-over-brake}
+$$ \frac{\gamma}{\eta} = \frac{\qty{0.0720}{}\,\mathrm{N/m}}{\qty{0.890e-3}{}\,\mathrm{Pa\,s}} = 81\,\frac{\mathrm{m}}{\mathrm{s}}. $$ {#eq:uni-pull-over-brake}
 
 It is a speed, and all water at 25 °C has the same one. The slope of the strip is a length times a speed. So the slope divided by $\gamma/\eta$ is a length, and it belongs to the paper: 12.6 × 10⁻⁶ m²/s divided by 81 m/s is 0.16 µm. Compute it for your filter.
 
