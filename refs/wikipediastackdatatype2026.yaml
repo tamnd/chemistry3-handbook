@@ -1,0 +1,11 @@
+key: wikipediastackdatatype2026
+type: web
+title: "Stack (abstract data type)"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Stack_(abstract_data_type)"
+accessed: 2026-12-23
+open: true
+note: "What a stack is, and who had the idea: Turing in 1946, Samelson and Bauer in 1955 with a patent in 1957, and Hamblin in 1954."
+uses:
+  F5/01: "The word stack and its history."
