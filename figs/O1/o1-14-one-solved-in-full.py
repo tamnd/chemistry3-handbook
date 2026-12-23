@@ -2,7 +2,7 @@
 
 import numpy as np
 import yaml
-from _o1_14 import page, state, step, words
+from _o1_14 import INKS, page, state, step, words
 
 from chb.figlib import FULL, figure
 
@@ -16,7 +16,7 @@ def chair(c, x, y, size):
     at = {n: np.array([x, y]) + size * np.asarray(p) for n, p in xy.items()}
     for a, b in ((1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 1), (4, 8), (8, 9), (8, 10), (8, 11)):
         strong = {a, b} in ({2, 3}, {5, 6})
-        c.segment(at[a], at[b], color="accent" if strong else "ink", width=2.0 if strong else 0.9)
+        c.segment(at[a], at[b], color=INKS[3] if strong else "ink", width=2.0 if strong else 0.9)
     q = at[1] + 0.8 * size * np.array([-0.93, -0.27])
     c.segment(at[1], q, color="ink", width=0.9)
     words(c, q[0] - 0.22, q[1] - 0.05, "Br", "#5C0A0A")
@@ -44,17 +44,17 @@ def one_in_full(c):
     page(c, FULL, H)
     m = step("cis-bromide-and-methoxide")
     state(c, m, 1, 0.3, 6.9, bond=0.92)
-    words(c, 3.3, 8.55, "cis", "series1")
+    words(c, 3.3, 8.55, "cis", INKS[0])
     words(c, 3.7, 4.95, "a hydrogen atom exactly opposite", "mutedtext")
     chair(c, 9.7, 6.95, 0.9)
-    words(c, 10.6, 8.55, "trans", "series2")
+    words(c, 10.6, 8.55, "trans", INKS[3])
     words(c, 10.3, 4.95, "only bonds of the ring opposite", "mutedtext")
     c.segment((0.2, 4.6), (13.2, 4.6), color="light", width=0.8)
-    curve(c, [(0.6, 1.35), (3.0, 3.1), (5.6, 0.4)], "series1")
-    curve(c, [(7.2, 1.2), (8.6, 3.0), (9.7, 2.35), (11.0, 4.1), (12.9, 0.4)], "series2")
-    words(c, 0.4, 0.95, "cis", "series1", "right")
+    curve(c, [(0.6, 1.35), (3.0, 3.1), (5.6, 0.4)], INKS[0])
+    curve(c, [(7.2, 1.2), (8.6, 3.0), (9.7, 2.35), (11.0, 4.1), (12.9, 0.4)], INKS[3])
+    words(c, 0.4, 0.95, "cis", INKS[0], "right")
     words(c, 3.0, 3.4, "the step", "mutedtext")
-    words(c, 7.0, 0.8, "trans", "series2", "right")
+    words(c, 7.0, 0.8, "trans", INKS[3], "right")
     words(c, 9.7, 1.95, "chair turned over", "mutedtext")
     words(c, 11.2, 4.3, "the step", "mutedtext", "right")
     for x in (4.6, 11.8):
