@@ -21,7 +21,7 @@ Cả bài thực hành này diễn ra trên giấy. Bếp vẫn nguội, không 
 1. **Viết.** Trên một tờ giấy, hãy tả cách làm bữa sáng ở phần mở đầu, từ một cái bàn bếp trống cho đến một cái đĩa không còn mảnh vỏ nào. Dùng nhiều nhất mười dòng có đánh số. Thời gian là mười phút.
 2. **Đưa cho người khác.** Bây giờ bạn của bạn là một cái máy biết đọc và biết vẽ. Cái máy chưa bao giờ nhìn thấy một căn bếp. Nó đọc to dòng 1 và vẽ đúng điều dòng ấy nói, không vẽ gì khác. Chỗ nào một dòng hiểu được theo hai cách, cái máy chọn cách mà bạn *không* định nói.
 3. **Im lặng.** Đây là phần khó. Bạn không được giải thích, gật đầu hay rên lên. Hãy đánh một dấu chéo nhỏ bên cạnh mỗi dòng mà hình vẽ không đúng ý bạn.
-4. **Sửa.** Sửa trang giấy, và gạch một đường qua chỗ sai. Rồi đưa nó cho một cái máy thứ hai, hoặc để cái máy thứ nhất làm lại từ đầu.
+4. **Sửa.** Sửa trang giấy, và gạch một nét qua chỗ sai. Rồi đưa nó cho một cái máy thứ hai, hoặc để cái máy thứ nhất làm lại từ đầu.
 5. **Đổi chỗ.** Bây giờ bạn của bạn viết, và bạn là cái máy.
 
 :::
