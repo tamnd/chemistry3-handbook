@@ -1,0 +1,11 @@
+key: pubchemfile162026
+type: web
+title: PubChem, compound 7478, GHS classification
+publisher: National Center for Biotechnology Information, U.S. National Library of Medicine
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/7478#section=GHS-Classification
+accessed: 2026-12-23
+open: true
+note: "The page collects the hazard classes from several places. Shares that it names for the reports to the European Chemicals Agency: H302 in 38.4%, H315 in 43%, H319 in 40.4%, H335 in 17.5%."
+uses:
+  A2/14: "The hazard line of file 16. Read through the open interface of PubChem, section GHS Classification."
