@@ -76,7 +76,7 @@ In 2 any of the nine hydrogen atoms will do, and all give the same alkene. In 3 
 ::: solution exr:eli-preference-again
 1. $156/(156 + 35) = 0.817$ and $106/(106 + 44) = 0.707$.
 2. Both have two inner and three outer hydrogen atoms. So $q = \frac{156}{35}\cdot\frac{3}{2} = 6.7$ and $q = \frac{106}{44}\cdot\frac{3}{2} = 3.6$.
-3. At 80 °C, $\const{R}T$ is 2.94 kJ/mol. Then $2.94 \times \ln 6.7 = 5.6$ and $2.94 \times \ln 3.6 = \qty{3.8}{kJ/mol}$.
+3. At 80 °C, $RT$ is 2.94 kJ/mol. Then $2.94 \times \ln 6.7 = 5.6$ and $2.94 \times \ln 3.6 = \qty{3.8}{kJ/mol}$.
 4. Both make a double bond with two groups, so the rule foretells the same for both. The rule sees only the number of groups. The longer chain takes more room beside the double bond that forms, and this is one possible reason for the smaller preference. The table does not test it.
 :::
 
@@ -148,7 +148,7 @@ A helpful sentence for B is: "Put your pencil on a pair of electrons before you 
 
 ::: solution exr:eli-amyl-pair
 1. At 65 °C there are $49.4/50.6 = 0.976$ molecules of alkene for each molecule that is exchanged, and at 83 °C there are $53.4/46.6 = 1.146$. Then
-$$ \Delta = \frac{\const{R}\,\ln(1.146/0.976)}{1/338.15 - 1/356.15} = \qty{8.9}{kJ/mol}. $$
+$$ \Delta = \frac{R\,\ln(1.146/0.976)}{1/338.15 - 1/356.15} = \qty{8.9}{kJ/mol}. $$
 2. From 65 to 50 °C the ratio falls by the factor $\exp\!\left[-\frac{8910}{8.314}\left(\frac{1}{323.15} - \frac{1}{338.15}\right)\right] = 0.863$. It becomes 0.843, and the share is $0.843/1.843 = 45.7$ %.
 3. The gap was 9.1 parts, and the temperature explains $49.4 - 45.7 = 3.7$ of them. A gap of 5.4 is left.
 4. If the first share is too low by one and the second one too high by one, the true difference is only 4.5 kJ/mol. The other way round it is 13.4 kJ/mol. Then the foretold share lies between 43 and 49 %. The chloride with 40.3 % is still outside, but not by much. If the shares can be wrong by 3 parts, as the group once said for other bromides, the gap means little. A fair sentence is this: "The pair agrees less well than the first one, and a measurement at the same temperature would decide it."
@@ -175,16 +175,16 @@ Both molecules cross the pass at the same height. Write down the two climbs, and
 :::
 
 ::: answer exr:eli-isotope-and-heat
-1. $k_\mathrm{H}/k_\mathrm{D} = \mathrm{e}^{\Delta/\const{R}T}$ with $\Delta = \qty{4.6}{kJ/mol}$. 2. 6.4, 5.4 and 4.4. 3. At 126 °C. 4. The factor goes toward 1, but only slowly.
+1. $k_\mathrm{H}/k_\mathrm{D} = \mathrm{e}^{\Delta/RT}$ with $\Delta = \qty{4.6}{kJ/mol}$. 2. 6.4, 5.4 and 4.4. 3. At 126 °C. 4. The factor goes toward 1, but only slowly.
 :::
 
 ::: solution exr:eli-isotope-and-heat
 1. The light molecule climbs $E$, and the heavy one climbs $E + \Delta$. With the same factor in front of both,
-$$ \frac{k_\mathrm{H}}{k_\mathrm{D}} = \frac{\mathrm{e}^{-E/\const{R}T}}{\mathrm{e}^{-(E + \Delta)/\const{R}T}} = \mathrm{e}^{\Delta/\const{R}T}. $$
+$$ \frac{k_\mathrm{H}}{k_\mathrm{D}} = \frac{\mathrm{e}^{-E/RT}}{\mathrm{e}^{-(E + \Delta)/RT}} = \mathrm{e}^{\Delta/RT}. $$
 The height $E$ drops out. You need only the difference.
-2. $\const{R}T$ is 2.48, 2.73 and 3.10 kJ/mol. So the factors are $\mathrm{e}^{1.86} = 6.4$, $\mathrm{e}^{1.69} = 5.4$ and $\mathrm{e}^{1.48} = 4.4$.
-3. From $\Delta/\const{R}T = \ln 4 = 1.386$ you get $T = 4600/(8.314 \times 1.386) = \qty{399}{K}$, which is 126 °C.
-4. When $T$ grows without end, the exponent goes to zero and the factor goes to 1. In this sense the friend is right. But a factor of 1.1 would need $\Delta/\const{R}T = 0.095$, and that is far above 5000 K. No molecule of this chapter stays whole there.
+2. $RT$ is 2.48, 2.73 and 3.10 kJ/mol. So the factors are $\mathrm{e}^{1.86} = 6.4$, $\mathrm{e}^{1.69} = 5.4$ and $\mathrm{e}^{1.48} = 4.4$.
+3. From $\Delta/RT = \ln 4 = 1.386$ you get $T = 4600/(8.314 \times 1.386) = \qty{399}{K}$, which is 126 °C.
+4. When $T$ grows without end, the exponent goes to zero and the factor goes to 1. In this sense the friend is right. But a factor of 1.1 would need $\Delta/RT = 0.095$, and that is far above 5000 K. No molecule of this chapter stays whole there.
 :::
 
 ::: hint exr:eli-guess-a-ring
@@ -265,5 +265,5 @@ Ask for each order which charge appears in the middle, and at which atom.
 2. With the proton first a negative charge would stay at a carbon atom. That is dear (@def:hil-carbanion), and here no group is near that could take the charge over.
 3. When the OH group leaves, the carbon atom becomes poor in electrons. The nitrogen atom next to it leans its lone pair over and shares the plus charge. So the bond to oxygen can break first, or it can be far ahead of the bond to hydrogen. The source calls the step "E1-like": there is much plus charge on the way, but perhaps never a free cation [@soderberg2022elimination].
 4. A strong base is a poor leaving group (@sec:sub-leaver). So an acid group of the enzyme hands a proton to the oxygen atom, and the neutral water molecule goes. This is what we expect from Chapter 8, and it is a common way in enzymes.
-5. The molecule lies in a pocket that fits one shape. There one hydrogen atom stands before the base of the enzyme, and the leaving group stands before the acid group. The other shapes do not fit, so their products do not appear. The pocket does what the ring did in Section 9.3: it stops the turn.
+5. The molecule lies in a pocket that fits one shape. There one hydrogen atom stands before the base of the enzyme, and the leaving group stands before the acid group. The other shapes do not fit, so their products do not appear. The pocket does what the ring did in @sec:eli-ring: it stops the turn.
 :::
