@@ -13,7 +13,7 @@ SHELVES = {
  "T": "Technology, catalysis, energy and industry", "X": "Frontiers",
 }
 DATA = """
-S1|What Things Are Made Of|elementary|1,2|200||||
+S1|What Things Are Made Of|elementary|1,2|297||||
 S2|Water, Ice and Steam|elementary|1,2|200||||
 S3|Mixing and Separating|elementary|2,3|140|S1,S2|||
 S4|Cooking, Rusting and Burning|elementary|3,4|150|S3|||
@@ -39,7 +39,7 @@ S23|The School Chemistry Laboratory|high|10,11,12|280|S15|S22|S23|
 S24|Olympiad Chemistry: Physical and Inorganic|high|11,12|400|S20|S24||
 S25|Olympiad Chemistry: Organic, Analytical and Biological|high|12|400|S22,S23,S24|||
 F1|Mathematics for Chemists|undergraduate|1|604|S17|N1,A1||65
-F2|Laboratory Practice and Safety|undergraduate|1|576|S23|||47
+F2|Laboratory Practice and Safety|undergraduate|1|758|S23|||47
 F3|Measurement and Statistics for Chemists|undergraduate|1|698|S23|P1|F2|79,80
 F4|The Language of Chemistry: Names, Formulas and Structures|undergraduate|1|300|S21|||20,21,78
 F5|Programming and Data for Chemists|undergraduate|2|380|F1,F3|C1||65
@@ -351,7 +351,8 @@ PAGES = {"elementary":(120,200),"middle":(200,280),"high":(250,400),"undergradua
 # A volume whose budget comes from built drafts and leaves the range of its level (D17), with the reason
 PAGES_FROM_DRAFTS = {
  "F1": "13 chapters at the size of the built chapters of P2, with the solutions in the print (docs/plan/volumes/F1.md, section 2.3).",
- "F2": "14 chapters at the size of the built Chapter 4, with the labs and the solutions in the print (docs/plan/volumes/F2.md, section 2.3).",
+ "F2": "counted in the draft of the whole volume: 14 chapters 638, front matter 20, back matter with the index 28, solutions 72 (docs/plan/volumes/F2.md, section 2.3).",
+ "S1": "counted in the draft of the whole volume in 14 pt type: 11 chapters 232, front matter 16, back matter with the index 21, solutions 28 (docs/plan/volumes/S1.md, section 2.4).",
  "F3": "counted in the draft of the whole volume: 13 chapters 612, front matter 18, back matter with the index 18, solutions 50 (docs/plan/volumes/F3.md, section 2.3).",
  "O1": "counted in the draft of the whole volume: 14 chapters 650, solutions 78, index 2; front and back matter 30 from the plan (docs/plan/volumes/O1.md, section 2.3).",
  "P3": "from drafts of all chapters: 14 chapters 680, solutions 60 from their words, index 2; front and back matter 30 from the plan (docs/plan/volumes/P3.md, section 2.3).",
