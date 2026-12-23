@@ -1,0 +1,6 @@
+"A curve through 1 at thickness 1, 4 at thickness 2 and 9 at thickness 3. A dashed straight line gives only 2 and 3. A point with a bar at thickness 2 stands on the curve: 4.0 with an uncertainty of 0.8. A small mark shows that the time is 0.64 at thickness 0.8.": "Một đường cong qua 1 ở độ dày 1, 4 ở độ dày 2 và 9 ở độ dày 3. Một đường thẳng nét đứt chỉ cho 2 và 3. Một điểm có thanh sai số ở độ dày 2 nằm trên đường cong: 4,0 với độ không đảm bảo 0,8. Một dấu nhỏ cho thấy ở độ dày 0,8 thời gian là 0,64."
+"$\\text{thickness, one layer} = 1$": "$\\text{độ dày, một lớp} = 1$"
+"$\\text{time}$": "$\\text{thời gian}$"
+"if time went like thickness": "nếu thời gian tỉ lệ với độ dày"
+"two layers, 4.0 $\\pm$ 0.8": "hai lớp, 4,0 $\\pm$ 0,8"
+"stretched to 0.8": "kéo căng: 0,8"

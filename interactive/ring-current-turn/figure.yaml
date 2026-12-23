@@ -1,0 +1,39 @@
+# A2, chapter 7. Benzene (places of the atoms as in structures/benzene.yaml) with field lines of its ring current. The lines are computed for two circles
+# of current with the radius of the ring, 0.64 angstroms above and below it (figs/A2/_a2_07.py, field_line). The still picture is figs/A2/a2-07-ring-in-space.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: angle
+    label: {en: "Between your line of sight and the ring", vi: "Góc giữa hướng nhìn và mặt phẳng vòng"}
+    unit: "°"
+    digits: 0
+say:
+  edge:
+    en: "You look at the edge. The lines go down through the middle and come up at the hydrogens. The two blue marks sit where the lines go down."
+    vi: "Bạn nhìn vào cạnh vòng. Các đường sức đi xuống qua giữa vòng và đi lên ở chỗ các hydrogen. Hai dấu xanh nằm ở chỗ đường sức đi xuống."
+  between:
+    en: "Follow one line with your eyes: down inside the ring, and up outside it."
+    vi: "Hãy đưa mắt theo một đường sức: đi xuống ở trong vòng, đi lên ở ngoài vòng."
+  face:
+    en: "You look at the ring from its flat side. One blue mark lies in front of the middle. The field lines spread out like the spokes of a wheel."
+    vi: "Bạn nhìn vào mặt phẳng của vòng. Một dấu xanh nằm trước tâm vòng. Các đường sức toả ra như nan hoa của bánh xe."
+# By hand: the axis of the ring stands upright, and only the tilt moves it out of the page, so the angle is the size of the tilt.
+checks:
+  - in: {turn: 10, tilt: 0}
+    out: {angle: 0, say: edge}
+  - in: {turn: 0, tilt: 20}
+    out: {angle: 20, say: between}
+  - in: {turn: 40, tilt: -90}
+    out: {angle: 90, say: face}

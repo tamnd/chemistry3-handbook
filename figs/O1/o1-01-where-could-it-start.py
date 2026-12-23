@@ -1,4 +1,4 @@
-"""O1, Chapter 1, fig:car-where-start. A chain of four carbons and a chain of four oxygens, with every free pair."""
+"""O1, Chapter 1, fig:car-where-start. A chain of four carbons and a chain of four oxygens, with every lone pair."""
 
 from _o1_01 import STRUT, WRONG, page, read, whole, ray
 
@@ -6,15 +6,15 @@ from chb.figlib import FULL, figure
 
 
 @figure("o1-01-where-could-it-start", size=(FULL, 1.75), aspect="auto", kind="drawing",
-        alt="Left, butane with a letter for each atom: four carbon atoms, ten hydrogen atoms and thirteen lines, and no free pair. Right, four "
-            "oxygen atoms in a row with a hydrogen at each end. Each oxygen atom has two free pairs, eight in all.")
+        alt="Left, butane with a letter for each atom: four carbon atoms, ten hydrogen atoms and thirteen lines, and no lone pair. Right, four "
+            "oxygen atoms in a row with a hydrogen at each end. Each oxygen atom has two lone pairs, eight in all.")
 def where(c):
     page(c, FULL, 1.75)
     mol = read("butane").with_hydrogens()
     assert len(mol.atoms) == 14 and len(mol.bonds) == 13
     whole(c, read("butane"), (3.1, 2.75), 0.82)
     c.text((3.1, 0.72), STRUT + "a chain of carbon")
-    c.text((3.1, 0.25), STRUT + "no free pair, no gap", color="mutedtext")
+    c.text((3.1, 0.25), STRUT + "no lone pair, no gap", color="mutedtext")
     c.segment((6.75, 0.4), (6.75, 4.1), color="light", width=0.8)
     b, x = 0.95, 7.65
     letters = "HOOOOH"
@@ -33,4 +33,4 @@ def where(c):
                     c.circle((m[0] + 0.085 * e, m[1]), 0.05, n=20, fill=WRONG, color=None)
     assert pairs == 8 and 4 * 6 + 2 == 2 * (5 + pairs)
     c.text((10.0, 0.72), STRUT + "a chain of oxygen")
-    c.text((10.0, 0.25), STRUT + "eight free pairs on four atoms", color=WRONG)
+    c.text((10.0, 0.25), STRUT + "eight lone pairs on four atoms", color=WRONG)

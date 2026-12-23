@@ -51,7 +51,9 @@
   term:
     en: condensation
     vi: sự ngưng tụ
-  home: S2/06-the-crying-can
+  forms:
+    en: [condenses]
+  home: S2/06-the-crying-can/02-out-of-the-air
   prerequisites: [evaporation]
 - id: water-cycle
   term:
@@ -460,3 +462,41 @@
     en: [links between structure and property]
   home: S14/12-from-structure-to-property/01-four-questions-for-a-solid
   prerequisites: [intermolecular-force, giant-covalent-structure, ionic-lattice, metallic-bond]
+- id: relative-gas-density
+  term:
+    en: relative gas density
+    vi: tỉ khối của chất khí
+  forms:
+    en: [relative gas densities]
+  home: S15/04-the-quarrel-at-karlsruhe/02-equal-volumes-equal-numbers
+  prerequisites: [relative-atomic-mass]
+- id: stoichiometric-coefficient
+  term:
+    en: coefficient
+    vi: hệ số
+  forms:
+    en: [coefficients]
+  home: S15/06-reading-an-equation-aloud/02-the-large-and-the-small-number
+  prerequisites: [chemical-equation]
+- id: reagent-in-excess
+  term:
+    en: reagent in excess
+    vi: chất dư
+  forms:
+    en: [reagents in excess]
+  home: S15/07-who-runs-out-first
+  prerequisites: [limiting-reagent]
+- id: theoretical-yield
+  term:
+    en: theoretical yield
+    vi: khối lượng sản phẩm theo lí thuyết
+  forms:
+    en: [theoretical yields]
+  home: S15/08-never-all-of-it/01-promised-and-made
+  prerequisites: [limiting-reagent]
+- id: parts-per-million
+  term:
+    en: parts per million
+    vi: phần triệu
+  home: S15/09-moles-in-water
+  prerequisites: [mass-fraction]

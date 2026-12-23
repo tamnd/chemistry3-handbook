@@ -20,7 +20,7 @@ An atom with one bond can only be an end. Hydrogen is such an atom. @fig:car-fou
 The same story from left to right: one electron pair less to keep, one bond more to give. The dots are the pairs that stay at the atom.
 :::
 
-@fig:car-four-places shows where the number comes from. Carbon has four outer electrons. It shares all of them, and eight electrons then stand around it. Nitrogen has five. It shares three, and two stay behind as a free pair. Oxygen has six. It shares two and keeps two pairs. Keep these free pairs in mind. In a moment they will matter more than the number of bonds.
+@fig:car-four-places shows where the number comes from. Carbon has four outer electrons. It shares all of them, and eight electrons then stand around it. Nitrogen has five. It shares three, and two stay behind as a lone pair. Oxygen has six. It shares two and keeps two pairs. Keep these lone pairs in mind. In a moment they will matter more than the number of bonds.
 
 Four bonds also allow different ways to join the same two atoms. Two carbon atoms can share one pair, two pairs or three (@fig:car-one-two-three). With each pair they come closer together, and fewer places are left for others. You met the numbers in Volume P1 (@sec:lew-length-and-strength).
 
@@ -52,7 +52,7 @@ Part of the reason is a number. @fig:car-strengths compares how much energy it t
 The energy of a single bond between two equal atoms. We calculated it from heats of formation [@wagman1968], as in Volume P1. The atoms carry nothing but hydrogen besides.
 :::
 
-A bond between two carbons costs 331 kJ/mol. For two silicon atoms it is 199, for two nitrogen atoms 158 and for two oxygen atoms 144. A silicon atom is larger, so its bond is longer and the shared pair is held less firmly. Nitrogen and oxygen are smaller than carbon. Their bonds should then be stronger, and they are the weakest of the four. In $\ce{H2N-NH2}$ and $\ce{HO-OH}$, free pairs stand on both neighbours, close together, and they push each other away. Carbon in a chain has no free pair, so nothing of this kind weakens its bond.
+A bond between two carbons costs 331 kJ/mol. For two silicon atoms it is 199, for two nitrogen atoms 158 and for two oxygen atoms 144. A silicon atom is larger, so its bond is longer and the shared pair is held less firmly. Nitrogen and oxygen are smaller than carbon. Their bonds should then be stronger, and they are the weakest of the four. In $\ce{H2N-NH2}$ and $\ce{HO-OH}$, lone pairs stand on both neighbours, close together, and they push each other away. Carbon in a chain has no lone pair, so nothing of this kind weakens its bond.
 
 ::: check chk:car-chain-numbers
 1. How many places for other atoms are left on a carbon atom in the middle of an unbranched chain? How many on a nitrogen atom, and on an oxygen atom?
@@ -67,12 +67,12 @@ A strong bond is not the whole answer. Air is full of oxygen, and a chain that l
 A reaction needs a beginning. Somewhere an electron pair must be free to go, or a place must be free to take one in. Much of this volume is about such places, and @fig:car-where-start shows how you look for them.
 
 ::: figure fig:car-where-start {fig=o1-01-where-could-it-start width=1}
-Two chains with four atoms. On the oxygen chain, each atom has two free pairs. On the carbon chain you look for a free pair and find none.
+Two chains with four atoms. On the oxygen chain, each atom has two lone pairs. On the carbon chain you look for a lone pair and find none.
 :::
 
-Go along the carbon chain with your finger. Every carbon has four bonds and eight electrons. There is no free pair, and there is no gap. A partner that is to react with this chain must first pull a bond apart, and at room temperature almost no visitor brings enough energy for that. The oxygen chain is another matter. Its bonds are weak, and free pairs sit on every atom. $\ce{H2O2}$ with two oxygen atoms in a row is sold in water, as a bleach. $\ce{H2O4}$ with four in a row is not a thing that you can put into a bottle.
+Go along the carbon chain with your finger. Every carbon has four bonds and eight electrons. There is no lone pair, and there is no gap. A partner that is to react with this chain must first pull a bond apart, and at room temperature almost no visitor brings enough energy for that. The oxygen chain is another matter. Its bonds are weak, and lone pairs sit on every atom. $\ce{H2O2}$ with two oxygen atoms in a row is sold in water, as a bleach. $\ce{H2O4}$ with four in a row is not a thing that you can put into a bottle.
 
-And silicon? It has no free pair either. But the atom is large, and four small hydrogens do not cover it. There is room for a fifth neighbour to come near, and a water molecule has free pairs to bring. A silicon chain with hydrogen can therefore begin to react without breaking first (@fig:car-silicon). Oxygen gas goes another way, with single electrons, and Chapter 12 has it. What it turns into lasts for ages: in quartz, each bond between silicon and oxygen is worth 466 kJ/mol, much more than the 199 of the bond in the chain. $\ce{Si2H6}$ is much more reactive than ethane, and it can catch fire in air by itself, without a match [@wikipediadisilane2026]. Ethane, its brother with carbon, stays as it is in air until there is a spark or a flame.
+And silicon? It has no lone pair either. But the atom is large, and four small hydrogens do not cover it. There is room for a fifth neighbour to come near, and a water molecule has lone pairs to bring. A silicon chain with hydrogen can therefore begin to react without breaking first (@fig:car-silicon). Oxygen gas goes another way, with single electrons, and Chapter 12 has it. What it turns into lasts for ages: in quartz, each bond between silicon and oxygen is worth 466 kJ/mol, much more than the 199 of the bond in the chain. $\ce{Si2H6}$ is much more reactive than ethane, and it can catch fire in air by itself, without a match [@wikipediadisilane2026]. Ethane, its brother with carbon, stays as it is in air until there is a spark or a flame.
 
 ::: figure fig:car-silicon {fig=o1-01-silicon-chain-in-air width=1}
 A water molecule comes from the side to a carbon and to a silicon atom in a chain. The chains are pressed flat. The circles have the size of the atoms in a bond, drawn to one scale.
@@ -88,10 +88,10 @@ Now you can answer the question about life and the rocks. There is plenty of sil
 Carbon and its neighbours in the periodic table, and what each of them does with atoms of its own kind at room temperature.
 :::
 
-One neighbour spoils a rule that is too simple. Sulfur makes chains and rings of its own atoms, and it has free pairs. The yellow powder in the picture is made of rings with eight sulfur atoms, and it lies in the air for years. So a free pair is a place where a reaction *could* begin. It is no promise that one will. How often a reaction does begin is a question about the height of a hill, and Section 1.3 looks at it.
+One neighbour spoils a rule that is too simple. Sulfur makes chains and rings of its own atoms, and it has lone pairs. The yellow powder in the picture is made of rings with eight sulfur atoms, and it lies in the air for years. So a lone pair is a place where a reaction *could* begin. It is no promise that one will. How often a reaction does begin is a question about the height of a hill, and Section 1.3 looks at it.
 
 ::: law law:car-why-chains (Why carbon makes chains) {evidence=lab:car-strong-chains lean="none: a summary of measured energies and of a model of the bond"}
-A carbon chain lasts because of two things together. A bond between two carbon atoms is strong. And in the chain, a carbon atom has no free electron pair and no empty place where a partner could begin. The four bonds are the reason for something else: there is room for branches and for other atoms, so there are many kinds of chains.
+A carbon chain lasts because of two things together. A bond between two carbon atoms is strong. And in the chain, a carbon atom has no lone pair and no empty place where a partner could begin. The four bonds are the reason for something else: there is room for branches and for other atoms, so there are many kinds of chains.
 :::
 
 With the two reasons you can judge a chain that you have never seen. @fig:car-which-lasts has four for the third question below.
@@ -101,7 +101,7 @@ For question 3. Four chains. The hydrogens are written with their atoms.
 :::
 
 ::: check chk:car-what-waits
-1. In which of these does an atom with a free pair sit: $\ce{CH3CH3}$, $\ce{CH3OH}$, $\ce{CH3NH2}$, $\ce{CH3CH2CH3}$?
+1. In which of these does an atom with a lone pair sit: $\ce{CH3CH3}$, $\ce{CH3OH}$, $\ce{CH3NH2}$, $\ce{CH3CH2CH3}$?
 2. A friend says: "Silicon and hydrogen make no long chains that last in air, because the bond to oxygen is so strong." What is right about this sentence, and what is missing?
 3. Which one of the chains in @fig:car-which-lasts would you expect to lie in the air for years, and why not the other three?
 :::

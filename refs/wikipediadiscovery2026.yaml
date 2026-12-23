@@ -1,0 +1,11 @@
+key: wikipediadiscovery2026
+type: web
+title: "Discovery of chemical elements"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+accessed: 2026-12-23
+open: true
+note: "The table gives one year for the first notice of an element and one for the first sample. Both are open to dispute for many elements."
+uses:
+  I1/14: "Years and names on the line of time."

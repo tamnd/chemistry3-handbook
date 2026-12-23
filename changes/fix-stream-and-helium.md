@@ -1,0 +1,2 @@
+- Fixed: S13 Chapter 1 and S14 Chapter 5 now give one reason for the bent stream of water: the balloon gives the stream a charge. S14 has a second source for it, with drops of water and of octane.
+- Fixed: P1 Chapter 5 no longer calls 54.418 eV of the helium ion a measured value. NIST computes it, and the measured line of the ion is the test.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="131.4pt" viewBox="0 0 377.76 131.4">
 <!-- figure p1-02-atom-molecule-mole from figs/P1/p1-02-atom-molecule-mole.py, function atom_molecule; fig:mol-atom-molecule-mole -->
-<metadata id="m3-figure">{"name": "p1-02-atom-molecule-mole", "source": "figs/P1/p1-02-atom-molecule-mole.py", "function": "atom_molecule", "labels": ["fig:mol-atom-molecule-mole"], "sha256": "ed058e1db1a43912a561687f0d867d59b4a17e436627da664082c607b6a70944", "kind": "particles", "sidecar": "5f1e6eadb71fa3b1bafb5c7ede2a07e81d80e5fb21ff938c07263c43c553d800", "alt": "Three boxes with six units each. The first has 6 single oxygen atoms, and one mole of them has 16.00 g. The second has 6 pairs of oxygen atoms, which are oxygen molecules, 32.00 g for a mole. The third has a block of 6 sodium ions and 6 chloride ions, 58.44 g for a mole of pairs."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-atom-molecule-mole", "source": "figs/P1/p1-02-atom-molecule-mole.py", "function": "atom_molecule", "labels": ["fig:mol-atom-molecule-mole"], "sha256": "ed058e1db1a43912a561687f0d867d59b4a17e436627da664082c607b6a70944", "kind": "particles", "sidecar": "fb8821155b931b1be38ad9e205711d1f87b2ca6832b5fb9085cca8910025ff91", "alt": "Three boxes with six units each. The first has 6 single oxygen atoms, and one mole of them has 16.00 g. The second has 6 pairs of oxygen atoms, which are oxygen molecules, 32.00 g for a mole. The third has a block of 6 sodium ions and 6 chloride ions, 58.44 g for a mole of pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

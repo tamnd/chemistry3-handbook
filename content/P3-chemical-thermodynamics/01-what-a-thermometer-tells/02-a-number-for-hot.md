@@ -55,7 +55,7 @@ The ratio of the two pressures against the density in the bulb. Three gases, thr
 *The lines.* Carbon dioxide goes from 1.36702 to 1.37025 on 0.03 mol/L. That is 0.00108 for each 0.01 mol/L. One step below 0.01 mol/L is zero density, and there the ratio is $1.36702 - 0.00108 = 1.36594$. Nitrogen has steps of 0.00023, so it gives $1.36618 - 0.00023 = 1.36595$. For helium the steps are too small to see, and it gives 1.36595.
 
 *The temperature.* With 273.16 K for the triple point,
-$$ T = 1.36595 \times \qty{273.16}{K} = \qty{373.12}{K}, \qquad \qty{373.12}{K} - \qty{273.15}{K} = \qty{99.97}{°C}. $$
+$$ T = \qty{1.36595}{} \times \qty{273.16}{K} = \qty{373.12}{K}, \qquad \qty{373.12}{K} - \qty{273.15}{K} = \qty{99.97}{°C}. $$
 
 *A look back.* The value that these tables have for the boiling point of water is \qty{373.124}{K} [@nistfluid2026]. And if you had trusted one bulb of carbon dioxide at 0.04 mol/L? Then $1.37025 \times 273.16 = \qty{374.30}{K}$, more than one degree too much.
 :::
@@ -77,7 +77,7 @@ The people who made these tables built them so that each gas becomes ideal at lo
 Until 2019 the kelvin was defined by the triple point of water: it had exactly 273.16 K, and all else was measured against it [@nistkelvinhistory]. Since May 2019 it is defined by a number for the energy. The [constant of Boltzmann]{.idx} is exactly $k_\mathrm{B} = \qty{1.380649e-23}{J/K}$ [@sibrochure2019]. In a gas of single atoms each atom has on the average the energy $\frac{3}{2}k_\mathrm{B}T$, as @eq:gas-kinetic says. So now a temperature is an energy for each particle, divided by $k_\mathrm{B}$. Nothing has changed for the user. The triple point is still at 273.16 K, only that this is now a measured value with a tiny uncertainty.
 
 The other two scales are only a new zero and a new step (@fig:zer-three-scales). A degree Celsius is as large as a kelvin, and 0 °C is 273.15 K, exactly:
-$$ t/\mathrm{°C} = T/\mathrm{K} - 273.15. $$ {#eq:zer-celsius}
+$$ t/\mathrm{°C} = T/\mathrm{K} - \qty{273.15}{}. $$ {#eq:zer-celsius}
 A degree Fahrenheit is smaller, 5/9 of a kelvin. To get from Celsius to Fahrenheit, multiply by 1.8 and add 32. Your body at 37 °C has 98.6 °F and 310 K.
 
 ::: figure fig:zer-three-scales {fig=p3-01-three-scales width=0.82}

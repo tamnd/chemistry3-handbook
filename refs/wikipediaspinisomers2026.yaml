@@ -1,0 +1,11 @@
+key: wikipediaspinisomers2026
+type: web
+title: "Spin isomers of hydrogen"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Spin_isomers_of_hydrogen
+accessed: 2026-12-23
+open: true
+note: "For Q1, Chapter 6: the names ortho and para, the share of three quarters in the warm gas, and the share of para-hydrogen in the cold one."
+uses:
+  Q1/11: "The 99.8 percent of para hydrogen at 20 K, the heat of boiling of 0.904 kJ/mol, and that liquid hydrogen boils away when the change comes late."

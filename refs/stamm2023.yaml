@@ -1,0 +1,14 @@
+key: stamm2023
+type: article
+authors: [Jacob Stamm, Sung Kwon, Shawn Sandhu, Moaid Shaik, Rituparna Das, Jesse Sandhu, Bradley Curenton, Clayton Wicka, Benjamin G. Levine, Liangliang Sun, Marcos Dantus]
+title: The Surprising Dynamics of the McLafferty Rearrangement
+journal: The Journal of Physical Chemistry Letters
+volume: 14
+number: 44
+pages: 10088-10093
+year: 2023
+doi: 10.1021/acs.jpclett.3c02102
+open: true
+note: "The accepted manuscript was read, https://www.osti.gov/biblio/2441144, on 2026-12-23."
+uses:
+  A2/04: The times of the two steps for pentan-2-one and two ketones with more branches, and that the enol ion is lower in energy than the ion of the ketone.
