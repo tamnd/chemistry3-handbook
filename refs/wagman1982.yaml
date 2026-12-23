@@ -10,8 +10,5 @@ url: https://srd.nist.gov/JPCRD/jpcrdS2Vol11.pdf
 accessed: 2026-12-23
 open: true
 note: The last edition of the tables of the Bureau, in kilojoules at 25 degrees Celsius. It is free to read, but its tables have a copyright notice, so this book cites single values and prints no table from it.
-<<<<<<< HEAD
 uses:
   I1/02: The heats of formation of the atoms, of the ions in the gas and in water, and of the salts.
-=======
->>>>>>> origin/main
