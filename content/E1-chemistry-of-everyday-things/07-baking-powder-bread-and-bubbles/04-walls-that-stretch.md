@@ -22,7 +22,7 @@ When wheat flour gets wet and is kneaded, two of its proteins find each other. T
 Gluten as a scheme. (a) At rest the long chains lie in loops, joined at a few points. (b) When a bubble grows, the loops open and the joints hold. The small round proteins let the chains slide.
 :::
 
-You can see the net with your own eyes, first as threads in @fig:bak-gluten-strands and then as a skin. Bakers pull a piece of dough thin and hold it against the light. If it tears at once, the net is not ready. If it becomes a window that lets the light through, as in @fig:bak-window-test, it can hold a bubble.
+You can see the net with your own eyes, first as threads in @fig:bak-gluten-strands and then as a skin. Bakers pull a piece of dough thin and hold it against the light. If it tears at once, the net is not ready. If it becomes a window that lets the light through, as in @fig:bak-window-test, it can hold a bubble. Nobody eats a piece of this raw dough: raw flour can carry bacteria, and only cooking kills them [@fdaflour2024].
 
 ::: figure fig:bak-gluten-strands {fig=e1-07-gluten-strands width=0.8}
 A wet dough that is pulled apart. The threads between the two sides are gluten with starch in it.
