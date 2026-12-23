@@ -1,5 +1,5 @@
 ---
-title: Four Slips
+title: Slips about Bubbles and Maps
 ---
 
 These four are easy to make, and each of them sounds like good sense. Find the weak word in each before you read on.
@@ -9,7 +9,7 @@ What is inside a bubble that rises from the bottom of a boiling pot? "Air", many
 
 The first small bubbles in a pan *are* air. They form at 40 or 60 °C, for warm water holds less dissolved air. They are few, and soon there are no more of them. The large bubbles of boiling water go on for as long as there is water. If they were air, where would so much air come from? One gram of water makes 1.7 litres of steam at 100 °C. A gram of cold water holds only a few hundredths of a millilitre of air. And hydrogen and oxygen would need the bonds of the molecule to break. That costs hundreds of kilojoules for a mole and not 41.
 
-A bubble of boiling holds water, as a gas. When it leaves the pot and meets cold air, it turns into drops again, and you see a cloud. @sec:ice-boiling has the condition: the vapour in the bubble must push as hard as the air outside. Osborne and Cosgrove asked children about boiling, melting and evaporating, and found ideas that differ from those of scientists [@osborne1983]. (We read the abstract only, and it does not name the bubbles.)
+A bubble of boiling holds water, as a gas (@fig:ice-bubble). When it leaves the pot and meets cold air, it turns into drops again, and you see a cloud. @sec:ice-boiling has the condition: the vapour in the bubble must push as hard as the air outside. Osborne and Cosgrove asked children about boiling, melting and evaporating, and found ideas that differ from those of scientists [@osborne1983]. (We read the abstract only, and it does not name the bubbles.)
 :::
 
 ::: figure fig:ice-bubble {fig=p3-09-misconception-bubbles-are-air width=1}
@@ -31,7 +31,7 @@ The level is, and the molecules are not. In @sec:ice-traffic you counted $10^{22
 ::: misconception mis:ice-line-is-a-mixture (On the line the substance is half and half)
 On the map of water there is a field for ice and one for water. Is the line between them a thin zone where both are mixed, half and half in the middle?
 
-The line has no width and no middle. It says that both phases *may* be there, with any amounts. One crystal in a lake lies on the line, and so does one drop on an iceberg. At 0 °C and 1 atm the point on the map does not move while the ice melts from the first to the last bit. The map does not show how much is there, as @sec:ice-freedom says of the phase rule. If you want to see the amounts, you need another axis, and the heat is a good one (@fig:ice-heat-steps). (We found no study that counts this slip.)
+The line has no width and no middle. It says that both phases *may* be there, with any amounts. One crystal in a lake lies on the line, and so does one drop on an iceberg. At 0 °C and 1 atm the point on the map does not move while the ice melts from the first to the last bit (@fig:ice-no-zone). The map does not show how much is there, as @sec:ice-freedom says of the phase rule. If you want to see the amounts, you need another axis, and the heat is a good one (@fig:ice-heat-steps). (We found no study that counts this slip.)
 :::
 
 ::: figure fig:ice-no-zone {fig=p3-09-misconception-map-shows-mixtures width=1}

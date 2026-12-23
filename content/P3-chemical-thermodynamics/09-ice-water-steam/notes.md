@@ -9,7 +9,7 @@ title: Notes
 
 In 1849 James Thomson asked what Carnot's law demands of freezing water. The answer was that pressure must lower the melting point of ice. His brother William pressed on ice and found it so [@findlay1904; @clausius1867].
 
-In February 1850 Rudolf Clausius found what $C$ is. It is the absolute temperature, times a constant number. With this step the equation got the form that you know. He was the one who added the gas law and the constant heat, and his own warning stands beside it: the steam near its liquid does not follow the gas law exactly [@clausius1867].
+In February 1850 Rudolf Clausius found what $C$ is. It is the absolute temperature, times a constant number. With this step the equation got the form that you know. He was the one who added the gas law and the constant heat, and his own warning stands beside it: the steam near its liquid does not follow the gas law exactly [@clausius1867]. @fig:ice-clapeyron has the steps.
 :::
 
 ::: figure fig:ice-clapeyron {fig=p3-09-clapeyron-1834 width=1}

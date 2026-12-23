@@ -35,7 +35,7 @@ This is the **Clapeyron equation**. Look at what is not in it. There is no gas l
 Now the ice. Melting takes $\Delta H = 6010$ J/mol. The volume goes from 19.65 to 18.02 cm³ for a mole, so $\Delta V = -1.634$ cm³/mol. The slope is
 $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{\qty{6010}{J/mol}}{\qty{273.15}{K} \times (\qty{-1.634e-6}{m^3/mol})} = \qty{-13.5}{MPa/K}. $$ {#eq:ice-minus-13}
 
-You need 13.5 MPa, or 133 atm, to lower the melting point by a single kelvin. Turned round, 1 atm lowers it by 0.0075 K. For 8.1 atm that is 0.061 K, and for 16.8 atm it is 0.126 K. William Thomson read 0.059 and 0.129. The international formula for the melting line of today starts with a slope of −13.46 MPa/K [@iapwsmelting2011].
+You need 13.5 MPa, or 133 atm, to lower the melting point by a single kelvin. Turned round, 1 atm lowers it by 0.0075 K. For 8.1 atm that is 0.061 K, and for 16.8 atm it is 0.126 K. William Thomson read 0.059 and 0.129. The international formula for the melting line of today starts with a slope of −13.46 MPa/K [@iapwsmelting2011]. @fig:ice-slope-moves puts this border beside three others.
 
 ::: figure fig:ice-slope-moves {fig=p3-09-line-slope width=1 interactive=p3-line-slope}
 Four borders and their slopes. The sign of $\Delta V$ decides whether the line leans right or left. A small $\Delta V$ makes it steep. In the moving figure you choose $\Delta S$ and $\Delta V$ and see the line turn.
@@ -70,11 +70,11 @@ A skater of 75 kg stands on one blade. About 8.0 cm² of the blade touch the ice
 - *The shift.* With the slope of @eq:ice-minus-13 the melting point goes down by $0.92/13.5 = 0.068$ K.
 - *What the ice would need.* Let the ice of the rink have −5 °C. The melting line reaches −5 °C at 60 MPa [@iapwsmelting2011]. This is the weight of 65 such skaters on one blade.
 
-So the weight is not the reason. It would do for ice of −0.05 °C, and no rink is run that warm.
+So the weight is not the reason (@fig:ice-skate-account). It would do for ice of −0.05 °C, and no rink is run that warm.
 :::
 
 ::: figure fig:ice-skate-account {fig=p3-09-skate-account width=1}
-The pressure that is there and the pressure that is needed, for ice of −5 °C. The first bar is thinner than the line of the second one.
+The pressure that is there and the pressure that is needed, for ice of −5 °C. Both bars have the same scale.
 :::
 
 What else can it be? A blade that moves rubs, and rubbing gives heat. That part is work of the kind that you met in Chapter 2. The thermodynamics of this section cannot tell you how much water it makes. It can only throw out the wrong story, and it does that with one division.

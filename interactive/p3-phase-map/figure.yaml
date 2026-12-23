@@ -1,0 +1,66 @@
+# P3, chapter 9. The phase diagram of water. The reader pushes a point; near a border it jumps onto the border, and near the triple point onto that.
+# The still picture is figs/P3/p3-09-phase-map-freedom.py. Data: the vapour line from data/P3/vapour-lines, the melting line and the line of ice and
+# vapour from the equations of IAPWS (2011), each as a few points with log p straight in 1/T between them.
+inputs:
+  - key: T
+    label: {en: "Temperature (K)", vi: "Nhiệt độ (K)"}
+    min: 200
+    max: 700
+    step: 1
+    start: 300
+  - key: q
+    label: {en: "Pressure, as a power of ten (bar)", vi: "Áp suất, theo số mũ của mười (bar)"}
+    min: -4
+    max: 3
+    step: 0.05
+    start: 0
+readout:
+  - key: F
+    label: {en: "Freedoms", vi: "Bậc tự do"}
+    unit: ""
+    digits: 0
+  - key: P
+    label: {en: "Phases", vi: "Số pha"}
+    unit: ""
+    digits: 0
+  - key: t
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "K"
+    digits: 2
+  - key: p
+    label: {en: "Pressure", vi: "Áp suất"}
+    unit: "bar"
+    digits: 4
+say:
+  field:
+    en: "One phase. You may change the temperature and the pressure, each by itself. Push the point towards a line."
+    vi: "Một pha. Ta có thể đổi nhiệt độ và áp suất, mỗi thứ một mình. Hãy đẩy điểm về phía một đường."
+  line:
+    en: "Two phases side by side. When you choose one of the two numbers, the line gives you the other."
+    vi: "Hai pha ở cạnh nhau. Khi ta chọn một trong hai con số, đường biên cho ta số kia."
+  corner:
+    en: "Ice, water and vapour together. There is nothing left to choose."
+    vi: "Nước đá, nước lỏng và hơi ở cùng nhau. Không còn gì để chọn."
+  fluid:
+    en: "Past the critical point there is no border between liquid and vapour. It is one phase, and both numbers are free."
+    vi: "Qua điểm tới hạn không còn biên giữa lỏng và hơi. Chỉ có một pha, và cả hai con số đều tự do."
+# computed again in Python from the same points
+checks:
+  - in: {T: 300, q: 0}
+    out: {F: 2, P: 1, t: 300, p: 1, say: field}
+  - in: {T: 373, q: 0}
+    out: {F: 1, P: 2, t: 372.75852, p: 1, say: line}
+  - in: {T: 273, q: -2.2}
+    out: {F: 0, P: 3, t: 273.16, p: 0.00611657, say: corner}
+  - in: {T: 274, q: 1}
+    out: {F: 1, P: 2, t: 273.08175, p: 10, say: line}
+  - in: {T: 240, q: -3.55}
+    out: {F: 1, P: 2, t: 240.31007, p: 0.00028183829, say: line}
+  - in: {T: 680, q: 2.8}
+    out: {F: 2, P: 1, t: 680, p: 630.95734, say: fluid}
+  - in: {T: 220, q: 2}
+    out: {F: 2, P: 1, t: 220, p: 100, say: field}
+  - in: {T: 500, q: 1.4}
+    out: {F: 1, P: 2, t: 497.36651, p: 25.118864, say: line}
+  - in: {T: 510, q: 1.4}
+    out: {F: 2, P: 1, t: 510, p: 25.118864, say: field}

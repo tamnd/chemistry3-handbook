@@ -4,7 +4,7 @@ title: The Vapour Line
 
 Put water into a bottle, pump out all the air and close it. The water does not fill the empty space, and the space does not stay empty. Molecules leave the water until as many come back as go out. Then the pressure stands still. At 25 °C it is 0.0317 bar, in a small bottle as in a large one, with a spoon of water as with a litre.
 
-This pressure is the **vapour pressure** $p^*$ of water: the pressure of the vapour that is in balance with its liquid. The star says that the substance is pure. It depends on the temperature and on nothing else, because @eq:ice-equal gives one pressure for each temperature.
+This pressure is the **vapour pressure** $p^*$ of water: the pressure of the vapour that is in balance with its liquid. The star says that the substance is pure. It depends on the temperature and on nothing else, because @eq:ice-equal gives one pressure for each temperature (@fig:ice-vapour-line).
 
 ::: figure fig:ice-vapour-line {fig=p3-09-vapour-line-of-water width=1}
 The vapour pressure of water from 0 to 150 °C. Above the line you find liquid, below it vapour, and on it both. Where the line reaches the pressure of the air, water boils. Data: [@nistvapour2026].
@@ -18,11 +18,11 @@ It has only vapour in it, and this vapour pushes from inside with $p^*$. From ou
 
 So **water boils where its vapour pressure is equal to the pressure outside.** There is no 100 in this sentence. At 1 atm the line reaches the pressure of the air at 100 °C. That is a fact about our air as much as about water.
 
+@fig:ice-flask-cold has a scene that looks wrong at first. Cold makes the water boil. The cold water takes away the pressure and not the heat of the liquid, and the pressure outside a bubble is half of the story.
+
 ::: figure fig:ice-flask-cold {fig=p3-09-boil-by-cold width=1}
 A demonstration for a trained person behind a screen, and not for you: a closed flask can break inward. Water boiled in the flask until the steam had pushed the air out. Then the flask was closed and taken from the heat. Cold water on its top turns the steam there into liquid, the pressure falls, and the water boils again.
 :::
-
-@fig:ice-flask-cold has a scene that looks wrong at first. Cold makes the water boil. The cold water takes away the pressure and not the heat of the liquid, and the pressure outside a bubble is half of the story.
 
 ## From a slope to a formula {#sec:ice-cc}
 
@@ -84,7 +84,7 @@ A pressure cooker lets steam out when the pressure inside is 2.0 bar. How hot is
 
 The start is again 1.013 bar at 373.12 K. $\ln(2.0/1.013) = 0.680$, so
 $$ \frac{1}{T_2} = \frac{1}{373.12} - \frac{8.314 \times 0.680}{40650} = \qty{2.541e-3}{1/K}, $$
-and $T_2 = 393.5$ K, or 120.4 °C. The table has 120.2 °C.
+and $T_2 = 393.5$ K, or 120.4 °C. The table has 120.2 °C. @fig:ice-pot has this pot.
 :::
 
 ::: figure fig:ice-pot {fig=p3-09-pressure-pot width=0.9}
@@ -109,7 +109,7 @@ You can hold that with one arm. @sec:ice-lab-question is the lab.
 
 In a room the vapour is not under its own pressure. Air is there too, and it adds 1 bar on the water. Does that change $p^*$? Only by a hair: @exr:ice-hundred-bar shows that 100 bar of gas raise it by 7 percent, so 1 bar raises it by less than a tenth of a percent. So the part of the pressure that comes from water, $p_\mathrm{w}$, can be compared with the same line as before.
 
-The **relative humidity** is $p_\mathrm{w}/p^*$. If it is less than 1, water evaporates and the laundry dries, at 20 °C as well as at 100. If it is 1, there is balance. When the air gets colder, $p_\mathrm{w}$ stays and $p^*$ falls. The temperature at which they meet is the *dew point*. Below it water falls out, as dew, as fog, or on a cold bottle.
+The *relative humidity* is $p_\mathrm{w}/p^*$. If it is less than 1, water evaporates and the laundry dries, at 20 °C as well as at 100. If it is 1, there is balance. When the air gets colder, $p_\mathrm{w}$ stays and $p^*$ falls. The temperature at which they meet is the *dew point* (@fig:ice-dew). Below it water falls out, as dew, as fog, or on a cold bottle.
 
 ::: figure fig:ice-dew {fig=p3-09-drying-air width=1}
 The dew point as a walk to the left. Air of 25 °C with 60 percent humidity has 0.0190 bar of water. It keeps this value while it cools, until it meets the line at 16.7 °C.
@@ -121,13 +121,13 @@ The heat of vaporization falls when it gets hotter: 45.05 kJ/mol at 0 °C, 40.65
 
 Go back to step 1 and leave nothing out. With the true volumes the slope of $\ln p$ against $1/T$ is
 $$ \frac{\mathrm{d}\ln p}{\mathrm{d}(1/T)} = -\frac{\Delta_\mathrm{vap}H}{R\,Z}, \qquad Z = \frac{p\,(V_\mathrm{gas} - V_\mathrm{liquid})}{RT}. $$ {#eq:ice-true-slope}
-The number $Z$ is 1 for our simple picture. In truth it falls too, for a dense vapour takes less room than an ideal gas. At 202 °C it is 0.90, and at 372 °C it is 0.15.
+The number $Z$ is 1 for our simple picture. In truth it falls too, for a dense vapour takes less room than an ideal gas. At 202 °C it is 0.90, and at 372 °C it is 0.15 (@fig:ice-not-quite).
 
 ::: figure fig:ice-not-quite {fig=p3-09-not-quite-straight width=1}
 The heat of vaporization and the number $Z$ both fall to zero at the critical point. Their quotient, which gives the slope, stays between 38 and 45 kJ/mol. Computed from [@nistvapour2026].
 :::
 
-The heat falls and $Z$ falls, and the line needs only the quotient (@fig:ice-not-quite). It goes from 45.1 down to 38.4 and back up to 41.5 kJ/mol. Two errors, and they nearly undo each other. So the straight line is much better than the reasons that we gave for it. Keep this in mind when a formula fits: a good fit does not say that each step was right.
+The heat falls and $Z$ falls, and the line needs only the quotient. It goes from 45.1 down to 38.4 and back up to 41.5 kJ/mol. Two errors, and they nearly undo each other. So the straight line is much better than the reasons that we gave for it. Keep this in mind when a formula fits: a good fit does not say that each step was right.
 
 ::: check chk:ice-boiling
 @fig:ice-check-boiling has the vapour lines of three liquids A, B and C.

@@ -8,7 +8,7 @@ They do not break a law. The rule "the lowest $\mu$ stays" tells where the matte
 
 ## How far is a diamond from home? {#sec:ice-diamond}
 
-In P2 you found that graphite is lower than diamond by 2.90 kJ/mol at 25 °C and 1 bar (@ex:why-diamond). There pressure was not a part of the story. Now it is. A mole of graphite takes 5.298 cm³ and a mole of diamond 3.417 cm³ [@robie1995]. Diamond is denser, so pressure lifts graphite more. Somewhere the order must turn round.
+In P2 you found that graphite is lower than diamond by 2.90 kJ/mol at 25 °C and 1 bar (@ex:why-diamond). There pressure was not a part of the story. Now it is. A mole of graphite takes 5.298 cm³ and a mole of diamond 3.417 cm³ [@robie1995]. Diamond is denser, so pressure lifts graphite more. Somewhere the order must turn round (@fig:ice-diamond).
 
 ::: example ex:ice-diamond (The pressure that makes diamond the lower one)
 *Inside the border:* one mole of carbon at 298 K. *Across it:* the work of the press, and heat.
@@ -25,7 +25,7 @@ This is 1.5 GPa, fifteen thousand times the pressure of the air. The uncertainty
 The potential of diamond minus that of graphite, against the pressure, at three temperatures. Below zero diamond is the lower one. Both volumes are taken as constant. Data: [@robie1995].
 :::
 
-At 298 K and 2 GPa diamond is the lower form, and graphite stays graphite. Nothing moves. In both crystals each atom is held by strong bonds to its neighbours, and for a new crystal very many of these bonds must break. Heat would help the atoms to move, but look at @fig:ice-diamond: at 1500 K the crossing lies at 4.4 GPa. So whoever makes diamonds from graphite needs heat *and* a still higher pressure. The map says how much, and it is silent on how long.
+At 298 K and 2 GPa diamond is the lower form, and graphite stays graphite. Nothing moves. In both crystals each atom is held by strong bonds to its neighbours, and for a new crystal most of these bonds must break. Heat would help the atoms to move, but look at @fig:ice-diamond: at 1500 K the crossing lies at 4.4 GPa. So whoever makes diamonds from graphite needs heat *and* a still higher pressure. The map says how much, and it is silent on how long.
 
 ## Cold water {#sec:ice-cold-water}
 
@@ -41,7 +41,7 @@ Its vapour pressure tells the same story. A higher $\mu$ of the liquid means a h
 | −15 °C | 1.492 mmHg | 1.279 mmHg | 1.167 | 1.158 |
 | −20 °C | 1.005 mmHg | 0.806 mmHg | 1.247 | 1.216 |
 
-The pressures are from Findlay's table [@findlay1904, page 31]. The last column needs no pressure at all. If both vapours are ideal gases, the difference of the potentials is $RT\ln(p_\text{water}/p_\text{ice})$. So the quotient is $e^{\Delta\mu/RT}$, and $\Delta\mu$ comes from the heat of melting and the heat capacities. For −10 °C it is 213 J/mol, and $e^{213/2188} = 1.102$.
+The pressures are from Findlay's table [@findlay1904, page 31]. The last column needs no pressure at all. If both vapours are ideal gases, the difference of the potentials is $RT\ln(p_\text{water}/p_\text{ice})$. So the quotient is $e^{\Delta\mu/RT}$, and $\Delta\mu$ comes from the heat of melting and the heat capacities. For −10 °C it is 213 J/mol, and $e^{213/2188} = 1.102$. @fig:ice-cold-water has both lines.
 
 ::: figure fig:ice-cold-water {fig=p3-09-cold-water-waits width=1}
 Below 0 °C the line of cold water runs on above the line of ice. The lines are computed, the points are the old measurements [@findlay1904]. The arrow shows where the water goes if both stand in one closed box.
@@ -58,11 +58,11 @@ How many are at the border? Take a cube with $m$ molecules along each edge. It h
 | Molecules along an edge | All | At the border | Share at the border |
 | --- | --- | --- | --- |
 | 3 | 27 | 26 | 96 percent |
-| 10 | 1,000 | 488 | 49 percent |
-| 30 | 27,000 | 5,048 | 19 percent |
+| 10 | 1000 | 488 | 49 percent |
+| 30 | 27,000 | 5048 | 19 percent |
 | 100 | 1,000,000 | 58,808 | 6 percent |
 
-Now an account with an invented price. Each molecule that becomes ice at −10 °C brings 0.213 kJ/mol. Suppose that a molecule at the border costs 1 kJ/mol. For the small cube with 10 along the edge the gain is 213 and the cost 488, in the same unit. It loses. With 27 along the edge the gain is 4193 and the cost 4058, and for the first time the crystal is worth it. So small crystals melt away again, and only a lucky one gets large enough to grow. A speck of dust or a bit of ice gives a ready surface, and then the wait is over.
+Now an account with an invented price. Each molecule that becomes ice at −10 °C brings 0.213 kJ/mol. Suppose that a molecule at the border costs 1 kJ/mol. For the small cube with 10 along the edge the gain is 213 and the cost 488, in the same unit. It loses. With 27 along the edge the gain is 4193 and the cost 4058, and for the first time the crystal is worth it. So small crystals melt away again, and only a lucky one gets large enough to grow. A speck of dust or a bit of ice gives a ready surface, and then the wait is over (@fig:ice-small-start).
 
 ::: figure fig:ice-small-start {fig=p3-09-small-start-costs width=1}
 Three cubes with their borders in colour, and the account for each size at −10 °C. The price of 1 kJ/mol for a border molecule is invented. The gain grows with the volume and the cost with the surface, so the sum climbs first and falls later.
@@ -88,11 +88,11 @@ Two solids change into each other slowly. The atoms have to leave one order and 
 
 ## Lower is not faster {#sec:ice-lower-faster}
 
+@fig:ice-lower-faster has the difference in $\mu$ beside the time. The diamond has by far the largest difference, and it waits longest. The largest drop is not the fastest one. You had this in P2 for reactions: thermodynamics looks at the two ends, and the speed lives on the hill between them.
+
 ::: figure fig:ice-lower-faster {fig=p3-09-lower-and-faster width=1}
 Four things that stand in the wrong field. The second column comes from the map. The last column does not: it comes from experience.
 :::
-
-@fig:ice-lower-faster has the difference in $\mu$ beside the time. The diamond has by far the largest difference, and it waits longest. The largest drop is not the fastest one. You had this in P2 for reactions: thermodynamics looks at the two ends, and the speed lives on the hill between them.
 
 For the map this means a small addition. Each field carries the words "in the end". A phase that you find there today may be another one. But no phase that waits has forgotten the map. Give it a seed, or heat, or time, and it goes the way that the map shows, and never the other way.
 

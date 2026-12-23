@@ -122,11 +122,61 @@ def pot(c, x, y, w, h, level=0.6, fill=POOL):
     c.path([(x - w / 2, y + h), (x - w / 2, y), (x + w / 2, y), (x + w / 2, y + h)], color="ink", width=1.8)
 
 
+def graph(c, xr, yr, box, xt, yt, xname, yname, down=0.85, up=0.45, left=1.0, **kw):
+    """A plot with its axes: the name of the lower axis stands under it, that of the upright axis over it."""
+    f = physics.Frame(c, xr, yr, box=box)
+    f.axes("", "", "", "", xticks=xt, yticks=yt, over=0.12, **kw)
+    if xname:
+        words(c, (box[0] + box[2]) / 2, box[1] - down, xname, "mutedtext")
+    if yname:
+        top(c, box[3] + up, yname, box[0] - left)
+    return f
+
+
+def fluid(c, f, T0, T1, line, high, end):
+    """The colour of the liquid turns into that of the gas over the end of the vapour line: from T0 to T1 there is no border. line is
+    the vapour line up to its end point, high the upper edge of the frame, end the pressure of the end point, both as drawn."""
+    n = 40
+    a, b = [tuple(int(s[i:i + 2], 16) for i in (1, 3, 5)) for s in (WATER, STEAM)]
+    a, b = [tuple(255 - 0.14 * (255 - v) for v in q) for q in (a, b)]
+    for k in range(n):
+        x0, x1 = T0 + (T1 - T0) * k / n, T0 + (T1 - T0) * (k + 1) / n
+        ys = []
+        for x in (x0, x1):
+            y = end if x >= line[-1][0] else next(p[1] + (q[1] - p[1]) * (x - p[0]) / (q[0] - p[0]) for p, q in zip(line, line[1:]) if p[0] <= x <= q[0])
+            ys.append(y)
+        shade = "#" + "".join(f"{round(p + (q - p) * (k + 0.5) / n):02X}" for p, q in zip(a, b))
+        c.path([tuple(f(x0, ys[0])), tuple(f(x0, high)), tuple(f(x1, high)), tuple(f(x1, ys[1]))], closed=True, fill=shade, color=None)
+
+
+def syringe(c, x, y, s, mark, pool, bubbles=(), cap=True, fill=POOL):
+    """A syringe of 20 mL that stands with its tip up. (x, y) is the middle of its upper inner end, 1 mL is 0.2 s high. The piston
+    stands at `mark` mL and `pool` mL of water lie on it. bubbles are places (dx, dy) in the water from 0 to 1."""
+    r, u = 0.5 * s, 0.2 * s
+    yp = y - mark * u
+    rect(c, x - r, yp, x + r, yp + pool * u, fill, None)
+    c.segment((x - r, yp + pool * u), (x + r, yp + pool * u), color=WATER, width=0.8)
+    for dx, dy, q in bubbles:
+        bubble(c, x + dx * r, yp + dy * pool * u, q * s)
+    rect(c, x - r, yp - 0.22 * s, x + r, yp, STOCK, "ink", 0.8)
+    end = y - 20.5 * u
+    foot = min(end - 0.35 * s, yp - 0.22 * s - 1.2 * s)
+    rect(c, x - 0.1 * s, foot, x + 0.1 * s, yp - 0.22 * s, STEEL, "ink", 0.7)
+    rect(c, x - 0.45 * s, foot - 0.12 * s, x + 0.45 * s, foot, STEEL, "ink", 0.8)
+    c.path([(x - 0.75 * s, end), (x - r, end), (x - r, y), (x - 0.13 * s, y + 0.12 * s), (x - 0.13 * s, y + 0.45 * s)], color="ink", width=1.4)
+    c.path([(x + 0.75 * s, end), (x + r, end), (x + r, y), (x + 0.13 * s, y + 0.12 * s), (x + 0.13 * s, y + 0.45 * s)], color="ink", width=1.4)
+    for m in range(0, 21, 5):
+        c.segment((x + r - 0.18 * s, y - m * u), (x + r, y - m * u), color="ink", width=0.8)
+    if cap:
+        rect(c, x - 0.2 * s, y + 0.3 * s, x + 0.2 * s, y + 0.62 * s, HEAT, "ink", 0.8)
+    return {"piston": yp, "surface": yp + pool * u, "foot": foot, "end": end}
+
+
 def arrowhead(c, p, q, colour="ink", width=1.4, **kw):
     c.arrow(p, q, color=colour, width=width, **kw)
 
 
 __all__ = ["ATM", "BLUE", "CP_ICE", "CP_STEAM", "CP_WATER", "ENTROPY", "GAS", "GIBBS", "GLASS", "GREY", "HEAT", "HYDROGEN", "ICE", "LINES", "LIQUID",
            "MATTER", "OXYGEN", "POOL", "R", "SOLID", "STEAM", "STEEL", "STOCK", "STRUT", "S_ICE", "S_STEAM", "S_WATER", "T0", "TB", "WATER", "WORK",
-           "arrowhead", "ball", "boiling", "bubble", "curve", "dot", "draw", "flame", "gap", "grey", "ice_vapour", "melting", "mu", "note", "page",
-           "panel", "physics", "pot", "rect", "spring", "thermo", "tint", "top", "under", "vapour", "water", "words"]
+           "arrowhead", "ball", "boiling", "bubble", "curve", "dot", "draw", "flame", "fluid", "gap", "graph", "grey", "ice_vapour", "melting", "mu", "note", "page",
+           "panel", "physics", "pot", "rect", "spring", "syringe", "thermo", "tint", "top", "under", "vapour", "water", "words"]

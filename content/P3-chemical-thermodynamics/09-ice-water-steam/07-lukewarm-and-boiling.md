@@ -10,7 +10,7 @@ Water of 50 °C is warm to the hand, and no stove is near. Will it boil when you
 
 Write it down before you start. When I pull, I expect to see ______. If I pull twice as far, the force will be (larger, the same, smaller), because ______.
 
-::: lab lab:ice-syringe (Water that boils at 50 °C) {kind=home kit=kitchen,measuring adult=true materials="syringe 1 piece, warm-water 100 mL, water, cloth 1 piece, thermometer 1 piece, safety-glasses 2 pieces"}
+::: lab lab:ice-syringe (Water that boils at 50 °C) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="syringe 1 piece, warm-water 100 mL, water, cloth 1 piece, thermometer 1 piece, safety-glasses 2 pieces"}
 
 You close a syringe with 5 mL of warm water and no air, and you pull the piston slowly. One person pulls and one looks and writes. Plan 30 minutes.
 
@@ -18,7 +18,7 @@ You close a syringe with 5 mL of warm water and no air, and you pull the piston 
 
 - **Before you begin:** write here the emergency number and the number of the poison centre of your country: ______
 - **Who is there:** an adult stays from the first cup to the last wipe, and only the adult draws up the water. No child under six years is in the room, because the cap of the syringe is small and a child can choke on it. Animals stay out too.
-- **Safety glasses** for everybody at the table, from the start to the end. The cap can come off under the pull, and warm water can spurt.
+- **Wear:** safety glasses, everybody at the table, from the start to the end. The cap can come off under the pull, and warm water can spurt.
 - **The syringe** is new, of plastic, holds 20 mL at most and has no needle. A new plastic cap that fits closes its tip. **Never close it with a finger.** The pull would then be on the skin, and warm water can spurt from the tip.
 - **The water** comes from the tap and has 50 °C at most, because hotter water burns the skin. Measure it before anybody draws it up. No kettle and no stove. At most 5 mL go into the syringe.
 - **Only tap water.** Fizzy water never goes into a closed syringe, because its gas can push the cap off.
@@ -65,7 +65,7 @@ The set-up. Left: 5 mL of warm water, no air, the cap on. Right: the piston is p
 
 **The particles.** You took the push of the air away from the water. Its own vapour at 50 °C pushes with 0.12 bar, and this is now enough to hold a bubble open. The space is full of water molecules that fly about. When the piston comes back, they return to the liquid.
 
-**The symbols.** $\ce{H2O(l) <=> H2O(g)}$, with $p = p^*(\qty{50}{\degreeCelsius}) = 0.124$ bar.
+**The symbols.** $\ce{H2O(l) <=> H2O(g)}$, with $p = p^* = 0.124$ bar at 50 °C.
 
 How do you know that it is vapour and not air? The force tells. Air would follow the gas law: twice the space, half the pressure. Vapour with its liquid has one freedom, and the temperature has used it up. So the pressure stays at 0.12 bar, however far you pull, and the force stays the same. If your arm says "equally hard at 7 and at 13 mL", you have felt the phase rule. The rubbing of the piston is there each time, and it is nearly the same each time.
 
@@ -83,4 +83,4 @@ How much water went into the vapour? Take 10 mL of space at 0.124 bar and 323 K.
 - Take water of 20 °C. The table has 0.023 bar for it. By how much does the force grow, for a piston of 3.14 cm²? Do you expect to feel this?
 - Leave 0.5 mL of air in the syringe on purpose. Air follows the gas law. What is its pressure when the piston is at 10.5 mL?
 
-The answers: from 27.5 N to 30.7 N, a tenth more, and you would hardly feel it; and the air has 0.5 mL of 5.5 mL, so 0.09 bar, on top of the 0.12 bar of the vapour.
+The answers. The force goes from 27.5 N to 30.7 N, a tenth more, and you would hardly feel it. The air has 0.5 mL of 5.5 mL, so 0.09 bar, on top of the 0.12 bar of the vapour.

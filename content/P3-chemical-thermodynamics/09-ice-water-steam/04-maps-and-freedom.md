@@ -22,13 +22,13 @@ Read it in three steps.
 The **triple point** of a pure substance is the one pair of temperature and pressure at which solid, liquid and vapour stay side by side in balance. The name is also used for the corner of any other three phases of one substance.
 :::
 
-For water it lies at 273.16 K and 611.657 Pa, or 0.0061 bar [@iapwsmelting2011]. That is not the 0 °C of the ice in your kitchen, which is 273.15 K. There a full atmosphere presses on the ice, and the melting line leans to the left. The pressure moves the point by 0.0075 K. The rest of the 0.01 K comes from a little air in the water, and Chapter 11 has the reason.
+For water it lies at 273.16 K and 611.657 Pa, or 0.0061 bar [@iapwsmelting2011]. @fig:ice-cell has a vessel for it. That is not the 0 °C of the ice in your kitchen, which is 273.15 K. There a full atmosphere presses on the ice, and the melting line leans to the left. The pressure moves the point by 0.0075 K. The rest of the 0.01 K comes from a little air in the water, and Chapter 11 has the reason.
 
 ::: figure fig:ice-cell {fig=p3-09-fixed-point width=0.85}
 A triple point cell. Pure water, its vapour and a coat of ice stand together in a sealed glass. A thermometer goes into the tube in the middle. It stands at 273.16 K for as long as all three are there.
 :::
 
-This makes the corner a tool. A melting point needs a known pressure. The triple point needs nothing: it sets its pressure itself. So thermometers are tested in a cell like that of @fig:ice-cell. Until 2019 the kelvin itself was defined by it [@sibrochure2019].
+This makes the corner a tool. A melting point needs a known pressure. The triple point needs nothing: it sets its pressure itself. So thermometers are tested in such a cell. Until 2019 the kelvin itself was defined by it [@sibrochure2019].
 
 The line of vapour ends too, at the critical point, 647.10 K and 220.6 bar. The line between ice and water has no such end that anybody has found. A liquid can turn into a gas without a jump, for both have no order. A crystal has an order and a liquid has none, and there is nothing half way between the two.
 
@@ -78,11 +78,11 @@ $$ \boxed{\mathcal{F} = C - P + 2} $$ {#eq:ice-phase-rule}
 
 This is the **phase rule**. It answers the question of the three laboratories. With one component and three phases there is nothing left to choose. It also forbids something. $\mathcal{F}$ cannot be negative, so *four* phases of a pure substance never stand side by side in balance. Sulfur has four phases, and no corner of its map has all of them.
 
+@fig:ice-count makes the count for more than one component too. Salt water in an open cup has three freedoms: its temperature, its pressure and its strength. As soon as ice floats in it there are two. If you say the pressure and the strength, the temperature is no longer yours. This is the line that Chapter 11 follows on a winter road.
+
 ::: figure fig:ice-count {fig=p3-09-count-freedoms width=1}
 The count for six kinds of systems: unknowns, conditions, and what is left.
 :::
-
-@fig:ice-count makes the count for more than one component too. Salt water in an open cup has three freedoms: its temperature, its pressure and its strength. As soon as ice floats in it there are two. If you say the pressure and the strength, the temperature is no longer yours. This is the line that Chapter 11 follows on a winter road.
 
 What is not a freedom? The *amounts*. Ten grams of ice in a litre of water and a kilogram of ice in a glass of water have the same temperature. The rule does not know how much there is. It counts only quantities of the kind that do not grow with the size.
 
@@ -90,7 +90,7 @@ Count the components with care when the substances react. In a lime kiln there a
 
 ## More ice than one {#sec:ice-high-ice}
 
-What happens to ice if you go on pressing? The melting line leans to the left until 251.165 K and 208.6 MPa. There a second kind of ice begins, ice III, with a new corner. From there on the melting line leans to the *right*, since the new ices are denser than water. At 632 MPa it is back at 0 °C, and the next form, ice VI, melts at 81.9 °C when the pressure is 2216 MPa [@iapwsmelting2011]. This is ice that would burn your hand.
+What happens to ice if you go on pressing? The melting line leans to the left until 251.165 K and 208.6 MPa. There a second kind of ice begins, ice III, with a new corner. From there on the melting line leans to the *right*, since the new ices are denser than water. At 632 MPa it is back at 0 °C, and the next form, ice VI, melts at 81.9 °C when the pressure is 2216 MPa [@iapwsmelting2011]. @fig:ice-high goes up to 1 GPa. This is ice that would burn your hand.
 
 ::: figure fig:ice-high {fig=p3-09-high-ice width=1}
 The melting line of water up to 1 GPa, in the numbers of the international release. Each dot is a triple point with two kinds of ice and water. The dashed parts are straight lines between the dots. Data: [@iapwsmelting2011].

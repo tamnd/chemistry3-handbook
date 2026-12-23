@@ -6,7 +6,7 @@ title: Eight Pressures
 
 ## The question
 
-One heat of vaporization is hidden in a table of pressures. You find it with a ruler. Then you ask your line something that it cannot know.
+One heat of vaporization is hidden in a table of pressures. You find it with a ruler on the paper of @fig:ice-lab-paper. Then you ask your line something that it cannot know.
 
 Before you start, write down a guess. At 372 °C the straight line will be wrong by about ______ percent.
 
@@ -48,4 +48,4 @@ The third value is not an error of yours. Near the critical point the vapour is 
 - Read each pressure in torr, and not in bar. 1 bar is 750.06 torr. What happens to the points, to the slope and to the heat?
 - Someone uses $t$ in °C on the horizontal axis and draws $\ln p$ against $1/t$. What does the picture look like, and why is it nonsense near 0 °C?
 
-The answers: all points go up by $\ln 750.06 = 6.62$, and the slope and the heat stay; the points do not lie on a line, and at 0 °C the value $1/t$ has no end, although nothing special happens to the water there.
+The answers. All points go up by $\ln 750.06 = 6.62$, and the slope and the heat stay. In the second picture the points do not lie on a line. At 0 °C the value $1/t$ has no end, although nothing special happens to the water there.

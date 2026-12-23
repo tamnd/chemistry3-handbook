@@ -36,28 +36,28 @@ That is the answer to the question at the top, and it is not so everywhere. In a
 
 ## Three lines {#sec:ice-three-lines}
 
-Now let the temperature change, at constant pressure. From Chapter 6 you know the slope of $\mu$ for one mole of a pure substance: it is $-S_\mathrm{m}$. An entropy is positive, so all lines go down. How steeply? One mole of ice at 0 °C has 41 J/(mol K) [@iapws2009]. Melting adds 22, so water has 63 at the same temperature. Warming to 100 °C adds 24, and boiling adds 109. So steam has 196 J/(mol K).
+Now let the temperature change, at constant pressure. From Chapter 6 you know the slope of $\mu$ for one mole of a pure substance: it is $-S_\mathrm{m}$. An entropy is positive, so all lines go down. How steeply? One mole of ice at 0 °C has 41 J/(mol K) [@iapws2009]. Melting adds 22, so water has 63 at the same temperature. Warming to 100 °C adds 24, and boiling adds 109. So steam has 196 J/(mol K). @fig:ice-mu-lines draws the three lines.
 
 ::: figure fig:ice-mu-lines {fig=p3-09-mu-lines-of-water width=1}
 The chemical potential of ice, water and steam at 1 atm. All lines go down, and steam falls fastest, because its entropy is largest. The thick line is the lowest one at each temperature. Below, the part near 0 °C, with the line of water laid flat.
 :::
 
-@fig:ice-mu-lines draws them. At low temperatures ice has the lowest line. The line of water is steeper, so it comes down to the line of ice and crosses it at 0 °C. The line of steam is far steeper again. It crosses the line of water at 100 °C. At each temperature the substance goes to the line that is lowest. The order can only be ice, water, steam: a form with more entropy wins when it gets hotter.
+At low temperatures ice has the lowest line. The line of water is steeper, so it comes down to the line of ice and crosses it at 0 °C. The line of steam is far steeper again. It crosses the line of water at 100 °C. At each temperature the substance goes to the line that is lowest. The order can only be ice, water, steam: a form with more entropy wins when it gets hotter.
 
 How large are the differences? Between ice and water the slopes differ by 22.0 J/(mol K). So one degree below zero ice is lower by 22 J/mol, and at −10 °C by 0.21 kJ/mol. That is small. $RT$ is 2.2 kJ/mol there. But 22 J/mol is enough, since nothing pulls the other way.
+
+At the crossing the two entropies are different, and that costs heat. When one mole goes from ice to water at 0 °C, its entropy grows by 22.0 J/(mol K). The heat for it is $T\,\Delta S = 273.15 \times 22.0 = 6010$ J. The temperature stays at 0 °C as long as both phases are there. @fig:ice-heat-steps follows one mole of ice from −20 °C until all of it is steam. The whole way takes 54.9 kJ. Boiling takes 40.65 kJ of them, that is 74 percent.
 
 ::: figure fig:ice-heat-steps {fig=p3-09-heat-without-warming width=1}
 One mole of water, 18 g, at 1 atm. It takes heat all the time. On the two flat parts the temperature waits until the last bit of the old phase is gone.
 :::
 
-At the crossing the two entropies are different, and that costs heat. When one mole goes from ice to water at 0 °C, its entropy grows by 22.0 J/(mol K). The heat for it is $T\,\Delta S = 273.15 \times 22.0 = 6010$ J. The temperature stays at 0 °C as long as both phases are there. @fig:ice-heat-steps follows one mole of ice from −20 °C until all of it is steam. The whole way takes 54.9 kJ. Boiling takes 40.65 kJ of them, that is 74 percent.
-
 ## Is it quiet at the crossing? {#sec:ice-traffic}
 
-"No net change" is not "nothing happens". Think of water and its vapour in a closed bottle at 25 °C. Molecules of the vapour hit the surface of the water all the time. From the pressure, 3169 Pa, the gas theory of P1 gives $1.1 \times 10^{22}$ hits on one square centimetre in one second. The surface has room for about $10^{15}$ molecules. If each hit sticks, the whole surface changes its molecules ten million times in a second. In balance as many leave as arrive, and the level of the water stays where it is.
+"No net change" is not "nothing happens". Think of water and its vapour in a closed bottle at 25 °C. Molecules of the vapour hit the surface of the water all the time. From the pressure, 3169 Pa, the gas theory of P1 gives $1.1 \times 10^{22}$ hits on one square centimetre in one second. The surface has room for about $10^{15}$ molecules. If each hit sticks, the whole surface changes its molecules ten million times in a second. In balance as many leave as arrive, and the level of the water stays where it is (@fig:ice-traffic).
 
 ::: figure fig:ice-traffic {fig=p3-09-traffic-at-a-border width=1}
-Water and vapour in balance, a simulated picture. The arrows down are molecules that go into the liquid, the arrows up are molecules that leave. There are as many of one kind as of the other. The level does not move, and the traffic never stops.
+Water and vapour in balance, not to scale. The arrows down are molecules that go into the liquid, the arrows up are molecules that leave. There are as many of one kind as of the other. The level does not move, and the traffic never stops.
 :::
 
 ## Now press {#sec:ice-press}
@@ -75,10 +75,10 @@ At 0 °C the ice now lies 32 J/mol above the water, and it melts. The crossing h
 The two lines near 0 °C, at 1 bar and at 200 bar, seen against the line of water at 1 bar. Pressure lifts both. It lifts ice more, because a mole of ice takes more room, and the crossing goes to −1.5 °C.
 :::
 
-So each pair of temperature and pressure has its own values of $\mu$. Draw $\mu$ over a floor with $T$ on one side and $p$ on the other, and each phase is a sheet that hangs over the floor. Two sheets cut each other in a line. On this line the two phases have the same potential, and there both can stay. Everywhere else one of them is lower. The line on the floor is a border on a map, and the map is a **phase diagram**. It has the axes $T$ and $p$, and each place on it tells which phase is lowest there.
+So each pair of temperature and pressure has its own values of $\mu$. Draw $\mu$ over a floor with $T$ on one side and $p$ on the other, and each phase is a sheet that hangs over the floor (@fig:ice-two-planes). Two sheets cut each other in a line. On this line the two phases have the same potential, and there both can stay. Everywhere else one of them is lower. The line on the floor is a border on a map, and the map is a **phase diagram**. It has the axes $T$ and $p$, and each place on it tells which phase is lowest there.
 
 ::: figure fig:ice-two-planes {fig=p3-09-two-planes-cross width=1 interactive=p3-two-planes}
-The potential of ice and of water as two sheets over $T$ and $p$, with the differences drawn a hundred times too large. They cut in one line. Its shadow on the floor is the border between ice and water. In the moving figure you slide the pressure and see the cut.
+The potential of ice and of water as two sheets over $T$ and $p$, with the differences drawn ten times too large. They cut in one line. Its shadow on the floor is the border between ice and water. In the moving figure you slide the pressure and see the cut.
 :::
 
 ::: check chk:ice-lines
