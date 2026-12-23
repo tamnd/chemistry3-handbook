@@ -155,7 +155,7 @@ After a push the part $M$ of the magnetism along the field is zero. It comes bac
 :::
 
 ::: exercise exr:shi-one-percent {level=3 kind=estimation}
-Deuterated chloroform has a density of 1.50 g/mL and a molar mass of 120.4 g/mol. Take a bottle in which 0.2 percent of the molecules are $\ce{CHCl3}$ [@wikipediadeuteratedchloroform2026].
+Deuterated chloroform has a density of 1.50 g/mL and a molar mass of 120.4 g/mol. In a bottle of it, 0.2 percent of the molecules are $\ce{CHCl3}$ [@wikipediadeuteratedchloroform2026].
 
 1. How many moles of $\ce{CHCl3}$ are in one litre?
 2. A substance has a $\ce{CH3}$ group. How much of it, in mol/L, gives a signal with one percent of the area of the $\ce{CHCl3}$?

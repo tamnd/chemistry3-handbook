@@ -31,7 +31,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-From volume P1 you need the electronegativity (@def:pul-electronegativity) and the two drawings of benzene (@sec:lew-two-drawings). From O1 you need the inductive effect (@def:whe-inductive-effect). Chapter 6 of this volume told you how a nucleus answers in a magnet, and what a shift is: the distance from a reference, in millionths of the frequency of the instrument. Its page on the room of the magnet is the only one of this volume that visits an instrument, and it has the rules of that room.
+From volume P1 you need the electronegativity (@def:pul-electronegativity) and the two drawings of benzene (@sec:lew-two-drawings). From O1 you need the inductive effect (@def:whe-inductive-effect). Chapter 6 of this volume told you how a nucleus answers in a magnet, and what a shift is: the distance from a reference, in millionths of the frequency of the instrument. Its page on the room of the magnet has the rules of that room.
 
 1. Which atom pulls harder at the electrons of a bond, carbon or chlorine?
 2. How many electrons of benzene belong to no single pair of atoms?

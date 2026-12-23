@@ -64,6 +64,8 @@ People have measured these uninvited guests with care, because every laboratory 
 | deuterated DMSO | 2.50 | 3.33 |
 | $\ce{D2O}$ | 4.79 | the same signal |
 
+The table is data and no reason to buy a solvent. Chloroform is toxic when somebody breathes it in, and it is suspected of causing cancer. The form with deuterium has the same warnings [@pubchem2026]. Benzene causes cancer of the blood [@ncibenzene2024]. In a laboratory trained people handle such liquids under a hood.
+
 Read the last column. The same water stands at 0.40 in benzene and at 4.79 in water. The largest move in this chapter belongs to the smallest molecule. The hydrogens of water hold on to an oxygen atom nearby whenever they can, and this thins their cloud. In benzene there is no oxygen atom to hold on to, and each molecule of water stays by itself.
 
 ::: check chk:shi-uninvited

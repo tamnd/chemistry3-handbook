@@ -2,11 +2,11 @@
 title: Two Magnets, One Number
 ---
 
-## The same tube goes to another town {#sec:shi-another-magnet}
+## The same substance in another town {#sec:shi-another-magnet}
 
-A student measures benzene in Hanoi, in a magnet where protons answer at 60 MHz. The ring gives one signal, and it is 442 Hz away from the reference. She sends the tube to a friend with a new instrument for 500 MHz. The friend writes back: "3680 Hz."
+A student measures benzene in Hanoi, in a magnet where protons answer at 60 MHz. The ring gives one signal, and it is 442 Hz away from the reference. She writes to a friend in another town. The friend's laboratory has benzene of its own and a new instrument for 500 MHz, and the friend writes back: "3680 Hz."
 
-Is one of them wrong? Did the benzene change in the post? Think about it before you read on.
+Is one of them wrong? Is the friend's benzene not the same substance? Think about it before you read on.
 
 Nothing is wrong. The friend's magnet is $500/60 = 8.33$ times as strong. The proton of the reference answers 8.33 times as fast, and the ring proton does, too. So the *distance* between the two also grows by 8.33, and $442 \times 8.33 = 3680$. Hertz counts turns in a second, and in a stronger field there are more of them.
 
