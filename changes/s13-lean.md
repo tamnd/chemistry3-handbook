@@ -1,0 +1,2 @@
+- Added: In S13 Section 7.3 the reason why the rooms of a shell fill a square.
+- Added: Lean boxes in S13 for the mean mass (Sections 4.3 and 4.4), the rooms of a shell (Section 7.3) and the half-life (Section 12.2).

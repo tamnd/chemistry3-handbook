@@ -1,0 +1,5 @@
+"slope 0": "độ dốc 0"
+"(a) density less 999 (kg/m³)": "(a) khối lượng riêng trừ 999 (kg/m³)"
+"(b) slope (kg/m³ per degree)": "(b) độ dốc (kg/m³ mỗi độ)"
+"temperature (°C)": "nhiệt độ (°C)"
+"(a) The density of water from 1 to 10 degrees Celsius: it rises, has a flat top near 4 degrees, and falls. (b) The slopes between neighbours lie nearly on a straight line that falls. They are positive below 4 degrees and negative above, and the line crosses zero at 3.98 degrees.": "(a) Khối lượng riêng của nước từ 1 đến 10 độ C: nó tăng, có đỉnh nằm ngang ở gần 4 độ, rồi giảm. (b) Các độ dốc giữa những giá trị cạnh nhau gần như nằm trên một đường thẳng đi xuống. Chúng dương ở dưới 4 độ và âm ở trên 4 độ, và đường ấy cắt số không ở 3,98 độ."

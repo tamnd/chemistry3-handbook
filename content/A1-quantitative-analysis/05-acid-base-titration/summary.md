@@ -25,7 +25,7 @@ One curve, one equation, four questions. The crowd changes slowly all along the 
 | --- | --- | --- |
 | the colour changes over many millilitres | the wrong dye, or a cliff that is too low | compute the window in mL, look at $K_\mathrm{a}c'$ |
 | the pink fades after some minutes | carbon dioxide from the air | take the first pink that lasts for half a minute |
-| three runs agree, and the result is wrong | a bias of the end point or of the titrant | standardize in the same way, with the same dye |
+| three runs agree, and the result is wrong | a bias of the end point or of the titrant | standardise in the same way, with the same dye |
 | two dyes give two results | carbonate in the titrant or in the sample | use both results: they are two equations |
 | fewer cliffs than protons | constants close together, or a proton that the water hides | count protons at the last good cliff |
 | computed curve too high by 0.2 or 0.3 | many ions in the flask | Chapter 6 |

@@ -33,7 +33,7 @@ They are *the same* as in the twenty days from which the lines came. If the meth
 :::
 
 ::: misconception mis:qua-costly (The more costly the instrument, the better the result)
-Two laboratories measure your water, one with a burette and one with an instrument that costs as much as a house. The results differ. Whom do you believe?
+In Chapter 1 the better instrument lost because of a badly taken sample (@mis:qst-dear-instrument). So let us be fair. This time two laboratories get water from the same bottle. One has a burette, and the other one has the costly instrument. The results differ. Whom do you believe?
 
 In the study from Valencia that you met in Chapter 3, all 77 students trusted a commercial instrument more than a simple one [@domenech2010]. But an instrument compares, as a burette does, and it can be compared with the wrong thing. So ask both laboratories the same questions: What did you find for a known sample last week? How far did you lie from the others in the last comparison (@sec:qua-one-serum)? The one that has an answer deserves your trust.
 :::

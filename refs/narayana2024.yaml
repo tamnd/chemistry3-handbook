@@ -10,4 +10,5 @@ url: https://doi.org/10.6028/NIST.TN.2273
 open: true
 note: Table 2 on page 5 has the chosen values for lithium to francium. Those of francium are estimates.
 uses:
+  I1/01: The melting points of the alkali metals.
   I1/13: "The melting point of caesium."
