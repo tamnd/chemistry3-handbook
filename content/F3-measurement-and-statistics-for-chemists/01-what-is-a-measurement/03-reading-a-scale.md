@@ -42,7 +42,7 @@ The step from 7.5 to 8.5 g, cut into ten pieces. Each bar is the distance of a p
 5. Ten pieces are a rough cut. Take $K$ pieces in place of ten. Piece number $j$ has its middle at the distance $\left(j - \frac{K+1}{2}\right)\frac{d}{K}$ from the display. With the sum of the first squares, $1^2 + 2^2 + \dots + K^2 = \frac{1}{6}K(K+1)(2K+1)$, the mean square becomes
 $$ \left[\frac{(K+1)(2K+1)}{6} - \frac{(K+1)^2}{4}\right]\frac{d^2}{K^2} = \frac{K^2-1}{12}\cdot\frac{d^2}{K^2} = \frac{d^2}{12}\left(1 - \frac{1}{K^2}\right). $$
 6. For $K = 10$ and $d = \qty{1}{g}$ this is 0.0825 g² again. The finer the cut, the smaller is $1/K^2$. What stays in the end is $d^2/12$, and its root is
-$$ u = \frac{d}{\sqrt{12}} = 0.29\,d. $$ {#eq:val-step}
+$$ u = \frac{d}{\sqrt{12}} = \qty{0.29}{}\,d. $$ {#eq:val-step}
 :::
 
 So a scale with steps of 1 g leaves a doubt of 0.29 g, and we write $\qty{8.00}{g} \pm \qty{0.29}{g}$. This sort of number has a name.
