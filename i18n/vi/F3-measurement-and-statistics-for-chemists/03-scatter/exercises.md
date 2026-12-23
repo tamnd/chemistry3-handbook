@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một sao là bước đầu tiên, hai sao cần hai ý. Ba sao có thể mất cả buổi tối, và mỗi bài như vậy có một gợi ý ở phần lời giải. Trước khi tính một độ phân tán, hãy nhìn các số đọc và phỏng đoán nó. Cứ qua mỗi bài thì phỏng đoán lại tốt hơn, và nó báo cho bạn biết khi ngón tay bấm nhầm trên máy tính.
 
-## Những bước đầu
+## Những bước đầu tiên
 
 ::: exercise exr:sca-five-titres {level=1 kind=computation}
 Năm lần chuẩn độ cùng một dung dịch cần 10,12; 10,15; 10,11; 10,18 và 10,14 mL. Hãy tính tay trung bình và độ lệch chuẩn. Thường thì lần chuẩn độ thứ sáu có thể nằm cách trung bình bao xa?
@@ -30,7 +30,7 @@ Một phương pháp cho các số đọc theo hình chuông. Bạn lấy 60 s�
 Bạn cần bao nhiêu số đọc để trung bình tốt đến một phần ba $s$, và bao nhiêu để tốt đến một phần mười $s$? Một lần đọc mất 6 phút. Mỗi kế hoạch trong hai kế hoạch này tốn của bạn bao nhiêu thời gian?
 :::
 
-## Hai ý cùng lúc
+## Hai ý cùng một lúc
 
 ::: exercise exr:sca-without-the-lone {level=2 kind=data}
 Hãy bỏ kết quả lẻ loi 0,082 của thanh kim loại ra. 100 kết quả cộng lại được 6,776 phần trăm, và tổng bình phương các khoảng cách của chúng là 912,24 theo đơn vị $(0{,}001\ \%)^2$. Tìm trung bình và độ lệch chuẩn của 99 kết quả còn lại. Bạn không cần đến danh sách. Kết quả lẻ loi nằm cách trung bình mới bao nhiêu lần $s$ mới? Hãy tìm nó trong @fig:sca-magnesium-and-the-bell.
@@ -72,7 +72,7 @@ Một bài báo viết "thể tích là 5,0 ± 0,1 mL, từ 20 số đọc", và
 Cho @exr:sca-which-crowd. Ba đám đông, mỗi đám 20 số đọc, trên cùng một thang đo, tính bằng mL. Các con số do chúng tôi đặt ra. Mỗi chấm là một số đọc.
 :::
 
-## Việc của cả buổi tối
+## Cho một buổi tối dài
 
 ::: exercise exr:sca-two-hills {level=3 kind=data}
 Người ta đổ hai túi đồng xu vào nhau. Trong mỗi túi, các khối lượng theo hình chuông với cùng một $s$, và hai trung bình cách nhau một khoảng $D$. @fig:sca-problem-two-hills vẽ hỗn hợp ấy với ba giá trị của $D$. Từ $D$ nào trở đi thì bạn thấy hai ngọn đồi? Hãy tìm bằng lập luận, đừng chỉ nhìn hình. Sau đó xem gói 3 và gói 4 của @fig:sca-eight-packages, ở đó một đồng xu phân tán 0,034 g. Biểu đồ tần số của hai gói này gộp lại có hai ngọn đồi không?

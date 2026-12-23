@@ -1,0 +1,17 @@
+id: 4-methylphenyl-methanol
+name: (4-methylphenyl)methanol
+formula: C8H10O
+charge: 0
+smiles: "Cc1ccc(CO)cc1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.021, -1.056]
+    - [-1.155, -0.556]
+    - [-0.289, -1.056]
+    - [0.577, -0.556]
+    - [0.577, 0.444]
+    - [1.443, 0.944]
+    - [2.309, 0.444]
+    - [-0.289, 0.944]
+    - [-1.155, 0.444]

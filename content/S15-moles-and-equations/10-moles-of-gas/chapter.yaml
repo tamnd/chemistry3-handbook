@@ -1,0 +1,42 @@
+title: Moles of Gas
+budget: 34
+concepts: []
+figures:
+  - s15-10-cube-on-the-floor
+  - s15-10-guess-the-volume
+  - s15-10-same-cube-four-gases
+  - s15-10-marbles-are-not-a-gas
+  - s15-10-mostly-empty
+  - s15-10-misconception-large-molecules
+  - s15-10-three-views-cube
+  - s15-10-check-equal-room
+  - s15-10-map-with-the-gas-road
+  - s15-10-soda-in-litres
+  - s15-10-grams-to-litres
+  - s15-10-liquid-to-gas
+  - s15-10-litres-to-litres
+  - s15-10-check-volume
+  - s15-10-mean-of-air
+  - s15-10-against-air
+  - s15-10-which-gas-rises
+  - s15-10-co2-in-a-cellar
+  - s15-10-ratio-says-nothing-about-poison
+  - s15-10-check-rise
+  - s15-10-warm-the-litre
+  - s15-10-press-it-smaller
+  - s15-10-check-state
+  - s15-10-three-numbers-one-line
+  - s15-10-which-book-says-what
+  - s15-10-lab-eggshell
+  - s15-10-lab-eggshell-table
+  - s15-10-lab-eggshell-curve
+  - s15-10-data-lab-globe
+  - s15-10-gas-over-water
+  - s15-10-problem-balloons
+  - s15-10-problem-litres
+  - s15-10-problem-graph-of-volume
+  - s15-10-solution-graph
+  - s15-10-summary-whole-map
+sims: []
+data: [F3/rayleigh-1892-globe]
+sources: [avogadro1811, codata2022, webbook2026, williams2024, williamsvenus2024, rayleigh1893, rayleigh1897, hsecarbondioxide2026, hseconfined2026, epaco2026, nhscarbonmonoxide2025, cgahelium2026, ukhsamethane2026, worksafenzgas2017, aqa2019, zimmol2026, west1975, ligerbelair2021, wikipediaeggshell2026, poisoncontrol2026, poisoncontrolvinegar2026, poisoncontrolfirstaid2026, poisoncontrolbattery2026]

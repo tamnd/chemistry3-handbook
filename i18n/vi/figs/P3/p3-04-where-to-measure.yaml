@@ -1,0 +1,6 @@
+"start": "đầu"
+"end": "cuối"
+"fast: $q = 0$, and this gives no number": "nhanh: $q = 0$, và nó không cho con số nào"
+"bath, 298.15 K": "bể, 298,15 K"
+"slow: $q = 1718$ J at 298.15 K": "chậm: $q = 1718$ J ở 298,15 K"
+"Two states, left 12.4 litres and right 24.8 litres at 25 degrees Celsius. The upper way is fast: a gas streams from one flask into an empty one, the heat is zero, and this gives no number. The lower way is slow: a piston with sand on a bath, the heat is 1718 joules, and the entropy is 5.76 joules per kelvin.": "Hai trạng thái, bên trái 12,4 lít và bên phải 24,8 lít, đều ở 25 độ C. Đường trên thì nhanh: khí tràn từ một bình sang một bình rỗng, nhiệt bằng không, và nó không cho con số nào. Đường dưới thì chậm: một pit-tông có cát đặt trên một bể, nhiệt là 1718 jun, và entropy là 5,76 jun trên kelvin."

@@ -60,7 +60,7 @@ If two results cannot happen together, the chances add. These two rules are all 
 
 ::: example ex:cha-cbr4 (The lines of $\ce{CBr4}$)
 Take the way "light, light, light, heavy". Its chance is $0.5065 \times 0.5065 \times 0.5065 \times 0.4935 = 0.0641$. The way "heavy, light, light, light" has the same four factors in another order, so it has the same chance. Four such ways lead to 330:
-$$ 4 \times 0.5065^3 \times 0.4935 = 0.256. $$
+$$ 4 \times \qty{0.5065}{}^3 \times \qty{0.4935}{} = \qty{0.256}{}. $$
 The other lines go in the same way.
 
 | Mass number | 328 | 330 | 332 | 334 | 336 |
@@ -122,7 +122,7 @@ $$ P(0) = (1-p)^N, \qquad P(1) = N\,p\,(1-p)^{N-1}. $$
 
 One heavy atom has $N$ places to be in. That is the $N$ in front. Divide the second line by the first, and nearly everything cancels:
 
-$$ \frac{P(1)}{P(0)} = N\,\frac{p}{1-p} = 0.0107\,N. $$ {#eq:cha-carbon}
+$$ \frac{P(1)}{P(0)} = N\,\frac{p}{1-p} = \qty{0.0107}{}\,N. $$ {#eq:cha-carbon}
 
 Each carbon atom adds 1.07 % to the height of M+1. @fig:cha-carbon-count has three molecules, with the line M drawn equally high in all three.
 
@@ -132,7 +132,7 @@ The lines of molecules with 1, 10 and 60 carbon atoms, from carbon only. M is se
 
 ::: example ex:cha-carbon (The new substance)
 The line at 303 is 22 % as high as the line at 302. Hydrogen has a heavy isotope too, ²H, with a share of only 0.0145 % [@iaealivechart2026]. A molecule of this size has perhaps 30 hydrogen atoms, and they add $30 \times 0.0145\,\% = 0.4\,\%$. So carbon makes 21.6 %, and
-$$ N = \frac{21.6}{1.07} = 20.2. $$
+$$ N = \frac{\qty{21.6}{}}{\qty{1.07}{}} = \qty{20.2}{}. $$
 Does it fit the mass? The formula $\ce{C20H30O2}$ has $240 + 30 + 32 = 302$. It fits.
 :::
 

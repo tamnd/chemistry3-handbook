@@ -19,16 +19,16 @@ readout:
 say:
   same:
     en: "All patients are alike. Now the two lists see the gap as well as the pairs do, or better."
-    vi: "Mọi bệnh nhân như nhau. Khi đó hai danh sách thấy khoảng cách rõ không kém các cặp, thậm chí rõ hơn."
+    vi: "Mọi bệnh nhân như nhau. Khi đó hai danh sách thấy chênh lệch rõ không kém các cặp, thậm chí rõ hơn."
   both:
     en: "The patients differ less than the real ones, and both ways see the gap."
-    vi: "Các bệnh nhân khác nhau ít hơn các bệnh nhân thật, và cả hai cách đều thấy khoảng cách."
+    vi: "Các bệnh nhân khác nhau ít hơn các bệnh nhân thật, và cả hai cách đều thấy chênh lệch."
   pairs:
     en: "The patients differ so much that the lists lose the gap. The pairs do not notice the patients."
-    vi: "Các bệnh nhân khác nhau nhiều đến mức hai danh sách không còn thấy khoảng cách. Các cặp thì không bị ảnh hưởng."
+    vi: "Các bệnh nhân khác nhau nhiều đến mức hai danh sách không còn thấy chênh lệch. Các cặp thì không bị ảnh hưởng."
   real:
     en: "These are the real patients. The lists lose the gap, and the pairs find it."
-    vi: "Đây là các bệnh nhân thật. Hai danh sách không thấy khoảng cách, còn các cặp thì thấy."
+    vi: "Đây là các bệnh nhân thật. Hai danh sách không thấy chênh lệch, còn các cặp thì thấy."
 # By hand. The gap is 1.58 h. As pairs u = 1.23/sqrt(10) = 0.389, so t = 4.1 for each place of the slider. As lists at 100 percent
 # u = sqrt((1.79^2 + 2.00^2)/10) = 0.849 and t = 1.9. At 0 percent each reading keeps half of the difference: both scatters are 1.23/2 = 0.615,
 # u = 0.275 and t = 5.7.

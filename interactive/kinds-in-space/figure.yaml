@@ -1,0 +1,56 @@
+# A2, chapter 6. The three dimethylbenzenes to turn, with a letter and a colour for each kind of carbon. The still picture is figs/A2/a2-06-kinds-in-space.py.
+uses: space
+inputs:
+  - key: number
+    label: {en: "Molecule", vi: "Phân tử"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 35
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: kinds
+    label: {en: "Kinds of carbon atoms", vi: "Số loại nguyên tử carbon"}
+    digits: 0
+  - key: pairs
+    label: {en: "Pairs of carbon atoms, one behind the other", vi: "Số cặp nguyên tử carbon che nhau"}
+    digits: 0
+say:
+  free:
+    en: "Look for a mirror: turn the molecule until one half hides the other."
+    vi: "Hãy tìm mặt phẳng gương: xoay phân tử cho đến khi một nửa che nửa kia."
+  mirror:
+    en: "Here stands a mirror. Each atom in the front half hides an atom with the same letter in the back half."
+    vi: "Ở đây có một mặt phẳng gương. Mỗi nguyên tử ở nửa trước che một nguyên tử cùng chữ cái ở nửa sau."
+  other:
+    en: "Some atoms hide each other, but their letters differ. No mirror stands across this view. Turn on."
+    vi: "Một số nguyên tử che nhau, nhưng chữ cái của chúng khác nhau. Hướng nhìn này không có gương. Hãy xoay tiếp."
+# The kinds come from the neighbours in the records, and the pairs from a second program (Python) with the places of the records.
+checks:
+  - in: {number: 1, turn: 20, tilt: 25}
+    out: {kinds: 4, pairs: 0, say: free}
+  - in: {number: 1, turn: 90, tilt: 0}
+    out: {kinds: 4, pairs: 4, say: mirror}
+  - in: {number: 2, turn: 90, tilt: 0}
+    out: {kinds: 5, pairs: 5, say: mirror}
+  - in: {number: 2, turn: 90, tilt: 60}
+    out: {kinds: 5, pairs: 3, say: other}
+  - in: {number: 3, turn: 90, tilt: 0}
+    out: {kinds: 3, pairs: 8, say: mirror}
+  - in: {number: 3, turn: 0, tilt: 90}
+    out: {kinds: 3, pairs: 2, say: mirror}
+  - in: {number: 3, turn: 90, tilt: 60}
+    out: {kinds: 3, pairs: 3, say: other}
+  - in: {number: 3, turn: -90, tilt: 0}
+    out: {kinds: 3, pairs: 8, say: mirror}

@@ -12,7 +12,7 @@ $$ \frac{4}{\pi}\left(\sin\theta + \frac{1}{3}\sin 3\theta + \frac{1}{5}\sin 5\t
 
 ::: example ex:wav-square (Four sines and a roof)
 How good is the sum in the middle of the roof, at $\theta = \pi/2$? There $\sin\theta = 1$, $\sin 3\theta = -1$, $\sin 5\theta = 1$ and $\sin 7\theta = -1$. The four heights are $4/\pi = 1.273$, then 0.424, 0.255 and 0.182. So the sum goes
-$$ 1.273, \qquad 1.273 - 0.424 = 0.849, \qquad 0.849 + 0.255 = 1.103, \qquad 1.103 - 0.182 = 0.922. $$
+$$ \qty{1.273}{}, \qquad \qty{1.273}{} - \qty{0.424}{} = \qty{0.849}{}, \qquad \qty{0.849}{} + \qty{0.255}{} = \qty{1.103}{}, \qquad \qty{1.103}{} - \qty{0.182}{} = \qty{0.922}{}. $$
 (We round only what we print, so a last digit may seem to be off by one.) The sum jumps over the roof and falls short of it in turn, and each time by less. With fifty sines it is at 0.994.
 :::
 

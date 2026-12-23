@@ -89,7 +89,7 @@ of what was in it before the first rinse.
 A beaker had 50 mL of solution, and 0.5 mL stay on the wall. That is 1.0 percent of the salt. What is left after one rinse with 10 mL, and after two?
 
 One rinse leaves the share
-$$ \frac{\qty{0.5}{mL}}{\qty{0.5}{mL} + \qty{10}{mL}} = 0.048 $$
+$$ \frac{\qty{0.5}{mL}}{\qty{0.5}{mL} + \qty{10}{mL}} = \qty{0.048}{} $$
 of the 1.0 percent, so 0.048 percent of the salt. The second rinse leaves the same share of this: $0.048 \times 0.048 = 0.0023$, so 0.0023 percent of the salt.
 :::
 

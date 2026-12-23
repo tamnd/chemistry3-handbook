@@ -1,0 +1,3 @@
+"miss, in first missing terms": "phần thiếu, tính bằng số hạng đầu còn thiếu"
+"the miss": "phần thiếu"
+"The miss divided by the first missing term, against x from 0 to 2.6. It starts at 1, is 1.31 at x equal 1, and reaches 2 near x equal 2.3. The dashed bound starts at 1 as well, climbs faster and reaches 2 near 0.7.": "Phần thiếu chia cho số hạng đầu tiên còn thiếu, theo x từ 0 đến 2,6. Nó bắt đầu ở 1, bằng 1,31 tại x bằng 1, và đạt 2 ở gần x bằng 2,3. Giới hạn, vẽ nét đứt, cũng bắt đầu ở 1, leo nhanh hơn và đạt 2 ở gần 0,7."
