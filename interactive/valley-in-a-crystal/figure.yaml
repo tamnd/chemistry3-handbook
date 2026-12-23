@@ -1,0 +1,48 @@
+# I1, chapter 2. The pull and the push between the ions of rock salt, added up over the whole crystal: E(r) = A (-q + q^n/n) with
+# q = r0/r, r0 = 282.01 pm and A = M C/r0 = 861.0 kJ/mol, M = 1.747565. The exponent n says how sudden the push is.
+# The still picture is figs/I1/i1-02-what-keeps-them-apart.py, exponent-makes-the-wall.
+inputs:
+  - key: r
+    label: {en: "Distance of neighbours", vi: "Khoảng cách hai ion kề nhau"}
+    unit: "pm"
+    min: 230
+    max: 460
+    step: 2
+    start: 340
+  - key: n
+    label: {en: "Exponent of the push", vi: "Số mũ của lực đẩy"}
+    min: 5
+    max: 12
+    step: 1
+    start: 8
+readout:
+  - key: e
+    label: {en: "Energy of one mole of the crystal", vi: "Năng lượng của một mol tinh thể"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: cost
+    label: {en: "Above the lowest place", vi: "Cao hơn chỗ thấp nhất"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  out:
+    en: "Too close. The curve falls to the right: the ions push each other back."
+    vi: "Quá gần. Đường cong dốc xuống về bên phải: các ion đẩy nhau ra."
+  in:
+    en: "Too far. The curve falls to the left: the pull brings the ions together."
+    vi: "Quá xa. Đường cong dốc xuống về bên trái: lực hút kéo các ion lại gần."
+  rest:
+    en: "The lowest place. Here the curve is level, and the crystal stays. Its depth is the lattice energy of this model."
+    vi: "Chỗ thấp nhất. Ở đây đường cong nằm ngang và tinh thể đứng yên. Độ sâu là năng lượng mạng lưới của mô hình này."
+# From a second program (Python). By hand at the bottom for n = 8: -861.0 * 7/8 = -753.3.
+checks:
+  - in: {n: 8, r: 282}
+    out: {e: -753.3381890424419, cost: 3.7895056266279425e-06, say: rest}
+  - in: {n: 8, r: 240}
+    out: {e: -620.5341909023367, cost: 132.80400192961076, say: out}
+  - in: {n: 8, r: 350}
+    out: {e: -674.591772791534, cost: 78.74642004041345, say: in}
+  - in: {n: 5, r: 240}
+    out: {e: -625.9360245331142, cost: 62.8303231989521, say: out}
+  - in: {n: 12, r: 240}
+    out: {e: -514.5658808401007, cost: 274.6455592695585, say: out}

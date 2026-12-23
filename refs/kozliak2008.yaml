@@ -1,0 +1,14 @@
+key: kozliak2008
+type: article
+authors: [Evguenii Kozliak, Frank L. Lambert]
+title: "Residual Entropy, the Third Law and Latent Heat"
+journal: Entropy
+volume: 10
+number: 3
+year: 2008
+pages: 274-284
+doi: 10.3390/e10030274
+open: true
+note: "What the entropy is that some crystals keep near 0 K, with a table of measured values and a talk about their reasons."
+uses:
+  P3/05: "The rests of carbon monoxide, laughing gas and the ring with chlorine and bromine; hydrogen chloride without a rest; ice with potassium hydroxide and its peak at 72 K."

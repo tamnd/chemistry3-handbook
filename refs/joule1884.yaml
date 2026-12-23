@@ -1,0 +1,9 @@
+key: joule1884
+type: book
+authors: [James Prescott Joule]
+title: "The Scientific Papers of James Prescott Joule, volume 1"
+publisher: The Physical Society of London, Taylor and Francis
+year: 1884
+url: https://archive.org/details/scientificpapers01joul
+open: true
+note: Pages 413 to 473 are the paper "On some Thermo-Dynamic Properties of Solids", Philosophical Transactions 149, 91-131 (1859). Only the pages 429 to 437, on india-rubber, were read for this book. The tables are in data/P3/joule-rubber-1859.

@@ -3,7 +3,7 @@
 # ammonia, -45.94 with an error of 0.35, are from Cox, Wagman and Medvedev 1989.
 inputs:
   - key: heat
-    label: {en: "Measured heat of burning, out (kJ/mol)", vi: "Nhiệt cháy đo được, tỏa ra (kJ/mol)"}
+    label: {en: "Measured heat of burning, out (kJ/mol)", vi: "Nhiệt cháy đo được, toả ra (kJ/mol)"}
     min: 376
     max: 390
     step: 0.2
