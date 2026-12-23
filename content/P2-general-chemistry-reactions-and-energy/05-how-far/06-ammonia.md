@@ -16,9 +16,9 @@ the table [@wagman1968] has $\Delta_\mathrm{f}H^\circ(\ce{NH3(g)}) = \qty{-46.11
 $$ \Delta H^\circ = \qty{-92.22}{kJ/mol}, \qquad \Delta G^\circ = \qty{-32.90}{kJ/mol}, $$
 and at 25 °C
 <!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.06 kJ/mol away -->
-$$ K = \mathrm{e}^{32.90/2.479} = 5.8\times10^{5}. $$
+$$ K = \mathrm{e}^{\qty{32.90}{}/\qty{2.479}{}} = \qty{5.8e5}{}. $$
 For 450 °C, or 723 K, use @eq:far-van-t-hoff. The difference of $1/T$ is $-1.971\times10^{-3}$ per kelvin:
-$$ \ln\frac{K_2}{5.8\times10^{5}} = -\frac{92220}{8.314} \times 1.971\times10^{-3} = -21.86, \qquad K_2 = 1.9\times10^{-4}. $$
+$$ \ln\frac{K_2}{\qty{5.8e5}{}} = -\frac{92220}{\qty{8.314}{}} \times \qty{1.971e-3}{} = \qty{-21.86}{}, \qquad K_2 = \qty{1.9e-4}{}. $$
 :::
 
 From 25 °C to 450 °C the constant falls by a factor of three thousand million. The reason is the usual one. The reaction gives out heat, and four molecules of gas become two. Its entropy falls, and the hotter it is, the more this loss counts. In @fig:far-ammonia-zero you see the two sides. Near 190 °C $\Delta G^\circ$ goes through zero, and $K$ is 1.
@@ -33,7 +33,7 @@ What do these numbers mean for the gas in a vessel? Let us find the part $y$ of 
 Take one part of nitrogen to three parts of hydrogen, as in the equation. They stay in this ratio, because they react in it. If the part $y$ of the gas is ammonia, the rest, $1 - y$, is one quarter $\ce{N2}$ and three quarters $\ce{H2}$. At the total pressure $p$, in bar,
 $$ K = \frac{(yp)^2}{\dfrac{(1-y)p}{4}\left(\dfrac{3(1-y)p}{4}\right)^3} = \frac{256}{27}\,\frac{y^2}{(1-y)^4\,p^2}. $$
 Take the root and sort:
-$$ \frac{y}{(1-y)^2} = 0.325\,p\,\sqrt{K}. $$ {#eq:far-ammonia-part}
+$$ \frac{y}{(1-y)^2} = \qty{0.325}{}\,p\,\sqrt{K}. $$ {#eq:far-ammonia-part}
 :::
 
 ::: lean der:far-ammonia
