@@ -29,8 +29,8 @@ Follow one path with a finger. Ammonia burns with oxygen to nitrogen and liquid 
 
 Suppose that a calorimeter gives, after all five steps, for
 $$ \ce{NH3(g) + 3/4 O2(g) -> 1/2 N2(g) + 3/2 H2O(l)} \qquad \Delta H^\circ = \qty{-382.8}{kJ/mol}. $$
-What is $\Delta_\mathrm{f}H^\circ$ of ammonia? The products are worth $1.5 \times (-285.83) = -428.7$, for nitrogen has zero. So
-$$ -382.8 = -428.7 - \Delta_\mathrm{f}H^\circ, \qquad \Delta_\mathrm{f}H^\circ = \qty{-45.9}{kJ/mol}. $$
+What is $\Delta_\mathrm{f}H^\circ$ of ammonia? Call it $x$. The products are worth $1.5 \times (-285.83) = -428.7$, for nitrogen has zero. So
+$$ -382.8 = -428.7 - x, \qquad x = \qty{-45.9}{kJ/mol}. $$
 
 *How sure is it?* Say that the heat of burning is good to 0.1 percent. That is 0.38 kJ/mol. The water adds $1.5 \times 0.04 = 0.06$. Together the error is 0.39 kJ/mol. In the answer this is 0.8 percent, and not 0.1. The table has $-45.94 \pm 0.35$ [@cox1989].
 :::
@@ -63,7 +63,7 @@ So one careful measurement of burning graphite is worth a lifetime of others. A 
 
 ## Where is zero? {#sec:tab-zero}
 
-One thing in the net is chosen and not measured. The elements have the value zero. Has graphite no energy, then? Of course it has. But a heat of reaction is always a difference, and in a difference the zero drops out. It is like the height of a mountain. You count from the sea, somebody else could count from the floor of the valley, and the climb between two huts is the same for both.
+One thing in the net is chosen and not measured. The elements have the value zero. Has graphite no energy, then? It has a great deal. But a heat of reaction is always a difference, and in a difference the zero drops out. It is like the height of a mountain. You count from the sea, somebody else could count from the floor of the valley, and the climb between two huts is the same for both.
 
 ::: figure fig:tab-sea {fig=p3-03-element-zero width=0.95}
 Heights from the sea and heights from the valley. Each number is different, and the climb from hut to hut is 700 m in both columns.

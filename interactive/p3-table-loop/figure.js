@@ -17,7 +17,7 @@ chbFigure("p3-table-loop", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var value = v.heat + WATER, d = value - TABLE;
-      return { value: value, off: 100 * Math.abs(d / TABLE), say: Math.abs(d) <= ERR ? "table" : d > 0 ? "high" : "low" };
+      return { value: value, away: 100 * Math.abs(d / TABLE), say: Math.abs(d) <= ERR ? "table" : d > 0 ? "high" : "low" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", a = y(m.value), k, out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';

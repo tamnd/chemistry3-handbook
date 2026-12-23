@@ -39,8 +39,8 @@ say:
 # 14,305.95 J/K; the paper has 5.1023 K and 14,306 J/K.
 checks:
   - in: {tm: 11.35}
-    out: {rise: 5.101723, say: equal}
+    out: {rise: 5.101722726, say: equal}
   - in: {tm: 9}
-    out: {rise: 5.128877, say: early}
+    out: {rise: 5.128877280, say: early}
   - in: {tm: 14}
-    out: {rise: 5.071102, say: late}
+    out: {rise: 5.071101633, say: late}

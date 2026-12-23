@@ -13,7 +13,7 @@ readout:
     label: {en: "Formation value of ammonia", vi: "Enthalpy tạo thành của ammonia"}
     unit: "kJ/mol"
     digits: 1
-  - key: off
+  - key: away
     label: {en: "Away from the table", vi: "Lệch so với bảng"}
     unit: "%"
     digits: 1

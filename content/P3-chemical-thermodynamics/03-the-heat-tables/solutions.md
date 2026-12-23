@@ -41,7 +41,7 @@ title: Solutions
 
 ## First steps
 
-::: answer exr:tab-three-fuels
+::: solution exr:tab-three-fuels
 1. $\Delta n_\mathrm{gas} = 10 - 12 = -2$, so $\Delta H = -5156 - 4.96 = -5161$ kJ/mol.
 2. $\Delta n_\mathrm{gas} = 0$. $\Delta H = \Delta U = -5652$ kJ/mol.
 3. $\Delta n_\mathrm{gas} = 2 - 3 = -1$. Go back from $\Delta H$ to $\Delta U$: $-1366.8 + 2.48 = -1364.3$ kJ/mol.
@@ -49,59 +49,59 @@ title: Solutions
 The steel vessel finds a little less heat in 1 and 3, and the same in 2.
 :::
 
-::: answer exr:tab-crisps
+::: solution exr:tab-crisps
 1. $33 \times 9 + 52 \times 4 + 6 \times 4 + 4 \times 2 = 537$ kcal. With the factors 37, 17, 17 and 8 you get 2239 kJ.
 2. $297/537 = 55$ percent, from one third of the mass.
 3. More. For protein the vessel finds 5.65 kcal in a gram and the body gets about 4, so the 6 g give about 10 kcal more. The fibre gives more too, because it burns completely in the steel.
 :::
 
-::: answer exr:tab-missing-side
+::: solution exr:tab-missing-side
 Over the burnt gases: $-802.36 - (-1008.47) = +206.11$ kJ/mol. Over carbon dioxide with hydrogen: $+164.96 - (-41.15) = +206.11$ kJ/mol. They agree, and they must: a loop closes on each way.
 
 This reaction takes in much heat. So a plant that makes hydrogen from methane has to burn a part of its gas to heat the rest.
 :::
 
-::: answer exr:tab-cp-lines
+::: solution exr:tab-cp-lines
 @fig:tab-answer-cp has the line. At first the products are cheaper to warm, so $\Delta H$ goes down. It is steepest at the two ends, where the gap is largest. At 600 K the lines cross, and there $\Delta H$ is flat and lowest. After that it climbs. The two areas are equal, so at 900 K it is back at −50.
-:::
 
 ::: figure fig:tab-answer-cp {fig=p3-03-answer-cp-lines width=0.85}
 The answer to @exr:tab-cp-lines. The slope of the lower curve is the gap of the upper lines.
 :::
+:::
 
 ## Two ideas
 
-::: answer exr:tab-sugar-rise
+::: solution exr:tab-sugar-rise
 In the head: 16,000 J into 14,000 J/K is a bit more than 1 K. With all digits: $16{,}510/14{,}305 = 1.15$ K. For 3 K you take $3 \times 14{,}305/16{,}510 = 2.6$ g.
 
 With 20 g the rise would be 23 K. The water would be far from the temperature of the jacket, so the correction would be huge. And 20 g of sugar need 0.70 mol of oxygen, which is 17 L at the pressure of the air. The vessel does not hold so much, so a part of the sugar would turn to soot.
 :::
 
-::: answer exr:tab-unknown
+::: solution exr:tab-unknown
 The first line climbs 0.043 K in 300 s, and it goes on for 45 s: $0.043 + 0.0065 = 0.0495$ K. The last line climbs 0.023 K in 300 s, and it goes back by 315 s: $1.767 - 0.0242 = 1.7428$ K. The corrected rise is 1.693 K.
 
 The heat is $14{,}280 \times 1.693 - 45 = 24{,}130$ J. For one gram this is 40.2 kJ. It was naphthalene. Here the last line climbs too, because the water was still colder than the jacket. So both corrections make the rise smaller.
 :::
 
-::: answer exr:tab-unknown-levels
+::: solution exr:tab-unknown-levels
 One mole has 128.17 g, so $\Delta U = -40.2 \times 128.17 = -5150$ kJ/mol. With $\Delta n_\mathrm{gas} = -2$, $\Delta H$ is 5 kJ/mol below that. The upper level is $\ce{C10H8(s) + 12O2(g)}$, and the lower one $\ce{10CO2(g) + 4H2O(l)}$.
 
 On 10 cm the difference is $10 \times 5/5150 = 0.01$ cm, one tenth of a millimetre. That is the width of a thin pencil line. So the drawing can show both arrows only if you say in words how small the gap is.
 :::
 
-::: answer exr:tab-water-500
+::: solution exr:tab-water-500
 $\Delta C_p = 33.59 - 28.84 - 0.5 \times 29.38 = -9.94$ J/(mol K). The step is 201.85 K, so
 $$ \Delta H(\qty{500}{K}) = -241.83 - 0.00994 \times 201.85 = \qty{-243.84}{kJ/mol}. $$
 The table has −243.83. That is good enough. The step is short, $\Delta C_p$ is small, and the heat capacities of these three gases hardly change up to 500 K. For ammonia the step was twice as long, and the heat capacity of the product climbed.
 :::
 
-::: answer exr:tab-sum-error
+::: solution exr:tab-sum-error
 1. If the true value is $x + e$, then $7x$ is wrong by $7e$. Each possible $e$ is made seven times as large, so the spread is $7s$.
 2. The sum is wrong by $e_1 + \dots + e_7$. Its square has seven terms $e_i^2$ and mixed terms $e_i e_j$. When the errors have nothing to do with each other, the mixed terms are zero on average. So the average square is $7s^2$, and the error is $\sqrt{7}\,s$.
 3. 0.91 and 0.34 kJ/mol. Benzoic acid is the first case. There is one value for carbon dioxide, and it is used seven times.
 :::
 
-::: answer exr:tab-net-to-table
+::: solution exr:tab-net-to-table
 | Substance | $\Delta_\mathrm{f}H^\circ$, kJ/mol | Hangs on |
 | ------ | --- | -------- |
 | $\ce{CO2(g)}$ | −393.51 | fire of graphite |
@@ -115,19 +115,19 @@ The table has −243.83. That is good enough. The step is short, $\Delta C_p$ is
 Methane and benzoic acid hang on three lines each. For example, methane is $-393.51 + 2 \times (-285.83) + 890.36 = -74.81$.
 :::
 
-::: answer exr:tab-pellets
+::: solution exr:tab-pellets
 1. $802.36/16.04 = 50.0$ kJ/g, or 13.9 kWh for 1 kg.
 2. $13.9/4.8 = 2.9$ kg of pellets, and $2.9/0.65 = 4.5$ L. The methane has $1000/16.04 = 62.3$ mol. At 1 bar and 25 °C this is 1545 L.
 3. Better for what? For one kilogram the gas has nearly three times as much heat. For one litre at the pressure of the air the pellets have more than three hundred times as much. And the heat says nothing about the price, the smoke or the climate.
 :::
 
-::: answer exr:tab-three-students
+::: solution exr:tab-three-students
 Chi gets $-1608.55 + 2 \times (-927.00) - (-74.81) - 2 \times (-498.36) = -2391.0$ kJ/mol.
 
 There is a sign in the numbers themselves. In the row that Chi used, oxygen has −498 and not zero, so this table counts from free atoms. A molecule with four bonds, as methane, cannot have only −75 in such a table. Whoever looks at the value of an element first knows the zero of the table.
 :::
 
-::: answer exr:tab-jump
+::: solution exr:tab-jump
 1. $-241.83 - 0.00994 \times 75 = -242.58$ kJ/mol.
 2. For the liquid $\Delta C_p = 75.3 - 28.84 - 14.69 = 31.8$ J/(mol K). So $-285.83 + 0.0318 \times 75 = -283.45$, and with the boiling $-283.45 + 40.65 = -242.80$ kJ/mol.
 3. The first way takes steam as an ideal gas, whose molecules do not feel each other. The second one makes real steam at 1 bar, and its molecules attract each other a little. So a little less heat is needed to boil it, and the end lies a little lower.
@@ -140,7 +140,7 @@ Make a column with the sum for one $\ce{H2O}$ and 1.88 $\ce{N2}$. Between which 
 :::
 
 ::: answer exr:tab-hydrogen-flame
-The sums are 178.3 kJ at 2000 K, 238.8 at 2500 K and 300.9 at 3000 K. We need 241.8, which is 3.0 above the middle one. The step is 62.1, so the temperature is $2500 + 500 \times 3.0/62.1 = 2525$ K.
+The sums are 178.3 kJ at 2000 K, 238.8 at 2500 K and 300.9 at 3000 K. We need 241.8, which is 3.0 above the middle one. The step is 62.1, so the temperature is $2500 + 500 \times 3.0/62.1 = 2524$ K.
 
 The paper has 2520 K for products that stay whole and 2379 K for products that may break. So the account is good to 5 K, but only for a flame in which nothing breaks.
 

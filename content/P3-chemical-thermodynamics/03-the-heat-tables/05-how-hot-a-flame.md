@@ -18,7 +18,7 @@ $$ \ce{CH4 + 2O2} + 7.52\,\ce{N2} \longrightarrow \ce{CO2 + 2H2O(g)} + 7.52\,\ce
 ::: example ex:tab-flame (The hottest methane flame, if nothing falls apart)
 *Inside the border:* the gas of one mole of methane with its air. *Across it:* no heat. The pressure stays, so $\Delta H = 0$ from cold gas to hot gas.
 
-Go in two steps. First the reaction at 25 °C, with steam, because a flame has no liquid water: $\Delta H^\circ = \qty{-802.3}{kJ/mol}$. Then these 802.3 kJ warm the products. The tables have the heat that one mole takes up from 25 °C [@janaf1998]:
+Go in two steps. First the reaction at 25 °C, with steam, because a flame has no liquid water. The tables give \qty{-802.3}{kJ/mol} for it. Then these 802.3 kJ warm the products. The tables have the heat that one mole takes up from 25 °C [@janaf1998]:
 
 | Temperature | $\ce{CO2}$ | 2 $\ce{H2O}$ | 7.52 $\ce{N2}$ | Sum, kJ |
 | ---- | --- | --- | --- | --- |
