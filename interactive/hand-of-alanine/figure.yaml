@@ -4,7 +4,7 @@
 uses: space
 inputs:
   - key: form
-    label: {en: "Form: 1 is L-alanine, 2 is D-alanine", vi: "Dạng: 1 là L-alanin, 2 là D-alanin"}
+    label: {en: "Form: 1 is L-alanine, 2 is D-alanine", vi: "Dạng: 1 là L-alanine, 2 là D-alanine"}
     min: 1
     max: 2
     step: 1
@@ -33,10 +33,10 @@ readout:
 say:
   plus:
     en: "L-alanine. The components change when you turn it. The triple product stays at +2.57."
-    vi: "L-alanin. Các thành phần thay đổi khi bạn xoay. Tích hỗn tạp vẫn là +2,57."
+    vi: "L-alanine. Các thành phần thay đổi khi bạn xoay. Tích hỗn tạp vẫn là +2,57."
   minus:
     en: "D-alanine. No turn brings the triple product from −2.57 to +2.57."
-    vi: "D-alanin. Không phép quay nào đưa tích hỗn tạp từ −2,57 về +2,57."
+    vi: "D-alanine. Không phép quay nào đưa tích hỗn tạp từ −2,57 về +2,57."
 checks:
   - in: {form: 1, turn: 0, tilt: 0}
     out: {first: -0.617, triple: 2.568, say: plus}
