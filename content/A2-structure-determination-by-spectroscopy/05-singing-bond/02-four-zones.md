@@ -28,7 +28,7 @@ The four zones on the axis of the spectrum. The numbers 1 to 4 are the order in 
 | C-O | 500 | 6.856 | 1113 | forest |
 | C-C | 350 | 6.000 | 995 | forest |
 
-Table: Seven bonds, computed with @eq:ifr-pencil. The springs are rounded and were chosen to fit measured bands. {#tbl:ifr-seven-bonds}
+Table: Seven bonds, computed with @eq:ifr-pencil. The springs are rounded and were chosen to fit measured bands.
 
 Read the table from the bottom to the top. From C-C to C=C and C≡C the masses stay the same, and the spring goes from 350 to 950 to 1590. The second pair of electrons adds 600, more than the first one gave, and the third pair adds 640.
 
@@ -59,7 +59,7 @@ The strip between 1500 and 1650 belongs to the double bonds of carbon. A benzene
 | 1500 and 1600 | benzene ring | narrow |
 | 1040 to 1300 | C-O | strong |
 
-Table: The bands that you need first, after [@wikipediairtable2026]. Keep a finger on this page. {#tbl:ifr-bands}
+Table: The bands that you need first, after [@wikipediairtable2026]. Keep a finger on this page.
 
 You do not have to learn the table. After twenty spectra you will know most of it, as you know the streets of a town in which you have walked.
 

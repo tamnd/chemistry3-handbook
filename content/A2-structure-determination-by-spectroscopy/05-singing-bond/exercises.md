@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-The formula for the pencil is @eq:ifr-pencil, the map is @fig:ifr-map-of-four-zones, and the bands are in @tbl:ifr-bands. The masses are 1.0078 u for hydrogen, 2.0141 for heavy hydrogen, 12.000 for carbon, 14.003 for nitrogen, 15.995 for oxygen and 34.969 for the more common kind of chlorine. One mole of light packets has $119627/\lambda$ kJ, with $\lambda$ in nanometres.
+The formula for the pencil is @eq:ifr-pencil, the map is @fig:ifr-map-of-four-zones, and the bands are in the table of @sec:ifr-order. The masses are 1.0078 u for hydrogen, 2.0141 for heavy hydrogen, 12.000 for carbon, 14.003 for nitrogen, 15.995 for oxygen and 34.969 for the more common kind of chlorine. One mole of light packets has $119627/\lambda$ kJ, with $\lambda$ in nanometres.
 
 ## First steps
 
@@ -93,7 +93,7 @@ For @exr:ifr-fat-after-a-summer. A cooking oil in spring, and after a summer in 
 ::: exercise exr:ifr-one-hill {level=2 kind=data}
 Pent-3-en-2-one, $\ce{CH3-CO-CH=CH-CH3}$, and pent-4-en-2-one, $\ce{CH3-CO-CH2-CH=CH2}$, are isomers.
 
-1. Which of them has a strong hill above 200 nm? Use @tbl:ifr-rows and say where you expect it.
+1. Which of them has a strong hill above 200 nm? Use the table in @sec:ifr-uv-knows and say where you expect it.
 2. The infrared band of C=O lies lower in one of them. In which one, and why?
 3. In @fig:ifr-uv-two-curves the isomer without a row shows a flat line. A bottle of it has stood for a long time, and a small hill at 256 nm is seen now. Give two explanations.
 :::

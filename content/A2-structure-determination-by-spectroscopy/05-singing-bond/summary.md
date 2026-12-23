@@ -14,7 +14,7 @@ The order: the middle, the left end, the empty places, the forest. Under each st
 4. *Who is silent?* A motion takes up infrared light only if the dipole moment changes in it. So $\ce{N2}$ is silent, and so is a C≡C between two equal halves (@sec:ifr-silent).
 5. *In which order do you read?* The middle, the left end, the triple zone, and the forest last (@sec:ifr-order).
 6. *What does a shape say?* Wide means a crowd of O-H with different neighbours. Two teeth mean $\ce{NH2}$ (@sec:ifr-crowd, @sec:ifr-nh).
-7. *When does an empty place count?* When the bond would be loud (@tbl:ifr-silence).
+7. *When does an empty place count?* When the bond would be loud (the table in @sec:ifr-silence).
 8. *What does the fifth witness know?* If a row of double bonds or a ring is there, and about how long the row is (@sec:ifr-uv-knows).
 
 And one sentence stands over all of them: a band says which *bond* is in the sample. It does not name the substance.
@@ -38,7 +38,7 @@ And one sentence stands over all of them: a band says which *bond* is in the sam
 | You read a wide valley as "alcohol", and the sample is wet. | Ask for a second spectrum of the dry sample. |
 | You read 1722 as "a ketone". | Write down all kinds within 15 of it, and look for the second band of each. |
 | You compare the depths in two spectra. | Compare two valleys of one spectrum. |
-| You strike out a C≡C because 2200 is empty. | Look at @tbl:ifr-silence first. |
+| You strike out a C≡C because 2200 is empty. | Look at the table in @sec:ifr-silence first. |
 
 ## Five questions for tomorrow
 

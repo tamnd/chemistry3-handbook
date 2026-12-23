@@ -43,7 +43,7 @@ The part of a molecule that takes up ultraviolet or visible light is its **chrom
 | octa-1,3,5,7-tetraene | 4 | 290 nm |
 | β-carotene | 11 | 451 nm |
 
-Table: The place of the strong band, from [@mcmurry2023i], for ethene from [@conjugated2019] and for β-carotene from [@omlccarotene2026]. {#tbl:ifr-rows}
+Table: The place of the strong band, from [@mcmurry2023i], for ethene from [@conjugated2019] and for β-carotene from [@omlccarotene2026].
 
 ::: figure fig:ifr-uv-row-length {fig=a2-05-uv-row-length width=1}
 The energy of the packet against one divided by the number of double bonds in the row. The chains with a methyl group at each end lie on a line, as @eq:cjg-row says. The numbers are those of O1 Chapter 11 [@christensen2008; @mcmurry2023i; @omlccarotene2026].

@@ -43,5 +43,5 @@ It is natural to look at what is there. But the empty middle has just struck out
 
 In a study, 18 students had spectra before them and judged whether a synthesis had worked. Ideas that do not hold and short cuts were more common among those without success [@connor2019]. We have read only the abstract.
 
-*A better sentence:* "There is no band at 1700, and a C=O would be loud, so there is no C=O." See @sec:ifr-silence and @tbl:ifr-silence.
+*A better sentence:* "There is no band at 1700, and a C=O would be loud, so there is no C=O." See the table in @sec:ifr-silence.
 :::

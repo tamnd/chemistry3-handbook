@@ -47,7 +47,7 @@ You know the reason from @sec:ifr-silent. A bond with nearly equal ends has near
 | 2100 to 2260, C≡C | weak, or silent when both ends are alike | no |
 | 1640 to 1680, C=C | weak, or silent when both ends are alike | no |
 
-Table: Which silence counts. {#tbl:ifr-silence}
+Table: Which silence counts.
 
 And a last trap: a layer that is too thin. When all bands are shallow, an empty place is empty for another reason. First find a loud band that must be there, and see that it is deep.
 
