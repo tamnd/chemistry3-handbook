@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-02-drying-curve from figs/A1/a1-02-drying-curve.py, function curve; fig:sep-drying-curve -->
-<metadata id="m3-figure">{"name": "a1-02-drying-curve", "source": "figs/A1/a1-02-drying-curve.py", "function": "curve", "labels": ["fig:sep-drying-curve"], "sha256": "46585cc2b31dd7c0ff727a9b340909dcecce8e788620e3118d8bdc22946caf75", "kind": "graph", "alt": "A falling curve of the mass against the hours in an oven. It starts at 2.000 grams and gets flat at 0.360 grams. Nine weighings lie on it. The last two, 0.361 and 0.360 grams, are marked: they agree within 2 milligrams."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-drying-curve", "source": "figs/A1/a1-02-drying-curve.py", "function": "curve", "labels": ["fig:sep-drying-curve"], "sha256": "8b89a525fc34dc5648d775daa0febac788e960a0ac8c5ef8d57479ba5983795e", "kind": "graph", "alt": "A falling curve of the mass against the hours in an oven. It starts at 2.000 grams and gets flat at 0.360 grams. Nine weighings lie on it. The last two, 0.361 and 0.360 grams, are marked: they agree within 2 milligrams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

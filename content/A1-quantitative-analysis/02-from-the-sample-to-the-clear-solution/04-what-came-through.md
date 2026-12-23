@@ -16,7 +16,7 @@ One hundred particles start, and about 81 arrive. No step looks bad by itself. T
 One method has four steps, and each of them lets 95 percent pass. Another one has five steps with 98 percent each. How much arrives?
 
 Shares of shares multiply:
-$$ 0.95^4 = 0.815, \qquad 0.98^5 = 0.904 . $$
+$$ \qty{0.95}{}^4 = \qty{0.815}{}, \qquad \qty{0.98}{}^5 = \qty{0.904}{} . $$
 So 81.5 percent arrive with the first method and 90.4 percent with the second one.
 :::
 
@@ -47,9 +47,9 @@ In @eq:qst-relative the letter $R$ was a relative scatter. From here on it is th
 A portion of a sample gives 4.10 mg. An equal portion with 5.00 mg added gives 8.60 mg. (Invented numbers.) What is the recovery, and how much was in the portion?
 
 The addition has raised the result by $8.60 - 4.10 = \qty{4.50}{mg}$, so
-$$ R = \frac{4.50}{5.00} = 90\,\%. $$
+$$ R = \frac{\qty{4.50}{}}{\qty{5.00}{}} = 90\,\%. $$
 If the sample's own analyte was lost in the same way, then 4.10 mg are 90 percent of what was there, and the portion held
-$$ \frac{\qty{4.10}{mg}}{0.90} = \qty{4.56}{mg}. $$
+$$ \frac{\qty{4.10}{mg}}{\qty{0.90}{}} = \qty{4.56}{mg}. $$
 :::
 
 One addition gives one number, and one number has no scatter that you could see. With several additions you get a line (@fig:sep-recovery-line). Its *slope* is the recovery, because it says how much of each added milligram is seen. Its height at zero is the sample as it was found, before any correction.

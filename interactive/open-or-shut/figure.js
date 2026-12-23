@@ -28,7 +28,7 @@ chbFigure("open-or-shut", (function () {
       out.push('<path fill="none" stroke-width="2" ' + ink("stroke", GREY) + ' d="M50 56V200H140V56"/>', rect(51, base - h - 9, 88, 9, GREY, 0.85));
       if (v.lid === 1) out.push(rect(42, base - h - 15, 16, 5, GREY, 1), rect(132, base - h - 15, 16, 5, GREY, 1));
       else out.push('<line stroke-dasharray="3 3" stroke-width="1.2" ' + ink("stroke", GREY) + ' x1="50" y1="' + (base - h0) + '" x2="140" y2="' + (base - h0) + '"/>');
-      out.push(text("lab", 95, 40, v.lid === 1 ? (vi ? "pít-tông bị khoá" : "locked piston") : (vi ? "pít-tông tự do" : "free piston")));
+      out.push(text("lab", 95, 40, v.lid === 1 ? (vi ? "pit-tông bị khoá" : "locked piston") : (vi ? "pit-tông tự do" : "free piston")));
       out.push(text("num", 95, 218, (vi ? "nóng thêm " : "warmer by ") + v.dt + " K"));
       // Three bars with one scale.
       [[m.heat, HOT, "q"], [m.work, WORK, "w"], [m.energy, GREY, "ΔU"]].forEach(function (b, k) {

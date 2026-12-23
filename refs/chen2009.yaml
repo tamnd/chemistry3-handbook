@@ -1,0 +1,13 @@
+key: chen2009
+type: article
+authors: [Tsong Yueh Chen, Joshua W. K. Ho, Huai Liu, Xiaoyuan Xie]
+title: "An innovative approach for testing bioinformatics programs using metamorphic testing"
+journal: BMC Bioinformatics
+volume: 10
+year: 2009
+pages: "24"
+doi: 10.1186/1471-2105-10-24
+open: true
+note: "Only the abstract was read. Where no right answer is known, a program can be tested by comparing the answers to inputs that belong together."
+uses:
+  F5/02: "To test a program without a table of answers."
