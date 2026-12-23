@@ -24,7 +24,7 @@ You need some packets of food, a pen, and a computer or a telephone. It takes an
 
 1. **Ask first.** Choose three white powders from the kitchen, each in its own packet: the sweet one, the one for soup and the one for cakes. The packet tells you which is which, and nobody tastes to find out. Which name would a shop print, which would a cook say, and which would a chemist write? Write down your nine answers.
 2. **Collect.** Write down twenty ingredients from four or five packets, in the words and codes of the label.
-3. **Sort.** Put an S beside each word that you take for one substance, and an M beside each one that is a mixture, as flour is. Put a question mark when you do not know.
+3. **Sort.** Put an S beside each word that you take for one substance, and an M beside each one that is a mixture, as curry powder is. Put a question mark when you do not know.
 4. **Look up.** Type each word with an S or a question mark into the search field of PubChem [@pubchem2026]. Open the record. Write down its title, the formula, and the entries under "Synonyms" that a person could say aloud. Leave out numbers and codes. You may stop at four.
 5. **Count.** How many of your twenty have more than three names? How many had no record of one substance? Did a word lead you to a wrong record?
 
