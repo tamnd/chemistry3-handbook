@@ -44,7 +44,7 @@ The long molecule in @fig:acy-nylon is a [[polymer>|polymer]], here a polyamide.
 
 You know the link already. It is the C=O with a nitrogen atom beside it, the most patient link that a neutral neighbour can make. That is what one asks of a rope.
 
-Wool has the same link. There the units are amino acids, and each unit brings one acid group and one amine group of its own. A protein is a polyamide that was made by a sheep.
+Wool has the same link. There the units are amino acids, and each unit brings one acid group and one amine group of its own. Each protein is a polyamide, and this one was made by a sheep.
 
 ## A bottle, there and back {#sec:acy-bottle}
 
