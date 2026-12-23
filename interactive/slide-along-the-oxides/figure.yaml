@@ -3,14 +3,14 @@
 # picture is figs/S13/s13-10-slide-along-the-oxides.py.
 inputs:
   - key: k
-    label: {en: "Step along row 3 (1 sodium to 7 chlorine)", vi: "Bước dọc theo chu kì 3 (1 natri đến 7 chlorine)"}
+    label: {en: "Step along row 3 (1 sodium to 7 chlorine)", vi: "Bước dọc theo hàng 3 (1 natri đến 7 chlorine)"}
     min: 1
     max: 7
     step: 1
     start: 1
 readout:
   - key: outer
-    label: {en: "Outer electrons", vi: "Số electron lớp ngoài"}
+    label: {en: "Outer electrons", vi: "Số electron ngoài cùng"}
     digits: 0
   - key: ratio
     label: {en: "Oxygen atoms for each atom of the element", vi: "Số nguyên tử oxygen ứng với mỗi nguyên tử của nguyên tố"}

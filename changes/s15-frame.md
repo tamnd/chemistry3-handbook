@@ -1,0 +1,3 @@
+- Added: The frame of volume S15, Moles and Equations: the file of the volume, the notation and the quantities, five new concepts with their Vietnamese terms, and the first helpers for its figures.
+- Changed: The school volume where a reader first meets the empirical formula, the molar volume, the balanced equation, the mass fraction, dilution, significant digits and the equivalence point is S15.
+- Fixed: The plan of S15 named a study on the shapes of molecules as a source on the mole. It is taken out of Chapters 1, 2 and 3.
