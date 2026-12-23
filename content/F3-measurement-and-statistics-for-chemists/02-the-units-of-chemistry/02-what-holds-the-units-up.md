@@ -21,9 +21,9 @@ Light in empty space travels at the same speed for everybody. For a long time pe
 So the old way was: here is a thing, it is the unit, and now measure nature with it. The new way is: here is a number for something in nature, and the unit must be such that the number is right. Since 20 May 2019 all units of the SI have been fixed in the second way.
 
 The kilogram needs one more step. Its constant is the Planck constant $h$, which says how the energy of light depends on its frequency. Its value has a unit with a kilogram in it:
-$$ h = 6.626\,070\,15\times10^{-34}\ \unit{kg.m^2/s}. $$
+$$ h = \qty{6.62607015e-34}{}\ \unit{kg.m^2/s}. $$
 The metre and the second are already fixed. The number is fixed too, by agreement. Then only one thing in the line is still free, and you can solve for it:
-$$ \qty{1}{kg} = \frac{h}{6.626\,070\,15\times10^{-34}}\ \unit{s/m^2}. $$ {#eq:usi-solve-for-kilogram}
+$$ \qty{1}{kg} = \frac{h}{\qty{6.62607015e-34}{}}\ \unit{s/m^2}. $$ {#eq:usi-solve-for-kilogram}
 You see here a sum with units as in @sec:a-factor-with-units, read backwards. There the units told you what a result is. Here a result tells you what a unit is. @fig:usi-kilogram-then-and-now has the two ways side by side.
 
 ::: figure fig:usi-kilogram-then-and-now {fig=f3-02-kilogram-then-and-now width=1}
@@ -72,7 +72,7 @@ The mass of a mole of carbon-12 as a distance from 12 g. Before 2019 it was zero
 
 ::: example ex:usi-mole-2019 (Does your balance notice?)
 One mole of water has a mass of about 18 g. The value of 2022 moves all molar masses up by 1.05 parts in a billion ($10^9$). For the water this is
-$$ \qty{18}{g}\times 1.05\times10^{-9} = \qty{1.9e-8}{g}, $$
+$$ \qty{18}{g}\times \qty{1.05e-9}{} = \qty{1.9e-8}{g}, $$
 19 nanograms. A good laboratory balance shows steps of 0.1 mg, and that is 100,000 nanograms. It would need steps some 5000 times finer to see the change.
 :::
 
