@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
-<!-- figure s13-07-chromium-and-copper from figs/S13/s13-07-chromium-and-copper.py, function two; no label -->
-<metadata id="m3-figure">{"name": "s13-07-chromium-and-copper", "source": "figs/S13/s13-07-chromium-and-copper.py", "function": "two", "labels": [], "sha256": "251707f13bf13364b33570d122aacde852d79f230d7edaeeb9311e33d53df41c", "kind": "orbital", "alt": "Boxes of 3d and 4s in four rows. Chromium by the order has four arrows in 3d and two in 4s, and measured five and one. Copper by the order has nine in 3d and two in 4s, and measured ten and one. The arrow that stands in another place is marked."}</metadata>
+<!-- figure s13-07-chromium-and-copper from figs/S13/s13-07-chromium-and-copper.py, function two; fig:roo-chromium-and-copper -->
+<metadata id="m3-figure">{"name": "s13-07-chromium-and-copper", "source": "figs/S13/s13-07-chromium-and-copper.py", "function": "two", "labels": ["fig:roo-chromium-and-copper"], "sha256": "251707f13bf13364b33570d122aacde852d79f230d7edaeeb9311e33d53df41c", "kind": "orbital", "alt": "Boxes of 3d and 4s in four rows. Chromium by the order has four arrows in 3d and two in 4s, and measured five and one. Copper by the order has nine in 3d and two in 4s, and measured ten and one. The arrow that stands in another place is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

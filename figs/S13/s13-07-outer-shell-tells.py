@@ -9,12 +9,12 @@ ROWS = (("H", "He"), ("Li", "Be", "B", "C", "N", "O", "F", "Ne"), ("Na", "Mg", "
         ("K", "Ca", "Ga", "Ge", "As", "Se", "Br", "Kr"))
 BETWEEN = {"B", "Si", "Ge", "As"}
 METALS = {"Li", "Be", "Na", "Mg", "Al", "K", "Ca", "Ga"}
-ODD = {"H", "He", "B"}                                     # 1, 2 or 3 outer electrons, and no metal
+ODD = {"H", "He", "B", "As"}      # 1, 2 or 3 outer electrons and no metal, or 5, 6 or 7 and no non-metal
 
 
 @figure("s13-07-outer-shell-tells", size=(FULL, 2.6), kind="periodic-table",
         alt="Eight columns with 1 to 8 outer electrons. The columns 1, 2 and 3 hold metals, but for hydrogen, helium and boron, which have a thick "
-            "frame. Column 4 has carbon, a non-metal, and silicon and germanium between. The columns 5, 6 and 7 hold non-metals, but arsenic is between. "
+            "frame. Column 4 has carbon, a non-metal, and silicon and germanium between. The columns 5, 6 and 7 hold non-metals, but for arsenic, which is between and has a thick frame too. "
             "Column 8 has the noble gases.")
 def outer(c):
     page(c, FULL, 2.6)

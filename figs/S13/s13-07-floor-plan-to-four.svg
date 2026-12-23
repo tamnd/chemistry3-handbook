@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure s13-07-floor-plan-to-four from figs/S13/s13-07-floor-plan-to-four.py, function plan; no label -->
-<metadata id="m3-figure">{"name": "s13-07-floor-plan-to-four", "source": "figs/S13/s13-07-floor-plan-to-four.py", "function": "plan", "labels": [], "sha256": "f4cfbac61fec7183f9859e9f1a323204384ae04041e24a355442b68b750af06e", "kind": "energy-profile", "alt": "Eight steps from below: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p. The s steps have one box, the p steps three, the 3d step five. An arrow at the left goes up, for more energy. At the right the count of electrons up to each step: 2, 4, 10, 12, 18, 20, 30, 36, with the element that is reached: helium, beryllium, neon, magnesium, argon, calcium, zinc, krypton."}</metadata>
+<!-- figure s13-07-floor-plan-to-four from figs/S13/s13-07-floor-plan-to-four.py, function plan; fig:roo-floor-plan-to-four -->
+<metadata id="m3-figure">{"name": "s13-07-floor-plan-to-four", "source": "figs/S13/s13-07-floor-plan-to-four.py", "function": "plan", "labels": ["fig:roo-floor-plan-to-four"], "sha256": "f4cfbac61fec7183f9859e9f1a323204384ae04041e24a355442b68b750af06e", "kind": "energy-profile", "alt": "Eight steps from below: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p. The s steps have one box, the p steps three, the 3d step five. An arrow at the left goes up, for more energy. At the right the count of electrons up to each step: 2, 4, 10, 12, 18, 20, 30, 36, with the element that is reached: helium, beryllium, neon, magnesium, argon, calcium, zinc, krypton."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

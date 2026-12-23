@@ -20,6 +20,18 @@ figures:
   - s13-07-house-with-floors
   - s13-07-rooms-per-floor
   - s13-07-twice-the-square
+  - s13-07-floor-plan-to-four
+  - s13-07-four-s-under-three-d
+  - s13-07-order-as-a-path
+  - s13-07-one-each-first
+  - s13-07-how-to-write-it
+  - s13-07-short-with-noble-gas
+  - s13-07-fill-to-krypton
+  - s13-07-chromium-and-copper
+  - s13-07-colours-of-the-blocks
+  - s13-07-address-of-germanium
+  - s13-07-outer-shell-tells
+  - s13-07-iron-loses-two
 sims: []
 data: []
-sources: [harrison1996, park2009, taber2003, krijtenburg2017, pauli1946]
+sources: [harrison1996, park2009, taber2003, krijtenburg2017, pauli1946, kramida2024]

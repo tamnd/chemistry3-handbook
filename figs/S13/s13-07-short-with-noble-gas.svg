@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.85pt" height="92.62pt" viewBox="0 0 357.85 92.62">
-<!-- figure s13-07-short-with-noble-gas from figs/S13/s13-07-short-with-noble-gas.py, function short; no label -->
-<metadata id="m3-figure">{"name": "s13-07-short-with-noble-gas", "source": "figs/S13/s13-07-short-with-noble-gas.py", "function": "short", "labels": [], "sha256": "a1253e246782bff674bef60c0625989b9a694a9f1547126f76bf631157adf836", "kind": "drawing", "alt": "Three lines. Neon: 1s2 2s2 2p6 in a grey field. Sodium, long: the same grey field and then 3s1. Sodium, short: the sign Ne in square brackets in a grey field, and then 3s1."}</metadata>
+<!-- figure s13-07-short-with-noble-gas from figs/S13/s13-07-short-with-noble-gas.py, function short; fig:roo-short-with-noble-gas -->
+<metadata id="m3-figure">{"name": "s13-07-short-with-noble-gas", "source": "figs/S13/s13-07-short-with-noble-gas.py", "function": "short", "labels": ["fig:roo-short-with-noble-gas"], "sha256": "a1253e246782bff674bef60c0625989b9a694a9f1547126f76bf631157adf836", "kind": "drawing", "alt": "Three lines. Neon: 1s2 2s2 2p6 in a grey field. Sodium, long: the same grey field and then 3s1. Sodium, short: the sign Ne in square brackets in a grey field, and then 3s1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

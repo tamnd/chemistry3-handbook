@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
-<!-- figure s13-07-order-as-a-path from figs/S13/s13-07-order-as-a-path.py, function path; no label -->
-<metadata id="m3-figure">{"name": "s13-07-order-as-a-path", "source": "figs/S13/s13-07-order-as-a-path.py", "function": "path", "labels": [], "sha256": "2a1284f7476229a4d71f3540da86350be843502d5131c3815b51e0169fe615d0", "kind": "periodic-table", "alt": "The first four rows of the periodic table, coloured by the subshell that fills. Arrows run through each row from left to right. Row 1 is 1s, with helium set beside hydrogen. Row 2 is 2s and 2p. Row 3 is 3s and 3p. Row 4 is 4s, then 3d, then 4p."}</metadata>
+<!-- figure s13-07-order-as-a-path from figs/S13/s13-07-order-as-a-path.py, function path; fig:roo-order-as-a-path -->
+<metadata id="m3-figure">{"name": "s13-07-order-as-a-path", "source": "figs/S13/s13-07-order-as-a-path.py", "function": "path", "labels": ["fig:roo-order-as-a-path"], "sha256": "2a1284f7476229a4d71f3540da86350be843502d5131c3815b51e0169fe615d0", "kind": "periodic-table", "alt": "The first four rows of the periodic table, coloured by the subshell that fills. Arrows run through each row from left to right. Row 1 is 1s, with helium set beside hydrogen. Row 2 is 2s and 2p. Row 3 is 3s and 3p. Row 4 is 4s, then 3d, then 4p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
-<!-- figure s13-07-four-s-under-three-d from figs/S13/s13-07-four-s-under-three-d.py, function last; no label -->
-<metadata id="m3-figure">{"name": "s13-07-four-s-under-three-d", "source": "figs/S13/s13-07-four-s-under-three-d.py", "function": "last", "labels": [], "sha256": "70d1f09315a459d2ef0b5d1667f02af932aec36f0653519d6fbc95c5ecb2e034", "kind": "energy-profile", "alt": "An axis of energy in eV, where 0 is an electron far away. Sodium: the last electron stands on the level 3s at minus 5.14. Potassium: the last electron stands on the level 4s at minus 4.34, and the level 3d is empty at minus 1.67. Arrows up to 0 show the prices 5.14, 4.34 and 1.67 eV."}</metadata>
+<!-- figure s13-07-four-s-under-three-d from figs/S13/s13-07-four-s-under-three-d.py, function last; fig:roo-four-s-under-three-d -->
+<metadata id="m3-figure">{"name": "s13-07-four-s-under-three-d", "source": "figs/S13/s13-07-four-s-under-three-d.py", "function": "last", "labels": ["fig:roo-four-s-under-three-d"], "sha256": "70d1f09315a459d2ef0b5d1667f02af932aec36f0653519d6fbc95c5ecb2e034", "kind": "energy-profile", "alt": "An axis of energy in eV, where 0 is an electron far away. Sodium: the last electron stands on the level 3s at minus 5.14. Potassium: the last electron stands on the level 4s at minus 4.34, and the level 3d is empty at minus 1.67. Arrows up to 0 show the prices 5.14, 4.34 and 1.67 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
