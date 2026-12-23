@@ -1,0 +1,72 @@
+# A1, chapter 12. A stick that gets old. On the first day it gave 172.0 mV at pH 4.01 and 5.4 mV at pH 6.86, so 58.46 mV for one unit.
+# By hand, zero 10 mV lower and pH 4: the voltage is 5.4 - 10 + 58.46 * 2.86 = 162.60 mV; the meter reads 6.86 - (162.60 - 5.4)/58.46 = 4.171.
+# By hand, slope 90 percent and pH 3: the drop from 6.86 is 3.86 units, of which the meter sees 3.474, so it reads 3.386. The numbers are invented.
+inputs:
+  - key: ph
+    label: {en: "True pH of the sample", vi: "pH thật của mẫu"}
+    min: 2
+    max: 12
+    step: 0.1
+    start: 4
+  - key: shift
+    label: {en: "The zero has moved by, mV", vi: "Điểm không đã lệch, mV"}
+    min: -30
+    max: 30
+    step: 1
+    start: 0
+  - key: slope
+    label: {en: "Slope today, percent of the first day", vi: "Độ dốc hôm nay, phần trăm so với ngày đầu"}
+    min: 80
+    max: 100
+    step: 1
+    start: 100
+  - key: again
+    label: {en: "Both buffers measured again (0 no, 1 yes)", vi: "Đo lại hai dung dịch đệm (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: volts
+    label: {en: "Voltage of the stick", vi: "Điện áp của điện cực"}
+    unit: "mV"
+    digits: 1
+  - key: shown
+    label: {en: "The meter shows pH", vi: "Máy đo hiện pH"}
+    unit: ""
+    digits: 2
+  - key: error
+    label: {en: "Error of the pH", vi: "Sai số của pH"}
+    unit: ""
+    digits: 2
+  - key: factor
+    label: {en: "Acid shown, times the true one", vi: "Acid máy hiện, so với giá trị thật"}
+    unit: ""
+    digits: 2
+say:
+  right:
+    en: "The stick is as it was on the first day. The meter is right."
+    vi: "Điện cực vẫn như ngày đầu. Máy đo đúng."
+  zero:
+    en: "Only the zero has moved. The meter is wrong by the same amount at each pH."
+    vi: "Chỉ điểm không bị lệch. Máy đo sai một lượng như nhau ở mọi pH."
+  flat:
+    en: "Only the slope has changed. The meter is right at 6.86, and the error grows with the distance from there."
+    vi: "Chỉ độ dốc thay đổi. Máy đo đúng ở 6,86, và càng xa điểm đó sai số càng lớn."
+  both:
+    en: "Zero and slope have both changed. Somewhere the two errors cancel, and there a check with one buffer would find nothing."
+    vi: "Cả điểm không lẫn độ dốc đều thay đổi. Ở một chỗ nào đó hai sai số triệt tiêu nhau, và nếu chỉ kiểm bằng một dung dịch đệm tại đó thì không thấy gì sai."
+  again:
+    en: "The meter has met both buffers again and has the line of today. An old stick gives the right pH, too."
+    vi: "Máy đo đã gặp lại hai dung dịch đệm và có đường thẳng của hôm nay. Điện cực già vẫn cho pH đúng."
+checks:
+  - in: {ph: 4, shift: 0, slope: 100, again: 0}
+    out: {volts: 172.59560000000002, shown: 4.0, error: 0.0, factor: 1.0, say: right}
+  - in: {ph: 4, shift: -10, slope: 100, again: 0}
+    out: {volts: 162.59560000000002, shown: 4.171057133082449, error: 0.1710571330824493, factor: 0.6744392968200574, say: zero}
+  - in: {ph: 3, shift: 0, slope: 90, again: 0}
+    out: {volts: 208.49004000000005, shown: 3.3859999999999997, error: 0.3859999999999997, factor: 0.4111497211045225, say: flat}
+  - in: {ph: 3, shift: -20, slope: 88, again: 0}
+    out: {volts: 183.97692800000002, shown: 3.805314266164899, error: 0.8053142661648991, factor: 0.15656177406148453, say: both}
+  - in: {ph: 9, shift: 15, slope: 85, again: 1}
+    out: {volts: -85.93874, shown: 9, error: 0, factor: 1, say: again}

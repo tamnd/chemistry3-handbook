@@ -40,7 +40,7 @@ The factor $c$ is still there in @eq:val-difference. No subtraction gets rid of 
 
 ::: example ex:val-factor (A scale that shows 1 percent too much)
 A scale has the factor 1.01 and a zero of 3 g. A bowl of 400 g stands on it, and you add 250 g of flour. The displays are
-$$ 1.01 \times \qty{400}{g} + \qty{3}{g} = \qty{407}{g}, \qquad 1.01 \times \qty{650}{g} + \qty{3}{g} = \qty{659.5}{g}. $$
+$$ \qty{1.01}{} \times \qty{400}{g} + \qty{3}{g} = \qty{407}{g}, \qquad \qty{1.01}{} \times \qty{650}{g} + \qty{3}{g} = \qty{659.5}{g}. $$
 The difference is 252.5 g. The 3 g are gone. The flour is still 1 percent too heavy, because $1.01 \times \qty{250}{g} = \qty{252.5}{g}$.
 :::
 
