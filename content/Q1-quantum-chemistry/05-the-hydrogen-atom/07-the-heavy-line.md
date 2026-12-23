@@ -44,7 +44,7 @@ Do your own work first. These are our numbers.
 - **How sure.** A change of 0.0001 nm in the red line moves the mass by 2 electron masses. The uncertainties of the red line allow about 30 up or down. The other three lines are better known.
 - **The forecast.** The factor for tritium gives 656.232 nm, 0.238 nm from the red line of light hydrogen.
 
-**What the data say.** The colour of the light tells the mass of the nucleus to 1 %. The spectrum was the first scale that felt the second neutral particle, one year before anybody had a name for it.
+**What the data say.** The colour of the light tells the mass of the nucleus to 1 %. No atom was put on a scale for it, and none was touched.
 
 **What stays.** Our mass is 0.9 % too large, and the four lines do not scatter around the true value. All four are on one side. So this is no error of chance. The equation leaves out relativity and the spin, and what they do depends a little on the mass, too. The red line, where the four fine parts of the line lie farthest apart, is the worst. A better theory gets the mass right to many more places with the same light.
 
