@@ -1,0 +1,36 @@
+acid,formula,halogen,halogens,pKa,record,constant,assessment,paper
+methanoic acid,HCOOH,,0,3.739,serjeant2002,pKa1,reliable,P87
+ethanoic acid,CH3COOH,,0,4.757,serjeant2043,pKa1,approximate,W29
+propanoic acid,CH3CH2COOH,,0,4.88,serjeant2143,pKa1,none,E13
+butanoic acid,CH3CH2CH2COOH,,0,4.82,serjeant2323,pKa1,approximate,E13
+pentanoic acid,CH3CH2CH2CH2COOH,,0,4.8,serjeant2572,pKa1,uncertain,C57
+fluoroethanoic acid,CH2FCOOH,F,1,2.584,serjeant2067,pKa1,none,S88
+difluoroethanoic acid,CHF2COOH,F,2,1.34,serjeant2060,pKa1,approximate,K69
+trifluoroethanoic acid,CF3COOH,F,3,0.52,serjeant2056,pKa1,approximate,K69
+chloroethanoic acid,CH2ClCOOH,Cl,1,2.866,serjeant2064,pKa1,reliable,S89
+dichloroethanoic acid,CHCl2COOH,Cl,2,1.35,serjeant2058,pKa1,approximate,K69
+trichloroethanoic acid,CCl3COOH,Cl,3,0.512,serjeant2054,pKa1,approximate,K69
+bromoethanoic acid,CH2BrCOOH,Br,1,2.901,serjeant2065,pKa1,none,S88
+dibromoethanoic acid,CHBr2COOH,Br,2,1.48,serjeant2059,pKa1,uncertain,B113
+tribromoethanoic acid,CBr3COOH,Br,3,0.72,serjeant2055,pKa1,uncertain,B113
+iodoethanoic acid,CH2ICOOH,I,1,3.174,serjeant2066,pKa1,none,S88
+2-chloropropanoic acid,CH3CHClCOOH,Cl,1,2.89,serjeant2197,pKa1,approximate,B113
+3-chloropropanoic acid,CH2ClCH2COOH,Cl,1,4.08,serjeant2198,pKa1,approximate,B113
+3-chlorobutanoic acid,CH3CHClCH2COOH,Cl,1,4.2,serjeant2419,pKa1,uncertain,C57
+4-chloropentanoic acid,CH3CHClCH2CH2COOH,Cl,1,4.4,serjeant2692,pKa1,uncertain,C57
+2-hydroxybenzoic acid,HOC6H4COOH,,0,2.97,serjeant3397,pKa1,reliable,E24
+"2-hydroxybenzoic acid, second proton",HOC6H4COO-,,0,13.6,serjeant3397,pKa2,uncertain,E24
+ascorbic acid,C6H8O6,,0,4.04,serjeant2861,pKa1,approximate,K25
+"ascorbic acid, second proton",C6H7O6-,,0,11.34,serjeant2861,pKa2,approximate,K26
+phenol,C6H5OH,,0,9.994,serjeant2825,pKa1,reliable,F12
+2-nitrophenol,O2NC6H4OH,,0,7.23,serjeant2996,pKa1,reliable,R37
+3-nitrophenol,O2NC6H4OH,,0,8.36,serjeant2997,pKa1,reliable,B97
+4-nitrophenol,O2NC6H4OH,,0,7.156,serjeant2998,pKa1,reliable,A47
+benzenethiol,C6H5SH,,0,6.615,serjeant2842,pKa1,reliable,D28
+ethanethiol,CH3CH2SH,,0,10.61,serjeant2049,pKa1,approximate,I20
+"2,2,2-trifluoroethanol",CF3CH2OH,F,3,12.37,serjeant2063,pKa1,approximate,B6
+methanol,CH3OH,,0,15.5,serjeant2004,pKa1,uncertain,B8
+ethanol,CH3CH2OH,,0,15.93,serjeant2046,pKa1,uncertain,M126
+2-methylpropan-2-ol,(CH3)3COH,,0,19.2,serjeant2333,pKa1,uncertain,M126
+anilinium ion,C6H5NH3+,,0,4.603,perrin387,pKaH1,reliable,B66
+methylammonium ion,CH3NH3+,,0,10.657,perrin2,pKaH1,reliable,H31
