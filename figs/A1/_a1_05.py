@@ -62,6 +62,21 @@ FLASK = [(ETHANOIC, 0.1)]                              # ethanoic acid, 25.00 mL
 assert [f"{ph_at(v, FLASK):.2f}" for v in (0, 12.5, 24.9, 25, 25.1)] == ["2.88", "4.76", "7.15", "8.73", "10.30"]
 assert [f"{volume(p, FLASK):.2f}" for p in (4, 5, 6, 8.2, 10)] == ["3.69", "15.90", "23.65", "24.99", "25.05"]
 
+def lemon(share, gas, acid_mol=0.50 / 192.12, start=0.100, per_litre=5 / 286.14 / 0.105):
+    """The pH in a cup with citric acid when a share of the washing soda for all three protons is in and the water holds the
+    concentration gas of carbon dioxide."""
+    carbonate = 1.5 * share * acid_mol
+    vol = start + carbonate / per_litre
+
+    def rest(p):
+        one = gas * 10 ** (p - CARBONIC[0])
+        return acid_mol / vol * mean_charge(CITRIC, p) + one + 2 * one * 10 ** (p - CARBONIC[1]) - surplus(p)
+    return solve(rest, 2 * carbonate / vol)
+
+
+assert [f"{lemon(0.9, g):.2f}" for g in (0, 1e-4, 1e-3, 3e-3)] == ["6.77", "6.75", "6.61", "6.46"]
+assert [f"{lemon(1.1, g):.2f}" for g in (0, 1e-4, 1e-3, 3e-3)] == ["11.79", "8.16", "7.28", "6.92"]
+
 # The colours of cabbage juice by the pH, near those of the photograph in S13; the shades are ours, as in P2
 _JUICE = ((1.0, "#C4203A"), (3.0, "#D0305E"), (4.5, "#C04C86"), (5.5, "#9A4C97"), (6.5, "#6E4FA3"), (7.3, "#3C62A8"),
           (8.5, "#2F6F8F"), (9.5, "#2F7F62"), (11.0, "#4F9560"), (12.5, "#D9BF3C"), (14.0, "#D9BF3C"))
@@ -90,6 +105,36 @@ def graph(c, xr, yr, box, xt, yt, x="volume of base in mL", y="pH", grid=True, b
 def draw(c, f, pts, color=ANALYTE, width=2.2, dash="solid"):
     """A curve through data points (x, y) in the frame f."""
     c.path([f(x, y) for x, y in pts], color=color, width=width, dash=dash)
+
+
+def height(pk, c_full):
+    """The height of the cliff within 0.1 % on both sides, for a weak acid with the concentration c_full in the full flask."""
+    a = [((pk,), 2 * c_full)]
+    return ph_at(25.025, a, cb=2 * c_full) - ph_at(24.975, a, cb=2 * c_full)
+
+
+assert [f"{height(k, 0.05):.2f}" for k in (3, 5, 7, 9, 11)] == ["3.69", "1.72", "0.30", "0.03", "0.00"] and f"{height(4.757, 0.05):.2f}" == "1.95"
+
+
+def border(h, pk):
+    """The log of the concentration in the full flask at which the cliff has the height h."""
+    return solve(lambda y: height(pk, 10 ** y), h, -6.0, 1.0)
+
+
+def will_map(c, box):
+    """The map of the constant (to the right) and the concentration (upwards), with the lines for heights of 2 and of 0.4."""
+    f = graph(c, (0, 12), (-4, 0), box, range(0, 13, 2), range(-4, 1), x=r"$\mathrm{p}K_\mathrm{a}$ of the acid", y="concentration in the full flask, in mol/L",
+              yl=["0.0001", "0.001", "0.01", "0.1", "1"], grid=False)
+    two, low = ([(k / 4, border(h, k / 4)) for k in range(49)] for h in (2.0, 0.4))
+    c.region([f(0, 0), f(0, two[0][1]), *(f(*q) for q in two if q[1] <= 0), f(next(k for k, y in two if y > 0) - 0.12, 0)], color=PRODUCT, k=0.86)
+    grey = [q for q in low if q[1] <= 0]
+    edge = f(8.0 + (0 - border(0.4, 8.0)), 0)
+    c.region([f(0, -4), *(f(k, max(y, -4)) for k, y in grey), edge, f(12, 0), f(12, -4)], color=GREY, k=0.8)
+    c.segment(f(0, -4), f(0, 0), width=1.0)
+    c.segment(f(0, -4), f(12, -4), width=1.0)
+    draw(c, f, [q for q in two if q[1] <= 0] + [(5 + (0 - border(2.0, 5)), 0)], PRODUCT, 1.8)
+    c.path([f(k, max(y, -4)) for k, y in grey] + [edge], color=GREY, width=1.8)
+    return f
 
 
 def dot(c, p, color=ANALYTE, r=0.1, hollow=False):
@@ -169,5 +214,5 @@ def hydroxide(c, p, r=0.06, colour=INK):
 
 __all__ = ["AMMONIUM", "ANALYTE", "BORIC", "CARBONIC", "CITRIC", "ETHANOIC", "FLASK", "GREY", "INDICATOR", "INK", "MATRIX", "PHOSPHORIC", "PRODUCT",
            "RIGHT", "SOFT", "STRONG", "STRUT", "TITRANT", "WINDOWS", "WRONG", "acid", "acid_volume", "burette", "cabbage", "cross", "dot", "draw",
-           "drop", "flask", "graph", "grid_places", "hook", "hydroxide", "ion", "mean_charge", "page", "ph_acid", "ph_at", "places", "shares",
-           "solve", "strip", "surplus", "tint", "volume", "way"]
+           "drop", "flask", "graph", "grid_places", "height", "hook", "hydroxide", "ion", "lemon", "mean_charge", "page", "ph_acid", "ph_at", "places", "shares",
+           "solve", "strip", "surplus", "tint", "volume", "way", "will_map"]

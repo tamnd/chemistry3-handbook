@@ -43,4 +43,4 @@ def rules(c):
     c.text(f(0.7, 2.1), STRUT + "weak acid", pos="right", color=ANALYTE)
     c.text(f(12.5, 6.1), STRUT + "buffer: 1.5 to 24.98 mL", color=PRODUCT)
     c.text(f(25.8, 8.6), STRUT + "weak base", pos="right", color=INDICATOR)
-    c.text(f(32.4, 10.45), STRUT + "extra hydroxide: from 25.02 mL", color=TITRANT)
+    c.text(f(33.2, 10.45), STRUT + "hydroxide: from 25.02 mL", color=TITRANT)
