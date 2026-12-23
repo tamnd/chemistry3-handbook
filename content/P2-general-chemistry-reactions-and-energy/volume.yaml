@@ -5,7 +5,7 @@ description: >-
 slug: general-chemistry-reactions-and-energy
 level: undergraduate
 year: 1
-budget: 867
+budget: 853                      # the pages of the built draft: chapters 742, front matter, back matter and index 45, solutions 66
 prerequisites: [P1]
 math3: [N1]
 phys3: []
