@@ -1,5 +1,5 @@
 ---
-title: Two labs on paper
+title: Two labs without a halogen
 ---
 
 A lab needs a question, numbers and a way to be wrong. It does not need a halogen. Both labs of this chapter happen on paper, with values that other people have measured. The first one goes back to the oldest question of the chapter and asks whether the answer of Section 11.2 was an accident of sodium. The second one goes where nobody has been.
