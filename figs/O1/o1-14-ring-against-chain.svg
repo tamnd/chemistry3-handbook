@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o1-14-ring-against-chain from figs/O1/o1-14-ring-against-chain.py, function ring_against_chain; fig:map-ring-share -->
-<metadata id="m3-figure">{"name": "o1-14-ring-against-chain", "source": "figs/O1/o1-14-ring-against-chain.py", "function": "ring_against_chain", "labels": ["fig:map-ring-share"], "sha256": "44c3949309a001d202892f2a07fd5662d2b2d2c9cb23a5889e643378b611bd16", "kind": "graph", "alt": "The share of rings at the start, in percent, against the concentration from 0.00001 to 1 mol per litre, with ten times more at each mark. The curve of the ring of five stays at 100. The curve of the ring of seven begins at 100 and falls to 36 at 0.1 and 5 at 1. The curve of the ring of eight begins at 98 and falls to 36 at 0.001 and to nearly 0 at 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-ring-against-chain", "source": "figs/O1/o1-14-ring-against-chain.py", "function": "ring_against_chain", "labels": ["fig:map-ring-share"], "sha256": "46da4ba908359f9b2f24f8d2931b6af573d4a3250a1e8e7a8e0ecfc663a2b5a0", "kind": "graph", "alt": "The share of rings at the start, in percent, against the concentration from 0.00001 to 1 mol per litre, with ten times more at each mark. The curve of the ring of five stays at 100. The curve of the ring of seven begins at 100 and falls to 36 at 0.1 and 5 at 1. The curve of the ring of eight begins at 98 and falls to 36 at 0.001 and to nearly 0 at 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
