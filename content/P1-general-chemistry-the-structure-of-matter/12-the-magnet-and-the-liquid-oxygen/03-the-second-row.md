@@ -81,7 +81,7 @@ The lengths come from the light of the ions [@huberherzberg2026]:
 And the strength? You can get it from numbers that you have, by going round a circle. One way is to break the molecule first and then take an electron from one of the atoms. The other way is to take the electron from the molecule first and then break the ion. Both ways end with the same pieces, one atom and one ion, so both cost the same.
 
 An electron costs 13.62 eV from an oxygen atom, and 12.07 eV from the molecule [@linstrom2026]. One electronvolt for each particle is 96.5 kJ/mol. So
-$$ D(\ce{O2+}) = \qty{498}{kJ/mol} + (13.62 - 12.07) \times \qty{96.5}{kJ/mol} = \qty{648}{kJ/mol}. $$
+$$ D(\ce{O2+}) = \qty{498}{kJ/mol} + (\qty{13.62}{} - \qty{12.07}{}) \times \qty{96.5}{kJ/mol} = \qty{648}{kJ/mol}. $$
 The ion holds together better than the molecule, by 150 kJ/mol. For nitrogen the two energies are 14.53 eV and 15.58 eV, and the same circle gives $\qty{945}{kJ/mol} - \qty{101}{kJ/mol} = \qty{844}{kJ/mol}$. That bond got weaker.
 :::
 

@@ -1,0 +1,14 @@
+key: pfau2020
+type: article
+authors: [David Pfau, James S. Spencer, Alexander G. D. G. Matthews, W. M. C. Foulkes]
+title: "Ab initio solution of the many-electron Schrödinger equation with deep neural networks"
+journal: Physical Review Research
+year: 2020
+volume: 2
+number: 3
+pages: "033429"
+doi: 10.1103/PhysRevResearch.2.033429
+url: https://arxiv.org/abs/1909.02487
+accessed: 2026-12-23
+open: true
+note: We read the abstract on arXiv. A net that learns is the trial function, and it is more accurate than other trial functions of variational Monte Carlo on several atoms and small molecules.

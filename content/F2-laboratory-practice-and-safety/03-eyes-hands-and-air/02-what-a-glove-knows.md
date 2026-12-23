@@ -89,9 +89,9 @@ Three researchers put whole gloves over a device that blew them up a little and 
 
 ::: example ex:eha-moving-hand (From the device to the hand)
 At rest ethanol came through the thin nitrile glove after 11.3 minutes, as a mean. With movement it took 7.8 minutes. What is left?
-$$ \frac{7.8}{11.3} = 0.69, $$
+$$ \frac{\qty{7.8}{}}{\qty{11.3}{}} = \qty{0.69}{}, $$
 so 31 percent of the time was gone. For the latex glove it was 23 percent. Now take a chart that promises 60 minutes, and suppose that the same shares are lost. Of the time on the device the hand gets
-$$ 0.69 \times \qty{60}{min} = \qty{41}{min} \quad \text{and} \quad 0.77 \times \qty{60}{min} = \qty{46}{min}. $$
+$$ \qty{0.69}{} \times \qty{60}{min} = \qty{41}{min} \quad \text{and} \quad \qty{0.77}{} \times \qty{60}{min} = \qty{46}{min}. $$
 
 The time is not all. In half an hour 211 µg of ethanol came through each square centimetre of the moving nitrile glove, and 100 µg through the one at rest. The hand gets twice as much.
 :::

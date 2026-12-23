@@ -10,38 +10,38 @@
     en: zero-point energy
   forms:
     en: [zero-point energies]
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/02-never-at-rest
   prerequisites: [energy-level]
 - id: pauli-principle
   term:
     en: Pauli principle
     vi: nguyên lí Pauli
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/02-nobody-can-tell-them-apart
   prerequisites: [quantum-number]
   first_met: S13
 - id: variational-principle
   term:
     en: variational principle
     vi: nguyên lí biến phân
-  home: Q1/07-the-variational-principle
+  home: Q1/07-the-variational-principle/01-any-guess-is-too-high
   prerequisites: [orbital]
 - id: perturbation-theory
   term:
     en: perturbation theory
     vi: lí thuyết nhiễu loạn
-  home: Q1/09-small-disturbances
+  home: Q1/09-small-disturbances/01-the-first-guess
   prerequisites: [energy-level]
 - id: huckel-method
   term:
     en: Hückel method
     vi: phương pháp Hückel
-  home: Q1/12-huckel-theory
+  home: Q1/12-huckel-theory/01-keep-only-the-cloud
   prerequisites: [molecular-orbital]
 - id: hartree-fock-method
   term:
     en: Hartree-Fock method
     vi: phương pháp Hartree-Fock
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/01-orbitals-that-need-themselves
   prerequisites: [pauli-principle, variational-principle]
 
 # New with the plan of Q1 (docs/plan/volumes/Q1.md, section 4.3)
@@ -49,31 +49,31 @@
   term:
     en: Schrödinger equation
     vi: phương trình Schrödinger
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/01-from-a-string-to-an-equation
   prerequisites: [wave-function]
 - id: normalization
   term:
     en: normalization
     vi: sự chuẩn hoá
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/02-the-flat-box
   prerequisites: [wave-function]
 - id: particle-in-a-box
   term:
     en: particle in a box
     vi: hạt trong hộp
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/02-the-flat-box
   prerequisites: [schrodinger-equation]
 - id: tunnelling
   term:
     en: tunnelling
     vi: sự xuyên hầm
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/05-through-the-wall
   prerequisites: [schrodinger-equation]
 - id: degeneracy
   term:
     en: degeneracy
     vi: sự suy biến
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/06-rings-and-squares
   prerequisites: [energy-level]
 - id: operator
   term:
@@ -81,7 +81,7 @@
     vi: toán tử
   forms:
     en: [operators]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/02-operators-and-their-own-functions
   prerequisites: [wave-function]
 - id: expectation-value
   term:
@@ -89,13 +89,13 @@
     vi: giá trị kì vọng
   forms:
     en: [expectation values]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/01-what-a-state-says
   prerequisites: [operator, normalization]
 - id: orthogonality
   term:
     en: orthogonality
     vi: tính trực giao
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/02-operators-and-their-own-functions
   prerequisites: [normalization]
 - id: stationary-state
   term:
@@ -103,7 +103,7 @@
     vi: trạng thái dừng
   forms:
     en: [stationary states]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/03-waves-that-travel
   prerequisites: [schrodinger-equation]
 - id: commutator
   term:
@@ -111,13 +111,13 @@
     vi: giao hoán tử
   forms:
     en: [commutators]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/05-what-cannot-be-sharp-together
   prerequisites: [operator]
 - id: uncertainty-principle
   term:
     en: uncertainty principle
     vi: nguyên lí bất định
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/05-what-cannot-be-sharp-together
   prerequisites: [expectation-value]
 - id: harmonic-oscillator
   term:
@@ -125,13 +125,13 @@
     vi: dao động tử điều hoà
   forms:
     en: [harmonic oscillators]
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/01-the-ladder-of-a-spring
   prerequisites: [schrodinger-equation]
 - id: anharmonicity
   term:
     en: anharmonicity
     vi: tính phi điều hoà
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/03-a-bond-is-not-a-perfect-spring
   prerequisites: [harmonic-oscillator]
 - id: rigid-rotor
   term:
@@ -139,19 +139,19 @@
     vi: quay tử cứng
   forms:
     en: [rigid rotors]
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/04-the-turning-molecule
   prerequisites: [schrodinger-equation]
 - id: angular-momentum
   term:
     en: angular momentum
     vi: moment động lượng
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/04-the-turning-molecule
   prerequisites: [rigid-rotor]
 - id: bohr-radius
   term:
     en: Bohr radius
     vi: bán kính Bohr
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/03-a-problem-on-a-line
   prerequisites: [orbital]
 - id: spherical-harmonic
   term:
@@ -159,7 +159,7 @@
     vi: hàm cầu điều hoà
   forms:
     en: [spherical harmonics]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/02-shapes-of-the-angle
   prerequisites: [angular-momentum]
 - id: radial-distribution
   term:
@@ -167,7 +167,7 @@
     vi: phân bố theo bán kính
   forms:
     en: [radial distributions]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/05-how-large-is-it
   prerequisites: [electron-density]
 - id: atomic-units
   term:
@@ -175,7 +175,7 @@
     vi: đơn vị nguyên tử
   forms:
     en: [atomic unit]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/05-how-large-is-it
   prerequisites: [bohr-radius]
 - id: reduced-mass
   term:
@@ -183,12 +183,12 @@
     vi: khối lượng rút gọn
   forms:
     en: [reduced masses]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/06-the-test-with-light
 - id: antisymmetry
   term:
     en: antisymmetry
     vi: tính phản đối xứng
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/02-nobody-can-tell-them-apart
   prerequisites: [wave-function, electron-spin]
 - id: slater-determinant
   term:
@@ -196,7 +196,7 @@
     vi: định thức Slater
   forms:
     en: [Slater determinants]
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/04-a-table-that-keeps-the-sign
   prerequisites: [antisymmetry]
 - id: exchange-energy
   term:
@@ -204,7 +204,7 @@
     vi: năng lượng trao đổi
   forms:
     en: [exchange energies]
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/03-room-without-a-push
   prerequisites: [antisymmetry]
 - id: singlet-and-triplet
   term:
@@ -212,7 +212,7 @@
     vi: singlet và triplet
   forms:
     en: [singlet, triplet]
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/03-room-without-a-push
   prerequisites: [electron-spin]
 - id: trial-function
   term:
@@ -220,7 +220,7 @@
     vi: hàm thử
   forms:
     en: [trial functions]
-  home: Q1/07-the-variational-principle
+  home: Q1/07-the-variational-principle/01-any-guess-is-too-high
   prerequisites: [wave-function]
 - id: overlap-integral
   term:
@@ -228,13 +228,13 @@
     vi: tích phân xen phủ
   forms:
     en: [overlap integrals]
-  home: Q1/07-the-variational-principle
+  home: Q1/07-the-variational-principle/04-matrices-of-any-size
   prerequisites: [orthogonality]
 - id: linear-variation
   term:
     en: linear variation
     vi: phép biến phân tuyến tính
-  home: Q1/07-the-variational-principle
+  home: Q1/07-the-variational-principle/04-matrices-of-any-size
   prerequisites: [variational-principle, eigenvalue]
 - id: polarizability
   term:
@@ -242,7 +242,7 @@
     vi: độ phân cực hoá
   forms:
     en: [polarizabilities]
-  home: Q1/09-small-disturbances
+  home: Q1/09-small-disturbances/03-an-atom-in-a-field
   prerequisites: [perturbation-theory]
 - id: born-oppenheimer-approximation
   term:
@@ -282,7 +282,7 @@
     vi: tích phân cộng hưởng
   forms:
     en: [resonance integrals]
-  home: Q1/12-huckel-theory
+  home: Q1/12-huckel-theory/01-keep-only-the-cloud
   prerequisites: [huckel-method]
 - id: alternant-hydrocarbon
   term:
@@ -290,13 +290,13 @@
     vi: hydrocarbon luân phiên
   forms:
     en: [alternant hydrocarbons]
-  home: Q1/12-huckel-theory
+  home: Q1/12-huckel-theory/06-where-it-ends
   prerequisites: [huckel-method]
 - id: self-consistent-field
   term:
     en: self-consistent field
     vi: trường tự hợp
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/01-orbitals-that-need-themselves
   prerequisites: [hartree-fock-method]
 - id: basis-set
   term:
@@ -304,7 +304,7 @@
     vi: bộ hàm cơ sở
   forms:
     en: [basis sets]
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/04-a-card-of-numbers
   prerequisites: [linear-variation]
 - id: density-matrix
   term:
@@ -312,13 +312,13 @@
     vi: ma trận mật độ
   forms:
     en: [density matrices]
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/02-the-energy-of-a-determinant
   prerequisites: [self-consistent-field]
 - id: koopmans-theorem
   term:
     en: Koopmans' theorem
     vi: định lí Koopmans
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/02-the-energy-of-a-determinant
   prerequisites: [hartree-fock-method, ionization-energy]
 - id: correlation-energy
   term:

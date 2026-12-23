@@ -10,3 +10,5 @@ pages: 193-200
 doi: 10.1017/s0305004100017163
 open: false
 note: "The levels of a molecule without odd rings lie in pairs, and each atom has one electron. We read the abstract."
+uses:
+  Q1/12: "The pairing rule and the one electron on each atom."
