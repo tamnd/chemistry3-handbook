@@ -64,7 +64,7 @@ Một khối bột ở 25 °C thì sau 2,0 giờ là xong. Ở chỗ lạnh, n�
 :::
 
 ::: exercise exr:bak-flat-race {level=2 kind=data}
-Ba chai cola giống nhau đứng mở nắp, hai chai trong bếp và một chai ở chỗ khác. Không ai nhớ chúng được mở lúc nào. @fig:bak-problem-flat-race cho thấy lượng khí còn lại trong mỗi chai, tính từ trưa thứ ba.
+Ba chai cola giống nhau đứng mở nắp, hai chai trong bếp và một chai ở chỗ khác. Không ai nhớ chúng được mở lúc nào. @fig:bak-problem-flat-race cho thấy lượng khí còn lại trong mỗi chai, tính từ trưa thứ Ba.
 
 1. Hai chai nào đứng cạnh nhau trong bếp? Nhìn vào đâu mà biết?
 2. Trong hai chai ấy, chai nào mở trước, và trước bao nhiêu giờ?
@@ -131,7 +131,7 @@ Trong một cốc nước có ga, bề rộng của một bong bóng đang leo l
 
 1. Hãy chỉ ra rằng một bong bóng rộng gấp đôi chứa lượng khí gấp tám lần.
 2. Bong bóng nhận vào bao nhiêu khí trong giây thứ nhất, giây thứ hai và giây thứ ba? Viết các con số so với phần của giây thứ nhất.
-3. Chia mỗi phần cho diện tích trung bình của lớp da trong giây ấy. Chỉ ra rằng lúc nào mỗi milimét vuông của lớp da cũng cho gần như cùng một lượng khí đi vào. Điều này nói gì về nước ngọt quanh bong bóng?
+3. Chia mỗi phần cho diện tích trung bình của lớp da trong giây ấy. Chỉ ra rằng lúc nào mỗi milimét vuông của lớp da cũng cho gần như cùng một lượng khí đi vào. Điều này nói gì về nước có ga quanh bong bóng?
 :::
 
 ::: figure fig:bak-problem-twice-as-wide {fig=e1-07-problem-twice-as-wide width=1}

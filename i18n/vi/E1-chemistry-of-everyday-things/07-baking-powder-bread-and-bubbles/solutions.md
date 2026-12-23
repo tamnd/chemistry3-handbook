@@ -126,7 +126,7 @@ A và B. A được mở trước, sớm hơn B 12 giờ. C đứng ở chỗ l�
 
 ::: solution exr:bak-flat-race
 1. A và B có cùng một đường cong, chỉ dịch sang bên. Cả hai mất một nửa lượng khí trong 18 giờ. C cần 45 giờ cho việc ấy.
-2. A còn 1,5 g vào trưa thứ ba. B xuống tới 1,5 g vào nửa đêm, 12 giờ sau. Từ đó trở đi B làm đúng những gì A đã làm, vậy B đi sau 12 giờ.
+2. A còn 1,5 g vào trưa thứ Ba. B xuống tới 1,5 g vào nửa đêm, 12 giờ sau. Từ đó trở đi B làm đúng những gì A đã làm, vậy B đi sau 12 giờ.
 3. Ở một chỗ lạnh, trong tủ lạnh hay dưới tầng hầm. Chỉ từ một đường cong thì không nói được lạnh bao nhiêu độ.
 :::
 
@@ -199,7 +199,7 @@ Tìm chỗ mà đường cong rơi thẳng xuống như một bức tường, v�
 :::
 
 ::: answer exr:bak-mountain
-Nhiều chỗ gấp 1,4 lần. Hơi nước làm bong bóng phồng lên từ nhiệt độ thấp hơn, còn vách thì cứng muộn. Về công thức: lấy khoảng 0,7 lượng bột nở, cùng với bột bánh đặc hơn hoặc lò nóng hơn.
+Khí chiếm chỗ gấp 1,4 lần. Hơi nước làm bong bóng phồng lên từ nhiệt độ thấp hơn, còn vách thì cứng muộn. Về công thức: lấy khoảng 0,7 lượng bột nở, cùng với bột bánh đặc hơn hoặc lò nóng hơn.
 :::
 
 ::: hint exr:bak-mountain
@@ -223,5 +223,5 @@ Một khối lập phương rộng gấp đôi chứa tám khối nhỏ. Với c
 ::: solution exr:bak-twice-as-wide
 1. Thể tích quả cầu có bề rộng $d$ là $\frac{\pi}{6} d^3$. Với $2d$ thì nó là $\frac{\pi}{6} \times 8 d^3$. Áp suất trong bong bóng gần bằng áp suất không khí, nên thể tích gấp tám lần thì chứa số phân tử gấp tám lần.
 2. Bề rộng sau 1, 2 và 3 giây là 1, 2 và 3, tính theo bề rộng sau giây thứ nhất, và lượng khí là 1, 8 và 27. Vậy bong bóng nhận vào 1, rồi 7, rồi 19.
-3. Diện tích lớp da tăng theo $d^2$, tức là theo $t^2$. Trung bình của nó trong ba giây ấy là $\frac{1}{3}$, $\frac{7}{3}$ và $\frac{19}{3}$. Bây giờ $1 : \frac{1}{3} = 3$, $7 : \frac{7}{3} = 3$ và $19 : \frac{19}{3} = 3$. Mỗi giây, mỗi milimét vuông cho cùng một lượng khí đi vào. Vậy trên suốt đường đi, bong bóng gặp cùng một thứ nước ngọt. Nó leo vào chỗ nước ngọt còn mới, và ở sát lớp da của nó lúc nào cũng có nhiều khí trong nước như trước.
+3. Diện tích lớp da tăng theo $d^2$, tức là theo $t^2$. Trung bình của nó trong ba giây ấy là $\frac{1}{3}$, $\frac{7}{3}$ và $\frac{19}{3}$. Bây giờ $1 : \frac{1}{3} = 3$, $7 : \frac{7}{3} = 3$ và $19 : \frac{19}{3} = 3$. Mỗi giây, mỗi milimét vuông cho cùng một lượng khí đi vào. Vậy trên suốt đường đi, bong bóng gặp cùng một thứ nước có ga. Nó leo vào chỗ nước còn mới, và ở sát lớp da của nó lúc nào cũng có nhiều khí trong nước như trước.
 :::

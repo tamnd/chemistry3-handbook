@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Năm 1796, Amelia Simmons xuất bản *American Cookery*, cuốn sách nấu ăn đầu tiên được biết đến do một người Mỹ viết [@wikipediaamericancookery2026]. Những người nấu ăn thời bà có ba thứ để làm bột nở: men của người làm bánh, men còn lại từ việc nấu bia, và pearlash, một dạng sạch của thứ muối mà người ta lọc ra từ tro gỗ. Không có chúng thì phải dùng sức. Một người hầu có khi phải đánh bột bánh đến một giờ [@wikipediabakingpowder2026]. Pearlash cũng là một carbonate, và với sữa để chua thì nó sủi bọt vì cùng lí do như baking soda.
+Năm 1796, Amelia Simmons xuất bản *American Cookery*, cuốn sách nấu ăn đầu tiên được biết đến do một người Mỹ viết [@wikipediaamericancookery2026]. Những người nấu ăn thời bà có ba thứ để làm bột nở: men làm bánh mì, men còn lại từ việc nấu bia, và pearlash, một dạng sạch của thứ muối mà người ta lọc ra từ tro gỗ. Không có chúng thì phải dùng sức. Một người hầu có khi phải đánh bột bánh đến một giờ [@wikipediabakingpowder2026]. Pearlash cũng là một carbonate, và với sữa để chua thì nó sủi bọt vì cùng lí do như baking soda.
 :::
 
 ::: note {for=history}
