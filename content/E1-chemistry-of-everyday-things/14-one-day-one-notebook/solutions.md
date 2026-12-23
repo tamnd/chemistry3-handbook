@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:the-day-on-one-line
 1. Two examples. The pan: the small thing is its skin of chromium oxide, and 5 nm is a thickness. The wash: the ion is calcium, and 2.65 g is the washing soda that ten litres of hard water take before the powder does anything else.
 2. The surfactants, because a cream needs a molecule with two ends, and the long chains, which make the film. The list of ingredients on the bottle tells you. Your bottle may have more rows than that.
-3. About one. $0.9/0.040$ is 22, so it is a little more than one step of ten and much less than two.
+3. About one. $0.9/0.040$ is about 22, so it is a little more than one step of ten and much less than two.
 4. The job. On the surface of the teeth a small mass can be enough. You need to know how much the job takes, and the mass by itself does not say it.
 :::
 
@@ -191,7 +191,7 @@ b) $\sqrt{1^2 + 3^2 + 2^2} = 3.7$ percent. With three runs it was 4.5.
 
 c) One pair takes $30 + 34 = 64$ drops with the blank drop in each, or 3.2 mL. For 22 pairs this is 70 mL. The lab makes 45 mL, and more tincture would go over the limit of this book. So this plan stays on paper, and it was a poor one anyway: a whole day of work for less than one percent.
 
-d) The syringe is the largest part now. So take more of everything that it measures: 10 mL of the strong vitamin C in 500 mL of water, and 10 mL of juice in the cup. The two large readings now have 1 percent each, and with the 0.5 percent of the standard they make 1.5. The juice needs 66 drops, so the drops of three runs leave $\sqrt{3.45^2 + 1.52^2}/\sqrt{3} = 2.2$ percent. The whole doubt is $\sqrt{2.2^2 + 1.5^2 + 2^2} = 3.3$ percent, and that is better than 22 runs. The rule: look for the largest part before you repeat anything.
+d) The syringe is the largest part now. So take more of everything that it measures: 10 mL of the strong vitamin C with 490 mL of water, and 10 mL of juice in the cup. The two large readings now have 1 percent each, and with the 0.5 percent of the standard they make 1.5. The juice needs 66 drops, so the drops of three runs leave $\sqrt{3.45^2 + 1.52^2}/\sqrt{3} = 2.2$ percent. The whole doubt is $\sqrt{2.2^2 + 1.5^2 + 2^2} = 3.3$ percent, and that is better than 22 runs. The rule: look for the largest part before you repeat anything.
 :::
 
 ::: answer exr:day-secret-tablet
@@ -211,7 +211,7 @@ b) The first step already tells the three apart: 29, 14 or 3 drops. If you find 
 
 c) You need an amount that you know, so a tablet with its pack, made into the standard of the lab. If you took the secret one as its own standard, the ratio would always be one.
 
-A plan is not yet a lab. This one uses the liquids of @lab:day-orange, so it would need the whole safety box of that lab and its adult.
+A plan is not yet a lab. This one uses the liquids of @lab:day-orange, so it would need the whole safety box of that lab and its adult. In a real lab nobody uses a tablet whose pack cannot be read, so the secret tablet stays on paper.
 :::
 
 ::: answer exr:day-town

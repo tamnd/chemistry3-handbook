@@ -7,7 +7,7 @@ Three ideas about substances and numbers are so common that you will hear them a
 ::: misconception mis:day-vitamin-from-a-factory (Vitamin C from a factory is another substance)
 Two cups hold 2.0 mg of vitamin C each. In one it comes from a tablet, and in the other from an orange. Does one of them need more drops of iodine?
 
-No. A molecule has no memory of where it was made. Both are $\ce{C6H8O6}$ with the same atoms in the same places, and iodine cannot tell them apart (@sec:day-gives-takes). Can a body? In one study 36 young men got 50 mg of vitamin C a day for six weeks, half of them from a kiwi fruit and half from a tablet. The amounts in blood, urine and muscle did not differ by more than chance [@carr2013].
+No. A molecule has no memory of where it was made. Both are $\ce{C6H8O6}$ with the same atoms in the same places, and iodine cannot tell them apart (@sec:day-gives-takes). Can a body? In one study 36 young men got 50 mg of vitamin C a day for six weeks. One group took it from half a kiwi fruit a day, the other from a tablet. The amounts in blood, urine and muscle did not differ by more than chance [@carr2013].
 
 The grain of truth: an orange is more than its vitamin C, and a tablet is not an orange. But the feeling often does not come from there. People who rated how natural things are looked more at what had been done to a thing than at what was in it [@rozin2005]. (We read only the abstract.) @mis:cla-natural-is-safer has the same feeling about medicines.
 :::

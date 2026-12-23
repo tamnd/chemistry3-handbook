@@ -27,10 +27,10 @@ One stop is different from the others. The headache tablet has its number on the
 Fourteen chapters, so fourteen sets of molecules? Look at the actors again. Some of them come back all day long, and @fig:day-many-rooms shows four families that do.
 
 ::: figure fig:day-many-rooms {fig=e1-14-one-molecule-many-rooms width=1}
-Four families and the rooms where this book meets them. The column of the sunscreen is left for you: its list is on the bottle, which can stay closed.
+Four families and the rooms where this book meets them. A dot means that the family has a job in that chapter. The column of the sunscreen is left for you: its list is on the bottle, which can stay closed.
 :::
 
-Follow the calcium ion. At seven it spoils your soap, because the two make scum. Five minutes later you brush your teeth, and there it is a part of the stone itself. In the baking powder it sits in one of the acids. In the laundry the powder spends a good part of its mass on calcium, before any stain is touched. At five in the afternoon it lies as a white crust in the kettle, and at six it is in the wall, as the chalk in the paint. It is the same ion each time. What changes is who is beside it.
+Follow the calcium ion. At seven it spoils your soap, because the two make scum. Ten minutes later you brush your teeth, and there it is a part of the stone itself. In the baking powder it sits in one of the acids. In the laundry the powder spends a good part of its mass on calcium, before any stain is touched. At five in the afternoon it lies as a white crust in the kettle, and at six it is in the wall, as the chalk in the paint. It is the same ion each time. What changes is who is beside it.
 
 So you need not learn each room from zero. Learn an actor once, and then ask in the next room: is it here too?
 

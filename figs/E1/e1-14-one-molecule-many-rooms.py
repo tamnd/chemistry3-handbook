@@ -7,12 +7,12 @@ from chb.figlib import FULL, figure, tint
 
 ROOMS = ("soap", "shampoo", "teeth", "sun", "coffee", "pans", "baking", "laundry", "limescale", "paint", "lamps", "medicine", "labels", "orange")
 ROWS = (("two ends: surfactants", MINUS, (1, 2, 3, 8, 13)), ("the calcium ion", METAL, (1, 2, 3, 5, 7, 8, 9, 10)),
-        ("long chains", "#0F6868", (2, 3, 6, 7, 8, 10, 11, 12, 14)), ("acids", "#B45309", (2, 3, 5, 7, 9, 12, 14)))
+        ("long chains", "#0F6868", (2, 3, 6, 7, 8, 10, 11, 12, 14)), ("acids", "#B45309", (2, 3, 5, 7, 9, 10, 12, 14)))
 
 
 @figure("e1-14-one-molecule-many-rooms", size=(FULL, 2.25), kind="map",
         alt="A table with fourteen rooms as columns and four families as rows. Surfactants are in the rooms 1, 2, 3, 8 and 13, the calcium ion in 1, 2, 3, 5, 7, 8, 9 and 10, long "
-            "chains in 2, 3, 6, 7, 8, 10, 11, 12 and 14, acids in 2, 3, 5, 7, 9, 12 and 14. The column 4, the sun, has question marks.")
+            "chains in 2, 3, 6, 7, 8, 10, 11, 12 and 14, acids in 2, 3, 5, 7, 9, 10, 12 and 14. The column 4, the sun, has question marks.")
 def rooms(c):
     page(c, FULL, 2.25)
     x0, dx, y0, dy = 4.4, 0.66, 0.45, 0.72

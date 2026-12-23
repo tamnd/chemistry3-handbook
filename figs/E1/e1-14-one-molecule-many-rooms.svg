@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.19pt" height="148.58pt" viewBox="0 0 351.19 148.58">
 <!-- figure e1-14-one-molecule-many-rooms from figs/E1/e1-14-one-molecule-many-rooms.py, function rooms; fig:day-many-rooms -->
-<metadata id="m3-figure">{"name": "e1-14-one-molecule-many-rooms", "source": "figs/E1/e1-14-one-molecule-many-rooms.py", "function": "rooms", "labels": ["fig:day-many-rooms"], "sha256": "44d41787a36e61052f7915dc0e8f4008f07de8d4fa99e8888a9ad85f1e5830d5", "kind": "map", "alt": "A table with fourteen rooms as columns and four families as rows. Surfactants are in the rooms 1, 2, 3, 8 and 13, the calcium ion in 1, 2, 3, 5, 7, 8, 9 and 10, long chains in 2, 3, 6, 7, 8, 10, 11, 12 and 14, acids in 2, 3, 5, 7, 9, 12 and 14. The column 4, the sun, has question marks."}</metadata>
+<metadata id="m3-figure">{"name": "e1-14-one-molecule-many-rooms", "source": "figs/E1/e1-14-one-molecule-many-rooms.py", "function": "rooms", "labels": ["fig:day-many-rooms"], "sha256": "e64effe74f03dc444ecba2bdb23851a0d3d040c9b2c92e83400d513202da5941", "kind": "map", "alt": "A table with fourteen rooms as columns and four families as rows. Surfactants are in the rooms 1, 2, 3, 8 and 13, the calcium ion in 1, 2, 3, 5, 7, 8, 9 and 10, long chains in 2, 3, 6, 7, 8, 10, 11, 12 and 14, acids in 2, 3, 5, 7, 9, 10, 12 and 14. The column 4, the sun, has question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,9 +174,12 @@
 <path clip-rule="nonzero" d="M 228 118 L 262 118 L 262 146.18 L 228 146.18 Z M 228 118 "/>
 </clipPath>
 <clipPath id="clip-6">
-<path clip-rule="nonzero" d="M 278 118 L 311 118 L 311 146.18 L 278 146.18 Z M 278 118 "/>
+<path clip-rule="nonzero" d="M 245 118 L 278 118 L 278 146.18 L 245 146.18 Z M 245 118 "/>
 </clipPath>
 <clipPath id="clip-7">
+<path clip-rule="nonzero" d="M 278 118 L 311 118 L 311 146.18 L 278 146.18 Z M 278 118 "/>
+</clipPath>
+<clipPath id="clip-8">
 <path clip-rule="nonzero" d="M 311 118 L 340.18 118 L 340.18 146.18 L 311 146.18 Z M 311 118 "/>
 </clipPath>
 </defs>
@@ -247,12 +250,16 @@
 <g clip-path="url(#clip-5)">
 <path fill="none" stroke-width="0.797" stroke="#ffffff" stroke-miterlimit="10" d="M 252.29 -132.18 C 252.29 -129.41 250.04 -127.16 247.27 -127.16 C 244.5 -127.16 242.25 -129.41 242.25 -132.18 C 242.25 -134.95 244.5 -137.2 247.27 -137.2 C 250.04 -137.2 252.29 -134.95 252.29 -132.18 Z M 252.29 -132.18 " transform="matrix(0.997, 0, 0, -0.997, -1.625, 2.552)"/>
 </g>
-<path fill="#b45309" d="M 299.53 134.36 C 299.53 131.6 297.29 129.36 294.53 129.36 C 291.77 129.36 289.52 131.6 289.52 134.36 C 289.52 137.12 291.77 139.36 294.53 139.36 C 297.29 139.36 299.53 137.12 299.53 134.36 Z M 299.53 134.36 "/>
+<path fill="#b45309" d="M 266.49 134.36 C 266.49 131.6 264.25 129.36 261.48 129.36 C 258.72 129.36 256.48 131.6 256.48 134.36 C 256.48 137.12 258.72 139.36 261.48 139.36 C 264.25 139.36 266.49 137.12 266.49 134.36 Z M 266.49 134.36 "/>
 <g clip-path="url(#clip-6)">
+<path fill="none" stroke-width="0.797" stroke="#ffffff" stroke-miterlimit="10" d="M 268.87 -132.18 C 268.87 -129.41 266.62 -127.16 263.85 -127.16 C 261.08 -127.16 258.83 -129.41 258.83 -132.18 C 258.83 -134.95 261.08 -137.2 263.85 -137.2 C 266.62 -137.2 268.87 -134.95 268.87 -132.18 Z M 268.87 -132.18 " transform="matrix(0.997, 0, 0, -0.997, -1.625, 2.552)"/>
+</g>
+<path fill="#b45309" d="M 299.53 134.36 C 299.53 131.6 297.29 129.36 294.53 129.36 C 291.77 129.36 289.52 131.6 289.52 134.36 C 289.52 137.12 291.77 139.36 294.53 139.36 C 297.29 139.36 299.53 137.12 299.53 134.36 Z M 299.53 134.36 "/>
+<g clip-path="url(#clip-7)">
 <path fill="none" stroke-width="0.797" stroke="#ffffff" stroke-miterlimit="10" d="M 302.01 -132.18 C 302.01 -129.41 299.76 -127.16 296.99 -127.16 C 294.22 -127.16 291.97 -129.41 291.97 -132.18 C 291.97 -134.95 294.22 -137.2 296.99 -137.2 C 299.76 -137.2 302.01 -134.95 302.01 -132.18 Z M 302.01 -132.18 " transform="matrix(0.997, 0, 0, -0.997, -1.625, 2.552)"/>
 </g>
 <path fill="#b45309" d="M 332.57 134.36 C 332.57 131.6 330.34 129.36 327.57 129.36 C 324.81 129.36 322.57 131.6 322.57 134.36 C 322.57 137.12 324.81 139.36 327.57 139.36 C 330.34 139.36 332.57 137.12 332.57 134.36 Z M 332.57 134.36 "/>
-<g clip-path="url(#clip-7)">
+<g clip-path="url(#clip-8)">
 <path fill="none" stroke-width="0.797" stroke="#ffffff" stroke-miterlimit="10" d="M 335.14 -132.18 C 335.14 -129.41 332.9 -127.16 330.13 -127.16 C 327.36 -127.16 325.11 -129.41 325.11 -132.18 C 325.11 -134.95 327.36 -137.2 330.13 -137.2 C 332.9 -137.2 335.14 -134.95 335.14 -132.18 Z M 335.14 -132.18 " transform="matrix(0.997, 0, 0, -0.997, -1.625, 2.552)"/>
 </g>
 <path fill="#f3f4f6" d="M 168.37 134.36 C 168.37 131.04 165.68 128.34 162.35 128.34 C 159.03 128.34 156.33 131.04 156.33 134.36 C 156.33 137.69 159.03 140.38 162.35 140.38 C 165.68 140.38 168.37 137.69 168.37 134.36 Z M 168.37 134.36 "/>

@@ -39,7 +39,7 @@ The third part has no list to copy from. You choose a thing, you ask, and you fi
 ::: safety
 
 - **What you use:** paper, a pencil, a report or a pack that stays closed. Nothing is opened, mixed, heated, smelled or tasted for this page.
-- **Which packs:** things for washing or care that you use yourself, or a food. No cleaner, no spray can and no medicine. A product without a label is left where it is, and you tell an adult.
+- **Which packs:** things for washing or care that you use yourself, or a food. A laundry powder is read from its closed pack, with an adult. No other cleaner, no spray can and no medicine. A product without a label is left where it is, and you tell an adult.
 - **The six signs** of @fig:day-stop-signs come before the method. If your plan meets one, the page is paper work: read, compute, ask.
 - **Not advice.** A page about caffeine, a vitamin or a tablet tells what was counted. It does not tell anybody how much to take. For this there are doctors and pharmacists.
 
