@@ -93,12 +93,14 @@ There is a second way to compare, and it needs no division. Find the time at whi
 
 These are the causes that we expect. No reader has sent a result yet.
 
-- **Nothing rises in either jar.** The yeast may be old, or the water was too hot. Stir a little yeast from the same packet into warm water with a pinch of sugar, in the open box of the lab. No foam after a quarter of an hour means that the cells are dead.
+- **Nothing rises in either jar.** The yeast may be old, or the water was too hot. Stir a little yeast from the same packet into water of 40 °C with a pinch of sugar, in the open box of the lab. No foam after a quarter of an hour means that the cells are dead.
 - **Both rise equally fast.** Read the thermometer. A bowl of thin metal cools in half an hour, and then the bath is a room. A towel round the bowl helps.
 - **The warm dough climbs and then sinks.** Its walls gave way, or it had used up what it had. That is a result. Write down when.
 - **It climbs over the rim.** The jar was too low. Stop the clock, and write down the time.
 
 ## Change one thing
+
+All lines of the safety box hold for these too.
 
 - **Cold.** Make half of the dough, and let one open jar stand overnight in the fridge. The label "lab, not food" is on it, it has no lid, and it stands on a shelf of its own away from all food. How far is it in the morning?
 - **Yeast.** Take 1 g in place of 2 g for the same flour, with both halves in the room. Is the dough half as fast?
