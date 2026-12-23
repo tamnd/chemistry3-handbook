@@ -73,7 +73,7 @@ The tube of Andrews has a flat piece, and the equation has a loop. What does a l
 The parts of a cold line. The two outer pieces are real states. The next two are real for a while: a liquid that should boil and does not yet, and a gas that should have drops and has none yet. The middle piece cannot exist.
 :::
 
-On the middle piece a squeeze would *lower* the pressure. Think of a tube filled with such a stuff. By chance one half gets a little denser. Its pressure falls, so the other half presses it together still more. In a moment you have one dense half and one thin half: two phases. So nature leaves out the middle. It goes straight across, from liquid to gas, at one pressure. But at which one? Between the lowest and the highest point of the loop, each pressure gives three volumes, and one of these pressures must be the right one.
+On the middle piece a squeeze would *lower* the pressure. Think of a tube filled with such a substance. By chance one half gets a little denser. Its pressure falls, so the other half presses it together still more. In a moment you have one dense half and one thin half: two phases. So nature leaves out the middle. It goes straight across, from liquid to gas, at one pressure. But at which one? Between the lowest and the highest point of the loop, each pressure gives three volumes, and one of these pressures must be the right one.
 
 Here the chemical potential helps. Liquid and gas stay side by side only if $\mu$ is the same in both. Otherwise matter goes over to the lower one.
 

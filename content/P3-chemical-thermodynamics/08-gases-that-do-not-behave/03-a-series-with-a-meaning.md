@@ -18,7 +18,7 @@ But look at the beginning of the lines. They all leave from 1, and they leave *s
 
 ## The first slope {#sec:fug-first-slope}
 
-::: definition def:fug-virial (Virial coefficients) {concept=virial-coefficient}
+::: definition def:fug-virial (Virial coefficients) {concept=virial-coefficient lean="none: the name of the numbers of a series; the model is physics"}
 For a gas at a given temperature one can write
 $$ \frac{pV_\mathrm{m}}{RT} = 1 + \frac{B}{V_\mathrm{m}} + \frac{C}{V_\mathrm{m}^2} + \dots $$ {#eq:fug-virial}
 The numbers $B$, $C$ and so on are the second, third and further **virial coefficients**. They depend on the gas and on the temperature, and not on the pressure. $B$ has the unit of a molar volume.
@@ -61,7 +61,7 @@ We take this from volume P6, where it is derived. But you can read it. Where two
 On the left the energy of two nitrogen molecules, with the form of Lennard-Jones and two numbers that we fitted ($\varepsilon/k_\mathrm{B} = 97$ K, $\sigma = 0.372$ nm). On the right $B$: the curve from this energy with @eq:fug-b-pair, and measured values [@nistgas2026].
 :::
 
-Two numbers for the pair, and the line on the right goes through the points from 120 K to 1000 K, within 2 cm³/mol. You weigh and press a gas in steel, and you learn how deep the valley is between two molecules that nobody has ever seen meeting. Not bad for a slope.
+Two numbers for the pair, and the line on the right goes through the points from 120 K to 1000 K, within 2 cm³/mol. You weigh and press a gas in steel, and you learn the depth of the valley between two molecules that nobody has ever seen meeting. Not bad for a slope.
 
 ## Hot and cold {#sec:fug-boyle}
 
@@ -71,7 +71,7 @@ Two numbers for the pair, and the line on the right goes through the points from
 The same gas, cold and hot. Cold: some molecules stay in pairs for a while, the pull wins, and $B$ is negative. Hot: they bounce off, the size wins, and $B$ is positive. Not to scale: a gas at 1 bar is far thinner.
 :::
 
-Between the two there is a temperature at which the pull and the size cancel. There $B = 0$, and the gas looks ideal up to a good pressure. It is called the **Boyle temperature**.
+Between the two there is a temperature at which the pull and the size cancel. There $B = 0$, and the gas looks ideal up to a good pressure. It is called the *Boyle temperature*.
 
 ::: example ex:fug-boyle (Where nitrogen looks ideal)
 Set $B = 0$ in @eq:fug-b-waals. Then $b = a/(RT)$, so $T_\mathrm{B} = a/(Rb)$. With $a = \qty{1.368}{L^2 bar/mol^2}$ and $b = \qty{0.03862}{L/mol}$ for nitrogen

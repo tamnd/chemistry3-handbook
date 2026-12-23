@@ -37,7 +37,7 @@ There are four regions, and you can name each of them.
 
 When the temperature rises, the liquid at the boiling line gets thinner and the gas above it gets denser. At the top of the dome the two have become the same.
 
-::: definition def:fug-critical-point (Critical point) {concept=critical-point}
+::: definition def:fug-critical-point (Critical point) {concept=critical-point lean="none: the name of a state of a substance; the model is physics"}
 The **critical point** of a substance is the state in which its liquid and its gas, side by side, become the same. Its temperature $T_\mathrm{c}$, its pressure $p_\mathrm{c}$ and its molar volume $V_\mathrm{c}$ are the critical constants. Above $T_\mathrm{c}$ no pressure makes a border between liquid and gas.
 :::
 

@@ -16,13 +16,13 @@ Why lower? The molecules pull each other, so the gas needs less room, and $\mu$ 
 
 You could now throw the logarithm away and write a long formula for each gas. Gilbert Lewis had a better idea. Keep the formula, and correct the pressure.
 
-::: definition def:fug-fugacity (Fugacity) {concept=fugacity}
+::: definition def:fug-fugacity (Fugacity) {concept=fugacity lean="none: the name of a corrected pressure; the model is physics"}
 The **fugacity** $f$ of a gas is the number, with the unit of a pressure, that makes
 $$ \mu = \mu^\circ + RT\ln\frac{f}{p^\circ} $$ {#eq:fug-fugacity}
-true at each pressure, with the $\mu^\circ$ of the ideal gas. At low pressure $f$ and $p$ become equal. The ratio $\phi = f/p$ is the **fugacity coefficient**.
+true at each pressure, with the $\mu^\circ$ of the ideal gas. At low pressure $f$ and $p$ become equal. The ratio $\phi = f/p$ is the *fugacity coefficient*.
 :::
 
-Is this a trick? It is a name, and a name proves nothing. The definition moves all the trouble into $f$. It pays only if somebody can tell you $f$ without measuring $\mu$. And that can be done with a gauge and a volume.
+Is this a trick? It is a name, and a name explains nothing. The definition moves all the trouble into $f$. It pays only if somebody can tell you $f$ without measuring $\mu$. And that can be done with a gauge and a volume.
 
 ## An area gives the answer {#sec:fug-area}
 
@@ -52,7 +52,7 @@ Carbon dioxide at 320 K. Above: the function under the integral, and the area up
 ::: example ex:fug-phi (Carbon dioxide at 50 bar, four ways)
 $T = 320$ K, so $RT = 26.61$ L bar/mol. How large is $\phi$ at 50 bar?
 
-- *With the constants of van der Waals.* $B = b - a/(RT) = 0.0428 - 3.66/26.61 = -0.0948$ L/mol. Then $\ln\phi = -0.0948 \times 50/26.61 = -0.178$, and $\phi = 0.837$. This $B$ is computed and not measured.
+- *With the constants of van der Waals.* $B = b - a/(RT) = 0.0428 - 3.66/26.61 = -0.0947$ L/mol. Then $\ln\phi = -0.0947 \times 50/26.61 = -0.178$, and $\phi = 0.837$. This $B$ is computed and not measured.
 - *With the measured slope.* $B = -0.1045$ L/mol [@nistgas2026] gives $\ln\phi = -0.196$ and $\phi = 0.822$.
 - *With the area.* The table of volumes and @eq:fug-phi give $\ln\phi = -0.2106$ and $\phi = 0.810$. This is the value to believe.
 - *With the equation of Peng and Robinson.* The next derivation gives $\phi = 0.794$.
@@ -103,7 +103,7 @@ $\phi$ of four pure gases at 723 K. Nitrogen and hydrogen are over 1, and ammoni
 
 Do you remember your choice? One mole of nitrogen at 450 °C and 300 bar has $pV_\mathrm{m}/(RT) = 1.133$. It needs *more* room than the law gives it, 13 percent more. At 723 K nitrogen is far above its Boyle temperature of 325 K. The molecules are too fast to hold each other, and their size counts. If you thought of the tube of Andrews and wrote "less", you were in good company, and there $B$ had the other sign.
 
-Its $\phi$ is 1.137. So nitrogen at 300 bar pushes like an ideal gas at 341 bar, and ammonia at 300 bar only like 276 bar. Both differences help the factory. The starting gases push more, and the product pushes less. How much it is worth in tons of ammonia is a question for Chapter 13.
+Its $\phi$ is 1.137. So nitrogen at 300 bar pushes like an ideal gas at 341 bar, and ammonia at 300 bar only like 276 bar. Both differences help the factory. The starting gases push more, and the product pushes less. How much more ammonia this gives is a question for Chapter 13.
 
 @fig:fug-in-words has the whole way of this section in three steps.
 

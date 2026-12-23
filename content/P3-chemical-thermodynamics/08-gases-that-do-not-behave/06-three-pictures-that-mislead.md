@@ -1,8 +1,8 @@
 ---
-title: Three Wrong Pictures
+title: Three Pictures That Mislead
 ---
 
-Three wrong pictures of real gases come back often. Each begins with a question. Answer it before you read on.
+Three pictures of real gases come back often, and each of them misleads. Each begins with a question. Answer it before you read on.
 
 ::: misconception mis:fug-press-enough (Press hard enough, and each gas becomes a liquid)
 A steel vessel has nitrogen at 25 °C in it. You may press as hard as you like. At which pressure does the first drop appear?

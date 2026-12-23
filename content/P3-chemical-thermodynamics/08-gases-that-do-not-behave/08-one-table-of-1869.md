@@ -43,4 +43,4 @@ The tables have 47.95 atm. So Andrews reads 2.0 percent too high, and after the 
 - Along the flat piece his pressure climbs from 48.89 to 50.15 atm. The gas had one part of air in 500 parts. At the reading with the volume 46.3 most of the carbon dioxide is liquid. Use the lever to find the share of the carbon dioxide that is still gas. If all the air is in it, which share of this gas is air?
 - At 21.5 °C the tables of today put the first corner at 59.3 bar and 0.213 L/mol. Compute $pV_\mathrm{m}/(RT)$ there. Is the gas nearer to ideal than at the first corner of 13.1 °C, or further away?
 
-The answers: $(46.3-38.5)/(220.3-38.5) = 0.043$ is gas, and $0.002/0.045$ of this gas is air, more than 4 percent, so it adds a pressure of its own; and 0.52, further away, because this corner lies closer to the critical point.
+The first answer: $(46.3-38.5)/(220.3-38.5) = 0.043$ is gas, and $0.002/0.045$ of this gas is air. That is more than 4 percent, so the air adds a pressure of its own. The second answer: 0.52. It is further away from 1, because this corner lies closer to the critical point.
