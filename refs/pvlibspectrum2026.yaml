@@ -1,0 +1,9 @@
+key: pvlibspectrum2026
+type: web
+title: "ASTMG173.csv in pvlib-python"
+publisher: pvlib project
+year: 2026
+url: https://github.com/pvlib/pvlib-python/blob/2d0ed71e1308293b3081979404f8e90f2f2dde1e/pvlib/data/ASTMG173.csv
+accessed: 2026-12-23
+open: true
+note: "The standard spectrum of sunlight outside the air and on the ground, for a clear sky with the sun at a height of about 42 degrees. Licence BSD-3-Clause."

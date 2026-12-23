@@ -7,7 +7,11 @@ Teachers of chemistry meet these three ideas again and again. We found no study 
 ::: misconception mis:con-book-is-exact ("A constant in a book is exact")
 A table gives the mass of the electron with eleven digits, and $G$ with six. Your friend says: "They are both constants, so they are both exact. One of them is only printed shorter." Is she right?
 
-Look at the end of each number. In \const{m_e} and in \const{G} there are brackets, and brackets say that the last digits are in doubt. The number is short because nobody knows more digits, and not because the printer had no room. A *constant* is a thing in nature that stays the same. The *number* in the table is what people have found out about it so far. For most constants this is a measurement like yours, only with more care (@sec:many-roads-one-number). A few numbers have no uncertainty at all, because a unit was built on them (@sec:con-what-a-vote-can-do). The brackets tell you which kind you have before you.
+Look at the end of each number. In \const{m_e} and in \const{G} there are brackets, and brackets say that the last digits are in doubt (@fig:con-where-the-digits-end). The number is short because nobody knows more digits, and not because the printer had no room. A *constant* is a thing in nature that stays the same. The *number* in the table is what people have found out about it so far. For most constants this is a measurement like yours, only with more care (@sec:many-roads-one-number). A few numbers have no uncertainty at all, because a unit was built on them (@sec:con-what-a-vote-can-do). The brackets tell you which kind you have before you.
+:::
+
+::: figure fig:con-where-the-digits-end {fig=f3-13-where-the-digits-end width=1}
+Two constants, digit by digit. The brackets of the table stand under the digits that they put in doubt. Data: [@mohr2025].
 :::
 
 ::: misconception mis:con-inside-the-old-limits ("A better value always lies inside the old limits")

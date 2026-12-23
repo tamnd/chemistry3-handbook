@@ -1,0 +1,12 @@
+# The radical takes the hydrogen atom of hydrogen bromide. A bromine atom is left.
+id: bromopropyl-radical-and-hydrogen-bromide
+name: a bromopropyl radical and hydrogen bromide
+states:
+  - smiles: "[CH3:4][CH:3]([CH2:2][Br:1]).[H:5][Br:6]"
+    xy: {4: [-1.15, 0], 3: [0, 0], 2: [0, -1.0], 1: [-1.05, -1.0], 5: [1.7, 0], 6: [2.8, 0]}
+    arrows:
+      - {from: 3, to: 3-5, electrons: 1}
+      - {from: 5-6, to: 3-5, electrons: 1}
+      - {from: 5-6, to: 6, electrons: 1}
+  - smiles: "[CH3:4][CH:3]([CH2:2][Br:1])[H:5].[Br:6]"
+    xy: {4: [-1.15, 0], 3: [0, 0], 2: [0, -1.0], 1: [-1.05, -1.0], 5: [1.1, 0], 6: [2.7, 0]}

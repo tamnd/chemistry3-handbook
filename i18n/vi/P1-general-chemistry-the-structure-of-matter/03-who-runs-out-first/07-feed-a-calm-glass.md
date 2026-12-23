@@ -61,7 +61,7 @@ Một cốc trên cân, và năm cốc với phần acid của chúng. Cân cả
 
 Cốc 1 sủi bọt khi thêm acid. Soda của nó còn dư, và 0,5 g acid làm ra thêm được 0,34 g khí. Cốc 5 gần như vẫn lặng khi thêm acid, và sủi bọt khi thêm soda, cho đến 0,26 g khí. Vài cái bong bóng thì chưa gọi là sủi bọt. Nước đang chứa đầy khí, nên rắc bột gì vào cũng làm một ít khí thoát ra.
 
-Bây giờ hãy vẽ khối lượng mất đi theo khối lượng acid, như trong @fig:lim-lab-simulated-points. Từ cốc 1 sang cốc 2, nửa gam acid mang lại chừng 0,35 g khí. Từ cốc 4 sang cốc 5, cả một gam chẳng mang lại gì thấy được. Trong bộ số của chúng tôi, cốc 5 còn mất ít hơn cốc 4 một chút. Đó chỉ là độ tản mát mà chương trình đưa vào.
+Bây giờ hãy vẽ khối lượng mất đi theo khối lượng acid, như trong @fig:lim-lab-simulated-points. Từ cốc 1 sang cốc 2, nửa gam acid mang lại chừng 0,35 g khí. Từ cốc 4 sang cốc 5, cả một gam chẳng mang lại gì thấy được. Trong bộ số của chúng tôi, cốc 5 còn mất ít hơn cốc 4 một chút. Đó chỉ là độ phân tán mà chương trình đưa vào.
 
 ::: figure fig:lim-lab-simulated-points {fig=p1-03-lab-simulated-points width=0.86}
 Lượng khí được hứa với 2,0 g soda, và năm khối lượng mất đi mô phỏng, có thanh sai số 0,03 g.

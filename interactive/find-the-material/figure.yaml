@@ -1,0 +1,60 @@
+# S1, chapter 2. The child chooses one of nine materials, and its things in the house stay bright. The model counts them. The still
+# picture is figs/S1/s1-02-find-the-material.py, with the things of wood.
+inputs:
+  - key: material
+    label: {en: "Choose another material", vi: "Chọn vật liệu khác"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+readout:
+  - key: count
+    label: {en: "Bright things", vi: "Số đồ vật sáng màu"}
+    digits: 0
+say:
+  wood:
+    en: "Wood. A shelf, a spoon, two tables, a chair, a door and a bed. Look for the brown lines."
+    vi: "Gỗ. Một cái kệ, một cái thìa, hai cái bàn, một cái ghế, một cánh cửa và một cái giường. Hãy tìm những đường vân nâu."
+  metal:
+    en: "Metal. A pan, a watering can and a lamp. They shine."
+    vi: "Kim loại. Một cái chảo, một cái bình tưới và một cái đèn. Chúng sáng bóng."
+  plastic:
+    en: "Plastic. A bucket, a bowl and a duck. In this house they are red with dots."
+    vi: "Nhựa. Một cái xô, một cái chậu và một con vịt. Trong ngôi nhà này chúng màu đỏ, có chấm tròn."
+  glass:
+    en: "Glass. A jar and a drinking glass. You can look through them."
+    vi: "Thủy tinh. Một cái lọ và một cái cốc uống nước. Em có thể nhìn xuyên qua chúng."
+  pottery:
+    en: "Pottery. A plate, a teapot and a cup. Look for the blue line."
+    vi: "Sứ. Một cái đĩa, một cái ấm trà và một cái tách. Hãy tìm đường màu xanh."
+  paper:
+    en: "Paper. A sheet on the wall, a book and a boat."
+    vi: "Giấy. Một tờ giấy trên tường, một quyển sách và một chiếc thuyền."
+  cloth:
+    en: "Cloth. A shirt, a sofa, a pillow and a towel. They are soft."
+    vi: "Vải. Một cái áo, một cái ghế sofa, một cái gối và một cái khăn. Chúng mềm."
+  rubber:
+    en: "Rubber. A ball and a pair of boots."
+    vi: "Cao su. Một quả bóng và một đôi ủng."
+  stone:
+    en: "Stone. One stone holds the door open."
+    vi: "Đá. Một hòn đá giữ cho cửa mở."
+checks:
+  - in: {material: 1}
+    out: {count: 7, say: wood}
+  - in: {material: 2}
+    out: {count: 3, say: metal}
+  - in: {material: 3}
+    out: {count: 3, say: plastic}
+  - in: {material: 4}
+    out: {count: 2, say: glass}
+  - in: {material: 5}
+    out: {count: 3, say: pottery}
+  - in: {material: 6}
+    out: {count: 3, say: paper}
+  - in: {material: 7}
+    out: {count: 4, say: cloth}
+  - in: {material: 8}
+    out: {count: 2, say: rubber}
+  - in: {material: 9}
+    out: {count: 1, say: stone}

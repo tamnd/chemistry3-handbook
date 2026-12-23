@@ -1,0 +1,55 @@
+# E1, chapter 4. Avobenzone, a filter for UVA, as balls and sticks that turn. The patch marks the atoms at a double bond, the row that takes
+# the light. The places of the atoms are those of structures/avobenzone-enol.yaml, a calculated shape. The still picture is
+# figs/E1/e1-04-filter-turn.py.
+uses: space
+inputs:
+  - key: row
+    label: {en: "Mark the row of double bonds: 0 no, 1 yes", vi: "Đánh dấu dãy liên kết đôi: 0 không, 1 có"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: n
+    label: {en: "Atoms", vi: "Số nguyên tử"}
+    unit: ""
+    digits: 0
+  - key: lit
+    label: {en: "Atoms in the row", vi: "Số nguyên tử trong dãy"}
+    unit: ""
+    digits: 0
+  - key: g
+    label: {en: "Molar mass", vi: "Khối lượng mol"}
+    unit: "g/mol"
+    digits: 1
+say:
+  front:
+    en: "You look at the wide side. Two rings and the bridge between them are one row of {lit} atoms, and the row takes the light."
+    vi: "Bạn đang nhìn vào mặt rộng. Hai vòng và cây cầu ở giữa là một dãy {lit} nguyên tử, và dãy này nhận ánh sáng."
+  edge:
+    en: "You look at the edge. The two rings and the bridge are nearly flat. Only the bushy end sticks out."
+    vi: "Bạn đang nhìn vào cạnh. Hai vòng và cây cầu gần như phẳng. Chỉ đầu rậm nhô ra."
+  between:
+    en: "Tilt it to 0 for the wide side and to 90 or -90 for the edge."
+    vi: "Nghiêng về 0 để thấy mặt rộng, về 90 hoặc -90 để thấy cạnh."
+# By hand: C20H22O3 has 45 atoms, and 20 x 12.011 + 22 x 1.008 + 3 x 15.999 = 240.22 + 22.176 + 47.997 = 310.393 g/mol.
+# Two rings with 6 atoms each and the bridge O=C-C=C: 12 + 4 = 16 atoms.
+checks:
+  - in: {row: 1, turn: 0, tilt: 0}
+    out: {n: 45, lit: 16, g: 310.393, say: front}
+  - in: {row: 1, turn: 0, tilt: -90}
+    out: {n: 45, lit: 16, g: 310.393, say: edge}
+  - in: {row: 0, turn: 40, tilt: 45}
+    out: {n: 45, lit: 16, g: 310.393, say: between}
