@@ -6,7 +6,7 @@ You know now that a chlorine atom makes the carbon atom beside it poor. Does the
 
 ## One atom, two bonds away {#sec:whe-one}
 
-Chloroethanoic acid, $\ce{CH2ClCOOH}$, is ethanoic acid with one chlorine atom in the place of one hydrogen on carbon. P2, Chapter 8, had a first look at this acid, and here we look longer. The chlorine does not touch the group COOH. Between it and the oxygen that holds the proton there are two carbon atoms, as @fig:whe-pull shows.
+Chloroethanoic acid, $\ce{CH2ClCOOH}$, is ethanoic acid with one chlorine atom in the place of one hydrogen on carbon. P2, Chapter 8, had a first look at this acid, and here we look longer. It does not belong in a kitchen: this acid and its relative with three chlorine atoms burn the skin and the eyes badly [@pubchem2026]. The chlorine does not touch the group COOH. Between it and the oxygen that holds the proton there are two carbon atoms, as @fig:whe-pull shows.
 
 ::: figure fig:whe-pull {fig=o1-03-pull-fades width=1}
 Chlorine pulls at its carbon atom, this one at the next, and so on. Each arrow is fainter than the one before. The picture tells the story as most books tell it. The last part of this section looks at how much of it is known.
@@ -52,7 +52,7 @@ Four acids with zero to three chlorine atoms. On the left the measured value, on
 *A second look.* If each chlorine brought its own factor of 78, three would bring $78^3$, which is about 475,000. The measured factor is more than 25 times smaller. So each further atom adds less than the one before: 1.89 units, then 1.52, then 0.84.
 :::
 
-Why does the third atom add less than the first? One part of the answer is that the electrons near the acid group have been pulled back already, and it is harder to pull them further. Fluorine and bromine show the same bend. With fluorine the steps are 2.17, 1.24 and 0.82 units.
+Why does the third atom add less than the first? One part of the answer is that the electrons near the acid group have been pulled back already, and it is harder to pull them further. Fluorine and bromine show the same bend. With fluorine the steps are 2.18, 1.24 and 0.82 units.
 
 ## Three bonds away, and four {#sec:whe-distance}
 
@@ -72,7 +72,7 @@ So far we said that chlorine pulls electrons away and "makes the proton loose". 
 The ethanoate ion and the trichloroethanoate ion, both with the charge −1. On the scale of the molecules the whole skin of an ion would be dark red, so the ions have a scale of their own. In the second ion the red is paler at the oxygen atoms, and a part of the charge has moved to the chlorine atoms. Calculated charges, as before.
 :::
 
-Both ions carry one electron too many. In ethanoate nearly all of this charge is at the oxygen end. In trichloroethanoate the chlorine atoms take a share of it. A charge that is spread over more room costs less energy, for the parts of a charge push each other away. An acid whose anion is lower in energy is a stronger acid. The next sections make a rule of this.
+Both ions carry one electron too many. In ethanoate about two thirds of this charge is on the group $\ce{COO-}$. In trichloroethanoate it is a little more than half, and the chlorine atoms have most of the rest. A charge that is spread over more room costs less energy, for the parts of a charge push each other away. An acid whose anion is lower in energy is a stronger acid. The next sections make a rule of this.
 
 ## The other way to see it {#sec:whe-water}
 
@@ -84,11 +84,11 @@ First, the water. Around an ion the molecules of water arrange themselves. They 
 Water round two ions, drawn as an idea. Round a dense charge many molecules are held in order. Round a spread charge fewer are held. The number of molecules in the picture is chosen for clearness and not measured.
 :::
 
-Warmth tells the two reasons apart. If chloroethanoic acid were stronger only because its ion is lower in energy, the energy would show up as heat. We can get this heat from the $\mathrm{p}K_\mathrm{a}$ at three temperatures: 2.845 at 15 °C, 2.866 at 25 °C and 2.900 at 35 °C. It comes out as $\Delta H^\circ = -4.7$ kJ/mol. For ethanoic acid the value hardly moves, from 4.76 at 25 °C to 4.79 at 50 °C, so its heat is about −2 kJ/mol or nearer to zero. The two heats differ by less than 5 kJ/mol. The two Gibbs energies, 27.2 and 16.4 kJ/mol, differ by 10.8. So more than half of the advantage of chloroethanoic acid is no matter of energy. It is a matter of order, and a study of 2025 looks for this order in the water around the ions [@johnson2025].
+Warmth tells the two reasons apart. If chloroethanoic acid were stronger only because its ion is lower in energy, the energy would show up as heat. We can get this heat from the $\mathrm{p}K_\mathrm{a}$ at three temperatures: 2.845 at 15 °C, 2.866 at 25 °C and 2.900 at 35 °C. It comes out as $\Delta H^\circ = -4.7$ kJ/mol. For ethanoic acid the value hardly moves, from 4.76 at 25 °C to 4.79 at 50 °C, so its heat is about −2 kJ/mol or nearer to zero. The two heats differ by less than 5 kJ/mol. The two Gibbs energies, 27.2 and 16.4 kJ/mol, differ by 10.8. So more than half of the advantage of chloroethanoic acid is no matter of energy. It is a matter of order, and many textbooks look for this order in the water around the ions [@johnson2025].
 
 Second, the gas. Without water one can measure how easily a molecule gives its proton away, too. There dichloroethanoic acid is better at it than difluoroethanoic acid, by 13 kJ/mol. In water the two have the same strength, 1.35 and 1.34. By the scale of Pauling fluorine should pull more in both places.
 
-Third, the calculation. The same study computed the charge on the atoms of such ions. Three chlorine atoms make the group $\ce{COO-}$ poorer in electrons, as the story says. Three fluorine atoms make it richer. The authors, a group in Australia, ask in their title if our textbooks are wrong.
+Third, the calculation. A study of 2025 computed the charge on the atoms of such ions. Three chlorine atoms make the group $\ce{COO-}$ poorer in electrons, as the story says. Three fluorine atoms make it richer. The authors ask in their title if our textbooks are wrong [@johnson2025].
 
 What do we keep? The *measured* trend is safe: a halogen near an acid group makes the acid stronger, more of them make it stronger still, and distance makes the effect small. You can order acids with it. The picture of electrons that are drawn along the chain, one bond after the other, is a story for the memory. Chemists still argue about how much of it is true. So use the inductive effect to foretell the strength of an acid in water, and do not use it to say how many electrons sit on an atom.
 

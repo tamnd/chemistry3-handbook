@@ -48,15 +48,11 @@ Ethanethiol, $\ce{CH3CH2SH}$, has 10.61 and ethanol has 15.93. That is a factor 
 
 The second question is: *can the charge be shared* with another atom? You know this holder from @sec:whe-homes. It counts most when the second home is an oxygen atom, and much less when it is a carbon atom.
 
-The third is: *does anything pull* at the charge from the side? 2,2,2-Trifluoroethanol, $\ce{CF3CH2OH}$, has 12.37, and it is about 3600 times stronger than ethanol. Its three fluorine atoms are two bonds away from the oxygen atom. The charge in its ion still has one home. So all the help of three fluorine atoms brings the alcohol by 3.6 units nearer to vinegar, and 7.6 units are still missing.
+The third is: *does anything pull* at the charge from the side? 2,2,2-Trifluoroethanol, $\ce{CF3CH2OH}$, has 12.37, and it is about 3600 times stronger than ethanol. Its three fluorine atoms are three bonds away from the oxygen atom. The charge in its ion still has one home. So all the help of three fluorine atoms brings the alcohol by 3.6 units nearer to vinegar, and 7.6 units are still missing.
 
 ## The orbital {#sec:whe-orbital}
 
-The fourth holder is the least known. Look at three acids in which the proton leaves from carbon each time: ethyne, ethene and methane. The atom is the same, there is no sharing, and nothing pulls. And still they are far apart, as @fig:whe-ch-ladder shows.
-
-::: figure fig:whe-ch-ladder {fig=o1-03-ch-acids-ladder width=1}
-Three acids with the proton on carbon, and ammonia and water to compare. The values above 20 come from a textbook [@libretextsalkynes2026]. Nobody can measure them in water, and other books print other numbers for ethene and methane.
-:::
+The fourth holder is the least known. Look at three acids in which the proton leaves from carbon each time: ethyne, ethene and methane. The atom is the same, there is no sharing, and nothing pulls. And still they are far apart: ethyne has 25, ethene 44 and methane about 60 [@libretextsalkynes2026]. Nobody can measure such values in water, and other books print other numbers for ethene and methane.
 
 What is different is the place of the pair that stays behind. In methane the carbon atom has four equal bonds, and in the picture of P1, Chapter 12, each has one part of the 2s orbital and three parts of 2p. In ethene there are three such bonds, so each has a third of the s. In ethyne there are two, and each has half. When the proton goes, its pair stays in an orbital with 25, 33 or 50 percent s. Why is more s better? @fig:whe-close-in shows where an electron can be in the two orbitals.
 
@@ -64,7 +60,7 @@ What is different is the place of the pair that stays behind. In methane the car
 On the left the chance to find an electron at each distance from a carbon nucleus, in a simple model with orbitals like those of hydrogen and a pull of 3.25 charges. The s orbital has a small hill close to the nucleus, and the p orbital has none. On the right the share of s in the pair that stays behind.
 :::
 
-It is the small hill on the left that counts. There the electron is inside the inner shell and feels nearly the whole pull of the nucleus. In this model an s electron is within 0.15 Å of the nucleus in 3 percent of all looks, and a p electron in 0.3 percent. So an s electron is held better than a p electron, and a pair is held better when its orbital has more s in it.
+The large hill of the s orbital lies even farther out than that of the p orbital. The small hill on the left makes the difference. There the electron is inside the inner shell and feels nearly the whole pull of the nucleus. In this model an s electron is within 0.15 Å of the nucleus in 3 percent of all looks, and a p electron in 0.3 percent. So an s electron is held better than a p electron, and a pair is held better when its orbital has more s in it.
 
 ::: pitfall pit:whe-holders-fight (The holders can point in different directions)
 Ethyne has its charge on carbon and ammonia on nitrogen. The first question says that ammonia is the stronger acid. But ethyne has 25 and ammonia has 35. The orbital has beaten the atom, by ten powers of ten. So the four questions are a way to look, and not a list in which the first answer always wins. When two holders point in different directions, look up the number.
@@ -75,7 +71,7 @@ Ethyne has its charge on carbon and ammonia on nitrogen. The first question says
 The rule works for bases that are neutral, too. Take two relatives of ammonia, methylamine, $\ce{CH3NH2}$, and aniline, a ring of benzene with a group $\ce{NH2}$. Each takes a proton at its nitrogen atom. The acids that are made have the values 10.66 and 4.60. So aniline holds the proton a million times less well than methylamine. Why? @fig:whe-amines has the answer.
 
 ::: figure fig:whe-amines {fig=o1-03-amine-and-anilinium width=1}
-Above, two of the four drawings of aniline. The pair of nitrogen has a share in the ring. Below, the ion that is made with a proton. Its pair is a bond now, and it can no longer be shared.
+Above, two drawings of aniline. The pair of nitrogen has a share in the ring. Below, the ion that is made with a proton. Its pair is a bond now, and it can no longer be shared.
 :::
 
 Here it is the *base* that has a shared pair, and the acid has none. In aniline the lone pair of nitrogen is spread a little into the ring, and that makes the molecule lower in energy. When a proton comes, the pair must make a bond with it, and the sharing is over. Methylamine has nothing to lose. So aniline is the weaker base, and its acid is the stronger one. It is the same rule as before.
@@ -87,7 +83,7 @@ Take each hydrogen away on paper, look at the pair that stays, and ask:
 
 1. *Atom.* On which atom does it sit? To the right in a row and down in a column is better.
 2. *Sharing.* Is there a second drawing, and on which atom is the charge there?
-3. *Pull.* Are there greedy atoms near, one or two bonds away?
+3. *Pull.* Are there greedy atoms near, up to three bonds away?
 4. *Orbital.* How much s is in its orbital?
 
 Compare two protons question by question. When all answers point one way, you know the order. When they do not, you need a number.
@@ -96,10 +92,10 @@ Compare two protons question by question. When all answers point one way, you kn
 You can test your eye on @fig:whe-ladder-of-twenty. It has twenty acids from this volume. Cover the right half, take two acids whose lines are far apart, look at the formulas, and guess which one is stronger.
 
 ::: figure fig:whe-ladder-of-twenty {fig=o1-03-ladder-of-twenty width=1}
-Twenty acids on one scale. Each line of the scale is a step of ten powers of ten. The colour and the letter show the atom that holds the pair after the proton has left. Values from [@iupac2026], [@libretextsacids2026], [@libretextsalkynes2026] and P2. The hollow dots are values that cannot be measured in water.
+Twenty acids on one scale. Each line of the scale is a step of ten powers of ten. The colour and the letter show the atom that holds the pair after the proton has left. Values from [@iupac2026], [@libretextsacids2026], [@libretextsalkynes2026] and P2. The hollow dots are weak acids with a value from a textbook, not from the table of IUPAC.
 :::
 
-One look at the ladder shows the plan of the whole subject. The acids with a charge on carbon are at the far end. Between methane and hydrogen chloride lie 67 powers of ten, and all of it comes from the question where one pair of electrons sits.
+One look at the ladder shows the plan of the whole subject. Most acids with a charge on carbon are at the far end. Between methane and hydrogen chloride lie 67 powers of ten, and most of it comes from the question where one pair of electrons sits.
 
 ::: check chk:whe-holders
 1. In each pair of @fig:whe-check-holder one acid is much stronger. Which one, and which holder decides?

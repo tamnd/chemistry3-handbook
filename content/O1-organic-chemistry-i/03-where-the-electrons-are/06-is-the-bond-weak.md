@@ -13,7 +13,7 @@ Why does the idea fail? There are two ways to break a bond. When a bond is torn,
 :::
 
 ::: figure fig:whe-weak-bond {fig=o1-03-error-weak-bond-strong-acid width=1}
-Above, the same atom, carbon: the strongest bond belongs to the strongest acid. Below, one column of the periodic table: here the weak bond belongs to the strong acid. The energies are for tearing a bond into two halves with one electron each.
+Above, the same atom, carbon: the strongest bond belongs to the strongest acid. Below, one column of the periodic table: here the weak bond belongs to the strong acid. The energies are for tearing a bond into two halves with one electron each, and those of HF and HI are from P2, Chapter 8.
 :::
 
 Does the bond then never count? Look at the lower half of @fig:whe-weak-bond. In a column, from HF to HI, the atoms differ much in size, and the bond gets weaker by almost one half. P2, Chapter 8, has added up all the parts for these two, and there the bond decided. So the strength of the bond is one part of the price, and in a row, or with one and the same atom, it is seldom the part that decides.

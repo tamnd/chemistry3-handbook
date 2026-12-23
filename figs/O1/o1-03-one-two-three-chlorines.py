@@ -7,10 +7,10 @@ from _o1_03 import POOR, bar, page, pka, words
 from chb.figlib import FULL, figure
 
 ROWS = [(r"$\mathrm{CH_3COOH}$", "ethanoic acid", "1"), (r"$\mathrm{CH_2ClCOOH}$", "chloroethanoic acid", "78"),
-        (r"$\mathrm{CHCl_2COOH}$", "dichloroethanoic acid", "2600"), (r"$\mathrm{CCl_3COOH}$", "trichloroethanoic acid", "18\\,000")]
+        (r"$\mathrm{CHCl_2COOH}$", "dichloroethanoic acid", "2600"), (r"$\mathrm{CCl_3COOH}$", "trichloroethanoic acid", "18,000")]
 VALUE = [pka(name) for _, name, _ in ROWS]
 FACTOR = [10 ** (round(VALUE[0], 2) - round(v, 2)) for v in VALUE]
-assert all(abs(math.log10(f / float(t.replace("\\,", "")))) < 0.01 for f, (_, _, t) in zip(FACTOR, ROWS, strict=True)), FACTOR
+assert all(abs(math.log10(f / float(t.replace(",", "")))) < 0.01 for f, (_, _, t) in zip(FACTOR, ROWS, strict=True)), FACTOR
 
 
 @figure("o1-03-one-two-three-chlorines", size=(FULL, 2.15), kind="graph",

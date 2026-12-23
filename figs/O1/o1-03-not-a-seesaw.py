@@ -3,7 +3,7 @@
 import math
 
 import numpy as np
-from _o1_03 import RICH, cross, heads, hook, page, sign, tint, words
+from _o1_03 import RICH, cross, hook, page, sign, tint, words
 
 from chb.figlib import FULL, figure
 
@@ -29,13 +29,14 @@ def plank(c, x, y, angle, spread=False):
 
 
 @figure("o1-03-not-a-seesaw", size=(FULL, 1.6), kind="drawing",
-        alt="On the left, with a cross: a seesaw twice, once with a red ball with a minus on its left end that is down, once with the ball on the right end. An "
-            "arrow with two heads stands between. On the right, with a hook: a level plank with a pale red ball at both ends, each with one half of a minus.")
+        alt="On the left, with a cross: a seesaw twice, once with a red ball with a minus on its left end that is down, once with the ball on the right end. Two "
+            "arrows, there and back, stand between. On the right, with a hook: a level plank with a pale red ball at both ends, each with one half of a minus.")
 def seesaw(c):
     page(c, FULL, 1.6)
     y = 2.35
     plank(c, 1.75, y, 13)
-    heads(c, 3.4, y, 0.7)
+    c.path([(3.4, y + 0.09), (4.1, y + 0.09)], color="ink", width=0.8, arrow="->")
+    c.path([(4.1, y - 0.09), (3.4, y - 0.09)], color="ink", width=0.8, arrow="->")
     plank(c, 5.75, y, -13)
     c.segment((8.05, 0.5), (8.05, 3.7), color="light", width=0.8)
     plank(c, 10.6, y, 0, spread=True)

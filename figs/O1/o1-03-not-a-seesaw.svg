@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure o1-03-not-a-seesaw from figs/O1/o1-03-not-a-seesaw.py, function seesaw; fig:whe-seesaw -->
-<metadata id="m3-figure">{"name": "o1-03-not-a-seesaw", "source": "figs/O1/o1-03-not-a-seesaw.py", "function": "seesaw", "labels": ["fig:whe-seesaw"], "sha256": "70ce02da1c6fa3573d2393afa4e6cc0abe267ffb5af86722a2796fb1fb32403b", "kind": "drawing", "alt": "On the left, with a cross: a seesaw twice, once with a red ball with a minus on its left end that is down, once with the ball on the right end. An arrow with two heads stands between. On the right, with a hook: a level plank with a pale red ball at both ends, each with one half of a minus."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-not-a-seesaw", "source": "figs/O1/o1-03-not-a-seesaw.py", "function": "seesaw", "labels": ["fig:whe-seesaw"], "sha256": "a889edab40b0c953278f9e9d66a5fe12d8efbfe3bf805608a231a0db816289f4", "kind": "drawing", "alt": "On the left, with a cross: a seesaw twice, once with a red ball with a minus on its left end that is down, once with the ball on the right end. Two arrows, there and back, stand between. On the right, with a hook: a level plank with a pale red ball at both ends, each with one half of a minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,9 +79,10 @@
 <path fill="none" stroke-width="0.697" stroke="#be123c" stroke-miterlimit="10" d="M 38.27 -40.7 C 38.27 -35.93 34.4 -32.06 29.62 -32.06 C 24.85 -32.06 20.98 -35.93 20.98 -40.7 C 20.98 -45.48 24.85 -49.35 29.62 -49.35 C 34.4 -49.35 38.27 -45.48 38.27 -40.7 Z M 38.27 -40.7 " transform="matrix(0.997, 0, 0, -0.997, -11.647, 2.549)"/>
 </g>
 <path fill="none" stroke-width="1.494" stroke="#1f2328" stroke-miterlimit="10" d="M 26.22 -40.7 L 33.03 -40.7 " transform="matrix(0.997, 0, 0, -0.997, -11.647, 2.549)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 106.3 -44.93 L 118.97 -44.93 " transform="matrix(0.997, 0, 0, -0.997, -11.647, 2.549)"/>
-<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.997, 0, 0, 0.997, 96.202, 47.346)"/>
-<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.997, 0, 0, -0.997, 105.112, 47.346)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 103.47 -42.58 L 118.97 -42.58 " transform="matrix(0.997, 0, 0, -0.997, -11.647, 2.549)"/>
+<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.997, 0, 0, -0.997, 105.112, 45)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 121.81 -47.28 L 106.3 -47.28 " transform="matrix(0.997, 0, 0, -0.997, -11.647, 2.549)"/>
+<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.997, 0, 0, 0.997, 96.202, 49.692)"/>
 <path fill="#c9ced6" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 165.09 -44.93 L 155.91 -64.6 L 174.25 -64.6 Z M 165.09 -44.93 " transform="matrix(0.997, 0, 0, -0.997, -11.647, 2.549)"/>
 <path fill="#1f2328" d="M 117.29 39.12 L 188.6 55.6 L 189.14 53.28 L 117.8 36.83 Z M 117.29 39.12 "/>
 <path fill="#d56580" stroke-width="0.697" stroke="#be123c" stroke-miterlimit="10" d="M 204.3 -40.7 C 204.3 -35.93 200.43 -32.06 195.65 -32.06 C 190.87 -32.06 187 -35.93 187 -40.7 C 187 -45.48 190.87 -49.35 195.65 -49.35 C 200.43 -49.35 204.3 -45.48 204.3 -40.7 Z M 204.3 -40.7 " transform="matrix(0.997, 0, 0, -0.997, -11.647, 2.549)"/>

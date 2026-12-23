@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure o1-03-problem-four-maps from figs/O1/o1-03-problem-four-maps.py, function four; fig:whe-problem-maps -->
-<metadata id="m3-figure">{"name": "o1-03-problem-four-maps", "source": "figs/O1/o1-03-problem-four-maps.py", "function": "four", "labels": ["fig:whe-problem-maps"], "sha256": "34282b1e8a6e8a6bc878aa891abda17894bb7a134deb1a86ec9896650ad64e99", "kind": "structure", "alt": "Four charge maps without atoms. A: a large pale red round end, and a smaller pale blue end. B: a long shape with a red place in the middle of one side and pale blue ends. C: a dark red and a dark blue place side by side at one end, and white elsewhere. D: a flat shape that is nearly white, with a pale red field."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-problem-four-maps", "source": "figs/O1/o1-03-problem-four-maps.py", "function": "four", "labels": ["fig:whe-problem-maps"], "sha256": "adaec40d922ec53d853a8c567251fed473fc6f21b27a26c5ece5ec5c4814fb27", "kind": "structure", "alt": "Four charge maps without atoms. A: a large pale red round end, and a smaller pale blue end. B: a long shape with a red place in the middle of one side and pale blue ends. C: a red and a blue place side by side at one end, and nearly white elsewhere. D: a flat shape that is nearly white, with a pale red field."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o1-03-trichloroethanoate-map from figs/O1/o1-03-trichloroethanoate-map.py, function two; fig:whe-two-anions -->
-<metadata id="m3-figure">{"name": "o1-03-trichloroethanoate-map", "source": "figs/O1/o1-03-trichloroethanoate-map.py", "function": "two", "labels": ["fig:whe-two-anions"], "sha256": "3358f4cf7b6848ec18bfb0d93ec31f013d84b626bd7c907edc99dd8f25e79519", "kind": "structure", "alt": "Charge maps of two ions in one scale of reds. Ethanoate is dark red round its two oxygen atoms and paler at the methyl group. Trichloroethanoate is paler round its two oxygen atoms, and the red goes on over the chlorine atoms."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-trichloroethanoate-map", "source": "figs/O1/o1-03-trichloroethanoate-map.py", "function": "two", "labels": ["fig:whe-two-anions"], "sha256": "1da278bb49ee4b4436f332659bcf19468a6d6d68536617f07538957b8490cc7d", "kind": "structure", "alt": "Charge maps of two ions in one scale of reds. Ethanoate is dark red round its two oxygen atoms and paler at the methyl group. Trichloroethanoate is paler round its two oxygen atoms, and a pale red goes on over the chlorine atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

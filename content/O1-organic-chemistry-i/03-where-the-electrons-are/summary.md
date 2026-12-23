@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-You began with two strips of paper, one red and one not. Between vinegar and brandy lie eleven powers of ten, and one oxygen atom makes the difference. To understand it you had to look away from the hydrogen and at the pair of electrons that stays behind. @fig:whe-summary shows the way through the chapter.
+You began with two strips of paper, one red and one not. Between ethanoic acid and ethanol lie eleven powers of ten, and one oxygen atom makes the difference. To understand it you had to look away from the hydrogen and at the pair of electrons that stays behind. @fig:whe-summary shows the way through the chapter.
 
 ::: figure fig:whe-summary {fig=o1-03-summary-rich-poor width=1}
 The chapter on one page. Above, how to find rich and poor places. Below, how to use them for the strength of an acid.

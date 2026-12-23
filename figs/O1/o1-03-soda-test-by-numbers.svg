@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="206.72pt" viewBox="0 0 386.72 206.72">
 <!-- figure o1-03-soda-test-by-numbers from figs/O1/o1-03-soda-test-by-numbers.py, function soda; fig:whe-soda -->
-<metadata id="m3-figure">{"name": "o1-03-soda-test-by-numbers", "source": "figs/O1/o1-03-soda-test-by-numbers.py", "function": "soda", "labels": ["fig:whe-soda"], "sha256": "311d87753f1cbc8e774eb5eafefb8495696ffac498349cae394e18d7a2308ea9", "kind": "structure", "alt": "Two rows. Ethanoic acid with pKa 4.76 and the ion HCO3 minus give ethanoate, carbon dioxide and water, with 6.35 for the new acid and K about 40; a small tube beside it has bubbles. Phenol with 9.99 and the same ion: K is 2 times ten to the power of minus 4, and the tube has no bubbles."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-soda-test-by-numbers", "source": "figs/O1/o1-03-soda-test-by-numbers.py", "function": "soda", "labels": ["fig:whe-soda"], "sha256": "be0dfce8ef856b6c2390795e678d22b91db248a71f7a7d21fa9ca74848b1aa41", "kind": "structure", "alt": "Two rows. Ethanoic acid with pKa 4.76 and the ion HCO3 minus give ethanoate, carbon dioxide and water, with 6.35 for the new acid and K about 40; a small tube beside it has bubbles. Phenol with 9.99 and the same ion: K is 2 times ten to the power of minus 4, and the tube has no bubbles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

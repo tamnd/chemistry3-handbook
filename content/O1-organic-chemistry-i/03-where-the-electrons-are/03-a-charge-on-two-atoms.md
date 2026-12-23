@@ -2,7 +2,7 @@
 title: A Charge on Two Atoms
 ---
 
-Now we go back to the two strips of the opening page. Vinegar and brandy differ by one oxygen atom, and the numbers differ by eleven powers of ten. A chlorine atom on the same carbon brought two. So something new is at work here, and the last section told you where to look for it: at the ion that stays behind.
+Now we go back to the two strips of the opening page. Ethanoic acid and ethanol differ by one oxygen atom, and the numbers differ by eleven powers of ten. A chlorine atom on the same carbon brought two. So something new is at work here, and the last section told you where to look for it: at the ion that stays behind.
 
 ## One home, or two {#sec:whe-homes}
 
@@ -33,7 +33,7 @@ The $\mathrm{p}K_\mathrm{a}$ tells us, for it is an energy in disguise. P2, Chap
 
 *The factor.* The difference is $15.93 - 4.76 = 11.17$, so the factor is $10^{11.17} = 1.5 \times 10^{11}$. That is the "hundred thousand million" of the first page.
 
-*The energy.* Ethanol needs $5.71 \times 15.93 = 90.9$ kJ/mol to give its proton to water, and ethanoic acid needs $5.71 \times 4.76 = 27.2$ kJ/mol. The difference is 64 kJ/mol.
+*The energy.* Ethanol needs $5.71 \times 15.93 = 91.0$ kJ/mol to give its proton to water, and ethanoic acid needs $5.71 \times 4.76 = 27.2$ kJ/mol. The difference is 64 kJ/mol.
 
 *How much is that?* To break a bond C-C costs about 330 kJ/mol (P1, Chapter 9). So the difference is a small part of a bond, and it still makes eleven powers of ten.
 :::
@@ -52,7 +52,7 @@ Phenol is a ring of benzene with a group O-H. Its $\mathrm{p}K_\mathrm{a}$ is 9.
 Four drawings of the phenoxide ion. The minus stands at oxygen, at the two neighbours of the first carbon atom, and at the far corner of the ring. It never stands at the other two corners.
 :::
 
-Four places are more than two. Why is phenol then a *weaker* acid than vinegar, by five powers of ten? The number of drawings is not what counts. In ethanoate both homes of the charge are oxygen atoms. In phenoxide three of the four are carbon atoms, and a minus on carbon costs much more. So these three drawings have small shares. The charge stays mostly on oxygen, and the ring takes a little of it.
+Four places are more than two. Why is phenol then a *weaker* acid than vinegar, by five powers of ten? The number of drawings is not what counts. In ethanoate both homes of the charge are oxygen atoms. In phenoxide three of the four are carbon atoms, and a minus on carbon costs much more. So these three drawings have small shares. The charge stays mostly on oxygen, and the ring takes a little of it. The ring also has a second way to place its three double bonds while the minus is on oxygen. That moves no charge, so we do not count it here.
 
 ::: model mod:whe-weight (Which drawing counts more) {lean="none: a rule for drawing"}
 Compare two drawings of the same molecule or ion in this order:
@@ -61,7 +61,7 @@ Compare two drawings of the same molecule or ion in this order:
 2. Then the drawing with fewer formal charges counts more.
 3. Then the drawing counts more that has its minus on the atom with the larger electronegativity, or its plus on the atom with the smaller one.
 
-Drawings that are equal in all three have equal shares.
+Two drawings have equal shares when one is the mirror image of the other, or the other one turned round. Drawings that are only equal in the three questions have shares of the same kind, and not the same share.
 :::
 
 The first line of @fig:whe-which-counts surprises many learners. A plus on oxygen looks bad, for oxygen has the larger pull. But in the other drawing carbon has only six electrons, and the first question comes before the third. We need this ion again in Chapter 4.
@@ -73,7 +73,7 @@ One pair of drawings for each of the three questions. The left one of each pair 
 ::: example ex:whe-phenol (Phenol, and a group that helps)
 *Phenol against ethanol.* The difference is $15.93 - 9.99 = 5.94$, so phenol is stronger by about $9 \times 10^5$.
 
-*One more group.* 4-Nitrophenol is a yellow indicator that turns between pH 6 and 8. It has a nitro group, $\ce{NO2}$, at the far corner of the ring, and its $\mathrm{p}K_\mathrm{a}$ is 7.16. The difference to phenol is 2.83, a factor of about 680.
+*One more group.* 4-Nitrophenol is an indicator that turns from colourless to yellow between pH 6 and 8. It has a nitro group, $\ce{NO2}$, at the far corner of the ring, and its $\mathrm{p}K_\mathrm{a}$ is 7.16. The difference to phenol is 2.83, a factor of about 680.
 
 *Is it only the pull?* Then the group should help more when it stands nearer. 3-Nitrophenol has it one corner nearer, and its value is 8.36, a factor of only 43. So distance does not explain it.
 
@@ -87,19 +87,13 @@ This pair of numbers is one of the best reasons to believe in the drawings at al
 ::: misconception mis:whe-seesaw (The charge swings from side to side)
 *"The minus is on the left oxygen, then on the right one, and so on, faster than we can see."* In a study with 180 students, most did not understand how the drawings and the real molecule belong together [@xue2020]. The word "resonance" and the sign with two heads both invite this mistake. @sec:whe-homes says what the drawings stand for.
 
-The idea has consequences that can be tested, and they fail. An ion that swings would have one long bond and one short bond at each moment. The measured picture shows two equal ones. And a swing costs time and energy, while the real ion lies *lower* than either drawing would.
+The idea has consequences that can be tested, and they fail. An ion that swings would have one long bond and one short bond at each moment. In ozone, which has two such drawings, both bonds were measured, and both are 127.8 pm long (P1, Chapter 10). And a swing costs time and energy, while the real ion lies *lower* than either drawing would.
 
 @fig:whe-seesaw shows both ideas. It is not a seesaw with a ball that rolls. It is a plank that lies level, because the load is spread over it.
 :::
 
 ::: figure fig:whe-seesaw {fig=o1-03-not-a-seesaw width=1}
 On the left the wrong idea: the charge rolls to and fro. On the right the better one: it lies on both sides at all times, and nothing moves.
-:::
-
-The two drawings are like two shadows of one thing. @fig:whe-overlay does with the pencil what the ion has done all the time. It lays the two drawings on each other and gives each line half of its strength.
-
-::: figure fig:whe-overlay {fig=o1-03-resonance-overlay width=1}
-The two drawings of ethanoate with different shares, from left to right 100 to 0, 75 to 25, 50 to 50, 25 to 75 and 0 to 100 percent. Only the one in the middle has two equal bonds, and it is the real one.
 :::
 
 ::: check chk:whe-drawings

@@ -63,7 +63,7 @@ For @exr:whe-order-five. The proton that leaves first is on oxygen or on sulfur 
 :::
 
 ::: exercise exr:whe-ammonia-and-vinegar {level=2 kind=computation}
-The vapours of vinegar and of a window cleaner with ammonia can meet over a table. Here we look at the two in water. A solution holds 0.10 mol/L of ethanoic acid and 0.10 mol/L of ammonia at the start. The ammonium ion has $\mathrm{p}K_\mathrm{a} = 9.25$.
+Ethanoic acid and ammonia meet here on paper only. At home nobody puts a cleaning product together with anything else, and this problem is no reason to do it. A solution holds 0.10 mol/L of ethanoic acid and 0.10 mol/L of ammonia at the start. The ammonium ion has $\mathrm{p}K_\mathrm{a} = 9.25$.
 
 1. Write the equation, and compute $K$.
 2. Which part of the protons goes over?
@@ -99,7 +99,7 @@ For @exr:whe-vitamin-c. The four groups O-H have the letters A to D.
 :::
 
 ::: exercise exr:whe-ethoxide-in-water {level=2 kind=computation}
-Bottles with the label "sodium ethoxide" are kept closed and dry. Suppose that 0.10 mol of the solid falls into water and makes one litre of solution.
+Bottles with the label "sodium ethoxide" are kept closed and dry. The solid burns the skin and the eyes badly [@pubchem2026], so this problem is for paper only. Suppose that one litre of a solution is made from 0.10 mol of it.
 
 1. Write the reaction of the ethoxide ion with water, and compute its constant without the concentration of water in it. Ethanol has 15.93 and water 14.00.
 2. Which part of the ethoxide is left?

@@ -12,13 +12,13 @@ V = {k: pka(name) for k, _, name in FOUR}
 assert V["B"] < V["D"] < V["B"] + 0.05 and V["D"] + 1 < V["A"] < V["C"]
 
 
-@figure("o1-03-check-order-the-chlorides", size=(FULL, 2.5), kind="structure",
+@figure("o1-03-check-order-the-chlorides", size=(FULL, 1.3), kind="structure",
         alt="Four skeletal formulas. A: chlorine on the end carbon of propanoic acid, two carbons from the acid group. B: chloroethanoic acid, chlorine on the "
             "carbon beside the acid group. C: chlorine on carbon 4 of pentanoic acid. D: chlorine on carbon 2 of propanoic acid.")
 def check_order(c):
-    page(c, FULL, 2.5)
+    page(c, FULL, 1.3)
     for k, (letter, mol, name) in enumerate(FOUR):
-        x, y = 1.2 + 6.5 * (k % 2), 5.2 - 3.0 * (k // 2)
-        d = put(c, lambda cc, p: molecules.skeletal(cc, mol, p, bond=0.85), x + 0.4, y)
-        words(c, x - 0.3, y, letter)
-        words(c, x + 1.8, d.box[1] - 0.4, name, "mutedtext")
+        x, y = (0.4, 3.75, 6.3, 10.1)[k], 1.65
+        d = put(c, lambda cc, p: molecules.skeletal(cc, mol, p, bond=0.6), x + 0.25, y)
+        words(c, x - 0.1, 2.75, letter)
+        words(c, (d.box[0] + d.box[2]) / 2, 0.35, name, "mutedtext", size="footnotesize")

@@ -21,7 +21,7 @@ One chlorine atom beside the group COOH makes the acid 78 times stronger. A seco
 
 **Your work.**
 
-1. Draw a graph. To the right goes the count of halogen atoms, 0 to 3. Up goes the $\mathrm{p}K_\mathrm{a}$, from 0 to 5, with two squares for each unit.
+1. Draw a graph. To the right goes the count of halogen atoms, 0 to 3. Up goes the $\mathrm{p}K_\mathrm{a}$, from −1 to 5, with two squares for each unit.
 2. Put in the point of ethanoic acid. All four halogens start there. Then put in the others, each halogen with its own colour, and join the points of each colour.
 3. Compute the steps. By how much does the first atom lower the value, by how much the second, by how much the third? Make a small table of steps.
 4. If each atom did the same work, the line would be straight. Lay a ruler on the first step of chlorine and extend it. Which value would the ruler give for trichloroethanoic acid?

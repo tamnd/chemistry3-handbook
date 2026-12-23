@@ -23,7 +23,7 @@ title: Solutions
 ::: answer chk:whe-drawings
 1. A, methanoate, has two: the double bond at one oxygen or at the other. B, ethenolate, has two: C=C with the minus on oxygen, and C=O with the minus on the carbon atom at the end. C, nitrate, has three: the double bond can be at each of the three oxygen atoms.
 2. Only in B. The drawing with the minus on oxygen counts more, for oxygen holds a charge better than carbon does. In A and in C the drawings differ only by a turn or a mirror, and so their shares are equal.
-3. Put the minus on that corner. Then five carbon atoms and the oxygen atom are left, and the five double bonds or pairs that you need do not fit: one atom always stays without its fourth bond. The arrows show the same. Each step moves the charge by two atoms, so it can reach the first, the third and the fifth atom from the oxygen side and never the ones between them.
+3. Put the minus on that corner. The oxygen atom and five carbon atoms are left, and they need three double bonds. One of them must be C=O. But the corner between this carbon atom and the minus has no other neighbour, so it finds no partner and stays without its fourth bond. The arrows show the same. Each step moves the charge by two atoms, so it can reach the first, the third and the fifth atom from the oxygen side and never the ones between them.
 4. Nearer to 16. The ion of cyclohexanol has its charge on one oxygen atom, as ethoxide has. The neighbour of the oxygen atom has four single bonds and cannot take a share. A ring by itself does not help. What helps in phenol is the double bonds.
 5. He says that there are two kinds of ethanoate, and that one turns into the other and back. There is one kind of ion, and it does not change.
 :::
@@ -142,7 +142,7 @@ C, D, A, E, B. The pair that the questions do not settle is C and D.
 ::: solution exr:whe-bromine-farther
 1. $4.88 - 2.89 = 1.99$ and $4.88 - 4.08 = 0.80$. $4.88 - 3.01 = 1.87$ and $4.88 - 4.07 = 0.81$.
 2. $1.99/0.80 = 2.5$ and $1.87/0.81 = 2.3$. They agree within the error: if one of the small values is off by 0.05, its quotient moves by about 0.15.
-3. First, 0.01 units are nothing, for the source allows an error of up to 0.04 for such values. Second, the numbers for chlorine and for bromine were not measured in the same work and not with the same salt in the water. A comparison across a row of the table is worse than one along a row.
+3. First, 0.01 units are nothing, for the source allows an error of up to 0.04 for such values. Second, the numbers for chlorine and for bromine were not measured in the same work and not with the same salt in the water. A comparison between two rows of the table is worse than one along a row.
 4. Divide once more by about 2.4: $0.80/2.4 = 0.33$, so $4.82 - 0.33 = 4.5$. In @fig:whe-move the bar for the same distance has 0.4, and that fits.
 :::
 
@@ -230,7 +230,7 @@ For @exr:whe-medicine. The medicine, the ion after the first step with its hydro
 :::
 
 ::: solution exr:whe-strange-molecule
-1. $\mathrm{H_b}$ is in a group COOH at the end of a chain, so propanoic acid is the nearest relative. $\mathrm{H_c}$ is in a group O-H on a ring, as in phenol. $\mathrm{H_a}$ is at the end of a triple bond, as in ethyne. $\mathrm{H_d}$ is in a group $\ce{CH2}$ of a chain, and there methane is the nearest one on the ladder.
+1. $\mathrm{H_b}$ is in a group COOH at the end of a chain, so propanoic acid is the nearest relative. $\mathrm{H_c}$ is in a group O-H on a ring, as in phenol. $\mathrm{H_a}$ is at the end of a triple bond, as in ethyne. $\mathrm{H_d}$ is in the middle of a chain. Its carbon atom touches neither the ring nor the triple bond, so the charge has no second home, and methane is the nearest one on the ladder.
 2. Hydrogencarbonate ($\mathrm{p}K_\mathrm{a}$ of its acid 6.35) takes $\mathrm{H_b}$ and leaves the others. Hydroxide (14.00) takes $\mathrm{H_c}$ too, with $K = 10^{4}$. Amide (35) takes $\mathrm{H_a}$ as well, with $K = 10^{10}$. $\mathrm{H_d}$ stays. So the particle has the charge −1, −2 and −3.
 3. The acid that hydrogencarbonate makes falls apart into water and carbon dioxide, and one sees bubbles.
 4. $K = 10^{6.35 - 9.99} = 10^{-3.64} = 2.3 \times 10^{-4}$. This is the phenol of @sec:whe-soda. With a large excess of hydrogencarbonate a small share of the second proton can go over, too.
@@ -287,7 +287,7 @@ The share of ions is $10^{\mathrm{pH} - \mathrm{p}K_\mathrm{a}}$. One mole is $6
 1. The sea has $1.3 \times 10^{21} \times 6.0 \times 10^{23} = 8 \times 10^{44}$ molecules of methane. The share of ions is $10^{7 - 60} = 10^{-53}$. The product is $8 \times 10^{-9}$. You would need about a hundred million such seas to find one ion at a given moment.
 2. Nobody can measure a thing that is not there. The number was never measured in water. It is a value that one would *expect* for water, reckoned from other data.
 3. Take a base from the acid with 35 and give it the acid with 40 in a liquid that has no proton to give at this price. If you can see how the proton is shared between the two, you have the difference of the two numbers. Then compare 40 with 45, and so on up to methane. Each comparison works only if the two are close, for otherwise one side is too small to see. The errors add up along the way. And the ladder belongs to its own liquid. The step to water at its foot is one more source of error. One can also go through the gas, with energies of bonds and of ions.
-4. Ammonia has 35, and 55 or 65 are both much higher. So the order of @fig:whe-ch-ladder stays. All sentences with a count of powers of ten, such as "67 powers of ten between methane and hydrogen chloride", would change by five.
+4. Ammonia has 35, and 55 or 65 are both much higher. So the order of the three acids in @sec:whe-orbital stays. All sentences with a count of powers of ten, such as "67 powers of ten between methane and hydrogen chloride", would change by five.
 :::
 
 ::: hint exr:whe-two-corners

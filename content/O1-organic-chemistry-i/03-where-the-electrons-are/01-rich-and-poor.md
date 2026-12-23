@@ -24,7 +24,7 @@ Notice what the definition does not say. It does not say that an atom *has* so a
 Eight molecules in one scale of colours. Red with a minus sign is rich, blue with a plus sign is poor. The charges on the atoms are calculated with quantum chemistry (B3LYP/def2-TZVPD with the program PySCF) and fitted to the field of the molecule. Nobody measured these colours.
 :::
 
-Take your time with this picture. Methane and ethene are pale nearly everywhere. Water, methanol, ammonia and propan-2-one have a strong red side, and it is always the side of oxygen or nitrogen. In chloromethane the red is weaker, and it is spread over a large atom. The darkest blue sits on the hydrogens that are bound to oxygen. Most hydrogens on carbon are much paler, but the two of ethyne are not, and @sec:whe-orbital comes back to them.
+Take your time with this picture. Methane and ethene are pale nearly everywhere. Water, methanol, ammonia and propan-2-one have a strong red side, and it is always the side of oxygen or nitrogen. In chloromethane the red is weaker, and it is spread over a large atom. The hydrogens on oxygen are blue. Hydrogens on carbon are white in methane and pale in ethene, and bluer where a greedy atom pulls at their carbon, as in chloromethane. The two of ethyne are blue as well, and @sec:whe-orbital comes back to them.
 
 Can a map be wrong? It rests on a calculation, and a different method would give somewhat different numbers. There is a check. A molecule with a rich end and a poor end turns in an electric field, and its dipole moment can be measured. For water, ammonia, methanol and chloromethane the calculated moment lies within a tenth of a debye of the measured one [@nelson1967]. So trust the large differences on the map, and do not build on the small ones.
 
@@ -57,7 +57,7 @@ This pale field is important for the rest of the volume. A whole family of react
 
 ## Turn the molecule {#sec:whe-turn}
 
-A drawing on paper has one side, and a molecule has many. @fig:whe-turn shows three molecules from two sides each. Look at chloromethane from the end of carbon, on the side that is turned away from chlorine. There is a round blue field, with the three hydrogens round it. Remember this place. In Chapter 8 a negative ion comes in there, and nowhere else.
+A drawing on paper has one side, and a molecule has many. @fig:whe-turn shows three molecules from two sides each. Look at chloromethane from the end of carbon, on the side that is turned away from chlorine. The whole end is blue, and a little darker at the three hydrogens. Remember the middle of it. In Chapter 8 a negative ion comes in there, and nowhere else.
 
 ::: figure fig:whe-turn {fig=o1-03-rich-and-poor-turn width=1}
 Chloromethane, methanol and ethene, each from two sides. A rich place on one side says nothing about the other side. The charges come from the same calculation as before.

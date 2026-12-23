@@ -6,7 +6,7 @@ So far each acid stood in water and had its own number. In this book most proton
 
 ## Downhill {#sec:whe-downhill}
 
-Think of a ladder with the strongest acids at the top. Each rung is a place for a proton: a base with the proton on it is the acid of that rung. A proton on a high rung is held badly. Give it an empty rung further down, and it goes there. In @fig:whe-downhill the rungs are drawn to scale. One unit of $\mathrm{p}K_\mathrm{a}$ is a step of 5.7 kJ/mol, as in @sec:whe-homes.
+Think of a ladder with the strongest acids at the top, the other way round than the ladder of the halogens. Each rung is a place for a proton: a base with the proton on it is the acid of that rung. A proton on a high rung is held badly. Give it an empty rung further down, and it goes there. In @fig:whe-downhill the rungs are drawn to scale. One unit of $\mathrm{p}K_\mathrm{a}$ is a step of 5.7 kJ/mol, as in @sec:whe-worth.
 
 ::: figure fig:whe-downhill {fig=o1-03-downhill-for-a-proton width=1}
 Places for a proton, with the height to scale. On the left the acid that has it, on the right the base without it. The solid arrow goes down, from ethanoic acid to the hydrogencarbonate ion. The dashed arrow would have to go up, from phenol to the same ion.
@@ -27,7 +27,7 @@ $$ K = 10^{\,\mathrm{p}K_\mathrm{a}(\text{new acid}) \,-\, \mathrm{p}K_\mathrm{a
 
 If the new acid has the higher number, $K$ is larger than one. A quick test for the sign: a good transfer *ends* at the high number. The base may be neutral, as ammonia is, and nothing in the derivation changes.
 
-What does $K$ mean in a glass? Suppose that you start with equal amounts of the acid and of the base, and that a part $x$ of the protons goes over. Then $K = x^2/(1 - x)^2$, and @fig:whe-which-way shows $x$ for each difference.
+What does $K$ mean in a glass? Suppose that you start with equal amounts of the acid and of the base, that a part $x$ of the protons goes over, and that the liquid takes no part. Then $K = x^2/(1 - x)^2$, and @fig:whe-which-way shows $x$ for each difference.
 
 ::: figure fig:whe-which-way {fig=o1-03-proton-goes-which-way width=1}
 How many of the protons go over, when an acid and a base start in equal amounts. Below the axis is the difference of the two numbers, new acid minus old acid. The points are the reactions of this section and ammonia with ethanoic acid.
@@ -62,9 +62,9 @@ The gas does one thing more. It leaves, and so the reaction cannot go back. A ba
 ::: example ex:whe-pull-the-alkyne-proton (Which base can take a proton from ethyne?)
 *Given.* Ethyne has 25. The ion that it leaves, $\ce{HC#C-}$, can make a new bond between two carbon atoms, and so chemists want it. At hand are hydroxide, whose acid is water with 14.00, and the amide ion $\ce{NH2-}$, whose acid is ammonia with 35.
 
-*Hydroxide.* $K = 10^{14 - 25} = 10^{-11}$. From equal amounts three protons in a million go over. That is as good as nothing.
+*Hydroxide.* $K = 10^{14 - 25} = 10^{-11}$. Here the new acid is water, the liquid itself, and the number 14.00 leaves it out of the constant: $K = [\ce{HC#C-}]/([\ce{HC#CH}][\ce{OH-}])$. With 1 mol of each in a litre, one proton in a hundred thousand million goes over. That is as good as nothing.
 
-*Amide.* $K = 10^{35 - 25} = 10^{10}$. From equal amounts all but one in a hundred thousand go over.
+*Amide.* $K = 10^{35 - 25} = 10^{10}$. In a liquid that takes no part, all but one in a hundred thousand go over.
 
 *How sure is this?* The values 25 and 35 are not measured in water, and they can be wrong by a unit or more. The answer is safe all the same, for ten units are left.
 :::
@@ -75,11 +75,9 @@ The gas does one thing more. It leaves, and so the reaction cannot go back. A ba
 Which base takes the proton of ethyne? Each base stands with the value of its acid. The bases whose acids have a higher number than ethyne can do it. The powers of ten are the constants of @eq:whe-k.
 :::
 
-The amide ion makes a good test of the last section, too. Nitrogen holds a charge better than carbon does, as a rule. Here the pair of nitrogen gives way, because the pair of ethyne has half an s orbital.
-
 ## The liquid sets the limits {#sec:whe-solvent}
 
-Why did nobody ask for the amide ion *in water*? Because it would not live there. Water is an acid with the number 14.00. For amide and water the constant is $10^{35 - 14} = 10^{21}$, so each amide ion takes a proton from the nearest water molecule and leaves a hydroxide ion. It is the same at the other end. An acid far stronger than $\ce{H3O+}$, such as hydrogen chloride, gives its proton to water and is gone. What is left is $\ce{H3O+}$. @fig:whe-solvent shows both ends.
+Why did nobody ask for the amide ion *in water*? Because it would not live there. Water is an acid with the number 14.00. For amide and water the constant is $10^{35 - 14} = 10^{21}$, so each amide ion takes a proton from the nearest water molecule and leaves a hydroxide ion. Sodium amide burns the skin, and with water it gives off a gas that catches fire [@pubchem2026]. Only trained people work with it, in a laboratory. It is the same at the other end. An acid far stronger than $\ce{H3O+}$, such as hydrogen chloride, gives its proton to water and is gone. What is left is $\ce{H3O+}$. @fig:whe-solvent shows both ends.
 
 ::: figure fig:whe-solvent {fig=o1-03-solvent-sets-the-limit width=1}
 Water sets the limits. No acid that is much stronger than $\ce{H3O+}$ stays whole in water, and no base that is much stronger than $\ce{OH-}$ stays as it is.
@@ -93,11 +91,7 @@ Some books print 14.00 for water, and others print 15.7. The second number is in
 - In a solution water is not one of the dissolved substances, and its amount hardly changes. So it is left out of the constant: $K_\mathrm{a} = [\ce{H3O+}][\ce{OH-}] = 10^{-14.00}$. Then $\ce{H3O+}$ has the number 0.
 - You can also treat water as one more dissolved acid, with 55.3 mol in each litre, and divide by that: $10^{-14.00}/55.3 = 10^{-15.74}$. Then $\ce{H3O+}$ has −1.74.
 
-@fig:whe-two-values puts the two side by side. This book uses 14.00 and 0. Do not take one number from each row: a mixture is wrong by a factor of 55.
-:::
-
-::: figure fig:whe-two-values {fig=o1-03-two-values-for-water width=1}
-Two ways to count water. All other acids keep their numbers. In the first way water does not stand in the constant of a reaction, in the second it does. Both ways give the same mixture in the glass.
+All other acids keep their numbers, and both ways give the same mixture in the glass. This book uses 14.00 and 0. Do not take one number from each row: a mixture is wrong by a factor of 55.
 :::
 
 ## What the two numbers do not say {#sec:whe-not-said}

@@ -3,10 +3,10 @@ title: Where the Electrons Are
 ---
 
 ::: figure fig:whe-opening {fig=o1-03-opening-two-strips width=1}
-Two strips of indicator paper, one after a drop of vinegar and one after a drop of brandy. This is a drawing and not a photograph.
+Two strips of indicator paper, one after a drop of vinegar and one after a drop of ethanol in water. This is a drawing and not a photograph.
 :::
 
-Vinegar and brandy can start from the same apples. When cider stands open to the air for some weeks, bacteria turn its ethanol into ethanoic acid (acetic acid). The two molecules are close relatives. Both have two carbon atoms, and both have a group O-H at one end. A drop of brandy leaves a strip of indicator paper as it was. A drop of vinegar turns it red at once.
+Vinegar begins as an alcohol. When cider stands open to the air for some weeks, bacteria turn its ethanol into ethanoic acid (acetic acid). The two molecules are close relatives. Both have two carbon atoms, and both have a group O-H at one end. A drop of ethanol in water leaves a strip of indicator paper as it was. A drop of vinegar turns it red at once.
 
 The red colour comes from protons that left their molecules. They left from the group O-H, for the hydrogens on carbon stay where they are in both substances. So the same two letters stand at the end of both molecules, and one of them lets its hydrogen go and the other holds it. How large is the difference? In water at 25 °C, ethanoic acid is more than a hundred thousand million times stronger than ethanol.
 

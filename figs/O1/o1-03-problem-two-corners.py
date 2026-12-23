@@ -5,7 +5,7 @@ from _o1_03 import page, pka, table_of, words
 from chb.figlib import figure
 from chb.figlib import physics as ph
 
-W, H = 4.3, 3.6
+W, H = 4.3, 2.82
 V = {r["acid"]: float(r["pKa"]) for r in table_of("data/O1/acids-o1/extract/problems.csv")}
 V |= {f"{n}-nitrophenol": pka(f"{n}-nitrophenol") for n in (3, 4)}
 GROUPS = {"methyl": r"$\mathrm{CH_3}$", "methoxy": r"$\mathrm{OCH_3}$", "chloro": "Cl", "bromo": "Br", "cyano": "CN", "nitro": r"$\mathrm{NO_2}$"}
@@ -20,10 +20,10 @@ assert [round(a - b, 2) for a, b in POINT.values()] == [-0.17, -0.56, -0.30, -0.
             "near 8.35 and 7.15, below it. A hollow point on the line at 9.99 is phenol.")
 def corners(c):
     page(c, W, H)
-    f = ph.Frame(c, (8, 10.5), (7, 10.5), box=(1.1, 1.2, 10.4, 8.3))
+    f = ph.Frame(c, (8, 10.5), (7, 10.5), box=(1.1, 1.2, 10.4, 6.3))
     f.axes(x="", y="", xticks=[8, 8.5, 9, 9.5, 10, 10.5], yticks=[7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5])
     c.path([f(8, 8), f(10.5, 10.5)], color="muted", width=1.0, dash="dashed")
-    words(c, 0.4, 8.75, r"$\mathrm{p}K_\mathrm{a}$, group at place 4", "ink", "right")
+    words(c, 0.4, 6.75, r"$\mathrm{p}K_\mathrm{a}$, group at place 4", "ink", "right")
     words(c, 5.75, 0.35, r"$\mathrm{p}K_\mathrm{a}$, group at place 3", "ink")
     for t, p in POINT.items():
         q = f(*p)

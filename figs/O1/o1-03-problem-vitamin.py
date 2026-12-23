@@ -5,7 +5,7 @@ from _o1_03 import RIGHT, molecules, page, put
 
 from chb.figlib import figure
 
-W, H = 3.6, 2.2
+W, H = 3.6, 1.9
 MOL = molecules.structure("structures/ascorbic-acid.yaml")
 GROUP = {"A": 12, "B": 11, "C": 9, "D": 10}
 assert all(MOL.atoms[n - 1].symbol == "O" and MOL.atoms[n - 1].h == 1 for n in GROUP.values())
@@ -16,7 +16,7 @@ assert all(MOL.atoms[n - 1].symbol == "O" and MOL.atoms[n - 1].h == 1 for n in G
             "the end of the side chain, B on its middle carbon atom, C on the end of the double bond beside C=O, and D on the other end of the double bond.")
 def vitamin(c):
     page(c, W, H)
-    d = put(c, lambda cc, p: molecules.skeletal(cc, MOL, p, bond=1.0), 1.7, 2.8)
+    d = put(c, lambda cc, p: molecules.skeletal(cc, MOL, p, bond=0.8), 1.7, 2.4)
     for letter, n in GROUP.items():
         a, b = d.atom(n), d.atom(MOL.neighbours(n)[0])
         u = (a - b) / np.linalg.norm(a - b)

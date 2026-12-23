@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure o1-03-rich-and-poor-turn from figs/O1/o1-03-rich-and-poor-turn.py, function turned; fig:whe-turn -->
-<metadata id="m3-figure">{"name": "o1-03-rich-and-poor-turn", "source": "figs/O1/o1-03-rich-and-poor-turn.py", "function": "turned", "labels": ["fig:whe-turn"], "sha256": "e30b62b180eac5cef45779aea6f4e74e41986b8b8128ee63a609811c909e82c6", "kind": "structure", "alt": "Charge maps of three molecules from two sides. Chloromethane from the side is pale red round chlorine and blue at the other end, and at the carbon end one sees a round blue field with three hydrogens. Methanol from the side has a red place at oxygen and a blue one at its hydrogen, and at the carbon end it is pale blue. Ethene from above has a pale red middle, and at its edge it has pale blue fields at the hydrogens."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-rich-and-poor-turn", "source": "figs/O1/o1-03-rich-and-poor-turn.py", "function": "turned", "labels": ["fig:whe-turn"], "sha256": "8a5fc6f49c88cad582fffe38e68110fb15d8f7c626400fa68a5947c30a5d6f13", "kind": "structure", "alt": "Charge maps of three molecules from two sides. Chloromethane from the side is pale red round chlorine and blue at the other end, and at the carbon end one sees a round blue field with three hydrogens. Methanol from the side has a red place at oxygen and a blue one at its hydrogen, and at the carbon end it is pale blue. Ethene from above has a pale red middle, and at its edge it has pale blue fields at the hydrogens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
