@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure s1-02-problem-odd-one-out from figs/S1/s1-02-problem-odd-one-out.py, function odd_one_out; fig:mat-problem-odd-one-out -->
-<metadata id="m3-figure">{"name": "s1-02-problem-odd-one-out", "source": "figs/S1/s1-02-problem-odd-one-out.py", "function": "odd_one_out", "labels": ["fig:mat-problem-odd-one-out"], "sha256": "3a5f07fb74e24f8510675406d40add7eab93a5c835070cdce6947befb2e7cad8", "kind": "drawing", "alt": "Three rows with four things in each. First row: a table, a door and a chair with brown lines, and a grey pan that shines. Second row: a pillow, a shirt and a towel with a weave, and a white sheet with ruled lines. Third row: a jar, a drinking glass and a cup that are clear, and a cream plate with a blue ring."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-problem-odd-one-out", "source": "figs/S1/s1-02-problem-odd-one-out.py", "function": "odd_one_out", "labels": ["fig:mat-problem-odd-one-out"], "sha256": "2f7ad2b5bd94b23c49e14b534e8a4561f441c7b22f4283346a5bb5fee381aacc", "kind": "drawing", "alt": "Three rows with four things in each. First row: a table, a door and a chair with brown lines, and a grey pan that shines. Second row: a pillow, a shirt and a towel with a weave, and a white sheet with ruled lines. Third row: a jar, a drinking glass and a cup that are clear, and a cream plate with a blue ring."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 1.99 2.15 L 371.06 2.15 L 371.06 99 L 1.99 99 Z M 1.99 2.15 "/>

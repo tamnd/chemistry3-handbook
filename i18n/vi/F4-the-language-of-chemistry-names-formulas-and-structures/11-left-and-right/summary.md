@@ -30,7 +30,7 @@ Bốn câu hỏi đưa bạn từ hình vẽ đến chữ cái. Ví dụ là L-c
 | (+), (−) | một phép đo | cả chất, trong một dung môi và ở một nhiệt độ | phải vẽ chất ấy thế nào |
 | D, L | so sánh với glyceraldehyde | đường, amino acid và các chất họ hàng của chúng | tay của các tâm khác |
 | α, β | so sánh hai nhóm trên một vòng | dạng vòng của một loại đường | D hay L |
-| nét lượn sóng | người vẽ muốn nói thật | một tâm hoặc một liên kết đôi | đó là dạng nào trong hai dạng |
+| nét lượn sóng | người vẽ nói thẳng là mình chưa biết | một tâm hoặc một liên kết đôi | đó là dạng nào trong hai dạng |
 
 Hai quy tắc đầu là do người ta thoả thuận với nhau. Người ta đã có thể xếp hạng theo một tính chất khác, và đã có thể lấy chữ cái kia. Số dạng và dạng meso thì khác: chúng suy ra từ hình học của bốn góc bằng nhau, dù ta đặt tên thế nào.
 

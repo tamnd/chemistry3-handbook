@@ -9,15 +9,15 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 940 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,575 |
-| undergraduate | 48 | 21,284 |
+| undergraduate | 48 | 21,278 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 100,509 |
+| total | 248 | 100,503 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | [S School chemistry](S-school.md) | 25 | 6,905 |
-| [F Foundations and methods](F-foundations.md) | 16 | 6,764 |
+| [F Foundations and methods](F-foundations.md) | 16 | 6,758 |
 | [P Physical chemistry](P-physical.md) | 26 | 10,850 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,760 |
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 7,560 |
@@ -88,13 +88,13 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 
 ## Undergraduate
 
-### Year 1 (8 volumes, 3,924 pages)
+### Year 1 (8 volumes, 3,918 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
 | [F1](F-foundations.md#f1-mathematics-for-chemists) | Mathematics for Chemists | S17 | N1, A1 |  | 604 |
 | [F2](F-foundations.md#f2-laboratory-practice-and-safety) | Laboratory Practice and Safety | S23 |  |  | 576 |
-| [F3](F-foundations.md#f3-measurement-and-statistics-for-chemists) | Measurement and Statistics for Chemists | S23 | P1 | F2 | 704 |
+| [F3](F-foundations.md#f3-measurement-and-statistics-for-chemists) | Measurement and Statistics for Chemists | S23 | P1 | F2 | 698 |
 | [F4](F-foundations.md#f4-the-language-of-chemistry-names-formulas-and-structures) | The Language of Chemistry: Names, Formulas and Structures | S21 |  |  | 300 |
 | [P1](P-physical.md#p1-general-chemistry-the-structure-of-matter) | General Chemistry: The Structure of Matter | S18 |  |  | 460 |
 | [P2](P-physical.md#p2-general-chemistry-reactions-and-energy) | General Chemistry: Reactions and Energy | P1 | N1 |  | 460 |

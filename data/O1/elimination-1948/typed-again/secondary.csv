@@ -1,0 +1,9 @@
+page,base,base_mol_per_L,solvent,celsius,bromide,k2_1e5,alkene_percent,k_sn2_1e5,k_e2_1e5,branch_1_1e5,branch_2_1e5
+2061,KOH,4,ethanol,80.0,2-bromopropane,162,87.1,21,141,70,70
+2061,KOH,4,ethanol,80.0,2-bromobutane,209,91.4,18,191,156,35
+2061,KOH,4,ethanol,80.0,2-bromopentane,166,90.4,16,150,106,44
+2061,KOH,4,ethanol,80.0,3-bromopentane,211,96.8,7,204,102,102
+2061,NaOEt,1,ethanol,25.0,2-bromopropane,0.295,80.3,0.058,0.237,0.118,0.118
+2061,NaOEt,1,ethanol,25.0,2-bromobutane,0.422,82.2,0.075,0.347,0.282,0.065
+2061,NaOEt,1,ethanol,25.0,2-bromopentane,0.343,80.7,0.067,0.276,0.196,0.080
+2061,NaOEt,1,ethanol,25.0,3-bromopentane,0.455,88.1,0.054,0.401,0.200,0.200
