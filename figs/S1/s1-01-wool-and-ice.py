@@ -1,7 +1,7 @@
 """S1, Chapter 1, fig:cho-wool-and-ice. The wool pot drips, and the ice pot gets smaller."""
 
-from _s1 import WATER_EDGE, Art, drop, page, pot, puddle, shadow, strip
-from _s1_01 import TEA, TEA_EDGE, look_on, pour
+from _s1 import Art, drop, page, pot, puddle, shadow, strip
+from _s1_01 import TEA, TEA_EDGE, THIN_TEA, look_on, pour
 
 from chb.figlib import FULL, figure
 
@@ -11,7 +11,7 @@ H = 1.7                                                     # the height of one 
 
 @figure("s1-01-wool-and-ice", size=(FULL, 2 * H), kind="story",
         alt="Four pictures. One: hot tea runs into the pink wool pot. Two: tea drips out of the wool on all sides and makes a puddle. Three: hot tea runs into the clear ice pot. "
-            "Four: the ice pot is much smaller and stands in a puddle. Teddy is sad.")
+            "Four: the ice pot is much smaller and stands in a light brown puddle of tea and water. Teddy is sad.")
 def wool_and_ice(c):
     page(c, FULL, 2 * H)
 
@@ -33,5 +33,5 @@ def wool_and_ice(c):
                 for q in ((-1.35, 0.55), (-0.9, 0.95), (-0.35, 0.45), (0.2, 0.85), (0.7, 0.4), (1.25, 0.8), (1.0, 1.35), (-0.3, 1.45)):
                     drop(a, q, 0.15, TEA, TEA_EDGE)
             else:
-                puddle(a, 2.6, "#C5DDE0", WATER_EDGE, y=0.0)
+                puddle(a, 2.6, THIN_TEA, TEA_EDGE, y=0.0)
                 pot(a.sub((0, 0.03), 0.55), m)

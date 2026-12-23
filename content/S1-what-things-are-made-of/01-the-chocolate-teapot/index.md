@@ -12,7 +12,7 @@ Grandfather brings the hot tea. What will go wrong?
 
 ## Your guess
 
-Which of the four pots lasts longest? Point to it.
+Which pot holds the tea longest? Point to it.
 
 ## Goals
 

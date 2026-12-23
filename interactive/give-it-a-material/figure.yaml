@@ -28,8 +28,8 @@ say:
     en: "Pottery. It stays hard and holds the tea. This is a good pot."
     vi: "Sứ. Nó vẫn cứng và giữ được trà. Đây là một cái ấm tốt."
   metal:
-    en: "Metal. It stays hard and holds the tea. This is a good pot."
-    vi: "Kim loại. Nó vẫn cứng và giữ được trà. Đây là một cái ấm tốt."
+    en: "Metal, with a cool handle of wood. It stays hard and holds the tea. This is a good pot."
+    vi: "Kim loại, có tay cầm bằng gỗ không bị nóng. Nó vẫn cứng và giữ được trà. Đây là một cái ấm tốt."
 checks:
   - in: {material: 1}
     out: {good: 0, say: chocolate}

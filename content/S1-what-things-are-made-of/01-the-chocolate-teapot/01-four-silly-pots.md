@@ -24,15 +24,17 @@ Two pots are left. What will the wool do? What will the ice do?
 The pot of wool, and the pot of ice.
 :::
 
-Wool is full of little holes. The tea drips out on all sides. The ice gets smaller and smaller, and the tea gets cold.
+Wool is full of little holes. The tea drips out on all sides. The ice gets smaller and smaller.
 
-The ice pot lasts longest. But now the tea is cold.
+The ice pot holds the tea longest. But now the tea is cold.
+
+"We do this only in a story," says Mai. "Hot tea burns."
 
 ::: note {for=parents}
 Ask: What do you think happens next? Do not say: That is silly. This is a story and not a thing to try, because hot tea burns.
 :::
 
 ::: check chk:four-silly-pots
-1. Which pot goes soft?
+1. Which pot sinks down?
 2. Which pot gets smaller?
 :::

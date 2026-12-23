@@ -6,4 +6,4 @@ title: Summary
 - A material is what a thing is made of.
 - One thing can be made of many materials.
 - One material can become many things.
-- A good material can do the job.
+- Wool is good for a sock and bad for a pot.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure s1-01-lab-two-spoons from figs/S1/s1-01-lab-two-spoons.py, function lab_two_spoons; fig:cho-two-spoons -->
-<metadata id="m3-figure">{"name": "s1-01-lab-two-spoons", "source": "figs/S1/s1-01-lab-two-spoons.py", "function": "lab_two_spoons", "labels": ["fig:cho-two-spoons"], "sha256": "36ac7c7b910ddd8f047b076a62f16fc73b8f5f40339139e41ba6e035ad7b6179", "kind": "drawing", "alt": "A sheet to fill in with two rows. At the left of the first row is the paper spoon, and at the left of the second row is the wooden spoon. Beside each is a long empty box for marks."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-lab-two-spoons", "source": "figs/S1/s1-01-lab-two-spoons.py", "function": "lab_two_spoons", "labels": ["fig:cho-two-spoons"], "sha256": "a72e47f77e62e5de0225578fc4d9fc9d8b88dbdd8294f1521c912d72f34c7ea3", "kind": "drawing", "alt": "A sheet to fill in with two rows. At the left of the first row is the paper spoon, and at the left of the second row is the wooden spoon. Beside each is a long empty box for marks."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.78 1.98 L 129 1.98 L 129 80 L 2.78 80 Z M 2.78 1.98 "/>

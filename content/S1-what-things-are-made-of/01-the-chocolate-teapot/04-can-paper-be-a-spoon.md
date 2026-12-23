@@ -27,7 +27,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 1. The grown-up pours cold water into one bowl.
 2. Fold the paper the long way.
 3. Fold one end up and pinch it. This is your spoon.
-4. Carry water from bowl to bowl.
+4. Carry water from bowl to bowl. Wipe up each drop on the floor at once.
 
 ::: figure fig:cho-paper-spoon-steps {fig=s1-01-lab-paper-spoon-steps width=1}
 Steps 1 to 4. A grown-up is with you all the time.

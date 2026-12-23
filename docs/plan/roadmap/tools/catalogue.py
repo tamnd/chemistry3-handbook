@@ -13,7 +13,7 @@ SHELVES = {
  "T": "Technology, catalysis, energy and industry", "X": "Frontiers",
 }
 DATA = """
-S1|What Things Are Made Of|elementary|1,2|130||||
+S1|What Things Are Made Of|elementary|1,2|200||||
 S2|Water, Ice and Steam|elementary|1,2|130||||
 S3|Mixing and Separating|elementary|2,3|140|S1,S2|||
 S4|Cooking, Rusting and Burning|elementary|3,4|150|S3|||

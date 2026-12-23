@@ -1,8 +1,8 @@
 """Shared by the strips of Chapter 1 of S1: hot tea from the steel pot of the grandfather, and Teddy, who looks on."""
 
-from _s1 import INK, PEOPLE, TEA, WATER_EDGE, dense, drop, oval, pot, puddle, shadow, soft, steam, teddy, tube
+from _s1 import INK, PEOPLE, TEA, dense, drop, oval, pot, puddle, shadow, soft, steam, teddy, tube
 
-TEA_EDGE = "#8A5216"
+TEA_EDGE, THIN_TEA = "#8A5216", "#DDB57E"
 TOP = 1.75                                                  # the back edge of the table in a strip of this chapter
 
 
@@ -36,7 +36,7 @@ def after_tea(a, material):
         for q in ((-1.35, 0.55), (-0.9, 0.95), (-0.35, 0.45), (0.2, 0.85), (0.7, 0.4), (1.25, 0.8), (1.0, 1.35), (-0.3, 1.45)):
             drop(a, q, 0.15, TEA, TEA_EDGE)
     elif material == "ice":
-        puddle(a, 2.4, "#C5DDE0", WATER_EDGE)
+        puddle(a, 2.4, THIN_TEA, TEA_EDGE)                 # tea and melted ice
         pot(a.sub((0, 0.03), 0.55), material)
     else:
         shadow(a, 1.9, 0.03)
@@ -55,4 +55,4 @@ def paper_spoon(a, k=0.0, seed=1):
             b.shape(oval((x, 0.35), 0.24, 0.17), "#C7B79A", None, opacity=0.7)
 
 
-__all__ = ["TEA", "TEA_EDGE", "TOP", "after_tea", "look_on", "paper_spoon", "pour"]
+__all__ = ["TEA", "TEA_EDGE", "THIN_TEA", "TOP", "after_tea", "look_on", "paper_spoon", "pour"]

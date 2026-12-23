@@ -30,12 +30,17 @@ chbFigure("give-it-a-material", (function () {
       }
       out.push('<rect x="1" y="1" width="' + (W - 2) + '" height="' + (H - 2) + '" rx="12" fill="#FFF6E3" stroke="#C9B99C"/>');
       if (k < 3) oval(k === 1 ? 236 : 210, Y + 2, 135, 14, TEA, EDGE);
-      else if (k === 3) oval(210, Y + 2, 130, 13, "#C5DDE0", "#4A9CC7");
+      else if (k === 3) oval(210, Y + 2, 130, 13, "#DDB57E", EDGE);
       else oval(210, Y + 1, 100, 8, "#E3D6BC", "none");
       if (k < 3) out.push('<defs><pattern id="giam-' + k + '" width="' + SIZE[k] + '" height="' + SIZE[k] + '" patternUnits="userSpaceOnUse">' + MARK[k] + "</pattern></defs>");
       if (k === 3) out.push('<g transform="translate(210 170) scale(0.55) translate(-210 -172)">');
-      (k === 0 ? FLAT : k === 1 ? WET : NEW).split("|").forEach(function (d) {
-        path(d, FILL[k], LINE[k], 2.4);
+      (k === 0 ? FLAT : k === 1 ? WET : NEW).split("|").forEach(function (d, i) {
+        // the metal pot has a handle of wood, because a handle must stay cool
+        if (k === 5 && i === 0) {
+          path(d, "#DDAE74", "#7A4B22", 2.4);
+          out.push('<path d="M147 82L128 81L108 82L97 92L93 107L96 124L106 137L122 145L142 145" fill="none" stroke="#B57F45" stroke-width="1.6"/>');
+        }
+        else path(d, FILL[k], LINE[k], 2.4);
         if (k < 3) path(d, "url(#giam-" + k + ")", LINE[k], 2.4);
       });
       if (k === 1) {

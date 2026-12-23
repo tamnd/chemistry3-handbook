@@ -6,6 +6,7 @@ from _s1_01 import paper_spoon
 from chb.figlib import FULL, figure
 
 COLOURS = "real"
+LEVEL = {1: (0.8, 0.0), 4: (0.75, 0.1), 6: (0.5, 0.45)}      # the water in the two bowls, which wanders from the first to the second
 H = 1.76                                                    # the height of one row in inches
 
 
@@ -21,7 +22,7 @@ def room(c, b, step):
     towel(Art(c, ((x + 2.0 + b[2] - 1.72) / 2, y + 1.36)), 1.25, y=0.0, h=0.13)
     q = (x + 2.0 + b[2] - 1.72) / 2
     for k in (0, 1):
-        bowl(Art(c, (q - 0.62 + 1.24 * k, y + 1.36), 0.45), water=k == 0 or step != 1)
+        bowl(Art(c, (q - 0.62 + 1.24 * k, y + 1.36), 0.45), level=LEVEL[step][k])
     if step == 1:
         j = Art(c, (q + 0.67, y + 2.05), 0.4, turn=62, flip=True)
         Art(c).shape(tube([(q - 0.22, y + 2.16), (q - 0.42, y + 2.05), (q - 0.5, y + 1.8)], 0.13, 0.1), WATER, WATER_EDGE, 0.8)
@@ -36,9 +37,10 @@ def room(c, b, step):
 
 
 @figure("s1-01-lab-paper-spoon-steps", size=(FULL, 2 * H), kind="story",
-        alt="Four pictures. One: the grandfather pours cold water from a jug into the first of two yellow bowls, which stand side by side on a towel on the table. Mai stands "
+        alt="Four pictures. One: the grandfather pours cold water from a jug into the first of two yellow bowls, which stand side by side on a towel on the table. The second bowl is empty. Mai stands "
             "beside the table with both feet on the floor. Two: a sheet of paper is folded in half the long way. Three: one end of the folded paper is turned up, and it looks "
-            "like a long scoop. Four: Mai carries water from bowl to bowl with the paper spoon, and the grandfather stands beside her.")
+            "like a long scoop. Four: Mai carries water from bowl to bowl with the paper spoon. The first bowl is nearly "
+            "full, and the second has a little water. The grandfather stands beside her.")
 def steps(c):
     page(c, FULL, 2 * H)
     boxes = strip(c, 2, FULL, H, y0=2.54 * H) + strip(c, 2, FULL, H, first=3)
@@ -61,7 +63,7 @@ def steps(c):
 
 
 @figure("s1-01-lab-paper-spoon-steps-2", size=(FULL, H), kind="story",
-        alt="Two pictures. Five: a hand draws a mark on a sheet beside a small paper spoon, one mark for each trip. Six: Mai carries water with a large wooden spoon, and the "
+        alt="Two pictures. Five: a hand draws a mark on a sheet beside a small paper spoon, one mark for each trip. Six: Mai carries water with a large wooden spoon. Both bowls are half full now. The "
             "grandfather stands beside her.")
 def steps_2(c):
     page(c, FULL, H)

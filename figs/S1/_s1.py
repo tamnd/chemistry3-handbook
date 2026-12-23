@@ -246,8 +246,9 @@ BODY = [(-1.05, 0.05), (0.0, -0.02), (1.05, 0.05), (1.5, 0.75), (1.45, 1.5), (0.
 
 
 def pot(a, material, lid=True, hole=False, spots=()):
-    """A teapot, 2.6 units high and 4.6 wide, on the line y = 0. The spout is on the right."""
-    a.made(tube([(-1.2, 1.72), (-2.05, 1.75), (-2.25, 1.05), (-1.75, 0.55), (-1.3, 0.55)], 0.3), material)
+    """A teapot, 2.6 units high and 4.6 wide, on the line y = 0. The spout is on the right. A metal
+    pot has a handle of wood, because a handle must stay cool."""
+    a.made(tube([(-1.2, 1.72), (-2.05, 1.75), (-2.25, 1.05), (-1.75, 0.55), (-1.3, 0.55)], 0.3), "wood" if material == "metal" else material)
     a.made(np.array([*spline([(1.1, 0.45), (1.65, 0.7), (1.95, 1.3), (2.3, 1.95)], closed=False),
                      *spline([(2.0, 2.1), (1.65, 1.65), (1.4, 1.45), (1.05, 1.4)], closed=False)]), material, seed=2)
     a.made(spline(BODY), material)
@@ -297,13 +298,20 @@ def shadow(a, w, y=0.0):
     a.shape(oval((0, y), w, 0.1 * w), "#000000", None, opacity=0.13)
 
 
-def bowl(a, water=None, fill="#F7D774", line="#8A6A1E", low=0.0):
-    """A plastic bowl on the line y = 0, 2.6 units wide and 1.1 high, seen a little from above. With `water` cold water
-    stands in it, flat at the top; `low` is how far below the rim."""
-    a.shape(spline([(-1.3, 1.0), (-1.18, 0.55), (-0.75, 0.08), (0, 0.0), (0.75, 0.08), (1.18, 0.55), (1.3, 1.0), (0, 0.9)]), fill, line)
-    a.shape(oval((0, 1.0), 1.3, 0.24), "#FBEBB5", line)
-    if water:
-        a.shape(oval((0, 0.95 - low), 1.14 - 0.4 * low, 0.18), WATER, WATER_EDGE, 0.9)
+def bowl(a, level=0.0):
+    """A bowl of clear yellow plastic on the line y = 0, 2.6 units wide and 1.1 high. Cold water stands in it up to
+    `level`, from 0 (empty) to 1 (full), flat at the top, and the child sees through the side how much it is."""
+    line = "#8A6A1E"
+    side = [(0.0, 0.0), (0.75, 0.08), (1.18, 0.55), (1.3, 1.0)]
+    right = spline(side, closed=False)
+    a.shape(np.array([*right, *(right[::-1] * (-1, 1))]), "#FCEBAE", None)
+    a.shape(oval((0, 1.0), 1.3, 0.24), "#FFF7DA", line)
+    if level:
+        y = 0.12 + 0.78 * level
+        r = np.array([p for p in right if p[1] < y] + [(np.interp(y, right[:, 1], right[:, 0]), y)]) * (0.93, 1) + (0, 0.05)
+        a.shape(np.array([*r, *(r[::-1] * (-1, 1))]), WATER, None)
+        a.shape(oval((0, y + 0.05), r[-1][0], 0.1), "#D3EEFA", WATER_EDGE, 0.9)
+    a.stroke(np.array([*(right[::-1] * (-1, 1)), *right]), line, soft=False)
 
 
 def jug(a, water=True):
@@ -349,12 +357,19 @@ def thing(a, name, material):
             a.made(box(-0.8, y, -0.36, y + 0.26, 0.05), material, 0, seed=4)
         a.made(np.array([(-0.9, 0.95), (0.68, 0.95), (0.95, 1.2), (-0.55, 1.2)]), material, 0, seed=5)
         a.made(box(-0.9, 0.8, 0.68, 0.97, 0.04), material, 0, seed=6)
+    elif name == "table":
+        for x in (-0.72, 0.56):
+            a.made(box(x, 0.45, x + 0.16, 1.4, 0.03), material, 90)
+        for x in (-1.12, 0.94):
+            a.made(box(x, 0, x + 0.2, 1.3, 0.04), material, 90, seed=2)
+        a.made(np.array([(-1.2, 1.4), (1.2, 1.4), (0.92, 1.85), (-0.92, 1.85)]), material, 0, seed=5)
+        a.made(box(-1.2, 1.22, 1.2, 1.42, 0.04), material, 0, seed=6)
     elif name == "door":
         a.shape(box(-0.86, 0, 0.86, 2.5, 0.05), "#FFFFFF", line, 1.2)
         a.made(box(-0.72, 0, 0.72, 2.36, 0.04), material, 90)
         for y in (0.3, 1.35):
             a.shape(box(-0.48, y, 0.48, y + 0.75, 0.05), line, line, 1.0, opacity=0.25)
-        a.dot((0.58, 1.18), 0.09, MATERIALS["metal"][0], MATERIALS["metal"][1])
+        a.dot((0.58, 1.18), 0.1, MATERIALS[material][0], line, 1.1)    # the knob is of the material of the door
     elif name == "pencil":
         b = a.sub((0, 0.2), 1.0, turn=-28)
         b.made(np.array([(-0.2, 0.35), (0.2, 0.35), (0.06, -0.02), (-0.06, -0.02)]), material, 90)

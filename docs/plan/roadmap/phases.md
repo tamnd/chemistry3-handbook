@@ -326,7 +326,7 @@ Total: 90 volumes, 36,000 pages.
 | 15 | S10 Acids, Bases and Salts | 220 | 237 | S9 |
 | 16 | S11 Metals and Materials | 230 | 236 | S9 |
 | 17 | S12 Chemistry of Life and the Environment | 240 | 3 | S10 |
-| 18 | S1 What Things Are Made Of | 130 | 246 |  |
+| 18 | S1 What Things Are Made Of | 200 | 246 |  |
 | 19 | S2 Water, Ice and Steam | 130 | 246 |  |
 | 20 | S3 Mixing and Separating | 140 | 245 | S1, S2 |
 | 21 | S4 Cooking, Rusting and Burning | 150 | 243 | S3 |
@@ -335,7 +335,7 @@ Total: 90 volumes, 36,000 pages.
 | 24 | S24 Olympiad Chemistry: Physical and Inorganic | 400 | 1 | S20 |
 | 25 | S25 Olympiad Chemistry: Organic, Analytical and Biological | 400 | 0 | S22, S23, S24 |
 
-Total: 25 volumes, 6,735 pages.
+Total: 25 volumes, 6,805 pages.
 
 <!-- /gen -->
 

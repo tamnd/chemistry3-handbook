@@ -2,7 +2,9 @@
 title: Problems
 ---
 
+::: note {for=parents}
 A problem with one star needs one idea. A problem with two stars needs two.
+:::
 
 ::: exercise exr:cho-six-cards {level=1 kind=context}
 Which cards show a thing? Which cards show a material?
@@ -66,5 +68,5 @@ What is the job of a pillow? Say a good material and a bad one.
 :::
 
 ::: exercise exr:cho-boat {level=2 kind=context}
-Teddy needs a boat for the bath. Choose a material for it. Say why.
+Teddy needs a toy boat. Choose a material for it. Say why.
 :::

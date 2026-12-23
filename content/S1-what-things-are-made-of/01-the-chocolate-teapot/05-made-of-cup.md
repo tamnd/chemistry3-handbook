@@ -11,5 +11,5 @@ Many people mix this up. Cup is the name of the thing. Now ask: what is it made 
 ::: misconception mis:cho-not-only-cloth (Cloth is not the only material)
 "My shirt is made of material," says Sam. Is a stone made of material too?
 
-Yes. Cloth is a material, and stone is one too. All the things that you can touch are made of a material. Some are made of two or more. Look at the six cards in @sec:a-thing-and-its-material again.
+Yes. Cloth is a material, and stone is one too. Each thing that you can touch is made of a material, or of two or more. Look at the six cards in @sec:a-thing-and-its-material again.
 :::

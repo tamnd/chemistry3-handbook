@@ -5,7 +5,7 @@ title: Answers
 ## The questions of the sections
 
 ::: answer chk:four-silly-pots
-1. The chocolate pot. The paper goes soft too, where it is wet.
+1. The chocolate pot. The paper pot goes soft too, but it stands.
 2. The ice pot.
 :::
 
@@ -31,15 +31,15 @@ Things: chair, pencil, pillow. Materials: metal, rubber, paper.
 :::
 
 ::: solution exr:cho-six-cards
-Ask of each card: can something else be made of it? Many things can be made of rubber, so rubber is a material. Nothing is made of chair.
+Ask of each card: can I make things of it? I can make a boot of rubber, so rubber is a material. I cannot make a thing of chair.
 :::
 
 ::: answer exr:cho-cold-drink
-The chocolate pot and the ice pot.
+The chocolate pot and the ice pot. The paper pot holds it only until it goes soft.
 :::
 
 ::: solution exr:cho-cold-drink
-Chocolate stays hard when the drink is cold. Ice still gets smaller, but slowly. The paper pot goes soft, and the wool pot drips.
+Chocolate stays hard when the drink is cold. Ice still gets smaller, but slowly. Paper holds water for a while, as in the lab. The wool pot drips at once.
 :::
 
 ::: answer exr:cho-true-or-silly
@@ -51,7 +51,7 @@ A sock must bend, and stone does not. A ladder must stay hard under a foot, and 
 :::
 
 ::: answer exr:cho-more-wood
-For example a table, a shelf and a fence.
+For example a pencil, a shelf and a fence.
 :::
 
 ::: solution exr:cho-more-wood
@@ -63,7 +63,7 @@ The paper boot gets wet and soft. The stone pillow is too hard.
 :::
 
 ::: solution exr:cho-silly-things
-A boot must keep the foot dry, and wet paper is weak. A pillow must be soft, and stone is not.
+A boot must keep the foot dry, and wet paper is weak. A pillow must be soft, and stone is not. The others are silly too: nobody can see through a window of wood, and rain drips through an umbrella of wool.
 :::
 
 ::: answer exr:cho-metal-pan
@@ -79,7 +79,7 @@ The cup and the pot, the pan and the grey spoon, the door and the chair.
 :::
 
 ::: solution exr:cho-kitchen
-The first two are made of pottery, the next two of metal, and the last two of wood. The red spoon has no partner. It is made of plastic.
+The first two are made of pottery, the next two of metal, and the last two of wood. The shelf is made of metal too. The red spoon has no partner. It is made of plastic.
 :::
 
 ::: answer exr:cho-door
@@ -115,9 +115,9 @@ First say the job, then look for a material that can do it. Wood and glass are a
 :::
 
 ::: answer exr:cho-boat
-Wood or plastic.
+For example wood or plastic.
 :::
 
 ::: solution exr:cho-boat
-A boat must stay hard when it is wet, and no water may come through. Wood and plastic can do that. Paper goes soft, and wool has little holes.
+No water may come through a boat, and it must not fall apart when it is wet. Wood and plastic are good. Paper goes soft, and wool has little holes.
 :::
