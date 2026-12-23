@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="79.09pt" viewBox="0 0 378.1 79.09">
 <!-- figure i1-02-check-rank-four from figs/I1/i1-02-a-guess-from-sizes.py, function check_rank_four; fig:cyc-check-rank-four -->
-<metadata id="m3-figure">{"name": "i1-02-check-rank-four", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "check_rank_four", "labels": ["fig:cyc-check-rank-four"], "sha256": "6f71fd031ba472a7899025c0cc7c2c82315c2a388513b42c7e333d35bf505242", "kind": "drawing", "alt": "The ions of one formula, drawn to one scale. CsI: two large ions with one charge each. NaCl: a small and a large ion with one charge each. CaF2: one ion with two charges and two with one. MgO: a small ion and a larger one with two charges each."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-check-rank-four", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "check_rank_four", "labels": ["fig:cyc-check-rank-four"], "sha256": "ada565d4721d7d00c472a052dfe5c17a3a833a64fcd2b3257db7955e7a70d319", "kind": "drawing", "alt": "The ions of one formula, drawn to one scale. CsI: two large ions with one charge each. NaCl: a small and a large ion with one charge each. CaF2: one ion with two charges and two with one. MgO: a small ion and a larger one with two charges each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

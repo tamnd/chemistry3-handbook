@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure i1-02-salt-in-water-ladder from figs/I1/i1-02-when-the-two-disagree.py, function salt_in_water_ladder; fig:cyc-salt-in-water-ladder -->
-<metadata id="m3-figure">{"name": "i1-02-salt-in-water-ladder", "source": "figs/I1/i1-02-when-the-two-disagree.py", "function": "salt_in_water_ladder", "labels": ["fig:cyc-salt-in-water-ladder"], "sha256": "e0940aa61e37082f64110f57009a6e41771381e444e7d8e6c0aa07e8964ab05d", "kind": "energy-profile", "alt": "Two pairs of steps down from the free ions, on one scale with a cut axis. For NaCl the crystal lies at minus 787.4 and the ions in water at minus 783.5, nearly level, so dissolving costs 3.9. For AgCl the crystal lies at minus 915.7 and the ions in water at minus 850.2, so dissolving costs 65.5 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-salt-in-water-ladder", "source": "figs/I1/i1-02-when-the-two-disagree.py", "function": "salt_in_water_ladder", "labels": ["fig:cyc-salt-in-water-ladder"], "sha256": "d998e8f8bb5276ebc3dd204a2705f40ce00b20cfac1e9da4767df567f2b2a2a3", "kind": "energy-profile", "alt": "Two pairs of steps down from the free ions, on one scale with a cut axis. For NaCl the crystal lies at minus 787.4 and the ions in water at minus 783.5, nearly level, so dissolving costs 3.9. For AgCl the crystal lies at minus 915.7 and the ions in water at minus 850.2, so dissolving costs 65.5 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

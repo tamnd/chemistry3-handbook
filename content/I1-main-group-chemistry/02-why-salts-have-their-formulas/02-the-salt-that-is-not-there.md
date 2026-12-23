@@ -15,7 +15,7 @@ This is a guess, and a guess needs an error bar. Take 10 percent, 252 kJ/mol up 
 Before we compute, look at the price of the electrons in @fig:cyc-second-electron-wall. The first electron of sodium is the only one in its outer shell. The second one comes from the shell below, much nearer to the nucleus. It costs nine times as much. For magnesium the second electron is still an outer one. The wall comes at the third.
 
 ::: figure fig:cyc-second-electron-wall {fig=i1-02-second-electron-wall width=1}
-What each electron costs, in kJ/mol at 25 °C. Between two bars of one element there is sometimes a small step and once a wall. The wall stands where the outer shell is empty. Data: [@wagman1982].
+What each electron costs, in kJ/mol at 25 °C. Between two bars of one element there is sometimes a small step and a wall where the outer shell is empty. For aluminium the wall would come at the fourth electron, which is not drawn. Data: [@wagman1982].
 :::
 
 ::: example ex:cyc-nacl2 (Sodium with two chlorides)
@@ -67,8 +67,8 @@ Nature agrees, and with a fine detail. In a hot gas there are no crystals. There
 
 Do the same for more formulas. @fig:cyc-which-formula-wins has sodium, magnesium and aluminium with one, two and three chlorides. Full points are measured. Open ones are computed with a loan from a neighbour.
 
-::: figure fig:cyc-which-formula-wins {fig=i1-02-which-formula-wins width=1}
-The heat of formation for one mole of metal, against the number of chlorides. Full points are measured salts, open points are estimates with a borrowed lattice. NaCl₃ would lie far above the frame.
+::: figure fig:cyc-which-formula-wins {fig=i1-02-which-formula-wins width=1 interactive=test-the-loan}
+The heat of formation for one mole of metal, against the number of chlorides. On the right, the lower part is drawn five times as tall. Full points are measured salts, open points are estimates with a borrowed lattice. NaCl₃ would lie far above the frame.
 :::
 
 Each curve goes down as long as the electrons come from the outer shell. Each electron more costs energy, but it also raises the charge, and a higher charge makes the crystal hold much more strongly. The crystal wins this race up to the last outer electron. Then the wall comes, the price jumps by thousands, and the curve shoots up.

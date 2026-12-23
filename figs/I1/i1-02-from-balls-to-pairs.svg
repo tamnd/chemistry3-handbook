@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="75.93pt" viewBox="0 0 378.1 75.93">
 <!-- figure i1-02-from-balls-to-pairs from figs/I1/i1-02-when-the-two-disagree.py, function from_balls_to_pairs; fig:cyc-from-balls-to-pairs -->
-<metadata id="m3-figure">{"name": "i1-02-from-balls-to-pairs", "source": "figs/I1/i1-02-when-the-two-disagree.py", "function": "from_balls_to_pairs", "labels": ["fig:cyc-from-balls-to-pairs"], "sha256": "e0940aa61e37082f64110f57009a6e41771381e444e7d8e6c0aa07e8964ab05d", "kind": "drawing", "alt": "Four steps. First, two round clouds side by side, plus and minus. Second, the cloud of the negative ion has a bulge toward the metal ion. Third, the bulge covers a part of the metal ion. Fourth, one common cloud lies around both, with a pair of dots between the two nuclei. In the steps before, the pair stands nearer to the negative ion."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-from-balls-to-pairs", "source": "figs/I1/i1-02-when-the-two-disagree.py", "function": "from_balls_to_pairs", "labels": ["fig:cyc-from-balls-to-pairs"], "sha256": "d998e8f8bb5276ebc3dd204a2705f40ce00b20cfac1e9da4767df567f2b2a2a3", "kind": "drawing", "alt": "Four steps. First, two round clouds side by side, plus and minus. Second, the cloud of the negative ion has a bulge toward the metal ion. Third, the bulge covers a part of the metal ion. Fourth, one common cloud lies around both, with a pair of dots between the two nuclei. In the steps before, the pair stands nearer to the negative ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

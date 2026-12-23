@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure i1-02-who-measured-which-step from figs/I1/i1-02-a-ladder-with-numbers.py, function who_measured; fig:cyc-who-measured-which-step -->
-<metadata id="m3-figure">{"name": "i1-02-who-measured-which-step", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "who_measured", "labels": ["fig:cyc-who-measured-which-step"], "sha256": "03853d5778f5387470b9d69a69ded38a8e52044820b8075ba329fa2590bc2231", "kind": "drawing", "alt": "Five cards in a row, each with a step of the ladder, its number and a small picture of how it was measured: a thermometer for the heat of formation, a gauge for the pressure of sodium vapour, a coloured ray that splits a chlorine molecule, a spectrum of lines for the electron of sodium, and a ray that takes the electron from a chloride ion."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-who-measured-which-step", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "who_measured", "labels": ["fig:cyc-who-measured-which-step"], "sha256": "6a97f152db56ae03f00dfbb367a4be11b97f4bd9acf560f65ec5bede7822d205", "kind": "drawing", "alt": "Five cards in a row, each with a step of the ladder, its number and a small picture of how it was measured: a thermometer for the heat of formation, a gauge for the pressure of sodium vapour, a coloured ray that splits a chlorine molecule, a spectrum of lines for the electron of sodium, and a ray that takes the electron from a chloride ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

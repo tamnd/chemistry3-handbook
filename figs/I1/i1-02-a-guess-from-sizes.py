@@ -166,7 +166,7 @@ def size_ratio_map(c):
             q = ratio(s)
             rule = 4 if q < 0.414 else 6 if q < 0.732 else 8
             good += rule == have
-            h = 0.6 + 0.5 * (s in ("LiCl", "LiF", "RbI", "NaF", "RbCl")) - 1.15 * (s in ("NaCl", "KCl"))
+            h = 0.6 + 0.5 * (s in ("LiCl", "LiF", "RbI", "NaF", "RbCl")) - 1.15 * (s in ("NaBr", "KBr", "KCl"))
             p = f(q, row)
             c.segment(p, (p[0], p[1] + h - 0.12 * (1 if h > 0 else -1)), color="muted", width=0.5)
             c.point(p, r=3.0, color=MARK if rule == have else PUSH, hollow=rule != have)

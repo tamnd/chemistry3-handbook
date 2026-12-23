@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.75pt" height="185.63pt" viewBox="0 0 322.75 185.63">
 <!-- figure i1-02-two-ways-same-height from figs/I1/i1-02-a-ladder-with-numbers.py, function two_ways_same_height; fig:cyc-two-ways-same-height -->
-<metadata id="m3-figure">{"name": "i1-02-two-ways-same-height", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "two_ways_same_height", "labels": ["fig:cyc-two-ways-same-height"], "sha256": "03853d5778f5387470b9d69a69ded38a8e52044820b8075ba329fa2590bc2231", "kind": "energy-profile", "alt": "Two staircases between the same two floors. The lower floor is the crystal, the upper one the free ions. Left, one arrow goes up at once, 787 kJ/mol. Right, five steps: from the crystal up to the elements, up to sodium vapour, up to chlorine atoms, up when the electron leaves, and down when chlorine takes it."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-two-ways-same-height", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "two_ways_same_height", "labels": ["fig:cyc-two-ways-same-height"], "sha256": "6a97f152db56ae03f00dfbb367a4be11b97f4bd9acf560f65ec5bede7822d205", "kind": "energy-profile", "alt": "Two staircases between the same two floors. The lower floor is the crystal, the upper one the free ions. Left, one arrow goes up at once, 787 kJ/mol. Right, five steps: from the crystal up to the elements, up to sodium vapour, up to chlorine atoms, up when the electron leaves, and down when chlorine takes it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

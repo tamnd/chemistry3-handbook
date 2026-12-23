@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.31pt" height="148.25pt" viewBox="0 0 333.31 148.25">
 <!-- figure i1-02-breaking-costs from figs/I1/i1-02-a-ladder-with-numbers.py, function breaking_costs; fig:cyc-breaking-costs -->
-<metadata id="m3-figure">{"name": "i1-02-breaking-costs", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "breaking_costs", "labels": ["fig:cyc-breaking-costs"], "sha256": "03853d5778f5387470b9d69a69ded38a8e52044820b8075ba329fa2590bc2231", "kind": "energy-profile", "alt": "Two accounts of the breaking of a salt crystal. Left, crossed out: the free ions lie below the crystal, and an arrow leads down to them. Right: the free ions lie 787 kJ/mol above the crystal, and an arrow leads up to them."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-breaking-costs", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "breaking_costs", "labels": ["fig:cyc-breaking-costs"], "sha256": "6a97f152db56ae03f00dfbb367a4be11b97f4bd9acf560f65ec5bede7822d205", "kind": "energy-profile", "alt": "Two accounts of the breaking of a salt crystal. Left, crossed out: the free ions lie below the crystal, and an arrow leads down to them. Right: the free ions lie 787 kJ/mol above the crystal, and an arrow leads up to them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

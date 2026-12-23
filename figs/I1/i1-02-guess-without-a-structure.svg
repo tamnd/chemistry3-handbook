@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure i1-02-guess-without-a-structure from figs/I1/i1-02-a-guess-from-sizes.py, function guess; fig:cyc-guess-without-a-structure -->
-<metadata id="m3-figure">{"name": "i1-02-guess-without-a-structure", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "guess", "labels": ["fig:cyc-guess-without-a-structure"], "sha256": "6f71fd031ba472a7899025c0cc7c2c82315c2a388513b42c7e333d35bf505242", "kind": "drawing", "alt": "Three cards and a result. Count the ions of CaCl2: one calcium and two chloride ions, three. Multiply the charges: 2 times 1. Add two sizes: 104 and 180 make 284 pm, shown as two balls that touch. An arrow leads to 2254 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-guess-without-a-structure", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "guess", "labels": ["fig:cyc-guess-without-a-structure"], "sha256": "ada565d4721d7d00c472a052dfe5c17a3a833a64fcd2b3257db7955e7a70d319", "kind": "drawing", "alt": "Three cards and a result. Count the ions of CaCl2: one calcium and two chloride ions, three. Multiply the charges: 2 times 1. Add two sizes: 104 and 180 make 284 pm, shown as two balls that touch. An arrow leads to 2254 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

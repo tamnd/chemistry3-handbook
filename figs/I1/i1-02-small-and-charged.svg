@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.63pt" height="218.35pt" viewBox="0 0 377.63 218.35">
 <!-- figure i1-02-small-and-charged from figs/I1/i1-02-a-guess-from-sizes.py, function small_and_charged; fig:cyc-small-and-charged -->
-<metadata id="m3-figure">{"name": "i1-02-small-and-charged", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "small_and_charged", "labels": ["fig:cyc-small-and-charged"], "sha256": "6f71fd031ba472a7899025c0cc7c2c82315c2a388513b42c7e333d35bf505242", "kind": "graph", "alt": "Lattice enthalpy against the distance of the neighbours. The halides of the alkali metals lie on a low curve, from caesium iodide at 396 pm and 608 kJ/mol to lithium fluoride at 201 pm and 1046. The fluorides of magnesium, calcium, strontium and barium lie on a high curve between 2961 and 2357 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-small-and-charged", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "small_and_charged", "labels": ["fig:cyc-small-and-charged"], "sha256": "ada565d4721d7d00c472a052dfe5c17a3a833a64fcd2b3257db7955e7a70d319", "kind": "graph", "alt": "Lattice enthalpy against the distance of the neighbours. The halides of the alkali metals lie on a low curve, from caesium iodide at 396 pm and 608 kJ/mol to lithium fluoride at 201 pm and 1046. The fluorides of magnesium, calcium, strontium and barium lie on a high curve between 2961 and 2357 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

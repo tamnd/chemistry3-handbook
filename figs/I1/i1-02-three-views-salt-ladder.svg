@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.34pt" viewBox="0 0 378.07 125.34">
 <!-- figure i1-02-three-views-salt-ladder from figs/I1/i1-02-a-ladder-with-numbers.py, function three_views_salt_ladder; fig:cyc-three-views-salt-ladder -->
-<metadata id="m3-figure">{"name": "i1-02-three-views-salt-ladder", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "three_views_salt_ladder", "labels": ["fig:cyc-three-views-salt-ladder"], "sha256": "03853d5778f5387470b9d69a69ded38a8e52044820b8075ba329fa2590bc2231", "kind": "three-views", "alt": "Three views of common salt. What you see: a heap of white grains, most of them small cubes. What the particles do: sodium ions and chloride ions in rows, each between ions of the other kind. What the symbols say: a ladder to scale, from the elements up over four steps to the free ions, and one long step down to the crystal, which lies below the elements."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-three-views-salt-ladder", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "three_views_salt_ladder", "labels": ["fig:cyc-three-views-salt-ladder"], "sha256": "6a97f152db56ae03f00dfbb367a4be11b97f4bd9acf560f65ec5bede7822d205", "kind": "three-views", "alt": "Three views of common salt. What you see: a heap of white grains, most of them small cubes. What the particles do: sodium ions and chloride ions in rows, each between ions of the other kind. What the symbols say: a ladder to scale, from the elements up over four steps to the free ions, and one long step down to the crystal, which lies below the elements."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

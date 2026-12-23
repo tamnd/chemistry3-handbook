@@ -55,7 +55,7 @@ What does the push do, all in all? It takes back one eighth, 108 kJ/mol. The pul
 
 Where does the 8 come from? The question is how sudden the push is, and you can ask the crystal: press it. @fig:cyc-exponent-makes-the-wall shows three valleys with their bottom at the same distance, from a soft push to a hard one. The harder the push, the steeper the wall on the left. A crystal in a steep valley gives way less under pressure.
 
-::: figure fig:cyc-exponent-makes-the-wall {fig=i1-02-exponent-makes-the-wall width=0.9}
+::: figure fig:cyc-exponent-makes-the-wall {fig=i1-02-exponent-makes-the-wall width=0.9 interactive=valley-in-a-crystal}
 Three valleys for salt with the exponents 5, 8 and 12. All have their bottom at 282.0 pm. The larger the exponent, the deeper and the narrower the valley.
 :::
 
@@ -63,7 +63,7 @@ Three valleys for salt with the exponents 5, 8 and 12. All have their bottom at 
 How a pressed crystal tells the exponent. X-rays measure the distance of the ions while the pressure grows. A drawing without numbers.
 :::
 
-That is how it is done: for salt the two numbers of the push are fitted to the measured distance and to how much the crystal gives way under pressure [@decker1965]. For many crystals the result lies near a value that depends only on the electrons of the ion, as in this table [@libretextsursinus2026].
+@fig:cyc-squeeze-for-exponent shows how it is done. For salt the two numbers of the push are fitted to the measured distance and to how much the crystal gives way under pressure [@decker1965]. For many crystals the result lies near a value that depends only on the electrons of the ion, as in this table [@libretextsursinus2026].
 
 | Ion has the electrons of | Examples | $n$ |
 | --- | --- | --: |

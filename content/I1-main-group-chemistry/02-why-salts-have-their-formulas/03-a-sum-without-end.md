@@ -29,7 +29,7 @@ Count the charge in the ball. After the first shell it has one sodium and six ch
 The cure is a promise: each step adds only blocks without a charge. In @fig:cyc-neutral-cubes the ions on the border of the cube are cut. Half of an ion on a face is inside, a quarter on an edge, an eighth at a corner. Each cube has the charge zero.
 
 ::: figure fig:cyc-neutral-cubes {fig=i1-02-neutral-cubes width=1}
-A cube around one ion, with its border ions cut, and the next larger one. The parts that count are drawn full.
+A cube around one ion, with its border ions cut, and the next larger one. The parts that count are drawn full. You see the middle layer: a corner of the square is an edge of the cube, and the eighths lie in the layers over and under it.
 :::
 
 With this cut, the sum obeys. The cubes with one, two, three, four and five steps to each side give
@@ -38,8 +38,8 @@ $$ 1.4560, \quad 1.7518, \quad 1.7470, \quad 1.7477, \quad 1.7475, $$
 
 and @fig:cyc-sum-that-settles shows how fast the line becomes flat.
 
-::: figure fig:cyc-sum-that-settles {fig=i1-02-sum-that-settles width=1}
-The sum in neutral cubes. After the third cube you see no change on this scale. In the small frame the scale is a hundred times finer.
+::: figure fig:cyc-sum-that-settles {fig=i1-02-sum-that-settles width=1 interactive=grow-the-cube}
+The sum in neutral cubes. $n$ counts the steps from the middle to the wall. After the third cube you see no change on this scale. In the small frame the scale is a hundred times finer.
 :::
 
 ::: derivation der:cyc-why-cubes-settle (Why a neutral block is soon forgotten) {lean="none: an argument for the size of the terms, not a proof"}
@@ -73,8 +73,8 @@ Erwin Madelung found the first such number in 1918 [@libretextsionic2026]. @fig:
 | zinc blende, ZnS | 4 and 4 | 1.6381 |
 | fluorite, CaF₂ | 8 and 4 | 2.5194 |
 
-::: figure fig:cyc-three-patterns {fig=i1-02-three-patterns-three-numbers width=1}
-Three ways to pack ions. In rock salt each ion has six neighbours, in caesium chloride eight, and in fluorite the metal ion has eight and the fluoride ion four.
+::: figure fig:cyc-three-patterns {fig=i1-02-three-patterns-three-numbers width=1 interactive=turn-three-patterns}
+Three ways to pack ions. In rock salt each ion has six neighbours, in caesium chloride eight, and in fluorite the metal ion has eight and the fluoride ion four. Sodium has a cross, calcium is half dark and fluoride has a ring.
 :::
 
 Two things in this table are worth a second look. First, eight neighbours are hardly better than six: 1.763 against 1.748, less than one percent. The two extra ones pull, but the ions of the same sign come closer too. Second, $\ce{CaF2}$ seems to be far ahead. But a formula unit of it has three ions and not two. Per ion the four patterns have 0.87, 0.88, 0.82 and 0.84, and that is nearly one number. Keep this in mind for Section 2.5.
@@ -91,7 +91,7 @@ The factor is 4.4. The charges give 4, since both are doubled. The shorter dista
 Neutral cubes seem to be a safe recipe. Try them for caesium chloride, and @fig:cyc-caesium-trap shows what you get. The sum settles, but not on one value. It jumps between two, for ever.
 
 ::: figure fig:cyc-caesium-trap {fig=i1-02-caesium-trap width=1}
-Neutral cubes in caesium chloride. Each cube has a wall of one kind of ion, and the sum jumps between two values. Their mean is right.
+Neutral cubes in caesium chloride. $m$ counts the half cells from the middle to the wall. Each cube has a wall of one kind of ion, and the sum jumps between two values. Their mean is right.
 :::
 
 Each cube is neutral. But all of its outer walls are of one kind, once caesium and once chloride. The wall of a cube with caesium outside has its plus outside and its minus one step further in, on all six sides. This skin of two layers does not cancel. It lifts the energy of everything inside by the same amount, however large the cube is. With chloride outside it goes the other way. So the mean of the two is the right number, 1.763.

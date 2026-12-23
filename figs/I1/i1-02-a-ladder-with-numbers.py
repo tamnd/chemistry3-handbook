@@ -195,9 +195,9 @@ def three_ladders(c):
         e = ION[m + "+"] + ION["Cl-"]
         top, low = y0 + k * e, y0 + k * HEAT[salt + "(cr)"]
         level(c, x, top, 2.9, rf"\mathrm{{{m}^+(g) + Cl^-(g)}}", gap=4)
-        level(c, x, low, 2.9, rf"\mathrm{{{salt}(s)}}\;\,-{say(HEAT[salt + '(cr)'], bottom)}", pos="below", gap=4)
+        level(c, x, low, 2.9, rf"\mathrm{{{salt}(s)}}\;\,{{-}}{say(HEAT[salt + '(cr)'], bottom)}", pos="below", gap=4)
         step(c, x + 0.45, y0, top, "+" + say(e, up), pos="right")
-        step(c, x + 2.0, top, low, say(lattice(salt), down), pos="right", at=0.72, width=2.6)
+        step(c, x + 2.0, top, low, "-" + say(lattice(salt), down), pos="right", at=0.72, width=2.6)
 
 
 @figure("i1-02-breaking-costs", size=(NARROW, 2.1), panels=2, kind="energy-profile",

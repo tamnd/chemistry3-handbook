@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.35pt" height="193.41pt" viewBox="0 0 260.35 193.41">
 <!-- figure i1-02-check-missing-step from figs/I1/i1-02-a-ladder-with-numbers.py, function check_missing_step; fig:cyc-check-missing-step -->
-<metadata id="m3-figure">{"name": "i1-02-check-missing-step", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "check_missing_step", "labels": ["fig:cyc-check-missing-step"], "sha256": "03853d5778f5387470b9d69a69ded38a8e52044820b8075ba329fa2590bc2231", "kind": "energy-profile", "alt": "The ladder of potassium bromide to scale. Potassium vapour plus 89.2, bromine atoms plus 111.9, then a step up with a question mark, then electron in minus 331.0. The heat of formation is minus 393.8 and the lattice enthalpy 689.0 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-check-missing-step", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "check_missing_step", "labels": ["fig:cyc-check-missing-step"], "sha256": "6a97f152db56ae03f00dfbb367a4be11b97f4bd9acf560f65ec5bede7822d205", "kind": "energy-profile", "alt": "The ladder of potassium bromide to scale. Potassium vapour plus 89.2, bromine atoms plus 111.9, then a step up with a question mark, then electron in minus 331.0. The heat of formation is minus 393.8 and the lattice enthalpy 689.0 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

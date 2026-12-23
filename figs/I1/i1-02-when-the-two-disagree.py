@@ -20,7 +20,7 @@ ONLY_1982 = {"AgBr": 1021.73 - 219.07 + 100.37, "CuBr": 1089.986 - 219.07 + 104.
             "kJ/mol. TlCl has 83 and TlBr 87, AgCl 133, CuCl 132, AgBr 146, CuBr 149 and CuI 175.")
 def silver_does_not_fit(c):
     page(c, FULL, 2.3)
-    f = ph.Frame(c, (0, 15.2), (0, 200), box=(1.3, 0.75, 13.35, 5.25))
+    f = ph.Frame(c, (0, 15.2), (0, 200), box=(1.3, 0.75, 12.75, 5.25))
     f.axes("", r"\text{ladder} - \text{estimate}", "", "kJ/mol", xticks=(), yticks=(0, 50, 100, 150, 200))
     low = ("LiF", "NaF", "NaCl", "KCl", "RbCl", "CsCl", "CsBr")
     high = (("TlCl", 83), ("TlBr", 87), ("CuCl", 132), ("AgCl", 133), ("AgBr", 146), ("CuBr", 149), ("CuI", 175))
@@ -67,6 +67,9 @@ def from_balls_to_pairs(*panels):
         c.caption = name
 
 
+TURN, TILT, PICK = 12, 10, 2          # so that all four lines of one copper ion can be seen
+
+
 @figure("i1-02-four-neighbours", size=(0.86 * FULL, 2.35), panels=2, kind="crystal",
         alt="Two crystal cells. In rock salt the ion in the middle has six neighbours on three lines. In the zinc blende pattern "
             "each copper stands inside a tetrahedron of four chlorines, and four copper atoms fill half of the holes of the cell.")
@@ -87,9 +90,9 @@ def four_neighbours(*panels):
     for i, h in enumerate(holes):
         four = [p for p in fcc if abs(sum((u - v) ** 2 for u, v in zip(p, h, strict=True)) - 0.75) < 1e-9]
         assert len(four) == 4
-        lines += [(h, p, PULL if i == 2 else "muted", 2.6 if i == 2 else 1.0) for p in four]
-    balls = [(p, "Cl", 0, 0.23, False, "mark") for p in fcc] + [(h, "Cu", 0, 0.19, False, "mark") for h in holes]
-    solid(b, (0, 0), 0.98, balls, lines, turn=22, tilt=15)
+        lines += [(h, p, PULL if i == PICK else "muted", 2.6 if i == PICK else 1.0) for p in four]
+    balls = [(p, "Cl", 0, 0.19, False, "mark") for p in fcc] + [(h, "Cu", 0, 0.19, False, "mark") for h in holes]
+    solid(b, (0, 0), 0.98, balls, lines, turn=TURN, tilt=TILT)
     a.caption, b.caption = "rock salt: six", "zinc blende: four"
 
 

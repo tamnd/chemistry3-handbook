@@ -26,7 +26,7 @@ Now go up from the elements, one step at a time.
 
 @fig:cyc-ladder-of-salt draws it to scale. After step 4 you stand high above the start. The crystal lies far below it. The long arrow between them is the step that nobody can do in one piece, and yet its length is fixed. Both of its ends are known.
 
-::: figure fig:cyc-ladder-of-salt {fig=i1-02-ladder-of-salt width=1}
+::: figure fig:cyc-ladder-of-salt {fig=i1-02-ladder-of-salt width=1 interactive=salt-ladder-chooser}
 The ladder of one mole of NaCl at 25 °C, to scale. Four steps lead from the elements to the ions in the gas, and the heat of formation leads to the crystal. The long arrow closes the gap. Data: [@wagman1982].
 :::
 

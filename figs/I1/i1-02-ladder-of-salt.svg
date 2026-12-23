@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure i1-02-ladder-of-salt from figs/I1/i1-02-a-ladder-with-numbers.py, function ladder_of_salt; fig:cyc-ladder-of-salt -->
-<metadata id="m3-figure">{"name": "i1-02-ladder-of-salt", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "ladder_of_salt", "labels": ["fig:cyc-ladder-of-salt"], "sha256": "03853d5778f5387470b9d69a69ded38a8e52044820b8075ba329fa2590bc2231", "kind": "energy-profile", "alt": "A ladder to scale for one mole of NaCl. From the elements up: 107.3 to free the sodium atoms, 121.7 for the chlorine atoms, 502.0 to take the electron, then 354.8 down when chlorine takes it. The heat of formation leads 411.2 down from the elements to the crystal. A long arrow of 787.4 kJ/mol joins the crystal and the free ions."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-ladder-of-salt", "source": "figs/I1/i1-02-a-ladder-with-numbers.py", "function": "ladder_of_salt", "labels": ["fig:cyc-ladder-of-salt"], "sha256": "6a97f152db56ae03f00dfbb367a4be11b97f4bd9acf560f65ec5bede7822d205", "kind": "energy-profile", "alt": "A ladder to scale for one mole of NaCl. From the elements up: 107.3 to free the sodium atoms, 121.7 for the chlorine atoms, 502.0 to take the electron, then 354.8 down when chlorine takes it. The heat of formation leads 411.2 down from the elements to the crystal. A long arrow of 787.4 kJ/mol joins the crystal and the free ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
