@@ -1,5 +1,5 @@
 """S13, Chapter 5, fig:fla-bohr-1913-drawing. Bohr's rings of 1913 beside the steps of hydrogen: the same drop drawn twice.
-The rings are dashed, because nobody has ever seen one. Their radii are to scale, 1 to 4 to 9."""
+The rings are dashed, because no measurement shows a track. Their radii are to scale, 1 to 4 to 9."""
 
 from _s13 import electron, page, proton
 from _s13_05 import HYDROGEN, INK, ripple, step

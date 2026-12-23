@@ -9,12 +9,12 @@ GOOD, BAD = "#15803D", "#B91C1C"
 ROWS = (("the electron has only some energies", "each line fits a drop", True),
         ("hydrogen: 13.6 eV to get out", "13.6 eV", True),
         ("helium: 28.9 eV to get one out", "24.6 eV", False),
-        ("the electron runs on a ring", "nobody has seen a ring", False))
+        ("the electron runs on a ring", "no measurement shows a track", False))
 
 
 @figure("s13-05-bohr-table-right-wrong", size=(FULL, 1.95), kind="drawing",
         alt="A table with four rows. Bohr's atom says that the electron has only some energies: every line fits, right. It says 13.6 electronvolts for hydrogen: measured 13.6, right. "
-            "It says 28.9 electronvolts for helium: measured 24.6, wrong. It says that the electron runs on a ring: nobody has seen a ring, wrong.")
+            "It says 28.9 electronvolts for helium: measured 24.6, wrong. It says that the electron runs on a ring: no measurement shows a track, wrong.")
 def table(c):
     page(c, FULL, 1.95)
     h, top = 1.0, 4.15

@@ -9,7 +9,7 @@ You have seen this drawing on stickers and in films: a nucleus, and electrons th
 Bohr said two new things. The electron can have only some energies. And it gives light only when it goes from one of them to a lower one. He put both into a picture, with one ring for each energy, as on the left of @fig:fla-bohr-1913-drawing.
 
 ::: figure fig:fla-bohr-1913-drawing {fig=s13-05-bohr-1913-drawing width=1}
-The red line of hydrogen, told twice. The rings on the left are dashed because nobody has seen one. The steps on the right follow from the measured lines.
+The red line of hydrogen, told twice. The rings on the left are dashed because no measurement shows a track. The steps on the right follow from the measured lines.
 :::
 
 His numbers were a great success. He computed the steps of hydrogen from the charge and the mass of the electron and one more constant, and they came out right [@bohr1922, pp. 18 to 19]. Then people tried the same picture on helium, with its two electrons. @fig:fla-bohr-table-right-wrong has the results.
@@ -18,7 +18,7 @@ His numbers were a great success. He computed the steps of hydrogen from the cha
 What Bohr's atom says, and what was measured [@kramida2024]. How far is it from the truth for helium?
 :::
 
-One atom with one electron comes out right. The next atom in the table comes out wrong by 18 percent. And all the atoms after it have still more electrons.
+One atom with one electron comes out right. The next atom in the table comes out 18 percent too high. And all the atoms after it have still more electrons.
 
 There was a second trouble, and Bohr knew it from the start. By the laws of his time, a charge that runs in a ring gives away light all the time. So the electron would lose its energy and fall into the nucleus [@bohr1922, p. 12]. Your hand is still here, so this does not happen.
 
@@ -29,7 +29,7 @@ What do we keep today? We keep the *steps*, and we keep the *drops*. They follow
 In this book you will still meet rings with electrons on them. They are a list, drawn round. A ring says how many electrons have about the same energy, as a shelf says how many books stand on it. This picture is wrong about the place and the path of an electron. It has nothing to say about them.
 
 ::: misconception mis:fla-electrons-run-on-tracks (Electrons run around the nucleus on tracks)
-Many learners hold on to pictures that look like solid things, and take the model for the thing itself [@harrison1996]. The rings are a model of 1913. The steps in it were right, and the tracks were not. @sec:fla-a-true-part-and-a-false-part has the test: the same picture fails for helium.
+Many learners hold on to pictures that look like solid things, and take the model for the thing itself [@harrison1996]. The rings are a model of 1913. The steps in it were right, and the tracks were not. @sec:fla-a-true-part-and-a-false-part has two signs of it. A charge that runs round would lose its energy as light, and the same picture fails for helium.
 :::
 
 A model can give the right number and still have a wrong picture in it. That is no reason to laugh at Bohr. With his picture, people knew what to measure next.

@@ -19,7 +19,7 @@ title: Five flames and a spectroscope
 - **Wear:** safety glasses, all persons and the whole time. Long hair is tied back.
 - **Air:** the teacher works under a hood or in a room with good air.
 - **On a burn:** hold it under cool running water for 20 minutes, and tell the teacher at once [@nhsburns2026].
-- **On salt in an eye:** rinse it at once with much water, for at least 15 minutes, call the teacher, and get medical help [@poisoncontrol2026].
+- **On salt in an eye:** rinse it at once with a lot of running water. The teacher calls the emergency number or the poison centre while you rinse, and you do not stop until they tell you to [@poisoncontrol2026].
 - **Throw away:** the school collects the sticks and the salts. Nothing with copper goes down the sink.
 
 :::
@@ -48,7 +48,7 @@ title: Five flames and a spectroscope
 - Flame 1 is sodium. The line and the colour say the same.
 - Flame 2 is lithium. Thin lines at 671 and 610 nm belong to single atoms of lithium.
 - Flame 3 is strontium. The line at 461 nm is that of its atoms. The red comes from molecules, and so it is a set of bands (@sec:fla-each-gas-has-its-own-lines).
-- Flame 4 is potassium with a trace of sodium. The line at 767 nm belongs to potassium [@sansonetti2005]. The eye sees it badly, but a camera sees it well.
+- Flame 4 is potassium with a trace of sodium. The line at 767 nm belongs to potassium [@sansonetti2005]. (A finer instrument shows two lines side by side, at 767 and 770 nm.) The eye sees it badly, but a camera sees it well.
 - Flame 5 is copper. The bands do not say it, because this chapter has no list of bands. You know it from the green, and because barium is not among the six metals. To be sure, compare the bands with those of a copper salt from a bottle with a label.
 - **The line at 589 nm** in flames 4 and 5 comes from a trace of sodium. A finger that touched the stick is enough.
 

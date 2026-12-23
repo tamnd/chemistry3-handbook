@@ -105,7 +105,7 @@ Hydrogen and sodium are there, because all their lines are. The line at 423 nm f
 ::: solution exr:fla-unknown-star
 Hydrogen has its four lines at 410, 434, 486 and 656 nm, and all four are dark. Sodium has 589 nm. Of helium and mercury the strong lines are missing. The line that is left, at 423 nm, fits calcium. One line is weak evidence, so say "probably" and look for a second one.
 
-No dark line of helium only says that few atoms of helium stand on the step where such a packet could lift them. In a cool gas nearly all atoms stand on their lowest step.
+No dark line of helium only says that few atoms of helium stand on the step where such a packet could lift them. In a cool gas nearly all atoms stand on their lowest step. Hydrogen starts its four lines from step 2. A star has so many atoms of hydrogen that even the few on step 2 are enough.
 :::
 
 ::: answer exr:fla-from-step-six

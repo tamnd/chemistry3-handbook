@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure s13-05-bohr-1913-drawing from figs/S13/s13-05-bohr-1913-drawing.py, function bohr; fig:fla-bohr-1913-drawing -->
-<metadata id="m3-figure">{"name": "s13-05-bohr-1913-drawing", "source": "figs/S13/s13-05-bohr-1913-drawing.py", "function": "bohr", "labels": ["fig:fla-bohr-1913-drawing"], "sha256": "fb6568a5f06159fb813ed231a08ddce0de3348a36fb1e2db1e6b5bcc61bead16", "kind": "drawing", "alt": "Left, the picture of 1913: a proton with three dashed rings, and an electron that jumps from the third ring to the second while a red packet leaves. The words below say: tracks, no. Right, the steps 1, 2 and 3 of hydrogen, with a red arrow from step 3 to step 2 and the same packet. The words below say: steps, yes."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-bohr-1913-drawing", "source": "figs/S13/s13-05-bohr-1913-drawing.py", "function": "bohr", "labels": ["fig:fla-bohr-1913-drawing"], "sha256": "3f6af2b62d44d4adb958561dbd9a83affd0b406dec7ecd2c7bed28c7f94ba376", "kind": "drawing", "alt": "Left, the picture of 1913: a proton with three dashed rings, and an electron that jumps from the third ring to the second while a red packet leaves. The words below say: tracks, no. Right, the steps 1, 2 and 3 of hydrogen, with a red arrow from step 3 to step 2 and the same packet. The words below say: steps, yes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
