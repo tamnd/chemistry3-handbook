@@ -15,7 +15,7 @@ Now back to the two sheets of the opening. Both tubes held vanillin, and all fiv
 | $\ce{OCH3}$ | 3.84 | 3.83 | −0.01 |
 
 ::: figure fig:shi-vanillin-moves {fig=a2-07-vanillin-moves width=1}
-Each hydrogen of vanillin in the two solvents, joined by a line. Two lines hardly lean, and two lean a lot. Shifts of the records 597 (in DMSO, by Francisca Jofre, Mark Anderson and John Markley) and 343 (in water, by Qiu Cui, Ian Lewis, Francisca Jofre, Mark Anderson and John Markley) of the BMRB, 500 MHz.
+Each hydrogen of vanillin in the two solvents, joined by a line. Two lines hardly lean, and two lean far. Shifts of the records 597 (in DMSO, by Francisca Jofre, Mark Anderson and John Markley) and 343 (in water, by Qiu Cui, Ian Lewis, Francisca Jofre, Mark Anderson and John Markley) of the BMRB, 500 MHz.
 :::
 
 The molecule is the same, so why does it answer differently? Because the shielding belongs to a molecule *in its place*. Around it stand other molecules, and they touch its cloud. DMSO holds on to the hydrogen of an OH. Water does this too, and it also holds on to the oxygen atoms. Charges close by pull at the cloud or push it. All of this is small compared with a chemical bond, and it moves a signal by a tenth of a ppm or a few tenths.

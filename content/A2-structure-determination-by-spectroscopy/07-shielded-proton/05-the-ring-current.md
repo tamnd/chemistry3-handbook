@@ -50,7 +50,7 @@ At 120 °C the same sample shows *one* signal, at 5.45 ppm. What happened to the
 In the hot sample the ring twists quickly, and each hydrogen is now inside, now outside. The instrument is slow against this, so it sees the mean. All eighteen take part:
 $$ \delta = \frac{12 \times 9.25 + 6 \times (-2.9)}{18} = \frac{111.0 - 17.4}{18} = 5.20\ \text{ppm} . $$
 
-The measured line is at 5.45, a quarter of a ppm away. The two places themselves move a little with the temperature, and we have used the numbers of the cold sample. The size is right, and one more thing is worth a look: the simple mean of the two numbers, 3.2, is clearly wrong. Twelve hydrogens weigh more than six.
+The measured line is at 5.45, a quarter of a ppm away. The two places themselves move a little with the temperature, and we have used the numbers of the cold sample. The size is right, and one more thing is worth a look: the simple mean of the two numbers, 3.2, does not fit at all. Twelve hydrogens weigh more than six.
 :::
 
 ## A ring with groups on it {#sec:shi-pushes}

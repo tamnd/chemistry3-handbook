@@ -32,9 +32,9 @@ $$ B = B_0\,(1 - \sigma) . $$ {#eq:shi-shielded-field}
 The number $\sigma$ is the **shielding of the nucleus**. It has no unit, and it belongs to one place in one molecule. More electrons round the nucleus mean a larger $\sigma$.
 :::
 
-How large is it? For the protons in water the shielding is known well: $25.67 \times 10^{-6}$ [@codata2022]. In a magnet of 9.40 T the cloud takes away 0.00024 T, about five times the field of the Earth. That is a lot for a compass needle, and it is only 26 millionths of the magnet. Now you see why Chapter 6 needed an instrument that can tell parts of a million, and why it gave the shift in ppm.
+How large is it? For the protons in water the shielding is known well: $25.67 \times 10^{-6}$ [@codata2022]. In a magnet of 9.40 T the cloud takes away 0.00024 T, about five times the field of the Earth. A compass needle would notice it, and it is only 26 millionths of the magnet. Now you see why Chapter 6 needed an instrument that can tell parts of a million, and why it gave the shift in ppm.
 
-There is one more thing in the definition, and it is easy to miss. The current is there *because* the magnet is there. In a field that is twice as strong, the cloud answers twice as strongly. That is why $\sigma$ is a plain number, and @sec:shi-same-number lives from it.
+There is one more thing in the definition, and people often miss it. The current is there *because* the magnet is there. In a field that is twice as strong, the cloud answers twice as strongly. That is why $\sigma$ is a plain number, and @sec:shi-same-number lives from it.
 
 ## Fewer electrons, more to the left {#sec:shi-left}
 
@@ -77,7 +77,7 @@ More pull, more to the left. The four halogens lie on a straight line. Carbon an
 
 The four points lie on a line. Do you trust it? Then ask it for something that it has not seen. For a $\ce{CH3}$ beside another carbon atom (electronegativity 2.55) the line gives 2.0, and the measured value on a chain is 0.8. For oxygen (3.44) it gives 3.5, and an alcohol has 3.3. So the direction is right in every case, and the straight line is a gift of the four halogens. Electronegativity is not the whole story. The electrons of the neighbour itself also move in the field of the magnet, and a large atom like iodine has many of them.
 
-The pull also gets weaker with the distance. In a chain of single bonds the $\ce{CH3}$ beside a chlorine atom is at 3.0. In ethyl ethanoate the $\ce{CH2}$ next to the oxygen atom is at 4.12, and the $\ce{CH3}$ one carbon further away is only at 1.26 [@fulmer2010]. *A proton knows a lot about its nearest neighbour, a little about the next one, and almost nothing about the rest.*
+The pull also gets weaker with the distance. In a chain of single bonds the $\ce{CH3}$ beside a chlorine atom is at 3.0. In ethyl ethanoate the $\ce{CH2}$ next to the oxygen atom is at 4.12, and the $\ce{CH3}$ one carbon further away is only at 1.26 [@fulmer2010]. *A proton knows much about its nearest neighbour, a little about the next one, and almost nothing about the rest.*
 
 ::: check chk:shi-order-of-four
 @fig:shi-check-four shows four molecules, and each has one $\ce{CH3}$ in colour.
