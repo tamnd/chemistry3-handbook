@@ -5,7 +5,7 @@ title: Solutions
 ## Answers to the checks
 
 ::: answer chk:alk-first-arrow
-Each first arrow starts at the second line of the double bond. In the first line it ends at the hydrogen atom of $\ce{HBr}$, and the second arrow goes from the bond $\ce{H-Br}$ to bromine. In the second line it ends at the near bromine atom, and the second arrow goes from the bond $\ce{Br-Br}$ to the far one. In the third line it ends at a hydrogen atom of $\ce{H3O+}$, and the second arrow goes from this bond $\ce{O-H}$ to oxygen. In all three lines no arrow starts at a carbon atom, a proton or a plus sign.
+Each first arrow starts at the second line of the double bond. In A it ends at the hydrogen atom of $\ce{HBr}$, and the second arrow goes from the bond $\ce{H-Br}$ to bromine. In B it ends at the near bromine atom, and the second arrow goes from the bond $\ce{Br-Br}$ to the far one. In C it ends at a hydrogen atom of $\ce{H3O+}$, and the second arrow goes from this bond $\ce{O-H}$ to oxygen. In none of the three does an arrow start at a carbon atom, a proton or a plus sign.
 :::
 
 ::: answer chk:alk-order-alkenes
