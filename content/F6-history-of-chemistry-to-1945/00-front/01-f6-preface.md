@@ -4,7 +4,7 @@ title: Preface
 
 "Nothing is lost, nothing is created, everything is transformed." Antoine Lavoisier said it, people tell, and perhaps you have met the sentence in a lesson or on a poster. On which page did he write it?
 
-You can look. His book of 1789 was put into English one year later, and the whole text is free to read. In the chapter on wine, where sugar goes away and alcohol and a gas appear, he says that in all operations of art and nature "nothing is created; an equal quantity of matter exists both before and after the experiment" [@lavoisier1790, part I, chapter XIII]. The idea is there. The three short parts with their nice rhythm are not. We searched the English text from the first page to the last and did not find them. Somebody later made the sentence shorter and better, and nobody told the readers.
+You can look. His book of 1789 was put into English one year later, and the whole text is free to read. In the chapter on wine, where sugar goes away and alcohol and a gas appear, he says that in all operations of art and nature "nothing is created; an equal quantity of matter exists both before and after the experiment" [@lavoisier1790, part I, chapter XIII]. The idea is there. The three short parts with their nice rhythm are not. We searched the English text from the first page to the last and did not find them. Somebody later made the sentence shorter and better, and we do not know who.
 
 Is that important? The chemistry is the same. But a person who has once compared a famous sentence with its page reads the next famous sentence in another way. This volume wants to make you that person.
 
