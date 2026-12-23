@@ -61,12 +61,12 @@ Now back to the prediction from the first page. The friend had calcium in a glas
 | --- | --: | --: | --: | --: | --: | --: |
 | 10 | 10.25 | 4.79 | 6.48 | 8.16 | 3.4 | 0.02 % |
 | 7 | 7.39 | 4.70 | 5.05 | 5.39 | 0.7 | 0.45 % |
-| 5 | 4.26 | 3.50 | 3.52 | 3.53 | 0.03 | 15 % |
+| 5 | 4.26 | 3.50 | 3.52 | 3.53 | 0.02 | 15 % |
 
 At pH 5 there is no cliff at all (@fig:edt-three-cliffs). The titration does not work badly. It does not work. The constant of the table, $5 \times 10^{10}$, is as large as before, and it does not help, because the hands are busy.
 
 ::: figure fig:edt-three-cliffs {fig=a1-07-three-ph-three-cliffs interactive=cliff-by-constant width=1}
-The same calcium at pH 10, 7 and 5. The curves are one curve until shortly before the end. In the web edition you choose the conditional constant and the concentration, and the height of the jump is written beside the curve.
+The same calcium at pH 10, 7 and 5. The curves are one curve until shortly before the end. The jump is counted from 12.40 to 12.60 mL. In the web edition you choose the conditional constant and the concentration, and the height of the jump is written beside the curve.
 :::
 
 Notice where the curves part. In front of the end they lie on each other, because there the free calcium is what is left over, and no constant is asked. Behind the end each one climbs to its own $\log_{10} K'$ and stays. So the constant sets the ceiling, and the concentration sets the floor. The cliff is what fits between the two.

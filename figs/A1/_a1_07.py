@@ -19,7 +19,7 @@ CLAW = TITRANT
 CA, MG, ZN, AL, FE, NI = ANALYTE, PRODUCT, "#475569", "#7E22CE", "#9A3412", "#4D7C0F"
 EDGE, INK = "#9AA3AF", "#1F2937"
 RED, VIOLET, BLUE = "#B0204C", "#7B3FA0", "#2456C8"          # the flask with calmagite: wine red, both, blue; our shades
-LOGK = {**LOGK_EDTA, "Ni": 18.62, "Cd": 16.46}
+LOGK = {**LOGK_EDTA, "Fe": LOGK_EDTA["Fe(III)"], "Ni": 18.62, "Cd": 16.46}
 DYE = {"Mg": 5.69, "Ca": 3.64}                               # log K' of calmagite at pH 10
 
 
@@ -82,8 +82,8 @@ def ring(c, x, y, r=0.2, holds=None, turn=60, protons=0, colour=CLAW, width=2.0)
     a = math.radians(turn)
     c.arc((x, y), r, turn + 36, turn + 324, n=30, color=colour, width=width)
     for k in range(protons):
-        t = a + math.pi + (k - (protons - 1) / 2) * 1.15
-        c.circle((x + 0.42 * r * math.cos(t), y + 0.42 * r * math.sin(t)), 0.055, n=12, fill=INK, color=INK, width=0.4)
+        t = a + math.pi + (k - (protons - 1) / 2) * 1.7
+        c.circle((x + 0.45 * r * math.cos(t), y + 0.45 * r * math.sin(t)), 0.055, n=12, fill=INK, color=INK, width=0.4)
 
 
 ORDER = ("O", "O", "N", "N", "O", "O")

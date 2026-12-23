@@ -37,7 +37,7 @@ When half of the dye holds the metal, pM is equal to the logarithm of its consta
 
 With calcium it does not fit. The dye turns at pCa = 3.64, and the cliff runs from 4.79 to 8.16. Before the cliff has even begun, the colour is gone.
 
-@fig:edt-trace shows it with the flask of 2.50 mmol/L. With only calcium, a tenth of the dye is blue after 1.9 mL. At 11.1 mL it is half blue, and at 12.3 mL nearly all of it. You would see a red that fades slowly, from the first millilitres on, and never know when to stop.
+@fig:edt-trace shows it with the flask of 2.50 mmol/L. With only calcium, a tenth of the dye is blue before 2 mL have run in. At 11.1 mL it is half blue, and at 12.3 mL nearly all of it. You would see a red that fades slowly, from the first millilitres on, and never know when to stop.
 
 ::: figure fig:edt-trace {fig=a1-07-trace-of-magnesium width=1}
 The share of the dye that is still red, for three waters with the same 2.50 mmol/L of metal. Only the first one has no magnesium. The end is at 12.50 mL for all of them.
@@ -57,7 +57,7 @@ What if the hand of the dye is the stronger one? Then the colour never changes. 
 Two flasks after the end, with free claws in both. Left, the dye has given its metal away. Right, another metal sits on the dye, and no claw gets it.
 :::
 
-There are two ways into this trap. The constant of the dye with the metal can be larger than that of EDTA. Or it is smaller, but the metal leaves the dye so slowly that no one waits for it. Aluminium is a known case: it blocks several dyes quickly, and with EDTA itself it reacts slowly [@yang2006]. And it needs little. If a trace of such a metal is in your water, it finds the dye, for there is little dye as well. Section 7.5 has two ways out.
+There are two ways into this trap. The constant of the dye with the metal can be larger than that of EDTA. Or it is smaller, but the metal leaves the dye so slowly that no one waits for it. Aluminium is a known case: it blocks several dyes quickly, and with EDTA itself it reacts slowly [@yang2006]. And it needs little. If a trace of such a metal is in your water, it finds the dye, for there is little dye as well. @sec:edt-hide-it and @sec:edt-way-back have two ways out.
 
 There is a third trouble, simpler than these two. A dye is no use in a flask that has a strong colour of its own. Copper with ammonia is deep blue, and a change from red to blue in there can hardly be seen. Then an instrument has to look for you, one that sees a single colour or feels the metal with an electrode.
 
