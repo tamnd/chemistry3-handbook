@@ -1,0 +1,40 @@
+# P4, chapter 8. The height of the pass stays, and the reader sets its width. The model: 6 walkers per hour for each metre, and the entropy that a factor of the
+# same size would be, R ln(width/10 m). An invented pass. The still picture is figs/P4/p4-08-narrow-the-pass.py: 20 m.
+inputs:
+  - key: w
+    label: {en: "Width of the pass (m)", vi: "Bề rộng của đèo (m)"}
+    min: 1
+    max: 40
+    step: 1
+    start: 10
+readout:
+  - key: hour
+    label: {en: "Walkers per hour", vi: "Số người mỗi giờ"}
+    digits: 0
+  - key: times
+    label: {en: "Times as many as with 10 m", vi: "Gấp mấy lần so với 10 m"}
+    digits: 1
+  - key: ds
+    label: {en: "Entropy of activation against 10 m", vi: "Entropy hoạt hoá so với 10 m"}
+    unit: "J/(K mol)"
+    digits: 1
+say:
+  same:
+    en: "This is the pass for comparison: 10 m wide, 60 walkers per hour. Make it narrow, then wide."
+    vi: "Đây là đèo để so sánh: rộng 10 m, 60 người mỗi giờ. Hãy làm nó hẹp lại, rồi rộng ra."
+  tight:
+    en: "Tight. The height is the same, and only {hour} people come through in an hour."
+    vi: "Chặt. Độ cao vẫn vậy, mà mỗi giờ chỉ có {hour} người đi qua."
+  loose:
+    en: "Loose. {times} times as many come through, and nobody had to climb less."
+    vi: "Lỏng. Số người đi qua gấp {times} lần, mà không ai phải leo ít hơn."
+# By hand at 20 m: 8.314463 ln 2 = 5.763.
+checks:
+  - in: {w: 10}
+    out: {hour: 60, times: 1, ds: 0, say: same}
+  - in: {w: 20}
+    out: {hour: 120, times: 2, ds: 5.76314632154, say: loose}
+  - in: {w: 2}
+    out: {hour: 12, times: 0.2, ds: -13.3816113589, say: tight}
+  - in: {w: 40}
+    out: {hour: 240, times: 4, ds: 11.5262926431, say: loose}

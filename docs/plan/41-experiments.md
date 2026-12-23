@@ -34,6 +34,7 @@ Safety glasses are in every kit from middle school on. The first lab of each vol
 | Volume | Lab | What the reader finds |
 | --- | --- | --- |
 | S1 | Which cloth keeps teddy dry? Count spoons of cold water until the first drip, with the same spoon and the same size of cloth | A fair test: only the cloth is different, and a picture graph shows the best raincoat |
+| S2 | The trial of the can: one closed can from the refrigerator and one from the cupboard, wiped with white paper after a quarter of an hour | The drops on a cold can come from the air and not through the wall |
 | S6 | Three ways to keep an apple slice from turning brown | A fair test with one change at a time |
 | S9 | Weigh two cups, Epsom salt in water and washing soda in water, before and after they are mixed; then do the same with baking soda and vinegar in an open cup | A white solid appears and the mass stays the same; in the second one the gas leaves and takes its mass with it |
 | S10 | A pH scale from red cabbage | Order twelve kitchen things from acid to base |

@@ -1,0 +1,13 @@
+key: usgssalt2025
+type: report
+authors: [U.S. Geological Survey]
+title: "Salt, in Mineral Commodity Summaries 2025"
+publisher: U.S. Geological Survey
+year: 2025
+pages: "150"
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-salt.pdf
+accessed: 2026-12-23
+open: true
+note: "In 2024 about 41 percent of the salt used in the United States went onto roads against ice."
+uses:
+  P3/11: "How much of the salt goes onto roads."
