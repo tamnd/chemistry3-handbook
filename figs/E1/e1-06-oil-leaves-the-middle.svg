@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-06-oil-leaves-the-middle from figs/E1/e1-06-oil-leaves-the-middle.py, function leaves; fig:pan-dry-spot -->
-<metadata id="m3-figure">{"name": "e1-06-oil-leaves-the-middle", "source": "figs/E1/e1-06-oil-leaves-the-middle.py", "function": "leaves", "labels": ["fig:pan-dry-spot"], "sha256": "c6daf7bf15d33d24fedc446a16d61f0b2b3d5dd92f4cd6d4771d954ba8de80ac", "kind": "drawing", "alt": "Three cuts through the same pan over a flame. First a level layer of oil covers the floor. Then the layer is thin in the middle and thick at the rim, with arrows that point outward. Last the middle is bare, with oil only at the two sides."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-oil-leaves-the-middle", "source": "figs/E1/e1-06-oil-leaves-the-middle.py", "function": "leaves", "labels": ["fig:pan-dry-spot"], "sha256": "52d86c7d822fe4d4cb3883f06516149e017e37672db3e67c219fab8ed8253020", "kind": "drawing", "alt": "Three cuts through the same pan over a flame. First a level layer of oil covers the floor. Then the layer is thin in the middle and thick at the rim, with arrows that point outward. Last the middle is bare, with oil only at the two sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
