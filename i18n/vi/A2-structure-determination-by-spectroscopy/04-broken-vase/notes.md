@@ -47,7 +47,7 @@ Các phổ trong chương này là hồ sơ. Bạn không cần đến chất n�
 | chloroethane, chất khí | bị nghi là gây ung thư; có hại cho sinh vật dưới nước |
 | 1,1-dichloroethene | có hại khi hít phải; bị nghi là gây ung thư |
 | (*E*)- và (*Z*)-1,2-dichloroethene | có hại khi hít phải; có hại cho sinh vật dưới nước |
-| ethanal | kích ứng mắt và đường thở; có thể gây ung thư; bị nghi là làm biến đổi gen |
+| ethanal | kích ứng mắt và đường thở; có thể gây ung thư; bị nghi là gây đột biến gen |
 | butanal, methyl butanoate | không có dòng nào khác |
 | hexanal | kích ứng da và mắt |
 | butan-1-ol | có hại nếu nuốt phải; gây tổn thương nặng cho mắt; kích ứng da và đường thở; gây buồn ngủ |

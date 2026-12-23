@@ -48,7 +48,7 @@ Trong **chuyển vị McLafferty**, ion của một hợp chất carbonyl chuy�
 
 Nhiều cuốn sách đếm bằng chữ Hi Lạp, bắt đầu từ láng giềng của nhóm $\ce{C=O}$: alpha, beta, gamma. Khi ấy carbon 4 của ta là carbon gamma, và nguyên tử hydrogen là "hydrogen gamma". Vẫn là chỗ ấy.
 
-Việc này nhanh đến đâu? Năm 2023, một nhóm ở Michigan khởi động phản ứng bằng một chớp sáng ngắn, rồi dùng chớp sáng thứ hai để hỏi xem nó đã đi đến đâu. Trong pentan-2-one, nguyên tử hydrogen cần khoảng 0,1 pico giây. Liên kết cần khoảng 16 pico giây, lâu gấp hơn một trăm lần [@stamm2023]. Vậy đây là hai bước chứ không phải một, và bước chậm là liên kết đứt. Họ tạo ion bằng ánh sáng chứ không bằng electron nhanh, nên trong máy của ta các khoảng thời gian có thể khác.
+Việc này nhanh đến đâu? Năm 2023, một nhóm ở Michigan khởi động phản ứng bằng một chớp sáng ngắn, rồi dùng chớp sáng thứ hai để hỏi xem nó đã đi đến đâu. Trong pentan-2-one, nguyên tử hydrogen cần khoảng 0,1 picô giây. Liên kết cần khoảng 16 picô giây, lâu gấp hơn một trăm lần [@stamm2023]. Vậy đây là hai bước chứ không phải một, và bước chậm là liên kết đứt. Họ tạo ion bằng ánh sáng chứ không bằng electron nhanh, nên trong máy của ta các khoảng thời gian có thể khác.
 
 ::: remark rem:frg-why-six (Vì sao là sáu?)
 Nếu vòng có năm nguyên tử thì nguyên tử hydrogen phải đến từ carbon 3, và vòng bị bẻ cong đến mức O và H không hướng vào nhau. Nếu có bảy nguyên tử hoặc nhiều hơn thì mạch phải ở đúng một trong vài hình dáng mới đưa được hai đầu lại gần nhau. Bạn đã gặp lí do ấy trong O1, nơi vòng sáu khép lại dễ nhất. Ở đây chúng tôi không nêu con số nào cho ion, vì chúng tôi không có nguồn cho nó.

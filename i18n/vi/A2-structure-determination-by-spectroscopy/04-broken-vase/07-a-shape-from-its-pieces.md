@@ -79,7 +79,7 @@ Phổ khối lượng làm với nhà hoá học đúng như thế. Danh sách g
 
 Mạch thật còn khó hơn. Các ô giấy vướng vào nhau, và một nhánh chật chội không có chỗ trên tờ giấy. Nguyên tử carbon thì có nhiều chỗ hơn. Mười hai nguyên tử tạo thành 355 mạch, với nhiều nhất bốn láng giềng cho mỗi nguyên tử, và 72 mạch trong số đó hợp với tám con số của chúng tôi.
 
-## Không ra kết quả?
+## Không thành công?
 
 Đây là những nguyên nhân mà chúng tôi nghĩ đến.
 

@@ -35,10 +35,10 @@ readout:
 say:
   short:
     en: "The shortest chain that can do it. Carbon 4 is the end, and ethene leaves."
-    vi: "Mạch ngắn nhất làm được việc này. Carbon 4 là đầu mạch, và ethene rời đi."
+    vi: "Mạch ngắn nhất làm được việc này. Carbon 4 là cuối mạch, và ethene rời đi."
   far:
     en: "The longer chain makes the alkene heavier. The peak of the ion does not move."
-    vi: "Mạch dài hơn làm alkene nặng hơn. Pic của ion không dịch chuyển."
+    vi: "Mạch dài hơn làm alkene nặng hơn. Pic của ion không dịch chỗ."
   near:
     en: "A CH₃ group on carbon 2 stays with the ion. Each one moves the peak up by 14."
     vi: "Nhóm CH₃ trên carbon 2 ở lại với ion. Mỗi nhóm đẩy pic sang phải 14 đơn vị."
