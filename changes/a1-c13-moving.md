@@ -1,0 +1,1 @@
+- Added: Three moving figures in A1 Chapter 13: the bones of a result grow with the seven verbs, one source of a budget gets better while the total follows, and analyses are thrown with dice.
