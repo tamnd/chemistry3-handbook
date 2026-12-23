@@ -1,0 +1,13 @@
+key: vanthoff1887
+type: article
+authors: [Jacobus Henricus van 't Hoff]
+title: "The role of osmotic pressure in the analogy between solutions and gases"
+journal: Zeitschrift für physikalische Chemie
+volume: 1
+year: 1887
+pages: "481"
+url: https://archive.org/details/moderntheoryofso00jonerich
+open: true
+note: "Read in English in Harry C. Jones (editor), The Modern Theory of Solution, Harper and Brothers, 1899, pages 13 to 42. Pages 17 to 20 have the pressures that Pfeffer measured with sugar, and the solutions in which blood corpuscles keep their size."
+uses:
+  P3/11: "Who saw the gas law in the osmotic pressure, and from which numbers."

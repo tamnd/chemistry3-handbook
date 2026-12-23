@@ -26,7 +26,7 @@ Why are the numbers negative? We count from the place where the electron is free
 Which light comes from the drop from step 3 to step 2, and which from step 4 to step 2?
 
 **From 3 to 2.** The electron goes from −1.51 eV to −3.40 eV. The difference is 3.40 − 1.51 = 1.89 eV. So the wavelength is
-$$ \lambda = \frac{1240}{1.89} = 656\ \mathrm{nm}. $$
+$$ \lambda = \frac{1240}{\qty{1.89}{}} = 656\ \mathrm{nm}. $$
 This is the red line.
 
 **From 4 to 2.** The difference is 3.40 − 0.85 = 2.55 eV, and 1240/2.55 = 486 nm. This is the blue green line.

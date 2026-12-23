@@ -1,0 +1,33 @@
+# S14, chapter 10. A flat net of 40 molecules melts from the right, five molecules at a time. The still picture is
+# figs/S14/s14-10-melt-the-net.py. The change of the level is drawn larger than it is; the number under the picture is the real one.
+uses: space
+inputs:
+  - key: melted
+    label: {en: "Melted molecules, of 40", vi: "Số phân tử đã tan chảy trong 40 phân tử"}
+    min: 0
+    max: 40
+    step: 5
+    start: 0
+readout:
+  - key: room
+    label: {en: "Room of one gram", vi: "Thể tích của một gam"}
+    unit: "cm³"
+    digits: 3
+say:
+  ice:
+    en: "All of it is ice. The dotted lines hold the molecules apart, and the holes stay empty."
+    vi: "Tất cả là nước đá. Các liên kết hydrogen giữ các phân tử cách xa nhau, và các lỗ vẫn trống."
+  both:
+    en: "Ice and water. Where the net is broken, molecules slip into the holes, and the level is lower."
+    vi: "Nước đá và nước. Ở chỗ mạng lưới bị phá vỡ, các phân tử lọt vào các lỗ trống, và mực nước thấp hơn."
+  water:
+    en: "All of it is water. The same 40 molecules need less room than before."
+    vi: "Tất cả là nước lỏng. Vẫn 40 phân tử đó cần ít chỗ hơn trước."
+# From a second program: the room of a gram from the densities at 0 degrees Celsius, 0.9167 and 0.99984 grams per cubic centimetre.
+checks:
+  - in: {melted: 0}
+    out: {room: 1.0908694229300753, molecules: 40, say: ice}
+  - in: {melted: 20}
+    out: {room: 1.0455147242670861, molecules: 40, say: both}
+  - in: {melted: 40}
+    out: {room: 1.0001600256040968, molecules: 40, say: water}
