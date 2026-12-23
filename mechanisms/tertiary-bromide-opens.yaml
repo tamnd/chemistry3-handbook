@@ -1,0 +1,10 @@
+# One curved arrow: the pair of the bond from carbon to bromine goes to the bromine atom, and two ions are there.
+id: tertiary-bromide-opens
+name: the first step of 2-bromo-2-methylpropane in ethanol
+states:
+  - smiles: "[CH3:1][C:2]([CH3:3])([CH3:4])[Br:5]"
+    xy: {1: [0, 1], 2: [0, 0], 3: [-1, 0], 4: [0, -1], 5: [1.15, 0]}
+    arrows:
+      - {from: 2-5, to: 5}
+  - smiles: "[CH3:1][C+:2]([CH3:3])[CH3:4].[Br-:5]"
+    xy: {1: [0.5, 0.866], 2: [0, 0], 3: [-1, 0], 4: [0.5, -0.866], 5: [1.9, 0]}

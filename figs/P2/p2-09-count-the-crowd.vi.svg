@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="116.21pt" viewBox="0 0 378.1 116.21">
 <!-- figure p2-09-count-the-crowd from figs/P2/p2-09-count-the-crowd.py, function count_the_crowd; fig:buf-count-the-crowd -->
-<metadata id="m3-figure">{"name": "p2-09-count-the-crowd", "source": "figs/P2/p2-09-count-the-crowd.py", "function": "count_the_crowd", "labels": ["fig:buf-count-the-crowd"], "sha256": "972e05dff532a97e2c5aa924ddfb984353d356130c6b64ad49a1d422e76eb95f", "kind": "graph", "sidecar": "b036bec86d4945f06918c94be9444b08a0670559bf567e961f6da8ac6afaaef1", "alt": "Two columns of bars for four ions in mmol for each kilogram of water. Amounts: potassium 8.7, dihydrogenphosphate 8.7, sodium 60.9, hydrogenphosphate 30.4. In the ionic strength they count 4.3, 4.3, 30.4 and 60.9, together 100."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-count-the-crowd", "source": "figs/P2/p2-09-count-the-crowd.py", "function": "count_the_crowd", "labels": ["fig:buf-count-the-crowd"], "sha256": "972e05dff532a97e2c5aa924ddfb984353d356130c6b64ad49a1d422e76eb95f", "kind": "graph", "sidecar": "b649c30bf4190273531a24424be135ade7c5426292424fdf0d885d3c9073d666", "alt": "Two columns of bars for four ions in mmol for each kilogram of water. Amounts: potassium 8.7, dihydrogenphosphate 8.7, sodium 60.9, hydrogenphosphate 30.4. In the ionic strength they count 4.3, 4.3, 30.4 and 60.9, together 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

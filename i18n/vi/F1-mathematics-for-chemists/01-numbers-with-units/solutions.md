@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:read-the-head
-1. $\eta = 890{,}0$ µPa s, và một micropascal là $10^{-6}$ Pa. Vậy $\eta = 8{,}900 \times 10^{-4}$ Pa s.
+1. $\eta = 890{,}0$ µPa s, và một micrôpascal là $10^{-6}$ Pa. Vậy $\eta = 8{,}900 \times 10^{-4}$ Pa s.
 2. Ô ấy nói rằng $10^3\,c = 2{,}5$ mol/L, vậy $c = 2{,}5 \times 10^{-3}$ mol/L.
 3. $10^4\,c/(\mathrm{mol/L})$ hoặc $c/(10^{-4}\,\mathrm{mol/L})$. Cả hai đều cho 4,2.
 4. Một milimét là 1000 µm, nên một milimét khối là $1000^3 = 10^9$ micrômét khối.
@@ -147,7 +147,7 @@ kg/m³; µPa s; mN/m; J/(g K); kPa; 10⁻⁹ m²/s. Tiêu đề với g/L cũng 
 ::: solution exr:uni-read-viscosity
 1. $10^3\,\mathrm{K}/T = 3{,}0$, vậy $T = 333{,}3$ K, hay 60,2 °C. Điểm nằm ở $-0{,}77$, vậy $\eta/(\mathrm{mPa\,s}) = \mathrm{e}^{-0{,}77}$ và $\eta = 0{,}46$ mPa s. Tính từ phương trình thì được 0,465.
 2. Ở 3,5, điểm nằm ở 0,19. Con số là $(0{,}19 + 0{,}77)/0{,}5 = 1{,}92$. Một đơn vị trên trục là $10^{-3}\,\mathrm{K^{-1}}$, vậy độ dốc là $1{,}92 \times 10^{3}$ K.
-3. $1{,}92 \times 10^{3}\,\mathrm{K} \times 8{,}314\,\mathrm{J/(mol\,K)} = 16{,}0$ kJ/mol. Khi nước ấm lên, $D$ tăng còn $\eta$ giảm, nên trên trục này một đường đi xuống và đường kia đi lên. Độ lớn gần nhau vì $k_\mathrm{B}T/(\eta D)$ gần như không đổi (@lab:uni-hidden-length). Khi đó $\ln D$ được thêm gần bằng phần $\ln\eta$ mất đi. Phần chênh còn lại do $T$ ở tử số, và do hai khoảng nhiệt độ khác nhau: ở kia từ 20 đến 40 °C, ở đây từ 13 đến 60 °C.
+3. $1{,}92 \times 10^{3}\,\mathrm{K} \times 8{,}314\,\mathrm{J/(mol\,K)} = 16{,}0$ kJ/mol. Khi nước ấm lên, $D$ tăng còn $\eta$ giảm, nên trên trục này một đường đi xuống và đường kia đi lên. Độ lớn gần nhau vì $k_\mathrm{B}T/(\eta D)$ gần như không đổi (@lab:uni-hidden-length). Khi đó $\ln D$ tăng thêm gần đúng bằng phần $\ln\eta$ giảm đi. Phần chênh còn lại do $T$ ở tử số, và do hai khoảng nhiệt độ khác nhau: ở kia từ 20 đến 40 °C, ở đây từ 13 đến 60 °C.
 :::
 
 ::: answer exr:uni-dye-line
@@ -244,7 +244,7 @@ Với phần 2, hãy xem @ex:uni-rate. Với phần 4, hãy hỏi khi phân tử
 1. $k_\mathrm{B}T$ có $\mathrm{kg\,m^2/s^2}$ và $\eta$ có $\mathrm{kg/(m\,s)}$. Thương của chúng có $\mathrm{m^3/s}$. Kilôgam phải biến mất, nên chỉ có thương mới làm được, và số mũ khác 1 sẽ cho đơn vị khác.
 2. $1{,}3806 \times 10^{-23} \times 298{,}15/(0{,}890 \times 10^{-3}) = 4{,}63 \times 10^{-18}\,\mathrm{m^3/s}$. Với $6{,}022 \times 10^{23}$ phân tử trong một mol và 1000 L trong một mét khối, ta được $2{,}8 \times 10^{9}$ L/(mol s).
 3. Số thứ ba. Nó lớn gấp 180 000 lần ước tính của ta, và một con số thuần tuý cỡ ấy đứng trước thì thật lạ. Số thứ hai lớn gấp 1,4 lần, và một con số chưa biết hoàn toàn có thể tạo ra chừng ấy. Số thứ nhất nằm dưới giới hạn: vài trăm lần gặp mới có một lần dẫn đến phản ứng. Bạn có thể chắc chắn về số thứ ba, nhưng không thể chắc như thế về một hằng số $3 \times 10^{10}$. Chẳng hạn, các ion trái dấu hút nhau, mà lực hút không có trong danh sách của ta.
-4. Quả cầu có bán kính gấp đôi thì dễ bị va phải gấp đôi khi nhìn từ xa. Nhưng theo $D = k_\mathrm{B}T/(6\pi\eta r)$, nó cũng đi chậm bằng một nửa. Hai tác dụng bù trừ nhau, và vì thế kích thước không xuất hiện.
+4. Quả cầu có bán kính gấp đôi thì dễ bị va phải gấp đôi khi nhìn từ xa. Nhưng theo $D = k_\mathrm{B}T/(6\pi\eta r)$, nó cũng chỉ đi nhanh bằng một nửa. Hai tác dụng bù trừ nhau, và vì thế kích thước không xuất hiện.
 :::
 
 ::: answer exr:uni-wobbling-drop

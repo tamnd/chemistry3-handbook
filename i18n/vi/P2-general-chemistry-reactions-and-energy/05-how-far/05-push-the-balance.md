@@ -56,7 +56,7 @@ $$ \ln\frac{K_2}{K_1} = -\frac{\Delta H^\circ}{R}\left(\frac{1}{T_2} - \frac{1}{
 :::
 
 ::: lean der:far-van-t-hoff
-**Máy tính đã kiểm tra điều này.** Lean kiểm tra @eq:far-van-t-hoff cho hai nhiệt độ bất kì trên không kelvin. Nó cũng kiểm tra cân bằng dịch về phía nào: $K$ lớn hơn ở nhiệt độ cao hơn đúng khi $\Delta H^\circ$ lớn hơn không. Nó coi $\Delta H^\circ$ và $\Delta S^\circ$ là không đổi. Với một phản ứng thật, điều đó đúng đến đâu thì chỉ phép đo mới nói được.
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra @eq:far-van-t-hoff cho hai nhiệt độ bất kì trên không kelvin. Nó cũng kiểm tra cân bằng dịch về phía nào: $K$ lớn hơn ở nhiệt độ cao hơn khi và chỉ khi $\Delta H^\circ$ lớn hơn không. Nó coi $\Delta H^\circ$ và $\Delta S^\circ$ là không đổi. Với một phản ứng thật, điều đó đúng đến đâu thì chỉ phép đo mới nói được.
 :::
 
 Đây là phương trình của [van 't Hoff]{.idx}, người đã dựng nên lí thuyết về cân bằng động vào những năm 1880 [@vanthoff1896]. Một phản ứng thu nhiệt có đường thẳng đi xuống theo $1/T$, nên $K$ của nó tăng khi nóng lên. Phản ứng toả nhiệt thì ngược lại. Nói ngắn gọn, *nóng lên thì có lợi cho chiều thu nhiệt*. Lí do nằm trong Chương 4. Môi trường mất đi hay được thêm phần entropy $\Delta H^\circ/T$, và cũng ngần ấy nhiệt thì khi nóng hơn lại đáng giá ít hơn.
@@ -91,7 +91,7 @@ Một tác động làm gì với $Q_\mathrm{r}/K$, trong năm trường hợp. 
 - **Thêm đá vôi vào lò nung.** Chất rắn không có mặt trong thương số. Áp suất của $\ce{CO2}$ giữ nguyên.
 - **Nitơ đi vào một hỗn hợp đang tạo ammonia, ở áp suất không đổi.** Ai cũng nghĩ sẽ có thêm ammonia. Chừng nào nitơ còn chiếm chưa đến một nửa khối khí thì đúng là như vậy. Nhưng hãy lấy 6 mol nitơ, 2 mol hydrogen và 2 mol ammonia đang cân bằng, rồi thêm 1 mol nitơ. Khối khí phồng ra và làm loãng hydrogen, chất mang số mũ 3. $Q_\mathrm{r}$ *tăng* 4 phần trăm, nên ammonia phân huỷ và lại sinh thêm nitơ.
 
-Trường hợp cuối luôn xảy ra khi nitơ đã chiếm hơn một nửa khối khí. Phần bài tập cho thấy vì sao. Ở đó quy tắc nhớ nhanh chỉ sai chiều, còn $Q_\mathrm{r}$ và $K$ chỉ đúng. Vậy hãy dùng quy tắc để đoán, và dùng thương số để trả lời.
+Trường hợp cuối luôn xảy ra khi nitơ đã chiếm hơn một nửa khối khí. Phần bài tập cho thấy vì sao. Ở đó quy tắc nhớ nhanh cho sai chiều, còn $Q_\mathrm{r}$ và $K$ cho chiều đúng. Vậy hãy dùng quy tắc để đoán, và dùng thương số để trả lời.
 
 Có một thứ không làm thay đổi cả $Q_\mathrm{r}$ lẫn $K$, đó là [chất xúc tác]{.idx}. Nó không có mặt trong thương số nào, và nó không làm thay đổi năng lượng Gibbs của các chất. Nó làm cho cả hai chiều nhanh lên bấy nhiêu lần như nhau. Hỗn hợp vẫn đi đến đúng chỗ ấy, chỉ là sớm hơn.
 

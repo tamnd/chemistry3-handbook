@@ -16,7 +16,7 @@ Hãy đếm oxygen: hai nguyên tử đi vào, một nguyên tử đi ra. Nguyê
 Hai dòng đều đủ nguyên tử. Dòng thứ nhất có hai phân tử nước. Dòng thứ hai có một phân tử của một chất khác. Các phân tử là mô hình, không theo tỉ lệ.
 :::
 
-Bây giờ cả hai dòng đều cân bằng. Bạn cứ đếm mà xem. Nhưng dòng thứ hai không còn nói về nước nữa. $\ce{H2O2}$ là hydrogen peroxide, chất có trong lọ nước oxy già bán ở hiệu thuốc để rửa vết thương, cứ một trăm phần nước thì có ba phần chất này. Bạn định mô tả một ngọn lửa tạo ra nước, thế mà lại viết về một thứ khác.
+Bây giờ cả hai dòng đều cân bằng. Bạn cứ đếm mà xem. Nhưng dòng thứ hai không còn nói về nước nữa. $\ce{H2O2}$ là hydrogen peroxide. Trong một trăm phần nước oxy già bán ở hiệu thuốc để rửa vết thương có ba phần là chất này. Bạn định mô tả một ngọn lửa tạo ra nước, thế mà lại viết về một thứ khác.
 
 Vậy trong phương trình có hai loại số, và chúng làm hai việc khác nhau. Số nhỏ bên trong công thức là [chỉ số]{.idx}. Nó cho biết một phân tử gồm những gì. Nó thuộc về chất, và thí nghiệm đã tìm ra nó. Bạn không được đụng vào nó. Số lớn đứng trước là [hệ số]{.idx}. Nó cho biết có bao nhiêu phân tử như thế tham gia. Đây là con số duy nhất mà bạn được chọn.
 

@@ -1,0 +1,50 @@
+# A1, chapter 5. 25.00 mL of a weak acid and a strong base of the same concentration. The height is the change of the pH from
+# 0.1 percent before the equivalence point to 0.1 percent after it. The still picture is figs/A1/a1-05-cliff-builder.py.
+inputs:
+  - key: pka
+    label: {en: "p<var>K</var><sub>a</sub> of the acid", vi: "p<var>K</var><sub>a</sub> của axit"}
+    min: 2
+    max: 11
+    step: 0.1
+    start: 4
+  - key: power
+    label: {en: "Concentration as a power of ten (−1 is 0.1 mol/L)", vi: "Nồng độ theo luỹ thừa của mười (−1 là 0,1 mol/L)"}
+    min: -4
+    max: 0
+    step: 0.1
+    start: -1
+readout:
+  - key: height
+    label: {en: "Height within ± 0.1 %", vi: "Chiều cao trong ± 0,1 %"}
+    unit: ""
+    digits: 2
+  - key: conc
+    label: {en: "Concentration", vi: "Nồng độ"}
+    unit: "mol/L"
+    digits: 4
+  - key: middle
+    label: {en: "pH at the equivalence point", vi: "pH tại điểm tương đương"}
+    unit: ""
+    digits: 2
+say:
+  eye:
+    en: "Two units or more. A dye that changes here shows the end point within 0.1 percent."
+    vi: "Hai đơn vị trở lên. Một chất chỉ thị đổi màu ở đây cho điểm cuối trong khoảng 0,1 phần trăm."
+  meter:
+    en: "Too low for an eye with a dye, if you want 0.1 percent. A pH meter can still use it."
+    vi: "Quá thấp đối với mắt và chất chỉ thị, nếu bạn cần 0,1 phần trăm. Máy đo pH vẫn dùng được."
+  none:
+    en: "Less than 0.4 units. The end point is lost in the slope, for an eye and nearly for a meter."
+    vi: "Dưới 0,4 đơn vị. Điểm cuối chìm trong đoạn dốc, với mắt và gần như với cả máy đo."
+# By another way: the balance of the charges with the constants, halved 170 times on [H3O+] with 50 digits.
+checks:
+  - in: {pka: 4, power: -1}
+    out: {height: 2.700053844, conc: 0.1, middle: 8.349909181, say: eye}
+  - in: {pka: 4, power: -3}
+    out: {height: 0.7782720338, conc: 0.001, middle: 7.389001755, say: meter}
+  - in: {pka: 8, power: -1}
+    out: {height: 0.09712743394, conc: 0.1, middle: 10.34851393, say: none}
+  - in: {pka: 4.8, power: -1}
+    out: {height: 1.909811933, conc: 0.1, middle: 8.749529441, say: meter}
+  - in: {pka: 3, power: 0}
+    out: {height: 4.698335807, conc: 1, middle: 8.349917895, say: eye}

@@ -107,7 +107,7 @@ Bây giờ 99,99 phần trăm là C.
 100 phân tử A trở thành gì. Vòng tròn rỗng là B và chấm đặc là C. Khi có chất xúc tác, phải có 10 000 phân tử bạn mới tìm được một B.
 :::
 
-Điều này không trái với những gì ta nói lúc trước. Ta dừng lại khi A đã hết, rất lâu trước khi B và C đi đến cân bằng với nhau. Chỗ kết thúc của con đường dài ấy vẫn không đổi. Nhưng chẳng ai chờ đến lúc đó, một tế bào sống lại càng không. Cùng một thứ đường, trong men thì thành alcohol, trong cơ bắp mỏi thì thành lactic acid, và chính các enzyme của hai loại tế bào ấy quyết định.
+Điều này không trái với những gì ta nói lúc trước. Ta dừng lại khi A đã hết, rất lâu trước khi B và C đi đến cân bằng với nhau. Chỗ kết thúc của con đường dài ấy vẫn không đổi. Nhưng chẳng ai chờ đến lúc đó, một tế bào sống lại càng không. Cùng một thứ đường, trong men thì thành alcohol, trong cơ bắp mỏi thì thành lactic acid, và chính các enzyme của hai loại tế bào ấy quyết định đường biến thành chất nào.
 
 Cho đến giờ, chất xúc tác là một đường hầm, một thứ đứng yên ở đó. Thật ra nó có tham gia. Nó làm gì ở bên trong phản ứng, và nó trở ra bằng cách nào?
 

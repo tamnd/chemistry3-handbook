@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-general-chemistry-reactions-and-energy/04-why-does-anything-happen/solutions.md
-source_hash: d6412520
+source_hash: 650d502e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

@@ -1,0 +1,6 @@
+id: 2-ethoxypropane
+name: 2-ethoxypropane
+formula: C5H12O
+charge: 0
+smiles: "CCOC(C)C"
+layout: {by: hand, xy: [[-1.732, 0], [-0.866, 0.5], [0, 0], [0.866, 0.5], [0.866, 1.5], [1.732, 0]]}
