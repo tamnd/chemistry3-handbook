@@ -4,7 +4,7 @@
 # left out. The still picture is figs/S14/s14-03-layers-in-step.py.
 inputs:
   - key: angle
-    label: {en: "Angle between beam and layer", vi: "Góc giữa chùm tia và lớp"}
+    label: {en: "Angle between beam and layer", vi: "Góc giữa chùm tia và mặt lớp"}
     unit: "°"
     min: 5
     max: 40
@@ -19,7 +19,7 @@ inputs:
 readout:
   - key: late
     label: {en: "Each layer is late by", vi: "Mỗi lớp trễ"}
-    unit: {en: "waves", vi: "bước sóng"}
+    unit: {en: "waves", vi: "sóng"}
     digits: 2
   - key: counter
     label: {en: "Counter, of the largest value", vi: "Máy đếm, so với giá trị lớn nhất"}
