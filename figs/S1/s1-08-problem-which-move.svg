@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s1-08-problem-which-move from figs/S1/s1-08-problem-which-move.py, function which_move; fig:bnd-problem-which-move -->
-<metadata id="m3-figure">{"name": "s1-08-problem-which-move", "source": "figs/S1/s1-08-problem-which-move.py", "function": "which_move", "labels": ["fig:bnd-problem-which-move"], "sha256": "2ac9e0a070ec404306d78189c705471a5cfa30ed9283cd28c82fe48513c98847", "kind": "drawing", "alt": "Four pictures of two hands with a green towel and arrows. One: the left arrow goes down round the towel, the right arrow goes up round it, and the towel is like a rope. Two: the arrows point away from each other. Three: the arrows point to each other. Four: both ends of the towel go up."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-problem-which-move", "source": "figs/S1/s1-08-problem-which-move.py", "function": "which_move", "labels": ["fig:bnd-problem-which-move"], "sha256": "66acb81742409f9bcb17a89e0672e6fd5c0b50bc5e278c7abd77dbc1d477dac7", "kind": "drawing", "alt": "Four pictures of two hands with a green towel and arrows. One: the left arrow goes down round the towel, the right arrow goes up round it, and the towel is like a rope. Two: the arrows point away from each other. Three: the arrows point to each other. Four: both ends of the towel go up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

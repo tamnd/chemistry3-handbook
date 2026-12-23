@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.82pt" height="230.13pt" viewBox="0 0 369.82 230.13">
 <!-- figure s1-08-lab-moves-chart from figs/S1/s1-08-lab-moves-chart.py, function chart; fig:bnd-moves-chart -->
-<metadata id="m3-figure">{"name": "s1-08-lab-moves-chart", "source": "figs/S1/s1-08-lab-moves-chart.py", "function": "chart", "labels": ["fig:bnd-moves-chart"], "sha256": "437339674a47737e97a55f4d68909d490669215ec75e51fac941b41b2aaf770f", "kind": "drawing", "alt": "A list with four rows and four columns. The rows are a sponge, a towel, a sock and a sheet of paper. The columns are squash, bend, twist and stretch. All boxes are empty, only paper and stretch has a line. Under the list are two faces: a happy one, it comes back, and a calm one, it stays."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-lab-moves-chart", "source": "figs/S1/s1-08-lab-moves-chart.py", "function": "chart", "labels": ["fig:bnd-moves-chart"], "sha256": "0f6421b248c277f4c7e7ba31ef90f832e1202a7513716829cedc26e376fc620c", "kind": "drawing", "alt": "A list with four rows and four columns. The rows are a sponge, a towel, a sock and a sheet of paper. The columns are squash, bend, twist and stretch. All boxes are empty, only paper and stretch has a line. Under the list are two faces: a happy one, it comes back, and a calm one, it stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

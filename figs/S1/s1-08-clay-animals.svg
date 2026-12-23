@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
 <!-- figure s1-08-clay-animals from figs/S1/s1-08-clay-animals.py, function animals; fig:bnd-clay-animals -->
-<metadata id="m3-figure">{"name": "s1-08-clay-animals", "source": "figs/S1/s1-08-clay-animals.py", "function": "animals", "labels": ["fig:bnd-clay-animals"], "sha256": "c8f3061eaa2945594fa038e5aeefc5c6d726e26a1f7ee8ebddb2c7c272b682d8", "kind": "drawing", "alt": "Three pictures of the same brown clay: a snake, a snail and a small cat."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-clay-animals", "source": "figs/S1/s1-08-clay-animals.py", "function": "animals", "labels": ["fig:bnd-clay-animals"], "sha256": "ca42742a9ac608fb2b0a5bfded3607ff189ef22385899b2fae2281b79a3af3fe", "kind": "drawing", "alt": "Three pictures of the same brown clay: a snake, a snail and a small cat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

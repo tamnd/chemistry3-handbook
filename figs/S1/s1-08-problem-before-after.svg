@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure s1-08-problem-before-after from figs/S1/s1-08-problem-before-after.py, function before_after; fig:bnd-problem-before-after -->
-<metadata id="m3-figure">{"name": "s1-08-problem-before-after", "source": "figs/S1/s1-08-problem-before-after.py", "function": "before_after", "labels": ["fig:bnd-problem-before-after"], "sha256": "1ef323bbb8bc2bfd4004690d08df84fda3d606b64aab0c6dabce48af154fdf74", "kind": "drawing", "alt": "On the left three things: one, a sheet of paper; two, a clay snake; three, a straight piece of wire. On the right three things: A, a ball of clay; B, a bent piece of wire; C, a ball of paper."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-problem-before-after", "source": "figs/S1/s1-08-problem-before-after.py", "function": "before_after", "labels": ["fig:bnd-problem-before-after"], "sha256": "9f89b2167a60acdbc10ff4463107d619eeff9b71037ca0efc8b805c0ebe3d851", "kind": "drawing", "alt": "On the left three things: one, a sheet of paper; two, a clay snake; three, a straight piece of wire. On the right three things: A, a ball of clay; B, a bent piece of wire; C, a ball of paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

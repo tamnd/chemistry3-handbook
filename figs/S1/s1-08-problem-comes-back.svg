@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure s1-08-problem-comes-back from figs/S1/s1-08-problem-comes-back.py, function six; fig:bnd-problem-comes-back -->
-<metadata id="m3-figure">{"name": "s1-08-problem-comes-back", "source": "figs/S1/s1-08-problem-comes-back.py", "function": "six", "labels": ["fig:bnd-problem-comes-back"], "sha256": "8adaba1edd1c126d3d239060447cc01a3830431458bd7771b8a51660cc7a0704", "kind": "drawing", "alt": "Six cards: a yellow sponge, a sheet of paper, a soft ball, a ball of brown clay, a pillow and a white paper cup."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-problem-comes-back", "source": "figs/S1/s1-08-problem-comes-back.py", "function": "six", "labels": ["fig:bnd-problem-comes-back"], "sha256": "7c505ab35af58954c8dacf7ac9a33cf950ee7a80ff3feff9164188ae9f1f5b93", "kind": "drawing", "alt": "Six cards: a yellow sponge, a sheet of paper, a soft ball, a ball of brown clay, a pillow and a white paper cup."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.56 1.98 L 138 1.98 L 138 90 L 2.56 90 Z M 2.56 1.98 "/>

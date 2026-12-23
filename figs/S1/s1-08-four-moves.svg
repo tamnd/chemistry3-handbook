@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure s1-08-four-moves from figs/S1/s1-08-four-moves.py, function four_moves; fig:bnd-four-moves -->
-<metadata id="m3-figure">{"name": "s1-08-four-moves", "source": "figs/S1/s1-08-four-moves.py", "function": "four_moves", "labels": ["fig:bnd-four-moves"], "sha256": "72fd10be67bbebed74a7d5ca2eaca6594ef6dd692fdc1a11c036c622b01b4f01", "kind": "drawing", "alt": "Four cards with two hands, a towel and arrows. Squash: the arrows point to each other. Bend: both ends go up. Twist: the left arrow comes down in front of the towel, and the right arrow goes up in front of it. Stretch: the arrows point away from each other."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-four-moves", "source": "figs/S1/s1-08-four-moves.py", "function": "four_moves", "labels": ["fig:bnd-four-moves"], "sha256": "dd8dbb2d9538e7ccd0b22b28a4f17407ccfdf660b5ef82a9d3a5230978764adc", "kind": "drawing", "alt": "Four cards with two hands, a towel and arrows. Squash: the arrows point to each other. Bend: both ends go up. Twist: the left arrow comes down in front of the towel, and the right arrow goes up in front of it. Stretch: the arrows point away from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

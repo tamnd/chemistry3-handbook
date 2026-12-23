@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure s1-08-comes-back from figs/S1/s1-08-comes-back.py, function comes_back; fig:bnd-comes-back -->
-<metadata id="m3-figure">{"name": "s1-08-comes-back", "source": "figs/S1/s1-08-comes-back.py", "function": "comes_back", "labels": ["fig:bnd-comes-back"], "sha256": "cc1efc98365e5eca79ca631d4dcccf744e82d5c6babd7c7b06bd382dcc891bb6", "kind": "story", "alt": "Three pictures. One: a yellow sponge lies on a table. Two: two hands squash it, and it is narrow. Three: the hands have let go, and the sponge is as wide as before."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-comes-back", "source": "figs/S1/s1-08-comes-back.py", "function": "comes_back", "labels": ["fig:bnd-comes-back"], "sha256": "3204241afbfe84130313cb38e61a829d0f02d802d11a0855141b669525395e92", "kind": "story", "alt": "Three pictures. One: a yellow sponge lies on a table. Two: two hands squash it, and it is narrow. Three: the hands have let go, and the sponge is as wide as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

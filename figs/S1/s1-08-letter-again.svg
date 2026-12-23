@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s1-08-letter-again from figs/S1/s1-08-letter-again.py, function letter_again; fig:bnd-letter-again -->
-<metadata id="m3-figure">{"name": "s1-08-letter-again", "source": "figs/S1/s1-08-letter-again.py", "function": "letter_again", "labels": ["fig:bnd-letter-again"], "sha256": "cf6666971e37fe1f9abea148fe6a427a0ed9a544340ca52bc360d5e0938a9e76", "kind": "story", "alt": "Two pictures. One: Mai pulls the ball of paper open with two hands. Two: the sheet is open. It has many lines from the folds, and it says: Dear Mai, come and play. Sam."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-letter-again", "source": "figs/S1/s1-08-letter-again.py", "function": "letter_again", "labels": ["fig:bnd-letter-again"], "sha256": "2d430ade3862a2a63f023ef01b6b306275b9dfec7c8d28502245aa369886a566", "kind": "story", "alt": "Two pictures. One: Mai pulls the ball of paper open with two hands. Two: the sheet is open. It has many lines from the folds, and it says: Dear Mai, come and play. Sam."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
