@@ -19,17 +19,19 @@ The text has the licence CC BY-NC-SA 4.0: share it and change it, name the sourc
 
 ## The data
 
-The data labs and many figures use measurements of other people. Each set stands in `data/F2` with a script that gets it or checks it, the licence that we read, and a note on its errors. Six of the tables were typed twice, and a program compared the two typings. No person has checked them against the source yet.
+The data labs and many figures use measurements of other people. Each set stands in `data/F2` with a script that gets it or checks it, the licence that we read, and a note on its errors. The tables of six sets were typed twice, and a program compared the two typings. No person has checked them against the source yet.
 
 Three sets are not measurements, and the table marks them in bold. They are there for practice. They say nothing about a real flask, and nobody should cite them.
 
 | Folder | What it holds | Source |
 | ------------------ | -------------------------- | ------------------ |
 | `benzoic-plates` | **invented**: the plates of four groups that clean one acid | a script of this book |
+| `csb-lab-incidents` | 261 incidents in laboratories of the United States, without names | [@csblabincidents2018] |
 | `csb-ttu-lessons` | fourteen facts from the report on an explosion | [@csb2011] |
 | `flask-tolerances` | how wrong flasks, pipettes and burettes were allowed to be | [@hughes1959] |
 | `ghs-registry` | 262 substances of this series and their hazard lines | [@clp2026] |
 | `lab-habits-2016` | who says that they wear a coat and glasses; only the summary was read | [@schroeder2016] |
+| `melting-points` | 75 printed melting points of six white solids | [@bradley2014], [@pubchem2026] |
 | `paper-1944` | how far amino acids walk on paper | [@consden1944] |
 | `plate-of-three` | how far three substances climb on a plate | [@pyka2018] |
 | `salt-standards` | **simulated**: six flasks of salt solution and their check | a script of this book |

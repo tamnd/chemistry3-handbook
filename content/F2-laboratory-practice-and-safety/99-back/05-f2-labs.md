@@ -20,6 +20,7 @@ The kit is in @sec:f2-kit, with the rules that hold for each of these labs. The 
 | @lab:dis-which-layer | Which one is the water? | K, P | Which of two layers is the water? |
 | @lab:dis-window-still | Fresh water under a cold lid | K, P | Can water leave its salt behind without boiling? |
 | @lab:tlc-colours-walk | Is the green one colour or two? | K, P | Is a green food colour one substance or two? |
+| @lab:mel-ice-with-a-stranger | Ice with a stranger | K, P, M, with an adult | How far does salt lower the melting of ice? |
 | @lab:nbk-hand-it-over | Hand it over | K, P, M | Can another person repeat your work from your page? |
 | @lab:was-shelf-map | A map of your own cupboard | K, with an adult | Who stands beside whom in the cupboard? |
 | @lab:was-ten-bowls | Six cups and one drop | K, P | Where is the colour when you cannot see it any more? |
@@ -57,9 +58,11 @@ You need a spreadsheet, or a pencil and some patience. The files are in the fold
 | @lab:cry-five-curves | Five curves | Which of five solids can be cleaned from water? |
 | @lab:dis-solvents | Ten solvents and a spoon of salt | Which solvent lies above the water, and which below? |
 | @lab:tlc-measure-a-photo | Measure a photograph | What can you measure on a photograph of a plate? |
+| @lab:mel-many-values | Six white solids in 75 sources | Which of many printed melting points is right? |
 | @lab:air-classes | The flame and the sentence | Which substances burn by themselves in air, and how does the label say it? |
 | @lab:nbk-old-page | A page from 1886 | What did a student of 1886 see, and what did the student conclude? |
 | @lab:was-sort-the-registry | Forty bottles on paper | Into how many groups do forty bottles go? |
+| @lab:emg-csb-list | Two hundred and sixty-one lines | How do you tell a pattern of the laboratories from a pattern of the hands that wrote the list? |
 
 ## In a teaching laboratory
 
@@ -71,3 +74,4 @@ These pages are there for reading. You learn what you will see, and on the day i
 | @lab:cry-benzoic | Four groups clean one acid | Which of four groups washed too much? |
 | @lab:dis-coloured-water | The first part and the last | Where does the salt go, and where the colour? |
 | @lab:tlc-plate | Is it aspirin? | Has an old tablet of aspirin fallen apart? |
+| @lab:mel-aspirin | Is it aspirin, and is it pure? | What do three tubes say, and what do two more add? |

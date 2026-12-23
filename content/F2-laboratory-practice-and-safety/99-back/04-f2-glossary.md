@@ -49,10 +49,12 @@ Each line gives the plain meaning of a word and the section that explains it. Th
 | Hazardous waste | Waste that can do harm in the bin, the drain or the air, and is collected apart | @sec:was-nothing-happened |
 | Heating bath | A warm liquid or warm sand round a flask | @sec:bat-a-bath |
 | Hierarchy of controls | The order of measures: take the hazard away first, and trust what you wear last | @sec:eha-five-steps |
+| Incident report | A short page on what happened, what could have happened, what is repaired and who is told | @sec:emg-report |
 | Incompatible | Said of two substances that start something dangerous when they meet | @sec:was-never-meet |
 | Inert atmosphere | A gas round a substance that does not react with it | @sec:air-inert |
 | Laboratory notebook | The record of an experiment, written while it happens | @sec:nbk-nine-questions |
 | Layers of protection | Measures one behind the other, each with its own holes | @sec:rsk-slices-with-holes |
+| Lowering of the melting temperature | What strangers in the melt do to a solid: it melts at a lower temperature | @sec:mel-how-far |
 
 ## M to P
 
@@ -64,6 +66,7 @@ Each line gives the plain meaning of a word and the section that explains it. Th
 | Mixed melting point | A test with a mix of two solids: if they are the same, it melts like each of them | @sec:mel-plan |
 | Mobile phase | The liquid that flows past the paper or the layer and takes substances along | @sec:tlc-on-and-off |
 | Mother liquor | The liquid in which crystals have grown | @sec:cry-choosy |
+| Near miss | An event in which nobody was hurt and nothing was lost, and little was missing for an accident | @sec:emg-for-free |
 | Open apparatus | One with a free way from the inside to the air | @sec:dis-never-closed |
 | Parallax | The shift of a line when the eye moves | @sec:wei-eye |
 | Permeation | The way of a substance through a glove without a hole | @sec:eha-walk |
