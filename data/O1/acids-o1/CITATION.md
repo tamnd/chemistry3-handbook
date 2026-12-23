@@ -6,14 +6,14 @@ The table has the constants of three printed collections: E. P. Serjeant and B. 
 
 ## What the numbers are
 
-The constants of 35 steps of 33 acids in water at 25 °C, the constants of 18 more acids for the problems, and the constants of two of these acids at other temperatures. Each row has the number of its record, so that a reader finds the method and the remarks in the source.
+The constants of 35 steps of 33 acids in water at 25 °C, the constants of 21 more acids for the problems, and the constants of two of these acids at other temperatures. Each row has the number of its record, so that a reader finds the method and the remarks in the source.
 
 ## Files
 
 | File | What it holds |
 | --- | --- |
 | `extract/acids.csv` | The name in this book, the formula, the halogen and how many atoms of it, the value, the record, the constant of the record, the assessment of the source and the mark of the paper in the source |
-| `extract/problems.csv` | The same columns for 18 acids that only the problems use, among them five groups at two corners of phenol |
+| `extract/problems.csv` | The same columns for 21 acids that only the problems use, among them five groups at two corners of phenol |
 | `extract/warm.csv` | The value of ethanoic acid and of chloroethanoic acid at other temperatures |
 
 ## Uncertainty
@@ -25,3 +25,4 @@ The constants of 35 steps of 33 acids in water at 25 °C, the constants of 18 mo
 - The values of dibromoethanoic, tribromoethanoic, 3-chlorobutanoic, 4-chloropentanoic and pentanoic acid and of the three simple alcohols are uncertain.
 - The source has no value for diiodoethanoic and triiodoethanoic acid.
 - The two bromopropanoic acids are concentration constants with 0.1 mol/L of potassium chloride, both from the paper `S1`. The nitro groups at the two corners of phenol are in `acids.csv`.
+- Trimethylammonioethanoic acid is the acid that betaine makes when it takes a proton. Its paper gives 1.830 at 0 °C and 1.843 at 18 °C as well. For 4-hydroxybenzaldehyde the values of four papers at low concentration of salt lie between 7.60 and 7.62. The source has no value for 3-hydroxybenzaldehyde.
