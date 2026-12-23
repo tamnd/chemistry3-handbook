@@ -11,3 +11,4 @@ open: true
 note: The form of the citation is the one that the database asks for. For P1, Chapter 9, the first ionization energy of sodium, 5.13907696 eV, the second ionization energy of sodium, 47.28636 eV, the first of caesium, 3.8939 eV, and the first two of magnesium, 7.646236 and 15.035271 eV. For P1, Chapter 7, the first ionization energies of the elements, their ground configurations, and the lowest levels of the ions with one hole in an inner subshell. For P1, Chapter 8, the ionization energies of the neutral atoms and of the ions of Na to Cl, and the energies of the levels 2p of lithium and 3p and 3d of sodium, read as single values.
 uses:
   I1/02: Up to three ionization energies of 15 elements, from lithium to thallium.
+  I1/12: "The first ionization energies of helium, neon, argon, krypton, xenon and radon, which are in data/I1/ionization-i1, and the lowest 5d level of the xenon atom, 9.89 eV. Read on 2026-12-23."
