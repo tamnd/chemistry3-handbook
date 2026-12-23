@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o1-14-share-after-n-steps from figs/O1/o1-14-share-after-n-steps.py, function share_after; fig:map-share-steps -->
-<metadata id="m3-figure">{"name": "o1-14-share-after-n-steps", "source": "figs/O1/o1-14-share-after-n-steps.py", "function": "share_after", "labels": ["fig:map-share-steps"], "sha256": "3bff86a87ced64bdc3d30249f0851230710e22de423347449405e3e82c49f63d", "kind": "graph", "alt": "What is left in percent, from 0 to 10 steps, as three rows of points that fall from 100. With 95 percent for each step 60 are left after ten steps. With 80 percent 51 are left after three steps and 11 after ten. With 60 percent 22 are left after three steps and less than 1 after ten."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-share-after-n-steps", "source": "figs/O1/o1-14-share-after-n-steps.py", "function": "share_after", "labels": ["fig:map-share-steps"], "sha256": "b8d15862b90de2c6781f12df11f3203ae5f308e01563b4523c598f5fc1308471", "kind": "graph", "alt": "What is left in percent, from 0 to 10 steps, as three rows of points that fall from 100. With 95 percent for each step 60 are left after ten steps. With 80 percent 51 are left after three steps and 11 after ten. With 60 percent 22 are left after three steps and less than 1 after ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

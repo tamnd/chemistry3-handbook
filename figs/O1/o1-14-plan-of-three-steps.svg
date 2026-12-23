@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-14-plan-of-three-steps from figs/O1/o1-14-plan-of-three-steps.py, function three_steps; fig:map-three-plan -->
-<metadata id="m3-figure">{"name": "o1-14-plan-of-three-steps", "source": "figs/O1/o1-14-plan-of-three-steps.py", "function": "three_steps", "labels": ["fig:map-three-plan"], "sha256": "5d9ca6e74d8a332c54447cf10288ebaa184bccff4ba779167e5c8b4350e0afb8", "kind": "drawing", "alt": "A plan in four stations, read from the target with open arrows: pentanenitrile, 1-bromobutane, butan-1-ol, but-1-ene. Under each open arrow stands the forward step: the cyanide ion comes in and bromide leaves; a proton and then bromide come in and water leaves; borane and then a peroxide bring in H and OH. The carbon atoms are counted: 5, 4, 4, 4."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-plan-of-three-steps", "source": "figs/O1/o1-14-plan-of-three-steps.py", "function": "three_steps", "labels": ["fig:map-three-plan"], "sha256": "f80cff08147935ed636d65107a2202c44173a8a8c2053850a944709388d5696c", "kind": "drawing", "alt": "A plan in four stations, read from the target with open arrows: pentanenitrile, 1-bromobutane, butan-1-ol, but-1-ene. Under each open arrow stands the forward step: the cyanide ion comes in and bromide leaves; a proton and then bromide come in and water leaves; borane and then a peroxide bring in H and OH. The carbon atoms are counted: 5, 4, 4, 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

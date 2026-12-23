@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure o1-04-check-which-pair from figs/O1/o1-04-check-which-pair.py, function check_which_pair; fig:psh-check-pair -->
-<metadata id="m3-figure">{"name": "o1-04-check-which-pair", "source": "figs/O1/o1-04-check-which-pair.py", "function": "check_which_pair", "labels": ["fig:psh-check-pair"], "sha256": "416731c731710c64a2f39956ac21f02752ec113d078ecc7a4f3b9865de017533", "kind": "drawing", "alt": "A molecule in a row: an NH2 group with a lone pair, marked a, a CH2 group, a carbon atom with a double bond to an oxygen atom with two lone pairs, marked b, and at the same carbon atom a second NH2 group with a lone pair, marked c."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-check-which-pair", "source": "figs/O1/o1-04-check-which-pair.py", "function": "check_which_pair", "labels": ["fig:psh-check-pair"], "sha256": "edd97648c5ecb745bb9878c10c5a953cafeb6e93278e15b9afe7f1679bd2164b", "kind": "drawing", "alt": "A molecule in a row: an NH2 group with a lone pair, marked a, a CH2 group, a carbon atom with a double bond to an oxygen atom with two lone pairs, marked b, and at the same carbon atom a second NH2 group with a lone pair, marked c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

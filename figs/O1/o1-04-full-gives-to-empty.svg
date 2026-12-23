@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure o1-04-full-gives-to-empty from figs/O1/o1-04-full-gives-to-empty.py, function full_gives_to_empty; fig:psh-full-empty -->
-<metadata id="m3-figure">{"name": "o1-04-full-gives-to-empty", "source": "figs/O1/o1-04-full-gives-to-empty.py", "function": "full_gives_to_empty", "labels": ["fig:psh-full-empty"], "sha256": "f193d5bbb9ef545d7afd7c0804af7a1767c7754e92dbb9513605f6de36c7e73f", "kind": "orbital", "alt": "Before: ammonia with a cloud on its right side that holds two electrons, and a proton with an empty round cloud, drawn with a dashed line. After: one cloud with two electrons lies between nitrogen and hydrogen, and the ion has a plus sign."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-full-gives-to-empty", "source": "figs/O1/o1-04-full-gives-to-empty.py", "function": "full_gives_to_empty", "labels": ["fig:psh-full-empty"], "sha256": "51cd1d45f05bfcd861c3b5073f00703caf0c9ff7a4b40798ec181ed611c89d8d", "kind": "orbital", "alt": "Before: ammonia with a cloud on its right side that holds two electrons, and a proton with an empty round cloud, drawn with a dashed line. After: one cloud with two electrons lies between nitrogen and hydrogen, and the ion has a plus sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

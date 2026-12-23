@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o1-14-five-questions-as-a-path from figs/O1/o1-14-five-questions-as-a-path.py, function five_questions; fig:map-gates -->
-<metadata id="m3-figure">{"name": "o1-14-five-questions-as-a-path", "source": "figs/O1/o1-14-five-questions-as-a-path.py", "function": "five_questions", "labels": ["fig:map-gates"], "sha256": "269672047d056c06ee29aaaab58dea17fe5f096b7765731a8d550f06cb4baeca", "kind": "drawing", "alt": "A path with five gates. Gate 1, electrons: which pairs are rich? Gate 2, places: where can a pair go? Gate 3, charges: what is left behind? Gate 4, shape: can the two ends meet? Gate 5, hill: which pass is the lowest? The path goes on behind the last gate."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-five-questions-as-a-path", "source": "figs/O1/o1-14-five-questions-as-a-path.py", "function": "five_questions", "labels": ["fig:map-gates"], "sha256": "208b936bf9af1c7fde2ddeffc8e1aa859ec192a9c75bdfab578e4ec7865e384a", "kind": "drawing", "alt": "A path with five gates. Gate 1, electrons: which pairs are rich? Gate 2, places: where can a pair go? Gate 3, charges: what is left behind? Gate 4, shape: can the two ends meet? Gate 5, hill: which pass is the lowest? The path goes on behind the last gate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
