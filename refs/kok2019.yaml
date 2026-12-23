@@ -1,0 +1,14 @@
+key: kok2019
+type: article
+authors: [Karel Kok, Burkhard Priemer, Wiebke Musold, Amy Masnick]
+title: "Students' conclusions from measurement data: The more decimal places, the better?"
+journal: Physical Review Physics Education Research
+volume: 15
+number: 1
+year: 2019
+doi: 10.1103/PhysRevPhysEducRes.15.010103
+url: https://d-nb.info/1182541984/34
+open: true
+note: "The article number is 010103. CC BY 4.0. Read in the copy of the German National Library: the method, and the results with Table II. 153 pupils of grades 8 to 10 of an urban high school in Germany, in three groups that saw equally many falling times with two, three or four decimal places."
+uses:
+  S15/12: "The pupils who saw two, three or four digits after the point, for the misconception that more digits are more exact, and in the note for teachers."
