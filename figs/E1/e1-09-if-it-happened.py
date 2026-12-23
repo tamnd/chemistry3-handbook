@@ -6,13 +6,13 @@ from _e1_09b import bottle, frame
 
 from chb.figlib import FULL, figure, tint
 
-STEPS = (("bad air", ("Go out at once.", "Leave the bottles.", "Call from outside.")), ("in the eye or on the skin", ("Rinse at once, running", "water, 20 min at least.", "Call while you rinse.")),
+STEPS = (("bad air", ("Go out at once.", "Leave the bottles.", "Call from outside.")), ("in the eye or on the skin", ("Rinse at once, running", "water. Call while you", "rinse, and go on.")),
          ("swallowed", ("Call at once.", "Do not make the", "person throw up.")))
 
 
 @figure("e1-09-if-it-happened", size=(FULL, 2.5), kind="drawing",
         alt="Three frames. Bad air: a person goes out of the door; go out at once, leave the bottles, call from outside. In the eye or on the skin: water runs from a tap; "
-            "rinse at once with running water for at least 20 minutes, call while you rinse. Swallowed: a telephone beside a closed bottle; call at once, do not make the "
+            "rinse at once with running water, call while you rinse, and go on. Swallowed: a telephone beside a closed bottle; call at once, do not make the "
             "person throw up.")
 def frames(c):
     page(c, FULL, 2.5)
