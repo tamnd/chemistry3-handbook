@@ -55,7 +55,7 @@ Vậy giữa kẽm và arsenic phải thiếu hai tấm thẻ, một tấm dư�
 ::: misconception mis:men-empty-cells (Những chỗ trống là một sai lầm)
 *"Bảng của Mendeleev có chỗ trống vì ông chưa biết đủ. Một bảng tốt thì không có chỗ trống nào."* Những chỗ trống là điều hay nhất trong bảng ấy. Hãy nhìn lại lần thử thứ nhất trong @fig:men-hole-under-silicon. Một bảng không có chỗ trống là làm được. Chỉ cần có người dồn các tấm thẻ lại với nhau. Khi đó arsenic đứng nhầm gia đình, và không ai hỏi đến hai nguyên tố còn thiếu nữa.
 
-Một chỗ trống là một lời khẳng định có thể hoá ra sai. Nếu không ai tìm thấy nguyên tố nào có khối lượng từ 65 đến 75, cái bảng đã thua. @sec:men-found cho thấy chuyện kết thúc thế nào.
+Một chỗ trống là một lời khẳng định có thể hoá ra sai. Nếu không ai tìm thấy nguyên tố nào có khối lượng từ 65 đến 75, cái bảng hẳn đã thua. @sec:men-found cho thấy chuyện kết thúc thế nào.
 :::
 
 ## Tờ giấy năm 1869 {#sec:men-the-sheet}
