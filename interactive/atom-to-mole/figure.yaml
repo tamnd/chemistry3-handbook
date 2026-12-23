@@ -11,7 +11,7 @@ inputs:
     start: 0
 readout:
   - key: edge
-    label: {en: "Edge of the cube, in micrometres", vi: "Cạnh của khối, tính bằng micromet"}
+    label: {en: "Edge of the cube, in micrometres", vi: "Cạnh của khối, tính bằng micrômét"}
     digits: 4
 say:
   atom:

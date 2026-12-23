@@ -25,10 +25,10 @@ How high a stack of sheets is, for more and more sheets. Each mark, long or shor
 A mole of sheets is absurd. A mole of atoms is not. It lies in your hand. The number is large because the atoms are small, and the two fit together. In @fig:doz-atom-to-mole you go from one atom to one mole, a few steps at a time. Look at what you can see at each step.
 
 ::: figure fig:doz-atom-to-mole {fig=s15-02-atom-to-mole width=1 interactive=atom-to-mole}
-From one atom of gold to one mole of gold atoms. A step to the right is ten times as many atoms. The cubes are drawn at one size, and the number under each one is its true edge. The edges come from the density of gold, 19.3 g/cm³ [@pubchem2026].
+From one atom of gold to one mole of gold atoms. In the printed picture each step has 1000 times as many atoms as the one before, and the last step is shorter. The cubes are drawn at one size, and the number under each one is its true edge. The edges come from the density of gold, 19.3 g/cm³ [@pubchem2026].
 :::
 
-For the first six or seven steps no eye can see anything. In the middle there is a speck of dust. The last step is a cube that is as wide as a finger, and it is as heavy as a small apple.
+Up to 10¹⁵ atoms no eye can see the cube. With 10¹⁸ atoms it is as large as a grain of sand. The last step is a cube that is as wide as a finger, and it is as heavy as an apple.
 
 ## The sum in both directions {#sec:doz-the-sum}
 

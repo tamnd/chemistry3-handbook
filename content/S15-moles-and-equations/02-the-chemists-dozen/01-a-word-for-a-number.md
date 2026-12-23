@@ -21,7 +21,7 @@ One grain of salt, counted with three words. Only the last word gives a number t
 In dozens that would be 5 × 10¹⁶ dozen. This number is no easier to say than the first one. We need a word that is as large as the numbers that chemists meet on a table. In that word the grain is a millionth, and a spoon of salt is about a tenth.
 
 ::: informal (In this book we say)
-One *mole* of a thing is 6.022 140 76 × 10²³ of it. The short sign is mol: 1 mol, 2 mol, 0.5 mol. In sums we use 6.02 × 10²³, because three digits are enough here. Volume P1 has the same definition, with all that hangs on it.
+One *mole* of a thing is 6.02214076 × 10²³ of it. The short sign is mol: 1 mol, 2 mol, 0.5 mol. In sums we use 6.02 × 10²³, because three digits are enough here. Volume P1 has the same definition, with all that hangs on it.
 :::
 
 So a mole is a dozen for things as small as atoms. It says *how many*. It is no mass, and it is no volume.
@@ -34,7 +34,7 @@ Do you believe the last sentence? Test it. In @fig:doz-pick-your-pile you pick w
 One mole of four things. The number in the first row never moves. The mass and the size change with the thing. The masses of an egg and of a sheet are rounded: 60 g and 5 g.
 :::
 
-A mole of iron atoms fits into a spoon. A mole of water molecules is a small sip. A mole of eggs would have the mass 3.6 × 10²² kg, and that is more than the half of one percent of the whole Earth [@nasaearth2024]. All four are one mole, so all four have the same number.
+A mole of iron atoms fits into a spoon. A mole of water molecules is a small sip. A mole of eggs would have the mass 3.6 × 10²² kg, and that is more than half of one percent of the whole Earth [@nasaearth2024]. All four are one mole, so all four have the same number.
 
 ::: misconception mis:doz-mole-is-a-mass (A mole is a mass)
 *"A mole is 12 grams."* This is right for carbon atoms, and for nothing else. @fig:doz-misconception-mole-is-a-mass has three scales with one mole each. They show three masses. In a study in Ghana 300 students were asked about the mole. About three in ten agreed that they take it for a mass most of the time [@adugyamfi2022]. The word hides what it does. So say "a mole *of*" each time, and @sec:a-mole-of-what tells why.

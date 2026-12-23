@@ -19,7 +19,7 @@ For @exr:doz-box-of-ammonia. Blue balls are nitrogen, and white balls are hydrog
 :::
 
 ::: exercise exr:doz-complete-sentence {level=1 kind=context}
-Which of these can you act on, and which leave a question open? For an open one, write the question.
+Which of these are complete, and which leave a question open? For an open one, write the question.
 
 (a) "Take 0.2 mol of nitrogen." (b) "Take 0.2 mol of N₂." (c) "Take 3 mol of helium atoms." (d) "Take 18 g of water." (e) "Take one mole of salt grains."
 :::

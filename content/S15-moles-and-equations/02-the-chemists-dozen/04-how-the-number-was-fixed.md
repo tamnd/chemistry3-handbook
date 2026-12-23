@@ -32,7 +32,7 @@ How do you measure such a number? One of the first who did it well was Jean Perr
 @fig:doz-history-line has nine measured values and the number of today. Look at the two scales. On the left you see the whole line. On the right a small piece of it is stretched about 500,000 times.
 
 ::: figure fig:doz-history-line {fig=s15-02-history-line width=1}
-Nine measured values. The bars show how far off each author thought that the value could be. For the value of 1910 the part of the book that we read gives no bar. The dashed line is the number of today [@andreas2011; @azuma2015; @codata2022].
+Nine measured values. The bars show how far off each author thought that the value could be. For the value of 1910 the part of the book that we read gives no bar. The bar of 1913 is there, but it is no wider than its dot. The dashed line is the number of today [@andreas2011; @azuma2015; @codata2022].
 :::
 
 Some bars do not reach the dashed line. You look at them in @lab:doz-history, and you ask how this can happen to careful people.
@@ -42,7 +42,7 @@ Some bars do not reach the dashed line. You look at them in @lab:doz-history, an
 The best values came from a ball of silicon. Why a ball? And why silicon?
 
 ::: figure fig:doz-ball-of-silicon {fig=s15-02-ball-of-silicon width=0.72}
-A polished ball of silicon-28 in a hand. It is about 93.6 mm wide and has a mass of 1 kg. The laboratory is mirrored in it. This one is similar to the balls that were used to count the atoms. Photograph: National Institute of Standards and Technology, public domain.
+A polished ball of silicon-28 in a hand. It is about 94 mm wide and has a mass of 1 kg. The laboratory is mirrored in it. This one is similar to the balls that were used to count the atoms. Photograph: National Institute of Standards and Technology, public domain.
 :::
 
 You count it as you count the tiles of a large floor. Measure the floor, measure one tile, and divide. The tile is a cube, so small that nearly two million of them side by side make one millimetre. In a crystal of silicon these cubes stand in perfect order. X-rays measure their edge, and it is 543.1 pm.

@@ -22,13 +22,13 @@ def named(m):
 
 assert [named(edge(10 ** n)) for n in STEPS[1:]] == ["2.6 nm", "26 nm", "2.6e+02 nm", "2.6 µm", "26 µm", "0.26 mm", "2.6 mm"]
 assert named(edge(N_A)) == "2.2 cm"
-SEEN = (["one", "atom"], ["no eye", "sees it"], ["no eye", "sees it"], ["no eye", "sees it"], ["a good", "microscope"], ["a speck", "of dust"], ["a grain", "of sand"],
+SEEN = (["one", "atom"], ["no eye", "sees it"], ["no eye", "sees it"], ["no eye", "sees it"], ["a good", "microscope"], ["a good", "microscope"], ["a grain", "of sand"],
         ["a crumb"], ["as wide as", "a finger"])
 
 
 @figure("s15-02-atom-to-mole", size=(FULL, 2.2), kind="drawing",
         alt="Nine steps from left to right. One atom of gold, then cubes with a thousand, a million and so on, up to ten to the 21 atoms, and at last one mole. The cubes are drawn at one size. "
-            "Their edges are 2.6 nm, 26 nm, 260 nm, 2.6 µm, 26 µm, 0.26 mm, 2.6 mm and 2.2 cm. Under them stands what you can see: nothing, a speck of dust, a grain, a crumb, a finger's width.")
+            "Their edges are 2.6 nm, 26 nm, 260 nm, 2.6 µm, 26 µm, 0.26 mm, 2.6 mm and 2.2 cm. Under them stands what you can see: nothing up to ten to the 15 atoms without a microscope, then a grain of sand, a crumb, a finger's width.")
 def ladder(c):
     page(c, FULL, 2.2)
     w = 2.54 * FULL / 9

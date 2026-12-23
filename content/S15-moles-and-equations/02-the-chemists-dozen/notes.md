@@ -19,7 +19,7 @@ Some books write $L$ for the Avogadro constant. The meaning is the same.
 ## For teachers
 
 ::: note {for=teachers}
-The common mistake is to take the mole for a mass. In a study with 300 students in Ghana about three in ten agreed that they do so most of the time [@adugyamfi2022]. In a study with 35 students near San Francisco, before any lesson on the mole, many judged a mole of iron by what they know of iron: it is a solid, it is a metal [@claesgens2003]. One teacher asked a class of twenty what the mole means to them, and printed eight answers [@larson1997]. These are small groups. They tell what can happen, and they do not say how often it happens in your class.
+The common mistake is to take the mole for a mass. In a study with 300 students in Ghana about three in ten agreed that they do so most of the time [@adugyamfi2022]. In a study with 35 students near San Francisco, before any lesson on the mole, many judged a mole of iron by what they know of iron: it is a solid, it is a metal [@claesgens2003]. In a third study the twenty students of one class wrote how to measure out one mole of table salt, and how many molecules of NaCl are in it. Four of them had both parts right [@larson1997]. These are small groups. They tell what can happen, and they do not say how often it happens in your class.
 
 So this chapter keeps the number apart from the mass. Grams of a mole come on the scales of @fig:doz-misconception-mole-is-a-mass as something that you see, and the reason waits for Chapter 3. If your class asks for it, let them guess first.
 

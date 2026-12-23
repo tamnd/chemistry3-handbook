@@ -63,7 +63,7 @@ Together these are 24 mol of atoms.
 One formula and three counts. The small number belongs to the molecule, and it never changes.
 :::
 
-Did you wonder that 1 mol of molecules has 24 mol of atoms? A mole is no box with a fixed content that cannot grow. It is a number. A dozen cars has four dozen wheels, and nobody finds this strange.
+Are you surprised that 1 mol of molecules has 24 mol of atoms? A mole is a number, and nothing else. A dozen cars have four dozen wheels, and nobody finds this strange.
 
 ## When there is no molecule {#sec:doz-salt-has-no-molecule}
 

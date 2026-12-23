@@ -15,14 +15,14 @@ Guess first: how many of the bars reach the number of today?
 You need paper, a pencil and a calculator, and about 40 minutes. The table has the values in units of 10²³ for each mole. The number behind ± is the doubt that the authors gave.
 
 | Year | Value and doubt | How it was found |
-| ---: | --- | ------------------------ |
+| ------: | --------------------------- | ----------------------------------------- |
 | 1910 | 7.05 | grains in water [@perrin1910] |
 | 1913 | 6.062 ± 0.012 | drops of oil [@millikan1913] |
 | 1998 | 6.02214199 ± 0.00000047 | all good measurements of the time |
 | 2002 | 6.0221415 ± 0.0000010 | all good measurements of the time |
 | 2006 | 6.02214179 ± 0.00000030 | all good measurements of the time |
 | 2010 | 6.02214129 ± 0.00000027 | all good measurements of the time |
-| 2011 | 6.02214084 ± 0.00000018 | a ball of silicon [@andreas2011] |
+| 2011 | 6.02214084 ± 0.00000018 | a ball of silicon, preprint [@andreas2011] |
 | 2014 | 6.022140857 ± 0.000000074 | all good measurements of the time |
 | 2015 | 6.02214076 ± 0.00000012 | two balls of silicon [@azuma2015] |
 

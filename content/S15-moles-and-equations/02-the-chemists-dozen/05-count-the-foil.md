@@ -16,10 +16,6 @@ Write down your guesses before you begin:
 
 A mean atom of aluminium has the mass 26.98 u, so one mole of the atoms has the mass 26.98 g. You take this number from here. Chapter 3 tells why the two agree.
 
-::: figure fig:doz-lab-foil-pieces {fig=s15-02-lab-foil-pieces width=1}
-Foil, ruler, scissors for the adult, and a pocket scale. A drawing, because nobody has done the lab yet.
-:::
-
 ::: lab lab:doz-count-the-foil (Count the foil) {kind=home kit=kitchen,measuring materials="aluminium-foil 4 pieces, pocket-scale 1 piece"}
 
 You need a ruler, a pocket scale with a step of 0.01 g, and about 30 minutes. The adult needs scissors. A kitchen scale with a step of 1 g cannot do this lab. It shows 0 g for one piece.
@@ -29,13 +25,13 @@ You need a ruler, a pocket scale with a step of 0.01 g, and about 30 minutes. Th
 Read this first, together with an adult. The danger is a sharp edge and a small battery.
 
 - **Who:** a reader under 14 has an adult at the table. No child under six years is in the room.
-- **Cutting:** an adult cuts the foil. Its edge and the scissors cut the skin. Hold a piece flat, and do not run a finger along its edge.
+- **Cutting:** an adult cuts the foil. Its edge and the scissors can cut the skin. Hold a piece flat, and do not run a finger along its edge.
 - **How much:** at most four pieces of dry kitchen foil, 10 cm by 10 cm each.
 - **Keep it away from electricity:** the foil conducts. It stays away from sockets, cables and batteries, and it never goes into a microwave oven.
 - **Eyes:** safety glasses are not needed, because nothing splashes or flies. Foil that is cut stays on the table.
 - **Keep it dry:** the foil goes into no liquid and to no cleaning product. No flame and no heat belong to this lab.
 - **The scale:** a pocket scale can have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
-- **Throw away:** press the four pieces into one ball and put it with the metal waste or into the bin. Count four pieces before you do it. Wash your hands.
+- **Throw away:** count the pieces first, so that all four are there. Press them into one ball, and put it with the metal waste or into the bin. Wash your hands.
 - **If something goes wrong:** a small cut goes under clean running water, and then an adult puts a plaster on it. When a child may have swallowed a battery, call the emergency number of your country at once. Do not make the child vomit. For any other danger, call the emergency number or the poison centre. Write both numbers here before you start: ______
 
 :::
@@ -55,6 +51,12 @@ Read this first, together with an adult. The danger is a sharp edge and a small 
 8. *Layers.* One atom has a room about 0.255 nm wide in the metal. Divide the thickness by it. Remember that 1 cm is 10⁷ nm.
 9. Compare each result with your guess. By how many steps of ten were you off?
 
+:::
+
+@fig:doz-lab-foil-pieces shows the things of the lab.
+
+::: figure fig:doz-lab-foil-pieces {fig=s15-02-lab-foil-pieces width=1}
+Foil, ruler, scissors for the adult, and a pocket scale. A drawing, because nobody has done the lab yet.
 :::
 
 ## An invented run

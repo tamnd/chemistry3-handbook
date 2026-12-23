@@ -51,7 +51,7 @@ chbFigure("pick-your-pile", (function () {
       word(190, 106, (vi ? "khối lượng: " : "mass: ") + (g > 1e6 ? power(g / 1000, t) + " kg" : t.num(g, 1) + " g"));
       word(190, 136, (vi ? "kích thước: " : "size: ") + size);
 
-      word(20, 190, vi ? "số đồ vật" : "number of things");
+      word(20, 190, vi ? "số vật" : "number of things");
       out += '<rect x="20" y="200" width="' + t.f2(200 * v.n) + '" height="22" rx="3" fill="#B7D0D0" style="stroke:' + mix(MARK, 78) + '" stroke-width="1.4"/>';
       for (i = 0; i <= 2; i++) {
         out += '<line class="tick" x1="' + (20 + 200 * i) + '" y1="224" x2="' + (20 + 200 * i) + '" y2="230"/>';
