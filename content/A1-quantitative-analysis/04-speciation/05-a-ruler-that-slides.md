@@ -50,7 +50,7 @@ Now you need the pH, and for this you need the proton balance of @sec:spc-proton
 Sodium ethanoate has another balance: $[\ce{H3O+}] + [\ce{CH3COOH}] = [\ce{OH-}]$. So take another crossing on the same drawing. The line of the whole molecule meets the hydroxide at pH 8.88.
 
 ::: figure fig:spc-read-the-crossing {fig=a1-04-read-the-crossing width=1}
-Two drawings and three crossings. Left, ethanoic acid and its sodium salt, 0.1 mol/L. Right, sodium hydrogencarbonate, 0.1 mol/L, where nothing leaves the glass. Each crossing is one proton balance.
+Two drawings and three crossings. Left, ethanoic acid and its sodium salt, 0.1 mol/L. Right, sodium hydrogencarbonate, 0.1 mol/L, where nothing leaves the glass. Each crossing is one proton balance: pH 2.88 for the acid, 8.88 for its salt and 8.34 for the hydrogencarbonate.
 :::
 
 With a middle form it is no harder. Hydrogencarbonate has $[\ce{H3O+}] + [\ce{CO2}] = [\ce{CO3^2-}] + [\ce{OH-}]$ (@ex:spc-soda-alone). The two highest lines are $\ce{CO2}$ and $\ce{CO3^2-}$, and they cross half way between the two corners, at pH 8.34. You can also read how much there is of both: 2 units under the top, so 1 percent each. No formula told you that.
@@ -91,4 +91,4 @@ This is the same map as @fig:spc-error-map. The left side of its green field is 
 For the check. The lines of an acid HA and its ion, and the two lines of the water.
 :::
 
-You have a table for the shares, one line for the pH, and a drawing that shows who is awake. All three rest on the two accounts of @sec:spc-mass and @sec:spc-charge. Before you use them on food and on blood, look at two ideas that they do away with.
+You have a table for the shares, one line for the pH, and a drawing that shows who is awake. All three rest on the two accounts of @sec:spc-mass, one for the mass and one for the charge. Before you use them on food and on blood, look at two ideas that they do away with.

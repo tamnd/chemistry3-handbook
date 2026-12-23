@@ -19,8 +19,8 @@ assert abs(height(CARB, 0.1, 0, SODA) + 3) < 0.03 and abs(height(CARB, 0.1, 2, S
 def cross(c):
     page(c, FULL, 2.9)
     c.text((0.05, 7.05), STRUT + "logarithm of the concentration in mol/L", pos="right", color="mutedtext")
-    for x0, pka, marks in ((0.95, ETH, ((ACID, -ACID, "acid: 2.88", 0.35, -0.75, "left"), (SALT, SALT - 14, "salt: 8.88", 0, -0.75, "center"))),
-                           (7.75, CARB, ((SODA, height(CARB, 0.1, 0, SODA), "8.34", 0, 0.75, "center"),))):
+    for x0, pka, marks in ((0.95, ETH, ((ACID, -ACID, "2.88", 0.6, 0.45, "right"), (SALT, SALT - 14, "8.88", 0.75, 0, "right"))),
+                           (7.75, CARB, ((SODA, height(CARB, 0.1, 0, SODA), "8.34", 0, -1.25, "center"),))):
         f = ph.Frame(c, (0, 14), (LOW, 0), box=(x0, 1.05, x0 + 5.5, 6.2))
         f.axes("", "", "", "", xticks=range(0, 15, 2), yticks=range(LOW, 1, 2), yticklabels=[f"${y}$" for y in range(LOW, 1, 2)], grid=True)
         water(f, c, 0, 14, LOW)
@@ -30,9 +30,9 @@ def cross(c):
             meet(c, f, p, y, 0.12)
             c.text(f(p + dx, y + dy), STRUT + words, color="#B45309", pos=pos)
         c.text((x0 + 2.75, 0.25), "pH", color="mutedtext")
-        names = (((1.9, -0.55, r"$\mathrm{CH_3COOH}$", "#4F74C4"), (12.0, -0.55, r"$\mathrm{CH_3COO^-}$", LINE[3]), (6.0, -7.4, OX, WATER), (8.2, -7.4, OH, WATER))
+        names = (((3.1, -0.55, r"$\mathrm{CH_3COOH}$", "#4F74C4"), (10.4, -0.55, r"$\mathrm{CH_3COO^-}$", LINE[3]), (3.9, -5.4, OX, WATER), (11.7, -4.3, OH, WATER))
                  if len(pka) == 1 else
-                 ((2.0, -0.55, r"$\mathrm{CO_2}$", "#4F74C4"), (8.34, -0.55, r"$\mathrm{HCO_3^-}$", LINE[1]), (12.9, -0.55, r"$\mathrm{CO_3^{2-}}$", LINE[3]),
-                  (5.95, -7.4, OX, WATER), (8.15, -7.4, OH, WATER)))
+                 ((3.2, -0.55, r"$\mathrm{CO_2}$", "#4F74C4"), (8.34, -0.55, r"$\mathrm{HCO_3^-}$", LINE[1]), (11.6, -0.55, r"$\mathrm{CO_3^{2-}}$", LINE[3]),
+                  (3.9, -5.4, OX, WATER), (11.7, -4.3, OH, WATER)))
         for x, y, words, ink in names:
             c.text(f(x, y), STRUT + words, color=ink, size="small")

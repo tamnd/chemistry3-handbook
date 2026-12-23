@@ -6,12 +6,12 @@ from chb.figlib import FULL, figure
 
 ETH = (4.757,)
 OWN = solve([(ETH, 0.1, 0)])
-ROWS = [("alone in water", f"0.1 mol/L makes pH {OWN:.2f}", counts(ETH, OWN)), ("in a buffer", "others hold pH 5", counts(ETH, 5)), ("in blood", "others hold pH 7.4", counts(ETH, 7.4))]
+ROWS = [("in water, nothing else", f"0.1 mol/L makes pH {OWN:.2f}", counts(ETH, OWN)), ("in a buffer", "others hold pH 5", counts(ETH, 5)), ("in blood", "others hold pH 7.4", counts(ETH, 7.4))]
 assert [n[1] for _, _, n in ROWS] == [1, 64, 100]
 
 
 @figure("a1-04-error-acid-is-one-thing", size=(FULL, 2.35), aspect="auto", kind="particles",
-        alt="Three squares with 100 dots each. Alone in water, at pH 2.88, one dot is dark: it has lost its proton. In a buffer of pH 5 there are 64 dark dots. In blood, at "
+        alt="Three squares with 100 dots each. In water with nothing else, at pH 2.88, one dot is dark: it has lost its proton. In a buffer of pH 5 there are 64 dark dots. In blood, at "
             "pH 7.4, all are dark.")
 def three(c):
     page(c, FULL, 2.35)

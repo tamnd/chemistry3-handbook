@@ -10,7 +10,7 @@ You need a pencil and a calculator. Nobody has to open a bottle.
 
 ::: lab lab:spc-acids-on-the-shelf (Acids on the shelf) {kind=data data=food-ph-2007}
 
-The third column names an acid that the food is known for. Most foods have more than one, so this is a model of the food. The pH of the cola is from one laboratory in Alabama [@reddy2016]. The constants are from the table of Harvey [@harveyacpka2026].
+The third column names an acid that the food is known for [@wikipediacitricacid2026; @wikipediamalicacid2026; @wikipediatartaric2026; @wikipediasoftdrink2026]. Most foods have more than one, so this is a model of the food. The pH of the cola is from one laboratory in Alabama [@reddy2016]. The constants are from the table of Harvey [@harveyacpka2026].
 
 | Food | pH | Acid | Constants p$K_\mathrm{a}$ |
 | --- | --- | --- | --- |
@@ -55,4 +55,4 @@ After lemon juice, the cola is the sourest thing on the list, and still most of 
 
 ## Change one thing {#sec:spc-shelf-change}
 
-Now swallow all eight. In blood the pH is 7.4. Which form of each acid is the most common there? For which acid is the answer the closest, and by how much does the second form lose? For control: four of the five are to 90 percent or more in their last form.
+Now think of these five acids in blood, at pH 7.4. Which form of each acid is the most common there? For which acid is the answer the closest, and by how much does the second form lose? For control: four of the five are to 90 percent or more in their last form.

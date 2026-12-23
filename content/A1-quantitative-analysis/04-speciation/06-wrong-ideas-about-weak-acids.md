@@ -17,7 +17,7 @@ A hundred molecules of ethanoic acid at three places. Its constant is the same i
 ::: misconception mis:spc-thin-is-weak (Thin acid is less split)
 A solution of ethanoic acid gets a hundred times more water. It is less sour now. So is a smaller part of the acid split?
 
-A larger one. In 0.1 mol/L it is 1.3 percent, and in 0.001 mol/L it is 12 percent (@ex:spc-short-formula). There are fewer ions in a litre, and still more ions of each hundred molecules. Two numbers move in different directions, the concentration of $\ce{H3O+}$ and the share $\alpha_1$. The sour taste is about the first one. Each time you hear "more" or "less" with an acid, ask: in a litre, or of a hundred?
+A larger one. In 0.1 mol/L it is 1.3 percent, and in 0.001 mol/L it is 12 percent (@ex:spc-short-formula, @sec:spc-read-crossing). There are fewer ions in a litre, and still more ions of each hundred molecules. Two numbers move in different directions, the concentration of $\ce{H3O+}$ and the share $\alpha_1$. The sour taste is about the first one. Each time you hear "more" or "less" with an acid, ask: in a litre, or of a hundred?
 :::
 
 The second idea has a picture too. Lay the strip of @fig:spc-sliding-paper on the sheet and push it down. The crossing moves to the right, towards the corner, and near the corner half of the acid is split.

@@ -23,8 +23,8 @@ def lines(c):
     water(f, c, 0, 14, LOW, 1.8)
     for k in range(4):
         species(f, CITRIC, CT, k, 0, 14, LOW, 2.5)
-    for x, y, words, ink in ((0.75, -2.0, CIT[0], "#4F74C4"), (0.85, -4.45, CIT[1], LINE[1]), (0.95, -8.35, CIT[2], LINE[2]), (2.75, -8.9, CIT[3], LINE[3]),
-                             (12.9, -0.72, CIT[3], LINE[3]), (12.75, -6.65, CIT[2], LINE[2]), (11.45, -11.2, CIT[1], LINE[1]), (8.35, -11.2, CIT[0], "#4F74C4"),
-                             (5.6, -6.5, OX, WATER), (8.4, -6.5, OH, WATER)):
+    for x, y, words, ink in ((0.75, -2.0, CIT[0], "#4F74C4"), (0.85, -4.45, CIT[1], LINE[1]), (1.3, -8.9, CIT[2], LINE[2]), (3.35, -8.9, CIT[3], LINE[3]),
+                             (11.4, -0.72, CIT[3], LINE[3]), (12.75, -6.65, CIT[2], LINE[2]), (9.65, -11.2, CIT[1], LINE[1]), (7.1, -11.2, CIT[0], "#4F74C4"),
+                             (5.3, -6.5, OX, WATER), (9.0, -6.2, OH, WATER)):
         c.text(f(x, y), STRUT + words, color=ink)
     c.text((7.2, 0.25), "pH", color="mutedtext")

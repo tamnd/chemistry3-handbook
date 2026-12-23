@@ -6,12 +6,12 @@ title: Two Strips of Paper
 
 ## The question {#sec:spc-strips-question}
 
-How well can a ruler compute a pH? You will read five values from a drawing, and then you compare them with the values from the halving.
+How well can a ruler compute a pH? You will read five values from a drawing like the one in @fig:spc-lab-strips, and then you compare them with the values from the halving.
 
 ::: lab lab:spc-sliding-strips (Two sliding strips) {kind=activity materials=none}
 
 ::: figure fig:spc-lab-strips {fig=a1-04-lab-strips width=1}
-What you draw. Left, the sheet with the two lines of the water. Right, the strip with one corner and four arms. One unit is one centimetre in both.
+What you draw. Left, the sheet with the two lines of $\ce{H3O+}$ and $\ce{OH-}$. Right, the strip with one corner and four arms. One unit is one centimetre in both.
 :::
 
 **The sheet.**
@@ -21,14 +21,14 @@ What you draw. Left, the sheet with the two lines of the water. Right, the strip
 
 **The strip.**
 
-3. Mark a corner in the middle of the baking paper. From it, draw a level line of 7 cm to each side. From the same corner, draw two lines down at 45 degrees, one to each side.
+3. Mark a corner in the middle of the clear sheet. From it, draw a level line of 7 cm to each side. From the same corner, draw two lines down at 45 degrees, one to each side.
 4. Write HA at the level arm on the left and at the falling arm on the right. Write A at the other two arms. Use two colours.
 5. Mark the point 0.3 cm below the corner. Round off both lines so that they go through it, and let them join the arms about one centimetre from the corner.
 6. Make a second strip in the same way, or trace the first one.
 
 **Five values.**
 
-7. Lay the corner on pH 4.76 and the height $-1$. The level arms lie along the lines of the paper. This is ethanoic acid with 0.1 mol/L. Read the crossing for the acid and the crossing for its sodium salt.
+7. Lay the corner on pH 4.76 and the height $-1$. The level arms lie along the lines of the paper. This is ethanoic acid with 0.1 mol/L. Read the crossing for the acid and the crossing for its sodium ethanoate.
 8. Push the strip down to the height $-3$. Read the pH of the acid.
 9. Push the strip to pH 9.25 and the height $-1$. Now HA is $\ce{NH4+}$, and A is $\ce{NH3}$. Read ammonium chloride and ammonia.
 
