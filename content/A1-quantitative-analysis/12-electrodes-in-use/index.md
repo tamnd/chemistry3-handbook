@@ -6,7 +6,7 @@ title: Electrodes in Use
 One glass of lemonade and one meter with an old electrode. Left: straight out of the drawer. Right: after two buffers. A drawing, and its numbers are invented.
 :::
 
-A meter stands beside a glass of lemonade. Its glass stick has been in a drawer since last summer. Somebody rinses the stick with water, puts it into the lemonade and reads 2.9. Then a colleague comes, shakes her head and takes two small bottles from the shelf. She dips the stick into the first, into the second, turns something, and dips it into the lemonade again. Now the same meter says 2.4 (@fig:elc-opening).
+A meter stands beside a glass of lemonade. Its glass stick has been in a drawer since last summer. Somebody rinses the stick with water, puts it into the lemonade and reads 2.9. Then a colleague comes, shakes her head and takes two small bottles from the shelf. She dips the stick into the first, into the second, turns something, and dips it into the lemonade again. Now the same meter says 2.4 (@fig:elc-opening). Nobody drinks this lemonade any more: it was a sample from the moment the stick went in.
 
 Half a unit of pH is a factor of three in the acid. The lemonade did not change. The stick did not change. What changed is what the meter believes about its stick.
 
