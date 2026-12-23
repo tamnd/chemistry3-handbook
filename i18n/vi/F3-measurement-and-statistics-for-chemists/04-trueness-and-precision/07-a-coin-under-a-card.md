@@ -101,7 +101,7 @@ Hai phép thử cho một cái cân. Trong phép thử thứ nhất, cả ống 
 - **Số hiện bò dần.** Cân đang ấm lên, hoặc nó chạy theo số không của chính nó. Hãy bật cân năm phút trước khi bắt đầu, và đọc ngay sau khi đặt vật xuống.
 - **Ba vòng không khớp nhau.** Trước hết hãy cân cái cốc ba lần và nhìn độ phân tán. Độ chệch nhỏ hơn mức ấy thì một vòng không cho thấy được.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Hãy cân theo thứ tự cốc, cả hai, hộp, cốc. Lần cuối có đó là vì độ trôi. Bạn làm gì với hai giá trị của cái cốc?
 - Đặt đồng xu vào cái cốc khô và rỗng, không đặt dưới tấm bìa. Hãy nói trước xem bây giờ $R_1 + R_2 - R_{12}$ cho bao nhiêu.
