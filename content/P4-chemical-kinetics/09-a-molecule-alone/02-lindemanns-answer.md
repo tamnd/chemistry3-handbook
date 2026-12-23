@@ -73,7 +73,7 @@ $$ k = \frac{k_\infty\,k_0[\mathrm{M}]}{k_\infty + k_0[\mathrm{M}]}. $$
 In a dense gas $k = k_\infty$, and the order is one. In a thin gas $k = k_0[\mathrm{M}]$, and the partner counts. The law is exact if all hot molecules are alike. Real ones are not, and @sec:alo-lower-and-wider shows what this changes.
 :::
 
-::: figure fig:alo-two-limits {fig=p4-09-two-limits width=0.9}
+::: figure fig:alo-two-limits {fig=p4-09-two-limits width=0.97}
 The law, on axes of powers of ten. In a thin gas the constant rises in proportion to the gas. In a dense gas it is level. The two straight lines are the limits. Computed.
 :::
 
@@ -97,7 +97,7 @@ A group of experts recommends for the opening $\ce{N2O5 -> NO2 + NO3}$ at 25 °C
 
 This last number should make you curious. The molecule has enough energy, and it does not use it for tens of thousands of swings. What does it do all this time? @sec:many-springs is about this.
 
-::: figure fig:alo-helium-helps {fig=p4-09-helium-helps width=0.9}
+::: figure fig:alo-helium-helps {fig=p4-09-helium-helps width=0.97}
 The constant of the opening of $\ce{N2O5}$ in a thin gas, when helium is added. Helium counts here as half a nitrogen. Computed.
 :::
 
@@ -121,7 +121,7 @@ A flask holds 1 Pa of A in 1000 Pa of nitrogen. A falls apart in the thin region
 4. "At low pressure the first step is the slow one." Which wait is meant, and is it right?
 :::
 
-::: figure fig:alo-check-limit {fig=p4-09-check-limit width=0.85}
+::: figure fig:alo-check-limit {fig=p4-09-check-limit width=0.97}
 For the check question 2. The constant of an invented gas against the pressure, with three marks.
 :::
 

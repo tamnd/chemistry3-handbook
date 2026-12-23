@@ -31,7 +31,7 @@ chbFigure("throw-the-portions", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var g = play(v.seed, v.n);
-      return { good: g.good, share: g.good / v.n, marked: g.last[0], say: v.n < 100 ? (g.last[0] >= 5 ? "yes" : "no") : "many" };
+      return { good: g.good, share: g.good / v.n, marked: g.last[0], say: v.n < 100 ? (g.last[0] >= 5 ? "enough" : "too-few") : "many" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", g = play(v.seed, v.n), top = m.share > 0.3 ? 1 : 0.3, out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', i, j, x, pts = "", hex;

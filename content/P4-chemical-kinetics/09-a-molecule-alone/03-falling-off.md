@@ -8,7 +8,7 @@ Pump the gas out, slowly. For a long time nothing happens to the constant. Then 
 The **fall-off** of a unimolecular reaction is the fall of its constant when the gas gets thinner. It lies between two limits, the level one, $k_\infty$, and the one in proportion to the gas, $k_0[\mathrm{M}]$. The *centre* is the pressure at which the two limits are equal.
 :::
 
-::: figure fig:alo-fall-off-curve {fig=p4-09-fall-off-curve width=0.95}
+::: figure fig:alo-fall-off-curve {fig=p4-09-fall-off-curve width=0.97}
 The opening of $\ce{N2O5}$ in nitrogen at 25 °C. Thick line: the recommended curve, computed from the parameters of [@atkinson2004]. Thin line: the law of Lindemann with the same two limits.
 :::
 
@@ -38,7 +38,7 @@ There is no point at which it "begins". The centre is a useful mark because you 
 
 At the pressure of the air around you this molecule is *already falling off*. It opens with two thirds of its limit. The recommended constant reaches one half at $\qty{3.0e4}{Pa}$. The law of Lindemann says $\qty{2.3e3}{Pa}$, which is thirteen times lower (@fig:alo-half-height). The law has the right idea and both limits. What is missing?
 
-::: figure fig:alo-half-height {fig=p4-09-half-height width=0.95}
+::: figure fig:alo-half-height {fig=p4-09-half-height width=0.97}
 Where is one half? The same two curves, now with a level axis from 0 to 1. Computed.
 :::
 
@@ -66,7 +66,7 @@ with logarithms to the base of ten. For $\ce{N2O5}$ it takes $F_\mathrm{c} = 0.3
 
 What is the order in the middle? Take the slope of the curve on axes of powers of ten, at the place where you are. If the constant goes with $[\mathrm{M}]^{n}$, then the order of the whole step is $1 + n$. For the law of Lindemann the slope is $1/(1 + x)$: one half at the centre, so the order is 1.5 there.
 
-::: figure fig:alo-order-between {fig=p4-09-order-between width=0.9}
+::: figure fig:alo-order-between {fig=p4-09-order-between width=0.97}
 The order of the opening, counted with all partners, against the pressure. It goes from two to one and takes many powers of ten for it. Computed.
 :::
 
@@ -94,7 +94,7 @@ The opening of $\ce{N2O5}$ at the ground, at 12 km and at 30 km. Each curve belo
 
 At the ground the molecule waits 78 seconds. At 12 km, where it is −57 °C, it waits for ten months. At 30 km it is three months, and at 40 km two days, because there the air is warm again. So the temperature wins, by far. And the pressure? At the ground the constant is 0.66 of its limit. At 12 km it is still 0.64, although the air there is five times as thin. The cold makes the limit fall faster than the gifts, and this moves the centre down as well. Above 12 km it no longer gets colder, and now the fall-off shows: 0.48 at 20 km, 0.24 at 30 km, 0.09 at 40 km.
 
-::: figure fig:alo-pressure-slider {fig=p4-09-pressure-slider width=0.95 interactive=pressure-slider}
+::: figure fig:alo-pressure-slider {fig=p4-09-pressure-slider width=0.97 interactive=pressure-slider}
 On the web page you go up from the ground to 40 km. The page shows the pressure, the temperature, the mean wait of a molecule and the share of the limit. Computed for the standard atmosphere.
 :::
 
@@ -144,7 +144,7 @@ So the theory of 1922 was right about the opening. The chemists looked at the wh
 4. Why does the whole decay of $\ce{N2O5}$ keep its order at 100 Pa, although the opening has nearly order two there?
 :::
 
-::: figure fig:alo-check-read-the-curve {fig=p4-09-check-read-the-curve width=0.85}
+::: figure fig:alo-check-read-the-curve {fig=p4-09-check-read-the-curve width=0.97}
 For the check question 3. Two invented gases, with the same limit in dense gas.
 :::
 

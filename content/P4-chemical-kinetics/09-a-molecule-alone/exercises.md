@@ -32,7 +32,7 @@ For each case draw a picture of the gas with a few hits. Then mark the step on a
 - *(c)* A friend measures only the last two points and says "order 1.4, so there must be a complicated mechanism". What do you answer?
 :::
 
-::: figure fig:alo-problem-low-pressure-order {fig=p4-09-problem-low-pressure-order width=0.85}
+::: figure fig:alo-problem-low-pressure-order {fig=p4-09-problem-low-pressure-order width=0.97}
 For @exr:alo-order-two-pressures. The constant of an invented gas at six pressures.
 :::
 

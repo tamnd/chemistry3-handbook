@@ -6,7 +6,7 @@ A hot molecule has enough energy to open, and it swings ten thousand times befor
 
 Think of a molecule as balls with springs between them (@fig:alo-springs-in-a-molecule). $\ce{N2O5}$ has 7 atoms. It can swing in $3 \times 7 - 6 = 15$ ways, and in most of them many atoms move. The hit of a partner shakes the whole thing. But only *one* of the ways to swing opens the molecule: the one that pulls the $\ce{N-O-N}$ bridge apart. The energy is in the house, and it is not in the right room.
 
-::: figure fig:alo-springs-in-a-molecule {fig=p4-09-springs-in-a-molecule width=0.85 interactive=springs-in-a-molecule}
+::: figure fig:alo-springs-in-a-molecule {fig=p4-09-springs-in-a-molecule width=0.97 interactive=springs-in-a-molecule}
 $\ce{N2O5}$ with its bonds as springs. One bond of the bridge is marked: this is where it opens. On the web page you can turn it.
 :::
 
@@ -51,7 +51,7 @@ It falls fast with the number of springs and rises fast with the energy to spare
 *Read a column down.* More springs, and the energy gets lost in the house. *Read a row across.* With six portions only one is left to spare. The share falls, by a factor of two for two springs and by eleven for ten springs. The last column shows that ten portions are not many if there are ten springs.
 :::
 
-::: figure fig:alo-share-in-one-spring {fig=p4-09-share-in-one-spring width=0.9}
+::: figure fig:alo-share-in-one-spring {fig=p4-09-share-in-one-spring width=0.97}
 The share of the good ways against the number of springs, for ten and for six portions in all. Five are needed in the marked spring. Computed.
 :::
 
@@ -79,13 +79,13 @@ This is the point where the simple law was too simple. It has *one* number $k_2$
 *What does it say?* Most hot molecules have only a little more than the threshold, because energy is rare. They wait for tens of thousands of swings. This is what we met in @ex:alo-gift. The few that got a big gift are open almost at once. These are the two sorts of @sec:alo-lower-and-wider.
 :::
 
-::: figure fig:alo-more-energy-more-haste {fig=p4-09-more-energy-more-haste width=0.9}
+::: figure fig:alo-more-energy-more-haste {fig=p4-09-more-energy-more-haste width=0.97}
 The share of good swings against the energy, for 3, 6 and 12 springs. Computed from @eq:alo-springs.
 :::
 
 Now give the same energy, 1.5 times the threshold, to molecules of different size. With 2 springs the mean wait is 0.3 ps. With 3 it is 0.9 ps, with 6 it is 24 ps, and with 12 it is 18 *nanoseconds* (@fig:alo-large-molecule-waits). A large molecule can carry far more energy than it needs to break, and for a long time nothing happens.
 
-::: figure fig:alo-large-molecule-waits {fig=p4-09-large-molecule-waits width=0.9}
+::: figure fig:alo-large-molecule-waits {fig=p4-09-large-molecule-waits width=0.97}
 How long does a hot molecule last? The energy is 1.5 times the threshold in all cases, and only the number of springs changes. Computed with $10^{13}$ swings in a second.
 :::
 
@@ -127,7 +127,7 @@ All ways to spread the energy are equally likely, we said. Is this true? It says
 4. "A large molecule has more bonds, so it breaks sooner." What is right here, and what is wrong?
 :::
 
-::: figure fig:alo-check-springs {fig=p4-09-check-springs width=0.9}
+::: figure fig:alo-check-springs {fig=p4-09-check-springs width=0.97}
 For the check question 3. Three molecules with about equal thresholds.
 :::
 

@@ -25,7 +25,7 @@ Order one means that the constant does not depend on how much gas there is. In 1
 
 At 65 °C the pressure goes up by a factor of more than 20. A step of two partners would make this constant more than 20 times as large. It gets a little *smaller*, by 15 percent, and the thinnest gas is the hardest to measure. So the gas is of order one, as far as these runs can tell (@fig:alo-order-one-over-a-range).
 
-::: figure fig:alo-order-one-over-a-range {fig=p4-09-order-one-over-a-range width=0.9}
+::: figure fig:alo-order-one-over-a-range {fig=p4-09-order-one-over-a-range width=0.97}
 The constants of 1921 against the start pressure, each divided by the mean of its temperature. Dots: measured [@daniels1921]. The grey line shows what a step of two partners would do.
 :::
 

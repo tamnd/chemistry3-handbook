@@ -24,10 +24,10 @@ readout:
     label: {en: "Share of good throws", vi: "Tỉ lệ các lần gieo tốt"}
     digits: 3
 say:
-  yes:
+  enough:
     en: "The marked spring has {marked} portions. A good throw: the molecule would open."
     vi: "Lò xo được đánh dấu có {marked} phần. Một lần gieo tốt: phân tử sẽ mở ra."
-  no:
+  too-few:
     en: "The marked spring has only {marked}. The energy is in the wrong place. Throw again."
     vi: "Lò xo được đánh dấu chỉ có {marked}. Năng lượng ở sai chỗ. Hãy gieo lại."
   many:
@@ -35,9 +35,9 @@ say:
     vi: "Tỉ lệ ổn định dần gần số đếm từ mọi cách, 0,126. Nó còn cách bao xa? Hãy chọn một loạt gieo khác."
 checks:
   - in: {n: 1, seed: 4}
-    out: {good: 0, share: 0, marked: 0, say: no}
+    out: {good: 0, share: 0, marked: 0, say: too-few}
   - in: {n: 2, seed: 4}
-    out: {good: 1, share: 0.5, marked: 9, say: yes}
+    out: {good: 1, share: 0.5, marked: 9, say: enough}
   - in: {n: 200, seed: 4}
     out: {good: 22, share: 0.11, marked: 1, say: many}
   - in: {n: 1000, seed: 1}
