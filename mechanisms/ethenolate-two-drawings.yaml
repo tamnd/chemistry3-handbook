@@ -1,0 +1,12 @@
+# Two drawings of one ion, and not two states in time: the sign between them is <->. The arrows only say which pairs the pencil moves.
+id: ethenolate-two-drawings
+name: the two drawings of the ethenolate ion
+states:
+  - smiles: "[CH2:1]=[CH:2][O-:3]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5]}
+    arrows:
+      - {from: 3, to: 2-3}
+      - {from: 1-2, to: 1}
+    then: "<->"
+  - smiles: "[CH2-:1][CH:2]=[O:3]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5]}

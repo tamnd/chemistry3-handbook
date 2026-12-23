@@ -5,11 +5,17 @@ rich in electrons, blue with a plus is poor, and all maps of the volume have one
     strip(c, 1.0, 0.5, 4.0)
 
 The charges are given by the program of the figure, by the number of the atom in the solid record (hydrogens too), and
-its caption says where they come from. The picture is a model: point charges at the nuclei, and a skin at 1.2 times the
+its caption says where they come from. `charges(name)` and `places(name)` read them from data/O1/charges-o1, where they are
+calculated for 25 molecules:
+
+    chargemap(c, structure("structures/water.yaml"), charges("water"), at=(3, 3), xyz=places("water"))
+The picture is a model: point charges at the nuclei, and a skin at 1.2 times the
 radius of each atom. It shows where a charge would feel a pull, not how many electrons sit there.
 """
 
+import csv
 import math
+import os
 
 import numpy as np
 from _o1 import POOR, RICH
@@ -21,6 +27,25 @@ RADIUS = {"H": 1.10, "B": 1.92, "C": 1.70, "N": 1.55, "O": 1.52, "F": 1.47, "Si"
           "Br": 1.85, "I": 1.98}         # angstroms; they set the size of the skin and nothing else
 SKIN = 1.2
 STEPS = (0.02, 0.05, 0.10, 0.16, 0.24)   # charge over distance, in e/angstrom; the same steps on both sides
+
+
+def _calculated(name):
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data/O1/charges-o1/extract/charges.csv")
+    with open(path, encoding="utf-8") as f:
+        rows = [r for r in csv.DictReader(f) if r["molecule"] == name]
+    if not rows:
+        raise KeyError(f"data/O1/charges-o1 has no molecule {name}")
+    return rows
+
+
+def charges(name):
+    """The calculated charges of a molecule, {number of the atom: charge in e}, from data/O1/charges-o1."""
+    return {int(r["atom"]): float(r["charge_e"]) for r in _calculated(name)}
+
+
+def places(name):
+    """The places of the same atoms, in angstroms, in the same order."""
+    return [[float(r[k]) for k in "xyz"] for r in _calculated(name)]
 
 
 def _contours(x, y, f):
@@ -136,4 +161,4 @@ def strip(c, x, y, w, h=0.28, words=("rich", "poor")):
     c.text((x + w, y + h / 2), r"\strut $+$ " + words[1], pos="right", color=POOR, gap=3)
 
 
-__all__ = ["RADIUS", "STEPS", "chargemap", "strip"]
+__all__ = ["RADIUS", "STEPS", "chargemap", "charges", "places", "strip"]

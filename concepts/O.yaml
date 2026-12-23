@@ -42,7 +42,7 @@
     vi: hiệu ứng cảm ứng
   forms:
     en: [inductive effects]
-  home: O1/03-where-the-electrons-are
+  home: O1/03-where-the-electrons-are/02-a-pull-along-the-chain
   prerequisites: [electronegativity, polar-bond]
 - id: curved-arrow
   term:
