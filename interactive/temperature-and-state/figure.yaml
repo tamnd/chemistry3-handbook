@@ -1,0 +1,55 @@
+# S13, chapter 11. Four halogens in closed jars at one temperature. Melting and boiling points from data/S13/element-cards.
+# The jars stand at the pressure of the air. The still picture is figs/S13/s13-11-temperature-and-state.py.
+inputs:
+  - key: t
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: -250
+    max: 200
+    step: 1
+    start: 20
+readout:
+  - key: solid
+    label: {en: "Solids", vi: "Chất rắn"}
+    digits: 0
+  - key: liquid
+    label: {en: "Liquids", vi: "Chất lỏng"}
+    digits: 0
+  - key: gas
+    label: {en: "Gases", vi: "Chất khí"}
+    digits: 0
+say:
+  frozen:
+    en: "No gas is left. Iodine was solid all the way down."
+    vi: "Không còn chất khí nào. Iod đã ở thể rắn suốt từ trước đến giờ."
+  cold:
+    en: "Cold. The lighter halogens at the left stay gases longest."
+    vi: "Lạnh. Các halogen nhẹ hơn ở bên trái giữ thể khí lâu nhất."
+  three:
+    en: "Cold, and still three states: fluorine is a gas, chlorine a liquid, bromine and iodine are solids. This holds from minus 101 to minus 34 °C."
+    vi: "Lạnh mà vẫn có ba trạng thái: fluor là khí, chlor là lỏng, brom và iod là rắn. Điều này đúng từ âm 101 đến âm 34 °C."
+  room:
+    en: "Two gases, a liquid and a solid: one family in three states. This holds from minus 7 to 59 °C."
+    vi: "Hai chất khí, một chất lỏng và một chất rắn: một họ nguyên tố ở ba trạng thái. Điều này đúng từ âm 7 đến 59 °C."
+  warm:
+    en: "Bromine boils at 59 °C. Iodine still holds out."
+    vi: "Brom sôi ở 59 °C. Iod vẫn còn trụ được."
+  hot:
+    en: "All four are gases. The order in which they boil is the order in the column."
+    vi: "Cả bốn đều là chất khí. Thứ tự sôi chính là thứ tự trong cột."
+checks:
+  - in: {t: -250}
+    out: {solid: 4, liquid: 0, gas: 0, say: frozen}
+  - in: {t: -200}
+    out: {solid: 3, liquid: 1, gas: 0, say: frozen}
+  - in: {t: -150}
+    out: {solid: 3, liquid: 0, gas: 1, say: cold}
+  - in: {t: -60}
+    out: {solid: 2, liquid: 1, gas: 1, say: three}
+  - in: {t: -20}
+    out: {solid: 2, liquid: 0, gas: 2, say: cold}
+  - in: {t: 20}
+    out: {solid: 1, liquid: 1, gas: 2, say: room}
+  - in: {t: 100}
+    out: {solid: 1, liquid: 0, gas: 3, say: warm}
+  - in: {t: 200}
+    out: {solid: 0, liquid: 0, gas: 4, say: hot}
