@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="134.55pt" viewBox="0 0 378.07 134.55">
 <!-- figure f4-09-three-views-vinegar from figs/F4/f4-09-three-views-vinegar.py, function three_views_vinegar; fig:grp-three-views -->
-<metadata id="m3-figure">{"name": "f4-09-three-views-vinegar", "source": "figs/F4/f4-09-three-views-vinegar.py", "function": "three_views_vinegar", "labels": ["fig:grp-three-views"], "sha256": "0df289b508a62f2368aa11847341b41e60a667caa5fcb465cba91fe2c8275304", "kind": "three-views", "alt": "Three views of vinegar. What you see: a glass bottle with a clear liquid and the word vinegar. What the particles do: one molecule of ethanoic acid among many molecules of water, drawn with full balls. What the symbols say: the skeleton with the acid group marked, the formula CH3COOH and the names acetic acid and ethanoic acid."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-three-views-vinegar", "source": "figs/F4/f4-09-three-views-vinegar.py", "function": "three_views_vinegar", "labels": ["fig:grp-three-views"], "sha256": "d1dedb85984dae6c241f5fbde9166060480e2845d18fa272da07cec132fd7b50", "kind": "three-views", "alt": "Three views of vinegar. What you see: a glass bottle with a clear liquid and the word vinegar. What the particles do: one molecule of ethanoic acid among many molecules of water, drawn with full balls. What the symbols say: the skeleton with the acid group marked, the formula CH3COOH and the names acetic acid and ethanoic acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

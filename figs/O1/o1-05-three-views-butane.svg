@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="145.38pt" viewBox="0 0 378.07 145.38">
 <!-- figure o1-05-three-views-butane from figs/O1/o1-05-three-views-butane.py, function three_views_butane; fig:trn-three-views -->
-<metadata id="m3-figure">{"name": "o1-05-three-views-butane", "source": "figs/O1/o1-05-three-views-butane.py", "function": "three_views_butane", "labels": ["fig:trn-three-views"], "sha256": "3b1fc439bd5f23863185efc559b83231ec679da9743daf5f880ef8ae8e9b8bfb", "kind": "three-views", "alt": "Three views of butane. What you see: a lighter with a clear liquid. What the particles do: five molecules of butane, some stretched and some bent. What the symbols say: the formula CH3CH2CH2CH3 and a circle for the middle bond, with an arrow that turns the back half and the letter phi for the turn angle."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-three-views-butane", "source": "figs/O1/o1-05-three-views-butane.py", "function": "three_views_butane", "labels": ["fig:trn-three-views"], "sha256": "f327ba066ce60a246a965e71ea1dd440ab99d71461fcb628915d49f72e8ad5b3", "kind": "three-views", "alt": "Three views of butane. What you see: a lighter with a clear liquid. What the particles do: five molecules of butane, some stretched and some bent. What the symbols say: the formula CH3CH2CH2CH3 and a circle for the middle bond, with an arrow that turns the back half and the letter phi for the turn angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

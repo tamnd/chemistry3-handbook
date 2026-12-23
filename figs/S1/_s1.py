@@ -407,6 +407,36 @@ def thing(a, name, material):
         a.made(tube([(0.9, 0.75), (2.0, 0.95)], 0.24), material)
         a.made(spline([(-1.0, 0.95), (-0.95, 0.3), (-0.7, 0.04), (0.7, 0.04), (0.95, 0.3), (1.0, 0.95)]), material, seed=2)
         a.shape(oval((0, 0.95), 1.0, 0.2), line, line, 1.2, opacity=0.4)
+    elif name == "jar":
+        a.made(spline([(-0.62, 0.1), (0, 0.02), (0.62, 0.1), (0.68, 0.9), (0.6, 1.5), (0.42, 1.75), (0.42, 1.95), (-0.42, 1.95), (-0.42, 1.75), (-0.6, 1.5), (-0.68, 0.9)]), material)
+        a.shape(oval((0, 1.95), 0.46, 0.12), MATERIALS[material][0], line, 1.1)
+    elif name == "glass":
+        a.made(np.array([(-0.42, 0.02), (0.42, 0.02), (0.58, 1.5), (-0.58, 1.5)]), material)
+        a.shape(oval((0, 1.5), 0.58, 0.13), MATERIALS[material][0], line, 1.1)
+    elif name == "book":
+        a.made(np.array([(0, 0.2), (1.15, 0.38), (1.15, 1.62), (0, 1.42)]), material)
+        a.made(np.array([(0, 0.2), (-1.15, 0.38), (-1.15, 1.62), (0, 1.42)]), material, seed=2)
+    elif name == "plate":                                   # it stands on its rim and shows its face
+        a.shape(oval((0, 0.9), 0.88, 0.9), MATERIALS[material][0], line, 1.3)
+        a.shape(oval((0, 0.9), 0.56, 0.58), MATERIALS[material][0], MATERIALS[material][2], 1.8)
+    elif name == "bucket":
+        a.stroke([(-0.82, 1.42), (-0.6, 2.05), (0, 2.28), (0.6, 2.05), (0.82, 1.42)], line, 2.4)
+        a.made(np.array([(-0.55, 0.02), (0.55, 0.02), (0.86, 1.45), (-0.86, 1.45)]), material)
+        a.shape(oval((0, 1.45), 0.86, 0.19), MATERIALS[material][0], line, 1.2)
+        a.shape(oval((0, 1.45), 0.74, 0.12), line, None, opacity=0.35)
+    elif name == "ball":
+        a.made(oval((0, 0.8), 0.8, 0.8), material)
+    elif name == "stone":
+        a.made(spline([(-1.05, 0.08), (0, 0.0), (1.0, 0.1), (1.12, 0.6), (0.7, 1.15), (-0.1, 1.3), (-0.85, 1.0), (-1.18, 0.5)]), material)
+    elif name == "towel":                                   # it hangs on a rail
+        a.made(box(-0.7, 0.2, 0.7, 2.3, 0.05), material)
+        a.stroke([(-0.95, 2.3), (0.95, 2.3)], INK, 3.0, soft=False)
+        for x in np.arange(-0.6, 0.65, 0.2):
+            a.stroke([(x, 0.2), (x, 0.02)], line, 1.0, soft=False)
+    elif name == "shirt":
+        a.made(np.array([(-0.55, 0.1), (0.55, 0.1), (0.55, 1.35), (0.85, 1.1), (1.2, 1.5), (0.55, 2.15), (0.28, 2.2), (0, 2.02), (-0.28, 2.2), (-0.55, 2.15), (-1.2, 1.5), (-0.85, 1.1), (-0.55, 1.35)]), material)
+    elif name == "sheet":
+        a.made(box(-0.8, 0.05, 0.8, 2.2, 0.02), material)
     elif name == "swatch":
         a.made(box(-1.0, 0.0, 1.0, 1.5, 0.12), material)
     else:
@@ -578,6 +608,15 @@ def teddy(c, at, s=0.5, left=(-1.7, 1.6), right=(1.7, 1.6), mood="smile", hat=Fa
     return a
 
 
+def lens(c, p, r, handle=-45.0):
+    """The rim and the handle of a hand lens with its middle at p. Draw first what it shows, in the circle of radius r."""
+    a = Art(c, p)
+    g = math.radians(handle)
+    a.shape(tube([((r + 0.24) * math.cos(g), (r + 0.24) * math.sin(g)), (2.1 * r * math.cos(g), 2.1 * r * math.sin(g))], 0.42), "#3D66A8", INK, 1.2)
+    a.c.path(a.T(oval((0, 0), r, r, n=80)), closed=True, color=INK, width=6.0, layer=MAIN)
+    a.c.path(a.T(oval((0, 0), r, r, n=80)), closed=True, color="#8FB2DE", width=3.4, layer=MAIN)
+
+
 # ---------------------------------------------------------------------------------------------- places
 def ground(c, x0, y0, x1, y1, floor=None, wall=WALL, under=FLOOR):
     """The wall and the floor of a room, as a card with round corners."""
@@ -630,5 +669,5 @@ def strip(c, n, width, height, gap=0.3, wall=WALL, x0=0.05, top=None, behind=Non
 
 
 __all__ = ["CM", "COLOURS", "INK", "LABEL", "MAIN", "MATERIALS", "STRUT", "TEA", "WATER", "WATER_EDGE", "WORD", "Art", "bowl", "box", "card", "dense", "drop", "ground",
-           "hand", "inside", "jug", "number", "oval", "page", "pattern", "person", "pot", "puddle", "shadow", "soft", "spline", "spoon", "steam", "strip", "table", "teddy",
+           "hand", "inside", "jug", "lens", "number", "oval", "page", "pattern", "person", "pot", "puddle", "shadow", "soft", "spline", "spoon", "steam", "strip", "table", "teddy",
            "thing", "towel", "tube"]

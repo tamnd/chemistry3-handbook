@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure e1-06-pan-in-three-views from figs/E1/e1-06-pan-in-three-views.py, function views; fig:pan-three-views -->
-<metadata id="m3-figure">{"name": "e1-06-pan-in-three-views", "source": "figs/E1/e1-06-pan-in-three-views.py", "function": "views", "labels": ["fig:pan-three-views"], "sha256": "61353dd50d6c05a692981fc9742c41d9b90fcd5e5d98ce567d51bd0cd0bbdebc", "kind": "three-views", "alt": "Three pictures side by side. What you see: a grey pan of bare metal. What is there: rows of iron and chromium atoms with a layer of oxygen and chromium ions on top. What the page says: two chromium ions with three plus charges and three oxygen ions with two minus charges give the formula of chromium oxide, and plus 6 and minus 6 make 0."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-pan-in-three-views", "source": "figs/E1/e1-06-pan-in-three-views.py", "function": "views", "labels": ["fig:pan-three-views"], "sha256": "4cde81417d3435e5a535ec9e9f688662f85ae919a818d5223c61c1c24033f742", "kind": "three-views", "alt": "Three pictures side by side. What you see: a grey pan of bare metal. What is there: rows of iron and chromium atoms with a layer of oxygen and chromium ions on top. What the page says: two chromium ions with three plus charges and three oxygen ions with two minus charges give the formula of chromium oxide, and plus 6 and minus 6 make 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -14,12 +14,12 @@ Hai cái. Bánh mì đủ cho ba cái, nhưng làm xong hai cái thì hết phô
 Cùng bảy lát bánh mì mà kết cục khác nhau. Bên trái, phô mai hết trước. Bên phải, bánh mì hết trước, dù có nhiều hơn.
 :::
 
-Bạn đã nghĩ thế nào trong đầu? Bạn không so 7 với 4. Bạn hỏi mỗi thứ cùng một câu: ngươi đủ cho bao nhiêu cái bánh? Bánh mì trả lời $7/2 = 3{,}5$, phô mai trả lời $4/1 = 4$. Câu trả lời nhỏ hơn quyết định lúc phải dừng tay.
+Bạn đã nghĩ thế nào trong đầu? Bạn không so 7 với 4. Bạn hỏi mỗi thứ cùng một câu: từng này làm được bao nhiêu cái bánh? Bánh mì trả lời $7/2 = 3{,}5$, phô mai trả lời $4/1 = 4$. Câu trả lời nhỏ hơn quyết định lúc phải dừng tay.
 
-Phân tử cũng theo phép đếm ấy. Hộp bên trái trong @fig:lim-ammonia-box có bốn phân tử nitrogen và sáu phân tử hydrogen. Phản ứng là $\ce{N2 + 3H2 -> 2NH3}$, và ở đây nó xảy ra nhiều lần nhất có thể. Nitrogen đủ cho $4/1 = 4$ lần. Hydrogen đủ cho $6/3 = 2$ lần. Vậy phản ứng xảy ra hai lần. Hydrogen có nhiều phân tử hơn, mà hydrogen lại hết.
+Phân tử cũng theo phép đếm ấy. Hộp bên trái trong @fig:lim-ammonia-box có bốn phân tử nitơ và sáu phân tử hydrogen. Phản ứng là $\ce{N2 + 3H2 -> 2NH3}$, và ở đây nó xảy ra nhiều lần nhất có thể. Nitơ đủ cho $4/1 = 4$ lần. Hydrogen đủ cho $6/3 = 2$ lần. Vậy phản ứng xảy ra hai lần. Hydrogen có nhiều phân tử hơn, mà hydrogen lại hết.
 
 ::: figure fig:lim-ammonia-box {fig=p1-03-ammonia-box-before-after width=1}
-Trước và sau, khi phản ứng đã xảy ra hai lần. Chỗ nitrogen còn lại không có gì để phản ứng cùng. Hãy đếm nguyên tử: hộp nào cũng có tám nitrogen và mười hai hydrogen.
+Trước và sau, khi phản ứng đã xảy ra hai lần. Chỗ nitơ còn lại không có gì để phản ứng cùng. Hãy đếm nguyên tử: hộp nào cũng có tám nitơ và mười hai hydrogen.
 :::
 
 ## Quy tắc
@@ -79,7 +79,7 @@ Giờ thì bạn phân xử được cuộc biểu quyết rồi. Cốc 1 lặng
 
 ## Chỗ gấp khúc
 
-Hãy vẽ hàng cuối của bảng theo khối lượng acid, như trong @fig:lim-bend. Bạn được hai đoạn thẳng gặp nhau. Trên đoạn dốc, thêm chút acid nào là thêm phần khí của chút ấy. Trên đoạn nằm ngang thì không còn soda cho acid nữa.
+Hãy vẽ hàng cuối của bảng theo khối lượng acid, như trong @fig:lim-bend. Bạn được hai đoạn thẳng gặp nhau. Trên đoạn dốc, thêm bao nhiêu acid thì được thêm khí tương ứng bấy nhiêu. Trên đoạn nằm ngang thì không còn soda cho acid nữa.
 
 ::: figure fig:lim-bend {fig=p1-03-bend-in-the-line width=0.86 interactive=limit-lab}
 Khối lượng khí tính được cho 2,00 g soda. Các con số là của năm cốc. Chỗ gấp khúc ở 1,525 g acid, nơi hai thứ bột hết cùng một lúc.
@@ -99,7 +99,7 @@ Thích đường nào thì đi đường ấy. Đường dưới ngắn khi có 
 
 ## Mười gam và mười gam
 
-Trong phần dự đoán, 10 g oxide sắt gặp 10 g carbon monoxide. Khí này độc, và phản ứng diễn ra trong lò kín của nhà máy thép chứ không phải trên bàn. Trên giấy thì nó là một bài thử rất hay.
+Trong phần dự đoán, 10 g oxide sắt gặp 10 g carbon monoxide. Khí này độc, và phản ứng diễn ra trong lò kín của nhà máy thép chứ không phải trên bàn. Trên giấy thì đó là một bài rất hay.
 
 ::: example ex:lim-blast-furnace (Oxide sắt và carbon monoxide)
 Phương trình là $\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}$. Lượng chất là

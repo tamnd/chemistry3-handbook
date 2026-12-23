@@ -81,7 +81,7 @@ The areas solve the puzzle. Ring $k$ is a full circle of the radius $k$ without 
 
 ::: example ex:orb-lab-two-rings (Ring 1 against ring 3)
 Ring 1 has 10 dots on $\pi \times 1 = 3.14$ cm², and ring 3 has 23 dots on $\pi \times 5 = 15.7$ cm²:
-$$ \frac{10}{3.14} = 3.18, \qquad \frac{23}{15.7} = 1.46. $$
+$$ \frac{10}{\qty{3.14}{}} = \qty{3.18}{}, \qquad \frac{23}{\qty{15.7}{}} = \qty{1.46}{}. $$
 So the density of ring 3 is $1.46/3.18 = 0.46$ times that of ring 1. Five times the room and 0.46 times the density give $5 \times 0.46 = 2.3$ times as many dots, and 23 is 2.3 times 10.
 :::
 

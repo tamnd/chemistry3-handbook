@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o1-11-two-tests-for-control from figs/O1/o1-11-two-tests-for-control.py, function tests; fig:cjg-two-tests -->
-<metadata id="m3-figure">{"name": "o1-11-two-tests-for-control", "source": "figs/O1/o1-11-two-tests-for-control.py", "function": "tests", "labels": ["fig:cjg-two-tests"], "sha256": "f5d5dff837aa60738de7afdcc8f9f87505bb0fcc0a8b9d9d20c3f1d44b11fb2f", "kind": "drawing", "alt": "Two rows of boxes. Test 1: look early and look late. The same ratio means that nothing goes back or that all is at rest, another ratio means that there is a way back. Test 2: put the pure near product back. It stays, or it turns into the mixture."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-two-tests-for-control", "source": "figs/O1/o1-11-two-tests-for-control.py", "function": "tests", "labels": ["fig:cjg-two-tests"], "sha256": "64a3f7f6eba3f558c0f758817e92dc6d45e17f56dbfbaedb704775b93ed8fc6d", "kind": "drawing", "alt": "Two rows of boxes. Test 1: look early and look late. The same ratio means that nothing goes back or that all is at rest, another ratio means that there is a way back. Test 2: put the pure near product back. It stays, or it turns into the mixture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

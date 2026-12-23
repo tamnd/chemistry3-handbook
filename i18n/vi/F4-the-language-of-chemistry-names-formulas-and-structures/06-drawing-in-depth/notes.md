@@ -28,11 +28,11 @@ PubChem có một trang cho mỗi chất trong chương này, và trên mỗi tr
 
 Hình vẽ có nét nêm cũng là thứ mà nhà hoá học gửi cho một tạp chí hay một nhà cung cấp. Nếu thiếu nét nêm, bên kia phải hỏi lại xem là chất nào trong hai chất.
 
-## Chương này dẫn đến đâu
+## Từ đây đi tiếp
 
 Chương 11 cho mỗi tay một chữ cái, *R* hoặc *S*, theo một quy tắc cho biết nhóm nào tính trước. Khi ấy, điều bạn vẽ ở đây, bạn đọc được qua điện thoại. Chương 12 đưa nét nêm vào một dòng chữ cho máy tính. Ở Tập O1, Chương 5 hỏi xoay quanh một liên kết thì tốn bao nhiêu và vì sao menthol ưa một chiếc ghế hơn, còn Chương 6 nói về ảnh trong gương, cách phân biệt chúng và những việc chúng làm. Các tập về hoá học của sự sống sẽ trở lại với các loại đường.
 
-## Các sách khác
+## Những cuốn sách khác
 
 Bạn đồng hành tốt nhất của chương này là một hộp mô hình, và đất nặn làm được cùng việc ấy mà rẻ hơn. Các quy tắc về nét nêm được tập hợp trong một bản báo cáo của Jonathan Brecher [@brecher2006], ai cũng đọc được miễn phí. Bản ấy viết cho nhà hoá học, và chúng tôi chỉ đọc phần tóm tắt của nó. Tuyển tập các bài báo của Fischer về các loại đường nằm trên Internet Archive [@fischer1909]. Bạn vẫn xem được các chữ thập ở đó, dù không đọc được tiếng Đức.
 

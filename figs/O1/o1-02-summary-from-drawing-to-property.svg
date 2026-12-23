@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o1-02-summary-from-drawing-to-property from figs/O1/o1-02-summary-from-drawing-to-property.py, function summary; fig:drw-summary -->
-<metadata id="m3-figure">{"name": "o1-02-summary-from-drawing-to-property", "source": "figs/O1/o1-02-summary-from-drawing-to-property.py", "function": "summary", "labels": ["fig:drw-summary"], "sha256": "b1da030386354f2c4fce2cd3d3d55c96c4b610044d622200a0e516cd6d564531", "kind": "drawing", "alt": "A map with arrows. A drawing leads to its groups and to its frame. The groups lead to hydrogen bonds and protons, and to the place of a reaction. The frame leads to its length and its bends. From these come mixing with water, boiling point and melting point."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-summary-from-drawing-to-property", "source": "figs/O1/o1-02-summary-from-drawing-to-property.py", "function": "summary", "labels": ["fig:drw-summary"], "sha256": "083b05d455294a3c2a144c840b1ba40d306d8545ad700e5f9c9fe68790fbbf71", "kind": "drawing", "alt": "A map with arrows. A drawing leads to its groups and to its frame. The groups lead to hydrogen bonds and protons, and to the place of a reaction. The frame leads to its length and its bends. From these come mixing with water, boiling point and melting point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

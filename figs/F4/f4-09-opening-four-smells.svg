@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure f4-09-opening-four-smells from figs/F4/f4-09-opening-four-smells.py, function opening_four_smells; fig:grp-opening -->
-<metadata id="m3-figure">{"name": "f4-09-opening-four-smells", "source": "figs/F4/f4-09-opening-four-smells.py", "function": "opening_four_smells", "labels": ["fig:grp-opening"], "sha256": "99eaa667437180ffb6cc04442dd295925249fa5573d8975ee6f69ebc66e47dda", "kind": "drawing", "alt": "Four pictures in a row with a molecule under each. A bottle of vinegar and ethanoic acid. A bottle of nail polish remover and propan-2-one. A glass of wine and ethanol. A pineapple and ethyl butanoate. In each drawing the part with the oxygen has a coloured band, and the end of the name has the same colour: -oic acid, -one, -ol, -oate."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-opening-four-smells", "source": "figs/F4/f4-09-opening-four-smells.py", "function": "opening_four_smells", "labels": ["fig:grp-opening"], "sha256": "703d80c862debbf1cca006cf6f5de62296d88b2acf07190b3645fc206e06c68a", "kind": "drawing", "alt": "Four pictures in a row with a molecule under each. A bottle of vinegar and ethanoic acid. A bottle of nail polish remover and propan-2-one. A glass of wine and ethanol. A pineapple and ethyl butanoate. In each drawing the part with the oxygen has a coloured band, and the end of the name has the same colour: -oic acid, -one, -ol, -oate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

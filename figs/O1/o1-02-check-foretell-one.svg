@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o1-02-check-foretell-one from figs/O1/o1-02-check-foretell-one.py, function check_foretell_one; fig:drw-foretell -->
-<metadata id="m3-figure">{"name": "o1-02-check-foretell-one", "source": "figs/O1/o1-02-check-foretell-one.py", "function": "check_foretell_one", "labels": ["fig:drw-foretell"], "sha256": "fbb1f1a103496b54a61dd15b735946ffa7446098d04265a88ddd9d0f5803d306", "kind": "graph", "alt": "Boiling points of acids with 1 to 6 carbon atoms: 101, 118, 141, a gap with a question mark at 4, 186 and 204 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-check-foretell-one", "source": "figs/O1/o1-02-check-foretell-one.py", "function": "check_foretell_one", "labels": ["fig:drw-foretell"], "sha256": "bd128e269cfc0ca56846fd8abcce1f7bab4fc70cf484719d991de3661e36cc4f", "kind": "graph", "alt": "Boiling points of acids with 1 to 6 carbon atoms: 101, 118, 141, a gap with a question mark at 4, 186 and 204 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

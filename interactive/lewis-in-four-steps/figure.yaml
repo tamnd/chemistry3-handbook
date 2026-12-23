@@ -1,0 +1,78 @@
+# S14, chapter 4. The outer electrons of the atoms are in your hand. The reader draws the lines, then the lone pairs at the edge, then
+# those in the middle, and the count of what is left runs down. The still picture is figs/S14/s14-04-lewis-in-four-steps.py.
+inputs:
+  - key: molecule
+    label: {en: "Molecule: 1 CHCl₃, 2 CH₄, 3 NH₃, 4 H₂O, 5 HF", vi: "Phân tử: 1 CHCl₃, 2 CH₄, 3 NH₃, 4 H₂O, 5 HF"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: lines
+    label: {en: "Step 2: lines between neighbours", vi: "Bước 2: số vạch nối giữa các nguyên tử cạnh nhau"}
+    min: 0
+    max: 5
+    step: 1
+    start: 4
+  - key: outside
+    label: {en: "Step 3: lone pairs at the edge", vi: "Bước 3: số cặp riêng ở các nguyên tử ngoài rìa"}
+    min: 0
+    max: 10
+    step: 1
+    start: 4
+  - key: middle
+    label: {en: "Step 4: lone pairs in the middle", vi: "Bước 4: số cặp riêng ở nguyên tử ở giữa"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: brought
+    label: {en: "Step 1: outer electrons of all atoms", vi: "Bước 1: tổng số electron lớp ngoài"}
+    digits: 0
+  - key: left
+    label: {en: "Electrons left in your hand", vi: "Số electron còn trong tay"}
+    digits: 0
+say:
+  over:
+    en: "You have drawn more electrons than the atoms bring. Take some away."
+    vi: "Bạn đã vẽ nhiều electron hơn số mà các nguyên tử mang đến. Hãy bớt đi."
+  join:
+    en: "An atom is still loose. Draw one line from the middle to each neighbour."
+    vi: "Vẫn còn nguyên tử chưa được nối. Hãy vẽ một vạch từ nguyên tử ở giữa đến mỗi nguyên tử bên cạnh."
+  extra:
+    en: "There is no neighbour left for one more line."
+    vi: "Không còn nguyên tử bên cạnh nào cho một vạch nữa."
+  outside:
+    en: "Now the edge. Each atom there needs eight, and hydrogen is full with its line."
+    vi: "Bây giờ đến các nguyên tử ngoài rìa. Mỗi nguyên tử ở đó cần tám electron, còn hydrogen đã đủ với một vạch."
+  crowded:
+    en: "Too many electrons around an atom at the edge. Look at its count."
+    vi: "Có quá nhiều electron quanh một nguyên tử ngoài rìa. Hãy xem số đếm của nó."
+  middle:
+    en: "The edge is full, and some electrons are left. They go to the middle."
+    vi: "Các nguyên tử ngoài rìa đã đủ, và vẫn còn electron. Chúng về nguyên tử ở giữa."
+  done:
+    en: "Nothing is left, and each atom has its count: 8, or 2 for H. The drawing is finished."
+    vi: "Không còn electron nào, và mỗi nguyên tử đã đủ: 8, hoặc 2 đối với H. Hình vẽ đã xong."
+# By hand, as in the text: 26 - 8 - 18 = 0 for CHCl3; 8 - 6 - 2 = 0 for NH3; 8 - 4 - 4 = 0 for H2O; 8 - 2 - 6 = 0 for HF.
+checks:
+  - in: {molecule: 1, lines: 4, outside: 4, middle: 0}
+    out: {brought: 26, left: 10, say: outside}
+  - in: {molecule: 1, lines: 4, outside: 9, middle: 0}
+    out: {brought: 26, left: 0, say: done}
+  - in: {molecule: 1, lines: 4, outside: 9, middle: 1}
+    out: {brought: 26, left: -2, say: over}
+  - in: {molecule: 2, lines: 4, outside: 0, middle: 0}
+    out: {brought: 8, left: 0, say: done}
+  - in: {molecule: 3, lines: 3, outside: 1, middle: 0}
+    out: {brought: 8, left: 0, say: crowded}
+  - in: {molecule: 3, lines: 3, outside: 0, middle: 0}
+    out: {brought: 8, left: 2, say: middle}
+  - in: {molecule: 4, lines: 2, outside: 0, middle: 2}
+    out: {brought: 8, left: 0, say: done}
+  - in: {molecule: 5, lines: 1, outside: 3, middle: 0}
+    out: {brought: 8, left: 0, say: done}
+  - in: {molecule: 5, lines: 2, outside: 0, middle: 0}
+    out: {brought: 8, left: 4, say: extra}
+  - in: {molecule: 4, lines: 1, outside: 0, middle: 0}
+    out: {brought: 8, left: 6, say: join}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure f4-09-frame-and-group from figs/F4/f4-09-frame-and-group.py, function frame_and_group; fig:grp-frame -->
-<metadata id="m3-figure">{"name": "f4-09-frame-and-group", "source": "figs/F4/f4-09-frame-and-group.py", "function": "frame_and_group", "labels": ["fig:grp-frame"], "sha256": "24e96243577beaa0d1213aee453b3e05a6827dc51d14fc761b043d6d928cf177", "kind": "structure", "alt": "Six skeletons with the same chain of four carbons. The group at the right end differs and has a coloured band: butan-1-ol, butanal and butanoic acid in the first row, butan-1-amine, butanamide and butanenitrile in the second row."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-frame-and-group", "source": "figs/F4/f4-09-frame-and-group.py", "function": "frame_and_group", "labels": ["fig:grp-frame"], "sha256": "e70a47d64178e2bb409d73887349679a42978c8d70739d6e8a5de590090731d2", "kind": "structure", "alt": "Six skeletons with the same chain of four carbons. The group at the right end differs and has a coloured band: butan-1-ol, butanal and butanoic acid in the first row, butan-1-amine, butanamide and butanenitrile in the second row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

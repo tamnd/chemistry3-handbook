@@ -62,7 +62,7 @@ Now you can answer an old question of the kitchen. A fork goes over a steel pan 
 A scratch in stainless steel, in four pictures. Nobody has to help, as long as there is oxygen. The skin is drawn far too thick.
 :::
 
-Paint cannot do that. Neither can the black coat of an old iron pan, which comes later in this chapter. What makes this skin different from both is that its material sits in the metal below, ready for the next scratch.
+Paint cannot do that. Neither can the black coat of an old iron pan, as you will see in @sec:pan-coat-names. What makes this skin different from both is that its material sits in the metal below, ready for the next scratch.
 
 ## One in eight {#sec:pan-one-in-eight}
 

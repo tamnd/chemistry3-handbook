@@ -12,14 +12,14 @@ Write down a guess: at how many of the new subshells does the price fall?
 
 ::: lab lab:roo-order-check (Seven new subshells, seven falls?) {kind=data data=P1/moore-1958}
 
-**The table.** First prices in eV, as they were printed in 1958 [@moore1958]. We rounded them to two places after the point.
+**The table.** First prices from a table of 1958 [@moore1958]. We turned them to eV with the factor of today, which is 0.03 percent larger than that of 1958, and rounded them to two places after the point.
 
 | Row | First prices, one element after the other |
 | --- | ---------------------- |
-| 1 | H 13.60, He 24.58 |
-| 2 | Li 5.39, Be 9.32, B 8.30, C 11.26, N 14.53, O 13.61, F 17.42, Ne 21.56 |
-| 3 | Na 5.14, Mg 7.64, Al 5.98, Si 8.15, P 10.48, S 10.36, Cl 13.01, Ar 15.76 |
-| 4, to zinc | K 4.34, Ca 6.11, Sc 6.54, Ti 6.82, V 6.74, Cr 6.76, Mn 7.43, Fe 7.87, Co 7.86, Ni 7.63, Cu 7.72, Zn 9.39 |
+| 1 | H 13.60, He 24.59 |
+| 2 | Li 5.39, Be 9.32, B 8.30, C 11.26, N 14.53, O 13.62, F 17.42, Ne 21.56 |
+| 3 | Na 5.14, Mg 7.65, Al 5.99, Si 8.15, P 10.49, S 10.36, Cl 13.01, Ar 15.76 |
+| 4, to zinc | K 4.34, Ca 6.11, Sc 6.54, Ti 6.82, V 6.74, Cr 6.77, Mn 7.43, Fe 7.87, Co 7.86, Ni 7.64, Cu 7.73, Zn 9.39 |
 | 4, from gallium | Ga 6.00, Ge 7.88, As 9.81, Se 9.75, Br 11.84, Kr 14.00 |
 
 **Your work.**
@@ -54,10 +54,10 @@ The 36 first prices of the table. The letters say which subshell gets the new el
 
 | New subshell | First element | Price before | Its price | Fall or climb |
 | --- | --- | ---: | ---: | --- |
-| 2s | Li | 24.58 | 5.39 | falls by 19.19 |
+| 2s | Li | 24.59 | 5.39 | falls by 19.20 |
 | 2p | B | 9.32 | 8.30 | falls by 1.02 |
 | 3s | Na | 21.56 | 5.14 | falls by 16.42 |
-| 3p | Al | 7.64 | 5.98 | falls by 1.66 |
+| 3p | Al | 7.65 | 5.99 | falls by 1.66 |
 | 4s | K | 15.76 | 4.34 | falls by 11.42 |
 | 3d | Sc | 6.11 | 6.54 | *climbs* by 0.43 |
 | 4p | Ga | 9.39 | 6.00 | falls by 3.39 |

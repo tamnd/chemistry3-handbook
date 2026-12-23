@@ -1,0 +1,13 @@
+id: 2-methylpropanenitrile
+name: 2-methylpropanenitrile
+formula: C4H7N
+charge: 0
+smiles: "CC(C)C#N"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.346, 1.2]
+    - [-0.346, 0.2]
+    - [-1.212, -0.3]
+    - [0.52, -0.3]
+    - [1.386, -0.8]

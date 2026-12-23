@@ -63,13 +63,13 @@ Trước hết hãy nhìn các hiệu. Từ 19,66 đến 24,60 là 4,94, rồi 5
 Cùng mười ba điện tích ấy trên ba cái lược. Chấm tô kín là ở gần một răng, cách không quá 0,18 khoảng cách giữa hai răng. Chấm rỗng là ở xa hơn. Trên cái lược 4,917, đơn vị của [@millikan1917], giọt dầu có đủ mọi số điện tích từ 4 đến 17, trừ 15.
 :::
 
-Một đơn vị tốt đến mức nào? Với mỗi điện tích, hãy đo xem nó cách răng gần nhất bao xa, tính theo phần của đơn vị, rồi lấy căn bậc hai của trung bình các bình phương. Ta gọi số này là [độ lệch]{.idx}. Các điện tích nằm lung tung sẽ cho chừng 0,29. Trong @fig:nuc-find-the-unit bạn thấy độ lệch của mọi đơn vị từ 2 đến 12.
+Một đơn vị tốt đến mức nào? Với mỗi điện tích, hãy đo xem nó cách răng gần nhất bao xa, tính theo phần của đơn vị, rồi lấy căn bậc hai của trung bình các bình phương. Ta gọi số này là [độ trượt]{.idx}. Các điện tích nằm lung tung sẽ cho chừng 0,29. Trong @fig:nuc-find-the-unit bạn thấy độ trượt của mọi đơn vị từ 2 đến 12.
 
 ::: figure fig:nuc-find-the-unit {fig=p1-04-find-the-unit width=0.85 interactive=find-the-unit}
-Độ lệch của mười ba điện tích. Điểm thấp nhất ở 4,91. Cái hố thứ hai ở đúng một nửa, 2,45.
+Độ trượt của mười ba điện tích. Điểm thấp nhất ở 4,91. Cái hố thứ hai ở đúng một nửa, 2,45.
 :::
 
-Cái hố thứ hai không phải là lỗi. Một cái lược thưa bằng nửa thì có đủ các răng cũ, thêm những răng mới ở giữa, nên mọi điện tích vẫn nằm gần một răng. Một phần ba của đơn vị cũng được như vậy. Còn khi các răng sát nhau đến mức chỉ bằng sai số của các điện tích thì số nào cũng gần một răng nào đó, và phép thử chẳng nói lên điều gì. Vậy hãy lấy đơn vị lớn nhất còn khớp. Đây cũng là giới hạn của cách làm này. Nếu mọi điện tích trong tự nhiên đều đi thành cặp thì một giọt dầu chỉ có thể cho bạn thấy cặp ấy, và bạn không hề hay biết.
+Cái hố thứ hai không phải là lỗi. Một cái lược thưa bằng nửa thì có đủ các răng cũ, thêm những răng mới ở giữa, nên mọi điện tích vẫn nằm gần một răng. Một phần ba của đơn vị cũng được như vậy. Còn khi khoảng cách giữa các răng chỉ còn bằng sai số của các điện tích thì số nào cũng gần một răng nào đó, và phép thử chẳng nói lên điều gì. Vậy hãy lấy đơn vị lớn nhất còn khớp. Đây cũng là giới hạn của cách làm này. Nếu mọi điện tích trong tự nhiên đều đi thành cặp thì một giọt dầu chỉ có thể cho bạn thấy cặp ấy, và bạn không hề hay biết.
 
 Nhưng Millikan đã làm việc này với hàng nghìn giọt, giọt dầu, giọt glycerin và giọt thuỷ ngân. Ở giọt nào cũng vậy, điện tích do ma sát khi phun đều là một số nguyên lần điện tích nhỏ nhất mà một giọt từng bắt được trong không khí [@millikan1917, p. 71]. Không có nửa phần nào xuất hiện.
 

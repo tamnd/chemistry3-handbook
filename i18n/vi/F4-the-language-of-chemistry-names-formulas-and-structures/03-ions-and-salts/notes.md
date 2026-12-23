@@ -24,11 +24,11 @@ Cái nhãn ở đầu chương là một chỗ. Câu hỏi ấy trở lại ở 
 
 Một cơ sở dữ liệu cũng phải trả lời câu hỏi này. PubChem miễn phí và có một trang cho mỗi chất, kèm những tên mà người ta dùng cho chất ấy [@pubchem2026]. Trang về muối Epsom ghi công thức là $\mathrm{MgSO_4{\cdot}7H_2O}$, và còn ghi là $\ce{H14MgO11S}$, trong đó mọi nguyên tử được đếm chung nên không còn thấy nước đâu nữa. Sau đó hãy tra iron(II) sulfate, và xem những muối ngậm nước nào của nó có trang riêng.
 
-## Chương này dẫn đến đâu
+## Từ đây đi tiếp
 
 Chương 4 làm tiếp việc này với những ion mang theo cả phân tử bên mình, và ở đó số La Mã cùng mười ion sẽ trở lại. Ở Chương 7, các điện tích trở lại trong những hình vẽ có đủ electron ngoài cùng, và một mũi tên cho thấy điện tích đi từ nguyên tử này sang nguyên tử khác. Chương 12 biến một cái tên thành một dòng chữ mà máy tính đọc được. Vì sao gypsum nhận hai phân tử nước, còn muối Epsom nhận bảy, là câu hỏi về năng lượng và chỗ trống, và các tập về chất rắn sẽ bàn đến.
 
-## Các sách khác
+## Những cuốn sách khác
 
 Nếu muốn luyện tập thêm với các tên, cuốn sách mở của Flowers và các tác giả khác có một mục về hợp chất ion và hợp chất phân tử với nhiều bài tập [@flowers2019]. Chúng tôi không lấy bài nào ở đó. *Chemical Principles* của Atkins, Jones và Laverman nói về các tên ở phần mở đầu, gọi là *Fundamentals* [@atkins2016]. Về số oxi hoá, có một báo cáo của Karen và các tác giả khác chỉ cách tìm số ấy khi bốn quy tắc không đủ [@karen2016]. Báo cáo viết cho nhà hoá học, nhưng các hình trong đó thì ai cũng xem được.
 

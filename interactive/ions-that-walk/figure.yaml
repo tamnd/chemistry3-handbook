@@ -1,0 +1,54 @@
+# S14, chapter 2. Salt as a solid, as a melt and in water between two plates. The reader joins the battery and lets time go on
+# step by step. In the solid no ion leaves its place. The ways are not to scale: real ions shake and wander, and the walk
+# to the plate is a slow drift on top of it. The still picture is figs/S14/s14-02-solid-melt-solution.py.
+inputs:
+  - key: state
+    label: {en: "The salt: 1 solid, 2 melt, 3 in water", vi: "Muối: 1 rắn, 2 nóng chảy, 3 trong nước"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: battery
+    label: {en: "Battery: 0 not joined, 1 joined", vi: "Pin: 0 chưa nối, 1 đã nối"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: time
+    label: {en: "Time, steps", vi: "Thời gian, bước"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: ions
+    label: {en: "Ions in the box", vi: "Số ion trong hộp"}
+    unit: ""
+    digits: 0
+  - key: walk
+    label: {en: "Ions that walk to a plate", vi: "Số ion đi về phía một bản"}
+    unit: ""
+    digits: 0
+say:
+  open:
+    en: "The battery is not joined, so nothing drives the ions to one side. The lamp is dark."
+    vi: "Pin chưa nối, nên không có gì đẩy các ion về một phía. Đèn tối."
+  solid:
+    en: "The box is full of ions, but each one stays between its neighbours. The lamp is dark, however long you wait."
+    vi: "Hộp đầy ion, nhưng mỗi ion ở yên giữa các ion bên cạnh. Đèn tối, dù bạn đợi bao lâu."
+  melt:
+    en: "The melt has the same ions, and now they can pass each other. Plus goes to the minus plate, minus goes to the plus plate. The lamp shines."
+    vi: "Khối nóng chảy có cùng các ion đó, và giờ chúng có thể lách qua nhau. Ion dương về bản âm, ion âm về bản dương. Đèn sáng."
+  water:
+    en: "Fewer ions, far apart, with water between them. They walk too, and the lamp shines. No heat was needed."
+    vi: "Ít ion hơn, xa nhau, có nước ở giữa. Chúng cũng đi, và đèn sáng. Không cần đun nóng."
+# By hand: 4 rows of 6 in the solid, 6 rows of 4 in the melt, 3 and 3 in water. Without the battery none walks.
+checks:
+  - in: {state: 1, battery: 1, time: 8}
+    out: {ions: 24, walk: 0, say: solid}
+  - in: {state: 2, battery: 1, time: 3}
+    out: {ions: 24, walk: 24, say: melt}
+  - in: {state: 3, battery: 1, time: 0}
+    out: {ions: 6, walk: 6, say: water}
+  - in: {state: 2, battery: 0, time: 4}
+    out: {ions: 24, walk: 0, say: open}
