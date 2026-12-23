@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn không nhìn được vào bên trong một chất lỏng trong suốt, nên bạn lấp đầy nó bằng hình dung của riêng mình. Nhiều người lấp vào đó cùng những hình dung sai. Trong một nghiên cứu, 37 sinh viên của một khoá hoá học đại học năm đầu kể xem một muối cư xử ra sao trong nước. Với mỗi muối trong bốn muối, cứ năm người thì khoảng hai người nói rằng nước phản ứng với nó [@naah2012]. Với ba ý cuối, chúng tôi không tra nghiên cứu nào. Ở mỗi ô, hãy trả lời câu hỏi trước khi đọc tiếp.
+Bạn không nhìn được vào bên trong một chất lỏng trong suốt, nên bạn lấp đầy nó bằng hình dung của riêng mình. Nhiều người lấp vào đó cùng những hình dung sai. Trong một nghiên cứu, 37 sinh viên của một khoá hoá học đại học năm đầu kể xem điều gì xảy ra với một muối trong nước. Với mỗi muối trong bốn muối, cứ năm người thì khoảng hai người nói rằng nước phản ứng với nó [@naah2012]. Với ba ý cuối, chúng tôi không tra nghiên cứu nào. Ở mỗi ô, hãy trả lời câu hỏi trước khi đọc tiếp.
 
 ::: misconception mis:sol-salt-molecules (Trong nước muối không có phân tử muối)
 @fig:sol-misconception có ba hình vẽ nước muối. Hình nào đúng?
@@ -43,7 +43,7 @@ Cùng một thể tích nhỏ của mỗi chai. Quả cầu nhỏ có dấu cộ
 ::: misconception mis:sol-clear-is-empty (Cốc trong không phải là cốc rỗng)
 Bạn không thấy màu cũng không thấy vẩn đục. Vậy phẩm màu đã hết, và silver chloride nằm cả dưới đáy sao?
 
-Mắt bạn có một giới hạn, và giới hạn ấy còn xa con số không. Cốc thứ tư ở đầu chương trông như nước lọc mà có $7{,}6 \times 10^{14}$ phân tử phẩm màu (@sec:sol-two-ends). Một lít nước nằm trên silver chloride chứa $8 \times 10^{18}$ ion bạc, dù bảng nào cũng ghi muối này là không tan (@sec:sol-rules). "Tôi không thấy gì" là một câu nói về bạn.
+Mắt bạn có một giới hạn, và giới hạn ấy còn xa con số không. Cốc thứ tư ở đầu chương trông như nước lọc mà có $7{,}6 \times 10^{14}$ phân tử phẩm màu (@sec:sol-two-ends). Một lít nước nằm trên silver chloride chứa $8 \times 10^{18}$ ion bạc, dù bảng nào cũng ghi muối này là không tan (@sec:sol-rules). Câu "tôi không thấy gì" nói về mắt bạn, không nói về cái cốc.
 :::
 
 ::: misconception mis:sol-more-is-stronger (Nhiều hơn không phải là đặc hơn)
