@@ -32,7 +32,7 @@ Kali có nhiều hơn natri tám proton mà lại mất electron dễ hơn. Bây
 | $r \approx 53\ \text{pm} \times n^2/Z_\mathrm{eff}$ | @eq:pul-radius | bạn cần thứ tự kích thước với $n$ không quá 3, chứ không cần giá trị |
 | $\chi_\mathrm{A} - \chi_\mathrm{B} = \sqrt{\Delta/1\ \text{eV}}$ | @eq:pul-pauling | phần dư $\Delta$ của liên kết lớn |
 
-Các công thức này không cùng một loại. Công thức đầu là chính xác cho một electron trong lí thuyết của Chương 5. Điện tích hiệu dụng là một mô hình, và quy tắc Slater được chọn cho khớp với nó. Dòng cuối là một định nghĩa: nó nói các con số của Pauling nghĩa là gì, và không phép đo nào bác bỏ được nó. Các xu hướng trong @law:pul-trends là những quy tắc đọc ra từ các số đo. Chúng có ngoại lệ, và bạn biết lí do của những ngoại lệ đầu tiên.
+Các công thức này không cùng một loại. Công thức đầu là chính xác cho một electron trong lí thuyết của Chương 5. Điện tích hiệu dụng là một mô hình, và quy tắc Slater được chọn cho khớp với nó. Công thức cuối là một định nghĩa: nó nói các con số của Pauling nghĩa là gì, và không phép đo nào bác bỏ được nó. Các xu hướng trong @law:pul-trends là những quy tắc đọc ra từ các số đo. Chúng có ngoại lệ, và bạn biết lí do của những ngoại lệ đầu tiên.
 
 ## Kí hiệu
 

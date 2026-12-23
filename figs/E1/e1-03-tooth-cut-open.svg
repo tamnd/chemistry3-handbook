@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-03-tooth-cut-open from figs/E1/e1-03-tooth-cut-open.py, function cut; fig:tee-cut -->
-<metadata id="m3-figure">{"name": "e1-03-tooth-cut-open", "source": "figs/E1/e1-03-tooth-cut-open.py", "function": "cut", "labels": ["fig:tee-cut"], "sha256": "2b75cdcd72974b6c0774b875924e2554cce025fb4452b8764369f1d48a19d273", "kind": "drawing", "alt": "A molar cut from top to root. A grey cap of enamel lies over the brown dentine, which goes down into two roots. In the middle is the red pulp with two channels to the tips of the roots. The gum meets the tooth at its neck."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-tooth-cut-open", "source": "figs/E1/e1-03-tooth-cut-open.py", "function": "cut", "labels": ["fig:tee-cut"], "sha256": "8688a0bd45d13673e67b22d8fa9858b630c42482dd104ec17f39652ec07138d9", "kind": "drawing", "alt": "A molar cut from top to root. A grey cap of enamel lies over the brown dentine, which goes down into two roots. In the middle is the red pulp with two channels to the tips of the roots. The gum meets the tooth at its neck."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,47 @@
+# I1, chapter 2. The ladder of ten salts at 25 °C, to scale. The heights are those of the data set I1/salt-ladders: heats of
+# formation of NBS Technical Note 270 and ionization energies of the NIST Atomic Spectra Database, both in the public domain.
+# RbF and CsF are single values of the edition of 1982 (refs/wagman1982.yaml).
+# The still picture is figs/I1/i1-02-a-ladder-with-numbers.py, ladder-of-salt, with the numbers of the edition of 1982 for NaCl.
+inputs:
+  - key: metal
+    label: {en: "Metal: 0 Li, 1 Na, 2 K, 3 Rb, 4 Cs", vi: "Kim loại: 0 Li, 1 Na, 2 K, 3 Rb, 4 Cs"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: halide
+    label: {en: "Partner: 0 fluoride, 1 chloride", vi: "Bạn cặp: 0 florua, 1 clorua"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: ions
+    label: {en: "The four steps to the ions, together", vi: "Tổng bốn bước đi tới các ion"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: heat
+    label: {en: "From the elements to the crystal", vi: "Từ đơn chất tới tinh thể"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: lat
+    label: {en: "Lattice enthalpy", vi: "Enthalpy mạng lưới"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  fluoride:
+    en: "The small fluoride ion comes close to the metal ion. Go from lithium to caesium: the lattice pays less, and the ions cost less too."
+    vi: "Ion florua nhỏ tới gần ion kim loại. Đi từ liti tới xesi: mạng lưới trả lại ít hơn, và các ion cũng tốn ít hơn."
+  chloride:
+    en: "The ions of a chloride lie above the elements. Only the lattice brings the salt below them."
+    vi: "Các ion của muối clorua nằm cao hơn đơn chất. Chỉ có mạng lưới đưa muối xuống thấp hơn đơn chất."
+# From a second program (Python, over the data set). By hand for NaCl: 609.36 - 233.09 = 376.27, and 376.27 + 411.1 = 787.4.
+checks:
+  - in: {metal: 1, halide: 1}
+    out: {ions: 376.27, heat: -411.15, lat: 787.42, say: chloride}
+  - in: {metal: 0, halide: 0}
+    out: {ions: 430.42, heat: -615.97, lat: 1046.39, say: fluoride}
+  - in: {metal: 4, halide: 0}
+    out: {ions: 202.6, heat: -553.54, lat: 756.14, say: fluoride}
+  - in: {metal: 3, halide: 1}
+    out: {ions: 257.02, heat: -435.35, lat: 692.37, say: chloride}

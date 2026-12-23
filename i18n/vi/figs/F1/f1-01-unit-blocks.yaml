@@ -1,0 +1,8 @@
+"speed": "tốc độ"
+"volume": "thể tích"
+"kg": "kg"
+"pressure": "áp suất"
+"energy": "năng lượng"
+"mol": "mol"
+"concentration": "nồng độ"
+"Six stacks of blocks on a line. A block above the line is a factor on top, a block under it a factor below. Speed: one metre above, one second below. D: two metres above, one second below. Volume: three metres above. Pressure: one kilogram above, one metre and two seconds below. Energy: one kilogram and two metres above, two seconds below. Concentration: one mole above, three metres below.": "Sáu chồng khối trên một vạch. Khối nằm trên vạch là thừa số ở tử số, khối nằm dưới là thừa số ở mẫu số. Tốc độ: một mét ở trên, một giây ở dưới. D: hai mét ở trên, một giây ở dưới. Thể tích: ba mét ở trên. Áp suất: một kilôgam ở trên, một mét và hai giây ở dưới. Năng lượng: một kilôgam và hai mét ở trên, hai giây ở dưới. Nồng độ: một mol ở trên, ba mét ở dưới."

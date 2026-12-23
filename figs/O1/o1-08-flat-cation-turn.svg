@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure o1-08-flat-cation-turn from figs/O1/o1-08-flat-cation-turn.py, function flat_cation_turn; fig:sub-flat -->
-<metadata id="m3-figure">{"name": "o1-08-flat-cation-turn", "source": "figs/O1/o1-08-flat-cation-turn.py", "function": "flat_cation_turn", "labels": ["fig:sub-flat"], "sha256": "8213548f47d18a0344fb57906b8644dd70b974e883f86193e26b194cb3711709", "kind": "drawing", "alt": "Three views of a cation with a water molecule on each side. From the edge the four carbon atoms stand on one upright line, with one H2O at the left and one at the right. Turned a little, the three CH3 groups stand apart. Seen from the face, the three CH3 groups make a star, and one H2O is in front of the middle."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-flat-cation-turn", "source": "figs/O1/o1-08-flat-cation-turn.py", "function": "flat_cation_turn", "labels": ["fig:sub-flat"], "sha256": "0cf8d5f159dbc864551851639db386769783a2e27a901c8de36ddd6b111eaca4", "kind": "drawing", "alt": "Three views of a cation with a water molecule on each side. From the edge the four carbon atoms stand on one upright line, with one H2O at the left and one at the right. Turned a little, the three CH3 groups stand apart. Seen from the face, the three CH3 groups make a star, and one H2O is in front of the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

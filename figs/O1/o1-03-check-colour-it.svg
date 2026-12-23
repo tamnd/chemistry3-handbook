@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure o1-03-check-colour-it from figs/O1/o1-03-check-colour-it.py, function colour_it; fig:whe-check-colour -->
-<metadata id="m3-figure">{"name": "o1-03-check-colour-it", "source": "figs/O1/o1-03-check-colour-it.py", "function": "colour_it", "labels": ["fig:whe-check-colour"], "sha256": "d7368223cfba40260c85062f7647a0c1b3556b7136e124c7a9cd8fa99e0d190b", "kind": "structure", "alt": "Five Lewis structures with lone pairs. 1: CH3-O-CH3. 2: CH3-CO-O-CH3, with a double bond from carbon to one oxygen. 3: propene, CH3-CH=CH2. 4: methylamine with two hydrogens on nitrogen. 5: ethanol with a hydrogen on oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-check-colour-it", "source": "figs/O1/o1-03-check-colour-it.py", "function": "colour_it", "labels": ["fig:whe-check-colour"], "sha256": "6262d172e2f4752bfd60ed3418f1966db68e54cfec96b7701ff0b00855654446", "kind": "structure", "alt": "Five Lewis structures with lone pairs. 1: CH3-O-CH3. 2: CH3-CO-O-CH3, with a double bond from carbon to one oxygen. 3: propene, CH3-CH=CH2. 4: methylamine with two hydrogens on nitrogen. 5: ethanol with a hydrogen on oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -361,13 +361,13 @@
     vi: tinh thể
   forms:
     en: [crystals]
-  home: S14/03-the-first-look-inside-a-crystal
+  home: S14/03-the-first-look-inside-a-crystal/01-too-small-for-light
   prerequisites: [atom]
 - id: x-ray-diffraction
   term:
     en: X-ray diffraction
     vi: nhiễu xạ tia X
-  home: S14/03-the-first-look-inside-a-crystal
+  home: S14/03-the-first-look-inside-a-crystal/02-spots-on-a-plate
   prerequisites: [crystal]
 - id: lone-pair
   term:

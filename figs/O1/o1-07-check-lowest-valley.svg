@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="105.92pt" viewBox="0 0 386.72 105.92">
 <!-- figure o1-07-check-lowest-valley from figs/O1/o1-07-check-lowest-valley.py, function four; fig:hil-check-lowest-valley -->
-<metadata id="m3-figure">{"name": "o1-07-check-lowest-valley", "source": "figs/O1/o1-07-check-lowest-valley.py", "function": "four", "labels": ["fig:hil-check-lowest-valley"], "sha256": "82367b9314c64d74fefc8d1f03cb5b8e081d0365a083f5c4a58ea9422531fc59", "kind": "structure", "alt": "Four skeletal formulas with a plus. a: a chain of three carbon atoms with the charge at the end. b: a ring of six with a methyl group, the charge at the carbon atom that carries it. c: a chain of four with the charge at the second atom. d: a benzene ring with the charge at the carbon atom beside it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-check-lowest-valley", "source": "figs/O1/o1-07-check-lowest-valley.py", "function": "four", "labels": ["fig:hil-check-lowest-valley"], "sha256": "f091c5d29bfa634fa760197846ad6132a7fc6e49b6088ba894db0e0b9767f8a6", "kind": "structure", "alt": "Four skeletal formulas with a plus. a: a chain of three carbon atoms with the charge at the end. b: a ring of six with a methyl group, the charge at the carbon atom that carries it. c: a chain of four with the charge at the second atom. d: a benzene ring with the charge at the carbon atom beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

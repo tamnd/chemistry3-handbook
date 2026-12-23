@@ -91,6 +91,12 @@ symbols:
     concept: mean-charge
     volume: A1
     local: false
+  - latex: 'S(h)'
+    macro: ""
+    meaning: "surplus of plus charge over minus charge in a solution, in mol/L"
+    concept: ""
+    volume: A1/04-speciation
+    local: true
   - latex: 'V_\mathrm{e}'
     macro: ""
     meaning: "volume of titrant at the equivalence point"

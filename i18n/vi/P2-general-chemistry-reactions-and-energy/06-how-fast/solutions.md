@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/solutions.md
-source_hash: f42fbcd1
+source_hash: 5c8f660f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -135,7 +135,7 @@ Bậc một. Cả mười điểm cho $(7{,}32 \pm 0{,}10) \times 10^{-3}$ mỗi
 :::
 
 ::: solution exr:fas-run-11
-Trong đồ thị $\ln p$, các điểm không bao giờ cách đường thẳng của chúng quá 0,05. Trong đồ thị $1/p$, chúng tạo thành một đường cong, và đường thẳng xuống dưới không ở bên trái. Vậy bậc là một chứ không phải hai. Nhưng đồ thị thứ nhất không hoàn hảo. Ba điểm cuối nằm trên đường thẳng của sáu điểm đầu. Ở phút 360, đường ấy cho 18,5 mmHg, còn bảng ghi 21,6. Khoảng 3 mmHg chênh nhau này bằng một phần trăm lúc đầu. Vì vậy một sai số nhỏ của áp suất lúc đầu, hoặc của phần hiệu chỉnh cho $\ce{N2O4}$, là đủ để uốn cong đoạn cuối. Hãy đưa giá trị của sáu điểm đầu, vì các số đo này ít bị một sai số như vậy ảnh hưởng hơn. Hãy nói bạn đã dùng bao nhiêu điểm và vì sao. Sai số nhỏ 0,03 chỉ tính độ tản của các điểm, và nó không biết gì về chỗ cong. Giá trị của các tác giả nằm giữa hai giá trị này.
+Trong đồ thị $\ln p$, các điểm không bao giờ cách đường thẳng của chúng quá 0,05. Trong đồ thị $1/p$, chúng tạo thành một đường cong, và đường thẳng xuống dưới không ở bên trái. Vậy bậc là một chứ không phải hai. Nhưng đồ thị thứ nhất không hoàn hảo. Ba điểm cuối nằm phía trên đường thẳng của sáu điểm đầu. Ở phút 360, đường ấy cho 18,5 mmHg, còn bảng ghi 21,6. Khoảng 3 mmHg chênh nhau này bằng một phần trăm lúc đầu. Vì vậy một sai số nhỏ của áp suất lúc đầu, hoặc của phần hiệu chỉnh cho $\ce{N2O4}$, là đủ để uốn cong đoạn cuối. Hãy đưa giá trị của sáu điểm đầu, vì chúng ít bị một sai số như vậy ảnh hưởng hơn. Hãy nói bạn đã dùng bao nhiêu điểm và vì sao. Sai số nhỏ 0,03 chỉ tính độ tản của các điểm, và nó không biết gì về chỗ cong. Giá trị của các tác giả nằm giữa hai giá trị này.
 :::
 
 ::: answer exr:fas-mistake-both-doubled

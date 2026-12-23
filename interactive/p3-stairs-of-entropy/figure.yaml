@@ -1,0 +1,50 @@
+# P3, chapter 5. The entropy of one mole of butadiene and of one mole of water at the pressure of the air, against the temperature. The still
+# picture is figs/P3/p3-05-stairs-of-entropy.py. Data: Scott and others 1945 (data/P3/butadiene-1945), the ice of IAPWS (data/P2/iapws-ice-water)
+# with the rest of 3.4 at zero, 69.95 at 298.15 K for water (CODATA), 75.4 for the heat capacity of water and 36 for that of steam. The last
+# value for butadiene is the one of its gas at 298.15 K.
+inputs:
+  - key: T
+    label: {en: "Temperature (K)", vi: "Nhiệt độ (K)"}
+    min: 0
+    max: 400
+    step: 1
+    start: 100
+readout:
+  - key: b
+    label: {en: "Entropy of butadiene (its table ends at 298 K)", vi: "Entropy của butadien (bảng của nó dừng ở 298 K)"}
+    unit: "J/(mol K)"
+    digits: 1
+  - key: w
+    label: {en: "Entropy of water", vi: "Entropy của nước"}
+    unit: "J/(mol K)"
+    digits: 1
+say:
+  solid:
+    en: "Two crystals. Butadiene starts at zero, and ice keeps 3.4 from its hydrogen atoms."
+    vi: "Hai tinh thể. Butadien bắt đầu từ không, còn nước đá giữ lại 3,4 do các nguyên tử hydro."
+  first:
+    en: "Butadiene has melted at 164 K, a jump of 48.6. The ice is still a crystal."
+    vi: "Butadien đã nóng chảy ở 164 K, một bước nhảy 48,6. Nước đá vẫn là tinh thể."
+  second:
+    en: "Butadiene has boiled at 269 K, a jump of 83.6. The ice has 4 K to go."
+    vi: "Butadien đã sôi ở 269 K, một bước nhảy 83,6. Nước đá còn thiếu 4 K."
+  third:
+    en: "The ice has melted at 273 K, a jump of 22.0. Water climbs steeply, for it takes much heat for each kelvin."
+    vi: "Nước đá đã nóng chảy ở 273 K, một bước nhảy 22,0. Nước tăng dốc, vì nó cần nhiều nhiệt cho mỗi kelvin."
+  fourth:
+    en: "Water has boiled, a jump of 109. It is higher than the one of butadiene, since the hydrogen bonds must open."
+    vi: "Nước đã sôi, một bước nhảy 109. Nó cao hơn của butadien, vì các liên kết hydro phải mở ra."
+# Computed again in Python from the same tables.
+checks:
+  - in: {T: 0}
+    out: {b: 0.0, w: 3.4, say: solid}
+  - in: {T: 100}
+    out: {b: 51.1779, w: 16.4128, say: solid}
+  - in: {T: 200}
+    out: {b: 154.3128, w: 31.2187, say: first}
+  - in: {T: 270}
+    out: {b: 270.660909259, w: 40.9844, say: second}
+  - in: {T: 298}
+    out: {b: 278.756630067, w: 69.912056529, say: third}
+  - in: {T: 390}
+    out: {b: 278.8, w: 197.4064095, say: fourth}

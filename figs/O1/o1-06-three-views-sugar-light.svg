@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="132.77pt" viewBox="0 0 373.2 132.77">
 <!-- figure o1-06-three-views-sugar-light from figs/O1/o1-06-three-views-sugar-light.py, function three_views; fig:mir-three-views -->
-<metadata id="m3-figure">{"name": "o1-06-three-views-sugar-light", "source": "figs/O1/o1-06-three-views-sugar-light.py", "function": "three_views", "labels": ["fig:mir-three-views"], "sha256": "85f2457fc45487b2154958bffe9247cd4c4fd286854a7d6b36bc14a49c412981", "kind": "three-views", "alt": "Three views of sugar water. What you see: a clear glass, lighter than the black field around it. What the particles do: many molecules, each of a larger and a smaller ring, lie in all directions. What the symbols say: the skeleton of sucrose with a ring round each of its nine centres."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-three-views-sugar-light", "source": "figs/O1/o1-06-three-views-sugar-light.py", "function": "three_views", "labels": ["fig:mir-three-views"], "sha256": "eed2ee8851357151b94009bb7333725d01e11ef1bcf41b386289b0f6d794d1f3", "kind": "three-views", "alt": "Three views of sugar water. What you see: a clear glass, lighter than the black field around it. What the particles do: many molecules, each of a larger and a smaller ring, lie in all directions. What the symbols say: the skeleton of sucrose with a ring round each of its nine centres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

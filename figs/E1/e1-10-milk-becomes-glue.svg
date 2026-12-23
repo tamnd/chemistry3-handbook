@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure e1-10-milk-becomes-glue from figs/E1/e1-10-milk-becomes-glue.py, function milk; fig:glu-milk-becomes-glue -->
-<metadata id="m3-figure">{"name": "e1-10-milk-becomes-glue", "source": "figs/E1/e1-10-milk-becomes-glue.py", "function": "milk", "labels": ["fig:glu-milk-becomes-glue"], "sha256": "bbfcf5b414c785082dfeab6d86c6e72e1a70433dd139a24b5f02f019f78a8e90", "kind": "particles", "alt": "Three blue frames. Left, milk: eight teal balls of wound chain lie far from each other, each with three minus signs. Middle, with acid: the eight balls have no sign and lie in one heap on the floor. Right, with baking soda: five long chains lie loose and cross each other, and nine minus signs sit on them."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-milk-becomes-glue", "source": "figs/E1/e1-10-milk-becomes-glue.py", "function": "milk", "labels": ["fig:glu-milk-becomes-glue"], "sha256": "e2efee23519bd75bd4ea7d0e473eeccb6d94e460ead12e8974ceb7eac68792d3", "kind": "particles", "alt": "Three blue frames. Left, milk: eight teal balls of wound chain lie far from each other, each with three minus signs. Middle, with acid: the eight balls have no sign and lie in one heap on the floor. Right, with baking soda: five long chains lie loose and cross each other, and nine minus signs sit on them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
