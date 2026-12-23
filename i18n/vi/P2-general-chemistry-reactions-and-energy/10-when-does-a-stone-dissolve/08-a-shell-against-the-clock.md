@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi soạn bài thực hành này bằng các con số của chương. Chưa có người nào cân những mảnh vỏ trứng ấy. Mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi soạn bài thực hành này bằng các con số của chương. Chưa có người nào cân những mảnh vỏ trứng ấy. Mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 
@@ -82,7 +82,7 @@ Hoá học của chương này cho biết lúc cuối còn bao nhiêu, chứ kh�
 2. **Phần giấm, trên giấy.** Vẽ khối lượng theo thời gian, cho 0, 1, 2, 4 và 8 giờ. Đó là một đường thẳng, hay một đường cong thoải dần?
 
 ::: figure fig:sto-lab-mass-loss {fig=p2-10-lab-mass-loss width=1}
-Bên trái là lượng calcite nhiều nhất mà 100 mL mỗi chất lỏng lấy được, tính trong @sec:sto-pure và @sec:sto-cube. Bên phải là các số đọc mô phỏng của năm cốc nhỏ, cùng với đường thẳng đã sinh ra chúng. Không ai đo những điểm này.
+Bên trái là lượng calcite nhiều nhất mà 100 mL mỗi chất lỏng lấy được, tính trong @sec:sto-pure và @sec:sto-cube. Bên phải là các số liệu mô phỏng của năm cốc nhỏ, cùng với đường thẳng đã sinh ra chúng. Không ai đo những điểm này.
 :::
 
 3. **Vì sao là đường thẳng?** Một mảnh phẳng tan từ hai mặt của nó. Nó mỏng dần đi, còn hai mặt thì giữ nguyên độ lớn cho đến gần cuối. Vậy hòn đá lúc nào cũng đưa ra cho acid cùng một diện tích. Nếu mỗi giờ mỗi milimét vuông mất cùng một khối lượng, thì khối lượng giảm theo một đường thẳng.
