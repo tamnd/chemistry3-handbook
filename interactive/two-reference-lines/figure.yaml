@@ -1,0 +1,46 @@
+# P3, chapter 10. Chloroform in acetone at 35.17 °C: one pressure, counted from two lines. The curve has the two numbers of
+# Zawidzki (1900), and Henry's constant of 148 mmHg is that of the chapter. The still picture is figs/P3/p3-10-two-reference-lines.py.
+inputs:
+  - key: x
+    label: {en: "Mole fraction of chloroform", vi: "Phần mol của chloroform"}
+    min: 0.02
+    max: 1
+    step: 0.02
+    start: 0.5
+readout:
+  - key: p
+    label: {en: "Pressure of chloroform", vi: "Áp suất của chloroform"}
+    unit: mmHg
+    digits: 1
+  - key: a
+    label: {en: "Activity from Raoult's line", vi: "Hoạt độ tính từ đường Raoult"}
+    digits: 3
+  - key: g
+    label: {en: "Coefficient from Raoult's line", vi: "Hệ số hoạt độ tính từ đường Raoult"}
+    digits: 2
+  - key: ah
+    label: {en: "Activity from Henry's line", vi: "Hoạt độ tính từ đường Henry"}
+    digits: 3
+  - key: gh
+    label: {en: "Coefficient from Henry's line", vi: "Hệ số hoạt độ tính từ đường Henry"}
+    digits: 2
+say:
+  henry:
+    en: "Nearly all neighbours are acetone. The curve lies on Henry's line, so the coefficient from that line is near 1."
+    vi: "Hầu hết láng giềng là acetone. Đường cong nằm trên đường Henry, nên hệ số tính từ đường này gần bằng 1."
+  between:
+    en: "The curve lies between the two lines. Both coefficients differ from 1, and both describe the same pressure."
+    vi: "Đường cong nằm giữa hai đường thẳng. Cả hai hệ số đều khác 1, và cả hai mô tả cùng một áp suất."
+  raoult:
+    en: "Nearly all neighbours are chloroform. The curve lies on Raoult's line, so the coefficient from that line is near 1."
+    vi: "Hầu hết láng giềng là chloroform. Đường cong nằm trên đường Raoult, nên hệ số tính từ đường này gần bằng 1."
+# By hand at 0.5: the exponent is -1.217/4 + 0.49267/8 = -0.24267, so 146.55 times 0.78453 is 114.97 mmHg, and Henry's line has 74.
+checks:
+  - in: {x: 0.02}
+    out: {p: 2.896137543279594, a: 0.009881056101260983, g: 0.49405280506304905, ah: 0.01956849691405131, gh: 0.9784248457025656, say: henry}
+  - in: {x: 0.5}
+    out: {p: 114.97330839265612, a: 0.39226649059248075, g: 0.7845329811849615, ah: 0.7768466783287575, gh: 1.553693356657515, say: between}
+  - in: {x: 0.9}
+    out: {p: 260.7275516546437, a: 0.8895515238984774, g: 0.9883905821094192, ah: 1.7616726463151602, gh: 1.957414051461289, say: raoult}
+  - in: {x: 1}
+    out: {p: 293.1, a: 1.0, g: 1.0, ah: 1.9804054054054057, gh: 1.9804054054054057, say: raoult}

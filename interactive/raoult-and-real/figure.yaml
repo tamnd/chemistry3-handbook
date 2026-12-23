@@ -1,0 +1,42 @@
+# P3, chapter 10. Two liquids with 300 and 350 mmHg. The reader chooses the coefficient at half and half, the same for both, and
+# ln γ of each liquid is 4 ln γ(half) times the square of the share of the other one. The equation of Gibbs and Duhem holds for
+# this pair of coefficients. The still picture has three measured mixtures: figs/P3/p3-10-raoult-and-real.py.
+inputs:
+  - key: g
+    label: {en: "Coefficient of both at half and half, <var>γ</var>", vi: "Hệ số hoạt độ của cả hai khi trộn một nửa với một nửa, <var>γ</var>"}
+    min: 0.6
+    max: 1.6
+    step: 0.05
+    start: 0.8
+readout:
+  - key: real
+    label: {en: "Total pressure at half and half", vi: "Áp suất tổng khi trộn một nửa với một nửa"}
+    unit: mmHg
+    digits: 0
+  - key: line
+    label: {en: "Raoult's law has there", vi: "Theo định luật Raoult"}
+    unit: mmHg
+    digits: 0
+  - key: rare
+    label: {en: "Coefficient among strangers only", vi: "Hệ số hoạt độ khi chỉ có láng giềng khác loại"}
+    digits: 2
+say:
+  low:
+    en: "Strangers hold harder than friends, so fewer molecules leave. All three curves lie below the lines of Raoult's law."
+    vi: "Phân tử khác loại giữ nhau chặt hơn phân tử cùng loại, nên ít phân tử thoát ra hơn. Cả ba đường cong nằm dưới các đường thẳng của định luật Raoult."
+  equal:
+    en: "Strangers hold as hard as friends. The curves are straight, and Raoult's law holds for every mixture."
+    vi: "Phân tử khác loại giữ nhau chặt như phân tử cùng loại. Các đường trở thành thẳng, và định luật Raoult đúng cho mọi hỗn hợp."
+  high:
+    en: "Strangers hold less hard than friends, so more molecules leave. All three curves lie above the lines of Raoult's law."
+    vi: "Phân tử khác loại giữ nhau kém chặt hơn phân tử cùng loại, nên nhiều phân tử thoát ra hơn. Cả ba đường cong nằm trên các đường thẳng của định luật Raoult."
+# By hand at half and half: 0.8 times 325 is 260 mmHg, and 0.8 to the fourth power is 0.4096.
+checks:
+  - in: {g: 0.6}
+    out: {real: 195.0, line: 325, rare: 0.1296, say: low}
+  - in: {g: 0.8}
+    out: {real: 260.0, line: 325, rare: 0.4096000000000001, say: low}
+  - in: {g: 1}
+    out: {real: 325, line: 325, rare: 1, say: equal}
+  - in: {g: 1.6}
+    out: {real: 520.0, line: 325, rare: 6.553600000000001, say: high}
