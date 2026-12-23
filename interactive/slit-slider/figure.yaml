@@ -1,0 +1,48 @@
+# A1, chapter 10. A band of light with equal strength in it goes through a solution of methylene blue. The instrument adds up all the
+# light that comes out. The reading is computed by adding 400 narrow parts of the band, with straight lines between the measured
+# points of data/A1/methylene-blue. Still picture: figs/A1/a1-10-slit-slider.py.
+inputs:
+  - key: wide
+    label: {en: "Width of the band, nm", vi: "Độ rộng của dải, nm"}
+    min: 2
+    max: 40
+    step: 2
+    start: 20
+  - key: middle
+    label: {en: "Middle of the band, nm", vi: "Điểm giữa của dải, nm"}
+    min: 640
+    max: 690
+    step: 5
+    start: 685
+readout:
+  - key: one
+    label: {en: "Reading for a true absorbance of 1", vi: "Số đọc khi độ hấp thụ thật là 1"}
+    unit: ""
+    digits: 3
+  - key: two
+    label: {en: "Reading for a true absorbance of 2", vi: "Số đọc khi độ hấp thụ thật là 2"}
+    unit: ""
+    digits: 3
+say:
+  straight:
+    en: "The line is nearly straight. The reading at 2 is less than 3 percent too low."
+    vi: "Đường gần như thẳng. Số đọc ở 2 thấp hơn chưa đến 3 phần trăm."
+  bends:
+    en: "The line bends. Light from the part of the band where the dye takes little comes through and hides the dark part."
+    vi: "Đường bị cong. Ánh sáng ở phần dải mà thuốc nhuộm hấp thụ ít vẫn đi qua và che mất phần tối."
+# The numbers are those of the table and the picture of the chapter, computed with numpy in figs/A1/_a1_10.py.
+checks:
+  - in: {middle: 685, wide: 2}
+    out: {one: 0.998, two: 1.99, say: straight}
+  - in: {middle: 685, wide: 10}
+    out: {one: 0.958, two: 1.805, say: bends}
+  - in: {middle: 685, wide: 20}
+    out: {one: 0.848, two: 1.447, say: bends}
+  - in: {middle: 685, wide: 40}
+    out: {one: 0.656, two: 0.966, say: bends}
+  - in: {middle: 665, wide: 20}
+    out: {one: 0.957, two: 1.909, say: bends}
+  - in: {middle: 665, wide: 2}
+    out: {one: 1, two: 2, say: straight}
+  - in: {middle: 640, wide: 40}
+    out: {one: 1.005, two: 1.929, say: bends}

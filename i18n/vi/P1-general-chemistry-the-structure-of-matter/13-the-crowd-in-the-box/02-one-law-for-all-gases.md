@@ -20,7 +20,7 @@ Năm 1802, Joseph Louis Gay-Lussac nhốt các chất khí khô trong một cái
 Gay-Lussac bắt đầu với 100 phần khí trong nước đá đang tan. Trong nước sôi, lấy trung bình của nhiều lần đo, ông được 137,50 phần không khí, 137,52 phần hydrogen, 137,48 phần oxygen và 137,49 phần nitơ [@randall1902, pp. 43 to 44]. Carbon dioxide đi cùng nhịp với không khí trong một dụng cụ thứ hai. Bốn mươi năm sau, Henri Victor Regnault đo lại cẩn thận hơn. Ông được 136,71 với không khí, 136,61 với hydrogen và 137,10 với carbon dioxide [@randall1902, p. 147].
 :::
 
-Danh sách chỉ có một con số. Bốn chất khí chẳng liên quan gì đến nhau lại giãn ra như nhau. Mọi giá trị của Gay-Lussac đều cao hơn một lượng nhỏ như nhau, vậy là trong cách đo của ông có một lỗi. Nhưng điều bất ngờ thì vẫn còn đó. Trong các con số của Regnault, các chất khí có khác nhau, và chỉ khác một chút. Hãy nhớ chỗ khác nhau nhỏ bé ấy. Nó là đề tài của @sec:real-gases.
+Danh sách chỉ có một con số. Bốn chất khí chẳng liên quan gì đến nhau lại giãn ra như nhau. Mọi giá trị của Gay-Lussac đều cao hơn một lượng nhỏ như nhau, vậy là trong cách đo của ông có một lỗi. Nhưng điều bất ngờ thì vẫn còn đó. Trong các con số của Regnault, các chất khí có khác nhau, và chỉ khác một chút. Hãy nhớ chỗ khác nhau nhỏ bé ấy. Nó là đề tài của mục nói về các chất khí thực.
 
 Bây giờ hãy đi ngược con đường. Lấy 100 mL không khí ở 0 °C. Qua 100 độ, nó giãn thêm 36,71 mL, nên mỗi độ thêm 0,3671 mL. Nếu bạn làm lạnh nó, mỗi độ lấy đi 0,3671 mL. Sau bao nhiêu độ thì không còn gì?
 

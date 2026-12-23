@@ -174,7 +174,7 @@ tức là 0,184 hoặc −0,96. Không thể có −0,96 mol iodine, nên $y = 0
 
 ::: solution exr:far-opened-bottle
 1. $K = \mathrm{e}^{-8{,}38/2{,}479} = 0{,}034$. Với $p = \qty{3}{bar}$, nồng độ là $0{,}034 \times 3 = 0{,}10$ mol/L.
-2. $0{,}102 \times 24{,}8 = 2{,}5$ L. Lượng khí trong chai chiếm hai lần rưỡi thể tích của chính nó.
+2. $0{,}102 \times 24{,}8 = 2{,}5$ L. Lượng khí ấy chiếm một thể tích gấp hai lần rưỡi cái chai.
 3. $0{,}034 \times 0{,}0004 = 1{,}4\times10^{-5}$ mol/L. Nồng độ tỉ lệ với áp suất, nên còn lại $0{,}0004/3$, tức là một phần 7500.
 4. Khí tan vào nước thì toả nhiệt, nên khi lạnh $K$ lớn hơn. Theo @eq:far-van-t-hoff, ở 5 °C nó lớn gấp 1,8 lần ở 25 °C. Đó là chuyện xa đến mức nào. Các phân tử cũng rời nước lạnh chậm hơn. Đó là chuyện nhanh đến mức nào.
 :::

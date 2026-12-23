@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Cốc thứ hai không hề từ chối thay đổi. Proton nào đến cũng có người đón, và cốc chỉ đổi ít nhất trong chừng mực kho dự trữ của nó cho phép. @fig:buf-summary-two-knobs vẽ hai điều mà bạn chọn khi pha một cốc như thế.
+Cốc thứ hai không hề từ chối thay đổi. Proton nào đến cũng có người đón, và chừng nào kho dự trữ còn đủ thì cốc chỉ đổi rất ít. @fig:buf-summary-two-knobs vẽ hai điều mà bạn chọn khi pha một cốc như thế.
 
 ::: figure fig:buf-summary-two-knobs {fig=p2-09-summary-two-knobs width=1}
 Sáu dung dịch đệm của acetic acid và acetate, tính toán. Các phần tô màu là lượng chất; trong cốc thì hai chất trộn lẫn. Từ trái sang phải, pH thay đổi. Từ dưới lên trên, pH không đổi, còn dung lượng $\beta$ lớn gấp bốn.
