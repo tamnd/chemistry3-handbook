@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-general-chemistry-reactions-and-energy/03-where-does-the-heat-come-from/solutions.md
-source_hash: 7c212c80
+source_hash: 6014a07a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:the-cup
 1. Cốc lạnh đi, nên phản ứng lấy năng lượng từ chuyển động của các hạt: $\Delta H > 0$. Nhiệt là $150 \times 4{,}18 \times 2{,}0 = 1{,}3 \times 10^3$ J, tức 1,3 kJ.
 2. Vẫn là 20,0 K. Gấp đôi peroxide cho gấp đôi nhiệt, và gấp đôi nước cần đúng chừng ấy.
-3. Lúc 60 s peroxide vẫn còn đang phân huỷ: trong mô phỏng, một phần sáu của nó còn lại. Các số đọc từ 60 s đến 150 s đi lên, và đường thẳng qua chúng chúc xuống về bên trái. Nó không nói gì về chỗ rò. Hãy dùng các số đọc sau khi phản ứng đã xong.
+3. Lúc 60 s peroxide vẫn còn đang phân huỷ: trong mô phỏng, một phần sáu của nó còn lại. Các số đo từ 60 s đến 150 s đi lên, và đường thẳng qua chúng chúc xuống về bên trái. Nó không nói gì về chỗ rò. Hãy dùng các số đo sau khi phản ứng đã xong.
 4. Đường dốc hơn, vì chỗ rò lớn hơn. $\Delta H$ thuộc về phản ứng nên giữ nguyên. Chỗ đường thẳng gặp trục cũng phải giữ nguyên, chừng nào phép hiệu chỉnh còn đúng. Khi rò nhiều, đường nguội không còn thẳng nữa, và phép hiệu chỉnh kém đi.
 5. Không, vẫn là 3,3 K. Độ tiến triển gấp đôi và khối lượng cũng gấp đôi.
 :::
@@ -155,8 +155,8 @@ Gỉ sắt thật có ngậm nước. Nếu bạn lấy $\ce{Fe(OH)3}$ làm sả
 ::: solution exr:hea-correct-a-cup
 Lượng chất là $10{,}0/101{,}10 = 0{,}0989$ mol.
 
-1. Số đọc thấp nhất là 14,5 °C, nên $\Delta T = -7{,}5$ K. @eq:hea-cup cho $\Delta H = 433 \times 7{,}5/0{,}0989 = 3{,}28 \times 10^4$ J/mol, tức $+32{,}8$ kJ/mol.
-2. Đường thẳng khớp nhất qua mười số đọc từ 150 s đến 420 s đi lên 0,224 K mỗi phút. Nó gặp $t = 0$ ở 14,08 °C, nên $\Delta T = -7{,}92$ K và $\Delta H = +34{,}6$ kJ/mol. Nếu bạn kẻ bằng mắt, có thể bạn đã được một số giữa 34 và 35.
+1. Số đo thấp nhất là 14,5 °C, nên $\Delta T = -7{,}5$ K. @eq:hea-cup cho $\Delta H = 433 \times 7{,}5/0{,}0989 = 3{,}28 \times 10^4$ J/mol, tức $+32{,}8$ kJ/mol.
+2. Đường thẳng khớp nhất qua mười số đo từ 150 s đến 420 s đi lên 0,224 K mỗi phút. Nó gặp $t = 0$ ở 14,08 °C, nên $\Delta T = -7{,}92$ K và $\Delta H = +34{,}6$ kJ/mol. Nếu bạn kẻ bằng mắt, có thể bạn đã được một số giữa 34 và 35.
 3. Con số thứ hai lệch 1 phần trăm, con số thứ nhất lệch 6. Cốc lạnh hơn căn phòng, nên nhiệt rò vào trong. Trước khi muối tan hết, một ít nhiệt đã đi vào rồi, và nhiệt kế không bao giờ xuống thấp như trong một chiếc cốc không rò. Đường cong này là đường của cốc peroxide lật ngược, và cùng phép hiệu chỉnh ấy vẫn dùng được. Phương pháp không hỏi nhiệt rò theo chiều nào.
 :::
 
@@ -166,7 +166,7 @@ Lượng chất là $10{,}0/101{,}10 = 0{,}0989$ mol.
 
 ::: solution exr:hea-hess-honest
 1. $(595{,}8 + 596{,}7 + 597{,}2 + 601{,}8)/4 = 597{,}9$. Khoảng cách đến trung bình là $-2{,}1$; $-1{,}2$; $-0{,}7$ và $+3{,}9$. Tổng các bình phương là 21,5, và $\sqrt{21{,}5/3} = 2{,}7$.
-2. Nửa đơn vị của chữ số cuối là 0,05 độ, và $0{,}05/1{,}7 = 0{,}029$. Vậy nhiệt với ammonia là $446 \pm 13$. Như thế mới tính một số đọc. Thật ra có hai, một trước và một sau.
+2. Nửa đơn vị của chữ số cuối là 0,05 độ, và $0{,}05/1{,}7 = 0{,}029$. Vậy nhiệt với ammonia là $446 \pm 13$. Như thế mới tính một số đo. Thật ra có hai, một trước và một sau.
 3. Một phần trăm là 6 đơn vị, chưa bằng một nửa của 13. Một chênh lệch cỡ ấy sẽ bị chìm mất. Mười phần trăm là 60 đơn vị, hơn bốn lần sai số, và không ai bỏ sót được.
 4. Chẳng hạn: "Trong phạm vi khoảng 3 phần trăm, nhiệt của sulfuric acid với ammonia và nước là như nhau cho bốn con đường đi đến đó." Như thế còn ít hơn một định luật. Định luật là một phỏng đoán đi xa hơn các số liệu, và những công trình về sau đã phải kiểm tra nó. (Tổng cuối cùng cũng là tổng lớn nhất. Với sai số 13 đơn vị, bạn không nói được gì về điều đó.)
 :::
@@ -219,7 +219,7 @@ Bạn đã đoán mười que, hay năm mươi? Phần lớn chênh lệch đế
 :::
 
 ::: solution exr:hea-strong-and-burns
-1. Trước tia lửa điện có 4 $\ce{CO}$ và 3 $\ce{O2}$, sau đó có 4 $\ce{CO2}$ và 1 $\ce{O2}$. Một $\ce{O2}$ chỉ đứng nhìn. Vậy 4 $\ce{CO}$ và 2 $\ce{O2}$ đã phản ứng, và các số nguyên nhỏ nhất là 2, 1 và 2.
+1. Trước tia lửa điện có 4 $\ce{CO}$ và 3 $\ce{O2}$, sau đó có 4 $\ce{CO2}$ và 1 $\ce{O2}$. Một phân tử $\ce{O2}$ không tham gia. Vậy 4 $\ce{CO}$ và 2 $\ce{O2}$ đã phản ứng, và các số nguyên nhỏ nhất là 2, 1 và 2.
 2. Giá của các liên kết cũ là $2 \times 1076{,}37 + 498{,}34 = 2651{,}08$ kJ. Các liên kết mới trả $2 \times 1608{,}53 = 3217{,}06$ kJ. Bước đi từ đầu đến cuối là $2651{,}08 - 3217{,}06 = -565{,}98$ kJ/mol, gấp đôi con số $-282{,}99$ của @sec:hess.
 3. Bốn phân tử ứng với 0,400 mol $\ce{CO}$. Phương trình có hai, nên $\xi = 0{,}200$ mol, và $0{,}200 \times 565{,}98 = 113$ kJ đi ra.
 4. Giá cao của liên kết cũ không phải là trở ngại nếu các liên kết mới trả nhiều hơn. $\ce{CO2}$ giữ các nguyên tử của nó bằng 1608,53 kJ/mol, hơn $\ce{CO}$ 532 kJ, và nửa phân tử $\ce{O2}$ chỉ tốn 249 kJ. Nitơ không có đối tác nào như thế. Với $\ce{N2(g) + O2(g) -> 2NO(g)}$, các liên kết cũ tốn $945{,}40 + 498{,}34 = 1443{,}74$ kJ, còn các liên kết mới chỉ trả $2 \times 631{,}62 = 1263{,}24$ kJ. Phản ứng nhận vào 180,50 kJ, nên một ngọn lửa không thể nhờ nó mà tự giữ nóng.
@@ -246,7 +246,7 @@ Bạn đã đoán mười que, hay năm mươi? Phần lớn chênh lệch đế
 3. Giải @eq:hea-formation cho dòng còn thiếu:
 $$ \Delta_\mathrm{f}H^\circ = 7 \times (\qty{-393.51}{}) + 3 \times (\qty{-285.83}{}) + \qty{3226.92}{} = \qty{-385.14}{kJ/mol}. $$
 Sai số của tổng là sai số của nhiệt, 0,32 kJ/mol. Đó là một phần vạn của nhiệt đốt cháy, nhưng đã là tám phần vạn của dòng mới.
-4. $26{,}4284 \times 1{,}000165 \times 122{,}12 = 3227{,}97$, nên $\Delta U = -3227{,}97$ kJ/mol. Khí đi từ 7,5 mol xuống 7 mol, nên $p\,\Delta V = -0{,}5\,RT = -1{,}24$ kJ/mol, và $\Delta H = -3229{,}21$ kJ/mol. Như thế là lệch 2,29 kJ/mol hay 0,07 phần trăm, gấp bảy lần sai số của ông. Chiếc bom chứa oxygen ở khoảng 30 atmosphere và một ít nước, chứ không phải mỗi khí ở 1 atmosphere. Ở áp suất này các phân tử khí tác dụng lên nhau, và một ít carbon dioxide tan vào nước. Jessup đã hiệu chỉnh tất cả những điều đó.
+4. $26{,}4284 \times 1{,}000165 \times 122{,}12 = 3227{,}97$, nên $\Delta U = -3227{,}97$ kJ/mol. Khí đi từ 7,5 mol xuống 7 mol, nên $p\,\Delta V = -0{,}5\,RT = -1{,}24$ kJ/mol, và $\Delta H = -3229{,}21$ kJ/mol. Như thế là lệch 2,29 kJ/mol hay 0,07 phần trăm, gấp bảy lần sai số của ông. Chiếc bom chứa oxygen ở khoảng 30 atm và một ít nước, chứ không phải mỗi khí ở 1 atm. Ở áp suất này các phân tử khí tác dụng lên nhau, và một ít carbon dioxide tan vào nước. Jessup đã hiệu chỉnh tất cả những điều đó.
 :::
 
 ::: answer exr:hea-slow-reaction
@@ -260,13 +260,13 @@ Với phần 1, hãy viết xem trong khoảng thời gian ngắn $\mathrm{d}t$ 
 ::: solution exr:hea-slow-reaction
 1. Trong thời gian $\mathrm{d}t$, phản ứng cho $C_p\,\theta_0\,k\,e^{-kt}\,\mathrm{d}t$, vì $\theta_0\,(1 - e^{-kt})$ tăng thêm $\theta_0\,k\,e^{-kt}\,\mathrm{d}t$. Chỗ rò lấy $K\,\theta\,\mathrm{d}t$. Phần còn lại làm cốc ấm lên: $C_p\,\mathrm{d}\theta = C_p\,\theta_0\,k\,e^{-kt}\,\mathrm{d}t - K\,\theta\,\mathrm{d}t$. Chia cho $C_p\,\mathrm{d}t$.
 2. Gọi hệ số là $B = \theta_0\,k/(k - \lambda)$. Đạo hàm là $B\,(k\,e^{-kt} - \lambda\,e^{-\lambda t})$. Vế phải là $\theta_0\,k\,e^{-kt} - \lambda B\,e^{-\lambda t} + \lambda B\,e^{-kt}$. Các số hạng có $e^{-\lambda t}$ bằng nhau. Với các số hạng còn lại, ta cần $Bk = \theta_0 k + \lambda B$, tức $B\,(k - \lambda) = \theta_0\,k$, và $B$ đã được chọn đúng như thế. Tại $t = 0$, dấu ngoặc là $1 - 1 = 0$.
-3. Khi $e^{-kt}$ đã tắt, $\theta = B\,e^{-\lambda t}$, và đường cong này gặp trục ở $B$. Nó cao hơn theo hệ số $k/(k - \lambda)$. Với $\lambda = 0{,}15/433 = 3{,}46 \times 10^{-4}$ mỗi giây, hệ số là 1,012, tức sai số 1,2 phần trăm. Đường nguội hơi cong một chút, và một đường thẳng qua các số đọc từ 180 s đến 360 s nằm thấp hơn đường cong. Công thức cho nó 1,002: ở đây hai sai số gần như triệt tiêu nhau. Đó là may mắn, và với các số đọc khác thì không được như vậy.
+3. Khi $e^{-kt}$ đã tắt, $\theta = B\,e^{-\lambda t}$, và đường cong này gặp trục ở $B$. Nó cao hơn theo hệ số $k/(k - \lambda)$. Với $\lambda = 0{,}15/433 = 3{,}46 \times 10^{-4}$ mỗi giây, hệ số là 1,012, tức sai số 1,2 phần trăm. Đường nguội hơi cong một chút, và một đường thẳng qua các số đo từ 180 s đến 360 s nằm thấp hơn đường cong. Công thức cho nó 1,002: ở đây hai sai số gần như triệt tiêu nhau. Đó là may mắn, và với các số đo khác thì không được như vậy.
 4. Ta muốn $B\,e^{-\lambda t} = \theta_0$, nên
 $$ t = \frac{1}{\lambda} \ln\frac{k}{k - \lambda} = -\frac{1}{\lambda} \ln\left(1 - \frac{\lambda}{k}\right) \approx \frac{1}{k}. $$
 Đừng đọc đường cong về sau ở lúc trộn. Hãy đọc nó ở thời điểm $1/k$, khi 63 phần trăm lượng chất đã phản ứng. Với cốc peroxide, đó là 33 s, và công thức đầy đủ cho 33,5 s. Bạn thấy được lí do: tính trung bình, nhiệt đã đi vào cốc ở thời điểm này.
 5. Cộng dồn phần 1 từ 0 đến $t$: $C_p\,\theta(t) = C_p\,\theta_0\,(1 - e^{-kt}) - K \int_0^t \theta\,\mathrm{d}t'$. Sau phản ứng, $e^{-kt}$ đã tắt, và
 $$ \theta_0 = \theta(t) + \lambda \int_0^t \theta\,\mathrm{d}t'. $$
-Vậy hãy lấy một số đọc về sau, và cộng thêm $\lambda$ lần diện tích. Bạn tìm $\lambda$ từ độ dốc của các số đọc về sau, tức độ dốc của $\ln\theta$. Cách này không cần biết phản ứng diễn ra theo thời gian ra sao, chỉ cần nó đã xong.
+Vậy hãy lấy một số đo về sau, và cộng thêm $\lambda$ lần diện tích. Bạn tìm $\lambda$ từ độ dốc của các số đo về sau, tức độ dốc của $\ln\theta$. Cách này không cần biết phản ứng diễn ra theo thời gian ra sao, chỉ cần nó đã xong.
 :::
 
 ::: answer exr:hea-how-good-a-lid
@@ -280,7 +280,7 @@ Vậy hãy lấy một số đọc về sau, và cộng thêm $\lambda$ lần di
 ::: solution exr:hea-how-good-a-lid
 1. Từ $k\,e^{-kt} = \lambda\,e^{-\lambda t}$ suy ra $t_\mathrm{max} = \frac{\ln(k/\lambda)}{k - \lambda}$. Với $e^{-kt} = x\,e^{-\lambda t}$, công thức trở thành
 $$ \theta_\mathrm{max} = \theta_0\,\frac{1}{1 - x}\,(1 - x)\,e^{-\lambda t_\mathrm{max}} = \theta_0\,e^{-\lambda t_\mathrm{max}}. $$
-Và $\lambda\,t_\mathrm{max} = -\frac{x}{1 - x} \ln x$, nên $\theta_\mathrm{max} = \theta_0\,x^{x/(1-x)}$. Với cốc peroxide, $x = 3{,}464 \times 10^{-4}/0{,}030 = 0{,}01155$. Đỉnh đến sau 150 s, và ở đó có 0,949 của $\theta_0$. Mô phỏng trong @sec:hea-leak cho thấy đúng như vậy, trong phạm vi độ tản mát của nó: 18,4 K trên 19,3 K, tức 0,953.
+Và $\lambda\,t_\mathrm{max} = -\frac{x}{1 - x} \ln x$, nên $\theta_\mathrm{max} = \theta_0\,x^{x/(1-x)}$. Với cốc peroxide, $x = 3{,}464 \times 10^{-4}/0{,}030 = 0{,}01155$. Đỉnh đến sau 150 s, và ở đó có 0,949 của $\theta_0$. Mô phỏng trong @sec:hea-leak cho thấy đúng như vậy, trong phạm vi độ phân tán của nó: 18,4 K trên 19,3 K, tức 0,953.
 2. Ta cần $\frac{x}{1 - x} \ln x = \ln 0{,}99 = -0{,}01005$. Với $x = 0{,}002$, vế trái là $-0{,}0125$; với $x = 0{,}001$ nó là $-0{,}0069$; và với $x = 0{,}00155$ nó là $-0{,}0100$. Vậy $x$ nhiều nhất chỉ được là 0,00155.
 3. $0{,}01155/0{,}00155 = 7{,}45$. Chỗ rò phải nhỏ đi khoảng 7,4 lần, 0,020 J/(K s) thay vì 0,15. Với giấy thì khó làm được. Nhưng $x$ là một thương số. Một phản ứng nhanh hơn 7,4 lần cũng cho cùng $x$ ấy, và thêm men thì làm được việc đó với vài nghìn đồng. (Khi ấy men và nước của nó phải tính vào $C_p$.) Một phản ứng nhanh thắng một cái nắp tốt. Đây là phép tính trên giấy. Trong bài thực hành hãy giữ 3 g men, vì nhiều men hơn thì bọt dâng nhanh hơn.
 :::
@@ -316,6 +316,6 @@ $$ q = E\,\frac{\Delta T_2}{\Delta T_1}. $$
 Hệ số 1,001 có mặt cả trên lẫn dưới vạch phân số, và nó mất đi. Sai số bằng không. Ông cũng không cần biết nhiệt dung của nước hay của thùng. Điều còn lại là thùng phải giống nhau ở cả hai lần đo. (Các phép hiệu chỉnh của ông cho vài gam nước nhiều hơn hay ít hơn thì có cần nhiệt dung của nước. Nhưng chúng nhỏ, và một sai số nhỏ của một số nhỏ thì vô hại.)
 3. $1{,}00033^2/1{,}000495 = 1{,}000660/1{,}000495 = 1{,}000165$.
 4. $285\,775 \times (1{,}0004 - 1{,}000165) = 285\,775 \times 0{,}000235 = 67$ J/mol. Vôn đi vào ở dạng bình phương, nên chỉ cần một nửa của 0,0235 phần trăm, tức 0,012 phần trăm. Đó là một pin 1,0183 V bị sai 0,12 mV.
-5. $n = (55/5)^2 = 121$. Không. Lần đo nào cũng có cùng hệ số ấy bên trong, nên tất cả cùng dịch đi, và độ tản mát không thấy được. Bạn chỉ tìm ra một sai số như thế bằng một phương pháp khác, ở đây là bằng phép đo ampe và ôm tốt hơn.
-6. Lượng chất lấy từ nước đã cân. Nếu cân thừa 0,01 phần trăm nước, nhiệt cho một mol sẽ nhỏ đi 0,01 phần trăm, tức 29 J/mol. Tia lửa điện làm nó lớn thêm $1/0{,}1587 = 6{,}3$ J/mol. Cả hai giống nhau ở mọi lần đo, và không phép lặp nào cho thấy chúng. Que khuấy thay đổi từ ngày này sang ngày khác, nên nó là một phần của độ tản mát, và trung bình của nhiều lần đo làm nó nhỏ đi. (Nước trong thùng cũng được cân, trong các lần đo với dây đốt điện và với ngọn lửa. Ở đó một chiếc cân sai tác động như nhau lên cả hai, giống như nhiệt kế.)
+5. $n = (55/5)^2 = 121$. Không. Lần đo nào cũng có cùng hệ số ấy bên trong, nên tất cả cùng dịch đi, và độ phân tán không thấy được. Bạn chỉ tìm ra một sai số như thế bằng một phương pháp khác, ở đây là bằng phép đo ampe và ôm tốt hơn.
+6. Lượng chất lấy từ nước đã cân. Nếu cân thừa 0,01 phần trăm nước, nhiệt cho một mol sẽ nhỏ đi 0,01 phần trăm, tức 29 J/mol. Tia lửa điện làm nó lớn thêm $1/0{,}1587 = 6{,}3$ J/mol. Cả hai giống nhau ở mọi lần đo, và không phép lặp nào cho thấy chúng. Que khuấy thay đổi từ ngày này sang ngày khác, nên nó là một phần của độ phân tán, và trung bình của nhiều lần đo làm nó nhỏ đi. (Nước trong thùng cũng được cân, trong các lần đo với dây đốt điện và với ngọn lửa. Ở đó một chiếc cân sai tác động như nhau lên cả hai, giống như nhiệt kế.)
 :::

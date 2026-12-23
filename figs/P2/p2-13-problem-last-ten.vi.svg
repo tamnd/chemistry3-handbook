@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.43pt" height="164.53pt" viewBox="0 0 373.43 164.53">
 <!-- figure p2-13-problem-last-ten from figs/P2/p2-13-problem-last-ten.py, function problem_last_ten; fig:sea-problem-last-ten -->
-<metadata id="m3-figure">{"name": "p2-13-problem-last-ten", "source": "figs/P2/p2-13-problem-last-ten.py", "function": "problem_last_ten", "labels": ["fig:sea-problem-last-ten"], "sha256": "943a109e5d0133cd3f1fa697f0f127594c6301391979b7194a35de5e63173bbd", "kind": "graph", "sidecar": "a53ebc8bdcb82ba5c27ebf5f33d4f70a6bc839a0f3e064438fbcab63f795193d", "alt": "Ten dots for the years 2014 to 2023. They rise from 372 to 406 microatmospheres, flat at first and steeper at the end. A dashed line with the slope of all 35 years is flatter than the dots."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-problem-last-ten", "source": "figs/P2/p2-13-problem-last-ten.py", "function": "problem_last_ten", "labels": ["fig:sea-problem-last-ten"], "sha256": "943a109e5d0133cd3f1fa697f0f127594c6301391979b7194a35de5e63173bbd", "kind": "graph", "sidecar": "b54a76954af0c24c4f1dba8717c5c66bdef2379358fd226dd05d45bddda1d576", "alt": "Ten dots for the years 2014 to 2023. They rise from 372 to 406 microatmospheres, flat at first and steeper at the end. A dashed line with the slope of all 35 years is flatter than the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
