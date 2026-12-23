@@ -6,7 +6,7 @@ An eye that says "equal" may look at all colours at once. An instrument that say
 
 ## A dye draws its own picture {#sec:bee-spectrum}
 
-Send light of one colour after the other through the same blue liquid, and write down the absorbance each time. The curve that you get is a **spectrum**, and @fig:bee-spectrum has a real one. The dye is methylene blue, which laboratories use to stain cells and which hospitals use as a medicine. Scott Prahl measured it in water, and he put a value for every second nanometre on the web, for everybody to use [@prahlmb].
+Send light of one colour after the other through the same blue liquid, and write down the absorbance each time. The curve that you get is a *spectrum*, and @fig:bee-spectrum has a real one. The dye is methylene blue, which laboratories use to stain cells and which hospitals use as a medicine. Scott Prahl measured it in water, and he put a value for every second nanometre on the web, for everybody to use [@prahlmb].
 
 ::: figure fig:bee-spectrum {fig=a1-10-spectrum-and-colour width=1}
 Methylene blue in water, 10 µmol/L in a cell of 1 cm. The dye takes red light, with a top near 664 nm. Blue light, near 450 nm, comes through almost untouched, and this is the light that you see. The small tooth at 656 nm is in the table of the source too; a dye in water has no band as narrow as this, so it probably comes from the measurement. The colours below the axis are near to real ones. Data from [@prahlmb].
@@ -30,7 +30,7 @@ So the usual advice is: *measure at the top of a broad band.* It is good advice 
 
 ## No light has one colour {#sec:bee-slit}
 
-An instrument makes one colour out of white light with a prism or a grating, which spread the light into a fan, and with a **slit**, which cuts a small piece out of the fan. A narrow slit lets a narrow band of colours pass. But never a single colour: a slit of no width gives no light. The width of the band, in nanometres, is called the *bandwidth*. Good instruments reach 0.2 to 3 nm [@harveyac21spec]. A phone with a coloured filter has something like 100.
+An instrument makes one colour out of white light with a prism or a grating, which spread the light into a fan, and with a *slit*, which cuts a small piece out of the fan. A narrow slit lets a narrow band of colours pass. But never a single colour: a slit of no width gives no light. The width of the band, in nanometres, is called the *bandwidth*. Good instruments reach 0.2 to 3 nm [@harveyac21spec]. A phone with a coloured filter has something like 100.
 
 Why does it matter? Because the detector adds up *lights*, and only absorbances are proportional to the dye. Think of a band with two colours in it, equally strong. For one of them the liquid has $A = 1$ and for the other $A = 0.5$. The lights are 10 and 31.6 parts in a hundred, the mean is 20.8, and this is an absorbance of 0.68. The mean of the two absorbances would be 0.75. The light that comes through easily has the louder voice, and the reading is too low.
 
@@ -59,7 +59,7 @@ A slit is a bargain, too. Narrow gives a straight line, and it gives little ligh
 
 ## What the empty cell takes {#sec:bee-blank}
 
-The liquid stands in a small box with two clear walls, a *cell* or cuvette. It is usually 1 cm wide inside. The walls send some light back, the water takes a little, and so do all the other things that you added. All this has nothing to do with the dye. So you measure a cell first that has everything in it except the dye, and call its light 100 percent. This cell is the **blank**.
+The liquid stands in a small box with two clear walls, a *cell* or cuvette. It is usually 1 cm wide inside. The walls send some light back, the water takes a little, and so do all the other things that you added. All this has nothing to do with the dye. So you measure a cell first that has everything in it except the dye, and call its light 100 percent. This cell is the *blank*.
 
 ::: figure fig:bee-blank {fig=a1-10-cuvette-and-blank width=1}
 The blank goes first. What it loses, at the walls and in the water, the sample loses too. The quotient of the two lights belongs to the dye.
