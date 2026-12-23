@@ -13,7 +13,7 @@ Những cuốn sách lớn hơn tính các năng lượng của chương này ch
 ## Các con số lấy từ đâu
 
 - Giá của các electron lấy từ một ngân hàng dữ liệu của NIST [@kramida2024]. Phần mà chlorine và fluorine trả lại thì lấy từ một ngân hàng khác [@linstrom2026].
-- Các khoảng cách bằng một nửa cạnh của ô mạng, lấy từ ba báo cáo của Cục Tiêu chuẩn Quốc gia Hoa Kỳ (National Bureau of Standards) [@swanson1953; @swanson1953a; @swanson1955].
+- Các khoảng cách bằng một nửa cạnh của ô mạng cơ sở, lấy từ ba báo cáo của Cục Tiêu chuẩn Quốc gia Hoa Kỳ (National Bureau of Standards) [@swanson1953; @swanson1953a; @swanson1955].
 - Nhiệt độ nóng chảy của sáu muối lấy từ Bulletin 2131 [@robie1995]. Của hai oxide thì lấy từ một báo cáo đã so sánh nhiều phép đo [@schneider1963].
 - Các năng lượng của hàng, mặt sàn và khối là số tính ra, cho những điểm có điện tích $+1$ và $-1$ cách nhau 282,0 pm. Các hệ số là 1,386; 1,616 và 1,748.
 - Con số 8,2 eV của tinh thể thật là 787 kJ/mol trong @ex:bon-salt, chia cho 96,5.
