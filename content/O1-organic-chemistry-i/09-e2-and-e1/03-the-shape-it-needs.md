@@ -2,9 +2,9 @@
 title: The Shape It Needs
 ---
 
-Two chlorides have the same atoms, the same bonds and the same ring. In the first one the chlorine atom points up, and in the second one it points down. That is the only difference. A base takes hydrogen chloride away from both, and chemists in London measured the alkenes [@dhar1948].
+Two chlorides have the same atoms, the same bonds and the same ring. In the first one the chlorine atom points up, and in the second one it points down. That is the only difference. A base takes hydrogen chloride away from both, and Walter Hückel and two co-workers measured the alkenes. The chemists in London printed the numbers again in 1948 [@dhar1948].
 
-The first chloride, called neomenthyl chloride, gives two alkenes: 75 % of the one with more branches and 25 % of the other one. This is the picture that you expect from Section 9.2. The second one, menthyl chloride, has the same hydrogen atoms at the same places. It gives none of the branched alkene. All of it, 100 %, is the other one. How can one turned chlorine atom switch off a rule?
+The first chloride, called neomenthyl chloride, gives two alkenes: about 75 % of the one with more branches and about 25 % of the other one. This is the picture that you expect from Section 9.2. The second one, menthyl chloride, has the same hydrogen atoms at the same places. It gives none of the branched alkene. All of it, 100 %, is the other one. How can one turned chlorine atom switch off a rule?
 
 ## Two clouds must meet {#sec:eli-one-plane}
 
@@ -65,7 +65,7 @@ Rings without a lock can flip, but the flip has a price. In *cis*-1-chloro-2-met
 ::: example ex:eli-menthyl
 **The two chlorides of the first page.** *In the stable shape of neomenthyl chloride the chlorine atom is upright, and both neighbours have an upright hydrogen atom on the other side of the ring. In the only shape of menthyl chloride with an upright chlorine atom, one neighbour has an upright isopropyl group in place of the hydrogen atom. Explain the numbers 75 to 25 and 0 to 100.*
 
-*Solution.* Neomenthyl chloride has a hydrogen atom in the right place on both sides. So both alkenes can form, and the more branched one leads, with 75 %.
+*Solution.* Neomenthyl chloride has a hydrogen atom in the right place on both sides. So both alkenes can form, and the more branched one leads, with about 75 %.
 
 The more branched alkene needs the hydrogen atom of the carbon atom with the isopropyl group. In menthyl chloride this hydrogen atom is flat whenever the chlorine atom is upright. It never stands opposite. So this alkene cannot form by E2, and its part is 0 %. The other neighbour gives all of the product.
 
