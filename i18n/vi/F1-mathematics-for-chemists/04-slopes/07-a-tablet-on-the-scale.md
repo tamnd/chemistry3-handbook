@@ -16,7 +16,7 @@ Trước khi bắt đầu, hãy viết ra dự đoán của bạn. Ở 34 °C, �
 
 ::: lab lab:slo-tablet (Viên sủi tan nhanh đến đâu?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="vitamin-c 3 tablets, water, warm-water 200 mL, ice 200 g, safety-glasses 2 pieces, pocket-scale 1 piece"}
 
-Bạn thả ba viên sủi vitamin C, lần lượt từng viên, vào 100 mL nước lạnh, nước bằng nhiệt độ phòng và nước ấm tay. Điện thoại quay phim con số trên cân. Sau đó, cứ 5 giây bạn đọc phim một lần, và mỗi cốc cho bạn một đồ thị. Hãy dành ra một giờ.
+Bạn thả ba viên vitamin C loại sủi bọt, lần lượt từng viên, vào 100 mL nước lạnh, nước bằng nhiệt độ phòng và nước ấm tay. Điện thoại quay phim con số trên cân. Sau đó, cứ 5 giây bạn đọc phim một lần, và mỗi cốc cho bạn một đồ thị. Hãy dành ra một giờ.
 
 ::: safety {ghs=GHS07}
 
@@ -24,7 +24,7 @@ Bạn thả ba viên sủi vitamin C, lần lượt từng viên, vào 100 mL n�
 - **Luôn để hở cốc,** vì một viên sinh ra khoảng một phần ba lít khí, và đồ đậy kín có thể vỡ tung. Không bao giờ làm bài này trong chai, trong ống hay trong lọ có nắp.
 - **Không phải để uống.** Cái cốc trông như một cốc nước uống, nhưng không phải. Không ai uống nước trong đó, và không ai nuốt viên nào đã dùng trong bài này. Hãy viết KHÔNG PHẢI ĐỒ UỐNG lên cốc.
 - **Nước ấm, không phải nước nóng.** Một người lớn lấy nước từ vòi và đo nhiệt độ. Nước luôn dưới 40 °C.
-- **Trẻ nhỏ:** các em tưởng viên sủi là kẹo, nên hãy đậy ống thuốc lại và cất đi trước khi bắt đầu cân.
+- **Trẻ nhỏ:** các em tưởng viên vitamin là kẹo, nên hãy đậy ống thuốc lại và cất đi trước khi bắt đầu cân.
 - **Pin của cái cân:** cân bỏ túi hoặc nhiệt kế có màn hình có thể có pin cúc áo bên trong, và một em nhỏ nuốt phải pin cúc áo có thể bị thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Vì vậy nắp pin luôn đóng, và làm xong thì cất cả hai ở nơi trẻ nhỏ không với tới. Nếu một em nhỏ đã nuốt pin, hãy gọi số cấp cứu ngay (ở Việt Nam là 115, nếu không được thì 113), và không gây nôn.
 - **Đổ bỏ:** đổ cốc vào bồn rửa cùng với nước. Lau bàn bằng khăn ướt. Cái cốc không trở về bếp nữa, còn thìa thì rửa sạch rồi mới trả về.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
