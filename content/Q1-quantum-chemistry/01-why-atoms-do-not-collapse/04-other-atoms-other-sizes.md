@@ -30,12 +30,12 @@ Nearly, because something small is wrong. We have nailed the nucleus down. A pro
 
 ::: derivation der:col-both-move (Both partners pay) {lean="none: the sum of two fractions"}
 Look from the point in the middle that stays at rest. The two partners always run against each other with the *same* momentum $p$. Each has its energy of motion, so the price is
-$$ \frac{p^2}{2m} + \frac{p^2}{2M} = \frac{p^2}{2}\left(\frac1m + \frac1M\right) = \frac{p^2}{2\mu}, \qquad \mu = \frac{mM}{m+M}. $$ {#eq:col-reduced-mass}
-The pull depends only on the distance between the two. So everything stays as it was, with the *reduced mass* $\mu$ in place of $m$ and with $r$ as the distance between the partners.
+$$ \frac{p^2}{2m} + \frac{p^2}{2M} = \frac{p^2}{2}\left(\frac1m + \frac1M\right) = \frac{p^2}{2m_\mathrm{r}}, \qquad m_\mathrm{r} = \frac{mM}{m+M}. $$ {#eq:col-reduced-mass}
+The pull depends only on the distance between the two. So everything stays as it was, with the *reduced mass* $m_\mathrm{r}$ in place of $m$ and with $r$ as the distance between the partners.
 :::
 
 ::: example ex:col-muon (A proton with a muon)
-*The mass.* In units of the mass of the electron, $\mu = 206.77 \times 1836.15/(206.77 + 1836.15) = 185.8$.
+*The mass.* In units of the mass of the electron, $m_\mathrm{r} = 206.77 \times 1836.15/(206.77 + 1836.15) = 185.8$.
 
 *The size.* $52.92/185.8 = 0.285$ pm. The atom is 186 times smaller than hydrogen. It is still 340 times larger than the proton in it, which has a radius of 0.84 fm. This number comes from the light of exactly these atoms [@antognini2013].
 
@@ -46,11 +46,11 @@ The pull depends only on the distance between the two. So everything stays as it
 Hydrogen, and the atom with a muon in place of the electron. On the left both have the same scale, and the second is a point. On the right you see the point 186 times as large.
 :::
 
-For hydrogen itself the same correction is small, but you can see it. $\mu$ is $1836.15/1837.15$ of the mass of the electron. The energy goes from 13.6057 down to 13.5983 eV. This is the 0.007 eV that were left over in @fig:col-found-measured.
+For hydrogen itself the same correction is small, but you can see it. $m_\mathrm{r}$ is $1836.15/1837.15$ of the mass of the electron. The energy goes from 13.6057 down to 13.5983 eV. This is the 0.007 eV that were left over in @fig:col-found-measured.
 
 ::: check chk:sizes-by-hand
 1. How large is $\ce{Li^2+}$, and what does its last electron cost?
-2. A proton and an antiproton hold each other. They have the same mass. How large is $\mu$?
+2. A proton and an antiproton hold each other. They have the same mass. How large is $m_\mathrm{r}$?
 3. Order the four atoms of @fig:col-check-heavy from the largest to the smallest, without a calculator.
 :::
 
@@ -66,11 +66,11 @@ The positron is the partner of the electron with the charge $+e$ and the same ma
 Two equal partners. The point at rest is in the middle, and both pay the same price.
 :::
 
-Here $\mu = \tfrac12 m_\mathrm{e}$. So the distance is $2 \times 52.9 = 105.8$ pm, and the energy is half of 13.606, which is 6.803 eV. This has been tested. The step from the first level to the second was measured with lasers as a frequency of 1 233 607 216 MHz [@fee1993]. As an energy this is 5.102 eV. P1 has shown that this step is three quarters of the whole way out, since the levels go as $1/n^2$. So the whole way is $\tfrac43 \times 5.102 = 6.802$ eV. We had 6.803 from two costs and a pencil.
+Here $m_\mathrm{r} = \tfrac12 m_\mathrm{e}$. So the distance is $2 \times 52.9 = 105.8$ pm, and the energy is half of 13.606, which is 6.803 eV. This has been tested. The step from the first level to the second was measured with lasers as a frequency of 1 233 607 216 MHz [@fee1993]. As an energy this is 5.102 eV. P1 has shown that this step is three quarters of the whole way out, since the levels go as $1/n^2$. So the whole way is $\tfrac43 \times 5.102 = 6.802$ eV. We had 6.803 from two costs and a pencil.
 
 ::: law law:col-scaling (One nucleus, one light partner) {lean="none: follows from der:col-best-size with ZB for B and the reduced mass for the mass"}
-An atom of two partners with the charges $+Ze$ and $-e$ and the reduced mass $\mu$ has
-$$ \text{the size } \frac{a_0}{Z}\cdot\frac{m_\mathrm{e}}{\mu} \qquad \text{and the energy } -\qty{13.606}{eV}\cdot Z^2\cdot\frac{\mu}{m_\mathrm{e}}. $$ {#eq:col-scaling}
+An atom of two partners with the charges $+Ze$ and $-e$ and the reduced mass $m_\mathrm{r}$ has
+$$ \text{the size } \frac{a_0}{Z}\cdot\frac{m_\mathrm{e}}{m_\mathrm{r}} \qquad \text{and the energy } -\qty{13.606}{eV}\cdot Z^2\cdot\frac{m_\mathrm{r}}{m_\mathrm{e}}. $$ {#eq:col-scaling}
 It holds as long as the speed stays far below the speed of light and the nucleus is much smaller than the atom.
 :::
 
