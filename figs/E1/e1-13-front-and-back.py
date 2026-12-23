@@ -15,7 +15,7 @@ def sides(c):
     page(c, FULL, 3.0)
     front(c, 0.3, 1.35, 4.2, 5.4, "Cloud, face cream", ("with real", "honey"), FRONT, "tube")
     pack(c, 6.0, 1.35, 7.2, 5.4, "Cloud, face cream", ("Aqua, Glycerin, Caprylic/Capric", "Triglyceride, Cetearyl Alcohol, ...", r"Content: 50 mL \quad Batch: 0417 B",
-         "After opening: 12 months", "Do not put into the eyes.", "Cloud Works, 1 Example Street", "Use: on the clean face, twice a day"),
+         "After opening: 12 months", "Do not put into the eyes.", "Cloud Works, 1 Example Street"),
          BACK_SIDE, kind="tube")
     c.arrow((4.75, 4.0), (5.75, 4.0), width=1.2)
     note(c, 2.4, 0.4, "the maker chose this", "center", FRONT)

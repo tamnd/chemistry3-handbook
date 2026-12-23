@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e1-13-front-and-back from figs/E1/e1-13-front-and-back.py, function sides; fig:cla-front-and-back -->
-<metadata id="m3-figure">{"name": "e1-13-front-and-back", "source": "figs/E1/e1-13-front-and-back.py", "function": "sides", "labels": ["fig:cla-front-and-back"], "sha256": "c65f8cfdb4de4d33bffe28cd490fe7342a4146d47029b5e411f62a0fb70f174e", "kind": "drawing", "alt": "Left, the front of a tube with the name Cloud, face cream, and the large words with real honey. Right, its back: content 50 millilitres, a list of ingredients that begins with Aqua, Glycerin, a time of 12 months after opening, a warning, an address and a batch number. Under the front: the maker chose this. Under the back: a law asks for this."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-front-and-back", "source": "figs/E1/e1-13-front-and-back.py", "function": "sides", "labels": ["fig:cla-front-and-back"], "sha256": "7d48852355dbc392bbd819256c401e2e1d0d07d1fbcfdb21e644a5b05e5e0ae3", "kind": "drawing", "alt": "Left, the front of a tube with the name Cloud, face cream, and the large words with real honey. Right, its back: content 50 millilitres, a list of ingredients that begins with Aqua, Glycerin, a time of 12 months after opening, a warning, an address and a batch number. Under the front: the maker chose this. Under the back: a law asks for this."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -135,9 +135,6 @@
 </g>
 <g id="glyph-0-43">
 <path d="M 3.53 -5.64 C 3.02 -5.72 3.03 -5.88 2.16 -5.88 C 1.25 -5.88 0.45 -5.28 0.45 -4.33 C 0.45 -3.39 1.23 -2.97 2.02 -2.66 C 2.56 -2.45 3.22 -2.2 3.22 -1.33 C 3.22 -0.61 2.81 -0.23 2.09 -0.23 C 1.27 -0.23 0.73 -0.61 0.53 -1.5 C 0.42 -1.53 0.33 -1.52 0.23 -1.47 C 0.28 -0.78 0.31 -0.55 0.42 -0.11 C 0.98 -0.11 1.23 0.09 2.03 0.09 C 2.44 0.09 2.81 -0.02 3.12 -0.2 C 3.64 -0.53 3.97 -1.08 3.97 -1.64 C 3.97 -2.59 3.25 -3.02 2.52 -3.28 C 1.98 -3.48 1.09 -3.83 1.09 -4.58 C 1.09 -5.08 1.55 -5.58 2.08 -5.58 C 2.94 -5.58 3.22 -5.02 3.39 -4.44 C 3.5 -4.42 3.61 -4.42 3.69 -4.48 C 3.66 -4.92 3.62 -5.17 3.53 -5.64 Z M 3.53 -5.64 "/>
-</g>
-<g id="glyph-0-44">
-<path d="M 1.53 -4.67 C 1.53 -5.42 1.67 -5.45 2.36 -5.48 C 2.41 -5.55 2.41 -5.73 2.36 -5.78 C 1.94 -5.78 1.5 -5.77 1.16 -5.77 C 0.8 -5.77 0.44 -5.78 0.09 -5.78 C 0.03 -5.73 0.03 -5.55 0.09 -5.48 C 0.62 -5.45 0.78 -5.42 0.78 -4.67 L 0.78 -2.08 C 0.78 -0.27 1.95 0.09 2.88 0.09 C 4.7 0.09 5.14 -1.05 5.14 -2.64 L 5.14 -4.67 C 5.14 -5.39 5.3 -5.42 5.83 -5.48 C 5.88 -5.55 5.88 -5.73 5.83 -5.78 C 5.48 -5.78 5.12 -5.77 4.92 -5.77 C 4.73 -5.77 4.3 -5.78 3.88 -5.78 C 3.83 -5.73 3.83 -5.55 3.88 -5.48 C 4.55 -5.42 4.7 -5.39 4.7 -4.67 L 4.7 -2.47 C 4.7 -1.47 4.56 -0.28 3.06 -0.28 C 2.62 -0.28 2.27 -0.44 2 -0.7 C 1.56 -1.12 1.53 -1.8 1.53 -2.38 Z M 1.53 -4.67 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -491,52 +488,6 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-9" x="277.248" y="123.355"/>
 <use xlink:href="#glyph-0-14" x="281.246" y="123.355"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-44" x="170.564" y="134.751"/>
-<use xlink:href="#glyph-0-22" x="176.476" y="134.751"/>
-<use xlink:href="#glyph-0-9" x="179.964" y="134.751"/>
-<use xlink:href="#glyph-0-23" x="183.962" y="134.751"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="189.051" y="134.751"/>
-<use xlink:href="#glyph-0-16" x="193.559" y="134.751"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="200.643" y="134.751"/>
-<use xlink:href="#glyph-0-15" x="203.469" y="134.751"/>
-<use xlink:href="#glyph-0-9" x="208.281" y="134.751"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="214.515" y="134.751"/>
-<use xlink:href="#glyph-0-1" x="218.343" y="134.751"/>
-<use xlink:href="#glyph-0-9" x="220.704" y="134.751"/>
-<use xlink:href="#glyph-0-7" x="224.702" y="134.751"/>
-<use xlink:href="#glyph-0-16" x="228.79" y="134.751"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="235.873" y="134.751"/>
-<use xlink:href="#glyph-0-7" x="238.646" y="134.751"/>
-<use xlink:href="#glyph-0-8" x="242.733" y="134.751"/>
-<use xlink:href="#glyph-0-9" x="246.561" y="134.751"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="250.479" y="134.751"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="254.674" y="134.751"/>
-<use xlink:href="#glyph-0-12" x="257.5" y="134.751"/>
-<use xlink:href="#glyph-0-13" x="264.181" y="134.751"/>
-<use xlink:href="#glyph-0-8" x="266.605" y="134.751"/>
-<use xlink:href="#glyph-0-9" x="270.433" y="134.751"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="276.667" y="134.751"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="282.991" y="134.751"/>
-<use xlink:href="#glyph-0-7" x="287.516" y="134.751"/>
-<use xlink:href="#glyph-0-17" x="291.604" y="134.751"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-9" x="325.654" y="168.965"/>

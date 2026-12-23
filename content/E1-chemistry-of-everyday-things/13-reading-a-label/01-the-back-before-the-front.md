@@ -27,9 +27,9 @@ Six fields on the back of a cosmetic. The order and the place change from pack t
 5. **What to be careful with?** Warnings, and the time for which it keeps.
 6. **Who made it, and when?** The name and address of somebody who answers for it, and a batch number.
 
-The last field looks like the most boring one. It is the one that you need when something is wrong. A batch is all that came out of one kettle on one day. If one kettle had a fault, the number tells which tubes have to come back. So when you ask a shop, a pharmacy or a poison centre about a product, have the pack in your hand.
+The last field looks like the most boring one. It is the one that you need when something is wrong. A batch is all that came out of one kettle on one day. If one kettle had a fault, the number tells which tubes have to come back. So when you ask a shop or a pharmacy about a product, have the pack in your hand. In an emergency the call comes first, and somebody else brings the pack.
 
-For a cosmetic in the European Union, Article 19 of one regulation asks for all six [@eucosmetics2026]. A cosmetic is a product for the outside of the body, or for the teeth and the mouth, that cleans, protects or perfumes it, or changes how it looks. So soap, toothpaste and sunscreen count, and not only make-up.
+For a cosmetic in the European Union, Article 19 of one regulation asks for five of the six [@eucosmetics2026]. The first one is asked for only when the look does not tell what the thing is for. How much to use and how often is mostly a word of the maker, unless it belongs to being careful. A cosmetic is a product for the outside of the body, or for the teeth and the mouth, that cleans, protects or perfumes it, or changes how it looks. So soap, toothpaste and sunscreen count, and not only make-up.
 
 ## Which law for which pack? {#sec:cla-which-law}
 
@@ -41,7 +41,7 @@ Four kinds of pack and what is special on each, in the European Union [@eufood20
 
 - *Food* has a full list, and the things that often cause an allergy stand out in it.
 - *A cosmetic* has a full list too, with the same names in all countries of the Union.
-- *A cleaner* has no full list by mass. Its pack has ranges, such as "5 % or over but less than 15 %", for certain groups of substances [@eudetergents2015]. In exchange it has something that the other two do not have: hazard signs, when the mixture is hazardous.
+- *A cleaner* has no full list by mass. Its pack has ranges, such as "5 % or over but less than 15 %", for certain groups of substances [@eudetergents2015]. The full list stands on a website, and the pack has its address. In exchange the pack has something that you do not find on a tube or a soup tin: hazard signs, when the mixture is hazardous. Spray cans are a special case. Hairspray and whipped cream from a can carry a warning about the pressure, and a sign if they can burn [@euaerosols2013].
 - *A medicine* has its active substance with the amount, and a leaflet. For all questions about your own medicine there are the leaflet, the pharmacist and the doctor, and not this book.
 
 Other countries have other forms. In the United States the list of a cosmetic also falls with the amount, and there too it is free at the end [@fdacosmeticlabels2025]. We have not read the law of Vietnam for this chapter, so we say nothing about it. If you live outside the Union, look for the same six questions on the pack, and see which of them your country answers.
@@ -54,7 +54,7 @@ Here are the three columns from the first page, with four examples (@fig:cla-can
 Four things from a pack, each in three columns. The first two columns are about substances. The third one is about you.
 :::
 
-Take the second line. Undiluted acetic acid *can* destroy skin. That is a fact about the substance. The vinegar on your salad has 5 g of it in 100 mL, and it *does* one thing: it makes the salad sour. That is a fact about this product. The words "like home cooking" are in the third column. They are about how you feel, and no test tube has an opinion on it. The two bottles stand side by side on the first page of the chapter on labels in volume F2 (@sec:lbl-strength).
+Take the second line. Undiluted acetic acid *can* destroy skin. That is a fact about the substance. The vinegar on your salad has 5 g of it in 100 mL, and it *does* one thing: it makes the salad sour. That is a fact about this product. The words "like home cooking" are in the third column. They are about how you feel, and no test tube has an opinion on it. The chapter on labels in volume F2 has the two bottles side by side (@sec:lbl-strength).
 
 Many arguments about products are two people who speak from two columns. One says: "This substance is dangerous!" The other one says: "But I use it every day!" Both can be right. So when you hear a sentence about a product, first ask in which column it stands.
 

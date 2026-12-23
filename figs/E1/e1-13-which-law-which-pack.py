@@ -23,4 +23,4 @@ def laws(c):
         box(c, x, 2.3, 3.1, 2.7, "", colour=colour)
         note(c, x, 3.15, lines, "center", step=0.56)
         c.segment((x, 4.2), (x, 3.65), color=colour, width=0.9)
-    note(c, 6.73, 0.4, "European Union", "center", "mutedtext")
+    note(c, 6.73, 0.4, "European Union; a spray can of any kind has its own warnings", "center", "mutedtext")

@@ -16,7 +16,7 @@ THINGS = (("water, eau, Wasser", "Aqua"), ("honey, miel, Honig", "Mel"), ("beesw
 def names(c):
     page(c, FULL, 1.95)
     note(c, 3.1, 4.6, "at home", "center", FRONT)
-    note(c, 10.0, 4.6, "on the pack, in each country", "center", BACK_SIDE)
+    note(c, 10.0, 4.6, "on the pack, in all of the Union", "center", BACK_SIDE)
     for k, (home, one) in enumerate(THINGS):
         y = 3.85 - 1.0 * k
         a = box(c, 3.1, y, 5.0, 0.72, home, colour=FRONT)

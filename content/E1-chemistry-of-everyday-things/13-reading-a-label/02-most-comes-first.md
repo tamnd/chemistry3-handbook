@@ -11,8 +11,10 @@ The **ingredient list** of a product has the names of the substances and mixture
 "On purpose" is a part of the rule. A trace that came along with a raw material is no ingredient, and it does not stand in the list [@eucosmetics2026].
 
 ::: law law:cla-order (The order of the list) {lean="none: a rule of the law of the European Union, and not a mathematical statement"}
-The ingredients of a cosmetic stand in falling order of their mass, as they were weighed in. Below 1 percent the order is free, but these ingredients come after all those above 1 percent [@eucosmetics2026].
+The ingredients of a cosmetic stand in falling order of their mass, as they were weighed in. Below 1 percent the order is free, but these ingredients come after all those above 1 percent. Only colours may stand in any order at the end, however much of them there is [@eucosmetics2026].
 :::
+
+The colours are easy to find. Nearly all of them have a name with CI and five digits, such as CI 77891. This is why a white powder can stand last in a list and still be more than a trace. When we speak of the names after a line, we leave the colours out.
 
 For food the rule is the same, and the free part begins at 2 percent [@eufood2025]. In the United States the free part of a cosmetic begins at 1 percent [@fdacosmeticlabels2025].
 
@@ -28,7 +30,7 @@ Here is the answer to your prediction. Seven of the 25 ingredients are above 1 p
 
 On a real pack nobody has drawn the line at 1 percent. Can you find it?
 
-Sometimes, with one clue. For some substances the law has an upper limit. A cream may have a preservative that is called phenoxyethanol. It keeps mould and bacteria out of the water. In the Union a cosmetic may have at most 1 percent of it [@eucosmetics2026]. So wherever this name stands, the line is at this place or before it. Everything after it is 1 percent or less.
+Sometimes, with one clue. For some substances the law has an upper limit. A cream may have a preservative that is called phenoxyethanol. It keeps mould and bacteria out of the water. In the Union a cosmetic may have at most 1 percent of it [@eucosmetics2026]. So wherever this name stands, the line is at this place or before it. Everything after it is 1 percent or less, except perhaps the colours at the end.
 
 ::: example ex:cla-one-percent (How much is it at most?)
 A tube holds 50 g of cream. Phenoxyethanol stands in the eighth place. How much of it is in the tube, at most? And the honey in the twelfth place?
@@ -37,7 +39,7 @@ A tube holds 50 g of cream. Phenoxyethanol stands in the eighth place. How much 
 
 *The honey.* It stands after the preservative. If it were more than 1 percent, it would have to stand before it. So there is at most \qty{0.5}{g} of honey too, and it may be far less.
 
-*Does that make sense?* The front of the pack has a large picture of a honey pot. The picture is not wrong, because honey is in it. The list tells you how much of a pot it is.
+*Does that make sense?* The front of the pack says "with real honey". That is not wrong, because honey is in it. The list tells you how much of a honey pot it is.
 :::
 
 There is a catch. Below the line the order is free, so the maker can choose who comes first. @fig:cla-below-the-line has one cream with two lists. Both follow the law.
@@ -50,9 +52,9 @@ From the left list you know that all the names after the seventh are at most 1 p
 
 ## Between two neighbours {#sec:cla-neighbours}
 
-Another clue is a number on the pack. A food must give the amount of an ingredient that stands in its name or in a picture on its front [@eufood2025]. That is why a soup says "carrots (12 %)". A cosmetic may give a number if the maker chooses to.
+Another clue is a number on the pack. A food must in most cases give the amount of an ingredient that stands in its name, or that the pack points to with words or a picture [@eufood2025]. That is why a soup says "carrots (12 %)". A cosmetic may give a number if the maker chooses to.
 
-One number is worth many. If you know one step of a staircase, no step after it is higher, and each step before it, down to the line, is not lower. In @fig:cla-between-two-neighbours two of the twelve steps are known. Look what this does to the other ten.
+One number is worth many. If you know one step of a staircase, and it is above the line, then no step after it is higher and no step before it is lower. In @fig:cla-between-two-neighbours two of the twelve steps are known. Look what this does to the other ten.
 
 ::: figure fig:cla-between-two-neighbours {fig=e1-13-between-two-neighbours width=1 interactive=between-two-neighbours}
 A list with twelve names. The front says "with 5 % urea", and urea stands in the fourth place. A preservative with a limit of 1 percent stands in the ninth. Each bar goes from the least to the most that this ingredient can be. On the web page you choose a place and the amount of urea.
@@ -64,7 +66,7 @@ The first name has the best limits from below. All the others together can fill 
 
 ## Why is it called aqua? {#sec:cla-aqua}
 
-Water is called *aqua* on a tube, and this looks like a trick to make water sound expensive. It is the opposite. The names of a cosmetic come from one common list, so that the same thing has the same name in Hanoi, Helsinki and Lisbon [@eucosmetics2026; @wikipediainci2026]. For a few old and simple things and for plants this list takes Latin, which is nobody's home language and so is fair to all (@fig:cla-why-latin).
+Water is called *aqua* on a tube, and this looks like a trick to make water sound expensive. It is the opposite. The names of a cosmetic come from one common list, so that the same thing has the same name in Athens, Helsinki and Lisbon [@eucosmetics2026; @wikipediainci2026]. For a few old and simple things and for plants this list takes Latin, which is nobody's home language and so is fair to all (@fig:cla-why-latin).
 
 ::: figure fig:cla-why-latin {fig=e1-13-why-latin width=1}
 Four things with their names at home and the one name on the pack. Somebody who has a problem with one of them can find it in any country.
@@ -72,7 +74,7 @@ Four things with their names at home and the one name on the pack. Somebody who 
 
 That a name stands in the common list says only what the thing is called. It does not say that somebody has approved it [@wikipediainci2026].
 
-One name hides more than it tells. *Parfum* is a single word for a mixture, and a scent can have dozens of parts (@fig:cla-parfum-is-many). The maker may keep the mixture to himself. But some of the parts give an allergy to some people, and these must be named one by one. In the Union this holds above 0.001 percent in a product that stays on the skin, and above 0.01 percent in one that is rinsed off [@eucosmetics2026; @euscents2023].
+One name hides more than it tells. *Parfum* is a single word for a mixture, and a scent can have dozens of parts (@fig:cla-parfum-is-many). The maker may keep the mixture secret. But some of the parts give an allergy to some people, and these must be named one by one. In the Union this holds above 0.001 percent in a product that stays on the skin, and above 0.01 percent in one that is rinsed off [@eucosmetics2026; @euscents2023].
 
 ::: figure fig:cla-parfum-is-many {fig=e1-13-parfum-is-many width=1}
 One word for many substances. The three with a ring have to be named, because some people have an allergy to them. The others stay behind the word.

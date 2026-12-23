@@ -27,7 +27,7 @@ def dots(c):
         colour = FRONT if v == 100 else BACK_SIDE
         c.circle((x0 + up * v, y0 + 0.02 + 0.42 * n - 0.17), 0.17, color=colour, width=0.8, fill=tint(colour, 0.35))
     c.segment((x0 + up * 25, y0 + 1.0), (x0 + up * 25, y0 + 2.35), color=BACK_SIDE, width=1.2, dash="dashed")
-    note(c, x0 + up * 25 + 0.15, y0 + 2.15, r"half of the people: 25\,\% or less", colour=BACK_SIDE)
+    note(c, x0 + up * 25 + 0.15, y0 + 2.15, r"eleven of twenty: 25\,\% or less", colour=BACK_SIDE)
     note(c, x0 + up * 100 + 0.15, y0 + 2.15, r"``up to 100\,\%''", "left", FRONT)
     c.arrow((x0 + up * 100, y0 + 1.85), (x0 + up * 100, y0 + 0.65), color=FRONT, width=1.1)
     note(c, x0 + up * 50, 0.4, "less frizz after four weeks, invented numbers", "center", "mutedtext")

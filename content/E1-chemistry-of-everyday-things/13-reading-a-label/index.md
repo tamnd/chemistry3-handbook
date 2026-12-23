@@ -4,7 +4,7 @@ title: Reading a Label
 
 Three packs stand on the table. One says "chemical-free" on its front. The next one says "100 percent natural". The third says "clinically tested". You know nothing else about them (@fig:cla-three-packs).
 
-Before you read on, give each pack a mark from 1 to 5 for how much you trust it. One star is "not at all", and five stars is "fully". Write the three numbers down, and put the paper somewhere safe. At the end of the chapter you vote again. Will you change a number?
+Before you read on, give each pack one to five stars for how much you trust it. One star is "not at all", and five stars is "fully". Write the three numbers down, and put the paper somewhere safe. At the end of the chapter you vote again. Will you change a number?
 
 ::: figure fig:cla-three-packs {fig=e1-13-three-packs-vote width=1}
 Three packs that were invented for this book. The stars are empty, because they are yours.

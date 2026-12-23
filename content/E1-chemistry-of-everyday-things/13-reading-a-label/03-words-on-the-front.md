@@ -8,7 +8,7 @@ Now turn the pack back. After the small print the front looks loud. That is no r
 A **product claim** is a word, a sentence or a picture on a product that says that the product has a property or an effect.
 :::
 
-A picture counts as well. A green leaf on a bottle says something, and it does not have to stand by its word as a sentence does. So the useful question at each claim is: *what would I have to measure to find out that this is false?* If there is an answer, the claim can be tested. If there is none, it belongs into the column "feels". There it may stay, and it may even be nice.
+A picture counts as well. A green leaf on a bottle says something, and it does not have to stand by its word as a sentence does. So the useful question at each claim is: *what would I have to measure to find out that this is false?* If there is an answer, the claim can be tested. If there is none, it belongs in the column "feels". There it may stay, and it may even be nice.
 
 ## "Chemical-free" {#sec:cla-chemical-free}
 
@@ -18,7 +18,7 @@ The first of your three packs has the word "chemical-free". What would you have 
 A glass of water in three views. Atoms are the smallest building stones, and a molecule is a group of atoms that stay together. A tube without any chemical would be a tube without any atoms.
 :::
 
-Water is a chemical. So are salt, sugar, air and the glass around them. Each thing that you can touch is made of chemicals. The claim can be tested, and it is false for each pack that has something in it.
+Water is a chemical. So are salt, sugar, the air and the glass that holds the water. Each thing that you can touch is made of chemicals. The claim can be tested, and it is false for each pack that has something in it.
 
 What the maker means is probably something else: "nothing in it that you would be afraid of". That is a sentence of the third column. In the German-speaking part of Switzerland a study asked many people what they connect with the words "chemical substances". It was mostly something bad [@saleh2019]. (We read the abstract only.) The word on the pack answers this feeling, and not a question about the content.
 
@@ -79,14 +79,14 @@ There is a second effect, and it is quieter. When five packs on a shelf are "fre
 "Up to 100 percent less frizz." Two small words do most of the work here. @fig:cla-up-to has 20 people who used an invented shampoo.
 
 ::: figure fig:cla-up-to {fig=e1-13-up-to width=1}
-Twenty invented people, one dot for each. For one of them all frizz was gone. Half of them saw 25 percent or less. "Up to 100 percent" is true for this picture, and so is "up to 100 percent" for a shampoo that helps nobody but one.
+Twenty invented people, one dot for each. For one of them all frizz was gone. Eleven of the twenty saw 25 percent or less. "Up to 100 percent" is true for this picture, and so is "up to 100 percent" for a shampoo that helps nobody but one.
 :::
 
-"Up to" gives the best single result. What you would like to know is what happened to most people. A useful sentence would be: "Half of the users had at least 25 percent less." It is also shorter on the top of the promise, and so it does not stand on the pack.
+"Up to" gives the best single result. What you would like to know is what happened to most people. A useful sentence would be: "At least half of the users had 25 percent less frizz, or more than that." But 25 is a smaller number than 100, and so you will not find this sentence on the pack.
 
 "Hypoallergenic" is another word that sounds like a measured number. It should mean that fewer people get an allergy. How many fewer, and compared with what? In the United States there is no rule for it. The authority writes: "The term means whatever a particular company wants it to mean" [@fdahypoallergenic2022].
 
-And "clinically tested", on your third pack? It says that there was a test. It does not say what was asked, how many people took part, or what came out. A pupil who says "I have written the examination" has not yet told you the mark.
+And "clinically tested", on your third pack? It says that there was a test. It does not say what was asked, how many people took part, or what came out. A pupil who says "I have taken the test" has not yet told you the result.
 
 ## From a claim to a question {#sec:cla-claim-to-question}
 
@@ -96,7 +96,7 @@ So take a claim and make a question of it. A question that a test can answer has
 From a claim to something that can be answered with yes or no. If you cannot fill in the four boxes in the middle, the pack has not told you enough.
 :::
 
-"Makes hair stronger" has no four parts. "After four weeks of use a hair of 40 people held more weight, on average, than a hair of 40 people with the same shampoo without the new substance" has all four. It is also a sentence that could turn out to be false. That is what makes it worth something.
+"Makes hair stronger" does not have the four parts. This one has them: "We hung small weights on single hairs of 80 people. After four weeks the hairs of the 40 people with the new shampoo carried more, on average, than those of the 40 people whose shampoo did not have the new substance." It is also a sentence that could turn out to be false. That is what makes it worth something.
 
 In the Union a claim on a cosmetic has to pass six rules (@fig:cla-six-rules). They are written for makers, and you can use them as a reader.
 
