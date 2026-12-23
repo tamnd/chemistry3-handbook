@@ -51,7 +51,7 @@ Một chất khí trong xi lanh nở ra qua ba bước. Áp suất bên ngoài v
 Trong một bức thư năm 1845, Joule đi tìm hiệu ứng của mình trong thiên nhiên.
 
 1. Sau khi rơi 100 m, nước ấm thêm bao nhiêu nếu không mất gì?
-2. Ông viết rằng một thác cao 817 foot sẽ "sinh ra một độ nhiệt" ("generate one degree of heat"), theo thang Fahrenheit [@joule1850, bản in lại, trang 204]. Đằng sau câu này là giá trị nào tính bằng J/(g K)? Một foot là 0,3048 m.
+2. Ông viết rằng một thác cao 817 foot sẽ "sinh ra một độ nhiệt" ("generate one degree of heat"), theo thang Fahrenheit [@joule1850, reprint page 204]. Đằng sau câu này là giá trị nào tính bằng J/(g K)? Một foot là 0,3048 m.
 3. Năm 1850, ông có 772 foot. Trong năm năm, con số ấy đã thay đổi bao nhiêu phần trăm?
 4. Vì sao gần như không thể đo được điều này ở một con thác thật? Hãy nêu hai khoản khác đi qua ranh giới của nước.
 :::

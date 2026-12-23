@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi lập kế hoạch cho bài thực hành này bằng chữ và bằng một chương trình nhỏ. Chưa ai làm nó cho cuốn sách, nên mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi lập kế hoạch cho bài thực hành này bằng chữ và bằng một chương trình nhỏ. Chưa ai làm nó cho cuốn sách, nên mọi số đo in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 
@@ -80,7 +80,7 @@ $$ \Delta T = \frac{Ngh}{c}. $$ {#eq:acc-sand}
 Độ ấm thêm của cát sau 100 và 200 lần lật, là số mô phỏng chứ không phải số đo. Đường thẳng là khi không mất gì. Các vạch xám cho thấy kết quả xê dịch bao xa khi chúng tôi thay đổi các phần mất trong chương trình.
 :::
 
-**Độ không đảm bảo.** Nhiệt kế có bước 0,1 °C, nên mỗi số đọc có thể sai 0,05 °C chỉ vì bước của màn hình. Khi ấy hiệu của hai số đọc có độ không đảm bảo khoảng 0,04 °C, nếu bạn coi mọi giá trị bên trong một bước đều có khả năng như nhau ($0{,}1/\sqrt{12}$ cho một số đọc, nhân với $\sqrt 2$). Chừng ấy bằng một phần mười hai của 0,5 °C. Chỗ cắm đầu đo trong cát gây sai số lớn hơn. Hãy đọc ba lần, ở ba chỗ, để biết sai số ấy lớn đến đâu.
+**Độ không đảm bảo.** Nhiệt kế có bước 0,1 °C, nên mỗi số đo có thể sai 0,05 °C chỉ vì bước của màn hình. Khi ấy hiệu của hai số đo có độ không đảm bảo khoảng 0,04 °C, nếu bạn coi mọi giá trị bên trong một bước đều có khả năng như nhau ($0{,}1/\sqrt{12}$ cho một số đo, nhân với $\sqrt 2$). Chừng ấy bằng một phần mười hai của 0,5 °C. Chỗ cắm đầu đo trong cát gây sai số lớn hơn. Hãy đọc ba lần, ở ba chỗ, để biết sai số ấy lớn đến đâu.
 
 **Dữ liệu của bạn loại trừ điều gì.**
 

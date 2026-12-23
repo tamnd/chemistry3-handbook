@@ -36,7 +36,7 @@ say:
     vi: "Pit-tông không chuyển động được nên không có công. Toàn bộ nhiệt ở lại trong khí."
   free:
     en: "The gas lifts the piston and pushes the air back. This costs 8.4 J more for each kelvin, and the energy of the gas grows as before."
-    vi: "Khí nâng pít-tông và đẩy không khí bên ngoài. Việc này tốn thêm 8,4 J cho mỗi kelvin, còn năng lượng của khí tăng như trước."
+    vi: "Khí nâng pit-tông và đẩy không khí bên ngoài. Việc này tốn thêm 8,4 J cho mỗi kelvin, còn năng lượng của khí tăng như trước."
 # By hand: 20.8 x 10 = 208 J with the piston locked; 29.2 x 10 = 292 J with the piston free; the difference of 84 J went out as work.
 checks:
   - in: {lid: 1, dt: 10}
