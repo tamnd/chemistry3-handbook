@@ -89,8 +89,8 @@ Sulfur and tellurium: 79.83 u, which is 1.1 percent over selenium. Phosphorus an
 :::
 
 ::: solution exr:men-mean-of-three
-$$ \frac{32.06 + 127.60}{2} = 79.83, \qquad \frac{79.83 - 78.97}{78.97} = 0.011 = 1.1\,\% $$
-$$ \frac{30.97 + 121.76}{2} = 76.37, \qquad \frac{76.37 - 74.92}{74.92} = 0.019 = 1.9\,\% $$
+$$ \frac{\qty{32.06}{} + \qty{127.60}{}}{2} = \qty{79.83}{}, \qquad \frac{\qty{79.83}{} - \qty{78.97}{}}{\qty{78.97}{}} = \qty{0.011}{} = \qty{1.1}{}\,\% $$
+$$ \frac{\qty{30.97}{} + \qty{121.76}{}}{2} = \qty{76.37}{}, \qquad \frac{\qty{76.37}{} - \qty{74.92}{}}{\qty{74.92}{}} = \qty{0.019}{} = \qty{1.9}{}\,\% $$
 Both means are a little too high. The step from the middle one to the heavy one is larger than the step from the light one to the middle one. For selenium the steps are 46.9 and 48.6.
 :::
 
@@ -150,7 +150,7 @@ One atom of R has about 27.0 u. It is aluminium.
 
 ::: solution exr:men-share-in-oxide
 One piece $\ce{R2O3}$ has three oxygen atoms, and they weigh $3 \times 16.00 = 48.00$ u. In the oxide the masses of R and of oxygen are as 52.9 to 47.1. This is true for 100 g, and also for one piece. So the two atoms of R weigh
-$$ \frac{52.9}{47.1} \times \qty{48.00}{u} = \qty{53.9}{u}, $$
+$$ \frac{\qty{52.9}{}}{\qty{47.1}{}} \times \qty{48.00}{u} = \qty{53.9}{u}, $$
 and one of them weighs half of it, 27.0 u. The table has aluminium with 26.98 u. Its column fits too, because aluminium makes $\ce{R2O3}$.
 :::
 
