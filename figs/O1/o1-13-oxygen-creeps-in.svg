@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure o1-13-oxygen-creeps-in from figs/O1/o1-13-oxygen-creeps-in.py, function creeps; fig:oxy-creeps -->
-<metadata id="m3-figure">{"name": "o1-13-oxygen-creeps-in", "source": "figs/O1/o1-13-oxygen-creeps-in.py", "function": "creeps", "labels": ["fig:oxy-creeps"], "sha256": "e97f66911fe8af1ddae8c911f76d91951a723b6f9bf707aee03b1739faaf4637", "kind": "structure", "alt": "On the left ethoxyethane with a marked hydrogen atom on the carbon atom beside the oxygen atom. An arrow with the words oxygen of the air and months. On the right the same molecule with the group OOH in the place of the marked hydrogen atom. The bond between the two oxygen atoms is marked as weak."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-oxygen-creeps-in", "source": "figs/O1/o1-13-oxygen-creeps-in.py", "function": "creeps", "labels": ["fig:oxy-creeps"], "sha256": "f8048be449205b7b2da6d644acf9014358c3cfe038d98b098de7f3ea9ad62fba", "kind": "structure", "alt": "On the left ethoxyethane with a marked hydrogen atom on the carbon atom beside the oxygen atom. An arrow with the words oxygen of the air and months. On the right the same molecule with the group OOH in the place of the marked hydrogen atom. The bond between the two oxygen atoms is marked as weak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
