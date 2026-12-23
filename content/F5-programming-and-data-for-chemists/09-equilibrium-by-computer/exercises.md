@@ -111,7 +111,7 @@ Five mistakes were made at the keyboard, each in another run of the well water.
 | --- | ------------------------------------------------------- |
 | 1 | $\ce{HPO4^{2-}}$ got the charge $-1$ |
 | 2 | $\lg K$ of $\ce{HCO3-}$ is 10.392 and not 10.329 |
-| 3 | $\ce{NH4+}$ was left out of the recipe |
+| 3 | the recipe got 0.02 mmol/L of $\ce{NH4+}$ and not 0.2 |
 | 4 | the row of $\ce{CaHPO4}$ is missing |
 | 5 | $\lg K$ of $\ce{CaCO3}$ is 32.24 and not 3.224 |
 
@@ -135,7 +135,7 @@ The six numbers of the label, as millimoles of charge in each litre. Invented.
 
 (a) Compute the plus charges and the minus charges in mmol/L.
 
-(b) People who judge an analysis of water often take the difference and divide it by the sum of both. How many percent is it here? A few percent are usual [@hem1985, page 164].
+(b) People who judge an analysis of water often take the difference and divide it by the sum of both. How many percent is it here? In a water with 250 to 1000 mg/L of dissolved ions, careful work stays within 1 or 2 percent [@hem1985, page 164]. What do you say to this label?
 
 (c) A friend says: "The gap is nitrate. The label forgot it." How many mg/L of $\ce{NO3-}$ would close the gap? One mole has 62.00 g.
 
@@ -193,7 +193,7 @@ Somebody reports pH 7.60 for the well water and says that it is sure within 0.05
 
 (b) The pH hangs on the difference of two constants. Suppose that each is known to 0.05. How sure is the difference, if the two errors have nothing to do with each other?
 
-(c) The program shook ten constants and found a scatter of 0.015. In the table the constants of carbonic acid are known to 0.01. Do the two numbers fit together?
+(c) The program shook ten constants and found a scatter of 0.015 in the pH. Shaken by themselves, the two constants of carbonic acid give 0.008, and the one of the pair $\ce{CaCO3}$ gives 0.013. Do the three numbers fit together? Which constant should somebody measure again?
 
 (d) The rule of Davies moved the pH by 0.017. Would you print 7.601, 7.60 or 7.6? Give a reason.
 :::

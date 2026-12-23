@@ -170,7 +170,7 @@ title: Solutions
 :::
 
 ::: solution exr:eqc-which-test-sees-it
-(a) Run 1 does not even start, because the row does not fit its stones. Run 3 is not neutral: 0.2 mmol/L of plus are missing in what was put in. In run 5 all the calcium sits in one weak pair, and the water of a well has become sour. Somebody who knows water stops there. Runs 2 and 4 look good in every way. They need a second table, or a bottle whose pH was measured.
+(a) Run 1 does not even start, because the row does not fit its stones. Run 3 is not neutral: 0.18 mmol/L of plus are missing in what was put in. In run 5 all the calcium sits in one weak pair, and the water of a well has become sour. Somebody who knows water stops there. Runs 2 and 4 look good in every way. They need a second table, or a bottle whose pH was measured.
 
 (b) The constant of $\ce{HCO3-}$ went up by $10.392 - 10.329 = 0.063$. Doubling it (0.30) moved the pH down by 0.23, which is three quarters. So expect $0.063 \times 0.75 = 0.047$. The program says $7.601 - 7.557 = 0.044$. A shift as small as this hurts nobody at first, and that is why such a slip can live in a table for years.
 
@@ -184,13 +184,13 @@ Divide each mass by the mass of one mole, and multiply by the size of the charge
 :::
 
 ::: answer exr:eqc-mineral-water
-(a) Plus 6.98, minus 6.51 mmol/L. (b) 3.5 percent. (c) 29 mg/L. (d) No.
+(a) Plus 6.98, minus 6.51 mmol/L. (b) 3.5 percent, more than careful work leaves. (c) 29 mg/L. (d) No.
 :::
 
 ::: solution exr:eqc-mineral-water
 (a) Plus: calcium $2 \times 100/40.08 = 4.99$, magnesium $2 \times 12/24.31 = 0.99$, sodium $23/22.99 = 1.00$, together 6.98. Minus: hydrogencarbonate $305/61.02 = 5.00$, sulfate $2 \times 48/96.06 = 1.00$, chloride $18/35.45 = 0.51$, together 6.51.
 
-(b) $(6.978 - 6.506)/(6.978 + 6.506) = 0.035$, so 3.5 percent. It is not alarming for a label with rounded numbers.
+(b) $(6.978 - 6.506)/(6.978 + 6.506) = 0.035$, so 3.5 percent. The six numbers add up to 506 mg/L, so 1 or 2 percent would be usual, and this is more. The rounding on the label does not explain it. Half a milligram on each number moves the two sums by 0.12 mmol/L at most, and the gap is 0.47. So there is a reason to ask.
 
 (c) The gap is 0.472 mmol/L, and $0.472 \times 62.00 = 29$ mg/L.
 
@@ -244,7 +244,7 @@ A shift of 0.05 in a logarithm is a factor of $10^{0.05}$. Two independent error
 :::
 
 ::: answer exr:eqc-how-sure-is-the-ph
-(a) 12 percent. (b) 0.07. (c) Yes. (d) 7.6. See the solution.
+(a) 12 percent. (b) 0.07. (c) Yes. The one of $\ce{CaCO3}$. (d) 7.6. See the solution.
 :::
 
 ::: solution exr:eqc-how-sure-is-the-ph
@@ -252,7 +252,7 @@ A shift of 0.05 in a logarithm is a factor of $10^{0.05}$. Two independent error
 
 (b) $\sqrt{0.05^2 + 0.05^2} = 0.07$.
 
-(c) $\sqrt{0.01^2 + 0.01^2} = 0.014$, and 0.015 came out. The constants of carbonic acid explain nearly all of the scatter, as @sec:eqc-predict-answer said they would.
+(c) $\sqrt{0.008^2 + 0.013^2} = 0.015$. It fits, and the other constants add hardly anything. The two constants of carbonic acid hold the pH, but they are known to 0.01. The pair $\ce{CaCO3}$ holds only a small part of the calcium, but its constant is known to 0.14. A better measurement of this one would help the pH most.
 
 (d) The scatter is 0.015 and the salt moves the pH by 0.017. The third decimal is therefore worth nothing. With the correction for salt you may print 7.58, and say that it is sure to about 0.02 if the recipe is right. Without it 7.6 is the honest number. In a real well the recipe is less sure than the constants.
 :::

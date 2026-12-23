@@ -59,13 +59,15 @@ If the constants are not exact, how sure is our pH? You could follow each uncert
 A hundred answers for the well water. In each one all ten constants were moved by chance. The pH stays within a few hundredths, and the share of the calcium moves by a third of its value. Computed.
 :::
 
-The pH is $7.60$, and the hundred answers scatter by 0.015. The calcium with a partner is 7.8 percent, and they scatter by 0.7. The pH holds because the constants of carbonic acid are known to 0.01. The pairs are known less well. For four of the ten constants the report has no uncertainty, and there we took a guess of our own. The notes at the end of the chapter have the list.
+The pH is $7.60$, and the hundred answers scatter by 0.015. The calcium with a partner is 7.8 percent, and they scatter by 0.7. Which constant does the most to the pH? Shake them one at a time. The two of $\ce{CO2}$ and $\ce{HCO3-}$ hold the pH, but they are known to 0.01, and together they give a scatter of only 0.008. The one of the pair $\ce{CaCO3}$ is known to 0.14, and by itself it gives 0.013. So a constant that matters little can do more harm than one that matters much, if nobody knows it well.
+
+For four of the ten constants the report has no uncertainty, and there we took a guess of our own. The notes at the end of the chapter have the list.
 
 But be careful. This tells you what the uncertainty of the *numbers in the list* does. It tells you nothing about what is not in the list.
 
 ## What the list does not have {#sec:eqc-missing}
 
-Take $\ce{CaHPO4}$ out of the list and solve again. The program runs, all totals fit, the charge is zero, and the pH is the same. Only the $\ce{HPO4^{2-}}$ is now 0.072 mmol/L instead of 0.041. Nearly twice as much, and no test has noticed.
+Take $\ce{CaHPO4}$ out of the list and solve again. The program runs, all totals fit, the charge is zero, and the pH moves by only 0.02. But the $\ce{HPO4^{2-}}$ is now 0.072 mmol/L instead of 0.041. Nearly twice as much, and no test has noticed.
 
 ::: figure fig:eqc-missing {fig=f5-09-missing-species width=1}
 The phosphate of the well water with the full list and with a list that lacks one pair. All tests pass in both. Computed.
