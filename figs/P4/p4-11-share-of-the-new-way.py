@@ -23,6 +23,6 @@ def share(c):
     xs = (2e-6, MID, 2e-3)
     dots(c, f, [math.log10(x) for x in xs], [w(x) for x in xs], "ink", 2.2)
     for x, words, pos, gap in zip(xs, ("1 percent", "half", "91 percent"), ("above", "right", "right"), (6, 6, 9), strict=True):
-        c.text(f(math.log10(x), w(x)), words, pos=pos, gap=gap)
+        c.text(f(math.log10(x) + (0.16 if pos == "above" else 0), w(x)), words, pos=pos, gap=gap)
     c.label(f(-3.698, 0.1), "k_0/k_\\mathrm{c}", pos="right", gap=4, color="muted")
     c.helper(f(-3.699, 0), f(-3.699, 0.5))

@@ -20,7 +20,7 @@ assert max(abs(law(35.0, 35)(np.array(S)) / FIRST - 1)) < 0.07 and max(abs(law(3
 def two(c):
     page(c, FULL, 2.75)
     f = frame(c, (0, 70), (0, 25), (1.2, 1.05, 4.9, 5.7))
-    f.axes("[\\mathrm{S}]_0", "[\\mathrm{P}]/t", "µmol/L", "µmol/(L min)", xticks=(0, 20, 40, 60), yticks=(0, 10, 20), over=0.25)
+    f.axes("[\\mathrm{S}]_0", "[\\mathrm{P}]/t", "µmol/L", "µmol/(L\\,min)", xticks=(0, 20, 40, 60), yticks=(0, 10, 20), over=0.25)
     for ys, v, k, colour, words, y in ((FIRST, 35.0, 35, FORWARD, "6 s", 21.6), (LAST, 39.1, 55, BACK, "60 s", 13.2)):
         f.curve(law(v, k), 0, 70, color=colour)
         dots(c, f, S, ys, colour, 1.9)
