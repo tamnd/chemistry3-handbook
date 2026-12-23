@@ -41,9 +41,9 @@ Do your own work first.
 
 - **The top** lies at 4.0 °C. A careful drawing gives something between 3.8 and 4.2.
 - **The pairs.** 3 and 5 °C have nearly the same density, and so have 2 and 6 °C, and 1 and 7 °C. The middle is 4 °C each time. Near its top the curve is the same on both sides, as each smooth hill is.
-- **The two sides.** At 1 °C 0.10 kg/m³ is missing, and at 20 °C 1.80, eighteen times as much. Warm water is much lighter than cold water, and so it lies on top in summer.
+- **The two sides.** At 1 °C 0.10 kg/m³ is missing, and at 20 °C 1.79, eighteen times as much. Warm water is much lighter than cold water, and so it lies on top in summer.
 - **The cube** is $1000 \times 0.0731 = 73$ kg lighter. That is one person on 1000 tonnes of water.
 
-So small a difference decides what a lake does in winter. There is nothing else in the calm water that could decide it. And the ice needs no fine balance: with 917 kg/m³ it is 83 kg/m³ lighter than the water, more than eight hundred times as much as the difference between 1 and 4 °C.
+So small a difference decides what a lake does in winter. There is nothing else in the calm water that could decide it. And the ice needs no fine balance: with 917 kg/m³ it is 83 kg/m³ lighter than the water, more than a thousand times as much as the difference between 1 and 4 °C.
 
 What would you see with salt water? Water of the sea has no top at 4 °C any more. It gets denser until it freezes, a little below 0 °C [@noaaoceanfreeze2026]. This is a reason why the cold water of the poles sinks to the ground of the deep sea.

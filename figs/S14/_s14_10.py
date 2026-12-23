@@ -160,6 +160,35 @@ def draw(c, name, at, turn=0.0, mirror=False, bond=0.95, **kw):
     return flat(c, at, *turned(name, turn, mirror), bond=bond, **kw)
 
 
+def five_pairs(c, lines=False):
+    """The five pairs of the problem, 13.46 cm by 8.4 cm. lines=True draws the dotted lines, or a cross where there is none."""
+    b, top = 0.7, 270 - 217.65                     # a molecule of water with one H straight down
+    for k, letter in enumerate("ABCDE"):
+        x0, y0 = (0.15 + 4.42 * k, 4.25) if k < 3 else (2.36 + 4.42 * (k - 3), 0.1)
+        c.rounded_rect(x0, y0, x0 + 4.3, y0 + 4.0, 0.12, color="muted", width=0.8)
+        c.text((x0 + 0.35, y0 + 3.65), letter)
+        x, low, high = x0 + 2.15, y0 + 0.95, y0 + 3.0
+        if letter == "E":
+            p = draw(c, "fluoride", (x0 + 0.75, y0 + 1.95), bond=b)
+            q = draw(c, "fluoride", (x0 + 2.95, y0 + 1.95), bond=b)
+            a, z, words = p[1], q[0] - (0.35, 0), ("HF", "HF")
+        elif letter == "B":
+            p, q = draw(c, "ether", (x, low), bond=b), draw(c, "ether", (x, high), bond=b)
+            a = z = None
+        else:
+            q = draw(c, {"A": "ammonia", "C": "ether", "D": "methane"}[letter], (x, low), bond=b)
+            p = draw(c, "water", (x, high), turn=top, bond=b)
+            i = min((1, 2), key=lambda j: p[j][1])
+            a, z = p[i], None if letter == "D" else np.array(q[1 if letter == "C" else 0]) + (0, 0.36)
+        if not lines:
+            continue
+        if a is not None and z is not None:
+            u = (z - a) / np.linalg.norm(z - a)
+            dots(c, a + 0.24 * u, z, r=0.055, gap=0.16)
+        else:
+            c.text((x + (0 if letter == "B" else 1.1), (low + high) / 2), "no line", size="footnotesize", color=BAD)
+
+
 # ------------------------------------------------------------------------------------------ five molecules in space
 UP = [np.array(p, float) / math.sqrt(3) for p in ((1, 1, 1), (-1, 1, -1), (-1, -1, 1), (1, -1, -1))]
 
@@ -232,5 +261,5 @@ def rows(path, names):
 
 
 __all__ = ["A", "BAD", "BOIL", "C", "COLD", "FAMILY", "FLAT", "FORMULA", "GAP", "GOOD", "HALF", "HOT", "ICE", "ICE_FILL", "LINE", "LONE", "MARK", "OIL", "RHO_0",
-           "RHO_ICE", "RHO_SEA", "SHARED", "TINT", "WATER_FILL", "WAX", "WET", "WOOD", "block", "celsius", "cross", "deg", "dots", "draw", "drop", "five", "glass", "in_space", "line",
+           "RHO_ICE", "RHO_SEA", "SHARED", "TINT", "WATER_FILL", "WAX", "WET", "WOOD", "block", "celsius", "cross", "deg", "dots", "draw", "drop", "five", "five_pairs", "glass", "in_space", "line",
            "net", "pairs", "rounded", "rows", "step", "turned", "water"]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s14-10-why-water-wins from figs/S14/s14-10-why-water-wins.py, function wins; fig:ice-why-water-wins -->
-<metadata id="m3-figure">{"name": "s14-10-why-water-wins", "source": "figs/S14/s14-10-why-water-wins.py", "function": "wins", "labels": ["fig:ice-why-water-wins"], "sha256": "8e52ce534e7bf786e4d15b2945e5a1b85e394c86d4bccfedf7f4ded2d7a23635", "kind": "drawing", "alt": "A table with three rows. HF: one H to give, three lone pairs to take, 100 lines for 100 molecules. NH3: three and one, 100 lines. H2O: two and two, 200 lines."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-why-water-wins", "source": "figs/S14/s14-10-why-water-wins.py", "function": "wins", "labels": ["fig:ice-why-water-wins"], "sha256": "2fc27ccbcf50b6bb9133297b630a8600ebdfd7b5c35bd1ace454e5fd6da97dcf", "kind": "drawing", "alt": "A table with three rows. HF: one H to give, three lone pairs to take, 100 lines for 100 molecules. NH3: three and one, 100 lines. H2O: two and two, 200 lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

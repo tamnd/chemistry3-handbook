@@ -1,7 +1,9 @@
 """S14, Chapter 10, fig:ice-givers-and-takers. Four molecules with the places that can give an H and those that can take one."""
 
-from _s14 import LONE, MARK, page
-from _s14_10 import draw, step, turned
+import numpy as np
+from _s14 import LONE, MARK, page, pair
+from _s14_06 import flat
+from _s14_10 import step, turned
 
 from chb.figlib import FULL, figure
 
@@ -16,13 +18,16 @@ def four(c):
     for name, formula, turn, gives, x in FOUR:
         atoms, bonds, lone = turned(name, turn)
         y = 3.2 if name != "water" else 3.4
-        at = draw(c, name, (x - (0.45 if name == "fluoride" else 0), y))
+        lone = [(i, {55: 40, 125: 140, -18: -20, -90: -110}.get(a, a)) for i, a in lone]
+        at = flat(c, (x - (0.45 if name == "fluoride" else 0), y), atoms, bonds, bond=1.05)
         for i in gives:
             j = next(a if b == i else b for a, b, _ in bonds if i in (a, b))
-            d = (at[i] - at[j]) / 0.95
+            d = (at[i] - at[j]) / 1.05
             c.circle(at[i] + 0.4 * d, 0.1, fill=MARK, color=MARK, width=0.4)
         for i, a in lone:
-            c.circle(step(at[i], a, 0.29), 0.2, color=LONE, width=1.4)
+            p = np.array(step(at[i], a, 0.44))
+            pair(c, p, a, LONE)
+            c.circle(p, 0.2, color=LONE, width=1.4)
         c.text((x, 1.35), formula)
         c.text((x, 0.85), f"gives {len(gives)}", size="small", color=MARK)
         c.text((x, 0.42), f"takes {len(lone)}", size="small", color=LONE)

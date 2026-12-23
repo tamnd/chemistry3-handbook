@@ -1,0 +1,44 @@
+# S14, chapter 10. Set the boiling point of water yourself, from the line of its family, and then ask for the measured one. The still
+# picture is figs/S14/s14-10-foretell-water.py. The boiling points are those of data/P1/rossini-1952.
+uses: space
+inputs:
+  - key: guess
+    label: {en: "Your point for water (°C)", vi: "Điểm sôi của nước theo bạn (°C)"}
+    min: -150
+    max: 120
+    step: 5
+    start: 0
+  - key: show
+    label: {en: "Measured point: 0 hidden, 1 shown", vi: "Điểm đo được: 0 ẩn, 1 hiện"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: off
+    label: {en: "Your point above the line", vi: "Điểm của bạn cao hơn đường thẳng"}
+    unit: "degrees"
+    digits: 0
+say:
+  high:
+    en: "Your point lies above the line of the family. Lower it until it is on the dashed line."
+    vi: "Điểm của bạn nằm trên đường thẳng của họ. Hãy hạ nó xuống cho đến khi chạm đường nét đứt."
+  low:
+    en: "Your point lies below the line of the family. Raise it until it is on the dashed line."
+    vi: "Điểm của bạn nằm dưới đường thẳng của họ. Hãy nâng nó lên cho đến khi chạm đường nét đứt."
+  near:
+    en: "A sensible forecast: your point is on the line. Now ask for the measured point."
+    vi: "Một dự đoán hợp lý: điểm của bạn nằm trên đường thẳng. Bây giờ hãy xem điểm đo được."
+  shown:
+    en: "Water boils at 100 °C, 193 degrees above the line. The line of the family does not know about the dotted line."
+    vi: "Nước sôi ở 100 °C, cao hơn đường thẳng 193 độ. Đường thẳng của họ không biết gì về liên kết hydrogen."
+# From a second program (numpy, a straight line through the three points).
+checks:
+  - in: {guess: 0, show: 0}
+    out: {off: 92.68666666666658, say: high}
+  - in: {guess: -95, show: 0}
+    out: {off: -2.313333333333418, say: near}
+  - in: {guess: -150, show: 0}
+    out: {off: -57.31333333333342, say: low}
+  - in: {guess: -95, show: 1}
+    out: {off: -2.313333333333418, gap: 192.68666666666658, say: shown}

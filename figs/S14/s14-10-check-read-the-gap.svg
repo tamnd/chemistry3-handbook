@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="194.47pt" viewBox="0 0 297.74 194.47">
 <!-- figure s14-10-check-read-the-gap from figs/S14/s14-10-check-read-the-gap.py, function gap; fig:ice-check-read-the-gap -->
-<metadata id="m3-figure">{"name": "s14-10-check-read-the-gap", "source": "figs/S14/s14-10-check-read-the-gap.py", "function": "gap", "labels": ["fig:ice-check-read-the-gap"], "sha256": "eb972710c25e63b9c2f7fc82181ead4b27db3cbf4d60a81a0a4d4144ca48091b", "kind": "graph", "alt": "A graph with three points: SiH4 at -111 °C in row 3, GeH4 at -88 in row 4, SnH4 at -52 in row 5. In row 2 stands a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-check-read-the-gap", "source": "figs/S14/s14-10-check-read-the-gap.py", "function": "gap", "labels": ["fig:ice-check-read-the-gap"], "sha256": "52ee6097a5efd3411c22c97e22ed284eb74e93633e066ad481e879cb958d99e3", "kind": "graph", "alt": "A graph with three points: SiH4 at -111 °C in row 3, GeH4 at -88 in row 4, SnH4 at -52 in row 5. In row 2 stands a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

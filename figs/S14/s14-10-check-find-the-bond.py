@@ -26,7 +26,7 @@ def find(c):
     # the upper water: one H above the O of ethanol
     up = flat(c, (5.35, 6.35), [("O", 0, 0), ("H", 0.62, -0.79), ("H", -1.0, 0.1)], [(0, 1, 1), (0, 2, 1)], [(0, 95), (0, -110)], bond=k)
     # the lower water: its O waits for the H of ethanol, and one H turns to an H on carbon
-    low = flat(c, (8.55, 1.15), [("O", 0, 0), ("H", 1.0, 0.1), ("H", -1.0, 0.05)], [(0, 1, 1), (0, 2, 1)], [(0, 130), (0, -90)], bond=k)
+    low = flat(c, (8.9, 1.15), [("O", 0, 0), ("H", 1.0, 0.1), ("H", -1.0, 0.05)], [(0, 1, 1), (0, 2, 1)], [(0, 130), (0, -90)], bond=k)
 
     def link(p, q, letter, a=0.24, b=0.24, side=0.42):
         p, q = np.asarray(p, float), np.asarray(q, float)

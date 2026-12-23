@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.59pt" height="165.39pt" viewBox="0 0 366.59 165.39">
 <!-- figure s14-10-prices-of-two-lines from figs/S14/s14-10-prices-of-two-lines.py, function prices; fig:ice-prices-of-two-lines -->
-<metadata id="m3-figure">{"name": "s14-10-prices-of-two-lines", "source": "figs/S14/s14-10-prices-of-two-lines.py", "function": "prices", "labels": ["fig:ice-prices-of-two-lines"], "sha256": "127dcc14984f013bcaa1cfecb3eff1a009493823e5f668bd50f4a66a78ca807b", "kind": "graph", "alt": "Four bars in electronvolts. The covalent bond between O and H 4.80, a long bar. The hydrogen bond in ice 0.26, a short one. The typical push at room temperature 0.025 and the pull between two argon atoms 0.012, both as thin as a line."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-prices-of-two-lines", "source": "figs/S14/s14-10-prices-of-two-lines.py", "function": "prices", "labels": ["fig:ice-prices-of-two-lines"], "sha256": "54e3f8c4ce9304dfcd2597342dc261c08aa907c94ee04d4db9ea746ce96b884e", "kind": "graph", "alt": "Four bars in electronvolts. The covalent bond between O and H 4.80, a long bar. The hydrogen bond in ice 0.26, a short one. The typical push at room temperature 0.025 and the pull between two argon atoms 0.012, both as thin as a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -187,6 +187,7 @@
 <use xlink:href="#glyph-0-21" x="117.526" y="30.181"/>
 <use xlink:href="#glyph-0-22" x="120.546" y="30.181"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 331.94 22.86 L 316.52 22.86 C 315.97 22.86 315.52 23.31 315.52 23.86 L 315.52 30.39 C 315.52 30.93 315.97 31.38 316.52 31.38 L 331.94 31.38 C 332.48 31.38 332.93 30.93 332.93 30.39 L 332.93 23.86 C 332.93 23.31 332.48 22.86 331.94 22.86 Z M 331.94 22.86 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="317.014" y="29.802"/>
 <use xlink:href="#glyph-0-23" x="321.168" y="29.802"/>
@@ -224,6 +225,7 @@
 <use xlink:href="#glyph-0-9" x="119.251" y="58.605"/>
 <use xlink:href="#glyph-0-10" x="123.074" y="58.605"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 164.52 52.29 L 149.09 52.29 C 148.55 52.29 148.1 52.73 148.1 53.28 L 148.1 59.82 C 148.1 60.38 148.55 60.82 149.09 60.82 L 164.52 60.82 C 165.06 60.82 165.51 60.38 165.51 59.82 L 165.51 53.28 C 165.51 52.73 165.06 52.29 164.52 52.29 Z M 164.52 52.29 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="149.592" y="59.231"/>
 <use xlink:href="#glyph-0-23" x="153.746" y="59.231"/>
@@ -254,6 +256,7 @@
 <use xlink:href="#glyph-0-32" x="118.911" y="88.052"/>
 <use xlink:href="#glyph-0-33" x="121.296" y="88.052"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 159.8 81.71 L 140.23 81.71 C 139.68 81.71 139.23 82.16 139.23 82.7 L 139.23 89.25 C 139.23 89.8 139.68 90.25 140.23 90.25 L 159.8 90.25 C 160.35 90.25 160.79 89.8 160.79 89.25 L 160.79 82.7 C 160.79 82.16 160.35 81.71 159.8 81.71 Z M 159.8 81.71 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="140.723" y="88.659"/>
 <use xlink:href="#glyph-0-23" x="144.877" y="88.659"/>
@@ -286,6 +289,7 @@
 <use xlink:href="#glyph-0-13" x="117.723" y="117.463"/>
 <use xlink:href="#glyph-0-11" x="122.225" y="117.463"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 159.35 111.15 L 139.77 111.15 C 139.23 111.15 138.78 111.59 138.78 112.14 L 138.78 118.67 C 138.78 119.22 139.23 119.67 139.77 119.67 L 159.35 119.67 C 159.9 119.67 160.34 119.22 160.34 118.67 L 160.34 112.14 C 160.34 111.59 159.9 111.15 159.35 111.15 Z M 159.35 111.15 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="140.271" y="118.088"/>
 <use xlink:href="#glyph-0-23" x="144.425" y="118.088"/>

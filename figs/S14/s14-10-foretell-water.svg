@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure s14-10-foretell-water from figs/S14/s14-10-foretell-water.py, function foretell; fig:ice-foretell-water -->
-<metadata id="m3-figure">{"name": "s14-10-foretell-water", "source": "figs/S14/s14-10-foretell-water.py", "function": "foretell", "labels": ["fig:ice-foretell-water"], "sha256": "6246d2542723b392059002d8d227ef562727507992fed65990cb380793288706", "kind": "graph", "alt": "A graph with three points on a line: H2S at -60, H2Se at -41 and H2Te at -2 °C, in rows 3, 4 and 5. The line goes on as dashes to row 2 and ends in a ring at -93 °C."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-foretell-water", "source": "figs/S14/s14-10-foretell-water.py", "function": "foretell", "labels": ["fig:ice-foretell-water"], "sha256": "38acbeb329d28b8be9e38e0f48845bfe0da869c6cbe1541f20dfbf757bf32251", "kind": "graph", "alt": "A graph with three points on a line: H2S at -60, H2Se at -41 and H2Te at -2 °C, in rows 3, 4 and 5. The line goes on as dashes to row 2 and ends in a ring at -93 °C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

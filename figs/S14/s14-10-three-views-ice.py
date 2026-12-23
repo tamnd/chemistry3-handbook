@@ -21,7 +21,7 @@ def views(see, do, symbols):
     # one flat layer of the net, along the channels: two heights that are 0.9 angstrom apart, drawn as one
     o, _ = net(4, 4, 1)
     flat = {(round(float(x), 2), round(float(y), 2)) for x, y, _ in o}
-    k, (x0, y0) = 0.8, (0.35, -0.55)
+    k, (x0, y0) = 0.8, (0.6, 0.45)
     at = [p for p in ((5 + k * (x - 3.6 + x0), 4.7 + k * (y - 5.85 + y0)) for x, y in sorted(flat)) if 0.6 < p[0] < 9.4 and 0.6 < p[1] < 8.8]
     near = k * 2.602
     for i, p in enumerate(at):

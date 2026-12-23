@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s14-10-two-lines-from-one-h from figs/S14/s14-10-two-lines-from-one-h.py, function lines; fig:ice-two-lines-from-one-h -->
-<metadata id="m3-figure">{"name": "s14-10-two-lines-from-one-h", "source": "figs/S14/s14-10-two-lines-from-one-h.py", "function": "lines", "labels": ["fig:ice-two-lines-from-one-h"], "sha256": "2d41a6b17df9059ed44986e17b8336bfd74f00239291b91cfca777f586bbe21c", "kind": "drawing", "alt": "Two oxygen atoms with a hydrogen atom on the line between them. A thick line of 96 pm joins the left oxygen and the hydrogen. A dotted line of 180 pm goes on from the hydrogen to the right oxygen. The whole distance is 276 pm."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-two-lines-from-one-h", "source": "figs/S14/s14-10-two-lines-from-one-h.py", "function": "lines", "labels": ["fig:ice-two-lines-from-one-h"], "sha256": "f643f9d237bf3e1ce09fad382a0544cf2a1916c9da42c41a03b8f4d3a75f5180", "kind": "drawing", "alt": "Two oxygen atoms with a hydrogen atom on the line between them. A thick line of 96 pm joins the left oxygen and the hydrogen. A dotted line of 180 pm goes on from the hydrogen to the right oxygen. The whole distance is 276 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

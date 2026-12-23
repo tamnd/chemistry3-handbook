@@ -2,7 +2,7 @@
 
 import math
 
-from _s14 import MINUS, PULL, PUSH, page
+from _s14 import PULL, PUSH, page
 from _s14_09 import cloud, sign
 from _s14_10 import drop
 
@@ -10,10 +10,9 @@ from chb.figlib import FILL, FULL, figure, tint
 
 
 def neighbour(c, x, y):
-    """An oxygen atom of the next molecule with its lone pair toward the left. Gives the x of the end of the pair."""
+    """An oxygen atom of the next molecule with its lone pair toward the left."""
     cloud(c, (x, y), r=0.72, signs=False)
     drop(c, (x - 0.35, y), 180, long=1.0, wide=0.3)
-    return x - 1.35
 
 
 @figure("s14-10-why-hydrogen", size=(FULL, 2.55), kind="drawing",
@@ -29,15 +28,13 @@ def why(c):
     cloud(c, (1.95, y), r=1.3, signs=False)
     for a, r in ((68, 1.0), (40, 1.05), (14, 0.98), (-14, 1.06), (-42, 1.0), (-70, 1.03)):
         sign(c, (1.95 + r * math.cos(math.radians(a)), y + r * math.sin(math.radians(a))), "-", r=0.13)
-    end = neighbour(c, 5.65, y)
+    neighbour(c, 5.65, y)
     c.arrow((3.72, y + 1.0), (3.15, y + 1.0), color=PUSH, width=1.6)
     c.arrow((3.95, y + 1.0), (4.52, y + 1.0), color=PUSH, width=1.6)
     c.text((1.95, 1.75), "C", size="small")
     c.text((5.65, 1.75), "neighbour", size="small")
     c.text((3.4, 1.0), "many electrons at the edge:", size="small")
     c.text((3.4, 0.55), "the neighbour stays away", size="small")
-    c.segment((3.27, y - 1.0), (3.27, y - 0.5), color="muted", width=0.7)
-    c.segment((end, y - 1.0), (end, y - 0.5), color="muted", width=0.7)
     # oxygen and its hydrogen
     c.circle((9.72, y), 0.44, fill=tint("#475569", 0.88), color="#475569", width=0.6, layer=FILL)
     cloud(c, (8.45, y), r=1.2, signs=False)
@@ -54,4 +51,3 @@ def why(c):
     c.text((10.1, 0.55), "comes close", size="small")
     c.text((10.75, 5.3), "lone pair", size="small", color="#B45309")
     c.segment((10.75, 5.1), (10.68, y + 0.3), color="#B45309", width=0.7)
-    assert MINUS != PULL or True

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s14-10-in-line from figs/S14/s14-10-in-line.py, function bends; fig:ice-in-line -->
-<metadata id="m3-figure">{"name": "s14-10-in-line", "source": "figs/S14/s14-10-in-line.py", "function": "bends", "labels": ["fig:ice-in-line"], "sha256": "df0c462539f55815c9372aa6fb88dd7ff87e97876a1d4b1526f130f09299f12b", "kind": "drawing", "alt": "Two pictures of two molecules of water. On the left O, H and O stand in one line. On the right the line has a bend at the H, the two O are nearer to each other, and two arrows push them apart."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-in-line", "source": "figs/S14/s14-10-in-line.py", "function": "bends", "labels": ["fig:ice-in-line"], "sha256": "e7fd94e6d78dbc749319a8863b2b2e71ef85bedefc6965438ef7082637d12723", "kind": "drawing", "alt": "Two pictures of two molecules of water. On the left O, H and O stand in one line. On the right the line has a bend at the H, the two O are nearer to each other, and two arrows push them apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

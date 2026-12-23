@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure s14-10-why-hydrogen from figs/S14/s14-10-why-hydrogen.py, function why; fig:ice-why-hydrogen -->
-<metadata id="m3-figure">{"name": "s14-10-why-hydrogen", "source": "figs/S14/s14-10-why-hydrogen.py", "function": "why", "labels": ["fig:ice-why-hydrogen"], "sha256": "9cb9dfe90c4df6592d6ca381612b04b0a7e741ba6f5028167e7943ae169e5b70", "kind": "drawing", "alt": "Two pictures. On the left a carbon atom with a thick cloud full of electrons; the lone pair of a neighbour stops at a distance, and two arrows push apart. On the right an oxygen atom with a thick cloud and a hydrogen nucleus at its edge, with almost no cloud; the lone pair of a neighbour comes close, and two arrows pull."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-why-hydrogen", "source": "figs/S14/s14-10-why-hydrogen.py", "function": "why", "labels": ["fig:ice-why-hydrogen"], "sha256": "ca55fb7ab4953e1785cd3927e76301634465dfd0933f4c5121d969e4afb0b537", "kind": "drawing", "alt": "Two pictures. On the left a carbon atom with a thick cloud full of electrons; the lone pair of a neighbour stops at a distance, and two arrows push apart. On the right an oxygen atom with a thick cloud and a hydrogen nucleus at its edge, with almost no cloud; the lone pair of a neighbour comes close, and two arrows pull."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -142,8 +142,6 @@
 <path fill="#b3471b" stroke-width="1.049" stroke="#b3471b" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(-0.995, 0, 0, 0.995, 94.214, 54.32)"/>
 <path fill="none" stroke-width="1.594" stroke="#b3471b" stroke-miterlimit="10" d="M 115.68 -52.04 L 127.32 -52.04 " transform="matrix(0.995, 0, 0, -0.995, -5.57, 2.543)"/>
 <path fill="#b3471b" stroke-width="1.049" stroke="#b3471b" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0.995, 0, 0, -0.995, 118.647, 54.32)"/>
-<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 97.32 -106.07 L 97.32 -92.58 " transform="matrix(0.995, 0, 0, -0.995, -5.57, 2.543)"/>
-<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 125.12 -106.07 L 125.12 -92.58 " transform="matrix(0.995, 0, 0, -0.995, -5.57, 2.543)"/>
 <path fill="none" stroke-width="0.598" stroke="#475569" stroke-miterlimit="10" d="M 269.66 -79.06 C 269.66 -61.15 255.14 -46.63 237.23 -46.63 C 219.33 -46.63 204.81 -61.15 204.81 -79.06 C 204.81 -96.97 219.33 -111.49 237.23 -111.49 C 255.14 -111.49 269.66 -96.97 269.66 -79.06 Z M 269.66 -79.06 " transform="matrix(0.995, 0, 0, -0.995, -5.57, 2.543)"/>
 <path fill="#be123c" stroke-width="0.299" stroke="#be123c" stroke-miterlimit="10" d="M 239.13 -79.06 C 239.13 -78.01 238.28 -77.16 237.23 -77.16 C 236.19 -77.16 235.33 -78.01 235.33 -79.06 C 235.33 -80.11 236.19 -80.96 237.23 -80.96 C 238.28 -80.96 239.13 -80.11 239.13 -79.06 Z M 239.13 -79.06 " transform="matrix(0.995, 0, 0, -0.995, -5.57, 2.543)"/>
 <path fill="#ffffff" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 275.84 -79.06 C 275.84 -76.68 273.92 -74.75 271.54 -74.75 C 269.15 -74.75 267.22 -76.68 267.22 -79.06 C 267.22 -81.44 269.15 -83.37 271.54 -83.37 C 273.92 -83.37 275.84 -81.44 275.84 -79.06 Z M 275.84 -79.06 " transform="matrix(0.995, 0, 0, -0.995, -5.57, 2.543)"/>

@@ -26,4 +26,4 @@ def prices(c):
         y = 5.05 - 1.1 * j
         c.text((x0 - 0.2, y), words, pos="left", gap=0, size="small")
         c.polygon([(x0, y - 0.3), (x0 + k * value, y - 0.3), (x0 + k * value, y + 0.3), (x0, y + 0.3)], fill=tint(colour, 0.4), color=colour, width=0.8)
-        c.text((x0 + k * value + 0.15, y), show, pos="right", gap=0)
+        c.text((x0 + k * value + 0.15, y), show, pos="right", gap=0, halo=True)

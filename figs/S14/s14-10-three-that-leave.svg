@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s14-10-three-that-leave from figs/S14/s14-10-three-that-leave.py, function leave; fig:ice-three-that-leave -->
-<metadata id="m3-figure">{"name": "s14-10-three-that-leave", "source": "figs/S14/s14-10-three-that-leave.py", "function": "leave", "labels": ["fig:ice-three-that-leave"], "sha256": "061ee6bfb85d252294246c3bfc4b8b0e150d467d851d7bb0fa995787b119053c", "kind": "graph", "alt": "Four bars from a zero line, the line of the family. Methane 18 degrees below it, ammonia 93 degrees above, water 193 above, hydrogen fluoride 132 above."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-three-that-leave", "source": "figs/S14/s14-10-three-that-leave.py", "function": "leave", "labels": ["fig:ice-three-that-leave"], "sha256": "a8f5efe43be40047d8ece237fd33687569ce0d393797827729ae628dee89a6ef", "kind": "graph", "alt": "Four bars from a zero line, the line of the family. Methane 18 degrees below it, ammonia 93 degrees above, water 193 above, hydrogen fluoride 132 above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

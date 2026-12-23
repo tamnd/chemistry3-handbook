@@ -1,11 +1,11 @@
 """S14, Chapter 10, fig:ice-misconception-oh. The label hydrogen bond in a wrong place and in the right one."""
 
 from _s14 import MARK, page
+from _s14_06 import tick
 from _s14_10 import cross, dots, water
 
 from chb.figlib import FULL, figure
 from chb.figlib import chem as ch
-from _s14_06 import tick
 
 
 @figure("s14-10-misconception-oh", size=(FULL, 2.1), kind="drawing",
