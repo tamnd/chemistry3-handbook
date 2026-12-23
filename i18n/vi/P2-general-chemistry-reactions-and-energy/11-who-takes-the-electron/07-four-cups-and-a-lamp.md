@@ -65,9 +65,9 @@ Những thứ cho bài thực hành. Phía dưới là dãy bốn cốc với ch
 7. Vặn đồng hồ về vôn một chiều, thang 20 V, hoặc 2 V nếu có. Dây đen kẹp vào một lá kẽm, dây đỏ kẹp vào một lá đồng.
 8. Đặt cặp này vào cốc 1, cách nhau khoảng 3 cm. Hai lá không chạm nhau. Đợi ba phút rồi ghi số vôn.
 9. Tráng hai lá bằng nước. Làm như vậy với các cốc 2, 3 và 4, theo thứ tự này, lúc nào cũng dùng cặp ấy. Bạn đi từ loãng đến mạnh, để một giọt acid còn dính trên lá kim loại không gây hại gì.
-10. Trở lại cốc 1 một lần nữa. Số đọc thứ hai cho biết hai lá kim loại đã thay đổi bao nhiêu.
+10. Trở lại cốc 1 một lần nữa. Số đo thứ hai cho biết hai lá kim loại đã thay đổi bao nhiêu.
 
-| Cốc | Chất lỏng, cốc nào cũng có muối | pH | Số đọc, V |
+| Cốc | Chất lỏng, cốc nào cũng có muối | pH | Số đo, V |
 | --- | --- | --- | --- |
 | 1 | nước | | |
 | 2 | giấm, loãng hơn 100 lần | | |

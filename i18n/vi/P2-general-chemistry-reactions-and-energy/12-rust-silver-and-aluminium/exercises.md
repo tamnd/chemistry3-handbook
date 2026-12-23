@@ -69,7 +69,7 @@ Tính $F$ từ mỗi lần đo, với 107,8682 g/mol cho bạc. Rồi tìm trung
 :::
 
 ::: exercise exr:cor-price-of-a-can {level=2 kind=estimation}
-Một bể nhôm dùng bao nhiêu điện để làm ra chỗ nhôm của một chiếc lon rỗng nặng 14 g? Tính theo giá điện ở nhà bạn thì hết bao nhiêu tiền? Kim loại trong lon có giá 2,87 đô la một kilôgam, giá của năm 2024 [@usgs2025]. Với một nhà máy trả 0,05 đô la cho một kilôoát giờ, tiền điện chiếm phần nào của giá ấy? Giá điện này là giả thiết của chúng tôi. Câu trả lời của bạn nói gì về những nơi người ta xây các nhà máy như thế?
+Một bể nhôm dùng bao nhiêu điện để làm ra chỗ nhôm của một chiếc lon rỗng nặng 14 g? Tính theo giá điện ở nhà bạn thì hết bao nhiêu tiền? Kim loại trong lon có giá 2,87 đô la một kilôgam, giá của năm 2024 [@usgs2025]. Với một nhà máy trả 0,05 đô la cho một kilôoát giờ, tiền điện chiếm mấy phần của giá ấy? Giá điện này là giả thiết của chúng tôi. Câu trả lời của bạn nói gì về những nơi người ta xây các nhà máy như thế?
 :::
 
 ::: exercise exr:cor-blocks-on-a-ship {level=2 kind=context}

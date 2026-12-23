@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.37pt" height="196.85pt" viewBox="0 0 376.37 196.85">
 <!-- figure p2-07-lab-constant from figs/P2/p2-07-lab-constant.py, function lab_constant; fig:cat-lab-constant -->
-<metadata id="m3-figure">{"name": "p2-07-lab-constant", "source": "figs/P2/p2-07-lab-constant.py", "function": "lab_constant", "labels": ["fig:cat-lab-constant"], "sha256": "03fc8d59459ad407298e6ad8908c3386d0e39ccf934e3a00362060c115589b2c", "kind": "graph", "sidecar": "234a7e9cd43c25477a126d959e9c0f0fa9059a46e44fdf776ca289dbd4fab46d", "alt": "Two graphs of the constant C in thousandths per minute against the part of the sugar that was split, for five runs. (a) Without the products: the points fall from about 48 at the left to 32 at the right. (b) With the products: the points scatter about a level line at 45.5, most of them inside a band of 3.4 on each side."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-lab-constant", "source": "figs/P2/p2-07-lab-constant.py", "function": "lab_constant", "labels": ["fig:cat-lab-constant"], "sha256": "03fc8d59459ad407298e6ad8908c3386d0e39ccf934e3a00362060c115589b2c", "kind": "graph", "sidecar": "fd561510644c3820cf9418620b2775b26a6b8169dc17e34a52f0595beb2de399", "alt": "Two graphs of the constant C in thousandths per minute against the part of the sugar that was split, for five runs. (a) Without the products: the points fall from about 48 at the left to 32 at the right. (b) With the products: the points scatter about a level line at 45.5, most of them inside a band of 3.4 on each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
