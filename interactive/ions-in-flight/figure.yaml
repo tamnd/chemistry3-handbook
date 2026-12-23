@@ -19,13 +19,13 @@ say:
     vi: "Nam châm yếu hơn. Bây giờ ion 12 u đi qua khe."
   middle:
     en: "The ion with 20 u goes through. The other two hit the wall."
-    vi: "Ion 20 u đi qua khe. Hai ion kia đập vào tường."
+    vi: "Ion 20 u đi qua khe. Hai ion kia đập vào thành máy."
   heavy:
     en: "A stronger magnet. Now the ion with 28 u finds the slit."
     vi: "Nam châm mạnh hơn. Bây giờ ion 28 u đi qua khe."
   none:
     en: "All three ions hit the wall. The machine counts nothing at this mass."
-    vi: "Cả ba ion đều đập vào tường. Máy không đếm được gì ở khối lượng này."
+    vi: "Cả ba ion đều đập vào thành máy. Máy không đếm được gì ở khối lượng này."
 # By hand: 20 * 0.77^2 = 11.858, 20 * 1.18^2 = 27.848, 20 * 1.1^2 = 24.2.
 checks:
   - in: {b: 100}

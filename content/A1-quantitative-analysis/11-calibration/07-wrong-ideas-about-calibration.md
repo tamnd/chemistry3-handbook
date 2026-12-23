@@ -19,7 +19,7 @@ A bent set with $r^2 = 0.996$. Left, the line. Right, each glass is read back on
 ::: misconception mis:cal-instrument-knows (A good instrument needs no calibration)
 A new instrument costs as much as a car, and its display says "4.60 mg/L". It gives milligrams all by itself. What is left to calibrate?
 
-In Valencia three teachers talked with 77 students of chemistry and chemical engineering about their work with instruments [@domenech2010]. Many saw the instrument as a black box that is exact by itself. Calibration, cleaning and parts that grow old mostly did not come up. The students also expected straight lines between two quantities, and other shapes were often left out.
+You know the 77 students of Valencia from Chapter 3 (@mis:std-no-standard). They study chemistry and chemical engineering [@domenech2010]. Many saw the instrument as a black box that is exact by itself. Calibration, cleaning and parts that grow old mostly did not come up. The students also expected straight lines between two quantities, and other shapes were often left out.
 
 But where does the display have its milligrams from? Somebody has put standards into this instrument, and it has kept the slope. It has not kept the date. The lamp has grown older since then, and your soup is not the water of the factory. A display with milligrams on it hides the calibration, and so you must look for it. Give the instrument a glass that you know, every day, before it may tell you about one that you do not know (@sec:cal-order).
 :::

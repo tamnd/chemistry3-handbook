@@ -1,0 +1,3 @@
+"current (A)": "dòng điện (A)"
+"time (min)": "thời gian (min)"
+"The current of a cell against the time in minutes, in steps. From 0 to 10 minutes it is 0.6 ampere, from 10 to 30 minutes 0.2 ampere, from 30 to 40 minutes zero, and from 40 to 50 minutes minus 0.3 ampere.": "Dòng điện của một pin theo thời gian tính bằng phút, thành từng bậc. Từ 0 đến 10 phút là 0,6 ampe, từ 10 đến 30 phút là 0,2 ampe, từ 30 đến 40 phút bằng không, và từ 40 đến 50 phút là âm 0,3 ampe."
