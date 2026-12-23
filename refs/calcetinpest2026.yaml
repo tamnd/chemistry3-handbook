@@ -1,0 +1,11 @@
+key: calcetinpest2026
+type: web
+title: "Tin Pests"
+publisher: Center for Advanced Life Cycle Engineering, University of Maryland
+year: 2026
+url: https://calce.umd.edu/tin-pests
+accessed: 2026-12-23
+open: true
+note: What the change from white to gray tin is, how it begins and which solders resist it.
+uses:
+  I1/08: The change spreads from edges and spots, is fastest near −30 to −40 °C and needs months or years to begin. A case of connectors stored outside in winter.

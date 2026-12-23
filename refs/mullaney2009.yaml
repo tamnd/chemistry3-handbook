@@ -1,0 +1,13 @@
+key: mullaney2009
+type: report
+authors: [John R. Mullaney, David L. Lorenz, Alan D. Arntson]
+title: "Chloride in Groundwater and Surface Water in Areas Underlain by the Glacial Aquifer System, Northern United States"
+publisher: U.S. Geological Survey
+number: Scientific Investigations Report 2009-5086
+year: 2009
+url: https://pubs.usgs.gov/sir/2009/5086/pdf/sir2009-5086.pdf
+accessed: 2026-12-23
+open: true
+note: "Most highways got 10 to 30 short tons of salt per lane and mile in a year. In 15 of 100 river basins the chloride was at times above 230 mg/L, the limit of the EPA for life in water over a long time."
+uses:
+  P3/11: "Where the salt of the road goes afterwards."

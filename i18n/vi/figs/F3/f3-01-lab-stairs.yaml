@@ -1,0 +1,8 @@
+"drop 4": "giọt 4"
+"drop 25": "giọt 25"
+"drop 46": "giọt 46"
+"Display (g)": "Số hiện (g)"
+"Drops": "Số giọt"
+"(a)~a scale with steps of 1 g": "(a)~cân có bước số 1 g"
+"(b)~a scale with steps of 0.1 g": "(b)~cân có bước số 0,1 g"
+"Two graphs of the display against the number of drops, from 0 to 60. Left, steps of 1 gram: the display stays at 142, jumps to 143 at drop 4, to 144 at drop 25 and to 145 at drop 46. Right, steps of 0.1 gram: a fine stair climbs from 142.3 to 145.2 grams. A thin line in both is the mass on the pan.": "Hai đồ thị của số hiện theo số giọt, từ 0 đến 60. Bên trái, bước số 1 gam: số hiện đứng ở 142, nhảy lên 143 ở giọt 4, lên 144 ở giọt 25 và lên 145 ở giọt 46. Bên phải, bước số 0,1 gam: một cầu thang nhỏ leo từ 142,3 đến 145,2 gam. Đường mảnh trong cả hai đồ thị là khối lượng trên đĩa cân."

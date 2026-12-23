@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.19pt" height="180.69pt" viewBox="0 0 317.19 180.69">
 <!-- figure p2-08-split-against-dilution from figs/P2/p2-08-split-against-dilution.py, function split_against_dilution; fig:pro-split-against-dilution -->
-<metadata id="m3-figure">{"name": "p2-08-split-against-dilution", "source": "figs/P2/p2-08-split-against-dilution.py", "function": "split_against_dilution", "labels": ["fig:pro-split-against-dilution"], "sha256": "21697a4c5270770dae3388dac1d0106e1abc0bdccce559ccb82552e55af4cbd6", "kind": "graph", "sidecar": "ba93dfe904cb4a4835aa0501845a624e37c92dc0ab5bc1e4dda8f966e07e99af", "alt": "The part of ethanoic acid that is split, in percent, against the concentration from 1 mole in a litre at the left to one millionth at the right. It stays near 0 at first, is 12 percent at 0.001, 34 percent at 0.0001, 71 percent at 0.00001 and 95 percent at 0.000001."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-split-against-dilution", "source": "figs/P2/p2-08-split-against-dilution.py", "function": "split_against_dilution", "labels": ["fig:pro-split-against-dilution"], "sha256": "21697a4c5270770dae3388dac1d0106e1abc0bdccce559ccb82552e55af4cbd6", "kind": "graph", "sidecar": "cbe133ef6ee2912792747b989f6e1195f0d3591866028d39d510dc849f18d1dc", "alt": "The part of ethanoic acid that is split, in percent, against the concentration from 1 mole in a litre at the left to one millionth at the right. It stays near 0 at first, is 12 percent at 0.001, 34 percent at 0.0001, 71 percent at 0.00001 and 95 percent at 0.000001."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,3 +12,5 @@ url: https://srd.nist.gov/jpcrdreprint/1.555709.pdf
 accessed: 2026-12-22
 open: true
 note: Table A-15 has the density of the solutions against temperature and molality, at 1 bar and above. At 20 °C it has 1.02827 g/cm3 for 0.75 mol/kg and 1.03783 g/cm3 for 1 mol/kg.
+uses:
+  P3/11: The osmotic coefficient of salt water, for the correction of the count of pieces.
