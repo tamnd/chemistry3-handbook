@@ -1265,13 +1265,13 @@
     vi: độ dài dây chuyền
   forms:
     en: [chain lengths]
-  home: P4/10-chains
+  home: P4/10-chains/04-turns-for-each-start
   prerequisites: [chain-reaction]
 - id: chain-branching
   term:
     en: chain branching
     vi: phân nhánh dây chuyền
-  home: P4/10-chains
+  home: P4/10-chains/06-a-chain-that-branches
   prerequisites: [chain-length]
 - id: inhibitor
   term:
@@ -1279,7 +1279,7 @@
     vi: chất ức chế
   forms:
     en: [inhibitors]
-  home: P4/10-chains
+  home: P4/10-chains/05-brakes
   prerequisites: [chain-length]
 - id: cage-effect
   term:
