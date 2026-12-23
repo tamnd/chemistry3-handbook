@@ -1,0 +1,11 @@
+key: handbookmuscovite
+type: web
+title: "Muscovite (Handbook of Mineralogy)"
+publisher: Mineral Data Publishing and the Mineralogical Society of America
+year: 2001
+url: https://www.handbookofmineralogy.org/pdfs/muscovite.pdf
+accessed: 2026-12-23
+open: true
+note: The formula is KAl2(Si3Al)O10(OH)2 and the hardness 2.5. The name comes from Muscovy glass, for windows.
+uses:
+  I1/08: "A mica: a sheet with aluminium in one of four places."

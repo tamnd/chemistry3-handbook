@@ -1,0 +1,12 @@
+key: burns2019
+type: article
+authors: [Neil Douglas Burns]
+title: "A Tin Pest Failure"
+journal: Handbook of Case Histories in Failure Analysis
+year: 2019
+pages: "642-646"
+doi: 10.31399/asm.fach.v03.c9001843
+open: false
+note: A case in which parts with a tin coating changed to powder in the cold. Only the abstract was read, at OpenAlex.
+uses:
+  I1/08: Coatings of nearly pure tin on connectors of a railway changed to gray tin.
