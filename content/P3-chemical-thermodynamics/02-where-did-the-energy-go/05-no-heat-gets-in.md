@@ -50,7 +50,7 @@ $$ T_2 = \qty{293}{K} \times 3^{0.286} = \qty{401}{K}, \quad\text{or } \qty{128}
 
 *The work.* $w = \Delta U = \qty{20.8}{J/(mol.K)} \times \qty{108}{K} \times \qty{1}{mol} = \qty{2.25}{kJ}$.
 
-*A look back.* The gas law has the last word on the volume: $V_2/V_1 = (1/3) \times (401/293) = 0.456$. The pressure is three times as high, but the volume is not a third. In a bath of 20 °C one could do the same slowly for 2.68 kJ. That is more, because the volume goes down further, to a third.
+*A look back.* @fig:acc-pump shows the path. The gas law has the last word on the volume: $V_2/V_1 = (1/3) \times (401/293) = 0.456$. The pressure is three times as high, but the volume is not a third. In a bath of 20 °C one could do the same slowly for 2.68 kJ. That is more, because the volume goes down further, to a third.
 :::
 
 ::: figure fig:acc-pump {fig=p3-02-bicycle-pump width=0.98 interactive=bicycle-pump}

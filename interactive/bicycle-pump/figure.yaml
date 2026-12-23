@@ -39,10 +39,10 @@ say:
 # By hand: 293 x 3^0.2857 = 401 K and (401/293)/3 = 0.456; 20.8 x 108 = 2.25 kJ; in the bath 8.314 x 293 x ln 3 = 2676 J.
 checks:
   - in: {p: 3, way: 1}
-    out: {kelvin: 401.04026525, part: 0.45624604, work: 2247.23751712, say: wrapped}
+    out: {kelvin: 401.04026525, part: 0.4562460355474005, work: 2247.23751712, say: wrapped}
   - in: {p: 3, way: 2}
-    out: {kelvin: 293, part: 0.33333333, work: 2676.37064610, say: bath}
+    out: {kelvin: 293, part: 0.3333333333333333, work: 2676.37064610, say: bath}
   - in: {p: 2, way: 1}
-    out: {kelvin: 357.17100068, part: 0.60950683, work: 1334.75681418, say: wrapped}
+    out: {kelvin: 357.17100068, part: 0.6095068271022377, work: 1334.75681418, say: wrapped}
   - in: {p: 1, way: 1}
     out: {kelvin: 293, part: 1, work: 0, say: start}

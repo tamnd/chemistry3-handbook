@@ -20,11 +20,11 @@ $$ C_V = \left(\frac{\partial U}{\partial T}\right)_V \qquad\text{and}\qquad C_p
 $C_V$ is for a fixed volume. $C_p$ is for a fixed pressure, and $H$ is the [enthalpy]{.idx} $U + pV$. For one mole we write $C_{V,\mathrm{m}}$ and $C_{p,\mathrm{m}}$, in J/(mol K).
 :::
 
-Why do these two formulas give heats? Take the fixed volume first. Then there is no volume work, $w = 0$, and all the heat goes into $U$. So the heat for each kelvin is the slope of $U$. For the fixed pressure, P2 has shown in @der:hea-constant-pressure that the heat equals the change of $H$. So the heat for each kelvin is the slope of $H$.
+Why do these two formulas give heats? Take the fixed volume first. Then there is no volume work, $w = 0$, and all the heat goes into $U$. So the heat for each kelvin is the slope of $U$. For the fixed pressure, @der:hea-constant-pressure shows that the heat equals the change of $H$. So the heat for each kelvin is the slope of $H$.
 
 There is more in it. Heat depends on the path. But if you say which path, "at fixed volume" or "at fixed pressure", the heat becomes the change of a state function. This is the trick by which chemists put heats into tables.
 
-For an ideal gas F1 has found the difference with two slopes (@der:var-heat-capacities):
+For an ideal gas two slopes give the difference (@der:var-heat-capacities):
 $$ C_{p,\mathrm{m}} - C_{V,\mathrm{m}} = R = \qty{8.314}{J/(mol.K)}. $$ {#eq:acc-cp-cv}
 It is the same for each ideal gas at each pressure. Now you can also see why. One mole at the pressure $p$ grows by $R\,\Delta T/p$ when it gets $\Delta T$ warmer, and the work is this volume times $p$. A higher pressure is harder to push, but the gas grows less. The two cancel. For 10 K the work is 83 J, and the table of real nitrogen has 84 J.
 

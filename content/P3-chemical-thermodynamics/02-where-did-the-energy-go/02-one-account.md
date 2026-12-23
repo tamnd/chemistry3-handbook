@@ -44,7 +44,7 @@ The recipe has three steps. Draw the border. Look for each thing that crosses it
 | gas behind a locked piston | a hot bath warms it | + | 0 | + |
 | gas in a pump | it is pushed together fast | 0 | + | + |
 | gas behind a piston | it grows fast and pushes the piston | 0 | − | − |
-| an ice cube in a drink | it melts | + | nearly 0 | + |
+| an ice cube in a drink | it melts | + | $\approx 0$ | + |
 | the battery of a torch | the lamp shines | − | − | − |
 | a person on the stairs | the person climbs | − | − | − |
 | a fridge that runs, with its motor | it keeps the milk cold | − | + | 0 |

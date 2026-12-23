@@ -38,8 +38,8 @@ checks:
   - in: {falls: 0}
     out: {deep: 0, work: 0, rise: 0, say: none}
   - in: {falls: 1}
-    out: {deep: 1.6, work: 413.11872, rise: 0.01562549, say: few}
+    out: {deep: 1.6, work: 413.11872, rise: 0.01562548583943523, say: few}
   - in: {falls: 20}
-    out: {deep: 32, work: 8262.3744, rise: 0.31250972, say: joule}
+    out: {deep: 32, work: 8262.3744, rise: 0.31250971678870465, say: joule}
   - in: {falls: 40}
-    out: {deep: 64, work: 16524.7488, rise: 0.62501943, say: many}
+    out: {deep: 64, work: 16524.7488, rise: 0.6250194335774093, say: many}
