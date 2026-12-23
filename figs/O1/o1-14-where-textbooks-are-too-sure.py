@@ -6,14 +6,14 @@ from chb.figlib import FULL, figure, tint
 
 H = 2.7
 #        the sentence, the case, the shares of the stream that the sentence names and of the other one, their words
-CASES = [("SN1 loses the hand.", "1-phenylethyl chloride in water", 58.8, ("turned", "kept")),
+CASES = [("SN1 loses the hand.", "1-phenylethyl chloride in water", 70.0, ("turned", "kept")),
          ("A secondary bromide gives\nsubstitution.", "2-bromopropane and ethoxide, 55 °C", 21.0, ("exchange", "alkene")),
          ("A tertiary bromide and\na base give an ether.", "2-bromo-2-methylpropane and ethoxide", 0.0, ("ether", "alkene"))]
 
 
 @figure("o1-14-where-textbooks-are-too-sure", size=(FULL, H), aspect="auto", kind="graph",
-        alt="Three sentences, each with a bar of 100 percent. SN1 loses the hand: for 1-phenylethyl chloride in water 58.8 percent "
-            "were turned and 41.2 percent kept. A secondary bromide gives substitution: for 2-bromopropane and ethoxide 21 percent "
+        alt="Three sentences, each with a bar of 100 percent. SN1 loses the hand: for 1-phenylethyl chloride in water about 70 percent "
+            "were turned and about 30 percent kept. A secondary bromide gives substitution: for 2-bromopropane and ethoxide 21 percent "
             "exchange and 79 percent alkene. A tertiary bromide and a base give an ether: nearly 100 percent alkene.")
 def too_sure(c):
     page(c, FULL, H)
@@ -29,8 +29,8 @@ def too_sure(c):
             if b - a < 0.05:
                 continue
             c.polygon([(a, y - 0.4), (b, y - 0.4), (b, y + 0.4), (a, y + 0.4)], fill=fill, color="ink", width=0.6)
-            value = "nearly 100" if part == 100 else f"{part:.1f}" if part % 1 else f"{part:.0f}"
-            text = f"{name} {value} \\%"
+            value = "nearly 100" if part == 100 else f"{part:.0f}"
+            text = f"{name} {'about ' if k == 0 else ''}{value} \\%"
             if b - a > 2.0:
                 words(c, (a + b) / 2, y, text)
             else:

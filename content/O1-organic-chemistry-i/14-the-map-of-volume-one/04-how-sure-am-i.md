@@ -60,7 +60,7 @@ A rule has to be short, and short sentences sound certain. @fig:map-habit has th
 Three sentences from habit, and three numbers from the laboratory.
 :::
 
-*"SN1 loses the hand."* When 1-phenylethyl chloride meets water, the cation should be open to both sides. But the product kept an excess of 17.5 % for the turned form. So 58.8 % of the molecules were hit from behind and 41.2 % from the front. The group that leaves is still near, and it covers its own side for a moment.
+*"SN1 loses the hand."* When 1-phenylethyl chloride meets water, the cation should be open to both sides. But the product had an excess of about 40 % for the turned form, from the angles of 1937 and the better value of 1953 for a pure hand of the chloride [@hughes1937phenyl; @burwell1953]. So about 70 % of the molecules were hit from behind and about 30 % from the front. The group that leaves is still near, and it covers its own side for a moment.
 
 *"A secondary bromide gives substitution."* With ethoxide of 1 mol/L in ethanol at 55 °C, 2-bromopropane gives 79 % of the alkene. The exchange is the smaller stream.
 
