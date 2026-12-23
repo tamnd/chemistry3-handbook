@@ -10,7 +10,7 @@ Do playing cards know the spectrum of dichloromethane? In a pack of 52 cards one
 
 Write your prediction first. Of 100 pairs of cards, ______ will have no heart, ______ will have one heart, and ______ will have two.
 
-::: lab lab:twp-cards (A pattern from a pack of cards) {kind=home kit=kitchen adult=true materials="paper 3 sheets"}
+::: lab lab:twp-cards (A pattern from a pack of cards) {kind=home kit=kitchen adult=true materials="paper 3 pieces"}
 
 You need a pack of 52 cards, a sheet of squared paper and a pencil. The lab takes about 40 minutes. If you have no cards, make 52 equal slips of paper and mark 13 of them with a cross. Two people are faster: one draws, one writes.
 
@@ -18,7 +18,7 @@ You need a pack of 52 cards, a sheet of squared paper and a pencil. The lab take
 
 - **Scissors:** only for the slips. A child cuts only beside an adult. Lay the scissors down closed, away from the edge of the table.
 - **Small children:** no child under six years plays with the slips, because paper can go into a mouth.
-- **Eyes and gloves:** glasses and gloves are not needed here. Nothing can splash or fly.
+- **Eyes and gloves:** safety glasses and gloves are not needed here. Nothing can splash or fly.
 - **Throw away:** the slips go to the waste paper. Pick up the ones on the floor, because people slip on paper.
 - **If somebody has a cut:** wash it with clean water and cover it. Get medical help if it does not stop bleeding. Write the emergency number of your country here before you start: ______
 

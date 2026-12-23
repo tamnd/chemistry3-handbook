@@ -7,7 +7,7 @@ Two teachers of chemistry have published ways to teach these patterns, one with 
 ::: misconception mis:twp-two-substances (Two peaks are two substances)
 "There are two tall peaks at the end, 94 and 96. So the bottle holds a mixture of two substances." The thought is not silly, because a mixture does give the peaks of both. But look at @fig:twp-error. A second substance would bring *its own fragments*, and its share would be different in each bottle. The twins of bromine have the same ratio in each bottle in the world, and the pair comes back in every fragment that still has the bromine atom.
 
-*A better sentence:* one substance, two weights, because each molecule drew its atoms from a bag.
+*A better sentence:* one substance, two weights, because each molecule drew its atoms from a bag (@sec:twp-bag).
 :::
 
 ::: figure fig:twp-error {fig=a2-03-error-two-peaks-two-substances width=1}

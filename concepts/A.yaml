@@ -368,7 +368,7 @@
     vi: cụm pic đồng vị
   forms:
     en: [isotope patterns]
-  home: A2/03-twin-peaks
+  home: A2/03-twin-peaks/01-one-substance-two-weights
   prerequisites: [isotope-share, molecular-ion]
 - id: fragment-ion
   term:

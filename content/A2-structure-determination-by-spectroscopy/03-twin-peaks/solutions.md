@@ -2,8 +2,6 @@
 title: Answers
 ---
 
-Write your own answer first, also when you are not sure. Then read. A wrong line of your own teaches more than a right line from this page.
-
 ## The checks
 
 ::: answer chk:twp-which-halogen
@@ -151,8 +149,12 @@ Odd masses belong to $\ce{CCl3^+}$ and even ones to the molecule. Computed: 1.07
 
 ## Three stars
 
+::: hint exr:twp-prove-n
+Who had $k$ heavy atoms after the last draw? Those who had $k$ and drew a light one, and those who had $k-1$ and drew a heavy one.
+:::
+
 ::: answer exr:twp-prove-n
-*Hint:* who had $k$ heavy atoms after the last draw? Those who had $k$ and drew a light one, and those who had $k-1$ and drew a heavy one.
+The shares for $n$ atoms are the terms of $(p + q)^n$, and the mean mass is $n$ times the atomic weight.
 :::
 
 ::: solution exr:twp-prove-n
@@ -163,8 +165,12 @@ The bracket is $\binom{n+1}{k}$: each box is the sum of the two boxes above it. 
 3. Give each atom the number 1 if it is heavy and 0 if it is light. Its mean is $q$. The mean of a sum is the sum of the means, so $n$ atoms have $nq$ heavy ones on average. The mean mass is then $n(m + dq)$ with the light mass $m$, and $m + dq$ is the atomic weight.
 :::
 
+::: hint exr:twp-overtake
+A bar is taller than its left neighbour as long as the ratio is larger than 1.
+:::
+
 ::: answer exr:twp-overtake
-From 93 and from 186 on. *Hint:* a bar is taller than its left neighbour as long as the ratio is larger than 1.
+From 93 and from 186 on.
 :::
 
 ::: solution exr:twp-overtake
@@ -174,8 +180,12 @@ From 93 and from 186 on. *Hint:* a bar is taller than its left neighbour as long
 4. The bars rise as long as $r(n - k + 1) > k$, or $k < (n+1)\,r/(1+r) = 0.0107\,(n+1)$. So the most common number is close to the mean, $0.0107\,n$. For 2000 carbon atoms it is 21, and the lightest ion has the share $0.9893^{2000}$, less than one in a thousand million.
 :::
 
+::: hint exr:twp-old-solvent
+The group 82 to 88 is the sum of two patterns, and one of them you can take from the right.
+:::
+
 ::: answer exr:twp-old-solvent
-Dichloromethane and tetrachloromethane fit. *Hint:* the group 82 to 88 is the sum of two patterns, and one of them you can take from the right.
+Dichloromethane and tetrachloromethane fit.
 :::
 
 ::: solution exr:twp-old-solvent
@@ -183,6 +193,10 @@ Dichloromethane and tetrachloromethane fit. *Hint:* the group 82 to 88 is the su
 2. $117 - 105 = 12$, so $\ce{CCl3^+}$. When it loses one more chlorine atom, $\ce{CCl2^{.+}}$ stands at 82.
 3. Two chlorine atoms on 19.5 are $19.5 : 12.5 : 2.0$. Left are 87.5 at 84, 55.8 at 86 and 8.9 at 88. That is $100 : 63.7 : 10.2$: two chlorine atoms once more. $84 - 70 = 14$ is $\ce{CH2}$.
 4. The group at 84 fits with dichloromethane, $\ce{CH2Cl2}$, and 49 is what stays when it loses a chlorine atom. The ion $\ce{CCl3^+}$ with $\ce{CCl2^{.+}}$ fits with tetrachloromethane, $\ce{CCl4}$, which shows no molecular ion. You may write: "Two sets of chlorine peaks. They fit with these two substances." You may not write "nothing else is in it", and not "half and half", because the two substances do not give equal numbers of ions. Our list was made from the records CH2CL2 and CCL4, and we divided the sum by its tallest peak.
+:::
+
+::: hint exr:twp-how-many-ions
+Put a border in the middle between the two shares. Three times the scatter must fit between a share and the border.
 :::
 
 ::: answer exr:twp-how-many-ions
@@ -196,8 +210,12 @@ About 850 ions with two peaks. With the third peak in sight, about 114 ions are 
 4. $\ce{Cl2}$ has 5.9 percent of its ions at M+4. The chance that $N$ ions miss it is $0.941^N$. Set it to 0.001, and $N = 6.91/0.0606 = 114$. An empty place is a stronger clue than a ratio, but only if the grass is lower than the peak that you miss.
 :::
 
+::: hint exr:twp-break-it
+Read M+1 first.
+:::
+
 ::: answer exr:twp-break-it
-The verdict falls. A molecule with 23 carbon atoms *and* a sulfur atom would have 7.6 percent. *Hint:* read M+1 first.
+The verdict falls. A molecule with 23 carbon atoms *and* a sulfur atom would have 7.6 percent.
 :::
 
 ::: solution exr:twp-break-it

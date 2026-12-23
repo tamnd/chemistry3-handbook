@@ -34,7 +34,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-You need two things. The first is the [[isotope-share|share of an isotope]]: of 100 atoms of an element, how many are the light ones and how many are the heavy ones? The second is the rule for chances from F1. *Multiply* along one way, and *add* the ways that end in the same place (@ex:cha-cbr4 did this once for tetrabromomethane). From Chapter 2 you bring the [[molecular-ion|molecular ion]] and the habit to give the tallest peak the height 100.
+You need two things. The first is the share of an isotope: of 100 atoms of an element, how many are the light ones and how many are the heavy ones? The second is the rule for chances from F1. *Multiply* along one way, and *add* the ways that end in the same place (@ex:cha-cbr4 did this once for tetrabromomethane). From Chapter 2 you bring the [[molecular-ion>|molecular ion]] and the habit to give the tallest peak the height 100.
 
 1. Of 100 chlorine atoms, about 76 are ³⁵Cl. How many are ³⁷Cl?
 2. You throw a coin two times. What is the chance of one head and one tail, in any order?
