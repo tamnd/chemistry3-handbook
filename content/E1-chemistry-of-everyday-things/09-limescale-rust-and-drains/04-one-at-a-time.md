@@ -136,7 +136,7 @@ Three accidents and what comes first. The call goes to the poison centre or to t
 
 **Bad air.** Go out at once and take the others with you. Leave the bottles where they are. Call from outside. Nobody goes back in, not to close a cap and not to pour something away. If somebody is still inside, say so first when you call.
 
-**In the eye or on the skin.** Rinse at once with running water, for at least 20 minutes, and take off what is wet. This is what a poison centre says for the skin [@poisoncontroloven2026], and for the eye it says 15 to 20 minutes [@poisoncontrol2026]. It feels long. Somebody else can call while you rinse.
+**In an eye or on the skin.** Rinse at once with a lot of running water, and take off what is wet. Contact lenses come out if this is easy, and the water goes on. Somebody calls while you rinse, and you do not stop until they tell you to. If nobody can call, rinse first, and for a long time. For the skin a poison centre says at least 20 minutes [@poisoncontroloven2026], and for the eye at least 15 to 20 [@poisoncontrol2026].
 
 **Swallowed.** Call at once, and do not make the person throw up [@poisoncontrolfirstaid2026]. What burned on the way down burns again on the way up. Have the bottle in your hand when you call, because they will ask for the name on it.
 

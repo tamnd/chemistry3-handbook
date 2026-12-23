@@ -1,0 +1,1 @@
+- Changed: The budget of P3, Chapter 10, is 54 pages, counted from the built draft; the guess of the plan was 44.

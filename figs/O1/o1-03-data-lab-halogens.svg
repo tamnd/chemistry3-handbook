@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure o1-03-data-lab-halogens from figs/O1/o1-03-data-lab-halogens.py, function halogens; fig:whe-data-lab -->
-<metadata id="m3-figure">{"name": "o1-03-data-lab-halogens", "source": "figs/O1/o1-03-data-lab-halogens.py", "function": "halogens", "labels": ["fig:whe-data-lab"], "sha256": "bc4fd2bd72cd20d4c3f1591d5fc9cdb17020fa7db8aaaf706643a50aa8751966", "kind": "graph", "alt": "A graph of the pKa against the count of halogen atoms from 0 to 3. Four lines start at 4.76. Fluorine goes to 2.58, 1.34 and 0.52, chlorine to 2.87, 1.35 and 0.51, bromine to 2.90, 1.48 and a ring at 0.72, iodine to 3.17 and ends. A dashed line goes on with the first step of chlorine to -0.91."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-data-lab-halogens", "source": "figs/O1/o1-03-data-lab-halogens.py", "function": "halogens", "labels": ["fig:whe-data-lab"], "sha256": "34b8eb5bacaa3a0f7ff2b5c79efd644bc5577e9b233ce2a0b659d240ba097352", "kind": "graph", "alt": "A graph of the pKa against the count of halogen atoms from 0 to 3. Four lines start at 4.76. Fluorine goes to 2.58, 1.34 and 0.52, chlorine to 2.87, 1.35 and 0.51, bromine to 2.90, 1.48 and a ring at 0.72, iodine to 3.17 and ends. A dashed line goes on with the first step of chlorine to -0.91."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

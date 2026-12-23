@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e1-11-ions-in-layers from figs/E1/e1-11-ions-in-layers.py, function layers; fig:led-ions-in-layers -->
-<metadata id="m3-figure">{"name": "e1-11-ions-in-layers", "source": "figs/E1/e1-11-ions-in-layers.py", "function": "layers", "labels": ["fig:led-ions-in-layers"], "sha256": "e38ad710efe061c42f801d1b478f8c20e09f3991248f7bfc77276e244368220c", "kind": "particles", "alt": "Two solids from the side. Left: four flat sheets of grey carbon balls with purple lithium ions between them. Right: three sheets, each a row of teal cobalt balls with a row of red oxygen balls above and below, and lithium ions between the sheets."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-ions-in-layers", "source": "figs/E1/e1-11-ions-in-layers.py", "function": "layers", "labels": ["fig:led-ions-in-layers"], "sha256": "8eec45375b79a49f4c059a3f7f900c1bb89c18e2946f6186c1daebbbcc2ca197", "kind": "particles", "alt": "Two solids from the side. Left: four flat sheets of grey carbon balls with purple lithium ions between them. Right: three sheets, each a row of teal cobalt balls with a row of red oxygen balls above and below, and lithium ions between the sheets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

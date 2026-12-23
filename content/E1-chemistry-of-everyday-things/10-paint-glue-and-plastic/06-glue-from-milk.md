@@ -42,7 +42,7 @@ All substances here come from the food shop, so there is no pictogram. The dange
 - **Scissors:** sit down while you cut, and keep the points away from you.
 - **Throw away:** the thin liquid goes into the sink with plenty of water. The flakes, the glue, the filter and the strips go into the bin and not into the sink. Do it on the day of the second test, because the glue goes bad like old milk. If it smells before that, throw it away unused.
 - **At the end:** wash the cups, the bowl, the spoons, the sieve and the card with dish soap, then the coins and the clips, then your hands. The cups, the spoons, the sieve and the card had curd on them, and they do not go back to the kitchen. Count the 20 coins and the two clips, and put all of them away.
-- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Call the poison centre while you rinse, and do not stop until they tell you to [@poisoncontrol2026].
+- **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **If a child has swallowed a coin or a paper clip,** call the emergency number of your country at once. Do not make the child vomit.
 - **If something else goes wrong,** call the poison centre or the emergency number of your country at once. Write the number here before you start: ______
 

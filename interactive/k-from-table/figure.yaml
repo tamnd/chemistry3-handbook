@@ -1,0 +1,40 @@
+# P3, chapter 12. CO + H2O = CO2 + H2, one mole of CO with one mole of steam, ideal gases.
+# The standard Gibbs energies come from data/P3/water-gas/extract/gibbs.csv (JANAF tables, 1998), with a straight line between
+# two rows. K = exp(-ΔG°/RT), and the share that has reacted is √K/(1 + √K). The still picture is figs/P3/p3-12-k-from-table.py.
+inputs:
+  - key: T
+    label: {en: "Temperature (K)", vi: "Nhiệt độ (K)"}
+    min: 300
+    max: 1500
+    step: 50
+    start: 1000
+readout:
+  - key: g
+    label: {en: "Standard Gibbs energy ΔG°", vi: "Năng lượng Gibbs chuẩn ΔG°"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: k
+    label: {en: "Constant K", vi: "Hằng số K"}
+    digits: 2
+  - key: x
+    label: {en: "Share that has reacted at balance", vi: "Phần đã phản ứng khi cân bằng"}
+    digits: 3
+say:
+  far:
+    en: "K is large. At balance {percent} percent has turned to carbon dioxide and hydrogen. How long this takes, the table does not say."
+    vi: "K lớn. Khi cân bằng, {percent} phần trăm đã thành cacbon đioxit và hiđro. Mất bao lâu thì bảng không nói."
+  right:
+    en: "K is larger than 1, and the products are ahead: {percent} percent has reacted."
+    vi: "K lớn hơn 1 và phía sản phẩm nhiều hơn: {percent} phần trăm đã phản ứng."
+  left:
+    en: "ΔG° is above zero and K below 1. Still {percent} percent reacts."
+    vi: "ΔG° dương và K nhỏ hơn 1. Vậy mà vẫn có {percent} phần trăm phản ứng."
+checks:
+  - in: {T: 1000}
+    out: {g: -3.021, k: 1.438128743132574, x: 0.545293342886653, percent: 54.5, say: right}
+  - in: {T: 300}
+    out: {g: -28.56756602847324, k: 94179.84523322729, x: 0.9967520588231765, percent: 99.7, say: far}
+  - in: {T: 1200}
+    out: {g: 3.146, k: 0.7295597389222697, x: 0.4606671837516837, percent: 46.1, say: left}
+  - in: {T: 550}
+    out: {g: -18.5815, k: 58.16866722530014, x: 0.8840826813985747, percent: 88.4, say: right}

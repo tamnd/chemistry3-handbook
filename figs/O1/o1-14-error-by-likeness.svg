@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-14-error-by-likeness from figs/O1/o1-14-error-by-likeness.py, function likeness; fig:map-error-likeness -->
-<metadata id="m3-figure">{"name": "o1-14-error-by-likeness", "source": "figs/O1/o1-14-error-by-likeness.py", "function": "likeness", "labels": ["fig:map-error-likeness"], "sha256": "42ddce7b8811bb76a172cc8be225f922485463fda0d33c722a64419356057d2f", "kind": "drawing", "alt": "Four rows. The first two begin with bromides that look alike, each with ethoxide: 1-bromo-3-methylbutane gives the ether, and 1-bromo-2,2-dimethylpropane gives next to nothing. The last two look different: an ion with bromine at the other end closes to a ring of five, and cyanide with 1-bromobutane gives pentanenitrile. In both a pair comes from behind and bromide goes."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-error-by-likeness", "source": "figs/O1/o1-14-error-by-likeness.py", "function": "likeness", "labels": ["fig:map-error-likeness"], "sha256": "634757cbfa81c3330366006d56a7cf563c59e384da86734926448e22c86d84ec", "kind": "drawing", "alt": "Four rows. The first two begin with bromides that look alike, each with ethoxide: 1-bromo-3-methylbutane gives the ether, and 1-bromo-2,2-dimethylpropane gives next to nothing. The last two look different: an ion with bromine at the other end closes to a ring of five, and cyanide with 1-bromobutane gives pentanenitrile. In both a pair comes from behind and bromide goes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o1-06-angle-to-share from figs/O1/o1-06-angle-to-share.py, function angle_share; fig:mir-angle-share -->
-<metadata id="m3-figure">{"name": "o1-06-angle-to-share", "source": "figs/O1/o1-06-angle-to-share.py", "function": "angle_share", "labels": ["fig:mir-angle-share"], "sha256": "462e10c2dde33e6fc952570c704eb577a25bc4c8df8f62ae9a60d93184e65fb7", "kind": "graph", "alt": "A straight line from the angle -100 percent and the share 0 to the angle +100 percent and the share 100 percent. At the angle zero the share is 50 percent. At +80 percent it is 90 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-angle-to-share", "source": "figs/O1/o1-06-angle-to-share.py", "function": "angle_share", "labels": ["fig:mir-angle-share"], "sha256": "de2ce9990a3b60abc87d536e615e2387de8327bfb90ad1cac0612e96b0ecf19e", "kind": "graph", "alt": "A straight line from the angle -100 percent and the share 0 to the angle +100 percent and the share 100 percent. At the angle zero the share is 50 percent. At +80 percent it is 90 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

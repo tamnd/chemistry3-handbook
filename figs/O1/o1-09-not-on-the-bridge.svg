@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o1-09-not-on-the-bridge from figs/O1/o1-09-not-on-the-bridge.py, function bridge; fig:eli-bridge -->
-<metadata id="m3-figure">{"name": "o1-09-not-on-the-bridge", "source": "figs/O1/o1-09-not-on-the-bridge.py", "function": "bridge", "labels": ["fig:eli-bridge"], "sha256": "cd69be7b78027a5136eef178674ccc7e918dc7364bbf0a83adc750d8e4f379d8", "kind": "structure", "alt": "Left, the skeletal formula of 1-bromobicyclo[2.2.1]heptane. Middle, its model: the carbon atom at the head has its three carbon neighbours all on one side, like a tent. Right, the flat place of an alkene, where the three neighbours lie in one plane with the atom; a cross stands between the two."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-not-on-the-bridge", "source": "figs/O1/o1-09-not-on-the-bridge.py", "function": "bridge", "labels": ["fig:eli-bridge"], "sha256": "fd410af6e1d0118cedca4adfcbf50c6671e656c848014d02aa17ad842c581245", "kind": "structure", "alt": "Left, the skeletal formula of 1-bromobicyclo[2.2.1]heptane. Middle, its model: the carbon atom at the head has its three carbon neighbours all on one side, like a tent. Right, the flat place of an alkene, where the three neighbours lie in one plane with the atom; a cross stands between the two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
