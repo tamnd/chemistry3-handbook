@@ -205,7 +205,7 @@ Half of the pressure means twice the room for the same molecules. Then look at t
 ::: solution exr:bak-mountain
 1. The volume grows as the pressure falls: $1 / 0.70 = 1.43$ times.
 2. At 90 °C the steam by itself presses as hard as the air outside, so near this temperature the bubbles swell without a limit, as they do at 100 °C on the coast. A wet cake does not get hotter than its boiling water. So the middle of it stays below 90 °C as long as it is wet. The starch and the proteins that make the wall stiff do their work between about 60 and 90 °C, and now they have less of a lead. Large bubbles in a soft wall break and join, and the cake falls together.
-3. Take 0.70 of the baking powder. Then the gas has the same volume as on the coast. And help the wall: a little more flour or an egg makes the batter stiffer, or a hotter oven makes the rim and the middle stiff sooner. Both are first guesses, and a family that lives there will bake three cakes to find the best.
+3. The family takes 0.70 of the baking powder. Then the gas has the same volume as on the coast. And help the wall: a little more flour or an egg makes the batter stiffer, or a hotter oven makes the rim and the middle stiff sooner. Both are first guesses, and a family that lives there will bake three cakes to find the best.
 :::
 
 ::: answer exr:bak-twice-as-wide

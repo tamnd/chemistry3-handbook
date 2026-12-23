@@ -1,0 +1,38 @@
+# E1, chapter 7. One bubble on its way up, as a scheme: its width grows evenly with the time and its speed as the square of the width.
+# The numbers of the drawing are those of figs/E1/e1-07-watch-one-bubble.py; they are no measurement.
+inputs:
+  - key: step
+    label: {en: "Time, steps", vi: "Thời gian, bước"}
+    min: 0
+    max: 4
+    step: 0.1
+    start: 4
+readout:
+  - key: width
+    label: {en: "Width of the bubble, near the top = 100", vi: "Bề rộng bọt khí, gần mặt nước = 100"}
+    digits: 0
+  - key: gas
+    label: {en: "Gas in the bubble, near the top = 100", vi: "Lượng khí trong bọt, gần mặt nước = 100"}
+    digits: 0
+  - key: way
+    label: {en: "Part of the way, %", vi: "Phần đường đã đi, %"}
+    digits: 0
+say:
+  small:
+    en: "A small bubble is slow. It has hardly left the wall."
+    vi: "Bọt nhỏ thì chậm. Nó mới rời thành cốc một chút."
+  middle:
+    en: "More than a third of the time is gone, and less than half of the way. Gas from the drink comes in through its skin."
+    vi: "Đã hết hơn một phần ba thời gian mà chưa được nửa đường. Khí trong nước đi qua mặt bọt vào bên trong."
+  fast:
+    en: "The bubble is wide, and it is fast now. Go back to half of its width: how much gas was in it?"
+    vi: "Bọt đã to và đang lên nhanh. Hãy lùi lại lúc bề rộng còn một nửa: khi đó trong bọt có bao nhiêu khí?"
+# By hand: the radius after k steps is 0.05 + 0.085 k. After 2 steps 0.22/0.39 = 56.41 percent, and its cube is 17.95 percent.
+# The way is the sum of the squares of the width: (0.22^3 - 0.05^3)/(0.39^3 - 0.05^3) = 0.010523/0.059194 = 17.78 percent.
+checks:
+  - in: {step: 0}
+    out: {width: 12.8205128205, gas: 0.2107250628, way: 0, say: small}
+  - in: {step: 2}
+    out: {width: 56.4102564103, gas: 17.9504037492, way: 17.777139575, say: middle}
+  - in: {step: 4}
+    out: {width: 100, gas: 100, way: 100, say: fast}
