@@ -36,7 +36,7 @@ Nguyên tử có *liên kết đôi* tính nguyên tử ở đầu bên kia hai 
 Nhóm thắng nhận hạng 1, nhóm cuối cùng nhận hạng 4.
 :::
 
-Ngoài tâm ra, carbon có ba nguyên tử, còn nitơ chỉ có hai và oxygen chỉ có một. Những chỗ còn dư thì để trống, và chỗ trống thua mọi nguyên tử, kể cả hydrogen.
+Không kể tâm, carbon còn gắn với ba nguyên tử, còn nitơ chỉ với hai và oxygen chỉ với một. Những chỗ còn dư thì để trống, và chỗ trống thua mọi nguyên tử, kể cả hydrogen.
 
 Chuyện này giống một giải đấu. Phần lớn các nhóm bị loại ngay sau vòng đầu. Chỉ những nhóm hoà nhau mới phải đấu tiếp.
 

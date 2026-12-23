@@ -18,7 +18,7 @@ readout:
     label: {en: "Drawings that still fit", vi: "Số hình vẽ còn khớp"}
     digits: 0
   - key: substances
-    label: {en: "Substances that the last drawing stands for (0: not yet one drawing)", vi: "Số chất mà hình cuối cùng biểu diễn (0: chưa còn một hình)"}
+    label: {en: "Substances that the last drawing stands for (0: not yet one drawing)", vi: "Số chất mà hình cuối cùng biểu diễn (0: còn hơn một hình)"}
     digits: 0
 say:
   many:
@@ -32,7 +32,7 @@ say:
     vi: "Còn lại một chất."
   enough:
     en: "One substance is left. Ethanol has no hand and no double bond, so its InChI ends after the hydrogens."
-    vi: "Còn lại một chất. Ethanol không có tay và không có liên kết đôi, nên InChI của nó kết thúc sau lớp hydro."
+    vi: "Còn lại một chất. Ethanol không có tay và không có liên kết đôi, nên InChI của nó kết thúc sau lớp hydrogen."
 # By hand: C2H6O is ethanol or dimethyl ether, and C-C-O leaves ethanol. C4H8 is but-1-ene, but-2-ene, methylpropene, cyclobutane or
 # methylcyclopropane; a chain of four leaves the first two. The 391 and the 4 of alanine are the counts of the text, made by a program.
 checks:
