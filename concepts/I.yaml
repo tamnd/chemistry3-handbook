@@ -152,7 +152,7 @@
     vi: hiệu ứng cặp electron trơ
   forms:
     en: [inert pair]
-  home: I1/13-mercury-and-the-inert-pair
+  home: I1/13-mercury-and-the-inert-pair/02-the-pair-that-stays
   prerequisites: [ionization-energy, oxidation-number]
 - id: amalgam
   term:
@@ -160,7 +160,7 @@
     vi: hỗn hống
   forms:
     en: [amalgams]
-  home: I1/13-mercury-and-the-inert-pair
+  home: I1/13-mercury-and-the-inert-pair/01-three-metals-after-the-d-block
   prerequisites: [metallic-bond]
 - id: critical-element
   term:

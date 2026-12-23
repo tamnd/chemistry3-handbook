@@ -116,6 +116,17 @@ def numbers():
         out[f"{m}, gamma"] = gamma(z)
         out[f"{m}, shrink in percent"] = 100 * (1 - 1 / gamma(z))
         out[f"{m}, shrink, first order"] = 50 * speed(z) ** 2
+    out["Hg2 2+, K"] = math.exp(-out["Hg2 2+ falls apart"] * 1000 / (8.314462618 * 298.15))
+    for name in ("SiCl2(g)", "SiCl4(liq)", "GeCl4(liq)", "SnCl2(cr)", "SnCl4(liq)", "PbCl2(cr)", "PbCl4(liq)", "SiO(g)",
+                 "SiO2(cr quartz)", "GeO(cr brown)", "GeO2(cr hexagonal)", "SnO(cr)", "SnO2(cr)", "PbO(cr red)", "PbO2(cr)",
+                 "TlCl(cr)", "TlCl3(cr)"):
+        out["heat of " + name] = h[name]
+    out["InCl takes 2 Cl, one"] = (out["InCl3 loses Cl2"] + 2 * cl) / 2
+    out["Ag, speed"], out["Ag, gamma"] = speed(47), gamma(47)
+    out["Ag, shrink in percent"] = 100 * (1 - 1 / gamma(47))
+    out["Au, thousand km in one second"] = speed(79) * 299.792458
+    for m, molar in (("Cd", 112.41), ("Zn", 65.38), ("Hg", 200.59)):
+        out[f"{m}, 100 g to atoms"] = 100 / molar * h[f"{m}(g)"]
     out["Sn against Pb, squares"] = (50 / 82) ** 2
     m = mined()
     out["most mercury, t"] = max(m.values())
@@ -125,7 +136,32 @@ def numbers():
     return out
 
 
-PRINTED = {}
+# What the chapter prints, with the digits that it prints.
+PRINTED = {
+    "Cl-Cl": "243.4", "Zn to atoms": "131", "Cd to atoms": "112", "Hg to atoms": "61", "Zn, first two": "2640",
+    "Hg, first two": "2817", "Zn, third": "3833", "Zn, potential": "-0.76", "Cd, potential": "-0.40",
+    "Hg, potential": "0.85", "Hg2 2+ falls apart": "10.88", "Hg2 2+, K": "0.0124", "SiCl4 loses Cl2": "521",
+    "SnCl4 loses Cl2": "186", "PbCl4 loses Cl2": "-30", "SnCl2 takes 2 Cl": "430", "PbCl2 takes 2 Cl": "213",
+    "Si-Cl mean": "407", "Ge-Cl mean": "349", "Sn-Cl mean": "325", "Pb-Cl mean": "253",
+    "Si, third and fourth": "7587", "Ge, third and fourth": "7697", "Sn, third and fourth": "6874",
+    "Pb, third and fourth": "7166", "Ga, second and third": "4944", "Tl, second and third": "4851",
+    "InCl3 loses Cl2": "351", "TlCl3 loses Cl2": "110.92", "TlCl takes 2 Cl": "354.3", "InCl takes 2 Cl, one": "297",
+    "Tl3+/Tl+, potential": "1.28", "SiO2 loses O": "811", "GeO2 loses O": "339", "SnO2 loses O": "295",
+    "PbO2 loses O": "58", "Pb and its dioxide": "-160.6", "Sn and its dioxide, V": "-0.05",
+    "Pb and its dioxide, V": "0.83", "SnBr4 loses Br2": "134", "PbBr4 loses Br2, estimate": "-82",
+    "Zn, speed": "0.219", "Hg, speed": "0.584", "Sn, speed": "0.36", "Au, speed": "0.576", "Ag, speed": "0.343",
+    "Zn, gamma": "1.025", "Hg, gamma": "1.23", "Au, gamma": "1.224", "Ag, gamma": "1.065",
+    "Zn, shrink in percent": "2.43", "Hg, shrink in percent": "18.8", "Au, shrink in percent": "18.3",
+    "Ag, shrink in percent": "6.1", "Zn, shrink, first order": "2.40", "Hg, shrink, first order": "17.0",
+    "Sn against Pb, squares": "0.372", "Cd, 100 g to atoms": "99.6", "Zn, 100 g to atoms": "200",
+    "Hg, 100 g to atoms": "30.6", "heat of SiCl2(g)": "-165.6", "heat of SiCl4(liq)": "-687.0",
+    "heat of GeCl4(liq)": "-531.8", "heat of SnCl2(cr)": "-325.1", "heat of SnCl4(liq)": "-511.3",
+    "heat of PbCl2(cr)": "-359.4", "heat of PbCl4(liq)": "-329.3", "heat of SiO(g)": "-99.6",
+    "heat of SiO2(cr quartz)": "-910.9", "heat of GeO(cr brown)": "-212.1", "heat of GeO2(cr hexagonal)": "-551.0",
+    "heat of SnO(cr)": "-285.8", "heat of SnO2(cr)": "-580.7", "heat of PbO(cr red)": "-219.0",
+    "heat of PbO2(cr)": "-277.4", "heat of TlCl(cr)": "-204.14", "heat of TlCl3(cr)": "-315.06",
+    "Au, thousand km in one second": "172.8",
+}
 
 
 def check(show=False):
