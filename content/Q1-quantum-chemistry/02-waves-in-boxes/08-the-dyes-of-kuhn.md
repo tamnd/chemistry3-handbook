@@ -34,9 +34,9 @@ Do your own work first. These are our numbers.
 
 - **The boxes.** 0.948, 1.233, 1.473 and 1.729 nm.
 - **The extra pieces.** 114, 121, 83 and 61 pm. All four are positive, and none is longer than one bond of 139 pm. So the box ends about half a bond farther out on each side than Kuhn's simple rule says. That is a sensible number for a soft wall, and nothing in the calculation forced it to be.
-- **One number.** With 50 pm the model gives 368, 495, 622 and 749 nm. With 120 pm it gives 429, 556, 683 and 811 nm. The best value is 95 pm, or 0.68 of a bond.
-- **What is left.** With 95 pm the four wavelengths are 406, 533, 661 and 788 nm. The errors are −17, −24, +11 and +30 nm. Before, they went from −52 to −104.
-- **The forecast.** 832 nm without the extra length and 915 nm with it. Look at your pattern before you trust either of them.
+- **One number.** With 50 pm the model gives 368, 495, 622 and 749 nm. With 120 pm it gives 429, 556, 683 and 811 nm. The best value is about 95 pm, or 0.68 of a bond.
+- **What is left.** With 95 pm the four wavelengths are 407, 534, 661 and 788 nm. The errors are −16, −23, +11 and +30 nm. Before, they went from −52 to −104.
+- **The forecast.** 832 nm without the extra length and 916 nm with it. Look at your pattern before you trust either of them.
 
 Kuhn did this, too, with the same four dyes. He added two thirds of a bond to the length, because the clouds of the two benzene rings make the walls softer there [@kuhn1949, footnote f]. Our fit gives 0.68.
 
