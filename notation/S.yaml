@@ -26,6 +26,14 @@ conventions:
   - "No figure shows an electron on a track. Electrons are a count on the ring of a shell model, with the words \"a count, not a path\", or a cloud of dots, or arrows in boxes."
   - "A nucleus is drawn too large, and the caption says so."
   - "Protons are red with a plus, neutrons are grey with no sign and electrons are blue with a minus. Metals, non-metals and the elements between have one colour and one pattern each. The helpers in figs/S13/_s13.py have these colours."
+  - "Distances between nuclei are in pm, and 100 pm is 0.1 nm. An energy belongs to one bond or one pair of particles and is in eV; 1 eV for each pair is 96.5 kJ/mol, and this stands only in notes."
+  - "The energy of particles is zero when they are far apart and at rest, and below zero when they are held. To break a bond costs energy, and to make one gives energy out. No page says that a bond stores energy."
+  - "A line between two atoms is a shared pair, and two dots beside an atom are a lone pair. The arrow from one atom to another for a dative bond stands on one page only, because the finished bond is like the others."
+  - "\\delta+ and \\delta- are signs and never numbers. The arrow of a dipole moment goes from the minus end to the plus end, as in P1."
+  - "The state symbols (s), (l), (g) and (aq) stand behind the formula, upright and with no space."
+  - "An angle in a molecule is named by its three atoms, as H-O-H, and has no sign of its own in this shelf."
+  - "Bond is the word for the strong hold in a molecule, a metal, a salt or a giant structure. The weak hold between molecules is a force between molecules, and the hydrogen bond is one of these."
+  - "The four kinds of structure, ionic, metallic, giant covalent and molecular, have one colour and one pattern each. The helpers in figs/S14/_s14.py have them."
   - "The Vietnamese page uses the decimal comma, and the terms of i18n/vi/glossary.yaml."
 
 symbols:
@@ -113,4 +121,53 @@ symbols:
     meaning: half-life
     concept: half-life
     volume: S13/12-unstable-hearts
+    local: false
+  # S14 Bonding and Structure
+  - latex: d
+    macro: ""
+    meaning: distance between two nuclei; the bond length, when the two atoms are joined
+    concept: bond-length
+    volume: S14/01-why-atoms-stick
+    local: false
+  - latex: D
+    macro: ""
+    meaning: bond energy, what you must put in to part the two atoms of one bond; always positive
+    concept: bond-energy
+    volume: S14/01-why-atoms-stick
+    local: false
+  - latex: a
+    macro: ""
+    meaning: edge of the unit cell
+    concept: unit-cell
+    volume: S14/03-the-first-look-inside-a-crystal
+    local: false
+  - latex: \theta
+    macro: ""
+    meaning: angle between the ray and the layer
+    concept: ""
+    volume: S14/03-the-first-look-inside-a-crystal
+    local: true
+  - latex: V
+    macro: ""
+    meaning: volume
+    concept: ""
+    volume: S14/03-the-first-look-inside-a-crystal
+    local: false
+  - latex: \rho
+    macro: ""
+    meaning: density
+    concept: ""
+    volume: S14/03-the-first-look-inside-a-crystal
+    local: false
+  - latex: \chi
+    macro: ""
+    meaning: electronegativity, on the scale of Pauling
+    concept: electronegativity
+    volume: S14/05-unequal-sharing
+    local: false
+  - latex: \mu
+    macro: ""
+    meaning: dipole moment of a molecule
+    concept: dipole-moment
+    volume: S14/05-unequal-sharing
     local: false

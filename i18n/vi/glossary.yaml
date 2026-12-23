@@ -251,6 +251,67 @@ entries:
     home: S13
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  # S14 Bonding and Structure
+  - en: ionic lattice
+    vi: mạng tinh thể ion
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: state symbol
+    vi: kí hiệu trạng thái
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: crystal
+    vi: tinh thể
+    home: S14
+    source: GDPT 2018
+  - en: X-ray diffraction
+    vi: nhiễu xạ tia X
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: lone pair
+    vi: cặp electron riêng
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: double bond
+    vi: liên kết đôi
+    home: S14
+    source: GDPT 2018
+  - en: triple bond
+    vi: liên kết ba
+    home: S14
+    source: GDPT 2018
+  - en: dative bond
+    vi: liên kết cho nhận
+    home: S14
+    source: GDPT 2018
+  - en: valence
+    vi: hoá trị
+    home: S14
+    source: GDPT 2018
+  - en: tetrahedral shape
+    vi: dạng tứ diện
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: giant covalent structure
+    vi: tinh thể nguyên tử
+    home: S14
+    source: choice of this project
+    note: "the word of the older school books; the programme of 2018 has examples only"
+  - en: allotrope
+    vi: dạng thù hình
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: nanoparticle
+    vi: hạt nano
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
   - en: slope
     vi: độ dốc
