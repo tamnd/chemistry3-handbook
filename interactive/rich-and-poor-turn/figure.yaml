@@ -29,14 +29,14 @@ readout:
     digits: 0
 say:
   both:
-    en: "You see a rich part and a poor part of chloromethane. Look for the view with no red."
-    vi: "Bạn thấy cả phần giàu và phần nghèo electron của chloromethane. Hãy tìm hướng nhìn không có màu đỏ."
+    en: "You see a rich part and a poor part of chloromethane. Look for the view with almost no red."
+    vi: "Bạn thấy cả phần giàu và phần nghèo electron của chloromethane. Hãy tìm hướng nhìn gần như không có màu đỏ."
   carbon:
     en: "You look at the end of carbon. The chlorine atom is hidden behind it, and the whole end is poor."
     vi: "Bạn đang nhìn vào đầu carbon. Nguyên tử chlorine bị che phía sau, và cả đầu này đều nghèo electron."
   chlorine:
-    en: "You look at the end of chlorine. From here nothing tells you that the carbon atom behind it is poor."
-    vi: "Bạn đang nhìn vào đầu chlorine. Từ phía này không có gì cho biết nguyên tử carbon phía sau nghèo electron."
+    en: "You look at the end of chlorine. From here almost nothing tells you that the carbon atom behind it is poor."
+    vi: "Bạn đang nhìn vào đầu chlorine. Từ phía này hầu như không có gì cho biết nguyên tử carbon phía sau nghèo electron."
   hidden:
     en: "From here methanol shows no red. Its rich side, at the lone pairs, is turned away from you."
     vi: "Từ phía này methanol không có màu đỏ. Phía giàu electron của nó, nơi có các cặp electron riêng, quay ra xa bạn."
