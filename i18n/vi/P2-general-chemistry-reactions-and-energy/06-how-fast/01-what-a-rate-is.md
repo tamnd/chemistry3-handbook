@@ -1,7 +1,7 @@
 ---
 title: Tốc độ là gì
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/01-what-a-rate-is.md
-source_hash: b209cd70
+source_hash: 6dbc603d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$
 $$
 :::
 
-Hai phân tử khí thành năm phân tử, nên áp suất trong bình kín tăng lên. Một áp kế theo dõi áp suất ấy. Từ mỗi số đo, các tác giả tính xem còn lại bao nhiêu $\ce{N2O5}$ (@sec:fas-gauge cho thấy vì sao việc này cần cẩn thận). Họ ghi lượng đó bằng một áp suất, tức áp suất của riêng khí này khi nó chiếm cả bình mà không có khí nào khác. Dưới đây là sáu trong 16 số đo của lần chạy 26. Đơn vị là milimét thuỷ ngân: \qty{1}{mmHg} bằng 133,322 Pa.
+Hai phân tử khí thành năm phân tử, nên áp suất trong bình kín tăng lên. Một áp kế theo dõi áp suất ấy. Các tác giả đánh dấu các số đo lên đồ thị, vẽ một đường cong qua chúng, rồi lấy các áp suất trong bảng của họ từ đường cong ấy. Từ mỗi áp suất, họ tính xem còn lại bao nhiêu $\ce{N2O5}$ (@sec:fas-gauge cho thấy vì sao việc này cần cẩn thận). Họ ghi lượng đó bằng một áp suất, tức áp suất của riêng khí này khi nó chiếm cả bình mà không có khí nào khác. Dưới đây là sáu trong 16 điểm của lần chạy 26. Đơn vị là milimét thuỷ ngân: \qty{1}{mmHg} bằng 133,322 Pa.
 
 | Thời gian, phút | 3 | 6 | 9 | 12 | 22 | 30 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -30,12 +30,12 @@ Không được điều chế khí này. Nó là chất oxi hoá mạnh, và kh�
 
 ## Tốc độ trong một khoảng thời gian {#sec:fas-average-rate}
 
-Khí phân huỷ nhanh đến mức nào? Lấy hai số đo rồi so sánh. Từ phút 3 đến phút 9, áp suất của $\ce{N2O5}$ giảm $258{,}4 - 148{,}5 = 109{,}9$ mmHg. Tính trung bình, mỗi phút giảm \qty{18.3}{mmHg}. Từ phút 22 đến phút 30 nó giảm 23,3 mmHg, tức là mỗi phút chỉ giảm \qty{2.9}{mmHg}.
+Khí phân huỷ nhanh đến mức nào? Lấy hai điểm rồi so sánh. Từ phút 3 đến phút 9, áp suất của $\ce{N2O5}$ giảm $258{,}4 - 148{,}5 = 109{,}9$ mmHg. Tính trung bình, mỗi phút giảm \qty{18.3}{mmHg}. Từ phút 22 đến phút 30 nó giảm 23,3 mmHg, tức là mỗi phút chỉ giảm \qty{2.9}{mmHg}.
 
 Độ biến thiên chia cho thời gian của nó là [tốc độ trung bình]{.idx}. Trong @fig:fas-two-averages, đó là độ dốc của đường thẳng qua hai điểm của đường cong. Đường thứ nhất dốc, đường thứ hai gần như nằm ngang. Vậy "tốc độ" của phản ứng này không phải là một con số duy nhất. Phản ứng càng chạy càng chậm.
 
 ::: figure fig:fas-two-averages {fig=p2-06-two-averages width=0.8}
-Tốc độ trung bình giảm dần. Lần chạy 26 của [@daniels1921] ở 55 °C: 18,3 mmHg mỗi phút từ phút 3 đến phút 9, và 2,9 từ phút 22 đến phút 30. Đường cong được khớp với cả 16 số đo.
+Tốc độ trung bình giảm dần. Lần chạy 26 của [@daniels1921] ở 55 °C: 18,3 mmHg mỗi phút từ phút 3 đến phút 9, và 2,9 từ phút 22 đến phút 30. Đường cong được khớp với cả 16 điểm.
 :::
 
 Người làm hoá học đếm bằng mol, nên họ cần tốc độ tính bằng số mol trong mỗi lít và mỗi giây. Một chất khí ở áp suất $p$ có nồng độ $c = p/RT$, theo phương trình khí lí tưởng ở tập P1, Chương 13.
@@ -47,12 +47,12 @@ Tốc độ trung bình thứ nhất bằng bao nhiêu mol/(L s)?
 $$ \frac{\Delta p}{R\,T\,\Delta t} = \frac{\Delta p}{\const[4]{R} \times T \times \Delta t} = \qty{1.49e-5}{mol/(L s)}. $$
 Trong một giây, mỗi lít mất đi 15 phần triệu mol $\ce{N2O5}$.
 
-Như thế có chậm không? Lúc đầu khí có áp suất 331,3 mmHg, tức là $\qty{331.3}{mmHg} / (\const[4]{R} \times T) = \qty{0.01619}{mol/L}$. Với tốc độ này, toàn bộ khí sẽ hết sau $\qty{0.01619}{mol/L} / \qty{1.49e-5}{mol/(L s)} = \qty{1090}{s}$, khoảng 18 phút. Bảng cho biết sau 30 phút vẫn còn một ít. Hai điều này khớp nhau, vì tốc độ giảm dần trong lúc phản ứng chạy.
+Như thế có chậm không? Các tác giả tính ra áp suất lúc đầu là 331,3 mmHg, tức là $\qty{331.3}{mmHg} / (\const[4]{R} \times T) = \qty{0.01619}{mol/L}$. Với tốc độ này, toàn bộ khí sẽ hết sau $\qty{0.01619}{mol/L} / \qty{1.49e-5}{mol/(L s)} = \qty{1090}{s}$, khoảng 18 phút. Bảng cho biết sau 30 phút vẫn còn một ít. Hai điều này khớp nhau, vì tốc độ giảm dần trong lúc phản ứng chạy.
 :::
 
 ## Tốc độ tại một thời điểm {#sec:fas-rate-at-a-moment}
 
-Phản ứng nhanh đến mức nào đúng lúc phút thứ 9, chứ không phải trong một khoảng quanh nó? Hãy rút ngắn khoảng thời gian. Các số đo cách nhau một phút hoặc hơn, nên ta dùng đường cong khớp với cả 16 số đo.
+Phản ứng nhanh đến mức nào đúng lúc phút thứ 9, chứ không phải trong một khoảng quanh nó? Hãy rút ngắn khoảng thời gian. Các điểm cách nhau một phút hoặc hơn, nên ta dùng đường cong khớp với cả 16 điểm.
 
 | Khoảng | Độ dài, phút | Độ dốc, mmHg/min |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ Phản ứng nhanh đến mức nào đúng lúc phút thứ 9, chứ không ph�
 Các độ dốc ổn định dần. Đường thẳng qua hai điểm trở thành [tiếp tuyến]{.idx}, đường thẳng chạm vào đường cong ở phút 9 và có cùng hướng với nó tại đó. Độ dốc của tiếp tuyến là đạo hàm $\mathrm{d}p/\mathrm{d}t$ trong math3:N1, Chương 7: ở thời điểm này nó bằng $-13{,}4$ mmHg/min. Trong @fig:fas-tangent-on-curve bạn thấy đường thẳng xoay dần.
 
 ::: figure fig:fas-tangent-on-curve {fig=p2-06-tangent-on-curve width=1 interactive=tangent-on-curve}
-Độ dốc tại một thời điểm. Đường thẳng qua hai điểm cách nhau 12 phút giảm 14,1 mmHg mỗi phút, còn đường cong ở phút 9 giảm 13,4. Hai điểm càng gần nhau thì hai độ dốc càng gần nhau. Các chấm là số đo của lần chạy 26 [@daniels1921], đường cong được khớp với chúng.
+Độ dốc tại một thời điểm. Đường thẳng qua hai điểm cách nhau 12 phút giảm 14,1 mmHg mỗi phút, còn đường cong ở phút 9 giảm 13,4. Hai điểm càng gần nhau thì hai độ dốc càng gần nhau. Các chấm là các điểm của lần chạy 26 [@daniels1921], đường cong được khớp với chúng.
 :::
 
 Dấu trừ cho biết $\ce{N2O5}$ mất đi. Nó không nói rằng phản ứng chạy ngược.
@@ -87,7 +87,7 @@ $$ r = \frac{1}{\nu_\mathrm{J}}\,\frac{\mathrm{d}[\mathrm{J}]}{\mathrm{d}t}. $$ 
 Vì sao mọi chất đều phải cho cùng một $r$? Hãy đếm xem phản ứng đã xảy ra bao nhiêu lần.
 
 ::: derivation der:fas-rate-from-equation (Một tốc độ cho mọi chất) {lean="none: một bước, đạo hàm của một tổng chỉ có một số hạng thay đổi"}
-Gọi $\xi$ là [độ tiến triển của phản ứng]{.idx}: số mol phản ứng, tính theo phương trình đã viết, đã xảy ra cho đến lúc này. Khi độ tiến triển là $\xi$, lượng của J thay đổi $\nu_\mathrm{J}\,\xi$. Gọi $[\mathrm{J}]_0$ là nồng độ của J lúc đầu và $V$ là thể tích. Khi đó
+Gọi $\xi$ là [độ tiến triển của phản ứng]{.idx} trong @def:eqp-extent: số mol phản ứng, tính theo phương trình đã viết, đã xảy ra cho đến lúc này. Khi độ tiến triển là $\xi$, lượng của J thay đổi $\nu_\mathrm{J}\,\xi$. Gọi $[\mathrm{J}]_0$ là nồng độ của J lúc đầu và $V$ là thể tích. Khi đó
 $$ [\mathrm{J}] = [\mathrm{J}]_0 + \frac{\nu_\mathrm{J}\,\xi}{V}. $$
 Thể tích không đổi, nên chỉ $\xi$ phụ thuộc thời gian. Lấy đạo hàm rồi chia cho $\nu_\mathrm{J}$:
 $$ \frac{1}{\nu_\mathrm{J}}\,\frac{\mathrm{d}[\mathrm{J}]}{\mathrm{d}t} = \frac{1}{V}\,\frac{\mathrm{d}\xi}{\mathrm{d}t}. $$

@@ -14,9 +14,11 @@ The vessel must stay closed, because opening it would end the run. And the gas w
 The apparatus of [@daniels1921], drawn again and simplified after their Fig. 1. Not to scale. The gas touches only glass and platinum. The contact shows when the air has the same pressure as the gas, and the manometer measures the air.
 :::
 
-The gauge shows the pressure of everything in the vessel together. We want only the $\ce{N2O5}$. The equation $\ce{N2O5 -> 2NO2 + 1/2 O2}$ connects them: for each molecule that goes, two and a half appear. From 331.3 mmHg at the start this gives $2.5 \times 331.3 = 828$ mmHg at the end.
+The gauge shows the pressure of everything in the vessel together. We want only the $\ce{N2O5}$. The equation $\ce{N2O5 -> 2NO2 + 1/2 O2}$ connects them: for each molecule that goes, two and a half appear. The authors give 331.3 mmHg for the start. From this you expect $2.5 \times 331.3 = 828$ mmHg at the end.
 
-The gauge stopped at 674. Where is the rest? Two molecules of $\ce{NO2}$ can join to one $\ce{N2O4}$, and then they count as one. Each pair takes one molecule out of the count, so 154 mmHg of such pairs are in the vessel at the end. The authors corrected each reading for the pairs. Only then did they know how much $\ce{N2O5}$ was left. @fig:fas-what-the-gauge-shows takes four readings apart.
+The gauge stopped at 674. Where is the rest? Two molecules of $\ce{NO2}$ can join to one $\ce{N2O4}$, and then they count as one. Each pair takes one molecule out of the count, so 154 mmHg of such pairs are in the vessel at the end. The authors corrected each pressure for the pairs. Only then did they know how much $\ce{N2O5}$ was left. @fig:fas-what-the-gauge-shows takes four pressures apart.
+
+Two of these numbers belong together. Nobody read the 331.3. Some of the gas had reacted before anybody could read a pressure, so the authors computed the start from the 674 at the end, with a balance of the pairs from older work. So the 154 mmHg of pairs are no new measurement. They follow from that balance.
 
 ::: figure fig:fas-what-the-gauge-shows {fig=p2-06-what-the-gauge-shows width=0.8}
 Run 26 at 55 °C. The gauge shows the whole bar, and the equation gives the parts. $\ce{NO2}$ and $\ce{N2O4}$ stay together because the gauge cannot tell them apart. Each number is rounded by itself, so a sum can differ by 1.
@@ -24,14 +26,14 @@ Run 26 at 55 °C. The gauge shows the whole bar, and the equation gives the part
 
 ## Three halves {#sec:fas-halves}
 
-Now to your guess. The table in @lab:fas-n2o5 has all 16 readings.
+Now to your guess. The table in @lab:fas-n2o5 has all 16 points.
 
 ::: example ex:fas-half-lives (Three halves from a table)
-At 3 min there are 258.4 mmHg. The half of it is 129.2 mmHg. The readings beside it are 135.6 at 10 min and 113.5 at 12 min. The curve between them passes 129.2 at 10.5 min. So the first half took 7.5 minutes.
+At 3 min there are 258.4 mmHg. The half of it is 129.2 mmHg. The points beside it are 135.6 at 10 min and 113.5 at 12 min. The curve between them passes 129.2 at 10.5 min. So the first half took 7.5 minutes.
 
-The half of 129.2 is 64.6. The readings are 65.4 at 18 min and 45.6 at 22 min, and the curve passes 64.6 at 18.1 min. This half took 7.6 minutes.
+The half of 129.2 is 64.6. The points are 65.4 at 18 min and 45.6 at 22 min, and the curve passes 64.6 at 18.1 min. This half took 7.6 minutes.
 
-The next half goes down to 32.3, a little before the reading 32.0 at 26 min. It ends at 25.9 min and took 7.8 minutes.
+The next half goes down to 32.3, a little before the point 32.0 at 26 min. It ends at 25.9 min and took 7.8 minutes.
 :::
 
 The three times are nearly equal, as @fig:fas-halves shows. So the answer to the question is "the same". It does not matter that less and less gas is left.
@@ -107,7 +109,7 @@ Divide each $c$ by its unit first, and plot the logarithm against the time. If t
 @fig:fas-ln-line shows run 26. The 16 points lie on the line. The best line, found as in @der:fas-slope-error, gives $k = 0.0900 \pm 0.0003$ per minute.
 
 ::: figure fig:fas-ln-line {fig=p2-06-ln-line width=0.8}
-The logarithms of the 16 readings of run 26 lie on one line. The slope is −0.0900 ± 0.0003 per minute, and no residual is larger than 0.031 [@daniels1921].
+The logarithms of the 16 points of run 26 lie on one line. The slope is −0.0900 ± 0.0003 per minute, and no residual is larger than 0.031 [@daniels1921].
 :::
 
 The lower panel shows the [residuals]{.idx}, the distances of the points from the line. The last one is the largest, and it has a plain reason. The authors read the pressure to about 1 mmHg. At 3 minutes this is less than half a percent of what is left. At 38 minutes only 11.3 mmHg are left, and 1 mmHg is 9 percent. A late point in such a graph can be far off by a small mistake, so do not trust it like the others.
@@ -137,7 +139,7 @@ Two reactions with the same first half-life of 7.7 min, computed. The second hal
 For order two the straight graph is $1/c$ against the time. @fig:fas-one-over-bends does this with run 26. The points form a curve. The best line passes above them in the middle and below them at both ends, and on the left it goes below zero, which no pressure can do. One run is enough to say that this reaction does not have the order two.
 
 ::: figure fig:fas-one-over-bends {fig=p2-06-one-over-bends width=0.8}
-The same readings as one over the pressure. The best line misses them, and the residuals form a curve, so this run rules out order two [@daniels1921].
+The same points as one over the pressure. The best line misses them, and the residuals form a curve, so this run rules out order two [@daniels1921].
 :::
 
 Where do we meet order two? In the clock, by the law of 2019. After the switch no vitamin C brings the iodide back, so it falls. Each step of @rxn:fas-slow-step takes two iodide ions, so the iodide $a$ obeys $\mathrm{d}a/\mathrm{d}t = -2k_\mathrm{s}\,a^2$. This is @eq:fas-second-order-rate with $k_2 = 2k_\mathrm{s}$. For the third mixture the half-life is $1/(2k_\mathrm{s}\,m_0) = 128$ s, with the constant 0.57 of the authors. @fig:fas-iodine-after-the-switch shows the calculated curve. Nobody measured it. The glass is dark blue by then, and it hides what goes on.

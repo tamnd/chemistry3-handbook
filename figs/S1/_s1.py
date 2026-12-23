@@ -2,7 +2,7 @@
 
 One look for the whole volume. Each material has a colour and a pattern, so that a child also finds it in a grey print:
 wood has grain, metal has white shine, plastic has dots, glass has two bright strokes, pottery has a blue glaze line,
-paper has ruled lines, cloth has a weave, rubber has a zigzag, stone has speckles. Three silly ones come on top for
+paper has ruled lines, kitchen paper has a net of dents, cloth has a weave, rubber has a zigzag, stone has speckles. Three silly ones come on top for
 Chapter 1: chocolate has squares, wool has stitches, ice has cracks.
 
 The people have fixed clothes. Mai: black hair, red shirt, blue trousers. Sam: curly hair, green and white stripes, grey
@@ -36,6 +36,8 @@ MATERIALS = {
     "glass": ("#DDF2FB", "#4C93B5", "#FFFFFF"),
     "pottery": ("#FBF4E6", "#4C4A55", "#2F6DB5"),
     "paper": ("#FFFFFF", "#5B6472", "#A9BBD6"),
+    "kitchen paper": ("#FFFFFF", "#5B6472", "#B9CFE4"),
+    "sponge": ("#F6D465", "#8A6A1E", "#D9AE3A"),
     "cloth": ("#A894DC", "#4B3A86", "#D6CBF2"),
     "rubber": ("#3F8F68", "#1C4A35", "#9AD3B5"),
     "stone": ("#B4AFA8", "#55504A", "#6F6962"),
@@ -201,6 +203,11 @@ def pattern(a, poly, material, along=0.0, seed=1, step=1.0):
         lines(0.17, 0.025, 1.3, 0.8)
     elif material == "paper":
         lines(0.2, width=0.7)
+    elif material == "kitchen paper":                       # soft paper with a net of small dents
+        co, si = math.cos(math.radians(along + 45)), math.sin(math.radians(along + 45))
+        lines(0.3, width=1.0)
+        co, si = -si, co
+        lines(0.3, width=1.0)
     elif material == "cloth":
         lines(0.13, width=0.6)
         co, si = -si, co
@@ -437,10 +444,83 @@ def thing(a, name, material):
         a.made(np.array([(-0.55, 0.1), (0.55, 0.1), (0.55, 1.35), (0.85, 1.1), (1.2, 1.5), (0.55, 2.15), (0.28, 2.2), (0, 2.02), (-0.28, 2.2), (-0.55, 2.15), (-1.2, 1.5), (-0.85, 1.1), (-0.55, 1.35)]), material)
     elif name == "sheet":
         a.made(box(-0.8, 0.05, 0.8, 2.2, 0.02), material)
+    elif name == "sponge":
+        a.made(box(-1.15, 0.05, 1.15, 1.25, 0.25), material)
+        for x, y, r in ((-0.8, 0.95, 0.13), (-0.35, 0.4, 0.17), (0.1, 0.9, 0.11), (0.45, 0.45, 0.14), (0.85, 0.9, 0.15), (-0.85, 0.35, 0.09), (0.9, 0.3, 0.08), (-0.25, 0.95, 0.08)):
+            a.shape(oval((x, y), r, 0.8 * r), line, None, opacity=0.55)
+    elif name == "board":                                   # a flat board that lies
+        a.made(np.array([(-1.2, 0.18), (1.2, 0.18), (0.95, 0.75), (-0.95, 0.75)]), material)
+        a.made(box(-1.2, 0.0, 1.2, 0.2, 0.02), material, seed=2)
+    elif name == "bottle":                                  # it stands, with its lid on
+        a.made(spline([(-0.5, 0.05), (0, 0.02), (0.5, 0.05), (0.52, 0.9), (0.46, 1.4), (0.2, 1.85), (0.18, 2.1), (-0.18, 2.1), (-0.2, 1.85), (-0.46, 1.4), (-0.52, 0.9)]), material)
+        a.shape(box(-0.24, 2.05, 0.24, 2.32, 0.05), "#FFFFFF", line, 1.1)
+    elif name == "bowl":
+        a.made(spline([(-1.15, 1.0), (-1.0, 0.45), (-0.5, 0.06), (0, 0.02), (0.5, 0.06), (1.0, 0.45), (1.15, 1.0), (0, 0.94)]), material)
+        a.shape(oval((0, 1.0), 1.15, 0.2), line, line, 1.2, opacity=0.4)
     elif name == "swatch":
         a.made(box(-1.0, 0.0, 1.0, 1.5, 0.12), material)
     else:
         raise ValueError(f"_s1.thing: no thing {name}")
+
+
+def apple(a):
+    """An apple with a stalk and a leaf, 1.7 units wide, on the line y = 0."""
+    a.shape(spline([(-0.25, 0.02), (0, 0.08), (0.25, 0.02), (0.75, 0.35), (0.85, 0.95), (0.5, 1.4), (0, 1.25), (-0.5, 1.4), (-0.85, 0.95), (-0.75, 0.35)]), "#D8392F", INK, 1.2)
+    a.stroke([(-0.6, 1.05), (-0.62, 0.8), (-0.55, 0.6)], "#FFFFFF", 2.2)
+    a.stroke([(0, 1.22), (0.03, 1.5), (0.12, 1.72)], "#5B3A1E", 2.6)
+    a.shape(spline([(0.08, 1.5), (0.35, 1.78), (0.75, 1.72), (0.45, 1.5)]), "#3E9B5B", INK, 1.0)
+
+
+def flat(a, material, w=1.0, seed=1):
+    """A square piece of a material that lies on a table and is seen a little from above, 2 w units wide, round (0, 0)."""
+    a.made(dense([(-w, -0.24 * w), (w, -0.24 * w), (0.74 * w, 0.24 * w), (-0.74 * w, 0.24 * w)], 0.2), material, seed=seed, width=1.1)
+
+
+def sieve(a, material=None, drips=0, w=0.95):
+    """A kitchen sieve of blue plastic that sits on bowl(a), with a piece of a material in it, and `drips` drops that
+    fall from below into the bowl. Its handle is on the right, and its rim is at y = 1.18."""
+    blue, line = "#CFE0F5", "#3D66A8"
+    dish = spline([(-1.12, 1.15), (-0.95, 0.8), (-0.5, 0.56), (0, 0.5), (0.5, 0.56), (0.95, 0.8), (1.12, 1.15)], closed=False)
+    a.shape(dish, blue, None, opacity=0.8)
+    for x in np.arange(-0.9, 0.95, 0.15):
+        _runs(a, dish, [(x, y) for y in np.arange(0.4, 1.2, 0.02)], line, 0.5)
+    for y in (0.65, 0.8, 0.95):
+        _runs(a, dish, [(x, y) for x in np.arange(-1.2, 1.2, 0.02)], line, 0.5)
+    a.stroke(dish, line, 1.3, soft=False)
+    a.shape(tube([(1.15, 1.18), (2.15, 1.3)], 0.17), blue, line, 1.2)
+    a.shape(oval((0, 1.18), 1.2, 0.27), "#EEF4FC", line, 1.6)
+    if material:
+        flat(a.sub((0, 1.18)), material, w)
+    for k in range(drips):
+        drop(a, ((0, -0.22, 0.24)[k], (0.36, 0.3, 0.32)[k]), 0.085)
+
+
+def hoops(c, places, words, colours=("#3F78B5", "#C2562E")):
+    """One or two hoops with a word over each. A place is (x, y, rx, ry) in centimetres. Draw the things after it."""
+    a = Art(c)
+    for (x, y, rx, ry), col in zip(places, colours, strict=False):
+        a.shape(oval((x, y), rx, ry, n=90), col, None, opacity=0.1)
+    for (x, y, rx, ry), col, w in zip(places, colours, words, strict=False):
+        a.c.path(oval((x, y), rx, ry, n=90), closed=True, color=col, width=3.0, layer=MAIN)
+        a.word((x, y + ry + 0.42), w)
+
+
+def weave(a, r, w=0.62, gap=0.0, holes="#FFF6E3"):
+    """Cloth as a hand lens shows it: threads that go over and under each other, in the circle of radius r round the
+    middle of a. A thread comes after each w, and `gap` is the part of w that is a hole."""
+    def cut(pts):
+        d = np.hypot(*np.asarray(pts, float).T)
+        return np.asarray(pts, float) * np.minimum(1, r / np.maximum(d, 1e-9))[:, None]
+
+    line, n, t = MATERIALS["cloth"][1], int(r / w) + 1, 0.5 * w * (1 - gap)
+    a.shape(oval((0, 0), r, r, n=80), holes if gap else "#6E5BB0", None)
+    for i in range(-n, n + 1):
+        for j in range(-n, n + 1):
+            x, y, over = i * w, j * w, (i + j) % 2 == 0
+            if math.hypot(x, y) > r + 0.55 * w:
+                continue
+            u, v = (w - t, t) if over else (t, w - t)
+            a.shape(cut(dense([(x - u, y - v), (x + u, y - v), (x + u, y + v), (x - u, y + v)], 0.08)), "#C3B4EC" if over else "#A894DC", line, 0.9)
 
 
 def card(c, x0, y0, x1, y1, words="", fill="#FFFFFF"):
@@ -668,6 +748,6 @@ def strip(c, n, width, height, gap=0.3, wall=WALL, x0=0.05, top=None, behind=Non
     return out
 
 
-__all__ = ["CM", "COLOURS", "INK", "LABEL", "MAIN", "MATERIALS", "STRUT", "TEA", "WATER", "WATER_EDGE", "WORD", "Art", "bowl", "box", "card", "dense", "drop", "ground",
-           "hand", "inside", "jug", "lens", "number", "oval", "page", "pattern", "person", "pot", "puddle", "shadow", "soft", "spline", "spoon", "steam", "strip", "table", "teddy",
-           "thing", "towel", "tube"]
+__all__ = ["CM", "COLOURS", "INK", "LABEL", "MAIN", "MATERIALS", "PEOPLE", "STRUT", "TEA", "WATER", "WATER_EDGE", "WORD", "Art", "apple", "bowl", "box", "card", "dense", "drop",
+           "flat", "ground", "hand", "hoops", "inside", "jug", "lens", "number", "oval", "page", "pattern", "person", "pot", "puddle", "shadow", "sieve", "soft", "spline",
+           "spoon", "steam", "strip", "table", "teddy", "thing", "towel", "tube", "weave"]
