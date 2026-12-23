@@ -33,7 +33,7 @@ $$ \text{C:}\ \frac{40.0}{12.01} = 3.33\ \text{mol}, \quad \text{H:}\ \frac{6.7}
 What the four steps found. For each carbon atom there are two hydrogen atoms and one oxygen atom, whatever the size of the crumb.
 :::
 
-You see what went wrong with $\ce{C6HO8}$. Six and a half grams of hydrogen look like little. But hydrogen atoms are so light that these few grams are the largest number of atoms on the slip.
+You see what went wrong with $\ce{C6HO8}$. Not quite seven grams of hydrogen look like little. But hydrogen atoms are so light that these few grams are the largest number of atoms on the slip.
 
 ::: informal (In this book we say)
 The *simplest formula* gives the ratio of the atoms in the smallest whole numbers. Books also say *empirical formula*. "Empirical" means that it comes from a measurement.
