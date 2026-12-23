@@ -276,7 +276,9 @@ def blend(x, T, p):
 
 def measured(gas, T):
     """(p, pV/(RT), phi) along a measured line, with B at the pressure zero and the area taken in small steps."""
-    q = [(0.0, look(LOW[gas], T) / 1000 / (R * T))] + [(p, (p * v / (R * T) - 1) / p) for p, v, _ in LINES[gas, T]]
+    top = LOW[gas][-1][0]                       # the table of ammonia ends at 720 K, 3 K too early
+    assert T < top + 4
+    q = [(0.0, look(LOW[gas], min(T, top)) / 1000 / (R * T))] + [(p, (p * v / (R * T) - 1) / p) for p, v, _ in LINES[gas, T]]
     out, s = [(0.0, 1.0, 1.0)], 0.0
     for a, b in zip(q, q[1:]):
         s += (b[0] - a[0]) * (a[1] + b[1]) / 2

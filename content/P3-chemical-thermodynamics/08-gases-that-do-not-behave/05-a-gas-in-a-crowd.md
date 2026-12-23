@@ -74,7 +74,7 @@ You should not trust a guess with $k_{ij} = 0$ for nothing. In 1940 three chemis
 $pV_\mathrm{m}/(RT)$ of a mixture with 17.4 % ammonia, 20.7 % nitrogen and 62.0 % hydrogen at 300 °C. The points are measured [@kazarnovskiy1940], and the curve is computed with all $k_{ij} = 0$.
 :::
 
-At 100 bar the equation is 0.6 percent too low, at 280 bar 1.5 percent, and above 1100 bar nearly 6 percent. The authors give their own error as up to one percent. So up to 300 bar the simple guess is good enough for a first design, and above that it is not. One thing you should know: the authors did not weigh the gas. They took its amount from their first reading and another equation of state. An error there would move all points together.
+At 100 bar the equation is 0.6 percent too low, at 280 bar 1.5 percent, and above 1100 bar 5.5 percent. The authors give their own error as up to one percent. So up to 300 bar the simple guess is good enough for a first design, and above that it is not. One thing you should know: the authors did not weigh the gas. They took its amount from their first reading and another equation of state. An error there would move all points together.
 
 @fig:fug-steps has the way that you go for any gas in any mixture.
 

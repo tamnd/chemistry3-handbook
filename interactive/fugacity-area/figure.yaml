@@ -1,0 +1,31 @@
+# P3, chapter 8. Carbon dioxide at 320 K. The function (pV/(RT) - 1)/p comes from the volumes at 5, 10, ... 100 bar in data/P3/real-gases and at zero from
+# B/(RT); the area is the sum of strips of 5 bar with straight tops. The still picture is figs/P3/p3-08-fugacity-area.py.
+inputs:
+  - key: p
+    label: {en: "Pressure, <var>p</var> (bar)", vi: "Áp suất, <var>p</var> (bar)"}
+    min: 0
+    max: 100
+    step: 5
+    start: 50
+readout:
+  - key: area
+    label: {en: "Area, ln <var>φ</var>", vi: "Diện tích, ln <var>φ</var>"}
+    digits: 3
+  - key: phi
+    label: {en: "<var>φ</var>", vi: "<var>φ</var>"}
+    digits: 3
+  - key: f
+    label: {en: "Fugacity, <var>f</var>", vi: "Fugacity, <var>f</var>"}
+    unit: "bar"
+    digits: 1
+say:
+  none:
+    en: "No pressure, no area. The gas is ideal here, and φ is 1."
+    vi: "Áp suất bằng không thì diện tích cũng bằng không. Ở đây khí là lý tưởng và φ bằng 1."
+  some:
+    en: "The curve lies below zero, so the area is negative and φ is smaller than 1. The curve itself does not begin at zero: at zero pressure it stands at B/(RT)."
+    vi: "Đường cong nằm dưới số không, nên diện tích âm và φ nhỏ hơn 1. Bản thân đường cong không bắt đầu từ không: ở áp suất không nó bằng B/(RT)."
+  end:
+    en: "At 100 bar the gas has the chemical potential of an ideal gas at 62 bar."
+    vi: "Ở 100 bar, khí này có thế hóa học bằng của khí lý tưởng ở 62 bar."
+checks: []

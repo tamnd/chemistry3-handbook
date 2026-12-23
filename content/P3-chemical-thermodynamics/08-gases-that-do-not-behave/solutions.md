@@ -15,7 +15,7 @@ title: Solutions
 1. It lies too high: the area below it is the larger one. So $\mu$ of the gas is above that of the liquid. The gas goes over into the liquid until none is left.
 2. One. 48 °C is above the critical temperature, so there is no loop.
 3. $335/304.1 = 1.10$, so 165 K.
-4. Because a squeeze lowers its pressure. A place that is a little denser by chance gets pressed together more, and the stuff falls into two parts.
+4. Because a squeeze lowers its pressure. A place that is a little denser by chance gets pressed together more, and the substance falls into two parts.
 :::
 
 ::: answer chk:fug-b
@@ -206,7 +206,7 @@ His numbers are right, and his conclusion is not. At 0.08 L/mol van der Waals is
 | 0.15 | 89.2 | 86.8 | −2.4 | 88.7 | −0.5 |
 | 0.20 | 78.9 | 78.5 | −0.4 | 77.8 | −1.1 |
 
-3. For example: "At 0.10 your curve crosses the measured one, and at a crossing each curve is right. A little to the left it is wrong by 37 bar. Compare the whole range that you need." He has a point too: at 0.20 and above, van der Waals is as good as the younger equation or better. One good point proves nothing when the curve only passes through it. A test needs points that lie on both sides, and best of all points that nobody used to choose the constants.
+3. For example: "At 0.10 your curve crosses the measured one, and at a crossing each curve is right. A little to the left it is wrong by 37 bar. Compare the whole range that you need." He has a point too: at 0.20 and above, van der Waals is as good as the younger equation or better. One good point says little when the curve only passes through it. A test needs points that lie on both sides, and best of all points that nobody used to choose the constants.
 :::
 
 ::: hint exr:fug-lever-in-the-tube

@@ -5,13 +5,13 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Eight years after Andrews's lecture, on 24 December 1877, the French Academy met in Paris. The members heard two messages. Louis Cailletet, who owned an ironworks at Châtillon-sur-Seine, had written on 2 December. He had cooled oxygen to about −29 °C, pressed it to 300 atmospheres, and then let the pressure go at once. "I see no liquid, but a mist so dense that I infer the presence of a vapor very near its point of liquefaction." And there was a telegram from Geneva. Raoul Pictet had liquefied oxygen at 320 atmospheres and −140 °C. While they sat there, a second telegram came. He had done it again before witnesses [@hardin1899, pages 113 to 118].
+Eight years after Andrews's lecture, on 24 December 1877, the French Academy met in Paris. The members heard two messages. Louis Cailletet, who owned an ironworks at Châtillon-sur-Seine, had written on 2 December. He had cooled oxygen to about −29 °C, pressed it to 300 atmospheres, and then let the pressure go at once. He saw no liquid, "but a mist so dense that I infer the presence of a vapor" about to turn liquid. And there was a telegram from Geneva. Raoul Pictet had liquefied oxygen at 320 atmospheres and −140 °C. While they sat there, a second telegram came. He had done it again before witnesses [@hardin1899, pages 113 to 118].
 
-You can say now why both of them needed the cold. The top of the dome of oxygen lies at −119 °C. Pictet was below it from the start. Cailletet was not, and at −29 °C all the pressure of the world would have given him nothing. It was the *sudden release* that cooled his gas far enough. The gas did work on what was in front of it, and paid with its own energy. A journal of the time saw at once where his tube came from: it closely resembled the one of Andrews [@nature1878].
+You can say now why both of them needed the cold. @fig:fug-liquid-air has their two ways. The top of the dome of oxygen lies at −119 °C. Pictet was below it from the start. Cailletet was not, and at −29 °C all the pressure of the world would have given him nothing. It was the *sudden release* that cooled his gas far enough. The gas did work on what was in front of it, and paid with its own energy. A journal of the time saw at once where his tube came from: it closely resembled the one of Andrews [@nature1878].
 :::
 
 ::: figure fig:fug-liquid-air {fig=p3-08-liquid-air width=0.95}
-Two ways under the dome of oxygen in December 1877. Pictet cooled first and pressed. Cailletet pressed and then let go. The end of Cailletet's way is not known, so it is dashed. The curve of boiling is computed with the equation of Peng and Robinson.
+Two ways to liquid oxygen, December 1877. Pictet cooled first and pressed. Cailletet pressed and then let go. The end of Cailletet's way is not known, so it is dashed. The curve of boiling is computed with the equation of Peng and Robinson.
 :::
 
 Van der Waals was a school teacher before he became a doctor in 1873. His thesis had the title of Andrews's lecture in it, the continuity of gas and liquid, and it gave one equation for both [@nobel1910]. In his Nobel lecture he still spoke of the molecules as things whose existence he had to defend [@vanderwaals1910].

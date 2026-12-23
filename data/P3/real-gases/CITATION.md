@@ -8,7 +8,7 @@ These are not readings. The page computes them for each gas from an equation of 
 
 | File | What it holds |
 | --- | --- |
-| `extract/isotherms.csv` | `gas`, `T_K`, `p_bar`, `V_L_mol` (the volume of one mole in L) and `state` (the word of the page). Carbon dioxide at the six temperatures of Andrews 1869 up to 115 bar, at 320 K, and at 0 °C and 1 atm; He, H2, N2, CH4 and CO2 at 298.15 K up to 1000 bar; H2, N2, CO2 and NH3 at 723.15 K up to 1000 bar; N2 and O2 at 284.01 K from 40 to 60 bar; N2, Ar, CH4, CO2, NH3 and H2O at 1.1, 1.2 and 1.5 times the critical temperature up to 6 times the critical pressure |
+| `extract/isotherms.csv` | `gas`, `T_K`, `p_bar`, `V_L_mol` (the volume of one mole in L) and `state` (the word of the page). Carbon dioxide at the six temperatures of Andrews 1869 up to 115 bar, at 320 K, and at 0 °C and 1 atm; He, H2, N2, CH4 and CO2 at 298.15 K up to 1000 bar; H2, N2, CO2 and NH3 at 723.15 K up to 1000 bar; N2 and O2 at 284.01 K from 40 to 60 bar; N2 at 150, 175, 200, 225, 250, 275 and 310 K from 20 to 400 bar; N2, Ar, CH4, CO2, NH3 and H2O at 1.1, 1.2 and 1.5 times the critical temperature up to 6 times the critical pressure |
 | `extract/one-bar.csv` | He, H2, N2, CO2 and NH3 at 1 bar: `gas`, `T_K`, `V_L_mol`, `throttle_K_bar` (the coefficient of Joule and Thomson in K/bar) and `state` |
 | `extract/co2-boiling.csv` | the boiling line of carbon dioxide from 216.59 K to the critical point: `T_K`, `p_bar`, `V_liquid_L_mol`, `V_vapour_L_mol` |
 | `extract/critical.csv` | the critical point of eight gases: `gas`, `T_K`, `p_bar`, `V_L_mol`, and `p_at_0.7_bar`, the boiling pressure at 0.7 of the critical temperature, between two rows of the page |

@@ -33,5 +33,5 @@ Below 100 bar it holds for carbon dioxide and methane. Helium and hydrogen are l
 :::
 
 ::: figure fig:fug-always-smaller {fig=p3-08-misconception-real-gas-is-always-smaller width=0.95}
-Where nitrogen takes less room than an ideal gas, and where it takes more. On the line the two are equal. The line starts at the Boyle temperature. Computed with the equation of Peng and Robinson.
+Where nitrogen takes less room than an ideal gas, and where it takes more. On the line the two are equal. The line ends at the Boyle temperature. The points are from [@nistgas2026].
 :::

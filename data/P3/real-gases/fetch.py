@@ -42,6 +42,7 @@ def questions():
     out += [isotherm(g, 298.15, 0, 1000, 20) for g in ("He", "H2", "N2", "CH4", "CO2")]
     out += [isotherm(g, 723.15, 0, 1000, 25) for g in ("H2", "N2", "CO2", "NH3")]
     out += [isotherm(g, 284.01, 40, 60, 5) for g in ("N2", "O2")]
+    out += [isotherm("N2", t, 20, 400, 20) for t in (150, 175, 200, 225, 250, 275, 310)]
     for g in REDUCED:
         t, p = CRITICAL[g]
         out += [isotherm(g, round(x * t, 2), round(p / 5, 3), round(6 * p, 3), round(p / 5, 3)) for x in (1.1, 1.2, 1.5)]
