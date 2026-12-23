@@ -18,7 +18,7 @@ $$ x_i = \frac{w_i}{w_1 + w_2 + w_3 + \ldots}. $$ {#eq:trn-share}
 :::
 
 ::: lean der:trn-share-of-a-shape
-**A computer checked this.** Lean checked @eq:trn-share for any number of conformers. The shares add up to 1, and the lower of two conformers always has the larger share. It also checked that the ratio of two shares needs only the difference of their energies. So you may count the energy from any zero you like. The weight $\mathrm{e}^{-E/(RT)}$ itself is the law of Boltzmann. It went in as it is.
+**A computer checked this.** Lean checked @eq:trn-share for any number of conformers. The shares add up to 1, and the lower of two conformers always has the larger share. It also checked that the ratio of two shares needs only the difference of their energies. So you may count the energy from any zero you like. Two things went in as they are: the law of Boltzmann, and that all valleys are equally wide.
 :::
 
 If several conformers have the same energy, each of them stands in the sum by itself. Butane has two gauche forms, a left one and a right one, so the weight of gauche stands there twice. To forget the second one is the most common mistake in this sum.

@@ -43,7 +43,7 @@ So the image in $N$ is the thing itself in another position. Turn it back, and i
 :::
 
 ::: lean der:mir-plane
-**A computer checked this.** Lean checked it for any set of points in space, so for any molecule in a fixed shape. If the mirror in one plane brings the thing onto itself, then turns and shifts bring it onto its image in any other plane through the same point. Lean did not need the plane itself. Any movement that changes the hand and brings the thing onto itself takes the hand away too.
+**A computer checked this.** Lean checked it for any molecule in a fixed shape, with one set of points in space for each kind of atom. If the mirror in one plane brings the thing onto itself, then turns and shifts bring it onto its image in any other plane through the same point, each atom onto a place of its own kind. Lean did not need the plane itself. Any movement that changes the hand and brings the thing onto itself takes the hand away too.
 :::
 
 With molecules it goes in the same way. @fig:mir-plane-molecule has propan-2-ol, the alcohol of many hand gels. The plane goes through the middle carbon atom, its hydrogen atom and the whole OH group. One $\ce{CH3}$ is on the left and the other on the right. Propan-2-ol has no hand.

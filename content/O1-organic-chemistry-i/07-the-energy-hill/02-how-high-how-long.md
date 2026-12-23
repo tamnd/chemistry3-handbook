@@ -86,7 +86,7 @@ $$ \frac{\text{amount of B}}{\text{amount of C}} = \frac{e^{-\Delta G^\ddagger_\
 :::
 
 ::: lean der:hil-ratio-from-difference
-**A computer checked this.** Lean checked @eq:hil-ratio for all heights and each temperature above zero, and that the lower pass always wins. One thing went in as it is: both ways have the same number of tries. In real reactions the two numbers differ, often by a small factor.
+**A computer checked this.** Lean checked the step from the two rates to @eq:hil-ratio, for all heights and each temperature above zero. The lower pass always has the larger constant. Two things went in as they are: at the start there is no B and no C, and both ways have the same number of tries. In real reactions the two numbers differ, often by a small factor.
 :::
 
 Only the *difference* of the two hills counts. Whether they are 60 and 66 or 120 and 126 kJ/mol high changes the time that you wait, and not the shares that you find.
