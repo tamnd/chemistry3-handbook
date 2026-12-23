@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The paper in which Gosset gave his curve to the world has the title "The Probable Error of a Mean" [@student1908]. A probable error was a common width at that time, and it is a fifth meaning of ±. It holds *half* of the cases (@fig:rep-probable-error). For a bell, the probable error is 0.674 standard deviations.
+The paper in which Gosset gave his curve to the world has the title "The Probable Error of a Mean" [@student1908]. A [probable error]{.idx} was a common width at that time, and it is a fifth meaning of ±. It holds *half* of the cases (@fig:rep-probable-error). For a bell, the probable error is 0.674 standard deviations.
 
 Gosset uses it as a ruler that all his readers know. He writes that odds of 50 to 1 correspond "to three times the probable error in the normal curve", and that such a result would be considered significant for most purposes [@student1908]. You can check him. Three times 0.674 is 2.02 standard deviations. A bell has 2.2 percent of its area above that point, so the odds are about 45 to 1. The factor 2 of this chapter is an old friend with a new name.
 

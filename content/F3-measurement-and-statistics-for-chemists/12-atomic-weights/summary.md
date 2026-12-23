@@ -21,8 +21,8 @@ Two ways to an atomic weight of hydrogen. A measurement of the sample gives a va
 
 | Formula | Number | It holds when |
 | ------------------------ | ------------ | ------------------------------ |
-| $\overline{m} = x_1 m_1 + x_2 m_2$ | @eq:awt-weight | always; more isotopes bring more terms |
-| $x_2 = \frac{\overline{m} - m_1}{m_2 - m_1}$ | @eq:awt-share | there are only two isotopes |
+| $\bar{m} = x_1 m_1 + x_2 m_2$ | @eq:awt-weight | always; more isotopes bring more terms |
+| $x_2 = \frac{\bar{m} - m_1}{m_2 - m_1}$ | @eq:awt-share | there are only two isotopes |
 | $\delta = \frac{R}{R_\mathrm{std}} - 1$ | @eq:awt-delta | always; it is a definition |
 | $1.57\times 10^{-7}$ for each per mill | @eq:awt-step | hydrogen near the standard water; the bend is far below any measurement |
 | $u = \frac{b - a}{\sqrt{12}}$ | @eq:awt-interval | you know nothing about the sample except that it is normal |
@@ -36,7 +36,7 @@ The third line has a use far beyond hydrogen. Wherever a machine has an unknown 
 | Symbol | Meaning and unit | Where |
 | ------------ | -------------------------------------------- | ------------ |
 | $A_\mathrm{r}$ | atomic weight, no unit | @sec:a-mean-with-weights |
-| $\overline{m}$, $m_1$, $m_2$ | mean mass of the atoms, masses of the two isotopes, u | @sec:a-mean-with-weights |
+| $\bar{m}$, $m_1$, $m_2$ | mean mass of the atoms, masses of the two isotopes, u | @sec:a-mean-with-weights |
 | $x_1$, $x_2$ | shares of the isotopes, no unit | @sec:a-mean-with-weights |
 | $R$, $R_\mathrm{std}$ | heavy atoms for each light atom, in the sample and in the standard, no unit | @sec:the-delta |
 | $\delta$ | isotope delta, in ‰ | @sec:the-delta |

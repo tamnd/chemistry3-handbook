@@ -13,7 +13,7 @@ The thirteen chapters. A line on the left joins a chapter to a later one that us
 :::
 
 - **The whole book:** Chapters 1 to 13, in this order. Chapter 2 on units can also wait until you need it.
-- **A report for next week:** Chapters 1, 3, 5, 6, 7 and 9. This way takes you from a reading to a last line with a ±, and to a calibration line. In a hurry, begin with Section 7.6. It is one page with everything that a report must say.
+- **A report for next week:** Chapters 1, 3, 5, 6, 7 and 9. This way takes you from a reading to a last line with a ±, and to a calibration line. In a hurry, begin with @sec:rep-sentence. It is one page with everything that a report must say.
 - **I read papers:** Chapters 3 and 7 to 11. This way is for the *p*, the error bars and the $r^2$ of other people. It borrows the words of Chapter 1 and the rule of squares from Chapter 6. When you meet them, read the two summaries.
 
 Each chapter says in one sentence what it borrows from an earlier one. So you can open the book in the middle and still follow.

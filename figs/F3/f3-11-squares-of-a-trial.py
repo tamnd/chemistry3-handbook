@@ -5,7 +5,7 @@ from _f3_11 import BOTH, E_BOTH, E_IN, E_OUT, IN, OUT, S_BOTH, S_IN, S_OUT, tint
 from chb.figlib import FULL, figure
 
 
-@figure("f3-11-squares-of-a-trial", size=(FULL, 1.75), aspect="equal",
+@figure("f3-11-squares-of-a-trial", size=(FULL, 1.75), aspect="equal", kind="drawing",
         alt="Two triangles with a right angle, drawn to the same scale. In the left one the short sides are 27.6 and 6.4 and the long side is 28.4. "
             "In the right one the short sides are 12.9 and 6.8 and the long side is 14.6.")
 def squares_of_a_trial(c):
