@@ -25,7 +25,7 @@ chbFigure("grams-in-grams-out", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var n = v.m / 84.01;
-      return { n: n, g: n * 44.01, say: v.m < 3 ? "little" : v.m < 7 ? "cup" : "much" };
+      return { n: n, g: n * 44.01, say: v.m < 3 ? "little" : v.m <= 5 ? "cup" : "much" };
     },
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", soda = vi ? "muối nở" : "baking soda", n = t.num(m.n, three(m.n)) + " mol";
