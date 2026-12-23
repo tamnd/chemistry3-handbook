@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure a1-06-davies-bends from figs/A1/a1-06-davies-bends.py, function bends; fig:act-davies -->
-<metadata id="m3-figure">{"name": "a1-06-davies-bends", "source": "figs/A1/a1-06-davies-bends.py", "function": "bends", "labels": ["fig:act-davies"], "sha256": "a4ffd3d4fc580a5b334444d826392b6563e74c13946696b49e2932827b59fb88", "kind": "graph", "alt": "The activity coefficient against the ionic strength from 0 to 1 mol/L. For each of one, two and three charges a solid curve of Davies falls fast, gets flat and rises a little, and a dashed curve of the limiting law goes on falling. Dots for table salt lie near the upper solid curve up to 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-davies-bends", "source": "figs/A1/a1-06-davies-bends.py", "function": "bends", "labels": ["fig:act-davies"], "sha256": "8ef2c82471e406a567310acba5f8859c572db549c2969e839f9644ec480a49d3", "kind": "graph", "alt": "The activity coefficient against the ionic strength from 0 to 1 mol/L. For each of one, two and three charges a solid curve of Davies falls fast, gets flat and rises a little, and a dashed curve of the limiting law goes on falling. Dots for table salt lie near the upper solid curve up to 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

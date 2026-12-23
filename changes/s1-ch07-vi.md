@@ -1,0 +1,1 @@
+- Added: Chapter 7 of S1, "Sticks to a Magnet", in Vietnamese, with the Vietnamese labels of 16 figures.

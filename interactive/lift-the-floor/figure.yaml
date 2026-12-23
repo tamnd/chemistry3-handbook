@@ -1,0 +1,42 @@
+# F5, chapter 4. Two bars for 102 and 100, both invented, on an axis whose lower end the reader moves. The length of a bar is its number minus the lower end.
+# The still picture is figs/F5/f5-04-truth.py (f5-04-lift-the-floor).
+inputs:
+  - key: floor
+    label: {en: "The axis begins at", vi: "Trục bắt đầu từ"}
+    min: 0
+    max: 99
+    step: 1
+    start: 95
+readout:
+  - key: bars
+    label: {en: "First bar over second bar", vi: "Cột thứ nhất chia cột thứ hai"}
+    digits: 2
+  - key: numbers
+    label: {en: "First number over second number", vi: "Số thứ nhất chia số thứ hai"}
+    digits: 2
+say:
+  "true":
+    en: "The axis begins at zero. The bars say the same as the numbers."
+    vi: "Trục bắt đầu từ không. Các cột nói đúng điều mà các con số nói."
+  small:
+    en: "The floor is up, but the two bars still look almost alike."
+    vi: "Sàn đã nâng lên, nhưng hai cột trông vẫn gần như nhau."
+  large:
+    en: "The eye now sees a first bar that is {bars} times as long. The numbers have not changed."
+    vi: "Giờ mắt thấy cột thứ nhất dài gấp {bars} lần. Các con số không đổi."
+  wild:
+    en: "The first bar is {bars} times as long as the second one, and the two numbers still differ by 2 %."
+    vi: "Cột thứ nhất dài gấp {bars} lần cột thứ hai, mà hai con số vẫn chỉ hơn kém nhau 2 %."
+checks:
+  - in: {floor: 0}
+    out: {bars: 1.02, numbers: 1.02, say: "true"}
+  - in: {floor: 50}
+    out: {bars: 1.04, numbers: 1.02, say: small}
+  - in: {floor: 90}
+    out: {bars: 1.2, numbers: 1.02, say: large}
+  - in: {floor: 95}
+    out: {bars: 1.4, numbers: 1.02, say: large}
+  - in: {floor: 98}
+    out: {bars: 2, numbers: 1.02, say: wild}
+  - in: {floor: 99}
+    out: {bars: 3, numbers: 1.02, say: wild}

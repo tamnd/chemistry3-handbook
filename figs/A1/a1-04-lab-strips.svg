@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.89pt" height="190.87pt" viewBox="0 0 377.89 190.87">
 <!-- figure a1-04-lab-strips from figs/A1/a1-04-lab-strips.py, function paper; fig:spc-lab-strips -->
-<metadata id="m3-figure">{"name": "a1-04-lab-strips", "source": "figs/A1/a1-04-lab-strips.py", "function": "paper", "labels": ["fig:spc-lab-strips"], "sha256": "f1808a6fdd20e7a44d5a3f4ad1ab95410f1590413aab84273dc1e8ca5b33d9dd", "kind": "drawing", "alt": "Left, a sheet of squared paper, 14 units wide and 13 units high, with a falling line of H3O+ from the upper left and a rising line of OH- to the upper right. They cross at pH 7. Right, a transparent strip with a corner in the middle, a level arm to each side and a falling arm to each side. The curves pass 0.3 units below the corner."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-lab-strips", "source": "figs/A1/a1-04-lab-strips.py", "function": "paper", "labels": ["fig:spc-lab-strips"], "sha256": "0499bb4f46b4d63c6167eeb8b746a56dd9505a2d942d093df7701b0a27469ce3", "kind": "drawing", "alt": "Left, a sheet of squared paper, 14 units wide and 13 units high, with a falling line of H3O+ from the upper left and a rising line of OH- to the upper right. They cross at pH 7. Right, a transparent strip with a corner in the middle, a level arm to each side and a falling arm to each side. The curves pass 0.3 units below the corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
