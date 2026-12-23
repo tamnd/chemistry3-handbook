@@ -60,7 +60,7 @@ A primary, a secondary and a tertiary alcohol with the same strong acid. The pla
 
 2-Methylpropan-2-ol goes over the tertiary cation, and it is by far the fastest. Butan-1-ol goes in one step, with water as the leaving group, and it needs heat. Butan-2-ol can do both, and there the hand of the product is no longer clean.
 
-What if there is no good partner in the flask? Take an acid whose ion does not like to share a pair with carbon. Then water leaves, no partner comes, and a neighbour loses a proton. The product is an alkene (@fig:oxy-to-alkene).
+What if there is no good partner in the flask? Take an acid whose ion hardly ever shares a pair with carbon. Then water leaves, no partner comes, and a neighbour loses a proton. The product is an alkene (@fig:oxy-to-alkene).
 
 ::: figure fig:oxy-to-alkene {fig=o1-13-alcohol-to-alkene width=1}
 2-Methylpropan-2-ol loses water. First a proton comes to the oxygen atom, then water leaves, and at last a proton goes from the neighbour carbon atom. The acid comes back at the end.

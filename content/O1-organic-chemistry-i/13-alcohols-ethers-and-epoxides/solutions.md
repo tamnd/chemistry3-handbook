@@ -33,7 +33,7 @@ The tosylate; 2-bromobutane; 2-chlorobutane; mostly but-2-ene; butanone; the alk
 ::: solution exr:oxy-six-exits
 Tosyl chloride gives the tosylate of butan-2-ol, and the old oxygen atom is still on the carbon atom. $\ce{PBr3}$ gives 2-bromobutane, and $\ce{SOCl2}$ gives 2-chlorobutane. A strong acid with heat gives butenes, mostly but-2-ene and more of the *E* form, because it has more branches on the double bond and lies lower. The oxidant gives butanone, and there the bond C−O has become a double bond. The amide ion takes the proton and leaves the alkoxide $\ce{CH3CH2CH(O-)CH3}$.
 
-So in three products the old oxygen atom is still in its place. In these three a hand could be kept, but butanone has none, because its carbon atom is flat.
+So in three products the old oxygen atom is still in its place. The tosylate and the alkoxide keep the hand of the alcohol. Butanone has no hand, because its carbon atom is flat.
 :::
 
 ::: answer exr:oxy-which-rung
@@ -209,7 +209,7 @@ About $2 \times 10^{20}$ for the whole strain, and about $1.4 \times 10^{10}$ fo
 :::
 
 ::: solution exr:oxy-strain-and-rate
-$116/2.48 = 46.8$, and $e^{46.8} \approx 2 \times 10^{20}$. With half of the strain it is $e^{23.4} \approx 1.4 \times 10^{10}$. The factor has not become a half but fell by ten powers of ten.
+$116/2.48 = 46.8$, and $e^{46.8} \approx 2 \times 10^{20}$. With half of the strain it is $e^{23.4} \approx 1.4 \times 10^{10}$. Half of the strain does not mean half of the factor. It has fallen by ten powers of ten.
 
 The bold part is that *all* of the strain is gone at the top of the hill. There the bond C−O has only begun to break, and the ring is still a ring. The heats of formation tell about the valleys and not about the top. To do better you would have to measure the two rates, for example at several temperatures, and compute the two hills from them.
 :::
