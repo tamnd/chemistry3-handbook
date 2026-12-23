@@ -19,7 +19,7 @@ title: Five flames and a spectroscope
 - **Wear:** safety glasses, all persons and the whole time. Long hair is tied back.
 - **Air:** the teacher works under a hood or in a room with good air.
 - **On a burn:** hold it under cool running water for 20 minutes, and tell the teacher at once [@nhsburns2026].
-- **On salt in an eye:** rinse it at once with a lot of running water. The teacher calls the emergency number or the poison centre while you rinse, and you do not stop until they tell you to [@poisoncontrol2026].
+- **On salt in an eye:** rinse it at once with a lot of running water [@poisoncontrol2026]. The teacher calls the emergency number or the poison centre while you rinse, and you do not stop until they tell you to.
 - **Throw away:** the school collects the sticks and the salts. Nothing with copper goes down the sink.
 
 :::

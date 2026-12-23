@@ -1,7 +1,7 @@
 ---
 title: Vỏ trứng và chiếc đồng hồ
 source: content/P2-general-chemistry-reactions-and-energy/10-when-does-a-stone-dissolve/08-a-shell-against-the-clock.md
-source_hash: 5ed584c8
+source_hash: cac25ba8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Hãy bắt đầu vào buổi sáng. Bạn quay lại sau 1, 2, 4, 8 và 24 gi�
 - **Cái cân:** cân bỏ túi có thể có pin cúc áo bên trong, và một em nhỏ nuốt phải pin cúc áo có thể bị thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Vì vậy nắp pin luôn đóng, và sau mỗi lần cân thì cất cân ở nơi trẻ nhỏ không với tới. Không để cân trên bàn qua đêm. Nếu một em nhỏ đã nuốt pin, hãy gọi số cấp cứu ngay (ở Việt Nam là 115, nếu không được thì 113), và không gây nôn.
 - **Khi đổ ra ngoài:** lau bằng khăn ướt.
 - **Đổ bỏ:** đổ lần lượt từng thứ nước vào bồn rửa cùng với nước. Vỏ trứng bỏ vào thùng rác.
-- **Vào mắt:** tháo kính áp tròng, và rửa dưới vòi nước chảy, ít nhất 15 đến 20 phút. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
+- **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::

@@ -24,7 +24,7 @@ Two people do this together. It takes an hour and a half, and half an hour of it
 - **The scale:** a scale that shows tenths of a gram is often a small one with a button battery. A small child who swallows such a battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it up with a wet cloth.
 - **Throw away:** pour the cups into the sink while the water runs. The cabbage goes to the food waste.
-- **In an eye:** take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].
+- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
