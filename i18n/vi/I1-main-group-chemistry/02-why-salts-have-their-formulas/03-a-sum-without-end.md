@@ -21,7 +21,7 @@ Năm lớp đầu tiên quanh một ion sodium trong muối ăn. Dưới mỗi l
 Các phần đóng góp là $+6$; $-8{,}49$; $+4{,}62$; $-3$; $+10{,}73$. Chúng không hề nhỏ dần. Số ion trong một lớp tăng theo bình phương khoảng cách, còn lực hút của mỗi ion chỉ giảm theo chính khoảng cách. Vì thế lớp xa lại quan trọng *hơn* lớp gần, và tổng trong @fig:cyc-sum-that-jumps dao động càng lúc càng mạnh. Cho đến mười lần $r_0$, nó chạy trong khoảng từ −10 đến +13.
 
 ::: figure fig:cyc-sum-that-jumps {fig=i1-02-sum-that-jumps width=1}
-Tổng trên mọi ion nằm trong một quả cầu, với những quả cầu ngày càng lớn. Nó không bao giờ đứng yên. Đường gạch đứt là 1,7476.
+Tổng trên mọi ion nằm trong một quả cầu, với những quả cầu ngày càng lớn. Nó không bao giờ đứng yên. Đường nét đứt là 1,7476.
 :::
 
 Bạn có thể đọc được ở đâu đó rằng tổng này "hội tụ chậm". Không phải vậy, và hình của chúng ta cho thấy mười bước đầu tiên của câu chuyện. Có chuyện gì thế?
