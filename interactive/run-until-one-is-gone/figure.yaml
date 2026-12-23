@@ -1,0 +1,42 @@
+# S15, chapter 7. 0.500 mol of O2 with 4.00 g (1.98 mol) of H2: the three bars along the reaction. Each step uses 0.05 mol of O2, until none is there.
+# The steps are steps of the sum. They are no time. The still picture is figs/S15/s15-07-run-until-one-is-gone.py.
+inputs:
+  - key: k
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 12
+    step: 1
+    start: 0
+readout:
+  - key: h2
+    label: {en: "H₂", vi: "H₂"}
+    unit: "mol"
+    digits: 2
+  - key: o2
+    label: {en: "O₂", vi: "O₂"}
+    unit: "mol"
+    digits: 2
+  - key: w
+    label: {en: "H₂O", vi: "H₂O"}
+    unit: "mol"
+    digits: 2
+say:
+  start:
+    en: "The start: 1.98 mol of H₂ and 0.50 mol of O₂. There is no water yet."
+    vi: "Lúc đầu có 1,98 mol H₂ và 0,50 mol O₂. Chưa có nước."
+  going:
+    en: "Each step takes 0.05 mol of O₂ and twice as many moles of H₂. It makes as many moles of water as it takes of H₂."
+    vi: "Mỗi bước dùng 0,05 mol O₂ và số mol H₂ gấp đôi. Số mol nước tạo ra bằng số mol H₂ đã dùng."
+  end:
+    en: "The O₂ has run out. All three bars stand still, and 0.98 mol of H₂ is left over."
+    vi: "O₂ đã hết. Cả ba cột đứng yên, và còn dư 0,98 mol H₂."
+# By hand: 4.00 g / 2.016 g/mol = 1.984126984 mol of H2. After 5 steps 0.25 mol of O2 are used, 0.5 mol of H2, and 0.5 mol of H2O are made.
+checks:
+  - in: {k: 0}
+    out: {h2: 1.984126984, o2: 0.5, w: 0, say: start}
+  - in: {k: 5}
+    out: {h2: 1.484126984, o2: 0.25, w: 0.5, say: going}
+  - in: {k: 10}
+    out: {h2: 0.984126984, o2: 0, w: 1, say: end}
+  - in: {k: 12}
+    out: {h2: 0.984126984, o2: 0, w: 1, say: end}

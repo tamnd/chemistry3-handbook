@@ -22,7 +22,7 @@ Are the two kinds of nitrogen of the same weight? Use the table of @ex:two-rayle
 3. Its uncertainty is $u = \sqrt{0.488^2 + 0.054^2} = 0.491$ mg.
 4. The ratio is $t = 10.64/0.491 = 21.7$.
 5. The degrees of freedom:
-$$ \nu = \frac{(0.488^2 + 0.054^2)^2}{0.488^4/7 + 0.054^4/6} = 7.2. $$
+$$ \nu = \frac{(\qty{0.488}{}^2 + \qty{0.054}{}^2)^2}{\qty{0.488}{}^4/7 + \qty{0.054}{}^4/6} = \qty{7.2}{}. $$
 6. In the row for 7 the table ends at 4.79 for $P = 0.002$. So $P$ is far below 0.002.
 
 The sum of both groups would have 13 free distances. The test uses only 7 of them, because the doubt is nearly all in the eight fillings from compounds.

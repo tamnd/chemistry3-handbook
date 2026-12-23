@@ -1,0 +1,51 @@
+# S15, chapter 10. A small cloud of gas in a room, from the first moment to the time when it is everywhere. The ratio is the molar mass over
+# 28.97 g/mol, the mean for air. The way of the cloud is a drawing and no measurement, and the time has no unit. The still picture is
+# figs/S15/s15-10-which-gas-rises.py. Gas 1 helium, 2 methane, 3 air, 4 oxygen, 5 carbon dioxide.
+inputs:
+  - key: gas
+    label: {en: "Gas, 1 to 5", vi: "Khí, 1 đến 5"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: time
+    label: {en: "Time, from the first moment (0) to much later (10)", vi: "Thời gian, từ lúc đầu (0) đến rất lâu sau (10)"}
+    min: 0
+    max: 10
+    step: 1
+    start: 2
+readout:
+  - key: ratio
+    label: {en: "Times as heavy as air", vi: "Nặng gấp mấy lần không khí"}
+    digits: 2
+say:
+  up:
+    en: "Lighter than air: the cloud rises at first."
+    vi: "Nhẹ hơn không khí: lúc đầu đám khí bay lên."
+  level:
+    en: "About as heavy as air: the cloud stays near its place at first."
+    vi: "Nặng gần bằng không khí: lúc đầu đám khí ở gần chỗ cũ."
+  down:
+    en: "Heavier than air: the cloud sinks at first."
+    vi: "Nặng hơn không khí: lúc đầu đám khí chìm xuống."
+  mixed:
+    en: "Now the gas is everywhere. The drawing does not tell you if a room is safe."
+    vi: "Bây giờ khí có ở khắp nơi. Hình này không cho biết căn phòng có an toàn hay không."
+# By hand: 4.003/28.97 is 0.138, and 44.01/28.97 is 1.519.
+checks:
+  - in: {gas: 1, time: 0}
+    out: {ratio: 0.138177424922, say: up}
+  - in: {gas: 1, time: 2}
+    out: {ratio: 0.138177424922, say: up}
+  - in: {gas: 1, time: 8}
+    out: {ratio: 0.138177424922, say: mixed}
+  - in: {gas: 2, time: 3}
+    out: {ratio: 0.553676216776, say: up}
+  - in: {gas: 3, time: 2}
+    out: {ratio: 1, say: level}
+  - in: {gas: 4, time: 1}
+    out: {ratio: 1.10459095616, say: level}
+  - in: {gas: 5, time: 2}
+    out: {ratio: 1.5191577494, say: down}
+  - in: {gas: 5, time: 10}
+    out: {ratio: 1.5191577494, say: mixed}
