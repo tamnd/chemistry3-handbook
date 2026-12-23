@@ -72,7 +72,7 @@ Không ai ăn hay uống thứ gì của bài thực hành, kể cả thứ lấ
 Ở Việt Nam, số cấp cứu là 115, và nếu không gọi được thì gọi 113.
 
 - **Gọi số cấp cứu ngay lập tức** nếu có người gọi không tỉnh, khó thở hoặc co giật. Cũng gọi ngay nếu có người nuốt phải pin cúc áo, hoặc một em nhỏ nuốt phải đồng xu.
-- **Giấm hoặc bột vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Trong lúc bạn rửa, nhờ người khác gọi trung tâm chống độc [@poisoncontrol2026].
+- **Giấm hoặc bột vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng [@poisoncontrol2026]. Trong lúc bạn rửa, nhờ người khác gọi trung tâm chống độc.
 - **Đầu nhọn vào mắt:** nếu nó đã đâm vào mắt, không dụi, không rút gì ra, và gọi số cấp cứu ngay lập tức [@nhseye2026]. Nếu nó chỉ chạm vào mắt, không dụi, và đi khám bác sĩ ngay trong ngày.
 - **Có người nuốt phải thứ gì của bài thực hành:** gọi trung tâm chống độc ngay, và không gây nôn [@poisoncontrolfirstaid2026].
 - **Bị đâm hoặc bị đứt tay:** rửa bằng nước sạch rồi băng lại. Nếu dằm gỗ còn nằm trong da và không dễ lấy ra, hãy đi khám bác sĩ.
