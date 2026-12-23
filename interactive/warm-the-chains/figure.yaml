@@ -15,25 +15,25 @@ inputs:
     start: 20
 readout:
   - key: over
-    label: {en: "Above the point where the tangle gets soft", vi: "Cao hơn điểm búi rối mềm ra"}
+    label: {en: "Above the point where the tangle gets soft", vi: "Cao hơn điểm đám rối mềm ra"}
     unit: "°C"
     digits: 0
 say:
   frozen:
     en: "The tangle is frozen. The chains tremble, but they do not change places, and the cup is stiff."
-    vi: "Búi rối bị đông cứng. Các mạch chỉ rung chứ không đổi chỗ, nên chiếc cốc cứng."
+    vi: "Đám rối bị đông cứng. Các mạch rung rinh, nhưng chúng không đổi chỗ, và cái cốc cứng."
   held:
     en: "The tangle is soft, but the crystals hold it. The cup keeps its shape and is tough."
-    vi: "Búi rối đã mềm, nhưng các tinh thể giữ nó lại. Chiếc cốc giữ được hình dạng và dai."
+    vi: "Đám rối đã mềm, nhưng các tinh thể giữ nó lại. Cái cốc giữ nguyên hình dạng và dai."
   bends:
     en: "The tangle is soft, and there are too few crystals or none to hold it. The cup loses its shape."
-    vi: "Búi rối đã mềm, mà có quá ít hoặc không có tinh thể để giữ nó lại. Chiếc cốc mất hình dạng."
+    vi: "Đám rối đã mềm, mà có quá ít hoặc không có tinh thể để giữ nó lại. Cái cốc mất hình dạng."
   melts:
     en: "The crystals have melted too. The plastic flows."
-    vi: "Các tinh thể cũng đã chảy. Nhựa thành chất lỏng."
+    vi: "Các tinh thể cũng đã nóng chảy. Nhựa chảy ra."
   breaks:
     en: "So hot, PVC does not only get soft. Its chains can fall apart, and they give off a harmful gas, hydrogen chloride. Nobody heats plastic at home to try this."
-    vi: "Ở nhiệt độ này PVC không chỉ mềm ra. Các mạch có thể đứt gãy và thải ra khí độc hại là hiđro clorua. Không ai đun nóng nhựa ở nhà để thử điều này."
+    vi: "Nóng đến thế thì PVC không chỉ mềm ra. Các mạch của nó có thể rã ra, và chúng nhả một khí có hại là hydrogen chloride. Ở nhà không ai đun nóng nhựa để thử điều này."
 # PVC: above about 150 °C its chains can begin to lose hydrogen chloride (tomaszewska2021).
 # By hand, from the table of the source: PLA 62 and 160, HDPE minus 110 and 128, PP minus 20 and 163, PS 100, PET 75 and 253.
 checks:
