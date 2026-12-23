@@ -2,7 +2,7 @@
 title: The Cliff in pM
 ---
 
-In Chapter 5 you followed the protons, and because their number runs through many powers of ten, you followed the pH. Here you follow the free metal, and it runs just as far. So write it in the same way.
+In Chapter 5 you followed the protons, and because their number runs through many powers of ten, you followed the pH. Here you follow the free metal, and it runs through as many. So write it in the same way.
 
 ::: definition def:edt-pm (pM) {lean="none: a definition, with nothing to prove"}
 For a metal ion M, **pM** is the negative logarithm of its free concentration in mol/L: $\mathrm{pM} = -\log_{10}[\ce{M}]$. For calcium one writes pCa. Metal that sits in a complex does not count.

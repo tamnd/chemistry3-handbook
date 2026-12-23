@@ -80,6 +80,6 @@ So two glasses are done with the pH as the only tool, and B needs the pH togethe
 
 Take a glass E, aluminium beside magnesium, with aluminium wanted. This is the tablet of @ex:edt-back. Which cards do you need, and why is the pH card not enough, though the distance is 7.5?
 
-Then try copper beside calcium, and zinc beside calcium. One of the two is fine, and the other one just misses the rule. By how much? What would you tell a person who needs the result only to 1 percent?
+Then try copper beside calcium, and zinc beside calcium. One of the two is fine, and the other one misses the rule by a little. By how much? What would you tell a person who needs the result only to 1 percent?
 
 If your second person found a plan that is not in the table, check it with the three rules. If it holds, it is as good as ours.

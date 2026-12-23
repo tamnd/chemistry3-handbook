@@ -17,7 +17,7 @@ title: Wine Red to Blue
 - **Hazard: EDTA and the dye.** EDTA irritates the eyes (H319), and some reports to the agency for chemicals in Europe name harm to organs after long or repeated contact (H373) [@pubchem2026]. The label of the bottle says what holds for the salt and for the dye that the laboratory uses.
 - **Hazard: glass.** A burette is long and thin. It is filled below the height of the eyes, by a person who stands safely on the floor.
 - **Wear:** everybody in the room wears goggles that close all round, the whole time and also while washing up, with a coat and the gloves that the laboratory names.
-- **In an eye or on the skin:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
+- **In an eye or on the skin:** rinse at once with plenty of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **If somebody has breathed the gas** and coughs or has trouble breathing: out into fresh air at once, and call the emergency number.
 - **If somebody has swallowed some:** call the emergency number or the poison centre at once, and tell the trained person.
 - **Throw away:** the flasks with zinc go into the container that the laboratory names, and the buffer and the dye as the laboratory says. Nobody drinks from a bottle or a glass that has been in this room, and nothing goes home.

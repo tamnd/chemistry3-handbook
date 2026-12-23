@@ -5,12 +5,12 @@ title: Summary
 Two glasses looked the same, and only the kettles could tell them apart. Now you can say it with a number, and you know who stands round the one claw that gives this number. @fig:edt-summary has all of them.
 
 ::: figure fig:edt-summary {fig=a1-07-summary-who-holds-what width=1}
-One claw and its surroundings. The metal wants into it. The protons sit in it when the pH is low. The dye holds the metal more weakly and shows the end. The buffer or a mask holds the metal, too.
+One claw and its surroundings. The metal goes into it. The protons sit in it when the pH is low. The dye holds the metal more weakly and shows the end. The buffer or a mask holds the metal, too.
 :::
 
 - *One claw for one ion.* EDTA has six hands, and it goes round one metal ion, whatever its charge is (@def:edt-edta, @law:edt-one-to-one).
 - *Hardness is a count of calcium and magnesium.* 1 mmol/L is 100 mg/L of calcium carbonate or 5.6 German degrees (@sec:edt-first-account).
-- *Protons sit where the metal wants to sit.* The share $\alpha$ of claws with six empty hands falls from 0.98 at pH 12 to less than one in a million at pH 5 (@sec:edt-protons).
+- *Protons sit where the metal would sit.* The share $\alpha$ of claws with six empty hands falls from 0.98 at pH 12 to less than one in a million at pH 5 (@sec:edt-protons).
 - *The conditional constant is $K' = \alpha K$.* It holds for one pH (@def:edt-conditional-constant, @eq:edt-alpha-k).
 - *Without a buffer the titration switches itself off,* because each claw that closes sets protons free (@sec:edt-buffer).
 - *The curve of pM has a cliff.* The concentration sets the floor and $K'$ the ceiling. Behind the end, at twice its volume, pM is $\log_{10} K'$ (@sec:edt-three-points).

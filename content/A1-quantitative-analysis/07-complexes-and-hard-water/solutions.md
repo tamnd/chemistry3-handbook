@@ -79,7 +79,7 @@ title: Answers
 :::
 
 ::: answer exr:edt-at-ph-eight
-(a) Ca 8.44, Mg 6.54. (b) 0.13 percent and 1.2 percent. (c) For calcium. For magnesium it just misses.
+(a) Ca 8.44, Mg 6.54. (b) 0.13 percent and 1.2 percent. (c) For calcium. For magnesium it misses by a little.
 :::
 
 ::: solution exr:edt-at-ph-eight
@@ -209,13 +209,13 @@ Put the concentration $rc$ of the silent metal into @eq:edt-neighbour, and ask f
 :::
 
 ::: answer exr:edt-loud-neighbour
-(b) 0.1 percent is just missed, with 0.14 percent. 1 percent is easy. (c) No, it is a little worse.
+(b) 0.1 percent is missed by a little, with 0.14 percent. 1 percent is easy. (c) No, it is a little worse.
 :::
 
 ::: solution exr:edt-loud-neighbour
 (a) With $K'_2 r c$ far above 1, $K''_1 = K'_1/(K'_2 r c)$. The condition $K''_1 c \ge 1/f^2$ (@eq:edt-free-share) becomes $K'_1/K'_2 \ge r/f^2$. The logarithm is the line in the problem. For $r = 1$ and $f = 10^{-3}$ it is the old rule of six.
 
-(b) The constants are $10.07 - 2.36 = 7.71$ apart. For 0.1 percent $2 + 6 = 8$ would be needed. The share that is really free is $f = \sqrt{100/10^{7.71}} = 0.0014$. For 1 percent $2 + 4 = 6$ are enough.
+(b) The constants are $10.07 - 2.36 = 7.71$ apart. For 0.1 percent $2 + 6 = 8$ would be needed. The share that is free is $f = \sqrt{100/10^{7.71}} = 0.0014$. For 1 percent $2 + 4 = 6$ are enough.
 
 (c) At pH 4 zinc has 8.08 and magnesium 0.37, and the distance is the same 7.71. But now magnesium holds only few claws: $K'_2 r c = 10^{0.37} \times 1 = 2.3$, so the 1 may not be left out. $K''_1 = 10^{8.08}/3.3 = 10^{7.56}$ and $K''_1 c = 10^{5.56}$, so $f = 0.0017$. At pH 4 the protons cost more than the silence of magnesium brings.
 :::

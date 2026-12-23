@@ -8,7 +8,7 @@ In the table of constants, calcium and EDTA stand with $K = 10^{10.69}$. A frien
 
 The constant in the table belongs to $\ce{Y^4-}$, the claw with six empty hands. How much of the EDTA in a flask is that?
 
-EDTA is an acid with several protons. Four of them sit on the oxygens of its arms and two on the nitrogens. The six constants are p$K_\mathrm{a}$ = 0.0, 1.5, 2.0, 2.66, 6.16 and 10.24 [@harveyformation2026; @harveyedta2026]. The first four leave in water that is still sour. The last two are held on the nitrogens, and one of them hangs on until pH 10. A proton sits exactly where the metal wants to sit (@fig:edt-compete). So the claw has two callers, the metal and the proton, and there are only six hands.
+EDTA is an acid with several protons. Four of them sit on the oxygens of its arms and two on the nitrogens. The six constants are p$K_\mathrm{a}$ = 0.0, 1.5, 2.0, 2.66, 6.16 and 10.24 [@harveyformation2026; @harveyedta2026]. The first four leave in water that is still sour. The last two are held on the nitrogens, and one of them hangs on until pH 10. A proton sits exactly where the metal would sit (@fig:edt-compete). So the claw has two callers, the metal and the proton, and there are only six hands.
 
 ::: figure fig:edt-compete {fig=a1-07-proton-and-metal-compete width=1}
 The same calcium and the same EDTA at pH 5 and at pH 10. At pH 5 both nitrogens of nearly every free claw hold a proton. Each circle stands for a share of the crowd, and the water is left out.

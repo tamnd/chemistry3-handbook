@@ -19,7 +19,7 @@ The curve that the friend expects from the constant in the table, and the curve 
 ::: misconception mis:edt-more-charge-more-claws (A metal with three charges needs more EDTA)
 A flask has 1 mmol of $\ce{Al^3+}$, another one 1 mmol of $\ce{Ca^2+}$. Which one takes more EDTA?
 
-Neither. In a salt one counts charges, and with an acid one counts protons, so the hand wants to write 3 and 2. But a claw does not cancel a charge. It goes round one ion, and then this ion is taken (@law:edt-one-to-one). What is left of the charge stays on the outside. The three charges of aluminium make the grip firmer, at the same pH by more than five units over calcium, but the number of claws is one.
+Neither. In a salt one counts charges, and with an acid one counts protons, so the pen is ready to write 3 and 2. But a claw does not cancel a charge. It goes round one ion, and then this ion is taken (@law:edt-one-to-one). What is left of the charge stays on the outside. The three charges of aluminium make the grip firmer, at the same pH by more than five units over calcium, but the number of claws is one.
 
 For this idea, too, we found no study.
 :::

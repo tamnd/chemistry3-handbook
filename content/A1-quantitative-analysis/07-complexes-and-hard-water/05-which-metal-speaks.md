@@ -18,11 +18,11 @@ $$ \log_{10} K'_1 - \log_{10} K'_2 \ge 6 . $$ {#eq:edt-six-units}
 If metal 2 holds hardly any claws, $K'_2 c$ is far below 1, and only the old condition is left: $K'_1 c \ge 10^6$.
 :::
 
-Zinc and magnesium at pH 5 are 7.7 units apart, and that is plenty. Zinc and calcium are 5.8 apart, which is just under the line. Now look at calcium and magnesium. At every pH they are 1.9 units apart, because the protons take the same share from both. No pH in the world parts them in this way. Aluminium and zinc are even worse, with 0.2.
+Zinc and magnesium at pH 5 are 7.7 units apart, and that is plenty. Zinc and calcium are 5.8 apart, which is a little under the line. Now look at calcium and magnesium. At every pH they are 1.9 units apart, because the protons take the same share from both. No pH in the world parts them in this way. Aluminium and zinc are even worse, with 0.2.
 
 ## Let one fall out {#sec:edt-fall-out}
 
-Calcium and magnesium need another idea, and you have met it in Chapter 2 (@sec:sep-take-out). Raise the pH to 12. The hydroxide of magnesium is very little soluble, with $K_\mathrm{sp} = 6.9 \times 10^{-12}$ (@ex:sto-mgoh2). With 0.010 mol/L of hydroxide ions, no more than
+Calcium and magnesium need another idea, and you have met it in Chapter 2 (@sec:sep-take-out). Raise the pH to 12. The hydroxide of magnesium dissolves only in traces, with $K_\mathrm{sp} = 6.9 \times 10^{-12}$ (@ex:sto-mgoh2). With 0.010 mol/L of hydroxide ions, no more than
 $$ [\ce{Mg^2+}] = \frac{6.9 \times 10^{-12}}{(0.010)^2} = 6.9 \times 10^{-8}\ \mathrm{mol/L} $$
 can stay in the water. The water of the lower village had $9.0 \times 10^{-4}$. So of ten thousand magnesium ions, not even one is left. The others sit in a fine white solid at the bottom of the flask, and a claw at pH 12 leaves them there for the short time of a titration (@fig:edt-magnesium-out). Calcium hydroxide is far more soluble, and calcium stays.
 
@@ -79,7 +79,7 @@ A tablet against heartburn holds hydroxides of aluminium and magnesium. A labora
 
 **And the magnesium?** At pH 5 its $\log_{10} K'$ is 2.36, against 9.87 for aluminium. It is silent [@yang2006].
 
-**Control.** The result does not need the reaction to be quick or the dye to like aluminium. It needs both solutions to be right, because it is a difference. If the EDTA were really 0.0098 mol/L, the aluminium would come out 3 percent too high.
+**Control.** The result does not need the reaction to be quick or the dye to work with aluminium. It needs both solutions to be right, because it is a difference. If the EDTA were in truth 0.0098 mol/L, the aluminium would come out 3 percent too high.
 :::
 
 ::: check chk:edt-plan-it
