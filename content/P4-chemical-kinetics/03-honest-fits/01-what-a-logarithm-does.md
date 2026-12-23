@@ -48,7 +48,7 @@ What does this do in run 26? Between 3 and 38 minutes $c$ falls from 258.4 to 11
 
 ## Who turns the line? {#sec:hon-who-turns-the-line}
 
-You may say: one point among sixteen, what harm can it do? Look at where it stands. In a line of least squares the slope is a sum over the readings, and each reading has a number of votes that grows with its distance from the middle of the times (@eq:fit-votes). The middle of our 16 times is 14.25 minutes. The last point lies 23.75 minutes away from it, further than any other. So it holds the longest lever.
+You may say: one point among sixteen, what harm can it do? Look at where it stands. In a line of least squares the slope is a sum over the readings, and the votes of each reading grow with its distance from the middle of the times (@eq:fit-votes). The middle of our 16 times is 14.25 minutes. The last point lies 23.75 minutes away from it, further than any other. So it holds the longest lever.
 
 It moves the slope by 0.0153 per minute for each unit of the logarithm. An error of 1 mmHg changes its logarithm by 0.0885. Multiply the two: $k$ changes by 0.00135 per minute, or 1.5 percent, from *one* reading that is wrong by the width of a line on the gauge. The first point has an error of 1 mmHg too. It moves $k$ by 0.00003.
 
