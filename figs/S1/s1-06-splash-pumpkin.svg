@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s1-06-splash-pumpkin from figs/S1/s1-06-splash-pumpkin.py, function splash_pumpkin; fig:flo-splash-pumpkin -->
-<metadata id="m3-figure">{"name": "s1-06-splash-pumpkin", "source": "figs/S1/s1-06-splash-pumpkin.py", "function": "splash_pumpkin", "labels": ["fig:flo-splash-pumpkin"], "sha256": "f1494b29529dfef03bf2149311ee94c99872e756cc666607f439758262cd7792", "kind": "drawing", "alt": "Three numbered pictures of a clear tub on a table. One: two hands hold a huge pumpkin over the water. Two: the pumpkin comes into the water, and drops fly up. Three: the pumpkin lies at the top of the water, with more than half of it under the water."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-splash-pumpkin", "source": "figs/S1/s1-06-splash-pumpkin.py", "function": "splash_pumpkin", "labels": ["fig:flo-splash-pumpkin"], "sha256": "825b20ec2a5db66c2963657d767d05d002bdf9a84dafcb86c4f7a7f631544e44", "kind": "drawing", "alt": "Three numbered pictures of a clear tub on a table. One: two hands hold a huge pumpkin over the water. Two: the pumpkin comes into the water, and drops fly up. Three: the pumpkin lies at the top of the water, with more than half of it under the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

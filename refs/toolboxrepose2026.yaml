@@ -1,0 +1,11 @@
+key: toolboxrepose2026
+type: web
+title: "Angles of Repose"
+publisher: The Engineering ToolBox
+year: 2026
+url: https://www.engineeringtoolbox.com/dumping-angles-d_1531.html
+accessed: 2026-12-23
+open: true
+note: The steepest slope at which a heap stays. Dry sand 35 degrees, damp sand 40 degrees, fine and coarse salt 30 to 45 degrees, granulated sugar 30 to 45 degrees. The page gives no source of its own for the numbers and no year, so the year is the year of reading.
+uses:
+  S1/09: The slope of a heap of dry sand, salt and sugar, for the tilted jars.

@@ -28,27 +28,27 @@ inputs:
     start: 3
 readout:
   - key: n
-    label: {en: "Excess of N", vi: "Số N dư"}
+    label: {en: "Excess of N", vi: "Số N thừa"}
     digits: 0
   - key: h
-    label: {en: "Excess of H", vi: "Số H dư"}
+    label: {en: "Excess of H", vi: "Số H thừa"}
     digits: 0
   - key: o
-    label: {en: "Excess of O", vi: "Số O dư"}
+    label: {en: "Excess of O", vi: "Số O thừa"}
     digits: 0
 say:
   far:
     en: "Rows that fit: {fit} of 3. Begin with N, because it is in two of the substances only."
-    vi: "Số hàng đã khớp: {fit} trong 3. Hãy bắt đầu với N, vì N chỉ có trong hai chất."
+    vi: "Số hàng đã khớp: {fit} trên 3. Hãy bắt đầu với N, vì N chỉ có trong hai chất."
   two:
     en: "Two rows fit. If you repair the third one, watch the other two: most numbers sit in more than one row."
-    vi: "Hai hàng đã khớp. Khi sửa hàng thứ ba, hãy để ý hai hàng kia: phần lớn các số nằm trong hơn một hàng."
+    vi: "Hai hàng đã khớp. Khi sửa hàng thứ ba, hãy để ý hai hàng kia: phần lớn các số có mặt ở nhiều hàng."
   done:
     en: "Each atom has its partner. These are the smallest whole numbers that do it."
     vi: "Mỗi nguyên tử đều có cặp. Đây là bộ số nguyên nhỏ nhất làm được điều này."
   twice:
     en: "Each atom has its partner, and all four numbers have a common divisor. It is the same reaction, written more than once."
-    vi: "Mỗi nguyên tử đều có cặp, và bốn số có ước chung. Đây vẫn là phản ứng ấy, viết nhiều lần."
+    vi: "Mỗi nguyên tử đều có cặp, và cả bốn số có ước chung. Đây vẫn là phản ứng ấy, viết gấp lên nhiều lần."
 # By hand: 2 NH3 + 2 O2 has 2 N, 6 H, 4 O; 2 NO + 3 H2O has 2 N, 6 H, 5 O.
 checks:
   - in: {a: 2, b: 2, c: 2, d: 3}

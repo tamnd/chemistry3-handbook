@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure s1-02-find-the-material from figs/S1/s1-02-find-the-material.py, function find_the_material; fig:mat-find-the-material -->
-<metadata id="m3-figure">{"name": "s1-02-find-the-material", "source": "figs/S1/s1-02-find-the-material.py", "function": "find_the_material", "labels": ["fig:mat-find-the-material"], "sha256": "ebad90ff4e615362b398f69751be9bf3551311e11615070758ea660c218cedf0", "kind": "drawing", "alt": "The house from the start of the chapter, very pale. Only the things of wood are bright: in the kitchen a shelf, a spoon, a table and a chair, in the hall a door, in the living room a small table, and in the bedroom a bed."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-find-the-material", "source": "figs/S1/s1-02-find-the-material.py", "function": "find_the_material", "labels": ["fig:mat-find-the-material"], "sha256": "36b15939a79d7ccd60039e2cd2dcad242f511e15919adf489207bbb986422042", "kind": "drawing", "alt": "The house from the start of the chapter, very pale. Only the things of wood are bright: in the kitchen a shelf, a spoon, a table and a chair, in the hall a door, in the living room a small table, and in the bedroom a bed."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 1.99 2.15 L 371.06 2.15 L 371.06 65 L 1.99 65 Z M 1.99 2.15 "/>

@@ -1,0 +1,50 @@
+# A1, chapter 8. A piece of a starch chain as a coil that the reader turns, with iodine in its tunnel. One ball is one unit of glucose. The coil
+# has six units and 8 angstroms for each turn, and 3.1 angstroms between two iodine atoms. It is a model for the eye and not a measured structure.
+# The still picture is figs/A1/a1-08-coil-of-starch.py.
+uses: space
+inputs:
+  - key: pairs
+    label: {en: "Molecules of iodine in the tunnel", vi: "Số phân tử iodine trong ống"}
+    min: 0
+    max: 6
+    step: 1
+    start: 6
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: atoms
+    label: {en: "Atoms of iodine in the row", vi: "Số nguyên tử iodine trong hàng"}
+    unit: ""
+    digits: 0
+  - key: thio
+    label: {en: "Thiosulfates that would empty it", vi: "Số thiosulfate để lấy hết"}
+    unit: ""
+    digits: 0
+say:
+  empty:
+    en: "The tunnel is empty, and the starch has no colour. Turn the coil until you look through it."
+    vi: "Ống rỗng, và tinh bột không có màu. Hãy xoay cuộn cho đến khi nhìn xuyên qua được."
+  some:
+    en: "Some iodine is in the tunnel. Each molecule needs two thiosulfates to come out as iodide."
+    vi: "Có một ít iodine trong ống. Mỗi phân tử cần hai thiosulfate để đi ra dưới dạng iodide."
+  full:
+    en: "A long row of iodine lies in the tunnel. In such rows iodine gives the blue colour."
+    vi: "Một hàng iodine dài nằm trong ống. Khi xếp thành hàng như vậy, iodine cho màu xanh."
+# By hand: 6 molecules are 12 atoms and need 12 thiosulfates, two for each molecule.
+checks:
+  - in: {pairs: 0}
+    out: {atoms: 0, thio: 0, say: empty}
+  - in: {pairs: 2}
+    out: {atoms: 4, thio: 4, say: some}
+  - in: {pairs: 6}
+    out: {atoms: 12, thio: 12, say: full}
