@@ -27,6 +27,7 @@ NUCLEUS = {"H": 1836.152673426, "D": 3670.482967655, "T": 5496.92153551}   # mas
 LAMP = {3: 656.470, 4: 486.274, 5: 434.173, 6: 410.294}  # the table "Four lines with no lamp"
 CONSTANT = {"H": (109678.7, 109678.6, 109678.6, 109678.5), "D": (109708.9, 109708.7, 109708.6, 109708.6)}   # 1/cm
 SHIFT = {3: 2.755, 4: 2.742, 5: 2.742, 6: 2.740}         # lambda_H / lambda_D - 1, times 10^-4
+PART = {"mass": 3670.4, "shift": 2.7209, "rest": 4.8}      # from one fine part that was observed in both atoms
 REST = {"H": (9, 10), "D": (10.5, 13.5)}                 # computed less measured, parts in a million, rounded in the text
 
 faults = []
@@ -40,6 +41,11 @@ def fault(text):
 def read():
     with open(os.path.join(HERE, "extract", "balmer.csv"), encoding="utf-8") as f:
         return {(row["atom"], int(row["n_upper"])): row for row in csv.DictReader(f)}
+
+
+def read_part():
+    with open(os.path.join(HERE, "extract", "red-line-one-part.csv"), encoding="utf-8") as f:
+        return {row["atom"]: float(row["observed_nm"]) for row in csv.DictReader(f)}
 
 
 def term(n):
@@ -80,6 +86,12 @@ def check():
     mass = 1 / (1 / NUCLEUS["H"] - mean * 1e-4)
     near("mass of the heavy nucleus", mass, 3702, 1)
     near("ratio of the masses", mass / NUCLEUS["H"], 2.016, 0.001)
+    part = read_part()
+    ratio = part["H"] / part["D"]
+    near("shift of one fine part", (ratio - 1) * 1e4, PART["shift"], 0.0001)
+    near("mass from one fine part", 1 / ((1 + 1 / NUCLEUS["H"]) / ratio - 1), PART["mass"], 0.1)
+    for atom, value in part.items():
+        near(f"rest of one fine part of {atom}", (computed(atom, 3) / value - 1) * 1e6, PART["rest"], 0.1)
     near("red line of tritium", computed("T", 3), 656.232, 0.001)
     with open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as f:
         for want, name in (row.split() for row in f if "/" in row):    # the others are the answers of the database
@@ -107,6 +119,10 @@ def fetch(out):
         for cells in csv.reader(text.splitlines(), delimiter="\t"):
             if len(cells) > 12 and cells[9].strip() == "2" and cells[12].strip().isdigit():     # the row of the whole line
                 found[int(cells[12])] = cells[2].strip()
+        seen = [cells[0].strip() for cells in csv.reader(text.splitlines(), delimiter="\t")
+                if [x.strip() for x in cells[9:15]] == ["2p", "2P*", "3/2", "3d", "2D", "5/2"]]
+        if not seen or abs(float(seen[0]) - read_part()[atom]) > 1e-9:
+            fault(f"the fine part of the red line of {atom}: the database has {seen}")
         for n in (3, 4, 5, 6):
             mine = rows[atom, n]["wavelength_nm"]
             if n not in found:

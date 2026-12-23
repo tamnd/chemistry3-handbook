@@ -87,7 +87,7 @@ Think about what has happened. The electron never touches the nucleus in the way
 
 ## What is left over {#sec:hat-left-over}
 
-Look again at the last column of the table in @ex:hat-four-lines. All four differences are positive. An error by chance would have both signs. The computed lines are too long by 9 to 10 parts in a million (@fig:hat-rest-that-is-left), and those of deuterium by 11 to 13. The equation is not finished.
+Look again at the last column of the table in @ex:hat-four-lines. All four differences are positive. An error by chance would have both signs. The computed lines are too long by 9 to 10 parts in a million (@fig:hat-rest-that-is-left), and those of deuterium by 11 to 13. The equation is not finished. (That the two atoms differ is not physics. Each line has several fine parts, and the database takes their average for hydrogen in another way than for deuterium. For one fine part by itself both atoms have the same rest, as @lab:hat-the-heavy-line shows.)
 
 ::: figure fig:hat-rest-that-is-left {fig=q1-05-rest-that-is-left width=0.9}
 Computed minus measured wavelength for four lines of hydrogen and of deuterium, in parts in a million. The points do not scatter around zero.

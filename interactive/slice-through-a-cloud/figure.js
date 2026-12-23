@@ -57,6 +57,7 @@ chbFigure("slice-through-a-cloud", (function () {
       out += '<circle class="muted" cx="340" cy="140" r="' + t.f2(600 / 25) + '"/><circle class="muted" cx="340" cy="140" r="' + t.f2(1200 / 25) + '"/><circle class="fill-ink" cx="340" cy="140" r="2.4"/>' +
         '<line stroke="#1D4ED8" style="stroke:color-mix(in srgb, #1D4ED8 78%, var(--ink, #1a1a1a))" stroke-width="2.4" x1="292" x2="388" y1="' + t.f2(140 + v.away / 25) + '" y2="' + t.f2(140 + v.away / 25) + '"/>';
       out += '<text class="num" x="340" y="80" text-anchor="middle">' + (vi ? "vết cắt nhìn từ trên" : "the cut from above") + "</text>";
+      out += '<text class="num" x="340" y="207" text-anchor="middle">' + (vi ? "vòng 600 và 1200 pm" : "rings: 600, 1200 pm") + "</text>";
       return out + '<line class="line" x1="' + t.f2(340 - bar / 2) + '" x2="' + t.f2(340 + bar / 2) + '" y1="250" y2="250"/><text class="num" x="340" y="268" text-anchor="middle">500 pm</text>';
     },
   };

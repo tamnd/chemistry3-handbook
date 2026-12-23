@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.96pt" height="214.39pt" viewBox="0 0 326.96 214.39">
 <!-- figure q1-05-levels-of-hydrogen from figs/Q1/q1-05-levels-of-hydrogen.py, function levels; fig:hat-levels-of-hydrogen -->
-<metadata id="m3-figure">{"name": "q1-05-levels-of-hydrogen", "source": "figs/Q1/q1-05-levels-of-hydrogen.py", "function": "levels", "labels": ["fig:hat-levels-of-hydrogen"], "sha256": "a649bf7f0057f07c7e24a77236034ae9ff17dcc93fca9f7cc1f3e8b149767cce", "kind": "graph", "alt": "An energy axis from minus 14 to 0 electronvolts with three columns. In column s are lines at minus 13.61, 3.40, 1.51 and 0.85, each with 1 state. In column p the lines begin at minus 3.40, each with 3 states. In column d they begin at minus 1.51, each with 5 states. Lines of one row have the same height."}</metadata>
+<metadata id="m3-figure">{"name": "q1-05-levels-of-hydrogen", "source": "figs/Q1/q1-05-levels-of-hydrogen.py", "function": "levels", "labels": ["fig:hat-levels-of-hydrogen"], "sha256": "65470e0d0e025e9cdb57eeebda33c782d904efa65cb8ad448937796388842bd2", "kind": "graph", "alt": "An energy axis from minus 14 to 0 electronvolts with three columns. In column s are lines at minus 13.61, 3.40, 1.51 and 0.85, each with 1 state. In column p the lines begin at minus 3.40, each with 3 states. In column d they begin at minus 1.51, each with 5 states. Lines of one row have the same height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -358,6 +358,15 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="295.419" y="58.146"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-10" x="280.452" y="50.684"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-11" x="287.14" y="50.684"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-7" x="295.419" y="50.684"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-16" x="136.544" y="145.474"/>

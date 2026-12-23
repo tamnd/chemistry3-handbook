@@ -46,6 +46,10 @@ Do your own work first. These are our numbers.
 
 **What the data say.** The colour of the light tells the mass of the nucleus to 1 %. No atom was put on a scale for it, and none was touched.
 
-**What stays.** Our mass is 0.9 % too large, and the four lines do not scatter around the true value. All four are on one side. So this is no error of chance. The equation leaves out relativity and the spin, and what they do depends a little on the mass, too. The red line, where the four fine parts of the line lie farthest apart, is the worst. A better theory gets the mass right to many more places with the same light.
+**What stays.** Our mass is 0.9 % too large, and the four lines do not scatter around the true value. All four are on one side. So this is no error of chance. Is it the equation, which leaves out relativity and the spin? No. These move the lines of both atoms by nearly the same part, and so they drop out of the ratio. The cause sits in the numbers of the table. The red line has seven fine parts, and there is more than one way to take their average. For deuterium the database gives the plain average of the fine levels. For hydrogen its level $n = 2$ lies 6 millionths of an eV above the plain average. So we compared two averages that were not made in the same way.
+
+**Like with like.** One fine part of the red line was measured in both atoms: 656.466464 nm in light hydrogen and 656.287893 nm in heavy hydrogen [@kramida2024]. The shift is $2.7209 \times 10^{-4}$. For so good a number the short formula of step 4 is too rough. Use @eq:hat-mass-factor for both atoms:
+$$ \frac{\lambda_\mathrm{H}}{\lambda_\mathrm{D}} = \frac{1 + m_\mathrm{e}/m_\mathrm{H}}{1 + m_\mathrm{e}/m_\mathrm{D}}. $$
+The nucleus comes out with 3670.4 electron masses. The trap says 3670.5. It is the same simple equation with the same mass of the proton, and the error has gone from one part in a hundred to a few parts in 100,000. The equation leaves the same rest in both atoms, 4.8 parts in a million, and in the ratio nothing of it is left.
 
 **The question at the end.** You used the mass of the proton as an input. Suppose that nobody had told you. Could you find both masses from the eight numbers? Try to write down two equations, and see what is missing.

@@ -23,11 +23,11 @@ Three numbers from two problems, two curves for one cloud, and one formula that 
 | Formula | Number | It holds when |
 | ------------------------------ | ------------ | ------------------------------ |
 | $\psi = R(r)\,Y(\theta, \varphi)$ | @eq:hat-product | the potential energy depends on the distance only |
-| $V_\ell = -\frac{Ze^2}{4\pi\varepsilon_0r} + \frac{\hbar^2\ell(\ell+1)}{2m_\mathrm{e}r^2}$ | @eq:hat-line | one electron, one nucleus |
-| $E_n = -\frac{Z^2}{2n^2}\,E_\mathrm{h}$ | @eq:hat-atomic | the same, the nucleus stands still, no relativity |
+| $V_\ell = -Ze^2/4\pi\varepsilon_0r + \hbar^2\ell(\ell+1)/2m_\mathrm{e}r^2$ | @eq:hat-line | one electron, one nucleus |
+| $E_n = -(Z^2/2n^2)\,E_\mathrm{h}$ | @eq:hat-atomic | the same, the nucleus stands still, no relativity |
 | $P(r) = r^2R(r)^2$ | @eq:hat-radial-distribution | each state that is a product |
 | $\int_0^\infty x^k\mathrm{e}^{-cx}\,\mathrm{d}x = k!/c^{k+1}$ | @eq:hat-areas | $c$ above zero, $k = 0, 1, 2, \ldots$ |
-| $m_\mathrm{r} = \frac{m_1m_2}{m_1 + m_2}$ | @eq:hat-reduced-mass | two bodies, no force from outside |
+| $m_\mathrm{r} = m_1m_2/(m_1 + m_2)$ | @eq:hat-reduced-mass | two bodies, no force from outside |
 
 Three numbers are worth knowing by heart: $a_0 = 52.9$ pm, $E_\mathrm{h} = 27.2$ eV, and one hartree is 2625 kJ/mol.
 

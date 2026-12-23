@@ -28,6 +28,6 @@ def levels(c):
         if l:
             text(c, *f(x + 1.0, -RY / (l + 1) ** 2), f"{l + 1}{name}", INK, "below", gap=3)
     for n in (1, 2, 3, 4):
-        text(c, *f(10, -RY / n ** 2), f"$n = {n}$" if n < 4 else "", INK, "right", gap=2)
+        text(c, *f(10, -RY / n ** 2), f"$n = {n}$", INK, "right", gap=2)
     text(c, *f(6.4, -9.2), "Under these lines there is no", INK)
     text(c, *f(6.4, -10.1), "p state and no d state.", INK)

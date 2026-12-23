@@ -110,11 +110,11 @@ In the same way you can find each function of hydrogen with a pencil. Here are t
 | State | $R(r)$ |
 | --- | --- |
 | 1s | $2\,\mathrm{e}^{-x}$ |
-| 2s | $\frac{1}{\sqrt2}\left(1 - \frac12x\right)\mathrm{e}^{-x/2}$ |
-| 2p | $\frac{1}{2\sqrt6}\,x\,\mathrm{e}^{-x/2}$ |
-| 3s | $\frac{2}{3\sqrt3}\left(1 - \frac23x + \frac{2}{27}x^2\right)\mathrm{e}^{-x/3}$ |
-| 3p | $\frac{8}{27\sqrt6}\left(x - \frac16x^2\right)\mathrm{e}^{-x/3}$ |
-| 3d | $\frac{4}{81\sqrt{30}}\,x^2\,\mathrm{e}^{-x/3}$ |
+| 2s | $(1/\sqrt2)\,(1 - x/2)\,\mathrm{e}^{-x/2}$ |
+| 2p | $(1/2\sqrt6)\,x\,\mathrm{e}^{-x/2}$ |
+| 3s | $(2/3\sqrt3)\,(1 - 2x/3 + 2x^2/27)\,\mathrm{e}^{-x/3}$ |
+| 3p | $(8/27\sqrt6)\,(x - x^2/6)\,\mathrm{e}^{-x/3}$ |
+| 3d | $(4/81\sqrt{30})\,x^2\,\mathrm{e}^{-x/3}$ |
 
 ::: figure fig:hat-radial-functions {fig=q1-05-radial-functions width=1}
 The six functions $R(r)$ of the table for one proton, each with its own scale. An s function starts at the nucleus with a point, and its slope is not zero there. A p function starts at zero, and a d function starts at zero and flat.
@@ -128,10 +128,10 @@ You know three ladders now, and each has its own steps (@fig:hat-box-against-cou
 The floor and the levels of a box, of a spring and of an atom. Each ladder has its own scale.
 :::
 
-In the atom all states with the same $n$ lie at one height (@fig:hat-levels-of-hydrogen). For $m_\ell$ this is no surprise, because the atom looks the same from all sides. For $\ell$ it *is* a surprise. The function of 2s has one round node and no turning, the one of 2p turns and has no round node, and the two energies agree to the last digit. The reason lies in the derivation: the energy asked only for the highest power. That works for a pull with exactly $1/r$ and for nothing else. In each atom with more electrons the inner ones spoil the $1/r$, and 2s goes below 2p. The periodic table is built on this difference.
+In the atom all states with the same $n$ lie at one height (@fig:hat-levels-of-hydrogen). For $m_\ell$ this is no surprise, because the atom looks the same from all sides. For $\ell$ it *is* a surprise. The function of 2s has one round node and no turning, the one of 2p turns and has no round node, and the two energies agree to the last digit. The reason lies in the derivation: the energy asked only for the highest power, and each $\ell$ below $n$ can have the same highest power. Only a pull with exactly $1/r$ puts all of them at one height. In each atom with more electrons the inner ones spoil the $1/r$, and 2s goes below 2p. The periodic table is built on this difference.
 
 ::: figure fig:hat-levels-of-hydrogen {fig=q1-05-levels-of-hydrogen width=0.9}
-The levels of hydrogen in columns for s, p and d. The number at each line is the number of states. States of one row have the same energy.
+The levels of hydrogen in columns for s, p and d. The number at each line is the number of states. States of one row have the same energy. The row $n = 4$ also has seven f states, which have no column here.
 :::
 
 ::: check chk:hat-line

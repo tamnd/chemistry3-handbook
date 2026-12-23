@@ -15,8 +15,11 @@ The first four lines of the Balmer series, for light hydrogen and for deuterium,
 | File | What it holds |
 | --- | --- |
 | `extract/balmer.csv` | The atom, the upper level, the wavelength of the whole line and its uncertainty, and the observed wavelength with its uncertainty where the database has one |
+| `extract/red-line-one-part.csv` | One fine part of the red line, from the lower level 2p 3/2 to the upper level 3d 5/2, as it was observed in both atoms |
 
 Each line of hydrogen has several fine parts. The database gives one row for the whole line, with an average over the parts. `wavelength_nm` is that average as computed from the measured energy levels (the column "Ritz wavelength"). `observed_nm` is the wavelength of a measured line. The two agree within the uncertainties, with one exception: for deuterium and $n = 5$ they differ by 0.00023 nm, a little more than the two uncertainties together.
+
+The averages of the two atoms are not made in the same way. For deuterium the level $n = 2$ of the database is the average of its fine levels, each counted with its number of states. For hydrogen it lies 0.000006 eV above this average. The masses that come from `balmer.csv` feel it, and those from `red-line-one-part.csv` do not.
 
 `fetch.py --check` computes the lines from the constants, and every number that the chapter prints about them.
 
