@@ -1,0 +1,46 @@
+# I1, chapter 10. The enthalpy of the four steps from solid sulfur to thin sulfuric acid, for one mole of sulfur, computed for the chapter from the
+# data set oxygen-sulfur (data/I1/oxygen-sulfur). The still picture is figs/I1/i1-10-an-acid-for-everything.py, heat-staircase.
+inputs:
+  - key: step
+    label: {en: "Steps down", vi: "Số bậc đã đi xuống"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: step
+    label: {en: "Heat of this step", vi: "Nhiệt của bậc này"}
+    unit: "kJ"
+    digits: 1
+  - key: sum
+    label: {en: "Heat collected so far", vi: "Tổng nhiệt thu được đến đây"}
+    unit: "kJ"
+    digits: 1
+say:
+  top:
+    en: "The top of the stairs: one mole of sulfur, 32 g. No heat yet."
+    vi: "Đỉnh cầu thang: một mol lưu huỳnh, 32 g. Chưa có nhiệt."
+  dioxide:
+    en: "Sulfur dioxide. The first step is the highest of the four."
+    vi: "Lưu huỳnh đioxit. Bậc đầu tiên là bậc cao nhất trong bốn bậc."
+  trioxide:
+    en: "Sulfur trioxide, with half a molecule of oxygen more for each sulfur atom."
+    vi: "Lưu huỳnh trioxit, thêm nửa phân tử oxi cho mỗi nguyên tử lưu huỳnh."
+  acid:
+    en: "The trioxide has met water. This is the pure acid."
+    vi: "Trioxit đã gặp nước. Đây là axit nguyên chất."
+  thin:
+    en: "The acid thinned with much water. This last step gives nearly a sixth of the whole."
+    vi: "Axit đã pha loãng với nhiều nước. Bậc cuối này cho gần một phần sáu tổng lượng nhiệt."
+# By hand: 296.8 + 98.9 = 395.7, + 132.4 = 528.1, + 95.3 = 623.4. These are the sums of the table in the chapter.
+checks:
+  - in: {step: 0}
+    out: {step: 0, sum: 0, say: top}
+  - in: {step: 1}
+    out: {step: 296.8, sum: 296.8, say: dioxide}
+  - in: {step: 2}
+    out: {step: 98.9, sum: 395.7, say: trioxide}
+  - in: {step: 3}
+    out: {step: 132.4, sum: 528.1, say: acid}
+  - in: {step: 4}
+    out: {step: 95.3, sum: 623.4, say: thin}

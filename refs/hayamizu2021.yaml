@@ -1,0 +1,16 @@
+key: hayamizu2021
+type: article
+authors: [Kikuko Hayamizu, Yusuke Chiba, Tomoyuki Haishi]
+title: "Dynamic ionic radius of alkali metal ions in aqueous solution: a pulsed-field gradient NMR study"
+journal: RSC Advances
+volume: 11
+number: 33
+year: 2021
+pages: 20252-20257
+doi: 10.1039/d1ra02301b
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9033755/
+accessed: 2026-12-23
+open: true
+note: "The speed with which lithium, sodium, rubidium and caesium ions spread in water at 30 degrees Celsius, and the radius of the ball that would spread as fast. Potassium was not measured."
+uses:
+  I1/05: "How fast four ions spread in water, and how large they seem."
