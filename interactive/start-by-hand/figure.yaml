@@ -26,16 +26,16 @@ say:
     en: "Only {part} percent have reacted, and the chord is {low} percent too low for the start. With real readings the jumps would now be large."
     vi: "Mới có {part} phần trăm đã phản ứng, và dây cung thấp hơn độ dốc lúc đầu {low} phần trăm. Với số đo thật, lúc này số nhảy sẽ lớn."
   some:
-    en: "For the start the chord is {low} percent too low. For its own middle it is wrong by only {off} percent."
-    vi: "So với lúc đầu, dây cung thấp hơn {low} phần trăm. So với điểm giữa của chính nó, nó chỉ sai {off} phần trăm."
+    en: "For the start the chord is {low} percent too low. For its own middle it is wrong by only {miss} percent."
+    vi: "So với lúc đầu, dây cung thấp hơn {low} phần trăm. So với điểm giữa của chính nó, nó chỉ sai {miss} phần trăm."
   long:
-    en: "Now {part} percent have reacted. The chord is {low} percent too low for the start, and even for its middle it is {off} percent too low."
-    vi: "Bây giờ {part} phần trăm đã phản ứng. Dây cung thấp hơn lúc đầu {low} phần trăm, và ngay cả so với điểm giữa nó cũng thấp hơn {off} phần trăm."
+    en: "Now {part} percent have reacted. The chord is {low} percent too low for the start, and even for its middle it is {miss} percent too low."
+    vi: "Bây giờ {part} phần trăm đã phản ứng. Dây cung thấp hơn lúc đầu {low} phần trăm, và ngay cả so với điểm giữa nó cũng thấp hơn {miss} phần trăm."
 # By hand at t = 5: exp(-0.5) = 0.606531, so the end is at 48.5225, the chord is 31.4775/5 = 6.29551, the mean is 64.2612.
 checks:
   - in: {t: 5}
-    out: {chord: 6.295509444597866, begin: 8, middle: 6.426122638850534, low: 21.306131942526672, off: 2.0325350385163365, part: 39.346934028736655, say: some}
+    out: {chord: 6.295509444597866, begin: 8, middle: 6.426122638850534, low: 21.306131942526672, miss: 2.0325350385163365, part: 39.346934028736655, say: some}
   - in: {t: 1}
-    out: {chord: 7.613006557123242, begin: 8, middle: 7.619349672143838, low: 4.837418035959473, off: 0.08325008423994973, part: 9.51625819640405, say: short}
+    out: {chord: 7.613006557123242, begin: 8, middle: 7.619349672143838, low: 4.837418035959473, miss: 0.08325008423994973, part: 9.51625819640405, say: short}
   - in: {t: 20}
-    out: {chord: 3.458658867053549, begin: 8, middle: 4.541341132946451, low: 56.76676416183064, off: 23.840584404423517, part: 86.46647167633873, say: long}
+    out: {chord: 3.458658867053549, begin: 8, middle: 4.541341132946451, low: 56.76676416183064, miss: 23.840584404423517, part: 86.46647167633873, say: long}

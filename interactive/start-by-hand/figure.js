@@ -37,7 +37,7 @@ chbFigure("start-by-hand", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var chord = (C0 - c(v.t)) / v.t, begin = K * C0, middle = K * (C0 + c(v.t)) / 2;
-      return { chord: chord, begin: begin, middle: middle, low: 100 * (1 - chord / begin), off: 100 * (1 - chord / middle), part: 100 * (1 - c(v.t) / C0),
+      return { chord: chord, begin: begin, middle: middle, low: 100 * (1 - chord / begin), miss: 100 * (1 - chord / middle), part: 100 * (1 - c(v.t) / C0),
         say: v.t <= 2 ? "short" : v.t <= 8 ? "some" : "long" };
     },
     draw: function (v, m, t) {

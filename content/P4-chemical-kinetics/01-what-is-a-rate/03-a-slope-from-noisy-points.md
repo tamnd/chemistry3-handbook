@@ -71,7 +71,7 @@ Readings with half a percent of scatter are good readings. Even so, close neighb
 Where exactly? Let $a$ be the relative uncertainty of a reading. Add the two errors as squares, look for the smallest sum, and you get a short rule (@exr:rat-best-distance has the steps):
 $$ (kh)_\mathrm{best} = \sqrt[3]{3a}. $$ {#eq:rat-best-distance}
 
-For $a = 0.005$ this is 0.25, and the slope is then good to 1.8 percent. If the half-life is 10 minutes, $h$ is 3.6 minutes. So the two points are more than seven minutes apart. Most people would not dare to go so far.
+For $a = 0.005$ this is 0.25 (@fig:rat-two-errors-cross), and the slope is then good to 1.8 percent. If the half-life is 10 minutes, $h$ is 3.6 minutes. So the two points are more than seven minutes apart. Most people would not dare to go so far.
 
 ::: figure fig:rat-two-errors-cross {fig=p4-01-two-errors-cross width=0.8}
 The two errors against the distance, for readings with 0.5 percent, on logarithmic axes. One falls, one rises, and the best place is close to where they meet.
