@@ -2702,6 +2702,31 @@ entries:
     home: P4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: least squares
+    vi: bình phương tối thiểu
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: statistical weight of a point
+    vi: trọng số của một điểm
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: coefficient of determination
+    vi: hệ số xác định
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: correlation of two fitted numbers
+    vi: độ tương quan của hai con số được khớp
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Birge ratio
+    vi: tỉ số Birge
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P7 Electrochemistry
   - en: Nernst equation
     vi: phương trình Nernst
