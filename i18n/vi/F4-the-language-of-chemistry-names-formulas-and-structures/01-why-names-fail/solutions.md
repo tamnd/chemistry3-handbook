@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-the-language-of-chemistry-names-formulas-and-structures/01-why-names-fail/solutions.md
-source_hash: 236f8359
+source_hash: 4f4f5418
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -247,7 +247,7 @@ Hãy chia nó thành một chuỗi: số người trong thành phố, tỉ lệ 
 | số người trong thành phố | 50 000 | 50 000 | 50 000 |
 | tỉ lệ hôm nay nấu ăn, dọn dẹp hoặc đi chợ | 0,4 | 0,6 | 0,8 |
 | tỉ lệ trong số đó đã dùng một từ như thế | 0,2 | 0,5 | 0,9 |
-| số người đã dùng một từ như thế | 4 000 | 15 000 | 36 000 |
+| số người đã dùng một từ như thế | 4000 | 15 000 | 36 000 |
 | tỉ lệ có hai thứ như vậy trong tầm tay mà không thấy nhãn | 0,0001 | 0,001 | 0,01 |
 | số người gặp nguy hiểm | 0,4 | 15 | 360 |
 
