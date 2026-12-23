@@ -30,7 +30,7 @@ Bạn còn cần năm chiếc cốc nhựa trong, ba nắp lọ bằng nhựa, m
 - **Trên bàn không có đồ ăn:** không ai ăn hay uống ở bàn, vì kem và giấm dính vào ngón tay và vào cốc. Quả trứng đã bóc rời khỏi bàn trước khi mở tuýp kem. Nó vào tủ lạnh hoặc vào thùng rác.
 - **Qua đêm và trong ngày:** các nắp và các cốc để mở, ở một chỗ vững ngang tầm tay bạn, sau một cánh cửa đóng mà không trẻ nhỏ nào và không vật nuôi nào mở được. Chúng ở đó trong lúc không ai trông. Một người lớn bưng chúng đi và về trên khay, có đeo kính bảo hộ, và không bưng qua đầu ai, vì cốc mở rất dễ sánh ra ngoài. Tờ giấy đặt bên cạnh ghi "bài thực hành, không được ăn, không được uống".
 - **Đeo:** mỗi người ở bàn đeo kính bảo hộ khi giấm còn ở ngoài chai, vì bong bóng vỡ làm bắn ra những giọt nhỏ.
-- **Quả trứng:** một người lớn luộc nó mười phút rồi để nguội trong nước lạnh, vì trứng sống có thể mang mầm bệnh. Rửa tay với xà phòng sau khi chạm vào vỏ trứng. Nếu ở bàn có ai dị ứng với trứng thì không làm bài này, vì lớp màng của vỏ có dính lòng trắng.
+- **Quả trứng:** một người lớn luộc nó mười phút rồi để nguội trong nước lạnh. Không dùng trứng sống. Rửa tay với xà phòng sau khi chạm vào vỏ trứng. Nếu ở bàn có ai dị ứng với trứng thì không làm bài này, vì lớp màng của vỏ có dính lòng trắng.
 - **Kem đánh răng:** lấy kem từ tuýp mua ở cửa hàng, và chỉ vỏ trứng mới được dùng kem ấy. Thìa lấy kem vào thùng rác sau buổi tối và không bao giờ chạm vào giấm, vì kem còn sót sẽ sủi bọt ở đó và làm hỏng số đếm. Không ai ăn kem, vì trong đó có fluoride, và quá nhiều fluoride làm đau bụng. Tuýp kem trở về chỗ cũ ngay, nắp đậy kín.
 - **Cốc để mở:** không cốc nào được đậy nắp, vì từ giấm có khí thoát ra và khí ấy sẽ đẩy nắp.
 - **Không bao giờ trộn với sản phẩm tẩy rửa,** vì giấm gặp thuốc tẩy sinh ra khí độc. Bạn chỉ cần những thứ có trong danh sách và không cần gì khác.
@@ -42,7 +42,7 @@ Bạn còn cần năm chiếc cốc nhựa trong, ba nắp lọ bằng nhựa, m
 :::
 
 1. **Vỏ trứng.** Bóc quả trứng đã luộc. Dưới vòi nước đang chảy, kéo lớp màng mỏng ở mặt trong của vỏ ra, vì lớp màng ấy ngăn giấm lại. Bẻ lấy năm mẩu to bằng móng tay cái, càng đều nhau càng tốt. Bây giờ quả trứng rời khỏi bàn, trước khi mở tuýp kem, vì không ai nên ăn một quả trứng đã nằm cạnh kem.
-2. **Buổi tối.** Đặt hai mẩu lên nắp thứ nhất và dùng thìa lấy kem phủ kem lên cả hai mặt, mỗi mẩu một hạt đậu kem. Rồi thìa này vào thùng rác. Hai mẩu ấy là A1 và A2. Trên nắp thứ hai, đặt hai mẩu vào giữa hai lớp giấy bếp ướt. Đó là B1 và B2. Mẩu thứ năm, C, nằm giữa hai lớp giấy ướt trên nắp thứ ba.
+2. **Buổi tối.** Đặt hai mẩu lên nắp thứ nhất và dùng thìa lấy kem phủ kem lên cả hai mặt, mỗi mẩu một viên kem rộng chừng 7 mm. Rồi thìa này vào thùng rác. Hai mẩu ấy là A1 và A2. Trên nắp thứ hai, đặt hai mẩu vào giữa hai lớp giấy bếp ướt. Đó là B1 và B2. Mẩu thứ năm, C, nằm giữa hai lớp giấy ướt trên nắp thứ ba.
 3. **Buổi sáng.** Dùng giấy ướt lau sạch kem trên cả hai mặt của A1 và A2. Chà B1, B2 và C cũng theo cách ấy và cũng lâu như thế, để mẩu nào cũng được đối xử như nhau. Rửa từng mẩu dưới vòi nước đang chảy cho đến khi không còn bọt và sờ không còn trơn.
 4. **Các cốc.** Viết A1, A2, B1, B2 và C lên năm chiếc cốc, và viết thêm "không được uống". Cốc C nhận 20 mL nước, tức bốn thìa cà phê, lấy bằng chiếc thìa sạch thứ hai. Sau đó cũng dùng thìa ấy cho 20 mL giấm vào mỗi cốc A1, A2, B1 và B2.
 5. **Bắt đầu.** Thả các mẩu vào cốc, lần lượt từng cốc, cách nhau một phút. Nhìn mỗi mẩu một phút sau khi thả, và nhìn lại sau năm phút. Có bao nhiêu bong bóng đậu trên đó? Chụp một tấm ảnh từ phía trên rồi đếm trên ảnh. Đếm đến 100 thì dừng.
@@ -80,7 +80,7 @@ Hãy điền xong bảng của mình trước. Rồi hỏi theo thứ tự này.
 2. **A có cách B xa hơn hai mẩu sinh đôi cách nhau không?** Nếu không thì bạn đã *không thấy khác biệt*, và đó cũng là một kết quả. Hãy ghi đúng như vậy.
 3. **Nếu cả hai cốc A đều có ít bong bóng hơn,** thì có thứ gì đó trên vỏ đã làm acid chậm lại. Đó có thể là một lớp da calcium fluoride. Đó cũng có thể là silica hoặc chất làm đặc còn sót lại từ kem. Bài thực hành này không phân biệt được chúng. Làm sao tìm ra được? Phần cuối cùng có một cách.
 
-Chúng tôi đã làm một phép tính trước khi viết trang này. Nếu mọi ion fluoride trong hai hạt đậu kem đều vào một lớp da calcium fluoride trên vỏ, thì lớp da ấy dày nhiều nhất chừng một phần nghìn milimét. Nếu nó tan nhanh như vỏ thì chỉ vài phút là hết. Chỉ một lớp da kín và tan chậm hơn nhiều mới giữ được lâu. Vì vậy hãy nhìn kĩ nhất trong những phút đầu, và đừng ngạc nhiên nếu hai bên hoà nhau.
+Chúng tôi đã làm một phép tính trước khi viết trang này. Nếu mọi ion fluoride trong hai viên kem đều vào một lớp da calcium fluoride trên vỏ, thì lớp da ấy dày nhiều nhất chừng một phần nghìn milimét. Nếu nó tan nhanh như vỏ thì chỉ vài phút là hết. Chỉ một lớp da kín và tan chậm hơn nhiều mới giữ được lâu. Vì vậy hãy nhìn kĩ nhất trong những phút đầu, và đừng ngạc nhiên nếu hai bên hoà nhau.
 
 **Còn chiếc răng thì sao?** Quanh vỏ trứng không có nước bọt, và trong một cốc giấm không có calcium và phosphate nào quay về. Nhưng đó lại chính là chỗ fluoride làm việc (@sec:tee-into-the-pipe). Vậy dù bạn đã thấy gì, điều đó không nói gì về kem đánh răng của bạn. Các thử nghiệm ở @sec:tee-trials thì có.
 

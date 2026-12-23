@@ -24,8 +24,8 @@ Chín hàng của bảng, có một cột trống dành cho bạn. Các lượng
 2. **Gấp lại.** Tính log₁₀ của mỗi lượng calcium và viết vào cột trống. Ví dụ: $\log_{10} 0{,}718 = -0{,}14$. Vẽ một đồ thị mới với cột này trên trục đứng, từ −1 đến 2.
 3. **Nhìn.** Đặt thước lên các điểm. Chúng có nằm thẳng hàng dọc theo thước không? Chỗ nào chúng ở trên, và chỗ nào ở dưới mép thước?
 4. **Ba bậc.** Tìm số lần cho đúng một bậc pH ở ba chỗ: từ 6,390 đến 5,411, từ 5,411 đến 4,365, và từ 4,789 đến 3,765. Các bậc không đúng bằng một, nên hãy dùng $\text{số lần} = (\text{tỉ số})^{1/\text{bậc}}$.
-5. **Ba thức uống.** Trong một nghiên cứu ở Nhật Bản, một loại sữa chua uống có pH 3,9, trà lúa mạch 6,1 và một loại đồ uống thể thao 3,3 [@sato2021]. Hãy đọc trên đồ thị thứ hai xem một dung dịch có pH ấy chứa được bao nhiêu calcium. Với thức uống nào trong ba thứ, trên giấy của bạn không có câu trả lời?
-6. **Nói xem nó có nghĩa gì.** Đáp số cho sữa chua uống có cho bạn biết nó hoà tan bao nhiêu phần của một chiếc răng không? Hãy nêu hai lí do cho câu trả lời.
+5. **Ba thức uống.** Trong một nghiên cứu ở Nhật Bản, một loại yaourt uống có pH 3,9, trà lúa mạch 6,1 và một loại đồ uống thể thao 3,3 [@sato2021]. Hãy đọc trên đồ thị thứ hai xem một dung dịch có pH ấy chứa được bao nhiêu calcium. Với thức uống nào trong ba thứ, trên giấy của bạn không có câu trả lời?
+6. **Nói xem nó có nghĩa gì.** Đáp số cho yaourt uống có cho bạn biết nó hoà tan bao nhiêu phần của một chiếc răng không? Hãy nêu hai lí do cho câu trả lời.
 
 :::
 
@@ -42,4 +42,4 @@ Cùng chín điểm ấy, vẽ hai lần. Bên trái là chính các lượng, b
 - **Số lần** là 7,4, 9,7 và 12,1. Vậy "mười" đúng ở giữa, quá lớn ở bên phải và quá nhỏ ở bên trái.
 - **Vì sao nó cong?** Dọc đường có hai điều thay đổi. Ở đầu bên phải, một phần phosphate nhận một ion hydrogen chứ không phải hai, nên mỗi đơn vị công thức dùng ít hơn bảy ion hydrogen. Ở đầu bên trái, trong nước có nhiều ion. Quanh mỗi ion là những ion trái dấu, và điều đó giữ nó lại trong nước. @sec:buf-three-conditions cho thấy cũng hiệu ứng ấy ở một dung dịch đệm.
 - **Các thức uống.** Với pH 3,9 ta đọc được khoảng 25 mmol/L, và với pH 6,1 khoảng 0,18 mmol/L, ít hơn một trăm lần. Với pH 3,3 thì về phía ấy không có điểm nào. Có thể kéo dài đường cong ra, nhưng chưa ai đo ở đó, nên câu trả lời thành thật là "hơn 36, và bảng không cho biết hơn bao nhiêu".
-- **Nó không có nghĩa gì.** Sữa chua uống không phải nước tinh khiết. Nó có calcium và phosphate của riêng mình, lấy từ sữa, nên cân bằng của nó nằm ở chỗ khác (@sec:tee-no-wall). Và một ngụm đã trôi xuống từ lâu trước khi nó đầy calcium. Bảng cho một chiều và một giới hạn, nhưng không cho tốc độ.
+- **Nó không có nghĩa gì.** Yaourt uống không phải nước tinh khiết. Nó có calcium và phosphate của riêng mình, lấy từ sữa, nên cân bằng của nó nằm ở chỗ khác (@sec:tee-no-wall). Và một ngụm đã trôi xuống từ lâu trước khi nó đầy calcium. Bảng cho một chiều và một giới hạn, nhưng không cho tốc độ.
