@@ -106,7 +106,7 @@ $$ \omega_\mathrm{s} = 2\pi \times \const[4]{c} \times \qty{1.333e5}{m^{-1}} = \
 $$ k = m_\mathrm{O}\,\omega_\mathrm{s}^2 = \qty{2.656e-26}{kg} \times (\qty{2.511e14}{s^{-1}})^2 = \qty{1675}{N/m}. $$
 
 *The prediction.* The stiffness cancels in the ratio of the two frequencies:
-$$ \frac{\tilde\nu_\mathrm{a}}{\tilde\nu_\mathrm{s}} = \sqrt{1 + \frac{2 m_\mathrm{O}}{m_\mathrm{C}}} = \sqrt{1 + \frac{2 \times 15.995}{12.000}} = 1.915. $$
+$$ \frac{\tilde\nu_\mathrm{a}}{\tilde\nu_\mathrm{s}} = \sqrt{1 + \frac{2 m_\mathrm{O}}{m_\mathrm{C}}} = \sqrt{1 + \frac{2 \times \qty{15.995}{}}{\qty{12.000}{}}} = \qty{1.915}{}. $$
 With one more digit the model says $1.9146 \times \qty{1333}{cm^{-1}} = \qty{2552}{cm^{-1}}$. The measured value is 2349 cm⁻¹, and the ratio is 1.762.
 :::
 
