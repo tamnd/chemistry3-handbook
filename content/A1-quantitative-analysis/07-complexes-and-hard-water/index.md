@@ -14,7 +14,7 @@ You know what the crust is: calcium carbonate, the stone of the caves (@sec:sto-
 
 This is a harder question than it sounds. Calcium ions have no colour and no smell. They are no acid and no base, so the burette of Chapter 5 gets no answer from them. You could boil a litre dry and weigh what is left, but then the table salt is in the heap too, and magnesium, and everything else. How do you count the calcium in a glass, when nobody can see it and nothing that you have used so far will talk to it?
 
-You need a partner that takes hold of one calcium ion, does not let go, and leaves the sodium alone. There is one. It is a molecule with six hands, and @fig:edt-look-here shows where they are.
+You need a partner that takes hold of one calcium ion, does not let go, and does not touch the sodium. There is one. It is a molecule with six hands, and @fig:edt-look-here shows where they are.
 
 ::: figure fig:edt-look-here {fig=a1-07-look-here-first width=1}
 Where to look. The molecule EDTA, as it is when all its acid groups have lost their protons. The six coloured places can hold a metal, two nitrogens and four oxygens. In most waters some of them are holding a proton, and this decides nearly everything in this chapter.

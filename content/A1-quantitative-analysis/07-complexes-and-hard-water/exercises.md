@@ -203,7 +203,7 @@ One solution has iron(III), zinc and magnesium, each with about 0.005 mol/L. A p
 :::
 
 ::: exercise exr:edt-from-the-crowd {level=3 kind=context views=true}
-A very small box of a flask, with the water left out. M is the metal, MY the closed claw, and Y′ a free one.
+A tiny box of a flask, with the water left out. M is the metal, MY the closed claw, and Y′ a free one.
 
 | Box | M | MY | Y′ |
 | --- | --: | --: | --: |

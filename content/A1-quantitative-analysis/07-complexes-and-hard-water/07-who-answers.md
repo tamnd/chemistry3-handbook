@@ -12,7 +12,7 @@ Real laboratories work like this. The plan is made on paper, because a wrong pla
 
 Write your guess down first. Of the four glasses I will manage ______ with the pH and nothing else.
 
-::: lab lab:edt-who-answers (Who answers?) {kind=activity kit=kitchen materials="paper 3 pieces, scissors 1 piece"}
+::: lab lab:edt-who-answers (Who answers?) {kind=activity kit=kitchen materials="paper 3 pieces"}
 
 **The cards.** Cut twelve cards and write them like the ones in @fig:edt-lab-cards.
 

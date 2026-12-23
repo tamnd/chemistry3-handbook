@@ -18,7 +18,7 @@ Left, partners with one hand, and the mixture that they make. Right, one partner
 
 ::: definition def:edt-edta (EDTA) {lean="none: a definition, with nothing to prove"}
 **EDTA** is a molecule with two nitrogens and four acid groups that can hold a metal ion from six sides. In the form without protons it is the ion $\ce{Y^4-}$. It takes one metal ion:
-$$ \ce{M^{n+} + Y^4- <=> MY^{n-4}} . $$ {#eq:edt-reaction}
+$$ \ce{M^{n+} + Y^4-} \;\rightleftharpoons\; \mathrm{MY}^{n-4} . $$ {#eq:edt-reaction}
 :::
 
 The letter Y stands for the whole molecule, $\ce{C10H12N2O8^4-}$. Nobody wants to write that ten times on a page. The name is short for ethylenediaminetetraacetic acid, an old name. You will find it on labels as E385, as edetate or as "EDTA".

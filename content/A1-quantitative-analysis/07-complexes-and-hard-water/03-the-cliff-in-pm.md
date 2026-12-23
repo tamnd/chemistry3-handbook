@@ -5,7 +5,7 @@ title: The Cliff in pM
 In Chapter 5 you followed the protons, and because their number runs through many powers of ten, you followed the pH. Here you follow the free metal, and it runs through as many. So write it in the same way.
 
 ::: definition def:edt-pm (pM) {lean="none: a definition, with nothing to prove"}
-For a metal ion M, **pM** is the negative logarithm of its free concentration in mol/L: $\mathrm{pM} = -\log_{10}[\ce{M}]$. For calcium one writes pCa. Metal that sits in a complex does not count.
+For a metal ion M, *pM* is the negative logarithm of its free concentration in mol/L: $\mathrm{pM} = -\log_{10}[\ce{M}]$. For calcium one writes pCa. Metal that sits in a complex does not count.
 :::
 
 A high pCa means little free calcium. The water of the lower village has all its calcium and magnesium free, 2.50 mmol/L together. For the moment let all of it be calcium. Then pCa is 2.60. @fig:edt-three-views shows this water in three ways.
@@ -30,7 +30,7 @@ $$ x = \sqrt{\frac{0.00200}{10^{10.25}}} = 3.4 \times 10^{-7}\ \mathrm{mol/L}, \
 
 **A little after the end, 12.60 mL.** Now 0.0010 mmol of EDTA are too much, against 0.125 mmol of complex. That is 1 to 125. So $[\ce{Ca^2+}] = 125/K'$ and pCa = 10.25 − 2.10 = 8.15.
 
-**At 25.00 mL**, twice the volume of the end, there is as much free EDTA as complex. Then $[\ce{Ca^2+}] = 1/K'$, and pCa = $\log_{10} K'$ = 10.25.
+**At 25.00 mL.** This is twice the volume of the end, and there is as much free EDTA as complex. Then $[\ce{Ca^2+}] = 1/K'$, and pCa = $\log_{10} K'$ = 10.25.
 
 **Control.** The exact curve, computed with one equation for all volumes, gives 2.95, 4.79, 6.48, 8.16 and 10.25.
 :::

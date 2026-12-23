@@ -54,7 +54,7 @@ The dye has to be another one, too. Calmagite is blue only between pH 8.5 and 11
 
 The third way is a mask (@def:sep-masking). It is a partner that holds the metal you do not want even more firmly than EDTA does, or that is there in such an amount that EDTA has no chance. You have seen this work by accident in @sec:edt-ammonia, where the ammonia of the buffer took five units from zinc and nine from copper. Take a stronger partner on purpose, and a metal is gone from the account while it still swims in the glass.
 
-Aluminium beside zinc is the classic case for it. No pH parts them, but fluoride sits down round aluminium and leaves zinc alone. Section 2.5 has the picture, and it also has the warning: fluorides are poisonous, and with an acid they make hydrofluoric acid, which goes through the skin (@sec:sep-masking). This is work for trained people in a laboratory that has written rules for it.
+Aluminium beside zinc is the classic case for it. No pH parts them, but fluoride sits down round aluminium and does not touch the zinc. Section 2.5 has the picture, and it also has the warning: fluorides are poisonous, and with an acid they make hydrofluoric acid, which goes through the skin (@sec:sep-masking). This is work for trained people in a laboratory that has written rules for it.
 
 ## The way back {#sec:edt-way-back}
 
@@ -73,11 +73,11 @@ The way back, as three bars of the same scale. All the EDTA that went in, the pa
 ::: example ex:edt-back (Aluminium in a tablet)
 A tablet against heartburn holds hydroxides of aluminium and magnesium. A laboratory has dissolved it and works at pH 5. A small measured part of the solution gets 25.00 mL of EDTA with 0.0100 mol/L. After the slow reaction, 9.35 mL of zinc with 0.0100 mol/L are needed for the rest.
 
-**In went** $25.00 \times 0.0100 = 0.2500$ mmol of EDTA.
+**What went in.** $25.00 \times 0.0100 = 0.2500$ mmol of EDTA.
 
-**Left over were** $9.35 \times 0.0100 = 0.0935$ mmol.
+**What was left over.** $9.35 \times 0.0100 = 0.0935$ mmol.
 
-**Aluminium** has taken the difference, 0.1565 mmol. That is $0.1565 \times 26.982 = 4.22$ mg.
+**The aluminium.** It has taken the difference, 0.1565 mmol. That is $0.1565 \times 26.982 = 4.22$ mg.
 
 **And the magnesium?** At pH 5 its $\log_{10} K'$ is 2.36, against 9.87 for aluminium. It is silent [@yang2006].
 

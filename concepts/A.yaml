@@ -158,7 +158,7 @@
   term:
     en: EDTA
     vi: EDTA
-  home: A1/07-complexes-and-hard-water
+  home: A1/07-complexes-and-hard-water/01-a-claw-with-six-hands
   prerequisites: [chelator]
 - id: conditional-constant
   term:
@@ -166,7 +166,7 @@
     vi: hằng số bền điều kiện
   forms:
     en: [conditional constants]
-  home: A1/07-complexes-and-hard-water
+  home: A1/07-complexes-and-hard-water/02-the-constant-that-depends
   prerequisites: [edta, equilibrium-constant]
 - id: metal-indicator
   term:
@@ -174,7 +174,7 @@
     vi: chất chỉ thị kim loại
   forms:
     en: [metal indicators]
-  home: A1/07-complexes-and-hard-water
+  home: A1/07-complexes-and-hard-water/04-a-dye-that-lets-go
   prerequisites: [indicator, edta]
 - id: back-titration
   term:
@@ -182,7 +182,7 @@
     vi: chuẩn độ ngược
   forms:
     en: [back titrations]
-  home: A1/07-complexes-and-hard-water
+  home: A1/07-complexes-and-hard-water/05-which-metal-speaks
   prerequisites: [titration]
 - id: iodometry
   term:
