@@ -14,7 +14,7 @@ Write down your guess: the salt makes it ______ times as fast. @fig:dis-lab-whic
 The bottle in four states. At (c) the clock starts, and at (d) it stops: the border is one clean line all the way round.
 :::
 
-**The sheet.** *Task, date, who, who is near:* ______. *Recognize:* oil on the floor, food colour in an eye or on cloth, a cap that is not tight. *Assess:* a fall on an oily floor can be bad, and a few drops of oil are likely. *Minimize:* a tray and paper under the bottle, glasses, cold liquids only. *Prepare:* paper for the floor, and the number of the poison centre. *Afterwards:* oil into paper and the household waste, colour water into the sink. *Stop* at a leak, at oil on the floor, or when a small child comes to the table.
+**The sheet.** *Task, date, who, who is near:* ______. *Recognize:* oil on the floor, food colour in an eye or on cloth, a cap that is not tight. *Assess:* a fall on an oily floor can be bad, and a few drops of oil are likely. *Minimize:* a tray and paper under the bottle, glasses, cold liquids only. *Prepare:* paper for the floor, and the number of the poison centre. *Afterwards:* oil into paper, the paper wet with water into a closed bag and then into the bin away from anything hot, colour water into the sink. *Stop* at a leak, at oil on the floor, or when a small child comes to the table.
 
 ::: lab lab:dis-which-layer (Which one is the water?) {kind=home kit=kitchen,pharmacy level=middle materials="water, vegetable-oil 100 mL, salt 12 g, food-colour 1 mL, safety-glasses 2 pieces"}
 
@@ -34,7 +34,7 @@ A bottle with a screw cap takes the place of the separating funnel, and cooking 
 - **The scale** can have a button battery in it, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Who:** not for children under six years. A younger reader does it together with an adult.
 - **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
-- **Throw away:** the oil does not go down the sink, because it blocks the drain. How to part it from the water stands at the end of the steps.
+- **Throw away:** the oil does not go down the sink, because it blocks the drain. Oily paper in a heap can get hot by itself (@sec:air-heap), so it goes into the bin wet and in a closed bag. How to part it from the water stands at the end of the steps.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
@@ -45,7 +45,7 @@ A bottle with a screw cap takes the place of the separating funnel, and cooking 
 4. **Wait.** Put it on the tray and start the clock. Stop it when the border is one clean line and no band is left. Write down the seconds. Do this three times.
 5. **Colour.** Open the cap and let one drop of food colour fall in. Watch it before you do anything else. Then close the cap and repeat the turning and the waiting, three times.
 6. **Salt.** Add 12 g of table salt, two level teaspoons, and close the cap. Turn the bottle until you see no more grains, and let it stand until it has parted. Now measure three times more.
-7. **Clean up.** Let the bottle stand until the layers have parted. Put a thick layer of kitchen paper into an open bowl and pour the oil slowly onto it. Stop before the water comes. The paper goes into the household waste. A thin film of oil stays on the water: take it up with one more piece of paper, and then pour the water into the sink. The empty bottle goes into the waste and never back to the kitchen. Wash your hands with soap, because oil makes them slippery.
+7. **Clean up.** Let the bottle stand until the layers have parted. Put a thick layer of kitchen paper into an open bowl and pour the oil slowly onto it. Stop before the water comes. A thin film of oil stays on the water: take it up with one more piece of paper, and then pour the water into the sink. Make all the oily paper wet with water, close it in a bag, and put it into the bin away from anything hot. The empty bottle goes into the waste and never back to the kitchen. Wash your hands with soap, because oil makes them slippery.
 
 :::
 

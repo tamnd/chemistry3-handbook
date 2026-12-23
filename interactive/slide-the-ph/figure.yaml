@@ -1,0 +1,54 @@
+# I1, chapter 7. Dissolved aluminium over a solid hydroxide at 25 C, as the sum of five species. The constants are those of the
+# data set data/I1/group-13 (extract/valley.csv), from the database of PHREEQC (refs/parkhurst2013.yaml).
+# The still picture is figs/I1/i1-07-an-oxide-with-two-faces.py, solubility-valley.
+inputs:
+  - key: ph
+    label: {en: "pH of the water", vi: "pH của nước"}
+    min: 3
+    max: 12
+    step: 0.1
+    start: 7
+  - key: solid
+    label: {en: "Solid: 0 old crystals, 1 fresh jelly", vi: "Chất rắn: 0 tinh thể cũ, 1 gel mới kết tủa"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: micro
+    label: {en: "Dissolved aluminium", vi: "Nhôm tan trong nước"}
+    unit: "µg/L"
+    digits: 1
+  - key: acid
+    label: {en: "Share of the three plus ions", vi: "Phần của ba ion dương"}
+    unit: "%"
+    digits: 1
+  - key: base
+    label: {en: "Share of the minus ion", vi: "Phần của ion âm"}
+    unit: "%"
+    digits: 1
+say:
+  left:
+    en: "The acid wall. The hydroxide shows its basic face, and most of the aluminium is Al³⁺. One step of pH to the left is almost a factor of 1000."
+    vi: "Vách acid. Hydroxide lộ mặt base, và phần lớn nhôm là Al³⁺. Lùi một đơn vị pH sang trái là gần 1000 lần."
+  slope:
+    en: "On the way to the floor. Al³⁺ has lost its lead, and the other plus ions carry the most."
+    vi: "Đang xuống đáy. Al³⁺ không còn dẫn đầu, các ion dương khác mang phần lớn nhất."
+  floor:
+    en: "The floor of the valley. Hardly anything dissolves here, and several species share it."
+    vi: "Đáy thung lũng. Ở đây gần như không có gì tan, và nhiều dạng cùng chia nhau phần ít ỏi đó."
+  right:
+    en: "The base wall. The hydroxide shows its acid face, and nearly all is Al(OH)₄⁻. One step of pH to the right is a factor of 10."
+    vi: "Vách base. Hydroxide lộ mặt acid, và gần như tất cả là Al(OH)₄⁻. Tiến một đơn vị pH sang phải là 10 lần."
+# From a second program (Python), with the constants of the data set. By hand at pH 7: 10^-7.59 and 10^-8.79 and 10^-8.99 make 2.83e-8 mol/L.
+checks:
+  - in: {ph: 4, solid: 0}
+    out: {micro: 3851.1340129626105, acid: 99.99884573218355, base: 1.8008496608879617e-05, say: left}
+  - in: {ph: 5.4, solid: 0}
+    out: {micro: 1.9305580745395763, acid: 96.83098946727208, base: 0.9023670310903904, say: slope}
+  - in: {ph: 7, solid: 0}
+    out: {micro: 0.7652512520842124, acid: 3.6538384927025445, base: 90.62792595750778, say: right}
+  - in: {ph: 9, solid: 0}
+    out: {micro: 69.39716881648111, acid: 0.0003979046491415684, base: 99.93654639741942, say: right}
+  - in: {ph: 7, solid: 1}
+    out: {micro: 374.80385476603186, acid: 3.653838492702545, base: 90.62792595750778, say: right}

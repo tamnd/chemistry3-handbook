@@ -41,9 +41,9 @@ Be fair to the test and do not ask too much of it. It has no eyes for a pure num
 Why is the third rule true? Look at $10^3$. It says: write the ten three times and multiply. Now think of "ten to the power of three metres". Three metres are also 300 centimetres. Is it a thousand, or a 1 with 300 zeros? One length cannot give both, so the expression means nothing.
 
 The rule is useful, because it says what has to stand on top and what below. In P2 the share of the meetings with enough energy was near $e^{-E_\mathrm{a}/RT}$. Take an activation energy of 50 kJ/mol at 25 °C. A calculator with the numbers 50, 8.314 and 298.15 gives
-$$ \frac{50}{8.314\times298.15} = 0.0202 \qquad\text{and}\qquad e^{-0.0202} = 0.98. $$
+$$ \frac{50}{\qty{8.314}{}\times\qty{298.15}{}} = \qty{0.0202}{} \qquad\text{and}\qquad e^{-\qty{0.0202}{}} = \qty{0.98}{}. $$
 Nearly each meeting would lead to a reaction. Let the units look at it. On top stand kilojoules, and below stand joules. The mole leaves, the kelvin leaves, and kJ/J stays behind. That is not "no unit". It is a factor of 1000 that somebody has to write down, as in @fig:usi-exponent-has-no-unit:
-$$ \frac{\qty{50000}{J/mol}}{\qty{8.314}{J/(mol K)}\times\qty{298.15}{K}} = 20.2 \qquad\text{and}\qquad e^{-20.2} = 1.7\times10^{-9}. $$
+$$ \frac{\qty{50000}{J/mol}}{\qty{8.314}{J/(mol K)}\times\qty{298.15}{K}} = \qty{20.2}{} \qquad\text{and}\qquad e^{-\qty{20.2}{}} = \qty{1.7e-9}{}. $$
 
 ::: figure fig:usi-exponent-has-no-unit {fig=f3-02-exponent-has-no-unit width=1}
 The exponent of the rule of Arrhenius, with its units. Each colour leaves in a pair. Between kilojoule and joule stands the factor 1000, and without it the exponent is a thousand times too small.
@@ -69,7 +69,7 @@ Between the two ends lies more room than most people expect. The limit for arsen
 The limit for arsenic in drinking water in the United States is 0.010 mg in a litre [@epadrinking2026], and arsenic has 74.92 g/mol. By @eq:usi-mass-to-amount this is
 $$ \frac{\qty{0.010}{mg/L}}{\qty{74.92}{mg/mmol}} = \qty{1.33e-4}{mmol/L} = \qty{133}{nmol/L}. $$
 Then a litre at the limit has
-$$ \qty{1.33e-7}{mol}\times\qty{6.022e23}{mol^{-1}} = 8.0\times10^{16}\ \text{atoms}. $$
+$$ \qty{1.33e-7}{mol}\times\qty{6.022e23}{mol^{-1}} = \qty{8.0e16}{}\ \text{atoms}. $$
 **Does the size make sense?** Eighty million billion atoms sound like a slip in the powers of ten. Compare them with the water around them. The litre has $55.3\times6.022\times10^{23} = 3.3\times10^{25}$ water molecules. So there is one atom of arsenic for 400 million molecules of water. It is a trace, and it is a huge number. Both are true.
 :::
 

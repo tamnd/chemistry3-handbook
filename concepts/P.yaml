@@ -51,6 +51,7 @@
     en: [molar volumes]
   home: P1/02-counting-by-weighing/04-counting-a-gas
   prerequisites: [mole]
+  first_met: S15
 - id: empirical-formula
   term:
     en: empirical formula
@@ -58,6 +59,7 @@
     en: [empirical formulas]
   home: P1/02-counting-by-weighing/03-molar-mass-and-formula
   prerequisites: [mole, chemical-formula]
+  first_met: S15
 - id: limiting-reagent
   term:
     en: limiting reagent
@@ -537,6 +539,7 @@
     en: [balanced equations]
   home: P2/01-what-does-an-equation-promise/02-atoms-and-charge
   prerequisites: [chemical-equation]
+  first_met: S15
 - id: extent-of-reaction
   term:
     en: extent of reaction
@@ -1243,13 +1246,13 @@
     vi: phản ứng đơn phân tử
   forms:
     en: [unimolecular reactions]
-  home: P4/09-a-molecule-alone
+  home: P4/09-a-molecule-alone/01-the-puzzle
   prerequisites: [molecularity]
 - id: fall-off
   term:
     en: fall-off
     vi: vùng suy giảm của hằng số tốc độ
-  home: P4/09-a-molecule-alone
+  home: P4/09-a-molecule-alone/03-falling-off
   prerequisites: [unimolecular-reaction]
 - id: third-body
   term:
@@ -1257,7 +1260,7 @@
     vi: hạt thứ ba
   forms:
     en: [third bodies]
-  home: P4/09-a-molecule-alone
+  home: P4/09-a-molecule-alone/05-a-third-partner
   prerequisites: [elementary-step]
 - id: chain-length
   term:

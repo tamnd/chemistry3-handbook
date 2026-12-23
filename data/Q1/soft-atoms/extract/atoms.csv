@@ -1,0 +1,11 @@
+atom,name,nuclear_charge,polarizability_A3,label_of_source,ionization_energy_eV
+H,hydrogen,1,0.667,1977Mil/Bed:1,13.598
+He,helium,2,0.208,1997Oln/Can:59,24.587
+Ne,neon,10,0.381,1997Oln/Can:59,21.565
+Ar,argon,18,1.664,1997Oln/Can:59,15.760
+Kr,krypton,36,2.498,1997Oln/Can:59,14.000
+Xe,xenon,54,4.005,1997Oln/Can:59,12.130
+Li,lithium,3,24.330,1977Mil/Bed:1,5.392
+Na,sodium,11,24.110,1997Oln/Can:59,5.139
+K,potassium,19,43.400,1977Mil/Bed:1,4.341
+Zn,zinc,30,5.750,1997Oln/Can:59,9.394

@@ -1,0 +1,1 @@
+- Changed: The page budget of A1 is counted in the draft of the whole volume: 734 pages, of which 622 are the fourteen chapters, 40 the front matter, the back matter and the index, and 72 the solutions.
