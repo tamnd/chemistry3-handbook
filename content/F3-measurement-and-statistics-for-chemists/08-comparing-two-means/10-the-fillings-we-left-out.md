@@ -27,7 +27,7 @@ Write down a guess before you open the file. The gap of 10.6 mg will move by at 
    - (d) nitrous oxide without electricity against the same gas with it
 
 ::: figure fig:two-data-who-is-where {fig=f3-08-data-who-is-where width=1}
-Each card is one of the 24 fillings. The rows say where the nitrogen came from, and the columns what took the oxygen away. A purple line stands under the two groups that a question compares. Data: [@rayleigh1894].
+Each card is one of the 24 fillings. The rows say where the nitrogen came from, and the columns what took the oxygen away. The two heavy lines of each question stand under the two groups that it compares. Data: [@rayleigh1894].
 :::
 
 4. **The smallest of four.** Which of the four has the smallest $P$? What limit would you ask for, now that you have made four tests?
