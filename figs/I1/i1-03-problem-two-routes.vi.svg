@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.31pt" height="194.47pt" viewBox="0 0 315.31 194.47">
 <!-- figure i1-03-problem-two-routes from figs/I1/i1-03-summary-and-problems.py, function two_routes; fig:fro-problem-two-routes -->
-<metadata id="m3-figure">{"name": "i1-03-problem-two-routes", "source": "figs/I1/i1-03-summary-and-problems.py", "function": "two_routes", "labels": ["fig:fro-problem-two-routes"], "sha256": "948ddc2dcb6b970dd243e4dad00ef276f84b8ab5c2d584744bc9fe3f0c3ac530", "kind": "graph", "sidecar": "25440ceb5937f895f2ab9144a4902fc46acea4acfe1725096e0438643c127ae9", "alt": "The map of manganese at pH 0 with four points: manganese at 0 and 0 volts, Mn 2+ at +2 and -2.364, manganese dioxide at +4 and 0.095, permanganate at +7 and 5.196 volts."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-problem-two-routes", "source": "figs/I1/i1-03-summary-and-problems.py", "function": "two_routes", "labels": ["fig:fro-problem-two-routes"], "sha256": "948ddc2dcb6b970dd243e4dad00ef276f84b8ab5c2d584744bc9fe3f0c3ac530", "kind": "graph", "sidecar": "a5a27117ba15e8b8269e1402d96bfd2762f6cf3c318f9650a08fb345e20433d5", "alt": "The map of manganese at pH 0 with four points: manganese at 0 and 0 volts, Mn 2+ at +2 and -2.364, manganese dioxide at +4 and 0.095, permanganate at +7 and 5.196 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.92pt" height="183.67pt" viewBox="0 0 350.92 183.67">
 <!-- figure i1-03-high-and-quiet from figs/I1/i1-03-what-the-map-does-not-say.py, function high_and_quiet; fig:fro-quiet -->
-<metadata id="m3-figure">{"name": "i1-03-high-and-quiet", "source": "figs/I1/i1-03-what-the-map-does-not-say.py", "function": "high_and_quiet", "labels": ["fig:fro-quiet"], "sha256": "478bac32f1bce75d07dd03a582de65b7213ced6d35c0f00f6107c59dc7077453", "kind": "graph", "sidecar": "b0d76861dc1006b014cdd9f2a68a5c2380f979e970220ac7cdfca0daee556586", "alt": "An energy profile. Perchlorate stands high on the left, chloride low on the right, with an arrow of 1071 kJ/mol between the two heights. The way from left to right goes over a hill that is dashed and carries a question mark in place of a number."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-high-and-quiet", "source": "figs/I1/i1-03-what-the-map-does-not-say.py", "function": "high_and_quiet", "labels": ["fig:fro-quiet"], "sha256": "478bac32f1bce75d07dd03a582de65b7213ced6d35c0f00f6107c59dc7077453", "kind": "graph", "sidecar": "74a1c9d9149d31de52da0c390379c8185dde2792bc00c24e6a9713714a3a60d7", "alt": "An energy profile. Perchlorate stands high on the left, chloride low on the right, with an arrow of 1071 kJ/mol between the two heights. The way from left to right goes over a hill that is dashed and carries a question mark in place of a number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

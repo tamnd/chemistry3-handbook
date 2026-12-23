@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure i1-03-fish-bones-of-elements from figs/I1/i1-03-what-the-map-does-not-say.py, function fish_bones; fig:fro-six -->
-<metadata id="m3-figure">{"name": "i1-03-fish-bones-of-elements", "source": "figs/I1/i1-03-what-the-map-does-not-say.py", "function": "fish_bones", "labels": ["fig:fro-six"], "sha256": "478bac32f1bce75d07dd03a582de65b7213ced6d35c0f00f6107c59dc7077453", "kind": "graph", "sidecar": "b0d76861dc1006b014cdd9f2a68a5c2380f979e970220ac7cdfca0daee556586", "alt": "Six redox maps at pH 0 in one frame. Chlorine climbs steeply to 9.742 volts at +7, nitrogen to 6.246 at +5, manganese falls to -2.364 at +2 and climbs to 5.196 at +7. Oxygen comes down to -2.458 at -2. Sulfur stays nearly flat after +4, near 2. Phosphorus falls to -2.011 at +5."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-fish-bones-of-elements", "source": "figs/I1/i1-03-what-the-map-does-not-say.py", "function": "fish_bones", "labels": ["fig:fro-six"], "sha256": "478bac32f1bce75d07dd03a582de65b7213ced6d35c0f00f6107c59dc7077453", "kind": "graph", "sidecar": "74a1c9d9149d31de52da0c390379c8185dde2792bc00c24e6a9713714a3a60d7", "alt": "Six redox maps at pH 0 in one frame. Chlorine climbs steeply to 9.742 volts at +7, nitrogen to 6.246 at +5, manganese falls to -2.364 at +2 and climbs to 5.196 at +7. Oxygen comes down to -2.458 at -2. Sulfur stays nearly flat after +4, near 2. Phosphorus falls to -2.011 at +5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

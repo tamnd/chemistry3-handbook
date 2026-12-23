@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.82pt" height="194.47pt" viewBox="0 0 351.82 194.47">
 <!-- figure i1-03-swimming-pool-window from figs/I1/i1-03-the-map-tilts-with-ph.py, function swimming_pool_window; fig:fro-pool -->
-<metadata id="m3-figure">{"name": "i1-03-swimming-pool-window", "source": "figs/I1/i1-03-the-map-tilts-with-ph.py", "function": "swimming_pool_window", "labels": ["fig:fro-pool"], "sha256": "72f271c3b1bd98ddade421c084cf0100a86686f15a721beabcff935239f283e9", "kind": "graph", "sidecar": "74831f88c54d9c937c1e2f7293da81596aae62b5a1f5942b6ae8348ea05f17a1", "alt": "The curve of hypochlorous acid against the pH. A band from pH 7.2 to 7.8 is marked as the rule for a public pool. The curve enters the band at 69 percent and leaves it at 36 percent."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-swimming-pool-window", "source": "figs/I1/i1-03-the-map-tilts-with-ph.py", "function": "swimming_pool_window", "labels": ["fig:fro-pool"], "sha256": "72f271c3b1bd98ddade421c084cf0100a86686f15a721beabcff935239f283e9", "kind": "graph", "sidecar": "c3d940b500772d0ef340533f71e3e0d31e727ea474a1fa2cdb750598cc1c215e", "alt": "The curve of hypochlorous acid against the pH. A band from pH 7.2 to 7.8 is marked as the rule for a public pool. The curve enters the band at 69 percent and leaves it at 36 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
