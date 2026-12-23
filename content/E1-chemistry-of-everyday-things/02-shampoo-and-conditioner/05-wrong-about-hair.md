@@ -23,7 +23,7 @@ Two bottles have the same line on the back, *Sodium Lauryl Sulfate*. On the fron
 
 Many people feel that the first must be. In a study in the United States, a thing lost much of its "natural" when somebody had done something to it. What it consisted of counted for less [@rozin2005]. (We read only the abstract.) But a hair meets a molecule and not its story. @fig:hai-claims-on-dead-hair asks of six words what they could mean for it.
 
-Coconut fat has many tails with 12 carbon atoms. If somebody built the same tail from petroleum and put the same head on it, the two molecules would be alike to the last atom. No hair and no skin could tell them apart. And look at the other side. Soap is made from fat, and that sounds natural. Yet of the two in @fig:hai-ph-shampoos it is the soap that has far fewer hydrogen ions than skin and hair are used to.
+Coconut fat has many tails with 12 carbon atoms. If somebody built the same tail from petroleum and put the same head on it, the two molecules would be alike to the last atom. No hair and no skin could tell them apart. And look at the other side. Soap is made from fat, and that sounds natural. Yet of the two in @fig:hai-ph-shampoos it is the soap that has far fewer hydrogen ions than skin and hair are used to (@sec:hai-soap-on-hair).
 
 What you can ask is this: which molecule is it, how much of it is there, and how long does it stay on the skin?
 :::

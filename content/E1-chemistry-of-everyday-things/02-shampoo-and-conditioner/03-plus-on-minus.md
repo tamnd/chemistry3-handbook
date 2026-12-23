@@ -52,8 +52,8 @@ All the hairs together have $10^5$ times as much, $\qty{4.4}{m^2}$. That is the 
 Then the molecules. A relative with a tail of 18 carbon atoms takes 0.44 nm² on the surface of water [@lu1993]. We take 0.50 nm², because a hair is rougher than water. One square metre has $10^{18}$ square nanometres, so
 $$ \frac{4.4\times10^{18}\ \text{nm}^2}{\qty{0.50}{nm^2}} = 8.8\times10^{18} \text{ molecules}. $$
 
-Then the mass. One mole is $6.02\times10^{23}$ molecules, and one mole of behentrimonium chloride weighs 404.2 g. So
-$$ \frac{8.8\times10^{18}}{6.02\times10^{23}} \times \qty{404.2}{g} = \qty{0.0059}{g}, $$
+Then the mass. One mole of behentrimonium chloride weighs 404.2 g, and the Avogadro constant tells how many molecules this is. So
+$$ \frac{8.8\times10^{18}}{\const{N_A}} \times \qty{404.2}{g/mol} = \qty{0.0059}{g}, $$
 about 6 milligrams.
 :::
 
@@ -65,7 +65,7 @@ The surface of all the hairs of one head as a table top of 4.4 m². Beside it st
 
 How sure is this? The 100,000 is a round number, and a review gives 90,000 to 120,000 for two groups of people [@gavazzonidias2015]. The width can be half as much or twice as much. And a real hair has steps, so its surface is larger than that of a cylinder. Test it from another side. One gram of hair in the laboratory had 342 cm² [@tham2026]. All our hairs have a volume of 77 cm³ (@exr:hai-own-hair asks for yours). If they weigh 100 g, that is 3.4 m². Two ways, 4.4 and 3.4, and the size is safe.
 
-Has the film one layer? A study that rinsed hair for 15 minutes saw that a loose part of the behentrimonium chloride goes off with the water, and the rest stays. It found a film of some hundredths of a micrometre, with an error as large as the number [@mcmullen2021]. So there may be ten layers and not one. Then it is 60 mg. A spoon of conditioner has far more than this, and the rest goes down the drain. More from the bottle does not give more on the hair.
+Has the film one layer? A study that rinsed hair for 15 minutes saw that a loose part of the behentrimonium chloride goes off with the water, and the rest stays. It found a film of some hundredths of a micrometre, with an error as large as the number [@mcmullen2021]. So there may be ten layers and not one. Then it is 60 mg. A spoon of conditioner has far more than this, and the rest goes down the drain. More from the bottle does not give more on the hair (@fig:hai-rinse).
 
 ::: figure fig:hai-rinse {fig=e1-02-rinse-and-see width=1}
 What is left on a hair after a wash and after a conditioner, with each rinse. The minus heads go. Of the plus heads only the loose part goes. The number of molecules drawn has no scale.

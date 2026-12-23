@@ -20,13 +20,13 @@ What goes off, what stays on, and what holds. Read each row from left to right.
 
 ## The formulas and their limits
 
+The first two formulas are geometry, and you can test them with a ruler. The law of the opposite charge is a rule from measurements. It says what is most likely to stay, and it does not say how much.
+
 | Formula | Number | It holds when |
 | ------------------------ | ------------ | ------------------------------ |
 | surface of a hair = $\pi \times$ width $\times$ length | @ex:hai-one-layer | the hair is a smooth cylinder; real scales add to it |
 | share left = (straight − now)/(straight − curl) | @eq:hai-share | all three lengths are of the same thread or lock |
 | one step of pH = ten times | @ex:hai-ph-steps | water with little salt in it |
-
-The first two are geometry, and you can test them with a ruler. The law of the opposite charge is a rule from measurements. It says what is most likely to stay, and it does not say how much.
 
 ## Symbols
 

@@ -10,7 +10,7 @@ What does a coat on the hair change? And what can you read out of such a count, 
 
 ::: lab lab:hai-comb (Pieces from a comb) {kind=data data=hair-combing}
 
-Researchers in the United States, England and Germany combed 36 locks, six of each kind [@davies2026]. Three kinds were hair that had never been treated, and three had been bleached once. Of each three, one was washed with a plain solution of laureth sulfate. One was washed with a shampoo with silicones and oils. And one had this shampoo and then a conditioner of the same maker. The combing was dry, and pieces under 1 mm did not count.
+Researchers in the United States, England and Germany combed 36 locks, six of each kind [@davies2026]. Three kinds were hair that had never been treated, and three had been bleached once. Of each three, one was washed with a plain solution of laureth sulfate. One was washed with a shampoo with silicones and oils. And one had this shampoo and then a conditioner of the same maker. The combing was dry, and pieces under 1 mm did not count. @fig:hai-pieces-from-a-comb has all six kinds.
 
 ::: figure fig:hai-pieces-from-a-comb {fig=e1-02-pieces-from-a-comb width=1}
 Pieces broken off one lock, against the number of strokes, on a scale where each large step is ten times more. The lines are the curves that the authors drew through their counts. The kinds of hair are named beside them.

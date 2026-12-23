@@ -33,7 +33,7 @@ A lock of bleached hair, 25 cm long, was set as a curl with water and dried. It 
 ::: example ex:hai-moist-air (How much of the curl is left?)
 *The lock is 25.0 cm long when it is straight, 5.5 cm as a curl, and 19.0 cm after an hour in moist air. How much of the curl is left?*
 
-At the start the curl has taken $25.0 - 5.5 = \qty{19.5}{cm}$ from the length. After the hour it still takes $25.0 - 19.0 = \qty{6.0}{cm}$. So $6.0/19.5 = 0.31$ of the curl is left, about a third. The air took two thirds in one hour, and it never touched the lock with a drop.
+At the start the curl has taken $\qty{25.0}{cm} - \qty{5.5}{cm} = \qty{19.5}{cm}$ from the length. After the hour it still takes $\qty{25.0}{cm} - \qty{19.0}{cm} = \qty{6.0}{cm}$. So $6.0/19.5 = 0.31$ of the curl is left, about a third. The air took two thirds in one hour, and it never touched the lock with a drop.
 :::
 
 ## One strong one {#sec:hai-strong}
@@ -58,7 +58,7 @@ So the riddle of the walk is solved. The fog opens hydrogen bonds, and the first
 
 ## A pack that is no toy {#sec:hai-perm-label}
 
-Opening a strong bond needs a strong substance, and it does not ask whether the sulfur is in a hair, in skin or in an eye. For this reason the law speaks about it.
+Opening a strong bond needs a strong substance, and it does not ask whether the sulfur is in a hair, in skin or in an eye. For this reason the law speaks about it, and @fig:hai-perm-label shows what it asks of a pack.
 
 ::: figure fig:hai-perm-label {fig=e1-02-label-of-a-perm width=1}
 An invented pack for waves at home, with the kind of warnings that the law of the European Union asks for [@eucosmetics2009].

@@ -25,7 +25,7 @@ A roof with eight layers of tiles is a good roof. It keeps the inside of the hai
 Under the roof there is no tube and no soft filling. There are ropes. @fig:hai-zoomed goes down in five looks, and @fig:hai-zoom does the same as a walk on the website.
 
 ::: figure fig:hai-zoomed {fig=e1-02-hair-zoomed-five-times width=1}
-One hair, five looks. Each frame shows a small part of the frame before it, and the number below says how wide the thing in it is. The widths of the first four are from @yang2014, and the last one is computed from the size of a sulfur atom [@cordero2008].
+One hair, five looks. Each frame shows a small part of the frame before it, and the number below says how wide the thing in it is. The widths of the first four are measured [@yang2014]. The last one is computed from the size of a sulfur atom [@cordero2008].
 :::
 
 First comes the whole fibre. Human hairs are 20 to 180 micrometres wide, and the hairs of twelve people in one study were 30 to 74 micrometres on average [@yang2014]. We take 70 in this chapter. Then comes the coat of scales. Under it lie long dead cells, side by side along the hair, like straws in a bundle. Each cell is packed with thin threads, about 9 nanometres from one to the next. And each thread is a rope, twisted from protein chains that are wound round each other.

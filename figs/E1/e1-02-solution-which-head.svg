@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
-<!-- figure e1-02-solution-which-head from figs/E1/e1-02-solution-which-head.py, function which_head; no label -->
-<metadata id="m3-figure">{"name": "e1-02-solution-which-head", "source": "figs/E1/e1-02-solution-which-head.py", "function": "which_head", "labels": [], "sha256": "509058bc9a67ce99922d699339244420804c129891ad513845bf106029d0ce62", "kind": "particles", "alt": "Three pictures. First: a molecule with a minus head and one with a plus head swim towards each other. Second: the heads lie side by side, and the tails too. Third: six such pairs lie as a solid clump in the water, and the hair below is bare."}</metadata>
+<!-- figure e1-02-solution-which-head from figs/E1/e1-02-solution-which-head.py, function which_head; fig:hai-solution-which-head -->
+<metadata id="m3-figure">{"name": "e1-02-solution-which-head", "source": "figs/E1/e1-02-solution-which-head.py", "function": "which_head", "labels": ["fig:hai-solution-which-head"], "sha256": "dc58059452d57890b408e1d50a25a21c4f20a9e64a7481035daf806da21793d0", "kind": "particles", "alt": "Three pictures. First: a molecule with a minus head and one with a plus head swim towards each other. Second: the heads lie side by side, and the tails too. Third: six such pairs lie as a solid clump in the water, and the hair below is bare."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

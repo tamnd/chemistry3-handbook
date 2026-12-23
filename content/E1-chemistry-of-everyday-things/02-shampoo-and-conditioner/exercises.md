@@ -90,7 +90,7 @@ Somebody shakes three waters with drops of soap solution, and three more jars of
 :::
 
 ::: exercise exr:hai-eighty-percent {level=3 kind=data}
-On the front of an invented bottle stands "80 % less breakage*". On the back, in small print: "*bleached hair, machine test, 5000 strokes, against washing with a plain cleaning solution".
+On the front of an invented bottle stands "80 % less breakage\*". On the back, in small print: "\*bleached hair, machine test, 5000 strokes, against washing with a plain cleaning solution".
 
 1. Use @fig:hai-pieces-from-a-comb. If the plain lock loses 523 pieces, how many may the lock with this bottle lose?
 2. Which washes of the study would pass? Which of the shampoos in your own bathroom might pass without saying so?

@@ -23,5 +23,6 @@ def heads(c):
         x0, x1 = min(p[0] for p in chains) - 0.4, max(p[0] for p in at) + 0.45
         y0, y1 = min(p[1] for p in at if p[0] > x0) - 0.4, max(p[1] for p in at if p[0] > x0) + 0.4
         c.rounded_rect(x0, y0, x1, y1, 0.2, color=None, fill=tint(colour, 0.85), layer=FILL)
-        c.text((0.3, y + 1.27), STRUT + name, pos="right", gap=0, color=colour)
-        c.text((4.6, y + 1.27), STRUT + words, pos="right", gap=0, color="mutedtext")
+        up = 1.27 + 0.18 * (k == 2)
+        c.text((0.3, y + up), STRUT + name, pos="right", gap=0, color=colour)
+        c.text((4.6, y + up), STRUT + words, pos="right", gap=0, color="mutedtext")

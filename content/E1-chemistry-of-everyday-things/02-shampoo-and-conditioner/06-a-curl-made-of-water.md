@@ -24,13 +24,14 @@ You need three pencils without points, tape, a clean box with a lid, a paper tow
 - **Wool, and no hair.** Do not do this on your own head, and do not use hair of a person.
 - **Only water.** This lab uses only water from the tap, at room temperature. Products for waves, for straight hair and for colour are not for this lab.
 - **No heat.** No flame, no iron, no hair dryer, no radiator. The threads dry in the air.
+- **Eyes:** safety glasses are not needed here, because nothing can splash or fly.
 - **Itching.** Somebody whose skin itches from wool does not touch it, and watches or writes.
 - **At the end:** count the threads, put them into the waste bin, pour the water into the sink, and wash your hands with soap.
 - **If something goes wrong:** when somebody cannot breathe, or coughs and cannot stop, call the emergency number of your country at once. When somebody has swallowed a piece of yarn, do not make this person vomit, and call the poison centre [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______
 
 :::
 
-**In the evening.**
+**In the evening.** The whole lab is in @fig:hai-lab-curl-frames.
 
 1. Draw a line of 15 cm on the squared paper and lay each thread along it. Press it straight with a finger and do not stretch it. Write down its length.
 2. Tape one end of thread A to the first pencil. Wind the thread round the pencil, one turn beside the other, and tape the other end. Mark the pencil with A.
@@ -80,11 +81,11 @@ We expect that B holds its curl better than C. We do not know by how much. The p
 
 ## What you see, what the particles do, what the symbols say {#sec:hai-lab-views}
 
-**You see** a thread that lies in turns, and later in wider turns.
+**You see:** a thread that lies in turns, and later in wider turns.
 
-**The particles** are chains of keratin side by side, with water between them or without. In the box, molecules of water leave the towel, cross the air and creep in between the chains.
+**The particles:** chains of keratin side by side, with water between them or without. In the box, molecules of water leave the towel, cross the air and creep in between the chains.
 
-**The symbols** need no new substance. On the left and on the right stands the same keratin, with the same sulfur bridges. This is the difference between a set with water and a perm. It is also the reason why you may do the one at home and only read about the other.
+**The symbols:** no new substance. On the left and on the right stands the same keratin, with the same sulfur bridges. This is the difference between a set with water and a perm. It is also the reason why you may do the one at home and only read about the other.
 
 ## It did not work?
 

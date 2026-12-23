@@ -52,7 +52,7 @@ The third one, *Cocamidopropyl Betaine*, is there to help the others. Minus head
 Heads with a minus keep their distance. With betaines between them the same surface has room for more molecules.
 :::
 
-A closer crowd covers an edge with less naked water. It also carries less charge as a whole, and that is good news for the hair: a review calls the betaines the mild ones, and says that they are added to soften the work of the strong minus heads [@gavazzonidias2015]. In a shampoo you will nearly always find two or three surfactants, and seldom one.
+A closer crowd covers an edge with less naked water. It also carries less charge as a whole, and that is good news for the hair. A review calls the betaines the mild ones. It says that they are added to soften the work of the strong minus heads [@gavazzonidias2015]. In a shampoo you will nearly always find two or three surfactants, and seldom one.
 
 ## Six lines on a bottle {#sec:hai-six}
 
@@ -76,11 +76,13 @@ So "thick" often says that there is salt. It does not say that there is more in 
 
 ## Three views of one wash {#sec:hai-views}
 
+@fig:hai-views puts one wash into three pictures.
+
 ::: figure fig:hai-views {fig=e1-02-shampoo-in-three-views width=1}
 What you see, what the particles do, and what the symbols say. The formula is that of lauryl sulfate.
 :::
 
-Follow one wash in @fig:hai-views. The foam that you see has little to do with the fat, as in @sec:soa-foam. The work is done below it, at the surface of the hair. When you rinse, everything with a minus head goes. The balls go with their fat, the single molecules go too, and a clean hair stays behind.
+The foam that you see has little to do with the fat, as in @sec:soa-foam. The work is done below it, at the surface of the hair. When you rinse, everything with a minus head goes. The balls go with their fat, the single molecules go too, and a clean hair stays behind.
 
 A clean hair, and that means a naked one. The fat of the scalp is gone, and with it the film that let the scales slide. Now wet hair squeaks and the comb sticks. It is not dirty, and it is not ill. It has lost its oil, like a door hinge after a wash. A shampoo cannot give it back, because all that it brings goes off with the fat. This is a job for another molecule.
 

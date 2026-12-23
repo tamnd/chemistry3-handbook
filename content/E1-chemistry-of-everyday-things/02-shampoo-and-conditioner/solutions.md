@@ -49,7 +49,7 @@ Surface: 0.22 m² for each centimetre of length. Volume: 3.8 cm³ for each centi
 :::
 
 ::: solution exr:hai-own-hair
-One centimetre of 100,000 hairs has the surface $10^5 \times \pi \times 7.0\times10^{-5} \times 0.01 = \qty{0.22}{m^2}$ and the volume $10^5 \times \pi \times (0.0035)^2 \times 1 = \qty{3.8}{cm^3}$. Short hair of 5 cm has 1.1 m², a small desk, and 19 cm³, a big spoon and a bit. Hair of 20 cm has 4.4 m² and 77 cm³, a third of a glass. Hair of 50 cm has 11 m², the floor of a small room, and 190 cm³, a cup. A thin thread has much surface for little stuff, and for this reason a film on it does so much.
+One centimetre of 100,000 hairs has the surface $10^5 \times \pi \times 7.0\times10^{-5} \times 0.01 = \qty{0.22}{m^2}$ and the volume $10^5 \times \pi \times (0.0035)^2 \times 1 = \qty{3.8}{cm^3}$. Short hair of 5 cm has 1.1 m², a small desk, and 19 cm³, a big spoon and a bit. Hair of 20 cm has 4.4 m² and 77 cm³, a third of a glass. Hair of 50 cm has 11 m², the floor of a small room, and 190 cm³, a cup. A thin thread has much surface for little hair, and for this reason a film on it does so much.
 :::
 
 ::: answer exr:hai-fog
@@ -93,20 +93,20 @@ Bleached hair that was washed with the shampoo with silicones.
 ::: solution exr:hai-two-combs
 1. The fifth line of the table has 8 and 17.
 2. That line would have 20 and 39. Both counts of our lock are less than half of it. With a spread of 28 percent one expects 14 to 26, and 28 to 50. One lock can fall outside, but two spreads away is seldom.
-3. Bleached hair with the plain solution has 42 and 108, much more. Hair that was never bleached has 2 and 4 after the shampoo, much less. Bleached hair with the conditioner has 3 and 6, and here you should wait a moment: with a spread of 44 percent and such small counts, a single lock could have 5 and 9, but hardly 8 and 17. So the fifth line is the best answer, and one more lock would make it safer.
+3. Bleached hair with the plain solution has 42 and 108, much more. Hair that was never bleached has 2 and 4 after the shampoo, much less. Bleached hair with the conditioner has 3 and 6, and here you should wait a moment. The spread is 44 percent and the counts are small. So a single lock could have 5 and 9, but hardly 8 and 17. The fifth line is the best answer, and one more lock would make it safer.
 :::
 
 ::: answer exr:hai-two-in-one
 A plus head and a minus head pair up, and the pair falls out of the water. Then neither of them is free.
 :::
 
-::: solution exr:hai-two-in-one
+:::: solution exr:hai-two-in-one
 The pair has two tails and no charge left, so water does not hold it well (@fig:hai-solution-which-head). It is a relative of scum. The minus heads in it no longer wash, and the plus heads in it no longer look for a hair. A "2 in 1" has no small plus heads. It has droplets of silicone, or long chains with a few plus charges. In the bottle the many balls of surfactant keep these in the water. The rinse thins everything, the balls fall apart, and now the coat has nothing that carries it. So it drops onto the hair, at the moment when the fat has left.
-:::
 
 ::: figure fig:hai-solution-which-head {fig=e1-02-solution-which-head width=1}
-For @exr:hai-two-in-one. A minus head and a plus head find each other, and their pairs fall out of the water. The hair gets nothing.
+A minus head and a plus head find each other, and their pairs fall out of the water. The hair gets nothing.
 :::
+::::
 
 ::: answer exr:hai-how-old
 20 months and about 260 washes; almost 6 years and about 900 washes. The perm now begins 6 cm from the scalp.
@@ -145,7 +145,7 @@ First the volume of the hair, then its mass, then moles of amino acids. Take car
 :::
 
 ::: solution exr:hai-bridges
-The volume is $\pi \times (0.0035)^2 \times 20 = 7.7\times10^{-4}$ cm³, and the mass is 1.0 mg. This is $1.0\times10^{-3}/110 = 9.1\times10^{-6}$ mol of amino acids. 16 of 100 are cysteine, $1.46\times10^{-6}$ mol, and two make one bridge: $7.3\times10^{-7}$ mol. Times $6.02\times10^{23}$ this is $4.4\times10^{17}$ bridges, and half of them are $2.2\times10^{17}$. Shared among 31,000 edges, it is $1.4\times10^{13}$ for each.
+The volume is $\pi \times (0.0035)^2 \times 20 = 7.7\times10^{-4}$ cm³, and the mass is 1.0 mg. This is $\qty{1.0}{mg}/(\qty{110}{g/mol}) = 9.1\times10^{-6}$ mol of amino acids. 16 of 100 are cysteine, $1.46\times10^{-6}$ mol, and two make one bridge: $7.3\times10^{-7}$ mol. Times $\const{N_A}$ this is $4.4\times10^{17}$ bridges, and half of them are $2.2\times10^{17}$. Shared among 31,000 edges, it is $1.4\times10^{13}$ for each.
 
 We counted each cysteine as part of a bridge between two chains. Some are not in a bridge, and some bridges tie a chain to itself. So the number is an upper limit, and its first digit is not safe. But the size is. If you opened a thousand million of them in each second, one half of one hair would take seven years. Chemistry does it in minutes, because it works on all of them at the same time.
 :::
@@ -194,7 +194,7 @@ At most 105 pieces. Both washes with a coat pass on bleached hair, with 89 and 2
 1. $0.20 \times 523 = 105$ pieces.
 2. The shampoo with silicones loses 89 (83 percent less), and with the conditioner it is 23 (96 percent less). In your bathroom a shampoo with *Dimethicone* and each conditioner might pass. The claim is no sign of a special bottle.
 3. After 250 strokes the counts are 42, 8 and 3, so the two are 81 and 93 percent less, and it holds. About hair that was never bleached the small print says nothing. The study had it, and there the coat helped as well.
-4. For example: "In a machine test, bleached hair with our product lost 80 percent fewer pieces than hair that was washed with a cleaner and nothing else." This has 24 words. It still does not say how many locks there were.
+4. For example: "In a machine test, bleached hair with our product lost 80 percent fewer pieces than hair that was washed with a cleaner and nothing else." This has 25 words. It still does not say how many locks there were.
 
 The plain solution is a weak opponent, because nobody washes hair with it at home. The interesting comparison would be with another shampoo from the same shelf.
 :::
