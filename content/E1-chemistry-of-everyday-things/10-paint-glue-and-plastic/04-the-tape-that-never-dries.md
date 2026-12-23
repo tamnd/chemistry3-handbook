@@ -2,7 +2,7 @@
 title: The tape that never dries
 ---
 
-First flow, then stop. The tape breaks this rule. It holds from the first second, it has no water to lose, and after five years on the roll it is as soft as on the first day. If it never stops, how can it hold?
+First flow, then stop. The tape breaks this rule. It holds from the first second, it has no water to lose, and after a year on the roll it is as soft as on the first day. If it never stops, how can it hold?
 
 ## Half a liquid, half a solid {#sec:glu-half}
 
@@ -44,7 +44,7 @@ There is good use for both. A parcel is closed so that its tape is pulled flat. 
 
 ## A tape that lets go {#sec:glu-note}
 
-In 1968 Spencer Silver looked for a strong glue in the laboratory of a company, and he found a weak one. It did not form a smooth layer. It formed tiny balls. On paper each ball touches the ground at one small spot, and so the paper comes off again with no harm to it (@fig:glu-note-that-comes-off). For years he had an answer and no question. Then his colleague Art Fry had a question. He was looking for a bookmark that stays in its place and comes off when he turns the page. In 1980 the little yellow notes were in all shops of the United States [@inventsilver2026].
+In 1968 Spencer Silver worked on new kinds of glue in the laboratory of a company, and he found one that is sticky and still holds only weakly [@inventsilver2026]. It did not form a smooth layer. It formed tiny balls. On paper each ball touches the ground at one small spot, and so the paper comes off again with no harm to it (@fig:glu-note-that-comes-off). For years he had an answer and no question. Then his colleague Art Fry had a question. In 1974 he sang in a choir, and the paper bookmarks fell out of his book of songs. He needed a glue that holds on paper and does no harm to it when it comes off. In 1980 the little notes were for sale all over the United States [@inventfry2026].
 
 ::: figure fig:glu-note-that-comes-off {fig=e1-10-note-that-comes-off width=1}
 Left: a tape with a smooth layer. Right: a note with balls of glue. The contact is drawn in the colour of the glue, below each of them.

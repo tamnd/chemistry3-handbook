@@ -22,7 +22,7 @@ title: Solutions
 1. No. The force is there, but the sheets touch only at the tops of some hills, and so too few molecules take part.
 2. The adhesion to the tile gave way. The tile was greasy or wet, or the glue does not wet it. The glue itself held.
 3. Water flows and wets the glass, but it never stops flowing. Ice has stopped. So a wet cloth on a cold metal rail can freeze to it and hold.
-4. The bricks. Their hills are high, and the layer must fill all valleys. Between polished plates the thinnest layer that closes all gaps is the best.
+4. The bricks. Rough pieces that fit badly need more glue than smooth pieces that fit well. Between polished plates a thin layer closes all gaps.
 :::
 
 ::: answer chk:the-tape-that-never-dries

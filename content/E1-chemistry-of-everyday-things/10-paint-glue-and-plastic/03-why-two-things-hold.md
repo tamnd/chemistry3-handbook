@@ -30,7 +30,7 @@ The same drop on clean glass and on greasy glass. Where it gets flat, it reaches
 
 A chemist says that the liquid *wets* the ground. The molecules of the liquid have two choices, their own kind or the ground. If the ground pulls at them strongly enough, they spread. A finger leaves fat on the glass, and fat pulls weakly at a glue with water in it. This is the reason why each packet says "clean and dry". The dirt is the smaller part of the problem. Fat you do not see.
 
-Some plastics are like this without any dirt. Polyethylene and polypropylene are made of chains with only carbon and hydrogen, much like fat. Most glues do not get a good hold on them [@shi2025]. If you have ever tried to mend a broken bucket, you know it already.
+Some plastics are like this without any dirt. Polyethylene and polypropylene are made of chains with only carbon and hydrogen, much like fat. Many glues do not get a good hold on them [@shi2025]. If you have ever tried to mend a broken bucket, you know it already.
 
 ## Then it must stop {#sec:glu-stop}
 
@@ -62,16 +62,18 @@ Now the question from the beginning. If glue holds, more glue should hold more. 
 The strength of a joint against the thickness of its layer. Left: steel, smooth and rough [@zhang2021bondline]. Right: concrete with three glues [@yeon2019]. The two scales are not the same, so compare only within one picture.
 :::
 
-On steel the thin layer wins each time. Between ground plates 0.25 mm held 18.2 MPa and 1 mm held 6.5 MPa. (A megapascal, MPa, is the weight of 10 kg on a square centimetre, about.) On concrete the picture is not so simple. There the strength first goes up with the thickness, up to about 4 mm, and then it falls.
+On steel the thin layer wins each time, and no layer below 0.25 mm was in the test. Between ground plates 0.25 mm held 18.2 MPa and 1 mm held 6.5 MPa. (A megapascal, MPa, is the weight of 10 kg on a square centimetre, about.) On concrete the picture is not so simple. There the strength first goes up with the thickness, up to about 4 mm, and then it falls.
 
-The two do not contradict each other. Concrete is so rough that you feel its hills with a finger, and a layer that is thinner than the hills leaves gaps. So the rule has two halves. The layer must be thick enough to fill all valleys, and every bit more is a loss. Why a loss? Glue is weaker than steel, as a rule, and a thick layer can stretch and bend. It has more room for bubbles and cracks. And in a wet glue the middle gets hard last or never.
+Why does it go up at first? The people who did the test do not say. So the best thickness depends on the ground, on the glue and on the way in which you test it.
+
+Two things are left of the rule. *Too little is bad.* The Forest Products Laboratory of the United States found that a joint of wood may be weak when too little glue is on it. Rough wood needs more than smooth wood, and pieces that fit badly need more than pieces that fit well [@truax1929]. *Far too much is bad too*, on steel and on concrete. For steel, the people who did the test name more bubbles and small cracks in a thick layer and a higher load near its edge [@zhang2021bondline]. And in a wet glue the middle gets hard last or never.
 
 ::: misconception mis:glu-more-is-better (More glue holds better)
 It sounds like arithmetic. Two nails hold more than one, and two screws hold more than one, so two drops hold more than one.
 
 What do you think happens to the second drop between two smooth plates, before you look at the left picture in @sec:glu-thin-thick?
 
-Most of it is pressed out at the edge, and the rest keeps the plates apart. A nail is a new bridge beside the old one. A second drop is not beside the first one. It lies on top of it, and makes the bridge longer and softer. The Forest Products Laboratory of the United States wrote about wood glue that heavy spreads are seldom bad, but the surplus is pressed out and gives nothing. Too light a spread, it adds, often makes a weak joint [@fplcasein1961].
+Most of it is pressed out at the edge, and the rest keeps the plates apart. A nail is a new bridge beside the old one. A second drop is not beside the first one. It lies on top of it, and makes the bridge longer and softer. For wood the Forest Products Laboratory wrote that a little too much is safer than too little, because with too little the joint may be weak. But the surplus is wasted, it brings more water into the wood, and the pieces may slip while they are pressed [@truax1929].
 :::
 
 ## What sandpaper does {#sec:glu-rough}

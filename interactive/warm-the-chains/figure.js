@@ -27,19 +27,20 @@ chbFigure("warm-the-chains", (function () {
   var CUP = {
     frozen: "M28 92L38 180H82L92 92", bends: "M44 104C26 128 32 160 38 180H84C92 160 96 142 122 134", melts: "M14 180C24 166 38 168 60 167C84 166 98 170 110 180Z" };
   CUP.held = CUP.frozen;
+  CUP.breaks = CUP.melts;
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var p = LIST[v.k - 1];
-      return { over: v.t - p[1], say: v.t < p[1] ? "frozen" : p[2] !== null && v.t >= p[2] ? "melts" : p[3] ? "held" : "bends" };
+      return { over: v.t - p[1], say: p[0] === "PVC" && v.t > 150 ? "breaks" : v.t < p[1] ? "frozen" : p[2] !== null && v.t >= p[2] ? "melts" : p[3] ? "held" : "bends" };
     },
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", p = LIST[v.k - 1], i, loose = v.t >= p[1] ? 1 : 0, solid = p[2] !== null && v.t < p[2];
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      out.push(text("lab", 60, 28, p[0]), line(CUP[m.say], 3, "#374151"), line("M8 181H128", 1.2, "#71717A"));
-      out.push(text("num", 60, 206, vi ? "chiếc cốc" : "the cup"), text("num", 214, 206, vi ? "các mạch" : "the chains"));
+      out.push(text("lab", 60, 28, p[0]), line(CUP[m.say === "bends" && p[2] === null && m.over >= 80 ? "melts" : m.say], 3, "#374151"), line("M8 181H128", 1.2, "#71717A"));
+      out.push(text("num", 60, 206, vi ? "chiếc cốc" : "the cup"), text("num", 214, 206, m.say === "breaks" ? (vi ? "các mạch đứt gãy" : "the chains fall apart") : loose ? (vi ? "các mạch trượt đi" : "the chains move") : vi ? "các mạch đứng yên" : "the chains stay"));
       out.push('<rect x="146" y="38" width="136" height="146" fill="none" stroke-width="1.2" ' + ink("stroke", "#52525B") + "/>");
-      for (i = 0; i < 10; i++) out.push(line(wave(i, loose), 1.5, CHAIN, loose ? ' stroke-dasharray="7 3"' : ""));
+      for (i = 0; i < 10; i++) out.push(line(wave(i, loose), 1.5, CHAIN, loose ? m.say === "breaks" ? ' stroke-dasharray="3 7"' : ' stroke-dasharray="7 3"' : ""));
       if (solid) {
         out.push(block(160, 52));
         if (p[3]) out.push(block(236, 66), block(176, 128), block(238, 134));

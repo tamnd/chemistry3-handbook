@@ -5,10 +5,10 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Glue is older than chemistry. The craftsmen of the Middle Ages made one from the curd of milk and from lime, and they used it for wood and for the ground under paintings. When the United States built aeroplanes of wood in the First World War, a glue was needed that did not come apart in the rain. In 1917 the old glue from milk came back, and its secret was the lime. It ties the chains of the protein together, so that water cannot part them again [@fplcasein1961]. The glue of @lab:glu-milk has no lime, and it holds only as long as it is dry.
+The bookbinders and cabinetmakers of Europe used a glue from the curd of milk long before the factories of the United States did. In the First World War aeroplanes were built in large numbers, with parts of wood that had to hold when they were wet. So the glue from milk got a new task. Its secret is the lime. It reacts with the protein, and water cannot easily take the new substance apart [@truax1929]. The glue of @lab:glu-milk has no lime, and it holds only as long as it is dry.
 :::
 
-Three stories in this chapter go the same way. Harry Coover put his substance aside because it stuck to everything [@lemelsoncoover2026]. Spencer Silver had a glue that was too weak, and for years he found no use for it [@inventsilver2026]. Hermann Staudinger had the right idea about long molecules while many colleagues told him that there were none [@nobelstaudinger2026]. In all three cases the thing was there first, and the right question came later.
+Three stories in this chapter go the same way. Harry Coover put his substance aside because it stuck to everything [@lemelsoncoover2026]. Spencer Silver had a glue that holds only weakly, and for years nobody had a use for it [@inventfry2026]. Hermann Staudinger had the right idea about long molecules while many colleagues told him that there were none [@nobelstaudinger2026]. In all three cases the thing was there first, and the right question came later.
 
 ## For teachers
 

@@ -2,7 +2,7 @@
 title: Long chains in the room
 ---
 
-Two clear cups stand on the shelf. They look like twins. Somebody pours hot tea into both. One of them stays as it is. The other one bends over like a tired flower. Nothing has melted, and the tea was far from boiling. What is different in the second cup?
+Two cups stand on the shelf, nearly alike. One is as clear as glass, and the other one is a little milky. Somebody pours hot tea into both. The milky one stays as it is. The clear one bends over like a tired flower. Nothing has melted, and the tea was far from boiling. What is different in the clear cup?
 
 Until now the polymer was a thin film between other things. In this section it is the thing itself.
 
@@ -54,13 +54,15 @@ A plastic with crystals is different. Its tangle gets soft too, often far below 
 Six plastics on a thermometer. An open mark stands where the tangle gets soft, and a full mark where the crystals melt. Guide values from a trade page [@kunststoffprofi2026].
 :::
 
-Now the two cups. One is polypropylene, and its crystals melt at 163 °C. The tea does nothing to it. The other one is polylactic acid, PLA, a plastic that is made from the sugar of plants. Its tangle gets soft at 62 °C (@fig:glu-cup-in-hot-tea). Tea of 80 °C is above that, and the cup bends. Such a cup is made for cold drinks. The number is not the only thing that counts, so a hot drink goes only into a cup that its maker has made for it.
+Now the two cups. One is polypropylene, and its crystals melt at 163 °C. The tea does nothing to it. The other one is polylactic acid, PLA, a plastic that is made from the sugar of plants. PLA can form crystals too, but slowly, and a clear cup of it is nearly all tangle. This tangle gets soft at 62 °C (@fig:glu-cup-in-hot-tea). Tea of 80 °C is above that, and the cup bends. Such a cup is made for cold drinks. The number is not the only thing that counts, so a hot drink goes only into a cup that its maker has made for it.
+
+PVC has a limit of another kind. Above about 150 °C its chains can begin to fall apart, and they give off a harmful gas, hydrogen chloride [@tomaszewska2021]. So nobody heats plastic at home to see what it does.
 
 ::: figure fig:glu-cup-in-hot-tea {fig=e1-10-cup-in-hot-tea width=1}
 Two cups with tea of 80 °C. The mark on each thermometer is the point at which the cup loses its shape.
 :::
 
-This is the third way to stop a liquid, by the way. Hot glue flows because it is hot, and it stops because it gets cold. In this book no lab has a hot glue, since it sticks to skin while it burns it.
+Heat gives another way to stop a liquid. Hot glue flows because it is hot, and it stops because it gets cold. In this book no lab has a hot glue, since it sticks to skin while it burns it.
 
 ## The number in the triangle {#sec:glu-triangle}
 
@@ -87,7 +89,7 @@ It tells you that the cup is polystyrene. Whether your town has a bin for it, an
 ::: example ex:glu-bottle (How many units are in a bottle?)
 An empty water bottle weighs 25 g and has a 1 in its triangle. So it is PET, and one unit, $\ce{C10H8O4}$, has 192.2 g/mol. The bottle has
 $$ \frac{25\ \text{g}}{192.2\ \text{g/mol}} = 0.130\ \text{mol of units}, $$
-and this is $0.130\ \text{mol} \times \const[4]{N_A} = 7.83 \times 10^{22}$ units. If a chain has 100 to 200 of them, the bottle is made of some $10^{20}$ molecules, and each of them reaches through its neighbours.
+and this is $0.130\ \text{mol} \times \const[4]{N_A} = 7.83 \times 10^{22}$ units. If a chain has 100 to 200 of them, the bottle is made of about $5 \times 10^{20}$ molecules, and each of them reaches through its neighbours.
 :::
 
 ::: check chk:long-chains-in-the-room

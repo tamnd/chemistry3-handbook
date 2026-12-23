@@ -12,7 +12,7 @@ Write down your prediction first. After one hour the ______ layer holds more. Af
 
 ## Why milk? {#sec:glu-why-milk}
 
-Milk is white because small balls of fat and of protein swim in it. The protein is called casein. Its balls have a negative charge, so they keep away from each other and do not sink. An acid takes this charge away. At pH 4.6 none is left, and the balls stick together and fall out as white flakes [@sadiq2021]. Vinegar is acid enough for it.
+Milk is white because small balls of fat and of protein swim in it. The protein is called casein. Its balls have a negative charge, so they keep away from each other and do not sink. An acid takes this charge away. At pH 4.6, between vinegar and water, none is left, and the balls stick together and fall out as white flakes [@sadiq2021]. Vinegar is acid enough for it.
 
 Now the flakes hold on to each other and not to the paper. A pinch of baking soda takes the rest of the acid away, and the protein gets its charge back. It takes up water and becomes a thick, sticky liquid (@fig:glu-milk-becomes-glue). First flow: it goes into the paper. Then stop: its water leaves.
 
@@ -20,7 +20,7 @@ Now the flakes hold on to each other and not to the paper. A pinch of baking sod
 What happens to the balls of casein. Left: in milk they push each other away. Middle: acid takes the charge, and they clump. Right: baking soda gives the charge back, and the chains spread in the water.
 :::
 
-People have used it for a long time. In the Middle Ages craftsmen made glue from curd, and in 1917 it held together the wings of aeroplanes [@fplcasein1961].
+People have used such a glue for a long time. In Europe it held furniture and the backs of books, and in the First World War it held together parts of aeroplanes [@truax1929].
 
 ::: lab lab:glu-milk (Thin or thick, now or tomorrow?) {kind=home kit=kitchen,pharmacy adult=true materials="milk 100 mL, vinegar 30 mL 5 %, baking-soda 1 g, coffee-filter 1 piece, warm-water 500 mL, water, coin 20 pieces, paper-bag 1 piece, paper-clips 2 pieces, safety-glasses 2 pieces"}
 
@@ -93,7 +93,7 @@ Finish your table before you read on. We have no result of our own, so here is o
 - **After a night.** The difference should be smaller. If the thin pair holds and its paper is torn, the glue was stronger than the paper. Then you have measured the paper and not the glue.
 - **Water only.** It holds nothing as soon as it is dry. Water flows into the paper and leaves it again, and nothing stays that could carry.
 
-If your thick pair won in the morning, do not throw the page away. Paper is rough and drinks the glue, and a layer that was scraped too thin leaves gaps. This is the left half of the curve for concrete in @fig:glu-thin-beats-thick.
+If your thick pair won in the morning, do not throw the page away. Paper is rough and drinks the glue, and a layer that was scraped too thin may not reach across everywhere. For wood it is known that a rough and thirsty ground needs more glue [@truax1929].
 
 One pair of each kind is not much. Two neighbours who do the same lab will not get the same number. Before you say that thin beats thick, you need several pairs of each.
 

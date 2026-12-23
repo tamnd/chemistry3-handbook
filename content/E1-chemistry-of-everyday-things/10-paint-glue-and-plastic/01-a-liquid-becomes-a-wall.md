@@ -7,6 +7,10 @@ In the afternoon somebody rolls a white liquid on the wall. In the evening the w
 ::: remark rem:glu-from-zero (From zero: water and polymers)
 Atoms are the smallest building stones, and a molecule is a group of atoms that stay together. A water molecule has a slightly negative side and two slightly positive ends, so water molecules hold on to each other and to ions.
 
+A bond is a pair of electrons that two atoms share. A double bond, drawn as $\ce{C=C}$, has two such pairs. A molecule or an end of it with one electron too many has a negative charge.
+
+Molecules are counted in moles. One mole is a pack of $\const[4]{N_A}$ pieces, and g/mol tells how many grams one pack weighs.
+
 A polymer is a long molecule made of many equal small parts. The parts are called *units*, and a chain of them can have some thousands. This chapter is about such chains: in paint, in glue, in tape and in every plastic cup.
 :::
 
@@ -66,7 +70,7 @@ The same dry wall three times: as you see it, as balls that have grown together,
 
 Many cans name a lowest temperature on the back. Look for it on yours. It has nothing to do with ice, because the number is usually some degrees above zero.
 
-The balls must be soft, or they do not join. A polymer gets harder when it gets colder, and below a certain temperature its balls stay round. The water leaves all the same, and what is left is a heap of hard balls with gaps in it. Such a film is cloudy and full of cracks, or it comes off as a powder [@arjmandi2024]. @fig:glu-why-not-below-five-degrees compares two binders. A warm day later does not make it good again as a rule, for the water that helped to press the balls together is gone.
+The balls must be soft, or they do not join. A polymer gets harder when it gets colder, and below a certain temperature its balls stay round. The water leaves all the same, and what is left is a heap of hard balls with gaps in it. Such a film is cloudy and full of cracks, or it comes off as a powder [@arjmandi2024]. @fig:glu-why-not-below-five-degrees compares two binders.
 
 ::: figure fig:glu-why-not-below-five-degrees {fig=e1-10-why-not-below-five-degrees width=1}
 Two binders and the temperature at which each of them makes a film. The soft one stands for an example with a limit of 5 °C [@arjmandi2024]. The limit of the harder one is invented, and so is the effect of the helper that softens it.

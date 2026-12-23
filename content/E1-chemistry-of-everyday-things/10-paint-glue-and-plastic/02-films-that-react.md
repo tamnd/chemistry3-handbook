@@ -8,7 +8,7 @@ Where does the extra mass come from? And if this film does not dry, what does it
 
 ## A film that gets heavier {#sec:glu-oil}
 
-Linseed oil is a fat, and you met fats with the soap. Each molecule has three long tails. What makes this oil special is that about two thirds of its tails have two or three double bonds, $\ce{C=C}$ [@juita2012]. The place between two such double bonds is a weak point, and oxygen from the air attacks it there.
+Linseed oil is a fat, and you met fats with the soap. Each molecule has three long tails. What makes this oil special is that around 60 percent of its tails have three double bonds, $\ce{C=C}$, and others have two [@juita2012]. The place between two such double bonds is a weak point, and oxygen from the air attacks it there.
 
 The oxygen goes into the oil, and new bonds grow between one tail and the next one (@fig:glu-oil-takes-oxygen). A molecule with three tails can be tied to three others or more. After some days everything is one large net. The oil has taken up a part of the air, and this is what the scale shows.
 
@@ -58,7 +58,7 @@ There is a simple consequence for the brush. Water takes fresh wall paint out of
 
 The third film is the fastest. You know it as instant glue. In the tube it is as thin as water, and it stays so for months. Between your fingers it is solid before you have said a word. What did your fingers do?
 
-They gave it water. The liquid is made of small molecules called cyanoacrylate, all of them the same. Each has a double bond with two groups beside it that pull at its electrons. So the molecule is ready to take up anything that brings a pair of electrons, and even a trace of water is enough [@li2021cyanoacrylate]. @fig:glu-instant-glue-starts shows the first steps. Water takes hold of one molecule and leaves a negative charge at its other end. This end takes hold of the next molecule, and the charge moves on. The chain grows and grows (@fig:glu-chain-grows).
+They gave it water. The liquid is made of small molecules called cyanoacrylate, all of them the same. Each has a double bond with two groups beside it that pull at its electrons. So the molecule is ready to take up anything that brings a pair of electrons [@li2021cyanoacrylate]. The moisture in a room is enough [@lemelsoncoover2026]. @fig:glu-instant-glue-starts shows the first steps. Water takes hold of one molecule and leaves a negative charge at its other end. This end takes hold of the next molecule, and the charge moves on. The water soon gives away one $\ce{H+}$, but only the minus at the other end matters for the chain. It grows and grows (@fig:glu-chain-grows).
 
 ::: figure fig:glu-instant-glue-starts {fig=e1-10-instant-glue-starts width=1}
 How a chain of instant glue starts. The curved arrows show where pairs of electrons go. R stands for a small group, in most tubes $\ce{C2H5}$.
@@ -75,7 +75,7 @@ A drop has a mass of 20 mg, and one mole of ethyl cyanoacrylate weighs 125.1 g. 
 $$ \frac{20\ \text{mg}}{125.1\ \text{g/mol}} = 0.160\ \text{mmol}. $$
 Suppose that each chain has 1000 units and that one molecule of water starts it. Then the drop needs a thousandth of this, 0.160 µmol of water. One mole of water weighs 18.0 g, so this is
 $$ 0.160\ \text{µmol} \times 18.0\ \text{g/mol} = 2.9\ \text{µg}. $$
-Three micrograms. Spread over the two faces of a crack, 2 cm² each, it would be a layer of 7 nm, some twenty molecules high. The skin of water on a cup is of this kind, and moist air brings more at once.
+Three micrograms. Spread over the two faces of a crack, 2 cm² each, it would be a layer of 7 nm, some twenty molecules high. The skin of water on a cup is thinner. On silicon oxide, the main part of glass, it was measured: about four molecules high in air of 60 percent humidity [@asay2005]. So the skin gives a part of the water, and moist air must bring the rest.
 :::
 
 The numbers explain two things that people learn by accident. In a room with dry winter air this glue is slow. And a thick drop is worse than a thin one, because the water sits on the cup and the middle of a thick drop is far from it.

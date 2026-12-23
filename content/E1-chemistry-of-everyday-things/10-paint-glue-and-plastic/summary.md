@@ -15,9 +15,9 @@ First flow, then stop. A glue stops by a loss, by a reaction or by cold. A tape 
 - *White* comes from the borders between clear grains and a clear polymer (@sec:glu-white).
 - *Clean.* Two surfaces touch at few points. Glue fills the valleys only when it wets the ground, and fat keeps it from doing so (@sec:glu-flow).
 - *Two holds.* Adhesion is the hold on another surface, and cohesion is the hold on itself. The broken joint shows which one gave way (@def:glu-adhesion).
-- *Not more than needed.* The layer must fill all valleys, and what is above that makes the joint weaker (@sec:glu-thin-thick).
+- *Not more than needed.* Too little glue leaves gaps, and far too much makes the joint weaker. The best thickness depends on the ground, the glue and the test (@sec:glu-thin-thick).
 - *Line and area.* A tape that is lifted at its end opens line by line. A tape that is pulled flat carries with its whole area (@sec:glu-peel).
-- *Long chains* lie as a tangle, as a net or with crystals. Tangles get soft at one point, crystals melt at a higher one, and nets do neither (@sec:glu-three-kinds, @sec:glu-warm).
+- *Long chains* lie as a tangle, as a net or with crystals. Tangles get soft at one point, crystals melt at a higher one, and nets do not melt (@sec:glu-three-kinds, @sec:glu-warm).
 - *The number in the triangle* is the name of a plastic and no promise (@sec:glu-triangle).
 - *Safe.* Oily rags are never left in a heap. Nobody pulls glued fingers apart. Old paint is not sanded before somebody has tested it for lead.
 

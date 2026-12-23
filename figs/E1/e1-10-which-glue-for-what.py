@@ -9,12 +9,12 @@ COLS = ("white wood glue", "two tubes", "instant glue")
 CELL = {(0, 0): (1, "the water leaves"), (0, 1): (1, "more than it needs"), (0, 2): (0, "soaks in"),
         (1, 0): (1, "the water leaves"), (1, 1): (1, "fills a gap too"), (1, 2): (2, "only a tight fit"),
         (2, 0): (0, "the water stays in"), (2, 1): (1, "nothing must leave"), (2, 2): (2, "only a tight fit"),
-        (3, 0): (0, "does not wet it"), (3, 1): (0, "does not wet it"), (3, 2): (0, "does not wet it")}
+        (3, 0): (0, "holds badly"), (3, 1): (0, "holds badly"), (3, 2): (0, "holds badly")}
 
 
 @figure("e1-10-which-glue-for-what", size=(FULL, 2.7), kind="drawing",
         alt="A table. White wood glue: a tick for paper and for wood, since the water leaves; a cross for glass and tiles, since the water stays in. Two tubes: a tick for paper, wood, and glass and tiles. "
-            "Instant glue: a cross for paper, since it soaks in; a tick in brackets for wood and for glass and tiles, only a tight fit. PE and PP: a cross for all three, since the glue does not wet them.")
+            "Instant glue: a cross for paper, since it soaks in; a tick in brackets for wood and for glass and tiles, only a tight fit. PE and PP: a cross for all three, since the glue holds badly on them.")
 def table(c):
     page(c, FULL, 2.7)
     x, w, y, h = 2.5, 3.65, 5.5, 1.17
