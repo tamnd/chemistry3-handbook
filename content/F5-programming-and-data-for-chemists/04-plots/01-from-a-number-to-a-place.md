@@ -24,7 +24,7 @@ $$ p = a + \frac{v - lo}{hi - lo}\,(b - a). $$ {#eq:plt-scale}
 $$ v = lo + \frac{p - a}{b - a}\,(hi - lo). $$ {#eq:plt-back}
 :::
 
-Such a rule is called a **scale**. Step 3 says that the way back is a scale as well, from $[a, b]$ to $[lo, hi]$. You need it when a plot is all you have. Somebody printed it thirty years ago, the table is lost, and you want the numbers.
+Such a rule is called a [scale]{.idx}. Step 3 says that the way back is a scale as well, from $[a, b]$ to $[lo, hi]$. You need it when a plot is all you have. Somebody printed it thirty years ago, the table is lost, and you want the numbers.
 
 Notice what the rule does not ask. Nothing in it says that $b$ must be larger than $a$. This helps us at once.
 
@@ -137,7 +137,7 @@ type Plot struct {
 }
 ```
 
-The **window** is the piece of the numbers that you see. The words at the axes are a part of the box from the beginning, because a point without words means nothing.
+The [window]{.idx} is the piece of the numbers that you see. The words at the axes are a part of the box from the beginning, because a point without words means nothing.
 
 The next question is where the text shall go: to the screen, into a file, or into a test that reads it? We do not want to decide this inside the function. Go has a kind for "something that takes what is written", and its name is `io.Writer`. The screen is one, and a file is one. The function `fmt.Fprintf` works like `fmt.Printf`, but it takes such a *writer* as its first argument:
 
