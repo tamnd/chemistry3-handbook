@@ -1,0 +1,14 @@
+key: hedberg1951
+type: article
+authors: [Kenneth Hedberg, Verner Schomaker]
+title: "A Reinvestigation of the Structures of Diborane and Ethane by Electron Diffraction"
+journal: Journal of the American Chemical Society
+volume: 73
+number: 4
+year: 1951
+pages: "1482-1487"
+doi: 10.1021/ja01148a022
+open: false
+note: Only the abstract was read.
+uses:
+  I1/07: "118.7 pm to the end hydrogens, 133.4 pm to the bridges and 177.0 pm between the boron atoms."

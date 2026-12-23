@@ -48,9 +48,9 @@ So an ion is felt from far away. A dipole counts for the next neighbours, and a 
 From @ex:sha-hcl you know that 4.803 D is one whole charge over 100 pm. And in @sec:bon-what-pays two whole charges at 100 pm have 1389.4 kJ/mol. So measure $\mu$ in units of 4.803 D and $r$ in units of 100 pm.
 
 Two molecules of water, 1.85 D each, at 300 pm in one line:
-$$ E = -2 \times \qty{1389.4}{kJ/mol} \times \frac{(1.85/4.803)^2}{3^3} = \qty{-15.3}{kJ/mol}. $$
+$$ E = -2 \times \qty{1389.4}{kJ/mol} \times \frac{(\qty{1.85}{}/\qty{4.803}{})^2}{3^3} = \qty{-15.3}{kJ/mol}. $$
 Two molecules of hydrogen chloride, 1.08 D each, at 400 pm:
-$$ E = -2 \times \qty{1389.4}{kJ/mol} \times \frac{(1.08/4.803)^2}{4^3} = \qty{-2.2}{kJ/mol}. $$
+$$ E = -2 \times \qty{1389.4}{kJ/mol} \times \frac{(\qty{1.08}{}/\qty{4.803}{})^2}{4^3} = \qty{-2.2}{kJ/mol}. $$
 At room temperature $RT$ is 2.48 kJ/mol. The dipoles of water hold on against the kicks, and those of hydrogen chloride hardly do.
 :::
 

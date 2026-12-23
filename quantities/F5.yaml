@@ -1,0 +1,94 @@
+# F5 Programming and Data for Chemists (quantities/README.md)
+#
+# The letters of P1, P2, F1 and F3 hold here too. A reading of an instrument has the unit of its file, so x and y stand here as pure numbers. Many letters have their meaning in one chapter only, and the plan of the volume lists them in its Section 1. The writer of a chapter adds its own.
+
+- symbol: x
+  name: quantity that is set
+  dim: 1
+  unit: 1
+  home: F5/03-files-from-instruments
+- symbol: y
+  name: reading of an instrument
+  dim: 1
+  unit: 1
+  home: F5/03-files-from-instruments
+- symbol: N
+  name: number of readings
+  dim: 1
+  unit: 1
+  home: F5/03-files-from-instruments
+- symbol: \Delta x
+  name: step between two readings
+  dim: 1
+  unit: 1
+  home: F5/03-files-from-instruments
+- symbol: S
+  name: sum of the squares of the residuals
+  dim: 1
+  unit: 1
+  home: F5/05-fitting
+- symbol: h
+  name: height of a peak
+  dim: 1
+  unit: 1
+  home: F5/06-peaks
+- symbol: \sigma
+  name: width of a peak of Gauss, from its middle to the bend
+  dim: T
+  unit: s
+  home: F5/06-peaks
+- symbol: \tau
+  name: time of the tail of a peak
+  dim: T
+  unit: s
+  home: F5/06-peaks
+- symbol: R_\mathrm{s}
+  name: resolution of two peaks
+  dim: 1
+  unit: 1
+  home: F5/06-peaks
+- symbol: Y_j
+  name: number for frequency j in a discrete Fourier transform
+  dim: 1
+  unit: 1
+  home: F5/07-spectra
+- symbol: L
+  name: longest path difference of an interferometer
+  dim: L
+  unit: m
+  home: F5/07-spectra
+- symbol: \nu_{ij}
+  name: change of substance i in step j
+  dim: 1
+  unit: 1
+  home: F5/08-many-reactions
+- symbol: r_j
+  name: rate of step j
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: F5/08-many-reactions
+- symbol: T_i
+  name: total of the component i
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/09-equilibrium-by-computer
+- symbol: x_i
+  name: decimal logarithm of the concentration of i over 1 mol/L
+  dim: 1
+  unit: 1
+  home: F5/09-equilibrium-by-computer
+- symbol: V
+  name: number of atoms in a molecular graph
+  dim: 1
+  unit: 1
+  home: F5/11-graphs
+- symbol: E
+  name: number of bonds in a molecular graph
+  dim: 1
+  unit: 1
+  home: F5/11-graphs
+- symbol: R
+  name: number of rings in a molecular graph
+  dim: 1
+  unit: 1
+  home: F5/11-graphs
