@@ -2,7 +2,7 @@
 title: Water Comes In
 ---
 
-Let a little ethanal go into water. This is an experiment for the mind only: ethanal catches fire very easily, and it is suspected of causing cancer. The liquid was clear, and it stays clear. No gas comes out, no solid falls, and the colour does not change. Did anything happen? With your eyes you cannot tell, so look at @fig:add-three-views, where the particles stand beside the glass.
+Let a little ethanal go into water. This is an experiment for the mind only: ethanal catches fire easily, and it is suspected of causing cancer. The liquid was clear, and it stays clear. No gas comes out, no solid falls, and the colour does not change. Did anything happen? With your eyes you cannot tell, so look at @fig:add-three-views, where the particles stand beside the glass.
 
 ::: figure fig:add-three-views {fig=o2-02-three-views-hydrate width=1}
 Ethanal in water in three views. In the field of the particles only two of many water molecules are drawn. The oxygen atom of the water molecule that came in is drawn darker than the other oxygen atoms.
