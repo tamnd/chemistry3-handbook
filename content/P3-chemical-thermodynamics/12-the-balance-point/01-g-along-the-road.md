@@ -6,7 +6,9 @@ We need a reaction to think with. Take carbon monoxide and steam:
 $$ \ce{CO(g) + H2O(g) <=> CO2(g) + H2(g)}. $$ {#eq:ext-shift}
 Volume P2 met it in a works that makes hydrogen (@ex:far-shift). It suits us because all four substances are gases, one molecule of each takes part, and the tables know all four well. In the trade its name is the water-gas reaction, after the gas that steam makes on glowing coal.
 
-This is a system on paper. One mole of carbon monoxide and one mole of steam are in a cylinder under a piston. The temperature is held at 1000 K and the pressure at 1 bar, so heat and volume work may cross the border, but no matter does. A catalyst inside lets the reaction run both ways. Its own state does not change, so it brings nothing to the account. We treat the gases as ideal.
+Carbon monoxide has no smell, and it kills [@epaco2026]. So charcoal never burns in a house, a garage or a tent, and here the gas is on paper only.
+
+One mole of carbon monoxide and one mole of steam are in a cylinder under a piston. The temperature is held at 1000 K and the pressure at 1 bar, so heat and volume work may cross the border, but no matter does. A catalyst inside lets the reaction run both ways. Its own state does not change, so it brings nothing to the account. We treat the gases as ideal.
 
 ## One number for the whole mixture {#sec:ext-road}
 

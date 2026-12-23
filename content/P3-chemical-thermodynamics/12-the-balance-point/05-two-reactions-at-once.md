@@ -76,7 +76,7 @@ The gas over hot carbon from one mole of steam at 1 bar, without methane. At 600
 
 The share of $\ce{CO2}$ goes up first and then down. No single reaction could do this. At 800 K the second reaction takes most of the $\ce{CO}$. Hotter, the first and the third win, and $\ce{CO2}$ goes back over the coal to $\ce{CO}$.
 
-$\ce{CO}$ has no colour and no smell, and it kills. A gas like this belongs in a works with alarms, and glowing charcoal has no place in a room.
+$\ce{CO}$ has no colour and no smell, and it kills. A gas like this belongs in a works with alarms, and charcoal never burns in a house, a garage or a tent.
 
 ## How many reactions are free? {#sec:ext-count}
 

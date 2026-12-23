@@ -4,6 +4,8 @@ title: Solids and solutions
 
 Somebody leaves blue crystals of copper sulfate in an open dish. In a damp cellar they stay blue for years. In a heated room in winter they slowly get a pale crust. No water drips from them, and nobody heats them. How do the crystals know how dry the air is?
 
+Copper sulfate harms the eyes, is harmful when swallowed, and must not go down the sink. So these crystals belong in a closed, labelled jar in a school laboratory, and here they are on paper.
+
 They stand in balance with water vapour, and the constant of that balance contains solids and a gas together. So we must know what a solid counts in $K$.
 
 ## What counts as one {#sec:ext-solids}
@@ -119,7 +121,7 @@ Does $\ce{CO2}$ go through $\ce{H2CO3}$ on its way to $\ce{HCO3-}$, or does it t
 
 ## Same mixture, other start {#sec:ext-standard-states}
 
-Volume P2 split $\ce{N2O4}$ into $\ce{NO2}$ and had $\Delta G^\circ = \qty{+4.73}{kJ/mol}$ and $K = 0.148$. Suppose that a colleague measures gases in mol/L and takes 1 mol/L as the standard state. An ideal gas with 1 mol/L at 25 °C has the pressure $c^\circ RT = \qty{24.8}{bar}$. So each partial pressure in bar is 24.8 times the number in mol/L. The reaction $\ce{N2O4 <=> 2NO2}$ makes two out of one, and therefore
+Volume P2 split $\ce{N2O4}$ into $\ce{NO2}$, a poisonous gas, sealed in glass. It had $\Delta G^\circ = \qty{+4.73}{kJ/mol}$ and $K = 0.148$. Suppose that a colleague measures gases in mol/L and takes 1 mol/L as the standard state. An ideal gas with 1 mol/L at 25 °C has the pressure $c^\circ RT = \qty{24.8}{bar}$. So each partial pressure in bar is 24.8 times the number in mol/L. The reaction $\ce{N2O4 <=> 2NO2}$ makes two out of one, and therefore
 $$ K_p = \frac{(24.8\,c_{\ce{NO2}})^2}{24.8\,c_{\ce{N2O4}}} = 24.8\,K_c, \qquad K_c = \frac{0.148}{24.8} = 0.0060. $$
 The colleague will say $\Delta G^\circ = -2.479 \times \ln 0.0060 = \qty{+12.7}{kJ/mol}$, and we say +4.73. Who is right? @fig:ext-solution-or-gas puts both beside each other.
 
