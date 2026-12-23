@@ -13,13 +13,13 @@ The electron moves *in* the atom and not out of it. The cloud and the nucleus co
 ::: misconception mis:nud-second-is-tiny (A second-order effect is always tiny)
 The first order is large, the second is small, and one can forget it. Is this so?
 
-"Order" counts how often the disturbance comes in. It is not a size. If the first order is zero, then the second one is everything there is. This is the case for each round atom in a field. All atoms that are far apart attract each other by a second order. For the bump of 1 eV in @fig:nud-add-a-bump the second order is a tenth of the first, and for the ions of helium it is 4.3 eV (@ex:nud-ions-of-helium).
+"Order" counts how often the disturbance comes in. It is not a size. If the first order is zero, then the second one is everything there is. This is the case for each round atom in a field. All atoms with a round cloud attract each other by a second order when they are far apart. For the bump of 1 eV in @fig:nud-add-a-bump the second order is a tenth of the first, and for the ions of helium it is 4.3 eV (@ex:nud-ions-of-helium in @sec:nud-helium-ions).
 :::
 
 ::: misconception mis:nud-first-order-cloud (The first order already knows the new cloud)
 A program gives the energy of a tilted box in first order, and the number is good to 0.3 percent. So the electron must have moved to the low side, and the number contains this. Does it?
 
-It does not. The first order is the average over the *old* cloud, and that cloud is as often on the left as on the right (@fig:nud-error-moves). The move to the low side is worth 1.15 meV, and this is what is missing in the number (@ex:nud-tilted-floor).
+It does not. The first order is the average over the *old* cloud, and that cloud is as often on the left as on the right (@fig:nud-error-moves). The move to the low side is worth 1.15 meV, and this is what is missing in the number (@ex:nud-tilted-floor in @sec:nud-tilt).
 :::
 
 ::: figure fig:nud-error-moves {fig=q1-09-error-first-order-moves-the-cloud width=1}

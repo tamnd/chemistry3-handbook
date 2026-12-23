@@ -14,7 +14,7 @@ The box with a flat floor and the box with a tilted one. The gray lines are the 
 
 The equation of the tilted box has a solution in curves that are in no school book. We do not need them yet. Write the operator of the energy as a sum,
 $$ \hat H = \hat H_0 + \hat H'. $$ {#eq:nud-split}
-The first part is the problem that we have solved. The second part is what is new: here it is $\hat H' = (\qty{0.2}{eV})\,x/L$. We call it the **disturbance**. The usual name of the whole method is **perturbation theory**, and to perturb is an old word for to disturb. States and levels of $\hat H_0$ are the *undisturbed* ones.
+The first part is the problem that we have solved. The second part is what is new: here it is $\hat H' = (\qty{0.2}{eV})\,x/L$. We call it the *disturbance*. The usual name of the whole method is **perturbation theory**, and to perturb is an old word for to disturb. States and levels of $\hat H_0$ are the *undisturbed* ones.
 
 What would you guess for the new energy, if you had one minute? The electron is spread over the box. In the left half the floor is low, in the right half it is high, and the cloud is the same on both sides. So on average the electron stands on a floor of 0.1 eV. The new level should be about $0.376 + 0.100 = 0.476$ eV.
 

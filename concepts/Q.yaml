@@ -29,7 +29,7 @@
   term:
     en: perturbation theory
     vi: lí thuyết nhiễu loạn
-  home: Q1/09-small-disturbances
+  home: Q1/09-small-disturbances/01-the-first-guess
   prerequisites: [energy-level]
 - id: huckel-method
   term:
@@ -242,7 +242,7 @@
     vi: độ phân cực hoá
   forms:
     en: [polarizabilities]
-  home: Q1/09-small-disturbances
+  home: Q1/09-small-disturbances/03-an-atom-in-a-field
   prerequisites: [perturbation-theory]
 - id: born-oppenheimer-approximation
   term:

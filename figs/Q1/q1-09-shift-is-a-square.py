@@ -15,7 +15,7 @@ assert round(1000 * shift(A), 2) == -0.23 and abs(shift(2 * A) / shift(A) - 4) <
 def square(c):
     page(c, NEAR, H)
     f = frame(c, (-0.025, 0.025), (-1.5, 0.2), (1.9, 1.1, 10.6, 6.2))
-    f.axes("F", r"\Delta E", "", r"10^{-3}\,E_\mathrm{h}", xticks=[-0.02, -0.01, 0, 0.01, 0.02], yticks=[-1.5, -1, -0.5, 0], over=0.2)
+    f.axes("F", r"\Delta E", "", r"10^{-3}\ hartree", xticks=[-0.02, -0.01, 0, 0.01, 0.02], yticks=[-1.5, -1, -0.5, 0], over=0.2)
     c.segment(f(-0.025, 0), f(0.025, 0), color=GREY, width=1.1, dash="dashed")
     line(c, f, lambda x: 1000 * shift(x), -0.025, 0.025, TOTAL, 2.0)
     for x, words in ((A, "1"), (2 * A, "4")):

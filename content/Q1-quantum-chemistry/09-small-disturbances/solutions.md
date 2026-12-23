@@ -103,7 +103,7 @@ $$ \frac{h}{2\pi}\int_{-w/2}^{w/2}\cos2\varphi\,\mathrm{d}\varphi = \frac{h}{2\p
 :::
 
 ::: solution exr:nud-nucleus
-*(a)* $R = 1.09\times10^{-15}/5.292\times10^{-11} = 2.05\times10^{-5}\,a_0$. The volume of the ball is $\tfrac43\pi R^3$, and times $1/\pi$ this is $\tfrac43R^3 = 1.15\times10^{-14}$. The electron is in the proton once in about $10^{14}$ measurements.
+*(a)* $R = 1.086\times10^{-15}/5.292\times10^{-11} = 2.05\times10^{-5}\,a_0$. The volume of the ball is $\tfrac43\pi R^3$, and times $1/\pi$ this is $\tfrac43R^3 = 1.15\times10^{-14}$. The electron is in the proton once in about $10^{14}$ measurements.
 
 *(b)* Chance times average height gives $\tfrac43R^3 \times \frac{0.3}{R} = 0.4\,R^2$. This is $1.68\times10^{-10}$ hartree, or $4.6\times10^{-9}$ eV. The level goes *up*, because the electron is pulled less in the ball.
 
@@ -155,7 +155,7 @@ The functions $\psi_0$ and $z\psi_0$ have no overlap, and the average of $z^2$ i
 
 *(c)* For a small field $c$ is small, and the bottom is nearly 1. The parabola $\tfrac12c^2 + 2cF$ is lowest at $c = -2F$, with the value $-2F^2$. Compare with $-\tfrac12\alpha F^2$. So the polarizability is $4\,a_0^3$, or 89 percent of 4.5.
 
-*(d)* No. The energy of the guess lies above the right one, so the level falls too little and the polarizability comes out too small. Add $rz$ with a second knob. By @eq:nud-new-cloud the best mixture of $z$ and $rz$ is the exact one, and you get 4.5.
+*(d)* No. The guess contains the exact function for no field, at $c = 0$, so both energies start from the same value. In the field the energy of the guess lies above the right one, so the level falls too little and the polarizability comes out too small. Add $rz$ with a second knob. By @eq:nud-new-cloud the best mixture of $z$ and $rz$ is the exact one, and you get 4.5.
 :::
 
 ::: hint exr:nud-fit

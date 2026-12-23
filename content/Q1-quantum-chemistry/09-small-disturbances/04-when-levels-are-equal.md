@@ -21,7 +21,7 @@ This gives a recipe for equal levels. First ask the disturbance for the mixtures
 ::: derivation der:nud-second-level (The second level of hydrogen in a field) {lean="none: one integral and a matrix with two rows; planned for the Lean phase of the volume"}
 We count in bohr and hartree, and the disturbance is $Fz$.
 
-*Step 1. Who is coupled?* The functions 2p that point along $x$ and $y$ have equal halves at $z$ and at $-z$, and so has 2s. So only one coupling is left, between 2s and the 2p along $z$.
+*Step 1. Who is coupled?* The functions 2p that point along $x$ and $y$ have equal halves at $z$ and at $-z$, and so has 2s. So none of these three has an average of $z$. A product of $z$ with one factor $x$ or $y$ changes its sign with $x$ or with $y$, so the 2p along $x$ and the one along $y$ are coupled to nothing. Only one coupling is left, between 2s and the 2p along $z$.
 
 *Step 2. The coupling.* The two functions are
 $$ \psi_{2\mathrm{s}} = \frac{(2 - r)\,\mathrm{e}^{-r/2}}{4\sqrt{2\pi}}, \qquad \psi_{2\mathrm{p}} = \frac{z\,\mathrm{e}^{-r/2}}{4\sqrt{2\pi}}. $$

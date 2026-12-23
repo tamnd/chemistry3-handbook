@@ -32,7 +32,7 @@ The lowest level of hydrogen against the field. Twice the field, four times the 
 
 ## How soft is hydrogen? {#sec:nud-how-soft}
 
-Now we need the numerators and the gaps. For the field along $z$ the 1s function is coupled only to p functions that point along $z$, and not to s or d. (An s function is as round as 1s, and a d function is the same at $z$ and at $-z$.) Begin with the nearest neighbour, 2p. The area is $\int\psi_{1\mathrm{s}}\,z\,\psi_{2\mathrm{p}}\,\mathrm{d}\tau = 0.7449\,a_0$, and the gap is $\tfrac12 - \tfrac18 = \tfrac38$ hartree. With @eq:nud-second-order and @eq:nud-polarizability this neighbour gives
+Now we need the numerators and the gaps. For the field along $z$ the 1s function is coupled only to p functions that point along $z$, and not to s or d. (An s function is as round as 1s, and a d function has the same value at two opposite points of the atom. Between these two points $z$ times 1s changes its sign, so the parts cancel.) Begin with the nearest neighbour, 2p. The area is $\int\psi_{1\mathrm{s}}\,z\,\psi_{2\mathrm{p}}\,\mathrm{d}\tau = 0.7449\,a_0$, and the gap is $\tfrac12 - \tfrac18 = \tfrac38$ hartree. With @eq:nud-second-order and @eq:nud-polarizability this neighbour gives
 $$ \frac{\alpha_\mathrm{p}}{4\pi\varepsilon_0} = 2\times\frac{0.7449^2}{3/8}\,a_0^3 = 2.96\,a_0^3. $$
 
 Now the others. State 3p adds 0.40 and 4p adds 0.13. All the bound p states together give 3.66. Is this the end? No. An electron in a hydrogen atom can also have an energy above zero, and then it is free. These states belong to the complete set as well. They add another 0.84. Together it makes 4.50.
@@ -95,7 +95,7 @@ Hydrogen in a field of 0.03. Left: the function along $z$, with and without the 
 
 The atom has a size of about 100 pm, and its cloud moves by less than a ten-thousandth of that. The energy is a millionth of what heat gives to an atom in a room. So what makes the paper jump?
 
-Two things that we have left out so far. First the number of atoms. A bit of paper has some $10^{19}$ of them, and all lean to the same side. (Paper also has molecules with ends of their own, and they turn. This helps, and it is a different effect.) Second, the field of a balloon is not the same everywhere. It is stronger near the balloon. By @eq:nud-polarizability an atom has less energy where the field is stronger. So a force pulls it to the place of the strong field, and the sign of the field has dropped out in the square. *That* is why the balloon pulls at paper whether it is plus or minus, and why it never pushes a piece that has no charge.
+Two things that we have left out so far. First the number of atoms. A bit of paper has some $10^{19}$ of them, and all lean to the same side. (Paper also has molecules with ends of their own, and they turn. It is a little damp too, and charges can move in the damp. Both help, and they are different effects.) Second, the field of a balloon is not the same everywhere. It is stronger near the balloon. By @eq:nud-polarizability an atom has less energy where the field is stronger. So a force pulls it to the place of the strong field, and the sign of the field has dropped out in the square. *That* is why the balloon pulls at paper whether it is plus or minus, and why it never pushes a piece that has no charge.
 
 ## Soft and hard atoms {#sec:nud-soft-hard}
 
@@ -111,7 +111,7 @@ Ten atoms with their polarizability. The edge of each cube is the third root of 
 Two atoms without a charge. At one moment the cloud on the left leans, and its field makes the other one lean. The two clouds are found on the same side more often than chance would have it.
 :::
 
-An atom also leans in the field of a *neighbour*. Two noble gas atoms have no field on average, but the electrons of each feel where those of the other are. The product of two states, one in each atom, mixes into the lowest state of the pair. That is a second order with two gaps in the denominator, and by @sec:nud-always-down it lowers the energy. So *all* atoms attract each other when they are far apart. P1 told this story with clouds that lean (@sec:clouds-that-lean). Volume Q7 will compute it. The tiny second order holds liquid argon together.
+An atom also leans in the field of a *neighbour*. Two noble gas atoms have no field on average, but the electrons of each feel where those of the other are. The product of two states, one in each atom, mixes into the lowest state of the pair. That is a second order with two gaps in the denominator, and by @sec:nud-always-down it lowers the energy. So all atoms with a round cloud attract each other when they are far apart. P1 told this story with clouds that lean (@sec:clouds-that-lean). Volume Q7 will compute it. The tiny second order holds liquid argon together.
 
 ::: check chk:nud-field
 1. A field lowers the energy of an atom by $10^{-9}$ eV. What does a field that is ten times as strong do?

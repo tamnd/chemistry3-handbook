@@ -15,7 +15,7 @@ In a box of 1 nm the floor is raised by 0.1 eV over the whole middle *half*, fro
 - *(d)* What is the shift of a state with a high number $n$? Answer without a formula.
 :::
 
-::: exercise exr:nud-sign-of-a-shift {level=1 kind=representation views=true}
+::: exercise exr:nud-sign-of-a-shift {level=1 kind=context views=true}
 A dye has a chain with an odd number of places. The electron that takes in the light goes from level 1 to level 2. A chemist exchanges the atom in the middle, and the line moves to the red.
 
 - *(a)* Did the new atom put a bump or a hole into the middle of the box?
@@ -66,7 +66,7 @@ For @exr:nud-ring. A ring with one changed place.
 :::
 
 ::: exercise exr:nud-nucleus {level=2 kind=estimation}
-So far the proton was a point. A real proton is a small ball. If its charge fills a ball evenly, the radius of the ball is $R = 1.09\times10^{-15}$ m. Outside the ball nothing changes. Inside, the electron is pulled less than by a point (@fig:nud-problem-nucleus). On average the potential energy inside is higher by $0.3/R$ in hartree, with $R$ in bohr.
+So far the proton was a point. A real proton is a small ball. If its charge fills a ball evenly, the radius of the ball is $R = 1.086\times10^{-15}$ m. Outside the ball nothing changes. Inside, the electron is pulled less than by a point (@fig:nud-problem-nucleus). On average the potential energy inside is higher by $0.3/R$ in hartree, with $R$ in bohr.
 
 - *(a)* The cloud of 1s has the density $1/\pi$ at the nucleus, in $a_0^{-3}$. How often is the electron in the ball?
 - *(b)* Show that the first order is $\tfrac25R^2$, and compute it in eV. Does the level go up or down?
@@ -156,7 +156,7 @@ A particle on a spring has the energy $\frac12k_\mathrm{f}x^2$. Now a constant f
 - *(e)* For the spring the series stops after the second order. For hydrogen it never stops. Say in words what is different.
 :::
 
-::: exercise exr:nud-why-second-fails {level=3 kind=representation views=true}
+::: exercise exr:nud-why-second-fails {level=3 kind=context views=true}
 Three levels lie at 0, 0 and 1 eV. Each of them is coupled to each other one by 0.1 eV.
 
 - *(a)* Try the second order for the first level. Which part of the sum fails?

@@ -4,15 +4,15 @@ title: Small Disturbances
 
 On a dry winter day a child has rubbed a balloon on her hair. Now the balloon comes down over some bits of paper on the table. Nobody has touched the paper, and nobody has given it a charge. The bits stir, stand up on their edges, and jump.
 
+::: figure fig:nud-opening {fig=q1-09-opening-paper-that-jumps width=1}
+A rubbed balloon over bits of paper. The balloon has a charge, the paper has none, and still the bits jump. No step for this is on this page: the lab with its safety box is in S13, @lab:ray-paper-jumps.
+:::
+
 The paper is made of atoms, and each atom has as much minus as plus. So think of the smallest case. One hydrogen atom, round, with one electron and one proton, comes near the balloon. What does it do?
 
 1. Nothing. It has no charge outside, so the balloon has nothing to pull at.
 2. The balloon tears the electron out of the atom, or it does not. There is nothing between the two.
 3. The cloud of the electron gives way a little, and the nucleus a little to the other side. The atom has two ends now.
-
-::: figure fig:nud-opening {fig=q1-09-opening-paper-that-jumps width=1}
-A rubbed balloon over bits of paper. The balloon has a charge, the paper has none, and still the bits jump. No step for this is on this page: the lab with its safety box is in S13, @lab:ray-paper-jumps.
-:::
 
 In P1 you met clouds that lean, and there the answer was a drawing (@sec:clouds-that-lean). Now you can ask for a number. *How far* does the cloud of hydrogen give way in a given field? How much energy is in it? And why should a thing with no charge be pulled at all?
 
