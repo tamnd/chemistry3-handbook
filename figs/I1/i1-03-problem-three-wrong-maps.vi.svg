@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.06pt" height="194.75pt" viewBox="0 0 376.06 194.75">
 <!-- figure i1-03-problem-three-wrong-maps from figs/I1/i1-03-summary-and-problems.py, function three_wrong_maps; fig:fro-problem-three -->
-<metadata id="m3-figure">{"name": "i1-03-problem-three-wrong-maps", "source": "figs/I1/i1-03-summary-and-problems.py", "function": "three_wrong_maps", "labels": ["fig:fro-problem-three"], "sha256": "948ddc2dcb6b970dd243e4dad00ef276f84b8ab5c2d584744bc9fe3f0c3ac530", "kind": "graph", "sidecar": "25440ceb5937f895f2ab9144a4902fc46acea4acfe1725096e0438643c127ae9", "alt": "Three pages. Iron: Fe 2+ at -0.409 and Fe 3+ at -0.016 volts. Chlorine: chloride at +1.360, chlorine at 0 and hypochlorous acid at 1.630 volts. Manganese: the map falls to -2.364 at +2 and climbs to 5.196 at +7, with the sentence: Mn 2+ is lowest, so it is the most stable in every solution."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-problem-three-wrong-maps", "source": "figs/I1/i1-03-summary-and-problems.py", "function": "three_wrong_maps", "labels": ["fig:fro-problem-three"], "sha256": "948ddc2dcb6b970dd243e4dad00ef276f84b8ab5c2d584744bc9fe3f0c3ac530", "kind": "graph", "sidecar": "a5a27117ba15e8b8269e1402d96bfd2762f6cf3c318f9650a08fb345e20433d5", "alt": "Three pages. Iron: Fe 2+ at -0.409 and Fe 3+ at -0.016 volts. Chlorine: chloride at +1.360, chlorine at 0 and hypochlorous acid at 1.630 volts. Manganese: the map falls to -2.364 at +2 and climbs to 5.196 at +7, with the sentence: Mn 2+ is lowest, so it is the most stable in every solution."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

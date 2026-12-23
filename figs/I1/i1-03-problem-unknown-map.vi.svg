@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.39pt" height="179.9pt" viewBox="0 0 305.39 179.9">
 <!-- figure i1-03-problem-unknown-map from figs/I1/i1-03-summary-and-problems.py, function unknown_map; fig:fro-problem-unknown -->
-<metadata id="m3-figure">{"name": "i1-03-problem-unknown-map", "source": "figs/I1/i1-03-summary-and-problems.py", "function": "unknown_map", "labels": ["fig:fro-problem-unknown"], "sha256": "948ddc2dcb6b970dd243e4dad00ef276f84b8ab5c2d584744bc9fe3f0c3ac530", "kind": "graph", "sidecar": "25440ceb5937f895f2ab9144a4902fc46acea4acfe1725096e0438643c127ae9", "alt": "A part of the map of a halogen at pH 0, on squared paper with no numbers on the upright axis. The point at -1 lies two squares under zero, and the point at +1 lies a little less than five and a half squares above it."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-problem-unknown-map", "source": "figs/I1/i1-03-summary-and-problems.py", "function": "unknown_map", "labels": ["fig:fro-problem-unknown"], "sha256": "948ddc2dcb6b970dd243e4dad00ef276f84b8ab5c2d584744bc9fe3f0c3ac530", "kind": "graph", "sidecar": "a5a27117ba15e8b8269e1402d96bfd2762f6cf3c318f9650a08fb345e20433d5", "alt": "A part of the map of a halogen at pH 0, on squared paper with no numbers on the upright axis. The point at -1 lies two squares under zero, and the point at +1 lies a little less than five and a half squares above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure i1-03-why-the-label-warns from figs/I1/i1-03-the-map-tilts-with-ph.py, function why_the_label_warns; fig:fro-label -->
-<metadata id="m3-figure">{"name": "i1-03-why-the-label-warns", "source": "figs/I1/i1-03-the-map-tilts-with-ph.py", "function": "why_the_label_warns", "labels": ["fig:fro-label"], "sha256": "72f271c3b1bd98ddade421c084cf0100a86686f15a721beabcff935239f283e9", "kind": "drawing", "sidecar": "74831f88c54d9c937c1e2f7293da81596aae62b5a1f5942b6ae8348ea05f17a1", "alt": "A reaction arrow. On its left hypochlorous acid and chloride, marked as already in bleach, and a hydrogen ion, marked as brought by an acid. On its right chlorine, marked as a gas that attacks eyes and lungs, and water. Under the arrow in red: Never mix."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-why-the-label-warns", "source": "figs/I1/i1-03-the-map-tilts-with-ph.py", "function": "why_the_label_warns", "labels": ["fig:fro-label"], "sha256": "72f271c3b1bd98ddade421c084cf0100a86686f15a721beabcff935239f283e9", "kind": "drawing", "sidecar": "c3d940b500772d0ef340533f71e3e0d31e727ea474a1fa2cdb750598cc1c215e", "alt": "A reaction arrow. On its left hypochlorous acid and chloride, marked as already in bleach, and a hydrogen ion, marked as brought by an acid. On its right chlorine, marked as a gas that attacks eyes and lungs, and water. Under the arrow in red: Never mix."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.25pt" height="177.17pt" viewBox="0 0 355.25 177.17">
 <!-- figure i1-03-peroxide-with-and-without from figs/I1/i1-03-what-the-map-does-not-say.py, function peroxide; fig:fro-peroxide-hills -->
-<metadata id="m3-figure">{"name": "i1-03-peroxide-with-and-without", "source": "figs/I1/i1-03-what-the-map-does-not-say.py", "function": "peroxide", "labels": ["fig:fro-peroxide-hills"], "sha256": "478bac32f1bce75d07dd03a582de65b7213ced6d35c0f00f6107c59dc7077453", "kind": "graph", "sidecar": "b0d76861dc1006b014cdd9f2a68a5c2380f979e970220ac7cdfca0daee556586", "alt": "Two energy profiles to the same scale. In both, hydrogen peroxide stands 103 kJ/mol above water and oxygen. Left, without a catalyst, the hill between them is 210 kJ/mol high. Right, with catalase, it is 13 kJ/mol high."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-peroxide-with-and-without", "source": "figs/I1/i1-03-what-the-map-does-not-say.py", "function": "peroxide", "labels": ["fig:fro-peroxide-hills"], "sha256": "478bac32f1bce75d07dd03a582de65b7213ced6d35c0f00f6107c59dc7077453", "kind": "graph", "sidecar": "74a1c9d9149d31de52da0c390379c8185dde2792bc00c24e6a9713714a3a60d7", "alt": "Two energy profiles to the same scale. In both, hydrogen peroxide stands 103 kJ/mol above water and oxygen. Left, without a catalyst, the hill between them is 210 kJ/mol high. Right, with catalase, it is 13 kJ/mol high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
