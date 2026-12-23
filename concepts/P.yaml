@@ -1307,7 +1307,7 @@
     vi: thời gian hồi phục
   forms:
     en: [relaxation times]
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/02-a-small-push
   prerequisites: [equilibrium-constant, rate-constant]
 - id: stopped-flow
   term:
@@ -1315,13 +1315,13 @@
     vi: phương pháp dòng dừng
   forms:
     en: [stopped-flow]
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/01-a-length-is-a-time
   prerequisites: [rate-constant]
 - id: flash-photolysis
   term:
     en: flash photolysis
     vi: quang phân bằng chớp sáng
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/04-the-flash
   prerequisites: [reaction-intermediate]
 - id: autocatalysis
   term:
