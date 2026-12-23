@@ -78,7 +78,7 @@ Nhiều nhất thì 200 mL một chất lỏng rửa có thể hoà tan bao nhi�
 
 Nước tinh khiết còn làm một việc xấu thứ hai, và việc này làm người ta ngạc nhiên. Việc rửa đang êm xuôi, ba phần, bốn phần. Rồi nước lọc đục. Chất rắn chạy xuyên qua chính tờ giấy mới một phút trước còn giữ được nó.
 
-Silver chloride không tạo tinh thể lớn. Các hạt của nó cứ nhỏ mãi, dưới một micrômét rất xa, và thứ bạn nhìn thấy là những cục vón gồm nhiều hạt. Nếu lúc trước có hơi thừa bạc thì mỗi hạt có các ion bạc trên bề mặt. Vậy tất cả các hạt đều dương và đẩy nhau. Chừng nào trong nước còn nhiều ion khác thì chúng đứng quanh mỗi hạt và che điện tích của nó, và các hạt có thể chạm nhau rồi giữ lấy nhau. Nước tinh khiết rửa trôi các ion ấy. Bây giờ các hạt cảm thấy nhau từ xa, và cục vón rã ra (@fig:grv-peptised). Từ dùng cho việc này là [sự pepti hoá]{.idx}.
+Silver chloride không tạo tinh thể lớn. Các hạt của nó cứ nhỏ mãi, nhỏ hơn một micrômét rất nhiều, và thứ bạn nhìn thấy là những cục vón gồm nhiều hạt. Nếu lúc trước có hơi thừa bạc thì mỗi hạt có các ion bạc trên bề mặt. Vậy tất cả các hạt đều dương và đẩy nhau. Chừng nào trong nước còn nhiều ion khác thì chúng đứng quanh mỗi hạt và che điện tích của nó, và các hạt có thể chạm nhau rồi giữ lấy nhau. Nước tinh khiết rửa trôi các ion ấy. Bây giờ các hạt cảm thấy nhau từ xa, và cục vón rã ra (@fig:grv-peptised). Từ dùng cho việc này là [sự pepti hoá]{.idx}.
 
 ::: figure fig:grv-peptised {fig=a1-09-peptised width=1}
 Vì sao một cục vón có thể chạy xuyên qua giấy lọc. (a) Các ion khác trong nước che điện tích của các hạt, và các hạt giữ lấy nhau. (b) Sau quá nhiều nước tinh khiết, các điện tích lộ ra, và các hạt đẩy nhau ra xa.

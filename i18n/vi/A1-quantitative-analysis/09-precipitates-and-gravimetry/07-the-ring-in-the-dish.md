@@ -15,7 +15,7 @@ Trên một chai nước khoáng có bảng các ion, tính bằng miligam trong
 Trước hết hãy viết dự đoán của bạn ra. Các ion trên nhãn của tôi cộng lại được ______ mg trong một lít, vậy 100 g nước này để lại ______ g trong đĩa.
 
 ::: figure fig:grv-ring-setup {fig=a1-09-lab-ring-setup width=1}
-Hai cái đĩa nhẹ có nhãn, dưới cùng một mái giấy. Một đĩa nhận nước, đĩa kia để không và cũng trải qua những ngày ấy. Đây là hình vẽ.
+Hai cái đĩa nhẹ có nhãn, dưới cùng một mái giấy. Một đĩa nhận nước, đĩa kia để rỗng và cũng trải qua những ngày ấy. Đây là hình vẽ.
 :::
 
 ::: lab lab:grv-ring-in-the-dish (Cái vòng trong đĩa) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, paper 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
@@ -47,15 +47,15 @@ Hãy đọc phần này trước. Mối nguy ở đây là một cục pin nhỏ
 **Đi vào.**
 
 1. Chép lại bảng các ion trên nhãn.
-2. Đánh dấu các đĩa: R cho cái vòng, và E cho đĩa không. Cân cả hai và viết khối lượng ra.
-3. Cân 100,0 g nước khoáng vào đĩa R. Đĩa E vẫn để không.
+2. Đánh dấu các đĩa: R cho cái vòng, và E cho đĩa rỗng. Cân cả hai và viết khối lượng ra.
+3. Cân 100,0 g nước khoáng vào đĩa R. Đĩa E vẫn để rỗng.
 4. Đặt cả hai đĩa vào chỗ của chúng, cạnh nhau, có tờ giấy che ở trên như một mái nhà.
 5. Khi không còn thấy nước nữa, mỗi ngày cân cả hai đĩa một lần. Một lần rót xem như xong khi hai lần cân cách nhau một ngày chỉ khác nhau chưa đến 0,02 g.
 6. Cân thêm 100,0 g cũng thứ nước ấy vào chính đĩa R, đè lên cái vòng. Làm như vậy cho đến khi ba lần rót đã khô. Giữa các lần, chai nước đậy kín đứng cạnh các đĩa, có nhãn.
 
 **Đi ra.**
 
-| Sau lần rót | Đĩa R | Đĩa E | R trừ R lúc không | E trừ E lúc không | Cái vòng |
+| Sau lần rót | Đĩa R | Đĩa E | R trừ R lúc rỗng | E trừ E lúc rỗng | Cái vòng |
 | --- | --- | --- | --- | --- | --- |
 | 1 | | | | | |
 | 2 | | | | | |
@@ -66,7 +66,7 @@ Cái vòng là phần thay đổi của R trừ đi phần thay đổi của E.
 :::
 
 ::: figure fig:grv-ring-photo {fig=a1-09-lab-ring-photo width=1}
-Điều chúng tôi chờ đợi sẽ thấy, cái vòng bên cạnh đĩa không. Đây là hình vẽ chứ không phải ảnh chụp, vì chưa có ai làm bài thực hành này.
+Điều chúng tôi chờ đợi sẽ thấy, cái vòng bên cạnh đĩa rỗng. Đây là hình vẽ chứ không phải ảnh chụp, vì chưa có ai làm bài thực hành này.
 :::
 
 ## So sánh {#sec:grv-ring-compare}

@@ -1,7 +1,7 @@
 ---
 title: Người ta thấy gì trong chai
 source: content/A1-quantitative-analysis/08-redox-titration/09-what-one-sees-in-the-bottle.md
-source_hash: 98eaaa8f
+source_hash: c5015a6e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 - **Mối nguy hiểm:** một cái chai đầy sẽ tràn khi có chất lỏng được cho vào, và thứ tràn ra có tính base. Vì vậy chai đứng trong một cái khay.
 - **Không dùng ở đây:** một số quy trình thêm sodium azide để trừ nitrite. Azide là một chất độc mạnh, và với một acid mạnh, nó tạo ra một chất độc khác, chất này dễ bay vào không khí [@wikipediaazide2026]. Một lớp học làm mà không cần đến nó.
 - **Đồ bảo hộ:** kính bảo hộ kín hai bên trong suốt thời gian đó, áo choàng, và loại găng tay mà phòng thí nghiệm chỉ định.
-- **Vào mắt:** rửa ngay bằng nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng ra. Sau đó gọi trung tâm chống độc hoặc số cấp cứu [@poisoncontrol2026]. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
+- **Vào mắt:** rửa ngay bằng thật nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Không ngừng rửa cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026]. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Đổ bỏ:** phòng thí nghiệm thu lại tất cả các chai và phần còn thừa. Không có gì được đổ trở lại sông hay đổ xuống bồn rửa.
 
 :::

@@ -86,13 +86,13 @@ reviewed_by: ""
 :::
 
 ::: answer exr:grv-crucible-lost-mass
-1. Câu nói rằng chén nung không thay đổi. 2. 0,2458 g hoặc 0,2487 g chất rắn; 101,2 mg hoặc 102,4 mg sulfate. 3. Chén nung không, sau khi nung mạnh đúng như về sau nó bị nung cùng với chất rắn.
+1. Câu nói rằng chén nung không thay đổi. 2. 0,2458 g hoặc 0,2487 g chất rắn; 101,2 mg hoặc 102,4 mg sulfate. 3. Chén nung rỗng, sau khi nung mạnh đúng như về sau nó bị nung cùng với chất rắn.
 :::
 
 ::: solution exr:grv-crucible-lost-mass
-1. Chén nung không nặng 21,4060 g trước khi làm và 21,4031 g sau khi làm. Nó nhẹ đi 2,9 mg, và chừng ấy hơn mười lần sai số của cái cân.
+1. Chén nung rỗng nặng 21,4060 g trước khi làm và 21,4031 g sau khi làm. Nó nhẹ đi 2,9 mg, và chừng ấy hơn mười lần sai số của cái cân.
 2. Với khối lượng trước khi làm, chất rắn nặng $21{,}6518 - 21{,}4060 = 0{,}2458$ g, và $0{,}4116 \times 245{,}8 = 101{,}2$ mg là sulfate. Với khối lượng sau khi làm, nó nặng $21{,}6518 - 21{,}4031 = 0{,}2487$ g, và sulfate là 102,4 mg. Hai kết quả khác nhau 1,2 phần trăm.
-3. Không ai biết chén nung mất khối lượng vào lúc nào. Nếu nó mất khi có chất rắn ở trong, lúc nung mạnh, thì con số thứ hai đúng. Nếu nó mất về sau, trong khi được làm sạch, thì con số thứ nhất đúng. Trên trang ấy, cái chén không chỉ mới ra từ tủ sấy. Một chén nung đã qua cùng lần nung mạnh ấy mà không có chất rắn thì sẽ trả lời được: nếu lúc đó nó mất khối lượng thì nhiệt là thứ lấy đi. Vì vậy một nhà hoá học cẩn thận trước hết đưa chén nung *không* đến khối lượng không đổi ở chính nhiệt độ ấy.
+3. Không ai biết chén nung mất khối lượng vào lúc nào. Nếu nó mất khi có chất rắn ở trong, lúc nung mạnh, thì con số thứ hai đúng. Nếu nó mất về sau, trong khi được làm sạch, thì con số thứ nhất đúng. Trên trang ấy, cái chén rỗng chỉ mới ra từ tủ sấy. Một chén nung đã qua cùng lần nung mạnh ấy mà không có chất rắn thì sẽ trả lời được: nếu lúc đó nó mất khối lượng thì nhiệt là thứ lấy đi. Vì vậy một nhà hoá học cẩn thận trước hết đưa chén nung *rỗng* đến khối lượng không đổi ở chính nhiệt độ ấy.
 :::
 
 ::: answer exr:grv-three-steps
@@ -222,7 +222,7 @@ Hãy quay lại @ex:grv-dry-residue. Phần nào của hydrogencarbonate có th�
 1. $120 + 30 + 15 + 480 + 40 + 12 = 697$ mg. Nhãn ghi 455 mg, và chừng ấy ít hơn 242 mg.
 2. Dương: $2 \times 120/40{,}08 + 2 \times 30/24{,}31 + 15/22{,}99 = 5{,}99 + 2{,}47 + 0{,}65 = 9{,}11$ mmol/L. Âm: $480/61{,}02 + 2 \times 40/96{,}06 + 12/35{,}45 = 7{,}87 + 0{,}83 + 0{,}34 = 9{,}04$ mmol/L. Chúng khớp nhau đến một phần trăm, tốt ngang với cách làm tròn của nhãn.
 3. 480 mg hydrogencarbonate thành $480/61{,}02/2 \times 60{,}01 = 236$ mg carbonate. Vậy $697 - 480 + 236 = 453$ mg ở lại. Các con số trên nhãn đi với nhau được.
-4. Ba lần rót là 0,300 L, nên $0{,}300 \times 453 = 136$ mg, tức là 0,136 g. Người ấy được nhiều hơn 0,024 g. Cái vòng có thể giữ nước, trong các tinh thể thạch cao và trong những muối còn ẩm, vì một căn phòng không phải là một tủ sấy ở 180 °C. Bụi có thể đã rơi vào, và cái đĩa không ở bên cạnh sẽ cho biết điều đó. Và hai hay ba bước của một cái cân bỏ túi là 0,02 đến 0,03 g.
+4. Ba lần rót là 0,300 L, nên $0{,}300 \times 453 = 136$ mg, tức là 0,136 g. Người ấy được nhiều hơn 0,024 g. Cái vòng có thể giữ nước, trong các tinh thể thạch cao và trong những muối còn ẩm, vì một căn phòng không phải là một tủ sấy ở 180 °C. Bụi có thể đã rơi vào, và cái đĩa rỗng ở bên cạnh sẽ cho biết điều đó. Và hai hay ba bước của một cái cân bỏ túi là 0,02 đến 0,03 g.
 5. *Bạn thấy gì:* những bọt khí nhỏ trên thành đĩa, và một cái vòng trắng ở chỗ nước đã nằm. *Các hạt vi mô làm gì:* hai ion hydrogencarbonate gặp nhau. Một ion đưa proton của mình cho ion kia, một ion carbonate ở lại, còn carbon dioxide và nước rời đi. Carbonate tìm được một ion calcium và ở lại trong chất rắn. *Phương trình:* $\ce{Ca^2+(aq) + 2 HCO3-(aq) -> CaCO3(s) + CO2(g) + H2O(l)}$.
 :::
 
