@@ -134,7 +134,7 @@ Take the table of Andrews in @fig:fug-andrews-table.
 
 1. Use the volumes at the two corners, 220.3 and 38.5, and compute which share is liquid at each reading between them.
 2. *Where is the border?* Draw it around the carbon dioxide. On the whole flat piece the gauge shows about 48.6 bar, and the molar volume falls from 0.293 to 0.0526 L. How much work crosses the border, and in which direction?
-3. Heat crosses too. The pressure of boiling rises by 1.18 bar for each kelvin near 13 °C. Find the heat with the equation of Clapeyron from Chapter 7, $\mathrm{d}p/\mathrm{d}T = \Delta H/(T\,\Delta V)$. In which direction does it go, and what takes it away in his apparatus?
+3. Heat crosses too. The pressure of boiling rises by 1.18 bar for each kelvin near 13 °C. Find the heat with the equation of Clapeyron, which Chapter 9 derives, $\mathrm{d}p/\mathrm{d}T = \Delta H/(T\,\Delta V)$. In which direction does it go, and what takes it away in his apparatus?
 4. By how much does $U$ of one mole change?
 :::
 
