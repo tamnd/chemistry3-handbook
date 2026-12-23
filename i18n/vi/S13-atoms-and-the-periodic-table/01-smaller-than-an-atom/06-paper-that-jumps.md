@@ -1,7 +1,7 @@
 ---
 title: Giấy biết nhảy
 source: content/S13-atoms-and-the-periodic-table/01-smaller-than-an-atom/06-paper-that-jumps.md
-source_hash: b9d11433
+source_hash: 00e57b3b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Một ví dụ về đồ thị (số liệu mô phỏng: không có người n�
 1. **Những điểm đầu.** Chúng có nằm trên một đường thẳng đi qua điểm 0 không? Nếu có thì cọ gấp đôi cho số giấy gấp đôi, ít nhất là ở đoạn đầu.
 2. **Đoạn cuối.** Đường có nằm ngang dần không? Chúng tôi chờ đợi điều đó, và bạn có thể tìm ra không chỉ một lí do. Phần âm đã có trên quả bóng đẩy phần âm mới đến ra xa. Một phần điện tích còn rò vào không khí. Và có một lí do rất tầm thường: bạn chỉ có 40 mẩu giấy, quả bóng không thể nhấc nhiều hơn.
 3. **Bạn chắc đến mức nào?** Hãy nhìn ba lượt đếm với 10 lần cọ. Chúng cách nhau bao xa? Nếu hai trung bình của 20 và 40 lần cọ khác nhau ít hơn thế, bạn không thể nói rằng chúng khác nhau.
-4. **Dòng nước.** Dòng nước trung hoà, cũng như giấy. Nó cong về phía quả bóng, vì cùng một lí do (@sec:ray-paper-jumps).
+4. **Dòng nước.** Dòng nước cong về phía quả bóng. Ta dễ nói "vì cùng một lí do với giấy", nhưng có một chỗ khác. Mẩu giấy nằm riêng một mình, không có điện tích nào đi vào hay đi ra. Dòng nước thì nối liền với vòi, và điện tích di chuyển được trong nước. Phần âm của quả bóng kéo điện tích dương vào dòng nước và đẩy điện tích âm lùi về phía vòi. Vậy dòng nước có một điện tích dương nhỏ của riêng nó, mà dương và âm thì hút nhau. Các nhà hoá học đã kiểm tra điều này. Họ cho dòng chất lỏng hình thành bên trong một tấm chắn bằng kim loại, nơi không điện tích nào ở bên ngoài tác dụng được lên nó. Sau đó dòng chất lỏng không cong nữa [@ziaeimoayyed2000]. Tập S14, Chương 5, sẽ trở lại chuyện này.
 
 **Bài thực hành không cho thấy điều gì?** Bạn đã đếm giấy. Bạn không đếm electron, và bạn không nhìn thấy electron nào. Bài này hợp với câu chuyện của chương. Nó cũng hợp với một câu chuyện cũ hơn, trong đó điện tích là một chất lỏng biết chảy. Chỉ có cái ống ở @sec:the-same-from-any-metal nói rằng điện tích đến thành từng phần nhỏ bằng nhau và có khối lượng.
 

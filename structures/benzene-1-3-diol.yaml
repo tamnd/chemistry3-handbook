@@ -1,0 +1,16 @@
+id: benzene-1-3-diol
+name: benzene-1,3-diol (resorcinol)
+formula: C6H6O2
+charge: 0
+smiles: "Oc1cccc(O)c1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.732, -0.750]
+    - [0.866, -0.250]
+    - [0.866, 0.750]
+    - [0.000, 1.250]
+    - [-0.866, 0.750]
+    - [-0.866, -0.250]
+    - [-1.732, -0.750]
+    - [0.000, -0.750]
