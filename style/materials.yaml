@@ -428,6 +428,19 @@ epsom-salt:
   buy: {en: "a pharmacy", vi: "nhà thuốc"}
   disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
   note: "It is a medicine too, so nobody tastes it."
+calcium-lactate:
+  name: {en: "calcium lactate", vi: "calcium lactate"}
+  words: {en: ["calcium lactate", "E327"], vi: ["calcium lactate", "E327"]}
+  kit: pharmacy
+  limits:
+    undergraduate: {amount: 5 g, concentration: 5 %}
+  adult: true
+  ghs: [GHS07]
+  source: "CLP Regulation (EC) No 1272/2008, consolidated text of 2026-07-01: Annex VI has no entry for it. Companies report it to the European Chemicals Agency themselves (PubChem 13144 and 165341): most as H319, causes serious eye irritation, a group of 35 reports for the salt with five water as H318, causes serious eye damage, and some as not classified"
+  looked: 2026-12-23
+  buy: {en: "a shop for baking, among the food additives (E327)", vi: "cửa hàng đồ làm bánh, quầy phụ gia thực phẩm (E327)"}
+  disposal: {en: "the sink, with much water", vi: "đổ vào bồn rửa, xả nhiều nước"}
+  note: "Sold as a food additive, but the powder can harm the eyes: glasses and gloves on for everybody. Not calcium chloride, which gets hot in water. Nobody tastes it in a lab, because it stands beside other substances."
 rubbing-alcohol:
   name: {en: "rubbing alcohol", vi: "cồn y tế"}
   words: {en: ["rubbing alcohol", "isopropyl alcohol"], vi: ["cồn y tế", "cồn 70 độ", "cồn 70°"]}

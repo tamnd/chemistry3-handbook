@@ -20,7 +20,7 @@ Some powders have a sixteenth heap, a salt such as sodium sulfate. It keeps the 
 
 ## The law wrote the list {#sec:lau-law-list}
 
-In the European Union a regulation says what stands on the pack [@eudetergents2004, Annex VII]. It does not ask for exact numbers. It asks for ranges, and there are only four of them. The lowest is less than 5 percent. Then come 5 percent or over but less than 15, 15 percent or over but less than 30, and 30 percent and more. They count by mass, for the classes of ingredients that the regulation names. Enzymes, brighteners and perfumes are named even when there is almost nothing of them, and then without a range.
+In the European Union a regulation says what stands on the pack [@eudetergents2004, Annex VII]. It does not ask for exact numbers. It asks for ranges, and there are only four of them. The lowest is less than 5 percent. Then come 5 percent or over but less than 15, 15 percent or over but less than 30, and 30 percent and more. They count by mass, for the classes of ingredients that the regulation names, and a class is named as soon as it has more than 0.2 percent. Enzymes, brighteners and perfumes are named even when there is almost nothing of them, and then without a range.
 
 ::: figure fig:lau-label {fig=e1-08-label-with-ranges width=1}
 The back of an invented box. The short way to write a range is "5 to 15 %". The upper number itself belongs to the next range.
@@ -31,7 +31,7 @@ Other countries have other rules, and your pack may say more or less than this o
 ::: example ex:lau-ranges (How much of the box has a name?)
 Take the six ranges of @fig:lau-label. What part of the powder do they cover, at least and at most?
 
-The lower ends are 15, 5, 5, 0, 0 and 0 percent. Their sum is 25 percent. The upper ends are 30, 15, 15, 5, 5 and 5, and that makes 75 percent. So between a quarter and three quarters of the box has a name with a range. The rest has none.
+The lower ends are 15, 5, 5 and three times 0.2 percent, and the last three are so small that we count them as 0. Their sum is 25 percent. The upper ends are 30, 15, 15, 5, 5 and 5, and that makes 75 percent. So between a quarter and three quarters of the box has a name with a range. The rest has none.
 
 What is the rest? One ingredient is missing from the list, and there can be more of it than of any other: washing soda. The regulation does not ask for it. The same is true of citrate, of the helper of the bleach and of the filling salt. Nobody has hidden them. They are not in the classes that the law lists.
 :::
