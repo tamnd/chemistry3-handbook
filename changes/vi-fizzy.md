@@ -1,1 +1,1 @@
-- Vietnamese: two labs of P2 say "loại sủi bọt" for the tablet that they do not use, so that the list of materials does not read it as a material of the lab.
+- Fixed: two Vietnamese labs of P2 say "loại sủi bọt" for the tablet that they do not use, so that the list of materials does not read it as a material of the lab.
