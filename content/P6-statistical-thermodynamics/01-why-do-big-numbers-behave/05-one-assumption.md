@@ -29,7 +29,7 @@ It is tempting to give a reason: the sample runs through all its ways, one after
 Take 100 atoms, and ask only for the half in which each one is. There are $1.27\times10^{30}$ ways. With ten thousand million looks each second you see $3\times10^{17}$ of them in a year. That is one way in 4 million million. And this was for 100 atoms, not for a gas.
 
 ::: figure fig:thr-not-every-way {fig=p6-01-not-every-way-is-visited width=1}
-A map of ways, drawn as an idea and not to scale. Nearly all of the area belongs to ways that look alike from outside. A gas walks a short path on this map, and the path is typical anyway.
+A map of ways, drawn as an idea and not to scale. Nearly all of the area belongs to ways that look alike from outside. A gas begins with all its atoms in the left half and walks a short path. The path is typical anyway.
 :::
 
 So no real sample ever sees more than a trace of its ways. Why does the count work, then? Because nearly all ways look the same from outside. In @fig:thr-not-every-way the special ways are a few specks in a wide field. A path that begins somewhere and goes anywhere is in the field nearly all the time. You do not have to read each book of a library to know that most of its pages are printed in black.

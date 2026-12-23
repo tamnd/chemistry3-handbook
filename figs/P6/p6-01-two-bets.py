@@ -14,10 +14,10 @@ def f(c):
     win = sum(chance(1000, k) for k in range(450, 551))
     assert round(chance(10, 5), 3) == 0.246 and round(win, 4) == 0.9986 and round(1 / (1 - win), -1) == 720
     for i, (n, top, tick) in enumerate(((10, 0.28, 0.1), (1000, 0.028, 0.01))):
-        f = pl.Frame(c, (0, 100), (0, top), box=(1.1 + 6.7 * i, 1.35, 6.0 + 6.7 * i, 5.1))
+        f = pl.Frame(c, (-6, 106), (0, top), box=(1.1 + 6.7 * i, 1.35, 6.0 + 6.7 * i, 5.1))
         f.axes("", "", xticks=(0, 25, 50, 75, 100), yticks=(0, tick, 2 * tick), over=0.2)
         words(c, 3.55 + 6.7 * i, 6.0, f"{n} coins")
-        words(c, 3.55 + 6.7 * i, 0.35, "share of heads / %")
+        words(c, 3.55 + 6.7 * i, 0.35, "share of heads / \\%")
         for k in range(n + 1):
             h = chance(n, k)
             if h < top / 400:
