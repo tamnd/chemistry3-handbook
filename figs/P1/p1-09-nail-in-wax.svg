@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="123.14pt" viewBox="0 0 378.1 123.14">
 <!-- figure p1-09-nail-in-wax from figs/P1/p1-09-nail-in-wax.py, function nail_in_wax; fig:bon-nail-in-wax -->
-<metadata id="m3-figure">{"name": "p1-09-nail-in-wax", "source": "figs/P1/p1-09-nail-in-wax.py", "function": "nail_in_wax", "labels": ["fig:bon-nail-in-wax"], "sha256": "75f1ddeb724aa13531037e2472906d154ddea24884bfdd697fb7daaee117f726", "kind": "particles", "alt": "Left, a pile of zigzag lines, the molecules of wax, in five rows with small gaps between them. Right, a wedge, the tip of a nail, has gone in from above. The lines beside it have moved apart and tilt down along the wedge. Each line still has all its corners and is in one piece."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-nail-in-wax", "source": "figs/P1/p1-09-nail-in-wax.py", "function": "nail_in_wax", "labels": ["fig:bon-nail-in-wax"], "sha256": "4f199af9a468dae48f81fed436e11e4531b27b130c3eb24c041e496ac5a9aa5b", "kind": "particles", "alt": "Left, a pile of zigzag lines, the molecules of wax, in five rows with small gaps between them. Right, a wedge, the tip of a fingernail, has gone in from above. The lines beside it have moved apart and tilt down along the wedge. Each line still has all its corners and is in one piece."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
