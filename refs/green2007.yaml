@@ -1,0 +1,14 @@
+key: green2007
+type: article
+authors: [Shaun P. Green, Cameron Jones, Andreas Stasch]
+title: "Stable Magnesium(I) Compounds with Mg-Mg Bonds"
+journal: Science
+volume: 318
+number: 5857
+year: 2007
+pages: 1754-1757
+doi: 10.1126/science.1150856
+open: false
+note: Only the abstract was read. Two stable compounds with a bond between two magnesium atoms, each at oxidation number +1 and held by a large organic group.
+uses:
+  I1/02: The solids with magnesium at +1.
