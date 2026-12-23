@@ -29,7 +29,7 @@ Nếu tiết học ngắn, hãy lấy @sec:tst-table và @sec:tst-plant. Lớp n
 ## Các con số lấy từ đâu
 
 - *Kết quả in ra.* Mọi kết quả của chương trình là từ những lần chạy các tệp trong `examples/F5`, với Go 1.26.5 trên Linux. Điều này đúng cho các dấu chéo trong @fig:tst-against, cho 24 lỗi cài vào, cho các đèn đỏ và cho cái bảng trong @exr:tst-above-twenty.
-- *Lần thứ hai.* Bảng của chín bài kiểm thử đã được làm lại một lần nữa bằng một bộ phân tích cú pháp thứ hai, viết theo cách khác và bằng ngôn ngữ khác. Nó có cũng tám lỗi ấy, và nó cho cũng những dấu chéo ấy. Các con số khác trong các mục và trong lời giải cũng đã được tính lại bằng ngôn ngữ đó.
+- *Lần thứ hai.* Bảng của chín bài kiểm thử đã được làm lại một lần nữa bằng một bộ phân tích cú pháp thứ hai, viết theo cách khác và bằng ngôn ngữ khác. Nó cũng mang tám lỗi ấy và cho đúng những dấu chéo ấy. Các con số khác trong các mục và trong lời giải cũng đã được tính lại bằng ngôn ngữ đó.
 - *Khối lượng.* Giá trị ngắn của các nguyên tử khối chuẩn, như ở Chương 1.
 - *Điều Go hứa.* Hằng là chính xác, và một số nguyên lộn vòng mà không báo lỗi: hai điều này ghi trong bản đặc tả của ngôn ngữ [@gospec2026].
 - *Bảng tính.* Các con số trong @mis:tst-i-looked là từ một bài báo mà trong đó Raymond Panko gộp nhiều nghiên cứu lại, của ông và của người khác [@panko2016]. Các nghiên cứu không cùng một loại, và trong một số nghiên cứu có ít ô sai hơn.

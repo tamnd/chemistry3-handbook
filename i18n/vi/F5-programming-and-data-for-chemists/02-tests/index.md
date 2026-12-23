@@ -17,7 +17,7 @@ Bạn cẩn thận, nên bạn kiểm thử từng bản trước khi dùng. B�
 Hãy nghĩ một lát, rồi mới nhìn lại @fig:tst-opening. Nước có hai kí hiệu, mỗi kí hiệu một chữ cái. Nó có một con số với một chữ số. Nó không có dấu ngoặc, cũng không có dấu chấm. Và không có gì trong đó xuất hiện hai lần. Dù trong các bản ấy hỏng chỗ nào, nước cũng không chạm tới. Cả tám bản đều qua.
 
 ::: figure fig:tst-three-views {fig=f5-02-three-views-wrong-mass width=1}
-Đèn xanh có thể che giấu điều gì. Một trong tám bản sao đã tính phần vôi tôi này. Cái lọ và cái cân trông vẫn như bình thường.
+Đèn xanh có thể che giấu điều gì. Một trong tám bản sao đã tính lượng vôi tôi này. Cái lọ và cái cân trông vẫn như bình thường.
 :::
 
 Bây giờ hãy nghĩ đến bản chỉ đếm nguyên tử cuối cùng trước dấu ngoặc. Có người hỏi nó khối lượng của 0,100 mol $\ce{Ca(OH)2}$. Nó nói 5,81 g, và cân chỉ 5,81 g. Trong lọ có 78 đơn vị công thức, trong khi dự tính là 100 (@fig:tst-three-views). Không có thông báo nào. Cân đúng, bột tinh khiết, còn con số thì sai.

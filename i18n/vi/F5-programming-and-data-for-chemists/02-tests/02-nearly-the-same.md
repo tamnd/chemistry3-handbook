@@ -27,7 +27,7 @@ false
 5.551115123125783e-17
 ```
 
-Dòng đầu nói rằng tổng không phải là 0,3. Dòng thứ hai nói lệch bao nhiêu. Chữ `e-17` ở cuối nghĩa là "nhân với $10^{-17}$", vậy tổng lớn hơn $5{,}6 \times 10^{-17}$. Như thế có nhiều không? Nếu 0,3 là quãng đường từ đây lên Mặt Trăng, thì tổng ấy trượt khỏi Mặt Trăng 70 nanomet. Đó là một phần nghìn bề dày của sợi tóc.
+Dòng đầu nói rằng tổng không phải là 0,3. Dòng thứ hai nói lệch bao nhiêu. Chữ `e-17` ở cuối nghĩa là "nhân với $10^{-17}$", vậy tổng thừa ra $5{,}6 \times 10^{-17}$. Như thế có nhiều không? Nếu 0,3 là quãng đường từ đây lên Mặt Trăng, thì tổng ấy trượt khỏi Mặt Trăng 70 nanomet. Đó là một phần nghìn bề dày của sợi tóc.
 :::
 
 Chương trình không cộng sai. Chỗ sai có từ trước đó, khi bạn gõ 0.1. Con người viết số bằng phần mười, phần trăm, phần nghìn. Máy chỉ có một phần hai, một phần tư, một phần tám và cứ thế, và mỗi mảnh thì nó hoặc lấy, hoặc bỏ. Hãy thử ghép một phần mười từ những mảnh ấy (@fig:tst-binary). Một phần mười sáu là 0,0625. Thêm 1/32, bạn có 0,09375. Mảnh tiếp theo vừa chỗ là 1/256. Bạn đến gần hơn, gần hơn nữa, và không bao giờ tới. Trong cách viết của chúng ta, một phần ba cũng gây ra đúng phiền toái ấy: 0,333 và cứ thế, không bao giờ hết.

@@ -25,7 +25,7 @@ reviewed_by: ""
 ::: answer chk:when-nobody-knows-the-answer
 1. Lượng chất tan, C. Đó là $0{,}010\ \mathrm{L} \times 0{,}50\ \mathrm{mol/L} = 0{,}0050$ mol, và trong 50 mL thì thành 0,10 mol/L.
 2. Dấu sai của hiệu pH − $\mathrm{p}K_\mathrm{a}$. Ở giữa, hiệu ấy bằng 0, và ở đó dấu không quan trọng.
-3. Khối lượng của một muối có `·2H2O` trừ khối lượng của cũng muối ấy có `·H2O` phải là 18,015 g/mol. Hoặc: dòng chữ đặt trong ngoặc với số 2 đằng sau phải có khối lượng gấp đôi.
+3. Khối lượng của một muối có `·2H2O` trừ khối lượng của chính muối ấy có `·H2O` phải là 18,015 g/mol. Hoặc: dòng chữ đặt trong ngoặc với số 2 đằng sau phải có khối lượng gấp đôi.
 4. Chúng có gì đó chung: cùng một bảng, cùng một công thức từ cùng một cuốn sách, hoặc một đoạn của cùng một chương trình. Bài kiểm thử chỉ thấy những gì hai bên làm khác nhau.
 :::
 

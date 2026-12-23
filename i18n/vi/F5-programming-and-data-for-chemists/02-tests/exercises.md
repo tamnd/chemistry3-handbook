@@ -69,7 +69,7 @@ Một phòng thí nghiệm có danh sách 200 mẫu. Ở dòng 87, ai đó đã 
 ::: exercise exr:tst-two-orders {level=2 kind=derivation}
 Trong @fig:tst-order, cùng một tổng cho kết quả khác nhau theo hai thứ tự. Đây là một cái máy nhỏ, và nhờ nó bạn thấy được vì sao. Nó giữ ba chữ số và làm tròn sau mỗi phép cộng.
 
-(a) Trên máy này, hãy cộng 100 + 0,4 + 0,4 + 0,4 từ trái sang phải. Rồi cộng cũng những số ấy từ phải sang trái. Tổng thật là bao nhiêu, và thứ tự nào tốt hơn?
+(a) Trên máy này, hãy cộng 100 + 0,4 + 0,4 + 0,4 từ trái sang phải. Rồi cộng chính những số ấy từ phải sang trái. Tổng thật là bao nhiêu, và thứ tự nào tốt hơn?
 
 (b) Mỗi phép cộng làm tổng thay đổi nhiều nhất một tỉ lệ $u$ của giá trị mà tổng đang có. Mọi số đều dương. Hãy chứng tỏ rằng sau $n$ phép cộng, tổng $S$ sai nhiều nhất khoảng $n \times u \times S$.
 

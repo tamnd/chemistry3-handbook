@@ -84,4 +84,4 @@ Trên giấy có một mẹo. Một công thức dài có thể làm lộ nhiề
 
 Ở đây bạn vừa làm một việc hiếm có. Bạn biết rằng *có* tám lỗi. Với chương trình của chính mình, bạn không biết điều đó. Bạn thấy đèn xanh, bạn vui, và không ai bảo bạn đi tiếp.
 
-Vậy hãy mang theo con số cuối cùng: bạn đã viết bao nhiêu bài kiểm thử trước khi có đèn đỏ đầu tiên? Chừng ấy bài là khoảng thời gian mà một chương trình sai trông vẫn đúng trong mắt bạn.
+Vậy hãy mang theo con số cuối cùng: bạn đã viết bao nhiêu bài kiểm thử trước khi có đèn đỏ đầu tiên? Trong chừng ấy bài, một chương trình sai vẫn trông đúng trong mắt bạn.

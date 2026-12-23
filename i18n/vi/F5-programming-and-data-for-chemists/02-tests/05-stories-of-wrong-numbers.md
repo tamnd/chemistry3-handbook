@@ -10,7 +10,7 @@ Cả hai câu chuyện đều có thật, và cả hai do chính những ngườ
 
 ## Vẫn các tệp ấy, một máy tính khác {#sec:tst-files}
 
-Một phân tử hữu cơ có thể uốn thành nhiều hình dạng. Muốn tính phổ NMR của nó, bạn tính các tín hiệu cho từng hình dạng. Rồi bạn lấy trung bình, trong đó hình dạng hay gặp nặng hơn hình dạng hiếm. Mỗi hình dạng có hai tệp: một tệp nói hình dạng ấy nặng bao nhiêu, tệp kia chứa các tín hiệu của nó. Một chương trình nhỏ ghép hai danh sách với nhau. Những chương trình như thế được công bố cùng một bản hướng dẫn vào năm 2014, và nhiều nhóm đã dùng.
+Một phân tử hữu cơ có thể uốn thành nhiều hình dạng. Muốn tính phổ NMR của nó, bạn tính các tín hiệu cho từng hình dạng. Rồi bạn lấy trung bình, trong đó hình dạng hay gặp được tính nhiều hơn hình dạng hiếm. Mỗi hình dạng có hai tệp: một tệp nói hình dạng ấy góp bao nhiêu phần, tệp kia chứa các tín hiệu của nó. Một chương trình nhỏ ghép hai danh sách với nhau. Những chương trình như thế được công bố cùng một bản hướng dẫn vào năm 2014, và nhiều nhóm đã dùng.
 
 Sau đó một nhóm dùng chúng cho một chất lấy từ vi khuẩn lam. Các thành viên muốn ra lại đúng những con số ấy một lần nữa. Vẫn các tệp ấy đi qua vẫn các chương trình ấy trên những máy tính khác nhau, và kết quả không giống nhau. Với một nguyên tử carbon, câu trả lời là 172,4 trên máy chạy Linux và 173,2 trên máy chạy Windows. Với một nguyên tử khác, đó là 36,0 trên máy thứ nhất và 39,3 trên một máy Mac mới. Nhóm tìm nguyên nhân, tìm ra, và kể lại trong bài báo năm 2019 [@bhandari2019].
 
@@ -30,7 +30,7 @@ Một trường hợp bịa ra với sáu hình dạng. Hai danh sách có thứ
 
 Hãy làm @fig:tst-files bằng bút chì. Ghép theo tên, giá trị trung bình là $0{,}40 \times 171 + 0{,}25 \times 176 + 0{,}15 \times 173 + 0{,}10 \times 169 + 0{,}06 \times 178 + 0{,}04 \times 174 = 172{,}89$. Ghép theo vị trí, các tỉ lệ gặp những độ dịch chuyển khác, và bạn được 172,23. Cả hai con số trông đều như tín hiệu của một nguyên tử carbon. Trong cả hai trường hợp, các tỉ lệ cộng lại bằng 1,00. Không có gì in màu đỏ.
 
-Cái gì đã có thể giúp? Chính các tác giả đưa ra câu trả lời. Một dòng mới sắp xếp các tệp, và một phép kiểm tra mới hỏi hai tệp có thuộc về nhau không. Đến lúc đó, bản hướng dẫn năm 2014 đã được trích dẫn hơn 130 lần, và từ bên ngoài không ai biết được bao nhiêu kết quả trong số ấy bị ảnh hưởng. Trong trường hợp của chính nhóm này, kết luận về chất ấy vẫn như nhau trên mọi máy. Những người đã viết các chương trình cảm ơn họ và đồng ý với chỗ sửa. Chuyện nên diễn ra như thế.
+Cái gì đáng lẽ đã giúp được? Chính các tác giả đưa ra câu trả lời. Một dòng mới sắp xếp các tệp, và một phép kiểm tra mới hỏi hai tệp có thuộc về nhau không. Đến lúc đó, bản hướng dẫn năm 2014 đã được trích dẫn hơn 130 lần, và từ bên ngoài không ai biết được bao nhiêu kết quả trong số ấy bị ảnh hưởng. Trong trường hợp của chính nhóm này, kết luận về chất ấy vẫn như nhau trên mọi máy. Những người đã viết các chương trình cảm ơn họ và đồng ý với chỗ sửa. Chuyện nên diễn ra như thế.
 
 ## Cái dấu đổi chiều {#sec:tst-sign}
 
@@ -46,7 +46,7 @@ Cấu trúc ấy được công bố năm 2004. Ba năm sau, chính các tác gi
 
 Hãy nhìn những gì *không* giúp được. Chương trình chạy. Các con số có độ lớn hợp lí. Suốt ba năm, bài báo nằm đó như mọi bài khác. Và một bài kiểm thử về cái tổng phải giữ nguyên thì cũng sẽ có đèn xanh: khi hai cột đổi chỗ, tổng của chúng vẫn như cũ.
 
-Cái đã có thể giúp là câu hỏi thứ ba trong @fig:tst-four: ở đâu tôi biết đáp án? Lấy một protein mà từ lâu người ta đã biết nó xoắn chiều nào, cho dữ liệu của nó đi qua chương trình nhỏ ấy, rồi nhìn xem vòng xoắn cuộn về phía nào. Việc đó mất vài giờ, còn cấu trúc sai đã đứng đó ba năm.
+Điều đáng lẽ đã giúp được là câu hỏi thứ ba trong @fig:tst-four: ở đâu tôi biết đáp án? Lấy một protein mà từ lâu người ta đã biết nó xoắn chiều nào, cho dữ liệu của nó đi qua chương trình nhỏ ấy, rồi nhìn xem vòng xoắn cuộn về phía nào. Việc đó mất vài giờ, còn cấu trúc sai đã đứng đó ba năm.
 
 ::: figure fig:tst-where {fig=f5-02-where-a-test-would-stand width=1}
 Cả hai câu chuyện vẽ thành chuỗi, với chỗ mà một bài kiểm thử đáng lẽ đã đứng: ngay sau bước do người trong nhà tự viết.

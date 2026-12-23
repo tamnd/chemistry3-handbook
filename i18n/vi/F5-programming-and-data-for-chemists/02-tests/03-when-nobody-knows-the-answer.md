@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một bài kiểm thử cần một đáp án đã biết từ nơi khác. Với khối lượng của đường, bạn có thể dùng bút chì. Nhưng bạn viết chương trình chính là vì chưa ai biết đáp án. Khi ấy bạn so với cái gì?
 
-Không bao giờ bạn không biết gì. Bạn không biết con số, nhưng bạn biết nhiều điều *về* con số ấy. Bạn biết cái gì không được thay đổi, kết quả phải đi về đâu, và cái gì phải tăng gấp đôi khi một thứ khác tăng gấp đôi. Mỗi điều ấy là một bài kiểm thử.
+Không bao giờ bạn hoàn toàn không biết gì. Bạn không biết con số, nhưng bạn biết nhiều điều *về* con số ấy. Bạn biết cái gì không được thay đổi, kết quả phải đi về đâu, và cái gì phải tăng gấp đôi khi một thứ khác tăng gấp đôi. Mỗi điều ấy là một bài kiểm thử.
 
 ## Bốn câu hỏi {#sec:tst-four-questions}
 
