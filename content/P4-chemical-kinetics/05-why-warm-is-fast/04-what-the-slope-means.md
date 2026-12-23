@@ -68,7 +68,7 @@ Both means against the temperature. They rise together, so their distance stays 
 :::
 
 ::: figure fig:war-move-the-crowd {fig=p4-05-move-the-crowd width=1 interactive=move-the-crowd}
-Warm the gas. The two curves get broader, and both means move to the right. Look at the distance between them, and at the share that is ready.
+Warm the gas. The curve gets broader, and both means move to the right. Look at the distance between them, and at the share that is ready.
 :::
 
 ## When the meetings count too {#sec:war-root-of-t}
@@ -82,7 +82,7 @@ $\ln k = \ln B + \tfrac12 \ln T - E_0/(RT)$. By @eq:war-measured-slope,
 $$ E_\mathrm{a} = RT^2\left(\frac{1}{2T} + \frac{E_0}{RT^2}\right) = E_0 + \tfrac12 RT. $$ {#eq:war-root-of-t}
 At 25 °C $\tfrac12RT$ is 1.2 kJ/mol, and in the middle of the range of 1921 it is 1.3.
 
-*The five points.* Fit both forms. The plain line gives $E_\mathrm{a}$ = 103.6. With the root in front, the same points give $E_0$ = 102.3 kJ/mol. The two curves differ nowhere between 25 and 65 °C by more than 0.05 percent, and the points scatter by 4 percent.
+*The five points.* Fit both forms. The plain line gives $E_\mathrm{a}$ = 103.6. With the root in front, the same points give $E_0$ = 102.3 kJ/mol. The two curves differ nowhere between 25 and 65 °C by more than about 0.05 percent, and the points scatter by 4 percent.
 :::
 
 ::: figure fig:war-root {fig=p4-05-root-of-t width=0.85}

@@ -79,7 +79,7 @@ Be careful with this picture in one respect. It says that the enzyme comes back 
 
 What about the milk? Milk turns sour because bacteria grow in it, and a cell has thousands of steps, each with its slope. In 1982 David Ratkowsky and others took data for many bacteria and found that the law of Arrhenius does not describe their growth well. The points of $\ln(\text{rate})$ against $1/T$ make a curve. Another rule fits over a wide range: the *square root* of the rate is a straight line against the temperature itself,
 $$ \sqrt{r} = b\,(T - T_0), $$ {#eq:war-root-growth}
-where $T_0$ is a number for each kind of bacterium [@ratkowsky1982]. (We read the summary of the paper.)
+where $T_0$ is a number for each species of bacterium [@ratkowsky1982]. (We read the summary of the paper.)
 
 Take $T_0 = -5$ °C, a number that we make up. Then from 5 to 25 °C the growth gets $(30/10)^2 = 9$ times as fast. By @eq:war-measured-slope this law has the slope $2RT^2/(T - T_0)$. That is 129 kJ/mol at 5 °C and 49 at 25 °C. So here is the surprise. The question "what is the barrier of milk?" has no answer. There is no single step behind it, and no single slope. A refrigerator does its best work because the line of life is steepest in the cold.
 
@@ -154,4 +154,4 @@ The middle column says "one cause that fits". A bend tells you that more than on
 For the check question 4. Warm is at the left in each graph.
 :::
 
-Enough paper. The next page wants a cup, a thermometer and a tablet.
+Enough paper. The next page needs a cup, a thermometer and a tablet.

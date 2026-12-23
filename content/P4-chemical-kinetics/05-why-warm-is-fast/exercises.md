@@ -33,7 +33,7 @@ For @exr:war-shelf-life. One measured time at 40 °C, and three slopes that carr
 :::
 
 ::: exercise exr:war-warder {level=2 kind=data}
-Warder measured how an ester reacts with lye. These are six of the twelve constants that Arrhenius printed from him [@arrhenius1889, page 228], in Warder's unit.
+Warder measured how an ester reacts with lye. These are six of the fifteen constants that Arrhenius printed from him [@arrhenius1889, page 228], in Warder's unit.
 
 | Temperature, °C | 11.0 | 19.3 | 23.6 | 30.4 | 34.0 | 37.7 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ For which of the three can the slope be smaller than zero, although every *step*
 :::
 
 ::: exercise exr:war-forty-and-ninety {level=2 kind=computation views=true}
-A substance falls apart in two ways, with 40 and with 90 kJ/mol. They are equally fast at 320 K. The second way makes a brown by-product. Compute the share of the brown way and the measured slope at 300, 320 and 340 K. Draw both ways and their sum as a sketch of $\ln k$ against $1/T$. Then say in words what a factory should do that wants a white product, and what it pays for that.
+A substance falls apart in two ways, with 40 and with 90 kJ/mol. They are equally fast at 320 K. The second way makes a brown by-product. Compute the share of the brown way and the measured slope at 300, 320 and 340 K. Draw both ways and their sum as a sketch of $\ln k$ against $1/T$. Then say in words what a factory should do that needs a white product, and what it pays for that.
 :::
 
 ::: exercise exr:war-falls-when-warm {level=2 kind=data}
@@ -61,7 +61,7 @@ Read the constant of $\ce{2NO + O2}$ at 270 and at 600 K from @fig:war-below-zer
 :::
 
 ::: exercise exr:war-one-digit {level=2 kind=estimation}
-A reaction of order one has $k = \qty{1.0e-3}{s^{-1}}$ at 300 K and a slope of $85 \pm 2$ kJ/mol. Estimate $A$. How many digits may you give? A colleague wants to compute $k$ near 300 K from your $E_\mathrm{a}$ and $A$ to 5 percent. How many digits must you *print* so that this works? Why is there no contradiction?
+A reaction of order one has $k = \qty{1.0e-3}{s^{-1}}$ at 300 K and a slope of $85 \pm 2$ kJ/mol. Estimate $A$. How many digits may you give? A colleague will compute $k$ near 300 K from your $E_\mathrm{a}$ and $A$ to 5 percent. How many digits must you *print* so that this works? Why is there no contradiction?
 :::
 
 ::: exercise exr:war-cook-book {level=2 kind=context}

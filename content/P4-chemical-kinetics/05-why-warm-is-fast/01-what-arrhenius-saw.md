@@ -32,7 +32,7 @@ So the common sentence "warm molecules move faster, therefore they react faster"
 
 ## A small part that is ready {#sec:war-active}
 
-What can grow by 15 percent per degree? Arrhenius knew one thing that does: a chemical equilibrium that takes up heat. Its constant $K$ can grow this fast, by the equation of van 't Hoff (@der:far-van-t-hoff in P2). So he made a guess. Not the cane sugar reacts, but something that forms from it, a hypothetical "active cane sugar". It stands in balance with the ordinary sugar, there is always very little of it, and it takes up heat when it forms. Warm the water, and there is more of it. The acid only ever meets the few that are ready.
+What can grow by 15 percent per degree? Arrhenius knew one thing that does: a chemical equilibrium that takes up heat. Its constant $K$ can grow this fast, by the equation of van 't Hoff (@der:far-van-t-hoff in P2). So he made a guess. Not the cane sugar reacts, but something that forms from it, a hypothetical "active cane sugar". It stands in balance with the ordinary sugar, there is always only a trace of it, and it takes up heat when it forms. Warm the water, and there is more of it. The acid only ever meets the few that are ready.
 
 ::: figure fig:war-active-molecules {fig=p4-05-active-molecules width=1}
 The idea of 1889. Most of the sugar is not ready. A few molecules are, and they are in balance with the rest. When it gets warmer the crowd looks the same, but the ready ones are several times as many. The numbers of dots are far too large for a real solution.
@@ -47,7 +47,7 @@ $$ k = A\,\mathrm{e}^{-E_\mathrm{a}/(RT)}, \qquad\text{or}\qquad \ln k = \ln A -
 with two numbers $A$ and $E_\mathrm{a}$ that do not change with the temperature.
 :::
 
-This is @law:fas-arrhenius again, with a condition in front. Most of this chapter is about that condition. Section 5.3 asks what five points can tell about the two numbers. Section 5.4 asks what $E_\mathrm{a}$ is the energy *of*. Section 5.5 looks at cases in which more than one step decides.
+This is @law:fas-arrhenius again, with a condition in front. Most of this chapter is about that condition. @sec:slope-and-factor-are-tied asks what five points can tell about the two numbers. @sec:what-the-slope-means asks what $E_\mathrm{a}$ is the energy *of*. @sec:lines-that-bend looks at cases in which more than one step decides.
 
 Today we say it with energies. Molecules hand energy to each other all the time, and at each moment a few have a lot of it. The share with at least the energy $E$ is $\mathrm{e}^{-E/(RT)}$ in the simplest model (@der:fas-fraction-above). Compare the two effects of ten degrees, from 25 to 35 °C, for a barrier of 52.9 kJ/mol:
 

@@ -10,9 +10,9 @@ The same two sticks, a few minutes later and the next evening. The warm one was 
 
 After five minutes the warm stick is so bright that you could read by it. The cold one gives only a tired gleam. The next evening the warm one is dark, and the cold one still shines.
 
-There is no lamp in a glow stick. When it bends, a thin glass vial inside breaks, and two liquids run together. A dye takes the energy of their reaction and gives it out as light [@poisoncontrolglow2026]. So the brightness follows a *rate*, and here you see two rates side by side. The warm stick did not make more light than the cold one. It spent its light faster. (Nobody opens, cuts or heats a glow stick. Section "Notes" says what helps if one leaks.)
+There is no lamp in a glow stick. When it bends, a thin glass vial inside breaks, and two liquids run together. A dye takes the energy of their reaction and gives it out as light [@poisoncontrolglow2026]. So the brightness follows a *rate*, and here you see two rates side by side. The warm stick did not make more light than the cold one. It spent its light faster. (Nobody opens, cuts or heats a glow stick. @sec:war-glow-leak says what helps if one leaks.)
 
-How much faster is warm? You already have a tool for this. In P2 you drew $\ln k$ against $1/T$ for the constants of 1921, you got a straight line, and its slope gave you 53 kJ/mol for one reaction and 103 for another (@sec:the-line-of-arrhenius). That was the first look. In this chapter you ask the line harder questions. Why is a warm reaction so *much* faster, when its molecules are hardly faster at all? How sure can you be of a slope from five points? What does the slope really measure? And what is going on when the line bends?
+How much faster is warm? You already have a tool for this. In P2 you drew $\ln k$ against $1/T$ for the constants of 1921, you got a straight line, and its slope gave you 53 kJ/mol for one reaction and 103 for another (@sec:the-line-of-arrhenius). That was the first look. In this chapter you ask the line harder questions. Why is a warm reaction so *much* faster, when its molecules are hardly faster at all? How sure can you be of a slope from five points? What does the slope measure? And what is going on when the line bends?
 
 ::: figure fig:war-three-views {fig=p4-05-three-views-warm width=1}
 Warm and cold in three views. What you see is a bright and a dull stick. Among the molecules, only a few have much energy, and there are more of them when it is warm. In the formula the same thing is a small difference in $1/T$, multiplied by a large number.
@@ -38,4 +38,4 @@ The answers are these. In question 1 it is closer to 60. With @eq:fas-arrhenius-
 
 ## Predict
 
-Milk stands in the kitchen at 25 °C and other milk stands in the refrigerator at 5 °C. About how many times faster does the first one turn sour: two times, four times, or ten times? Write down one of the three. Then write down which *number* you would need to say it better. Section 5.2 has a first answer, and Section 5.5 has a surprise.
+Milk stands in the kitchen at 25 °C and other milk stands in the refrigerator at 5 °C. About how many times faster does the first one turn sour: two times, four times, or ten times? Write down one of the three. Then write down which *number* you would need to say it better. @sec:ten-degrees has a first answer, and @sec:lines-that-bend has a surprise.
