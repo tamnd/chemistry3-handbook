@@ -26,7 +26,7 @@ The numbers behind Chapter 7 of volume I1, "Boron and Aluminium": what a bridge 
 
 ## The computed molecules
 
-`compute.py` made the two computed tables with the free program PySCF 2.15.1: B3LYP with density fitting, places with the basis def2-SVPD, energies there with def2-TZVPD. The atoms stand still in these numbers, so the energies are no heats of reaction. The program keeps the symmetry of each molecule and does not test if another shape would be lower.
+`fetch.py --compute` makes the two computed tables with the free program PySCF 2.15.1: B3LYP with density fitting, places with the basis def2-SVPD, energies there with def2-TZVPD. The atoms stand still in these numbers, so the energies are no heats of reaction. The program keeps the symmetry of each molecule and does not test if another shape would be lower.
 
 ## Uncertainty
 
