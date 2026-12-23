@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure o1-07-factor-ten-rule from figs/O1/o1-07-factor-ten-rule.py, function stairs; fig:hil-factor-ten-rule -->
-<metadata id="m3-figure">{"name": "o1-07-factor-ten-rule", "source": "figs/O1/o1-07-factor-ten-rule.py", "function": "stairs", "labels": ["fig:hil-factor-ten-rule"], "sha256": "72e8bec8ef43ae87ffce3991f73fd4a47652e3c1ed38e13f571dc8ddba19b970", "kind": "drawing", "alt": "Four stairs. On the ground stand a thousand dots. On the first stair, 5.7 kilojoule per mole up, a hundred are left, on the second, 11.4 up, ten, and on the third, 17.1 up, one."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-factor-ten-rule", "source": "figs/O1/o1-07-factor-ten-rule.py", "function": "stairs", "labels": ["fig:hil-factor-ten-rule"], "sha256": "39d9f5f8925e1c35d6aadfedbc08d4688d770c370773365ef4a60b1d785c474f", "kind": "drawing", "alt": "Four stairs. On the ground stand a thousand dots. On the first stair, 5.7 kilojoule per mole up, a hundred are left, on the second, 11.4 up, ten, and on the third, 17.1 up, one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

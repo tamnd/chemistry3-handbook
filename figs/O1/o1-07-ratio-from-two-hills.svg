@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure o1-07-ratio-from-two-hills from figs/O1/o1-07-ratio-from-two-hills.py, function hills; fig:hil-ratio-from-two-hills -->
-<metadata id="m3-figure">{"name": "o1-07-ratio-from-two-hills", "source": "figs/O1/o1-07-ratio-from-two-hills.py", "function": "hills", "labels": ["fig:hil-ratio-from-two-hills"], "sha256": "5bd1fbccece991e72390776752d7827b16ad08b2fcabbf8a7b2be68983bbe81a", "kind": "energy-profile", "alt": "A valley A in the middle with a pass on each side. The pass to the left is 5.7 kilojoule per mole lower, and a broad stream goes over it to B. Over the higher pass to the right goes a thin stream to C. The numbers are ten and one."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-ratio-from-two-hills", "source": "figs/O1/o1-07-ratio-from-two-hills.py", "function": "hills", "labels": ["fig:hil-ratio-from-two-hills"], "sha256": "4ae1078bffb13103209035ccef53f6210929815aebd79ae7c876c5ec9835d942", "kind": "energy-profile", "alt": "A valley A in the middle with a pass on each side. The pass to the left is 5.7 kilojoule per mole lower, and a broad stream goes over it to B. Over the higher pass to the right goes a thin stream to C. The numbers are ten and one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

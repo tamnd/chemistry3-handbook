@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="140.47pt" viewBox="0 0 292.75 140.47">
 <!-- figure o1-07-check-ratio from figs/O1/o1-07-check-ratio.py, function pairs; fig:hil-check-ratio -->
-<metadata id="m3-figure">{"name": "o1-07-check-ratio", "source": "figs/O1/o1-07-check-ratio.py", "function": "pairs", "labels": ["fig:hil-check-ratio"], "sha256": "45d808900031c46506847f6058a831fc6c6bc7f312034f2d0c3bcce005d7e448", "kind": "graph", "alt": "Three pairs of bars a, b and c, the lower way and the higher way. The shares are 77 and 23 percent in a, 86 and 14 in b, 72 and 28 in c."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-check-ratio", "source": "figs/O1/o1-07-check-ratio.py", "function": "pairs", "labels": ["fig:hil-check-ratio"], "sha256": "4725477e7984468dae275839b80d66f078a633ea1d03ff5808d82bb8cef4e19d", "kind": "graph", "alt": "Three pairs of bars a, b and c, the lower way and the higher way. The shares are 77 and 23 percent in a, 86 and 14 in b, 72 and 28 in c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

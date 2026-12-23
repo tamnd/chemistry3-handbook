@@ -86,10 +86,10 @@ The benzyl cation has a ring of benzene at the charged carbon atom, and three pl
 
 ## Radicals and anions {#sec:hil-radicals-and-anions}
 
-A radical has seven electrons at its carbon atom, one too few. A cation has two too few. So the same neighbours should help a radical too, and less. The first column of @ex:hil-cation-cost shows it. The C−H bond gets weaker from methane (439) over primary (423) and secondary (413) to tertiary (404 kJ/mol): together 35, where the cations differ by 338. A double bond or a benzene ring next door does more for a radical, 67 and 63. The left part of @fig:hil-radical-and-anion-ladders has both ladders on the same scale as the cations.
+A radical has seven electrons at its carbon atom, one too few. A cation has two too few. So the same neighbours should help a radical too, and less. The first column of @ex:hil-cation-cost shows it. The C−H bond gets weaker from methane (439) over primary (423) and secondary (413) to tertiary (404 kJ/mol): together 35, where the cations differ by 338. A double bond or a benzene ring next door does more for a radical, 67 and 63. The left part of @fig:hil-radical-and-anion-ladders has the ladder of the radicals beside that of the cations.
 
 ::: figure fig:hil-radical-and-anion-ladders {fig=o1-07-radical-and-anion-ladders width=1}
-Left: radicals, by the energy to break the C−H bond. Right: carbanions, by the acid strength of their C−H bond in water; the values for ethene and methane are estimates. Data: [@blanksby2003] and [@openstax2024].
+Left: what a neighbour saves, for radicals (by the energy to break the C−H bond) and for cations, on one scale. Right: carbanions, by the acid strength of their C−H bond in water; the values for ethene and methane are estimates. Data: [@blanksby2003] and [@openstax2024].
 :::
 
 ::: definition def:hil-carbanion (Carbanion)

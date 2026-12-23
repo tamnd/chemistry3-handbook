@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.8pt" height="168.42pt" viewBox="0 0 365.8 168.42">
 <!-- figure o1-07-two-sticks from figs/O1/o1-07-two-sticks.py, function sticks; fig:hil-two-sticks -->
-<metadata id="m3-figure">{"name": "o1-07-two-sticks", "source": "figs/O1/o1-07-two-sticks.py", "function": "sticks", "labels": ["fig:hil-two-sticks"], "sha256": "5ac3ad18662d6d0b5108059224b7669653733cfe012ee39366ccf0acf0d0591c", "kind": "graph", "alt": "Two curves of brightness against time over 24 hours. The warm stick starts eight times as bright and is dark after about six hours. The cold stick starts dim and still glows after a night. The two shaded areas are equal."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-two-sticks", "source": "figs/O1/o1-07-two-sticks.py", "function": "sticks", "labels": ["fig:hil-two-sticks"], "sha256": "e65a12ffe220b5cc93a0001182b5fbac10624933855ee5e4d259da0ce881e098", "kind": "graph", "alt": "Two curves of brightness against time over 24 hours. The warm stick starts eight times as bright and is dark after about six hours. The cold stick starts dim and still glows after a night. The two shaded areas are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

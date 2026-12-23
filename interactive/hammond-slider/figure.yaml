@@ -1,0 +1,46 @@
+# O1, chapter 7. The model of two parabolas, 4 E0 x^2 and 4 E0 (1 - x)^2 + D: the place of the pass is 1/2 + D/(8 E0) and its height
+# 4 E0 times the square of the place. The still picture is figs/O1/o1-07-early-and-late.py.
+inputs:
+  - key: d
+    label: {en: "Height of the end above the start", vi: "Độ cao của điểm cuối so với điểm đầu"}
+    unit: "kJ/mol"
+    min: -110
+    max: 110
+    step: 1
+    start: 7
+  - key: e
+    label: {en: "Height of the pass of a level step, <var>E</var><sub>0</sub>", vi: "Độ cao của đèo khi hai đầu bằng nhau, <var>E</var><sub>0</sub>"}
+    unit: "kJ/mol"
+    min: 30
+    max: 80
+    step: 5
+    start: 30
+readout:
+  - key: place
+    label: {en: "Place of the pass, from 0 at the start to 1 at the end", vi: "Vị trí của đèo, từ 0 ở điểm đầu đến 1 ở điểm cuối"}
+    digits: 2
+  - key: high
+    label: {en: "Height of the pass above the start", vi: "Độ cao của đèo so với điểm đầu"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  early:
+    en: "An early pass: the old bond has hardly opened, and the molecule on the pass looks like the start."
+    vi: "Đèo đến sớm: liên kết cũ hầu như chưa giãn, và phân tử trên đèo giống điểm đầu."
+  middle:
+    en: "A pass in the middle: the hydrogen atom is about half way."
+    vi: "Đèo ở giữa: nguyên tử hiđro đi được khoảng nửa đường."
+  late:
+    en: "A late pass: the old bond is nearly broken, and the molecule on the pass looks like the end."
+    vi: "Đèo đến muộn: liên kết cũ gần như đã đứt, và phân tử trên đèo giống điểm cuối."
+# By hand: 0.5 + 7/240 = 0.52917 and 120 * 0.52917^2 = 33.602; 0.5 + 73/240 = 0.80417 and 120 * 0.80417^2 = 77.602;
+# 0.5 - 73/240 = 0.19583 and 120 * 0.19583^2 = 4.602; 0.5 - 20/640 = 0.46875 and 320 * 0.46875^2 = 70.3125.
+checks:
+  - in: {d: 7, e: 30}
+    out: {place: 0.529166666667, high: 33.6020833333, say: middle}
+  - in: {d: 73, e: 30}
+    out: {place: 0.804166666667, high: 77.6020833333, say: late}
+  - in: {d: -73, e: 30}
+    out: {place: 0.195833333333, high: 4.60208333333, say: early}
+  - in: {d: -20, e: 80}
+    out: {place: 0.46875, high: 70.3125, say: middle}

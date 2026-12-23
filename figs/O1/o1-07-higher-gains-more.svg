@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="153.99pt" viewBox="0 0 292.75 153.99">
 <!-- figure o1-07-higher-gains-more from figs/O1/o1-07-higher-gains-more.py, function bars; fig:hil-higher-gains-more -->
-<metadata id="m3-figure">{"name": "o1-07-higher-gains-more", "source": "figs/O1/o1-07-higher-gains-more.py", "function": "bars", "labels": ["fig:hil-higher-gains-more"], "sha256": "79ed665dcb9b39d0cce3ffe830f02a5870ab5e78d2fe750d2daaa0dd96ffe595", "kind": "graph", "alt": "Four pairs of bars, the rate at 25 degrees as one and the rate at 35 degrees beside it. For activation energies of 25, 50, 75 and 100 kilojoule per mole the second bar is 1.4, 1.9, 2.7 and 3.7 times as high."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-higher-gains-more", "source": "figs/O1/o1-07-higher-gains-more.py", "function": "bars", "labels": ["fig:hil-higher-gains-more"], "sha256": "a2ad0d8a94b936fdc1c4ee45dfcc6fe32e431dbbaf9da5e2265f98b498f0f5f9", "kind": "graph", "alt": "Four pairs of bars, the rate at 25 degrees as one and the rate at 35 degrees beside it. For activation energies of 25, 50, 75 and 100 kilojoule per mole the second bar is 1.4, 1.9, 2.7 and 3.7 times as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

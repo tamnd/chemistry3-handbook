@@ -17,7 +17,7 @@ In one step, the pass resembles the valley that is nearer to it in energy. This 
 @fig:hil-early-and-late has one step twice, with two partners.
 
 ::: figure fig:hil-early-and-late {fig=o1-07-early-and-late width=1 interactive=hammond-slider}
-An early pass and a late one. A chlorine atom or a bromine atom takes a hydrogen atom from methane. The ends lie 7 and 73 kJ/mol above the start (from the bond energies); the hills are drawn from the model below, not measured.
+A pass in the middle and a late one. A chlorine atom or a bromine atom takes a hydrogen atom from methane. The ends lie 7 and 73 kJ/mol above the start (from the bond energies). The hills are drawn from the model below with $E_0 = \qty{30}{kJ/mol}$, a chosen number.
 :::
 
 The chlorine atom makes the strong H−Cl bond, 432 kJ/mol, nearly as strong as the C−H bond of methane with 439. The step is almost level. The bromine atom makes a weaker bond, 366, and has to climb 73 kJ/mol. Its pass lies near the end: the C−H bond is nearly broken there, and the carbon atom is almost a free radical. In the moving picture you lower and raise the end yourself and watch how far the bond has opened at the top.
@@ -74,7 +74,7 @@ The order is right, and the size is not. Three reasons are easy to see. In the p
 A rule that never fails is either a law or not looked at closely. @fig:hil-where-the-guess-is-weak has two cases in which the order of the valleys and the order of the hills part.
 
 ::: figure fig:hil-where-the-guess-is-weak {fig=o1-07-where-the-guess-is-weak width=1}
-Two families where the valleys do not foretell the hills. Data: [@dostrovsky1946] and [@kresge1974].
+Two families where the valleys do not foretell the hills. The numbers 1 to 3 at the right go from the weakest to the strongest acid. Data: [@dostrovsky1946] and [@kresge1974].
 :::
 
 *A crowd that is only on the pass.* Bromoethane and 1-bromo-2,2-dimethylpropane both have a primary carbon atom, and with ethoxide both give an ether. The rates differ 236,000 times (@ex:hil-neopentyl-gap). The three methyl groups of the second one are in the way only while the partner squeezes in. Neither valley is crowded in this way, so no valley warns you.

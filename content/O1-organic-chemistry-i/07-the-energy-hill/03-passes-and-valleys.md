@@ -107,7 +107,7 @@ So do not ask "which step has the higher hill of its own?". Ask "which pass is t
 
 A line on paper leaves out nearly everything. The atoms of a molecule can move in many directions, and only one of them is "the progress". @fig:hil-landscape-two-valleys gives back one more. Two valleys lie between mountains, with a pass between them. The profile is the height along the lowest path.
 
-::: figure fig:hil-landscape-two-valleys {fig=o1-07-landscape-two-valleys width=0.9 interactive=landscape-two-valleys}
+::: figure fig:hil-landscape-two-valleys {fig=o1-07-landscape-two-valleys width=1 interactive=landscape-two-valleys}
 Two valleys and a pass, computed from a formula. The red line is the lowest way between the valleys, and the profile is the height along it. Beside the pass the ground goes *up*.
 :::
 
