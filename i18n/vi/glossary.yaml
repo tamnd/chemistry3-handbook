@@ -3087,3 +3087,18 @@ entries:
     home: Q1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: p-value
+    vi: giá trị P
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: t-test
+    vi: phép thử t
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: paired comparison
+    vi: so sánh theo cặp
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
