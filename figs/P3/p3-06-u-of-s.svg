@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p3-06-u-of-s from figs/P3/p3-06-u-of-s.py, function steep_is_hot; fig:gib-u-of-s -->
-<metadata id="m3-figure">{"name": "p3-06-u-of-s", "source": "figs/P3/p3-06-u-of-s.py", "function": "steep_is_hot", "labels": ["fig:gib-u-of-s"], "sha256": "258073a1136bafda6323fd2d43e528de459315ba59a69a6714adaedf1a340b7a", "kind": "graph", "alt": "The energy in kilojoules against the entropy in joules per kelvin. The curve starts at 1.2 for 100 kelvin and bends upward to 6.2 at 20 for 500 kelvin. At 300 kelvin a tangent touches it. A triangle on the tangent has a base of 4 joules per kelvin and a height of 1200 joules."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-u-of-s", "source": "figs/P3/p3-06-u-of-s.py", "function": "steep_is_hot", "labels": ["fig:gib-u-of-s"], "sha256": "123e5556494fa1894419d9de1bba974cf49968aac2cfdcf13e1e57867d1da4df", "kind": "graph", "alt": "The energy in kilojoules against the entropy in joules per kelvin. The curve starts at 1.2 for 100 kelvin and bends upward to 6.2 at 20 for 500 kelvin. At 300 kelvin a tangent touches it. A triangle on the tangent has a base of 4 joules per kelvin and a height of 1200 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

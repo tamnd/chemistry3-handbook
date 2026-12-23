@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.9pt" height="210.09pt" viewBox="0 0 378.9 210.09">
 <!-- figure p3-06-slope-is-entropy from figs/P3/p3-06-slope-is-entropy.py, function steepness; fig:gib-slope-is-entropy -->
-<metadata id="m3-figure">{"name": "p3-06-slope-is-entropy", "source": "figs/P3/p3-06-slope-is-entropy.py", "function": "steepness", "labels": ["fig:gib-slope-is-entropy"], "sha256": "3e42ceb0a01d0c9f4ee0392dcbda6620ea50f3ba13feeb399c377002110451ca", "kind": "graph", "alt": "(a) The lowest line of the Gibbs energy from 240 to 400 kelvin. It falls, and it bends down at 273 and at 373 kelvin. (b) The entropy, which is the steepness of this line: it climbs slowly from 36 to 41 joules per kelvin, jumps by 22 to 63, climbs to 87, jumps by 109 to 196 at 373 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-slope-is-entropy", "source": "figs/P3/p3-06-slope-is-entropy.py", "function": "steepness", "labels": ["fig:gib-slope-is-entropy"], "sha256": "0599b9c052c1f1ed3ec4f3c6e397125be8727d29c3dc32ca4030c9480e1bd646", "kind": "graph", "alt": "(a) The lowest line of the Gibbs energy from 240 to 400 kelvin. It falls, and it bends down at 273 and at 373 kelvin. (b) The entropy, which is the steepness of this line: it climbs slowly from 36 to 41 joules per kelvin, jumps by 22 to 63, climbs to 87, jumps by 109 to 196 at 373 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

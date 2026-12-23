@@ -9,10 +9,10 @@ One star is a first step. Two stars need two ideas, or numbers from a picture. T
 ::: exercise exr:gib-signs {level=1 kind=context}
 Four changes, each at 1 bar and written for one mole of the first substance:
 
-1. Iron in a warm bag becomes rust: $\Delta H^\circ = -412.1$ kJ, $\Delta S^\circ = -137.5$ J/K.
+1. Iron in a warm bag becomes rust: $\Delta H^\circ = -412.1$ kJ, $\Delta S^\circ = -137.4$ J/K.
 2. The salt of a cold bag dissolves: $+25.7$ kJ, $+108.7$ J/K.
 3. Hydrogen peroxide falls apart into water and oxygen: $-98.1$ kJ, $+62.9$ J/K.
-4. Oxygen becomes ozone: $+142.7$ kJ for one mole of ozone, $-68.9$ J/K.
+4. Oxygen becomes ozone: $+142.7$ kJ for one mole of ozone, $-68.8$ J/K.
 
 Which line of @fig:gib-problem-four-lines belongs to which change? Which of them can run at 25 °C? Which one can never run by itself at 1 bar, whatever the temperature is? How do lightning and lamps make ozone all the same?
 :::
@@ -26,7 +26,7 @@ One mole of water becomes vapour of 1 bar. Take $\Delta H^\circ = 44.0$ kJ and $
 :::
 
 ::: exercise exr:gib-tangent-to-table {level=1 kind=data views=true}
-@fig:gib-problem-tangent-to-table shows the energy $U$ of a small block of metal against its entropy $S$, with three tangents. Read the slope and the foot of each tangent. Make a table with the columns $T$, $U$, $S$ and $A$. Then test your readings with $A = U - TS$. Say in one sentence what the molecules of the block do on the way from the first point to the last.
+@fig:gib-problem-tangent-to-table shows the energy $U$ of a small block of metal against its entropy $S$, with three tangents. Read the slope and the foot of each tangent. Make a table with the columns $T$, $U$, $S$ and $A$. Then test your readings with $A = U - TS$. Say in one sentence what the atoms of the block do on the way from the first point to the last.
 :::
 
 ::: figure fig:gib-problem-tangent-to-table {fig=p3-06-problem-tangent-to-table width=1}

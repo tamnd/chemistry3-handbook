@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure p3-06-room-pays from figs/P3/p3-06-room-pays.py, function both_accounts; fig:gib-room-pays -->
-<metadata id="m3-figure">{"name": "p3-06-room-pays", "source": "figs/P3/p3-06-room-pays.py", "function": "both_accounts", "labels": ["fig:gib-room-pays"], "sha256": "be259aaa5aa7fa1854151e8fe7a2b223b48a6ede05855edbc9f67fa73a8764cc", "kind": "graph", "alt": "Four groups of three bars, entropies in joules per kelvin. Cold bag: system plus 108.7, room minus 86.2, sum plus 22.5. Warm bag: minus 137.5, plus 1382, plus 1245. Ice melts: plus 22.0, minus 20.1, plus 1.8. Water evaporates to vapour of 1 bar: plus 118.9, minus 147.6, minus 28.7. Below: minus 6.7, minus 371.1, minus 0.5 and plus 8.6 kilojoules."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-room-pays", "source": "figs/P3/p3-06-room-pays.py", "function": "both_accounts", "labels": ["fig:gib-room-pays"], "sha256": "1f5ac487db1566e5d5da94aff924febdde4f5597f831a61ea5bee193f8fd4bd7", "kind": "graph", "alt": "Four groups of three bars, entropies in joules per kelvin. Cold bag: system plus 108.7, room minus 86.2, sum plus 22.5. Warm bag: minus 137.4, plus 1382, plus 1245. Ice melts: plus 22.0, minus 20.1, plus 1.8. Water evaporates to vapour of 1 bar: plus 118.9, minus 147.6, minus 28.7. Below: minus 6.7, minus 371.1, minus 0.5 and plus 8.6 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -262,7 +262,7 @@
 <use xlink:href="#glyph-1-10" x="117.937" y="117.488"/>
 <use xlink:href="#glyph-1-5" x="122.089" y="117.488"/>
 <use xlink:href="#glyph-1-4" x="126.242" y="117.488"/>
-<use xlink:href="#glyph-1-9" x="128.207" y="117.488"/>
+<use xlink:href="#glyph-1-11" x="128.207" y="117.488"/>
 </g>
 <g fill="#374151">
 <use xlink:href="#glyph-0-7" x="107.461" y="188.706"/>

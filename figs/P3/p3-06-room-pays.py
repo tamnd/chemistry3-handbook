@@ -8,11 +8,11 @@ H = 3.3
 SCALE = {"cold bag": (0.015, ""), "warm bag": (0.0015, "ten times smaller"), "ice melts": (0.075, "five times larger"), "water evaporates": (0.015, "")}
 SUMS = {k: v[1] + room(v[0]) for k, v in CHANGES.items()}
 assert all(abs(-T25 * SUMS[k] / 1000 - gibbs(*v)) < 1e-9 for k, v in CHANGES.items())
-assert [round(x, 1) for x in SUMS.values()] == [22.5, 1244.7, 1.8, -28.7]
+assert [round(x, 1) for x in SUMS.values()] == [22.5, 1244.8, 1.8, -28.7]
 
 
 @figure("p3-06-room-pays", size=(FULL, H), kind="graph",
-        alt="Four groups of three bars, entropies in joules per kelvin. Cold bag: system plus 108.7, room minus 86.2, sum plus 22.5. Warm bag: minus 137.5, plus 1382, plus 1245. Ice melts: "
+        alt="Four groups of three bars, entropies in joules per kelvin. Cold bag: system plus 108.7, room minus 86.2, sum plus 22.5. Warm bag: minus 137.4, plus 1382, plus 1245. Ice melts: "
             "plus 22.0, minus 20.1, plus 1.8. Water evaporates to vapour of 1 bar: plus 118.9, minus 147.6, minus 28.7. Below: minus 6.7, minus 371.1, minus 0.5 and plus 8.6 kilojoules.")
 def both_accounts(c):
     page(c, FULL, H)

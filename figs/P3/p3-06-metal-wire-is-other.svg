@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p3-06-metal-wire-is-other from figs/P3/p3-06-metal-wire-is-other.py, function six; fig:gib-metal-wire-is-other -->
-<metadata id="m3-figure">{"name": "p3-06-metal-wire-is-other", "source": "figs/P3/p3-06-metal-wire-is-other.py", "function": "six", "labels": ["fig:gib-metal-wire-is-other"], "sha256": "8796cc5465341e4217a940687c472c9d4d952ca0fc9445be8ee86f61f8d69bf3", "kind": "graph", "alt": "The length in inches against the temperature from 0 to 50 degrees Celsius for six pulls from 7 to 42 pounds. Every line falls. The line for 42 pounds falls from 8.7 to 8.0, the line for 7 pounds from 4.53 to 4.47. A grey line for a steel wire looks level."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-metal-wire-is-other", "source": "figs/P3/p3-06-metal-wire-is-other.py", "function": "six", "labels": ["fig:gib-metal-wire-is-other"], "sha256": "9159028b4df6541005a5eaeefce2824432acc337a244983de4d0e428e560757a", "kind": "graph", "alt": "The length in inches against the temperature from 0 to 50 degrees Celsius for six pulls from 7 to 42 pounds. Every line falls. The line for 42 pounds falls from 8.7 to 8.0, the line for 7 pounds from 4.53 to 4.47. A grey line for a steel wire looks level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.67pt" height="202.13pt" viewBox="0 0 300.67 202.13">
 <!-- figure p3-06-curve-from-tangents from figs/P3/p3-06-curve-from-tangents.py, function wrapped; fig:gib-curve-from-tangents -->
-<metadata id="m3-figure">{"name": "p3-06-curve-from-tangents", "source": "figs/P3/p3-06-curve-from-tangents.py", "function": "wrapped", "labels": ["fig:gib-curve-from-tangents"], "sha256": "c41c46f3b9455cde6c5541838bd8332c441e4147f84720e7d6cbb864e67872ac", "kind": "graph", "alt": "Nine straight lines that start on the energy axis, the steeper ones lower down. Above them stays an empty region, and its lower edge looks like a curve that bends upward. No curve is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-curve-from-tangents", "source": "figs/P3/p3-06-curve-from-tangents.py", "function": "wrapped", "labels": ["fig:gib-curve-from-tangents"], "sha256": "5e9858c83aecc2d1192d4284df502ff00f25125f0651570f930dc01031957fa1", "kind": "graph", "alt": "Nine straight lines that start on the energy axis, the steeper ones lower down. Above them stays an empty region, and its lower edge looks like a curve that bends upward. No curve is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

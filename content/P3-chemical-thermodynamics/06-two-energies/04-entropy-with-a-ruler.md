@@ -57,7 +57,7 @@ Left: the volume of one mole of water at two pressures. Right: the entropy that 
 At one place the line crosses the zero. Water has its smallest volume at 4 °C. Below this temperature it shrinks when it gets warmer, so the sign turns, and squeezed water *gains* entropy. At 2 °C the gain from 1 to 100 bar is 0.0028 J/K for a mole. That is small, but it says something about the inside. Cold water still has many places where each molecule holds four others at the corners of a tetrahedron, as in ice, and this order takes much room. Pressure breaks some of it down. The volume falls and the order falls with it. @fig:gib-water-below-four has the numbers.
 
 ::: figure fig:gib-water-below-four {fig=p3-06-water-below-four width=1}
-The first degrees, enlarged. Between 0 and 4 °C the volume falls with the temperature, and pressed water gains entropy. The entropy turns its sign at 3 °C already, because water under pressure has its smallest volume at a lower temperature.
+The first degrees, enlarged. Up to 4 °C the volume at 1 bar falls with the temperature. Pressed water gains entropy up to 3 °C only, because water under pressure has its smallest volume at a lower temperature.
 :::
 
 ::: example ex:gib-heated-shut-bottle (A full bottle again)

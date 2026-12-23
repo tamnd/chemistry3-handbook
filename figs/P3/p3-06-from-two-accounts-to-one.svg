@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure p3-06-from-two-accounts-to-one from figs/P3/p3-06-from-two-accounts-to-one.py, function one_account; fig:gib-from-two-accounts-to-one -->
-<metadata id="m3-figure">{"name": "p3-06-from-two-accounts-to-one", "source": "figs/P3/p3-06-from-two-accounts-to-one.py", "function": "one_account", "labels": ["fig:gib-from-two-accounts-to-one"], "sha256": "262e8c1c90f326c7c602f97fc3dc02af28e0d7bee0d6b5a852c7a34fc6048b14", "kind": "drawing", "alt": "Three boxes with arrows. First: two accounts, the entropy of the system plus that of the room is not below zero. The room gets the heat minus delta H at T. Second: all is written with the system. Multiply by minus T, and the sign turns. Third: one account, delta H minus T delta S is not above zero."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-from-two-accounts-to-one", "source": "figs/P3/p3-06-from-two-accounts-to-one.py", "function": "one_account", "labels": ["fig:gib-from-two-accounts-to-one"], "sha256": "57503f11a27a4d6aea4dfefa29119879fbcc2cc3bf4f28a1c352551a996e9c3e", "kind": "drawing", "alt": "Three boxes with arrows. First: two accounts, the entropy of the system plus that of the room is not below zero. The room gets the heat minus delta H at T. Second: all is written with the system. Multiply by minus T, and the sign turns. Third: one account, delta H minus T delta S is not above zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

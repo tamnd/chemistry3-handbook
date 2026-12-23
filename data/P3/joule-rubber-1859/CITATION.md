@@ -4,7 +4,7 @@ James Prescott Joule, "On some thermo-dynamic properties of solids", *Philosophi
 
 ## What was measured
 
-A piece of vulcanized rubber, about three eighths of an inch square, hung from a hook, with weights at its lower end. Two pins stood in it, 4 inches apart when nothing pulled. For the first table Joule laid on weights and read a thermocouple inside the rubber. For the second table he put the rubber into water, kept the weight, warmed the water step by step, cooled it again, and read the distance of the pins at each step.
+A piece of vulcanized rubber hung from a hook, with weights at its lower end. Two pins stood in it, 4 inches apart when nothing pulled. For the first table Joule laid on weights and read a thermocouple inside the rubber. For the second table he put the rubber into water, kept the weight, warmed the water step by step, cooled it again, and read the distance of the pins at each step.
 
 ## Files
 
@@ -15,6 +15,7 @@ A piece of vulcanized rubber, about three eighths of an inch square, hung from a
 
 ## Uncertainty
 
+- Page 434 prints that the piece was about 3/8 of an inch square and weighed 1452 grains to the foot. The two do not fit: with the density 0.99 on the same page the side would be near 0.7 inch. No number here uses the thickness.
 - The rubber got longer by itself during the hours, mostly when it was warm. Joule took the mean of the way up and the way down to remove this.
 - For 42 lb the mean of 8.415 and 8.575 is 8.495, and the page prints 8.497. We keep the number of the page.
 - With up to 14 lb the rubber got colder by a few thousandths of a degree. A piece that is stretched only a little grows with warmth, as other solids do.

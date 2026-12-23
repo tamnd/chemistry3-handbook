@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.87pt" height="212.47pt" viewBox="0 0 298.87 212.47">
 <!-- figure p3-06-check-which-relation from figs/P3/p3-06-check-which-relation.py, function which; fig:gib-check-which-relation -->
-<metadata id="m3-figure">{"name": "p3-06-check-which-relation", "source": "figs/P3/p3-06-check-which-relation.py", "function": "which", "labels": ["fig:gib-check-which-relation"], "sha256": "d2bfb0cf20cf620209a3e5e9ae0f693711e6a809163ad9217ed51c12615f73d5", "kind": "drawing", "alt": "Left three boxes: A, a solid is pressed; B, a gas gets more room; C, stretched rubber is pulled harder. Each asks for the entropy. Right four instruments: a ruler, a thermometer, a pressure gauge and a voltmeter."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-check-which-relation", "source": "figs/P3/p3-06-check-which-relation.py", "function": "which", "labels": ["fig:gib-check-which-relation"], "sha256": "8a5bca8aaf18196307535324b7065c2590ebdb929336dbe1baa1c8ae2649ba47", "kind": "drawing", "alt": "Left three boxes: A, a solid is pressed; B, a gas gets more room; C, stretched rubber is pulled harder. Each asks for the entropy. Right four instruments: a ruler, a thermometer, a pressure gauge and a voltmeter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

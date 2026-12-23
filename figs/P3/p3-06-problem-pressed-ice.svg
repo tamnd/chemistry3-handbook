@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.87pt" height="212.47pt" viewBox="0 0 298.87 212.47">
 <!-- figure p3-06-problem-pressed-ice from figs/P3/p3-06-problem-pressed-ice.py, function pressed; fig:gib-problem-pressed-ice -->
-<metadata id="m3-figure">{"name": "p3-06-problem-pressed-ice", "source": "figs/P3/p3-06-problem-pressed-ice.py", "function": "pressed", "labels": ["fig:gib-problem-pressed-ice"], "sha256": "0c2f20960c2188c9ce6c409d58d8028c05606848b495bb9a879f0bd2058abd0d", "kind": "graph", "alt": "The Gibbs energy of ice and of water at minus 1 degree Celsius against the pressure up to 250 bar. Both lines climb. The line of ice starts 22 joules below the line of water, is steeper, and crosses it."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-problem-pressed-ice", "source": "figs/P3/p3-06-problem-pressed-ice.py", "function": "pressed", "labels": ["fig:gib-problem-pressed-ice"], "sha256": "31704d942832138e5375117cf3d68c9baa149c23cfa8d322fff3da1551424915", "kind": "graph", "alt": "The Gibbs energy of ice and of water at minus 1 degree Celsius against the pressure up to 250 bar. Both lines climb. The line of ice starts 22 joules below the line of water, is steeper, and crosses it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

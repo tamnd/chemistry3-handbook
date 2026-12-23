@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p3-06-tangent-legendre from figs/P3/p3-06-tangent-legendre.py, function two_feet; fig:gib-tangent-legendre -->
-<metadata id="m3-figure">{"name": "p3-06-tangent-legendre", "source": "figs/P3/p3-06-tangent-legendre.py", "function": "two_feet", "labels": ["fig:gib-tangent-legendre"], "sha256": "3204fb002e9a47dfc9f49b16deb28574dcc2a440efb69e34cba8fcb1f9ce94bc", "kind": "graph", "alt": "The curve of the energy of argon against the entropy, with two tangents. The one at 300 kelvin meets the energy axis at minus 0.37 kilojoules, the steeper one at 500 kelvin at minus 3.80 kilojoules. The two feet are marked with A."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-tangent-legendre", "source": "figs/P3/p3-06-tangent-legendre.py", "function": "two_feet", "labels": ["fig:gib-tangent-legendre"], "sha256": "03fe835f64d4ddeacfbeb44eaa8de5a01af8e64522020b805aa90ca50426404d", "kind": "graph", "alt": "The curve of the energy of argon against the entropy, with two tangents. The one at 300 kelvin meets the energy axis at minus 0.37 kilojoules, the steeper one at 500 kelvin at minus 3.80 kilojoules. The two feet are marked with A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

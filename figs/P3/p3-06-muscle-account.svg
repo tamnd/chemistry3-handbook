@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p3-06-muscle-account from figs/P3/p3-06-muscle-account.py, function leg; fig:gib-muscle-account -->
-<metadata id="m3-figure">{"name": "p3-06-muscle-account", "source": "figs/P3/p3-06-muscle-account.py", "function": "leg", "labels": ["fig:gib-muscle-account"], "sha256": "2ae6c127d3a80936bf11540c312e72ae2b41d8fcc9877b4c34d9c0a79824fb21", "kind": "drawing", "alt": "Left a bar of 16.0 kilojoules, the most work of one gram of glucose, with a quarter marked. Right a border around a leg at 37 degrees Celsius: glucose and oxygen go in, carbon dioxide and water go out, 4.0 kilojoules leave as work and 11.6 as heat. Inside: delta H is minus 15.6 kilojoules."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-muscle-account", "source": "figs/P3/p3-06-muscle-account.py", "function": "leg", "labels": ["fig:gib-muscle-account"], "sha256": "c5427e4001b5acac21c812dbd6f49a8a8bc829bcfba7f2b9d3afea3a4a2db037", "kind": "drawing", "alt": "Left a bar of 16.0 kilojoules, the most work of one gram of glucose, with a quarter marked. Right a border around a leg at 37 degrees Celsius: glucose and oxygen go in, carbon dioxide and water go out, 4.0 kilojoules leave as work and 11.6 as heat. Inside: delta H is minus 15.6 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

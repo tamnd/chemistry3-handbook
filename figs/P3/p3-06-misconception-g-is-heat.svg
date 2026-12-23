@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p3-06-misconception-g-is-heat from figs/P3/p3-06-misconception-g-is-heat.py, function two_bags; fig:gib-misconception-g-is-heat -->
-<metadata id="m3-figure">{"name": "p3-06-misconception-g-is-heat", "source": "figs/P3/p3-06-misconception-g-is-heat.py", "function": "two_bags", "labels": ["fig:gib-misconception-g-is-heat"], "sha256": "a0309d35e4e3b6f384bf1b77282de93ff9be868dd1a3d38d76efa7a6b3aaadb7", "kind": "drawing", "alt": "Two bags. The cold bag: delta H is plus 25.7 kilojoules, an arrow up, and delta G is minus 6.7, an arrow down. The warm bag: delta H is minus 412.1 kilojoules, an arrow down, and delta G is minus 371.1, an arrow down. The lengths of the arrows are not to scale."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-misconception-g-is-heat", "source": "figs/P3/p3-06-misconception-g-is-heat.py", "function": "two_bags", "labels": ["fig:gib-misconception-g-is-heat"], "sha256": "2dcaab56c1cb3071eb84943edd6ae606e50d424b8ed26f31d13d6f24888e7bb5", "kind": "drawing", "alt": "Two bags. The cold bag: delta H is plus 25.7 kilojoules, an arrow up, and delta G is minus 6.7, an arrow down. The warm bag: delta H is minus 412.1 kilojoules, an arrow down, and delta G is minus 371.1, an arrow down. The lengths of the arrows are not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

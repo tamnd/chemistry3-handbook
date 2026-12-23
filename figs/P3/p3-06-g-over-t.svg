@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p3-06-g-over-t from figs/P3/p3-06-g-over-t.py, function line_of_heat; fig:gib-g-over-t -->
-<metadata id="m3-figure">{"name": "p3-06-g-over-t", "source": "figs/P3/p3-06-g-over-t.py", "function": "line_of_heat", "labels": ["fig:gib-g-over-t"], "sha256": "dbf8bd5c0fe64748990524a20b95b9ae27fe11429c7d45bc620b60cef67d79c4", "kind": "graph", "alt": "Delta G over T against one thousand over T for water that becomes vapour. Five points climb from zero at 2.68, which is 100 degrees Celsius, to 42 joules per kelvin at 3.66, which is 0 degrees. A straight line runs close to all five. A triangle shows its slope, 43 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-g-over-t", "source": "figs/P3/p3-06-g-over-t.py", "function": "line_of_heat", "labels": ["fig:gib-g-over-t"], "sha256": "c6d88a9ece54db51a5a1fa7d63643919eae4dc62eeb96fd82574974d6e750a33", "kind": "graph", "alt": "Delta G over T against one thousand over T for water that becomes vapour. Five points climb from zero at 2.68, which is 100 degrees Celsius, to 42 joules per kelvin at 3.66, which is 0 degrees. A straight line runs close to all five. A triangle shows its slope, 43 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

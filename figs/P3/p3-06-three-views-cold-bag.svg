@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure p3-06-three-views-cold-bag from figs/P3/p3-06-three-views-cold-bag.py, function cold_bag; fig:gib-three-views-cold-bag -->
-<metadata id="m3-figure">{"name": "p3-06-three-views-cold-bag", "source": "figs/P3/p3-06-three-views-cold-bag.py", "function": "cold_bag", "labels": ["fig:gib-three-views-cold-bag"], "sha256": "7ac981d4df331aad35704412120fd8898f6cbbb187c1c45862d8f3d259bd4313", "kind": "three-views", "alt": "Left: a shut bag with a thermometer that stands low, and arrows of heat from the room into the bag. Middle: a corner of a crystal of plus and minus ions, and ions that have left it and move in the water. Right: the enthalpy is plus 25.69 kilojoules, T times the entropy is 32.41, so the Gibbs energy is minus 6.72."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-three-views-cold-bag", "source": "figs/P3/p3-06-three-views-cold-bag.py", "function": "cold_bag", "labels": ["fig:gib-three-views-cold-bag"], "sha256": "2fc1353271bc97e0678d905ad6d96664d0dc70fff930b2c55913b22eb9aadb6c", "kind": "three-views", "alt": "Left: a shut bag with a thermometer that stands low, and arrows of heat from the room into the bag. Middle: a corner of a crystal of plus and minus ions, and ions that have left it and move in the water. Right: the enthalpy is plus 25.69 kilojoules, T times the entropy is 32.41, so the Gibbs energy is minus 6.72."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

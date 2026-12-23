@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.66pt" height="147.67pt" viewBox="0 0 293.66 147.67">
 <!-- figure p3-06-check-most-work from figs/P3/p3-06-check-most-work.py, function battery; fig:gib-check-most-work -->
-<metadata id="m3-figure">{"name": "p3-06-check-most-work", "source": "figs/P3/p3-06-check-most-work.py", "function": "battery", "labels": ["fig:gib-check-most-work"], "sha256": "0571a4063e8e32ebc979e9a95b721b62d7e52a0f6f732c68c23ee34a327e7518", "kind": "drawing", "alt": "A dashed border around a battery at 25 degrees Celsius. Inside: delta G is minus 200 kilojoules and delta H is minus 230 kilojoules. An arrow of work leaves, minus 180 kilojoules. An arrow of heat leaves with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-check-most-work", "source": "figs/P3/p3-06-check-most-work.py", "function": "battery", "labels": ["fig:gib-check-most-work"], "sha256": "7942fdedb02b9d8d37da417389ad5a9389854a6cfaecae7a76240d4a874da1a3", "kind": "drawing", "alt": "A dashed border around a battery at 25 degrees Celsius. Inside: delta G is minus 200 kilojoules and delta H is minus 230 kilojoules. An arrow of work leaves, minus 180 kilojoules. An arrow of heat leaves with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

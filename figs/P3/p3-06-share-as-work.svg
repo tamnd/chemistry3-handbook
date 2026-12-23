@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.07pt" height="212.67pt" viewBox="0 0 371.07 212.67">
 <!-- figure p3-06-share-as-work from figs/P3/p3-06-share-as-work.py, function share; fig:gib-share-as-work -->
-<metadata id="m3-figure">{"name": "p3-06-share-as-work", "source": "figs/P3/p3-06-share-as-work.py", "function": "share", "labels": ["fig:gib-share-as-work"], "sha256": "68d04c4aeba5568bf1bbd655cec26b48f20add192ad363b54d7bb3bc228994ce", "kind": "graph", "alt": "Four pairs of bars in kilojoules, heat of the fire and most work. Hydrogen 286 and 237, 83.0 percent. Methane 890 and 818, 91.9 percent. Methanol 727 and 702, 96.7 percent. Carbon 394 and 394, 100.2 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-share-as-work", "source": "figs/P3/p3-06-share-as-work.py", "function": "share", "labels": ["fig:gib-share-as-work"], "sha256": "fa951aeb4b79c1b6a7ab557be6ec57079ea29e8daa30268a559392eee969acb5", "kind": "graph", "alt": "Four pairs of bars in kilojoules, heat of the fire and most work. Hydrogen 286 and 237, 83.0 percent. Methane 890 and 818, 91.9 percent. Methanol 727 and 702, 96.7 percent. Carbon 394 and 394, 100.2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

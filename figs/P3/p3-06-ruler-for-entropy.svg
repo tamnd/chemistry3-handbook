@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.78pt" height="205.24pt" viewBox="0 0 375.78 205.24">
 <!-- figure p3-06-ruler-for-entropy from figs/P3/p3-06-ruler-for-entropy.py, function two_ways; fig:gib-ruler-for-entropy -->
-<metadata id="m3-figure">{"name": "p3-06-ruler-for-entropy", "source": "figs/P3/p3-06-ruler-for-entropy.py", "function": "two_ways", "labels": ["fig:gib-ruler-for-entropy"], "sha256": "b5c2423969e91f870934b70f3e7084ed20d2a72fdf367a2826a7fef12062ff2c", "kind": "graph", "alt": "(a) The volume of one mole of water against the temperature at 1 and at 100 bar, from 0 to 60 degrees Celsius. Both curves start flat and get steeper, and the one for 100 bar lies lower. (b) The change of the entropy from 1 to 100 bar: a line that begins just above zero and falls to minus 0.094 joules per kelvin at 60 degrees, with the dots of the table on it."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-ruler-for-entropy", "source": "figs/P3/p3-06-ruler-for-entropy.py", "function": "two_ways", "labels": ["fig:gib-ruler-for-entropy"], "sha256": "bd3eaf347a0a1d7bc047a08c5bcc70d8d93a512c82f905a0aea0181994ac0f1b", "kind": "graph", "alt": "(a) The volume of one mole of water against the temperature at 1 and at 100 bar, from 0 to 60 degrees Celsius. Both curves start flat and get steeper, and the one for 100 bar lies lower. (b) The change of the entropy from 1 to 100 bar: a line that begins just above zero and falls to minus 0.094 joules per kelvin at 60 degrees, with the dots of the table on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

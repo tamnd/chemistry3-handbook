@@ -20,7 +20,7 @@ R, T25 = 8.314462618, 298.15
 FREE = GIBBS
 
 # --------------------------------------------------------------------------- changes at 25 °C: enthalpy kJ, entropy J/K
-BAG, RUST = (25.69, 108.7), (-412.1, -137.5)
+BAG, RUST = (25.69, 108.7), (-412.1, -137.4)
 CHANGES = {"cold bag": BAG, "warm bag": RUST, "ice melts": (6.007, 21.99), "water evaporates": (44.004, 118.885)}
 
 
@@ -34,7 +34,7 @@ def room(h, t=T25):
     return -1000 * h / t
 
 
-assert [round(gibbs(*x), 2) for x in (BAG, RUST)] == [-6.72, -371.1]
+assert [round(gibbs(*x), 2) for x in (BAG, RUST)] == [-6.72, -371.13]
 assert [round(room(x[0]), 1) for x in (BAG, RUST)] == [-86.2, 1382.2]
 
 # ------------------------------------------------------------------------------------ one mole of argon in a rigid flask

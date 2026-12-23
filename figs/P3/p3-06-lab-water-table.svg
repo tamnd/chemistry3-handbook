@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p3-06-lab-water-table from figs/P3/p3-06-lab-water-table.py, function empty; fig:gib-lab-water-table -->
-<metadata id="m3-figure">{"name": "p3-06-lab-water-table", "source": "figs/P3/p3-06-lab-water-table.py", "function": "empty", "labels": ["fig:gib-lab-water-table"], "sha256": "92750075dff661b6ab289d5f40b3bb9a705852d5728bdf6ad037130129041249", "kind": "drawing", "alt": "A page with empty places. Rows: 10, 20, 30, 40 and 50 degrees Celsius. Columns: the slope at 1 bar, the slope at 100 bar, their mean, the change of the entropy, and the same change from the table of NIST."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-lab-water-table", "source": "figs/P3/p3-06-lab-water-table.py", "function": "empty", "labels": ["fig:gib-lab-water-table"], "sha256": "68a729d1f01a44f5a54b148cbb0d666bb5799f5e20ebd7cf6f421799a87b812a", "kind": "drawing", "alt": "A page with empty places. Rows: 10, 20, 30, 40 and 50 degrees Celsius. Columns: the slope at 1 bar, the slope at 100 bar, their mean, the change of the entropy, and the same change from the table of NIST."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

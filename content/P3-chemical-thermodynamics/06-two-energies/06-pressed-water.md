@@ -43,7 +43,7 @@ A page for your numbers. The last column stays empty until you have read on.
 
 ## Compare
 
-The slopes at 1 bar are 0.00156, 0.00371, 0.00548, 0.00699 and 0.00835 cm³/K. At 100 bar they are 0.00197, 0.00396, 0.00560, 0.00701 and 0.00829 cm³/K. The table of NIST prints entropies too:
+The slopes at 1 bar are 0.00156, 0.00371, 0.00548, 0.00699 and 0.00835 cm³/K. At 100 bar they are 0.00197, 0.00396, 0.00560, 0.00701 and 0.00829 cm³/K. The table of NIST prints entropies too. It counts them from liquid water at 0.01 °C, so only differences in it have a meaning here:
 
 | $t$, °C | $\Delta S$ from your slopes, J/K | $S$ at 1 bar, J/K | $S$ at 100 bar, J/K | $\Delta S$ of the table, J/K |
 | -----: | ------: | ------: | ------: | ------: |

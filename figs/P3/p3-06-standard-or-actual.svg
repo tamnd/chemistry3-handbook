@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.36pt" height="198.07pt" viewBox="0 0 370.36 198.07">
 <!-- figure p3-06-standard-or-actual from figs/P3/p3-06-standard-or-actual.py, function climbs; fig:gib-standard-or-actual -->
-<metadata id="m3-figure">{"name": "p3-06-standard-or-actual", "source": "figs/P3/p3-06-standard-or-actual.py", "function": "climbs", "labels": ["fig:gib-standard-or-actual"], "sha256": "f0417acd4089574c88c8b3aefa45c4de438e2b98f3dafe615e4e0b00fad71394", "kind": "graph", "alt": "A table with bars. Columns: moles of each ion in a litre, the standard value, which is minus 6.7 kilojoules in each row, and the value at that moment: minus 41.0 at 0.001, minus 29.6 at 0.01, minus 18.1 at 0.1, minus 6.7 at 1, and zero when crystals are left over."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-standard-or-actual", "source": "figs/P3/p3-06-standard-or-actual.py", "function": "climbs", "labels": ["fig:gib-standard-or-actual"], "sha256": "97999dc739cafb8094f1e58668f48f5a978e68bb78c331dccb791e3534854f47", "kind": "graph", "alt": "A table with bars. Columns: moles of each ion in a litre, the standard value, which is minus 6.7 kilojoules in each row, and the value at that moment: minus 41.0 at 0.001, minus 29.6 at 0.01, minus 18.1 at 0.1, minus 6.7 at 1, and zero when crystals are left over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

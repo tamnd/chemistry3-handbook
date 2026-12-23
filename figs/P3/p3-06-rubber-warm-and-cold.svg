@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.67pt" height="226.87pt" viewBox="0 0 299.67 226.87">
 <!-- figure p3-06-rubber-warm-and-cold from figs/P3/p3-06-rubber-warm-and-cold.py, function hangs; fig:gib-rubber-warm-and-cold -->
-<metadata id="m3-figure">{"name": "p3-06-rubber-warm-and-cold", "source": "figs/P3/p3-06-rubber-warm-and-cold.py", "function": "hangs", "labels": ["fig:gib-rubber-warm-and-cold"], "sha256": "dd711e3dae6c678393f8bdba14b2347210a6a64776941e0357b6b202cc3ba36f", "kind": "drawing", "alt": "Two pieces of rubber hang from one beam, each with the same weight. The cold one at 1.1 degrees Celsius is 8.70 inches long between two marks, the warm one at 50 degrees is 8.02 inches. The weight of the warm one hangs higher."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-rubber-warm-and-cold", "source": "figs/P3/p3-06-rubber-warm-and-cold.py", "function": "hangs", "labels": ["fig:gib-rubber-warm-and-cold"], "sha256": "3ad8e3343a86b18a53919e062332b338fb5e062e8740fdb3f07a0de9feed0cb7", "kind": "drawing", "alt": "Two pieces of rubber hang from one beam, each with the same weight. The cold one at 1.1 degrees Celsius is 8.70 inches long between two marks, the warm one at 50 degrees is 8.02 inches. The weight of the warm one hangs higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

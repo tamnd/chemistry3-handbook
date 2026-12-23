@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p3-06-g-against-p from figs/P3/p3-06-g-against-p.py, function climb; fig:gib-g-against-p -->
-<metadata id="m3-figure">{"name": "p3-06-g-against-p", "source": "figs/P3/p3-06-g-against-p.py", "function": "climb", "labels": ["fig:gib-g-against-p"], "sha256": "5c3c036400c41f024b0112ec60d7cd9d6606cb7ee3683152909039e512217b50", "kind": "graph", "alt": "The growth of the Gibbs energy from 1 to 100 bar. The curve of the gas climbs steeply at first, reaches 5.7 kilojoules at 10 bar and 11.4 at 100 bar. The line of liquid water stays close to the axis and ends at 0.18 kilojoules. Beside the curves are the volumes: 24.8 litres for the gas at 1 bar, 0.25 litres at 100 bar, 0.018 litres for the water."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-g-against-p", "source": "figs/P3/p3-06-g-against-p.py", "function": "climb", "labels": ["fig:gib-g-against-p"], "sha256": "ca805eaa1a61b771e3ed1f3af02f1d90ab240dcbeff44d7067e72de56027d795", "kind": "graph", "alt": "The growth of the Gibbs energy from 1 to 100 bar. The curve of the gas climbs steeply at first, reaches 5.7 kilojoules at 10 bar and 11.4 at 100 bar. The line of liquid water stays close to the axis and ends at 0.18 kilojoules. Beside the curves are the volumes: 24.8 litres for the gas at 1 bar, 0.25 litres at 100 bar, 0.018 litres for the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

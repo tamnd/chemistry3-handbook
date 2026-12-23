@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p3-06-two-orders-one-number from figs/P3/p3-06-two-orders-one-number.py, function tile; fig:gib-two-orders-one-number -->
-<metadata id="m3-figure">{"name": "p3-06-two-orders-one-number", "source": "figs/P3/p3-06-two-orders-one-number.py", "function": "tile", "labels": ["fig:gib-two-orders-one-number"], "sha256": "43521b5f220611abb9074d589febc8bd0e52aa1712cb777183a7d71d22f4b66d", "kind": "drawing", "alt": "Left: a tile on a hill, seen from the side, with four poles. Their heights are 10 and 13 in front and 14 and 19 behind. The front edge climbs by 3 and the back edge by 5. The left edge climbs by 4 and the right edge by 6. Right: 5 minus 3 is 2, and 6 minus 4 is 2."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-two-orders-one-number", "source": "figs/P3/p3-06-two-orders-one-number.py", "function": "tile", "labels": ["fig:gib-two-orders-one-number"], "sha256": "3661a1ae51695c447d5382e9d4c33be3d4aa1f99e02d1d1dd0a18b88b3915f81", "kind": "drawing", "alt": "Left: a tile on a hill, seen from the side, with four poles. Their heights are 10 and 13 in front and 14 and 19 behind. The front edge climbs by 3 and the back edge by 5. The left edge climbs by 4 and the right edge by 6. Right: 5 minus 3 is 2, and 6 minus 4 is 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

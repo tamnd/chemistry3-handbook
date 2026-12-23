@@ -41,7 +41,7 @@ say:
     vi: "Hệ lấy nhiệt, và căn phòng mất entropy. Hệ được nhiều hơn phần căn phòng mất, nên biến đổi có thể xảy ra."
   runs:
     en: "The system gives heat, and the room gains entropy. The sum is above zero, so the change can run."
-    vi: "Hệ tỏa nhiệt, và căn phòng được thêm entropy. Tổng lớn hơn không, nên biến đổi có thể xảy ra."
+    vi: "Hệ toả nhiệt, và căn phòng được thêm entropy. Tổng lớn hơn không, nên biến đổi có thể xảy ra."
 # By hand: 26 kJ at 298 K take 26000/298 = 87.25 J/K from the room, 109 - 87.25 = 21.75 J/K, times -298 K is -6.482 kJ.
 checks:
   - in: {h: 26, s: 109, t: 298}

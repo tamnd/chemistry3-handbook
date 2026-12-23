@@ -21,7 +21,7 @@ Two bags, each for one mole. The signs of the heat are different. The signs of $
 ::: misconception mis:gib-letters-cancel (A partial derivative is a fraction with a small d)
 *"$(\partial V/\partial T)_p$ has a $\partial T$ below. Multiply by it, and it is gone."*
 
-Such a derivative is a slope that somebody can measure, and the small letter outside says what was held still while he did it. In interviews, students who worked with mixed second derivatives often treated them as a pattern of letters, without a picture of the matter behind them [@becker2012]. Another group found that many students could do the mathematics and could not say what it meant for a real gas or liquid [@thompsonbucy2006]. A cure costs one sentence: before you write a derivative, say which handle you turn, which one you hold, and which instrument you read (@sec:gib-slopes).
+Such a derivative is a slope that somebody can measure, and the small letter outside says what was held still while he did it. Interviews on mixed second derivatives, with plain letters and with the letters of thermodynamics, looked at how students carry their mathematics over to chemistry [@becker2012]. Another group found that students were often unable to use the mathematics on a real gas or liquid, although they had taken the courses [@thompsonbucy2006]. A cure costs one sentence: before you write a derivative, say which handle you turn, which one you hold, and which instrument you read (@sec:gib-slopes).
 :::
 
 A test: water at 25 °C has $(\partial S/\partial T)_p = 0.253$ J/K² and $(\partial S/\partial T)_V = 0.250$ J/K² for one mole. The letters above and below are the same. Only the letter outside differs, and so do the numbers.
@@ -31,7 +31,7 @@ A test: water at 25 °C has $(\partial S/\partial T)_p = 0.253$ J/K² and $(\par
 ::: misconception mis:gib-fast (A large fall of the Gibbs energy means a fast change)
 *"$\Delta G$ is −371 kJ, so iron must rust at once."*
 
-In texts that students wrote about heat and speed, the two often ran together: what goes by itself was also said to go fast [@finkenstaedtquinn2020b]. $\Delta G$ knows the start and the end. It knows nothing of the way. A diamond on a ring has a $\Delta G$ of −2.90 kJ/mol on the way to graphite, and nobody has seen one turn grey in a drawer. @fig:gib-misconception-spontaneous-is-fast shows why. Between the two valleys stands a wall, and volume P4 measures such walls. "By itself" means without work from outside (@sec:gib-g-falls). It is no promise about the time.
+Students sometimes see heat and speed as one thing. In one study they wrote a text about both and improved it after comments of others, and what runs by itself and what runs fast came apart [@finkenstaedtquinn2020b]. $\Delta G$ knows the start and the end. It knows nothing of the way. A diamond on a ring has a $\Delta G$ of −2.90 kJ/mol on the way to graphite, and nobody has seen one turn grey in a drawer. @fig:gib-misconception-spontaneous-is-fast shows why. Between the two valleys stands a wall, and volume P4 measures such walls. "By itself" means without work from outside (@sec:gib-g-falls). It is no promise about the time.
 :::
 
 ::: figure fig:gib-misconception-spontaneous-is-fast {fig=p3-06-misconception-spontaneous-is-fast width=0.85}

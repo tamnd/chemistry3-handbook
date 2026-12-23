@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure p3-06-four-relations from figs/P3/p3-06-four-relations.py, function relations; fig:gib-four-relations -->
-<metadata id="m3-figure">{"name": "p3-06-four-relations", "source": "figs/P3/p3-06-four-relations.py", "function": "relations", "labels": ["fig:gib-four-relations"], "sha256": "f718a6ead3e5be496c32365a8a60f17abeaa34417f52f03c9debcb1e0f8d69c1", "kind": "drawing", "alt": "A table with four rows. From G: the change of S with p at constant T equals minus the change of V with T at constant p, read by a ruler and a thermometer. From A: the change of S with V at constant T equals the change of p with T at constant V, read by a pressure gauge and a thermometer. From H and from U: two relations at constant S. The first two rows are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-four-relations", "source": "figs/P3/p3-06-four-relations.py", "function": "relations", "labels": ["fig:gib-four-relations"], "sha256": "44654ea6322888519b8bba759e3c6d1bff74047654baa5c856e685d1eddb639a", "kind": "drawing", "alt": "A table with four rows. From G: the change of S with p at constant T equals minus the change of V with T at constant p, read by a ruler and a thermometer. From A: the change of S with V at constant T equals the change of p with T at constant V, read by a pressure gauge and a thermometer. From H and from U: two relations at constant S. The first two rows are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

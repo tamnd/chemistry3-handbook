@@ -36,7 +36,7 @@ $$ \Delta G = 18.03\times10^{-6}\times99\times10^5 = \qty{178.5}{J} = \qty{0.179
 
 **An ideal gas.** $\Delta G = 8.314\times298.15\times\ln 100 = \qty{11.4}{kJ}$.
 
-The gas gains 64 times as much. This is the most work that it could give on the way back, and @eq:gib-most-work says so.
+The gas gains 64 times as much. At 25 °C this is also the most work that the gas could give on the way back. By @eq:gib-most-work-a that work is $-\Delta A$, and in an ideal gas at one temperature $pV$ stays the same, so $\Delta A = \Delta G$.
 :::
 
 @fig:gib-g-against-p shows both curves. The liquid looks flat beside the gas. This is why nobody asks about the pressure when a liquid or a solid reacts, and everybody asks when a gas does.
@@ -53,7 +53,7 @@ Ten times the pressure costs 5.71 kJ for one mole of a gas at 25 °C, wherever y
 
 ## Pressure can move a crossing {#sec:gib-crossing}
 
-Press on ice and water at −1 °C. At 1 bar the ice has the lower $G$, by 22 J for a mole. Both lines go up with the pressure. But ice has the larger volume, 19.65 against 18.02 cm³, so its line climbs faster. At some pressure the water has caught up, and the ice melts, although it is below zero. @exr:gib-pressed-ice lets you compute it. For most substances the solid has the *smaller* volume, and pressure keeps it solid. Chapter 10 makes a map of all such crossings.
+Press on ice and water at −1 °C. At 1 bar the ice has the lower $G$, by 22 J for a mole. Both lines go up with the pressure. But ice has the larger volume, 19.65 against 18.02 cm³, so its line climbs faster. At some pressure the water has caught up, and the ice melts, although it is below zero. @exr:gib-pressed-ice lets you compute it. For most substances the solid has the *smaller* volume, and pressure keeps it solid. Chapter 9 makes a map of all such crossings.
 
 ## The slope of G over T is a heat {#sec:gib-gibbs-helmholtz}
 
@@ -79,7 +79,7 @@ $$ \frac{28.70 - 7.91}{(3.3540-2.8723)\times10^{-3}} = \qty{43.2}{kJ/mol}, $$
 and this is $\Delta H^\circ$. A calorimeter finds 44.0 kJ/mol at 25 °C and 40.7 kJ/mol at 100 °C (@chk:gibbs has the first). Our line runs between the two, and so does its slope. No heat was measured here.
 :::
 
-@fig:gib-g-over-t has five such points. In Chapter 9 the same slope tells a chemist whether warmth helps a reaction, and in Chapter 14 a voltmeter takes the place of the gauge.
+@fig:gib-g-over-t has five such points. In Chapter 13 the same slope tells a chemist whether warmth helps a reaction, and in volume P7 a voltmeter takes the place of the gauge.
 
 ::: figure fig:gib-g-over-t {fig=p3-06-g-over-t width=1}
 Water and its vapour from 0 to 100 °C. The points come from vapour pressures. Their slope is the heat of evaporation. The line is nearly straight, because this heat changes by only a tenth on the way.

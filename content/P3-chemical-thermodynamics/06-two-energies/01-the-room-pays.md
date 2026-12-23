@@ -10,11 +10,11 @@ $$ \Delta S_\mathrm{room} = -\frac{\qty{25690}{J}}{\qty{298.15}{K}} = \qty{-86.2
 
 The sum is $108.7 - 86.2 = +22.5$ J/K. It is above zero, so the salt dissolves by itself.
 
-Now the warm bag. One mole of iron takes oxygen from the air and becomes rust. We write the rust without the water in it: $\ce{Fe + 3/4 O2 -> 1/2 Fe2O3}$. The tables of NBS give $\Delta H^\circ = -412.1$ kJ and $\Delta S^\circ = -137.5$ J/K [@wagman1968]. A gas has gone into a solid, so the bag loses entropy. But the room gets the heat:
+Now the warm bag. One mole of iron takes oxygen from the air and becomes rust. We write the rust without the water in it: $\ce{Fe + 3/4 O2 -> 1/2 Fe2O3}$. The tables of NBS give $\Delta H^\circ = -412.1$ kJ and $\Delta S^\circ = -137.4$ J/K [@wagman1968]. A gas has gone into a solid, so the bag loses entropy. But the room gets the heat:
 
 $$ \Delta S_\mathrm{room} = \frac{\qty{412100}{J}}{\qty{298.15}{K}} = \qty{+1382.2}{J/K}. $$
 
-The sum is $1382.2 - 137.5 = +1244.7$ J/K. In one bag the salt pays and the room is in debt. In the other the room gets so much that the loss of the iron does not matter. @fig:gib-three-views-cold-bag shows the cold bag in three ways.
+The sum is $1382.2 - 137.4 = +1244.8$ J/K. In one bag the salt pays and the room is in debt. In the other the room gets so much that the loss of the iron does not matter. @fig:gib-three-views-cold-bag shows the cold bag in three ways.
 
 ::: figure fig:gib-three-views-cold-bag {fig=p3-06-three-views-cold-bag width=1}
 The cold bag in three views. The hand notices the cold. The ions leave their places in the crystal and spread through the water. The symbols say that $G$ falls.
@@ -61,7 +61,7 @@ The **Helmholtz energy** is $A = U - TS$. It is a function of state. At constant
 The wall decides. In an open cup the pressure is fixed and $G$ falls. In a rigid vessel the volume is fixed and $A$ falls.
 :::
 
-Now multiply the sums of the two bags by $-T$. For the cold bag, $-298.15 \times 0.0225 = -6.71$ kJ. For the warm bag, $-298.15\times1.2447 = -371.1$ kJ. These are the values of $\Delta G^\circ$, up to the rounding: −6.72 kJ and −371.1 kJ. So $\Delta G$ is not a new kind of energy that sits somewhere in the bag. It is the entropy of everything, multiplied by $-T$. The unit is the joule, and the subject is the second law. @fig:gib-room-pays has both parts as bars.
+Now multiply the sums of the two bags by $-T$. For the cold bag, $-298.15 \times 0.0225 = -6.71$ kJ. For the warm bag, $-298.15\times1.2448 = -371.1$ kJ. These are the values of $\Delta G^\circ$, up to the rounding: −6.72 kJ and −371.1 kJ. So $\Delta G$ is not a new kind of energy that sits somewhere in the bag. It is the entropy of everything, multiplied by $-T$. The unit is the joule, and the subject is the second law. @fig:gib-room-pays has both parts as bars.
 
 ::: figure fig:gib-room-pays {fig=p3-06-room-pays width=1 interactive=room-pays}
 Both accounts for four changes at 25 °C, each for one mole. The left bar is the system, the middle bar is the room, the right bar is their sum. Below stands the sum times $-T$, which is $\Delta G^\circ$.
@@ -89,7 +89,7 @@ One more thing has to be kept apart. $\Delta G^\circ$ is the number of the table
 One bag, one $\Delta G^\circ$, and a $\Delta G$ that moves. The values for thin solutions use the rule of volume P2 for ions that do not notice each other.
 :::
 
-So $\Delta G^\circ$ is one number for one equation at one temperature, and it can be above zero for a change that runs. The direction hangs on $\Delta G$ without the circle. Chapter 8 joins the two with a formula, and Chapter 9 makes an equilibrium constant from it.
+So $\Delta G^\circ$ is one number for one equation at one temperature, and it can be above zero for a change that runs. The direction hangs on $\Delta G$ without the circle. Chapter 12 joins the two with a formula and makes an equilibrium constant from it.
 
 ::: check chk:gib-room
 1. @fig:gib-check-hot-or-cold has four changes. Which of them run by themselves at 25 °C? In which one does the room lose entropy?

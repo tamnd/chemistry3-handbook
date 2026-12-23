@@ -12,7 +12,7 @@ The way of a paper into the world. All dates are from his collected papers.
 
 One reader saw at once what it was worth. James Clerk Maxwell spent much time in the last years of his life on a model, with his own hands. It was a surface for a substance like water, with the volume, the entropy and the energy as its three directions. Shortly before his death he sent a cast of it to Gibbs [@gibbs1906, p. xvi]. A tangent plane on this surface does for $V$ and $S$ together what our ruler did for $S$. The slopes of the plane are the pressure and the temperature, and its foot is $G$.
 
-The great reach came later. Wilhelm Ostwald translated the work into German in 1891 and Henry Le Chatelier into French in 1899. On page 87 the quantity that we call $G$ has the letter ζ, and the Helmholtz energy has the letter ψ. Gibbs himself names a forerunner in a footnote: in 1869 the French engineer M. Massieu had already found one function from which all properties of a fluid follow [@gibbs1906, p. 86].
+The great reach came later. Wilhelm Ostwald translated the work into German in 1891 and Henry Le Chatelier into French in 1899. On page 87 the quantity that we call $G$ has the letter ζ, and the Helmholtz energy has the letter ψ. Gibbs himself names a forerunner in a footnote: in 1869 the French engineer Massieu had already found one function from which all properties of a fluid follow [@gibbs1906, p. 86].
 
 ## Whose relations? {#sec:gib-note-maxwell}
 

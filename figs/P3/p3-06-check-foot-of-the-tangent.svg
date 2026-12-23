@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.67pt" height="211pt" viewBox="0 0 300.67 211">
 <!-- figure p3-06-check-foot-of-the-tangent from figs/P3/p3-06-check-foot-of-the-tangent.py, function read_it; fig:gib-check-foot-of-the-tangent -->
-<metadata id="m3-figure">{"name": "p3-06-check-foot-of-the-tangent", "source": "figs/P3/p3-06-check-foot-of-the-tangent.py", "function": "read_it", "labels": ["fig:gib-check-foot-of-the-tangent"], "sha256": "056b972657e5bcc5854b330d92944f9572f5093edb319ee45d31ac55639d472d", "kind": "graph", "alt": "A curve of the energy against the entropy on a grid. Point P lies at 5.5 joules per kelvin and 9 kilojoules, point Q at 14.1 and 12. The tangent at Q meets the energy axis at 6.4 kilojoules."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-check-foot-of-the-tangent", "source": "figs/P3/p3-06-check-foot-of-the-tangent.py", "function": "read_it", "labels": ["fig:gib-check-foot-of-the-tangent"], "sha256": "9e811690a1e8452cca73b2351b9abfe2f0e4ff0cd1883c1c66e54e3d9bcc55f8", "kind": "graph", "alt": "A curve of the energy against the entropy on a grid. Point P lies at 5.5 joules per kelvin and 9 kilojoules, point Q at 14.1 and 12. The tangent at Q meets the energy axis at 6.4 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.07pt" height="176.62pt" viewBox="0 0 368.07 176.62">
 <!-- figure p3-06-gibbs-1876 from figs/P3/p3-06-gibbs-1876.py, function years; fig:gib-gibbs-1876 -->
-<metadata id="m3-figure">{"name": "p3-06-gibbs-1876", "source": "figs/P3/p3-06-gibbs-1876.py", "function": "years", "labels": ["fig:gib-gibbs-1876"], "sha256": "579375f45981c55f26cde436ac8321e984b02dc1407d4fb188760bcd01152c17", "kind": "drawing", "alt": "A line of years from 1835 to 1910. 1839 Gibbs is born in New Haven. 1869 Massieu finds one function. 1876 and 1878 the paper comes out in two parts. 1891 it appears in German by Ostwald, 1899 in French by Le Chatelier. 1903 Gibbs dies in New Haven. 1906 the collected papers come out."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-gibbs-1876", "source": "figs/P3/p3-06-gibbs-1876.py", "function": "years", "labels": ["fig:gib-gibbs-1876"], "sha256": "fae43091ef90b9e877c7bc7b4246c195ded38bb17dbfa8b020d6192d91271904", "kind": "drawing", "alt": "A line of years from 1835 to 1910. 1839 Gibbs is born in New Haven. 1869 Massieu finds one function. 1876 and 1878 the paper comes out in two parts. 1891 it appears in German by Ostwald, 1899 in French by Le Chatelier. 1903 Gibbs dies in New Haven. 1906 the collected papers come out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

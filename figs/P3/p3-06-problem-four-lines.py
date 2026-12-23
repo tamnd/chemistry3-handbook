@@ -5,7 +5,7 @@ from _p3_06 import BAG, GREY, RUST, page, ph, say
 from chb.figlib import FULL, figure
 
 H = 3.2
-LINES = (("C", RUST, "#B45309"), ("A", BAG, "#0E7490"), ("D", (-98.1, 62.9), "#7C3AED"), ("B", (142.7, -68.9), "#334155"))
+LINES = (("C", RUST, "#B45309"), ("A", BAG, "#0E7490"), ("D", (-98.1, 62.9), "#7C3AED"), ("B", (142.7, -68.8), "#334155"))
 
 
 @figure("p3-06-problem-four-lines", size=(FULL, H), kind="graph",

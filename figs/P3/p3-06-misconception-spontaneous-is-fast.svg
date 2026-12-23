@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.51pt" height="190.87pt" viewBox="0 0 297.51 190.87">
 <!-- figure p3-06-misconception-spontaneous-is-fast from figs/P3/p3-06-misconception-spontaneous-is-fast.py, function valleys; fig:gib-misconception-spontaneous-is-fast -->
-<metadata id="m3-figure">{"name": "p3-06-misconception-spontaneous-is-fast", "source": "figs/P3/p3-06-misconception-spontaneous-is-fast.py", "function": "valleys", "labels": ["fig:gib-misconception-spontaneous-is-fast"], "sha256": "4b166c3c52fe68a21bb884578991af132e4d91e88b8440bc1cb27565aba1729a", "kind": "drawing", "alt": "A path between two valleys. The left one, diamond, lies a little higher than the right one, graphite. A high wall stands between them. A ball rests in the left valley. The small difference of the valleys is 2.90 kilojoules per mole. The wall is marked as not to scale."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-misconception-spontaneous-is-fast", "source": "figs/P3/p3-06-misconception-spontaneous-is-fast.py", "function": "valleys", "labels": ["fig:gib-misconception-spontaneous-is-fast"], "sha256": "1ac95206e1a5d93071854c6a13edd3cd7a225838af42bf2b85ceea5fe2dc01d8", "kind": "drawing", "alt": "A path between two valleys. The left one, diamond, lies a little higher than the right one, graphite. A high wall stands between them. A ball rests in the left valley. The small difference of the valleys is 2.90 kilojoules per mole. The wall is marked as not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

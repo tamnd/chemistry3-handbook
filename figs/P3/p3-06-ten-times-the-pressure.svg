@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p3-06-ten-times-the-pressure from figs/P3/p3-06-ten-times-the-pressure.py, function stairs; fig:gib-ten-times-the-pressure -->
-<metadata id="m3-figure">{"name": "p3-06-ten-times-the-pressure", "source": "figs/P3/p3-06-ten-times-the-pressure.py", "function": "stairs", "labels": ["fig:gib-ten-times-the-pressure"], "sha256": "c755a0dce366db037a69700b68100fd75cfe2c0b48bbe41f0b07b6744441b2f1", "kind": "graph", "alt": "The Gibbs energy of a gas against its pressure, zero at 1 bar. Each mark of the pressure axis is ten times the one before: 0.01, 0.1, 1, 10 and 100 bar. The points lie on a straight line, and a staircase of four equal steps of 5.71 kilojoules joins them."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-ten-times-the-pressure", "source": "figs/P3/p3-06-ten-times-the-pressure.py", "function": "stairs", "labels": ["fig:gib-ten-times-the-pressure"], "sha256": "f60b73f3d3a44bd4bca8c3ad854f7c9dda9cff6a7593f51196260248d2000dac", "kind": "graph", "alt": "The Gibbs energy of a gas against its pressure, zero at 1 bar. Each mark of the pressure axis is ten times the one before: 0.01, 0.1, 1, 10 and 100 bar. The points lie on a straight line, and a staircase of four equal steps of 5.71 kilojoules joins them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

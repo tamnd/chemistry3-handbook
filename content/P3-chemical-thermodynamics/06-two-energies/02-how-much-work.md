@@ -81,7 +81,7 @@ This is the choice behind each battery: much work or fast work. Real cells lose 
 
 ## Sugar and a leg {#sec:gib-muscle}
 
-A muscle works at 37 °C all over. There is no hot side and no cold side worth the name, so it cannot be a heat engine. It is a machine of the second kind, one that lives on $\Delta G$. For one mole of glucose that burns to carbon dioxide and liquid water, $\Delta H^\circ = -2805.0$ kJ [@nistglucose2026]. The entropies of the tables give $\Delta S^\circ = +262.3$ J/K [@nistglucose2026; @cox1989], so at 25 °C
+A muscle works at 37 °C all over. There is no hot side and no cold side worth the name, so it cannot be a heat engine. It is another kind of machine, one that lives on $\Delta G$. For one mole of glucose that burns to carbon dioxide and liquid water, $\Delta H^\circ = -2805.0$ kJ [@nistglucose2026]. The entropies of the tables give $\Delta S^\circ = +262.3$ J/K [@nistglucose2026; @cox1989], so at 25 °C
 
 $$ \Delta G^\circ = -2805.0 - 298.15\times0.2623 = \qty{-2883.2}{kJ}. $$
 
