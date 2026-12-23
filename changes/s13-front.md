@@ -1,4 +1,4 @@
 - Added: S13, the front matter and the back matter: the preface, three ways through the book, the kit with the safety rules for all home labs, a test with ten questions, two pages for teachers and parents, the milestone with germanium under a coin, its solution, five tables, a list of words with their Vietnamese forms, and the credits of the photographs. Seven figures.
 - Fixed: S13, Chapters 11 and 12: the table of Problem 11.16 no longer breaks over a page, and the three clocks for rocks are a list.
 - Fixed: S13, the labs of Chapters 10 and 11: a splash in an eye is rinsed at once and the call comes during the rinsing; gloves without latex for people with an allergy.
-- Changed: S13, the page budget: Chapter 1 has 36 pages, Chapter 10 has 39, the front and back matter has 38, and the volume has 440 in place of 414.
+- Changed: The page budget of S13 is counted in the draft of the whole volume: 514 pages, of which 438 are the twelve chapters, 38 the front matter, the back matter and the index, and 38 the solutions.
