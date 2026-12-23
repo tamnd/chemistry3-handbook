@@ -1383,6 +1383,107 @@ entries:
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: separator
+    vi: dấu phân cách
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: field (of a line)
+    vi: trường
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: row
+    vi: hàng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: column
+    vi: cột
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: head (of a file)
+    vi: phần đầu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: gap (in a table)
+    vi: chỗ trống
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: reader (program)
+    vi: chương trình đọc
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: raw data
+    vi: dữ liệu thô
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: raw file
+    vi: tệp thô
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: metadata
+    vi: siêu dữ liệu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: check value
+    vi: giá trị kiểm tra
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: packed line
+    vi: dòng nén
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: semicolon
+    vi: dấu chấm phẩy
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: tab
+    vi: tab
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+    kept: true
+  - en: plain-text editor
+    vi: trình soạn thảo văn bản thuần
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: read-only
+    vi: chỉ đọc
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: sensor
+    vi: cảm biến
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: pixel
+    vi: điểm ảnh
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: gain (of a sensor)
+    vi: hệ số khuếch đại
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: licence
+    vi: giấy phép
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: repository
     vi: kho mã
     home: F5

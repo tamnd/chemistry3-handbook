@@ -1301,11 +1301,13 @@
 - id: metadata
   term:
     en: metadata
+    vi: siêu dữ liệu
   home: F5/03-files-from-instruments/04-what-the-file-does-not-say
   prerequisites: [raw-data]
 - id: jcamp-dx
   term:
     en: JCAMP-DX
+    vi: JCAMP-DX
   home: F5/03-files-from-instruments/03-a-spectrum-in-53-characters
   prerequisites: [metadata]
 - id: lightness
