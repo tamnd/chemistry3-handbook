@@ -22,7 +22,7 @@ def named(m):
 
 assert [named(edge(10 ** n)) for n in STEPS[1:]] == ["2.6 nm", "26 nm", "2.6e+02 nm", "2.6 µm", "26 µm", "0.26 mm", "2.6 mm"]
 assert named(edge(N_A)) == "2.2 cm"
-SEEN = (["one", "atom"], ["no eye", "sees it"], ["no eye", "sees it"], ["no eye", "sees it"], ["a good", "microscope"], ["a good", "microscope"], ["a grain", "of sand"],
+SEEN = (["one", "atom"], ["no eye", "sees it"], ["no eye", "sees it"], ["no eye", "sees it"], None, None, ["a grain", "of sand"],
         ["a crumb"], ["as wide as", "a finger"])
 
 
@@ -43,4 +43,7 @@ def ladder(c):
         c.circle((x, 3.0), 0.07, color=MARK, fill=MARK, width=0.4)
         c.label((x, 4.95), "1" if k == 0 else (sci(N_A) if last else rf"10^{{{STEPS[k]}}}"), pos="center", size="small" if last else "", color=MARK if last else "ink")
         c.text((x, 2.4), "" if k == 0 else named(edge(N_A if last else 10 ** STEPS[k])).replace("2.6e+02", "260"), pos="center", size="small")
-        words(c, x, 1.5, SEEN[k], pos="center", size="small")
+        if SEEN[k]:
+            words(c, x, 1.5, SEEN[k], pos="center", size="small")
+    c.segment((4.1 * w, 1.85), (5.9 * w, 1.85), color=MARK, width=0.8)          # one text for two steps
+    words(c, 5 * w, 1.5, ["only a good", "microscope"], pos="center", size="small")
