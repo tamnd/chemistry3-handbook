@@ -25,7 +25,7 @@ A ball is an atom, and a toothpick is one shared pair. You need about 40 minutes
 - **Count:** take 20 toothpicks, no more. Do not break them. Count sticks and balls at the start and at the end. None stays on the floor.
 - **Not for food:** nobody eats the clay, and nobody puts a used stick in the mouth. Some modelling clay has wheat in it. Read the pack if one of you has an allergy.
 - **Wear:** nothing special. You do not need safety glasses when nobody bends, breaks or throws a stick.
-- **At the end:** wash your hands. Put the sticks into a closed box or a bag before they go into the bin. The clay goes back into its pack.
+- **At the end:** wash your hands. Put the sticks into a closed box or a bag before they go into the bin. The clay goes back into its pack, and the pack goes to a place that a small child cannot reach.
 - **If something goes wrong:** if a stick goes into an eye, do not pull it out and do not rub. If a person has a piece in the throat and cannot breathe or speak, act at once. If a person has swallowed a stick or a piece of it, do not make them vomit. In all three cases call the emergency number of your country at once. Write the number here before you start: ______
 
 :::
@@ -35,7 +35,7 @@ Use finished modelling clay from a shop, in two colours. Make six balls of about
 **The cage.**
 
 1. Lay three large balls on the table and join them to a triangle. How many sticks?
-2. Push three sticks into the fourth ball from below, like the legs of a stool. Set it on the triangle, one leg into each ball.
+2. Lay the fourth ball on the table. Push three sticks down into it, so that it looks like a stool on its head. Then hold the ball at its sides, turn it over, and set it on the triangle, one leg into each ball.
 3. Count the sticks that touch each ball. Turn the model. Can you tell which ball was the last one?
 4. Hold the model at two balls and push gently from the side. Does it fold?
 
@@ -46,8 +46,8 @@ Use finished modelling clay from a shop, in two colours. Make six balls of about
 
 **The cage of the oxide.**
 
-7. Build a triangle again, but put a small ball into the middle of each side. For each side you need two sticks now.
-8. Set the fourth large ball above it, with three small balls on the way. Count sticks and balls, and write the formula.
+7. Build a triangle again, but put a small ball into the middle of each side. For each side you need two sticks now. As before, each stick goes down into a ball that lies on the table.
+8. Let the triangle lie on the table. Push one stick down into each of its large balls, and set a small ball on each of the three. Get the fourth large ball ready as in step 2, turn it over, and set it on the three small balls. Count sticks and balls, and write the formula.
 
 | Model | Large balls | Sticks | Closed? |
 | --- | --: | --: | --- |
@@ -70,6 +70,6 @@ Use finished modelling clay from a shop, in two colours. Make six balls of about
 
 **It did not work?**
 
-- *The fourth ball does not reach.* The three sticks lean too far out. Take them out, and push them in closer to the middle and steeper.
+- *The fourth ball does not reach.* The three sticks lean too far out. Take the ball off, lay it on the table again, and take the sticks out. Then push them down into it closer to the middle and steeper.
 - *The balls slide off.* They are too soft or too large. Put the clay in a cool place for ten minutes.
 - *The oxide sinks down.* Let it lie on one side. Only the count matters.

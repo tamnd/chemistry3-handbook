@@ -31,7 +31,7 @@ Nitrogen and phosphorus go their own ways here too. At +5 nitrogen holds three o
 Which form of phosphate is in water at which pH. Two curves cross where the pH is equal to a $\mathrm{p}K_\mathrm{a}$. We used 2.15, 7.20 and 12.35.
 :::
 
-The three protons of phosphoric acid leave one after the other, each about five units of pH after the one before. @fig:pho-with-ph shows what this means. In your blood, at pH 7.4, there are two forms side by side: 39 percent $\ce{H2PO4-}$ and 61 percent $\ce{HPO4^2-}$. Such a pair works as a buffer. P2 uses it for exactly this, and there you find how its $\mathrm{p}K_\mathrm{a}$ moves with the temperature (@fig:buf-phosphate-pk2). The ion $\ce{PO4^3-}$, which stands in so many formulas of salts, hardly exists in your blood at all. In the solid of your bones it does, where calcium holds it (@ex:sal-calcium-phosphate).
+The three protons of phosphoric acid leave one after the other, each about five units of pH after the one before. @fig:pho-with-ph shows what this means. At pH 7.4, the pH of your blood, two forms are there side by side. In a thin solution they are 39 percent $\ce{H2PO4-}$ and 61 percent $\ce{HPO4^2-}$. In the blood itself the many other ions lower the $\mathrm{p}K_\mathrm{a}$ to about 6.8, as in @lab:buf-phosphate, and the shares are about one fifth and four fifths. Such a pair works as a buffer. P2 uses it for exactly this, and there you find how its $\mathrm{p}K_\mathrm{a}$ moves with the temperature (@fig:buf-phosphate-pk2). The ion $\ce{PO4^3-}$, which stands in so many formulas of salts, hardly exists in your blood at all. In the solid of your bones it does, where calcium holds it (@ex:sal-calcium-phosphate).
 
 ## Units in a chain {#sec:pho-chains}
 

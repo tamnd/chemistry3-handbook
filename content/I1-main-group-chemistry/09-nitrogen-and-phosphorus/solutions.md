@@ -44,7 +44,7 @@ title: Solutions
 ::: solution exr:pho-name-the-number
 $\ce{N2O}$ +1, $\ce{N2O4}$ +4, $\ce{HNO2}$ +3, $\ce{PH3}$ −3, $\ce{P4O6}$ +3, $\ce{H3PO3}$ +3, $\ce{H4P2O7}$ +5, $\ce{P3O10^5-}$ +5. In the last one $3x - 20 = -5$, so $x = 5$.
 
-There are two pairs. $\ce{P4O6}$ and $\ce{H3PO3}$ have +3: the acid is the oxide with water, and water changes no oxidation number. $\ce{H4P2O7}$ and the triphosphate have +5. (Nitrous acid has +3 as well.)
+There are two groups. $\ce{HNO2}$, $\ce{P4O6}$ and $\ce{H3PO3}$ have +3. The last two belong together: the acid is the oxide with water, and water changes no oxidation number. $\ce{H4P2O7}$ and the triphosphate have +5.
 :::
 
 ::: solution exr:pho-four-acids

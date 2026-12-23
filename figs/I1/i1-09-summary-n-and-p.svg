@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure i1-09-summary-n-and-p from figs/I1/i1-09-labs-and-problems.py, function summary; fig:pho-summary -->
-<metadata id="m3-figure">{"name": "i1-09-summary-n-and-p", "source": "figs/I1/i1-09-labs-and-problems.py", "function": "summary", "labels": ["fig:pho-summary"], "sha256": "845b893fb930040754f4569ff9bb566d9c14b502b17aef7f9910b49a19e2a128", "kind": "drawing", "alt": "A table with two columns, nitrogen and phosphorus. Bonds of the atom: one triple bond, 945 kJ/mol; three single bonds, 200 each. The element: a gas of pairs; cages, nets and sheets. Reacts with oxygen: hardly, and takes in heat; easily, and gives off heat. Oxides: small molecules, NO and NO2; cages, P4O6 and P4O10. The acid: HNO3, one proton, takes electrons; H3PO4, three protons, hardly takes any. Where it comes from: air; rock."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-summary-n-and-p", "source": "figs/I1/i1-09-labs-and-problems.py", "function": "summary", "labels": ["fig:pho-summary"], "sha256": "6db62afdb1610bd8272a278eab92a2819595d85cc42fe854481131aa02a1204f", "kind": "drawing", "alt": "A table with two columns, nitrogen and phosphorus. The atom makes: one triple bond, 945 kJ/mol; three single bonds, 200 each. The element: a gas of pairs; cages, nets and sheets. Reacts with oxygen: hardly, and takes in heat; easily, and gives off heat. Oxides: small molecules, NO and NO2; cages, P4O6 and P4O10. The acid: HNO3, one proton, takes electrons; H3PO4, three protons, hardly takes any. Where it comes from: air; rock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -501,21 +501,21 @@
 <use xlink:href="#glyph-0-16" x="323.918" y="27.059"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="30.503" y="54.026"/>
-<use xlink:href="#glyph-0-15" x="33.324" y="54.026"/>
-<use xlink:href="#glyph-0-2" x="38.127" y="54.026"/>
+<use xlink:href="#glyph-0-3" x="24.146" y="54.026"/>
+<use xlink:href="#glyph-0-15" x="26.967" y="54.026"/>
+<use xlink:href="#glyph-0-2" x="31.771" y="54.026"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="44.35" y="54.026"/>
-<use xlink:href="#glyph-0-3" x="48.43" y="54.026"/>
-<use xlink:href="#glyph-0-0" x="51.251" y="54.026"/>
-<use xlink:href="#glyph-0-14" x="55.75" y="54.026"/>
+<use xlink:href="#glyph-0-18" x="37.993" y="54.026"/>
+<use xlink:href="#glyph-0-3" x="42.073" y="54.026"/>
+<use xlink:href="#glyph-0-0" x="44.894" y="54.026"/>
+<use xlink:href="#glyph-0-14" x="49.394" y="54.026"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="65.035" y="54.026"/>
-<use xlink:href="#glyph-0-5" x="67.392" y="54.026"/>
-<use xlink:href="#glyph-0-11" x="69.812" y="54.026"/>
-<use xlink:href="#glyph-0-2" x="74.383" y="54.026"/>
+<use xlink:href="#glyph-0-14" x="58.679" y="54.026"/>
+<use xlink:href="#glyph-0-18" x="65.732" y="54.026"/>
+<use xlink:href="#glyph-0-11" x="69.811" y="54.026"/>
+<use xlink:href="#glyph-0-2" x="74.382" y="54.026"/>
 <use xlink:href="#glyph-0-16" x="78.373" y="54.026"/>
 </g>
 <g fill="#1f2328">

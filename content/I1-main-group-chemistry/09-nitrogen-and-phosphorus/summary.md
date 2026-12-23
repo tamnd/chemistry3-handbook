@@ -23,7 +23,7 @@ Three things are worth more than the chemistry around them. A waxy lump that you
 | Formula | What it is good for | When it fails |
 | ------------------------ | ------------------------ | ------------------------ |
 | $2\,E(\ce{E#E})$ against $6\,E(\ce{E-E})$ | pairs or a cage | when the two bills differ by less than the prices are sure |
-| $T = \Delta H^\circ/\Delta S^\circ$ | the temperature at which a pair and its halves are in balance at 1 atm | when both change much with the temperature |
+| $T = \Delta H^\circ/\Delta S^\circ$ | the temperature at which a pair and its halves are in balance, each at 1 atm | when both change much with the temperature |
 | chain $\ce{P_{n}O_{3n+1}}$ with $-(n+2)$, ring $\ce{P_{n}O_{3n}}$ with $-n$ | formula and charge of a condensed phosphate without protons | when chains branch |
 | $m(\ce{P}) = 0.436\,m(\ce{P2O5})$ | from a label to the element | |
 | reserves/production | what is known against what is used | never a date: both numbers move |

@@ -33,7 +33,7 @@ One mole of $\ce{P4}$ has a mass of 123.9 g. So one gram gives $2984/123.9 = \qt
 Coal holds more heat for each gram. What makes phosphorus dangerous is not the amount of heat. It starts by itself, its smoke bites, and its vapour is a poison.
 :::
 
-A warning belongs here. On some coasts pieces of white phosphorus have been washed up, and people picked them up because they did not know what they were [@wikipediaallotropesp2026]. A yellowish, waxy lump on a beach is not a toy and may be no amber. Leave a lump that you do not know where it is, keep others away, and call the police or the fire service.
+A warning belongs here. On some coasts pieces of white phosphorus have been washed up, and people picked them up because they did not know what they were [@wikipediaallotropesp2026]. A yellowish, waxy lump on a beach is not a toy and may be no amber. Leave a lump that you do not know where it is, and never put one into a pocket, for it can begin to burn there. Keep others away, and call the police or the fire service.
 
 ## Three faces of one element {#sec:pho-three-faces}
 
@@ -50,7 +50,7 @@ Let your eye go from left to right in @fig:pho-three-phosphoruses. The number of
 ::: example ex:pho-three-faces (How far down)
 The table gives the heats of the three solids against the white one, for one mole of atoms [@wagman1968]: white 0, red −17.6 and black −39.3 kJ/mol. Four atoms that go from white to black give $4 \times 39.3 = \qty{157}{kJ}$. So white phosphorus lies highest. It is the form that appears first, when vapour gets cold, and it stays because the cage has to break before anything else can happen.
 
-The two numbers are heats. For the order at room temperature they are enough here, since the entropies differ by less than 20 J/(K mol), and that is less than 6 kJ/mol at 25 °C.
+The two numbers are heats. Are they enough for the order at room temperature? The table has the entropy of the white form, 41.1 J/(K mol), and of the red one, 22.8. At 25 °C the difference is worth 5.5 kJ/mol, less than the 17.6. For the black form it has none. But no entropy is below zero, so black can lose at most 12.3 kJ/mol against white and 6.8 against red. The order stays.
 :::
 
 ::: figure fig:pho-ladder {fig=i1-09-faces-of-phosphorus-ladder width=0.9}

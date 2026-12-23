@@ -89,17 +89,17 @@ def with_ph(c):
     c.label((1.4, 6.95), r"\text{share}\ (\%)", pos="right", gap=0, size=FINE)
     c.label((12.3, 0.25), r"\text{pH}", pos="center", gap=0, size=FINE)
     xs = np.linspace(0, 14, 281)
-    looks = (("ink", "dotted", ce("H3PO4"), 0.75, 88, "right"), ("#2563EB", "solid", ce("H2PO4^-"), 4.7, 91, "center"),
-             (BROWN, "solid", ce("HPO4^2-"), 9.8, 91, "center"), (MARK, "dashed", ce("PO4^3-"), 13.35, 91, "center"))
+    looks = (("ink", "dotted", ce("H3PO4"), 0.2, 58, "right"), ("#2563EB", "solid", ce("H2PO4^-"), 4.7, 84, "center"),
+             (BROWN, "solid", ce("HPO4^2-"), 9.8, 84, "center"), (MARK, "dashed", ce("PO4^3-"), 13.35, 48, "center"))
     for i, (colour, dash, name, x, y, pos) in enumerate(looks):
         c.path(f.pts(xs, [parts(x)[i] for x in xs]), color=colour, width=2.0, dash=dash)
         c.label(f(x, y), name, pos=pos, gap=0, color=colour, size="small", halo=True)
     a, b = parts(7.4)[1], parts(7.4)[2]
-    c.segment(f(7.4, 0), f(7.4, b), color="muted", width=1.0, dash="dashed")
+    c.segment(f(7.4, 0), f(7.4, 103), color="muted", width=1.0, dash="dashed")
     for v, printed, colour, pos in ((a, 39, "#2563EB", "right"), (b, 61, BROWN, "right")):
         c.circle(f(7.4, v), 0.1, fill=colour, color="ink", width=0.6)
         c.label(f(7.4, v), say(v, printed), pos=pos, gap=6, color=colour, size="small", halo=True)
-    c.label(f(7.4, 8), r"\text{blood, }7.4", pos="right", gap=4, size=FINE, halo=True)
+    c.label(f(7.4, 109), r"\text{pH }7.4", pos="center", gap=0, size=FINE)
 
 
 def triangle(c, x, y, s, up=1, turn=None):

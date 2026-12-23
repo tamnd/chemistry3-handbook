@@ -21,7 +21,7 @@ The second is known well: *breaking a bond gives energy.* More than 600 students
 
 The third is the label. Half of a class will take 16 percent for phosphorus. Do the sum with a real label from a garden shop as a photograph. Do not bring the sack.
 
-Do not show white phosphorus, and do not show how a match was made in earlier times. The tube with the brown gas belongs to a school that has one, stays sealed, and is shown by the teacher. A cracked tube is not used. The photographs and the drawings of this chapter are enough for the lesson.
+Do not show white phosphorus, and do not show how a match was made in earlier times. The tube with the brown gas belongs to a school that has one, stays sealed, and is shown by the teacher. A cracked tube is not used. If the tube ever breaks, everybody leaves the room at once. Whoever has breathed the brown gas sees a doctor the same day, also when nothing hurts, because the harm to the lungs can come hours later [@wikipediano22026]. The photographs and the drawings of this chapter are enough for the lesson.
 
 The lab with clay has its own safety box (@lab:pho-four-corners). No child under six years is in the room. The data lab needs paper only (@lab:pho-a-sack-and-a-lake). Neither of the two is tested by a person yet.
 
@@ -30,12 +30,12 @@ When you talk about the match makers, somebody may ask for pictures of the illne
 
 ## Where the numbers come from
 
-- *Heats and bonds.* All are from the free tables of the National Bureau of Standards of 1968 [@wagman1968], at 25 °C. A program read them from the images of the pages, and no person has compared them. Each price of a bond is a mean from the one substance that the text names. The price for $\ce{N-N}$ comes from hydrazine and holds the bond $\ce{N-H}$ of ammonia.
+- *Heats and bonds.* All are from the free tables of the National Bureau of Standards of 1968 [@wagman1968], at 25 °C. A program read them from the images of the pages, and no person has compared them. Each price of a bond is a mean from the one substance that the text names. The price for $\ce{N-N}$ comes from hydrazine and holds the bond $\ce{N-H}$ of ammonia. The price for $\ce{P-O}$, 366 kJ, comes from solid $\ce{P4O6}$. So a small part of it is the pull between the cages of the solid.
 - *The tetrahedron of nitrogen.* Its place on the ladder is an estimate with the price of hydrazine. The narrow angles would lift it further.
 - *Overlap.* The curves of @fig:pho-side-overlap were computed for this book with the simplest clouds. They show a trend and no measured strength.
 - *The brown gas.* The shares of single molecules come from $\Delta H^\circ$ and $\Delta S^\circ$ of 25 °C, used for all temperatures, at a total pressure of 1 atm. In a closed tube the pressure changes a little, so a real tube has slightly other shares.
 - *Red and black phosphorus.* The table prints one value for each. Red phosphorus has several forms, and their heats differ.
-- *Phosphate and pH.* The curves use 2.15, 7.20 and 12.35 for dilute solutions at 25 °C. In blood and in sea water the salts move them.
+- *Phosphate and pH.* The curves use 2.15, 7.20 and 12.35 for dilute solutions at 25 °C. In blood and in sea water the salts move them. The 6.8 for blood is the constant of a buffer with about as many ions.
 - *Rock.* Production and reserves are from nine yearly sheets of the United States Geological Survey [@usgsphosphate2025; @usgsphosphate2000]. The production of the last year in each sheet is an estimate.
 - *Flows.* They are from one figure of a thesis, and its author warns of large uncertainty [@cordell2010]. They describe the world of about 2005 to 2008 and not today.
 - *Schindler's lake.* We read the abstract of the paper [@schindler1974] and an encyclopedia [@wikipediaela2026]. The famous photograph is not free, so we drew the lake.

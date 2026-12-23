@@ -16,7 +16,7 @@ White phosphorus is made of molecules $\ce{P4}$. @fig:pho-three-views shows one.
 The molecule $\ce{P4}$ from two sides. All six edges are 219.9 pm long, and the angle in each corner is 60°.
 :::
 
-The edges are 219.9 pm long [@wikipediaallotropesp2026]. Look at the angle in @fig:pho-tetrahedron. It is 60°. That is narrow for an atom that would like about 100°, as in most of its compounds. Keep this in mind. We come back to the narrow angle in an exercise, and the answer there is a surprise.
+The edges are 219.9 pm long [@wikipediaallotropesp2026]. Look at the angle in @fig:pho-tetrahedron. It is 60°. That is narrow for an atom that has about 100° in most of its compounds. Keep this in mind. We come back to the narrow angle in an exercise, and the answer there is a surprise.
 
 Why does nitrogen not do this? And why does phosphorus not make a gas of pairs $\ce{P2}$? You need four prices.
 
@@ -66,7 +66,7 @@ For nitrogen the later pairs are worth more than twice the first. For phosphorus
 Many books give the reason in one sentence: "Below period 2 the atoms are too large, so their clouds do not overlap sideways." We computed it with the simplest clouds, as in Chapter 8, and @fig:pho-side-overlap has the result. In $\ce{N2}$ the sideways overlap is 0.28. In $\ce{P2}$ it is 0.25. That is less, but not by much. So the overlap by itself does not explain why the price falls from 394 to 142.
 
 ::: figure fig:pho-side-overlap {fig=i1-09-side-overlap-fades width=1}
-Two clouds that stand side by side, for nitrogen and for phosphorus, both at the distance of the triple bond and at one scale. The overlap $S$ is our own arithmetic with the simplest clouds.
+Two clouds that stand side by side, for nitrogen and for phosphorus, both at the distance of the triple bond and at one scale. Each line holds nine tenths of its cloud. The overlap $S$ is our own arithmetic with the simplest clouds.
 :::
 
 Two more things must be in the answer. First, the electrons of phosphorus are farther from the nuclei. The middle of the bond in $\ce{P2}$ is 95 pm from each nucleus, and in $\ce{N2}$ it is 55. A shared pair pays because both nuclei pull on it, and from farther away they pull less. Second, look at the *first* column. The single bond of nitrogen is weak, weaker than the one of phosphorus. Two small atoms with a lone pair each stand close together there, and the lone pairs push. So nitrogen is driven from one side and drawn from the other: its single bond is poor and its triple bond is rich.
@@ -111,7 +111,7 @@ Three ways in which nitrogen from the air gets into compounds. In a flash of lig
 
 @fig:pho-doors has three answers. In a flash of lightning the air gets so hot that molecules break, and some nitrogen comes down with the rain as nitrate. In small knots on the roots of beans and clover live bacteria, and one of their enzymes takes $\ce{N2}$ apart step by step at the temperature of the soil. And in factories nitrogen meets hydrogen on iron and becomes ammonia. That is the process of Haber and Bosch, and P2 follows it with its numbers (@fig:far-haber-loop). In 2024 the world made ammonia with 150 million tonnes of nitrogen in it [@usgsnitrogen2025]. Most of it goes to fields (@sec:far-what-for).
 
-None of the three pulls the molecule apart in one go, as our bill does. The enzyme and the iron hold on to the atoms while the bond lets go. The bill still adds up to the same sum, but no single step costs 945.
+The enzyme and the iron do not pull the molecule apart in one go, as our bill does. They hold on to the atoms while the bond lets go. The bill still adds up to the same sum, but none of their steps costs 945.
 
 ::: check chk:three-bonds-or-one
 1. @fig:pho-check-foretell has four invented elements of group 15. Which are a gas of pairs, and which a solid of tetrahedra?

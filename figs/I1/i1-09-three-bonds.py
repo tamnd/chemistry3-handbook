@@ -173,6 +173,19 @@ def choose(c):
     c.text((zero, 0.25), "kJ for four moles of atoms", pos="center", gap=0, size=FINE)
 
 
+def level(n, z, share):
+    """The height of the wave (in atomic units) whose line holds this share of the cloud."""
+    r, ct = np.linspace(0.0005, 16, 4000), (np.arange(400) + 0.5) / 400
+    norm = (2 * z) ** (n + 0.5) / math.sqrt(math.factorial(2 * n)) * math.sqrt(3 / (4 * math.pi))
+    f = np.outer(norm * r ** (n - 1) * np.exp(-z * r), ct)
+    part = f ** 2 * (r ** 2)[:, None] * 4 * math.pi * (r[1] - r[0]) / 400
+    assert abs(part.sum() - 1) < 1e-4
+    lo, hi = 0.0, f.max()
+    for _ in range(40):
+        lo, hi = ((lo + hi) / 2, hi) if part[f >= (lo + hi) / 2].sum() > share else (lo, (lo + hi) / 2)
+    return lo
+
+
 def cloud(n, z, level):
     """The edge of a cloud that points up, in pm: where its wave has the height `level` (in atomic units)."""
     norm = (2 * z) ** (n + 0.5) / math.sqrt(math.factorial(2 * n)) * math.sqrt(3 / (4 * math.pi))
@@ -189,16 +202,16 @@ def cloud(n, z, level):
     return outer + inner
 
 
-@figure("i1-09-side-overlap-fades", size=(FULL, 2.6), kind="orbital",
+@figure("i1-09-side-overlap-fades", size=(FULL, 2.95), kind="orbital",
         alt="Two pairs of clouds on one scale. Left, two nitrogen atoms 110 pm apart: the clouds above and below the line of the atoms lie "
             "far inside each other, S = 0.28. Right, two phosphorus atoms 189 pm apart: the clouds are larger and stand farther apart, S = "
-            "0.25.")
+            "0.25. Each line holds nine tenths of its cloud.")
 def overlap(c):
-    page(c, FULL, 2.6)
+    page(c, FULL, 2.95)
     k = 0.0125
     for x, s, n, z, pm, printed, colour in ((3.1, "N", 2, 1.95, 109.8, 0.28, "#2563EB"), (9.75, "P", 3, 1.6, 189.3, 0.25, "#C2620C")):
-        y = 3.45
-        edge = cloud(n, z, 0.1)
+        y = 4.25
+        edge = cloud(n, z, level(n, z, 0.9))
         for q in (-1, 1):
             at = np.array([x + q * k * pm / 2, y])
             for up in (-1, 1):
@@ -209,7 +222,7 @@ def overlap(c):
             el.atom(c, (x + q * k * pm / 2, y), s, r=0.16, show="none")
         c.label((x, 0.95), rf"{pm:.1f}\,\mathrm{{pm}}", pos="center", gap=0, size="small")
         c.label((x, 0.35), rf"S = {say(side_by_side(n, z, n, z, pm), printed, 2, 0.006)}", pos="center", gap=0, color=MARK)
-        c.label((x - 2.65, 6.0), ce(s), pos="center", gap=0, size="Large")
+        c.label((x - 2.65, 6.75), ce(s), pos="center", gap=0, size="Large")
 
 
 @figure("i1-09-misconception-lazy-atom", size=(FULL, 2.2), kind="drawing",

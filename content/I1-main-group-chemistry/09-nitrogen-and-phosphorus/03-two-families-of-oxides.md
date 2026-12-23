@@ -2,17 +2,17 @@
 title: Two families of oxides
 ---
 
-Both elements make oxides from +1 to +5. Write the formulas beside each other and they look alike: $\ce{N2O3}$ and $\ce{P2O3}$, $\ce{N2O5}$ and $\ce{P2O5}$. But the oxides of nitrogen are small molecules, most of them gases, and some of them have an odd electron. The oxides of phosphorus are cages of ten and more atoms, and the formulas of the old books are only half of the truth.
+Nitrogen makes oxides at every step from +1 to +5, and phosphorus at +3, at +5 and between them. Write the formulas beside each other and they look alike: $\ce{N2O3}$ and $\ce{P2O3}$, $\ce{N2O5}$ and $\ce{P2O5}$. But the oxides of nitrogen are small molecules, most of them gases, and some of them have an odd electron. The oxides of phosphorus are cages of ten and more atoms, and the formulas of the old books are only half of the truth.
 
 ## An electron without a partner {#sec:pho-odd-electron}
 
 Count the outer electrons of nitrogen monoxide, $\ce{NO}$: five from nitrogen and six from oxygen, eleven. For nitrogen dioxide, $\ce{NO2}$: five and twice six, seventeen. Both are odd. Whatever you do with pairs, one electron stays without a partner. Such a particle is a radical (@def:rad-radical). F4 marked these two with a dot when it named the five oxides of nitrogen (@fig:sal-nitrogen-oxides).
 
 ::: figure fig:pho-odd-electron {fig=i1-09-odd-electron width=1}
-Three oxides of nitrogen with all outer electrons. The dot that stands by itself has no partner. For $\ce{NO2}$ this is one of two equal drawings: the double bond could as well be on the other side.
+Three oxides of nitrogen with all outer electrons. The dot that stands by itself has no partner. For $\ce{NO2}$ this is one of two equal drawings: the double bond could as well be on the other side. A small plus or minus is the formal charge of an atom.
 :::
 
-In @fig:pho-odd-electron the odd electron of $\ce{NO2}$ sits mostly on the nitrogen. So what would two such molecules do when they meet? They would put the two odd electrons together and make a bond, N to N. They do this, and you can watch it, for the single molecule is brown and the pair has no colour.
+In @fig:pho-odd-electron the odd electron of $\ce{NO2}$ stands on the nitrogen. In the real molecule it is spread out, but more of it sits on the nitrogen than on either oxygen. So what would two such molecules do when they meet? They would put the two odd electrons together and make a bond, N to N. They do this, and you can watch it, for the single molecule is brown and the pair has no colour.
 
 ::: figure fig:pho-warm-and-cold {fig=i1-09-cold-pale-warm-brown width=0.9}
 One closed tube at two temperatures. In the cold most molecules are pairs, $\ce{N2O4}$, and the gas is pale. In the warm most are single, $\ce{NO2}$, and it is brown.
@@ -22,14 +22,16 @@ A sealed tube with this gas stands in many collections of schools. @fig:pho-warm
 
 ::: example ex:pho-brown-gas (Where the balance lies)
 $$ \ce{2 NO2(g) <=> N2O4(g)} \qquad \Delta H^\circ = \qty{-57.2}{kJ/mol} \qquad \Delta S^\circ = \qty{-175.7}{J/(mol.K)} $$
-A bond is made, so heat comes out. Two molecules become one, so entropy goes down. The two are equal at
+A bond is made, so heat comes out. Two molecules become one, so entropy goes down. The two are worth the same at
 $$ T = \frac{\Delta H^\circ}{\Delta S^\circ} = \frac{\qty{57200}{J/mol}}{\qty{175.7}{J/(mol.K)}} = \qty{326}{K}, $$
-which is 52 °C. Below it the bond wins and pairs lead, above it the entropy wins and single molecules lead. For 1 atm in the tube the shares of single molecules are 12 percent at 0 °C, 31 percent at 25 °C, 70 percent at 60 °C and 94 percent at 100 °C.
+which is 52 °C. Here $K = 1$: the two gases are in balance when *each* of them has a pressure of 1 atm. Below this temperature the bond gains, above it the entropy gains.
+
+The tube has 1 atm for both together, and less pressure helps the single molecules. So at this temperature already 62 percent of its molecules are single, and half and half comes at 42 °C. The share is 12 percent at 0 °C, 31 percent at 25 °C, 70 percent at 60 °C and 94 percent at 100 °C.
 :::
 
 Look at the size of the bond: 57 kJ/mol. The bond $\ce{N-N}$ in hydrazine has 158. When two radicals join, a bond comes out, but each molecule had spread its odd electron over the oxygens too, and it gives up this advantage. That is why a warm hand is enough to change the colour.
 
-And why does $\ce{NO}$ not join in the same way, with its eleven electrons? In its case the bond that could come is even weaker, since the odd electron already strengthens the bond between N and O. So nitrogen monoxide stays single in the gas at room temperature. It is a radical that you make in your own body, in small amounts, as a signal that widens blood vessels. That story belongs to B4.
+And why does $\ce{NO}$ not join in the same way, with its eleven electrons? Count the bonds. In $\ce{NO}$ the odd electron belongs to both atoms and is worth half a bond, so the bond counts two and a half. Two molecules have five. A pair $\ce{O=N-N=O}$ has two double bonds and one single bond, and that is five again. The pair gains nearly nothing, and it loses entropy. So nitrogen monoxide stays single in the gas at room temperature. It is a radical that you make in your own body, in small amounts, as a signal that widens blood vessels. That story belongs to B4.
 
 ::: figure fig:pho-brown-city {fig=i1-09-brown-over-a-city width=0.85}
 Sunlight and smog over Los Angeles, photographed for the environmental agency of the United States in September 1973. Old colour film changes its colours with the years. So the red of this slide proves nothing about the colour of the air.

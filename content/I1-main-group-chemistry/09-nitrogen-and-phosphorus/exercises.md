@@ -7,7 +7,7 @@ Prices of bonds are in @sec:pho-two-bills, the law is @law:pho-second-row. Molar
 ## First steps
 
 ::: exercise exr:pho-name-the-number {level=1 kind=computation}
-Give the oxidation number of nitrogen or phosphorus in $\ce{N2O}$, $\ce{N2O4}$, $\ce{HNO2}$, $\ce{PH3}$, $\ce{P4O6}$, $\ce{H3PO3}$, $\ce{H4P2O7}$ and $\ce{P3O10^5-}$. Which two of them have the same number although their formulas look so different?
+Give the oxidation number of nitrogen or phosphorus in $\ce{N2O}$, $\ce{N2O4}$, $\ce{HNO2}$, $\ce{PH3}$, $\ce{P4O6}$, $\ce{H3PO3}$, $\ce{H4P2O7}$ and $\ce{P3O10^5-}$. Which of them have the same number, although their formulas look so different?
 :::
 
 ::: exercise exr:pho-four-acids {level=1 kind=context views=true}
@@ -41,7 +41,7 @@ Put these in order of time: the ban in France; the strike in Bow; the first desc
 ## One more idea
 
 ::: exercise exr:pho-hot-vapour {level=2 kind=computation}
-In hot vapour the cages of phosphorus fall apart into pairs, $\ce{P4(g) -> 2 P2(g)}$, with $\Delta H^\circ = \qty{229.8}{kJ/mol}$ and $\Delta S^\circ = \qty{156.2}{J/(mol.K)}$. At which temperature are the two in balance at 1 atm? Say in one sentence why heat is on the side of the small molecules. What does this say about the word "never" in a rule on multiple bonds?
+In hot vapour the cages of phosphorus fall apart into pairs, $\ce{P4(g) -> 2 P2(g)}$, with $\Delta H^\circ = \qty{229.8}{kJ/mol}$ and $\Delta S^\circ = \qty{156.2}{J/(mol.K)}$. At which temperature are the two in balance when each has a pressure of 1 atm? Say in one sentence why heat is on the side of the small molecules. What does this say about the word "never" in a rule on multiple bonds?
 :::
 
 ::: exercise exr:pho-three-rocks {level=2 kind=computation}
@@ -79,7 +79,7 @@ Four atoms can be two pairs with triple bonds or one tetrahedron with single bon
 :::
 
 ::: exercise exr:pho-strain {level=3 kind=computation}
-The angle in $\ce{P4}$ is 60°, and atoms of phosphorus like it wider. So a book says: "The molecule is strained like a bent spring." Test it with prices. In $\ce{P4}$ a bond is worth 199.9 kJ/mol. In $\ce{P2H4}$, where nothing is bent, a bond $\ce{P-P}$ is worth 196.1. In red phosphorus it is 221.5, from the heat that takes the solid apart into atoms. How large is the strain of one mole of $\ce{P4}$ against the first, and how large against the second? What does the word "strain" need before it means a number?
+The angle in $\ce{P4}$ is 60°, and in most compounds of phosphorus it is wider. So a book says: "The molecule is strained like a bent spring." Test it with prices. In $\ce{P4}$ a bond is worth 199.9 kJ/mol. In $\ce{P2H4}$, where nothing is bent, a bond $\ce{P-P}$ is worth 196.1. In red phosphorus it is 221.5, from the heat that takes the solid apart into atoms. How large is the strain of one mole of $\ce{P4}$ against the first, and how large against the second? What does the word "strain" need before it means a number?
 :::
 
 ::: exercise exr:pho-does-it-exist {level=3 kind=context views=true}
@@ -87,7 +87,7 @@ Does it exist? $\ce{PCl5}$ is a known molecule. Draw its Lewis structure, and th
 :::
 
 ::: exercise exr:pho-dry-gas {level=3 kind=computation}
-The oxide $\ce{P4O10}$ is known for taking the last trace of water out of a gas. From its heat of reaction with liquid water, $\qty{-417.2}{kJ/mol}$ for six molecules of water, compute the heat for one mole of water *vapour*. (Liquid water needs 44.0 kJ/mol to become vapour.) How many grams of water does one gram of the oxide take up? A salt that only binds water as a crystal gives about 55 to 60 kJ for each mole of vapour. What do you conclude, and what does the heat not tell you?
+The oxide $\ce{P4O10}$ is known for taking the last trace of water out of a gas. It burns skin and eyes, for it takes water from them too. From its heat of reaction with liquid water, $\qty{-417.2}{kJ/mol}$ for six molecules of water, compute the heat for one mole of water *vapour*. (Liquid water needs 44.0 kJ/mol to become vapour.) How many grams of water does one gram of the oxide take up? A salt that only binds water as a crystal gives about 55 to 60 kJ for each mole of vapour. What do you conclude, and what does the heat not tell you?
 :::
 
 ::: exercise exr:pho-tired-field {level=3 kind=estimation}

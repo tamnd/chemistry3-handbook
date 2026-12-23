@@ -31,7 +31,8 @@ BROWN = "#A0440E"
 @figure("i1-09-odd-electron", size=(FULL, 2.0), kind="structure",
         alt="Three formulas with all outer electrons as dots. NO: a double bond, two lone pairs on oxygen, one lone pair and a single red "
             "dot on nitrogen. NO2: nitrogen with a double bond to one oxygen, a single bond to the other, and a single red dot. N2O4: two "
-            "such units joined by a bond between the nitrogen atoms, and no dot by itself.")
+            "such units joined by a bond between the nitrogen atoms, and no dot by itself. In NO2 and N2O4 each nitrogen has a plus and each "
+            "oxygen with a single bond has a minus.")
 def odd(c):
     page(c, FULL, 2.0)
     y = 2.7
@@ -43,6 +44,8 @@ def odd(c):
     flat(c, {"n": (x, y + 0.45, n), "a": (x - 1.05, y - 0.35, o), "b": (x + 1.05, y - 0.35, o)}, [("n", "a", 2), ("n", "b", 1)],
          [("a", 125, 2), ("a", -115, 2), ("b", 60, 2), ("b", -30, 2), ("b", -120, 2)], size="Large", back=0.27)
     alone(c, (x, y + 0.45), 90)
+    charge(c, (x, y + 0.45), 38, "+")
+    charge(c, (x + 1.05, y - 0.35), 15, "-")
     c.label((x, 0.45), ce("NO2"), pos="center", gap=0)
     x = 10.3
     s = 0.62
@@ -52,12 +55,19 @@ def odd(c):
          [("a", 65, 2), ("a", 190, 2), ("b", 160, 2), ("b", -110, 2), ("b", -25, 2), ("c", 20, 2), ("c", 105, 2), ("c", 190, 2), ("d", -65, 2), ("d", 10, 2)],
          size="Large", back=0.27)
     c.segment((x - s + 0.27, y), (x + s - 0.27, y), color=MARK, width=2.4)
+    for name, angle, sign in (("n", 62, "+"), ("m", 118, "+"), ("b", 206, "-"), ("c", 62, "-")):
+        charge(c, atoms[name][:2], angle, sign)
     c.label((x, 0.45), ce("N2O4"), pos="center", gap=0)
 
 
 def alone(c, at, angle):
     a = math.radians(angle)
     c.circle((at[0] + 0.34 * math.cos(a), at[1] + 0.34 * math.sin(a)), 0.085, fill="#DC2626", color="ink", width=0.5)
+
+
+def charge(c, at, angle, sign):
+    a = math.radians(angle)
+    c.label((at[0] + 0.45 * math.cos(a), at[1] + 0.45 * math.sin(a)), sign, pos="center", gap=0, size=FINE)
 
 
 def share(t):

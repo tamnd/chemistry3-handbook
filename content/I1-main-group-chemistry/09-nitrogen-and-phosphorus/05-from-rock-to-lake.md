@@ -20,7 +20,7 @@ From 100 kg of phosphorus in mined rock to the 17 kg that are eaten. The other b
 
 @fig:pho-where-it-goes follows 100 kg. Some goes into other products, and some is lost before it reaches a field. In the field the crops take what they can, and the rest stays in the soil or is washed away with it. Much of the harvest feeds animals. What they do not keep comes back to the fields as manure, but not all of it. About four fifths of the phosphorus from the mine never reaches a fork.
 
-Three million tonnes for eight billion people is about one gram for each person and day. You eat your gram, keep what you need and give back the rest in the toilet. This is why Brand found it where he did. Today there are plants that take phosphate back out of waste water as a crystal with magnesium and ammonium in it, called struvite, and sell it as fertilizer [@cordell2010]. Brand's pot has become a mine.
+These flows are from about 2005, when 6.5 billion people lived. Three million tonnes for all of them is a little more than one gram for each person and day. You eat your gram, keep what you need and give back the rest in the toilet. This is why Brand found it where he did. Today there are plants that take phosphate back out of waste water as a crystal with magnesium and ammonium in it, called struvite, and sell it as fertilizer [@cordell2010]. Brand's pot has become a mine.
 
 ## A label that counts something else {#sec:pho-label}
 
@@ -71,7 +71,7 @@ So the rock is gone in the year 2332? Make the same division with older pages of
 Reserves divided by production, from nine yearly reports. The jump between 2009 and 2010 comes from one country, where new studies raised the reserves of Morocco from 5,700 to 50,000 million tonnes. Data: the yearly sheets of the office, 2000 to 2025.
 :::
 
-Did the Earth grow 200 years of rock in one winter? No. Somebody counted again. In @fig:pho-years-of-rock both numbers of the division move: we dig more each year, and we know more rock, or know it better, or can dig for a higher price. So "308 years" is no date. It is a picture of what is known today against what is used today.
+Did the Earth grow 268 years of rock in one winter? No. Somebody counted again. In @fig:pho-years-of-rock both numbers of the division move: we dig more each year, and we know more rock, or know it better, or can dig for a higher price. So "308 years" is no date. It is a picture of what is known today against what is used today.
 
 What can you say honestly? The office writes that no shortage is near, and that the known rock of all kinds is above 300 billion tonnes. It also writes that nothing can take the place of phosphorus in farming [@usgsphosphate2025]. Both are true at once. Copper in a wire can be replaced by aluminium. The phosphorus in a bean cannot be replaced by anything, since the bean has it in its genes.
 

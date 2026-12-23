@@ -70,7 +70,7 @@ def label(c):
 
 
 @figure("i1-09-summary-n-and-p", size=(FULL, 2.75), kind="drawing",
-        alt="A table with two columns, nitrogen and phosphorus. Bonds of the atom: one triple bond, 945 kJ/mol; three single bonds, 200 each. "
+        alt="A table with two columns, nitrogen and phosphorus. The atom makes: one triple bond, 945 kJ/mol; three single bonds, 200 each. "
             "The element: a gas of pairs; cages, nets and sheets. Reacts with oxygen: hardly, and takes in heat; easily, and gives off heat. "
             "Oxides: small molecules, NO and NO2; cages, P4O6 and P4O10. The acid: HNO3, one proton, takes electrons; H3PO4, three protons, "
             "hardly takes any. Where it comes from: air; rock.")
@@ -82,7 +82,7 @@ def summary(c):
             ["hardly, and takes in heat", "easily, and gives off heat"],
             [f"small molecules, ${ce('NO')}$, ${ce('NO2')}$", f"cages, ${ce('P4O6')}$, ${ce('P4O10')}$"],
             [f"${ce('HNO3')}$, one proton", f"${ce('H3PO4')}$, three protons"], ["air", "rock"]]
-    left = ["the atom likes", "the element", "with oxygen", "the oxides", "the acid", "comes from"]
+    left = ["the atom makes", "the element", "with oxygen", "the oxides", "the acid", "comes from"]
     t = table.Table(c, rows, at=(3.0, 6.65), head=["nitrogen", "phosphorus"], left=left, widths=[5.15, 5.15], height=0.92)
     assert t.bottom > 0.1
 
