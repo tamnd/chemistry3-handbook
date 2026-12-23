@@ -10,7 +10,7 @@ Two edges of the box do not meet at a right angle. They lean away from each othe
 
 A crystal is a box, repeated in three directions. Its three edges are arrows, and we call them $\mathbf{a}$, $\mathbf{b}$ and $\mathbf{c}$. They need not have the same length, and they need not stand at right angles. The file gives the three lengths $a$, $b$, $c$ and three angles. The angle between $\mathbf{a}$ and $\mathbf{b}$ is $\gamma$, the one between $\mathbf{a}$ and $\mathbf{c}$ is $\beta$, and the one between $\mathbf{b}$ and $\mathbf{c}$ is $\alpha$. Each angle has the letter of the edge that it does not touch.
 
-::: definition def:vec-fractional (Fractional coordinates)
+::: definition def:vec-fractional (Fractional coordinates) {lean="none: a definition, with nothing to prove"}
 The **fractional coordinates** $x$, $y$, $z$ of an atom are shares of the three edges. The way from the corner of the box to the atom is
 $$ \mathbf{r} = x\,\mathbf{a} + y\,\mathbf{b} + z\,\mathbf{c}. $$ {#eq:vec-fractional}
 :::
@@ -100,6 +100,10 @@ The volume of a box is the area of its floor times its height. When the box lean
 2. *The height.* It is measured upright on the floor. The arrow $\mathbf{a}\times\mathbf{b}$ stands upright on the floor, so the height is the shadow of $\mathbf{c}$ on this arrow.
 3. *The product.* A length times the shadow of another arrow on it is a scalar product:
 $$ V = (\mathbf{a}\times\mathbf{b})\cdot\mathbf{c}. $$ {#eq:vec-volume}
+:::
+
+::: lean der:vec-volume
+**A computer checked this.** Lean measured the set of all points in the box and checked that its volume is the size of the number in @eq:vec-volume, for any three edges. It also checked @eq:vec-metric for any three edges and any three differences, and the short line for ice, @eq:vec-ice. In that line the angles 90°, 90° and 120° went in as they are. That real ice has them is a result of measurements.
 :::
 
 ::: figure fig:vec-cell-volume {fig=f1-08-cell-volume width=0.9}
