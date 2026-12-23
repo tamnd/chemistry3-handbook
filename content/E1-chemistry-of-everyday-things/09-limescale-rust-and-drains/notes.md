@@ -10,7 +10,7 @@ A crystal of calcium carbonate can have the name calcite, and the solid of @ex:s
 
 The five classes of hardness and the places where the stone sits are from the Drinking Water Inspectorate of England and Wales [@dwihardness2026]. The room that iron, calcite and goethite take is computed from the sheets of the Handbook of Mineralogy [@handbookcalcite; @handbookiron; @handbookgoethite]. The heater with its crust is a computed model, and we read only the short form of the paper [@pezzin2013]. Of the study with 1109 adults in Switzerland we read the abstract and not the whole paper [@buchmuller2020].
 
-The words of the labels are those of the European law [@clp2008; @clp2026]. In another country the pictures are mostly the same, but the sentences may differ. The first steps after an accident come from poison centres in the United States [@poisoncontrol2026; @poisoncontroloven2026; @poisoncontrolfirstaid2026]. If your own poison centre tells you something else, it is right.
+The words of the labels are those of the European law [@clp2008; @clp2026]. In another country the pictures are mostly the same, but the sentences may differ. The first steps after an accident come from poison centres in the United States [@poisoncontrol2026; @poisoncontroloven2026; @poisoncontrolfirstaid2026]. They say: rinse first, then call. That somebody else calls while the water runs is our own addition. If your own poison centre tells you something else, it is right.
 
 Some numbers are ours. That 30 percent of the stone stays in the kettle is a guess, and so is the kettle of 1.5 litres a day. The two kettles in the problems and all packs in the figures are invented. No person has tested the two labs yet.
 

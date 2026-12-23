@@ -6,7 +6,7 @@ How high is a mountain? You can give its height above the sea or above the villa
 
 A substance in a mixture has the same problem. For chloroform among acetone we have two straight lines, both from this chapter (@fig:mix-two-reference-lines). One is Raoult's line, which goes to pure chloroform. The other is Henry's line, which fits when chloroform is rare. The measured curve touches Raoult's line at one end and Henry's line at the other, and in between it follows neither. We want one number that says how strong chloroform is in any mixture. So first we must say from which line we count.
 
-::: figure fig:mix-two-reference-lines {fig=p3-10-two-reference-lines width=1}
+::: figure fig:mix-two-reference-lines {fig=p3-10-two-reference-lines width=1 interactive=two-reference-lines}
 One measured curve and two lines [@zawidzki1900]. At $x = 0.4934$ the pressure is 111.6 mmHg. Raoult's line has 144.6 there, and Henry's line has 73.0. So the same liquid is weaker than one line says and stronger than the other says.
 :::
 
