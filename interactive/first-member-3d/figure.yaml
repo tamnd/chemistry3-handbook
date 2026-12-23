@@ -1,0 +1,53 @@
+# I1, chapter 1. Tetrafluoromethane and sulfur hexafluoride to turn, at one scale. The places of the atoms are those of
+# structures/tetrafluoromethane.yaml and structures/sulfur-hexafluoride.yaml (experimental geometries of NIST CCCBDB).
+# The still picture is figs/I1/i1-01-where-the-map-ends.py, first-member-3d.
+uses: space
+inputs:
+  - key: edges
+    label: {en: "Lines between the fluorine atoms: 0 no, 1 yes", vi: "Đường nối giữa các nguyên tử fluorine: 0 không, 1 có"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: cf
+    label: {en: "CF₄, carbon to fluorine", vi: "CF₄, từ carbon đến fluorine"}
+    unit: "pm"
+    digits: 0
+  - key: cff
+    label: {en: "CF₄, fluorine to fluorine", vi: "CF₄, từ fluorine đến fluorine"}
+    unit: "pm"
+    digits: 0
+  - key: sf
+    label: {en: "SF₆, sulfur to fluorine", vi: "SF₆, từ lưu huỳnh đến fluorine"}
+    unit: "pm"
+    digits: 0
+  - key: sff
+    label: {en: "SF₆, fluorine to the nearest fluorine", vi: "SF₆, từ fluorine đến fluorine gần nhất"}
+    unit: "pm"
+    digits: 0
+say:
+  sticks:
+    en: "Four atoms around carbon and six around sulfur. Turn them and look for the largest free place around the middle atom."
+    vi: "Bốn nguyên tử quanh carbon và sáu nguyên tử quanh lưu huỳnh. Hãy xoay chúng và tìm chỗ trống lớn nhất quanh nguyên tử ở giữa."
+  edges:
+    en: "In both molecules the fluorine atoms are about 220 pm apart. The larger middle atom has room for two more of them."
+    vi: "Trong cả hai phân tử, các nguyên tử fluorine cách nhau khoảng 220 pm. Nguyên tử ở giữa lớn hơn có chỗ cho thêm hai nguyên tử nữa."
+# From a second program (Python). By hand: in a tetrahedron the edge is 1.633 times the bond, 131.5 x 1.633 = 215; in an octahedron 1.414 times, 156.1 x 1.414 = 221.
+checks:
+  - in: {edges: 0, turn: 20, tilt: 12}
+    out: {cf: 131.51461781870483, cff: 214.7624715819782, sf: 156.07, sff: 220.71631067956895, say: sticks}
+  - in: {edges: 1, turn: 20, tilt: 12}
+    out: {cf: 131.51461781870483, cff: 214.7624715819782, sf: 156.07, sff: 220.71631067956895, say: edges}

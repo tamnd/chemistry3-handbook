@@ -14,7 +14,7 @@ The two solutions, the cup on the scale and the row of six cups in front of whit
 
 Write your prediction down first. A litre of lemon juice has as much acid as ______ g of pure citric acid. My three cups with lemon will agree within ______ percent.
 
-::: lab lab:abt-lemon-by-weight (A lemon on the scale) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 50 g, warm-water 125 mL, fruit 200 g, citric-acid 5 g 5 %, washing-soda 7.5 g 5 %, water, coffee-filter 2 piece, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:abt-lemon-by-weight (A lemon on the scale) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 50 g, warm-water 125 mL, fruit 200 g, citric-acid 5 g 5 %, washing-soda 7.5 g 5 %, water, coffee-filter 2 pieces, pocket-scale 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
 
 Take two hours. An adult is there the whole time. You need a scale that shows 0.01 g and carries 200 g. You also need thirteen clear, light plastic cups that hold at least 250 mL: six for the row, six for the liquids, and one for later. A cup of glass is too heavy for the scale once it is full. A small light cup for the scale, plastic spoons, white paper, a tray and a clock make the set complete.
 

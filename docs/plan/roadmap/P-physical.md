@@ -18,8 +18,8 @@ Lean checks the mathematics of the shelf and never the chemistry. The strongest 
 
 | Code | Title | Level | Year or grades | Prerequisites | Pages | Milestone |
 |---|---|---|---|---|---|---|
-| P1 | General Chemistry: The Structure of Matter | undergraduate | 1 | S18 | 460 | Count atoms with a battery and a clock, and predict 40 molecular shapes |
-| P2 | General Chemistry: Reactions and Energy | undergraduate | 1 | P1 | 460 | Measure a rate law in the kitchen and predict a clock reaction |
+| P1 | General Chemistry: The Structure of Matter | undergraduate | 1 | S18 | 808 | Count atoms with a battery and a clock, and predict 40 molecular shapes |
+| P2 | General Chemistry: Reactions and Energy | undergraduate | 1 | P1 | 853 | Measure a rate law in the kitchen and predict a clock reaction |
 | P3 | Chemical Thermodynamics | undergraduate | 2 | P2, F1 | 736 | Compute an equilibrium constant from calorimeter data |
 | P4 | Chemical Kinetics | undergraduate | 2 | P2, F1 | 724 | Take a mechanism from a rate law, and an activation energy from 1921 data |
 | P5 | Molecular Spectroscopy | undergraduate | 3 | Q1, F7 | 440 | Read the bond length of HCl from its infrared lines |
@@ -60,7 +60,7 @@ prereqs: [S18]
 math3: []
 phys3: []
 cas: [65, 78]
-pages: 460
+pages: 808
 status: planned
 ```
 
@@ -97,7 +97,7 @@ prereqs: [P1]
 math3: [math3:N1]
 phys3: []
 cas: [65, 68, 69]
-pages: 460
+pages: 853
 status: planned
 ```
 

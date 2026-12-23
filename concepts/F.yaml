@@ -264,6 +264,7 @@
 - id: layers-of-protection
   term:
     en: layers of protection
+    vi: các lớp bảo vệ
   forms:
     en: [layer of protection]
   home: F2/01-what-could-go-wrong/04-no-single-cause

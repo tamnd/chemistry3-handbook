@@ -54,8 +54,8 @@ F13|Doing Research in Chemistry|graduate||320|F5,A3|||20
 F14|How People Learn Chemistry|graduate||350|F3,P2||F16|20
 F15|Chemical Safety, Hazards and Security|graduate||380|F2,O2,P4|||4,47,50,59
 F16|Research in Chemistry Education|research||340|F13,F14|P2|F17|20
-P1|General Chemistry: The Structure of Matter|undergraduate|1|460|S18|||65,78
-P2|General Chemistry: Reactions and Energy|undergraduate|1|460|P1|N1||65,68,69
+P1|General Chemistry: The Structure of Matter|undergraduate|1|808|S18|||65,78
+P2|General Chemistry: Reactions and Energy|undergraduate|1|853|P1|N1||65,68,69
 P3|Chemical Thermodynamics|undergraduate|2|736|P2,F1|N2|T1|68,69
 P4|Chemical Kinetics|undergraduate|2|724|P2,F1|N4||67
 P5|Molecular Spectroscopy|undergraduate|3|440|Q1,F7||E3|73
@@ -358,6 +358,8 @@ PAGES_FROM_DRAFTS = {
  "P4": "from the drafts of four chapters with 44 pages each: 15 chapters 628, solutions 64 from their words; front and back matter 30 and index 2 from the plan (docs/plan/volumes/P4.md, section 2.3).",
  "S13": "counted in the draft of the whole volume: 12 chapters 438, front matter 16, back matter with the index 22, solutions 38 (docs/plan/volumes/S13.md, section 2.4).",
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
+ "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
+ "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
  "S14": "12 chapters counted from their sections, at 4 pages for each section and 18 for the rest of a chapter, as the written chapters of S13 have it. No draft of S14 exists yet: Chapters 1 and 4 are built first and set the number again (docs/plan/volumes/S14.md, section 2.4).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections

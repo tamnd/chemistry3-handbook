@@ -9,16 +9,16 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,010 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,575 |
-| undergraduate | 48 | 22,529 |
+| undergraduate | 48 | 23,270 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 101,824 |
+| total | 248 | 102,565 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | [S School chemistry](S-school.md) | 25 | 6,975 |
 | [F Foundations and methods](F-foundations.md) | 16 | 6,758 |
-| [P Physical chemistry](P-physical.md) | 26 | 11,450 |
+| [P Physical chemistry](P-physical.md) | 26 | 12,191 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,760 |
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 7,560 |
 | [I Inorganic chemistry](I-inorganic.md) | 15 | 6,170 |
@@ -88,7 +88,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 
 ## Undergraduate
 
-### Year 1 (8 volumes, 4,569 pages)
+### Year 1 (8 volumes, 5,310 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -96,8 +96,8 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [F2](F-foundations.md#f2-laboratory-practice-and-safety) | Laboratory Practice and Safety | S23 |  |  | 576 |
 | [F3](F-foundations.md#f3-measurement-and-statistics-for-chemists) | Measurement and Statistics for Chemists | S23 | P1 | F2 | 698 |
 | [F4](F-foundations.md#f4-the-language-of-chemistry-names-formulas-and-structures) | The Language of Chemistry: Names, Formulas and Structures | S21 |  |  | 300 |
-| [P1](P-physical.md#p1-general-chemistry-the-structure-of-matter) | General Chemistry: The Structure of Matter | S18 |  |  | 460 |
-| [P2](P-physical.md#p2-general-chemistry-reactions-and-energy) | General Chemistry: Reactions and Energy | P1 | N1 |  | 460 |
+| [P1](P-physical.md#p1-general-chemistry-the-structure-of-matter) | General Chemistry: The Structure of Matter | S18 |  |  | 808 |
+| [P2](P-physical.md#p2-general-chemistry-reactions-and-energy) | General Chemistry: Reactions and Energy | P1 | N1 |  | 853 |
 | [O1](O-organic.md#o1-organic-chemistry-i) | Organic Chemistry I | F4, P1 |  |  | 760 |
 | [E1](E-environment-food.md#e1-chemistry-of-everyday-things) | Chemistry of Everyday Things | S20, S22 |  |  | 711 |
 
