@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 In September 1874 a young Dutch chemist, Jacobus van 't Hoff, printed a small paper about atoms in space. Two months later Joseph Achille Le Bel in Paris published nearly the same idea. Van 't Hoff tells it himself in the first pages of a later book [@vanthoff1898, page 2]. He says there that the two of them had worked in the same laboratory in Paris, and that they had not spoken about it.
 
-The argument with the missing bottle is on pages 22 and 23 of @vanthoff1891. He compares the number of forms that a flat carbon would have with the number that chemists know. No instrument of that time could show a molecule. The measured angles in this chapter are all from the twentieth century or later.
+The argument with the missing bottle is in his book [@vanthoff1891, pages 22 and 23]. He compares the number of forms that a flat carbon would have with the number that chemists know. No instrument of that time could show a molecule. The measured angles in this chapter are all from the twentieth century or later.
 :::
 
 ## Is dichloromethane a perfect tetrahedron?
@@ -27,9 +27,9 @@ Some school books explain the tetrahedron with *hybrid orbitals*. In Viet Nam th
 ::: note {for=teachers}
 Three ideas stand in the way, and each one has a box.
 
-*The drawing is the shape* (@mis:shp-the-drawing-is-the-shape). Students at a university still have trouble with Lewis structures, and many do not connect the skill with the reason for learning it [@cooper2010]. So never stop at the drawing. Ask "and how many groups?" each time, until the class says it before you do.
+*The drawing is the shape* (@mis:shp-the-drawing-is-the-shape). Students still have trouble with Lewis structures, and many do not connect the skill with the reasons for learning it [@cooper2010]. So never stop at the drawing. Ask "and how many groups?" each time, until the class says it before you do.
 
-*Only the bonds count, or only the lone pairs* (@mis:shp-half-of-the-groups). The test of @peterson1989 has two parts in each question: first the answer, then the reason. Try this form with $\ce{BF3}$ and $\ce{NH3}$. The reasons tell you more than the answers. We read only the abstract of this study, so we do not give its numbers for single questions. In the Turkish study the students were at a university, and the subject had been taught [@uyulgan2016].
+*Only the bonds count, or only the lone pairs* (@mis:shp-half-of-the-groups). The written test for grades 11 and 12 has two parts in each question: first the answer, then the reason [@peterson1989]. Try this form with $\ce{BF3}$ and $\ce{NH3}$. The reasons tell you more than the answers. We read only the abstract of this study, so we do not give its numbers for single questions. In the Turkish study the students were at a university, and the subject had been taught [@uyulgan2016].
 
 *The model is the molecule* (@mis:shp-the-stick-model). Show two kinds of models of the same molecule on one day, and ask what each one hides [@harrison1996].
 

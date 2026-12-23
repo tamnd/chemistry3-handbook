@@ -96,5 +96,5 @@ So this lab is a way to see the idea, and it is no evidence about molecules. For
 
 ## Change one thing
 
-- One of the four balloons is smaller than the others. What do you expect for the angles beside it? Let some air stay out of the spare balloon, and compare.
+- One of the four balloons is smaller than the others. What do you expect for the angles beside it? Ask the adult to put less air into the spare balloon, and compare. The safety box still holds.
 - Look at the bunch of four from all sides. From how many directions does it look like a flat cross?
