@@ -1,0 +1,16 @@
+key: ahuja2011
+type: article
+authors: [Rajeev Ahuja, Andreas Blomqvist, Peter Larsson, Pekka Pyykkö, Patryk Zaleski-Ejgierd]
+title: "Relativity and the Lead-Acid Battery"
+journal: Physical Review Letters
+number: 1
+volume: 106
+year: 2011
+pages: "018301"
+doi: 10.1103/PhysRevLett.106.018301
+url: https://arxiv.org/abs/1008.4872
+accessed: 2026-12-23
+open: true
+note: "The text was read in the open copy, arXiv 1008.4872."
+uses:
+  I1/13: "The cell of a car with and without relativity, and the shift of tin against lead."

@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: c
-    label: {en: "Height C of the line at the mean", vi: "Độ cao C của đường thẳng tại điểm trung bình"}
+    label: {en: "Height C of the line at the mean", vi: "Độ cao C của đường thẳng tại giá trị trung bình"}
     unit: "s"
     min: 110
     max: 140
@@ -47,7 +47,7 @@ say:
     vi: "Cả hai độ dốc đều chỉ hướng đi cho bạn: đi ngược dấu của nó."
   half:
     en: "One slope is almost zero. You stand at the lowest place of one cut, but not yet of the bowl."
-    vi: "Một độ dốc gần bằng không. Bạn đứng ở chỗ thấp nhất của một mặt cắt, nhưng chưa phải của cả cái bát."
+    vi: "Một độ dốc gần bằng không. Bạn đứng ở chỗ thấp nhất của một nhát cắt, nhưng chưa phải của cả cái bát."
   bottom:
     en: "Both slopes are almost zero. This is the best line through the five points."
     vi: "Cả hai độ dốc gần bằng không. Đây là đường thẳng tốt nhất qua năm điểm."

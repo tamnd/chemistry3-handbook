@@ -33,7 +33,7 @@ def waste(c, x, y):
             "release to the environment, then a bottle for waste.")
 def h_and_p(c):
     c.view(0, 13.4, 0, 6.5)
-    for x, w in ((2.2, "H: what it can do"), (7.2, "P: what you do"), (11.9, "in the room")):
+    for x, w in ((2.3, "H: what it can do"), (7.5, "P: what you do"), (11.9, "in the room")):
         c.text((x, 6.2), w, size="normalsize", color="#1D4ED8", gap=0)
     rows = [("H225", ["Highly flammable", "liquid and vapour"], "P210", ["Keep away from heat, sparks,", "open flames"], no_flame),
             ("H318", ["Causes serious", "eye damage"], "P280", ["Wear eye protection"], goggles),
@@ -41,10 +41,10 @@ def h_and_p(c):
     assert all(" ".join(h).split()[0] == SAY[k].split()[0] for k, h, *_ in rows)
     for i, (k, h, q, p, thing) in enumerate(rows):
         y = 4.95 - 1.95 * i
-        for x0, x1, code, lines in ((0.05, 4.35, k, h), (5.05, 9.6, q, p)):
+        for x0, x1, code, lines in ((0.05, 4.6, k, h), (5.25, 9.8, q, p)):
             card(c, x0, y - 0.85, x1, y + 0.85)
             left(c, x0 + 0.2, y + 0.48, code, color="muted")
             left(c, x0 + 0.2, y + 0.02, lines, step=0.42)
-        c.arrow((4.38, y), (5.02, y), width=1.2)
-        c.arrow((9.63, y), (10.3, y), width=1.2)
+        c.arrow((4.63, y), (5.22, y), width=1.2)
+        c.arrow((9.83, y), (10.4, y), width=1.2)
         thing(c, 11.9, y)

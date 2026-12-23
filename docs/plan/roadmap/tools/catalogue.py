@@ -38,7 +38,7 @@ S22|Polymers, Biomolecules and Materials|high|12|300|S12,S21|||
 S23|The School Chemistry Laboratory|high|10,11,12|280|S15|S22|S23|
 S24|Olympiad Chemistry: Physical and Inorganic|high|11,12|400|S20|S24||
 S25|Olympiad Chemistry: Organic, Analytical and Biological|high|12|400|S22,S23,S24|||
-F1|Mathematics for Chemists|undergraduate|1|604|S17|N1,A1||65
+F1|Mathematics for Chemists|undergraduate|1|756|S17|N1,A1||65
 F2|Laboratory Practice and Safety|undergraduate|1|758|S23|||47
 F3|Measurement and Statistics for Chemists|undergraduate|1|698|S23|P1|F2|79,80
 F4|The Language of Chemistry: Names, Formulas and Structures|undergraduate|1|300|S21|||20,21,78
@@ -96,7 +96,7 @@ Q13|Relativistic Quantum Chemistry|research||380|Q4||R1|65,70
 Q14|Accurate Thermochemistry and New Functionals|research||380|Q4|||69,65
 Q15|Multiscale Modelling and Enzyme Simulation|research||400|Q4,Q5,B1|||65,7
 Q16|Nuclear Quantum Effects|research||360|Q6|||67,65
-A1|Quantitative Analysis|undergraduate|2|440|P2,F2,F3|||79
+A1|Quantitative Analysis|undergraduate|2|734|P2,F2,F3|||79
 A2|Structure Determination by Spectroscopy|undergraduate|2|440|O1|||73,80
 A3|Instrumental Analysis|undergraduate|3|460|A1,A2||E1|79,80,73
 A4|Separation Science|graduate||440|A3,P3|N9||80,66,64
@@ -350,7 +350,7 @@ def check(vols):
 PAGES = {"elementary":(120,200),"middle":(200,280),"high":(250,400),"undergraduate":(300,500),"graduate":(320,550),"research":(300,500)}
 # A volume whose budget comes from built drafts and leaves the range of its level (D17), with the reason
 PAGES_FROM_DRAFTS = {
- "F1": "13 chapters at the size of the built chapters of P2, with the solutions in the print (docs/plan/volumes/F1.md, section 2.3).",
+ "F1": "counted in the draft of the whole volume: 13 chapters 640, front matter 16, back matter with the index 30, solutions 70 (docs/plan/volumes/F1.md, section 2.3).",
  "F2": "counted in the draft of the whole volume: 14 chapters 638, front matter 20, back matter with the index 28, solutions 72 (docs/plan/volumes/F2.md, section 2.3).",
  "S1": "counted in the draft of the whole volume in 14 pt type: 11 chapters 232, front matter 16, back matter with the index 21, solutions 28 (docs/plan/volumes/S1.md, section 2.4).",
  "F3": "counted in the draft of the whole volume: 13 chapters 612, front matter 18, back matter with the index 18, solutions 50 (docs/plan/volumes/F3.md, section 2.3).",
@@ -360,6 +360,7 @@ PAGES_FROM_DRAFTS = {
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
+ "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
  "S14": "12 chapters counted from their sections, at 4 pages for each section and 18 for the rest of a chapter, as the written chapters of S13 have it. No draft of S14 exists yet: Chapters 1 and 4 are built first and set the number again (docs/plan/volumes/S14.md, section 2.4).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
