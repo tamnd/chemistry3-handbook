@@ -1,0 +1,1 @@
+- Fixed: The plan of volume I1 has the marks of its second reader: corrected sums, one form of the short lattice formula with its unit, one set of ion sizes for all chapters, and open points at the heats of xenon tetrafluoride and iodide.
