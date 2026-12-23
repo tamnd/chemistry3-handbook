@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=parents}
-**Chương này để làm gì.** Trẻ học bảy từ nói vật liệu như thế nào, và chọn vật liệu theo những từ ấy. Chương trình của nước Anh yêu cầu những từ như vậy ở lớp 1: cứng và mềm, co giãn và khó uốn, nhám và nhẵn, dễ uốn và không dễ uốn [@dfescience2013].
+**Chương này để làm gì.** Trẻ học bảy từ nói vật liệu như thế nào, và chọn vật liệu theo những từ ấy. Chương trình của nước Anh yêu cầu những từ như vậy ở năm học thứ nhất (Year 1, trẻ 5 đến 6 tuổi): cứng và mềm, co giãn và khó uốn, nhám và nhẵn, dễ uốn và không dễ uốn [@dfescience2013].
 
 **Công dụng hay tính chất.** Tsapali và các đồng tác giả nói chuyện với 108 trẻ ở Vương quốc Anh, trong đó 27 em lên năm tuổi. Các em nhỏ nhất tả vật liệu bằng vẻ ngoài và bằng công dụng [@tsapali2018]. Vì vậy "để ăn canh" là câu trả lời thường gặp. Chiếc hộp che mất vẻ ngoài, và bàn tay phải tìm ra một từ. Hãy hỏi: Con sờ thấy nó thế nào?
 

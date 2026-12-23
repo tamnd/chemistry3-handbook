@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=parents}
-**Chương này để làm gì.** Trẻ học hai từ, không thấm nước và hút nước, và gặp thí nghiệm công bằng đầu tiên. Hai từ này có trong chương trình lớp 1 của nước Anh, và chương trình ấy cũng lấy việc tìm vật liệu tốt nhất để làm ô làm ví dụ cho một thí nghiệm [@dfescience2013]. Thí nghiệm công bằng là ý khó hơn. Trẻ thích thay đổi mọi thứ cùng một lúc. Trước mỗi thí nghiệm, hãy hỏi "Cái gì khác nhau?", và để trẻ tự trả lời.
+**Chương này để làm gì.** Trẻ học hai từ, không thấm nước và hút nước, và gặp thí nghiệm công bằng đầu tiên. Hai từ này có trong chương trình của nước Anh ở năm học thứ nhất (Year 1, trẻ 5 đến 6 tuổi), và chương trình ấy cũng lấy việc tìm vật liệu tốt nhất để làm ô làm ví dụ cho một thí nghiệm [@dfescience2013]. Thí nghiệm công bằng là ý khó hơn. Trẻ thích thay đổi mọi thứ cùng một lúc. Trước mỗi thí nghiệm, hãy hỏi "Cái gì khác nhau?", và để trẻ tự trả lời.
 
 **Trẻ nói gì.** Trong một lớp trẻ năm và sáu tuổi, một em nói rằng chỉ nhựa mới không thấm nước, và một em khác nói rằng vật không thấm nước thì mềm. Em thứ ba đổi ý khi nghe các bạn nêu lí do [@mcguigan2018]. Đó là từng em một, nên chúng tôi không biết có bao nhiêu trẻ nghĩ như thế. Chúng tôi không tìm thấy nghiên cứu nào ở lứa tuổi này về thí nghiệm có hai thứ thay đổi.
 
