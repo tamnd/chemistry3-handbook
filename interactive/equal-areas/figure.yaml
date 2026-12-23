@@ -21,13 +21,13 @@ readout:
 say:
   gas:
     en: "The area above the level is larger. At this pressure the gas has the lower chemical potential, and the liquid goes over into gas."
-    vi: "Diện tích trên mức lớn hơn. Ở áp suất này khí có thế hóa học thấp hơn, và chất lỏng chuyển thành khí."
+    vi: "Diện tích trên mức lớn hơn. Ở áp suất này khí có thế hoá học thấp hơn, và chất lỏng chuyển thành khí."
   liquid:
     en: "The area under the level is larger. At this pressure the liquid has the lower chemical potential, and the gas goes over into liquid."
-    vi: "Diện tích dưới mức lớn hơn. Ở áp suất này chất lỏng có thế hóa học thấp hơn, và khí chuyển thành chất lỏng."
+    vi: "Diện tích dưới mức lớn hơn. Ở áp suất này chất lỏng có thế hoá học thấp hơn, và khí chuyển thành chất lỏng."
   same:
     en: "The two areas are equal. Liquid and gas have the same chemical potential here, so this is the pressure of boiling."
-    vi: "Hai diện tích bằng nhau. Ở đây chất lỏng và khí có cùng thế hóa học, nên đây là áp suất sôi."
+    vi: "Hai diện tích bằng nhau. Ở đây chất lỏng và khí có cùng thế hoá học, nên đây là áp suất sôi."
 # By another program (the lab of section 8.7): 0.0494 and 0.0994 at 0.62, 0.0618 and 0.0618 at 0.647, 0.0737 and 0.0355 at 0.67.
 checks:
   - in: {p: 0.62}

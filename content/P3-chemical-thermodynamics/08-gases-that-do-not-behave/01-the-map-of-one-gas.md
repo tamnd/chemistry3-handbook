@@ -83,7 +83,7 @@ At no moment. Andrews did this walk, watched the tube all the time, and saw noth
 
 Here is the second half of the answer. The liquid did not go anywhere. "Liquid" and "gas" are two names for the two ends of a flat piece. Where there is no flat piece, there is no place to change the name.
 
-The same thing can be seen at one volume. An industrial laboratory fills a thick quartz tube with the right amount of carbon dioxide, melts it shut, and warms it behind a steel plate with a window. @fig:fug-border draws what the camera behind the window sees. The surface does not sink and does not rise. It fades.
+The same thing can be seen at one volume, in a strong closed tube with 0.094 L for each mole, in a laboratory that is built for high pressure. @fig:fug-border draws what the tube shows when it gets warmer. The surface does not sink and does not rise. It fades.
 
 ::: figure fig:fug-border {fig=p3-08-border-that-fades width=1}
 A closed tube with 0.094 L for each mole, drawn at three temperatures. The densities under the tubes are those of the two forms. The pressure in it is above 70 bar, so this is a sight for a laboratory with shields and not for a kitchen [@nistgas2026].

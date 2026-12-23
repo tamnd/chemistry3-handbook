@@ -14,7 +14,7 @@ At 49 atmospheres something odd happens. He goes on turning, and the thread goes
 Three views of the tube at 13 °C, halfway. You see a border. The molecules are in two crowds, one thin and one dense. The symbols say that no crowd is lower than the other: the two chemical potentials are equal.
 :::
 
-Then he does it all again with water at 48 °C. This time the pressure climbs from start to end. He goes past 100 atmospheres, until a tube bursts. No stop, no border and no liquid that anybody could point at [@andrews1869].
+Then he does it all again with water at 48 °C. This time the pressure climbs from start to end. He goes past 100 atmospheres, until a tube bursts. No stop, no border and no liquid that anybody could point at [@andrews1869]. (This was work for a laboratory. Glass under such a pressure can burst at any moment, and the vapour of mercury is poisonous.)
 
 So where did the liquid go? The gas is the same, the tube is the same, and the molecules are pressed together as closely as before. If a gas becomes a liquid because one presses it, why not here?
 

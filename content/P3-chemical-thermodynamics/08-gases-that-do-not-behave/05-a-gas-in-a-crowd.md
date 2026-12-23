@@ -39,21 +39,21 @@ The small number $k_{ij}$ is fitted to measurements for each pair [@huber2022]. 
 The constants of Peng and Robinson at 723 K, for the pure gases and for a mixture of 16.9 percent ammonia with one part of nitrogen to three parts of hydrogen. All $k_{ij}$ are zero.
 :::
 
-Ammonia is one sixth of the molecules and has ten times the pull of the others. With the mixed constants @eq:fug-peng-robinson gives $pV_\mathrm{m}/(RT)$ of the mixture. For each single gas the way of @der:fug-phi-from-v works again, with the slope against $n_i$ in place of the whole. We give only the result:
+Ammonia is one sixth of the molecules and has ten times the pull of the others. With the mixed constants @eq:fug-peng-robinson gives $pV_\mathrm{m}/(RT)$ of the mixture. For each single gas the way of @der:fug-phi-from-v works again, with the slope against $n_i$ in place of the whole. We give only the result, with $z = pV_\mathrm{m}/(RT)$ of the mixture:
 $$ \ln\phi_i = \frac{b_i}{b}(z-1) - \ln\frac{p(V_\mathrm{m}-b)}{RT} - \frac{a}{2\sqrt2\,bRT}\left(\frac{2\sum_j x_ja_{ij}}{a} - \frac{b_i}{b}\right)\ln\frac{V_\mathrm{m}+(1+\sqrt2)b}{V_\mathrm{m}+(1-\sqrt2)b}. $$ {#eq:fug-phi-pr-mix}
 For one pure gas $b_i = b$ and the sum is $a$, so the bracket is 1, and you have @eq:fug-phi-pr back.
 
 ::: example ex:fug-mixture (Ammonia among nitrogen and hydrogen)
 At 450 °C and 100 bar the gas has 16.9 % ammonia, 20.8 % nitrogen and 62.3 % hydrogen. How large is $\phi$ of ammonia?
 
-*First by hand,* with @eq:fug-phi-mix. $B_{ij} = \tfrac12(b_i + b_j) - \sqrt{a_ia_j}/(RT)$ with the constants of @fig:fug-mix-table and $RT = 60.13$ L bar/mol, in cm³/mol:
+*First by hand,* with @eq:fug-phi-mix. $B_{ij} = \tfrac12(b_i + b_j) - \sqrt{a_ia_j}/(RT)$ with $RT = 60.13$ L bar/mol and the constants of @fig:fug-mix-table before they were rounded, in cm³/mol:
 
 | Pair | $\ce{NH3}$, $\ce{NH3}$ | $\ce{NH3}$, $\ce{N2}$ | $\ce{NH3}$, $\ce{H2}$ | $\ce{N2}$, $\ce{N2}$ | $\ce{N2}$, $\ce{H2}$ | $\ce{H2}$, $\ce{H2}$ |
 | --- | --- | --- | --- | --- | --- | --- |
-| $B_{ij}$ | −19.5 | 10.7 | 7.3 | 20.1 | 16.5 | 12.8 |
+| $B_{ij}$ | −19.50 | 10.66 | 7.28 | 20.13 | 16.49 | 12.85 |
 
-The mixture has $B = 11.8$. For ammonia $2\sum_j x_jB_{ij} = 2 \times (-3.29 + 2.22 + 4.52) = 6.9$. The bracket is $6.9 - 11.8 = -4.9$ cm³/mol, so
-$$ \ln\phi = \frac{100 \times (-4.9)}{60{,}130} = -0.0082, \qquad \phi = 0.992. $$
+The mixture has $B = 11.86$. For ammonia $2\sum_j x_jB_{ij} = 2 \times (-3.30 + 2.22 + 4.54) = 6.92$. The bracket is $6.92 - 11.86 = -4.94$ cm³/mol, so
+$$ \ln\phi = \frac{100 \times (-4.94)}{60{,}130} = -0.0082, \qquad \phi = 0.992. $$
 
 *Then with the whole equation,* by a program: 0.994. For nitrogen it gives 1.036 and for hydrogen 1.023.
 

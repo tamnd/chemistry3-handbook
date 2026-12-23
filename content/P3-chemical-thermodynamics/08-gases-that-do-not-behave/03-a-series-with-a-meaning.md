@@ -105,7 +105,7 @@ $$ \left(\frac{\partial H}{\partial p}\right)_T = V_\mathrm{m} - T\left(\frac{\p
 *Put in the real gas.* At low pressure $V_\mathrm{m} = RT/p + B$, and its slope against $T$ is $R/p + \mathrm{d}B/\mathrm{d}T$. The ideal part $RT/p$ drops out:
 $$ \left(\frac{\partial T}{\partial p}\right)_H = \frac{1}{C_p}\left(T\,\frac{\mathrm{d}B}{\mathrm{d}T} - B\right). $$ {#eq:fug-throttle}
 
-*A check.* An ideal gas has $B = 0$ at all temperatures, and nothing happens. Nitrogen at 298 K has $B = -4.74$ cm³/mol, a slope of 0.196 cm³/(mol K) and $C_p = 29.17$ J/(mol K). The bracket is $58.3 + 4.7 = 63.1$ cm³/mol, and this is 6.31 J for each mole and each bar. Divided by $C_p$ it is 0.216 K/bar. The table has 0.215 [@nistgas2026].
+*A check.* An ideal gas has $B = 0$ at all temperatures, and nothing happens. Nitrogen at 298 K has $B = -4.74$ cm³/mol, a slope of 0.196 cm³/(mol K) and $C_p = 29.17$ J/(mol K). The bracket is $58.4 + 4.7 = 63.1$ cm³/mol, and this is 6.31 J for each mole and each bar. Divided by $C_p$ it is 0.216 K/bar. The table has 0.215 [@nistgas2026].
 :::
 
 In words: when a cold gas gets thinner, the molecules must climb out of each other's pull. Nobody outside pays for this, so they pay with their speed. From 50 bar down to 1 bar nitrogen of room temperature loses about 10 K in this way.

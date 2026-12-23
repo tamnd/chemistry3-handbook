@@ -20,4 +20,4 @@ The first typing was made from the page images. The second one, in `typed-again/
 
 - Andrews gives no error. Volume and contraction are two forms of one reading, and they agree within 0.1 %. The factor between them is 17,000 (1 + 0.0037 t). In Table III at 79.92 atm the volume is 49.4 in print and 49.5 from the contraction.
 - *The pressure is that of an air gauge.* Andrews knew that air is not an ideal gas, had no good numbers for it, and left the pressures without a correction (pages 301 and 302). With the volumes of nitrogen and oxygen in `data/P3/real-gases`, air at 11 °C is 1.5 % smaller than an ideal gas there, so his 48.89 atm are 48.1 atm. NIST has 47.95 atm for the boiling at 13.1 °C.
-- The gas held about 1 part of air in 500 (page 306). So the pressure climbs a little along the line where it should be flat, from 48.89 to 49.15 atm.
+- The gas held about 1 part of air in 500 (page 306). So the pressure climbs a little along the line where it should be flat, from 48.89 to 49.15 atm over the first two thirds of the line (page 306), and to 50.15 atm at its end.

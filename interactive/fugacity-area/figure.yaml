@@ -27,7 +27,7 @@ say:
     vi: "Đường cong nằm dưới số không, nên diện tích âm và φ nhỏ hơn 1. Bản thân đường cong không bắt đầu từ không: ở áp suất không nó bằng B/(RT)."
   end:
     en: "At 100 bar the gas has the chemical potential of an ideal gas at 62 bar."
-    vi: "Ở 100 bar, khí này có thế hóa học bằng của khí lý tưởng ở 62 bar."
+    vi: "Ở 100 bar, khí này có thế hoá học bằng của khí lý tưởng ở 62 bar."
 checks:
   - in: {p: 0}
     out: {area: 0, phi: 1, f: 0, say: none}

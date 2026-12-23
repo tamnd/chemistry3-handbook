@@ -67,7 +67,7 @@ All four agree on the main thing: at 50 bar one fifth is missing. And at 10 bar?
 A table has a line for each pressure. An equation like the one of Peng and Robinson gives $p$ for a volume, and not the volume for a $p$. For it we turn the area on its side.
 
 ::: derivation der:fug-phi-from-v (The coefficient from an equation of state) {lean="none: a change of the variable in an integral and partial fractions, done by hand"}
-In @eq:fug-phi multiply by $RT$. The two parts under the integral are $V_\mathrm{m}\,\mathrm{d}p$ and $RT\,\mathrm{d}p/p$. Write $z$ for $pV_\mathrm{m}/(RT)$ on this page only.
+In @eq:fug-phi multiply by $RT$. The two parts under the integral are $V_\mathrm{m}\,\mathrm{d}p$ and $RT\,\mathrm{d}p/p$. In the formulas for $\phi$ we write $z$ for $pV_\mathrm{m}/(RT)$.
 
 *First part.* By the product rule $V_\mathrm{m}\,\mathrm{d}p = \mathrm{d}(pV_\mathrm{m}) - p\,\mathrm{d}V_\mathrm{m}$. At zero pressure $pV_\mathrm{m}$ is $RT$.
 
@@ -90,7 +90,7 @@ The same formula has a gift in it. Put the liquid volume in, and you get $\phi$ 
 By the law of corresponding states you need no new sum for each gas. @fig:fug-phi-map has $\phi$ for round molecules, with both axes in critical units.
 
 ::: figure fig:fug-phi-map {fig=p3-08-phi-map width=1}
-$\phi$ for a gas with $\omega = 0$, by the equation of Peng and Robinson. Find your temperature and your pressure in critical units. For argon, methane and nitrogen it reads a little low: by 4 percent at the critical pressure and by 5 to 7 percent at three times that.
+$\phi$ for a gas with $\omega = 0$, by the equation of Peng and Robinson. Find your temperature and your pressure in critical units. For argon, methane and nitrogen it reads a little low: by 2 to 4 percent at the critical pressure and by 5 to 6 percent at three times that.
 :::
 
 Read it from the left to the right: at low pressure $\phi$ is 1. Near the critical temperature it falls fast. Above about three times the critical temperature it stays close to 1 and then goes over it.

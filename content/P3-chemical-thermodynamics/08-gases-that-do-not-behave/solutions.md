@@ -167,9 +167,9 @@ $\phi = 0.999$. With no ammonia left it goes to 1.003, so ammonia does not becom
 :::
 
 ::: solution exr:fug-five-percent
-For ammonia $2\sum_j x_jB_{ij} = 2 \times (-0.98 + 2.54 + 5.20) = 13.5$ cm³/mol. The mixture has $B = 13.9$. The bracket is −0.4, so $\ln\phi = -0.0007$ and $\phi = 0.999$. The whole equation gives 1.001.
+For ammonia $2\sum_j x_jB_{ij} = 2 \times (-0.98 + 2.53 + 5.19) = 13.48$ cm³/mol. The mixture has $B = 13.96$. The bracket is −0.48, so $\ln\phi = -0.0008$ and $\phi = 0.999$. The whole equation gives 1.001.
 
-With no ammonia, $2\sum_j x_jB_{ij} = 2 \times (0.25 \times 10.7 + 0.75 \times 7.3) = 16.3$, and the mixture of nitrogen and hydrogen has $B = 14.6$. The bracket is $+1.7$ cm³/mol, and $\phi = 1.003$. Only pairs of ammonia with the others are left, and pairs of the others with each other. Ammonia does not become ideal. It gets a $\phi$ above 1, because it finds its place in a gas of small balls.
+With no ammonia, $2\sum_j x_jB_{ij} = 2 \times (0.25 \times 10.66 + 0.75 \times 7.28) = 16.25$, and the mixture of nitrogen and hydrogen has $B = 14.67$. The bracket is $+1.58$ cm³/mol, and $\phi = 1.003$. Only pairs of ammonia with the others are left, and pairs of the others with each other. Ammonia does not become ideal. It gets a $\phi$ above 1, because it finds its place in a gas of small balls.
 :::
 
 ::: hint exr:fug-name-the-gas
