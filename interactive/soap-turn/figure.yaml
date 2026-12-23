@@ -33,7 +33,7 @@ say:
     vi: "Nhìn từ bên cạnh: một đuôi carbon dài có hydrogen bám quanh, và một đầu nhỏ với hai nguyên tử oxygen. Hãy xoay cho đến khi nhìn dọc theo đuôi."
   end:
     en: "Along the tail: this end is all that one molecule takes of a crowded surface, about 0.2 square nanometres."
-    vi: "Nhìn dọc theo đuôi: một phân tử chỉ chiếm chừng này trên một bề mặt chật kín, khoảng 0,2 nanomét vuông."
+    vi: "Nhìn dọc theo đuôi: một phân tử chỉ chiếm chừng này trên một bề mặt chật kín, khoảng 0,2 nanômét vuông."
 # By hand: C17H35COO- has 17 + 1 = 18 carbon, 35 hydrogen and 2 oxygen atoms. cos 25 degrees is 0.91, cos 90 degrees is 0.
 checks:
   - in: {turn: -25}
