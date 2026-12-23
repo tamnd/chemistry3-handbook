@@ -37,7 +37,7 @@ Carry, wipe dry, set on white paper.
 :::
 
 4. Wait a quarter of an hour. Play or read.
-5. Touch the side of each can with one finger. Which one is wet?
+5. Touch the side of each can with one finger. Which one is wet? The drops can be tiny, like the white on the mirror.
 6. Take a new piece of paper for each can. Wipe its side. The grown-up holds the can at its foot.
 7. Look at the papers. Is one wet? Is one brown?
 
@@ -54,7 +54,7 @@ Was your guess right?
 Are both cans dry? Then there is only a little water in your air. Try it again on a rainy day. A dry can does not leak either.
 
 ::: note {for=parents}
-Ask: What does the paper tell you? Do not say: You see, I was right. The cold can stays dry when the air has less than about a third of the water that it can hold. That happens in a heated room in winter. Then choose a warm or a rainy day, or the room beside the bathroom after a shower.
+Ask: What does the paper tell you? Do not say: You see, I was right. The cold can stays dry when the air has less than about a third of the water that it can hold. That happens in a heated room in winter. A damp day helps most. By our calculation the can then gets about twice as much water, or more. So choose a warm or a rainy day, or the room beside the bathroom after a shower.
 :::
 
 ::: check chk:the-trial-of-the-can

@@ -27,7 +27,7 @@ Our can got heavier. So nothing came out. Something came on, and that is water f
 The trial is over. Tell Teddy why the can did not do it.
 
 ::: note {for=parents}
-Ask: Did something come out or go on? Do not say: We know that already. This balance is a story. In a quarter of an hour a real can gets perhaps a quarter of a gram of water. That is our calculation, and a kitchen balance hardly shows it. Nobody makes a hole in a can, because the drink spurts and the edge cuts.
+Ask: Did something come out or go on? Do not say: We know that already. This balance is a story, and it tilts more than a real one. In a quarter of an hour a real can gets perhaps a quarter of a gram of water. That is our calculation, and a kitchen balance hardly shows it. Nobody makes a hole in a can, because the drink spurts and the edge cuts.
 :::
 
 ::: check chk:the-can-gets-heavier

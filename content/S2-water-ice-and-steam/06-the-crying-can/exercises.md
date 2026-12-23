@@ -7,7 +7,7 @@ A problem with one star needs one idea. A problem with two stars needs two. No p
 :::
 
 ::: exercise exr:dew-which-leaks {level=1 kind=context}
-Three cups have blue water in them. Two are cold, and one is not. One cup leaks. Which one is it?
+Three cups have blue water in them. One is cold, and two are as warm as the room. One cup leaks. Which one is it?
 
 ::: figure fig:dew-problem-which-leaks {fig=s2-06-problem-which-leaks width=1}
 Look at the colour of the drops.

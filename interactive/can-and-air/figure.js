@@ -55,11 +55,11 @@ chbFigure("can-and-air", (function () {
   return {
     view: "0 0 540 300",
     model: function (v) {
-      var k = Math.round(v.cup) - 1, step = Math.round(v.minutes / 5), cold = k < 2 ? 1 : 0;
+      var k = Math.round(v.cup) - 1, step = Math.round(v.later), cold = k < 2 ? 1 : 0;
       return { drops: cold ? COUNT[step] : 0, cold: cold, say: cold ? ["coldstart", "small", "large", "ring"][step] : step ? "dry" : "warmstart" };
     },
     draw: function (v) {
-      var k = Math.round(v.cup) - 1, step = Math.round(v.minutes / 5), cold = k < 2, s = "", i, x = 370, y = 262, w = 72;
+      var k = Math.round(v.cup) - 1, step = Math.round(v.later), cold = k < 2, s = "", i, x = 370, y = 262, w = 72;
       for (i = 0; i < 4; i += 1) {                           // the four cups to choose from
         var u = 8 + 100 * (i % 2), t = 8 + 146 * Math.floor(i / 2);
         s += rect(u, t, 92, 138, 9, wall(i), i === k ? "#23262E" : "#C9B99C", i === k ? 4 : 1.5) + cup(u + 46, t + 122, 29, i);

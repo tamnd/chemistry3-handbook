@@ -11,7 +11,7 @@ COLOURS = "real"
 
 @figure("s2-06-lab-cans-steps-2", size=(FULL, 2.6), kind="drawing",
         alt=("Four pictures. One: the two cans stand on their white papers, and a clock shows that a quarter of an hour is over. One can "
-             "has drops. Two: Mai touches the side of the can with the drops with one finger. Three: she wipes its side with a new piece of "
+             "has many tiny drops. Two: Mai touches the side of the can with the drops with one finger. Three: she wipes its side with a new piece of "
              "white paper, and the hand of the grandfather holds the can at its foot. Four: two pieces of paper lie on the table, one with "
              "a wet spot that is clear and one that is dry."))
 def lab_cans_steps_2(c):
@@ -27,7 +27,7 @@ def lab_cans_steps_2(c):
     one, two, three, last = strip(c, 4, FULL, 2.6, top=2.75, behind=behind)
     x, y = (one[0] + one[2]) / 2, one[1]
     clock(Art(c, (x + 0.45, y + 4.6), 0.85), 4, 15, sector=15)
-    for s, wet in ((-1, 0.8), (1, 0.0)):
+    for s, wet in ((-1, 0.15), (1, 0.0)):
         a = Art(c, (x + 0.76 * s, y + 1.1), 0.66)
         paper(a)
         can(a.sub((0, -0.02), 0.85), wet=wet)
@@ -35,7 +35,7 @@ def lab_cans_steps_2(c):
         x, y = (box[0] + box[2]) / 2, box[1]
         a = Art(c, (x - 0.35, y + 0.75), 0.9)
         paper(a)
-        can(a.sub((0, -0.02), 0.8), wet=0.8)
+        can(a.sub((0, -0.02), 0.8), wet=0.15)
         reach(hold[k], "mai", -1, (x - 1.3, y + 1.5))
         if k == 0:
             reach(hold[k], "mai", 1, (x + 0.78, y + 1.95), (x + 0.2, y + 1.75))

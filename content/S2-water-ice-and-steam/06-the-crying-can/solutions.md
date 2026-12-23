@@ -5,7 +5,7 @@ title: Answers
 ## The questions of the sections
 
 ::: answer chk:does-it-leak
-1. They are clear.
+1. White, because the drops are clear water.
 2. The cold one.
 :::
 
@@ -36,7 +36,7 @@ Cup C.
 :::
 
 ::: solution exr:dew-which-leaks
-Its drops are blue, and it stands in blue water. The drops on cup A are clear, so they come out of the air. Cup B is dry, because it is not cold.
+Its drops are blue, and it stands in blue water. The drops on cup A are clear, so they come out of the air. This is the cold cup. Cup B is dry, because it is not cold and does not leak.
 :::
 
 ::: answer exr:dew-cold-side

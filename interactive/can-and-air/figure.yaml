@@ -1,6 +1,7 @@
-# S2, chapter 6. One of four clear plastic cups: cold red, cold blue, warm red, warm blue. It was wiped dry at minute 0. The drops come
-# only on the cold ones, and they are always clear. The number of drops and the minutes are those of a drawing and were not counted: at
-# first there are many small drops, then they join. The still picture is figs/S2/s2-06-can-and-air.py, with the four cups side by side.
+# S2, chapter 6. One of four clear plastic cups: cold red, cold blue, warm red, warm blue. It was wiped dry at step 0. The drops come
+# only on the cold ones, and they are always clear. The number of drops is that of a drawing and was not counted: at first there are many
+# small drops, then they join. The steps have no minutes: in a quarter of an hour a real cup gets only a mist of tiny drops, and a drop
+# runs down only on a damp day. The still picture is figs/S2/s2-06-can-and-air.py, with the four cups side by side.
 inputs:
   - key: cup
     label: {en: "Cup", vi: "Cốc số"}
@@ -8,11 +9,11 @@ inputs:
     max: 4
     step: 1
     start: 1
-  - key: minutes
-    label: {en: "Minutes", vi: "Số phút"}
+  - key: later
+    label: {en: "Later", vi: "Lâu hơn"}
     min: 0
-    max: 15
-    step: 5
+    max: 3
+    step: 1
     start: 0
 readout:
   - key: drops
@@ -32,21 +33,21 @@ say:
     en: "The drops join. Now there are fewer drops, and they are larger. They are still clear."
     vi: "Các giọt nước nhập vào nhau. Bây giờ có ít giọt hơn, và giọt to hơn. Chúng vẫn trong suốt."
   ring:
-    en: "One drop ran down. The cold cup stands in a wet ring, and the ring is clear too."
-    vi: "Một giọt đã chảy xuống. Cốc lạnh đứng trong một vòng nước, và vòng nước cũng trong suốt."
+    en: "On a damp day one drop runs down. The cold cup stands in a wet ring, and the ring is clear too."
+    vi: "Vào ngày ẩm, một giọt chảy xuống. Cốc lạnh đứng trong một vòng nước, và vòng nước cũng trong suốt."
   dry:
     en: "The warm cup stays dry. Now try a cold cup."
     vi: "Cốc ấm vẫn khô. Bây giờ hãy thử một cốc lạnh."
 checks:
-  - in: {cup: 1, minutes: 0}
+  - in: {cup: 1, later: 0}
     out: {drops: 0, cold: 1, say: coldstart}
-  - in: {cup: 1, minutes: 5}
+  - in: {cup: 1, later: 1}
     out: {drops: 20, cold: 1, say: small}
-  - in: {cup: 2, minutes: 10}
+  - in: {cup: 2, later: 2}
     out: {drops: 14, cold: 1, say: large}
-  - in: {cup: 2, minutes: 15}
+  - in: {cup: 2, later: 3}
     out: {drops: 9, cold: 1, say: ring}
-  - in: {cup: 3, minutes: 0}
+  - in: {cup: 3, later: 0}
     out: {drops: 0, cold: 0, say: warmstart}
-  - in: {cup: 4, minutes: 15}
+  - in: {cup: 4, later: 3}
     out: {drops: 0, cold: 0, say: dry}

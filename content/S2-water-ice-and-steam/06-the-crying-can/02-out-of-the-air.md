@@ -31,7 +31,7 @@ Up into the air, and back out of it.
 It is the way of the puddle, backwards. Put your finger on each arrow. Say: it evaporates. Say: it condenses.
 
 ::: note {for=parents}
-Ask: Where was this water an hour ago? Do not say: The cold turned into water. The arrows are only a sign, because nobody can see this water on its way. The cold can makes no water. It only gets the water out of the air.
+Ask: Where was this water an hour ago? The drops run down only on a damp day. On other days they stay tiny. Do not say: The cold turned into water. The arrows are only a sign, because nobody can see this water on its way. The cold can makes no water. It only gets the water out of the air.
 :::
 
 ::: check chk:out-of-the-air
