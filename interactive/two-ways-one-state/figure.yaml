@@ -1,0 +1,56 @@
+# P3, chapter 1. One mole of an ideal gas of single atoms from 10 L and 300 K to 20 L and 360 K on two ways. The still picture is
+# figs/P3/p3-01-two-ways-one-state.py.
+inputs:
+  - key: way
+    label: {en: "Way (1 warms first, 2 expands first)", vi: "Đường (1 đun nóng trước, 2 giãn nở trước)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: go
+    label: {en: "How far on the way", vi: "Đã đi được bao xa"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+readout:
+  - key: kelvin
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "K"
+    digits: 0
+  - key: heat
+    label: {en: "Heat, <var>q</var>", vi: "Nhiệt, <var>q</var>"}
+    unit: "J"
+    digits: 0
+  - key: work
+    label: {en: "Work, <var>w</var>", vi: "Công, <var>w</var>"}
+    unit: "J"
+    digits: 0
+  - key: energy
+    label: {en: "Change of the energy, <var>ΔU</var>", vi: "Biến thiên năng lượng, <var>ΔU</var>"}
+    unit: "J"
+    digits: 0
+say:
+  warms:
+    en: "The piston is locked and the gas gets warmer. Heat enters, no work crosses, and the energy grows."
+    vi: "Pít-tông bị khoá và khí nóng lên. Nhiệt đi vào, không có công, và năng lượng tăng."
+  grows:
+    en: "The gas expands at a constant temperature. Its energy does not change: what enters as heat leaves as work."
+    vi: "Khí giãn nở ở nhiệt độ không đổi. Năng lượng của nó không đổi: nhiệt đi vào bao nhiêu thì công đi ra bấy nhiêu."
+  one:
+    en: "The end of way 1. The energy has changed by 748 J. Now take way 2 and compare all three numbers."
+    vi: "Hết đường 1. Năng lượng đã tăng 748 J. Bây giờ hãy đi đường 2 và so sánh cả ba con số."
+  two:
+    en: "The end of way 2. The change of the energy is 748 J again, but heat and work are both smaller by 346 J."
+    vi: "Hết đường 2. Năng lượng lại tăng 748 J, nhưng cả nhiệt và công đều nhỏ hơn 346 J."
+# By hand: 1.5 x 8.314 x 60 = 748 J on both ways, 8.314 x 360 x ln 2 = 2075 J of work on way 1 and 8.314 x 300 x ln 2 = 1729 J on way 2.
+checks:
+  - in: {way: 1, go: 100}
+    out: {kelvin: 360, heat: 2823.0343113677, work: -2074.7326757477, energy: 748.30163562, say: one}
+  - in: {way: 2, go: 100}
+    out: {kelvin: 360, heat: 2477.2455320764, work: -1728.9438964564, energy: 748.30163562, say: two}
+  - in: {way: 1, go: 20}
+    out: {kelvin: 330, heat: 374.15081781, work: 0, energy: 374.15081781, say: warms}
+  - in: {way: 2, go: 50}
+    out: {kelvin: 300, heat: 1511.9080440654, work: -1511.9080440654, energy: 0, say: grows}
