@@ -1,0 +1,1 @@
+- Safety: the rubber band is in the list of materials for home labs, at most 20 pieces, from the first university year up, with a warning for latex allergy, safety glasses and a soft load of at most 200 g, for the lab of O1 Chapter 12 on rubber that ages.
