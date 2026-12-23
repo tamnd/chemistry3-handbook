@@ -51,7 +51,7 @@ Three suspects A, B and C have the sums of squares 12, 40 and 44 ppm².
 @fig:wrg-two-bad has the measured and the computed lines of one suspect, invented for this page.
 
 | Carbon atom | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Measured | 14.0 | 19.5 | 26.3 | 31.0 | 34.2 | 38.1 | 40.0 | 56.7 | 72.4 | 171.8 |
 | Computed | 13.1 | 20.6 | 25.5 | 40.1 | 35.1 | 36.9 | 31.2 | 57.9 | 71.1 | 173.0 |
 
