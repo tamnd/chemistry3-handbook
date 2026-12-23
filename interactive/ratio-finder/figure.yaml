@@ -22,10 +22,6 @@ readout:
     label: {en: "Second element", vi: "Nguyên tố thứ hai"}
     unit: ""
     digits: 2
-  - key: third
-    label: {en: "Third element", vi: "Nguyên tố thứ ba"}
-    unit: ""
-    digits: 2
 say:
   open:
     en: "Not all numbers are whole. Do not round them. Try another number to multiply by."
