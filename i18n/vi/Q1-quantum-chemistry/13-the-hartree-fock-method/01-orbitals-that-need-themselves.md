@@ -63,7 +63,7 @@ Sáu vòng cho $\ce{HeH+}$. Bên trái: bao nhiêu trong hai electron ở chỗ 
 
 ## Khi vòng tròn đung đưa {#sec:scf-swing}
 
-Cuộc đi có luôn kết thúc không? Không. Hãy kéo hai nguyên tử của $\ce{H2}$ ra xa nhau 5 bohr, và bắt đầu bằng một đám mây hơi lệch: 1,10 electron ở nguyên tử trái và 0,90 ở nguyên tử phải. Orbital tiếp theo sẽ làm gì? Nó tránh phía đông. Vậy nó nghiêng sang phải, và nghiêng nhiều hơn mức orbital đầu đã nghiêng sang trái: bên trái còn 0,84. Orbital sau nữa nghiêng trở lại, còn mạnh hơn. Sau tám vòng thì gần như cả hai electron nhảy từ bên này sang bên kia ở mỗi vòng (@fig:scf-swing).
+Cuộc đi có luôn kết thúc không? Không. Hãy kéo hai nguyên tử của $\ce{H2}$ ra xa nhau 5 bohr, và bắt đầu bằng một đám mây hơi lệch: 1,10 electron ở nguyên tử trái và 0,90 ở nguyên tử phải. Orbital tiếp theo sẽ làm gì? Nó tránh phía có đông electron hơn. Vậy nó nghiêng sang phải, và nghiêng nhiều hơn mức orbital đầu đã nghiêng sang trái: bên trái còn 0,84. Orbital sau nữa nghiêng trở lại, còn mạnh hơn. Sau tám vòng thì gần như cả hai electron nhảy từ bên này sang bên kia ở mỗi vòng (@fig:scf-swing).
 
 ::: figure fig:scf-swing {fig=q1-13-a-round-trip-that-swings width=1}
 Hydrogen ở 5 bohr. Màu cam: mỗi vòng lấy nguyên đám mây mới, và cuộc đi đung đưa ngày càng mạnh. Màu xanh: mỗi vòng lấy một nửa đám mây cũ và một nửa đám mây mới. Cuộc đi dừng lại với một electron ở mỗi nguyên tử.

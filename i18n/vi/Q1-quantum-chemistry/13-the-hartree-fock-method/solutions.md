@@ -165,7 +165,7 @@ Từ $m$ thứ, bạn ghép được bao nhiêu cặp, nếu một thứ cũng �
 :::
 
 ::: solution exr:scf-how-many-pushes
-*(a)* $m = N(N + 1)/2$: $N$ bình phương và $N(N - 1)/2$ tích của hai hàm khác nhau.
+*(a)* $m = N(N + 1)/2$: $N$ tích của một hàm với chính nó và $N(N - 1)/2$ tích của hai hàm khác nhau.
 
 *(b)* Mỗi lực đẩy là một cặp gồm hai tích, và một tích cũng được đi với chính nó: $m(m + 1)/2$. Với $N$ = 1, số này là 1. Với $N$ = 2 thì $m$ = 3 và số lực đẩy là 6.
 

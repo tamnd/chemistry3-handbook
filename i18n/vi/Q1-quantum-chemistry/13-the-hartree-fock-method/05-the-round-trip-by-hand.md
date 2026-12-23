@@ -98,7 +98,7 @@ Bây giờ đến câu hỏi ở đầu chương. Hãy đặt cả hai electron 
 
 Đây là năng lượng của các electron tính bằng $E_\mathrm{h}$, với mọi chữ số. Đáp án của phần "Dự đoán" là B. Kết thúc vẫn như nhau, và khởi đầu vô lí còn đến đích *nhanh hơn* khởi đầu không có lực đẩy. Có lạ lắm không? Hai electron cùng ở hydrogen tạo ra một lực đẩy ở sai chỗ. Orbital tiếp theo tránh nó và đi về phía helium, đúng nơi nó nên đến. "Không có lực đẩy" nghe thận trọng hơn, nhưng cái sai của nó kéo dài lâu hơn.
 
-Đừng biến điều này thành một định luật. Với $\ce{HeH+}$, mọi khởi đầu mà chúng tôi đã thử đều dẫn đến một chỗ kết thúc. Sự đung đưa trong @sec:scf-swing cho thấy những phân tử khác không kiên nhẫn như vậy.
+Đừng biến điều này thành một định luật. Với $\ce{HeH+}$, mọi khởi đầu mà chúng tôi đã thử đều dẫn đến cùng một chỗ kết thúc. Sự đung đưa trong @sec:scf-swing cho thấy những phân tử khác không kiên nhẫn như vậy.
 
 ## H₂ trong một bước {#sec:scf-h2-one-step}
 
