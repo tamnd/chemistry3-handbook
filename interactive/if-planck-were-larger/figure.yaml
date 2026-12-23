@@ -1,0 +1,44 @@
+# Q1, chapter 1. The reader changes the constant of Planck and the mass of the electron. The size goes with h^2 / m, and the energy
+# with m / h^2. The still picture is figs/Q1/q1-01-if-planck-were-larger.py.
+inputs:
+  - key: h
+    label: {en: "Constant of Planck, times ours", vi: "Hằng số Planck, gấp mấy lần của ta"}
+    min: 0.4
+    max: 1.6
+    step: 0.1
+    start: 1.5
+  - key: m
+    label: {en: "Mass of the electron, times ours", vi: "Khối lượng electron, gấp mấy lần của ta"}
+    min: 0.5
+    max: 3
+    step: 0.5
+    start: 1
+readout:
+  - key: size
+    label: {en: "Size of hydrogen", vi: "Kích thước của hiđro"}
+    unit: "pm"
+    digits: 1
+  - key: hold
+    label: {en: "Energy that frees the electron", vi: "Năng lượng để bứt electron"}
+    unit: "eV"
+    digits: 1
+say:
+  ours:
+    en: "This is our world, or one with the same atoms: only the constant squared divided by the mass counts."
+    vi: "Đây là thế giới của ta, hoặc một thế giới có nguyên tử giống hệt: chỉ bình phương hằng số chia cho khối lượng là quan trọng."
+  large:
+    en: "Room is dearer here. Atoms are larger, and they hold their electrons less strongly."
+    vi: "Ở đây chỗ ở đắt hơn. Nguyên tử lớn hơn và giữ electron yếu hơn."
+  small:
+    en: "Room is cheaper here. Atoms are smaller, and they hold their electrons more strongly."
+    vi: "Ở đây chỗ ở rẻ hơn. Nguyên tử nhỏ hơn và giữ electron mạnh hơn."
+# By hand. 1.5 and 1: 52.9 * 2.25 = 119.1 pm and 13.6 / 2.25 = 6.0 eV. 0.5 and 1: 13.2 pm and 54.4 eV. 1 and 2: 26.5 pm and 27.2 eV.
+checks:
+  - in: {h: 1.5, m: 1}
+    out: {size: 119.1, hold: 6.0, say: large}
+  - in: {h: 1, m: 1}
+    out: {size: 52.9, hold: 13.6, say: ours}
+  - in: {h: 0.5, m: 1}
+    out: {size: 13.2, hold: 54.4, say: small}
+  - in: {h: 1, m: 2}
+    out: {size: 26.5, hold: 27.2, say: small}
