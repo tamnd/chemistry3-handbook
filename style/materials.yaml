@@ -269,7 +269,7 @@ tea-bag:
     undergraduate: {amount: 20 pieces}
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
-  note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched. In water: at most 3 bags in one run, with tap water up to 50 °C and no stove; an adult pours the warm water and stands beside it. Wet bags are never drunk from: tea from a lab table is no drink, whatever is in it, and a bag from a lab goes into the bin."
+  note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched. In water only from the undergraduate level: at most 3 bags in one run, with tap water up to 50 °C and no stove; an adult pours the warm water and stands beside it. Wet bags are never drunk from: tea from a lab table is no drink, whatever is in it, and a wet bag from a lab goes into the bin. The glasses of the lab do not go back to the kitchen."
 
 spearmint-leaves:
   name: {en: "dried spearmint leaves", vi: "lá bạc hà lục khô"}
