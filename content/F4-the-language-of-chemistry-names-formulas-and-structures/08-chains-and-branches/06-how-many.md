@@ -38,7 +38,7 @@ Two drawings that look new. The band covers the longest chain, and the name is o
 
 All five hexanes have 14 hydrogens, with branches or without. In Chapter 5 you got $2n + 2$ from the four hands of each carbon. Here is another way to see it, and it shows why branches change nothing.
 
-::: derivation der:chn-two-n-plus-two (An alkane has 2n + 2 hydrogens) {lean="none: a count by steps of one carbon"}
+::: derivation der:chn-two-n-plus-two (An alkane has 2n + 2 hydrogens)
 *Start.* Methane has one carbon and four hydrogens, and $4 = 2 \times 1 + 2$.
 
 *One step.* Take any alkane, choose any of its hydrogens and put a $\ce{CH3}$ group in its place. One hydrogen goes and three come. So the molecule gains one carbon and two hydrogens, $\ce{CH2}$, wherever you did it (@fig:chn-hydrogen-count).
@@ -46,6 +46,10 @@ All five hexanes have 14 hydrogens, with branches or without. In Chapter 5 you g
 *All alkanes.* Can every alkane be made in this way? Go backwards. A chain without a ring has an end, and an end is a $\ce{CH3}$ group. Replace it by a hydrogen, and an alkane with one carbon less is left. Go on, and you come to methane.
 
 *Count.* From methane to an alkane with $n$ carbons there are $n - 1$ steps with two hydrogens each: $4 + 2(n - 1) = 2n + 2$.
+:::
+
+::: lean der:chn-two-n-plus-two
+**A computer checked this.** Lean took another way than the text. It let the carbons hold together in any pattern without a ring, with four bonds for each carbon and one for each hydrogen. Each bond has two ends. Count all ends, and the hydrogens are $2n + 2$. This way needs no step backwards. Lean also checked the case with rings: when you must open one bond to have no ring left, there are two hydrogens fewer, and each further ring takes two more. That carbon has four bonds and hydrogen one went in as it is, and it is a fact of experience.
 :::
 
 ::: figure fig:chn-hydrogen-count {fig=f4-08-hydrogen-count width=1}
