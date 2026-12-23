@@ -22,6 +22,6 @@ def f(c):
             if s in ("CH3COO-", "HCO3-"):
                 c.label((x0 + x + (0.86 if s == "CH3COO-" else 0.62), y + 0.3), "-", pos="center")
             if s == rest:
-                c.rounded_rect(x0 + x - (0.95 if s == "CH3COOH" else 0.72), y - 0.56, x0 + x + (1.0 if s == "CH3COOH" else 0.78), y + 0.56, 0.12, color=MARK, width=1.1)
+                c.rounded_rect(x0 + x - (0.95 if s == "CH3COOH" else 0.72), y - 0.63, x0 + x + (1.0 if s == "CH3COOH" else 0.78), y + 0.63, 0.12, color=MARK, width=1.1)
         c.text((x0 + 3.2, 1.1), STRUT + ("1 g of soda" if rest == "CH3COOH" else "5 g of soda"))
         c.text((x0 + 3.2, 0.5), STRUT + ("acid is left over" if rest == "CH3COOH" else r"HCO$_3^-$ is left over"), color=MARK)
