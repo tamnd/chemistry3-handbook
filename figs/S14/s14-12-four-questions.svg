@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
-<!-- figure s14-12-four-questions from figs/S14/s14-12-four-questions.py, function questions; no label -->
-<metadata id="m3-figure">{"name": "s14-12-four-questions", "source": "figs/S14/s14-12-four-questions.py", "function": "questions", "labels": [], "sha256": "ff73bba372572e347cf449c1238954cb0cb890b9b52b8419af81677b5a002dc5", "kind": "drawing", "alt": "A table with four structures and four questions. Below 300 degrees melted or gone: molecules yes, ions no, metal few do, giant no. The dry solid conducts: metal yes, giant seldom, the others no. Dissolves in water: some molecules, many ionic solids, no metal, no giant. Conducts melted or dissolved: ions and metal yes, giant seldom."}</metadata>
+<!-- figure s14-12-four-questions from figs/S14/s14-12-four-questions.py, function questions; fig:des-four-questions -->
+<metadata id="m3-figure">{"name": "s14-12-four-questions", "source": "figs/S14/s14-12-four-questions.py", "function": "questions", "labels": ["fig:des-four-questions"], "sha256": "46b8e9632818c9efce4922d1f96f71cf45a8a23005c8d10a5c867f1aa3166d9e", "kind": "drawing", "alt": "A table with four structures and four questions. Below 300 degrees melted or gone: molecules yes, ions no, metal few do, giant no. The dry solid conducts: metal yes, giant seldom, the others no. Dissolves in water: some molecules, many ionic solids, no metal, no giant. Conducts melted or dissolved: ions and metal yes, giant seldom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

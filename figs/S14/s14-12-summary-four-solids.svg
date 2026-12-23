@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure s14-12-summary-four-solids from figs/S14/s14-12-summary-four-solids.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "s14-12-summary-four-solids", "source": "figs/S14/s14-12-summary-four-solids.py", "function": "summary", "labels": [], "sha256": "100d48f8042a11f74664f5454e7c7b04952e559111f65e51e833bcf334d2c5d5", "kind": "map", "alt": "Four columns, one for each structure, with a small picture of its net. Small molecules: clouds pull weakly between molecules, melts early, does not conduct. Ions: plus and minus pull in all directions, melts late and snaps, conducts when melted. Metal: ions share a pool of electrons, bends, conducts when dry. Giant covalent: strong bonds from edge to edge, melts late, hard, seldom conducts."}</metadata>
+<!-- figure s14-12-summary-four-solids from figs/S14/s14-12-summary-four-solids.py, function summary; fig:des-summary-four-solids -->
+<metadata id="m3-figure">{"name": "s14-12-summary-four-solids", "source": "figs/S14/s14-12-summary-four-solids.py", "function": "summary", "labels": ["fig:des-summary-four-solids"], "sha256": "6613f04359ea16c1dc140d25a3b420a87a4c2753595ba1268b6a44f6a595b63a", "kind": "map", "alt": "Four columns, one for each structure, with a small picture of its net. Small molecules: clouds pull weakly between molecules, melts early, does not conduct. Ions: plus and minus pull in all directions, melts late and snaps, conducts when melted. Metal: ions share a pool of electrons, bends, conducts when dry. Giant covalent: strong bonds from edge to edge, melts late, hard, seldom conducts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

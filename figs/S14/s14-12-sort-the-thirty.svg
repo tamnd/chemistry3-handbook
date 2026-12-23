@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure s14-12-sort-the-thirty from figs/S14/s14-12-sort-the-thirty.py, function sort; no label -->
-<metadata id="m3-figure">{"name": "s14-12-sort-the-thirty", "source": "figs/S14/s14-12-sort-the-thirty.py", "function": "sort", "labels": [], "sha256": "688a6c28a319978837ba69b5936b26ecfc11a0c4e44654b56f6174b312b4b139", "kind": "drawing", "alt": "Five boxes with cards. Molecules: ten cards, with SnCl4 marked. Ions: eight cards, with NH4Cl marked. Metal: seven cards. Giant covalent: carbon, Si, SiO2 and SiC, all marked. Not sure: AlCl3, marked. The marked cards are the seven that the first guess had put into another box."}</metadata>
+<!-- figure s14-12-sort-the-thirty from figs/S14/s14-12-sort-the-thirty.py, function sort; fig:des-sort-the-thirty -->
+<metadata id="m3-figure">{"name": "s14-12-sort-the-thirty", "source": "figs/S14/s14-12-sort-the-thirty.py", "function": "sort", "labels": ["fig:des-sort-the-thirty"], "sha256": "fad0ffe0e2262e9756d32b0f432e0b31a6903d1edd0ca8a89bd24e74c600ff36", "kind": "drawing", "alt": "Five boxes with cards. Molecules: ten cards, with SnCl4 marked. Ions: eight cards, with NH4Cl marked. Metal: seven cards. Giant covalent: carbon, Si, SiO2 and SiC, all marked. Not sure: AlCl3, marked. The marked cards are the seven that the first guess had put into another box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

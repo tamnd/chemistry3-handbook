@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
-<!-- figure s14-12-misconception-one-test-proves from figs/S14/s14-12-misconception-one-test-proves.py, function proves; no label -->
-<metadata id="m3-figure">{"name": "s14-12-misconception-one-test-proves", "source": "figs/S14/s14-12-misconception-one-test-proves.py", "function": "proves", "labels": [], "sha256": "63c2a33f035be9c9ecc24cbfabb13164c254e4bbe9039dc66b450c2238a76cac", "kind": "map", "alt": "Three cards with one answer each, and two arrows from each card. Melts below 300 degrees: wax, molecules, and gallium, a metal. Dissolves in water: sugar, molecules, and table salt, ions. Conducts when dry: copper, a metal, and graphite, a giant."}</metadata>
+<!-- figure s14-12-misconception-one-test-proves from figs/S14/s14-12-misconception-one-test-proves.py, function proves; fig:des-misconception-one-test-proves -->
+<metadata id="m3-figure">{"name": "s14-12-misconception-one-test-proves", "source": "figs/S14/s14-12-misconception-one-test-proves.py", "function": "proves", "labels": ["fig:des-misconception-one-test-proves"], "sha256": "390997394141764430ff7733547b3c43f000740147c18206d6a780dbcfe99aa1", "kind": "map", "alt": "Three cards with one answer each, and two arrows from each card. Melts below 300 degrees: wax, molecules, and gallium, a metal. Dissolves in water: sugar, molecules, and table salt, ions. Conducts when dry: copper, a metal, and graphite, a giant."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

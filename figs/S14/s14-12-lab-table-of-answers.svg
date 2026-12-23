@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.79pt" height="162.07pt" viewBox="0 0 366.79 162.07">
-<!-- figure s14-12-lab-table-of-answers from figs/S14/s14-12-lab-table-of-answers.py, function answers; no label -->
-<metadata id="m3-figure">{"name": "s14-12-lab-table-of-answers", "source": "figs/S14/s14-12-lab-table-of-answers.py", "function": "answers", "labels": [], "sha256": "cd2e438408325c8c3572d4061e3d3519d84acd1b51978a4db21ff6606e34f6ac", "kind": "drawing", "alt": "An empty table with five numbered columns and seven rows: grains, powder or crystals; in water; in oil; the lamp with the dry solid; the lamp with the water; my guess; what the list says."}</metadata>
+<!-- figure s14-12-lab-table-of-answers from figs/S14/s14-12-lab-table-of-answers.py, function answers; fig:des-lab-table-of-answers -->
+<metadata id="m3-figure">{"name": "s14-12-lab-table-of-answers", "source": "figs/S14/s14-12-lab-table-of-answers.py", "function": "answers", "labels": ["fig:des-lab-table-of-answers"], "sha256": "2cee5a69dbaccb602f5d0f8495af07bf77693c1a5ebeb816d2dfdeae3a626e81", "kind": "drawing", "alt": "An empty table with five numbered columns and seven rows: grains, powder or crystals; in water; in oil; the lamp with the dry solid; the lamp with the water; my guess; what the list says."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

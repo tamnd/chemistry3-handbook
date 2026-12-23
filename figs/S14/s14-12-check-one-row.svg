@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.15pt" height="108.07pt" viewBox="0 0 357.15 108.07">
-<!-- figure s14-12-check-one-row from figs/S14/s14-12-check-one-row.py, function check; no label -->
-<metadata id="m3-figure">{"name": "s14-12-check-one-row", "source": "figs/S14/s14-12-check-one-row.py", "function": "check", "labels": [], "sha256": "4a088a1fda4e8ba6b97e1129fd64ea9a6e87ae18279961487d4da93f2450842e", "kind": "drawing", "alt": "A table with three substances and the four questions. Lithium fluoride, LiF, and paraffin wax have only empty places. Substance X has the answers no, yes, no and an empty place, and its structure is empty."}</metadata>
+<!-- figure s14-12-check-one-row from figs/S14/s14-12-check-one-row.py, function check; fig:des-check-one-row -->
+<metadata id="m3-figure">{"name": "s14-12-check-one-row", "source": "figs/S14/s14-12-check-one-row.py", "function": "check", "labels": ["fig:des-check-one-row"], "sha256": "7cb964ce3c9deda97c587055df0efd0a9e6891f356b6319dd8f30ade3b40a0c0", "kind": "drawing", "alt": "A table with three substances and the four questions. Lithium fluoride, LiF, and paraffin wax have only empty places. Substance X has the answers no, yes, no and an empty place, and its structure is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

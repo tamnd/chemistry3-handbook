@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
-<!-- figure s14-12-three-that-cheat from figs/S14/s14-12-three-that-cheat.py, function cheat; no label -->
-<metadata id="m3-figure">{"name": "s14-12-three-that-cheat", "source": "figs/S14/s14-12-three-that-cheat.py", "function": "cheat", "labels": [], "sha256": "5dae77c3d8d67b5a414277ca21c3be2f903dd93e6c1847593b806c8618ddc64c", "kind": "drawing", "alt": "A table with three rows. Aluminium chloride: the rule says ions, but the solid goes to gas at 180 degrees and the melt hardly conducts, so the melt and the gas are molecules. Tin chloride: the rule says ions, but it is a liquid that boils at 114. Gallium: the rule says melts late, but it melts at 30."}</metadata>
+<!-- figure s14-12-three-that-cheat from figs/S14/s14-12-three-that-cheat.py, function cheat; fig:des-three-that-cheat -->
+<metadata id="m3-figure">{"name": "s14-12-three-that-cheat", "source": "figs/S14/s14-12-three-that-cheat.py", "function": "cheat", "labels": ["fig:des-three-that-cheat"], "sha256": "4394f7b1ba91519dd5f75d105bda4ed4373b64a99f9cfa72853f33077f781ae2", "kind": "drawing", "alt": "A table with three rows. Aluminium chloride: the rule says ions, but the solid goes to gas at 180 degrees and the melt hardly conducts, so the melt and the gas are molecules. Tin chloride: the rule says ions, but it is a liquid that boils at 114. Gallium: the rule says melts late, but it melts at 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
-<!-- figure s14-12-lab-five-white-solids from figs/S14/s14-12-lab-five-white-solids.py, function sheet; no label -->
-<metadata id="m3-figure">{"name": "s14-12-lab-five-white-solids", "source": "figs/S14/s14-12-lab-five-white-solids.py", "function": "sheet", "labels": [], "sha256": "030f23b39df60ba07497e0a7a1aca3d2fb7a90b193c5c325e6b8626d15da1b9a", "kind": "apparatus", "alt": "A sheet of paper from above with five numbered columns and three rows. In the upper row stand five cups with dry white solids, in the middle row five cups with water, in the lower row five small cups with oil. The words lab, not food stand at the edge of the sheet."}</metadata>
+<!-- figure s14-12-lab-five-white-solids from figs/S14/s14-12-lab-five-white-solids.py, function sheet; fig:des-lab-five-white-solids -->
+<metadata id="m3-figure">{"name": "s14-12-lab-five-white-solids", "source": "figs/S14/s14-12-lab-five-white-solids.py", "function": "sheet", "labels": ["fig:des-lab-five-white-solids"], "sha256": "efaccaeabb46be5218952119e9cb06f3c009931ef047480e366b9cd4b52d749b", "kind": "apparatus", "alt": "A sheet of paper from above with five numbered columns and three rows. In the upper row stand five cups with dry white solids, in the middle row five cups with water, in the lower row five small cups with oil. The words lab, not food stand at the edge of the sheet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

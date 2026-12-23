@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.53pt" height="64.87pt" viewBox="0 0 338.53 64.87">
-<!-- figure s14-12-check-formula from figs/S14/s14-12-check-formula.py, function check; no label -->
-<metadata id="m3-figure">{"name": "s14-12-check-formula", "source": "figs/S14/s14-12-check-formula.py", "function": "check", "labels": [], "sha256": "182557ba639017099edaeed88be70bf1de59847ad008ff29cea8eb1b66a55f3e", "kind": "drawing", "alt": "Six cards, each with a formula and an empty line under it: BaO, PCl3, Ag, C, TiCl4 and NH4NO3."}</metadata>
+<!-- figure s14-12-check-formula from figs/S14/s14-12-check-formula.py, function check; fig:des-check-formula -->
+<metadata id="m3-figure">{"name": "s14-12-check-formula", "source": "figs/S14/s14-12-check-formula.py", "function": "check", "labels": ["fig:des-check-formula"], "sha256": "72291465ec275160119ee26122df43a3236f2a6681a82e9d697b3d1f8bc00e3d", "kind": "drawing", "alt": "Six cards, each with a formula and an empty line under it: BaO, PCl3, Ag, C, TiCl4 and NH4NO3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

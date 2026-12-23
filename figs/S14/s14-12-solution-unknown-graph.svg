@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.66pt" height="147.67pt" viewBox="0 0 365.66 147.67">
-<!-- figure s14-12-solution-unknown-graph from figs/S14/s14-12-solution-unknown-graph.py, function curves; no label -->
-<metadata id="m3-figure">{"name": "s14-12-solution-unknown-graph", "source": "figs/S14/s14-12-solution-unknown-graph.py", "function": "curves", "labels": [], "sha256": "e8b76a65ea0396834b6ac3785a92eac1c4b7be27f20c49929de9957903a06c68", "kind": "graph", "alt": "The three graphs of the problem with names. Graph 1 is naphthalene, small molecules, melting at 80 and boiling at 218 degrees Celsius. Graph 2 is table salt, ions, melting at 801 degrees. Graph 3 is polystyrene, long molecules, which softens near 100 degrees and has no melting point."}</metadata>
+<!-- figure s14-12-solution-unknown-graph from figs/S14/s14-12-solution-unknown-graph.py, function curves; fig:des-solution-unknown-graph -->
+<metadata id="m3-figure">{"name": "s14-12-solution-unknown-graph", "source": "figs/S14/s14-12-solution-unknown-graph.py", "function": "curves", "labels": ["fig:des-solution-unknown-graph"], "sha256": "b543c47d1613c386b370a21bf3f6004eb3806f71ee0ce832a9346712f42714c9", "kind": "graph", "alt": "The three graphs of the problem with names. Graph 1 is naphthalene, small molecules, melting at 80 and boiling at 218 degrees Celsius. Graph 2 is table salt, ions, melting at 801 degrees. Graph 3 is polystyrene, long molecules, which softens near 100 degrees and has no melting point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -21,9 +21,6 @@
 </g>
 <g id="glyph-0-5">
 <path d="M 3.12 -3.86 C 3.12 -4.44 2.69 -4.84 1.91 -4.84 C 1.09 -4.84 0.56 -4.36 0.56 -3.75 C 0.56 -3.31 0.78 -2.98 1.27 -2.69 L 1.47 -2.55 C 1.23 -2.44 1.03 -2.3 0.83 -2.11 C 0.5 -1.83 0.36 -1.47 0.36 -1.16 C 0.36 -0.34 0.94 0.08 1.78 0.08 C 2.83 0.08 3.33 -0.69 3.33 -1.28 C 3.33 -1.75 3.14 -2.16 2.72 -2.41 L 2.14 -2.75 C 2.52 -2.94 3.12 -3.34 3.12 -3.86 Z M 1.8 -0.2 C 1.44 -0.2 0.91 -0.45 0.91 -1.16 C 0.91 -1.41 1 -1.95 1.69 -2.41 L 2.06 -2.19 C 2.55 -1.89 2.75 -1.52 2.75 -1.12 C 2.75 -0.33 2.16 -0.2 1.8 -0.2 Z M 1.86 -4.58 C 2.38 -4.58 2.56 -4.23 2.56 -3.86 C 2.56 -3.44 2.14 -3.08 1.94 -2.92 L 1.69 -3.06 C 1.19 -3.39 1.12 -3.66 1.12 -3.91 C 1.12 -4.27 1.39 -4.58 1.86 -4.58 Z M 1.86 -4.58 "/>
-</g>
-<g id="glyph-0-6">
-<path d="M 0.83 -0.75 C 0.58 -0.75 0.41 -0.59 0.41 -0.36 C 0.41 -0.12 0.61 -0.05 0.75 -0.02 C 0.91 0 1.05 0.05 1.05 0.23 C 1.05 0.39 0.75 0.77 0.34 0.86 C 0.34 0.95 0.36 1 0.41 1.06 C 0.89 0.97 1.36 0.59 1.36 0.03 C 1.36 -0.45 1.14 -0.75 0.83 -0.75 Z M 0.83 -0.75 "/>
 </g>
 <g id="glyph-1-0">
 <path d="M 0.39 -3.84 C 0.27 -3.84 0.22 -3.73 0.22 -3.66 L 0.22 -3.55 C 0.22 -3.5 0.23 -3.48 0.27 -3.48 L 0.8 -3.48 L 0.8 -0.8 C 0.8 -0.16 1.08 0.09 1.48 0.09 C 1.89 0.09 2.34 -0.11 2.69 -0.5 C 2.67 -0.59 2.62 -0.64 2.53 -0.66 C 2.3 -0.47 2.03 -0.41 1.8 -0.41 C 1.56 -0.41 1.5 -0.67 1.5 -1.23 L 1.5 -3.48 L 2.44 -3.48 C 2.53 -3.48 2.66 -3.53 2.66 -3.61 L 2.66 -3.78 C 2.66 -3.83 2.62 -3.84 2.58 -3.84 L 1.5 -3.84 L 1.5 -4.19 C 1.5 -4.77 1.55 -5.12 1.55 -5.12 C 1.55 -5.19 1.52 -5.2 1.47 -5.2 C 1.44 -5.2 1.36 -5.17 1.27 -5.12 C 1.17 -5.08 1.08 -5.03 0.97 -5 C 0.86 -4.97 0.77 -4.94 0.77 -4.88 C 0.77 -4.77 0.8 -4.83 0.8 -3.84 Z M 0.39 -3.84 "/>
@@ -242,11 +239,10 @@
 <use xlink:href="#glyph-0-0" x="142.81" y="72.506"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="129.967" y="44.016"/>
-<use xlink:href="#glyph-0-6" x="133.665" y="44.016"/>
-<use xlink:href="#glyph-0-2" x="135.414" y="44.016"/>
-<use xlink:href="#glyph-0-0" x="139.112" y="44.016"/>
-<use xlink:href="#glyph-0-0" x="142.81" y="44.016"/>
+<use xlink:href="#glyph-0-1" x="131.716" y="44.505"/>
+<use xlink:href="#glyph-0-2" x="135.414" y="44.505"/>
+<use xlink:href="#glyph-0-0" x="139.112" y="44.505"/>
+<use xlink:href="#glyph-0-0" x="142.81" y="44.505"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="223.956" y="139.256"/>

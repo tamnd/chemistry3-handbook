@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure s14-12-four-structures from figs/S14/s14-12-four-structures.py, function four; no label -->
-<metadata id="m3-figure">{"name": "s14-12-four-structures", "source": "figs/S14/s14-12-four-structures.py", "function": "four", "labels": [], "sha256": "2c655c6f62247f929bfd755969a1f413bb24f99c39ba9034e4260597601b2582", "kind": "particles", "alt": "Four small blocks, all seen from the same side. Solid carbon dioxide has fourteen separate molecules of three atoms. Table salt has plus and minus ions in turn. Copper has equal plus cores packed close. Silicon has atoms that are joined by sticks to four neighbours, so that all are one net."}</metadata>
+<!-- figure s14-12-four-structures from figs/S14/s14-12-four-structures.py, function four; fig:des-four-structures -->
+<metadata id="m3-figure">{"name": "s14-12-four-structures", "source": "figs/S14/s14-12-four-structures.py", "function": "four", "labels": ["fig:des-four-structures"], "sha256": "c773eca9a478caeeb5f6894ed499baa2491007f2a89b16333be1d5366a461192", "kind": "particles", "alt": "Four small blocks, all seen from the same side. Solid carbon dioxide has fourteen separate molecules of three atoms. Table salt has plus and minus ions in turn. Copper has equal plus cores packed close. Silicon has atoms that are joined by sticks to four neighbours, so that all are one net."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

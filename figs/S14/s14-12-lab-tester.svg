@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.95pt" height="135.5pt" viewBox="0 0 356.95 135.5">
-<!-- figure s14-12-lab-tester from figs/S14/s14-12-lab-tester.py, function tester; no label -->
-<metadata id="m3-figure">{"name": "s14-12-lab-tester", "source": "figs/S14/s14-12-lab-tester.py", "function": "tester", "labels": [], "sha256": "dbb3d12f1c4583d90e659dac8d472ab37e560484d986d09e4379dd114d68d43d", "kind": "apparatus", "alt": "A holder with two cells of 1.5 volts. From its plus end a wire goes to a resistor of 100 ohm, then to the long leg of a red LED, then to a paper clip. From the minus end a wire goes to a second paper clip. The two clips stand in a cup of water at opposite walls and do not touch."}</metadata>
+<!-- figure s14-12-lab-tester from figs/S14/s14-12-lab-tester.py, function tester; fig:des-lab-tester -->
+<metadata id="m3-figure">{"name": "s14-12-lab-tester", "source": "figs/S14/s14-12-lab-tester.py", "function": "tester", "labels": ["fig:des-lab-tester"], "sha256": "57fb4a1c8eb8372f0b40c6c2ec4b81cb9e96c0218ba57ab4de06cc6d64fda7c0", "kind": "apparatus", "alt": "A holder with two cells of 1.5 volts. From its plus end a wire goes to a resistor of 100 ohm, then to the long leg of a red LED, then to a paper clip. From the minus end a wire goes to a second paper clip. The two clips stand in a cup of water at opposite walls and do not touch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

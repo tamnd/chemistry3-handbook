@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="153.97pt" viewBox="0 0 377.37 153.97">
-<!-- figure s14-12-formula-first-guess from figs/S14/s14-12-formula-first-guess.py, function guess; no label -->
-<metadata id="m3-figure">{"name": "s14-12-formula-first-guess", "source": "figs/S14/s14-12-formula-first-guess.py", "function": "guess", "labels": [], "sha256": "e99d3b60f2a4b7682766a5182ffe4c6c4182fa3ca6fac440d25a275fdd214008", "kind": "periodic-table", "alt": "The periodic table without its two lowest rows, in three tints: metals, non-metals and six elements between. Thick frames stand around boron, carbon, silicon and germanium, which can build giant nets, and dashed ones around aluminium, tin and mercury, whose chlorides may share. The key gives the three first guesses."}</metadata>
+<!-- figure s14-12-formula-first-guess from figs/S14/s14-12-formula-first-guess.py, function guess; fig:des-formula-first-guess -->
+<metadata id="m3-figure">{"name": "s14-12-formula-first-guess", "source": "figs/S14/s14-12-formula-first-guess.py", "function": "guess", "labels": ["fig:des-formula-first-guess"], "sha256": "0b2a8713647c715d90d64255c7ae3039403ef6cca235d9db37aecf88fd58fc74", "kind": "periodic-table", "alt": "The periodic table without its two lowest rows, in three tints: metals, non-metals and six elements between. Thick frames stand around boron, carbon, silicon and germanium, which can build giant nets, and dashed ones around aluminium, tin and mercury, whose chlorides may share. The key gives the three first guesses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

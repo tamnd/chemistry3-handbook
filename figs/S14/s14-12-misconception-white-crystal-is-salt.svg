@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
-<!-- figure s14-12-misconception-white-crystal-is-salt from figs/S14/s14-12-misconception-white-crystal-is-salt.py, function white; no label -->
-<metadata id="m3-figure">{"name": "s14-12-misconception-white-crystal-is-salt", "source": "figs/S14/s14-12-misconception-white-crystal-is-salt.py", "function": "white", "labels": [], "sha256": "72515f6d7e760dfdd3660df4bd716e750451e85219273b87f93bb91c63f12425", "kind": "drawing", "alt": "Five small white crystals that look alike. Their names are snow, sugar, table salt, Epsom salt and quartz. Under them stand the signs of their structures: molecules twice, ions twice and one giant net."}</metadata>
+<!-- figure s14-12-misconception-white-crystal-is-salt from figs/S14/s14-12-misconception-white-crystal-is-salt.py, function white; fig:des-misconception-white-crystal-is-salt -->
+<metadata id="m3-figure">{"name": "s14-12-misconception-white-crystal-is-salt", "source": "figs/S14/s14-12-misconception-white-crystal-is-salt.py", "function": "white", "labels": ["fig:des-misconception-white-crystal-is-salt"], "sha256": "541fc4a6df10379972e61211183cb29939726badebe3c965e782dd40ae7bc290", "kind": "drawing", "alt": "Five small white crystals that look alike. Their names are snow, sugar, table salt, Epsom salt and quartz. Under them stand the signs of their structures: molecules twice, ions twice and one giant net."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

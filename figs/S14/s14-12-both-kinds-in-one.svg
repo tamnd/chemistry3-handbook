@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.3pt" height="136.87pt" viewBox="0 0 292.3 136.87">
-<!-- figure s14-12-both-kinds-in-one from figs/S14/s14-12-both-kinds-in-one.py, function both; no label -->
-<metadata id="m3-figure">{"name": "s14-12-both-kinds-in-one", "source": "figs/S14/s14-12-both-kinds-in-one.py", "function": "both", "labels": [], "sha256": "f92c406795b97ac64a569f40fffbb125c6aec9f05f288c6e8d80637d40389053", "kind": "particles", "alt": "Left, a layer of a crystal: round groups with a plus charge and chloride ions stand in turn. Right, one group enlarged: a nitrogen atom with four hydrogen atoms, joined by four shared pairs, with one plus charge for the whole group."}</metadata>
+<!-- figure s14-12-both-kinds-in-one from figs/S14/s14-12-both-kinds-in-one.py, function both; fig:des-both-kinds-in-one -->
+<metadata id="m3-figure">{"name": "s14-12-both-kinds-in-one", "source": "figs/S14/s14-12-both-kinds-in-one.py", "function": "both", "labels": ["fig:des-both-kinds-in-one"], "sha256": "10e1919d9dfc382b7229da8f667d021015dc0ee2d3f4e77ea6c187f4466315f4", "kind": "particles", "alt": "Left, a layer of a crystal: round groups with a plus charge and chloride ions stand in turn. Right, one group enlarged: a nitrogen atom with four hydrogen atoms, joined by four shared pairs, with one plus charge for the whole group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

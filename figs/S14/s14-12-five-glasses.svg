@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
-<!-- figure s14-12-five-glasses from figs/S14/s14-12-five-glasses.py, function five; no label -->
-<metadata id="m3-figure">{"name": "s14-12-five-glasses", "source": "figs/S14/s14-12-five-glasses.py", "function": "five", "labels": [], "sha256": "f274759a109e34fb335f013727e604d86dc345f867e5a2cd8154fc4abc99eece", "kind": "drawing", "alt": "Five clear glasses in a row, each with a small white heap. Two heaps have small grains, one has larger ones, one has many round grains and one is a smooth powder. Five paper labels lie in front of them in another order: sand, table salt, Epsom salt, starch, sugar."}</metadata>
+<!-- figure s14-12-five-glasses from figs/S14/s14-12-five-glasses.py, function five; fig:des-five-glasses -->
+<metadata id="m3-figure">{"name": "s14-12-five-glasses", "source": "figs/S14/s14-12-five-glasses.py", "function": "five", "labels": ["fig:des-five-glasses"], "sha256": "9bbb2b1ee33cf4971813a5381ba1c7fa58464b2bfbf5b0ec82584e059e7fe864", "kind": "drawing", "alt": "Five clear glasses in a row, each with a small white heap. Two heaps have small grains, one has larger ones, one has many round grains and one is a smooth powder. Five paper labels lie in front of them in another order: sand, table salt, Epsom salt, starch, sugar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

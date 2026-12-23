@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure s14-12-path-of-questions from figs/S14/s14-12-path-of-questions.py, function path; no label -->
-<metadata id="m3-figure">{"name": "s14-12-path-of-questions", "source": "figs/S14/s14-12-path-of-questions.py", "function": "path", "labels": [], "sha256": "733c06db66b90ae32ba744abb6cd2e33b1097bd260e0a07f67aa6fa8ccb58704", "kind": "map", "alt": "A path with four forks. Does the dry solid conduct well? Yes: metal, and look out for graphite. No: has it melted or gone to gas below 300 degrees? Yes: small molecules. No: does it dissolve in water? Yes: ions. No: does the melt conduct? Yes: ions. No: giant covalent."}</metadata>
+<!-- figure s14-12-path-of-questions from figs/S14/s14-12-path-of-questions.py, function path; fig:des-path-of-questions -->
+<metadata id="m3-figure">{"name": "s14-12-path-of-questions", "source": "figs/S14/s14-12-path-of-questions.py", "function": "path", "labels": ["fig:des-path-of-questions"], "sha256": "bca4b0882e6339ea9ef3466fc34dd606a4dd09a537705b866beb30255327319a", "kind": "map", "alt": "A path with four forks. Does the dry solid conduct well? Yes: metal, and look out for graphite. No: has it melted or gone to gas below 300 degrees? Yes: small molecules. No: does it dissolve in water? Yes: ions. No: does the melt conduct? Yes: ions. No: giant covalent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.71pt" height="138.06pt" viewBox="0 0 357.71 138.06">
-<!-- figure s14-12-helmet-from-inside from figs/S14/s14-12-helmet-from-inside.py, function helmet; no label -->
-<metadata id="m3-figure">{"name": "s14-12-helmet-from-inside", "source": "figs/S14/s14-12-helmet-from-inside.py", "function": "helmet", "labels": [], "sha256": "fd66d18dbdadf86628031115f24a75882382e8ad109a2d05ed6d1676236db8d9", "kind": "drawing", "alt": "A helmet cut open over a head. Outside is a thin hard shell, under it a thick layer of foam, then soft pads. Two round windows enlarge the layers: in the shell long chains lie tangled, and in the foam thin walls of such chains stand around bubbles of gas."}</metadata>
+<!-- figure s14-12-helmet-from-inside from figs/S14/s14-12-helmet-from-inside.py, function helmet; fig:des-helmet-from-inside -->
+<metadata id="m3-figure">{"name": "s14-12-helmet-from-inside", "source": "figs/S14/s14-12-helmet-from-inside.py", "function": "helmet", "labels": ["fig:des-helmet-from-inside"], "sha256": "fc48e91c19d3420f88675f68c022f4dea66e4020c71899ecd64113adb32fd7db", "kind": "drawing", "alt": "A helmet cut open over a head. Outside is a thin hard shell, under it a thick layer of foam, then soft pads. Two round windows enlarge the layers: in the shell long chains lie tangled, and in the foam thin walls of such chains stand around bubbles of gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

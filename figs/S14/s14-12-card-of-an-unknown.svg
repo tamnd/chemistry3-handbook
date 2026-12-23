@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
-<!-- figure s14-12-card-of-an-unknown from figs/S14/s14-12-card-of-an-unknown.py, function card; no label -->
-<metadata id="m3-figure">{"name": "s14-12-card-of-an-unknown", "source": "figs/S14/s14-12-card-of-an-unknown.py", "function": "card", "labels": [], "sha256": "9d86212dd1e74c4dc745a7a683c5c1242d1b95748cc0c5476590a97f881146aa", "kind": "drawing", "alt": "A data card with the name Unknown X and four lines: melts at 801 degrees, the dry solid lets no current through, it dissolves in water, the melt conducts. Beside each line stand the signs of the structures that are left: three, then two, then one, and the last line fits it."}</metadata>
+<!-- figure s14-12-card-of-an-unknown from figs/S14/s14-12-card-of-an-unknown.py, function card; fig:des-card-of-an-unknown -->
+<metadata id="m3-figure">{"name": "s14-12-card-of-an-unknown", "source": "figs/S14/s14-12-card-of-an-unknown.py", "function": "card", "labels": ["fig:des-card-of-an-unknown"], "sha256": "8ef2da078ec2e1b8232c453e4a8c69dfaea9cedc2bb7ce5e127680c0ffe579c4", "kind": "drawing", "alt": "A data card with the name Unknown X and four lines: melts at 801 degrees, the dry solid lets no current through, it dissolves in water, the melt conducts. Beside each line stand the signs of the structures that are left: three, then two, then one, and the last line fits it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
