@@ -1,7 +1,7 @@
 ---
 title: Hình dạng của đường cong
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/04-the-shape-of-the-curve.md
-source_hash: b6527252
+source_hash: 1321382b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,9 +18,11 @@ Bình phải luôn kín, vì mở ra là lần chạy kết thúc. Và chất kh
 Dụng cụ của [@daniels1921], vẽ lại và đơn giản hoá theo Hình 1 của họ. Không theo tỉ lệ. Chất khí chỉ chạm vào thuỷ tinh và platinum. Chỗ tiếp xúc cho biết khi nào không khí có cùng áp suất với chất khí, và áp kế đo áp suất không khí.
 :::
 
-Áp kế cho biết áp suất của tất cả những gì có trong bình cộng lại. Ta chỉ cần $\ce{N2O5}$. Phương trình $\ce{N2O5 -> 2NO2 + 1/2 O2}$ nối hai thứ đó với nhau: cứ một phân tử mất đi thì hai phân tử rưỡi xuất hiện. Từ 331,3 mmHg lúc đầu, cuối cùng ta được $2{,}5 \times 331{,}3 = 828$ mmHg.
+Áp kế cho biết áp suất của tất cả những gì có trong bình cộng lại. Ta chỉ cần $\ce{N2O5}$. Phương trình $\ce{N2O5 -> 2NO2 + 1/2 O2}$ nối hai thứ đó với nhau: cứ một phân tử mất đi thì hai phân tử rưỡi xuất hiện. Các tác giả cho 331,3 mmHg lúc đầu. Từ đó ta chờ đợi $2{,}5 \times 331{,}3 = 828$ mmHg lúc cuối.
 
-Áp kế dừng ở 674. Phần còn lại ở đâu? Hai phân tử $\ce{NO2}$ có thể ghép thành một phân tử $\ce{N2O4}$, và khi đó chúng chỉ được tính là một. Mỗi cặp làm số phân tử bớt đi một, nên lúc cuối trong bình có 154 mmHg những cặp như thế. Các tác giả đã hiệu chỉnh từng số đo theo các cặp này. Chỉ khi đó họ mới biết còn lại bao nhiêu $\ce{N2O5}$. @fig:fas-what-the-gauge-shows tách bốn số đo ra thành từng phần.
+Áp kế dừng ở 674. Phần còn lại ở đâu? Hai phân tử $\ce{NO2}$ có thể ghép thành một phân tử $\ce{N2O4}$, và khi đó chúng chỉ được tính là một. Mỗi cặp làm số phân tử bớt đi một, nên lúc cuối trong bình có 154 mmHg những cặp như thế. Các tác giả đã hiệu chỉnh từng áp suất theo các cặp này. Chỉ khi đó họ mới biết còn lại bao nhiêu $\ce{N2O5}$. @fig:fas-what-the-gauge-shows tách bốn áp suất ra thành từng phần.
+
+Hai trong số các con số này đi liền với nhau. Không ai đọc được con số 331,3. Một phần khí đã phản ứng trước khi có người kịp đọc áp suất, nên các tác giả tính áp suất lúc đầu từ con số 674 lúc cuối, dùng một cân bằng của các cặp lấy từ công trình cũ hơn. Vậy 154 mmHg các cặp không phải là một phép đo mới. Con số ấy suy ra từ cân bằng đó.
 
 ::: figure fig:fas-what-the-gauge-shows {fig=p2-06-what-the-gauge-shows width=0.8}
 Lần chạy 26 ở 55 °C. Áp kế cho cả cột, còn phương trình cho từng phần. $\ce{NO2}$ và $\ce{N2O4}$ được để chung vì áp kế không phân biệt được chúng. Mỗi số được làm tròn riêng, nên một tổng có thể lệch 1.
@@ -28,20 +30,20 @@ Lần chạy 26 ở 55 °C. Áp kế cho cả cột, còn phương trình cho t�
 
 ## Ba lần còn một nửa {#sec:fas-halves}
 
-Bây giờ đến dự đoán của bạn. Bảng trong @lab:fas-n2o5 có đủ 16 số đo.
+Bây giờ đến dự đoán của bạn. Bảng trong @lab:fas-n2o5 có đủ 16 điểm.
 
 ::: example ex:fas-half-lives (Ba lần còn một nửa, đọc từ một bảng)
-Lúc 3 phút có 258,4 mmHg. Một nửa của nó là 129,2 mmHg. Hai số đo ở hai bên là 135,6 lúc 10 phút và 113,5 lúc 12 phút. Đường cong đi giữa hai điểm này qua 129,2 lúc 10,5 phút. Vậy lần còn một nửa thứ nhất mất 7,5 phút.
+Lúc 3 phút có 258,4 mmHg. Một nửa của nó là 129,2 mmHg. Hai điểm ở hai bên là 135,6 lúc 10 phút và 113,5 lúc 12 phút. Đường cong đi giữa hai điểm này qua 129,2 lúc 10,5 phút. Vậy lần còn một nửa thứ nhất mất 7,5 phút.
 
-Một nửa của 129,2 là 64,6. Hai số đo là 65,4 lúc 18 phút và 45,6 lúc 22 phút, và đường cong qua 64,6 lúc 18,1 phút. Lần này mất 7,6 phút.
+Một nửa của 129,2 là 64,6. Hai điểm là 65,4 lúc 18 phút và 45,6 lúc 22 phút, và đường cong qua 64,6 lúc 18,1 phút. Lần này mất 7,6 phút.
 
-Lần tiếp theo xuống đến 32,3, ngay trước số đo 32,0 lúc 26 phút. Nó kết thúc lúc 25,9 phút và mất 7,8 phút.
+Lần tiếp theo xuống đến 32,3, ngay trước điểm 32,0 lúc 26 phút. Nó kết thúc lúc 25,9 phút và mất 7,8 phút.
 :::
 
 Ba khoảng thời gian gần như bằng nhau, như @fig:fas-halves cho thấy. Vậy câu trả lời cho câu hỏi là "đúng bằng thế". Khí còn lại ngày càng ít, nhưng điều đó không quan trọng.
 
 ::: figure fig:fas-halves {fig=p2-06-halves width=0.8}
-Lần chạy 26 ở 55 °C [@daniels1921]. Mỗi bậc thang cao bằng một nửa bậc thang trước nó và rộng gần như nhau: 7,5, 7,6 và 7,8 phút, đọc giữa các điểm đo.
+Lần chạy 26 ở 55 °C [@daniels1921]. Mỗi bậc thang cao bằng một nửa bậc thang trước nó và rộng gần như nhau: 7,5, 7,6 và 7,8 phút, đọc giữa các điểm.
 :::
 
 ::: definition def:fas-half-life (Chu kì bán huỷ) {lean="none: một định nghĩa, không có gì để chứng minh"}
@@ -111,7 +113,7 @@ Trước hết chia mỗi $c$ cho đơn vị của nó, rồi vẽ logarit theo 
 @fig:fas-ln-line cho thấy lần chạy 26. Cả 16 điểm nằm trên đường thẳng. Đường khớp nhất, tìm theo cách của @der:fas-slope-error, cho $k = 0{,}0900 \pm 0{,}0003$ mỗi phút.
 
 ::: figure fig:fas-ln-line {fig=p2-06-ln-line width=0.8}
-Logarit của 16 số đo trong lần chạy 26 nằm trên một đường thẳng. Độ dốc là −0,0900 ± 0,0003 mỗi phút, và không phần dư nào lớn hơn 0,031 [@daniels1921].
+Logarit của 16 điểm trong lần chạy 26 nằm trên một đường thẳng. Độ dốc là −0,0900 ± 0,0003 mỗi phút, và không phần dư nào lớn hơn 0,031 [@daniels1921].
 :::
 
 Khung bên dưới cho thấy các [phần dư]{.idx}, tức là khoảng cách từ các điểm đến đường thẳng. Phần dư cuối cùng lớn nhất, và lí do rất đơn giản. Các tác giả đọc áp suất chính xác đến khoảng 1 mmHg. Lúc 3 phút, đó là chưa đến nửa phần trăm của lượng còn lại. Lúc 38 phút chỉ còn 11,3 mmHg, và 1 mmHg là 9 phần trăm. Trong một đồ thị như thế, một điểm muộn có thể lệch xa chỉ vì một sai sót nhỏ, nên đừng tin nó như các điểm khác.
@@ -141,7 +143,7 @@ Hai phản ứng có cùng chu kì bán huỷ đầu tiên là 7,7 phút, theo t
 Với bậc hai, đồ thị thẳng là $1/c$ theo thời gian. @fig:fas-one-over-bends làm điều đó với lần chạy 26. Các điểm tạo thành một đường cong. Đường thẳng khớp nhất đi trên chúng ở giữa và dưới chúng ở hai đầu, và ở bên trái nó xuống dưới không, mà áp suất thì không bao giờ âm. Một lần chạy là đủ để nói rằng phản ứng này không có bậc hai.
 
 ::: figure fig:fas-one-over-bends {fig=p2-06-one-over-bends width=0.8}
-Cũng những số đo ấy, vẽ thành một chia cho áp suất. Đường thẳng khớp nhất không đi qua chúng, và các phần dư tạo thành một đường cong, nên lần chạy này loại bỏ bậc hai [@daniels1921].
+Cũng những điểm ấy, vẽ thành một chia cho áp suất. Đường thẳng khớp nhất không đi qua chúng, và các phần dư tạo thành một đường cong, nên lần chạy này loại bỏ bậc hai [@daniels1921].
 :::
 
 Ta gặp bậc hai ở đâu? Ở đồng hồ iodine, theo định luật năm 2019. Sau lúc chuyển màu, không còn vitamin C để đưa iodide trở lại, nên iodide giảm. Mỗi lần @rxn:fas-slow-step xảy ra, nó lấy hai ion iodide, nên iodide $a$ tuân theo $\mathrm{d}a/\mathrm{d}t = -2k_\mathrm{s}\,a^2$. Đây là @eq:fas-second-order-rate với $k_2 = 2k_\mathrm{s}$. Với hỗn hợp thứ ba, chu kì bán huỷ là $1/(2k_\mathrm{s}\,m_0) = 128$ s, theo hằng số 0,57 của các tác giả. @fig:fas-iodine-after-the-switch cho thấy đường cong tính được. Chưa ai đo nó. Lúc đó cốc đã có màu xanh lam đậm, và màu ấy che đi những gì đang diễn ra.
