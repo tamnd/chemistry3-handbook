@@ -91,7 +91,7 @@ In the one picture the number falls by 93, and in the single ones by 45, not eve
 Computed values. On the site you choose how much the camera mends each picture, from not at all to completely.
 :::
 
-At "completely" in @fig:fil-lab-camera the glass has nearly lost its colour in the numbers. The file of the series looks fine. It has ten rows, no gap and no strange value. No strict reader would stop at it. Only the metadata can tell: in the head of each picture stands how long the camera let the light in. If these times differ, the ten pictures do not belong to one series.
+At "completely" in @fig:fil-lab-camera the camera holds the mean of each picture steady, and more than half of the fall is gone from the numbers. Still the file of the series looks fine. It has ten rows, no gap and no strange value. No strict reader would stop at it. Only the metadata can tell: in the head of each picture stands how long the camera let the light in. If these times differ, the ten pictures do not belong to one series.
 
 **From the red number to light.** The number of a pixel is not the light (@pit:sol-pixel-is-not-light). With the rule given there the column "one picture" turns into the light 0.694, 0.604, 0.527 and so on down to 0.202. Take the absorbance against glass 1, $A = \log_{10}(0.694/\text{light})$. It is 0, 0.060, 0.119, 0.177, and 0.537 for glass 10. The steps are equal, 0.060 for each drop, as it must be when each drop brings the same amount of colour (@eq:sol-beer-lambert). The single pictures give 0.226 for glass 10. An honest calculation with a table that was "helped" gives a wrong result with three digits.
 
