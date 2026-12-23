@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e1-04-problem-three-curves from figs/E1/e1-04-problem-three-curves.py, function curves; no label -->
-<metadata id="m3-figure">{"name": "e1-04-problem-three-curves", "source": "figs/E1/e1-04-problem-three-curves.py", "function": "curves", "labels": [], "sha256": "5895dffc7adc97f55f6ec82ee8d3dfb20b63a616f6e359a26c3e8b1802159200", "kind": "graph", "alt": "Absorbance from 280 to 400 nm of films with one of four invented filters. P has a peak of 1.6 at 305 nm and ends near 355 nm. Q has a peak of 1.2 at 355 nm. R has a peak of 1.0 at 285 nm. S is flat at 0.6 up to 365 nm and then falls."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-problem-three-curves", "source": "figs/E1/e1-04-problem-three-curves.py", "function": "curves", "labels": [], "sha256": "3a94cdcec11587a0c8a0688b54c7a37463085cc3aa645a25de26df1b32a1319f", "kind": "graph", "alt": "Absorbance from 280 to 400 nm of films with one of four invented filters. P has a peak of 1.6 at 305 nm and ends near 355 nm. Q has a peak of 1.2 at 355 nm. R has a peak of 1.0 at 285 nm. S is flat at 0.6 up to 365 nm and then falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -255,7 +255,7 @@
 <use xlink:href="#glyph-1-19" x="224.032" y="76.045"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-20" x="68.236" y="108.99"/>
+<use xlink:href="#glyph-1-20" x="66.452" y="93.438"/>
 </g>
 <g fill="#0f766e">
 <use xlink:href="#glyph-1-21" x="274.125" y="150.603"/>

@@ -23,4 +23,4 @@ def baby(c):
                                 (0.4, 3.45, "FDA, page of 16 October 2026", ("An infant under 6 months stays out of", "the sun. Sunscreen is not recommended,", "and a doctor is asked first."))):
         quad(c, 5.5, y0, 13.3, y1, fill=tint(TEAL, 0.94), colour=TEAL, width=0.9)
         say(c, 5.8, y1 - 0.5, rf"\textbf{{{head}}}", pos="right")
-        lines(c, 5.8, (y0 + y1 - 0.75) / 2, words, pos="right", step=0.55)
+        lines(c, 5.8, y1 - 1.25, words, pos="right", step=0.55)

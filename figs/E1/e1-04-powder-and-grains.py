@@ -15,5 +15,4 @@ def powder(c):
     photo.show(c, photo.read("photos/titanium-dioxide-nanoparticles"), 6.8, (6.2, 5.6), credit=False)
     say(c, 2.9, 0.95, "zinc oxide, by eye")
     say(c, 9.6, 0.95, "titanium dioxide, by electrons")
-    say(c, 2.7, 0.4, "Photograph: Chemicalinterest, public domain", "mutedtext", "center", "scriptsize")
-    say(c, 9.3, 0.4, "Photograph: Oregon State University, CC BY-SA 2.0", "mutedtext", "center", "scriptsize")
+    say(c, 0.1, 0.4, "Photographs: Chemicalinterest, public domain; Oregon State Univ., CC BY-SA 2.0", "mutedtext", "right", "scriptsize")

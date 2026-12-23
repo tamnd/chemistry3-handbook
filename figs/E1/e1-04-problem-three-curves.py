@@ -37,7 +37,7 @@ def curves(c):
     f.axes("", "", xticks=(280, 300, 320, 340, 360, 380, 400), yticks=(0, 0.5, 1, 1.5))
     say(c, 6.0, 0.25, "wavelength in nm")
     say(c, 0.4, 6.5, "absorbance of the film", pos="right")
-    for name, g, colour, dash, at in (("P", p, UVB, "solid", 312), ("Q", q, UVA, "solid", 363), ("R", r, AMBER, "dashed", 293), ("S", s, OCR, "dotted", 385)):
+    for name, g, colour, dash, at in (("P", p, UVB, "solid", 312), ("Q", q, UVA, "solid", 363), ("R", r, AMBER, "dashed", 291), ("S", s, OCR, "dotted", 385)):
         c.path([f(w, g(w)) for w in range(280, 401)], color=colour, width=2.0, dash=dash)
         x, y = f(at, g(at))
-        say(c, x + 0.35, y + (0.15 if name != "R" else -0.25), name, colour)
+        say(c, x + (0.35 if name != "R" else 0.45), y + (0.15 if name != "R" else 0.12), name, colour)

@@ -39,5 +39,5 @@ def story(c):
     c.path([(x - 0.2, 4.77), (x - 0.15, 4.98), (x + 0.15, 4.98), (x + 0.2, 4.77)], closed=True, color="ink", width=0.9, fill="#E7D3A1")
     for k, words in enumerate((("light you cannot", "see arrives"), ("a molecule", "takes a photon"), ("the label tells", "one ratio"), ("thin places", "decide"), ("shade, cloth,", "then cream"))):
         lines(c, xs[k], 5.6, words, step=0.4)
-    for x, words in zip(xs, (("UVB to 320 nm,", "UVA to 400 nm"), ("light in,", "warmth out"), ("SPF 30: one part", "of thirty passes"), ("half the cream:", "half of it or less"), ("again after two", "hours or a towel")), strict=True):
+    for x, words in zip(xs, (("UVB to 320 nm,", "UVA to 400 nm"), ("light in,", "warmth out"), ("SPF 30: one part", "of thirty passes"), ("half the cream:", "far from the label"), ("again after two", "hours or a towel")), strict=True):
         lines(c, x, 1.45, words, step=0.4, colour="accent")
