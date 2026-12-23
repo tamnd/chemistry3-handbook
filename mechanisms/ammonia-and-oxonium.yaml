@@ -1,0 +1,11 @@
+# The lone pair of ammonia takes a proton of the oxonium ion, and the pair of the O-H bond stays with the oxygen atom.
+id: ammonia-and-oxonium
+name: ammonia and the oxonium ion
+states:
+  - smiles: "[H:1][N:2]([H:3])[H:4].[H:5][O+:6]([H:7])[H:8]"
+    xy: {1: [-0.5, 0.866], 2: [0, 0], 3: [-1, 0], 4: [-0.5, -0.866], 5: [1.8, 0], 6: [2.8, 0], 7: [3.3, 0.866], 8: [3.3, -0.866]}
+    arrows:
+      - {from: 2, to: 2-5}
+      - {from: 5-6, to: 6}
+  - smiles: "[H:1][N+:2]([H:3])([H:4])[H:5].[O:6]([H:7])[H:8]"
+    xy: {1: [0, 1], 2: [0, 0], 3: [-1, 0], 4: [0, -1], 5: [1, 0], 6: [2.4, 0], 7: [2.9, 0.866], 8: [2.9, -0.866]}

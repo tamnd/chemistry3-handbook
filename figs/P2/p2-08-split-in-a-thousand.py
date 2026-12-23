@@ -1,4 +1,4 @@
-"""P2, Chapter 8, fig:pro-split-in-a-thousand. How many of 1,000 molecules of ethanoic acid are split at the concentrations of the table."""
+"""P2, Chapter 8, fig:pro-split-in-a-thousand. How many of 1000 molecules of ethanoic acid are split at the concentrations of the table."""
 
 import random
 
@@ -13,7 +13,7 @@ assert [round(ph(weak_h(x)), 2) for x, _, _ in CASES] == [2.42, 2.88, 3.91]
 
 
 @figure("p2-08-split-in-a-thousand", size=(FULL, 1.75), kind="particles",
-        alt="Three fields with 1,000 dots each, one dot for each molecule of ethanoic acid. The split ones are coloured. With 0.83 moles in a "
+        alt="Three fields with 1000 dots each, one dot for each molecule of ethanoic acid. The split ones are coloured. With 0.83 moles in a "
             "litre there are 5, with 0.10 there are 13, and with 0.0010 there are 123.")
 def split_in_a_thousand(c):
     for k, (_, name, n) in enumerate(CASES):
@@ -26,4 +26,4 @@ def split_in_a_thousand(c):
             else:
                 c.circle(p, 0.045, n=10, color=None, fill="#B9BFC8")
         c.text((x0 + COLS * D / 2, 6.0), f"{name} mol/L", pos="center")
-        c.text((x0 + COLS * D / 2, 0.6), f"{n} of 1,000 split", pos="center")
+        c.text((x0 + COLS * D / 2, 0.6), f"{n} of 1000 split", pos="center")

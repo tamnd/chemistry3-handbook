@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.8pt" height="146.94pt" viewBox="0 0 373.8 146.94">
 <!-- figure f1-02-low-points from figs/F1/f1-02-low-points.py, function low_points; fig:lgs-low-points -->
-<metadata id="m3-figure">{"name": "f1-02-low-points", "source": "figs/F1/f1-02-low-points.py", "function": "low_points", "labels": ["fig:lgs-low-points"], "sha256": "d749fb4b02e415441daa4a7e253ebde644eb613e188ecb9f59c310bb1ba9c656", "kind": "graph", "alt": "A decay from 100 to 2 mg in 17 hours, with a band of 1 mg above and below it. On the left, on even axes, the band is as thin as the line everywhere. On the right, on semi-logarithmic paper, the band is invisible at the start and opens like a trumpet at the end, where it goes from 1 to 3 mg."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-low-points", "source": "figs/F1/f1-02-low-points.py", "function": "low_points", "labels": ["fig:lgs-low-points"], "sha256": "05488b64d1f0b1b16cdf3bf892214f06b18c24a827d54cde098f4e2010a1bcff", "kind": "graph", "alt": "A decay from 100 to 2 mg in 17 hours, with a band of 1 mg above and below it. On the left, on even axes, the band is as thin as the line everywhere. On the right, on semi-logarithmic paper, the band is invisible at the start and opens like a trumpet at the end, where it goes from 1 to 3 mg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

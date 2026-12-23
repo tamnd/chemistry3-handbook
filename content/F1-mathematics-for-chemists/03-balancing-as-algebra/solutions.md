@@ -211,7 +211,7 @@ Write the two rows as $p_1, p_2, p_3$ and $q_1, q_2, q_3$. Test that $\nu_1 = p_
 
 (c) With three elements each number is a sum of six products of three entries, three with a plus and three with a minus. (It is called a determinant.) So it lies between $-3a^3$ and $3a^3$.
 
-(d) With eight elements the same count gives $8!/2 = 20{,}160$ products with a plus, each with eight factors. The largest entry of the table is 96. So the limit is $20{,}160 \times 96^8 = 1.5 \times 10^{20}$. The true answer is 1,879. In @fig:bal-long-table more than half of the entries are zero, and one zero is enough to kill a product. Most others are 1, 2 or 4 and not 96. And at the end you divide by a common factor. A limit like this is safe and useless. It says that the numbers cannot be endless. It does not say how large they are.
+(d) With eight elements the same count gives $8!/2 = 20{,}160$ products with a plus, each with eight factors. The largest entry of the table is 96. So the limit is $20{,}160 \times 96^8 = 1.5 \times 10^{20}$. The true answer is 1879. In @fig:bal-long-table more than half of the entries are zero, and one zero is enough to kill a product. Most others are 1, 2 or 4 and not 96. And at the end you divide by a common factor. A limit like this is safe and useless. It says that the numbers cannot be endless. It does not say how large they are.
 :::
 
 ::: hint exr:bal-two-loops

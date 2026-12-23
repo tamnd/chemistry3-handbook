@@ -53,7 +53,7 @@ You have done this before? If your sheet from @lab:ato-random-walk is still ther
 
 ## Compare {#sec:cha-lab-compare}
 
-Your numbers are not ours. How much may they differ? The mean of 25 throws strays by $2.24/\sqrt{25} = 0.45$. For the other numbers we let a program do the lab 3,000 times. In two labs out of three these things were true, each taken by itself:
+Your numbers are not ours. How much may they differ? The mean of 25 throws strays by $2.24/\sqrt{25} = 0.45$. For the other numbers we let a program do the lab 3000 times. In two labs out of three these things were true, each taken by itself:
 
 - the mean was from 9.6 to 10.4;
 - the spread was from 1.9 to 2.5;

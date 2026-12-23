@@ -75,3 +75,29 @@ assert [f"{p:.4f}" for p in PIECES] == ["0.0006", "-0.0006", "-0.0146"]
 def block(c, x, y, w, h, colour, light=0.65, width=0.8, line=True):
     """A rectangle with its lower left corner at (x, y)."""
     c.polygon([(x, y), (x + w, y), (x + w, y + h), (x, y + h)], color=colour if line else None, width=width, fill=tint(colour, light))
+
+
+# One pipette of 25 mL with a limit of 0.03 mL, filled three times (6.4).
+U_RING, U_HAND = 0.03 / sqrt(3), 0.010
+assert f"{U_RING:.3f} {3 * U_RING:.3f} {sqrt(3) * U_RING:.3f} {sqrt(3) * U_HAND:.3f}" == "0.017 0.052 0.030 0.017"
+assert f"{hypot(3 * U_RING, sqrt(3) * U_HAND):.3f} {100 * hypot(3 * U_RING, sqrt(3) * U_HAND) / 75:.2f}" == "0.055 0.07"
+assert f"{hypot(sqrt(3) * U_RING, sqrt(3) * U_HAND):.3f}" == "0.035"
+
+# The bottle in the refrigerator (6.5). All its inputs are invented.
+BOTTLE = {"days": (30, 2), "energy": (80, 10), "temperature": (5, 2)}
+
+
+def lasts(days, energy, temperature):
+    """How many days the solution is good at a temperature in °C, if it is good for `days` at 25 °C. energy in kJ/mol."""
+    return days * math.exp(1000 * energy / 8.314 * (1 / (273.15 + temperature) - 1 / 298.15))
+
+
+BEST = lasts(30, 80, 5)
+ENDS = {}
+for _k in BOTTLE:
+    _v = [sorted(lasts(**{**{q: b for q, (b, _) in BOTTLE.items()}, _k: BOTTLE[_k][0] + s * BOTTLE[_k][1]}) for s in (-1, 1))]
+    ENDS[_k] = tuple(_v[0])
+assert f"{BEST:.0f} {BEST / 30:.1f}" == "305 10.2"
+assert {k: (round(a), round(b)) for k, (a, b) in ENDS.items()} == {"days": (285, 326), "energy": (229, 408), "temperature": (239, 392)}
+LEFT, RIGHT = (sqrt(sum((v[i] - BEST) ** 2 for v in ENDS.values())) for i in (0, 1))
+assert f"{LEFT:.0f} {RIGHT:.0f} {BEST - LEFT:.0f} {BEST + RIGHT:.0f}" == "104 136 202 442"

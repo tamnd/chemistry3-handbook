@@ -1,0 +1,44 @@
+# S13, chapter 3. Protons on the left and electrons on the right of a seesaw. It compares counts of charge, not masses.
+# The still picture is figs/S13/s13-03-charge-seesaw.py.
+inputs:
+  - key: p
+    label: {en: "Protons", vi: "Số proton"}
+    min: 3
+    max: 20
+    step: 1
+    start: 11
+  - key: e
+    label: {en: "Electrons", vi: "Số electron"}
+    min: 2
+    max: 20
+    step: 1
+    start: 11
+readout:
+  - key: charge
+    label: {en: "Charge", vi: "Điện tích"}
+    digits: 0
+say:
+  even:
+    en: "As many electrons as protons. The charge is 0, so this is a neutral atom."
+    vi: "Số electron bằng số proton. Điện tích bằng 0, vậy đây là một nguyên tử trung hòa."
+  plus:
+    en: "Electrons are missing. The charge is +{charge}, so this is an ion."
+    vi: "Thiếu electron. Điện tích là +{charge}, vậy đây là một ion."
+  minus:
+    en: "There are more electrons than protons. The charge is {charge}, so this is an ion."
+    vi: "Số electron nhiều hơn số proton. Điện tích là {charge}, vậy đây là một ion."
+  far:
+    en: "You can write this down, with the charge {charge}. In chemistry a single atom with so much charge is rare."
+    vi: "Bạn có thể viết ra như vậy, với điện tích {charge}. Trong hóa học hiếm khi gặp một nguyên tử có điện tích lớn như thế."
+# By hand: charge = p - e.
+checks:
+  - in: {p: 11, e: 11}
+    out: {charge: 0, say: even}
+  - in: {p: 11, e: 10}
+    out: {charge: 1, say: plus}
+  - in: {p: 17, e: 18}
+    out: {charge: -1, say: minus}
+  - in: {p: 13, e: 10}
+    out: {charge: 3, say: plus}
+  - in: {p: 20, e: 2}
+    out: {charge: 18, say: far}

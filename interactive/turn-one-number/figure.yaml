@@ -1,0 +1,50 @@
+# S13, chapter 3. The reader changes the three counts of a carbon atom one by one and sees which of them changes the name.
+# The still picture is figs/S13/s13-03-turn-one-number.py.
+inputs:
+  - key: p
+    label: {en: "Protons", vi: "Số proton"}
+    min: 5
+    max: 8
+    step: 1
+    start: 6
+  - key: n
+    label: {en: "Neutrons", vi: "Số neutron"}
+    min: 5
+    max: 9
+    step: 1
+    start: 6
+  - key: e
+    label: {en: "Electrons", vi: "Số electron"}
+    min: 5
+    max: 9
+    step: 1
+    start: 6
+readout:
+  - key: a
+    label: {en: "Mass number A", vi: "Số khối A"}
+    digits: 0
+  - key: charge
+    label: {en: "Charge", vi: "Điện tích"}
+    digits: 0
+say:
+  atom:
+    en: "Six protons, so this is carbon. The charge is {charge}, and the mass number is {a}."
+    vi: "Có sáu proton, vậy đây là carbon. Điện tích là {charge}, số khối là {a}."
+  ion:
+    en: "Still six protons, so still carbon. But the charge is {charge}, so it is an ion."
+    vi: "Vẫn sáu proton, vậy vẫn là carbon. Nhưng điện tích là {charge}, nên đây là một ion."
+  other:
+    en: "The number of protons is no longer six, so this is no longer carbon."
+    vi: "Số proton không còn là sáu nữa, vậy đây không còn là carbon."
+# By hand: A = p + n, charge = p - e.
+checks:
+  - in: {p: 6, n: 6, e: 6}
+    out: {a: 12, charge: 0, say: atom}
+  - in: {p: 6, n: 8, e: 6}
+    out: {a: 14, charge: 0, say: atom}
+  - in: {p: 6, n: 6, e: 7}
+    out: {a: 12, charge: -1, say: ion}
+  - in: {p: 7, n: 7, e: 6}
+    out: {a: 14, charge: 1, say: other}
+  - in: {p: 5, n: 6, e: 5}
+    out: {a: 11, charge: 0, say: other}

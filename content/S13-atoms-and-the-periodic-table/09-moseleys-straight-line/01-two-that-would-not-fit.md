@@ -34,7 +34,7 @@ Why not turn the three pairs round? Look at the two columns in @fig:mos-iodine-i
 The salts that sodium makes with two families. Count the sodium in each formula. Now imagine that iodine and tellurium change their places.
 :::
 
-Each salt in the first column has two sodium for one partner. Each salt in the second column has one. Turn the pair round, and each column has one formula that does not fit.
+Each salt in the first column has two sodium atoms for one partner. Each salt in the second column has one sodium atom for one partner. Turn the pair round, and each column has one formula that does not fit.
 
 With argon and potassium it is worse. Argon makes no salt with chlorine, and neither do helium and neon. Potassium makes $\ce{KCl}$, as lithium makes $\ce{LiCl}$ and sodium makes $\ce{NaCl}$. In the order of the mass, a gas that makes no salts would stand in the column of the soft metals.
 

@@ -14,7 +14,7 @@ From a second to a million years, on a scale of tens. The 19 seconds are for 25 
 
 The chemistry in the water is quick. A gas molecule that arrives has reacted within a minute or two. Yet the upper water of the sea needs one or two years to follow the air, and the deep sea needs centuries. Why? The upper water is stirred and touches the air, but it hides nearly all its new gas as hydrogencarbonate. So much gas must cross the surface before the pressures are equal, and only so much crosses in a day. The deep water waits for something else. It has to come to the surface first. Drop a lump of sugar into a cup and do not stir. The tea at the bottom gets sweet, and the first sip does not.
 
-So the depths are not in balance with the air of today. The water at 1,000 metres last saw the sky long ago. It does not know yet what we do.
+So the depths are not in balance with the air of today. The water at 1000 metres last saw the sky long ago. It does not know yet what we do.
 
 ## Three reactions, one after the other {#sec:sea-three-reactions}
 

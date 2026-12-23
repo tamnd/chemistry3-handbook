@@ -1,0 +1,10 @@
+key: robie1995
+type: report
+authors: [Richard A. Robie, Bruce S. Hemingway]
+title: "Thermodynamic Properties of Minerals and Related Substances at 298.15 K and 1 Bar (10^5 Pascals) Pressure and at Higher Temperatures"
+publisher: U.S. Geological Survey
+number: Bulletin 2131
+year: 1995
+url: https://pubs.usgs.gov/bul/2131/report.pdf
+open: true
+note: For S13, Chapters 8 to 11, the volume of a mole of 43 elements, which gives the density, and their melting and boiling points. The values are in data/S13/element-cards.

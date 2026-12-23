@@ -48,7 +48,7 @@ So you want to look at one minute, in steps of a second or so. But a step must b
 The amount of R, in thousandths of the A at the start. Left: the first 0.2 s, with forward steps of 0.025 s. Right: 20 s, with the backward steps of the next section, each of them 1 s long. The black curves are the formula.
 :::
 
-After one second, or 40 of these steps, A stands at 0.905, which is right to three digits. For R the table says $-11\,068$.
+After one second, or 40 of these steps, A stands at 0.905, which is right to three digits. For R the table says $-11{,}068$.
 
 Could you not take short steps at the start and longer ones later, when R has come to rest? No. R does come to rest, but your step does not know it. Suppose R is off by a millionth. A step of 0.025 s multiplies this small error by $1 - 2.5 = -1.5$. After ten steps it is 58 times as large, and after a hundred steps it is larger by a factor of $4 \times 10^{17}$. The fast process has long been over, and it still dictates the length of the step. For one minute you need at least $60/0.020 = 3000$ steps, to follow a curve that you could draw with one movement of the hand.
 

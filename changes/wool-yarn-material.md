@@ -1,0 +1,1 @@
+- Safety: wool yarn may be used in a home lab, up to 5 pieces of at most 20 cm, cut and counted by an adult.

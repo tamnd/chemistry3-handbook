@@ -18,7 +18,7 @@ F15 follows the hazard policy (../52-hazard-policy.md) line by line. It teaches 
 | --- | --- | --- | --- | --- | --- | --- |
 | F1 | Mathematics for Chemists | undergraduate | 1 | S17 | 604 | The full solution of A to B to C, checked against real rate data |
 | F2 | Laboratory Practice and Safety | undergraduate | 1 | S23 | 320 | A separation with a closed mass balance and a written risk assessment |
-| F3 | Measurement and Statistics for Chemists | undergraduate | 1 | S23 | 554 | The density of water with an uncertainty budget, and Rayleigh's argon gap |
+| F3 | Measurement and Statistics for Chemists | undergraduate | 1 | S23 | 562 | The density of water with an uncertainty budget, and Rayleigh's argon gap |
 | F4 | The Language of Chemistry: Names, Formulas and Structures | undergraduate | 1 | S21 | 300 | Name to structure to InChIKey and back for 60 substances |
 | F5 | Programming and Data for Chemists | undergraduate | 2 | F1, F3 | 380 | A published result rebuilt from raw data with one command |
 | F6 | History of Chemistry to 1945 | undergraduate | 2 | S20, S21 | 400 | Atomic weights rebuilt from the data of Cannizzaro and Mendeleev |
@@ -85,7 +85,7 @@ prereqs: [S23]
 math3: []
 phys3: []
 cas: [47]
-pages: 555
+pages: 565
 status: planned
 ```
 
@@ -122,7 +122,7 @@ prereqs: [S23]
 math3: [math3:P1]
 phys3: [physics3:F2]
 cas: [79, 80]
-pages: 554
+pages: 562
 status: planned
 ```
 

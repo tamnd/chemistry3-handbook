@@ -18,7 +18,7 @@ def rest(x):
 def vapour_residuals(c):
     f = ph.Frame(c, (2.6, 3.5), (-0.03, 0.03), box=(0, 0, 17.0, 6.0))
     f.axes("", "", "", "", xticks=(2.6, 2.8, 3.0, 3.2, 3.4), yticks=(-0.02, 0, 0.02), yticklabels=("-0.02", "0", "0.02"), over=0.3)
-    c.label((17.3, 0), r"1{,}000\,\mathrm{K}/T", pos="right", gap=3)
+    c.label((17.3, 0), r"1000\,\mathrm{K}/T", pos="right", gap=3)
     c.text((0.4, 6.5), "what is left of ln p", pos="right", gap=0)
     c.segment(f(2.6, 0), f(3.5, 0), color=GREEN, width=1.4)
     c.curve(f.fn(rest, 2.66, 3.43, n=120), color=RED, width=0.9, dash="dashed")

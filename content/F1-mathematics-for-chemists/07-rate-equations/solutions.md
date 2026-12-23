@@ -81,11 +81,11 @@ Half is left when $at^2/2 = \ln 2$, so at $t = \sqrt{2\ln 2/a} = 1.18/\sqrt{a}$.
 :::
 
 ::: answer exr:req-two-lives
-$k = 0.00426$ per minute, the half-life is 163 min and the mean life 235 min. One percent is left after 1,081 min, or 18 hours.
+$k = 0.00426$ per minute, the half-life is 163 min and the mean life 235 min. One percent is left after 1081 min, or 18 hours.
 :::
 
 ::: solution exr:req-two-lives
-88 percent are left after 30 min, so $k = -\ln 0.88/30 = 0.1278/30 = 0.00426$ per minute. The half-life is $\ln 2/k = 163$ min. The mean life is $1/k = 235$ min. For 1 percent use @eq:req-time: $\ln 100/k = 4.605/0.00426 = 1{,}081$ min. *Check:* 1 percent lies between six halves (1.6 percent) and seven (0.8 percent), so between 976 and 1,139 min.
+88 percent are left after 30 min, so $k = -\ln 0.88/30 = 0.1278/30 = 0.00426$ per minute. The half-life is $\ln 2/k = 163$ min. The mean life is $1/k = 235$ min. For 1 percent use @eq:req-time: $\ln 100/k = 4.605/0.00426 = 1081$ min. *Check:* 1 percent lies between six halves (1.6 percent) and seven (0.8 percent), so between 976 and 1139 min.
 :::
 
 ::: answer exr:req-which-is-b

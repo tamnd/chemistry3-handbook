@@ -76,13 +76,13 @@
     en: detergent builder
   forms:
     en: [detergent builders, builder, builders]
-  home: E1/08-the-laundry
+  home: E1/08-the-laundry/02-first-the-water
   prerequisites: [hard-water, surfactant]
 - id: fluorescence
   term:
     en: fluorescence
     vi: sự huỳnh quang
-  home: E1/08-the-laundry
+  home: E1/08-the-laundry/05-whiter-than-white
   prerequisites: [photon, energy-level]
 - id: optical-brightener
   term:
@@ -90,8 +90,20 @@
     vi: chất tăng trắng quang học
   forms:
     en: [optical brighteners]
-  home: E1/08-the-laundry
+  home: E1/08-the-laundry/05-whiter-than-white
   prerequisites: [fluorescence]
+- id: limescale
+  term:
+    en: limescale
+  home: E1/09-limescale-rust-and-drains/01-stone-from-water
+  prerequisites: [hard-water]
+- id: chelator
+  term:
+    en: chelator
+  forms:
+    en: [chelators]
+  home: E1/09-limescale-rust-and-drains/02-the-brown-stain
+  prerequisites: [ion]
 - id: film-formation
   term:
     en: film formation

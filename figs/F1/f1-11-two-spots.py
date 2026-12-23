@@ -14,7 +14,7 @@ from chb.figlib import physics as pl
             "400 steps two hills that touch at their feet, and after 1600 steps two slim peaks far apart.")
 def two_spots(*frames):
     for c, steps in zip(frames, (100, 400, 1600), strict=True):
-        c.caption = f"{steps:,} steps"
+        c.caption = f"{steps} steps"
         pl.plot_frame(c, 0.2, 0.7, 0, 1.1, x="", y="", xticks=(0.2, 0.3, 0.4, 0.5, 0.6, 0.7), yticks=(), grid=False)
         for share, color in ((SLOW, HEAVY), (SWIFT, LIGHT)):
             s = math.sqrt(share * (1 - share) / steps)

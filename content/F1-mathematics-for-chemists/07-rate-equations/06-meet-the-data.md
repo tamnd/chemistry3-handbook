@@ -88,7 +88,7 @@ We held the slow half-life. If you let both of them move, each pair is a point o
 Left: the misfit for each pair of half-lives. In the dark places it is below 2 percent of the top, and in the light band below 5 percent. The three marks belong to the three curves on the right. In the moving version you choose the pair and look at the curve and its misfit.
 :::
 
-The band also shows a second thing. Each of the two dark places is long. A slow half-life of 400 or of 1,000 minutes, each with its best partner, misses the six readings by 1.5 percent or less, and 660 is hardly better. So without the late hours, the points would not have given the slow constant. A good fit tells you that these constants are possible. Ask at once which others are possible too.
+The band also shows a second thing. Each of the two dark places is long. A slow half-life of 400 or of 1000 minutes, each with its best partner, misses the six readings by 1.5 percent or less, and 660 is hardly better. So without the late hours, the points would not have given the slow constant. A good fit tells you that these constants are possible. Ask at once which others are possible too.
 
 ## The curve that forgets the order {#sec:req-swap}
 

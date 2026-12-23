@@ -5,6 +5,22 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # O1 Organic Chemistry I
+- id: carbon-skeleton
+  term:
+    en: carbon skeleton
+    vi: mạch carbon
+  forms:
+    en: [carbon skeletons]
+  home: O1/01-why-carbon
+  prerequisites: [covalent-bond]
+- id: organic-compound
+  term:
+    en: organic compound
+    vi: hợp chất hữu cơ
+  forms:
+    en: [organic compounds]
+  home: O1/01-why-carbon
+  prerequisites: [carbon-skeleton]
 - id: functional-group
   term:
     en: functional group
@@ -14,13 +30,27 @@
   home: O1/02-drawing-without-fear
   prerequisites: [covalent-bond]
   first_met: S21
+- id: homologous-series
+  term:
+    en: homologous series
+    vi: dãy đồng đẳng
+  home: O1/02-drawing-without-fear
+  prerequisites: [functional-group, carbon-skeleton]
+- id: inductive-effect
+  term:
+    en: inductive effect
+    vi: hiệu ứng cảm ứng
+  forms:
+    en: [inductive effects]
+  home: O1/03-where-the-electrons-are
+  prerequisites: [electronegativity, polar-bond]
 - id: curved-arrow
   term:
     en: curved arrow
     vi: mũi tên cong
   forms:
     en: [curved arrows]
-  home: O1/04-the-curved-arrow
+  home: O1/04-curved-arrows/01-from-a-pair-to-a-place
   prerequisites: [lewis-structure]
 - id: conformation
   term:
@@ -30,11 +60,117 @@
     en: [conformations]
   home: O1/05-molecules-that-turn
   prerequisites: [covalent-bond]
+- id: conformer
+  term:
+    en: conformer
+  forms:
+    en: [conformers]
+  home: O1/05-molecules-that-turn
+  prerequisites: [conformation]
+- id: torsional-strain
+  term:
+    en: torsional strain
+    vi: sức căng xoắn
+  home: O1/05-molecules-that-turn
+  prerequisites: [conformation]
+- id: steric-hindrance
+  term:
+    en: steric hindrance
+    vi: án ngữ không gian
+  home: O1/05-molecules-that-turn
+  prerequisites: [conformation]
+- id: ring-strain
+  term:
+    en: ring strain
+    vi: sức căng vòng
+  home: O1/05-molecules-that-turn
+  prerequisites: [torsional-strain]
 - id: chirality
   term:
     en: chirality
   home: O1/06-left-and-right
   prerequisites: [electron-pair-repulsion]
+- id: stereocentre
+  term:
+    en: stereocentre
+    vi: trung tâm lập thể
+  forms:
+    en: [stereocentres]
+  home: O1/06-left-and-right
+  prerequisites: [chirality]
+- id: enantiomers
+  term:
+    en: enantiomers
+    vi: đồng phân đối quang
+  forms:
+    en: [enantiomer]
+  home: O1/06-left-and-right
+  prerequisites: [chirality]
+- id: diastereomers
+  term:
+    en: diastereomers
+  forms:
+    en: [diastereomer]
+  home: O1/06-left-and-right
+  prerequisites: [enantiomers, stereocentre]
+- id: racemate
+  term:
+    en: racemate
+    vi: hỗn hợp racemic
+  forms:
+    en: [racemates]
+  home: O1/06-left-and-right
+  prerequisites: [enantiomers]
+- id: specific-rotation
+  term:
+    en: specific rotation
+    vi: độ quay cực riêng
+  forms:
+    en: [specific rotations]
+  home: O1/06-left-and-right
+  prerequisites: [enantiomers]
+- id: enantiomeric-excess
+  term:
+    en: enantiomeric excess
+    vi: lượng dư đối quang
+  home: O1/06-left-and-right
+  prerequisites: [enantiomers, racemate]
+- id: energy-profile
+  term:
+    en: energy profile
+    vi: giản đồ năng lượng của phản ứng
+  forms:
+    en: [energy profiles]
+  home: O1/07-the-energy-hill
+  prerequisites: [activation-energy]
+- id: carbocation
+  term:
+    en: carbocation
+    vi: carbocation
+  forms:
+    en: [carbocations]
+  home: O1/07-the-energy-hill
+  prerequisites: [formal-charge]
+- id: carbanion
+  term:
+    en: carbanion
+    vi: carbanion
+  forms:
+    en: [carbanions]
+  home: O1/07-the-energy-hill
+  prerequisites: [formal-charge]
+- id: hyperconjugation
+  term:
+    en: hyperconjugation
+    vi: siêu liên hợp
+  home: O1/07-the-energy-hill
+  prerequisites: [carbocation, sigma-bond]
+- id: hammond-postulate
+  term:
+    en: Hammond postulate
+    vi: định đề Hammond
+  home: O1/07-the-energy-hill
+  prerequisites: [energy-profile]
 - id: nucleophile
   term:
     en: nucleophile
@@ -51,6 +187,167 @@
     en: [electrophiles]
   home: O1/08-sn2-and-sn1
   prerequisites: [curved-arrow]
+- id: leaving-group
+  term:
+    en: leaving group
+    vi: nhóm rời
+  forms:
+    en: [leaving groups]
+  home: O1/08-sn2-and-sn1
+  prerequisites: [curved-arrow]
+- id: nucleophilic-substitution
+  term:
+    en: nucleophilic substitution
+    vi: phản ứng thế nucleophile
+  forms:
+    en: [nucleophilic substitutions]
+  home: O1/08-sn2-and-sn1
+  prerequisites: [nucleophile, leaving-group]
+- id: walden-inversion
+  term:
+    en: Walden inversion
+    vi: nghịch đảo Walden
+  forms:
+    en: [Walden inversions]
+  home: O1/08-sn2-and-sn1
+  prerequisites: [nucleophilic-substitution, stereocentre]
+- id: solvolysis
+  term:
+    en: solvolysis
+  home: O1/08-sn2-and-sn1
+  prerequisites: [nucleophilic-substitution]
+- id: elimination-reaction
+  term:
+    en: elimination reaction
+    vi: phản ứng tách
+  forms:
+    en: [elimination reactions, elimination, eliminations]
+  home: O1/09-e2-and-e1
+  prerequisites: [leaving-group, pi-bond]
+- id: antiperiplanar
+  term:
+    en: antiperiplanar
+  home: O1/09-e2-and-e1
+  prerequisites: [elimination-reaction, conformation]
+- id: regioselectivity
+  term:
+    en: regioselectivity
+    vi: tính chọn lọc vị trí
+  forms:
+    en: [regioselective]
+  home: O1/09-e2-and-e1
+  prerequisites: [constitutional-isomers]
+- id: zaitsev-rule
+  term:
+    en: Zaitsev rule
+    vi: quy tắc Zaitsev
+  forms:
+    en: [rule of Zaitsev]
+  home: O1/09-e2-and-e1
+  prerequisites: [elimination-reaction, regioselectivity]
+- id: isotope-effect
+  term:
+    en: kinetic isotope effect
+    vi: hiệu ứng đồng vị động học
+  forms:
+    en: [kinetic isotope effects, isotope effect, isotope effects]
+  home: O1/09-e2-and-e1
+  prerequisites: [isotope, rate-constant]
+- id: addition-reaction
+  term:
+    en: addition reaction
+    vi: phản ứng cộng
+  forms:
+    en: [addition reactions]
+  home: O1/10-alkenes
+  prerequisites: [pi-bond]
+- id: markovnikov-rule
+  term:
+    en: Markovnikov rule
+    vi: quy tắc Markovnikov
+  forms:
+    en: [rule of Markovnikov]
+  home: O1/10-alkenes
+  prerequisites: [addition-reaction, carbocation]
+- id: stereospecific
+  term:
+    en: stereospecific
+    vi: đặc thù lập thể
+  home: O1/10-alkenes
+  prerequisites: [diastereomers]
+- id: hydroboration
+  term:
+    en: hydroboration
+  forms:
+    en: [hydroborations]
+  home: O1/10-alkenes
+  prerequisites: [addition-reaction]
+- id: rearrangement
+  term:
+    en: rearrangement
+    vi: sự chuyển vị
+  forms:
+    en: [rearrangements]
+  home: O1/10-alkenes
+  prerequisites: [carbocation]
+- id: conjugation
+  term:
+    en: conjugation
+    vi: sự liên hợp
+  home: O1/11-alkynes-and-conjugation
+  prerequisites: [pi-bond, delocalization]
+- id: kinetic-control
+  term:
+    en: kinetic control
+    vi: kiểm soát động học
+  home: O1/11-alkynes-and-conjugation
+  prerequisites: [activation-energy]
+- id: thermodynamic-control
+  term:
+    en: thermodynamic control
+    vi: kiểm soát nhiệt động
+  home: O1/11-alkynes-and-conjugation
+  prerequisites: [chemical-equilibrium, kinetic-control]
+- id: homolysis
+  term:
+    en: homolysis
+    vi: sự phân cắt đồng li
+  forms:
+    en: [homolyses]
+  home: O1/12-radicals
+  prerequisites: [fishhook-arrow, covalent-bond]
+- id: radical
+  term:
+    en: radical
+    vi: gốc tự do
+  forms:
+    en: [radicals]
+  home: O1/12-radicals
+  prerequisites: [homolysis]
+- id: chain-reaction
+  term:
+    en: chain reaction
+    vi: phản ứng dây chuyền
+  forms:
+    en: [chain reactions]
+  home: O1/12-radicals
+  prerequisites: [radical]
+- id: antioxidant
+  term:
+    en: antioxidant
+    vi: chất chống oxy hoá
+  forms:
+    en: [antioxidants]
+  home: O1/12-radicals
+  prerequisites: [chain-reaction]
+- id: epoxide
+  term:
+    en: epoxide
+    vi: epoxide
+  forms:
+    en: [epoxides]
+  home: O1/13-alcohols-ethers-and-epoxides
+  prerequisites: [functional-group]
 
 # O2 Organic Chemistry II
 - id: aromaticity
