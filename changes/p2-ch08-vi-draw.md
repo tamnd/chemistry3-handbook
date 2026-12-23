@@ -1,0 +1,1 @@
+- Fixed: six pictures of P2 Chapter 8 in Vietnamese are drawn again from their present programs.
