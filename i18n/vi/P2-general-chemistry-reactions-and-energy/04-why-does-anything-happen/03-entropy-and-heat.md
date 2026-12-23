@@ -1,7 +1,7 @@
 ---
 title: Entropy và nhiệt
 source: content/P2-general-chemistry-reactions-and-energy/04-why-does-anything-happen/03-entropy-and-heat.md
-source_hash: f15b5899
+source_hash: 3784bff7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một mol nước, tức là một ngụm 18 gam, có bao nhiêu cách sắp x�
 
 @sec:why-packets đã để lại một gợi ý. Khi hai vật rắn đứng cạnh nhau, mỗi cách của A đi với mỗi cách của B, và số cách được nhân với nhau: $W = W_\mathrm{A} W_\mathrm{B}$. Logarit biến tích ấy thành tổng, $\ln W = \ln W_\mathrm{A} + \ln W_\mathrm{B}$. Vậy $\ln W$ cư xử như khối lượng hay năng lượng: hai vật cùng nhau có tổng những gì mỗi vật có. Đại lượng này, tính theo đơn vị của nhiệt và nhiệt độ, là **entropy** $S$.
 
-::: model mod:why-boltzmann (Entropy đếm số cách) {lean="none: một định nghĩa gắn một phép đếm với một đơn vị đo"}
+::: model mod:why-boltzmann (Entropy đếm số cách)
 Một hệ có $W$ cách sắp xếp, tất cả đều có khả năng như nhau, có entropy
 <!-- chb:allow U003 the entropy of a whole body is in J/K, and the registry has S for one mole -->
 $$ S = k_\mathrm{B} \ln W, \qquad k_\mathrm{B} = \const[4]{k_B}. $$ {#eq:why-boltzmann}
@@ -24,6 +24,12 @@ Hằng số Boltzmann $k_\mathrm{B}$ là hằng số khí tính cho một hạt:
 Một mol khí loãng chiếm đầy một bình. Bạn mở van sang một bình rỗng cùng cỡ. Trước kia mỗi hạt có một bình, bây giờ có hai, nên mỗi hạt làm số cách tăng gấp đôi. Với $N$ hạt thì số cách tăng $2^N$ lần, và entropy tăng thêm $k_\mathrm{B} \ln 2^N = N k_\mathrm{B} \ln 2$. Trong một mol, $N$ là số Avogadro, nên với hằng số khí $R = \const[4]{R}$, entropy tăng thêm
 $$ \Delta S = R \ln 2 = \qty{5.76}{J/(mol K)}. $$
 Số lần tăng là một con số có $1{,}8\times10^{23}$ chữ số. Entropy là một con số viết vừa trên một cái nhãn.
+:::
+
+Con số $2^N$ đếm mọi cách xếp, kể cả những cách mà gần như toàn bộ khí nằm trong một bình. Vậy nó có còn là entropy của một chất khí chiếm đều cả hai bình không? Hãy chỉ đếm cách chia đều. Có $N + 1$ cách chia, từ không có hạt nào trong bình bên trái cho đến cả $N$ hạt, và không cách chia nào có nhiều cách xếp hơn cách chia đều. Vậy riêng cách chia đều đã chiếm ít nhất một phần $N + 1$ của tất cả các cách xếp. Logarit biến phép chia này thành phép trừ, và $\ln W$ chỉ nhỏ đi nhiều nhất là $\ln (N + 1)$. Với một mol, số ấy là 55, còn $\ln 2^N$ là $4{,}2\times10^{23}$. Không phép đo nào nhận ra được sự khác nhau. Cách chia có nhiều cách xếp nhất quyết định entropy, và tất cả các cách chia khác cộng lại cũng không thêm được gì đáng để ý.
+
+::: lean mod:why-boltzmann
+**Máy tính đã kiểm tra điều này.** Lean đã đếm các cách xếp một số chẵn $N$ hạt vào hai nửa bằng nhau. Nó đã kiểm tra rằng không cách chia nào có nhiều cách xếp hơn cách chia đều, và entropy của riêng cách chia đều chỉ kém entropy của tất cả các cách xếp nhiều nhất là $k_\mathrm{B}\ln(N + 1)$. Quy tắc $S = k_\mathrm{B}\ln W$ được đưa vào nguyên như đã có. Chứng minh này không nói rằng quy tắc ấy cho đúng entropy mà ta tìm được bằng nhiệt kế.
 :::
 
 Ở @sec:why-narrow-peak, một hệ đi từ ít cách sang nhiều cách, và khi có rất nhiều hạt thì nó không quay lại. Nói bằng từ mới, đó là một định luật.

@@ -6,7 +6,7 @@ Which row of ten coins is less likely, HHHHHHHHHH or HTTHTHHTTH? Neither. The fi
 
 If you chose the first row, there was a good thought behind the wrong answer. You saw that the second row is one of a crowd. It has five heads, and 252 of the 1024 rows have five heads. Only one row has ten. The *row* is as rare as the other. The *kind of row* is not. We need two words to keep the two apart.
 
-::: definition def:why-ways (Arrangement, split and ways) {lean="none: words for a count; the count itself comes with the rule for ways"}
+::: definition def:why-ways (Arrangement, split and ways)
 An [arrangement]{.idx} says for each coin which side it shows, or for each particle where it is. A split says only how many there are of each sort. The number of ways $W$ of a split is the number of its arrangements.
 :::
 

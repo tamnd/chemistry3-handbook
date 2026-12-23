@@ -12,7 +12,7 @@ We take that from there, and here we do the calculation.
 
 On the diagonal stands each level by itself. Beside it stands the coupling $\beta$, which is an energy too. (The letter is the usual one in chemistry, and it has nothing to do with the sugar.) It is negative if the two orbitals have the same sign where they meet. An arrow $(c_1, c_2)$ is a mixture: so much of the first orbital and so much of the second.
 
-::: derivation der:eig-levels (Where the two levels go) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:eig-levels (Where the two levels go)
 *Step 1. The determinant.* By @eq:eig-determinant
 <!-- chb:allow U003 the coupling is an energy here, and x and d are energies too, not lengths -->
 $$ (E_1 - E)(E_2 - E) - \beta^2 = 0. $$
@@ -29,6 +29,10 @@ $$ E = \frac{E_1 + E_2}{2} \pm \sqrt{\left(\frac{E_1 - E_2}{2}\right)^2 + \beta^
 :::
 
 You know a root of a sum of two squares from the triangle with a right angle. In @fig:eig-level-triangle half of the old gap and the coupling are the two short sides. The long side is half of the new gap. Two things can be read from this picture without a number. The long side is longer than each of the others, so *a coupling pushes two levels apart*. It never brings them closer. And both go the same way from the middle, one up and one down, so the mean stays. (The matrix knew that: the sum of the diagonal is the sum of the eigenvalues.)
+
+::: lean der:eig-levels
+**A computer checked this.** Lean checked that the two energies in @eq:eig-levels solve the equation of the determinant, and that no third one does. For every coupling that is not zero it also checked that the lower new level lies below both old ones, and the higher new level above both. That two orbitals give the table in @eq:eig-level-matrix went in as it is. This part is physics, and Volume Q1 gives the reason.
+:::
 
 ::: figure fig:eig-level-triangle {fig=f1-09-level-triangle width=0.9}
 Pythagoras for two levels. Half of the old gap and the coupling are the short sides, and half of the new gap is the long one. The levels on the right have the same middle as those on the left.
