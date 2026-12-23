@@ -10,7 +10,7 @@ Four cups get the same yeast. The first has the full peroxide of the bottle, the
 
 Write it down before you start: the first cup will lose mass ______ times as fast as the fourth, because ______.
 
-::: lab lab:hel-yeast-and-peroxide (Four strengths, one yeast) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="hydrogen-peroxide 75 mL 3 %, yeast 1.5 g, water, safety-glasses 2 pieces, gloves 2 pairs, pocket-scale 1 piece"}
+::: lab lab:hel-yeast-and-peroxide (Four strengths, one yeast) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="hydrogen-peroxide 75 mL 3 %, yeast 1.5 g, water, safety-glasses 2 pieces, gloves 4 pieces, pocket-scale 1 piece"}
 
 You pour a little yeast in water into a cup of peroxide on a pocket scale, and a phone films the number for a minute and a half. You do this four times, each time with half as much peroxide.
 

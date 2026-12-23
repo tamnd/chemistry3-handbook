@@ -7,7 +7,7 @@ Helpers invite three mistakes. Each has some sense in it. Stop after the questio
 ::: misconception mis:hel-one-hill-sinks (No hill sinks)
 "A catalyst lowers the activation energy." Draw what this sentence says. How many ways are in your drawing?
 
-Most people draw one hill, and then the same hill a bit lower. Teachers and school students give this picture in the same way [@kolomuc2012]. But then the old way would be gone, and it is not: without the helper it is still there, and with the helper it runs beside the new one. Draw *two* ways, and the new one with *more* hills (@fig:hel-error-one-hill-sinks). It is more than a question of taste. With one hill you cannot say what share of the reaction the helper takes. You cannot explain why twice the helper gives twice the rate, or why an enzyme can be full. With two ways all this is easy. A better sentence is: *it opens a way with lower hills.*
+Most people draw one hill, and then the same hill a bit lower. Teachers and school students give this picture in the same way [@kolomuc2012]. But then the old way would be gone, and it is not: without the helper it is still there, and with the helper it runs beside the new one. Draw *two* ways, and the new one with *more* hills (@fig:hel-error-one-hill-sinks). It is more than a question of taste. With one hill you cannot say what share of the reaction the helper takes. You cannot explain why twice the helper gives twice the rate, or why an enzyme can be full. With two ways all this is easy (@sec:hel-one-sum). A better sentence is: *it opens a way with lower hills.*
 :::
 
 ::: figure fig:hel-error-one-hill-sinks {fig=p4-11-error-one-hill-sinks width=1}
@@ -27,5 +27,5 @@ What twice as much does. Left, the wrong idea: twice as fast, always. Right: the
 ::: misconception mis:hel-comes-back-so-does-nothing (It comes back, and it was busy)
 The helper is not in the equation, and it is still there at the end. So does it take part?
 
-It takes part in every turn. The ion of iron loses an electron and gets one. The proton sits on the oxygen and leaves. The pocket fills and empties. "Unchanged at the end" is a sentence about the *account*, and not about the time in between (@pit:cat-no-part in P2). This is also why its amount is in the rate law and not in the equation. And in real life it does change a little: enzymes unfold, platinum gets dirty, and iron rusts out of the circle. The number of turns before it dies is one of its most important numbers. (We found no study that counts this idea.)
+It takes part in every turn. The ion of iron loses an electron and gets one. The proton sits on the oxygen and leaves. The pocket fills and empties (@sec:hel-does-it-close). "Unchanged at the end" is a sentence about the *account*, and not about the time in between (@pit:cat-no-part in P2). This is also why its amount is in the rate law and not in the equation. And in real life it does change a little: enzymes unfold, platinum gets dirty, and iron rusts out of the circle. The number of turns before it dies is one of its most important numbers. (We found no study that counts this idea.)
 :::

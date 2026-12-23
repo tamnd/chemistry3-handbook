@@ -55,7 +55,7 @@ Do your own work first. These are our numbers, with a ruler in place of a fit.
 (The first is in µmol/L per minute, the second in µmol/L. A fit gives an uncertainty of 2 to 3 for $r_\mathrm{max}$ and of 2 to 6 for $K_\mathrm{M}$.)
 
 - **Which one moved?** $K_\mathrm{M}$ went from 35 to 55, and $r_\mathrm{max}$ by a tenth. The thin solutions run out first, so *their* mean rates fall most. The curve gets too low on the left, and it looks as if the enzyme needed more S to be half full. The top is made by the thick solutions, and they hardly noticed (@fig:hel-data-lab-how-long).
-- **Done right**, 6 seconds and 60 seconds say the same within the uncertainty.
+- Done right, 6 seconds and 60 seconds say the same within the uncertainty.
 - **The turns.** $33/60$ = 0.55 µmol/L in a second, divided by 0.0006 µmol/L, is about 900 turns in a second. The authors have 920 ± 40, and $K_\mathrm{M}$ = 31 ± 3.
 
 ::: figure fig:hel-data-lab-how-long {fig=p4-11-data-lab-how-long width=1}
