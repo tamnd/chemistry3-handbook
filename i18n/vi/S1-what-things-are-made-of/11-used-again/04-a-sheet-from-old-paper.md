@@ -20,7 +20,7 @@ Khung này dành cho người lớn. Chưa có người nào làm thử bài nà
 - **Gọi ngay số cấp cứu** khi trẻ bị hóc, hoặc khi trẻ bị úp mặt xuống nước rồi ho.
 - **Ở bên trẻ:** từ bước đầu đến bước cuối, bạn ở ngay cạnh trẻ, trong tầm tay với, vì trẻ nhỏ có thể chết đuối dù chỉ có ít nước. Khi có điện thoại hay chuông cửa, hãy dẫn trẻ đi cùng. Không có trẻ dưới sáu tuổi trong phòng.
 - **Chiếc bát:** bát bằng nhựa, đặt trên một chiếc khăn ở trên bàn. Trẻ đứng cả hai chân trên sàn. Bạn là người rót nước, nhấc rây và đổ nước trong bát đi.
-- **Một giờ chờ:** bát được đậy lại và để ở phía trong của mặt bếp. Trẻ chỉ ở trong phòng này khi có bạn. Không trẻ nhỏ nào đến gần bát.
+- **Một giờ chờ:** bát được đậy lại và để ở phía trong của mặt bàn bếp. Trẻ chỉ ở trong phòng này khi có bạn. Không trẻ nhỏ nào đến gần bát.
 - **Giấy:** hai tờ báo hoặc giấy viết đã dùng. Không lấy giấy có ghim, hoá đơn in nhiệt, giấy bóng hay phong bì có ô cửa sổ.
 - **Mực in:** mực tan vào nước. Bát, rây và thìa không đem dùng lại trong bếp. Hãy rửa tay cho bạn và cho trẻ.
 - **Miệng:** không ai nếm bột nhão, vì một cục bột có thể làm trẻ hóc.

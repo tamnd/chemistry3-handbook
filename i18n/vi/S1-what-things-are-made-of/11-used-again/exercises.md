@@ -51,7 +51,7 @@ Em nhìn @fig:new-box-with-window. Trước khi phân loại chiếc hộp này,
 
 - Tờ báo cũ có thể thành chiếc hộp bìa mới.
 - Lọ thuỷ tinh có thể thành tờ báo.
-- Thùng rác hết sạch nghĩa là rác đã biến mất.
+- Thùng rác trống rỗng nghĩa là rác đã biến mất.
 - Áo cũ có thể thành khăn trải bàn.
 :::
 

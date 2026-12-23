@@ -49,7 +49,7 @@ Mười hai từ nói một vật liệu như thế nào.
 | nhám | ngón tay em thấy gồ ghề | @sec:a-word-for-the-job | rough |
 | nhẵn | ngón tay em trượt đi dễ dàng | @sec:a-word-for-the-job | smooth |
 | không thấm nước | không giọt nước nào lọt qua | @sec:rain-on-teddy | waterproof |
-| hút nước | cho nước vào trong mình | @sec:rain-on-teddy | soak up |
+| hút nước | lấy nước vào trong nó | @sec:rain-on-teddy | soak up |
 | trong suốt | em thấy cả con mèo | @sec:can-you-see-the-cat | clear |
 | mờ | em thấy một cái bóng | @sec:can-you-see-the-cat | cloudy |
 | kín | em không thấy con mèo | @sec:can-you-see-the-cat | dark |

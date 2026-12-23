@@ -87,7 +87,7 @@ Gỡ ô cửa sổ ra. Rồi bìa vào thùng giấy, còn ô cửa sổ vào th
 :::
 
 ::: solution exr:new-window
-Mỗi thùng một vật liệu thì dễ phân loại. Có nơi ô cửa sổ phải vào thùng rác còn lại.
+Mỗi thùng một vật liệu thì dễ phân loại. Có nơi ô cửa sổ phải vào thùng cho những thứ còn lại.
 :::
 
 ::: answer exr:new-true-or-silly
@@ -119,7 +119,7 @@ Canh làm cho giấy khác cũng ướt và bẩn.
 :::
 
 ::: solution exr:new-clean-box
-Giấy mới cần giấy cũ sạch và khô. Tờ báo dính canh vào thùng rác còn lại.
+Giấy mới cần giấy cũ sạch và khô. Tờ báo dính canh vào thùng cho những thứ còn lại.
 :::
 
 ::: answer exr:new-same-and-new

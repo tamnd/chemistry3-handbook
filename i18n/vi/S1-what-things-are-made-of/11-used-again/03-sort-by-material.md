@@ -18,7 +18,7 @@ Thuỷ tinh cũ có thể thành chiếc lọ mới. Lon cũ có thể thành ch
 
 Một số đồ nhựa cũng thành đồ mới được. Ở đây nhựa thành chiếc bình tưới.
 
-Còn thứ không vào được thùng nào? Nó vào thùng rác còn lại.
+Còn thứ không vào được thùng nào? Nó vào thùng cho những thứ còn lại.
 
 Bây giờ em phân loại nhé. Em nhìn từng đồ vật và hỏi: nó làm bằng gì?
 

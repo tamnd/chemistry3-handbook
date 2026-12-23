@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một chiếc xe to đến chở rác đi. Thùng rác hết sạch. "Thế là mất hết rồi!" Teddy nói. Có đúng không?
+Một chiếc xe to đến chở rác đi. Thùng rác trống rỗng rồi. "Thế là mất hết rồi!" Teddy nói. Có đúng không?
 
 ::: misconception mis:new-not-gone (Rác không biến mất. Rác đi đến một chỗ khác)
 Bây giờ em không thấy rác nữa. Vì vậy ai cũng dễ nghĩ là rác đã biến mất. Nhưng rác đang ở một chỗ khác. Giấy cũ có thể đến nhà máy giấy, như ở @sec:old-paper-new-paper. Rác khác thì thường nằm trong một quả đồi to ở ngoài thành phố. Nó nằm ở đó rất lâu.
@@ -25,6 +25,6 @@ Hỏi: Còn sau đó nữa? Đừng nói: Mình vứt đi là hết. Tốt nhấ
 :::
 
 ::: check chk:where-does-it-go
-1. Thùng rác hết sạch. Rác có biến mất không?
+1. Thùng rác trống rỗng rồi. Rác có biến mất không?
 2. Em có thể hỏi gì trước khi bỏ một thứ đi?
 :::

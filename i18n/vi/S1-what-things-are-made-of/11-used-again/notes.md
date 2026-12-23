@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: note {for=parents}
 **Chương này để làm gì.** Trẻ đã hỏi đồ vật làm bằng gì và từ đâu mà có. Câu hỏi cuối cùng là nó đi đâu. Thường thì nó lại thành vật liệu, nên cách xếp nhóm của Chương 2 trở lại ở đây, lần này có lí do.
 
-**Biến mất.** Nhiều người nói về rác như thể thùng rác hết thì rác không còn nữa. Chúng tôi chưa mở nghiên cứu nào với trẻ ở tuổi này, nên chương này không nêu con số nào.
+**Biến mất.** Nhiều người nói về rác như thể thùng rác trống thì rác không còn nữa. Chúng tôi chưa mở nghiên cứu nào với trẻ ở tuổi này, nên chương này không nêu con số nào.
 
 **Nhà máy.** Nhà máy thật làm nhiều việc hơn trong tranh. Nó dùng nước và hoá chất, dùng lưới giữ nhựa lại, và có thể tẩy mực in. Qua mỗi vòng các sợi lại ngắn đi, nên người ta thường cho thêm sợi mới từ gỗ [@wikipediapaperrecycling2026]. Vì vậy sách không nói rằng giấy dùng lại được mãi.
 
