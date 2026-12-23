@@ -151,7 +151,7 @@
   term:
     en: Bohr radius
     vi: bán kính Bohr
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/03-a-problem-on-a-line
   prerequisites: [orbital]
 - id: spherical-harmonic
   term:
@@ -159,7 +159,7 @@
     vi: hàm cầu điều hoà
   forms:
     en: [spherical harmonics]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/02-shapes-of-the-angle
   prerequisites: [angular-momentum]
 - id: radial-distribution
   term:
@@ -167,7 +167,7 @@
     vi: phân bố theo bán kính
   forms:
     en: [radial distributions]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/05-how-large-is-it
   prerequisites: [electron-density]
 - id: atomic-units
   term:
@@ -175,7 +175,7 @@
     vi: đơn vị nguyên tử
   forms:
     en: [atomic unit]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/05-how-large-is-it
   prerequisites: [bohr-radius]
 - id: reduced-mass
   term:
@@ -183,7 +183,7 @@
     vi: khối lượng rút gọn
   forms:
     en: [reduced masses]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/06-the-test-with-light
 - id: antisymmetry
   term:
     en: antisymmetry
