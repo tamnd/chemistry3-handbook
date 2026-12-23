@@ -125,7 +125,7 @@ On 10 cm the difference is $10 \times 5/5150 = 0.01$ cm, one tenth of a millimet
 
 ::: solution exr:tab-water-500
 $\Delta C_p = 33.59 - 28.84 - 0.5 \times 29.38 = -9.94$ J/(mol K). The step is 201.85 K, so
-$$ \Delta H(\qty{500}{K}) = -241.83 - 0.00994 \times 201.85 = \qty{-243.84}{kJ/mol}. $$
+$$ \Delta H(\qty{500}{K}) = -\qty{241.83}{} - \qty{0.00994}{} \times \qty{201.85}{} = \qty{-243.84}{kJ/mol}. $$
 The table has −243.83. That is good enough. The step is short, $\Delta C_p$ is small, and the heat capacities of these three gases hardly change up to 500 K. For ammonia the step was twice as long, and the heat capacity of the product climbed.
 :::
 

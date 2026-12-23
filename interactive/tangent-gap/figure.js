@@ -60,7 +60,7 @@ chbFigure("tangent-gap", (function () {
       out.push(bar(312, Y0 - unit * gap(v.p, v.s), 24, unit * gap(v.p, v.s)));
       for (i = 0; i < 4; i++) out.push(bar(366, Y0 - (i + 1) * big / 4, 24, big / 4));
       out.push(text("num", 324, Y0 + 14, t.num(v.s, 0) + " d") + text("num", 378, Y0 + 14, "4 × " + t.num(v.s / 2, v.s % 2 ? 1 : 0) + " d"));
-      out.push(text("lab", 354, Y0 - big - 24, vi ? "khoảng hở, phóng to" : "the gap, enlarged"));
+      out.push(text("lab", 354, Y0 - big - 24, vi ? "độ lệch, phóng to" : "the gap, enlarged"));
       return out.join("");
     },
   };

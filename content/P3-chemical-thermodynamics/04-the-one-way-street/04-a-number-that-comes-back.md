@@ -57,7 +57,7 @@ Two paths for one mole of steam from 140 °C and 1 bar to 200 °C and 2 bar. The
 We use only energies and volumes from the table, and compute the heats and $q/T$ from them.
 
 **Warm first.** At 1 bar the enthalpy goes from 49.663 to 51.802 kJ/mol, so the steam takes in 2139 J. In three steps of 20 K, each divided by its middle temperature:
-$$ \frac{715}{423.15}+\frac{712}{443.15}+\frac{712}{463.15} = 1.690+1.607+1.537 = \qty{4.834}{J/K}. $$
+$$ \frac{715}{\qty{423.15}{}}+\frac{712}{\qty{443.15}{}}+\frac{712}{\qty{463.15}{}} = \qty{1.690}{}+\qty{1.607}{}+\qty{1.537}{} = \qty{4.834}{J/K}. $$
 Then the pressure goes up at 200 °C. The area under the curve of $p$ against $V$ is the work, and eleven volumes of the table give $w = \qty{2730}{J}$. The energy falls by 64 J. So $q = -64 - 2730 = \qty{-2794}{J}$, and with 473.15 K this is $-5.905$ J/K. The sum is $4.834 - 5.905 = \qty{-1.07}{J/K}$.
 
 **Press first.** At 140 °C the work is 2384 J and the energy falls by 118 J, so $q = \qty{-2502}{J}$. Divided by 413.15 K this is $-6.056$ J/K. Then the steam warms at 2 bar and takes in 2205 J, in steps $744/423.15 + 734/443.15 + 727/463.15 = \qty{4.984}{J/K}$. The sum is $4.984 - 6.056 = \qty{-1.07}{J/K}$.

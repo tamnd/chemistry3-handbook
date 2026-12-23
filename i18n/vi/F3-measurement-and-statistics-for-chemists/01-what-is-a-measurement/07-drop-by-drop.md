@@ -22,7 +22,7 @@ Phần một và phần hai cần hai người và khoảng nửa giờ. Phần 
 
 Hãy đọc phần này trước. Ở đây không có gì độc, nhưng các vật nhỏ và nước thì cần cẩn thận.
 
-- **Mặc gì:** đeo kính bảo hộ mỗi khi dùng ống tiêm, cả trong phần "Thay đổi một thứ". Mọi người ngồi ở bàn đều đeo, không phải chỉ người đẩy pit tông, vì ống tiêm bị đẩy mạnh thì nước bắn ra.
+- **Mặc gì:** đeo kính bảo hộ mỗi khi dùng ống tiêm, cả trong phần "Thay đổi một điều". Mọi người ngồi ở bàn đều đeo, không phải chỉ người đẩy pit tông, vì ống tiêm bị đẩy mạnh thì nước bắn ra.
 - **Ống tiêm:** dùng ống mới mua ở hiệu thuốc, chưa bao giờ gắn kim. Để cái nắp nhỏ của nó xa trẻ nhỏ, vì trẻ có thể bị hóc. Tháo nắp ra trước khi hút nước, và không bao giờ chĩa đầu ống vào mặt ai. Sau bài thực hành, viết chữ "thí nghiệm" lên ống tiêm, và không bao giờ dùng nó để cho uống thuốc hay cho ăn.
 - **Đồng xu:** không bao giờ cho đồng xu vào miệng, và để nó xa trẻ nhỏ, vì trẻ có thể bị hóc. Làm bài thực hành ở nơi không có trẻ dưới sáu tuổi trong phòng. Chỉ có một đồng xu, và xong việc thì cất nó lại vào ví. Hãy nhìn xem nó có ở đó không. Rửa tay, vì đồng xu đã qua tay nhiều người.
 - **Cái cân:** dùng cân chạy bằng pin. Nước và ổ điện phải ở xa nhau, nên không dùng cân có dây cắm điện. Lau ngay các giọt nước trên cân và trên sàn, vì sàn ướt thì trơn.
@@ -110,7 +110,7 @@ Trong @fig:val-lab-three-people, người thứ nhất nằm trên trung bình c
 - **Số hiện lùi lại một bước.** Khối lượng đang ở sát một bước nhảy, và một luồng gió nhẹ cũng đủ quyết định. Hãy chờ giọt tiếp theo.
 - **Cả ba người đọc như nhau ở cả mười mực nước.** Có ai đã nhìn thấy số của người khác không? Nếu không, hãy đọc đến một phần hai mươi bước chia, và xem làm được đến đâu.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Cầm ống tiêm nghiêng đi. Các giọt có còn lớn như nhau không? Hãy nói trước, rồi đếm số giọt từ bước nhảy này đến bước nhảy kia.
 - Cân đồng xu với các giọt nước, như ở @exr:val-letter-by-drops. Cách ấy làm $0{,}29\,d$ của phần hai nhỏ đi bao nhiêu?

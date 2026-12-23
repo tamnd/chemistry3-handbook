@@ -18,18 +18,18 @@ readout:
     label: {en: "Cuts, the best temperature for this time = 100", vi: "Số nhát cắt, nhiệt độ tốt nhất cho thời gian này = 100"}
     digits: 0
   - key: left
-    label: {en: "Enzyme that still has its shape, %", vi: "Enzym còn giữ được hình dạng, %"}
+    label: {en: "Enzyme that still has its shape, %", vi: "Enzyme còn giữ được hình dạng, %"}
     digits: 0
 say:
   slow:
     en: "The enzyme is whole but slow. What does more time do for it?"
-    vi: "Enzym còn nguyên vẹn nhưng làm việc chậm. Cho thêm thời gian thì sao?"
+    vi: "Enzyme còn nguyên vẹn nhưng làm việc chậm. Có thêm thời gian thì sao?"
   best:
     en: "Near the best temperature for this time. Change the time, and the highest point moves."
-    vi: "Gần nhiệt độ tốt nhất cho thời gian này. Khi đổi thời gian, điểm cao nhất sẽ dời chỗ."
+    vi: "Bạn đang ở gần nhiệt độ tốt nhất cho thời gian này. Khi bạn đổi thời gian, điểm cao nhất sẽ dời chỗ."
   spoiled:
     en: "Too hot for this time. Each molecule is fast, but hardly any lasts to the end."
-    vi: "Quá nóng cho khoảng thời gian này. Mỗi phân tử làm việc nhanh, nhưng hầu như không phân tử nào còn đến cuối."
+    vi: "Quá nóng cho khoảng thời gian này. Mỗi phân tử làm việc nhanh, nhưng hầu như không phân tử nào trụ được đến cuối."
 # By hand: at 40 degrees the part lost in a minute is 0.002, so after 30 minutes exp(-0.06) = 94.2 percent is left; cuts 16 * (1 - 0.94176) / 0.002 = 465.9.
 # The highest point for 30 minutes is at 47.6 degrees, with 632.0 cuts, so 73.7. At 60 degrees the loss is 0.002 * exp(20/3.5) = 0.6063 in a minute, and exp(-0.6063) = 0.545.
 checks:

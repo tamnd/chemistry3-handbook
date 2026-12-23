@@ -8,18 +8,18 @@ inputs:
     start: 4
 readout:
   - key: out
-    label: {en: "Work out, J", vi: "Công lấy ra, J"}
+    label: {en: "Work out, J", vi: "Công nhận được ở lượt đi, J"}
     digits: 0
   - key: back
-    label: {en: "Work for the way back, J", vi: "Công cho đường về, J"}
+    label: {en: "Work for the way back, J", vi: "Công trả cho lượt về, J"}
     digits: 0
   - key: gap
-    label: {en: "Lost on both ways together, J", vi: "Mất trên cả hai chiều, J"}
+    label: {en: "Lost on both ways together, J", vi: "Mất sau cả hai lượt, J"}
     digits: 0
 say:
   one:
     en: "One jump. The way back costs twice what the way out gave."
-    vi: "Một bước nhảy. Đường về tốn gấp đôi công mà đường đi cho ra."
+    vi: "Một bước nhảy. Lượt về tốn gấp đôi công mà lượt đi cho ra."
   few:
     en: "Double the number of steps and look at the loss."
     vi: "Hãy tăng gấp đôi số bước rồi xem phần mất."
