@@ -24,7 +24,7 @@ Thung lũng của hai nguyên tử với hai con số của nó, và ba cách gi
 
 | Cặp | Độ dài, pm | Giá, eV | Chuyển động nhiệt ở 25 °C so với giá |
 | --- | --- | --- | --- |
-| hai nguyên tử trong $\ce{H2}$ | 74 | 4,52 | yếu hơn trên 170 lần |
+| hai nguyên tử trong $\ce{H2}$ | 74 | 4,52 | kém hơn 170 lần |
 | hai nguyên tử trong $\ce{Cl2}$ | 199 | 2,51 | yếu hơn khoảng 97 lần |
 | hai nguyên tử argon | 376 | 0,012 | mạnh gấp đôi: chúng rời nhau |
 

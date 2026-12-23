@@ -1,0 +1,7 @@
+name,reaction,log_k
+gibbsite,Al(OH)3(s) + 3 H+ = Al+3 + 3 H2O,8.11
+fresh,Al(OH)3(a) + 3 H+ = Al+3 + 3 H2O,10.8
+AlOH+2,Al+3 + H2O = AlOH+2 + H+,-5
+Al(OH)2+,Al+3 + 2 H2O = Al(OH)2+ + 2 H+,-10.1
+Al(OH)3,Al+3 + 3 H2O = Al(OH)3 + 3 H+,-16.9
+Al(OH)4-,Al+3 + 4 H2O = Al(OH)4- + 4 H+,-22.7

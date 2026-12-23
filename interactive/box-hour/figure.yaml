@@ -1,0 +1,35 @@
+# S2, chapter 7. The child moves on through four pictures of one box: a dry lid, many small drops, fewer larger drops, a drop that falls. The still
+# picture is figs/S2/s2-07-box-hour.py. Nobody measured the times, so the figure names none.
+inputs:
+  - key: step
+    label: {en: "What happens next", vi: "Chuyện gì xảy ra tiếp"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: drops
+    label: {en: "Drops under the lid in this picture", vi: "Số giọt nước dưới nắp trong hình này"}
+    digits: 0
+say:
+  dry:
+    en: "The lid is dry and cool. Water evaporates and goes up. You see nothing in the air. What will come to the lid?"
+    vi: "Nắp khô và mát. Nước bay hơi và đi lên. Em không thấy gì trong không khí. Cái gì sẽ đến ở nắp?"
+  small:
+    en: "The water condenses at the cool lid. Many small drops hang there. The water in the box looks the same, because the drops are only a little water."
+    vi: "Nước ngưng tụ ở nắp mát. Nhiều giọt nhỏ bám ở đó. Nước trong hộp trông vẫn thế, vì các giọt chỉ là một chút nước."
+  large:
+    en: "Drops touched, and two drops became one. Now there are fewer drops, and they are larger."
+    vi: "Các giọt chạm nhau, và hai giọt thành một. Bây giờ có ít giọt hơn, và các giọt lớn hơn."
+  rain:
+    en: "One drop is too heavy to hang. It falls into the water. That is the rain in the box. What comes next?"
+    vi: "Một giọt quá nặng nên không bám được nữa. Nó rơi xuống nước. Đó là mưa trong hộp. Tiếp theo sẽ là gì?"
+checks:
+  - in: {step: 1}
+    out: {drops: 0, say: dry}
+  - in: {step: 2}
+    out: {drops: 12, say: small}
+  - in: {step: 3}
+    out: {drops: 6, say: large}
+  - in: {step: 4}
+    out: {drops: 4, say: rain}

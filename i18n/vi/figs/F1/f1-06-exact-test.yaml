@@ -1,0 +1,7 @@
+"equal: exact": "bằng: chính xác"
+"not equal": "không bằng nhau"
+"step": "bước"
+"$a$, at $\\mathrm{d}T$": "$a$, ở $\\mathrm{d}T$"
+"$b$, at $\\mathrm{d}p$": "$b$, ở $\\mathrm{d}p$"
+"the test says": "phép thử nói"
+"A table with two rows. For the change of the volume the number at dT is nR over p and the number at dp is minus nRT over p squared. The slope of the first with p is minus nR over p squared, and so is the slope of the second with T. For the work the numbers are nR and minus nRT over p, and the two slopes are 0 and minus nR over p, which are not equal.": "Một bảng có hai hàng. Với độ biến thiên của thể tích, con số ở dT là nR chia cho p, và con số ở dp là âm nRT chia cho p bình phương. Độ dốc của con số thứ nhất theo p là âm nR chia cho p bình phương, và độ dốc của con số thứ hai theo T cũng vậy. Với công, hai con số là nR và âm nRT chia cho p, còn hai độ dốc là 0 và âm nR chia cho p, không bằng nhau."

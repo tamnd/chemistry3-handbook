@@ -1,0 +1,16 @@
+key: fowler2013
+type: article
+authors: [David Fowler, Mhairi Coyle, Ute Skiba, Mark A. Sutton, J. Neil Cape, Stefan Reis, and others]
+title: "The global nitrogen cycle in the twenty-first century"
+journal: "Philosophical Transactions of the Royal Society B"
+volume: 368
+number: "1621"
+pages: "20130164"
+year: 2013
+doi: 10.1098/rstb.2013.0164
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3682748/"
+accessed: 2026-12-23
+open: true
+note: "The text was read. Fixed each year: 210 million t of nitrogen by people, 203 by nature. The paper takes the sentence on half of mankind from another source."
+uses:
+  I1/14: "How much nitrogen nature and people fix each year, and how many people eat from it."
