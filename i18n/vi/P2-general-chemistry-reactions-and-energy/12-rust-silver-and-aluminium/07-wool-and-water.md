@@ -1,7 +1,7 @@
 ---
 title: Sắt lấy oxygen nhanh đến mức nào?
 source: content/P2-general-chemistry-reactions-and-energy/12-rust-silver-and-aluminium/07-wool-and-water.md
-source_hash: 4e6dfbca
+source_hash: 75f4d423
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Trước hết: một người lớn ở lại bên bàn cho đến khi các c�
 - **Thuỷ tinh vỡ được.** Cầm cốc ướt bằng hai tay. Mảnh vỡ thì để người lớn quét bằng chổi. Đừng lấy cốc nhựa thay cho cốc thuỷ tinh. Cốc nhựa nhẹ đến mức nổi lên hoặc đổ trong 2 cm nước.
 - **Đến sáng hôm sau:** cái khay đứng ở nơi trẻ nhỏ và vật nuôi không với tới được. Trong khay có thuỷ tinh, các dải kim loại sắc và vụn thép.
 - **Không dùng cho đồ ăn.** Không ai uống nước trong bát hay trong khay. Các cốc, bát và khay không được đem dùng lại trong bếp.
-- **Đổ bỏ:** cho bùi nhùi vào túi và bỏ vào thùng rác khi nó còn ướt. Lau dầu bằng giấy rồi bỏ giấy vào thùng rác. Đổ nước, nước muối và giấm xuống bồn rửa, từng thứ một, với nhiều nước. Tráng các dải kim loại và cất đi cho bài thực hành khác.
+- **Đổ bỏ:** cho bùi nhùi vào túi và bỏ vào thùng rác khi nó còn ướt. Lau dầu bằng giấy. Giấy dính dầu để thành đống có thể tự nóng lên (@sec:air-heap của tập F2). Vì vậy hãy làm ướt giấy ấy bằng nước, cho vào túi buộc kín, rồi bỏ vào thùng rác, xa mọi vật nóng. Đổ nước, nước muối và giấm xuống bồn rửa, từng thứ một, với nhiều nước. Tráng các dải kim loại và cất đi cho bài thực hành khác.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026]. Nếu có mảnh thép trong mắt thì đừng dụi, và đi khám bác sĩ.
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
