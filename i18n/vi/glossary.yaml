@@ -2367,6 +2367,91 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: Clausius-Clapeyron equation
+    vi: phương trình Clausius-Clapeyron
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: component
+    vi: cấu tử
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: degree of freedom
+    vi: bậc tự do
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sublimation
+    vi: sự thăng hoa
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: supercooled
+    vi: chậm đông
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: metastable
+    vi: giả bền
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dew point
+    vi: điểm sương
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: relative humidity
+    vi: độ ẩm tương đối
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat of vaporization
+    vi: nhiệt hoá hơi
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat of fusion
+    vi: nhiệt nóng chảy
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: melting line
+    vi: đường nóng chảy
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diamond
+    vi: kim cương
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: graphite
+    vi: than chì
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: rhombic sulfur
+    vi: lưu huỳnh tà phương
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: monoclinic sulfur
+    vi: lưu huỳnh đơn tà
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dry ice
+    vi: đá khô
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: freeze-drying
+    vi: sấy lạnh
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
