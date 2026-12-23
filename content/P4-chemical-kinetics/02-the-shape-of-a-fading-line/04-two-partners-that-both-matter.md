@@ -67,7 +67,7 @@ A smooth curve gives a smooth order between one and two for each mixture that is
 :::
 
 ::: figure fig:fad-log-of-a-ratio {fig=p4-02-log-of-a-ratio width=0.9}
-One run with 1.5 times as much B, tested in three ways. The logarithm of A bends, and one over A bends the other way. The logarithm of B over A is straight. Computed.
+One run with 1.5 times as much B, tested in three ways. The logarithm of A gets flatter and one over A gets steeper, so neither follows its dashed line. The logarithm of B over A does. Computed.
 :::
 
 ## When one turn takes two of them {#sec:fad-two-for-one}

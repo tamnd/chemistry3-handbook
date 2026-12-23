@@ -22,7 +22,7 @@ title: Solutions
 ::: answer chk:one-partner-in-excess
 1. It is 25 times as much, so $k'/[\ce{B}]_0$ is too small by about $1/50$, 2 percent.
 2. The line has the slope 0.12 L/(mol s) and a foot of 0.018 1/s. So A has a second way out that does not need B.
-3. Reaction B, with the flat line. More partner does not make it faster.
+3. Reaction 2, with the flat line. More partner does not make it faster.
 4. No. In water you cannot change the amount of water by much without changing the liquid itself. An order in water needs another solvent with a little water in it.
 :::
 
