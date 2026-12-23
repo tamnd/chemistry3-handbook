@@ -1,0 +1,59 @@
+# S1, chapter 6. The child lets go of eight things, one after the other, over a tub of water. The order is that of the cards in
+# figs/S1/s1-06-my-guesses.py, and the still picture is figs/S1/s1-06-drop-it-in.py.
+inputs:
+  - key: things
+    label: {en: "Let go of the next thing", vi: "Thả vật tiếp theo"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: floats
+    label: {en: "Things that float", vi: "Số vật nổi"}
+    digits: 0
+  - key: sinks
+    label: {en: "Things that sink", vi: "Số vật chìm"}
+    digits: 0
+say:
+  start:
+    en: "First comes the pumpkin. Guess! Then let go."
+    vi: "Đầu tiên là quả bí ngô. Hãy đoán! Rồi thả tay."
+  pumpkin:
+    en: "The pumpkin floats. Next comes the metal spoon. Guess!"
+    vi: "Quả bí ngô nổi. Tiếp theo là thìa kim loại. Hãy đoán!"
+  spoon:
+    en: "The metal spoon sinks. Next comes the apple. Guess!"
+    vi: "Thìa kim loại chìm. Tiếp theo là quả táo. Hãy đoán!"
+  apple:
+    en: "The apple floats. Next comes the stone. Guess!"
+    vi: "Quả táo nổi. Tiếp theo là hòn đá. Hãy đoán!"
+  stone:
+    en: "The stone sinks. Next comes the wooden board. Guess!"
+    vi: "Hòn đá chìm. Tiếp theo là tấm ván gỗ. Hãy đoán!"
+  board:
+    en: "The board floats. Next comes the closed bottle. Guess!"
+    vi: "Tấm ván nổi. Tiếp theo là cái chai đóng nắp. Hãy đoán!"
+  bottle:
+    en: "The bottle floats. Next comes the ball. Guess!"
+    vi: "Cái chai nổi. Tiếp theo là quả bóng. Hãy đoán!"
+  ball:
+    en: "The ball floats. Last comes the metal bowl. Guess!"
+    vi: "Quả bóng nổi. Cuối cùng là cái bát kim loại. Hãy đoán!"
+  bowl:
+    en: "The metal bowl floats! Now look at your guesses again."
+    vi: "Cái bát kim loại nổi! Bây giờ hãy xem lại các điều em đoán."
+checks:
+  - in: {things: 0}
+    out: {floats: 0, sinks: 0, say: start}
+  - in: {things: 1}
+    out: {floats: 1, sinks: 0, say: pumpkin}
+  - in: {things: 2}
+    out: {floats: 1, sinks: 1, say: spoon}
+  - in: {things: 3}
+    out: {floats: 2, sinks: 1, say: apple}
+  - in: {things: 4}
+    out: {floats: 2, sinks: 2, say: stone}
+  - in: {things: 7}
+    out: {floats: 5, sinks: 2, say: ball}
+  - in: {things: 8}
+    out: {floats: 6, sinks: 2, say: bowl}

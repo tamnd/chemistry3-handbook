@@ -1,0 +1,61 @@
+# I1, chapter 2. Three patterns of ions to turn: rock salt, caesium chloride and fluorite, each with the block of one cell, or with
+# one ion and its nearest neighbours. The Madelung constants per formula unit are those of the text. The sizes of the balls are signs.
+# The still picture is figs/I1/i1-02-a-sum-without-end.py, three-patterns-three-numbers.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Pattern: 0 NaCl, 1 CsCl, 2 CaF₂", vi: "Kiểu mạng: 0 NaCl, 1 CsCl, 2 CaF₂"}
+    min: 0
+    max: 2
+    step: 1
+    start: 2
+  - key: show
+    label: {en: "Show: 0 a cell, 1 around a metal ion, 2 around the other ion", vi: "Hiện: 0 một ô mạng, 1 quanh ion kim loại, 2 quanh ion kia"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 28
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 16
+readout:
+  - key: near
+    label: {en: "Nearest neighbours of this ion", vi: "Số ion gần nhất của ion này"}
+    digits: 0
+  - key: m
+    label: {en: "Madelung constant, per formula unit", vi: "Hằng số Madelung, cho một đơn vị công thức"}
+    digits: 4
+  - key: per
+    label: {en: "The same, per ion", vi: "Cũng vậy, cho một ion"}
+    digits: 2
+say:
+  salt:
+    en: "Rock salt: six around each ion, whichever of the two you choose."
+    vi: "Muối ăn: sáu ion quanh mỗi ion, dù chọn loại nào."
+  caesium:
+    en: "Caesium chloride: eight around each ion, at the corners of a cube."
+    vi: "Xesi clorua: tám ion quanh mỗi ion, ở các đỉnh của một hình lập phương."
+  fluorite:
+    en: "Fluorite: eight fluoride ions around the metal, but four metal ions around a fluoride. There are twice as many fluorides."
+    vi: "Fluorit: tám ion florua quanh kim loại, nhưng bốn ion kim loại quanh một florua. Số florua nhiều gấp đôi."
+# For the cell the neighbours are those of a metal ion. By hand: 2.519392/3 = 0.839797.
+checks:
+  - in: {pattern: 0, show: 1}
+    out: {near: 6, m: 1.747565, per: 0.8737825, say: salt}
+  - in: {pattern: 1, show: 1}
+    out: {near: 8, m: 1.762675, per: 0.8813375, say: caesium}
+  - in: {pattern: 2, show: 1}
+    out: {near: 8, m: 2.519392, per: 0.8397973333333333, say: fluorite}
+  - in: {pattern: 2, show: 2}
+    out: {near: 4, m: 2.519392, per: 0.8397973333333333, say: fluorite}
+  - in: {pattern: 0, show: 0}
+    out: {near: 6, m: 1.747565, per: 0.8737825, say: salt}
