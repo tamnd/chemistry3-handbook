@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("o1-09-check-e1-or-e2", size=(FULL, 3.1), kind="graph",
-        alt="Four numbered boxes. 1: the rate against the amount of base is a line that starts at zero and rises. 2: two bars of the rate, with H and with D, have the same height. "
+        alt="Four numbered boxes. 1: the rate against the amount of base is a line that starts at zero and rises. 2: two bars of the rate, with H and with D; the bar with H is 1.4 times as high. "
             "3: a chloride with a ring of six in which the only hydrogen atom next door on the more branched side stands on the same side as chlorine still gives the double bond on that side. "
             "4: a bromide and a chloride of the same carbon group give the same share of alkene.")
 def check(c):
@@ -25,9 +25,11 @@ def check(c):
     words(c, o[0] + 1.6, y + 0.4, "amount of base", "mutedtext")
     words(c, o[0] - 0.2, o[1] + 1.9, "rate", "mutedtext", "left")
     x, y = boxes[1]
-    for dx, name in ((2.3, "H"), (4.2, "D")):
-        c.polygon([(x + dx - 0.5, y + 0.95), (x + dx + 0.5, y + 0.95), (x + dx + 0.5, y + 2.7), (x + dx - 0.5, y + 2.7)], fill=tint(GO, 0.6), color="ink", width=0.8)
+    for dx, name, value in ((2.3, "H", 1.4), (4.2, "D", 1.0)):
+        up = y + 0.95 + 1.2 * value
+        c.polygon([(x + dx - 0.5, y + 0.95), (x + dx + 0.5, y + 0.95), (x + dx + 0.5, up), (x + dx - 0.5, up)], fill=tint(GO, 0.6), color="ink", width=0.8)
         words(c, x + dx, y + 0.5, "with " + name, GO)
+        words(c, x + dx, up + 0.27, "%.1f" % value)
     c.segment((x + 1.4, y + 0.95), (x + 5.1, y + 0.95), color="ink", width=0.8)
     words(c, x + 1.2, y + 2.55, "rate", "mutedtext", "left")
     x, y = boxes[2]

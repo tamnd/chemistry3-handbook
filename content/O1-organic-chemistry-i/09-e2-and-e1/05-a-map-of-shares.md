@@ -32,7 +32,7 @@ $$ x_\mathrm{alkene} = \frac{k_\mathrm{E2}}{k_\mathrm{SN2} + k_\mathrm{E2}}. $$ 
 Look at the constants in @fig:eli-brothers one after the other. From the first to the third bromide the E2 constant grows, from 1.2 to 7.6 to 50. That is a factor of 40. The SN2 constant falls by much more. So the third bromide does not give an alkene because E2 is so fast. It gives an alkene because the other door has closed.
 
 ::: figure fig:eli-brothers {fig=o1-09-four-brothers-table width=1}
-The four brothers with ethoxide in ethanol at 55 °C. Left, the constants of the two ways, on a scale where each line is a factor of ten. Right, the shares that follow. Bromomethane has no neighbour carbon atom, so it has no way to an alkene.
+The four brothers with ethoxide in ethanol at 55 °C. Left, the constants of the two ways, on a scale where each line is a factor of ten. Right, the shares that follow. Bromomethane has no neighbour carbon atom, so it has no way to an alkene. The rounded constants give 78 % for 2-bromopropane, and the paper itself prints 79 %.
 :::
 
 ::: misconception mis:eli-one-winner
@@ -53,7 +53,7 @@ Three questions. The carbon atom comes first, the partner second, and the temper
 
 **Which carbon atom?** Count its neighbours. A free carbon atom lets SN2 in, and it gives no cation. Three carbon groups close the door to SN2 and make the cation cheap. Then look one atom further. Without a hydrogen atom on a neighbour there is no elimination at all. With a branch there, the way from behind is crowded and the new double bond has more groups. So 1-bromo-2-methylpropane gives 60 % alkene with a little ethoxide at 55 °C, and bromoethane gives 1 % [@dhar1948]. Both have the bromine atom at the end of a chain.
 
-**Which partner?** Here two scales come in, and learners often mix them up. A good base pulls protons. A good nucleophile is fast at carbon. Look at one pair in methanol. Methanethiolate, $\ce{CH3S-}$, is about 100 times the better nucleophile. Methoxide, $\ce{CH3O-}$, is about a million times the stronger base. Give each of them to 2-bromopropane, and the first one makes mostly the exchange product, the second one mostly the alkene [@reusch2023e2].
+**Which partner?** Here two scales come in, and learners often mix them up. A good base pulls protons. A good nucleophile is fast at carbon. Look at one pair in methanol. Methanethiolate, $\ce{CH3S-}$, is about 100 times the better nucleophile. Methoxide, $\ce{CH3O-}$, is in methanol about a million times the stronger base. Give each of them to 2-bromopropane, and the first one makes mostly the exchange product, the second one mostly the alkene [@reusch2023e2].
 
 **How warm?** Warmth moves the share toward the alkene, but only by some parts in a hundred (@sec:eli-warm). So this question comes last.
 
@@ -76,10 +76,10 @@ The new double bond stands beside the ring. Its cloud and the clouds of the ring
 @fig:eli-map collects what this chapter and Chapter 8 have measured. Each row is a bromide and each column is a kind of partner. The number is the share of alkene.
 
 ::: figure fig:eli-map {fig=o1-09-share-map width=1 interactive=map-walker}
-The share of alkene in percent. A full field was measured. A light field follows from the structure: without a hydrogen atom on a neighbour there is no alkene. In a dashed field we found no number that we could check.
+The share of alkene in percent. A full field was measured. A light field follows from the structure: without a hydrogen atom on a neighbour there is no alkene. In a dashed field we found no number that we could check. The fields of one row differ in more than the partner. For 2-bromopropane the 5 % belongs to ethanol with 40 % water at 80 °C, and the 79 % to ethanol with much ethoxide at 55 °C. The 60 % was measured with only 0.1 mol/L of ethoxide.
 :::
 
-Read the map in two directions. Down the last column the share climbs from 0 to nearly 100. That is the carbon atom at work. Along the row of 2-bromopropane it climbs from 5 to 79. That is the partner at work. The two directions together give you most of what you need to choose conditions.
+Read the map in two directions. Down the last column the share climbs from 0 to nearly 100. That is the carbon atom at work. Along the row of 2-bromopropane it climbs from 5 to 79. That is mostly the partner at work, though the solvent and the temperature changed as well. The two directions together give you most of what you need to choose conditions.
 
 The dashed fields are part of the map as well. You can still foretell something for them. Bromide, iodide and the ions of sulfur are weak bases, so the first column should be low for the upper rows. But this is a guess with a reason, and not a number. Say so when you use it. In an examination and in a laboratory these are three different sentences: "79 %, measured", "mostly exchange, I expect", and "I do not know".
 
@@ -100,6 +100,8 @@ An ether has two halves, and each half can bring the bromine. The other plan is 
 ::: figure fig:eli-two-ways {fig=o1-09-two-ways-to-an-ether width=1}
 Two plans for one ether. Above, the crowded half brings the bromine, and nearly all of it becomes an alkene. Below, the crowded half brings the oxygen, and the free carbon atom takes it.
 :::
+
+This is a plan on paper and no recipe. The bromides are harmful, ethoxide burns skin and eyes, and only trained people work with them.
 
 This way of making ethers has a name, and you will meet it again as @def:oxy-williamson in Chapter 13. The rule behind it is now your own: let the free carbon atom bring the leaving group.
 

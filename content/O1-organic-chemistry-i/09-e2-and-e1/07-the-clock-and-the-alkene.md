@@ -58,4 +58,4 @@ Shares of alkene that the picture foretells from the clock (rings), and the shar
 
 ## Change one thing
 
-Do the same for 2-bromo-2-methylpropane, with the table of @sec:eli-one-step. The first flask gives 0.365 for the ether. What do you foretell for 0.083 and for 1.015 mol/L? (43 % and 89 %. Found were 46.1 % and 91.3 %. Here the picture misses by 3 parts and by 2, which is within the error.) So the same picture is good for one bromide and has a gap for its neighbour with one more carbon atom.
+Do the same for 2-bromo-2-methylpropane, with the table of @sec:eli-one-step. The first flask gives 0.365 for the ether. What do you foretell for 0.024, 0.083 and 1.015 mol/L? (30 %, 43 % and 89 %. Found were 25.9 %, 46.1 % and 91.3 %. The first one is foretold too high, and the two others too low. The picture misses by 2 to 4 parts, and this is about the error.) So the same picture is fair for one bromide, and it has a larger gap for its neighbour with one more carbon atom.

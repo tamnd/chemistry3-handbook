@@ -28,7 +28,7 @@ Chapter 10 goes the other way: it adds something to a double bond, and there the
 
 ## Other books
 
-The text of Morsch and others in LibreTexts has the shapes in the ring with many drawings, and we took two pairs of rings and the factor of the heavy hydrogen from it [@farmer2022ring; @farmer2022isotope; @farmer2024e1]. Reusch gives short, dense pages with numbers for the size of the base [@reusch2023e2]. Soderberg tells the eliminations in cells [@soderberg2022elimination]. We took no exercise from these pages.
+The text of Morsch and others in LibreTexts has the shapes in the ring with many drawings, and we took two pairs of rings and the factor of the heavy hydrogen in E2 from it [@farmer2022ring; @farmer2022isotope; @farmer2024e1]. The factor in E1 is from a talk that Rob Knowles gave to a research group in 2005 [@knowles2005kie]. Reusch gives short, dense pages with numbers for the size of the base [@reusch2023e2]. Soderberg tells the eliminations in cells [@soderberg2022elimination]. We took no exercise from these pages.
 
 What do students find hard here? Cruz-Ramírez de Arellano and Towns let students think aloud about these reactions. They found gaps in what a base is and what a nucleophile is, and in the steps [@cruzramirez2014]. We read the abstract only.
 

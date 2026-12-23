@@ -54,11 +54,11 @@ against 7.4 in E2. The other papers of 1948 have more cases, and in each of them
 
 E2 left two marks that you could test: a heavy hydrogen atom slows it, and it needs one exact shape. What should become of them in E1? Try to foretell both before you read on.
 
-Take the heavy hydrogen first. In E1 the bond to hydrogen breaks after the slow step. The rate is settled by then, so a heavy atom should not change it. That is what is found: the rate is the same with heavy hydrogen as with light [@farmer2024e1].
+Take the heavy hydrogen first. In E1 the bond to hydrogen breaks after the slow step. The rate is settled by then, so a heavy atom should have no large effect. That is what is found. With two heavy atoms at the inner place, 2-bromo-2-methylbutane in warm water reacts 1.4 times more slowly. In E2, where the bond breaks in the slow step, the factor is between 6 and 7 [@knowles2005kie]. The small effect that is left has another reason: the $\ce{C-H}$ bonds next door lean toward the empty place and help the cation (@sec:eli-fork).
 
 Now the shape. In E2 the hydrogen atom has to stand opposite to the leaving group. But in E1 the leaving group is no longer there. The hydrogen atom has to stand beside the empty place, and the empty place has two sides. So menthyl chloride, the ring that could give only one alkene in Section 9.3, should be free again. Without a strong base it gives both alkenes, about 70 % of the more branched one and about 30 % of the other [@dhar1948]. The hydrogen atom that never stood right for the chlorine atom stands right for the empty place.
 
-You have three marks now that tell E2 from E1: the amount of base in the rate, the heavy hydrogen, and the shape.
+You have three marks now that tell E2 from E1: the amount of base in the rate, the size of the effect of heavy hydrogen, and the shape.
 
 ## A warm flask makes more alkene {#sec:eli-warm}
 
@@ -77,7 +77,7 @@ You met the reason in @sec:hil-warm-hand: warmth helps the high hill more. If th
 
 $$ \Delta = \frac{R \ln(1.75/1.14)}{1/T_1 - 1/T_2} = \frac{8.314 \times 0.430}{1/318 - 1/373}\ \unit{J/mol} = \qty{7.7}{kJ/mol}. $$
 
-*Check.* From the rate constants of each way the authors found that the climb to the alkene is higher by 1 to 2 kcal/mol, and this is 4 to 8 kJ/mol [@cooper1948temperature].
+*Check.* The authors also timed each way at several temperatures. In the same solvent they found climbs of 20.8 kcal/mol to the exchange and 22.1 kcal/mol to the alkene [@cooper1948temperature]. The difference is 1.3 kcal/mol, or 5.4 kJ/mol. The shares give one result and the clocks another one. So say "some kJ/mol" and do not trust the digit after the point.
 :::
 
 Do not expect too much from a warm bath. From 45 to 100 °C is a long way for a flask, and the share went up by ten parts in a hundred. The kind of bromide and the kind of partner do much more, as the next section shows.
@@ -86,7 +86,7 @@ Do not expect too much from a warm bath. From 45 to 100 °C is a long way for a 
 1. @fig:eli-check-e1 has four pieces of evidence. Which way does each one speak for, E1 or E2?
 2. You add iodide ions, a good nucleophile and a weak base, to a flask in which E1 and SN1 run. What happens to the rate, and why?
 3. 2-Bromo-2-methylpropane and 2-chloro-2-methylpropane react in the same solvent at the same temperature without a base. Which quantity is different, and which one should be the same?
-4. In a cation all hydrogen atoms that can leave are replaced by heavy ones. The rate stays the same. What do you expect for the share of the alkene?
+4. In an E1 reaction all hydrogen atoms that can leave are replaced by heavy ones. No bond to them breaks in the slow step. What do you expect for the share of the alkene?
 :::
 
 ::: figure fig:eli-check-e1 {fig=o1-09-check-e1-or-e2 width=1}

@@ -26,10 +26,10 @@ title: Solutions
 :::
 
 ::: answer chk:eli-e1-or-e2
-1. Number 1 speaks for E2: the rate starts at zero and grows with the base. Number 2 speaks for E1, for the heavy hydrogen atom makes no difference to the rate. Number 3 speaks for E1. In this ring the hydrogen atom beside the methyl group stands flat when the chlorine atom is upright, so E2 could not make this alkene. Number 4 speaks for E1: two leaving groups give the same share, so the choice falls after they have gone.
+1. Number 1 speaks for E2: the rate starts at zero and grows with the base. Number 2 speaks for E1. Heavy hydrogen makes the reaction only 1.4 times slower, and a bond that breaks in the slow step gives a factor near 7. Number 3 speaks for E1. In this ring the hydrogen atom beside the methyl group stands flat when the chlorine atom is upright, so E2 could not make this alkene. Number 4 speaks for E1: two leaving groups give the same share, so the choice falls after they have gone.
 2. The rate stays the same. The slow step is the leaving of the bromide ion, and iodide has no part in it. Some more of the cation may end as the iodide.
 3. The rates are different, for the leaving groups are. The share of alkene should be the same, because the cation is.
-4. A smaller share. The rate is settled by the first step. But at the cation the loss of a heavy proton is slower, while the joining of ethanol is not. So more of the cation becomes ether.
+4. A smaller share. The first step makes the cation, and it does not choose the exit. At the cation the loss of a heavy proton is slower, while the joining of ethanol is not. So more of the cation becomes ether.
 :::
 
 ::: answer chk:eli-use-the-map
@@ -140,6 +140,8 @@ A helpful sentence for B is: "Put your pencil on a pair of electrons before you 
 1. Bromomethane has no neighbour carbon atom, so no alkene can form from it. This follows from the structure. The other plan is 2-bromo-2-methylpropane and methoxide. With ethoxide 91 % of this bromide became alkene, and methoxide is a strong base too, so we expect mostly alkene.
 2. The other plan is 2-bromopropane and ethoxide. This one is measured: 79 % alkene at 55 °C, so 21 % ether at best. Bromoethane with ethoxide gives 1 % alkene, also measured. The ion of propan-2-ol is larger than ethoxide, so we expect somewhat more than 1 %, and still mostly ether.
 3. Both plans are the same: 2-bromo-2-methylpropane and *tert*-butoxide. The carbon atom is closed for SN2, and the partner is a strong base and large. Nearly all of the bromide should become 2-methylpropene. For this ether you need another way.
+
+All these plans are for paper only. The bromides are harmful, and strong bases such as these ions and potassium hydroxide destroy skin and eyes.
 :::
 
 ::: answer exr:eli-amyl-pair
