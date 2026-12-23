@@ -20,8 +20,8 @@ def flask(c, x, y, colour, air=False):
 
 @figure("o1-12-gomberg-1900", size=(FULL, H), aspect="auto", kind="story",
         alt="Three pictures. First: the molecule he looked for, two carbon atoms with three benzene rings each. Second: a closed flask with a "
-            "yellow solution. Third: a flask that is open to the air, with a solution without colour. Below them the drawing of one carbon with "
-            "three rings and one dot is under the yellow flask.")
+            "yellow solution. Third: a flask that is open to the air, with a solution without colour. The drawing of one carbon with three "
+            "rings and one dot stands beside the yellow flask.")
 def gomberg(c):
     page(c, FULL, H)
     for x, _, t in ((2.2, 0, "what he looked for"), (7.1, 0, "what he had"), (12.0, 0, "with air")):
@@ -38,11 +38,12 @@ def gomberg(c):
     d = put(c, lambda cc, p: skeletal(cc, "triphenylmethyl-radical", p, bond=0.55), 7.1, 3.15)
     flask(c, 12.0, 1.25, "#EEF3F7", air=True)
     words(c, 12.7, 4.6, "air", "mutedtext")
-    arrow(c, (4.45, 2.4), (4.95, 2.4), "muted")
     arrow(c, (10.3, 2.4), (10.8, 2.4), "muted")
 
 
 def hexagon(c, p, r):
     a = np.radians(np.arange(30, 390, 60))
     c.polygon([(p[0] + r * np.cos(t), p[1] + r * np.sin(t)) for t in a], fill="white", color="ink", width=0.9)
-    c.circle(p, 0.58 * r, color="ink", width=0.7)
+    q = [(p[0] + 0.72 * r * np.cos(t), p[1] + 0.72 * r * np.sin(t)) for t in a]
+    for k in (0, 2, 4):
+        c.segment(q[k], q[k + 1], color="ink", width=0.8)

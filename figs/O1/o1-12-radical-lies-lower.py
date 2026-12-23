@@ -9,7 +9,7 @@ H = 2.7
 
 @figure("o1-12-radical-lies-lower", size=(FULL, H), aspect="auto", kind="structure",
         alt="Left, two drawings of the radical of propene with an arrow with two heads between them: the single electron is on the left end in one "
-            "and on the right end in the other. Right, four steps of energy from one line at the bottom: a primary C-H bond costs 423, a "
+            "and on the right end in the other. Right, four lines on a scale of energy: a primary C-H bond costs 423, a "
             "secondary one 413, a tertiary one 404, and one beside a double bond 372 kilojoules per mole.")
 def radical_lies_lower(c):
     page(c, FULL, H)

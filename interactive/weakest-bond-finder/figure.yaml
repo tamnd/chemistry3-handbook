@@ -32,11 +32,15 @@ say:
     en: "The hydrogen atoms beside the double bond or beside the ring go first. The chain still holds."
     vi: "Các nguyên tử hydrogen ở cạnh liên kết đôi hoặc cạnh vòng rời đi trước. Mạch carbon vẫn còn nguyên."
   both:
+    en: "Now there is enough for bonds of both kinds."
+    vi: "Bây giờ đủ cho cả hai loại liên kết."
+  strong:
     en: "Now there is enough for bonds of both kinds. The double bond and the ring bonds have no number here, for they cost much more."
     vi: "Bây giờ đủ cho cả hai loại liên kết. Liên kết đôi và liên kết trong vòng không ghi số, vì chúng tốn nhiều hơn hẳn."
 # By hand from Tables 1 and 2 of Blanksby and Ellison (2003), times 4.184. Ethane: one C-C at 377, six C-H at 423. Propane: two C-C at 372,
 # two C-H at 413, six at 423. 2-Methylpropane: three C-C at 371, one C-H at 404, nine at 423. Propene: three C-H at 372, C-C 424, three
 # C-H at 463. Toluene: three C-H at 376, C-C 433, five C-H at 472.
+# The numbers for the hydrogens on the double bond (463) and on the ring (472) are those of ethene and benzene.
 checks:
   - in: {pick: 1, energy: 400}
     out: {weakest: 377, open: 1, say: chain}
@@ -49,4 +53,4 @@ checks:
   - in: {pick: 4, energy: 400}
     out: {weakest: 372, open: 3, say: hydrogen}
   - in: {pick: 5, energy: 480}
-    out: {weakest: 376, open: 9, say: both}
+    out: {weakest: 376, open: 9, say: strong}

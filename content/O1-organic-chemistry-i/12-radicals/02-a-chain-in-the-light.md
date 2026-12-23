@@ -67,7 +67,7 @@ Two radicals meet, and two chains end. The hooks meet in the middle, where the n
 
 The third case is a good witness. Where does the ethane come from, if you begin with methane and chlorine? No step of the wheel makes it. A small amount of it in the product shows that methyl radicals were there and met each other.
 
-Such a meeting costs no bond, so it happens nearly every time that two radicals come together. But they seldom do. At each moment there are few radicals among a great many molecules. A chlorine atom meets thousands of molecules before it meets another radical. That is why the wheel turns thousands of times.
+Such a meeting costs no bond, so there is no hill to climb. Only the energy of the new bond must go somewhere. Two chlorine atoms in a gas need the wall or a third particle for that, or they fly apart again. But two radicals seldom meet at all. At each moment there are few of them among a great many molecules. So the wheel turns thousands of times before two radicals meet.
 
 This also shows how you can stop a chain on purpose. You do not have to catch all the molecules. You have to catch a few radicals. Section 12.5 begins with this thought.
 

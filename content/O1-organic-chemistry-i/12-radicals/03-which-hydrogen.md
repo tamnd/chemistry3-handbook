@@ -76,7 +76,7 @@ A step that goes down has an early pass. When the chlorine atom is on the pass, 
 
 The numbers say the same. The two radicals differ by 10 kJ/mol. Of these 10, the passes with chlorine feel 4, and the passes with bromine feel 9 [@malik2026]. In Chapter 7 you met this part as the place of the pass (@sec:hil-two-curves): 0.4 is before the middle, and 0.9 is almost at the end.
 
-Do these passes give the measured rates? @eq:hil-ratio turns a difference between two passes into a ratio. At 25 °C, 4 kJ/mol gives $\mathrm{e}^{4/2.48} = 5$, and 9 kJ/mol gives $\mathrm{e}^{9/2.48} = 38$. Measured were 3.7 and about 100. So the picture has the right order and the right size, but not the right digits. If you go back from the shares, you find 3.3 and 11.3 kJ/mol. A mistake of 2 kJ/mol in a pass is small, and it still changes the ratio by a factor of more than two.
+Do these passes give the measured rates? @eq:hil-ratio turns a difference between two passes into a ratio. At 25 °C, 4 kJ/mol gives $\mathrm{e}^{4/2.48} = 5$, and 9 kJ/mol gives $\mathrm{e}^{9/2.48} = 38$. Measured were 3.7 and about 100. So the picture has the right order and the right size, but not the right digits. If you go back from the shares, you find 3.2 and 11.3 kJ/mol. The second one is more than the 10 kJ/mol between the radicals. No pass can feel more than all of it in this simple picture, so take the parts 0.4 and 0.9 as a guide and not as a measurement. A mistake of 2 kJ/mol in a pass is small, and it still changes the ratio by a factor of more than two.
 
 There is a price for being choosy. The first pass with methane is 17 kJ/mol high for chlorine and 75 for bromine [@malik2026]. So bromine is slow, and chlorine is fast. But slow is not the *reason* for the choice. The reason is the late pass, and the slowness comes from the same climb.
 
@@ -90,7 +90,7 @@ Left: the radical of propene has two drawings. Right: what four kinds of C−H b
 
 Take one hydrogen atom from the methyl group of propene. The single electron is then beside the double bond, and you can draw the molecule in two ways: with the dot on the left end or with the dot on the right end. No atom moves between the two drawings. As in P1, Chapter 10, neither of them is the truth. The molecule is one thing, and its single electron is spread over both ends. An electron with more room has less energy, and so the radical is cheap to make.
 
-A benzene ring next door does the same, and there the C−H bond costs 376. So bromine takes a hydrogen beside a double bond or beside a ring before any other. You will need this place again. The chains of sunflower oil have carbon atoms with a double bond on *both* sides, and this is where the oil begins to go bad (Section 12.5).
+A benzene ring next door does the same, and there the C−H bond costs 376. So a bromine atom takes a hydrogen beside a double bond or beside a ring before any other. You will need this place again. The chains of sunflower oil have carbon atoms with a double bond on *both* sides, and this is where the oil begins to go bad (Section 12.5).
 
 ## A page that cannot be right {#sec:rad-printed}
 

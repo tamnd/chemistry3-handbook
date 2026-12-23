@@ -43,7 +43,7 @@ But hydrogen chloride in water gives ions at once and no radicals at all. The re
 A bond energy is the price of the even break. So a table of bond energies tells you where a molecule breaks into radicals. @fig:rad-bond-map has two molecules with their prices.
 
 ::: figure fig:rad-bond-map {fig=o1-12-bond-energy-map width=1}
-What the bonds of propene and toluene cost, in kJ/mol at 25 °C. Hydrogen atoms that are alike have the same number, and it is written once. Data: Tables 1 and 2 of [@blanksby2003].
+What the bonds of propene and toluene cost, in kJ/mol at 25 °C. Hydrogen atoms that are alike have the same number, and it is written once. The numbers for the hydrogens on the double bond and on the ring are those of ethene and benzene. Data: Tables 1 and 2 of [@blanksby2003].
 :::
 
 Look at the hydrogen atoms of propene. The three on the end carbon *beside* the double bond cost 372 kJ/mol each. Those *on* the double bond cost 463. That is a difference of 91 kJ/mol, and on paper all these letters H look the same. In toluene it is the same story: 376 for the methyl group beside the ring, and 472 for the ring itself.

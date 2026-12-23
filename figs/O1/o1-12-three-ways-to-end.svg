@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o1-12-three-ways-to-end from figs/O1/o1-12-three-ways-to-end.py, function three_ways_to_end; fig:rad-three-ways -->
-<metadata id="m3-figure">{"name": "o1-12-three-ways-to-end", "source": "figs/O1/o1-12-three-ways-to-end.py", "function": "three_ways_to_end", "labels": ["fig:rad-three-ways"], "sha256": "2e5be910e203563fa9ea370e874f9ea98cf5a7cd3a135d7659886d6e9c114bb2", "kind": "mechanism", "alt": "Three rows with two radicals and two hooks that meet between them. Two chlorine atoms give a chlorine molecule. A methyl radical and a chlorine atom give chloromethane. Two methyl radicals give ethane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-three-ways-to-end", "source": "figs/O1/o1-12-three-ways-to-end.py", "function": "three_ways_to_end", "labels": ["fig:rad-three-ways"], "sha256": "27c634c654b33d10543a85168f336aee5a2b889fb4bdaed78c2cf23ab5efb7d6", "kind": "mechanism", "alt": "Three rows with two radicals and two hooks that meet between them. Two chlorine atoms give a chlorine molecule. A methyl radical and a chlorine atom give chloromethane. Two methyl radicals give ethane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -110,13 +110,13 @@
 <path fill="#418058" d="M 237.96 91.39 C 237.96 90.93 237.58 90.55 237.12 90.55 C 236.65 90.55 236.27 90.93 236.27 91.39 C 236.27 91.86 236.65 92.24 237.12 92.24 C 237.58 92.24 237.96 91.86 237.96 91.39 Z M 237.96 91.39 "/>
 <path fill="#418058" d="M 234.48 91.39 C 234.48 90.93 234.1 90.55 233.64 90.55 C 233.17 90.55 232.79 90.93 232.79 91.39 C 232.79 91.86 233.17 92.24 233.64 92.24 C 234.1 92.24 234.48 91.86 234.48 91.39 Z M 234.48 91.39 "/>
 <path fill="#43474d" d="M 56.17 138.17 C 56.17 137.62 55.72 137.18 55.17 137.18 C 54.62 137.18 54.18 137.62 54.18 138.17 C 54.18 138.72 54.62 139.17 55.17 139.17 C 55.72 139.17 56.17 138.72 56.17 138.17 Z M 56.17 138.17 "/>
-<path fill="#43474d" d="M 104.82 138.17 C 104.82 137.62 104.37 137.18 103.82 137.18 C 103.27 137.18 102.83 137.62 102.83 138.17 C 102.83 138.72 103.27 139.17 103.82 139.17 C 104.37 139.17 104.82 138.72 104.82 138.17 Z M 104.82 138.17 "/>
+<path fill="#43474d" d="M 114.78 138.17 C 114.78 137.62 114.33 137.18 113.78 137.18 C 113.23 137.18 112.79 137.62 112.79 138.17 C 112.79 138.72 113.23 139.17 113.78 139.17 C 114.33 139.17 114.78 138.72 114.78 138.17 Z M 114.78 138.17 "/>
 <path fill="none" stroke-width="0.897" stroke="#0f6868" stroke-miterlimit="10" d="M 53.83 -134.93 L 54.8 -134.25 L 55.82 -133.6 L 56.86 -132.97 L 57.94 -132.35 L 59.02 -131.78 L 60.12 -131.24 L 61.26 -130.71 L 62.39 -130.25 L 63.52 -129.83 L 64.66 -129.43 L 65.79 -129.12 L 66.93 -128.84 L 68.03 -128.61 L 69.14 -128.47 L 70.21 -128.38 L 71.26 -128.35 L 72.31 -128.41 L 73.31 -128.55 L 74.3 -128.75 L 75.23 -129.06 L 76.11 -129.43 L 76.96 -129.91 L 77.75 -130.51 L 78.07 -130.9 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="none" stroke-width="0.717" stroke="#0f6868" stroke-miterlimit="10" d="M 77.81 -130.59 L 80.39 -133.85 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="#0f6868" d="M 82.99 136.19 L 81.66 130.64 L 80.67 133.25 Z M 82.99 136.19 "/>
-<path fill="none" stroke-width="0.897" stroke="#0f6868" stroke-miterlimit="10" d="M 100.6 -134.39 L 100.23 -133.71 L 99.81 -133.09 L 99.33 -132.49 L 98.79 -131.98 L 98.22 -131.5 L 97.6 -131.05 L 96.92 -130.68 L 96.24 -130.34 L 95.5 -130.05 L 94.76 -129.83 L 94 -129.63 L 93.23 -129.51 L 92.44 -129.43 L 91.64 -129.4 L 90.85 -129.43 L 90.09 -129.49 L 89.32 -129.63 L 88.55 -129.8 L 87.85 -130.05 L 87.14 -130.34 L 86.46 -130.68 L 85.97 -131.16 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
-<path fill="none" stroke-width="0.717" stroke="#0f6868" stroke-miterlimit="10" d="M 86.26 -130.88 L 83.37 -133.85 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
-<path fill="#0f6868" d="M 85.96 136.19 L 87.89 130.84 L 88.57 133.5 Z M 85.96 136.19 "/>
+<path fill="none" stroke-width="0.897" stroke="#0f6868" stroke-miterlimit="10" d="M 109.93 -134.93 L 108.94 -134.25 L 107.92 -133.6 L 106.87 -132.97 L 105.82 -132.35 L 104.71 -131.78 L 103.61 -131.24 L 102.5 -130.71 L 101.37 -130.25 L 100.23 -129.83 L 99.1 -129.43 L 97.97 -129.12 L 96.83 -128.84 L 95.73 -128.61 L 94.62 -128.47 L 93.55 -128.38 L 92.47 -128.35 L 91.44 -128.41 L 90.43 -128.55 L 89.46 -128.75 L 88.53 -129.06 L 87.62 -129.43 L 86.8 -129.91 L 85.97 -130.51 L 85.67 -130.9 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
+<path fill="none" stroke-width="0.717" stroke="#0f6868" stroke-miterlimit="10" d="M 85.92 -130.59 L 83.37 -133.85 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
+<path fill="#0f6868" d="M 85.96 136.19 L 87.29 130.64 L 88.26 133.25 Z M 85.96 136.19 "/>
 <g fill="#418058">
 <use xlink:href="#glyph-0-0" x="40.685" y="36.347"/>
 <use xlink:href="#glyph-0-1" x="46.468" y="36.347"/>
@@ -199,10 +199,10 @@
 <use xlink:href="#glyph-0-0" x="116.467" y="141.059"/>
 </g>
 <g fill="#43474d">
-<use xlink:href="#glyph-0-9" x="106.445" y="141.059"/>
+<use xlink:href="#glyph-0-9" x="122.237" y="141.059"/>
 </g>
 <g fill="#43474d">
-<use xlink:href="#glyph-1-0" x="112.98" y="142.939"/>
+<use xlink:href="#glyph-1-0" x="128.772" y="142.939"/>
 </g>
 <g fill="#43474d">
 <use xlink:href="#glyph-0-0" x="196.698" y="141.059"/>

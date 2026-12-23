@@ -19,7 +19,7 @@ def after(n):
 @figure("o1-12-turn-the-wheel", size=(FULL, H), aspect="auto", kind="drawing",
         alt="Four boxes, after 0, 1, 2 and 3 turns. The first holds three molecules of methane, three of chlorine and one chlorine atom. With each "
             "turn one methane and one chlorine go and one hydrogen chloride and one chloromethane come. In every box there is one chlorine "
-            "atom, and it has a ring.")
+            "atom.")
 def turn_the_wheel(c):
     page(c, FULL, H)
     for n in range(4):

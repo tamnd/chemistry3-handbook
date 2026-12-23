@@ -12,7 +12,7 @@ People who take care of rubber things in museums know this well. Old rubber gets
 
 One thing in the museum's advice is strange. The damage begins slowly, and for a long time nobody sees it. Then it speeds up by itself, as if one broken place helped to break the next one. In the earlier chapters no step did that. A nucleophile came, a leaving group went, and after that the matter was closed.
 
-What can light do to a bond, so that one small beginning has so many ends? The answer is a kind of particle that you have not yet used in this volume. It has one electron without a partner. And whenever it finds a partner, another such particle is left over.
+What can light do to a bond, so that one small beginning has so many ends? The answer is a kind of particle that you have not yet used in this volume. It has one electron without a partner. And whenever it takes a partner out of a molecule, another such particle is left over.
 
 ## Goals
 

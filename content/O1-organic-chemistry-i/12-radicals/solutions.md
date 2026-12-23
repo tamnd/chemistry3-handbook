@@ -21,6 +21,6 @@ title: Solutions
 ::: answer chk:rad-main-bromide
 1. A gives 2-bromobutane, and B gives 2-bromo-2-methylbutane. C gives 1-bromo-2,2-dimethylpropane. In D the bromine sits on the carbon atom beside the ring.
 2. C. All its twelve hydrogen atoms are alike, so there is only one product with one bromine atom.
-3. For the first one. Bromine takes the tertiary hydrogen of 2-methylpropane nearly every time. The second chemist can use chlorine, and then about 65 % of the first product is the right one, but 35 % is not, and somebody has to separate them.
+3. For the first one. Bromine takes the tertiary hydrogen of 2-methylpropane nearly every time. The second chemist can use chlorine, and then about 65 % of the product with one chlorine atom is the right one, but 35 % is not, and somebody has to separate them.
 4. A step that goes so far down has a pass near its start, so fluorine hardly feels which hydrogen it takes. Expect shares near pure chance, 75 % and 25 %.
 :::

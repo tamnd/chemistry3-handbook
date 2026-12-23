@@ -31,7 +31,7 @@ chbFigure("weakest-bond-finder", (function () {
       var open = all.filter(function (p) { return p[1] <= v.energy; });
       var kinds = open.map(function (p) { return p[0]; });
       return { weakest: low, open: open.length,
-        say: !open.length ? "none" : kinds.indexOf("ch") < 0 ? "chain" : kinds.indexOf("cc") < 0 ? "hydrogen" : "both" };
+        say: !open.length ? "none" : kinds.indexOf("ch") < 0 ? "chain" : kinds.indexOf("cc") < 0 ? "hydrogen" : v.pick > 3 ? "strong" : "both" };
     },
     draw: function (v, m, t) {
       var one = M[v.pick - 1], xs = one.c.map(function (p) { return p[0]; }), ys = one.c.map(function (p) { return p[1]; });
