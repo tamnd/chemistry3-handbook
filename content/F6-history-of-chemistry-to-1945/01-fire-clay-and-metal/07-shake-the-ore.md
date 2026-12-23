@@ -10,10 +10,10 @@ What do you win and what do you lose when you sort? In @sec:fcm-walk-to-river a 
 
 ::: lab lab:fcm-shake-the-ore (Shake the ore) {kind=home kit=kitchen adult=true materials="dry-beans 15 g, paper 1 piece"}
 
-You need about 30 minutes. You need 20 dry soybeans, 80 dry mung beans, a clear cup, a tray with a rim, a spoon, two saucers, paper and a pencil. No kidney beans, because raw ones are poisonous.
+You need about 30 minutes. You need 20 dry soybeans, 80 dry mung beans, a clear plastic cup, a tray with a rim, a spoon, two saucers, paper and a pencil. No kidney beans, because raw ones are poisonous.
 
 ::: safety
-- **Small children:** a bean can block the throat of a small child, and it swells when it gets wet. No child under six is in the room, not even to look on. No bean goes into a mouth, a nose or an ear.
+- **Small children:** a bean can block the throat of a small child, and it swells when it gets wet. No child under six is in the room, not even to look on, and no pet. No bean goes into a mouth, a nose or an ear.
 - **Count:** there are 100 beans. Count them before you start and again at the end, because a bean on the floor is one that a small child will find.
 - **Who:** a reader under 14 does this with an adult beside.
 - **How to shake:** keep the cup low over the tray, because a bean on the floor makes people slip. Move the cup from side to side on the tray and do not throw the beans up. Nothing flies here when you do it so, and you need no safety glasses.

@@ -16,7 +16,7 @@ If copper is there, it catches some of the vapour, and brass forms. That is what
 
 ## The vessel with the narrow neck {#sec:fcm-narrow-neck}
 
-Zawar lies in the hills of Rajasthan, in the north-west of India. The slopes are covered with thousands of used clay vessels. In the early 1980s people from the British Museum, from the university at Baroda and from the company that now mines there dug out the furnaces in which the vessels stood [@kharakwalzinc]. Each furnace held 36 of them [@stein2012]. @fig:fcm-retort shows the idea of one of them.
+Zawar lies in the hills of Rajasthan, in the north-west of India. The slopes are covered with thousands of used clay vessels. In the early 1980s people from the British Museum, from the university at Baroda and from the company that now mines there dug out the furnaces in which the vessels stood [@kharakwalzinc]. Each furnace held 36 of them [@stein2012]. @fig:fcm-retort shows the idea of one of them. As with the furnace of @sec:fcm-green-stone, this is a thing to read and not a thing to try.
 
 ::: figure fig:fcm-retort {fig=f6-01-zawar-retort width=1 interactive=fcm-zawar-retort}
 A vessel of the kind that was used at Zawar, whole and cut open. The body stands in the hot room and the neck points down into the cool room. Turn it and open it. A sketch of the idea and not of one find: the sizes are ours.
