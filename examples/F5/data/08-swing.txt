@@ -1,0 +1,4 @@
+# invented: a list that swings, for a problem of Chapter 8; X comes out of its own step twice
+X -> 2 X ; 1
+X + Y -> 2 Y ; 1
+Y -> Z ; 1

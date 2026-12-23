@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="127.51pt" viewBox="0 0 378.07 127.51">
 <!-- figure f2-02-three-views-vapour from figs/F2/f2-02-three-views-vapour.py, function views; fig:lbl-three-views-vapour -->
-<metadata id="m3-figure">{"name": "f2-02-three-views-vapour", "source": "figs/F2/f2-02-three-views-vapour.py", "function": "views", "labels": ["fig:lbl-three-views-vapour"], "sha256": "0f5e92d63f45191fb98ce472f38ac977c5cf6eae41421e27b29940549d57e2de", "kind": "three-views", "sidecar": "e6655aa0a556cb2157babad6917fd1c5c356a4018988cd63bb38f7820aee1370", "alt": "Three panels. What you see: a dish with a clear liquid, and nothing over it. What the particles do: seven molecules of acetone in the liquid, two in the air among nitrogen and oxygen. What the symbols say: C3H6O liquid to C3H6O gas, both ways; 24 kPa at 20 °C; 24 %."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-three-views-vapour", "source": "figs/F2/f2-02-three-views-vapour.py", "function": "views", "labels": ["fig:lbl-three-views-vapour"], "sha256": "0f5e92d63f45191fb98ce472f38ac977c5cf6eae41421e27b29940549d57e2de", "kind": "three-views", "sidecar": "6818e120c48d835b480a1fbbdea208d611d2956d9ab239d3ab935961da185160", "alt": "Three panels. What you see: a dish with a clear liquid, and nothing over it. What the particles do: seven molecules of acetone in the liquid, two in the air among nitrogen and oxygen. What the symbols say: C3H6O liquid to C3H6O gas, both ways; 24 kPa at 20 °C; 24 %."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

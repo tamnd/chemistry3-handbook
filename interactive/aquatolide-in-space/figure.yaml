@@ -1,0 +1,57 @@
+# A2, chapter 13. The structure of today of aquatolide, to turn. The places are computed (figs/A2/_a2_13.py says how); of the 18
+# hydrogen atoms the two at C2 and C10 are drawn. The still picture is figs/A2/a2-13-aquatolide-in-space.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 10
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the line from C2 to C10, degrees", vi: "Góc giữa hướng nhìn và đường nối C2 với C10, độ"}
+    digits: 0
+say:
+  side:
+    en: "The corners 2 and 10 stand left and right, and the bridge goes over the square from one to the other. Their hydrogen atoms look away from each other."
+    vi: "Hai đỉnh 2 và 10 nằm ở hai bên, cầu nối vắt qua hình vuông từ đỉnh này sang đỉnh kia. Hai nguyên tử hydrogen của chúng hướng ra xa nhau."
+  front:
+    en: "One of the corners 2 and 10 stands behind the other. The square looks like a bent sheet of paper."
+    vi: "Trong hai đỉnh 2 và 10, một đỉnh đứng sau đỉnh kia. Hình vuông trông như một tờ giấy gập."
+  above:
+    en: "From above, the bridge lies across the square, from corner to corner."
+    vi: "Nhìn từ trên xuống, cầu nối nằm vắt ngang hình vuông, từ đỉnh này sang đỉnh đối diện."
+  below:
+    en: "From below, the ring of seven is in front, and the bridge is behind the square."
+    vi: "Nhìn từ dưới lên, vòng bảy cạnh nằm phía trước, còn cầu nối ở sau hình vuông."
+  other:
+    en: "Follow the coloured bonds: 2, 3, 10, 9. Are 2 and 10 neighbours or opposite corners?"
+    vi: "Hãy đi theo các liên kết có màu: 2, 3, 10, 9. Hai đỉnh 2 và 10 kề nhau hay đối diện nhau?"
+# The line from C2 to C10 lies on x, and the eye is on z. By hand: a turn of 90 degrees gives 0, a turn of 30 degrees leaves 60, and
+# from above, with a tilt of 90, the angle is 90.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: side}
+  - in: {turn: 25, tilt: 20}
+    out: {angle: 66.6010381301, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, say: front}
+  - in: {turn: 30, tilt: 0}
+    out: {angle: 60, say: other}
+  - in: {turn: 45, tilt: 10}
+    out: {angle: 45.8639705362, say: other}
+  - in: {turn: 0, tilt: 90}
+    out: {angle: 90, say: above}
+  - in: {turn: -60, tilt: -60}
+    out: {angle: 64.3410937267, say: below}
+  - in: {turn: -75, tilt: 5}
+    out: {angle: 15.7932241514, say: front}
+  - in: {turn: 10, tilt: 30}
+    out: {angle: 81.3508348947, say: side}
