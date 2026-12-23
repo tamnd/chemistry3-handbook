@@ -1,0 +1,1 @@
+- F2: large numbers from 10,000 on have a comma in the English text, in Chapters 1, 9, 10 and 11, as in the other volumes.
