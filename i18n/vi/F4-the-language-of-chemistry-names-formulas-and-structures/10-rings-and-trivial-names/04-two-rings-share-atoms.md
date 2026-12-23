@@ -89,7 +89,7 @@ Chữ camphor đi từ một nơi còn xa hơn chữ toluene. Nó qua tiếng La
 Có thể có một cái cầu không có nguyên tử nào không? Có. Trong hai vòng ngưng tụ, hai đầu cầu đứng cạnh nhau, và liên kết giữa chúng là một cầu có không nguyên tử. @fig:rin-decalin có một ví dụ.
 
 ::: figure fig:rin-decalin {fig=f4-10-decalin-two-names width=1}
-Decalin và naphthalene. Cả hai có cùng mười carbon. Decalin có nhiều hơn mười hydrogen, và không có vạch đôi nào.
+Decalin và naphthalene. Cả hai có cùng mười carbon. Decalin nhiều hơn naphthalene đúng mười hydrogen, và không có vạch đôi nào.
 :::
 
 Vậy decalin (đecalin), một dung môi để hoà tan nhựa [@wikipediadecalin2026], là bicyclo[4.4.0]decane: $4 + 4 + 0 + 2 = 10$. Bạn cũng có thể gặp tên *decahydronaphthalene*, tức là naphthalene có thêm mười hydrogen. Cả hai tên đều được dùng, và cả hai đều dẫn đến một hình vẽ. Với các vòng phẳng có vạch đôi xen kẽ vạch đơn, như naphthalene, người ta không dùng tên có chữ *bicyclo*. Chúng giữ tên cũ, và giữ các con số ở @fig:rin-naphthalene.
