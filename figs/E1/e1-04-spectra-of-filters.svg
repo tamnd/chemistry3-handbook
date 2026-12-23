@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-04-spectra-of-filters from figs/E1/e1-04-spectra-of-filters.py, function spectra; fig:sun-spectra -->
-<metadata id="m3-figure">{"name": "e1-04-spectra-of-filters", "source": "figs/E1/e1-04-spectra-of-filters.py", "function": "spectra", "labels": ["fig:sun-spectra"], "sha256": "c3e731d624725c180f8b4c3fc09880bb56804a24a656476f06d58b2bb3307610", "kind": "graph", "alt": "Absorbance from 280 to 400 nm for three filters, each drawn with its own peak as 1. Octinoxate and octocrylene take most near 305 nm and nearly nothing above 360 nm. Avobenzone takes most near 360 nm. A grey field shows that the sunlight on the ground begins near 300 nm and grows to the right."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-spectra-of-filters", "source": "figs/E1/e1-04-spectra-of-filters.py", "function": "spectra", "labels": ["fig:sun-spectra"], "sha256": "c1204983b7bd710b4cadc0de73e0e5454713513a2604c849d3565b60020e19d1", "kind": "graph", "alt": "Absorbance from 280 to 400 nm for three filters, each drawn with its own peak as 1. Octinoxate and octocrylene take most near 305 nm and nearly nothing above 360 nm. Avobenzone takes most near 360 nm. A grey field shows that the sunlight on the ground begins near 300 nm and grows to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

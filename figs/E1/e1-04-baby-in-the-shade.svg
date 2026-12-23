@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e1-04-baby-in-the-shade from figs/E1/e1-04-baby-in-the-shade.py, function baby; fig:sun-baby -->
-<metadata id="m3-figure">{"name": "e1-04-baby-in-the-shade", "source": "figs/E1/e1-04-baby-in-the-shade.py", "function": "baby", "labels": ["fig:sun-baby"], "sha256": "e999841c242b10e04433dc8b95ec0e9af793f24eaba3e79cdec47bbc2d546f52", "kind": "drawing", "alt": "Left: a pram under a wide parasol, with the sun above. Right: two boxes. The NHS, reviewed on 24 March 2026, keeps babies under 6 months out of direct strong sunlight. The FDA, page of 16 October 2026, keeps infants under 6 months out of the sun or in protective clothing, does not recommend sunscreen for them, and sends parents to a doctor."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-baby-in-the-shade", "source": "figs/E1/e1-04-baby-in-the-shade.py", "function": "baby", "labels": ["fig:sun-baby"], "sha256": "a6fd90d49c06c680cfd4288ba6dbf867f22b2a6586a4cd4cee96b0ebf17811a0", "kind": "drawing", "alt": "Left: a pram under a wide parasol, with the sun above. Right: two boxes. The NHS, reviewed on 24 March 2026, keeps babies under 6 months out of direct strong sunlight. The FDA, page of 16 October 2026, keeps infants under 6 months out of the sun or in protective clothing, does not recommend sunscreen for them, and sends parents to a doctor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure o1-09-hand-decides-e-or-z from figs/O1/o1-09-hand-decides-e-or-z.py, function hand; fig:eli-hand-decides -->
-<metadata id="m3-figure">{"name": "o1-09-hand-decides-e-or-z", "source": "figs/O1/o1-09-hand-decides-e-or-z.py", "function": "hand", "labels": ["fig:eli-hand-decides"], "sha256": "2909a1f212b298b451951f5151d4d035cb4faf50f7f84bd1590bd062771fb75d", "kind": "structure", "alt": "Two Newman circles with Br up and H down. In front Ph is on the right and the methyl group on the left. In the form 2S,3R the back phenyl group is on the left, and the arrow leads to the E alkene. In the form 2S,3S it is on the right, and the arrow leads to the Z alkene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-hand-decides-e-or-z", "source": "figs/O1/o1-09-hand-decides-e-or-z.py", "function": "hand", "labels": ["fig:eli-hand-decides"], "sha256": "f50b925473cb4c01035610aef7d29f4d62c541ef2a00ad279226be8a1e211b99", "kind": "structure", "alt": "Two Newman circles with Br up and H down. In front Ph is on the right and the methyl group on the left. In the form 2S,3R the back phenyl group is on the left, and the arrow leads to the E alkene. In the form 2S,3S it is on the right, and the arrow leads to the Z alkene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
