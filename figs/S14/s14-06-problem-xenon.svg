@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure s14-06-problem-xenon from figs/S14/s14-06-problem-xenon.py, function xenon; fig:shp-problem-xenon -->
-<metadata id="m3-figure">{"name": "s14-06-problem-xenon", "source": "figs/S14/s14-06-problem-xenon.py", "function": "xenon", "labels": ["fig:shp-problem-xenon"], "sha256": "a89013ca6f71d5ede15c4a13615740673c70b35d145b769bb7aced8b52ebb9d9", "kind": "molecule-3d", "alt": "Three models, A to C, each with Xe, two F and three orange drops on a double pyramid with a pale triangle. A: F on top and below, the three drops in the triangle. B: one F in the triangle and one below, two drops in the triangle and one on top. C: two F in the triangle, drops on top, below and at the third corner."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-problem-xenon", "source": "figs/S14/s14-06-problem-xenon.py", "function": "xenon", "labels": ["fig:shp-problem-xenon"], "sha256": "0de60391238d983a32a6b69e657a1c151adae5ffdcf92c10e07d90ee1656c998", "kind": "molecule-3d", "alt": "Three models, A to C, each with Xe, two F and three orange drops on a double pyramid with a pale triangle. A: F on top and below, the three drops in the triangle. B: one F in the triangle and one below, two drops in the triangle and one on top. C: two F in the triangle, drops on top, below and at the third corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

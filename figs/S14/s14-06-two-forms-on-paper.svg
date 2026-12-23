@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.44pt" height="113.12pt" viewBox="0 0 288.44 113.12">
 <!-- figure s14-06-two-forms-on-paper from figs/S14/s14-06-two-forms-on-paper.py, function two_forms; fig:shp-two-forms-on-paper -->
-<metadata id="m3-figure">{"name": "s14-06-two-forms-on-paper", "source": "figs/S14/s14-06-two-forms-on-paper.py", "function": "two_forms", "labels": ["fig:shp-two-forms-on-paper"], "sha256": "78a0b17a4feac5396d6c9b6f51ad896fd1564985b50d68c35b971f108958e3cf", "kind": "structure", "alt": "Two sheets of paper, each with a cross of lines and a C in its middle. On the left sheet the two Cl are neighbours, up and right, with 90 degrees between them. On the right sheet they are up and down, with 180 degrees between them."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-two-forms-on-paper", "source": "figs/S14/s14-06-two-forms-on-paper.py", "function": "two_forms", "labels": ["fig:shp-two-forms-on-paper"], "sha256": "8e478701aec9e192a0d3d9f80a2ee8b41c63f77a5ebfbe021a6fa694cab88eeb", "kind": "structure", "alt": "Two sheets of paper, each with a cross of lines and a C in its middle. On the left sheet the two Cl are neighbours, up and right, with 90 degrees between them. On the right sheet they are up and down, with 180 degrees between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
