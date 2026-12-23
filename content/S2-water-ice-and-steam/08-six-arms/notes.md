@@ -9,9 +9,9 @@ title: For the adult
 
 **Where snow comes from.** A crystal begins in a cloud, often with a tiny frozen drop. Then it grows from the water in the air, and not from rain that freezes [@wikipediasnowflake2026]. The crystals can stick together and make a flake [@metofficesnow2026]. Rain that freezes on its way is something else, and it has no arms.
 
-**Are two ever alike?** Nobody can compare all of them. Two large stars that are equal in each small branch have never been found in nature, and small simple plates can look alike. In a laboratory people have grown stars that look the same [@wikipediasnowflake2026].
+**Are two ever alike?** Nobody can compare all of them. Two large stars that are nearly equal in each small branch are unlikely to be found in nature, but small simple plates can look alike. In a laboratory people have grown stars that look the same [@wikipediasnowflake2026].
 
-**When it snows at your home.** Let the snow fall on a dark sleeve that is cold already, and look. That is enough. Nobody has to eat the snow or hold it in a bare hand.
+**When it snows at your home.** Let the snow fall on a dark sleeve that is cold already, and look. That is enough. A lens never points at the Sun and never lies in the sunshine, because it can burn an eye or start a fire. Nobody has to eat the snow or hold it in a bare hand.
 
 **What comes next.** Why it is six, and not five or eight, stays open here. The answer is in volume S14, "Bonding and Structure".
 :::

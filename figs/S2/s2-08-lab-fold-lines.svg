@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
 <!-- figure s2-08-lab-fold-lines from figs/S2/s2-08-lab-fold-lines.py, function lab_fold_lines; fig:six-lab-fold-lines -->
-<metadata id="m3-figure">{"name": "s2-08-lab-fold-lines", "source": "figs/S2/s2-08-lab-fold-lines.py", "function": "lab_fold_lines", "labels": ["fig:six-lab-fold-lines"], "sha256": "feb2f0e3e8cb3c21aaf30c502a9c3546ae652fe9e9ddde670967d9d6ba8f1658", "kind": "drawing", "alt": "Two pieces of folded paper, like thin pieces of cake. Each has a red line that starts on one long side, away from the point, and ends on the other long side at the round edge. On A the line is straight. On B it goes in a zigzag."}</metadata>
+<metadata id="m3-figure">{"name": "s2-08-lab-fold-lines", "source": "figs/S2/s2-08-lab-fold-lines.py", "function": "lab_fold_lines", "labels": ["fig:six-lab-fold-lines"], "sha256": "4f802f23834295809b7b6086b75e73e82598d32722ddef2753ca0028bc20c442", "kind": "drawing", "alt": "Two pieces of folded paper, like thin pieces of cake. Each has a red line that starts on one long side, away from the point, and ends on the other long side at the round edge. On A the line is straight. On B it goes in steps, and no step turns back to the point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -43,7 +43,7 @@
 <path fill="none" stroke-width="1.395" stroke="#7c8aa0" stroke-miterlimit="10" d="M 363.69 -12.67 L 24.44 -12.67 L 24.58 -22.54 L 25 -32.4 L 25.71 -42.24 L 26.7 -52.05 L 28.01 -61.83 L 29.56 -71.57 L 31.44 -81.27 L 33.56 -90.91 L 35.97 -100.46 L 38.66 -109.96 L 41.64 -119.37 L 44.87 -128.69 L 48.39 -137.94 L 52.16 -147.04 L 56.21 -156.05 L 60.52 -164.92 L 65.05 -173.68 L 69.87 -182.3 Z M 363.69 -12.67 " transform="matrix(0.999, 0, 0, -0.999, -4.068, 2.668)"/>
 </g>
 <g clip-path="url(#clip-4)">
-<path fill="none" stroke-width="3.387" stroke="#d8392f" stroke-miterlimit="10" d="M 226.89 -12.67 L 130.14 -41.33 L 164.95 -51.31 L 92.32 -98.22 L 136.35 -99.92 L 69.87 -182.3 " transform="matrix(0.999, 0, 0, -0.999, -4.068, 2.668)"/>
+<path fill="none" stroke-width="3.387" stroke="#d8392f" stroke-miterlimit="10" d="M 226.89 -12.67 L 164.72 -30.08 L 163.36 -57.09 L 105.96 -86.57 L 112.79 -121.75 L 69.87 -182.3 " transform="matrix(0.999, 0, 0, -0.999, -4.068, 2.668)"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="89.319" y="214.933"/>

@@ -25,7 +25,7 @@ Each of the four is one snow crystal. A crystal like this is a small piece of ic
 He took thousands of them, winter after winter. Which one do you like best?
 
 ::: note {for=parents}
-Ask: Why did he work in the cold? Do not say: Snow is frozen rain. A snow crystal grows from the water in the air. Bentley was a real man, and the photographs were printed in 1902. Our drawing of him is not a portrait.
+Ask: Why did he work in the cold? Do not say: Snow is frozen rain. A snow crystal grows from the water in the air. He laid each crystal on a small glass plate under a microscope, and the camera took its picture through it [@wikipediabentley2026]. Bentley was a real man, and the photographs were printed in 1902. Our drawing of him is not a portrait.
 :::
 
 ::: check chk:the-snowflake-man
