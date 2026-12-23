@@ -11,7 +11,7 @@ Many people begin like this. "First the calcium takes the carbonate, because thi
 ::: misconception mis:eqc-one-after-another (The reactions go one after the other)
 *The idea:* the strongest reaction goes first and takes what it needs, and the weaker ones follow, until the last one is done.
 
-*What is true:* the order is in our calculation and not in the bottle. If you go through the reactions one by one, the second one changes what the first one had used, and you must begin again. You can do it in circles, and with patience you may even arrive. But the water has one state in which every reaction is at rest, and the program looks for this state directly (@sec:eqc-count). We know of no study that has asked how common the idea is.
+*What is true:* the order is in our calculation and not in the bottle. If you go through the reactions one by one, the second one changes what the first one had used, and you must begin again. You can do it in circles, and with patience you may even arrive. But the water has one state in which every reaction is at rest, and the program looks for this state directly, as you will see further on in @sec:eqc-count. We know of no study that has asked how common the idea is.
 :::
 
 ::: figure fig:eqc-error-order {fig=f5-09-error-one-after-another width=1}

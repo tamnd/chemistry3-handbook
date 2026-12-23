@@ -135,7 +135,7 @@ The six numbers of the label, as millimoles of charge in each litre. Invented.
 
 (a) Compute the plus charges and the minus charges in mmol/L.
 
-(b) People who judge an analysis of water often take the difference and divide it by the sum of both. How many percent is it here? A few percent are usual (@hem1985, page 164).
+(b) People who judge an analysis of water often take the difference and divide it by the sum of both. How many percent is it here? A few percent are usual [@hem1985, page 164].
 
 (c) A friend says: "The gap is nitrate. The label forgot it." How many mg/L of $\ce{NO3-}$ would close the gap? One mole has 62.00 g.
 

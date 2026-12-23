@@ -48,7 +48,7 @@ There is a second story in the same report. For $\ce{H+ + PO4^{3-} <=> HPO4^{2-}
 ::: misconception mis:eqc-constants-exact (Constants from a table are exact)
 *The idea:* a number with three decimals in a printed table is a fact, like the number of letters in a word.
 
-*What is true:* each constant is a measurement that somebody made, with an uncertainty, at one temperature and in one water. Others copied it, sometimes with a slip. The three decimals tell you how it was written and not how sure it is. The two tables of @ex:eqc-which-constant differ by a factor of a hundred thousand. How far this moves an answer, you see in @sec:eqc-shake. We found no study on how many people hold this idea.
+*What is true:* each constant is a measurement that somebody made, with an uncertainty, at one temperature and in one water. Others copied it, sometimes with a slip. The three decimals tell you how it was written and not how sure it is. The two tables of @ex:eqc-which-constant differ by a factor of a hundred thousand. How far this moves an answer, you see further on in @sec:eqc-shake. We found no study on how many people hold this idea.
 :::
 
 ## Shake the constants {#sec:eqc-shake}
@@ -59,7 +59,7 @@ If the constants are not exact, how sure is our pH? You could follow each uncert
 A hundred answers for the well water. In each one all ten constants were moved by chance. The pH stays within a few hundredths, and the share of the calcium moves by a third of its value. Computed.
 :::
 
-The pH is $7.60$, and the hundred answers scatter by 0.015. The calcium with a partner is 7.8 percent, and they scatter by 0.7. The pH holds because the constants of carbonic acid are known to 0.01. The pairs are known less well. For four of the ten constants the report has no uncertainty, and there we took a guess of our own (@sec:eqc-numbers-from).
+The pH is $7.60$, and the hundred answers scatter by 0.015. The calcium with a partner is 7.8 percent, and they scatter by 0.7. The pH holds because the constants of carbonic acid are known to 0.01. The pairs are known less well. For four of the ten constants the report has no uncertainty, and there we took a guess of our own. The notes at the end of the chapter have the list.
 
 But be careful. This tells you what the uncertainty of the *numbers in the list* does. It tells you nothing about what is not in the list.
 
