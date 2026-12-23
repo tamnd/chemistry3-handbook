@@ -1,0 +1,75 @@
+# S15 Moles and Equations (quantities/README.md)
+#
+# The letters are those of P1 and P2, so that a reader who goes on learns no second alphabet. N_A comes from constants/. The writer
+# of a chapter adds its own.
+
+- symbol: N
+  name: number of things
+  dim: 1
+  unit: 1
+  home: S15
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: S15
+- symbol: m_1
+  name: mass of one thing
+  dim: M
+  unit: kg
+  home: S15
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: S15
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: S15
+- symbol: n
+  name: amount of substance
+  dim: N
+  unit: mol
+  home: S15
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: S15
+- symbol: w
+  name: mass fraction
+  dim: 1
+  unit: 1
+  home: S15
+- symbol: d_{A/B}
+  name: density of a gas divided by that of another gas
+  dim: 1
+  unit: 1
+  home: S15
+- symbol: c
+  name: amount concentration
+  dim: N L^-3
+  unit: mol/m^3
+  home: S15
+- symbol: c_0
+  name: amount concentration at the start
+  dim: N L^-3
+  unit: mol/m^3
+  home: S15
+- symbol: V_\mathrm{m}
+  name: molar volume
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: S15
+- symbol: T
+  name: thermodynamic temperature
+  dim: Θ
+  unit: K
+  home: S15
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: S15

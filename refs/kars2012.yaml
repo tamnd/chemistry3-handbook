@@ -1,0 +1,16 @@
+key: kars2012
+type: article
+authors: [Mohammed Kars, Thierry Roisnel, Vincent Dorcet, Allaoua Rebbah, L. Carlos Otero-Diáz]
+title: "Redetermination of Hg2I2"
+journal: Acta Crystallographica Section E
+number: 2
+volume: 68
+year: 2012
+pages: i11
+doi: 10.1107/S1600536811056339
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3274835/
+accessed: 2026-12-23
+open: true
+note: "The bond of the two mercury atoms is 2.507 angstrom in the fluoride, 2.526 in the chloride, 2.49 in the bromide and 2.5903 in the iodide. The three first values are quoted there from older work."
+uses:
+  I1/13: "Lengths of the ion of two mercury atoms in its salts with four halogens."
