@@ -18,22 +18,22 @@ readout:
     label: {en: "New acid minus old acid", vi: "Acid mới trừ acid cũ"}
     digits: 2
   - key: x
-    label: {en: "Protons that go over", vi: "Phần proton đi qua"}
+    label: {en: "Protons that go over", vi: "Phần proton chuyển sang"}
     unit: "%"
     digits: 1
 say:
   same:
     en: "The base is the partner of the same acid. Half of the protons go over, and nothing new is formed."
-    vi: "Base này là base liên hợp của chính acid đó. Một nửa số proton đi qua, và không có chất mới nào tạo thành."
+    vi: "Base này là base liên hợp của chính acid đó. Một nửa số proton chuyển sang, và không có chất mới nào tạo thành."
   all:
     en: "The new acid stands four units higher, or more. The proton goes over almost completely."
-    vi: "Số của acid mới cao hơn từ bốn đơn vị trở lên. Proton đi qua gần như hoàn toàn."
+    vi: "Số của acid mới cao hơn từ bốn đơn vị trở lên. Proton chuyển sang gần như hoàn toàn."
   most:
     en: "The transfer ends at the higher number, so more than half of the protons go over. Some of the old acid is left."
-    vi: "Phản ứng đi về phía số cao hơn, nên hơn một nửa số proton đi qua. Vẫn còn lại một phần acid cũ."
+    vi: "Phản ứng đi về phía số cao hơn, nên hơn một nửa số proton chuyển sang. Vẫn còn lại một phần acid cũ."
   few:
     en: "The new acid has the lower number. Less than half of the protons go over."
-    vi: "Acid mới có số thấp hơn. Chưa đến một nửa số proton đi qua."
+    vi: "Acid mới có số thấp hơn. Chưa đến một nửa số proton chuyển sang."
   none:
     en: "The new acid stands four units lower, or more. Almost every proton stays where it is."
     vi: "Số của acid mới thấp hơn từ bốn đơn vị trở lên. Hầu như mọi proton đều ở lại chỗ cũ."

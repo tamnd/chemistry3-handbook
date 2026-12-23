@@ -16,7 +16,7 @@ Trước khi bắt đầu, hãy viết ra điều bạn đoán. Khối lượng 
 
 ::: lab lab:osm-carrot (Bên trong củ cà rốt đặc đến đâu) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="carrot-in-water 50 g, sugar 50 g, water 500 mL, pocket-scale 1 piece, thermometer 1 piece, measuring-jug 1 piece, cloth 1 piece, safety-glasses 2 pieces"}
 
-Năm phần cà rốt ngâm trong nước bốn giờ, cốc sau có nhiều đường hơn cốc trước. Bạn cân các thanh trước và sau khi ngâm. Công việc mất nửa giờ, hai lần.
+Năm phần cà rốt ngâm nước nằm yên bốn giờ, cốc sau có nhiều đường hơn cốc trước. Bạn cân các thanh trước và sau khi ngâm. Công việc mất nửa giờ, hai lần.
 
 ::: safety
 
@@ -42,7 +42,7 @@ Năm cốc 100 mL và năm phần 10 g. Mọi thanh được cắt từ cùng m�
 
 1. Đánh dấu năm cốc "0", "50", "100", "150" và "200". Các con số là số gam đường cho một lít.
 2. Cho 0, 5, 10, 15 và 20 g đường vào các cốc. Thêm nước cho mỗi cốc đến 100 mL trong ca đong, và khuấy cho đến khi đường tan hết.
-3. Người lớn cắt một củ cà rốt sống, tươi, thành những thanh dày khoảng 5 mm. Chia thành năm phần, mỗi phần khoảng 10 g. Thấm khô bằng khăn, cân từng phần và ghi khối lượng đến 0,1 g.
+3. Người lớn cắt một củ sống, tươi, thành những thanh dày khoảng 5 mm. Chia thành năm phần, mỗi phần khoảng 10 g. Thấm khô bằng khăn, cân từng phần và ghi khối lượng đến 0,1 g.
 
 **Đo.**
 
