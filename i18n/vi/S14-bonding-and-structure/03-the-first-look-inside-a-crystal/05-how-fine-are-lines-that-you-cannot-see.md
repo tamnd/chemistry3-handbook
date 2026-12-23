@@ -30,7 +30,7 @@ Hãy đọc hết khung này trước bước đầu tiên. Ở đây không dù
 - **Chiếc đĩa để làm sau, cùng một người lớn, và chỉ dùng khi còn nguyên.** Không ai cắt, uốn, bẻ hay bóc nó, vì các mảnh của nó có cạnh sắc như dao. Không dùng đĩa đã nứt.
 - **Lối đi trống.** Bạn làm việc trong phòng tối mờ. Hãy cất những thứ nằm trên sàn trước khi tắt đèn.
 - **Sau khi xong:** lấy pin ra khỏi đế. Ghi lên phong bì đựng tấm phim: *Không bao giờ nhìn Mặt Trời, không bao giờ nhìn tia laser.* Giữ mọi thứ ở nơi trẻ nhỏ không với tới được. Không đổ gì xuống bồn rửa.
-- **Nếu có chuyện không hay:** ép một miếng vải sạch lên vết đứt. Nếu sau vài phút mắt vẫn còn thấy các đốm, phải để bác sĩ khám mắt. Ghi số cấp cứu của nước bạn vào đây trước khi bắt đầu: ______
+- **Nếu có chuyện không hay:** ép một miếng vải sạch lên vết đứt. Nếu sau vài phút mắt vẫn còn thấy các đốm, phải để bác sĩ khám mắt. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số cấp cứu của nước bạn vào đây trước khi bắt đầu: ______
 
 :::
 
