@@ -36,7 +36,7 @@ In the nineteenth century people built this into an instrument of brass and glas
 A colorimeter after Duboscq, drawn as a cut. You turn the knob until the two halves of the circle are equal. The two scales give the depths, and @eq:bee-two-depths does the rest.
 :::
 
-A museum at the University of Queensland has one from a biochemist's laboratory. The liquid in it could be up to 50 mm thick, and the scale is read to 0.1 mm [@uqduboscq]. So the ruler was good to 0.2 percent. The eye was not. This is a pattern that you know from Chapter 1: the reading has more digits than the measurement.
+A museum at the University of Queensland has a later one, made in the United States, with a lamp under the tubes. The liquid in it could be up to 50 mm thick, and the scale is read to 0.1 mm [@uqduboscq]. So the ruler was good to 0.2 percent. The eye was not. This is a pattern that you know from Chapter 1: the reading has more digits than the measurement.
 
 In @fig:bee-match you are the hand on the knob.
 

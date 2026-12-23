@@ -9,7 +9,7 @@ Pierre Bouguer found in 1729 that light which goes through a clear body gets wea
 :::
 
 ::: note {for=history}
-Jules Duboscq was a maker of optical instruments in Paris. His colorimeter, with two cups and two rods of glass, was so handy that people sold and used the type for generations. The museum in Queensland has one that belonged to a biochemist [@uqduboscq]. The light came from the window or from a lamp, and the detector was a person.
+Jules Duboscq was a maker of optical instruments in Paris. His colorimeter, with two cups and two rods of glass, was so handy that people sold and used the type for generations. The one in the museum in Queensland was made by Hellige in the United States, and a lamp under the tubes gave the light [@uqduboscq]. The detector was a person.
 :::
 
 ## Where it is used today

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-10-check-choose-a-light from figs/A1/a1-10-check-choose-a-light.py, function choose; fig:bee-check-light -->
-<metadata id="m3-figure">{"name": "a1-10-check-choose-a-light", "source": "figs/A1/a1-10-check-choose-a-light.py", "function": "choose", "labels": ["fig:bee-check-light"], "sha256": "36e71dd17caf42174168d38e7806b284f3ba2f30e13800f568b272a4f7856b81", "kind": "graph", "alt": "Absorbance for 1 mg/L against wavelength from 420 to 680 nm. P has its top of 0.10 at 520 nm and a shoulder of 0.035 at 600 nm. Q has its top of 0.085 at 510 nm and is zero beyond 580 nm."}</metadata>
+<metadata id="m3-figure">{"name": "a1-10-check-choose-a-light", "source": "figs/A1/a1-10-check-choose-a-light.py", "function": "choose", "labels": ["fig:bee-check-light"], "sha256": "d02d191dbe51ff374885fe4b93f7587f8155112c3fb7d381bce18ba795ffec92", "kind": "graph", "alt": "Absorbance for 1 mg/L against wavelength from 420 to 680 nm. P has its top of 0.10 at 520 nm and a second, lower top of 0.035 at 600 nm. Q has its top of 0.085 at 510 nm and is zero beyond 580 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

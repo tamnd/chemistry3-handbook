@@ -113,11 +113,11 @@ For @exr:bee-two-dyes. Each reading by itself allows all mixtures on a line. The
 :::
 
 ::: answer exr:bee-beside-the-brown
-1. 2500, 26, 11, 26 and 1200 percent. 2. 664 nm; 11 percent too much. 3. About 4 percent too much. That the brown takes the same light at 740 and 664 nm, which is not quite true.
+1. 2500, 26, 11, 26 and 1250 percent. 2. 664 nm; 11 percent too much. 3. About 4 percent too much. That the brown takes the same light at 740 and 664 nm, which is not quite true.
 :::
 
 ::: solution exr:bee-beside-the-brown
-1. $0.30/0.012 = 25$ times the dye at 450 nm, then 0.26, 0.108, 0.26, and 12 times at 740 nm.
+1. $0.30/0.012 = 25$ times the dye at 450 nm, then 0.26, 0.108, 0.26, and 12.5 times at 740 nm.
 2. At 664 nm the dye is strongest beside the brown. The bottle reads 0.82, and you take it for 0.74: 11 percent too much.
 3. Now $0.820 - 0.054 = 0.766$. For the dye by itself the same difference is $0.740 - 0.004 = 0.736$. So you are 4 percent too high. A brown water takes less and less light towards the red, so its value at 740 nm is a little too small for 664 nm. With a third reading, for example at 800 nm, you could guess the slope of the brown and subtract that, too.
 :::

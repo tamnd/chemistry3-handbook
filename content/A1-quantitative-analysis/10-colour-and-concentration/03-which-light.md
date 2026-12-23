@@ -99,5 +99,5 @@ Height is not a sign of a substance, because height is how much there is. Shape 
 :::
 
 ::: figure fig:bee-check-light {fig=a1-10-check-choose-a-light width=1}
-For the check. P has its top at 520 nm and a low shoulder at 600 nm. Q has its top at 510 nm and takes nothing beyond 580 nm.
+For the check. P has its top at 520 nm and a second, lower one at 600 nm. Q has its top at 510 nm and takes nothing beyond 580 nm.
 :::

@@ -70,7 +70,7 @@ The coefficient $\varepsilon$ can be huge. This volume will use one yellow dye a
 
 $$ a = \frac{530}{10{,}000 \text{ mg/L} \cdot 1 \text{ cm}} = 0.053 \text{ L/(mg cm)} . $$ {#eq:bee-slope-of-yellow}
 
-So one milligram in a litre has an absorbance of 0.053 in a cell of 1 cm. That is a crystal no larger than one of sugar, in a full litre of water. The light loses 11 parts in 100, and you would see a pale yellow. With the molar mass of 534.37 g/mol, the molar coefficient is $\varepsilon = 0.053 \cdot 534.37 \cdot 1000 = 28{,}300$ L/(mol cm).
+So one milligram in a litre has an absorbance of 0.053 in a cell of 1 cm. That is as much as a few grains of sugar, in a full litre of water. The light loses 11 parts in 100, and you would see a pale yellow. With the molar mass of 534.37 g/mol, the molar coefficient is $\varepsilon = 0.053 \cdot 534.37 \cdot 1000 = 28{,}300$ L/(mol cm).
 
 ::: example ex:bee-from-epsilon (How much yellow is in the bottle?)
 A yellow lemonade is thinned with water, 5.00 mL to 50.0 mL. In a cell of 1.00 cm it has an absorbance of 0.371 at 426 nm. (The number is invented, and we suppose that the yellow comes from tartrazine.) How much of the dye is in a litre of the lemonade?
@@ -80,7 +80,7 @@ In the thinned one $c = A/(a l) = 0.371/(0.053 \cdot 1.00) = 7.0$ mg/L. The lemo
 Does this make sense? In a cell of 1 cm the lemonade itself would have $A = 3.7$, and one photon in 5000 would come through. This is why it was thinned.
 :::
 
-A number from a table is good for a first look, as here. The purity rule itself gives the 530 for a dye that may have 15 parts in 100 of other things in it, salts and water. For a result that somebody will rely on, you measure your own slope with your own instrument. That is the subject of Chapter 11.
+A number from a table is good for a first look, as here. But the table does not know your instrument. For a result that somebody will rely on, you measure your own slope, with your own instrument and your own dye. That is the subject of Chapter 11.
 
 ## Two dyes in one glass {#sec:bee-two-dyes}
 

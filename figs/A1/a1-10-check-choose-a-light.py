@@ -13,7 +13,7 @@ assert abs(NM[P.argmax()] - 520) < 1 and NM[Q.argmax()] == 510 and Q[NM > 580].m
 
 
 @figure("a1-10-check-choose-a-light", size=(FULL, 2.7), aspect="auto", kind="graph",
-        alt="Absorbance for 1 mg/L against wavelength from 420 to 680 nm. P has its top of 0.10 at 520 nm and a shoulder of 0.035 at 600 nm. Q has its top of 0.085 at 510 nm and is zero "
+        alt="Absorbance for 1 mg/L against wavelength from 420 to 680 nm. P has its top of 0.10 at 520 nm and a second, lower top of 0.035 at 600 nm. Q has its top of 0.085 at 510 nm and is zero "
             "beyond 580 nm.")
 def choose(c):
     page(c, FULL, 2.7)

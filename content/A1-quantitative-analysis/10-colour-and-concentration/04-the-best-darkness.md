@@ -31,7 +31,7 @@ Between the two there must be a best place. You can find it without any theory. 
 Join the points, and you have a valley (@fig:bee-valley). Its floor is broad and flat. From $A = 0.2$ to $A = 0.8$ the price is below 1.8 percent, and from 0.1 to 1 below 2.8 percent. Outside, the walls are steep. Therefore the old rule: *keep the absorbance between 0.1 and 1.*
 
 ::: figure fig:bee-valley {fig=a1-10-best-darkness width=1}
-The relative error of the concentration, for a light that is wrong by 0.5 percent of the full light. The lowest point is at $A = 0.434$. Below it the same for the good instrument of Chapter 11, whose jitter is 0.28 percent. The valley lies deeper and has its floor at the same place. Computed.
+The relative error of the concentration, for a light that is wrong by 0.5 percent of the full light. The lowest point is at $A = 0.434$. Below it the same for a better instrument, with 0.28 percent. The valley lies deeper and has its floor at the same place. Computed.
 :::
 
 The formula behind the curve is short. If the light has the error $\Delta T$, then for small errors
@@ -46,9 +46,9 @@ You will read "the best absorbance is 0.434" in many books. Now you can see what
 
 In a good instrument, the noise in the light itself is larger. Light comes in single photons, and a counter that expects $N$ photons gets $N \pm \sqrt{N}$ of them. In the dark there are few photons, but also little noise. The valley moves to the right. Harvey gives 0.96 for its floor, with little change from 0.5 to 2 [@harveyac21spec].
 
-There is a third error, and it is often the largest. You take the cell out and put it back. It stands a little askew, or there is a finger on it. This costs about the same part of the absorbance at each darkness, and no valley helps against it.
+There is a third error, and it is often the largest. You take the cell out and put it back. It stands a little askew, or there is a finger on it. This changes the light by the same *part* at each darkness, and so it makes the absorbance wrong by the same amount. It hurts the pale samples most, and a darker sample hides it [@harveyac21spec].
 
-So the number 0.434 is not a law of nature. It is an answer to the question "which error does my instrument have?". The rule "between 0.1 and 1" is good for all three.
+So the number 0.434 is not a law of nature. It is an answer to the question "which error does my instrument have?". The rule "between 0.1 and 1" keeps you out of trouble with all three. If your instrument has the second or the third error, the upper half of this range is the better one.
 
 ## Two ways out {#sec:bee-way-out}
 

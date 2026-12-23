@@ -14,9 +14,9 @@ Write your prediction down first. For the tea with half the strength I expect th
 Two equal glasses on white paper near a window. Each has a sleeve of dark paper, so that light comes in only from above. It goes down through the tea and up again, in both glasses, and this doubles both ways. A drawing.
 :::
 
-::: lab lab:bee-two-depths (Two depths, one colour) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="tea-bag 2 pieces, warm-water 400 mL, water, food-colour 1 mL, paper 4 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:bee-two-depths (Two depths, one colour) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="tea-bag 3 pieces, warm-water 500 mL, water, food-colour 1 mL, paper 4 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
-You need two equal clear glasses with straight sides and a flat bottom, at least 10 cm high and about 6 cm wide. You also need two bags of black tea, tap water, a large jug, four small jugs or jars, a spoon, a ruler with millimetres, white paper, dark paper, a pocket scale, and a pencil. The last section needs a food colour too. Take glasses that need not go back to the kitchen. The lab takes about an hour and a half, and an adult is there the whole time.
+You need two equal clear glasses with straight sides and a flat bottom, at least 10 cm high and about 6 cm wide. You also need three bags of black tea, tap water, a large jug with marks for the volume, and five light plastic jugs or jars for 300 mL each. On the table lie a spoon, a ruler with millimetres, white paper, dark paper, a pocket scale, and a pencil. The last section needs a food colour too. Take glasses that need not go back to the kitchen. The lab takes about an hour and a half, and an adult is there the whole time.
 
 ::: safety
 
@@ -37,14 +37,14 @@ Read this first. The danger is a cup that looks like something to drink.
 
 **Part one: the teas.**
 
-1. The adult pours 400 g of warm water into the large jug. Put in the two bags, wait ten minutes, stir, and take the bags out. Wait until the tea is as cold as the room.
+1. The adult pours 500 mL of warm water into the large jug. Put in the three bags, wait ten minutes, stir, and take the bags out. Wait until the tea is as cold as the room.
 2. Look through the tea from the side. If it is cloudy, let it stand for half an hour and pour off the clear part.
 3. Mix the four teas of the table on the scale: first the strong tea, then cold tap water. Write the *share* on each jug, and stir.
 
 | Share of strong tea | 0.80 | 0.60 | 0.40 | 0.25 |
 | --- | --- | --- | --- | --- |
-| Strong tea (g) | 80.0 | 60.0 | 60.0 | 60.0 |
-| Water (g) | 20.0 | 40.0 | 90.0 | 180.0 |
+| Strong tea (g) | 80.0 | 90.0 | 80.0 | 70.0 |
+| Water (g) | 20.0 | 60.0 | 120.0 | 210.0 |
 
 **Part two: the matches.**
 
@@ -64,7 +64,7 @@ Read this first. The danger is a cup that looks like something to drink.
 
 **Part three: an unknown.**
 
-10. The adult mixes a fifth tea while you are out of the room, writes the two masses on a piece of paper and folds it. You do five matches, compute the share, and give it with its uncertainty. Then you unfold the paper.
+10. The adult mixes a fifth tea from 60 g of the strong one while you are out of the room, writes the two masses on a piece of paper and folds it. You do five matches, compute the share, and give it with its uncertainty. Then you unfold the paper.
 
 11. The adult pours everything into the sink, and you clear the table as the safety box says.
 
@@ -90,6 +90,6 @@ Room for your four points. The line is the law, and the two dashed lines are 10 
 
 ## Change one thing {#sec:bee-lab-change}
 
-Do it again with *food colour* in place of tea. Stir a few drops of blue, not more than 1 mL, into 400 g of cold water, and make the same four shares. A blue dye takes other light than tea, and it has another $\varepsilon$ and another molecule. What do you expect for the four depths? Write them down before you pour. The same safety box holds.
+Do it again with *food colour* in place of tea. Stir one drop of blue into 500 mL of cold water, and look at it from above in a glass, 20 mm high. Add a second drop only if the colour is pale. Then make the same four shares. A blue dye takes other light than tea, and it has another $\varepsilon$ and another molecule. What do you expect for the four depths? Write them down before you pour. The same safety box holds.
 
 If you still have time, weigh the two teas in their glasses after a match and use no ruler. In two equal glasses with straight sides the masses should have the same ratio as the depths. Which of the two gives the smaller scatter? The scale reads to 0.1 g and the ruler to 1 mm. But was it the ruler that made your scatter?

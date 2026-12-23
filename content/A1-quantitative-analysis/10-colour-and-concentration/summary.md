@@ -23,7 +23,7 @@ From two lights to a concentration. At each gate stands a question. If you canno
 | --- | --- | --- |
 | all readings too high by the same amount | a forgotten blank, a finger on the cell | the same cell with everything except the dye |
 | a pale sample that jumps from reading to reading | too little absorbance | a longer cell, a stronger solution |
-| a dark sample, and thinning it changes the result | too much absorbance, stray light | thin it until two dilutions agree |
+| a dark sample, and thinning it changes the result | too much absorbance, stray light, or a dye with two forms | a short cell; thin it with a buffer until two dilutions agree |
 | no reading above 2, whatever you put in | stray light, 1 percent of it | a darker instrument, or stay below 0.5 |
 | a line that bends softly | a wide slit on a flank | a narrow slit, the top of the band |
 | twice the way and twice the dye do not agree | the dye has two forms | a buffer, or the crossing point |
