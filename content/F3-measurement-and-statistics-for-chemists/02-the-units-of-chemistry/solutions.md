@@ -106,7 +106,7 @@ About $4\times10^{15}$. The glass has about 18,000 times as many sodium ions fro
 
 ::: solution exr:usi-spoon-in-the-pool
 The spoon has $\qty{5}{g}/\qty{58.44}{g/mol} = \qty{0.086}{mol}$ of sodium, or $5.2\times10^{22}$ ions. The pool has $50\times25\times2 = 2500$ m³, or $2.5\times10^{6}$ L. The glass is $0.2/(2.5\times10^{6}) = 8\times10^{-8}$ of it. So
-$$ 5.2\times10^{22}\times8\times10^{-8} = 4\times10^{15}. $$
+$$ \qty{5.2e22}{}\times8\times10^{-8} = 4\times10^{15}. $$
 Four million billion ions from one spoon, at the other end of the pool! By mass the salt is only 2 parts in a billion. The tap water has $\qty{14}{mg/L}\times\qty{0.2}{L} = \qty{2.8}{mg}$ of sodium in the glass, and that is $7\times10^{19}$ ions, 18,000 times as many. So the question "are there ions from the spoon in my glass" has the answer yes, and the question "can anybody find them" has the answer no.
 :::
 
@@ -150,7 +150,7 @@ A sentence for both letters: "The water has 43 mg of nitrate in a litre; this is
 
 ::: solution exr:usi-three-nitrogens
 Each ion has one nitrogen atom, so multiply by 14.007 over the molar mass:
-$$ 0.5\times\frac{14.007}{18.04} + 0.1\times\frac{14.007}{46.01} + 10\times\frac{14.007}{62.00} = 0.39 + 0.03 + 2.26 = 2.68. $$
+$$ \qty{0.5}{}\times\frac{\qty{14.007}{}}{\qty{18.04}{}} + \qty{0.1}{}\times\frac{\qty{14.007}{}}{\qty{46.01}{}} + 10\times\frac{\qty{14.007}{}}{\qty{62.00}{}} = \qty{0.39}{} + \qty{0.03}{} + \qty{2.26}{} = \qty{2.68}{}. $$
 The ammonium is only 5 percent of the mass of the three ions, but it has 14 percent of the nitrogen. The sum of 10.6 mg/L adds hydrogen and oxygen to it that have nothing to do with the question, and it changes as soon as the bacteria work: 0.5 mg/L of ammonium become $0.5\times62.00/18.04 = 1.7$ mg/L of nitrate. The mass of the ions has more than tripled, by oxygen. The nitrogen stays at 2.68 mg/L, as long as none of it leaves the water.
 :::
 
@@ -184,7 +184,7 @@ For $w = 0.10$: $b = 0.10/(0.90\times\qty{0.05844}{kg/mol}) = \qty{1.90}{mol/kg}
 
 ::: solution exr:usi-volt-exponent
 On top stand C/mol times V, and that is J/mol. Below stand J/(mol K) times K, and that is J/mol as well. Nothing is left. The size:
-$$ \frac{\qty{96485}{C/mol}\times\qty{0.100}{V}}{\qty{8.314}{J/(mol K)}\times\qty{298.15}{K}} = 3.89 \qquad\text{and}\qquad e^{3.89} = 49. $$
+$$ \frac{\qty{96485}{C/mol}\times\qty{0.100}{V}}{\qty{8.314}{J/(mol K)}\times\qty{298.15}{K}} = \qty{3.89}{} \qquad\text{and}\qquad e^{\qty{3.89}{}} = 49. $$
 With 100 the units are $\unit{mV.C/J}$, so a factor of 1000 is still in the line, as with the kilojoules in @sec:usi-exponent. $e^{3892}$ has 1691 digits before the point. Here the calculator protests, and you are lucky. With kilojoules, as in the text, the exponent came out too *small*, and the calculator showed a friendly 0.98.
 :::
 
@@ -194,7 +194,7 @@ With 100 the units are $\unit{mV.C/J}$, so a factor of 1000 is still in the line
 
 ::: solution exr:usi-as-carbonate
 Go through the charge, because the laboratory did:
-$$ \frac{\qty{93}{mg/L}}{\qty{100.09}{mg/mmol}}\times2\ \frac{\text{meq}}{\text{mmol}} = 1.86\ \text{meq/L}. $$
+$$ \frac{\qty{93}{mg/L}}{\qty{100.09}{mg/mmol}}\times2\ \frac{\text{meq}}{\text{mmol}} = \qty{1.86}{}\ \text{meq/L}. $$
 Hydrogencarbonate has one charge, so this is 1.86 mmol/L, and times 61.02 mg/mmol it is 113 mg/L.
 
 There is almost no calcium carbonate in this water. The word "as" means "if it were". A reader in a hurry sees "$\ce{CaCO3}$, 93 mg/L" and believes that the river carries dissolved chalk. It is the same habit as in "nitrate as nitrogen": the mass of a thing that nobody has weighed. It is allowed, and it must be written in full each time.
@@ -214,7 +214,7 @@ $$ \frac{\unit{mol/(L.s)}}{(\unit{mol/L})^{n}} = \left(\frac{\unit{L}}{\unit{mol
 For $n=0$ this is mol/(L s), for $n=1$ it is 1/s, and for $n=2$ it is L/(mol s). A 0.3 in 1/s and a 0.2 in L/(mol s) are two sorts of quantity. By the second rule of @mod:usi-dimensions they cannot be compared, as little as a length and an area. You can compare the two *rates* at a given concentration.
 
 People who draw $\ln k$ have divided $k$ by its unit first, by 1/s for example. The honest label of the axis is $\ln(k/\mathrm{s^{-1}})$. Now change to minutes. In a minute 60 times as much happens, so each number of $k$ becomes 60 times as large, and
-$$ \ln(60\,k) = \ln k + \ln 60 = \ln k + 4.09. $$
+$$ \ln(60\,k) = \ln k + \ln 60 = \ln k + \qty{4.09}{}. $$
 Each point of the plot moves up by the same 4.09. The slope, and with it the activation energy, does not notice. The height of the line does, and so a factor in front of the exponential function is worth nothing without its unit.
 :::
 

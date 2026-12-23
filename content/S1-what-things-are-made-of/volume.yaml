@@ -5,7 +5,7 @@ description: >-
 slug: what-things-are-made-of
 level: elementary
 grades: [1, 2]
-budget: 200
+budget: 297
 status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
 prerequisites: []
 math3: []
