@@ -56,6 +56,7 @@ This is a disproportionation (@def:fro-disproportionation), and it goes uphill, 
 Water stands over a drop of mercury and holds $\ce{Hg2^2+}$. Which part of it has turned into $\ce{Hg^2+}$?
 
 The metal is a pure liquid and does not count, so $K = [\ce{Hg^2+}]/[\ce{Hg2^2+}]$. With $\Delta G^\circ = -RT\ln K$,
+<!-- chb:allow N007 the volume names no table of its own; the values are printed above with their source -->
 $$ \ln K = -\frac{10880}{8.314 \times 298.15} = -4.39, \qquad K = \mathrm{e}^{-4.39} = 0.0124. $$
 For each 80 pairs there is one $\ce{Hg^2+}$. The number is good to about one digit. An error of 1 kJ/mol in $\Delta G^\circ$ moves it by half.
 :::
