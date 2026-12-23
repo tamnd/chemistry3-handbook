@@ -29,10 +29,10 @@ readout:
 say:
   l:
     en: "This line is L-alanine. Change one thing, and it is D-alanine. Which second change brings L back?"
-    vi: "Dòng này là L-alanine. Thay đổi một thứ thì nó thành D-alanine. Thay đổi thứ hai nào đưa nó về lại L?"
+    vi: "Dòng này là L-alanine. Thay đổi một thứ thì dòng thành D-alanine. Thay đổi thứ hai nào đưa dòng trở lại L?"
   d:
     en: "This line is D-alanine, the mirror image. Change the sign or exchange the last two, but not both."
-    vi: "Dòng này là D-alanine, ảnh gương. Hãy đổi dấu hoặc đổi chỗ hai nhóm cuối, nhưng không làm cả hai."
+    vi: "Dòng này là D-alanine, ảnh trong gương. Hãy đổi dấu hoặc đổi chỗ hai nhóm cuối, nhưng không làm cả hai."
 # The four lines of L-alanine in the text, by hand. C[C@@H](C(=O)O)N has the order itself, no exchange. C[C@H](N)C(=O)O: one exchange.
 # N[C@@H](C)C(=O)O: NH2, H, CH3, COOH, two exchanges. OC(=O)[C@H](C)N: COOH, H, CH3, NH2, one exchange.
 checks:

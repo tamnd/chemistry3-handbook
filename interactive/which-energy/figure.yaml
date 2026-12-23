@@ -1,0 +1,36 @@
+# P3, chapter 6. Two choices for the walls of a vessel give four cases. The still picture is figs/P3/p3-06-which-energy.py.
+inputs:
+  - key: heat
+    label: {en: "Heat: 0 cannot pass, 1 passes from a bath", vi: "Nhiệt: 0 không qua được, 1 qua lại với bể"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: wall
+    label: {en: "The lid: 0 is screwed down, 1 moves", vi: "Nắp: 0 bắt vít chặt, 1 di chuyển được"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+say:
+  uv:
+    en: "Nothing passes. The energy and the volume stay as they are. The entropy of the system can only rise."
+    vi: "Không gì đi qua. Năng lượng và thể tích giữ nguyên. Entropy của hệ chỉ có thể tăng."
+  hp:
+    en: "No heat passes and the pressure is held. The enthalpy stays as it is. The entropy of the system can only rise."
+    vi: "Nhiệt không qua được và áp suất được giữ. Enthalpy giữ nguyên. Entropy của hệ chỉ có thể tăng."
+  tv:
+    en: "A bath holds the temperature and steel holds the volume. The Helmholtz energy A can only fall."
+    vi: "Bể giữ nhiệt độ và thép giữ thể tích. Năng lượng Helmholtz A chỉ có thể giảm."
+  tp:
+    en: "A bath holds the temperature and the air holds the pressure. The Gibbs energy G can only fall. This is an open cup in a room."
+    vi: "Bể giữ nhiệt độ và không khí giữ áp suất. Năng lượng Gibbs G chỉ có thể giảm. Đó là một cốc hở trong phòng."
+checks:
+  - in: {heat: 0, wall: 0}
+    out: {say: uv}
+  - in: {heat: 0, wall: 1}
+    out: {say: hp}
+  - in: {heat: 1, wall: 0}
+    out: {say: tv}
+  - in: {heat: 1, wall: 1}
+    out: {say: tp}
