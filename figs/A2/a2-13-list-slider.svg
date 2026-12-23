@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a2-13-list-slider from figs/A2/a2-13-list-slider.py, function list_slider; fig:wrg-list-slider -->
-<metadata id="m3-figure">{"name": "a2-13-list-slider", "source": "figs/A2/a2-13-list-slider.py", "function": "list_slider", "labels": ["fig:wrg-list-slider"], "sha256": "6c20d3d9e3ad75c7536bd3969912c590b0cb8e7101da02173a2324186a9f284f", "kind": "graph", "alt": "Three straight lines from the corner. Across stands the trust that the right one is on the list, from 0 to 100 percent, up the chance for suspect A. The lines end at 99, 90 and 60 percent. At a trust of 80 percent they have reached 79, 72 and 48. A dashed line stands at 95 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a2-13-list-slider", "source": "figs/A2/a2-13-list-slider.py", "function": "list_slider", "labels": ["fig:wrg-list-slider"], "sha256": "30afcf9ac0dae8adccebe00d3fdfa5eba3338fabe75cca2f667c7c38e7f121cf", "kind": "graph", "alt": "Three straight lines from the corner. Across stands the trust that the right one is on the list, from 0 to 100 percent, up the chance for suspect A. The lines end at 99, 90 and 60 percent. At a trust of 80 percent they have reached 79, 72 and 48. A dashed line stands at 95 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -301,8 +301,8 @@
 <use xlink:href="#glyph-1-13" x="351.628" y="41.577"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-0-6" x="221.41" y="56.246"/>
-<use xlink:href="#glyph-0-1" x="225.57" y="56.246"/>
+<use xlink:href="#glyph-0-6" x="244.166" y="69.764"/>
+<use xlink:href="#glyph-0-1" x="248.326" y="69.764"/>
 </g>
 <g fill="#57534e">
 <use xlink:href="#glyph-1-17" x="290.318" y="77.266"/>

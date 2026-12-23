@@ -14,8 +14,8 @@ def crystal_room(c):
     for x0, x1 in ((0.9, 4.8), (5.0, 8.9)):
         c.rounded_rect(x0, 1.9, x1, 6.1, 0.08, color=GREY, width=1.0, fill=PAPER)
     c.rounded_rect(4.68, 3.0, 5.12, 3.5, 0.04, color="ink", width=1.0, fill=tint(MASS, 0.5))
-    c.segment((4.9, 2.3), (4.9, 2.98), color="ink", width=0.7)
-    c.text((4.9, 2.1), STRUT + "lock")
+    c.segment((4.9, 1.75), (4.9, 2.98), color="ink", width=0.7)
+    c.text((4.9, 1.55), STRUT + "lock")
     y = 4.55
     c.polygon([(1.2, y - 0.35), (2.7, y - 0.35), (2.7, y - 0.13), (3.05, y - 0.13), (3.05, y + 0.13), (2.7, y + 0.13), (2.7, y + 0.35), (1.2, y + 0.35)], color="ink", width=1.0, fill=STEEL)
     c.text((1.95, y + 0.65), STRUT + "X-ray tube")
@@ -23,15 +23,16 @@ def crystal_room(c):
     c.segment((4.35, 2.6), (4.35, y - 0.08), color="ink", width=1.3)
     c.polygon([(4.05, 2.35), (4.62, 2.35), (4.5, 2.75), (4.2, 2.75)], color="ink", width=0.9, fill=STEEL)
     c.polygon([(4.28, y - 0.12), (4.42, y - 0.12), (4.42, y + 0.14), (4.28, y + 0.14)], color="ink", width=0.8, fill=tint(CARBON, 0.4))
-    c.text((3.95, 5.55), STRUT + "crystal on a needle")
-    c.segment((4.1, 5.33), (4.32, y + 0.22), color="ink", width=0.6)
+    c.text((3.4, 5.75), STRUT + "crystal on a needle")
+    c.segment((4.05, 5.52), (4.32, y + 0.22), color="ink", width=0.6)
     c.circle((5.92, y), 0.1, color="ink", fill="ink", width=0.8)
-    c.text((5.85, 3.95), STRUT + "beam stop")
+    c.segment((5.95, y - 0.12), (6.0, 3.85), color="ink", width=0.6)
+    c.text((6.0, 3.6), STRUT + "beam stop")
     c.polygon([(7.35, 3.3), (7.85, 3.3), (7.85, 5.6), (7.35, 5.6)], color="ink", width=1.0, fill=tint(GREY, 0.4))
     c.text((7.6, 2.95), STRUT + "detector")
     for up in (0.75, 0.4, -0.45, -0.8):
         c.segment((4.45, y), (7.32, y + up), color=INFRARED, width=0.7, dash="dotted")
-    c.text((4.9, 1.1), STRUT + "cabinet with doors of glass")
+    c.text((4.9, 0.8), STRUT + "cabinet with doors of glass")
     for x, on in ((1.6, True), (2.3, False)):
         c.circle((x, 6.68), 0.2, color="ink", width=0.9, fill=INFRARED if on else "white")
     c.text((2.7, 6.75), STRUT + "lamps: X-rays, shutter", pos="right", gap=0)

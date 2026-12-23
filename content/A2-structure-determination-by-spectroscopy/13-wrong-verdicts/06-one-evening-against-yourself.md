@@ -10,7 +10,7 @@ Does a verdict of your own live through one evening of attacks? You need an old 
 
 Write your prediction first. "I think that my verdict will survive ______ of the five tests, and that test number ______ will hurt the most."
 
-::: lab lab:wrg-break (Break your own verdict) {kind=home kit=none materials="paper 2 sheets"}
+::: lab lab:wrg-break (Break your own verdict) {kind=home kit=kitchen adult=true materials="paper 2 pieces"}
 
 You need your old solution, two sheets of paper and a pencil. The lab takes about 40 minutes on one day and 15 minutes on another, with a second person. No substance is needed.
 

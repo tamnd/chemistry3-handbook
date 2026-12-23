@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure a2-13-affair-timeline from figs/A2/a2-13-affair-timeline.py, function affair_timeline; fig:wrg-timeline -->
-<metadata id="m3-figure">{"name": "a2-13-affair-timeline", "source": "figs/A2/a2-13-affair-timeline.py", "function": "affair_timeline", "labels": ["fig:wrg-timeline"], "sha256": "905eb701c60119cabe048afd55375de02f0f4b672a23fdc3e44e4c62040e66d2", "kind": "story", "alt": "A line with the years 2002 to 2012. Above it stand three boxes: 2002, the old structure is printed; February 2006, a synthesis of it is reported; November 2012, this paper is withdrawn. Below it stand four boxes: June 2006, the computed lines do not fit and a new structure is proposed; August 2006, the new structure is made; 2009, computed again; 2010, a crystal shows the new structure."}</metadata>
+<metadata id="m3-figure">{"name": "a2-13-affair-timeline", "source": "figs/A2/a2-13-affair-timeline.py", "function": "affair_timeline", "labels": ["fig:wrg-timeline"], "sha256": "280d4725cb216b031524970dcdbfabcf7fb1458c40b3ea16c60732e5dbb8054d", "kind": "story", "alt": "A line with the years 2002 to 2012. Above it stand three boxes: 2002, the old structure is printed; February 2006, a synthesis of it is reported; November 2012, this paper is withdrawn. Below it stand four boxes: June 2006, the computed lines do not fit and a new structure is proposed; August 2006, the new structure is made; 2009, computed again; 2010, a crystal shows the new structure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -198,10 +198,10 @@
 <use xlink:href="#glyph-0-4" x="209.021" y="131.559"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="255.601" y="131.559"/>
-<use xlink:href="#glyph-0-1" x="259.753" y="131.559"/>
-<use xlink:href="#glyph-0-5" x="263.906" y="131.559"/>
-<use xlink:href="#glyph-0-1" x="268.059" y="131.559"/>
+<use xlink:href="#glyph-0-0" x="255.601" y="110.355"/>
+<use xlink:href="#glyph-0-1" x="259.753" y="110.355"/>
+<use xlink:href="#glyph-0-5" x="263.906" y="110.355"/>
+<use xlink:href="#glyph-0-1" x="268.059" y="110.355"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="314.668" y="131.559"/>
