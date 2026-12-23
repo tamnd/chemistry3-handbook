@@ -1,0 +1,9 @@
+T_K,phase,Cp_J_per_mol_K,S_J_per_mol_K,H_minus_H298_over_T_J_per_mol_K,G_function_J_per_mol_K
+298.15,rhombic,22.70,32.05,0.00,32.05
+300,rhombic,22.74,32.19,0.14,32.05
+368.3,rhombic,24.24,37.01,4.47,32.54
+368.3,monoclinic,24.77,38.10,5.56,32.54
+388.36,monoclinic,25.17,39.43,6.57,32.86
+388.36,liquid,31.06,43.86,11.00,32.86
+400,liquid,32.16,44.79,11.60,33.19
+500,liquid,37.98,53.53,17.13,36.40

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s1-02-problem-graph from figs/S1/s1-02-problem-graph.py, function problem_graph; fig:mat-problem-graph -->
-<metadata id="m3-figure">{"name": "s1-02-problem-graph", "source": "figs/S1/s1-02-problem-graph.py", "function": "problem_graph", "labels": ["fig:mat-problem-graph"], "sha256": "53ba3277f14e0c6c5f2cdfe2db52720ad4b4333181067d986a4d6b4f7a17fe5d", "kind": "drawing", "alt": "A picture graph with four rows. Wood has four boxes, cloth has three boxes, paper has two boxes, and glass has one box."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-problem-graph", "source": "figs/S1/s1-02-problem-graph.py", "function": "problem_graph", "labels": ["fig:mat-problem-graph"], "sha256": "65b7b865d1b4dd8e1dcaecd7ea210ecede3faf7fd18ea2a96f22a9ee107e550c", "kind": "drawing", "alt": "A picture graph with four rows. Wood has four boxes, cloth has three boxes, paper has two boxes, and glass has one box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

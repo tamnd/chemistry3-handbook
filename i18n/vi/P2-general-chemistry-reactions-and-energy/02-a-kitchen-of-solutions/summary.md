@@ -47,7 +47,7 @@ Hai dòng của bảng trông như nhau mà không phải là một. Khi pha lo�
 | ------------ | ------------------------------------------ | ------------ |
 | $c$, $[\ce{Na+}]$ | nồng độ của một chất hay một ion | mol/L |
 | $n$, $V$ | lượng chất tan; thể tích của dung dịch | mol; L |
-| $f$, $s$ | số lần pha loãng của một bước; số bước. Trong @lab:sol-colour-meter, $s$ là độ tản mát của các điểm quanh đường thẳng | không có đơn vị |
+| $f$, $s$ | số lần pha loãng của một bước; số bước. Trong @lab:sol-colour-meter, $s$ là độ phân tán của các điểm quanh đường thẳng | không có đơn vị |
 | $I_0$, $I$ | cường độ ánh sáng trước và sau chất lỏng | W/m² |
 | $A$ | độ hấp thụ | không có đơn vị |
 | $\varepsilon$ | hệ số hấp thụ mol | L/(mol cm) |

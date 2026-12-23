@@ -21,6 +21,7 @@ PAGES = {
     "p2069.jpg": "https://archive.org/download/sim_journal-of-the-chemical-society_1948-12/page/leaf82_w1100.jpg",
     "p2104.jpg": "https://archive.org/download/sim_journal-of-the-chemical-society_1948-12/page/leaf117_w1100.jpg",
     "p2107.jpg": "https://archive.org/download/sim_journal-of-the-chemical-society_1948-12/page/leaf120_w1100.jpg",
+    "p2108.jpg": "https://archive.org/download/sim_journal-of-the-chemical-society_1948-12/page/leaf121_w1100.jpg",
     "p2109.jpg": "https://archive.org/download/sim_journal-of-the-chemical-society_1948-12/page/leaf122_w1100.jpg",
     "p2118.jpg": "https://archive.org/download/sim_journal-of-the-chemical-society_1948-12/page/leaf131_w1100.jpg",
 }

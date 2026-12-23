@@ -1,0 +1,40 @@
+# S14, chapter 11. Diamond with a box of 356.68 pm and graphite with layers 335.55 pm apart, at the same scale. The readout is the
+# gap of graphite as it stands on the page: 335.55 pm times the cosine of the tilt. The still picture is
+# figs/S14/s14-11-two-nets-one-element.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: seen
+    label: {en: "Gap of graphite, as you see it now", vi: "Khe của than chì, như bạn đang thấy"}
+    unit: pm
+    digits: 0
+say:
+  along:
+    en: "You look along the layers. On the right no line crosses the gaps. On the left you can find holes too, but lines close each of them in on all sides."
+    vi: "Bạn nhìn dọc theo các lớp. Bên phải không có đường nào băng qua khe. Bên trái cũng có lỗ, nhưng các đường vây kín từng lỗ."
+  slant:
+    en: "The gaps of graphite look narrower from here, and the layers begin to cover them. Tilt back toward 0 to open them."
+    vi: "Từ đây các khe của than chì trông hẹp hơn, và các lớp bắt đầu che chúng. Nghiêng về gần 0 để mở chúng ra."
+  above:
+    en: "From above, or from below, you see the rings of six of graphite, and its gaps are hidden. You need a second direction to find them."
+    vi: "Nhìn từ trên xuống, hoặc từ dưới lên, bạn thấy các vòng sáu của than chì, còn các khe bị che khuất. Phải nhìn từ hướng khác mới thấy khe."
+# By hand: the cosine of 60 degrees is 1/2, and half of 335.55 is 167.8. The cosine of 80 degrees is 0.17365, which gives 58.3.
+checks:
+  - in: {turn: 20, tilt: 0}
+    out: {seen: 335.55, say: along}
+  - in: {turn: 20, tilt: 60}
+    out: {seen: 167.775, say: slant}
+  - in: {turn: 20, tilt: -80}
+    out: {seen: 58.2676460161385, say: above}
