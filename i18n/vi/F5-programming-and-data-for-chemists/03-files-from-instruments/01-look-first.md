@@ -25,7 +25,7 @@ Vậy tệp không phải là bảng. Nó là một hàng dài kí tự, y như 
 ## Sáu câu hỏi cho một tệp mới {#sec:fil-six-questions}
 
 ::: algorithm alg:fil-look-first (Nhìn trước đã)
-1. Tệp có bao nhiêu dòng, và bạn chờ đợi bao nhiêu?
+1. Tệp có bao nhiêu dòng, và theo bạn thì phải có bao nhiêu?
 2. Mười dòng đầu trông ra sao? Các con số bắt đầu từ đâu?
 3. Mười dòng cuối trông ra sao?
 4. Dấu nào đứng giữa các trường, và dấu nào là dấu thập phân?
@@ -106,10 +106,10 @@ Dòng ấy ghi `1.091.667;0.1593`. Có ba cách đọc, tuỳ bạn bỏ đi m�
 | Cách đọc | Thành số | Tức là |
 | ---- | ---- | ---- |
 | dấu chấm thứ nhất là dấu thập phân | 1,091667 phút | 65,5 s |
-| dấu thứ hai mới là dấu thập phân | 1091,667 phút | 18 giờ |
+| dấu thứ hai mới là dấu thập phân | 1091,667 phút | 18 tiếng |
 | không dấu nào cả | 1 091 667 phút | hơn hai năm |
 
-Chính tệp ấy trả lời. Dòng trước ghi `1.083.333`, dòng sau ghi `1.100.000`, và dòng lành cuối cùng là `0.991667`. Theo cách đọc thứ nhất, mỗi bước dài 0,008333 phút, tức 0,5 s, và đó đúng là bước của cả 120 dòng lành phía trước. Theo cách thứ hai, thời gian nhảy hơn 15 giờ giữa hai dòng. Vậy đó là 1,091667 phút, tức 65,5 s.
+Chính tệp ấy trả lời. Dòng trước ghi `1.083.333`, dòng sau ghi `1.100.000`, và dòng lành cuối cùng là `0.991667`. Theo cách đọc thứ nhất, mỗi bước dài 0,008333 phút, tức 0,5 s, và đó đúng là bước của cả 120 dòng lành phía trước. Theo cách thứ hai, thời gian nhảy hơn 15 tiếng giữa hai dòng. Vậy đó là 1,091667 phút, tức 65,5 s.
 :::
 
 Dấu chấm thứ hai từ đâu ra? Tệp không nói. Chúng ta chỉ đoán được thôi. Nhiều chương trình bảng tính viết một triệu là `1.000.000` khi được đặt cho một nước dùng dấu chấm sau mỗi nhóm ba chữ số, như ở Việt Nam. Nếu có người mở tệp chứa `1.091667` trên một máy như thế, chương trình coi dấu chấm là dấu ngăn hàng nghìn, đọc ra số 1 091 667 rồi viết lại cho đẹp. Một thời điểm nhỏ hơn 1, như `0.991667`, không đọc kiểu ấy được, nên nó còn nguyên. Lời đoán này hợp với cả ba tệp mà chúng tôi đã xem. Nó vẫn chỉ là lời đoán.
@@ -147,7 +147,7 @@ Dùng cho phần tự kiểm tra: một cốc nước ấm nguội đi, mỗi ph
 
 ::: check chk:look-first
 1. Hãy tìm ba lỗi trong @fig:fil-check-odd. Với mỗi lỗi, hãy nói câu nào trong sáu câu hỏi tìm ra nó.
-2. Một thiết bị cứ 2 s lại đọc một lần, trong 10 phút. Bạn chờ đợi bao nhiêu dòng có số?
+2. Một thiết bị cứ 2 s lại đọc một lần, trong 10 phút. Theo bạn thì phải có bao nhiêu dòng có số?
 3. Một cột ghi áp suất không khí tính bằng hPa. Giá trị nhỏ nhất là 0, lớn nhất là 1021. Bạn hỏi điều gì?
 4. Chương trình đọc của chúng ta coi thời điểm `1.091.667` là "không phải số". Một chương trình khác coi nó là 1091667. Với bạn thì cái nào tệ hơn, và vì sao?
 :::

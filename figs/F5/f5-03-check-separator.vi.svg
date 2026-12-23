@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.82pt" height="93.67pt" viewBox="0 0 352.82 93.67">
 <!-- figure f5-03-check-separator from figs/F5/f5-03-columns.py, function check_separator; fig:fil-check-separator -->
-<metadata id="m3-figure">{"name": "f5-03-check-separator", "source": "figs/F5/f5-03-columns.py", "function": "check_separator", "labels": ["fig:fil-check-separator"], "sha256": "9c7349101210adbf6b687a3a0832ec5755ea701bd154362703a1ecf6507aa342", "kind": "drawing", "sidecar": "059b1cd529753c9d1321cd02d5eb62b642eff992f005f751d5f718f9a99bcad5", "alt": "Four pieces of files. A: time;pH, then 0,0;7,1, then 0,5;7,3. B: time,pH, then 0.0,7.1, then 0.5,7.3. C, with tabs drawn as arrows: time, T, pH, then 0.0, 21.4, 7.1, then 0.5, two tabs, 7.3. D, with blanks drawn as dots: time, T, pH, then 0.0, 21.4, 7.1, then 0.5, two blanks, 7.3."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-check-separator", "source": "figs/F5/f5-03-columns.py", "function": "check_separator", "labels": ["fig:fil-check-separator"], "sha256": "9c7349101210adbf6b687a3a0832ec5755ea701bd154362703a1ecf6507aa342", "kind": "drawing", "sidecar": "8b4033d24865e9dda5ef3e5ff777ac4cc7d4ff37e2bfb4ad09794e95882e76f0", "alt": "Four pieces of files. A: time;pH, then 0,0;7,1, then 0,5;7,3. B: time,pH, then 0.0,7.1, then 0.5,7.3. C, with tabs drawn as arrows: time, T, pH, then 0.0, 21.4, 7.1, then 0.5, two tabs, 7.3. D, with blanks drawn as dots: time, T, pH, then 0.0, 21.4, 7.1, then 0.5, two blanks, 7.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

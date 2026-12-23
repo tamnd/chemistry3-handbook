@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:the-raw-file-stays
 1. Bước thứ ba. Hai dòng bị xoá khỏi tệp thô bằng tay. Sau này không ai thấy được chúng từng ở đó, cũng không biết vì sao chúng mất.
-2. Từ `12.091.667`, nó làm ra 12.091667. Với một lần đo dài như vậy thì đúng, và nếu không đúng, phép kiểm tra các bước sẽ phát hiện. `1.091.667.5` có ba dấu chấm, nên quy tắc không chạm đến nó. Sau đó chương trình đọc từ chối nó, và không bảng nào được ghi ra. Như vậy là tốt, vì chưa ai nghĩ đến một thời điểm như thế.
+2. Từ `12.091.667`, nó làm ra `12.091667`. Với một lần đo dài như vậy thì đúng, và nếu không đúng, phép kiểm tra các bước sẽ phát hiện. `1.091.667.5` có ba dấu chấm, nên quy tắc không chạm đến nó. Sau đó chương trình đọc từ chối nó, và không bảng nào được ghi ra. Như vậy là tốt, vì chưa ai nghĩ đến một thời điểm như thế.
 3. Nếu một ngày nào đó con số ấy khác đi, bạn muốn biết. Một dòng trống thì không sao. Bốn mươi dòng không có số là một tệp hỏng.
 4. Không. Hãy chạy lại chương trình. Nếu người bạn xoá các tệp thô thì đó mới là ngày tồi tệ, và vì vậy phải có một bản sao thứ hai của chúng ở một nơi khác.
 :::

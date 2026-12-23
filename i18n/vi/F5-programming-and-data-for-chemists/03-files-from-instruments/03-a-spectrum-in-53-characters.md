@@ -1,7 +1,7 @@
 ---
 title: Một phổ trong 53 kí tự
 source: content/F5-programming-and-data-for-chemists/03-files-from-instruments/03-a-spectrum-in-53-characters.md
-source_hash: cfcc86bc
+source_hash: 41772862
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Một tệp nhỏ theo dạng JCAMP-DX. Các con số là ví dụ thử của b
 :::
 
 Một số tên là dành cho người: tiêu đề, nguồn gốc, chủ sở hữu. Những tên khác là dành cho chương trình, và bây giờ chúng mới là những tên quan trọng. `XUNITS` và `YUNITS` cho biết đơn vị. `FIRSTX`, `LASTX` và `NPOINTS` cho biết các số đo bắt đầu ở đâu, kết thúc ở đâu và có bao nhiêu số. Nhờ vậy không ai phải ghi 53 vị trí x vào tệp. Chúng cách đều nhau, và bạn tính được từng vị trí. Những chiếc cọc rào ở @eq:fil-lines trở lại:
-$$ \Delta x = \frac{x_\text{cuối} - x_\text{đầu}}{N - 1} = \frac{700.158 - 599.860}{52} = 1.92881. $$ {#eq:fil-step-x}
+$$ \Delta x = \frac{x_\text{cuối} - x_\text{đầu}}{N - 1} = \frac{\qty{700.158}{} - \qty{599.860}{}}{52} = \qty{1.92881}{}. $$ {#eq:fil-step-x}
 
 Còn `YFACTOR` là số phải nhân vào mỗi y. Trong tệp chỉ có số nguyên, vì số nguyên thì ngắn. Ở đây hệ số là 0,001, nên số nguyên 128 có nghĩa là độ hấp thụ 0,128. Quên hệ số này thì phổ của bạn cao gấp một nghìn lần. Hình dạng của nó vẫn đúng, và chính vì vậy lỗi này rất dễ bị bỏ qua.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.61pt" height="161.14pt" viewBox="0 0 364.61 161.14">
 <!-- figure f5-03-reader-stops from figs/F5/f5-03-columns.py, function reader_stops; fig:fil-reader-stops -->
-<metadata id="m3-figure">{"name": "f5-03-reader-stops", "source": "figs/F5/f5-03-columns.py", "function": "reader_stops", "labels": ["fig:fil-reader-stops"], "sha256": "9c7349101210adbf6b687a3a0832ec5755ea701bd154362703a1ecf6507aa342", "kind": "drawing", "sidecar": "059b1cd529753c9d1321cd02d5eb62b642eff992f005f751d5f718f9a99bcad5", "alt": "Five lines of a file go through two questions: as many fields as names, and each field a number or empty. Lines 6 and 7 get a tick for both. Line 8 has 5;42,9, gets a tick and then a cross, and the reading ends with the message: line 8, column 2: found 42,9, and a number was expected; is this a decimal comma? Lines 9 and 10 are not read."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-reader-stops", "source": "figs/F5/f5-03-columns.py", "function": "reader_stops", "labels": ["fig:fil-reader-stops"], "sha256": "9c7349101210adbf6b687a3a0832ec5755ea701bd154362703a1ecf6507aa342", "kind": "drawing", "sidecar": "8b4033d24865e9dda5ef3e5ff777ac4cc7d4ff37e2bfb4ad09794e95882e76f0", "alt": "Five lines of a file go through two questions: as many fields as names, and each field a number or empty. Lines 6 and 7 get a tick for both. Line 8 has 5;42,9, gets a tick and then a cross, and the reading ends with the message: line 8, column 2: found 42,9, and a number was expected; is this a decimal comma? Lines 9 and 10 are not read."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.41pt" height="154.87pt" viewBox="0 0 376.41 154.87">
 <!-- figure f5-03-empty-is-not-zero from figs/F5/f5-03-columns.py, function empty; fig:fil-empty-not-zero -->
-<metadata id="m3-figure">{"name": "f5-03-empty-is-not-zero", "source": "figs/F5/f5-03-columns.py", "function": "empty", "labels": ["fig:fil-empty-not-zero"], "sha256": "9c7349101210adbf6b687a3a0832ec5755ea701bd154362703a1ecf6507aa342", "kind": "graph", "sidecar": "059b1cd529753c9d1321cd02d5eb62b642eff992f005f751d5f718f9a99bcad5", "alt": "A graph with invented readings for five solutions: 0.42, 0.48, nothing at number 3, 0.52 and 0.58, as open rings. A solid blue line at 0.50 is the mean of the four readings. A dashed orange line at 0.40, below all of them, is the mean with a zero in the gap."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-empty-is-not-zero", "source": "figs/F5/f5-03-columns.py", "function": "empty", "labels": ["fig:fil-empty-not-zero"], "sha256": "9c7349101210adbf6b687a3a0832ec5755ea701bd154362703a1ecf6507aa342", "kind": "graph", "sidecar": "8b4033d24865e9dda5ef3e5ff777ac4cc7d4ff37e2bfb4ad09794e95882e76f0", "alt": "A graph with invented readings for five solutions: 0.42, 0.48, nothing at number 3, 0.52 and 0.58, as open rings. A solid blue line at 0.50 is the mean of the four readings. A dashed orange line at 0.40, below all of them, is the mean with a zero in the gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

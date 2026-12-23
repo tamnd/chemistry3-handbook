@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure f5-03-date-from-a-name from figs/F5/f5-03-columns.py, function date_from_name; fig:fil-date-from-a-name -->
-<metadata id="m3-figure">{"name": "f5-03-date-from-a-name", "source": "figs/F5/f5-03-columns.py", "function": "date_from_name", "labels": ["fig:fil-date-from-a-name"], "sha256": "9c7349101210adbf6b687a3a0832ec5755ea701bd154362703a1ecf6507aa342", "kind": "drawing", "sidecar": "059b1cd529753c9d1321cd02d5eb62b642eff992f005f751d5f718f9a99bcad5", "alt": "Three names of genes and what a program for tables kept. SEPT2 became 2 September, MARCH1 became 1 March, and TP53 stayed TP53."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-date-from-a-name", "source": "figs/F5/f5-03-columns.py", "function": "date_from_name", "labels": ["fig:fil-date-from-a-name"], "sha256": "9c7349101210adbf6b687a3a0832ec5755ea701bd154362703a1ecf6507aa342", "kind": "drawing", "sidecar": "8b4033d24865e9dda5ef3e5ff777ac4cc7d4ff37e2bfb4ad09794e95882e76f0", "alt": "Three names of genes and what a program for tables kept. SEPT2 became 2 September, MARCH1 became 1 March, and TP53 stayed TP53."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -267,7 +267,6 @@
 <use xlink:href="#glyph-0-6" x="320.095" y="37.44"/>
 <use xlink:href="#glyph-0-27" x="324.559" y="37.44"/>
 <use xlink:href="#glyph-0-14" x="328.55" y="37.44"/>
-<use xlink:href="#glyph-0-27" x="333.388" y="37.44"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="49.497" y="68.995"/>
@@ -310,7 +309,6 @@
 <use xlink:href="#glyph-0-6" x="320.095" y="68.995"/>
 <use xlink:href="#glyph-0-27" x="324.559" y="68.995"/>
 <use xlink:href="#glyph-0-14" x="328.55" y="68.995"/>
-<use xlink:href="#glyph-0-27" x="333.388" y="68.995"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="54.184" y="100.55"/>

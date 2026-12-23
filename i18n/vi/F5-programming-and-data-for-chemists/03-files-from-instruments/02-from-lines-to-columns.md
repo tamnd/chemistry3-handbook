@@ -21,7 +21,7 @@ Có bốn dấu phân cách thường gặp: dấu chấm phẩy, dấu phẩy, 
 Dấu cách có cái bẫy riêng. Trong một bảng dùng dấu cách, khoảng trống không phải là một trường. Nếu thiếu một số đo, các trường phía sau dồn sang trái một chỗ, và chẳng có dấu nào để lộ chuyện đó. Với dấu chấm phẩy thì chỗ ấy vẫn còn: trong `3;;7` bạn thấy trường thứ hai trống.
 
 ::: figure fig:fil-comma-or-point {fig=f5-03-comma-or-point width=1}
-Một con số, viết theo thói quen của nhiều nước. Bên cạnh là điều một chương trình làm khi nó chờ đợi thói quen kia.
+Một con số, viết theo thói quen của nhiều nước. Bên cạnh là điều một chương trình làm khi nó tính đến thói quen kia.
 :::
 
 Rồi còn dấu phẩy thập phân. Ở nhiều nước châu Âu, ở Việt Nam và phần lớn Nam Mĩ, người ta viết 3,14, còn ở những nước khác viết `3.14`. Cả hai đều ổn. Rắc rối bắt đầu khi tệp của nước này gặp chương trình của nước kia.
@@ -36,7 +36,7 @@ Có cứu được dòng ấy không? Với một dòng thì bạn không thể 
 
 ## Dừng ở dòng đầu tiên mà bạn không hiểu {#sec:fil-stop}
 
-Khi gặp một dòng lạ, chương trình đọc nên cư xử thế nào? Bạn đã biết câu trả lời từ @alg:hlo-error. Nó dừng lại, nói dòng nào và cột nào, nói đã thấy gì và chờ đợi gì, và không đưa ra bảng nào cả.
+Khi gặp một dòng lạ, chương trình đọc nên cư xử thế nào? Bạn đã biết câu trả lời từ @alg:hlo-error. Nó dừng lại, nói dòng nào và cột nào, nói đã thấy gì và đúng ra phải thấy gì, và không đưa ra bảng nào cả.
 
 ::: figure fig:fil-reader-stops {fig=f5-03-reader-stops width=1}
 Một chương trình đọc nghiêm ngặt. Mỗi dòng phải trả lời hai câu hỏi, và chữ "không" đầu tiên kết thúc việc đọc bằng một câu dành cho con người.

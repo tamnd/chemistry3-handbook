@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure f5-03-one-line-many-readings from figs/F5/f5-03-columns.py, function many_readings; fig:fil-separators -->
-<metadata id="m3-figure">{"name": "f5-03-one-line-many-readings", "source": "figs/F5/f5-03-columns.py", "function": "many_readings", "labels": ["fig:fil-separators"], "sha256": "9c7349101210adbf6b687a3a0832ec5755ea701bd154362703a1ecf6507aa342", "kind": "drawing", "sidecar": "059b1cd529753c9d1321cd02d5eb62b642eff992f005f751d5f718f9a99bcad5", "alt": "The line 0,5 1,25 three times, as eight boxes. Cut at the blank, with a comma as decimal sign, it gives the two numbers 0.5 and 1.25. Cut at the comma it gives 0, then 5 blank 1, which is no number, and 25. Cut at the comma and at the blank it gives the four numbers 0, 5, 1 and 25."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-one-line-many-readings", "source": "figs/F5/f5-03-columns.py", "function": "many_readings", "labels": ["fig:fil-separators"], "sha256": "9c7349101210adbf6b687a3a0832ec5755ea701bd154362703a1ecf6507aa342", "kind": "drawing", "sidecar": "8b4033d24865e9dda5ef3e5ff777ac4cc7d4ff37e2bfb4ad09794e95882e76f0", "alt": "The line 0,5 1,25 three times, as eight boxes. Cut at the blank, with a comma as decimal sign, it gives the two numbers 0.5 and 1.25. Cut at the comma it gives 0, then 5 blank 1, which is no number, and 25. Cut at the comma and at the blank it gives the four numbers 0, 5, 1 and 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
