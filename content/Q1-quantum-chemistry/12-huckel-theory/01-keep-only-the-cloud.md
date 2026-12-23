@@ -24,7 +24,7 @@ The next part is not. The electrons of the cloud and those of the frame still pu
 
 Give each carbon atom $r$ its function $\phi_r$. An electron of the cloud has the function
 $$ \psi = c_1\phi_1 + c_2\phi_2 + \ldots + c_N\phi_N, $$ {#eq:huc-sum}
-where $N$ is the number of carbon atoms. In Chapter 7 you learned what to do next. You need all the energy integrals $H_{rs}$ and all the overlaps $S_{rs}$, and then you solve a matrix. For benzene this would be 21 integrals of each kind. Hückel makes a list with three lines.
+where $N$ is the number of carbon atoms. In Chapter 7 you learned what to do next. You need all the energy integrals $H_{rs}$ and all the overlaps $S_{rs}$, and then you solve a matrix. For benzene this would be 21 integrals of each kind. The **Hückel method** replaces this work by a list with three lines.
 
 1. All $H_{rr}$ are equal, since all the atoms are carbon atoms. Call this number $\alpha$.
 2. If $r$ and $s$ are neighbours, $H_{rs}$ is $\beta$. If they are not, it is zero.
@@ -33,7 +33,7 @@ where $N$ is the number of carbon atoms. In Chapter 7 you learned what to do nex
 The third line is false. With simple functions for carbon and the distance of benzene the overlap of two neighbours is 0.25. In @sec:huc-what-is-left-out we put it back and look at what changes.
 
 ::: definition def:huc-resonance-integral (The two letters) {concept=resonance-integral lean="none: names of two numbers"}
-$\alpha$ is the energy of an electron in the 2p function of one carbon atom of the molecule. $\beta$ is the energy integral between two neighbours, and it is called the *resonance integral*. Both are negative. F1 writes $E_0$ for $\alpha$.
+$\alpha$ is the energy of an electron in the 2p function of one carbon atom of the molecule. $\beta$ is the energy integral between two neighbours, and it is called the **resonance integral**. Both are negative. F1 writes $E_0$ for $\alpha$.
 :::
 
 Do not be misled by the name: nothing swings here. $\beta$ says how much an electron gains when its function spreads over two neighbours. Take ethene, with two atoms. The matrix is

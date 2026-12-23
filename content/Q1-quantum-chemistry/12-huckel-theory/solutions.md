@@ -140,17 +140,21 @@ Count the electrons: (a) 4, no. (b) 2, yes. (c) 4, no. (d) 8, no. (e) 10, yes.
 
 ## Problems for an evening
 
-::: solution exr:huc-one-electron-each
-*Hint.* All functions together, filled or not, are an orthogonal matrix. What is the sum of the squares in one *column*?
+::: hint exr:huc-one-electron-each
+All functions together, filled or not, are an orthogonal matrix. What is the sum of the squares in one *column*?
+:::
 
+::: solution exr:huc-one-electron-each
 *Way.* For each atom $\sum_j c_{jr}^2 = 1$ over all $N$ functions. The functions come in pairs with the same squares, one filled and one empty. So the filled ones have half of the sum, ½, and with two electrons in each it is $q_r = 1$. If there are functions at $\alpha$ with one electron each, write the sum as *filled + zero + empty = 1*, with *filled = empty*. Then $q_r = 2 \cdot \textit{filled} + \textit{zero} = 1$ again.
 
 For two different atoms with a star the full sum $\sum_j c_{jr}c_{js}$ is 0. In a pair both coefficients change their sign or none does, so the products of both partners are equal. The filled half is then zero too. There is no bond order between two atoms of the same kind.
 :::
 
-::: solution exr:huc-gain-dies
-*Hint.* A sum of cosines at equal steps can be done with $2\cos a\,\sin b = \sin(a + b) - \sin(a - b)$, or by looking up the sum of a geometric series.
+::: hint exr:huc-gain-dies
+A sum of cosines at equal steps can be done with $2\cos a\,\sin b = \sin(a + b) - \sin(a - b)$, or by looking up the sum of a geometric series.
+:::
 
+::: solution exr:huc-gain-dies
 *(a)* The filled levels have $j = -m, \ldots, m$. The sum over them is $2\sum\cos(2\pi j/N) = 2\sin((2m + 1)\pi/N)/\sin(\pi/N)$, and two electrons in each make $4\sin((2m + 1)\pi/N)/\sin(\pi/N)$. For $N = 4n + 2$ the number of filled functions is $2m + 1 = N/2$, and the upper sine is 1. For $N = 4n$ the levels at $\alpha$ add nothing. The others are $2m + 1 = N/2 - 1$, and $\sin(\pi/2 - \pi/N) = \cos(\pi/N)$.
 
 *(b)* For a small angle $1/\sin a$ is nearly $1/a$. The ring has $4N/\pi$, and the chain has $4(N + 1)/\pi - 2$. The difference is $2 - 4/\pi$.
@@ -160,9 +164,11 @@ For two different atoms with a star the full sum $\sum_j c_{jr}c_{js}$ is 0. In 
 *(d)* The difference to $N$ = 32 is only $0.2\beta$ or so, 15 kJ/mol with the $\beta$ of benzene, and it is spread over 30 atoms. The model still says yes, but this yes is a whisper. Bonds of unequal length or a small bend of the ring count for more.
 :::
 
-::: solution exr:huc-overlap-back
-*Hint.* Put $\mathsf A c = xc$ into both sides.
+::: hint exr:huc-overlap-back
+Put $\mathsf A c = xc$ into both sides.
+:::
 
+::: solution exr:huc-overlap-back
 *(a)* $(\alpha + x\beta)c = E(1 + sx)c$. So $E = (\alpha + x\beta)/(1 + sx)$. Subtract $\alpha$: $E - \alpha = x(\beta - s\alpha)/(1 + sx)$.
 
 *(b)* $x = 1$ gives 0.800 and $x = -1$ gives −1.333. Four electrons have $2(0.800 - 1.333) = -1.067$. The energy lies *above* that of two separate atoms. Without the overlap it would be equal. Two atoms with full shells push each other away, as two helium atoms do.
@@ -172,9 +178,11 @@ For two different atoms with a star the full sum $\sum_j c_{jr}c_{js}$ is 0. In 
 *(d)* It goes too far. The heats have the ratio $150.3/17.0 = 8.8$. With the overlap $\beta'$ is 141 kJ/mol from benzene and 98 from butadiene. They have come closer, a factor of 1.4 in place of 2.1, but they do not agree. The frame and the lengths of the bonds are still missing.
 :::
 
-::: solution exr:huc-gap-that-stays
-*Hint.* The border levels of the chain have $j = N/2$ and $j = N/2 + 1$. Their angles lie at equal distances on both sides of 90 degrees.
+::: hint exr:huc-gap-that-stays
+The border levels of the chain have $j = N/2$ and $j = N/2 + 1$. Their angles lie at equal distances on both sides of 90 degrees.
+:::
 
+::: solution exr:huc-gap-that-stays
 *(a)* $2\cos\frac{N\pi}{2(N+1)} = 2\sin\frac{\pi}{2(N+1)}$, and the gap is twice this.
 
 *(b)* The gaps are 1.236, 0.890 and 0.695, the energies 5.71, 4.92 and 4.08 eV. The line is $E = 2.14 + 2.94\,g$ in eV, where $g$ is the gap. For an endless chain 2.14 eV is left.
@@ -184,9 +192,11 @@ For two different atoms with a star the full sum $\sum_j c_{jr}c_{js}$ is 0. In 
 *(d)* The bonds of a long chain are short and long by turns. Two couplings that take turns leave a gap, as in the rectangle. A second part is the push between the electrons.
 :::
 
-::: solution exr:huc-triangles
-*Hint.* Begin with a star at the outermost corner of the edge.
+::: hint exr:huc-triangles
+Begin with a star at the outermost corner of the edge.
+:::
 
+::: solution exr:huc-triangles
 *(a)* 3 and 3 for benzene, 7 and 6 for 13 atoms, 12 and 10 for 22 atoms.
 
 *(b)* 0, 1 and 2. In each case as many electrons as levels.

@@ -24,7 +24,7 @@ With $s$ = 0.25 the levels of benzene go from 2, 1, −1 and −2 to 1.33, 0.80,
 
 ## Stars on atoms {#sec:huc-stars}
 
-Now put away the numbers. Take a pencil and the drawing of a molecule. Put a star on any atom. Its neighbours get none, their neighbours get a star again, and so on. If you come round and no star sits beside a star, and no two atoms without a star are neighbours, the molecule is called *alternant* (@fig:huc-stars-on-atoms). Each chain can do it, and each molecule whose rings have an even number of corners. A ring of five cannot.
+Now put away the numbers. Take a pencil and the drawing of a molecule. Put a star on any atom. Its neighbours get none, their neighbours get a star again, and so on. If you come round and no star sits beside a star, and no two atoms without a star are neighbours, the molecule is an **alternant hydrocarbon** (@fig:huc-stars-on-atoms). Each chain can do it, and each molecule whose rings have an even number of corners. A ring of five cannot.
 
 ::: figure fig:huc-stars-on-atoms {fig=q1-12-stars-on-atoms width=1}
 Star every second atom. It works for naphthalene and for the branch with four atoms. In azulene two neighbours end up equal, whatever you do, because the rings have an odd number of corners.

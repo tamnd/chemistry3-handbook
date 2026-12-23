@@ -7,7 +7,7 @@ We have not read a study that counts these three ideas among learners. They come
 ::: misconception mis:huc-run-around (The electrons run around the ring)
 In many books benzene is a hexagon with a circle inside. The circle looks like a track. So six electrons run around the ring, and this makes it so stable. What is wrong with the picture?
 
-Nothing in this chapter runs. A level is a state that stays as it is, and its charge stands still like the tone of a string. The circle in the drawing says one thing only: all six bonds are equal. You *can* make a current in the ring, with a magnet outside, and chemists use it to find such rings [@wikipediaringcurrent2026]. But the current comes from the magnet, and without the magnet there is none (@fig:huc-error-run-around).
+Nothing in this chapter runs. A level is a state that stays as it is, and its charge stands still (@sec:huc-six-functions). The circle in the drawing says one thing only: all six bonds are equal. You *can* make a current in the ring, with a magnet outside, and chemists use it to find such rings [@wikipediaringcurrent2026]. But the current comes from the magnet, and without the magnet there is none (@fig:huc-error-run-around).
 :::
 
 ::: figure fig:huc-error-run-around {fig=q1-12-error-electrons-run-around width=1}
@@ -17,7 +17,7 @@ On the left the wrong idea: electrons on a track. On the right what the lowest f
 ::: misconception mis:huc-any-ring (Each ring with double bonds by turns is like benzene)
 Cyclobutadiene and the ring of eight also have single and double bonds by turns, all the way round. So they must be aromatic too. Must they?
 
-No. The drawing counts bonds, and the rule counts electrons. With four or eight electrons the last pair is half full, and it does not help to close the ring (@fig:huc-gain-of-rings). The ring of four becomes a rectangle, and the ring of eight is not even flat. And the other way round: the ion of cyclopentadiene has no such drawing, and it is aromatic (@fig:huc-error-any-ring).
+No. The drawing counts bonds, and the rule counts electrons. With four or eight electrons the last pair is half full, and it does not help to close the ring (@sec:huc-count-the-gain, @fig:huc-gain-of-rings). The ring of four becomes a rectangle, and the ring of eight is not even flat. And the other way round: the ion of cyclopentadiene has no such drawing, and it is aromatic (@fig:huc-error-any-ring).
 :::
 
 ::: figure fig:huc-error-any-ring {fig=q1-12-error-any-ring-is-aromatic width=1}
