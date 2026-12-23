@@ -16,7 +16,7 @@ Three sentences sound right, and many people who passed an examination in this s
 One reaction with $\Delta G^\circ = \qty{+5}{kJ/mol}$, judged in two ways. On the left somebody looks only at the two ends. On the right you see the road between them.
 :::
 
-The sentence has a true cousin, and that is why it lives so long. When $\Delta G^\circ$ is *strongly* positive, the share at the lowest point is so small that for most purposes nothing happened. At 25 °C the share is 2 percent for +10 kJ/mol, and three in ten thousand for +20. Where "a little" ends and "nothing" begins is for you to say, and it depends on your question. Your tongue can taste one in 589.
+The sentence has a true cousin, and that is why it lives so long. When $\Delta G^\circ$ is *strongly* positive, the share at the lowest point is so small that for most purposes nothing happened. At 25 °C the share is 2 percent for +10 kJ/mol, and three in ten thousand for +20. Where "a little" ends and "nothing" begins is for you to say, and it depends on your question. With one in 589 the water tastes sour.
 
 ## Are both sides equal at balance?
 

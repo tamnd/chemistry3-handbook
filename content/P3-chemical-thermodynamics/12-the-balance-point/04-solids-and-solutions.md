@@ -49,7 +49,7 @@ The tables allow the same sum for other metals and other temperatures (@fig:ext-
 The pressure of oxygen that stands in balance with a metal and its oxide. Above a line the metal turns to oxide, below it the oxide to metal. Computed from tables [@robie1995]. The line for iron joins $\ce{Fe2O3}$ and the metal on paper. In a real furnace other oxides of iron come between them.
 :::
 
-For aluminium at 1000 K the number is $10^{-47}$ bar. What can such a pressure mean? One molecule of $\ce{O2}$ would have a cube to itself with edges of 33,000 km, more than twice as wide as the Earth. No vessel holds such a gas, and no gauge reads it. Yet the number is not nonsense. It is a price of oxygen, written in another unit: −908 kJ for one mole. Anything that takes oxygen at a lower price still can take it from the aluminium. Chapter 14 makes a trade of this.
+For aluminium at 1000 K the number is $4 \times 10^{-48}$ bar. What can such a pressure mean? One molecule of $\ce{O2}$ would have a cube to itself with edges of 33,000 km, more than twice as wide as the Earth. No vessel holds such a gas, and no gauge reads it. Yet the number is not nonsense. It is a price of oxygen, written in another unit: −908 kJ for one mole. Anything that takes oxygen at a lower price still can take it from the aluminium. Chapter 14 makes a trade of this.
 
 Look at how the lines run. They all climb with the temperature, so a hotter oxide lets go more easily. Chapter 13 has the reason.
 

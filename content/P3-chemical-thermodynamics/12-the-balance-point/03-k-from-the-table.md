@@ -36,7 +36,7 @@ Look at what went in. The closed system at constant temperature and pressure gav
 
 And look at what came out. The left side of @eq:ext-rule belongs to a table: pure substances in their standard states, which no mixture in the world has to be in. The right side belongs to a mixture in balance, in which nothing has to be pure. The two sides describe different states of matter, and that is why the equation is worth so much. It is *not* the statement "$\Delta G$ is $-RT\ln K$ at balance". At balance $\Delta G$ is zero.
 
-Since $\Delta G^\circ$ contains only the starts, it depends on the temperature and on nothing else. So does $K$. Two moles of steam, or hydrogen at the start, or another pressure: all these mixtures stop at different points with one and the same $K$.
+Since $\Delta G^\circ$ contains only the starts, it depends on the temperature and on nothing else. So does $K$. Two moles of steam, or some hydrogen at the start: such mixtures stop at different points with one and the same $K$.
 
 ## Where is Q and where is K? {#sec:ext-q-and-k}
 
