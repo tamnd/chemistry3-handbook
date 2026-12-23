@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.86pt" height="238.63pt" viewBox="0 0 374.86 238.63">
 <!-- figure p1-08-trend-explorer from figs/P1/p1-08-trend-explorer.py, function explorer; fig:pul-trend-explorer -->
-<metadata id="m3-figure">{"name": "p1-08-trend-explorer", "source": "figs/P1/p1-08-trend-explorer.py", "function": "explorer", "labels": ["fig:pul-trend-explorer"], "sha256": "de7c4f565c7568ff825d3ee1b93ce185787a0e6a44dca586ccfbe24a71e5a438", "kind": "graph", "alt": "Five rows of columns for the elements sodium to argon: covalent radius, effective charge by the rules of Slater, first ionization energy, electron affinity and electronegativity. The columns that go against the rule are in brown: argon in the radius, aluminium and sulfur in the ionization energy, magnesium, phosphorus and argon in the electron affinity, and none in the two others."}</metadata>
+<metadata id="m3-figure">{"name": "p1-08-trend-explorer", "source": "figs/P1/p1-08-trend-explorer.py", "function": "explorer", "labels": ["fig:pul-trend-explorer"], "sha256": "dead1bfb983165df48025231b348239f262bba775cb72b34b5bb3ce734aed666", "kind": "graph", "alt": "Five rows of columns for the elements sodium to argon: covalent radius, effective charge by the rules of Slater, first ionization energy, electron affinity and electronegativity. The columns that go against the rule are in brown: argon in the radius, aluminium and sulfur in the ionization energy, magnesium, phosphorus and argon in the electron affinity, and none in the two others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
