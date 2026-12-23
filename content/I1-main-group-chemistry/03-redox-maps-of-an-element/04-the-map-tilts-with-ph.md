@@ -81,7 +81,7 @@ Two accidents from two reports, step by step [@njbleach2026; @wilken2017]. Neith
 The second story of @fig:fro-accident is from a public pool in California, in June 2015. Two pumps feed such a pool, one with hypochlorite and one with acid, and the running water keeps the two far apart. One night the water stopped. By a fault the two feeds did not. When the main pump started again in the afternoon, chlorine gas came into a pool with about 50 people in it. Of these, 34 became ill, and 17 went to a hospital [@wilken2017].
 
 ::: misconception mis:fro-two-cleaners (Two cleaners clean better than one)
-*"Bleach is strong and descaler is strong, so both together are stronger."* We found no study that counts how many people think so. But the accidents happen, and the poison centres say the opposite of this sentence on every page about cleaning [@poisoncontrolcleaning2026].
+*"Bleach is strong and descaler is strong, so both together are stronger."* We found no study that counts how many people think so. But the accidents happen, and the first rule of a poison centre for the spring cleaning is the opposite: never mix cleaning products [@poisoncontrolcleaning2026].
 
 Ask the map. Bleach cleans because of hypochlorite. The acid turns it into a gas that leaves. The descaler works because of its $\ce{H+}$, and the reaction uses it up. So both lose what they are bought for, and the room gets what nobody wants to breathe (@sec:fro-label).
 :::
