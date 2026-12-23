@@ -36,7 +36,7 @@ Việc này mất khoảng 40 phút. Bạn cần giấy, một cây bút chì v�
 4. Chơi 40 lượt. Sau mỗi lượt, ghi ba con số vào một bảng có bốn cột.
 5. Vẽ A, các cặp và các sản phẩm theo số lượt, như ở @fig:ste-counters-example.
 6. Trong mười lượt đầu có bao nhiêu sản phẩm, và trong mười lượt cuối có bao nhiêu?
-7. Tính 1/A lúc đầu và sau 10, 20, 30 và 40 lượt. Vẽ nó theo số lượt. Có phải một đường thẳng không?
+7. Tính 1/A lúc đầu và sau 10, 20, 30 và 40 lượt. Vẽ nó theo số lượt. Các điểm có thẳng hàng không?
 8. Bây giờ hãy thay đổi quy tắc 2. Trong mỗi lượt, chỉ tung đồng xu hai lần, cho *một* cặp chứ không cho mọi cặp. Hai lần mặt ngửa: cặp ấy thành một sản phẩm. Mọi cặp khác phải đợi. Chơi lại. Bây giờ các cặp ra sao, và các sản phẩm ra sao?
 
 :::
