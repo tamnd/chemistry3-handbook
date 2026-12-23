@@ -2,7 +2,7 @@
 title: How to use this book
 ---
 
-Read it with a pack in your hand. When a chapter speaks of toothpaste, go and get the tube. A cleaner or a medicine stays closed, and for a child an adult brings it. You will read the back of it with other eyes on the next morning, and that is half of what this book is for.
+Read it with a pack in your hand. When a chapter speaks of toothpaste, go and get the tube. You will read the back of it with other eyes on the next morning, and that is half of what this book is for. A cleaner or a medicine stays closed, and for a child an adult brings it.
 
 ## Three ways through the house
 
