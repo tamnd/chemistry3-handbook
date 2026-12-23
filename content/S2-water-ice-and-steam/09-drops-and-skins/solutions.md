@@ -103,7 +103,7 @@ For example: No, because the insects on the pond could sink.
 :::
 
 ::: solution exr:drp-soap-and-pond
-Water with soap does not hold together so well. Then a water strider could sink. Teddy's socks go into the washing machine.
+Water with soap does not hold together so well. Then a water strider could sink. Teddy's socks go into the washing machine. And nobody goes to the pond without a grown-up.
 :::
 
 ::: answer exr:drp-three-numbers

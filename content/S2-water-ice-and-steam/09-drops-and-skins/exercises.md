@@ -56,11 +56,11 @@ There are ten drops in the circle, and they stand like a hill. One more drop fal
 :::
 
 ::: exercise exr:drp-on-the-window {level=1 kind=context}
-A drop runs down the window. It touches another drop on its way. What happens then?
+Mai stands on the floor and looks at the window. A drop runs down. It touches another drop on its way. What happens then?
 :::
 
 ::: exercise exr:drp-be-a-drop {level=1 kind=context}
-A game for three or more. You are drops and walk slowly. Two drops who meet, also large ones, take hands and go on as one. How many drops are there at the end?
+A game for three or more. First make room around you. You are drops and walk slowly. Two drops who meet, also large ones, take hands and go on as one. How many drops are there at the end?
 :::
 
 ::: exercise exr:drp-soap-and-pond {level=1 kind=context}
