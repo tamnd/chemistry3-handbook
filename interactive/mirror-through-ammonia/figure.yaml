@@ -1,0 +1,48 @@
+# F7, chapter 1. A mirror through the upright axis of ammonia, and the picture of the hydrogen atoms in it. The still picture is figs/F7/f7-01-mirror-through-ammonia.py.
+# The plane at the angle a sends a hydrogen atom at the angle b to 2a - b. The number is 2 r sin(d/2) with r = 0.9377 angstroms and the angle d to the nearest atom.
+uses: space
+inputs:
+  - key: at
+    label: {en: "Turn the mirror about the upright axis, degrees", vi: "Xoay mặt gương quanh trục đứng, độ"}
+    min: 0
+    max: 175
+    step: 5
+    start: 90
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 35
+readout:
+  - key: gap
+    label: {en: "A mirror picture is away from the nearest hydrogen atom by, Å", vi: "Ảnh trong gương cách nguyên tử hydro gần nhất, Å"}
+    digits: 2
+say:
+  move:
+    en: "Each orange ring lies round a hydrogen atom. One atom lies in the mirror and stays, and two change places."
+    vi: "Mỗi vòng cam đều bao quanh một nguyên tử hydro. Một nguyên tử nằm trong gương và đứng yên, hai nguyên tử đổi chỗ."
+  wrong:
+    en: "The orange rings are the pictures of the hydrogen atoms in the mirror. Some of them are empty: this mirror is no move."
+    vi: "Các vòng cam là ảnh của các nguyên tử hydro trong gương. Có vòng trống: gương này không phải là phép đối xứng."
+checks:
+  - in: {at: 0, turn: 0, tilt: 0}
+    out: {gap: 0, say: move}
+  - in: {at: 60, turn: 0, tilt: 0}
+    out: {gap: 0, say: move}
+  - in: {at: 120, turn: 0, tilt: 0}
+    out: {gap: 0, say: move}
+  - in: {at: 30, turn: 0, tilt: 0}
+    out: {gap: 0.9377, say: wrong}
+  - in: {at: 90, turn: 0, tilt: 0}
+    out: {gap: 0.9377, say: wrong}
+  - in: {at: 45, turn: 0, tilt: 0}
+    out: {gap: 0.485389237185, say: wrong}
+  - in: {at: 175, turn: 0, tilt: 0}
+    out: {gap: 0.163451879949, say: wrong}
