@@ -76,7 +76,7 @@ The way of the jug: it is filled at the sink, dried on the outside, and only the
 
 **The symbols:** with the factor for the air of @eq:tru-air,
 <!-- chb:allow U003 the factor 1.00105 has no unit -->
-$$ \rho = \frac{D - J}{V} \times 1.00105. $$ {#eq:bud-jug}
+$$ \rho = \frac{D - J}{V} \times \qty{1.00105}{}. $$ {#eq:bud-jug}
 Each letter has its line in the budget: $D$ and $J$ the steps and the factor of the scale, $V$ the mark and the eye. The temperature has a line and no letter. @fig:bud-lab-three-views has the three together.
 
 ::: figure fig:bud-lab-three-views {fig=f3-05-lab-three-views width=1}
@@ -86,7 +86,7 @@ Three views of the last spoon of water. The surface stands one millimetre too hi
 ## The analysis
 
 We foretell what will come out, before anybody has done it. The height of the water and the steps change from filling to filling. Together they give 0.91 percent, or 4.6 g. So the ten masses should scatter by about 4.6 g. The mean of ten makes this smaller by $\sqrt{10}$, and all other lines stay. The total for the mean is then
-$$ \sqrt{1.155^2 + 0.29^2 + 1.155^2 + 0.03^2 + 0.04^2} = 1.66 \text{ percent}. $$
+$$ \sqrt{\qty{1.155}{}^2 + \qty{0.29}{}^2 + \qty{1.155}{}^2 + \qty{0.03}{}^2 + \qty{0.04}{}^2} = \qty{1.66}{} \text{ percent}. $$
 
 Ten times the work took the total from 1.87 to 1.66 percent.
 
