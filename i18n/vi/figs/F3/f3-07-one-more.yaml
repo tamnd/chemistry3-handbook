@@ -1,0 +1,5 @@
+"half width, in units of s": "nửa bề rộng, theo đơn vị s"
+"number of readings": "số lượng số đọc"
+"for one more": "cho một số nữa"
+"for the mean": "cho trung bình"
+"Two rows of points against the number of readings, from 3 to 20. The upper row, for one more reading, falls from 5.0 to 3.0 at five readings and then slowly to 2.1, above a dashed line at 1.96. The lower row, for the mean, falls from 2.5 to 0.5 and goes on falling.": "Hai dãy điểm theo số lượng số đọc, từ 3 đến 20. Dãy trên, cho một số đọc nữa, giảm từ 5,0 xuống 3,0 ở năm số đọc rồi chậm dần đến 2,1, ở trên một đường gạch ở 1,96. Dãy dưới, cho trung bình, giảm từ 2,5 xuống 0,5 và còn giảm tiếp."

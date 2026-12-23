@@ -12,13 +12,13 @@ Take the simplest of them, polyethylene. Its unit has two carbon atoms and four 
 
 ::: example ex:glu-chain (One chain, stretched and rolled up)
 A chain of polyethylene has 100,000 g/mol, which is a usual size. One unit, $\ce{C2H4}$, has 28.05 g/mol. So the chain has
-$$ \frac{100{,}000}{28.05} = 3565\ \text{units}. $$
+$$ \frac{\qty{100{,}000}{}}{\qty{28.05}{}} = 3565\ \text{units}. $$
 In a stretched chain each unit takes 0.254 nm. All of them together are
-$$ 3565 \times 0.254\ \text{nm} = 905\ \text{nm} = 0.9\ \text{µm}. $$
+$$ 3565 \times \qty{0.254}{nm} = \qty{905}{nm} = \qty{0.9}{µm}. $$
 This is long for a molecule. But the chain is only about half a nanometre wide. A thread of half a millimetre with the same shape would be 90 cm long.
 
 And if the chain were pressed into a tight ball? At the density of the plastic, 0.95 g/cm³, one chain fills
-$$ \frac{100{,}000\ \text{g/mol}}{0.95\ \text{g/cm}^3 \times \const[4]{N_A}} = 1.75 \times 10^{-19}\ \text{cm}^3. $$
+$$ \frac{\qty{100{,}000}{g/mol}}{\qty{0.95}{g/cm^3} \times \const[4]{N_A}} = \qty{1.75e-19}{cm^3}. $$
 A ball of this size is 6.9 nm wide.
 :::
 
@@ -88,7 +88,7 @@ It tells you that the cup is polystyrene. Whether your town has a bin for it, an
 
 ::: example ex:glu-bottle (How many units are in a bottle?)
 An empty water bottle weighs 25 g and has a 1 in its triangle. So it is PET, and one unit, $\ce{C10H8O4}$, has 192.2 g/mol. The bottle has
-$$ \frac{25\ \text{g}}{192.2\ \text{g/mol}} = 0.130\ \text{mol of units}, $$
+$$ \frac{\qty{25}{g}}{\qty{192.2}{g/mol}} = \qty{0.130}{mol}\ \text{of units}, $$
 and this is $0.130\ \text{mol} \times \const[4]{N_A} = 7.83 \times 10^{22}$ units. If a chain has 100 to 200 of them, the bottle is made of about $5 \times 10^{20}$ molecules, and each of them reaches through its neighbours.
 :::
 

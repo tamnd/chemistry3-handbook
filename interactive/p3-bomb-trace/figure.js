@@ -53,7 +53,7 @@ chbFigure("p3-bomb-trace", (function () {
       [[y0, -9], [y1, 9]].forEach(function (e) {
         out += '<polygon points="' + x.toFixed(1) + "," + e[0].toFixed(1) + " " + (x - 5).toFixed(1) + "," + (e[0] + e[1]).toFixed(1) + " " + (x + 5).toFixed(1) + "," + (e[0] + e[1]).toFixed(1) + '" style="' + ink("fill", HEAT) + '"/>';
       });
-      return out + '<text class="num" x="' + L + '" y="12">' + (vi ? "tăng so với lần đọc đầu, K" : "above the first reading, K") + '</text><text class="num" x="' + (L + R) / 2 + '" y="' + (H - 4) + '" text-anchor="middle">' +
+      return out + '<text class="num" x="' + L + '" y="12">' + (vi ? "tăng so với số đo đầu tiên, K" : "above the first reading, K") + '</text><text class="num" x="' + (L + R) / 2 + '" y="' + (H - 4) + '" text-anchor="middle">' +
         (vi ? "thời gian, phút" : "time in minutes") + "</text>";
     },
   };

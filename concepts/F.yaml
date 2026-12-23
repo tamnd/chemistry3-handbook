@@ -402,6 +402,7 @@
 - id: quantitative-transfer
   term:
     en: quantitative transfer
+    vi: chuyển định lượng
   forms:
     en: [quantitative transfers]
   home: F2/05-making-a-solution/01-weigh-dissolve-rinse-fill
@@ -442,11 +443,13 @@
 - id: reflux
   term:
     en: reflux
+    vi: hồi lưu
   home: F2/06-heat-cold-and-stirring/03-boil-and-lose-nothing
   prerequisites: [heating-bath]
 - id: heating-bath
   term:
     en: heating bath
+    vi: bể gia nhiệt
   forms:
     en: [heating baths]
   home: F2/06-heat-cold-and-stirring/01-heat-comes-from-one-side
@@ -454,11 +457,13 @@
 - id: accumulation-of-reagent
   term:
     en: accumulation
+    vi: sự tích tụ chất phản ứng
   home: F2/06-heat-cold-and-stirring/05-heat-that-comes-late
   prerequisites: []
 - id: scale-up
   term:
     en: scale-up
+    vi: tăng quy mô
   home: F2/06-heat-cold-and-stirring/05-heat-that-comes-late
   prerequisites: [accumulation-of-reagent]
 - id: recrystallization
@@ -1259,6 +1264,7 @@
 - id: token
   term:
     en: token
+    vi: token
   forms:
     en: [tokens]
   home: F5/01-hello-water/02-one-letter-at-a-time
@@ -1266,6 +1272,7 @@
 - id: parser
   term:
     en: parser
+    vi: bộ phân tích cú pháp
   forms:
     en: [parsers]
   home: F5/01-hello-water/03-the-pile-of-open-brackets
@@ -1299,7 +1306,7 @@
 - id: jcamp-dx
   term:
     en: JCAMP-DX
-  home: F5/03-files-from-instruments/03-a-spectrum-in-54-characters
+  home: F5/03-files-from-instruments/03-a-spectrum-in-53-characters
   prerequisites: [metadata]
 - id: lightness
   term:
@@ -1470,3 +1477,192 @@
     en: provenance
   home: F5/13-one-command/01-a-folder-that-explains-itself
   prerequisites: [raw-data, metadata]
+
+# F6 History of Chemistry to 1945
+# The terms are words of the old chemists or tools of the historian. The substances and laws of today have their homes in other volumes.
+- id: residue-analysis
+  term:
+    en: residue analysis
+  home: F6/01-fire-clay-and-metal/01-what-the-pot-remembers
+  prerequisites: []
+- id: smelting
+  term:
+    en: smelting
+  home: F6/01-fire-clay-and-metal/03-stone-into-metal
+  prerequisites: []
+- id: slag
+  term:
+    en: slag
+    vi: xỉ
+  forms:
+    en: [slags]
+  home: F6/01-fire-clay-and-metal/03-stone-into-metal
+  prerequisites: [smelting]
+- id: alchemy
+  term:
+    en: alchemy
+    vi: giả kim thuật
+  home: F6/02-alchemies
+  prerequisites: []
+- id: transmutation
+  term:
+    en: transmutation
+  forms:
+    en: [transmutations]
+  home: F6/02-alchemies
+  prerequisites: [alchemy]
+- id: pseudepigraphy
+  term:
+    en: pseudepigraphy
+  home: F6/02-alchemies
+  prerequisites: []
+- id: primary-source
+  term:
+    en: primary source
+  forms:
+    en: [primary sources]
+  home: F6/03-the-sceptic
+  prerequisites: []
+- id: principle-of-bodies
+  term:
+    en: principle of bodies
+  forms:
+    en: [principles of bodies]
+  home: F6/03-the-sceptic
+  prerequisites: []
+- id: phlogiston
+  term:
+    en: phlogiston
+    vi: phlogiston
+  home: F6/04-phlogiston
+  prerequisites: []
+- id: calx
+  term:
+    en: calx
+  forms:
+    en: [calces]
+  home: F6/04-phlogiston
+  prerequisites: [phlogiston]
+- id: crucial-experiment
+  term:
+    en: crucial experiment
+  forms:
+    en: [crucial experiments]
+  home: F6/04-phlogiston
+  prerequisites: []
+- id: priority
+  term:
+    en: priority
+  home: F6/05-three-people-one-gas
+  prerequisites: [primary-source]
+- id: caloric
+  term:
+    en: caloric
+  home: F6/05-three-people-one-gas
+  prerequisites: []
+- id: equivalent-weight
+  term:
+    en: equivalent weight
+    vi: đương lượng
+  forms:
+    en: [equivalent weights]
+  home: F6/06-atoms-with-weights
+  prerequisites: []
+- id: rule-of-simplicity
+  term:
+    en: rule of greatest simplicity
+  home: F6/06-atoms-with-weights
+  prerequisites: [chemical-formula]
+- id: law-of-dulong-and-petit
+  term:
+    en: law of Dulong and Petit
+    vi: định luật Dulong-Petit
+  home: F6/06-atoms-with-weights
+  prerequisites: [relative-atomic-mass]
+- id: vapour-density-method
+  term:
+    en: vapour density method
+  home: F6/07-karlsruhe
+  prerequisites: [relative-gas-density]
+- id: type-theory
+  term:
+    en: theory of types
+  home: F6/08-the-shape-of-molecules
+  prerequisites: [chemical-formula]
+- id: isomer-counting
+  term:
+    en: counting of isomers
+  home: F6/08-the-shape-of-molecules
+  prerequisites: [constitutional-isomers]
+- id: triad
+  term:
+    en: triad
+    vi: bộ ba nguyên tố
+  forms:
+    en: [triads]
+  home: F6/09-the-table
+  prerequisites: [relative-atomic-mass]
+- id: forecast-by-neighbours
+  term:
+    en: forecast by neighbours
+  forms:
+    en: [forecasts by neighbours]
+  home: F6/09-the-table
+  prerequisites: [periodic-law]
+- id: synthetic-dye
+  term:
+    en: synthetic dye
+    vi: thuốc nhuộm tổng hợp
+  forms:
+    en: [synthetic dyes]
+  home: F6/10-colour-and-money
+  prerequisites: []
+- id: mordant
+  term:
+    en: mordant
+    vi: chất cầm màu
+  forms:
+    en: [mordants]
+  home: F6/10-colour-and-money
+  prerequisites: []
+- id: research-laboratory
+  term:
+    en: research laboratory of a firm
+  forms:
+    en: [research laboratories of firms]
+  home: F6/10-colour-and-money
+  prerequisites: []
+- id: fractional-crystallisation
+  term:
+    en: fractional crystallisation
+    vi: kết tinh phân đoạn
+  home: F6/11-ions-rays-and-bonds
+  prerequisites: []
+- id: x-ray-line
+  term:
+    en: X-ray line
+  forms:
+    en: [X-ray lines]
+  home: F6/11-ions-rays-and-bonds
+  prerequisites: [proton-number]
+- id: dual-use
+  term:
+    en: dual use
+    vi: lưỡng dụng
+  home: F6/12-bread-and-war
+  prerequisites: []
+- id: macromolecular-hypothesis
+  term:
+    en: macromolecular hypothesis
+  home: F6/13-new-matter
+  prerequisites: [polymer]
+- id: credit
+  term:
+    en: credit
+  home: F6/14-who-is-missing
+  prerequisites: [priority]
+- id: survival-of-sources
+  term:
+    en: survival of sources
+  home: F6/14-who-is-missing
+  prerequisites: [primary-source]

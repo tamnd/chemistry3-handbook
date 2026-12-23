@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure a1-04-problem-crowd-to-ph from figs/A1/a1-04-problem-crowd-to-ph.py, function box; fig:spc-problem-crowd -->
-<metadata id="m3-figure">{"name": "a1-04-problem-crowd-to-ph", "source": "figs/A1/a1-04-problem-crowd-to-ph.py", "function": "box", "labels": ["fig:spc-problem-crowd"], "sha256": "7f3640520fda01a168618dd64ce2e65275472c73c90639521f9f00828cd17274", "kind": "particles", "alt": "A box with 50 dots in two shades: 36 light ones with the digit 1 and 14 dark ones with the digit 2. The key says that the digit 1 is H2PO4 with one minus charge and the digit 2 is HPO4 with two."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-problem-crowd-to-ph", "source": "figs/A1/a1-04-problem-crowd-to-ph.py", "function": "box", "labels": ["fig:spc-problem-crowd"], "sha256": "5f0ceb79e38d757dd4efa163b776c2f55097215ddbe090e20432030e58f56a92", "kind": "particles", "alt": "A box with 50 dots in two shades: 36 light ones with the digit 1 and 14 dark ones with the digit 2. The key says that the digit 1 is H2PO4 with one minus charge and the digit 2 is HPO4 with two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-04-lemonade-with-soda from figs/A1/a1-04-lemonade-with-soda.py, function glass; fig:spc-lemonade-soda -->
-<metadata id="m3-figure">{"name": "a1-04-lemonade-with-soda", "source": "figs/A1/a1-04-lemonade-with-soda.py", "function": "glass", "labels": ["fig:spc-lemonade-soda"], "sha256": "495adb152204a6e3df3b8108a39a08a82174ff5c5ab97a6917c86851356f0c8e", "kind": "particles", "alt": "A box with many dots: 88 pale ones with the digit 0, 61 blue ones with the digit 1, one with the digit 2, 60 small grey sodium ions with a plus sign and 3 orange oxonium ions with a plus sign. Below is the count: 63 plus and 63 minus."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-lemonade-with-soda", "source": "figs/A1/a1-04-lemonade-with-soda.py", "function": "glass", "labels": ["fig:spc-lemonade-soda"], "sha256": "3420570ae79f9ce4aa89656d82fc213353a75dfeab03f9c51c762c800809b1e8", "kind": "particles", "alt": "A box with many dots: 88 pale ones with the digit 0, 61 blue ones with the digit 1, one with the digit 2, 60 small grey sodium ions with a plus sign and 3 orange oxonium ions with a plus sign. Below is the count: 63 plus and 63 minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

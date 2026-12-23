@@ -28,7 +28,7 @@ say:
     vi: "Điểm cuối kém chắc chắn hơn, nên bốn điểm kia có tiếng nói lớn hơn. Đường thẳng dốc hơn."
   gone:
     en: "The last point has almost no vote. The line is nearly that of the other four."
-    vi: "Điểm cuối gần như không còn phiếu. Đường thẳng gần như là của bốn điểm kia."
+    vi: "Điểm cuối gần như không còn lá phiếu nào. Đường thẳng gần như là của bốn điểm kia."
 # By hand: the weight is (10/bar) squared. Bar 10: all weights 1, slope 14237.2/9862.8 = 1.4435. Bar 30: weight 1/9, mean of x
 # (292 + 167/9)/(4 + 1/9) = 75.541, slope 1.5900. Without the last point the slope is 1.6707.
 checks:

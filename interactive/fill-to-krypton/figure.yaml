@@ -13,7 +13,7 @@ readout:
     label: {en: "Electrons in the highest shell", vi: "Số electron ở lớp cao nhất"}
     digits: 0
   - key: unpaired
-    label: {en: "Electrons without a partner", vi: "Số electron không ghép cặp"}
+    label: {en: "Electrons without a partner", vi: "Số electron độc thân"}
     digits: 0
 say:
   list:

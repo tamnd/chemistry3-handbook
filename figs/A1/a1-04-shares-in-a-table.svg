@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure a1-04-shares-in-a-table from figs/A1/a1-04-shares-in-a-table.py, function table; fig:spc-shares-table -->
-<metadata id="m3-figure">{"name": "a1-04-shares-in-a-table", "source": "figs/A1/a1-04-shares-in-a-table.py", "function": "table", "labels": ["fig:spc-shares-table"], "sha256": "e17373414a7c8541bb2f6f545256b1223d77fd49ebdb175e9d6a17b86aa3892d", "kind": "drawing", "alt": "A table of the shares in percent. pH 1: 99.3, 0.7, 0, 0. pH 2: 93.1, 6.9, 0, 0. pH 3: 56.9, 42.4, 0.7, 0. pH 4: 10.3, 76.4, 13.3, 0.1. pH 5: 0.5, 35.5, 61.6, 2.5. pH 6: 0, 4.0, 68.5, 27.5. pH 7: 0, 0.1, 19.9, 80.0. pH 8: 0, 0, 2.4, 97.6. Large shares are dark, and the dark fields run from the upper left to the lower right."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-shares-in-a-table", "source": "figs/A1/a1-04-shares-in-a-table.py", "function": "table", "labels": ["fig:spc-shares-table"], "sha256": "1a2a185fd7740c8cf105401dafbd2983f2b2d0831bef7c03fb1da829214ab1bd", "kind": "drawing", "alt": "A table of the shares in percent. pH 1: 99.3, 0.7, 0, 0. pH 2: 93.1, 6.9, 0, 0. pH 3: 56.9, 42.4, 0.7, 0. pH 4: 10.3, 76.4, 13.3, 0.1. pH 5: 0.5, 35.5, 61.6, 2.5. pH 6: 0, 4.0, 68.5, 27.5. pH 7: 0, 0.1, 19.9, 80.0. pH 8: 0, 0, 2.4, 97.6. Large shares are dark, and the dark fields run from the upper left to the lower right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

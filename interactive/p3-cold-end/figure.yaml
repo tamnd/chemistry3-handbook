@@ -33,7 +33,7 @@ say:
     vi: "Hãy nhìn các chữ số cuối. Bảng bắt đầu rời khỏi đường thẳng."
   far:
     en: "The law of T³ is over. The heat capacity climbs more slowly than the line says."
-    vi: "Định luật T³ đã hết hiệu lực. Nhiệt dung tăng chậm hơn đường thẳng."
+    vi: "Quy tắc T³ đã hết hiệu lực. Nhiệt dung tăng chậm hơn đường thẳng."
 # The line is 0.1242/64 times T^3. At 14 K the paper has 4.932, and the line gives 5.33. The miss was computed again in Python.
 checks:
   - in: {T: 3}
