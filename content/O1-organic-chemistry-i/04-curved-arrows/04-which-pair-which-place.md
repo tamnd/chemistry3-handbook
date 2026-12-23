@@ -54,7 +54,7 @@ Take the hydroxide ion as the giver, with one of its three pairs. In @fig:psh-ca
 The same pair goes to a proton in the first row, and to a carbon atom in the second row.
 :::
 
-Both rows have two arrows, and both have the same grammar. In the first row the pair goes to a proton, and in the second row to a carbon atom. How different the two are in the laboratory! The first step happens at nearly every meeting. For the second one you may wait for days in water at room temperature. A proton is small and sits on the outside of its molecule. The carbon atom sits behind three hydrogen atoms, and the pair has to come in from the right side.
+Both rows have two arrows, and both have the same grammar. In the first row the pair goes to a proton, and in the second row to a carbon atom. How different the two are in the laboratory! The first step happens at nearly every meeting. The second one is slower by far, and Chapter 8 shows you how it can be measured. A proton is small and sits on the outside of its molecule. The carbon atom sits behind three hydrogen atoms, and the pair has to come in from the right side.
 
 So you have a rule of thumb for a mixture. When a base can reach an acid proton and a carbon atom, the proton goes first. In Chapter 8 you will use it to answer a question that looks hard: why can you not keep a strong base in alcohol and expect it to stay what it was?
 

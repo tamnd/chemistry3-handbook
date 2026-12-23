@@ -20,7 +20,7 @@ Programs that propose ways to make a medicine use rules of the same kind: which 
 
 Chapters 5 and 6 put the molecule into space, and then the arrow gets a direction. Chapter 7 gives the hills their heights. In Chapter 8 the pair and the place get their names, nucleophile and electrophile, and one single pattern of two arrows fills a whole chapter. Volume O2 sends the pair to the carbon atom of C=O.
 
-Single electrons, and the hook that moves them, come back at the end of Chapter 10 and in O2.
+Single electrons, and the hook that moves them, come back in Chapter 12 and in O2.
 
 ## Other books
 

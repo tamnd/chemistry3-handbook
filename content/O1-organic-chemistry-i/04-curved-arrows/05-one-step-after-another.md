@@ -48,7 +48,7 @@ You can find a catalyst with a pencil. Write the steps one under another, as in 
 The three steps and their sum. Everything that is struck out was there for a while, and the sum does not show it.
 :::
 
-Two sorts of particles cancel. The alcohol with the extra proton and the ion $\ce{(CH3)3C+}$ are *made first and used later*. Such a particle in the middle of a chain is an intermediate. The oxonium ion is *used first and made later*. That is the catalyst. The order tells you which is which, and the sum shows neither of them. So the equation of a reaction can never tell you its mechanism.
+What cancels is of two sorts. The alcohol with the extra proton and the ion $\ce{(CH3)3C+}$ are *made first and used later*. Such a particle in the middle of a chain is an intermediate. The oxonium ion is *used first and made later*. That is the catalyst. One molecule of water is struck out too. It is made in step 1 and used in step 3, but it is the same as all the other water around, so nobody calls it an intermediate. The order tells you which is which, and the sum shows none of these particles. So the equation of a reaction can never tell you its mechanism.
 
 All steps here have a double sign. They can go backward too, and then you read the chain from its end. Water and 2-methylpropene give the alcohol, with the same acid and by the same states. In Chapter 10 you will meet this reaction from the other side.
 
@@ -97,7 +97,7 @@ The dye of turmeric, before and after it has lost one proton. The ring marks the
 :::
 
 ::: figure fig:psh-charge-chain {fig=o1-04-charge-over-the-chain width=1}
-Two drawings of the left half of the dye without its proton. Five short arrows lead from the upper to the lower one. No atom moves, so the sign between the two is $\leftrightarrow$.
+Two drawings of the left half of the dye without its proton. Five short arrows lead from the upper to the lower one. No atom moves, so the sign between the two is $\leftrightarrow$. The water beside them is the hydroxide ion after it took the proton.
 :::
 
 The five arrows are not a step. They only change the drawing. The real ion is neither the upper nor the lower one, and its charge is spread over the whole path. So the loss of one small proton changes the electrons of the whole large molecule. When electrons have a longer way to spread, the molecule takes up another part of the light, and you see another colour. Chapter 11 follows this idea and puts numbers to it. When an acid gives the proton back, the pair is held at one oxygen atom again, and the yellow returns.

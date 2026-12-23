@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure o1-04-never-in-one-flask from figs/O1/o1-04-never-in-one-flask.py, function never_in_one_flask; fig:psh-one-flask -->
-<metadata id="m3-figure">{"name": "o1-04-never-in-one-flask", "source": "figs/O1/o1-04-never-in-one-flask.py", "function": "never_in_one_flask", "labels": ["fig:psh-one-flask"], "sha256": "b8698aae99f389155b62f1bf59d8adaaea1a9a0d2c45c40bb4d95a3c5d07add1", "kind": "drawing", "alt": "Two boxes with a cross between them. A flask with acid: the oxonium ion, a protonated alcohol, a carbon atom with a plus sign, and water, alcohol and HCl. A flask with a strong base: hydroxide, an alkoxide ion, the amide ion, and alcohol and ammonia. Below: oxonium and hydroxide give water with K of 10 to the 14, and oxonium and the amide ion give water and ammonia with K of 10 to the 35."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-never-in-one-flask", "source": "figs/O1/o1-04-never-in-one-flask.py", "function": "never_in_one_flask", "labels": ["fig:psh-one-flask"], "sha256": "98152e6504ae976240d9ca9b6dff5554cb7420eb259c22b312a12b06a2331e32", "kind": "drawing", "alt": "Two boxes with a cross between them. A flask with acid: the oxonium ion, a protonated alcohol, a carbon atom with a plus sign, and water, alcohol and chloride. A flask with a strong base: hydroxide, an alkoxide ion, the amide ion, and alcohol and ammonia. Below: oxonium and hydroxide give water with K of 10 to the 14, and oxonium and the amide ion give water and ammonia with K of 10 to the 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -245,30 +245,32 @@
 <use xlink:href="#glyph-1-1" x="320.903" y="47.391"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="45.694" y="65.249"/>
-<use xlink:href="#glyph-0-12" x="49.776" y="65.249"/>
-<use xlink:href="#glyph-0-9" x="54.618" y="65.249"/>
+<use xlink:href="#glyph-0-0" x="46.777" y="65.249"/>
+<use xlink:href="#glyph-0-12" x="50.859" y="65.249"/>
+<use xlink:href="#glyph-0-9" x="55.701" y="65.249"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="61.371" y="65.249"/>
-<use xlink:href="#glyph-0-0" x="68.044" y="65.249"/>
-<use xlink:href="#glyph-0-6" x="72.126" y="65.249"/>
-<use xlink:href="#glyph-0-15" x="74.949" y="65.249"/>
-<use xlink:href="#glyph-0-10" x="78.941" y="65.249"/>
+<use xlink:href="#glyph-0-4" x="62.454" y="65.249"/>
+<use xlink:href="#glyph-0-0" x="69.126" y="65.249"/>
+<use xlink:href="#glyph-0-6" x="73.209" y="65.249"/>
+<use xlink:href="#glyph-0-15" x="76.031" y="65.249"/>
+<use xlink:href="#glyph-0-10" x="80.024" y="65.249"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="81.746" y="65.249"/>
+<use xlink:href="#glyph-0-21" x="82.829" y="65.249"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="85.936" y="65.249"/>
-<use xlink:href="#glyph-0-17" x="91.179" y="65.249"/>
-<use xlink:href="#glyph-0-16" x="97.45" y="65.249"/>
-<use xlink:href="#glyph-0-21" x="103.971" y="65.249"/>
+<use xlink:href="#glyph-0-18" x="87.019" y="65.249"/>
+<use xlink:href="#glyph-0-17" x="92.262" y="65.249"/>
+<use xlink:href="#glyph-0-16" x="98.533" y="65.249"/>
+<use xlink:href="#glyph-0-21" x="105.054" y="65.249"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="108.169" y="65.249"/>
-<use xlink:href="#glyph-0-19" x="114.69" y="65.249"/>
-<use xlink:href="#glyph-0-22" x="120.46" y="65.249"/>
+<use xlink:href="#glyph-0-19" x="109.252" y="65.249"/>
+<use xlink:href="#glyph-0-22" x="115.023" y="65.249"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-1" x="117.381" y="61.899"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="264.287" y="65.249"/>

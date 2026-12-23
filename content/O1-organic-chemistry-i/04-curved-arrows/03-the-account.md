@@ -90,7 +90,7 @@ What does it mean when a step passes all three? Only that the step is *allowed o
 1. Look at @fig:psh-check-fault. One of the five drawings is right. Which one?
 2. Name the fault of each other drawing. Give the number of electrons or the sum of the charges that shows it.
 3. Mend A, B and D: say from where to where the wrong or missing arrow should go.
-4. The particles before a step have the charges +1, 0 and −1 in all. A friend finds +1 as the total after the step. Do you have to look at the arrows to know that something is wrong?
+4. The particles before a step have the charges +1, 0 and −1. A friend finds +1 as the total after the step. Do you have to look at the arrows to know that something is wrong?
 5. Can a pair arrive at the carbon atom of $\ce{(CH3)3C+}$ without a second arrow? Why?
 :::
 
