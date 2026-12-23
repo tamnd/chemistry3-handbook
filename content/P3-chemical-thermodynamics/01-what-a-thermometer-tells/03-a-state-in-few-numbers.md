@@ -10,10 +10,6 @@ The [system]{.idx} is the part of the world that we study. Everything else is th
 
 Which border is the best? The one that makes your question easy. If you want to know how fast the tea cools, take the tea. If you want to know how much warmer the room gets, take the cup with the tea. If you take the whole room with closed walls, nothing crosses, and the energy inside does not change at all.
 
-::: figure fig:zer-border-of-a-cup {fig=p3-01-border-of-a-cup width=1}
-One cup of hot tea and three borders. The energy that leaves the system is different each time. An arrow out of the tea into the cup crosses the first border and does not cross the second.
-:::
-
 Three things can cross a border: matter, heat and work. We sort systems by what the border lets through.
 
 | Kind of system | Matter | Energy | An example |
@@ -23,6 +19,10 @@ Three things can cross a border: matter, heat and work. We sort systems by what 
 | [isolated]{.idx} | no | no | soup in a good vacuum flask, for a short time |
 
 No real border is perfect. A vacuum flask lets a little heat through, and after a day the soup is cold. For an hour you may call it isolated. This is how we use the three words: they say what we may leave out for the time that matters.
+
+::: figure fig:zer-border-of-a-cup {fig=p3-01-border-of-a-cup width=1}
+One cup of hot tea and three borders. The energy that leaves the system is different each time. An arrow out of the tea into the cup crosses the first border and does not cross the second.
+:::
 
 Note that "closed" is a word about matter. A closed bottle in the sun gets warm.
 
@@ -38,7 +38,7 @@ Try it. Somebody tells you that the volume is 20 L and the temperature 300 K. Th
 
 So the states of 1 mol of a gas form a map with two directions (@fig:zer-two-numbers-enough). A point on the map is a [state]{.idx}. You may name a point by $V$ and $p$, or by $V$ and $T$, or by $T$ and $p$, as you may name a place on a hill by two numbers of different kinds. An equation that ties $p$, $V$ and $T$ together is called an [equation of state]{.idx}. For a thin gas it is $pV = nRT$. For water it is a long formula in a computer program. In both cases it exists, and this is an experience and not a theorem.
 
-::: figure fig:zer-two-numbers-enough {fig=p3-01-two-numbers-enough width=0.75}
+::: figure fig:zer-two-numbers-enough {fig=p3-01-two-numbers-enough width=0.82}
 The map of the states of 1 mol of an ideal gas. Each point is a state. Choose $V$ and $p$, and the line on which you stand gives you $T$.
 :::
 
@@ -59,7 +59,7 @@ One system cut into two equal parts. Some numbers are halved, and some stay.
 
 Divide one extensive quantity by another, and you get an intensive one. Mass divided by volume is the density. Volume divided by amount is the molar volume, $V_\mathrm{m} = V/n$. The small m always stands for "for one mole". It turns a statement about this cylinder into a statement about the substance, and tables are full of such quantities.
 
-::: figure fig:zer-sort {fig=p3-01-sort-the-quantities width=0.9}
+::: figure fig:zer-sort {fig=p3-01-sort-the-quantities width=0.96}
 Twelve quantities in two columns. Below stands the test: put two equal systems together and look at the number again.
 :::
 
@@ -81,7 +81,7 @@ Heat flows through the rod without end, so it is not in equilibrium, even though
 
 We say that a system is in an equilibrium state when it has one temperature and one pressure, nothing flows in it, and nothing changes if we leave it to itself. The map of states has room for such states only. When a gas rushes out of a bottle or a reaction runs in a hot corner, the system leaves the map for a while. It comes back to it at another point. We will use this often: we need not know what happens between two points if we know the points.
 
-::: figure fig:zer-check-which-border {fig=p3-01-check-which-border width=0.72}
+::: figure fig:zer-check-which-border {fig=p3-01-check-which-border width=0.81}
 For question 1. Two borders for one pan.
 :::
 

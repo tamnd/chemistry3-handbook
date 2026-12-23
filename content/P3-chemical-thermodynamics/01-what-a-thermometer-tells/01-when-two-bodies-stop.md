@@ -29,7 +29,7 @@ Now look at the two portions when they have stopped. @fig:zer-what-is-equal puts
 
 What is equal is the thing that you read on a thermometer. We say it the other way round. When two bodies are joined by a wall that lets heat through, and nothing changes in either of them any more, then they have something in common. We *call* it their temperature.
 
-::: figure fig:zer-what-is-equal {fig=p3-01-what-is-equal width=0.9}
+::: figure fig:zer-what-is-equal {fig=p3-01-what-is-equal width=0.96}
 The two portions at the end. Of all the quantities that we can write down, one has the same value on both sides.
 :::
 
@@ -74,7 +74,7 @@ And the paper? It is a net of fibres with much air between them, and air is a po
 
 Can the difference be tested? If the model is right, wood that is cold enough must feel like metal at room temperature. The authors of the study asked 32 people to touch an aluminium block at 22.5 °C and a pine block that they had cooled to 6 °C, the temperature that the model asks for. The people confused the two [@bhattacharjee2020]. The hand measures the flow of heat, and it does this well.
 
-::: figure fig:zer-heat-leaves-the-hand {fig=p3-01-heat-leaves-the-hand width=0.72}
+::: figure fig:zer-heat-leaves-the-hand {fig=p3-01-heat-leaves-the-hand width=0.77}
 How fast heat leaves one square centimetre of skin, from the model of @eq:zer-touch. The steel takes 4.5 times as much as the wood, at every moment. A thin spoon warms up and then takes less, so for a real spoon the upper curve holds only for the first seconds.
 :::
 
@@ -98,7 +98,7 @@ If two bodies are each in thermal equilibrium with a third body, then they are i
 
 Now the thermometer has its right to speak. The law says that all bodies fall into groups. In each group everything is in thermal equilibrium with everything else, and no body is in two groups. So we can put a label on each group, and a label can be a number. This number is the temperature. Without the law, "the temperature of the spoon" would have no meaning, because the answer could change with the thermometer that you use.
 
-::: figure fig:zer-third-body {fig=p3-01-third-body width=0.88}
+::: figure fig:zer-third-body {fig=p3-01-third-body width=0.96}
 The zeroth law. The third body C is small and has a scale on it, and we call it a thermometer. For the nails and the magnet the same conclusion is wrong.
 :::
 
@@ -117,7 +117,7 @@ Two warnings about real thermometers follow from the same picture.
 5. "A thermometer measures the temperature of the thing on which it lies." What does it measure, and what must be true so that the sentence is right?
 :::
 
-::: figure fig:zer-check-ice {fig=p3-01-check-ice-on-two-boards width=0.7}
+::: figure fig:zer-check-ice {fig=p3-01-check-ice-on-two-boards width=0.75}
 For question 3. Both boards have been in the room since yesterday.
 :::
 

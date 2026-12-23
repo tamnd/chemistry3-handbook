@@ -17,7 +17,7 @@ Take toluene, a clear liquid from which coloured threads in thermometers can be 
 
 In a bath of 50 °C one says 46 and the other says 28. Both are correct at 0 and at 100, because we made them so. In between, each liquid goes its own way (@fig:zer-two-liquids-disagree).
 
-::: figure fig:zer-two-liquids-disagree {fig=p3-01-two-liquids-disagree width=0.75}
+::: figure fig:zer-two-liquids-disagree {fig=p3-01-two-liquids-disagree width=0.77}
 What a thermometer with toluene and one with water would show, calculated from tables of their volumes [@nistfluid2026]. The dashed line is the temperature of the bath.
 :::
 
@@ -33,7 +33,7 @@ One bath is always the same: water, ice and steam together in a closed cell. The
 
 Which gas, and how much of it? Let us try three. The second bath is water that boils at the normal pressure of the air, and the table gives $p/p_3$. It is calculated from the best equations for each gas [@nistfluid2026].
 
-::: figure fig:zer-constant-volume {fig=p3-01-constant-volume-thermometer width=0.9}
+::: figure fig:zer-constant-volume {fig=p3-01-constant-volume-thermometer width=0.96}
 A gas thermometer with a constant volume, in two baths. The gauge shows the pressure of 0.0100 mol/L of nitrogen [@nistfluid2026]. The gas in the thin tube is not in the bath, and a careful laboratory corrects for it.
 :::
 
@@ -45,7 +45,7 @@ A gas thermometer with a constant volume, in two baths. The gauge shows the pres
 
 Compare this with the two liquids. They missed each other by 18 degrees. Here the numbers agree in the first three digits, even at 0.04 mol/L. And the smaller the density gets, the better they agree. In each row the ratio changes by equal steps. So we can draw a line through each row and follow it down to the density zero, where no measurement is possible because no gas is left. @fig:zer-gas-line-to-zero does it.
 
-::: figure fig:zer-gas-line-to-zero {fig=p3-01-gas-line-to-zero width=0.92 interactive=gas-line-to-zero}
+::: figure fig:zer-gas-line-to-zero {fig=p3-01-gas-line-to-zero width=0.97 interactive=gas-line-to-zero}
 The ratio of the two pressures against the density in the bulb. Three gases, three lines, one end. The right-hand scale says which temperature you would give the bath if you trusted one bulb [@nistfluid2026].
 :::
 
@@ -80,7 +80,7 @@ The other two scales are only a new zero and a new step (@fig:zer-three-scales).
 $$ t/\mathrm{°C} = T/\mathrm{K} - 273.15. $$ {#eq:zer-celsius}
 A degree Fahrenheit is smaller, 5/9 of a kelvin. To get from Celsius to Fahrenheit, multiply by 1.8 and add 32. Your body at 37 °C has 98.6 °F and 310 K.
 
-::: figure fig:zer-three-scales {fig=p3-01-three-scales width=0.75}
+::: figure fig:zer-three-scales {fig=p3-01-three-scales width=0.82}
 Three scales for the same baths. Only the left one starts where nothing is left to take away.
 :::
 
@@ -92,7 +92,7 @@ A room warms from 20 °C to 25 °C. The change is 5 °C, and it is 5 K. It is no
 
 @eq:zer-gas-thermometer has a zero, and it was not chosen. It is the temperature at which the pressure of a thin gas would be zero. P1 found this point by drawing a line, in @sec:gas-warming. Now look at it with a real bulb. For 0.04 mol/L of nitrogen the pressure falls by 0.0033 bar for each kelvin, evenly, down to 66 K. There the straight line has an end (@fig:zer-cold-end). The nitrogen begins to turn to a liquid, and the pressure falls much faster than the line.
 
-::: figure fig:zer-cold-end {fig=p3-01-cold-end-of-the-line width=0.75}
+::: figure fig:zer-cold-end {fig=p3-01-cold-end-of-the-line width=0.81}
 A closed bulb with 0.04 mol of nitrogen in each litre. Below 66 K a part of it is liquid, and the pressure follows the vapour pressure [@nistfluid2026]. The table ends at 63 K, where the liquid freezes. The dashed line is where a gas would go that never condenses.
 :::
 
@@ -108,11 +108,11 @@ A single bulb of gas cannot measure all temperatures either, and it is slow and 
 5. "20 °C is twice as warm as 10 °C." Find the ratio of the two temperatures that a gas would give.
 :::
 
-::: figure fig:zer-ladder {fig=p3-01-ladder-of-temperatures width=0.9}
+::: figure fig:zer-ladder {fig=p3-01-ladder-of-temperatures width=0.95}
 Some steps of the international scale of 1990, and the instrument that carries the scale from step to step [@bipm2018]. Each step of the ladder doubles the temperature. The boiling points of helium and nitrogen are from another table [@nistfluid2026].
 :::
 
-::: figure fig:zer-check-read-the-ratio {fig=p3-01-check-read-the-ratio width=0.7}
+::: figure fig:zer-check-read-the-ratio {fig=p3-01-check-read-the-ratio width=0.82}
 For question 1. The same bulb in two baths.
 :::
 
