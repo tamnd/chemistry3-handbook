@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.58pt" height="194.47pt" viewBox="0 0 368.58 194.47">
 <!-- figure a2-10-look-here-first from figs/A2/a2-10-look-here-first.py, function look; fig:crs-look-here -->
-<metadata id="m3-figure">{"name": "a2-10-look-here-first", "source": "figs/A2/a2-10-look-here-first.py", "function": "look", "labels": ["fig:crs-look-here"], "sha256": "84ded3cc9901a5079cda3285d752b3eebe5a6148e5c462e47d30f589e80f9bee", "kind": "drawing", "alt": "A sheet with one spot. Step 1 is at the spot. Step 2 is an arrow straight up to the proton signal e at 2.03 ppm. Step 3 is an arrow to the left to the carbon line I at 22.8 ppm. At the right stands the reading: e and I belong together, written 2.03/22.8, first across and then down."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-look-here-first", "source": "figs/A2/a2-10-look-here-first.py", "function": "look", "labels": ["fig:crs-look-here"], "sha256": "b01a3045014e6d7cdb016751fc59471398e165e45e3b078dc5134d3d028ee270", "kind": "drawing", "alt": "A sheet with one spot. Step 1 is at the spot. Step 2 is an arrow straight up to the proton signal e at 2.03 ppm. Step 3 is an arrow to the left to the carbon line I at 22.8 ppm. At the right stands the reading: e and I belong together, written 2.03/22.8, first across and then down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,7 +103,7 @@
 </clipPath>
 </defs>
 <path fill="#ffffff" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 70.59 -179.86 L 221.76 -179.86 L 221.76 -56.52 L 70.59 -56.52 Z M 70.59 -179.86 " transform="matrix(0.997, 0, 0, -0.997, -10.98, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 70.59 -54.34 L 145.62 -54.34 L 148.85 -47.03 L 151.57 -36.2 L 154.26 -32.12 L 156.96 -36.2 L 159.65 -47.03 L 162.91 -54.34 L 221.76 -54.34 " transform="matrix(0.997, 0, 0, -0.997, -10.98, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 70.59 -54.34 L 141.85 -54.34 L 142.39 -54.31 L 142.93 -54.31 L 143.46 -54.25 L 144 -54.2 L 144.54 -54.09 L 145.08 -53.94 L 145.62 -53.72 L 146.16 -53.35 L 146.69 -52.87 L 147.24 -52.21 L 147.77 -51.31 L 148.31 -50.17 L 148.85 -48.79 L 149.42 -47.11 L 149.95 -45.18 L 150.49 -43.06 L 151.03 -40.85 L 151.57 -38.61 L 152.11 -36.54 L 152.65 -34.72 L 153.19 -33.31 L 153.73 -32.43 L 154.26 -32.12 L 154.8 -32.43 L 155.34 -33.31 L 155.88 -34.72 L 156.42 -36.54 L 156.96 -38.61 L 157.49 -40.85 L 158.03 -43.06 L 158.57 -45.18 L 159.11 -47.11 L 159.65 -48.79 L 160.19 -50.17 L 160.76 -51.31 L 161.29 -52.21 L 161.83 -52.87 L 162.37 -53.35 L 162.91 -53.72 L 163.45 -53.94 L 163.99 -54.09 L 164.52 -54.2 L 165.06 -54.25 L 165.6 -54.31 L 166.14 -54.31 L 166.68 -54.34 L 221.76 -54.34 " transform="matrix(0.997, 0, 0, -0.997, -10.98, 2.549)"/>
 <path fill="none" stroke-width="0.598" stroke="#0f6868" stroke-miterlimit="10" d="M 68.94 -179.86 L 68.94 -56.52 " transform="matrix(0.997, 0, 0, -0.997, -10.98, 2.549)"/>
 <path fill="none" stroke-width="2.192" stroke="#0f6868" stroke-miterlimit="10" d="M 68.94 -129.71 L 47.62 -129.71 " transform="matrix(0.997, 0, 0, -0.997, -10.98, 2.549)"/>
 <path fill="none" stroke-width="1.494" stroke="#be123c" stroke-miterlimit="10" d="M 154.26 -122.94 L 154.26 -61.52 " transform="matrix(0.997, 0, 0, -0.997, -10.98, 2.549)"/>

@@ -1,6 +1,6 @@
 """A2, Chapter 10, fig:crs-look-here. One spot of the HSQC map and its two addresses."""
 
-from _a2_10 import CARBON, FULL, GREY, HSQC, PROTON, STRUT, WRONG, figure, page
+from _a2_10 import CARBON, FULL, GREY, HSQC, PROTON, STRUT, WRONG, figure, math, page
 
 
 @figure("a2-10-look-here-first", size=(FULL, 2.75), aspect="auto", kind="drawing",
@@ -11,8 +11,8 @@ def look(c):
     page(c, FULL, 2.75)
     x0, x1, y0, y1, x, y = 2.1, 7.7, 0.35, 4.9, 5.2, 2.2
     c.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color="ink", width=0.7, fill="white")
-    c.path([(x0, y1 + 0.08), (x - 0.32, y1 + 0.08), (x - 0.2, y1 + 0.35), (x - 0.1, y1 + 0.75), (x, y1 + 0.9), (x + 0.1, y1 + 0.75),
-            (x + 0.2, y1 + 0.35), (x + 0.32, y1 + 0.08), (x1, y1 + 0.08)], color=PROTON, width=1.2)
+    near = [x + 0.02 * k for k in range(-30, 31)]
+    c.path([(x0, y1 + 0.08), *((u, y1 + 0.08 + 0.82 * math.exp(-((u - x) / 0.17) ** 2)) for u in near), (x1, y1 + 0.08)], color=PROTON, width=1.2)
     c.segment((x0 - 0.06, y0), (x0 - 0.06, y1), color=CARBON, width=0.6)
     c.segment((x0 - 0.06, y), (x0 - 0.85, y), color=CARBON, width=2.2)
     c.arrow((x, y + 0.25), (x, y1 - 0.05), color=WRONG, width=1.5)
