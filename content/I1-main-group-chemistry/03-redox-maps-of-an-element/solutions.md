@@ -119,7 +119,7 @@ The two ways must agree, and they do. The first shows that there is a hill, the 
 
 (b) $0.780/0.101 = 7.7$. Far below pH 7.55 nearly everything is the acid, and a lower pH brings nothing more. Far above it each unit of pH costs a factor of ten.
 
-(c) "Which species did you count?" The amount added is the same, and the acid is not. The acid disinfects better [@dwi2026]. A second question is as good: how long does the water stay with the chlorine before somebody drinks it? The map has no clock, and the waterworks needs one.
+(c) "Which species did you count?" The amount added is the same, and the acid is not. The acid disinfects better [@dwichlorine2026]. A second question is as good: how long does the water stay with the chlorine before somebody drinks it? The map has no clock, and the waterworks needs one.
 :::
 
 ::: answer exr:fro-back-to-the-line
