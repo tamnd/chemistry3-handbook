@@ -9,7 +9,7 @@ reviewed_by: ""
 Tấm thẻ cuối trong dãy ghi "mol", và bây giờ bạn biết con số trên đó, ai đã chọn nó và nó dùng để làm gì.
 
 - *Từ.* Mol cho biết có bao nhiêu: 6,02 × 10²³. Nó làm công việc của một tá, cho những thứ nhỏ như nguyên tử. Nó không phải khối lượng, cũng không phải thể tích.
-- *Độ lớn.* Một mol tờ giấy vươn xa gấp bốn trăm triệu lần Mặt Trời. Một mol nguyên tử sắt nằm gọn trong một cái thìa.
+- *Độ lớn.* Một mol tờ giấy xếp thành chồng dài gấp bốn trăm triệu lần quãng đường đến Mặt Trời. Một mol nguyên tử sắt nằm gọn trong một cái thìa.
 - *Phép tính.* $N = n\,N_\mathrm{A}$ (@law:doz-number). Từ số mol sang số hạt thì nhân, từ số hạt sang số mol thì chia.
 - *Của cái gì?* Luôn gọi tên thứ được đếm: 1 mol phân tử O₂ có 2 mol nguyên tử O (@law:doz-of-what).
 - *Trong công thức.* Chữ số nhỏ đúng cho một phân tử, cho một tá và cho một mol. Với muối, bạn đếm các cặp ion.
