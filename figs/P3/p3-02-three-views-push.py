@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 W, H = FULL, 2.6
 
 
-@figure("p3-02-three-views-push", size=(W, H), kind="drawing",
+@figure("p3-02-three-views-push", size=(W, H), kind="three-views",
         alt="Three pictures of one push. You see a pump with a warm foot. The particles: molecules hit a wall that comes towards them, and they fly back faster. The symbols: delta U equals q plus w, q is zero, so delta U equals w and is "
             "greater than zero.")
 def views(c):

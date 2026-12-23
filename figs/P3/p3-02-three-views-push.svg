@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p3-02-three-views-push from figs/P3/p3-02-three-views-push.py, function views; fig:acc-three-views -->
-<metadata id="m3-figure">{"name": "p3-02-three-views-push", "source": "figs/P3/p3-02-three-views-push.py", "function": "views", "labels": ["fig:acc-three-views"], "sha256": "017e43b55a1de2bd405166604de24d3be41c3e6b0ed76f8c3bd862a27692212a", "kind": "drawing", "alt": "Three pictures of one push. You see a pump with a warm foot. The particles: molecules hit a wall that comes towards them, and they fly back faster. The symbols: delta U equals q plus w, q is zero, so delta U equals w and is greater than zero."}</metadata>
+<metadata id="m3-figure">{"name": "p3-02-three-views-push", "source": "figs/P3/p3-02-three-views-push.py", "function": "views", "labels": ["fig:acc-three-views"], "sha256": "ca4db84d2e83adadb9ddef50c9a5a42dcfe12eda0937eada1b8de0e7d2c8f655", "kind": "three-views", "alt": "Three pictures of one push. You see a pump with a warm foot. The particles: molecules hit a wall that comes towards them, and they fly back faster. The symbols: delta U equals q plus w, q is zero, so delta U equals w and is greater than zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

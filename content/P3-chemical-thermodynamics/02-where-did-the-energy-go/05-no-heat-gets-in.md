@@ -92,4 +92,8 @@ The formula holds until the first drops appear. Air with water vapour reaches a 
 For question 1. Four events with an ideal gas.
 :::
 
-Now you can answer the question of the first page. The energy that warms the foot of the pump was in your breakfast. It went through the first door of the pump as work, and it leaves through the second one as heat. The gas law did not make it. It has only told us how the pressure, the volume and the temperature must fit together afterwards.
+Now you can answer the question of the first page. The energy that warms the foot of the pump was in your breakfast. It went through the first door of the pump as work, and it leaves through the second one as heat (@fig:acc-chain). The gas law did not make it. It has only told us how the pressure, the volume and the temperature must fit together afterwards.
+
+::: figure fig:acc-chain {fig=p3-02-from-breakfast-to-hand width=0.97}
+The way of the energy. It has the name work at the first door and the name heat at the second one, and between them it has neither.
+:::

@@ -69,7 +69,11 @@ $$ \Delta T = \frac{Ngh}{c}. $$ {#eq:acc-sand}
 
 **The height.** The sand itself fills about 2.5 cm of the tube. So its fall is 47.5 cm and not 50. Measure this in your tube, and calculate with @eq:acc-sand what 100 turns can give at most. For our tube it is 0.63 °C.
 
-**The share.** Subtract the change of the rest trial from both results. Divide by the largest possible value. In the simulation 0.5 of 0.63 is 79 percent for the first 100 turns, and 0.8 of 1.26 is 63 percent for 200.
+**The share.** Subtract the change of the rest trial from both results. Divide by the largest possible value. In the simulation 0.5 of 0.63 is 79 percent for the first 100 turns, and 0.8 of 1.26 is 63 percent for 200. Draw your points into a graph like @fig:acc-sand-graph.
+
+::: figure fig:acc-sand-graph {fig=p3-02-sand-after-turns width=0.97}
+The rise of the sand after 100 and 200 turns, simulated and not measured. The line has no losses. The grey bars show how far the result moves when we change the losses in our program.
+:::
 
 **The uncertainty.** The thermometer shows steps of 0.1 °C, so each reading can be wrong by 0.05 °C from the steps of the display. The difference of two readings then has an uncertainty of about 0.04 °C, if you count each step as equally likely all over ($0.1/\sqrt{12}$ for one reading, times $\sqrt 2$). That is one twelfth of 0.5 °C. The place of the probe in the sand gives a larger error. Read three times, at three places, to see how large it is.
 

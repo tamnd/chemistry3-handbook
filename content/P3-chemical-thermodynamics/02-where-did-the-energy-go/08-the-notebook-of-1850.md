@@ -56,7 +56,11 @@ Do your own work first. A program did the same steps.
 - All forty give 4.17 with an uncertainty of 0.01. Joule took a slightly different way through the numbers and found 4.16.
 - Without the room the first experiment gives 3.57 and the sixth gives 4.15. The first looks as if water were easier to warm. But the cellar was more than 2 °F warmer than the water, and it helped.
 
-Look at the first column of the results again. The raw rises fall from 0.656 to 0.562, and one could think that the paddle got tired. After the correction they jump up and down with no direction. This is how it should be when only chance is left.
+Look at the first column of the results again. The raw rises fall from 0.656 to 0.562, and one could think that the paddle got tired. After the correction they jump up and down with no direction (@fig:acc-room). This is how it should be when only chance is left.
+
+::: figure fig:acc-room {fig=p3-02-room-and-rise width=0.97}
+The six experiments of the table [@joule1850]. Grey: the rise as Joule read it. Red: the rise after the part of the room is taken off. The arrows are this part.
+:::
 
 **What we may not say.** Forty experiments do not make the thermometer right. If its degree is too long by half a percent, all forty are wrong by half a percent. The mean is 0.6 percent below today's value, and its uncertainty from the scatter is only 0.3 percent. Something small and constant is hidden there. We do not know what it is.
 
