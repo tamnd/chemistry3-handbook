@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
 <!-- figure p4-08-through-the-hill from figs/P4/p4-08-through-the-hill.py, function tunnel; fig:pas-through-the-hill -->
-<metadata id="m3-figure">{"name": "p4-08-through-the-hill", "source": "figs/P4/p4-08-through-the-hill.py", "function": "tunnel", "labels": ["fig:pas-through-the-hill"], "sha256": "cd0cae44a83a169ffc027aa6a11588b0ea2dd80eb787157dedf0c5dcf141dc79", "kind": "graph", "alt": "The logarithm of the constant against 1000 over T from 0.7 to 5. The thin line of the count falls almost straight to ten to the minus 19.4. The thick quantum line leaves it near 2, bends, and ends at ten to the minus 17.7. Eight dots lie between 2.2 and 3.3 at the thick line."}</metadata>
+<metadata id="m3-figure">{"name": "p4-08-through-the-hill", "source": "figs/P4/p4-08-through-the-hill.py", "function": "tunnel", "labels": ["fig:pas-through-the-hill"], "sha256": "89ebf4b2d259c2f8d8d2a7269aee51c8e3c7747e7e687748b80a92fa47a86d3b", "kind": "graph", "alt": "The logarithm of the constant against 1000 over T from 0.7 to 5. The thin line of the count falls almost straight to ten to the minus 19.4. The thick quantum line leaves it near 2, bends, and ends at ten to the minus 17.7. Eight dots lie between 2.2 and 3.3 at the thick line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -300,12 +300,12 @@
 <use xlink:href="#glyph-2-5" x="81.447" y="30.079"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-3-4" x="248.925" y="153.074"/>
-<use xlink:href="#glyph-3-5" x="251.751" y="153.074"/>
-<use xlink:href="#glyph-3-6" x="256.501" y="153.074"/>
-<use xlink:href="#glyph-3-6" x="261.348" y="153.074"/>
-<use xlink:href="#glyph-3-7" x="266.196" y="153.074"/>
-<use xlink:href="#glyph-3-8" x="270.194" y="153.074"/>
+<use xlink:href="#glyph-3-4" x="284.898" y="162.037"/>
+<use xlink:href="#glyph-3-5" x="287.724" y="162.037"/>
+<use xlink:href="#glyph-3-6" x="292.474" y="162.037"/>
+<use xlink:href="#glyph-3-6" x="297.321" y="162.037"/>
+<use xlink:href="#glyph-3-7" x="302.169" y="162.037"/>
+<use xlink:href="#glyph-3-8" x="306.167" y="162.037"/>
 </g>
 <g fill="#86198f">
 <use xlink:href="#glyph-3-4" x="147.185" y="155.308"/>

@@ -26,4 +26,4 @@ def eyring(c):
     c.path([f(A, ya), f(A, yb), f(B, yb)], color=PASS, width=1.1)
     c.text(f(A, (ya + yb) / 2 - 0.4), "3.04", pos="left", gap=4, color=PASS)
     c.text(f((A + B) / 2, yb), "0.25", pos="below", gap=4, color=PASS)
-    c.label(f(2.93, -15.75), r"\Delta H^\ddagger = R \cdot \frac{3.04}{0.25 \cdot 10^{-3}\,\mathrm{K}^{-1}} = 101.0\,\mathrm{kJ/mol}", pos="right", gap=0, color=PASS)
+    c.label(f(2.93, -16.05), r"\Delta H^\ddagger = R \cdot \frac{3.04}{0.25 \cdot 10^{-3}\,\mathrm{K}^{-1}} = 101.0\,\mathrm{kJ/mol}", pos="right", gap=0, color=PASS)

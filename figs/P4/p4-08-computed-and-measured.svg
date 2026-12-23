@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure p4-08-computed-and-measured from figs/P4/p4-08-computed-and-measured.py, function constant_of_exchange; fig:pas-computed-and-measured -->
-<metadata id="m3-figure">{"name": "p4-08-computed-and-measured", "source": "figs/P4/p4-08-computed-and-measured.py", "function": "constant_of_exchange", "labels": ["fig:pas-computed-and-measured"], "sha256": "f271e1a6c48f5a9f9d52d990cc4241e54d70f3ae4010d07a69885a9fd85a764d", "kind": "graph", "alt": "The logarithm of the constant from ten to the minus 20 to ten to the minus 10 against the temperature from 200 to 1500 kelvin. A thin line, the count, and a thick line, the quantum computation, meet above 1000 kelvin. In the cold the count is lower, by a factor of 50 at 200 kelvin. Eight dots between 301 and 444 kelvin lie at the thick line."}</metadata>
+<metadata id="m3-figure">{"name": "p4-08-computed-and-measured", "source": "figs/P4/p4-08-computed-and-measured.py", "function": "constant_of_exchange", "labels": ["fig:pas-computed-and-measured"], "sha256": "69f8bc2472b8853dae5656d44b12e05e9bf8a5875c1d2c6ff4bd68b10bf85a06", "kind": "graph", "alt": "The logarithm of the constant from ten to the minus 20 to ten to the minus 10 against the temperature from 200 to 1500 kelvin. A thin line, the count, and a thick line, the quantum computation, meet above 1000 kelvin. In the cold the count is lower, by a factor of 50 at 200 kelvin. Eight dots between 301 and 444 kelvin lie at the thick line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -294,26 +294,26 @@
 <use xlink:href="#glyph-3-4" x="129.425" y="162.617"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-10" x="56.683" y="100.758"/>
-<use xlink:href="#glyph-3-8" x="61.183" y="100.758"/>
-<use xlink:href="#glyph-3-11" x="65.934" y="100.758"/>
-<use xlink:href="#glyph-3-9" x="70.023" y="100.758"/>
-<use xlink:href="#glyph-3-4" x="74.872" y="100.758"/>
-<use xlink:href="#glyph-3-8" x="77.699" y="100.758"/>
-<use xlink:href="#glyph-3-2" x="82.449" y="100.758"/>
+<use xlink:href="#glyph-3-10" x="56.683" y="87.465"/>
+<use xlink:href="#glyph-3-8" x="61.183" y="87.465"/>
+<use xlink:href="#glyph-3-11" x="65.934" y="87.465"/>
+<use xlink:href="#glyph-3-9" x="70.023" y="87.465"/>
+<use xlink:href="#glyph-3-4" x="74.872" y="87.465"/>
+<use xlink:href="#glyph-3-8" x="77.699" y="87.465"/>
+<use xlink:href="#glyph-3-2" x="82.449" y="87.465"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-1" x="91.754" y="100.758"/>
-<use xlink:href="#glyph-3-7" x="95.583" y="100.758"/>
-<use xlink:href="#glyph-3-2" x="100.092" y="100.758"/>
-<use xlink:href="#glyph-3-12" x="107.16" y="100.758"/>
-<use xlink:href="#glyph-3-8" x="111.803" y="100.758"/>
-<use xlink:href="#glyph-3-4" x="116.554" y="100.758"/>
-<use xlink:href="#glyph-3-11" x="119.381" y="100.758"/>
-<use xlink:href="#glyph-3-4" x="123.47" y="100.758"/>
-<use xlink:href="#glyph-3-13" x="126.297" y="100.758"/>
-<use xlink:href="#glyph-3-7" x="128.721" y="100.758"/>
-<use xlink:href="#glyph-3-9" x="133.23" y="100.758"/>
+<use xlink:href="#glyph-3-1" x="91.754" y="87.465"/>
+<use xlink:href="#glyph-3-7" x="95.583" y="87.465"/>
+<use xlink:href="#glyph-3-2" x="100.092" y="87.465"/>
+<use xlink:href="#glyph-3-12" x="107.16" y="87.465"/>
+<use xlink:href="#glyph-3-8" x="111.803" y="87.465"/>
+<use xlink:href="#glyph-3-4" x="116.554" y="87.465"/>
+<use xlink:href="#glyph-3-11" x="119.381" y="87.465"/>
+<use xlink:href="#glyph-3-4" x="123.47" y="87.465"/>
+<use xlink:href="#glyph-3-13" x="126.297" y="87.465"/>
+<use xlink:href="#glyph-3-7" x="128.721" y="87.465"/>
+<use xlink:href="#glyph-3-9" x="133.23" y="87.465"/>
 </g>
 <g fill="#334155">
 <use xlink:href="#glyph-3-2" x="151.04" y="110.856"/>
