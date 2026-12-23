@@ -8,7 +8,7 @@ Two pages from a notebook, drawn for this book. Left, the plan. Right, the next 
 
 The student in this story is invented, but the flask is not. She plans an ether. One half is 2-bromo-2-methylpropane, a carbon atom with three methyl groups and a bromine atom. The other half is the ethoxide ion, a strong nucleophile. The oxygen atom shall come in, and the bromine atom shall go out. She writes the roles under the drawing, as you did in Chapter 8, and she draws two arrows. There is no mistake in her arrows.
 
-The next morning she looks for the ether and finds hardly any. The bromide ion is there, so the bromine atom has left as planned. And the balloon on top of the tube, which was flat in the evening, is full.
+The next morning she looks for the ether and finds hardly any. The bromide ion is there, so the bromine atom has left as planned. And the balloon on top of the tube, which was flat in the evening, is full. It is there for safety: a balloon gives way when a gas comes, and a vessel in which a gas can form is never closed with a stopper.
 
 What is in the balloon? A small sample goes to the mass spectrometer. The gas has the formula $\ce{C4H8}$. It is 2-methylpropene, an alkene that burns easily, and so nobody in the room brings a flame near it. Now compare it with the bromide, $\ce{C4H9Br}$. A bromine atom is missing, and that was the plan. But one hydrogen atom is missing too.
 

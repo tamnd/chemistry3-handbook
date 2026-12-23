@@ -2,7 +2,7 @@
 title: A Base Takes a Proton
 ---
 
-Go back into the flask of the student. An ethoxide ion moves toward the bromide. It carries a pair of electrons, and the carbon atom with the bromine is poor in electrons. But three methyl groups stand around that carbon atom, and the way from behind is closed (@mod:sub-crowding). What the ion meets are hydrogen atoms: nine of them, all on the outside.
+Go back to the flask of the student. An ethoxide ion moves toward the bromide. It carries a pair of electrons, and the carbon atom with the bromine is poor in electrons. But three methyl groups stand around that carbon atom, and the way from behind is closed (@mod:sub-crowding). What the ion meets are hydrogen atoms: nine of them, all on the outside.
 
 You know from @fig:sub-nucleophile-or-base that one pair can do two jobs. It can go to a carbon atom, and it can go to a proton. The first job is nearly impossible here. What happens when the ion does the second one? @fig:eli-three-views shows the flask, the particles and the equation.
 
@@ -49,13 +49,13 @@ One line of the table does not fit this law. Without any ethoxide the stream of 
 
 Now a careful reader objects. The rate says that the base takes part. It does not say that everything happens in one act. Perhaps the base first takes a proton, quickly and back again, many times over. And then, once in a while, the bromine atom leaves from the ion that is left. This story has the same law of the rate. How can you tell the two stories apart?
 
-Heavy hydrogen can. Its nucleus has a neutron beside the proton, and chemists write D for it. Suppose that all the $\ce{O-H}$ hydrogen in the alcohol is heavy. If the proton goes back and forth, then the bromide takes up D from the alcohol on the way back. So you stop the reaction half way and look into the bromide that is still there. In 1945 Skell and Hauser did this with (2-bromoethyl)benzene and ethoxide [@skell1945]. @fig:eli-no-exchange shows what they found: no heavy hydrogen in the rest of the bromide.
+Heavy hydrogen can. Its nucleus has a neutron beside the proton, and chemists write D for it. Suppose that all the $\ce{O-H}$ hydrogen in the alcohol is heavy. If the proton goes back and forth, then the bromide takes up D from the alcohol on the way back. So you stop the reaction half way and look into the bromide that is still there. In 1945 Skell and Hauser did this with (2-bromoethyl)benzene and ethoxide [@skell1945; @dhar1948]. @fig:eli-no-exchange shows what they found: no heavy hydrogen in the rest of the bromide.
 
 ::: figure fig:eli-no-exchange {fig=o1-09-no-exchange-in-the-rest width=1}
 The experiment of 1945. If the proton went back and forth, the bromide that is left would hold heavy hydrogen. It holds none.
 :::
 
-So the proton does not come back. Once it has left, the molecule is on its way to the alkene. Together the two witnesses give the picture of one step.
+So the proton does not come back. Once it has left, the molecule is on its way to the alkene. One step is the simplest picture that fits both witnesses. But one doubt is left. Could the bromide ion stay a little longer and leave in a second step? The two witnesses cannot see this, so keep the question for @sec:eli-heavy.
 
 ::: definition def:eli-e2 {lean="none: a definition, with nothing to prove"}
 **E2.** An E2 reaction is an elimination in one step: the base takes the proton while the double bond forms and the leaving group goes. Two particles take part in this step. E stands for elimination, and 2 for the two particles.
@@ -92,6 +92,8 @@ By @eq:hil-ratio a difference of 4.6 kJ/mol in height gives the factor $e^{4.6/2
 :::
 
 A factor of 6 or 7 says that the bond to this hydrogen atom breaks in the step that sets the rate. A factor near 1 says that it breaks later, or that it does not break at all. In Section 9.4 you will use both answers.
+
+So the bond to hydrogen breaks on the pass. Now the doubt from @sec:eli-one-step. If the halogen left only later, in a second step, it would matter little which halogen it is. So compare 2-bromopropane with 2-chloropropane, both with a strong base in ethanol with 20 % water. From the constants measured at several temperatures, the bromide makes its alkene about 65 times faster at 25 °C [@cooper1948temperature]. The bond to the halogen must be breaking on the pass too. Both bonds break in one step, and this is what the three arrows say.
 
 ## Find the hydrogens {#sec:eli-find}
 
