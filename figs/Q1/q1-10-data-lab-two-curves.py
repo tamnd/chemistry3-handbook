@@ -36,5 +36,5 @@ def curves(c):
     for r, v in SLOPES.items():
         c.point(g(r, v), color=KINETIC, r=2.8, hollow=True)
     text(c, *g(6.15, 0.5), "free atom", GREY, "above left", gap=3)
-    text(c, *g(2.6, 0.80), "points: from slopes", pos="right", gap=0)
-    text(c, *g(2.6, 0.75), "line: exact", KINETIC, "right", gap=0)
+    text(c, *g(2.6, 0.77), "points: from slopes", pos="right", gap=0)
+    text(c, *g(2.6, 0.73), "line: exact", KINETIC, "right", gap=0)

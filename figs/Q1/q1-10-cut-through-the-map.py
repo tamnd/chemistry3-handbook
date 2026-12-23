@@ -30,8 +30,8 @@ def cut(c):
         c.label(f(3.6, v), f"{v:g}", pos="right", gap=2, size="footnotesize")
     text(c, 10.0, 5.95, "density on the line", size="small")
     text(c, *f(1.35, float(NEW(np.array([AT]), np.array([1.35]))[0])), "sum", SQUARE, "above right", gap=3)
-    text(c, 7.5, 0.95, "one edge of the map", pos="right", gap=0)
-    text(c, 12.5, 0.5, "the other edge", pos="left", gap=0)
-    text(c, 7.4, 4.75, "dashed: half", "#4B5563", "right", gap=0)
-    text(c, 7.4, 4.35, "of each atom", "#4B5563", "right", gap=0)
+    text(c, 7.5, 0.95, "one edge", pos="right", gap=0)
+    text(c, 12.5, 0.95, "the other edge", pos="left", gap=0)
+    text(c, 7.4, 4.42, "dashed: half", "#4B5563", "right", gap=0)
+    text(c, 7.4, 4.02, "of each atom", "#4B5563", "right", gap=0)
     assert TOTAL and len(r) == 181

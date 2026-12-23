@@ -3,7 +3,7 @@
 from _q1_10 import GREY, INK, MINUS, NARROW, PLUS, figure, frame, page, text
 
 H = 3.0
-POINTS = ((r"\mathrm{H_2}", 74.1, 4.75, PLUS, "right"), (r"\mathrm{H_2^+}", 105.7, 2.79, PLUS, "right"),
+POINTS = ((r"\mathrm{H_2}", 74.1, 4.75, PLUS, "right"), (r"\mathrm{H_2^+}", 105.7, 2.79, PLUS, "below left"),
           (r"\mathrm{Li_2}", 267.3, 1.056, MINUS, "above"), (r"\mathrm{Li_2^+}", 311, 1.297, MINUS, "below"))
 
 
