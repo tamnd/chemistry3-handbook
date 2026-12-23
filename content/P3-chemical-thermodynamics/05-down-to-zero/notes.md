@@ -30,7 +30,7 @@ Kauzmann's puzzle from @exr:low-glass-law is still discussed. If a liquid could 
 
 ## Where it goes
 
-Chapter 6 makes the slope of @sec:low-slope into an exact law. Chapter 7 draws the lines of many reactions against the temperature, and the slopes are the entropies of this chapter. In volume P6 you count the ways of a gas from its light, and you see where the third power comes from. Volume P5 has the reason for the last bit of motion at zero.
+Chapter 6 makes the slope of @sec:low-slope into an exact law. Chapter 14 draws the lines of many reactions against the temperature, and the slopes are the entropies of this chapter. In volume P6 you count the ways of a gas from its light, and you see where the third power comes from. Volume P5 has the reason for the last bit of motion at zero.
 
 ## Other books
 
