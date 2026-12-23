@@ -55,7 +55,7 @@ Hãy làm xong bảng của bạn trước đã.
 - **Sau mũi tên thứ nhất.** Nguyên tử nitơ vẫn có 8, vì cặp ấy vẫn nằm cạnh nó như trước. Nguyên tử hydrogen bây giờ có 4, mà chỉ có chỗ cho 2. Đây là một chỗ dừng giữa câu. Trong bước thật, hai cặp chuyển chỗ cùng lúc, và không bao giờ có trạng thái như thế này.
 - **Sau mũi tên thứ hai.** Lại là 8, 2 và 8. Không đồng xu nào rời khỏi bàn.
 - **Các điện tích.** Lúc đầu nitơ sở hữu $2 + 3 = 5$ đồng xu và oxygen sở hữu $4 + 2 = 6$, đúng bằng số chúng mang đến. Vì vậy cả hai có điện tích 0. Lúc cuối nitơ sở hữu 4 và có +1, oxygen sở hữu 7 và có −1. Vậy mà không đồng xu nào đi từ phân tử này sang phân tử kia. Sao lại thế? Proton đã đi, và nó mang theo một dấu cộng.
-- **Mũi tên sai.** Ở chữ H không có cặp tự do nào. Ngón tay bạn chạm vào giấy. Không có gì hơn, bạn có thể lấy hai đồng xu của vạch rồi đặt cạnh nitơ. Khi ấy quanh nguyên tử nitơ có 10 đồng xu, quanh nguyên tử hydrogen không có đồng nào, và quanh nguyên tử oxygen có 6. Con số nào cũng sai.
+- **Mũi tên sai.** Ở chữ H không có cặp tự do nào. Ngón tay bạn chạm vào giấy. Nếu không có cách nào hay hơn, bạn có thể lấy hai đồng xu của vạch rồi đặt cạnh nitơ. Khi ấy quanh nguyên tử nitơ có 10 đồng xu, quanh nguyên tử hydrogen không có đồng nào, và quanh nguyên tử oxygen có 6. Con số nào cũng sai.
 
 Vậy đôi tay có tìm ra chỗ khác nhau. Mũi tên đúng cho bạn một thứ để nhấc lên, và để lại cho mỗi nguyên tử đúng số electron mà nó có chỗ chứa.
 
