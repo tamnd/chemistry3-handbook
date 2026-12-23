@@ -21,7 +21,7 @@ Lean checks the mathematics of the shelf and never the chemistry. The strongest 
 | P1 | General Chemistry: The Structure of Matter | undergraduate | 1 | S18 | 460 | Count atoms with a battery and a clock, and predict 40 molecular shapes |
 | P2 | General Chemistry: Reactions and Energy | undergraduate | 1 | P1 | 460 | Measure a rate law in the kitchen and predict a clock reaction |
 | P3 | Chemical Thermodynamics | undergraduate | 2 | P2, F1 | 460 | Compute an equilibrium constant from calorimeter data |
-| P4 | Chemical Kinetics | undergraduate | 2 | P2, F1 | 400 | Take a mechanism from a rate law, and an activation energy from 1921 data |
+| P4 | Chemical Kinetics | undergraduate | 2 | P2, F1 | 724 | Take a mechanism from a rate law, and an activation energy from 1921 data |
 | P5 | Molecular Spectroscopy | undergraduate | 3 | Q1, F7 | 440 | Read the bond length of HCl from its infrared lines |
 | P6 | Statistical Thermodynamics | undergraduate | 3 | P3, Q1 | 420 | Compute an equilibrium constant from spectra alone |
 | P7 | Electrochemistry | undergraduate | 3 | P3, P4 | 420 | Predict the voltage of a cell to a millivolt |
@@ -171,7 +171,7 @@ prereqs: [P2, F1]
 math3: [math3:N4]
 phys3: []
 cas: [67]
-pages: 400
+pages: 724
 status: planned
 ```
 

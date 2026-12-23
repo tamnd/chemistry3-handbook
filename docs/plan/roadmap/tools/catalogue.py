@@ -57,7 +57,7 @@ F16|Research in Chemistry Education|research||340|F13,F14|P2|F17|20
 P1|General Chemistry: The Structure of Matter|undergraduate|1|460|S18|||65,78
 P2|General Chemistry: Reactions and Energy|undergraduate|1|460|P1|N1||65,68,69
 P3|Chemical Thermodynamics|undergraduate|2|460|P2,F1|N2|T1|68,69
-P4|Chemical Kinetics|undergraduate|2|400|P2,F1|N4||67
+P4|Chemical Kinetics|undergraduate|2|724|P2,F1|N4||67
 P5|Molecular Spectroscopy|undergraduate|3|440|Q1,F7||E3|73
 P6|Statistical Thermodynamics|undergraduate|3|420|P3,Q1|P1|T2|69
 P7|Electrochemistry|undergraduate|3|420|P3,P4||E1|72
