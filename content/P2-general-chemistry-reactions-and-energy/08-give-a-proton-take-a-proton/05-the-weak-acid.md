@@ -66,7 +66,7 @@ With paper and a calculator you can avoid the cubic. In vinegar the hydroxide is
 
 ::: example ex:pro-ethanoic (The pH of vinegar)
 Take $c = 0.83$ and $K_\mathrm{a} = 1.74\times10^{-5}$. The positive solution of $h^2 + K_\mathrm{a} h - K_\mathrm{a} c = 0$ is
-$$ h = \frac{-K_\mathrm{a} + \sqrt{K_\mathrm{a}^2 + 4K_\mathrm{a}c}}{2} = \frac{-1.74\times10^{-5} + \sqrt{5.78\times10^{-5}}}{2} = 3.79\times10^{-3}. $$
+$$ h = \frac{-K_\mathrm{a} + \sqrt{K_\mathrm{a}^2 + 4K_\mathrm{a}c}}{2} = \frac{-\qty{1.74e-5}{} + \sqrt{\qty{5.78e-5}{}}}{2} = \qty{3.79e-3}{}. $$
 The pH is 2.42, and this is what the strip says. The part that is split is $3.79\times10^{-3}/0.83 = 0.0046$, or 0.46 percent. Was it right to drop the hydroxide? It is $K_\mathrm{w}/h = 2.6\times10^{-12}$, a billion times less than $h$. Yes.
 
 The same steps for other concentrations give this table, and @fig:pro-split-in-a-thousand draws its last column.
@@ -105,7 +105,7 @@ How much too high the short formula is, for ethanoic acid. Computed from @eq:pro
 
 ::: example ex:pro-short-fails (Where the short formula fails)
 For ethanoic acid with \qty{0.0010}{mol/L} the short formula gives $h = \sqrt{1.74\times10^{-5} \times 0.0010} = 1.32\times10^{-4}$ and pH 3.88. The quadratic gives $1.23\times10^{-4}$ and pH 3.91. Here $c$ is only 58 times $K_\mathrm{a}$. The bound says
-$$ \varepsilon = \frac{1}{2}\sqrt{\frac{1.74\times10^{-5}}{0.0010}} = 0.066, $$
+$$ \varepsilon = \frac{1}{2}\sqrt{\frac{\qty{1.74e-5}{}}{\qty{0.0010}{}}} = \qty{0.066}{}, $$
 and the error is 7 percent.
 :::
 
@@ -139,7 +139,7 @@ A weak base needs no new work. Turn the mirror: the unknown is the hydroxide, an
 
 ::: example ex:pro-ammonia (Ammonia in water)
 What is the pH of ammonia with \qty{0.10}{mol/L}? From @sec:pro-bases we have $\mathrm{p}K_\mathrm{b} = 14.00 - 9.25 = 4.75$ and $K_\mathrm{b} = 1.78\times10^{-5}$. With $x = [\ce{OH-}]$ the balance is $x^2 + K_\mathrm{b}x - K_\mathrm{b}c = 0$, and
-$$ x = \frac{-1.78\times10^{-5} + \sqrt{(1.78\times10^{-5})^2 + 4 \times 1.78\times10^{-5} \times 0.10}}{2} = 1.33\times10^{-3}. $$
+$$ x = \frac{-\qty{1.78e-5}{} + \sqrt{(\qty{1.78e-5}{})^2 + 4 \times \qty{1.78e-5}{} \times \qty{0.10}{}}}{2} = \qty{1.33e-3}{}. $$
 The pOH is 2.88 and the pH is $14.00 - 2.88 = 11.12$. Did you see 2.88 before? It is the pH of ethanoic acid with the same concentration (@fig:pro-ammonia-mirror). The two constants are nearly the same number. This is an accident, and a handy one in the next chapter.
 :::
 

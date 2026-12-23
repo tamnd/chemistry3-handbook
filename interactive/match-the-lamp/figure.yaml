@@ -1,0 +1,56 @@
+# S13, chapter 5. Five lamps with one or two elements in each, and the lines of six elements. A line fits when the lamp has a
+# line less than 1 nm away. The places of the lines are single values from the NIST Handbook of Basic Atomic Spectroscopic
+# Data, in air, as in figs/S13/_s13_05.py. Lamps: 1 = Hg, 2 = He, 3 = Li, 4 = Na + Hg, 5 = Ne.
+inputs:
+  - key: lamp
+    label: {en: "Unknown lamp", vi: "Đèn chưa biết"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: code
+    label: {en: "Element: 1 H, 2 He, 3 Li, 4 Ne, 5 Na, 6 Hg", vi: "Nguyên tố: 1 H, 2 He, 3 Li, 4 Ne, 5 Na, 6 Hg"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: found
+    label: {en: "Lines of the element that the lamp has", vi: "Số vạch của nguyên tố có trong đèn"}
+    unit: ""
+    digits: 0
+  - key: all
+    label: {en: "Lines of the element", vi: "Số vạch của nguyên tố"}
+    unit: ""
+    digits: 0
+  - key: left
+    label: {en: "Lines of the lamp that still have no name", vi: "Số vạch của đèn chưa có tên"}
+    unit: ""
+    digits: 0
+say:
+  "yes":
+    en: "All lines fit, and no line of the lamp is left. You have found the element."
+    vi: "Mọi vạch đều khớp, và không còn vạch nào của đèn. Bạn đã tìm ra nguyên tố."
+  more:
+    en: "All lines of this element are there. But the lamp has more lines. Which other element is in it?"
+    vi: "Mọi vạch của nguyên tố này đều có mặt. Nhưng đèn còn những vạch khác. Trong đèn còn nguyên tố nào nữa?"
+  some:
+    en: "Only a part of the lines fits. This is not the element: a line can stand near another by accident."
+    vi: "Chỉ một phần số vạch khớp. Đây không phải là nguyên tố đó: một vạch có thể tình cờ nằm gần vạch khác."
+  "no":
+    en: "No line fits. This element is not in the lamp."
+    vi: "Không vạch nào khớp. Nguyên tố này không có trong đèn."
+# By hand: 588.19 (Ne) is 0.63 nm from 587.56 (He) and 0.81 nm from 589.00 (Na). 589.59 (Na) is 1.40 nm from 588.19 (Ne).
+checks:
+  - in: {lamp: 1, code: 6}
+    out: {found: 5, all: 5, left: 0, say: "yes"}
+  - in: {lamp: 1, code: 1}
+    out: {found: 0, all: 4, left: 5, say: "no"}
+  - in: {lamp: 2, code: 4}
+    out: {found: 1, all: 16, left: 7, say: some}
+  - in: {lamp: 3, code: 3}
+    out: {found: 3, all: 3, left: 0, say: "yes"}
+  - in: {lamp: 4, code: 5}
+    out: {found: 2, all: 2, left: 5, say: more}
+  - in: {lamp: 5, code: 5}
+    out: {found: 1, all: 2, left: 15, say: some}
