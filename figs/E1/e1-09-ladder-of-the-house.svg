@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.57pt" height="172.41pt" viewBox="0 0 356.57 172.41">
-<!-- figure e1-09-ladder-of-the-house from figs/E1/e1-09-ladder-of-the-house.py, function ladder; no label -->
-<metadata id="m3-figure">{"name": "e1-09-ladder-of-the-house", "source": "figs/E1/e1-09-ladder-of-the-house.py", "function": "ladder", "labels": [], "sha256": "e9f3b0ee664071bd4a7527b6de4028d26f33e2c48e749a8e997ea0e1bb22b659", "kind": "graph", "alt": "A scale of pH from 0 to 14 with eight things: lemon juice from 2.0 to 2.6, vinegar from 2.4 to 3.4, rain at 5.6, tap water at 7.2, baking soda at 8.4, soap from 9 to 10, washing soda at 11.7 and caustic soda at 14. The fields up to pH 2 and from pH 11.5 are marked: there a law takes a product as one that burns the skin."}</metadata>
+<!-- figure e1-09-ladder-of-the-house from figs/E1/e1-09-ladder-of-the-house.py, function ladder; fig:scl-ladder -->
+<metadata id="m3-figure">{"name": "e1-09-ladder-of-the-house", "source": "figs/E1/e1-09-ladder-of-the-house.py", "function": "ladder", "labels": ["fig:scl-ladder"], "sha256": "e9f3b0ee664071bd4a7527b6de4028d26f33e2c48e749a8e997ea0e1bb22b659", "kind": "graph", "alt": "A scale of pH from 0 to 14 with eight things: lemon juice from 2.0 to 2.6, vinegar from 2.4 to 3.4, rain at 5.6, tap water at 7.2, baking soda at 8.4, soap from 9 to 10, washing soda at 11.7 and caustic soda at 14. The fields up to pH 2 and from pH 11.5 are marked: there a law takes a product as one that burns the skin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

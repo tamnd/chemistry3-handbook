@@ -3,7 +3,7 @@ title: Limescale, Rust and Drains
 ---
 
 ::: figure fig:scl-opening {fig=e1-09-kettle-before-and-after width=1}
-Left: the floor of a blue kettle. Everything pale on it came out of the water. Right: one roll of steel wire that lies in a kettle to catch the stone, when it had just been descaled, and after some weeks of use.
+Left: the floor of a blue kettle. Everything pale on it came out of the water. Right: one roll of steel wire that lies in a kettle to catch the stone, when it was freshly descaled, and after some weeks of use.
 :::
 
 Look into an old kettle. This one is dark blue, and you have to search for the blue. Pale layers lie over it like the sheets of a map, and on them lie loose flakes that crunch under a spoon. Nobody put anything into this kettle but water, and the water was clear.
@@ -39,4 +39,4 @@ The answers: a warning; 1 gram; about 550 litres.
 
 Three drops dry on a clean glass. The first is tap water, the second is rain, the third is water from a bottle. Which of them leaves a ring? And if you wanted to take the ring away with one drop of something from the kitchen, what would you choose: oil, dish soap, vinegar or more water?
 
-Write down your answer and your reason. Section 9.1 has the answer for the rings.
+Write down your answer and your reason. The first page of the next section has the answer for the rings.

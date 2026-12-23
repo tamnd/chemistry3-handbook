@@ -126,7 +126,7 @@ Three things that stay away from an acid. Two of them are made of the same subst
 
 A dull spot on marble is no stain, and no cleaner takes it off. The shine was the smooth surface of the crystals, and it has gone with the gas. So the first question at a crust is not "what takes it?" It is "what is *under* it?"
 
-And there is one more thing that the acid must not touch. It never meets bleach, in no bucket, no toilet and no pipe, because the two make a poisonous gas. Section 9.4 has the whole rule, and vinegar counts as an acid there [@poisoncontrolvinegar2026].
+And there is one more thing that the acid must not touch. It never meets bleach, in no bucket, no toilet and no pipe, because the two make a poisonous gas. @sec:scl-rule has the whole rule, and vinegar counts as an acid there [@poisoncontrolvinegar2026].
 
 ::: check chk:stone-from-water
 1. A glass dries after a wash with rain water, another one after a wash with hard tap water. Which one has spots, and what are they made of?

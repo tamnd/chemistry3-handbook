@@ -1,0 +1,71 @@
+# E1, chapter 9. The three questions before a bottle is opened: the dirt, the ground, the label (fig:scl-which-bottle).
+# The still picture is figs/E1/e1-09-which-bottle.py. Dirt: 1 stone, 2 rust, 3 fat, 4 colour, 5 germs. Ground: 1 glass or steel,
+# 2 marble, 3 coloured cloth, 4 not known. No answer names two products, and no answer gives an amount.
+inputs:
+  - key: dirt
+    label: {en: "Dirt, 1 to 5", vi: "Vết bẩn, từ 1 đến 5"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: ground
+    label: {en: "What is under it, 1 to 4", vi: "Bề mặt bên dưới, từ 1 đến 4"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: fits
+    label: {en: "Does the special cleaner fit? 1 yes, 0 no", vi: "Chất tẩy chuyên dụng có hợp không? 1 có, 0 không"}
+    unit: ""
+    digits: 0
+say:
+  acid:
+    en: "An acid takes the stone, and glass and steel can stand a thin one. It is alone, and it never meets bleach."
+    vi: "Acid lấy được đá vôi, còn kính và thép chịu được acid loãng. Chỉ dùng một mình nó, không bao giờ để gặp thuốc tẩy."
+  holder:
+    en: "A chelator holds the iron, and the water takes it away. Read the back first: is hydrofluoric acid in it? Then leave the pack."
+    vi: "Chất tạo chelat giữ lấy sắt và nước cuốn đi. Hãy đọc mặt sau trước: có acid hydrofluoric không? Nếu có thì đừng mua."
+  marble:
+    en: "No. Marble is made of the same substance as limescale, so what takes the crust takes the floor too. Water, dish soap and a cloth."
+    vi: "Không. Đá hoa cùng chất với cặn vôi, nên thứ lấy được cặn cũng ăn mòn mặt đá. Chỉ dùng nước, nước rửa bát và khăn."
+  cloth:
+    en: "It can fit, but the colour of the cloth is a substance too. The label must name the cloth. No chlorine bleach on rust."
+    vi: "Có thể hợp, nhưng màu vải cũng là một chất. Nhãn phải ghi rõ loại vải. Không dùng thuốc tẩy clo cho vết gỉ."
+  soap:
+    en: "Dish soap has the right molecules for fat, and it is the mildest bottle of the house. Try it first on any ground."
+    vi: "Nước rửa bát có đúng loại phân tử để lấy dầu mỡ và là chai dịu nhất trong nhà. Hãy thử nó trước trên mọi bề mặt."
+  bleach:
+    en: "A bleach changes the colour, and the stain is no longer seen. Bleach is used with water and with nothing else."
+    vi: "Thuốc tẩy làm đổi màu nên vết bẩn không còn thấy nữa. Chỉ dùng thuốc tẩy với nước, không với thứ gì khác."
+  both:
+    en: "No. A bleach cannot tell the colour of the stain from the colour of the cloth. It takes both."
+    vi: "Không. Thuốc tẩy không phân biệt được màu của vết bẩn với màu của vải. Nó lấy cả hai."
+  germs:
+    en: "Clean first. Then a disinfectant can reach the germs, for the time that its label gives."
+    vi: "Lau sạch trước. Sau đó chất khử khuẩn mới tới được vi khuẩn, trong khoảng thời gian ghi trên nhãn."
+  stone:
+    en: "Only if the label names natural stone. Until you have read that, use water, dish soap and a cloth."
+    vi: "Chỉ khi nhãn ghi rõ là dùng được cho đá tự nhiên. Trước khi đọc thấy điều đó, hãy dùng nước, nước rửa bát và khăn."
+  wash:
+    en: "A wash with a detergent takes most germs out with the dirt. A disinfectant for cloth says so on its label."
+    vi: "Giặt với bột giặt cuốn phần lớn vi khuẩn đi cùng chất bẩn. Chất khử khuẩn cho vải phải ghi rõ trên nhãn."
+  unknown:
+    en: "You do not know what is under the stain. So take what harms least: water, dish soap and a cloth."
+    vi: "Bạn chưa biết bên dưới là gì. Vậy hãy dùng thứ ít gây hại nhất: nước, nước rửa bát và khăn."
+# By hand from the text of Sections 9.1 to 9.4.
+checks:
+  - in: {dirt: 1, ground: 1}
+    out: {fits: 1, say: acid}
+  - in: {dirt: 1, ground: 2}
+    out: {fits: 0, say: marble}
+  - in: {dirt: 2, ground: 1}
+    out: {fits: 1, say: holder}
+  - in: {dirt: 3, ground: 4}
+    out: {fits: 1, say: soap}
+  - in: {dirt: 4, ground: 3}
+    out: {fits: 0, say: both}
+  - in: {dirt: 5, ground: 2}
+    out: {fits: 0, say: stone}
+  - in: {dirt: 5, ground: 4}
+    out: {fits: 0, say: unknown}
