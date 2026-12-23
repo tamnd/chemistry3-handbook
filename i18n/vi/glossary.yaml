@@ -971,6 +971,11 @@ entries:
     vi: trung vị
     home: F3
     source: GDPT 2018
+  - en: median absolute deviation
+    vi: độ lệch tuyệt đối trung vị
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: histogram
     vi: biểu đồ tần số
     home: F3
@@ -986,6 +991,16 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: weighted mean
+    vi: trung bình có trọng số
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Birge ratio
+    vi: tỉ số Birge
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: interlaboratory trial
     vi: thí nghiệm liên phòng
     home: F3
@@ -996,6 +1011,21 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994, and the policy AR 07 of the accreditation office"
+  - en: isotopic abundance
+    vi: độ phổ biến đồng vị
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: isotope delta
+    vi: delta đồng vị
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard atomic weight
+    vi: nguyên tử khối chuẩn
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: mass fraction
     vi: phần khối lượng
     home: F3
@@ -1267,6 +1297,182 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  # F5 Programming and Data for Chemists
+  - en: program
+    vi: chương trình
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: programming
+    vi: lập trình
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: listing
+    vi: đoạn mã
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: code
+    vi: mã
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: variable
+    vi: biến
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: value
+    vi: giá trị
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: type
+    vi: kiểu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: string
+    vi: xâu kí tự
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: character
+    vi: kí tự
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: loop
+    vi: vòng lặp
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: function
+    vi: hàm
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: test
+    vi: bài kiểm thử
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: test case
+    vi: trường hợp
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: table
+    vi: bảng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: record
+    vi: bản ghi
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: file
+    vi: tệp
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: folder
+    vi: thư mục
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: repository
+    vi: kho mã
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: command
+    vi: lệnh
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: compiler
+    vi: trình biên dịch
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: input
+    vi: đầu vào
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: output
+    vi: kết quả in ra
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: error message
+    vi: thông báo lỗi
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: off-by-one error
+    vi: lỗi lệch một
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stack
+    vi: ngăn xếp
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: parser
+    vi: bộ phân tích cú pháp
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: specification
+    vi: bản đặc tả
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Hill order
+    vi: thứ tự Hill
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: middle dot
+    vi: dấu chấm giữa dòng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: token
+    vi: token
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+    kept: true
+  - en: byte
+    vi: byte
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+    kept: true
+  - en: bit
+    vi: bit
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+    kept: true
+  - en: map
+    vi: map
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+    kept: true
+  - en: slice
+    vi: slice
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+    kept: true
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
@@ -3032,6 +3238,21 @@ entries:
     home: P4
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: signal
+    vi: tín hiệu
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: response time
+    vi: thời gian đáp ứng
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: chord
+    vi: cát tuyến
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P7 Electrochemistry
   - en: Nernst equation
     vi: phương trình Nernst
@@ -3245,6 +3466,31 @@ entries:
     home: A1
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  - en: titrant
+    vi: chất chuẩn độ
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: acid number
+    vi: chỉ số acid
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: speciation
+    vi: sự phân bố các dạng
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: proton balance
+    vi: cân bằng proton
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean charge
+    vi: điện tích trung bình
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # A2 Structure Determination by Spectroscopy
   - en: molecular ion
     vi: ion phân tử
@@ -4281,6 +4527,16 @@ entries:
   - en: static correlation
     vi: tương quan tĩnh
     home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: least squares
+    vi: bình phương tối thiểu
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: coefficient of determination
+    vi: hệ số xác định
+    home: F3
     source: choice of this project
     note: No school or university textbook was opened for this term yet
   - en: p-value
