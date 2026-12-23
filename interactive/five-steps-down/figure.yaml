@@ -1,0 +1,47 @@
+# S15, chapter 8. What is left after equal steps: 100 times (q/100) to the power k, in percent of the promise. The still picture is
+# figs/S15/s15-08-five-steps-down.py, for five steps that keep 90 percent each.
+inputs:
+  - key: k
+    label: {en: "Steps done", vi: "Số bước đã làm"}
+    min: 0
+    max: 5
+    step: 1
+    start: 1
+  - key: q
+    label: {en: "Each step keeps", vi: "Mỗi bước giữ lại"}
+    unit: "%"
+    min: 50
+    max: 95
+    step: 5
+    start: 90
+readout:
+  - key: left
+    label: {en: "Left", vi: "Còn lại"}
+    unit: "%"
+    digits: 1
+  - key: lost
+    label: {en: "Lost in this step", vi: "Mất trong bước này"}
+    unit: "%"
+    digits: 1
+say:
+  start:
+    en: "Nothing has happened yet, and all of the promise is there. Go one step down."
+    vi: "Chưa có gì xảy ra, còn nguyên lượng tính được. Hãy đi xuống một bước."
+  down:
+    en: "Before the next step: will it lose as much as this one, or less?"
+    vi: "Trước khi làm bước tiếp theo: bước đó sẽ mất nhiều như bước này hay ít hơn?"
+  end:
+    en: "The lost parts have become smaller from step to step, because less was there to lose from. Now change how much each step keeps."
+    vi: "Phần mất nhỏ dần qua từng bước, vì còn ít hơn để mất. Bây giờ hãy đổi phần mà mỗi bước giữ lại."
+# By hand: 0.9 five times is 0.59049, and 0.65610 - 0.59049 = 0.06561. 0.8 five times is 0.32768, and 0.4096 - 0.32768 = 0.08192.
+checks:
+  - in: {k: 0, q: 90}
+    out: {left: 100, lost: 0, say: start}
+  - in: {k: 1, q: 90}
+    out: {left: 90, lost: 10, say: down}
+  - in: {k: 5, q: 90}
+    out: {left: 59.049, lost: 6.561, say: end}
+  - in: {k: 5, q: 80}
+    out: {left: 32.768, lost: 8.192, say: end}
+  - in: {k: 3, q: 50}
+    out: {left: 12.5, lost: 12.5, say: down}
