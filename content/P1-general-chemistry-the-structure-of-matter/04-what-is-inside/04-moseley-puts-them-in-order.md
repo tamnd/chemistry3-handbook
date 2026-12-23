@@ -73,7 +73,7 @@ Three pieces of the line of the second family [@moseley1914, Table II]. The upri
 Moseley had no scandium. Where should its strong line be? Scandium has $Z = 21$.
 
 *Solve.* Put the law into $\lambda = c/\nu$:
-$$ \lambda = \frac{\const{c}}{\qty{2.459e15}{Hz} \times (21 - 0.963)^2} = \qty{3.037e-10}{m}. $$
+$$ \lambda = \frac{\const{c}}{\qty{2.459e15}{Hz} \times (21 - \qty{0.963}{})^2} = \qty{3.037e-10}{m}. $$
 
 *Look back.* This is 303.7 pm, between calcium with 336.8 pm and titanium with 275.8 pm. The line has been measured since then, at 303.1 pm [@nistxray2026]. The law, made from other elements, was right to 0.2 percent.
 :::

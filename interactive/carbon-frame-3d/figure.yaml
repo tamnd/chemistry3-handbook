@@ -1,0 +1,55 @@
+# O1, chapter 1. A chain, a branch, a ring and a cage of ten carbon atoms, without the hydrogens. You choose one and turn it.
+# The still picture is figs/O1/o1-01-carbon-frame-3d.py.
+uses: space
+inputs:
+  - key: show
+    label: {en: "1 chain, 2 branch, 3 ring, 4 cage", vi: "1 mạch thẳng, 2 mạch nhánh, 3 vòng, 4 lồng"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: bonds
+    label: {en: "Bonds between carbon atoms", vi: "Số liên kết giữa các nguyên tử carbon"}
+    digits: 0
+  - key: ends
+    label: {en: "Ends", vi: "Số đầu mút"}
+    digits: 0
+  - key: hydrogens
+    label: {en: "Hydrogen atoms that are left out", vi: "Số nguyên tử hydrogen không được vẽ"}
+    digits: 0
+say:
+  chain:
+    en: "Decane. Ten carbons need nine bonds, and the chain has two ends."
+    vi: "Decane. Mười carbon cần chín liên kết, và mạch có hai đầu mút."
+  branch:
+    en: "2-Methylnonane. Nine bonds as well, but one carbon holds three others, and there are three ends."
+    vi: "2-Methylnonane. Cũng có chín liên kết, nhưng một carbon gắn với ba carbon khác, và có ba đầu mút."
+  ring:
+    en: "Cyclodecane. One more bond closes the ring, and no end is left. It costs two hydrogen atoms."
+    vi: "Cyclodecane. Thêm một liên kết thì vòng khép lại và không còn đầu mút nào. Phân tử mất hai nguyên tử hydrogen."
+  cage:
+    en: "Adamantane. Twelve bonds make a cage. Turn it, and look for the place where you see through a ring of six."
+    vi: "Adamantane. Mười hai liên kết tạo thành một cái lồng. Hãy xoay và tìm vị trí mà bạn nhìn xuyên qua một vòng sáu cạnh."
+# Bonds and ends come from the records in structures/ (Python), and the hydrogens from their formulas: C10H22, C10H22, C10H20, C10H16.
+checks:
+  - in: {show: 1, turn: 0, tilt: 0}
+    out: {bonds: 9, ends: 2, hydrogens: 22, say: chain}
+  - in: {show: 2, turn: 30, tilt: 0}
+    out: {bonds: 9, ends: 3, hydrogens: 22, say: branch}
+  - in: {show: 3, turn: 0, tilt: 45}
+    out: {bonds: 10, ends: 0, hydrogens: 20, say: ring}
+  - in: {show: 4, turn: -90, tilt: 10}
+    out: {bonds: 12, ends: 0, hydrogens: 16, say: cage}

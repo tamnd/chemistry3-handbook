@@ -24,7 +24,7 @@ Their unit is the joule per kelvin.
 
 The letter is a part of the name here. How far are the two apart? For an ideal gas we can work it out with the total change.
 
-::: derivation der:var-heat-capacities (The two heat capacities of an ideal gas)
+::: derivation der:var-heat-capacities (The two heat capacities of an ideal gas) {lean="none: the content is step 2, which is physics, and the rest is one slope of the gas law"}
 1. The total change of the internal energy, with $T$ and $V$ as the inputs, is
 $$ \mathrm{d}U = \left(\frac{\partial U}{\partial T}\right)_V \mathrm{d}T + \left(\frac{\partial U}{\partial V}\right)_T \mathrm{d}V. $$
 2. The particles of an ideal gas do not pull on each other. Their energy does not depend on how far apart they are, so the second slope is zero. What is left is $\mathrm{d}U = C_V\,\mathrm{d}T$, on every way.

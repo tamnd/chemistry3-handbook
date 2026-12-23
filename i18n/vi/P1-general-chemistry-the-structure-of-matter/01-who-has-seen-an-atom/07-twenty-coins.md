@@ -100,7 +100,7 @@ Chưa có bạn đọc nào gửi kết quả về. Đây là những nguyên nh
 - **Vị trí trung bình xa 0.** Sau 20 đồng xu, lệch đến khoảng 2 bước vẫn có thể là ngẫu nhiên. Nếu hơn, hãy lắc lâu hơn. Đồng xu nằm bẹp giữa hai bàn tay thì không lật.
 - **Các lượt giống nhau.** Vẫn những đồng xu ấy hiện cùng một mặt. Hãy vừa lắc vừa đếm đến mười.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Cho mặt ngửa tính hai bước sang phải và mặt sấp một bước sang trái. Bây giờ người đi bị trôi. Khi thêm đồng xu, cái nào tăng nhanh hơn: sự trôi hay sự toả rộng?
 - Lấy hai hàng cùng lúc. Một hàng cho các bước trái phải, hàng kia cho các bước tới lui. Đó là chuyến đi trên mặt phẳng, như của hạt Perrin. Sau 16 bước, trung bình của bình phương khoảng cách là bao nhiêu, và bạn cần định lí nào?

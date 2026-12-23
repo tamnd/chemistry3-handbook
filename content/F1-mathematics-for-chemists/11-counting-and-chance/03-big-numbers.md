@@ -16,7 +16,7 @@ The *number* of heads runs away from half. After 100 throws the band is 5 wide t
 
 ## The spread as a share {#sec:cha-relative}
 
-::: derivation der:cha-relative (The relative spread)
+::: derivation der:cha-relative (The relative spread) {lean="none: one division of two results that this chapter has already"}
 A count has the mean $\bar k = Np$ and the spread $\sigma = \sqrt{Np(1-p)}$. Divide:
 $$ \frac{\sigma}{\bar k} = \frac{\sqrt{Np(1-p)}}{Np} = \sqrt{\frac{1-p}{Np}} = \sqrt{\frac{1-p}{\bar k}}. $$
 For a rare event $1-p$ is nearly 1, and the result is as short as it can be:
@@ -111,6 +111,10 @@ $$ \ln N! = \ln 1 + \ln 2 + \ln 3 + \dots + \ln N. $$
 $$ \int_1^N \ln x\,\mathrm{d}x = N \ln N - N + 1. $$
 4. If $N$ is large, nobody misses the 1:
 $$ \ln N! \approx N \ln N - N. $$ {#eq:cha-stirling}
+:::
+
+::: lean der:cha-stirling
+**A computer checked this.** Lean checked how far the strips are from the area. For every $N$ from 1 on, $\ln N!$ is not less than $N\ln N - N + 1$, and it is more by $\ln N$ at most. From $N = 8$ on, @eq:cha-stirling is too low by at most the share $3/N$ of itself. For 1000 particles this is 0.3 %, and for a mole nobody can measure it.
 :::
 
 ::: figure fig:cha-stirling {fig=f1-11-stirling width=1}

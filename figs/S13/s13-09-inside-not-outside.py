@@ -20,7 +20,8 @@ def graphs(outside, inside):
     for z in range(20, 31):
         outside.point((z, PRICE[z]), color=AMBER, r=2.0)
     outside.caption = "outside: the first electron"
-    ph.plot_frame(inside, 19, 31, 0, 11000, "Z", r"\text{packet}", "", "eV", xticks=range(20, 31, 2), yticks=range(0, 10001, 2000))
+    ph.plot_frame(inside, 19, 31, 0, 11000, "Z", r"\text{packet}", "", "eV", xticks=range(20, 31, 2), yticks=range(0, 10001, 2000),
+                  yticklabels=("0", "2000", "4000", "6000", "8000", r"10{,}000"))
     inside.path([(z, 1240 / STRONG[z]) for z in TEN], color=TEAL, width=1.2)
     for z in TEN:
         inside.point((z, 1240 / STRONG[z]), color=TEAL, r=2.0)

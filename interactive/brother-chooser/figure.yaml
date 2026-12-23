@@ -1,0 +1,52 @@
+# O1, chapter 1. The four molecules C4H9Br without their hydrogens. You choose one and turn it. A ring marks the carbon that holds
+# the bromine, and thin rings mark the carbons that touch it. The still picture is figs/O1/o1-01-four-brothers.py.
+uses: space
+inputs:
+  - key: show
+    label: {en: "Which of the four", vi: "Chọn một trong bốn phân tử"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: touch
+    label: {en: "Carbons that touch the marked one", vi: "Số carbon gắn với carbon được đánh dấu"}
+    digits: 0
+  - key: chain
+    label: {en: "Longest chain", vi: "Mạch dài nhất"}
+    digits: 0
+say:
+  first:
+    en: "1-Bromobutane. The marked carbon is the end of a chain of four. Turn it as you like: the two numbers stay."
+    vi: "1-Bromobutane. Carbon được đánh dấu ở đầu một mạch bốn carbon. Bạn xoay thế nào thì hai con số vẫn giữ nguyên."
+  second:
+    en: "2-Bromobutane. The same chain, and the bromine sits beside the end. Two carbons touch the marked one."
+    vi: "2-Bromobutane. Vẫn mạch ấy, nhưng bromine nằm cạnh đầu mạch. Có hai carbon gắn với carbon được đánh dấu."
+  third:
+    en: "1-Bromo-2-methylpropane. A branched skeleton with the bromine at one of its three ends."
+    vi: "1-Bromo-2-methylpropane. Khung phân nhánh, bromine nằm ở một trong ba đầu mút."
+  fourth:
+    en: "2-Bromo-2-methylpropane. The marked carbon is in the middle, and three carbons crowd round it."
+    vi: "2-Bromo-2-methylpropane. Carbon được đánh dấu nằm ở giữa, và ba carbon khác vây quanh nó."
+# By hand from the names: 1, 2, 1, 3 carbons at the marked one, and chains of 4, 4, 3, 3.
+checks:
+  - in: {show: 1, turn: 0, tilt: 0}
+    out: {touch: 1, chain: 4, say: first}
+  - in: {show: 2, turn: 90, tilt: 0}
+    out: {touch: 2, chain: 4, say: second}
+  - in: {show: 3, turn: 0, tilt: -30}
+    out: {touch: 1, chain: 3, say: third}
+  - in: {show: 4, turn: 180, tilt: 90}
+    out: {touch: 3, chain: 3, say: fourth}

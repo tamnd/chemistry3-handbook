@@ -41,6 +41,6 @@ Chương 2 hỏi công thức nói điều gì và giấu điều gì. Chương 
 ## Hãy trò chuyện
 
 1. Một bà cô lớn tuổi gọi mọi thứ bột trắng trong bếp là "soda". Bạn có sửa lời bà không? Bạn sẽ nói gì, và làm gì với các lọ?
-2. Đi xin phiếu chống dihydrogen monoxide có trung thực không? Bạn học sinh làm việc đó chỉ nói những điều đúng. Mẹo nằm ở đâu?
+2. Đi xin người ta phản đối dihydrogen monoxide có trung thực không? Bạn học sinh làm việc đó chỉ nói những điều đúng. Mẹo nằm ở đâu?
 3. Bốn tác giả bỏ đi hàng trăm cái tên mà người ta yêu thích. Khi *cristaux de lune* trở thành silver nitrate thì ta mất điều gì? Có chỗ nào mà bạn sẽ giữ lại tên cũ không?
 4. Một hệ thống tên gọi nên viết bằng thứ tiếng nào? Năm 1787 đó là tiếng Pháp, có tiếng Latin bên cạnh. Ngày nay ai thấy dễ, ai thấy khó?

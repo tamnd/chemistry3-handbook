@@ -35,7 +35,7 @@ Hãy lấy bút chì vẽ không khí trong một bình rỗng, như bạn sẽ 
 
 *Thực ra là thế này.* Không khí *chính là* các hạt. Nếu giữa chúng lại có không khí thì thứ không khí ấy làm bằng gì? Giữa các phân tử không có gì cả. Ta còn nói được cái không ấy nhiều chừng nào. Trong một lít không khí ở nhiệt độ phòng có $2{,}4\times10^{22}$ phân tử, như bạn tính được nhờ @sec:counting-a-gas. Vậy mỗi phân tử có một chỗ cạnh chừng 3,5 nm, còn bản thân phân tử chỉ rộng bằng khoảng một phần mười chừng ấy.
 
-*Một phép thử.* Lấy một ống tiêm nhựa không có kim, hút đầy không khí và lấy ngón tay bịt miệng ống. Bây giờ hãy ấn pít-tông. Không khí co lại còn một nửa thể tích, và bạn cảm thấy nó đẩy lại. Hút đầy nước thì ấn không nhúc nhích. Trong nước, các phân tử chạm nhau, chẳng còn chỗ trống nào để ép ra. @fig:ato-syringe-test vẽ cả hai.
+*Một phép thử.* Lấy một ống tiêm nhựa không có kim, hút đầy không khí và lấy ngón tay bịt miệng ống. Bây giờ hãy ấn pit-tông. Không khí co lại còn một nửa thể tích, và bạn cảm thấy nó đẩy lại. Hút đầy nước thì ấn không nhúc nhích. Trong nước, các phân tử chạm nhau, chẳng còn chỗ trống nào để ép ra. @fig:ato-syringe-test vẽ cả hai.
 :::
 
 ::: figure fig:ato-air-between {fig=p1-01-air-between width=1}
@@ -53,7 +53,7 @@ Với chất rắn và chất lỏng cũng vậy. Giữa các nguyên tử đồ
 ::: misconception mis:ato-like-the-ball (Nguyên tử trông giống quả cầu trong hình)
 *Vì sao người ta nghĩ vậy.* Sách nào cũng có những quả cầu ấy, mép sắc nét, màu tươi. Trong các cuộc phỏng vấn 48 học sinh, nhiều em thích những mô hình trông giống vật rắn nhất, và phần lớn các em nhỏ tuổi thấy khó tách mô hình ra khỏi nguyên tử [@harrison1996].
 
-*Thực ra là thế này.* Các quả cầu là một tấm bản đồ. Bản đồ thành phố thì phẳng và có đường phố màu đỏ, mà chẳng ai chờ gặp mặt đường nhựa màu đỏ. Quả cầu cho biết nguyên tử ở đâu, chiếm bao nhiêu chỗ và thuộc loại nào. Bức ảnh trong @sec:to-see-with-a-needle cũng là bản đồ, bản đồ của việc electron đi qua dễ hay khó. Màu sắc là quy ước giữa các nhà hoá học: đen cho carbon, đỏ cho oxygen. Những cách vẽ khác thì bỏ bớt những thứ khác.
+*Thực ra là thế này.* Các quả cầu là một tấm bản đồ. Bản đồ thành phố thì phẳng và có đường phố màu đỏ, mà chẳng ai nghĩ mình sẽ gặp một mặt đường màu đỏ. Quả cầu cho biết nguyên tử ở đâu, chiếm bao nhiêu chỗ và thuộc loại nào. Bức ảnh trong @sec:to-see-with-a-needle cũng là bản đồ, bản đồ của việc electron đi qua dễ hay khó. Màu sắc là quy ước giữa các nhà hoá học: đen cho carbon, đỏ cho oxygen. Những cách vẽ khác thì bỏ bớt những thứ khác.
 
 *Một phép thử.* Với mỗi hình trong sách này, hãy hỏi hai câu. Nó muốn cho thấy điều gì? Trong đó, cái gì chỉ là màu tô?
 :::

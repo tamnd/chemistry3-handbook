@@ -1,0 +1,1 @@
+- Fixed: the table of quantities of P2 gives a letter the meaning that it has in its chapter: r is the rate of reaction in Chapter 7, I is the ionic strength in Chapter 9, and four other letters no longer show a quantity of P1.

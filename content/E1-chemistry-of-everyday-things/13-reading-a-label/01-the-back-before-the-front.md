@@ -27,7 +27,7 @@ Six fields on the back of a cosmetic. The order and the place change from pack t
 5. **What to be careful with?** Warnings, and the time for which it keeps.
 6. **Who made it, and when?** The name and address of somebody who answers for it, and a batch number.
 
-The last field looks like the most boring one. It is the one that you need when something is wrong. A batch is all that came out of one kettle on one day. If one kettle had a fault, the number tells which tubes have to come back. So when you ask a shop or a pharmacy about a product, have the pack in your hand. In an emergency the call comes first, and somebody else brings the pack.
+The last field looks like the most boring one. It is the one that you need when something is wrong. A batch is all that came out of one kettle on one day. If one kettle had a fault, the number tells which tubes have to come back. So when you ask a shop or a pharmacy about a product, have the pack in your hand. In an emergency help comes first, and somebody else brings the pack (@sec:cla-strong-and-small).
 
 For a cosmetic in the European Union, Article 19 of one regulation asks for five of the six [@eucosmetics2026]. The first one is asked for only when the look does not tell what the thing is for. How much to use and how often is mostly a word of the maker, unless it belongs to being careful. A cosmetic is a product for the outside of the body, or for the teeth and the mouth, that cleans, protects or perfumes it, or changes how it looks. So soap, toothpaste and sunscreen count, and not only make-up.
 

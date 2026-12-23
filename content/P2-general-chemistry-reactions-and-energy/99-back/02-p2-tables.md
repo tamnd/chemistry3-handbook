@@ -226,4 +226,4 @@ The solubility products of nine solids stand where you need them, in @sec:solubi
 
 ## Potentials
 
-The ladder with the standard potentials of twenty halves is in the summary of Chapter 11 (@sec:ele-ladder-in-numbers). All of them come from the same table of energies, by $E^\circ = -\Delta G^\circ/zF$ (@sec:voltage-is-gibbs). So a potential, an equilibrium constant and an energy of this volume never quarrel.
+The ladder with the standard potentials of twenty halves is in the summary of @sec:ele-ladder-in-numbers. All of them come from the same table of energies, by $E^\circ = -\Delta G^\circ/zF$ (@sec:voltage-is-gibbs). So a potential, an equilibrium constant and an energy of this volume never quarrel.

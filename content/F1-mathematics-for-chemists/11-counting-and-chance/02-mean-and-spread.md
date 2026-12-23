@@ -93,6 +93,10 @@ So from a single number $\bar k$ you can write down all bars, if you have the fi
 $$ P(k) = \frac{\bar k^{\,k}}{k!}\,\mathrm{e}^{-\bar k}. $$ {#eq:cha-poisson}
 :::
 
+::: lean der:cha-spread
+**A computer checked this.** Lean added over all counts from 0 to $N$, each with its chance from @eq:cha-binomial. It checked that the mean is $Np$ and that the mean of the squared distances is $Np(1-p)$, for any number of places and any chance. For @der:cha-rare it let $N$ grow and $p$ shrink so that $Np$ comes to a fixed mean. Then the chance of each count comes to @eq:cha-poisson. This is a statement about a limit. It does not say how good the short law is for a given $N$.
+:::
+
 This is the [distribution of Poisson]{.idx}. The ratio tells you its form without any computing. As long as $k$ is smaller than the mean, each bar is higher than the one before. Beyond the mean they fall, and faster and faster.
 
 ## The verdict on the tape {#sec:cha-intervals}

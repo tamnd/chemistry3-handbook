@@ -94,7 +94,7 @@ $$ 1\mathrm{s}^2\,2\mathrm{s}^2\,2\mathrm{p}^6\,3\mathrm{s}^2\,3\mathrm{p}^3. $$
 Check the sum: $2 + 2 + 6 + 2 + 3 = 15$. The three electrons in 3p have three rooms, so each has its own, and phosphorus has three unpaired electrons. In shells this is 2, 8, 5, and Chapter 6 would write the same.
 :::
 
-The inner part is the same again and again. The first ten electrons of phosphorus sit as in neon. So we write [Ne] for them, and phosphorus becomes $[\ce{Ne}]\,3\mathrm{s}^2\,3\mathrm{p}^3$. @fig:roo-short-with-noble-gas shows the step for sodium.
+The inner part is the same again and again. The first ten electrons of phosphorus sit as in neon. So we write [Ne] for them, and phosphorus becomes $[\ce{Ne}]\,3\mathrm{s}^2\,3\mathrm{p}^3$. Only a *noble gas* stands in such brackets, one of the gases in the last column of the table: helium, neon, argon, krypton and those below. @fig:roo-short-with-noble-gas shows the step for sodium.
 
 ::: figure fig:roo-short-with-noble-gas {fig=s13-07-short-with-noble-gas width=1}
 A noble gas in brackets stands for all its electrons. What comes after it is what other atoms meet first.

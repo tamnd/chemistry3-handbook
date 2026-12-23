@@ -36,7 +36,7 @@ How old a bone looks when one part in a hundred of its carbon is new. Young bone
 :::
 
 ::: note {for=history}
-*The start was not always the same.* The air has not always had the same share of carbon-14. So nobody trusts the simple calculation. The result is compared with things whose age is known in another way. The best of them is wood, because one can count the rings of a tree. Rings of old trees, one laid over the next, reach back about 13 900 years. Older times need other things, such as layers in lakes and corals [@reimer2020].
+*The start was not always the same.* The air has not always had the same share of carbon-14. So nobody trusts the simple calculation. The result is compared with things whose age is known in another way. The best of them is wood, because one can count the rings of a tree. Rings of old trees, one laid over the next, reach back about 13,900 years. Older times need other things, such as layers in lakes and corals [@reimer2020].
 :::
 
 ## The clock in a rock {#sec:dec-rocks}

@@ -42,7 +42,7 @@ The table gives the mass numbers of all atoms of the elements 1 to 20 that natur
 1. Draw two axes. $Z$ goes to the right from 0 to 20, and $N$ goes up from 0 to 28. One square of the paper is one step.
 2. Find $N = A - Z$ for each mass number, and draw a dot. Draw a small star for the two that decay.
 3. Draw a straight line through all points with $N = Z$. How many dots lie on it? How many lie below it?
-4. How many elements have only one stable atom? Write down their atomic numbers. What do these numbers have in common, except for one?
+4. How many elements have only one stable atom? Write down their proton numbers. What do these numbers have in common, except for one?
 5. Look for a height $N$ without any dot.
 
 :::
@@ -57,7 +57,7 @@ The atoms that nature has for the elements 1 to 20. Full dots are stable. Rings 
 
 - **A narrow band.** Up to calcium the points stay close to the line $N = Z$. Thirteen of the 45 stable atoms are on it. Calcium-40 is the last stable nucleus on the line.
 - **Below the line.** Only two dots lie there, hydrogen-1 and helium-3. All others have at least as many neutrons as protons.
-- **Only one.** Five elements have only one stable atom: beryllium, fluorine, sodium, aluminium and phosphorus. Their atomic numbers are 4, 9, 11, 13 and 15. All are odd except for the 4. An odd number of protons seems to leave less choice. No element with an odd number has more than two stable atoms on your map.
+- **Only one.** Five elements have only one stable atom: beryllium, fluorine, sodium, aluminium and phosphorus. Their proton numbers are 4, 9, 11, 13 and 15. All are odd except for the 4. An odd number of protons seems to leave less choice. No element with an odd number has more than two stable atoms on your map.
 - **Empty heights.** No dot is at $N = 19$, and none at $N = 21$ except for a star. Nor is there one at $N = 25$ or 27.
 
 What does the picture *not* say? It does not say how common each atom is. Helium-3 and helium-4 have equal dots, but of a million helium atoms in the air only about two are helium-3. The map also does not say *why* the band is narrow. And it stops at 20. For gold the point would be at $Z = 79$ and $N = 118$, high above the line.
