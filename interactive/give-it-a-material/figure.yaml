@@ -1,0 +1,45 @@
+# S1, chapter 1. The child gives a teapot one of six materials and sees it after hot tea. The model holds which of them are
+# still a pot. The still picture is figs/S1/s1-01-give-it-a-material.py, with the six pots side by side in the same order.
+inputs:
+  - key: material
+    label: {en: "Make the pot of another material", vi: "Làm cái ấm bằng vật liệu khác"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: good
+    label: {en: "Good pots in the picture", vi: "Số ấm tốt trong hình"}
+    digits: 0
+say:
+  chocolate:
+    en: "Chocolate. It goes soft when it gets warm, and the tea runs out."
+    vi: "Sô-cô-la. Gặp nóng, nó mềm ra, và trà chảy ra ngoài."
+  paper:
+    en: "Paper. It gets wet and weak, and a hole opens."
+    vi: "Giấy. Nó ướt và yếu đi, rồi thủng một lỗ."
+  wool:
+    en: "Wool. The tea drips out through little holes."
+    vi: "Len. Trà nhỏ giọt ra ngoài qua những lỗ nhỏ."
+  ice:
+    en: "Ice. The pot gets smaller, and the tea gets cold."
+    vi: "Nước đá. Cái ấm nhỏ dần, và trà nguội đi."
+  pottery:
+    en: "Pottery. It stays hard and holds the tea. This is a good pot."
+    vi: "Sứ. Nó vẫn cứng và giữ được trà. Đây là một cái ấm tốt."
+  metal:
+    en: "Metal, with a cool handle of wood. It stays hard and holds the tea. This is a good pot."
+    vi: "Kim loại, có tay cầm bằng gỗ không bị nóng. Nó vẫn cứng và giữ được trà. Đây là một cái ấm tốt."
+checks:
+  - in: {material: 1}
+    out: {good: 0, say: chocolate}
+  - in: {material: 2}
+    out: {good: 0, say: paper}
+  - in: {material: 3}
+    out: {good: 0, say: wool}
+  - in: {material: 4}
+    out: {good: 0, say: ice}
+  - in: {material: 5}
+    out: {good: 1, say: pottery}
+  - in: {material: 6}
+    out: {good: 1, say: metal}

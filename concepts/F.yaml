@@ -980,6 +980,7 @@
 - id: wedge-drawing
   term:
     en: wedge drawing
+    vi: công thức nét nêm
   forms:
     en: [wedge drawings]
   home: F4/06-drawing-in-depth/01-wedges
@@ -987,6 +988,7 @@
 - id: newman-projection
   term:
     en: Newman projection
+    vi: công thức chiếu Newman
   forms:
     en: [Newman projections]
   home: F4/06-drawing-in-depth/03-along-the-bond
@@ -994,6 +996,7 @@
 - id: chair-form
   term:
     en: chair form
+    vi: dạng ghế
   forms:
     en: [chair forms]
   home: F4/06-drawing-in-depth/04-the-chair
@@ -1001,6 +1004,7 @@
 - id: fischer-projection
   term:
     en: Fischer projection
+    vi: công thức chiếu Fischer
   forms:
     en: [Fischer projections]
   home: F4/06-drawing-in-depth/05-fischer
@@ -1008,6 +1012,7 @@
 - id: haworth-projection
   term:
     en: Haworth projection
+    vi: công thức chiếu Haworth
   forms:
     en: [Haworth projections]
   home: F4/06-drawing-in-depth/06-rings-of-sugar
@@ -1015,6 +1020,7 @@
 - id: fishhook-arrow
   term:
     en: fishhook arrow
+    vi: mũi tên nửa đầu
   forms:
     en: [fishhook arrows]
   home: F4/07-arrows/04-half-an-arrow-and-a-double-one

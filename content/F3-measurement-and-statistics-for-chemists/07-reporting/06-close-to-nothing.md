@@ -32,7 +32,7 @@ People have found several ways around the odd-looking number. Each throws someth
 One result and three ways to write less of it. For each way the picture shows what a reader still knows: the value, the doubt, and how well the test could see.
 :::
 
-If a law or a customer asks for "less than", give it, but keep the value and its uncertainty beside it. Laboratories have a fixed procedure for such a limit, the detection limit. It is a subject for A1, the volume on analytical chemistry.
+If a law or a customer asks for "less than", give it, but keep the value and its uncertainty beside it. Laboratories have a fixed procedure for such a limit, the [detection limit]{.idx}. It is a subject for A1, the volume on analytical chemistry.
 
 ## The mean of what was hidden {#sec:rep-mean-of-hidden}
 

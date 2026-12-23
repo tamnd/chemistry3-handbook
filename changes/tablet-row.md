@@ -1,0 +1,1 @@
+- Safety: the effervescent vitamin C tablet is a new material for home labs from the middle school on (`style/materials.yaml`): at most three tablets, and six in the first university years, with an adult, one tablet in one open cup, never in a vessel with a lid, never a tablet with a medicine in it, and nobody drinks it.

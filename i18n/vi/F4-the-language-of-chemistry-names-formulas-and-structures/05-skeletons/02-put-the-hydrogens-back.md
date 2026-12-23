@@ -64,7 +64,7 @@ Vanillin ở dạng khung, và với số hydrogen ẩn ghi ở từng carbon. B
 
 ## Carbon có năm liên kết {#sec:ske-five}
 
-Cũng phép đếm ấy tìm ra lỗi hay gặp nhất trong các hình vẽ tay. Nếu các vạch ở một đỉnh cộng lại thành năm thì $4 - 5$ cho số hydrogen bằng âm một, tức là hình vẽ sai. @fig:ske-five-bonds có bốn trường hợp như thế. Lớp vỏ ngoài của carbon có chỗ cho bốn cặp electron dùng chung, cặp thứ năm không vào được.
+Cũng phép đếm ấy tìm ra lỗi hay gặp nhất trong các hình vẽ tay. Nếu các vạch ở một đỉnh cộng lại thành năm thì $4 - 5$ cho số hydrogen bằng âm một, tức là hình vẽ sai. @fig:ske-five-bonds có bốn trường hợp như thế. Lớp electron ngoài cùng của carbon có chỗ cho bốn cặp electron dùng chung, cặp thứ năm không vào được.
 
 ::: figure fig:ske-five-bonds {fig=f4-05-five-bonds width=1}
 Bốn hình vẽ sai, mỗi hình kèm một cách sửa. Ở hình thứ nhất, vạch đôi trong vòng rất dễ bị bỏ qua. Ở hình thứ ba, các chữ nói $\ce{CH3}$, và hai vạch thêm hai liên kết nữa vào ba liên kết ấy.
@@ -72,13 +72,13 @@ Bốn hình vẽ sai, mỗi hình kèm một cách sửa. Ở hình thứ nhất
 
 Năm vạch đơn ở cùng một đỉnh thì đập ngay vào mắt, như ở hình thứ hai trong @fig:ske-five-bonds. Ba hình kia dễ lọt hơn, và chúng có một điểm chung: một phần số liên kết trông không giống một cái vạch. Nó nằm ở nét thứ hai của vạch đôi, hoặc ở số 3 bé xíu trong $\ce{CH3}$. Vậy khi soát lại một hình vẽ, hãy nhìn hai chỗ này trước: đỉnh của vòng có vạch đôi, và các chữ cái nằm giữa mạch.
 
-Có thể có nhiều cách sửa. Hình có vòng chỉ cho thấy là có gì đó sai. Nó không nói được người vẽ định vẽ phân tử nào.
+Có thể có nhiều cách sửa. Hình bị khoanh chỉ cho thấy là có gì đó sai. Nó không nói được người vẽ định vẽ phân tử nào.
 
 ## Điện tích làm đổi phép đếm {#sec:ske-charge}
 
 Có những đỉnh mang dấu cộng hoặc dấu trừ. Bạn sẽ gặp chúng ở Chương 7, khi chúng xuất hiện trong chốc lát giữa một phản ứng. Chúng giấu gì?
 
-Hãy đếm electron. Nguyên tử carbon có bốn electron ở lớp vỏ ngoài, mỗi electron cho một liên kết. Mang dấu cộng nghĩa là nó đã mất một electron, còn ba, và tạo ba liên kết. Mang dấu trừ thì nó có năm. Hai trong số đó đi với nhau thành một cặp electron tự do, ba electron còn lại tạo ba liên kết. Vậy dấu nào thì con số cũng như nhau, và @fig:ske-charge có các ví dụ:
+Hãy đếm electron. Nguyên tử carbon có bốn electron ở lớp ngoài cùng, mỗi electron cho một liên kết. Mang dấu cộng nghĩa là nó đã mất một electron, còn ba, và tạo ba liên kết. Mang dấu trừ thì nó có năm. Hai trong số đó đi với nhau thành một cặp electron tự do, ba electron còn lại tạo ba liên kết. Vậy dấu nào thì con số cũng như nhau, và @fig:ske-charge có các ví dụ:
 $$ \text{số hydrogen ẩn ở } \ce{C+} \text{ hoặc } \ce{C-} = 3 - \text{số vạch}. $$
 
 ::: figure fig:ske-charge {fig=f4-05-charge-changes-count width=1}

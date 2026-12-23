@@ -66,7 +66,7 @@ Nói phần trăm mà không nói "của cái gì" thì chẳng nói được g�
 
 Vậy từ công thức ra được phần trăm. Szent-Györgyi thì cần đi ngược lại. Trước hết ông cần chính các phần trăm ấy, và ông gửi tinh thể đến một phòng thí nghiệm ở Tübingen, nơi chỉ cần một mẩu vụn là tìm ra được.
 
-Cách làm là đốt. Trong oxygen tinh khiết, tất cả carbon của chất biến thành $\ce{CO2}$ và tất cả hydrogen biến thành nước. Khí sau đó đi qua hai ống nhỏ, như @fig:mol-burn-and-weigh cho thấy. Ống thứ nhất chứa một thứ muối giữ nước lại, ống thứ hai chứa một hỗn hợp giữ $\ce{CO2}$ lại. Người ta cân từng ống trước và sau. Fritz Pregl đã làm cho cách này chạy được với 2 đến 4 mg chất, trên một cái cân cảm nhận được một phần nghìn miligam [@pregl1923].
+Cách làm là đốt. Trong oxygen tinh khiết, tất cả carbon của chất biến thành $\ce{CO2}$ và tất cả hydrogen biến thành nước. Khí sau đó đi qua hai ống nhỏ, như @fig:mol-burn-and-weigh cho thấy. Ống thứ nhất chứa một thứ muối giữ nước lại, ống thứ hai chứa một hỗn hợp giữ $\ce{CO2}$ lại. Người ta cân từng ống trước và sau. Fritz Pregl đã làm cho cách này dùng được với 2 đến 4 mg chất, trên một cái cân cảm nhận được một phần nghìn miligam [@pregl1923].
 
 ::: figure fig:mol-burn-and-weigh {fig=p1-02-burn-and-weigh width=1}
 Phân tích bằng cách đốt, vẽ giản lược. Các con số là của năm 1928 [@szentgyorgyi1928]. Hai ống bên phải nặng thêm, và nặng thêm bao nhiêu chính là toàn bộ kết quả.

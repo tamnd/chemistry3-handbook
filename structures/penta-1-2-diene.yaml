@@ -1,0 +1,13 @@
+id: penta-1-2-diene
+name: penta-1,2-diene
+formula: C5H8
+charge: 0
+smiles: "C=C=CCC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, 0.6]
+    - [-0.866, 0.1]
+    - [0, -0.4]
+    - [0.866, 0.1]
+    - [1.732, -0.4]

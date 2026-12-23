@@ -58,7 +58,7 @@ Hiệu suất tính chia cho hiệu suất in, với 569 sản phẩm có cả h
 
 Vậy một cái máy đã đọc hàng nghìn bản hướng dẫn vẫn mắc đúng lỗi của @sec:wrong-ideas-about-the-limit. Nó lấy lượng chất nhỏ hơn mà không hỏi đến hệ số. Đáp số của nó trông cũng chính xác như mọi đáp số khác. Cách đề phòng thì vẫn như với tinh thể ướt. Hiệu suất trên 100 phần trăm là một tin báo.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Bỏ hết các hiệu suất trên 100 ở hàng thứ hai. Bây giờ hình dạng của nó có giống hàng thứ nhất không? Những lỗi nào của chương trình vẫn còn trong đó mà không có gì báo cho bạn?
 - Giả sử một chuỗi có ba bước, bước nào cũng có hiệu suất in chính giữa. Hiệu suất của cả chuỗi là bao nhiêu?

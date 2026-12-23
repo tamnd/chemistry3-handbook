@@ -1,0 +1,3 @@
+- Added: The frame of volume A1, Quantitative Analysis: the notation and the quantities of the volume, 37 new concepts with Vietnamese terms for most of them, and the first helpers for its figures: the strip of the seven verbs, maps of ideas and the shared numbers.
+- Changed: The plan of A1: Chapters 1 and 11 are built and counted first, the tables of the oxygen in water and of the silver chloride of 1905 are opened and named, and the word activity keeps its home in P3.
+- Changed: The home labs of the plan of A1 follow the safety reading: no washing soda in an open saucer, no foil in water, no sugar in the blue unknown, sand into the bin, and a battery scale only.

@@ -25,7 +25,7 @@ We use only the direction of each difference and not its size.
 
 1. The 4 equal pairs speak for neither side, so we leave them out. There remain 46 pairs.
 2. If nothing changed, each pair goes down or up with the chance $\frac12$, and no pair knows of the others. So each row of 46 signs is equally likely. There are $2^{46} = 70{,}368{,}744{,}177{,}664$ rows.
-3. How many of these rows have 8 ups or fewer? There is one row without any up, there are 46 rows with one up, $46 \cdot 45/2 = 1035$ rows with two, and so on up to eight. The sum is 325 374 515.
+3. How many of these rows have 8 ups or fewer? There is one row without any up, there are 46 rows with one up, $46 \cdot 45/2 = 1035$ rows with two, and so on up to eight. The sum is 325,374,515.
 4. A count of 38 ups and 8 downs would have made us equally suspicious. So we take these rows too, and that doubles the number.
 5. The chance is the share of these rows among all rows:
 $$ P = \frac{2 \cdot 325{,}374{,}515}{2^{46}} = 9.2\times10^{-6}. $$ {#eq:tru-signs}

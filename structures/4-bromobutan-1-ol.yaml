@@ -1,0 +1,14 @@
+id: 4-bromobutan-1-ol
+name: 4-bromobutan-1-ol
+formula: C4H9BrO
+charge: 0
+smiles: "OCCCCBr"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [2.165, -0.25]
+    - [1.299, 0.25]
+    - [0.433, -0.25]
+    - [-0.433, 0.25]
+    - [-1.299, -0.25]
+    - [-2.165, 0.25]

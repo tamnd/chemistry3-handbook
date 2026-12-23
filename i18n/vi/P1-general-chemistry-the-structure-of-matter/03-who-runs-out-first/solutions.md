@@ -181,10 +181,10 @@ Hiệu suất của một chuỗi là một tích. Tích thay đổi thế nào 
 :::
 
 ::: answer exr:lim-find-coefficients
-1. A ở lần chạy 1 và 5, B ở lần 3, và cả hai ở lần 2 và 4. 2. $\ce{2A + 3B -> C}$. 3. Có khớp, và không phép đo nào phân biệt được hai phương trình. Cả hai nói cùng một tỉ lệ, mà ta viết tỉ lệ bằng những số nguyên nhỏ nhất, nên bạn ấy chia cho hai. 4. Một lần lấy dư nhiều A, và một lần lấy dư nhiều B.
+1. A ở thí nghiệm 1 và 5, B ở thí nghiệm 3, và cả hai ở thí nghiệm 2 và 4. 2. $\ce{2A + 3B -> C}$. 3. Có khớp, và không phép đo nào phân biệt được hai phương trình. Cả hai nói cùng một tỉ lệ, mà ta viết tỉ lệ bằng những số nguyên nhỏ nhất, nên bạn ấy chia cho hai. 4. Một lần lấy dư nhiều A, và một lần lấy dư nhiều B.
 :::
 ::: hint exr:lim-find-coefficients
-Hãy so sánh các lần chạy theo từng cặp. Giữa lần 1 và lần 2 chỉ A thay đổi, và C thay đổi theo. Giữa lần 2 và lần 3 chỉ A thay đổi, mà C thì không. Muốn có hệ số, hãy chia C cho lượng của chất phản ứng hết.
+Hãy so sánh các thí nghiệm theo từng cặp. Giữa thí nghiệm 1 và 2 chỉ A thay đổi, và C thay đổi theo. Giữa thí nghiệm 2 và 3 chỉ A thay đổi, mà C thì không. Muốn có hệ số, hãy chia C cho lượng của chất phản ứng hết.
 :::
 
 ::: answer exr:lim-chimney-curve

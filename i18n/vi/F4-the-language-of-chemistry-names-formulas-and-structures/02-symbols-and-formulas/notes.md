@@ -30,7 +30,7 @@ Chương 3 viết công thức của muối từ các ion, còn Chương 4 viế
 
 Quyển sách mở của Flowers và các tác giả khác có kí hiệu, công thức và phần trăm ở những chương đầu, với nhiều bài tập đã giải [@flowers2019]. Chúng tôi không lấy bài tập nào từ đó.
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. Nhà hoá học ở mọi nước dùng chung kí hiệu, nhưng tên các nguyên tố thì mỗi thứ tiếng một khác. Với người mới học, điều đó giúp ích hay gây rắc rối?
 2. Trên nhãn có thể ghi một cái tên, một công thức hoặc một hình vẽ. Bạn sẽ in thứ nào lên chai giấm, và in cho ai xem?

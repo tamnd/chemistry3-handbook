@@ -47,7 +47,7 @@ Gravitation is far behind the others in @fig:rep-constants-by-digits. The Rydber
 
 ## Bars that say nothing {#sec:rep-bars}
 
-A graph has a sign of its own for ±, the error bar. It has the same illness, as you can see in @fig:rep-bars-that-say-nothing.
+A graph has a sign of its own for ±, the [error bar]{.idx}. It has the same illness, as you can see in @fig:rep-bars-that-say-nothing.
 
 ::: figure fig:rep-bars-that-say-nothing {fig=f3-07-bars-that-say-nothing width=1}
 Two means with a bar of ± 1 on each. On the left you see what was printed. On the right is the difference of the two, 1.5, with the range of two standard uncertainties that follows from each meaning of the bar, if there were 9 readings for each mean.

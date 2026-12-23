@@ -251,6 +251,67 @@ entries:
     home: S13
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  # S14 Bonding and Structure
+  - en: ionic lattice
+    vi: mạng tinh thể ion
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: state symbol
+    vi: kí hiệu trạng thái
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: crystal
+    vi: tinh thể
+    home: S14
+    source: GDPT 2018
+  - en: X-ray diffraction
+    vi: nhiễu xạ tia X
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: lone pair
+    vi: cặp electron riêng
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: double bond
+    vi: liên kết đôi
+    home: S14
+    source: GDPT 2018
+  - en: triple bond
+    vi: liên kết ba
+    home: S14
+    source: GDPT 2018
+  - en: dative bond
+    vi: liên kết cho nhận
+    home: S14
+    source: GDPT 2018
+  - en: valence
+    vi: hoá trị
+    home: S14
+    source: GDPT 2018
+  - en: tetrahedral shape
+    vi: dạng tứ diện
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: giant covalent structure
+    vi: tinh thể nguyên tử
+    home: S14
+    source: choice of this project
+    note: "the word of the older school books; the programme of 2018 has examples only"
+  - en: allotrope
+    vi: dạng thù hình
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: nanoparticle
+    vi: hạt nano
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
   - en: slope
     vi: độ dốc
@@ -518,6 +579,86 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: corner (of a skeleton)
     vi: đỉnh
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: wedge drawing
+    vi: công thức nét nêm
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: full wedge
+    vi: nét nêm đậm
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: broken wedge
+    vi: nét nêm đứt
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: wavy line
+    vi: nét lượn sóng
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Newman projection
+    vi: công thức chiếu Newman
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Fischer projection
+    vi: công thức chiếu Fischer
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Haworth projection
+    vi: công thức chiếu Haworth
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: chair form
+    vi: dạng ghế
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: boat form
+    vi: dạng thuyền
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: turn angle
+    vi: góc xoay
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: staggered
+    vi: xen kẽ
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: eclipsed
+    vi: che khuất
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: axial position
+    vi: vị trí trục (axial)
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: equatorial position
+    vi: vị trí biên (equatorial)
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ring flip
+    vi: vòng đảo
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fishhook arrow
+    vi: mũi tên nửa đầu
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -1078,7 +1219,7 @@ entries:
     note: "No textbook was opened for this term yet"
   - en: equivalence point
     vi: điểm tương đương
-    home: P2
+    home: A1
     source: choice of this project
     note: "of a titration, where the amounts fit the equation. The point where the indicator changes is điểm cuối. No textbook was opened for this term yet"
   - en: titre
@@ -1093,7 +1234,7 @@ entries:
     note: "No textbook was opened for this term yet"
   - en: stray light
     vi: ánh sáng lạc
-    home: P2
+    home: A1
     source: choice of this project
     note: "light that reaches the detector and did not go through the solution. No textbook was opened for this term yet"
   - en: charge balance
@@ -1453,6 +1594,146 @@ entries:
     vi: trạng thái chuyển tiếp
     home: P4
     source: university textbooks
+  - en: integrated rate law
+    vi: định luật tốc độ dạng tích phân
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steady-state approximation
+    vi: phép gần đúng trạng thái dừng
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: initial rate
+    vi: tốc độ đầu
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isolation method
+    vi: phương pháp cô lập
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: molecularity
+    vi: phân tử số
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: detailed balance
+    vi: cân bằng chi tiết
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pre-equilibrium
+    vi: cân bằng nhanh ở bước đầu
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: rate control
+    vi: mức kiểm soát tốc độ
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: collision frequency
+    vi: tần số va chạm
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steric factor
+    vi: thừa số không gian
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Eyring equation
+    vi: phương trình Eyring
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Gibbs energy of activation
+    vi: năng lượng Gibbs hoạt hoá
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: entropy of activation
+    vi: entropy hoạt hoá
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: unimolecular reaction
+    vi: phản ứng đơn phân tử
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fall-off
+    vi: vùng suy giảm của hằng số tốc độ
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: third body
+    vi: hạt thứ ba
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chain length
+    vi: độ dài dây chuyền
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chain branching
+    vi: phân nhánh dây chuyền
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: inhibitor
+    vi: chất ức chế
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: cage effect
+    vi: hiệu ứng lồng
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diffusion-controlled reaction
+    vi: phản ứng do khuếch tán quyết định
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: kinetic salt effect
+    vi: hiệu ứng muối động học
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: relaxation time
+    vi: thời gian hồi phục
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: stopped flow
+    vi: phương pháp dòng dừng
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: flash photolysis
+    vi: quang phân bằng chớp sáng
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: autocatalysis
+    vi: tự xúc tác
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: oscillating reaction
+    vi: phản ứng dao động
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: limit cycle
+    vi: chu trình giới hạn
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P7 Electrochemistry
   - en: Nernst equation
     vi: phương trình Nernst
@@ -1506,6 +1787,236 @@ entries:
     vi: đường chuẩn
     home: A1
     source: university textbooks
+  - en: analyte
+    vi: chất phân tích
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: matrix of a sample
+    vi: nền mẫu
+    home: A1
+    source: choice of this project
+    note: "all that is in a sample and is not asked for. No textbook was opened for this term yet"
+  - en: representative sample
+    vi: mẫu đại diện
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: sampling error
+    vi: sai số lấy mẫu
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: recovery
+    vi: độ thu hồi
+    home: A1
+    source: choice of this project
+    note: "the share of a known amount that a method finds. No textbook was opened for this term yet"
+  - en: interference
+    vi: sự cản trở
+    home: A1
+    source: choice of this project
+    note: "in an analysis; the interference of waves is giao thoa. No textbook was opened for this term yet"
+  - en: masking
+    vi: sự che
+    home: A1
+    source: choice of this project
+    note: "an interfering ion is held in a complex. No textbook was opened for this term yet"
+  - en: standardisation
+    vi: sự chuẩn hoá
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: end point
+    vi: điểm cuối
+    home: A1
+    source: choice of this project
+    note: "the point where the dye changes. No textbook was opened for this term yet"
+  - en: titration curve
+    vi: đường chuẩn độ
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: ionic atmosphere
+    vi: khí quyển ion
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: mean activity coefficient
+    vi: hệ số hoạt độ trung bình
+    home: A1
+    source: choice of this project
+    note: "of a salt. No textbook was opened for this term yet"
+  - en: EDTA
+    vi: EDTA
+    home: A1
+    source: choice of this project
+    note: "the letters stay as they are. No textbook was opened for this term yet"
+  - en: conditional constant
+    vi: hằng số bền điều kiện
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: metal indicator
+    vi: chất chỉ thị kim loại
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: back titration
+    vi: chuẩn độ ngược
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: iodometry
+    vi: phép chuẩn độ iodine
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: formal potential
+    vi: thế điều kiện
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: gravimetry
+    vi: phân tích khối lượng
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: gravimetric factor
+    vi: hệ số chuyển
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: supersaturation ratio
+    vi: tỉ số quá bão hoà
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: coprecipitation
+    vi: sự cộng kết
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: transmittance
+    vi: độ truyền qua
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: matrix effect
+    vi: ảnh hưởng của nền mẫu
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: standard addition
+    vi: phương pháp thêm chuẩn
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: internal standard
+    vi: chất nội chuẩn
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: detection limit
+    vi: giới hạn phát hiện
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: reference electrode
+    vi: điện cực so sánh
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Gran plot
+    vi: đồ thị Gran
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: control chart
+    vi: biểu đồ kiểm soát
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: quality control sample
+    vi: mẫu kiểm soát chất lượng
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: method validation
+    vi: thẩm định phương pháp
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  # I1 Main Group Chemistry
+  - en: Born-Haber cycle
+    vi: chu trình Born-Haber
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: lattice enthalpy
+    vi: năng lượng mạng lưới
+    home: I1
+    source: GDPT 2018
+  - en: Madelung constant
+    vi: hằng số Madelung
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Latimer diagram
+    vi: giản đồ Latimer
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Frost diagram
+    vi: giản đồ Frost
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: disproportionation
+    vi: sự tự oxi hoá khử
+    home: I1
+    source: choice of this project
+    note: "the school books of 2018 write about a reaction in which one element is both the oxidizing and the reducing agent; no textbook was opened for the noun yet"
+  - en: hydride
+    vi: hydride
+    home: I1
+    source: choice of this project
+    note: "the IUPAC name, as for all compounds"
+  - en: solvated electron
+    vi: electron solvate hoá
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: superoxide
+    vi: superoxide
+    home: I1
+    source: choice of this project
+    note: "the IUPAC name, as for all compounds"
+  - en: three-centre bond
+    vi: liên kết ba tâm
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electron-deficient
+    vi: thiếu electron
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: silicate
+    vi: silicate
+    home: I1
+    source: choice of this project
+    note: "the IUPAC name, as for all compounds"
+  - en: inert pair effect
+    vi: hiệu ứng cặp electron trơ
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: amalgam
+    vi: hỗn hống
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # I2 Coordination Chemistry
   - en: coordination complex
     vi: phức chất
@@ -1693,8 +2204,38 @@ entries:
     home: O1
     source: choice of this project
     note: "the carbon skeleton or a hydrogen moves. No textbook was opened for this term yet"
+  - en: alkyne
+    vi: alkyne
+    home: O1
+    source: choice of this project
+    note: "a hydrocarbon with a triple bond. No textbook was opened for this term yet"
+  - en: enol
+    vi: enol
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diene
+    vi: diene
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   - en: conjugation
     vi: sự liên hợp
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: allylic
+    vi: ở vị trí allyl
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: "1,2-addition"
+    vi: "cộng 1,2"
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: "1,4-addition"
+    vi: "cộng 1,4"
     home: O1
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -1781,10 +2322,6 @@ entries:
   # M2 Solid State Chemistry
   - en: unit cell
     vi: ô mạng cơ sở
-    home: M2
-    source: GDPT 2018
-  - en: lattice enthalpy
-    vi: năng lượng mạng lưới
     home: M2
     source: GDPT 2018
   # E1 Chemistry of Everyday Things

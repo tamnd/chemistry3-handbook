@@ -1,0 +1,11 @@
+title: Mã vạch của ánh sáng
+budget: 54
+concepts: [emission-spectrum, photon, energy-level]
+figures: [p1-05-opening, p1-05-wave-meets-wave, p1-05-grating-paths, p1-05-disc-on-the-wall, p1-05-spectrum-ruler, p1-05-three-lamps, p1-05-photoelectric-setup, p1-05-millikan-line, p1-05-packets-by-colour, p1-05-sun-cream, p1-05-four-lines, p1-05-balmer-puzzle, p1-05-balmer-straight, p1-05-crowd-at-the-limit, p1-05-three-series, p1-05-three-views-lamp, p1-05-lines-over-levels, p1-05-jumps-and-lines, p1-05-lines-are-not-levels, p1-05-ladder-to-zero, p1-05-up-and-down, p1-05-bohr-model, p1-05-hydrogen-and-ion, p1-05-bohr-fails-helium, p1-05-element-codes, p1-05-flame-colours, p1-05-sun-dark-lines, p1-05-find-the-element, p1-05-white-led-two-parts, p1-05-each-ruler, p1-05-lab-setup, p1-05-lab-view, p1-05-summary-three-views, p1-05-strong-and-weak, p1-05-dots-make-bands, p1-05-shift-the-zero, p1-05-falling-electron, p1-05-two-rows, p1-05-levels-spread, p1-05-rival-curve, p1-05-uneven-stair, p1-05-problem-ladder, p1-05-problem-three-drawings, p1-05-problem-mixed-lamp, p1-05-problem-galaxy]
+sims: []
+data: [balmer-1885]
+sources: [sansonetti2005, ecma1996, millikan1917, linstrom2026, lawrence2018, balmer1885, ivanjek2015, bohr1922, kirchhoff1860, ramsay1897, hong2022, haridy2026, krijtenburg2017, cordiner2019, jones2025, atkins2016, flowers2019, nhsburns2026, humberside2019, fdnypassover2026, geens2003]
+source: content/P1-general-chemistry-the-structure-of-matter/05-the-bar-code-of-light/chapter.yaml
+source_hash: 1ce797af
+translator: agent:vi-2026-12
+reviewed_by: ""

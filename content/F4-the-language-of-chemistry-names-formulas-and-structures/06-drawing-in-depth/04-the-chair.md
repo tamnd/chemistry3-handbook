@@ -64,7 +64,7 @@ Which place has more room? A distance tells you.
 Corners 1, 3 and 5 are high, and their upright hydrogens all point up. How far is one of these hydrogens from the next?
 
 The two $\ce{C-H}$ bonds are parallel and have the same length. So the two hydrogens are as far apart as the two carbons that hold them. Corner 1 and corner 3 are both bonded to corner 2, with 1.53 Å on each side and the angle 109.47° between:
-$$ 2 \times 1.53 \times \sin\left(\frac{109.47°}{2}\right) = 2.50. $$
+$$ 2 \times \qty{1.53}{} \times \sin\left(\frac{\qty{109.47}{}°}{2}\right) = \qty{2.50}{}. $$
 
 The upright hydrogens are 2.50 Å apart. If a larger group takes the place of one of them, it stands close to the two others. A group in an outward place points away from the ring and has no such neighbours.
 :::
