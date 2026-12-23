@@ -1,12 +1,10 @@
 """I1, Chapter 9, section 9.2: how the find travelled, the glow, three forms of phosphorus and their ladder, matches."""
 
+import itertools
 import math
 import random
 
 import numpy as np
-from chb.figlib import FULL, figure, photo, table
-from chb.figlib import elements as el
-
 from _i1_09 import (
     FINE,
     HEAT,
@@ -26,6 +24,8 @@ from _i1_09 import (
     sheet,
     tint,
 )
+from chb.figlib import FULL, figure, photo, table
+from chb.figlib import elements as el
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -110,11 +110,11 @@ def glows(c):
     rng = random.Random(8)
     for j in range(2):
         for i in range(6 if j else 7):
-            ball_cage(c, (6.1 + 1.13 * i + (0.55 if j else 0), 0.72 + 1.02 * j), 0.0036, rp=0.19, turn=rng.uniform(0, 90), tilt=rng.uniform(5, 40), stick=1.1)
+            ball_cage(c, (6.08 + 1.12 * i + (0.55 if j else 0), 0.72 + 1.02 * j), 0.0033, rp=0.17, turn=rng.uniform(0, 90), tilt=rng.uniform(5, 40), stick=1.1)
     ball_cage(c, (6.45, 3.65), 0.0036, rp=0.19, turn=40, tilt=10, stick=1.1)
     ball_cage(c, (9.35, 2.95), 0.0036, rp=0.19, turn=70, tilt=25, stick=1.1)
     c.arrow((6.45, 2.35), (6.45, 3.1), color=UP, width=1.0)
-    for x, y, t in ((7.1, 5.6, 20), (8.8, 5.95, -30), (10.6, 5.5, 50), (12.4, 5.9, 5), (11.7, 5.15, -45)):
+    for x, y, t in ((7.1, 5.6, 20), (8.8, 5.95, -30), (10.6, 5.5, 50), (11.75, 6.0, 5), (12.75, 5.35, -45)):
         pair(c, (x, y), "O", r=0.17, d=0.4, turn=t, bonds=2, gap=0.08)
     c.arrow((8.8, 5.55), (9.1, 4.75), color="muted", width=0.9)
     c.arrow((10.55, 5.05), (10.6, 4.6), color="muted", width=0.9)
@@ -153,7 +153,7 @@ def three_forms(c):
     rng = random.Random(3)
     for j in range(3):
         for i in range(3):
-            ball_cage(c, (0.95 + 1.3 * i, 1.75 + 1.75 * j), 0.0052, rp=0.23, turn=rng.uniform(0, 100), tilt=rng.uniform(0, 45), stick=1.5)
+            ball_cage(c, (0.95 + 1.3 * i, 1.75 + 1.75 * j), 0.0041, rp=0.2, turn=rng.uniform(0, 100), tilt=rng.uniform(0, 45), stick=1.5)
     x0 = 0.1 + w + 0.15
     path = [(0.62, 1.6, 10), (1.55, 2.45, 60), (2.75, 2.0, -20), (3.65, 2.95, 70), (2.95, 4.0, 160), (1.75, 3.8, 175), (0.75, 4.6, 120), (1.6, 5.6, 30), (2.85, 5.45, -10), (3.75, 4.95, -30)]
     rows = []
@@ -162,19 +162,19 @@ def three_forms(c):
         u, v = np.array([math.cos(t), math.sin(t)]), np.array([-math.sin(t), math.cos(t)])
         m = np.array([x0 + px, py])
         rows.append([m - 0.42 * u, m + 0.3 * v, m + 0.42 * u, m - 0.3 * v])
-    for q, r in zip(rows, rows[1:], strict=False):
+    for q, r in itertools.pairwise(rows):
         c.segment(q[2], r[0], color=STICK, width=1.5)
     for q in rows:
         for a, b in ((0, 1), (1, 2), (2, 3), (3, 0), (1, 3)):
             c.segment(q[a], q[b], color=STICK, width=1.5)
         for p in q:
-            c.circle(p, 0.19, fill=tint(RED, 0.8), color="ink", width=0.5)
-    c.segment(rows[0][0], rows[0][0] + (-0.28, -0.22), color=STICK, width=1.5)
-    c.segment(rows[-1][2], rows[-1][2] + (0.2, -0.3), color=STICK, width=1.5)
+            c.circle(p, 0.19, fill=tint(RED, 0.35), color="ink", width=0.5)
+    c.segment(rows[0][0], rows[0][0] + (-0.22, -0.18), color=STICK, width=1.5)
+    c.segment(rows[-1][2], rows[-1][2] + (0.1, -0.3), color=STICK, width=1.5)
     x0 = 0.1 + 2 * (w + 0.15)
-    pts, pairs = sheet(3, 2)
+    pts, pairs = sheet(3, 3)
     middle = np.mean(pts, axis=0)
-    model(c, (x0 + w / 2, 3.62), 0.0031, [(p - middle, "P", 0.2) for p in pts], pairs, turn=62, tilt=24, stick=1.5,
+    model(c, (x0 + w / 2, 3.62), 0.0027, [(p - middle, "P", 0.15) for p in pts], pairs, turn=80, tilt=18, stick=1.5,
           colours=dict.fromkeys(range(len(pts)), "#5B6270"))
 
 
@@ -188,10 +188,10 @@ def ladder(c):
     rungs = ((HEAT["P(cr black)"], -39.3, "black", BLACK), (HEAT["P(cr red)"], -17.6, "red", RED), (0.0, 0, "white", "#C9A227"),
              (NUMBER["P4(g) per P"], 14.7, r"\text{vapour of }\mathrm{P_4}", P), (NUMBER["P2(g) per P"], 72.2, r"\text{vapour of }\mathrm{P_2}", P))
     y_top = 7.3
-    c.arrow((1.0, 0.25), (1.0, 6.35), width=1.0)
+    c.arrow((0.3, 0.25), (0.3, 6.35), width=1.0)
     for d in (0, 0.14):
-        c.segment((0.85, 6.42 + d), (1.15, 6.52 + d), width=1.0)
-    c.segment((1.0, 6.68), (1.0, 7.8), width=1.0)
+        c.segment((0.15, 6.42 + d), (0.45, 6.52 + d), width=1.0)
+    c.segment((0.3, 6.68), (0.3, 7.8), width=1.0)
     for v, printed, words, colour in rungs:
         y = zero + k * v
         c.segment((x0, y), (x1, y), color=colour, width=3.0)
@@ -203,7 +203,7 @@ def ladder(c):
     c.segment((x0, y_top), (x1, y_top), color=P, width=3.0)
     c.label((x0 - 0.12, y_top), say(NUMBER["P(g)"], 314.6, 1), pos="left", gap=0, size="small")
     c.text((x1 + 0.2, y_top), "single atoms", pos="right", gap=0, size="small")
-    c.label((1.0, 7.95), r"\text{kJ/mol}", pos="right", gap=6, size=FINE)
+    c.label((0.3, 7.95), r"\text{kJ/mol}", pos="right", gap=6, size=FINE)
     ball_cage(c, (10.3, zero + k * 14.7 + 0.45), 0.004, rp=0.18, turn=30, tilt=15, stick=1.2)
     pair(c, (10.3, zero + k * 72.2), "P", r=0.19, d=0.5, gap=0.08)
     el.atom(c, (10.3, y_top), "P", r=0.19, show="none")

@@ -52,7 +52,7 @@ Why cages and not a small molecule $\ce{O=P-O-P=O}$? It is the bill of Chapter 8
 ## Numbers in a row {#sec:pho-numbers}
 
 ::: figure fig:pho-oxides-line {fig=i1-09-oxides-on-a-line width=1}
-Oxidation numbers of nitrogen and phosphorus, with one species at each. Nitrogen uses all of them. Phosphorus likes −3, 0, +3 and +5.
+Oxidation numbers of nitrogen and phosphorus, with one species at each. Nitrogen uses all of them. Phosphorus is mostly found at −3, 0, +3 and +5.
 :::
 
 Order by oxidation number and the two families stand in one picture, @fig:pho-oxides-line. Nitrogen has a species at every step from −3 to +5. Phosphorus is found mostly at +5, and in the rocks of the Earth almost only there. Which of them lies low? Chapter 3 drew the map of nitrogen (@fig:fro-nitrogen-map). Now put phosphorus into the same frame.

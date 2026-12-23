@@ -3,10 +3,6 @@
 import math
 
 import numpy as np
-from chb.figlib import FULL, figure, photo, table
-from chb.figlib import chem as ch
-from chb.figlib import elements as el
-
 from _i1_09 import (
     DOWN,
     FINE,
@@ -32,6 +28,9 @@ from _i1_09 import (
     step,
     tint,
 )
+from chb.figlib import FULL, figure, photo, table
+from chb.figlib import chem as ch
+from chb.figlib import elements as el
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -65,7 +64,7 @@ def three_views(see, do, symbols):
         p, q = np.array(at[a]), np.array(at[b])
         u = (q - p) / np.linalg.norm(q - p)
         symbols.segment(p + 0.62 * u, q - 0.62 * u, width=1.2)
-    for name, (x, y) in at.items():
+    for x, y in at.values():
         symbols.label((x, y), r"\mathrm{P}", pos="center", gap=0, size="Large")
     for (x, y), w in (((5.0, 8.05), (0.22, 0)), ((1.45, 1.95), (0.14, -0.17)), ((8.55, 1.95), (0.14, 0.17)), ((5.62, 4.98), (0.13, -0.17))):
         for q in (-1, 1):
@@ -79,7 +78,7 @@ def three_views(see, do, symbols):
             "degrees.")
 def tetrahedron(c):
     page(c, NINE, 2.4)
-    k, r = 0.0172, 0.42
+    k, r = 0.0162, 0.4
     top = np.array([0, 1, 0.0])
     base = [np.array([math.cos(math.radians(a)), 0, math.sin(math.radians(a))]) for a in (90, 210, 330)]
     e = 219.9
@@ -91,7 +90,7 @@ def tetrahedron(c):
     q = model(c, at, k, [(p, "P", r) for p in pts], bonds, turn=22, tilt=12, stick=3.0)
     lo, hi = at + k * q[3][:2], at + k * min((q[i] for i in range(3)), key=lambda v: v[0])[:2]
     c.label((lo + hi) / 2, r"219.9\,\mathrm{pm}", pos="above left", gap=7, size="small")
-    at = np.array([9.0, 2.6])
+    at = np.array([9.0, 3.05])
     q = model(c, at, k, [(p, "P", r) for p in pts], bonds, turn=0, tilt=90, stick=3.0)
     ground = [at + k * q[i][:2] for i in range(3)]
     left, right = min(ground, key=lambda v: v[0]), max(ground, key=lambda v: v[0])
@@ -129,7 +128,7 @@ def three_or_one(c):
         step(c, xa + 0.45, top, y2, say(two, tp, 0, 0.6), width=2.6 if ghost else 1.6, pos="right", at=0.45, color=DOWN, size="small")
         step(c, xb + 0.45, top, y6, say(six, sp, 0, 0.8), width=1.6 if ghost else 2.6, pos="right", at=0.45, color=DOWN, size="small")
         for q in (-1, 1):
-            pair(c, (xa + 1.65 + 0.42 * q, y2 - 0.5), s, r=0.17, d=0.44, turn=90, gap=0.075)
+            pair(c, (xa + 1.35 + 0.42 * q, y2 - 0.5), s, r=0.17, d=0.44, turn=90, gap=0.075)
         if ghost:
             small_cage(c, (xb + 1.65, y6 - 0.52))
         else:

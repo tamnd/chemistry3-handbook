@@ -3,19 +3,14 @@
 import math
 import random
 
-import numpy as np
-from chb.figlib import FULL, figure, photo, table
-from chb.figlib import elements as el
-
 import _i1_03 as red
+import numpy as np
 from _i1_09 import (
     DATA,
-    DOWN,
     FINE,
     HEAT,
     MARK,
     STICK,
-    UP,
     N,
     P,
     ball_cage,
@@ -24,6 +19,8 @@ from _i1_09 import (
     page,
     tint,
 )
+from chb.figlib import FULL, figure, photo, table
+from chb.figlib import elements as el
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -112,7 +109,7 @@ def single(c, at, turn, r):
 def cold_warm(c):
     page(c, NINE, 2.7)
     assert share(273.15) < 0.25 and abs(share(333.15) - 0.7) < 0.01
-    for x, colour, water, seed, one, two, words in ((1.9, tint(BROWN, 0.10), "#D5EAF8", 5, 2, 9, "ice water"), (8.1, tint(BROWN, 0.55), "#F8DDD3", 6, 12, 4, "warm water")):
+    for x, colour, water, seed, one, two, words in ((1.9, tint(BROWN, 0.88), "#D5EAF8", 5, 2, 9, "ice water"), (8.1, tint(BROWN, 0.35), "#F8DDD3", 6, 12, 4, "warm water")):
         assert one + 2 * two == 20
         tube(c, x, 1.15, 2.6, 5.45, colour, seed, one, two, water)
         c.text((x + 1.3, 0.35), words, pos="center", gap=0, size="small")
@@ -120,15 +117,15 @@ def cold_warm(c):
     for i in range(7):
         a, b = (1.6 + 0.06 * (i % 2) if i < 4 else 4.8 - 0.06 * (i % 2)), 1.25 + 0.85 * (i % 4) + rng.uniform(0, 0.2)
         c.rounded_rect(a - 0.17, b - 0.15, a + 0.17, b + 0.17, 0.05, fill="white", color="#7AA7C7", width=0.8)
-    c.arrow((5.35, 4.9), (7.2, 4.9), color=UP, width=2.0)
-    c.arrow((7.2, 2.4), (5.35, 2.4), color=DOWN, width=2.0)
-    c.text((6.28, 5.1), "heat in", pos="above", gap=2, size=FINE, color=UP)
-    c.text((6.28, 2.6), "heat out", pos="above", gap=2, size=FINE, color=DOWN)
+    c.arrow((5.35, 4.9), (7.2, 4.9), color="#DC2626", width=2.0)
+    c.arrow((7.2, 2.4), (5.35, 2.4), color="#2563EB", width=2.0)
+    c.text((6.28, 5.1), "heat in", pos="above", gap=2, size=FINE, color="#DC2626")
+    c.text((6.28, 2.6), "heat out", pos="above", gap=2, size=FINE, color="#2563EB")
 
 
 @figure("i1-09-brown-over-a-city", size=(0.85 * FULL, 3.1), kind="photograph",
-        alt="A colour photograph from the air or a hill in the evening. The sun stands low over dark hills and a wide city, and a thick haze, "
-            "reddish brown in this old slide, hides the ground below.")
+        alt="A colour photograph from the air. High office towers and a wide city below them stand in a thick haze, reddish brown in this "
+            "old slide, that hides the far streets and the sky.")
 def city(c):
     photo.show(c, photo.read("photos/smog-los-angeles-1973"), 2.54 * 0.85 * FULL - 0.1, bar=False, credit=False)
 
@@ -138,8 +135,8 @@ def city(c):
             "in each of the six edges sits a red ball. P4O10: the same with one more red ball on the outside of each orange one.")
 def cages(c):
     page(c, FULL, 2.7)
-    for x, kind, name in ((2.0, "P4", "P4"), (6.4, "P4O6", "P4O6"), (11.0, "P4O10", "P4O10")):
-        ball_cage(c, (x, 3.75), 0.0118, kind, rp=0.36, ro=0.25, turn=20, tilt=14, stick=2.4)
+    for x, kind, name in ((1.75, "P4", "P4"), (5.75, "P4O6", "P4O6"), (10.55, "P4O10", "P4O10")):
+        ball_cage(c, (x, 3.75), 0.0112, kind, rp=0.36, ro=0.25, turn=20, tilt=14, stick=2.4)
         c.label((x, 0.4), ce(name), pos="center", gap=0)
 
 
@@ -155,16 +152,15 @@ def on_a_line(c):
     below = {-3: ("PH3",), 0: ("P4",), 3: ("P4O6", "H3PO3"), 5: ("P4O10", "H3PO4")}
     for z in range(-3, 6):
         x = x0 + dx * (z + 3)
-        c.tick((x, y), (0, 1), length=5)
         c.rounded_rect(x - 0.36, y - 0.25, x + 0.36, y + 0.25, 0.08, fill="white", color="muted", width=0.6)
         c.label((x, y), "0" if z == 0 else f"{'+' if z > 0 else '-'}{abs(z)}", pos="center", gap=0, size="small")
         c.segment((x, y + 0.25), (x, y + 1.05), color=N, width=1.2)
-        c.rounded_rect(x - 0.66, y + 1.05, x + 0.66, y + 1.8, 0.1, fill=tint(N, 0.18), color=N, width=0.9)
+        c.rounded_rect(x - 0.66, y + 1.05, x + 0.66, y + 1.8, 0.1, fill=tint(N, 0.8), color=N, width=0.9)
         c.label((x, y + 1.42), ce(above[z]), pos="center", gap=0, size="small")
         if z in below:
             c.segment((x, y - 0.25), (x, y - 1.05), color="#B45309", width=1.2)
             low = y - 1.05 - 0.72 * len(below[z])
-            c.rounded_rect(x - 0.66, low, x + 0.66, y - 1.05, 0.1, fill=tint(P, 0.25), color="#B45309", width=0.9)
+            c.rounded_rect(x - 0.66, low, x + 0.66, y - 1.05, 0.1, fill=tint(P, 0.7), color="#B45309", width=0.9)
             for i, s in enumerate(below[z]):
                 c.label((x, y - 1.4 - 0.72 * i), ce(s), pos="center", gap=0, size="small")
     c.text((0.05, y + 2.3), "nitrogen", pos="right", gap=0, size="small")

@@ -5,9 +5,6 @@ import math
 import os
 
 import numpy as np
-from chb.figlib import FULL, figure
-from chb.figlib import physics as ph
-
 from _i1_09 import (
     DATA,
     FINE,
@@ -23,6 +20,8 @@ from _i1_09 import (
     rect,
     tint,
 )
+from chb.figlib import FULL, figure
+from chb.figlib import physics as ph
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -64,8 +63,8 @@ def way(c):
     c.segment((x, y + 0.3), (x + w, y + 0.3), width=0.9)
     x, y = at[2]                                                         # the field
     rect(c, x, y, x + w, y + 0.5, fill=EARTH, color=None)
-    for i in range(6):
-        leaf(c, x + 0.4 + 0.58 * i, y + 0.5, 1.15)
+    for i in range(4):
+        leaf(c, x + 0.55 + 0.87 * i, y + 0.5, 1.4)
     x, y = at[3]                                                         # the plate
     m = np.array([x + w / 2, y + 1.15])
     ring = [(m[0] + 1.35 * math.cos(t), m[1] + 0.85 * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 60)]
@@ -144,7 +143,7 @@ def lake(c):
 
     def half(x):                                                         # half the width of the lake at x, narrow in the middle
         u = (x - mid) / 5.6
-        return 0.0 if abs(u) >= 1 else (0.42 + 2.0 * abs(math.sin(math.pi * u)) ** 1.1 * (1.0 + 0.1 * math.sin(7 * u))) * math.sqrt(1 - u * u) ** 0.6
+        return 0.0 if abs(u) >= 1 else (0.42 + 1.9 * math.sin(0.8 * math.pi * abs(u)) ** 1.3 * (1.0 + 0.09 * math.sin(7 * u))) * math.sqrt(1 - u ** 4)
 
     def shore(a, b):
         xs = np.linspace(a, b, 60)
@@ -196,7 +195,7 @@ assert [round(v) for _, v in YEARS] == [87, 130, 101, 369, 305, 288, 318, 327, 3
 
 @figure("i1-09-years-of-rock", size=(FULL, 2.8), kind="graph",
         alt="Nine points of the reserves divided by the production of a year. 1999: 87, 2004: 130, 2009: 101, 2010: 369, 2014: 305, 2019: 288, "
-            "2020: 318, 2022: 327, 2024: 308 years. Between 2009 and 2010 a red arrow marks the jump.")
+            "2020: 318, 2022: 327, 2024: 308 years. Between 2009 and 2010 an arrow marks the jump.")
 def years(c):
     page(c, FULL, 2.8)
     f = ph.Frame(c, (1997, 2026), (0, 420), box=(1.3, 0.85, 13.1, 6.3))
@@ -212,7 +211,7 @@ def years(c):
 
 @figure("i1-09-check-years", size=(0.95 * FULL, 2.9), kind="graph",
         alt="Reserves of the world in thousand million tonnes over the years 2000 to 2350. Nine points up to 2024, the last at 74. From there "
-            "four invented lines go on: a goes straight down to zero in 2332, b falls faster and faster and is at zero near 2200, c stays level, "
+            "four invented lines go on: a goes straight down to zero in 2332, b falls faster and faster and is at zero near 2180, c stays level, "
             "d goes up in steps.")
 def ahead(c):
     page(c, 0.95 * FULL, 2.9)

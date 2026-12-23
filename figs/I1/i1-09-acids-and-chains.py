@@ -3,9 +3,6 @@
 import math
 
 import numpy as np
-from chb.figlib import FULL, figure
-from chb.figlib import physics as ph
-
 from _i1_09 import (
     DOWN,
     FINE,
@@ -24,6 +21,8 @@ from _i1_09 import (
     say,
     tint,
 )
+from chb.figlib import FULL, figure
+from chb.figlib import physics as ph
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -49,7 +48,7 @@ def acid(c, x, y, hands, size="Large", ring=True, k=1.0):
                 atoms[f"h{i}"] = (*q, h_)
                 bonds.append((f"o{i}", f"h{i}", 1))
                 if ring:
-                    c.circle(q, 0.32, fill=tint(RED, 0.18), color=RED, width=1.4)
+                    c.circle(q, 0.32, fill=tint(RED, 0.75), color=RED, width=1.4)
     flat(c, atoms, bonds, size=size, back=0.27)
     return atoms
 
@@ -64,7 +63,7 @@ def hidden(c):
     acid(c, 10.0, 3.4, ("OH", "OH", "OH"))
     c.label((0.55, 5.45), ce("H3PO3"), pos="right", gap=0, size="Large")
     c.label((7.15, 5.45), ce("H3PO4"), pos="right", gap=0, size="Large")
-    c.circle((1.3, 0.55), 0.24, fill=tint(RED, 0.18), color=RED, width=1.4)
+    c.circle((1.3, 0.55), 0.24, fill=tint(RED, 0.75), color=RED, width=1.4)
     c.text((1.7, 0.55), "can leave as a proton", pos="right", gap=0, size=FINE)
     rect(c, 7.2, 0.31, 7.68, 0.79, color=STICK, width=1.2, fill="#ECEEF1")
     c.text((7.85, 0.55), "stays", pos="right", gap=0, size=FINE)

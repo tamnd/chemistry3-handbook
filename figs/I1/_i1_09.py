@@ -6,9 +6,6 @@ Every heat comes from data/I1/group-15. `say` (from _i1_08) stops the drawing wh
 import math
 
 import numpy as np
-from chb.figlib import elements as el
-from chb.figlib import tint
-
 from _i1_08 import (
     DOWN,
     MARK,
@@ -19,14 +16,16 @@ from _i1_08 import (
     box,
     ce,
     cross,
-    model,
     near,
     page,
     rect,
     say,
+    seen,
     step,
 )
 from _i1_08 import HEAT as FOURTEEN
+from chb.figlib import elements as el
+from chb.figlib import tint
 
 DATA = _load("group-15")
 HEAT, NUMBER, ROCK = DATA.heats(), DATA.numbers(), DATA.rock()
@@ -59,6 +58,28 @@ def cage(kind="P4"):
     bonds = [(i, j) for i, j in near([p for p, _ in atoms], 170) if atoms[i][1] != atoms[j][1]]
     assert len(bonds) == {"P4O6": 12, "P4O10": 16}[kind]
     return atoms, bonds
+
+
+def model(c, at, k, atoms, bonds=(), turn=24, tilt=17, stick=1.8, show="none", colours=None):
+    """As the model of Chapter 8, but each stick ends at the skin of its balls, so that no stick is drawn over a ball that it
+    only touches."""
+    at = np.array(at, float)
+    q = [k * seen(p, turn, tilt) for p, _, _ in atoms]
+    parts = [(v[2], 1, i, None) for i, v in enumerate(q)]
+    for i, j in bonds:
+        u = (q[j] - q[i]) / np.linalg.norm(q[j] - q[i])
+        a, b = q[i] + 0.96 * atoms[i][2] * u, q[j] - 0.96 * atoms[j][2] * u
+        parts.append(((a[2] + b[2]) / 2, 0, (i, j), (a, b)))
+    for _, what, d, ends in sorted(parts, key=lambda t: t[:2]):
+        if what == 0:
+            c.segment(at + ends[0][:2], at + ends[1][:2], color=STICK, width=stick)
+        else:
+            _, s, r = atoms[d]
+            if colours and d in colours or show == "none":
+                c.circle(at + q[d][:2], r, fill=(colours or {}).get(d, el.colour(s)), color="ink", width=0.5)
+            else:
+                el.atom(c, at + q[d][:2], s, r=r, show=show, size="scriptsize")
+    return [v / k for v in q]
 
 
 def ball_cage(c, at, k, kind="P4", rp=0.3, ro=0.2, turn=24, tilt=17, stick=2.0, show="none", ghost=0.0):

@@ -2,9 +2,6 @@
 
 
 import numpy as np
-from chb.figlib import FULL, figure, table
-from chb.figlib import physics as ph
-
 from _i1_09 import (
     DATA,
     FINE,
@@ -20,10 +17,12 @@ from _i1_09 import (
     rect,
     tint,
 )
+from chb.figlib import FULL, figure, table
+from chb.figlib import physics as ph
 
 COLOURS = "real"   # dark mode of the site keeps them
 
-p_, o_, h_, n_ = (r"\mathrm{%s}" % s for s in "POHN")
+p_, o_, h_, n_ = (rf"\mathrm{{{s}}}" for s in "POHN")
 
 
 @figure("i1-09-lab-clay-tetrahedron", size=(FULL, 2.6), kind="drawing",
@@ -40,11 +39,11 @@ def clay(c):
     for i, j in ((0, 1), (1, 2), (0, 2)):
         c.segment(base[i], base[j], color="#A9825A", width=3.0)
     for i in (2, 0, 1):
-        c.circle(base[i], 0.46, fill=tint(P, 0.8), width=0.9)
+        c.circle(base[i], 0.46, fill=P, width=0.9)
         u = base[i] - top
         u = u / np.linalg.norm(u)
         c.segment(top + 0.3 * u, top + 1.55 * u, color="#A9825A", width=3.0)
-    c.circle(top, 0.46, fill=tint(P, 0.8), width=0.9)
+    c.circle(top, 0.46, fill=P, width=0.9)
     c.arrow((8.3, 5.2), (8.3, 3.4), color=MARK, width=2.2)
     ball_cage(c, (11.23, 3.2), 0.0098, "P4O6", rp=0.45, ro=0.3, turn=24, tilt=17, stick=3.0)
 
@@ -136,7 +135,7 @@ def models(c):
         alt="Three equal closed glass tubes with a brown gas. a is the darkest, b is nearly without colour, and c is between the two.")
 def tubes(c):
     page(c, 0.8 * FULL, 2.2)
-    for x, name, t in ((1.9, "a", 0.72), (5.38, "b", 0.08), (8.86, "c", 0.3)):
+    for x, name, t in ((1.9, "a", 0.1), (5.38, "b", 0.88), (8.86, "c", 0.5)):
         c.rounded_rect(x - 0.7, 0.95, x + 0.7, 5.35, 0.65, fill=tint("#9A3B12", t), width=1.4)
         c.path([(x - 0.45, 1.75), (x - 0.45, 4.6)], color="white", width=1.8)
         c.label((x, 0.4), name, pos="center", gap=0)
