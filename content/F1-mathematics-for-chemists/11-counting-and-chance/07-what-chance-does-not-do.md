@@ -17,7 +17,7 @@ The share of heads in ten groups with 10 coins and in ten groups with 100, simul
 ::: misconception mis:cha-most-likely (The most likely result is not a likely one)
 You throw a million coins. What is the most likely number of heads, and how likely is it?
 
-It is 500,000, and it comes about once in 1,250 trials. With 100 coins the best number still had 8 %. The more coins you take, the less likely *each single* number gets, also the best one, since there are more numbers beside it. So a theory is not refuted when the most likely value does not come. Ask for the chance of a *range*, such as two $\sigma$ to each side (@sec:cha-hundred-coins).
+It is 500,000, and it comes about once in 1250 trials. With 100 coins the best number still had 8 %. The more coins you take, the less likely *each single* number gets, also the best one, since there are more numbers beside it. So a theory is not refuted when the most likely value does not come. Ask for the chance of a *range*, such as two $\sigma$ to each side (@sec:cha-hundred-coins).
 :::
 
 ::: misconception mis:cha-same-energy (One temperature is not one energy)

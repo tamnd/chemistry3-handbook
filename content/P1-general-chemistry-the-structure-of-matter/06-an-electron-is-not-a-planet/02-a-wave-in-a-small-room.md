@@ -62,7 +62,7 @@ How good is this? The box says that the first dye has no colour, since 328 nm is
 
 Now you can pay a debt that is two chapters old. The nucleus pulls the electron. What keeps it from falling in?
 
-Suppose it did. An electron that sits near the nucleus sits in a small room, and a small room costs energy. Let us see which side wins. The pull has the energy of @mod:lin-bohr, and it is negative. At the distance $r$ it is $-1440/r$ eV, with $r$ in picometres. For the cost we need the length of the wave. Take it as long as one way round the nucleus, $2\pi r$. The same chain as before then gives $38\,100/r^2$ eV.
+Suppose it did. An electron that sits near the nucleus sits in a small room, and a small room costs energy. Let us see which side wins. The pull has the energy of @mod:lin-bohr, and it is negative. At the distance $r$ it is $-1440/r$ eV, with $r$ in picometres. For the cost we need the length of the wave. Take it as long as one way round the nucleus, $2\pi r$. The same chain as before then gives $38{,}100/r^2$ eV.
 
 <!-- chb:allow U008 27.2 eV is the pull at 53 pm, computed here -->
 Go from 106 pm to half of this, 53 pm. The pull gets twice as strong, from $-13.6$ to $-27.2$ eV. The cost gets four times as large, from 3.4 to 13.6 eV. The sum goes down, from $-10.2$ to $-13.6$ eV, so the step pays. Now go on to 20 pm. The pull gives $-72$ eV, and the cost is 95 eV. The sum is above zero. @fig:orb-why-no-collapse has the whole curve.

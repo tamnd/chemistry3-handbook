@@ -1,0 +1,48 @@
+# S13, chapter 7. Looks at hydrogen in its lowest state, one by one, each at a new atom. The numbers by chance come from a small
+# generator with a fixed start, so the same slider gives the same picture. The still picture is figs/S13/s13-07-dot-by-dot.py.
+inputs:
+  - key: n
+    label: {en: "Looks", vi: "Số lần nhìn"}
+    min: 1
+    max: 3000
+    step: 1
+    start: 1
+  - key: run
+    label: {en: "Run", vi: "Lượt"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: near
+    label: {en: "Looks that find it nearer than 0.1 nm", vi: "Số lần thấy nó ở gần hơn 0,1 nm"}
+    unit: ""
+    digits: 0
+  - key: share
+    label: {en: "That is, of all looks", vi: "So với tất cả các lần nhìn"}
+    unit: "%"
+    digits: 0
+say:
+  few:
+    en: "A few dots. Can you say where the next one falls? Try it, and add one look."
+    vi: "Mới có vài chấm. Bạn có đoán được chấm tiếp theo rơi ở đâu không? Hãy thử, rồi thêm một lần nhìn."
+  maybe:
+    en: "Near the nucleus the dots stand closer. The share still jumps. Add more looks."
+    vi: "Gần hạt nhân các chấm dày hơn. Tỉ lệ vẫn còn thay đổi nhiều. Hãy thêm các lần nhìn."
+  cloud:
+    en: "The cloud stands there, and the share hardly moves now. Go to run 2, where each dot is new."
+    vi: "Đám mây đã hiện ra, và tỉ lệ gần như không đổi nữa. Hãy sang lượt 2, ở đó mọi chấm đều mới."
+  again:
+    en: "All dots are new, and the cloud is the same. The dots are chance. The cloud is what you can know."
+    vi: "Mọi chấm đều mới, còn đám mây vẫn như cũ. Từng chấm là ngẫu nhiên. Đám mây là điều ta biết được."
+# By hand: 0.1 nm is 1.890 Bohr radii, and 1 - exp(-3.779) (1 + 3.779 + 7.142) = 0.728, so about 73 of 100 looks in the long run.
+# The counts below are from this program.
+checks:
+  - in: {n: 1, run: 1}
+    out: {near: 0, share: 0, say: few}
+  - in: {n: 100, run: 1}
+    out: {near: 68, share: 68, say: maybe}
+  - in: {n: 3000, run: 1}
+    out: {near: 2238, share: 74.6, say: cloud}
+  - in: {n: 3000, run: 2}
+    out: {near: 2172, share: 72.4, say: again}

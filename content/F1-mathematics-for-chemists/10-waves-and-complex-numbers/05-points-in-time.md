@@ -33,7 +33,7 @@ So a table cannot tell you the frequency. It can tell you the frequency up to st
 @fig:wav-one-turn shows the reason in one picture. Roll up the frequency axis until the two ends of the window meet. One round is $1/\Delta t$. The angle on the ring is then the angle by which the arrow turns from one reading to the next. Tones that lie at the same place of the ring give the same table.
 
 ::: figure fig:wav-one-turn {fig=f1-10-one-turn width=0.8}
-The frequency axis of our record, rolled up. One round is 4,808 Hz. The two groups of ethanol lie inside the window. A tone of 5,000 Hz makes a full round and comes to rest at 192 Hz.
+The frequency axis of our record, rolled up. One round is 4808 Hz. The two groups of ethanol lie inside the window. A tone of 5000 Hz makes a full round and comes to rest at 192 Hz.
 :::
 
 ::: example ex:wav-record (What our record allows)
@@ -41,9 +41,9 @@ The hum of ethanol has 16,384 readings, one every 208.0 µs. What can it show?
 
 *The window.* One round is $1/\Delta t = 1/\qty{208.0e-6}{s} = \qty{4808}{Hz}$, so the window goes from $-2404$ to $+2404$ Hz. In ppm the half window is $2404/400.13 = 6.01$. Around the fixed frequency at 4.70 ppm this is the range from $-1.3$ to 10.7 ppm. Both groups lie well inside.
 
-*A tone outside.* A tone at 5,000 Hz would appear at $5000 - 4808 = \qty{192}{Hz}$, and one at 3,000 Hz at $3000 - 4808 = \qty{-1808}{Hz}$. Nothing in the spectrum would warn you.
+*A tone outside.* A tone at 5000 Hz would appear at $5000 - 4808 = \qty{192}{Hz}$, and one at 3000 Hz at $3000 - 4808 = \qty{-1808}{Hz}$. Nothing in the spectrum would warn you.
 
-*The length.* The record lasts $16384 \times \qty{208.0}{µs} = \qty{3.408}{s}$. What this is good for comes next.
+*The length.* The record lasts $16{,}384 \times \qty{208.0}{µs} = \qty{3.408}{s}$. What this is good for comes next.
 :::
 
 What can you do against false names? One way is to take the fast tones away before the readings are made, with a filter in front of the recorder [@wikipediaaliasing2026]. Another way is a second record with a different $\Delta t$. The size of the round changes, so a false line moves and a true line stays. In @lab:wav-ethanol you can catch a line in this way.
@@ -91,8 +91,8 @@ How many frequencies fit into the window? It is $1/\Delta t$ wide, and the steps
 This settles what the calculation of this chapter is. It adds nothing and it hides nothing. The seven lines were in the hum from the start. The hum tells you *when*, and the spectrum tells you *how fast*. It is the same table, seen from another side.
 
 ::: check chk:points-in-time
-1. A recorder takes 1,000 readings in a second and writes both shadows. At which frequencies do tones of 300 Hz, 700 Hz and 1,200 Hz appear?
-2. The recorder of question 1 writes only the first shadow. A line stands at 300 Hz. Name two frequencies between 0 and 1,000 Hz that the tone may have, and one above.
+1. A recorder takes 1000 readings in a second and writes both shadows. At which frequencies do tones of 300 Hz, 700 Hz and 1200 Hz appear?
+2. The recorder of question 1 writes only the first shadow. A line stands at 300 Hz. Name two frequencies between 0 and 1000 Hz that the tone may have, and one above.
 3. Two lines are 0.5 Hz apart. How long must the record be, about? The tones fade with $\tau = \qty{0.3}{s}$. Does a long record help?
 4. You keep the length of a record and take the readings twice as often. What changes in the spectrum? And what if you keep $\Delta t$ and record for twice the time?
 :::

@@ -25,7 +25,7 @@ Read this first. The lab uses water and table salt, and the trouble comes from w
 - **The salt water:** nobody drinks it or tastes it. It is saltier than the sea, and too much salt can poison a person, above all a small one [@poisoncontrolsalt2026]. Label its bowl "salt water, do not drink", and keep it away from children and pets.
 - **Throw away:** the plain water goes on the plants or into the sink. The salt water goes into the sink with plenty of water, and not on plants. Wash the jug, the bowls and the spoon with soap before they are used for food again.
 - **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
-- **If something goes wrong:** when a child has swallowed salt water, or when somebody may have swallowed a battery, call the emergency number of your country or the poison centre at once. Do not make the person vomit, and never give salt water to anybody. Write the number here before you start: ______
+- **If something goes wrong:** when somebody may have swallowed a battery, or cannot breathe, call the emergency number of your country at once. When a child has swallowed salt water, call the poison centre at once. Do not make the person vomit, and never give salt water to anybody. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 
 :::
 

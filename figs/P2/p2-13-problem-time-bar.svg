@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.1pt" height="145.95pt" viewBox="0 0 372.1 145.95">
 <!-- figure p2-13-problem-time-bar from figs/P2/p2-13-problem-time-bar.py, function problem_time_bar; fig:sea-problem-time-bar -->
-<metadata id="m3-figure">{"name": "p2-13-problem-time-bar", "source": "figs/P2/p2-13-problem-time-bar.py", "function": "problem_time_bar", "labels": ["fig:sea-problem-time-bar"], "sha256": "ad246741853281d5de282a64298446226868fc3d44a82b23344e6adaaf97c03b", "kind": "graph", "alt": "Five marks with the letters A to E on a logarithmic scale of time. A: a dot at 19 seconds. B: a short bar from 1 to 2 years. C: 10 to 1,000 years. D: 1,000 to 10,000 years. E: 10,000 to 1 million years."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-problem-time-bar", "source": "figs/P2/p2-13-problem-time-bar.py", "function": "problem_time_bar", "labels": ["fig:sea-problem-time-bar"], "sha256": "38817f501abaf43aa4053f990181a1a0183682c2192b031f4165e603b3585369", "kind": "graph", "alt": "Five marks with the letters A to E on a logarithmic scale of time. A: a dot at 19 seconds. B: a short bar from 1 to 2 years. C: 10 to 1000 years. D: 1000 to 10,000 years. E: 10,000 to 1 million years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

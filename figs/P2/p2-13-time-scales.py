@@ -26,7 +26,7 @@ def x(seconds):
 @figure("p2-13-time-scales", size=(FULL, 2.8), kind="graph", aspect="auto",
         alt="Six bars on a logarithmic scale of time from 1 second to 1 million years. Half of the gas reacts with water in 19 seconds. The upper "
             "water follows the air in 1 to 2 years. The record of Hawaii has 35 years. The deep sea fills up in 10 to 1000 years. Lime on the "
-            "sea floor dissolves in 1000 to 10000 years. Rock takes the gas in 10000 to 1 million years.")
+            "sea floor dissolves in 1000 to 10,000 years. Rock takes the gas in 10,000 to 1 million years.")
 def time_scales(c):
     for t, words in ((1, "1 s"), (60, "1 min"), (3600, "1 h"), (86400, "1 day"), (YEAR, "1 year"), (100 * YEAR, "100 years"), (1e4 * YEAR, "10,000"),
                      (1e6 * YEAR, "1 million years")):

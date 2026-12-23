@@ -67,7 +67,7 @@ Two atoms with the same charge. The point in the right one is drawn far too larg
 :::
 
 ::: exercise exr:nuc-glass-of-water {level=2 kind=estimation}
-Of 6,420 hydrogen atoms in the water of the sea one is ²H [@ciaaw2026]. How many atoms of ²H do you drink with a glass of 250 g of water, and what is their mass? Your neighbour hears of it and pours the glass away. What do you say?
+Of 6420 hydrogen atoms in the water of the sea one is ²H [@ciaaw2026]. How many atoms of ²H do you drink with a glass of 250 g of water, and what is their mass? Your neighbour hears of it and pours the glass away. What do you say?
 :::
 
 ::: exercise exr:nuc-two-circles {level=3 kind=derivation}

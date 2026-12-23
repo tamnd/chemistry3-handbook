@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.3pt" height="190.87pt" viewBox="0 0 270.3 190.87">
 <!-- figure f1-09-prob-four-boxes from figs/F1/f1-09-prob-four-boxes.py, function prob_four_boxes; fig:eig-prob-four-boxes -->
-<metadata id="m3-figure">{"name": "f1-09-prob-four-boxes", "source": "figs/F1/f1-09-prob-four-boxes.py", "function": "prob_four_boxes", "labels": ["fig:eig-prob-four-boxes"], "sha256": "293821c75c9c216c7b59739e3f03e9de64db5545275b267c638755808ec72a2f", "kind": "graph", "alt": "Four curves against the time from 0 to 180 minutes. P starts at 1,000 and is gone after 20 minutes. Q climbs to about 750 at 11 minutes and falls. R climbs to about 320 at 40 minutes and falls. S starts flat, climbs, and comes near to 1,000."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-prob-four-boxes", "source": "figs/F1/f1-09-prob-four-boxes.py", "function": "prob_four_boxes", "labels": ["fig:eig-prob-four-boxes"], "sha256": "430b208eb06ceeaa63521b6b8c871d2b52f04413a885bbba114511e27b29cea2", "kind": "graph", "alt": "Four curves against the time from 0 to 180 minutes. P starts at 1000 and is gone after 20 minutes. Q climbs to about 750 at 11 minutes and falls. R climbs to about 320 at 40 minutes and falls. S starts flat, climbs, and comes near to 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

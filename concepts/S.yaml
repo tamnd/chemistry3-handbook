@@ -186,7 +186,7 @@
     vi: hạt nhân nguyên tử
   forms:
     en: [atomic nuclei]
-  home: S13/02-the-shell-that-came-back
+  home: S13/02-the-shell-that-came-back/03-a-small-heavy-centre
   prerequisites: [atom]
 - id: proton-number
   term:
@@ -202,7 +202,7 @@
     vi: lớp electron
   forms:
     en: [electron shells]
-  home: S13/06-tearing-off-electrons
+  home: S13/06-tearing-off-electrons/03-the-jumps-make-groups
   prerequisites: [atom]
 - id: periodic-table
   term:
@@ -210,7 +210,7 @@
     vi: bảng tuần hoàn
   forms:
     en: [periodic tables]
-  home: S13/08-mendeleevs-cards
+  home: S13/08-mendeleevs-cards/04-the-table-of-today
   prerequisites: [proton-number]
 - id: electron
   term:
@@ -226,7 +226,7 @@
     vi: hạt alpha
   forms:
     en: [alpha particles]
-  home: S13/02-the-shell-that-came-back
+  home: S13/02-the-shell-that-came-back/01-a-particle-to-shoot-with
   prerequisites: [atom]
 - id: proton
   term:
@@ -258,7 +258,7 @@
     vi: nguyên tử khối
   forms:
     en: [relative atomic masses]
-  home: S13/04-atoms-on-a-scale
+  home: S13/04-atoms-on-a-scale/03-the-mean-with-weights
   prerequisites: [atom, isotope]
 - id: isotope-share
   term:
@@ -266,7 +266,7 @@
     vi: phần trăm số nguyên tử của đồng vị
   forms:
     en: [shares of the isotopes, shares of isotopes]
-  home: S13/04-atoms-on-a-scale
+  home: S13/04-atoms-on-a-scale/02-sort-them-in-flight
   prerequisites: [isotope]
 - id: group-of-the-table
   term:
@@ -274,7 +274,7 @@
     vi: nhóm
   forms:
     en: [groups]
-  home: S13/08-mendeleevs-cards
+  home: S13/08-mendeleevs-cards/04-the-table-of-today
   prerequisites: [periodic-table]
 - id: period-of-the-table
   term:
@@ -282,7 +282,7 @@
     vi: chu kì
   forms:
     en: [periods]
-  home: S13/08-mendeleevs-cards
+  home: S13/08-mendeleevs-cards/04-the-table-of-today
   prerequisites: [periodic-table]
 - id: periodic-law
   term:

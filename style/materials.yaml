@@ -14,7 +14,7 @@
 #
 # Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
 #
-# Fruit, the tea candle, the coin, the dry beans, the foil, the tea bag and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
+# Fruit, flour, the tea candle, the coin, the dry beans, the foil, the tea bag and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
 
 # The kitchen kit: elementary and up
 
@@ -168,6 +168,16 @@ steel-wool:
   buy: {en: "a hardware shop", vi: "cửa hàng kim khí"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "It cuts the skin, so wear gloves. It burns, so keep it away from flames and from the poles of a battery. Wool with soap is not for a lab."
+wool-yarn:
+  name: {en: "wool yarn", vi: "sợi len lông cừu"}
+  words: {en: ["wool yarn"], vi: ["sợi len lông cừu"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 5 pieces}
+  adult: true
+  buy: {en: "a shop for sewing and knitting", vi: "cửa hàng đồ may và len sợi"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "Plain sheep wool, spun, with no loose fibre and no needle. A piece is at most 20 cm long. Long thread can close round a neck or a finger, so an adult cuts the pieces, counts them before and after, and puts the rest of the ball away. Somebody whose skin itches from wool does not touch it. No flame, no iron, no dryer: it dries in the air."
 coffee-filter:
   name: {en: "coffee filter", vi: "giấy lọc cà phê"}
   words: {en: ["coffee filter", "coffee filters", "filter paper"], vi: ["giấy lọc cà phê", "giấy lọc"]}
@@ -240,6 +250,15 @@ dry-beans:
   buy: {en: "a food shop, two kinds of different size, as mung beans and soybeans", vi: "cửa hàng thực phẩm, hai loại to nhỏ khác nhau, như đậu xanh và đậu nành"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "At most 100 pieces or 100 g, whichever is less. A small part that can choke: never in the mouth, the nose or the ear, and no child under six years in the room. No kidney beans, because raw ones are poisonous. Beans stay dry, nobody cooks or eats a bean of the lab, and they are counted or weighed before and after. Then they go into the waste bin."
+flour:
+  name: {en: "wheat flour", vi: "bột mì"}
+  words: {en: ["flour", "wheat flour", "dough"], vi: ["bột mì", "bột nhào"]}
+  kit: kitchen
+  limits:
+    high: {amount: 100 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin, in paper that is not sealed; never the sink, because it blocks the pipe", vi: "thùng rác, gói trong giấy không bịt kín; không đổ vào bồn rửa vì làm nghẹt ống"}
+  note: "Raw flour is a raw food and can carry bacteria, so nobody eats or tastes it or a dough made from it, and hands, table and things are washed with soap and warm water. Ask about wheat allergy and asthma before the bag is opened. Spoon it slowly, make no dust, and keep it away from every flame. A dough with yeast makes gas, so its vessel is always open. It is kept away from pets, because raw dough with yeast is dangerous for them, and from children under six years. If it stands in a fridge it has a label that says it is no food, and it stands away from food."
 aluminium-foil:
   name: {en: "aluminium foil", vi: "giấy nhôm"}
   words: {en: ["aluminium foil", "kitchen foil", "foil"], vi: ["giấy nhôm", "giấy bạc"]}
@@ -256,9 +275,10 @@ tea-bag:
   kit: kitchen
   limits:
     middle: {amount: 20 pieces}
+    undergraduate: {amount: 20 pieces}
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
-  note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched."
+  note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched. In water only from the undergraduate level: at most 3 bags in one run, with tap water up to 50 °C and no stove; an adult pours the warm water and stands beside it. Wet bags are never drunk from: tea from a lab table is no drink, whatever is in it, and a wet bag from a lab goes into the bin. The glasses of the lab do not go back to the kitchen."
 
 spearmint-leaves:
   name: {en: "dried spearmint leaves", vi: "lá bạc hà lục khô"}
@@ -289,6 +309,39 @@ turmeric:
   buy: {en: "a food shop, among the spices", vi: "cửa hàng thực phẩm, quầy gia vị"}
   disposal: {en: "the sink with water, and the paper into the waste bin", vi: "phần nước đổ vào bồn rửa rồi xả nước, giấy bỏ thùng rác"}
   note: "It stains cloth, skin and wood, so the reader wears old clothes and works on an old plate or a tray. Not eaten from the lab, and nothing of the lab goes back to the food. Ask everybody for allergies first. Keep it away from the eyes: safety glasses for everybody."
+carrot:
+  name: {en: "carrot", vi: "cà rốt"}
+  words: {en: ["carrot", "grated carrot"], vi: ["cà rốt", "cà rốt bào"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 10 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin; the oil is taken up with paper first, and it does not go into the sink", vi: "thùng rác; thấm hết dầu bằng giấy trước, không đổ vào bồn rửa"}
+  note: "Raw, and never heated. An adult grates it, because a grater cuts the skin. In oil or water it is thrown away on the same day: a raw vegetable under oil can make a poison (botulism) that nobody can see, smell or taste. Nobody tastes it or keeps the oil for the kitchen, and no child under six years is in the room."
+soap:
+  name: {en: "bar soap for the hands", vi: "bánh xà phòng rửa tay"}
+  words: {en: ["bar soap", "soap flakes", "flakes of soap"], vi: ["bánh xà phòng", "vụn xà phòng"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 5 g}
+  adult: true
+  source: "CLP Regulation (EC) No 1272/2008, consolidated text of 2026-07-01: Annex VI has no entry for the sodium or potassium salts of the fatty acids of soap, and Article 1(5)(c) leaves finished cosmetic products out"
+  looked: 2026-12-23
+  buy: {en: "a food shop, among the things for the body", vi: "cửa hàng tạp hóa, quầy đồ vệ sinh cá nhân"}
+  disposal: {en: "the sink, with much water", vi: "đổ vào bồn rửa, xả nhiều nước"}
+  note: "A plain bar for the hands and nothing else: no soap powder, no liquid soap, no dish soap, no soap for floors or clothes, for those are cleaning products or mixtures with other surfactants. Flakes are cut from the bar, and the water for them has at most 50 °C and cools before the lab goes on. No pictogram does not mean harmless: soap stings in the eye, so safety glasses for everybody, and nobody swallows it. A jar with soap water is never closed with vinegar, baking soda, yeast or another acid in it. The vessel of the lab does not go back to the food."
+toothpaste:
+  name: {en: "toothpaste", vi: "kem đánh răng"}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 5 g}
+  adult: true
+  source: "CLP Regulation (EC) No 1272/2008, consolidated text of 2026-07-01: Article 1(5)(c) leaves finished cosmetic products out. National Capital Poison Center, My child ate toothpaste, for the fluoride: small amounts swallowed by mistake are unlikely to be toxic, large amounts of fluoride can be"
+  looked: 2026-12-23
+  buy: {en: "a food shop or a pharmacy", vi: "cửa hàng tạp hóa hoặc nhà thuốc"}
+  disposal: {en: "wipe it off into the waste bin, then rinse with water", vi: "lau vào thùng rác, sau đó xả nước"}
+  note: "Only on the shell of an egg, never made at home and never for the body in a lab. It contains fluoride, so nobody eats it, and the saucer stands for the night out of the reach of children and animals, with a note beside it. The shell is that of a boiled egg, or it is washed, and hands are washed with soap after a raw egg. The paste is wiped off into the bin and the shell is rinsed before it goes into vinegar. The glasses with vinegar stay open. Safety glasses for everybody."
 
 paper-bag:
   name: {en: "paper bag", vi: "túi giấy"}

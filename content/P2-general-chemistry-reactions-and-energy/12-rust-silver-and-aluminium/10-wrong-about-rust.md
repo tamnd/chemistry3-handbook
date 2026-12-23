@@ -32,7 +32,7 @@ You can see where the idea comes from. Rust is a loose powder, it falls off, and
 
 ## Where such ideas come from {#sec:cor-in-the-books}
 
-You are in good company with each of them. About 1,400 students at the start of a general chemistry course at an American university got a test of common wrong ideas. All of them had learned chemistry at school. Of these, 47 percent said that the rust of a nail that has rusted through weighs less than the nail [@lewisclark2002]. A group in Turkey asked the same question in the eleventh grade. Half of the students said "less", and 21 percent said "more" [@belgecan2011].
+You are in good company with each of them. About 1400 students at the start of a general chemistry course at an American university got a test of common wrong ideas. All of them had learned chemistry at school. Of these, 47 percent said that the rust of a nail that has rusted through weighs less than the nail [@lewisclark2002]. A group in Turkey asked the same question in the eleventh grade. Half of the students said "less", and 21 percent said "more" [@belgecan2011].
 
 Electrolysis is harder still. In South Africa ten students in their last year of school were interviewed about both kinds of cells. Asked what reacts at the two metals when a source pushes, not one of the ten had an answer. Two of them said that nothing would happen, because the two metals were the same. And one said of the other kind of cell that the salt bridge "provided electrons to finish the circuit" [@amponsah2020]. Garnett and Treagust had met the same trouble in 1992. Many of their 32 students did not see that the poles of the source decide which strip is the anode [@garnett1992].
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.18pt" height="122.29pt" viewBox="0 0 339.18 122.29">
 <!-- figure f1-09-prob-modes from figs/F1/f1-09-prob-modes.py, function prob_modes; fig:eig-prob-modes -->
-<metadata id="m3-figure">{"name": "f1-09-prob-modes", "source": "figs/F1/f1-09-prob-modes.py", "function": "prob_modes", "labels": ["fig:eig-prob-modes"], "sha256": "b668c5f377b91c5d3ad38709266d5cf69645c4d8bd3ec6684c7949308bd847fb", "kind": "drawing", "alt": "Four molecules O C O with springs. (a) An arrow to the right at the left oxygen only. (b) Arrows outwards at both oxygens. (c) A long arrow to the right at the carbon and short ones to the left at the oxygens. (d) Three equal arrows to the right."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-prob-modes", "source": "figs/F1/f1-09-prob-modes.py", "function": "prob_modes", "labels": ["fig:eig-prob-modes"], "sha256": "8b25f45e58d12e1015d0b7e5d1684d7c6e021d9b0e22d0b850e046ada6d47799", "kind": "drawing", "alt": "Four molecules O C O with springs. (a) An arrow to the right at the left oxygen only. (b) Arrows outwards at both oxygens. (c) A long arrow to the right at the carbon and short ones to the left at the oxygens. (d) Three equal arrows to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

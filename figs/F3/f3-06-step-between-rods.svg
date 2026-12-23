@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.43pt" height="125.09pt" viewBox="0 0 315.43 125.09">
 <!-- figure f3-06-step-between-rods from figs/F3/f3-06-step-between-rods.py, function step_between_rods; fig:prp-step-between-rods -->
-<metadata id="m3-figure">{"name": "f3-06-step-between-rods", "source": "figs/F3/f3-06-step-between-rods.py", "function": "step_between_rods", "labels": ["fig:prp-step-between-rods"], "sha256": "1a98662ee91d5403c4ab9ab901e783dc4a1ed8a163a6eac6ecc5c22eece5b710", "kind": "apparatus", "alt": "On the left two tall rods side by side with a tall ruler, and a reading at the top of each: the difference is 2.0 plus or minus 0.7 millimetres. On the right only the tops of the two rods, much larger, and a small gauge for the step between them: 2.00 plus or minus 0.02 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-step-between-rods", "source": "figs/F3/f3-06-step-between-rods.py", "function": "step_between_rods", "labels": ["fig:prp-step-between-rods"], "sha256": "c83d9a34d10c924f57d6c77d480cdce7cb235d16bad0040fba9b813860f22150", "kind": "apparatus", "alt": "On the left two tall rods side by side with a tall ruler, and a reading at the top of each: the difference is 2.0 plus or minus 0.7 millimetres. On the right only the tops of the two rods, much larger, and a small gauge for the step between them: 2.00 plus or minus 0.02 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

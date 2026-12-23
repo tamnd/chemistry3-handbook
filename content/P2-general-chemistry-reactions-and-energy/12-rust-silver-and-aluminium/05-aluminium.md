@@ -6,7 +6,7 @@ On 6 December 1884 the last stone of the Washington Monument got its tip, a pyra
 
 It was not that somebody found more of it. Aluminium is in clay and in most rocks. In the crust of the Earth only oxygen and silicon are more common. But it is always tied to oxygen, and the trouble is to get it out. The best ore is bauxite. From 5.1 kg of it a plant washes out 1.9 kg of clean aluminium oxide, and in this there is 1 kg of metal [@doe2007].
 
-You know how iron comes out of its ore. Hot carbon takes the oxygen. With aluminium oxide this works only near 2,000 °C, because this oxide holds its oxygen so firmly. A current should do it, then. But we cannot use water. On the ladder of Chapter 11 aluminium stands far above hydrogen, so the water would take every electron, and we would get gas. This is the case of sodium in @sec:cor-who-first. There must be no water, only a melt. And the pure oxide, called [alumina]{.idx}, melts only above 2,000 °C [@doe2007].
+You know how iron comes out of its ore. Hot carbon takes the oxygen. With aluminium oxide this works only near 2000 °C, because this oxide holds its oxygen so firmly. A current should do it, then. But we cannot use water. On the ladder of Chapter 11 aluminium stands far above hydrogen, so the water would take every electron, and we would get gas. This is the case of sodium in @sec:cor-who-first. There must be no water, only a melt. And the pure oxide, called [alumina]{.idx}, melts only above 2000 °C [@doe2007].
 
 The way out is a salt. Cryolite, $\ce{Na3AlF6}$, melts much lower, and the melt dissolves alumina as water dissolves sugar. In February 1886 Charles Martin Hall, fresh from college, put a current through such a melt and found metal. Two months later Paul Héroult did the same in France [@nps2026]. All new aluminium is still made in their way, in cells like the one of @fig:cor-aluminium-cell.
 
@@ -49,12 +49,12 @@ How much charge does it take, and how much energy?
 
 One kilogram is $1000/26.98 = \qty{37.1}{mol}$. Each atom takes three electrons, so
 $$ Q = 3 \times \qty{37.1}{mol} \times \const[5]{F} = \qty{1.07e7}{C}. $$
-Divide by the 3600 seconds of an hour, and it is 2,980 A h. This is fixed, whatever the voltage is. The energy is charge times voltage, and one kilowatt hour (kWh) is 3.6 MJ. At the least voltage it would be
+Divide by the 3600 seconds of an hour, and it is 2980 A h. This is fixed, whatever the voltage is. The energy is charge times voltage, and one kilowatt hour (kWh) is 3.6 MJ. At the least voltage it would be
 $$ \qty{2980}{A.h} \times \qty{1.20}{V} = 3.6\ \mathrm{kWh}. $$
 A real cell runs at about 4.6 V, and then it is 13.7 kWh, if no electron is lost.
 :::
 
-Two things make this number large, and you have met both. One mole of aluminium is light, and it takes three electrons. One kilogram of copper needs only 840 A h. So a cell for aluminium needs a huge current. The largest cells take 500,000 A. By our law that is 4,030 kg in a day. But some of the new metal meets the $\ce{CO2}$ in the bath and becomes oxide again. Of 100 electrons about 95 make metal that stays, so the cell gives 3,830 kg. For the same reason a kilogram takes $13.7/0.95 = 14.4$ kWh in a real cell [@doe2007].
+Two things make this number large, and you have met both. One mole of aluminium is light, and it takes three electrons. One kilogram of copper needs only 840 A h. So a cell for aluminium needs a huge current. The largest cells take 500,000 A. By our law that is 4030 kg in a day. But some of the new metal meets the $\ce{CO2}$ in the bath and becomes oxide again. Of 100 electrons about 95 make metal that stays, so the cell gives 3830 kg. For the same reason a kilogram takes $13.7/0.95 = 14.4$ kWh in a real cell [@doe2007].
 
 And the voltage? @fig:cor-aluminium-energy shows where it goes. The reaction takes a quarter of it. The largest piece is the bath, the few centimetres of melted salt between carbon and metal.
 
@@ -74,7 +74,7 @@ Take an empty can. It weighs perhaps 14 g, but put yours on a scale. New alumini
 One kilogram of aluminium in the United States in 2003. The grey bars also count the fuel of the power plants and the carbon of the anodes. The upper pair is the whole way from the ore. Data from [@doe2007].
 :::
 
-A furnace loses much of its heat, but the old can still wins by a factor of ten. If you count the coal and gas behind the electricity, the factor is above twenty. In a can lies the work of 2,980 A h for each kilogram, already done. That is why somebody will pay you for a bag of them. In the United States in 2024 more than four of every five kilograms of the aluminium that was made came from scrap [@usgs2025].
+A furnace loses much of its heat, but the old can still wins by a factor of ten. If you count the coal and gas behind the electricity, the factor is above twenty. In a can lies the work of 2980 A h for each kilogram, already done. That is why somebody will pay you for a bag of them. In the United States in 2024 more than four of every five kilograms of the aluminium that was made came from scrap [@usgs2025].
 
 The can has a second secret. Aluminium stands so high on the ladder that it should burn away in air and water, and the skin of @sec:cor-skin stops it. So the same firm hold on oxygen that makes the metal expensive also keeps it for the next can.
 

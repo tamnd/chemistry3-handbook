@@ -10,12 +10,12 @@ from _p2_04 import W_100
 from chb.figlib import FULL, figure, tint
 from chb.figlib import physics as pl
 
-BIG = {4: "6", 20: r"184\,756", 100: rf"{W_100 / 1e29:.1f} \times 10^{{29}}"}
+BIG = {4: "6", 20: r"184{,}756", 100: rf"{W_100 / 1e29:.1f} \times 10^{{29}}"}
 
 
 @figure("p2-04-ways-against-split", size=(FULL, 2.35), panels=3, aspect="auto", share=False, kind="graph",
         alt="Three bar charts of the number of ways against the particles in the left half. With 4 particles the bars are "
-            "1, 4, 6, 4, 1. With 20 particles the bars form a hill around 10 with 184756 ways at the top. With 100 "
+            "1, 4, 6, 4, 1. With 20 particles the bars form a hill around 10 with 184,756 ways at the top. With 100 "
             "particles they form a narrow peak around 50 with 1.0 times 10 to the 29 ways at the top.")
 def ways_against_split(*panels):
     for c, n in zip(panels, (4, 20, 100), strict=True):

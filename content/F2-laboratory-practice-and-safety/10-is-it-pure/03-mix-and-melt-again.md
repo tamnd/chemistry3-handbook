@@ -7,7 +7,7 @@ Suppose you grind benzoic acid from one bottle with benzoic acid from another bo
 Now take a second solid that is not benzoic acid. Its molecules are strangers to the first crystals, and the molecules of benzoic acid are strangers to the second ones. By the law of the last section both must melt too early. @fig:mel-mix sets the two cases side by side.
 
 ::: figure fig:mel-mix {fig=f2-10-mix-and-melt width=1 interactive=mix-and-melt}
-Where a mix of two powders is clear. (a) Both powders are urea: the line is flat. (b) Urea and cinnamic acid: whatever the shares are, the end lies lower than for the pure solids. Computed with the simplest law from the heats of melting. We have found no measured diagram of these two that we could open.
+Where a mix of two powders is clear. (a) Both powders are urea: the line is flat. (b) Urea and cinnamic acid: whatever the shares are, the end lies lower than for the pure solids. The share counts molecules. Equal masses stand at 29 percent (@ex:mel-two-bottles). Computed with the simplest law from the heats of melting. We have found no measured diagram of these two that we could open.
 :::
 
 Many people expect something else on the right side. If one solid melts at 133 °C and the other one at 133 °C as well, should the mix not do the same? And if they melt at 100 and at 140 °C, should it not be somewhere in between? A mixture of cold and hot water has a temperature between the two, after all. But a melting temperature is not a thing that a powder carries with it and shares out. It is the point at which a crystal and its melt are at rest beside each other, and every stranger in the melt disturbs this rest in the same direction. Two solids do not meet in the middle. They pull each other down.
@@ -51,7 +51,7 @@ That is no longer a small number, and we need the law with the logarithm. With 1
 
 One tenth is enough to see it. With $x = 0.10$ the end falls to 123 °C, by ten degrees.
 
-*Where is the doubt?* The published heats of melting of urea lie between 12.9 and 15.4 kJ/mol, and the law treats the melt as a crowd in which nobody prefers anybody. The true number may lie some degrees away from 103 °C. It cannot lie at 133 °C, and this is all that the test asks.
+*Where is the doubt?* The published heats of melting of urea lie between 12.9 and 15.0 kJ/mol [@linstrom2026], and the law treats the melt as a crowd in which nobody prefers anybody. The true number may lie some degrees away from 103 °C. It cannot lie at 133 °C, and this is all that the test asks.
 :::
 
 In the opening, the third tube was clear at 125 °C while its neighbours were dry. So the bottles do not hold the same substance. But which is which? The chemist has a jar of urea with a good label. She grinds a little of it with the first unknown solid and a little with the second, and fills two more tubes. @fig:mel-solved shows them at 125 °C.

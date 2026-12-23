@@ -1,0 +1,8 @@
+substance,air_equivalents_cm,flashes_counted,N_same_air_equivalent,A_to_3_2,ratio
+Gold,0.52 0.68,1200,2400,2770,0.85
+Platinum,0.54 0.625,1000,2900,2730,1.05
+Tin,0.51 1.15,1400,1290,1300,0.99
+Silver,0.38 0.435,600,1060,1120,0.95
+Copper,0.495 0.61,1300,570,507,1.12
+Aluminium,0.45 0.52 1.06,1600,151,144,1.05
+Carbon,0.55 0.57,400,57,41.6,1.37

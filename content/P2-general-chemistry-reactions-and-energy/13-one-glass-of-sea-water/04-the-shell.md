@@ -102,7 +102,7 @@ Why is it so different down there? Three causes work together. Follow the bottle
 
 *Breath.* Everything that dies above sinks and is eaten on the way, and those who eat it breathe out carbon dioxide, which stays there. It is the same main reaction, driven by breath and not by chimneys. With the carbon that the ship found in the bottle, $\Omega$ is 0.7.
 
-*Pressure.* Dissolved ions take less space than the solid with its water around, so a high pressure helps the solid to dissolve. At 600 metres this does little, from 0.69 to 0.61. At 4,500 metres it decides: without the pressure $\Omega$ would be 1.2 there, and with it, it is 0.5.
+*Pressure.* Dissolved ions take less space than the solid with its water around, so a high pressure helps the solid to dissolve. At 600 metres this does little, from 0.69 to 0.61. At 4500 metres it decides: without the pressure $\Omega$ would be 1.2 there, and with it, it is 0.5.
 
 So the sea has a floor for shells, a depth below which they do not last. When more gas goes in from above, this floor comes up.
 

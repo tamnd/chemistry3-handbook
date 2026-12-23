@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.35pt" height="207.23pt" viewBox="0 0 320.35 207.23">
 <!-- figure f3-06-diamond-levels from figs/F3/f3-06-diamond-levels.py, function diamond_levels; fig:prp-diamond-levels -->
-<metadata id="m3-figure">{"name": "f3-06-diamond-levels", "source": "figs/F3/f3-06-diamond-levels.py", "function": "diamond_levels", "labels": ["fig:prp-diamond-levels"], "sha256": "ee45505f3455163aaf6f2a755726042c730a8fbfeca7b9a2aeb4f8b378ada7dd", "kind": "energy-profile", "alt": "Two panels. On the left two long arrows go down from two levels, which can hardly be told apart, to carbon dioxide: 395.343 kilojoules in a mole for diamond, 393.447 for graphite. On the right the two upper levels, 200 times larger: diamond 1.896 above graphite, and each level is a band."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-diamond-levels", "source": "figs/F3/f3-06-diamond-levels.py", "function": "diamond_levels", "labels": ["fig:prp-diamond-levels"], "sha256": "9ce274fb39b171c6fd3a7c0bf9228d44bcd62205709e252fbdc555ef0412dd2d", "kind": "energy-profile", "alt": "Two panels. On the left two long arrows go down from two levels, which can hardly be told apart, to carbon dioxide: 395.343 kilojoules in a mole for diamond, 393.447 for graphite. On the right the two upper levels, 200 times larger: diamond 1.896 above graphite, and each level is a band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,35 @@
+title: Mendeleev's Cards
+budget: 33
+concepts: [periodic-table, group-of-the-table, period-of-the-table]
+figures:
+  - s13-08-forecast-1871
+  - s13-08-three-views-periodic
+  - s13-08-twelve-samples
+  - s13-08-three-tests
+  - s13-08-metal-or-not
+  - s13-08-known-in-1869
+  - s13-08-three-in-a-row
+  - s13-08-formula-from-balls
+  - s13-08-what-the-small-number-says
+  - s13-08-beat-of-the-chlorides
+  - s13-08-beat-goes-on
+  - s13-08-oxides-of-the-groups
+  - s13-08-sort-by-mass-only
+  - s13-08-fold-the-line
+  - s13-08-two-orders-at-once
+  - s13-08-hole-under-silicon
+  - s13-08-table-1869
+  - s13-08-question-marks-of-1869
+  - s13-08-guess-from-neighbours
+  - s13-08-germanium-found
+  - s13-08-forecast-and-find
+  - s13-08-three-finds-one-map
+  - s13-08-forecasts-that-failed
+  - s13-08-table-of-today
+  - s13-08-cell-reader
+  - s13-08-walk-on-the-table
+  - s13-08-why-two-rows-below
+  - s13-08-two-ways-to-number
+sims: []
+data: [S13/mendeleev-1871, S13/element-cards]
+sources: [benzvi1986, ciaaw2026, lavoisier1790, mendeleev1869, mendeleev1897, mendeleev1897a, mendeleev1904]

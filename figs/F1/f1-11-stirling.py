@@ -25,7 +25,7 @@ def stirling(a, b):
     exact = {n: math.lgamma(n + 1) for n in (10, 100, 1000, 10 ** 6)}
     assert [f"{100 * (1 - (n * math.log(n) - n) / e):.1g}" for n, e in exact.items()] == ["1e+01", "0.9", "0.07", "6e-05"]
     assert f"{exact[100]:.2f} {100 * math.log(100) - 100:.2f}" == "363.74 360.52"
-    pl.plot_frame(b, 1, 4, -2.4, 1.5, x="N", y="", xticks=(1, 2, 3, 4), xticklabels=("10", "100", "1,000", "10,000"), yticks=(-2, -1, 0, 1),
+    pl.plot_frame(b, 1, 4, -2.4, 1.5, x="N", y="", xticks=(1, 2, 3, 4), xticklabels=("10", "100", "1000", "10,000"), yticks=(-2, -1, 0, 1),
                   yticklabels=(r"0.01\,\%", r"0.1\,\%", r"1\,\%", r"10\,\%"))
     curve = [10 ** (1 + i / 20) for i in range(61)]
     b.path([(math.log10(n), math.log10(100 * (1 - (n * math.log(n) - n) / math.lgamma(n + 1)))) for n in curve], color=HEAVY, width=1.8)

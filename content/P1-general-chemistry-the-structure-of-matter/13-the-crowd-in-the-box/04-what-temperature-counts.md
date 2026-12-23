@@ -8,7 +8,7 @@ $$ pV = Nk_\mathrm{B}T \qquad\text{and}\qquad pV = \tfrac13\,Nm\,\overline{v^2}.
 
 The left sides are the same. The first law knows the temperature and nothing of molecules that fly. The second knows how the molecules fly and nothing of temperature. If both describe the same gas, one must be a translation of the other.
 
-:::: derivation der:gas-temperature (What a thermometer shows) {lean="none: two expressions for one product are set equal"}
+:::: derivation der:gas-temperature (What a thermometer shows)
 1. *The same box.* Both right sides are equal to $pV$, so they are equal to each other. This is @eq:gas-ideal-count beside @eq:gas-hits:
 $$ \tfrac13\,Nm\,\overline{v^2} = Nk_\mathrm{B}T. $$
 2. *One molecule.* The number $N$ stands on both sides. Divide by it. What is left speaks of one molecule: $\tfrac13 m\,\overline{v^2} = k_\mathrm{B}T$.
@@ -28,6 +28,10 @@ $$ \tfrac32 \times \const[7]{k_B} \times T = \qty{6.17e-21}{J}. $$
 For the speed, solve @eq:gas-kinetic for $\overline{v^2}$ and take the root. A mole of molecules has the mass $M = N_\mathrm{A}m$, and $R = N_\mathrm{A}k_\mathrm{B}$, so $3k_\mathrm{B}T/m = 3RT/M$. For nitrogen, with $M = \qty{28.014}{g/mol}$,
 $$ \sqrt{\frac{3 \times \const[4]{R} \times T}{M}} = \qty{515}{m/s}. $$
 The last section got the same speed from a balance and a gauge, and there no thermometer was needed.
+:::
+
+::: lean der:gas-temperature
+**A computer checked this.** This speed belongs to the mean of $v^2$, and it is not the mean speed. Lean checked that the mean speed of a crowd is never above $\sqrt{3k_\mathrm{B}T/m}$. As soon as two molecules have different speeds, it is below. @eq:gas-kinetic went in as it is, and the proof uses nothing about the shape of the crowd. @fig:gas-three-speeds shows both speeds for nitrogen.
 :::
 
 For a mole the energy of flight is $\tfrac32RT$, or 3.72 kJ at 25 °C. That is enough to lift a bag of one kilogram 380 m high. Every mole of the air in your room carries this energy all the time, and you notice nothing of it, because it goes in all directions at once.

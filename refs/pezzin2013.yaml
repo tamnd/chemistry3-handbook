@@ -1,0 +1,10 @@
+key: pezzin2013
+type: web
+title: Influence of Limescale on Heating Elements Efficiency
+authors: [A. Pezzin, M. Giansetti, A. Ferri]
+publisher: COMSOL Conference, Politecnico di Torino
+year: 2013
+url: https://www.comsol.com/paper/download/182007/pezzin_abstract.pdf
+accessed: 2026-12-23
+open: true
+note: "Only the abstract was read. It is a computed model with a heater of 2 kW and 10 litres of water, and no measurement."
