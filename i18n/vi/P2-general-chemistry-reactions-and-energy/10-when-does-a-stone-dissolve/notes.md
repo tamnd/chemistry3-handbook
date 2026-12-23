@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trước khi cho thấy sự qua lại ở tinh thể, các ion có dấu của @sec:sto-paint đã làm một việc khác. Việc đầu tiên của chúng là đo một độ tan [@hevesy1944].
 
-Cuối năm 1912, George de Hevesy đến viện radium ở Vienna, nơi Fritz Paneth làm việc. Hai người lấy lead(II) chromate, một chất rắn mà nhìn vào chẳng ai nghĩ là tan được chút nào. Trong một lít nước có bao nhiêu chất ấy? Một nhà hoá học sẽ làm bay hơi nước rồi cân phần còn lại. Theo kết quả của họ thì một lít giữ được $2 \times 10^{-7}$ mol. Trong năm mililít, đó là 0,2 phần triệu gam chì, và không cái cân nào của trường học nhúc nhích.
+Cuối năm 1912, George de Hevesy đến viện radium ở Vienna, nơi Fritz Paneth làm việc. Hai người lấy lead(II) chromate, một chất rắn mà nhìn vào chẳng ai nghĩ là tan được chút nào. Trong một lít nước có bao nhiêu chất ấy? Một nhà hoá học sẽ làm bay hơi nước rồi cân phần còn lại. Theo kết quả của Hevesy và Paneth thì một lít giữ được $2 \times 10^{-7}$ mol. Trong năm mililít, đó là 0,2 phần triệu gam chì, và không cái cân nào của trường học nhúc nhích.
 
 Vì vậy họ không cân mà đếm. Họ trộn 10 mg chì với một lượng rất nhỏ thorium B, một dạng phóng xạ của chì, cho 100 000 đơn vị trên máy điện nghiệm của họ. Từ chỗ chì ấy họ điều chế lead(II) chromate, lắc nó với nước, rồi làm bay hơi vài mililít chất lỏng trong. Thứ còn lại trên đĩa, theo lời Hevesy, là "gần như không nhìn thấy". Nhưng nó có các đơn vị, và mỗi đơn vị ứng với một khối lượng chì đã biết. (Lead(II) chromate là chất độc, và cả thí nghiệm này cũng độc hại. Nó là việc của họ.)
 

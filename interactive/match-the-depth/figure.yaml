@@ -1,0 +1,53 @@
+# A1, chapter 10. The colorimeter with two tubes: the left one holds 20 mm of a known solution, the right one an unknown. The reader
+# moves the depth until both halves of the round field have the same colour. Six unknowns with 1.6, 0.8, 1.25, 2, 0.5 and 0.625 times
+# the strength of the known one. The colours are computed from absorbances of 0.0300, 0.0070 and 0.0016 for each millimetre in red, green
+# and blue light, as in figs/A1/_a1_10.py. "Equal" is a difference of less than 5 percent in the red light, the eye that the text
+# supposes. Still picture: figs/A1/a1-10-match-the-depth.py.
+inputs:
+  - key: unknown
+    label: {en: "Number of the unknown", vi: "Số thứ tự của mẫu chưa biết"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: depth
+    label: {en: "Depth of the unknown, mm", vi: "Bề dày lớp mẫu chưa biết, mm"}
+    min: 5
+    max: 45
+    step: 0.5
+    start: 20
+readout:
+  - key: ratio
+    label: {en: "20 mm divided by this depth", vi: "20 mm chia cho bề dày này"}
+    unit: ""
+    digits: 2
+say:
+  dark:
+    en: "The right half is darker. Make its layer thinner."
+    vi: "Nửa bên phải sẫm hơn. Hãy làm lớp bên phải mỏng đi."
+  pale:
+    en: "The right half is paler. Make its layer thicker."
+    vi: "Nửa bên phải nhạt hơn. Hãy làm lớp bên phải dày lên."
+  equal:
+    en: "Equal, for an eye that notices 5 percent. The number is now the strength of the unknown, counted in known solutions."
+    vi: "Bằng nhau, với con mắt nhận ra 5 phần trăm. Con số bây giờ là độ đậm của mẫu chưa biết, tính theo dung dịch đã biết."
+# By hand: 20 / 12.5 = 1.6, 20 / 25 = 0.8, 20 / 32 = 0.625, which is 0.63 with two decimals; 20 / 7 = 2.857.
+checks:
+  - in: {unknown: 1, depth: 20}
+    out: {ratio: 1, say: dark}
+  - in: {unknown: 1, depth: 7}
+    out: {ratio: 2.86, say: pale}
+  - in: {unknown: 1, depth: 12.5}
+    out: {ratio: 1.6, say: equal}
+  - in: {unknown: 2, depth: 25}
+    out: {ratio: 0.8, say: equal}
+  - in: {unknown: 3, depth: 16}
+    out: {ratio: 1.25, say: equal}
+  - in: {unknown: 4, depth: 10}
+    out: {ratio: 2, say: equal}
+  - in: {unknown: 5, depth: 40}
+    out: {ratio: 0.5, say: equal}
+  - in: {unknown: 6, depth: 32}
+    out: {ratio: 0.63, say: equal}
+  - in: {unknown: 6, depth: 30}
+    out: {ratio: 0.67, say: pale}

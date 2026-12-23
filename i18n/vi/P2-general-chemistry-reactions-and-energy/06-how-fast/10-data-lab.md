@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Dinitrogen pentoxide (đinitơ pentoxit), $\mathrm{N_2O_5}$, phân huỷ trong một bình kín được giữ ấm và áp suất tăng lên: $\mathrm{N_2O_5} \rightarrow \mathrm{2\,NO_2} + \tfrac{1}{2}\,\mathrm{O_2}$. Năm 1921, Farrington Daniels và Elmer Johnston đã đọc áp suất này ở sáu nhiệt độ [@daniels1921]. Bậc của phản ứng là bao nhiêu, hằng số tốc độ phản ứng lớn cỡ nào, và năng lượng hoạt hoá là bao nhiêu? Bạn chắc chắn được đến đâu?
+Dinitrogen pentoxide (đinitơ pentaoxit), $\mathrm{N_2O_5}$, phân huỷ trong một bình kín được giữ ấm và áp suất tăng lên: $\mathrm{N_2O_5} \rightarrow \mathrm{2\,NO_2} + \tfrac{1}{2}\,\mathrm{O_2}$. Năm 1921, Farrington Daniels và Elmer Johnston đã đọc áp suất này ở sáu nhiệt độ [@daniels1921]. Bậc của phản ứng là bao nhiêu, hằng số tốc độ phản ứng lớn cỡ nào, và năng lượng hoạt hoá là bao nhiêu? Bạn chắc chắn được đến đâu?
 
 ::: lab lab:fas-n2o5 (Các tốc độ của năm 1921) {kind=data data=daniels-johnston-1921}
 
@@ -59,7 +59,7 @@ Một phần của bảng cho lần chạy 26, được gõ lại chứ không p
 4. **Bậc giữa các lần chạy.** Với bậc một, $k$ không phụ thuộc áp suất lúc đầu. Với bậc hai, hằng số lấy từ đường thẳng của $\ln c$ tăng theo áp suất đó. Mười bốn lần chạy nói gì?
 5. **Năng lượng hoạt hoá.** Vẽ $\ln k$ theo $1/T$ cho sáu nhiệt độ, với $T$ tính bằng kelvin. Độ dốc là $-E_\mathrm{a}/R$. Cho $E_\mathrm{a}$ cùng sai số chuẩn của nó.
 6. **Một dự đoán.** Khớp lại đường thẳng mà không có điểm ở 0 °C. Viết ra $k$ mà nó cho ở 0 °C trước khi nhìn vào bảng.
-7. **Một lỗi in.** Một bảng của bài báo in 0,00193, 0,00801 và 0,00214 mỗi phút cho ba lần chạy ở 25 °C, và trung bình của chúng là 0,00203. Số nào sai?
+7. **Một lỗi in.** Một bảng của bài báo in 0,00193; 0,00801 và 0,00214 mỗi phút cho ba lần chạy ở 25 °C, và trung bình của chúng là 0,00203. Số nào sai?
 
 :::
 
@@ -73,27 +73,27 @@ Với một đường thẳng qua $n$ điểm $(x_i, y_i)$ có độ dốc $B$ v
 
 $$ u(B) = \sqrt{\frac{1}{n-2}\,\frac{\sum_i d_i^2}{\sum_i (x_i - \bar{x})^2}} $$ {#eq:fas-lab-slope-error}
 
-Bảng tính cho cả hai bằng hàm LINEST. Sai số này chỉ chứa độ tản mát quanh đường thẳng, không chứa gì khác.
+Bảng tính cho cả hai bằng hàm LINEST. Sai số này chỉ chứa độ phân tán quanh đường thẳng, không chứa gì khác.
 
 ## So sánh
 
-Hãy tự làm trước. Chương trình `P2/arrhenius-1921` làm đúng các bước ấy và tìm ra những con số dưới đây.
+Hãy làm xong phần của bạn trước đã. Chương trình `P2/arrhenius-1921` làm đúng các bước ấy và tìm ra những con số dưới đây.
 
 - **Bậc.** Với lần chạy 26, đường thẳng của $\ln c$ bỏ sót 0,01 phần trăm độ phân tán của các điểm, còn đường thẳng của $1/c$ bỏ sót 16 phần trăm. Đường thứ hai bị cong. Vậy lần chạy này loại bỏ bậc hai.
 - **Hằng số tốc độ.** Cả 16 điểm cho 0,0900 ± 0,0003 mỗi phút, còn mười một điểm đầu cho 0,0912 ± 0,0002. Hai kết quả lệch nhau nhiều hơn sai số của chúng. Các tác giả có 0,0909, trung bình của các giá trị $k$ tính cho từng khoảng thời gian.
 - **Lúc đầu.** Thêm hoặc bớt 1 mmHg, $k$ thành 0,0881 hoặc 0,0921. Đó là 2 phần trăm, trong khi phép khớp nói 0,3 phần trăm. Cuối lần chạy chỉ còn lại ít chất, nên một sai số nhỏ ở đó có ảnh hưởng lớn. Các tác giả đọc áp suất chính xác đến khoảng 1 mmHg, và áp suất lúc đầu của họ là một con số tính ra. Nó không thể tốt hơn cân bằng của các cặp đã dùng để tính nó (@sec:fas-gauge).
 - **Giữa các lần chạy.** Từ 33 đến 696 mmHg, hằng số không tăng theo áp suất (@fig:fas-fourteen-runs). Giá trị cao nhất thuộc về áp suất thấp nhất ở 65 °C, và các tác giả đã không tính lần chạy này vào trung bình.
 - **Năng lượng hoạt hoá.** Sáu điểm cho 103,1 ± 0,5 kJ/mol. Các tác giả có 24 700 cal/mol, tức là 103,3 kJ/mol. Hai giá trị khớp nhau.
-- **Dự đoán.** Đường thẳng của năm nhiệt độ cao hơn cho \qty{7.5e-7}{1/s} ở 0 °C, với độ bất định 8 phần trăm. Bài báo có \qty{7.9e-7}{1/s}, nhiều hơn 5 phần trăm. Đường thẳng đã qua phép thử này, ở 25 độ dưới điểm cuối của nó.
+- **Dự đoán.** Đường thẳng của năm nhiệt độ cao hơn cho \qty{7.5e-7}{1/s} ở 0 °C, với độ không đảm bảo 8 phần trăm. Bài báo có \qty{7.9e-7}{1/s}, nhiều hơn 5 phần trăm. Đường thẳng đã qua phép thử này, ở 25 độ dưới điểm cuối của nó.
 - **Lỗi in.** Trung bình của ba số in ra là 0,00403. Với 0,00201, như trong một bảng khác của bài báo, trung bình là 0,00203.
 
 ::: figure fig:fas-fourteen-runs {fig=p2-06-fourteen-runs width=1}
 Mười bốn lần chạy năm 1921 theo áp suất của $\ce{N2O5}$ lúc đầu [@daniels1921, Table II]. Phía trên: mỗi đường nằm ngang là trung bình của một nhiệt độ. Đường nét đứt cho thấy hằng số ở 35 °C sẽ tăng thế nào nếu phản ứng có bậc hai. Phía dưới: mỗi lần chạy lệch bao xa khỏi trung bình của nó.
 :::
 
-**Độ bất định nào là trung thực?** Phép khớp của một lần chạy nói 0,3 phần trăm. Nhưng các điểm của nó lấy từ một đường cong vẽ tay, và việc vẽ đã bỏ đi một phần độ tản mát của các số đo. Ba lần chạy ở 35 °C chênh nhau 16 phần trăm từ thấp nhất đến cao nhất. Việc làm lại cho thấy những sai số mà một lần chạy che đi, như một áp suất lúc đầu sai hoặc một chỗ rò nhỏ. Vì vậy hãy cho độ tản mát giữa các lần chạy, và nói rõ có bao nhiêu lần chạy.
+**Độ không đảm bảo nào là trung thực?** Phép khớp của một lần chạy nói 0,3 phần trăm. Nhưng các điểm của nó lấy từ một đường cong vẽ tay, và việc vẽ đã bỏ đi một phần độ phân tán của các số đo. Ba lần chạy ở 35 °C chênh nhau 16 phần trăm từ thấp nhất đến cao nhất. Việc làm lại cho thấy những sai số mà một lần chạy che đi, như một áp suất lúc đầu sai hoặc một chỗ rò nhỏ. Vì vậy hãy cho độ phân tán giữa các lần chạy, và nói rõ có bao nhiêu lần chạy.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Lần lượt bỏ đi từng nhiệt độ. Nhiệt độ nào làm $E_\mathrm{a}$ dịch nhiều nhất, và vì sao?
 - Làm các bước 1 đến 3 cho lần chạy 11, ở 35 °C. Các điểm nằm trong `data/P2/daniels-johnston-1921/extract/run-11.csv`. Khi đó hai phép khớp của bước 2 chênh nhau hơn 4 phần trăm.

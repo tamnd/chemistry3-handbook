@@ -7,3 +7,6 @@ url: https://www.handbookofmineralogy.org/pdfs/graphite.pdf
 accessed: 2026-12-23
 open: true
 note: The edges of the cell are a = 2.464 and c = 6.711 angstroms, and the cell has two layers. The measured density is 2.09 to 2.23 g/cm3, the calculated one 2.26.
+uses:
+  I1/08: The cell of graphite, for the gap between the sheets and the volume of one mole.
+  S14/11: "The edges of the cell, for the bond of 142 pm, the gap of 335 pm and the density 2.26 g/cm3."

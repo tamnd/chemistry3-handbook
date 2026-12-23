@@ -12,5 +12,7 @@ note: Enthalpies and Gibbs energies of formation, entropies and heat capacities 
 uses:
   I1/01: The heats of lithium carbonate, its oxide and carbon dioxide, and the heats behind the prices of single and multiple bonds.
   I1/02: The heats behind the ladders of the data set salt-ladders, from parts 3, 4, 6 and 8.
-  S14/01: The heat of formation of methane, for the price of the bond C-H.
+  I1/08: "The heats and entropies of the data set group-14, from part 3: bonds of carbon to germanium, the two tins, the oxides and chlorides."
   P3/12: "The Gibbs energies of water vapour and liquid water, for the humidity over copper sulfate."
+  S14/01: The heat of formation of methane, for the price of the bond C-H.
+  S14/11: "The heat of formation of carbon atoms, 716.68 kJ/mol, and of diamond, 1.895 kJ/mol."

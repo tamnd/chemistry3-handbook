@@ -116,7 +116,7 @@ $$ \frac{hc}{\lambda} \times N_\mathrm{A} = \frac{\qty{6.626}{} \times 10^{-34}\
 Một năng lượng trên bốn thang đo. Ba thang lớn lên cùng nhau: kilôjun trên một mol, electronvôn trên một phân tử và số sóng trên một xentimét. Bước sóng thì chạy ngược lại, vì trong định luật nó đứng dưới gạch phân số.
 :::
 
-Người đo quang phổ dùng số sóng có trong một xentimét, gọi là *số sóng* $\tilde\nu = 1/\lambda$. Một electronvôn cho mỗi phân tử là 96,485 kJ/mol, hay 8065,5 sóng trên một xentimét. Bạn không cần thuộc bốn con số. Bạn chỉ cần biết hai thang đầu khác nhau một thừa số bằng một, còn hai thang sau cần đến định luật Planck.
+Người đo quang phổ đếm xem một xentimét chứa bao nhiêu bước sóng, và gọi con số ấy là *số sóng*, $\tilde\nu = 1/\lambda$. Một electronvôn cho mỗi phân tử là 96,485 kJ/mol, hay 8065,5 sóng trên một xentimét. Bạn không cần thuộc bốn con số. Bạn chỉ cần biết hai thang đầu khác nhau một thừa số bằng một, còn hai thang sau cần đến định luật Planck.
 
 ::: check chk:factors-equal-to-one
 1. Một áp suất là 2,50 bar. Hãy đổi sang torr bằng một thừa số bằng một.

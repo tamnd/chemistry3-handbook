@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="145.72pt" viewBox="0 0 377.96 145.72">
 <!-- figure p2-10-problem-mix from figs/P2/p2-10-problem-mix.py, function mix; fig:sto-exr-four-glasses -->
-<metadata id="m3-figure">{"name": "p2-10-problem-mix", "source": "figs/P2/p2-10-problem-mix.py", "function": "mix", "labels": ["fig:sto-exr-four-glasses"], "sha256": "13b7d502546e35c12fb565bd8898369dd7a04179090383386556f975124ddebf", "kind": "drawing", "sidecar": "3ea266f7a08ba0080347822852929b91ee65fb5009dc4b5512e22dd88f13b175", "alt": "Four large glasses, numbered 1 to 4. Over each stand two small glasses with 50 mL, one of calcium chloride and one of sodium sulfate. Both have the same concentration: 0.0020 for glass 1, 0.010 for 2, 0.020 for 3, and 0.050 for 4."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-problem-mix", "source": "figs/P2/p2-10-problem-mix.py", "function": "mix", "labels": ["fig:sto-exr-four-glasses"], "sha256": "13b7d502546e35c12fb565bd8898369dd7a04179090383386556f975124ddebf", "kind": "drawing", "sidecar": "ed3a6641033b4c75dc6232cb2487c9a7e9dd1aeb0c341adbf7f0062b15515cff", "alt": "Four large glasses, numbered 1 to 4. Over each stand two small glasses with 50 mL, one of calcium chloride and one of sodium sulfate. Both have the same concentration: 0.0020 for glass 1, 0.010 for 2, 0.020 for 3, and 0.050 for 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

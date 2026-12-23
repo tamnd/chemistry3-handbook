@@ -1,0 +1,13 @@
+key: harveyac21spec
+type: web
+authors:
+  - "David Harvey"
+title: "Analytical Chemistry 2.1, Sections 10.2 and 10.3"
+publisher: "LibreTexts"
+year: 2026
+url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_(Harvey)/10%3A_Spectroscopic_Methods"
+accessed: 2026-12-23
+open: true
+note: "Licence CC BY-NC-SA 4.0: only numbers and years are taken, in our own words. Section 10.2 has the law and its limits, Section 10.3 has the instruments, the cells and the best range."
+uses:
+  A1/10: "The years of the law, the widths of a slit, the cells, the best range of the absorbance, and the exercises on iron and on two metals."

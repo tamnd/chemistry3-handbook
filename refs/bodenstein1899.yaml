@@ -10,3 +10,5 @@ pages: 295-314
 doi: 10.1515/zpch-1899-2919
 open: false
 note: Hydrogen and iodine, forward and back, with Table 32 of the constants from 556 to 781 K. Read in the text of a scan of the volume at archive.org; the numbers were not compared with the image of the page.
+uses:
+  P4/10: "The simple law of hydrogen and iodine, which the paper of 1907 expected for bromine too."

@@ -15,10 +15,10 @@ Hai túi theo ba cách nhìn. (a) Điều nhiệt kế chỉ một lát sau cú 
 Những điều bạn nên mang theo:
 
 - **Hãy nói rõ hệ là gì.** Nhiệt là năng lượng đi qua một ranh giới vì có chênh lệch nhiệt độ. Nó mang dấu cộng khi đi vào. Không có ranh giới thì dấu chẳng có nghĩa gì.
-- **Lạnh không có nghĩa là nhiệt đã đi ra.** Trong phích, túi lạnh cũng lạnh đúng như trong tay bạn. Chuyển động của các hạt trả giá cho việc các ion rời nhau.
+- **Lạnh không có nghĩa là nhiệt đã đi ra.** Trong phích, túi lạnh cũng lạnh đúng như trong tay bạn. Năng lượng để các ion rời nhau lấy từ chuyển động của các hạt.
 - **Nhiệt phụ thuộc con đường, enthalpy thì không.** Ở áp suất không đổi, và không có công nào ngoài công của thể tích, hai thứ bằng nhau. Vì thế một chiếc cốc có nắp thủng lỗ đo được enthalpy.
 - **Một con số cần phương trình của nó.** Chữ "mol" trong kJ/mol là một mol của phương trình, đúng như nó được viết, kèm theo thể của các chất.
-- **Cốc nào cũng rò.** Hãy đợi đến khi phản ứng xong, rồi kéo đường thẳng của các số đọc về sau ngược lại đến lúc trộn.
+- **Cốc nào cũng rò.** Hãy đợi đến khi phản ứng xong, rồi kéo đường thẳng của các số đo về sau ngược lại đến lúc trộn.
 - **Con đường nào cũng được.** Bạn có thể cộng các phương trình cùng các $\Delta H$ của chúng, lật ngược chúng và nhân chúng lên. Nhờ thế bạn biết được nhiệt của một phản ứng mà chưa ai thực hiện.
 - **Một bảng dùng cho tất cả.** Phương trình cân bằng nào cũng có thể đi qua các đơn chất. Sản phẩm trừ chất phản ứng cho ra $\Delta H^\circ$.
 - **Phá thì tốn, tạo thì được trả.** Cái mà ta gọi là nhiệt của nhiên liệu thuộc về cả nhiên liệu lẫn oxygen, và phần lớn của nó đến từ liên kết rẻ trong $\ce{O2}$.
@@ -57,9 +57,9 @@ Mỗi công thức này là loại phát biểu gì? Định luật thứ nhất
 
 ## Ngày mai, khi đã gấp sách lại
 
-1. Một túi lạnh nằm trong phích. $q$ và độ biến thiên nhiệt độ là gì? Và sau một giờ trong tay bạn thì sao? (@sec:system-and-heat)
+1. Một túi lạnh nằm trong phích. $q$ bằng bao nhiêu, và nhiệt độ thay đổi thế nào? Và sau một giờ trong tay bạn thì sao? (@sec:system-and-heat)
 2. Vì sao một khí sinh ra trong bình hở làm nhiệt thay đổi, và theo chiều nào? (@sec:enthalpy)
-3. Số đọc cao nhất của một chiếc cốc ấm bao giờ cũng quá thấp. Vì sao, và bạn làm gì với chuyện đó? (@sec:the-cup)
+3. Số đo cao nhất của một chiếc cốc ấm bao giờ cũng quá thấp. Vì sao, và bạn làm gì với chuyện đó? (@sec:the-cup)
 4. Làm sao tìm được nhiệt của một phản ứng không bao giờ xảy ra riêng một mình? Hãy cho một ví dụ. (@sec:hess)
 5. Vì sao ta được phép cho các đơn chất giá trị không, và điều gì sẽ thay đổi nếu ta lấy một số khác? (@sec:formation)
 6. Có người nói rằng liên kết chứa năng lượng và thả nó ra khi bị phá. Bạn đưa ra hai con số nào của ngọn lửa methane? (@sec:bonds)

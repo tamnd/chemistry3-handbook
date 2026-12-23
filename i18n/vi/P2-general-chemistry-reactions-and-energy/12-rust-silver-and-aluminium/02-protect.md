@@ -64,7 +64,7 @@ Một chỗ nối giữa khung sắt và vỏ đồng, lúc mới xây và kho�
 
 ## Thứ kim loại đáng lẽ không trụ nổi một ngày {#sec:cor-skin}
 
-Hãy nhìn lại cái thang. Nhôm đứng ở −1,68 V, cao hơn kẽm rất nhiều. Nếu cái thang là toàn bộ câu chuyện thì một khung cửa sổ bằng nhôm gặp mưa phải tan nát. Bạn biết là không phải vậy. Chúng ta đã sai ở đâu chăng?
+Hãy nhìn lại cái thang. Nhôm đứng ở −1,68 V, cao hơn kẽm rất nhiều. Nếu cái thang là toàn bộ câu chuyện thì một khung cửa sổ bằng nhôm gặp mưa phải tan nát. Bạn biết là không phải vậy. Vậy chúng ta sai ở đâu?
 
 Cái thang nói đúng về độ cao mà electron rơi. Cào xước một miếng nhôm thì kim loại trần phản ứng với oxygen ngay lập tức. Nhưng oxide sinh ra nằm đúng chỗ kim loại vừa mất, và nó bám chặt. Từ đó oxygen phải đi xuyên qua oxide rắn mới gặp được kim loại, mà ở nhiệt độ phòng thì gần như không đi được. Màng oxide ngừng dày thêm khi mới được vài nanômét [@hinuma2026], chừng mười nguyên tử, như trong @fig:cor-aluminium-skin. Khung cửa sổ nhôm là một miếng kim loại rất dễ phản ứng nằm trong một cái túi hoàn hảo, và cái túi tự vá lấy mình.
 
