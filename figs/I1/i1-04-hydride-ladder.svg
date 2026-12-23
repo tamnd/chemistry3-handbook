@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure i1-04-hydride-ladder from figs/I1/i1-04-hydrogen-with-a-minus.py, function hydride_ladder; fig:hyd-hydride-ladder -->
-<metadata id="m3-figure">{"name": "i1-04-hydride-ladder", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "hydride_ladder", "labels": ["fig:hyd-hydride-ladder"], "sha256": "33e29e78bf73ca6f09da917ba7021c2da7ce5872e2013a68cb67c0c6c14e923e", "kind": "energy-profile", "alt": "A ladder to scale for one mole of LiH. From the elements up: 159.4 to free the lithium atoms, 218.0 for the hydrogen atoms, 526.4 to take the electron, then only 79.0 down when hydrogen takes it. The heat of formation leads 90.5 down from the elements to the crystal. A long arrow of 915.3 kJ/mol joins the crystal and the free ions."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-hydride-ladder", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "hydride_ladder", "labels": ["fig:hyd-hydride-ladder"], "sha256": "a40b29d147fd7a88e96cbc98cab3e9799422473e557440f53a0bf9a3864b5655", "kind": "energy-profile", "alt": "A ladder to scale for one mole of LiH. From the elements up: 159.4 to free the lithium atoms, 218.0 for the hydrogen atoms, 526.4 to take the electron, then only 79.0 down when hydrogen takes it. The heat of formation leads 90.5 down from the elements to the crystal. A long arrow of 915.3 kJ/mol joins the crystal and the free ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

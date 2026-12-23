@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.7pt" height="187.27pt" viewBox="0 0 223.7 187.27">
 <!-- figure i1-04-problem-cell-of-lih from figs/I1/i1-04-problems.py, function cell_of_lih; fig:hyd-problem-cell-of-lih -->
-<metadata id="m3-figure">{"name": "i1-04-problem-cell-of-lih", "source": "figs/I1/i1-04-problems.py", "function": "cell_of_lih", "labels": ["fig:hyd-problem-cell-of-lih"], "sha256": "84b13a23de57e539fcd861bae16bc83dd283b366bb012b3373d51ff97b81df39", "kind": "crystal", "alt": "A square, one face of the cell of LiH, with an edge of 408.3 pm. Five large yellow hydride ions stand at the four corners and in the middle, and four small lithium ions stand in the middle of the edges. The large and the small ions touch along the edges."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-problem-cell-of-lih", "source": "figs/I1/i1-04-problems.py", "function": "cell_of_lih", "labels": ["fig:hyd-problem-cell-of-lih"], "sha256": "99f32dd541e31758cfca9e34dbc7f47eab5d1d5ad8ce05174ab7f8b2bb086a33", "kind": "crystal", "alt": "A square, one face of the cell of LiH, with an edge of 408.3 pm. Five large yellow hydride ions stand at the four corners and in the middle, and four small lithium ions stand in the middle of the edges. The large and the small ions touch along the edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

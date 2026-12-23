@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.63pt" height="197.14pt" viewBox="0 0 368.63 197.14">
 <!-- figure i1-04-hydrogen-in-palladium from figs/I1/i1-04-hydrogen-with-a-minus.py, function palladium; fig:hyd-palladium -->
-<metadata id="m3-figure">{"name": "i1-04-hydrogen-in-palladium", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "palladium", "labels": ["fig:hyd-palladium"], "sha256": "33e29e78bf73ca6f09da917ba7021c2da7ce5872e2013a68cb67c0c6c14e923e", "kind": "crystal", "alt": "Two pictures of a layer of palladium atoms at one scale. Before: 13 large grey balls that touch, 389 pm for the edge of a cell. After: the same pattern, a little wider, 403 pm, and small yellow hydrogen atoms in 8 of the 12 gaps between the balls."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-hydrogen-in-palladium", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "palladium", "labels": ["fig:hyd-palladium"], "sha256": "a40b29d147fd7a88e96cbc98cab3e9799422473e557440f53a0bf9a3864b5655", "kind": "crystal", "alt": "Two pictures of a layer of palladium atoms at one scale. Before: 13 large grey balls that touch, 389 pm for the edge of a cell. After: the same pattern, a little wider, 403 pm, and small yellow hydrogen atoms in 8 of the 12 gaps between the balls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

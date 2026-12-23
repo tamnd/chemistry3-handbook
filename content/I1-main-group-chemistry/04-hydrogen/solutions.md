@@ -108,13 +108,13 @@ What is missing is $204.3 - 171.5 = 32.8$. By this much the profit falls, from 9
 :::
 
 ::: answer exr:hyd-size-from-a-crystal
-About 136 pm in $\ce{LiH}$, against 150 pm in $\ce{NaH}$. The hydride ion is soft. One size for all crystals does not exist.
+About 136 pm in $\ce{LiH}$, against 145 pm in $\ce{NaH}$. The hydride ion is soft. One size for all crystals does not exist.
 :::
 
 ::: solution exr:hyd-size-from-a-crystal
 Along the edge of the cell in @fig:hyd-problem-cell-of-lih you pass from one ion through its neighbour to the next one of the same kind. So the neighbours are $408.3/2 = \qty{204.2}{pm}$ apart, and $\ce{H-}$ gets $204.2 - 68 = \qty{136}{pm}$.
 
-The same ion has 150 pm beside sodium. For $\ce{F-}$ we set 133 pm in all salts, and that worked within a few pm. Here the picture of hard balls misses by 14. One proton holds two electrons loosely, so the small lithium ion, which comes close, presses the cloud together or draws a part of it to its side.
+The same ion has 145 pm beside sodium. For $\ce{F-}$ we set 133 pm in all salts, and that worked within a few pm. Here the picture of hard balls misses by 9. One proton holds two electrons loosely, so the small lithium ion, which comes close, presses the cloud together or draws a part of it to its side.
 
 In both salts the hydride ion is a little larger than fluoride. This statement survives.
 :::
@@ -125,8 +125,9 @@ About 33 million tonnes of hydrogen, about 220 million tonnes of $\ce{CO2}$, or 
 
 ::: solution exr:hyd-hydrogen-for-ammonia
 In $\ce{NH3}$ each nitrogen has three hydrogens. So 14.0 g of nitrogen go with 3.02 g of hydrogen:
-$$ 152 \times \frac{3\times1.008}{14.007} = \qty{32.8}{million~tonnes}. $$
-This agrees with the 34 million tonnes of the text, which are for another year and another source.
+$$ 152 \times \frac{3\times1.008}{14.007} = 32.8. $$
+
+The unit is a million tonnes, as in the problem. This agrees with the 34 million tonnes of the text, which are for another year and another source.
 
 Carbon dioxide: $32.8 \times 6.6 = 216$ million tonnes. One car gives $1000 \times 2.3 = \qty{2300}{kg}$, so the result corresponds to $216\times10^6/2.3 = 94$ million cars.
 
@@ -278,6 +279,10 @@ You drink this water each day. The hydrogen atoms in water change places all the
 
 ::: answer exr:hyd-lawyer-of-carbon
 For example: the half-full shell, the electronegativity 2.20 beside 2.55, and the many shared bonds. Each one has an objection.
+:::
+
+::: hint exr:hyd-lawyer-of-carbon
+Take the cards 1, 6 and 8 of @lab:hyd-court-of-three. For each objection, look for an element that fits the argument as well and that nobody puts there.
 :::
 
 ::: solution exr:hyd-lawyer-of-carbon

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure i1-04-problem-five-partners from figs/I1/i1-04-problems.py, function five_partners; fig:hyd-problem-five-partners -->
-<metadata id="m3-figure">{"name": "i1-04-problem-five-partners", "source": "figs/I1/i1-04-problems.py", "function": "five_partners", "labels": ["fig:hyd-problem-five-partners"], "sha256": "84b13a23de57e539fcd861bae16bc83dd283b366bb012b3373d51ff97b81df39", "kind": "periodic-table", "alt": "An empty periodic table with numbers of the groups. Hydrogen stands at the top left. A is in group 1, period 4. B is in group 2, period 2. C is in group 10, period 5. D is in group 14, period 3. E is in group 16, period 3."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-problem-five-partners", "source": "figs/I1/i1-04-problems.py", "function": "five_partners", "labels": ["fig:hyd-problem-five-partners"], "sha256": "99f32dd541e31758cfca9e34dbc7f47eab5d1d5ad8ce05174ab7f8b2bb086a33", "kind": "periodic-table", "alt": "An empty periodic table with numbers of the groups. Hydrogen stands at the top left. A is in group 1, period 4. B is in group 2, period 2. C is in group 10, period 5. D is in group 14, period 3. E is in group 16, period 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

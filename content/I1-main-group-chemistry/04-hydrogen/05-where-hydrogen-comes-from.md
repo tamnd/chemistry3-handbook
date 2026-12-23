@@ -8,7 +8,7 @@ Who needs it? In 2021 the world made about 94 million tonnes. Oil refineries too
 
 ## Out of methane {#sec:hyd-out-of-methane}
 
-@fig:hyd-family-tree follows the hydrogen of a year back to its raw materials. More than 99 percent of the plants that make hydrogen on purpose use coal, oil or gas. Water split with electricity is less than one percent.
+@fig:hyd-family-tree follows the hydrogen of a year back to its raw materials. More than 99 percent of the hydrogen that is made on purpose comes from plants that use coal, oil or gas. Water split with electricity gives less than one percent.
 
 ::: figure fig:hyd-family-tree {fig=i1-04-hydrogen-family-tree width=1}
 Where the 94 million tonnes of 2021 came from. One sixth was a side product of other processes. The width of each stream shows the mass. Rounded shares: [@wikipediahydrogeneconomy2026].
@@ -29,7 +29,7 @@ It goes *up*. For one mole of hydrogen the price is $164.94/4 = \qty{41.2}{kJ}$.
 
 Each four moles of $\ce{H2}$ bring one mole of $\ce{CO2}$. For one kilogram of hydrogen that is
 $$ \frac{1000}{2.016}\times\frac14\times \qty{44.01}{g} = \qty{5460}{g}, $$
-so 5.5 kg of carbon dioxide. And this is before the heat is counted. If methane is burned for the 165 kJ, it becomes 6.6 kg. Real plants are said to give 6.6 to 9.3 kg [@wikipediahydrogenproduction2026]. No plant can go below 5.5, however good it is, unless it catches the gas.
+so 5.5 kg of carbon dioxide. And this is before the heat is counted. If methane is burned for the 165 kJ, it becomes 6.6 kg. Real plants are said to give 6.6 to 9.3 kg [@wikipediahydrogenproduction2026]. No plant of this kind can go below 5.5, however good it is, unless it catches the gas.
 :::
 
 ## Out of water {#sec:hyd-out-of-water}

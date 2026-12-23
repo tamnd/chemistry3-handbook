@@ -33,10 +33,10 @@ Boiling points of the hydrides of groups 14, 16 and 17. The dashed line runs thr
 :::
 
 ::: figure fig:hyd-hydrogen-bond-3d {fig=i1-04-hydrogen-bond-3d width=1 interactive=turn-the-chain-of-hf}
-Two molecules of hydrogen fluoride, and a chain of them as it runs through the solid. Full lines are shared pairs, dashed lines are hydrogen bonds. The lengths are to scale, the angle in the chain is drawn. Data: [@wikipediahydrogenfluoride2026].
+Two molecules of hydrogen fluoride, and a chain of them as it runs through the solid. Full lines are shared pairs, dashed lines are hydrogen bonds. The two lengths were measured in the solid. They are to scale, and the angle in the chain is drawn. Data: [@wikipediahydrogenfluoride2026].
 :::
 
-@fig:hyd-hydrogen-bond-3d has the simplest case. In a molecule of $\ce{HF}$ the two nuclei are 95 pm apart. From the hydrogen to the fluorine of the next molecule it is 155 pm [@wikipediahydrogenfluoride2026]. So the hydrogen belongs to one partner and leans towards another. In the solid, such molecules form long chains with corners.
+@fig:hyd-hydrogen-bond-3d has the simplest case. In the solid, the two nuclei of a molecule of $\ce{HF}$ are 95 pm apart. From the hydrogen to the fluorine of the next molecule it is 155 pm [@wikipediahydrogenfluoride2026]. So the hydrogen belongs to one partner and leans towards another. There, such molecules form long chains with corners.
 
 ::: misconception mis:hyd-bond-inside (The hydrogen bond is not the bond to hydrogen)
 Somebody says: "Water has two hydrogen bonds, the two lines from O to H. When it boils, they break."

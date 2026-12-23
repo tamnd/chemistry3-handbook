@@ -10,7 +10,7 @@ Three classrooms in three countries have a periodic table on the wall. A new stu
 
 Nobody made a mistake with the scissors. All the other elements stand still, and only this one wanders. It has one proton and one electron, so it is the simplest atom of all. You would expect the simplest atom to be the easiest one to place.
 
-Who is right? To answer, you must know what hydrogen does when it meets others. In this chapter you see it in three roles. It gives its electron to one partner, it takes an electron from another, and with most of them it shares. The same atom does all three, and the partner decides.
+Who is right? To answer, you must know what hydrogen does when it meets others. In this chapter you see it in three roles. It goes over to one partner as a proton, it takes an electron from another, and with most of them it shares. The same atom does all three, and the partner decides.
 
 ## Goals
 

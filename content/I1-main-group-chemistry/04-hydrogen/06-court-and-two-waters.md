@@ -43,7 +43,7 @@ You need eight small pieces of paper and a pencil. The trial takes about 40 minu
 
 :::
 
-**Compare.** Do not read on before the verdict is written. In our count lithium can claim cards 1, 2, 4, 5 and 7. Fluorine can claim 2, 3, 4 and 5. Carbon can claim 1, 6 and 8. So lithium leads by one card, and one good objection can overturn that. Card 1, for example: a shell with one of two electrons is not the same as a shell with one of eight. Card 4 is weak too, because *every* element with one bond forms such a chloride.
+**Compare.** Do not read on before the verdict is written. In our count lithium can claim cards 1, 2, 4, 5 and 7. Fluorine can claim 1, 2, 3, 4 and 5, because its shell also lacks one electron. Carbon can claim 1, 6 and 8. So lithium and fluorine stand at five to five, and one good objection decides. Card 1, for example: all three can claim it, so it helps nobody. Card 4 is weak too, because *every* element with one bond forms such a chloride.
 
 **What the trial shows.** The score depends on the cards that somebody chose, and on how much each card counts. We chose eight, and another author would choose others. So there is no measurement that ends this quarrel. The *properties* of hydrogen are not in doubt. Only the place on the chart is a decision.
 
@@ -55,7 +55,7 @@ You need eight small pieces of paper and a pencil. The trial takes about 40 minu
 
 ::: lab lab:hyd-heavy-water (What the neutron changes) {kind=activity materials=none}
 
-You need a pencil, a calculator and the table. The work takes about 30 minutes. The numbers were measured by others [@wikipediaheavywater2026; @wagman1982], and nobody needs any heavy water.
+You need a pencil, a calculator and the table. The work takes about 30 minutes. The numbers were measured by others [@wikipediaheavywater2026; @wagman1982], and nobody needs any $\ce{D2O}$ for it.
 
 | Property | $\ce{H2O}$ | $\ce{D2O}$ | Ratio |
 | -------------------------------- | ---------- | ---------- | ---------- |
@@ -68,10 +68,10 @@ You need a pencil, a calculator and the table. The work takes about 30 minutes. 
 
 1. Turn the two temperatures into kelvin. Why can you not divide them in °C?
 2. Compute the six ratios, heavy over common, with four digits.
-3. Suppose that both molecules fill exactly the same room. Which density would heavy water have then?
+3. Suppose that both molecules fill exactly the same room. Which density would $\ce{D2O}$ have then?
 4. Divide the measured ratio of the densities by the ratio of the masses. What is left over, in percent? Which of the two molecules takes a little more room?
 5. Look at the melting point, the boiling point and the heat of evaporation. Do their ratios follow the mass? What do these three have in common?
-6. The last row has a ratio close to that of the masses. Compute the heat for one *gram* of each water. Would you say that the mass explains it?
+6. The last row has a ratio close to that of the masses. Compute the heat for one *gram* of each. Would you say that the mass explains it?
 7. Write one sentence: "The mass explains ______, and it does not explain ______."
 
 :::

@@ -37,7 +37,7 @@ These are the steps for potassium hydride, in kJ/mol. Metal to atoms +89.24, hal
 :::
 
 ::: exercise exr:hyd-size-from-a-crystal {level=2 kind=data}
-@fig:hyd-problem-cell-of-lih shows one face of the cell of lithium hydride. Its edge is 408.3 pm. In Chapter 2 the lithium ion had 68 pm. How large is $\ce{H-}$ here? In $\ce{NaH}$ it had 150 pm. What does the difference tell you about the picture of hard balls?
+@fig:hyd-problem-cell-of-lih shows one face of the cell of lithium hydride. Its edge is 408.3 pm. In Chapter 2 the lithium ion had 68 pm. How large is $\ce{H-}$ here? In $\ce{NaH}$ it had 145 pm. What does the difference tell you about the picture of hard balls?
 :::
 
 ::: figure fig:hyd-problem-cell-of-lih {fig=i1-04-problem-cell-of-lih width=0.6}

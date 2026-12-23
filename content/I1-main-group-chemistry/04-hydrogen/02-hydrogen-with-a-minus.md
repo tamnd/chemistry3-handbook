@@ -35,18 +35,18 @@ With larger metal ions the crystal pays less. The metal is cheaper too, and the 
 
 ## How large is it? {#sec:hyd-how-large}
 
-Now back to your prediction. In a crystal of $\ce{NaH}$ the ions sit in the pattern of rock salt. The edge of the cell is 498 pm, so two neighbours are 249 pm apart [@wikipediasodiumhydride2026]. In Chapter 2 the sodium ion had 98.7 pm. So the hydrogen has
-$$ 249 - 98.7 \approx \qty{150}{pm}. $$
+Now back to your prediction. In a crystal of $\ce{NaH}$ the ions sit in the pattern of rock salt. The edge of the cell is 488 pm, so two neighbours are 244 pm apart [@cod9008680]. In Chapter 2 the sodium ion had 98.7 pm. So the hydrogen has
+$$ 244 - 98.7 \approx \qty{145}{pm}. $$
 
 The *hydrogen* is the larger one. It has a radius one and a half times that of sodium, and it is larger than a fluoride ion with 133 pm. @fig:hyd-size-of-h-minus puts the two crystals side by side. The hydrogen atom of the first section has become a wide, soft ball.
 
 ::: figure fig:hyd-size-of-h-minus {fig=i1-04-size-of-h-minus width=1}
-One layer of NaH and one of NaF at the same scale. The distances are measured. The hydride ion is larger than the fluoride ion, although it has two electrons and not ten. Data: [@wikipediasodiumhydride2026; @swanson1953].
+One layer of NaH and one of NaF at the same scale. The distances are measured. The hydride ion is larger than the fluoride ion, although it has two electrons and not ten. Data: [@cod9008680; @swanson1953].
 :::
 
 Why so large? One proton holds two electrons that push each other. Fluorine holds ten, but with nine protons. The sodium ion holds ten with eleven. The less charge there is for each electron, the wider the cloud.
 
-@fig:hyd-three-views shows this salt in the three ways of this book. On a photograph you would see a grey powder. The ions explain it, and the formula counts them.
+@fig:hyd-three-views shows this salt in the three ways of this book. On a photograph you would see a grey powder [@wikipediasodiumhydride2026]. The ions explain it, and the formula counts them.
 
 ::: figure fig:hyd-three-views {fig=i1-04-three-views-hydride width=1}
 Sodium hydride in three views: a grey solid, the ions in their rows, and the formula. All three are drawn.

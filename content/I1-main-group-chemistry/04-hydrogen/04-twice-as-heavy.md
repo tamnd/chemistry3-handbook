@@ -69,7 +69,7 @@ The heavy molecule is held 7.5 kJ/mol tighter at 0 K. At 25 °C the table gives 
 
 So the electrons are the same, and the bond energy is not. That holds for every bond to hydrogen. An O−D bond is a little harder to break than O−H, and C−D a little harder than C−H. The heavy waters hold together a bit better too, and that is the side door to the higher melting point. For other elements the effect is tiny. A carbon atom of mass 13 is only 8 percent heavier than one of mass 12. Hydrogen is the only element where one neutron doubles the atom.
 
-Chemists use this. If a reaction slows down when H is replaced by D, that bond breaks in the slow step. Living cells notice the difference as well. In pure heavy water, seeds of tobacco do not sprout [@wikipediaheavywater2026]. The formulas are the same, and the speeds are not.
+Chemists use this. If a reaction becomes several times slower when H is replaced by D, that bond breaks in the slow step. A small change can also come from a bond close by. Living cells notice the difference as well. In pure heavy water, seeds of tobacco do not sprout [@wikipediaheavywater2026]. The formulas are the same, and the speeds are not.
 
 ::: figure fig:hyd-check-same-chemistry {fig=i1-04-check-same-chemistry width=0.95}
 For the check: four numbers for H₂ and D₂. Some pairs are equal and some are not. Data: [@huberherzberg2026; @wagman1982].
@@ -82,4 +82,4 @@ For the check: four numbers for H₂ and D₂. Some pairs are equal and some are
 4. Would you expect the same large effect between $\ce{^{35}Cl2}$ and $\ce{^{37}Cl2}$?
 :::
 
-One neutron changes the price of a bond by less than 2 percent. The last section is about a larger price. Where does the hydrogen of the world come from, and what does it cost?
+Two neutrons, one for each nucleus, change the price of a bond by less than 2 percent. The last section is about a larger price. Where does the hydrogen of the world come from, and what does it cost?

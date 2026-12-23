@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.96pt" height="140.47pt" viewBox="0 0 327.96 140.47">
 <!-- figure i1-04-check-which-kind from figs/I1/i1-04-hydrogen-with-a-minus.py, function which_kind; fig:hyd-check-which-kind -->
-<metadata id="m3-figure">{"name": "i1-04-check-which-kind", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "which_kind", "labels": ["fig:hyd-check-which-kind"], "sha256": "33e29e78bf73ca6f09da917ba7021c2da7ce5872e2013a68cb67c0c6c14e923e", "kind": "drawing", "alt": "Six cards. NaH: a solid that must be kept from water. CaH2: a solid, and its metal is in group 2. CH4: a gas in every kitchen with a gas stove. HCl: a gas, 18 percent of a charge at each end. PdH0.7: it conducts like a metal. MgH2: a solid, and people argue how much is shared."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-check-which-kind", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "which_kind", "labels": ["fig:hyd-check-which-kind"], "sha256": "a40b29d147fd7a88e96cbc98cab3e9799422473e557440f53a0bf9a3864b5655", "kind": "drawing", "alt": "Six cards. NaH: a solid that must be kept from water. CaH2: a solid, and its metal is in group 2. CH4: a gas in every kitchen with a gas stove. HCl: a gas, 18 percent of a charge at each end. PdH0.7: it conducts like a metal. MgH2: a solid, and people argue how much is shared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

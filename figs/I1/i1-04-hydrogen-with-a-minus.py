@@ -69,13 +69,13 @@ def layer(c, x, y, k, d, cation, anion, ra, rb, n=3, small="footnotesize", bare=
 
 
 @figure("i1-04-size-of-h-minus", size=(FULL, 2.6), kind="crystal",
-        alt="Two layers of ions at one scale. Left NaH: the centres are 249 pm apart, the sodium ions have a radius of 98.7 pm and the "
-            "hydride ions 150 pm. Right NaF: the centres are 231.7 pm apart, and the fluoride ions have 133 pm. The hydride ions are the "
+        alt="Two layers of ions at one scale. Left NaH: the centres are 244 pm apart, the sodium ions have a radius of 98.7 pm and the "
+            "hydride ions 145 pm. Right NaF: the centres are 231.7 pm apart, and the fluoride ions have 133 pm. The hydride ions are the "
             "largest balls of the picture.")
 def size_of_hydride(c):
     page(c, FULL, 2.6)
     k = 0.0068
-    for x, d, an, rb, f, name in ((1.15, 249.0, "H", 150.3, "NaH", "150 pm"), (8.0, 231.7, "F", 133.0, "NaF", "133 pm")):
+    for x, d, an, rb, f, name in ((1.15, 244.0, "H", 145.3, "NaH", "145 pm"), (8.0, 231.7, "F", 133.0, "NaF", "133 pm")):
         assert abs(d - SIZE["Na"] - rb) < 0.1
         y = 1.9
         layer(c, x, y, k, d, "Na", an, SIZE["Na"], rb, bare=(2, 2))

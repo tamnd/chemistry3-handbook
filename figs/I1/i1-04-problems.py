@@ -75,11 +75,11 @@ def blue_advert(c):
 
 @figure("i1-04-problem-mass-of-tank", size=(FULL, 2.45), kind="drawing",
         alt="Left: a tank with thick walls, with 5.6 kg of hydrogen, 5.7 percent of the total mass. Right: a block of LiH with 5.6 kg of hydrogen in it, 12.7 percent "
-            "of the total mass, and 0.78 kg in each litre. A question mark stands for each total mass.")
+            "of the total mass, and 0.78 kg of the hydride in each litre. A question mark stands for each total mass.")
 def mass_of_tank(c):
     page(c, FULL, 2.45)
     for x, name, lines in ((0.1, "tank of pressed gas", ("hydrogen: 5.6 kg", "5.7 \\% of the total", "total mass: ?")),
-                           (6.8, "block of lithium hydride", ("hydrogen: 5.6 kg", "12.7 \\% of the total", "0.78 kg in one litre", "total mass: ?", "volume: ?"))):
+                           (6.8, "block of lithium hydride", ("hydrogen: 5.6 kg", "12.7 \\% of the total", "LiH: 0.78 kg per litre", "total mass: ?", "volume: ?"))):
         card(c, x, 0.1, x + 6.55, 6.1)
         c.text((x + 3.27, 5.65), STRUT + name)
         words(c, x + 3.15, 4.3, lines, lead=0.58)
