@@ -184,7 +184,7 @@ $$ \frac{k_\mathrm{H}}{k_\mathrm{D}} = \frac{\mathrm{e}^{-E/RT}}{\mathrm{e}^{-(E
 The height $E$ drops out. You need only the difference.
 2. $RT$ is 2.48, 2.73 and 3.10 kJ/mol. So the factors are $\mathrm{e}^{1.86} = 6.4$, $\mathrm{e}^{1.69} = 5.4$ and $\mathrm{e}^{1.48} = 4.4$.
 3. From $\Delta/RT = \ln 4 = 1.386$ you get $T = 4600/(8.314 \times 1.386) = \qty{399}{K}$, which is 126 °C.
-4. When $T$ grows without end, the exponent goes to zero and the factor goes to 1. In this sense the friend is right. But a factor of 1.1 would need $\Delta/RT = 0.095$, and that is far above 5000 K. No molecule of this chapter stays whole there.
+4. When $T$ grows without end, the exponent goes to zero and the factor goes to 1. In this sense the friend is right. But a factor of 1.1 would need $\Delta/RT = 0.095$, and that is about 5800 K. No molecule of this chapter stays whole there.
 :::
 
 ::: hint exr:eli-guess-a-ring
