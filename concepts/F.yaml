@@ -547,7 +547,7 @@
 - id: mixed-melting-point
   term:
     en: mixed melting point
-    vi: nhiệt độ nóng chảy hỗn hợp
+    vi: điểm nóng chảy hỗn hợp
   forms:
     en: [mixed melting points]
   home: F2/10-is-it-pure/03-mix-and-melt-again
