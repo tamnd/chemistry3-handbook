@@ -42,9 +42,9 @@ A **Born-Haber cycle** is the closed way from the elements to a crystal and back
 
 ::: example ex:cyc-nacl (The missing step of salt)
 Go up by the four steps:
-$$ 107.32 + 121.68 + 502.04 - 354.81 = \qty{376.23}{kJ/mol}. $$
+$$ \qty{107.32}{} + \qty{121.68}{} + \qty{502.04}{} - \qty{354.81}{} = \qty{376.23}{kJ/mol}. $$
 So the ions lie 376.23 kJ/mol above the elements. The crystal lies 411.15 below them. From the crystal up to the ions it is
-$$ \Delta H_\mathrm{latt} = 376.23 + 411.15 = \qty{787.38}{kJ/mol}. $$
+$$ \Delta H_\mathrm{latt} = \qty{376.23}{} + \qty{411.15}{} = \qty{787.38}{kJ/mol}. $$
 Is the size right? P1 found 861 kJ/mol for point charges that only pull (@ex:bon-salt). Real ions also push a little, so a number somewhat below 861 is what we should expect.
 :::
 
