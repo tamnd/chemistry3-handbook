@@ -294,3 +294,120 @@ Here is one of many. *Particles:* trimethylamine and iodomethane. *Arrows:* from
 
 Do not mix the substances that you have chosen. This is a problem for paper, and many small molecules with a halogen are poisonous.
 :::
+
+## Mixed problems of Part I
+
+::: answer exr:psh-mix-six-pairs
+1. A: one molecule drawn twice. B and E: two drawings of one ion. C and F: two substances with one formula. D: an acid and its base. 2. B and E. 3. In F a hydrogen atom has another place, so these are two substances.
+:::
+
+::: solution exr:psh-mix-six-pairs
+1. In A the longest chain has six carbon atoms and a branch at the third, on both sides. The right drawing is only turned by half a turn. In C one chain is straight and one has a branch. No turn makes one into the other. In D the right one has a proton less, so not even the formula is the same.
+2. In B an arrow goes from a lone pair of the oxygen atom with the charge to the line C-O. A second one goes from the second line of C=O to the other oxygen atom. In E the pair goes from oxygen to the line C-O, and the pair of the line C=C goes to the carbon atom at the end.
+3. In E all atoms stay where they are, and only pairs have other places. So there is one ion, and each drawing is a part of its description. In F a hydrogen atom sits at oxygen in one molecule and at carbon in the other one. An atom has moved, so these are two substances, even if one can become the other. The sign ↔ would say something false here.
+:::
+
+::: answer exr:psh-mix-three-bottles
+1. Propanoic acid. 2. $K = 10^{6.35-4.88} = 30$. 3. Propanoic acid. 4. No. Look for the hydrogen atom at the group C=O, which only ethyl methanoate has.
+:::
+
+::: solution exr:psh-mix-three-bottles
+1. All three have a group C=O, and each of their two oxygen atoms has two lone pairs. Only propanoic acid, $\ce{CH3CH2COOH}$, has a hydrogen atom at oxygen that it gives away easily. So it is in bottle 2.
+2. The first arrow goes from a lone pair of the oxygen atom with the charge in $\ce{HCO3-}$ to the hydrogen atom of the group COOH. The second one goes from the line O-H to its oxygen atom. $K = 10^{6.35-4.88} = 10^{1.47} = 30$. The acid $\ce{H2CO3}$ that comes out of this step falls apart into water and carbon dioxide, and the gas leaves.
+3. The three molecules have the same size. The two esters have no hydrogen atom at oxygen, so they hold each other only by their poles and by the weak attraction that all molecules have. The acid adds hydrogen bonds. It boils at 141 °C, and we expect both esters far below that.
+4. Neither ester gives gas, and both boil low. Their formula is the same, and so are their groups. But in ethyl methanoate, $\ce{HCOOCH2CH3}$, the carbon atom of C=O has a hydrogen atom. In methyl ethanoate, $\ce{CH3COOCH3}$, it has a methyl group. A test must ask what is at this carbon atom.
+5. *The eye:* bubbles rise, and the liquid becomes quiet when one of the two partners is used up. *The particles:* a proton goes over at a meeting of an acid molecule and an ion. After that a molecule falls apart in two, and many of the small ones collect in a bubble.
+:::
+
+::: answer exr:psh-mix-three-judgements
+1. C. Its hydrogen atom would have 4 electrons, and a carbon atom of the ring only 6. 3. A: $1.0 \times 10^4$. B: 0.013. 4. About 800,000. 5. C is wrong, B is only poor.
+:::
+
+::: solution exr:psh-mix-three-judgements
+1. In A and B a pair comes to the hydrogen atom, and the old pair of this atom goes to oxygen. Each atom keeps to its limit, and the charge is −1 before and after. In C a pair comes to the hydrogen atom too, but the pair of its line O-H stays. So this atom has 4 electrons, and there is room for 2. The second arrow takes a pair away from the ring, and the carbon atom there is left with 6.
+2. A gives water and the ion with $\ce{O-}$ at the ring. B gives water and the ion with $\ce{O-}$ at the end of the chain.
+3. A: $K = 10^{14.00-9.99} = 1.0 \times 10^4$. B: $K = 10^{14.00-15.9} = 10^{-1.9} = 0.013$.
+4. Both ions come from the same molecule and the same base, so their ratio is the quotient of the two constants: $10^{15.9-9.99} = 10^{5.91}$, or about 800,000. In the ion of A the charge has homes in the ring. In the ion of B it has one home.
+5. C breaks the account, so it describes nothing. B is a good drawing of a step that happens, but its product is rare in the balance. The account can refuse C. To choose between A and B you need numbers.
+:::
+
+::: answer exr:psh-mix-two-chains
+1. The account refuses the arrow, for carbon would have 10 electrons. 2. O gets +1 and Si gets −1. 3. $\ce{Si2H6 + H2O -> SiH4 + SiH3OH}$. 4. 127 kJ. 5. No.
+:::
+
+::: solution exr:psh-mix-two-chains
+1. The carbon atom has four lines, and a fifth one would bring it to 10 electrons. A pair must leave in the same step. The pair of a line C-H could go to hydrogen, and the pair of the line C-C could go to the other carbon atom. The first would make $\ce{H-}$, and the second $\ce{CH3-}$, whose acid methane has about 60. Both are very bad homes. So the account passes with two arrows, and still nothing comes of it.
+2. The arrow goes from a lone pair of oxygen to a silicon atom. Oxygen gives a pair and goes up to +1. Silicon gets one and goes down to −1. The sum stays 0.
+3. *Second step:* one arrow from the line Si-Si to the other silicon atom. The first silicon atom is back at 0, and the ion $\ce{SiH3-}$ is free. *Third step:* one arrow from the lone pair of $\ce{SiH3-}$ to a hydrogen atom at the oxygen atom with the plus sign, and one from this line O-H to oxygen. *Sum:* $\ce{Si2H6 + H2O -> SiH4 + SiH3OH}$.
+4. The water opens Si-Si and O-H: $199 + 463 = 662$ kJ. New are Si-H and Si-O: $323 + 466 = 789$ kJ. So 127 kJ of heat comes out for one mole.
+5. No. The account says that the drawing has no fault, and the heat says where the lower end is. Neither of them tells how high the hill is, or if the first partner is water or oxygen from the air. We made up these three steps for the exercise. What the comparison does show is a place to begin: silicon has one for a visitor with a lone pair, and carbon in a chain has none.
+:::
+
+::: answer exr:psh-mix-three-glasses
+1. Acid 0.13 %, 99.2 %, 100 %. Amine 100 %, 99.98 %, 4.4 %. Alcohol 0, 0 and 0.01 %. 2. The acid at pH 2, the amine at pH 12 to a large part, and the alcohol in all three glasses. 3. pH 2, and pH 12. 4. No.
+:::
+
+::: solution exr:psh-mix-three-glasses
+1. For an acid the ratio of ion to acid is $10^{\mathrm{pH}-\mathrm{p}K_\mathrm{a}}$. For the amine the charged form is the one *with* the proton, so the ratio is turned over.
+
+| Substance | charged form | pH 2 | pH 7 | pH 12 |
+| ---------- | ---------- | ------ | ------ | ------ |
+| octanoic acid | without the proton | 0.13 % | 99.2 % | 100 % |
+| octan-1-amine | with one proton more | 100 % | 99.98 % | 4.4 % |
+| octan-1-ol | without the proton | 0 % | 0 % | 0.01 % |
+
+2. A chain of eight carbon atoms does not fit well into water, and an end without a charge holds it only a little. We expect small numbers for the alcohol at each pH and for the acid at pH 2. At pH 12 most of the amine has no charge, and this form should be like the alcohol. Its charged part of 4 % stays in the water.
+3. At pH 2 only the amine has a charge. So it goes into the water, and the two others stay in the oil. At pH 12 the acid is an ion, and the amine keeps its charge only in 4 of 100 molecules. You did not have to know anything about the substances but three numbers.
+4. One arrow goes from the lone pair of nitrogen to a hydrogen atom of $\ce{H3O+}$, and one from this line O-H to oxygen. The oxygen atom of the alcohol has lone pairs too. But its neighbours are like those in water: one carbon atom in place of one hydrogen atom. So the acid that it would make is about as strong as $\ce{H3O+}$, with 0.0. At pH 2 this gives one molecule in a hundred at most. The pair of nitrogen lies higher, and ten powers of ten are between them.
+:::
+
+::: answer exr:psh-mix-two-charges
+1. The sum is 0. 2. It refuses the arrow, because nitrogen would have 10 electrons. 3. To an oxygen atom. 4. About 850 times and 5.6 times, by the pull of the group with the plus sign. 5. A solid.
+:::
+
+::: solution exr:psh-mix-two-charges
+1. The nitrogen atom has four lines and no lone pair. The oxygen atom of C=O has two pairs, and the one with the minus sign has three. The charges are +1 and −1, so the sum is 0. It is a molecule with two charges and not a salt of two particles.
+2. Nitrogen has 8 electrons in its four lines. One more pair makes 10, and no other pair leaves. The plus sign counts protons and electrons, and it does not promise room.
+3. To the group $\ce{COO-}$. One arrow goes from a lone pair of the oxygen atom to the hydrogen atom of the acid, and one from the line of this hydrogen atom to its old partner. The product is $\ce{(CH3)3N+-CH2-COOH}$ with the charge +1.
+4. $10^{4.76-1.83} = 10^{2.93} = 850$, and $10^{2.58-1.83} = 10^{0.75} = 5.6$. The atom with the charge is oxygen in all three ions, and it shares with one more oxygen atom in all three. So the first two holders make no difference. The third one is at work, the pull: a whole plus sign, two bonds away, helps to hold the new minus. It does more than one fluorine atom.
+5. A solid. The plus end of one particle lies near the minus end of the next, and this attraction holds in all directions, as in a salt. Molecules of this size without a charge hold each other by far less.
+:::
+
+::: hint exr:psh-mix-four-bottles
+For the last part, draw the molecule with the groups O-H and CHO on neighbour corners. How far is the hydrogen atom of one from the oxygen atom of the other?
+:::
+
+::: answer exr:psh-mix-four-bottles
+1. Five, and it uses them all. 3. P is benzoic acid, S is phenyl methanoate. 4. Q is 4-hydroxybenzaldehyde. 5. R is 2-hydroxybenzaldehyde. A hydrogen bond inside the molecule could hold its proton.
+:::
+
+::: solution exr:psh-mix-four-bottles
+1. $\ce{C7H6O2}$ with only single lines and no ring would have 16 hydrogen atoms. Ten are missing, which makes 5. The benzene ring needs 4 (one ring and three second lines) and the group C=O needs 1.
+2. @fig:psh-mix-five has them. One carbon atom and two oxygen atoms are left for the places outside the ring. They make one group, $\ce{COOH}$ or $\ce{O-CHO}$, or the two groups CHO and OH at three different distances.
+
+::: figure fig:psh-mix-five {fig=o1-04-mixed-answer-five width=1}
+The five molecules, with the letters of the bottles and the measured values.
+:::
+
+3. P has the value of a carboxylic acid (ethanoic acid has 4.76), so it is benzoic acid. S has no hydrogen atom at oxygen. It is the ester phenyl methanoate.
+4. The nitro group helps most at place 4, less at place 2 and least at place 3. At places 2 and 4 the charge finds a home at the group itself, and at place 3 it does not. So the strongest of the three acids should have CHO at place 4, and this is Q. Its ion has a drawing with C=O at the ring in place of $\ce{C-O-}$ and with the charge at the oxygen atom that belonged to CHO.
+5. By the pattern, place 2 should be near 7.6 or 7.7 as well. It has 8.37 in fact. In this molecule the hydrogen atom of O-H lies close to the oxygen atom of CHO, and a hydrogen bond closes a ring of six. The acid is held by it, and the ion has lost it. In 2-hydroxybenzoic acid (@exr:whe-medicine) the same kind of bond helps the *ion*, and there the acid gets stronger. This is a picture that fits, and the number does not prove it.
+
+A single number near another one is weak evidence. The source has no value for the molecule with place 3, so the friend could not see that two candidates are close. A second measurement of another kind would decide, for example one that tells which corners of the ring have neighbours. The next volume, O2, has methods for this.
+:::
+
+::: hint exr:psh-mix-long-ion
+Draw the ion with $n = 2$ and push the pair from the left end step by step. Mark each atom that has the charge at some moment.
+:::
+
+::: answer exr:psh-mix-long-ion
+1. Both oxygen atoms and one carbon atom. 3. $n + 2$ at once, and $2(n + 1)$ with stops. 4. Eight substances, and 5 homes in the ion of each one. 5. No.
+:::
+
+::: solution exr:psh-mix-long-ion
+1. $\ce{^-O-CH=CH-CHO}$, then the charge at the carbon atom beside CHO, and then $\ce{OHC-CH=CH-O^-}$. Three homes.
+2. The first drawing has the charge at oxygen. The pair of oxygen makes a second line to its carbon atom, and the pair of the nearest double bond moves out to the far end of this bond. So each double bond gives one home at a carbon atom: its end that lies farther from the charge. The last pair moves out to the oxygen atom of CHO. That makes $1 + n + 1 = n + 2$.
+3. At once: one arrow for the lone pair at the start, one for each of the $n$ double bonds and one for the line C=O. That is $n + 2$. With stops: from each home to the next one you need two arrows, one that makes a second line and one that opens the next. There are $n + 1$ ways between $n + 2$ homes, so $2(n + 1)$ arrows. Both roads lead to the same drawing. The ion takes neither of them, for all drawings are one ion.
+4. At each double bond the chain can go on at the same side or at the other side, so there are $2^3 = 8$ substances. To make one of them into another, an atom must change its place. The five homes belong to the *one* ion of one of these substances, and only pairs have other places in its drawings. So there are eight bottles, and in each of their ions the charge has five homes.
+5. No. A drawing with the charge at oxygen is better than one with the charge at carbon, and there are only two of the good kind for each $n$. The new homes are all at carbon atoms, and each of them gets a small part. So each step helps a little, and the first ones help more than the later ones. Phenol shows the same: its ion has homes at three carbon atoms, and it is a far weaker acid than ethanoic acid with two homes at oxygen.
+:::

@@ -211,3 +211,96 @@ Invent a step that is not in this chapter.
 4. Write two reasons why the step could fail in a flask, although your account has no fault.
 5. Give the front to a friend, without the product. Do you get the same product back?
 :::
+
+## Mixed problems of Part I
+
+Eight problems from the first four chapters. No heading tells you which chapter helps, and each problem needs at least two of them. All of this is work on paper.
+
+::: exercise exr:psh-mix-six-pairs {level=1 kind=context}
+@fig:psh-mix-pairs has six pairs of drawings.
+
+1. What are the two drawings of each pair? You can choose from four answers: one molecule drawn twice, two drawings of one ion, two substances with one formula, an acid and its base.
+2. Between which drawings may you write the sign ↔? Draw the arrows that turn the left drawing into the right one.
+3. The pairs E and F look alike at first sight. Which atom has another place in one of them? Why is this the only thing that counts?
+:::
+
+::: figure fig:psh-mix-pairs {fig=o1-04-mixed-six-pairs width=1}
+For @exr:psh-mix-six-pairs. Six pairs, in no order.
+:::
+
+::: exercise exr:psh-mix-three-bottles {level=2 kind=context views=true}
+Three bottles hold colourless liquids with the formula $\ce{C3H6O2}$. They are propanoic acid, methyl ethanoate and ethyl methanoate, but nobody knows which bottle is which. A report says that the liquid of bottle 2 gives gas with a solution of baking soda.
+
+1. Draw the three molecules with their lone pairs. Which one is in bottle 2?
+2. Draw the arrows for its step with $\ce{HCO3-}$, and calculate $K$. Propanoic acid has $\mathrm{p}K_\mathrm{a} = 4.88$, and carbon dioxide in water has 6.35.
+3. Which of the three liquids should have the highest boiling point? Give the reason.
+4. Can the gas or the boiling point tell bottle 1 from bottle 3? What is different in these two molecules, so that a better test must look for it?
+5. Tell the test with the gas in the other two views: what the eye sees, and what the particles do.
+:::
+
+::: exercise exr:psh-mix-three-judgements {level=2 kind=context}
+The molecule in @fig:psh-mix-judge has two O-H groups. Three people drew one step with a hydroxide ion.
+
+1. Make the account for each drawing. Which one does it refuse, and at which two atoms?
+2. Draw the products of the two others.
+3. No number for this molecule is given, so take its relatives: phenol with 9.99, ethanol with 15.9 and water with 14.00. Calculate $K$ for both steps.
+4. How many ions of the first kind are there for one of the second kind, when all is in balance?
+5. Which drawing is wrong, and which one is only poor? Write one sentence for each.
+:::
+
+::: figure fig:psh-mix-judge {fig=o1-04-mixed-judge width=1}
+For @exr:psh-mix-three-judgements. One of these is right, one is poor and one is wrong.
+:::
+
+::: exercise exr:psh-mix-two-chains {level=2 kind=computation}
+Water comes near a carbon chain and a silicon chain: ethane, $\ce{C2H6}$, and its brother $\ce{Si2H6}$.
+
+1. A water molecule brings a lone pair to a carbon atom of ethane. Draw the arrow. What does the account say? A second arrow could save it. Which pairs could leave, and what kind of home would they get?
+2. A silicon atom has room for a fifth line (@sec:car-what-waits). Draw the same first arrow for $\ce{Si2H6}$, and write the charges of the product.
+3. Now let the line Si-Si open toward the other silicon atom. In the last step a proton goes over from oxygen to silicon. Draw the arrows of both steps, and write the sum of all three.
+4. The bonds cost, in kJ/mol: Si-Si 199, O-H 463, Si-H 323 and Si-O 466. How much heat does the sum give?
+5. You have three steps with a good account, and a sum that gives heat. Do you know now what $\ce{Si2H6}$ does in wet air?
+:::
+
+::: exercise exr:psh-mix-three-glasses {level=2 kind=computation}
+Three molecules have a chain of eight carbon atoms and one group at its end: octanoic acid, octan-1-amine and octan-1-ol. A long chain changes the number of its end group only a little. So take 4.88 for the acid, 10.66 for the ion of the amine and 15.9 for the alcohol. Three glasses hold water, one at pH 2, one at pH 7 and one at pH 12.
+
+1. Which share of each substance has a charge in each glass? Make a table with nine places.
+2. One litre of water takes only 0.54 g of octan-1-ol. In which of the nine places do you expect a similar small number?
+3. Think of oil on top of water, with a little of all three substances in it. At which pH does only the amine go down into the water? At which one does hardly anything but the acid?
+4. Draw the arrows for the amine and an oxonium ion. Compare the alcohol with a molecule of water. Does it take a proton at pH 2 to any large part?
+:::
+
+::: exercise exr:psh-mix-two-charges {level=2 kind=data}
+Betaine is a small molecule with two charges: $\ce{(CH3)3N+-CH2-COO-}$.
+
+1. Draw it with all its lone pairs. What is the sum of its charges?
+2. A friend draws an arrow from a hydroxide ion to the nitrogen atom, "because of the plus sign". What does the account answer?
+3. An acid gives a proton to betaine. To which atom? Draw the arrows and the product.
+4. This product is itself an acid, with $\mathrm{p}K_\mathrm{a} = 1.83$ [@iupac2026]. Ethanoic acid has 4.76 and fluoroethanoic acid has 2.58. How many times stronger is it than each of the two? Which of the four holders is at work?
+5. Do you expect a solid or a liquid at room temperature? Say what holds one particle of betaine to the next.
+:::
+
+::: exercise exr:psh-mix-four-bottles {level=3 kind=data}
+Four bottles have the letters P, Q, R and S. Each one holds another substance with the formula $\ce{C7H6O2}$, and each molecule has a benzene ring and a group C=O. These are the values in water [@iupac2026].
+
+| Bottle | P | Q | R | S |
+| ------ | --- | --- | --- | ------ |
+| $\mathrm{p}K_\mathrm{a}$ | 4.21 | 7.61 | 8.37 | not an acid |
+
+1. How many rings and second lines does the formula ask for? Does a molecule of this kind use them up?
+2. Draw the skeletons of all molecules that fit. There are five.
+3. Which one is in bottle P, and which one is in S?
+4. In Q and R an O-H group sits on the ring. With $\ce{NO2}$ in place of the group CHO, the values are 7.23 for place 2, 8.36 for place 3 and 7.16 for place 4. Use this pattern to find Q. Draw the ion with the charge at its best second home.
+5. A friend uses the same pattern for R and says: "8.37 is nearly 8.36, so the O-H group is at place 3." But the source gives 8.37 for the molecule with place 2. What in this molecule could hold the proton back? What do you learn about a name that comes from one number?
+:::
+
+::: exercise exr:psh-mix-long-ion {level=3 kind=derivation}
+On paper you can make a molecule longer and longer. It begins with a group O-H, then come $n$ groups CH=CH in a row, and it ends with CHO. So $n = 1$ is $\ce{HO-CH=CH-CHO}$, and $n = 2$ is $\ce{HO-CH=CH-CH=CH-CHO}$. Take these acids, and the ions that they become when O-H gives its proton away.
+
+1. Draw the ion with $n = 1$ in all its good drawings. At which atoms can the charge be?
+2. Show that the ion with $n$ double bonds has $n + 2$ homes for the charge.
+3. You want to go from the drawing with the charge at one end to the drawing with the charge at the other end. How many arrows do you need, if you draw them all at once? How many, if you stop at each home on the way?
+4. Look at the acid with $n = 3$. How many substances have this structure, if you count *cis* and *trans* at each double bond? What is the difference between this number and the number of homes?
+5. A friend says: "Each step adds a home, so for large $n$ the acid gets as strong as you like." Judge this with what you know about good and poor drawings.
+:::

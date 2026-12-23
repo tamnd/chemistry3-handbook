@@ -117,3 +117,92 @@ One night all things on Earth are exchanged for their mirror images, down to the
 ::: exercise exr:mir-label {level=3 kind=context}
 A factory plans to sell one hand of a medicine that was a racemate until now. The advertising office writes: "Now without the useless half. Twice as pure, twice as strong, free of side effects." Write three sentences for the package that are true, and list which measurements you need before you may write each of them.
 :::
+
+## Mixed problems of Part II
+
+Eight problems from the first six chapters, and most of them from the last two. One question stands behind all of them: which differences can a turn remove, and which ones not?
+
+::: exercise exr:mir-mix-what-must-you-do {level=1 kind=context}
+@fig:mir-mix-pairs has six pairs of drawings.
+
+1. What must happen to the left molecule, so that it becomes the right one? Choose from these: nothing but a turn of the whole molecule, a turn about a single bond, a flip of the ring, or a bond that breaks and is made again.
+2. For which pairs could you have two bottles with two substances?
+3. Three of the pairs have a hill between them: 16 kJ/mol, 43 kJ/mol, and some hundred kJ/mol. Which hill belongs to which kind of change?
+4. In one pair the two substances have the same boiling point. Which pair is it, and with what do you tell the bottles apart?
+:::
+
+::: figure fig:mir-mix-pairs {fig=o1-06-mixed-six-pairs width=1}
+For @exr:mir-mix-what-must-you-do. Six pairs, in no order.
+:::
+
+::: exercise exr:mir-mix-three-flips {level=2 kind=context}
+In @fig:mir-mix-flips a ring flips. Three people drew the chair that comes out.
+
+1. Which of the drawings A, B and C is right? Say how you check it in one look.
+2. What did the two others draw? Is it another shape of the same molecule, its mirror image, or a substance that is not a mirror image?
+3. An upright chlorine atom costs 1.8 kJ/mol and an upright methyl group 7.3 kJ/mol. How many molecules have the right chair for one that has the chair on the left? Use $RT = 2.48$ kJ/mol, and leave out what the two groups do to each other.
+4. The molecule has a hand. Does a flip change it?
+:::
+
+::: figure fig:mir-mix-flips {fig=o1-06-mixed-flips width=1}
+For @exr:mir-mix-three-flips. The chair on the left flips, and one of the three drawings shows the result.
+:::
+
+::: exercise exr:mir-mix-hand-that-flips {level=2 kind=context}
+Two methyl groups sit on neighbour corners of a ring of six carbon atoms, both up. This is *cis*-1,2-dimethylcyclohexane.
+
+1. Draw one of its chairs. Does this one chair have a mirror plane? Does it have a hand?
+2. Draw the chair after a flip. What is it to the first one?
+3. A tube is full of the liquid. Does it turn plane light? Give the reason with shares.
+4. Draw the ring flat, as in Chapter 6, and look for a mirror plane. Why does the flat drawing give the right answer about the tube, although no molecule is flat?
+5. Is the story the same for the *trans* form?
+:::
+
+::: exercise exr:mir-mix-two-rotations {level=2 kind=computation}
+We made up the numbers of this problem. A molecule has one centre, and the sample has only the *R* form. The molecule has two shapes, and they turn into each other in much less than a second. If all molecules had shape 1, the tube would turn light by +100°. With all in shape 2 it would be −60°. At 25 °C the measured angle is +60°.
+
+1. Which share of the molecules has shape 1?
+2. How far apart are the two shapes in energy? Use $RT = 2.48$ kJ/mol.
+3. At 75 °C, $RT$ is 2.89 kJ/mol. Calculate the shares and the angle.
+4. A classmate sees the angle fall and says: "The sample loses its excess. Some of it has become *S*." What do you answer, and which simple test decides?
+5. What do you measure with the *S* form at 25 °C, and what with equal parts of both?
+:::
+
+::: exercise exr:mir-mix-methylcyclohexanols {level=2 kind=computation}
+A ring of six carbon atoms has one group O-H and one methyl group. They can sit at one corner, or at two corners with any distance.
+
+1. Count all substances, and count the two hands of a pair as two.
+2. How many pairs of mirror images are there?
+3. Somebody has all of them in bottles and measures the boiling points. How many different values can there be at most?
+4. In which of the forms with the groups at two corners can both groups be outward at the same time?
+:::
+
+::: exercise exr:mir-mix-diol {level=2 kind=context views=true}
+Butane-2,3-diol is $\ce{CH3-CH(OH)-CH(OH)-CH3}$. It has two centres and three forms: (2*R*,3*R*), (2*S*,3*S*) and the *meso* form.
+
+1. Look along the bond between the two centres. Draw the three circles without hidden pairs for the *meso* form, and three more for the (2*R*,3*R*) form.
+2. Two of the circles of the *meso* form are mirror images of each other. Which two? What does the third one have in its middle?
+3. Can you find such a pair among the circles of the (2*R*,3*R*) form?
+4. A hydrogen bond from one O-H group to the other needs both groups near. Which form can have this while its two methyl groups are far apart?
+5. Say in the views of the particles and of the bottle what "the *meso* form has no hand" means.
+:::
+
+::: exercise exr:mir-mix-fats {level=3 kind=derivation}
+A molecule of fat has a short piece of three carbon atoms in a row, $\ce{CH2-CH-CH2}$. Each of them holds a chain, the group of a fatty acid. Suppose that you have $n$ kinds of these groups.
+
+1. The two ends of the short piece are alike as long as nothing hangs on them. When does the molecule have a hand?
+2. Show that $n^2$ of all possible fats have no hand, and that the others make $(n^3 - n^2)/2$ pairs of mirror images.
+3. How many substances are there for $n = 3$? How many of them could you tell apart with a thermometer at best?
+4. A plant builds only one hand of a fat that has two different ends. What must its tool have?
+5. Suppose that a tube with the pure hand of such a fat turns light by an angle too small for any instrument in the building. Is there a contradiction to what you know about hands and light?
+:::
+
+::: exercise exr:mir-mix-nobody-alike {level=3 kind=estimation}
+A drop of hot liquid fat has a volume of 0.05 mL and a density of 0.9 g/mL. It is one substance: each molecule carries three chains of stearic acid, and the molar mass is 891.5 g/mol.
+
+1. In each chain 15 bonds change the shape when they turn, and each has three valleys. How many shapes does one molecule have, if you leave out all other bonds and all clashes?
+2. How many molecules are in the drop? Can each shape be there at this moment?
+3. Do you expect to find two molecules with exactly the same shape? Think of more than the plain count.
+4. Take a molecule at random. Does its shape have a hand? And does the substance have one?
+5. A friend says: "Then this drop is not one substance but a mixture of $10^{19}$ substances." Which word of Chapter 5 is missing here?
+:::
