@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.34pt" viewBox="0 0 378.07 125.34">
-<!-- figure s14-10-three-views-ice from figs/S14/s14-10-three-views-ice.py, function views; fig:ice-three-views -->
-<metadata id="m3-figure">{"name": "s14-10-three-views-ice", "source": "figs/S14/s14-10-three-views-ice.py", "function": "views", "labels": ["fig:ice-three-views"], "sha256": "c41b442381d6b1fbe349e505fba0afd669449c51604b07ec5965e183d71f6215", "kind": "three-views", "alt": "Three views of ice. Three clear cubes. A net of rings of six: red balls for the oxygen atoms, joined by dotted lines. The formula H2O with two lone pairs, and four dotted lines that end at it: two at the H and two at the lone pairs."}</metadata>
+<!-- figure s14-10-three-views-ice from figs/S14/s14-10-three-views-ice.py, function views; fig:ice-three-looks -->
+<metadata id="m3-figure">{"name": "s14-10-three-views-ice", "source": "figs/S14/s14-10-three-views-ice.py", "function": "views", "labels": ["fig:ice-three-looks"], "sha256": "c41b442381d6b1fbe349e505fba0afd669449c51604b07ec5965e183d71f6215", "kind": "three-views", "alt": "Three views of ice. Three clear cubes. A net of rings of six: red balls for the oxygen atoms, joined by dotted lines. The formula H2O with two lone pairs, and four dotted lines that end at it: two at the H and two at the lone pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

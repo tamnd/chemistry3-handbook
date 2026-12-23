@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
-<!-- figure s14-10-summary-dotted-line from figs/S14/s14-10-summary-dotted-line.py, function summary; fig:ice-summary -->
-<metadata id="m3-figure">{"name": "s14-10-summary-dotted-line", "source": "figs/S14/s14-10-summary-dotted-line.py", "function": "summary", "labels": ["fig:ice-summary"], "sha256": "625e1fb30c61006620286294594f5ee5e541c755784a84854de6e30433fbf7d4", "kind": "map", "alt": "In the middle two molecules of water with a dotted line, 0.26 eV. Six arrows go to six boxes: it boils high, ice floats, a lake stays liquid, water has a skin, water warms slowly, DNA holds together."}</metadata>
+<!-- figure s14-10-summary-dotted-line from figs/S14/s14-10-summary-dotted-line.py, function summary; fig:ice-on-one-page -->
+<metadata id="m3-figure">{"name": "s14-10-summary-dotted-line", "source": "figs/S14/s14-10-summary-dotted-line.py", "function": "summary", "labels": ["fig:ice-on-one-page"], "sha256": "625e1fb30c61006620286294594f5ee5e541c755784a84854de6e30433fbf7d4", "kind": "map", "alt": "In the middle two molecules of water with a dotted line, 0.26 eV. Six arrows go to six boxes: it boils high, ice floats, a lake stays liquid, water has a skin, water warms slowly, DNA holds together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
