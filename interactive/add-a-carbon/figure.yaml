@@ -18,15 +18,15 @@ readout:
     label: {en: "Number of the heptane in the list (0: none)", vi: "Số thứ tự của heptane trong danh sách (0: không có)"}
     digits: 0
   - key: before
-    label: {en: "Earlier places that gave the same one", vi: "Số vị trí trước đó đã cho cùng phân tử này"}
+    label: {en: "Earlier places that gave the same one", vi: "Số chỗ trước đó đã cho cùng phân tử này"}
     digits: 0
   - key: found
-    label: {en: "Different heptanes, if you tried every place up to this one", vi: "Số heptane khác nhau, nếu đã thử mọi vị trí đến đây"}
+    label: {en: "Different heptanes, if you tried every place up to this one", vi: "Số heptane khác nhau, nếu đã thử mọi chỗ đến đây"}
     digits: 0
 say:
   fresh:
     en: "This one is new. No place before it gives the same skeleton."
-    vi: "Phân tử này là mới. Chưa có vị trí nào trước đó cho cùng khung này."
+    vi: "Phân tử này là mới. Chưa có chỗ nào trước đó cho cùng khung này."
   seen:
     en: "You had this molecule already. The drawing looks different, but the same carbons are joined."
     vi: "Phân tử này bạn đã gặp rồi. Hình vẽ trông khác, nhưng các carbon được nối với nhau y như cũ."

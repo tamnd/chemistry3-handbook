@@ -33,7 +33,7 @@ A balance is set with steel weights. The salt is lighter than steel, so the same
 ::: example ex:std-buoyancy (A small thing beside a smaller one)
 The air has a density of 0.0012 g/mL, steel has 8.0 g/mL, and the phthalate has 1.636 g/mL [@wikipediakhp2026]. The true mass is larger than the shown one by the factor
 
-$$ 1 + 0.0012 \times \left( \frac{1}{1.636} - \frac{1}{8.0} \right) = 1.00058 . $$
+$$ 1 + \qty{0.0012}{} \times \left( \frac{1}{\qty{1.636}{}} - \frac{1}{\qty{8.0}{}} \right) = \qty{1.00058}{} . $$
 
 So the salt has 0.5108 g and not 0.5105 g. Is 0.058 percent worth a line? It is nearly eight times the uncertainty that the paper of the salt gives, which is 0.0076 percent. Whoever pays for such a salt and forgets the air has thrown the money away. But for a vinegar that is good to 1 percent, forget the air and sleep well.
 :::
@@ -74,7 +74,7 @@ Who makes the doubt of one run? Each bar is the share of the square. The salt an
 
 Do three runs help? With the end point and the mass, yes. They differ from run to run, and the mean of three has $0.07/\sqrt{3} = 0.04$ percent of scatter. But all three runs used the same burette, with the same wrong marks. This part does not get smaller. Together the mean has $\sqrt{0.04^2 + 0.116^2} = 0.12$ percent. So the label says
 
-$$ c = 0.10056 \pm 0.00012 \text{ mol/L.} $$ {#eq:std-label}
+$$ c = \qty{0.10056}{} \pm \qty{0.00012}{} \text{ mol/L.} $$ {#eq:std-label}
 
 Here ± means one standard uncertainty, as always in this volume. This is a good number, and it goes from here to Chapter 13. If you want a better one, it is clear where to begin.
 

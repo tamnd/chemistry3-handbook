@@ -1,0 +1,42 @@
+# S15, chapter 12. 5.0 g of baking soda, on a scale with steps of 0.1 g, gives 5.0/84.01*44.01 = 2.619331032 g of carbon dioxide. The scale allows
+# 4.95 g to 5.05 g, and this is 2.593 g to 2.646 g of gas. The still picture is figs/S15/s15-12-cut-the-tail.py, for ten digits, three and two.
+inputs:
+  - key: d
+    label: {en: "Digits that you write", vi: "Số chữ số em viết"}
+    unit: ""
+    min: 1
+    max: 10
+    step: 1
+    start: 10
+readout:
+  - key: lo
+    label: {en: "The number claims at least", vi: "Con số khẳng định ít nhất"}
+    unit: "g"
+    digits: 3
+  - key: hi
+    label: {en: "and at most", vi: "và nhiều nhất"}
+    unit: "g"
+    digits: 3
+say:
+  tail:
+    en: "The blue bar is much shorter than the orange one. The number claims more than the scale can know."
+    vi: "Thanh xanh ngắn hơn thanh cam nhiều. Con số khẳng định nhiều hơn điều mà cái cân có thể biết."
+  close:
+    en: "Still too short. The scale allows masses that the number excludes."
+    vi: "Vẫn còn quá ngắn. Cái cân cho phép những khối lượng mà con số loại ra."
+  right:
+    en: "The blue bar holds the whole orange one, and it is not much longer. These are the honest digits."
+    vi: "Thanh xanh chứa trọn thanh cam và không dài hơn nhiều. Đây là các chữ số trung thực."
+  waste:
+    en: "This is right, but it gives away what the scale has told you."
+    vi: "Viết thế này vẫn đúng, nhưng bỏ phí điều cái cân đã cho em biết."
+# By hand: two digits give 2.6, and half of the last place is 0.05: 2.55 to 2.65. One digit gives 3: 2.5 to 3.5. Three digits give 2.62: 2.615 to 2.625.
+checks:
+  - in: {d: 10}
+    out: {lo: 2.6193310315, hi: 2.6193310325, say: tail}
+  - in: {d: 3}
+    out: {lo: 2.615, hi: 2.625, say: close}
+  - in: {d: 2}
+    out: {lo: 2.55, hi: 2.65, say: right}
+  - in: {d: 1}
+    out: {lo: 2.5, hi: 3.5, say: waste}

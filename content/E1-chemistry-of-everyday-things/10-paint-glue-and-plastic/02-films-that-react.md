@@ -72,9 +72,9 @@ Where does the water come from when the cup is dry? From the cup. A thin skin of
 
 ::: example ex:glu-instant (Three micrograms of water)
 A drop has a mass of 20 mg, and one mole of ethyl cyanoacrylate weighs 125.1 g. So there are
-$$ \frac{20\ \text{mg}}{125.1\ \text{g/mol}} = 0.160\ \text{mmol}. $$
+$$ \frac{\qty{20}{mg}}{\qty{125.1}{g/mol}} = \qty{0.160}{mmol}. $$
 Suppose that each chain has 1000 units and that one molecule of water starts it. Then the drop needs a thousandth of this, 0.160 µmol of water. One mole of water weighs 18.0 g, so this is
-$$ 0.160\ \text{µmol} \times 18.0\ \text{g/mol} = 2.9\ \text{µg}. $$
+$$ \qty{0.160}{µmol} \times \qty{18.0}{g/mol} = \qty{2.9}{µg}. $$
 Three micrograms. Spread over the two faces of a crack, 2 cm² each, it would be a layer of 7 nm, some twenty molecules high. The skin of water on a cup is thinner. On silicon oxide, the main part of glass, it was measured: about four molecules high in air of 60 percent humidity [@asay2005]. So the skin gives a part of the water, and moist air must bring the rest.
 :::
 

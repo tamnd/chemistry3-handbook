@@ -13,21 +13,21 @@ readout:
     unit: ""
     digits: 1
   - key: share
-    label: {en: "Largest share of the middle form", vi: "Tỉ lệ lớn nhất của dạng giữa"}
+    label: {en: "Largest share of the middle form", vi: "Tỉ phần lớn nhất của dạng ở giữa"}
     unit: "%"
     digits: 1
   - key: first
-    label: {en: "Height at 25 mL within ± 0.1 %", vi: "Chiều cao ở 25 mL trong ± 0,1 %"}
+    label: {en: "Height at 25 mL within ± 0.1 %", vi: "Độ cao ở 25 mL trong ± 0,1 %"}
     unit: ""
     digits: 2
   - key: last
-    label: {en: "Height at 50 mL within ± 0.1 %", vi: "Chiều cao ở 50 mL trong ± 0,1 %"}
+    label: {en: "Height at 50 mL within ± 0.1 %", vi: "Độ cao ở 50 mL trong ± 0,1 %"}
     unit: ""
     digits: 2
 say:
   one:
     en: "The two protons leave together, and you see one cliff at 50 mL."
-    vi: "Hai proton rời đi cùng nhau, và bạn thấy một đoạn dốc đứng ở 50 mL."
+    vi: "Hai proton rời đi cùng nhau, và bạn thấy một vách đứng ở 50 mL."
   small:
     en: "A step shows at 25 mL. For a result to 0.1 percent it is still too low."
     vi: "Một bậc hiện ra ở 25 mL. Với kết quả đến 0,1 phần trăm, nó vẫn quá thấp."

@@ -110,6 +110,21 @@ class DataFolders(unittest.TestCase):
         self.sums()
         self.fails("the limit is 2000000")
 
+    def test_raw_files_keep_their_faults(self):
+        self.write("raw/run.csv", "min;A\n1.091.667;0,5;;\n")
+        self.fails("raw/run.csv is missing")
+        self.sums()
+        self.assertEqual(self.check(), "")
+        for name in ("extract/k.csv", "typed-again/k.csv"):
+            os.remove(self.path(name))
+        self.sums()
+        self.assertEqual(self.check(), "")
+        self.write("raw/run.csv", "min;A\n1.091667;0,5;;\n")
+        self.fails("raw/run.csv: the file is not the one of SHA256SUMS")
+        os.remove(self.path("raw/run.csv"))
+        self.sums()
+        self.fails("no file in extract/ or raw/")
+
     def test_a_table_with_a_hole(self):
         for name in ("extract/k.csv", "typed-again/k.csv"):
             self.write(name, TABLE + "45\n")

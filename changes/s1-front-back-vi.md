@@ -1,0 +1,2 @@
+- Added: the pages before Chapter 1 and after Chapter 11 of S1, and the title and the description of the volume, in Vietnamese, with the Vietnamese labels of 14 figures.
+- Changed: the picture dictionary of S1 has the same Vietnamese words as the Vietnamese chapters.

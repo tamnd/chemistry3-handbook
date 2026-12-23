@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-05-citric-one-cliff from figs/A1/a1-05-citric-one-cliff.py, function citric; fig:abt-citric -->
-<metadata id="m3-figure">{"name": "a1-05-citric-one-cliff", "source": "figs/A1/a1-05-citric-one-cliff.py", "function": "citric", "labels": ["fig:abt-citric"], "sha256": "8f88e549189c5064f18bfe92f411ac01c0030af2c288aaa0fb77357ce8a7fa77", "kind": "graph", "alt": "The curve of citric acid climbs in one long slope from pH 2.1 to 7 between 0 and 73 mL and has one cliff at 75 mL. Dashed lines at 25, 50 and 75 mL mark one, two and three protons. At the first two nothing happens."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-citric-one-cliff", "source": "figs/A1/a1-05-citric-one-cliff.py", "function": "citric", "labels": ["fig:abt-citric"], "sha256": "11cb6836f2f8bae1359416b8134c33297c391b3e7c72b6b5da6375716099f150", "kind": "graph", "alt": "The curve of citric acid climbs in one long slope from pH 2.1 to 7 between 0 and 73 mL and has one cliff at 75 mL. Dashed lines at 25, 50 and 75 mL mark one, two and three protons. At the first two nothing happens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
