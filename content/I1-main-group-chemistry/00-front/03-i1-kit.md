@@ -30,7 +30,7 @@ The rules in eight pictures.
 3. **Glasses on** for everybody at the table when the box says so. A lab without glasses says in its box why it needs none.
 4. **The lid of the battery stays closed.** Many pocket scales have a button battery. If a small child swallows one, it can do severe damage within two hours [@poisoncontrolbattery2026]. After each weighing the scale goes where no small child can reach it.
 5. **Open cups, with a label.** A cup with a gas in it can burst when it is closed. No liquid of a lab is closed in, shaken or heated. The adult boils the egg of Chapter 6 in the kitchen, before the lab begins.
-6. **Nobody eats or drinks at the table,** and nobody tastes anything from it. The salt water of Chapter 2 looks like water and makes a person badly ill [@poisoncontrolsalt2026]. A dish that stands for days has a label, *and* it stands where no child and no animal can reach it.
+6. **Nobody eats or drinks at the table,** and nobody tastes anything from it. The salt water of Chapter 2 looks like water and makes a person badly ill [@poisoncontrolsalt2026]. The cabbage water of Chapter 10 looks like juice, and it is not for drinking either. A dish that stands for days has a label, *and* it stands where no child and no animal can reach it.
 7. **No cleaning product on the table.** This volume explains why some of them give off chlorine when they meet. That is something to know and nothing to try (@pit:fro-never-mix).
 8. **Count the small things.** Beans, balls of clay, toothpicks and the piece of yarn are counted before and after.
 

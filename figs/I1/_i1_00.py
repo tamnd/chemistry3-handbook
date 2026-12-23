@@ -29,7 +29,7 @@ for _name, _path in PATHS:
 
 # The home labs of the chapters that wait for their merge. As soon as a chapter is there, its lab block has the word.
 COMING = {1: {"paper"}, 5: {"clay", "paper"}, 6: {"egg", "vinegar", "water", "safety-glasses", "pocket-scale"}, 7: {"dry-beans", "paper"},
-          9: {"clay", "toothpicks"}, 10: {"paper", "red-cabbage", "sparkling-water", "warm-water", "water", "safety-glasses"}}
+          9: {"clay", "toothpicks"}, 10: {"paper", "red-cabbage", "sparkling-water", "coffee-filter", "warm-water", "water", "safety-glasses"}}
 
 
 def materials():

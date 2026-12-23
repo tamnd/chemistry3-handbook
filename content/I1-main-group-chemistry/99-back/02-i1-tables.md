@@ -51,7 +51,7 @@ In kJ/mol, rounded, from the database of NIST [@kramida2024]. The columns are th
 | 5 | Rb 403 | Sr 549 | In 558 | Sn 709 | Sb 831 | Te 869 | I 1008 | Xe 1170 |
 | 6 | Cs 376 | Ba 503 | Tl 589 | Pb 716 | Bi 703 | | | Rn 1037 |
 
-Two empty places in the last row belong to polonium and astatine. One molecule belongs here too: $\ce{O2}$ has 1165, and that made somebody think of xenon (@sec:nob-wrong-place).
+The three metals after the d block have no column here: zinc 906, cadmium 868 and mercury 1007 (@sec:ine-full-shell). Two empty places in the last row belong to polonium and astatine. One molecule belongs here too: $\ce{O2}$ has 1165, and that made somebody think of xenon (@sec:nob-wrong-place).
 
 ## Lines of potentials {#sec:i1-table-lines}
 
@@ -66,7 +66,7 @@ In volts at 25 °C, computed from Gibbs energies. The highest oxidation number s
 | Nitrogen | pH 0 | $\ce{NO3-}$ 0.928 $\ce{HNO2}$ 1.036 $\ce{NO}$ 1.586 $\ce{N2O}$ 1.769 $\ce{N2}$ −0.214 $\ce{N2H5+}$ 1.250 $\ce{NH4+}$ |
 | Oxygen | pH 0 | $\ce{O2}$ 0.695 $\ce{H2O2}$ 1.763 $\ce{H2O}$ |
 
-The alkali metals, from the ion in water to the metal: lithium −3.040, sodium −2.714, potassium −2.936, rubidium −2.943, caesium −3.027 (@sec:alm-order-numbers). Aluminium has −1.68 (@ex:bor-potential).
+The alkali metals, from the ion in water to the metal: lithium −3.040, sodium −2.714, potassium −2.936, rubidium −2.943, caesium −3.027 (@sec:alm-order-numbers). Aluminium has −1.68 (@ex:bor-potential). In group 12 zinc has −0.76, cadmium −0.40 and mercury, from $\ce{Hg^2+}$, +0.85 (@sec:ine-full-shell).
 
 A line says what *can* fall apart. It says nothing about the time (@sec:fro-quiet).
 
@@ -79,8 +79,12 @@ The price of one mole of bonds, in kJ. Each is a mean from the one substance tha
 | C and O | 327 | methanol | 804 | $\ce{CO2}$ |
 | Si and O | 466 | quartz | 638 | $\ce{SiO2}$ as a gas |
 | N and N | 158 | hydrazine | 945 | $\ce{N2}$ |
+| O and O | 144 | hydrogen peroxide | 498 | $\ce{O2}$ |
 | P and P | 200 | $\ce{P4}$ | 485 | $\ce{P2}$ |
+| S and S | 266 | the ring $\ce{S8}$ | 429 | $\ce{S2}$ |
 | B and H | 372 | $\ce{BH3}$ | | |
+
+The 144 for oxygen is what is left when the whole molecule has been taken apart. To break only this bond and leave two pieces $\ce{OH}$ costs about 210 (@sec:sul-peroxide-hill).
 
 And four that let go more easily, all as gases: $\ce{F2}$ 158, $\ce{Cl2}$ 243, $\ce{Br2}$ 193, $\ce{I2}$ 151. Bromine lies on the shelf as a liquid and iodine as a solid, so from there an atom of them costs more than half of this (@sec:hal-weak-bond).
 
@@ -106,6 +110,8 @@ The temperatures use the heat and the entropy of 25 °C. For limestone this give
 | $\ce{SiO4^4-}$ | 8 | a tetrahedron | @sec:sil-one-tetrahedron |
 | $\ce{P4}$ | 8 | a tetrahedron without a middle | @sec:pho-three-faces |
 | $\ce{BrO4-}$ | 8 or more, as you draw it | a tetrahedron | @sec:hal-missing-row |
+| $\ce{SF4}$ | 10 | a line of three, and two atoms on one side | @sec:sul-hyper |
+| $\ce{SF6}$ | 12 | an octahedron | @sec:sul-sleeps |
 | $\ce{ClF3}$ | 10 | a T | @sec:hal-interhalogens |
 | $\ce{BrF5}$ | 12 | a pyramid on a square | @sec:hal-interhalogens |
 | $\ce{IF7}$ | 14 | a ring of five, one above, one below | @sec:hal-interhalogens |
@@ -125,6 +131,7 @@ Many who did the work are not in our sources, and so they are not in this list. 
 | Humphry Davy, 1808 | finds a blue colour in ammonia | @sec:alm-three-facts |
 | Friedrich Wilhelm Lorinser, 1839 to 1844 | writes down what the matches do to 22 people | @sec:pho-matchbox |
 | Paulin Louyet, 1846 | warns the next ones who look for fluorine | @sec:hal-long-road |
+| William Crookes, 1861 | sees a green line that belongs to no known element | @sec:ine-two-more |
 | Thomas Graham, 1866 | hides hydrogen in palladium | @sec:hyd-three-kinds |
 | the women and girls of Bryant and May, 1888 | stop working | @sec:pho-matchbox |
 | Alfred Stock, from 1909 | learns to handle the hydrides of boron | @sec:bor-stock |
@@ -132,8 +139,11 @@ Many who did the work are not in our sources, and so they are not in this list. 
 | Max Born and Alfred Landé, 1918 | guess what keeps ions apart | @sec:cyc-two-clouds |
 | Erwin Madelung, 1918 | adds up a crystal | @sec:cyc-one-number |
 | Harold Urey and George Murphy, 1931 | find hydrogen that weighs twice as much | @sec:hyd-urey |
+| R. F. Bacon and R. Fanelli, 1943 | measure how stiff liquid sulfur is | @sec:sul-stiff |
 | Kenneth Hedberg and Verner Schomaker, 1951 | measure the bridge of diborane | @sec:bor-rings |
 | Clair Patterson, from 1952 | looks for the age of the Earth and finds lead everywhere | @sec:sil-lead-use |
+| the people of Minamata, from 1956 | fall ill from the fish of their bay, and wait twelve years for the reason | @sec:ine-minamata |
 | Neil Bartlett, 1962 | compares two numbers, and makes a salt | @sec:nob-the-day |
 | Charles Pedersen, 1967 | makes a ring that holds potassium | @sec:alm-pedersen |
 | Robert Curl, Harold Kroto and Richard Smalley, 1985 | find a ball of sixty atoms | @sec:sil-faces |
+| Rajeev Ahuja and four others, 2011 | show that cars start by relativity | @sec:ine-battery |

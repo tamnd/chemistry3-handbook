@@ -45,6 +45,8 @@ These pictures are not ours, and each keeps its own licence. We cut some of them
 | a lime kiln | Amine Charnoubi | CC BY-SA 4.0 |
 | a bowel with barium sulfate | Glitzy queen00 | public domain |
 | blue corundum | James St. John | CC BY 2.0 |
+| sulfur at a hole on Vulcano | LucaLuca | public domain |
+| needles of sulfur at Krafla | Petr Dlouhý | CC BY-SA 3.0 |
 
 ## The data
 
@@ -60,8 +62,10 @@ The data labs and many figures use measurements of other people. Each set stands
 | `group-14` | bonds with oxygen, and two solids of tin | [@wagman1968; @swanson1953a; @swanson1953] |
 | `blood-lead` | lead in the blood of children, thirteen times since 1976 | [@epaace2026] |
 | `group-15` | bonds and acids of phosphorus, and rock from the mines of the world | [@wagman1968; @usgsphosphate2025; @cordell2010] |
+| `oxygen-sulfur` | the bonds of the two elements, the heat of the acid, and how stiff liquid sulfur is | [@wagman1968; @theilig1982] |
 | `halogen-spectra` | how strongly four elements take each colour | [@atkinson2007; @kellerrudek2013] |
 | `noble-prices` | the price of an electron for six gases and for $\ce{O2}$ | [@kramida2024; @linstrom2026] |
+| `heavy-ones` | the price of two electrons, mercury from the mines, and one zinc finger | [@wagman1968; @wagman1969; @kramida2024; @usgsds140; @pavletich1991] |
 
 One name stands behind more than half of this table. Donald Wagman and his colleagues at the National Bureau of Standards compared old measurements with each other until one number could stand beside the next. Every ladder of this volume stands on their floor.
 

@@ -15,11 +15,12 @@ There are more ideas in this volume than letters. Some letters have two or three
 | --- | --- | --- |
 | $A$ | the constant of the short formula with the charges in it, in kJ pm/mol | Chapter 5 |
 | | the heat that a fluoride gives when it takes an electron | Chapter 12 |
+| $c$ | the speed of light, 299,792 km/s | Chapter 13 |
 | $C$ | what two single charges at 1 pm are worth for one mole, 138,935 kJ pm/mol | Chapter 2 |
 | D | deuterium, the heavy hydrogen | Chapter 4 |
 | $D$ | a bond energy at zero kelvin | Chapter 4 |
 | $E$ | the potential of a pair, in V | Chapters 3, 7 and 11 |
-| | the energy of a bond, with the two atoms in brackets | Chapters 8, 9 and 12 |
+| | the energy of a bond, with the two atoms in brackets | Chapters 8, 9, 10, 12 and 13 |
 | | the energy of a photon, in eV | Chapters 5 and 11 |
 | $E_1$ | what the first electron costs | Chapters 1 and 12 |
 | $E_\mathrm{latt}$ | the lattice from an estimate, not from the ladder | Chapter 2 |
@@ -32,17 +33,25 @@ There are more ideas in this volume than letters. Some letters have two or three
 | $n$ | how sudden the push of two clouds is | Chapter 2 |
 | | the electrons of a step | Chapter 3 |
 | | the units in a chain of phosphate | Chapter 9 |
+| | the rings that make up a chain of sulfur | Chapter 10 |
 | | the bare oxygens of an acid, or the small neighbours in $\ce{XY_n}$ | Chapter 11 |
+| $P$ | the mean number of rings in one chain | Chapter 10 |
 | $r$ | the size of an ion, or the sum of two sizes | Chapters 2, 5 and 6 |
+| | the share of sulfur that is still in rings | Chapter 10 |
+| | the radius of an orbit | Chapter 13 |
 | $r_0$ | the shortest distance between two ions in a crystal | Chapter 2 |
+| | the radius of an orbit without relativity | Chapter 13 |
 | $s$ | the shared corners of a tetrahedron | Chapter 8 |
 | $S$ | entropy, in J/(mol K) | from Chapter 5 on |
 | | the overlap of two clouds, no unit | Chapter 9 |
 | $T$ | temperature, in kelvin | everywhere |
 | $z$ | the oxidation number on the map | Chapter 3 |
 | | the charge of an ion, $z_+$ and $z_-$ | Chapters 2 and 7 |
+| $Z$ | the protons in a nucleus | Chapter 13 |
+| $\alpha$ | the fine-structure constant, 1/137.036, no unit | Chapter 13 |
 | $\beta$ | the coupling of two clouds side by side | Chapter 7 |
-| $\eta$ | viscosity, in Pa s | Chapter 8 |
+| $\gamma$ | the factor of relativity, 1 for slow bodies | Chapter 13 |
+| $\eta$ | viscosity, in Pa s | Chapters 8 and 10 |
 | $\nu$ | the number of ions in a formula | Chapter 2 |
 | | the frequency of a vibration | Chapter 4 |
 

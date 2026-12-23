@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="167.49pt" viewBox="0 0 378.07 167.49">
 <!-- figure i1-00-three-tools from figs/I1/i1-00-three-tools.py, function tools; fig:i1-three-tools -->
-<metadata id="m3-figure">{"name": "i1-00-three-tools", "source": "figs/I1/i1-00-three-tools.py", "function": "tools", "labels": ["fig:i1-three-tools"], "sha256": "dd262767d0163a062f5ae90016ded74cf2672131c9e9c4eb9242867dd0a6f41c", "kind": "drawing", "alt": "Three tools side by side. The map: the main groups of the table with metals, half-metals and non-metals in three colours; what does this place say? The ladder: three steps up, one down and a long one down that ends below the line of the elements; is there such a salt? The redox chart: oxygen in acid, with water low, hydrogen peroxide on a hill and oxygen at zero, and two arrows from the hill to its neighbours; what falls apart into what?"}</metadata>
+<metadata id="m3-figure">{"name": "i1-00-three-tools", "source": "figs/I1/i1-00-three-tools.py", "function": "tools", "labels": ["fig:i1-three-tools"], "sha256": "2c503515215ed4f963506d26752ff00e0fa45b0a1c887e18fe5c1c916fc18dbf", "kind": "drawing", "alt": "Three tools side by side. The map: the main groups of the table with metals, half-metals and non-metals in three colours; what does this place say? The ladder: three steps up, one down and a long one down that ends below the line of the elements; is there such a salt? The redox chart: oxygen in acid, with water low, hydrogen peroxide on a hill and oxygen at zero, and two arrows from the hill to its neighbours; what falls apart into what?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

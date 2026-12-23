@@ -52,6 +52,10 @@ Each line has the plain meaning of a word and the section that explains it. The 
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
+| viscosity, $\eta$ | how badly a liquid runs | @sec:sul-stiff | |
+| ring and chain | a closed row of atoms, and an open row with two ends | @sec:sul-crown | |
+| peroxide bond | a single bond between two oxygen atoms | @sec:sul-four-bonds | |
+| hypervalent | with more neighbours than a count of eight electrons allows | @sec:sul-hyper | |
 | condensed phosphate | phosphates that share corners, each with one water less | @sec:pho-chains | |
 | oxoacid | an acid with its hydrogen on an oxygen | @sec:hal-four-acids | |
 | interhalogen | a molecule of two different halogens | @sec:hal-interhalogens | |
@@ -59,3 +63,10 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | noble-gas compound | a noble gas with a true bond, and not only in a cage | @sec:nob-count | |
 | lone pair | two outer electrons that no neighbour shares | @sec:nob-count | cặp electron riêng |
 | half-life | the time in which half of the atoms fall apart | @sec:nob-argon-from-rock | chu kì bán huỷ |
+
+## The heavy ones {#sec:i1-words-heavy}
+
+| Word | Its meaning | Read | In Vietnamese |
+| :------------------ | :-------------------------------------- | :--------------- | :-------------- |
+| inert pair effect | at the bottom of groups 13 to 15 the lower number, by two, is the more stable one | @sec:ine-two-below | hiệu ứng cặp electron trơ |
+| amalgam | an alloy of mercury with another metal | @sec:ine-amalgam | hỗn hống |

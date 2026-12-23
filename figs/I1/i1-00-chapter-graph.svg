@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.13pt" height="255.67pt" viewBox="0 0 375.13 255.67">
 <!-- figure i1-00-chapter-graph from figs/I1/i1-00-chapter-graph.py, function graph; fig:i1-chapter-graph -->
-<metadata id="m3-figure">{"name": "i1-00-chapter-graph", "source": "figs/I1/i1-00-chapter-graph.py", "function": "graph", "labels": ["fig:i1-chapter-graph"], "sha256": "a516cda82dfab9936d9b627cd3a1046ca79915b59e994839bd49727a7332bb6f", "kind": "map", "alt": "A list of the fourteen chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that leans on it: 2 to 4, 5, 6, 11 and 12; 3 to 9, 10 and 11; 1 and 8 to 13. Three columns on the right mark three ways: the whole book; I have an examination, with Chapters 1, 2, 3, 6, 7, 8, 9 and 11; I want to know about the world, with 2, 6, 8, 9 and 14."}</metadata>
+<metadata id="m3-figure">{"name": "i1-00-chapter-graph", "source": "figs/I1/i1-00-chapter-graph.py", "function": "graph", "labels": ["fig:i1-chapter-graph"], "sha256": "a325c9531b78ac7bd92bd9768361fb618da912b16aba8a6a729603be7e29e83c", "kind": "map", "alt": "A list of the fourteen chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that leans on it: 2 to 4, 5, 6, 11 and 12; 3 to 9, 10 and 11; 1 and 8 to 13. Three columns on the right mark three ways: the whole book; I have an examination, with Chapters 1, 2, 3, 6, 7, 8, 9 and 11; I want to know about the world, with 2, 6, 8, 9 and 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
