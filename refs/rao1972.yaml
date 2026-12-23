@@ -1,0 +1,13 @@
+key: rao1972
+type: report
+authors: [C. N. R. Rao, M. Natarajan]
+title: "Crystal Structure Transformations in Binary Halides"
+publisher: National Bureau of Standards
+number: NSRDS-NBS 41
+year: 1972
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds41.pdf
+accessed: 2026-12-23
+open: true
+note: "Tables of the changes of crystals of binary halides, with temperatures, heats and structures. We read the part on the hydrogen halides."
+uses:
+  P3/05: "Solid hydrogen chloride goes into order at 98.4 K in one jump."

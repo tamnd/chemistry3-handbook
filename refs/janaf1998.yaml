@@ -1,6 +1,6 @@
 key: janaf1998
 type: web
-authors: ["Malcolm W. Chase Jr."]
+authors: ["Malcolm W. Chase"]
 title: "NIST-JANAF Thermochemical Tables, fourth edition (Journal of Physical and Chemical Reference Data, Monograph 9)"
 publisher: National Institute of Standards and Technology
 year: 1998
@@ -9,5 +9,7 @@ accessed: 2026-12-23
 open: true
 note: "Heat capacity, entropy, enthalpy and the constants of formation of substances from 0 K to 6000 K."
 uses:
-  P3/03: "The tables of N2, H2, NH3, CO, CO2, H2O and O2 as gases; 16 rows of each are in data/P3/gas-heats."
   P3/02: "The enthalpy of formation of ammonia, -45.898 kJ/mol."
+  P3/03: "The tables of N2, H2, NH3, CO, CO2, H2O and O2 as gases; 16 rows of each are in data/P3/gas-heats."
+  P3/05: "The entropy change of the ammonia reaction at 600 and 700 K, and the Gibbs energy of the water-gas reaction at 700, 900 and 1100 K."
+  P3/12: "The Gibbs energies of formation of CO, CO2 and H2O from 298 to 1500 K, in data/P3/water-gas."

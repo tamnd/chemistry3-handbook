@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e1-03-erosion-or-decay from figs/E1/e1-03-erosion-or-decay.py, function two; fig:tee-erosion -->
-<metadata id="m3-figure">{"name": "e1-03-erosion-or-decay", "source": "figs/E1/e1-03-erosion-or-decay.py", "function": "two", "labels": ["fig:tee-erosion"], "sha256": "d3cac897a0e016e5d380ffb5a43f53d384002316631c27a482372550b4073dca", "kind": "drawing", "alt": "A tooth twice. Left, green film sits in the groove at the top and at the neck, with red arrows into the tooth there. Right, a blue drink runs over the whole crown, with red arrows at all open faces."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-erosion-or-decay", "source": "figs/E1/e1-03-erosion-or-decay.py", "function": "two", "labels": ["fig:tee-erosion"], "sha256": "ed25e085f7878fa997538e1e81fb9ab3f9fb423b9f1de9fca49bbb4bd845837d", "kind": "drawing", "alt": "A tooth twice. Left, green film sits in the groove at the top and at the neck, with red arrows into the tooth there. Right, a blue drink runs over the whole crown, with red arrows at all open faces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

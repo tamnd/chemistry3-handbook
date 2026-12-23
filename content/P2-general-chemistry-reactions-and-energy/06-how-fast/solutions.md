@@ -131,7 +131,7 @@ Order one. All ten points give $(7.32 \pm 0.10) \times 10^{-3}$ per minute, the 
 :::
 
 ::: solution exr:fas-run-11
-In the graph of $\ln p$ the points are never more than 0.05 from their line. In the graph of $1/p$ they form a curve, and the line goes below zero on the left. So the order is one and not two. But the first graph is not perfect. The last three points lie above the line of the first six. At 360 minutes that line gives 18.5 mmHg, and the table has 21.6. The 3 mmHg between them are one percent of the start. So a small error in the pressure at the start, or in the correction for $\ce{N2O4}$, is enough to bend the end of the curve. Give the value of the first six points, because their readings are less touched by such an error. Say how many points you used and why. The small error of 0.03 counts only the scatter, and it does not know about the bend. The value of the authors lies between the two.
+In the graph of $\ln p$ the points are never more than 0.05 from their line. In the graph of $1/p$ they form a curve, and the line goes below zero on the left. So the order is one and not two. But the first graph is not perfect. The last three points lie above the line of the first six. At 360 minutes that line gives 18.5 mmHg, and the table has 21.6. The 3 mmHg between them are one percent of the start. So a small error in the pressure at the start, or in the correction for $\ce{N2O4}$, is enough to bend the end of the curve. Give the value of the first six points, because such an error touches them less. Say how many points you used and why. The small error of 0.03 counts only the scatter, and it does not know about the bend. The value of the authors lies between the two.
 :::
 
 ::: answer exr:fas-mistake-both-doubled

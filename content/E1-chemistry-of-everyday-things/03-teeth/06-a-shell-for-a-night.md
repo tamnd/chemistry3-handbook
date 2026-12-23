@@ -31,7 +31,7 @@ You also need five clear plastic cups, three plastic lids of jars, a tray, kitch
 - **Open cups:** no cup gets a lid, because a gas comes out of the vinegar and would push.
 - **Never mix with a cleaning product,** because vinegar with bleach makes a poisonous gas. You need the things on the list and nothing else.
 - **Throw away:** wipe the paste into the bin with paper. The liquids go down the sink with plenty of water. The shell, the cups, the lids and both spoons go into the bin and not back to the kitchen. This holds for a spoon from the kitchen, too. Then wipe the table, and wash your hands.
-- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Somebody calls the poison centre while you rinse [@poisoncontrol2026].
+- **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Swallowed:** rinse the mouth, and call the poison centre at once. Do not make the person throw up [@poisoncontrolfirstaid2026].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 

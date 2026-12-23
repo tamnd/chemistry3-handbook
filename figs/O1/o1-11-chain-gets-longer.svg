@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure o1-11-chain-gets-longer from figs/O1/o1-11-chain-gets-longer.py, function chain; fig:cjg-chain -->
-<metadata id="m3-figure">{"name": "o1-11-chain-gets-longer", "source": "figs/O1/o1-11-chain-gets-longer.py", "function": "chain", "labels": ["fig:cjg-chain"], "sha256": "d654bcc069937ee95d2f46a258fe2198c96015494b1d9154587f0571154c0c6d", "kind": "mechanism", "alt": "The ethynide ion with an arrow from its lone pair to the carbon atom of bromoethane that holds bromine, and an arrow from the C-Br bond to bromine. Then but-1-yne and the bromide ion."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-chain-gets-longer", "source": "figs/O1/o1-11-chain-gets-longer.py", "function": "chain", "labels": ["fig:cjg-chain"], "sha256": "7272136abd4bbae0ec5a77f5dffef247ec6d3092228083998cece7ad09abf42f", "kind": "mechanism", "alt": "The ethynide ion with an arrow from its lone pair to the carbon atom of bromoethane that holds bromine, and an arrow from the C-Br bond to bromine. Then but-1-yne and the bromide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

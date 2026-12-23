@@ -102,7 +102,7 @@ Dùng cho @exr:pul-wrong-bill. Hình vẽ của bạn học sinh. Trong đó có
 :::
 
 ::: exercise exr:pul-volts-for-caesium {level=2 kind=estimation}
-Đây là một bài tính trên giấy. Một electron tự do đi qua hiệu điện thế 1 V thì được thêm 1 eV. Nó phải đi qua bao nhiêu vôn để đánh bật electron ngoài cùng khỏi một nguyên tử caesium? Bao nhiêu pin 1,5 V mắc nối tiếp thì có hiệu điện thế ấy? Với helium thì cần bao nhiêu pin? Sau đó hãy nghĩ đến một bóng đèn nhỏ sáng lên nhờ hai pin như thế. Vì sao trong sợi dây mảnh của nó, không electron nào có được cùng một lúc trọn năng lượng của dù chỉ một pin?
+Đây là một bài tính trên giấy. Một electron tự do đi qua hiệu điện thế 1 V thì được thêm 1 eV. Nó phải đi qua bao nhiêu vôn để đánh bật electron ngoài cùng khỏi một nguyên tử caesium? Bao nhiêu pin 1,5 V mắc nối tiếp thì có hiệu điện thế ấy? Với helium thì cần bao nhiêu pin? Sau đó hãy nghĩ đến một bóng đèn nhỏ sáng lên nhờ hai pin như thế. Vì sao trong sợi dây mảnh của nó, không lúc nào có một electron mang trọn năng lượng mà một pin có thể cho nó?
 :::
 
 ::: exercise exr:pul-three-lists {level=2 kind=data}

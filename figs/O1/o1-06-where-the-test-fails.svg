@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure o1-06-where-the-test-fails from figs/O1/o1-06-where-the-test-fails.py, function fails; fig:mir-test-fails -->
-<metadata id="m3-figure">{"name": "o1-06-where-the-test-fails", "source": "figs/O1/o1-06-where-the-test-fails.py", "function": "fails", "labels": ["fig:mir-test-fails"], "sha256": "99be166ee6d178a3e5482cf342e2fddf6696dcaffd3c7775fbd452f31e885718", "kind": "molecule-3d", "alt": "Above, a model of meso-2,3-dibromobutane with a broken line through its middle bond: each atom at the left has a partner at the right. Below, a model of penta-2,3-diene and its mirror image on the two sides of a broken line. The two do not match."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-where-the-test-fails", "source": "figs/O1/o1-06-where-the-test-fails.py", "function": "fails", "labels": ["fig:mir-test-fails"], "sha256": "1953610ca124ed4daf03bf115dad910674ac26ab4ecd0f98f8e5eb81f6f588ba", "kind": "molecule-3d", "alt": "Above, a model of meso-2,3-dibromobutane with a broken line through its middle bond: each atom at the left has a partner at the right. Below, a model of penta-2,3-diene and its mirror image on the two sides of a broken line. The two do not match."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

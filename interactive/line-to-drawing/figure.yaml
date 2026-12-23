@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 1
   - key: read
-    label: {en: "Signs that you have read", vi: "Số ký hiệu bạn đã đọc"}
+    label: {en: "Signs that you have read", vi: "Số kí tự bạn đã đọc"}
     min: 1
     max: 28
     step: 1
@@ -18,15 +18,15 @@ readout:
     label: {en: "Atoms so far", vi: "Số nguyên tử đến đây"}
     digits: 0
   - key: cuts
-    label: {en: "Cuts still open", vi: "Số vết cắt còn mở"}
+    label: {en: "Cuts still open", vi: "Số chỗ cắt còn mở"}
     digits: 0
   - key: trips
-    label: {en: "Side trips still open", vi: "Số nhánh rẽ còn mở"}
+    label: {en: "Side trips still open", vi: "Số lối rẽ còn mở"}
     digits: 0
 say:
   first:
     en: "The walk begins at this atom."
-    vi: "Cuộc đi bộ bắt đầu từ nguyên tử này."
+    vi: "Đường đi bắt đầu từ nguyên tử này."
   atom:
     en: "A letter: a new atom, bonded to the one where you stood."
     vi: "Một chữ cái: một nguyên tử mới, liên kết với nguyên tử bạn vừa đứng."
@@ -35,19 +35,19 @@ say:
     vi: "Liên kết với nguyên tử tiếp theo sẽ là liên kết đôi."
   open:
     en: "A digit for the first time: one end of a cut. Remember this atom."
-    vi: "Một chữ số xuất hiện lần đầu: một đầu của vết cắt. Hãy nhớ nguyên tử này."
+    vi: "Một chữ số xuất hiện lần đầu: một đầu của chỗ cắt. Hãy nhớ nguyên tử này."
   close:
     en: "The same digit again: bond this atom to the one that had it before. A ring is closed."
-    vi: "Chữ số đó xuất hiện lại: nối nguyên tử này với nguyên tử đã mang nó trước đó. Một vòng được khép lại."
+    vi: "Chữ số đó xuất hiện lại: nối nguyên tử này với nguyên tử đã mang chữ số này trước đó. Một vòng được khép lại."
   leave:
     en: "A side trip begins. Remember the atom where you leave the road."
-    vi: "Một nhánh rẽ bắt đầu. Hãy nhớ nguyên tử nơi bạn rời đường chính."
+    vi: "Một lối rẽ bắt đầu. Hãy nhớ nguyên tử nơi bạn rời đường chính."
   back:
     en: "The side trip ends. Go back to the atom where it began."
-    vi: "Nhánh rẽ kết thúc. Hãy quay lại nguyên tử nơi nó bắt đầu."
+    vi: "Lối rẽ kết thúc. Hãy quay lại nguyên tử nơi lối rẽ bắt đầu."
   done:
     en: "The line is at its end, and nothing is open. Now fill up with hydrogens. How many go on each atom?"
-    vi: "Đã hết dòng, và không còn gì mở. Bây giờ hãy điền thêm hydro. Mỗi nguyên tử nhận bao nhiêu?"
+    vi: "Đã hết dòng, và không còn gì mở. Bây giờ hãy điền thêm hydrogen. Mỗi nguyên tử nhận bao nhiêu hydrogen?"
 # By hand. CC(=O)O: after CC( two atoms and one side trip. CC1=CCC(CC1)C(=C)C: the first 1 stands third, the second eleventh, after
 # seven atoms and inside a side trip. CN1C=NC2=C1C(=O)N(C(=O)N2C)C: after CN1C=NC2 five atoms and two open cuts.
 checks:

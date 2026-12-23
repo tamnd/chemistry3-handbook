@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-04-filter-that-tires from figs/E1/e1-04-filter-that-tires.py, function left; fig:sun-tires -->
-<metadata id="m3-figure">{"name": "e1-04-filter-that-tires", "source": "figs/E1/e1-04-filter-that-tires.py", "function": "left", "labels": ["fig:sun-tires"], "sha256": "8a6fa8d2f492ff17ede9f2b018a1aedfea20a989668502fa1f234c059e3fe8cb", "kind": "graph", "alt": "Three bars: what is left of the protection against UVA after two hours under a lamp like the sun. Four molecular filters: 84 percent. The same with fine bare grains of zinc oxide: 16 percent. With coarse bare grains: 8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-filter-that-tires", "source": "figs/E1/e1-04-filter-that-tires.py", "function": "left", "labels": ["fig:sun-tires"], "sha256": "70c1de334e9d3f1b9ae0e4e196cdebe1ee602585f6f17c990ee7c93264f06138", "kind": "graph", "alt": "Three bars: what is left of the protection against UVA after two hours under a lamp like the sun. Four molecular filters: 84 percent. The same with fine bare grains of zinc oxide: 16 percent. With coarse bare grains: 8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

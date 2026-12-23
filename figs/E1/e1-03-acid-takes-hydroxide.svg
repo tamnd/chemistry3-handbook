@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-03-acid-takes-hydroxide from figs/E1/e1-03-acid-takes-hydroxide.py, function acid; fig:tee-acid -->
-<metadata id="m3-figure">{"name": "e1-03-acid-takes-hydroxide", "source": "figs/E1/e1-03-acid-takes-hydroxide.py", "function": "acid", "labels": ["fig:tee-acid"], "sha256": "1abd034479f74f78c7f7408402a3ad56355bb0dcc1c667c98427248e309a8678", "kind": "particles", "alt": "Three pictures of the edge of a crystal. One hydrogen ion comes to a hydroxide ion, and two come to a phosphate ion. Then water and dihydrogen phosphate leave. In the last picture calcium ions go into the water, and the edge has gaps."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-acid-takes-hydroxide", "source": "figs/E1/e1-03-acid-takes-hydroxide.py", "function": "acid", "labels": ["fig:tee-acid"], "sha256": "d5bf27e744c23e92f47294258b58de2b3f4cc8918a010b96800dc8da0f6b646f", "kind": "particles", "alt": "Three pictures of the edge of a crystal. One hydrogen ion comes to a hydroxide ion, and two come to a phosphate ion. Then water and dihydrogen phosphate leave. In the last picture calcium ions go into the water, and the edge has gaps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

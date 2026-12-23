@@ -1,0 +1,14 @@
+key: decker1965
+type: article
+authors: [Daniel L. Decker]
+title: "Equation of State of NaCl and Its Use as a Pressure Gauge in High-Pressure Research"
+journal: Journal of Applied Physics
+volume: 36
+number: 1
+year: 1965
+pages: 157-161
+doi: 10.1063/1.1713864
+open: false
+note: Only the abstract was read. The equation of state of sodium chloride from the ionic model, used as a gauge of pressure.
+uses:
+  I1/02: That the constants of the push are fitted to the distance and to how much the crystal gives way under pressure.
