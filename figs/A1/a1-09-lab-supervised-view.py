@@ -13,7 +13,7 @@ def cloud(c, x, y, r):
 
 
 @figure("a1-09-lab-supervised-view", size=(FULL, H), aspect="auto", kind="drawing",
-        alt="Five glasses in a row. In the first one a small white cloud hangs under a falling drop. The second one is white like milk. In the third one the upper part is clear and the lower part is milky. In the fourth one a white layer "
+        alt="Five glasses in a row. In the first one a small white cloud hangs under a falling drop. The second one is white from top to bottom. In the third one the upper part is clear and the lower part is cloudy. In the fourth one a white layer "
             "lies under a clear liquid. In the fifth one a drop falls into the clear liquid and nothing changes.")
 def row(c):
     page(c, FULL, H)
@@ -25,7 +25,7 @@ def row(c):
             c.arrow((i * s - 0.14, y + 1.5), (i * s + 0.18, y + 1.5), color="muted", width=1.5)
         glass(c, x, y, 1.75, 3.0, 0.8, "#EEF2F7" if i == 1 else WATER)
         if i == 1:
-            c.text((x, y + 1.2), STRUT + "milk", color="mutedtext")
+            c.text((x, y + 1.2), STRUT + "all white", color="mutedtext")
         if i == 2:
             c.polygon([(x - 0.875, y), (x + 0.875, y), (x + 0.875, y + 1.35), (x - 0.875, y + 1.35)], fill="#EEF2F7", color="#94A3B8", width=0.6)
         if i > 1:

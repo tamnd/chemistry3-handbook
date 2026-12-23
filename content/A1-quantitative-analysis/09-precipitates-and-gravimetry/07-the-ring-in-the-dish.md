@@ -11,7 +11,7 @@ A bottle of mineral water has a table of ions on it, in milligrams for a litre. 
 Write your prediction down first. The ions of my label add up to ______ mg in a litre, so 100 g of this water leave ______ g in the dish.
 
 ::: figure fig:grv-ring-setup {fig=a1-09-lab-ring-setup width=1}
-Two light dishes under one roof of paper. One gets the water, and the other one stays empty and feels the same days. A drawing.
+Two light dishes with labels under one roof of paper. One gets the water, and the other one stays empty and feels the same days. A drawing.
 :::
 
 ::: lab lab:grv-ring-in-the-dish (The ring in the dish) {kind=home kit=kitchen,measuring adult=true materials="water, paper 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
@@ -30,7 +30,8 @@ Read this first. The dangers are a small battery, a wet floor, salts in an eye, 
 - **Nobody tastes the ring** and nobody drinks from the dish. It has stood open for days.
 - **The dishes that dry** have a label, "Lab. Do not drink". For all the days they stand where no child and no animal can reach them, and where an adult can reach them with both feet on the floor. Nobody climbs on a chair with a full dish. A label is not enough, because a small child cannot read it.
 - **The floor:** wipe up water at once, because a wet floor is slippery. Take dishes of plastic, and no glass.
-- **The scale:** it can have a button battery in it. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If somebody has perhaps swallowed one, call the emergency number of your country at once.
+- **The scale:** it can have a button battery in it. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after *each* weighing the scale goes at once where no small child can reach it. If somebody has perhaps swallowed one, call the emergency number of your country at once.
+- **The bottle of water** stands closed beside the dishes, where no child and no animal can reach it, with the same label. At the end, the rest of the water goes into the sink. Nobody drinks it.
 - **Nothing is heated.** No oven, no stove, no hair dryer and no candle. The air does the work.
 - **Throw away:** the ring goes into the sink with water. The dishes do not go back to the food. They go into the bin.
 - **At the end:** wash your hands with soap when the table is clean.
@@ -46,7 +47,7 @@ Read this first. The dangers are a small battery, a wet floor, salts in an eye, 
 3. Weigh 100.0 g of the mineral water into dish R. Dish E stays empty.
 4. Put both dishes at their place, side by side, with the paper over them like a roof.
 5. When you see no more water, weigh both dishes once a day. The filling is finished when two weighings, a day apart, differ by less than 0.02 g.
-6. Weigh another 100.0 g of the same water into the same dish R, over the ring. Do this until three fillings have dried. The bottle stays closed in between, in a cool place, with a label: "Lab. Do not drink".
+6. Weigh another 100.0 g of the same water into the same dish R, over the ring. Do this until three fillings have dried. In between, the closed bottle stands beside the dishes, with its label.
 
 **Out.**
 

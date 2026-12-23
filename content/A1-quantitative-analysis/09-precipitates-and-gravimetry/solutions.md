@@ -126,7 +126,7 @@ The curve of @exr:grv-three-steps with a formula on each flat piece and the wate
 1. Count the grains, and count the ions in one of them. P has twelve with 4 pairs, Q has two with 24 pairs, and R has four with 12 pairs. Each time it is $12 \times 4 = 2 \times 24 = 4 \times 12 = 48$.
 2. P is *strong and cold, poured at once*: many seeds at once, and no ions left for growth. Q is *thin and warm, in slow drops*: few seeds, and they get everything. R is *strong and warm, poured, then a night of rest*: many small grains at first, and the larger ones have eaten the smaller ones. They grew fast at the beginning, and the drops in their holes are still there.
 3. P runs through, because its grains are the smallest. R hides water, in the holes.
-4. *What you see:* two clear liquids meet, and a white milk stands in the glass at once. It does not settle. *What the ions do:* silver and chloride ions meet everywhere at the same time, and at many places small heaps begin. Soon no free ions are left, and each heap stays small. *The equation:* $\ce{Ag+(aq) + Cl-(aq) -> AgCl(s)}$. The equation is the same for P, Q and R, and it says nothing about the size.
+4. *What you see:* two clear liquids meet, and a white cloud fills the glass at once. It does not settle. *What the ions do:* silver and chloride ions meet everywhere at the same time, and at many places small heaps begin. Soon no free ions are left, and each heap stays small. *The equation:* $\ce{Ag+(aq) + Cl-(aq) -> AgCl(s)}$. The equation is the same for P, Q and R, and it says nothing about the size.
 :::
 
 ::: answer exr:grv-good-enough-for-whom
