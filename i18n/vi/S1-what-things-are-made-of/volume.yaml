@@ -1,0 +1,30 @@
+code: S1
+title: Đồ vật làm bằng gì
+description: >-
+  Em hãy nhìn quanh mình: một chiếc thìa, một chiếc tất, một ô cửa sổ, một bức tường. Đã có người chọn vật liệu cho mỗi thứ ấy, và trong quyển sách này em học cách chọn cho khéo. Em sờ, uốn, làm ướt và bóp các đồ vật, em làm áo mưa cho một chú gấu bông, và em biết vì sao không ai uống trà từ chiếc ấm làm bằng sô-cô-la. Sách dành cho trẻ từ sáu đến tám tuổi. Người lớn đọc to cho trẻ nghe, và ở mỗi cặp trang có một lời nhắn giúp người lớn.
+slug: what-things-are-made-of
+level: elementary
+grades: [1, 2]
+budget: 200
+status: draft
+prerequisites: []
+math3: []
+phys3: []
+cas: []
+units: SI
+chapters:
+  - 01-the-chocolate-teapot
+  - 02-what-is-it-made-of
+  - 03-hard-soft-bendy-stretchy
+  - 04-wet-and-dry
+  - 05-see-through-or-not
+  - 06-float-or-sink
+  - 07-sticks-to-a-magnet
+  - 08-squash-bend-twist-stretch
+  - 09-runny-lumpy-powdery
+  - 10-from-the-ground-from-plants-from-animals
+  - 11-used-again
+source: content/S1-what-things-are-made-of/volume.yaml
+source_hash: 1b013047
+translator: agent:vi-2026-12
+reviewed_by: ""
