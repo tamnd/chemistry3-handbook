@@ -10,41 +10,39 @@ title: How many forms has a marked ring?
 
 Write your guess first. Three equal marks: ______ forms. Two of one kind and one of another: ______ forms.
 
-::: lab lab:rng-two-marks (Marks on a ring of paper) {kind=home kit=models materials="paper-clips 10 pieces"}
+::: lab lab:rng-two-marks (Marks on a ring of paper) {kind=home materials=none}
 
-You need about half an hour, a table and a quiet head. Coins, buttons or drawn dots do as well as paper clips.
-
-::: safety {ghs=none}
-
-No chemical is used here, so there is no pictogram. The danger is a small child who puts a clip or a coin into the mouth.
-
-- **Small parts.** A paper clip or a coin can block the breathing of a small child. Nobody under six years is in the room, from the first mark until all marks are counted and put away. Does a small child live with you, or come to visit? Then take no loose things at all, and draw the marks with a pencil.
-- **Count.** Take at most 10 marks. Write down how many you take: ______. Count them again at the end, and look on the floor too.
-- **Not into a mouth.** No clip and no coin goes into a mouth, also not yours.
-- **If something goes wrong:** when a person cannot breathe or has trouble breathing, call the emergency number at once. When somebody has swallowed a clip or a coin, ask a doctor or a poison centre at once, also when the person feels well. Write the emergency number of your country here before you start: ______
-- **At the end:** put the clips back into their box and the box out of the reach of children.
-
-:::
+You need about half an hour, a table and a quiet head.
 
 **On the table.**
 
-- Two sheets of paper, a pencil and a ruler.
-- At most ten marks: six of one kind and four of another, for example six clips and four small pieces of coloured paper.
+- Three sheets of paper, a pencil and a ruler.
+- Ten marks. Tear them from a sheet of paper, each as large as a thumbnail. Make six of them dark with the pencil, and leave four white. You can also draw the marks, and then you need nothing else.
+
+::: safety {ghs=none}
+
+- **Hazards:** no chemical, nothing hot, and nothing sharp. The marks are small pieces of paper, and a small child may put them into the mouth. So a child under six years does not play with them.
+- **Only paper.** No hard small things, such as beads or buttons, take the place of the paper marks, because a child can choke on them.
+- **Eyes and hands:** safety glasses and gloves are not needed.
+- **If somebody cannot breathe:** call the emergency number of your country at once. Write the number here before you start: ______
+- **Throw away:** count the marks at the end, and put them into the waste paper.
+
+:::
 
 **The ring.**
 
 1. Draw a hexagon with sides of about 6 cm. The easy way: draw a triangle with three equal sides of 18 cm, divide each side into three equal parts, and join the marks across the corners.
 2. Write the numbers 1 to 6 at its corners, on the outside. The numbers are only for your notes. In the molecule all corners are alike.
 
-::: figure fig:rng-lab-hexagon {fig=s14-07-lab-hexagon-with-clips width=1}
-(a) A hexagon from a triangle with sides of 18 cm. (b) The ring with two marks. (c) One line of the notebook: a small ring for each new form, and the number of places beside it.
+::: figure fig:rng-lab-hexagon {fig=s14-07-lab-hexagon-with-marks width=1}
+(a) A hexagon from a triangle with sides of 18 cm. (b) The ring with two marks. (c) Three lines of the notebook: a small ring for each new form, and the number of places beside it.
 :::
 
 **Two marks.** Do this first, because you know the answer.
 
 3. Put one mark at place 1. It stays there.
 4. Put the second mark at place 2, then at 3, 4, 5 and 6. Draw each ring small in your notebook.
-5. For each new drawing ask: can I turn or flip an old one so that it becomes this one? If yes, write "same as" and the number of the old one. To flip the ring, hold your drawing against a window and look at it from the back.
+5. For each new drawing ask: can I turn or flip an old one so that it becomes this one? If yes, write "same as" and the number of the old one. To flip the ring, hold your drawing against a closed window and look at it from the back.
 
 **Three equal marks.**
 

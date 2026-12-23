@@ -31,7 +31,7 @@ Three ideas stand in the way.
 
 *The circle is a wire.* Ask how many electrons the circle has, and then ask the same for naphthalene.
 
-@lab:rng-two-marks works well with a class: one half counts on the true ring, and the other half on the ring with fixed double lines. Then they compare three and four with the three bottles. The lab names small clips and coins. Its safety box says who may not be in the room, that all marks are counted before and after, that nothing goes into a mouth, and where the clips go at the end. When you show the lab, do the same. In a class with small brothers and sisters as guests, take drawn marks.
+@lab:rng-two-marks works well with a class: one half counts on the true ring, and the other half on the ring with fixed double lines. Then they compare three and four with the three bottles. The marks are pieces of paper. Do not replace them by coins or other small things when a small child is in the room.
 
 Benzene does not belong in a classroom. A drawing of a closed bottle is enough.
 :::

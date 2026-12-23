@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-The first four problems need one idea of the chapter. Those after them join two. The last three take longer, and each of these has a hint in the solutions. Paper, a pencil and a few coins are all that you need.
+The first four problems need one idea of the chapter. Those after them join two. The last three take longer, and each of these has a hint in the solutions. Paper and a pencil are all that you need.
 
 ## First steps
 

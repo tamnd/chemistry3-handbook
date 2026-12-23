@@ -18,7 +18,7 @@ Now join the atoms. Suppose that the six carbon atoms form a ring. Six lines hol
 
 Why a ring, and not a row? Chemists had a good reason. One H of benzene can be replaced by another atom, for example by Cl. This gives chlorobenzene, $\ce{C6H5Cl}$. Only one such substance is known. So all six places must be alike. In a row they are not: an atom at the end has one neighbour, and an atom in the middle has two. In a ring nobody stands at the end. August Kekulé drew the ring in 1865 [@britannicachemistry1911].
 
-**Benzene causes cancer.** It raises the risk of leukemia, a cancer of the blood, and of other diseases of the blood. It is in crude oil, in the fumes of petrol and in cigarette smoke [@ncibenzene2024]. This is why nobody works with it at school, and why chemists use other liquids when they can. All you need in this chapter is paper, a pencil and some coins.
+**Benzene causes cancer.** It raises the risk of leukemia, a cancer of the blood, and of other diseases of the blood. It is in crude oil, in the fumes of petrol and in cigarette smoke [@ncibenzene2024]. So nobody should smell at petrol. This is why nobody works with it at school, and why chemists use other liquids when they can. All you need in this chapter is paper and a pencil.
 
 ## Count the forms {#sec:rng-count-the-forms}
 
@@ -35,7 +35,7 @@ How many forms has a ring of six with two equal marks?
 
 *Compare.* Flip the ring over, so that the top stays at the top. Then place 2 and place 6 change with each other, and so do 3 and 5. Place 4 stays.
 
-*Count.* So 2 and 6 give one form, 3 and 5 give a second one, and 4 gives a third one. There are **three forms**: neighbours, one place between, and across.
+*Count.* 2 and 6 give one form, 3 and 5 give a second one, and 4 gives a third one. So there are three forms: neighbours, one place between, and across.
 :::
 
 ::: figure fig:rng-count-the-forms {fig=s14-07-count-the-forms width=1}
@@ -50,7 +50,7 @@ The paper says three. What do the bottles say? Chemists know exactly three subst
 | one place between | 1 and 3 | *meta*-dichlorobenzene | −25 | 173 |
 | across | 1 and 4 | *para*-dichlorobenzene | 53 | 174 |
 
-The numbers are from [@nistdichlorobenzene2026]. In a warm room two of them are liquids, and the third one is a solid. You will meet the three small words often: *[ortho]{.idx}*, *[meta]{.idx}* and *[para]{.idx}* say where the second mark stands.
+The numbers are from [@nistdichlorobenzene2026]. In a warm room two of them are liquids, and the third one is a solid. It is in some mothballs, and it may cause cancer [@wikipediadcb2026]. One mothball can do serious harm to a small child who eats it, so mothballs stay where no child can reach them [@npicmothballs]. You will meet the three small words often: *[ortho]{.idx}*, *[meta]{.idx}* and *[para]{.idx}* say where the second mark stands.
 
 But the melting points do not say which bottle has which form. Somebody had to find that out. Wilhelm Körner did it in 1874, again with a count [@britannicachemistry1911]. @exr:rng-koerner lets you do it too.
 

@@ -22,7 +22,7 @@ If you wrote B in the opening, you were right. If you wrote A, you read the draw
 Five bonds between two carbon atoms on one ruler. Graphite and benzene stand between the single and the double bond. The lengths are from [@nistgeometry2022], and the one of graphite from [@trucano1975].
 :::
 
-Is this perhaps true for each ring with such a drawing? No. There is a ring of eight carbon atoms, $\ce{C8H8}$, with four single and four double bonds, one after the other. The ruler finds two lengths there: 147 pm and 134 pm, four times each. This ring is not flat, and its double bonds stay in their places [@nistgeometry2022]. For $\ce{C8H8}$ the drawing says the truth. So benzene is special, and a drawing alone cannot tell you so. You must measure.
+Is this perhaps true for each ring with such a drawing? No. There is a ring of eight carbon atoms, $\ce{C8H8}$, with four single and four double bonds, one after the other. The ruler finds two lengths there: 147 pm and 134 pm, four times each. This ring is not flat, and its double bonds stay in their places [@nistgeometry2022]. For $\ce{C8H8}$ the drawing says the truth. So benzene is special, and the drawing by itself cannot tell you so. You must measure.
 
 ## One molecule, two drawings {#sec:rng-one-molecule-two-drawings}
 
@@ -67,7 +67,7 @@ Above, the film with jumps. It is wrong. Below, the film of the real ring: all p
 
 Test the sentence with ozone, which you will meet again in a moment. A bond that is 145 pm long for half of the time, and 121 pm for the other half, has a mean of 133 pm. Measured are 127.8 pm. The real bond is 5 pm shorter than this mean. A mixture of the two drawings does not explain that.
 
-A mule helps some people. Its mother is a horse and its father is a donkey. But a mule is not a horse in the morning and a donkey in the afternoon. It is a mule all day.
+A mule helps some people. Its mother is a horse and its father is a donkey. But a mule is not a horse in the morning and a donkey in the afternoon. It is a mule all day. @sec:rng-one-length-six-times has the ruler for benzene.
 :::
 
 ::: figure fig:rng-jumping {fig=s14-07-misconception-jumping width=1}
@@ -132,7 +132,7 @@ You will not have benzene at home, and that is good. But the ring is everywhere,
 Three molecules with the same ring. In each of them there are eight carbon atoms, but in polystyrene eight is the count for one piece of a long chain. Can you find the ring at a glance?
 :::
 
-Now let the rings share their sides. Two rings make naphthalene. Many rings make a sheet, and a pile of such sheets is graphite, the grey stuff in your pencil. In a sheet each carbon atom has three neighbours, and its fourth electron belongs to the whole sheet. Chapter 11 asks what follows from this.
+Now let the rings share their sides. Two rings make naphthalene. Many rings make a sheet, and a pile of such sheets is graphite, the grey solid in your pencil. In a sheet each carbon atom has three neighbours, and its fourth electron belongs to the whole sheet. Chapter 11 asks what follows from this.
 
 ::: figure fig:rng-to-graphite {fig=s14-07-ring-to-graphite width=1}
 One ring, two rings, seven rings, and a piece of the net in graphite. The free lines at its edge go on.

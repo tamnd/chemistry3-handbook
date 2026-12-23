@@ -39,7 +39,7 @@ Kathleen Lonsdale worked in Leeds, in the north of England, from 1927 on. A chem
 Hexamethylbenzene, a ring with six arms. All arms are alike, so the molecule is almost round. Such plates lie well on each other. The H atoms are left out on the right.
 :::
 
-This was the lucky crystal. Its box holds just one molecule [@bhagavantam1929]. It is solid at room temperature and melts only at 166 °C, so it can stay in the X-ray beam for hours.
+This was the lucky crystal. Its box holds only one molecule [@bhagavantam1929]. It is solid at room temperature and melts only at 166 °C, so it can stay in the X-ray beam for hours.
 
 ## Flat or bent? {#sec:rng-flat-or-bent}
 
@@ -60,7 +60,7 @@ Both rings from the side. The six carbon atoms of benzene lie on one line. Those
 ## A life in six dates {#sec:rng-a-life-in-six-dates}
 
 ::: figure fig:rng-kathleen-lonsdale {fig=s14-07-kathleen-lonsdale width=1}
-Kathleen Lonsdale, with models of crystals. The photograph is by F. C. Livingstone, from the Smithsonian Institution.
+Kathleen Lonsdale in 1968. The photograph is by F. C. Livingstone, from the archives of the Smithsonian Institution.
 :::
 
 Kathleen Yardley was born in 1903 in Newbridge, Ireland, the youngest of ten children [@hodgkin1975]. She married in 1927 and moved to Leeds with her husband. When her first child came in 1929 she did her calculations at home [@leaney2018]. There was no computer for this work: it was done with paper, pencil and tables.
@@ -75,7 +75,7 @@ Six dates from the life of Kathleen Lonsdale. The dates are from [@hodgkin1975],
 
 One crystal threw out two drawings at once. The prism of Ladenburg is not flat, and the chair is not flat either. And six equal sides do not fit a ring with three long and three short bonds.
 
-But X-rays need hours to make a picture, and a molecule can do a lot in an hour. So the crystal alone did not answer Kekulé. If the double bonds went to and fro very fast, the picture would show the mean. And it did not say what the electrons do. The picture tells you where the atoms are. What holds them there is the next question.
+But X-rays need hours to make a picture, and a molecule can do many things in an hour. So the crystal did not answer Kekulé. If the double bonds went to and fro many times in a second, the picture would show the mean. And it did not say what the electrons do. The picture tells you where the atoms are. What holds them there is the next question.
 
 ::: check chk:rng-what-it-settles
 @fig:rng-check-what-it-settles has six sentences. Which of them did the crystal of 1928 settle? Which did it leave open?
