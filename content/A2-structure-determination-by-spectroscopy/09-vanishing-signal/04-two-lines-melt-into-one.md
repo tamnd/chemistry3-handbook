@@ -37,7 +37,7 @@ Two signals show **coalescence** when their places are exchanged just so fast th
 In this book we also say that the two lines *melt*. On the web page you can turn the rate yourself.
 
 ::: figure fig:exh-slider {fig=a2-09-rate-slider interactive=exh-rate-slider width=1}
-You choose the rate and the distance of the lines. The picture shows the signal, and the numbers say how often the proton jumps and where the melting point of this pair is. First guess: at which rate do lines melt that stand 120 Hz apart?
+You choose the rate and the distance of the lines. The picture shows the signal, and the numbers say how often the proton jumps, how long it stays, and what you get when you divide the rate by the distance. First guess: at which rate do lines melt that stand 120 Hz apart? Then find the melting point of other pairs, and compare the last number.
 :::
 
 For two places with equal shares there is a rule for the rate at the melting point.

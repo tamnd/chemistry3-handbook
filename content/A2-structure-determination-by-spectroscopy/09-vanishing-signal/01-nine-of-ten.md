@@ -14,7 +14,7 @@ There are three signals. The one at 2.85 is a $\ce{CH2}$ beside the ring. The on
 
 Now add up. Two and two, and the ring should have five. That makes nine, and the formula has ten. Look at the sheet again, from the left edge to the right one. There is no fourth signal. One hydrogen of ten does not answer.
 
-You will also have seen that the ring shows an area of 3.2, and not of 5. This is another matter. Chapter 7 called it "Give them time to rest": ring hydrogens often need a longer pause than the others, and then they answer too softly. So do not count with the area alone. Count the *pieces* that the signals give, $\ce{C6H5}$ and $\ce{CH2}$ and $\ce{CH2}$, and compare them with the formula.
+You will also have seen that the ring shows an area of 3.2, and not of 5. This is another matter. Chapter 7 called it "Give them time to rest": ring hydrogens often need a longer pause than the others, and then they answer too softly. So do not count with the area only. Count the *pieces* that the signals give, $\ce{C6H5}$ and $\ce{CH2}$ and $\ce{CH2}$, and compare them with the formula.
 
 ::: example ex:exh-nine (Which atoms are left over?)
 The signals give the pieces $\ce{C6H5}$, $\ce{CH2}$ and $\ce{CH2}$. Which atoms of $\ce{C8H10O}$ are left?

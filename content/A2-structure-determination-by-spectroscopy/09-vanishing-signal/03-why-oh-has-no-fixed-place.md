@@ -43,7 +43,7 @@ Now you can foretell the direction of each move.
 - *A warmer tube*: the bonds open more often, and the signal goes right.
 - *Water in the tube*: water has OH, too. If the swap between both is fast, they have one signal together, at the mean of all.
 
-The last point has a witness. In record 540, a small alcohol in $\ce{CDCl3}$, the hill of the OH has an area of 1.6 instead of 1. Where do the other 0.6 hydrogens come from? The tube is not wrong, and the formula is not wrong either. A little water was in the solvent, and it hides in the same hill. We cannot prove this from the record alone. But it is the simplest reading, and no drop has been dropped to test it.
+The last point has a witness. In record 540, a small alcohol in $\ce{CDCl3}$, the hill of the OH has an area of 1.6 instead of 1. Where do the other 0.6 hydrogens come from? The tube is not wrong, and the formula is not wrong either. A little water was in the solvent, and it hides in the same hill. We cannot prove this from the record. But it is the simplest reading, and no drop has been dropped to test it.
 
 ## A hill or a comb {#sec:exh-hill-or-comb}
 

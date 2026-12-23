@@ -44,8 +44,8 @@ How many of 20 molecules have the count 0 to 8, on average. Slow: two heaps at t
 | Count of R | 0, 1, 2 | 3, 4, 5 | 6, 7, 8 |
 | --- | --- | --- | --- |
 | slow, a change in 1 of 16 | 8.4 | 3.2 | 8.4 |
-| middle, a change in 1 of 4 | 5.5 | 8.9 | 5.5 |
-| fast, a change in 1 of 2 | 2.9 | 14.3 | 2.9 |
+| middle, a change in 1 of 4 | 5.6 | 8.9 | 5.6 |
+| fast, a change in 1 of 2 | 2.9 | 14.2 | 2.9 |
 
 Table: What 20 molecules give on average. {#tbl:exh-heaps}
 
