@@ -65,7 +65,7 @@ Một kim loại có cái hộp với một nguyên tử ở mỗi đỉnh và k
 
 Cái hộp ấy có đúng không? Một hình vẽ khớp với các góc là tốt. Một phép thử thứ hai không dính gì đến tia X thì tốt hơn. Bragg lấy một cái cân.
 
-Cạnh hộp dài bằng hai lớp, vậy là 564 pm. Trong hộp có bốn cặp. Khối lượng của một cặp thì đã biết từ bảng các nguyên tố. Vậy bạn tính được một centimét khối phải nặng bao nhiêu.
+Cạnh hộp dài bằng hai lớp, vậy là 564 pm. Trong hộp có bốn cặp. Khối lượng của một cặp thì đã biết từ bảng các nguyên tố. Vậy bạn tính được một xentimét khối phải nặng bao nhiêu.
 
 ::: example ex:brg-density (Từ cái hộp đến cái cân)
 Cạnh ô mạng cơ sở của $\ce{NaCl}$ là 564 pm, tức là $5{,}64 \times 10^{-8}$ cm. Trong đó có bốn cặp, mỗi cặp $22{,}99 + 35{,}45 = 58{,}44$ u. Một u là $1{,}6605 \times 10^{-24}$ g. Khối lượng riêng của muối là bao nhiêu?

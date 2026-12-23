@@ -83,7 +83,7 @@ Một hạt muối là một khối lập phương có cạnh 1 mm. Hãy ước 
 :::
 
 ::: exercise exr:brg-electron-waves {level=3 kind=context}
-Electron cũng truyền đi như sóng. Trong một kính hiển vi điện tử 300 000 volt, bước sóng của chúng là 0,0020 nm. Electron có điện tích, còn tia X thì không. Hãy dùng hai điều này. Electron có cho các đốm ở sau một tinh thể không? Các góc sẽ lớn hơn hay nhỏ hơn so với tia X có bước sóng 0,11 nm? Nam châm bẻ cong được một chùm electron. Từ đó người ta làm được thứ gì mà với tia X và thấu kính thuỷ tinh thì không ai làm được? Và vì sao một tinh thể dành cho electron phải mỏng hơn một hạt muối nhiều đến thế?
+Electron cũng truyền đi như sóng. Trong một kính hiển vi điện tử 300 000 vôn, bước sóng của chúng là 0,0020 nm. Electron có điện tích, còn tia X thì không. Hãy dùng hai điều này. Electron có cho các đốm ở sau một tinh thể không? Các góc sẽ lớn hơn hay nhỏ hơn so với tia X có bước sóng 0,11 nm? Nam châm bẻ cong được một chùm electron. Từ đó người ta làm được thứ gì mà với tia X và thấu kính thuỷ tinh thì không ai làm được? Và vì sao một tinh thể dành cho electron phải mỏng hơn một hạt muối nhiều đến thế?
 :::
 
 ::: exercise exr:brg-why-so-sharp {level=3 kind=derivation}

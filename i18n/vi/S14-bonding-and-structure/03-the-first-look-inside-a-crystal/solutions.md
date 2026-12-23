@@ -67,7 +67,7 @@ Siêu âm: hạt gạo. Ánh sáng: hạt gạo, sợi tóc và tế bào máu. 
 ::: solution exr:brg-three-waves
 Một hạt gạo dài khoảng 6 mm, tức là 20 sóng siêu âm. Sợi tóc 0,1 mm thì ngắn hơn một sóng như thế. Đối với ánh sáng xanh lục, sợi tóc dày 200 sóng và tế bào máu rộng 14 sóng. Nguyên tử rộng 0,25 nm thì chỉ lớn hơn sóng dài 0,1 nm. Muốn thấy nó, ta cần một tinh thể và một hình gồm các đốm, vì trong bệnh viện không có thấu kính nào cho tia X.
 
-Một em bé dài nhiều centimét, nên sóng dài 0,3 mm là đủ ngắn. Hơn nữa, siêu âm không tạo ra ion trong cơ thể như tia X. Sóng ngắn nhất không phải lúc nào cũng tốt nhất. Ta chọn sóng đủ ngắn mà ít gây hại nhất.
+Một em bé dài nhiều xentimét, nên sóng dài 0,3 mm là đủ ngắn. Hơn nữa, siêu âm không tạo ra ion trong cơ thể như tia X. Sóng ngắn nhất không phải lúc nào cũng tốt nhất. Ta chọn sóng đủ ngắn mà ít gây hại nhất.
 :::
 
 ::: answer exr:brg-two-boxes

@@ -37,7 +37,7 @@ Hãy đọc hết khung này trước bước đầu tiên. Ở đây không dù
 **Trên bàn.**
 
 - Một miếng phim nhiễu xạ. Số vạch có ghi trên bao bì. Hãy nhờ ai đó dán băng dính che con số trước khi bạn nhìn thấy.
-- Một đèn LED đỏ, một điện trở 100 ohm, một đế pin với hai viên pin 1,5 V, và dây có kẹp.
+- Một đèn LED đỏ, một điện trở 100 ôm, một đế pin với hai viên pin 1,5 V, và dây có kẹp.
 - Một đĩa CD cũ, còn nguyên. Đĩa DVD cũng được, và nó cho một con số khác.
 - Một thước dây hoặc một cái thước dài, băng dính, giấy trắng, bút chì và vài quyển sách.
 
