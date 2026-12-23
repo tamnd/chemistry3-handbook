@@ -1,0 +1,11 @@
+key: illinoisphosphorus2026
+type: web
+title: Soil Phosphorus
+publisher: University of Illinois Extension
+year: 2026
+url: https://extension.illinois.edu/crops/soil-phosphorus
+accessed: 2026-12-23
+open: true
+note: The phosphorus that a harvest of maize and of other crops takes from a field, given as P2O5.
+uses:
+  I1/09: "What a harvest of maize takes from a field, in the data lab."

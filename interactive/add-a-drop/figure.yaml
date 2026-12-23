@@ -1,0 +1,35 @@
+# S2, chapter 9. Drops of cold water fall into a circle on baking paper, and the hill grows until it runs over the line. The
+# still picture is figs/S2/s2-09-add-a-drop.py. The sizes come from a calculation for drops of 0.05 mL, and nobody measured them.
+inputs:
+  - key: drops
+    label: {en: "Drops in the circle", vi: "Số giọt nước trong vòng tròn"}
+    min: 1
+    max: 12
+    step: 1
+    start: 1
+readout:
+  - key: count
+    label: {en: "Drops", vi: "Số giọt"}
+    digits: 0
+say:
+  small:
+    en: "The hill is small and round. There is much room up to the line."
+    vi: "Gò nước còn nhỏ và tròn. Từ đó đến vạch còn nhiều chỗ."
+  wider:
+    en: "The hill gets wider with each drop. Water holds on to water."
+    vi: "Mỗi giọt làm gò nước rộng thêm. Nước giữ lấy nước."
+  near:
+    en: "The edge is near the line. Do one more drop and one more fit in?"
+    vi: "Mép nước đã gần vạch. Thêm một giọt, rồi một giọt nữa, có còn vừa không?"
+  over:
+    en: "Now the water runs over the line. In our story ten drops fitted in."
+    vi: "Bây giờ nước tràn qua vạch. Trong câu chuyện này, vòng tròn chứa được mười giọt."
+checks:
+  - in: {drops: 1}
+    out: {count: 1, say: small}
+  - in: {drops: 5}
+    out: {count: 5, say: wider}
+  - in: {drops: 10}
+    out: {count: 10, say: near}
+  - in: {drops: 11}
+    out: {count: 11, say: over}
