@@ -23,7 +23,7 @@ chbFigure("count-the-box", (function () {
           q[k] = 1;
           a = S.place(p, o);
           b = S.place(q, o);
-          parts.push({ z: -99, svg: '<line x1="' + t.f1(a.x) + '" y1="' + t.f1(a.y) + '" x2="' + t.f1(b.x) + '" y2="' + t.f1(b.y) + '" stroke="currentColor" stroke-width="1"/>' });
+          parts.push({ z: -99, svg: '<line x1="' + t.f2(a.x) + '" y1="' + t.f2(a.y) + '" x2="' + t.f2(b.x) + '" y2="' + t.f2(b.y) + '" stroke="currentColor" stroke-width="1"/>' });
         });
       });
       PLACES.forEach(function (p) {

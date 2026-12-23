@@ -16,7 +16,7 @@ chbFigure("layers-in-step", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       // the beam stays level; the crystal turns by the angle, and the reflected ray by twice the angle
-      var X = 104, Y = 150, a = v.angle * RAD, show = Math.min(v.layers, 6), i, k;
+      var X = 104, Y = 118, a = v.angle * RAD, show = Math.min(v.layers, 5), i, k;
       out.push('<g transform="rotate(' + t.f2(-v.angle) + " " + X + " " + Y + ')">');
       for (k = 0; k < show; k++) {
         for (i = -3; i <= 3; i++) {
@@ -32,13 +32,13 @@ chbFigure("layers-in-step", (function () {
       var x0 = 252, x1 = 412, long = 40, rows = Math.min(v.layers, 6), dy = 34;
       for (k = 0; k < rows; k++) {
         var y = 34 + dy * k, d = "";
-        for (i = 0; i <= 80; i++) d += (i ? "L" : "M") + t.f1(x0 + (x1 - x0) * i / 80) + " " + t.f1(y - 12 * Math.sin(2 * Math.PI * ((x1 - x0) * i / 80 / long - k * m.late)));
+        for (i = 0; i <= 80; i++) d += (i ? "L" : "M") + t.f2(x0 + (x1 - x0) * i / 80) + " " + t.f2(y - 12 * Math.sin(2 * Math.PI * ((x1 - x0) * i / 80 / long - k * m.late)));
         out.push('<path d="' + d + '" fill="none" stroke-width="2" ' + lift(RAY) + "/>");
         out.push(text(x0 - 6, y + 5, (vi ? "lớp " : "layer ") + (k + 1), "end"));
       }
       for (i = 0; i < 4; i++) out.push('<line class="grid" x1="' + (x0 + 10 + 40 * i) + '" x2="' + (x0 + 10 + 40 * i) + '" y1="16" y2="' + (34 + dy * (rows - 1) + 16) + '" stroke-dasharray="3 3"/>');
       out.push('<rect x="100" y="262" width="312" height="20" fill="none" stroke="currentColor"/>');
-      out.push('<rect x="100" y="262" width="' + t.f1(3.12 * m.counter) + '" height="20" fill="' + MARK + '"/>');
+      out.push('<rect x="100" y="262" width="' + t.f2(3.12 * m.counter) + '" height="20" fill="' + MARK + '"/>');
       out.push(text(92, 277, vi ? "máy đếm" : "counter", "end"));
       return out.join("");
     },

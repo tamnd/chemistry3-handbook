@@ -4,11 +4,11 @@ title: A mirror of layers
 
 Laue could compute where spots may be. But his rule allowed many more spots than the plate showed. Why were some of them missing? This was the question that Bragg took to the river [@bragg1922]. His answer was a picture: a crystal is a stack of mirrors.
 
+The son had the idea, and the father built the instrument (@fig:brg-father-and-son). From the end of 1912 they worked on crystals together.
+
 ::: figure fig:brg-father-and-son {fig=s14-03-father-and-son width=0.75}
 William Henry Bragg, the father, and William Lawrence Bragg, the son, in 1915. In that year they got the Nobel Prize together. The son was 25. Portraits: Nobel Foundation, *Les Prix Nobel*, 1915, public domain.
 :::
-
-The son had the idea, and the father built the instrument (@fig:brg-father-and-son). From the end of 1912 they worked on crystals together.
 
 ## Layers that reflect {#sec:brg-layers-that-reflect}
 
@@ -33,7 +33,7 @@ Three angles for the same crystal and the same rays. At which of them does the c
 :::
 
 ::: misconception mis:brg-photo-of-atoms (An X-ray picture of a crystal is a photo of the atoms)
-The spots are not atoms. A spot is a *direction* in which the waves are in step. A counter that turns gives a list of angles, and nothing in the list looks like an atom. The atoms are found by thinking: which pattern of layers gives these angles and no others? We found no study on how learners read such pictures. A picture of a hand and a picture of a crystal have the same name, though, and @fig:brg-photo-or-list shows how different they are.
+The spots are not atoms. A spot is a *direction* in which the waves are in step. A counter that turns gives a list of angles, and nothing in the list looks like an atom. The atoms are found by thinking, as in @sec:brg-from-an-angle-to-a-distance: which pattern of layers gives these angles and no others? We found no study on how learners read such pictures. A picture of a hand and a picture of a crystal have the same name, though, and @fig:brg-photo-or-list shows how different they are.
 :::
 
 ::: figure fig:brg-photo-or-list {fig=s14-03-misconception-photo-of-atoms width=1}
@@ -76,15 +76,19 @@ Three angles, three sines. Compare the second and the third sine with the first.
 
 The angles do not grow in equal steps, but the sines do: 0.194, 0.391, 0.585. They stand as 1 to 2 to 3. That was the sign for Bragg that he had the right picture. It has a simple reason. In @fig:brg-the-longer-way, each marked piece is the side opposite the angle $\theta$ in a right triangle. (This Greek letter has the name theta.) The long side of that triangle is the distance $d$ of the layers. So each piece is $d \sin\theta$ long, and there are two of them.
 
-::: law law:brg-bragg (The rule of Bragg) {lean="none: an empirical law"}
+::: law law:brg-bragg (The rule of Bragg) {evidence=xp:brg-one-distance lean="none: an empirical law"}
 A stack of layers at the distance $d$ reflects waves of the wavelength $\lambda$ only at the angles $\theta$ for which
 $$ n\lambda = 2d\sin\theta, \qquad n = 1, 2, 3, \dots $$ {#eq:brg-bragg}
 The angle is measured from the layer. The number $n$ tells by how many whole waves each layer is late.
 :::
 
-How do we know that it holds? Take real measurements. In 1953 a laboratory measured salt with rays from copper, and it used the rule with $n = 1$ for each peak. The first three peaks of the cube face gave 282.1 pm, 141.0 pm and 94.0 pm [@swanson1953]. Now multiply by 1, by 2 and by 3. You get 282.1, 282.0 and 282.0. Three peaks at three angles give one and the same distance. For $\ce{KCl}$ they give 314.6, 314.6 and 314.7 [@swanson1953a].
+How do we know that it holds? Take real measurements.
 
-The rule has a limit. When a crystal has only a few layers, its peaks get broad, because no layer deep below is there to put the others out.
+::: experiment xp:brg-one-distance (Three angles, one distance)
+In 1953 a laboratory measured salt with rays from copper, and it used the rule with $n = 1$ for each peak. The first three peaks of the cube face gave 282.1 pm, 141.0 pm and 94.0 pm [@swanson1953]. Now multiply by 1, by 2 and by 3. You get 282.1, 282.0 and 282.0. Three peaks at three angles give one and the same distance. For $\ce{KCl}$ they give 314.6, 314.6 and 314.7 [@swanson1953a].
+:::
+
+The rule has a limit. When a crystal has only a few layers, its peaks get broad, because no layer far below is there to put the others out.
 
 ::: example ex:brg-first-angle (The angles of rock salt)
 Rays with $\lambda = \qty{110}{pm}$ fall on a cube face of rock salt. The layers are $d = \qty{282}{pm}$ apart. At which angles does the salt reflect?

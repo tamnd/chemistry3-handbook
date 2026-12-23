@@ -43,10 +43,10 @@ say:
 # pictures. 630/1000 = 0.63: 39.05 degrees and 1 picture. 450/2000 = 0.225: 13.00 degrees and 4 pictures.
 checks:
   - in: {step: 4000, wave: 630}
-    out: {angle: 9.06, count: 6, lines: 250, say: many}
+    out: {angle: 9.06181695393534, count: 6, lines: 250, say: many}
   - in: {step: 2000, wave: 630}
-    out: {angle: 18.36, count: 3, lines: 500, say: few}
+    out: {angle: 18.36081379392586, count: 3, lines: 500, say: few}
   - in: {step: 1000, wave: 630}
-    out: {angle: 39.05, count: 1, lines: 1000, say: one}
+    out: {angle: 39.050122536153495, count: 1, lines: 1000, say: one}
   - in: {step: 2000, wave: 450}
-    out: {angle: 13.00, count: 4, lines: 500, say: few}
+    out: {angle: 13.002878162913944, count: 4, lines: 500, say: few}

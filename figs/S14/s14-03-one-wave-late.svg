@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s14-03-one-wave-late from figs/S14/s14-03-one-wave-late.py, function one_wave_late; fig:brg-one-wave-late -->
-<metadata id="m3-figure">{"name": "s14-03-one-wave-late", "source": "figs/S14/s14-03-one-wave-late.py", "function": "one_wave_late", "labels": ["fig:brg-one-wave-late"], "sha256": "fd3d9941a1878c8d3fdd601fdbfb174a5cfa4a44c96289753437b341903f0487", "kind": "graph", "alt": "A film from the side with two gaps. Light comes from the left. From each gap a ray goes to the upper right in the same direction. A line from the upper gap meets the lower ray at a right angle. It cuts a piece from the lower ray, marked one wavelength. The distance of the gaps is marked step. The same angle stands at the ray and in the small triangle."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-one-wave-late", "source": "figs/S14/s14-03-one-wave-late.py", "function": "one_wave_late", "labels": ["fig:brg-one-wave-late"], "sha256": "7f5a28dae742274ede987efa9ea23585d781e154f8648d1bf1787d272f1a6073", "kind": "graph", "alt": "A film from the side with two gaps. Light comes from the left. From each gap a ray goes to the upper right in the same direction. A line from the upper gap meets the lower ray at a right angle. It cuts a piece from the lower ray, marked one wavelength. The distance of the gaps is marked step. The same angle stands at the ray and in the small triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

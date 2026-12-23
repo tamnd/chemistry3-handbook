@@ -24,7 +24,7 @@ The balance gave these densities [@pubchemkcl2026; @pubchemsalt2026; @pubchemmgo
 | B | 15.9°, 33.1°, 55.0° | 2.17 g/cm³ |
 | C | 21.4°, 47.0° | 3.58 g/cm³ |
 
-**Guess first.** Which crystal has the layers that are closest together? You can say it from the curves alone.
+**Guess first.** Which crystal has the layers that are closest together? The curves are enough to say it.
 
 1. **The distance.** Use the rule of Bragg for each peak, with $n = 1$ for the first, $n = 2$ for the second and $n = 3$ for the third. Do the peaks of one crystal agree? Take the mean.
 2. **The edge.** In this structure the edge of the box is two layers long.
@@ -47,9 +47,13 @@ The balance gave these densities [@pubchemkcl2026; @pubchemsalt2026; @pubchemmgo
 
 ## Questions about your table
 
+::: check chk:brg-the-three-names
+Answer these three questions, and then compare your table with ours.
+
 1. Crystal C has no third peak. Nobody made a mistake. Put $n = 3$ into the rule, and see what the sine would have to be.
 2. For C, two names on the list are only 4 in 100 apart. Is your result good enough to choose between them? Which of your numbers would you like to measure better: the angle or the density?
-3. Somebody says: "I know the structure, so I need no balance. The edge alone tells me the name." When is that right, and what do you need for it?
+3. Somebody says: "I know the structure, so I need no balance. The edge is enough and tells me the name." When is that right, and what do you need for it?
+:::
 
 ## What you did
 

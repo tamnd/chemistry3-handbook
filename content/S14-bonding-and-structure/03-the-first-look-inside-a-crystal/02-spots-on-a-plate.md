@@ -12,7 +12,7 @@ Look at @fig:brg-set-up-of-1912. A tube gives X-rays. A small hole in lead lets 
 The experiment of Friedrich and Knipping in our drawing. Most of the beam goes straight on. What else arrives at the plate?
 :::
 
-The first crystal was copper sulfate, because large blue pieces of it are easy to get. They did not turn it in any special way. The plate showed the thick spot of the straight beam, and round it a number of other spots [@laue1920]. Then they took a crystal with a more regular form, zinc sulfide, and set it straight. @fig:brg-laue-spots shows the kind of pattern that such a crystal gives.
+The first crystal was copper sulfate, because large blue pieces of it are easy to get. They did not turn it in any special way. The plate showed the thick spot of the straight beam, and round it some other spots [@laue1920]. Then they took a crystal with a more regular form, zinc sulfide, and set it straight. @fig:brg-laue-spots shows the kind of pattern that such a crystal gives.
 
 ::: figure fig:brg-laue-spots {fig=s14-03-laue-spots width=0.7}
 The spots of a cubic crystal with the beam along an edge of the cube. We computed the places with the rule of @sec:a-mirror-of-layers. It is a drawing and not the photograph of 1912. Turn the page by a quarter: what changes?

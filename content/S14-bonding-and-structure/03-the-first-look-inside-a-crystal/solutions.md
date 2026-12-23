@@ -32,11 +32,11 @@ One. There are eight corners, and one eighth of an atom at each: $8 \times 1/8 =
 In $\ce{NaF}$. Both $\ce{Na+}$ and $\ce{F-}$ have 10 electrons, so the two kinds of layers put each other out. In $\ce{KF}$ it is 18 against 10, and a good part is left. The measurement agrees: with the strongest peak set to 100, this peak has 1 for $\ce{NaF}$ and 29 for $\ce{KF}$ [@swanson1953a].
 :::
 
-## Your two labs
+::: answer chk:brg-the-disc
+It is smaller. A CD has its tracks 1.6 μm apart, which is 1600 nm [@wikipediacompactdisc2026]. Then red light of 630 nm leaves at 23.2°. With the disc 50 cm away, your eye has to be 21 cm to the side of the lamp, and the long side is 54 cm. The film with 500 lines in each millimetre should give a short side of 33 cm and a long side of 105 cm. A result between 1500 and 1700 nm for the disc is good.
+:::
 
-**The disc of @lab:brg-light-through-a-film.** A CD has its tracks 1.6 μm apart, which is 1600 nm [@wikipediacompactdisc2026]. Then red light of 630 nm leaves at 23.2°. With the disc 50 cm away, your eye has to be 21 cm to the side of the lamp, and the long side is 54 cm. The film with 500 lines in each millimetre should give a short side of 33 cm and a long side of 105 cm. A result between 1500 and 1700 nm for the disc is good.
-
-**The table of @lab:brg-three-crystals.**
+::: answer chk:brg-the-three-names
 
 | | A | B | C |
 | ------------------------ | ------------ | ------------ | ------------ |
@@ -52,6 +52,7 @@ In $\ce{NaF}$. Both $\ce{Na+}$ and $\ce{F-}$ have 10 electrons, so the two kinds
 1. The sine would be $3 \times 154.06 / (2 \times 210.7) = 1.10$. No angle has a sine above 1, so there is no third peak.
 2. Yes. The result 40.4 u is 0.1 u from $\ce{MgO}$ and 1.6 u from $\ce{NaF}$. The edge goes into the third power, so 1 in 100 in the distance gives 3 in 100 in the mass. The angle needs the most care.
 3. It is right when you have a table with the edges of all crystals that it could be. Bragg had no such table. He made its first lines.
+:::
 
 ## Problems
 
@@ -70,7 +71,7 @@ A is MX, with one M and one X in the box. B has four atoms in the box.
 :::
 
 ::: solution exr:brg-two-boxes
-In A there are eight X on corners, and $8 \times 1/8 = 1$. One M stands in the centre and belongs to the box alone. So the ratio is one to one, and the formula is MX. Caesium chloride has this structure.
+In A there are eight X on corners, and $8 \times 1/8 = 1$. One M stands in the centre and belongs to this box only. So the ratio is one to one, and the formula is MX. Caesium chloride has this structure.
 
 In B there are eight atoms on corners and six in the faces: $8 \times 1/8 + 6 \times 1/2 = 4$.
 
@@ -116,7 +117,7 @@ The edge is 464 pm. The crystal is $\ce{NaF}$.
 ::: solution exr:brg-copper-rays
 The sine of 19.4° is 0.332. So $d = 154.06/(2 \times 0.332) = 232$ pm, and the edge is 464 pm.
 
-The volume of the box is $(4.64 \times 10^{-8})^3 = 9.99 \times 10^{-23}$ cm³. With 2.8 g/cm³ its mass is $2.80 \times 10^{-22}$ g. A quarter of it is $6.99 \times 10^{-23}$ g, or 42 u. That is $\ce{NaF}$. The first number alone rules out A, B and C of the lab, and only the balance gives the name.
+The volume of the box is $(4.64 \times 10^{-8})^3 = 9.99 \times 10^{-23}$ cm³. With 2.8 g/cm³ its mass is $2.80 \times 10^{-22}$ g. A quarter of it is $6.99 \times 10^{-23}$ g, or 42 u. That is $\ce{NaF}$. The first number by itself rules out A, B and C of the lab, and only the balance gives the name.
 :::
 
 ::: answer exr:brg-density-of-kcl

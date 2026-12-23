@@ -30,8 +30,7 @@ chbFigure("finer-steps-wider-spots", (function () {
       for (var u = 0; u <= 60; u += gap) {
         [1, -1].forEach(function (s) { out.push('<line x1="' + t.f2(X + s * u) + '" x2="' + t.f2(X + s * u) + '" y1="' + (Y - 5) + '" y2="' + (Y + 5) + '" stroke="#fff" stroke-width="1.2"/>'); });
       }
-      var q = m.angle / 2 * RAD;
-      out.push('<text x="' + t.f2(X + 96 * Math.sin(m.angle * RAD) + 12) + '" y="' + t.f2(Y - 96 * Math.cos(q) + 20) + '" fill="#fff" font-size="15">' + t.f1(m.angle) + "°</text>");
+      out.push('<text x="' + t.f2(X + 188 * Math.sin(m.angle * RAD)) + '" y="' + t.f2(Y - 188 * Math.cos(m.angle * RAD)) + '" fill="#fff" font-size="15">' + m.angle.toFixed(1).replace(".", t.lang === "vi" ? "," : ".") + "°</text>");
       return out.join("");
     },
   };

@@ -94,7 +94,11 @@ A disc has fine tracks, and it throws the light back. So the lamp and your eye a
 The disc from above. The light comes straight to the mark. One wave later from track to track, it leaves to the side, and there your eye must be.
 :::
 
-Fill in the second line of the table. Is your step smaller or larger than that of the film? We do not tell you here what to expect for a CD. The number is in the solutions, at the end of the chapter.
+Fill in the second line of the table.
+
+::: check chk:brg-the-disc
+Is the step of your disc smaller or larger than that of the film? Write down your number before you look at the answer. It has the step of a CD, and the lengths that we expect for both parts of the lab.
+:::
 
 ## It did not work?
 

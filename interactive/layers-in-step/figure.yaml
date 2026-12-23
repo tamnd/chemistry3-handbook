@@ -39,10 +39,10 @@ say:
 # square of the cosine of 180 degrees times the part of a wave: for 8.0 degrees 0.7136 waves, cosine of 128.45 degrees, 38.7 %.
 checks:
   - in: {angle: 11.2, layers: 8}
-    out: {late: 0.9959, counter: 99.66, say: "yes"}
+    out: {late: 0.99592780704626, counter: 99.65677142570293, say: "yes"}
   - in: {angle: 8, layers: 2}
-    out: {late: 0.7136, counter: 38.67, say: some}
+    out: {late: 0.713603749122692, counter: 38.665181992751215, say: some}
   - in: {angle: 17, layers: 8}
-    out: {late: 1.4991, counter: 0, say: "no"}
+    out: {late: 1.499122626342891, counter: 0.0007596295226127898, say: "no"}
   - in: {angle: 23, layers: 40}
-    out: {late: 2.0035, counter: 93.87, say: "yes"}
+    out: {late: 2.003456100822911, counter: 93.87229909273778, say: "yes"}

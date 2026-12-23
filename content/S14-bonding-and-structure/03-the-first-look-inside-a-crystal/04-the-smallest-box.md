@@ -50,7 +50,7 @@ A net of the box of salt. Each of the six sides is the same. Fold along the thin
 :::
 
 ::: misconception mis:brg-box-is-a-thing (The box is a thing in the crystal)
-There are no walls in salt, and no box can be taken out. The lines are drawn by us, as the lines on a map are. You may put the corner of the box on a sodium ion as well. Then the box looks different, and the count is 4 and 4 again. We found no study on this mistake.
+There are no walls in salt, and no box can be taken out. The lines are drawn by us, as the lines on a map are. You may put the corner of the box on a sodium ion as well. Then the box looks different, and the count of @sec:brg-count-the-shares gives 4 and 4 again. We found no study on this mistake.
 :::
 
 ::: check chk:brg-corner-atoms

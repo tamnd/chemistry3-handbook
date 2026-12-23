@@ -21,7 +21,7 @@ Light is far too coarse for the job. Think of thick gloves: with them you can fe
 Stand by a lake, and look at the waves near a wooden post. @fig:brg-wave-and-post shows two cases from above.
 
 ::: figure fig:brg-wave-and-post {fig=s14-03-wave-and-post width=1}
-Waves on water, seen from above. On the left the post is much thinner than a wave is long, on the right the wall is wider than several waves. Where could you tell from the waves alone that something stood in the way?
+Waves on water, seen from above. On the left the post is much thinner than a wave is long, on the right the wall is wider than several waves. You see only the waves. In which of the two could you tell that something stood in the way?
 :::
 
 The long waves close again behind the thin post, as if it were not there. Look at the water a few steps farther, and you will find no sign of the post. The wide wall is different. Behind it the water is calm, and the calm place has the shape of the wall.
@@ -69,7 +69,7 @@ A **crystal** is a solid with its atoms, ions or molecules in a pattern that rep
 :::
 
 ::: misconception mis:brg-clear-and-flat (A crystal is a clear stone with flat faces)
-A grain of salt that was rolled round is still a crystal, because the pattern inside is still there. A piece of iron is grey and has no flat face, and it is made of many small crystals. Window glass is clear and flat, and it is no crystal: its atoms have no pattern that repeats. The word "crystal glass" on a fine glass is a name from the shop. We found no study that counts how many people mix this up.
+A grain of salt that was rolled round is still a crystal, because the pattern inside is still there. A piece of iron is grey and has no flat face, and it is made of many small crystals. Window glass is clear and flat, and it is no crystal: its atoms have no pattern that repeats. The word "crystal glass" on a fine glass is a name from the shop. @sec:brg-what-is-a-crystal has the reason. We found no study that counts how many people mix this up.
 :::
 
 ::: check chk:brg-crystal-or-not

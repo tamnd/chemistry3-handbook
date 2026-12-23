@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure s14-03-set-up-of-1912 from figs/S14/s14-03-set-up-of-1912.py, function set_up; fig:brg-set-up-of-1912 -->
-<metadata id="m3-figure">{"name": "s14-03-set-up-of-1912", "source": "figs/S14/s14-03-set-up-of-1912.py", "function": "set_up", "labels": ["fig:brg-set-up-of-1912"], "sha256": "96f1ff21a012fa6226064b559e04f4164020d4a550de27c9526765ff1ae45078", "kind": "apparatus", "alt": "From left to right: a glass tube that gives X-rays, a wall of lead with a small hole, a blue crystal on a holder, and a photographic plate in a dark box. A thin beam goes through the hole and the crystal to the middle of the plate. Four weaker rays leave the crystal and reach the plate above and below the middle."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-set-up-of-1912", "source": "figs/S14/s14-03-set-up-of-1912.py", "function": "set_up", "labels": ["fig:brg-set-up-of-1912"], "sha256": "f08a688baa6af7c2a2add21a521f58f875329af822c7c85c0488350fe21bbf82", "kind": "apparatus", "alt": "From left to right: a glass tube that gives X-rays, a wall of lead with a small hole, a blue crystal on a holder, and a photographic plate in a dark box. A thin beam goes through the hole and the crystal to the middle of the plate. Four weaker rays leave the crystal and reach the plate above and below the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

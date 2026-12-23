@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
 <!-- figure s14-03-angle-table from figs/S14/s14-03-angle-table.py, function angle_table; fig:brg-angle-table -->
-<metadata id="m3-figure">{"name": "s14-03-angle-table", "source": "figs/S14/s14-03-angle-table.py", "function": "angle_table", "labels": ["fig:brg-angle-table"], "sha256": "b85d8147482b36a05bed8031e120072b32f3739aea87a0fadf3c1143630d83c0", "kind": "graph", "alt": "A table with three rows. The angles 11.2, 23.0 and 35.8 degrees have the sines 0.194, 0.391 and 0.585. Bars beside the sines are made of one, two and three equal pieces, up to a small rest."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-angle-table", "source": "figs/S14/s14-03-angle-table.py", "function": "angle_table", "labels": ["fig:brg-angle-table"], "sha256": "70295001ddf904692d471b36de81f9b3aa30070b4b5e7f9d06793e1ba8e97d84", "kind": "graph", "alt": "A table with three rows. The angles 11.2, 23.0 and 35.8 degrees have the sines 0.194, 0.391 and 0.585. Bars beside the sines are made of one, two and three equal pieces, up to a small rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

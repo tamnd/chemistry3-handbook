@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure s14-03-summary-angle-to-box from figs/S14/s14-03-summary-angle-to-box.py, function summary; fig:brg-summary -->
-<metadata id="m3-figure">{"name": "s14-03-summary-angle-to-box", "source": "figs/S14/s14-03-summary-angle-to-box.py", "function": "summary", "labels": ["fig:brg-summary"], "sha256": "0e335266ae67e6f3ac9437c14d4e09f15ee6f07ae0fe359c2f55d4e094c64b5a", "kind": "drawing", "alt": "Two columns of boxes. Left, the rays: the angle of a peak, then the distance of the layers, then the edge of the box, then the computed density. Right, the balance: a piece of salt, then its mass and its volume, then the weighed density. Arrows from both columns meet at the bottom in one box: the two numbers agree."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-summary-angle-to-box", "source": "figs/S14/s14-03-summary-angle-to-box.py", "function": "summary", "labels": ["fig:brg-summary"], "sha256": "eeeb5b3f45fd5e28afdcf3e7cc2df17dac58e28d41f07c47104bf9cb1b5bd81f", "kind": "map", "alt": "Two columns of boxes. Left, the rays: the angle of a peak, then the distance of the layers, then the edge of the box, then the computed density. Right, the balance: a piece of salt, then its mass and its volume, then the weighed density. Arrows from both columns meet at the bottom in one box: the two numbers agree, and the box fits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -78,6 +78,9 @@
 </g>
 <g id="glyph-0-24">
 <path d="M 1.81 -3.56 C 1.88 -3.61 1.88 -3.81 1.81 -3.86 C 1.55 -3.84 1.23 -3.84 0.91 -3.84 C 0.58 -3.84 0.33 -3.84 0.09 -3.86 C 0.05 -3.81 0.05 -3.61 0.09 -3.56 C 0.52 -3.52 0.62 -3.42 0.81 -2.97 L 1.98 -0.08 C 2.03 0.05 2.11 0.11 2.19 0.11 C 2.28 0.11 2.34 0.05 2.41 -0.09 L 3.31 -2.3 L 4.23 -0.08 C 4.28 0.05 4.36 0.11 4.45 0.11 C 4.53 0.11 4.61 0.05 4.66 -0.08 L 5.83 -2.92 C 5.97 -3.28 6.12 -3.53 6.58 -3.56 C 6.64 -3.61 6.64 -3.81 6.58 -3.86 C 6.41 -3.84 6.2 -3.84 5.94 -3.84 C 5.67 -3.84 5.3 -3.84 5.02 -3.86 C 4.97 -3.81 4.97 -3.61 5.02 -3.56 C 5.69 -3.53 5.61 -3.27 5.48 -2.95 L 4.73 -1.09 C 4.64 -0.88 4.61 -0.88 4.53 -1.06 L 3.77 -3.02 C 3.59 -3.44 3.61 -3.53 4.08 -3.56 C 4.14 -3.61 4.14 -3.81 4.08 -3.86 C 3.81 -3.84 3.45 -3.84 3.19 -3.84 C 2.97 -3.84 2.67 -3.84 2.41 -3.86 C 2.34 -3.81 2.34 -3.61 2.41 -3.56 C 2.81 -3.53 2.92 -3.27 3.09 -2.86 L 3.14 -2.72 L 2.52 -1.14 C 2.41 -0.84 2.38 -0.83 2.27 -1.12 L 1.55 -2.97 C 1.38 -3.39 1.39 -3.53 1.81 -3.56 Z M 1.81 -3.56 "/>
+</g>
+<g id="glyph-0-25">
+<path d="M 4.2 -1.09 L 4.2 -2.98 C 4.2 -3.33 4.25 -3.91 4.25 -3.91 C 4.25 -3.94 4.19 -3.95 4.16 -3.95 C 3.89 -3.84 3.62 -3.84 3.31 -3.84 L 1.55 -3.84 L 1.55 -4.34 C 1.55 -5.2 1.86 -5.94 2.47 -5.94 C 2.84 -5.94 3.16 -5.84 3.22 -5.48 C 3.31 -5.03 3.5 -4.89 3.78 -4.89 C 3.97 -4.89 4.16 -5.08 4.16 -5.27 C 4.16 -5.81 3.41 -6.25 2.56 -6.25 C 2.16 -6.25 1.67 -6.09 1.3 -5.66 C 0.92 -5.22 0.84 -4.67 0.84 -3.97 L 0.84 -3.84 L 0.41 -3.84 C 0.23 -3.84 0.2 -3.73 0.2 -3.66 L 0.2 -3.55 C 0.2 -3.5 0.2 -3.48 0.23 -3.48 L 0.84 -3.48 L 0.84 -1.09 C 0.84 -0.34 0.75 -0.31 0.27 -0.28 C 0.2 -0.22 0.2 -0.03 0.27 0.02 C 0.56 0.02 0.89 0 1.2 0 C 1.52 0 1.92 0.02 2.22 0.02 C 2.27 -0.03 2.27 -0.22 2.22 -0.28 C 1.64 -0.31 1.55 -0.34 1.55 -1.09 L 1.55 -3.48 L 3.16 -3.48 C 3.42 -3.48 3.5 -3.31 3.5 -2.86 L 3.5 -1.09 C 3.5 -0.34 3.39 -0.31 2.91 -0.28 C 2.84 -0.22 2.84 -0.03 2.91 0.02 C 3.22 0.02 3.53 0 3.86 0 C 4.17 0 4.52 0.02 4.86 0.02 C 4.91 -0.03 4.91 -0.22 4.86 -0.28 C 4.31 -0.31 4.2 -0.34 4.2 -1.09 Z M 4.2 -1.09 "/>
 </g>
 <g id="glyph-1-0">
 <path d="M 0.38 -3.08 C 0.23 -2.48 0.17 -2 0.17 -1.58 C 0.17 -0.33 0.75 0.11 1.3 0.11 C 1.95 0.11 3.16 -0.62 3.72 -3.08 C 3.84 -3.64 3.91 -4.09 3.91 -4.5 C 3.91 -5.78 3.33 -6.25 2.81 -6.25 C 1.98 -6.25 0.88 -5.23 0.38 -3.08 Z M 3.11 -3.22 L 1.06 -3.22 C 1.33 -4.38 1.98 -5.94 2.69 -5.94 C 3.09 -5.94 3.28 -5.38 3.28 -4.61 C 3.28 -4.2 3.22 -3.72 3.11 -3.22 Z M 3.05 -2.92 C 2.73 -1.62 2.05 -0.2 1.41 -0.2 C 1 -0.2 0.81 -0.78 0.81 -1.53 C 0.81 -1.95 0.88 -2.44 0.98 -2.92 Z M 3.05 -2.92 "/>
@@ -478,54 +481,42 @@
 <use xlink:href="#glyph-0-19" x="172.516" y="141.131"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="133.709" y="208.549"/>
-<use xlink:href="#glyph-0-1" x="136.538" y="208.549"/>
-<use xlink:href="#glyph-0-2" x="141.355" y="208.549"/>
+<use xlink:href="#glyph-0-0" x="145.691" y="208.549"/>
+<use xlink:href="#glyph-0-1" x="148.52" y="208.549"/>
+<use xlink:href="#glyph-0-2" x="153.337" y="208.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="145.303" y="208.549"/>
+<use xlink:href="#glyph-0-5" x="157.285" y="208.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="152.143" y="208.549"/>
-<use xlink:href="#glyph-0-11" x="156.234" y="208.549"/>
-<use xlink:href="#glyph-0-3" x="160.711" y="208.549"/>
+<use xlink:href="#glyph-0-4" x="164.125" y="208.549"/>
+<use xlink:href="#glyph-0-11" x="168.216" y="208.549"/>
+<use xlink:href="#glyph-0-3" x="172.692" y="208.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="163.978" y="208.549"/>
+<use xlink:href="#glyph-0-2" x="175.96" y="208.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="168.034" y="208.549"/>
+<use xlink:href="#glyph-0-2" x="180.016" y="208.549"/>
+<use xlink:href="#glyph-0-22" x="184.018" y="208.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="171.955" y="208.549"/>
+<use xlink:href="#glyph-0-0" x="189.112" y="208.549"/>
+<use xlink:href="#glyph-0-1" x="191.941" y="208.549"/>
+<use xlink:href="#glyph-0-2" x="196.757" y="208.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="176.154" y="208.549"/>
-<use xlink:href="#glyph-0-12" x="179.645" y="208.549"/>
+<use xlink:href="#glyph-0-7" x="202.997" y="208.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="186.396" y="208.549"/>
-<use xlink:href="#glyph-0-1" x="189.225" y="208.549"/>
-<use xlink:href="#glyph-0-2" x="194.041" y="208.549"/>
+<use xlink:href="#glyph-0-12" x="207.5" y="208.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="200.281" y="208.549"/>
+<use xlink:href="#glyph-0-19" x="211.959" y="208.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="204.785" y="208.549"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-19" x="209.243" y="208.549"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="215.859" y="208.549"/>
-<use xlink:href="#glyph-0-6" x="218.285" y="208.549"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="224.015" y="208.549"/>
-<use xlink:href="#glyph-0-18" x="227.345" y="208.549"/>
-<use xlink:href="#glyph-0-11" x="229.771" y="208.549"/>
-<use xlink:href="#glyph-0-1" x="234.248" y="208.549"/>
-<use xlink:href="#glyph-0-0" x="239.064" y="208.549"/>
+<use xlink:href="#glyph-0-25" x="218.575" y="208.549"/>
+<use xlink:href="#glyph-0-0" x="223.588" y="208.549"/>
+<use xlink:href="#glyph-0-6" x="226.417" y="208.549"/>
 </g>
 </svg>

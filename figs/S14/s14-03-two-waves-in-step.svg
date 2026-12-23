@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s14-03-two-waves-in-step from figs/S14/s14-03-two-waves-in-step.py, function two_waves; fig:brg-two-waves-in-step -->
-<metadata id="m3-figure">{"name": "s14-03-two-waves-in-step", "source": "figs/S14/s14-03-two-waves-in-step.py", "function": "two_waves", "labels": ["fig:brg-two-waves-in-step"], "sha256": "74effe219f9223fb8d20682ed46565a3ae5e3515d0c2815e887855559e6811ee", "kind": "graph", "alt": "Two columns. On the left two equal waves stand over each other with hill over hill, and their sum is a wave of twice the height. On the right the second wave has a valley under each hill of the first, and their sum is a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-two-waves-in-step", "source": "figs/S14/s14-03-two-waves-in-step.py", "function": "two_waves", "labels": ["fig:brg-two-waves-in-step"], "sha256": "2c78cab8f257ddf59e80430750ff706cb7a5f673baed4f6520b04786962fe3b3", "kind": "graph", "alt": "Two columns. On the left two equal waves stand over each other with hill over hill, and their sum is a wave of twice the height. On the right the second wave has a valley under each hill of the first, and their sum is a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
