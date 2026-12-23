@@ -21,7 +21,7 @@ title: Answers
 
 ::: answer chk:warm-box-cold-box
 1. Then only one thing is different: one water is warm. So the drops can tell us what the warm water does.
-2. They run down the lid, and they join. A large one falls.
+2. They join. A large one falls.
 :::
 
 ## The problems

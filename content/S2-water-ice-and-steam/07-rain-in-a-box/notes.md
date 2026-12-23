@@ -3,7 +3,7 @@ title: For the adult
 ---
 
 ::: note {for=parents}
-**What the chapter is for.** Rain is large and far away. In a box your child can see the whole way, up and down, in half an hour. The chapter has no new word. It uses "evaporates" from Chapter 1 and "condenses" from Chapter 6.
+**What the chapter is for.** Rain is large and far away. In a box your child can see the whole way, up and down, in half an hour, because a plastic card helps the drops to join. The chapter has no new word. It uses "evaporates" from Chapter 1 and "condenses" from Chapter 6.
 
 **How far the box is like the sky.** In both, water goes into the air, comes to a cold place, and turns into drops that join and fall. Two things are different. In the sky there is no lid: air that goes up gets colder. And the drops of a cloud do not hang on anything. They float in the air, and they join when they bump into each other [@wikipediarain2026].
 

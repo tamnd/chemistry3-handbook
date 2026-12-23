@@ -60,7 +60,7 @@ It is freezing cold outside, and a grey cloud comes. What can fall out of it?
 :::
 
 ::: exercise exr:rai-drop-game {level=1 kind=context}
-A game for three or more, on a dry floor with nothing in the way. Each one is a tiny drop and walks slowly. When two drops meet, they take hands and walk on as one. When all are one large drop, it is too heavy. Sit down slowly, and say "plop"!
+A game for three or more, with one grown-up, on a dry floor with nothing in the way. Each one is a tiny drop and walks slowly. When two drops meet, they take hands and walk on as one. When all are one large drop, it is too heavy. Sit down slowly, and say "plop"!
 :::
 
 ::: exercise exr:rai-ever-empty {level=1 kind=context}

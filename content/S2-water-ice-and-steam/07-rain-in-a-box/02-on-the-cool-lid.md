@@ -27,7 +27,7 @@ The same box, four times, one after the other.
 Tell the story of the four boxes. What comes after the last one?
 
 ::: note {for=parents}
-Ask: Why are the drops under the lid? Do not say: The water splashed up. The can in Chapter 6 had its drops outside, because the damp air was outside. In this box the damp air is inside. The four boxes belong to the story, and nobody measured the time between them.
+Ask: Why are the drops under the lid? Do not say: The water splashed up. The can in Chapter 6 had its drops outside, because the damp air was outside. In this box the damp air is inside. The four boxes belong to the story, and nobody measured the time between them. In a real box with hand-warm water you wait in vain for a drop that falls by itself. The story shows in one minute what takes hours of sun.
 :::
 
 ::: check chk:on-the-cool-lid

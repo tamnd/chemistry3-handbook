@@ -12,7 +12,7 @@ There is no tap over it. There is no cloud in it. Where does this rain come from
 
 ## Your guess
 
-Two equal boxes have the same amount of water. One water is as warm as a hand. The other one is cold. On each box lies a cool lid. Under which lid will be more drops?
+Two equal boxes have the same amount of water. One water is as warm as a hand. The other one is cold. On each box lies a cool lid. Under which lid will there be more drops?
 
 ## Goals
 
