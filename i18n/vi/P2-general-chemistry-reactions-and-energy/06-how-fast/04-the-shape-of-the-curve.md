@@ -18,11 +18,11 @@ Bình phải luôn kín, vì mở ra là lần chạy kết thúc. Và chất kh
 Dụng cụ của [@daniels1921], vẽ lại và đơn giản hoá theo Hình 1 của họ. Không theo tỉ lệ. Chất khí chỉ chạm vào thuỷ tinh và platinum. Chỗ tiếp xúc cho biết khi nào không khí có cùng áp suất với chất khí, và áp kế đo áp suất không khí.
 :::
 
-Áp kế cho biết áp suất của tất cả những gì có trong bình cộng lại. Ta chỉ cần $\ce{N2O5}$. Phương trình $\ce{N2O5 -> 2NO2 + 1/2 O2}$ nối hai thứ đó với nhau: cứ một phân tử mất đi thì hai phân tử rưỡi xuất hiện. Các tác giả cho 331,3 mmHg lúc đầu. Từ đó ta chờ đợi $2{,}5 \times 331{,}3 = 828$ mmHg lúc cuối.
+Áp kế cho biết áp suất của tất cả những gì có trong bình cộng lại. Ta chỉ cần $\ce{N2O5}$. Phương trình $\ce{N2O5 -> 2NO2 + 1/2 O2}$ nối hai thứ đó với nhau: cứ một phân tử mất đi thì hai phân tử rưỡi xuất hiện. Các tác giả cho 331,3 mmHg lúc đầu. Từ đó ta dự đoán áp suất lúc cuối là $2{,}5 \times 331{,}3 = 828$ mmHg.
 
 Áp kế dừng ở 674. Phần còn lại ở đâu? Hai phân tử $\ce{NO2}$ có thể ghép thành một phân tử $\ce{N2O4}$, và khi đó chúng chỉ được tính là một. Mỗi cặp làm số phân tử bớt đi một, nên lúc cuối trong bình có 154 mmHg những cặp như thế. Các tác giả đã hiệu chỉnh từng áp suất theo các cặp này. Chỉ khi đó họ mới biết còn lại bao nhiêu $\ce{N2O5}$. @fig:fas-what-the-gauge-shows tách bốn áp suất ra thành từng phần.
 
-Hai trong số các con số này đi liền với nhau. Không ai đọc được con số 331,3. Một phần khí đã phản ứng trước khi có người kịp đọc áp suất, nên các tác giả tính áp suất lúc đầu từ con số 674 lúc cuối, dùng một cân bằng của các cặp lấy từ công trình cũ hơn. Vậy 154 mmHg các cặp không phải là một phép đo mới. Con số ấy suy ra từ cân bằng đó.
+Hai trong số các con số này đi liền với nhau. Không ai đọc được con số 331,3. Một phần khí đã phản ứng trước khi có người kịp đọc áp suất, nên các tác giả tính áp suất lúc đầu từ con số 674 lúc cuối, dùng một cân bằng của các cặp lấy từ công trình cũ hơn. Vậy con số 154 mmHg của các cặp không phải là một số đo mới. Nó suy ra từ cân bằng đó.
 
 ::: figure fig:fas-what-the-gauge-shows {fig=p2-06-what-the-gauge-shows width=0.8}
 Lần chạy 26 ở 55 °C. Áp kế cho cả cột, còn phương trình cho từng phần. $\ce{NO2}$ và $\ce{N2O4}$ được để chung vì áp kế không phân biệt được chúng. Mỗi số được làm tròn riêng, nên một tổng có thể lệch 1.

@@ -16,7 +16,7 @@ Dinitrogen pentoxide (đinitơ pentoxit), $\mathrm{N_2O_5}$, phân huỷ trong m
 
 Không được điều chế chất này. Nó là chất oxi hoá mạnh, và khí màu nâu thoát ra từ nó làm tổn thương phổi. Mọi việc ở đây chỉ làm với các con số.
 
-**Lần chạy 26, ở 55 °C.** Bảng cho $c$, áp suất của $\mathrm{N_2O_5}$ còn lại. Ở một nhiệt độ, nó tỉ lệ với nồng độ. Đây không phải là 16 lần đọc áp kế. Các tác giả đánh dấu các số đo lên đồ thị, vẽ một đường cong qua chúng, rồi lấy các áp suất từ đường cong ấy (trang 56). Áp suất lúc đầu cũng không ai đọc được, vì một phần khí đã phản ứng trước khi có người kịp đọc áp suất. Các tác giả tính nó từ áp suất lúc cuối và được 331,3 mmHg (trang 58 và 59).
+**Lần chạy 26, ở 55 °C.** Bảng cho $c$, áp suất của $\mathrm{N_2O_5}$ còn lại. Ở một nhiệt độ, nó tỉ lệ với nồng độ. Đây không phải là 16 số chỉ của áp kế. Các tác giả đánh dấu các số đo lên đồ thị, vẽ một đường cong qua chúng, rồi lấy các áp suất từ đường cong ấy (trang 56). Áp suất lúc đầu cũng không ai đọc được, vì một phần khí đã phản ứng trước khi có người kịp đọc áp suất. Các tác giả tính nó từ áp suất lúc cuối và được 331,3 mmHg (trang 58 và 59).
 
 | Thời gian, phút | $c$, mmHg | Thời gian, phút | $c$, mmHg |
 | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Bài báo in lượng đã phản ứng, và $c$ bằng 331,3 mmHg trừ đi s�
 Một phần của bảng cho lần chạy 26, được gõ lại chứ không phải ảnh chụp [@daniels1921, Table II]. Mỗi $k$ được tính từ hai hàng liền nhau. Hàng cuối có áp suất lúc cuối và áp suất lúc đầu mà các tác giả tính từ đó. Ở phút thứ 9, áp suất và mức tăng của nó không khớp nhau; 539,0 mmHg thì khớp.
 :::
 
-**Mười bốn lần chạy.** Mỗi lần chạy có áp suất lúc đầu và hằng số tốc độ trung bình của các tác giả.
+**Mười bốn lần chạy.** Mỗi lần chạy có áp suất lúc đầu do các tác giả tính ra, và hằng số tốc độ trung bình của họ.
 
 | $\theta$, °C | Lúc đầu, mmHg | 1000 $k$, 1/phút |
 | --- | --- | --- |
