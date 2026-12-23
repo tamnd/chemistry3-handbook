@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure a1-05-two-dyes-two-answers from figs/A1/a1-05-two-dyes-two-answers.py, function accounts; fig:abt-two-accounts -->
-<metadata id="m3-figure">{"name": "a1-05-two-dyes-two-answers", "source": "figs/A1/a1-05-two-dyes-two-answers.py", "function": "accounts", "labels": ["fig:abt-two-accounts"], "sha256": "2eb03a7f3055723c03e72133dd5f68da9f8a43a56b1cd08e53af3292faf82bf0", "kind": "graph", "alt": "Two bars over the volume of acid. The upper one ends at 20 mL: 15 mL for hydroxide and 5 mL for carbonate. The lower one ends at 25 mL: the same two parts and another 5 mL for hydrogencarbonate."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-two-dyes-two-answers", "source": "figs/A1/a1-05-two-dyes-two-answers.py", "function": "accounts", "labels": ["fig:abt-two-accounts"], "sha256": "12aec23ade44994e2d1226bc217fde4691c60897b29445d71afbc4539c8181d8", "kind": "graph", "alt": "Two bars over the volume of acid. The upper one ends at 20 mL: 15 mL for hydroxide and 5 mL for carbonate. The lower one ends at 25 mL: the same two parts and another 5 mL for hydrogencarbonate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

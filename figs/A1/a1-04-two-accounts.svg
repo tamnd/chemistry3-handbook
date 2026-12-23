@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure a1-04-two-accounts from figs/A1/a1-04-two-accounts.py, function accounts; fig:spc-two-accounts -->
-<metadata id="m3-figure">{"name": "a1-04-two-accounts", "source": "figs/A1/a1-04-two-accounts.py", "function": "accounts", "labels": ["fig:spc-two-accounts"], "sha256": "8e715b964c8911808b9fceac9bd68e57dc4de5e8132d9b121a5978d778ddc001", "kind": "drawing", "alt": "Two sheets of an account book. Material: what went in, 0.050 mol of citric acid; where it is, the four forms, with the sum 0.050. Charge: on the plus side sodium and oxonium ions, on the minus side the ions of citric acid, of carbonate and hydroxide. Both sides have the same sum."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-two-accounts", "source": "figs/A1/a1-04-two-accounts.py", "function": "accounts", "labels": ["fig:spc-two-accounts"], "sha256": "13d34dc131ba507c73fc4ea6daf69a06be89582849dd20c8c4bc64d912b80be6", "kind": "drawing", "alt": "Two sheets of an account book. Material: what went in, 0.050 mol of citric acid; where it is, the four forms, with the sum 0.050. Charge: on the plus side sodium and oxonium ions, on the minus side the ions of citric acid, of carbonate and hydroxide. Both sides have the same sum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

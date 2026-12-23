@@ -3,20 +3,20 @@
 # The still picture is figs/F2/f2-06-how-much-waits.py.
 inputs:
   - key: T
-    label: {en: "Time of the addition, min", vi: "Thời gian cho vào, phút"}
+    label: {en: "Time of the addition, min", vi: "Thời gian cho chất, phút"}
     min: 1
     max: 120
     step: 1
     start: 30
   - key: h
-    label: {en: "Half-life in the flask, min (colder: longer)", vi: "Chu kỳ bán hủy trong bình, phút (càng lạnh càng dài)"}
+    label: {en: "Half-life in the flask, min (colder: longer)", vi: "Chu kì bán rã trong bình, phút (càng lạnh càng dài)"}
     min: 1
     max: 60
     step: 1
     start: 10
 readout:
   - key: wait
-    label: {en: "Waits at the end of the addition", vi: "Còn chờ khi cho xong"}
+    label: {en: "Waits at the end of the addition", vi: "Còn chờ lúc cho xong"}
     unit: "%"
     digits: 0
   - key: warm
@@ -24,16 +24,16 @@ readout:
     unit: "K"
     digits: 1
   - key: power
-    label: {en: "Heat on average during the addition", vi: "Nhiệt trung bình trong lúc cho vào"}
+    label: {en: "Heat on average during the addition", vi: "Nhiệt trung bình trong lúc cho chất"}
     unit: "W"
     digits: 1
 say:
   little:
     en: "Nearly each drop has reacted before the next one comes. If the addition stops, the heat stops too."
-    vi: "Gần như mỗi giọt đã phản ứng xong trước khi giọt sau đến. Ngừng cho vào thì nhiệt cũng ngừng."
+    vi: "Gần như mỗi giọt đã phản ứng xong trước khi giọt sau đến. Ngừng cho chất thì nhiệt cũng ngừng."
   some:
     en: "A part of the reagent waits. The addition can stop at any moment, and the heat goes on for a while."
-    vi: "Một phần chất phản ứng còn chờ. Có thể ngừng cho vào bất cứ lúc nào, nhưng nhiệt vẫn còn ra thêm một lúc."
+    vi: "Một phần chất phản ứng còn chờ. Có thể ngừng cho chất bất cứ lúc nào, nhưng nhiệt vẫn còn ra thêm một lúc."
   much:
     en: "At least 40 percent waits. The thermometer has been quiet, and the danger is still in the flask."
     vi: "Ít nhất 40 phần trăm còn chờ. Nhiệt kế vẫn yên, còn mối nguy vẫn nằm trong bình."

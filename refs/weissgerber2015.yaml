@@ -11,3 +11,5 @@ doi: 10.1371/journal.pbio.1002128
 accessed: 2026-12-23
 open: true
 note: "CC BY 4.0. We read the paper."
+uses:
+  F5/04: "How many papers show a few numbers as a bar, and why points are better."

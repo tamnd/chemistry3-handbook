@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-06-what-moves from figs/A1/a1-06-what-moves.py, function moves; fig:act-what-moves -->
-<metadata id="m3-figure">{"name": "a1-06-what-moves", "source": "figs/A1/a1-06-what-moves.py", "function": "moves", "labels": ["fig:act-what-moves"], "sha256": "dc750fe5cb815ae5e4d9acef35a8da27671fe90441f8db04dfff437b84ba33a9", "kind": "drawing", "alt": "Three fields for no salt, 0.1 and 1.0 mol/L of salt, each with a larger crowd round an ion with three minus charges. Below, the constant of the concentrations goes 6.40, 5.68, 5.34, and the constant of the activities stays at 6.40."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-what-moves", "source": "figs/A1/a1-06-what-moves.py", "function": "moves", "labels": ["fig:act-what-moves"], "sha256": "655f25e3269fb3fdf58d770facbf10a6e4ebc94787f8d352309987a2d5af1e33", "kind": "drawing", "alt": "Three fields for no salt, 0.1 and 1.0 mol/L of salt, each with a larger crowd round an ion with three minus charges. Below, the constant of the concentrations goes 6.40, 5.68, 5.34, and the constant of the activities stays at 6.40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

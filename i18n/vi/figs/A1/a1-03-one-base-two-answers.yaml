@@ -1,0 +1,5 @@
+"indicator near pH 4": "chất chỉ thị ở gần pH 4"
+"indicator at pH 8.3": "chất chỉ thị ở pH 8,3"
+"base that the acid finds, mmol": "base mà acid tìm thấy, mmol"
+"carbon dioxide that came in, mmol": "carbon dioxide đã vào, mmol"
+"The found base in mmol against the carbon dioxide that came in, from 0 to 2 mmol. With the indicator near pH 4 a flat line at 25 mmol. With the one at pH 8.3 a line that falls from 25 to 24.5 at 0.5 mmol, 24 at 1 mmol and 23 at 2 mmol.": "Lượng base tìm được, tính bằng mmol, theo lượng carbon dioxide đã vào, từ 0 đến 2 mmol. Với chất chỉ thị ở gần pH 4 là một đường nằm ngang ở 25 mmol. Với chất ở pH 8,3 là một đường đi xuống từ 25 đến 24,5 khi có 0,5 mmol, đến 24 khi có 1 mmol và đến 23 khi có 2 mmol."

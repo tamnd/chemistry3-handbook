@@ -1,0 +1,4 @@
+"step": "bước"
+"error, as a share of the slope": "sai số tương đối của độ dốc"
+"two points on one side": "hai điểm ở một phía"
+"The error of a slope against the step, both with powers of ten. Dots for two points on one side: the error falls from 0.05 at a step of 0.1 to about 10 to the minus 8 at a step of 10 to the minus 8, and grows again for smaller steps. The lower half of the graph is empty.": "Sai số của độ dốc theo bước, cả hai theo luỹ thừa của mười. Các chấm cho hai điểm ở một phía: sai số giảm từ 0,05 ở bước 0,1 xuống khoảng mười luỹ thừa trừ 8 ở bước mười luỹ thừa trừ 8, rồi lại lớn lên với các bước nhỏ hơn. Nửa dưới của đồ thị để trống."
