@@ -26,7 +26,7 @@ The one thing worth its money is the pocket scale. It shows 0.01 g and carries 2
 @fig:a1-safety-page is the short form. Read the rules once with the person who will sit at the table with you. The safety box of each lab adds its own.
 
 ::: figure fig:a1-safety-page {fig=a1-00-safety-page width=1}
-Eight rules in pictures.
+The rules in eight pictures.
 :::
 
 1. **Two people, and one of them is an adult.** Nobody does a lab with nobody else in the room. The adult cuts what needs a knife and pours the warm water, which is never hotter than 50 °C.

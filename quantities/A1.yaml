@@ -68,7 +68,7 @@
   unit: 1
   home: A1
 - symbol: h
-  name: concentration of the oxonium ion divided by 1 mol/L
+  name: concentration of the hydronium ion divided by 1 mol/L
   dim: 1
   unit: 1
   home: A1
@@ -168,7 +168,7 @@
   unit: mol/m^3
   home: A1/05-acid-base-titration
 - symbol: \Delta
-  name: surplus of oxonium over hydroxide
+  name: surplus of hydronium over hydroxide
   dim: N L^-3
   unit: mol/m^3
   home: A1/05-acid-base-titration

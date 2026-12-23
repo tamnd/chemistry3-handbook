@@ -12,14 +12,14 @@ The fourteen chapters stand in four parts, and @fig:a1-chapter-graph shows which
 The fourteen chapters. A line on the left joins a chapter to a later one that needs it. The columns on the right are three ways through the book.
 :::
 
-- **The whole book:** Chapters 1 to 14, in this order. If you have little time, Chapters 8, 9, 10 and 12 may change places. Each of them needs Chapter 3, and a few of their sections point back to Chapters 4 to 6.
+- **The whole book:** Chapters 1 to 14, in this order. You can read Chapters 8, 9, 10 and 12 in another order, so if you need one of them soon, take it first. Each of them needs Chapter 3, and a few of their sections point back to Chapters 4 to 6.
 - **I have to judge results:** Chapters 1, 2, 3, 11, 13 and 14. This way is for people who read reports: a nurse, a farmer, a brewer, somebody who writes for a newspaper. You will not titrate. You will know what to ask when a page says "below the limit".
 - **Before the course with the burette:** Chapters 3, 4, 5, 7, 8 and 9, and then 13. This way borrows the word *recovery* from Chapter 2 and the calibration line from Chapter 11, and their two summaries are enough. @sec:a1-before-the-burette is for you if the course is next week.
 
 ## How a chapter goes
 
 1. **The opening.** A thing on a table and a question about it. Then a short test, "Are you ready?", and a prediction for you to write down. One of the sections comes back to it.
-2. **The sections.** Each one has one new idea. It starts with something that happens, looks at the particles, and only then gives the rule. Two or three questions at its end let you check yourself. Their answers are at the end of the chapter.
+2. **The sections.** Each one has one new idea. Most of them start with something that happens, and the rule comes after it. Two or three questions at its end let you check yourself. Their answers are at the end of the chapter.
 3. **The wrong ideas.** Each of them feels right, and people with a degree have them too. The page says what speaks against each.
 4. **The labs.** Some are for your kitchen and some for paper and scissors. In others you work with numbers that somebody has measured, and the last kind is only for reading.
 5. **The summary,** the **problems** and the **notes**: who found it, what we read, and what comes next.

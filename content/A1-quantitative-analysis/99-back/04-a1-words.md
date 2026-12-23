@@ -42,7 +42,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | formal potential | the potential of a pair in one stated solution | @sec:rdx-one-number | thế điều kiện |
 | gravimetry | analysis by the mass of a pure solid | @sec:grv-partner | phân tích khối lượng |
 | gravimetric factor | grams of the analyte in one gram of the solid | @sec:grv-factor | hệ số chuyển |
-| supersaturation ratio | how far a solution is above what it can hold, as a part of that | @sec:grv-seeds | tỉ số quá bão hoà |
+| supersaturation ratio | how many times the solubility is there too much in the moment of mixing | @sec:grv-seeds | tỉ số quá bão hoà |
 | coprecipitation | something falls out with the solid that by itself would stay dissolved | @sec:grv-three-places | sự cộng kết |
 
 ## Light, lines and electrodes {#sec:a1-words-instruments}

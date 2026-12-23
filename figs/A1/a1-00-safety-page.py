@@ -1,4 +1,4 @@
-"""A1, The kit and the rules, fig:a1-safety-page. Eight rules of the home labs as small pictures."""
+"""A1, The kit and the rules, fig:a1-safety-page. The rules of the home labs in eight small pictures."""
 
 import math
 

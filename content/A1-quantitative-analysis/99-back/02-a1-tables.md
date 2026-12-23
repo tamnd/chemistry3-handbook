@@ -24,7 +24,7 @@ The same acids in salt water, from the digital table of IUPAC [@iupac2026]. Here
 | Acid | Ions in the water | $\mathrm{p}K_{\mathrm{a}1}$ | $\mathrm{p}K_{\mathrm{a}2}$ | $\mathrm{p}K_{\mathrm{a}3}$ |
 | --- | --- | --: | --: | --: |
 | citric acid | 0.1 mol/L, 20 °C | 2.87 | 4.35 | 5.68 |
-| | 1.0 mol/L | 2.63 | 4.11 | 5.34 |
+| | 1.0 mol/L, 25 °C (assumed by the editors) | 2.63 | 4.11 | 5.34 |
 | phthalic acid | 0.1 mol/L, 25 °C | 2.76 | 4.92 | |
 | | 1.0 mol/L, 25 °C | 2.63 | 4.73 | |
 
