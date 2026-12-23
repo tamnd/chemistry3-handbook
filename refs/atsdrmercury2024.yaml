@@ -1,0 +1,11 @@
+key: atsdrmercury2024
+type: report
+title: "Toxicological Profile for Mercury"
+publisher: "Agency for Toxic Substances and Disease Registry, Atlanta"
+year: 2024
+url: https://www.atsdr.cdc.gov/toxprofiles/tp46.pdf
+accessed: 2026-12-23
+open: true
+note: "It names the bodies behind the values that it quotes."
+uses:
+  I1/13: "What each kind of mercury does in the body, the values for the public, the sources to the air, and the way through water, plankton and fish."

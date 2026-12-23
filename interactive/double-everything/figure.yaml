@@ -1,0 +1,40 @@
+# S15, chapter 6. 2 H2 + O2 -> 2 H2O once, twice and three times. The grams are those of as many moles as there are molecules in the
+# picture. One mole has 2.016 g of H2, 32.00 g of O2, 18.016 g of H2O (2 x 1.008 + 16.00). The still picture is figs/S15/s15-06-double-everything.py.
+inputs:
+  - key: k
+    label: {en: "How many times", vi: "Bao nhiêu lần"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: h2
+    label: {en: "Hydrogen", vi: "Hydro"}
+    unit: "g"
+    digits: 1
+  - key: o2
+    label: {en: "Oxygen", vi: "Oxy"}
+    unit: "g"
+    digits: 1
+  - key: water
+    label: {en: "Water", vi: "Nước"}
+    unit: "g"
+    digits: 1
+say:
+  once:
+    en: "Two, one and two molecules. The bars show the grams of two, one and two moles. Do they have the same ratio?"
+    vi: "Hai, một và hai phân tử. Các cột cho số gam của hai, một và hai mol. Chúng có cùng tỉ lệ đó không?"
+  twice:
+    en: "Four, two and four. This is still 2 to 1 to 2. The grams have doubled too, and the first two still add up to the third."
+    vi: "Bốn, hai và bốn. Vẫn là 2 : 1 : 2. Số gam cũng gấp đôi, và hai số đầu cộng lại vẫn bằng số thứ ba."
+  three:
+    en: "Six, three and six. The counts keep their ratio, and the grams keep another one."
+    vi: "Sáu, ba và sáu. Số phân tử giữ tỉ lệ của mình, còn số gam giữ một tỉ lệ khác."
+# By hand: 2 x 2.016 = 4.032, 32.00, 2 x 18.016 = 36.032, and 4.032 + 32.00 = 36.032.
+checks:
+  - in: {k: 1}
+    out: {h2: 4.032, o2: 32, water: 36.032, say: once}
+  - in: {k: 2}
+    out: {h2: 8.064, o2: 64, water: 72.064, say: twice}
+  - in: {k: 3}
+    out: {h2: 12.096, o2: 96, water: 108.096, say: three}

@@ -1,0 +1,51 @@
+# I1, chapter 14. A bath that has come to rest: what comes in runs out. The outflow grows in proportion to the height of the water and to the width of the drain, so the
+# water stands at 10 L times tap over drain, and a litre stays 10 minutes over drain. The still picture is bath-with-a-tap in figs/I1/i1-14-where-atoms-go.py.
+inputs:
+  - key: tap
+    label: {en: "Tap (L a minute)", vi: "Vòi nước (L mỗi phút)"}
+    min: 0.5
+    max: 3
+    step: 0.5
+    start: 1
+  - key: drain
+    label: {en: "Width of the drain, first one = 1", vi: "Độ rộng lỗ thoát, ban đầu = 1"}
+    min: 0.5
+    max: 2
+    step: 0.5
+    start: 1
+readout:
+  - key: litres
+    label: {en: "Water in the bath", vi: "Nước trong bồn"}
+    unit: "L"
+    digits: 1
+  - key: stay
+    label: {en: "Mean stay, store over flow", vi: "Thời gian lưu trung bình, lượng chứa chia dòng chảy"}
+    unit: "min"
+    digits: 1
+say:
+  start:
+    en: "10 L in the bath, 1 L a minute through it: a litre stays 10 minutes. What will a faster tap change?"
+    vi: "Trong bồn có 10 L, mỗi phút chảy qua 1 L: một lít ở lại 10 phút. Vòi chảy mạnh hơn sẽ đổi điều gì?"
+  tap:
+    en: "Only the tap has changed. The height is new, and the stay is still 10 minutes."
+    vi: "Chỉ vòi nước thay đổi. Mực nước khác đi, còn thời gian lưu vẫn là 10 phút."
+  wide:
+    en: "The drain is wider, so each litre leaves sooner, whatever the tap does."
+    vi: "Lỗ thoát rộng hơn nên mỗi lít ra đi sớm hơn, dù vòi chảy thế nào."
+  narrow:
+    en: "The drain is narrower, so each litre stays longer, whatever the tap does."
+    vi: "Lỗ thoát hẹp hơn nên mỗi lít ở lại lâu hơn, dù vòi chảy thế nào."
+# From a second program (Python). By hand: 10 times 3 over 0.5 is 60 L, and 60 L over 3 L a minute is 20 minutes.
+checks:
+  - in: {tap: 1, drain: 1}
+    out: {litres: 10.0, stay: 10.0, say: start}
+  - in: {tap: 2, drain: 1}
+    out: {litres: 20.0, stay: 10.0, say: tap}
+  - in: {tap: 2, drain: 2}
+    out: {litres: 10.0, stay: 5.0, say: wide}
+  - in: {tap: 0.5, drain: 0.5}
+    out: {litres: 10.0, stay: 20.0, say: narrow}
+  - in: {tap: 3, drain: 0.5}
+    out: {litres: 60.0, stay: 20.0, say: narrow}
+  - in: {tap: 3, drain: 1.5}
+    out: {litres: 20.0, stay: 6.6666666667, say: wide}

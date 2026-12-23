@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="212.47pt" viewBox="0 0 302.5 212.47">
 <!-- figure p3-11-problem-antifreeze from figs/P3/p3-11-problem-antifreeze.py, function glycerol; fig:osm-problem-antifreeze -->
-<metadata id="m3-figure">{"name": "p3-11-problem-antifreeze", "source": "figs/P3/p3-11-problem-antifreeze.py", "function": "glycerol", "labels": ["fig:osm-problem-antifreeze"], "sha256": "a7cc3273de0ec1abee8232d561e9d10e7e82ab49fae75a1a2969af10bf9b2102", "kind": "graph", "alt": "Temperature of the first ice against percent of glycerol. The curve falls from 0 degrees through minus 5 at 19 percent, minus 10 at 31, minus 20 at 47 and minus 30 at 58 to minus 40 degrees at 64 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p3-11-problem-antifreeze", "source": "figs/P3/p3-11-problem-antifreeze.py", "function": "glycerol", "labels": ["fig:osm-problem-antifreeze"], "sha256": "2358083b64a97d01b832ac78255669a943a8abaf28620a80e5feeca7b75a41c0", "kind": "graph", "alt": "Temperature of the first ice against percent of glycerol. The curve falls from 0 degrees through minus 5 at 19 percent, minus 10 at 31, minus 20 at 47 and minus 30 at 58 to minus 40 degrees at 64 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

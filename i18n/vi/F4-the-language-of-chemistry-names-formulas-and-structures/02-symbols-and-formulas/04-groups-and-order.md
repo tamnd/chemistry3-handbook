@@ -66,7 +66,7 @@ Các chữ đứng theo thứ tự nào? Với muối có một thói quen cũ. 
 
 Bây giờ hãy tưởng tượng một danh sách in một triệu công thức. Bạn có một thứ bột trắng, và phép phân tích nói 1 natri, 1 hydrogen, 1 carbon, 3 oxygen. Bạn tìm ở vần nào? Nếu chưa biết các ion thì bạn không đoán được tác giả đã xếp nó ở đâu. Danh sách cần một thứ tự chỉ phụ thuộc vào số đếm, không phụ thuộc vào điều gì khác.
 
-Edwin Hill gặp vấn đề này năm 1900, với các bằng sáng chế hoá học của Hoa Kì. Câu trả lời của ông dài một dòng, và @fig:sym-hill-sorter cho thấy nó làm việc ra sao. Ông viết các kí hiệu theo bảng chữ cái, "trừ trường hợp hợp chất của carbon thì viết C thứ nhất và H thứ hai" [@hill1900, page 480].
+Edwin Hill gặp vấn đề này năm 1900, với các bằng sáng chế hoá học của Hoa Kỳ. Câu trả lời của ông dài một dòng, và @fig:sym-hill-sorter cho thấy nó làm việc ra sao. Ông viết các kí hiệu theo bảng chữ cái, "trừ trường hợp hợp chất của carbon thì viết C thứ nhất và H thứ hai" [@hill1900, page 480].
 
 ::: definition def:sym-hill (Thứ tự Hill) {lean="none: một quy ước về cách viết, không có gì để chứng minh"}
 Nếu trong công thức có carbon thì viết C trước, rồi H, rồi mọi kí hiệu khác theo bảng chữ cái. Nếu không có carbon thì viết tất cả theo bảng chữ cái, và H không có chỗ ưu tiên nào.

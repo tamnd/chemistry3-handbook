@@ -2,7 +2,7 @@
 # The still picture is figs/S13/s13-11-displacement-chooser.py.
 inputs:
   - key: x
-    label: {en: "Halogen in water: 1 chlorine, 2 bromine, 3 iodine", vi: "Halogen trong nước: 1 chlor, 2 brom, 3 iod"}
+    label: {en: "Halogen in water: 1 chlorine, 2 bromine, 3 iodine", vi: "Halogen trong nước: 1 chlorine, 2 bromine, 3 iodine"}
     min: 1
     max: 3
     step: 1

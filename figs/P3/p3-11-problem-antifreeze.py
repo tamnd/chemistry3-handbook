@@ -4,7 +4,9 @@ from _p3_11 import SUGAR, dot, draw, graph, page
 
 from chb.figlib import WIDE, figure
 
-GLYCEROL = [(0, 0), (18.7, -5), (30.6, -10), (40.0, -15), (47.4, -20), (53.3, -25), (57.9, -30), (61.2, -35), (64.1, -40)]     # Hall 1928, percent by mass
+GLYCEROL = [(0, 0), (18.7, -5), (30.6, -10), (40.0, -15), (47.4, -20), (53.3, -25), (57.9, -30), (61.2, -35), (64.1, -40)]
+# The table of Hall 1928 has mol of glycerol for 1 kg of water, and the lowering for one mole. These points (percent by mass, °C) lie on a
+# smooth curve through its rows at 2.5, 5.0, 13.9 and 22.0 mol/kg. They agree with the rows to within 0.3 percent of glycerol.
 
 
 @figure("p3-11-problem-antifreeze", size=(WIDE, 3.0), aspect="auto", kind="graph",
