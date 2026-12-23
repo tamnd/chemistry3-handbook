@@ -1,0 +1,29 @@
+code: T1
+title: Chemical Engineering Principles
+description: >-
+  A factory looks like a maze of pipes. After this volume you can read the maze, because one law runs through all of it: what goes in must come out or stay inside. You draw a closed line round a part of the world, count what crosses it, and before you calculate you count whether the question can be answered at all. A slice of bread that dries, a coffee machine, a mill for sugar cane and the ammonia plant, which sends most of its gas round again, all obey the same line. The second part does the same with real gases and with two phases in one tank. The third part does it with energy, with steam and with time. The fourth part closes a whole plant with a program and asks who pays. The volume reads plants, and it does not build or run one. Its best gift is a habit: a number that somebody claims is held against an account that nobody used yet.
+slug: chemical-engineering-principles
+level: undergraduate
+year: 2
+budget: 420                      # the number of the catalogue; the plan counts 514 and gets a new number from the built Chapters 1 and 3 (plan, Section 2.3)
+prerequisites: [P2, F1]
+math3: []
+phys3: []
+cas: [48]
+units: SI
+lean_lib: T1
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-reading-a-plant
+  - 02-units-flow-and-composition
+  - 03-the-balance
+  - 04-balances-with-reactions
+  - 05-recycle-bypass-and-purge
+  - 06-gases-liquids-and-vapour-pressure
+  - 07-two-phases-in-one-tank
+  - 08-energy-in-a-flow
+  - 09-energy-with-reactions
+  - 10-balances-in-time
+  - 11-the-whole-flow-sheet
+  - 12-what-does-it-cost

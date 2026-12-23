@@ -3988,6 +3988,171 @@ entries:
     vi: độ chọn lọc
     home: T1
     source: university textbooks
+  - en: flow sheet
+    vi: sơ đồ công nghệ
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: unit operation
+    vi: quá trình đơn vị
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: control volume
+    vi: thể tích kiểm soát
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mass flow
+    vi: lưu lượng khối lượng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: molar flow
+    vi: lưu lượng mol
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: basis of a calculation
+    vi: cơ sở tính toán
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: steady state
+    vi: trạng thái dừng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: accumulation
+    vi: sự tích luỹ
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: degrees of freedom of a balance
+    vi: số bậc tự do của bài toán cân bằng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: excess air
+    vi: không khí dư
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: atom balance
+    vi: cân bằng nguyên tử
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: recycle
+    vi: dòng tuần hoàn
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: single-pass conversion
+    vi: độ chuyển hoá một lượt
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: purge
+    vi: dòng xả
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bypass
+    vi: dòng đi tắt
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: relative humidity
+    vi: độ ẩm tương đối
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: humidity ratio
+    vi: dung ẩm
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: dew point
+    vi: điểm sương
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bubble point
+    vi: điểm sôi bọt
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: flash separation
+    vi: bay hơi tức thời
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: energy balance
+    vi: cân bằng năng lượng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: specific enthalpy
+    vi: enthalpy riêng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: sensible heat
+    vi: nhiệt hiện
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: latent heat
+    vi: nhiệt ẩn
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: shaft work
+    vi: công trên trục
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: heating value
+    vi: nhiệt trị
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: adiabatic flame temperature
+    vi: nhiệt độ ngọn lửa đoạn nhiệt
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean time in a tank
+    vi: thời gian lưu trung bình
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: tear stream
+    vi: dòng cắt
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fixed-point iteration
+    vi: phép lặp điểm bất động
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: capital cost
+    vi: chi phí đầu tư
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: operating cost
+    vi: chi phí vận hành
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: external cost
+    vi: chi phí ngoại ứng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # T3 Green Chemistry
   - en: life cycle assessment
     vi: đánh giá vòng đời
