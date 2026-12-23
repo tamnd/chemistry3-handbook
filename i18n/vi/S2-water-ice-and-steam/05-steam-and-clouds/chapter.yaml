@@ -1,11 +1,11 @@
 title: Hơi nước và những đám mây
-budget: 16
+budget: 24
 concepts: []
 figures: [s2-05-white-glasses, s2-05-kitchen-far-away, s2-05-spout-large, s2-05-cloud-near, s2-05-three-clouds, s2-05-fog-on-hair, s2-05-breath-in-winter, s2-05-cloud-over-tea, s2-05-not-a-cloud-of-water, s2-05-lab-spoon-steps, s2-05-lab-two-spoons, s2-05-drops-on-the-spoon, s2-05-problem-point-to-steam, s2-05-problem-which-are-drops, s2-05-problem-mixed-story, s2-05-problem-window]
 sims: []
 data: []
 sources: [poisoncontrolfirstaid2026, wikipediasteam2026, wikipediacloud2026, wikipediafog2026, wikipediacirrus2026, nhsburns2026]
 source: content/S2-water-ice-and-steam/05-steam-and-clouds/chapter.yaml
-source_hash: 3f5102ec
+source_hash: c3e2b359
 translator: agent:vi-2026-12
 reviewed_by: ""
