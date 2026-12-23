@@ -1,0 +1,50 @@
+# P3, chapter 3. The calorimeter, cut through its middle, which the reader turns and puts together part by part. The still picture is
+# figs/P3/p3-03-bomb-3d.py. A drawing for the idea, with no real sizes. The heat capacities are those of the page of 1913 in
+# Dickinson 1915: 3094.0 g of water with 4.181 J/(g K), the vessel as 276.4 g of water, all together 14,306 J/K.
+inputs:
+  - key: parts
+    label: {en: "Parts inside the border", vi: "Các phần bên trong ranh giới"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -65
+    max: 65
+    step: 5
+    start: -30
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 44
+    step: 2
+    start: 22
+readout:
+  - key: cap
+    label: {en: "Heat for one kelvin", vi: "Nhiệt để ấm lên một kelvin"}
+    unit: "J/K"
+    digits: 0
+say:
+  sample:
+    en: "The sample in its cup, under the wire that lights it. It weighs one or two grams, so it hardly counts. What has to hold the oxygen?"
+    vi: "Mẫu trong chén nhỏ, dưới sợi dây dùng để đốt nó. Mẫu chỉ nặng một hai gam nên gần như không đáng kể. Cái gì phải giữ được oxygen?"
+  vessel:
+    en: "The thick steel vessel round the sample. It has to stand the pressure. Where does the heat go next?"
+    vi: "Bình thép dày bao quanh mẫu. Nó phải chịu được áp suất. Nhiệt sẽ đi đâu tiếp theo?"
+  water:
+    en: "Now the water. It takes nine tenths of the heat, much more than the steel. Something still has to stir it and to read it."
+    vi: "Bây giờ đến nước. Nước nhận chín phần mười lượng nhiệt, nhiều hơn thép rất nhiều. Vẫn còn thiếu thứ để khuấy và thứ để đo."
+  all:
+    en: "The bucket, the stirrer and the thermometer get warm too. Now everything that gets warm is inside the border."
+    vi: "Thùng, que khuấy và nhiệt kế cũng ấm lên. Bây giờ mọi thứ ấm lên đều nằm trong ranh giới."
+# By hand: 276.4 x 4.181 = 1155.6, with 3094.0 x 4.181 = 12936.0 that is 14091.6, and the page of 1913 has 14306.
+checks:
+  - in: {parts: 1, turn: 0, tilt: 0}
+    out: {cap: 0, say: sample}
+  - in: {parts: 2, turn: 40, tilt: 30}
+    out: {cap: 1155.6284, say: vessel}
+  - in: {parts: 3, turn: -65, tilt: 44}
+    out: {cap: 14091.6424, say: water}
+  - in: {parts: 4, turn: -30, tilt: 22}
+    out: {cap: 14306, say: all}
