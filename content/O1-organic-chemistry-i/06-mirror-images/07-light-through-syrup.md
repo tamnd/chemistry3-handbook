@@ -17,7 +17,7 @@ Take an hour. An adult is there from the first step to the last. You need a tabl
 ::: safety
 
 - **Before you begin:** write down the emergency number and the number of the poison centre of your country.
-- **Who is there:** an adult is at the table from the first step to the last. No child under six years is at the table or alone with it, and animals stay away.
+- **Who is there:** an adult is at the table from the first step to the last. No child under six years is at the table, and none is left near it without an adult. Animals stay away.
 - **Safety glasses:** everybody at the table wears them, from the filling until the glass is empty. Your eye is straight above the glass while you read.
 - **Water and electricity:** the screen runs on its battery. The cable is out of the wall and out of the screen during the whole lab. The screen lies in the closed bag, and the glass stands on it only while you read an angle. All pouring happens on the tray, at the other end of the table, and the screen is switched off while you pour. If the screen gets hot, smells or swells, nobody touches it, everybody leaves the room, and an adult calls the emergency number.
 - **If something spills:** switch the screen off, take it out of the wet place and dry the bag before you open it. A screen that got wet inside is not charged again before somebody who knows such things has looked at it.
