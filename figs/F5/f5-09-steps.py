@@ -42,8 +42,8 @@ def below_zero(c):
     u, v = p.at(-0.5, 0)
     c.text((u, v + 0.5), STRUT + "next guess", color=LOST)
     c.text((u, v + 0.95), STRUT + "$-0.5$", color=LOST)
-    u, v = p.at(1.72, 4.75)
-    c.text((u + 0.2, v + 0.9), STRUT + "tangent", color=LOST)
+    u, v = p.at(1.72, 4.44)
+    c.text((u, v + 0.48), STRUT + "tangent", color=LOST)
 
 
 @figure("f5-09-powers-as-a-ladder", size=(FULL * 0.8, 3.3), kind="drawing",
@@ -115,7 +115,7 @@ def paper_steps():
 
 
 @figure("f5-09-one-step-on-paper", size=(FULL, 1.7), kind="drawing",
-        alt="A table with two rows for the acetic acid. First guess minus 3: H plus 0.00100, HAc 0.0572, the sum misses by minus 0.0418, slope 0.266, step plus 0.158. Second guess minus 2.842: 0.00144, 0.1183, plus 0.0197, 0.548, minus 0.036. The new guess is minus 2.878.")
+        alt="A table with two rows for the acetic acid. First guess minus 3: H plus 0.00100, HAc 0.0571, the sum misses by minus 0.0419, slope 0.265, step plus 0.158. Second guess minus 2.842: 0.00144, 0.1183, plus 0.0197, 0.548, minus 0.036. The new guess is minus 2.878.")
 def on_paper(c):
     page(c, FULL, 1.7)
     rows, last = paper_steps()
@@ -196,7 +196,7 @@ def fourteen(c):
     c.text((u, v - 0.55), STRUT + "it climbs, one rung for each step", color=RAW)
     for k, words in ((10, "0.11"), (11, "0.011"), (12, "0.0001"), (13, power(-8)), (14, "a rounding error is left")):
         u, v = p.at(*pts[k])
-        end(c, u - 0.2, v - 0.05, words, size=FINE)
+        end(c, u - 0.15, v - (0.33 if k < 14 else 0.05), words, size=FINE)
     u, v = p.at(6.9, -9)
     c.text((u - 1.6, v), STRUT + "twice as many right digits", color=GOOD)
     c.text((u - 1.6, v - 0.45), STRUT + "with each step", color=GOOD)

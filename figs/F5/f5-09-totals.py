@@ -27,12 +27,19 @@ def one_after_another(c):
     stones = {1: (7.0, 1.4), 2: (9.7, 1.4), 0: (9.7, 4.9), 3: (12.4, 1.4), 4: (12.4, 4.9)}
     words = {"CaHCO3+": (7.6, 3.3), "HCO3-": (9.7, 3.15), "HPO4-2": (11.8, 3.15), "NH4+": (11.05, 5.75)}
     parts = {r[0]: r[3] for r in WELL}
-    for name, (x, y) in words.items():
+    half = {name: 0.88 if name == "CaHCO3+" else 0.72 for name in words}
+
+    def edge(p, q, w, h):
+        """The point where the way from p to q leaves the box around p."""
+        dx, dy = q[0] - p[0], q[1] - p[1]
+        t = min(w / abs(dx) if dx else 9, h / abs(dy) if dy else 9)
+        return p[0] + t * dx, p[1] + t * dy
+    for name, p in words.items():
         for k, n in enumerate(parts[name]):
             if n:
-                c.segment((x, y), stones[k], color="muted", width=1.2)
+                c.segment(edge(p, stones[k], half[name], 0.34), edge(stones[k], p, 0.575, 0.36), color="muted", width=1.2)
     for name, (x, y) in words.items():
-        w = 0.88 if name == "CaHCO3+" else 0.72
+        w = half[name]
         card(c, x - w, y - 0.34, x + w, y + 0.34, color=CHOSEN, fill="white", width=1.1)
         c.text((x, y), STRUT + nice(TEX[name]), color=CHOSEN)
     for k, (x, y) in stones.items():
@@ -92,14 +99,15 @@ def total_h(c):
         c.text((v + 0.15, zero + (1.65 if total > 0 else 0.35 if total == 0 else -1.65)), STRUT + ("$+1$" if total > 0 else "$0$" if total == 0 else "$-1$"), color=colour)
         c.text((x + 1.3, 0.85), STRUT + r"$[\mathrm{H^+}] = 10^{%d}$ mol/L" % round(lg[0]))
         c.text((x + 1.3, 0.35), STRUT + "above zero", size=FINE, color=GOOD)
-    c.text((6.73, 5.5), STRUT + "bars: total of " + nice("H^+") + " in mmol/L", size=FINE, color=RAW)
+    c.text((7.85, 5.45), STRUT + "bars: total of " + nice("H^+"), size=FINE, color=RAW)
+    c.text((7.85, 5.0), STRUT + "in mmol/L", size=FINE, color=RAW)
 
 
 @figure("f5-09-count-the-unknowns", size=(FULL, 2.3), kind="drawing",
         alt="On the left fifteen empty circles, the unknown amounts. In the middle five totals and ten constants, fifteen equations. An arrow leads to the right, where only five circles are left, one for each stone, and from them fifteen filled circles follow.")
 def count(c):
     page(c, FULL, 2.3)
-    for x, words in ((1.75, "15 unknowns"), (5.7, "15 equations"), (11.2, "5 are enough")):
+    for x, words in ((1.75, "15 unknowns"), (5.7, "15 equations"), (10.88, "5 are enough")):
         c.text((x, 5.4), STRUT + words, color=CHOSEN)
     for k in range(15):
         c.circle((0.55 + 0.6 * (k % 5), 4.45 - 1.15 * (k // 5)), 0.23, n=40, fill="white", color="ink", width=1.1)
@@ -107,21 +115,21 @@ def count(c):
     c.text((1.75, 1.2), STRUT + "how much of each?", size=FINE, color=RAW)
     card(c, 4.0, 3.35, 7.4, 4.8, fill=tint(CHOSEN, 0.9), color=CHOSEN)
     c.text((5.7, 4.35), STRUT + "10 constants")
-    c.text((5.7, 3.8), STRUT + "one for each other word", size=FINE)
+    c.text((5.7, 3.8), STRUT + "for the other words", size=FINE)
     card(c, 4.0, 1.55, 7.4, 3.0, fill=tint(GOOD, 0.9), color=GOOD)
     c.text((5.7, 2.55), STRUT + "5 totals")
     c.text((5.7, 2.0), STRUT + "one for each stone", size=FINE)
     c.text((3.62, 3.2), STRUT + "$=$", size="Large")
-    c.arrow((7.7, 3.2), (8.5, 3.2), color="ink", width=2.0)
+    c.arrow((7.6, 3.2), (8.35, 3.2), color="ink", width=2.0)
     for k in range(5):
-        x = 9.15 + 0.98 * k
-        tile(c, x, 4.3, k, w=0.93, h=0.66, size=FINE)
+        x = 9.02 + 0.93 * k
+        tile(c, x, 4.3, k, w=0.88, h=0.66, size=FINE)
         c.text((x, 3.6), "?")
-    c.arrow((11.1, 3.3), (11.1, 2.75), color="ink", width=1.6)
+    c.arrow((10.88, 3.3), (10.88, 2.75), color="ink", width=1.6)
     for k in range(15):
-        c.circle((9.75 + 0.67 * (k % 5) - 0.0, 2.35 - 0.52 * (k // 5)), 0.17, n=36, fill=tint(CHOSEN, 0.4), color=CHOSEN, width=0.9)
-    c.text((11.1, 0.75), STRUT + "all others follow", size=FINE, color=RAW)
-    c.text((11.1, 0.3), STRUT + "from the constants", size=FINE, color=RAW)
+        c.circle((9.54 + 0.67 * (k % 5), 2.35 - 0.52 * (k // 5)), 0.17, n=36, fill=tint(CHOSEN, 0.4), color=CHOSEN, width=0.9)
+    c.text((10.88, 0.75), STRUT + "all others follow", size=FINE, color=RAW)
+    c.text((10.88, 0.3), STRUT + "from the constants", size=FINE, color=RAW)
 
 
 @figure("f5-09-charge-as-a-check", size=(FULL, 2.3), kind="graph",

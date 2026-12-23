@@ -70,16 +70,16 @@ def shares(c):
         w = [10 ** (k - n * ph) for k, n in zip(lg, (3, 2, 1, 0), strict=True)]
         return [100 * v / sum(w) for v in w]
     assert abs(part(7)[2] - 38.3) < 0.05 and abs(part(12)[3] - 31.07) < 0.01 and part(13)[3] > 80 > 20 > part(13)[2]
-    names = (("H_3PO_4", RAW, "dotted", 1.25, 60), ("H_2PO_4^-", CHOSEN, "solid", 4.7, 90), ("HPO_4^{2-}", GOOD, "dashed", 9.8, 90), ("PO_4^{3-}", LOST, "solid", 13.4, 72))
+    names = (("H_3PO_4", RAW, "dotted", 3.8, 15), ("H_2PO_4^-", CHOSEN, "solid", 4.7, 90), ("HPO_4^{2-}", GOOD, "dashed", 9.8, 90), ("PO_4^{3-}", LOST, "solid", 13.4, 72))
     for j, (tex, colour, dash, x, y) in enumerate(names):
         p.line([(1 + 13 * k / 260, part(1 + 13 * k / 260)[j]) for k in range(261)], color=colour, dash=dash, width=2.0)
         u, v = p.at(x, y)
-        c.text((u, v) if j != 0 else (u + 0.35, v), STRUT + nice(tex), color=colour)
+        c.text((u, v), STRUT + nice(tex), color=colour)
     for x in (lg[0] - lg[1], lg[1] - lg[2], lg[2] - lg[3]):
         q = part(x)
         u, v = p.at(x, max(q))
         c.point((u, v), color="ink", r=2.0)
-        c.text((u, v + 0.42), STRUT + f"{x:.2f}", size=FINE)
+        say(c, u + 0.25, v, f"{x:.2f}", size=FINE)
 
 
 @figure("f5-09-drip-the-acid", size=(FULL, 2.9), kind="graph",
@@ -96,7 +96,7 @@ def drip(c):
     top = Plot(c, (1.2, 3.85, 9.3, 6.65), (0, 5), (3, 8))
     low = Plot(c, (1.2, 1.2, 9.3, 3.15), (0, 5), (0, 4.6))
     top.axes(range(6), (3, 4, 5, 6, 7, 8), "", "pH", fx=lambda v: "", grid=True)
-    low.axes(range(6), (0, 2, 4), "acid added, in mmol/L", "", grid=True)
+    low.axes(range(6), (0, 2, 4), "acid added, in mmol/L", "mmol/L", grid=True)
     top.line([(a, ph) for a, ph, _, _ in data], color=CHOSEN, width=2.2)
     low.line([(a, h) for a, _, h, _ in data], color=GOOD, width=2.0)
     low.line([(a, g) for a, _, _, g in data], color=LOST, width=2.0, dash="dashed")
@@ -110,10 +110,9 @@ def drip(c):
     say(c, x, 5.65, f"pH {at2[1]:.2f}", color=CHOSEN)
     say(c, x, 2.85, nice("HCO_3^-") + f"  {at2[2]:.2f} mmol/L", color=GOOD)
     say(c, x, 2.3, nice("CO_2") + f"  {at2[3]:.2f} mmol/L", color=LOST)
-    say(c, x, 1.55, "below: amounts in mmol/L", size=FINE, color=RAW)
-    u, v = low.at(0.25, 3.0)
+    u, v = low.at(0.15, 2.5)
     say(c, u, v, nice("HCO_3^-"), color=GOOD, size=FINE)
-    u, v = low.at(0.25, 1.1)
+    u, v = low.at(1.05, 0.45)
     say(c, u, v, nice("CO_2"), color=LOST, size=FINE)
 
 
@@ -142,7 +141,7 @@ def check_read(c):
         alt="Five cards in a row with arrows. Name: a word made of two tiles. Count: the total of a stone. Walk: a small ladder. Read: pH 7.6. Doubt: a question mark in the list.")
 def summary(c):
     page(c, FULL, 2.0)
-    cards = (("name", ["words from", "a few stones"], CHOSEN), ("count", ["what was put in", "is still there"], CHOSEN), ("walk", ["steps in", "logarithms"], CHOSEN), ("read", ["three", "sentences"], GOOD), ("doubt", ["list and", "constants"], LOST))
+    cards = (("name", ["words from", "a few stones"], CHOSEN), ("count", ["what went in", "is still there"], CHOSEN), ("walk", ["steps in", "logarithms"], CHOSEN), ("read", ["three", "sentences"], GOOD), ("doubt", ["list and", "constants"], LOST))
     for k, (name, words, colour) in enumerate(cards):
         x = 0.1 + 2.72 * k
         card(c, x, 0.2, x + 2.38, 4.9, color=colour, fill=tint(colour, 0.94), width=1.3)

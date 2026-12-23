@@ -65,19 +65,19 @@ def three_views(see, do, symbols):
     see.path([(2.9, 7.4), (2.9, 1.6), (7.1, 1.6), (7.1, 7.4)], color="ink", width=1.5)
     see.text((5, 0.75), STRUT + "clear and colourless", size=FINE)
     hco3 = {"HCO3-": [("C", 0, 0), ("O", 0.0, 0.78), ("O", -0.675, -0.39), ("O", 0.675, -0.39), ("H", 1.25, -0.02)]}
-    ch.molecule(do, (1.6, 7.3), "Ca^2+", r=0.7)
-    ch.molecule(do, (2.0, 2.2), "Ca^2+", r=0.7)
-    ch.molecule(do, (3.75, 2.75), "HCO3-", r=0.62, shapes=hco3, turn=20)
-    ch.molecule(do, (7.3, 7.35), "HCO3-", r=0.62, shapes=hco3, turn=-30)
-    ch.molecule(do, (4.6, 5.2), "CO2", r=0.62, turn=35)
+    ch.molecule(do, (1.4, 7.3), "Ca^2+", r=0.62)
+    ch.molecule(do, (2.05, 2.95), "Ca^2+", r=0.62)
+    ch.molecule(do, (3.5, 3.15), "HCO3-", r=0.52, shapes=hco3, turn=20)
+    ch.molecule(do, (7.3, 7.2), "HCO3-", r=0.52, shapes=hco3, turn=-30)
+    ch.molecule(do, (3.8, 7.2), "CO2", r=0.52, turn=35)
     ch.molecule(do, (7.9, 3.4), "NH4+", r=0.62, turn=20)
-    do.circle((2.85, 2.5), 1.95, color=CHOSEN, width=1.0, dash="dashed")
-    do.text((6.2, 1.35), STRUT + "a pair", size=FINE, color=CHOSEN)
+    do.circle((3.1, 3.2), 2.2, color=CHOSEN, width=1.0, dash="dashed")
+    do.text((6.3, 1.7), STRUT + "a pair", size=FINE, color=CHOSEN)
     do.text((5, 0.55), STRUT + "water is not drawn", size=FINE, color=RAW)
     for y, name, stones in ((7.4, "HCO3-", (0, 2)), (5.6, "CO2", (0, 0, 2)), (3.8, "NH4+", (0, 4)), (2.0, "CaHCO3+", (1, 0, 2))):
-        symbols.text((0.4, y), STRUT + nice(TEX[name]), pos="right", gap=0, size=FINE)
+        symbols.text((0.2, y), STRUT + nice(TEX[name]), pos="right", gap=0, size=FINE)
         for k, s in enumerate(stones):
-            tile(symbols, 4.35 + 2.15 * k, y, s, w=1.95, h=1.25, size=FINE)
+            tile(symbols, 4.8 + 1.95 * k, y, s, w=1.9, h=1.25, size=FINE)
     symbols.text((5, 0.55), STRUT + "words from a few letters", size=FINE, color=RAW)
 
 

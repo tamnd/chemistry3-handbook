@@ -14,7 +14,7 @@ LG = {r[0]: r[2] for r in WELL}
 
 
 @figure("f5-09-two-tables-two-answers", size=(FULL, 2.7), kind="graph",
-        alt="Left, bars for the change of the pH when one constant is doubled: hydrogencarbonate minus 0.23, carbon dioxide plus 0.24, H2PO4 minus plus 0.02, CaCO3 minus 0.04, CaHCO3 plus 0.00, and all ten less water plus 0.01. Right, the share of the calcium with a partner: 7.8 percent with 11.435 and 3.4 percent with 6.27.")
+        alt="Left, bars for the change of the pH when one constant is doubled: hydrogencarbonate minus 0.23, carbon dioxide plus 0.24, H2PO4 minus plus 0.02, CaCO3 minus 0.03, CaHCO3 plus 0.00, and all ten less water plus 0.01. Right, the share of the calcium with a partner: 7.8 percent with 11.435 and 3.4 percent with 6.27.")
 def two_answers(c):
     page(c, FULL, 2.7)
     rows = []
@@ -35,6 +35,8 @@ def two_answers(c):
         box(c, a, y - 0.2, max(b, a + 0.03), y + 0.2, tint(CHOSEN if k < 5 else GOOD, 0.5), CHOSEN if k < 5 else GOOD, 0.9)
         if v >= 0:
             say(c, b + 0.12, y, f"${v:+.2f}$", size=FINE)
+        elif v > -0.005:
+            say(c, zero + 0.15, y, "0.00", size=FINE)
         else:
             end(c, a - 0.12, y, f"${v:+.2f}$", size=FINE)
     c.segment((zero, 0.95), (zero, 5.55), color="ink", width=0.9)
@@ -135,7 +137,7 @@ def found(c):
     say(c, 0.95, 5.1, "it finds what is there", color=BAD)
     tick(c, 6.75, 5.1)
     say(c, 7.15, 5.1, "it shares out", color=GOOD)
-    for x0, into, out in ((0.1, ["the water"], ["names", "and amounts"]), (6.35, ["your names,", "your totals"], ["amounts for", "your names"])):
+    for x0, into, out in ((0.1, ["the water"], ["names", "and amounts"]), (6.5, ["your names,", "your totals"], ["amounts for", "your names"])):
         card(c, x0 + 2.05, 2.1, x0 + 3.8, 3.5, color="ink", fill="white", width=1.4)
         c.text((x0 + 2.92, 2.8), STRUT + "program")
         for k, words in enumerate(into):
@@ -168,7 +170,7 @@ def activities(c):
     well = 0.00587
     u, v = p.at(well, 3 * davies(well))
     c.point((u, v), color=GOOD, r=2.4)
-    say(c, u + 0.3, v + 0.1, f"the well water, ${3 * davies(well):.2f}$", color=GOOD)
+    say(c, u + 0.3, v + 0.36, f"the well water, ${3 * davies(well):.2f}$", color=GOOD)
     u, v = p.at(0.1, 3 * davies(0.1))
     c.point((u, v), color=CHOSEN, r=2.0)
     say(c, u + 0.15, v + 0.4, f"${3 * davies(0.1):.2f}$ at 0.1", color=CHOSEN)
@@ -203,7 +205,7 @@ def buffers(c):
         c.segment((d, y - 0.27), (d, y + 0.27), color=LOST, width=2.4, dash="dotted")
         c.point((a, y), color="ink", r=2.5)
         if k == 0:
-            c.text((a, y + 0.55), STRUT + "measured", size=FINE)
+            say(c, 3.7, y + 0.55, "measured", size=FINE)
             c.text((b, y + 0.55), STRUT + "with salt", size=FINE, color=CHOSEN)
             c.text((d, y + 0.55), STRUT + "without salt", size=FINE, color=LOST)
 
@@ -251,6 +253,8 @@ def glasses(c, filled):
                     box(c, x, y, x1, y + h, fill, "muted", 0.7)
                 if h > 0.45:
                     c.text(((x + x1) / 2, y + h / 2), STRUT + nice(tex[n]) + f" {100 * share[n]:.0f}", size=FINE)
+                elif h > 0.1:
+                    c.text(((x + x1) / 2, y + h + 0.22), STRUT + nice(tex[n]) + f" {100 * share[n]:.0f}", size=FINE)
                 y += h
             c.text(((x + x1) / 2, 5.95), STRUT + f"pH {-lg[0]:.2f}", color=CHOSEN)
             assert round(-lg[0], 2) == (1.79, 3.67, 5.03, 9.54)[k]
