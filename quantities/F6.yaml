@@ -1,0 +1,54 @@
+# F6 History of Chemistry to 1945 (quantities/README.md)
+#
+# F6 needs few signs. The mass m, the volume V, the density and the molar mass M come from F1. The entries here are the signs that are new in F6 or that have another meaning than in F1 (docs/plan/volumes/F6.md, Section 1). An atomic weight is a pure number on a scale, and the scale stands beside it on the page. The old units (once, grain, hundredweight) have no entry: a sum in them stands in a table. The writer of a chapter adds its own.
+
+- symbol: A
+  name: atomic weight on the scale of the chapter
+  dim: 1
+  unit: 1
+  home: F6
+- symbol: D
+  name: density of a gas or vapour on the scale where hydrogen is 2
+  dim: 1
+  unit: 1
+  home: F6
+- symbol: w
+  name: mass fraction of an element or a mineral
+  dim: 1
+  unit: 1
+  home: F6
+- symbol: c
+  name: specific heat on the scale where water is 1
+  dim: 1
+  unit: 1
+  home: F6/06-atoms-with-weights
+- symbol: V_\mathrm{at}
+  name: atomic volume, the volume of one mole of atoms in a solid element
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: F6/09-the-table
+- symbol: \lambda
+  name: wavelength of an X-ray line
+  dim: L
+  unit: m
+  home: F6/11-ions-rays-and-bonds
+- symbol: N
+  name: number of the place of an element, as Moseley wrote it
+  dim: 1
+  unit: 1
+  home: F6/11-ions-rays-and-bonds
+- symbol: Q
+  name: number that Moseley computed from the frequency of a line
+  dim: 1
+  unit: 1
+  home: F6/11-ions-rays-and-bonds
+- symbol: n
+  name: number of units in a chain
+  dim: 1
+  unit: 1
+  home: F6/13-new-matter
+- symbol: \Pi
+  name: osmotic pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F6/13-new-matter
