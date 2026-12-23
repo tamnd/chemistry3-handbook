@@ -12,10 +12,10 @@ Walk along a ring of the length $L$, with $x$ as the way that you have gone. The
 A wave around a ring, drawn as a height over the ring. Left, three whole waves, and it closes. Right, three and a third, and it does not. The right one is no function on a ring.
 :::
 
-So a whole number of *whole* waves must fit, $L = \lambda, 2\lambda, 3\lambda, \ldots$ In the box half a wave was enough. Put $\lambda = L/j$ into @eq:box-motion.
+So a whole number of *whole* waves must fit, $L = \lambda, 2\lambda, 3\lambda, \ldots$ In the box half a wave was enough.
 
-::: law law:box-ring (Levels of a ring) {evidence=kuhn1949 lean="none: a whole number of waves put into the energy of motion"}
-An electron on a flat ring of the length $L$ has the levels
+::: derivation der:box-ring (Levels of a ring) {lean="none: a whole number of waves put into the energy of motion"}
+With $m_\mathrm{e}v = h/\lambda = jh/L$ an electron on a flat ring of the length $L$ has the levels
 $$ E_j = \frac{j^2h^2}{2m_\mathrm{e}L^2}, \qquad j = 0, \pm 1, \pm 2, \ldots $$ {#eq:box-ring}
 :::
 

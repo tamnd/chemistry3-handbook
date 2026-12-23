@@ -8,7 +8,7 @@ The curve of the last section did a thing that no ball does. It went into the wa
 
 Inside a wall $V$ is larger than $E$, and in a flat wall both are fixed numbers. So the bend is a positive multiple of the height. Which function has a second derivative that is a positive multiple of itself? You know one from F1: $\mathrm{e}^{-\kappa x}$. Its first derivative is $-\kappa\mathrm{e}^{-\kappa x}$, and its second one is $\kappa^2\mathrm{e}^{-\kappa x}$. Put it into @eq:box-wave-equation, and $\kappa$ is fixed.
 
-::: law law:box-decay (The tail in a wall) {evidence=binnig1986 lean="none: an exponential function put into the wave equation"}
+::: law law:box-decay (The tail in a wall) {evidence=xp:box-march-night lean="none: an exponential function put into the wave equation"}
 Where the potential energy $V$ is flat and higher than the energy $E$, the wave function falls as
 $$ \psi(x) = \psi(0)\,\mathrm{e}^{-\kappa x}, \qquad \kappa = \frac{\sqrt{2m_\mathrm{e}(V - E)}}{\hbar}. $$ {#eq:box-decay}
 With energies in eV it is $\kappa = 5.12\sqrt{V - E}$ for each nanometre.
@@ -85,7 +85,11 @@ $$ \mathrm{e}^{-2 \times 10.87 \times 0.1} = \qty{0.114}{} $$
 of what it was. The step of one atomic layer of a metal is about 0.2 nm high. On it the current changes by a factor of 77.
 :::
 
-Gerd Binnig and Heinrich Rohrer built the instrument in Zürich. In their Nobel lecture they tell of the night of 16 March 1981, when they got their first clear exponential curve of the current against the distance. They took it at night, since everything that shakes the building shakes the needle. As a rule of thumb they give a factor of ten for each ångström, that is for 0.1 nm [@binnig1986]. In @fig:box-current-falls-by-ten this is a straight line, and its slope tells the height of the wall: a factor of ten means 5.05 eV.
+::: experiment xp:box-march-night (The current over a gap)
+Gerd Binnig and Heinrich Rohrer moved a metal needle toward a metal surface in Zürich and measured the current. In the night of 16 March 1981 they got their first clear exponential curve of the current against the distance. They worked at night, because vibrations move the needle. As a rule they give a factor of ten for each 0.1 nm of the gap [@binnig1986].
+:::
+
+In @fig:box-current-falls-by-ten this rule is a straight line, and its slope tells the height of the wall: a factor of ten means 5.05 eV. This is the right size for a metal.
 
 ::: figure fig:box-current-falls-by-ten {fig=q1-02-current-falls-by-ten width=0.85}
 The current against the change of the gap, on a scale where each line is a factor of ten. Computed for three heights of the wall. The dashed line is the rule of Binnig and Rohrer.

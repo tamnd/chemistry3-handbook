@@ -78,7 +78,7 @@ Between 0.27 and 0.28 there is an energy for which the curve does neither of the
 A curve for one trial energy. On the web page you change the energy until its tail lies down. You will not hit it exactly, and the curve will run away farther out. A computer has the same trouble.
 :::
 
-How good is a pencil? A computation with very small steps gives 0.2718 eV. We are 1 % too high. The step is the reason. With steps of 0.10 nm the error is 3.5 %, and with 0.025 nm it is 0.26 %. Half the step gives about a quarter of the error.
+How good is a pencil? A computation with ten thousand steps gives 0.2718 eV. We are 1 % too high. The step is the reason. With steps of 0.10 nm the error is 3.5 %, and with 0.025 nm it is 0.26 %. Half the step gives about a quarter of the error.
 
 ## All levels of the well {#sec:box-soft-levels}
 

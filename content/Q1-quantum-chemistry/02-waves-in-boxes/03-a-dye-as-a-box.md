@@ -2,7 +2,7 @@
 title: A dye as a box
 ---
 
-Now to the four glasses. We need a length and a number of electrons. Both are in the formula of the molecule.
+Now to the four glasses. We need two things: how long the box is, and how many electrons are in it. Both are in the formula of the molecule.
 
 ## The chain and its electrons {#sec:box-chain}
 
@@ -62,7 +62,11 @@ A dye does not shine in the light that it takes. You see the rest (@fig:box-colo
 Which light the four dyes take out, and which colour is left for your eye. The bands are drawn with one invented width. Only their centres are measured.
 :::
 
-So "a longer chain looks redder" is wrong, and "a longer chain *takes* redder light" is right. The colour in the glass walks the other way round: yellow, purple, blue-green.
+So "a longer chain looks redder" is wrong, and "a longer chain *takes* redder light" is right. The colour in the glass walks the other way round: yellow, purple, blue-green. @fig:box-three-views-dye has the whole story of one glass on one line.
+
+::: figure fig:box-three-views-dye {fig=q1-02-three-views-dye width=1}
+The second dye in three views. Left, the colour in the glass. Middle, the chain with its cloud. Right, eight electrons in the levels of a box of 1.11 nm.
+:::
 
 ## Where the box fails {#sec:box-fails}
 
@@ -70,7 +74,7 @@ All four errors have the same sign. The computed jump is too large, so the box i
 
 *The walls.* No molecule has hard walls. The next section shows that a wave leaks into a soft wall. Then the box acts as if it were longer.
 
-*The ends.* The benzene rings at the ends are soft clouds, too. Kuhn saw that dyes with such rings need a longer box, and he added a constant piece to the length for them [@kuhn1949, footnote f]. How long is this piece? That is the data lab (@lab:box-the-dyes-of-kuhn).
+*The ends.* The benzene rings at the ends are soft clouds, too. Kuhn knew this. For these four dyes he made the box longer by a constant piece [@kuhn1949, footnote f]. How long is this piece? That is the data lab (@lab:box-the-dyes-of-kuhn).
 
 *The other electrons.* Six or twelve electrons share the box, and they push each other. The model does as if each one were by itself. This is its worst lie, and a longer box does not repair it. If only the ends were wrong, one extra length would mend all four dyes. @fig:box-where-the-box-fails shows that it does not.
 
