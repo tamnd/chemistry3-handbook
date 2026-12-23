@@ -1,0 +1,61 @@
+# P3, chapter 14. The reader moves the ratio of ATP to ADP and the phosphate and sees what 1 mol of ATP pays at 37 °C, from the standard
+# value of 31 kJ/mol. The start is the growing bacterium of the text, 3 mM over 0.4 mM. The band of living cells goes from 45 to
+# 65 kJ/mol and holds the two cells of the chapter, 48 and 63. The still picture is figs/P3/p3-14-cell-price.py.
+inputs:
+  - key: d
+    label: {en: "Ratio of ATP to ADP, as a power of ten", vi: "Tỉ số ATP trên ADP, viết theo số mũ của 10"}
+    min: -8
+    max: 4
+    step: 0.125
+    start: 0.875
+  - key: P
+    label: {en: "Phosphate", vi: "Phosphate"}
+    unit: mM
+    min: 1
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: more
+    label: {en: "The strengths add", vi: "Phần do nồng độ góp thêm"}
+    unit: kJ/mol
+    digits: 1
+  - key: pays
+    label: {en: "1 mol of ATP pays", vi: "1 mol ATP trả"}
+    unit: kJ/mol
+    digits: 1
+say:
+  back:
+    en: "The mixture is past its balance. ATP pays nothing, and to split it would cost energy."
+    vi: "Hỗn hợp đã vượt qua cân bằng. ATP không trả được gì, và muốn tách nó phải tốn năng lượng."
+  rest:
+    en: "The mixture is at its balance. The bonds of ATP are the same as ever, and it pays nothing."
+    vi: "Hỗn hợp đang ở cân bằng. Các liên kết của ATP vẫn như cũ, nhưng nó không trả được gì."
+  tired:
+    en: "ATP pays less than the standard value. The mixture is nearer to its balance than a living cell."
+    vi: "ATP trả ít hơn giá trị chuẩn. Hỗn hợp gần cân bằng hơn so với trong tế bào sống."
+  standard:
+    en: "ATP pays more than the standard value, and still less than in the cells of this chapter."
+    vi: "ATP trả nhiều hơn giá trị chuẩn, nhưng vẫn ít hơn trong các tế bào của chương này."
+  alive:
+    en: "Here ATP pays about as much as in a living cell. The energy lies in the distance from the balance."
+    vi: "Ở đây ATP trả xấp xỉ mức trong tế bào sống. Năng lượng nằm ở khoảng cách tới cân bằng."
+  beyond:
+    en: "ATP pays more than in the cells of this chapter. The mixture is farther from its balance than they are."
+    vi: "ATP trả nhiều hơn trong các tế bào của chương này. Hỗn hợp còn xa cân bằng hơn cả các tế bào ấy."
+# By hand for the start: ln(7.5) + ln(100) = 6.62, times 2.579 is 17.1, and 31 + 17.1 = 48.1 kJ/mol. The muscle at rest has 63.
+checks:
+  - in: {d: 0.875, P: 10}
+    out: {more: 17.071022243774067, pays: 48.07102224377407, say: alive}
+  - in: {d: 3, P: 4}
+    out: {more: 32.051601376903776, pays: 63.051601376903776, say: alive}
+  - in: {d: -7.25, P: 10}
+    out: {more: -31.173171053848314, pays: -0.17317105384831422, say: rest}
+  - in: {d: -4, P: 10}
+    out: {more: -11.875493734799356, pays: 19.124506265200644, say: tired}
+  - in: {d: -8, P: 20}
+    out: {more: -37.41392111814521, pays: -6.413921118145211, say: back}
+  - in: {d: -1, P: 10}
+    out: {more: 5.9377468673996745, pays: 36.937746867399674, say: standard}
+  - in: {d: 4, P: 1}
+    out: {more: 41.56422807179772, pays: 72.56422807179771, say: beyond}

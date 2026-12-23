@@ -1,0 +1,55 @@
+# P4, chapter 7. One meeting of two hard balls with the energy e and the aim b, in parts of the diameter d, against a threshold of 50 kJ/mol. The
+# energy along the line of the centres is e (1 - b^2). The still picture is figs/P4/p4-07-aim-and-energy.py: 100 kJ/mol and b = 0.5.
+inputs:
+  - key: e
+    label: {en: "Energy of the meeting (kJ/mol)", vi: "Năng lượng của lần gặp (kJ/mol)"}
+    min: 5
+    max: 200
+    step: 5
+    start: 100
+  - key: b
+    label: {en: "Distance past the centre, in diameters", vi: "Khoảng lệch khỏi tâm, tính theo đường kính"}
+    min: 0
+    max: 1.2
+    step: 0.05
+    start: 0.5
+readout:
+  - key: part
+    label: {en: "Energy along the line", vi: "Năng lượng dọc đường nối tâm"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: spot
+    label: {en: "Radius of the good spot, in diameters", vi: "Bán kính vùng tốt, tính theo đường kính"}
+    unit: ""
+    digits: 2
+  - key: disc
+    label: {en: "Good part of the disc", vi: "Phần tốt của đĩa"}
+    unit: "%"
+    digits: 0
+say:
+  good:
+    en: "{part} kJ/mol lie along the line, and that is enough. This meeting can react."
+    vi: "{part} kJ/mol nằm dọc đường nối tâm, và như vậy là đủ. Lần gặp này có thể phản ứng."
+  side:
+    en: "The energy is above 50, but only {part} kJ/mol lie along the line. The meeting fails because of its aim."
+    vi: "Năng lượng lớn hơn 50, nhưng chỉ {part} kJ/mol nằm dọc đường nối tâm. Lần gặp thất bại vì hướng bay lệch."
+  never:
+    en: "The whole energy is below 50 kJ/mol. No aim helps here."
+    vi: "Toàn bộ năng lượng nhỏ hơn 50 kJ/mol. Không hướng bay nào giúp được."
+  miss:
+    en: "The centres stay further apart than one diameter. The two do not touch."
+    vi: "Hai tâm luôn cách nhau hơn một đường kính. Hai phân tử không chạm nhau."
+# By hand: 100 x (1 - 0.25) = 75, and the root of 1 - 50/100 is 0.7071. 100 x (1 - 0.49) = 51, and 100 x (1 - 0.5625) = 43.75.
+checks:
+  - in: {e: 100, b: 0.5}
+    out: {part: 75.0, spot: 0.7071067811865476, disc: 50.00000000000001, say: good}
+  - in: {e: 100, b: 0.7}
+    out: {part: 51.0, spot: 0.7071067811865476, disc: 50.00000000000001, say: good}
+  - in: {e: 100, b: 0.75}
+    out: {part: 43.75, spot: 0.7071067811865476, disc: 50.00000000000001, say: side}
+  - in: {e: 45, b: 0}
+    out: {part: 45, spot: 0, disc: 0, say: never}
+  - in: {e: 55, b: 0.3}
+    out: {part: 50.050000000000004, spot: 0.3015113445777637, disc: 9.090909090909095, say: good}
+  - in: {e: 100, b: 1.1}
+    out: {part: 0, spot: 0.7071067811865476, disc: 50.00000000000001, say: miss}

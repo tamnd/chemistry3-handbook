@@ -29,7 +29,7 @@ Bạn làm ấm một mol nước đá từ 0 K đến nhiệt độ nóng chả
 | 80 | 12,82 | 180 | 25,75 | 273,15 | 37,77 |
 | 90 | 14,32 | 190 | 27,00 |   |   |
 
-Chúng đến từ một công thức [@iapws2009] được làm cho khớp với phép đo của nhiều phòng thí nghiệm. Một chương trình đã tính chúng, và cũng chương trình ấy cho ra đúng các giá trị thử mà tài liệu gốc in kèm. Bạn sẽ không thấy các con số tản mát, vì công thức thì không tản mát. Như thế không có nghĩa là chúng chính xác tuyệt đối: mỗi giá trị có thể sai khoảng 2 phần trăm.
+Chúng đến từ một công thức [@iapws2009] được làm cho khớp với phép đo của nhiều phòng thí nghiệm. Một chương trình đã tính chúng, và cũng chương trình ấy cho ra đúng các giá trị thử mà tài liệu gốc in kèm. Bạn sẽ không thấy các con số phân tán, vì công thức thì không phân tán. Như thế không có nghĩa là chúng chính xác tuyệt đối: mỗi giá trị có thể sai khoảng 2 phần trăm.
 
 **Việc của bạn.**
 
@@ -73,6 +73,6 @@ Nếu mỗi phân tử được chọn giữa hai tư thế thì $w$ bằng 2, v
 
 ## Điều mà phép cộng này không nói được {#sec:why-lab-limits}
 
-Một cột số trơn tru giấu đi lai lịch của nó. Tài liệu gốc nói rằng các giá trị đo được từ 60 K đến 100 K tản mát nhiều hơn mức mà các phòng thí nghiệm đã dự đoán. Những dải cao nhất trong bảng của bạn nằm đúng ở khoảng này, nên một thí nghiệm mới nên bắt đầu từ đó. Công thức cũng đã biết trước một giá trị của bảng cho entropy của nước khi nó được làm cho khớp, như @sec:why-ice-keeps đã nói. Muốn một phép thử thật sự độc lập, bạn cần các số đọc của một phòng thí nghiệm duy nhất. Bảng số năm 1936 nằm trong một bài báo không mở, và chúng tôi chưa nhìn thấy nó.
+Một cột số trơn tru giấu đi lai lịch của nó. Tài liệu gốc nói rằng các giá trị đo được từ 60 K đến 100 K phân tán nhiều hơn mức mà các phòng thí nghiệm đã dự đoán. Những dải cao nhất trong bảng của bạn nằm đúng ở khoảng này, nên một thí nghiệm mới nên bắt đầu từ đó. Công thức cũng đã biết trước một giá trị của bảng cho entropy của nước khi nó được làm cho khớp, như @sec:why-ice-keeps đã nói. Muốn một phép thử thật sự độc lập, bạn cần các số đo của một phòng thí nghiệm duy nhất. Bảng số năm 1936 nằm trong một bài báo không mở, và chúng tôi chưa nhìn thấy nó.
 
 Và dải màu thì rộng. Phép đếm đơn giản cho 3,37, phép đếm kĩ hơn cho 3,41, và cả hai đều nằm trong đó. Thí nghiệm này phân biệt được 3/2 với 2. Nó không phân biệt được 1,500 với 1,507.

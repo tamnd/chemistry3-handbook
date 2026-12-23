@@ -41,7 +41,7 @@ Tám điểm của năm 1900 trên hai tờ giấy, với một phỏng đoán �
 3. **Hai điểm.** Chỉ lấy điểm đầu và điểm cuối, rồi tính chu kì bán rã từ chúng.
 4. **Mọi điểm.** Hãy tìm đường thẳng tốt nhất và lấy $k$ cùng độ không đảm bảo của nó. Đổi ra chu kì bán rã. Độ không đảm bảo tương đối của chu kì bán rã bằng độ không đảm bảo tương đối của $k$.
 5. **Kết quả vững đến đâu?** Hãy tính lại mà không dùng hai điểm cuối. Chu kì bán rã xê dịch bao nhiêu?
-6. **Một phần nền không phân rã.** Giả sử dụng cụ luôn chỉ một dòng điện nhỏ 0,006, kể cả khi không có chất khí. Hãy trừ 0,006 khỏi mỗi số đọc rồi tính lại.
+6. **Một phần nền không phân rã.** Giả sử dụng cụ luôn chỉ một dòng điện nhỏ 0,006, kể cả khi không có chất khí. Hãy trừ 0,006 khỏi mỗi số đo rồi tính lại.
 7. **Kết luận của bạn.** Chu kì bán rã của bạn cách 55,8 s bao nhiêu lần độ không đảm bảo? Đó có phải là do phân tán không?
 
 :::
@@ -57,14 +57,14 @@ Các phần dư $d_i$ là phần còn lại của các điểm khi trừ đi đ�
 <!-- chb:allow U003 the points are written as pure numbers, as in the formula before -->
 $$ u(m) = \sqrt{\frac{1}{n-2}\,\frac{\sum_i d_i^2}{\sum_i (x_i - \bar{x})^2}}. $$ {#eq:lgs-lab-slope-error}
 
-Bảng tính trên máy tính có cả hai trong hàm LINEST. Độ không đảm bảo này biết về sự phân tán của các điểm, và không biết gì khác.
+Bảng tính trên máy tính có cả hai trong hàm LINEST. Độ không đảm bảo này chỉ tính đến sự phân tán của các điểm, không tính đến điều gì khác.
 
 ## So sánh
 
 Hãy tự làm trước đã. Chúng tôi tìm được những con số sau.
 
 - **Phỏng đoán.** Dòng điện gần bằng một nửa ở 62 s, và đi qua một phần tư trước 118 s. Vậy chu kì bán rã khoảng một phút. Bài báo cũng nói như thế.
-- **Tờ giấy kia.** Các logarit là 0; $-0{,}37$; $-0{,}67$; $-1{,}47$; $-1{,}97$; $-2{,}70$; $-3{,}19$ và $-4{,}02$. Chúng đi xuống dọc theo một đường thẳng (@fig:lgs-emanation-line). Phần dư lớn nhất đến 0,2. Đó là 20 % của số đọc, hơn mười lần so với phần dư ta thấy ở nước. Và chúng không nhảy lên nhảy xuống. Ba phần dư đầu dương, bốn phần dư tiếp theo âm, phần dư cuối lại dương. Vậy có thể các điểm nằm trên một đường hơi cong lên.
+- **Tờ giấy kia.** Các logarit là 0; $-0{,}37$; $-0{,}67$; $-1{,}47$; $-1{,}97$; $-2{,}70$; $-3{,}19$ và $-4{,}02$. Chúng đi xuống dọc theo một đường thẳng (@fig:lgs-emanation-line). Phần dư lớn nhất đến 0,2. Đó là 20 % của số đo, hơn mười lần so với phần dư ta thấy ở nước. Và chúng không nhảy lên nhảy xuống. Ba phần dư đầu dương, bốn phần dư tiếp theo âm, phần dư cuối lại dương. Vậy có thể các điểm nằm trên một đường hơi cong lên.
 - **Hai điểm.** Chúng cho 62,1 s.
 - **Mọi điểm.** $k = \qty{0.01145}{1/s}$ với độ không đảm bảo 0,00042, tức là 3,7 %. Chu kì bán rã là 60,6 s, với độ không đảm bảo 2,2 s.
 - *Khi bỏ hai điểm cuối*, chu kì bán rã là 53,8 s, với độ không đảm bảo 1,3 s. Nó đã xê dịch gấp ba lần mức mà lần tính đầu cho phép. Các điểm thấp nói to quá.
@@ -85,9 +85,9 @@ Cũng có thể có một ảnh hưởng chung. Nhưng không phải ảnh hư�
 | Một phần chất khí thoát ra qua các lỗ | Dốc hơn | Quá ngắn |
 | Một dòng điện nền không phân rã | Cong đi, và phần cuối được nâng lên | Quá dài |
 
-Chỉ dòng cuối cho kết quả lệch đúng chiều. Có thể đã có một dòng điện nền như thế không? Bài báo nói rằng trước khi chất khí đến, kim không nhúc nhích. Nhưng ở trang cuối, Rutherford báo một điều mới. Xạ khí làm cho các vật quanh nó trở nên phóng xạ, và điều đó kéo dài nhiều ngày. Có thể thành ống trụ của ông đã là một vật như thế.
+Chỉ hàng cuối cho kết quả lệch đúng chiều. Có thể đã có một dòng điện nền như thế không? Bài báo nói rằng trước khi chất khí đến, kim không nhúc nhích. Nhưng ở trang cuối, Rutherford báo một điều mới. Xạ khí làm cho các vật quanh nó trở nên phóng xạ, và điều đó kéo dài nhiều ngày. Có thể thành ống trụ của ông đã là một vật như thế.
 
-Và chẳng phải phần nền 0,006 đã cho đúng 55,8 s hay sao? Hãy cẩn thận ở đây. Chính ta *chọn* 0,006 để được như vậy. Với 0,009 các điểm còn nằm gần một đường thẳng hơn nữa, và khi đó chu kì bán rã là 53 s. Một con số mà bạn chọn để được một đáp án thì không chứng minh cho đáp án ấy. Tám điểm này không phân xử được. Chỉ cần thêm một số đọc là có thể: dòng điện trong chính ống trụ ấy sau khi đã thổi hết chất khí ra.
+Và chẳng phải phần nền 0,006 đã cho đúng 55,8 s hay sao? Hãy cẩn thận ở đây. Chính ta *chọn* 0,006 để được như vậy. Với 0,009 các điểm còn nằm gần một đường thẳng hơn nữa, và khi đó chu kì bán rã là 53 s. Một con số mà bạn chọn để được một đáp án thì không chứng minh cho đáp án ấy. Tám điểm này không phân xử được. Chỉ cần thêm một số đo là có thể: dòng điện trong chính ống trụ ấy sau khi đã thổi hết chất khí ra.
 
 ## Thay đổi một điều
 

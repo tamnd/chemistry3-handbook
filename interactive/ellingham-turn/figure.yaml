@@ -1,0 +1,50 @@
+# P3, chapter 14. The reader moves a temperature along the map of oxides and reads the order of the lines. A positive number of the
+# readout means that carbon can take the oxygen, with each gas at 1 bar. The still picture is figs/P3/p3-14-ellingham-turn.py.
+inputs:
+  - key: T
+    label: {en: "Temperature, <var>T</var>", vi: "Nhiệt độ, <var>T</var>"}
+    unit: K
+    min: 300
+    max: 1500
+    step: 20
+    start: 1000
+readout:
+  - key: coal
+    label: {en: "Lower line of carbon", vi: "Đường thấp hơn trong hai đường của carbon"}
+    unit: kJ
+    digits: 1
+  - key: tin
+    label: {en: "SnO₂ lies above carbon by", vi: "SnO₂ nằm trên carbon"}
+    unit: kJ
+    digits: 1
+  - key: iron
+    label: {en: "Wüstite lies above carbon by", vi: "Wüstite nằm trên carbon"}
+    unit: kJ
+    digits: 1
+  - key: zinc
+    label: {en: "ZnO lies above carbon by", vi: "ZnO nằm trên carbon"}
+    unit: kJ
+    digits: 1
+say:
+  copper:
+    en: "Only the oxides of copper and lead lie above carbon. Tin and all the others hold their oxygen."
+    vi: "Chỉ oxide của đồng và chì nằm trên carbon. Thiếc và các kim loại còn lại vẫn giữ oxygen của mình."
+  tin:
+    en: "Now carbon can take the oxygen of tin ore. The last oxygen of iron still stays."
+    vi: "Lúc này carbon lấy được oxygen của quặng thiếc. Phần oxygen cuối cùng của sắt vẫn còn ở lại."
+  iron:
+    en: "Now carbon can take the last oxygen of iron too. Zinc still holds its oxygen."
+    vi: "Lúc này carbon lấy được cả phần oxygen cuối cùng của sắt. Kẽm vẫn giữ oxygen của mình."
+  zinc:
+    en: "Now zinc gives way too. Aluminium and magnesium lie far below carbon."
+    vi: "Lúc này kẽm cũng phải nhường oxygen. Nhôm và magnesium vẫn nằm thấp hơn carbon rất xa."
+# By hand at 1000 K, from the table of the chapter: carbon has -399.8 (to CO), tin -367.3, wüstite -398.0 and zinc -495.4.
+checks:
+  - in: {T: 300}
+    out: {coal: -394.40544918998523, tin: -121.01129111438388, iron: -95.13662248404523, zinc: -246.02037309769264, say: copper}
+  - in: {T: 900}
+    out: {coal: -395.7, tin: 7.5, iron: -15.100000000000023, zinc: -121.30000000000001, say: tin}
+  - in: {T: 1000}
+    out: {coal: -399.8, tin: 32.5, iron: 1.8000000000000114, zinc: -95.59999999999997, say: iron}
+  - in: {T: 1300}
+    out: {coal: -452.0, tin: 146.60000000000002, iron: 93.39999999999998, zinc: 44.60000000000002, say: zinc}

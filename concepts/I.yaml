@@ -125,12 +125,12 @@
     vi: silicate
   forms:
     en: [silicates]
-  home: I1/08-carbon-to-lead
+  home: I1/08-carbon-to-lead/03-corners-that-meet
   prerequisites: [covalent-bond, ion]
 - id: catenation
   term:
     en: catenation
-  home: I1/08-carbon-to-lead
+  home: I1/08-carbon-to-lead/02-one-element-many-faces
   prerequisites: [bond-energy]
 - id: oxoacid
   term:

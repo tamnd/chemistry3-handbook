@@ -1,0 +1,5 @@
+"$time$": "$\\text{thời gian}$"
+"$amount, mol$": "$\\text{lượng chất, mol}$"
+"what was there at the start": "lượng có lúc đầu"
+"what is found": "lượng tìm thấy"
+"A graph of the amount against time with three layers, A, B and C. At the start they fill the height of 1 mol. Then their top sinks, and it ends near 0.71 mol. The gap up to 1 mol is marked with a question mark.": "Đồ thị lượng chất theo thời gian có ba lớp, A, B và C. Lúc đầu chúng lấp đầy độ cao 1 mol. Sau đó mép trên hạ xuống, và kết thúc ở gần 0,71 mol. Khoảng trống đến 1 mol có một dấu hỏi."

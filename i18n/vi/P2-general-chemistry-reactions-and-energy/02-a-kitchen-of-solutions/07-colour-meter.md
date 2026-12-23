@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này từ các con số của chương và từ một chương trình. Chưa có ai pha những cốc này. Mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này từ các con số của chương và từ một chương trình. Chưa có ai pha những cốc này. Mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 
@@ -93,7 +93,7 @@ Bảng sau cho ánh sáng ứng với vài con số. Ở khoảng giữa, hãy v
 
 1. **Độ hấp thụ.** Chia ánh sáng của cốc nước thường cho ánh sáng của cốc xanh. Logarit cơ số mười của thương ấy là $A$.
 2. **Thử máy đo.** Hai cốc nước thường phải cho $A = 0$. Nếu bức ảnh cuối cho quá 0,02 thì một bên nhận nhiều ánh sáng hơn. Hãy xoay tờ giấy hoặc dời các cốc, rồi chụp lại tất cả.
-3. **Đường thẳng.** Vẽ $A$ theo tỉ lệ $x$ của dung dịch gốc, tức số mililít trong 100 mL. Khớp một đường thẳng, có độ dốc $B$. Phần mềm bảng tính làm việc này bằng hàm LINEST, và hàm ấy cũng cho độ tản mát $s$ của các điểm.
+3. **Đường thẳng.** Vẽ $A$ theo tỉ lệ $x$ của dung dịch gốc, tức số mililít trong 100 mL. Khớp một đường thẳng, có độ dốc $B$. Phần mềm bảng tính làm việc này bằng hàm LINEST, và hàm ấy cũng cho độ phân tán $s$ của các điểm.
 4. **Vòng cung.** Vẽ khoảng lệch của từng điểm so với đường thẳng. Nếu hai đầu nằm thấp và khúc giữa nằm cao thì có ánh sáng lạc. Chỉ dùng các cốc nằm dưới chỗ uốn.
 5. **Cốc chưa biết.** Đọc tỉ lệ của nó từ đường thẳng. Độ không đảm bảo của nó là
 $$ u(x) = \frac{s}{B} \sqrt{1 + \frac{1}{N} + \frac{(x - \bar{x})^2}{\sum_i (x_i - \bar{x})^2}}. $$ {#eq:sol-read-back}

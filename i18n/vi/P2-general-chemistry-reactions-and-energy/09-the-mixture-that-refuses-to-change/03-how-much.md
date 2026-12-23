@@ -12,7 +12,7 @@ Hai dung dịch đệm có thể có cùng pH, mà một trong hai chịu thua c
 Các đường cong tính toán cho 100 mL nước, 100 mL dung dịch đệm có 1 mmol mỗi chất, và 100 mL dung dịch đệm có 10 mmol mỗi chất. Các dấu chấm đánh dấu chỗ lượng acid đã vào bằng đúng lượng base có sẵn.
 :::
 
-Hãy đi theo đường liền. Trong tám milimol đầu, nó nghiêng xuống từ từ, từ 4,76 đến 3,81, chưa đến một bậc. Rồi nó gãy. Từ 8 đến 11 mmol, nó rơi gần hai bậc, và sau đó cốc này cư xử như nước. Ở 11 mmol, pH của nó là 2,03, còn nước có 1 mmol thì có pH 2,00. Mười trong số mười một milimol đã được thu nhận, và milimol thứ mười một đến nơi thì không còn ai ở nhà.
+Hãy đi theo đường liền. Trong tám milimol đầu, nó nghiêng xuống từ từ, từ 4,76 đến 3,81, chưa đến một bậc. Rồi nó gãy. Từ 8 đến 11 mmol, nó rơi gần hai bậc, và sau đó pH của cốc này đi giống như trong nước. Ở 11 mmol, pH của nó là 2,03, còn nước có 1 mmol thì có pH 2,00. Mười trong số mười một milimol đã được thu nhận, và milimol thứ mười một đến nơi thì không còn ai ở nhà.
 
 Đường đứt có cùng hình dạng, nhưng hẹp hơn mười lần. Vậy đây là câu trả lời đầu tiên, và nó không cần phương trình nào. Một dung dịch đệm có bao nhiêu milimol base của cặp thì nhận được bấy nhiêu milimol acid mạnh, và có bao nhiêu milimol acid của cặp thì nhận được bấy nhiêu milimol base mạnh. Tỉ số cho biết pH đứng ở đâu. Lượng chất cho biết nó đứng ở đó được bao lâu.
 
