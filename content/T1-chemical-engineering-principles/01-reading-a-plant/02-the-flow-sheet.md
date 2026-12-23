@@ -73,7 +73,7 @@ Plants are often described in words. Your work is to turn the words into a sheet
 :::
 
 ::: figure fig:pla-text-to-drawing {fig=t1-01-text-to-drawing width=1 interactive=pla-text-to-drawing}
-The text about the waterworks beside its flow sheet. In the moving version each step takes one sentence and draws what it says.
+The text about the waterworks in four short sentences, with its flow sheet. In the moving version each step takes one sentence and draws what it says.
 :::
 
 The steps of this waterworks are the usual ones for water from a river: flakes, settling, a filter, and then a step against germs [@wikipediawaterpurification2026].
