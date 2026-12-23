@@ -92,7 +92,7 @@ This has large results. Every plant needs nitrogen atoms, and the air above the 
 
 You cannot take one bond of a molecule and weigh it. So how does anyone know the price of C=C? Take a whole molecule of ethene into single atoms, and measure the energy for that: 23.35 eV. The molecule has one C=C bond and four C-H bonds. A C-H bond costs 4.31 eV, one fourth of the price of taking methane into atoms. What is left is the share of the C=C bond:
 
-$$ 23.35 - 4 \times 4.31 = 6.11. $$
+$$ \qty{23.35}{} - 4 \times \qty{4.31}{} = \qty{6.11}{}. $$
 
 Such a share is an *average bond energy*. In this chapter "the price of a bond" is always this share. It is good for a bill, where you take all the old bonds apart and build all the new ones.
 

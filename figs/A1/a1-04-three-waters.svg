@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-04-three-waters from figs/A1/a1-04-three-waters.py, function bars; fig:spc-three-waters -->
-<metadata id="m3-figure">{"name": "a1-04-three-waters", "source": "figs/A1/a1-04-three-waters.py", "function": "bars", "labels": ["fig:spc-three-waters"], "sha256": "3dffc62ef517c10f44f96d975ba12151e51627cf26d2ade74cd21cf3a1b186f5", "kind": "graph", "alt": "Pairs of bars for three waters, plus and minus. Salt River: 10.22 and 10.18. Lemonade Spring: 21.94 from the metals and 12.6 from H+, striped, against 32.85. Red Mountain: 4.20 against 0.93 and 3.10 from OH-, striped."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-three-waters", "source": "figs/A1/a1-04-three-waters.py", "function": "bars", "labels": ["fig:spc-three-waters"], "sha256": "50e5256ba811af729a2ef9672e469244d1e1dfe6f75f0cf50af82c1d3a36ca9a", "kind": "graph", "alt": "Pairs of bars for three waters, plus and minus. Salt River: 10.22 and 10.18. Lemonade Spring: 21.94 from the metals and 12.6 from H+, striped, against 32.85. Red Mountain: 4.20 against 0.93 and 3.10 from OH-, striped."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

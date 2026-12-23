@@ -28,11 +28,11 @@ The salt that stays in the film, after one wash with 60 mL and after each of thr
 Dry sand holds 5.00 g of salt and keeps 6 mL of water. How much salt comes back with 60 mL of water, in one portion and in three?
 
 *One portion.* 6 mL of 60 mL stay, so the share that stays is
-$$ \frac{6}{60} = 0.100. $$
+$$ \frac{6}{60} = \qty{0.100}{}. $$
 A tenth of the salt, 0.50 g, stays in the sand, and 4.50 g come back.
 
 *Three portions of 20 mL.* After the first one 6 mL of 20 mL stay. Then 20 mL come to the 6 mL, and 6 mL of 26 mL stay, two times:
-$$ \frac{6}{20} \times \frac{6}{26} \times \frac{6}{26} = 0.016. $$
+$$ \frac{6}{20} \times \frac{6}{26} \times \frac{6}{26} = \qty{0.016}{}. $$
 Only 1.6 percent of the salt, 0.08 g, stays, and 4.92 g come back.
 :::
 
@@ -57,7 +57,7 @@ The share that is left after each wash with 20 mL, on a scale of equal factors. 
 :::
 
 The line answers the practical question: how often? You want 99 percent, so at most 0.01 may stay. For a film that is there from the start,
-$$ f^n \le 0.01 \quad\text{gives}\quad n \ge \frac{\log 0.01}{\log f} . $$
+$$ f^n \le \qty{0.01}{} \quad\text{gives}\quad n \ge \frac{\log \qty{0.01}{}}{\log f} . $$
 With $f = 0.23$ this is $2/0.64 = 3.1$. There is no tenth of a wash, so take four.
 
 Then is it best to take the water in many tiny portions? @fig:sep-one-three gives the answer for 60 mL.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure a1-06-error-salt-is-idle from figs/A1/a1-06-error-salt-is-idle.py, function idle; fig:act-idle -->
-<metadata id="m3-figure">{"name": "a1-06-error-salt-is-idle", "source": "figs/A1/a1-06-error-salt-is-idle.py", "function": "idle", "labels": ["fig:act-idle"], "sha256": "00aca4a83bb3fea075381eff7f234e778aae30458e5d6443d95677693217bbbd", "kind": "drawing", "sidecar": "c13e3b981aa914b7eaf27f1f0f4b385d897649c5e29531b518d338c600167ef4", "alt": "Left: a silver ion and a chloride ion alone, and under them potassium and nitrate crossed out. Right: the same two ions in a crowd of pale potassium and nitrate ions, more minus ions near the silver ion."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-error-salt-is-idle", "source": "figs/A1/a1-06-error-salt-is-idle.py", "function": "idle", "labels": ["fig:act-idle"], "sha256": "00aca4a83bb3fea075381eff7f234e778aae30458e5d6443d95677693217bbbd", "kind": "drawing", "sidecar": "de1a1875bbb75b98991156e79efd2724c8c374657644fc589dc16cfd5d0d618d", "alt": "Left: a silver ion and a chloride ion alone, and under them potassium and nitrate crossed out. Right: the same two ions in a crowd of pale potassium and nitrate ions, more minus ions near the silver ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

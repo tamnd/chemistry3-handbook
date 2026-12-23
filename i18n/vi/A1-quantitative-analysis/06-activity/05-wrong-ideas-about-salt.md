@@ -11,13 +11,13 @@ reviewed_by: ""
 ::: misconception mis:act-idle-salt (Ion không tham gia thì không làm gì)
 Bạn viết phương trình cho silver chloride trong potassium nitrate: $\ce{AgCl(s) <=> Ag+ + Cl-}$. Potassium và nitrate không đứng ở vế nào. Vậy muối không ảnh hưởng gì đến độ tan. Đúng không?
 
-Sabrina Sobel và Skyler Cohen viết một bài cho giáo viên để chống lại "lối nghĩ cứng nhắc" rằng lúc nào cũng có thể bỏ qua những ion như thế [@sobel2010]. Trong phản ứng của họ, ion copper với aluminium, ion chloride không tham gia làm thay đổi tốc độ, và lí do ở đó là một lí do khác chứ không phải đám đông. Joan Willey chỉ ra cách dạy ảnh hưởng của lực ion lên độ tan từ sớm, ngay trong khoá học đầu tiên [@willey2004]. Chúng tôi đã đọc phần tóm tắt của cả hai bài, và chúng không đưa ra con số nào về người học. Vậy chúng tôi không thể nói với bạn có bao nhiêu người nghĩ như thế. Chúng tôi chỉ có thể nói rằng các giáo viên thấy nó đáng viết một bài.
+Sabrina Sobel và Skyler Cohen viết một bài cho giáo viên để chống lại "lối nghĩ cứng nhắc" rằng lúc nào cũng có thể bỏ qua những ion như thế [@sobel2010]. Trong phản ứng của họ, ion đồng với nhôm, ion chloride không tham gia làm thay đổi tốc độ, và lí do ở đó là một lí do khác chứ không phải đám đông. Joan Willey chỉ ra cách dạy ảnh hưởng của lực ion lên độ tan từ sớm, ngay trong khoá học đầu tiên [@willey2004]. Chúng tôi đã đọc phần tóm tắt của cả hai bài, và chúng không đưa ra con số nào về người học. Vậy chúng tôi không thể nói với bạn có bao nhiêu người nghĩ như thế. Chúng tôi chỉ có thể nói rằng các giáo viên thấy nó đáng viết một bài.
 
 @fig:act-idle cho thấy phương trình bỏ sót điều gì. Phương trình nói ai đổi bạn. Nó không nói ai đứng gần. Khi dùng một hằng số, hãy hỏi cả hai (@sec:act-cloud).
 :::
 
 ::: figure fig:act-idle {fig=a1-06-error-salt-is-idle width=1}
-Bên trái: một ion silver như phương trình đã gạch bỏ cho thấy. Bên phải: chính ion ấy trong potassium nitrate. Muối không đổi bạn của ai, thế mà nó vẫn có mặt.
+Bên trái: một ion bạc như phương trình đã gạch bỏ cho thấy. Bên phải: chính ion ấy trong potassium nitrate. Muối không đổi bạn của ai, thế mà nó vẫn có mặt.
 :::
 
 ::: misconception mis:act-same-constant (Một hằng số giống nhau trong mọi dung dịch)

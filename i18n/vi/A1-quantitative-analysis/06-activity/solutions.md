@@ -66,7 +66,7 @@ Trong nước thật, ion sắt lấy hydroxide từ nước, còn magnesium và
 
 ::: solution exr:act-ammonium
 1. Ammonium 1 và 0. Acetic acid 0 và 1. Hydrogen phosphate 4 và 9.
-2. Các hiệu là $-1$, $+1$ và $+5$. Hiệu dương làm số đọc giảm, nên ammonium đi lên và hai acid kia đi xuống.
+2. Các hiệu là $-1$, $+1$ và $+5$. Hiệu dương làm số chỉ giảm, nên ammonium đi lên và hai acid kia đi xuống.
 3. Hydrogen phosphate, năm bậc. Ở 0,1 mol/L thì đó là hơn nửa đơn vị.
 :::
 
@@ -155,7 +155,7 @@ Hãy viết các điện tích bình phương của cả hai dạng theo $n$. $n
 :::
 
 ::: solution exr:act-odd-numbers
-1. Dạng base có điện tích $-n$. Hiệu của các bình phương là $n^2 - (n-1)^2 = 2n - 1$. Vậy số đọc giảm 1, 3 và 5 bậc. Bạn đã gặp chúng ở những quãng đường mà một hòn đá rơi đi được trong các khoảng thời gian bằng nhau, hết khoảng này đến khoảng khác: hiệu của các số chính phương là các số lẻ.
+1. Dạng base có điện tích $-n$. Hiệu của các bình phương là $n^2 - (n-1)^2 = 2n - 1$. Vậy số chỉ giảm 1, 3 và 5 bậc. Bạn đã gặp chúng ở những quãng đường mà một hòn đá rơi đi được trong các khoảng thời gian bằng nhau, hết khoảng này đến khoảng khác: hiệu của các số chính phương là các số lẻ.
 2. Ion oxonium có $z^2 = 1$ và cần $\gamma$ của riêng nó. Vậy là $2n - 1 + 1 = 2n$ bậc.
 3. Các điện tích là $+1$ và $0$, và hiệu là $0 - 1 = -1$. Số đọc đi lên một bậc.
 4. Gọi điện tích của acid là $z$. Khi đó $(z-1)^2 - z^2 = 1 - 2z = 0$ cho $z = \tfrac12$, và không ion nào có nửa điện tích. Nhưng bạn đến gần được bằng một hỗn hợp: một dung dịch đệm từ một acid có $z = 0$ và một acid có $z = +1$ dịch theo cả hai chiều cùng một lúc.

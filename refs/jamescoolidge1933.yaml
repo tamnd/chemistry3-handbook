@@ -10,3 +10,5 @@ pages: 825-835
 doi: 10.1063/1.1749252
 open: false
 note: "A function of thirteen terms that has the distance of the two electrons in it. We read the abstract."
+uses:
+  Q1/11: "The function with the distance of the two electrons in it."
