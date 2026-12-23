@@ -9,10 +9,10 @@ from _a2_02 import FULL, GREY, MASS, STRUT, balls, figure, page, plus
 def crowd(c):
     page(c, FULL, 3.4)
     c.rounded_rect(0.1, 2.75, 13.36, 8.5, 0.25, color="#64748B", width=1.8, fill="#FAFAF9")
-    dioxide = ((1.3, 7.5, 10), (4.6, 7.7, -30), (9.7, 7.6, 35), (3.0, 5.2, 70), (6.9, 5.6, 0), (10.6, 5.1, -20), (5.0, 3.7, 20), (12.2, 3.8, 50))
+    dioxide = ((1.3, 7.5, 10), (4.6, 7.4, -30), (9.7, 7.6, 35), (3.0, 5.2, 70), (6.9, 5.6, 0), (10.6, 5.1, -20), (5.0, 3.7, 20), (12.2, 3.8, 50))
     for x, y, s in dioxide:
         balls(c, "carbon-dioxide", x, y, 0.38, spin=s)
-        plus(c, x - 0.45, y + 0.62, 0.17, colour=MASS)
+        plus(c, x - 0.45, y + (0.62 if s >= 0 else 0.85), 0.17, colour=MASS)
     for x, y, a, b, s in ((7.3, 7.35, 20, 25, 0), (12.1, 6.7, 60, 20, 40), (1.5, 3.8, 10, 40, -15), (8.6, 3.85, 40, 20, 20)):
         balls(c, "propane", x, y, 0.36, turn=a, tilt=b, spin=s)
         plus(c, x - 0.85, y + 0.68, 0.17, colour=MASS)

@@ -23,7 +23,7 @@ def check_net(c):
         for f in ions:
             m = exact(f, True)
             c.segment((x(m), y), (x(m), y + 0.85), color="ink", width=1.8)
-            c.text((x(m) + (-0.42 if f == "N2" else 0.5 if f == "C2H5N" else 0), y + 1.15), STRUT + ("HNCO" if f == "CHNO" else tex(f)))
+            c.text((x(m) + {"N2": -0.42, "C2H5N": 0.5, "CH3N2": 0.42, "C3H7": 0.4}.get(f, 0), y + 1.15), STRUT + ("HNCO" if f == "CHNO" else tex(f)))
         for t in ticks:
             c.tick((x(t), y), (0, 1), length=5)
             c.text((x(t), y - 0.36), STRUT + f"{t:.2f}", color="mutedtext")

@@ -25,8 +25,13 @@ def two_balls(c):
         if 1.5 < y < 7.1:
             c.segment((line - (0.16 if j else 0.28), y), (line + (0.16 if j else 0.28), y), color="ink", width=0.9)
     c.text((line - 0.5, 4.75), STRUT + "0")
-    c.path([(3.1, 4.5), (6.4, 4.5), (8.0, 4.38), (9.5, 4.12), (line, 3.88)], color="#7C5A3A", width=1.4, dash="dashed")
-    c.path([(3.1, 4.5), (6.4, 4.5), (8.0, 4.05), (9.5, 3.05), (line, 2.1)], color="#64748B", width=1.4, dash="dotted")
+    a, b = 5.8, 7.1                                                     # in the wind the side speed grows, and then it stays
+
+    def way(off):
+        k = off / ((b - a) / 2 + line - b)
+        return [(a + (b - a) * i / 12, 4.5 - k * (b - a) / 2 * (i / 12) ** 2) for i in range(13)] + [(line, 4.5 - off)]
+    c.path([(3.1, 4.5), *way(0.62)], color="#7C5A3A", width=1.4, dash="dashed")
+    c.path([(3.1, 4.5), *way(2.4)], color="#64748B", width=1.4, dash="dotted")
     c.circle((line, 3.88), 0.2, n=40, color="ink", width=0.8, fill="#B98A5E")
     c.path([(line + 0.21 * (1 + 0.12 * (-1) ** i) * a, 2.1 + 0.21 * (1 + 0.12 * (-1) ** i) * b) for i, (a, b) in enumerate(
         ((1, 0), (0.87, 0.5), (0.5, 0.87), (0, 1), (-0.5, 0.87), (-0.87, 0.5), (-1, 0), (-0.87, -0.5), (-0.5, -0.87), (0, -1), (0.5, -0.87), (0.87, -0.5)))],

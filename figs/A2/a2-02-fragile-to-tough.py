@@ -2,7 +2,7 @@
 
 from _a2_02 import FULL, GREY, MASS, PALE, STRUT, Sheet, figure, molecules, page, record
 
-CARDS = (("DECANE", "decane", "decane", 142, (40, 150), (43, 142), 0.42), ("TOLUENE", "toluene", "methylbenzene", 92, (36, 98), (91,), 0.55),
+CARDS = (("DECANE", "decane", "decane", 142, (40, 150), (43, 142), 0.42), ("TOLUENE", "toluene", "methylbenzene", 92, (36, 106), (91,), 0.55),
          ("BENZENE", "benzene", "benzene", 78, (36, 84), (78,), 0.55))
 
 
