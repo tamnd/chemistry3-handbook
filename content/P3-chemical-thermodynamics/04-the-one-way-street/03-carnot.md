@@ -90,7 +90,7 @@ Every step of our round is balanced, so it can run backward. Backward it takes h
 - The new engine sends 50 J to the cold bath, and our round takes 60 J out of it. The cold bath loses 10 J.
 - The new engine does 50 J of work, and our round needs 40 J. So 10 J of work are left over.
 
-Heat from one bath became work, and nothing else happened. The sentence of Kelvin forbids it, so the offer is false. The numbers 50 and 40 do not matter: any share above that of our round leads to the same end. So no engine between two baths has a larger share than @eq:one-carnot, and all engines with a reversible round have the same one, with a gas or steam or alcohol inside. This was the answer to Carnot's second question. In his words, the motive power of heat "is independent of the agents employed to realize it" [@carnot1824, p. 68].
+Heat from one bath became work, and nothing else happened. The sentence of Kelvin forbids it, so the offer is false. The numbers 50 and 40 do not matter: any share above that of our round leads to the same end. So no engine between two baths has a larger share than @eq:one-carnot. If the other engine has a reversible round too, the two can change roles: our round drives, and the other one runs backward. Then its share cannot be smaller than ours either. So all engines with a reversible round have the same share, with a gas or steam or alcohol inside. This was the answer to Carnot's second question. In his words, the motive power of heat "is independent of the agents employed to realize it" [@carnot1824, p. 68].
 
 There is more in it than an answer for builders. If the ratio of the two heats is the same for every substance, it is a property of the two temperatures and of nothing else. So @eq:one-heat-ratio can serve as a thermometer that needs no substance. The kelvin rests on this, and the gas thermometer of Chapter 1 agrees with it, because the round above ran with a gas.
 
@@ -102,10 +102,10 @@ An engine with a share of 50 %, if there were one, drives the best round backwar
 
 How near do people come? @fig:one-real-power-stations has eight stations [@esposito2010]. The best of them turns 40 % of the heat into work, and its limit is 60 %. Most of them reach between 55 and 71 % of what the law allows. Only Calder Hall stays far below, with 39 %.
 
-This is the answer to the question from the start of the chapter. A river that takes 64 % of the heat of a station is not a sign of bad work. With steam of 581 K and a cold side of 288 K, at least half of the heat has to go to the cold side by law. A station has to deliver its work today, and so it cannot take the slowest path.
+This is the answer to the question from the start of the chapter. The coal station of the figure is West Thurrock. Of 1000 J of heat, 640 J went to the cold side. The law asks for $298/838$ of the heat, so 356 J have to go there, however good the engineers are. The other 284 J are the price of a station that has to deliver its work today.
 
 ::: figure fig:one-real-power-stations {fig=p3-04-real-power-stations width=1}
-The share of heat that became work in eight power stations, and the largest share between their two temperatures. The numbers are observed values that Esposito and others collected.
+The share of heat that became work in eight power stations, and the largest share between their two temperatures. West Thurrock burned coal, and the other seven are nuclear. The numbers are observed values from a table of Esposito and others. We left out the rows without a name, and Larderello, where the heat comes out of the ground.
 :::
 
 ## The engine that runs backward {#sec:one-heat-pump}

@@ -76,7 +76,7 @@ The line is flat at 273.15 K, where ice melts, and at 373.15 K, where water boil
 :::
 
 ::: solution exr:one-water-on-a-graph
-The line rises in a curve for ice and again for water, and it is flat twice: at 273.15 K while ice melts and at 373.15 K while water boils. There heat goes in and the temperature stays. The areas under the flat pieces are the heats: $273.15 \times (24.8 - 2.8) = 6010$ J and $373.15 \times (157.3 - 48.3) = 40700$ J. In words: molecules leave their places in the crystal, and later they leave each other, and both open many new ways at the same temperature.
+The line rises in a curve for ice and again for water, and it is flat twice: at 273.15 K while ice melts and at 373.15 K while water boils. There heat goes in and the temperature stays. The areas under the flat pieces are the heats: $273.15 \times (24.8 - 2.8) = 6010$ J and $373.15 \times (157.3 - 48.3) = 40{,}700$ J. In words: molecules leave their places in the crystal, and later they leave each other, and both open many new ways at the same temperature.
 :::
 
 ::: answer exr:one-heater-or-pump
@@ -94,7 +94,7 @@ The heater needs 7000 W. The pump needs $7000/3.5 = 2000$ W. Between 0 °C and 2
 :::
 
 ::: solution exr:one-steel-in-oil
-The steel gives $600 \times 760 = 456000$ J. Its entropy changes by $600\ln(313.15/1073.15) = -739$ J/K. The oil gains $456000/313.15 = +1456$ J/K. The total is $+717$ J/K, about half of what the oil gains. In the figure the area under each line is the heat, and both areas are the same. The oil takes it in at a low temperature, so its area is low and wide. The width that is left over is the new entropy.
+The steel gives $600 \times 760 = 456{,}000$ J. Its entropy changes by $600\ln(313.15/1073.15) = -739$ J/K. The oil gains $456{,}000/313.15 = +1456$ J/K. The total is $+717$ J/K, about half of what the oil gains. In the figure the area under each line is the heat, and both areas are the same. The oil takes it in at a low temperature, so its area is low and wide. The length that is left over on the axis of $S$, from 739 to 1456 J/K, is the new entropy.
 :::
 
 ::: answer exr:one-three-engines
@@ -141,6 +141,16 @@ The two logarithms add up to the formula. With the numbers of the lab it gives 2
 The end is $T = (T_1+T_2)/2$. Each part gives $mc\ln(T/T_1)$ and $mc\ln(T/T_2)$, and the sum of the logarithms is $\ln(T^2/(T_1T_2))$. This is the formula. For the sign look at $(T_1+T_2)^2 - 4T_1T_2 = (T_1-T_2)^2$. It is above zero when the two differ, so the fraction is larger than 1 and its logarithm is above zero. With 323.15 K, 273.15 K and 418 J/K the fraction is 1.00708, and $\Delta S = 418\times0.00706 = 2.95$ J/K.
 :::
 
+::: answer exr:one-other-cups
+37.5 °C and +2.15 J/K, smaller; zero; 62.6 g of ice and +6.25 J/K.
+:::
+
+::: solution exr:one-other-cups
+1. The warm water has three parts in four, so the end is $(3\times50 + 0)/4 = 37.5$ °C, or 310.65 K. The warm water has the heat capacity 627 J/K and gives $627\ln(310.65/323.15) = -24.735$ J/K. The cold water has 209 J/K and gives $209\ln(310.65/273.15) = +26.887$ J/K. The sum is $+2.152$, about $+2.15$ J/K, smaller than for equal cups.
+2. Nothing changes, so the sum is zero. In @fig:one-coffee-and-room it is the same: a cup that starts with the temperature of the room makes no entropy.
+3. The water gives $418\times50 = 20{,}900$ J, and this melts $20{,}900/334 = 62.6$ g of ice. The water loses $418\ln(323.15/273.15) = 70.26$ J/K. The ice melts at one temperature and gains $20{,}900/273.15 = 76.51$ J/K. The sum is $76.51 - 70.26 = 6.25$ J/K.
+:::
+
 ::: answer exr:one-hand-and-cup
 About 0.4 J/K.
 :::
@@ -150,11 +160,11 @@ The tea takes in $200\times4.18\times2 = 1672$ J at about 284 K, so it gains 5.8
 :::
 
 ::: answer exr:one-real-stations
-0.71, 0.95 and 1.00 J/K. Heysham makes the least, and there is no such rule.
+0.71, 0.50, 0.95 and 1.00 J/K. Sizewell B makes the least, so the station with the largest share is not always the one that makes the least.
 :::
 
 ::: solution exr:one-real-stations
-Heysham: $600/288 - 1000/727 = 2.083 - 1.376 = 0.71$ J/K. West Thurrock: $640/298 - 1000/838 = 2.148 - 1.193 = 0.95$ J/K. Calder Hall: $810/298 - 1000/583 = 2.718 - 1.715 = 1.00$ J/K. Heysham makes the least, and it has the largest share. But this is not a rule. West Thurrock has a share nearly twice that of Calder Hall and makes nearly as much entropy, because its heat starts so hot that much more work was possible.
+Heysham: $600/288 - 1000/727 = 2.083 - 1.376 = 0.71$ J/K. Sizewell B: $640/288 - 1000/581 = 2.222 - 1.721 = 0.50$ J/K. West Thurrock: $640/298 - 1000/838 = 2.148 - 1.193 = 0.95$ J/K. Calder Hall: $810/298 - 1000/583 = 2.718 - 1.715 = 1.00$ J/K. Sizewell B makes the least, and Heysham has the largest share. So the largest share is no sign of the least entropy. Heysham gets hotter heat, more work was possible, and it leaves more of that undone. West Thurrock has the same share as Sizewell B and makes nearly twice as much entropy, for the same reason.
 :::
 
 ## An evening each
@@ -168,7 +178,7 @@ The coffee is not a bath. Its temperature falls while the engine works. Ask firs
 :::
 
 ::: solution exr:one-coffee-work
-The coffee loses 194.6 J/K. With the best engine the room gains exactly this, so it gets $293.15\times194.6 = 57050$ J. The coffee gave 62,700 J, and the rest, 5650 J, is work. @eq:one-lost-work gives 5660 J, the same up to rounding.
+The coffee loses 194.6 J/K. With the best engine the room gains exactly this, so it gets $293.15\times194.6 = 57{,}050$ J. The coffee gave 62,700 J, and the rest, 5650 J, is work. @eq:one-lost-work gives 5660 J, the same up to rounding.
 
 This is 9.0 % of the heat. The share of 17.0 % holds for heat that comes at 80 °C, and only the first joules do. The last ones come at hardly more than 20 °C and are worth almost nothing. The work would lift the cup of 0.25 kg by $5650/(0.25\times9.81) = 2300$ m. Compare this with the 25 km at the start of the chapter: that was the energy, and this is what a law allows of it.
 :::

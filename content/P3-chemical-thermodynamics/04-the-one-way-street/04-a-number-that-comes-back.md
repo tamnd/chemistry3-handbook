@@ -19,7 +19,7 @@ The four strokes in three columns. The heats do not add up to zero, and the work
 ::: derivation der:one-entropy-is-a-state-function (There is a function S) {lean="none: it rests on the second law; the last step is the test of an exact differential"}
 **Any round is many small Carnot rounds.** Draw a reversible round of some substance in the plane of $p$ and $V$, and lay a net of isotherms and adiabats over it, as in @fig:one-round-trip-in-squares. Each mesh of the net is a small Carnot round, and @eq:one-sum-zero holds for it, whatever the substance is (@sec:one-no-better).
 
-**The inside cancels.** Add the sums of all meshes. Each line inside is used twice, once by the mesh on its left and once by the mesh on its right, in opposite directions. The heats on it cancel. Only the edge is left. It is a path in small stairs, and with a finer net it comes as close to the round as you like. So for each reversible round
+**The inside cancels.** Add the sums of all meshes. Each line inside is used twice, once by the mesh on its left and once by the mesh on its right, in opposite directions. The heats on it cancel. Only the edge is left. It is a path in small stairs. An area in this plane is work, and with a finer net the areas between the stairs and the round go to zero. With them go the differences in work, and so in heat, because the energy is the same wherever the two lines meet. So the smooth round has the same sum as the stairs, and for each reversible round
 $$ \oint \frac{\mathrm{d}q_\mathrm{rev}}{T} = 0. $$ {#eq:one-loop}
 The circle on the integral means "once round", and the index says that the path is reversible.
 
@@ -30,7 +30,7 @@ $$ \Delta S = \int_1^2 \frac{\mathrm{d}q_\mathrm{rev}}{T}, \qquad \mathrm{d}S = 
 This $S$ is the entropy that you know. In volume P2 a count of ways gave $\Delta S = q/T$ for a little heat, and here two sentences about machines give the same formula. Clausius found it on the way of the machines and gave it its name in 1865 [@clausius1867, p. 357]. The count came later, and @sec:one-double-the-room lets the two ways meet.
 
 ::: figure fig:one-round-trip-in-squares {fig=p3-04-round-trip-in-squares width=1}
-A round trip on a net of isotherms and adiabats. Each mesh is a small Carnot round. On each line inside, two neighbours run against each other and cancel. The edge is left.
+A round trip on a net of isotherms and adiabats. The smooth line is the round, and the line in steps is the edge of the meshes, the stairs. Each mesh is a small Carnot round. On each line inside, two neighbours run against each other and cancel. The edge is left.
 :::
 
 There is a second way to see it, and it takes three lines. For an ideal gas a small reversible step takes in $\mathrm{d}q = C_V\,\mathrm{d}T + p\,\mathrm{d}V$. Volume F1 has a test for such small steps (@eq:var-exact-test), and $\mathrm{d}q$ fails it. Now divide by $T$ and put in $p = nRT/V$:
@@ -91,7 +91,9 @@ What does $q/T$ give on a real path? Take a real station, Sizewell B from @fig:o
 
 $$ \frac{\qty{1000}{J}}{\qty{581}{K}} - \frac{\qty{640}{J}}{\qty{288}{K}} = \qty{1.72}{J/K}-\qty{2.22}{J/K} = \qty{-0.50}{J/K}. $$
 
-The sum of a real round is below zero. This holds for all of them, because an engine with a sum above zero would beat the best round. Between two states it means: on a real path the sum of $q/T$, with the temperature of the bath, is *smaller* than $\Delta S$. In words, a system gains at least as much entropy as came in with the heat. This is the inequality of Clausius. The rest was made on the way, inside, by friction, by jumps, by heat over a gap.
+The sum of a real round is below zero. This holds for all of them, because an engine with a sum above zero would beat the best round. It also holds for a round with more than two baths. Small best rounds can feed each of these baths from one common store, and with a sum above zero the whole would make work out of the heat of one bath.
+
+Now go from state 1 to state 2 on the real path, and come back on a slow one. The whole is a real round, so its sum is not above zero. The slow way back gives $-\Delta S$. So the sum of $q/T$ on the real path, minus $\Delta S$, is not above zero. In other words: with the temperature of the bath, the sum of $q/T$ on a real path is *smaller* than $\Delta S$, and only on a slowest path are the two equal. In words, a system gains at least as much entropy as came in with the heat. This is the inequality of Clausius. The rest was made on the way, inside, by friction, by jumps, by heat over a gap.
 
 ::: law law:one-second-law (The second law with a number) {lean="none: a law of nature"}
 There is a function of state $S$ with $\mathrm{d}S = \mathrm{d}q_\mathrm{rev}/T$. For any change of a system that takes in the heat $\mathrm{d}q$ from a bath with the temperature $T$,
