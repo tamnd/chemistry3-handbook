@@ -1,0 +1,12 @@
+key: iapwsmelting2011
+type: report
+authors: [IAPWS]
+title: "Revised Release on the Pressure along the Melting and Sublimation Curves of Ordinary Water Substance"
+publisher: International Association for the Properties of Water and Steam
+number: R14-08(2011)
+year: 2011
+url: https://iapws.org/technical-guidance/release/MeltSub
+open: true
+note: Equation (1) is the pressure at which ice melts, from 251.165 K to 273.16 K, equation (6) the pressure of the vapour of ice. Table 1 has the triple points with the other ices, up to 355 K and 2216 MPa.
+uses:
+  P3/09: The melting line of ice and its corners with the denser ices.

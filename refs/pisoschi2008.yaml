@@ -11,3 +11,5 @@ url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2662327/
 accessed: 2026-12-22
 open: true
 note: The introduction says that volumetric methods can suffer from a lack of specificity, which limits them to samples with no other reducing agents. A titration of pressed orange juice stops at a tint that stays for about 30 seconds.
+uses:
+  A1/08: "That a titration of a juice counts all that gives electrons."

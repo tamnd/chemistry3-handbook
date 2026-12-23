@@ -1,0 +1,50 @@
+# S14, chapter 11. Two layers of graphite. The lengths follow from the box of the crystal, 246.4 pm and 671.1 pm: a bond is
+# 246.4 / the root of 3, and a gap is half of 671.1. The bond and the gap are measured again in the moved drawing. The force
+# that the push needs is not in this figure. The still picture is figs/S14/s14-11-soft-and-strong.py.
+uses: space
+inputs:
+  - key: push
+    label: {en: "Push the upper layer", vi: "Đẩy lớp trên"}
+    unit: pm
+    min: 0
+    max: 500
+    step: 10
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -60
+    max: 60
+    step: 4
+    start: 8
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -70
+    max: 70
+    step: 4
+    start: 20
+readout:
+  - key: bond
+    label: {en: "From atom to atom in the upper layer", vi: "Từ nguyên tử đến nguyên tử trong lớp trên"}
+    unit: pm
+    digits: 0
+  - key: gap
+    label: {en: "From layer to layer", vi: "Từ lớp này đến lớp kia"}
+    unit: pm
+    digits: 0
+  - key: rings
+    label: {en: "Pushed by so many rings", vi: "Đã đẩy đi mấy vòng"}
+    unit: ""
+    digits: 1
+say:
+  start:
+    en: "The bonds are short, and the gap is wide. No line leads from one layer to the other."
+    vi: "Liên kết thì ngắn, còn khe thì rộng. Không có đường nào nối lớp này với lớp kia."
+  slid:
+    en: "The upper layer has moved, and all its rings are whole. The bond is still {bond} pm, and the gap is still {gap} pm."
+    vi: "Lớp trên đã dịch đi, và mọi vòng của nó còn nguyên. Liên kết vẫn là {bond} pm, và khe vẫn là {gap} pm."
+# By hand: 142.26 times the root of 3 is 246.4 pm for one ring, and 370 / 246.4 = 1.50.
+checks:
+  - in: {push: 0}
+    out: {bond: 142.26, gap: 335.55, rings: 0, say: start}
+  - in: {push: 370}
+    out: {bond: 142.26, gap: 335.55, rings: 1.5016139434848979, say: slid}
