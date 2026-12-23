@@ -1,0 +1,22 @@
+key: myers2018
+type: article
+authors:
+  - "Tanya L. Myers"
+  - "Russell G. Tonkyn"
+  - "Tyler O. Danby"
+  - "Matthew S. Taubman"
+  - "Bruce E. Bernacki"
+  - "Jerome C. Birnbaum"
+  - "Steven W. Sharpe"
+  - "Timothy J. Johnson"
+title: "Accurate Measurement of the Optical Constants n and k for a Series of 57 Inorganic and Organic Liquids for Optical Modeling and Detection"
+journal: "Applied Spectroscopy"
+volume: "72"
+number: "4"
+year: 2018
+pages: "535-550"
+doi: "10.1177/0003702817742848"
+open: false
+note: "Only the abstract was read. The numbers come from the database refractiveindex.info (CC0); see data/A2/liquid-films."
+uses:
+  A2/05: "The computed spectra of films of ethanol, propan-2-ol, octane, ethanenitrile and ethenylbenzene."

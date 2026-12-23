@@ -401,7 +401,7 @@
     vi: phổ hồng ngoại
   forms:
     en: [infrared spectra]
-  home: A2/05-singing-bond
+  home: A2/05-singing-bond/01-two-balls-and-a-spring
   prerequisites: [photon, dipole-moment]
 - id: wavenumber
   term:
@@ -409,7 +409,7 @@
     vi: số sóng
   forms:
     en: [wavenumbers]
-  home: A2/05-singing-bond
+  home: A2/05-singing-bond/01-two-balls-and-a-spring
   prerequisites: [photon]
 - id: force-constant
   term:
@@ -417,13 +417,13 @@
     vi: hằng số lực
   forms:
     en: [force constants]
-  home: A2/05-singing-bond
+  home: A2/05-singing-bond/01-two-balls-and-a-spring
   prerequisites: [covalent-bond]
 - id: fingerprint-region
   term:
     en: fingerprint region
     vi: vùng dấu vân tay
-  home: A2/05-singing-bond
+  home: A2/05-singing-bond/05-the-empty-place-and-the-fingerprint
   prerequisites: [infrared-spectrum]
 - id: chromophore
   term:
@@ -431,7 +431,7 @@
     vi: nhóm mang màu
   forms:
     en: [chromophores]
-  home: A2/05-singing-bond
+  home: A2/05-singing-bond/06-ultraviolet-and-visible-light
   prerequisites: [conjugation, absorbance]
 - id: nmr-spectrum
   term:
