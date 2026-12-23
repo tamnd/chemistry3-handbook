@@ -83,7 +83,7 @@ The same small square in each picture. Its pixels differ a little, so you take a
 **What you should find.** Both columns get smaller from glass 1 to glass 10, because blue water swallows red light. But they do not fall equally far.
 
 | Glass | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
+| ---------------- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
 | Computed, one picture | 217 | 204 | 192 | 181 | 170 | 160 | 150 | 141 | 132 | 124 |
 | Computed, single pictures | 217 | 214 | 209 | 205 | 200 | 195 | 190 | 184 | 178 | 172 |
 
