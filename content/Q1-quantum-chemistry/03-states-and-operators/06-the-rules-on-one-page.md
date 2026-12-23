@@ -11,7 +11,7 @@ The rules of this volume with one small picture each. The sixth place is empty f
 :::
 
 1. **State.** A function says all that this theory knows about an electron. The square of its length, $\lvert\psi\rvert^2$, is the chance for each place (@sec:ope-one-dot).
-2. **Operator.** Each thing that can be measured has an operator. The place has $x\,\cdot$, the momentum has $-\mathrm{i}\hbar\,\mathrm{d}/\mathrm{d}x$, and all others are made from these two (@law:ope-momentum).
+2. **Operator.** Each thing that can be measured has an operator. The place has $x\,\cdot$, the momentum has $-\mathrm{i}\hbar\,\mathrm{d}/\mathrm{d}x$, and all others in this chapter are made from these two (@law:ope-momentum). Chapter 6 adds one that is not, the spin.
 3. **Result.** One measurement gives one of the eigenvalues of the operator, and nothing between them (@sec:ope-one-energy). After it the electron is in the state that belongs to the result (@sec:ope-after).
 4. **Share.** The chance of a result is $\lvert c_j\rvert^2$, the square of the share of its function in the state (@law:ope-shares).
 5. **Time.** Between measurements the state changes by $\mathrm{i}\hbar\,\partial\Psi/\partial t = \hat H\Psi$ (@law:ope-time).
@@ -33,7 +33,7 @@ The word of a rule is a handle. The other chapters use it, as in "by the share r
 
 ## What the rules do not say {#sec:ope-not-said}
 
-The rules are correct in every test so far, as far as we know. That is a strong statement, and the tests go far. The two slits of the opening have been repeated with large molecules, too. In 2019 a group in Vienna saw stripes with molecules of up to 2000 atoms [@fein2019].
+The rules are correct in every test so far, as far as we know. That is a strong statement, and the tests go far. The stripes of the opening have been seen with large molecules, too. In 2019 a group in Vienna saw stripes with molecules of up to 2000 atoms [@fein2019].
 
 They are also silent about something. Rule 5 is smooth. Rule 3 is a jump. When does the one stop and the other begin? The rules use the word "measurement" and do not say what it is. An instrument is made of atoms, and atoms obey rule 5. So where is the jump made? Some say that the jump is only a change in what we know. Others say that all results happen, each in its own branch of the world. Others add a place to each electron, as in @sec:ope-before-the-dot, and others change rule 5 a little. The last idea can be tested in principle, and people try it with ever larger molecules.
 

@@ -11,7 +11,7 @@ assert (round(K, 2), round(2 * math.pi / K, 3), round(PLANCK / ENERGY, 2)) == (5
 
 
 @figure("q1-03-travelling-wave", size=(W95, H), kind="graph",
-        alt="Two graphs over a line of 3 nanometres. In the upper one a full and a dashed wave of equal height run side by side, the dashed one a quarter of a wavelength behind. In the lower one the square is a flat line at 1.")
+        alt="Two graphs over a line of 3 nanometres. In the upper one a full and a dashed wave of equal height run side by side, the dashed one a quarter of a wavelength ahead, to the right. In the lower one the square is a flat line at 1.")
 def travelling(c):
     page(c, W95, H)
     f = frame(c, (0, 3), (-1.15, 1.15), (0.9, 2.85, 9.9, 5.5))

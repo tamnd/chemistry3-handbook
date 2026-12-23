@@ -39,8 +39,8 @@ readout:
     digits: 2
 say:
   right:
-    en: "Both parts run to the right, the dashed one a quarter behind. The square stays flat."
-    vi: "Cả hai phần chạy sang phải, phần nét đứt chậm một phần tư. Bình phương vẫn phẳng."
+    en: "Both parts run to the right, the dashed one a quarter ahead. The square stays flat."
+    vi: "Cả hai phần chạy sang phải, phần nét đứt đi trước một phần tư bước sóng. Bình phương vẫn phẳng."
   left:
     en: "Both parts run to the left. The square is the same: it does not know the direction."
     vi: "Cả hai phần chạy sang trái. Bình phương vẫn như cũ: nó không biết chiều."

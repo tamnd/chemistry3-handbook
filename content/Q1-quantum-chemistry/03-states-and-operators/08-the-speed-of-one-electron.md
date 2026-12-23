@@ -44,8 +44,8 @@ Do your own work first. These are our numbers.
 - **The energy.** So the average energy of motion is 13.6 eV. Four times this energy means a momentum above 2 units. The last three intervals together have 3.4 %, which is 34 electrons in 1000.
 - **The smaller atom.** Half the size means twice the momentum in each line of the table, with the same chances. The average energy is four times as large, 54.4 eV.
 
-**So how does an atom at rest do this?** The nucleus is at rest, or nearly so, and the cloud does not move. But the cloud is narrow, and a narrow cloud is a mixture of many waves (@sec:ope-narrow). The measurement picks one of them each time. To each momentum there is one of equal size in the opposite direction with the same chance. So the average with direction is zero, and the atom stays where it is.
+**So how does an atom at rest do this?** The nucleus is at rest, or nearly so, and the cloud does not move. But the cloud is narrow, and a narrow cloud is a sum of many waves (@sec:ope-narrow). The measurement picks one of them each time. To each momentum there is one of equal size in the opposite direction with the same chance. So the average with direction is zero, and the atom stays where it is.
 
-What happens to the momentum that the electron took along? The atom had zero before. So the nucleus that stays behind flies off with the opposite momentum. This is how the experiment can check itself.
+What happens to the momentum that the electron took along? The atom had zero before. So the nucleus that stays behind flies off with the opposite momentum. Nobody watches the nucleus here. The experiment compares the electrons instead. The two that fly away have together a little more or a little less momentum than the one that came in. The difference is the momentum that the bound electron had.
 
 **What the table cannot tell.** It is a computed curve, and a computed curve proves nothing about nature. We know that the measurement was made, and we have not seen its points. So we do not tell you how well the two agree. If you find measured points that may be printed, send them to us, and this page gets its second column.

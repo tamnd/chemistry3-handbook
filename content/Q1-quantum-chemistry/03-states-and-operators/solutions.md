@@ -178,7 +178,7 @@ The hand of level $j$ turns $j^2$ times while the hand of level 1 turns once. Af
 
 *(b)* After half of the time an even $j$ has made a whole number of turns, since $j^2/2$ is whole. An odd $j$ has half a turn left over and changes its sign. Now look at the mirror image: $\psi_j(L - x)$ is $\psi_j(x)$ for odd $j$ and $-\psi_j(x)$ for even $j$. So after $t_1/2$ the state is the mirror image of the start, times −1. The cloud is the mirror image.
 
-*(c)* The hill is at $L/4$, then at $3L/4$, then at $L/4$ again. The hands of levels 1, 2 and 3 at $t_1/2$ point back, up to the start, and back. In between the cloud has many hills.
+*(c)* The hill is at $L/4$, then at $3L/4$, then at $L/4$ again. The hands of levels 1, 2 and 3 at $t_1/2$ show this. Level 1 points backwards, level 2 points as at the start, and level 3 points backwards. In between the cloud has many hills.
 
 *(d)* The hands never all come back at the same time, as a rule. The state comes near to its start now and then, and each time a little differently.
 :::

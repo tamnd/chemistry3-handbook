@@ -47,7 +47,7 @@ The sheet of the lab. Under each strip stand its numbers. You put one cross on t
 4. Go on to 60 throws. Make a mark in your list after 10, 20, 40 and 60.
 5. Compute the average strip after 10, 20, 40 and 60 throws. Add up the numbers of the strips and divide by the number of throws. The middle of the box is 10.5.
 6. Count the crosses in the left half, strips 1 to 10.
-7. Count the crosses in strips 10 and 11, the two at the middle.
+7. Count the crosses in strips 9 to 12, the four at the middle. If all places had the same chance, you would find 12 of 60 there.
 
 **If you have no dice,** take these numbers in the order of reading:
 
@@ -76,7 +76,7 @@ Do your own work first. This is what the printed list gives, and what a long ser
 
 *One draw tells nothing.* A cross in strip 18 could come from any level of the box. This is no weakness of your dice. One electron never tells you its function.
 
-*The average comes to a place where nobody is.* Its scatter gets smaller with the root of the number of draws. The spread of level 2 is 0.266 of the box, or 5.3 strips. For 60 draws the average itself has a spread of $5.3/\sqrt{60} = 0.69$ strips. So in two of three runs you find an average between 9.8 and 11.2. And nobody, in the whole series, is in strip 10 or 11.
+*The average comes to a place where hardly anyone is.* Its scatter gets smaller with the root of the number of draws. The spread of level 2 is 0.266 of the box, or 5.3 strips. For 60 draws the average itself has a spread of $5.3/\sqrt{60} = 0.69$ strips. So in two of three runs you find an average between 9.8 and 11.2. But only 3 of the 60 crosses of the printed list are in the four strips at the middle. A long series gives 5 in 100 there, and equal chances would give 20 in 100.
 
 *The left half gets about half.* You expect 30 crosses with a scatter of $\sqrt{60}/2 = 3.9$. A count of 24 is no reason to look for a fault. A count of 15 is.
 

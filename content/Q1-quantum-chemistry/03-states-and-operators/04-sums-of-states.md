@@ -134,7 +134,7 @@ So a measurement is not only a look. It changes the state, as a rule. This is wh
 
 Take the sum with a minus: $\psi_1 - \psi_2$, divided by $\sqrt2$. The shares are $1/\sqrt2$ and $-1/\sqrt2$. Their squares are the same as before. A measurement of the energy cannot tell the two sums apart.
 
-But the electron sits in the *right* half, with 92 %. The two states are as different as left and right. And with $\psi_1 + \mathrm{i}\psi_2$ both halves have the same chance. In that state the cloud is in the middle of its way from left to right.
+But the electron sits in the *right* half, with 92 %. The two states are as different as left and right. And with $\psi_1 + \mathrm{i}\psi_2$ both halves have the same chance. In that state the cloud is in the middle of its way from right to left. With $\psi_1 - \mathrm{i}\psi_2$ it goes from left to right.
 
 So distinguish two things. Multiply the *whole* state by −1 or by any hand, and nothing changes that you can measure. Turn the hand of *one part* against the other, and you have another state. In a survey with more than 200 students only 29 % answered a question on this correctly [@zhu2012]. If it feels odd, you are not the only one.
 

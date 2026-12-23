@@ -92,6 +92,10 @@ $$ A + 2s\int x\psi\psi'\,\mathrm{d}x + s^2B \ge 0. $$
 *Step 5.* We have $A - s + s^2B \ge 0$ for each $s$. Take $s = 1/(2B)$, where the left side is smallest. It gives $A - 1/(4B) \ge 0$, so $AB \ge \tfrac14$. Multiply by $\hbar^2$ and take the root.
 :::
 
+The proof took a real function. What about a function with $\mathrm{i}$ in it? Write it as a real hill $f(x)$ times a hand that turns with an angle $\theta(x)$. The hill gives $\Delta x$, and the proof holds for $f$. The turning hand can only add to the spread of the momentum:
+$$ (\Delta p)^2 = \hbar^2\int f'^2\,\mathrm{d}x + \hbar^2\,(\Delta\theta')^2. $$
+The last term is the square of the spread of $\theta'$, the turn per length. It is never negative, so the relation holds for each function.
+
 When is it exactly one half? When the square is zero everywhere, $x\psi = -s\psi'$. The function that does this is the bell curve $\mathrm{e}^{-x^2/2s}$. You will meet it in Chapter 4, as the lowest state of a spring.
 
 ::: example ex:ope-locked-in (What it costs to hold an electron)
@@ -100,7 +104,7 @@ $$ \Delta p \ge \frac{\const[6]{hbar}}{2 \times \qty{0.050}{nm}} = \qty{1.05e-24
 Divided by the mass this is a spread of the speed of $1.16\times10^6$ m/s. The energy of motion is at least $(\Delta p)^2/2m_\mathrm{e}$, or 3.8 eV, for this one direction. For three directions it is 11.4 eV.
 :::
 
-This is the first cost of Chapter 1, with an exact number under it. Small atoms are expensive because a narrow cloud is a mixture of large momenta.
+This is the first cost of Chapter 1, with an exact number under it. Small atoms are expensive because a narrow cloud is a sum of many waves, and some of them have large momenta.
 
 ## The electron of an atom that stands still {#sec:ope-hydrogen-momentum}
 

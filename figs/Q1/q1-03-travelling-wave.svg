@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.55pt" height="169.27pt" viewBox="0 0 350.55 169.27">
 <!-- figure q1-03-travelling-wave from figs/Q1/q1-03-travelling-wave.py, function travelling; fig:ope-travelling-wave -->
-<metadata id="m3-figure">{"name": "q1-03-travelling-wave", "source": "figs/Q1/q1-03-travelling-wave.py", "function": "travelling", "labels": ["fig:ope-travelling-wave"], "sha256": "89e4ac8d8adb77427814ca4a0a7819bf22459f79ff516315e564892443e49c42", "kind": "graph", "alt": "Two graphs over a line of 3 nanometres. In the upper one a full and a dashed wave of equal height run side by side, the dashed one a quarter of a wavelength behind. In the lower one the square is a flat line at 1."}</metadata>
+<metadata id="m3-figure">{"name": "q1-03-travelling-wave", "source": "figs/Q1/q1-03-travelling-wave.py", "function": "travelling", "labels": ["fig:ope-travelling-wave"], "sha256": "1ba4039b3b20ba857b8a708192e84509c19a454a17f6c9aa4333b69855cb5350", "kind": "graph", "alt": "Two graphs over a line of 3 nanometres. In the upper one a full and a dashed wave of equal height run side by side, the dashed one a quarter of a wavelength ahead, to the right. In the lower one the square is a flat line at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

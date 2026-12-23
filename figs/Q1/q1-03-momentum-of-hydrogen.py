@@ -23,7 +23,7 @@ def momentum(c):
     f.curve(W, 0, 3.2, color=KINETIC, width=1.9)
     c.segment(f(1, 0), f(1, 1.12), color=INK, width=1.1, dash="dashed")
     text(c, f(0.68, 0)[0], f(0, 0.42)[1], "71 percent", INK)
-    text(c, f(1, 0)[0] + 0.15, f(0, 1.1)[1], r"Bohr's momentum: $2.19\times10^6$ m/s", INK, "right", gap=0)
+    text(c, f(1, 0)[0] + 0.15, f(0, 1.1)[1], r"Bohr's speed: $2.19\times10^6$ m/s", INK, "right", gap=0)
     text(c, f(2.0, 0)[0], f(0, 0.42)[1], "a long tail to high speeds", KINETIC)
     text(c, 1.1, 5.65, "chance of each momentum", KINETIC, "right", gap=0)
     text(c, 6.0, 0.35, r"momentum in $\hbar/a_0$", INK)
