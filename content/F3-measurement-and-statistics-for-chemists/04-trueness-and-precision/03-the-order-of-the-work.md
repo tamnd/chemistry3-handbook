@@ -34,7 +34,7 @@ We use only the direction of each difference and not its size.
 3. How many of these rows have 8 ups or fewer? There is one row without any up, there are 46 rows with one up, $46 \cdot 45/2 = 1035$ rows with two, and so on up to eight. The sum is 325,374,515.
 4. A count of 38 ups and 8 downs would have made us equally suspicious. So we take these rows too, and that doubles the number.
 5. The chance is the share of these rows among all rows:
-$$ P = \frac{2 \cdot 325{,}374{,}515}{2^{46}} = 9.2\times10^{-6}. $$ {#eq:tru-signs}
+$$ P = \frac{2 \cdot \qty{325374515}{}}{2^{46}} = \qty{9.2e-6}{}. $$ {#eq:tru-signs}
 :::
 
 ::: lean der:tru-signs
@@ -72,7 +72,7 @@ The 50 differences between the first and the second result of the same spot. The
 
 ::: example ex:tru-order (A shift and its uncertainty)
 We count in thousandths of a percent of magnesium. The 50 differences have the mean 2.20 and the standard deviation 3.65. By @law:sca-mean-of-many the mean of 50 has the standard uncertainty
-$$ u = \frac{3.65}{\sqrt{50}} = 0.52. $$
+$$ u = \frac{\qty{3.65}{}}{\sqrt{50}} = \qty{0.52}{}. $$
 So the shift is $2.20 \pm 0.52$, or $0.0022 \pm 0.0005$ percent of magnesium. It is $2.20/0.52 = 4.2$ times its own uncertainty away from zero. The signs and the sizes agree: chance is a bad explanation.
 :::
 

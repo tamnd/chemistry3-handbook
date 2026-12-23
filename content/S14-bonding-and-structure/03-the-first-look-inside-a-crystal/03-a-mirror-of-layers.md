@@ -94,13 +94,13 @@ The rule has a limit. When a crystal has only a few layers, its peaks get broad,
 Rays with $\lambda = \qty{110}{pm}$ fall on a cube face of rock salt. The layers are $d = \qty{282}{pm}$ apart. At which angles does the salt reflect?
 
 For the first reflection $n = 1$:
-$$ \sin\theta = \frac{110}{2 \times 282} = 0.195. $$
+$$ \sin\theta = \frac{110}{2 \times 282} = \qty{0.195}{}. $$
 That is an angle of 11.2°. For $n = 2$ the sine is 0.390, and the angle is 23.0°. For $n = 3$ the sine is 0.585, and the angle is 35.8°.
 :::
 
 ::: example ex:brg-backwards (Backwards)
 The same rays fall on a clear crystal with no label. The first reflection stands at 10.1°. How far apart are its layers?
-$$ d = \frac{\lambda}{2\sin\theta} = \frac{110}{2 \times 0.1754} = 314\ \mathrm{pm}. $$
+$$ d = \frac{\lambda}{2\sin\theta} = \frac{110}{2 \times \qty{0.1754}{}} = 314\ \mathrm{pm}. $$
 Rock salt has 282 pm, so this is not rock salt. A table of measured crystals has 315 pm for $\ce{KCl}$ [@swanson1953a]. The angle has only three digits, and that explains the last 1 pm.
 :::
 

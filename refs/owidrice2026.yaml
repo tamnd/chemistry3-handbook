@@ -1,0 +1,11 @@
+key: owidrice2026
+type: web
+title: "Rice production"
+publisher: Our World in Data, with data of the Food and Agriculture Organization of the United Nations
+year: 2026
+url: https://ourworldindata.org/grapher/rice-production
+accessed: 2026-12-23
+open: true
+note: The rice harvest of the world in each year from 1961 to 2024, in tonnes. In 2024 it was 820,223,300 t. The page was last updated on 2026-11-23.
+uses:
+  S15/02: "The rice harvest of 2024, for the problem with a mole of grains."

@@ -1,0 +1,11 @@
+key: gostart2026
+type: web
+title: "Tutorial: Get started with Go"
+publisher: The Go Project
+year: 2026
+url: https://go.dev/doc/tutorial/getting-started
+accessed: 2026-12-23
+open: true
+note: "How to install Go, write a file with one program and run it."
+uses:
+  F5/01: "The command go run and the frame around a first program."

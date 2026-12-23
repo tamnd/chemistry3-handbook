@@ -1,0 +1,14 @@
+id: 1-4-dioxane
+name: 1-4-dioxane
+formula: C4H8O2
+charge: 0
+smiles: "C1COCCO1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1, 0]
+    - [0.5, 0.866]
+    - [-0.5, 0.866]
+    - [-1, 0]
+    - [-0.5, -0.866]
+    - [0.5, -0.866]

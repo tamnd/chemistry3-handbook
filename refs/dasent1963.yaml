@@ -1,0 +1,14 @@
+key: dasent1963
+type: article
+authors: [W. E. Dasent]
+title: "Non-existent compounds"
+journal: Journal of Chemical Education
+volume: 40
+number: 3
+year: 1963
+pages: "130"
+doi: 10.1021/ed040p130
+open: false
+note: "Only the title was read."
+uses:
+  I1/11: "That such a list was printed, by its title."
