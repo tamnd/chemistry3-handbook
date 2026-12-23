@@ -104,7 +104,7 @@ A is $\ce{CH3Cl}$, B is $\ce{BF3}$ and C is $\ce{SO2}$. $\ce{BF3}$ has no plus e
 ::: solution exr:une-map-without-names
 Look for the shape first. $\ce{BF3}$ has three equal corners and a red middle, and it looks alike from three sides. $\ce{SO2}$ is bent, with two blue corners at oxygen and a red place at sulfur. $\ce{CH3Cl}$ has one large ball at one end, where the blue is, and small balls with red at the other end.
 
-Colour alone does not make a polar molecule. $\ce{BF3}$ has both colours, but as a whole no side has more of one colour than the opposite side.
+Colour does not yet make a polar molecule. $\ce{BF3}$ has both colours, but as a whole no side has more of one colour than the opposite side.
 :::
 
 ::: answer exr:une-two-forms
@@ -128,7 +128,7 @@ The dry plate has charged and polar parts too, but they sit in a solid and canno
 :::
 
 ::: answer exr:une-film-with-hexane
-1. No bend, or a small one. 2. No bend, or a small one. 3. "The bend shows a charge on the stream or a very small effect of another kind. It does not show two ends."
+1. No bend, or a small one. 2. No bend, or a small one. 3. "The bend shows a charge on the stream or a small effect of another kind. It does not show two ends."
 :::
 
 ::: solution exr:une-film-with-hexane

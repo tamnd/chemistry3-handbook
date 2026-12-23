@@ -21,7 +21,7 @@ A second point needs care. The arrow of a bond in @mod:une-arrows is the arrow o
 ## What we know about the stream
 
 ::: note {for=teachers}
-Many books and films use the bent stream as evidence for polar molecules. Ziaei-Moayyed, Goodman and Williams tested this in 2000 [@ziaeimoayyed2000]. We could read only the summary of their paper. It says that polar and nonpolar liquids are deflected by a charged object, that a stream of a polar liquid is deflected in an even field too, and that the cause is a charge on the drops and not the turning of the molecules.
+Many books and films use the bent stream as evidence for polar molecules. Ziaei-Moayyed, Goodman and Williams tested this in 2000 [@ziaeimoayyed2000]. We could read only the summary of their paper. It says that a charged object deflects polar and nonpolar liquids. An even field deflects a stream of a polar liquid too. The cause, it says, is a charge on the drops and not the turning of the molecules.
 
 An uneven field, as it is near a balloon, does pull a little on turned molecules. So "turning adds nothing at all" would be wrong. By the summary of the paper the charge does the main work.
 
@@ -45,7 +45,7 @@ The colour maps are computed with the program PySCF, with the method B3LYP. In t
 ::: note {for=teachers}
 A test for grades 11 and 12 asked 243 students about covalent bonding, bond polarity and the shape and polarity of molecules [@peterson1989]. A second paper finds lasting difficulties with the shape and the polarity of molecules [@furio1996]. Of both papers we read the summary only. In our words: many students answer the question on the molecule with the rule for the bond.
 
-So ask both questions each time, and in the same order as in @fig:une-summary-two-questions. The pair $\ce{CO2}$ and $\ce{SO2}$ is enough for a first lesson. Add $\ce{CCl4}$ in the second one.
+So ask both questions each time, and in the same order as in @fig:une-summary-two-questions. The pair $\ce{CO2}$ and $\ce{SO2}$ is enough for a first lesson. $\ce{CCl4}$ comes in the second one.
 
 The rule with 0.4 and 1.7 is in many programmes, and an exam may ask for it. Teach it as a first guess. Other books use other borders. The borders are agreements, so do not take marks from a pupil who learned the others.
 

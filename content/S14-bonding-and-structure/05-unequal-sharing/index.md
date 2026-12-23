@@ -2,11 +2,11 @@
 title: Unequal Sharing
 ---
 
-::: figure fig:une-stream-that-bends {fig=s14-05-stream-that-bends width=0.9}
+::: figure fig:une-stream-that-bends {fig=s14-05-stream-that-bends width=1}
 A thin stream of water falls from a cup. Left, nothing is near it. Right, a balloon that was rubbed on dry hair. This is a drawing; we have no photograph of our own yet.
 :::
 
-Let a thin stream of water run from a small hole in a paper cup. It falls straight down. Now rub a balloon on your dry hair and bring it near the stream, without touching it. The stream leaves its line and bends toward the balloon.
+Let a thin stream of water run from a small hole in a paper cup. It falls straight down. Now somebody brings a balloon near it that was rubbed on dry hair. The balloon does not touch the water. The stream leaves its line and bends toward the balloon.
 
 That is strange. The rubbing gave the balloon an electric charge. But the water in the cup has none. It holds as much plus as minus. What does the balloon hold on to?
 

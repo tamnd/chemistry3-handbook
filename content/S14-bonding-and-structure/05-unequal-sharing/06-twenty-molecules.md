@@ -60,7 +60,7 @@ Do your own two lists first. All values are from [@nelson1967].
 - **The four points.** The differences are 1.78, 0.96, 0.76 and 0.46. The dipole moments are 1.82, 1.08, 0.82 and 0.44 D. Point for point the two numbers are nearly the same. So the rule could be: read the difference as if it were debye.
 - **The test.** For CO the rule says 0.89 D. Measured are 0.11 D. The rule fails by a factor of eight.
 
-What went wrong with CO? It has a lone pair on carbon, and it has three pairs between its atoms, one of them from oxygen alone (@sec:shr-carbon-monoxide). Its clouds have other shapes than the cloud of HCl. The four points were four members of one family, and a rule from one family is no law.
+What went wrong with CO? It has a lone pair on carbon, and it has three pairs between its atoms, and one of them comes from oxygen only (@sec:shr-carbon-monoxide). Its clouds have other shapes than the cloud of HCl. The four points were four members of one family, and a rule from one family is no law.
 
 **How good are the numbers?** The report gives a grade to each value. HF and $\ce{H2O}$ have the best grade, A, which means 1 percent. HCl, HBr and HI have B, which means 2 percent. A miss of 0.8 D is no fault of the measurement. For the six zeros the report relies on the shape: a molecule that looks alike on opposite sides can have no plus end.
 
