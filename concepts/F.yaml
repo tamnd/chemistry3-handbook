@@ -280,6 +280,7 @@
 - id: signal-word
   term:
     en: signal word
+    vi: từ cảnh báo
   forms:
     en: [signal words]
   home: F2/02-reading-the-label/02-words-and-numbers
@@ -287,6 +288,7 @@
 - id: hazard-statement
   term:
     en: hazard statement
+    vi: câu cảnh báo nguy cơ
   forms:
     en: [hazard statements]
   home: F2/02-reading-the-label/02-words-and-numbers
@@ -294,6 +296,7 @@
 - id: safety-data-sheet
   term:
     en: safety data sheet
+    vi: phiếu an toàn hoá chất
   forms:
     en: [safety data sheets]
   home: F2/02-reading-the-label/03-sixteen-sections
@@ -301,6 +304,7 @@
 - id: flammable-range
   term:
     en: flammable range
+    vi: khoảng bắt cháy
   forms:
     en: [flammable ranges]
   home: F2/02-reading-the-label/04-when-a-vapour-burns
@@ -308,6 +312,7 @@
 - id: flash-point
   term:
     en: flash point
+    vi: điểm chớp cháy
   forms:
     en: [flash points]
   home: F2/02-reading-the-label/04-when-a-vapour-burns
