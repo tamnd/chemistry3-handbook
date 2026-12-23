@@ -1,0 +1,12 @@
+# invented for Chapter 3 of F5: a warm cup of water cools down; there are three faults
+time_min;temp_C
+0;48.2
+1;47.1
+2;46.0
+3;49.4
+4;43.9
+5;42,9
+6;41.9
+7;40.9
+7;40.0
+9;39.1
