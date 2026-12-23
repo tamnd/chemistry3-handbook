@@ -20,22 +20,23 @@ This lab is for everybody from ten years on. You need warm water from the tap, n
 - **Computer and cable:** they stay on another table, because water and electricity do not go together.
 - **Thermometer:** one with a metal probe, because glass can break in the cup, and never one with mercury. The lid of its battery stays closed. Afterwards it goes where no small child can reach it. A battery that is swallowed can do severe damage within two hours [@poisoncontrolbattery2026]. Call the emergency number at once, and do not make the person throw up.
 - **Throw away:** the water goes into the sink. Nobody drinks it.
-- **If something goes wrong:** hold a burn under cool running water for 20 minutes, and ask a doctor if it is large or has blisters [@nhsburns2026]. The emergency number here: ______
+- **If something goes wrong:** hold a burn under cool running water for 20 minutes, and ask a doctor if it is large or has blisters [@nhsburns2026].
 
 :::
 
 **Get ready.**
 
-1. Put the thermometer beside the empty cup for ten minutes. What it shows is the temperature of the room. Write it down.
-2. Draw a table with two columns, time in minutes and temperature in °C. Write the times first: each half minute up to 5, then each two minutes up to 60.
-3. Put the cup on the tray, away from sun, wind and heater. The adult lets the tap run warm, checks the water with the thermometer, and fills the cup when it shows 50 °C or less.
+1. Find the emergency number of your country and write it here before you begin: ______
+2. Put the thermometer beside the empty cup for ten minutes. What it shows is the temperature of the room. Write it down.
+3. Draw a table with two columns, time in minutes and temperature in °C. Write the times first: each half minute up to 5, then each two minutes up to 60.
+4. Put the cup on the tray, away from sun, wind and heater. The adult begins with the cold tap and turns it warmer little by little. The adult holds only the end of the probe in the water, and fills the cup when it shows between 40 and 50 °C.
 
 **Measure.**
 
-4. Put the probe into the middle of the water, and lean it against the rim so that it stands by itself. Start the clock.
-5. Read the temperature at each time of your table. Before each reading, stir once round with the probe, always in the same way.
-6. Do not blow, do not add water, and do not move the cup. If you miss a time, leave the box empty. Do not fill it in later from memory.
-7. At the end read the temperature of the room once more.
+5. Put the probe into the middle of the water, and lean it against the rim so that it stands by itself. Start the clock.
+6. Read the temperature at each time of your table. Before each reading, stir once round with the probe, always in the same way.
+7. Do not blow, do not add water, and do not move the cup. If you miss a time, leave the box empty. Do not fill it in later from memory.
+8. At the end read the temperature of the room once more.
 
 ::::
 
@@ -82,7 +83,7 @@ The third row misses by less than a tenth of a degree, which is less than a kitc
 
 **It did not work?** If the temperature jumps up and down, the water was not stirred in the same way each time. If it falls much faster than ours, look for a draught or for a thin cup of metal. If it stands still for the first readings, the thermometer is slow: wait half a minute after you put it in, and begin then.
 
-**Change one thing.** Do it again with a saucer on the cup, and leave a gap for the probe. Which of the constants changes more, the slow one or the fast one? Say your guess first.
+**Change one thing.** Do it again with the same safety box, and the adult fills the cup again. This time put a saucer on the cup, and leave a gap for the probe. Which of the constants changes more, the slow one or the fast one? Say your guess first.
 
 ## Your first constant {#sec:cur-your-first-constant}
 

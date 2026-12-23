@@ -68,7 +68,7 @@ chbFigure("next-point", (function () {
       pts.forEach(function (p) { out.push('<circle class="bg" r="4" stroke-width="1.6" stroke="currentColor" cx="' + f.X(p[0]).toFixed(1) + '" cy="' + f.Y(p[1]).toFixed(1) + '"/>'); });
       x = f.X(NEXT); y = f.Y(Math.exp(-NEXT));
       out.push(line("", x - 5, y - 5, x + 5, y + 5, ' stroke-width="2.4" ' + ink("stroke", BLUE)), line("", x - 5, y + 5, x + 5, y - 5, ' stroke-width="2.4" ' + ink("stroke", BLUE)));
-      if (!f.inside(m.ahead)) out.push(text("lab", 412, m.ahead > 0 ? 42 : 222, (vi ? "ra khỏi hình: " : "out of the plot: ") + t.num(m.ahead, 1), "end", " " + ink("fill", ORANGE)));
+      if (!f.inside(m.ahead)) out.push(text("lab", 306, m.ahead > 0 ? 42 : 188, (vi ? "ra khỏi hình: " : "out of the plot: ") + t.num(m.ahead, 1), "end", " " + ink("fill", ORANGE)));
       out.push(text("lab", 54, 204, vi ? "vòng tròn: số đo mô phỏng" : "rings: simulated readings", "start"), text("lab", 54, 220, vi ? "dấu chéo: giá trị đúng tại 2,5" : "cross: the right value at 2.5", "start"));
       return out.join("");
     },

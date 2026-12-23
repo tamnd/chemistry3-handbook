@@ -78,7 +78,7 @@ chbFigure("bag-of-runs", (function () {
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", f, i, b;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      f = plane(out, [44, 26, 420, 232], [22, 26, 30, 34, 38], [0.45, 0.5, 0.55, 0.6, 0.65], '<tspan class="it">K</tspan><tspan font-size="75%" dy="3">M</tspan><tspan dy="-3"> (µmol/L)</tspan>',
+      f = plane(out, [44, 26, 420, 232], [22, 26, 30, 34, 38], [0.45, 0.5, 0.55, 0.6, 0.65], '<tspan class="it">K</tspan><tspan font-size="75%" dy="3">M</tspan><tspan dy="-3"> (µmol/L)</tspan>',
         '<tspan class="it">V</tspan> (µmol/(L s))', 0, 2, t);
       for (i = 0; i < v.bags; i++) { b = bag(i); out.push('<circle r="2" fill-opacity="0.65" ' + ink("fill", BLUE) + ' cx="' + f.X(b[0]).toFixed(1) + '" cy="' + f.Y(b[1]).toFixed(1) + '"/>'); }
       out.push(line("", f.X(K - UK), f.Y(V), f.X(K + UK), f.Y(V), ' stroke-width="3" ' + ink("stroke", ORANGE)), line("", f.X(K), f.Y(V - UV), f.X(K), f.Y(V + UV), ' stroke-width="3" ' + ink("stroke", ORANGE)));
