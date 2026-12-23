@@ -8,7 +8,7 @@ This file gives how Chemistry 3.0 knows that a chapter and a volume are right, s
 
 ### What chb checks today
 
-These checks are in chb 0.1.14.
+These checks are in chb 0.1.15.
 
 | Check | Codes | What it finds |
 | --- | --- | --- |
