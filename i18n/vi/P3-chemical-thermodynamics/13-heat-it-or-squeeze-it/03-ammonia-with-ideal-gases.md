@@ -30,7 +30,7 @@ $$ \frac{y}{(1-y)^2} = q, \qquad q = \frac{\sqrt{27}}{16}\,\frac{p}{p^\circ}\sqr
 $$ y = \frac{1 + 2q - \sqrt{1+4q}}{2q}. $$ {#eq:sqz-root}
 :::
 
-Mọi điều người ta có thể làm với hỗn hợp này đều nằm trong $q$. Ép nó lại thì $q$ tăng theo cùng nhịp với $p$. Nung nóng nó thì $q$ giảm theo căn của $K$. Vế trái biến $q$ thành một phần của khối khí như thế nào, bạn xem ở @fig:sqz-one-equation-one-root. Nó bắt đầu từ không, leo lên mãi và không bao giờ quay xuống. Vậy với mỗi áp suất có một câu trả lời, và không có câu thứ hai.
+Mọi điều người ta có thể làm với hỗn hợp này đều nằm trong $q$. Ép nó lại thì $q$ tăng theo cùng nhịp với $p$. Nung nóng nó thì $q$ giảm theo căn của $K$. Vế trái biến $q$ thành một phần của khối khí như thế nào, bạn xem ở @fig:sqz-one-equation-one-root. Nó bắt đầu từ 0, leo lên mãi và không bao giờ quay xuống. Vậy với mỗi áp suất có một câu trả lời, và không có câu thứ hai.
 
 ::: figure fig:sqz-one-equation-one-root {fig=p3-13-one-equation-one-root width=1}
 Hai vế của phương trình ammonia ở 450 °C. Đường cong thuộc về hỗn hợp, mỗi đường nằm ngang thuộc về một áp suất. Chúng cắt nhau một lần.

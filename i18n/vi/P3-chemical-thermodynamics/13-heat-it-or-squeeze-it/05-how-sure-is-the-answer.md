@@ -61,7 +61,7 @@ Hãy coi nhiệt tạo thành là ẩn số. Dịch nó đi một chút $\delta$
 28 điểm của năm 1923 và một con số của bảng. Mỗi chấm là phần ammonia tính được chia cho phần đo được, với khí thực và đúng khối khí năm 1923. Ở đây nhiệt tạo thành là của bảng, và mọi chấm đều nằm quá cao.
 :::
 
-Độ dịch tốt nhất là +0,35 kJ/mol. Nó biến −45,90 thành −45,55 kJ/mol. Trung bình của các độ lệch đi từ +5,0 phần trăm về gần bằng không, và độ lệch lớn nhất là 2,7 phần trăm (@fig:sqz-errors-before-and-after). Một con số dời chỗ, và 28 điểm đứng vào hàng.
+Độ dịch tốt nhất là +0,35 kJ/mol. Nó biến −45,90 thành −45,55 kJ/mol. Trung bình của các độ lệch đi từ +5,0 phần trăm về gần 0, và độ lệch lớn nhất là 2,7 phần trăm (@fig:sqz-errors-before-and-after). Một con số dời chỗ, và 28 điểm đứng vào hàng.
 
 ::: figure fig:sqz-errors-before-and-after {fig=p3-13-errors-before-and-after width=1}
 Độ lệch trung bình ở mỗi áp suất, trước và sau khi dịch một lượng nhiệt đi +0,35 kJ/mol, như nhau trong cả hai hình. Với khí lí tưởng, cách này không ăn thua: dịch bao nhiêu đi nữa, độ lệch vẫn đi bộ theo áp suất.

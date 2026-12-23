@@ -23,7 +23,7 @@ Có một thứ làm $K$ thay đổi thật, đó là nhiệt độ. Nếu một
 ## Hỗn hợp có muốn gì không?
 
 ::: misconception mis:sqz-system-wants (Hỗn hợp tự vệ)
-*"Bạn ấn, và hệ muốn thoát khỏi áp suất."* Chất khí không có mong muốn. Các phân tử lúc nào cũng va vào nhau theo cả hai chiều phản ứng. Sau khi ép, đối với năng lượng Gibbs, đường đến ammonia là đường xuống dốc, còn đường về là lên dốc (@sec:sqz-squeeze). Khi độ dốc lại bằng không, áp suất *không* trở về chỗ cũ. Nếu pit-tông giữ 200 atmôtphe thì nó vẫn là 200. @fig:sqz-misconception-system-wants có hình ảnh mà chúng tôi muốn đặt vào chỗ của điều mong muốn ấy.
+*"Bạn ấn, và hệ muốn thoát khỏi áp suất."* Chất khí không có mong muốn. Các phân tử lúc nào cũng va vào nhau theo cả hai chiều phản ứng. Sau khi ép, đối với năng lượng Gibbs, đường đến ammonia là đường xuống dốc, còn đường về là lên dốc (@sec:sqz-squeeze). Khi độ dốc lại bằng 0, áp suất *không* trở về chỗ cũ. Nếu pit-tông giữ 200 atmôtphe thì nó vẫn là 200. @fig:sqz-misconception-system-wants có hình ảnh mà chúng tôi muốn đặt vào chỗ của điều mong muốn ấy.
 :::
 
 ::: figure fig:sqz-misconception-system-wants {fig=p3-13-misconception-system-wants width=1}
