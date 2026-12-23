@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s1-01-chocolate-pot from figs/S1/s1-01-chocolate-pot.py, function chocolate_pot; fig:cho-chocolate-pot -->
-<metadata id="m3-figure">{"name": "s1-01-chocolate-pot", "source": "figs/S1/s1-01-chocolate-pot.py", "function": "chocolate_pot", "labels": ["fig:cho-chocolate-pot"], "sha256": "3d58ef3ba0072b8434b54c3bc69abb001fc80db14aa5692e6b5282a0c35591c6", "kind": "story", "alt": "Three pictures. One: hot tea runs from a steel pot into the chocolate pot. Two: the chocolate pot is soft and wide, and its spout hangs down. Teddy opens his mouth. Three: the pot is a flat brown heap, and the tea runs over the table. Teddy is sad."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-chocolate-pot", "source": "figs/S1/s1-01-chocolate-pot.py", "function": "chocolate_pot", "labels": ["fig:cho-chocolate-pot"], "sha256": "10a9120006027417f3b97f028311e8e4c6c25de46c97117e840805ebb1a8719a", "kind": "story", "alt": "Three pictures. One: hot tea runs from a steel pot into the chocolate pot. Two: the chocolate pot is soft and wide, and its spout hangs down. Teddy opens his mouth. Three: the pot is a flat brown heap, and the tea runs over the table. Teddy is sad."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

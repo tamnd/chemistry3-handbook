@@ -1,0 +1,53 @@
+# S1, chapter 4. The child lays one of five materials in the sieve and gives it spoons of water until it drips. The model holds
+# the counts of the story, the same as STORY in figs/S1/_s1_04.py. The still picture is figs/S1/s1-04-first-drip.py.
+inputs:
+  - key: cloth
+    label: {en: "Take another material", vi: "Lấy vật liệu khác"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: spoons
+    label: {en: "Spoons of water", vi: "Số thìa nước"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: count
+    label: {en: "Spoons in the row", vi: "Số thìa trong hàng"}
+    digits: 0
+say:
+  start:
+    en: "No water yet. Guess first: how many spoons will it take?"
+    vi: "Chưa có nước. Hãy đoán trước: cần bao nhiêu thìa?"
+  not-yet:
+    en: "No drip yet. Give it one more spoon."
+    vi: "Chưa nhỏ giọt. Hãy cho thêm một thìa."
+  drip:
+    en: "It drips! The test stops here. Count the spoons in the row."
+    vi: "Nước nhỏ giọt rồi! Phép thử dừng ở đây. Hãy đếm số thìa trong hàng."
+  on-top:
+    en: "This is plastic. The water stays on top, and nothing drips."
+    vi: "Đây là nhựa. Nước nằm ở trên, và không có giọt nào nhỏ xuống."
+checks:
+  - in: {cloth: 1, spoons: 0}
+    out: {count: 0, say: start}
+  - in: {cloth: 1, spoons: 2}
+    out: {count: 2, say: not-yet}
+  - in: {cloth: 1, spoons: 3}
+    out: {count: 3, say: drip}
+  - in: {cloth: 2, spoons: 5}
+    out: {count: 5, say: not-yet}
+  - in: {cloth: 2, spoons: 6}
+    out: {count: 6, say: drip}
+  - in: {cloth: 3, spoons: 1}
+    out: {count: 1, say: drip}
+  - in: {cloth: 4, spoons: 3}
+    out: {count: 3, say: not-yet}
+  - in: {cloth: 4, spoons: 4}
+    out: {count: 4, say: drip}
+  - in: {cloth: 5, spoons: 10}
+    out: {count: 10, say: on-top}
+  - in: {cloth: 1, spoons: 10}
+    out: {count: 3, say: drip}

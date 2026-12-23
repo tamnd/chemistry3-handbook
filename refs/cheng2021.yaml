@@ -1,0 +1,14 @@
+key: cheng2021
+type: article
+authors:
+  - "Xianbin Cheng"
+  - "Matthew J. Stasiewicz"
+title: "Evaluation of the Impact of Skewness, Clustering, and Probe Sampling Plan on Aflatoxin Detection in Corn"
+journal: "Risk Analysis"
+volume: "41"
+number: "11"
+year: 2021
+pages: "2065-2080"
+doi: "10.1111/risa.13721"
+open: true
+note: "Read in full. It simulates kernels, clusters and probes; the numbers of the kernels are a model."
