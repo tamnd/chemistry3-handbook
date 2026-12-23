@@ -66,7 +66,7 @@ This is a second proof that the number on the wall is a mean. If all chlorine at
 
 So far we have spoken as if the shares were the same everywhere. For most elements this is nearly true. For lead it is not.
 
-In 1914 Stefanie Horovitz and Otto Hönigschmid in Vienna weighed two kinds of lead. Ordinary lead gave 207.19. Lead from an ore of uranium gave 206.74 [@raynercanham2000]. Both were pure lead, and both were weighed with care. How can one element have two numbers?
+In 1914 the laboratory of Theodore Richards at Harvard weighed two kinds of lead. Ordinary lead gave 207.2. Lead from a Bohemian ore of uranium gave 206.6 [@richards1919]. Almost at the same time Stefanie Horovitz and Otto Hönigschmid found such a difference too. Both kinds were pure lead, and both were weighed with care. How can one element have two numbers?
 
 @fig:iso-lead-from-two-mines shows the answer. On the left are the shares in the ore of a mine in Idaho [@usgsbelt1984]. On the right there is more lead-206, and so the foot of the seesaw stands farther to the left.
 
