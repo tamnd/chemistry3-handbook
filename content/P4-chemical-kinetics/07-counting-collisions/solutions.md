@@ -122,7 +122,7 @@ $z = 407/(4.4 \times 10^{-6}) = 9.2 \times 10^{7}$ per second. By @eq:hit-free-p
 :::
 
 ::: answer exr:hit-two-masses
-The light atom is 1.41 times as fast. It does not matter if both partners were very heavy against the change, for example a neutron more in one of two large molecules.
+The light atom is 1.41 times as fast. It does not matter if both partners were heavy against the change, for example a neutron more in one of two large molecules.
 :::
 
 ::: solution exr:hit-two-masses

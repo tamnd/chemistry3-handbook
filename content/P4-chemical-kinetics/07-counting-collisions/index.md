@@ -5,7 +5,7 @@ title: Counting Collisions
 Take one millilitre of the air in front of you. It fits into a thimble. In one second its molecules meet $9 \times 10^{28}$ times.
 
 ::: figure fig:hit-opening {fig=p4-07-opening-cube-of-air width=1}
-One millilitre of air at 25 °C and four numbers about it. The first two are very large and the last two are very small.
+One millilitre of air at 25 °C and four numbers about it. The first two are enormous and the last two are tiny.
 :::
 
 Now suppose that each meeting of two partners were a reaction. Then a gas that can react would be gone in less than a millionth of a second. No candle, no match and no iron nail would last long enough for you to look at it. And a mixture of nitrogen monoxide and ozone, two gases that do react when they meet, could not be mixed at all. It would be over at the edge where they touch.

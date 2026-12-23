@@ -37,7 +37,7 @@ Many tables fit constants with $k = C\,T^n\,\mathrm{e}^{-B/T}$. Show that the sl
 :::
 
 ::: exercise exr:hit-vacuum {level=2 kind=context}
-People who study a clean piece of metal keep it in a very good vacuum. The number of molecules that hit one square metre in a second is $\frac14\bar v\,N/V$ (@eq:gas-hits has the same count for the pressure). A layer of nitrogen has about $10^{19}$ molecules on a square metre. How long does it take until the metal has seen enough hits for one layer, at 1 Pa and at $10^{-7}$ Pa? Somebody says that the good vacuum is there "so that the molecules do not collide with each other". Is this the reason?
+People who study a clean piece of metal keep it in a good vacuum. The number of molecules that hit one square metre in a second is $\frac14\bar v\,N/V$ (@eq:gas-hits has the same count for the pressure). A layer of nitrogen has about $10^{19}$ molecules on a square metre. How long does it take until the metal has seen enough hits for one layer, at 1 Pa and at $10^{-7}$ Pa? Somebody says that the good vacuum is there "so that the molecules do not collide with each other". Is this the reason?
 :::
 
 ::: exercise exr:hit-above-one {level=2 kind=data views=true}
@@ -53,7 +53,7 @@ For @exr:hit-high-air. The free path of a molecule of air at four heights, from 
 :::
 
 ::: exercise exr:hit-two-masses {level=2 kind=derivation}
-An atom of hydrogen, or one of its heavy sister deuterium, meets $\ce{Br2}$. The clouds of electrons are the same, so take the same $\sigma$, $E_0$ and $P$. Find the ratio of the two constants. Then show in general: for a very light partner and a heavy one, the ratio is $\sqrt{m_2/m_1}$ of the two light masses. For which pair of partners does it not matter at all that one of them gets a heavier isotope?
+An atom of hydrogen, or one of its heavy sister deuterium, meets $\ce{Br2}$. The clouds of electrons are the same, so take the same $\sigma$, $E_0$ and $P$. Find the ratio of the two constants. Then show in general: for a light partner and a heavy one, the ratio is $\sqrt{m_2/m_1}$ of the two light masses. For which pair of partners does it not matter at all that one of them gets a heavier isotope?
 :::
 
 ## An evening's work

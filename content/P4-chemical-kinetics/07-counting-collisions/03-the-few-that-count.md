@@ -26,7 +26,7 @@ Choose the energy of the meeting and how far it goes to the side. The threshold 
 Move the energy to 55 kJ/mol, and you see something. Only a small spot in the middle of the disc is good. So the cross section for a *reaction* is not $\pi d^2$. It is the area of this spot, and it grows with the energy.
 
 ::: figure fig:hit-growing {fig=p4-07-cross-section-that-grows width=0.85}
-The part of the disc that is good for a reaction, against the energy of the meeting. Below the threshold it is zero. At twice the threshold it is one half. Only a meeting with a very large energy may touch at the edge.
+The part of the disc that is good for a reaction, against the energy of the meeting. Below the threshold it is zero. At twice the threshold it is one half. Only a meeting with a large energy may touch at the edge.
 :::
 
 How many meetings have enough along the line? Here is the curve.
