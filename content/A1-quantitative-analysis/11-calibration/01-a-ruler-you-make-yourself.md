@@ -79,9 +79,9 @@ Six glasses between a lowest and a highest one, and the band in which a sample i
 
 Three things come out of it.
 
-- *The sample belongs between the standards.* At 4.60 mg/L, read once, $u(c) = 0.026$ mg/L. At 10 mg/L it is 0.030, and at 20 mg/L, twice as far as the last glass, it is 0.051.
+- *The sample belongs between the standards.* At 4.60 mg/L, read once, $u(c) = 0.026$ mg/L. At 10 mg/L it is 0.030, and at 20 mg/L, twice as far as the last glass, it is 0.050.
 - *A wide range holds the line better than a narrow one.* The spread $S_{cc}$ stands under the line.
-- *The formula trusts you.* It believes that the line goes on being a line. This is why reaching beyond the last glass is much worse than 0.051 sounds. If the real curve bends after 10 mg/L, the formula knows nothing about it (@fig:cal-bracket).
+- *The formula trusts you.* It believes that the line goes on being a line. This is why reaching beyond the last glass is much worse than 0.050 sounds. If the real curve bends after 10 mg/L, the formula knows nothing about it (@fig:cal-bracket).
 
 ::: figure fig:cal-bracket {fig=a1-11-bracket-not-reach width=1}
 Two samples on one line. The one between the glasses is safe. For the other one nobody has tested the line, and here the real curve has left it. Computed.
