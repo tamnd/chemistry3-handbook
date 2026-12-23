@@ -103,7 +103,7 @@
     vi: chuẩn độ
   forms:
     en: [titrations]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [neutralization, standard-solution]
   first_met: S15
 - id: equivalence-point
@@ -112,7 +112,7 @@
     vi: điểm tương đương
   forms:
     en: [equivalence points]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration]
 - id: end-point
   term:
@@ -120,7 +120,7 @@
     vi: điểm cuối
   forms:
     en: [end points]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration, equivalence-point]
 - id: titration-curve
   term:
@@ -128,7 +128,7 @@
     vi: đường chuẩn độ
   forms:
     en: [titration curves]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration, ph]
 - id: ionic-strength
   term:

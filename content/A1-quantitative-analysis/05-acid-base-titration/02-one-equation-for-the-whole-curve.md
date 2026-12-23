@@ -2,7 +2,7 @@
 title: One Equation for the Whole Curve
 ---
 
-P2 used a different rule for each part of the curve: one for the weak acid at the start, one for the buffer, one for the weak base at the end, one for the hydroxide after it. Four rules, and each has borders where it goes wrong. An instrument does not change its mind at a border. Is there one equation for all of it?
+P2 used a different rule for each part of the curve: one for the weak acid at the start, one for the buffer, one for the weak base at the end, and one for what comes after. Four rules, and each has borders where it goes wrong. An instrument does not change its mind at a border. Is there one equation for all of it?
 
 ## Ask the question the other way round {#sec:abt-turn-round}
 
@@ -42,7 +42,7 @@ $$ V = V_0\,\frac{\bar{z}\,c_0 - \Delta}{c_\mathrm{b} + \Delta}, \qquad \Delta =
 The account of the charges at pH 5 and at pH 10, in mmol/L. The titrant enters the book as sodium. At pH 5 the two free ions of the water are too small to be drawn.
 :::
 
-Look at what the equation says before you put numbers in. In the middle of the curve, $\Delta$ is tiny. Then $V = V_0\bar{z}c_0/c_\mathrm{b}$, and the volume of base is a direct measure of the mean charge. *A titration curve is the stairs of $\bar{z}$, drawn sideways* (compare @fig:abt-sideways). At the end $\bar{z}$ is 1, and the volume is $V_\mathrm{e} = V_0c_0/c_\mathrm{b}$, the plain sum that you know from P2. Only at the two ends of the curve, where the water itself is very acidic or very basic, does $\Delta$ have something to say.
+Look at what the equation says before you put numbers in. In the middle of the curve, $\Delta$ is tiny. Then $V = V_0\bar{z}c_0/c_\mathrm{b}$, and the volume of base is a direct measure of the mean charge. *A titration curve is the stairs of $\bar{z}$, drawn sideways* (compare @fig:abt-sideways). At the end $\bar{z}$ is 1, and the volume is $V_\mathrm{e} = V_0c_0/c_\mathrm{b}$, the plain sum that you know from P2. Only at the two ends of the curve, where the water itself is strongly acidic or strongly basic, does $\Delta$ have something to say.
 
 ::: figure fig:abt-sideways {fig=a1-05-volume-against-ph width=1}
 The equation as it is: for each pH one volume. Turn the page by a quarter and look at it in a mirror, and you have the usual curve.
@@ -94,7 +94,7 @@ Were the rules of P2 wrong, then? No. @fig:abt-short-rules has them all on the e
 The four short rules, each with the part of the curve where it is off by less than 0.02. Computed for the flask of @ex:abt-ethanoic.
 :::
 
-So use a short rule when you know in which part of the curve you are. Use the equation when you do not know, when the acid has several protons with constants close together, or when the solution is very thin. And use it to check a rule that somebody gives you.
+So use a short rule when you know in which part of the curve you are. Use the equation when you do not know, when the acid has several protons with constants close together, or when the solution is thin. And use it to check a rule that somebody gives you.
 
 A base that is titrated with an acid needs no new idea. Let $\bar{n}$ be the number of protons that a molecule of the base has taken, on average. The same account, with chloride in place of sodium, gives
 

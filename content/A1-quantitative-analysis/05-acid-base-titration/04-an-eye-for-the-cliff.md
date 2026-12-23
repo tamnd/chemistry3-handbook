@@ -114,7 +114,7 @@ The slope is largest between 24.95 and 25.05 mL. That is two drops wide. The las
 The curve, its slope and the slope of the slope. The third one crosses zero at the steepest place.
 :::
 
-This method looks like magic, and it has a price. Each column is a difference of the one before. A reading that is wrong by 0.03 makes the slope wrong by 0.3 and the last column by 3 or more. Differences make the scatter grow. When the pH meter is restless, somebody who reads only the last column finds an end point in every wobble. So look at the whole curve first, and then at its slope.
+This method needs no dye and no constant, but it has a price. Each column is a difference of the one before. A reading that is wrong by 0.03 makes the slope wrong by 0.3 and the last column by 3 or more. Differences make the scatter grow. When the pH meter is restless, somebody who reads only the last column finds an end point in every wobble. So look at the whole curve first, and then at its slope.
 
 And the steepest place is not exactly the equivalence point. For a weak acid it lies a trace before it. For our flask the difference is far below a drop. For an acid with $\mathrm{p}K_\mathrm{a} = 9$ it is 0.02 mL, if anybody could see it.
 

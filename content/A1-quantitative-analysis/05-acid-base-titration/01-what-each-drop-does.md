@@ -40,7 +40,7 @@ The bars show what each drop does: always 5 µmol of protons. The line is the pH
 
 @fig:abt-same-work puts the two side by side. So the cliff is not made by a fast reaction, by a stronger drop or by the dye. It is made by the way we write the result. If you draw the amount of $\ce{H3O+}$ against the drops, you get a straight line that comes down to zero and stops, with no cliff anywhere.
 
-Is the cliff then a trick of the paper? Not quite. The dye feels it, too. Litmus is an acid with two colours, and whether a dye molecule has its proton depends on the ratio of $[\ce{H3O+}]$ to the constant of the dye (@eq:buf-indicator). Ratios are what a logarithm shows. A molecule of the dye does not notice whether the flask lost 5 µmol. It notices that there is a thousand times less than before.
+Is the cliff then a trick of the paper? Not only. The dye feels it, too. Litmus is an acid with two colours, and whether a dye molecule has its proton depends on the ratio of $[\ce{H3O+}]$ to the constant of the dye (@eq:buf-indicator). Ratios are what a logarithm shows. A molecule of the dye does not notice whether the flask lost 5 µmol. It notices that there is a thousand times less than before.
 
 ## Three names {#sec:abt-names}
 

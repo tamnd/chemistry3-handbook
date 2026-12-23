@@ -181,3 +181,45 @@ symbols:
     concept: ""
     volume: A1/12-electrodes-in-use
     local: true
+  - latex: 'c_0'
+    macro: ""
+    meaning: "concentration of the analyte before the titration"
+    concept: titration
+    volume: A1/05-acid-base-titration
+    local: true
+  - latex: 'V_0'
+    macro: ""
+    meaning: "volume of the analyte before the titration"
+    concept: titration
+    volume: A1/05-acid-base-titration
+    local: true
+  - latex: 'c_\mathrm{b}'
+    macro: ""
+    meaning: "concentration of the strong base in the burette"
+    concept: titration
+    volume: A1/05-acid-base-titration
+    local: true
+  - latex: '\Delta'
+    macro: ""
+    meaning: "surplus of oxonium over hydroxide in the flask, h minus the ion product of water divided by h"
+    concept: titration-curve
+    volume: A1/05-acid-base-titration
+    local: true
+  - latex: 'c'''
+    macro: ""
+    meaning: "concentration that the analyte would have in the full flask, at the equivalence point"
+    concept: titration-curve
+    volume: A1/05-acid-base-titration
+    local: true
+  - latex: '\bar{n}'
+    macro: ""
+    meaning: "mean number of protons that a molecule of a base has taken"
+    concept: titration-curve
+    volume: A1/05-acid-base-titration
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "part of the titrant that is missing at a point near the equivalence point, or too much"
+    concept: titration-curve
+    volume: A1/05-acid-base-titration
+    local: true

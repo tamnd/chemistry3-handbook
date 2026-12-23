@@ -16,7 +16,7 @@ Write your prediction down first. A litre of lemon juice has as much acid as ___
 
 ::: lab lab:abt-lemon-by-weight (A lemon on the scale) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 50 g, warm-water 125 mL, fruit 200 g, citric-acid 5 g 5 %, washing-soda 7.5 g 5 %, water, coffee-filter 2 piece, gloves 4 pieces, safety-glasses 2 pieces"}
 
-Take two hours. An adult is there the whole time. You need a scale that shows 0.01 g and carries 200 g, eight clear cups that hold at least 250 mL, two of them for the solutions, a small light cup for the scale, plastic spoons, white paper and a clock.
+Take two hours. An adult is there the whole time. You need a scale that shows 0.01 g and carries 200 g. You also need eight clear cups that hold at least 250 mL, two of them for the solutions. A small light cup for the scale, plastic spoons, white paper and a clock make the set complete.
 
 ::: safety {ghs=GHS07}
 

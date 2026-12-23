@@ -32,7 +32,7 @@ The constants of phthalic acid are 2.950 and 5.408 [@harveyacpka2026]. Compute $
 
 **The end.** 50 mL with 0.1 mol/L of the salt need 50 mL of the base with 0.1 mol/L. The table stops at 43.7 mL, because beyond this point the flask is a bad buffer, and nobody needs a recipe for it.
 
-**Half way** is at 25 mL. Between 22.6 and 25.5 mL the pH goes from 5.0 to 5.1, so at 25 mL it is 5.08. The table of constants says 5.41.
+**The middle.** Half way is at 25 mL. Between 22.6 and 25.5 mL the pH goes from 5.0 to 5.1, so at 25 mL it is 5.08. The table of constants says 5.41.
 
 **The computed curve.**
 
