@@ -22,7 +22,7 @@ One person feels, and the other one deals and writes. It takes about half an hou
 - **Allergy:** no glove has latex in it. Read the pack. If it does not say what the gloves are made of, take other ones.
 - **Children:** a child under six does not take part and gets no paper ball to play with, and a child under 14 does this with an adult beside.
 - **Afterwards:** wash your hands with soap. The gloves are for the kitchen again, and the towel goes into the wash. The slips and the paper ball go into the waste bin for paper.
-- **If something goes wrong:** if somebody cannot breathe well, or if lips or face swell, call the emergency number at once. If the skin itches or gets red, stop, take the gloves off the table and wash the skin with water and soap. Write the emergency number of your country here before you start: ______
+- **If something goes wrong:** if somebody cannot breathe well, or if lips or face swell, call the emergency number at once [@poisoncontrolfirstaid2026]. If the skin itches or gets red, stop, take the gloves off the table and wash the skin with water and soap. Write the emergency number of your country here before you start: ______
 
 :::
 

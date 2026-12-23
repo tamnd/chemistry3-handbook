@@ -32,7 +32,7 @@ After this chapter you can:
 
 - say why no mass, no infrared light and no magnet parts two hands, and foretell which experiment can;
 - turn the angle of light into the shares of two hands, and say what the angle leaves open;
-- join a helper with one hand to a substance, and compute the excess from two areas, also when the helper is not pure;
+- say what happens when a helper with one hand is joined to a substance, and compute the excess from two areas, also when the helper is not pure;
 - find the two hydrogens of one $\ce{CH2}$ group that have two shifts;
 - say what it takes to write *R* or *S* on a label, and find the way that a report has used.
 
