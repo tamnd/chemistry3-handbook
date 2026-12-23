@@ -1,0 +1,14 @@
+id: 2-2-dimethylpropanenitrile
+name: 2,2-dimethylpropanenitrile
+formula: C5H9N
+charge: 0
+smiles: "CC(C)(C)C#N"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.333, 1]
+    - [-0.333, 0]
+    - [-0.333, -1]
+    - [-1.333, 0]
+    - [0.667, 0]
+    - [1.667, 0]

@@ -133,11 +133,11 @@ Một cặp electron bị mất. Vòng tròn đánh dấu chỗ đáng lẽ ph�
 *Cặp electron đi nhầm nguyên tử.* Mũi tên thứ hai bắt đầu đúng vạch, nhưng đầu của nó lại kết thúc ở hydrogen, hoặc ở carbon. Đếm cho cả bước thì vẫn khớp. Bạn phải đếm ở từng nguyên tử. @fig:arr-push có một mũi tên như thế. Trong hình động, bạn có thể đặt mũi tên thứ hai theo chín cách. Chỉ một cách là đúng.
 
 ::: figure fig:arr-push {fig=f4-07-push-the-pair width=1 interactive=push-the-pair}
-Mũi tên thứ nhất đã vẽ sẵn, màu xám. Mũi tên thứ hai sai, và bảng cho biết những nguyên tử nào kêu ca. "4 trên 2" nghĩa là có 4 electron ở nơi chỉ có chỗ cho 2.
+Mũi tên thứ nhất đã vẽ sẵn, màu xám. Mũi tên thứ hai sai, và bảng cho biết những nguyên tử nào có số electron không đúng. "4 trên 2" nghĩa là có 4 electron ở nơi chỉ có chỗ cho 2.
 :::
 
 ::: misconception mis:arr-atom-flies (Mũi tên cho biết nguyên tử đi đâu)
-Trong bước đi của một proton, mũi tên thứ nhất chỉ về phía nào, và proton đi về phía nào? Hai phía ấy ngược nhau, như bạn đã thấy ở @sec:arr-rule. Mũi tên nói về một cặp electron. Proton nằm ở đầu mũi tên vì cặp electron tạo liên kết với nó. Giáo viên hay gặp cách hiểu này. Chúng tôi không tìm thấy nghiên cứu nào đếm xem nó phổ biến đến đâu. Một nhóm ở Ottawa đã phỏng vấn 29 sinh viên về ý nghĩa của những mũi tên như thế, và báo cáo của họ nhắc lại những nghiên cứu trước, trong đó sinh viên hầu như không gắn cho mũi tên ý nghĩa gì [@galloway2017]. Chúng tôi chỉ đọc phần tóm tắt. Hãy thử các mũi tên của mình bằng câu hỏi "cặp electron nào?", và ý nghĩa sẽ đến cùng câu trả lời.
+Trong bước đi của một proton, mũi tên thứ nhất chỉ về phía nào, và proton đi về phía nào? Hai phía ấy ngược nhau, như bạn đã thấy ở @sec:arr-rule. Mũi tên nói về một cặp electron. Proton nằm ở đầu mũi tên vì cặp electron tạo liên kết với nó. Giáo viên hay gặp cách hiểu này. Chúng tôi không tìm thấy nghiên cứu nào đếm xem nó phổ biến đến đâu. Một nhóm ở Ottawa đã phỏng vấn 29 sinh viên về ý nghĩa của những mũi tên như thế, và báo cáo của họ nhắc lại những nghiên cứu trước, trong đó sinh viên hầu như không gắn cho mũi tên ý nghĩa gì [@galloway2017]. Chúng tôi chỉ đọc phần tóm tắt. Hãy thử các mũi tên của mình bằng câu hỏi "cặp electron nào?", trả lời được thì bạn cũng thấy ý nghĩa của mũi tên.
 :::
 
 ## Dấu này từ đâu ra {#sec:arr-1922}

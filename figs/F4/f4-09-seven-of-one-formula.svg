@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure f4-09-seven-of-one-formula from figs/F4/f4-09-seven-of-one-formula.py, function seven_of_one_formula; fig:grp-seven -->
-<metadata id="m3-figure">{"name": "f4-09-seven-of-one-formula", "source": "figs/F4/f4-09-seven-of-one-formula.py", "function": "seven_of_one_formula", "labels": ["fig:grp-seven"], "sha256": "82e991a278f0ca97c16e2509686e735a19ba4a2ab997d38c59871612550516f0", "kind": "structure", "alt": "Two rows of skeletons. Above, four alcohols: butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol, each OH with a blue band. Below, three ethers: 1-methoxypropane, 2-methoxypropane and ethoxyethane, each O with a grey band."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-seven-of-one-formula", "source": "figs/F4/f4-09-seven-of-one-formula.py", "function": "seven_of_one_formula", "labels": ["fig:grp-seven"], "sha256": "bd672eeecce66dd11bd0b493f8dbfba920502bbc74980f85baf3541c2e11a6af", "kind": "structure", "alt": "Two rows of skeletons. Above, four alcohols: butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol, each OH with a blue band. Below, three ethers: 1-methoxypropane, 2-methoxypropane and ethoxyethane, each O with a grey band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

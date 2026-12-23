@@ -1,0 +1,16 @@
+id: 1-ethoxy-3-methylbutane
+name: 1-ethoxy-3-methylbutane
+formula: C7H16O
+charge: 0
+smiles: "CCOCCC(C)C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.815, -0.375]
+    - [-1.949, 0.125]
+    - [-1.083, -0.375]
+    - [-0.217, 0.125]
+    - [0.65, -0.375]
+    - [1.516, 0.125]
+    - [2.382, -0.375]
+    - [1.516, 1.125]

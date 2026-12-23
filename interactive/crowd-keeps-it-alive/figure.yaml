@@ -1,0 +1,52 @@
+# O1, chapter 12. Two radicals that turn. The number says how much of the middle carbon atom is free to be seen, and so to be touched.
+# The still picture is figs/O1/o1-12-crowd-keeps-it-alive.py.
+uses: space
+inputs:
+  - key: show
+    label: {en: "1 methyl radical, 2 triphenylmethyl radical", vi: "1 gốc methyl, 2 gốc triphenylmethyl"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: free
+    label: {en: "Part of the middle carbon that you can see, percent", vi: "Phần của carbon ở giữa mà bạn nhìn thấy, phần trăm"}
+    digits: 0
+say:
+  bare:
+    en: "The methyl radical from its flat side. Its carbon atom is open here, and another radical can come right up to it."
+    vi: "Gốc methyl nhìn từ mặt phẳng của nó. Nguyên tử carbon để trống ở phía này, và một gốc khác có thể đến sát nó."
+  edge:
+    en: "The methyl radical from its edge. Even here more than half of its carbon atom is free."
+    vi: "Gốc methyl nhìn từ cạnh. Ngay cả ở đây hơn một nửa nguyên tử carbon vẫn trống."
+  gap:
+    en: "This is about the best view that the three blades leave. Less than a third of the carbon atom is free."
+    vi: "Đây gần như là hướng nhìn thoáng nhất mà ba cánh để lại. Chưa đến một phần ba nguyên tử carbon còn trống."
+  hidden:
+    en: "The rings stand in front of the middle carbon atom. Another radical would hit them first."
+    vi: "Các vòng che mất nguyên tử carbon ở giữa. Một gốc khác sẽ đụng vào các vòng trước."
+# The radii are those of the room that an atom takes, 1.70 for C and 1.10 for H, in angstroms. The numbers were computed a second time in
+# Python, with rotation matrices and with the first ball that a line of sight meets, on the same net of 60 by 60 points.
+checks:
+  - in: {show: 1, turn: 0, tilt: 0}
+    out: {free: 81.04667609618105, say: bare}
+  - in: {show: 1, turn: 0, tilt: 90}
+    out: {free: 59.97171145685997, say: edge}
+  - in: {show: 2, turn: 0, tilt: 0}
+    out: {free: 28.147100424328148, say: gap}
+  - in: {show: 2, turn: 40, tilt: 60}
+    out: {free: 6.188118811881188, say: hidden}
+  - in: {show: 2, turn: 90, tilt: 0}
+    out: {free: 1.272984441301273, say: hidden}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure f4-09-ten-words from figs/F4/f4-09-ten-words.py, function ten_words; fig:grp-ten-words -->
-<metadata id="m3-figure">{"name": "f4-09-ten-words", "source": "figs/F4/f4-09-ten-words.py", "function": "ten_words", "labels": ["fig:grp-ten-words"], "sha256": "b9aa83069e19d89e0ff4bdaa8e5461260f91b4b97de21b3f32b94cc058a9e582", "kind": "structure", "alt": "Three boxes. In the box with the title true stand five skeletons: tocopheryl acetate, cetyl alcohol, phenoxyethanol, avobenzone and citric acid. In the box silent stand glycerin, vanillin, BHT and methylparaben. In the box false stands eucalyptol. Coloured bands mark the groups. In the box true the letters of each word that name the group are in the same colour as its band."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-ten-words", "source": "figs/F4/f4-09-ten-words.py", "function": "ten_words", "labels": ["fig:grp-ten-words"], "sha256": "65c9ed4478eedfb3522997ede3127d854d5e4ce45fb4b69c25d8de3f7b34f4fb", "kind": "structure", "alt": "Three boxes. In the box with the title true stand five skeletons: tocopheryl acetate, cetyl alcohol, phenoxyethanol, avobenzone and citric acid. In the box silent stand glycerin, vanillin, BHT and methylparaben. In the box false stands eucalyptol. Coloured bands mark the groups. In the box true the letters of each word that name the group are in the same colour as its band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

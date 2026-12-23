@@ -62,4 +62,4 @@ Hãy gấp sách lại và trả lời vào ngày mai. Câu nào không nhớ ra
 3. Làm sao một quy tắc cho bốn vạch trở thành điều gì đó hơn một trò khéo tay với phân số? (@sec:lin-a-game-with-fractions)
 4. Vẽ các mức cho bốn vạch. Bạn cần mấy mức, và mỗi vạch ứng với cái gì? (@sec:lin-how-many-levels)
 5. Các vòng tròn của Bohr đã đoán đúng điều gì, và nguyên tử nào làm chúng đổ vỡ? (@sec:lin-two-electrons-are-too-many)
-6. Bạn thấy một vạch vàng. Bạn còn cần gì trước khi nói "sodium"? (@sec:lin-read-a-mixture)
+6. Bạn thấy một vạch vàng. Bạn còn cần gì trước khi nói "natri"? (@sec:lin-read-a-mixture)

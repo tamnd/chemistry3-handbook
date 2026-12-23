@@ -1,0 +1,71 @@
+# S14, chapter 6. Methane, ammonia and water with their lone pairs shown or hidden. The still picture is
+# figs/S14/s14-06-hide-the-pairs.py.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Molecule: 1 methane, 2 ammonia, 3 water", vi: "Phân tử: 1 methane, 2 ammonia, 3 nước"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: show
+    label: {en: "Show the lone pairs (0 or 1)", vi: "Hiện các cặp electron tự do (0 hoặc 1)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 32
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 8
+readout:
+  - key: atoms
+    label: {en: "Atoms around the middle", vi: "Số nguyên tử quanh nguyên tử giữa"}
+    unit: ""
+    digits: 0
+  - key: pairs
+    label: {en: "Lone pairs at the middle", vi: "Số cặp electron tự do ở nguyên tử giữa"}
+    unit: ""
+    digits: 0
+  - key: angle
+    label: {en: "Measured angle between two bonds", vi: "Góc đo được giữa hai liên kết"}
+    unit: "°"
+    digits: 1
+say:
+  methane:
+    en: "Methane has no lone pair. Hidden or shown, you see the same thing: a tetrahedron."
+    vi: "Methane không có cặp electron tự do. Ẩn hay hiện, bạn đều thấy như nhau: một tứ diện."
+  ammonia0:
+    en: "You see only the atoms: a low pyramid. Why do the three H not lie in one plane with N? Set the lone pairs to 1."
+    vi: "Bạn chỉ thấy các nguyên tử: một hình tháp thấp. Vì sao ba H không nằm cùng mặt phẳng với N? Hãy đặt cặp electron tự do thành 1."
+  ammonia1:
+    en: "Four groups in the directions of a tetrahedron. One of them is a lone pair, and it pushes the three bonds down."
+    vi: "Bốn nhóm theo các hướng của một tứ diện. Một nhóm là cặp electron tự do, và nó đẩy ba liên kết xuống."
+  water0:
+    en: "You see only the atoms: a bent molecule. Why is it not straight? Set the lone pairs to 1."
+    vi: "Bạn chỉ thấy các nguyên tử: một phân tử gấp khúc. Vì sao nó không thẳng? Hãy đặt cặp electron tự do thành 1."
+  water1:
+    en: "Four groups again. Two of them are lone pairs. Turn the molecule: one pair is in front, and one is at the back."
+    vi: "Lại là bốn nhóm. Hai nhóm là cặp electron tự do. Hãy xoay phân tử: một cặp ở phía trước, một cặp ở phía sau."
+# The measured angles are those of the NIST collection: 109.5 (its cosine is -1/3), 106.7 and 104.5 degrees.
+checks:
+  - in: {n: 1, show: 0}
+    out: {atoms: 4, pairs: 0, angle: 109.47122063449069, say: methane}
+  - in: {n: 1, show: 1}
+    out: {atoms: 4, pairs: 0, angle: 109.47122063449069, say: methane}
+  - in: {n: 2, show: 0}
+    out: {atoms: 3, pairs: 1, angle: 106.7, say: ammonia0}
+  - in: {n: 2, show: 1}
+    out: {atoms: 3, pairs: 1, angle: 106.7, say: ammonia1}
+  - in: {n: 3, show: 0}
+    out: {atoms: 2, pairs: 2, angle: 104.5, say: water0}
+  - in: {n: 3, show: 1}
+    out: {atoms: 2, pairs: 2, angle: 104.5, say: water1}

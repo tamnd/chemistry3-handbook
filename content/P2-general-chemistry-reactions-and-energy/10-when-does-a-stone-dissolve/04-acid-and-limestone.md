@@ -62,11 +62,11 @@ So you can tell from a formula what an acid will do. Ask what the negative ion i
 
 ::: example ex:sto-mgoh2 (Milk of magnesia)
 The white milk in the bottle is water with solid magnesium hydroxide, $K_\mathrm{sp} = 6.9 \times 10^{-12}$, one to two. In pure water
-$$ s = \sqrt[3]{\frac{6.9 \times 10^{-12}}{4}} = 1.2 \times 10^{-4}, $$
+$$ s = \sqrt[3]{\frac{\qty{6.9}{} \times 10^{-12}}{4}} = \qty{1.2}{} \times 10^{-4}, $$
 which is 7 mg in a litre. The hydroxide is twice that, $2.4 \times 10^{-4}$. So the pOH is 3.62, and by @eq:pro-sum the pH is 10.38.
 
 Now hold the water at pH 9. The hydroxide is fixed at $1.0 \times 10^{-5}$, and
-$$ [\ce{Mg^2+}] = \frac{6.9 \times 10^{-12}}{(1.0 \times 10^{-5})^2} = 0.069. $$
+$$ [\ce{Mg^2+}] = \frac{\qty{6.9}{} \times 10^{-12}}{(\qty{1.0}{} \times 10^{-5})^2} = \qty{0.069}{}. $$
 Nearly six hundred times more. The acid of a stomach is far below pH 9, so there the milk clears up. And in the bottle it is a gentle base, because so little of it is dissolved at a time.
 :::
 

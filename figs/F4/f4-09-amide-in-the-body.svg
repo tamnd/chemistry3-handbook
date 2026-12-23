@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-09-amide-in-the-body from figs/F4/f4-09-amide-in-the-body.py, function amide_in_the_body; fig:grp-body-amide -->
-<metadata id="m3-figure">{"name": "f4-09-amide-in-the-body", "source": "figs/F4/f4-09-amide-in-the-body.py", "function": "amide_in_the_body", "labels": ["fig:grp-body-amide"], "sha256": "6c1cb5224de8a499974c30dc807da73902875ed5962ff8b104e2208affa6e037", "kind": "structure", "alt": "The skeleton of two glycine blocks joined together. From left to right it has an amine with a green band, an amide with a violet band in the middle, and an acid with a red band."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-amide-in-the-body", "source": "figs/F4/f4-09-amide-in-the-body.py", "function": "amide_in_the_body", "labels": ["fig:grp-body-amide"], "sha256": "4ab198720fab69646a0a7e960b94de0879b10a51b0dfd1b183ec4f21e3ea2fd0", "kind": "structure", "alt": "The skeleton of two glycine blocks joined together. From left to right it has an amine with a green band, an amide with a violet band in the middle, and an acid with a red band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

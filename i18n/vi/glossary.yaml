@@ -662,6 +662,41 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: parent chain
+    vi: mạch chính
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: locant
+    vi: số chỉ vị trí
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: constitutional isomers
+    vi: đồng phân cấu tạo
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: branch
+    vi: nhánh
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stem of a name
+    vi: gốc từ
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: suffix
+    vi: hậu tố
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: order of groups
+    vi: thứ tự ưu tiên của các nhóm chức
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
@@ -921,6 +956,16 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: nucleus
     vi: hạt nhân nguyên tử
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electron density
+    vi: mật độ electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electron spin
+    vi: spin electron
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -1466,6 +1511,49 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: catalytic converter
     vi: bộ chuyển đổi xúc tác
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: saturated solution
+    vi: dung dịch bão hoà
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: solubility
+    vi: độ tan
+    home: P2
+    source: GDPT 2018
+  - en: common-ion effect
+    vi: hiệu ứng ion chung
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: saturation ratio
+    vi: tỉ số bão hoà
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: selective precipitation
+    vi: kết tủa chọn lọc
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stalactite
+    vi: nhũ đá
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stalagmite
+    vi: măng đá
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: gypsum
+    vi: thạch cao
+    home: P2
+    source: GDPT 2018
+  - en: titration curve
+    vi: đường cong chuẩn độ
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -2271,6 +2359,11 @@ entries:
     note: "no textbook was opened for this term yet"
   - en: epoxide
     vi: epoxide
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: retrosynthetic step
+    vi: bước tổng hợp ngược
     home: O1
     source: choice of this project
     note: "no textbook was opened for this term yet"

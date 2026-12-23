@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này trên giấy và bằng một chương trình. Chưa có ai làm nó, nên mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này trên giấy và bằng một chương trình. Chưa có ai làm nó, nên mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 
@@ -108,9 +108,9 @@ Bạn cần dòng điện trung bình $I$ tính bằng ampe, thời gian $t$ tí
 $$ V_\mathrm{dry} = V \times \frac{p - p_\mathrm{w}}{\qty{100}{kPa}} \times \frac{\qty{298}{K}}{T}, \qquad n = \frac{V_\mathrm{dry}}{V_\mathrm{m}}. $$ {#eq:mol-lab-dry}
 Chương 13 cho biết vì sao cả hai phép hiệu chỉnh chỉ là những tỉ số đơn giản.
 3. **Số hạt trong một mol.** Chia: $N_\mathrm{A} = N/n$.
-4. **Bảng kê sai số.** Viết ra mỗi số đọc của bạn có thể sai bao nhiêu, rồi cộng các bình phương như trong @eq:mol-budget. Với lần đo mà chúng tôi dự tính, thể tích góp 2,1 phần trăm, dòng điện 2,0, nhiệt độ 1,1, áp suất 1,0 và thời gian 0,3. Gộp lại được 3,3 phần trăm.
+4. **Bảng kê sai số.** Viết ra mỗi số đo của bạn có thể sai bao nhiêu, rồi cộng các bình phương như trong @eq:mol-budget. Với lần đo mà chúng tôi dự tính, thể tích góp 2,1 phần trăm, dòng điện 2,0, nhiệt độ 1,1, áp suất 1,0 và thời gian 0,3. Gộp lại được 3,3 phần trăm.
 
-Bạn đã đến đích khi có hai thứ: một giá trị từ 5,4 đến 6,6 lần $10^{23}$, và một bảng kê cho biết số đọc nào đang hạn chế bạn.
+Bạn đã đến đích khi có hai thứ: một giá trị từ 5,4 đến 6,6 lần $10^{23}$, và một bảng kê cho biết số đo nào đang hạn chế bạn.
 
 ## Không có đồng hồ đo? Mười gian bếp cho bạn
 
@@ -133,7 +133,7 @@ Không có bộ đồ thì bạn vẫn phân tích được. Một chương trì
 $$ V_\mathrm{dry} = \qty{4.5}{mL} \times \frac{\qty{100.0}{} - \qty{2.49}{}}{100} \times \frac{298}{294} = \qty{4.45}{mL}. $$
 Đó là $1{,}794\times10^{-4}$ mol, và thương là $6{,}26\times10^{23}$.
 
-Hãy làm hai lần khác, rồi so với @fig:mol-ten-runs. Mười kết quả của chúng tôi có trung bình $6{,}10\times10^{23}$ và độ phân tán 0,19, tức 3,1 phần trăm. Ba thanh không chạm tới giá trị thật. Chẳng có gì đáng ngại. Một thanh loại này vốn chỉ bắt trúng nó trong khoảng hai trên ba lần đo.
+Hãy làm hai lần khác, rồi so với @fig:mol-ten-runs. Mười kết quả của chúng tôi có trung bình $6{,}10\times10^{23}$ và độ tản mát 0,19, tức 3,1 phần trăm. Ba thanh không chạm tới giá trị thật. Chẳng có gì đáng ngại. Một thanh loại này vốn chỉ bắt trúng nó trong khoảng hai trên ba lần đo.
 
 ::: figure fig:mol-ten-runs {fig=p1-02-ten-runs width=1}
 Mười lần đo mô phỏng và kết quả phân tích của từng lần. Thanh nào cũng rộng 3,3 phần trăm về mỗi phía. Đường nét đứt là con số trong bảng. Lần đo của chính bạn sẽ vào hình này với số 11.
