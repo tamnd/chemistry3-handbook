@@ -25,6 +25,7 @@ FILES = {"nbstechnicalnote270-3.pdf": "https://nvlpubs.nist.gov/nistpubs/Legacy/
          "sir2012-5188.pdf": "https://pubs.usgs.gov/sir/2012/5188/sir2012-5188.pdf",
          "mcs2025-bauxite-alumina.pdf": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bauxite-alumina.pdf",
          "phreeqc.dat": "https://raw.githubusercontent.com/usgs-coupled/phreeqc3/master/database/phreeqc.dat"}
+HARTREE = 2625.49964                                    # kJ/mol
 CAL = 4.184                                             # J, the calorie of the source
 FARADAY = 96485.33212                                   # C/mol
 STEP = 8.314462618e-3 * 298.15 * math.log(10)           # kJ/mol for one power of ten in K at 25 degrees C
@@ -95,6 +96,41 @@ def floor(total):
     """The pH where a total is least, to a thousandth, and the total there."""
     ph = min((x / 1000 for x in range(3000, 11000)), key=total)
     return ph, total(ph)
+
+
+def places(name):
+    """The atoms of a computed molecule: [(symbol, (x, y, z) in pm)]."""
+    return [(r["atom"], (float(r["x_pm"]), float(r["y_pm"]), float(r["z_pm"]))) for r in read("computed-places.csv") if r["molecule"] == name]
+
+
+def link(name, x, y):
+    """The shortest distance of an atom x to an atom y in a computed molecule, pm."""
+    atoms = places(name)
+    return min(math.dist(p, q) for i, (a, p) in enumerate(atoms) for j, (b, q) in enumerate(atoms) if i != j and (a, b) == (x, y))
+
+
+def energy(name):
+    """The computed energy of a molecule with the larger basis, kJ/mol."""
+    return next(float(r["E_large_hartree"]) for r in read("computed-energies.csv") if r["molecule"] == name) * HARTREE
+
+
+def scan():
+    """Boron trifluoride and ammonia: [(B to N, B to F, angle of F to the axis, N to H, angle of H to the axis, energy)], pm, degrees, kJ/mol.
+    The energy is counted from the two molecules far apart."""
+    zero = energy("BF3") + energy("NH3")
+    return [(*(float(r[k]) for k in ("BN_pm", "BF_pm", "F_to_axis_deg", "NH_pm", "H_to_axis_deg")), float(r["E_large_hartree"]) * HARTREE - zero)
+            for r in read("computed-scan.csv")]
+
+
+def together(row):
+    """The atoms of one line of scan(): [(symbol, (x, y, z) in pm)], boron at zero and nitrogen above it on z."""
+    bn, bf, f, nh, h, _ = row
+    f, h = math.radians(f), math.radians(h)
+    out = [("B", (0, 0, 0)), ("N", (0, 0, bn))]
+    for r, tilt, z, turn, s in ((bf, f, 0, 0, "F"), (nh, h, bn, 60, "H")):
+        up = -1 if s == "F" else 1
+        out += [(s, (r * math.sin(tilt) * math.cos(t), r * math.sin(tilt) * math.sin(t), z + up * r * math.cos(tilt))) for t in map(math.radians, (turn, turn + 120, turn + 240))]
+    return out
 
 
 def numbers():

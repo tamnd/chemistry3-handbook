@@ -121,7 +121,7 @@ $\ce{BCl3 + Cl- -> BCl4-}$ has the charge −1, because a neutral molecule took 
 
 (b) A year has 8760 hours. $128\,000/8760 = \qty{14.6}{W}$. So one and a half lamps of 10 W burn day and night.
 
-(c) $365 \times 0.014 = \qty{5.1}{kg}$, and $5.1 \times 14.4 = \qty{74}{kWh}$. It is more than half of the mean share for one person, and we have not counted a car, a train or a window. If the can comes back, most of this is saved.
+(c) $365 \times 0.014 = \qty{5.1}{kg}$, and $5.1 \times 14.4 = 74$. That is 74 kWh for a year. It is more than half of the mean share for one person, and we have not counted a car, a train or a window. If the can comes back, most of this is saved.
 :::
 
 ::: answer exr:bor-three-fuels
@@ -186,7 +186,7 @@ $$ E^\circ = -\frac{668\,700}{3 \times 96\,485} = \qty{-2.31}{V}. $$
 
 (b) The mines give $450 \times (1 + 1.03 + 1.03^2 + \dots)$. After $n$ years that is $450 \times (1.03^n - 1)/0.03$. Set it equal to 29,000: $1.03^n = 2.93$, so $n = \ln 2.93/\ln 1.03 = 36$ years.
 
-(c) The 700 years are ore divided by a very slow pace. If Vietnam mined as Guinea does, its ore would last 24 years. And bauxite is not aluminium: about four tonnes of ore make one tonne of metal. Besides, "reserves" is a number of the day. It rises when somebody finds ore or when the price goes up.
+(c) The 700 years are ore divided by a slow pace. If Vietnam mined as Guinea does, its ore would last 24 years. And bauxite is not aluminium: about four tonnes of ore make one tonne of metal. Besides, "reserves" is the number of one day. It rises when somebody finds ore or when the price goes up.
 
 (d) Buy ore elsewhere, look for more at home, melt old metal. A short time in this table is no date on which something ends.
 :::
@@ -200,7 +200,7 @@ $$ E^\circ = -\frac{668\,700}{3 \times 96\,485} = \qty{-2.31}{V}. $$
 
 (b) Each aluminium atom needs three sodium atoms: $2.835/26.98 \times 3 \times 22.99 = \qty{7.2}{kg}$.
 
-(c) $2.835 \times 14.4 = \qty{41}{kWh}$.
+(c) $2.835 \times 14.4 = 41$, so about 41 kWh.
 
 (d) $110/8.1 = 13.5$. But a dollar of 1884 bought far more than a dollar of 2024. Measured in bread or in hours of work, the metal has become cheaper by much more than 14 times. To say how much, you need a series of prices or wages, and we give none here.
 :::
@@ -298,5 +298,5 @@ For page B, look first at the triangle of the two borons and one bridge hydrogen
 $$ \sqrt{119.6^2 + 133.9^2 - 2 \times 119.6 \times 133.9 \times \cos 70.6^\circ} = \qty{147}{pm}. $$
 In the real molecule the bridges stand upright on the plane of the ends. Then the angle has the cosine $-\cos 60.9^\circ \times \cos 48.5^\circ = -0.322$, it is 108.8°, and the distance is 206 pm. The pairs have room.
 
-*Page C.* The places are right. The mistake is the bond H–H. The distance between the two is $2 \times 133.9 \times \sin 48.5^\circ = \qty{201}{pm}$, nearly three times that of $\ce{H2}$. And the count again: four pairs at the ends leave two. If one of them were the bond H–H, one would be left to hold two bridges. Each bridge needs its own.
+*Page C.* The places are right. The mistake is the bond from hydrogen to hydrogen. The distance between the two is $2 \times 133.9 \times \sin 48.5^\circ = \qty{201}{pm}$, nearly three times that of $\ce{H2}$. And the count again: four pairs at the ends leave two. If one of them held the two hydrogens to each other, one would be left to hold two bridges. Each bridge needs its own.
 :::

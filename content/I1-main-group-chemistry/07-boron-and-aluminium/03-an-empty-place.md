@@ -12,7 +12,7 @@ Boron trifluoride and ammonia, before and after. Left, the flat molecule with it
 
 You met this pair of molecules in P1 (@sec:lew-too-few). Nitrogen has a lone pair, boron has a free chair. The pair sits down, and the two gases become one white solid. Such a bond is no worse than another. It only tells you who paid.
 
-Watch what it costs the taker. By itself, $\ce{BF3}$ is flat. With a fourth neighbour it must fold its three fluorines back like an umbrella in the wind, and its bonds grow longer, from @@BF0 to @@BF1 pm in our computation (@fig:bor-empty-place). In the moving figure you bring the two molecules together yourself, and you see the umbrella turn.
+Watch what it costs the taker. By itself, $\ce{BF3}$ is flat. With a fourth neighbour it must fold its three fluorines back like an umbrella in the wind, and its bonds grow longer, from 132 to @@BF1 pm in our computation (@fig:bor-empty-place). In the moving figure you bring the two molecules together yourself, and you see the umbrella turn.
 
 Ammonia is one giver among many. A fluoride ion has four lone pairs, and with $\ce{BF3}$ it makes $\ce{BF4-}$, a tetrahedron with a charge. A chloride ion does the same for $\ce{AlCl3}$ and makes $\ce{AlCl4-}$. You can go through a list of molecules and ask each one: are you a taker, a giver, or neither? In an acid of the usual kind a proton moves. Here nothing moves but a pair, and chemists call the taker a [Lewis acid]{.idx} all the same.
 
@@ -36,15 +36,15 @@ Now boron trifluoride. It has an empty place, and its fluorines have lone pairs 
 
 *Fluorine cannot make a bridge.* It can. In the hot vapour of aluminium fluoride there are molecules $\ce{Al2F6}$, and to form one from two $\ce{AlF3}$ gives even more heat than with chlorine, 218 kJ/mol [@wagman1968]. So fluorine is not to blame. It is something about boron.
 
-*Boron is too small.* In a bridge boron needs four neighbours. A boron atom is much smaller than one of aluminium, and four fluorines round it stand shoulder to shoulder. In $\ce{BF4-}$ the distance from one fluorine to the next is only @@FF pm in our computation. Four do fit, or that ion would not exist. But two boron atoms that share two of them have to stand close as well.
+*Boron is too small.* In a bridge boron needs four neighbours. A boron atom is much smaller than one of aluminium, and four fluorines round it stand shoulder to shoulder. In $\ce{BF4-}$ the distance from one fluorine to the next is only 231 pm in our computation. Four do fit, or that ion would not exist. But two boron atoms that share two of them have to stand close as well.
 
-*Boron has already helped itself.* The bond B–F in $\ce{BF3}$ is 131 pm long [@nistgeometry2022]. A plain pair between these two atoms would be longer. In $\ce{BF4-}$, where boron has no place free, we computed @@BF4 pm. In the flat molecule the lone pairs of the three fluorines lean over into the empty place (@fig:bor-why-single). None of them gives its pair away, and each gives a little. The chair is not quite free. It is one of the strongest bonds between two atoms with one line: 646 kJ/mol for each link, from the tables [@wagman1968]. A bridge would cost a good part of this help, and it would not pay it back.
+*Boron has already helped itself.* The bond of boron with fluorine in $\ce{BF3}$ is 131 pm long [@nistgeometry2022]. A plain pair between these two atoms would be longer. In $\ce{BF4-}$, where boron has no place free, we computed 141 pm. In the flat molecule the lone pairs of the three fluorines lean over into the empty place (@fig:bor-why-single). None of them gives its pair away, and each gives a little. The chair is not free any more, it is half taken. It is one of the strongest bonds between two atoms with one line: 646 kJ/mol for each link, from the tables [@wagman1968]. A bridge would cost a good part of this help, and it would not pay it back.
 
 ::: figure fig:bor-why-single {fig=i1-07-why-bf3-stays-single width=1}
-Left, how much longer a link gets when the middle atom takes a fourth neighbour, in percent. Right, what the joining of two flat molecules gives or costs. All values were computed for this book with one method, and the points are from the tables of 1968.
+Left, how much longer a link to boron gets when a fourth neighbour comes, in percent, computed for this book. Right, the heat when two flat molecules join, from the tables of 1968 [@wagman1968]. For boron trifluoride there is no bar: its gas has no pairs.
 :::
 
-We computed the pair $\ce{B2F6}$ to be sure. @@TEXT_B2F6
+How large is this help? @fig:bor-why-single compares two links to boron. Hydrogen has no lone pair and cannot help. When $\ce{BH3}$ takes a fourth hydrogen, its links grow by 4 percent, for the place gets crowded. When $\ce{BF3}$ takes a fourth fluorine they grow by 7 percent, nearly twice as much. We read the other half as the help that was lost.
 
 Chlorine is larger, and its lone pairs fit less well over a small boron atom. So $\ce{BCl3}$ is the *stronger* taker of the two, although fluorine pulls harder at electrons. Many books give this reason. It is still argued about, and other explanations have been offered [@wikipediaborontrifluoride2026]. What nobody argues about is the order.
 
@@ -62,7 +62,7 @@ How do we know? One can ask the solution with light. In strongly basic water the
 Weak as an acid does not mean harmless. In the European Union boric acid carries the warning that it may damage fertility and the unborn child [@wikipediaboricacid2026]. Borax belongs to the same family. So this book has no home experiment with borax, and no slime.
 
 ::: figure fig:bor-glass {fig=i1-07-boron-in-glass width=0.95}
-A piece of the network in a glass with boron, drawn flat and as an idea. Boron with three oxygens sits in the net of silicon with four. A sodium ion can give one boron its fourth oxygen.
+A piece of the network in a glass with boron, drawn flat and as an idea. Boron with three oxygens (dashed rings) sits in the net of silicon with four. Beside a sodium ion a boron can hold a fourth oxygen (solid ring).
 :::
 
 Where does the boron of the world go? More than three quarters of it goes into ceramics, detergents, fertilizers and glass [@usgsboron2025]. The glass is the one you know from the laboratory and from oven dishes. With 12 to 13 percent of $\ce{B2O3}$ it expands only a third as much as window glass when it gets hot, and so it seldom cracks [@wikipediaborosilicate2026]. @fig:bor-glass shows how boron sits in the net: with three oxygens, or with four. It is the same choice as in the ion of borax in @fig:bor-borax.

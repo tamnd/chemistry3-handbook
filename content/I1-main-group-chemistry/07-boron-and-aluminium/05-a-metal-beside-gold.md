@@ -29,7 +29,7 @@ The first is the electrolysis in melted cryolite. P2 showed how the cell works (
 1886, on two sides of an ocean. Left, a wooden shed behind a house in Oberlin, Ohio. Right, a works in France. Drawn from the bare facts, and not from pictures.
 :::
 
-Hall worked in the woodshed of his parents' house. On 10 February his older sister Julia had just come back from a journey, and he repeated for her and the family what had worked the day before. She had finished the same college, and one of her classes was chemistry. Later she wrote down the story of the invention, and before the patent office she was a witness for the date. How much of the work was hers? The historian Martha Trescott sees her close to the scientific work. The chemist Norman Craig went through the family papers and saw a family that followed the work together, and not a team of two [@wikipediajuliahall2026]. We cannot settle it for you. What is sure is that the American patent hung on a date, and that she was one of five witnesses for it.
+Hall worked in the woodshed of his parents' house. On 10 February his older sister Julia had just come home from a trip, and he repeated for her and the family what had worked the day before. She had finished the same college, and one of her classes was chemistry. Later she wrote down the story of the invention, and before the patent office she was a witness for the date. How much of the work was hers? The historian Martha Trescott sees her close to the scientific work. The chemist Norman Craig went through the family papers and saw a family that followed the work together, and not a team of two [@wikipediajuliahall2026]. We cannot settle it for you. What is sure is that the American patent hung on a date, and that she was one of five witnesses for it.
 
 It was not only the salt, either. A cell needs a strong current for days. Dynamos that could give it were new. Ten years earlier the same idea would have been a curiosity.
 
@@ -58,6 +58,7 @@ What does one kilogram of aluminium hold, and what does it cost?
 
 *What it holds.* The oxide lies 1675.7 kJ/mol below the elements [@wagman1968], and that is for two moles of the metal, 53.96 g. So each gram gives $1675.7/53.96 = \qty{31.05}{kJ}$ when it becomes oxide. A kilogram gives 31.05 MJ, or 8.6 kWh. Good coal holds about the same, 32.8 kJ for each gram of carbon.
 
+<!-- chb:allow N007 the values are from Technical Note 270-3, in data/I1/group-13, and the volume names no table -->
 *What the cell must bring.* The carbon of the anode helps. For $\ce{2Al2O3 + 3C -> 4Al + 3CO2}$ the table gives $\Delta G^\circ = \qty{1981.7}{kJ}$ at 25 °C. Four moles of aluminium are 107.9 g. So one kilogram needs at least $1981.7/107.9 = \qty{18.4}{MJ}$, or 5.1 kWh. Without the help of carbon it would be 8.1.
 
 *What the cell takes.* About 14.4 kWh in a common plant [@doe2007], nearly three times the least. The rest is heat.
@@ -76,6 +77,7 @@ Energy for one kilogram of aluminium, in kilowatt hours. The least from the oxid
 One question is still open. If the metal becomes oxide so readily, why does a window frame last for fifty years?
 
 ::: example ex:bor-potential (How far above hydrogen?)
+<!-- chb:allow N007 the values are from Technical Note 270-3, in data/I1/group-13, and the volume names no table -->
 For $\ce{Al^3+ + 3e- -> Al}$ the table gives $\Delta G^\circ = \qty{+485.3}{kJ/mol}$. Divide by $zF$ with $z = 3$:
 $$ E^\circ = -\frac{485\,300}{3 \times 96\,485} = \qty{-1.68}{V}. $$
 Zinc has −0.76 V. So aluminium should give its electrons away far more readily than zinc and make hydrogen from water (@fig:ele-potential-ladder).
@@ -99,7 +101,7 @@ A crystal of sapphire. The mineral is aluminium oxide, like the skin on a can. P
 <!-- chb:allow W006 the wrong idea in the words of the people who hold it -->
 *"Gold does not rust, aluminium does not rust, so aluminium must be a bit like gold."* The two do look alike from outside: years pass, and nothing happens. (We found no study that asked learners.)
 
-The reasons are opposite. Gold hardly reacts at all. Aluminium has reacted already, on its whole surface, and stands behind the result. The −1.68 V of @ex:bor-potential belong to the bare metal, and you never see the bare metal. Sour and salty food can show it to you: it takes the skin away and can eat holes into a foil of aluminium. No soup has done that to a gold ring.
+The reasons are opposite. Gold hardly reacts at all. Aluminium has reacted already, on its whole surface, and stands behind the result (@sec:bor-skin). The −1.68 V of @ex:bor-potential belong to the bare metal, and you never see the bare metal. Sour and salty food can show it to you: it takes the skin away and can eat holes into a foil of aluminium. No soup has done that to a gold ring.
 :::
 
 ::: figure fig:bor-check-carbon {fig=i1-07-check-why-not-carbon-only width=0.85}

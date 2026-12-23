@@ -109,7 +109,7 @@ With two ions the dissolved aluminium is $S = K_1h^3 + K_2/h$, where $h$ is $[\c
 
 *Page B.* "Two hydrogens are in the middle, each with one pair for three atoms. All eight atoms lie in one plane, because boron is flat, as in $\ce{BF3}$."
 
-*Page C.* "Two hydrogens are in the middle, in front of the plane and behind it. They hold each other with a bond H–H, and that keeps the molecule together."
+*Page C.* "Two hydrogens are in the middle, in front of the plane and behind it. They hold each other with a bond of their own, and that keeps the molecule together."
 
 For page B, use the lengths 119.6 and 133.9 pm, the distance of 177.5 pm between the borons, and an angle of 121.8° between the two end hydrogens at one boron. How far would an end hydrogen be from its neighbour in the bridge, if all lay in one plane, and how far is it in the real molecule? For page C, compute the distance between the two bridge hydrogens. In $\ce{H2}$ it is 74 pm.
 :::

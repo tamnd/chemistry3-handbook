@@ -5,7 +5,7 @@ title: Summary
 Three electrons for four places: that is the whole chapter. @fig:bor-summary-group shows what comes of it from boron down to thallium.
 
 ::: figure fig:bor-summary-group {fig=i1-07-summary-group-13 width=1}
-Group 13 from top to bottom. For each element: how its hydride or chloride helps itself, what its oxide is, and where you meet it. The larger circle is the more stable oxidation number.
+Group 13 from top to bottom. For each element: how its hydride or chloride helps itself, what its oxide is, and where you meet it. The larger circle is the more stable oxidation number. Oxides from [@wikipediaborongroup2026], pairs of gallium from [@wikipediagalliumchloride2026], uses from [@usgsgallium2025; @usgsindium2025; @usgsthallium2025].
 :::
 
 1. *Count before you draw.* Eight atoms in one piece need at least seven links, and seven pairs are fourteen electrons. Diborane has twelve (@ex:bor-count). So no drawing with a pair on each line can be right.

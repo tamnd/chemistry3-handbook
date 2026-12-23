@@ -75,7 +75,7 @@ $$ \ce{2BH3(g) -> B2H6(g)}, \qquad \Delta H = 35.6 - 2 \times 100.4 = \qty{-165}
 
 So two molecules of $\ce{BH3}$ do join, and there are two new places where they hold each other, not one. That is your prediction settled: about 200, and the bond is in the middle twice. For the heat of $\ce{BH3}$ the old table prints no decimal, so do not trust the last digits.
 
-Split the bill as we did with other molecules (@sec:bon-mean-energies). One plain bond B–H has 372 kJ/mol, taken from $\ce{BH3}$. Four of them sit at the ends of diborane. Take them off the whole bill, and 455 is left for each bridge, or 227 for each of its two links.
+Split the bill as we did with other molecules (@sec:bon-mean-energies). One plain bond of boron with hydrogen has 372 kJ/mol, taken from $\ce{BH3}$. Four of them sit at the ends of diborane. Take them off the whole bill, and 455 is left for each bridge, or 227 for each of its two links.
 
 | | one pair in all | for each link |
 | --- | --: | --: |
@@ -96,7 +96,7 @@ Who saw it first? The idea of a bridge had been in the air for years, and nobody
 <!-- chb:allow W006 the wrong idea in the words of the people who hold it -->
 *"A line between two atoms is two electrons. If there are not enough electrons, there is no molecule."* It comes from good teaching. Lines and pairs fit nearly every molecule that you meet in the first years. A study of bonds in salts found that learners from school to doctoral level have wrong ideas of some kind and like simple models best [@coll2003]. And in interviews with 56 students of chemistry some wrong ideas on bonds outlived all their courses [@nicoll2001]. (We read the abstracts of both. Neither asked about diborane.)
 
-@fig:bor-misconception-line shows both readings. In diborane the two lines that meet at a bridge hydrogen are *not* four electrons. Together they are two. Test it with the count of @ex:bor-count: with pairs on all eight links you would need sixteen electrons, and there are twelve. A line says "these two are neighbours and hold each other". How many electrons do it is a second question, and only a count answers it.
+@fig:bor-misconception-line shows both readings. In diborane the two lines that meet at a bridge hydrogen are *not* four electrons. Together they are two (@sec:bor-one-cloud). Test it with the count of @ex:bor-count: with pairs on all eight links you would need sixteen electrons, and there are twelve. A line says "these two are neighbours and hold each other". How many electrons do it is a second question, and only a count answers it.
 :::
 
 ::: figure fig:bor-misconception-line {fig=i1-07-misconception-line-is-pair width=1}
@@ -110,7 +110,7 @@ For the check: diborane with four of its hydrogens numbered.
 ::: check chk:a-bond-over-three-atoms
 1. Which of the numbered hydrogens in @fig:bor-check-bridge is held by a plain bond, and which by a bridge? Which *links* are weaker?
 2. You take one electron out of the low level of a bridge. Does the bridge get stronger or weaker? And what happens if you add one to the middle level?
-3. In a molecule the link X–H is 12 percent longer than in all its relatives. What would you suspect, and what would you count?
+3. In a molecule the link from an atom X to hydrogen is 12 percent longer than in all its relatives. What would you suspect, and what would you count?
 4. "Two bridges, four electrons." Why is there no third bridge in diborane?
 :::
 

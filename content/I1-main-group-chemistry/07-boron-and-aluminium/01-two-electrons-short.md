@@ -13,7 +13,7 @@ Where boron comes from, in three views. Borax is a white salt from dry lakes. It
 Most of the boron in the world comes out of the ground as borates, salts in which boron holds oxygen. Borax is the best known (@fig:bor-borax). There every atom of boron has bonds enough. The trouble begins when boron has nobody but hydrogen. Oxygen brings lone pairs with it. Hydrogen brings one electron and nothing more.
 
 ::: example ex:bor-count (Twelve electrons, eight atoms)
-*Ethane, $\ce{C2H6}$.* The outer electrons are $2 \times 4 + 6 \times 1 = 14$. That makes 7 pairs. There are six links C–H and one C–C, so each link gets a pair and nothing is left over.
+*Ethane, $\ce{C2H6}$.* The outer electrons are $2 \times 4 + 6 \times 1 = 14$. That makes 7 pairs. There are six links of carbon with hydrogen and one of carbon with carbon, so each link gets a pair and nothing is left over.
 
 *Diborane, $\ce{B2H6}$.* The outer electrons are $2 \times 3 + 6 \times 1 = 12$. That makes 6 pairs. If we build it like ethane, one link stays empty.
 

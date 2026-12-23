@@ -27,11 +27,14 @@ Water does the same with protons: it can give one and take one (@sec:pro-one-pai
 So aluminium hydroxide dissolves on the left of the pH scale and on the right. Somewhere between them it must dissolve least. Where is this place, and how little is it?
 
 ::: example ex:bor-hydroxide (Two lines make a valley)
+<!-- chb:allow N007 the values are from Technical Note 270-3, in data/I1/group-13, and the volume names no table -->
 *The energies.* The tables give for gibbsite, the common crystal of $\ce{Al(OH)3}$, $\Delta_\mathrm{f}G^\circ = \qty{-1143.7}{kJ/mol}$. They give −485.3 for $\ce{Al^3+}$, −1297.9 for $\ce{Al(OH)4-}$ and −237.2 for liquid water [@wagman1968].
 
+<!-- chb:allow N007 the values are from Technical Note 270-3, in data/I1/group-13, and the volume names no table -->
 *In acid.* $\Delta G^\circ = -485.3 - 3 \times 237.2 + 1143.7 = \qty{-53.2}{kJ/mol}$. At 25 °C one power of ten in $K$ costs 5.708 kJ/mol. So $\log K = 53.2/5.708 = 9.32$, and
 $$ [\ce{Al^3+}] = 10^{9.32}\,[\ce{H+}]^3. $$
 
+<!-- chb:allow N007 the values are from Technical Note 270-3, in data/I1/group-13, and the volume names no table -->
 *In base.* We write the second reaction with water, $\ce{Al(OH)3 + H2O <=> Al(OH)4^- + H+}$, so that both lines have the same $[\ce{H+}]$. Here $\Delta G^\circ = -1297.9 + 1143.7 + 237.2 = \qty{+83.0}{kJ/mol}$, $\log K = -14.54$, and
 $$ [\ce{Al(OH)4-}] = 10^{-14.54}/[\ce{H+}]. $$
 
@@ -69,13 +72,13 @@ Oxides with two faces in the table of the elements. Dark: named in nearly every 
 
 Look where they lie in @fig:bor-map: on both sides of the stairs between metals and non-metals. It is the same middle in which aluminium stands. Move left or down, and the oxide becomes a plain base. Move right or up, and it becomes an acid, as $\ce{B2O3}$ is one. Zinc stands apart. So the stairs are a trend and no law.
 
-The metal's charge has a say too. An ion that is small and has many charges pulls hard at the electrons of an OH group. The O–H bond gets weak, or a further $\ce{OH-}$ is welcome. A large ion with one charge pulls weakly, and the OH group leaves as it is.
+The metal's charge has a say too. An ion that is small and has many charges pulls hard at the electrons of an OH group. The bond from oxygen to hydrogen gets weak, or a further $\ce{OH-}$ is welcome. A large ion with one charge pulls weakly, and the OH group leaves as it is.
 
 ::: misconception mis:bor-metal-oxide-is-base (A metal oxide is a base)
 <!-- chb:allow W006 the wrong idea in the words of the people who hold it -->
 *"Metal oxides are bases, non-metal oxides are acids."* It is a good first rule, and you learned it as one. People get into trouble when they use it as a definition: aluminium oxide dissolves in a base, so it must be a non-metal oxide, or it cannot be true. (We know no study that has counted how many think so.)
 
-@fig:bor-misconception-oxide sets the rule beside five oxides. The rule predicts, the solubility decides. By @ex:bor-hydroxide the aluminium in water of pH 12 is a hundred thousand times that at pH 7. No oxide that is "only a base" does this.
+@fig:bor-misconception-oxide sets the rule beside five oxides. The rule predicts, the solubility decides (@sec:bor-valley). By @ex:bor-hydroxide the aluminium in water of pH 12 is a hundred thousand times that at pH 7. No oxide that is "only a base" does this.
 :::
 
 ::: figure fig:bor-misconception-oxide {fig=i1-07-misconception-oxide-is-base width=1}

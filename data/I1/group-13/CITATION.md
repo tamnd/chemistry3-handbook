@@ -19,12 +19,20 @@ The numbers behind Chapter 7 of volume I1, "Boron and Aluminium": what a bridge 
 | `extract/valley.csv` | Two solids and four steps of Al³⁺ with water, each with its reaction and log K at 25 °C |
 | `extract/prices.csv` | The price of aluminium in the United States, in dollars of each year for one pound. The source has no value from 1851 to 1871 and from 1873 to 1886 |
 | `extract/bauxite.csv` | Bauxite from mines in 2024 and reserves, in thousands of tonnes |
+| `extract/computed-places.csv` | The places of the atoms in five molecules, in pm, computed for this book |
+| `extract/computed-energies.csv` | Their energies in hartree (1 hartree = 2625.5 kJ/mol) with two basis sets |
+| `extract/computed-scan.csv` | BF3 and NH3 at five distances from boron to nitrogen: lengths, angles and energies |
+
+## The computed molecules
+
+`compute.py` made the three computed tables with the free program PySCF 2.15.1: B3LYP with density fitting, places with the basis def2-SVPD, energies there with def2-TZVPD. The atoms stand still in these numbers, so the energies are no heats of reaction. The program keeps the symmetry of each molecule and does not test if another shape would be lower. The distance of 167.3 pm in the scan is the measured one, from the NIST Computational Chemistry Comparison and Benchmark Database (`nistgeometry2022`).
 
 ## Uncertainty
 
 - The table of 1968 prints 24. for the heat of BH3 and -628. for Al2F6, without a decimal. So the heats of joining are good to a few kJ/mol at best.
 - The two sources differ by 7 kJ/mol for Al³⁺. That is a factor of 16 in the dissolved aluminium in acid. The data lab of the chapter is about this.
 - The numbers of the mines are estimates of the Survey, and the total of the world is rounded.
+- The computed length in BF3 is 1 pm more than the measured one. The energies of the scan may be wrong by some 20 kJ/mol: that is our guess, and we did not test it.
 
 ## Who has read the numbers
 
