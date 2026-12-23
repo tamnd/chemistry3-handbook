@@ -26,13 +26,13 @@ Remember this water. Anything that goes down a drain stays in the bend for a whi
 
 ## First the hand {#sec:scl-hand}
 
-A plumber uses four things before any bottle (@fig:scl-hand). A sieve keeps the hair out of the pipe, and it is the only one of the four that works before the drain is slow. A hook or a strip with teeth pulls the hair back out, and with the net comes the rest. A plunger moves the water in the pipe up and down until the plug breaks. And the bend comes off, with a bucket below it, because it was made to come off.
+A plumber uses four things before any bottle (@fig:scl-hand). A sieve keeps the hair out of the pipe, and it is the only one of the four that works before the drain is slow. A hook or a strip with teeth pulls the hair back out, and with the net comes the rest. A plunger moves the water in the pipe up and down until the plug breaks. And the bend comes off, with a bucket below it, because it was made to come off. What is in the bucket was in the drain, so this is a job for gloves, and the hands are washed afterwards.
 
 ::: figure fig:scl-hand {fig=e1-09-first-the-hand width=1}
 Four helpers without a warning on them. In the fourth picture a bucket stands under the bend before anybody opens it.
 :::
 
-All four have one condition: there is no drain cleaner in the pipe. A plunger throws up what stands there, and an open bend lets it run over the hands. If somebody has poured a cleaner in, and it did not help, this drain is now a job for a plumber who is told what is in it.
+All four have one condition: there is no drain cleaner in the pipe. A plunger throws up what stands there, and an open bend lets it run over the hands. So ask everybody in the house first. If somebody has poured a cleaner in, or if nobody can say for sure, this drain is a job for a plumber who is told so.
 
 ::: pitfall pit:scl-soda-drain (Baking soda and vinegar open a drain)
 It foams, and it looks like work. The foam is carbon dioxide, the gas of @sec:scl-acid. A drain is open at the top, so the gas goes out where it finds no plug, and it does not push. What is left in the pipe is salty water, and a poison centre writes that the mixture is not likely to be strong enough for fat [@poisoncontroldrain2026]. The acid has used up the base. Two cleaners together were not two cleaners. They were none.
@@ -100,7 +100,7 @@ It springs back. When the pipe is shut, a liquid that is poured in has nowhere t
 
 It is still there. If it did not open the drain, it stands in the bend. Whatever comes next meets it. A second product may be the other kind, an acid on a base. The two give off heat when they meet, and a full pipe has only one way out. A health department in New Jersey says it in three words about drain cleaners of different brands: "Never mix them" [@njbleach2026]. This is why a second bottle never follows the first.
 
-Our advice is dull: a sieve in the drain, and the hook when it gets slow. For the rest there is the plumber, who costs less than an eye. If an adult in your house uses such a product after all, the label is the only instruction. It says what to wear, how much, how long, and with how much water it is washed away. Children and animals are out of the room, a window is open, and the number of the poison centre is at hand. If it gets on the skin or in the eye, running water comes first, at once and for at least 15 minutes, and then the call.
+Our advice is dull: a sieve in the drain, and the hook when it gets slow. For the rest there is the plumber, who costs less than an eye. If an adult in your house uses such a product after all, the label is the only instruction. It says what to wear, how much, how long, and with how much water it is washed away. Children and animals are out of the room, a window is open, and the number of the poison centre is at hand. If it gets on the skin or in the eye, running water comes first, at once and for at least 15 minutes, and somebody calls while you rinse. If it is swallowed, call at once. @sec:scl-if has all first steps.
 
 ::: check chk:a-slow-drain
 1. Name the three things in a plug, and say for each where it came from.

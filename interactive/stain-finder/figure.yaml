@@ -24,8 +24,8 @@ say:
     en: "An acid takes the stone, and glass and steel can stand a thin one. It is alone, and it never meets bleach."
     vi: "Acid lấy được đá vôi, còn kính và thép chịu được acid loãng. Chỉ dùng một mình nó, không bao giờ để gặp thuốc tẩy."
   holder:
-    en: "A chelator holds the iron, and the water takes it away. Read the back first: is hydrofluoric acid in it? Then leave the pack."
-    vi: "Chất tạo chelat giữ lấy sắt và nước cuốn đi. Hãy đọc mặt sau trước: có acid hydrofluoric không? Nếu có thì đừng mua."
+    en: "A chelator holds the iron, and the water takes it away. Read the back first: is hydrofluoric acid in it? Then leave the pack. It never meets bleach."
+    vi: "Chất tạo chelat giữ lấy sắt và nước cuốn đi. Hãy đọc mặt sau trước: có acid hydrofluoric không? Nếu có thì đừng mua. Không bao giờ để nó gặp thuốc tẩy."
   marble:
     en: "No. Marble is made of the same substance as limescale, so what takes the crust takes the floor too. Water, dish soap and a cloth."
     vi: "Không. Đá hoa cùng chất với cặn vôi, nên thứ lấy được cặn cũng ăn mòn mặt đá. Chỉ dùng nước, nước rửa bát và khăn."
@@ -42,8 +42,8 @@ say:
     en: "No. A bleach cannot tell the colour of the stain from the colour of the cloth. It takes both."
     vi: "Không. Thuốc tẩy không phân biệt được màu của vết bẩn với màu của vải. Nó lấy cả hai."
   germs:
-    en: "Clean first. Then a disinfectant can reach the germs, for the time that its label gives."
-    vi: "Lau sạch trước. Sau đó chất khử khuẩn mới tới được vi khuẩn, trong khoảng thời gian ghi trên nhãn."
+    en: "Clean first, and rinse the cleaner away. Then a disinfectant can reach the germs, for the time that its label gives."
+    vi: "Lau sạch trước, rồi rửa hết chất tẩy rửa bằng nước. Sau đó chất khử khuẩn mới tới được vi khuẩn, trong khoảng thời gian ghi trên nhãn."
   stone:
     en: "Only if the label names natural stone. Until you have read that, use water, dish soap and a cloth."
     vi: "Chỉ khi nhãn ghi rõ là dùng được cho đá tự nhiên. Trước khi đọc thấy điều đó, hãy dùng nước, nước rửa bát và khăn."

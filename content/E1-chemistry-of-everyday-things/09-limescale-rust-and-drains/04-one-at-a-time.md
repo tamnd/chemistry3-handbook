@@ -37,7 +37,7 @@ The second question is the one that people forget. An acid that fits the crust a
 
 *The spot on the towel* is a dye. A bleach fits only if the towel is white and its label allows it.
 
-*The button of the toilet* looks clean. Many hands touch it, so germs are the question. It is cleaned first, and a disinfectant comes after that if one is needed.
+*The button of the toilet* looks clean. Many hands touch it, so germs are the question. It is cleaned first and wiped with clear water, and a disinfectant comes after that if one is needed.
 
 *The order.* None of the four products may meet another one. So it is not one round with four bottles. It is one product, much water, and the next one on another day. Most weeks the dish soap is enough for all.
 :::
@@ -54,7 +54,7 @@ Four stains with four names. None of them asks for a "strong" cleaner.
 Three words with three meanings, after the Environmental Protection Agency of the United States [@epaclean2026].
 :::
 
-To clean is to take the dirt away, and many germs leave with it. To disinfect is to kill what has stayed. A disinfectant works on what it touches. Under a layer of fat it touches the fat. So cleaning comes first, and a disinfectant on a dirty table is mostly wasted.
+To clean is to take the dirt away, and many germs leave with it. To disinfect is to kill what has stayed. A disinfectant works on what it touches. Under a layer of fat it touches the fat. So cleaning comes first, and a disinfectant on a dirty table is mostly wasted. Then the cleaner is rinsed away with water, and only then comes the disinfectant. A disinfectant is often a bleach, and bleach does not meet dish soap either.
 
 It also needs time. The label gives a *contact time*, which is how long the surface must stay wet [@epaclean2026]. Who wipes it dry after five seconds has wetted the germs and gone away.
 
@@ -132,7 +132,7 @@ Three things can go wrong with a cleaner, and each has one first step (@fig:scl-
 Three accidents and what comes first. The call goes to the poison centre or to the emergency number of your country.
 :::
 
-**Bad air.** Go out at once and take the others with you. Leave the bottles where they are. Nobody goes back to close a cap or to pour something away. Call from outside.
+**Bad air.** Go out at once and take the others with you. Leave the bottles where they are. Call from outside. Nobody goes back in, not to close a cap and not to pour something away. If somebody is still inside, say so first when you call.
 
 **In the eye or on the skin.** Rinse at once with running water, for at least 15 minutes, and take off what is wet. A poison centre says 15 to 20 minutes for the eye [@poisoncontrol2026]. It feels long. Somebody else can call while you rinse.
 
