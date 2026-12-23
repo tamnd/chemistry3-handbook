@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.89pt" height="212.47pt" viewBox="0 0 336.89 212.47">
 <!-- figure q1-08-ions-of-two from figs/Q1/q1-08-ions-of-two.py, function row; fig:hli-ions-of-two -->
-<metadata id="m3-figure">{"name": "q1-08-ions-of-two", "source": "figs/Q1/q1-08-ions-of-two.py", "function": "row", "labels": ["fig:hli-ions-of-two"], "sha256": "e6d3837084c9c00f06df8a7c4a5e3dc2be2ecfc1f9573c10d34db8d98780664d", "kind": "graph", "sidecar": "bfbed6b0e7b01a81b5f4bd1f7772713088e6b178432615cb68df2d5a2b2788e8", "alt": "The price of the first electron in electronvolts against the charge of the nucleus. Nine dots from helium, 25, to the calcium ion with two electrons, 5129. They lie on a curve that rises ever faster, and no dot is off the curve."}</metadata>
+<metadata id="m3-figure">{"name": "q1-08-ions-of-two", "source": "figs/Q1/q1-08-ions-of-two.py", "function": "row", "labels": ["fig:hli-ions-of-two"], "sha256": "7511d76169269dcba99333f4feb97e04c24e35e0528b83ba697ef429dac4fe4b", "kind": "graph", "sidecar": "bfbed6b0e7b01a81b5f4bd1f7772713088e6b178432615cb68df2d5a2b2788e8", "alt": "The price of the first electron in electronvolts against the charge of the nucleus. Nine dots from helium, 25, to the calcium ion with two electrons, 5129. They lie on a curve that rises ever faster, and no dot is off the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -196,34 +196,34 @@
 <use xlink:href="#glyph-2-4" x="62.661" y="179.025"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="104.673" y="168.506"/>
+<use xlink:href="#glyph-2-7" x="123.424" y="181.398"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="110.451" y="165.152"/>
-<use xlink:href="#glyph-3-1" x="113.224" y="165.152"/>
+<use xlink:href="#glyph-3-0" x="129.202" y="178.043"/>
+<use xlink:href="#glyph-3-1" x="131.974" y="178.043"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="129.649" y="158.553"/>
+<use xlink:href="#glyph-2-8" x="150.654" y="173.232"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="135.928" y="155.198"/>
-<use xlink:href="#glyph-3-1" x="138.701" y="155.198"/>
+<use xlink:href="#glyph-3-2" x="156.933" y="169.877"/>
+<use xlink:href="#glyph-3-1" x="159.705" y="169.877"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="151.127" y="145.489"/>
-<use xlink:href="#glyph-2-4" x="157.379" y="145.489"/>
+<use xlink:href="#glyph-2-9" x="176.103" y="161.223"/>
+<use xlink:href="#glyph-2-4" x="182.355" y="161.223"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="161.377" y="141.073"/>
-<use xlink:href="#glyph-3-1" x="164.15" y="141.073"/>
+<use xlink:href="#glyph-3-3" x="186.353" y="156.808"/>
+<use xlink:href="#glyph-3-1" x="189.125" y="156.808"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="276.067" y="32.893"/>
-<use xlink:href="#glyph-2-10" x="281.845" y="32.893"/>
+<use xlink:href="#glyph-2-7" x="303.43" y="48.725"/>
+<use xlink:href="#glyph-2-10" x="309.208" y="48.725"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="285.932" y="28.379"/>
-<use xlink:href="#glyph-3-3" x="288.705" y="28.379"/>
-<use xlink:href="#glyph-3-1" x="291.477" y="28.379"/>
+<use xlink:href="#glyph-3-4" x="313.296" y="44.212"/>
+<use xlink:href="#glyph-3-3" x="316.068" y="44.212"/>
+<use xlink:href="#glyph-3-1" x="318.841" y="44.212"/>
 </g>
 </svg>

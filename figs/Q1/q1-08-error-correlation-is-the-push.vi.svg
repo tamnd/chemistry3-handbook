@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.89pt" height="133.27pt" viewBox="0 0 328.89 133.27">
 <!-- figure q1-08-error-correlation-is-the-push from figs/Q1/q1-08-error-correlation-is-the-push.py, function bars; fig:hli-error-correlation-is-the-push -->
-<metadata id="m3-figure">{"name": "q1-08-error-correlation-is-the-push", "source": "figs/Q1/q1-08-error-correlation-is-the-push.py", "function": "bars", "labels": ["fig:hli-error-correlation-is-the-push"], "sha256": "66c3fa4dc7640a54d5c4758a262729b11db0ff2a6cd719dd5c99558c09fa2fce", "kind": "graph", "sidecar": "6296c9ba007372f57662788eb7173b7e7a2837cd89aba5594c77bea1ab8b5284", "alt": "Two bars on one scale from 0 to 30 electronvolts. The push between the electrons is 25.7. The energy of correlation is 1.14, a bar that is more than twenty times shorter."}</metadata>
+<metadata id="m3-figure">{"name": "q1-08-error-correlation-is-the-push", "source": "figs/Q1/q1-08-error-correlation-is-the-push.py", "function": "bars", "labels": ["fig:hli-error-correlation-is-the-push"], "sha256": "66c3fa4dc7640a54d5c4758a262729b11db0ff2a6cd719dd5c99558c09fa2fce", "kind": "graph", "sidecar": "1afca65255eda4b5225bcb0e97271dd33c0294b83ba35414d53943c113e2d4cc", "alt": "Two bars on one scale from 0 to 30 electronvolts. The push between the electrons is 25.7. The energy of correlation is 1.14, a bar that is more than twenty times shorter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

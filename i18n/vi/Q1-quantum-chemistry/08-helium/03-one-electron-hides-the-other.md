@@ -1,7 +1,7 @@
 ---
 title: Electron này che electron kia
 source: content/Q1-quantum-chemistry/08-helium/03-one-electron-hides-the-other.md
-source_hash: 8dcbf7c6
+source_hash: 6fd6561f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Và còn một con số thứ hai có tên gần giống. Trong P1, điện tíc
 | Điện tích nào có đám mây một electron với *kích thước* này? | 1,69 |
 | Điện tích nào có nguyên tử một electron với *cái giá* này? | 1,34 |
 
-Vì sao chúng cách xa nhau như vậy? Lực đẩy thuộc về *cặp* electron. Khi bạn tìm kích thước tốt nhất, mỗi electron tính một nửa lực đẩy, và kích thước giảm $\tfrac5{16}$. Khi một electron rời đi, nó mang theo toàn bộ lực đẩy $\tfrac58\zeta$. Hãy giữ nguyên electron kia, với $\zeta = 1{,}6875$, rồi cộng những gì rời đi: lực hút 3,375, chuyển động 1,424 và lực đẩy 1,055 hartree. Cái giá là $3{,}375 - 1{,}424 - 1{,}055 = 0{,}896$ hartree, hay 24,4 eV, và số này đã cho 1,34. Sau đó electron ở lại co đám mây của nó từ 1,69 thành 2. Việc ấy trả lại 1,3 eV và chỉ dời con số đi một chút, đến 1,30. (Bảng cho 1,34, vì cái giá trong bảng cao hơn của ta đúng 1,52 eV còn thiếu.) Một con số cho "điện tích mà electron cảm thấy" thuộc về một câu hỏi. Hãy hỏi xem câu hỏi là gì trước đã.
+Vì sao chúng cách xa nhau như vậy? Lực đẩy thuộc về *cặp* electron. Khi bạn tìm kích thước tốt nhất, mỗi electron tính một nửa lực đẩy, và con số $\zeta$ giảm $\tfrac5{16}$, nên đám mây rộng ra. Khi một electron rời đi, nó mang theo toàn bộ lực đẩy $\tfrac58\zeta$. Hãy giữ nguyên electron kia, với $\zeta = 1{,}6875$, rồi cộng những gì rời đi: lực hút 3,375, chuyển động 1,424 và lực đẩy 1,055 hartree. Cái giá là $3{,}375 - 1{,}424 - 1{,}055 = 0{,}896$ hartree, hay 24,4 eV, và số này đã cho 1,34. Sau đó electron ở lại co đám mây của nó từ 1,69 thành 2. Việc ấy trả lại 1,3 eV và chỉ dời con số đi một chút, đến 1,30. (Bảng cho 1,34, vì cái giá trong bảng cao hơn của ta đúng 1,52 eV còn thiếu.) Một con số cho "điện tích mà electron cảm thấy" thuộc về một câu hỏi. Hãy hỏi xem câu hỏi là gì trước đã.
 
 ::: check chk:hli-charge
 1. @fig:hli-check-charge có ba đám mây cho một nguyên tử. Một trong ba là đám mây tốt nhất. Đám mây nào quá hẹp, và với nó thì hoá đơn nào trong ba hoá đơn quá cao?

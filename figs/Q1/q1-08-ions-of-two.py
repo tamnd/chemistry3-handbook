@@ -18,4 +18,4 @@ def row(c):
     for _, z, e in IONS:
         c.point(f(z, e), r=2.6, color=INK)
         if z in NAMES:
-            text(c, *f(z, e), NAMES[z], INK, "above left", gap=3)
+            text(c, *f(z, e), NAMES[z], INK, "above left" if z == 2 else "below right", gap=0.5 if z == 6 else 3)

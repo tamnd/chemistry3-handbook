@@ -40,7 +40,7 @@ Ba hoá đơn của hàm này vẫn tính tay được, với các tích phân c
 $$ E = -\qty{2.8757}{}\ E_\mathrm{h} = -\qty{78.25}{eV}. $$
 Trong 1,52 eV, ta đã tìm được một nửa, và còn lại 0,75 eV.
 
-Hai kích thước nằm xa nhau, một cái ở trên điện tích của hạt nhân và một cái ở gần 1. Hãy đọc chúng cẩn thận. Đây là một trạng thái của hai electron, chứ không phải một electron ở trong với một electron ở ngoài.
+Hai kích thước nằm xa nhau, một cái lớn hơn điện tích của hạt nhân và một cái ở gần 1. Hãy đọc chúng cẩn thận. Đây là một trạng thái của hai electron, chứ không phải một electron ở trong với một electron ở ngoài.
 :::
 
 Hãy tự tách cặp ấy trong @fig:hli-split-the-pair. Lúc đầu năng lượng giảm, dù bạn kéo về phía nào. Tách quá xa thì lại tốn thêm.
@@ -131,7 +131,7 @@ Ion H⁻ với bốn hàm. Đường ở giữa là một nguyên tử hydrogen 
 
 Với helium, tương quan là một số hiệu chỉnh nhỏ. Với H⁻, nó quyết định có hay không. Lí do nằm ở các kích thước. Một proton không giữ nổi hai electron trong một đám mây chặt. Trong đám mây có một kích thước, lực hút cho mỗi electron 0,688 hartree. Một electron rời đi thì mang theo lực đẩy, 0,430 hartree, vậy lực đẩy ăn mất năm phần tám của lực hút. Ở helium, nó ăn chưa đến một phần ba. Phần còn lại cho H⁻, 0,258 hartree, chỉ vừa đủ trả cho chuyển động của electron ấy, 0,236. Nhưng proton có thể giữ chặt một electron, gần như trong nguyên tử hydrogen (1,039), và giữ electron kia lỏng lẻo ở xa bên ngoài (0,283). Electron lỏng ở ngoài ấy, và nó thấy một nguyên tử trung hoà. Vậy cái gì giữ nó? Hai điều. Đám mây của nó vươn vào trong đám mây bên trong, và ở đó nó cảm thấy lực hút của proton. Với hàm có hai kích thước, thế là đủ. Và nguyên tử nghiêng đi một chút khi có một điện tích ở gần, nên đám mây bên trong nhường chỗ ở phía có electron bên ngoài. Chương 9 tính xem một nguyên tử mềm đến mức nào.
 
-Ion này có một trạng thái liên kết và không có trạng thái nào khác [@milosevic2016]. Chỉ cần một cú đẩy, hoặc một ánh sáng có hơn 0,75 eV một chút, nó lại là một nguyên tử hydrogen.
+Ion này có một trạng thái liên kết và không có trạng thái nào khác [@milosevic2016]. Chỉ cần một cú đẩy, hoặc ánh sáng có năng lượng hơn 0,75 eV một chút, nó lại là một nguyên tử hydrogen.
 
 ::: check chk:hli-hydride
 1. Trong @fig:hli-check-hydride, người ta đã thử bốn hàm từ A đến D cho một ion có hai electron. Những hàm nào nói rằng ion giữ được?
