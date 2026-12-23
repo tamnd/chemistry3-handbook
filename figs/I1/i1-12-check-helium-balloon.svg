@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.95pt" height="147.67pt" viewBox="0 0 346.95 147.67">
 <!-- figure i1-12-check-helium-balloon from figs/I1/i1-12-gases-with-a-job.py, function check_balloon; fig:nob-check-balloon -->
-<metadata id="m3-figure">{"name": "i1-12-check-helium-balloon", "source": "figs/I1/i1-12-gases-with-a-job.py", "function": "check_balloon", "labels": ["fig:nob-check-balloon"], "sha256": "f5414f6c333bd1686011f92ffda9eace161b4015901c26a965fb73e704d17fd3", "kind": "drawing", "alt": "Three burst balloons in the open air, with the gas that comes out as small balls: helium, argon and carbon dioxide. A question mark stands beside each."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-check-helium-balloon", "source": "figs/I1/i1-12-gases-with-a-job.py", "function": "check_balloon", "labels": ["fig:nob-check-balloon"], "sha256": "f10b92aaba2cf34c0e9ed017231bede2b22c417bccc55d9553d804a9c462ed1d", "kind": "drawing", "alt": "Three burst balloons in the open air, with the gas that comes out as small balls: helium, argon and carbon dioxide. A question mark stands beside each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

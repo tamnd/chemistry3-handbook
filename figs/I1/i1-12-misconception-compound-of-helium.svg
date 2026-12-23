@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure i1-12-misconception-compound-of-helium from figs/I1/i1-12-how-strong-is-a-xenon-bond.py, function caged; fig:nob-caged -->
-<metadata id="m3-figure">{"name": "i1-12-misconception-compound-of-helium", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "caged", "labels": ["fig:nob-caged"], "sha256": "70866afe7c0e4bc1e0e8c3a3eab9b88c24e1922f8751ffeca9bdb09757f9375a", "kind": "drawing", "alt": "Left, a helium atom inside a round cage of atoms: the wall is all around it, and nothing runs between them. Right, a xenon atom between two fluorine atoms with clouds of electrons between them; the arrows mark the bonds, 132 kilojoules per mole each."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-misconception-compound-of-helium", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "caged", "labels": ["fig:nob-caged"], "sha256": "a8801ca28be76889ca42d8be416b91917fdfd5b22df21366de199bfce84d7505", "kind": "drawing", "alt": "Left, a helium atom inside a round cage of atoms: the wall is all around it, and nothing runs between them. Right, a xenon atom between two fluorine atoms with clouds of electrons between them; the arrows mark the bonds, 132 kilojoules per mole each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

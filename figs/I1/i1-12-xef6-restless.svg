@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-12-xef6-restless from figs/I1/i1-12-lines-and-squares.py, function xef6; fig:nob-xef6 -->
-<metadata id="m3-figure">{"name": "i1-12-xef6-restless", "source": "figs/I1/i1-12-lines-and-squares.py", "function": "xef6", "labels": ["fig:nob-xef6"], "sha256": "df7546a49cf1896f9a3b4ac0fbf80c82cb642ff9e66e953ffad33223bcf0c260", "kind": "energy-profile", "alt": "Three shapes of xenon hexafluoride and their heights. At 0 the shape with a lone pair in the middle of three bonds that are pushed apart, at 4.5 a second bent shape, at 7.5 kilojoules per mole the perfect octahedron. A dashed line at 2.5 marks RT at room temperature."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-xef6-restless", "source": "figs/I1/i1-12-lines-and-squares.py", "function": "xef6", "labels": ["fig:nob-xef6"], "sha256": "6796d46a0a75f70f79cafc304e7bd81d407854fa86d041176d6f13a0928f523d", "kind": "energy-profile", "alt": "Three shapes of xenon hexafluoride and their heights. At 0 the shape with a lone pair in the middle of three bonds that are pushed apart, at 4.5 a second bent shape, at 7.5 kilojoules per mole the perfect octahedron. A dashed line at 2.5 marks RT at room temperature."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

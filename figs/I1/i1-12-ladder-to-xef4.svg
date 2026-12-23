@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.49pt" height="205.27pt" viewBox="0 0 371.49 205.27">
 <!-- figure i1-12-ladder-to-xef4 from figs/I1/i1-12-how-strong-is-a-xenon-bond.py, function ladder; fig:nob-ladder-xef4 -->
-<metadata id="m3-figure">{"name": "i1-12-ladder-to-xef4", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "ladder", "labels": ["fig:nob-ladder-xef4"], "sha256": "70866afe7c0e4bc1e0e8c3a3eab9b88c24e1922f8751ffeca9bdb09757f9375a", "kind": "energy-profile", "alt": "An energy ladder. From xenon and two F2 at 0 up by 316 kilojoules per mole to xenon and four fluorine atoms, then down by 525 to the gas XeF4 at minus 209. A dashed rung at minus 251 is the solid."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-ladder-to-xef4", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "ladder", "labels": ["fig:nob-ladder-xef4"], "sha256": "a8801ca28be76889ca42d8be416b91917fdfd5b22df21366de199bfce84d7505", "kind": "energy-profile", "alt": "An energy ladder. From xenon and two F2 at 0 up by 316 kilojoules per mole to xenon and four fluorine atoms, then down by 525 to the gas XeF4 at minus 209. A dashed rung at minus 251 is the solid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

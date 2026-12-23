@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="159.34pt" viewBox="0 0 378.1 159.34">
 <!-- figure i1-12-xef4-square from figs/I1/i1-12-lines-and-squares.py, function xef4; fig:nob-xef4 -->
-<metadata id="m3-figure">{"name": "i1-12-xef4-square", "source": "figs/I1/i1-12-lines-and-squares.py", "function": "xef4", "labels": ["fig:nob-xef4"], "sha256": "df7546a49cf1896f9a3b4ac0fbf80c82cb642ff9e66e953ffad33223bcf0c260", "kind": "molecule-3d", "alt": "Xenon tetrafluoride from two sides. Left, from above: four fluorine atoms in a flat square round xenon, 195 picometres, 90 degrees. Right, from the side: the square is hardly more than a line, with one lone pair above and one below."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-xef4-square", "source": "figs/I1/i1-12-lines-and-squares.py", "function": "xef4", "labels": ["fig:nob-xef4"], "sha256": "6796d46a0a75f70f79cafc304e7bd81d407854fa86d041176d6f13a0928f523d", "kind": "molecule-3d", "alt": "Xenon tetrafluoride from two sides. Left, from above: four fluorine atoms in a flat square round xenon, 195 picometres, 90 degrees. Right, from the side: the square is hardly more than a line, with one lone pair above and one below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

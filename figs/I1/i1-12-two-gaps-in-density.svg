@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure i1-12-two-gaps-in-density from figs/I1/i1-12-a-group-nobody-had-foretold.py, function two_gaps; fig:nob-two-gaps -->
-<metadata id="m3-figure">{"name": "i1-12-two-gaps-in-density", "source": "figs/I1/i1-12-a-group-nobody-had-foretold.py", "function": "two_gaps", "labels": ["fig:nob-two-gaps"], "sha256": "439cf303b38a7d62eddf1dfa2e224359eb719280bac71c0e71d7581e6bf9ef01", "kind": "graph", "alt": "A scale of the weight of one globe of gas from 2.296 to 2.314 grams. Nitrogen made from chemicals stands at 2.2990, nitrogen taken from the air at 2.3102. An arrow between them says 0.0112 grams. A dotted line at 2.3106 is the forecast for 1.18 percent of argon."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-two-gaps-in-density", "source": "figs/I1/i1-12-a-group-nobody-had-foretold.py", "function": "two_gaps", "labels": ["fig:nob-two-gaps"], "sha256": "66cb347b0fb157016ec9c0ea18dea317269dcd237a844cb62206b3f6cf115ec2", "kind": "graph", "alt": "A scale of the weight of one globe of gas from 2.296 to 2.314 grams. Nitrogen made from chemicals stands at 2.2990, nitrogen taken from the air at 2.3102. An arrow between them says 0.0112 grams. A dotted line at 2.3106 is the forecast for 1.18 percent of argon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

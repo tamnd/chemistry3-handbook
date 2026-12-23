@@ -1,4 +1,4 @@
-"""Check the data set ionization-i1, and read the six atoms again from the source.
+"""Check the data set noble-prices, and read the six atoms again from the source.
 
 Six atoms: A. Kramida, Yu. Ralchenko, J. Reader and the NIST ASD Team, NIST Atomic Spectra Database, version 5.12.
 The oxygen molecule: P. J. Linstrom and W. G. Mallard, NIST Chemistry WebBook.
@@ -63,7 +63,7 @@ def check():
         if abs(got - value) > 0.6:
             fault(f"the bet with {species}: {got:.1f} kJ/mol, the chapter prints {value}")
     with open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as f:
-        for want, name in (row.split() for row in f):
+        for want, name in (row.split() for row in f if "/" in row):   # the others are the answers of the database
             with open(os.path.join(HERE, name), "rb") as g:
                 if hashlib.sha256(g.read()).hexdigest() != want:
                     fault(f"{name} has another sum")

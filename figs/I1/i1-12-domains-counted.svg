@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="147.45pt" viewBox="0 0 378.07 147.45">
 <!-- figure i1-12-domains-counted from figs/I1/i1-12-lines-and-squares.py, function domains_counted; fig:nob-domains -->
-<metadata id="m3-figure">{"name": "i1-12-domains-counted", "source": "figs/I1/i1-12-lines-and-squares.py", "function": "domains_counted", "labels": ["fig:nob-domains"], "sha256": "df7546a49cf1896f9a3b4ac0fbf80c82cb642ff9e66e953ffad33223bcf0c260", "kind": "molecule-3d", "alt": "Three xenon atoms with their pairs as drops. Five pairs: two fluorine atoms at the poles and three lone pairs on a belt. Six pairs: four fluorine atoms in a square and a lone pair above and below. Seven pairs: six fluorine atoms and one lone pair between three of them."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-domains-counted", "source": "figs/I1/i1-12-lines-and-squares.py", "function": "domains_counted", "labels": ["fig:nob-domains"], "sha256": "6796d46a0a75f70f79cafc304e7bd81d407854fa86d041176d6f13a0928f523d", "kind": "molecule-3d", "alt": "Three xenon atoms with their pairs as drops. Five pairs: two fluorine atoms at the poles and three lone pairs on a belt. Six pairs: four fluorine atoms in a square and a lone pair above and below. Seven pairs: six fluorine atoms and one lone pair between three of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

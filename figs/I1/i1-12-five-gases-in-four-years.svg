@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure i1-12-five-gases-in-four-years from figs/I1/i1-12-a-group-nobody-had-foretold.py, function five_gases; fig:nob-five-gases -->
-<metadata id="m3-figure">{"name": "i1-12-five-gases-in-four-years", "source": "figs/I1/i1-12-a-group-nobody-had-foretold.py", "function": "five_gases", "labels": ["fig:nob-five-gases"], "sha256": "439cf303b38a7d62eddf1dfa2e224359eb719280bac71c0e71d7581e6bf9ef01", "kind": "map", "alt": "A time line from 1865 to 1905. 1868: the line of helium in the light of the sun. 1894: argon, found by Rayleigh and Ramsay. 1895: helium as a gas, by Ramsay. 1898: krypton, neon and xenon, by Ramsay and Travers. 1900: radon, by Dorn. The distance from 1868 to 1894 is much longer than all the rest."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-five-gases-in-four-years", "source": "figs/I1/i1-12-a-group-nobody-had-foretold.py", "function": "five_gases", "labels": ["fig:nob-five-gases"], "sha256": "66cb347b0fb157016ec9c0ea18dea317269dcd237a844cb62206b3f6cf115ec2", "kind": "map", "alt": "A time line from 1865 to 1905. 1868: the line of helium in the light of the sun. 1894: argon, found by Rayleigh and Ramsay. 1895: helium as a gas, by Ramsay. 1898: krypton, neon and xenon, by Ramsay and Travers. 1900: radon, by Dorn. The distance from 1868 to 1894 is much longer than all the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -26,4 +26,4 @@ Seven first ionization energies: helium, neon, argon, krypton, xenon and radon, 
 
 ## Who has read the numbers
 
-The numbers were read by a program and typed once. `fetch.py DIR` reads the six atoms again from the database and compares them. The number for oxygen was read on the page of the WebBook and has no second reading. No person has compared the table with the pages yet.
+The numbers were read by a program and typed once. `fetch.py DIR` reads the six atoms again from the database and compares them. The sum of `ie.csv` in `SHA256SUMS` is that of this answer, and the answer is not kept here. The number for oxygen was read on the page of the WebBook and has no second reading. No person has compared the table with the pages yet.

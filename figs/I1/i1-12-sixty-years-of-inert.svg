@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure i1-12-sixty-years-of-inert from figs/I1/i1-12-the-bet.py, function sixty_years; fig:nob-sixty-years -->
-<metadata id="m3-figure">{"name": "i1-12-sixty-years-of-inert", "source": "figs/I1/i1-12-the-bet.py", "function": "sixty_years", "labels": ["fig:nob-sixty-years"], "sha256": "5f8208acadd7af9eac51e1eeea5bc94b26d5d474ce7c77008cf1d6ee4bddaabd", "kind": "map", "alt": "A time line from 1890 to 1965. 1894: argon binds nothing. 1933: Pauling expects a fluoride of xenon, and Yost tries it without a result. 1962: Bartlett makes the first compound of xenon. Between 1933 and 1962 stands: hardly anybody tries."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-sixty-years-of-inert", "source": "figs/I1/i1-12-the-bet.py", "function": "sixty_years", "labels": ["fig:nob-sixty-years"], "sha256": "5fd6fcdb16af529ad4e85d78c02e8e98b1d2d2f2b757fde2f337e17cdc3bd5ab", "kind": "map", "alt": "A time line from 1890 to 1965. 1894: argon binds nothing. 1933: Pauling expects a fluoride of xenon, and Yost tries it without a result. 1962: Bartlett makes the first compound of xenon. Between 1933 and 1962 stands: hardly anybody tries."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

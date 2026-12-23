@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure i1-12-where-to-put-them from figs/I1/i1-12-a-group-nobody-had-foretold.py, function where_to_put; fig:nob-where-to-put-them -->
-<metadata id="m3-figure">{"name": "i1-12-where-to-put-them", "source": "figs/I1/i1-12-a-group-nobody-had-foretold.py", "function": "where_to_put", "labels": ["fig:nob-where-to-put-them"], "sha256": "439cf303b38a7d62eddf1dfa2e224359eb719280bac71c0e71d7581e6bf9ef01", "kind": "periodic-table", "alt": "Two parts of the periodic table. Before 1894: the halogens F, Cl, Br, I, and beside them the alkali metals Li, Na, K, Rb, Cs with no gap. After 1900: a new column He, Ne, Ar, Kr, Xe stands between the two, and no old card has another neighbour above or below."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-where-to-put-them", "source": "figs/I1/i1-12-a-group-nobody-had-foretold.py", "function": "where_to_put", "labels": ["fig:nob-where-to-put-them"], "sha256": "66cb347b0fb157016ec9c0ea18dea317269dcd237a844cb62206b3f6cf115ec2", "kind": "periodic-table", "alt": "Two parts of the periodic table. Before 1894: the halogens F, Cl, Br, I, and beside them the alkali metals Li, Na, K, Rb, Cs with no gap. After 1900: a new column He, Ne, Ar, Kr, Xe stands between the two, and no old card has another neighbour above or below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

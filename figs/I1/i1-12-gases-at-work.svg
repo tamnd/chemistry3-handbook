@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-12-gases-at-work from figs/I1/i1-12-gases-with-a-job.py, function at_work; fig:nob-gases-at-work -->
-<metadata id="m3-figure">{"name": "i1-12-gases-at-work", "source": "figs/I1/i1-12-gases-with-a-job.py", "function": "at_work", "labels": ["fig:nob-gases-at-work"], "sha256": "f5414f6c333bd1686011f92ffda9eace161b4015901c26a965fb73e704d17fd3", "kind": "drawing", "alt": "Four drawn jobs. A lamp tube glows red with neon. A window has two panes with argon or krypton between them. A hospital magnet is a ring filled with liquid helium. A welding torch blows argon over a bright melt of metal."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-gases-at-work", "source": "figs/I1/i1-12-gases-with-a-job.py", "function": "at_work", "labels": ["fig:nob-gases-at-work"], "sha256": "f10b92aaba2cf34c0e9ed017231bede2b22c417bccc55d9553d804a9c462ed1d", "kind": "drawing", "alt": "Four drawn jobs. A lamp tube glows red with neon. A window has two panes with argon or krypton between them. A hospital magnet is a ring filled with liquid helium. A welding torch blows argon over a bright melt of metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

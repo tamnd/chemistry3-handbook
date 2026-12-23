@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.82pt" height="198.07pt" viewBox="0 0 333.82 198.07">
 <!-- figure i1-12-problem-age-of-a-rock from figs/I1/i1-12-problems.py, function rock; fig:nob-age-of-a-rock -->
-<metadata id="m3-figure">{"name": "i1-12-problem-age-of-a-rock", "source": "figs/I1/i1-12-problems.py", "function": "rock", "labels": ["fig:nob-age-of-a-rock"], "sha256": "cda192f0545c36e44e9901e56ab0895318f3975f9ecaafc62ec38650ea127e9a", "kind": "graph", "alt": "A rising curve: the ratio of argon-40 to potassium-40 against the age in billions of years, from 0 at 0 over 0.08 at 1 and 0.107 at 1.25 to 0.216 at 2. Grid lines help to read an age from a ratio."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-problem-age-of-a-rock", "source": "figs/I1/i1-12-problems.py", "function": "rock", "labels": ["fig:nob-age-of-a-rock"], "sha256": "a59d0ad80db02cd3dd7a1a55ad812bcea8d07d61526aeac5677d097fac41a04d", "kind": "graph", "alt": "A rising curve: the ratio of argon-40 to potassium-40 against the age in billions of years, from 0 at 0 over 0.08 at 1 and 0.107 at 1.25 to 0.216 at 2. Grid lines help to read an age from a ratio."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

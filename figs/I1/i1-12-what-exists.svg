@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure i1-12-what-exists from figs/I1/i1-12-how-strong-is-a-xenon-bond.py, function what_exists; fig:nob-what-exists -->
-<metadata id="m3-figure">{"name": "i1-12-what-exists", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "what_exists", "labels": ["fig:nob-what-exists"], "sha256": "70866afe7c0e4bc1e0e8c3a3eab9b88c24e1922f8751ffeca9bdb09757f9375a", "kind": "drawing", "alt": "A table of what was found. Helium: Na2He, in a crystal under huge pressure, no number. Neon: nothing. Argon: HArF, held in frozen argon, no number. Krypton: KrF2, above its elements. Xenon: XeF2, XeF4 and XeF6, below. Radon: a fluoride, reported in 1962, no number."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-what-exists", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "what_exists", "labels": ["fig:nob-what-exists"], "sha256": "a8801ca28be76889ca42d8be416b91917fdfd5b22df21366de199bfce84d7505", "kind": "drawing", "alt": "A table of what was found. Helium: Na2He, in a crystal under huge pressure, no number. Neon: nothing. Argon: HArF, held in frozen argon, no number. Krypton: KrF2, above its elements. Xenon: XeF2, XeF4 and XeF6, below. Radon: a fluoride, reported in 1962, no number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

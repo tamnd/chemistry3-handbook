@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure i1-12-weak-but-enough from figs/I1/i1-12-how-strong-is-a-xenon-bond.py, function weak; fig:nob-weak-but-enough -->
-<metadata id="m3-figure">{"name": "i1-12-weak-but-enough", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "weak", "labels": ["fig:nob-weak-but-enough"], "sha256": "70866afe7c0e4bc1e0e8c3a3eab9b88c24e1922f8751ffeca9bdb09757f9375a", "kind": "graph", "alt": "Bars for bonds to fluorine in kilojoules per mole: silicon 597, phosphorus 490, carbon 489, xenon 132, krypton 49, and the bond in F2 with 158. A dotted line at 79, half of 158. Xenon is above it and krypton below it."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-weak-but-enough", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "weak", "labels": ["fig:nob-weak-but-enough"], "sha256": "a8801ca28be76889ca42d8be416b91917fdfd5b22df21366de199bfce84d7505", "kind": "graph", "alt": "Bars for bonds to fluorine in kilojoules per mole: silicon 597, phosphorus 490, carbon 489, xenon 132, krypton 49, and the bond in F2 with 158. A dotted line at 79, half of 158. Xenon is above it and krypton below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.16pt" height="205.46pt" viewBox="0 0 266.16 205.46">
 <!-- figure i1-12-problem-crystal-of-xef2 from figs/I1/i1-12-problems.py, function crystal; fig:nob-crystal-of-xef2 -->
-<metadata id="m3-figure">{"name": "i1-12-problem-crystal-of-xef2", "source": "figs/I1/i1-12-problems.py", "function": "crystal", "labels": ["fig:nob-crystal-of-xef2"], "sha256": "cda192f0545c36e44e9901e56ab0895318f3975f9ecaafc62ec38650ea127e9a", "kind": "crystal", "alt": "Left, an upright box with a square base, 431.5 by 431.5 by 699 picometres. A straight molecule F Xe F stands along the height at each of the eight corners, and one stands in the middle. Right, the base from above: xenon at the four corners, and the middle molecule in grey, half a cell higher."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-problem-crystal-of-xef2", "source": "figs/I1/i1-12-problems.py", "function": "crystal", "labels": ["fig:nob-crystal-of-xef2"], "sha256": "a59d0ad80db02cd3dd7a1a55ad812bcea8d07d61526aeac5677d097fac41a04d", "kind": "crystal", "alt": "Left, an upright box with a square base, 431.5 by 431.5 by 699 picometres. A straight molecule F Xe F stands along the height at each of the eight corners, and one stands in the middle. Right, the base from above: xenon at the four corners, and the middle molecule in grey, half a cell higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

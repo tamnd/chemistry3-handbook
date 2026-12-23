@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure i1-12-data-seven-numbers from figs/I1/i1-12-would-you-have-bet.py, function seven; fig:nob-seven-numbers -->
-<metadata id="m3-figure">{"name": "i1-12-data-seven-numbers", "source": "figs/I1/i1-12-would-you-have-bet.py", "function": "seven", "labels": ["fig:nob-seven-numbers"], "sha256": "27b2f52aa6f3c53e527dff3f9f4bf873b811934a95812945dd8db031a230fbee", "kind": "graph", "alt": "Seven upright bars of the ionization energies in kilojoules per mole, in order of height: helium 2372, neon 2081, argon 1521, krypton 1351, xenon 1170, the oxygen molecule 1165, radon 1037. A dashed line runs across at the height of oxygen, and the bar of xenon ends 5.8 above it."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-data-seven-numbers", "source": "figs/I1/i1-12-would-you-have-bet.py", "function": "seven", "labels": ["fig:nob-seven-numbers"], "sha256": "a34b179bf0cbbd14f0561fdc2729bb07fcc7bde77f3f85d5cc604a4fccb5c381", "kind": "graph", "alt": "Seven upright bars of the ionization energies in kilojoules per mole, in order of height: helium 2372, neon 2081, argon 1521, krypton 1351, xenon 1170, the oxygen molecule 1165, radon 1037. A dashed line runs across at the height of oxygen, and the bar of xenon ends 5.8 above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

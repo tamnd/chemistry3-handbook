@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure i1-12-check-new-column from figs/I1/i1-12-a-group-nobody-had-foretold.py, function check_new_column; fig:nob-check-new-column -->
-<metadata id="m3-figure">{"name": "i1-12-check-new-column", "source": "figs/I1/i1-12-a-group-nobody-had-foretold.py", "function": "check_new_column", "labels": ["fig:nob-check-new-column"], "sha256": "439cf303b38a7d62eddf1dfa2e224359eb719280bac71c0e71d7581e6bf9ef01", "kind": "periodic-table", "alt": "Three small tables with the columns of Cl and Br, Na and K, Mg and Ca. In a, the new gas G stands under Na where K was, and K has moved one place on, under Mg. In b, G and K share one cell. In c, G stands in a new column between Cl and K."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-check-new-column", "source": "figs/I1/i1-12-a-group-nobody-had-foretold.py", "function": "check_new_column", "labels": ["fig:nob-check-new-column"], "sha256": "66cb347b0fb157016ec9c0ea18dea317269dcd237a844cb62206b3f6cf115ec2", "kind": "periodic-table", "alt": "Three small tables with the columns of Cl and Br, Na and K, Mg and Ca. In a, the new gas G stands under Na where K was, and K has moved one place on, under Mg. In b, G and K share one cell. In c, G stands in a new column between Cl and K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.15pt" height="191.15pt" viewBox="0 0 364.15 191.15">
 <!-- figure i1-12-why-not-chlorine from figs/I1/i1-12-how-strong-is-a-xenon-bond.py, function why_not; fig:nob-why-not-chlorine -->
-<metadata id="m3-figure">{"name": "i1-12-why-not-chlorine", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "why_not", "labels": ["fig:nob-why-not-chlorine"], "sha256": "70866afe7c0e4bc1e0e8c3a3eab9b88c24e1922f8751ffeca9bdb09757f9375a", "kind": "energy-profile", "alt": "Two ladders. With fluorine: up 158 to open F2, down 264 for two bonds, and the end lies 107 kilojoules per mole below the start. With chlorine: up 243 to open Cl2, down 176 for two bonds, and the end lies 67 above the start."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-why-not-chlorine", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "why_not", "labels": ["fig:nob-why-not-chlorine"], "sha256": "a8801ca28be76889ca42d8be416b91917fdfd5b22df21366de199bfce84d7505", "kind": "energy-profile", "alt": "Two ladders. With fluorine: up 158 to open F2, down 264 for two bonds, and the end lies 107 kilojoules per mole below the start. With chlorine: up 243 to open Cl2, down 176 for two bonds, and the end lies 67 above the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

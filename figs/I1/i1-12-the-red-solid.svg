@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure i1-12-the-red-solid from figs/I1/i1-12-the-bet.py, function red_solid; fig:nob-red-solid -->
-<metadata id="m3-figure">{"name": "i1-12-the-red-solid", "source": "figs/I1/i1-12-the-bet.py", "function": "red_solid", "labels": ["fig:nob-red-solid"], "sha256": "5f8208acadd7af9eac51e1eeea5bc94b26d5d474ce7c77008cf1d6ee4bddaabd", "kind": "crystal", "alt": "Left, a flat drawing of a crystal: pairs of oxygen atoms with a plus sign stand between platinum atoms with six fluorine atoms and a minus sign, in turn like the squares of a chessboard. Right, one electron goes from the oxygen molecule to the platinum fluoride."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-the-red-solid", "source": "figs/I1/i1-12-the-bet.py", "function": "red_solid", "labels": ["fig:nob-red-solid"], "sha256": "5fd6fcdb16af529ad4e85d78c02e8e98b1d2d2f2b757fde2f337e17cdc3bd5ab", "kind": "crystal", "alt": "Left, a flat drawing of a crystal: pairs of oxygen atoms with a plus sign stand between platinum atoms with six fluorine atoms and a minus sign, in turn like the squares of a chessboard. Right, one electron goes from the oxygen molecule to the platinum fluoride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure i1-12-four-electrons-three-atoms from figs/I1/i1-12-lines-and-squares.py, function four_electrons; fig:nob-four-electrons -->
-<metadata id="m3-figure">{"name": "i1-12-four-electrons-three-atoms", "source": "figs/I1/i1-12-lines-and-squares.py", "function": "four_electrons", "labels": ["fig:nob-four-electrons"], "sha256": "df7546a49cf1896f9a3b4ac0fbf80c82cb642ff9e66e953ffad33223bcf0c260", "kind": "orbital", "alt": "Three p orbitals in a line, on fluorine, xenon and fluorine, give three levels. In the lowest the neighbours meet with equal signs, and it holds two electrons. In the middle one xenon has no part, and it holds two electrons too. The highest has opposite signs between the neighbours and is empty."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-four-electrons-three-atoms", "source": "figs/I1/i1-12-lines-and-squares.py", "function": "four_electrons", "labels": ["fig:nob-four-electrons"], "sha256": "6796d46a0a75f70f79cafc304e7bd81d407854fa86d041176d6f13a0928f523d", "kind": "orbital", "alt": "Three p orbitals in a line, on fluorine, xenon and fluorine, give three levels. In the lowest the neighbours meet with equal signs, and it holds two electrons. In the middle one xenon has no part, and it holds two electrons too. The highest has opposite signs between the neighbours and is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure i1-12-summary-noble-gases from figs/I1/i1-12-would-you-have-bet.py, function summary; fig:nob-summary -->
-<metadata id="m3-figure">{"name": "i1-12-summary-noble-gases", "source": "figs/I1/i1-12-would-you-have-bet.py", "function": "summary", "labels": ["fig:nob-summary"], "sha256": "27b2f52aa6f3c53e527dff3f9f4bf873b811934a95812945dd8db031a230fbee", "kind": "drawing", "alt": "A table of the six noble gases with the price of the first electron as a bar, compounds with fluorine, source and use. Helium: none, from uranium and thorium in rock, cold magnets. Neon: none, from the air, red lamps. Argon: HArF in frozen argon, from potassium in rock, welding. Krypton: KrF2, from the air, windows. Xenon: XeF2, XeF4, XeF6, from the air, white lamps. Radon: a fluoride, from radium in the ground, no job."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-summary-noble-gases", "source": "figs/I1/i1-12-would-you-have-bet.py", "function": "summary", "labels": ["fig:nob-summary"], "sha256": "a34b179bf0cbbd14f0561fdc2729bb07fcc7bde77f3f85d5cc604a4fccb5c381", "kind": "drawing", "alt": "A table of the six noble gases with the price of the first electron as a bar, compounds with fluorine, source and use. Helium: none, from uranium and thorium in rock, cold magnets. Neon: none, from the air, red lamps. Argon: HArF in frozen argon, from potassium in rock, welding. Krypton: KrF2, from the air, windows. Xenon: XeF2, XeF4, XeF6, from the air, white lamps. Radon: a fluoride, from radium in the ground, no job."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

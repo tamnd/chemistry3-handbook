@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure i1-12-helium-in-the-sun from figs/I1/i1-12-a-group-nobody-had-foretold.py, function in_the_sun; fig:nob-helium-in-the-sun -->
-<metadata id="m3-figure">{"name": "i1-12-helium-in-the-sun", "source": "figs/I1/i1-12-a-group-nobody-had-foretold.py", "function": "in_the_sun", "labels": ["fig:nob-helium-in-the-sun"], "sha256": "439cf303b38a7d62eddf1dfa2e224359eb719280bac71c0e71d7581e6bf9ef01", "kind": "spectrum", "alt": "A strip of the yellow part of the spectrum from 586 to 591 nanometres. Helium has one line at 587.6, sodium has two lines at 589.0 and 589.6. The distance from helium to the nearer sodium line is 1.4 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-helium-in-the-sun", "source": "figs/I1/i1-12-a-group-nobody-had-foretold.py", "function": "in_the_sun", "labels": ["fig:nob-helium-in-the-sun"], "sha256": "66cb347b0fb157016ec9c0ea18dea317269dcd237a844cb62206b3f6cf115ec2", "kind": "spectrum", "alt": "A strip of the yellow part of the spectrum from 586 to 591 nanometres. Helium has one line at 587.6, sodium has two lines at 589.0 and 589.6. The distance from helium to the nearer sodium line is 1.4 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure i1-12-argon-out-of-potassium from figs/I1/i1-12-gases-with-a-job.py, function out_of_potassium; fig:nob-argon-out-of-potassium -->
-<metadata id="m3-figure">{"name": "i1-12-argon-out-of-potassium", "source": "figs/I1/i1-12-gases-with-a-job.py", "function": "out_of_potassium", "labels": ["fig:nob-argon-out-of-potassium"], "sha256": "f5414f6c333bd1686011f92ffda9eace161b4015901c26a965fb73e704d17fd3", "kind": "story", "alt": "Three pictures. One: a potassium ion sits in a mineral among oxygen atoms. Two: at the same place there is an argon atom with nothing that holds it. Three: the rock breaks, and argon atoms go up into the sky."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-argon-out-of-potassium", "source": "figs/I1/i1-12-gases-with-a-job.py", "function": "out_of_potassium", "labels": ["fig:nob-argon-out-of-potassium"], "sha256": "f10b92aaba2cf34c0e9ed017231bede2b22c417bccc55d9553d804a9c462ed1d", "kind": "story", "alt": "Three pictures. One: a potassium ion sits in a mineral among oxygen atoms. Two: at the same place there is an argon atom with nothing that holds it. Three: the rock breaks, and argon atoms go up into the sky."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

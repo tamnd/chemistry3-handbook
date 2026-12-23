@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.5pt" height="205.05pt" viewBox="0 0 370.5 205.05">
 <!-- figure i1-12-gases-by-ionization from figs/I1/i1-12-how-strong-is-a-xenon-bond.py, function by_ionization; fig:nob-by-ionization -->
-<metadata id="m3-figure">{"name": "i1-12-gases-by-ionization", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "by_ionization", "labels": ["fig:nob-by-ionization"], "sha256": "70866afe7c0e4bc1e0e8c3a3eab9b88c24e1922f8751ffeca9bdb09757f9375a", "kind": "graph", "alt": "The bond energy in a difluoride against the first ionization energy. Points: krypton at 14.00 electron volts with 49, and xenon at 12.13 with 132 kilojoules per mole. The line through them falls by 44 per electron volt, is near 193 at radon and below zero at argon."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-gases-by-ionization", "source": "figs/I1/i1-12-how-strong-is-a-xenon-bond.py", "function": "by_ionization", "labels": ["fig:nob-by-ionization"], "sha256": "a8801ca28be76889ca42d8be416b91917fdfd5b22df21366de199bfce84d7505", "kind": "graph", "alt": "The bond energy in a difluoride against the first ionization energy. Points: krypton at 14.00 electron volts with 49, and xenon at 12.13 with 132 kilojoules per mole. The line through them falls by 44 per electron volt, is near 193 at radon and below zero at argon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

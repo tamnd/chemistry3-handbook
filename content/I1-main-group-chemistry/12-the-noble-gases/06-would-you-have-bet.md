@@ -16,7 +16,7 @@ The short note of June 1962 as a card, with its argument in four lines. The card
 
 The page names the substances because they are the history. A fluoride of this kind is dangerous and belongs to a few laboratories. You need nothing but paper.
 
-::: lab lab:nob-bartlett-bet (Would you have bet?) {kind=data data=ionization-i1}
+::: lab lab:nob-bartlett-bet (Would you have bet?) {kind=data data=noble-prices}
 
 You need a pencil, a ruler, a calculator and an hour. All energies are for one mole at 25 °C.
 

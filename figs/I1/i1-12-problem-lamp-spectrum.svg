@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure i1-12-problem-lamp-spectrum from figs/I1/i1-12-problems.py, function lamp; fig:nob-lamp-spectrum -->
-<metadata id="m3-figure">{"name": "i1-12-problem-lamp-spectrum", "source": "figs/I1/i1-12-problems.py", "function": "lamp", "labels": ["fig:nob-lamp-spectrum"], "sha256": "cda192f0545c36e44e9901e56ab0895318f3975f9ecaafc62ec38650ea127e9a", "kind": "spectrum", "alt": "Five dark strips with bright lines from 420 to 700 nanometres. The lamp has lines at 427, 432, 446, 450, 557 and 587. Below are helium with 447, 471, 492, 502, 588 and 668; neon with 540, 585 and five red lines; krypton with 427, 432, 446, 450, 556, 557 and 587; xenon with five blue lines and one at 632."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-problem-lamp-spectrum", "source": "figs/I1/i1-12-problems.py", "function": "lamp", "labels": ["fig:nob-lamp-spectrum"], "sha256": "a59d0ad80db02cd3dd7a1a55ad812bcea8d07d61526aeac5677d097fac41a04d", "kind": "spectrum", "alt": "Five dark strips with bright lines from 420 to 700 nanometres. The lamp has lines at 427, 432, 446, 450, 557 and 587. Below are helium with 447, 471, 492, 502, 588 and 668; neon with 540, 585 and five red lines; krypton with 427, 432, 446, 450, 556, 557 and 587; xenon with five blue lines and one at 632."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

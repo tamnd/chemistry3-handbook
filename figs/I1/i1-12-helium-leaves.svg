@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure i1-12-helium-leaves from figs/I1/i1-12-gases-with-a-job.py, function leaves; fig:nob-helium-leaves -->
-<metadata id="m3-figure">{"name": "i1-12-helium-leaves", "source": "figs/I1/i1-12-gases-with-a-job.py", "function": "leaves", "labels": ["fig:nob-helium-leaves"], "sha256": "f5414f6c333bd1686011f92ffda9eace161b4015901c26a965fb73e704d17fd3", "kind": "graph", "alt": "The share of atoms faster than a speed, at 1000 kelvin, on a scale with steps of a factor of 100. The curve of argon falls at once and leaves the picture near 4 kilometres per second. The curve of helium falls slowly and is near one in two million million at 11.2 kilometres per second, the speed that leaves the Earth."}</metadata>
+<metadata id="m3-figure">{"name": "i1-12-helium-leaves", "source": "figs/I1/i1-12-gases-with-a-job.py", "function": "leaves", "labels": ["fig:nob-helium-leaves"], "sha256": "f10b92aaba2cf34c0e9ed017231bede2b22c417bccc55d9553d804a9c462ed1d", "kind": "graph", "alt": "The share of atoms faster than a speed, at 1000 kelvin, on a scale with steps of a factor of 100. The curve of argon falls at once and leaves the picture near 4 kilometres per second. The curve of helium falls slowly and is near one in two million million at 11.2 kilometres per second, the speed that leaves the Earth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

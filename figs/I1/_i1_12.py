@@ -1,6 +1,6 @@
 """Shared by the figures of I1, Chapter 12: the prices of the first electron, the bond energies, bars, balls and cards.
 
-The prices come from the data set ionization-i1 (data/I1/ionization-i1). The other energies are those that the chapter prints.
+The prices come from the data set noble-prices (data/I1/noble-prices). The other energies are those that the chapter prints.
 """
 
 import importlib.util
@@ -14,7 +14,7 @@ from chb.figlib import elements as el
 from chb.figlib import models, tint
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-_spec = importlib.util.spec_from_file_location("ionization_i1", os.path.join(HERE, "..", "..", "data", "I1", "ionization-i1", "fetch.py"))
+_spec = importlib.util.spec_from_file_location("noble_prices", os.path.join(HERE, "..", "..", "data", "I1", "noble-prices", "fetch.py"))
 _data = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_data)
 
