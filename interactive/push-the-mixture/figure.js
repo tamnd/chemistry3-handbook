@@ -31,8 +31,8 @@ chbFigure("push-the-mixture", (function () {
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
-      var r = bend(v), seen = tau(v) * Math.log((Math.E + r) / (1 + r)), off = 100 * (seen / tau(v) - 1);
-      return { law: 1e6 * tau(v), curve: 1e6 * seen, off: off, say: v.size === 0 ? "none" : Math.abs(off) < 3 ? "small" : off < 0 ? "more" : "less" };
+      var r = bend(v), seen = tau(v) * Math.log((Math.E + r) / (1 + r)), diff = 100 * (seen / tau(v) - 1);
+      return { law: 1e6 * tau(v), curve: 1e6 * seen, diff: diff, say: v.size === 0 ? "none" : Math.abs(diff) < 3 ? "small" : diff < 0 ? "more" : "less" };
     },
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", exact = [], law = [], r = bend(v), i, x, e, f, down = v.size < 0, a;

@@ -36,12 +36,12 @@ say:
     vi: "Thiếu A và B sau một cú đẩy lớn: chúng gặp nhau ít hơn, và đường cong chậm hơn định luật."
 checks:
   - in: {sum: 1, size: 5}
-    out: {law: 500.0, curve: 496.08271612457946, off: -0.7834567750841126, say: small}
+    out: {law: 500.0, curve: 496.08271612457946, diff: -0.7834567750841126, say: small}
   - in: {sum: 4, size: 50}
-    out: {law: 200.0, curve: 177.7346942781913, off: -11.132652860904347, say: more}
+    out: {law: 200.0, curve: 177.7346942781913, diff: -11.132652860904347, say: more}
   - in: {sum: 2, size: -60}
-    out: {law: 333.3333333333333, curve: 382.240135397682, off: 14.672040619304628, say: less}
+    out: {law: 333.3333333333333, curve: 382.240135397682, diff: 14.672040619304628, say: less}
   - in: {sum: 0.1, size: 30}
-    out: {law: 909.0909090909091, curve: 901.3270652947863, off: -0.8540228175735187, say: small}
+    out: {law: 909.0909090909091, curve: 901.3270652947863, diff: -0.8540228175735187, say: small}
   - in: {sum: 1, size: 0}
-    out: {law: 500.0, curve: 500.0, off: 0.0, say: none}
+    out: {law: 500.0, curve: 500.0, diff: 0.0, say: none}
