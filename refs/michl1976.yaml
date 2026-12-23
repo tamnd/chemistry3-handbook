@@ -1,0 +1,14 @@
+key: michl1976
+type: article
+authors: [J. Michl, E. W. Thulstrup]
+title: "Why is azulene blue and anthracene white? A simple MO picture"
+journal: Tetrahedron
+volume: 32
+number: 2
+year: 1976
+pages: 205-209
+doi: 10.1016/0040-4020(76)87002-0
+open: false
+note: "We read only the record of the paper."
+uses:
+  Q1/12: "The question why azulene is blue, which the chapter answers with the squares of two functions."
