@@ -27,7 +27,7 @@ symbols:
     concept: ""
     volume: I1/02-why-salts-have-their-formulas
     local: false
-  - latex: \Delta_\mathrm{L}H
+  - latex: \Delta H_\mathrm{latt}
     macro: ""
     meaning: 'lattice enthalpy, always positive'
     concept: lattice-enthalpy

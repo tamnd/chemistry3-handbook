@@ -123,7 +123,7 @@ Electron thứ nhất rời đi từ 3p ở nhôm và từ 3s ở magnesium. Ele
 :::
 
 ::: solution exr:tre-second-of-aluminium
-Magnesium có hai electron trong 3s. Nhôm có cũng hai electron ấy và thêm một electron trong 3p. Electron cuối này ở xa hơn một chút, và hai electron kia đứng chắn một phần giữa đường. Vậy nó rẻ.
+Magnesium có hai electron trong 3s. Nhôm cũng có hai electron ấy và thêm một electron trong 3p. Electron cuối này ở xa hơn một chút, và hai electron kia đứng chắn một phần giữa đường. Vậy nó rẻ.
 
 Khi nó đã đi, lớp ngoài cùng của $\ce{Al+}$ là 3s với hai electron, và của $\ce{Mg+}$ là 3s với một electron. Bây giờ orbital là một, và ở cả hai có mười electron đứng giữa. Chỉ có điện tích cộng khác nhau, 13 so với 12. Vậy electron thứ hai của nhôm đắt hơn. Chỗ lõm ấy không phải là một bí mật của nhôm. Nó thuộc về orbital.
 :::
