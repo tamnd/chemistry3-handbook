@@ -1,0 +1,11 @@
+key: cooks2011
+type: web
+authors: [R. Graham Cooks, Hao Chen, Zheng Ouyang, Andy Tao, Yu Xia, Lingjun Li]
+title: "Mass Spectrum Interpretation, lecture 7 of a short course on mass spectrometry"
+publisher: Purdue University
+year: 2011
+url: https://engineering.purdue.edu/BioMS/Pdf/Lecture%20Notes%20for%20MS%20Short%20Course/L7_EI%20Fragmenation%20mechanism.pdf
+accessed: 2026-12-23
+open: true
+uses:
+  A2/04: Which molecules keep their molecular ion (weak in straight alkanes, strong in rings of benzene), and that the larger of two radicals leaves more often.

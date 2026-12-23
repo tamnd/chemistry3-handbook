@@ -16,7 +16,7 @@ Hãy viết ra trước khi bắt đầu. Tôi nghĩ con số của tôi sẽ l�
 
 ::: lab lab:low-weigh-the-area (Một entropy từ những ô vuông) {kind=activity kit=kitchen,measuring adult=true materials="paper 2 pieces, pocket-scale 1 piece"}
 
-Bạn vẽ một đường cong, đếm các ô vuông dưới nó, rồi biến số đếm thành một entropy. Việc này mất 45 phút. Ở phần thứ hai, phần mà bạn có thể bỏ qua, bạn cân diện tích ấy.
+Bạn vẽ một nét cong, đếm các ô vuông dưới nó, rồi biến số đếm thành một entropy. Việc này mất 45 phút. Ở phần thứ hai, phần mà bạn có thể bỏ qua, bạn cân diện tích ấy.
 
 ::: safety
 
@@ -31,8 +31,8 @@ Bạn vẽ một đường cong, đếm các ô vuông dưới nó, rồi biến
 
 1. Vẽ một đoạn 12 cm sang phải, cho nhiệt độ từ 0 K đến 300 K. Một xentimét là 25 K.
 2. Vẽ một đoạn 8 cm lên trên, cho $C_p/T$ từ 0 đến 0,8 J/(mol K²). Một xentimét là 0,1.
-3. Chấm 19 điểm của bảng dưới đây, rồi vẽ một đường cong trơn qua chúng. Bắt đầu từ không, và cho đường cong đi vào chỗ ấy thật thoải.
-4. Đếm những ô nguyên nằm dưới đường cong. Với những ô bị đường cong cắt qua, ghi xem mấy phần mười của mỗi ô nằm dưới nó. Cộng tất cả lại.
+3. Chấm 19 điểm của bảng dưới đây, rồi vẽ một nét cong trơn qua chúng. Bắt đầu từ không, và cho nét cong đi vào chỗ ấy thật thoải.
+4. Đếm những ô nguyên nằm dưới nét cong. Với những ô bị nét cong cắt qua, ghi xem mấy phần mười của mỗi ô nằm dưới nó. Cộng tất cả lại.
 
 | $T$, K | $C_p/T$ | $T$, K | $C_p/T$ | $T$, K | $C_p/T$ |
 | --- | --- | --- | --- | --- | --- |
@@ -46,8 +46,8 @@ Bạn vẽ một đường cong, đếm các ô vuông dưới nó, rồi biến
 
 **Phần thứ hai: cân.** Phần này cần một cái cân bỏ túi hiện đến 0,01 g.
 
-5. Chép đường cong sang tờ giấy thứ hai. Cắt cả hình chữ nhật 12 cm × 8 cm ra và cân nó.
-6. Cắt dọc theo đường cong. Cân mảnh giấy nằm dưới nó.
+5. Chép nét cong sang tờ giấy thứ hai. Cắt cả hình chữ nhật 12 cm × 8 cm ra và cân nó.
+6. Cắt dọc theo nét cong. Cân mảnh giấy nằm dưới nó.
 
 :::
 

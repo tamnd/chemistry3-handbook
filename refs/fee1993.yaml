@@ -1,0 +1,15 @@
+key: fee1993
+type: article
+authors: [M. S. Fee, A. P. Mills Jr., S. Chu, E. D. Shaw, K. Danzmann, R. J. Chichester, D. M. Zuckerman]
+title: Measurement of the positronium 1³S₁-2³S₁ interval by continuous-wave two-photon excitation
+journal: Physical Review Letters
+volume: 70
+number: 10
+year: 1993
+pages: 1397-1400
+doi: 10.1103/PhysRevLett.70.1397
+accessed: 2026-12-23
+open: false
+note: We read the abstract. The step from the first to the second level of positronium is 1 233 607 216.4 MHz.
+uses:
+  Q1/01: The measured step of positronium, against the law with the reduced mass.
