@@ -18,6 +18,7 @@ Read this first. The lab uses only cold water, but water on the floor, a bucket 
 
 - **The water:** cold water only.
 - **The jug:** take one of plastic, because wet hands drop things and broken glass cuts.
+- **Eyes:** cold water needs no safety glasses, because nothing burns, breaks or flies.
 - **The phone:** it lies away from the basin and is not on a cable.
 - **The floor:** spilled water on the floor is wiped up at once, because a wet floor is slippery.
 - **The bucket:** it holds at most 5 L, never stands where a small child can reach it, and is emptied at once onto the plants or into the sink, because a small child can drown in a few centimetres of water.

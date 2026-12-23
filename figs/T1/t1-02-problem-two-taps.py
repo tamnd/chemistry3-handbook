@@ -24,7 +24,7 @@ assert a(100) == 10 and b(80) == 7 and abs(a(60) - b(60)) < 1e-12
 def way(c):
     page(c, FULL, H)
     f = ph.Frame(c, (0, 106), (0, 11), box=(1.6, 1.2, 11.2, 6.1))
-    f.axes("time", "water in the jug", "s", "L", xticks=range(0, 101, 20), yticks=range(0, 11, 2))
+    f.axes("time", "volume", "s", "L", xticks=range(0, 101, 20), yticks=range(0, 11, 2))
     c.path([f(0, a(0)), f(100, a(100))], color=WATER, width=1.6)
     c.path([f(0, 3), f(80, 7), f(100, 7)], color=SUGAR, width=1.6)
     words(c, *f(102, 10), "A", pos="right", colour=WATER, size="large")

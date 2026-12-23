@@ -16,7 +16,7 @@ assert OPEN * 4 == 500
 def way(c):
     page(c, FULL, H)
     f = ph.Frame(c, (0, 6.5), (0, 850), box=(1.75, 1.2, 9.4, 6.2))
-    f.axes("time", "water in the jug", "s", "mL", xticks=range(7), yticks=(0, 125, 250, 375, 500, 625, 750))
+    f.axes("time", "volume", "s", "mL", xticks=range(7), yticks=(0, 125, 250, 375, 500, 625, 750))
     for q, colour in ((OPEN, WATER), (HALF, GREY)):
         c.path([f(0, 0), f(6, 6 * q)], color=colour, width=1.3)
         for t in range(7):

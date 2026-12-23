@@ -100,7 +100,7 @@ The meter in the cellar adds up all water since the day when it was put in, so (
 
 *(b)* 1 ppm is 0.0001 percent, so it is 0.00006 percent. This is why nobody writes it as a percentage.
 
-*(c)* The chlorine is $0.0006/70.9 = \num{8.46e-6}$ mol, and the water is $1000/18.0 = 55.6$ mol. The second number divided by the first one is 6.6 million.
+*(c)* The chlorine is $0.0006/70.9 = \qty{8.46e-6}{mol}$, and the water is $1000/18.0 = 55.6$ mol. The second number divided by the first one is 6.6 million.
 
 *(d)* One part in 1.7 million is a share of the *mass*. A molecule of \ce{Cl2} weighs 3.9 times as much as one of water. So you need 3.9 times fewer of them for the same mass, and $1.7 \times 3.9 = 6.6$.
 :::
@@ -144,9 +144,9 @@ The meter in the cellar adds up all water since the day when it was put in, so (
 :::
 
 ::: solution exr:ucf-hose
-*(a)* 15 L/min are $\num{2.5e-4}$ m³ in a second. The opening has $\pi/4 \times (0.019)^2 = \num{2.84e-4}$ m². The speed is $2.5/2.84 = 0.88$ m/s.
+*(a)* 15 L/min are $\qty{2.5e-4}{m^3}$ in a second. The opening has $\pi/4 \times (0.019)^2 = \qty{2.84e-4}{m^2}$. The speed is $2.5/2.84 = 0.88$ m/s.
 
-*(b)* The opening of the nozzle has $\num{2.83e-5}$ m², so the speed is 8.8 m/s. With the rule: the width is $19/6 = 3.17$ times smaller, the area is 10.0 times smaller, so the speed is 10.0 times larger.
+*(b)* The opening of the nozzle has $\qty{2.83e-5}{m^2}$, so the speed is 8.8 m/s. With the rule: the width is $19/6 = 3.17$ times smaller, the area is 10.0 times smaller, so the speed is 10.0 times larger.
 
 *(c)* The water has 20 m to go, and $20/0.88 = 23$ s.
 
