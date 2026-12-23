@@ -3081,6 +3081,36 @@ entries:
     home: I1
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: hydration enthalpy
+    vi: enthalpy hydrat hoá
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radius ratio
+    vi: tỉ số kích thước
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: rock salt structure
+    vi: kiểu mạng muối mỏ
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: zinc blende structure
+    vi: kiểu mạng sphalerit
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fluorite structure
+    vi: kiểu mạng fluorit
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: compressibility
+    vi: độ nén
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # I2 Coordination Chemistry
   - en: coordination complex
     vi: phức chất
