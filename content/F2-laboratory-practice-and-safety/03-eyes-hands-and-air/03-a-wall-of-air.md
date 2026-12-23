@@ -124,7 +124,7 @@ After $1/A$ hours $1/\mathrm{e}$ is left, about 37 percent. After $4.6/A$ hours 
 Suppose that 10 mL of acetone have evaporated in a room of 60 m³. How much of the air is acetone, and how long until 1 percent of it is left?
 
 The mass is $\qty{10}{mL} \times \qty{0.784}{g/mL} = \qty{7.84}{g}$, and with 58.08 g/mol this is 0.135 mol. A mole of a gas takes about 24.5 L at 25 °C, so the vapour without any air would fill 3.3 L. In 60,000 L that is
-$$ \frac{\qty{3.3}{L}}{\qty{60000}{L}} = 5.5 \times 10^{-5}, $$
+$$ \frac{\qty{3.3}{L}}{\qty{60000}{L}} = \qty{5.5}{} \times 10^{-5}, $$
 and that is 55 parts in a million, or 55 ppm.
 
 Now the time. We need $\mathrm{e}^{-At} = 0.01$, so $At = \ln 100 = 4.6$.

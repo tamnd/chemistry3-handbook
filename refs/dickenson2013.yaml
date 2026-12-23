@@ -1,0 +1,13 @@
+key: dickenson2013
+type: article
+authors: [Gareth D. Dickenson, Ming Li Niu, Edcel J. Salumbides, Jacek Komasa, Kjeld S. E. Eikema, Krzysztof Pachucki, Wim Ubachs]
+title: "Fundamental vibration of molecular hydrogen"
+journal: Physical Review Letters
+volume: 110
+year: 2013
+pages: "193601"
+doi: 10.1103/PhysRevLett.110.193601
+open: true
+note: The first step of H2, HD and D2 measured with lasers in a beam. We read the table of results in the preprint, arXiv:1304.6390.
+uses:
+  Q1/04: "The measured first step of H2, 4161.166 per centimetre."

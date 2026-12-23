@@ -362,7 +362,82 @@ entries:
     home: S14
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  # S15 Moles and Equations
+  - en: relative gas density
+    vi: tỉ khối của chất khí
+    home: S15
+    source: GDPT 2018
+  - en: reagent in excess
+    vi: chất dư
+    home: S15
+    source: choice of this project
+    note: "beside chất phản ứng hết, the reagent that runs out"
+  - en: theoretical yield
+    vi: khối lượng sản phẩm theo lí thuyết
+    home: S15
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: parts per million
+    vi: phần triệu
+    home: S15
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
+  - en: complex number
+    vi: số phức
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: real part
+    vi: phần thực
+    home: F1
+    source: choice of this project
+    note: "of a complex number. No textbook was opened for this term yet"
+  - en: imaginary part
+    vi: phần ảo
+    home: F1
+    source: choice of this project
+    note: "of a complex number, the number that stands with i. No textbook was opened for this term yet"
+  - en: amplitude
+    vi: biên độ
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: beat
+    vi: phách
+    home: F1
+    source: choice of this project
+    note: "the sum of two tones that swells and fades. No textbook was opened for this term yet"
+  - en: superposition
+    vi: sự chồng chập
+    home: F1
+    source: choice of this project
+    note: "of waves. No textbook was opened for this term yet"
+  - en: square wave
+    vi: sóng vuông
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: splitting
+    vi: sự tách
+    home: F1
+    source: choice of this project
+    note: "of a line of a spectrum into several. No textbook was opened for this term yet"
+  - en: aliasing
+    vi: sự chồng phổ
+    home: F1
+    source: choice of this project
+    note: "a tone outside the window appears at a false place inside it. No textbook was opened for this term yet"
+  - en: Nyquist frequency
+    vi: tần số Nyquist
+    home: F1
+    source: choice of this project
+    note: "half the number of readings in a second. No textbook was opened for this term yet"
+  - en: Lorentzian line
+    vi: vạch Lorentz
+    home: F1
+    source: choice of this project
+    note: "the shape of the line of a tone that fades. No textbook was opened for this term yet"
   - en: slope
     vi: độ dốc
     home: F1
@@ -395,6 +470,56 @@ entries:
     home: F1
     source: GDPT 2018
     note: the word of school geometry; the handbook uses it for the angle between two planes of bonds too
+  - en: eigenvalue
+    vi: giá trị riêng
+    home: F1
+    source: choice of this project
+    note: "the number that belongs to a direction a matrix keeps. No textbook was opened for this term yet"
+  - en: eigenvector
+    vi: vectơ riêng
+    home: F1
+    source: choice of this project
+    note: "the text of F1 also says mũi tên giữ nguyên hướng. No textbook was opened for this term yet"
+  - en: determinant
+    vi: định thức
+    home: F1
+    source: choice of this project
+    note: "the word that stands in Slater determinant too. No textbook was opened for this term yet"
+  - en: symmetric stretch
+    vi: dao động kéo dãn đối xứng
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: antisymmetric stretch
+    vi: dao động kéo dãn phản đối xứng
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: bending vibration
+    vi: dao động uốn
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: coupling
+    vi: sự ghép
+    home: F1
+    source: choice of this project
+    note: "of two pendulums, of two motions or of two orbitals. No textbook was opened for this term yet"
+  - en: vector product
+    vi: tích có hướng
+    home: F1
+    source: choice of this project
+    note: "the word of school mathematics for a × b. No textbook was opened for this term yet"
+  - en: triple product
+    vi: tích hỗn tạp
+    home: F1
+    source: choice of this project
+    note: "a · (b × c). No textbook was opened for this term yet"
+  - en: fractional coordinates
+    vi: toạ độ phân số
+    home: F1
+    source: choice of this project
+    note: "shares of the edges of a unit cell. No textbook was opened for this term yet"
   - en: normal mode
     vi: mode chuẩn
     home: F1
@@ -487,6 +612,71 @@ entries:
     home: F2
     source: choice of this project
     note: "something went wrong and nobody was hurt. No textbook was opened for this term yet"
+  - en: signal word
+    vi: từ cảnh báo
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the two words are Nguy hiểm and Cảnh báo. The circular was read in a copy that is not on a page of the government"
+  - en: hazard statement
+    vi: câu cảnh báo nguy cơ
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the text says câu cảnh báo for short. The sentences H200 to H420 are those of the circular, with the spelling of this project. H272 and H304 are fuller than in the circular, and the notes of F2 Chapter 2 say why"
+  - en: precautionary statement
+    vi: câu phòng ngừa
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the P sentences are translations of this project"
+  - en: safety data sheet
+    vi: phiếu an toàn hoá chất
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the text says tờ phiếu for short. A section of a sheet is phần, and Mục is a section of the book"
+  - en: flash point
+    vi: điểm chớp cháy
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "closed cup is cốc kín, open cup is cốc hở"
+  - en: flammable range
+    vi: khoảng bắt cháy
+    home: F2
+    source: choice of this project
+    note: "its ends are giới hạn dưới and giới hạn trên. No textbook was opened for this term yet"
+  - en: undiluted
+    vi: chưa pha loãng
+    home: F2
+    source: choice of this project
+    note: "an acid as it is sold for a laboratory. No textbook was opened for this term yet"
+  - en: personal protective equipment
+    vi: phương tiện bảo vệ cá nhân
+    home: F2
+    source: choice of this project
+    note: "the text says đồ bảo hộ for short. Safety glasses are kính bảo hộ gọng, goggles are kính bảo hộ kín. No textbook was opened for this term yet"
+  - en: breakthrough time
+    vi: thời gian thấm qua
+    home: F2
+    source: choice of this project
+    note: "of a glove; permeation is sự thấm. No textbook was opened for this term yet"
+  - en: fume hood
+    vi: tủ hút
+    home: F2
+    source: choice of this project
+    note: "its sash is cửa kính, its baffle is vách chắn, its opening is cửa tủ. No textbook was opened for this term yet"
+  - en: face speed
+    vi: tốc độ khí ở cửa tủ
+    home: F2
+    source: choice of this project
+    note: "the mean speed of the air in the opening of a hood. No textbook was opened for this term yet"
+  - en: air change
+    vi: lần thay khí
+    home: F2
+    source: choice of this project
+    note: "once the volume of a room, in fresh air. No textbook was opened for this term yet"
+  - en: hierarchy of controls
+    vi: thứ bậc các biện pháp kiểm soát
+    home: F2
+    source: choice of this project
+    note: "the text says cái thang, and bậc for one step. No textbook was opened for this term yet"
   # F3 Measurement and Statistics for Chemists
   - en: measurand
     vi: đại lượng đo
@@ -532,6 +722,11 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: blank
+    vi: mẫu trắng
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: repeatability
     vi: độ lặp lại
     home: F3
@@ -2032,6 +2227,66 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: zeroth law of thermodynamics
+    vi: định luật thứ không của nhiệt động lực học
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermal effusivity
+    vi: hệ số thấm nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: touch factor
+    vi: hệ số chạm
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: gas thermometer
+    vi: nhiệt kế khí
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Boltzmann constant
+    vi: hằng số Boltzmann
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: open system
+    vi: hệ mở
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: closed system
+    vi: hệ kín
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isolated system
+    vi: hệ cô lập
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: equation of state
+    vi: phương trình trạng thái
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: extensive quantity
+    vi: đại lượng quảng tính
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: intensive quantity
+    vi: đại lượng cường tính
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: state of a system
+    vi: trạng thái của một hệ
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
@@ -2247,6 +2502,11 @@ entries:
     note: "No textbook was opened for this term yet"
   - en: sampling error
     vi: sai số lấy mẫu
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: sampling constant
+    vi: hằng số lấy mẫu
     home: A1
     source: choice of this project
     note: "No textbook was opened for this term yet"

@@ -22,7 +22,7 @@ It feels slow, and for a proton step it is slower than writing the answer from m
 
 How do you get the product out of an arrow? Read each arrow as an order to a person with a pencil and an eraser. An order has two parts: *take this pair away from here*, and *put it down there*. @fig:psh-orders does it for ammonia and chloromethane.
 
-::: figure fig:psh-orders {fig=o1-04-break-this-make-that width=1}
+::: figure fig:psh-orders {fig=o1-04-break-this-make-that width=1 interactive=product-from-arrow}
 Two arrows, read as two orders. Do what they say, change nothing else, and the product stands on the paper.
 :::
 

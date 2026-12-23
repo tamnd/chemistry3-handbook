@@ -1,0 +1,34 @@
+code: P1
+title: "Hoá học đại cương: Cấu tạo chất"
+description: >-
+  Chưa ai nhìn thấy nguyên tử bằng mắt thường, vậy vì sao người ta tin là có nguyên tử? Tập này bắt đầu từ mối nghi ngờ ấy và trả lời bằng thí nghiệm. Bạn đếm nguyên tử bằng một viên pin và một cái đồng hồ, bạn đọc ánh sáng của hydrogen như đọc mã vạch, và bạn tìm ra điều gì giữ muối, nước và đồng gắn lại với nhau. Rồi bạn cầm một công thức, đoán trước hình dạng của phân tử và sức hút của nó lên các phân tử bên cạnh, và so câu trả lời với những gì người khác đã đo. Ở mỗi bước, câu hỏi vẫn là một: làm sao ta biết?
+slug: general-chemistry-the-structure-of-matter
+level: undergraduate
+year: 1
+budget: 832
+prerequisites: [S18]
+math3: []
+phys3: []
+cas: [65, 78]
+units: SI
+lean_lib: P1
+status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
+chapters:
+  - 01-who-has-seen-an-atom
+  - 02-counting-by-weighing
+  - 03-who-runs-out-first
+  - 04-what-is-inside
+  - 05-the-bar-code-of-light
+  - 06-an-electron-is-not-a-planet
+  - 07-why-does-the-table-have-this-shape
+  - 08-pull-and-shield
+  - 09-give-share-or-pool
+  - 10-dots-that-predict
+  - 11-why-is-water-bent
+  - 12-the-magnet-and-the-liquid-oxygen
+  - 13-the-crowd-in-the-box
+  - 14-sticky-molecules
+source: content/P1-general-chemistry-the-structure-of-matter/volume.yaml
+source_hash: db440aa6
+translator: agent:vi-2026-12
+reviewed_by: ""
