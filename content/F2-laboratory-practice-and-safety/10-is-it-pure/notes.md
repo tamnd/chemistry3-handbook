@@ -24,7 +24,7 @@ Chapter 7 makes a solid purer with a hot solvent, and Chapter 9 has the plate, w
 
 ## Other books
 
-The pharmacopoeia of Japan can be read free of charge. Its pages on the melting point say how fine the powder has to be, how high it stands in the tube and how fast the bath may climb, and they are an example of how exactly a method can be written [@jp2016]. The WebBook of NIST lists the melting points and the heats of melting of thousands of substances with the source of each value, so that you see how far they disagree [@linstrom2026]. The collection of 2014 is a table with 28 645 rows for anybody who wants to count [@bradley2014]. The two pages on the history are a quick and pleasant read [@jensen2009].
+The pharmacopoeia of Japan can be read free of charge. Its pages on the melting point say how fine the powder has to be, how high it stands in the tube and how fast the bath may climb, and they are an example of how exactly a method can be written [@jp2016]. The WebBook of NIST lists the melting points and the heats of melting of thousands of substances with the source of each value, so that you see how far they disagree [@linstrom2026]. The collection of 2014 is a table with 28,645 rows for anybody who wants to count [@bradley2014]. The two pages on the history are a quick and pleasant read [@jensen2009].
 
 ## Talk about it
 

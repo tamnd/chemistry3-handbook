@@ -1,0 +1,11 @@
+key: zhu2022
+type: web
+authors: [Jiangong Zhu, Yixiu Wang, Yuan Huang, R. Bhushan Gopaluni, Yankai Cao, Michael Heere, Martin J. Mühlbauer, Liuda Mereacre, Haifeng Dai, Xinhua Liu, Anatoliy Senyshyn, Xuezhe Wei, Michael Knapp, Helmut Ehrenberg]
+title: Data-driven capacity estimation of commercial lithium-ion batteries from voltage relaxation (datasets)
+publisher: Zenodo
+year: 2022
+doi: 10.5281/zenodo.6405084
+url: "https://zenodo.org/records/6405084"
+accessed: 2026-12-23
+open: true
+note: CC BY 4.0. Dataset 2 has 55 cells of one type with nickel, cobalt and manganese, charged and discharged at 25, 35 and 45 degrees C until about 2500 mAh are left.

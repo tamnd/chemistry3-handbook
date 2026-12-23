@@ -1,0 +1,42 @@
+title: Families
+budget: 35
+concepts: [noble-gas, alkali-metal, halogen, displacement-of-a-halogen]
+figures:
+  - s13-11-two-rows-of-dots
+  - s13-11-what-is-left-of-air
+  - s13-11-air-in-hundred-balls
+  - s13-11-alone-or-in-pairs
+  - s13-11-three-views-argon
+  - s13-11-misconception-happy-gas
+  - s13-11-new-column
+  - s13-11-boiling-of-noble-gases
+  - s13-11-where-you-meet-them
+  - s13-11-cut-sodium
+  - s13-11-metal-on-water-frames
+  - s13-11-behind-the-screen
+  - s13-11-sodium-water-balls
+  - s13-11-melting-down-the-group
+  - s13-11-foretell-the-next-one
+  - s13-11-four-halogens
+  - s13-11-states-at-room
+  - s13-11-temperature-and-state
+  - s13-11-salts-of-the-halogens
+  - s13-11-who-pushes-whom
+  - s13-11-displacement-chooser
+  - s13-11-opposite-ways
+  - s13-11-near-and-far-electron
+  - s13-11-price-to-lose-price-to-take
+  - s13-11-order-of-metals
+  - s13-11-hydrogen-three-places
+  - s13-11-helium-two-is-full
+  - s13-11-iron-against-sodium
+  - s13-11-middle-of-the-table
+  - s13-11-last-of-each-family
+  - s13-11-lab-drops-that-fade
+  - s13-11-lab-straight-line
+  - s13-11-problem-unknown-family
+  - s13-11-problem-nine-glasses
+  - s13-11-summary-three-families
+sims: []
+data: [F3/rayleigh-1894, S13/element-cards]
+sources: [rayleigh1894, rayleigh1895, rayleighramsay1895, nobelrayleigh1904, noaa1976, pubchemelements2026, pubchem2026, clark2023halogens, lower2020activity, cox1989, taber1998, taber2003, narayana2024, wikipediaoganesson2026, poisoncontrol2026, kasilo1991]

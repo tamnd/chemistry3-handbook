@@ -1,7 +1,7 @@
 ---
 title: Khối lượng mol và công thức
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/03-molar-mass-and-formula.md
-source_hash: f485e737
+source_hash: 9d8681e3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
