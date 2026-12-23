@@ -14,7 +14,7 @@ Có hai thứ ánh sáng trông trắng, hoặc gần trắng: ánh sáng của 
 
 Hãy viết dự đoán trước khi bắt đầu. Ánh sáng của đèn có ______ màu, ánh sáng của nến có ______. Chỗ khác nhau giữa chúng là ______.
 
-::: lab lab:lin-spectroscope (Trong ánh sáng trắng có những màu nào?) {kind=home kit=kitchen,light materials="diffraction-film 1 miếng, old-disc 1 chiếc, candle 1 cây, led 1 chiếc, water" adult=true}
+::: lab lab:lin-spectroscope (Trong ánh sáng trắng có những màu nào?) {kind=home kit=kitchen,light materials="diffraction-film 1 piece, old-disc 1 piece, candle 1 piece, led 1 piece, water" adult=true}
 
 Bạn dựng một chiếc hộp, nhìn qua nó vào ba thứ ánh sáng, và đo xem các màu nằm ở đâu. Hãy dành cho việc này một buổi tối, có người lớn bên cạnh. Đọc hết khung an toàn rồi mới bắt đầu.
 

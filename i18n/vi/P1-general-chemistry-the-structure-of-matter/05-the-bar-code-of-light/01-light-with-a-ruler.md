@@ -52,7 +52,7 @@ Một tấm bìa, một cái khe, một cái đĩa và một cây thước, nhì
 
 Nếu bạn thử với cái đĩa của mình, hãy dùng đèn, không bao giờ dùng mặt trời hay tia laser. Hãy để đĩa nguyên vẹn: đĩa vỡ có cạnh sắc như dao.
 
-## Từ sóng radio đến tia gamma {#sec:lin-from-radio-to-gamma}
+## Từ sóng vô tuyến đến tia gamma {#sec:lin-from-radio-to-gamma}
 
 Trong chân không, mọi loại ánh sáng có cùng một tốc độ, $\const{c}$. Mỗi giây có $\nu$ sóng rời ngọn đèn, mỗi sóng dài $\lambda$. Vậy sau một giây, đầu sóng đã đi được $\nu$ lần $\lambda$:
 $$ c = \lambda\,\nu. $$ {#eq:lin-speed}
@@ -66,7 +66,7 @@ Những màu bạn thấy nằm trong các bước sóng từ chừng 380 nm, m�
 Ánh sáng ở mọi bước sóng. Ở đây màu đỏ nằm bên trái, khác với các dải khác trong sách, vì sóng ngắn dần về bên phải. Mỗi vạch chia ở thang dưới ngắn hơn vạch bên trái nó mười lần. Các chữ cho biết ánh sáng ấy làm gì với vật chất. Ranh giới giữa các tên là quy ước, không phải định luật của tự nhiên, và mỗi cuốn sách vẽ chúng ở một chỗ khác.
 :::
 
-Nhà hoá học dùng gần như tất cả, và mỗi phần trả lời một câu hỏi khác. Sóng radio tìm ra các nguyên tử hydrogen của một phân tử đặt trong nam châm mạnh. Tia hồng ngoại cho biết những nguyên tử nào liên kết với nhau. Tia X đo xem các nguyên tử nằm ở đâu trong tinh thể. Ánh sáng nhìn thấy và tia tử ngoại trò chuyện với các electron ngoài cùng, mà chính những electron này tạo ra liên kết. Vì vậy chương này ở lại trong ô cửa nhỏ ấy và một chút hai bên.
+Nhà hoá học dùng gần như tất cả, và mỗi phần trả lời một câu hỏi khác. Sóng vô tuyến tìm ra các nguyên tử hydrogen của một phân tử đặt trong nam châm mạnh. Tia hồng ngoại cho biết những nguyên tử nào liên kết với nhau. Tia X đo xem các nguyên tử nằm ở đâu trong tinh thể. Ánh sáng nhìn thấy và tia tử ngoại trò chuyện với các electron ngoài cùng, mà chính những electron này tạo ra liên kết. Vì vậy chương này ở lại trong ô cửa nhỏ ấy và một chút hai bên.
 
 ## Ba ngọn đèn {#sec:lin-three-lamps}
 

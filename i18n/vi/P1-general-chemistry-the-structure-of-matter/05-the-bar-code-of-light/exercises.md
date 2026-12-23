@@ -128,7 +128,7 @@ Bạn muốn biết năng lượng ion hoá của hydrogen, và tất cả nhữ
 Ion $\ce{He+}$ có những vạch nằm gần như trùng với các vạch của hydrogen. Chính điều đó đã làm Rydberg nhầm (@sec:lin-one-electron-two-protons).
 
 1. Những bước nhảy ấy của ion kết thúc ở mức nào, và bắt đầu từ những mức nào? Hãy chỉ ra bằng @eq:lin-one-electron.
-2. Giữa hai vạch như thế luôn có thêm một vạch nữa. Hãy tính vạch nằm giữa vạch đỏ và vạch lam lục.
+2. Giữa hai vạch như thế luôn có thêm một vạch nữa. Hãy tính vạch nằm giữa vạch đỏ và vạch lục lam.
 3. Hai năng lượng ion hoá là 54,4178 eV và 13,5984 eV [@sansonetti2005]. Bốn lần số thứ hai không bằng số thứ nhất. Hãy tính bước sóng vạch của ion nằm cạnh vạch đỏ của hydrogen, vạch có 656,46 nm trong chân không. Vạch nào trong hai vạch ngắn hơn, và ngắn hơn bao nhiêu?
 4. Hạt nhân cũng chuyển động một chút, vì electron kéo nó. Trong công thức, điều này cho thừa số $1/(1 + m_\mathrm{e}/M)$, với $M$ là khối lượng hạt nhân. Nó có giải thích được kết quả của bạn không? Khối lượng hai hạt nhân gấp 1836,15 và 7294,30 lần khối lượng electron.
 5. Bây giờ lấy hydrogen nặng, có hạt nhân nặng gấp 3670,48 lần electron. Vạch đỏ của nó cách vạch đỏ của hydrogen thường bao xa?
