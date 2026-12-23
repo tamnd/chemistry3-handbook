@@ -12,7 +12,7 @@ They ate fish. By November 1956 a group at Kumamoto University could say that a 
 Minamata in six steps, from the first patient to the clean bay. Between the finding of 1956 and the end of the source lie more than ten years.
 :::
 
-In 1959 the physicians of the factory did a test of their own. They gave ten cats food with waste from the acetaldehyde plant, and the cats fell ill. The findings on one of them, number 717, were never published [@eto2001]. In 1965 the same illness came to the river Agano, below another factory. Only in 1968 did the government say it aloud: the cause was methylmercury, a by-product in both factories, and it had gone from the water into fish and from fish into people [@minamata2002].
+In 1959 the physicians of the factory did a test of their own. They gave ten cats food with waste from the acetaldehyde plant. The findings on one of them, number 717, were not published then. When its tissue was examined again forty years later, the brain had the marks of methylmercury [@eto2001]. In 1965 the same illness came to the river Agano, below another factory. Only in 1968 did the government say it aloud: the cause was methylmercury, a by-product in both factories, and it had gone from the water into fish and from fish into people [@minamata2002].
 
 By the end of March 2001 the state had recognized 2955 patients. Up to 1990 about one and a half million cubic metres of mud were dug out or covered, and in 1997 the nets that had closed the bay came down [@minamata2002].
 
@@ -36,7 +36,7 @@ What they have in common is a firm bond to sulfur. Your enzymes and structure pr
 
 ## Up the food chain {#sec:ine-fish}
 
-How does so little in the water become so much in a fish? Bacteria in mud turn some mercury into the methyl compound. Tiny plants take it up. Tiny animals eat many of these, small fish eat many of those, and at each step the water leaves the body and the methylmercury stays.
+How does so little in the water become so much in a fish? Bacteria in mud turn some mercury into the methyl compound. Tiny plants take it up. Tiny animals eat many of these, small fish eat many of those. An animal burns most of its food or gives it back, but the methylmercury of all this food stays in its body. So at each step there is more of it in every gram.
 
 ::: figure fig:ine-food-chain {fig=i1-13-up-the-food-chain width=1}
 Methylmercury in one lake, Little Rock Lake, each time as a multiple of what the water has. The bars have one length for each factor of ten. The measured factors are rounded powers of ten. Data: [@atsdrmercury2024].
@@ -51,7 +51,7 @@ Now do not draw the wrong conclusion. Fish is good food. It has what a growing b
 The mercury of a factory pipe is mostly history. The mercury in the air is not.
 
 ::: figure fig:ine-in-the-air {fig=i1-13-mercury-in-the-air width=1}
-Left, mercury from the mines of the world, by year. Right, where the 2220 t came from that people let into the air in 2015. The estimate runs from 2000 to 3820 t. Data: [@usgsds140; @atsdrmercury2024].
+Left, mercury from the mines of the world, by year. Right, where the 2220 t came from that people let into the air in 2015. All 2220 t are an estimate and not a count. Data: [@usgsds140; @atsdrmercury2024].
 :::
 
 The largest part comes from small gold mines, where people work without machines and often without a choice. Mercury helps them to get at the gold, and its vapour goes into the lungs of those who work there, and of the families who live beside it. Methods without mercury exist. They are safer for the miners and for the river [@epagoldmining2026].

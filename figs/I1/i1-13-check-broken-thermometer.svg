@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.54pt" height="190.87pt" viewBox="0 0 351.54 190.87">
 <!-- figure i1-13-check-broken-thermometer from figs/I1/i1-13-poisons.py, function broken; fig:ine-check-thermometer -->
-<metadata id="m3-figure">{"name": "i1-13-check-broken-thermometer", "source": "figs/I1/i1-13-poisons.py", "function": "broken", "labels": ["fig:ine-check-thermometer"], "sha256": "c618bfb16a7505909742da4749a63be1c8373753ce58e2faccc6ccef09dd8c11", "kind": "story", "alt": "Six cards with proposals of different people. A: fetch the vacuum cleaner. B: everybody else and the cat leave the room. C: sweep it up with a broom. D: open the window, shut the inner doors. E: wash it down the sink. F: call the poison centre. Nothing on the cards says which are right."}</metadata>
+<metadata id="m3-figure">{"name": "i1-13-check-broken-thermometer", "source": "figs/I1/i1-13-poisons.py", "function": "broken", "labels": ["fig:ine-check-thermometer"], "sha256": "439efcf0d52bddf635a813220a188e45852503fd536649aa67c9e0a252607c09", "kind": "story", "alt": "Six cards with proposals of different people. A: fetch the vacuum cleaner. B: everybody else and the cat leave the room. C: sweep it up with a broom. D: open the window, shut the inner doors. E: wash it down the sink. F: call the poison centre. Nothing on the cards says which are right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

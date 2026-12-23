@@ -46,5 +46,5 @@ Close the book, and answer them a day from now. The section to go back to is in 
 2. Which three ions have the electrons of a mercury atom? (@sec:ine-two-below)
 3. Germanium is the witness against one reason for the inert pair. Against which one? (@sec:ine-not-ionization)
 4. How fast is the first electron of mercury, and what happens to the d electrons? (@sec:ine-outside)
-5. Why did a little mercury in the water of a bay become much in a cat? (@sec:ine-fish)
+5. Why did a little mercury in the water of a bay become much in a fish? (@sec:ine-fish)
 6. A thermometer has broken. What are the first three steps, and which three things never? (@sec:ine-thermometer)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure i1-13-treaty-of-2013 from figs/I1/i1-13-poisons.py, function treaty; fig:ine-treaty -->
-<metadata id="m3-figure">{"name": "i1-13-treaty-of-2013", "source": "figs/I1/i1-13-poisons.py", "function": "treaty", "labels": ["fig:ine-treaty"], "sha256": "c618bfb16a7505909742da4749a63be1c8373753ce58e2faccc6ccef09dd8c11", "kind": "story", "alt": "A line of time from 1950 to 2025. 1956: the first patient. January 2013: the text is agreed. October 2013: signed in Kumamoto. 2017: in force. September 2024: 151 countries. A bracket from 1956 to 2017 says 61 years."}</metadata>
+<metadata id="m3-figure">{"name": "i1-13-treaty-of-2013", "source": "figs/I1/i1-13-poisons.py", "function": "treaty", "labels": ["fig:ine-treaty"], "sha256": "439efcf0d52bddf635a813220a188e45852503fd536649aa67c9e0a252607c09", "kind": "story", "alt": "A line of time from 1950 to 2025. 1956: the first patient. January 2013: the text is agreed. October 2013: signed in Kumamoto. 2017: in force. September 2024: 151 countries. A bracket from 1956 to 2017 says 61 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -26,6 +26,8 @@ Two more chlorine atoms go to a dichloride: $\ce{MCl2(s) + Cl2(g) -> MCl4(l)}$. 
 *Step 2.* Let two moles of chlorine atoms bind to $\ce{MCl2}$. From the heats of formation [@wagman1968] this pays 430 kJ for tin and 213 kJ for lead.
 
 *The balance.* For tin, 243 paid and 430 back: a gain of 186 (the numbers before rounding give this last digit). For lead, 243 paid and 213 back: a loss of 30. So $\ce{SnCl4}$ stays and $\ce{PbCl4}$ falls apart, and the gas that comes free helps it on its way.
+
+The 213 kJ is not the price of two bonds. It is what is *left*. The solid $\ce{PbCl2}$ must first come apart, and its lead must give up the pair. Taking one mole of the solid into atoms costs 798 kJ. The four bonds of $\ce{PbCl4}$ then bring back about 1012 kJ, and 213 or 214 remain.
 :::
 
 ::: figure fig:ine-tin-or-lead {fig=i1-13-tin-or-lead width=1 interactive=choose-the-metal}
@@ -58,7 +60,7 @@ Go back to step 2. What pays there is the new bonds. Down a group they get longe
 The mean energy of one bond in the tetrachlorides. From silicon to lead it falls by more than a third. Data: [@wagman1968].
 :::
 
-Now both reasons are on the table. Germanium has the highest price, and its bonds, 349 kJ/mol each, can pay for it. Lead has a high price again and bonds of only 253. The two electrons are not lazy. It is that nobody offers enough for them.
+Now both reasons are on the table. Germanium has the highest price, and its bonds, 349 kJ/mol each, can pay for it. Lead has a high price again and bonds of only 253 each. The two electrons are not lazy. It is that nobody offers enough for them.
 
 ::: misconception mis:ine-pair-inert (The pair is inert because it is a full subshell)
 *"The 6s² pair is a full subshell. Full subshells are stable, so the pair takes no part in chemistry."* In Singapore, students of grades 11 and 12 used full and half-full subshells in this way to explain ionization energies [@tan2005].

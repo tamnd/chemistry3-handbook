@@ -52,7 +52,7 @@ def home(c, x, y, s):
 
 # -------------------------------------------------------------------------------------------------------------- Minamata
 @figure("i1-13-minamata", size=(FULL, 3.1), kind="story",
-        alt="A line of time from 1956 to 1997 with six numbered cards. 1, 1956: the first patient. 2, November 1956: fish from the bay is the way. 3, 1959: ten cats in the factory fall ill. "
+        alt="A line of time from 1956 to 1997 with six numbered cards. 1, 1956: the first patient. 2, November 1956: fish from the bay is the way. 3, 1959: ten cats in the factory are fed with its waste. "
             "4, 1968: the source ends and the cause is named. 5, 1974 to 1990: the mud is dug out. 6, 1997: the nets come down. The piece from 1956 to 1968 is coloured, with the words twelve years; the piece from 1974 to 1990 is marked as the cleaning.")
 def minamata(c):
     page(c, FULL, 3.1)
@@ -65,7 +65,7 @@ def minamata(c):
     c.segment((x(1956), y), (x(1997.9), y), width=2.0)
     rect(c, x(1956), y - 0.13, x(1968), y + 0.13, fill=HARM, width=0.8)
     rect(c, x(1974), y - 0.13, x(1990), y + 0.13, fill=tint(MARK, 0.55), width=0.8)
-    cards = ((1, 1956.0, "1956", "the first patient"), (2, 1956.9, "Nov 1956", "fish is the way"), (3, 1959, "1959", "ten cats fall ill"),
+    cards = ((1, 1956.0, "1956", "the first patient"), (2, 1956.9, "Nov 1956", "fish is the way"), (3, 1959, "1959", "ten cats are fed"),
              (4, 1968, "1968", "the source ends"), (5, 1982, "1974 to 1990", "the mud is dug out"), (6, 1997, "1997", "the nets come down"))
     for n, year, when, what in cards:
         i, top = (n - 1) % 3, n <= 3

@@ -75,7 +75,7 @@ Gold: 0.576, 1.224, 18 percent, about 172,800 km in one second. Silver: 0.343, 1
 
 *Silver.* $v/c = 47/137.036 = 0.343$, $\gamma = 1.065$, and the shrink is 6.1 percent.
 
-*The jeweller.* The number is for the innermost orbit, and that is about a hundredth of the size of the atom. How far two gold atoms stand apart is decided by the outer electrons. The 6s electrons draw in too, but by an amount that this formula does not know.
+*The jeweller.* The number is for the innermost orbit, and its radius is about 0.55 pm. Half the distance of two gold atoms is 144 pm, more than two hundred times as much. How far two gold atoms stand apart is decided by the outer electrons. The 6s electrons draw in too, but by an amount that this formula does not know.
 :::
 
 ::: answer exr:ine-cycle-of-thallium

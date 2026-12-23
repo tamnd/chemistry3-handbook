@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure i1-13-thallium-story from figs/I1/i1-13-poisons.py, function thallium; fig:ine-thallium -->
-<metadata id="m3-figure">{"name": "i1-13-thallium-story", "source": "figs/I1/i1-13-poisons.py", "function": "thallium", "labels": ["fig:ine-thallium"], "sha256": "c618bfb16a7505909742da4749a63be1c8373753ce58e2faccc6ccef09dd8c11", "kind": "story", "alt": "Three fields. First, 1861: a black band with one bright green line at 535 nanometres. Second, two balls of nearly one size at a gap in the wall of a cell, a potassium ion and a thallium ion. Third, 1972: a tin with a rat on its label, crossed out, with the words banned as rat bait."}</metadata>
+<metadata id="m3-figure">{"name": "i1-13-thallium-story", "source": "figs/I1/i1-13-poisons.py", "function": "thallium", "labels": ["fig:ine-thallium"], "sha256": "439efcf0d52bddf635a813220a188e45852503fd536649aa67c9e0a252607c09", "kind": "story", "alt": "Three fields. First, 1861: a black band with one bright green line at 535 nanometres. Second, two balls of nearly one size at a gap in the wall of a cell, a potassium ion and a thallium ion. Third, 1972: a tin with a rat on its label, crossed out, with the words banned as rat bait."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

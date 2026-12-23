@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure i1-13-mercury-in-the-air from figs/I1/i1-13-poisons.py, function in_the_air; fig:ine-in-the-air -->
-<metadata id="m3-figure">{"name": "i1-13-mercury-in-the-air", "source": "figs/I1/i1-13-poisons.py", "function": "in_the_air", "labels": ["fig:ine-in-the-air"], "sha256": "c618bfb16a7505909742da4749a63be1c8373753ce58e2faccc6ccef09dd8c11", "kind": "graph", "alt": "Left, a graph of mercury from the mines of the world in tonnes for each year from 1900 to 2022. It rises in steps to a peak of 10,400 in 1971 and falls to about 1000 to 4000 after 2000. Right, ten bars for the sources in the air in 2015, in tonnes: small gold mines 838, coal for power 292, cement 233, other metals 228, waste 147, coal in industry 126, large gold mines 85, plastics 58, coal in homes 56, burning wood 52."}</metadata>
+<metadata id="m3-figure">{"name": "i1-13-mercury-in-the-air", "source": "figs/I1/i1-13-poisons.py", "function": "in_the_air", "labels": ["fig:ine-in-the-air"], "sha256": "439efcf0d52bddf635a813220a188e45852503fd536649aa67c9e0a252607c09", "kind": "graph", "alt": "Left, a graph of mercury from the mines of the world in tonnes for each year from 1900 to 2022. It rises in steps to a peak of 10,400 in 1971 and falls to about 1000 to 4000 after 2000. Right, ten bars for the sources in the air in 2015, in tonnes: small gold mines 838, coal for power 292, cement 233, other metals 228, waste 147, coal in industry 126, large gold mines 85, plastics 58, coal in homes 56, burning wood 52."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

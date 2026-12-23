@@ -36,7 +36,7 @@ $$ \frac{r}{r_0} = \frac{1}{\gamma} = \sqrt{1 - (Z\alpha)^2}. $$ {#eq:ine-shrink
 
 *Zinc, $Z = 30$.* $v/c = 0.219$, $\gamma = 1.025$, and the orbit is 2.4 percent smaller.
 
-From zinc to mercury the speed grows by a factor of 2.7, and the shrink by a factor of nearly 8. That is what a square does. It is also why no one misses Einstein in the chemistry of the first four rows.
+From zinc to mercury the speed grows by a factor of 2.7, and the shrink by a factor of nearly 8. That is a little more than a square does. It is also why no one misses Einstein in the chemistry of the first four rows.
 :::
 
 ## From the inside to the outside {#sec:ine-outside}

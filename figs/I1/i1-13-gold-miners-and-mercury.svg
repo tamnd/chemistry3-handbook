@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-13-gold-miners-and-mercury from figs/I1/i1-13-poisons.py, function miners; fig:ine-gold-miners -->
-<metadata id="m3-figure">{"name": "i1-13-gold-miners-and-mercury", "source": "figs/I1/i1-13-poisons.py", "function": "miners", "labels": ["fig:ine-gold-miners"], "sha256": "c618bfb16a7505909742da4749a63be1c8373753ce58e2faccc6ccef09dd8c11", "kind": "drawing", "alt": "A grey cloud of mercury vapour stands over a village. Three arrows go from it: to a man with a helmet, to a house with a mother and a child beside it, and to a river with a fish. Under each stands what it does: tremor and weak lungs, a child whose brain is still growing, methylmercury in the fish."}</metadata>
+<metadata id="m3-figure">{"name": "i1-13-gold-miners-and-mercury", "source": "figs/I1/i1-13-poisons.py", "function": "miners", "labels": ["fig:ine-gold-miners"], "sha256": "439efcf0d52bddf635a813220a188e45852503fd536649aa67c9e0a252607c09", "kind": "drawing", "alt": "A grey cloud of mercury vapour stands over a village. Three arrows go from it: to a man with a helmet, to a house with a mother and a child beside it, and to a river with a fish. Under each stands what it does: tremor and weak lungs, a child whose brain is still growing, methylmercury in the fish."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

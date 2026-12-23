@@ -58,6 +58,6 @@ The map as you may have drawn it. The thin line is where both compounds lie equa
 - *b. The bonds.* They predict silicon, germanium, tin, lead. This is the order of the map.
 - *c. The full subshell.* It is the same for all four, so it predicts no order. A reason that cannot be wrong for any element does not explain one.
 
-**The verdict.** Reason *b* does best, and *a* helps where the sixth row begins. Four points in the right order are not many. By pure luck, one order in 24 is the right one. And the two are not independent, for the same large, tightly held 6s orbital that costs more to empty is also worse at making bonds.
+**The verdict.** Reason *b* does best, and *a* helps where the sixth row begins. Four points in the right order are not many. By pure luck, one order in 24 is the right one. The trial was not fair, either: the bond energies of reason *b* were computed from the same heats as the map, so a part of the agreement is built in. And the two reasons are not independent, for the same tightly held 6s orbital that costs more to empty is also worse at making bonds.
 
 **The next substance.** The fluorides are a good choice. Fluorine makes stronger bonds than chlorine, so reason *b* says that the point of lead should cross the line again. Bromides are the opposite case (@exr:ine-does-it-exist). A reason earns trust when it says beforehand what will be found.

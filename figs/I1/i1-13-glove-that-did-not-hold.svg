@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.24pt" height="176.47pt" viewBox="0 0 350.24 176.47">
 <!-- figure i1-13-glove-that-did-not-hold from figs/I1/i1-13-poisons.py, function glove; fig:ine-glove -->
-<metadata id="m3-figure">{"name": "i1-13-glove-that-did-not-hold", "source": "figs/I1/i1-13-poisons.py", "function": "glove", "labels": ["fig:ine-glove"], "sha256": "c618bfb16a7505909742da4749a63be1c8373753ce58e2faccc6ccef09dd8c11", "kind": "drawing", "alt": "Left, a glove as a layer between two kinds of drops above and the skin below. The blue drops stay on top. Orange drops have gone through and are inside the layer and on the skin side. Right, the rule: a glove for each substance, looked up in a table; better, another substance."}</metadata>
+<metadata id="m3-figure">{"name": "i1-13-glove-that-did-not-hold", "source": "figs/I1/i1-13-poisons.py", "function": "glove", "labels": ["fig:ine-glove"], "sha256": "439efcf0d52bddf635a813220a188e45852503fd536649aa67c9e0a252607c09", "kind": "drawing", "alt": "Left, a glove as a layer between two kinds of drops above and the skin below. The blue drops stay on top. Orange drops have gone through and are inside the layer and on the skin side. Right, the rule: a glove for each substance, looked up in a table; better, another substance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
