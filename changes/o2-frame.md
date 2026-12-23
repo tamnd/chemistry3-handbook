@@ -1,0 +1,3 @@
+- Added: the frame of volume O2, Organic Chemistry II (`status: draft`), with its 34 concepts, its signs and quantities, 34 Vietnamese terms that are choices of this project, and the shared helpers for its figures: the four moves with their colours, maps of ideas, charge maps and the shared numbers.
+- Added: drafts of the five pages in front of O2, the answers to its test and its table of signs. The six figures of these pages, the tables, the glossary, the large sheet and the credits follow with the chapters.
+- Safety: six foods for the three home labs of O2 in `style/materials.yaml`: a cinnamon stick, vanilla sugar, an almond biscuit, a cucumber, honey and raw fish, each with its amount, its allergies and its rules. No person with training has reviewed them.
