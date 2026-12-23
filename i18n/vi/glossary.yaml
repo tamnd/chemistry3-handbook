@@ -971,6 +971,11 @@ entries:
     vi: trung vị
     home: F3
     source: GDPT 2018
+  - en: median absolute deviation
+    vi: độ lệch tuyệt đối trung vị
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: histogram
     vi: biểu đồ tần số
     home: F3
@@ -986,6 +991,16 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: weighted mean
+    vi: trung bình có trọng số
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Birge ratio
+    vi: tỉ số Birge
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: interlaboratory trial
     vi: thí nghiệm liên phòng
     home: F3
@@ -996,6 +1011,21 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994, and the policy AR 07 of the accreditation office"
+  - en: isotopic abundance
+    vi: độ phổ biến đồng vị
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: isotope delta
+    vi: delta đồng vị
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard atomic weight
+    vi: nguyên tử khối chuẩn
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: mass fraction
     vi: phần khối lượng
     home: F3
@@ -4162,6 +4192,16 @@ entries:
   - en: static correlation
     vi: tương quan tĩnh
     home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: least squares
+    vi: bình phương tối thiểu
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: coefficient of determination
+    vi: hệ số xác định
+    home: F3
     source: choice of this project
     note: No school or university textbook was opened for this term yet
   - en: p-value
