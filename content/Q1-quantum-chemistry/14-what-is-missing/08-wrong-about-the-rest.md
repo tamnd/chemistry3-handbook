@@ -23,7 +23,7 @@ With more functions the energy goes down and comes to a stop at the limit of the
 ::: misconception mis:mis-average-is-enough (The average push does not make electrons keep apart)
 "In the best determinant the electrons push each other. So they already keep out of each other's way." Which part is right?
 
-The first sentence. The push is in the calculation, and it makes the cloud of each electron wider. But it is the push of a *cloud*. It is the same on the left and on the right of the nucleus, wherever the other electron may be. Both clouds are wide, and still the electrons meet as often as two people who do not know of each other (@fig:mis-they-dodge). Only electrons of equal spin keep apart, and they do it through the minus sign.
+The first sentence. The push is in the calculation, and it makes the cloud of each electron wider. But it is the push of a *cloud*. It is the same on the left and on the right of the nucleus, wherever the other electron may be. In @sec:mis-dodge you saw it for helium. Both clouds are wide, and still the electrons meet as often as two people who do not know of each other (@fig:mis-they-dodge). Only electrons of equal spin keep apart, and they do it through the minus sign.
 :::
 
 ::: misconception mis:mis-photographed (Nobody has photographed an orbital)

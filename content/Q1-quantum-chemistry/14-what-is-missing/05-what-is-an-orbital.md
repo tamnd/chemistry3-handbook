@@ -16,8 +16,8 @@ Three ways on from the best determinant. Q2 asks how good it can get and at whic
 - *Add configurations, but not all.* First the pairs, then what the pairs do to each other. The coupled clusters of @ex:mis-four-bonds belong here, and so do the methods for bonds that break. This is Volume Q3.
 - *Change the question.* The energy can also be found from the density of the electrons, one hill in three directions in place of a function of all electrons. In principle nothing is missing then. In practice one term has to be guessed, and it is the rest of this chapter in new clothes. This is Volume Q4.
 
-::: rule rule:mis-which-volume (Which volume for which question) {lean="none: advice, not a theorem"}
-Ask two things. *Are pairs broken?* If not, a length, a shape or a vibration can come from one determinant (Q2) or from the density (Q4). If yes, you need the rest, and Q3 or Q4 has it. *Do electrons have to decide?* If so, begin with more than one determinant (Q3).
+::: remark
+**Which volume for which question?** Ask two things. *Are pairs broken?* If not, a length, a shape or a vibration can come from one determinant (Q2) or from the density (Q4). If yes, you need the rest, and Q3 or Q4 has it. *Do electrons have to decide?* If so, begin with more than one determinant (Q3).
 :::
 
 There is one reason why the configurations come in such numbers, and you have seen it in helium. Put one electron at a place and let the other one pass by. The exact function has a sharp point downward where they meet, a kink (@sec:hli-distance). Orbitals are smooth there. To build a kink from smooth curves you need a great many of them (@fig:mis-cusp-of-two-electrons).

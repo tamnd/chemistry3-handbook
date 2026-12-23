@@ -13,8 +13,8 @@ From one determinant to the exact energy: what is missing, in which two kinds it
 - *Small and large.* In $\ce{N2}$ it is half a percent of the whole energy, and more than the bond (@sec:mis-one-percent).
 - *It cancels, or it does not.* When all pairs live on, most of the rest falls out of a difference. When a pair breaks, it stays (@sec:mis-does-not-cancel).
 - *Two kinds.* Electrons that dodge need many small changes. Electrons that have to decide need a second large configuration (@def:mis-static-and-dynamic).
-- *Two by two.* The exchange integral ties the two configurations of $\ce{H2}$. With it the molecule comes apart into two atoms, as it should (@law:mis-two-by-two, @ex:mis-h2-far-apart).
-- *Everything is too much.* The number of determinants is multiplied by $10^{10}$ with each new water molecule in a small set, and most of them are tiny (@rule:mis-growth, @sec:mis-most-are-tiny).
+- *Two by two.* The exchange integral ties the two configurations of $\ce{H2}$. With it the molecule comes apart into two atoms, as it should (@prop:mis-two-by-two, @ex:mis-h2-far-apart).
+- *Everything is too much.* The number of determinants is multiplied by $10^{10}$ with each new water molecule in a small set, and most of them are tiny (@prop:mis-growth, @sec:mis-most-are-tiny).
 - *An orbital is a building stone.* Filled orbitals can be turned into each other, and nothing changes that anybody could measure (@der:mis-turn).
 
 ## The formulas and their limits
@@ -35,7 +35,7 @@ Three numbers are worth knowing by heart: helium misses 1.1 eV, the bond of $\ce
 | $E_\mathrm{HF}$ | lowest energy of one determinant with any set, $E_\mathrm{h}$ | @def:mis-correlation-energy |
 | $E_\mathrm{exact}$ | exact energy without relativity, $E_\mathrm{h}$ | @def:mis-correlation-energy |
 | $E_\mathrm{corr}$ | correlation energy, never positive, $E_\mathrm{h}$ or eV | @eq:mis-correlation-energy |
-| $E_1$, $E_2$ | energy of a pair in $\psi_1$, of a pair in $\psi_2$, $E_\mathrm{h}$ | @law:mis-two-by-two |
+| $E_1$, $E_2$ | energy of a pair in $\psi_1$, of a pair in $\psi_2$, $E_\mathrm{h}$ | @prop:mis-two-by-two |
 | $K_{12}$ | exchange integral of the two orbitals, $E_\mathrm{h}$ | @eq:mis-k12 |
 | $N$, $M$ | number of electrons, number of orbitals | @eq:mis-growth |
 | $D$ | number of determinants | @eq:mis-growth |

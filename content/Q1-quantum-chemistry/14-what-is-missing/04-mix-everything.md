@@ -12,7 +12,7 @@ There are two configurations that belong together: both electrons in $\psi_1$, a
 
 Only the push between the electrons can. The energy of motion and the pull act on one electron at a time, and the two configurations differ in the places of *both* electrons. So a term with one electron finds nothing to connect. The push acts on a pair, and it can lift a pair.
 
-::: law law:mis-two-by-two (Two configurations of one pair) {concept=configuration-interaction evidence=ex:mis-h2-with-two lean="none: der:pic-one-mixing has the table; the integral is a definition"}
+::: proposition prop:mis-two-by-two (Two configurations of one pair) {concept=configuration-interaction lean="none: der:pic-one-mixing has the table; the integral is a definition"}
 Let $E_1$ and $E_2$ be the energies of a pair in the orbital $\psi_1$ and of a pair in $\psi_2$. The two configurations are tied by the exchange integral of the two orbitals,
 $$ K_{12} = \iint \psi_1(1)\,\psi_2(1)\,\frac{1}{r_{12}}\,\psi_1(2)\,\psi_2(2)\,\mathrm{d}\tau_1\,\mathrm{d}\tau_2 , $$ {#eq:mis-k12}
 and the lower energy of the mixture is
@@ -60,7 +60,7 @@ How many ways are there? Count the two directions of spin by themselves (@fig:mi
 Two electrons in two orbitals, one up and one down: 2 × 2 = 4 ways. Four electrons in four orbitals: 6 ways for the two that are up, 6 for the two that are down, 36 together.
 :::
 
-::: rule rule:mis-growth (The number of ways) {lean="none: a count with binomial coefficients"}
+::: proposition prop:mis-growth (The number of ways) {lean="none: a count with binomial coefficients"}
 A molecule has $N$ electrons, half of them up and half down, and $M$ orbitals. The number of determinants is
 $$ D = \binom{M}{N/2}^2, \qquad \binom{M}{k} = \frac{M\,(M - 1)\cdots(M - k + 1)}{k\,(k - 1)\cdots 1} . $$ {#eq:mis-growth}
 When the molecule and the set grow together, $D$ is *multiplied* by about the same factor for each new piece. It does not only add up.

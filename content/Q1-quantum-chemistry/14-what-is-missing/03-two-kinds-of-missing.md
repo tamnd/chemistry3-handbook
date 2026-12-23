@@ -33,7 +33,7 @@ The cure is another one, too. It needs no large number of small changes. It need
 ::: definition def:mis-static-and-dynamic (Dynamic and static correlation) {concept=static-correlation lean="none: names for two situations, with no sharp border"}
 What one determinant misses is called
 
-- **dynamic correlation** when one determinant is right in outline, and the rest is made of many configurations with small weights: the electrons dodge;
+- *dynamic correlation* when one determinant is right in outline, and the rest is made of many configurations with small weights: the electrons dodge;
 - **static correlation** when two or more configurations have large weights, because their energies are close together: the electrons have to decide.
 :::
 

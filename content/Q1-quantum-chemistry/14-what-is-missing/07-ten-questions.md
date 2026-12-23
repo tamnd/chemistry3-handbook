@@ -30,7 +30,7 @@ You need a pencil and a sheet of paper. In a group, write each question on a sli
 2. How much energy breaks the bond of $\ce{F2}$? The answer must be right to 0.05 eV.
 3. Why does ethene have a flat shape?
 4. Which of two forms of a molecule with 150 atoms is lower in energy? The two have the same kinds of bonds.
-5. How large is the density of liquid water at 80 °C?
+5. How large is the density of a new liquid at 80 °C?
 6. Two layers of carbon atoms lie on each other in graphite. What holds them together?
 7. How much faster does a reaction go at 40 °C than at 20 °C?
 8. A bond between two metal atoms is pulled. Is one determinant enough?
