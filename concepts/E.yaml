@@ -11,13 +11,13 @@
     vi: chất hoạt động bề mặt
   forms:
     en: [surfactants]
-  home: E1/01-soap
+  home: E1/01-soap/02-a-molecule-with-two-ends
   prerequisites: [intermolecular-force]
 - id: hard-water
   term:
     en: hard water
     vi: nước cứng
-  home: E1/01-soap
+  home: E1/01-soap/04-the-soap-that-dies
   prerequisites: [ion, solution]
 - id: demineralization
   term:
@@ -137,7 +137,7 @@
     vi: hoạt chất
   forms:
     en: [active ingredients]
-  home: E1/12-the-medicine-cabinet
+  home: E1/12-the-medicine-cabinet/01-what-is-in-a-tablet
   prerequisites: []
 - id: excipient
   term:
@@ -145,7 +145,7 @@
     vi: tá dược
   forms:
     en: [excipients]
-  home: E1/12-the-medicine-cabinet
+  home: E1/12-the-medicine-cabinet/01-what-is-in-a-tablet
   prerequisites: [active-ingredient]
 - id: dosage-form
   term:
@@ -153,7 +153,7 @@
     vi: dạng bào chế
   forms:
     en: [dosage forms]
-  home: E1/12-the-medicine-cabinet
+  home: E1/12-the-medicine-cabinet/01-what-is-in-a-tablet
   prerequisites: [active-ingredient]
 - id: ingredient-list
   term:
@@ -161,14 +161,14 @@
     vi: danh sách thành phần
   forms:
     en: [ingredient lists, list of ingredients]
-  home: E1/13-reading-a-label
+  home: E1/13-reading-a-label/02-most-comes-first
   prerequisites: [trivial-name]
 - id: product-claim
   term:
     en: product claim
   forms:
     en: [product claims, claim, claims]
-  home: E1/13-reading-a-label
+  home: E1/13-reading-a-label/03-words-on-the-front
   prerequisites: [ingredient-list]
 
 # E2 Environmental Chemistry

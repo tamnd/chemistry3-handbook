@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o1-04-break-this-make-that from figs/O1/o1-04-break-this-make-that.py, function orders; fig:psh-orders -->
-<metadata id="m3-figure">{"name": "o1-04-break-this-make-that", "source": "figs/O1/o1-04-break-this-make-that.py", "function": "orders", "labels": ["fig:psh-orders"], "sha256": "7ba7a510f403a6f141f6caba3301d20570eb83377ca8cf626cb6b81236c63732", "kind": "mechanism", "alt": "Ammonia and chloromethane with two numbered arrows. Arrow 1 says: take a lone pair from N, make a line from N to C. Arrow 2 says: take the line from C to Cl away, leave the pair at Cl. Below, the product after both orders: an ion with four bonds at nitrogen and a plus sign, and a chloride ion."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-break-this-make-that", "source": "figs/O1/o1-04-break-this-make-that.py", "function": "orders", "labels": ["fig:psh-orders"], "sha256": "a2fdf0b6a03cb8bbaab0ad45e1a41424807cdf1c1f1f7feb6c7f5580fd51002e", "kind": "mechanism", "alt": "Ammonia and chloromethane with two numbered arrows. Arrow 1 says: take a lone pair from N, make a line from N to C. Arrow 2 says: take the line from C to Cl away, leave the pair at Cl. Below, the product after both orders: an ion with four bonds at nitrogen and a plus sign, and a chloride ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

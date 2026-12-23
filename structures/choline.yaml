@@ -1,0 +1,15 @@
+id: choline
+name: choline
+formula: C5H14NO
+charge: 1
+smiles: "C[N+](C)(C)CCO"
+layout:
+  by: hand
+  xy:
+    - [-1, 0]
+    - [0, 0]
+    - [0, 1]
+    - [0, -1]
+    - [0.866, 0.5]
+    - [1.732, 0]
+    - [2.598, 0.5]

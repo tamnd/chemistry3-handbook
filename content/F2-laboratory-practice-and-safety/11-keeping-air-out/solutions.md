@@ -88,7 +88,7 @@ Your sentences will be other ones. These are possible.
 Four steps, and eight steps. A pump for two steps must leave 0.3 percent or less. The film of water on the glass does not follow these numbers.
 :::
 ::: solution exr:air-how-many-steps
-With 5 percent: $0.05^3 = 0.000125$ is still too much, and $0.05^4 = 0.00000625$ is enough. One part in 100 000 is 0.00001.
+With 5 percent: $0.05^3 = 0.000125$ is still too much, and $0.05^4 = 0.00000625$ is enough. One part in 100,000 is 0.00001.
 
 With 20 percent: $0.2^7 = 0.0000128$ is a little too much, and $0.2^8 = 0.00000256$ is enough. The poor pump leaves four times as much and needs twice as many steps.
 

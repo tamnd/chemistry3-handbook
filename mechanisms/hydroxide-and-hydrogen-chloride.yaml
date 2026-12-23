@@ -1,0 +1,11 @@
+# The pair of the hydroxide ion makes a bond to hydrogen, and in the same step the pair of the H-Cl bond leaves with chlorine.
+id: hydroxide-and-hydrogen-chloride
+name: the hydroxide ion and hydrogen chloride
+states:
+  - smiles: "[H:1][O-:2].[H:3][Cl:4]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [2.1, 0], 4: [3.25, 0]}
+    arrows:
+      - {from: 2, to: 2-3}
+      - {from: 3-4, to: 4}
+  - smiles: "[H:1][O:2][H:3].[Cl-:4]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [1, 0], 4: [2.6, 0]}

@@ -26,6 +26,14 @@ The carbon atom in the picture has three lines and no lone pair, so it counts 6 
 
 Now you can answer the question of the opening page. Three students drew one arrow each. Binh's arrow starts at a lone pair of the hydroxide ion and ends at the proton, and it makes a bond. Anna's arrow starts at the proton. A proton that sits on A has no pair of its own, so her arrow moves nothing. Chi starts at the minus sign, and here you must be careful. Many books and many teachers do this, and they mean the lone pair beside the sign. But a minus sign is a result of counting and not a thing. It has no electrons in it. Put the tail on the two dots, and nobody has to guess what you mean.
 
+::: misconception mis:psh-charge-is-a-pair (An arrow begins at a charge)
+Chi's habit works for the hydroxide ion, because a lone pair stands beside its minus sign. Now look at the ion $\ce{BH4-}$ in @fig:psh-error-charge. The minus sign is at boron, and boron has no lone pair at all. All 8 electrons are in the four lines. If this ion gives a pair to a neighbour, the pair comes from a line B-H, and the hydrogen atom goes with it. Whoever starts at the sign gets a line from boron to the neighbour, and boron would have five lines. Teachers know this habit well. We found no study that counts it. So ask the first question of @sec:psh-place at each minus sign, "what is under the tail?", and point at two dots or at a line.
+:::
+
+::: figure fig:psh-error-charge {fig=o1-04-error-from-the-charge width=1}
+Two ions with a minus sign. The rings show where the pair is that can move.
+:::
+
 ## Three kinds of tail {#sec:psh-tails}
 
 Where can you find a pair? There are three kinds of places, and @fig:psh-three-tails has one of each.
@@ -77,6 +85,14 @@ Six arrows with a full tail and a place at the head, and six without. In each ha
 On the right, three arrows have nothing at the tail. The first starts at a hydrogen atom, the second at a carbon atom with an empty place, and one starts in the empty paper. Three others have no place at the head. One ends in the empty paper. One ends at nitrogen that already has four bonds. The last one goes from a hydrogen atom to another hydrogen atom, and both its ends are wrong.
 
 Look again at the second wrong picture. The plus sign of carbon and the minus sign of chloride do pull at each other, and the two particles do come together. The student who drew this arrow knew that. But he drew the walk of the carbon atom, and an arrow has no sign for a walk. The pair is at chloride, so the arrow starts there.
+
+::: misconception mis:psh-walk-of-atoms (An arrow shows where the atoms go)
+In @fig:psh-error-atoms the same two arrows are read twice. On the left somebody reads them as a walk: nitrogen moves over to the hydrogen atom. On the right they are read as pairs, and then it is the proton that changes its place, toward nitrogen and *against* the first arrow. In F4 this mistake only made a sentence wrong. Here it costs you the product, for a person who draws walks begins the arrow at the thing that walks. That is a proton without a pair, or a carbon atom with an empty place. Robert Ferguson and George Bodner watched sixteen chemistry students at seven problems with arrows. The students often used the arrows in a mechanical way, without a meaning [@ferguson2008]. We read the abstract only. Say the name of the pair aloud before you draw, and the walk disappears. The twelve cards of @lab:psh-cover-the-product show you whether you still do it.
+:::
+
+::: figure fig:psh-error-atoms {fig=o1-04-error-arrow-shows-atoms width=1}
+Two readings of the same step. The dashed arrows show what each reader thinks that the atoms do.
+:::
 
 ::: check chk:psh-tails
 1. Name the tail and the head of each of the six arrows in @fig:psh-check-tails.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.1pt" height="191.07pt" viewBox="0 0 367.1 191.07">
 <!-- figure e1-08-phosphate-story from figs/E1/e1-08-phosphate-story.py, function story; fig:lau-phosphate -->
-<metadata id="m3-figure">{"name": "e1-08-phosphate-story", "source": "figs/E1/e1-08-phosphate-story.py", "function": "story", "labels": ["fig:lau-phosphate"], "sha256": "e7485d95afeeb808c72d72dfd59c479176542c9ada8c4d5f3450e493cabf46de", "kind": "map", "alt": "A time line: in 2003 the makers of phosphate say that others bring more phosphorus, in March 2012 the European Union passes a law, and from 30 June 2013 a dose has less than half a gram of phosphorus. Below, two lakes: with much phosphorus full of algae and with a dead fish at the bottom, and with little."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-phosphate-story", "source": "figs/E1/e1-08-phosphate-story.py", "function": "story", "labels": ["fig:lau-phosphate"], "sha256": "2fb7fa3347bbdaabf00b5b98030544ec16257eda8f8ad5be8d71f1452129503a", "kind": "map", "alt": "A time line: in 2003 the makers of phosphate say that others bring more phosphorus, in March 2012 the European Union passes a law, and from 30 June 2013 a dose has less than half a gram of phosphorus. Below, two lakes: with a lot of phosphorus full of algae and with a dead fish at the bottom, and with little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -452,23 +452,29 @@
 <use xlink:href="#glyph-0-5" x="340.067" y="75.052"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="60.155" y="172.177"/>
-<use xlink:href="#glyph-0-23" x="67.204" y="172.177"/>
-<use xlink:href="#glyph-0-20" x="71.942" y="172.177"/>
-<use xlink:href="#glyph-0-4" x="75.761" y="172.177"/>
+<use xlink:href="#glyph-0-7" x="57.621" y="172.177"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="82.792" y="172.177"/>
-<use xlink:href="#glyph-0-4" x="87.423" y="172.177"/>
-<use xlink:href="#glyph-0-11" x="92.224" y="172.177"/>
-<use xlink:href="#glyph-0-10" x="96.721" y="172.177"/>
-<use xlink:href="#glyph-0-13" x="100.201" y="172.177"/>
-<use xlink:href="#glyph-0-4" x="104.832" y="172.177"/>
-<use xlink:href="#glyph-0-11" x="109.633" y="172.177"/>
-<use xlink:href="#glyph-0-9" x="114.13" y="172.177"/>
-<use xlink:href="#glyph-0-23" x="117.449" y="172.177"/>
-<use xlink:href="#glyph-0-10" x="122.187" y="172.177"/>
-<use xlink:href="#glyph-0-14" x="125.667" y="172.177"/>
+<use xlink:href="#glyph-0-25" x="63.929" y="172.177"/>
+<use xlink:href="#glyph-0-11" x="66.285" y="172.177"/>
+<use xlink:href="#glyph-0-3" x="70.782" y="172.177"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-11" x="75.833" y="172.177"/>
+<use xlink:href="#glyph-0-12" x="80.33" y="172.177"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-13" x="85.327" y="172.177"/>
+<use xlink:href="#glyph-0-4" x="89.958" y="172.177"/>
+<use xlink:href="#glyph-0-11" x="94.758" y="172.177"/>
+<use xlink:href="#glyph-0-10" x="99.255" y="172.177"/>
+<use xlink:href="#glyph-0-13" x="102.735" y="172.177"/>
+<use xlink:href="#glyph-0-4" x="107.366" y="172.177"/>
+<use xlink:href="#glyph-0-11" x="112.167" y="172.177"/>
+<use xlink:href="#glyph-0-9" x="116.664" y="172.177"/>
+<use xlink:href="#glyph-0-23" x="119.983" y="172.177"/>
+<use xlink:href="#glyph-0-10" x="124.721" y="172.177"/>
+<use xlink:href="#glyph-0-14" x="128.201" y="172.177"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="43.201" y="183.405"/>

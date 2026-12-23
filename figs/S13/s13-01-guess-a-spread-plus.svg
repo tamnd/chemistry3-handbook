@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.7pt" height="122.47pt" viewBox="0 0 219.7 122.47">
 <!-- figure s13-01-guess-a-spread-plus from figs/S13/s13-01-guess-a-spread-plus.py, function spread; fig:ray-guess-a -->
-<metadata id="m3-figure">{"name": "s13-01-guess-a-spread-plus", "source": "figs/S13/s13-01-guess-a-spread-plus.py", "function": "spread", "labels": ["fig:ray-guess-a"], "sha256": "f50dc9cb4f8554e38bda7cf02c0d1047c5a33320fcc5c4faee712c93c78eb0f4", "kind": "particles", "alt": "A ball with an even red ground that is named plus everywhere. Six electrons sit inside it, one near the middle and five around it."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-guess-a-spread-plus", "source": "figs/S13/s13-01-guess-a-spread-plus.py", "function": "spread", "labels": ["fig:ray-guess-a"], "sha256": "4297b7b951729be4bf12c1a43756fad183ad13d392823e9d157ea483392b8375", "kind": "particles", "alt": "A ball with an even red ground that is named plus everywhere. Six electrons sit inside it, one near the middle and five around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

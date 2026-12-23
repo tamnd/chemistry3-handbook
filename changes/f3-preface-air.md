@@ -1,0 +1,1 @@
+- Fixed: the preface of F3 says how 50.7 g and 50 mL become 1.015 g/mL. The division gives 1.014, and the correction for the air gives the rest.

@@ -62,10 +62,10 @@ A mixed melting point can be fooled here as well, although only at first. A form
 
 Now to the most common case. The sample is pure, the heating was slow, nothing broke, and the number stands in the table beside the name that you hoped for. Is it a proof?
 
-Count the others. In 2014 three chemists put a large collection of melting points into the public domain [@bradley2014]. After the values that they marked as bad are left out, it holds about 20 000 substances. @fig:mel-fits counts those that melt near our two bottles.
+Count the others. In 2014 three chemists put a large collection of melting points into the public domain [@bradley2014]. After the values that they marked as bad are left out, it holds about 20,000 substances. @fig:mel-fits counts those that melt near our two bottles.
 
 ::: figure fig:mel-fits {fig=f2-10-fits-but-is-not width=1}
-Melting points of 20 016 substances, counted in steps of 10 °C. The dark part is the window from 130 up to 136 °C, and it holds 475 of them. Another 470 lie outside the picture.
+Melting points of 20,016 substances, counted in steps of 10 °C. The dark part is the window from 130 up to 136 °C, and it holds 475 of them. Another 470 lie outside the picture.
 :::
 
 There are 475 substances in this one collection that melt between 130 and 136 °C, and 153 of them from 132 up to 134 °C. So a value that fits does not say "this is urea". It says "this is one of some hundreds, unless I know more". Most of the time you do know more. You know what was put into the flask, and only a few of the 475 can come out of it. The number then decides among those few. This is honest work, as long as you say what you have assumed.
