@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.5pt" height="154.83pt" viewBox="0 0 374.5 154.83">
 <!-- figure f1-11-drown from figs/F1/f1-11-drown.py, function drown; fig:cha-drown -->
-<metadata id="m3-figure">{"name": "f1-11-drown", "source": "figs/F1/f1-11-drown.py", "function": "drown", "labels": ["fig:cha-drown"], "sha256": "b0cde0c1b44020c4b1d889481de6d6553f21cf7a5711be5834930b197ef1006d", "kind": "graph", "alt": "Two graphs over the number of throws, from 10 to 10,000 on a logarithmic axis. Left: heads minus half stays on a flat line at 5. Right: the share of heads falls from 1 at 10 throws to 0.55 at 100 and to 0.5005 at 10,000."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-drown", "source": "figs/F1/f1-11-drown.py", "function": "drown", "labels": ["fig:cha-drown"], "sha256": "729ca7248eaeb86211ba3fed9d3500f8fd28077eb26d0daee63c2de8e8c8f566", "kind": "graph", "alt": "Two graphs over the number of throws, from 10 to 10,000 on a logarithmic axis. Left: heads minus half stays on a flat line at 5. Right: the share of heads falls from 1 at 10 throws to 0.55 at 100 and to 0.5005 at 10,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,13 +117,10 @@
 <use xlink:href="#glyph-0-1" x="54.547" y="129.769"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="84.974" y="129.769"/>
-<use xlink:href="#glyph-0-2" x="88.675" y="129.769"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="91.747" y="129.769"/>
-<use xlink:href="#glyph-0-1" x="95.449" y="129.769"/>
-<use xlink:href="#glyph-0-1" x="99.15" y="129.769"/>
+<use xlink:href="#glyph-0-0" x="86.513" y="129.769"/>
+<use xlink:href="#glyph-0-1" x="90.214" y="129.769"/>
+<use xlink:href="#glyph-0-1" x="93.915" y="129.769"/>
+<use xlink:href="#glyph-0-1" x="97.616" y="129.769"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="124.369" y="129.769"/>
@@ -215,13 +212,10 @@
 <use xlink:href="#glyph-0-1" x="260.807" y="129.769"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="287.327" y="129.769"/>
-<use xlink:href="#glyph-0-2" x="291.028" y="129.769"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="294.1" y="129.769"/>
-<use xlink:href="#glyph-0-1" x="297.801" y="129.769"/>
-<use xlink:href="#glyph-0-1" x="301.502" y="129.769"/>
+<use xlink:href="#glyph-0-0" x="288.865" y="129.769"/>
+<use xlink:href="#glyph-0-1" x="292.567" y="129.769"/>
+<use xlink:href="#glyph-0-1" x="296.268" y="129.769"/>
+<use xlink:href="#glyph-0-1" x="299.969" y="129.769"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="322.787" y="129.769"/>

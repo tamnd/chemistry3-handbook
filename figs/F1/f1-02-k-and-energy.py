@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure
 
 @figure("f1-02-k-and-energy", size=(FULL, 1.95), kind="graph",
         alt="Two rulers, one above the other. The upper has the energy from plus 20 to minus 50 kilojoules per mole, and the lower has K "
-            "from ten to the minus 3 to ten to the 8. Dashed lines join minus 20 with 3,200, minus 40 with ten million, and 0 with 1.")
+            "from ten to the minus 3 to ten to the 8. Dashed lines join minus 20 with 3200, minus 40 with ten million, and 0 with 1.")
 def k_and_energy(c):
     unit, x0, hi, lo = 0.27, 1.5, 5.0, 1.6
     at = lambda g: x0 + unit * (20 - g)

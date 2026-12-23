@@ -88,13 +88,13 @@ Three atoms on a line can move in three independent ways, and we have only two. 
 
 ## Test the model with a number {#sec:eig-test}
 
-So the answer to the vote at the start is the third one. The bonds are equal, and neither 1,333 nor 2,349 belongs to a bond. Each number belongs to a motion of the *whole molecule*. There is one line of algebra between "two equal springs" and "two different numbers", and it is the shared carbon.
+So the answer to the vote at the start is the third one. The bonds are equal, and neither 1333 nor 2349 belongs to a bond. Each number belongs to a motion of the *whole molecule*. There is one line of algebra between "two equal springs" and "two different numbers", and it is the shared carbon.
 
 Does the model also give the right numbers? It has one unknown, the stiffness $k$. One measurement fixes it, and the other one is a test.
 
 ::: example ex:eig-co2 (One number in, one number out)
 <!-- chb:allow U003 x and s are the places and stretches of this section -->
-*From a wavenumber to a frequency.* A wave with the wavenumber $\tilde\nu$ swings $c\tilde\nu$ times in a second, so $\omega = 2\pi c\tilde\nu$. For 1,333 cm⁻¹ this is
+*From a wavenumber to a frequency.* A wave with the wavenumber $\tilde\nu$ swings $c\tilde\nu$ times in a second, so $\omega = 2\pi c\tilde\nu$. For 1333 cm⁻¹ this is
 $$ \omega_\mathrm{s} = 2\pi \times \const[4]{c} \times \qty{1.333e5}{m^{-1}} = \qty{2.511e14}{s^{-1}}. $$
 
 *The stiffness.* One atom of ¹⁶O has the mass 15.995 u, or $\qty{2.656e-26}{kg}$. Then
@@ -103,7 +103,7 @@ $$ k = m_\mathrm{O}\,\omega_\mathrm{s}^2 = \qty{2.656e-26}{kg} \times (\qty{2.51
 
 *The prediction.* The stiffness cancels in the ratio of the two frequencies:
 $$ \frac{\tilde\nu_\mathrm{a}}{\tilde\nu_\mathrm{s}} = \sqrt{1 + \frac{2 m_\mathrm{O}}{m_\mathrm{C}}} = \sqrt{1 + \frac{2 \times 15.995}{12.000}} = 1.915. $$
-With one more digit the model says $1.9146 \times \qty{1333}{cm^{-1}} = \qty{2552}{cm^{-1}}$. The measured value is 2,349 cm⁻¹, and the ratio is 1.762.
+With one more digit the model says $1.9146 \times \qty{1333}{cm^{-1}} = \qty{2552}{cm^{-1}}$. The measured value is 2349 cm⁻¹, and the ratio is 1.762.
 :::
 
 The model is 9 % too high (@fig:eig-model-measured). Is this good or bad? It is good for a model that knows nothing but two masses and one spring. It has the right order, and the right size of the gap. But 9 % is far more than the uncertainty of the measurement. Something is missing.
@@ -112,13 +112,13 @@ The model is 9 % too high (@fig:eig-model-measured). Is this good or bad? It is 
 One measured value fixes the stiffness, and the other one tests the model. The arrow shows the miss.
 :::
 
-What is missing is chemistry. A bond is not a spring made of steel. Its stiffness comes from electrons, and the two bonds of $\ce{CO2}$ share some of them. When one bond gets longer, the other one changes as well. You can put this into the matrix with a second constant. A main stiffness of 1,547 N/m and a coupling of 128 N/m between the bonds give both measured numbers exactly.
+What is missing is chemistry. A bond is not a spring made of steel. Its stiffness comes from electrons, and the two bonds of $\ce{CO2}$ share some of them. When one bond gets longer, the other one changes as well. You can put this into the matrix with a second constant. A main stiffness of 1547 N/m and a coupling of 128 N/m between the bonds give both measured numbers exactly.
 
 ::: pitfall pit:eig-two-for-two (Two constants for two numbers)
 "The better model agrees perfectly, so it is right." With two constants you can fit any two numbers, and the agreement says nothing. A test needs a third number that was not used. For carbon dioxide you can get one from a heavier isotope. The springs are the same there, and only a mass is different. A problem at the end of the chapter lets you try it.
 :::
 
-There is also a question about the 1,333 itself. No line of the gas is exactly there. Light that is scattered by $\ce{CO2}$ shows *two* lines, at 1,285 and 1,388 cm⁻¹. The table explains them with a coupling between the symmetric stretch and a double step of the bend, and it gives 1,333 for the stretch itself [@nistco2vib2026]. Two motions of nearly equal frequency couple and are pushed apart. In @sec:eig-levels you will do this calculation, for two orbitals.
+There is also a question about the 1333 itself. No line of the gas is exactly there. Light that is scattered by $\ce{CO2}$ shows *two* lines, at 1285 and 1388 cm⁻¹. The table explains them with a coupling between the symmetric stretch and a double step of the bend, and it gives 1333 for the stretch itself [@nistco2vib2026]. Two motions of nearly equal frequency couple and are pushed apart. In @sec:eig-levels you will do this calculation, for two orbitals.
 
 ## The motions that the infrared sees {#sec:eig-infrared}
 
@@ -128,7 +128,7 @@ There is one more way for this molecule to swing. It can bend, as in @fig:eig-be
 The two bends of carbon dioxide. A cross is an atom that goes away from you, and a point is an atom that comes towards you.
 :::
 
-Which of them takes something out of infrared light? The field of the light pulls on charges, so it can only drive a motion that shifts plus against minus. Each bond has a small dipole, with the minus at the oxygen. At rest the two dipoles are opposite and equal, and the sum is zero (@sec:vec-dipole). In the symmetric stretch both change alike, and the sum *stays* zero. In the antisymmetric stretch one grows while the other shrinks. In the bend they are no longer on one line. So the light can drive these two. The table lists 667 as strong and 2,349 as the strongest, and the symmetric stretch is not in the infrared at all [@nistco2vib2026]. The number of lines in a spectrum is not the number of bonds, and it is not even the number of modes.
+Which of them takes something out of infrared light? The field of the light pulls on charges, so it can only drive a motion that shifts plus against minus. Each bond has a small dipole, with the minus at the oxygen. At rest the two dipoles are opposite and equal, and the sum is zero (@sec:vec-dipole). In the symmetric stretch both change alike, and the sum *stays* zero. In the antisymmetric stretch one grows while the other shrinks. In the bend they are no longer on one line. So the light can drive these two. The table lists 667 as strong and 2349 as the strongest, and the symmetric stretch is not in the infrared at all [@nistco2vib2026]. The number of lines in a spectrum is not the number of bonds, and it is not even the number of modes.
 
 ::: check chk:eig-modes
 1. Two pendulums start at (4, 4). What will you see after half a minute? And if they start at (4, −4)?

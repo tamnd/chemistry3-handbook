@@ -24,5 +24,5 @@ def prob_background(c):
     c.points([f(*p) for p in zip(TIMES, SEEN, strict=True)], color=RED, r=3.0)
     g = ph.Frame(c, (0, 52), (1, 3), box=(12.2, 0, 20.0, 8.2))
     log_lines(c, g, 1, 3)
-    g.axes("t", r"\text{counts per minute}", r"\mathrm{min}", "", xticks=(0, 20, 40), yticks=(1, 2, 3), yticklabels=("10", "100", r"1{,}000"), over=0.25)
+    g.axes("t", r"\text{counts per minute}", r"\mathrm{min}", "", xticks=(0, 20, 40), yticks=(1, 2, 3), yticklabels=("10", "100", r"1000"), over=0.25)
     c.points([g(t, lg(n)) for t, n in zip(TIMES, SEEN, strict=True)], color=BLUE, r=3.0)

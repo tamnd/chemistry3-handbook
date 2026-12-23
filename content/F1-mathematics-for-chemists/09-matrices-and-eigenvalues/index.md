@@ -6,15 +6,15 @@ title: Matrices and Eigenvalues
 Carbon dioxide has two bonds of the same length. For the stretching of its bonds the tables give two numbers.
 :::
 
-When infrared light goes through a tube with your breath in it, some parts of the light come out much weaker. One of them is the part with about 2,349 waves in each centimetre. Carbon dioxide has taken it. The number of waves in a centimetre is called the [wavenumber]{.idx}. It grows in step with the frequency of the light, so chemists use it as a frequency. The light with this wavenumber swings as fast as the atoms of $\ce{CO2}$ do when a bond gets longer and shorter, and so it can shake them.
+When infrared light goes through a tube with your breath in it, some parts of the light come out much weaker. One of them is the part with about 2349 waves in each centimetre. Carbon dioxide has taken it. The number of waves in a centimetre is called the [wavenumber]{.idx}. It grows in step with the frequency of the light, so chemists use it as a frequency. The light with this wavenumber swings as fast as the atoms of $\ce{CO2}$ do when a bond gets longer and shorter, and so it can shake them.
 
-A bond that gets longer and shorter behaves like a spring between two balls. How fast it swings depends on two things only, the stiffness of the spring and the masses of the balls. A given spring with given balls has *one* frequency. Now look at @fig:eig-two-tones. The two bonds of carbon dioxide are equal: both are 1.16 Å long [@nistgeometry2022], and both join a carbon to an oxygen. Yet a table of vibrations lists *two* wavenumbers for the stretching of these bonds, 1,333 and 2,349 cm⁻¹ [@nistco2vib2026]. Where does the second one come from? Take a vote:
+A bond that gets longer and shorter behaves like a spring between two balls. How fast it swings depends on two things only, the stiffness of the spring and the masses of the balls. A given spring with given balls has *one* frequency. Now look at @fig:eig-two-tones. The two bonds of carbon dioxide are equal: both are 1.16 Å long [@nistgeometry2022], and both join a carbon to an oxygen. Yet a table of vibrations lists *two* wavenumbers for the stretching of these bonds, 1333 and 2349 cm⁻¹ [@nistco2vib2026]. Where does the second one come from? Take a vote:
 
 1. The bonds are not equal after all. One is stiffer than the other, and each has its own number.
 2. The second number is an overtone. A string of a guitar can also swing twice as fast.
 3. The bonds are equal, and neither of the two numbers belongs to a bond.
 
-Before you choose, double 1,333. Then ask yourself which of the two equal bonds should be the stiff one.
+Before you choose, double 1333. Then ask yourself which of the two equal bonds should be the stiff one.
 
 Section 9.3 gives the answer, with two pendulums on a string and one line of algebra. The way there goes through a table of numbers. You have used such tables already. In Chapter 3 a table counted the atoms of a reaction, and in Chapter 8 a table turned a molecule. In this chapter we ask a table a new question. It takes an arrow and makes another one out of it. *Is there an arrow that keeps its direction?*
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.57pt" height="169.5pt" viewBox="0 0 379.57 169.5">
 <!-- figure f1-11-stirling from figs/F1/f1-11-stirling.py, function stirling; fig:cha-stirling -->
-<metadata id="m3-figure">{"name": "f1-11-stirling", "source": "figs/F1/f1-11-stirling.py", "function": "stirling", "labels": ["fig:cha-stirling"], "sha256": "85bbefdd50d7afb0e74febe693c40e0445dcdd4c0237b6bbffeb9a834bfb7721", "kind": "graph", "alt": "Left: eleven strips of width 1 with the heights ln 2 to ln 12, and the curve ln x, which cuts through their tops. Right: the error of the short formula in percent over N, on two logarithmic axes. It falls from 14 percent at 10 to 0.9 at 100 and to 0.07 at 1000."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-stirling", "source": "figs/F1/f1-11-stirling.py", "function": "stirling", "labels": ["fig:cha-stirling"], "sha256": "442f95ab644d73c4b902dd0b584f1f357f0bdcdc4bfa716d26306b9be9264c8c", "kind": "graph", "alt": "Left: eleven strips of width 1 with the heights ln 2 to ln 12, and the curve ln x, which cuts through their tops. Right: the error of the short formula in percent over N, on two logarithmic axes. It falls from 14 percent at 10 to 0.9 at 100 and to 0.07 at 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -236,13 +236,10 @@
 <use xlink:href="#glyph-0-4" x="268.023" y="143.9"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="301.82" y="143.9"/>
-<use xlink:href="#glyph-0-5" x="305.515" y="143.9"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="308.582" y="143.9"/>
-<use xlink:href="#glyph-0-4" x="312.278" y="143.9"/>
-<use xlink:href="#glyph-0-4" x="315.973" y="143.9"/>
+<use xlink:href="#glyph-0-0" x="303.356" y="143.9"/>
+<use xlink:href="#glyph-0-4" x="307.052" y="143.9"/>
+<use xlink:href="#glyph-0-4" x="310.747" y="143.9"/>
+<use xlink:href="#glyph-0-4" x="314.442" y="143.9"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="344.544" y="143.9"/>
