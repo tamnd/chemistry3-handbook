@@ -50,7 +50,7 @@ Trước hết hãy tách riêng hai điều mà người ta hay lẫn với nha
 
 **Dời.** Món súp có màu của riêng nó. Nó cộng thêm cùng một độ cao, chẳng hạn 0,030, dù có nhiều hay ít chất màu. Đường thẳng dời lên trên và giữ nguyên độ dốc. Một *mẫu trắng bằng súp*, tức là súp không có chất màu, cho thấy con số 0,030 ấy, và bạn trừ nó đi. Thế là mọi chuyện ổn.
 
-**Nghiêng.** Món súp nhân mỗi tín hiệu với một số, ở đây là 0,80. Đường thẳng quay quanh đầu dưới của nó. Một mẫu trắng bằng súp *không cho thấy gì cả*, vì một phần năm của không vẫn là không. Ở đây không có gì để trừ đi.
+**Nghiêng.** Món súp nhân mỗi tín hiệu với một số, ở đây là 0,80. Đường thẳng quay quanh đầu dưới của nó. Một mẫu trắng bằng súp *không cho thấy gì cả*, vì một phần năm của 0 vẫn là 0. Ở đây không có gì để trừ đi.
 
 ::: figure fig:cal-shift-tilt {fig=a1-11-shift-or-tilt width=1}
 Hai cách mà một món súp làm thay đổi đường thẳng của nước (màu xám). Bên trái, nó cộng thêm một độ cao. Bên phải, nó làm đường thẳng quay đi. Một mẫu trắng bằng súp tìm ra cách thứ nhất và không tìm ra cách thứ hai.

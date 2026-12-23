@@ -42,7 +42,7 @@ reviewed_by: ""
 
 ::: answer chk:cal-which-way
 1. Các loại nước khoáng: đường thẳng làm trong nước. Lượng thêm đã được tìm lại, có đến bốn mươi mẫu, và không cần gì khác.
-2. Nước xốt: phương pháp thêm chuẩn. Độ dốc thấp hơn ba phần mười, và không có thứ nước xốt nào không chứa chất ấy để bạn làm các mẫu chuẩn trong đó.
+2. Nước mắm: phương pháp thêm chuẩn. Độ dốc thấp hơn ba phần mười, và không có thứ nước mắm nào không chứa chất ấy để bạn làm các mẫu chuẩn trong đó.
 3. Máu: chất nội chuẩn, cho vào ngay từ đầu. Mỗi lượt mất một tỉ phần khác nhau, và chỉ một người bạn đi cùng đường mới cho bạn biết là bao nhiêu.
 :::
 

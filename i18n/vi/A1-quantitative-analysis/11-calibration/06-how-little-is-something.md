@@ -24,7 +24,7 @@ Vậy câu hỏi "có gì trong đó không?" không có câu trả lời nào l
 
 Có hai cách, và chúng kéo về hai phía ngược nhau.
 
-- *Báo động giả.* Cốc trống không, số chỉ tình cờ cao, và bạn nói "có chất màu".
+- *Báo động giả.* Cốc không có chất màu, mà số chỉ tình cờ cao, và bạn nói "có chất màu".
 - *Bỏ sót.* Có chất màu, số chỉ tình cờ thấp, và bạn nói "không tìm thấy gì".
 
 Nếu bạn đặt vạch cao hơn thì bạn có ít báo động giả hơn và bỏ sót nhiều hơn. @fig:cal-draw-line cho bạn thử điều đó. Không có chỗ nào không có sai lầm. Chỉ có câu hỏi: sai lầm nào tệ hơn. Với một chất độc trong nước thì bỏ sót tệ hơn. Với một vận động viên có thể mất huy chương thì đó là báo động giả.
