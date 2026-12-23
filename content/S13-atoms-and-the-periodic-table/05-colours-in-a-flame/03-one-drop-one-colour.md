@@ -42,7 +42,7 @@ How do we know? Light can knock electrons out of a metal. Robert Millikan sent l
 
 ::: example ex:fla-sodium-packet (One packet of sodium light)
 The line of sodium is at 589 nm. How much energy has one packet?
-$$ E = \frac{1240}{589} = 2.11\ \mathrm{eV}. $$
+$$ E = \frac{1240}{589} = \qty{2.11}{}\ \mathrm{eV}. $$
 That is somewhat more than an electron gets from one battery of a torch. So the two steps in @fig:fla-one-drop-one-colour are 2.11 eV apart.
 :::
 
