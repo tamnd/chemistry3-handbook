@@ -33,7 +33,7 @@ Step 2. Now and then the two parts meet in another way, and $\ce{NO3}$ loses an 
 $$ \ce{NO2 + NO3 -> NO2 + NO + O2} $$
 Step 3. The $\ce{NO}$ takes an oxygen atom from another $\ce{NO3}$.
 $$ \ce{NO + NO3 -> 2NO2} $$
-Each step has a hill of its own, so the single hill of @fig:fas-profile-n2o5 stands for the whole chain. The two directions of step 1 and step 3 were measured each by itself [@atkinson2004, pages 1580, 1589 and 1591]. Harold Johnston, who worked on this gas for years, tells how his group showed that the rate of 1921 is the net effect of four such events, with step 1 counted forth and back [@johnston2001, pages 20 and 21].
+Each step has a hill of its own, so the single hill of @fig:fas-profile-n2o5 stands for the whole chain. The two directions of step 1 and step 3 were measured each by itself [@atkinson2004, pages 1580, 1589 and 1591]. Harold Johnston, who worked on this gas for years, tells how his group showed that the rate of 1921 is the net effect of four such events, with step 1 counted back and forth [@johnston2001, pages 20 and 21].
 :::
 
 @fig:fas-n2o5-first-step shows the first step with its electrons. The bond has two of them, and each part keeps one. A particle with a single electron like this is a [radical]{.idx}, and most radicals react with what they meet.
@@ -61,7 +61,7 @@ By the way, the "slow step" of the clock is not an elementary step. Its equation
 The steps add up, but this is not enough. They must also give the measured rate law.
 
 ::: derivation der:fas-n2o5-order (The order of a reaction with three steps) {lean="none: the same argument as in der:fas-fast-equilibrium, for one molecule that breaks in two"}
-Assume that step 1 is much faster than the others, forth and back. Then as many molecules break as are put together again. With the constants $k_\mathrm{f}$ and $k_\mathrm{r}$ of the two directions,
+Assume that step 1 is much faster than the others, back and forth. Then as many molecules break as are put together again. With the constants $k_\mathrm{f}$ and $k_\mathrm{r}$ of the two directions,
 $$ k_\mathrm{f}\,[\ce{N2O5}] = k_\mathrm{r}\,[\ce{NO2}]\,[\ce{NO3}], \qquad\text{so}\qquad [\ce{NO2}]\,[\ce{NO3}] = K\,[\ce{N2O5}] \quad\text{with } K = \frac{k_\mathrm{f}}{k_\mathrm{r}}. $$
 Oxygen forms only in step 2, one molecule in each event. In @rxn:fas-n2o5 the number of $\ce{O2}$ is 1, so the rate of the reaction is the rate of step 2:
 $$ r = k_2\,[\ce{NO2}]\,[\ce{NO3}] = k_2\,K\,[\ce{N2O5}]. $$ {#eq:fas-n2o5-order}

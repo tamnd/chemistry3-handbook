@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.38pt" height="183.77pt" viewBox="0 0 382.38 183.77">
 <!-- figure f1-09-right-angle-pair from figs/F1/f1-09-right-angle-pair.py, function right_angle_pair; fig:eig-right-angle-pair -->
-<metadata id="m3-figure">{"name": "f1-09-right-angle-pair", "source": "figs/F1/f1-09-right-angle-pair.py", "function": "right_angle_pair", "labels": ["fig:eig-right-angle-pair"], "sha256": "ba13bbdf4798e8515436010580806456b1a2d25a375c4acff56694e5f3b323b2", "kind": "graph", "alt": "Left: a dashed circle and a blue ellipse that is long and leans to the left. A violet line and a green line stand at a right angle to each other and lie along the two axes of the ellipse. Right: a dashed circle and a blue ellipse that leans to the left. The two thick lines, one upright and one down to the right, have an angle of 37 degrees, and neither is an axis of the ellipse."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-right-angle-pair", "source": "figs/F1/f1-09-right-angle-pair.py", "function": "right_angle_pair", "labels": ["fig:eig-right-angle-pair"], "sha256": "8a314a7f729d14a120c60e7fe89521d58e9cee5b20add9b142faaca0b2f39b6e", "kind": "graph", "alt": "Left: a dashed circle and a blue ellipse that is long and leans to the left. A violet line and a green line stand at a right angle to each other and lie along the two axes of the ellipse. Right: a dashed circle and a blue ellipse that leans to the left. The two thick lines, one upright and one down to the right, have an angle of 37 degrees, and neither is an axis of the ellipse, which is drawn about seven times too large against its circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

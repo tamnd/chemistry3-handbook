@@ -41,7 +41,7 @@ Here is the trouble: B changes for two reasons. If the loss were not there, only
 $$ u = [\mathrm{B}]\;\mathrm{e}^{k_2t}. $$
 The factor grows as fast as B decays. If nothing arrives, $u$ stands still. So $u$ can change for one reason only, and that is an arrival. The factor has a name, the [integrating factor]{.idx}, because it turns the equation into an integral.
 
-::: derivation der:req-chain (The curve of the middle substance) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-chain (The curve of the middle substance)
 1. *The slope of $u$.* It is a product, so by @sec:the-rules
 $$ \frac{\mathrm{d}u}{\mathrm{d}t} = \frac{\mathrm{d}[\mathrm{B}]}{\mathrm{d}t}\,\mathrm{e}^{k_2t} + k_2\,[\mathrm{B}]\,\mathrm{e}^{k_2t}. $$
 2. *Put in the rule* @eq:req-middle for the slope of B. The two terms with $k_2[\mathrm{B}]$ cancel. That was the plan. Left is
@@ -83,11 +83,15 @@ Compare C after 5 minutes and in the 3 minutes that follow. At first C is slow, 
 
 ## The top of the curve {#sec:req-top}
 
-::: derivation der:req-tmax (When is there most of B?) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-tmax (When is there most of B?)
 At the top the slope of @eq:req-chain is zero. The factor in front does not matter for this. The slope of the bracket is
 $$ -k_1\,\mathrm{e}^{-k_1t} + k_2\,\mathrm{e}^{-k_2t} = 0, \qquad\text{so}\qquad \frac{k_2}{k_1} = \mathrm{e}^{(k_2 - k_1)t}. $$
 Take the logarithm and divide:
 $$ t_\mathrm{max} = \frac{\ln(k_2/k_1)}{k_2 - k_1}. $$ {#eq:req-tmax}
+:::
+
+::: lean der:req-tmax
+**A computer checked this.** Lean checked that there is most of B at the time in @eq:req-tmax and less at each other time, for any two different positive constants. This is more than a slope of zero, because a curve is flat at a lowest point too. Three things went in as they are: there is some A and no B at the start, both steps are of first order, and neither of them runs back.
 :::
 
 For the 64 molecules this gives $\ln 1.5/0.05 = 8.1$ minutes. At this time 28.4 molecules are A, 19.0 are B, and 16.6 are C. Test it with @eq:req-top: B gets $0.10 \times 28.4 = 2.8$ molecules per minute, and it loses $0.15 \times 19.0 = 2.8$.
@@ -138,11 +142,15 @@ We compared the technetium with its highest amount after this wash. You can also
 
 ## The daughter follows the mother {#sec:req-follows}
 
-What happens if nobody washes the column for days? The term $\mathrm{e}^{-k_2t}$ dies away quickly, and after two days it is 0.4 percent. What remains is $\mathrm{e}^{-k_1t}$, the exponential of the *molybdenum*. So the technetium, with its half-life of 6 hours, now falls with a half-life of 66 hours. It has not become more stable. Each nucleus still goes with the same chance per hour. But new ones come, and the supply sets the pace.
+What happens if nobody washes the column for days? The term $\mathrm{e}^{-k_2t}$ dies away quickly, and after two days it is 0.4 percent. What remains is $\mathrm{e}^{-k_1t}$, the exponential of the *molybdenum*. So the technetium, with its half-life of 6 hours, now falls with a half-life of 66 hours. It has not become more stable. Each nucleus still goes with the same chance per hour. But new ones come, and the supply sets the pace (@fig:req-daughter-follows).
 
 People in a hospital do not count nuclei. They measure the *activity*, the number of nuclei that change per second. It is $k$ times the number of nuclei, so $k_1N_1$ for the molybdenum and $k_2N_2$ for the technetium. With the factor 0.876, the quotient of the two is
 $$ \frac{k_2N_2}{k_1N_1} = 0.876\,\frac{k_2}{k_2 - k_1}\left(1 - \mathrm{e}^{-(k_2 - k_1)t}\right). $$ {#eq:req-activity}
 After a long time the bracket is 1, and the quotient rests at $0.876 \times 0.115396/0.104886 = 0.964$. Both activities go down, and they go down together, like a mother who walks away with a child at her hand.
+
+::: figure fig:req-daughter-follows {fig=f1-07-daughter-follows width=1}
+The two activities on a column that nobody washes after the start. The axis has powers of ten, so an exponential is a straight line. After two days the two lines run side by side. The dashed line is technetium that is taken off the column after three days. It gets no supply, and it falls with its own half-life.
+:::
 
 At the top the technetium gets as much as it loses, as in @eq:req-top. With the factor the gain is $0.876\,k_1N_1$ and the loss is $k_2N_2$, so the quotient is there exactly 0.876. By that time 78.7 percent of the molybdenum is left. So the best wash gives $0.876 \times 0.787 = 0.69$ of the activity that the molybdenum had at the start.
 

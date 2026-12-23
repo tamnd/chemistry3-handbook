@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.74pt" height="151.68pt" viewBox="0 0 361.74 151.68">
 <!-- figure f3-11-twenty-laboratories-cadmium from figs/F3/f3-11-twenty-laboratories-cadmium.py, function twenty; fig:man-twenty-laboratories -->
-<metadata id="m3-figure">{"name": "f3-11-twenty-laboratories-cadmium", "source": "figs/F3/f3-11-twenty-laboratories-cadmium.py", "function": "twenty", "labels": ["fig:man-twenty-laboratories"], "sha256": "b7e87b15eeb567e3863d841f5eb326396b2f1529f5fd5029acb07b69ee9eca6a", "kind": "graph", "alt": "Twenty columns of two or three dots, in the order of their means, which rise slowly from 0.062 to 0.083 milligrams per kilogram. Most columns lie in the band of the certified value, from 0.066 to 0.081."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-twenty-laboratories-cadmium", "source": "figs/F3/f3-11-twenty-laboratories-cadmium.py", "function": "twenty", "labels": ["fig:man-twenty-laboratories"], "sha256": "9b96bc095a4bd7943341674c94283c2e41cca1c02f716f02a30b48f7179d16fa", "kind": "graph", "alt": "Twenty columns of two or three dots, in the order of their means, which rise slowly from 0.062 to 0.083 milligrams per kilogram. Most columns lie in the band of the certified value, from 0.066 to 0.081."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

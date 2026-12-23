@@ -226,6 +226,13 @@
     en: [numerical solutions]
   home: F1/13-when-algebra-fails
   prerequisites: []
+- id: stiff-equation
+  term:
+    en: stiff equation
+  forms:
+    en: [stiff equations]
+  home: F1/13-when-algebra-fails/04-fast-and-slow
+  prerequisites: [numerical-solution, differential-equation]
 
 # F2 Laboratory Practice and Safety
 - id: hazard
@@ -871,6 +878,7 @@
     en: [standard atomic weights]
   home: F3/12-atomic-weights/03-why-an-interval
   prerequisites: [isotope]
+  first_met: S13
 - id: isotope-delta
   term:
     en: isotope delta
@@ -1180,3 +1188,17 @@
     en: [peroxide former, peroxide formers]
   home: F2/13-waste-and-storage/04-who-stands-beside-whom
   prerequisites: [hazard]
+- id: near-miss
+  term:
+    en: near miss
+  forms:
+    en: [near miss, near misses]
+  home: F2/14-when-something-happens/04-tell-the-next-person
+  prerequisites: [hazard]
+- id: incident-report
+  term:
+    en: incident report
+  forms:
+    en: [incident report, incident reports]
+  home: F2/14-when-something-happens/04-tell-the-next-person
+  prerequisites: [near-miss]

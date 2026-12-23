@@ -1,0 +1,2 @@
+- Added: the front matter of F1: a preface, how to use the book with a map of its thirteen chapters and three ways through it, the kit and the safety page, constants and notation, and a test of twenty questions.
+- Added: the back matter of F1: the answers to the test, the tables of all rules with a card of five tests for a number, the symbols, papers to copy, a glossary and the credits.

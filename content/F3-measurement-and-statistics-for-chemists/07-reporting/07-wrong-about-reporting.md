@@ -7,7 +7,11 @@ You will hear each of these sentences from people who know their work. Each one 
 ::: misconception mis:rep-overlap ("The ranges overlap, so there is no difference")
 One laboratory reports 11.0 ± 1.0 and another one 12.6 ± 1.0, both with ranges for 95 in 100. The first range ends at 12.0 and the second begins at 11.6. May the two samples be the same?
 
-Hardly. The difference is 1.6, and its own range is $\sqrt{1.0^2 + 1.0^2} = 1.4$ wide to each side. So it goes from 0.2 to 3.0 and does not hold zero (@der:rep-overlap in @sec:rep-overlap). For ten readings or more there is a rule of thumb for a graph: the difference is clear as long as the bars overlap by no more than half of one arm [@cumming2007, Figure 6]. The sentence has one true half: if ranges for 95 in 100 do *not* overlap, the difference is clear.
+Hardly. The difference is 1.6, and its own range is $\sqrt{1.0^2 + 1.0^2} = 1.4$ wide to each side. So it goes from 0.2 to 3.0 and does not hold zero (@fig:rep-gap-with-a-bar). The rule behind it is in @sec:rep-overlap. For ten readings or more there is a rule of thumb for a graph: the difference is clear as long as the bars overlap by no more than half of one arm [@cumming2007, Figure 6]. The sentence has one true half: if ranges for 95 in 100 do *not* overlap, the difference is clear.
+:::
+
+::: figure fig:rep-gap-with-a-bar {fig=f3-07-gap-with-a-bar width=0.85}
+The two laboratories on one axis, and their difference on another, each with its range for 95 in 100. Above, the ranges overlap. Below, the range of the difference stays away from zero.
 :::
 
 ::: misconception mis:rep-chance-of-this-one ("The true value lies in this range with a chance of 95 percent")

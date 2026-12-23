@@ -40,7 +40,7 @@ This settles a promise of Chapter 2. In @ex:sol-chalk there were 2.50 mmol of ca
 
 Chemists use it when a solid must not get lost. To wash a precipitate on a filter, take water that holds one of its ions already.
 
-But do not trust @eq:sto-excess without end. It says that with enough salt the silver goes to nothing. @fig:sto-common-ion-curve has the computed curve up to the salt of the sea. At first the silver falls as the formula says. Then it falls less, then it turns round, and in salt water like that of the sea *more* silver is dissolved than in pure water. Something in that water takes silver ions away. Section 6 finds it.
+But do not trust @eq:sto-excess without end. It says that with enough salt the silver goes to nothing. @fig:sto-common-ion-curve has the computed curve up to the salt of the sea. At first the silver falls as the formula says. Then it falls less, then it turns round, and in salt water like that of the sea *more* silver is dissolved than in pure water. Something in that water takes silver ions away. @sec:sto-chloride finds it.
 
 ::: figure fig:sto-common-ion-curve {fig=p2-10-common-ion-curve width=0.95}
 All the dissolved silver over silver chloride, against the chloride in the water. The dashed line is @eq:sto-excess. The full line has also what chloride does to a silver ion, computed with the constants of the U.S. Geological Survey [@ball1991].
@@ -55,7 +55,7 @@ $$ \Omega = \frac{Q_\mathrm{r}}{K_\mathrm{sp}}. $$ {#eq:sto-omega}
 This [saturation ratio]{.idx} $\Omega$ says how many times too full the water is. @fig:sto-q-over-k shows how to read it.
 
 ::: figure fig:sto-q-over-k {fig=p2-10-q-over-k width=1}
-The saturation ratio on a log axis. Below 1 the solid dissolves, at 1 it is at equilibrium, above 1 it can form. The points are liquids of this chapter, and the two rivers come in Section 7.
+The saturation ratio on a log axis. Below 1 the solid dissolves, at 1 it is at equilibrium, above 1 it can form. The points are liquids of this chapter, and the two rivers come in @lab:sto-rivers.
 :::
 
 ::: example ex:sto-tap-test (One drop for the chloride in tap water)

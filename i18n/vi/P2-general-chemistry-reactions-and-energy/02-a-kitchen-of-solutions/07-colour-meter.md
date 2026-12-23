@@ -100,7 +100,7 @@ $$ u(x) = \frac{s}{B} \sqrt{1 + \frac{1}{N} + \frac{(x - \bar{x})^2}{\sum_i (x_i
 Ở đây $N = 7$ là số cốc đã biết. Số 1 dưới dấu căn dành cho phép đọc cốc chưa biết, phần còn lại dành cho đường thẳng. Bộ số liệu mô phỏng có $B = 0{,}0484$ và $s = 0{,}0067$, và cho $7{,}2 \pm 0{,}15$.
 6. **Mảnh giấy giấu kín.** Viết câu trả lời của bạn cùng độ không đảm bảo của nó ra giấy. Rồi hãy xem.
 
-**Sai số nào đáng kể?** Ở gần 140, một nấc của số đỏ bằng 0,007 trong $A$. Không máy ảnh nào tốt hơn được các nấc của chính nó, nhưng lấy trung bình năm điểm thì có ích. Ống tiêm có vạch chia, và bạn đọc nó được đến khoảng 0,1 mL. Với cốc đã biết đầu tiên, đó là 5 phần trăm lượng dung dịch gốc. Chúng tôi để máy tính làm cả bài thực hành 2000 lần với cả hai sai số (@fig:sol-lab-spread). Sai số của ống tiêm là cái nhỏ hơn, và @eq:sol-read-back không thấy hết nó.
+**Sai số nào quan trọng?** Ở gần 140, một nấc của số đỏ bằng 0,007 trong $A$. Không máy ảnh nào tốt hơn được các nấc của chính nó, nhưng lấy trung bình năm điểm thì có ích. Ống tiêm có vạch chia, và bạn đọc nó được đến khoảng 0,1 mL. Với cốc đã biết đầu tiên, đó là 5 phần trăm lượng dung dịch gốc. Chúng tôi để máy tính làm cả bài thực hành 2000 lần với cả hai sai số (@fig:sol-lab-spread). Sai số của ống tiêm là cái nhỏ hơn, và @eq:sol-read-back không thấy hết nó.
 
 ::: figure fig:sol-lab-spread {fig=p2-02-lab-spread width=1}
 Câu trả lời của 2000 bài thực hành mô phỏng cho một cốc chưa biết có 7,0 phần trăm. Đường nét chỉ có sai số của máy ảnh, 0,007 trong $A$. Các cột có thêm sai số 0,1 mL trong mỗi thể tích dung dịch gốc.

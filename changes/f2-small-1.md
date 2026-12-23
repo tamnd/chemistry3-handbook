@@ -1,0 +1,3 @@
+- Safety: in the home lab with sugar and Epsom salt (F2, Chapter 7) an adult now takes the warm water and reads the thermometer before anybody pours. The lab block says that an adult is needed.
+- Fixed: two home labs of F2 (Chapters 5 and 13) no longer ask for the measuring kit, because a kitchen scale is enough.
+- Changed: large numbers in F2 from 10,000 on are written with a comma.

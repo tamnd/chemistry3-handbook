@@ -93,6 +93,7 @@
     en: [mass numbers]
   home: P1/04-what-is-inside/05-atoms-of-one-element
   prerequisites: [atomic-nucleus, proton-number]
+  first_met: S13
 - id: mass-spectrum
   term:
     en: mass spectrum
@@ -101,6 +102,7 @@
     en: [mass spectra]
   home: P1/04-what-is-inside/05-atoms-of-one-element
   prerequisites: [isotope, ion]
+  first_met: S13
 - id: energy-level
   term:
     en: energy level
@@ -109,6 +111,7 @@
     en: [energy levels]
   home: P1/05-the-bar-code-of-light/04-from-lines-to-levels
   prerequisites: [atom]
+  first_met: S13
 - id: photon
   term:
     en: photon
@@ -124,6 +127,7 @@
     en: [emission spectra]
   home: P1/05-the-bar-code-of-light/01-light-with-a-ruler
   prerequisites: [atom]
+  first_met: S13
 - id: orbital
   term:
     en: orbital
@@ -132,6 +136,7 @@
     en: [orbitals]
   home: P1/06-an-electron-is-not-a-planet/03-the-cloud
   prerequisites: [energy-level]
+  first_met: S13
 - id: quantum-number
   term:
     en: quantum number
@@ -194,6 +199,7 @@
     en: [subshells]
   home: P1/07-why-does-the-table-have-this-shape/02-the-mountains
   prerequisites: [orbital, quantum-number]
+  first_met: S13
 - id: block
   term:
     en: block
@@ -201,6 +207,7 @@
     en: [blocks]
   home: P1/07-why-does-the-table-have-this-shape/04-the-shape-of-the-table
   prerequisites: [subshell, electron-configuration]
+  first_met: S13
 - id: valence-electrons
   term:
     en: valence electrons
@@ -208,6 +215,7 @@
     en: [valence electron]
   home: P1/07-why-does-the-table-have-this-shape/04-the-shape-of-the-table
   prerequisites: [electron-configuration]
+  first_met: S13
 - id: effective-nuclear-charge
   term:
     en: effective nuclear charge
@@ -233,12 +241,13 @@
     en: [electronegativities]
   home: P1/08-pull-and-shield/05-one-number-for-pull
   prerequisites: [effective-nuclear-charge]
-  first_met: S14
+  first_met: S13
 - id: shielding
   term:
     en: shielding
   home: P1/08-pull-and-shield/01-the-pull-that-is-left
   prerequisites: [electron-configuration]
+  first_met: S13
 - id: atomic-radius
   term:
     en: atomic radius
@@ -247,6 +256,7 @@
     en: [atomic radii]
   home: P1/08-pull-and-shield/02-how-large-is-an-atom
   prerequisites: [effective-nuclear-charge]
+  first_met: S13
 - id: electron-affinity
   term:
     en: electron affinity
@@ -677,6 +687,7 @@
     en: [half-lives]
   home: P2/06-how-fast/04-the-shape-of-the-curve
   prerequisites: [rate-of-reaction]
+  first_met: S13
 - id: activation-energy
   term:
     en: activation energy

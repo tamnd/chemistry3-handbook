@@ -51,7 +51,7 @@ Here is a question that looks simple. We write 2.3001 g. Is the last digit, the 
 
 Most probably not. Our picture of what we know is a bell with its middle at the mean and with the width 0.0009 g. How often would the true value, rounded to four decimals, be 2.3001? The answer is 4 times in 100. The digit before it does a little worse than a coin toss: the true value rounds to 2.300 in 42 of 100 cases. The 2.30 is safe. @fig:rep-digits-in-grey prints each digit as dark as its chance.
 
-::: figure fig:rep-digits-in-grey {fig=f3-07-digits-in-grey width=1}
+::: figure fig:rep-digits-in-grey {fig=f3-07-digits-in-grey interactive=digits-in-grey width=1}
 The mean of the four weighings as a spreadsheet prints it, and how far to believe it. The number under a digit is the chance that the true value and the mean are equal when both are rounded at this place. It is computed for a bell with $u = 0.0009$ g.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.71pt" height="217.16pt" viewBox="0 0 363.71 217.16">
 <!-- figure f3-11-iodine-by-laboratory from figs/F3/f3-11-iodine-by-laboratory.py, function by_laboratory; fig:man-iodine-by-laboratory -->
-<metadata id="m3-figure">{"name": "f3-11-iodine-by-laboratory", "source": "figs/F3/f3-11-iodine-by-laboratory.py", "function": "by_laboratory", "labels": ["fig:man-iodine-by-laboratory"], "sha256": "6d4522bbf540f312b70fe14583f3dd2f0d8a75fe47967032b598baeead907429", "kind": "graph", "alt": "Eleven rows, one for each laboratory, on an axis from 90 to 210 milligrams per kilogram. In most rows three dots stand close together, and the groups lie at different places, from 103 to 148, and L137 far to the right at 204. A band from 124 to 137 marks the certified value."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-iodine-by-laboratory", "source": "figs/F3/f3-11-iodine-by-laboratory.py", "function": "by_laboratory", "labels": ["fig:man-iodine-by-laboratory"], "sha256": "31a950525bb992d945241f9ead49194af8f0703094a97e9d0afba911fca0f08a", "kind": "graph", "alt": "Eleven rows, one for each laboratory, on an axis from 90 to 210 milligrams per kilogram. In most rows three dots stand close together, and the groups lie at different places, from 103 to 148, and L137 far to the right at 204. A band from 124 to 137 marks the certified value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

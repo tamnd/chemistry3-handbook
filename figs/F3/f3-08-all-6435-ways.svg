@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.66pt" height="150.46pt" viewBox="0 0 374.66 150.46">
 <!-- figure f3-08-all-6435-ways from figs/F3/f3-08-all-6435-ways.py, function all_6435_ways; fig:two-all-6435-ways -->
-<metadata id="m3-figure">{"name": "f3-08-all-6435-ways", "source": "figs/F3/f3-08-all-6435-ways.py", "function": "all_6435_ways", "labels": ["fig:two-all-6435-ways"], "sha256": "e729bca20973ec8adab088fafbc3ca1f415327e2b88fcafd495f7bf21f131907", "kind": "graph", "alt": "A histogram of 6435 gaps between minus 12 and plus 12 milligrams. Most lie between minus 5 and plus 5, in several heaps, and the bars get lower to both sides. The real gap of 10.6 milligrams is one single deal far to the right."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-all-6435-ways", "source": "figs/F3/f3-08-all-6435-ways.py", "function": "all_6435_ways", "labels": ["fig:two-all-6435-ways"], "sha256": "2d9674bd98425578066ee3f65eabb96295dc5ba5c480f93e0e703874bb4532ec", "kind": "graph", "alt": "A histogram of 6435 gaps between minus 12 and plus 12 milligrams. Most lie between minus 5 and plus 5, in several heaps, and the bars get lower to both sides. The real gap of 10.6 milligrams is one single deal far to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

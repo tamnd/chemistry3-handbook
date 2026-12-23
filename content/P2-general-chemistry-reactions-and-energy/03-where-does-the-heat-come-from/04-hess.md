@@ -4,7 +4,7 @@ title: The route does not matter
 
 You cannot burn carbon to carbon monoxide in a clean way. But look at what a laboratory can do. It can burn carbon with plenty of oxygen, and all of it turns into carbon dioxide. And it can burn carbon monoxide from a steel bottle, again to carbon dioxide and nothing else. (This gas kills, and you cannot smell it. It is not for a kitchen.) Both heats can be measured in a good calorimeter:
 
-$$ \begin{aligned} &\ce{C(\text{graphite}) + O2(g) -> CO2(g)} &\qquad \Delta H^\circ = -393.51\ \mathrm{kJ/mol} \\ &\ce{CO(g) + 1/2 O2(g) -> CO2(g)} &\qquad \Delta H^\circ = -282.99\ \mathrm{kJ/mol} \end{aligned} $$
+$$ \begin{aligned} &\ce{C(\text{graphite}) + O2(g) -> CO2(g)} &\qquad \Delta H^\circ = \qty{-393.51}{kJ/mol} \\ &\ce{CO(g) + 1/2 O2(g) -> CO2(g)} &\qquad \Delta H^\circ = \qty{-282.99}{kJ/mol} \end{aligned} $$
 
 Now think of the ladder. Carbon with oxygen stands on one rung, and carbon dioxide on a lower one. Somewhere between them there must be a rung for carbon monoxide with the oxygen that is left over. The second measurement tells you how far above the lowest rung it is. So you know its place, and @fig:hea-hess-triangle shows it.
 
@@ -13,13 +13,13 @@ From carbon to carbon dioxide in one step, or in two with a stop at carbon monox
 :::
 
 The step that nobody can run by itself is the difference of the two others:
-$$ \Delta H^\circ = -393.51 - (-282.99) = -110.52\ \mathrm{kJ/mol}. $$
+$$ \Delta H^\circ = \qty{-393.51}{} - (\qty{-282.99}{}) = \qty{-110.52}{kJ/mol}. $$
 
 Burning carbon to the monoxide gives 28 percent of the heat of a full fire. The other 72 percent leave with the gas, unburned. That is why a stove with too little air is a bad heater. It is a deadly one too, for carbon monoxide has no smell and binds to the blood in the place of oxygen [@pubchem2026].
 
 ## A law, and what it stands on {#sec:hea-hess-law}
 
-We took for granted that the two routes give the same sum. Section 2 gave the reason. At constant pressure the heat is the change of the enthalpy, and the enthalpy depends on the state and not on the way. Germain Henri Hess found the rule in 1840, from heats.
+We took for granted that the two routes give the same sum. @sec:hea-constant-pressure gave the reason. At constant pressure the heat is the change of the enthalpy, and the enthalpy depends on the state and not on the way. Germain Henri Hess found the rule in 1840, from heats.
 
 ::: law law:hea-hess (Hess's law) {evidence=xp:hea-hess-1840 lean="none: a law of nature; its evidence is the experiment"}
 A reaction that goes from the same start to the same end has the same $\Delta H$, in one step or in many. This is **Hess's law**. For steps that add up to the reaction,
@@ -60,7 +60,7 @@ The law lets you treat equations like sums. Three moves are enough.
 
 Here is an example. We know two reactions that make an oxide of nitrogen from the elements:
 
-$$ \begin{aligned} &\text{(a)}\quad \ce{N2(g) + 5/2 O2(g) -> N2O5(g)} &\qquad \Delta H^\circ_\mathrm{a} = +11.3\ \mathrm{kJ/mol} \\ &\text{(b)}\quad \ce{1/2 N2(g) + O2(g) -> NO2(g)} &\qquad \Delta H^\circ_\mathrm{b} = +33.18\ \mathrm{kJ/mol} \end{aligned} $$
+$$ \begin{aligned} &\text{(a)}\quad \ce{N2(g) + 5/2 O2(g) -> N2O5(g)} &\qquad \Delta H^\circ_\mathrm{a} = +\qty{11.3}{kJ/mol} \\ &\text{(b)}\quad \ce{1/2 N2(g) + O2(g) -> NO2(g)} &\qquad \Delta H^\circ_\mathrm{b} = +\qty{33.18}{kJ/mol} \end{aligned} $$
 
 ::: example ex:hea-n2o5 (A reaction that takes in heat)
 Dinitrogen pentoxide falls apart, \ce{N2O5(g) -> 2NO2(g) + 1/2 O2(g)}. Chapter 6 measures how fast. Does it give heat or take it? We need the pentoxide on the left, so turn (a) around. We need two $\ce{NO2}$, so take (b) twice. In the sum the $\ce{N2}$ drops out, and of the oxygen half a molecule stays on the right. So

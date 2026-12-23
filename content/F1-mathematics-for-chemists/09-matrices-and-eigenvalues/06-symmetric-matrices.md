@@ -2,7 +2,7 @@
 title: Symmetric matrices
 ---
 
-Draw two pairs of arrows on squared paper. The first pair is (1, 1) and (1, −1), from the pendulums. The second pair is (3, −4) and (0, 1), the two parts of the flask that die. Now lay the corner of a sheet of paper on each pair. It fits the first and not the second. Try the arrows of your other matrices, and you will see that the corner fits whenever the two numbers beside the diagonal are equal.
+Draw two pairs of arrows on squared paper. The first pair is (1, 1) and (1, −1), from the pendulums. The second pair is (3, −4) and (0, 1), the two parts of the flask that die. Now lay the corner of a sheet of paper on each pair. It fits the first and not the second. Try the arrows of your other matrices, and you will see that the corner fits whenever each number has an equal one on the other side of the diagonal.
 
 ## A right angle for free {#sec:eig-symmetric}
 
@@ -28,7 +28,7 @@ If the two eigenvalues are different, the scalar product is zero. By @sec:vec-le
 Step 1 is the same for a table with three rows or with thirty: each number beside the diagonal has a partner of the same size. So the corner fits there too, with three arrows like the edges of a box. @fig:eig-right-angle-pair shows the two cases side by side.
 
 ::: figure fig:eig-right-angle-pair {fig=f1-09-right-angle-pair width=1}
-Left: a circle of arrows and its image under the symmetric matrix of the two unequal orbitals. The image is an ellipse, and both eigenvectors lie along its axes. Right: the same for A and B in the chain. The two eigenvectors are 37° apart, and the axes of the ellipse do not show them.
+Left: a circle of arrows and its image under the symmetric matrix of the two unequal orbitals. The image is an ellipse, and both eigenvectors lie along its axes. Right: the same for A and B in the chain. The two eigenvectors are 37° apart, and the axes of the ellipse do not show them. The ellipse on the right is drawn about seven times too large against its circle.
 :::
 
 And there is more for free. In @eq:eig-levels we had a sum of two squares under the root, and such a sum is never negative. So a symmetric table with two rows *always* has its two eigenvalues. A turn by 90° has none, because it leaves no arrow on its line. For larger tables the proof needs other tools, and you find it in math3:A1. We state the result.
@@ -37,7 +37,7 @@ And there is more for free. In @eq:eig-levels we had a sum of two squares under 
 Let a symmetric matrix have $n$ rows and real numbers. Then it has $n$ eigenvectors, each at a right angle to all the others. All its eigenvalues are real.
 :::
 
-For a chemist this is a promise. A molecule with $n$ orbitals that couple has $n$ levels, and none is missing. A molecule with $n$ masses on springs has its full number of motions, and each of them has a frequency that you can measure. (The table of the places in carbon dioxide does not look symmetric, because the masses are different. It becomes symmetric if you count each place in a unit that contains the root of the mass. Volume Q1 does this.)
+For a chemist this is a promise. A molecule with $n$ orbitals that couple has $n$ levels, and none is missing. A molecule with $n$ masses on springs has its full number of motions, and none is missing here either. (The table of the places in carbon dioxide does not look symmetric, because the masses are different. It becomes symmetric if you count each place in a unit that contains the root of the mass. Volume Q1 does this.)
 
 ## Shares by shadows {#sec:eig-shadows}
 

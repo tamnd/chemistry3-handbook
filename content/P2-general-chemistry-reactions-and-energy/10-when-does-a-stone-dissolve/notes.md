@@ -4,13 +4,13 @@ title: Notes
 
 ## History
 
-The marked ions of Section 1 had an earlier job than the traffic at the crystal. Their first job was to measure a solubility [@hevesy1944].
+The marked ions of @sec:sto-paint had an earlier job than the traffic at the crystal. Their first job was to measure a solubility [@hevesy1944].
 
 Late in 1912 George de Hevesy came to the institute for radium in Vienna, where Fritz Paneth worked. They took lead chromate, which looks as insoluble as a solid can look. How much of it is in a litre of water? A chemist would evaporate the water and weigh what is left. By their result a litre holds $2 \times 10^{-7}$ mol. In five millilitres that is 0.2 millionths of a gram of lead, and no scale of a school would move.
 
 So they did not weigh, they counted. They mixed 10 mg of lead with a trace of thorium B, a radioactive form of lead that made 100,000 units on their electroscope. From this lead they made the chromate, shook it with water, and evaporated a few millilitres of the clear liquid. What stayed in the dish was, in Hevesy's words, "almost invisible". But it had units, and each unit stood for a known mass of lead. (Lead chromate is a poison, and so is this whole experiment. It belongs to them.)
 
-The method has a strength that he pointed out himself: other ions in the water do not disturb the count. A scale would weigh them too. So one can measure how much lead sulfate dissolves beside calcium sulfate, and that is the common ion of our Section 3.
+The method has a strength that he pointed out himself: other ions in the water do not disturb the count. A scale would weigh them too. So one can measure how much lead sulfate dissolves beside calcium sulfate, and that is the common ion of our @sec:sto-common.
 
 The marks came from a task that failed, the separation of radium D from lead. Hevesy received the Nobel Prize in Chemistry of 1943 for the use of such marks.
 
@@ -36,4 +36,4 @@ And one thing to show: a piece of shell in vinegar. Take the boiled egg, the ope
 
 ## Where it goes
 
-Chapter 11 measures the solubility product of silver chloride with two wires and a voltmeter. Chapter 13 takes the limestone to the sea, where all ions crowd each other, and asks what more carbon dioxide does to a shell there. Volume I1 has more about the ions that hold a metal, and volume E1 goes back into the rock.
+Chapter 11 measures the solubility product of silver chloride with two wires and a voltmeter. Chapter 13 takes the limestone to the sea, where all ions crowd each other, and asks what more carbon dioxide does to a shell there. Volume I1 has more about the ions that hold a metal, and volume E4 goes back into the rock.

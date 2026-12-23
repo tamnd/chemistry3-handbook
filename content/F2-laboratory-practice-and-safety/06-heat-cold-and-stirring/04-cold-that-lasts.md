@@ -19,7 +19,7 @@ One mole of ice takes 6007 J to melt [@feistel2006, table 19]. One mole is 18.02
 $$ \Delta T = \frac{\qty{33300}{J}}{\qty{250}{g} \times \qty{4.18}{J/(g K)}} = \qty{32}{K}. $$
 So 100 g of ice can bring 250 g of water from 32 °C down to 0 °C.
 
-What if the water is at 40 °C at the start? To get it down to 0 °C would take $250 \times 4.18 \times 40 = \qty{41800}{J}$, and the ice takes only 33 300 J. All the ice melts, and 8500 J are left. They warm all 350 g of water by $8500/(350 \times 4.18) = \qty{5.8}{K}$. The end is at 5.8 °C, and no ice is left.
+What if the water is at 40 °C at the start? To get it down to 0 °C would take $250 \times 4.18 \times 40 = \qty{41800}{J}$, and the ice takes only 33,300 J. All the ice melts, and 8500 J are left. They warm all 350 g of water by $8500/(350 \times 4.18) = \qty{5.8}{K}$. The end is at 5.8 °C, and no ice is left.
 :::
 
 You can check this one in the kitchen, with warm water from the tap at 40 °C and no hotter, a scale and a thermometer without mercury. It will come out a few degrees higher, because the glass and the air bring heat too. Many scales run on a button cell. Keep the scale and its cell away from small children: a child who swallows a button cell needs a hospital at once [@poisoncontrolbattery2026].
@@ -31,7 +31,7 @@ A bowl holds 500 g of ice and 1000 g of water at 0 °C. From the room and from t
 
 The ice can take $500 \times 333 = \qty{167000}{J}$. At 20 J in a second this lasts 8300 s, or 2.3 hours.
 
-The water without ice gets warmer all the time. After the same 2.3 hours it has the same 167 000 J, and it is warmer by $167000/(1500 \times 4.18) = \qty{27}{K}$. It would be as warm as the room long before.
+The water without ice gets warmer all the time. After the same 2.3 hours it has the same 167,000 J, and it is warmer by $167000/(1500 \times 4.18) = \qty{27}{K}$. It would be as warm as the room long before.
 :::
 
 In @fig:bat-ice-holds-zero you can follow both bowls through the afternoon.

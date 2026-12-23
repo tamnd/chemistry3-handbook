@@ -19,7 +19,7 @@ For one centimetre:
 $$ t = \frac{(\qty{0.01}{m})^2}{2 \times \qty{5.2e-10}{m^2/s}} = \qty{9.6e4}{s}, $$
 a little more than a day. For 0.05 mm, which is $\qty{5e-5}{m}$, it is $\qty{2.4}{s}$.
 
-The way is 200 times shorter, and the time is $200^2 = 40\,000$ times shorter. A stirrer makes ways short. @fig:bat-honey-in-a-still-glass has other ways too.
+The way is 200 times shorter, and the time is $200^2 = 40{,}000$ times shorter. A stirrer makes ways short. @fig:bat-honey-in-a-still-glass has other ways too.
 :::
 
 ::: figure fig:bat-honey-in-a-still-glass {fig=f2-06-honey-in-a-still-glass width=1}

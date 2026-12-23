@@ -168,6 +168,16 @@ steel-wool:
   buy: {en: "a hardware shop", vi: "cửa hàng kim khí"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "It cuts the skin, so wear gloves. It burns, so keep it away from flames and from the poles of a battery. Wool with soap is not for a lab."
+wool-yarn:
+  name: {en: "wool yarn", vi: "sợi len lông cừu"}
+  words: {en: ["wool yarn"], vi: ["sợi len lông cừu"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 5 pieces}
+  adult: true
+  buy: {en: "a shop for sewing and knitting", vi: "cửa hàng đồ may và len sợi"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "Plain sheep wool, spun, with no loose fibre and no needle. A piece is at most 20 cm long. Long thread can close round a neck or a finger, so an adult cuts the pieces, counts them before and after, and puts the rest of the ball away. Somebody whose skin itches from wool does not touch it. No flame, no iron, no dryer: it dries in the air."
 coffee-filter:
   name: {en: "coffee filter", vi: "giấy lọc cà phê"}
   words: {en: ["coffee filter", "coffee filters", "filter paper"], vi: ["giấy lọc cà phê", "giấy lọc"]}
@@ -280,6 +290,15 @@ caraway-seeds:
   buy: {en: "a food shop, among the spices", vi: "cửa hàng thực phẩm, quầy gia vị"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "In a closed tea filter, so that no seed gets into a nose or the breath of a small child. Never the oil. Ask everybody for allergies and asthma first. What was used in a lab does not go back to the food."
+turmeric:
+  name: {en: "ground turmeric", vi: "bột nghệ"}
+  words: {en: ["turmeric", "ground turmeric"], vi: ["nghệ", "bột nghệ"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 1 g}
+  buy: {en: "a food shop, among the spices", vi: "cửa hàng thực phẩm, quầy gia vị"}
+  disposal: {en: "the sink with water, and the paper into the waste bin", vi: "phần nước đổ vào bồn rửa rồi xả nước, giấy bỏ thùng rác"}
+  note: "It stains cloth, skin and wood, so the reader wears old clothes and works on an old plate or a tray. Not eaten from the lab, and nothing of the lab goes back to the food. Ask everybody for allergies first. Keep it away from the eyes: safety glasses for everybody."
 
 paper-bag:
   name: {en: "paper bag", vi: "túi giấy"}

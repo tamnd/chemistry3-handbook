@@ -68,7 +68,7 @@ The same 24 results with two descriptions. Above: the median with 1.4826 MAD to 
 
 ## What the median costs {#sec:odd-cost-of-the-median}
 
-@fig:odd-three-middles has three results for the flour. The median looks good there. Why not always take it, then? Because it wastes something. It uses the size of one or two readings, and of all others only the side on which they stand. If the readings are honest and follow the bell, the mean uses all of them and is the better guess. In a trial with \num{400000} simulated sets of 24 honest readings, the median scattered 1.22 times as much as the mean. You would need 36 readings with the median to be as sure as with 24 and the mean. That is the price of the insurance.
+@fig:odd-three-middles has three results for the flour. The median looks good there. Why not always take it, then? Because it wastes something. It uses the size of one or two readings, and of all others only the side on which they stand. If the readings are honest and follow the bell, the mean uses all of them and is the better guess. In a trial with 400,000 simulated sets of 24 honest readings, the median scattered 1.22 times as much as the mean. You would need 36 readings with the median to be as sure as with 24 and the mean. That is the price of the insurance.
 
 ::: figure fig:odd-three-middles {fig=f3-10-three-middles width=0.9}
 Three numbers for the copper in the flour, each with one standard uncertainty. For the median it is $1.22 \times 0.53/\sqrt{24} = 0.13$, which holds if the heap is like a bell. Computed from [@possolo2015, example E22].

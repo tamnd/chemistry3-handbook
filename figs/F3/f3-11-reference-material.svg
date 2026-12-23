@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.81pt" height="119.53pt" viewBox="0 0 377.81 119.53">
 <!-- figure f3-11-reference-material from figs/F3/f3-11-reference-material.py, function reference_material; fig:man-reference-material -->
-<metadata id="m3-figure">{"name": "f3-11-reference-material", "source": "figs/F3/f3-11-reference-material.py", "function": "reference_material", "labels": ["fig:man-reference-material"], "sha256": "68db97ae56fb276e6bb886d7c858d4ab18487f19c0dd6d2321eada3a649f65bb", "kind": "drawing", "alt": "On the left a bottle with powder. On the right a sheet of paper with five questions and answers: what is in it, how sure is it, how was it measured, how much must I take, and how do I keep it."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-reference-material", "source": "figs/F3/f3-11-reference-material.py", "function": "reference_material", "labels": ["fig:man-reference-material"], "sha256": "8e764b66fc87bbf55fedfd00512830b2273e6f6a898244aff5985e49fa7980b6", "kind": "drawing", "alt": "On the left a bottle with powder. On the right a sheet of paper with five questions and answers: what is in it, how sure is it, how was it measured, how much must I take, and how do I keep it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

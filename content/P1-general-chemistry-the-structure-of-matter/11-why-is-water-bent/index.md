@@ -36,4 +36,4 @@ The answers are two and none; oxygen; $3\sqrt2 = 4.2$ cm, and zero; 90°.
 
 Hydrogen sulfide, $\ce{H2S}$, is a poisonous gas that smells of rotten eggs. Sewer gas is another name for it. The nose soon tires of the smell, so a smell that goes away does not mean that the gas has gone, and enough of it kills within minutes [@nioshh2s]. Never climb into a sewer, a cesspit or a manure tank, not even to help somebody: call the emergency number.
 
-Now to its shape. Sulfur stands below oxygen in the periodic table, so its Lewis structure is that of water with S in place of O. What is the angle between the two bonds: 180°, 120°, 104.5° or 92°? Write down your choice with one reason, and how sure you are in percent. You will need it in section 5.
+Now to its shape. Sulfur stands below oxygen in the periodic table, so its Lewis structure is that of water with S in place of O. What is the angle between the two bonds: 180°, 120°, 104.5° or 92°? Write down your choice with one reason, and how sure you are in percent. You will need it in @sec:forty-molecules.

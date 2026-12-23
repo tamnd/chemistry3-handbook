@@ -67,7 +67,7 @@ Two digits changed places: 18.43 was written as 14.83. The seven add to 125.40 m
 :::
 
 ::: solution exr:odd-four-heaps
-In (a) the crowd stands left of the mean, and the two readings on the right pull the mean towards them. In (c) it is the mirror image. In (d) mean and median meet, and half of the readings lie within 1. In (b) they meet too, but there is almost nobody at 5, and only the MAD says so. Possible stories: (a) most samples are alike, and from two of them some water dried up, so their dye became stronger. (c) Two flasks were not rinsed out well into the next one, and part of the substance was lost. (d) Honest scatter. (b) Two bottles with different contents were taken for one.
+In (a) the crowd stands left of the mean, and the two readings on the right pull the mean towards them. In (c) it is the mirror image. In (d) mean and median meet, and seven of the nine readings lie within 1. In (b) they meet too, but there is almost nobody at 5, and only the MAD says so. Possible stories: (a) most samples are alike, and from two of them some water dried up, so their dye became stronger. (c) Two flasks were not rinsed out well into the next one, and part of the substance was lost. (d) Honest scatter. (b) Two bottles with different contents were taken for one.
 :::
 
 ::: answer exr:odd-titre-off

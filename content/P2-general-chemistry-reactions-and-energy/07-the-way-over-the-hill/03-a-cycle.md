@@ -48,7 +48,7 @@ Follow the atoms with a finger. The iodine atom never leaves the circle. The oxy
 
 ## Why iodide can do it {#sec:cat-weak-bond}
 
-Why does this road have a lower hill? Without a catalyst the two oxygen atoms must be pulled apart, and nothing new holds them until much later. That is the climb of 210 kJ/mol. With iodide the old bond does not have to break first. A new bond grows while the old one gives way, as @fig:cat-iodide-arrows shows with the curved arrows of Volume P1.
+Why does this road have a lower hill? Without a catalyst the two oxygen atoms must be pulled apart, and nothing new holds them until much later. That is the climb of 210 kJ/mol. With iodide the old bond does not have to break first. A new bond grows while the old one gives way, as @fig:cat-iodide-arrows shows with the curved arrows of volume P1.
 
 ::: figure fig:cat-iodide-arrows {fig=p2-07-iodide-arrows width=1}
 Step 1 with its electrons. A pair of electrons of the iodide ion makes the new bond, and the pair of the $\ce{O-O}$ bond goes to the far oxygen. Then a proton changes place. Each picture has the charge −1.

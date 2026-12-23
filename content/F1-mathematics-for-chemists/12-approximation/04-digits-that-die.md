@@ -18,10 +18,10 @@ $$ \qty{18.2573}{g} - \qty{18.2406}{g} = \qty{0.0167}{g}. $$
 Both readings have six digits. The difference has three. The first three digits were the same, 18.2, and they told only about the crucible. They went away in the subtraction, as in @fig:apx-crucible.
 
 ::: figure fig:apx-crucible {fig=f1-12-crucible width=1}
-Two weighings and their difference. The uncertainty of the last digit, 0.0001 g, is the same for all three. Beside 18 g it is nothing, and beside 0.0167 g it is something.
+Two weighings and their difference. Each reading is uncertain by 0.0001 g, and the difference by up to twice that. Beside 18 g this is nothing, and beside 0.0167 g it is something.
 :::
 
-Nothing false has been *added*. The last digit of each reading is uncertain by 0.0001 g, before and after. But first this stood beside 18 g, and now it stands beside 0.0167 g. It is the question of @sec:apx-compare again: small beside what?
+Nothing false has been *added*. The last digit is uncertain by one or two units, as it was before. But first this stood beside 18 g, and now it stands beside 0.0167 g. It is the question of @sec:apx-compare again: small beside what?
 
 ::: derivation der:apx-lost (How much a difference loses)
 Let $a$ and $b$ be two numbers that are nearly equal, and let each be uncertain by the small share $\delta$ of itself. Then each may be off by about $a\delta$. In the worst case one is too high and the other too low, and $a - b$ is off by $2a\delta$. As a share of the difference this is

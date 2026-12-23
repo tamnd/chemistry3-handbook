@@ -47,7 +47,7 @@ You should know who made what you read. One author plans and leads this book. AI
 - The names, the lines and the keys of the sixty substances were compared with an open database. One program made each key again from the line. Another one drew a structure from each name, and in 53 of the 60 cases its key was the same. The other seven are two solids, laughing gas and the four complexes, which it cannot read or draws in another way.
 - A program counts the atoms and the charges on both sides of each marked equation.
 - The data and the history come from papers and tables with their names. The files are in the repository of the book.
-- A sentence on safety or on first aid was read once more by a reader who does only that.
+- Another AI agent, which does only this, read the sentences on safety and on first aid once more. No person with training in safety has read them yet.
 
 Some things are not done yet, and you should know them too. No person has read this volume from its first page to its last. No person has done its home labs: each one says "Not yet tested by a person". The milestone was not yet tried by ten readers, so the goal of fifty is our guess. If you do one of the labs, you may be the first. Your results are worth more than ours, so send them.
 

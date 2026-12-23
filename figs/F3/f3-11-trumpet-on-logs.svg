@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.74pt" height="189.52pt" viewBox="0 0 323.74 189.52">
 <!-- figure f3-11-trumpet-on-logs from figs/F3/f3-11-trumpet-on-logs.py, function trumpet_on_logs; fig:man-trumpet-on-logs -->
-<metadata id="m3-figure">{"name": "f3-11-trumpet-on-logs", "source": "figs/F3/f3-11-trumpet-on-logs.py", "function": "trumpet_on_logs", "labels": ["fig:man-trumpet-on-logs"], "sha256": "0c675ee0c66165f686527356c7aae1660ac45c64b110bb93867b2fabfc86721e", "kind": "graph", "alt": "A straight line on two axes with powers. It rises from 2 percent for a pure substance to 45 percent at one microgram in a kilogram, and it doubles from step to step at 4, 8, 16 and 32. A zone goes from half to twice the line. The two iodine trials lie in the zone, and the two cadmium trials lie under it."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-trumpet-on-logs", "source": "figs/F3/f3-11-trumpet-on-logs.py", "function": "trumpet_on_logs", "labels": ["fig:man-trumpet-on-logs"], "sha256": "f08149920fd405df61e0aebb1a62b6fb35975439abd61f8ab2f8a6d5458340fd", "kind": "graph", "alt": "A straight line on two axes with powers. It rises from 2 percent for a pure substance to 45 percent at one microgram in a kilogram, and it doubles from step to step at 4, 8, 16 and 32. A zone goes from half to twice the line. The two iodine trials lie in the zone, and the two cadmium trials lie under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

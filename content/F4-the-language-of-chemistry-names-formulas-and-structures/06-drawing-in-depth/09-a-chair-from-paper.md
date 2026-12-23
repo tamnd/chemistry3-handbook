@@ -16,7 +16,7 @@ Take twenty minutes. You need a sheet of stiff paper, a ruler, a pencil, a red a
 
 ::: safety
 
-- **Scissors:** sit down while you cut, and keep the points away from you and from others. Put them away before you fold.
+- **Scissors:** sit down while you cut, and keep the points away from you and from others. A child cuts with an adult beside it. Put the scissors away before you fold.
 - **Eyes:** paper needs no safety glasses. They are for every lab in which something can splash or break.
 - **Throw away:** the snippets go into the waste paper. Keep the ring in this book.
 - **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, call an adult, or the emergency number of your country. Write the number here before you start: ______.

@@ -36,7 +36,7 @@ The number of ways of each split, for 4, 20 and 100 particles. Each graph is dra
 
 ::: example ex:why-coins (One hundred coins)
 One hundred coins have $2^{100} = 1.268\times10^{30}$ arrangements. All heads is one of them. The split with 50 heads can happen in
-$$ W = \frac{100!}{50!\;50!} = 1.009\times10^{29} $$
+$$ W = \frac{100!}{50!\;50!} = \qty{1.009e29}{} $$
 ways, and that is 8 of every 100 throws. If you add up the splits from 40 to 60 heads, you have 96 of every 100 throws.
 
 How long must you wait for 100 heads? One throw takes ten seconds. You need about $1.268\times10^{30}$ throws, or $1.268\times10^{31}$ seconds. A year has $3.156\times10^{7}$ seconds, so this is about $4\times10^{23}$ years. Let a billion people help you, each with a throw every second. It still takes them $4\times10^{13}$ years, which is 40 million million.
@@ -68,7 +68,7 @@ At the start the ten dye molecules of the drop sit side by side in ten places, a
 
 ## Energy has arrangements too {#sec:why-packets}
 
-Hot coffee cools, and nothing moves from the cup to the table but energy. Can we count that? Yes, because an atom in a solid cannot hold any amount of energy that you like. It takes energy in packets of one size. We use this here as a fact, and Volume P3 shows where it comes from.
+Hot coffee cools, and nothing moves from the cup to the table but energy. Can we count that? Yes, because an atom in a solid cannot hold any amount of energy that you like. It takes energy in packets of one size. We use this here as a fact, and volume P3 shows where it comes from.
 
 Think of a solid as a row of places, each of which can hold 0, 1, 2 or more packets. Two packets on three places can lie in six ways: 200, 020, 002, 110, 101 and 011.
 
@@ -110,9 +110,9 @@ How often solid A holds a given number of the 50 packets. Bars: 100 runs of `two
 
 On the right solid A has 10 places and B has 40. Now the peak is not at one half of the energy. It is near 10 packets for A and 40 for B, and that is one packet for each place in both. The small solid has less energy than the large one, and still no more heat flows between them.
 
-You know this state from daily life. A spoon left in a pot of soup has the temperature of the soup, though it has far less energy. When two bodies touch, energy goes over until the split with the most ways is reached. Then we say that they have the same [temperature]{.idx}. For two solids of one kind it means the same number of packets for each place. For two different substances the packets have different sizes, and we need a better measure. Section 4.3 makes one.
+You know this state from daily life. A spoon left in a pot of soup has the temperature of the soup, though it has far less energy. When two bodies touch, energy goes over until the split with the most ways is reached. Then we say that they have the same [temperature]{.idx}. For two solids of one kind it means the same number of packets for each place. For two different substances the packets have different sizes, and we need a better measure. @sec:why-cold-counts-more makes one.
 
-Section 4.1 says that no cup of coffee "has ever" become hotter than the room by itself. The count gives this sentence its exact meaning. Our small solids do go back at times. In 1 of about 860 looks solid A has 40 packets or more again, as at the start. For 250 and 250 places with 500 packets, the usual distance from the middle is 3 in 100 of the energy. For a spoon with $10^{22}$ places it is less than one part in a hundred thousand million. A cup that heats itself above the room is not forbidden. It is a throw of $10^{22}$ coins that all show heads.
+@sec:why-shared says that no cup of coffee "has ever" become hotter than the room by itself. The count gives this sentence its exact meaning. Our small solids do go back at times. In 1 of about 860 looks solid A has 40 packets or more again, as at the start. For 250 and 250 places with 500 packets, the usual distance from the middle is 3 in 100 of the energy. For a spoon with $10^{22}$ places it is less than one part in a hundred thousand million. A cup that heats itself above the room is not forbidden. It is a throw of $10^{22}$ coins that all show heads.
 
 ::: check chk:counting
 1. Draw or list the arrangements of three particles in two halves. How many splits are there, and how many ways has each?

@@ -42,7 +42,7 @@ So water comes back, and from it oxygen. How much? A NASA report of 2016 gives 5
 All the hydrogen is used up, and one carbon dioxide is left over. Two water molecules have the oxygen for one $\ce{O2}$. Two were breathed in.
 :::
 
-Hydrogen is the limiting reagent. No better metal in the reactor and no better pump will change the 50 percent. To beat it you need another equation, one that does not throw hydrogen away. The report is about such a one: it ends in solid carbon. Balance it for yourself, with $\ce{CO2}$ and $\ce{H2}$ on the left, and carbon and water on the right. By the report, all of the oxygen can come back now. Does your count agree?
+Hydrogen is the limiting reactant. No better metal in the reactor and no better pump will change the 50 percent. To beat it you need another equation, one that does not throw hydrogen away. The report is about such a one: it ends in solid carbon. Balance it for yourself, with $\ce{CO2}$ and $\ce{H2}$ on the left, and carbon and water on the right. By the report, all of the oxygen can come back now. Does your count agree?
 
 ## Read on
 

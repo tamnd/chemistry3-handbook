@@ -44,7 +44,7 @@ The first column for a calculator with 10 digits, one with 12 digits, and a comp
 
 **No zero at all?** Some calculators on telephones do not round before the end. They keep as many digits as the answer needs. Then your first column goes to 1 like the second one. Try a spreadsheet as well.
 
-**The round steps.** With $x = 0.1$, 0.01 and so on a calculator with ten digits gives 1.0000, 1.000, 1.00 and still looks right. Then it drops to 0 in one step. Nothing warned you. The number $10^{-7}$ fits into the last digits without a rest, so by luck nothing is rounded. A test with round numbers can hide a fault. Take crooked ones.
+**The round steps.** Take $x = 0.1$, 0.01 and so on. From the fifth row on a calculator with ten digits gives 1.0000, 1.000, 1.00, and this still looks right. Then it drops to 0 in one step. Nothing warned you. The number $10^{-7}$ fits into the last digits without a rest, so by luck nothing is rounded. A test with round numbers can hide a fault. Take crooked ones.
 
 ## Change one thing
 

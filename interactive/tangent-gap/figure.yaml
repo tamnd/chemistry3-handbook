@@ -1,0 +1,43 @@
+# F1, chapter 12. A tangent at the exponential of polonium-210, and the gap after a step and after half of it. Four small bars
+# are nearly as high as the large one. The still picture is figs/F1/f1-12-gap.py.
+inputs:
+  - key: p
+    label: {en: "Day at which the tangent touches (d)", vi: "Ngày tiếp tuyến chạm đường cong (d)"}
+    min: 0
+    max: 150
+    step: 10
+    start: 0
+  - key: s
+    label: {en: "Step away from this day (d)", vi: "Bước đi khỏi ngày đó (d)"}
+    min: 10
+    max: 150
+    step: 10
+    start: 80
+readout:
+  - key: gap
+    label: {en: "Gap after the step", vi: "Khoảng hở sau cả bước"}
+    unit: "%"
+    digits: 2
+  - key: small
+    label: {en: "Gap after half of it", vi: "Khoảng hở sau nửa bước"}
+    unit: "%"
+    digits: 2
+  - key: ratio
+    label: {en: "One divided by the other", vi: "Tỉ số của hai khoảng hở"}
+    digits: 2
+say:
+  four:
+    en: "Twice the step gives nearly four times the gap: {ratio}. Now move the point where the tangent touches. Does this number change?"
+    vi: "Bước dài gấp đôi cho khoảng hở gần gấp bốn: {ratio}. Bây giờ hãy dời điểm tiếp xúc. Con số này có thay đổi không?"
+  fewer:
+    en: "The gap grows by a factor of {ratio}, less than four. The step is no longer small, and the next term of the series counts. Make the step shorter."
+    vi: "Khoảng hở tăng {ratio} lần, ít hơn bốn lần. Bước không còn nhỏ nữa, và số hạng tiếp theo của chuỗi bắt đầu có ảnh hưởng. Hãy rút ngắn bước."
+# By hand for p = 0 and s = 80: k t = 0.40073, the curve has 0.66983 and the line 0.59927, so the gap is 0.0706. For 40 days it is 0.0188
+# (the table of Section 12.1). The factor exp(-k p) stands in both gaps, so the ratio does not depend on p.
+checks:
+  - in: {p: 0, s: 80}
+    out: {gap: 7.056146300547361, small: 1.8797128173598243, ratio: 3.753842733518286, say: fewer}
+  - in: {p: 100, s: 150}
+    out: {gap: 13.518776830380869, small: 3.787590832957343, ratio: 3.5692284163190444, say: fewer}
+  - in: {p: 100, s: 20}
+    out: {ratio: 3.934584197335867, say: four}

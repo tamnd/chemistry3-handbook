@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:one-number-runs-it
-1. 0,5 mol $\ce{N2}$, 0,5 mol $\ce{H2}$ và 1,0 mol $\ce{NH3}$. Hydrogen cho phép $2{,}0/3 = 0{,}67$ mol và nitrogen cho phép 1,0 mol, nên $\xi$ không thể vượt quá 0,67 mol.
+1. 0,5 mol $\ce{N2}$, 0,5 mol $\ce{H2}$ và 1,0 mol $\ce{NH3}$. Hydrogen cho phép $2{,}0/3 = 0{,}67$ mol và nitơ cho phép 1,0 mol, nên $\xi$ không thể vượt quá 0,67 mol.
 2. Hai độ dốc là $-3$ và $+3$, nên đường này xuống nhanh bằng đường kia lên. Baking soda bắt đầu ở 119 mmol và khí kết thúc ở đó. Chúng gặp nhau ở một nửa của số ấy, khi $\xi$ bằng một nửa giá trị lớn nhất.
 3. Cốc thứ ba, với mỗi chất 5 g, vì ở đó thanh của baking soda ngắn hơn. Acid cho phép 26,0 mmol, nên cốc dùng được $3 \times \qty{26.0}{mmol}$ baking soda, tức là 6,56 g. Như vậy là thêm 1,56 g.
 4. Mỗi lần phản ứng của bạn ấy có một octane, nên $\xi$ của bạn ấy là 8,754 mol, gấp đôi của chúng ta. Mỗi lần cho 8 $\ce{CO2}$ chứ không phải 16. Khối lượng vẫn là 3,08 kg.

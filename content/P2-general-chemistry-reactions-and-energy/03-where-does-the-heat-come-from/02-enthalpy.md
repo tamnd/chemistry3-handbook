@@ -59,7 +59,7 @@ A quantity that depends only on the state, and not on how the system got there, 
 How much is the work of the volume worth? Let us go back to the soda.
 
 ::: example ex:hea-soda (Lifting the air)
-For \ce{NaHCO3(cr) + H+(aq) -> Na+(aq) + CO2(g) + H2O(l)} the table gives $\Delta H^\circ = \qty{31.35}{kJ/mol}$. You take $n = \qty{0.200}{mol}$ of soda, about 17 g, at $T = \qty{298.15}{K}$. How much of the heat goes into lifting the air?
+For \ce{NaHCO3(s) + H+(aq) -> Na+(aq) + CO2(g) + H2O(l)} the table gives $\Delta H^\circ = \qty{31.35}{kJ/mol}$. You take $n = \qty{0.200}{mol}$ of soda, about 17 g, at $T = \qty{298.15}{K}$. How much of the heat goes into lifting the air?
 
 The heat at constant pressure is
 $$ q = n \times \qty{31.35}{kJ/mol} = \qty{6.27}{kJ}. $$

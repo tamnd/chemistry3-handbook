@@ -84,9 +84,9 @@ The soup changes its temperature by a flow of heat inside, the air in the pump b
 
 ::: solution exr:hea-ethane-and-ethene
 1. For $\ce{C2H6(g) + 7/2 O2(g) -> 2CO2(g) + 3H2O(l)}$ the table gives
-$$ \Delta H^\circ = 2 \times (-393.51) + 3 \times (-285.83) + 84.68 = -1559.83\ \mathrm{kJ/mol}, $$
+$$ \Delta H^\circ = 2 \times (\qty{-393.51}{}) + 3 \times (\qty{-285.83}{}) + \qty{84.68}{} = \qty{-1559.83}{kJ/mol}, $$
 and for $\ce{C2H4(g) + 3O2(g) -> 2CO2(g) + 2H2O(l)}$
-$$ \Delta H^\circ = 2 \times (-393.51) + 2 \times (-285.83) - 52.26 = -1410.94\ \mathrm{kJ/mol}. $$
+$$ \Delta H^\circ = 2 \times (\qty{-393.51}{}) + 2 \times (\qty{-285.83}{}) - \qty{52.26}{} = \qty{-1410.94}{kJ/mol}. $$
 2. $1559.83/30.07 = 51.87$ kJ/g and $1410.94/28.05 = 50.30$ kJ/g. Ethane has more hydrogen for its weight, and hydrogen is the fuel with the longest bar in @fig:hea-fuels.
 3. $1559.83/3.5 = 445.7$ kJ and $1410.94/3 = 470.3$ kJ for each mole of $\ce{O2}$. The second pair of electrons in the double bond of ethene costs less than the pair of a C-H or C-C bond. So ethene brings a cheap pair of its own to the fire, beside those of the oxygen. You see it in the table too: ethene stands above its elements, and ethane below them.
 :::
@@ -125,7 +125,7 @@ The number is for one mole and not for one gram. Ten grams are 0.0901 mol and gi
 
 ::: solution exr:hea-per-gram
 The full unit is kJ/mol, for one mole of $\ce{CaCl2}$ that dissolves. So
-$$ \frac{10.0\ \mathrm{g}}{110.98\ \mathrm{g/mol}} \times 81.35\ \mathrm{kJ/mol} = 7.33\ \mathrm{kJ}. $$
+$$ \frac{\qty{10.0}{g}}{\qty{110.98}{g/mol}} \times \qty{81.35}{kJ/mol} = \qty{7.33}{kJ}. $$
 In a pack of 100 g this makes a rise of $7330/418 = 17.5$ K, the 37.5 °C of the opening. With 814 kJ the same line gives 1950 K. The bag would be hotter than melted iron. A mistake of this size shows as soon as you turn the heat into a temperature.
 :::
 
@@ -135,7 +135,7 @@ In a pack of 100 g this makes a rise of $7330/418 = 17.5$ K, the 37.5 °C of the
 
 ::: solution exr:hea-hand-warmer
 1. The heat is the area under the curve. It has a triangle, a rectangle and a piece with a sloping top:
-$$ \tfrac{1}{2} \times 0.5 \times 2 + 4.5 \times 2 + 3 \times \tfrac{2 + 0.5}{2} = 13.25\ \mathrm{W\,h}. $$
+$$ \tfrac{1}{2} \times \qty{0.5}{} \times 2 + \qty{4.5}{} \times 2 + 3 \times \tfrac{2 + \qty{0.5}{}}{2} = \qty{13.25}{}\ \mathrm{W\,h}. $$
 One hour has 3600 s, so this is 47.7 kJ.
 2. For $\ce{2Fe(s) + 3/2 O2(g) -> Fe2O3(s)}$ the heat is 824.2 kJ, so one mole of iron gives 412.1 kJ. We need $47.7/412.1 = 0.116$ mol, and with 55.85 g/mol this is 6.5 g.
 3. Each mole of iron takes 0.75 mol of oxygen, so 0.0868 mol. That is 2.15 L of oxygen, and $2.15/0.21 = 10$ L of air.
@@ -240,7 +240,7 @@ Did you guess ten matches, or fifty? Most of the difference comes from the mass,
 1. $\ce{C7H6O2(s) + 15/2 O2(g) -> 7CO2(g) + 3H2O(l)}$.
 2. $3226.39 \times 1.000165 = 3226.92$. If you forget the old joule, you make an error that is larger than all others in his work.
 3. Solve @eq:hea-formation for the row that is missing:
-$$ \Delta_\mathrm{f}H^\circ = 7 \times (-393.51) + 3 \times (-285.83) + 3226.92 = -385.14\ \mathrm{kJ/mol}. $$
+$$ \Delta_\mathrm{f}H^\circ = 7 \times (\qty{-393.51}{}) + 3 \times (\qty{-285.83}{}) + \qty{3226.92}{} = \qty{-385.14}{kJ/mol}. $$
 The error of the sum is the error of the heat, 0.32 kJ/mol. That is one part in ten thousand of the heat of burning, and already eight parts in ten thousand of the new row.
 4. $26.4284 \times 1.000165 \times 122.12 = 3227.97$, so $\Delta U = -3227.97$ kJ/mol. The gas goes from 7.5 to 7 moles, so $p\,\Delta V = -0.5\,RT = -1.24$ kJ/mol, and $\Delta H = -3229.21$ kJ/mol. This is 2.29 kJ/mol or 0.07 percent off, seven times his error. The bomb held oxygen at about 30 atmospheres and a little water, and not each gas at 1 atmosphere. At this pressure the gases feel each other, and some carbon dioxide dissolves in the water. Jessup corrected for all that.
 :::
@@ -278,7 +278,7 @@ At the top of the curve $\mathrm{d}\theta/\mathrm{d}t = 0$. This gives you $k\,e
 $$ \theta_\mathrm{max} = \theta_0\,\frac{1}{1 - x}\,(1 - x)\,e^{-\lambda t_\mathrm{max}} = \theta_0\,e^{-\lambda t_\mathrm{max}}. $$
 And $\lambda\,t_\mathrm{max} = -\frac{x}{1 - x} \ln x$, so $\theta_\mathrm{max} = \theta_0\,x^{x/(1-x)}$. For the cup of peroxide $x = 3.464 \times 10^{-4}/0.030 = 0.01155$. The top comes after 150 s, and it has 0.949 of $\theta_0$. The simulation in @sec:hea-leak showed the same, up to its scatter: 18.4 K of 19.3 K, or 0.953.
 2. We need $\frac{x}{1 - x} \ln x = \ln 0.99 = -0.01005$. For $x = 0.002$ the left side is $-0.0125$, for $x = 0.001$ it is $-0.0069$, and for $x = 0.00155$ it is $-0.0100$. So $x$ may be 0.00155 at most.
-3. $0.01155/0.00155 = 7.45$. The leak must be about 7.4 times smaller, 0.020 J/(K s) in place of 0.15. That is hard with paper. But $x$ is a quotient. The same $x$ comes from a reaction that is 7.4 times faster, and more yeast does that for a few cents. (The yeast and its water then belong into $C_p$.) A quick reaction beats a good lid.
+3. $0.01155/0.00155 = 7.45$. The leak must be about 7.4 times smaller, 0.020 J/(K s) in place of 0.15. That is hard with paper. But $x$ is a quotient. The same $x$ comes from a reaction that is 7.4 times faster, and more yeast does that for a few cents. (The yeast and its water then belong into $C_p$.) A quick reaction beats a good lid. This is a sum on paper. In the lab keep to 3 g of yeast, because more yeast lets the foam rise faster.
 :::
 
 ::: answer exr:hea-hot-flame

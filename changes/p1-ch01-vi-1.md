@@ -1,0 +1,2 @@
+- Added: the opening and Sections 1.1 to 1.4 of P1 Chapter 1 in Vietnamese, with the Vietnamese labels of 29 figures.
+- Changed: single numbers in 11 displayed equations of P1 Chapter 1 stand in `\qty{}{}`, so that the Vietnamese edition prints them with a comma.

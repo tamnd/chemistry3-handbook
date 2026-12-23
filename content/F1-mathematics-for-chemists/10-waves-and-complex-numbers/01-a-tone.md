@@ -83,7 +83,7 @@ With two equal amplitudes the sum can even be nothing. Two loudspeakers can play
 
 What if the two frequencies differ a little? Then the tones cannot stay in step. @fig:wav-two-tones-beat starts with both on a crest. The faster one gains a little in each swing. After some time it is half a swing ahead, and the two cancel. After the same time again it is a whole swing ahead, and they are back in step.
 
-::: figure fig:wav-two-tones-beat {fig=f1-10-two-tones-beat width=1}
+::: figure fig:wav-two-tones-beat {fig=f1-10-two-tones-beat width=1 interactive=beat-of-two}
 Two tones of 10 Hz and 11 Hz, and their sum. In one second the faster one makes one swing more. So the sum is strong once in each second.
 :::
 

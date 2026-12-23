@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="152.27pt" viewBox="0 0 378.1 152.27">
 <!-- figure f1-09-way-back from figs/F1/f1-09-way-back.py, function way_back_figure; fig:eig-way-back -->
-<metadata id="m3-figure">{"name": "f1-09-way-back", "source": "figs/F1/f1-09-way-back.py", "function": "way_back_figure", "labels": ["fig:eig-way-back"], "sha256": "decbe44390b336b50de1bf4192d00f0bf279885ea0f25a71da544d1a92a4736a", "kind": "graph", "alt": "Left: boxes A, B and C, with an arrow of 0.20 from A to B, one of 0.10 back, and one of 0.050 from B to C. Right: A falls from 100 and B climbs to about 50 in the first 60 minutes. After about 10 minutes B lies on a dashed line that starts at 70 and is halved every 22 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-way-back", "source": "figs/F1/f1-09-way-back.py", "function": "way_back_figure", "labels": ["fig:eig-way-back"], "sha256": "e18c00acf2d295303b8c80cdafafb80d525105c3a444c1de2a2152db31616511", "kind": "graph", "alt": "Left: boxes A, B and C, with an arrow of 0.20 from A to B, one of 0.10 back, and one of 0.050 from B to C. Right: A falls from 100. B climbs to 49 in 8 minutes and falls to 11 after 60 minutes. After about 10 minutes B lies on a dashed line that starts at 70 and is halved every 22 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
