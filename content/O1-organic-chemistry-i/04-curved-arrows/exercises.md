@@ -272,7 +272,7 @@ Three molecules have a chain of eight carbon atoms and one group at its end: oct
 :::
 
 ::: exercise exr:psh-mix-two-charges {level=2 kind=data}
-Betaine is a small molecule with two charges: $\ce{(CH3)3N+-CH2-COO-}$.
+Betaine is a small molecule with two charges: $\ce{(CH3)3N^+-CH2-COO^-}$.
 
 1. Draw it with all its lone pairs. What is the sum of its charges?
 2. A friend draws an arrow from a hydroxide ion to the nitrogen atom, "because of the plus sign". What does the account answer?

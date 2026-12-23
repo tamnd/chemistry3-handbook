@@ -336,7 +336,7 @@ Do not mix the substances that you have chosen. This is a problem for paper, and
 :::
 
 ::: solution exr:psh-mix-two-chains
-1. The carbon atom has four lines, and a fifth one would bring it to 10 electrons. A pair must leave in the same step. The pair of a line C-H could go to hydrogen, and the pair of the line C-C could go to the other carbon atom. The first would make $\ce{H-}$, and the second $\ce{CH3-}$, whose acid methane has about 60. Both are very bad homes. So the account passes with two arrows, and still nothing comes of it.
+1. The carbon atom has four lines, and a fifth one would bring it to 10 electrons. A pair must leave in the same step. The pair of a line C-H could go to hydrogen, and the pair of the line C-C could go to the other carbon atom. The first would make $\ce{H-}$, and the second $\ce{CH3-}$, whose acid methane has about 60. Both are the worst homes that you have met so far. So the account passes with two arrows, and still nothing comes of it.
 2. The arrow goes from a lone pair of oxygen to a silicon atom. Oxygen gives a pair and goes up to +1. Silicon gets one and goes down to −1. The sum stays 0.
 3. *Second step:* one arrow from the line Si-Si to the other silicon atom. The first silicon atom is back at 0, and the ion $\ce{SiH3-}$ is free. *Third step:* one arrow from the lone pair of $\ce{SiH3-}$ to a hydrogen atom at the oxygen atom with the plus sign, and one from this line O-H to oxygen. *Sum:* $\ce{Si2H6 + H2O -> SiH4 + SiH3OH}$.
 4. The water opens Si-Si and O-H: $199 + 463 = 662$ kJ. New are Si-H and Si-O: $323 + 466 = 789$ kJ. So 127 kJ of heat comes out for one mole.
@@ -368,7 +368,7 @@ Do not mix the substances that you have chosen. This is a problem for paper, and
 ::: solution exr:psh-mix-two-charges
 1. The nitrogen atom has four lines and no lone pair. The oxygen atom of C=O has two pairs, and the one with the minus sign has three. The charges are +1 and −1, so the sum is 0. It is a molecule with two charges and not a salt of two particles.
 2. Nitrogen has 8 electrons in its four lines. One more pair makes 10, and no other pair leaves. The plus sign counts protons and electrons, and it does not promise room.
-3. To the group $\ce{COO-}$. One arrow goes from a lone pair of the oxygen atom to the hydrogen atom of the acid, and one from the line of this hydrogen atom to its old partner. The product is $\ce{(CH3)3N+-CH2-COOH}$ with the charge +1.
+3. To the group $\ce{COO-}$. One arrow goes from a lone pair of the oxygen atom to the hydrogen atom of the acid, and one from the line of this hydrogen atom to its old partner. The product is $\ce{(CH3)3N^+-CH2-COOH}$ with the charge +1.
 4. $10^{4.76-1.83} = 10^{2.93} = 850$, and $10^{2.58-1.83} = 10^{0.75} = 5.6$. The atom with the charge is oxygen in all three ions, and it shares with one more oxygen atom in all three. So the first two holders make no difference. The third one is at work, the pull: a whole plus sign, two bonds away, helps to hold the new minus. It does more than one fluorine atom.
 5. A solid. The plus end of one particle lies near the minus end of the next, and this attraction holds in all directions, as in a salt. Molecules of this size without a charge hold each other by far less.
 :::

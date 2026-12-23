@@ -208,27 +208,64 @@ Three sentences can be true. First: "This medicine contains one of the two hands
 ## Mixed problems of Part II
 
 ::: answer exr:mir-mix-what-must-you-do
-1. A: a turn about a single bond. B: a flip of the ring. C and D: bonds must break. E: only a turn of the whole molecule. F: the second bond of C=C must break. 2. C, D and F. 3. A has 16 kJ/mol and B has 43. The three with bonds that break have some hundred. 4. The two forms in C are mirror images with the same boiling point, and a polarimeter tells them apart.
+1. A: a turn about a single bond. B: a flip. C, D and F: a bond breaks. E: a turn of the whole molecule. 2. C, D and F. 3. A has 16, B has 43, and the broken bonds have some hundred. 4. C, with a polarimeter.
+:::
+
+::: solution exr:mir-mix-what-must-you-do
+1. A: a turn about a single bond. B: a flip of the ring. C and D: bonds must break. E: only a turn of the whole molecule. F: the second bond of C=C must break.
+2. C, D and F.
+3. A has 16 kJ/mol and B has 43. The three with bonds that break have some hundred.
+4. The two forms in C are mirror images with the same boiling point, and a polarimeter tells them apart.
 
 In D and F the two substances are not mirror images, so all their numbers can differ, and a thermometer is enough in principle. In A and B the hill is so low that the molecules cross it many thousand times a second or more. There is one bottle, with both shapes in it. In E there is not even a hill between two shapes, for only the paper was turned. So the word *different* has three meanings here: another look, another shape and another substance.
 :::
 
 ::: answer exr:mir-mix-three-flips
-1. B. In a flip each group keeps its side of the ring (up or down) and changes its kind of place (upright or outward). Only B has chlorine up, methyl down and both outward. 2. In A both groups have changed the side. This is the mirror image, another substance with the same boiling point. In C only methyl has changed the side. Now both are up, so this is the *cis* form and a diastereomer. 3. The chair on the left costs $1.8 + 7.3 = 9.1$ kJ/mol more. The ratio is $\mathrm{e}^{9.1/2.48} = 39$, so about 39 of 40 molecules have both groups outward. 4. No. A flip breaks no bond, so the order of the four groups at each centre stays. The mirror image A is not on any path that has only turns.
+1. B. 2. A is the mirror image. C is the *cis* form, a diastereomer. 3. About 39. 4. No.
+:::
+
+::: solution exr:mir-mix-three-flips
+1. B. In a flip each group keeps its side of the ring (up or down) and changes its kind of place (upright or outward). Only B has chlorine up, methyl down and both outward.
+2. In A both groups have changed the side. This is the mirror image, another substance with the same boiling point. In C only methyl has changed the side. Now both are up, so this is the *cis* form and a diastereomer.
+3. The chair on the left costs $1.8 + 7.3 = 9.1$ kJ/mol more. The ratio is $\mathrm{e}^{9.1/2.48} = 39$, so about 39 of 40 molecules have both groups outward.
+4. No. A flip breaks no bond, so the order of the four groups at each centre stays. The mirror image A is not on any path that has only turns.
 :::
 
 ::: answer exr:mir-mix-hand-that-flips
-1. One methyl group is upright and one is outward. The two halves of the ring are not alike, so there is no mirror plane, and this one shape has a hand. 2. The upright group is outward now, and the outward one is upright. This chair is the mirror image of the first one. 3. No. Mirror images have the same energy, so the shares are 50 and 50 at every temperature. Each molecule changes its hand at each flip, and the crowd is even at each moment. For each molecule there is a mirrored one, and the angles cancel. 4. The flat ring has a plane between the two groups. It shows what is left after all flips, the mean of both chairs, and a tube measures this mean. 5. No. In the *trans* form a flip turns two outward groups into two upright ones. Both chairs have the same hand, for no plane appears in the flat drawing either. So there are two substances, and each one turns light.
+1. No plane, so this one chair has a hand. 2. Its mirror image. 3. No, the shares are 50 and 50. 4. The flat drawing shows the mean of both chairs. 5. No, the *trans* form has two hands that stay.
+:::
 
-What if you make it very cold? The hill of the flip is 43 kJ/mol. The colder it is, the fewer molecules get over it. At −170 °C a molecule would wait about a hundred years for one flip, by the rule of Chapter 7. Then the two chairs of the *cis* form would be two hands that stay. So "has a hand" and "is one substance" need a temperature and a time, as @law:trn-one-population says.
+::: solution exr:mir-mix-hand-that-flips
+1. One methyl group is upright and one is outward. The two halves of the ring are not alike, so there is no mirror plane, and this one shape has a hand.
+2. The upright group is outward now, and the outward one is upright. This chair is the mirror image of the first one.
+3. No. Mirror images have the same energy, so the shares are 50 and 50 at every temperature. Each molecule changes its hand at each flip, and the crowd is even at each moment. For each molecule there is a mirrored one, and the angles cancel.
+4. The flat ring has a plane between the two groups. It shows what is left after all flips, the mean of both chairs, and a tube measures this mean.
+5. No. In the *trans* form a flip turns two outward groups into two upright ones. Both chairs have the same hand, for no plane appears in the flat drawing either. So there are two substances, and each one turns light.
+
+What if you cool it far down? The hill of the flip is 43 kJ/mol. The colder it is, the fewer molecules get over it. At −170 °C a molecule would wait about a hundred years for one flip, by the rule of Chapter 7. Then the two chairs of the *cis* form would be two hands that stay. So "has a hand" and "is one substance" need a temperature and a time, as @law:trn-one-population says.
 :::
 
 ::: answer exr:mir-mix-two-rotations
-1. With the share $x$ of shape 1: $100x - 60(1-x) = 60$, so $160x = 120$ and $x = 0.75$. 2. The ratio is 3, and $E = RT \ln 3 = 2.48 \times 1.10 = 2.7$ kJ/mol. Shape 1 lies lower. 3. The ratio is $\mathrm{e}^{2.72/2.89} = 2.56$, so the shares are 72 % and 28 %. The angle is $0.72 \times 100 - 0.28 \times 60 = +55$°. 4. No centre has changed. To become *S*, a molecule must break a bond, and a turn about a bond does not do that. Only the shares of the two shapes are different. The test is to cool the tube again to 25 °C. If the angle comes back to +60°, then the excess was 100 % all the time. A lost excess does not come back. 5. The *S* form has the mirrored shapes with −100° and +60° and the same energies, so the shares are the same, and you measure −60°. Equal parts of both give 0 at each temperature.
+1. 75 %. 2. 2.7 kJ/mol. 3. 72 % and 28 %, and +55°. 4. No centre has changed. Cool the tube again. 5. −60°, and 0.
+:::
+
+::: solution exr:mir-mix-two-rotations
+1. With the share $x$ of shape 1: $100x - 60(1-x) = 60$, so $160x = 120$ and $x = 0.75$.
+2. The ratio is 3, and $E = RT \ln 3 = 2.48 \times 1.10 = 2.7$ kJ/mol. Shape 1 lies lower.
+3. The ratio is $\mathrm{e}^{2.72/2.89} = 2.56$, so the shares are 72 % and 28 %. The angle is $0.72 \times 100 - 0.28 \times 60 = +55$°.
+4. No centre has changed. To become *S*, a molecule must break a bond, and a turn about a bond does not do that. Only the shares of the two shapes are different. The test is to cool the tube again to 25 °C. If the angle comes back to +60°, then the excess was 100 % all the time. A lost excess does not come back.
+5. The *S* form has the mirrored shapes with −100° and +60° and the same energies, so the shares are the same, and you measure −60°. Equal parts of both give 0 at each temperature.
 :::
 
 ::: answer exr:mir-mix-methylcyclohexanols
-1. Eleven. With both groups at one corner there is one substance. For neighbours (1,2) there are four, for 1,3 there are four, and for opposite corners (1,4) there are two. 2. Four pairs: two with 1,2 and two with 1,3. The molecule with both groups at one corner has a mirror plane, and so have the two 1,4 forms, through both groups. 3. Seven. The two hands of a pair boil at the same temperature, so $11 - 4 = 7$. 4. In 1,2-*trans*, in 1,3-*cis* and in 1,4-*trans*. Outward points a little up at one corner and a little down at the next one, and so on round the ring. So two outward groups are on different sides after one step or three steps, and on the same side after two.
+1. Eleven. 2. Four. 3. Seven. 4. 1,2-*trans*, 1,3-*cis* and 1,4-*trans*.
+:::
+
+::: solution exr:mir-mix-methylcyclohexanols
+1. Eleven. With both groups at one corner there is one substance. For neighbours (1,2) there are four, for 1,3 there are four, and for opposite corners (1,4) there are two.
+2. Four pairs: two with 1,2 and two with 1,3. The molecule with both groups at one corner has a mirror plane, and so have the two 1,4 forms, through both groups.
+3. Seven. The two hands of a pair boil at the same temperature, so $11 - 4 = 7$.
+4. In 1,2-*trans*, in 1,3-*cis* and in 1,4-*trans*. Outward points a little up at one corner and a little down at the next one, and so on round the ring. So two outward groups are on different sides after one step or three steps, and on the same side after two.
 
 A flat drawing is enough for the parts 1 to 3, because they ask what a flip cannot change. Part 4 asks for a shape, and there you need the chair.
 :::
@@ -238,7 +275,15 @@ Begin with the *meso* form at the angle at which both ends hide each other fully
 :::
 
 ::: answer exr:mir-mix-diol
-1. @fig:mir-mix-diol has all six circles. 2. The two with the methyl groups at 60 degrees, one to the right and one to the left. In the third one each group stands opposite its twin, and the molecule has a point in its middle. Go from any atom through this point, and you find the same kind of atom on the other side. Such a molecule is its own mirror image too, although it has no plane. 3. No. The three circles have different distances between the groups, so none is the mirror image of another. All three belong to one and the same hand. 4. The (2*R*,3*R*) form, in the circle with the methyl groups opposite each other. In the *meso* form the O-H groups are near only when the methyl groups are near as well. 5. *Particles:* two of the three shapes have a hand, but each molecule goes from one to the other in a moment, and both have the same energy. So each hand is there as often as the other. *Bottle:* the liquid does not turn plane light, and nobody can sort it into two parts.
+1. The solution has all six circles. 2. The two with the methyl groups at 60 degrees. The third one has a point in its middle. 3. No. 4. The (2*R*,3*R*) form. 5. Each shape is there as often as its mirror image, so the liquid does not turn plane light.
+:::
+
+::: solution exr:mir-mix-diol
+1. @fig:mir-mix-diol has all six circles.
+2. The two with the methyl groups at 60 degrees, one to the right and one to the left. In the third one each group stands opposite its twin, and the molecule has a point in its middle. Go from any atom through this point, and you find the same kind of atom on the other side. Such a molecule is its own mirror image too, although it has no plane.
+3. No. The three circles have different distances between the groups, so none is the mirror image of another. All three belong to one and the same hand.
+4. The (2*R*,3*R*) form, in the circle with the methyl groups opposite each other. In the *meso* form the O-H groups are near only when the methyl groups are near as well.
+5. *Particles:* two of the three shapes have a hand, but each molecule goes from one to the other in a moment, and both have the same energy. So each hand is there as often as the other. *Bottle:* the liquid does not turn plane light, and nobody can sort it into two parts.
 
 ::: figure fig:mir-mix-diol {fig=o1-06-mixed-answer-diol width=1}
 The six shapes without hidden pairs. Above is the *meso* form, below is one hand of the other form.
