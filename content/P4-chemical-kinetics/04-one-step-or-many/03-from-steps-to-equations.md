@@ -50,7 +50,7 @@ $$ \frac{\mathrm{d}[\ce{H}]}{\mathrm{d}t} = k_2[\ce{Br}][\ce{H2}] - k_3[\ce{H}][
 They differ in one sign, that of $k_3$: this step makes one and uses the other. In the row of Br stand the numbers 2 and −2, because one event of step 1 makes two atoms.
 :::
 
-You can solve such equations with a computer in small steps of time (F5), and F1 has the method: slope times time, again and again. In the moving figure you put a list together, and the table, the equations and the curves grow with it.
+You can solve such equations with a computer in small steps of time (F5), and F1 has the method: slope times time, again and again. In the moving figure you put a list together, and the table and the curves grow with it.
 
 ::: figure fig:ste-build {fig=p4-04-build-a-mechanism width=1 interactive=build-a-mechanism}
 A list that you build. Switch four steps on and off. The table gets a column for each step, and the curves are computed from the equations of its rows. The constants are invented.

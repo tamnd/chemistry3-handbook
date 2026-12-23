@@ -26,7 +26,7 @@ def hidden(c):
     c.helper(f(TOP, 0), f(TOP, i(TOP)))
     c.label(f(3.0, a(3.0)), r"\mathrm{A}", pos="above right", color=USED)
     c.label(f(31, 0.93), r"\mathrm{P}", pos="below", gap=5, color=FORMED)
-    c.label(f(TOP, i(TOP)), r"\mathrm{I}", pos="below", color=HIDDEN)
+    c.label(f(14, i(14)), r"\mathrm{I}", pos="below", color=HIDDEN)
     step(c, 9.6, 4.35, 3.7, 0.75, 1, "A -> I")
     step(c, 9.6, 3.35, 3.7, 0.75, 2, "I -> P")
     c.text((9.6, 2.45), "at the top of I:", pos="right", gap=0, color=HIDDEN)

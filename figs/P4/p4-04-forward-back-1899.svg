@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure p4-04-forward-back-1899 from figs/P4/p4-04-forward-back-1899.py, function constants; fig:ste-1899 -->
-<metadata id="m3-figure">{"name": "p4-04-forward-back-1899", "source": "figs/P4/p4-04-forward-back-1899.py", "function": "constants", "labels": ["fig:ste-1899"], "sha256": "9257ed6d505ad14009f682d2539c9122f2786416f70e58e7456cab9f2b0e5a57", "kind": "graph", "alt": "The constants on a scale of powers of ten against 1000 divided by the temperature. The forward constants fall along a straight line from 3.6 at 781 kelvin to 0.00012 at 556 kelvin. The constants of the way back lie about fifty to a hundred times lower on a slightly steeper line. The crosses, the way back times K, lie on the forward dots, and at the cold end a little under them."}</metadata>
+<metadata id="m3-figure">{"name": "p4-04-forward-back-1899", "source": "figs/P4/p4-04-forward-back-1899.py", "function": "constants", "labels": ["fig:ste-1899"], "sha256": "5f0d17cefebd0389a83ac598f13ed2e4299a57f1173ad59f76a1549935bed731", "kind": "graph", "alt": "The constants on a scale of powers of ten against 1000 divided by the temperature. The forward constants fall along a straight line from 3.6 at 781 kelvin to 0.00012 at 556 kelvin. The constants of the way back lie about fifty to a hundred times lower on a slightly steeper line. The crosses, the way back times K, lie on the forward dots, and at the cold end a little under them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -306,15 +306,19 @@
 <use xlink:href="#glyph-3-4" x="71.719" y="14.892"/>
 <use xlink:href="#glyph-3-5" x="74.14" y="14.892"/>
 <use xlink:href="#glyph-3-6" x="76.963" y="14.892"/>
-<use xlink:href="#glyph-3-7" x="80.448" y="14.892"/>
-<use xlink:href="#glyph-3-8" x="84.951" y="14.892"/>
-<use xlink:href="#glyph-3-0" x="87.721" y="14.892"/>
-<use xlink:href="#glyph-3-9" x="91.875" y="14.892"/>
-<use xlink:href="#glyph-3-10" x="96.03" y="14.892"/>
-<use xlink:href="#glyph-3-10" x="100.184" y="14.892"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="104.339" y="14.892"/>
+<use xlink:href="#glyph-3-7" x="82.682" y="14.892"/>
+<use xlink:href="#glyph-3-8" x="87.185" y="14.892"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-0" x="92.188" y="14.892"/>
+<use xlink:href="#glyph-3-9" x="96.343" y="14.892"/>
+<use xlink:href="#glyph-3-10" x="100.497" y="14.892"/>
+<use xlink:href="#glyph-3-10" x="104.652" y="14.892"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-5" x="108.806" y="14.892"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-2-6" x="291.872" y="44.407"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.7pt" height="161.68pt" viewBox="0 0 375.7 161.68">
 <!-- figure p4-04-build-a-mechanism from figs/P4/p4-04-build-a-mechanism.py, function build; fig:ste-build -->
-<metadata id="m3-figure">{"name": "p4-04-build-a-mechanism", "source": "figs/P4/p4-04-build-a-mechanism.py", "function": "build", "labels": ["fig:ste-build"], "sha256": "03494fcd7632464e951bb8cd45d161c610a8c187c64d045e73d22e0d31550f3e", "kind": "graph", "alt": "Left the table with four steps switched on: A to I, I to A, I and B to P, and P back to I and B. Right the curves: A falls, B falls more slowly, the hidden I rises to a low top and stays small, P rises. All come to rest."}</metadata>
+<metadata id="m3-figure">{"name": "p4-04-build-a-mechanism", "source": "figs/P4/p4-04-build-a-mechanism.py", "function": "build", "labels": ["fig:ste-build"], "sha256": "8d610a104ae71b38c8ba94ecebd7ff3ce63c77e7b7310db145d09fea6e985947", "kind": "graph", "alt": "Left the table with four steps switched on: A to I, I to A, I and B to P, and P back to I and B. Right the curves: A falls, B falls more slowly, the hidden I rises to a low top and stays small, P rises. All come to rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -373,7 +373,7 @@
 <use xlink:href="#glyph-1-6" x="261.925" y="15.357"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="215.082" y="83.236"/>
+<use xlink:href="#glyph-0-0" x="292.108" y="120.124"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-0-2" x="252.633" y="81.563"/>
@@ -382,6 +382,6 @@
 <use xlink:href="#glyph-0-3" x="269.259" y="56.752"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-1" x="227.971" y="114.064"/>
+<use xlink:href="#glyph-0-1" x="321.36" y="121.108"/>
 </g>
 </svg>

@@ -35,5 +35,5 @@ def build(c):
     f.axes("t", "c", "min", "mmol/L", xticks=(0, 10, 20, 30), yticks=(0, 0.5, 1), over=0.25)
     for j, (n, color, dash) in enumerate((("A", USED, "solid"), ("I", HIDDEN, "solid"), ("B", BACK, "dashed"), ("P", FORMED, "solid"))):
         f.curve((T[::40], Y[::40, j]), color=color, dash=dash)
-    for n, j, t, pos, color in (("A", 0, 20, "above", USED), ("B", 2, 8, "above right", BACK), ("P", 3, 14, "above", FORMED), ("I", 1, 14, "above", HIDDEN)):
+    for n, j, t, pos, color in (("A", 0, 20, "above", USED), ("B", 2, 8, "above right", BACK), ("P", 3, 14, "above", FORMED), ("I", 1, 27, "below", HIDDEN)):
         c.label(f(t, Y[round(t / 30 * 4000), j]), rf"\mathrm{{{n}}}", pos=pos, color=color, gap=4)
