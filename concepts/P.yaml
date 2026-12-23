@@ -1380,7 +1380,7 @@
     vi: thế điện hoá
   forms:
     en: [electrochemical potentials]
-  home: P7/02-where-the-voltage-sits
+  home: P7/02-where-the-voltage-sits/03-electrochemical-potential
   prerequisites: [chemical-potential]
 - id: liquid-junction-potential
   term:
@@ -1388,7 +1388,7 @@
     vi: thế tiếp xúc lỏng
   forms:
     en: [liquid junction potentials]
-  home: P7/02-where-the-voltage-sits
+  home: P7/02-where-the-voltage-sits/06-where-two-waters-meet
   prerequisites: [transport-number, electrochemical-potential]
 - id: debye-huckel-theory
   term:

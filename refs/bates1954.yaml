@@ -11,3 +11,5 @@ doi: 10.6028/jres.053.037
 url: https://doi.org/10.6028/jres.053.037
 open: true
 note: The voltage of the cell of hydrogen and silver chloride in dilute hydrochloric acid at 17 temperatures, 81 cells at 25 °C. A work of the US government.
+uses:
+  P7/02: "The potential of silver chloride at 0 °C and at 25 °C, and the cell without a junction."
