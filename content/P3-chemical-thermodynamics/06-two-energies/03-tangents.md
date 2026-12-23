@@ -61,7 +61,7 @@ Each of them is a **fundamental equation**. It holds the same knowledge as the o
 :::
 
 ::: lean law:gib-fundamental
-**A computer checked this.** Lean checked what @fig:gib-curve-from-tangents shows, at constant volume. Take a curve $U(S)$ that bends upward and has one slope $T$ at each point. Give away the curve and keep only the numbers $A(T) = U - TS$, one for each of these slopes. Then the whole curve $U(S)$ comes back from them: at each $S$ it is the largest value of $A(T) + TS$. That $\mathrm{d}U = T\,\mathrm{d}S - p\,\mathrm{d}V$ holds is physics, and Lean did not check it.
+**A computer checked this.** Lean checked what @fig:gib-curve-from-tangents shows, at constant volume. Take a curve $U(S)$ that bends upward and has one slope $T$ at each point. Give away the curve and keep only the numbers $A(T) = U - TS$, one for each of these slopes. Then the whole curve $U(S)$ comes back from them: at each $S$ it is the largest value of $A(T) + TS$. Lean did not check the four equations. The first one is physics, and the other three follow from it by the rule for the change of a product.
 :::
 
 Each energy has two variables of its own, the ones behind the $\mathrm{d}$. @fig:gib-four-energies lists them. The pair tells you two things: what you have to hold, and which energy decides when you hold it. Hold $T$ and $p$, and $G$ falls to its lowest value. Hold $T$ and $V$, and it is $A$. In a thermos bottle that is shut and rigid, $U$ and $V$ are held, and there the entropy decides and goes up.

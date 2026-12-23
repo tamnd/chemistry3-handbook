@@ -96,7 +96,7 @@ So if you draw $\ln(\gamma_\mathrm{A}/\gamma_\mathrm{B})$ against $x_\mathrm{A}$
 :::
 
 ::: lean der:mix-area-test
-**A computer checked this.** Lean checked @eq:mix-area. It used @eq:mix-duhem-gamma between the ends, and that both logarithms go to a finite value at the ends without a jump. The proof goes in one direction only. When the areas differ, something is wrong. When they agree, two errors may still hide each other.
+**A computer checked this.** Lean checked @eq:mix-area. It used @eq:mix-duhem-gamma between the ends. It also used that each activity coefficient is 1 for the pure substance, and that both logarithms go to a finite value at the ends without a jump. The proof goes in one direction only. When the areas differ, something is wrong. When they agree, two errors may still hide each other.
 :::
 
 @fig:mix-consistent-or-not has the drawing. For chloroform and acetone the areas are 0.20 below and 0.21 above. They differ by 2 % of their sum. For carbon disulfide and acetone they are 0.390 and 0.391. These areas belong to a smooth curve through the dots, carried on to both edges. Nobody measured the edges, and they add a doubt of about 0.01 to each area. For numbers read from a column of mercury in 1900, that is good work.

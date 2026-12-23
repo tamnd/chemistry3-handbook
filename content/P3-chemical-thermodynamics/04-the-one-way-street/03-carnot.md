@@ -55,7 +55,7 @@ $$ \eta_\mathrm{max} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}}. $$ {#eq:one-carnot
 :::
 
 ::: lean der:one-carnot
-**A computer checked this.** Lean checked @eq:one-heat-ratio and @eq:one-carnot from the four strokes. Then it checked something larger, with the sentence of Kelvin as its start. An engine that can run backward has the largest share of all engines between the same two baths. So all engines that can run backward have the same share, whatever is inside. For all other engines Lean proved only that their share is not larger. That friction makes it smaller is physics.
+**A computer checked this.** Lean checked @eq:one-heat-ratio and @eq:one-carnot from the four strokes of an ideal gas. Then it checked something larger, with the same things as given as in @sec:one-same-law. An engine that can run backward has the largest share of all engines between the same two baths. So all engines that can run backward have the same share, whatever is inside. For all other engines Lean proved only that their share is not larger. That friction makes it smaller is physics.
 :::
 
 ::: figure fig:one-four-strokes {fig=p3-04-four-strokes width=1}

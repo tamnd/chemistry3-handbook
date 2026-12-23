@@ -46,6 +46,10 @@ $$ \Delta G = \left(\frac{\partial G_\mathrm{sys}}{\partial \xi}\right)_{T,p} = 
 *Step 5.* A closed system at constant temperature and pressure can only lower its $G$ by itself (Chapter 6). So $\Delta G\,\mathrm{d}\xi < 0$ for each step that happens. Where $\Delta G$ is negative, $\mathrm{d}\xi$ is positive and the reaction goes to the right. Where $\Delta G$ is positive, it goes to the left. Where $\Delta G$ is zero, no small step in either direction lowers $G_\mathrm{sys}$.
 :::
 
+::: lean der:ext-slope
+**A computer checked this.** Lean checked @eq:ext-slope for a mixture of ideal gases, with any number of substances, where no gas is used up. Its prices change along the road, and Lean found that all these changes together add nothing. For other mixtures it checked nothing. There the slope stands on @eq:pot-dg, as in step 1.
+:::
+
 For our reaction the sum has four terms:
 $$ \Delta G = \mu(\ce{CO2}) + \mu(\ce{H2}) - \mu(\ce{CO}) - \mu(\ce{H2O}). $$
 In words, $\Delta G$ is the price of the products minus the price of the reactants, all at the prices of *this* mixture.

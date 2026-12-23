@@ -67,7 +67,7 @@ So whoever breaks the first sentence can break the second. The numbers do not ma
 :::
 
 ::: lean der:one-kelvin-from-clausius
-**A computer checked this.** The derivation uses 100 J, 30 J and 70 J. Lean checked it for every engine and every forbidden machine. If one machine carries too little in a round, it runs for more rounds. Lean took three things as given. Two machines may stand side by side, somebody has an engine that gives work, and the sentence of Kelvin holds. The last one is a law of nature, and Lean did not prove it.
+**A computer checked this.** The derivation uses 100 J, 30 J and 70 J. Lean checked it for every engine and every forbidden machine. If one machine carries too little in a round, it runs for more rounds. Lean took four things as given. There are only two baths, and after whole rounds a machine has the same energy as before, so its work comes from the two heats. Two machines may stand side by side. Somebody has an engine that gives work. And the sentence of Kelvin holds. The last one is a law of nature, and Lean did not prove it.
 :::
 
 @fig:one-one-forbids-the-other shows the pair. @exr:one-clausius-gives-kelvin asks for the other half: from a machine that breaks the sentence of Kelvin you build one that breaks the sentence of Clausius. Then the two are one law in two dresses.

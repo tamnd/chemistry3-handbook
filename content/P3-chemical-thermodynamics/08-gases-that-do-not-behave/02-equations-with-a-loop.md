@@ -92,7 +92,7 @@ On the left is a rectangle under the flat line. On the right is the area under t
 :::
 
 ::: lean der:fug-equal-areas
-**A computer checked this.** Lean checked both derivations of this section. The two conditions have one solution and no other, the values of @eq:fug-critical, and there $p_\mathrm{c}V_\mathrm{c}/(RT_\mathrm{c})$ is $\frac{3}{8}$ for each $a$ and $b$. At every higher temperature the curve falls all the way, so it has no loop. And the balance of the two ends is the same as @eq:fug-equal-areas, for each smooth curve $p(V_\mathrm{m})$. For this, Lean took as given that $\mathrm{d}\mu = V_\mathrm{m}\,\mathrm{d}p$ holds along the whole curve, also in the loop. How well the equation fits a real gas is a question for the laboratory.
+**A computer checked this.** Lean checked both derivations of this section, for each positive $a$ and $b$ and for volumes larger than $b$. The two conditions have one solution and no other: $V_\mathrm{c} = 3b$ and $RT_\mathrm{c} = 8a/(27b)$. The pressure there is that of @eq:fug-critical, and $p_\mathrm{c}V_\mathrm{c}/(RT_\mathrm{c})$ is $\frac{3}{8}$. At every higher temperature the curve falls all the way, so it has no loop. And the balance of the two ends is the same as @eq:fug-equal-areas, for each smooth curve $p(V_\mathrm{m})$. For this, Lean took as given that $\mathrm{d}\mu = V_\mathrm{m}\,\mathrm{d}p$ holds along the whole curve, also in the loop. How well the equation fits a real gas is a question for the laboratory.
 :::
 
 The rule is called Maxwell's construction. In @fig:fug-equal-areas you can find the pressure by eye.

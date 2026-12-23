@@ -68,7 +68,7 @@ It holds for each substance, so it holds for a difference too: the slope of $\De
 :::
 
 ::: lean der:gib-gibbs-helmholtz
-**A computer checked this.** Lean checked both forms, the slope of $G/T$ with $T$ and the slope with $1/T$, for each temperature above zero. Two things went in: the slope of $G$ with $T$ is $-S$, and $H = G + TS$.
+**A computer checked this.** Lean checked both forms, the slope of $G/T$ with $T$ and the slope with $1/T$, at constant pressure and for each temperature above zero. Two things went in: the slope of $G$ with $T$ is $-S$, and $H = G + TS$.
 :::
 
 This is the equation of Gibbs and Helmholtz. Try it on water that evaporates. Water stands still beside its vapour when both have the same $G$. Then $\Delta G^\circ$ of the vapour at 1 bar is only the climb from the vapour pressure $p$ up to 1 bar, $\Delta G^\circ = RT\ln(\qty{1}{bar}/p)$. So a pressure gauge measures $\Delta G^\circ/T$.

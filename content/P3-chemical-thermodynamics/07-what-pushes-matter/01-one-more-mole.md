@@ -71,7 +71,7 @@ $G$ is a state function. It does not remember how the glass was filled. So the r
 :::
 
 ::: lean der:pot-plain-sum
-**A computer checked this.** Lean checked @eq:pot-sum for any number of substances, not only for two. It also checked that the prices are the same in a large and in a small glass of the same mixture. Two things went in. $G$ has a slope with each amount, and two times the mixture has two times the Gibbs energy, and so on for each factor. For a drop of a fog this fails, because its surface counts too.
+**A computer checked this.** Lean checked @eq:pot-sum for any number of substances, not only for two. It also checked that the prices are the same in a large and in a small glass of the same mixture. Two things went in. For a small step of all amounts together, @eq:pot-dg gives the change of $G$. And two times the mixture has two times the Gibbs energy, and so on for each factor. For a drop of a fog this fails, because its surface counts too.
 :::
 
 ::: figure fig:pot-add-in-one-ratio {fig=p3-07-add-in-one-ratio width=1}

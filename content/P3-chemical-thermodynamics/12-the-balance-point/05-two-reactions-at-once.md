@@ -28,7 +28,7 @@ $$ \mathrm{d}G_\mathrm{sys} = \Delta G_1\,\mathrm{d}\xi_1 + \Delta G_2\,\mathrm{
 :::
 
 ::: lean der:ext-two-slopes
-**A computer checked this.** Lean checked more than two reactions. Any number of ideal gases may stand over any number of pure solids, and any number of reactions may run. If all slopes are zero in one mixture, and no gas is missing in it, every other gas that the reactions can make lies higher, so there is no second lowest point. One thing went in: each molecule of the gas has at least one atom that never goes into a solid. Over carbon these are the atoms of H and O. Lean did not check that a point with all slopes zero exists.
+**A computer checked this.** The derivation shows that all slopes are zero at the lowest point. Lean checked the other direction, and not this one. Any number of ideal gases may stand over any number of pure solids, and any number of reactions may run. If all slopes are zero in one mixture, and no gas is missing in it, every other gas that the reactions can make lies higher, so there is no second lowest point. One thing went in: each molecule of the gas has at least one atom that never goes into a solid. Over carbon these are the atoms of H and O. Lean did not check that a point with all slopes zero exists.
 :::
 
 @fig:ext-two-valleys-at-once is the map of this land for steam over hot carbon.
