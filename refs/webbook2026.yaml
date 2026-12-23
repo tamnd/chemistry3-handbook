@@ -6,3 +6,5 @@ url: https://webbook.nist.gov/chemistry/fluid/
 accessed: 2026-12-22
 open: true
 note: The volume of one mole of a real gas at a pressure and a temperature that you choose, from the best equations that fit the measurements. Free to read; the books take only single values from it.
+uses:
+  P3/05: "Temperature and heat of boiling at 1.01325 bar of twelve liquids."
