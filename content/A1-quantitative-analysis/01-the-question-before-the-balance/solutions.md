@@ -45,7 +45,7 @@ Lead in the paint of toys, in mg/kg. Honey: "pure" has no analyte. Air at eight:
 
 *Air.* How many micrograms of nitrogen dioxide are in a cubic metre of air at the station, as the mean from eight to nine? The limit could be 200 µg/m³. Above it, buses must wait somewhere else. "At eight in the morning" is a part of the question, and it is already a plan for the sampling.
 
-*Honey.* "Pure" says what must not be there, and it does not say which thing. Somebody can add sugar syrup, water, or honey from another plant, and each needs its own analyte and its own limit. So first ask the person what he is afraid of.
+*Honey.* "Pure" says what must not be there, and it does not say which thing. Somebody can add sugar syrup, water, or honey from another plant, and each needs its own analyte and its own limit. So first ask people what they are afraid of.
 :::
 
 ::: answer exr:qst-ten-percent
@@ -76,8 +76,8 @@ With $p = 0.02$: $N = 0.98/(0.02 \cdot 0.01) = 4900$, and you expect 98. The num
 
 ::: solution exr:qst-salt-views
 1. Nothing. The crystals of potassium iodate are white, and there is only a trace of them.
-2. One kilogram of salt has $1000/58.44 = 17.1$ mol of $\ce{NaCl}$. The iodine is $0.030/126.90 = 2.36 \times 10^{-4}$ mol, and there is one unit of $\ce{KIO3}$ for each iodine. The ratio is 72,000 to 1. So in the picture nearly all the page is full of $\ce{Na+}$ and $\ce{Cl-}$ in their lattice. The iodate sits in crystals of its own between the crystals of the salt. It is not spread through the lattice.
-3. The analyte is $\ce{KIO3}$ (or the element, I), and the matrix is $\ce{NaCl}$. That the iodate sits in a few grains is a matter for @sec:qst-count: a pinch of salt has few of them.
+2. One kilogram of salt has $1000/58.44 = 17.1$ mol of $\ce{NaCl}$. The iodine is $0.030/126.90 = 2.36 \times 10^{-4}$ mol, and there is one unit of $\ce{KIO3}$ for each iodine. The ratio is 72,000 to 1. So in the picture nearly all the page is full of $\ce{Na+}$ and $\ce{Cl-}$ in their lattice. The iodate is not spread through the lattice. If it was mixed in dry, it sits in crystals of its own between the crystals of the salt. If it was sprayed on as a solution, it lies as a thin crust on some of them.
+3. The analyte is $\ce{KIO3}$ (or the element, I), and the matrix is $\ce{NaCl}$. If the iodate was mixed in dry, it sits in a few grains, and this is a matter for @sec:qst-count: a pinch of salt has few of them.
 :::
 
 ## Two ideas at once
@@ -123,7 +123,7 @@ The first plan is the most common one in real life, because it is done without l
 
 ::: solution exr:qst-good-enough
 1. The limit is only half of one uncertainty away. About three times in ten a value like this comes from water above the limit. For a baby this is too often, so the answer is "we cannot say that it is safe", and the next step is a better measurement or other water.
-2. For him 44 and 52 are the same water. The method is good enough, and even a cheaper one would do.
+2. For the beans 44 and 52 are the same water. The method is good enough, and even a cheaper one would do.
 3. Two uncertainties must fit between 48 and 50, so 1 mg/L.
 :::
 
@@ -185,7 +185,7 @@ The number $n$ follows from the wanted scatter. Put it into the cost, and the co
 :::
 
 ::: answer exr:qst-best-split
-3. $r = 3$, $n = 7$, cost 980. For $r = 1$ it is $n = 13$ and 1300, for $r = 6$ it is $n = 6$ and 1200. 4. For those with a method that is much better than the sampling, or with dear analyses.
+3. $r = 3$, $n = 7$, cost 980. For $r = 1$ it is $n = 13$ and 1300, for $r = 6$ it is $n = 6$ and 1200. 4. For those with a method that is much better than the sampling, or with costly analyses.
 :::
 
 ::: solution exr:qst-best-split
@@ -213,8 +213,8 @@ One plan for the biologist. Each place has its reason. Other plans are good, too
 :::
 
 2. All bottles come from one day. A storm mixes the lake, and a rain brings phosphate from the fields. The plan also does not see a small spring in the mud.
-3. He asks about germs that harm people, and not about phosphate. He needs several bottles from the beach, where the children are, from the days before Sunday. The mean of the lake is of no use to him, because nobody swims in a mean.
-4. From the shore you see green water, brown at the brook. In a drop there are nearly only water molecules, with a few ions between them, and green cells that are huge beside them. The biologist writes $\ce{PO4^3-}$ or "total phosphorus, as P", and he must say which: the numbers differ by a factor of three.
+3. The mayor asks about germs that harm people, and not about phosphate. That needs several bottles from the beach, where the children are, from the days before Sunday. The mean of the lake is of no use here, because nobody swims in a mean.
+4. From the shore you see green water, brown at the brook. In a drop there are nearly only water molecules, with a few ions between them, and green cells that are huge beside them. The biologist writes $\ce{PO4^3-}$ or "total phosphorus, as P", and must say which: the numbers differ by a factor of three.
 ::::
 
 ::: hint exr:qst-old-paint

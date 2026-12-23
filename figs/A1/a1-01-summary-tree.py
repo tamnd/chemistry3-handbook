@@ -5,12 +5,12 @@ from _a1_ideas import box, link
 
 from chb.figlib import FULL, figure
 
-STEPS = ((("Is there an analyte,", "a limit, a decision?"), ("ask the person", "again")), (("Has each grain", "the same chance?"), ("another plan:", "place, hour")),
+STEPS = ((("Is there an analyte,", "a limit, a decision?"), ("ask the person", "again")), (("Has each grain", "a known chance?"), ("another plan:", "place, hour")),
          (("Are there enough", "rare grains in it?"), ("more grains,", "or a mill")), (("Is the scatter", "small enough?"), ("work on the", "larger scatter")))
 
 
 @figure("a1-01-summary-tree", size=(FULL, 2.1), aspect="auto", kind="drawing",
-        alt="Four questions in a row with arrows for yes. Is there an analyte, a limit, a decision? Has each grain the same chance? Are there enough rare grains in it? Is the "
+        alt="Four questions in a row with arrows for yes. Is there an analyte, a limit, a decision? Has each grain a known chance? Are there enough rare grains in it? Is the "
             "scatter small enough? Below each is what to do for no: ask the person again; another plan; more grains or a mill; work on the larger scatter. "
             "After the last yes stands: now weigh.")
 def summary(c):

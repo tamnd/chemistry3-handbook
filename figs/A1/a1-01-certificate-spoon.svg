@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.17pt" height="169.47pt" viewBox="0 0 372.17 169.47">
 <!-- figure a1-01-certificate-spoon from figs/A1/a1-01-certificate-spoon.py, function spoons; fig:qst-certificate -->
-<metadata id="m3-figure">{"name": "a1-01-certificate-spoon", "source": "figs/A1/a1-01-certificate-spoon.py", "function": "spoons", "labels": ["fig:qst-certificate"], "sha256": "2e03cabb92c3c71a1e4113e0273afc966b412bedacd0f6e133ca7692bd9ec457", "kind": "graph", "alt": "Three rows on one scale from 0.1 to 10 grams. A mixed diet: nitrogen 0.1, most elements 0.5, boron, chlorine and sulfur 1, aluminium and silicon 4 grams. A breakfast cereal: iodine 0.3, metals 0.5, vitamin E 10 grams. One pure salt: more than 0.3 grams."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-certificate-spoon", "source": "figs/A1/a1-01-certificate-spoon.py", "function": "spoons", "labels": ["fig:qst-certificate"], "sha256": "cede2b972231c46a68b410b69d3132209b9dbd89b1edb75eedce0e36448f0a87", "kind": "graph", "alt": "Three rows on one scale from 0.1 to 10 grams. A mixed diet: nitrogen 0.1, most elements 0.5, boron, chlorine and sulfur 1, aluminium and silicon 4 grams. A breakfast cereal: iodine 0.3, metals 0.5, vitamin E 10 grams. One pure salt: more than 0.3 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -295,12 +295,12 @@
 <use xlink:href="#glyph-0-22" x="179.745" y="68.992"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-20" x="186.332" y="68.992"/>
-<use xlink:href="#glyph-0-22" x="193.393" y="68.992"/>
-<use xlink:href="#glyph-0-8" x="197.389" y="68.992"/>
-<use xlink:href="#glyph-0-19" x="200.213" y="68.992"/>
-<use xlink:href="#glyph-0-27" x="204.298" y="68.992"/>
-<use xlink:href="#glyph-0-24" x="206.658" y="68.992"/>
+<use xlink:href="#glyph-0-20" x="186.332" y="93.015"/>
+<use xlink:href="#glyph-0-22" x="193.393" y="93.015"/>
+<use xlink:href="#glyph-0-8" x="197.389" y="93.015"/>
+<use xlink:href="#glyph-0-19" x="200.213" y="93.015"/>
+<use xlink:href="#glyph-0-27" x="204.298" y="93.015"/>
+<use xlink:href="#glyph-0-24" x="206.658" y="93.015"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-33" x="332.384" y="68.992"/>

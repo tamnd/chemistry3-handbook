@@ -81,4 +81,6 @@ And look at your means in part one. If they lie above 20 percent for all three s
 
 ## Change one thing {#sec:qst-lab-change}
 
-Change one number of part one on paper: 10 soybeans and 90 mung beans. What should the scatter be for 20 beans, in percent of the share? Compute it with @eq:qst-relative and the factor from above. Then do the ten samples with the same beans and the same rules of the safety box, and compare.
+Take 10 of the 20 soybeans out of the bag and lay them on a plate that stands out of reach. In the bag are now 80 mung beans and 10 soybeans. How many soybeans do you expect among 20 beans, and by how many percent should this number scatter? Compute it with @eq:qst-relative. The bag has only 90 beans now, so the factor is $\sqrt{(90-N)/89}$.
+
+Then do ten samples of 20 beans with the same rules of the safety box, and compare. Count the 10 beans on the plate at the end as well, so that you have all 100. For control: you should expect 2.2 soybeans, with a scatter of 56 percent.

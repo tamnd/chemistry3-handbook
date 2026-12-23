@@ -11,7 +11,7 @@ Four questions before the balance. Only when all four have an answer does it mak
 - *A question for a balance* has four parts: the analyte, the thing it is in, a limit with a unit, and what will be done. The rest of the sample is the matrix.
 - *A result near the limit* may say "we cannot tell". This is a result, too.
 - *Seven verbs* are in each analysis: ask, sample, prepare, separate, measure, compare, tell. A later verb does not see the fault of an earlier one.
-- *A representative sample* is a word about the way: each grain had the same chance.
+- *A representative sample* is a word about the way: each grain had the same chance, or a chance that you know and correct for.
 - *The sampling error* has a shift, from the place, and a scatter, from luck. More of the same makes only the scatter smaller.
 - *Counting* gives the scatter: $R = \sqrt{(1-p)/(Np)}$. The number of rare grains in the sample matters, and the size of the lot does not.
 - *Rare things* need three times the number in which you expect one, to meet it in 95 of 100 cases.

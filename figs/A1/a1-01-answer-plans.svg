@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.27pt" height="180.07pt" viewBox="0 0 375.27 180.07">
 <!-- figure a1-01-answer-plans from figs/A1/a1-01-answer-plans.py, function answer; fig:qst-lake-answer -->
-<metadata id="m3-figure">{"name": "a1-01-answer-plans", "source": "figs/A1/a1-01-answer-plans.py", "function": "answer", "labels": ["fig:qst-lake-answer"], "sha256": "2212d58d7ab4f3d377e549a4fb36bb32007ce688179394524f424e62f46ecce2", "kind": "map", "alt": "The same lake with nine bottles. Five lie in the warm water in all parts of the map, three in the cold water of the deep hole at three depths, and one at the mouth of the brook. The cut shows the bottle at the brook, one in the warm water and the three in the cold."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-answer-plans", "source": "figs/A1/a1-01-answer-plans.py", "function": "answer", "labels": ["fig:qst-lake-answer"], "sha256": "56d2d03576f45275901616dfc3068fa33fbc9cf62b73e0b4584f223e4c9eeb2b", "kind": "map", "alt": "The same lake with nine bottles. Five lie in the warm water in all parts of the map, three in the cold water of the deep hole at three depths, and one at the mouth of the brook. The cut shows the bottle at the brook, one in the warm water and the three in the cold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -172,15 +172,15 @@
 <path fill="none" stroke-width="1.594" stroke="#86198f" stroke-miterlimit="10" d="M 295.74 -11.54 C 295.74 -8.55 293.28 -6.12 290.24 -6.12 C 287.2 -6.12 284.74 -8.55 284.74 -11.54 C 284.74 -14.53 287.2 -16.95 290.24 -16.95 C 293.28 -16.95 295.74 -14.53 295.74 -11.54 Z M 295.74 -11.54 " transform="matrix(0.995, 0, 0, -0.995, -1.111, 2.543)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="33.547" y="76.665"/>
-<use xlink:href="#glyph-0-1" x="37.945" y="76.665"/>
+<use xlink:href="#glyph-0-0" x="11.663" y="52.468"/>
+<use xlink:href="#glyph-0-1" x="16.061" y="52.468"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="41.201" y="76.665"/>
+<use xlink:href="#glyph-0-2" x="19.317" y="52.468"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="45.75" y="76.665"/>
-<use xlink:href="#glyph-0-3" x="50.246" y="76.665"/>
+<use xlink:href="#glyph-0-2" x="23.866" y="52.468"/>
+<use xlink:href="#glyph-0-3" x="28.362" y="52.468"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="74.629" y="151.088"/>

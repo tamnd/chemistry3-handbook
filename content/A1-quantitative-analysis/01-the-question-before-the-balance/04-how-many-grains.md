@@ -71,20 +71,20 @@ $$ R = \sqrt{\frac{0.9995}{1.88}} = 0.73. $$
 
 The scatter of the sampling is 73 percent of the result! And the chance to have no bad kernel at all in more than a kilogram of maize is $0.9995^{3767} = 0.15$. The ship is at the limit, and one time in seven the laboratory finds nothing.
 
-Is this simple model any good? The group of @fig:qst-shares measured the scatter of the sampling and found the square 214.0 (µg/kg)² at a mean of 20 µg/kg, and that is $\sqrt{214.0}/20 = 73$ percent [@johansson2000]. The agreement is too good. Real bad kernels are not all alike, and this makes the scatter larger, while the measured mean of 18 lots does not have to follow one model. But the size is right, and it comes from nothing more than counting.
+Is this simple model any good? The group of @fig:qst-shares measured the scatter of the sampling and found the square 214.0 (µg/kg)² at a mean of 20 µg/kg, and that is $\sqrt{214.0}/20 = 73$ percent [@johansson2000]. The agreement is too good. Real bad kernels are not all alike, and this makes the scatter larger, while the measured mean of 18 lots does not have to follow one model. But the size is right, and it comes from nothing more than counting. The group also made an estimate in another way, from the shape of all their results: at 20 µg/kg about 6 kernels in 10,000 are bad [@johansson2000b]. Our model has 5.
 :::
 
 ## The mill {#sec:qst-mill}
 
-Now the same bag goes through a mill. Nothing was added and nothing taken away, and the poison is the same. But where there was one bad kernel, there are now a million bad crumbs, and they go everywhere (@fig:qst-two-grinds).
+Now the same bag goes through a mill. Nothing was added and nothing taken away, and the poison is the same. But where there was one bad kernel, there are now many bad crumbs, and they go everywhere (@fig:qst-two-grinds).
 
 ::: figure fig:qst-two-grinds {fig=a1-01-same-gram-two-grinds width=1}
 The same share of dark material in large and in small grains. The ring is a spoon of the same mass. The left spoon has one dark grain or none. The right one has nearly its fair share, wherever you put it. The places are simulated.
 :::
 
-A spoon of 50 g holds 167 whole kernels. With one bad kernel in 2000, 92 such spoons in a hundred have none, and the other ones shout: one bad kernel among 167 gives 240 µg/kg, twelve times the truth. No spoon of whole kernels *can* give the right answer of 20. A spoon of fine meal can.
+A spoon of 50 g holds 167 whole kernels. With one bad kernel in 2000, 92 such spoons in a hundred have none, and the other ones shout: one bad kernel among 167 gives 240 µg/kg, twelve times the truth. No spoon of whole kernels *can* give the right answer of 20. A spoon of meal can, and it does so better the finer the meal is. After the mill of @fig:qst-shares, portions of 50 g still scattered by $\sqrt{56.3}/20 = 37.5$ percent [@johansson2000]. This is the scatter of about seven bad crumbs in a portion. A finer mill would make it smaller.
 
-So the order of the work is not free. The whole bag goes through the mill first, and the spoon comes second. The one who takes 50 g first and grinds them afterwards has a fine powder of the wrong kernels.
+So the order of the work is not free. The whole bag goes through the mill first, and the spoon comes second. If you take 50 g first and grind them afterwards, you have a fine powder of the wrong kernels.
 
 ## A constant for a powder {#sec:qst-constant}
 
@@ -99,7 +99,7 @@ The **sampling constant** $K_s$ of a powder is the mass of a portion for which t
 $$ m R^2 = K_s. $$ {#eq:qst-constant}
 :::
 
-In Section 7.2 of his free textbook, David Harvey uses the equation for real work with a cereal and with a drug in the feed of animals [@harveyac21]. A chemist does not need to know the grains for this. She weighs a few portions of about the same mass, analyses each, computes the scatter, and has $K_s$. (If the method itself scatters much, take its part out first. The next section shows how.)
+In Section 7.2 of his free textbook, David Harvey uses the equation for real work with a cereal and with a drug in the feed of animals [@harveyac21]. You do not need to know the grains for this. A laboratory weighs a few portions of about the same mass and analyses each, and the scatter of the results gives $K_s$. (If the method itself scatters much, take its part out first. The next section shows how.)
 
 ::: example ex:qst-portion (How much powder?)
 Portions of 0.50 g of a ground cereal scatter by 2.0 percent, and the method itself by much less. (The numbers are invented.) How large must a portion be for 0.5 percent?

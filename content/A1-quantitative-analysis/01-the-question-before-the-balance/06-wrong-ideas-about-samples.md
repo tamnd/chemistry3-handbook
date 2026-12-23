@@ -25,7 +25,7 @@ Careful work on a careless sample. The balance is right in all its digits, and t
 :::
 
 ::: misconception mis:qst-one-careful (One careful reading beats many quick ones)
-A friend says: "I did it once, but I did it properly." What did he learn about the scatter?
+A friend says: "I did it once, but I did it properly." What did this friend learn about the scatter?
 
 Nothing. One number has no scatter that you could see. Andy Buffler, Saalih Allie and Fred Lubben described two ways in which first-year students in physics think about data [@buffler2001]. (We read the abstract only.) For some, each reading can be the true value, so one good reading is enough. For others, the readings belong together as a set, and the set tells about the value and about the doubt.
 

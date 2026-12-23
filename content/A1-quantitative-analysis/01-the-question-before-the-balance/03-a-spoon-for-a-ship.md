@@ -8,7 +8,7 @@ A builder mixes dry sand and gravel and pours the mixture on a heap. Look at the
 A heap that was poured from one place, cut open. Large grains roll to the foot. Small ones stay near the middle. The three scoops hold three different mixtures. The drawing is a model and not a measured heap.
 :::
 
-A heap is not a mixture any more, once it was poured. The one who takes a scoop from the foot, because it is the nearest place, gets gravel. He can do it ten times with great care, and he will get gravel ten times.
+A heap is not a mixture any more, once it was poured. People who take a scoop from the foot, because it is the nearest place, get gravel. They can do it ten times with great care, and they will get gravel ten times.
 
 Two things sort the grains. A large grain rolls farther down a rough slope than a small one, since the small one falls into the first hollow. And when a layer of mixed grains moves, holes open and close between them all the time. A small grain falls through a hole that is too small for a large one. So the small ones go down and the large ones come up, as in @fig:qst-sift. People who work with powder call it sifting [@wikipediasegregation2026]. You know it from the breakfast table: the dust is at the bottom of the bag.
 
@@ -28,13 +28,15 @@ A **representative sample** is a sample taken in such a way that each grain of t
 
 This is a hard demand. Each grain, also the one in the middle of the hold, below ten metres of maize! That is why the best place to sample a cargo is not the hold at all. It is the belt or the pipe through which the maize comes out. There each kernel passes you once, and a cup that crosses the whole stream every ten minutes gives each of them the same chance.
 
+There is one way out. The chances may be unequal if you know them and correct for them. In @sec:qst-plans a small corner of a field gets more spoons than its share of the ground, and then each part of the field must count with its size (@ex:qst-layers).
+
 ::: definition def:qst-sampling-error (Sampling error) {lean="none: a definition of a difference, with nothing to prove"}
 The **sampling error** is the difference between what the sample contains and what the whole contains, for a perfect analysis of the sample.
 :::
 
 It has two parts, and they behave in different ways. One is a *shift*, which comes from the place and the way: the foot of the heap, the driest corner, the hour of the day. The other one is a *scatter*, which comes from chance: this time three bad kernels, next time one. The scatter gets smaller when you take more. The shift does not. If you take a hundred scoops from the foot, you know with great certainty what is at the foot.
 
-In 1936 an American magazine wanted to know who would become president. More than two million people sent their answers. The magazine named the wrong man, because it had asked people from lists on which the rich were too many [@wikipediasampling2026]. Two million answers had made the scatter tiny. They had done nothing to the shift.
+In 1936 an American magazine wanted to know who would become president. More than two million people sent their answers. The magazine named the wrong man, because it had taken the names from lists, such as those of its own subscribers and of people with a telephone. On these lists one party had far more friends than in the country [@wikipediasampling2026]. Two million answers had made the scatter tiny. They had done nothing to the shift.
 
 ## A river has a clock {#sec:qst-river}
 
@@ -99,7 +101,7 @@ A mill does more. It makes many small grains from each large one, and after this
 
 1. Choose a plan for each: by chance, by a grid, by layers, or by a cup in the stream.
 2. A lorry with gravel has stood at the end of a bumpy road. Why is the scoop from the top too coarse?
-3. Someone takes 50 scoops from the top of that lorry and says: "Fifty is enough." Which part of the sampling error did he make small?
+3. Someone takes 50 scoops from the top of that lorry and says: "Fifty is enough." Which part of the sampling error did this make small?
 :::
 
 ::: figure fig:qst-check-plan {fig=a1-01-check-which-plan width=1}

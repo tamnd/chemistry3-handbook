@@ -42,7 +42,7 @@ Ten portions of one well mixed soil sample scatter by 1.0 mg/kg. Ten samples fro
 
 $$ s_\text{samp} = \sqrt{2.6^2 - 1.0^2} = \sqrt{5.76} = 2.4 \text{ mg/kg.} $$
 
-It is not 1.6. The person who takes 1.0 from 2.6 forgets the square corner, and he thinks that the field is more even than it is.
+It is not 1.6. If you take 1.0 from 2.6, you forget the square corner, and you think that the field is more even than it is.
 :::
 
 A report that says "measured five times" does not tell you which of the two repeats it was. If all five came from the same flask, the small scatter is praise for the flask.

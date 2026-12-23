@@ -118,7 +118,7 @@ def lake(c, dots=()):
         a, b = x0 + 5.3 + 0.13 * (i % 4), y0 + 2.45 + 0.17 * i
         c.segment((a, b - 0.12), (a + 0.03, b + 0.16), color="#3F6B2E", width=1.3)
     c.segment((x0 + 0.05, y0 + 2.35), (x0 + 6.25, y0 + 2.35), color="muted", width=0.7, dash="dashed")
-    for p, t in (((1.4, 3.05), "brook"), ((2.9, 0.28), "beach"), ((5.8, 4.5), "reeds"), ((3.05, 2.75), "deep")):
+    for p, t in (((0.6, 3.95), "brook"), ((2.9, 0.28), "beach"), ((5.8, 4.5), "reeds"), ((3.05, 2.75), "deep")):
         c.text((x0 + p[0], y0 + p[1]), STRUT + t)
     u0, v0 = CUT
     wet = [(x, max(bed(x), 0)) for x in np.linspace(0.2, 6.0, 120) if bed(x) < SURFACE]

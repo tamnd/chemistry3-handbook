@@ -77,7 +77,7 @@ For @exr:qst-tablet-line. The content of the tablets during one shift, and the t
 A method gives 48 ± 4 mg/L, with one standard uncertainty. The limit is 50 mg/L.
 
 1. The limit protects babies. What do you tell the person who asks?
-2. The number is for a gardener who asks if the water saves him some fertilizer. What do you tell him?
+2. The number is for a gardener who asks if the water saves him some fertilizer. What is your answer now?
 3. How small would the uncertainty have to be, at the same result, to say "below the limit" by the rule of @sec:qst-limit?
 :::
 
@@ -86,7 +86,7 @@ A powder with grains 0.10 mm wide has $K_s = 10.5$ g. Your vessel takes 0.50 g a
 
 1. How large may the sampling constant be?
 2. How fine must the powder be?
-3. A colleague says: "I take five portions of 0.50 g and use the mean." What does he reach without a mill?
+3. A colleague says: "I take five portions of 0.50 g and use the mean." What does this reach without a mill?
 :::
 
 ::: exercise exr:qst-drug-in-feed {level=2 kind=data}
@@ -141,8 +141,8 @@ $$ r = \frac{s_\text{meth}}{s_\text{samp}} \sqrt{\frac{c_s}{c_a}} . $$
 
 1. You have nine bottles for the biologist. Mark nine places on a copy of the map and give a reason for each. In summer the warm water lies on the cold one, and the two do not mix.
 2. Which error can your plan not see?
-3. Why are the nine bottles nearly useless for the mayor? What does he need?
-4. Describe the lake in three views: what you see from the shore, what the particles in one drop are, and how the biologist writes his analyte.
+3. Why are the nine bottles nearly useless for the mayor? What does the mayor need?
+4. Describe the lake in three views: what you see from the shore, what the particles in one drop are, and how the biologist writes the analyte.
 :::
 
 ::: figure fig:qst-lake {fig=a1-01-problem-plans width=1}

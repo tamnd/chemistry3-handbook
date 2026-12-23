@@ -25,7 +25,7 @@ for big, small, _ in MOMENTS:
 def sift(c):
     page(c, FULL, 1.75)
     for k, (big, small, words) in enumerate(MOMENTS):
-        x0, y0 = 0.35 + 4.55 * k, 0.75
+        x0, y0 = 0.3 + 4.4 * k, 0.75
         c.path([(x0 - 0.03, y0 + 3.1), (x0 - 0.03, y0 - 0.03), (x0 + 4.03, y0 - 0.03), (x0 + 4.03, y0 + 3.1)], color="ink", width=1.3)
         for x, y in big:
             c.circle((x0 + x, y0 + y), R - 0.01, n=50, fill="#EBD48E", color=EDGE, width=0.8)

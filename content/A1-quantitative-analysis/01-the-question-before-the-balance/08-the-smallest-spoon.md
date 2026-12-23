@@ -24,7 +24,7 @@ Here is what the three papers say about the portion: the smallest one that is al
 1. *Order.* Put the eight rows in the order of the portion. Which is the smallest, and which the largest? By what factor do they differ?
 2. *Guess.* Aluminium needs eight times the portion of calcium. The food has 1604 mg/kg of calcium and 67.8 mg/kg of aluminium. Which reason can you think of? Write down one that has to do with grains and one that has nothing to do with them.
 3. *Compute.* Suppose that all the aluminium sits in dust from the soil, in grains 0.1 mm wide with a mass of 1.05 µg, and that a fifth of a grain is aluminium. How much dust is in one gram of the food? How many grains is this? By how many percent does a portion of 0.5 g scatter, and one of 4 g?
-4. *Test your model.* The certificate gives 67.8 ± 1.2 mg/kg, where 1.2 is two standard uncertainties. What would you like to ask the makers now?
+4. *Test your model.* The certificate gives 67.8 ± 1.2 mg/kg, where 1.2 is two standard uncertainties. For aluminium NIST itself took twelve portions of only 0.2 g, one from each of twelve packets. By how many percent does your model let one such portion scatter, and by how many the mean of the twelve? Can the grains be as you supposed? What would you like to ask the makers now?
 5. *The pure salt.* It is one substance with a content of 99.99 percent. Why should such a thing have a smallest spoon at all?
 
 :::
@@ -37,10 +37,14 @@ Here is what the three papers say about the portion: the smallest one that is al
 
 **The sum.** In one gram of food are 67.8 µg of aluminium, so there are $67.8/0.2 = 339$ µg of dust, and this is $339/1.05 = 323$ grains. A portion of 0.5 g has 161 of them and scatters by $1/\sqrt{161} = 7.9$ percent. A portion of 4 g has 1291 and scatters by 2.8 percent.
 
-**The test.** The stated uncertainty is $1.2/2/67.8 = 0.9$ percent, for the mean of many portions. Twelve portions of 4 g would give $2.8/\sqrt{12} = 0.8$ percent. So the model does not fight with the certificate. But it is not shown by it either. We made up the size of the grains, and a grain of half the width would change everything. So the makers have to be asked: "Did small portions scatter more, or was it only your method?" The certificate says that they tested how even the powder is, with the portions that they used. It names five things that may be uneven: moisture, protein, ash, molybdenum and nitrogen. Aluminium is not among them. And nitrogen, with the smallest spoon of all, is! So the smallest portion on the paper is a rule for the user. You cannot read from it how the grains lie.
+**The test.** The stated uncertainty is $1.2/2/67.8 = 0.9$ percent. In 0.2 g the model has 65 grains. One portion would scatter by $1/\sqrt{65} = 12$ percent, and the mean of twelve by $12.4/\sqrt{12} = 3.6$ percent. This is four times what the certificate allows. So our model is wrong!
+
+What would save it? For 0.9 percent there must be about 1060 grains in a portion, and this is 16 times as many. Then each grain has a sixteenth of the mass, and it is about 0.04 mm wide. So if the aluminium comes in grains of dust, they are 0.04 mm wide or smaller. With a pencil you have found a limit for the grains of a powder that you never saw.
+
+And here is the surprise. The paper asks you to take 4 g for aluminium, and its makers got a good number with a twentieth of that. NIST did use 4.0 g for silicon, which stands in the same line. So ask the makers: "Did small portions of aluminium scatter more, or does the 4 g come from silicon and its method?" The certificate says that they tested how even the powder is, with the portions that they used. It names five things that may be uneven: moisture, protein, ash, molybdenum and nitrogen. Aluminium is not among them. And nitrogen, with the smallest spoon of all, is! So the smallest portion on the paper is a rule for the user. You cannot read from it how the grains lie.
 
 **The pure salt.** The paper gives the answer itself. Some crystals have tiny drops of water inside, and they are not the same in each crystal. Therefore the user has to rub the crystals to a fine powder in a mortar and dry it, and only then the content is 99.99 percent. Even a pure substance has a matrix, if you look at the fourth digit.
 
 ## Change one thing {#sec:qst-spoon-change}
 
-Change the width of the dust grains to 0.05 mm and do step 3 again. The mass of a grain falls to an eighth, so you get eight times as many. What are the two scatters now? And would you still say that 0.5 g is too little?
+Change the width of the dust grains to 0.05 mm and do step 3 again. The mass of a grain falls to an eighth, so you get eight times as many. What are the two scatters now? Would you still say that 0.5 g is too little? And does the model pass step 4 now?

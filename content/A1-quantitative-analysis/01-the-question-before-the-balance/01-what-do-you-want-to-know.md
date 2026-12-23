@@ -8,7 +8,7 @@ A glass of water stands on the table. Is it good? It depends on who asks (@fig:q
 One glass of water and four people who ask if it is good. Each of them asks for something else.
 :::
 
-The mother of a baby asks about germs and about nitrate. The brewer asks about calcium, because it changes the taste of the beer. The gardener asks about salt, because his beans do not grow with much of it. And a judge asks about one single substance that a factory may have let into the river, and also how sure the laboratory is. It is the same water each time. No instrument in the world has a scale from "bad" to "good".
+The mother of a baby asks about germs and about nitrate. The brewer asks about calcium, because it changes the taste of the beer. The gardener asks about salt, because beans do not grow with much of it. And a judge asks about one single substance that a factory may have let into the river, and also how sure the laboratory is. It is the same water each time. No instrument in the world has a scale from "bad" to "good".
 
 So the first work is done with words. Somebody comes with a worry, and you have to turn it into something that a balance can answer.
 
@@ -47,7 +47,7 @@ A question is ready for the laboratory when it has four parts.
 Three questions from daily life, and what a laboratory needs to hear instead. The limits of the last two rows are invented.
 :::
 
-Look at the row with the tablet. The label promises 500 mg, and the maker allows himself 5 percent up or down. This number decides how good the analysis must be. A method that is wrong by 5 percent is useless here, and one that is right to 0.001 percent costs ten times as much and decides nothing more. In a hospital, a quick answer that is good to 10 percent can be worth more than a perfect one that comes tomorrow. Chemists say that a method must be *fit for its purpose*. So you cannot choose the method before you know the purpose.
+Look at the row with the tablet. The label promises 500 mg, and the rules of the maker allow 5 percent up or down. This number decides how good the analysis must be. A method that is wrong by 5 percent is useless here, and one that is right to 0.001 percent costs much more and decides nothing more. In a hospital, a quick answer that is good to 10 percent can be worth more than a perfect one that comes tomorrow. Chemists say that a method must be *fit for its purpose*. So you cannot choose the method before you know the purpose.
 
 ## A limit and a doubt {#sec:qst-limit}
 
@@ -57,7 +57,7 @@ Now the number comes back from the laboratory. It has a doubt, as each measured 
 Four ships, one limit. The dots are results, the thick bars reach one standard uncertainty to each side, and the thin ones reach two. The numbers are invented.
 :::
 
-Go through the four from left to right. The first result, $12 \pm 2$, lies four of its uncertainties below the limit, so the answer is yes. The last one, $28 \pm 2$, lies four above, and the answer is no. The two in the middle, $19 \pm 2$ and $21.5 \pm 2$, are the honest trouble of the trade. One dot is below the line and one is above, but in both cases the line runs through the thin bar. The laboratory cannot say.
+Go through the four from left to right. The first result, $12 \pm 2$, lies four of its uncertainties below the limit, so the answer is yes. The last one, $28 \pm 2$, lies four above, and the answer is no. The two in the middle, $19 \pm 2$ and $21.5 \pm 2$, are the honest trouble of the trade. One dot is below the line and one is above, but in both cases the line lies inside the reach of the thin bar. The laboratory cannot say.
 
 Is this a failure? Not of the chemist. "We cannot say" is a result, and it tells the person who asked what to do next: take more maize, or decide without us. Which side gets the doubt, the ship or the people who eat, is a matter of law and not of chemistry. The laboratory has to say how large the doubt is. It may not hide it to make the decision look easy.
 

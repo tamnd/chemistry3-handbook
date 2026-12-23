@@ -39,4 +39,5 @@ def spoons(c):
         for what, short in items:
             g = GRAMS[code, what]
             c.circle((x(g), y), 0.13, n=24, fill=colour, color="white", width=0.6)
-            c.text((x(g), y + 0.1), STRUT + short, pos="above", color=colour)
+            low = short == "metals"           # 0.3 and 0.5 g are near on this scale, so one label stands below
+            c.text((x(g), y + (-0.1 if low else 0.1)), STRUT + short, pos="below" if low else "above", color=colour)
