@@ -140,7 +140,7 @@ Bốn ion, mỗi ion mười electron, vẽ cùng một tỉ lệ. Chỉ số pr
 
 Nguyên tử neon có $Z_\mathrm{eff} = 5{,}85$, vậy đám mây của nó nằm giữa $\ce{F-}$ và $\ce{Na+}$. Không tinh thể nào cho ta một con số của nó trên thang này, vì neon không tạo thành ion. Vậy thứ tự bạn cần đoán là $\ce{F-}$, $\ce{Ne}$, $\ce{Na+}$, trong đó $\ce{F-}$ to nhất. Nếu bạn nói mười electron thì lúc nào cũng cần chỗ như nhau, bạn đã đếm electron mà quên hạt nhân.
 
-Quy tắc theo chu kì và quy tắc theo nhóm dùng được cho phần lớn cái bảng, nhưng không phải cho tất cả. Ở các kim loại nằm giữa bảng, bán kính thay đổi ít và không phải lúc nào cũng theo một chiều. Khi một nguyên tử vừa nằm bên phải vừa nằm bên dưới nguyên tử kia, hai quy tắc chỉ về hai hướng ngược nhau, và chỉ có tra bảng mới biết được.
+Quy tắc theo chu kì và quy tắc theo nhóm dùng được cho phần lớn cái bảng, nhưng không phải cho tất cả. Ở các kim loại nằm giữa bảng, bán kính thay đổi ít và không phải lúc nào cũng theo một chiều. Khi một nguyên tử vừa nằm bên phải vừa nằm bên dưới nguyên tử kia, hai quy tắc cho hai câu trả lời ngược nhau, và phải tra bảng mới biết.
 
 ::: check chk:how-large-is-an-atom
 1. Một trang web nói bán kính của nguyên tử hydrogen là 53 pm, trang thứ hai nói 31 pm và trang thứ ba nói 120 pm. Cả ba có thể cùng đúng không?
