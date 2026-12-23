@@ -28,10 +28,10 @@ say:
     vi: "Đây là một bước tăng, nhưng trong dãy còn bước lớn hơn. Hãy tìm tiếp."
   leap:
     en: "This is the largest step of the list. The atom has {outer} outer electrons. Which atom can it be?"
-    vi: "Đây là bước lớn nhất của dãy. Nguyên tử có {outer} electron lớp ngoài. Đó có thể là nguyên tử nào?"
+    vi: "Đây là bước lớn nhất của dãy. Nguyên tử có {outer} electron ngoài cùng. Đó có thể là nguyên tử nào?"
   one:
     en: "This is the largest step of the list. The atom has 1 outer electron. Which atom can it be?"
-    vi: "Đây là bước lớn nhất của dãy. Nguyên tử có 1 electron lớp ngoài. Đó có thể là nguyên tử nào?"
+    vi: "Đây là bước lớn nhất của dãy. Nguyên tử có 1 electron ngoài cùng. Đó có thể là nguyên tử nào?"
   end:
     en: "There is no price on the other side of the fence. Move it back."
     vi: "Bên kia hàng rào không còn giá nào. Hãy lùi hàng rào lại."

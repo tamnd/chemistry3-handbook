@@ -1,0 +1,4 @@
+"current (A)": "dòng điện (A)"
+"time in seconds": "thời gian tính bằng giây"
+"time in units of 600 s": "thời gian, đơn vị là 600 s"
+"A current that falls from 0.50 ampere, with two scales below it. The upper scale has the time from 0 to 1800 seconds, the lower one the same time in units of 600 seconds, from 0 to 3. One strip is marked. It goes from 480 to 600 seconds, and on the lower scale from 0.8 to 1.0.": "Một dòng điện giảm từ 0,50 ampe, với hai thang đo ở dưới. Thang trên ghi thời gian từ 0 đến 1800 giây, thang dưới ghi cùng thời gian ấy với đơn vị là 600 giây, từ 0 đến 3. Một dải được đánh dấu. Nó đi từ 480 đến 600 giây, và trên thang dưới là từ 0,8 đến 1,0."

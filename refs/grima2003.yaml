@@ -10,3 +10,4 @@ open: true
 note: Table 1 has the tolerances of volumetric flasks. A handout of a laboratory course, with worked examples of the uncertainty of a solution.
 uses:
   A1/03: "The tolerance of a flask of 250 mL, 0.12 mL, in Table 1."
+  A1/13: "The tolerance of a flask of 250 mL, 0.12 mL, as the limit of the glass in the budget."

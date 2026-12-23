@@ -1,0 +1,10 @@
+title: Diện tích
+budget: 44
+concepts: [integral, peak-area, mean-life]
+figures: [f1-05-ice-question, f1-05-heat-capacity, f1-05-ice-three-views, f1-05-one-strip, f1-05-rectangle-too-big, f1-05-left-and-right, f1-05-more-strips, f1-05-units-of-areas, f1-05-area-function, f1-05-last-strip, f1-05-current-and-charge, f1-05-below-the-axis, f1-05-piston-steps, f1-05-steps-of-work, f1-05-two-counters, f1-05-inverse-table, f1-05-log-as-area, f1-05-isotherm-work, f1-05-substitution, f1-05-chromatogram, f1-05-trapezoid, f1-05-strip-error, f1-05-error-of-the-rule, f1-05-height-and-area, f1-05-baseline, f1-05-gauss-peak, f1-05-endless-tail, f1-05-finite-or-not, f1-05-mean-as-height, f1-05-stack-of-lives, f1-05-mean-life, f1-05-there-and-back, f1-05-same-amount, f1-05-two-of-each, f1-05-ice-strips, f1-05-ice-over-t, f1-05-ice-every-fifth, f1-05-prob-count-squares, f1-05-prob-which-area, f1-05-prob-steps-current, f1-05-prob-sketch-area, f1-05-prob-low-baseline, f1-05-prob-overlap, f1-05-prob-tail, f1-05-ans-sketch-area, f1-05-ans-charge-and-back, f1-05-chapter-map]
+data: [iapws-ice-water]
+sources: [iapws2009, feistel2006, lnhb, beichner1994, giauque1936, strang1991]
+source: content/F1-mathematics-for-chemists/05-areas/chapter.yaml
+source_hash: a75ca3a9
+translator: agent:vi-2026-12
+reviewed_by: ""

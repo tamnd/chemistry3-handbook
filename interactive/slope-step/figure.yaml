@@ -3,7 +3,7 @@
 # The still picture is figs/F1/f1-04-choose-the-step.py.
 inputs:
   - key: span
-    label: {en: "Time between the two readings (min)", vi: "Thời gian giữa hai lần đọc (min)"}
+    label: {en: "Time between the two readings (min)", vi: "Thời gian giữa hai số đo (min)"}
     min: 1.0
     max: 18.0
     step: 0.5
@@ -18,19 +18,19 @@ readout:
     unit: "10⁻³/min"
     digits: 1
   - key: both
-    label: {en: "Both together", vi: "Cả hai"}
+    label: {en: "Both together", vi: "Cả hai gộp lại"}
     unit: "10⁻³/min"
     digits: 1
 say:
   close:
     en: "The two readings are close together. The dashed lines show how far a small error in them turns the line."
-    vi: "Hai lần đọc rất gần nhau. Các đường nét đứt cho thấy một sai số nhỏ làm đường thẳng quay đi bao nhiêu."
+    vi: "Hai số đo rất gần nhau. Các đường nét đứt cho thấy một sai số nhỏ làm đường thẳng xoay đi bao nhiêu."
   good:
     en: "A good choice. The two errors are about equal, and together they are near their smallest value."
-    vi: "Lựa chọn tốt. Hai sai số gần bằng nhau, và tổng của chúng gần nhỏ nhất."
+    vi: "Lựa chọn tốt. Hai sai số gần bằng nhau, và khi gộp lại thì chúng gần mức nhỏ nhất."
   far:
     en: "The noise hardly turns the line now, but the line no longer has the direction of the curve at 10 min."
-    vi: "Nhiễu hầu như không còn làm quay đường thẳng, nhưng đường thẳng không còn cùng hướng với đường cong tại 10 min."
+    vi: "Nhiễu hầu như không còn làm xoay đường thẳng, nhưng đường thẳng không còn cùng hướng với đường cong ở phút 10."
 # By hand: the slope of the curve at 10 min is -0.1/e = -0.0367879. For a span s the noise gives sqrt(2) x 0.01/s, and the
 # bend gives 0.0367879 x (sinh(0.05 s)/(0.05 s) - 1).
 checks:
