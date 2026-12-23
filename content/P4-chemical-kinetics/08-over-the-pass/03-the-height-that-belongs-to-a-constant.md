@@ -124,7 +124,7 @@ One table and two lines. Left, $\ln k$; right, $\ln(k/T)$. Both look straight. T
 ::: example ex:pas-factor (What is a normal factor A?)
 A step has no entropy of activation: the pass has as much room as the valley. What is its $A$ at 25 °C?
 $$ A = \mathrm{e}\,\frac{k_\mathrm{B}T}{h} = 2.718 \times \qty{6.21e12}{1/s} = \qty{1.7e13}{1/s}. $$
-This is why so many factors of steps with one molecule are near $10^{13}$ per second. The gas of 1921 has $4.8 \times 10^{13}$. That is 2.7 times as much, so its pass is a little wider than its valley: $R\ln 2.7 = 8$ J/(K mol), as before.
+This is why so many factors of steps with one molecule are near $10^{13}$ per second. The gas of 1921 has $4.8 \times 10^{13}$. That is 2.7 times as much, so its pass is a little wider than its valley: $R\ln 2.7 = 8$ J/(K mol), as before. (This gas falls apart in more than one step, so its height belongs to no single pass. @sec:the-line-of-1921 says more.)
 :::
 
 ::: check chk:the-height-that-belongs-to-a-constant

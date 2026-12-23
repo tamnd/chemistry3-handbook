@@ -39,7 +39,7 @@ The first way that you might think of is the way over the plain: break the bond,
 
 ## The lowest place on the ridge {#sec:pas-lowest-place}
 
-Between the valleys a ridge comes down from the plain and goes up again at the wall. Where is it lowest? By the mirror it must be on the line $a = b$. Walk along this line and look for the lowest point. In our computation it lies at 93 pm for both distances, and its energy is 41 kJ/mol. The best published surface that we use later has the same place and 40.2 kJ/mol [@boothroyd1996].
+Between the valleys a ridge comes down from the plain and goes up again at the wall. Where is it lowest? By the mirror it must be on the line $a = b$. Walk along this line and look for the lowest point. In our computation it lies at 93 pm for both distances, and its energy is 41.6 kJ/mol. The best published surface that we use later has the same place and 40.2 kJ/mol [@boothroyd1996].
 
 Look at what this means. Both bonds are 93 pm long there, a quarter longer than a bond in $\ce{H2}$. The old bond is not broken, and the new one is not finished. The three atoms share their electrons. In this way they get over for less than a tenth of the price of the plain.
 

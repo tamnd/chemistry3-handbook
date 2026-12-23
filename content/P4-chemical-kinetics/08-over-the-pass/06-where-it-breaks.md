@@ -48,7 +48,7 @@ The crowd at each height, in the valley and up to the top. Left, in balance. Rig
 
 ## And the map itself {#sec:pas-the-map-itself}
 
-All of this assumes that the map is right. For three hydrogen atoms it is right to a few tenths of a kJ/mol. For a larger molecule in a liquid an error of 5 or 10 kJ/mol is easily made. By @ex:pas-heights-and-times this is a factor of ten, or of fifty, in the time. So look at the height first when a computed rate is wrong, and at $\kappa$ later.
+All of this assumes that the map is right. For three hydrogen atoms it is right to a few tenths of a kJ/mol. For a larger molecule in a liquid an error of 5 or 10 kJ/mol is easily made. By @ex:pas-heights-and-times this is a factor of about 8, or of more than 50, in the time. So look at the height first when a computed rate is wrong, and at $\kappa$ later.
 
 Some steps have no pass on the map at all. When ethane falls apart, the energy only rises, up to the plain, and there is no top. The count still works, but you must ask for the place where $\Delta G$ is highest, and not the energy. This place moves when it gets warmer (@exr:pas-a-pass-that-moves).
 

@@ -52,11 +52,11 @@ per pair of partners. For one mole of pairs multiply by $6.02 \times 10^{20}$: t
 The factors of @ex:pas-hydrogen on a ruler of powers of ten. Two of them do nearly all the work: the meeting and the height.
 :::
 
-Which of the factors is the entropy? Factors 2 to 5 together, but not all of 5. At 1 mol/L they make $\Delta S^\ddagger = \qty{-47}{J/(K.mol)}$. So this pass of two partners is tight, as @sec:pas-sign told you, and now you can see where the number comes from. Flying free is lost. Turning gives a little back.
+Which of the factors is the entropy? Factors 2 to 5 together. At 1 mol/L their product is 0.013, and $R\ln 0.013 = \qty{-36}{J/(K.mol)}$. A line of Eyring through our counts gives −47. The difference has a reason. Factor 3 falls when it gets warmer. This makes the line a little flatter, and a flatter line meets the far axis lower. So this pass of two partners is tight by both numbers, as @sec:pas-sign told you, and now you can see where they come from. Flying free is lost. Turning gives a little back.
 
 ## Against the flask {#sec:pas-against-the-flask}
 
-How do you measure a reaction whose product looks like its start? Hydrogen has a mark for you. The two nuclei of $\ce{H2}$ are small magnets, and they can stand in two ways to each other. This makes two kinds of hydrogen, called *ortho* and *para*. One kind does not turn into the other by itself. But when an atom takes one of the two away, the new pair is a new throw of the dice. In warm gas three of four new pairs are ortho. So start with much para-hydrogen, let atoms in, and watch how the para fades. The constant of the exchange is $\tfrac{4}{3}$ of the constant that you see.
+How do you measure a reaction whose product looks like its start? Hydrogen has a mark for you. The two nuclei of $\ce{H2}$ are small magnets, and they can stand in two ways to each other. This makes two kinds of hydrogen, called *ortho* and *para*. One kind does not turn into the other by itself. But when an atom takes one of the two away, the new pair is a new throw of the dice. In warm gas three of four new pairs are ortho. So start with much para-hydrogen, let atoms in, and watch how the para fades. So the constant of the exchange is $\tfrac{4}{3}$ of the constant for para into ortho.
 
 ::: figure fig:pas-computed-and-measured {fig=p4-08-computed-and-measured width=1}
 The constant of the exchange. Thin line: the count of @ex:pas-hydrogen at other temperatures. Thick line: a full quantum computation of the motion [@lique2014]. Filled dots: measured by Schulz and Le Roy in 1965, read by us from a figure in the same review [@lique2014], good to about 5 percent.
