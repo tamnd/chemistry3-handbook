@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.59pt" height="190.87pt" viewBox="0 0 280.59 190.87">
 <!-- figure p1-13-smell-is-slow from figs/P1/p1-13-smell-is-slow.py, function smell_is_slow; fig:gas-smell-is-slow -->
-<metadata id="m3-figure">{"name": "p1-13-smell-is-slow", "source": "figs/P1/p1-13-smell-is-slow.py", "function": "smell_is_slow", "labels": ["fig:gas-smell-is-slow"], "sha256": "375b533587771475d6e954a0f4c9f9fd3dee18b79d9f9877a8ba4b090a8a7197", "kind": "drawing", "alt": "The way of one molecule through 400 hits, a tangled line in all directions. An arrow from its start to its end is short beside the whole length of the line. A bar shows one micrometre."}</metadata>
+<metadata id="m3-figure">{"name": "p1-13-smell-is-slow", "source": "figs/P1/p1-13-smell-is-slow.py", "function": "smell_is_slow", "labels": ["fig:gas-smell-is-slow"], "sha256": "99b70dfd4655e141b0aa252d45c05ea1002f0bcdf55fa8e8f69d3fe2d36ab135", "kind": "drawing", "alt": "The way of one molecule through 400 hits, a tangled line in all directions. An arrow from its start to its end is short beside the whole length of the line. A bar shows half a micrometre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

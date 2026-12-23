@@ -14,7 +14,7 @@ Write your prediction before you start. The first kilogram moves the plunger by 
 The syringe of @sec:the-spring-of-the-air is 14.5 mm wide inside, so its cross-section is $A = \pi\,(\qty{0.725}{cm})^2 = \qty{1.651}{cm^2}$. You need not measure inside to get this number. The scale from 0 to 10 mL is 60.6 mm long, and 10 cm³ divided by 6.06 cm is 1.65 cm². The weight of \qty{1}{kg} is \qty{9.81}{N}, and it adds the pressure
 $$ x = \frac{mg}{A} = \frac{\qty{9.81}{N}}{\qty{1.651e-4}{m^2}} = \qty{59.4}{kPa}. $$
 The air of the room already presses with \qty{101.3}{kPa}. So @eq:gas-boyle gives, for a plunger without friction,
-$$ V = \qty{10.0}{mL} \times \frac{101.3}{101.3 + 59.4} = \qty{6.30}{mL}. $$
+$$ V = \qty{10.0}{mL} \times \frac{\qty{101.3}{}}{\qty{101.3}{} + \qty{59.4}{}} = \qty{6.30}{mL}. $$
 With \qty{2}{kg} the pressure is \qty{220.1}{kPa} and the volume \qty{4.60}{mL}. The first kilogram moves the plunger by 3.7 mL, and the second by 1.7 mL.
 :::
 
