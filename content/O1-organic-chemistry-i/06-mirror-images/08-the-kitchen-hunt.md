@@ -8,10 +8,9 @@ title: The Kitchen Hunt
 
 How many of the things in a kitchen have a hand? Write down your guess first. Of the thirty things in the list, ______ have a hand.
 
-<!-- chb:allow H004 the reader only looks at the dice, and nothing in the list has to be touched -->
-::: lab lab:mir-kitchen-hunt (Thirty things of daily life) {kind=activity materials=none}
+::: lab lab:mir-kitchen-hunt (Thirty things of daily life) {kind=activity kit=kitchen materials="dice 2 pieces"}
 
-@fig:mir-kitchen shows twelve of them. For each thing, look for a mirror plane. If you find one, write down where it lies. If you do not find one, think of the thing in a mirror and ask if a turn would bring the image onto it. Nothing in this list has to be touched.
+@fig:mir-kitchen shows twelve of them. For each thing, look for a mirror plane. If you find one, write down where it lies. If you do not find one, think of the thing in a mirror and ask if a turn would bring the image onto it. Nothing in this list has to be touched. If you take out real dice, no child under six is in the room, because a small child can choke on one, and you count the dice at the end.
 
 ::: figure fig:mir-kitchen {fig=o1-06-kitchen-hunt width=1}
 Twelve of the thirty things.
