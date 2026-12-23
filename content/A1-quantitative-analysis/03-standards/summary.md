@@ -32,7 +32,7 @@ Three questions to a bottle: against what, when, and how sure. Left the label fr
 Close the book and answer them a day from now. The section in brackets has the answer.
 
 1. Why does the chain of standards end at a current and a clock? (@sec:std-current)
-2. Why is a heavy standard better, and when does this stop to matter? (@sec:std-heavy)
+2. Why is a heavy standard better, and when does this no longer matter? (@sec:std-heavy)
 3. Which mass does 5 g of washing soda have after a long time in a dry room? (@sec:std-washing-soda)
 4. Which part of the uncertainty stays when you repeat a titration three times? (@sec:std-budget)
 5. What ends on the last day of a certificate? (@sec:std-date)
