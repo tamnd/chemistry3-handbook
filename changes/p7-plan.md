@@ -1,0 +1,1 @@
+- Added: the plan of volume P7, Electrochemistry (`docs/plan/volumes/P7.md`): fourteen chapters, the shared signs and tables, labs, open data and sources.
