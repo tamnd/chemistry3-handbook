@@ -126,9 +126,9 @@ In @exr:alp-twice-the-base you found $x$ by trial. Now find a formula.
 Acetone stands in pure water, and nobody has added an acid or a base. How long does it take until one half of the molecules have lost an alpha proton to a water molecule?
 
 1. Write the step with acetone and water. Its constant is about $10^{-19.3}$ in mol/L. It is the rate constant of the way forward, divided by that of the way back.
-2. The way back joins an enolate and $\ce{H3O+}$. It cannot be faster than the two can meet, and this limit is about $\qty{e10}{L/(mol.s)}$. What is the largest possible rate constant of the way forward?
+2. The way back joins an enolate and $\ce{H3O+}$. It cannot be faster than the two can meet, and this limit is about $\qty{1e10}{L/(mol s)}$. What is the largest possible rate constant of the way forward?
 3. Compute the half-life in years.
-4. Even in pure water there are $\qty{e-7}{mol/L}$ of $\ce{OH-}$ and of $\ce{H3O+}$. Does your number get larger or smaller when you count their work as well?
+4. Even in pure water there are $\qty{1e-7}{mol/L}$ of $\ce{OH-}$ and of $\ce{H3O+}$. Does your number get larger or smaller when you count their work as well?
 5. What does this say about a bottle of acetone in water on a shelf, and about the words "little base" in this chapter?
 :::
 
