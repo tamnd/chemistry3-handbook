@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="234.07pt" viewBox="0 0 372.86 234.07">
 <!-- figure s1-06-my-guesses from figs/S1/s1-06-my-guesses.py, function my_guesses; fig:flo-my-guesses -->
-<metadata id="m3-figure">{"name": "s1-06-my-guesses", "source": "figs/S1/s1-06-my-guesses.py", "function": "my_guesses", "labels": ["fig:flo-my-guesses"], "sha256": "cd8d137a66d23344cf852b6746caf656351a8a4623a92a8a4e3e1edc3b9b86a7", "kind": "drawing", "alt": "Eight cards in a row: a pumpkin, a metal spoon, an apple, a stone, a wooden board, a plastic bottle, a ball and a metal bowl. Over the cards is an empty row with the word floats. Under the cards is an empty row with the word sinks."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-my-guesses", "source": "figs/S1/s1-06-my-guesses.py", "function": "my_guesses", "labels": ["fig:flo-my-guesses"], "sha256": "4a3cf9f2921467764900ea3769fc2e5eba41c5e816da2d167861688a614b2493", "kind": "drawing", "alt": "Eight cards in a row: a pumpkin, a metal spoon, an apple, a stone, a wooden board, a plastic bottle, a ball and a metal bowl. Over the cards is an empty row with the word floats. Under the cards is an empty row with the word sinks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

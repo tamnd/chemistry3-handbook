@@ -1,0 +1,50 @@
+# S14, chapter 5. The reader chooses two elements and sees which end is minus and how large the difference is. The still picture
+# is figs/S14/s14-05-five-bonds-in-order.py. The numbers are those of the table in the chapter (Pauling's scale).
+inputs:
+  - key: a
+    label: {en: "First element, from 1 (Na) to 14 (F)", vi: "Nguyên tố thứ nhất, từ 1 (Na) đến 14 (F)"}
+    min: 1
+    max: 14
+    step: 1
+    start: 6
+  - key: b
+    label: {en: "Second element, from 1 (Na) to 14 (F)", vi: "Nguyên tố thứ hai, từ 1 (Na) đến 14 (F)"}
+    min: 1
+    max: 14
+    step: 1
+    start: 12
+readout:
+  - key: diff
+    label: {en: "Difference of the electronegativities", vi: "Hiệu độ âm điện"}
+    unit: ""
+    digits: 2
+say:
+  same:
+    en: "Two equal atoms pull equally. The pair does not lean, and there is no plus end and no minus end."
+    vi: "Hai nguyên tử giống nhau kéo như nhau. Cặp electron không lệch, nên không có đầu dương và đầu âm."
+  metals:
+    en: "Both are metals. The rule looks only at the difference and cannot see that. Look at the periodic table too."
+    vi: "Cả hai đều là kim loại. Quy tắc chỉ nhìn hiệu số nên không thấy điều đó. Hãy xem cả bảng tuần hoàn."
+  near:
+    en: "The difference is below 0.4. The school rule says: shared equally, or nearly."
+    vi: "Hiệu nhỏ hơn 0,4. Quy tắc ở trường nói: dùng chung đều, hoặc gần đều."
+  polar:
+    en: "The difference is between 0.4 and 1.7. The school rule says: shared, and polar."
+    vi: "Hiệu nằm giữa 0,4 và 1,7. Quy tắc ở trường nói: dùng chung và phân cực."
+  far:
+    en: "The difference is above 1.7. The school rule says: ionic. For a metal with a nonmetal this is mostly right. HF and silicon tetrafluoride break the rule."
+    vi: "Hiệu lớn hơn 1,7. Quy tắc ở trường nói: liên kết ion. Với kim loại và phi kim, điều này thường đúng. HF và silicon tetrafluoride phá quy tắc này."
+# By hand: H 2.20, Cl 3.16: 0.96. Na 0.93, F 3.98: 3.05. C 2.55, S 2.58: 0.03. Mg 1.31, Al 1.61: 0.30, two metals. H, F: 1.78.
+checks:
+  - in: {a: 6, b: 12}
+    out: {diff: 0.96, say: polar}
+  - in: {a: 14, b: 1}
+    out: {diff: 3.05, say: far}
+  - in: {a: 7, b: 8}
+    out: {diff: 0.03, say: near}
+  - in: {a: 3, b: 4}
+    out: {diff: 0.3, say: metals}
+  - in: {a: 6, b: 14}
+    out: {diff: 1.78, say: far}
+  - in: {a: 13, b: 13}
+    out: {diff: 0, say: same}
