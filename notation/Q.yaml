@@ -1,0 +1,291 @@
+# The notation of shelf Q, Quantum and computational chemistry (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of chb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities/ gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. P1 has the first signs of the subject (notation/P.yaml), and Q1 uses them with the same meaning. The table of the signs that differ from Physics 3.0 and Math 3.0 is in docs/plan/volumes/Q1.md, section 1.
+
+
+conventions:
+  - "The energy of an electron that is far away and at rest is zero. For a molecule the zero is all nuclei and electrons far apart."
+  - "The sign of a wave function is shown by two colours, blue and orange, and a letter or a hatching repeats it. It is not a charge."
+  - "A hat marks an operator. The same letter without a hat is a number."
+  - "An element of space is \\mathrm{d}\\tau. A star behind a function changes the sign of its imaginary part."
+  - "The two spins are written with arrows, \\uparrow and \\downarrow. The letters \\alpha and \\beta are the integrals of the Hückel method, and both are negative."
+  - "A matrix is an upright letter without serifs, as \\mathsf{S}."
+  - "The integral (ab|cd) has electron 1 on the left and electron 2 on the right, in the order of the chemists."
+  - "Chapters 1 to 4 use eV, pm and nm. From Chapter 5 on, the text computes in hartree and bohr and gives each result in eV and pm too."
+  - "\"One determinant\" stands before each number that comes from one, and the set of functions stands with it."
+
+symbols:
+  # Q1 Quantum Chemistry
+  - latex: \psi
+    macro: ""
+    meaning: wave function of one electron
+    concept: wave-function
+    volume: Q1
+    local: false
+  - latex: \Psi
+    macro: ""
+    meaning: wave function of all electrons, or a wave function with time in it
+    concept: wave-function
+    volume: Q1/03-states-and-operators
+    local: false
+  - latex: \phi
+    macro: ""
+    meaning: trial function, or a function of one atom that builds others
+    concept: trial-function
+    volume: Q1/07-the-variational-principle
+    local: false
+  - latex: E_\mathrm{k}
+    macro: ""
+    meaning: average kinetic energy
+    concept: ""
+    volume: Q1/01-why-atoms-do-not-collapse
+    local: false
+  - latex: E_\mathrm{p}
+    macro: ""
+    meaning: average potential energy
+    concept: ""
+    volume: Q1/01-why-atoms-do-not-collapse
+    local: false
+  - latex: V(x)
+    macro: ""
+    meaning: potential energy at a place
+    concept: ""
+    volume: Q1/02-waves-in-boxes
+    local: false
+  - latex: L
+    macro: ""
+    meaning: length of a box
+    concept: particle-in-a-box
+    volume: Q1/02-waves-in-boxes
+    local: true
+  - latex: j
+    macro: ""
+    meaning: number of a level of a box, a chain or a ring
+    concept: particle-in-a-box
+    volume: Q1/02-waves-in-boxes
+    local: false
+  - latex: \kappa
+    macro: ""
+    meaning: how fast a function falls in a wall
+    concept: tunnelling
+    volume: Q1/02-waves-in-boxes
+    local: true
+  - latex: \hat H
+    macro: ""
+    meaning: operator of the energy
+    concept: operator
+    volume: Q1/03-states-and-operators
+    local: false
+  - latex: \hat T
+    macro: ""
+    meaning: operator of the kinetic energy
+    concept: operator
+    volume: Q1/03-states-and-operators
+    local: false
+  - latex: \hat V
+    macro: ""
+    meaning: operator of the potential energy
+    concept: operator
+    volume: Q1/03-states-and-operators
+    local: false
+  - latex: \hat p
+    macro: ""
+    meaning: operator of the momentum
+    concept: operator
+    volume: Q1/03-states-and-operators
+    local: false
+  - latex: \langle A\rangle
+    macro: ""
+    meaning: average of the quantity A in a state
+    concept: expectation-value
+    volume: Q1/03-states-and-operators
+    local: false
+  - latex: c_j
+    macro: ""
+    meaning: share of the state j in a sum, or the coefficient of a function
+    concept: ""
+    volume: Q1/03-states-and-operators
+    local: false
+  - latex: k
+    macro: ""
+    meaning: wave number
+    concept: ""
+    volume: Q1/03-states-and-operators
+    local: true
+  - latex: k_\mathrm{f}
+    macro: ""
+    meaning: force constant of a bond
+    concept: harmonic-oscillator
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: false
+  - latex: v
+    macro: ""
+    meaning: number of a vibration
+    concept: harmonic-oscillator
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: J
+    macro: ""
+    meaning: number of a turn
+    concept: rigid-rotor
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: T
+    macro: ""
+    meaning: temperature
+    concept: ""
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: m_\mathrm{r}
+    macro: ""
+    meaning: reduced mass
+    concept: reduced-mass
+    volume: Q1/01-why-atoms-do-not-collapse
+    local: false
+  - latex: R
+    macro: ""
+    meaning: distance of two nuclei
+    concept: potential-energy-curve
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: false
+  - latex: R(r)
+    macro: ""
+    meaning: radial part of a wave function
+    concept: ""
+    volume: Q1/05-the-hydrogen-atom
+    local: true
+  - latex: P(r)
+    macro: ""
+    meaning: radial distribution
+    concept: radial-distribution
+    volume: Q1/05-the-hydrogen-atom
+    local: true
+  - latex: E_\mathrm{h}
+    macro: ""
+    meaning: hartree, the atomic unit of energy
+    concept: atomic-units
+    volume: Q1/05-the-hydrogen-atom
+    local: false
+  - latex: J_{ab}
+    macro: ""
+    meaning: Coulomb integral of two orbitals
+    concept: ""
+    volume: Q1/06-spin-and-pauli
+    local: false
+  - latex: K_{ab}
+    macro: ""
+    meaning: exchange integral of two orbitals
+    concept: exchange-energy
+    volume: Q1/06-spin-and-pauli
+    local: false
+  - latex: \zeta
+    macro: ""
+    meaning: exponent of a function of an atom
+    concept: ""
+    volume: Q1/07-the-variational-principle
+    local: false
+  - latex: g
+    macro: ""
+    meaning: exponent of a bell curve
+    concept: ""
+    volume: Q1/07-the-variational-principle
+    local: false
+  - latex: S_{ab}
+    macro: ""
+    meaning: overlap of two functions
+    concept: overlap-integral
+    volume: Q1/07-the-variational-principle
+    local: false
+  - latex: H_{ab}
+    macro: ""
+    meaning: energy integral between two functions
+    concept: linear-variation
+    volume: Q1/07-the-variational-principle
+    local: false
+  - latex: \mathsf{H}
+    macro: ""
+    meaning: matrix of the energy integrals
+    concept: linear-variation
+    volume: Q1/07-the-variational-principle
+    local: false
+  - latex: \mathsf{S}
+    macro: ""
+    meaning: matrix of the overlaps
+    concept: overlap-integral
+    volume: Q1/07-the-variational-principle
+    local: false
+  - latex: \mathsf{C}
+    macro: ""
+    meaning: matrix of the coefficients
+    concept: linear-variation
+    volume: Q1/07-the-variational-principle
+    local: false
+  - latex: \alpha_\mathrm{p}
+    macro: ""
+    meaning: polarizability
+    concept: polarizability
+    volume: Q1/09-small-disturbances
+    local: true
+  - latex: \mathcal{E}
+    macro: ""
+    meaning: electric field
+    concept: ""
+    volume: Q1/09-small-disturbances
+    local: true
+  - latex: \alpha
+    macro: ""
+    meaning: energy integral of one atom
+    concept: huckel-method
+    volume: Q1/10-the-hydrogen-molecule-ion
+    local: false
+  - latex: \beta
+    macro: ""
+    meaning: energy integral between two neighbours
+    concept: resonance-integral
+    volume: Q1/10-the-hydrogen-molecule-ion
+    local: false
+  - latex: p_{rs}
+    macro: ""
+    meaning: bond order between the atoms r and s
+    concept: bond-order
+    volume: Q1/12-huckel-theory
+    local: true
+  - latex: q_r
+    macro: ""
+    meaning: number of electrons at the atom r
+    concept: ""
+    volume: Q1/12-huckel-theory
+    local: true
+  - latex: (ab|cd)
+    macro: ""
+    meaning: push between the cloud ab of electron 1 and the cloud cd of electron 2
+    concept: ""
+    volume: Q1/13-the-hartree-fock-method
+    local: false
+  - latex: \mathsf{F}
+    macro: ""
+    meaning: Fock matrix
+    concept: self-consistent-field
+    volume: Q1/13-the-hartree-fock-method
+    local: false
+  - latex: \mathsf{P}
+    macro: ""
+    meaning: density matrix
+    concept: density-matrix
+    volume: Q1/13-the-hartree-fock-method
+    local: false
+  - latex: \varepsilon
+    macro: ""
+    meaning: energy of an orbital
+    concept: koopmans-theorem
+    volume: Q1/13-the-hartree-fock-method
+    local: false
