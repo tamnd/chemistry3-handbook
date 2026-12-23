@@ -10,7 +10,7 @@ Section 6.2 says that the angle grows in step with the depth of the solution. Do
 
 Write down two guesses first. At a depth of 10 cm the angle will be ______ degrees. At 5 cm it will be ______ degrees.
 
-::: lab lab:mir-light-through-sugar (Light through syrup) {kind=home kit=kitchen,light adult=true materials="sugar 100 g, water 200 mL, salt 20 g, measuring-jug 1 piece, polarising-film 1 piece, safety-glasses 1 piece"}
+::: lab lab:mir-light-through-sugar (Light through syrup) {kind=home kit=kitchen,light,pharmacy adult=true materials="sugar 100 g, water 200 mL, salt 20 g, measuring-jug 1 piece, polarising-film 1 piece, safety-glasses 1 piece"}
 
 Take an hour. You need a tablet, a phone or a small screen that can lie flat and runs on its battery, and a clear bag that closes, big enough for it. You also need safety glasses, a kitchen scale, a tray, a ruler, card, a pencil and a clear straight glass that is about 5 cm wide inside and more than 10 cm high. The film can be the lens of polarising sunglasses.
 
