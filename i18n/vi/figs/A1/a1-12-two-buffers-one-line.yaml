@@ -1,0 +1,6 @@
+"pH": "pH"
+"mV": "mV"
+"buffer 4.01: 172.0 mV": "dung dịch đệm 4,01: 172,0 mV"
+"buffer 6.86: 5.4 mV": "dung dịch đệm 6,86: 5,4 mV"
+"the sample: 91.0 mV, so pH 5.40": "mẫu: 91,0 mV, vậy pH 5,40"
+"The voltage of a stick against the pH. Two dots, 172.0 mV at pH 4.01 and 5.4 mV at pH 6.86, and the falling line through them. A dashed way goes from 91.0 mV to the line and down to pH 5.40.": "Điện áp của một cái que theo pH. Hai chấm, 172,0 mV ở pH 4,01 và 5,4 mV ở pH 6,86, và đường thẳng đi xuống qua hai chấm ấy. Một lối nét đứt đi từ 91,0 mV đến đường thẳng rồi xuống pH 5,40."
