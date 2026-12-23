@@ -14,7 +14,7 @@ Before you start, look at @fig:cjg-lab-glasses and write down four things: which
 The plan of the four glasses. The colours are our guess, because no person has done the lab yet.
 :::
 
-::: lab lab:cjg-carrot-colour (Four glasses and one carrot) {kind=home kit=kitchen adult=true materials="vegetable-oil 90 mL, carrot 10 g, water"}
+::: lab lab:cjg-carrot-colour (Four glasses and one carrot) {kind=home kit=kitchen,pharmacy adult=true materials="vegetable-oil 90 mL, carrot 10 g, water, safety-glasses 2 pieces"}
 
 The lab takes two hours, and for most of this time you only wait. An adult is with you.
 
@@ -28,7 +28,9 @@ The lab takes two hours, and for most of this time you only wait. An adult is wi
 - **Ask first:** "Does anybody here have an allergy to carrots or to other raw vegetables?" Whoever says yes, or does not know, does not take part. If the lips or the face swell, or breathing gets hard, call the emergency number at once [@nhsanaphylaxis2026].
 - **The oil stays cold.** Use 90 mL in all and not more. No stove, no candle, no lamp that gets warm and no warm water is near it.
 - **Oil on the floor is slippery.** Wipe it up at once with paper.
-- **Do not shake the glasses and do not close them.** You only stir slowly with a spoon. So nothing can splash, and you need no safety glasses.
+- **Eyes:** everybody at the table wears safety glasses from the first pour until the last glass is empty, also the one who only looks. Stir slowly, do not shake the glasses and do not close them.
+- **Oil in an eye:** rinse at once with a lot of running water, and take out contact lenses. Somebody calls the poison centre while you rinse, and you do not stop until they tell you to [@poisoncontrol2026].
+- **A broken glass:** an oily glass slips easily. Take the pieces up with a brush and a pan and not by hand. The adult does this.
 - **Stains:** an orange stain washes off badly. Wear old clothes and work on a tray with newspaper.
 - **Throw away:** take up the oil with paper and put the paper and the carrot into the waste bin, away from anything hot. No oil goes into the sink. The water of glass 1 may go there.
 - **At the end:** everybody washes the hands with soap and water.
@@ -41,10 +43,11 @@ The lab takes two hours, and for most of this time you only wait. An adult is wi
 | Thing | What to look for |
 | --- | --- |
 | Four old drinking glasses of the same kind | numbered 1 to 4, with "lab, not food" on each |
-| Salad oil, the palest that you have | sunflower or rapeseed oil; olive oil has too much colour of its own |
+| Salad oil, the palest that you have | sunflower or rapeseed oil; olive oil has too much colour of its own. Never take linseed oil, because paper or cloth with it can get hot by itself in a heap [@woolington2018] |
 | One raw carrot | you need four teaspoons of it, not pressed, and that is about 10 g |
 | A grater with small holes | small pieces have more open cells |
 | Four old teaspoons and a tablespoon | a clean one for each glass |
+| Safety glasses | a pair for each person at the table, the adult too |
 | Tray, newspaper, a sheet of white paper, kitchen paper, a clock | the white paper stands behind the glasses |
 
 **The glasses.**
@@ -57,8 +60,8 @@ The lab takes two hours, and for most of this time you only wait. An adult is wi
 **The waiting.**
 
 5. After 30 minutes stir again, ten times. Hold the white paper behind the glasses. Write down for each one: no colour, pale, clear yellow, orange.
-6. After one hour stir and write again. Then lift the carrot out of glass 3 with the spoon, let the oil drip back, and put a fresh teaspoon of carrot in.
-7. After two hours stir and write for the last time. Take a photograph with the white paper behind the glasses.
+6. After one hour stir and write again. Then lift the carrot out of glass 3 with the spoon, let the oil drip back, and lay this carrot on kitchen paper for the waste bin. Put a fresh teaspoon of carrot into glass 3.
+7. After two hours stir and write for the last time. Take a photograph with the white paper behind the glasses. Then let glass 1 stand for five minutes and look at it once more. What has sunk, and what stays everywhere in the water?
 8. Empty all four glasses now, as the safety box says.
 
 :::
@@ -82,7 +85,7 @@ Finish your list first. The table is what we expect.
 | 3, oil and two portions | darker than glass 2 | |
 | 4, oil alone | no change | |
 
-- **Glass 1 is cloudy and a little orange.** Water washes tiny pieces out of the cut cells, and they carry colour without being dissolved. Let the glass stand for five minutes. Pieces sink, and a dissolved colour stays everywhere in the liquid.
+- **Glass 1 is cloudy and a little orange.** Water washes tiny pieces out of the cut cells, and they carry colour without being dissolved. Your last look at glass 1 tells you more. Pieces sink in the five minutes, and a dissolved colour stays everywhere in the liquid.
 - **Glass 3 is darker.** Then the oil was not full after one hour, and it was the carrot that ran out, or the open cells did.
 - **Glass 3 is like glass 2.** Then either the oil was full, or the second portion had too little time. Which test would separate the two?
 - **Why glass 4?** Oil has a colour of its own. Without a glass of plain oil, you could not say how much of the yellow came from the carrot.
@@ -91,8 +94,8 @@ What can you conclude? You see that an orange substance prefers oil to water. Yo
 
 ## Change one thing
 
-The whole safety box holds again for each of these: the adult, one day only, cold oil, at most 90 mL of it, nothing tasted.
+The whole safety box holds again for each of these: the adult, the safety glasses, one day only, cold oil, at most 90 mL of it, nothing tasted.
 
 - Take one long strip in place of grated carrot, cut by the adult. How much of the colour still comes out, and what does it tell you about the open cells?
-- Take a piece of tomato with the skin in place of the carrot. Lycopene is redder in the oil. Is it?
+- Take tomato in place of the carrot, at most 10 g and with the skin. The adult cuts it into small pieces. Ask again first, and this time name the tomato: "Does anybody here have an allergy to tomatoes or to other raw vegetables?" Lycopene is redder in the oil. Is it?
 - Put a drop of each oil on white kitchen paper, side by side, and look at the spots under a window. Which differences can you see now that you could not see in the glass?
