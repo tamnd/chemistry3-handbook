@@ -6,6 +6,8 @@ the source has an orange mark, and what nobody could know on that day is grey an
 that a figure reads in grey too.
 """
 
+import csv
+
 from chb.figlib import tint
 
 SOURCE, TODAY, SLIP = "#1D4ED8", "#0F6868", "#B45309"
@@ -129,5 +131,44 @@ def today(c, x0, y0, x1, y1, words=(), lead=0.45, size="footnotesize"):
         c.text((x0 + 0.25, y1 - 0.32 - k * lead), STRUT + w, pos="right", gap=0, color=TODAY if k == 0 else INK, size=size)
 
 
-__all__ = ["CREAM", "GREY", "INK", "SLIP", "SOURCE", "STRUT", "TODAY", "WOOD", "WORDS", "canvas", "chair", "dot", "page", "span",
+def _cut(ring, k, limit, sign):
+    """The part of a closed ring on one side of a line: coordinate k is at most (sign 1) or at least (sign -1) the limit."""
+    out = []
+    for p, q in zip(ring, ring[1:] + ring[:1], strict=True):
+        a, b = sign * (limit - p[k]), sign * (limit - q[k])
+        if a >= 0:
+            out.append(p)
+        if (a > 0 > b) or (a < 0 < b):
+            t = a / (a - b)
+            out.append((p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])))
+    return out
+
+
+def land(c, x, y, w, window=(-180, 180, -56, 78), stretch=1.0, fill="#ECE9E1"):
+    """The land inside a window (west, east, south, north) in degrees, in a frame w wide with its lower left corner at (x, y).
+    One degree of latitude is `stretch` times as long as one degree of longitude. Gives (a function from (lon, lat) to the
+    page, the height of the frame)."""
+    west, east, south, north = window
+    k = w / (east - west)
+    h = k * stretch * (north - south)
+
+    def at(lon, lat):
+        return x + k * (lon - west), y + k * stretch * (lat - south)
+
+    rings = {}
+    with open("data/F4/land-outline/extract/land.csv", newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            rings.setdefault(r["ring"], []).append((float(r["lon"]), float(r["lat"])))
+    c.path([(x, y), (x + w, y), (x + w, y + h), (x, y + h)], closed=True, fill="#F1F7FB", color="muted", width=0.5)
+    for ring in rings.values():
+        ring = ring[:-1]
+        for k_, limit, sign in ((0, west, -1), (0, east, 1), (1, south, -1), (1, north, 1)):
+            ring = _cut(ring, k_, limit, sign) if ring else ring
+        if len(ring) > 2:
+            c.polygon([at(*p) for p in ring], fill=fill, color="muted", width=0.35)
+    c.path([(x, y), (x + w, y), (x + w, y + h), (x, y + h)], closed=True, color="muted", width=0.6)
+    return at, h
+
+
+__all__ = ["CREAM", "GREY", "INK", "SLIP", "SOURCE", "STRUT", "TODAY", "WOOD", "WORDS", "canvas", "chair", "dot", "land", "page", "span",
            "strip", "tint", "today", "when"]

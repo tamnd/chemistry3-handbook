@@ -19,7 +19,7 @@ You need about 30 minutes. You need 20 dry soybeans, 80 dry mung beans, a clear 
 - **How to shake:** keep the cup low over the tray, because a bean on the floor makes people slip. Move the cup from side to side on the tray and do not throw the beans up. Nothing flies here when you do it so, and you need no safety glasses.
 - **Afterwards:** keep the beans dry all the time. Wash your hands with soap at the end.
 - **Throw away:** the beans go into the waste bin. Nobody cooks or eats them, because what was in a lab is no food any more.
-- **If something goes wrong:** if somebody had a bean in the mouth and cannot breathe, or breathes badly, call the emergency number of your country at once. If a bean is stuck in a nose or an ear, leave it there and go to a doctor, because pulling can push it deeper. Write the number here before you start: ______
+- **If something goes wrong:** if somebody had a bean in the mouth and cannot breathe, or breathes badly, call the emergency number of your country at once. If a bean is stuck in a nose or an ear, leave it there and go to a doctor, because pulling can push it deeper. If somebody ate raw beans, call the poison centre of your country and ask what to do. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 :::
 
 1. Put all 100 beans into the cup. They should fill less than half of it. Stir them with the spoon until large and small ones are well mixed.

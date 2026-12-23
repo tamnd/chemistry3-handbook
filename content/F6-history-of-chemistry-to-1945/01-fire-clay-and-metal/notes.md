@@ -56,3 +56,9 @@ The book of Agricola in English is free on the web, with all its pictures [@agri
 
 ## Credits of the photographs {#sec:fcm-credits}
 
+- @fig:fcm-blue-things, left: figure of a lion, Egyptian blue, about 1981 to 1640 BCE, 6.5 cm long. The Metropolitan Museum of Art, New York, 22.1.66, Rogers Fund and Edward S. Harkness Gift, 1922. CC0 1.0. <https://www.metmuseum.org/art/collection/search/546650>
+- @fig:fcm-blue-things, middle: juglet, Egyptian blue, about 1750 to 1640 BCE, 9 cm high. The Metropolitan Museum of Art, New York, 22.1.64, Rogers Fund and Edward S. Harkness Gift, 1922. CC0 1.0. <https://www.metmuseum.org/art/collection/search/546635>
+- @fig:fcm-blue-things, right: armlet, Egyptian blue, about 1479 to 1425 BCE, 9.9 cm wide. The Metropolitan Museum of Art, New York, 26.8.140, Fletcher Fund, 1920. CC0 1.0. <https://www.metmuseum.org/art/collection/search/547645>
+- @fig:fcm-sorting: woodcut from *De re metallica* of Georgius Agricola, 1556, after the English edition of 1912, page 268. Public domain. <https://www.gutenberg.org/files/38015/38015-h/38015-h.htm>
+
+The four pictures were cut to their frame and made smaller. Nothing in them was painted over. All other pictures of this chapter are drawn by programs.

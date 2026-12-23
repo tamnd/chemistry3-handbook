@@ -32,6 +32,8 @@ So smelting is more than melting. Ice melts, and it is still water. In the furna
 A small furnace, cut open, with the names of what goes in and what comes out. This is a sketch of the idea. It is after no find, and it has no measures.
 :::
 
+This is a picture to think with, and nobody builds such a furnace at home. The gas that makes the copper is a poison: nobody can see or smell carbon monoxide, and people die of it before they know that something is wrong [@epaco2026]. How many of the old workers it made ill, no slag can tell us.
+
 The oldest known traces of this craft come from the Balkans. At Belovode, in what is now Serbia, people smelted copper about 5000 BCE [@radivojevic2021]. Put in the words of @rem:fcm-oldest-found, and the sentence is right.
 
 ::: example ex:fcm-green-stone (How much stone for a kilogram?)
@@ -84,7 +86,7 @@ A basket has 1000 g of ore with 50 g of malachite. After the washing 80 g are le
 
 In @fig:fcm-wash you can wash again and again. Each round makes the ore richer, and each round loses a little. When would you stop?
 
-::: figure fig:fcm-wash {fig=f6-01-wash-the-ore width=1}
+::: figure fig:fcm-wash {fig=f6-01-wash-the-ore width=1 interactive=fcm-wash-the-ore}
 Grade and recovery after each washing. In this model one round keeps 99 percent of the malachite and 43 percent of the grey stone. The two numbers are chosen so that four rounds give the basket of @ex:fcm-wash-first. A real river does not keep to them.
 :::
 

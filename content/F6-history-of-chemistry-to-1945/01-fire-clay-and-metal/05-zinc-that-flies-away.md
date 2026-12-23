@@ -18,7 +18,7 @@ If copper is there, it catches some of the vapour, and brass forms. That is what
 
 Zawar lies in the hills of Rajasthan, in the north-west of India. The slopes are covered with thousands of used clay vessels. In the early 1980s people from the British Museum, from the university at Baroda and from the company that now mines there dug out the furnaces in which the vessels stood [@kharakwalzinc]. Each furnace held 36 of them [@stein2012]. @fig:fcm-retort shows the idea of one of them.
 
-::: figure fig:fcm-retort {fig=f6-01-zawar-retort width=1}
+::: figure fig:fcm-retort {fig=f6-01-zawar-retort width=1 interactive=fcm-zawar-retort}
 A vessel of the kind that was used at Zawar, whole and cut open. The body stands in the hot room and the neck points down into the cool room. Turn it and open it. A sketch of the idea and not of one find: the sizes are ours.
 :::
 
@@ -58,7 +58,7 @@ The steel went far. A Greek handbook for sailors, the *Periplus of the Erythraea
 Ways of the steel from the south of India. Only those ways are drawn of which a source of this chapter speaks. The lines join the places. They are not the roads.
 :::
 
-In the nineteenth century people in Europe wanted to make this steel, too. The cutler James Stodart formed fine tools from it. With him Michael Faraday, whom you will know from electricity, made experiments on wootz and on steel with other metals in it [@srinivasan1994]. They had pieces of the steel, and no maker to ask. Here the book ran after the craft.
+In the nineteenth century people in Europe wanted to make this steel, too. The cutler James Stodart formed fine tools from it. With him Michael Faraday, whom you will know from electricity, made experiments on wootz and on steel with other metals in it [@srinivasan1994]. In their paper of 1822 they tell of one melt that came out with fine waves on its surface. They thought of titanium, and an analysis showed that there was none: "the fact was, we had unintentionally made wootz" [@stodart1822, page 267]. They had pieces of the steel, and no maker to ask. Here the book ran after the craft.
 
 ::: check chk:fcm-first
 @fig:fcm-oldest shows for three crafts how the oldest known date has moved, each time when a new find was published. In which direction do the dates move? Can they ever move in the other direction? Say how.
