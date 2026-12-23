@@ -80,7 +80,7 @@ A water molecule comes from the side to a carbon and to a silicon atom in a chai
 
 At the carbon, the visitor stops at the hydrogens. From the side there is no way in. Chapter 8 shows another way: a partner comes from behind, while a neighbour leaves on the other side. In a chain with nothing but carbon and hydrogen, no neighbour leaves so easily.
 
-If this picture is right, larger groups on the silicon atoms should close the gap. They do. Chains with two carbon groups on each silicon atom can be made very long. Most of them bear nearly 300 °C, and oxygen does nothing to them at normal temperatures [@wikipediapolysilane2026]. So the poor chain is the one with hydrogen, and it is not silicon alone that makes it poor.
+If this picture is right, larger groups on the silicon atoms should close the gap. They do. Chains with two carbon groups on each silicon atom grow long. Most of them bear nearly 300 °C, and oxygen does nothing to them at normal temperatures [@wikipediapolysilane2026]. So the poor chain is the one with hydrogen. Silicon by itself is not the reason.
 
 Now you can answer the question about life and the rocks. There is plenty of silicon under your feet, but nearly all of it is bound to oxygen already. It sits in quartz and clay, where silicon and oxygen take turns, and there it stays. A living thing needs chains that it can build, carry through wet air and change when it must. Silicon with oxygen is too fixed for that, and silicon with silicon and hydrogen is not fixed enough. @fig:car-neighbours has the neighbours of carbon in one view.
 
