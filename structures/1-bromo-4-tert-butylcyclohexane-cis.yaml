@@ -1,0 +1,19 @@
+id: 1-bromo-4-tert-butylcyclohexane-cis
+name: cis-1-bromo-4-tert-butylcyclohexane
+formula: C10H19Br
+charge: 0
+smiles: "CC(C)(C)[C@@H]1CC[C@H](Br)CC1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.681, -1.548]
+    - [1.181, -0.682]
+    - [1.681, 0.184]
+    - [2.047, -1.182]
+    - [0.315, -0.182]
+    - [0.315, 0.818]
+    - [-0.551, 1.318]
+    - [-1.417, 0.818]
+    - [-2.283, 1.318]
+    - [-1.417, -0.182]
+    - [-0.551, -0.682]

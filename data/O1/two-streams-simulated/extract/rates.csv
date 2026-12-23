@@ -1,0 +1,8 @@
+# SIMULATED rate constants of 2-bromopropane with base, made by fetch.py. Nobody measured them.
+base_mol_per_l,rate_1e-5_per_s
+0,0.246
+0.01,0.297
+0.05,0.475
+0.1,0.696
+0.5,2.53
+1,4.99

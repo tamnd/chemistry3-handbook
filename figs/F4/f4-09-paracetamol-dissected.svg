@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure f4-09-paracetamol-dissected from figs/F4/f4-09-paracetamol-dissected.py, function paracetamol_dissected; fig:grp-paracetamol -->
-<metadata id="m3-figure">{"name": "f4-09-paracetamol-dissected", "source": "figs/F4/f4-09-paracetamol-dissected.py", "function": "paracetamol_dissected", "labels": ["fig:grp-paracetamol"], "sha256": "29067a8f4edfbc91e515a99b4ea86b8496ad3d1c840c2c71592e4446f94f53bb", "kind": "structure", "alt": "The skeleton of paracetamol over its name N-(4-hydroxyphenyl)acetamide. The chain with the C=O and the nitrogen has a violet band for acetamide, the ring a green band for phenyl, and the OH a blue band for 4-hydroxy. A dashed circle round the nitrogen belongs to the letter N of the name."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-paracetamol-dissected", "source": "figs/F4/f4-09-paracetamol-dissected.py", "function": "paracetamol_dissected", "labels": ["fig:grp-paracetamol"], "sha256": "be76b3f264746156507ed1bc2628e0e94e5aacc0e5a06d542c703b9b8e2dfb27", "kind": "structure", "alt": "The skeleton of paracetamol over its name N-(4-hydroxyphenyl)acetamide. The chain with the C=O and the nitrogen has a violet band for acetamide, the ring a green band for phenyl, and the OH a blue band for 4-hydroxy. A dashed circle round the nitrogen belongs to the letter N of the name."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

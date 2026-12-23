@@ -61,7 +61,7 @@ Chiếc hộp nhìn từ trên xuống, đã bỏ nắp. Ánh sáng vào qua khe
 1. Hướng vạch trên nắp vào nguồn sáng. Kê sách dưới hộp, không bao giờ kê dưới nến, cho đến khi khe cao ngang nguồn sáng. Ghé mắt sát phim mà nhìn, và xoay hộp một chút cho đến khi khe sáng lên. Các màu nằm ở bên phải, dưới thang đo.
 2. Áp máy ảnh của điện thoại vào phim và chụp một tấm. Trên ảnh bạn có thể thong thả đọc thang đo. Ghi lại từng chỗ mà một màu sáng nhất, và từng chỗ tối giữa hai màu.
 3. Làm với đèn LED trước, rồi đến nến. Để người lớn thắp nến khi chiếc hộp đã đứng đúng chỗ.
-4. Gần cửa sổ nhà bạn có ngọn đèn ngoài phố kiểu cũ, ánh sáng vàng không? Hãy nhìn cả nó nữa. Trong đèn có sodium, nhưng có hai loại. Ở một loại, hơi sodium có áp suất thấp, và bạn thấy một vạch vàng hẹp. Vạch ấy ở 589 nm [@sansonetti2005], nên đó là một ánh sáng mà bạn đã biết. Ở loại kia, áp suất cao, và bạn thấy một dải rộng. Đúng ở chỗ màu vàng của sodium, dải này tối, còn hai bên thì sáng [@geens2003]. Đừng đo loại này. Đèn ngoài phố kiểu mới dùng LED và trông trắng.
+4. Gần cửa sổ nhà bạn có ngọn đèn ngoài phố kiểu cũ, ánh sáng vàng không? Hãy nhìn cả nó nữa. Trong đèn có natri, nhưng có hai loại. Ở một loại, hơi natri có áp suất thấp, và bạn thấy một vạch vàng hẹp. Vạch ấy ở 589 nm [@sansonetti2005], nên đó là một ánh sáng mà bạn đã biết. Ở loại kia, áp suất cao, và bạn thấy một dải rộng. Đúng ở chỗ màu vàng của natri, dải này tối, còn hai bên thì sáng [@geens2003]. Đừng đo loại này. Đèn ngoài phố kiểu mới dùng LED và trông trắng.
 
 | Ánh sáng | Cần tìm gì | Bước sóng | Vị trí khi $L = 300$ mm | Vị trí của bạn |
 | --- | --- | --- | --- | --- |
@@ -81,10 +81,10 @@ Màu lam của đèn LED không giống nhau ở mọi ngọn đèn. Giá trị 
 **Bạn thấy:** những gì @fig:lin-lab-view vẽ. Đỏ, lục và lam vẫn luôn có sẵn trong ánh sáng trắng. Dải của nến đi từ đỏ đến lam và không có khoảng trống. Dải của đèn LED có một phần lam sáng, rồi một chỗ tối hơn, rồi một dải rộng từ lục đến đỏ.
 
 ::: figure fig:lin-lab-view {fig=p1-05-lab-view width=1}
-Những gì máy ảnh thấy trong hộp có $L = 300$ mm, dưới thang đo tính bằng milimét. Đây là hình vẽ theo tính toán, không phải ảnh chụp. Đầu lam của nến được vẽ sáng hơn thật rất nhiều để bạn thấy được khi in. Đèn ngoài phố là loại dùng sodium áp suất thấp.
+Những gì máy ảnh thấy trong hộp có $L = 300$ mm, dưới thang đo tính bằng milimét. Đây là hình vẽ theo tính toán, không phải ảnh chụp. Đầu lam của nến được vẽ sáng hơn thật rất nhiều để bạn thấy được khi in. Đèn ngoài phố là loại dùng natri áp suất thấp.
 :::
 
-**Các hạt:** trong ngọn lửa, những hạt muội nóng cho ánh sáng. Trong mỗi hạt có hàng triệu nguyên tử chạm vào nhau, nên màu nào cũng có. Trong đèn LED, một tinh thể nhỏ tạo ra ánh sáng lam. Lớp bột màu vàng nuốt một phần ánh sáng ấy rồi phát trở lại với sóng dài hơn, và ở giữa hai phần thì có rất ít. Trong đèn ngoài phố dùng sodium áp suất thấp, các nguyên tử ở xa nhau. Nguyên tử nào cũng phát ánh sáng của mình mà không bị quấy rầy, và đó là một vạch. Ở áp suất cao, các nguyên tử xô đẩy nhau liên tục, và ánh sáng của chúng toè ra thành một dải. Lớp hơi sodium nguội hơn ở gần thành đèn sau đó nuốt mất phần giữa của màu vàng. Bạn đã gặp đúng chuyện này ở ánh sáng mặt trời, trong @sec:lin-chemistry-of-the-sun.
+**Các hạt:** trong ngọn lửa, những hạt muội nóng cho ánh sáng. Trong mỗi hạt có hàng triệu nguyên tử chạm vào nhau, nên màu nào cũng có. Trong đèn LED, một tinh thể nhỏ tạo ra ánh sáng lam. Lớp bột màu vàng nuốt một phần ánh sáng ấy rồi phát trở lại với sóng dài hơn, và ở giữa hai phần thì có rất ít. Trong đèn ngoài phố dùng natri áp suất thấp, các nguyên tử ở xa nhau. Nguyên tử nào cũng phát ánh sáng của mình mà không bị quấy rầy, và đó là một vạch. Ở áp suất cao, các nguyên tử xô đẩy nhau liên tục, và ánh sáng của chúng toè ra thành một dải. Lớp hơi natri nguội hơn ở gần thành đèn sau đó nuốt mất phần giữa của màu vàng. Bạn đã gặp đúng chuyện này ở ánh sáng mặt trời, trong @sec:lin-chemistry-of-the-sun.
 
 **Kí hiệu:** tấm phim đưa bước sóng $\lambda$ về góc $\theta$ theo $d\,\sin\theta = \lambda$, như trong @eq:lin-grating. Với 500 khe trong một milimét, $d$ là 2000 nm. Với vị trí $x$ trên thang đo, $\tan\theta = x/L$.
 
@@ -98,7 +98,7 @@ Với $x = 74$ mm và $L = 300$ mm, căn bậc hai là 309,0 mm và $\lambda = 4
 
 **Một vạch bạn đã biết.** Đèn ngoài phố có một vạch vàng hẹp sửa được cây thước của bạn, như vạch calcium làm trong @lab:lin-balmer. Dải rộng thì không, nên nếu không có ngọn đèn như thế, hãy bỏ bước này. Giả sử màu vàng của nó nằm ở 90,0 mm, và một ánh sáng lam ở 67,5 mm. (Hai con số này do chúng tôi tự đặt.) Hộp cho 575 nm với màu vàng, nhưng đúng ra là 589 nm. Vậy hãy nhân mọi bước sóng của hộp với $589/575 = 1{,}025$. Màu lam đổi từ 439 nm thành 450 nm.
 
-**Chắc đến đâu?** Một milimét trên thang đo là 6 nm. Nếu $L$ sai 3 mm thì màu lam lệch 4 nm. Khe rộng nửa milimét, và điều đó thêm 3 nm nữa. Vậy bạn có thể tin kết quả của mình đúng trong khoảng 10 nm. Hãy đọc mỗi vị trí ba lần, mỗi lần chụp một tấm ảnh mới, rồi ghi giá trị trung bình và độ phân tán.
+**Chắc đến đâu?** Một milimét trên thang đo là 6 nm. Nếu $L$ sai 3 mm thì màu lam lệch 4 nm. Khe rộng nửa milimét, và điều đó thêm 3 nm nữa. Vậy bạn có thể tin kết quả của mình đúng trong khoảng 10 nm. Hãy đọc mỗi vị trí ba lần, mỗi lần chụp một tấm ảnh mới, rồi ghi giá trị trung bình và độ tản mát.
 
 **Số liệu của bạn bác bỏ điều gì.** Có thể có người nói rằng chính tấm phim tạo ra chỗ tối trong ánh sáng của đèn LED. Ngọn nến của bạn trả lời được. Ánh sáng của nó đi qua cùng tấm phim và cùng cái khe ấy mà không có khoảng trống ở đó. Vậy khoảng trống là của ngọn đèn. Hai thứ ánh sáng trông gần như nhau với mắt bạn, nhưng chúng là hai thứ ánh sáng khác nhau. Số liệu của bạn không nói vì sao đèn LED tạo ra màu lam chứ không phải màu khác. Không tấm ảnh quang phổ nào nói được điều đó.
 

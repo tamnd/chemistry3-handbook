@@ -1,0 +1,30 @@
+code: A1
+title: Quantitative Analysis
+description: >-
+  A label says 500 mg of vitamin C. Who checked it, and how far may the number be from the truth? This volume follows such a number from the question to the answer: somebody chose a spoonful, dissolved it, lost a part of it, compared the rest with a pure solid from a bottle and wrote a result with a plus and a minus. You find out why the spoon matters more than the instrument. You draw the whole curve of a titration from one balance of charges, let a dye and an electrode show the end, and turn a white powder into the mass of an atom. Then you learn to distrust a straight line. At the end you hold all the readings of one tablet, and you say what is in it and how sure you are.
+slug: quantitative-analysis
+level: undergraduate
+year: 2
+budget: 440                      # the plan counts 616; Chapters 1 and 11 are built and counted first (docs/plan/volumes/A1.md, Section 2.3)
+prerequisites: [P2, F2, F3]
+math3: []
+phys3: []
+cas: [79]
+units: SI
+lean_lib: A1
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-question-before-the-balance
+  - 02-from-the-sample-to-the-clear-solution
+  - 03-standards
+  - 04-speciation
+  - 05-acid-base-titration
+  - 06-activity
+  - 07-complexes-and-hard-water
+  - 08-redox-titration
+  - 09-precipitates-and-gravimetry
+  - 10-colour-and-concentration
+  - 11-calibration
+  - 12-electrodes-in-use
+  - 13-the-uncertainty-budget
+  - 14-quality

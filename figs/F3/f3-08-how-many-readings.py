@@ -2,34 +2,11 @@
 
 import math
 
-from _f3_08 import GAP, OTHER, limit_of_t
+from _f3_08 import GAP, OTHER
+from _f3_08b import found, needed
 
 from chb.figlib import WIDE, figure
 from chb.figlib import physics as ph
-
-
-def below(z):
-    return 0.5 * math.erfc(-z / math.sqrt(2))
-
-
-def found(n, gap):
-    """The share of experiments with P below 0.05: two groups of n readings, and a true gap in units of the scatter."""
-    nu, shift = 2 * n - 2, gap * math.sqrt(n / 2)
-    limit = limit_of_t(0.05, nu)
-    front = math.log(2) + nu / 2 * math.log(nu / 2) - math.lgamma(nu / 2)
-    total, step = 0.0, 0.002
-    for k in range(1, 1500):                      # r is the found scatter divided by the true one
-        r = k * step
-        total += math.exp(front + (nu - 1) * math.log(r) - nu * r * r / 2) * step * (below(shift - limit * r) + below(-shift - limit * r))
-    return total
-
-
-def needed(gap):
-    n = max(2, int(2 * 2.8 ** 2 / gap ** 2) - 1)
-    while found(n, gap) < 0.80:
-        n += 1
-    return n
-
 
 N = {g: needed(g) for g in (2, 1.5, 1, 0.75, 0.5, 0.25)}
 assert list(N.values()) == [6, 9, 17, 29, 64, 253]

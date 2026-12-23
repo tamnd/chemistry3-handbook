@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này bằng phương trình và một chương trình nhỏ. Chưa có ai đặt những cái cốc này lên cân cho cuốn sách, nên mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi soạn bài thực hành này từ phương trình và một chương trình nhỏ. Chưa có ai đặt những cái cốc này lên cân cho cuốn sách, nên mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 
@@ -24,7 +24,7 @@ Bạn cần hai thứ bột, nước, năm cốc nhựa nhẹ, miệng rộng, l
 - **Luôn để cốc hở.** Một cốc sinh ra đến 0,6 lít khí, và bình đậy kín có thể vỡ tung. Vì vậy không bao giờ làm bài này trong chai, trong lọ có nắp hay trong túi.
 - **Giữ mặt cách xa cốc,** vì bọt làm bắn ra những giọt nhỏ, và khí làm cay mũi. Hãy mở cửa sổ.
 - **Không phải đồ ăn.** Không ai uống hay nếm thứ trong cốc. Hãy viết "không được uống" lên từng cốc, cạnh số của nó, vì năm cốc nước trong trông rất vô hại. Trẻ em và vật nuôi phải ở xa những cái cốc này.
-- **Viên pin của cái cân:** cân bỏ túi có thể dùng pin cúc áo, và một đứa trẻ nhỏ nuốt phải pin này có thể bị thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Vì vậy nắp pin luôn đóng, và làm xong thì cất cân ở chỗ trẻ nhỏ không với tới được. Nếu có đứa trẻ đã nuốt pin, hãy gọi số cấp cứu ngay lập tức, và không gây nôn cho trẻ.
+- **Viên pin của cái cân:** cân bỏ túi có thể dùng pin cúc áo, và một đứa trẻ nhỏ nuốt phải pin này có thể bị thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Vì vậy nắp pin luôn đóng, và làm xong thì cất cân ở chỗ trẻ nhỏ không với tới được. Nếu một em nhỏ đã nuốt pin, hãy gọi số cấp cứu ngay (ở Việt Nam là 115, nếu không được thì 113), và không gây nôn.
 - **Đổ bỏ:** đổ từng cốc vào bồn rửa cùng với nước. Lau bột rơi vãi bằng khăn ướt. Những cái cốc này không quay lại bếp nữa.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Dưới 14 tuổi:** một người lớn ngồi ở bàn suốt buổi.
@@ -42,7 +42,7 @@ Bạn cần hai thứ bột, nước, năm cốc nhựa nhẹ, miệng rộng, l
 6. Để cốc sang một bên và giữ lại. Làm cốc tiếp theo.
 
 ::: figure fig:lim-lab-setup {fig=p1-03-lab-setup width=1}
-Một cốc trên cân, và năm cốc với phần acid của chúng. Cân đọc cả cốc lẫn tờ giấy, trước và sau. Số đọc là số mô phỏng.
+Một cốc trên cân, và năm cốc với phần acid của chúng. Cân cả cốc lẫn tờ giấy, trước và sau. Số chỉ của cân là số mô phỏng.
 :::
 
 | Cốc | Acid, g | Lúc đầu, g, mô phỏng | Lúc cuối, g, mô phỏng | Mất đi, g, mô phỏng | Được hứa, g | Bạn đo được, g |
@@ -57,7 +57,7 @@ Một cốc trên cân, và năm cốc với phần acid của chúng. Cân đ�
 
 :::
 
-## Điều chúng tôi chờ đợi
+## Điều chúng tôi dự đoán
 
 Cốc 1 sủi bọt khi thêm acid. Soda của nó còn dư, và 0,5 g acid làm ra thêm được 0,34 g khí. Cốc 5 gần như vẫn lặng khi thêm acid, và sủi bọt khi thêm soda, cho đến 0,26 g khí. Vài cái bong bóng thì chưa gọi là sủi bọt. Nước đang chứa đầy khí, nên rắc bột gì vào cũng làm một ít khí thoát ra.
 

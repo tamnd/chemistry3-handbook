@@ -184,7 +184,7 @@ Trong @eq:mol-battery, điện tích $Q = I\,t$ nằm trên dấu gạch, với 
 
 Ấm hơn 2 K nghĩa là thể tích mol thật lớn hơn $2/298 = 0{,}67$ phần trăm. Bạn chia cho số nhỏ hơn, được quá nhiều mol, và $N_\mathrm{A}$ ra nhỏ hơn 0,67 phần trăm. Áp suất hơi nước thật cũng lớn hơn, thêm $2 \times 0{,}19 = 0{,}38$ kPa. Bạn lấy $96{,}83$ cho khí khô, còn giá trị thật là $96{,}45$, nên bạn đếm thừa 0,39 phần trăm khí. Điều đó lại làm $N_\mathrm{A}$ quá nhỏ thêm một lần nữa. Gộp lại là 1,1 phần trăm, đúng con số trong bảng kê.
 
-Trong khí ấm hơn, các phân tử cách xa nhau hơn, và nhiều phân tử trong đó là nước hơn. Mỗi điều đều làm cho cùng một thể tích có ít hydrogen hơn. Tin vào số đọc mát hơn thì bạn bỏ sót cả hai, nên chúng cộng lại với nhau.
+Trong khí ấm hơn, các phân tử cách xa nhau hơn, và nhiều phân tử trong đó là nước hơn. Mỗi điều đều làm cho cùng một thể tích có ít hydrogen hơn. Tin vào nhiệt độ thấp hơn thì bạn bỏ sót cả hai, nên chúng cộng lại với nhau.
 :::
 
 ::: answer exr:mol-room-of-one
@@ -204,7 +204,7 @@ $5{,}33\times10^{23}$, nhỏ hơn 12 phần trăm, tức gấp ba lần rưỡi 
 :::
 
 ::: hint exr:mol-three-causes
-Thể tích nằm dưới dấu gạch. Vậy hãy tìm mọi thứ đưa vào ống *nhiều* khí hơn các electron đã làm ra, hoặc làm cho số đọc quá lớn. Trước bọt đầu tiên, trong ống có gì?
+Thể tích nằm dưới dấu gạch. Vậy hãy tìm mọi thứ đưa vào ống *nhiều* khí hơn các electron đã làm ra, hoặc làm cho số chỉ trên ống quá lớn. Trước bọt đầu tiên, trong ống có gì?
 :::
 
 ::: solution exr:mol-three-causes

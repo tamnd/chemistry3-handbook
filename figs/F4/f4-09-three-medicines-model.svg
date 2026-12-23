@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f4-09-three-medicines-model from figs/F4/f4-09-three-medicines-model.py, function three_medicines_model; fig:grp-three-medicines -->
-<metadata id="m3-figure">{"name": "f4-09-three-medicines-model", "source": "figs/F4/f4-09-three-medicines-model.py", "function": "three_medicines_model", "labels": ["fig:grp-three-medicines"], "sha256": "61db0f07d106a8b40424d77d26e4dd36808d3d8948e3e99f2b0832ec7ffc8c3b", "kind": "molecule-3d", "alt": "Three models of balls and sticks beside each other: aspirin, paracetamol and ibuprofen. Each has a flat ring of six carbons. Red balls are oxygen, the blue ball in paracetamol is nitrogen, and small white balls are hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-three-medicines-model", "source": "figs/F4/f4-09-three-medicines-model.py", "function": "three_medicines_model", "labels": ["fig:grp-three-medicines"], "sha256": "686c2594a22792a3e7c18eadd2a308abbdab43fd25bf8f5ecd0e3148a21b2f4d", "kind": "molecule-3d", "alt": "Three models of balls and sticks beside each other: aspirin, paracetamol and ibuprofen. Each has a flat ring of six carbons. Red balls are oxygen, the blue ball in paracetamol is nitrogen, and small white balls are hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,18 @@
+id: trans-2-methoxy-1-methylcyclohexan-1-ol
+name: trans-2-methoxy-1-methylcyclohexan-1-ol
+formula: C8H16O2
+charge: 0
+smiles: "C[C@]1(O)CCCC[C@@H]1OC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.076, -1.263]
+    - [0.433, -0.497]
+    - [-0.21, -1.263]
+    - [1.299, 0.003]
+    - [1.299, 1.003]
+    - [0.433, 1.503]
+    - [-0.433, 1.003]
+    - [-0.433, 0.003]
+    - [-1.299, -0.497]
+    - [-2.165, 0.003]

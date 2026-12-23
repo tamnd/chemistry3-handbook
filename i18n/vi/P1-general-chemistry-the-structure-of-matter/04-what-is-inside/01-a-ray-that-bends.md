@@ -50,7 +50,7 @@ Một kilôgam những hạt này mang 72 tỉ culông.
 
 Thế là nhiều hay ít? Hãy so với thứ mang điện nhẹ nhất mà người ta biết hồi ấy, ion hydrogen khi điện phân nước. Một mol ion này mang 96 485 C và nặng 1,007 g, tức là $9{,}58\times10^{7}$ C/kg. Tính trên mỗi kilôgam, tia cathode có điện tích gấp chừng 750 lần.
 
-@fig:nuc-charge-to-mass có đủ bảy giá trị trong bảng của Thomson. Chúng nằm trong khoảng 6,7 đến 9,1 nhân $10^{10}$ C/kg. Giá trị ngày nay là $1{,}759\times10^{11}$ C/kg, gấp 1836 lần giá trị của ion hydrogen. Vậy Thomson ra kết quả thấp hơn chừng hai lần. Ông biết một lí do, và đã viết ra: hai cuộn dây của ông tác dụng lên tia cả ở bên ngoài hai bản, mà ông chưa hiệu chỉnh cho phần đó. Nếu hiệu chỉnh thì các giá trị sẽ cao hơn. Với câu hỏi của ông, điều này không quan trọng. Sai hai lần không đụng gì đến khoảng cách nghìn lần.
+@fig:nuc-charge-to-mass có đủ bảy giá trị trong bảng của Thomson. Chúng nằm trong khoảng 6,7 đến 9,1 nhân $10^{10}$ C/kg. Giá trị ngày nay là $1{,}759\times10^{11}$ C/kg, gấp 1836 lần giá trị của ion hydrogen. Vậy Thomson ra kết quả thấp hơn chừng hai lần. Ông biết một lí do, và đã viết ra: hai cuộn dây của ông tác dụng lên tia cả ở bên ngoài hai bản, mà ông chưa hiệu chỉnh cho phần đó. Nếu hiệu chỉnh thì các giá trị sẽ cao hơn. Với câu hỏi của ông, điều này không quan trọng. Sai gấp đôi thì vẫn chẳng thấm vào đâu so với một khoảng cách cả nghìn lần.
 
 ::: figure fig:nuc-charge-to-mass {fig=p1-04-charge-to-mass width=0.85}
 Điện tích trên mỗi kilôgam. Mỗi nấc trên trục là gấp mười. Các chấm nhỏ là bảy giá trị của [@thomson1897], đổi sang đơn vị ngày nay. Hai chấm to là giá trị hiện đại.
@@ -60,7 +60,7 @@ Có thể đọc con số này theo hai cách. Hoặc hạt có khối lượng 
 
 Nhưng trong bảng còn một điều nữa. Ông đổi khí từ không khí sang hydrogen rồi carbon dioxide, và đổi kim loại làm cathode từ nhôm sang platinum (bạch kim). Con số vẫn như cũ, trong mức ông đo được. Vậy hạt này không mang dấu vết của chất khí hay của kim loại. Chất nào trong số đó cũng cho ra cùng một loại hạt.
 
-Nguyên tử vốn là "thứ không thể chia cắt". Từ Hi Lạp ấy có nghĩa như vậy. Giờ thì có cái gì đó đi ra khỏi nó, và cùng một thứ ấy đi ra từ mọi chất mà ông thử. Vậy điều đầu tiên phải bỏ là nguyên tử không có thành phần. Thomson gọi các hạt ấy là *corpuscle*, nghĩa là hạt nhỏ. Ta gọi chúng là [electron]{.idx}.
+Nguyên tử vốn là "thứ không thể chia cắt". Từ Hi Lạp ấy có nghĩa như vậy. Giờ thì có cái gì đó đi ra khỏi nó, và cùng một thứ ấy đi ra từ mọi chất mà ông thử. Vậy điều đầu tiên phải bỏ là ý nghĩ rằng nguyên tử không có thành phần nào. Thomson gọi các hạt ấy là *corpuscle*, nghĩa là hạt nhỏ. Ta gọi chúng là [electron]{.idx}.
 
 ## Còn lại gì? {#sec:nuc-what-is-left}
 

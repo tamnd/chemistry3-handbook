@@ -18,7 +18,7 @@ Những màu khác đi đâu rồi?
 
 Đó không phải lỗi của cái ống. Ống rộng hơn cũng cho bốn vạch, ở đúng những chỗ ấy. Một ống nạp ở nước khác, bằng hydrogen lấy từ nguồn khác, cũng cho bốn vạch ấy. Đổi chất khí thì các vạch đổi theo: helium có bộ vạch riêng, neon lại có bộ khác. Dãy vạch thuộc về nguyên tố, như dãy sọc đen trắng trên bao gạo thuộc về loại gạo ấy.
 
-Người ta đọc được mã này từ rất lâu trước khi biết cái gì viết ra nó. Năm 1860, ở Heidelberg, hai người tìm ra dấu vết của muối trong không khí của một căn phòng nhờ ánh sáng của chúng. Năm 1885, bốn con số của hydrogen được xếp vào một quy tắc gồm những số nguyên nhỏ. Nhưng vì sao một nguyên tử chỉ cho ra vài màu mà không cho những màu khác? Câu trả lời của chương này rất ngắn, và nó đã làm hoá học thay đổi: năng lượng của một electron trong nguyên tử không thể lấy giá trị nào cũng được. Nó đứng trên những bậc thang.
+Người ta đọc được mã này từ rất lâu trước khi biết cái gì viết ra nó. Năm 1860, ở Heidelberg, hai người tìm ra dấu vết của muối trong không khí của một căn phòng nhờ ánh sáng mà muối ấy phát ra trong ngọn lửa. Năm 1885, bốn con số của hydrogen được xếp vào một quy tắc gồm những số nguyên nhỏ. Nhưng vì sao một nguyên tử chỉ cho ra vài màu mà không cho những màu khác? Câu trả lời của chương này rất ngắn, và nó đã làm hoá học thay đổi: năng lượng của một electron trong nguyên tử không thể lấy giá trị nào cũng được. Nó đứng trên những bậc thang.
 
 ## Mục tiêu
 
@@ -33,7 +33,7 @@ Học xong chương này, bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-1. Một người đi bộ bước 2 bước mỗi giây, mỗi bước dài 0,7 m. Tốc độ của cô ấy là bao nhiêu?
+1. Một cô gái đi bộ, mỗi giây 2 bước, mỗi bước dài 0,7 m. Tốc độ của cô ấy là bao nhiêu?
 2. $\tfrac{1}{4} - \tfrac{1}{9}$ bằng bao nhiêu, viết thành một phân số?
 3. Một viên pin 9 V đưa một electron từ cực này sang cực kia. Năng lượng gấp 9 lần so với 1 V, hay vẫn thế?
 4. Phần nào của nguyên tử chứa gần như toàn bộ khối lượng, và phần nào mang điện âm? Chương 4 có các thí nghiệm.

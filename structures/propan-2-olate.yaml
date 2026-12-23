@@ -1,0 +1,12 @@
+id: propan-2-olate
+name: propan-2-olate ion
+formula: C3H7O
+charge: -1
+smiles: "CC([O-])C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0, 1]
+    - [0.866, -0.5]
