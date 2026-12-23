@@ -1,6 +1,6 @@
 """O2, Chapter 3, fig:imi-less-energy. The three waves as steps of energy for one mole of particles of light."""
 
-from _o2_03 import FULL, IN, OUT, energy, figure, lines, page, words
+from _o2_03 import FULL, IN, OUT, energy, figure, page, words
 
 H = 2.7
 PER = 4.6 / 330                                         # cm for 1 kJ/mol
@@ -33,4 +33,4 @@ def less_energy(c):
         c.segment((xs[k] + 0.8, a), (x + 0.12, a), color="muted", width=0.6, dash="dashed")
         c.segment((x - 0.12, b), (xs[k + 1] - 0.8, b), color="muted", width=0.6, dash="dashed")
         c.segment((x, a), (x, b), color="muted", width=1.2)
-        lines(c, x + 0.15, max((a + b) / 2, b + 0.33) + 0.05, (f"{n}", t), "ink", "right")
+        words(c, x + 0.05, a + 0.28, f"{t}: {n}", "ink", "center")

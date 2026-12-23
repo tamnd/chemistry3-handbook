@@ -2,7 +2,7 @@
 # invented: the tops at 390 and 460 nm, the heights and the widths. The heights are chosen so that the curves cross near 425 nm and the band
 # without a proton is less than 0.003 at 460 nm
 
-from _o2_03 import WIDE, axes, figure, np, page, words
+from _o2_03 import axes, figure, np, page, words
 
 HALF = 1450.0
 
@@ -12,13 +12,13 @@ def curve(x, middle, height):
 
 
 @figure("o2-03-problem-spectra-of-a-dye", size=(4.77, 2.7), aspect="auto", kind="spectrum",
-        alt="A graph with the wavelength from 340 to 540 nanometres across and the height up to 1. Five curves. At pH 5.5 almost all of the light is taken "
+        alt="A graph with the wavelength from 340 to 540 nanometres across and the height up to 1.5. Five curves. At pH 5.5 almost all of the light is taken "
             "up in a band at 460 nanometres. As the pH goes up to 8.5, this band becomes lower and a band at 390 nanometres becomes higher. All "
             "curves go through one point near 425 nanometres.")
 def bands(c):
-    assert WIDE > 13
     page(c, 4.77, 2.7)
-    at = axes(c, (1.2, 1.25, 9.7, 5.6), (340, 540), (0, 1.1), range(350, 541, 50), [(0, "$0$"), (0.5, "$0.5$"), (1, "$1$")], "wavelength in nm", "height")
+    at = axes(c, (1.2, 1.25, 9.7, 5.6), (340, 540), (0, 1.6), range(350, 541, 50),
+              [(0, "$0$"), (0.5, "$0.5$"), (1, "$1$"), (1.5, "$1.5$")], "wavelength in nm", "height")
     x = np.linspace(340, 540, 301)
     # the height of the band without a proton that lets the two cross at 425 nm
     low = float(curve(425.0, 460, 1.0) / curve(425.0, 390, 1.0))
