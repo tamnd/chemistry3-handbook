@@ -30,7 +30,7 @@ You do this with an adult. The adult pours the alcohol and stays until the cloth
 - **A thermometer with a probe of metal,** and not one of glass. Its button battery stays inside, and its lid stays closed. A small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. If this happens, call the emergency number at once, and do not make the child vomit.
 - **Mix nothing.** No cleaning product comes near the alcohol. The second liquid of this lab is water from the tap.
 - **After the lab:** the adult pours the rest of the alcohol down the sink with much water, and rinses the cup, the probe and the cloth under the tap. Then the cloth dries outside, where nobody smokes and no grill is lit. The cup is not used for food again. The probe is washed with soap. Wash your hands.
-- **In an eye:** take out contact lenses, and rinse at once with running water for at least 15 to 20 minutes. Call the poison centre while you rinse [@poisoncontrol2026].
+- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Call the poison centre while you rinse [@poisoncontrol2026].
 - **Swallowed:** call the poison centre at once, and do not make the person vomit.
 - **Somebody feels sleepy or sick from the vapour:** go into fresh air, and call the poison centre at once. If a person does not wake up or has trouble breathing, call the emergency number. Write both numbers here before you start: ______
 
