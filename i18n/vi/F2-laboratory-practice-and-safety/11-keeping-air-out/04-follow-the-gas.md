@@ -14,9 +14,9 @@ Một người đã qua đào tạo nhìn đường ống hai giây là biết k
 
 Trước khi bắt đầu, hãy viết ra điều bạn đoán: trong ______ trên tám trạng thái, bình mở ra với căn phòng.
 
-::: lab lab:air-follow-the-gas (Tám trạng thái của một đường ống) {kind=activity materials=none}
+::: lab lab:air-follow-the-gas (Tám trạng thái của một bộ ống) {kind=activity materials=none}
 
-@fig:air-lab-states-one và @fig:air-lab-states-two cho thấy cùng một đường ống nhỏ tám lần. Ống dưới là ống khí. Ở đầu bên trái của nó có một cái khoá nhỏ, và nitơ vào ở đó khi lỗ của khoá nằm dọc theo ống. Bên dưới treo bình sủi bọt. Ống trên đi tiếp đến một bẫy lạnh đặt trong nitơ lỏng rồi đến bơm, và bơm luôn chạy. Bình có hai cổ. Trên một cổ là ống mềm nối từ khoá xuống, trên cổ kia là một cái nút màu sẫm, hoặc không có gì.
+@fig:air-lab-states-one và @fig:air-lab-states-two cho thấy cùng một bộ ống nhỏ tám lần. Ống dưới là ống khí. Ở đầu bên trái của nó có một cái khoá nhỏ, và nitơ vào ở đó khi lỗ của khoá nằm dọc theo ống. Bên dưới treo bình sủi bọt. Ống trên đi tiếp đến một bẫy lạnh đặt trong nitơ lỏng rồi đến bơm, và bơm luôn chạy. Bình có hai cổ. Trên một cổ là ống mềm nối từ khoá xuống, trên cổ kia là một cái nút màu sẫm, hoặc không có gì.
 
 ::: figure fig:air-lab-states-one {fig=f2-11-lab-states-one width=1}
 Bốn trạng thái đầu. Cái gì chuyển động, và nó đi đâu?
