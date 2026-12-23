@@ -8,7 +8,7 @@ W, H = 5.0, 2.9
 
 
 @figure("q1-14-small-dipole-wrong-sign", size=(W, H), kind="graph",
-        alt="Two rising lines or falling lines of the dipole of carbon monoxide against the distance from 95 to 140 picometres. At the length of the bond, 113 picometres, coupled clusters are at 0.1 debye on the side with the minus end at the carbon, beside the measured dot. One determinant is at minus 0.3 debye, on the other side of the zero line.")
+        alt="Two falling lines: the dipole of carbon monoxide against the distance of the nuclei from 95 to 135 picometres. Both change their sign. At the length of the bond, 113 picometres, coupled clusters are at plus 0.13 debye, on the side with the minus end at the carbon, beside the measured dot at 0.12. One determinant is at minus 0.27 debye, on the other side of the zero line.")
 def dipole(c):
     page(c, W, H)
     r = read("co-dipole")
