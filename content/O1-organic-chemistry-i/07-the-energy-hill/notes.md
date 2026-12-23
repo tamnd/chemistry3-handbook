@@ -13,7 +13,7 @@ The *tert*-butyl cation has a long story, and the paper of Kato and Reed tells i
 ## For teachers
 
 ::: note {for=teachers}
-The main trouble here is that "far" and "fast" run together. Students know the definitions and lose them on the drawing. In two studies with 36 students each they mixed up peaks and valleys, and they had trouble to connect a drawing with the reaction that it stands for [@popova2018; @popova2018c]. We have read only the abstracts. So ask for the drawing and for the sentence, both, and let the learner touch the point that the sentence is about.
+The main trouble here is that "far" and "fast" run together. Students know the definitions and lose them on the drawing. In two papers on interviews with 36 students they mixed up peaks and valleys, and they had trouble to connect a drawing with the reaction that it stands for [@popova2018; @popova2018c]. We have read only the abstracts. So ask for the drawing and for the sentence, both, and let the learner touch the point that the sentence is about.
 
 Let the class do Section 7.2 with a calculator in the hand. The verse of the half-lives is worth more than the formula.
 

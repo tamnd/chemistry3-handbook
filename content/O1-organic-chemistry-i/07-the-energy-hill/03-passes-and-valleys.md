@@ -33,7 +33,7 @@ Count the charge in the drawing. On the left there is −1, on the right there i
 The chapter of P2 on the clock had a reaction with two steps. @fig:hil-two-steps has one with a bromide.
 
 ::: figure fig:hil-two-steps {fig=o1-07-two-steps width=1}
-Two steps: 2-bromo-2-methylpropane in water with ethanol. The first pass is 93 kJ/mol above the start (from the rate at 55 °C). The depth of the valley is a guess of 5 to 9 kJ/mol from the lifetime of such ions, and it is drawn three times too large. The rest of the line is drawn, not measured.
+Two steps: 2-bromo-2-methylpropane in water with ethanol. The first pass is 93 kJ/mol above the start (from the rate at 55 °C). A water molecule comes in at the second pass and loses a hydrogen ion afterwards. The depth of the valley is a guess of 5 to 9 kJ/mol from the lifetime of such ions, and it is drawn three times too large. The rest of the line is drawn, not measured.
 :::
 
 Here the bromide leaves first, and water comes later. Between the two passes there is an ion with a real floor under it: the cation $\ce{(CH3)3C+}$. All its bonds are whole. It is an [intermediate]{.idx}, which one step makes and a later step uses up (@def:fas-intermediate). You draw it like every other substance, without dots and without brackets.
@@ -57,7 +57,7 @@ A tertiary cation in a mixture of water and trifluoroethanol lives for about 1 t
 
 One to seven picoseconds are nothing for a hand, and something for a molecule. In 1 ps a C−H bond swings about ninety times. The bromide ion may drift away in this time, or it may still stand near the side that it left. That will matter in Chapter 8.
 
-Depth is not a property of the cation by itself. It depends on who stands around it. In water there are free pairs of electrons on all sides, and one of them takes the cation at once. Put the same cation beside partners that hold their electrons back, and the valley becomes a deep one. @fig:hil-a-cation-in-a-crystal shows it there.
+Depth is not a property of the cation by itself. It depends on who stands around it. In water there are free pairs of electrons on all sides, and one of them takes the cation at once. Beside partners that hold their electrons back, the valley of the same cation becomes a deep one. @fig:hil-a-cation-in-a-crystal shows it there.
 
 ::: figure fig:hil-a-cation-in-a-crystal {fig=o1-07-a-cation-in-a-crystal width=1}
 The ion that lives for picoseconds in water stands in a crystal. The three distances in 10⁻¹⁰ m and the three angles are measured [@kato2004]. The large ion beside it is drawn as a ball.

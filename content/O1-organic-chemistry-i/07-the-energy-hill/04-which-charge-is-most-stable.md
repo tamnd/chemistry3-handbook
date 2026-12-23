@@ -2,7 +2,7 @@
 title: Which charge is most stable?
 ---
 
-Take four bromides that differ by one methyl group each time, and put them into warm water with ethanol. At 55 °C half of the last one, with three methyl groups at its carbon atom, is gone after a minute. The one before it, with two, needs more than three days for that. What do methyl groups do for a carbon atom?
+Chemists have compared four bromides that differ by one methyl group each time, in warm water with ethanol. At 55 °C half of the last one, with three methyl groups at its carbon atom, is gone after a minute. The one before it, with two, needs more than three days for that. What do methyl groups do for a carbon atom?
 
 If the bromide leaves with both electrons of its bond, a cation is left. So a first step is to ask: how hard is it to make each cation? This section measures it, without any solvent and without any reaction in a flask. Then it asks the same for the other two things that a carbon atom can become, an anion and a radical.
 
@@ -96,7 +96,7 @@ Left: what a neighbour saves, for radicals (by the energy to break the C−H bon
 A **carbanion** is an ion in which a carbon atom has three neighbours, a free pair of electrons and the charge −1.
 :::
 
-A carbanion has too many electrons and not too few. What helps it, then? Something that takes electrons, or holds them more tightly. A good measure is the acid strength of the C−H bond that leaves the carbanion behind. A small p$K_\mathrm{a}$ is a stable anion.
+A carbanion lacks no electrons. Its carbon atom has a full eight, with one free pair and a negative charge that carbon holds badly. What helps it, then? Something that takes the charge over, or holds the pair more tightly. A good measure is the acid strength of the C−H bond that leaves the carbanion behind. A small p$K_\mathrm{a}$ is a stable anion.
 
 - *The kind of orbital.* Methane has a p$K_\mathrm{a}$ of about 60, ethene 44 and ethyne 25 [@openstax2024]. The free pair sits in an sp³, an sp² and an sp orbital. The more s there is in it, the nearer the pair is to the nucleus. From methane to ethyne this is 35 powers of ten, 200 kJ/mol.
 - *A neighbour that takes the charge.* In propan-2-one the carbon atom beside the C=O group has a p$K_\mathrm{a}$ of 19.3. The charge goes over to the oxygen atom, which carries it more easily. That is 41 powers of ten better than methane.

@@ -25,4 +25,4 @@ def heat(c):
     c.text((8.3, ys[0] - 0.55), "60 kJ/mol:", pos="right", gap=0, color=WARM)
     c.text((8.3, ys[0] - 0.97), "the heat", pos="right", gap=0, color=WARM)
     c.text((1.5, ys[0]), "start", pos="below", gap=4, color=HILL)
-    c.text((7.6, ys[2]), "end", pos="above", gap=4, color=HILL)
+    c.text((7.0, ys[2]), "end", pos="below", gap=4, color=HILL)

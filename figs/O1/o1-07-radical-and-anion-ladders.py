@@ -23,7 +23,7 @@ def ladders(c):
     for d in range(0, 351, 50):
         for a, b in ((1.0, 2.3), (4.7, 5.7)):
             c.segment((a, y(d)), (b, y(d)), color="light", width=0.4)
-        c.label((1.0, y(d)), "0" if d == 0 else f"-{d}", pos="left", gap=3, size="footnotesize", tick=True)
+        c.label((1.0, y(d)), str(d), pos="left", gap=3, size="footnotesize", tick=True)
     c.segment((1.0, y(350)), (1.0, y(0)), color="ink", width=0.6)
     for rows, x, ink, words in ((RADICAL, 1.3, HILL, "radicals"), (CATION, 4.7, GREY, "cations")):
         gaps = [rows["methyl"] - v for v in rows.values()]

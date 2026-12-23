@@ -14,7 +14,7 @@ VALLEY, SECOND = FIRST - 3 * 7, FIRST - 6                     # the valley is dr
 
 @figure("o1-07-two-steps", size=(FULL, 3.0), kind="energy-profile",
         alt="A profile with two passes. From the bromide up to the first pass, 93 kilojoule per mole, down into a small valley with the cation and the bromide ion, over "
-            "a slightly lower second pass, and down to the product.")
+            "a slightly lower second pass, where water comes in, and down to the alcohol with a hydrogen ion and a bromide ion.")
 def steps(c):
     page(c, FULL, 3.0)
     k, y0 = 0.043, 1.85
@@ -25,8 +25,8 @@ def steps(c):
     level(c, 2.6, 5.6, ys[0])
     number(c, 5.0, ys[0], ys[1], "93 kJ/mol", colour=HILL, at=0.35)
     c.text((5.0, ys[1]), "first pass", pos="above", gap=4)
-    c.text((9.2, ys[3]), "second pass", pos="above", gap=4)
+    c.text((9.2, ys[3]), "second pass: water comes in", pos="above", gap=4)
     c.label((1.75, ys[0]), r"\mathrm{(CH_3)_3C{-}Br}", pos="below", gap=4)
     c.label((7.3, ys[2]), r"\mathrm{(CH_3)_3C^+ + Br^-}", pos="below", gap=4)
     c.text((7.3, ys[2] - 0.85), "the intermediate", pos="center", color=GREY)
-    c.label((12.0, ys[4]), r"\mathrm{(CH_3)_3C{-}OH}", pos="below", gap=4)
+    c.label((11.5, ys[4]), r"\mathrm{(CH_3)_3C{-}OH + H^+ + Br^-}", pos="below", gap=4)

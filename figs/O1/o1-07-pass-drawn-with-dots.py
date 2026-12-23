@@ -2,10 +2,15 @@
 
 from _o1_07 import page
 
-from _o1 import CENTRE, IN, OUT, state
+from _o1 import CENTRE, IN, OUT
 from chb.figlib import FULL, figure, molecules
 
-RECORD = molecules.mechanism("mechanisms/hydroxide-and-chloromethane.yaml")
+
+def bonded(c, x, y, left, right):
+    """Two groups with a bond between them, each (letters, colour)."""
+    c.segment((x - 0.28, y), (x + 0.28, y), color="ink", width=0.9)
+    c.label((x - 0.32, y), rf"\mathrm{{{left[0]}}}", pos="left", gap=1, color=left[1])
+    c.label((x + 0.32, y), rf"\mathrm{{{right[0]}}}", pos="right", gap=1, color=right[1])
 
 
 @figure("o1-07-pass-drawn-with-dots", size=(FULL, 1.9), kind="structure",
@@ -14,7 +19,9 @@ RECORD = molecules.mechanism("mechanisms/hydroxide-and-chloromethane.yaml")
 def dots(c):
     page(c, FULL, 1.9)
     y = 2.7
-    state(c, RECORD, 1, 0.1, y, letters=(3,), arrows=False, bond=0.8)
+    c.label((0.5, y), r"\mathrm{HO^-}", pos="center", color=IN)
+    c.text((1.1, y), "+", pos="center")
+    bonded(c, 2.6, y, ("H_3C", "ink"), ("Cl", OUT))
     molecules.reaction_arrow(c, (4.0, y), "->", 0.5)
     x = 6.65                                                      # the carbon atom of the pass
     c.label((x, y), r"\mathrm{C}", pos="center", color=CENTRE)
@@ -32,6 +39,8 @@ def dots(c):
         c.path([(a - 0.18 * s, y + 1.4), (a, y + 1.4), (a, y - 1.35), (a - 0.18 * s, y - 1.35)], color="ink", width=1.0)
     c.label((x + 2.0, y + 1.4), r"\ddagger", pos="right", gap=2)
     molecules.reaction_arrow(c, (9.2, y), "->", 0.7)
-    state(c, RECORD, 2, 10.1, y, letters=(3,), arrows=False, bond=0.8)
+    bonded(c, 11.0, y, ("HO", IN), ("CH_3", "ink"))
+    c.text((12.3, y), "+", pos="center")
+    c.label((13.0, y), r"\mathrm{Cl^-}", pos="center", color=OUT)
     for a, t in ((1.9, "valley: whole bonds"), (x, "pass: two half bonds"), (11.75, "valley")):
         c.text((a, 0.4), t, pos="center", color="mutedtext")

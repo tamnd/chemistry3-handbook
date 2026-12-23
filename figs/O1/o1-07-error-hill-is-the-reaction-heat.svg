@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297pt" height="183.67pt" viewBox="0 0 297 183.67">
 <!-- figure o1-07-error-hill-is-the-reaction-heat from figs/O1/o1-07-error-hill-is-the-reaction-heat.py, function heat; fig:hil-error-heat -->
-<metadata id="m3-figure">{"name": "o1-07-error-hill-is-the-reaction-heat", "source": "figs/O1/o1-07-error-hill-is-the-reaction-heat.py", "function": "heat", "labels": ["fig:hil-error-heat"], "sha256": "d8cb52f3674db214187df2de8f0705c963ad095e2ef221cea23712d1e961a2bd", "kind": "energy-profile", "alt": "One hill with three arrows. From the start up to the pass 95, grey. From the end up to the pass 155, grey. From the start down to the end 60, red, with the words: the heat of the reaction."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-error-hill-is-the-reaction-heat", "source": "figs/O1/o1-07-error-hill-is-the-reaction-heat.py", "function": "heat", "labels": ["fig:hil-error-heat"], "sha256": "cdc1ed7db9b8789c225dee369d382fae53e4ae618b27e42b9564075f3616c00f", "kind": "energy-profile", "alt": "One hill with three arrows. From the start up to the pass 95, grey. From the end up to the pass 155, grey. From the start down to the end 60, red, with the words: the heat of the reaction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -162,8 +162,8 @@
 <use xlink:href="#glyph-0-19" x="48.768" y="113.128"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-4" x="201.248" y="142.62"/>
-<use xlink:href="#glyph-0-6" x="205.249" y="142.62"/>
-<use xlink:href="#glyph-0-22" x="210.1" y="142.62"/>
+<use xlink:href="#glyph-0-4" x="185.063" y="160.317"/>
+<use xlink:href="#glyph-0-6" x="189.064" y="160.317"/>
+<use xlink:href="#glyph-0-22" x="193.915" y="160.317"/>
 </g>
 </svg>

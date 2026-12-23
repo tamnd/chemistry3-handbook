@@ -2,7 +2,7 @@
 title: The pass looks like its neighbour
 ---
 
-Nobody has a photograph of a pass. We cannot bottle it, and it is over in a tenth of a picosecond. Yet its height decides everything that a chemist waits for. Is there a way to guess what it looks like?
+Nobody has a photograph of a pass. We cannot bottle it, and it is over in 0.16 ps. Yet its height decides everything that a chemist waits for. Is there a way to guess what it looks like?
 
 George Hammond asked this in 1955, and his answer is so simple that it sounds like cheating [@hammond1955]. Look at the nearest valley.
 

@@ -71,12 +71,12 @@ Now to the trap of this chapter. A reaction that goes far down *looks* fast. It 
 If that is true, there must be reactions of all four kinds. @fig:hil-far-and-fast has one of each.
 
 ::: figure fig:hil-far-and-fast {fig=o1-07-far-and-fast width=1}
-Far or near, fast or slow: all four exist. The drops are not drawn to one scale, because they lie between 0 and 2877 kJ/mol. Data: Chapter 5 for the ring, [@linstrom2026] for the heats of the butenes and of butane, [@masson1976] and [@natzle1985] for the rates.
+Far or near, fast or slow: all four exist. The drops are not drawn to one scale, because they lie between 0 and 2877.5 kJ/mol. Data: Chapter 5 for the ring, [@linstrom2026] for the heats of the butenes and of butane, [@masson1976] and [@natzle1985] for the rates.
 :::
 
 ::: example ex:hil-far-is-not-fast (Four reactions)
 - *Far and slow.* Butane burns with oxygen, and 2877.5 kJ/mol go out as heat. It is one of the deepest drops of this volume. Yet the gas in a lighter stands beside air for years, and nothing happens. The hill is high.
-- *Near and fast.* A ring of cyclohexane flips from one chair to the other. Nothing at all is gained: the two chairs have the same energy. With 43 kJ/mol to climb, half of the molecules have done it after about 4 µs.
+- *Near and fast.* A ring of cyclohexane flips from one chair to the other. Nothing at all is gained: the two chairs have the same energy. With 43 kJ/mol to climb, half of the molecules have done it after about 8 µs. (The way goes over two such passes with the twist between them, and half of the molecules that reach the twist fall back. One pass by itself would take 4 µs.)
 - *Far and fast.* $\ce{H3O+}$ and $\ce{OH-}$ meet in water. The Gibbs energy falls by 79.9 kJ/mol, and nearly each meeting is a reaction.
 - *Near and slow.* (*Z*)-But-2-ene can become (*E*)-but-2-ene, 3.1 kJ/mol lower. People who wanted to measure the rate heated it to about 500 °C [@masson1976]. In a cold bottle you would wait for ever.
 :::

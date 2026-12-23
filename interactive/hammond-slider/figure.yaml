@@ -25,14 +25,14 @@ readout:
     digits: 0
 say:
   early:
-    en: "An early pass: the old bond has hardly opened, and the molecule on the pass looks like the start."
-    vi: "Đèo đến sớm: liên kết cũ hầu như chưa giãn, và phân tử trên đèo giống điểm đầu."
+    en: "An early pass: the old bond has opened less than half way, and the molecule on the pass looks like the start."
+    vi: "Đèo đến sớm: liên kết cũ giãn chưa đến nửa đường, và phân tử trên đèo giống điểm đầu."
   middle:
     en: "A pass in the middle: the hydrogen atom is about half way."
     vi: "Đèo ở giữa: nguyên tử hiđro đi được khoảng nửa đường."
   late:
-    en: "A late pass: the old bond is nearly broken, and the molecule on the pass looks like the end."
-    vi: "Đèo đến muộn: liên kết cũ gần như đã đứt, và phân tử trên đèo giống điểm cuối."
+    en: "A late pass: the old bond has opened more than half way, and the molecule on the pass looks like the end."
+    vi: "Đèo đến muộn: liên kết cũ đã giãn quá nửa đường, và phân tử trên đèo giống điểm cuối."
 # By hand: 0.5 + 7/240 = 0.52917 and 120 * 0.52917^2 = 33.602; 0.5 + 73/240 = 0.80417 and 120 * 0.80417^2 = 77.602;
 # 0.5 - 73/240 = 0.19583 and 120 * 0.19583^2 = 4.602; 0.5 - 20/640 = 0.46875 and 320 * 0.46875^2 = 70.3125.
 checks:

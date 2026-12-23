@@ -1,6 +1,6 @@
 # Citation
 
-E. D. Hughes, F. Juliusburger, S. Masterman, B. Topley, J. Weiss, "Aliphatic substitution and the Walden inversion. Part I", *Journal of the Chemical Society* 1935, 1525 to 1529, doi 10.1039/jr9350001525. The book reference is `hughes1935`. The numbers come from the scan of the journal at the Internet Archive, read on 2026-12-23.
+E. D. Hughes, F. Juliusburger, S. Masterman, B. Topley, J. Weiss, "Aliphatic substitution and the Walden inversion. Part I", *Journal of the Chemical Society* 1935, 1525 to 1529, https://doi.org/10.1039/jr9350001525. The book reference is `hughes1935`. The numbers come from the scan of the journal at the Internet Archive, read on 2026-12-23.
 
 ## Files
 

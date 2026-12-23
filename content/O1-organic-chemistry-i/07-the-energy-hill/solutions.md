@@ -93,7 +93,7 @@ The line goes from 0 up to 95, down to 86, and there it splits. One branch goes 
 
 The lowest way out of the valley at 86 is the pass at 90, 4 kJ/mol higher. The mean life is $\qty{0.161}{ps} \times e^{4/2.479} = \qty{0.81}{ps}$. All passes counted from the start are 95, 90 and 93, so the first one is the highest.
 
-For the two products the *cation* is the common valley. Their passes differ by 3 kJ/mol, and $e^{3/2.479} = 3.35$. The depths of −25 and −10 are not needed. A stronger base or more water could change these shares, but it would not make the bromide open faster.
+For the two products the *cation* is the common valley. Their passes differ by 3 kJ/mol, and $e^{3/2.479} = 3.35$. The depths of −25 and −10 are not needed. A stronger base could change these shares, but it would not make the bromide open faster.
 :::
 
 ::: answer exr:hil-thousand-times

@@ -27,14 +27,16 @@ def flat(c):
         out = [(m[0] + 0.62 * math.sin(math.pi * u ** 1.35), m[1] + s * (0.2 + 2.35 * u)) for u in [k / 40 for k in range(41)]]
         back = [(2 * m[0] - x, y) for x, y in out[::-1]]
         c.path(out + back, color=POOR, width=1.0, dash="dashed", closed=True, fill=None, layer=BACK if s < 0 else MAIN)
-    places = [on(2.35, a) for a in (100, 220, 340)]
+    places = [on(2.6, a) for a in (120, 240, 0)]
     for p in places:
-        c.segment(m, p, color="#6B7280", width=3.2, layer=BACK)
+        d = math.dist(m, p)
+        a, b = (tuple(m[i] + t * (p[i] - m[i]) for i in (0, 1)) for t in (0.52 / d, 1 - 0.38 / d))   # from the edge of one ball to that of the other
+        c.segment(a, b, color="#6B7280", width=3.2)
     for k in sorted(range(3), key=lambda k: -places[k][1]):
         ph.ball(c, places[k], 0.36, r"\mathrm{H}", color="ink", fill="#F3F4F6", k=0.0)
     ph.ball(c, m, 0.5, r"\mathrm{C}", color="ink", fill="#9CA3AF", k=0.2)
-    c.path([on(1.05, a) for a in range(226, 335, 6)], color="ink", width=0.8)
-    c.text((m[0], m[1] - 0.68), "120°", pos="below", gap=1)
+    c.path([on(1.05, a) for a in range(244, 357, 6)], color="ink", width=0.8)
+    c.text((m[0] + 0.55, m[1] - 0.45), "120°", pos="below", gap=1)
     c.label((m[0] + 0.45, m[1] + 0.42), "+", pos="center", color=POOR)
     c.text((5.35, 5.2), "empty p orbital", pos="right", gap=0, color=POOR)
     c.text((7.9, 3.05), "the plane of the", pos="right", gap=0)

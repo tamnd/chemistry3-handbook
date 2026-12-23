@@ -111,11 +111,11 @@ Now B can go back. The passes lie at 85 (to B) and 90 kJ/mol (to C) above A. B l
 ::: exercise exr:hil-boiled-egg {level=3 kind=estimation}
 A friend says: "An egg in water of 100 °C is hard after ten minutes. In water of 60 °C it needs three days." Take both times as times for the same share of one reaction, and estimate the height of the hill as an $E_\mathrm{a}$.
 
-Then doubt the result. For ovalbumin, the main protein of the white, people measured between 430 and 490 kJ/mol for the step that makes it firm [@weijers2003]. How long would ten minutes at 100 °C become at 60 °C with 430 kJ/mol? What is wrong with the sentence of the friend, or with the way in which we used it?
+Then doubt the result. For ovalbumin, the main protein of the white, people measured between 430 and 490 kJ/mol for its unfolding, after which it can get firm [@weijers2003]. How long would ten minutes at 100 °C become at 60 °C with 430 kJ/mol? What is wrong with the sentence of the friend, or with the way in which we used it?
 :::
 
 ::: exercise exr:hil-light-of-two-sticks {level=3 kind=data}
-We said that the warm and the cold stick give the same light in all, *if* the same part of the reactions gives a flash. We found no measurement of this that we could cite. Plan one. You have two sticks of the same kind, two glasses of water with different temperatures, a dark box, and a phone that can measure how bright a light is. The sticks stay closed all the time.
+We said that the warm and the cold stick give the same light in all, *if* the same part of the reactions gives a flash. We found no measurement of this that we could cite. Plan one. You have two sticks of the same kind, two glasses of water with different temperatures, a dark box, and a phone that can measure how bright a light is. The warm water is from the tap and never hot. After the start nobody opens a stick or bends it again.
 
 1. What do you write down, how often, and for how long?
 2. How do you get "all the light" from your table?
