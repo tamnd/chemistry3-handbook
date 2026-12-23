@@ -1,0 +1,53 @@
+# I1, chapter 1. Choose a square and see with what the oxide with the usual highest oxidation number reacts: with an acid, with a base, or with
+# both. The kinds are those of the still picture, figs/I1/i1-01-same-column-other-character.py, oxide-colours, after refs/libretextsoxides2026,
+# wikipediaamphoterism2026, wikipediaindium2026 and wikipediathallium2026. "It reacts" says nothing about how fast.
+inputs:
+  - key: col
+    label: {en: "Column, 1 to 8 (groups 1, 2, 13 to 18)", vi: "Cột, từ 1 đến 8 (nhóm 1, 2, 13 đến 18)"}
+    min: 1
+    max: 8
+    step: 1
+    start: 3
+  - key: row
+    label: {en: "Row", vi: "Chu kì"}
+    min: 2
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: partners
+    label: {en: "Of an acid and a base, it reacts with", vi: "Trong hai chất acid và base, nó phản ứng với"}
+    digits: 0
+say:
+  base:
+    en: "It reacts with an acid only, so it is a base. Go one step up or to the right: what comes next?"
+    vi: "Nó chỉ phản ứng với acid, vậy nó là base. Hãy đi một bước lên trên hoặc sang phải: tiếp theo là gì?"
+  both:
+    en: "It reacts with an acid and also with a strong base. Such oxides stand near the stair."
+    vi: "Nó phản ứng với acid và cả với base mạnh. Các oxide như vậy đứng gần bậc thang."
+  acid:
+    en: "It reacts with a base only, so it is the oxide of an acid. Go one step down: is that still true?"
+    vi: "Nó chỉ phản ứng với base, vậy nó là oxide của một acid. Hãy đi một bước xuống dưới: điều đó còn đúng không?"
+  none:
+    en: "White: there is no such oxide, or we have no source for it."
+    vi: "Ô trắng: không có oxide như vậy, hoặc chúng tôi không có nguồn cho nó."
+# From a second program (Python): group 13 goes acid, and then both four times. Indium oxide does it only slightly.
+checks:
+  - in: {col: 3, row: 2}
+    out: {partners: 1, say: acid}
+  - in: {col: 3, row: 3}
+    out: {partners: 2, say: both}
+  - in: {col: 3, row: 4}
+    out: {partners: 2, say: both}
+  - in: {col: 3, row: 5}
+    out: {partners: 2, say: both}
+  - in: {col: 3, row: 6}
+    out: {partners: 2, say: both}
+  - in: {col: 1, row: 4}
+    out: {partners: 1, say: base}
+  - in: {col: 2, row: 2}
+    out: {partners: 2, say: both}
+  - in: {col: 6, row: 3}
+    out: {partners: 1, say: acid}
+  - in: {col: 6, row: 2}
+    out: {partners: 0, say: none}

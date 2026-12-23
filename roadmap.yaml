@@ -519,7 +519,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 1
-    budget: 460
+    budget: 808
     prerequisites: [S18]
     math3: []
     phys3: []
@@ -531,7 +531,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 1
-    budget: 460
+    budget: 853
     prerequisites: [P1]
     math3: [N1]
     phys3: []

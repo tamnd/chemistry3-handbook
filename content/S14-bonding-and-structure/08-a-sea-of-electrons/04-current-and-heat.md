@@ -50,7 +50,11 @@ A wire is always a full hose. It can never be empty, because the pool is what ho
 
 ## A wrong atom in the way {#sec:met-wrong-atom}
 
-An atom of another size stops a layer that is pushed. Does it also disturb the electrons? It does. The electrons run through a regular lattice with ease. Where the lattice has a fault, they are thrown off their way.
+An atom of another size stops a layer that is pushed. Does it also disturb the electrons? It does. The electrons run through a regular lattice with ease. Where the lattice has a fault, they are thrown off their way (@fig:met-wrong-atom-in-the-way).
+
+::: figure fig:met-wrong-atom-in-the-way {fig=s14-08-wrong-atom-in-the-way width=1}
+A hundred places in aluminium. On the right one of them has an atom of magnesium, which is larger. The ways of the electrons are drawn much too simple, and the bend of the lattice is drawn too large.
+:::
 
 So most alloys conduct less than the pure metal. When aluminium gets 1 percent of magnesium, it becomes stronger, and its conductivity falls from about 65 to about 53 on a scale where copper has 100 [@nbs1943]. Whoever builds a power line must choose between a wire that holds more and one that conducts better.
 
