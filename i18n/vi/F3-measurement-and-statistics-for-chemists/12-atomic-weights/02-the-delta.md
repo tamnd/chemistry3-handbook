@@ -86,7 +86,7 @@ Cả hai cốc đều từ Florida. Cây cam uống đúng thứ nước mưa ch
 
 Nó không lấy thêm. Nó mất loại nhẹ. Nước rời những chiếc lá ấm dưới dạng hơi, và một phân tử có nguyên tử nặng thì khó bay đi hơn một chút. Phần nước ở lại trong cây giàu ²H hơn (@fig:awt-orange-tree). Bản báo cáo của một cuộc khảo sát các đồng vị trong tự nhiên nói rằng nước trong nước cam có thể cao hơn nước mưa và nước ngầm tại chỗ tới 40 ‰ [@usgsranges2002, p. 6]. Nước cam của chúng ta cao hơn nước máy 33 ‰.
 
-Điều này có ích. Có loại nước cam được cô đặc thành xi rô, chở đi xa, rồi pha lại bằng nước máy ở nơi khác. Vị của nó vẫn thế, nhưng nước trong đó chưa bao giờ đi qua một cái cây, và delta của nó nói ra điều này. Ngay từ năm 1973 người ta đã phân biệt nước cam tự nhiên với nước cam pha lại bằng cách ấy [@usgsranges2002, p. 6].
+Điều này có ích. Có loại nước cam được cô đặc thành si-rô, chở đi xa, rồi pha lại bằng nước máy ở nơi khác. Vị của nó vẫn thế, nhưng nước trong đó chưa bao giờ đi qua một cái cây, và delta của nó nói ra điều này. Ngay từ năm 1973 người ta đã phân biệt nước cam tự nhiên với nước cam pha lại bằng cách ấy [@usgsranges2002, p. 6].
 
 ::: figure fig:awt-orange-tree {fig=f3-12-orange-tree width=1}
 Cây mất nhiều nước nhẹ hơn nước nặng. Chúng tôi chọn số chấm sao cho dễ thấy. Trong tự nhiên cứ khoảng 6400 nguyên tử hydrogen mới có một nguyên tử nặng, và thay đổi chỉ là vài phần trăm của số đó. Bên phải là một cốc nước cam vừa vắt, và một cốc đã cô đặc rồi pha lại. Hầu hết nước trong cốc thứ hai là nước máy, nên chúng tôi gán cho nó delta của nước máy. Các delta: [@possolo2015, example E33].
