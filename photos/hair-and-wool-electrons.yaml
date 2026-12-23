@@ -1,0 +1,8 @@
+what: A fibre of superfine merino wool (above) and a human hair (below) in a scanning electron microscope, enlarged 1000 times. Both have a coat of scales.
+source: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_8115_Human_hair_and_Merino_wool_fibre.jpg
+author: CSIRO
+licence: CC BY 3.0
+date: 2008-10-29
+changed: Made smaller, from 2560 to 1200 points across. The strip at the bottom with the words and the scale of the microscope is cut off, and the length of that scale is given below.
+date_read: 2026-12-23
+scale: {from: [600, 850], to: [1069, 850], length: 50 um}
