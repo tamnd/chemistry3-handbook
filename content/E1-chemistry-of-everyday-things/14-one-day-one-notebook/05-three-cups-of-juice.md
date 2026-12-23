@@ -71,7 +71,7 @@ The iodine stock is made once and lasts for all 13 cups. It takes 4.5 mL of tinc
 **One cup.** @fig:day-frames-two shows the steps, and @fig:day-last-drops the end.
 
 1. Put the sample into a clear cup. For the blank these are 20 mL of water, for the standard 20 mL of the thin liquid, and for a juice 5.0 mL of juice and 15 mL of water.
-2. Add 10 drops of starch water. Put the cup on white paper.
+2. Add 10 drops of starch water from the tip of a teaspoon. Put the cup on white paper.
 3. Fill syringe I from the iodine stock. Hold it upright over the cup and let one drop fall. Swirl. Go on, and count.
 4. When the blue takes longer to go, wait after each drop. Stop at the first colour that stays for 20 seconds. In a yellow juice it looks grey or green at first.
 5. Write the count into the table at once. Rinse the cup with water.

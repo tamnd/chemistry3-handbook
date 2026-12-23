@@ -161,7 +161,7 @@ You may *not* write that oranges are better than cartons. You had one orange. An
 Who takes iodine in a juice, and who does not. Everything on the left counts as vitamin C on your page.
 :::
 
-Iodine does not ask for a name. It takes electrons from anything that gives them easily. A review of such methods says it plainly: they work for samples with no other substance that can do this [@pisoschi2008]. A juice may have a little of such substances. So your number is an upper one: at most about so much vitamin C. How bad is it? For vegetables and fruit a group compared iodine with a machine that separates the substances first, and found no clear difference [@verdini2000]. We read only the summary of that paper.
+Iodine does not ask for a name. It takes electrons from anything that gives them easily. A paper on juices says it in its opening: such methods suit samples with no other substance that can do this [@pisoschi2008]. A juice may have a little of such substances. So your number is an upper one: at most about so much vitamin C. How bad is it? For vegetables and fruit a group compared iodine with a machine that separates the substances first, and found no clear difference [@verdini2000]. We read only the summary of that paper.
 
 There is an error to the other side as well. Air changes vitamin C, and the changed form gives iodine nothing. So you do not see it. Your drops count the vitamin C that has not yet given its electrons away.
 
