@@ -29,7 +29,7 @@ The lab takes two hours, and for most of this time you only wait. An adult is wi
 - **The oil stays cold.** Use 90 mL in all and not more. No stove, no candle, no lamp that gets warm and no warm water is near it.
 - **Oil on the floor is slippery.** Wipe it up at once with paper.
 - **Eyes:** everybody at the table wears safety glasses from the first pour until the last glass is empty, also the one who only looks. Stir slowly, do not shake the glasses and do not close them.
-- **Oil in an eye:** rinse at once with plenty of running water, and take out contact lenses. Somebody calls the poison centre while you rinse, and you do not stop until they tell you to [@poisoncontrol2026].
+- **Oil in an eye:** rinse at once with plenty of running water, and take out contact lenses [@poisoncontrol2026]. Somebody calls the poison centre while you rinse, and you do not stop until they tell you to.
 - **A broken glass:** an oily glass slips easily. Take the pieces up with a brush and a pan and not by hand. The adult does this.
 - **Stains:** an orange stain washes off badly. Wear old clothes and work on a tray with newspaper.
 - **Throw away:** take up the oil with paper and put the paper and the carrot into the waste bin, away from anything hot. No oil goes into the sink. The water of glass 1 may go there.

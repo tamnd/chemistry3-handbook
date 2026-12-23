@@ -115,7 +115,7 @@ Hãy nhìn hai cột cuối. Với bước nhỏ, số phần trăm bằng kho�
 
 Con số 230 từ đâu ra? Lúc này ta mới chỉ thấy nó trong bảng. Mục tiếp theo, @sec:the-number-e, sẽ tìm ra lí do.
 
-::: example ex:lgs-meter (Một số đọc đáng giá bao nhiêu)
+::: example ex:lgs-meter (Một số chỉ của máy đáng tin đến đâu)
 Máy hiện 4,26 và đúng đến 0,02. Giá trị tốt nhất là
 $$ [\ce{H+}] = 10^{-\qty{4.26}{}}\ \mathrm{mol/L} = \qty{5.5e-5}{mol/L}. $$
 Ở 4,28 nó sẽ là $\qty{5.2e-5}{mol/L}$, và ở 4,24 sẽ là $\qty{5.8e-5}{mol/L}$. Vậy ta biết nồng độ chính xác đến khoảng 5 %, đúng như bảng cho thấy.
@@ -130,7 +130,7 @@ Cùng một độ không đảm bảo, 0,10 đơn vị pH, ở hai chỗ. Dọc 
 :::
 
 ::: pitfall pit:lgs-percent (Đừng lấy phần trăm của một pH)
-0,02 trên 4,26 là 0,5 %, nghe như một phép đo rất tốt. Nhưng con số ấy không có nghĩa gì. Với một giá trị quy chiếu khác, cùng số đọc ấy sẽ là 1,26, và cùng sai số ấy sẽ là 1,6 %. pH là một vị trí trên cây thước, và số 0 của cây thước ấy do con người chọn. Hãy ghi độ không đảm bảo của pH bằng một bước, 0,02. Còn độ không đảm bảo của *nồng độ* thì hãy ghi bằng phần trăm.
+0,02 trên 4,26 là 0,5 %, nghe như một phép đo rất tốt. Nhưng con số ấy không có nghĩa gì. Với một giá trị quy chiếu khác, cùng số chỉ ấy sẽ là 1,26, và cùng sai số ấy sẽ là 1,6 %. pH là một vị trí trên cây thước, và số 0 của cây thước ấy do con người chọn. Hãy ghi độ không đảm bảo của pH bằng một bước, 0,02. Còn độ không đảm bảo của *nồng độ* thì hãy ghi bằng phần trăm.
 :::
 
 ## Ánh sáng qua kính màu {#sec:lgs-light}

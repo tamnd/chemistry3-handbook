@@ -94,7 +94,7 @@ One coupling in three views: what you would see in the fire, how an oxygen atom 
 
 @fig:cou-add-two-lines has the same sum for each temperature. The line of the ore falls, the line of the carbon falls too, and what counts is their sum. For tin, with carbon on the way to $\ce{CO}$, it crosses zero at 916 K. Below this temperature the sum goes uphill, and above it the metal can come out. Carbon can also burn to $\ce{CO2}$, and then the crossing is a little lower (@sec:cou-who-first).
 
-::: figure fig:cou-add-two-lines {fig=p3-14-add-two-lines width=1}
+::: figure fig:cou-add-two-lines {fig=p3-14-add-two-lines width=1 interactive=add-two-lines}
 $\Delta G^\circ$ against the temperature, for 1 mol of $\ce{O2}$. Splitting the ore, burning carbon to $\ce{CO}$, and the sum of both, for tin. On this way, to $\ce{CO}$ at 1 bar, the sum is zero at 916 K.
 :::
 

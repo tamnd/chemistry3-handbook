@@ -6,4 +6,6 @@ publisher: John Van Voorst, London
 year: 1867
 url: https://archive.org/details/mechanicaltheor04claugoog
 open: true
-note: English translations of his memoirs, edited by T. Archer Hirst. The name entropy is on page 357 and the two laws of the universe are on page 365. His sentence on heat that never goes from cold to warm without another change is on page 117. Only the pages 117, 127, 133, 357, 358 and 365 were read for this book.
+note: English translations of his memoirs, edited by T. Archer Hirst. The name entropy is on page 357 and the two laws of the universe are on page 365. His sentence on heat that never goes from cold to warm without another change is on page 117. For P2 the pages 117, 127, 133, 357, 358 and 365 were read, and for P3 the pages 48, 50, 52 and 79.
+uses:
+  P3/09: Page 48 has the vapour equation of Clapeyron with a function of the temperature that he left open, page 50 the answer of 1850 that it is the absolute temperature, page 52 the straight line for the logarithm of the pressure and its two assumptions, and page 79 the freezing of water under pressure.

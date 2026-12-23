@@ -8,3 +8,5 @@ pages: "2065"
 doi: 10.1039/jr9480002065
 open: false
 note: "Two tertiary bromides from no base to much base, and the two alkenes. We read the tables in the scan. The numbers are in data/O1/elimination-1948."
+uses:
+  - "O1/09: The clock and the shares of two tertiary bromides, for the text and the data lab."

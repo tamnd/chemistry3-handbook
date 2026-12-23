@@ -1,0 +1,36 @@
+# S14, chapter 5. Twelve polar molecules between two plates. The reader sets how strong the turning is against the shaking. The
+# still picture is figs/S14/s14-05-turn-in-a-field.py. The order is Langevin's mean cosine, coth x - 1/x.
+inputs:
+  - key: x
+    label: {en: "Turning against shaking (0: plates without charge)", vi: "Lực xoay so với rung lắc (0: hai bản không tích điện)"}
+    min: 0
+    max: 20
+    step: 0.5
+    start: 0
+readout:
+  - key: half
+    label: {en: "Molecules with the plus end on the side of the minus plate", vi: "Số phân tử có đầu dương quay về phía bản âm"}
+    unit: "%"
+    digits: 0
+  - key: order
+    label: {en: "Order (0 none, 100 all in line)", vi: "Độ trật tự (0 không có, 100 thẳng hàng)"}
+    unit: "%"
+    digits: 0
+say:
+  none:
+    en: "The plates have no charge. The molecules point in all directions."
+    vi: "Hai bản không tích điện. Các phân tử hướng về mọi phía."
+  weak:
+    en: "The shaking still wins. In a real gas the slider would stand near 0.002, even in a strong field."
+    vi: "Rung lắc vẫn thắng. Trong khí thật, thanh trượt chỉ ở khoảng 0,002, dù điện trường mạnh."
+  strong:
+    en: "Most plus ends look to the minus plate. The molecules turn, but none of them moves over to a plate. No real gas gets this neat."
+    vi: "Phần lớn đầu dương quay về bản âm. Các phân tử xoay, nhưng không phân tử nào trôi sang một bản. Không khí thật nào ngay ngắn như vậy."
+# By hand: the share on the minus side is 1/(1 + e^-x). At 0 it is a half. The order is coth x - 1/x: at 1 it is 1.3130 - 1, at 10 it is 0.9.
+checks:
+  - in: {x: 0}
+    out: {half: 50, order: 0, say: none}
+  - in: {x: 1}
+    out: {half: 73.10585786300049, order: 31.303528549933130, say: weak}
+  - in: {x: 10}
+    out: {half: 99.99546021312976, order: 90.00000041223073, say: strong}

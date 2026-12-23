@@ -1,0 +1,10 @@
+# One curved arrow: a lone pair of ethanol fills the empty place at carbon. An ether forms, still with the proton of ethanol on it.
+id: ethanol-and-tertiary-cation
+name: ethanol and the tert-butyl cation, at the carbon atom
+states:
+  - smiles: "[CH3:9][CH2:8][O:7][H:6].[CH3:1][C+:2]([CH3:3])[CH3:4]"
+    xy: {9: [-3.5, 0.866], 8: [-2.5, 0.866], 7: [-2, 0], 6: [-2.5, -0.866], 1: [-0.5, 0.866], 2: [0, 0], 3: [1, 0], 4: [-0.5, -0.866]}
+    arrows:
+      - {from: 7, to: 2-7}
+  - smiles: "[CH3:9][CH2:8][O+:7]([H:6])[C:2]([CH3:1])([CH3:3])[CH3:4]"
+    xy: {9: [-2.6, 0.866], 8: [-1.6, 0.866], 7: [-1.1, 0], 6: [-1.6, -0.866], 1: [0, 1], 2: [0, 0], 3: [1, 0], 4: [0, -1]}
