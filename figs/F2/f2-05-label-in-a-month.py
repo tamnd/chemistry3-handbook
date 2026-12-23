@@ -5,7 +5,7 @@ from _f2_05 import PALE, STEEL, WATER, tint
 from chb.figlib import FULL, figure
 
 BOTTLES = [("A", ["salt solution", "", "14 Feb 2026", "A. Lim"]), ("B", [r"$\mathrm{NaCl}$", "0.150 mol/L", "", ""]),
-           ("C", [r"$\mathrm{NaCl}$", "0.150 mol/L, 20 °C", "14 Feb 2026", "A. Lim, no hazard"]), ("D", ["new!!", "0.15", "Friday", ""])]
+           ("C", [r"$\mathrm{NaCl}$", "0.150 mol/L, 20 °C", "14 Feb 2026, A. Lim", "no hazard"]), ("D", ["new!!", "0.15", "Friday", ""])]
 
 
 @figure("f2-05-label-in-a-month", size=(FULL, 2.6), kind="drawing",

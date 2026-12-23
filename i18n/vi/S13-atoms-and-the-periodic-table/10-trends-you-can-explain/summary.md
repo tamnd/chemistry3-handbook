@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn đã thua cuộc cá, hoặc đã thắng nhờ may mắn. Bây giờ lần nào bạn cũng thắng được, với ba câu hỏi về một electron.
+Bạn đã thua cuộc đánh cược, hoặc đã thắng nhờ may mắn. Bây giờ lần nào bạn cũng thắng được, với ba câu hỏi về một electron.
 
 - *Ba câu hỏi.* Điện tích cộng của hạt nhân lớn đến đâu? Electron ngoài cùng ở xa đến đâu? Có bao nhiêu electron đứng ở giữa? (@sec:tre-the-outer-electron)
 - *Dọc theo một hàng* chỉ có điện tích cộng tăng. Lớp và các electron ở giữa vẫn như cũ. Vậy các nguyên tử co lại (@sec:tre-ten-electrons-between).

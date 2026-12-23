@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a1-02-check-washes-for-99 from figs/A1/a1-02-check-washes-for-99.py, function check; fig:sep-check-99 -->
-<metadata id="m3-figure">{"name": "a1-02-check-washes-for-99", "source": "figs/A1/a1-02-check-washes-for-99.py", "function": "check", "labels": ["fig:sep-check-99"], "sha256": "a11451215b76f384eb2ab62d5963f118e0eef78be6cb3bc90b62339db7539cc7", "kind": "graph", "alt": "The share that is left, on a scale by tens, against the number of washes from 0 to 5. Filter A goes 100, 8, 0.64 percent. Filter B goes 100, 30, 9, 2.7, 0.81, 0.24 percent. A dashed line marks 1 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-check-washes-for-99", "source": "figs/A1/a1-02-check-washes-for-99.py", "function": "check", "labels": ["fig:sep-check-99"], "sha256": "0fa21722f5202589434b86e4ad28ce67ef1d1c8627e511c5f22df8c3acd68293", "kind": "graph", "alt": "The share that is left, on a scale by tens, against the number of washes from 0 to 5. Filter A goes 100, 8, 0.64 percent. Filter B goes 100, 30, 9, 2.7, 0.81, 0.24 percent. A dashed line marks 1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

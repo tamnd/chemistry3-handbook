@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 4
   - key: way
-    label: {en: "Way (1 out, 2 back)", vi: "Đường (1 giãn ra, 2 nén lại)"}
+    label: {en: "Way (1 out, 2 back)", vi: "Đường (1 lượt đi, 2 lượt về)"}
     min: 1
     max: 2
     step: 1
@@ -29,16 +29,16 @@ readout:
 say:
   one:
     en: "One step out against 1 bar. The gas gives 1.66 kJ, and it could give 2.74."
-    vi: "Một bậc, giãn ra chống lại 1 bar. Khí cho 1,66 kJ, trong khi nó có thể cho 2,74."
+    vi: "Lượt đi trong một bậc, chống lại 1 bar. Khí cho 1,66 kJ, trong khi nó có thể cho 2,74."
   back:
     en: "One step back with 3 bar all the way. This costs 4.99 kJ, three times what the gas gave in one step."
-    vi: "Nén lại trong một bậc với 3 bar suốt đường. Việc này tốn 4,99 kJ, gấp ba lần phần khí đã cho trong một bậc."
+    vi: "Lượt về trong một bậc với 3 bar suốt đường. Việc này tốn 4,99 kJ, gấp ba lần phần khí đã cho trong một bậc."
   some:
     en: "Each step more closes a part of the gap between the stairs and the curve."
     vi: "Mỗi bậc thêm vào lấp bớt một phần khoảng trống giữa các bậc và đường cong."
   many:
     en: "The stairs lie nearly on the curve. Out and back now have nearly the same area."
-    vi: "Các bậc gần như nằm trên đường cong. Đường ra và đường về giờ có diện tích gần bằng nhau."
+    vi: "Các bậc gần như nằm trên đường cong. Bây giờ lượt đi và lượt về có diện tích gần bằng nhau."
 # By hand: RT = 2.494 kJ; one step out 2.494 x (1 - 1/3) = 1.66 kJ, one step back 2.494 x (3 - 1) = 4.99 kJ, the curve 2.494 x ln 3 = 2.74 kJ.
 checks:
   - in: {steps: 1, way: 1}

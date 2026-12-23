@@ -39,7 +39,7 @@ Is it always so? @fig:one-coffee-and-room has eight cups. A cup of iced coffee s
 50 g of ice of 0 °C fall into 200 g of water of 40 °C, as in the kitchen lab of Chapter 3. Melting takes in 333.6 J for each gram, in all 16.68 kJ, and both parts end at 289.188 K, or 16.0 °C. No room takes part, if the cup is good.
 
 The ice melts at 273.15 K, and its water then warms by 16.0 K:
-$$ \frac{\qty{16680}{J}}{\qty{273.15}{K}} + \qty{209}{J/K}\times\ln\frac{\qty{289.188}{K}}{\qty{273.15}{K}} = 61.07 + 11.92 = \qty{+72.99}{J/K}. $$
+$$ \frac{\qty{16680}{J}}{\qty{273.15}{K}} + \qty{209}{J/K}\times\ln\frac{\qty{289.188}{K}}{\qty{273.15}{K}} = \qty{61.07}{} + \qty{11.92}{} = \qty{+72.99}{J/K}. $$
 The warm water cools:
 $$ \qty{836}{J/K}\times\ln\frac{\qty{289.188}{K}}{\qty{313.15}{K}} = \qty{-66.55}{J/K}. $$
 Together that is +6.44 J/K. @fig:one-ice-in-water shows the three pieces on one scale.
@@ -55,7 +55,7 @@ In volume P2 the entropy of melting at 0 °C also had to serve at −10 °C, and
 ::: example ex:one-freeze-at-minus-ten (Freezing below the freezing point)
 One mole of water of −10 °C, still liquid, freezes in a freezer of −10 °C. The change is fast and cannot be turned round at this temperature. So choose another way between the same ends, a slow one with three legs: warm the water to 0 °C, freeze it there, cool the ice again. The heat capacities of the mole are 75.3 J/K as water and 37.1 J/K as ice, and the heat of melting is 6010 J.
 
-$$ \begin{aligned} \Delta S_\mathrm{sys} &= 75.3\ln\frac{273.15}{263.15} - \frac{6010}{273.15} + 37.1\ln\frac{263.15}{273.15} \\ &= 2.808 - 22.003 - 1.384 = \qty{-20.58}{J/K}. \end{aligned} $$
+$$ \begin{aligned} \Delta S_\mathrm{sys} &= \qty{75.3}{}\ln\frac{\qty{273.15}{}}{\qty{263.15}{}} - \frac{6010}{\qty{273.15}{}} + \qty{37.1}{}\ln\frac{\qty{263.15}{}}{\qty{273.15}{}} \\ &= \qty{2.808}{} - \qty{22.003}{} - \qty{1.384}{} = \qty{-20.58}{J/K}. \end{aligned} $$
 
 The heat takes the same three legs: $753 - 6010 - 371 = \qty{-5628}{J}$. The freezer gets it at 263.15 K:
 $$ \Delta S_\mathrm{surr} = \frac{\qty{5628}{J}}{\qty{263.15}{K}} = \qty{+21.39}{J/K}. $$
@@ -85,7 +85,7 @@ One mole of a thin gas at 25 °C gets twice the volume.
 $$ \Delta S = \frac{\qty{1718}{J}}{\qty{298.15}{K}} = \qty{5.76}{J/K}. $$
 
 **By counting.** Each molecule has two halves where it had one, so the number of ways grows by the factor $2^N$ for $N$ molecules, and for one mole
-$$ \Delta S = k_\mathrm{B}\ln 2^{N} = nR\ln 2 = \qty{8.314}{J/K}\times0.6931 = \qty{5.76}{J/K}. $$
+$$ \Delta S = k_\mathrm{B}\ln 2^{N} = nR\ln 2 = \qty{8.314}{J/K}\times\qty{0.6931}{} = \qty{5.76}{J/K}. $$
 :::
 
 ::: figure fig:one-two-halves-of-a-box {fig=p3-04-two-halves-of-a-box width=1}

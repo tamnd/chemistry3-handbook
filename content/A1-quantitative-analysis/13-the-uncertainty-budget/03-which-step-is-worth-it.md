@@ -54,8 +54,8 @@ Here is the answer to the question from the beginning of the chapter. If you hal
 
 @fig:ubg-price puts prices beside the gains. We invented the prices, and a real laboratory has its own. For the end point it is a light with a sensor, which looks through the cloudy liquid and does not get tired. The drawing has a corner where you want to be: low, and at the left.
 
-::: figure fig:ubg-price {fig=a1-13-price-and-gain width=1}
-Four offers: what they cost, and the total that is left. The dashed line is the total of today. The prices are invented.
+::: figure fig:ubg-price {fig=a1-13-price-and-gain interactive=choose-what-to-buy width=1}
+Four offers: what they cost, and the total that is left. The dashed line is the total of today. The prices are invented. In the web edition you make one source better, step by step, and watch the total run into its floor.
 :::
 
 So the salesman goes home, and the laboratory buys the sensor. Has it finished? No. The end point has 0.30 percent now, and the largest source is the scatter of the tablets with 0.40. The same page tells you the next step, and it costs no money at all, only more tablets.
@@ -100,8 +100,8 @@ When does a source cancel? Three things must be true. It is in both results, wit
 
 Let us do the analysis a thousand times, without any tablet. A computer throws four dice for each analysis: one error for the iodine, one for the end point, one for the glass and one for the repeats. Each of them follows a bell with its own width. Then the four errors are added, with their signs (@fig:ubg-dice).
 
-::: figure fig:ubg-dice {fig=a1-13-dice-for-a-budget width=1}
-A thousand analyses made with dice. The heap has a standard deviation of 0.77 percent. The dark curve is a bell with 0.79, from the sum of the squares. The numbers were made by a computer with a fixed start.
+::: figure fig:ubg-dice {fig=a1-13-dice-for-a-budget interactive=throw-the-dice width=1}
+A thousand analyses made with dice. The heap has a standard deviation of 0.77 percent. The dark curve is a bell with 0.79, from the sum of the squares. The numbers were made by a computer with a fixed start. In the web edition you throw ten, a hundred or a thousand analyses with four sources of your own.
 :::
 
 The heap is 0.77 percent wide, and the squares had said 0.79. In 961 of the 1,000 analyses the result is within two of these. Only 67 of them are wrong by more than 1.4 percent, in one direction or the other.
