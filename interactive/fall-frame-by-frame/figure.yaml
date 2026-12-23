@@ -1,0 +1,50 @@
+# Q1, chapter 1. The electron of the old picture falls into the nucleus. The reader moves the clock, from 0 to 99 percent of the
+# 15.6 ps. The cube of the distance falls evenly. The still picture is figs/Q1/q1-01-fall-frame-by-frame.py.
+inputs:
+  - key: part
+    label: {en: "Clock, percent of the fall", vi: "Đồng hồ, phần trăm của cú rơi"}
+    min: 0
+    max: 99
+    step: 1
+    start: 50
+readout:
+  - key: time
+    label: {en: "Time", vi: "Thời gian"}
+    unit: "ps"
+    digits: 2
+  - key: r
+    label: {en: "Distance", vi: "Khoảng cách"}
+    unit: "pm"
+    digits: 1
+  - key: turn
+    label: {en: "One turn takes", vi: "Một vòng mất"}
+    unit: "as"
+    digits: 0
+  - key: wave
+    label: {en: "Wavelength of the light", vi: "Bước sóng của ánh sáng"}
+    unit: "nm"
+    digits: 1
+say:
+  start:
+    en: "The fall begins at the size of a real hydrogen atom. The light is far in the ultraviolet."
+    vi: "Cú rơi bắt đầu ở kích thước của nguyên tử hydrogen thật. Ánh sáng nằm sâu trong vùng tử ngoại."
+  slow:
+    en: "Half of the time is over, or less, and the electron has lost only a fifth of its distance."
+    vi: "Mới qua nửa thời gian trở lại, và electron chỉ mất một phần năm khoảng cách."
+  fast:
+    en: "The nearer the electron is, the faster it falls and the shorter are the waves of its light."
+    vi: "Electron càng gần thì rơi càng nhanh, và bước sóng ánh sáng của nó càng ngắn."
+  end:
+    en: "The last part goes in a rush. The light has the short waves of X-rays now."
+    vi: "Phần cuối diễn ra rất nhanh. Ánh sáng bây giờ có bước sóng ngắn của tia X."
+# By hand. After half of the time the cube is a half, so r = 52.9 * 0.7937 = 42.0 pm. The time of a turn goes with the root of
+# the cube of r: 152 as * 0.7071 = 107 as, and light runs 32.2 nm in this time. After 99 percent r = 52.9 * 0.2154 = 11.4 pm.
+checks:
+  - in: {part: 0}
+    out: {time: 0, r: 52.9, turn: 152, wave: 45.6, say: start}
+  - in: {part: 50}
+    out: {time: 7.78, r: 42.0, turn: 107, wave: 32.2, say: slow}
+  - in: {part: 88}
+    out: {time: 13.69, r: 26.1, turn: 53, wave: 15.8, say: fast}
+  - in: {part: 99}
+    out: {time: 15.40, r: 11.4, turn: 15, wave: 4.6, say: end}

@@ -9,4 +9,5 @@ open: true
 note: Read as single values on the pages of the elements, the masses and shares of the isotopes of H, Li, B, C, Ne, Mg, Cl, Co, Ni, Cu, Ga, Br, Au and Pb, the standard atomic weights, the lines about the discovery of hafnium and rhenium, the lines about the samples of lithium, and the lines about chlorine-36. The year is the year of reading.
 uses:
   A1/09: "The molar masses of silver and chlorine in the tables since 1961."
+  F5/01: "The masses of the elements in the first program, by way of elements.yaml."
   S15/05: "The atomic masses of the wall table, with which every slip is computed."
