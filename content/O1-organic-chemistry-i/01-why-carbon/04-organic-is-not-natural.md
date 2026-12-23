@@ -16,11 +16,11 @@ Only the third meaning looks at the molecule. The other two look at its history.
 
 ## A letter and a white salt {#sec:car-letter}
 
+Friedrich Wöhler wanted to make a salt, ammonium cyanate. He brought a cyanate and ammonia together, and he got clear colourless crystals. But they did not behave like a cyanate at all. He tested them for ammonia and found none. He tested them for cyanic acid and found none. With nitric acid they gave glistening scales, and he had seen these before, with a substance from urine.
+
 ::: figure fig:car-letter {fig=o1-01-woehler-letter width=1}
 Berlin, 1828. Friedrich Wöhler, 27 years old, tells a friend and teacher in Stockholm what he has found.
 :::
-
-Friedrich Wöhler wanted to make a salt, ammonium cyanate. He brought a cyanate and ammonia together, and he got clear colourless crystals. But they did not behave like a cyanate at all. He tested them for ammonia and found none. He tested them for cyanic acid and found none. With nitric acid they gave glistening scales, and he had seen these before, with a substance from urine.
 
 So he took pure urea from urine and did all the tests again, side by side. In his paper he writes that the two "are absolutely identical compounds" [@wohler1828]. To his teacher Jöns Jacob Berzelius he wrote: "I must tell you that I can make urea without the use of kidneys, either man or dog" [@wikipediaurea2026].
 

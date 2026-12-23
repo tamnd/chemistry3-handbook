@@ -14,6 +14,8 @@ Write down a guess first: ______ molecules.
 
 Two people work together, and one of them is an adult. Take about an hour. You need 16 toothpicks and 100 g of modelling clay in two colours. You also need a large sheet of paper as a mat, a cup, a pencil and safety glasses for each person at the table.
 
+**What a model stands for.** A ball of the first colour is a carbon, and a ball of the second colour is a bromine. A toothpick is a bond. The hydrogens are left out. A carbon takes four toothpicks at most, and a bromine takes one. The real substances are liquids that harm the body and the environment. None of them is a part of this lab.
+
 ::: safety {}
 
 - **Wear:** safety glasses, everybody at the table, from the first toothpick until the last one is back in the cup. Heads come close to the models, and a point can stand free.
@@ -27,8 +29,6 @@ Two people work together, and one of them is an adult. Take about an hour. You n
 - **If something goes wrong:** wash a small prick with water and cover it. Get medical help if a piece of wood stays in the skin or if something has hit an eye, and do not rub the eye. If somebody cannot breathe, call the emergency number at once. Write the emergency number of your country here before you start: ______
 
 :::
-
-**What a model stands for.** A ball of the first colour is a carbon, and a ball of the second colour is a bromine. A toothpick is a bond. The hydrogens are left out. A carbon takes four toothpicks at most, and a bromine takes one. The real substances are liquids that harm the body and the environment. None of them is a part of this lab.
 
 **The first model.**
 
