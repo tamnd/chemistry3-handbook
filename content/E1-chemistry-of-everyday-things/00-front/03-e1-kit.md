@@ -17,18 +17,19 @@ Three shelves are enough:
 | Shelf | What it holds | About, in US dollars |
 | :------------------ | :------------------------------------------------------ | ------: |
 | the pharmacy | safety glasses for two, gloves, iodine tincture 2 %, vitamin C | 15 |
-| the measuring shelf | a pocket scale, a thermometer, syringes with no needle: one of 1 mL, three of 5 mL, one of 10 mL | 35 |
+| the measuring shelf | a pocket scale, a thermometer without mercury, syringes with no needle: one of 1 mL, three of 5 mL, one of 10 mL | 35 |
 | the small extras | washing soda, calcium lactate, one piece of diffraction film | 25 |
 
 These are our estimates, and prices differ from place to place. All together it is about 75 dollars. Nobody needs all of it: with safety glasses, one syringe, a bit of wool yarn and the things of a kitchen you can do the labs of Chapters 2, 3, 5, 6, 9, 10 and 12. A class can share the scale, the thermometer and the film. The kitchen gives the rest, and most of it is there already.
 
-You also need cups, jars, spoons and a tray that do not go back to the kitchen. A box with the word "lab" on it is a good home for them.
+You also need cups, jars, spoons and a tray that do not go back to the kitchen. The lab page says which of them go into the bin after the lab. A box with the word "lab" on it is a good home for the others.
 
 ## Before you buy {#sec:e1-before-you-buy}
 
-- **Washing soda** is sodium carbonate, and nothing else stands in its list. Baking soda is another substance, and so is caustic soda. A packet that says sodium hydroxide stays closed, because this substance burns skin and eyes badly.
-- **Calcium lactate** is sold for food, and its packet says calcium lactate or E327. Calcium chloride is another substance, which gets hot in water.
-- **Iodine tincture** has 2 % and no more. It stays closed until the lab of Chapter 14.
+- **Washing soda** is sodium carbonate, and nothing else stands in its list. Baking soda is another substance, and so is caustic soda. A packet that says sodium hydroxide stays in the shop, because this substance burns skin and eyes badly.
+- **Calcium lactate** is sold for food, and its packet says calcium lactate or E327. Calcium chloride is another substance, which gets hot in water. Calcium hydroxide, sold as pickling lime, is not for the labs either.
+- **Iodine tincture** has 2 % and no more. It is about half alcohol and it burns, so it stands away from every flame. It stays closed until the lab of Chapter 14.
+- **The thermometer** has a display or a coloured liquid, and never mercury, because its vapour is a poison.
 - **Vitamin C** is a plain tablet of 1000 mg, not a fizzy one.
 - **Vinegar** is vinegar for food, with 5 percent of acid or less. Vinegar sold for cleaning is not for the labs.
 - **Gloves:** buy a kind without latex, for example nitrile, if anybody at the table may have an allergy to latex.
@@ -54,7 +55,7 @@ In Chapter 7 a yes means that the bag of flour stays closed for everybody, and i
 
 Each lab page says what to do with its things. In short:
 
-- **Into the sink, with plenty of water:** the thin liquids. In Chapter 14 the iodine loses its colour first, with vitamin C.
+- **Into the sink, with plenty of water:** the thin liquids, if nobody has used a cleaner there today. In Chapter 14 the iodine loses its colour first, with vitamin C.
 - **Into the bin:** the shells of Chapter 3, the tea bags, the dough in paper that is not sealed, the curd and the glue of Chapter 10, gloves and paper. No dough and no curd goes into the sink, because it blocks the pipe.
 - **Into the lab box, out of the reach of small children:** the scale, the thermometer, the syringes, the film, the packets and the closed bottle of iodine tincture.
 - **Back into use:** the coins and the clips, washed and counted. The pans of Chapter 6 go back to the kitchen after a wash, because only water has touched them.

@@ -2,7 +2,7 @@
 title: How to use this book
 ---
 
-Read it with a pack in your hand. When a chapter speaks of toothpaste, go and get the tube. You will read the back of it with other eyes on the next morning, and that is half of what this book is for.
+Read it with a pack in your hand. When a chapter speaks of toothpaste, go and get the tube. A cleaner or a medicine stays closed, and for a child an adult brings it. You will read the back of it with other eyes on the next morning, and that is half of what this book is for.
 
 ## Three ways through the house
 
@@ -13,10 +13,10 @@ Three ways through the fourteen chapters. The order of the chapters is never a c
 :::
 
 - **From morning to evening** goes through all fourteen chapters in their order. One chapter is about a week, if you read a little each day.
-- **I have a small child in the house** begins at the cupboard under the sink. Then come the label, the medicine cabinet, the laundry and the toothpaste. In these five places a small child can come to harm, and each chapter says what a house can do about it.
+- **I have a small child in the house** begins at the cupboard under the sink. Then come the label, the medicine cabinet, the laundry and the toothpaste. In these five places a small child can come to harm, and each chapter says what a house can do about it. Read @sec:led-button too, on the small round battery.
 - **I want to measure something** takes the chapters whose labs give you a number or a picture to compare, and ends with your own page.
 
-You can also open the book at the thing that you spilled a minute ago. When a word is new to you, @sec:e1-words has it in one line.
+You can also open the book at the thing that you wiped up an hour ago. If something is going wrong at this moment, the first steps are in @sec:e1-if-something. When a word is new to you, @sec:e1-words has it in one line.
 
 ## How a chapter goes
 
