@@ -10,6 +10,17 @@
   dim: N L^-3
   unit: mol/m^3
   home: P2
+- symbol: \nu
+  name: list of the stoichiometric numbers of an equation
+  dim: 1
+  unit: 1
+  home: P2/01-what-does-an-equation-promise
+- symbol: d
+  name: number in front of the fourth substance of an equation
+  dim: 1
+  unit: 1
+  home: P2/01-what-does-an-equation-promise
+  chapters: [P2/05-how-far]
 - symbol: f
   name: dilution factor
   dim: 1
@@ -55,6 +66,26 @@
   dim: 1
   unit: 1
   home: P2
+- symbol: d
+  name: diameter of a spark
+  dim: L
+  unit: m
+  home: P2/03-where-does-the-heat-come-from
+- symbol: \theta
+  name: temperature above that of the room
+  dim: Θ
+  unit: K
+  home: P2/03-where-does-the-heat-come-from
+- symbol: K
+  name: heat that a vessel loses in a second for each kelvin above the room
+  dim: M L^2 T^-3 Θ^-1
+  unit: W/K
+  home: P2/03-where-does-the-heat-come-from
+- symbol: \lambda
+  name: rate constant of the loss of heat
+  dim: T^-1
+  unit: s^-1
+  home: P2/03-where-does-the-heat-come-from
 - symbol: q
   name: heat
   dim: M L^2 T^-2
@@ -115,7 +146,7 @@
   dim: N L^-3 T^-1
   unit: mol/(m^3 s)
   home: P2/06-how-fast
-  chapters: [P2/08-give-a-proton-take-a-proton]
+  chapters: [P2/07-the-way-over-the-hill, P2/08-give-a-proton-take-a-proton]
 - symbol: n
   name: order in one substance
   dim: 1
@@ -126,6 +157,7 @@
   dim: T^-1
   unit: s^-1
   home: P2/06-how-fast
+  chapters: [P2/03-where-does-the-heat-come-from]
 - symbol: k_2
   name: rate constant of a second-order reaction
   dim: L^3 N^-1 T^-1
@@ -172,6 +204,22 @@
   dim: L^3 N^-1 T^-1
   unit: m^3/(mol s)
   home: P2/06-how-fast
+- symbol: \lambda
+  name: rate constant of the fast step times the concentration at the start
+  dim: T^-1
+  unit: s^-1
+  home: P2/06-how-fast
+- symbol: \theta
+  name: temperature on the Celsius scale
+  dim: Θ
+  unit: °C
+  home: P2/06-how-fast
+  chapters: [P2/08-give-a-proton-take-a-proton]
+- symbol: d
+  name: distance of a point from the fitted line
+  dim: 1
+  unit: 1
+  home: P2/06-how-fast
 - symbol: m_0
   name: amount concentration of all iodine atoms
   dim: N L^-3
@@ -214,6 +262,11 @@
   home: P2/08-give-a-proton-take-a-proton
 - symbol: \varepsilon
   name: small number that bounds the error of the short formula for a weak acid
+  dim: 1
+  unit: 1
+  home: P2/08-give-a-proton-take-a-proton
+- symbol: d
+  name: largest less smallest of three colour numbers
   dim: 1
   unit: 1
   home: P2/08-give-a-proton-take-a-proton
@@ -277,6 +330,16 @@
   dim: 1
   unit: 1
   home: P2/09-the-mixture-that-refuses-to-change
+- symbol: I
+  name: ionic strength, divided by 1 mol/kg
+  dim: 1
+  unit: 1
+  home: P2/09-the-mixture-that-refuses-to-change
+- symbol: r
+  name: ratio of the two partners of a buffer
+  dim: 1
+  unit: 1
+  home: P2/09-the-mixture-that-refuses-to-change
 - symbol: \beta
   name: buffer capacity divided by 1 mol/L
   dim: 1
@@ -302,6 +365,26 @@
   dim: 1
   unit: 1
   home: P2/10-when-does-a-stone-dissolve
+- symbol: \lambda
+  name: length over which the concentration in a gap falls by the factor e
+  dim: L
+  unit: m
+  home: P2/12-rust-silver-and-aluminium
+- symbol: D
+  name: diffusion coefficient
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: P2/12-rust-silver-and-aluminium
+- symbol: h
+  name: height of a gap or a drop of water
+  dim: L
+  unit: m
+  home: P2/12-rust-silver-and-aluminium
+- symbol: \theta
+  name: angle of a drop at its rim
+  dim: 1
+  unit: rad
+  home: P2/12-rust-silver-and-aluminium
 - symbol: A_\mathrm{T}
   name: alkalinity of a kilogram of sea water, divided by 1 mol/kg
   dim: 1
@@ -339,6 +422,11 @@
   home: P2/13-one-glass-of-sea-water
 - symbol: K_\mathrm{W}
   name: ion product of water in sea water
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: d
+  name: alkalinity of the carbon less the total carbon, divided by 1 mol/kg
   dim: 1
   unit: 1
   home: P2/13-one-glass-of-sea-water

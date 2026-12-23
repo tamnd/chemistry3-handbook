@@ -72,7 +72,7 @@ The new column, with the year in which each gas was found. For helium it is the 
 A **noble gas** is an element of group 18: helium, neon, argon, krypton, xenon or radon. At room temperature it is a gas of single atoms. Helium has two outer electrons and the others have eight.
 :::
 
-So the table had room for a family that its maker had never heard of. No other card had to move. The new column fitted between the halogens and the soft metals, and that made people trust the table more.
+So the table had room for a family that its maker had never heard of. No other card had to move. The new column fitted between the column of chlorine and the soft metals, and that made people trust the table more.
 
 The members are not copies of each other. @fig:fam-boiling-of-noble-gases shows that they boil at different temperatures, and that the heavier ones boil at higher ones. A larger cloud of electrons holds on to its neighbours a little better.
 

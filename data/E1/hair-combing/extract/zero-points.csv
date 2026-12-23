@@ -1,0 +1,6 @@
+conditioner,head,tail_carbons,zero_point_pH,uncertainty_pH,help_for_comb_rank
+0,none,,3.31,0.2,
+1,behentrimonium chloride,22,3.70,0.2,1
+2,behentrimonium methosulfate,22,3.42,0.2,2
+3,hexadecyltrimethylammonium chloride,16,3.47,0.2,3
+4,stearylalkonium chloride,18,2.58,0.2,4

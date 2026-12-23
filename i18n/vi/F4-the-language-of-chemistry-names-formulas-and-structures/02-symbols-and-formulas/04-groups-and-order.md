@@ -10,7 +10,7 @@ $\ce{Fe2S3O12}$ và $\ce{Fe2(SO4)3}$ có cùng 17 nguyên tử ấy. Không ai v
 
 ## Mở ngoặc {#sec:sym-brackets}
 
-Bạn được các nhóm. $\ce{Fe2(SO4)3}$ nói rằng các oxygen không đứng lung tung. Chúng ngồi thành từng bốn, mỗi bốn oxygen quanh một lưu huỳnh, và có ba nhóm như thế. Đó là các ion sulfate của Mục 2.2. Công thức không có ngoặc cũng cho số đếm ấy, nhưng làm mất tin này.
+Bạn được các nhóm. $\ce{Fe2(SO4)3}$ nói rằng các oxygen không đứng lung tung. Chúng đi thành từng bộ bốn, mỗi bộ quanh một lưu huỳnh, và có ba nhóm như thế. Đó là các ion sulfate của Mục 2.2. Công thức không có ngoặc cũng cho số đếm ấy, nhưng làm mất thông tin này.
 
 Con số sau ngoặc tác dụng lên mọi thứ trong ngoặc. Hãy mở công thức từ ngoài vào trong, như trong @fig:sym-brackets: nhóm trước, nguyên tử sau.
 

@@ -60,6 +60,10 @@ $$ \left(\frac{\partial V}{\partial T}\right)_p = -\frac{\left(\frac{\partial p}
 $$ \left(\frac{\partial p}{\partial T}\right)_V \left(\frac{\partial T}{\partial V}\right)_p \left(\frac{\partial V}{\partial p}\right)_T = -1. $$ {#eq:var-cyclic}
 :::
 
+::: lean der:var-cyclic
+**A computer checked this.** Lean checked @eq:var-third-slope and @eq:var-cyclic for any surface that has a total change at the point. For the first of them the slope with the volume must not be zero. The lines of equal pressure and of equal temperature went in as curves that have a slope. That the surface of a real substance is smooth is a result of measurements, and where a liquid boils it has an edge.
+:::
+
 @fig:var-three-slopes has the numbers of our gas. Test @eq:var-third-slope with them. Minus 4.157 mbar/K over −62.36 mbar/L makes 0.0667 L/K, the same number that we read from the line on the map in @sec:var-contour.
 
 @eq:var-cyclic looks like a mistake in print. Do the $\partial p$, the $\partial T$ and the $\partial V$ not cancel, and leave +1? They would if they were numbers. But the $\partial p$ of the first slope belongs to a step with the volume held, and that of the last one to a step with the temperature held. They are two different changes. The minus sign has a plain reason in the gas. Warming raises the pressure, and more room lowers it. So to keep the pressure, the volume must go *up* with the temperature. At least one of the three slopes has to be negative, and in a gas it is that of $V$ with $p$.
