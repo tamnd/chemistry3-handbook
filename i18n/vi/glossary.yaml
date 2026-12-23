@@ -110,6 +110,11 @@ entries:
     vi: sự ngưng tụ
     home: S2
     source: GDPT 2018
+  - en: water cycle
+    vi: vòng tuần hoàn của nước
+    home: S2
+    source: GDPT 2018
+    note: the programme writes "vòng tuần hoàn của nước trong tự nhiên"; the last two words may be left out
   # S3 Mixing and Separating
   - en: mixture
     vi: hỗn hợp
