@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="210.22pt" viewBox="0 0 378.1 210.22">
 <!-- figure e1-01-same-tail-other-head from figs/E1/e1-01-same-tail-other-head.py, function same_tail; fig:soa-same-tail-other-head -->
-<metadata id="m3-figure">{"name": "e1-01-same-tail-other-head", "source": "figs/E1/e1-01-same-tail-other-head.py", "function": "same_tail", "labels": ["fig:soa-same-tail-other-head"], "sha256": "b17a93380d703046cbfb8e7dab405b4b982d6926a0fbb4f27688e9e27e3399cb", "kind": "structure", "alt": "Three formulas with the same zigzag tails of 18 carbon atoms. Stearic acid ends in a group with O and OH and has no charge. Stearate ends in the same group without the hydrogen, with a minus. The fat has three tails that are tied to one small piece of three carbon atoms, and no charge."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-same-tail-other-head", "source": "figs/E1/e1-01-same-tail-other-head.py", "function": "same_tail", "labels": ["fig:soa-same-tail-other-head"], "sha256": "1e79bd77577d201ff617adbc6b08af9fbc42e917850e3115f944980aa0fb21de", "kind": "structure", "alt": "Three formulas with the same zigzag tails of 18 carbon atoms. Stearic acid ends in a group with O and OH and has no charge. Stearate ends in the same group without the hydrogen, with a minus. The fat has three tails that are tied to one small piece of three carbon atoms, and no charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

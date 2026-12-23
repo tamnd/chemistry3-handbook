@@ -1,0 +1,1 @@
+- Added: Chapter 6 of F4, "Drawing in Depth", in Vietnamese, with the Vietnamese labels of 56 figures.

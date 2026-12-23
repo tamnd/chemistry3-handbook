@@ -251,6 +251,67 @@ entries:
     home: S13
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  # S14 Bonding and Structure
+  - en: ionic lattice
+    vi: mạng tinh thể ion
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: state symbol
+    vi: kí hiệu trạng thái
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: crystal
+    vi: tinh thể
+    home: S14
+    source: GDPT 2018
+  - en: X-ray diffraction
+    vi: nhiễu xạ tia X
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: lone pair
+    vi: cặp electron riêng
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: double bond
+    vi: liên kết đôi
+    home: S14
+    source: GDPT 2018
+  - en: triple bond
+    vi: liên kết ba
+    home: S14
+    source: GDPT 2018
+  - en: dative bond
+    vi: liên kết cho nhận
+    home: S14
+    source: GDPT 2018
+  - en: valence
+    vi: hoá trị
+    home: S14
+    source: GDPT 2018
+  - en: tetrahedral shape
+    vi: dạng tứ diện
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: giant covalent structure
+    vi: tinh thể nguyên tử
+    home: S14
+    source: choice of this project
+    note: "the word of the older school books; the programme of 2018 has examples only"
+  - en: allotrope
+    vi: dạng thù hình
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: nanoparticle
+    vi: hạt nano
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
   - en: slope
     vi: độ dốc
@@ -483,6 +544,116 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: counting word
     vi: từ chỉ số lượng
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: degree of unsaturation
+    vi: độ bất bão hoà
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: hidden hydrogen
+    vi: hydrogen ẩn
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: extra bond
+    vi: liên kết thêm
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: lone electron
+    vi: electron độc thân
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: zigzag
+    vi: đường gấp khúc
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: end (of a chain)
+    vi: đầu mút
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: corner (of a skeleton)
+    vi: đỉnh
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: wedge drawing
+    vi: công thức nét nêm
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: full wedge
+    vi: nét nêm đậm
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: broken wedge
+    vi: nét nêm đứt
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: wavy line
+    vi: nét lượn sóng
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Newman projection
+    vi: công thức chiếu Newman
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Fischer projection
+    vi: công thức chiếu Fischer
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Haworth projection
+    vi: công thức chiếu Haworth
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: chair form
+    vi: dạng ghế
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: boat form
+    vi: dạng thuyền
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: turn angle
+    vi: góc xoay
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: staggered
+    vi: xen kẽ
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: eclipsed
+    vi: che khuất
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: axial position
+    vi: vị trí trục (axial)
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: equatorial position
+    vi: vị trí biên (equatorial)
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ring flip
+    vi: vòng đảo
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -1298,6 +1469,121 @@ entries:
     vi: thế hoá học
     home: P3
     source: university textbooks
+  - en: thermal equilibrium
+    vi: cân bằng nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: reversible process
+    vi: quá trình thuận nghịch
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat engine
+    vi: động cơ nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Helmholtz energy
+    vi: năng lượng Helmholtz
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fundamental equation
+    vi: phương trình cơ bản
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Maxwell relation
+    vi: hệ thức Maxwell
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: partial molar quantity
+    vi: đại lượng mol riêng phần
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: critical point
+    vi: điểm tới hạn
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: virial coefficient
+    vi: hệ số virial
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: phase
+    vi: pha
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: phase diagram
+    vi: giản đồ pha
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: triple point
+    vi: điểm ba
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: phase rule
+    vi: quy tắc pha
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Clapeyron equation
+    vi: phương trình Clapeyron
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: vapour pressure
+    vi: áp suất hơi
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: activity
+    vi: hoạt độ
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: activity coefficient
+    vi: hệ số hoạt độ
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ideal solution
+    vi: dung dịch lí tưởng
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: "Raoult's law"
+    vi: định luật Raoult
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: "Henry's law"
+    vi: định luật Henry
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: molality
+    vi: nồng độ molan
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: osmotic pressure
+    vi: áp suất thẩm thấu
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Ellingham diagram
+    vi: giản đồ Ellingham
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp

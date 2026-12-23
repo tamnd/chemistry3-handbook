@@ -30,12 +30,12 @@ A calculation in the text takes all digits and rounds once, at the end. If your 
 
 | You see | You say | You meet it in |
 | ----------------- | ---------------------------------------- | -------- |
-| $[\mathrm{A}]$ | the concentration of A, in mol/L | Chapter 1 |
-| $[\mathrm{A}]_0$ | the concentration of A at the start | Chapter 2 |
+| $[\mathrm{A}]$ | the concentration of A, in mol/L | Chapter 2 |
+| $[\mathrm{A}]_0$ | the concentration of A at the start | Chapter 7 |
 | $t/\mathrm{s}$ | the time, divided by one second: a pure number | Chapter 1 |
 | $x \approx y$ | $x$ is about $y$ | Chapter 1 |
 | $x \propto y$ | $x$ goes with $y$: twice the one, twice the other | Chapter 11 |
-| $\Delta c$ | the change of $c$, end minus start | Chapter 4 |
+| $\Delta c$ | the change of $c$, end minus start | Chapter 1 |
 | $\mathrm{d}c/\mathrm{d}t$ | the slope of $c$ against $t$ at one moment | Chapter 4 |
 | $\displaystyle\int_a^b f\,\mathrm{d}x$ | the area under $f$ from $a$ to $b$ | Chapter 5 |
 | $(\partial p/\partial T)_V$ | the slope of $p$ against $T$ while $V$ is held | Chapter 6 |

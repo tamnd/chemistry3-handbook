@@ -1,0 +1,9 @@
+page,run,halide,solvent,added,start_mol_per_L,end_mol_per_L,sn2_percent,sn1_percent,halide_rotation,product,product_rotation,product_rotation_for_pure_halide,kept_percent,kept_percent_corrected,kind
+1200,1,2-bromooctane,60 % ethanol,KOH,1.23,0.91,88,12,+29.78,octan-2-ol,-7.73,-8.78,-89,-93,measured
+1200,2,2-bromooctane,60 % ethanol,HBr forms,0.00,0.31,0,100,-24.54,octan-2-ol,+2.54,+3.46,-35,-66,measured
+1200,,2-bromooctane,60 % ethanol,,,,100,0,+33.80,octan-2-ol,-9.50,-9.50,-96,-96,calculated
+1200,1,2-bromooctane,60 % ethanol,KOH,1.23,0.91,95,5,-30.28,2-ethoxyoctane,+13.93,+15.53,-91,-95,measured
+1200,2,2-bromooctane,60 % ethanol,HBr forms,0.00,0.31,0,100,-24.54,2-ethoxyoctane,+4.90,+6.74,-39,-74,measured
+1200,,2-bromooctane,60 % ethanol,,,,100,0,+33.80,2-ethoxyoctane,-15.98,-15.98,-94,-96,calculated
+1200,3,2-bromooctane,ethanol,NaOEt,2.18,1.67,100,0,-24.54,2-ethoxyoctane,+12.41,+17.10,-100,-100,measured
+1200,4,2-chlorooctane,ethanol,NaOEt,2.18,1.67,100,0,+29.79,2-ethoxyoctane,-13.30,-17.10,-100,-100,measured

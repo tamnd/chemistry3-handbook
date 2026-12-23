@@ -1,0 +1,12 @@
+id: propyl-cation
+name: propyl cation
+formula: C3H7
+charge: 1
+smiles: "CC[CH2+]"
+open: [3]
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.167]
+    - [0, 0.333]
+    - [0.866, -0.167]

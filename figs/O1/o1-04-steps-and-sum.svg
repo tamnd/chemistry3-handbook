@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure o1-04-steps-and-sum from figs/O1/o1-04-steps-and-sum.py, function steps_and_sum; fig:psh-sum -->
-<metadata id="m3-figure">{"name": "o1-04-steps-and-sum", "source": "figs/O1/o1-04-steps-and-sum.py", "function": "steps_and_sum", "labels": ["fig:psh-sum"], "sha256": "020d8fd758631a67512099cb634638ceedc926ccd68b87c832552b6a5db3d722", "kind": "drawing", "alt": "Three steps written as lines of formulas. The oxonium ion on the left of step 1 and on the right of step 3 is struck out, and so are the protonated alcohol, the ion with a plus sign at carbon and one molecule of water. The sum: 2-methylpropan-2-ol gives 2-methylpropene and water."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-steps-and-sum", "source": "figs/O1/o1-04-steps-and-sum.py", "function": "steps_and_sum", "labels": ["fig:psh-sum"], "sha256": "b301d2380a3c9e6aea27b90fe280e854c80bb7118aa7bb625fe3931d4e1c2703", "kind": "drawing", "alt": "Three steps written as lines of formulas. The oxonium ion on the left of step 1 and on the right of step 3 is struck out, and so are the protonated alcohol, the ion with a plus sign at carbon and one molecule of water. The sum: 2-methylpropan-2-ol gives 2-methylpropene and water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

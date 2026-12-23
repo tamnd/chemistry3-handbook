@@ -27,7 +27,7 @@ Nhiều người thấy số La Mã khó. Nghiên cứu với 334 học sinh ở
 ::: misconception mis:sal-charge-on-paper (Số oxi hoá chưa phải là điện tích)
 Trong methane (metan), $\ce{CH4}$, carbon có số oxi hoá −4. Trong carbon dioxide, $\ce{CO2}$, carbon có +4. Khí nào trong hai khí này có ion carbon?
 
-Không khí nào cả. Cả hai đều gồm các phân tử, và carbon dùng chung electron với các nguyên tử bên cạnh. Cuốn sổ ghi mỗi cặp dùng chung hẳn cho một bên, vì quy tắc của nó là thế (@sec:sal-not-a-charge). Với ion một nguyên tử, sổ tính và điện tích khớp nhau, như $\ce{Ca^2+}$ với +2. Phần lớn chúng ta gặp số oxi hoá lần đầu ở những muối như calcium chloride, nên rất dễ tin rằng hai con số lúc nào cũng là một.
+Không có khí nào như thế. Cả hai đều gồm các phân tử, và carbon dùng chung electron với các nguyên tử bên cạnh. Cuốn sổ ghi mỗi cặp dùng chung hẳn cho một bên, vì quy tắc của nó là thế (@sec:sal-not-a-charge). Với ion một nguyên tử, sổ tính và điện tích khớp nhau, như $\ce{Ca^2+}$ với +2. Phần lớn chúng ta gặp số oxi hoá lần đầu ở những muối như calcium chloride, nên rất dễ tin rằng hai con số lúc nào cũng là một.
 
 Nếu bạn từng tin như thế, bạn không đơn độc. Khi phỏng vấn 32 học sinh năm cuối phổ thông, người ta thấy nhiều ý nghĩ sai về sự oxi hoá và sự khử vẫn còn đó sau các bài học [@garnett1992a]. Một bài kiểm tra ra đời sau này, dành cho năm đầu môn hoá ở đại học, kể số oxi hoá trong số những chỗ hay có ý nghĩ sai [@brandriet2014a]. Cũng với bài kiểm tra ấy, một nhóm sinh viên trả lời đúng rất ít mà lại rất tin vào câu trả lời của mình [@brandriet2014]. (Cả ba bài báo này chúng tôi chỉ đọc phần tóm tắt.)
 :::

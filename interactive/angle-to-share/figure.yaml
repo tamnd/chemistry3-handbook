@@ -1,0 +1,39 @@
+# O1, chapter 6. From the angle of a sample to the shares of the two hands. The still picture is figs/O1/o1-06-angle-to-share.py. The angle is
+# given in percent of the angle of the pure right-turning hand in the same tube.
+inputs:
+  - key: angle
+    label: {en: "Angle, in % of the pure hand", vi: "Góc quay, tính theo % của một tay tinh khiết"}
+    min: -100
+    max: 100
+    step: 2
+    start: 0
+readout:
+  - key: right
+    label: {en: "Share of the right-turning hand (%)", vi: "Phần của tay làm quay phải (%)"}
+    digits: 0
+  - key: left
+    label: {en: "Share of the left-turning hand (%)", vi: "Phần của tay làm quay trái (%)"}
+    digits: 0
+  - key: excess
+    label: {en: "Excess (%)", vi: "Độ dư (%)"}
+    digits: 0
+say:
+  half:
+    en: "Fifty of each. Every dot has a partner of the other hand, and the light is not turned."
+    vi: "Mỗi bên năm mươi. Mỗi chấm có một chấm của tay kia làm bạn, và ánh sáng không bị quay."
+  some:
+    en: "The pairs undo each other. The full dots that are left over turn the light. Their number is the excess."
+    vi: "Các cặp triệt tiêu lẫn nhau. Những chấm đậm còn lại làm quay ánh sáng. Số chấm đó là độ dư."
+  pure:
+    en: "One hand and no other. All 100 dots turn the light to the same side."
+    vi: "Chỉ có một tay. Cả 100 chấm đều làm quay ánh sáng về cùng một phía."
+# By hand: x + y = 100 and x - y = angle, so x = (100 + angle)/2.
+checks:
+  - in: {angle: 0}
+    out: {right: 50, left: 50, excess: 0, say: half}
+  - in: {angle: 80}
+    out: {right: 90, left: 10, excess: 80, say: some}
+  - in: {angle: -30}
+    out: {right: 35, left: 65, excess: 30, say: some}
+  - in: {angle: -100}
+    out: {right: 0, left: 100, excess: 100, say: pure}

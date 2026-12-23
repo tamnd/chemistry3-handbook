@@ -6,6 +6,9 @@ from _o1_08 import DOORS, crowd, door, page, words
 from chb.figlib import FULL, figure
 
 COLOURS = "real"
+# The helper can read any file of mechanisms/. With one of them named here, the record of this picture depends on that file only, and
+# a new mechanism of another chapter does not make it old.
+MECHANISM = "hydroxide-and-bromomethane"
 VIEWS = [door(n) for n in DOORS]
 SHARE = [round(100 * v[-1]) for v in VIEWS]
 assert SHARE[0] > 1.5 * SHARE[1] and SHARE[4] < SHARE[1] / 1.5, SHARE
