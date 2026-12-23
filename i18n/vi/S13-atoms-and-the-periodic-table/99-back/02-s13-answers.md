@@ -1,7 +1,7 @@
 ---
 title: Đáp án
 source: content/S13-atoms-and-the-periodic-table/99-back/02-s13-answers.md
-source_hash: 527eaeb1
+source_hash: 5c771454
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -33,10 +33,10 @@ reviewed_by: ""
 Table: Ba cách dự báo germanium. Các số phần trăm cho biết mỗi lời dự báo cách giá trị đo được bao xa.
 
 1. **Khối lượng.** Với cả bốn hàng xóm:
-   $$ \frac{28.085 + 69.723 + 74.922 + 118.710}{4} = 72.86. $$
+   $$ \frac{\qty{28.085}{} + \qty{69.723}{} + \qty{74.922}{} + \qty{118.710}{}}{4} = \qty{72.86}{}. $$
    *Vì sao:* gần như toàn bộ khối lượng nằm trong hạt nhân. Từ một nguyên tố sang nguyên tố kế bên trong một hàng, thêm một proton và thường thêm cả vài neutron. Vì vậy khối lượng tăng từng bậc nhỏ, và chỗ ở giữa có khối lượng gần như ở giữa. Ở đây các electron không có tiếng nói. Nói "gần như" là đúng, vì số neutron không tăng theo những bậc đều nhau (@sec:mos-what-a-mass-is-made-of).
 2. **Khối lượng riêng.** Với cả bốn hàng xóm:
-   $$ \frac{2.330 + 5.907 + 5.780 + 7.287}{4} = \qty{5.33}{g/cm^3}. $$
+   $$ \frac{\qty{2.330}{} + \qty{5.907}{} + \qty{5.780}{} + \qty{7.287}{}}{4} = \qty{5.33}{g/cm^3}. $$
    *Vì sao:* một nguyên tử germanium nặng bằng 2,6 nguyên tử silicon. Nó có thêm một lớp nên cũng to hơn, nhưng bán kính của nó chỉ là 120 pm so với 111 pm. Vì vậy mỗi xentimét khối chứa nhiều khối lượng hơn ở silicon, và ở thiếc lại nhiều hơn nữa. Nhưng thiếc trắng còn xếp các nguyên tử khít hơn germanium. Vậy một phần của bậc ấy có một lí do khác.
 
    Đừng tự hào về con số 0,0 phần trăm. Mỗi cặp lệch gần 10 phần trăm, một cặp thấp quá và một cặp cao quá, và ở đây hai sai số bù cho nhau. Một phần là do may. Ở những chỗ khác của bảng, số trung bình này lệch nhiều hơn hẳn, và đồng xu thứ hai cho thấy điều đó.
