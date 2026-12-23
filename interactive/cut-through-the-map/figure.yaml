@@ -1,0 +1,42 @@
+# Q1, chapter 10. Two protons at 2.49283 bohr, the best distance of two unchanged 1s functions. Density of the sum:
+# (exp(-a) + exp(-b))^2 / (2 pi (1 + S)); of half an atom at each proton: (exp(-2a) + exp(-2b)) / (2 pi), with the distances a and b
+# from the protons in bohr. The line stands at the place z on the axis, with 0 in the middle. The readouts are the density added up
+# over the whole plane at z: the share of the electron in a thin slice, for one bohr of thickness.
+inputs:
+  - key: z
+    label: {en: "Place of the line, from the middle (bohr)", vi: "Vị trí của đường, tính từ giữa (bohr)"}
+    min: 0
+    max: 4
+    step: 0.1
+    start: 0.4
+readout:
+  - key: sum
+    label: {en: "Sum: electron per bohr of thickness", vi: "Tổng: phần electron trên mỗi bohr bề dày"}
+    unit: ""
+    digits: 3
+  - key: half
+    label: {en: "Half of each atom, the same", vi: "Nửa mỗi nguyên tử, cũng vậy"}
+    unit: ""
+    digits: 3
+say:
+  more:
+    en: "Near the middle the sum has more of the electron than two half atoms."
+    vi: "Gần chính giữa, tổng có nhiều electron hơn hai nửa nguyên tử."
+  equal:
+    en: "Here both have the same amount. Compare the two curves: one is higher at the axis, the other farther out."
+    vi: "Ở đây hai bên bằng nhau. Hãy so hai đường cong: một đường cao hơn ở trục, đường kia cao hơn ở phía ngoài."
+  less:
+    en: "From here outwards the sum has less. This charge is what the middle has gained."
+    vi: "Từ đây ra ngoài, tổng có ít hơn. Phần này chính là phần mà chính giữa đã nhận thêm."
+# The checks come from another sum of the density over the plane, in Python, with the rule of Gauss in nine parts.
+checks:
+  - in: {z: 0}
+    out: {sum: 0.1977854836, half: 0.1443860181, say: more}
+  - in: {z: 0.4}
+    out: {sum: 0.2074365693, half: 0.1637370060, say: more}
+  - in: {z: 1}
+    out: {sum: 0.2430541331, half: 0.2433553661, say: equal}
+  - in: {z: 1.2}
+    out: {sum: 0.2445717443, half: 0.2600365246, say: less}
+  - in: {z: 2}
+    out: {sum: 0.1225340251, half: 0.1416936462, say: less}
