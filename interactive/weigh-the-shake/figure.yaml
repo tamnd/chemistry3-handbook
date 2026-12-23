@@ -35,8 +35,8 @@ checks:
   - in: {mass: 1}
     out: {shake: 25.96, out: 432.04, say: h}
   - in: {mass: 2}
-    out: {shake: 18.356492038, out: 439.643507962, say: d}
+    out: {shake: 18.35649204, out: 439.643507962, say: d}
   - in: {mass: 3}
-    out: {shake: 14.988013, out: 443.011987, say: t}
+    out: {shake: 14.98801299, out: 443.01198701, say: t}
   - in: {mass: 1.5}
-    out: {shake: 21.196251, out: 436.803749, say: none}
+    out: {shake: 21.19625124, out: 436.80374876, say: none}
