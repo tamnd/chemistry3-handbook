@@ -1,0 +1,3 @@
+- Added: the front and the back matter of S13 in Vietnamese, with their seven figures. They are the first front and back pages of a volume in Vietnamese.
+- Changed: the column "In Vietnamese" of the English word list of S13 has the words of the Vietnamese chapters, and no cell is empty any more.
+- Changed: a few words in S13 Chapters 4, 7, 8 and 10 in Vietnamese, and in three of their figures.
