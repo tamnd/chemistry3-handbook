@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure f5-08-error-smaller-is-always-better from figs/F5/f5-08-lab.py, function smaller; no label -->
-<metadata id="m3-figure">{"name": "f5-08-error-smaller-is-always-better", "source": "figs/F5/f5-08-lab.py", "function": "smaller", "labels": [], "sha256": "db9087cabd900cb2a207a83b506de12e4f67ac94d27c21facc1c2029b9efeeb5", "kind": "graph", "alt": "The error against the number of steps, with powers of ten on both axes. With 16 digits the error falls tenfold for each tenfold number of steps. With 7 digits it falls in the same way up to about 100,000 steps and then climbs again."}</metadata>
+<!-- figure f5-08-error-smaller-is-always-better from figs/F5/f5-08-lab.py, function smaller; fig:mny-smaller -->
+<metadata id="m3-figure">{"name": "f5-08-error-smaller-is-always-better", "source": "figs/F5/f5-08-lab.py", "function": "smaller", "labels": ["fig:mny-smaller"], "sha256": "db9087cabd900cb2a207a83b506de12e4f67ac94d27c21facc1c2029b9efeeb5", "kind": "graph", "alt": "The error against the number of steps, with powers of ten on both axes. With 16 digits the error falls tenfold for each tenfold number of steps. With 7 digits it falls in the same way up to about 100,000 steps and then climbs again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

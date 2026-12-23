@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure f5-08-one-day-in-the-air from figs/F5/f5-08-air.py, function one_day; no label -->
-<metadata id="m3-figure">{"name": "f5-08-one-day-in-the-air", "source": "figs/F5/f5-08-air.py", "function": "one_day", "labels": [], "sha256": "8092bb9f1f3d96b9b203c804a93e4f261ed6caf97f2594397dabf128a4c97b60", "kind": "graph", "alt": "Four small plots of one computed day from midnight to midnight. HO is zero at night and has a peak of 7 million in a cubic centimetre near noon. HO2 has a peak of about 570 million near noon. NO jumps up in the morning, falls through the day and is gone at night. HCHO climbs in the morning and falls back slowly."}</metadata>
+<!-- figure f5-08-one-day-in-the-air from figs/F5/f5-08-air.py, function one_day; fig:mny-day -->
+<metadata id="m3-figure">{"name": "f5-08-one-day-in-the-air", "source": "figs/F5/f5-08-air.py", "function": "one_day", "labels": ["fig:mny-day"], "sha256": "8092bb9f1f3d96b9b203c804a93e4f261ed6caf97f2594397dabf128a4c97b60", "kind": "graph", "alt": "Four small plots of one computed day from midnight to midnight. HO is zero at night and has a peak of 7 million in a cubic centimetre near noon. HO2 has a peak of about 570 million near noon. NO jumps up in the morning, falls through the day and is gone at night. HCHO climbs in the morning and falls back slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

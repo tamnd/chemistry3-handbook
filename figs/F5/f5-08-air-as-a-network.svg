@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure f5-08-air-as-a-network from figs/F5/f5-08-air.py, function network; no label -->
-<metadata id="m3-figure">{"name": "f5-08-air-as-a-network", "source": "figs/F5/f5-08-air.py", "function": "network", "labels": [], "sha256": "8092bb9f1f3d96b9b203c804a93e4f261ed6caf97f2594397dabf128a4c97b60", "kind": "drawing", "alt": "Traces of clean air as rounded boxes with arrows between them. Light takes ozone apart, and with water this gives HO. HO attacks CO, CH4 and HCHO. These paths lead to HO2 and CH3O2. NO turns HO2 back into HO and becomes NO2, and light gives NO back. H2O2, CH3OOH and HNO3 are the ends."}</metadata>
+<!-- figure f5-08-air-as-a-network from figs/F5/f5-08-air.py, function network; fig:mny-air-network -->
+<metadata id="m3-figure">{"name": "f5-08-air-as-a-network", "source": "figs/F5/f5-08-air.py", "function": "network", "labels": ["fig:mny-air-network"], "sha256": "8092bb9f1f3d96b9b203c804a93e4f261ed6caf97f2594397dabf128a4c97b60", "kind": "drawing", "alt": "Traces of clean air as rounded boxes with arrows between them. Light takes ozone apart, and with water this gives HO. HO attacks CO, CH4 and HCHO. These paths lead to HO2 and CH3O2. NO turns HO2 back into HO and becomes NO2, and light gives NO back. H2O2, CH3OOH and HNO3 are the ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,10 +18,10 @@ From a list of steps to a run that you can test.
 
 | Formula | What it is good for | When it fails |
 | ------------------------ | ------------------------ | ------------------------ |
-| $\dfrac{\mathrm{d}c_i}{\mathrm{d}t} = \sum_j \nu_{ij} r_j$ | from a list of steps to the slope of each substance | when a line of the list is no single step, but a sum of several |
-| $h < \dfrac{2}{\lambda}$ | the longest safe step from the beginning, for the largest speed $\lambda$ | it promises calm, and not a small error |
-| $y_{n+1} = \dfrac{y_n}{1 + kh}$ | one step from the end, for a decay | too high for long steps |
-| $h_{\text{new}} = \dfrac{0.9\,h}{\sqrt{m}}$ | the next length, when the error was $m$ times what you allow | only for a method whose error of one step grows with $h^2$ |
+| $\mathrm{d}c_i/\mathrm{d}t = \sum_j \nu_{ij} r_j$ | from a list of steps to the slope of each substance | when a line of the list is no single step, but a sum of several |
+| $h < 2/\lambda$ | the longest safe step from the beginning, for the largest speed $\lambda$ | it promises calm, and not a small error |
+| $y_{n+1} = y_n/(1 + kh)$ | one step from the end, for a decay | too high for long steps |
+| $h_{\text{new}} = 0.9\,h/\sqrt{m}$ | the next length, when the error was $m$ times what you allow | only for a method whose error of one step grows with $h^2$ |
 | best $= 2 \times$ (two halves) − (one step) | a better answer without more work | when the step is so long that $h^2$ no longer rules |
 
 ## Symbols

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure f5-08-lab-robertson-table from figs/F5/f5-08-lab.py, function lab_table; no label -->
-<metadata id="m3-figure">{"name": "f5-08-lab-robertson-table", "source": "figs/F5/f5-08-lab.py", "function": "lab_table", "labels": [], "sha256": "db9087cabd900cb2a207a83b506de12e4f67ac94d27c21facc1c2029b9efeeb5", "kind": "drawing", "alt": "An empty table for the lab. The rows are the methods beginning, middle and end. The columns are the steps 0.01, 0.001, 0.0005 and 0.00025 seconds. One place is filled: middle with 0.001 broke at 10 seconds."}</metadata>
+<!-- figure f5-08-lab-robertson-table from figs/F5/f5-08-lab.py, function lab_table; fig:mny-lab-table -->
+<metadata id="m3-figure">{"name": "f5-08-lab-robertson-table", "source": "figs/F5/f5-08-lab.py", "function": "lab_table", "labels": ["fig:mny-lab-table"], "sha256": "db9087cabd900cb2a207a83b506de12e4f67ac94d27c21facc1c2029b9efeeb5", "kind": "drawing", "alt": "An empty table for the lab. The rows are the methods beginning, middle and end. The columns are the steps 0.01, 0.001, 0.0005 and 0.00025 seconds. One place is filled: middle with 0.001 broke at 10 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

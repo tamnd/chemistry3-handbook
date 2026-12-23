@@ -26,7 +26,7 @@ The table to fill in. The right answer at 40 s is A = 0.7158271.
 3. Make the other eleven runs. Put `beginning`, `middle` or `end` in the command, and one of the four steps. Write into each place A at 40 s, or the time at which the run broke.
 4. Look at the runs that broke. Write beside each of them when an amount was below zero for the first time.
 
-**On paper, with a pencil.**
+**Or on paper, with a pencil.**
 
 2. Take one decay in place of the network, and one single step from the amount 1. The new amount is $1 - z$ from the beginning, $1 - z + z^2/2$ with the mean slope, and $1/(1 + z)$ from the end. Here $z$ is $kh$.
 3. Fill the twelve places for $z = 0.5$, 1, 1.5 and 3.
