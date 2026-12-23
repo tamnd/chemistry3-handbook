@@ -35,7 +35,7 @@
   term:
     en: Hückel method
     vi: phương pháp Hückel
-  home: Q1/12-huckel-theory
+  home: Q1/12-huckel-theory/01-keep-only-the-cloud
   prerequisites: [molecular-orbital]
 - id: hartree-fock-method
   term:
@@ -282,7 +282,7 @@
     vi: tích phân cộng hưởng
   forms:
     en: [resonance integrals]
-  home: Q1/12-huckel-theory
+  home: Q1/12-huckel-theory/01-keep-only-the-cloud
   prerequisites: [huckel-method]
 - id: alternant-hydrocarbon
   term:
@@ -290,7 +290,7 @@
     vi: hydrocarbon luân phiên
   forms:
     en: [alternant hydrocarbons]
-  home: Q1/12-huckel-theory
+  home: Q1/12-huckel-theory/06-where-it-ends
   prerequisites: [huckel-method]
 - id: self-consistent-field
   term:
