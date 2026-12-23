@@ -31,7 +31,7 @@ Cloth, seen with a hand lens.
 Now you see threads. They go over and under each other. That is a good clue for cloth.
 
 ::: note {for=parents}
-Ask: How do you know? Do not say: Metal is colder. It only feels colder. Keep a hand lens out of the sun, also when nobody uses it, because sun through a lens can start a fire.
+Ask: How do you know? Do not say: Metal is colder. It only feels colder. You can look through glass, so for glass looking is enough. Knock only on a cold pan that is not on the stove. Nobody looks at the sun or at a lamp through a hand lens, because that can burn the eye. Keep the lens out of the sun, also when nobody uses it, because sun through a lens can start a fire.
 :::
 
 ::: check chk:look-touch-knock

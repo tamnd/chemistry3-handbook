@@ -26,10 +26,10 @@ Paint can hide a material. So do not trust the colour. Look for another clue.
 All three are red. What is each one made of?
 :::
 
-The spoon is made of wood, and the bucket is made of plastic. The can is made of metal: look at its foot.
+The spoon is made of wood. The bucket has two scratches, and it is red in there too. So the bucket is made of plastic. The watering can is made of metal: look at its foot.
 
 ::: note {for=parents}
-Ask: Why is the handle another material? Do not say: It is red, so it is plastic. Look only at places where paint has already gone. Nobody scratches paint off, because old paint can be poisonous.
+Ask: Why is the handle another material? Do not say: It is red, so it is plastic. The window is made of glass and wood. Look only at places where paint has already gone. Nobody scratches paint off, because old paint can be poisonous.
 :::
 
 ::: check chk:two-in-one

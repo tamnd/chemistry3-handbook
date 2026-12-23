@@ -11,8 +11,8 @@ H = 1.8
 
 @figure("s1-02-lab-hunt-steps", size=(FULL, 2 * H), kind="story",
         alt="Four pictures. One: the grandfather carries a box of things out of the room, and Sam waits beside him. Two: Sam points at a sofa of cloth, and the grandfather stands beside him. Three: "
-            "Sam touches the sofa, and the grandfather holds up a white card with the word cloth. Four: the floor from above, with white cards in three rows, one longer than the "
-            "others. The hand of Sam lays down a card, and the hand of the grandfather points at a row.")
+            "Sam touches the sofa, and the grandfather holds up a white card with the word cloth. Four: the floor from above, with three large cards with the names cloth, wood and "
+            "paper, and a row of small white cards beside each name. The hand of Sam lays down a card, and the hand of the grandfather points at a row.")
 def steps(c):
     page(c, FULL, 2 * H)
     b = strip(c, 2, FULL, H, y0=2.54 * H) + strip(c, 2, FULL, H, first=3)
@@ -44,17 +44,19 @@ def steps(c):
     number(c, (x0 + 0.5, y1 - 0.5), 4)
     for r, (m, k) in enumerate((("cloth", 4), ("wood", 3), ("paper", 1))):
         q = y1 - 0.75 - 1.18 * r
-        a.made(box(x0 + 1.15, q - 0.42, x0 + 2.0, q + 0.42, 0.05), m, width=1.0)
+        a.made(box(x0 + 0.98, q - 0.5, x0 + 2.44, q + 0.5, 0.05), m, width=1.0)
+        a.shape(box(x0 + 1.08, q - 0.3, x0 + 2.34, q + 0.3, 0.05), "#FFFFFF", None, 0)
+        c.text((x0 + 1.71, q), m, pos="center", size="Large", color=INK)
         for i in range(k):
-            a.shape(box(x0 + 2.25 + 0.88 * i, q - 0.36, x0 + 3.0 + 0.88 * i, q + 0.36, 0.05), "#FFFFFF", "#5B6472", 1.2)
-    v = Art(c, (x0 + 5.0, y1 - 2.2), 0.62)                  # the hand of Sam lays down a card, the hand of the grandfather points
+            a.shape(box(x0 + 2.6 + 0.88 * i, q - 0.36, x0 + 3.35 + 0.88 * i, q + 0.36, 0.05), "#FFFFFF", "#5B6472", 1.2)
+    v = Art(c, (x0 + 4.98, y1 - 2.12), 0.62)                  # the hand of Sam lays down a card, the hand of the grandfather points
     s = tube([(0.35, -0.15), (1.2, -0.75), (2.18, -1.14)], 0.62, 0.78)
     v.shape(s, PEOPLE["sam"]["top"])
     for t in (0.75, 1.2, 1.65):
         g = -0.15 - 0.62 * (t - 0.35)
         v.stroke([(t - 0.13, g - 0.3), (t + 0.17, g + 0.3)], "#3E9B5B", 3.2, soft=False)
     v.dot((0, 0), 0.4, PEOPLE["sam"]["skin"], INK, 1.1)
-    v = Art(c, (x0 + 1.55, y1 - 3.1), 0.62)
-    v.shape(tube([(-0.1, -0.35), (-0.5, -1.0), (-0.85, -1.75)], 0.75, 0.9), PEOPLE["grandfather"]["top"])
-    v.shape(tube([(0, 0), (0.75, 0.3)], 0.22), PEOPLE["grandfather"]["skin"])
+    v = Art(c, (x0 + 4.05, y1 - 3.3), 0.62)
+    v.shape(tube([(0.1, -0.35), (0.35, -0.8), (0.55, -1.25)], 0.75, 0.85), PEOPLE["grandfather"]["top"])
+    v.shape(tube([(0, 0), (-0.75, 0.3)], 0.22), PEOPLE["grandfather"]["skin"])
     v.dot((0, 0), 0.42, PEOPLE["grandfather"]["skin"], INK, 1.1)

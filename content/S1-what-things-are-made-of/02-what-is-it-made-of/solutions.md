@@ -64,7 +64,7 @@ The bucket and the thing with two materials are true. The red things and the pil
 :::
 
 ::: solution exr:mat-true-or-silly
-The red spoon was made of wood. A bucket can be made of metal or of plastic. A pillow is soft, and it says puff. A pan has two materials.
+The red spoon was made of wood. A bucket can be made of metal or of plastic. A pillow is soft, and it says puff. The pan in @sec:two-in-one has two materials.
 :::
 
 ::: answer exr:mat-pencil

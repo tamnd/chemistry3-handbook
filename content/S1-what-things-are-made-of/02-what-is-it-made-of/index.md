@@ -10,7 +10,7 @@ This is Teddy's house. It is full of things, and each thing is made of a materia
 
 ## Your guess
 
-More than five, or fewer? Do not count the walls and floors.
+Is it five, or more, or fewer? Do not count the walls and floors.
 
 ## Goals
 
