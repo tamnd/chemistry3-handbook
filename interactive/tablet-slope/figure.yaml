@@ -30,13 +30,13 @@ readout:
 say:
   start:
     en: "Near the start the curve is steepest, and nearly all of the gas is still to come. Now move the time."
-    vi: "Gần lúc đầu đường cong dốc nhất, và gần như toàn bộ khí còn chưa thoát ra. Hãy đổi thời điểm."
+    vi: "Gần lúc đầu đường cong dốc nhất, và gần như toàn bộ khí còn chưa thoát ra. Bây giờ hãy đổi thời điểm."
   middle:
     en: "The slope and the gas that is still to come get smaller together. Their quotient does not change with the time, only with the temperature."
-    vi: "Độ dốc và lượng khí còn lại cùng giảm. Thương của chúng không đổi theo thời gian, chỉ đổi theo nhiệt độ."
+    vi: "Độ dốc và lượng khí còn sẽ thoát ra cùng giảm. Thương của chúng không đổi theo thời gian, chỉ đổi theo nhiệt độ."
   end:
     en: "Hardly any gas is still to come. On a real scale the last digit now hides the slope."
-    vi: "Hầu như không còn khí thoát ra. Trên một cái cân thật, chữ số cuối cùng bây giờ che mất độ dốc."
+    vi: "Hầu như không còn khí nào sẽ thoát ra. Trên một cái cân thật, lúc này chữ số cuối cùng che mất độ dốc."
 # By hand: at 22 °C and 0 s the slope is 0.025 x 500 = 12.5 mg/s. At 34 °C, k = 0.05, and at 20 s 500/e = 183.94 mg are left.
 checks:
   - in: {temp: 22, time: 0}
