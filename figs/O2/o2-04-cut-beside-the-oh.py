@@ -5,7 +5,7 @@ from _o2_04 import backward, cut, disc, giver, halo, plus, say, sk
 
 from chb.figlib import FULL, figure
 
-H = 2.75
+H = 2.9
 WAYS = (("butanal", "methylmagnesium-bromide", "butanal"), ("ethanal", "propylmagnesium-bromide", "ethanal"), ("pentan-2-one", "mild hydride", "pentan-2-one"))
 
 

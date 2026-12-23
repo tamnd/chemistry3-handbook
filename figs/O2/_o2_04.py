@@ -10,7 +10,7 @@ import math
 import numpy as np
 from _o2 import CENTRE, IN, OUT, POOR, RICH, STRUT, backward, put, tint
 
-from chb.figlib import molecules
+from chb.figlib import elements, molecules
 from chb.figlib.tikz import FILL, Canvas
 
 GREY = "#6B7280"
@@ -31,8 +31,28 @@ def sk(c, name, x, y, bond=0.6, left=False, **kw):
 
 
 def reagent(c, name, x, y, bond=0.6, left=False):
-    """A carbon-metal reagent: the methyl one with the letters of its carbon atom, for without them it is a line only."""
-    return sk(c, name, x, y, bond, left, letters=(1,) if name == "methylmagnesium-bromide" else ())
+    """A carbon-metal reagent. A small one has the short letters MgBr behind the last carbon atom, for its bonds would hide between the letters."""
+    if bond >= 0.66:
+        return sk(c, name, x, y, bond, left, letters=(1,) if name == "methylmagnesium-bromide" else ())
+    if name == "methylmagnesium-bromide":
+        c.label((x + (0.75 if left else 0), y), r"\mathrm{CH_3{-}MgBr}", pos="center")
+        return None
+    m = rec(name)
+    n = sum(a.symbol == "C" for a in m.atoms)
+    own = any(a.symbol == "O" for a in m.atoms)
+    step, rise = 0.866 * bond, 0.25 * bond
+    wide = (0.55 if own else 0) + n * step + 0.75
+    x0 = (x if left else x - wide / 2) + (0.55 if own else 0)
+    way = [(x0 + k * step, y + (rise if k % 2 else -rise)) for k in range(n + 1)]
+    end = np.array(way[-1])
+    way[-1] = tuple(end - 0.12 * (end - way[-2]) / bond)
+    if own:
+        first = np.array((x0 - step, y + rise))
+        c.label(first + [0.06, 0.02], r"\mathrm{HO}", pos="left", gap=0, color=elements.word_colour("O"))
+        way = [tuple(first + 0.16 * (np.array(way[0]) - first) / bond), *way]
+    c.path(way, color="ink", width=1.1)
+    c.label(end + [-0.06, 0.02], r"\mathrm{MgBr}", pos="right", gap=0)
+    return None
 
 
 def rich_atom(name):
