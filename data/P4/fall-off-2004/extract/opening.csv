@@ -1,0 +1,4 @@
+quantity,A,n,B_K,unit,T_low_K,T_high_K,dlog10_298,page
+k0,1.3e-3,-3.5,11000,cm3 per molecule and second,200,400,0.2,1591
+kinf,9.7e14,0.1,11080,per second,200,300,0.3,1592
+Fc,0.35,0,0,none,200,400,,1591

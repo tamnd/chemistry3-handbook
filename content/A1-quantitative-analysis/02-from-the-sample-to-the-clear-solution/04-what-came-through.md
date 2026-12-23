@@ -24,8 +24,8 @@ The second method has one step more and still brings more home. And note the dir
 
 @fig:sep-loss-builder lets one step get worse while the others stay.
 
-::: figure fig:sep-loss-builder {fig=a1-02-loss-builder width=1}
-Three methods with four steps. The bars show what is left after each step. One bad step is enough, and no good step after it brings anything back.
+::: figure fig:sep-loss-builder {fig=a1-02-loss-builder interactive=loss-builder width=1}
+Three methods with four steps. The bars show what is left after each step. One bad step is enough, and no good step after it brings anything back. In the web edition you can set each step yourself.
 :::
 
 ## A known amount goes along {#sec:sep-recovery}
