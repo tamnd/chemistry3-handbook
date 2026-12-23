@@ -22,7 +22,7 @@ All energies of this chapter are our own computations. The sums of bells were tu
 
 ## One open question
 
-What is a good family of functions for a molecule with fifty electrons? Until now people have mixed functions that they could integrate. For some years a net that learns has been used as the trial function. One paper reports energies for small molecules that are lower than those of other methods of the same kind [@pfau2020]. How to get other quantities from such a function with a known error is not settled by the principle. It promises something about the energy, and nothing else.
+What is a good family of functions for a molecule with fifty electrons? Until now people have mixed functions that they could integrate. For some years a net that learns has been used as the trial function. One paper reports that such a net is more accurate for several atoms and small molecules than other trial functions of the same method [@pfau2020]. How to get other quantities from such a function with a known error is not settled by the principle. It promises something about the energy, and nothing else.
 
 ## Where it goes
 
