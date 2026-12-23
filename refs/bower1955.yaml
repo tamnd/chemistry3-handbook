@@ -14,3 +14,4 @@ open: true
 note: "Read in full. Tables of the volumes of acid or base for buffer solutions from pH 1.0 to 10.2, in steps of 0.1. The authors estimate an accuracy of 0.02 in the pH."
 uses:
   A1/05: "Tables 3, 4 and 5 as titration curves of phthalate, phosphate and boric acid; the numbers are in data/A1/clark-lubs-1955."
+  A1/06: "The nineteen points of Table 3 for hydrogen phthalate with sodium hydroxide, against a curve with the constants for no ions and a corrected one."

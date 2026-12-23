@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure s1-04-stiff-coat from figs/S1/s1-04-stiff-coat.py, function stiff_coat; fig:wet-stiff-coat -->
-<metadata id="m3-figure">{"name": "s1-04-stiff-coat", "source": "figs/S1/s1-04-stiff-coat.py", "function": "stiff_coat", "labels": ["fig:wet-stiff-coat"], "sha256": "ebabd370e3ec63cd7f614d6ac824ccc1b69d9448007bf22174168f3af5577406", "kind": "story", "alt": "It rains. Teddy wears a stiff coat of grey metal, and drops run off it. His arms stand out straight on both sides. Behind him is a bench, and he cannot sit down on it. Sam and Mai stand beside him in yellow raincoats and look at him."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-stiff-coat", "source": "figs/S1/s1-04-stiff-coat.py", "function": "stiff_coat", "labels": ["fig:wet-stiff-coat"], "sha256": "2314df1f621d53debb8208eb9ab6ad773e55d72b251ef0bf3cc41f100397db5d", "kind": "story", "alt": "It rains. Teddy wears a stiff coat of grey metal, and drops run off it. His arms stand out straight on both sides. Behind him is a bench, and he cannot sit down on it. Sam and Mai stand beside him in yellow raincoats and look at him."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.16 2 L 370 2 L 370 238 L 2.16 238 Z M 2.16 2 "/>

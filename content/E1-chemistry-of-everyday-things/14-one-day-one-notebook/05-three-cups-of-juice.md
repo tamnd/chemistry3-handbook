@@ -25,8 +25,8 @@ Do this first: an adult stays at the table from the first bottle to the last rin
 - **A spill:** pour strong vitamin C liquid on it until the colour is gone, then wipe it with a wet cloth. The same liquid takes a stain off the skin.
 - **A cut:** press a clean cloth on it. That hand does no more work in this lab.
 - **Throw away:** pour the rest of the iodine stock into the open waste jar, where the liquid of all cups is already. Add strong vitamin C liquid until the liquid has no blue or brown. The yellow of the juice stays. Pour it into the sink with plenty of water. Put the closed bottle of tincture away where no child can reach it.
-- **The scale:** if it has a button battery, the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it [@poisoncontrolbattery2026].
-- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
+- **The scale:** if it has a button battery, the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it [@poisoncontrolbattery2026]. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
+- **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Swallowed:** call at once, and do not make the person throw up [@kasilo1991].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 

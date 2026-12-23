@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure s1-04-spoons-graph from figs/S1/s1-04-spoons-graph.py, function spoons_graph; fig:wet-spoons-graph -->
-<metadata id="m3-figure">{"name": "s1-04-spoons-graph", "source": "figs/S1/s1-04-spoons-graph.py", "function": "spoons_graph", "labels": ["fig:wet-spoons-graph"], "sha256": "c955f974a190957cdf089b842233fd5c02dbc561dca12d49323309664ccb20b4", "kind": "graph", "alt": "A graph with five rows. Each row begins with a piece of the material and its name, and has one drawn spoon for each spoon of water until the first drip. Cotton has three spoons, wool has six, kitchen paper has one, writing paper has four, and plastic has ten."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-spoons-graph", "source": "figs/S1/s1-04-spoons-graph.py", "function": "spoons_graph", "labels": ["fig:wet-spoons-graph"], "sha256": "46cc63dc367cc3470283c788210bff1355c51e2eb9d8dc23604e58c40767a274", "kind": "graph", "alt": "A graph with five rows. Each row begins with a piece of the material and its name, and has one drawn spoon for each spoon of water until the first drip. Cotton has three spoons, wool has six, kitchen paper has one, writing paper has four, and plastic has ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

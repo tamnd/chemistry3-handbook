@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s1-04-dry-teddy from figs/S1/s1-04-dry-teddy.py, function dry_teddy; fig:wet-dry-teddy -->
-<metadata id="m3-figure">{"name": "s1-04-dry-teddy", "source": "figs/S1/s1-04-dry-teddy.py", "function": "dry_teddy", "labels": ["fig:wet-dry-teddy"], "sha256": "8b181058a4f29ac41aaadfca9e728e8fd0aee904d040d5fdfb48c359f2d83712", "kind": "story", "alt": "It rains. Teddy wears a yellow raincoat with white buttons. He jumps high over a puddle, with his arms up and a smile. The grandfather and Mai stand beside him under a red umbrella and laugh."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-dry-teddy", "source": "figs/S1/s1-04-dry-teddy.py", "function": "dry_teddy", "labels": ["fig:wet-dry-teddy"], "sha256": "caf543174ffcffe79cb8e69237e2c3ebfa7d7255690ffc7831e818c6e944f70d", "kind": "story", "alt": "It rains. Teddy wears a yellow raincoat with white buttons. He jumps high over a puddle, with his arms up and a smile. The grandfather and Mai stand beside him under a red umbrella and laugh."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.2 2 L 371 2 L 371 245.96 L 2.2 245.96 Z M 2.2 2 "/>

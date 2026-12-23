@@ -1,0 +1,15 @@
+key: wagman1945
+type: article
+authors: [Donald D. Wagman, John E. Kilpatrick, William J. Taylor, Kenneth S. Pitzer, Frederick D. Rossini]
+title: "Heats, free energies, and equilibrium constants of some reactions involving O2, H2, H2O, C, CO, CO2, and CH4"
+journal: Journal of Research of the National Bureau of Standards
+volume: 34
+number: 2
+year: 1945
+pages: 143-161
+url: https://nvlpubs.nist.gov/nistpubs/jres/34/jresv34n2p143_A1b.pdf
+accessed: 2026-12-23
+open: true
+note: "Research paper RP1634. Table 8 has the logarithms of the constants of formation and Table 11 the constants of eight reactions, from 298.16 to 1500 K. The numbers are computed from heats and spectra, not measured at balance. The tables contradict each other in three places, and data/P3/water-gas lists them."
+uses:
+  P3/12: "The constant of CO + H2O = CO2 + H2 at 13 temperatures (Table 11), and the logarithms of Table 8."
