@@ -6,6 +6,7 @@ year: 2026
 url: https://en.wikipedia.org/wiki/Sunflower_oil
 accessed: 2026-12-23
 open: true
-note: "The shares of the fatty acids in the kinds of sunflower oil."
+note: "The shares of the fatty acids in the kinds of sunflower oil, and its density, 918.8 kg/m3 at 25 °C."
 uses:
   O1/12: "The share of linoleic acid in the usual sunflower oil, more than half."
+  S14/10: The density of a cooking oil.

@@ -1,0 +1,32 @@
+# I1, chapter 4. The eight rows of the table in Section 4.1. The reader puts the box of hydrogen over lithium, over fluorine or apart,
+# and counts the rows that speak for this place. The still picture is figs/I1/i1-04-eight-properties.py (in i1-04-three-places.py).
+inputs:
+  - key: place
+    label: {en: "Place: 1 over lithium, 2 over fluorine, 3 apart", vi: "Chỗ: 1 trên lithium, 2 trên fluor, 3 đứng riêng"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: rows
+    label: {en: "Rows that speak for this place, of eight", vi: "Số hàng ủng hộ chỗ này, trong tám hàng"}
+    unit: ""
+    digits: 0
+say:
+  metal:
+    en: "Two rows are for lithium: one outer electron, and a plus one is possible. Six rows say no."
+    vi: "Hai hàng ủng hộ lithium: một electron ngoài cùng, và có thể mang điện tích cộng một. Sáu hàng nói không."
+  halogen:
+    en: "Three rows are for fluorine: one electron short, a gas of pairs, and a salt with sodium. Five rows say no."
+    vi: "Ba hàng ủng hộ fluor: thiếu một electron, là khí gồm các cặp, và tạo muối với natri. Năm hàng nói không."
+  apart:
+    en: "Three rows are numbers that make hydrogen neither a metal nor a halogen. No place wins more than three."
+    vi: "Ba hàng là những con số khiến hydro không phải kim loại, cũng không phải halogen. Không chỗ nào được quá ba hàng."
+# Counted in the table: 2 + 3 + 3 = 8.
+checks:
+  - in: {place: 1}
+    out: {rows: 2, say: metal}
+  - in: {place: 2}
+    out: {rows: 3, say: halogen}
+  - in: {place: 3}
+    out: {rows: 3, say: apart}

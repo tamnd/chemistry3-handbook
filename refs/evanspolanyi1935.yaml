@@ -1,0 +1,13 @@
+key: evanspolanyi1935
+type: article
+authors: [M. G. Evans, M. Polanyi]
+title: "Some applications of the transition state method to the calculation of reaction velocities, especially in solution"
+journal: "Transactions of the Faraday Society"
+volume: 31
+year: 1935
+pages: 875
+doi: 10.1039/tf9353100875
+open: false
+note: "A second paper of 1935 on the count at the top. We saw only the title and the record of the publisher, not the paper."
+uses:
+  P4/08: "The title and the year, for the history."

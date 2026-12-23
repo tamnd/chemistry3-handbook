@@ -26,6 +26,10 @@ $$ s_\mathrm{L}^2 = s_\mathrm{means}^2 - \frac{s_\mathrm{r}^2}{N}. $$ {#eq:man-b
 $$ s_\mathrm{R}^2 = s_\mathrm{L}^2 + s_\mathrm{r}^2. $$ {#eq:man-both}
 :::
 
+::: lean der:man-two-parts
+**A computer checked this.** Lean checked steps 2 and 4 for any number of repeats. Step 1 went in as it is: each result is such a sum, and no two of its errors depend on each other. The two parts in the proof are the true ones. A trial gives only guesses for them, and with guesses the right side of step 3 can come out below zero.
+:::
+
 Step 1 is a model, and it holds as long as all laboratories repeat about equally well. In @fig:man-iodine-by-laboratory that is only roughly true. L118 has $s = 1.0$ and L160 has 11.8. So the $s_\mathrm{r}$ that comes out describes a typical laboratory and none in particular.
 
 ::: example ex:man-iodine (The iodine, split by hand)

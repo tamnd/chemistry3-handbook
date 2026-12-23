@@ -1,0 +1,11 @@
+key: cod9008680
+type: web
+title: "Crystallography Open Database, entry 9008680: sodium hydride, NaH"
+publisher: Crystallography Open Database
+year: 1963
+url: https://www.crystallography.net/cod/9008680.html
+accessed: 2026-12-23
+open: true
+note: "Pattern of rock salt, a = 4.880 Å, four formula units in a cell, density 1.372 g/cm³. The entry takes them from R. W. G. Wyckoff, Crystal Structures, volume 1, second edition, 1963, pages 85 to 237."
+uses:
+  I1/04: The edge of the cell of sodium hydride.

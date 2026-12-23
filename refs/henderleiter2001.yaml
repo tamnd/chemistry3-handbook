@@ -9,4 +9,7 @@ year: 2001
 pages: "1126"
 doi: 10.1021/ed078p1126
 open: false
-note: Only the abstract was read. The students were in their second year and had all the parts of hydrogen bonding in their courses. Some gave it to molecules that cannot have it.
+note: Only the abstract was read. Students who completed a year of organic chemistry were interviewed. Some had wrong ideas about which molecules can bring about hydrogen bonds.
+uses:
+  I1/04: Students who gave hydrogen bonds to molecules without them.
+  S14/10: Wrong ideas of students about which molecules can make hydrogen bonds.
