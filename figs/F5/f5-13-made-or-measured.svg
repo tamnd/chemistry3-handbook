@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-13-made-or-measured from figs/F5/f5-13-folder.py, function made; fig:onc-made -->
-<metadata id="m3-figure">{"name": "f5-13-made-or-measured", "source": "figs/F5/f5-13-folder.py", "function": "made", "labels": ["fig:onc-made"], "sha256": "cc3fe9fd1a00251d8c6dae94991cc0c96e5acd853b420e21a02d341c09d667c9", "kind": "drawing", "alt": "Two boxes. The left box is closed with a lock and holds readings, a notebook page and a program: a person measured or wrote them. The right box is open and holds a table and a plot with a broken edge: a program made them. An arrow with the word command leads from the left box to the right one, and another arrow from the right box to a bin."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-made-or-measured", "source": "figs/F5/f5-13-folder.py", "function": "made", "labels": ["fig:onc-made"], "sha256": "93416fad328a06e3c48d9ba8f4b01250460d5fdcc330e48133c1dc34633de39c", "kind": "drawing", "alt": "Two boxes. The left box is closed with a lock and holds readings, a notebook page and a program: a person measured or wrote them. The right box is open and holds a table and a plot with a broken edge: a program made them. An arrow with the word command leads from the left box to the right one, and another arrow from the right box to a bin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

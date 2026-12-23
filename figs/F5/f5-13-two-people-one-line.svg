@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f5-13-two-people-one-line from figs/F5/f5-13-history.py, function two; fig:onc-two-people -->
-<metadata id="m3-figure">{"name": "f5-13-two-people-one-line", "source": "figs/F5/f5-13-history.py", "function": "two", "labels": ["fig:onc-two-people"], "sha256": "58458733446aec19789847080ca1b4d31577b42f6bfe88661a5c168cb5330285", "kind": "drawing", "alt": "At the top one line of a program, dye := (end - absorbance) / 0.015. Two arrows go down from it. On the left you have added a comment with the unit, per micromole per litre. On the right An has made 0.0159 of the number. Both arrows end at one box with the word conflict and the sentence: the program stops, and two people talk."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-two-people-one-line", "source": "figs/F5/f5-13-history.py", "function": "two", "labels": ["fig:onc-two-people"], "sha256": "6f65a41579bddb287e15f791c7848f88cced5aa9078835a627b052d56f344dbf", "kind": "drawing", "alt": "At the top one line of a program, dye := (end - absorbance) / 0.015. Two arrows go down from it. On the left you have added a comment with the unit, per micromole per litre. On the right An has made 0.0159 of the number. Both arrows end at one box with the word conflict and the sentence: the program stops, and two people talk."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

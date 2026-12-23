@@ -170,4 +170,4 @@ def check(c):
     mid(c, x0, 3.95, "Monday", color=RAW)
     mid(c, x0 + 11 * p - 0.1, 3.95, "Friday", color=RAW)
     arrow(c, (x0 + 0.9, 3.95), (x0 + 11 * p - 0.95, 3.95), color="muted")
-    c.text((6.73, 0.4), STRUT + "The melting point of the fit: which step changed it?", color=RAW)
+    c.text((6.73, 0.4), STRUT + "The melting point from the fit: which step changed it?", color=RAW)

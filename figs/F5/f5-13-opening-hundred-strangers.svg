@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure f5-13-opening-hundred-strangers from figs/F5/f5-13-opening.py, function opening; fig:onc-opening -->
-<metadata id="m3-figure">{"name": "f5-13-opening-hundred-strangers", "source": "figs/F5/f5-13-opening.py", "function": "opening", "labels": ["fig:onc-opening"], "sha256": "1290f85d2d737106da282bc4a5e1284db7ce5d69d1634c079a981086b2564bca", "kind": "drawing", "alt": "A hundred squares in four rows of 25. The 25 squares of the top row are filled and have a tick: these programs ran to the end. The 75 squares below are empty and have a small cross: these programs stopped with an error."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-opening-hundred-strangers", "source": "figs/F5/f5-13-opening.py", "function": "opening", "labels": ["fig:onc-opening"], "sha256": "ee1cee1ab516304ef305d9431170569f82cdc9681bbc3e4cdc4ce752ff6d7808", "kind": "drawing", "alt": "A hundred squares in four rows of 25. The 25 squares of the top row are filled and have a tick: these programs ran to the end. The 75 squares below are empty and have a small cross: these programs stopped with an error."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

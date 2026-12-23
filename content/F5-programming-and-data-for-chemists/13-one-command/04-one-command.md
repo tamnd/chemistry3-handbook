@@ -14,7 +14,7 @@ The three plots of the paper, made again from the open readings. A: the mean rat
 
 Look at plot A in @fig:onc-paper. If you read $K_\mathrm{M}$ from the bent curve, as people do with first rates, you get 49 µmol/L. This is too much, because a mean over 49 seconds is not a first rate. Half of the dye was gone by then in the smallest runs. In plot C the law of the whole run is used, and from the same 18 dots come 29 µmol/L. That is the message of the paper in two numbers.
 
-We want more. The authors measured each run for more than a minute, two readings in each second, and used only a few of them. Our program fits the law to all the readings that we have.
+We want more. The authors measured each run for a minute or longer, two readings in each second, and used only a few of them. Our program fits the law to all the readings that we have.
 
 ::: figure fig:onc-eighteen {fig=f5-13-eighteen-runs width=1}
 All 18 runs and one pair of constants. The dots are readings, each second one is drawn. The curves are the law of the whole run with $K_\mathrm{M} = 30.2$ µmol/L and $V = 33.0$ µmol/L in a minute. Data: Frère, Verlaine and Matagne 2023 [@frere2023].
@@ -55,7 +55,7 @@ For each run it goes through all readings and keeps those with the right name. `
 The way back from one dot: the plot, the line in our table, the reading, and its line in the file. On the site you choose the dot. Data: Frère, Verlaine and Matagne 2023 [@frere2023].
 :::
 
-The program writes a small table beside its plots, `rates.csv`. It has a line for each dot, and the second number in it is the line of `readings.csv` where the reading stands. For run 403 it says `403,179,22.00,11.77,0.703`. That is the provenance of a dot, in three signs. No figure of a paper that you have seen had this, and it costs nothing.
+The program writes a small table beside its plots, `rates.csv`. It has a line for each dot, and the second number in it is a line of `readings.csv`: there stands the last reading before the 48.9 seconds. For run 403 it says `403,179,22.00,11.77,0.703`. That is the provenance of a dot, in three signs. No figure of a paper that you have seen had this, and it costs nothing.
 
 ## Six steps in a row {#sec:onc-chain}
 

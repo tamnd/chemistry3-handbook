@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure f5-13-find-the-day from figs/F5/f5-13-history.py, function find; fig:onc-find-the-day -->
-<metadata id="m3-figure">{"name": "f5-13-find-the-day", "source": "figs/F5/f5-13-history.py", "function": "find", "labels": ["fig:onc-find-the-day"], "sha256": "58458733446aec19789847080ca1b4d31577b42f6bfe88661a5c168cb5330285", "kind": "drawing", "alt": "Ten beads in a row, drawn four times below each other. Look 1 is at step 5, it prints 918 and is good, so steps 1 to 5 turn grey. Look 2 is at step 8, it prints 838 and is bad, so steps 9 and 10 turn grey. Look 3 is at step 7, bad. Look 4 is at step 6, good. Step 7 is left, and it is the one that changed the number."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-find-the-day", "source": "figs/F5/f5-13-history.py", "function": "find", "labels": ["fig:onc-find-the-day"], "sha256": "6f65a41579bddb287e15f791c7848f88cced5aa9078835a627b052d56f344dbf", "kind": "drawing", "alt": "Ten beads in a row, drawn four times below each other. Look 1 is at step 5, it prints 918 and is good, so steps 1 to 5 turn grey. Look 2 is at step 8, it prints 838 and is bad, so steps 9 and 10 turn grey. Look 3 is at step 7, bad. Look 4 is at step 6, good. Step 7 is left, and it is the one that changed the number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

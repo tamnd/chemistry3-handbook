@@ -98,7 +98,7 @@ def _table(name):
 
 @functools.cache
 def runs():
-    """One record for each run: name, line of its first reading, planned start, end, times t, absorbances a, dye s, and the dot."""
+    """One record for each run: name, line of the reading just before 48.9 s, planned start, end, times t, absorbances a, dye s, and the dot."""
     out = {}
     for r in _table("runs.csv"):
         out[r["run"]] = SimpleNamespace(name=r["run"], plan=float(r["start_uM"]), end=float(r["absorbance_end"]), endtext=r["absorbance_end"], t=[], a=[], line=0)
@@ -111,6 +111,8 @@ def runs():
         q.t = np.array(q.t)
         q.s = (q.end - np.array([float(a) for a in q.a])) / 0.015
         q.s0 = float(q.s[0])
+        q.near = int(np.searchsorted(q.t, AT)) - 1          # the place of the reading just before 48.9 s
+        q.line += q.near
         q.left = float(np.interp(AT, q.t, q.s))
         q.rate, q.log = (q.s0 - q.left) / (AT / 60), float(np.log(q.s0 / q.left)) / (AT / 60)
     r = out["403"]

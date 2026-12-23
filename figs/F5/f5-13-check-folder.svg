@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-13-check-folder from figs/F5/f5-13-folder.py, function check; fig:onc-check-folder -->
-<metadata id="m3-figure">{"name": "f5-13-check-folder", "source": "figs/F5/f5-13-folder.py", "function": "check", "labels": ["fig:onc-check-folder"], "sha256": "cc3fe9fd1a00251d8c6dae94991cc0c96e5acd853b420e21a02d341c09d667c9", "kind": "drawing", "alt": "A folder with the name melting-points and seven things in it: film.mp4, the film of the melting tubes; readings.csv, typed by hand from the film; fit.go, a program; note.txt, what happened on the day; table.txt, printed by fit.go; plot.svg, drawn by fit.go; and plot-with-arrow.svg, the plot, with an arrow that somebody put in with the mouse."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-check-folder", "source": "figs/F5/f5-13-folder.py", "function": "check", "labels": ["fig:onc-check-folder"], "sha256": "93416fad328a06e3c48d9ba8f4b01250460d5fdcc330e48133c1dc34633de39c", "kind": "drawing", "alt": "A folder with the name melting-points and seven things in it: film.mp4, the film of the melting tubes; readings.csv, typed by hand from the film; fit.go, a program; note.txt, what happened on the day; table.txt, printed by fit.go; plot.svg, drawn by fit.go; and plot-with-arrow.svg, the plot, with an arrow that somebody put in with the mouse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
