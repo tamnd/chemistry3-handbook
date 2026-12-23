@@ -1,0 +1,12 @@
+key: west1999
+type: article
+authors: [John B. West]
+title: "Barometric pressures on Mt. Everest: new data and physiological significance"
+journal: Journal of Applied Physiology
+volume: 86
+number: 3
+year: 1999
+pages: 1062-1066
+doi: 10.1152/jappl.1999.86.3.1062
+open: false
+note: "We read the abstract only. The pressure on the summit was 253 Torr in October 1981 and within about 1 Torr of it in 1997. In May and October it is 251 to 253 Torr. The abstract gives a formula for other heights, exp(6.63268 - 0.1112 h - 0.00149 h^2) in Torr with h in kilometres."

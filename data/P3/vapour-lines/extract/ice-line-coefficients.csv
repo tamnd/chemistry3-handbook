@@ -1,0 +1,17 @@
+equation,symbol,value
+melting,T,273.16
+melting,p,611.657
+melting,a1,0.119539337e7
+melting,a2,0.808183159e5
+melting,a3,0.333826860e4
+melting,b1,0.300000e1
+melting,b2,0.257500e2
+melting,b3,0.103750e3
+sublimation,T,273.16
+sublimation,p,611.657
+sublimation,a1,-0.212144006e2
+sublimation,a2,0.273203819e2
+sublimation,a3,-0.610598130e1
+sublimation,b1,0.333333333e-2
+sublimation,b2,0.120666667e1
+sublimation,b3,0.170333333e1

@@ -1,10 +1,10 @@
 key: iapws2011
 type: report
 authors: [IAPWS]
-title: "Revised Supplementary Release on Properties of Liquid Water at 0.1 MPa"
+title: "Revised Release on the Pressure along the Melting and Sublimation Curves of Ordinary Water Substance"
 publisher: International Association for the Properties of Water and Steam
-number: SR6-08(2011)
+number: R14-08(2011)
 year: 2011
-url: https://iapws.org/technical-guidance/release/LiquidWater
+url: https://iapws.org/technical-guidance/release/MeltSub
 open: true
-note: Short formulas for liquid water at normal pressure. Equation 7 and Table 5 give the viscosity from 253.15 to 383.15 K, with an uncertainty of 1 percent. Table 8 has check values at 298.15 K.
+note: Equation (1) is the pressure at which ice melts, from 251.165 K to 273.16 K, equation (6) the pressure of the vapour of ice. Table 1 has the triple points with the other ices, up to 355 K and 2216 MPa.
