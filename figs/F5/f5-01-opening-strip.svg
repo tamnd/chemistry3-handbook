@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-01-opening-strip from figs/F5/f5-01-opening.py, function opening; fig:hlo-opening -->
-<metadata id="m3-figure">{"name": "f5-01-opening-strip", "source": "figs/F5/f5-01-opening.py", "function": "opening", "labels": ["fig:hlo-opening"], "sha256": "16dcb9c1725e069bb39053006c008a587f85e87edefd8f463ee0fbdccd2a83e3", "kind": "drawing", "alt": "A strip of paper with seven boxes for the formula Ca(OH)2 lies under a sheet. The sheet has one slit, and only the capital letter H can be seen in it. The other six boxes are hidden. A question under the slit asks how many H there are."}</metadata>
+<metadata id="m3-figure">{"name": "f5-01-opening-strip", "source": "figs/F5/f5-01-opening.py", "function": "opening", "labels": ["fig:hlo-opening"], "sha256": "ec786b5f95d6ca80cd288103253cbfdba54e68ee73a3f0a3dff59da55b556b4f", "kind": "drawing", "alt": "A strip of paper with seven boxes for the formula Ca(OH)2 lies under a sheet. The sheet has one slit, and only the capital letter H can be seen in it. The other six boxes are hidden. A question under the slit asks how many H there are."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,8 +87,8 @@
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 206.11 -72.74 L 236.75 -72.74 L 236.75 -43.43 L 206.11 -43.43 Z M 206.11 -72.74 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 236.75 -72.74 L 267.4 -72.74 L 267.4 -43.43 L 236.75 -43.43 Z M 236.75 -72.74 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
 <path fill="#fffdf5" stroke-width="1.993" stroke="#1d4ed8" stroke-miterlimit="10" d="M 175.47 -74.86 L 206.11 -74.86 L 206.11 -41.3 L 175.47 -41.3 Z M 175.47 -74.86 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
-<path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-miterlimit="10" d="M 339.2 -58.08 L 353 -58.08 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
-<path fill="#6b7280" stroke-width="0.985" stroke="#6b7280" stroke-miterlimit="10" d="M 4.39 0 L 1.63 1 L 2.56 0 L 1.63 -1.01 Z M 4.39 0 " transform="matrix(0.996, 0, 0, -0.996, 341.091, 60.411)"/>
+<path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-miterlimit="10" d="M 356.52 -58.08 L 342.72 -58.08 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
+<path fill="#6b7280" stroke-width="0.985" stroke="#6b7280" stroke-miterlimit="10" d="M 4.38 0 L 1.63 1.01 L 2.56 0 L 1.63 -1 Z M 4.38 0 " transform="matrix(-0.996, 0, 0, 0.996, 335.469, 60.411)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="178.106" y="63.984"/>
 </g>
