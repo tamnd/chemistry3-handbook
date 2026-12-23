@@ -30,14 +30,14 @@ The game is for two people from eight years on, and it takes about 40 minutes. Y
 
 1. Draw round the cup on two sheets. The adult cuts out one of the two circles. It is the wheel. Draw one red spoke from its middle to its edge.
 2. The other circle is the road. Mark eight places on its edge, evenly, like the hours of a clock with eight hours. Number them from 0 at the top to 7, with the clock.
-3. The adult cuts five strips from a third sheet. Draw eight small circles in a row on each strip, and number them 0 to 7. These are the pictures of the film. Write A, B, C, D and E on the *back* of the strips.
+3. The adult cuts six strips from a third sheet. Draw eight small circles in a row on each strip, and number them 0 to 7. These are the pictures of the film. Write A, B, C, D, E and F on the *back* of the strips, and keep F for the end.
 
 **Play.**
 
 4. One of you is the *driver*. The other one is the *cinema* and looks away. Lay the wheel on the road with the spoke at place 0, and draw this spoke into picture 0 of strip A.
 5. Turn the wheel *with the clock* by one place, and draw the spoke into picture 1. Go on until the strip is full.
-6. Do the same for the other strips, always with the clock. For B go on by 6 places between two pictures, for C by 7, for D by 8 and for E by 4.
-7. Mix the strips and give them to the cinema, one after the other. The cinema runs a finger from picture 0 to picture 7, at an even pace, and says for each: with the clock, against it, or not at all. And how many places from one picture to the next?
+6. Do the same for the strips B to E, always with the clock. For B go on by 6 places between two pictures, for C by 7, for D by 8 and for E by 4.
+7. Mix the five strips and give them to the cinema, one after the other. The cinema runs a finger from picture 0 to picture 7, at an even pace, and says for each: with the clock, against it, or not at all. And how many places from one picture to the next?
 8. Fill in the table together. Then turn the strips over.
 
 | Strip | Turned between two pictures | The cinema says |
@@ -64,4 +64,4 @@ Now the same in numbers. Take a film with 24 pictures in a second. A wheel with 
 
 **It did not work?** If the cinema says "with the clock" for strip C, look whether each picture is one place behind the last: 0, 7, 6, 5. If the strip has 0, 1, 2, the wheel was turned against the clock.
 
-**Change one thing.** A real wheel has many spokes, and they all look alike. Give the wheel four spokes, all in pencil, and make strip F with two places between the pictures. What does the cinema say now, and at which speed does the trouble begin? (It stands still. With four equal spokes a quarter of a turn cannot be seen, so the trouble begins at an eighth.)
+**Change one thing.** A real wheel has many spokes, and they all look alike. Give the wheel four spokes, all in pencil, and fill strip F with two places between the pictures. What does the cinema say now, and at which speed does the trouble begin? (It stands still. With four equal spokes a quarter of a turn cannot be seen, so the trouble begins at an eighth.)

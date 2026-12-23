@@ -6,7 +6,7 @@ title: Spectra
 The record of a detector (above) and the spectrum that a program made from it (below). Both are computed for this chapter: a lamp with a broad glow and carbon dioxide in the way of the light. The places of the two gaps are measured ones [@nistco2vib2026], and their widths are invented.
 :::
 
-Take the lid off an infrared spectrometer, in your mind at least. You look for the part that sorts the light: a prism, or a plate with fine grooves. There is none. You find a lamp, a few mirrors and a detector. One of the mirrors slides a few millimetres back and forth, and that is all that ever moves.
+Think of an infrared spectrometer, and take its lid off in your mind only. You look for the part that sorts the light: a prism, or a plate with fine grooves. There is none. You find a lamp, a few mirrors and a detector. One of the mirrors slides a few millimetres back and forth, and that is all that ever moves.
 
 The detector writes one wavy line. In the middle stands a high burst, and to both sides ripples run out and get smaller. That is the upper curve of @fig:fou-opening. The lower one has two gaps, at 667 and at 2349 waves per centimetre, and a chemist reads them at once: carbon dioxide. Both curves come from the same 1024 numbers. The detector never saw the lower one.
 
