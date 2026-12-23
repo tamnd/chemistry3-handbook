@@ -31,11 +31,11 @@ func main() {
 }
 
 // region one
-// one prints a row: the formula of the record, our formula, the rings and the mass.
+// one prints a row: the two formulas, the rings and the mass.
 func one(name, record, line string) {
 	m, err := graph.Read(line)
 	if err != nil {
-		fmt.Println(name, "cannot be read:", err)
+		fmt.Println(name+":", err)
 		return
 	}
 	ours := graph.Formula(m)
@@ -49,7 +49,8 @@ func one(name, record, line string) {
 		fmt.Println(name, "cannot be weighed:", err)
 		return
 	}
-	fmt.Printf("%-24s %-10s %-10s %d %8.3f\n", name, record, ours, graph.Rings(m), mass)
+	row := "%-24s %-12s %-12s %d %8.3f\n"
+	fmt.Printf(row, name, record, ours, graph.Rings(m), mass)
 }
 
 // endregion

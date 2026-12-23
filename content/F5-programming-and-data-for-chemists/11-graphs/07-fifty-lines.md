@@ -19,11 +19,11 @@ ethanol C2H6O CCO
 **What the program does.** It reads the line and computes the formula with the functions of this chapter. Then it takes the molar mass from the parser of Chapter 1. It prints the formula of the record, its own formula, the number of rings and the mass in g/mol. It does *not* say whether the two formulas agree. That is your work.
 
 ```go file=examples/F5/cmd/11-fifty/main.go region=one
-// one prints a row of the lab: the formula of the record, our formula, the rings and the mass.
+// one prints a row: the two formulas, the rings and the mass.
 func one(name, record, line string) {
     m, err := graph.Read(line)
     if err != nil {
-        fmt.Println(name, "cannot be read:", err)
+        fmt.Println(name+":", err)
         return
     }
     ours := graph.Formula(m)
@@ -37,14 +37,64 @@ func one(name, record, line string) {
         fmt.Println(name, "cannot be weighed:", err)
         return
     }
-    fmt.Printf("%-24s %-10s %-10s %d %8.3f\n", name, record, ours, graph.Rings(m), mass)
+    row := "%-24s %-12s %-12s %d %8.3f\n"
+    fmt.Printf(row, name, record, ours, graph.Rings(m), mass)
 }
 ```
 
 **Do it.** With a computer, run `go run ./F5/cmd/11-fifty` from the folder `examples`. Without one, use the output here.
 
 ```text
-FIFTYOUT
+water                    H2O        H2O        0   18.015
+carbon-dioxide           CO2        CO2        0   44.009
+methane                  CH4        CH4        0   16.043
+propane                  C3H8       C3H8       0   44.097
+butane                   C4H10      C4H10      0   58.124
+ethanol                  C2H6O      C2H6O      0   46.069
+glycerol                 C3H8O3     C3H8O3     0   92.094
+propane-1-2-diol         C3H8O2     C3H8O2     0   76.095
+acetone                  C3H6O      C3H6O      0   58.080
+acetic-acid              C2H4O2     C2H4O2     0   60.052
+lactic-acid              C3H6O3     C3H6O3     0   90.078
+malic-acid               C4H6O5     C4H6O5     0  134.087
+citric-acid              C6H8O7     C6H8O7     0  192.123
+ethanedioic-acid         C2H2O4     C2H2O4     0   90.034
+benzoic-acid             C7H6O2     C7H6O2     1  122.123
+salicylic-acid           C7H6O3     C7H6O3     1  138.122
+stearic-acid             C18H36O2   C18H36O2   0  284.484
+hexadecan-1-ol           C16H34O    C16H34O    0  242.447
+tristearin               C57H110O6  C57H110O6  0  891.501
+urea                     CH4N2O     CH4N2O     0   60.056
+glycine                  C2H5NO2    C2H5NO2    0   75.067
+cysteine                 C3H7NO2S   C3H7NO2S   0  121.154
+edta                     C10H16N2O8 C10H16N2O8 0  292.244
+nicotinic-acid           C6H5NO2    C6H5NO2    1  123.111
+caffeine                 C8H10N4O2  C8H10N4O2  2  194.194
+paracetamol              C8H9NO2    C8H9NO2    1  151.165
+aspirin                  C9H8O4     C9H8O4     1  180.159
+ibuprofen                C13H18O2   C12H16O2   1  192.258
+diclofenac               C14H11Cl2NO2 C14H11Cl2NO2 2  296.147
+vanillin                 C8H8O3     C8H8O3     1  152.149
+maltol                   C6H6O3     C6H6O3     1  126.111
+benzaldehyde             C7H6O      C7H6O      1  106.124
+eugenol                  C10H12O2   C10H12O2   1  164.204
+thymol                   C10H14O    C10H14O    1  150.221
+menthol                  C10H20O    C10H20O    1  156.269
+camphor                  C10H16O    C10H16O    2  152.237
+limonene                 C10H16     C10H16     1  136.238
+carvone cannot be read: position 3: the ring number 1 waits here for a second 1, and none comes
+eucalyptol               C10H18O    C10H18O    2  154.253
+2-phenylethanol          C8H10O     C8H10O     1  122.167
+methyl-salicylate        C8H8O3     C8H8O3     1  152.149
+3-methylbutyl-ethanoate  C7H14O2    C7H14O2    0  130.187
+ethyl-butanoate          C6H12O2    C6H12O2    0  116.160
+ethyl-acetate            C4H8O2     C4H8O2     0   88.106
+2-phenoxyethan-1-ol      C8H10O2    C8H10O2    1  138.166
+methylparaben            C8H8O3     C8H8O3     1  152.149
+bht                      C15H24O    C15H24O    1  220.356
+avobenzone               C20H22O3   C20H22O3   2  310.393
+octocrylene              C24H27NO2  C24H27NO2  2  361.485
+tocopheryl-acetate       C31H52O3   C31H52O3   2  472.754
 ```
 
 1. Go down the list with a ruler and compare the two formulas. Mark the row in which they differ, and the row that cannot be read.

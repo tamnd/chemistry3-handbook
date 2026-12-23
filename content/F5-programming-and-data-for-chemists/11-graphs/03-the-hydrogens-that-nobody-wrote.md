@@ -142,10 +142,10 @@ Note what happened here. In Chapter 1 a formula went in and a list of atoms came
 
 The table has the numbers for atoms *without a charge*, and for *most* molecules. In the ammonium group $\ce{-NH3+}$ of an amino acid in water, nitrogen has four bonds. SMILES then uses square brackets, and in them the hydrogens are written: `[NH3+]CC(=O)[O-]`. Our small reader refuses this line at the first sign. That is better than a guess.
 
-It also refuses an atom with too many bonds:
+It also refuses an atom with too many bonds. For `CC(C)(C)(C)C` the message is:
 
 ```text
-CC(C)(C)(C)C cannot be read: position 2: this C has 5 bonds, more than C has in most molecules
+position 2: this C has 5 bonds, more than C has in most molecules
 ```
 
 But it cannot see that a letter was forgotten. If you leave out a `C` in a long chain, each atom still gets its hydrogens, and the formula is clean. It is only the formula of another molecule. The rule fills up whatever you give it.

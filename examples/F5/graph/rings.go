@@ -11,6 +11,9 @@ func walk(near [][]int, atom int, seen []bool) {
 	}
 }
 
+// endregion
+
+// region pieces
 // Pieces counts how often a walk must start until each atom has a mark.
 func Pieces(m Molecule) int {
 	near := Neighbours(m)

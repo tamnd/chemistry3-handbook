@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure f5-11-opening-line-and-rings from figs/F5/f5-11-opening.py, function opening; fig:gph-opening -->
-<metadata id="m3-figure">{"name": "f5-11-opening-line-and-rings", "source": "figs/F5/f5-11-opening.py", "function": "opening", "labels": ["fig:gph-opening"], "sha256": "1831ed1f4b9b9266a0a1ee84c86072692d8d5eb20319fbfac4720619a460e0c9", "kind": "drawing", "alt": "Above, cholesterol as one line of 47 letters, digits and signs. Below, the same molecule as a line drawing: four rings that lie side by side, three with six corners and one with five, an OH group on the left and a chain with branches on the right."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-opening-line-and-rings", "source": "figs/F5/f5-11-opening.py", "function": "opening", "labels": ["fig:gph-opening"], "sha256": "2ba3d4550d754d485e8858753c43e9165c36133801aa343ec6d5942578f57a81", "kind": "drawing", "alt": "Above, cholesterol as one line of 47 letters, digits and signs. Below, the same molecule as a line drawing: four rings that lie side by side, three with six corners and one with five, an OH group on the left and a chain with branches on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

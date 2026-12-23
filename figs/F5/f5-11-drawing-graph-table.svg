@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f5-11-drawing-graph-table from figs/F5/f5-11-opening.py, function three_times; fig:gph-drawing-graph-table -->
-<metadata id="m3-figure">{"name": "f5-11-drawing-graph-table", "source": "figs/F5/f5-11-opening.py", "function": "three_times", "labels": ["fig:gph-drawing-graph-table"], "sha256": "7dee87e712b42eed54b4d9ab1e95575a35f62b9ddb2bdb5b0afdf41b98f4fbcc", "kind": "drawing", "alt": "Ethanol three times. Left, the line drawing: a corner, an end and the letters OH. In the middle three discs with C, C and O in a chain, with the numbers 1, 2 and 3 beside them. Right, a table: atom 1 C has the neighbour 2, atom 2 C has 1 and 3, atom 3 O has 2."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-drawing-graph-table", "source": "figs/F5/f5-11-opening.py", "function": "three_times", "labels": ["fig:gph-drawing-graph-table"], "sha256": "2ba3d4550d754d485e8858753c43e9165c36133801aa343ec6d5942578f57a81", "kind": "drawing", "alt": "Ethanol three times. Left, the line drawing: a corner, an end and the letters OH. In the middle three discs with C, C and O in a chain, with the numbers 1, 2 and 3 beside them. Right, a table: atom 1 C has the neighbour 2, atom 2 C has 1 and 3, atom 3 O has 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,6 +10,7 @@ import (
 )
 
 func main() {
+	fmt.Println("first the round, then the numbers of the atoms in the order of the line")
 	rounds("ethanol", "CCO", 2)
 	rounds("dimethyl ether", "COC", 2)
 	rounds("2-methylbutane", "CC(C)CC", 3)
@@ -44,7 +45,7 @@ func rounds(name, line string, n int) {
 	fmt.Println(name, line)
 	numbers := graph.First(m)
 	for i := 0; i <= n; i++ {
-		fmt.Println("  round", i, numbers)
+		fmt.Println(i, numbers)
 		numbers = graph.Round(m, numbers)
 	}
 }

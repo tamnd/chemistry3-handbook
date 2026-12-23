@@ -100,13 +100,30 @@ func Round(m Molecule, numbers []int) []int {
 ```text
 go run ./F5/cmd/11-numbers
 
-NUMBERSOUT
+ethanol CCO
+  round 0 [1 2 1]
+  round 1 [2 2 2]
+  round 2 [2 4 2]
+dimethyl ether COC
+  round 0 [1 2 1]
+  round 1 [2 2 2]
+  round 2 [2 4 2]
+2-methylbutane CC(C)CC
+  round 0 [1 3 1 2 1]
+  round 1 [3 4 3 4 2]
+  round 2 [4 10 4 6 4]
+  round 3 [10 14 10 14 6]
+cholesterol CC(C)CCCC(C)C1CCC2C1(CCC3C2CC=C4C3(CCC(C4)O)C)C
+  round 0 [1 3 1 2 2 2 3 1 3 2 2 3 4 2 2 3 3 2 2 3 4 2 2 3 2 1 1 1]
+  round 1 [3 4 3 5 4 5 6 3 9 5 5 9 9 6 5 9 8 5 5 8 9 6 5 5 6 3 4 4]
+  round 2 [4 11 4 8 10 10 17 6 20 14 14 22 28 14 15 22 23 13 13 20 27 14 11 14 13 5 9 9]
+  round 3 [11 16 11 21 18 27 36 17 59 34 36 65 65 43 36 65 57 36 33 53 65 38 28 29 34 14 27 28]
 ```
 
 The first numbers of ethanol and of dimethyl ether are the same, 1, 2, 1. So numbers alone are not enough, and rule 4 says: compare them *with the symbols*. `Labels` writes `C1`, `C2`, `O1` for ethanol, and `C1`, `C1`, `O2` for the ether. `slices.Sort` puts texts in the order of the alphabet, and so the order of the atoms in the line plays no part any more.
 
 ```go file=examples/F5/graph/same.go region=differ
-// Labels writes the letter of each atom with its number, in one order for every molecule.
+// Labels writes the letter of each atom with its number, and sorts them.
 func Labels(m Molecule, numbers []int) []string {
     labels := []string{}
     for i, atom := range m.Atoms {
@@ -131,7 +148,10 @@ func Differ(a, b Molecule, rounds int) bool {
 ```
 
 ```text
-DIFFEROUT
+do these two differ after ten rounds?
+CCO COC true
+CCO OCC false
+C1CCC2CCCCC2C1 C1CCCC1C1CCCC1 false
 ```
 
 **Break it.** Write the new number into the old slice at once. Then atom 2 already uses the new number of atom 1. The numbers now depend on the order of the atoms in the line, and `CCO` and `OCC` get different ones. The program says "different" for one molecule. The two bottles from the start arrive again.

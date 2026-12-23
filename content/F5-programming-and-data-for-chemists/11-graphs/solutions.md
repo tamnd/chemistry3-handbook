@@ -26,7 +26,7 @@ title: Solutions
 :::
 
 ::: answer chk:bonds-minus-atoms
-1. A has 5 points and 5 lines: one ring. B has 4 points and 6 lines: three rings. C has 7 points and 6 lines: no ring, although it looks closed.
+1. A has 5 points and 5 lines: one ring. B has 4 points and 6 lines: three rings. C has 7 points and 6 lines: no ring, although it nearly closes.
 2. $19 - 17 + 1 = 3$.
 3. The number of bonds that you can take away cannot be below zero. So one of the three numbers is wrong: a bond is missing in the list, or the pieces were counted wrongly, for example with a plain 1 for a graph in three pieces.
 4. It uses 22 bonds, one less than there are atoms. Two are left over, one for each ring.

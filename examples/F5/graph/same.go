@@ -29,7 +29,7 @@ func Round(m Molecule, numbers []int) []int {
 // endregion
 
 // region differ
-// Labels writes the letter of each atom with its number, in one order for every molecule.
+// Labels writes the letter of each atom with its number, and sorts them.
 func Labels(m Molecule, numbers []int) []string {
 	labels := []string{}
 	for i, atom := range m.Atoms {

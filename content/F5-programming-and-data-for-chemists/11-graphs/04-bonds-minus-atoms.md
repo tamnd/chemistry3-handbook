@@ -39,7 +39,15 @@ func walk(near [][]int, atom int, seen []bool) {
         }
     }
 }
+```
 
+`seen` has one box for each atom, and `true` is the chalk mark. Follow it with ethanol. `walk` at atom 1 marks it and finds atom 2 without a mark. So `walk` begins at atom 2, marks it, and skips atom 1, because it has a mark. It goes to atom 3, marks it and finds nothing new. Then the three calls end, the last one first.
+
+Will it always come to an end? Yes. Each call marks an atom that had no mark, and there are only so many atoms. If you leave out the line `seen[atom] = true`, the program walks from atom 1 to atom 2 and back to atom 1, on and on, until the memory for the pile is full and Go stops it.
+
+The second function counts the pieces:
+
+```go file=examples/F5/graph/rings.go region=pieces
 // Pieces counts how often a walk must start until each atom has a mark.
 func Pieces(m Molecule) int {
     near := Neighbours(m)
@@ -54,10 +62,6 @@ func Pieces(m Molecule) int {
     return pieces
 }
 ```
-
-`seen` has one box for each atom, and `true` is the chalk mark. Follow it with ethanol. `walk` at atom 1 marks it and finds atom 2 without a mark. So `walk` begins at atom 2, marks it, and skips atom 1, because it has a mark. It goes to atom 3, marks it and finds nothing new. Then the three calls end, the last one first.
-
-Will it always come to an end? Yes. Each call marks an atom that had no mark, and there are only so many atoms. If you leave out the line `seen[atom] = true`, the program walks from atom 1 to atom 2 and back to atom 1, on and on, until the memory for the pile is full and Go stops it.
 
 `Pieces` begins a walk, looks for an atom without a mark, and begins again there. It counts how often it had to begin. For one molecule that is one time. For a line with a dot it is more.
 
@@ -151,7 +155,15 @@ go run ./F5/cmd/11-rings
 ```
 
 ```text
-RINGSOUT
+ethanol      C2H6O       3 atoms  2 bonds 0 rings  0 bonds in rings
+benzene      C6H6        6 atoms  6 bonds 1 rings  6 bonds in rings
+menthol      C10H20O    11 atoms 11 bonds 1 rings  6 bonds in rings
+vitamin C    C6H8O6     12 atoms 12 bonds 1 rings  5 bonds in rings
+naphthalene  C10H8      10 atoms 11 bonds 2 rings 11 bonds in rings
+caffeine     C8H10N4O2  14 atoms 15 bonds 2 rings 10 bonds in rings
+sucrose      C12H22O11  23 atoms 24 bonds 2 rings 11 bonds in rings
+adamantane   C10H16     10 atoms 12 bonds 3 rings 12 bonds in rings
+cholesterol  C27H46O    28 atoms 31 bonds 4 rings 20 bonds in rings
 ```
 
 In cholesterol 20 of the 31 bonds are in rings. In naphthalene and in adamantane it is all of them.
