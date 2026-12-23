@@ -26,7 +26,7 @@ One molecule of glucose in the form of a ring. In water almost all glucose molec
 
 Six carbons, twelve hydrogens, six oxygens. Add what they weigh, as in @fig:mol-molar-mass-from-formula, and read the sum in grams:
 
-$$ M = 6 \times 12.011 + 12 \times 1.008 + 6 \times 15.999 = \qty{180.156}{g/mol}. $$
+$$ M = 6 \times \qty{12.011}{} + 12 \times \qty{1.008}{} + 6 \times \qty{15.999}{} = \qty{180.156}{g/mol}. $$
 
 ::: figure fig:mol-molar-mass-from-formula {fig=p1-02-molar-mass-from-formula width=1}
 The molar mass of glucose, taken apart. Above, one ball for each atom of the molecule. Below, the mass that each element brings to one mole. The twelve hydrogens are half of the atoms, and they are almost lost in the bar.
@@ -72,9 +72,9 @@ An analysis by burning, simplified. The numbers are those of 1928 [@szentgyorgyi
 The sample of the crystals weighed 4.600 mg. It gave 6.865 mg of $\ce{CO2}$ and 1.97 mg of water [@szentgyorgyi1928]. How much carbon, hydrogen and oxygen were in it?
 
 One mole of $\ce{CO2}$ is 44.009 g, and 12.011 g of it is carbon. So the carbon was
-$$ m(\ce{C}) = \qty{6.865}{mg} \times \frac{12.011}{44.009} = \qty{1.874}{mg}. $$
+$$ m(\ce{C}) = \qty{6.865}{mg} \times \frac{\qty{12.011}{}}{\qty{44.009}{}} = \qty{1.874}{mg}. $$
 In the same way the hydrogen was
-$$ m(\ce{H}) = \qty{1.97}{mg} \times \frac{2.016}{18.015} = \qty{0.220}{mg}. $$
+$$ m(\ce{H}) = \qty{1.97}{mg} \times \frac{\qty{2.016}{}}{\qty{18.015}{}} = \qty{0.220}{mg}. $$
 The laboratory found no nitrogen, sulfur, chlorine or phosphorus. What is left must be oxygen: $4.600 - 1.874 - 0.220 = 2.506$ mg. As shares of 4.600 mg this makes 40.7 percent carbon, 4.8 percent hydrogen and 54.5 percent oxygen.
 :::
 
