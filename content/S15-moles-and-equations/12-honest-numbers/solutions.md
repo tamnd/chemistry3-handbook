@@ -158,7 +158,7 @@ The gas in the liquid, the gas over the liquid and the vapour must get much shor
 :::
 
 ::: solution exr:sig-ten-times-better
-The readings have 0.01 g, less than 0.026 g. The gas in the liquid has up to 0.15 g, and the gas in the cup up to 0.24 g. Both are far too long. Less vinegar holds less gas, as long as there is enough acid. A wide, low cup and a longer wait let the gas over the liquid go. But a longer wait gives more vapour, so the blank cup becomes more important. One can also measure what stays, and correct for it. The prediction has 1 percent of its own from the 5.0 g, so the soda must be weighed to 0.01 g. A scale with steps of 0.001 g makes the bar of the readings shorter. This is the shortest one already, and the long bars stay as they are.
+The readings have 0.01 g, less than 0.026 g. The gas in the liquid has up to 0.15 g, and the gas in the cup up to 0.24 g. Both are far too long. A lid is no answer: gas in a closed vessel can burst it, and with the gas still inside there is no loss to weigh. Less vinegar holds less gas, as long as there is enough acid. A wide, low cup and a longer wait let the gas over the liquid go. But a longer wait gives more vapour, so the blank cup becomes more important. One can also measure what stays, and correct for it. The prediction has 1 percent of its own from the 5.0 g, so the soda must be weighed to 0.01 g. A scale with steps of 0.001 g makes the bar of the readings shorter. This is the shortest one already, and the long bars stay as they are.
 :::
 
 ::: answer exr:sig-two-classes

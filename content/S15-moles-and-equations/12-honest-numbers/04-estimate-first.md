@@ -39,7 +39,7 @@ There is an even quicker check. Ask what the answer can never be.
 Four answers from a test. Two of them are impossible, and you need no calculator to find them.
 :::
 
-- A number of molecules in a drop must be large. 1.7 × 10⁻²¹ is less than one molecule. Somebody wrote a minus sign too many in the power of ten.
+- A drop holds many molecules, so their number must be large. 1.7 × 10⁻²¹ is less than one molecule. Somebody wrote a minus sign too many in the power of ten.
 - A reaction gives at most what the equation promises. A percent yield of 140 percent means that the product is wet or not pure, or that the sum is wrong. No atoms were made.
 - 10.0 g of table salt are less than one mole, because a mole has 58 g. So 0.171 mol can be right.
 - A litre of water has 1000 g, and a mole has 18 g. So there are more than 10 mol and fewer than 100 mol, and 55.5 mol can be right.

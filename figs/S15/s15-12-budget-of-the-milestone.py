@@ -13,7 +13,10 @@ ROWS = (("the two readings", -0.01, 0.01), ("gas in the liquid", -0.15, 0.0), ("
              "over the liquid goes up to 0.24 to the left. Water vapour has an arrow to the right with the words the blank cup measures it."))
 def draw(c):
     page(c, FULL, 1.75)
-    x = line(c, 4.2, 12.0, 0.75, -0.25, 0.15, (-0.20, -0.10, 0.0, 0.10), more=0.15)
+    x = line(c, 4.2, 12.0, 0.75, -0.25, 0.15, (0.0, 0.10), more=0.15)
+    for v in (0.20, 0.10):
+        c.segment((x(-v), 0.66), (x(-v), 0.84), width=0.8)
+        c.text((x(-v), 0.39), STRUT + f"\u2212{v:.2f}")
     c.segment((x(0), 0.75), (x(0), 4.2), width=1.0)
     for k, (words, lo, hi) in enumerate(ROWS):
         y = 3.85 - 0.8 * k

@@ -22,11 +22,11 @@ You need a syringe that holds 5 mL or 10 mL, a glass with about 50 mL of water, 
 
 Read this first. The danger is a small battery, a wet floor, and a small thing in the mouth of a child.
 
-- **Who:** a reader can do this alone. No child under six years is in the room.
+- **Who:** one reader can do this. No child under six years is in the room.
 - **The syringe:** it is new or from the kit, and it never had a needle. If there is a small cap on its tip, take the cap off and put it into the bin at once, because a small child can choke on it. Write "lab" on the syringe.
 - **How much:** at most 50 mL of water from the tap, and nothing else. Nobody drinks from the glass or the cup of this lab.
 - **The wet floor:** wipe up a spill at once, because a wet floor is slippery. Work in the middle of a table and not at its edge.
-- **The scale:** it stays dry, because water can spoil it. It can have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
+- **The scale:** it stays dry, because water can spoil it. It can have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab an adult puts the scale where no small child can reach it.
 - **Eyes:** safety glasses are not needed for a few drops of clean water. Point the syringe down into the cup, and never at a face.
 - **Throw away:** the water goes into the sink. The syringe stays with the things of the lab, out of the reach of children. It never goes back to the medicines.
 - **If something goes wrong:** when a child may have swallowed a battery, call the emergency number of your country at once. Do not make the child vomit. When a child chokes and cannot breathe, call the emergency number at once too. Write it here before you start: ______
@@ -85,7 +85,7 @@ The last line gives the *mean* drop. It does not say that all drops are equal. Y
 
 These are the causes that we expect, because nobody has sent us a result yet.
 
-- **The display does not move for one drop.** Some scales take very small changes for a drift and swallow them. Let five drops fall quickly, and begin again from there.
+- **The display does not move for one drop.** Some scales take small slow changes for a drift and swallow them. Let five drops fall quickly, and begin again from there.
 - **The water runs in a stream.** You press too fast. Turn the piston a little while you press.
 - **The mass gets smaller while you wait.** Water evaporates. Work on without long breaks, and keep the scale out of the sun.
 - **You lost count.** Then the hundred is no longer a counted number, and it has a width. One drop too many is 1 percent. This is five times as much as the width of the scale.
@@ -93,5 +93,5 @@ These are the causes that we expect, because nobody has sent us a result yet.
 ## Change one thing
 
 - Hold the syringe at a slant. Are the drops heavier or lighter? How many drops do you need to be sure?
-- Use very cold water. Decide first how large a difference you could see with a hundred drops.
+- Use cold water from the fridge. Decide first how large a difference you could see with a hundred drops.
 - How many drops would you have to count, if your scale had steps of 1 g and you wanted one drop to 1 percent?

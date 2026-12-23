@@ -21,7 +21,7 @@ def views(see, do, symbols):
     see.path([(5.0, 7.7), (5.35, 6.95), (5.0, 6.6), (4.65, 6.95)], closed=True, color=WATER, width=0.8, fill=tint(WATER, 0.5))
     see.text((5.0, 0.8), "one drop of water", pos="center")
     v = ch.box(do, 0.7, 2.2, 9.3, 7.7)
-    ch.fill(do, v, {"H2O": 12}, r=0.42, state="liquid", seed=12)
+    ch.fill(do, v, {"H2O": 12}, r=0.40, state="liquid", seed=6)
     do.text((5.0, 1.2), "molecules of water", pos="center")
     symbols.label((5.0, 7.1), r"N = \frac{m}{M}\,N_{\mathrm{A}}", pos="center")
     symbols.label((5.0, 4.9), r"\approx \frac{0.05}{20} \times 6 \times 10^{23}", pos="center")

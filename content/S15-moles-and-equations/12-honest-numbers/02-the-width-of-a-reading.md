@@ -70,7 +70,7 @@ A prediction on top and three results of 2.50 g with three widths. With ±0.01 g
 
 - **The bands meet.** The two numbers agree as well as anybody can tell. You have no reason to look for a mistake. This does not show that the sum is right.
 - **The bands stay apart.** Something is there that you have not counted. It can be a slip, a wrong idea, or a thing in the cup that you forgot.
-- **The bands meet, and one of them is very wide.** Then you have learned little. Take a finer scale, or more soda.
+- **The bands meet, and one of them is much wider than the other.** Then you have learned little. Take a finer scale. More soda is not the way here, because 5 g is the most for this cup.
 
 So a doubt is a help. Without the two widths you could not even say if 2.5 and 2.6 agree.
 

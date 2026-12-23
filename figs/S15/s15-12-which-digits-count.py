@@ -17,7 +17,7 @@ def draw(c):
     for x, digits, a, b, words in CELLS:
         left = x - STEP * (len(digits) - 1) / 2 - (0.55 if len(digits) == 1 else 0)
         for k, d in enumerate(digits):
-            c.text((left + STEP * k, 1.65), d, size="Large")
+            c.text((left + STEP * k, 1.65), STRUT + d, size="Large")
         c.rounded_rect(left + STEP * a - 0.19, 1.3, left + STEP * (b - 1) + 0.19, 2.0, 0.06, color=SAID, width=1.4)
         if len(digits) == 1:
             c.label((left + 0.3, 1.68), r"\times\, 10^{2}", pos="right", size="Large")

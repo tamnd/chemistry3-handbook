@@ -17,7 +17,7 @@ def draw(c):
     left, end = 0.6, 0.6 + 12 * CM
     c.path([(left, 2.0), (end - 0.7, 2.0), (end, 2.25), (end - 0.7, 2.5), (left, 2.5)], closed=True, width=0.9, fill=tint(SAID, 0.6))
     c.path([(end - 0.2, 2.18), (end, 2.25), (end - 0.2, 2.32)], closed=True, width=0.6, fill="ink")
-    c.segment((end, 1.2), (end, 3.3), color=MARK, width=0.8, dash="dashed")
+    c.segment((end, 1.0), (end, 3.0), color=MARK, width=0.8, dash="dashed")
     c.path([(left, 2.7), (left + 13.4 * CM, 2.7), (left + 13.4 * CM, 3.7), (left, 3.7)], closed=True, width=0.9)
     c.path([(left, 0.8), (left + 13.4 * CM, 0.8), (left + 13.4 * CM, 1.8), (left, 1.8)], closed=True, width=0.9)
     for k in range(1, 14):

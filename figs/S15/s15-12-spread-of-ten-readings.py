@@ -19,7 +19,7 @@ def draw(c):
     band(c, x(min(LOSSES)), x(max(LOSSES)), 1.5, SEEN, 1.0)
     for k, m in enumerate(LOSSES):
         c.circle((x(m), 1.25 + 0.36 * LOSSES[:k].count(m)), 0.1, color=SEEN, fill=SEEN, width=0.4)
-    c.segment((x(MEAN), 0.85), (x(MEAN), 2.6), width=1.6)
+    c.segment((x(MEAN), 1.42), (x(MEAN), 2.6), width=1.6)
     c.text((x(MEAN), 2.95), STRUT + "mean, 2.47")
     c.segment((x(2.62), 0.85), (x(2.62), 2.6), color=SAID, width=1.4, dash="dashed")
     c.text((x(2.62), 2.95), STRUT + "from the sum, 2.62")

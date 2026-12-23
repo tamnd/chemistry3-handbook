@@ -47,7 +47,7 @@ A piece of metal has the mass 54.0 g ± 0.1 g. It pushes the water in a cylinder
 :::
 
 ::: exercise exr:sig-half-a-gram-of-gas {level=2 kind=derivation}
-A reader puts 1.0 g of baking soda into plenty of vinegar and wants to see the loss on a scale with steps of 0.1 g. (a) Which loss does the sum of Chapter 6 promise? (b) Draw the two readings with their half steps, as in @fig:sig-difference-adds-widths. What is the half width of the loss in percent? (c) Write $d$ for the step of a scale and $L$ for the loss. Show that the half width in percent is $100\,d/L$. (d) How many grams of loss give 5 percent, and how much soda is that?
+This is a sum on paper. A reader puts 1.0 g of baking soda into plenty of vinegar and wants to see the loss on a scale with steps of 0.1 g. (a) Which loss does the sum of Chapter 6 promise? (b) Draw the two readings with their half steps, as in @fig:sig-difference-adds-widths. What is the half width of the loss in percent? (c) Write $d$ for the step of a scale and $L$ for the loss. Show that the half width in percent is $100\,d/L$. (d) How many grams of loss give 5 percent, and how much soda is that?
 :::
 
 ::: exercise exr:sig-rust-rounded {level=2 kind=computation}
@@ -79,7 +79,7 @@ In Chapter 7 the line of the five cups has its corner at 3.51 g of baking soda f
 :::
 
 ::: exercise exr:sig-ten-times-better {level=3 kind=derivation}
-You want to make the milestone lab ten times better: the loss should fit the sum within 1 percent, and not within 10. Use @fig:sig-budget-of-the-milestone. Which bars must get shorter, and which one is short enough? Name for each long bar a change that would help. Why does a scale with steps of 0.001 g alone change nothing?
+This is a plan on paper. You want to make the milestone lab ten times better: the loss should fit the sum within 1 percent, and not within 10. Use @fig:sig-budget-of-the-milestone. Which bars must get shorter, and which one is short enough? Name for each long bar a change that would help. The cup stays open in your plan, because gas in a closed vessel can burst it. Why does a scale with steps of 0.001 g change nothing when the rest stays as it is?
 :::
 
 ::: exercise exr:sig-two-classes {level=3 kind=data views=true}
