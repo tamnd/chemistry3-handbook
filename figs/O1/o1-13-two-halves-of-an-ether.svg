@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="224.72pt" viewBox="0 0 386.72 224.72">
 <!-- figure o1-13-two-halves-of-an-ether from figs/O1/o1-13-two-halves-of-an-ether.py, function two_halves; fig:oxy-two-halves -->
-<metadata id="m3-figure">{"name": "o1-13-two-halves-of-an-ether", "source": "figs/O1/o1-13-two-halves-of-an-ether.py", "function": "two_halves", "labels": ["fig:oxy-two-halves"], "sha256": "8fde84aa6e29c88bdae04356f0d3a579643a17bef3f5934bb60708ee7203d0d9", "kind": "mechanism", "alt": "Two plans. Upper: methoxide takes a proton from a methyl group of 2-bromo-2-methylpropane, and 2-methylpropene, methanol and bromide form. Lower: the ion of 2-methylpropan-2-ol comes to the carbon atom of bromomethane, and 2-methoxy-2-methylpropane and bromide form."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-two-halves-of-an-ether", "source": "figs/O1/o1-13-two-halves-of-an-ether.py", "function": "two_halves", "labels": ["fig:oxy-two-halves"], "sha256": "7a118361377e5da69cd99e4d4030db1d4b254a9dccc9e6e73dc08e181ab253b0", "kind": "mechanism", "alt": "Two plans. Upper: methoxide takes a proton from a methyl group of 2-bromo-2-methylpropane, and 2-methylpropene, methanol and bromide form. Lower: the ion of 2-methylpropan-2-ol comes to the carbon atom of bromomethane, and 2-methoxy-2-methylpropane and bromide form."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

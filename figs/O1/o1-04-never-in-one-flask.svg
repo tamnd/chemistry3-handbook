@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure o1-04-never-in-one-flask from figs/O1/o1-04-never-in-one-flask.py, function never_in_one_flask; fig:psh-one-flask -->
-<metadata id="m3-figure">{"name": "o1-04-never-in-one-flask", "source": "figs/O1/o1-04-never-in-one-flask.py", "function": "never_in_one_flask", "labels": ["fig:psh-one-flask"], "sha256": "c9dbe1133751409f1b475c01867f0391b94cf433fef33f215e6cd526ad9af2d1", "kind": "drawing", "alt": "Two boxes with a cross between them. A flask with acid: the oxonium ion, a protonated alcohol, a carbon atom with a plus sign, and water, alcohol and chloride. A flask with a strong base: hydroxide, an alkoxide ion, the amide ion, and alcohol and ammonia. Below: oxonium and hydroxide give water with K of 10 to the 14, and oxonium and the amide ion give water and ammonia with K of 10 to the 35."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-never-in-one-flask", "source": "figs/O1/o1-04-never-in-one-flask.py", "function": "never_in_one_flask", "labels": ["fig:psh-one-flask"], "sha256": "47daef9b3fbe9e863a5bb6ee9edb3a0cf5d73b1e4110c5015bead14e9d77b720", "kind": "drawing", "alt": "Two boxes with a cross between them. A flask with acid: the oxonium ion, a protonated alcohol, a carbon atom with a plus sign, and water, alcohol and chloride. A flask with a strong base: hydroxide, an alkoxide ion, the amide ion, and alcohol and ammonia. Below: oxonium and hydroxide give water with K of 10 to the 14, and oxonium and the amide ion give water and ammonia with K of 10 to the 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

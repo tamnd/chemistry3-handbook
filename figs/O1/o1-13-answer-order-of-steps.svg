@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-13-answer-order-of-steps from figs/O1/o1-13-answer-order-of-steps.py, function answer; fig:oxy-answer-order -->
-<metadata id="m3-figure">{"name": "o1-13-answer-order-of-steps", "source": "figs/O1/o1-13-answer-order-of-steps.py", "function": "answer", "labels": ["fig:oxy-answer-order"], "sha256": "552eea97676c207ad5ac673e7b75818e02ec3f90109b57fbba6edc087bb943a8", "kind": "structure", "alt": "Three rows. The first works: but-1-ene, card B, butan-1-ol, card C, butyl tosylate, card A, 1-methoxybutane. In the second card C comes first, and but-1-ene stays. In the third card B gives butan-1-ol, and then card A does nothing."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-answer-order-of-steps", "source": "figs/O1/o1-13-answer-order-of-steps.py", "function": "answer", "labels": ["fig:oxy-answer-order"], "sha256": "b710adcae5d408de66ee661176c8f4213b3529d8434ff406f738cf809c098ca1", "kind": "structure", "alt": "Three rows. The first works: but-1-ene, card B, butan-1-ol, card C, butyl tosylate, card A, 1-methoxybutane. In the second card C comes first, and but-1-ene stays. In the third card B gives butan-1-ol, and then card A does nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

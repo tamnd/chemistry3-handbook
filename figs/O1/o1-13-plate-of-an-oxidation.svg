@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o1-13-plate-of-an-oxidation from figs/O1/o1-13-plate-of-an-oxidation.py, function plates; fig:oxy-plate-over-time -->
-<metadata id="m3-figure">{"name": "o1-13-plate-of-an-oxidation", "source": "figs/O1/o1-13-plate-of-an-oxidation.py", "function": "plates", "labels": ["fig:oxy-plate-over-time"], "sha256": "d1cee6e3dbb409b594e577e85d612d11be198e674d857f587ad76dd7db4b0243", "kind": "apparatus", "alt": "Three plates, each with the lanes S, M and P. S has one low spot and P has one high spot on all plates. Lane M has only the low spot at the start, both spots after one hour, and only the high spot after three hours."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-plate-of-an-oxidation", "source": "figs/O1/o1-13-plate-of-an-oxidation.py", "function": "plates", "labels": ["fig:oxy-plate-over-time"], "sha256": "4ecc2c30b2aba0df52327e3ed057147d3d3122e0f7e997c73107c0bb564762bb", "kind": "apparatus", "alt": "Three plates, each with the lanes S, M and P. S has one low spot and P has one high spot on all plates. Lane M has only the low spot at the start, both spots after one hour, and only the high spot after three hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

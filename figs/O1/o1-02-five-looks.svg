@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure o1-02-five-looks from figs/O1/o1-02-five-looks.py, function five_looks; fig:drw-five-looks -->
-<metadata id="m3-figure">{"name": "o1-02-five-looks", "source": "figs/O1/o1-02-five-looks.py", "function": "five_looks", "labels": ["fig:drw-five-looks"], "sha256": "1ec23f766c739e2dee856b3f26057d85b7af0f111a2b5583966303457020884f", "kind": "drawing", "alt": "Five steps from top to bottom, each with a question and what its answer tells. 1 groups. 2 charges. 3 frame. 4 hands. 5 size."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-five-looks", "source": "figs/O1/o1-02-five-looks.py", "function": "five_looks", "labels": ["fig:drw-five-looks"], "sha256": "3a3a6e553f4375323ef75704d8f98414ae10062811af130b45adf60124d8717c", "kind": "drawing", "alt": "Five steps from top to bottom, each with a question and what its answer tells. 1 groups. 2 charges. 3 frame. 4 hands. 5 size."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

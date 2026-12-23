@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-10-puzzle-of-the-pieces from figs/O1/o1-10-puzzle-of-the-pieces.py, function puzzle; fig:alk-puzzle -->
-<metadata id="m3-figure">{"name": "o1-10-puzzle-of-the-pieces", "source": "figs/O1/o1-10-puzzle-of-the-pieces.py", "function": "puzzle", "labels": ["fig:alk-puzzle"], "sha256": "e070a04de20bc8e9939ea395f418f2108e34567b452c31b5917d26fb2fe8aaa0", "kind": "drawing", "alt": "Four cards: methanal, ethanal, propanal and propan-2-one, each with a double bond to oxygen. Two of them, ethanal and propan-2-one, have a blue frame, and lines from them lead to a field with 2-methylbut-2-ene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-puzzle-of-the-pieces", "source": "figs/O1/o1-10-puzzle-of-the-pieces.py", "function": "puzzle", "labels": ["fig:alk-puzzle"], "sha256": "37017be4bf9554fe7432aa2c9aeb98143854ac6423e4c52181f68b218c6350c3", "kind": "drawing", "alt": "Four cards: methanal, ethanal, propanal and propan-2-one, each with a double bond to oxygen. Two of them, ethanal and propan-2-one, have a blue frame, and lines from them lead to a field with 2-methylbut-2-ene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure o1-08-opening-two-clocks from figs/O1/o1-08-opening-two-clocks.py, function opening; fig:sub-opening -->
-<metadata id="m3-figure">{"name": "o1-08-opening-two-clocks", "source": "figs/O1/o1-08-opening-two-clocks.py", "function": "opening", "labels": ["fig:sub-opening"], "sha256": "13dc5255e0b80e9995194eab21e88b9732e4f5c88041e3ece6314e8e59a131fc", "kind": "drawing", "alt": "A flask in the middle with molecules of 2-iodooctane as short chains with a ball at one end, and iodide ions as separate balls. From it a line leads to a dial on the left, for the new iodine in the molecules, with its hand at 3.0, and another line to a dial on the right, for the molecules lost for the light, with its hand at 5.8. Both dials go from 0 to 7."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-opening-two-clocks", "source": "figs/O1/o1-08-opening-two-clocks.py", "function": "opening", "labels": ["fig:sub-opening"], "sha256": "b5d548feb1ac32d515f1ed3ca75a7d952730ea0e0312436758cd33b1b2e45f97", "kind": "drawing", "alt": "A flask in the middle with molecules of 2-iodooctane as short chains with a ball at one end, and iodide ions as separate balls. From it a line leads to a dial on the left, for the new iodine in the molecules, with its hand at 3.0, and another line to a dial on the right, for the molecules lost for the light, with its hand at 5.8. Both dials go from 0 to 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

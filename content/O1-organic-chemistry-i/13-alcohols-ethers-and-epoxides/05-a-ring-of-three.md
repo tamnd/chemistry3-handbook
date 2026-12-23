@@ -22,7 +22,7 @@ How much energy sits in the ring? Compare it with an ether that has no ring and 
 *On paper, ethoxyethane becomes oxirane and ethane. The heats of formation of the gases are −252.2 kJ/mol for ethoxyethane, −52.6 for oxirane and −84.0 for ethane [@linstrom2026]. What is the heat of this change, and what does it tell you?*
 
 *Solution.* Nobody can do this reaction in a flask, but the sum is allowed:
-$$ \Delta H = \qty{-52.6}{kJ/mol} + \qty{-84.0}{kJ/mol} - \qty{-252.2}{kJ/mol} = \qty{115.6}{kJ/mol} $$
+$$ \Delta H = (\qty{-52.6}{kJ/mol}) + (\qty{-84.0}{kJ/mol}) - (\qty{-252.2}{kJ/mol}) = \qty{115.6}{kJ/mol} $$
 On both sides there are two bonds C−O, two bonds C−C and ten bonds C−H. So the bonds are the same, and only the ring is new. The 116 kJ/mol are the price of bending them.
 
 *Check.* For cyclopropane the strain is 115 kJ/mol. The oxygen atom in the ring changes almost nothing.

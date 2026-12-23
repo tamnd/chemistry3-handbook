@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-10-two-alcohols-one-alkene from figs/O1/o1-10-two-alcohols-one-alkene.py, function two; fig:alk-two-alcohols -->
-<metadata id="m3-figure">{"name": "o1-10-two-alcohols-one-alkene", "source": "figs/O1/o1-10-two-alcohols-one-alkene.py", "function": "two", "labels": ["fig:alk-two-alcohols"], "sha256": "6903d769f22ce28843ca7ff4c79123eaa2c2808a3bc031f608087e2f03744bf5", "kind": "structure", "alt": "1-Methylcyclopentene at the left. The upper arrow, water with acid, leads to 1-methylcyclopentan-1-ol, with OH and CH3 on one carbon atom. The lower arrow, borane and then peroxide, leads to trans-2-methylcyclopentan-1-ol, with OH and CH3 on neighbouring carbon atoms, one on a wedge and one on dashes."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-two-alcohols-one-alkene", "source": "figs/O1/o1-10-two-alcohols-one-alkene.py", "function": "two", "labels": ["fig:alk-two-alcohols"], "sha256": "32408b9f356216e0443d4302dda7e30703f4f40691549c64e4d86d9d9bc400a7", "kind": "structure", "alt": "1-Methylcyclopentene at the left. The upper arrow, water with acid, leads to 1-methylcyclopentan-1-ol, with OH and CH3 on one carbon atom. The lower arrow, borane and then peroxide, leads to trans-2-methylcyclopentan-1-ol, with OH and CH3 on neighbouring carbon atoms, one on a wedge and one on dashes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
