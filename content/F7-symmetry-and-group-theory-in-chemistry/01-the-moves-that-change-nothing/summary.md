@@ -10,7 +10,7 @@ Five kinds of moves, with one molecule for each.
 
 1. *A move is something that you do.* It keeps all distances, and afterwards the thing covers itself (@def:kal-move). Only the end counts. "Do nothing" is a move, and so a thing with no other move has the number 1.
 2. *The element is where you do it.* One axis can carry many moves (@def:kal-element). An axis of the order $n$ has $n - 1$ turns.
-3. *Two mirrors make a turn by twice their angle* (@prop:kal-two-mirrors). A hinge closes for every thing when 360° divided by its angle is an even number, only for a thing with two like halves when it is odd, and never when it is no whole number (@prop:kal-hinge).
+3. *Two mirrors make a turn by twice their angle* (@prop:kal-two-mirrors). A hinge closes for every thing when 360° divided by its angle is an even number, only for a thing with two like halves when it is odd, and not for a single arm when it is no whole number (@prop:kal-hinge).
 4. *The inversion needs the third dimension.* It changes all three signs. On flat paper it looks like a half turn (@sec:kal-inversion-or-turn).
 5. *An improper turn is one move with two parts,* and each part can fail (@def:kal-improper). Methane has six $S_4$ and no quarter turn. $S_1$ is the mirror and $S_2$ is the inversion.
 
@@ -22,7 +22,7 @@ You need no more kinds for a molecule. What you have now is a list for each mole
 | ---------------- | ------------------------ | ------------------------ |
 | $360°/n$ | the smallest turn on an axis of the order $n$ | never; an axis with every angle has no order |
 | $2\alpha$ | the turn made by two mirrors at the angle $\alpha$ | when the mirrors do not meet |
-| $360°/\alpha$ | the number of slices in a hinge | as a count of pictures, when the number is odd and the thing has no two like halves |
+| $360°/\alpha$ | the number of slices in a hinge | as a count of pictures, when it is no whole number, or when it is odd and the thing has no two like halves |
 | $(x, y, z) \to (-x, -y, -z)$ | the inversion, with the centre at the zero | when the centre is not at the zero |
 
 ## Signs

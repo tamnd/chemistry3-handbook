@@ -43,4 +43,4 @@ The answers: In question 1 it goes to (0, 1) (@der:vec-rotation). In question 2 
 
 ## Predict
 
-A square card is blue on one side and white on the other. It belongs into a square frame on the table, with the blue side up. In how many ways can you put it in? Now take a card that is blue on both sides. How many ways are there? Write down two numbers. @ex:kal-card has the answer.
+A square card is blue on one side and white on the other. It belongs in a square frame on the table, with the blue side up. In how many ways can you put it in? Now take a card that is blue on both sides. How many ways are there? Write down two numbers. @ex:kal-card has the answer.

@@ -32,7 +32,7 @@ Water has two mirrors. One goes through the oxygen atom and between the two hydr
 
 ## Two mirrors make a turn {#sec:kal-two-mirrors}
 
-Hold your right hand in front of a mirror. The hand in the mirror is a left hand. Now look at it in a second mirror. You see a right hand again. Two mirrors have undone the exchange of left and right. But the hand does not stand where it was. It has turned.
+Think of your right hand in front of a mirror. The hand in the mirror is a left hand. Now think of a second mirror that shows this picture. In it you see a right hand again. Two mirrors have undone the exchange of left and right. But the hand does not stand where it was. It has turned.
 
 ::: figure fig:kal-turn-by-mirrors {fig=f7-01-two-mirrors-are-a-turn width=1}
 A hand, its picture in the first mirror, and the picture of the picture in the second mirror. The last one is the first hand, turned by twice the angle between the mirrors.
@@ -70,7 +70,7 @@ At 60° there are six slices, and six arms stand in the round. At 70° five slic
 An arm of a star between two mirrors, from the top, with all pictures that belong to the round. At 60° and at 72° it closes. At 70° there is a gap behind the hinge.
 :::
 
-So divide 360 by the angle and look for a whole number. Is this all? For our arm it is. For other things there is one more point, and it is easy to miss. Put a paper letter F between the mirrors in place of the arm. At 60° and at 90° you see a clean ring of letters. At 72° something is wrong, although 360/72 is 5.
+So divide 360 by the angle and look for a whole number. Is this all? For our arm it is. For other things there is one more point, and it is easy to miss. Think of a paper letter F between the mirrors in place of the arm. At 60° and at 90° there is a clean ring of letters. At 72° something is wrong, although 360/72 is 5.
 
 Go round the hinge from slice to slice. Each mirror turns the letter over: F, mirrored F, F, mirrored F. With *six* slices you go three steps to the left or three steps to the right, and both ways end in the same slice, the one opposite. Both give a letter that was turned over three times. They agree. With *five* slices you go two steps to the left and two to the right, and you end in two slices that lie side by side. Each letter was turned over twice, so both are the plain F. Two plain letters stand next to each other, and everywhere else a plain one stands next to a mirrored one. The chain does not close.
 
@@ -81,7 +81,9 @@ Two mirrors stand at an angle, with a thing between them. Divide 360° by the an
 
 - An *even* whole number: the pictures close for every thing.
 - An *odd* whole number: they close only for a thing that is the same on both sides of the line that halves the angle.
-- *No* whole number: they never close.
+- *No* whole number: the pictures of one arm never close.
+
+Only a thing that already has the turns of a finer star escapes from the last line. A piece of a circle about the hinge is one: it closes at every angle.
 :::
 
 ::: figure fig:kal-angles {fig=f7-01-angles-that-close width=0.85}
@@ -93,7 +95,7 @@ The number 360° divided by the angle. Where the curve meets a whole number, the
 | --- | --- | --- |
 | 90°, 60°, 45°, 36°, 30° | 4, 6, 8, 10, 12 | every thing |
 | 72°, 40° | 5, 9 | a thing with two like halves, on the middle line |
-| 70°, 50° | 5.14, 7.2 | nothing |
+| 70°, 50° | 5.14, 7.2 | no single arm or letter |
 
 *Why ten moves at 72°?* By @prop:kal-two-mirrors the two mirrors make a turn of $2 \times 72° = 144°$. Do it again and again: 144°, 288°, 432° which is 72°, 216°, 360°. So the turn by 72° is among them, and there are five turns with $E$. With them come five mirrors. A picture that closes for every thing would need ten slices, but there is room for five only.
 :::

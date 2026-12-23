@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-Take things into your hand for these: a box, a pencil, a sheet of paper. A mirror helps with some. If nothing else is said, "moves" means all of them, with $E$. In a flat drawing the moves are turns on the paper and mirrors that stand upright on it.
+Take things into your hand for these: a box, a pencil, a sheet of paper. A plastic mirror helps with some, and the box of @lab:kal-two-mirrors says how to use it. If nothing else is said, "moves" means all of them, with $E$. In a flat drawing the moves are turns on the paper and mirrors that stand upright on it.
 
 ## First steps
 
@@ -188,7 +188,7 @@ Look at the seam of a tennis ball, or draw a closed wave on an orange: it goes u
 
 (c) Find a move that is neither a turn nor a mirror.
 
-(d) Which thing in this chapter has the same number of moves of each kind?
+(d) Is there a thing in this chapter with the same moves? If not, which one comes nearest?
 :::
 
 ::: exercise exr:kal-eighty {level=3 kind=computation}

@@ -28,7 +28,7 @@ inputs:
     start: 20
 readout:
   - key: miss
-    label: {en: "Hydrogen atoms outside a ring", vi: "Số nguyên tử hydro nằm ngoài vòng"}
+    label: {en: "Hydrogen atoms outside a ring", vi: "Số nguyên tử hydrogen nằm ngoài vòng"}
     digits: 0
 say:
   start:
@@ -36,7 +36,7 @@ say:
     vi: "Lúc bắt đầu, và cũng là lúc kết thúc một vòng quay. Bốn vòng đánh dấu các đỉnh có nguyên tử, chấm đỏ đi theo một nguyên tử."
   turn:
     en: "A turn that is a move: every ring holds a hydrogen atom. No mirror was needed."
-    vi: "Một phép quay đối xứng: mỗi vòng đều có một nguyên tử hydro. Không cần đến gương."
+    vi: "Một phép quay đối xứng: mỗi vòng đều có một nguyên tử hydrogen. Không cần đến gương."
   wrong:
     en: "Not every ring is filled. The turn by itself is no move. Now try the mirror too."
     vi: "Không phải vòng nào cũng có nguyên tử. Chỉ quay thì chưa phải phép đối xứng. Hãy thử thêm gương."

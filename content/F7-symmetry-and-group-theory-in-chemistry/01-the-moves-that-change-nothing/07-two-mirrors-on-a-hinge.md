@@ -22,7 +22,7 @@ A young reader does this lab with an adult.
 - **No sun and no lamp in the mirrors.** The table stands away from the window, where no direct sun falls on it. A mirror sends the full light of the sun into an eye. Nobody looks at the sun, a lamp or a laser in a mirror.
 - **Children and animals.** No child under six years and no animal is in the room. Tape and small pieces of paper go into the mouth quickly.
 - **If a person chokes or has swallowed a thing, call the emergency number at once** [@poisoncontrolfirstaid2026]. Write the number here before you start: ______
-- **Wear:** nothing special. Nothing here splashes, and these mirrors do not break into splinters, so safety glasses can stay in the box.
+- **Wear:** nothing special. Nothing here splashes. Do not bend the mirrors, because plastic can crack and then has sharp edges. A mirror that has a crack or a sharp edge is not used: an adult wraps it in thick paper and puts it into the bin.
 - **Throw away and keep:** the paper goes into the bin for paper. The mirrors go into a drawer or a closed envelope, never on a window sill. A thin mirror bends, and a bent mirror collects the light of the sun and can start a fire. Keep them, because you need one in Chapter 3.
 
 :::
@@ -64,7 +64,7 @@ The table for the lab. Fill in what you expect before you look.
 
 The letters at 90° and 60° are whole, and they stay whole when you move your head. At 72° the letters behind the hinge change when you move your head: a plain letter gives way to a mirrored one, or a letter is cut. By our program an eye over the middle line has two plain letters side by side there. The arm makes a star with six arms at 60°, a cross at 90° and a star with five arms at 72°.
 
-From the angle of 45° on the last pictures are small and grey. Each mirror swallows a part of the light, and those pictures come from many mirrors.
+From the angle of 45° on the last pictures are narrow and grey. Each mirror swallows a part of the light, and those pictures come from many mirrors.
 
 **It did not work?** If the figure has a kink at each angle, also at 90°, then the mirrors do not stand upright, or the thick line is not straight across. If the figure closes at 80°, measure the angle again. If the pictures are wavy, the mirrors are bent: lay a book behind each. If the star has a gap in the middle, the hinge does not stand on the dot.
 

@@ -5,11 +5,11 @@ title: Notes
 ## For teachers
 
 ::: note {for=teachers}
-The chapter works best with things on the table. A box with four marked corners, a brick or a box of tea, and a pair of plastic mirrors for each two learners are enough. The lab @lab:kal-two-mirrors is not yet tested by a person.
+The chapter works best with things on the table. A box with four marked corners, a brick or a box of tea, and a pair of plastic mirrors for each two learners are enough, with the rules in the box of the lab. The lab @lab:kal-two-mirrors is not yet tested by a person.
 
 Play the game of the opening before anybody says "symmetry". Let the class write a number for each thing. The question "does doing nothing count?" then comes from the class, and @ex:kal-card settles it: without $E$ the card would have three ways into its frame.
 
-The main difficulty is that learners look for a mirror and stop. Begin with the windmill, not with the star. The second difficulty is the improper turn. In the interviews of @mis:kal-each-step five of seven students never came to it [@markut2024]. The learner should do it with the marked box and say aloud after the first step: "This is wrong." Then the second step repairs it. The same group of authors had their students build molecules from a kit and look for the elements on the model, not only on paper [@markut2023].
+The main difficulty is that learners look for a mirror and stop. Begin with the windmill, not with the star. The second difficulty is the improper turn. In the interviews of @mis:kal-each-step five of seven students never showed it with a hand [@markut2024]. The learner should do it with the marked box and say aloud after the first step: "This is wrong." Then the second step repairs it. The same group of authors had their students build molecules from a kit and look for the elements on the model, not only on paper [@markut2023].
 
 For a short lesson take @sec:kal-move, @sec:kal-one-axis, the example of ammonia (@ex:kal-ammonia-six) and @sec:kal-s4. The hinge can wait, but no later chapter does so much for the learners who like to see things.
 :::
