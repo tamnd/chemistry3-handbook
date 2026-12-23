@@ -24,7 +24,7 @@ Chín mươi kết quả còn lại cũng không yên hơn, như bạn thấy �
 2. Con số ở giữa.
 3. Không lấy con số nào cả. Kết quả khác nhau tức là nhà hoá học làm dở, và một người giỏi hơn nên làm một lần cho thật tốt.
 
-Hãy đếm trước khi chọn câu thứ nhất. Có đến ba kết quả cùng xuất hiện nhiều nhất, 0,067, 0,068 và 0,069, và mỗi kết quả có 15 lần.
+Hãy đếm trước khi chọn câu thứ nhất. Có đến ba kết quả cùng xuất hiện nhiều nhất, 0,067; 0,068 và 0,069, và mỗi kết quả có 15 lần.
 
 Có thể lỗi ở kim loại, và chỗ này nhiều magnesium hơn chỗ kia. Vòng đo thứ hai cho ta thử ý này. Ở điểm đầu tiên của khúc 1, nhà hoá học tìm thấy 0,076 phần trăm trong vòng thứ nhất và 0,067 trong vòng thứ hai. Đây không phải là ngoại lệ. Hãy lấy một kết quả ở mỗi vòng. Nếu cả hai ở cùng một điểm, chúng khác nhau trung bình 0,0035 phần trăm. Nếu chúng ở hai điểm khác nhau thì cũng 0,0035 phần trăm. Đo ở điểm nào hầu như không quan trọng. Cái phân tán chính là phép đo.
 

@@ -26,7 +26,7 @@ reviewed_by: ""
 1. Số cách là 1, 4, 6, 4 và 1, cộng lại là 16. Hai lần ngửa có trong 6 cách, tức 37,5 phần trăm.
 2. Khoảng 32 phần trăm trong số đó, tức khoảng 64.
 3. 496 mL nằm dưới trung bình hai độ lệch chuẩn. Khoảng 5 phần trăm số chai nằm cách hơn hai độ lệch chuẩn, một nửa trong đó ở phía thấp. Vậy là khoảng 2,5 phần trăm, bốn mươi chai có một chai.
-4. Đám thứ hai. Tuổi là một nguyên nhân lớn hơn nhiều so với mọi nguyên nhân khác. Mỗi lớp sẽ có một ngọn đồi, đứng sát nhau, và các thầy cô có một ngọn đồi riêng.
+4. Giả định thứ hai. Tuổi là một nguyên nhân lớn hơn nhiều so với mọi nguyên nhân khác. Mỗi lớp sẽ có một ngọn đồi, đứng sát nhau, và các thầy cô có một ngọn đồi riêng.
 :::
 
 ::: answer chk:the-mean-of-many

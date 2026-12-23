@@ -83,11 +83,11 @@ Tỉ phần số đọc của hình chuông nằm xa trung bình hơn một kho�
 Người ta hay vẽ hình chuông trước rồi mới nhìn số đọc sau. Hãy làm ngược lại, vì giả định nào cũng có thể sai. @fig:sca-not-every-heap-is-a-bell có ba trường hợp.
 
 ::: figure fig:sca-not-every-heap-is-a-bell {fig=f3-03-not-every-heap-is-a-bell width=1}
-Ba đống không phải hình chuông, cả ba đều do tính toán. (a) Chữ số cuối của một số hiện không bao giờ đứng yên. (b) Thời gian chờ tiếng lách cách kế tiếp của máy đếm, theo đơn vị thời gian chờ trung bình. (c) Chai từ hai cái máy, một máy đặt ở 500 mL, một máy ở 506 mL, mỗi máy có độ lệch chuẩn 1,2 mL. Trục đứng là tỉ phần của số đọc.
+Ba đống không phải hình chuông, cả ba đều do tính toán. (a) Chữ số cuối của một số hiện không bao giờ đứng yên. (b) Thời gian chờ tiếng tách kế tiếp của máy đếm, theo đơn vị thời gian chờ trung bình. (c) Chai từ hai cái máy, một máy đặt ở 500 mL, một máy ở 506 mL, mỗi máy có độ lệch chuẩn 1,2 mL. Trục đứng là tỉ phần của số đọc.
 :::
 
 - Ở (a) chỉ có một nguyên nhân: đúng lúc bạn nhìn. Các chữ số từ 0 đến 9 xuất hiện như nhau. Không có ngọn đồi nào.
-- Ở (b), một máy đếm đứng cạnh một nguồn phóng xạ yếu, và bạn chờ tiếng lách cách kế tiếp. Một sự kiện duy nhất kết thúc lần chờ, nên không có gì cộng lại. Chờ ngắn là hay gặp nhất, và thỉnh thoảng bạn phải chờ lâu. Trung bình thậm chí không ở gần đỉnh của đống.
+- Ở (b), một máy đếm đứng cạnh một nguồn phóng xạ yếu, và bạn chờ tiếng tách kế tiếp. Một sự kiện duy nhất kết thúc lần chờ, nên không có gì cộng lại. Chờ ngắn là hay gặp nhất, và thỉnh thoảng bạn phải chờ lâu. Trung bình thậm chí không ở gần đỉnh của đống.
 - Ở (c), mỗi máy có nhiều nguyên nhân nhỏ, nhưng có một nguyên nhân lớn hơn tất cả chúng cộng lại: máy nào đã rót chai ấy. Đống này có hai ngọn đồi. Trung bình của nó, 503 mL, là thể tích mà rất ít chai có.
 
 Biểu đồ tần số cho thấy những điều ấy trong một cái nhìn, còn $\bar{x}$ và $s$ thì không. Vì thế hãy vẽ trước, tính sau.

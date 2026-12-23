@@ -9,7 +9,7 @@ reviewed_by: ""
 Học cách tính $s$ là một chuyện, học xem nó dùng để làm gì là chuyện khác. Trong một nghiên cứu về sinh viên vật lí năm thứ nhất, sau một khoá thực hành phần lớn đã khá hơn trong việc đo và xử lí số liệu. Chỉ khoảng 20 phần trăm cho thấy họ hiểu đủ để so hai bộ số liệu với nhau [@volkwyn2008]. (Chúng tôi đọc bản tóm tắt của bài báo này, chưa đọc toàn bài.) Bốn ý nghĩ dưới đây đứng chắn giữa hai chuyện ấy. Ở mỗi khung, hãy trả lời câu hỏi rồi mới đọc tiếp.
 
 ::: misconception mis:sca-twice-the-same (Hai lần giống nhau không có nghĩa là đúng)
-Bạn chuẩn độ và được 10,12, 10,17, 10,09 và 10,17 mL. Số 10,17 đến hai lần. Bạn có dừng lại và viết 10,17 không?
+Bạn chuẩn độ và được 10,12; 10,17; 10,09 và 10,17 mL. Số 10,17 đến hai lần. Bạn có dừng lại và viết 10,17 không?
 
 Thanh kim loại cho ta thử quy tắc này. Đọc các kết quả của nó lần lượt cho đến khi một giá trị xuất hiện hai lần, ghi giá trị ấy lại, rồi bắt đầu lại. Bảng đủ dài cho 23 vòng, trung bình mỗi vòng có bốn hoặc năm kết quả. Các giá trị xuất hiện hai lần phân tán 0,0021 phần trăm. Trung bình của chính những kết quả ấy phân tán 0,0014 (@fig:sca-twice-or-mean). Quy tắc đã vứt đi mọi kết quả chỉ đến một lần, và cùng với chúng là hơn một nửa công sức: chỉ còn lại $(0{,}0014/0{,}0021)^2 = 0{,}44$. Hai kết quả bằng nhau là chuyện tình cờ, như @sec:sca-two-that-agree cho thấy.
 :::
@@ -21,7 +21,7 @@ Hai quy tắc cho cùng một công việc. Trong mỗi vòng của 23 vòng, c�
 ::: misconception mis:sca-enough-repeats (Lặp lại nhiều hơn không làm kết quả thành đúng)
 Một phòng thí nghiệm phân tích một mẫu 1000 lần, và $s/\sqrt{N}$ nhỏ tí. Trung bình có đúng không?
 
-Có thể đúng. 1000 kết quả không nói điều đó. Chúng nói rằng thêm 1000 kết quả nữa, làm theo cùng một cách, sẽ cho gần như cùng một trung bình. Nếu dung dịch chuẩn quá loãng 1 phần trăm, trung bình lệch 1 phần trăm sau mười kết quả, và sau một nghìn kết quả vẫn thế. Các gói đồng xu cho thấy đúng điều này bằng những con số thật: ta biết rõ trung bình của mỗi 250 đồng xu, vậy mà chúng không đồng ý với nhau (@sec:sca-eight-packages).
+Có thể đúng. 1000 kết quả không nói điều đó. Chúng nói rằng thêm 1000 kết quả nữa, làm theo cùng một cách, sẽ cho gần như cùng một trung bình. Nếu dung dịch chuẩn loãng hơn mức cần 1 phần trăm, trung bình lệch 1 phần trăm sau mười kết quả, và sau một nghìn kết quả vẫn thế. Các gói đồng xu cho thấy đúng điều này bằng những con số thật: ta biết rõ trung bình của mỗi 250 đồng xu, vậy mà chúng không đồng ý với nhau (@sec:sca-eight-packages).
 :::
 
 ::: misconception mis:sca-mean-is-enough (Trung bình mà thiếu độ phân tán là nửa kết quả)

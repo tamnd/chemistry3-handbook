@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy bắt đầu với một trường hợp nhỏ, để bạn tính hết bằng tay. Vòng thứ nhất ở các điểm 1 đến 5 của khúc 5 cho 0,069, 0,071, 0,068, 0,071 và 0,066 phần trăm. Trong mục này ta gọi chúng là năm kết quả đầu của khúc 5. Tổng của chúng là 0,345, nên trung bình là 0,069 phần trăm. Ta viết $x_1, x_2, \dots, x_N$ cho $N$ số đọc và $\bar{x}$ cho trung bình của chúng:
+Hãy bắt đầu với một trường hợp nhỏ, để bạn tính hết bằng tay. Vòng thứ nhất ở các điểm 1 đến 5 của khúc 5 cho 0,069; 0,071; 0,068; 0,071 và 0,066 phần trăm. Trong mục này ta gọi chúng là năm kết quả đầu của khúc 5. Tổng của chúng là 0,345, nên trung bình là 0,069 phần trăm. Ta viết $x_1, x_2, \dots, x_N$ cho $N$ số đọc và $\bar{x}$ cho trung bình của chúng:
 $$ \bar{x} = \frac{x_1 + x_2 + \dots + x_N}{N}. $$ {#eq:sca-mean}
 Nhiều sách viết $n$ cho số lần đọc. Trong hoá học, $n$ là lượng chất, nên sách này dùng $N$.
 
@@ -22,7 +22,7 @@ Cây thước dưới cho thấy một số đọc làm được đến đâu. T
 
 ## Khoảng cách có dấu thì không giúp được gì {#sec:sca-distances}
 
-Bây giờ đến bề rộng. Một số đọc cách trung bình bao xa? Với năm số này, các khoảng cách là 0, $+0{,}002$, $-0{,}001$, $+0{,}002$ và $-0{,}003$ phần trăm, như trong @fig:sca-distances. Bạn có thể lấy trung bình của chúng và gọi đó là khoảng cách tiêu biểu. Thử xem: tổng bằng không.
+Bây giờ đến bề rộng. Một số đọc cách trung bình bao xa? Với năm số này, các khoảng cách là 0; $+0{,}002$; $-0{,}001$; $+0{,}002$ và $-0{,}003$ phần trăm, như trong @fig:sca-distances. Bạn có thể lấy trung bình của chúng và gọi đó là khoảng cách tiêu biểu. Thử xem: tổng bằng không.
 
 ::: figure fig:sca-distances {fig=f3-03-distances width=0.8}
 Năm kết quả của khúc 5 và khoảng cách từ chúng đến trung bình, tính bằng phần trăm. Các mũi tên sang phải dài 2 và 2, các mũi tên sang trái dài 1 và 3, tính bằng phần nghìn. Số liệu: [@youden1984, Table 6].
@@ -105,7 +105,7 @@ Bảng tính có cả hai kiểu. Trong LibreOffice Calc và trong Excel, `STDEV
 ::: example ex:sca-magnesium (Độ phân tán của thanh kim loại)
 Không ai cộng 100 bình phương bằng tay. Với 100 kết quả của thanh kim loại, bảng tính cho tổng các kết quả là \qty{6.776}{%} và tổng các khoảng cách bình phương là 912,24 theo đơn vị $(0{,}001\ \%)^2$. Vậy
 $$ \bar{x} = \frac{\qty{6.776}{%}}{100} = \qty{0.06776}{%}, \qquad s = \sqrt{\frac{\qty{912.24}{}}{99}} \times \qty{0.001}{%} = \qty{0.00304}{%}. $$
-Con số 0,003 cho bạn biết gì? Hãy đi một $s$ về mỗi phía của trung bình: từ 0,0647 đến 0,0708 phần trăm. Các kết quả từ 0,065 đến 0,070 nằm trong đó, và có 74 kết quả như thế. Đi hai $s$ về mỗi phía, từ 0,0617 đến 0,0738 phần trăm, thì 97 kết quả nằm trong đó. Nằm ngoài chỉ còn 0,075, 0,076 và 0,082.
+Con số 0,003 cho bạn biết gì? Hãy đi một $s$ về mỗi phía của trung bình: từ 0,0647 đến 0,0708 phần trăm. Các kết quả từ 0,065 đến 0,070 nằm trong đó, và có 74 kết quả như thế. Đi hai $s$ về mỗi phía, từ 0,0617 đến 0,0738 phần trăm, thì 97 kết quả nằm trong đó. Nằm ngoài chỉ còn 0,075; 0,076 và 0,082.
 :::
 
 Khoảng ba phần tư nằm trong một $s$ và gần như tất cả nằm trong hai $s$: ở đây "khoảng cách tiêu biểu" có nghĩa như thế. Nó không phải là khoảng cách lớn nhất. Một số đọc cách trung bình một $s$ rưỡi thì không có gì lạ. @fig:sca-three-views đặt một kết quả trở lại vào đám đông của nó.
@@ -121,7 +121,7 @@ Một $s$ nhỏ nói rằng các số đọc nằm gần nhau. Nó không nói r
 :::
 
 ::: check chk:a-typical-distance
-1. Bốn lần cân cho 5,02, 5,04, 5,03 và 5,07 g. Tìm $\bar{x}$ và $s$.
+1. Bốn lần cân cho 5,02; 5,04; 5,03 và 5,07 g. Tìm $\bar{x}$ và $s$.
 2. Cộng thêm 10 mg vào mỗi số đọc của một danh sách. $\bar{x}$ thay đổi thế nào, và $s$ thay đổi thế nào?
 3. Đổi mọi số đọc từ gam sang miligam. $s$ thay đổi thế nào?
 4. Có người tính ra $s = 0{,}05$ mL cho các số đọc nằm giữa 10,01 và 10,05 mL. Có thể đúng không?

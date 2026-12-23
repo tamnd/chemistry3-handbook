@@ -62,7 +62,7 @@ Làm như vậy 20 lần. Đổ cốc đi khi nó đầy một nửa. Lần bơm
 **Người thứ hai** chưa thấy các con số của bạn. Người ấy đọc ba bước này rồi làm mười lần bơm.
 
 ::: figure fig:sca-lab-mark {fig=f3-03-lab-mark width=0.8}
-Đọc ở đâu. Tính theo mép pit tông chạm vào nước, ở đây là 10 mL. Mắt đặt quá cao sẽ nhìn thang đo theo một đường xiên và đọc ra con số khác.
+Đọc ở đâu. Tính theo mép pit tông chạm vào nước, ở đây là 10 mL. Mắt đặt quá cao sẽ nhìn thang đo theo hướng xiên và đọc ra con số khác.
 :::
 
 :::
@@ -112,7 +112,7 @@ Một kết quả mô phỏng, với điểm khởi đầu cố định của d�
 | Hiệu của hai trung bình, g | 0,17 | |
 | $u$ của hiệu, g | 0,031 | |
 
-Trong lần mô phỏng này, hiệu lớn hơn năm lần $u$. Bơm thêm nhiều lần cũng không khép được chỗ chênh ấy. Nếu bạn thấy một chỗ chênh như vậy, hãy xem mỗi người đọc thế nào. Có thể một người lấy mép trên của pit tông, còn người kia lấy một đường thấp hơn một chút, hai mươi lần và mười lần theo cùng một kiểu. Khi ấy chính các bạn đã làm ra cái đẩy chung của @sec:sca-shared-push.
+Trong lần mô phỏng này, hiệu lớn hơn năm lần $u$. Bơm thêm nhiều lần cũng không khép được chỗ chênh ấy. Nếu bạn thấy một chỗ chênh như vậy, hãy xem mỗi người đọc thế nào. Có thể một người lấy mép trên của pit tông, còn người kia lấy một chỗ thấp hơn một chút, hai mươi lần và mười lần theo cùng một kiểu. Khi ấy chính các bạn đã làm ra cái đẩy chung của @sec:sca-shared-push.
 
 Ai trong hai người đúng? Hai mươi lần bơm không nói được, và người thứ ba cũng không. Các vạch của ống tiêm cũng có thể sai, và khi đó cả hai người đều sai. Hãy giữ ống tiêm và các con số của bạn cho Chương 4.
 

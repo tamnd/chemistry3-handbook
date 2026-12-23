@@ -19,7 +19,7 @@ Trung bình của tám gói có thể nằm cách nhau bao xa?
 
 Theo @eq:sca-mean-of-many, trung bình của 250 đồng xu phân tán
 $$ \frac{s}{\sqrt{N}} = \frac{\qty{0.0344}{g}}{\sqrt{250}} = \qty{0.0022}{g}. $$
-Trung bình của các gói là 7,5197, 7,5232, 7,5095, 7,5311, 7,5314, 7,5152, 7,5230 và 7,5167 g. Độ lệch chuẩn của chúng là \qty{0.0076}{g}. Con số ấy gấp
+Trung bình của các gói là 7,5197; 7,5232; 7,5095; 7,5311; 7,5314; 7,5152; 7,5230 và 7,5167 g. Độ lệch chuẩn của chúng là \qty{0.0076}{g}. Con số ấy gấp
 $$ \frac{\qty{0.0076}{g}}{\qty{0.0022}{g}} = \qty{3.5}{} $$
 lần điều định luật nói trước. Có phải chỉ là không may? Độ lệch chuẩn tính từ tám giá trị có độ không đảm bảo $1/\sqrt{14}$, tức 27 phần trăm. Gấp 3,5 lần thì vượt xa mức ấy.
 :::
@@ -34,7 +34,7 @@ Hãy xem các thanh ngắn thế nào. Gói 4 và gói 5 quá nặng, gói 3 qu�
 
 Định luật suy ra chỉ trong bốn dòng, nên ta có thể quay lại tìm dòng nào đã gãy. Đó là bước 4 của @der:sca-sum. Ở đó tích $e_1 e_2$ có trung bình bằng không, vì số đọc này không biết gì về số đọc kia. Hai đồng xu trong gói 4 thì có biết về nhau, theo nghĩa này: cả hai đến từ một gói nặng. Nếu đồng thứ nhất nặng hơn trung bình của mọi đồng xu, thì đồng thứ hai cũng dễ nặng hơn. Tích dương nhiều hơn âm, và nó ở lại trong tổng.
 
-Vì sao các gói khác nhau? Các con số không nói, và bài báo không nêu nguyên nhân nào. Đồng xu của một gói có thể đến từ cùng một dải kim loại hoặc cùng một giờ chạy của một cái máy. Nhưng chúng cũng được cân nối tiếp nhau, trong vòng một giờ, và cân thì có thể trôi. Hai người phụ việc đã xem cho chắc rằng cân hiện 0,000 g trước mỗi đồng xu, nên số không của nó không dời. Số đọc ở 7,5 g thì vẫn có thể đã dời, chừng ba phần nghìn giữa gói 3 và gói 5. Với một cái cân tốt như thế là nhiều, và danh sách không loại trừ được điều đó, vì ở đây đồng xu và cân để lại cùng một dấu vết. Muốn tách chúng ra, hai người phụ việc phải cân theo thứ tự xáo trộn, và đó là điều phải tính trước lần cân đầu tiên.
+Vì sao các gói khác nhau? Các con số không nói, và bài báo không nêu nguyên nhân nào. Đồng xu của một gói có thể đến từ cùng một dải kim loại hoặc cùng một giờ chạy của một cái máy. Nhưng chúng cũng được cân nối tiếp nhau, trong vòng một giờ, và cân thì có thể trôi. Hai người phụ việc đã xem cho chắc rằng cân hiện 0,000 g trước mỗi đồng xu, nên số không của nó không dời. Số đọc ở 7,5 g thì vẫn có thể đã dời, chừng ba phần nghìn giữa gói 3 và gói 5. Với một cái cân tốt, như thế là nhiều, và danh sách không loại trừ được điều đó, vì ở đây đồng xu và cân để lại cùng một dấu vết. Muốn tách chúng ra, hai người phụ việc phải cân theo thứ tự xáo trộn, và đó là điều phải tính trước lần cân đầu tiên.
 
 Ta vẫn nói được phần chung lớn bao nhiêu. Hãy cho mỗi gói một cái đẩy $g$ của riêng nó, như nhau cho mọi đồng xu trong gói. Khi đó sai số của trung bình một gói là $g$ cộng với trung bình của 250 sai số đơn lẻ. Hai phần này không biết gì về nhau, nên bình phương của chúng cộng lại:
 $$ s_\mathrm{means}^2 = s_g^2 + \frac{s^2}{N}. $$ {#eq:sca-shared-part}
