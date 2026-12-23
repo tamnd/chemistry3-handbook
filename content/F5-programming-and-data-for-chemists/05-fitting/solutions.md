@@ -193,6 +193,10 @@ So $A_0 + \Delta = \sum g_i y_i/\sum g_i^2$, and $A_0$ has dropped out. From eac
 
 ## One step further
 
+::: hint exr:cur-weights
+For (a) you need only three products, because the first reading has the time 0. In (c), ask what a small miss of the curve becomes when you take the logarithm.
+:::
+
 ::: answer exr:cur-weights
 (a) 0.512 per minute. (b) 0.493 per minute. (c) The products are nearly the misses of the curve. (d) At the end. The logarithm.
 :::
@@ -207,6 +211,10 @@ So $A_0 + \Delta = \sum g_i y_i/\sum g_i^2$, and $A_0$ has dropped out. From eac
 (d) At the end. In your drawing there may be three flashes in one minute and none in the next, although the sample hardly changed. On the paper with the logarithms these few flashes pull at the end of the line with full force.
 :::
 
+::: hint exr:cur-two-or-one
+In (a), look at the signs from left to right before you look at the sizes. In (c), ask at which time the two models tell you different things.
+:::
+
 ::: answer exr:cur-two-or-one
 (a) A bow: the shape is wrong. (b) Neither. (c) Yes, it could. Take a reading at 20 minutes or later.
 :::
@@ -217,6 +225,10 @@ So $A_0 + \Delta = \sum g_i y_i/\sum g_i^2$, and $A_0$ has dropped out. From eac
 (b) The first ± is 7 percent, and the change was 64 percent. The ± holds only if the model is right. It never warns you of a wrong model.
 
 (c) With an end $B$ the signal stays at 0.18 from about 20 minutes on: $0.72\,\mathrm{e}^{-0.245 \times 20} = 0.005$ is left of the fall. If the slow part is a decay too, the signal goes on falling. So wait until the fast part is over, and take one reading at 20 minutes and one much later. Within the first ten minutes the two models are nearly the same curve.
+:::
+
+::: hint exr:cur-stopped-at-once
+In (b), one of the three numbers in the line of A is not like the others. Ask what it says about the slopes at that place.
 :::
 
 ::: answer exr:cur-stopped-at-once
@@ -231,6 +243,10 @@ So $A_0 + \Delta = \sum g_i y_i/\sum g_i^2$, and $A_0$ has dropped out. From eac
 (c) "$k$ is 300 ± 1.9 × 10²⁶: the points say nothing about this number. Choose another start." The rule behind it can be: if the ± is larger than the number itself, print a warning and not only the number.
 :::
 
+::: hint exr:cur-ten-readings
+For (a), draw two curves with different heights through one point at $kt = 1$. In (b), the slope is largest where its own slope is zero. In (c), ask what the plan can never show.
+:::
+
 ::: answer exr:cur-ten-readings
 (a) The height and $k$ cannot be told apart with one time. (b) $t = 1/k$. (c) It cannot show that the law is wrong.
 :::
@@ -241,6 +257,10 @@ So $A_0 + \Delta = \sum g_i y_i/\sum g_i^2$, and $A_0$ has dropped out. From eac
 (b) The slope for $k$ is $-t\,\mathrm{e}^{-kt}$. Its size grows with $t$ at first and falls later. Its own slope with respect to $t$ is $-(1 - kt)\,\mathrm{e}^{-kt}$, and this is zero at $t = 1/k$. There one reading says most.
 
 (c) Five readings at the start and five at one later time give two points of the curve, and any falling law goes through two points. If the reaction is not of the first order, you will never find out. With ten times between 0 and 4 the ± is a quarter larger, and you can see a bow. For a law that you know well, the fourth plan is fine.
+:::
+
+::: hint exr:cur-tied-with-099
+In (a), put 0.99 into $1/\sqrt{1-\rho^2}$. In (c), the part that is left is $u - \rho v$. Square it and add up.
 :::
 
 ::: answer exr:cur-tied-with-099
@@ -255,6 +275,10 @@ So $A_0 + \Delta = \sum g_i y_i/\sum g_i^2$, and $A_0$ has dropped out. From eac
 (c) `Share` says how much of $v$ is in $u$: $\sum u_i v_i/\sum v_i^2 = \rho$, since $v$ has the length 1. What is left is $w_i = u_i - \rho v_i$. The square of its length is $\sum u_i^2 - 2\rho \sum u_i v_i + \rho^2 \sum v_i^2 = 1 - 2\rho^2 + \rho^2 = 1 - \rho^2$.
 
 (d) First way: measure one of the two numbers in another experiment and hold it fixed, as with the room of the cup or the end of run 26. Second way: take readings at times or amounts where only one of the two numbers has an effect. Here you do need new readings. If both ways are closed, report the combination of the two numbers that the data do fix.
+:::
+
+::: hint exr:cur-three-faults
+Compare the ± with the digits in front of it. Then multiply $k$ by 6 minutes, and ask how much of the way the signal has gone.
 :::
 
 ::: answer exr:cur-three-faults

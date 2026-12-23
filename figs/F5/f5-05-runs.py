@@ -85,9 +85,9 @@ def cloud(c):
     f.axes(r"K_\mathrm{M}", "V", "µmol/L", r"µmol/(L\,s)", xticks=(24, 28, 32, 36), yticks=(0.5, 0.55, 0.6), over=0.2, xat=0.47, yticklabels=("0.50", "0.55", "0.60"))
     for k, v in b:
         f.point(k, v, color=CHOSEN, r=1.1)
-    k, v = w.p
-    bar(c, f(k - w.u[0], v), f(k + w.u[0], v), color=LOST, cap=0.1, width=2.2)
-    bar(c, f(k, v - w.u[1]), f(k, v + w.u[1]), color=LOST, cap=0.1, width=2.2)
+    k, v = w.p  # layer 4 is above the dots
+    bar(c, f(k - w.u[0], v), f(k + w.u[0], v), color=LOST, cap=0.1, width=2.2, layer=4)
+    bar(c, f(k, v - w.u[1]), f(k, v + w.u[1]), color=LOST, cap=0.1, width=2.2, layer=4)
     c.text(f(23.0, 0.606), STRUT + "one dot is one bag", pos="right", gap=0, color=CHOSEN)
     lines(c, *f(32.0, 0.507), ("what the program", "had promised"), color=LOST)
     c.arrow(f(32.4, 0.516), f(30.6, 0.545), color=LOST, width=0.9)
@@ -99,7 +99,7 @@ def bars(c):
     page(c, FULL, 1.75)
     f = frame(c, (26, 36), (0, 3), (4.6, 0.95, 11.9, 3.95))
     f.axes(r"K_\mathrm{M}", "", "µmol/L", "", xticks=(26, 28, 30, 32, 34, 36), yticks=(), over=0.1)
-    c.segment(f(26, 0), f(26, 3.3), color="white", width=2.2)
+    c.segment(f(26, 0), f(26, 3.6), color="white", width=5)
     for y, words, k, u, colour in ((2.5, "the program", 30.2, 0.45, LOST), (1.5, "300 bags of runs", 30.2, 2.3, CHOSEN), (0.5, "the authors", 31, 3, "ink")):
         c.text((0.1, f(26, y)[1]), STRUT + words, pos="right", gap=0, color=colour)
         bar(c, f(k - u, y), f(k + u, y), color=colour, cap=0.13, width=1.8)

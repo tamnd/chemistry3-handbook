@@ -153,7 +153,7 @@ The same constant with the ± of the program, with the ± of the bags, and as th
 ::: misconception mis:cur-plus-minus (The ± of the program is the uncertainty)
 *The idea:* The program computes the uncertainty by a strict rule. So the true value lies in there, or close to it.
 
-*What is true:* The rule asks how well the points of this set fix the numbers of this model, if the model is right and each point is free. It does not see a run that is slow as a whole, a thermometer that shows one degree too much, or a law that does not hold. The ± is the smallest uncertainty that you can have, and the true one is larger. We found no study that says how many people believe the idea. We only know that it stands in many reports.
+*What is true:* The rule asks how well the points of this set fix the numbers of this model, if the model is right and each point is free. It does not see a run that is slow as a whole, a thermometer that shows one degree too much, or a law that does not hold. The ± is the smallest uncertainty that you can have, and the true one is larger. We found no study that says how many people believe the idea. We only know that it stands in many reports. The bags of @sec:cur-a-die show how large the gap can be.
 :::
 
 The bag has limits as well. With five runs in it, it gives a rough idea and no more, and with two runs it is useless. It also cannot see what is wrong in *all* the runs. If the instrument reads 10 percent too much every day, each slip in the bag has this mistake on it. Against that only another instrument helps, or a sample whose value is known.

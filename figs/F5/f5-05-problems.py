@@ -44,7 +44,7 @@ def weights(c):
     c.text(f(1.1, 0.9), STRUT + f"curve: {k:.3f}", pos="right", gap=0, color=CHOSEN)
     c.text(f(0.15, 0.1), STRUT + "invented", pos="right", gap=0, color=RAW)
     g = frame(c, (0, 3.3), (-1.75, 0.1), (8.0, 0.9, 12.4, 5.5))
-    g.axes("t", r"\ln\ \text{of the signal}", "min", "", xticks=range(4), yticks=(-1.5, -1, -0.5, 0), over=0.1, xat=-1.75)
+    g.axes("t", r"\ln\text{ of the signal}", "min", "", xticks=range(4), yticks=(-1.5, -1, -0.5, 0), over=0.1, xat=-1.75)
     g.curve(lambda t: -line * t, 0, 3.3, color=LOST)
     g.curve(lambda t: -k * t, 0, 3.3, color=CHOSEN, dash="dashed", width=1.2)
     rings(c, g, T4, -ell, color="ink", r=2.4)
@@ -75,7 +75,7 @@ def valley(c):
     for k in way:
         f.point(k, s(k), color=CHOSEN, r=2.6)
     c.text(f(0.515, 0.0325), STRUT + "start, 0.500", pos="right", gap=0, color=CHOSEN)
-    c.text(f(0.69, 0.011), STRUT + "then 0.645 and 0.669", pos="center", color=CHOSEN)
+    c.text(f(0.70, 0.0175), STRUT + "then 0.645 and 0.669", pos="center", color=CHOSEN)
     c.text(f(0.56, 0.0455), STRUT + "three invented points", pos="right", gap=0, color=RAW)
 
 
@@ -96,7 +96,7 @@ def summary(c):
         c.text((1.35, y), STRUT + words.replace("±", r"$\pm$"), pos="right", gap=0)
         c.text((9.85, y), STRUT + where, pos="left", gap=0, color=RAW)
         if k < 5:
-            c.segment((0.4, y - 0.535), (9.9, y - 0.535), color="grid", width=0.7)
+            c.segment((0.4, y - 0.535), (9.9, y - 0.535), color="light", width=0.7)
         x0, sign = 10.5, k
         f = frame(c, (0, 1), (-1, 1), (x0, y - 0.36, x0 + 2.4, y + 0.36))
         if sign == 0:

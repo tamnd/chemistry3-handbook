@@ -109,7 +109,7 @@ What did the eight numbers of the last polynomial learn? The errors. Each point 
 ::: misconception mis:cur-higher-r2 (The higher r² shows the better model)
 *The idea:* $r^2$ says how good a model is, so the model with the higher one is the right one. With 0.999 there can be no doubt.
 
-*What is true:* $r^2$ says how much of the scatter of the points a model takes away. A model with more free numbers always takes away at least as much. And for data that fall or rise strongly, even a wrong shape comes near 1. Andrej-Nikolai Spiess and Natalie Neumeyer computed thousands of curves whose true model they knew, and fitted them with the true and with wrong models. $r^2$ often changed only in the third to the fifth digit, while other measures showed a much larger difference [@spiess2010]. Look at the shape of what is left over, compare the typical miss with the error of your readings, and count the free numbers.
+*What is true:* $r^2$ says how much of the scatter of the points a model takes away. A model with more free numbers always takes away at least as much. And for data that fall or rise strongly, even a wrong shape comes near 1. Andrej-Nikolai Spiess and Natalie Neumeyer computed thousands of curves whose true model they knew, and fitted them with the true and with wrong models. $r^2$ often changed only in the third to the fifth digit, while other measures showed a much larger difference [@spiess2010]. Look at the shape of what is left over, compare the typical miss with the error of your readings, and count the free numbers (@sec:cur-ladder).
 :::
 
 ::: figure fig:cur-error-high-r {fig=f5-05-error-high-r width=1}

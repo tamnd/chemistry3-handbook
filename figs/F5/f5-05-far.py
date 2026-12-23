@@ -11,7 +11,7 @@ def s21(k):
 
 
 def plain(k, most=60):
-    """The walk for k alone, with each step in full."""
+    """The walk for only k, with each step in full."""
     out = [k]
     for _ in range(most):
         e = np.exp(-k * T21)
@@ -30,7 +30,7 @@ assert [f"{k:.3f}" for k in (FAR[1], FAR[2], FAR[25], FAR[29], FAR[30])] == ["-6
 
 
 @figure("f5-05-walk-of-the-fit", size=(FULL, 2.6), kind="graph",
-        alt="The constant k against the number of the step, for two walks from k 6. The blue one, with k alone, falls to minus 6.3 and climbs in 30 even steps back to 1. The orange one, "
+        alt="The constant k against the number of the step, for two walks from k 6. The blue one, with only k, falls to minus 6.3 and climbs in 30 even steps back to 1. The orange one, "
             "with height and k, stays near minus 6 for four steps, is at minus 2.5 at the fifth and leaves the plot upwards at the sixth: 67,084.")
 def walks(c):
     page(c, FULL, 2.6)
@@ -48,7 +48,7 @@ def walks(c):
         c.polygon([(x - 0.09, y - 0.09), (x + 0.09, y - 0.09), (x + 0.09, y + 0.09), (x - 0.09, y + 0.09)], fill=LOST, color=LOST, width=0.5)
     c.arrow(f(5, -2.48), tuple(up), color=LOST, width=1.4)
     c.text(f(6.4, 5.6), STRUT + "height and $k$: 67,084, lost", pos="right", gap=0, color=LOST)
-    c.text(f(18.2, -3.3), STRUT + "$k$ alone: home after 30 steps", pos="right", gap=0, color=CHOSEN)
+    c.text(f(18.2, -3.3), STRUT + "only $k$: home after 30 steps", pos="right", gap=0, color=CHOSEN)
 
 
 PARTS = [(6 + p * (FAR[1] - 6), p) for p in (1, 0.5, 0.25)]

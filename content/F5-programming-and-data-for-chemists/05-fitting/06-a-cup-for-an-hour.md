@@ -8,7 +8,7 @@ A cup of warm water on a table does nothing at all, and that makes it a good pat
 
 **Not yet tested by a person.** The numbers further down are computed, and nobody has done this lab yet. If you do it, your cup is worth more than our table.
 
-:::: lab lab:cur-cup-for-an-hour (A cup for an hour) {kind=activity kit=kitchen adult=true materials="warm-water 250 mL, thermometer 1 piece"}
+:::: lab lab:cur-cup-for-an-hour (A cup for an hour) {kind=activity kit=kitchen,measuring adult=true materials="warm-water 250 mL, water, thermometer 1 piece"}
 
 This lab is for everybody from ten years on. You need warm water from the tap, not above 50 °C, a heavy cup that does not tip over, a kitchen thermometer with a metal probe and a display, a tray, a clock, paper and a pencil. It takes an hour and a quarter, and most of it is waiting.
 

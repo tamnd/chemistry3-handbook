@@ -89,9 +89,9 @@ def mix(c):
     g.curve(lambda t: above(1.4, 5.0, t), 0, 4, color=LOST, dash="dashed", n=300)
     g.curve(lambda t: above(1.2, 2.8, t), 0, 4, color=CHOSEN, n=300)
     c.text(g(1.35, 0.0145), STRUT + "1.4 and 5.0: out of the band", pos="right", gap=0, color=LOST)
-    c.text(g(1.35, -0.0045), STRUT + "1.2 and 2.8: inside", pos="right", gap=0, color=CHOSEN)
-    c.text(g(3.95, -0.0085), STRUT + "band of the error, 1 percent", pos="left", gap=0, color=RAW)
-    c.text(g(1.35, -0.0155), STRUT + "true constants: 1.0 and 2.0", pos="right", gap=0)
+    c.text(g(1.35, 0.0045), STRUT + "1.2 and 2.8: inside", pos="right", gap=0, color=CHOSEN)
+    c.text(g(3.95, 0.0083), STRUT + "band of the error, 1 percent", pos="left", gap=0, color=RAW)
+    c.text(g(3.95, -0.0172), STRUT + "true constants: 1.0 and 2.0", pos="left", gap=0)
 
 
 # ------------------------------------------------------------------------------- eight points of e^-t with an error of 0.02
@@ -170,7 +170,7 @@ def ahead(c):
         f.curve((xs[:n], ys[:n]), color=colour, width=1.5)
         x, y = xs[n - 1], ys[n - 1]
         if n == len(xs):
-            c.text(f(x, y), STRUT + f"degree {d}", pos="right", gap=4, color=colour)
+            c.text(f(x, y + {2: -0.06, 3: 0.06}.get(d, 0)), STRUT + f"degree {d}", pos="right", gap=4, color=colour)
         else:
             c.text(f(x, y), STRUT + f"{d}", pos="below left" if y < 0 else "above", gap=3, color=colour)
     c.segment(f(0, 0), f(2.75, 0), color="muted", width=0.7)
@@ -198,7 +198,7 @@ def same_r(c):
         f = frame(c, (0, 4), (0, 1.05), (x0, 3.95, x0 + 5.2, 6.4))
         f.axes("", r"\text{signal}", "", "", xticks=(), yticks=(0, 1), over=0.1)
         f.curve(lambda t, p=p: decay(t, *p), 0, 4, color=colour, width=1.5)
-        g = frame(c, (0, 4), (-0.028, 0.028), (x0, 0.85, x0 + 5.2, 3.1))
+        g = frame(c, (0, 4), (-0.028, 0.034), (x0, 0.85, x0 + 5.2, 3.1))
         g.axes("t", r"\text{left over}", "", "", xticks=range(5), yticks=(-0.02, 0, 0.02), over=0.1, xat=-0.028)
         zero(c, g, color="muted")
         sticks(c, g, T41, r, color=colour, width=0.7)
@@ -209,7 +209,7 @@ def same_r(c):
             rings(c, f, T41[::2], yy[::2], color="ink", r=1.5)
             rings(c, g, T41, r, color="ink", r=1.5)
         c.text((x0 + 3.2, 5.7), STRUT + f"$r^2$ = {value:.4f}")
-        c.text((x0 + 3.1, 2.95), STRUT + words, color=colour)
+        c.text((x0 + 3.4, 3.1), STRUT + words, color=colour)
     c.text((7.9 + 3.2, 5.2), STRUT + "simulated", color=RAW, size=FINE)
 
 
@@ -239,7 +239,7 @@ def kept(c):
     rings(c, f, a, b, color="ink")
     rings(c, f, T21S[14:], y[14:], color=RAW)
     c.text(f(0.75, 0.98), STRUT + "to fit: 14 points", pos="center")
-    c.text(f(2.12, 0.98), STRUT + "to test: 7 points", pos="center", color=RAW)
+    c.text(f(2.14, -0.12), STRUT + "to test: 7 points", pos="center", color=RAW)
     c.text(f(0.03, 0.12), STRUT + "blue: a decay, two free numbers", pos="right", gap=0, color=CHOSEN)
     c.text(f(0.03, -0.12), STRUT + "orange: a polynomial, six free numbers", pos="right", gap=0, color=LOST)
     miss = [float(np.sqrt(((y[14:] - g) ** 2).mean())) for g in (decay(T21S[14:], *w.p), np.polyval(p, T21S[14:]))]

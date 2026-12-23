@@ -167,13 +167,13 @@ def sticks(c, f, xs, ys, color=RAW, width=0.9):
         c.segment(f(x, 0), f(x, y), color=color, width=width)
 
 
-def bar(c, a, b, color="ink", cap=0.09, width=1.2):
+def bar(c, a, b, color="ink", cap=0.09, width=1.2, **kw):
     """A bar with two caps between two points above each other or beside each other."""
-    c.segment(a, b, color=color, width=width)
+    c.segment(a, b, color=color, width=width, **kw)
     flat = abs(a[1] - b[1]) < 1e-9
     for x, y in (a, b):
         c.segment((x - (0 if flat else cap), y - (cap if flat else 0)), (x + (0 if flat else cap), y + (cap if flat else 0)), color=color,
-                  width=width)
+                  width=width, **kw)
 
 
 __all__ = ["BAD", "CHOSEN", "END26", "FILL", "FINE", "FULL", "GOOD", "LOST", "P26", "PAPER", "RAW", "ROOT", "SOFT", "STRUT", "T21", "T26", "T4", "Y21",
