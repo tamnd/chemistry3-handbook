@@ -1,0 +1,45 @@
+# Q1, chapter 8. Helium with both electrons in the function exp(-zeta r). The three costs are eq:hli-three-bills with Z = 2, in hartree. The nucleus keeps its two protons,
+# and only the size of the cloud changes. The lowest sum, -2.8477, is at zeta = 27/16 = 1.6875. The still picture is figs/Q1/q1-08-turn-the-charge.py.
+inputs:
+  - key: zeta
+    label: {en: "ζ, large means a narrow cloud", vi: "ζ, lớn nghĩa là đám mây hẹp"}
+    min: 0.8
+    max: 2.6
+    step: 0.01
+    start: 2
+readout:
+  - key: motion
+    label: {en: "Motion", vi: "Chuyển động"}
+    unit: "hartree"
+    digits: 3
+  - key: pull
+    label: {en: "Pull of the nucleus", vi: "Lực hút của hạt nhân"}
+    unit: "hartree"
+    digits: 3
+  - key: push
+    label: {en: "Push between the electrons", vi: "Lực đẩy giữa hai electron"}
+    unit: "hartree"
+    digits: 3
+  - key: sum
+    label: {en: "Sum", vi: "Tổng"}
+    unit: "hartree"
+    digits: 3
+say:
+  best:
+    en: "This is the lowest sum. Here one more small turn of the size costs as much as it saves."
+    vi: "Đây là tổng thấp nhất. Tại đây, đổi kích thước thêm một chút thì mất bao nhiêu cũng được lại bấy nhiêu."
+  narrow:
+    en: "The cloud is too narrow. If it gets wider, motion and push get cheaper by more than the pull loses."
+    vi: "Đám mây quá hẹp. Nếu nó rộng ra, phần chuyển động và lực đẩy giảm nhiều hơn phần lực hút mất đi."
+  wide:
+    en: "The cloud is too wide. The electrons are far from the nucleus, and the pull loses more than the others save."
+    vi: "Đám mây quá rộng. Electron ở xa hạt nhân, và phần lực hút mất nhiều hơn phần hai chi phí kia tiết kiệm được."
+checks:
+  - in: {zeta: 2}
+    out: {motion: 4, pull: -8, push: 1.25, sum: -2.75, say: narrow}
+  - in: {zeta: 1.69}
+    out: {motion: 2.8561, pull: -6.76, push: 1.05625, sum: -2.84765, say: best}
+  - in: {zeta: 0.8}
+    out: {motion: 0.64, pull: -3.2, push: 0.5, sum: -2.06, say: wide}
+  - in: {zeta: 2.6}
+    out: {motion: 6.76, pull: -10.4, push: 1.625, sum: -2.015, say: narrow}
