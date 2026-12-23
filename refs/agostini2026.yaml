@@ -1,0 +1,9 @@
+key: agostini2026
+type: dataset
+authors: [S. Agostini, D. M. Segura, V. Zarth, R. Lovchik, J. Perez-Mercader, A. W. Knoll, H. Wolf, P. Schwaller]
+title: "Experimental dataset for hypothesis-driven experimentation and bayesian optimization of the Belousov-Zhabotinsky reaction"
+publisher: "Zenodo"
+year: 2026
+doi: 10.5281/zenodo.24685778
+open: true
+note: "The voltage of the five control runs. Version 2, CC BY 4.0."

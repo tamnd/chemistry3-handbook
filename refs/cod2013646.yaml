@@ -1,0 +1,11 @@
+key: cod2013646
+type: web
+title: "Crystallography Open Database, entry 2013646: potassium 18-crown-6 pentaiodide at 170 K"
+publisher: Crystallography Open Database
+year: 2003
+url: https://www.crystallography.net/cod/2013646.html
+accessed: 2026-12-23
+open: true
+note: The file was read. The entry takes the structure from I. Pantenburg and I. Müller, Acta Crystallographica C 59, 2003, pages m427 to m428, 10.1107/S010827010301953X.
+uses:
+  A1/12: "The places of the atoms of the ring with its potassium ion, and the three distances from potassium to oxygen."
