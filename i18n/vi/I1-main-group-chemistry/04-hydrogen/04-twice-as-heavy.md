@@ -18,7 +18,7 @@ Vì sao khối lượng hạt nhân lại có chuyện gì với ánh sáng? Ele
 Vạch đỏ của hydrogen dưới một kính phóng đại mạnh. Vạch bạn đi kèm yếu ớt nằm lệch 0,18 nm về phía sóng ngắn. Trong hydrogen tự nhiên nó yếu hơn vạch chính hàng nghìn lần, nên ở đây nó được vẽ quá đậm. Vị trí được tính riêng cho sách này, từ các khối lượng.
 :::
 
-Vạch bạn ấy có ở đó, nhưng mờ. Mẫu đầu tiên không hơn gì hydrogen thường. Vì thế Ferdinand Brickwedde ở Washington để hydrogen lỏng sôi bay đi, cho đến khi chỉ còn một phần nhỏ. Loại nặng sôi khó hơn một chút và ở lại. Trong phần còn lại ấy, các vạch yếu mạnh lên gấp bảy, và chúng đứng đúng chỗ mà phép tính đã đặt. Bài báo ra mắt năm 1932 [@urey1932], và Urey nhận giải Nobel năm 1934.
+Vạch bạn đi kèm có ở đó, nhưng mờ. Mẫu đầu tiên không hơn gì hydrogen thường. Vì thế Ferdinand Brickwedde ở Washington để hydrogen lỏng sôi bay đi, cho đến khi chỉ còn một phần nhỏ. Loại nặng sôi khó hơn một chút và ở lại. Trong phần còn lại ấy, các vạch yếu mạnh lên gấp bảy, và chúng đứng đúng chỗ mà phép tính đã đặt. Bài báo ra mắt năm 1932 [@urey1932], và Urey nhận giải Nobel năm 1934.
 
 Nguyên tử mới có một proton và một neutron. Nó được gọi là *deuterium* (đơteri), theo chữ Hi Lạp có nghĩa là thứ hai, và viết là $\ce{^2H}$ hay D. Trong tự nhiên, cứ một triệu nguyên tử hydrogen thì có 156 nguyên tử loại này, tức một trên 6420 [@wikipediadeuterium2026]. @fig:hyd-three-hydrogens có cả ba loại hydrogen. Loại thứ ba, *tritium* (triti), có tính phóng xạ.
 
