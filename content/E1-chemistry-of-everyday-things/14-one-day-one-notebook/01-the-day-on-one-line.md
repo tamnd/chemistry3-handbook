@@ -27,7 +27,7 @@ One stop is different from the others. The headache tablet has its number on the
 Fourteen chapters, so fourteen sets of molecules? Look at the actors again. Some of them come back all day long, and @fig:day-many-rooms shows four families that do.
 
 ::: figure fig:day-many-rooms {fig=e1-14-one-molecule-many-rooms width=1}
-Four families and the rooms where this book meets them. A dot means that the family has a job in that chapter. The column of the sunscreen is left for you: its list is on the bottle, which can stay closed.
+Four families and the rooms where this book meets them. A dot means that the family has a job in that chapter. The sunscreen has one dot, and the question at the end of this section asks for its job.
 :::
 
 Follow the calcium ion. At seven it spoils your soap, because the two make scum. Ten minutes later you brush your teeth, and there it is a part of the stone itself. In the baking powder it sits in one of the acids. In the laundry the powder spends a good part of its mass on calcium, before any stain is touched. At five in the afternoon it lies as a white crust in the kettle, and at six it is in the wall, as the chalk in the paint. It is the same ion each time. What changes is who is beside it.
@@ -68,7 +68,7 @@ One rule for the list of stops: you tell what happened anyway. Nothing is opened
 
 ::: check chk:the-day-on-one-line
 1. Choose two stops of @fig:day-line. What is the thing, what is the molecule or the ion, and what does the number count?
-2. A sunscreen is a cream that is kept together by a molecule with two ends, and it leaves a film on the skin. Which two rows of @fig:day-many-rooms do you expect in its column? Where would you look?
+2. The sunscreen has one dot in @fig:day-many-rooms. Which family is it, and what is its job in the bottle?
 3. A layer of limescale is 0.9 mm thick. How many steps of the ruler of @fig:day-sizes is it from the dry paint with 0.040 mm: about one, two or three?
 4. "There is only 0.36 mg of it, so it cannot do anything." What is missing in this sentence?
 :::
