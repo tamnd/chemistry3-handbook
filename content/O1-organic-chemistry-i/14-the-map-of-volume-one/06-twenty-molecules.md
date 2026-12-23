@@ -125,4 +125,4 @@ There is no number here for "passed". A person who gets nine cards right and kno
 
 - Take card 2 and put another bromide in, so that nobody can ask about the hand. Does the pair still come from behind?
 - Take card 5 and take one methyl group away. Go through the gates again. Which gate opens?.
-- Make card 21. Choose a molecule from Chapters 8 to 13, change it a little, and send it to a friend with a partner on paper. Can you say for your own card how sure you are?
+- Choose five cards and exchange the partners among them. Which of the new pairs do nothing at all, and at which gate do they stop?

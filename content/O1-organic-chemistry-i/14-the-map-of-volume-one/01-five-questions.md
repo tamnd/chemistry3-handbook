@@ -99,6 +99,14 @@ Gate 4 stops you. Three methyl groups stand round the next carbon atom, and one 
 
 So a shut gate is not a hole in your knowledge. It is a prediction, and somebody has tested it.
 
+::: misconception mis:map-looks-alike (What looks alike reacts alike)
+Look at the first pair in @fig:map-error-likeness. Both molecules are $\ce{C5H11Br}$, both have bromine at the end of the chain, and both have a branch. With ethoxide one gives an ether and the other gives next to nothing. Now look at the second pair. A long ion bites its own tail, and a small ion meets a stranger. The drawings have nothing in common, and the step is the same: a pair comes from behind, and bromide goes. So the likeness that counts is not in the drawing as a whole. It sits at two spots, the pair and the place. When Daniel Domin and his colleagues let students sort compounds, the feature by which the students sorted was not stable. It moved with the topic of the week [@domin2008]. We read the abstract only. So before you say "this is like that", go through @sec:map-gates and say *at which gate* the two are alike.
+:::
+
+::: figure fig:map-error-likeness {fig=o1-14-error-by-likeness width=1}
+Two molecules that look alike and go two ways, and two that look different and do the same.
+:::
+
 ::: check chk:map-five
 1. In @fig:map-check-five you see a case with five empty lines. Fill them in. Do not write a name.
 2. Which gate decides between 1-bromobutane and 2-bromo-2-methylpropane when each of them stands in water?

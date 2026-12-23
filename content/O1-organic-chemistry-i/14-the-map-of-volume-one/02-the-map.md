@@ -93,6 +93,14 @@ What is this good for? Suppose you meet a new partner next year, one that is not
 
 The six kinds are our choice and no law of nature. Chemists sort in more than one way, and at the borders it is a matter of taste. Way 12 can go in one step or by a cation, and we put both under one colour, for in both a pair comes and a group goes.
 
+::: misconception mis:map-a-list (Organic chemistry is a list of reactions with names)
+A name is short and feels like knowledge. "Williamson's ether synthesis: an alkoxide and a bromide give an ether." Now somebody asks for ethoxybenzene, and in @fig:map-error-name two people use this name. The first takes ethoxide and bromobenzene. The name fits, and nothing happens. The carbon atom with bromine is a part of the flat ring, and the ring itself stands where the pair would have to come from. The second takes the ion of phenol and bromoethane, and the ether is made. The name did not see the difference, and gate 4 did. The students in the study of Bhattacharyya and Bodner had the product in mind and drew arrows that would lead to it [@bhattacharyya2005], and a list of names invites you to do the same. Some wrong ideas of the first year are still there in the fourth [@rushton2008]. We read the abstracts only. The table of @sec:map-ways is a list too, but do not learn it as one. Learn the six kinds, and ask the five questions.
+:::
+
+::: figure fig:map-error-name {fig=o1-14-error-by-name width=1}
+One target and one name. The name fits both rows, and only one of them gives the ether.
+:::
+
 ## What happens to the hand {#sec:map-hand}
 
 One column of the table deserves a sheet of its own. If the carbon atom at which something happens has a hand, will the product have one? @fig:map-hands sorts the ways by this question.
