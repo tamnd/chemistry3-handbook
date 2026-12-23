@@ -18,7 +18,7 @@ You make a dark field with a pencil, lift it with sticky tape, and split it by f
 
 No dangerous substance is used here, so there is no pictogram. Read these points before you start.
 
-- **Glasses on.** A flying end of tape and a broken pencil point are sharp enough for an eye.
+- **Glasses on.** Everybody at the table wears safety glasses. A flying end of tape and a broken pencil point are sharp enough for an eye.
 - **Tear the tape on its own holder or have the adult cut it.** You need no knife and no blade.
 - **Tape goes on paper and on tape.** Never wind it round a finger, and never put it on skin, hair, a face or an animal. Around a finger it can stop the blood.
 - **Sit at the table.** Do not walk about with a sharp pencil, and keep it out of your mouth.
@@ -32,6 +32,7 @@ No dangerous substance is used here, so there is no pictogram. Read these points
 
 **On the table.**
 
+- Safety glasses for everybody at the table.
 - A soft pencil, 2B or softer. An HB works too, with a paler field.
 - Clear sticky tape, about 2 cm wide.
 - Three sheets of white paper: one to write on, one for the strips, one under your work.

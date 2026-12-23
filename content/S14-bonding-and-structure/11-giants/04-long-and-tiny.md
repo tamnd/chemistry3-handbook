@@ -12,7 +12,7 @@ Take ethane, $\ce{CH3-CH3}$. Put more and more groups $\ce{CH2}$ between the two
 Pieces of three chains in a plastic. Along a chain the holding is strong, and from chain to chain it is weak. The real chains are far longer and are bent and tangled.
 :::
 
-A substance of such long chains is called a polymer. In a tough sort of polyethylene one chain can have 250,000 groups $\ce{CH2}$ [@wikipediapolyethylene2026]. Even that is not a giant structure in our sense, because each chain has an end, and between the chains there are only weak forces. So polyethylene gets soft at about 110 °C, and no bond in a chain breaks. Volume S22 is about polymers, and M1 begins with the fight over the question if they exist.
+A substance of such long chains is called a polymer. In a tough polyethylene one chain can have 250,000 groups $\ce{CH2}$ [@wikipediapolyethylene2026]. Even that is not a giant structure in our sense, because each chain has an end, and between the chains there are only weak forces. So polyethylene gets soft at about 110 °C, and no bond in a chain breaks. Volume S22 is about polymers, and M1 begins with the fight over the question if they exist.
 
 So the direction of the strong bonds decides again. Diamond is strong in all directions, graphite in two, and a thread of long chains in one.
 

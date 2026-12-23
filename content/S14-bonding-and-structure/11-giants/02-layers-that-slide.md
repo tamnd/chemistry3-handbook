@@ -2,7 +2,7 @@
 title: Layers that slide
 ---
 
-Draw a line with a pencil. You have rubbed off a solid with a sheet of paper. Paper cannot do that to a diamond, and it can hardly do it to a nail. So the grey stuff must come apart easily somewhere. But where?
+Draw a line with a pencil. You have rubbed off a solid with a sheet of paper. Paper cannot do that to a diamond, and it can hardly do it to a nail. So the grey solid must come apart easily somewhere. But where?
 
 ## Two distances {#sec:gia-two-distances}
 

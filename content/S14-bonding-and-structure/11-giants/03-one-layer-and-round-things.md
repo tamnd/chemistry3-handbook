@@ -52,7 +52,7 @@ The ball has 60 corners, 12 rings of five and 20 rings of six. How many bonds ar
 *The test.* For every closed ball of rings, corners minus edges plus rings must give 2. Here it is $60 - 90 + 32 = 2$. The ball closes.
 :::
 
-The three leaders of the work received the Nobel Prize in Chemistry in 1996. In 1985 they had a mass and a good idea, but no picture. Five years later others made grams of the stuff, and then it could be measured in many ways [@nobelchemistry1996].
+The three leaders of the work received the Nobel Prize in Chemistry in 1996. In 1985 they had a mass and a good idea, but no picture. Five years later others made grams of it, and then it could be measured in many ways [@nobelchemistry1996].
 
 Is $\ce{C60}$ a giant? No. It ends after 60 atoms, so it is a molecule, and its solid is a crystal of molecules. It behaves like one: it dissolves in some liquids like those in paint thinner, with a purple colour, and diamond and graphite never do that [@wikipediafullerene2026].
 

@@ -63,10 +63,10 @@ Two solids with formulas that look alike. Left: dry ice, with a molecule whereve
 
 In dry ice you find molecules. Inside each one, two double bonds hold the atoms. Between the molecules there are only weak forces, and one molecule leaves its neighbours for 0.26 eV [@linstrom2026]. At −78 °C this is already easy, and dry ice turns into gas. No bond between C and O breaks.
 
-In quartz each silicon atom has four oxygen neighbours, and each oxygen atom has two silicon neighbours. That is why there are two O for each Si. The formula is a count again. Each bond between Si and O costs 4.83 eV, and to make a liquid or a gas you must open many of them. Quartz melts only at about 1,700 °C [@robie1995].
+In quartz each silicon atom has four oxygen neighbours, and each oxygen atom has two silicon neighbours. That is why there are two O for each Si. The formula is a count again. Each bond between Si and O costs 4.83 eV, and to make a liquid or a gas you must open many of them. Quartz melts only at about 1700 °C [@robie1995].
 
 ::: misconception mis:gia-sio2-molecule (Sand is made of molecules of $\ce{SiO2}$)
-The formula looks like that of $\ce{CO2}$, so many people picture small groups O-Si-O that lie side by side. Look for such a group in @fig:gia-quartz-and-dry-ice. Take a silicon atom: four oxygen atoms are bonded to it, and not two. Take one of these oxygen atoms: it belongs to the next silicon atom as much as to yours. A school test on bonding has questions on such lattices [@peterson1989]. We read only its summary, so we cannot say how many learners make this mistake.
+The formula looks like that of $\ce{CO2}$, so many people picture small groups O-Si-O that lie side by side. Look for such a group in @fig:gia-quartz-and-dry-ice. Take a silicon atom: four oxygen atoms are bonded to it, and not two. Take one of these oxygen atoms: it belongs to the next silicon atom as much as to yours. A school test on bonding has questions on such lattices [@peterson1989]. We read only its summary, so we cannot say how many learners make this mistake. The sentences before this box, in @sec:gia-why-not-a-molecule, count the neighbours of both atoms.
 :::
 
 Why does silicon not do what carbon does, and make two double bonds? Compare what the bonds are worth. @fig:gia-why-no-sio2-molecule does it for one atom of silicon and one atom of carbon.

@@ -36,7 +36,7 @@ Do not burn a diamond, do not grind sand, and do not heat sand in a glass to tes
 
 ## Where it goes
 
-P1 has a photograph of single atoms of graphite in its first chapter, and it compares quartz with carbon dioxide at its end. S17 is about rates: why a powder reacts faster than a lump, and why a diamond waits. S22 and M1 are about long chains, M2 is about solids and their faults, and M5 is about very small pieces. Chapter 12 asks what you can tell about a solid from its structure when you do not know its name.
+P1 has a photograph of single atoms of graphite in its first chapter, and it compares quartz with carbon dioxide at its end. S17 is about rates: why a powder reacts faster than a lump, and why a diamond waits. S22 and M1 are about long chains, M2 is about solids and their faults, and M5 is about tiny pieces. Chapter 12 asks what you can tell about a solid from its structure when you do not know its name.
 
 ## Talk about it
 

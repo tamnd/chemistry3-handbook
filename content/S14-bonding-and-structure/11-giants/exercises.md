@@ -36,7 +36,15 @@ Three cubes of carbon lie on a table, each 1.00 cm³ large: diamond with 3.52 g/
 :::
 
 ::: exercise exr:gia-order-five-lengths {level=1 kind=data}
-Order these five lengths from short to long: from layer to layer in graphite; from atom to atom in diamond; from atom to atom in graphite; from atom to atom in silicon; from the middle of one $\ce{C60}$ ball to the middle of the next in the solid. The numbers are 142, 154, 235, 335 and 1000 pm, and you match them. Behind which of the five is there a covalent bond?
+Order these five lengths from short to long.
+
+- From layer to layer in graphite.
+- From atom to atom in diamond.
+- From atom to atom in graphite.
+- From atom to atom in silicon.
+- From the middle of one $\ce{C60}$ ball to the middle of the next in the solid.
+
+The numbers are 142, 154, 235, 335 and 1000 pm, and you match them. Behind which of the five is there a covalent bond?
 :::
 
 ::: exercise exr:gia-which-form {level=1 kind=context}

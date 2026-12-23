@@ -6,7 +6,7 @@ title: Giants
 Three goods made of carbon. The two prices are of 2025 in the United States [@usgsgraphite2026; @usgsdiamond2026]. The lead of a pencil is graphite mixed with clay. Photographs: pencils, Daniel M German, CC BY 3.0; graphite, Rob Lavinsky, iRocks.com, CC BY-SA 3.0; diamonds, James St. John, CC BY 2.0.
 :::
 
-Buy one gram of graphite from a mine, the grey stuff in your pencil. You pay a tenth of a cent. Now buy one gram of small rough diamonds, the kind that a factory puts on its saws. You pay more than 30 dollars. That is over 30,000 times as much, and nobody has cut or polished anything yet (@fig:gia-price-list).
+Buy one gram of graphite from a mine, the grey solid in your pencil. You pay a tenth of a cent. Now buy one gram of small rough diamonds, the kind that a factory puts on its saws. You pay more than 30 dollars. That is over 30,000 times as much, and nobody has cut or polished anything yet (@fig:gia-price-list).
 
 Graphite is carbon. Diamond is carbon too, and nothing else. In 1797 Smithson Tennant burned both, and equal amounts gave equal amounts of the same gas [@wikipediadiamond2026].
 

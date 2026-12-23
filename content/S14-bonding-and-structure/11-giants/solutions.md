@@ -56,7 +56,7 @@ The first three get liquid or go to a gas below 120 °C, and they are soft. So l
 
 Silicon, quartz, silicon carbide and diamond need more than 1400 °C, and they are hard. To melt them you must open bonds.
 
-Rock salt needs 801 °C, and from this number alone you could take it for a net of bonds. The last column decides: molten salt conducts well, so it has charges that move, its ions. It is a giant structure of ions, and no pair is shared.
+Rock salt needs 801 °C, and if you had only this number, you could take it for a net of bonds. The last column decides: molten salt conducts well, so it has charges that move, its ions. It is a giant structure of ions, and no pair is shared.
 :::
 
 ::: answer exr:gia-three-nets
@@ -69,10 +69,10 @@ A is the net of diamond, and also of silicon, for the drawing gives no names. B 
 The formula of C follows from the lines. Each dark atom has four lines, and each light atom has two. A line has one dark and one light end. So $4 \times$ the number of dark atoms = $2 \times$ the number of light atoms, and there are two light ones for each dark one.
 
 Did you say that two *different* nets do the two things in B? It is one net. Three neighbours in a plane leave the fourth electron over, and this gives the current. And a net that goes on in a plane only leaves a gap to the next one, and this gives the sheets. @fig:gia-solution-three-nets has the names and the counts.
-:::
 
 ::: figure fig:gia-solution-three-nets {fig=s14-11-solution-three-nets width=1}
 For @exr:gia-three-nets. One atom of each kind is picked out, with its lines counted.
+:::
 :::
 
 ::: answer exr:gia-one-cubic-centimetre
@@ -104,7 +104,7 @@ For the last question you can defend other answers. A graphite edge on a drill w
 :::
 
 ::: answer exr:gia-density-of-diamond
-3.52 g/cm³. With 18 atoms it would be 7.9 g/cm³.
+3.51 g/cm³. With 18 atoms it would be 7.9 g/cm³.
 :::
 
 ::: solution exr:gia-density-of-diamond
@@ -112,7 +112,7 @@ For the last question you can defend other answers. A graphite edge on a drill w
 
 *The volume:* the edge is $3.567 \times 10^{-8}$ cm, and its cube is $4.538 \times 10^{-23}$ cm³.
 
-*The density:* $1.595/0.4538 = 3.52$ g/cm³. The box and the balance agree.
+*The density:* $1.595/0.4538 = 3.51$ g/cm³. The balance gives 3.52, so the two agree to 0.3 %.
 
 With 18 atoms you get 7.91 g/cm³, as heavy as iron. He forgot that the 8 corner atoms and the 6 face atoms also belong to the neighbour boxes. The shares give $8 \times 1/8 + 6 \times 1/2 + 4 = 8$.
 :::
@@ -196,11 +196,11 @@ Take one atom, not one mole. First find how much room it gives up when graphite 
 :::
 
 ::: answer exr:gia-press-a-diamond
-(a) 8.82 and 5.67 cubic ångströms. (b) About $1.0 \times 10^{9}$ Pa, which is 1.0 GPa.
+(a) 8.82 and 5.66 cubic ångströms. (b) About $1.0 \times 10^{9}$ Pa, which is 1.0 GPa.
 :::
 
 ::: solution exr:gia-press-a-diamond
-(a) One atom has the mass $12.01 \times 1.6605 \times 10^{-24} = 1.994 \times 10^{-23}$ g. In diamond it takes $1.994 \times 10^{-23}/3.52 = 5.67 \times 10^{-24}$ cm³. In graphite it takes $8.82 \times 10^{-24}$ cm³.
+(a) One atom has the mass $12.01 \times 1.6605 \times 10^{-24} = 1.994 \times 10^{-23}$ g. In diamond it takes $1.994 \times 10^{-23}/3.52 = 5.66 \times 10^{-24}$ cm³. In graphite it takes $8.82 \times 10^{-24}$ cm³.
 
 (b) The difference is $3.16 \times 10^{-24}$ cm³ $= 3.16 \times 10^{-30}$ m³. The energy is $0.02 \times 1.602 \times 10^{-19} = 3.2 \times 10^{-21}$ J. So $p = 3.2 \times 10^{-21}/3.16 \times 10^{-30} = 1.0 \times 10^{9}$ Pa.
 
