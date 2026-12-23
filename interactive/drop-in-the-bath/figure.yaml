@@ -1,0 +1,43 @@
+# S15, chapter 9. One drop of 0.05 mL, or more drops, in a glass, a bucket, a tub or a pool: which part of a million is it? Volumes are
+# compared here. The still picture is figs/S15/s15-09-drop-in-the-bath.py.
+inputs:
+  - key: vessel
+    label: {en: "Vessel: 1 glass, 2 bucket, 3 tub, 4 pool", vi: "Vật chứa: 1 cốc, 2 xô, 3 bồn tắm, 4 bể bơi"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: drops
+    label: {en: "Number of drops", vi: "Số giọt"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: colour
+    label: {en: "Colour in the water", vi: "Lượng màu trong nước"}
+    unit: "mL"
+    digits: 2
+say:
+  glass:
+    en: "The colour is {ppm} parts in a million. Take the bucket next, and say the number first."
+    vi: "Lượng màu là {ppm} phần triệu. Tiếp theo hãy chọn cái xô và đoán con số trước."
+  some:
+    en: "The drops are the same as in the glass. There is more water around them, so the part is smaller: {ppm} ppm."
+    vi: "Các giọt vẫn như trong cốc. Nước quanh chúng nhiều hơn nên phần của chúng nhỏ hơn: {ppm} ppm."
+  one:
+    en: "This is one part in a million, 1 ppm. The tub has a million drops of water, and one of them is yours."
+    vi: "Đây là một phần triệu, 1 ppm. Bồn tắm chứa một triệu giọt nước, và một giọt là của bạn."
+  pool:
+    en: "In the pool it is less than a millionth. The part is small, but it is not zero."
+    vi: "Trong bể bơi, phần này nhỏ hơn một phần triệu. Nó rất nhỏ, nhưng không bằng không."
+# By hand: 0.05 mL in 200 mL is 1 in 4000, 250 ppm. In 10 L it is 5 ppm, in 50 L 1 ppm, and in 50,000 L 0.001 ppm.
+checks:
+  - in: {vessel: 1, drops: 1}
+    out: {ppm: 250, colour: 0.05, say: glass}
+  - in: {vessel: 2, drops: 4}
+    out: {ppm: 20, colour: 0.2, say: some}
+  - in: {vessel: 3, drops: 1}
+    out: {ppm: 1, colour: 0.05, say: one}
+  - in: {vessel: 4, drops: 20}
+    out: {ppm: 0.02, colour: 1, say: pool}
