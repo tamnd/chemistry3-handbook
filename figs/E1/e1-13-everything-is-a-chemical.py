@@ -11,7 +11,7 @@ SPOTS = ((-0.95, 0.75, 20), (0.05, 1.05, 140), (0.95, 0.6, 250), (-1.15, -0.25, 
          (0.4, -1.05, 10))
 
 
-@figure("e1-13-everything-is-a-chemical", size=(FULL, 1.95), kind="drawing",
+@figure("e1-13-everything-is-a-chemical", size=(FULL, 1.95), kind="three-views",
         alt="Three views of water. First a glass of water. Then a circle with eight water molecules, each with one large ball and two small ones. Then "
             "one large molecule with its atoms named: one oxygen and two hydrogens.")
 def views(c):
