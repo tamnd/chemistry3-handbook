@@ -38,4 +38,4 @@ figures:
   - s15-08-summary-promise
 sims: []
 data: [P1/ord-yields]
-sources: [ahman2018, ciaaw2026, epaco2026, epagreen2026, hanson2016, kearnes2021, ord1976, poisoncontrol2026, poisoncontrolbattery2026, poisoncontrolfirstaid2026, poisoncontrolsalt2026, richards1905, shadreck2017]
+sources: [ahman2018, ciaaw2026, epaco2026, epagreen2026, hanson2016, kearnes2021, njcalciumoxide2003, ord1976, poisoncontrol2026, poisoncontrolbattery2026, poisoncontrolfirstaid2026, poisoncontrolsalt2026, richards1905, shadreck2017]

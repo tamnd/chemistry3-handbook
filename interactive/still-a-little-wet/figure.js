@@ -14,7 +14,7 @@ chbFigure("still-a-little-wet", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var m = mass(v.t);
-      return { m: m, y: 100 * m, say: m > 1 ? "over" : v.t < 6 ? "hidden" : "dry" };
+      return { m: m, y: 100 * m, say: m > 1 ? "over" : v.t < 8 ? "hidden" : "dry" };
     },
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], vi = t.lang === "vi", k, pts = [], wet = (m.m - DRY) / WET;

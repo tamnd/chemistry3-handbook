@@ -18,7 +18,7 @@ def f(c):
         c.path([(x - 1.1, 0.8), (x + 1.1, 0.8), (x + 0.9, 1.75), (x - 0.9, 1.75)], closed=True, width=1.0, fill=tint(GREY, 0.6))
         c.text((x, 1.27), STRUT + "1 kg of iron")
         c.text((x, 0.42), STRUT + words, size="large")
-    c.arrow((2.6, 1.95), (3.7, 2.75), color=MARK, width=1.5)
+    c.arrow((2.6, 1.95), (3.5, 2.6), color=MARK, width=1.5)
     cloud(c, 4.6, 3.3, 3.2, 1.6, ("1.18 kg", r"of CO$_2$"), OTHER)
     c.arrow((9.4, 1.95), (10.4, 2.6), color=MARK, width=1.5)
     drop(c, 11.5, 2.75, 0.9, WATER)

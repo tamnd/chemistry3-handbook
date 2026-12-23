@@ -10,7 +10,9 @@ Two numbers belong to every product. One of them comes from a pencil, and the ot
 The promise is a sum on paper. You can work it out before anything happens. What is made stands on the scale, and it comes later.
 :::
 
-Lime is a white powder for mortar and plaster. It is made from limestone in a hot kiln, and a gas leaves:
+Lime is a white solid for mortar and plaster. It burns eyes and skin, and nobody should breathe its dust [@njcalciumoxide2003]. So lime stays on paper in this book.
+
+It is made from limestone in a hot kiln, and a gas leaves:
 
 CaCO₃ → CaO + CO₂.
 
@@ -29,7 +31,7 @@ How much lime can come from 100 kg of limestone? Take the stone as pure CaCO₃.
 :::
 
 ::: figure fig:yld-lime-kiln-in-numbers {fig=s15-08-lime-kiln-in-numbers width=1}
-The same kiln in bars. The gas takes 44.0 kg of the stone away, and nobody can stop this. The missing lime is another matter. The 50.4 kg are invented.
+The same kiln in bars. If all the stone reacts, the gas takes 44.0 kg of it away, and nobody can stop this. The missing lime is another matter. The 50.4 kg are invented.
 :::
 
 Look at the bars in @fig:yld-lime-kiln-in-numbers. The kiln gets 100 kg and can never give 100 kg of lime. So do not compare the lime with the stone. Compare it with the promise.

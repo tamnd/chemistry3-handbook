@@ -24,7 +24,7 @@ These numbers are invented. All three groups were promised 1.00 g of chalk.
 | --- | ---: | ---: | ---: |
 | filter paper alone, g | 0.92 | 0.95 | 0.91 |
 | paper and powder, first weighing, g | 1.80 | 2.13 | 1.71 |
-| paper and powder, one day later, g | 1.79 | 1.86 | 1.70 |
+| paper and powder, one day later, g | 1.79 | 1.85 | 1.70 |
 | paper and powder, two days later, g | 1.79 | 1.85 | 1.70 |
 
 1. Which group weighed too early the first time? How do you see it?
@@ -36,8 +36,8 @@ These numbers are invented. All three groups were promised 1.00 g of chalk.
 
 Finish your own answers before you read on.
 
-Group B weighed too early, because its number fell by 0.27 g in one day. The yields are 87 percent for A, 90 percent for B and 79 percent for C.
+Group B weighed too early, because its number fell by 0.28 g in one day. The yields are 87 percent for A, 90 percent for B and 79 percent for C.
 
 In group C fine grains went through the paper, and they made the liquid cloudy. That is the first of the four places in @sec:yld-four-places.
 
-The 118 percent of group B come from the first weighing: 2.13 − 0.95 = 1.18 g. The promise was 1.00 g, so 0.18 g or more was not chalk. In the end it was 0.28 g of water.
+The 118 percent of group B come from the first weighing: 2.13 − 0.95 = 1.18 g. The promise was 1.00 g, so 0.18 g or more was not chalk. In truth it was more, because 0.28 g of water left.

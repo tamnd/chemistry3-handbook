@@ -11,7 +11,7 @@ Work out the yield. (a) Promised 12.0 g, made 9.0 g. (b) Promised 3.40 g, made 2
 :::
 
 ::: exercise exr:yld-soda-promise {level=1 kind=computation}
-5.0 g of baking soda meet plenty of vinegar: NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂. How many grams of CO₂ does the equation promise? The scale tells that 2.4 g have left the cup. What is the yield, and where can the rest of the gas be?
+5.0 g of baking soda meet plenty of vinegar: NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂. How many grams of CO₂ does the equation promise? The scale tells that 2.4 g have left the cup. What is the yield, and why can the number be under 100 percent?
 :::
 
 ::: exercise exr:yld-find-the-places {level=1 kind=context}
@@ -63,7 +63,7 @@ A powder dries, and a group weighs it once a day. The promise is 2.10 g.
 ::: exercise exr:yld-silver-on-the-paper {level=2 kind=estimation}
 In 1905 two chemists found that 100 g of silver give 132.867 g of silver chloride (@sec:yld-dry-until). The mass of the chlorine is the difference, 32.867 g.
 
-Suppose that 0.5 percent of the silver chloride had stayed on a filter, and that nobody had seen it. (a) About how many grams would be missing? (b) What would the chemists have found for the chlorine? (c) By about how many percent would this be wrong?
+They made sure that nothing was lost on the filter. Suppose that they had been careless: 0.5 percent of the silver chloride stays on the filter, and nobody sees it. (a) About how many grams would be missing? (b) What would the chemists have found for the chlorine? (c) By about how many percent would this be wrong?
 :::
 
 ::: exercise exr:yld-ions-after-the-filter {level=2 kind=derivation views=true}

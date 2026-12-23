@@ -30,7 +30,7 @@ Ten units of CaCO₃ at the start. Eight of them have changed, and two have not.
 
 Glowing charcoal is carbon. With plenty of air it becomes carbon dioxide. With little air a part of it becomes carbon monoxide, CO.
 
-That gas is poisonous, and it has no colour and no smell [@epaco2026]. So nobody burns charcoal in a room.
+That gas is poisonous, and it has no colour and no smell [@epaco2026]. So nobody burns charcoal in a room, a garage or a tent. An open window is not enough.
 
 ::: figure fig:yld-side-product {fig=s15-08-side-product width=1}
 One start and two products. Six atoms of carbon and five molecules of oxygen give four CO₂ and two CO. Of six atoms of carbon, four are in the CO₂.
@@ -50,7 +50,7 @@ The search in numbers. The three parts fill the promise. All numbers but the pro
 - Dust from the lime lies on the floor and in the pipes. It has 1.1 kg.
 - 50.4 + 4.5 + 1.1 = 56.0. The search is over.
 
-You see that a yield is a number that tells you to search. The search tells you what to change. Smaller stones would help with the first part, and a broom with the second.
+You see that a yield is a number that tells you to search. The search tells you what to change. Smaller stones would help with the first part, and a cover over the pipes with the second. A broom would only put the dust into the air.
 
 ::: misconception mis:yld-atoms-are-gone (A low yield means that atoms are gone)
 *"The yield is 87 percent, so 13 percent of the atoms have been used up."* It is easy to think so, because the scale shows less. But the scale shows only what lies on it.
@@ -71,7 +71,7 @@ Five steps, and each keeps 90 percent of what it gets. The filled bar shrinks. T
 :::
 
 ::: example ex:yld-five-steps (Five good steps)
-**Step by step.** You start with 100 g worth of the promise. After the first step there are 90 g. The second step gets only these 90 g. It keeps 90 percent of them, and this is 81 g.
+**Step by step.** Cut the promise into 100 equal parts. After the first step there are 90 parts. The second step gets only these 90 parts. It keeps 90 percent of them, and this is 81 parts.
 
 **Go on.** 81 × 0.9 = 72.9. Then 65.6, and then 59.0.
 
@@ -80,7 +80,7 @@ Five steps, and each keeps 90 percent of what it gets. The filled bar shrinks. T
 **A worse step.** With 80 percent in each step it is $0.8^5 = 0.328$. About a third is left.
 :::
 
-Some people take off 10 percent five times and say 50. But the second step does not lose 10 g. It loses 10 percent of 90 g, and this is 9 g. The losses get smaller, because less is there to lose from.
+Some people take off 10 percent five times and say 50. But the second step does not lose 10 parts. It loses 10 percent of 90 parts, and this is 9. The losses get smaller, because less is there to lose from.
 
 ::: figure fig:yld-chain-table {fig=s15-08-chain-table width=1}
 What is left after one to five equal steps, in percent. Go down a column: the longer the way, the more it matters how good each step is.

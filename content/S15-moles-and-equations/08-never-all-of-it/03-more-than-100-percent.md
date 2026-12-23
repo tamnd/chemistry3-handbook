@@ -66,9 +66,11 @@ When to stop. The last two numbers are the same, so the water has gone. The numb
 
 This rule has made history.
 
-In 1905 two chemists at Harvard wanted to know how heavy an atom of chlorine is. They made silver chloride from pure silver and weighed it. Their solid could hold on to a little of the salt that it was made from, up to one part in a thousand. So they left the whole solid in one dish from the start to the end, and none of it ever touched a filter [@richards1905].
+In 1905 two chemists at Harvard wanted to know how heavy an atom of chlorine is. They made silver chloride from pure silver and weighed it. A little of the solid could stay on a filter unseen. So they went two ways. Seven times they caught the solid on a filter. Three times it stayed in one dish from the start to the end [@richards1905].
 
-In ten runs, 100 g of silver gave 132.867 g of silver chloride on average. Five or six digits are worth something only when nothing sticks to the paper and nothing strange sticks to the solid.
+Both ways gave 132.867 g of silver chloride from 100 g of silver. So nothing that counts was lost on the filter.
+
+The other danger was a stranger. The solid could hold on to a little of the salt that it was made from, up to one part in a thousand. The two chemists worked with much water, and they washed the solid many times. Six digits are worth something only when both dangers are met.
 
 ::: check chk:more-than-100-percent
 1. The promise is 5.00 g, and the scale shows 5.40 g. Name two things that can be on the scale besides the product.

@@ -16,17 +16,17 @@ readout:
   - key: y
     label: {en: "Yield that the scale seems to show", vi: "Hiệu suất mà cân có vẻ cho thấy"}
     unit: "%"
-    digits: 0
+    digits: 1
 say:
   over:
     en: "More than the promise. Something besides chalk lies on the scale. Wait, and weigh again."
     vi: "Nhiều hơn lượng tính được. Trên cân có thứ khác ngoài đá phấn. Hãy chờ rồi cân lại."
   hidden:
-    en: "Now the yield is under 100 percent, and it looks good. But the mass still falls, so there is still water."
-    vi: "Bây giờ hiệu suất dưới 100 phần trăm và trông có vẻ ổn. Nhưng khối lượng vẫn giảm, nên vẫn còn nước."
+    en: "Now the yield is under 100 percent, and it looks good. But at the last weighing the mass was larger. Wait, and weigh again."
+    vi: "Bây giờ hiệu suất dưới 100 phần trăm và trông có vẻ ổn. Nhưng ở lần cân trước khối lượng còn lớn hơn. Hãy chờ rồi cân lại."
   dry:
-    en: "The second decimal has stopped moving. Two weighings agree, so you may write down 87 percent."
-    vi: "Chữ số thứ hai sau dấu phẩy đã đứng yên. Hai lần cân cho cùng kết quả, nên có thể ghi 87 phần trăm."
+    en: "The scale shows the same mass as two hours ago. Two weighings agree, so you may write down 87 percent."
+    vi: "Cân chỉ đúng khối lượng của hai giờ trước. Hai lần cân cho cùng kết quả, nên có thể ghi 87 phần trăm."
 # By hand: 0.87 + 0.25 = 1.12. After 2 h a quarter of the water is left, 0.0625 g, so 0.9325 g. After 6 h it is 0.25/64 = 0.00390625 g.
 checks:
   - in: {t: 0}
@@ -34,6 +34,6 @@ checks:
   - in: {t: 2}
     out: {m: 0.9325, y: 93.25, say: hidden}
   - in: {t: 6}
-    out: {m: 0.87390625, y: 87.390625, say: dry}
+    out: {m: 0.87390625, y: 87.390625, say: hidden}
   - in: {t: 8}
     out: {m: 0.8709765625, y: 87.09765625, say: dry}

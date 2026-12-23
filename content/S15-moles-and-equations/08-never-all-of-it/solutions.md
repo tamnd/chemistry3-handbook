@@ -43,7 +43,7 @@ title: Solutions
 :::
 
 ::: answer exr:yld-soda-promise
-2.6 g, and the yield is 92 percent. The rest is still in the liquid or in the cup.
+2.6 g, and the yield is 92 percent. Some gas is still in the liquid or in the cup, or it has not formed yet.
 :::
 
 ::: solution exr:yld-soda-promise
@@ -51,7 +51,7 @@ title: Solutions
 
 **The yield.** 2.4 divided by 2.62 is 0.92.
 
-**The rest.** 0.2 g of the gas have formed and have not left. Water can hold some of it, and some lies in the cup like water. A grain of soda may also lie on the bottom and wait.
+**The rest.** About 0.2 g are not accounted for. A part of the gas can have formed and not left: water holds some of it, and some lies in the cup like water. Another part may never have formed, because a grain of soda still lies on the bottom.
 :::
 
 ::: answer exr:yld-find-the-places
