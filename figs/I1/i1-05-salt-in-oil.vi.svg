@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.16pt" height="190.87pt" viewBox="0 0 357.16 190.87">
 <!-- figure i1-05-salt-in-oil from figs/I1/i1-05-a-ring-that-chooses.py, function oil; fig:alm-salt-in-oil -->
-<metadata id="m3-figure">{"name": "i1-05-salt-in-oil", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "oil", "labels": ["fig:alm-salt-in-oil"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "drawing", "sidecar": "a2c48e9c97bae90a54ecae9be812cfd547b5cfb8deb555eb6fe73668381211de", "alt": "Two test tubes with violet crystals under a liquid. Left, the liquid has no colour. Right, the liquid is purple. A large picture beside it shows a potassium ion in the hole of a crown, and close to it the violet permanganate ion."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-salt-in-oil", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "oil", "labels": ["fig:alm-salt-in-oil"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "drawing", "sidecar": "e6b505874b32252f74c207033ee03e0dfedeaf22bf3edeb2d7e1cc75e13babc4", "alt": "Two test tubes with violet crystals under a liquid. Left, the liquid has no colour. Right, the liquid is purple. A large picture beside it shows a potassium ion in the hole of a crown, and close to it the violet permanganate ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

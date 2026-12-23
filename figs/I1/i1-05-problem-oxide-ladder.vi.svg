@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.06pt" height="190.87pt" viewBox="0 0 315.06 190.87">
 <!-- figure i1-05-problem-oxide-ladder from figs/I1/i1-05-problems.py, function ladder; fig:alm-problem-oxide-ladder -->
-<metadata id="m3-figure">{"name": "i1-05-problem-oxide-ladder", "source": "figs/I1/i1-05-problems.py", "function": "ladder", "labels": ["fig:alm-problem-oxide-ladder"], "sha256": "8e7022536970cce6778d049e30d37c61b19862e58f02e6540bbd60e2c9301718", "kind": "graph", "sidecar": "7347bcea50c9847a6fad927137e31ce9270b8335bafff0abcf7d9e3611bdbf89", "alt": "A ladder with three rungs. At the bottom, 2 RbO2 at zero. In the middle, Rb2O2 and O2 at 85.4 kilojoule. At the top, Rb2O and one and a half O2. An arrow for the whole way has 218.4, the lower step 85.4, and the upper step a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-problem-oxide-ladder", "source": "figs/I1/i1-05-problems.py", "function": "ladder", "labels": ["fig:alm-problem-oxide-ladder"], "sha256": "8e7022536970cce6778d049e30d37c61b19862e58f02e6540bbd60e2c9301718", "kind": "graph", "sidecar": "3fa7ac589ea65deb9aa6b6bcce6ea7e4fcd7b75661d66f7f92410656c4ead7f4", "alt": "A ladder with three rungs. At the bottom, 2 RbO2 at zero. In the middle, Rb2O2 and O2 at 85.4 kilojoule. At the top, Rb2O and one and a half O2. An arrow for the whole way has 218.4, the lower step 85.4, and the upper step a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

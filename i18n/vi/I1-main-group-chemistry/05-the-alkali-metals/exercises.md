@@ -105,7 +105,7 @@ Bộ pin của một chiếc ô tô chứa chừng 60 kWh ở khoảng 3,7 V.
 :::
 
 ::: exercise exr:alm-ring-against-water {level=2 kind=data}
-@fig:alm-problem-ring-selectivity so hai bên trả tiền, và với cả hai thì caesium là số không. Thanh thứ nhất cho biết trong pha khí chiếc vòng trả cho một ion nhiều hơn cho caesium bao nhiêu [@choi2012]. Thanh thứ hai cho biết nước trả nhiều hơn bao nhiêu.
+@fig:alm-problem-ring-selectivity so hai bên trả tiền, và với cả hai thì caesium là 0. Thanh thứ nhất cho biết trong pha khí chiếc vòng trả cho một ion nhiều hơn cho caesium bao nhiêu [@choi2012]. Thanh thứ hai cho biết nước trả nhiều hơn bao nhiêu.
 
 | | Li | Na | K | Rb | Cs |
 | --- | --: | --: | --: | --: | --: |

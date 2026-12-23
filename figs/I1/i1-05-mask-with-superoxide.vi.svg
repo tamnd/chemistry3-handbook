@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.2pt" height="190.87pt" viewBox="0 0 359.2 190.87">
 <!-- figure i1-05-mask-with-superoxide from figs/I1/i1-05-three-oxides.py, function mask; fig:alm-mask -->
-<metadata id="m3-figure">{"name": "i1-05-mask-with-superoxide", "source": "figs/I1/i1-05-three-oxides.py", "function": "mask", "labels": ["fig:alm-mask"], "sha256": "49bc004f19e7d9c8a4714356f2040498d00765aad5dca1364fde2018478959d8", "kind": "drawing", "sidecar": "18fb65ebb60ab311843df315934b857903086a59322b1da2a400952768b62c25", "alt": "A scheme of a breathing set. A person wears a mask. A hose leads the breath with carbon dioxide to a closed canister marked KO2. From there the air with oxygen goes to a bag and by a second hose back to the mask."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-mask-with-superoxide", "source": "figs/I1/i1-05-three-oxides.py", "function": "mask", "labels": ["fig:alm-mask"], "sha256": "49bc004f19e7d9c8a4714356f2040498d00765aad5dca1364fde2018478959d8", "kind": "drawing", "sidecar": "de378be23172a0acb475a065a7966af6f03200f6b3b2bfbd54632a936a03b238", "alt": "A scheme of a breathing set. A person wears a mask. A hose leads the breath with carbon dioxide to a closed canister marked KO2. From there the air with oxygen goes to a bag and by a second hose back to the mask."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

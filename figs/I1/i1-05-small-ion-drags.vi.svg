@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.54pt" height="190.87pt" viewBox="0 0 351.54 190.87">
 <!-- figure i1-05-small-ion-drags from figs/I1/i1-05-why-lithium-is-first.py, function drags; fig:alm-drags -->
-<metadata id="m3-figure">{"name": "i1-05-small-ion-drags", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "drags", "labels": ["fig:alm-drags"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "drawing", "sidecar": "629203b02895675dc97201c3224a0d7f09197a9b1a4c77c5ca3663e8cd840eda", "alt": "Four pale balls, each with a darker ball inside. The pale ones are as large as the ion seems to be when it moves through water: 337 picometres for lithium, 244 for sodium, 190 for rubidium and 170 for caesium. The bare ions inside grow from 68 to 177. Under them the speeds of spreading grow from 1.0 to 1.9."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-small-ion-drags", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "drags", "labels": ["fig:alm-drags"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "drawing", "sidecar": "c756bdb8d4ebce4ec40b9d87a6d92ac0735750bebcfbb60653d343e31712fbee", "alt": "Four pale balls, each with a darker ball inside. The pale ones are as large as the ion seems to be when it moves through water: 337 picometres for lithium, 244 for sodium, 190 for rubidium and 170 for caesium. The bare ions inside grow from 68 to 177. Under them the speeds of spreading grow from 1.0 to 1.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

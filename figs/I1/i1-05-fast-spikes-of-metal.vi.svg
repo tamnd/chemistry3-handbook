@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-05-fast-spikes-of-metal from figs/I1/i1-05-why-lithium-is-first.py, function spikes; fig:alm-spikes -->
-<metadata id="m3-figure">{"name": "i1-05-fast-spikes-of-metal", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "spikes", "labels": ["fig:alm-spikes"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "story", "sidecar": "629203b02895675dc97201c3224a0d7f09197a9b1a4c77c5ca3663e8cd840eda", "alt": "Three pictures of a round drop of metal in water. First the drop is smooth. Then blue clouds, the electrons, leave it into the water, and plus signs stay in its skin. Last, the drop has long spikes, and around them the water is dark blue. An arrow under the pictures says: less than a thousandth of a second."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-fast-spikes-of-metal", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "spikes", "labels": ["fig:alm-spikes"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "story", "sidecar": "c756bdb8d4ebce4ec40b9d87a6d92ac0735750bebcfbb60653d343e31712fbee", "alt": "Three pictures of a round drop of metal in water. First the drop is smooth. Then blue clouds, the electrons, leave it into the water, and plus signs stay in its skin. Last, the drop has long spikes, and around them the water is dark blue. An arrow under the pictures says: less than a thousandth of a second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

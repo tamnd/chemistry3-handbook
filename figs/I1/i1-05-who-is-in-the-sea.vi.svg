@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.11pt" height="198.07pt" viewBox="0 0 352.11 198.07">
 <!-- figure i1-05-who-is-in-the-sea from figs/I1/i1-05-one-electron-and-out.py, function rock_and_sea; fig:alm-rock-and-sea -->
-<metadata id="m3-figure">{"name": "i1-05-who-is-in-the-sea", "source": "figs/I1/i1-05-one-electron-and-out.py", "function": "rock_and_sea", "labels": ["fig:alm-rock-and-sea"], "sha256": "5a702c5b79f36812409224ac7a505a81106f0a7863415d7e51e07e78c9d85b32", "kind": "graph", "sidecar": "3bb34d43017c78479eb2534bd3b863241d4b757f168e915d590f9e4c101f6509", "alt": "A graph with steps of a factor of ten. For each metal a square shows the grams in a tonne of crust and a dot the grams in a cubic metre of sea water. Sodium has 23,600 and 10,800, close together. Potassium has 20,900 and 399. Lithium has 20 and 0.18, rubidium 90 and 0.12, caesium 3 and 0.0003. The gap grows from sodium to caesium."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-who-is-in-the-sea", "source": "figs/I1/i1-05-one-electron-and-out.py", "function": "rock_and_sea", "labels": ["fig:alm-rock-and-sea"], "sha256": "5a702c5b79f36812409224ac7a505a81106f0a7863415d7e51e07e78c9d85b32", "kind": "graph", "sidecar": "6ffb0d91997399c8dc09d853fc071b904b8c7ff606a27f37c3eab030162e2883", "alt": "A graph with steps of a factor of ten. For each metal a square shows the grams in a tonne of crust and a dot the grams in a cubic metre of sea water. Sodium has 23,600 and 10,800, close together. Potassium has 20,900 and 399. Lithium has 20 and 0.18, rubidium 90 and 0.12, caesium 3 and 0.0003. The gap grows from sodium to caesium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

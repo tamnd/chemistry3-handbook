@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.92pt" height="183.67pt" viewBox="0 0 350.92 183.67">
 <!-- figure i1-05-one-electron-above-a-shell from figs/I1/i1-05-one-electron-and-out.py, function above_a_shell; fig:alm-one-above-a-shell -->
-<metadata id="m3-figure">{"name": "i1-05-one-electron-above-a-shell", "source": "figs/I1/i1-05-one-electron-and-out.py", "function": "above_a_shell", "labels": ["fig:alm-one-above-a-shell"], "sha256": "5a702c5b79f36812409224ac7a505a81106f0a7863415d7e51e07e78c9d85b32", "kind": "graph", "sidecar": "3bb34d43017c78479eb2534bd3b863241d4b757f168e915d590f9e4c101f6509", "alt": "Bars for five metals. A short bar is the price of the first electron: 520, 496, 419, 403 and 376 kilojoule per mole. A long bar is the price of the second one: 7298, 4562, 3051, 2633 and 2234. The long bars get shorter down the group, and even the last is six times as long as its short one."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-one-electron-above-a-shell", "source": "figs/I1/i1-05-one-electron-and-out.py", "function": "above_a_shell", "labels": ["fig:alm-one-above-a-shell"], "sha256": "5a702c5b79f36812409224ac7a505a81106f0a7863415d7e51e07e78c9d85b32", "kind": "graph", "sidecar": "6ffb0d91997399c8dc09d853fc071b904b8c7ff606a27f37c3eab030162e2883", "alt": "Bars for five metals. A short bar is the price of the first electron: 520, 496, 419, 403 and 376 kilojoule per mole. A long bar is the price of the second one: 7298, 4562, 3051, 2633 and 2234. The long bars get shorter down the group, and even the last is six times as long as its short one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

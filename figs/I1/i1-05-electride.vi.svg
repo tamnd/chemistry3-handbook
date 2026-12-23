@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.83pt" height="190.87pt" viewBox="0 0 296.83 190.87">
 <!-- figure i1-05-electride from figs/I1/i1-05-a-ring-that-chooses.py, function electride; fig:alm-electride -->
-<metadata id="m3-figure">{"name": "i1-05-electride", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "electride", "labels": ["fig:alm-electride"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "crystal", "sidecar": "a2c48e9c97bae90a54ecae9be812cfd547b5cfb8deb555eb6fe73668381211de", "alt": "A flat piece of a crystal. Caesium ions, each between two crowns drawn as bars from the side, stand in rows. In the gaps between them sit blue clouds, the electrons, in the places where a salt has its negative ions."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-electride", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "electride", "labels": ["fig:alm-electride"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "crystal", "sidecar": "e6b505874b32252f74c207033ee03e0dfedeaf22bf3edeb2d7e1cc75e13babc4", "alt": "A flat piece of a crystal. Caesium ions, each between two crowns drawn as bars from the side, stand in rows. In the gaps between them sit blue clouds, the electrons, in the places where a salt has its negative ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.33pt" height="227.07pt" viewBox="0 0 364.33 227.07">
 <!-- figure i1-05-three-steps-to-an-ion from figs/I1/i1-05-why-lithium-is-first.py, function three_steps; fig:alm-three-steps -->
-<metadata id="m3-figure">{"name": "i1-05-three-steps-to-an-ion", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "three_steps", "labels": ["fig:alm-three-steps"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "graph", "sidecar": "629203b02895675dc97201c3224a0d7f09197a9b1a4c77c5ca3663e8cd840eda", "alt": "For each of the five metals three arrows in a row. The first, short, goes up: the metal becomes atoms. The second, longer, goes up: the atom loses its electron. The third goes down past the start: the ion goes into water. Lithium has 159.4, 526.4 and -964.3 and ends at -278.5. The others end at -240.1, -252.4, -251.2 and -258.3."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-three-steps-to-an-ion", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "three_steps", "labels": ["fig:alm-three-steps"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "graph", "sidecar": "c756bdb8d4ebce4ec40b9d87a6d92ac0735750bebcfbb60653d343e31712fbee", "alt": "For each of the five metals three arrows in a row. The first, short, goes up: the metal becomes atoms. The second, longer, goes up: the atom loses its electron. The third goes down past the start: the ion goes into water. Lithium has 159.4, 526.4 and -964.3 and ends at -278.5. The others end at -240.1, -252.4, -251.2 and -258.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

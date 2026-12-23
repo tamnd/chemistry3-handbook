@@ -75,7 +75,7 @@ Kali đứng đầu, đúng như tờ giấy đã nói. Nhưng hãy nhìn natri.
 
 **Không thành công?** Nếu hai viên trông giống nhau thì hãy đo lại: kali và rubidium chỉ khác nhau 2 mm. Nếu không viên nào lọt vào lỗ thứ nhất thì viên của bạn to hơn 1,4 cm, và với những viên nhỏ thì chuyện ấy rất dễ xảy ra.
 
-**Đổi một thứ.** Hãy nghĩ đến một cái lỗ 3,5 cm, cho 21-crown-7, mà không cắt. Trong năm viên, viên nào ngồi vừa, những viên nào lọc cọc? Rồi hãy đặt câu hỏi của riêng bạn: có chiếc vòng nào mà lỗ nằm giữa hai cỡ không?
+**Thay đổi một điều.** Hãy nghĩ đến một cái lỗ 3,5 cm, cho 21-crown-7, mà không cắt. Trong năm viên, viên nào ngồi vừa, những viên nào lọc cọc? Rồi hãy đặt câu hỏi của riêng bạn: có chiếc vòng nào mà lỗ nằm giữa hai cỡ không?
 
 ## Bước nào quyết định? {#sec:alm-steps-lab}
 

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-@fig:alm-five-metals giới thiệu gia đình này. Không ai chạm tay trần vào các kim loại ấy, và không kim loại nào nằm ngoài không khí. Lithium và natri ngâm trong dầu. Ba kim loại kia hàn kín trong thuỷ tinh và chưa từng gặp không khí của căn phòng.
+@fig:alm-five-metals giới thiệu gia đình này. Không ai chạm tay trần vào các kim loại ấy, và không kim loại nào nằm trần ngoài không khí. Lithium và natri ngâm trong dầu. Ba kim loại kia hàn kín trong thuỷ tinh và chưa từng gặp không khí của căn phòng.
 
 ::: figure fig:alm-five-metals {fig=i1-05-five-soft-metals width=0.92}
 Năm kim loại trong một bộ sưu tập. Nhãn cho biết một cái chặn bằng nhựa giữ lithium nằm dưới, vì nó nổi được trên chính lớp dầu của mình. Ảnh: Tomihahndorf, CC BY-SA 3.0.

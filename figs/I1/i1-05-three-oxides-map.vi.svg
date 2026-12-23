@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.11pt" height="198.07pt" viewBox="0 0 352.11 198.07">
 <!-- figure i1-05-three-oxides-map from figs/I1/i1-05-three-oxides.py, function oxides_map; fig:alm-oxides-map -->
-<metadata id="m3-figure">{"name": "i1-05-three-oxides-map", "source": "figs/I1/i1-05-three-oxides.py", "function": "oxides_map", "labels": ["fig:alm-oxides-map"], "sha256": "49bc004f19e7d9c8a4714356f2040498d00765aad5dca1364fde2018478959d8", "kind": "graph", "sidecar": "18fb65ebb60ab311843df315934b857903086a59322b1da2a400952768b62c25", "alt": "Two groups of bars in kilojoule. Left, peroxide to oxide: lithium 36.4, sodium 96.7, potassium 132.6, rubidium 133.1, with a dashed line at 24.6. All four are higher than the line, lithium by little. Right, superoxide to peroxide: sodium 9.6, potassium 75.7, rubidium 85.4, with a dashed line at 20.3. Sodium stays under it."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-three-oxides-map", "source": "figs/I1/i1-05-three-oxides.py", "function": "oxides_map", "labels": ["fig:alm-oxides-map"], "sha256": "49bc004f19e7d9c8a4714356f2040498d00765aad5dca1364fde2018478959d8", "kind": "graph", "sidecar": "de378be23172a0acb475a065a7966af6f03200f6b3b2bfbd54632a936a03b238", "alt": "Two groups of bars in kilojoule. Left, peroxide to oxide: lithium 36.4, sodium 96.7, potassium 132.6, rubidium 133.1, with a dashed line at 24.6. All four are higher than the line, lithium by little. Right, superoxide to peroxide: sodium 9.6, potassium 75.7, rubidium 85.4, with a dashed line at 20.3. Sodium stays under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
