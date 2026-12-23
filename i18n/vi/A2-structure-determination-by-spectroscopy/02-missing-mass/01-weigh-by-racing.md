@@ -72,7 +72,7 @@ $$ \frac{m}{z} = \frac{2eU}{L^2}\,t^2 . $$ {#eq:mas-clock-to-mass}
 
 Không ai đo $U$ và $L$ đến sáu chữ số. Trước hết thiết bị cân vài ion đã biết khối lượng, và từ chúng có được hệ số đứng trước $t^2$.
 
-Không phải thiết bị nào cũng có đường đua. Thiết bị trong P1 cho các ion đi vòng qua một nam châm, và có những thiết bị cho chúng lắc qua lắc lại giữa các thanh kim loại. Rốt cuộc tất cả đều tìm ra cùng một thứ: mỗi điện tích gánh bao nhiêu khối lượng. Các phổ trong chương này đến từ một thiết bị có đường đua.
+Không phải thiết bị nào cũng có đường đua. Thiết bị trong P1 cho các ion chạy theo đường cong trong một nam châm, và có những thiết bị cho chúng lắc qua lắc lại giữa các thanh kim loại. Rốt cuộc tất cả đều tìm ra cùng một thứ: mỗi điện tích gánh bao nhiêu khối lượng. Các phổ trong chương này đến từ một thiết bị có đường đua.
 
 ## Vì sao ống phải trống {#sec:mas-vacuum}
 
@@ -82,7 +82,7 @@ Trong không khí của căn phòng bạn, một phân tử nhỏ bay được c
 Cùng một ion, khi có không khí và khi không có. Trên đường càng ít phân tử thì quãng đường đến lần va tiếp theo càng dài.
 :::
 
-Quãng đường đến lần va tiếp theo dài ra khi có ít phân tử hơn. Ở một phần trăm triệu áp suất thường, tức 1 mPa, nó dài khoảng 7 m. Khi đó hầu hết ion chạy hết một mét mà không va phải gì. Vì thế máy đo phổ khối lượng nào cũng phải có bơm, và cũng vì thế nó chỉ cần một lượng rất nhỏ của chất. Một hạt nhỏ đến mức bạn khó nhìn thấy đã là quá nhiều.
+Quãng đường đến lần va tiếp theo dài ra khi có ít phân tử hơn. Ở một phần một trăm triệu áp suất thường, tức 1 mPa, nó dài khoảng 7 m. Khi đó hầu hết ion chạy hết một mét mà không va phải gì. Vì thế máy đo phổ khối lượng nào cũng phải có bơm, và cũng vì thế nó chỉ cần một lượng rất nhỏ của chất. Một hạt nhỏ đến mức bạn khó nhìn thấy đã là quá nhiều.
 
 ## Các bộ phận, mỗi bộ phận một câu {#sec:mas-parts}
 

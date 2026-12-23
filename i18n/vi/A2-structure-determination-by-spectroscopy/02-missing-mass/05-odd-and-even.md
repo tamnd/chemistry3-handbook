@@ -23,7 +23,7 @@ Hãy ghi các nguyên tử thường gặp trong phân tử hữu cơ kèm hai c
 | Si | 28, chẵn | 4, chẵn | giống |
 | N | 14, chẵn | 3, lẻ | *khác* |
 
-Có một nguyên tử không theo hàng. Chỉ nitơ có số khối chẵn mà số móc lại lẻ.
+Có một nguyên tử không theo lệ. Chỉ nitơ có số khối chẵn mà số móc lại lẻ.
 
 ::: figure fig:mas-odd-valence {fig=a2-02-odd-valence width=1}
 Sáu nguyên tử với những cái móc của chúng. Ở năm nguyên tử, số khối và số móc cùng lẻ hoặc cùng chẵn. Nitơ phá lệ.
@@ -32,7 +32,7 @@ Sáu nguyên tử với những cái móc của chúng. Ở năm nguyên tử, s
 Bây giờ hãy móc các nguyên tử lại với nhau. Mỗi liên kết dùng hai móc, mỗi bên một móc. Trong một phân tử hoàn chỉnh không còn móc nào thừa, nên tổng số móc là số chẵn. Toàn bộ bí mật chỉ có thế.
 
 ::: theorem thm:mas-nitrogen-rule (Quy tắc nitơ) {lean="none: chứng minh bên dưới chỉ đếm số lẻ và số chẵn, và chưa có tệp nào cho nó"}
-Cho một phân tử gồm H, C, N, O, F, Si, P, S, Cl, Br và I. Mỗi nguyên tử là đồng vị phổ biến của nguyên tố và có số móc như trong bảng, và không còn móc nào để trống. Khi đó số khối của phân tử là lẻ nếu số nguyên tử nitơ của nó lẻ, và là chẵn nếu số nguyên tử nitơ của nó chẵn hoặc bằng không.
+Cho một phân tử gồm H, C, N, O, F, Si, P, S, Cl, Br và I. Mỗi nguyên tử là đồng vị phổ biến của nguyên tố và có số móc như trong bảng, và không còn móc nào để trống. Khi đó số khối của phân tử là lẻ nếu số nguyên tử nitơ của nó lẻ, và là chẵn nếu số nguyên tử nitơ của nó chẵn hoặc bằng 0.
 :::
 
 ::: proof {of=thm:mas-nitrogen-rule}
@@ -72,7 +72,7 @@ Hãy đọc bảng theo cả hai chiều. Nếu một phổ có hầu hết là 
 
 *Tên của pic.* Quy tắc nói về số khối. Ở phân tử nhỏ, số khối là khối lượng chính xác đã làm tròn, nhưng các phần thập phân cộng dồn lại. Alkane $\ce{C31H64}$ có số khối 436, còn khối lượng chính xác của nó là 436,501. Ai làm tròn sẽ được 437 và bắt đầu đi tìm nitơ. Từ khoảng 400 u trở lên, hãy đếm số khối từ công thức và đừng làm tròn.
 
-*Đồng vị.* Hãy lấy pic của các đồng vị phổ biến. Pic nhỏ bên cạnh, cao hơn một đơn vị, có một ¹³C, và nó lẻ ở mọi phân tử không có nitơ.
+*Đồng vị.* Hãy lấy pic của các đồng vị phổ biến. Pic nhỏ bên phải, cách một đơn vị, có một ¹³C, và nó lẻ ở mọi phân tử không có nitơ.
 
 *Chiều suy luận.* Quy tắc chỉ loại trừ. Khối lượng chẵn loại trừ một nguyên tử nitơ, nhưng cho phép hai. Caffeine có bốn, và khối lượng của nó là 194.
 

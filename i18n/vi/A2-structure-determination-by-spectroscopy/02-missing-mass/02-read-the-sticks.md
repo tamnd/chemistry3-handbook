@@ -68,7 +68,7 @@ Phân tử tetrachloromethane, $\ce{CCl4}$, nặng ít nhất 152 u: 12 của ca
 Nếu bạn chỉ có phổ mà không có tên, bạn có nhận ra không? Hãy lấy nhóm cuối cùng ở bên phải và hỏi ba câu.
 
 1. *Nó có thể là một phân tử không?* Phân tử mà mọi liên kết đều khép kín thì có số vòng và liên kết đôi $D$ là số nguyên. Với $\ce{CCl3}$, @eq:ske-unsaturation cho $D = (2 + 2 - 3)/2 = \tfrac{1}{2}$. Không có nửa cái vòng nào cả. Vậy manh mối này loại trừ việc 117 là phân tử. Nó là một mảnh, và đã từng có thứ gì đó nặng hơn.
-2. *Pic bên trái kế nó có thể từ nó mà ra không?* Một ion có thể mất 1 u (một nguyên tử hydrogen), 15 u ($\ce{CH3}$) hoặc 18 u (nước). Nhưng không mảnh nào gồm carbon, hydrogen, nitơ và oxygen nặng từ 5 u đến 11 u. Nếu pic cuối cùng cách pic kế nó 8 u thì nó không phải là nơi sinh ra pic kia, hoặc có chỗ nào khác không ổn.
+2. *Pic kế bên trái có thể sinh ra từ nó không?* Một ion có thể mất 1 u (một nguyên tử hydrogen), 15 u ($\ce{CH3}$) hoặc 18 u (nước). Nhưng không mảnh nào gồm carbon, hydrogen, nitơ và oxygen nặng từ 5 u đến 11 u. Nếu pic cuối cùng cách pic kế nó 8 u thì nó không phải là nơi sinh ra pic kia, hoặc có chỗ nào khác không ổn.
 3. *Có nhân chứng nào nói khác không?* Danh sách carbon có thể cho thấy nhiều nguyên tử carbon hơn mức mà khối lượng chứa nổi.
 
 Pic nào qua được cả ba câu hỏi thì vẫn còn trong danh sách. Nó hợp, và chỉ thế thôi. Nếu thiết bị có cách tạo ion nhẹ tay hơn thì kiểm tra được vụ này, và Tập A5 có vài cách như vậy. Một cách gắn thêm một proton vào phân tử và cho ion [M+H]⁺, ion này hiếm khi vỡ.
@@ -78,7 +78,7 @@ Pic nào qua được cả ba câu hỏi thì vẫn còn trong danh sách. Nó h
 Ion phân tử cao bao nhiêu là tuỳ cách các nguyên tử nối nhau. Trong @fig:mas-fragile có ba hydrocarbon đứng thành hàng.
 
 ::: figure fig:mas-fragile {fig=a2-02-fragile-to-tough width=1}
-Ion phân tử của decane, methylbenzene và benzene, tô màu của nhân chứng. Mọi pic khác đều nhạt. Số liệu đo: Empa, các bản ghi DECANE, TOLUENE và BENZENE của MassBank, CC BY; chúng tôi vẽ lại các cột từ các danh sách.
+Ion phân tử của decane, methylbenzene và benzene, tô bằng màu của nhân chứng. Mọi pic khác đều nhạt. Số liệu đo: Empa, các bản ghi DECANE, TOLUENE và BENZENE của MassBank, CC BY; chúng tôi vẽ lại các cột từ các danh sách.
 :::
 
 Decane là một mạch có chín liên kết giữa các nguyên tử carbon. Đứt một liên kết là hai mảnh văng ra hai phía, và phân tử không còn nữa. Ion phân tử của nó có 11 phần trăm. Trong benzene, các nguyên tử carbon làm thành một vòng. Đứt một liên kết của vòng thì ion vẫn liền một khối, với cùng khối lượng. Hơn nữa, các electron giữa những nguyên tử của vòng trải ra khắp vòng, nên thiếu một electron thì mỗi liên kết chỉ yếu đi một chút. Ở đây ion phân tử cũng chính là pic cơ sở. Methylbenzene (toluen) có một vòng với một nhánh ngắn: ion phân tử của nó có 56, còn pic cơ sở ở 91 đã mất một nguyên tử hydrogen.

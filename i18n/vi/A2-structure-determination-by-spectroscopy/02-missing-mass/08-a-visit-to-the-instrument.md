@@ -41,4 +41,4 @@ Rồi một chất đi tới. Trong chốc lát cả một rừng cột mọc l�
 
 :::
 
-**So sánh.** Câu hỏi cuối là câu hay nhất. Người làm việc với một thiết bị mỗi ngày thì biết các tật xấu của nó, và họ vui lòng kể cho bạn. Trong tờ giới thiệu, bạn chỉ gặp ngày đẹp nhất của chiếc máy tốt nhất. Ở bài thực hành sau, bạn sẽ tìm ra các tật của một thiết bị mà chưa từng gặp nó, từ chính những con số của nó.
+**So sánh.** Câu hỏi cuối là câu hay nhất. Người làm việc với một thiết bị mỗi ngày thì biết các tật xấu của nó, và họ sẵn lòng kể cho bạn. Trong tờ giới thiệu, bạn chỉ gặp ngày đẹp nhất của chiếc máy tốt nhất. Ở bài thực hành sau, bạn sẽ tìm ra các tật của một thiết bị mà chưa từng gặp nó, từ chính những con số của nó.

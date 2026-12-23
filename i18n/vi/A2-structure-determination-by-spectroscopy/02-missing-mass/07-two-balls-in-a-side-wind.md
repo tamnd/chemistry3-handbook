@@ -48,7 +48,7 @@ Mặt bàn nhìn từ trên xuống. Cùng một cái dốc, cùng một cú qu�
 
 ## Xem điều gì {#sec:mas-side-wind-compare}
 
-Cả hai viên gặp cùng một luồng gió trong khoảng thời gian gần như nhau, và chúng to gần bằng nhau. Vậy cú đẩy gần như nhau. Viên giấy nhôm có nhiều không khí ở trong hơn và khối lượng nhỏ hơn hẳn. Với cùng một cú đẩy, nó có tốc độ sang bên lớn hơn. Vì thế viên giấy nhôm phải dừng xa số không hơn, và mười dấu của nó không được lẫn nhiều với mười dấu của đất nặn.
+Cả hai viên gặp cùng một luồng gió trong khoảng thời gian gần như nhau, và chúng to gần bằng nhau. Vậy cú đẩy gần như nhau. Viên giấy nhôm có nhiều không khí ở trong hơn và khối lượng nhỏ hơn hẳn. Với cùng một cú đẩy, nó có tốc độ sang bên lớn hơn. Vì thế viên giấy nhôm sẽ đi qua vạch ở chỗ xa số 0 hơn, và mười dấu của nó không được lẫn nhiều với mười dấu của đất nặn.
 
 Chúng có lẫn không? Khi đó hãy xem lại bước 4. Nếu ngay khi không có gió các dấu đã cách nhau đến 3 cm thì không cú quạt nào tách được hai viên. Đó là bài học của @def:mas-resolving-power trên mặt bàn: điều quan trọng là khoảng cách so với bề rộng của đám dấu.
 

@@ -92,7 +92,7 @@ Một hỗn hợp có số ion của bốn khí bằng nhau, nhìn qua ba thiế
 
 Thiết bị của Empa có năng suất phân giải 3000. Ở 44 u, pic của nó rộng 0,0147 u. Vậy sao danh sách lại ghi được 44,02619, với năm chữ số thập phân?
 
-Hãy nghĩ đến một ngọn đồi trên bản đồ. Ngọn đồi có thể rộng cả kilômet, mà bạn vẫn nói được đỉnh của nó ở đâu, chỉ sai mười mét. Khi hàng nghìn ion làm thành một pic, ta biết tâm của pic chính xác hơn nhiều so với bề rộng của nó. Vậy có hai câu hỏi khác nhau. *Tôi có thấy hai pic cạnh nhau là hai không?* Đó là năng suất phân giải. *Tâm của pic cách giá trị đúng bao xa?* Đó là sai số của khối lượng, và ta ghi nó theo ppm:
+Hãy nghĩ đến một ngọn đồi trên bản đồ. Ngọn đồi có thể rộng cả kilômét, mà bạn vẫn nói được đỉnh của nó ở đâu, chỉ sai mười mét. Khi hàng nghìn ion làm thành một pic, ta biết tâm của pic chính xác hơn nhiều so với bề rộng của nó. Vậy có hai câu hỏi khác nhau. *Tôi có thấy hai pic cạnh nhau là hai không?* Đó là năng suất phân giải. *Tâm của pic cách giá trị đúng bao xa?* Đó là sai số của khối lượng, và ta ghi nó theo ppm:
 
 $$ \Delta = \frac{m_\text{đo} - m_\text{tính}}{m_\text{tính}} \times 10^{6}\ \text{ppm} . $$ {#eq:mas-ppm}
 

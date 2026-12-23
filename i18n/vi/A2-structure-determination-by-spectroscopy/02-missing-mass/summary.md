@@ -14,11 +14,11 @@ Từ pic đến công thức. Ở mỗi bước có gì đó bị gạch bỏ, v
 
 - *Ion.* Một electron nhanh đánh bật một electron ra khỏi phân tử. Chỉ hạt mang điện tích mới đẩy được, phân loại được và đếm được. Các mảnh không mang điện thì ta phải suy ra.
 - *Cuộc đua.* Mọi ion nhận năng lượng $zeU$. Thời gian bay tỉ lệ với căn bậc hai của $m/z$.
-- *Pic cơ sở* là cột cao nhất và nhận giá trị 100. Nó cho biết mảnh nào hay được tạo ra và bền.
+- *Pic cơ sở* là cột cao nhất và nhận giá trị 100. Nó cho biết ion nào hay được tạo ra và bền.
 - *Ion phân tử* $\ce{M^{.+}}$ là cả phân tử, thiếu một electron. Pic của nó có thể cao, thấp hoặc không có. Vòng thì giữ được nó, còn mạch hở và liên kết yếu làm mất nó.
 - *Khối lượng chính xác* là tổng trên từng đồng vị, trừ 0,00055 u cho electron. Khối lượng mol là số trung bình, và không bắt buộc có ion nào đứng ở đó.
 - *Năng suất phân giải* $R = m/\Delta m$ cho biết hai pic sát nhau có trông ra hai pic không. Sai số theo ppm cho biết tâm của một pic cách giá trị đúng bao xa.
-- *Tấm lưới.* Một khối lượng kèm dung sai là một danh sách công thức. Danh sách ngắn lại nhờ $D$, nhờ pic nhỏ cao hơn một đơn vị, và nhờ một nhân chứng khác.
+- *Tấm lưới.* Một khối lượng kèm dung sai là một danh sách công thức. Danh sách ngắn lại nhờ $D$, nhờ pic nhỏ ở bên phải, cách một đơn vị, và nhờ một nhân chứng khác.
 - *Quy tắc nitơ.* Số nguyên tử nitơ lẻ làm cho khối lượng của cả phân tử là số lẻ. Với một mảnh do đứt một liên kết thì ngược lại.
 
 ## Cái gì hỏng, và cái gì giúp được

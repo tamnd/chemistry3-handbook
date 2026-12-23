@@ -124,7 +124,7 @@ Cửa sổ trong hình rộng 200 ppm. Tấm lưới 5 ppm về mỗi phía ph�
 1. 8 vạch ở 166 u và 28 vạch ở 500 u.
 2. Tấm lưới phủ $10/200 = 0{,}05$ cửa sổ. Trung bình nó giữ 0,4 công thức ở 166 u, và 1,4 công thức ở 500 u.
 3. $5 \times 8/28 = 1{,}4$ ppm về mỗi phía. Đây là ước tính từ một cửa sổ nhỏ, nhưng cỡ của con số thì đúng.
-4. Ở 166 u các giới hạn gần như không có tác dụng, vì một phân tử nhỏ không có chỗ cho mười nguyên tử nitơ. Ở 500 u chúng cho số công thức nhiều hơn gấp ba. Với phân tử lớn, riêng tấm lưới thì không đủ, dù nó tốt đến đâu. Độ cao của pic cao hơn một đơn vị giúp được, và các mảnh cũng giúp được. Quy tắc nitơ cho bạn biết không mất công rằng N chẵn hay lẻ, nhưng $D$ nguyên thì đã dùng điều ấy rồi.
+4. Ở 166 u các giới hạn gần như không có tác dụng, vì một phân tử nhỏ không có chỗ cho mười nguyên tử nitơ. Ở 500 u chúng cho số công thức nhiều hơn gấp ba. Với phân tử lớn, riêng tấm lưới thì không đủ, dù nó tốt đến đâu. Độ cao của pic ở số khối lớn hơn một đơn vị giúp được, và các mảnh cũng giúp được. Quy tắc nitơ cho bạn biết không mất công rằng N chẵn hay lẻ, nhưng $D$ nguyên thì đã dùng điều ấy rồi.
 :::
 
 ::: hint exr:mas-half-number
