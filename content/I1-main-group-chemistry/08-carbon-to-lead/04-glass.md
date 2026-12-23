@@ -9,7 +9,7 @@ Look through a window at a tree. Between you and the tree stand a few millimetre
 Take quartz, melt it, and cool the melt before the tetrahedra find their places. Each silicon atom still has its four oxygens, and each oxygen its two silicons. All corners are shared, as in quartz. The rule of @law:sil-corners still says $\ce{SiO2}$. But the rings have five members here, seven there, six at the next place, and nothing repeats.
 
 ::: figure fig:sil-glass-quartz {fig=i1-08-glass-against-quartz width=1}
-A crystal and a glass, drawn flat, with three corners in place of four. Go from any dark atom to its neighbours: both pictures look alike. Go ten atoms on: only in the left picture can you say what you will meet.
+A crystal and a glass, drawn flat, with three corners in place of four. Go from any large atom to its neighbours: both pictures look alike. Go ten atoms on: only in the left picture can you say what you will meet.
 :::
 
 A crystal has two kinds of order. *Order nearby* means that each atom has the right neighbours at the right distance. *Order far away* means that the pattern tells you what comes a thousand atoms later. Glass has the first and not the second.
@@ -41,7 +41,7 @@ Now read @eq:sil-corners backwards. $s = 2\,(4 - 2.366) = 3.27$. A silicon atom 
 So window glass lies between a frame and a sheet. Out of every eleven tetrahedra three still have all four ties and eight have lost one, if no tetrahedron loses two. This is enough to change everything for the glass maker, as @fig:sil-soften shows. The glass of @ex:sil-window is soft enough to sag under its own weight at 724 °C [@napolitano1964]. That is almost 900 degrees below the melting point of quartz. The fitted curve in the figure has the same softness at 729 °C, and we use this number when we compare two curves.
 
 ::: figure fig:sil-soften {fig=i1-08-make-a-glass-less-hot width=1}
-How stiff three glasses are over the temperature. The viscosity $\eta$ says how hard it is to make a liquid flow, and each step of the scale is a factor of 1000. The curves are formulas that were fitted to measurements. Data: [@napolitano1974; @srm717a].
+How stiff three glasses are over the temperature. The viscosity $\eta$ says how hard it is to make a liquid flow, and each step of the scale is a factor of 1000. Full lines are formulas that were fitted to measurements. Broken lines are the same formulas beyond the measured range. Data: [@napolitano1974; @srm717a].
 :::
 
 With soda and nothing else you would get a glass that water dissolves. The sodium ions leave, and the ends of the frame follow. Calcium has two charges and holds two ends at once, so lime goes in too. The recipe of windows and bottles is thus a compromise with three partners: sand for the frame, soda to cut it, and lime to keep the rain out.
