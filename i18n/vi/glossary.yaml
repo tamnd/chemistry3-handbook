@@ -921,6 +921,21 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994, and the policy AR 07 of the accreditation office"
+  - en: isotopic abundance
+    vi: độ phổ biến đồng vị
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: isotope delta
+    vi: delta đồng vị
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard atomic weight
+    vi: nguyên tử khối chuẩn
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: mass fraction
     vi: phần khối lượng
     home: F3
