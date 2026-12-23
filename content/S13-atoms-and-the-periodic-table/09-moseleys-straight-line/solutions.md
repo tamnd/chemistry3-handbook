@@ -127,7 +127,7 @@ Places are whole numbers, so they can be counted. Known elements filled all plac
 2. Aluminium has 13 and gold has 79. So there are exactly 67 places from the first to the last.
 3. Put each known element on its place. A place without an element is a hole. He found 43, 61 and 75.
 
-The third step needs a right list of the known elements. In the row before tantalum Moseley did not measure all of them himself. A chemist had announced that thulium was two elements, and so the list had one name too many. The names filled the places up to 72, and no hole was left there. The line itself had given 73 for tantalum, and that is right. He trusted a wrong list.
+The third step needs a right list of the known elements. Moseley measured none of the elements between erbium and tantalum himself. Their names came from the work of others. A chemist had announced that thulium was two elements, and so the list had one name too many. The names filled the places up to 72, and no hole was left there. The line itself had given 73 for tantalum, and that is right. He trusted a wrong list.
 :::
 
 ::: hint exr:mos-museum-lamp

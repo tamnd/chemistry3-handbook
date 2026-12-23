@@ -40,4 +40,4 @@ Chapter 10 lays sizes and prices over the table, in the order that you now know.
 
 1. Mendeleev made the right choice for a wrong reason. Do you know another case, in science or at home? Does the reason matter if the choice is right?
 2. Moseley trusted another person's count of the elements, and one hole escaped him. When do you check a thing yourself, and when do you trust?
-3. Moseley was a scientist and went to a war at 27. Should a country send its scientists? Should it send anybody?
+3. Moseley was a scientist and was killed in a war at 27. Should a country send its scientists? Should it send anybody?

@@ -58,7 +58,7 @@ Finish your own graph before you read on. The distances are those of the printed
 | cobalt | 39.9 | 0.180 | 1.291 | 27 |
 | nickel | 33.1 | 0.166 | 1.343 | 28 |
 | copper | 27.4 | 0.155 | 1.391 | 29 |
-| zinc | 22.3 | 0.144 | 1.440 | 30 |
+| zinc | 22.3 | 0.145 | 1.440 | 30 |
 
 - **The name.** The strip without a name has the root 1.091. The line has this root at place 23. It is vanadium.
 - **Your ruler.** An error of half a millimetre is 0.001 nm. For zinc this moves the root by 0.005, a tenth of a step. For calcium it is far less. So even a school ruler can count protons here.

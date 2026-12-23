@@ -15,7 +15,7 @@ Two cells of the table stood in a dispute, and the scale could not settle it. Th
 @fig:mos-summary-seat-to-charge has the way of the chapter.
 
 ::: figure fig:mos-summary-seat-to-charge {fig=s13-09-summary-seat-to-charge width=1}
-From the X-rays of a metal to the order of the table. What the first box says was measured, and what the thick box says was concluded from it.
+From the X-rays of a metal to the order of the table. What the box with the X-rays says was measured, and what the thick box says was concluded from it.
 :::
 
 ## Symbols

@@ -29,7 +29,7 @@ The root belongs to the strong line. Two more metals have no mass here: molybden
 **Your work.**
 
 1. Draw the root against the place. Join titanium and zinc with a straight line.
-2. Which point is farthest from this line, up or down? Read its distance on the axis of the root.
+2. Which point is farthest from this line, up or down? Read its distance on the axis of the root. If it is too small to read, compute it: the line goes up by $(1.440 - 1.043)/8 = 0.0496$ for each place.
 3. Do the same with the root against the mass.
 4. Divide the larger of the two distances by the smaller one.
 5. Foretell the strong line of element 43 as the mean of the *wavelengths* of its two neighbours. Compare with @ex:mos-foretell-43, where you took the mean of the roots.
