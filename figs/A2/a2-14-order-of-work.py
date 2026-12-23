@@ -14,7 +14,7 @@ H = 2.5
             " Below them a bar of fifty minutes is cut into seven parts of 4, 3, 6, 8, 12, 10 and 7 minutes.")
 def order_of_work(c):
     page(c, FULL, H)
-    steps = ((("mass and", "formula"), 4, MASS), (("rings,", "double bonds"), 3, MASS), (("groups",), 6, INFRARED), (("carbon", "count"), 8, CARBON),
+    steps = ((("mass and", "formula"), 4, MASS), (("rings,", "double", "bonds"), 3, MASS), (("groups",), 6, INFRARED), (("carbon", "count"), 8, CARBON),
              (("proton", "pieces"), 12, PROTON), (("joints",), 10, "#C2410C"), (("test",), 7, WRONG))
     assert sum(m for _, m, _ in steps) == 50
     w, at, before = 13.36 / 7, 0.05, None

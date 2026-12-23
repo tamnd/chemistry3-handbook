@@ -32,6 +32,10 @@ When do you take one? Not when it gets hard, for that is the part from which you
 
 In the solution of each file you find the name, the clue that decides, the nearest rivals, the people who made the record, and a line on its dangers.
 
+*The record.* The lines of a file are from the record that is named with it. We changed the form: one list for each witness, without a name. For the files from the BMRB we read the steps out of the list of lines. We found no page that states a licence for its single records, and so we name the people and the record each time.
+
+*The dangers.* They are from the pages of PubChem. "Reports" are the reports of companies to the chemicals agency of the European Union that PubChem adds up. The line says what the substance *can* do. It does not say how much is needed.
+
 ## Ten to warm up {#sec:cld-warm-up}
 
 ::: figure fig:cld-sheet-01-02 {fig=a2-14-sheet-01-02 width=1}
@@ -261,7 +265,7 @@ Files 21 and 22. In file 22 no comb has a large step. Drawn from measured lists;
 
 ## Eight for a long evening {#sec:cld-long}
 
-From here on you have a mass and no formula. Throw the net of Chapter 2. A width of 5 ppm is right, and with C, H, N and O each of these masses catches one formula only. A help for those who compute by hand: the carbon lines give the smallest number of carbon atoms, and the proton list gives the smallest number of hydrogen atoms.
+From here on you have a mass and no formula. Throw the net of @sec:mas-net. A width of 5 ppm is right, and with C, H, N and O each of these masses catches one formula only. A help for those who compute by hand: the carbon lines give the smallest number of carbon atoms, and the proton list gives the smallest number of hydrogen atoms.
 
 Four of these files come with a map. We read the spots ourselves from the raw maps of the records. Read a spot as in Chapter 10: HMBC reaches over two or three bonds, and a missing spot says little.
 
@@ -331,7 +335,7 @@ File 28, with the HMBC. Only the CH₃ gives spots that you can trust. Drawn fro
 
 - Carbon: 194.2 (CH), 150.8 (CH), 148.4 (C), 141.3 (C), 109.6 (CH₂), 40.7 (CH), 31.8 (CH₂), 26.4 (CH₂), 21.6 (CH₂), 20.7 (CH₃)
 - Proton: 9.44 (s, 1H), 6.84 (m, 1H), 4.79 (s, 1H), 4.74 (s, 1H), 2.51 to 2.42 (m, 2H), 2.30 to 2.20 (m, 2H), 2.16 to 2.09 (m, 1H), 1.94 to 1.90 (m, 1H), 1.77 (s, 3H), 1.50 to 1.43 (m, 1H)
-- Maps: HSQC: 40.7 with 2.25; 31.8 with 2.49 and 2.25; 26.4 with 1.92 and 1.45; 21.6 with 2.46 and 2.13. HMBC: 1.77 with 148.4, 109.6 and 40.7. No other place in this map rises clearly out of the noise.
+- Maps: HSQC: 40.7 with 2.25; 31.8 with 2.49 and 2.25; 26.4 with 1.92 and 1.45; 21.6 with 2.46 and 2.13. HMBC: 1.77 with 148.4, 109.6 and 40.7. No other place in this map stands out of the noise.
 :::
 
 ::: figure fig:cld-sheet-29 {fig=a2-14-sheet-29 width=1}
@@ -384,7 +388,7 @@ File 30. On the full scale the septet at 2.96 nearly disappears. The slip above 
 23. The formula is $\ce{C8H8O3}$, as in files 15 and 16. Is there an OCH₃?
 24. The formula is that of the first case in @sec:cld-first-case. The line at 3.38 is water.
 25. The formula is $\ce{C12H16O2}$. Ten lines for twelve atoms, and the line at 4.91 is water.
-26. Two equal peaks, 1.998 apart. Which element does this (Chapter 3)? Take its mass away, and look at the rest.
+26. Two equal peaks, 1.998 apart. Which element does this (@sec:twp-signatures)? Take its mass away, and look at the rest.
 27. The formula is $\ce{C8H9NO}$. Lay file 21 beside it.
 28. The formula is $\ce{C10H14O}$. Make the account: what costs how much of $D$?
 29. The formula is $\ce{C13H20O}$. Twelve lines for thirteen atoms. Which proton signal tells you where the thirteenth is?

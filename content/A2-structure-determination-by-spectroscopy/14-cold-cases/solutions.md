@@ -2,8 +2,6 @@
 title: Answers
 ---
 
-The two envelopes of the sealed case are the last two parts of this page. Do not leaf that far before your hour is over.
-
 ## The checks
 
 ::: answer chk:cld-order
@@ -45,16 +43,6 @@ Carbon: the CH₃ stands at 21.3 in file 12 and at 19.7 in file 13. Proton: the 
 :::
 
 ## Files 1 to 10
-
-The lines of each file are from the record that is named with it. We changed the form: one list for each witness, without a name. For the files from the BMRB we read the steps out of the list of lines. We found no page that states a licence for its single records, and so we name the people and the record each time.
-
-The hazards are from the pages of PubChem. "Reports" are the reports of companies to the chemicals agency of the European Union that PubChem adds up. The line says what the substance *can* do. It does not say how much is needed.
-
-The ten structures stand together in @fig:cld-answers-one. If you have not opened all the files yet, skip it for now.
-
-::: figure fig:cld-answers-one {fig=a2-14-answers-01-10 width=1}
-Files 1 to 10. Seven of them lay in heavy water. There an OH has a D in the place of its H, and an acid has lost its proton.
-:::
 
 ::: answer exr:cld-file-1
 Prop-2-yn-1-ol, $\ce{HC#C-CH2-OH}$ (old name propargyl alcohol).
@@ -194,15 +182,15 @@ $D = 2$: the CHO at 198.4 and one C=C, 171.5 and 129.4. The CHO and the CH share
 *Rivals.* Pent-2-enal has a CH₂ and a CH₃ with a triplet. 2-Methylbut-2-enal has a CHO that is a singlet.
 
 *Record.* BMRB [bmse000474](https://doi.org/10.13018/BMSE000474), by F. Jofre, M. E. Anderson and J. L. Markley, 2008. *Hazard.* Poisonous when breathed in, and harmful when swallowed. It burns skin and eyes and can cause an allergy of the skin. It catches fire. [@pubchemfile102026]
+
+The first ten files are done. @fig:cld-answers-one shows their structures side by side.
+
+::: figure fig:cld-answers-one {fig=a2-14-answers-01-10 width=1}
+Files 1 to 10. Seven of them lay in heavy water. There an OH has a D in the place of its H, and an acid has lost its proton.
+:::
 :::
 
 ## Files 11 to 22
-
-::: figure fig:cld-answers-two {fig=a2-14-answers-11-22 width=1}
-Files 11 to 22. Look at 11, 12 and 13 side by side, and at 15 and 16: each time the same formula and another file.
-:::
-
-@fig:cld-answers-two shows all twelve.
 
 ::: answer exr:cld-file-11
 4-Methylbenzaldehyde, $\ce{CH3-C6H4-CHO}$ in 1,4 (*p*-tolualdehyde).
@@ -370,15 +358,15 @@ $D = 3$: a ketone at 200.0, one C=C (160.4 and 125.5), and a ring.
 *Rivals.* In 3,4,4- and in 3,6,6-trimethylcyclohex-2-en-1-one the two CH₂ stand beside each other. They would be triplets with 6 to 7 Hz.
 
 *Record.* BMRB [bmse001274](https://doi.org/10.13018/BMSE001274), by M. Nesterova, P. F. Cobra and J. L. Markley, 2018. *Hazard.* Harmful when swallowed and on the skin. It irritates eyes and airways and is suspected of causing cancer. [@pubchemfile222026]
+
+With this file the second row of the cabinet is empty. @fig:cld-answers-two shows all twelve.
+
+::: figure fig:cld-answers-two {fig=a2-14-answers-11-22 width=1}
+Files 11 to 22. Look at 11, 12 and 13 side by side, and at 15 and 16: each time the same formula and another file.
+:::
 :::
 
 ## Files 23 to 30
-
-::: figure fig:cld-answers-three {fig=a2-14-answers-23-30 width=1}
-Files 23 to 30. File 28 has two cards. Its data allow both, and the solution says what would decide.
-:::
-
-@fig:cld-answers-three shows the last eight, on nine cards.
 
 ::: answer exr:cld-file-23
 2-Hydroxy-4-methylbenzoic acid (4-methylsalicylic acid).
@@ -532,6 +520,12 @@ The mass gives $\ce{C10H12O2}$, $D = 5$: ring and acid. The septet for one and t
 *Rivals.* Propan-2-yl benzoate has five hydrogen atoms on the ring and its CH near 5.2. 4-Propylbenzoic acid has two CH₂. 4-(Propan-2-yloxy)benzaldehyde has a CHO and its CH near 4.7.
 
 *Record.* BMRB [bmse000662](https://doi.org/10.13018/BMSE000662), by F. Jofre, M. E. Anderson, J. L. Markley and R. Rapolu, 2009. *Hazard.* Irritates skin, eyes and airways. [@pubchemfile302026]
+
+@fig:cld-answers-three shows the last eight files, on nine cards.
+
+::: figure fig:cld-answers-three {fig=a2-14-answers-23-30 width=1}
+Files 23 to 30. File 28 has two cards. Its data allow both, and its solution says what would decide.
+:::
 :::
 
 ## First steps
@@ -642,12 +636,17 @@ Our shortest file has the formula $\ce{C11H12O4}$ and three facts from the proto
 3. For it: each fact has work to do, and the reader learns what one line is worth. Against it: a single slip breaks the case, and step 7 has nothing left to test with. Real files have more facts than they need, and that is why you can find the slip in file 21.
 :::
 
-## The two worked cases
+## The two envelopes
 
-The first case of the chapter is 3-hydroxy-5-methylphenyl ethanoate, and the second is 5-methyl-1,3-phenylene diethanoate. Both records are by S. Gräßle, 2024, in the Chemotion repository, CC BY 4.0: [doi:10.14272/wnnfoaqkfkijqp-uhfffaoysa-n.1](https://doi.org/10.14272/wnnfoaqkfkijqp-uhfffaoysa-n.1) and [doi:10.14272/kdoycaadbinrep-uhfffaoysa-n.1](https://doi.org/10.14272/kdoycaadbinrep-uhfffaoysa-n.1). We put the lists into another form and left out the weak bands of the infrared. For these two substances, and for the two in the envelopes, we found no page with their hazards. That is no sign that they are harmless.
+::: answer exr:cld-sealed-case
+The name does not stand here, so that nobody reads it by accident. The solution of this problem is the first envelope.
+:::
 
-## The first envelope {#sec:cld-envelope-one}
+::: hint exr:cld-sealed-case
+This case has no hint about the substance. If you are stuck, say aloud in which of the seven steps you are, and read the row of this step in the table of @sec:cld-seven once more.
+:::
 
+::: solution exr:cld-sealed-case
 *The sealed case is 4-ethanoyl-1,3-phenylene diethanoate, $\ce{C12H12O5}$.* It is a ring with CH₃-CO- and, beside it and opposite to it, a group CH₃-CO-O- each.
 
 *Step 1 (2 points).* 236.0681 with 5 ppm catches two formulas. $\ce{C12H12O5}$ has an ion of 236.0679, 0.7 ppm away. $\ce{C13H8N4O}$ is 4.9 ppm away and has only eight hydrogen atoms, while the proton list has twelve.
@@ -676,10 +675,14 @@ Suspects with $\ce{O-CH3}$ are out, because no CH₃ stands between 3.6 and 3.9.
 
 *Record.* Chemotion, [doi:10.14272/fkshoqtwuwcwtg-uhfffaoysa-n.1](https://doi.org/10.14272/fkshoqtwuwcwtg-uhfffaoysa-n.1), by S. Gräßle, 2024, CC BY 4.0 for the spectra. We left out the weaker bands of the infrared.
 
-*Now step 7 of the lab.* The rival with the ethanoates in 2 and 6 was measured too. It is 2-ethanoyl-1,3-phenylene diethanoate. Write down its two lists before you read on.
+*Now step 7 of the lab.* The rival with the ethanoates in 2 and 6 was measured too. It is 2-ethanoyl-1,3-phenylene diethanoate. Write down its two lists before you open the second envelope, the solution of @exr:cld-sealed-rival.
+:::
 
-## The second envelope {#sec:cld-envelope-two}
+::: answer exr:cld-sealed-rival
+Eight carbon lines, and on the ring a triplet for one proton and a doublet for two.
+:::
 
+::: solution exr:cld-sealed-rival
 These are the measured lines of the rival, by the same person and in the same solvent.
 
 - Mass: 236 (8), 194 (35), 152 (100), 137 (74).
@@ -690,3 +693,4 @@ These are the measured lines of the rival, by the same person and in the same so
 Did you foretell eight carbon lines, the triplet for one and the doublet for two? Then you have used the mirror in the other direction: from the structure to the sheet. The mass spectra are nearly the same. So this witness would never have parted the two, and it is good that you asked four.
 
 *Record.* Chemotion, [doi:10.14272/bqskgnhsfvzdgz-uhfffaoysa-n.1](https://doi.org/10.14272/bqskgnhsfvzdgz-uhfffaoysa-n.1), by S. Gräßle, 2024, CC BY 4.0 for the spectra.
+:::

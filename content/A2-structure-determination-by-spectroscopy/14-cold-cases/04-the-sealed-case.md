@@ -17,7 +17,7 @@ If the hour is over and the case is open, stop the clock, write down where you a
 ## The sheet {#sec:cld-sealed-sheet}
 
 ::: figure fig:cld-sealed {fig=a2-14-sealed-sheet width=1}
-The sealed case. Mass and infrared above, carbon (100 MHz) and proton (400 MHz) below, both in CDCl₃. Drawn from the measured lists of one record under CC BY 4.0; the author and the record stand in the solutions. We made the shape of the lines.
+The sealed case. Mass and infrared above, carbon (100 MHz) and proton (400 MHz) below, both in CDCl₃. Drawn from the measured lists of one record under CC BY 4.0; the author and the record stand in the solution of @exr:cld-sealed-case. We made the shape of the lines.
 :::
 
 | Witness | What it says |
@@ -39,10 +39,18 @@ This is the milestone of the volume. It is work on paper with measured numbers, 
 3. *List.* Before step 6, write down *all* structures that your pieces allow. Strike each one out with a clue, and write the clue beside it.
 4. *Assign.* Draw the structure that is left, large. Put each carbon line and each proton signal on its atom. If two lines may change places, say so.
 5. *Doubt.* Write one sentence that says how sure you are, and what could still be wrong.
-6. *Open.* Now open the first envelope. It is the section "The first envelope" in the solutions. Count your points.
+6. *Open.* Now open the first envelope. It is the solution of @exr:cld-sealed-case. Count your points.
 7. *Foretell.* The first envelope names one rival whose file was measured too. Before you open the second envelope, write down the carbon list and the proton list that you expect for this rival: how many lines, which combs, how many protons for each. Then open it. Were you right?
 
 No person has done this lab yet. The numbers in the two envelopes were compared with the records by a program.
+:::
+
+::: exercise exr:cld-sealed-case {level=3 kind=data}
+*The sealed case.* What is the substance? Give one structure, an atom for each signal, the clue that strikes out each rival, and one sentence with your doubt.
+:::
+
+::: exercise exr:cld-sealed-rival {level=2 kind=data}
+*The second envelope.* Do this problem after the first one. Which carbon lines and which proton signals do you expect for the rival that the first envelope names?
 :::
 
 ## Twenty points {#sec:cld-points}

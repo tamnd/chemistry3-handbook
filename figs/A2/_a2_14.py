@@ -238,7 +238,7 @@ def mapped(c, n, height):
     left, right = ends_of(n)
     spots = [(float(r["proton"]), float(r["partner"])) for r in SPOTS if r["file"] == str(n) and r["map"] == "HMBC" and int(r["height"]) >= LIMIT[n]]
     fx, fy = two(c, (6.75, 12.4, tall - 3.95, tall - 0.75), "HMBC", spots, (left, right), (0, 220), xticks=range(right, left + 1),
-                 yticks=(0, 50, 100, 150, 200), r=0.075)
+                 yticks=(0, 50, 100, 150, 200), xaxis="across: proton, down: carbon, in ppm", r=0.075)
     c.text((6.9, tall - 0.95), STRUT + r"\footnotesize HMBC", pos="right", gap=0, color="#C2410C")
     return fx, fy
 
@@ -314,7 +314,7 @@ def answers(c, cards, x0, x1, y1, w_h, across):
         x, y = x0 + (k % across + 0.5) * (x1 - x0) / across, y1 - (k // across + 0.5) * h
         c.rounded_rect(x - w / 2 + 0.05, y - h / 2 + 0.05, x + w / 2 - 0.05, y + h / 2 - 0.05, 0.08, color=GREY, width=0.7, fill="white")
         c.text((x - w / 2 + 0.16, y + h / 2 - 0.27), STRUT + r"\textbf{" + n + "}", pos="right", gap=0, color=MASS)
-        small(c, name, x, y - 0.14, w - 0.3, h - 0.6)
+        small(c, name, x, y - 0.14, w - 0.45, h - 0.6)
 
 
 __all__ = ["CARBON", "FULL", "GREY", "MASS", "MASSES", "PROTON", "STRUT", "answers", "carbon_lines", "carbon_sheet", "comb", "curve", "full", "head",

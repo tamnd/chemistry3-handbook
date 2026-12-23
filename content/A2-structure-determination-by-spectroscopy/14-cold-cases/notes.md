@@ -16,13 +16,7 @@ The two collections behind the cabinet were made so that others can use the meas
 
 ## Which names are in the cabinet
 
-The thirty were chosen as scents, aromas and small building blocks. Before their names went into the envelopes, a program compared each name and its registry number with six public lists of substances that are controlled:
-
-- the lists of narcotic drugs, of psychotropic substances and of precursors that the International Narcotics Control Board keeps for the United Nations (editions of July 2026, 2025 and July 2025);
-- the chemicals of the Chemical Weapons Convention, as its organisation prints them (read on 23 December 2026);
-- the controlled substances of the United States (December 2026), and the chemicals that their part 1310 of title 21 names (April 2025).
-
-None of the thirty stands on them. Two of the thirty are regulated poisons in the United Kingdom, and their solutions say so. We did not compare the rules of the European Union on explosives precursors, because their page did not open for a program. No person has looked at the comparison again. A name that is on no list is not harmless for that reason: read the hazard line in its solution.
+The thirty were chosen as scents, aromas and small building blocks. Before their names went into the envelopes, a program compared each name and its registry number with six public lists of controlled substances, in their editions of 2025 and 2026. None of the thirty stands on them. Two of the thirty are regulated poisons in the United Kingdom, and their solutions say so. No person has looked at the comparison again. A name that is on no list is not harmless for that reason: read the line on the dangers in its solution.
 
 ## Where it goes
 

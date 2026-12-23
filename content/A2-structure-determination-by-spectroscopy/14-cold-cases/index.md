@@ -70,7 +70,7 @@ Four questions show whether the tools are at hand.
 3. On a ring of benzene sit two different groups. The carbon list has four lines for the ring. Where do the groups sit?
 4. Two protons share a comb with steps of 16 Hz. What do you say about the two?
 
-The answers are: five; the one at 171 is the ester, the one at 200 the ketone; opposite each other, in 1,4; they sit on the two ends of a C=C, on opposite sides (*trans*).
+The answers are: five (@eq:clu-count); the one at 171 is the ester, the one at 200 the ketone; opposite each other, in 1,4; they sit on the two ends of a C=C, on opposite sides (*trans*).
 
 ## Predict
 

@@ -30,7 +30,7 @@ Seven steps with a time for each. The first three make the list of pieces, the n
 
 Why the formula first? Because it is the only line that speaks about the whole molecule. All other lines speak about a part, and only the formula can say when nothing is missing. Why the joints so late? Because you cannot join pieces that you do not have. Most people who get stuck are in step 6 with the pieces of step 3.
 
-And why does step 2 have a place of its own, when it is one line of arithmetic? Because it is the account of the case. $D$ is what you may spend. A ring of benzene costs 4, a C=O costs 1. When $D$ is 5 and you have found a ring and a C=O, the account is empty, and each further ring or double bond in your head is a dream.
+And why does step 2 have a place of its own, when it is one line of arithmetic? Because it is the account of the case (@sec:clu-count-ends). $D$ is what you may spend. A ring of benzene costs 4, a C=O costs 1. When $D$ is 5 and you have found a ring and a C=O, the account is empty, and each further ring or double bond in your head is a dream.
 
 ## The time is a fence {#sec:cld-fence}
 
@@ -56,10 +56,10 @@ A second habit is worth as much. Write down what is *not* there. No band above 3
 
 ## Three grades of a verdict {#sec:cld-grades}
 
-What do you write at the end? Chapter 1 said that a verdict has three parts: who is left, what struck out the others, and what would decide. In the cabinet there are three ways to end, and all three are honest.
+What do you write at the end? A verdict has three parts: who is left, what struck out the others, and what would decide (@sec:clu-strike-table). In the cabinet there are three ways to end, and all three are honest.
 
 1. **One structure.** No suspect of your list is left but one. You say which clues struck out the nearest rivals.
-2. **A set that these data cannot part.** Two or three are left, and no line on the sheet speaks against one of them. You write them all, and you name the experiment that would decide.
+2. **A set that these data cannot part.** Two or three are left, and no line on the sheet speaks against one of them. You write them all, and you name the experiment that would decide (@sec:clu-not-closed).
 3. **Not solved, with what is sure.** You have a ring with two groups in 1,4, a C=O and an ethyl group, and it does not close. You write down these pieces. The next person begins there and not at zero.
 
 The second grade is no half answer. At least one of the thirty files ends there, for everybody. If you write one structure under it, you have said more than you know.

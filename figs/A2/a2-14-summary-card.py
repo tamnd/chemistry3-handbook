@@ -21,7 +21,7 @@ def summary_card(c):
     right = (("Outside the list", "one more suspect, please"), ("The odd line", "which line has no atom?"), ("Foretell", "write it down, then measure"), ("A wider error", "does the verdict stand?"),
              ("Another reader", "what do you see?"))
     for x, ink, title, rows, step in ((0.35, CARBON, "Seven steps", left, 0.98), (7.2, WRONG, "Five tests", right, 1.37)):
-        c.rounded_rect(x, 7.25, x + 6.3 - (0.0 if x > 1 else 0.05), 7.82, 0.06, color=ink, width=1.0, fill=tint(ink, 0.8))
+        c.rounded_rect(x, 7.25, x + (6.0 if x > 1 else 6.25), 7.82, 0.06, color=ink, width=1.0, fill=tint(ink, 0.8))
         words(c, x + 3.1, 7.53, title)
         for k, (name, ask) in enumerate(rows):
             y = 6.98 - step * (k + 0.5)

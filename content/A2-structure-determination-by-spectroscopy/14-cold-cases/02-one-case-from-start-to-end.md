@@ -5,17 +5,17 @@ title: One Case from Start to End
 Here is a sheet with everything on it (@fig:cld-case-sheet). It is from the same cabinet, but it has no number, because we open it together. Lay the card with the seven steps beside it. Better still, cover this page below the figure and go as far as you can without us.
 
 ::: figure fig:cld-case-sheet {fig=a2-14-case-sheet width=1}
-The sheet of the first case. Mass, infrared, carbon at 100 MHz and proton at 400 MHz, the last two in CDCl₃. Drawn from the measured lists of a record in the Chemotion repository, by S. Gräßle, 2024, CC BY 4.0; its number stands in the solutions. We made the shape of the lines.
+The sheet of the first case. Mass, infrared, carbon at 100 MHz and proton at 400 MHz, the last two in CDCl₃. Drawn from the measured lists of a record in the Chemotion repository, by S. Gräßle, 2024, CC BY 4.0; its number stands at the end of @sec:cld-second-case. We made the shape of the lines.
 :::
 
 ## The case without the word "ester" {#sec:cld-first-case}
 
 ::: example ex:cld-first-file (Nine lines for nine atoms)
-*Step 1. Mass and formula.* The molecular ion weighs 166.0623. Chapter 2 taught you to throw a net around such a number. With C, H, N and O and a width of 5 ppm it catches one formula, $\ce{C9H10O3}$, whose ion weighs 166.0624. The two are 0.6 ppm apart.
+*Step 1. Mass and formula.* The molecular ion weighs 166.0623. You throw a net around such a number (@sec:mas-net). With C, H, N and O and a width of 5 ppm it catches one formula, $\ce{C9H10O3}$, whose ion weighs 166.0624. The two are 0.6 ppm apart.
 
 *Step 2. Rings and double bonds.* $D = (2 \cdot 9 + 2 - 10)/2 = 5$. That is enough for a ring of benzene and one more.
 
-*Step 3. Groups.* The infrared has a wide band at 3357 cm⁻¹: an OH, and one that holds on to its neighbours. It has a strong band at 1725: a C=O. The account is empty: four for the ring and one for the C=O. The mass spectrum has two tall peaks only, 166 (26) and 124 (100). Something with a mass of 42 leaves, and it leaves as a whole molecule, because 166 and 124 are both even (Chapter 4). A piece of 42.0106 is $\ce{C2H2O}$, ketene. An ethanoyl group on an oxygen atom loses it: CH₃CO-O- goes, HO- stays.
+*Step 3. Groups.* The infrared has a wide band at 3357 cm⁻¹: an OH, and one that holds on to its neighbours. It has a strong band at 1725: a C=O. The account is empty: four for the ring and one for the C=O. The mass spectrum has two tall peaks only, 166 (26) and 124 (100). Something with a mass of 42 leaves, and it leaves as a whole molecule, because 166 and 124 are both even (@sec:frg-subtract). A piece of 42.0106 is $\ce{C2H2O}$, ketene. An ethanoyl group on an oxygen atom loses it: CH₃CO-O- goes, HO- stays.
 
 *Step 4. Carbon count.* Nine lines for nine carbon atoms. Nothing is hidden, so the molecule has no mirror that would lay two atoms on each other. Count the zones. 170.3 is an ester or an acid. Between 100 and 160 stand six lines, the ring: 156.5, 151.3 and 140.8 carry no hydrogen, and 114.4, 114.1 and 106.4 are CH. Two CH₃ stand at 21.5 and 21.3. So the ring has three groups and three hydrogen atoms. Two of the groups hang on oxygen, because 156.5 and 151.3 are far to the left.
 
@@ -45,7 +45,7 @@ The solved case. Each letter on the structure is one line of the carbon list, fr
 In the next folder lies a sheet that looks nearly the same (@fig:cld-diester). When two files are so close to each other, there is a faster way than seven steps from the start. Ask: what has changed?
 
 ::: figure fig:cld-diester {fig=a2-14-diester-beside-it width=1}
-Two sheets over each other, carbon and proton. Look for what has gone, and for what has doubled. Both are drawn from measured lists of the same author; the records stand in the solutions.
+Two sheets over each other, carbon and proton. Look for what has gone, and for what has doubled. Both are drawn from measured lists of the same author; the records stand at the end of this section.
 :::
 
 ::: example ex:cld-second-file (Seven lines for eleven atoms)
@@ -65,6 +65,8 @@ Two sheets over each other, carbon and proton. Look for what has gone, and for w
 :::
 
 The second sheet also does something for the first. In the first file the two CH₃ stood at 21.5 and 21.3 on the carbon list, and we could not say which was which. In the second file the line for two atoms, the ethanoates, stands at 21.2, and the CH₃ of the ring at 21.5. So in the first file 21.5 is probably the ring as well. Is this a proof? No. It is a neighbour's word. It fits, and we would write it with "probably".
+
+Here are the two records, both by S. Gräßle, 2024, in the Chemotion repository, CC BY 4.0: [doi:10.14272/wnnfoaqkfkijqp-uhfffaoysa-n.1](https://doi.org/10.14272/wnnfoaqkfkijqp-uhfffaoysa-n.1) for the first sheet and [doi:10.14272/kdoycaadbinrep-uhfffaoysa-n.1](https://doi.org/10.14272/kdoycaadbinrep-uhfffaoysa-n.1) for the second. We put the lists into another form and left out the weak bands of the infrared. For these two substances, and for the two in the envelopes of @sec:cld-sealed-sheet, we found no page with their hazards. That is no sign that they are harmless.
 
 ::: check chk:cld-two-cases
 1. A third sheet would have the mass 124.0524 and no ester. Which substance do you expect, and how many carbon lines has it? Look at what is left when both ketenes are gone.

@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-The thirty files of @sec:cld-warm-up, @sec:cld-usual and @sec:cld-long are the first thirty problems of this chapter, with one, two or three stars. Here are nine more. They are about the way of working, and most of them need files that you have solved. One star is a first step, two stars need two ideas, and three stars can take an evening. All of them are work on paper, and nobody needs to touch a substance for them.
+The thirty files of @sec:cld-warm-up, @sec:cld-usual and @sec:cld-long are the first thirty problems of this chapter, with one, two or three stars. The sealed case brings two. Here are nine more. They are about the way of working, and most of them need files that you have solved. One star is a first step, two stars need two ideas, and three stars can take an evening. All of them are work on paper, and nobody needs to touch a substance for them.
 
 ## First steps
 
