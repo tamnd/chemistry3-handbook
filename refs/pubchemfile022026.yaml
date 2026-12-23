@@ -1,0 +1,11 @@
+key: pubchemfile022026
+type: web
+title: PubChem, compound 6590, GHS classification
+publisher: National Center for Biotechnology Information, U.S. National Library of Medicine
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/6590#section=GHS-Classification
+accessed: 2026-12-23
+open: true
+note: "The page collects the hazard classes from several places. Shares that it names for the reports to the European Chemicals Agency: H226 in 11.9%, H302 in 99.3%, H311 in 11.3%, H312 in 88.7%, H314 in 10.2%, H318 in 10%."
+uses:
+  A2/14: "The hazard line of file 2. Read through the open interface of PubChem, section GHS Classification."
