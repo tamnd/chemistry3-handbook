@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Trên kệ có hai cái cốc, trông gần như nhau. Một cái trong như thuỷ tinh, cái kia hơi đục như pha sữa. Có người rót trà nóng vào cả hai. Cái đục vẫn y nguyên. Cái trong oằn xuống như một bông hoa héo. Chẳng có gì nóng chảy, và trà còn lâu mới sôi. Trong cái cốc trong có gì khác?
+Trên kệ có hai cái cốc, trông gần như nhau. Một cái trong như thuỷ tinh, cái kia hơi đục như pha sữa. Có người rót trà nóng vào cả hai. Cái đục vẫn y nguyên. Cái trong oằn xuống như một bông hoa héo. Chẳng có gì nóng chảy, và trà còn lâu mới sôi. Cái cốc trong suốt khác ở chỗ nào?
 
 Cho đến giờ, polymer chỉ là một lớp màng mỏng nằm giữa những vật khác. Trong mục này, chính nó là đồ vật.
 
