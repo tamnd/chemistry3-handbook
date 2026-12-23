@@ -687,6 +687,16 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: suffix
+    vi: hậu tố
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: order of groups
+    vi: thứ tự ưu tiên của các nhóm chức
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-09-al-and-one from figs/F4/f4-09-al-and-one.py, function al_and_one; fig:grp-al-and-one -->
-<metadata id="m3-figure">{"name": "f4-09-al-and-one", "source": "figs/F4/f4-09-al-and-one.py", "function": "al_and_one", "labels": ["fig:grp-al-and-one"], "sha256": "5d161dcdf5b7f1eb88166b2991b62c038d34876308bb68e582d963b2d10e3b9e", "kind": "drawing", "alt": "Four drawings of a chain with four carbons. The C=O sits at the first, the second, the third and the fourth carbon. The first and the last are butanal, numbered from the left and from the right. The second and the third are butan-2-one, again numbered from the left and from the right."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-al-and-one", "source": "figs/F4/f4-09-al-and-one.py", "function": "al_and_one", "labels": ["fig:grp-al-and-one"], "sha256": "d0beb4c8f05676b3345bcc5fa8446982c8e6561e759f9ff5b4b395b4b67ed11d", "kind": "drawing", "alt": "Four drawings of a chain with four carbons. The C=O sits at the first, the second, the third and the fourth carbon. The first and the last are butanal, numbered from the left and from the right. The second and the third are butan-2-one, again numbered from the left and from the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

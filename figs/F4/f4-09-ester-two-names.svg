@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure f4-09-ester-two-names from figs/F4/f4-09-ester-two-names.py, function ester_two_names; fig:grp-ester-cut -->
-<metadata id="m3-figure">{"name": "f4-09-ester-two-names", "source": "figs/F4/f4-09-ester-two-names.py", "function": "ester_two_names", "labels": ["fig:grp-ester-cut"], "sha256": "5f751bf8d571c81aa3f4a5ce0a6d888f6452d83d495b2e4801ac7bc3fd092698", "kind": "drawing", "alt": "The skeleton of ethyl butanoate with a dashed line through the bond between O and the chain of two carbons. The four carbons with the C=O and both oxygens are on the acid side, and the two other carbons on the side of the oxygen. Lines lead from the two sides to the two words of the name: butanoate for the acid side, ethyl for the other."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-ester-two-names", "source": "figs/F4/f4-09-ester-two-names.py", "function": "ester_two_names", "labels": ["fig:grp-ester-cut"], "sha256": "a46e58d5d9d331932c7b75b91168013619f213e4ad6f57666557ff410e09b4d7", "kind": "drawing", "alt": "The skeleton of ethyl butanoate with a dashed line through the bond between O and the chain of two carbons. The four carbons with the C=O and both oxygens are on the acid side, and the two other carbons on the side of the oxygen. Lines lead from the two sides to the two words of the name: butanoate for the acid side, ethyl for the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
