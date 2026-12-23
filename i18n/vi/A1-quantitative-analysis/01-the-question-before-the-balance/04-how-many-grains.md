@@ -1,7 +1,7 @@
 ---
 title: Bao nhiêu hạt?
 source: content/A1-quantitative-analysis/01-the-question-before-the-balance/04-how-many-grains.md
-source_hash: 5e0bb0fc
+source_hash: c53bda6d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -114,7 +114,7 @@ Trước hết $K_s = 0{,}50 \text{ g} \cdot 2{,}0^2 = 2{,}0 \text{ g}$. Rồi $
 Máy nghiền cho được bao nhiêu? Khối lượng của một hạt đi theo luỹ thừa bậc ba của bề rộng. Bề rộng còn một nửa thì khối lượng còn một phần tám, và vì thế $K_s$ cũng giảm còn một phần tám (@fig:qst-portion).
 
 ::: figure fig:qst-portion {fig=a1-01-portion-and-scatter width=1}
-Độ phân tán do lấy mẫu, vẽ theo phần mẫu, cho một thứ bột nghiền ở hai cỡ. Cứ 1000 hạt thì một hạt thuộc loại hiếm, và một centimét khối vật liệu hạt nặng 2 g. Tính bằng @eq:qst-constant.
+Độ phân tán do lấy mẫu, vẽ theo phần mẫu, cho một thứ bột nghiền ở hai cỡ. Cứ 1000 hạt thì một hạt thuộc loại hiếm, và một xentimét khối vật liệu hạt nặng 2 g. Tính bằng @eq:qst-constant.
 :::
 
 ::: example ex:qst-grain (Từ một hạt đến hằng số)

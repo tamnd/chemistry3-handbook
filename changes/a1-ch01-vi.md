@@ -1,2 +1,2 @@
 - Added: A1 Chapter 1, "The Question before the Balance", in Vietnamese, with its 39 figures.
-- Changed: A1 Chapter 1, displayed equations write their decimals with `\qty`. The values are the same.
+- Changed: A1 Chapter 1, displayed equations write their numbers with `\qty`. The values are the same.

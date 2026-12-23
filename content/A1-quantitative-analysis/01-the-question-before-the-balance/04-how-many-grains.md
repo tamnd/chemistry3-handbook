@@ -14,7 +14,7 @@ Nine times in ten you find nothing. You looked at each kernel, you made no mista
 
 How many kernels would you need to find at least one in 95 of 100 cases? Now the chance to find none may be 0.05, so $0.9999^N = 0.05$, and
 
-$$ N = \frac{\ln \qty{0.05}{}}{\ln \qty{0.9999}{}} = 29{,}956. $$ {#eq:qst-ninety-five}
+$$ N = \frac{\ln \qty{0.05}{}}{\ln \qty{0.9999}{}} = \qty{29956}{}. $$ {#eq:qst-ninety-five}
 
 About 30,000, which is three times the 10,000. This holds for each rare thing: to be 95 percent sure that you meet it, take three times as many as the number in which you expect one. (@exr:qst-three-times shows where the three comes from.) With 0.3 g for a kernel [@cheng2021], 30,000 kernels weigh 9 kg. The bag of 5 kg is too small to say "there is none".
 
