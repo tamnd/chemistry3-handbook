@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure s15-11-open-the-tap from figs/S15/s15-11-open-the-tap.py, function f; fig:bur-open-the-tap -->
-<metadata id="m3-figure">{"name": "s15-11-open-the-tap", "source": "figs/S15/s15-11-open-the-tap.py", "function": "f", "labels": ["fig:bur-open-the-tap"], "sha256": "64914f3d6d6c89540ef3c55ffd981a80e6d1d7163c7b7e0b4389965e43091a20", "kind": "drawing", "alt": "Four times the same flask under the tip of a burette. After 0 mL there are fourteen dots with a plus sign, after 8.75 mL seven of them, after 17.5 mL none and the liquid is pale pink, after 20.0 mL two dark dots with a minus sign and the liquid is a stronger pink. A table below gives H+ left: 1.75, 0.875, 0 and 0 mmol, and OH- left over: 0, 0, 0 and 0.25 mmol."}</metadata>
+<metadata id="m3-figure">{"name": "s15-11-open-the-tap", "source": "figs/S15/s15-11-open-the-tap.py", "function": "f", "labels": ["fig:bur-open-the-tap"], "sha256": "b12170e2ce09fa26a606a6d4da5d0b1864ef02bb064bbc2be3f0753e545964a6", "kind": "drawing", "alt": "Four times the same flask under the tip of a burette. After 0 mL there are fourteen dots with a plus sign, after 8.75 mL seven of them, after 17.5 mL none. In these three flasks the liquid has no colour. After 20.0 mL there are two dark dots with a minus sign, and the liquid is pink. A table below gives H+ left: 1.75, 0.875, 0 and 0 mmol, and OH- left over: 0, 0, 0 and 0.25 mmol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -89,7 +89,7 @@
 </defs>
 <path fill="#e1edf4" d="M 143.15 122.11 L 145.29 119.4 L 144.76 115.62 L 131.09 80.14 L 105.35 80.14 L 91.68 115.62 L 91.14 119.4 L 93.32 122.11 Z M 143.15 122.11 "/>
 <path fill="#e1edf4" d="M 212.18 122.11 L 214.36 119.4 L 213.82 115.62 L 199.05 77.32 L 175.52 77.32 L 160.75 115.62 L 160.21 119.4 L 162.36 122.11 Z M 212.18 122.11 "/>
-<path fill="#fbdce9" d="M 281.24 122.11 L 283.39 119.4 L 282.85 115.62 L 266.98 74.46 L 245.65 74.46 L 229.78 115.62 L 229.24 119.4 L 231.42 122.11 Z M 281.24 122.11 "/>
+<path fill="#e1edf4" d="M 281.24 122.11 L 283.39 119.4 L 282.85 115.62 L 266.98 74.46 L 245.65 74.46 L 229.78 115.62 L 229.24 119.4 L 231.42 122.11 Z M 281.24 122.11 "/>
 <path fill="#f29cc4" d="M 350.28 122.11 L 352.45 119.4 L 351.91 115.62 L 335.73 73.64 L 315.03 73.64 L 298.84 115.62 L 298.28 119.4 L 300.45 122.11 Z M 350.28 122.11 "/>
 <path fill="#e1edf4" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 122.03 -47.45 L 124.75 -47.45 L 125.83 -36.57 L 125.83 -21.63 L 120.93 -21.63 L 120.93 -36.57 Z M 122.03 -47.45 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 129.09 -33.85 L 129.29 -33.82 L 129.49 -33.73 L 129.66 -33.62 L 129.8 -33.45 L 129.89 -33.25 L 129.91 -33.02 L 129.91 -28.69 L 129.89 -28.49 L 129.8 -28.29 L 129.66 -28.12 L 129.49 -27.98 L 129.29 -27.89 L 129.09 -27.86 L 117.67 -27.86 L 117.47 -27.89 L 117.27 -27.98 L 117.1 -28.12 L 116.96 -28.29 L 116.9 -28.49 L 116.88 -28.69 L 116.88 -33.02 L 116.9 -33.25 L 116.96 -33.45 L 117.1 -33.62 L 117.27 -33.73 L 117.47 -33.82 L 117.67 -33.85 Z M 129.09 -33.85 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>

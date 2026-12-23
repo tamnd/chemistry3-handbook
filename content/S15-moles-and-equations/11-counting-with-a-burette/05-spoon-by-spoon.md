@@ -85,7 +85,7 @@ So the acid lies between 0.79 and 0.88 mol/L. The label says 5 percent, which is
 
 The fizz does not stop at once. When only little acid is left, the last ions need longer to find it. And water can hold some of the gas, so the last bubbles may never form [@ligerbelair2021]. The soda that is too much gives no sign of its own: it dissolves, and you cannot see it.
 
-So Lewis was right. Your band is about 0.1 mol/L wide, which is more than a tenth of the number. In @fig:bur-three-runs three runs with a dye agreed to 0.10 mL in 17.5 mL. This is less than one part in a hundred.
+There is a limit that needs no trial. One small portion is 0.20 g of soda. In 50 mL of vinegar it counts 0.048 mol/L of acid, about 6 percent of the whole. So your band cannot be narrower than that. One drop from a burette has about 0.05 mL, and in 17.5 mL this is 0.3 percent. In the invented run the band was 0.1 mol/L wide, two portions. Nobody has done this lab yet, so we do not know how wide yours will be. But Lewis had a reason to wish for something better than a fizz.
 
 The idea is the same in both. What differs is the sign for the end.
 
@@ -99,6 +99,6 @@ These are the causes that we expect, because nobody has sent us a result yet.
 
 ## Change one thing
 
-- **A colour as a sign.** Water from red cabbage is red in vinegar and turns violet and blue when the acid goes. An adult cuts a leaf and pours the hot water on it, also when the reader is older than 14. The reader gets it when it has cooled to the warmth of a hand. One spoon of it goes into the vinegar before the first portion, and into nothing else. Nobody tests a cleaning product with it. Do you see a sharp change, or a slow one? This takes a new cup on another day.
+- **A colour as a sign.** Water from red cabbage is red in vinegar and turns violet and blue when the acid goes. An adult cuts a leaf and pours the hot water on it, also when the reader is older than 14. The reader gets it when it has cooled to the warmth of a hand. One spoon of it goes into the vinegar before the first portion, and into nothing else. Nobody tests a cleaning product with it. The rest of the cabbage water goes into the sink on the same day. Do you see a sharp change, or a slow one? This takes a new cup on another day.
 - Work out first: how many grams would 25 mL of the same vinegar need? Would the band be narrower or wider?
 - For paper only: a vinegar has 10 percent of acid. How much soda would 50 mL of it need? Why is this no lab for this table?

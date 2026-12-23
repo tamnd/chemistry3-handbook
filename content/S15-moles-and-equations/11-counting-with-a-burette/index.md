@@ -12,7 +12,7 @@ Look at the glass on the left in @fig:bur-one-drop-too-many. It has an acid in i
 
 Now somebody lets drops of a second liquid fall in, one after the other. Each drop makes a pink cloud, and the cloud goes away. Then one drop falls, and the whole glass stays pink. On this drop the acid has been counted.
 
-How can a drop count something that nobody sees? This chapter answers it with a box of bread, a glass tube with a tap, and five short lines of sums. At the end you count the acid in kitchen vinegar, with nothing but a spoon, a scale and a packet of baking soda.
+How can a drop count something that nobody sees? This chapter answers it with a box of bread, a glass tube with a tap, and four short lines of sums. At the end you count the acid in kitchen vinegar, with a spoon, a scale, a packet of baking soda and glasses for your eyes.
 
 ## Goals
 

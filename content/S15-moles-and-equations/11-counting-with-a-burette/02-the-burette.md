@@ -20,7 +20,7 @@ The scale stands on its head. Zero is at the top, and 50 mL is at the bottom. Wh
 Water in a real burette, seen from near. Each small line is one tenth of a millilitre. The lowest point of the water is a hair above the line for 21. The person who took the photograph read 21.00 mL, and 20.95 mL would be as good. Photograph: Akaniji, CC BY-SA 3.0.
 :::
 
-You look at burettes in this chapter, and you read them on paper. The solution of NaOH in such a tube destroys skin and eyes. So a titration with it belongs into a school, with a teacher (@sec:bur-school). At home you count with baking soda (@lab:bur-spoon-titration).
+You look at burettes in this chapter, and you read them on paper. The solution of NaOH in such a tube destroys skin and eyes [@pubchem2026]. So a titration with it belongs into a school, with a teacher (@sec:bur-school). At home you count with baking soda (@lab:bur-spoon-titration).
 
 ## The eye goes to the level {#sec:bur-eye-level}
 

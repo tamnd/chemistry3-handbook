@@ -29,7 +29,7 @@ The wrong idea with numbers behind it is that the reaction happens at the end. T
 
 The readings in @lab:bur-vinegar are simulated, and the page says so in its first line. When your class has its own ten readings, use those.
 
-@lab:bur-spoon-titration needs one cup and one scale for each group. Please read the safety block to the class. Collect the band of each group on the board. The bands overlap, and their middle is better than any one of them. Nobody has done this lab yet, so we do not know how wide your bands will be.
+@lab:bur-spoon-titration needs one cup and one scale for each group. Please read the safety block to the class. The windows stay open, and the cups are emptied one after another at an open window. Collect the band of each group on the board. The bands overlap, and their middle is better than any one of them. Nobody has done this lab yet, so we do not know how wide your bands will be.
 :::
 
 ## Where it goes

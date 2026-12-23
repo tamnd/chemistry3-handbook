@@ -41,7 +41,7 @@ You cannot count the OH⁻ one by one. But you can know how many are in each mil
 What is the sign? The left-over OH⁻ needs to show itself. For this a few drops of a dye are in the glass. *Phenolphthalein* is a dye that has no colour in the acid and is pink when OH⁻ is left over [@wikipediaphenolphthalein2026]. A dye that shows such a change is called an *indicator*.
 
 ::: figure fig:bur-open-the-tap {fig=s15-11-open-the-tap width=1 interactive=open-the-tap}
-More and more of the known solution runs in. The H⁺ go down one by one. At 17.5 mL they are gone, and the next trace of OH⁻ brings the pink. The numbers are those of @ex:bur-hydrochloric.
+More and more of the known solution runs in. One ball stands for 0.125 mmol of ions. The Cl⁻, the Na⁺ and the water are left out. At 17.5 mL no H⁺ is left and no OH⁻ is over, so there is no colour yet. The next trace of OH⁻ brings the pink. The numbers are those of @ex:bur-hydrochloric.
 :::
 
 ## Why the pink goes away first {#sec:bur-pink-goes-away}

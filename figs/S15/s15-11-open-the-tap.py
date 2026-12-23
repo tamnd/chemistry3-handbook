@@ -1,13 +1,13 @@
 """S15, Chapter 11, fig:bur-open-the-tap. The run of ex:bur-hydrochloric at four moments. One dot stands for 0.125 mmol."""
 
 from _s15 import page, table
-from _s15_11 import BASE, CLEAR, FAINT, HPLUS, STRONG, flask, half, tip
+from _s15_11 import BASE, CLEAR, HPLUS, STRONG, flask, half, tip
 
 from chb.figlib import FULL, figure
 
 COLOURS = "real"
 EACH = 0.125                                            # mmol for one dot
-MOMENTS = [(0.0, CLEAR, 14, 0), (8.75, CLEAR, 7, 0), (17.5, FAINT, 0, 0), (20.0, STRONG, 0, 2)]
+MOMENTS = [(0.0, CLEAR, 14, 0), (8.75, CLEAR, 7, 0), (17.5, CLEAR, 0, 0), (20.0, STRONG, 0, 2)]
 for _v, _, _h, _o in MOMENTS:
     assert abs(HPLUS - _v * BASE - EACH * (_h - _o)) < 1e-9
 
@@ -27,7 +27,7 @@ def spots(c, x, y, n, sign):
 
 
 @figure("s15-11-open-the-tap", size=(FULL, 2.9), kind="drawing",
-        alt="Four times the same flask under the tip of a burette. After 0 mL there are fourteen dots with a plus sign, after 8.75 mL seven of them, after 17.5 mL none and the liquid is pale pink, after 20.0 mL two dark dots with a minus sign and the liquid is a stronger pink. "
+        alt="Four times the same flask under the tip of a burette. After 0 mL there are fourteen dots with a plus sign, after 8.75 mL seven of them, after 17.5 mL none. In these three flasks the liquid has no colour. After 20.0 mL there are two dark dots with a minus sign, and the liquid is pink. "
             "A table below gives H+ left: 1.75, 0.875, 0 and 0 mmol, and OH- left over: 0, 0, 0 and 0.25 mmol.")
 def f(c):
     page(c, FULL, 2.9)

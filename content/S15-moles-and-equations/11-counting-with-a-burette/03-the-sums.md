@@ -113,7 +113,7 @@ The three runs gave 17.50, 17.45 and 17.55 mL. The largest and the smallest are 
 How sure is such a mean? Chapter 12 asks this question.
 
 ::: check chk:the-sums
-1. In @fig:bur-check-sum one line is wrong. Which one? What is the right result?
+1. In @fig:bur-check-sum somebody made one mistake, and the lines after it carry it on. In which line is it? What is the right result?
 2. 10.0 mL of an acid HX need 10.0 mL of NaOH with 0.100 mol/L. What is the concentration of the acid? For which sort of acid would the answer be half of this?
 3. A reader forgets to change millilitres into litres, in the first step and in the last step. Is the result wrong?
 :::

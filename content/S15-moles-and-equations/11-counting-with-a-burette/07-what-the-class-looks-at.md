@@ -2,7 +2,7 @@
 title: What the class looks at
 ---
 
-**For a school laboratory with a teacher only.** A solution of sodium hydroxide destroys skin and eyes. Nobody does this titration at home. This page has no amounts and no steps, because the teacher has them.
+**For a school laboratory with a teacher only.** A solution of sodium hydroxide destroys skin and eyes [@pubchem2026]. Nobody does this titration at home. This page has no amounts and no steps, because the teacher has them.
 
 ## A tube, a flask and four pairs of eyes {#sec:bur-school}
 

@@ -39,4 +39,4 @@ figures:
   - s15-11-summary-count
 sims: []
 data: [P2/vinegar-titration]
-sources: [ciaaw2026, ligerbelair2021, poisoncontrol2026, poisoncontrolbattery2026, poisoncontrolfirstaid2026, poisoncontrolvinegar2026, stephen1980, tounkara2020, wikipediaburette2026, wikipediageoffroy2026, wikipediaphenolphthalein2026, wikipediatitration2026]
+sources: [ciaaw2026, ligerbelair2021, poisoncontrol2026, poisoncontrolbattery2026, poisoncontrolfirstaid2026, poisoncontrolvinegar2026, pubchem2026, stephen1980, tounkara2020, wikipediaburette2026, wikipediageoffroy2026, wikipediaphenolphthalein2026, wikipediatitration2026]
