@@ -61,7 +61,7 @@ Is it so? In 1937 the group in London asked this with 1-chloro-1-phenylethane, t
 To read such a number, you must know how far a chloride of one hand only turns the light. In 1937 nobody knew it, as that problem says. The authors took the highest value that had been seen, 53.8 degrees, and by this measure the alcohol had kept 17.5 % of the hand. In 1953 two chemists near Chicago found that the true value lies between 109 and 133 degrees [@burwell1953]. So the chloride of 1937 had been less pure than its makers thought, and it had kept more: about 40 % of its hand, and not 17.5 %.
 
 ::: example ex:sub-not-quite-half
-**A little more than half.** *In water, the alcohol kept about 40 % of the full turn of the light, with the turned hand. Which share of the molecules was covered from behind?*
+**More than half.** *In water, the alcohol kept about 40 % of the full turn of the light, with the turned hand. Which share of the molecules was covered from behind?*
 
 *Solution.* Let $b$ be the share from behind and $f$ the share from the front. All molecules are one or the other, so $b + f = 100\,\%$. Each molecule from the front cancels one from behind, so the part that is left is $b - f = 40\,\%$. Add the two lines: $2b = 140\,\%$, and $b = 70\,\%$.
 
