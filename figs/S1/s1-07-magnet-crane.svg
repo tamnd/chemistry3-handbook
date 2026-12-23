@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure s1-07-magnet-crane from figs/S1/s1-07-magnet-crane.py, function magnet_crane; fig:stk-magnet-crane -->
-<metadata id="m3-figure">{"name": "s1-07-magnet-crane", "source": "figs/S1/s1-07-magnet-crane.py", "function": "magnet_crane", "labels": ["fig:stk-magnet-crane"], "sha256": "198ec9044c1ed00c3423d4c5e101d5a2b39ba2266c2307e5cfd7dcaeffcd5c96", "kind": "story", "alt": "A yellow crane stands beside a heap of old things. A large round magnet hangs on its rope over the heap. In the heap lie a tyre, a wooden chair, a pan, a metal bucket, a plastic ball, a can with a square sign and a can with a round sign. The grandfather and Sam stand far behind a fence and look on."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-magnet-crane", "source": "figs/S1/s1-07-magnet-crane.py", "function": "magnet_crane", "labels": ["fig:stk-magnet-crane"], "sha256": "9217789aef0a59f72de666867f7dba2c536699fb03413a869600895669f8fb2a", "kind": "story", "alt": "A yellow crane stands beside a heap of old things. A large round magnet hangs on its rope over the heap. In the heap lie a tyre, a wooden chair, a pan, a metal bucket, a plastic ball, a can with a square sign and a can with a round sign. The grandfather and Sam stand far behind a fence and look on."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2 2.15 L 371 2.15 L 371 253 L 2 253 Z M 2 2.15 "/>

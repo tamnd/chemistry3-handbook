@@ -5,7 +5,7 @@ title: A new shape is not a new material
 "The clay is gone!" says Teddy. Is that right?
 
 ::: misconception mis:bnd-new-shape (A new shape does not make a new material)
-The snake is gone. But squash, bend, twist and stretch only make a new shape. All of the clay is in the ball. Roll it into a snake again, and it is as big as the first one. Think of the cup in @sec:still-the-same. It was gone too, and the paper was still there.
+The snake is gone. But squash, bend, twist and stretch only make a new shape. All of the clay is in the ball. Teddy can roll it into a snake again, and it is as big as the first one. Think of the cup in @sec:still-the-same. It was gone too, and the paper was still there.
 :::
 
 ::: misconception mis:bnd-bent-is-not-broken (Bent is not broken)

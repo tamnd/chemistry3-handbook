@@ -18,7 +18,7 @@ The paper: before, squashed, and after.
 
 The paper ball opens a little. Then it stays a ball.
 
-Why does the sponge come back? Look at it with a hand lens.
+Why does the sponge come back? Mai looks at it with a hand lens.
 
 ::: figure fig:bnd-sponge-near {fig=s1-08-sponge-near width=1}
 The holes of a sponge.

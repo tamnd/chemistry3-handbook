@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s1-08-squashed-letter from figs/S1/s1-08-squashed-letter.py, function squashed_letter; fig:bnd-squashed-letter -->
-<metadata id="m3-figure">{"name": "s1-08-squashed-letter", "source": "figs/S1/s1-08-squashed-letter.py", "function": "squashed_letter", "labels": ["fig:bnd-squashed-letter"], "sha256": "14b0bddf6f433e566f02eb8f87d5d3b72ead85f674d5f859d64c97333c787d1b", "kind": "story", "alt": "On a table lies a ball of squashed white paper with a stamp on it. Mai stands on the left and looks at it with an open mouth. Teddy sits on the right."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-squashed-letter", "source": "figs/S1/s1-08-squashed-letter.py", "function": "squashed_letter", "labels": ["fig:bnd-squashed-letter"], "sha256": "64f3ab3be4915355e48cdb963447a2bd92d6dffc8292f6cdb9341fe6c550789e", "kind": "story", "alt": "On a table lies a ball of squashed white paper with a stamp on it. Mai stands on the left and looks at it with an open mouth. Teddy sits on the right."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 50 85 L 96 85 L 96 152.75 L 50 152.75 Z M 50 85 "/>

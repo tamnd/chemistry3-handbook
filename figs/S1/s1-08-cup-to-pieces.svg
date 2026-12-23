@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure s1-08-cup-to-pieces from figs/S1/s1-08-cup-to-pieces.py, function cup_to_pieces; fig:bnd-cup-to-pieces -->
-<metadata id="m3-figure">{"name": "s1-08-cup-to-pieces", "source": "figs/S1/s1-08-cup-to-pieces.py", "function": "cup_to_pieces", "labels": ["fig:bnd-cup-to-pieces"], "sha256": "d82680b793df06a8dd1d0413ed086f624acccf7ef06cdce0a4ecad0ede9ed73d", "kind": "story", "alt": "Three pictures. One: a white paper cup with a blue band. Two: the cup is torn into two halves. Three: eight small pieces of paper, some with a part of the blue band."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-cup-to-pieces", "source": "figs/S1/s1-08-cup-to-pieces.py", "function": "cup_to_pieces", "labels": ["fig:bnd-cup-to-pieces"], "sha256": "4a4587c493db704ec63f9c6fbf7a8d7628a2a80d35632e9780a29de06ff43cd4", "kind": "story", "alt": "Three pictures. One: a white paper cup with a blue band. Two: the cup is torn into two halves. Three: eight small pieces of paper, some with a part of the blue band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

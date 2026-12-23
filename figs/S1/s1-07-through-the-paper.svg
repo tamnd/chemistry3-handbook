@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s1-07-through-the-paper from figs/S1/s1-07-through-the-paper.py, function through_the_paper; fig:stk-through-the-paper -->
-<metadata id="m3-figure">{"name": "s1-07-through-the-paper", "source": "figs/S1/s1-07-through-the-paper.py", "function": "through_the_paper", "labels": ["fig:stk-through-the-paper"], "sha256": "3ed3db7bd75bbc1e2be9e7d7a885c4f2c4b1de947224fb3ac00dbe8f21d44871", "kind": "story", "alt": "Two pictures. One: a sheet of paper lies on a flat metal lid on the table, and the hand of the grandfather holds a dark grey magnet on it. Two: he has lifted the magnet, and the paper and the lid hang under it in the air."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-through-the-paper", "source": "figs/S1/s1-07-through-the-paper.py", "function": "through_the_paper", "labels": ["fig:stk-through-the-paper"], "sha256": "12f8dad0c3cea0a6cffdf327392861356d6dfc190a8c0d8044125c239116d8c7", "kind": "story", "alt": "Two pictures. One: a sheet of paper lies on a flat metal lid on the table, and the hand of the grandfather holds a dark grey magnet on it. Two: he has lifted the magnet, and the paper and the lid hang under it in the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

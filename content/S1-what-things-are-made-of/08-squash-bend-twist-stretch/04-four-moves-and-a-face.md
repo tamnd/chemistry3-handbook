@@ -44,7 +44,7 @@ Your list. Draw a face in each box.
 
 :::
 
-Was your guess right? The sponge comes back each time, and the paper stays squashed. The towel stays as you leave it, or it opens a little. A sock comes back when you stretch it.
+Was your guess right? The sponge comes back each time, and the paper stays squashed. The towel stays as you leave it, or it opens a little. A sock comes back when you stretch it. A squashed sock opens only a little.
 
 And the four pieces? They are no sheet now. They are still paper.
 

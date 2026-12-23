@@ -39,15 +39,15 @@ Picture 1 is twist, picture 2 is stretch, picture 3 is squash, and picture 4 is 
 :::
 
 ::: solution exr:bnd-which-move
-Look at the arrows. They go round for twist, away from each other for stretch, to each other for squash, and up at both ends for bend.
+Look at the arrows. They go round the towel for twist, one down and one up. They point away from each other for stretch, to each other for squash, and up at both ends for bend.
 :::
 
 ::: answer exr:bnd-back-or-stay
-The sponge, the soft ball and the sock come back. The paper, the clay and the paper cup stay.
+The sponge, the soft ball and the pillow come back. The paper, the clay and the paper cup stay.
 :::
 
 ::: solution exr:bnd-back-or-stay
-A squashed paper cup opens a little, as the paper ball does. But it does not get round again. The sock is soft, and you can shake it out.
+A squashed paper cup opens a little, as the paper ball does. But it does not get round again. The pillow is soft, and it gets thick again.
 :::
 
 ::: answer exr:bnd-before-after
@@ -79,7 +79,7 @@ He twists it.
 :::
 
 ::: solution exr:bnd-wet-towel
-Twist a towel, and it gets thin and tight. The water has no place in it and runs out. To squash the towel helps too.
+Twist a towel, and it gets thin and tight. Much of the water has no place in it now and runs out. To squash the towel helps too.
 :::
 
 ::: answer exr:bnd-all-four

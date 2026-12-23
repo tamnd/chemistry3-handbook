@@ -89,8 +89,9 @@ def towel_move(a, move, colour=(TOWEL, TOWEL_LINE), hands=True, arrows=False, wh
             for s in (-1, 1):
                 arrow(a, [(s * 1.42, -0.55), (s * 1.5, 0.15), (s * 1.12, 0.98)])
         else:
-            arrow(a, [(-1.5, 0.42), (-1.25, 0.78), (-0.88, 0.45)])
-            arrow(a, [(0.88, 0.45), (1.25, 0.78), (1.5, 0.42)][::-1])
+            for s in (-1, 1):                                  # left: over the top and down in front; right: up in front and over to the back
+                p = np.array([(s * 0.28, 0.6), (s * 0.5, 0.36), (s * 0.56, 0.0), (s * 0.5, -0.36), (s * 0.28, -0.66)])[::-s]
+                arrow(a, p, width=3.6, head=0.28)
 
 
 HOLES = ((-0.92, 0.95, 0.14), (-0.45, 0.42, 0.17), (0.02, 0.92, 0.12), (0.42, 0.42, 0.14), (0.86, 0.92, 0.15), (-0.98, 0.35, 0.1), (0.98, 0.32, 0.09), (-0.45, 0.98, 0.09),

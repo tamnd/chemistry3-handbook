@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s1-08-sponge-near from figs/S1/s1-08-sponge-near.py, function sponge_near; fig:bnd-sponge-near -->
-<metadata id="m3-figure">{"name": "s1-08-sponge-near", "source": "figs/S1/s1-08-sponge-near.py", "function": "sponge_near", "labels": ["fig:bnd-sponge-near"], "sha256": "e6ce7b6f7bee1fc9274e3d3ab2fac26be384b8c980c750a1a24534900b57cdf9", "kind": "drawing", "alt": "Two hand lenses over a sponge. On the left nobody squashes it, and its holes are round and wide. On the right it is squashed, and the same holes are flat and nearly shut."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-sponge-near", "source": "figs/S1/s1-08-sponge-near.py", "function": "sponge_near", "labels": ["fig:bnd-sponge-near"], "sha256": "01079e673c3950340cf6e1e3a7423e79b506131dee2c8eae7734459d1842f9ed", "kind": "drawing", "alt": "Two hand lenses over a sponge. On the left nobody squashes it, and its holes are round and wide. On the right it is squashed, and the same holes are flat and nearly shut."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

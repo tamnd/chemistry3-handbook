@@ -31,7 +31,7 @@ Four machines at work.
 The first machine squashes old boxes into a block. The second one bends a pipe. The third one twists threads into a rope. The fourth one stretches a metal bar into a long wire.
 
 ::: note {for=parents}
-Ask: Which move is this? Do not say: Pull harder. The machines are only for looking. A towel is for the hands and never goes round a neck.
+Ask: Which move is this? Do not say: Pull harder. The machines are only for looking, because a machine does not stop for a hand. A towel is for the hands and never goes round a neck.
 :::
 
 ::: check chk:four-hand-moves

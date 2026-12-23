@@ -9,7 +9,7 @@ COLOURS = "real"
 
 
 @figure("s1-08-problem-which-move", size=(FULL, 2.4), kind="drawing",
-        alt="Four pictures of two hands with a green towel and arrows. One: the arrows go round, and the towel is like a rope. Two: the arrows point away from each other. Three: the arrows point to "
+        alt="Four pictures of two hands with a green towel and arrows. One: the left arrow goes down round the towel, the right arrow goes up round it, and the towel is like a rope. Two: the arrows point away from each other. Three: the arrows point to "
             "each other. Four: both ends of the towel go up.")
 def which_move(c):
     page(c, FULL, 2.4)

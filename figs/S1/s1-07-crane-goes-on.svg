@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure s1-07-crane-goes-on from figs/S1/s1-07-crane-goes-on.py, function crane_goes_on; fig:stk-crane-goes-on -->
-<metadata id="m3-figure">{"name": "s1-07-crane-goes-on", "source": "figs/S1/s1-07-crane-goes-on.py", "function": "crane_goes_on", "labels": ["fig:stk-crane-goes-on"], "sha256": "57996bccf447a258774e4b2b049725e139142291132443232c611ef94b624755", "kind": "drawing", "alt": "Two pictures of the round magnet over the old things. Off: a can with a square sign, a metal bucket and a pan lie on the ground with a tyre, a wooden chair, a can with a round sign and a ball. On: the first can, the bucket and the pan hang from the magnet, and the other four things are still on the ground."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-crane-goes-on", "source": "figs/S1/s1-07-crane-goes-on.py", "function": "crane_goes_on", "labels": ["fig:stk-crane-goes-on"], "sha256": "1e0ef3e46acd6e7cd28b2d271eedab036828fd454146a29b1d8e503ea02942c1", "kind": "drawing", "alt": "Two pictures of the round magnet over the old things. Off: a can with a square sign, a metal bucket and a pan lie on the ground with a tyre, a wooden chair, a can with a round sign and a ball. On: the first can, the bucket and the pan hang from the magnet, and the other four things are still on the ground."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

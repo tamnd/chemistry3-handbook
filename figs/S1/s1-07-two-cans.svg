@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure s1-07-two-cans from figs/S1/s1-07-two-cans.py, function two_cans; fig:stk-two-cans -->
-<metadata id="m3-figure">{"name": "s1-07-two-cans", "source": "figs/S1/s1-07-two-cans.py", "function": "two_cans", "labels": ["fig:stk-two-cans"], "sha256": "abb50b92d97fbf0f17229d28152d95219175f0e1d860f16976f1de0c0a53509e", "kind": "story", "alt": "The grandfather stands behind a table with a big dark grey magnet in his hand. Two cans of shining metal stand on the table. The can on the left leans over and sticks to the magnet. The can on the right stands straight. Mai and Teddy look at the cans with open mouths."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-two-cans", "source": "figs/S1/s1-07-two-cans.py", "function": "two_cans", "labels": ["fig:stk-two-cans"], "sha256": "c42bffd3a854b696a547ef508ddfc66eb9d93a88dd08d612c3cda9be13ad035d", "kind": "story", "alt": "The grandfather stands behind a table with a big dark grey magnet in his hand. Two cans of shining metal stand on the table. The can on the left leans over and sticks to the magnet. The can on the right stands straight. Mai and Teddy look at the cans with open mouths."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2 2.15 L 371 2.15 L 371 253 L 2 253 Z M 2 2.15 "/>

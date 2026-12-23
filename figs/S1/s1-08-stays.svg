@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure s1-08-stays from figs/S1/s1-08-stays.py, function stays; fig:bnd-stays -->
-<metadata id="m3-figure">{"name": "s1-08-stays", "source": "figs/S1/s1-08-stays.py", "function": "stays", "labels": ["fig:bnd-stays"], "sha256": "9a82eccd6e868d316912424b935468e1a13c748ab3d3ae0ce94c4c9d4107f327", "kind": "story", "alt": "Three pictures. One: a sheet of paper. Two: two hands squash it into a small ball. Three: the hands have let go; the ball is a little larger, and it is still a ball."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-stays", "source": "figs/S1/s1-08-stays.py", "function": "stays", "labels": ["fig:bnd-stays"], "sha256": "5ce14d7da7c635f26ef0a096cc17dd090ff951e5b98306dec431f0c45e4fc279", "kind": "story", "alt": "Three pictures. One: a sheet of paper. Two: two hands squash it into a small ball. Three: the hands have let go; the ball is a little larger, and it is still a ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

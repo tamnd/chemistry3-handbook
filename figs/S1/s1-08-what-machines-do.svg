@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure s1-08-what-machines-do from figs/S1/s1-08-what-machines-do.py, function machines; fig:bnd-what-machines-do -->
-<metadata id="m3-figure">{"name": "s1-08-what-machines-do", "source": "figs/S1/s1-08-what-machines-do.py", "function": "machines", "labels": ["fig:bnd-what-machines-do"], "sha256": "63f707e703db2a882d716ec107ab52eb2513cb36e1a44474e6262829bd60b81a", "kind": "drawing", "alt": "Four pictures with numbers. One: a press pushes a plate down on a pile of old boxes. Two: a machine bends a metal pipe round a wheel. Three: three threads come together and are twisted into a rope. Four: a thick bar of metal goes into a block with a hole, and a long thin wire comes out and goes round a wheel."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-what-machines-do", "source": "figs/S1/s1-08-what-machines-do.py", "function": "machines", "labels": ["fig:bnd-what-machines-do"], "sha256": "395e25daadaa285f7489f27ff4ebcec6bbc0cde766f2adf12495d05c66f78e82", "kind": "drawing", "alt": "Four pictures with numbers. One: a press pushes a plate down on a pile of old boxes. Two: a machine bends a metal pipe round a wheel. Three: three threads come together and are twisted into a rope. Four: a thick bar of metal goes into a block with a hole, and a long thin wire comes out and goes round a wheel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

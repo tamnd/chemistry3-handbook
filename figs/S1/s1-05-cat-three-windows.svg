@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s1-05-cat-three-windows from figs/S1/s1-05-cat-three-windows.py, function cat_three_windows; fig:clr-cat-three-windows -->
-<metadata id="m3-figure">{"name": "s1-05-cat-three-windows", "source": "figs/S1/s1-05-cat-three-windows.py", "function": "cat_three_windows", "labels": ["fig:clr-cat-three-windows"], "sha256": "8a7eb4851081e62473e3091db96870b8b92de5d4da4049eb1091c98175df2b43", "kind": "drawing", "alt": "A wall with three windows and their numbers. One: a ginger cat behind clear glass, with green eyes and whiskers. Two: a soft grey shape with two pointed ears behind cloudy glass. Three: the window is closed with boards of wood."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-cat-three-windows", "source": "figs/S1/s1-05-cat-three-windows.py", "function": "cat_three_windows", "labels": ["fig:clr-cat-three-windows"], "sha256": "fb75d41d7c92cbd9d49773e716388b044147d53b73de03f31f51f6cec0c2b23f", "kind": "drawing", "alt": "A wall with three windows and their numbers. One: a ginger cat behind clear glass, with green eyes and whiskers. Two: a soft grey shape with two pointed ears behind cloudy glass. Three: the window is closed with boards of wood."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

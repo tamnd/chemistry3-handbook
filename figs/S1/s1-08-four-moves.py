@@ -9,7 +9,7 @@ COLOURS = "real"
 
 
 @figure("s1-08-four-moves", size=(FULL, 3.0), kind="drawing",
-        alt="Four cards with two hands, a towel and arrows. Squash: the arrows point to each other. Bend: both ends go up. Twist: one arrow goes round to the front and one to the back. Stretch: the "
+        alt="Four cards with two hands, a towel and arrows. Squash: the arrows point to each other. Bend: both ends go up. Twist: the left arrow comes down in front of the towel, and the right arrow goes up in front of it. Stretch: the "
             "arrows point away from each other.")
 def four_moves(c):
     page(c, FULL, 3.0)

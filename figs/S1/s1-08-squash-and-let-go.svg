@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s1-08-squash-and-let-go from figs/S1/s1-08-squash-and-let-go.py, function let_go; fig:bnd-squash-and-let-go -->
-<metadata id="m3-figure">{"name": "s1-08-squash-and-let-go", "source": "figs/S1/s1-08-squash-and-let-go.py", "function": "let_go", "labels": ["fig:bnd-squash-and-let-go"], "sha256": "c553d31bee927dd241299cdac60c1de6765154d4738579fe2c78969dc681a3b0", "kind": "drawing", "alt": "Three rows with four things: a sponge, a soft ball, a sheet of paper and a ball of clay. Row one, before. Row two, two hands squash each thing. Row three, let go: the sponge and the soft ball are as before, the paper is a ball, and the clay keeps the marks of the hands."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-squash-and-let-go", "source": "figs/S1/s1-08-squash-and-let-go.py", "function": "let_go", "labels": ["fig:bnd-squash-and-let-go"], "sha256": "3a74c82f40308006ed61d7c32ae1e6fdef1846dc8b44ba17c1d466e4faaa303c", "kind": "drawing", "alt": "Three rows with four things: a sponge, a soft ball, a sheet of paper and a ball of clay. Row one, before. Row two, two hands squash each thing. Row three, let go: the sponge and the soft ball are as before, the paper is a ball, and the clay keeps the marks of the hands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

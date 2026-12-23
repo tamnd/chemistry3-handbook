@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s1-08-new-and-same from figs/S1/s1-08-new-and-same.py, function new_and_same; fig:bnd-new-and-same -->
-<metadata id="m3-figure">{"name": "s1-08-new-and-same", "source": "figs/S1/s1-08-new-and-same.py", "function": "new_and_same", "labels": ["fig:bnd-new-and-same"], "sha256": "d87a2cdaf4e2d9a8e9c7a94dfdae2b2a0b9e7303cbf554fefac7e1129c1756c9", "kind": "drawing", "alt": "Two rows. Row one: an arrow goes from a paper cup to its pieces. New: the shape. The same: paper. Row two: an arrow goes from a clay snake to a ball of clay. New: the shape. The same: clay."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-new-and-same", "source": "figs/S1/s1-08-new-and-same.py", "function": "new_and_same", "labels": ["fig:bnd-new-and-same"], "sha256": "47ad9243128f734d4cac987d4edfbd02fca0c0d17cd77d04316ef42cd2af8c50", "kind": "drawing", "alt": "Two rows. Row one: an arrow goes from a paper cup to its pieces. New: the shape. The same: paper. Row two: an arrow goes from a clay snake to a ball of clay. New: the shape. The same: clay."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

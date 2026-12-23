@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s1-08-problem-which-move from figs/S1/s1-08-problem-which-move.py, function which_move; fig:bnd-problem-which-move -->
-<metadata id="m3-figure">{"name": "s1-08-problem-which-move", "source": "figs/S1/s1-08-problem-which-move.py", "function": "which_move", "labels": ["fig:bnd-problem-which-move"], "sha256": "c809d3a0a2894f836865f1edc85547844a87e62158b45a96f90d43bfb3011195", "kind": "drawing", "alt": "Four pictures of two hands with a green towel and arrows. One: the arrows go round, and the towel is like a rope. Two: the arrows point away from each other. Three: the arrows point to each other. Four: both ends of the towel go up."}</metadata>
+<metadata id="m3-figure">{"name": "s1-08-problem-which-move", "source": "figs/S1/s1-08-problem-which-move.py", "function": "which_move", "labels": ["fig:bnd-problem-which-move"], "sha256": "2ac9e0a070ec404306d78189c705471a5cfa30ed9283cd28c82fe48513c98847", "kind": "drawing", "alt": "Four pictures of two hands with a green towel and arrows. One: the left arrow goes down round the towel, the right arrow goes up round it, and the towel is like a rope. Two: the arrows point away from each other. Three: the arrows point to each other. Four: both ends of the towel go up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -24,10 +24,10 @@
 <path clip-rule="nonzero" d="M 2.58 11 L 108 11 L 108 107 L 2.58 107 Z M 2.58 11 "/>
 </clipPath>
 <clipPath id="clip-2">
-<path clip-rule="nonzero" d="M 10 1.98 L 114 1.98 L 114 69 L 10 69 Z M 10 1.98 "/>
+<path clip-rule="nonzero" d="M 30 1.98 L 139 1.98 L 139 99 L 30 99 Z M 30 1.98 "/>
 </clipPath>
 <clipPath id="clip-3">
-<path clip-rule="nonzero" d="M 77 1.98 L 181 1.98 L 181 69 L 77 69 Z M 77 1.98 "/>
+<path clip-rule="nonzero" d="M 52 1.98 L 162 1.98 L 162 104 L 52 104 Z M 52 1.98 "/>
 </clipPath>
 <clipPath id="clip-4">
 <path clip-rule="nonzero" d="M 171 1.98 L 364.65 1.98 L 364.65 97 L 171 97 Z M 171 1.98 "/>
@@ -143,13 +143,13 @@
 <path fill="none" stroke-width="0.897" stroke="#2b2b33" stroke-miterlimit="10" d="M 133.99 -28.37 L 134.87 -33.11 " transform="matrix(0.996, 0, 0, -0.996, -6.368, 2.545)"/>
 <path fill="none" stroke-width="0.897" stroke="#2b2b33" stroke-miterlimit="10" d="M 138.31 -28.37 L 139.18 -33.11 " transform="matrix(0.996, 0, 0, -0.996, -6.368, 2.545)"/>
 <g clip-path="url(#clip-2)">
-<path fill="none" stroke-width="3.188" stroke="#c2562e" stroke-miterlimit="10" d="M 62.05 -21.43 L 62.56 -20.55 L 63.19 -19.25 L 63.95 -17.69 L 64.8 -16.02 L 65.74 -14.43 L 66.73 -13.07 L 67.75 -12.13 L 68.8 -11.74 L 69.93 -12.02 L 71.29 -12.87 L 72.71 -14.09 L 74.18 -15.56 L 75.26 -16.81 " transform="matrix(0.996, 0, 0, -0.996, -6.368, 2.545)"/>
+<path fill="none" stroke-width="3.587" stroke="#c2562e" stroke-miterlimit="10" d="M 94.9 -16.58 L 94.42 -17.06 L 93.74 -17.66 L 92.92 -18.4 L 92.04 -19.22 L 91.13 -20.1 L 90.31 -21.06 L 89.55 -22.03 L 88.98 -23.05 L 88.56 -24.09 L 88.19 -25.23 L 87.93 -26.45 L 87.71 -27.69 L 87.53 -28.97 L 87.45 -30.24 L 87.39 -31.49 L 87.36 -32.74 L 87.39 -33.96 L 87.45 -35.21 L 87.53 -36.46 L 87.71 -37.7 L 87.93 -38.92 L 88.19 -40.14 L 88.56 -41.3 L 88.98 -42.43 L 89.55 -43.57 L 90.31 -44.76 L 91.08 -45.87 " transform="matrix(0.996, 0, 0, -0.996, -6.368, 2.545)"/>
 </g>
-<path fill="#c2562e" d="M 72.04 23.09 L 69.95 13.19 L 62.39 20.16 Z M 72.04 23.09 "/>
+<path fill="#c2562e" d="M 88.13 52.84 L 86.32 41.21 L 77.04 48.84 Z M 88.13 52.84 "/>
 <g clip-path="url(#clip-3)">
-<path fill="none" stroke-width="3.188" stroke="#c2562e" stroke-miterlimit="10" d="M 142.84 -21.43 L 142.36 -20.55 L 141.71 -19.25 L 140.94 -17.69 L 140.09 -16.02 L 139.15 -14.43 L 138.19 -13.07 L 137.14 -12.13 L 136.12 -11.74 L 134.96 -12.02 L 133.6 -12.87 L 132.18 -14.09 L 130.71 -15.56 L 129.63 -16.81 " transform="matrix(0.996, 0, 0, -0.996, -6.368, 2.545)"/>
+<path fill="none" stroke-width="3.587" stroke="#c2562e" stroke-miterlimit="10" d="M 109.99 -50.52 L 110.47 -49.89 L 111.15 -49.1 L 111.97 -48.16 L 112.85 -47.08 L 113.76 -45.95 L 114.61 -44.76 L 115.34 -43.57 L 115.91 -42.43 L 116.34 -41.3 L 116.71 -40.14 L 116.99 -38.92 L 117.18 -37.7 L 117.36 -36.46 L 117.44 -35.21 L 117.5 -33.96 L 117.53 -32.74 L 117.5 -31.49 L 117.44 -30.24 L 117.36 -28.97 L 117.18 -27.69 L 116.99 -26.45 L 116.71 -25.23 L 116.34 -24.09 L 115.91 -23.05 L 115.34 -22.03 L 114.61 -21.06 L 114.41 -20.69 " transform="matrix(0.996, 0, 0, -0.996, -6.368, 2.545)"/>
 </g>
-<path fill="#c2562e" d="M 119.23 23.09 L 128.91 20.16 L 121.32 13.19 Z M 119.23 23.09 "/>
+<path fill="#c2562e" d="M 103.14 19.06 L 106.48 30.35 L 114.66 21.57 Z M 103.14 19.06 "/>
 <path fill="#2b2b33" d="M 27.53 17.73 C 27.53 12.4 23.21 8.08 17.88 8.08 C 12.55 8.08 8.22 12.4 8.22 17.73 C 8.22 23.06 12.55 27.38 17.88 27.38 C 23.21 27.38 27.53 23.06 27.53 17.73 Z M 27.53 17.73 "/>
 <path fill="#fff6e3" d="M 354.66 82.08 L 357.73 81.46 L 360.36 79.71 L 362.08 77.12 L 362.7 74.04 L 362.7 12.34 L 362.08 9.26 L 360.36 6.66 L 357.73 4.92 L 354.66 4.3 L 193.78 4.3 L 190.7 4.92 L 188.1 6.66 L 186.35 9.26 L 185.73 12.34 L 185.73 74.04 L 186.35 77.12 L 188.1 79.71 L 190.7 81.46 L 193.78 82.08 Z M 354.66 82.08 "/>
 <g clip-path="url(#clip-4)">
