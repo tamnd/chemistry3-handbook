@@ -34,8 +34,6 @@ def way(c):
             colour = {"store": SUGAR, "boil": MASS, "clean": WATER, "press": GREY}[key]
             c.path([(x - w / 2, yy - h / 2), (x + w / 2, yy - h / 2), (x + w / 2, yy + h / 2), (x - w / 2, yy + h / 2)], closed=True,
                    color="ink", width=1.0, fill=tint(colour, 0.7))
-            c.segment((x - w / 2, yy), (x - 0.42, yy), color=GREY, width=0.5)
-            c.segment((x + 0.42, yy), (x + w / 2, yy), color=GREY, width=0.5)
             words(c, x, yy, key)
         for pts in pipes:
             arrow(c, [(x0 + a, b) for a, b in pts], width=1.4)
