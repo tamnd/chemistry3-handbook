@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
-<!-- figure o1-02-check-hidden-atoms from figs/O1/o1-02-check-hidden-atoms.py, function check_hidden_atoms; no label -->
-<metadata id="m3-figure">{"name": "o1-02-check-hidden-atoms", "source": "figs/O1/o1-02-check-hidden-atoms.py", "function": "check_hidden_atoms", "labels": [], "sha256": "8b3bd652f150e584fbb7828e549e7ef8921350db3413d5a49be08cae116d1ea3", "kind": "drawing", "alt": "The skeleton of ibuprofen with a number from 1 to 15 at each corner, end and letter O. Only one hydrogen is written, in OH."}</metadata>
+<!-- figure o1-02-check-hidden-atoms from figs/O1/o1-02-check-hidden-atoms.py, function check_hidden_atoms; fig:drw-hidden-atoms -->
+<metadata id="m3-figure">{"name": "o1-02-check-hidden-atoms", "source": "figs/O1/o1-02-check-hidden-atoms.py", "function": "check_hidden_atoms", "labels": ["fig:drw-hidden-atoms"], "sha256": "8b3bd652f150e584fbb7828e549e7ef8921350db3413d5a49be08cae116d1ea3", "kind": "drawing", "alt": "The skeleton of ibuprofen with a number from 1 to 15 at each corner, end and letter O. Only one hydrogen is written, in OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

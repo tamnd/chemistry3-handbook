@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
-<!-- figure o1-02-half-minute-trainer from figs/O1/o1-02-half-minute-trainer.py, function half_minute_trainer; no label -->
-<metadata id="m3-figure">{"name": "o1-02-half-minute-trainer", "source": "figs/O1/o1-02-half-minute-trainer.py", "function": "half_minute_trainer", "labels": [], "sha256": "844943fbb99960cd0c419e9a2c4ed303226896a58e822b356e9da476deaea58c", "kind": "drawing", "alt": "Six skeletons with the letters A to F. A, B and C have flat rings with letters on them. D is a ring of six with an OH and two branches. E has two joined flat rings and a chain with O, OH and NH. F is a long chain with one double bond and COOH at its end."}</metadata>
+<!-- figure o1-02-half-minute-trainer from figs/O1/o1-02-half-minute-trainer.py, function half_minute_trainer; fig:drw-trainer -->
+<metadata id="m3-figure">{"name": "o1-02-half-minute-trainer", "source": "figs/O1/o1-02-half-minute-trainer.py", "function": "half_minute_trainer", "labels": ["fig:drw-trainer"], "sha256": "844943fbb99960cd0c419e9a2c4ed303226896a58e822b356e9da476deaea58c", "kind": "drawing", "alt": "Six skeletons with the letters A to F. A, B and C have flat rings with letters on them. D is a ring of six with an OH and two branches. E has two joined flat rings and a chain with O, OH and NH. F is a long chain with one double bond and COOH at its end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

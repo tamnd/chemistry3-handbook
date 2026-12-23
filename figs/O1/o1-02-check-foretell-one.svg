@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
-<!-- figure o1-02-check-foretell-one from figs/O1/o1-02-check-foretell-one.py, function check_foretell_one; no label -->
-<metadata id="m3-figure">{"name": "o1-02-check-foretell-one", "source": "figs/O1/o1-02-check-foretell-one.py", "function": "check_foretell_one", "labels": [], "sha256": "5355d01d728e1db37fc805c35ac94880d81c038797e60077d339f58b6bb55abf", "kind": "graph", "alt": "Boiling points of acids with 1 to 6 carbon atoms: 101, 118, 141, a gap with a question mark at 4, 186 and 204 degrees Celsius."}</metadata>
+<!-- figure o1-02-check-foretell-one from figs/O1/o1-02-check-foretell-one.py, function check_foretell_one; fig:drw-foretell -->
+<metadata id="m3-figure">{"name": "o1-02-check-foretell-one", "source": "figs/O1/o1-02-check-foretell-one.py", "function": "check_foretell_one", "labels": ["fig:drw-foretell"], "sha256": "25f76776eb18826d97e4af7f7ba71fdfe12b9fc4002a0b0dad731ad219c37b38", "kind": "graph", "alt": "Boiling points of acids with 1 to 6 carbon atoms: 101, 118, 141, a gap with a question mark at 4, 186 and 204 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

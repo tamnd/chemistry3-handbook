@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
-<!-- figure o1-02-problem-ten-carbons from figs/O1/o1-02-problem-ten-carbons.py, function problem_ten; no label -->
-<metadata id="m3-figure">{"name": "o1-02-problem-ten-carbons", "source": "figs/O1/o1-02-problem-ten-carbons.py", "function": "problem_ten", "labels": [], "sha256": "b3fb747e8dd097fe99d23c71e1015a63a68058f1c62af443d6cb715e123e4b4d", "kind": "structure", "alt": "The skeleton of menthol, a ring of six carbon atoms with CH3, OH and a branch of three carbon atoms. A dot and a letter from a to j mark the ten carbon atoms."}</metadata>
+<!-- figure o1-02-problem-ten-carbons from figs/O1/o1-02-problem-ten-carbons.py, function problem_ten; fig:drw-problem-ten-carbons -->
+<metadata id="m3-figure">{"name": "o1-02-problem-ten-carbons", "source": "figs/O1/o1-02-problem-ten-carbons.py", "function": "problem_ten", "labels": ["fig:drw-problem-ten-carbons"], "sha256": "b3fb747e8dd097fe99d23c71e1015a63a68058f1c62af443d6cb715e123e4b4d", "kind": "structure", "alt": "The skeleton of menthol, a ring of six carbon atoms with CH3, OH and a branch of three carbon atoms. A dot and a letter from a to j mark the ten carbon atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

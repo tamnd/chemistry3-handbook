@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
-<!-- figure o1-02-three-fats-table from figs/O1/o1-02-three-fats-table.py, function three_fats; no label -->
-<metadata id="m3-figure">{"name": "o1-02-three-fats-table", "source": "figs/O1/o1-02-three-fats-table.py", "function": "three_fats", "labels": [], "sha256": "c7dd0d1139ff01447ae4e195ee4c78331e0dbfa4aeab6e1ac3c57d3fcd14ec06", "kind": "graph", "alt": "Bars of 100 percent for five fats, cut into chains without a double bond, with one, and with more. Coconut oil: 91, 7 and 2. Butter: 66, 30 and 4. Olive oil: 14, 75 and 11. Canola oil: 7, 64 and 28. Sunflower oil: 11, 20 and 69."}</metadata>
+<!-- figure o1-02-three-fats-table from figs/O1/o1-02-three-fats-table.py, function three_fats; fig:drw-shares -->
+<metadata id="m3-figure">{"name": "o1-02-three-fats-table", "source": "figs/O1/o1-02-three-fats-table.py", "function": "three_fats", "labels": ["fig:drw-shares"], "sha256": "5c15543d1b86d325c9e272f37cac62cef81b4bc842845c56f9d209f8280a6797", "kind": "graph", "alt": "Bars of 100 percent for five fats, cut into chains without a double bond, with one, and with more. Coconut oil: 91, 7 and 2. Butter: 66, 30 and 4. Olive oil: 14, 75 and 11. Canola oil: 7, 64 and 28. Sunflower oil: 11, 20 and 69."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

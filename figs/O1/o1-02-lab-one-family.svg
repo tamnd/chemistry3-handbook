@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure o1-02-lab-one-family from figs/O1/o1-02-lab-one-family.py, function lab_one_family; no label -->
-<metadata id="m3-figure">{"name": "o1-02-lab-one-family", "source": "figs/O1/o1-02-lab-one-family.py", "function": "lab_one_family", "labels": [], "sha256": "62bfdb4b43183472f582c9999b7445e2d5eed871d1d7a31157c184377daef88b", "kind": "graph", "alt": "Boiling points of alkanes and alcohols with 5 to 12 carbon atoms. The alcohol with 9 carbon atoms is covered by a grey card with a question mark. Alcohols lie above alkanes, and the distance becomes smaller to the right."}</metadata>
+<!-- figure o1-02-lab-one-family from figs/O1/o1-02-lab-one-family.py, function lab_one_family; fig:drw-lab-family -->
+<metadata id="m3-figure">{"name": "o1-02-lab-one-family", "source": "figs/O1/o1-02-lab-one-family.py", "function": "lab_one_family", "labels": ["fig:drw-lab-family"], "sha256": "9754f7b675444b9ce2583e252d0f5fcb1915ecc8cb42d4d77ffb048b03ac7802", "kind": "graph", "alt": "Boiling points of alkanes and alcohols with 5 to 12 carbon atoms. The alcohol with 9 carbon atoms is covered by a grey card with a question mark. Alcohols lie above alkanes, and the distance becomes smaller to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

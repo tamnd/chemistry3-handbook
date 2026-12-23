@@ -27,14 +27,14 @@
     vi: nhóm chức
   forms:
     en: [functional groups]
-  home: O1/02-drawing-without-fear
+  home: O1/02-drawing-without-fear/02-the-places-that-react
   prerequisites: [covalent-bond]
   first_met: S21
 - id: homologous-series
   term:
     en: homologous series
     vi: dãy đồng đẳng
-  home: O1/02-drawing-without-fear
+  home: O1/02-drawing-without-fear/03-families
   prerequisites: [functional-group, carbon-skeleton]
 - id: inductive-effect
   term:

@@ -1,0 +1,73 @@
+# O1, chapter 2. Six skeletons to read, and the answers of the five looks one at a time. The still picture is
+# figs/O1/o1-02-half-minute-trainer.py.
+inputs:
+  - key: pick
+    label: {en: "Molecule (1 = A to 6 = F)", vi: "Phân tử (1 = A đến 6 = F)"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: look
+    label: {en: "Answers to open", vi: "Số đáp án mở ra"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+readout:
+  - key: open
+    label: {en: "Looks answered", vi: "Số bước đã mở"}
+    digits: 0
+say:
+  read:
+    en: "Half a minute. Say your five answers aloud, and then open them one at a time."
+    vi: "Nửa phút. Hãy nói to năm câu trả lời, rồi mở từng đáp án một."
+  groups:
+    en: "1. Groups: {groups}, each with its own patch of colour."
+    vi: "1. Nhóm chức: {groups}, mỗi nhóm có một mảng màu riêng."
+  charge-none:
+    en: "2. Charges: none."
+    vi: "2. Điện tích: không có."
+  charge-lose:
+    en: "2. Charges: none drawn. The acid in the circle can lose a proton."
+    vi: "2. Điện tích: hình vẽ không có. Nhóm acid trong vòng tròn có thể mất một proton."
+  charge-take:
+    en: "2. Charges: none drawn. The nitrogen in the circle can take a proton."
+    vi: "2. Điện tích: hình vẽ không có. Nguyên tử nitrogen trong vòng tròn có thể nhận một proton."
+  frame-flat:
+    en: "3. Frame: one flat ring."
+    vi: "3. Bộ khung: một vòng phẳng."
+  frame-two:
+    en: "3. Frame: two joined rings, flat or nearly flat."
+    vi: "3. Bộ khung: hai vòng nối liền, phẳng hoặc gần phẳng."
+  frame-bent:
+    en: "3. Frame: a ring of six that is not flat."
+    vi: "3. Bộ khung: một vòng sáu cạnh không phẳng."
+  frame-chain:
+    en: "3. Frame: one long chain. The double bond makes a bend in it."
+    vi: "3. Bộ khung: một mạch dài. Liên kết đôi tạo một chỗ gập."
+  nohand:
+    en: "4. Hands: no corner has four different neighbours."
+    vi: "4. Tay trái hay tay phải: không có đỉnh nào mang bốn nhóm khác nhau."
+  hand:
+    en: "4. Hands: the dot marks one corner with four different neighbours."
+    vi: "4. Tay trái hay tay phải: dấu chấm chỉ một đỉnh mang bốn nhóm khác nhau."
+  hands:
+    en: "4. Hands: the dots mark {hands} corners with four different neighbours."
+    vi: "4. Tay trái hay tay phải: các dấu chấm chỉ {hands} đỉnh mang bốn nhóm khác nhau."
+  size:
+    en: "5. Size: {size} atoms without hydrogen."
+    vi: "5. Kích thước: {size} nguyên tử, không kể hydrogen."
+# By hand, from the formulas C9H8O4, C8H9NO2, C8H10N4O2, C10H20O, C16H21NO2 and C18H34O2.
+checks:
+  - in: {pick: 1, look: 5}
+    out: {size: 13, say: size}
+  - in: {pick: 2, look: 1}
+    out: {groups: 2, say: groups}
+  - in: {pick: 3, look: 3}
+    out: {size: 14, say: frame-two}
+  - in: {pick: 4, look: 4}
+    out: {hands: 3, size: 11, say: hands}
+  - in: {pick: 5, look: 2}
+    out: {groups: 3, hands: 1, size: 19, say: charge-take}
+  - in: {pick: 6, look: 3}
+    out: {size: 20, say: frame-chain}

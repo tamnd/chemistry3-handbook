@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
-<!-- figure o1-02-ring-of-groups from figs/O1/o1-02-ring-of-groups.py, function ring_of_groups; no label -->
-<metadata id="m3-figure">{"name": "o1-02-ring-of-groups", "source": "figs/O1/o1-02-ring-of-groups.py", "function": "ring_of_groups", "labels": [], "sha256": "e8132a4ad47699497915dca6a8d5e251063eab27969525770486490f119c2396", "kind": "structure", "alt": "Twelve small cards in a ring. Each has a group with R for the rest of the molecule, its name, and a chapter. Five have a strong frame and react in this volume: double bond in Chapter 10, triple bond in 11, halogen in 8 and 9, alcohol and ether in 13."}</metadata>
+<!-- figure o1-02-ring-of-groups from figs/O1/o1-02-ring-of-groups.py, function ring_of_groups; fig:drw-ring -->
+<metadata id="m3-figure">{"name": "o1-02-ring-of-groups", "source": "figs/O1/o1-02-ring-of-groups.py", "function": "ring_of_groups", "labels": ["fig:drw-ring"], "sha256": "54b74762ddca4052bb3f91e77ef153645c1f5de7a24c7e19fba51cdddf7d6c76", "kind": "structure", "alt": "Twelve small cards in a ring. Each has a group with R for the rest of the molecule, its name, and a chapter. Five have a strong frame and react in this volume: double bond in Chapter 10, triple bond in 11, halogen in 8 and 9, alcohol and ether in 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

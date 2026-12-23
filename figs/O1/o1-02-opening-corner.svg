@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
-<!-- figure o1-02-opening-corner from figs/O1/o1-02-opening-corner.py, function opening_corner; no label -->
-<metadata id="m3-figure">{"name": "o1-02-opening-corner", "source": "figs/O1/o1-02-opening-corner.py", "function": "opening_corner", "labels": [], "sha256": "697b7f7faac4ce2d8fdb6dc377eab625a5b2d931352a8d116cc72395167d5f64", "kind": "drawing", "alt": "A page of a leaflet for a medicine. A hand lies on the drawing of the molecule. Only the right corner of the drawing is free: a corner of the chain, a double line to an O, and the letters OH."}</metadata>
+<!-- figure o1-02-opening-corner from figs/O1/o1-02-opening-corner.py, function opening_corner; fig:drw-opening -->
+<metadata id="m3-figure">{"name": "o1-02-opening-corner", "source": "figs/O1/o1-02-opening-corner.py", "function": "opening_corner", "labels": ["fig:drw-opening"], "sha256": "697b7f7faac4ce2d8fdb6dc377eab625a5b2d931352a8d116cc72395167d5f64", "kind": "drawing", "alt": "A page of a leaflet for a medicine. A hand lies on the drawing of the molecule. Only the right corner of the drawing is free: a corner of the chain, a double line to an O, and the letters OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure o1-02-when-the-rule-breaks from figs/O1/o1-02-when-the-rule-breaks.py, function when_the_rule_breaks; no label -->
-<metadata id="m3-figure">{"name": "o1-02-when-the-rule-breaks", "source": "figs/O1/o1-02-when-the-rule-breaks.py", "function": "when_the_rule_breaks", "labels": [], "sha256": "9d17f7b07f49b5f08a707de1373be9f3d8ccf93176f501dcffb1ba1c672898c9", "kind": "graph", "alt": "Left, boiling points of small alkanes and alcohols with open circles for foretold values. Methane is 27 degrees lower than foretold and water, as an alcohol without carbon, is 49 degrees higher. Right, melting points of alkanes from 5 to 12 carbon atoms climb in a zigzag: large and small steps in turn."}</metadata>
+<!-- figure o1-02-when-the-rule-breaks from figs/O1/o1-02-when-the-rule-breaks.py, function when_the_rule_breaks; fig:drw-breaks -->
+<metadata id="m3-figure">{"name": "o1-02-when-the-rule-breaks", "source": "figs/O1/o1-02-when-the-rule-breaks.py", "function": "when_the_rule_breaks", "labels": ["fig:drw-breaks"], "sha256": "9d17f7b07f49b5f08a707de1373be9f3d8ccf93176f501dcffb1ba1c672898c9", "kind": "graph", "alt": "Left, boiling points of small alkanes and alcohols with open circles for foretold values. Methane is 27 degrees lower than foretold and water, as an alcohol without carbon, is 49 degrees higher. Right, melting points of alkanes from 5 to 12 carbon atoms climb in a zigzag: large and small steps in turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
-<!-- figure o1-02-same-molecule-five-ways from figs/O1/o1-02-same-molecule-five-ways.py, function same_molecule_five_ways; no label -->
-<metadata id="m3-figure">{"name": "o1-02-same-molecule-five-ways", "source": "figs/O1/o1-02-same-molecule-five-ways.py", "function": "same_molecule_five_ways", "labels": [], "sha256": "3f173feea30bc6977170ee65062962c0a9436c9953ea3806120525da9fd3cd53", "kind": "drawing", "alt": "Five skeletons that look different. Each has one flat ring, a short chain with a fork at one side, and COOH on a corner with a CH3 at the other side. They are five drawings of one molecule."}</metadata>
+<!-- figure o1-02-same-molecule-five-ways from figs/O1/o1-02-same-molecule-five-ways.py, function same_molecule_five_ways; fig:drw-five-ways -->
+<metadata id="m3-figure">{"name": "o1-02-same-molecule-five-ways", "source": "figs/O1/o1-02-same-molecule-five-ways.py", "function": "same_molecule_five_ways", "labels": ["fig:drw-five-ways"], "sha256": "3f173feea30bc6977170ee65062962c0a9436c9953ea3806120525da9fd3cd53", "kind": "drawing", "alt": "Five skeletons that look different. Each has one flat ring, a short chain with a fork at one side, and COOH on a corner with a CH3 at the other side. They are five drawings of one molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

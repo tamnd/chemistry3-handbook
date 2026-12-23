@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
-<!-- figure o1-02-look-here-first from figs/O1/o1-02-look-here-first.py, function look_here_first; no label -->
-<metadata id="m3-figure">{"name": "o1-02-look-here-first", "source": "figs/O1/o1-02-look-here-first.py", "function": "look_here_first", "labels": [], "sha256": "d33100db082c703240906b9caf8ab225e3ba3e8d6766cbc7e8ab6039f1afba6e", "kind": "drawing", "alt": "A skeleton with two joined rings of six. At the left end is a group COO minus on a corner with a wedge, and at the right end an O with one more corner. Five numbers with arrows show the order of the looks: the groups, the minus, the rings, the corner with the wedge, and the length of the whole molecule."}</metadata>
+<!-- figure o1-02-look-here-first from figs/O1/o1-02-look-here-first.py, function look_here_first; fig:drw-look-here -->
+<metadata id="m3-figure">{"name": "o1-02-look-here-first", "source": "figs/O1/o1-02-look-here-first.py", "function": "look_here_first", "labels": ["fig:drw-look-here"], "sha256": "d33100db082c703240906b9caf8ab225e3ba3e8d6766cbc7e8ab6039f1afba6e", "kind": "drawing", "alt": "A skeleton with two joined rings of six. At the left end is a group COO minus on a corner with a wedge, and at the right end an O with one more corner. Five numbers with arrows show the order of the looks: the groups, the minus, the rings, the corner with the wedge, and the length of the whole molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure o1-02-lab-three-glasses from figs/O1/o1-02-lab-three-glasses.py, function lab_glasses; no label -->
-<metadata id="m3-figure">{"name": "o1-02-lab-three-glasses", "source": "figs/O1/o1-02-lab-three-glasses.py", "function": "lab_glasses", "labels": [], "sha256": "4b2295ffd2421d15d865dc8d9d668c77b46ffc1ae8623b5abca51b78d4ebcf3d", "kind": "apparatus", "alt": "Left, three small glasses with a little butter, olive oil and sunflower oil. Each has a lid of paper with a name. Right, one glass lies against a book, so that each glass leans at the same angle, and a clock shows 60 seconds."}</metadata>
+<!-- figure o1-02-lab-three-glasses from figs/O1/o1-02-lab-three-glasses.py, function lab_glasses; fig:drw-lab-glasses -->
+<metadata id="m3-figure">{"name": "o1-02-lab-three-glasses", "source": "figs/O1/o1-02-lab-three-glasses.py", "function": "lab_glasses", "labels": ["fig:drw-lab-glasses"], "sha256": "d68caab1ed543c5504fc88f120883695a0d941de242b06af68709ac5dcfef0c2", "kind": "apparatus", "alt": "Left, three small glasses with a little butter, olive oil and sunflower oil. Each has a lid of paper with a name. Right, one glass lies against a book, so that each glass leans at the same angle, and a clock shows 60 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

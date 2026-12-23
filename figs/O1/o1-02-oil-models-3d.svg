@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
-<!-- figure o1-02-oil-models-3d from figs/O1/o1-02-oil-models-3d.py, function oil_models; no label -->
-<metadata id="m3-figure">{"name": "o1-02-oil-models-3d", "source": "figs/O1/o1-02-oil-models-3d.py", "function": "oil_models", "labels": [], "sha256": "b417ef9cb1e12325959958b6250fa3cadce9bf305fbb1e5fd3c0d72de2b6b904", "kind": "molecule-3d", "alt": "Models of balls and sticks. Stearic acid is one straight zigzag chain with the acid group at one end. Oleic acid has a double bond in the middle, and its second half goes off at an angle of about 70 degrees."}</metadata>
+<!-- figure o1-02-oil-models-3d from figs/O1/o1-02-oil-models-3d.py, function oil_models; fig:drw-oil-models -->
+<metadata id="m3-figure">{"name": "o1-02-oil-models-3d", "source": "figs/O1/o1-02-oil-models-3d.py", "function": "oil_models", "labels": ["fig:drw-oil-models"], "sha256": "b417ef9cb1e12325959958b6250fa3cadce9bf305fbb1e5fd3c0d72de2b6b904", "kind": "molecule-3d", "alt": "Models of balls and sticks. Stearic acid is one straight zigzag chain with the acid group at one end. Oleic acid has a double bond in the middle, and its second half goes off at an angle of about 70 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

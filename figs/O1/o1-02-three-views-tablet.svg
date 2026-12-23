@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="134.55pt" viewBox="0 0 378.07 134.55">
-<!-- figure o1-02-three-views-tablet from figs/O1/o1-02-three-views-tablet.py, function three_views_tablet; no label -->
-<metadata id="m3-figure">{"name": "o1-02-three-views-tablet", "source": "figs/O1/o1-02-three-views-tablet.py", "function": "three_views_tablet", "labels": [], "sha256": "f8de2abef01811ca34e09566adba46bf70fd0abe1e1131228f262209493c037c", "kind": "three-views", "alt": "Three views of a tablet that bubbles. First a glass of water with a tablet and bubbles. Then the particles: a molecule of an acid and an ion HCO3 minus become the ion of the acid, a molecule of water and a molecule of carbon dioxide. Then the drawings: in the acid the group COOH is marked, and in the ion the group COO minus."}</metadata>
+<!-- figure o1-02-three-views-tablet from figs/O1/o1-02-three-views-tablet.py, function three_views_tablet; fig:drw-three-views -->
+<metadata id="m3-figure">{"name": "o1-02-three-views-tablet", "source": "figs/O1/o1-02-three-views-tablet.py", "function": "three_views_tablet", "labels": ["fig:drw-three-views"], "sha256": "f8de2abef01811ca34e09566adba46bf70fd0abe1e1131228f262209493c037c", "kind": "three-views", "alt": "Three views of a tablet that bubbles. First a glass of water with a tablet and bubbles. Then the particles: a molecule of an acid and an ion HCO3 minus become the ion of the acid, a molecule of water and a molecule of carbon dioxide. Then the drawings: in the acid the group COOH is marked, and in the ion the group COO minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

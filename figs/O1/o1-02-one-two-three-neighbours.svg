@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
-<!-- figure o1-02-one-two-three-neighbours from figs/O1/o1-02-one-two-three-neighbours.py, function one_two_three_neighbours; no label -->
-<metadata id="m3-figure">{"name": "o1-02-one-two-three-neighbours", "source": "figs/O1/o1-02-one-two-three-neighbours.py", "function": "one_two_three_neighbours", "labels": [], "sha256": "66e6caf0d5158599db13534d6a83a3915379092f81c7776ea68dc70c4f3d2af1", "kind": "structure", "alt": "Four skeletons with Br. A large dot marks the carbon that carries Br, and small dots mark the carbons beside it: one small dot in the first and in the second, two in the third, three in the fourth."}</metadata>
+<!-- figure o1-02-one-two-three-neighbours from figs/O1/o1-02-one-two-three-neighbours.py, function one_two_three_neighbours; fig:drw-neighbours -->
+<metadata id="m3-figure">{"name": "o1-02-one-two-three-neighbours", "source": "figs/O1/o1-02-one-two-three-neighbours.py", "function": "one_two_three_neighbours", "labels": ["fig:drw-neighbours"], "sha256": "66e6caf0d5158599db13534d6a83a3915379092f81c7776ea68dc70c4f3d2af1", "kind": "structure", "alt": "Four skeletons with Br. A large dot marks the carbon that carries Br, and small dots mark the carbons beside it: one small dot in the first and in the second, two in the third, three in the fourth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

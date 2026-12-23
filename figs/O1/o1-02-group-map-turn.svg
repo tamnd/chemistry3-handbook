@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
-<!-- figure o1-02-group-map-turn from figs/O1/o1-02-group-map-turn.py, function group_map_turn; no label -->
-<metadata id="m3-figure">{"name": "o1-02-group-map-turn", "source": "figs/O1/o1-02-group-map-turn.py", "function": "group_map_turn", "labels": [], "sha256": "0f0e78d9218f18abd80bf047ab23c98f40fe6ca507da8db6905ebe154c347ac0", "kind": "molecule-3d", "alt": "Three models of balls and sticks. Cholic acid is a long frame of four rings; its three OH groups lie on one side, and the acid is at the end of a short chain. Propranolol has two flat rings and a chain with ether, alcohol and amine. Vanillin is one flat ring with aldehyde, alcohol and ether."}</metadata>
+<!-- figure o1-02-group-map-turn from figs/O1/o1-02-group-map-turn.py, function group_map_turn; fig:drw-group-map -->
+<metadata id="m3-figure">{"name": "o1-02-group-map-turn", "source": "figs/O1/o1-02-group-map-turn.py", "function": "group_map_turn", "labels": ["fig:drw-group-map"], "sha256": "0f0e78d9218f18abd80bf047ab23c98f40fe6ca507da8db6905ebe154c347ac0", "kind": "molecule-3d", "alt": "Three models of balls and sticks. Cholic acid is a long frame of four rings; its three OH groups lie on one side, and the acid is at the end of a short chain. Propranolol has two flat rings and a chain with ether, alcohol and amine. Vanillin is one flat ring with aldehyde, alcohol and ether."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

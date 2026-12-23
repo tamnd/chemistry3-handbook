@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
-<!-- figure o1-02-five-looks from figs/O1/o1-02-five-looks.py, function five_looks; no label -->
-<metadata id="m3-figure">{"name": "o1-02-five-looks", "source": "figs/O1/o1-02-five-looks.py", "function": "five_looks", "labels": [], "sha256": "85fb4a9ca6ea8b33a30d80f742392c6f30ea1f4604e3a2144e40d632b785fd6f", "kind": "drawing", "alt": "Five steps from top to bottom, each with a question and what its answer tells. 1 groups. 2 charges. 3 frame. 4 hands. 5 size."}</metadata>
+<!-- figure o1-02-five-looks from figs/O1/o1-02-five-looks.py, function five_looks; fig:drw-five-looks -->
+<metadata id="m3-figure">{"name": "o1-02-five-looks", "source": "figs/O1/o1-02-five-looks.py", "function": "five_looks", "labels": ["fig:drw-five-looks"], "sha256": "769cec4ad97dca50308fa3388e7069689010c9d28117a67bb2e29d7b2fc6221a", "kind": "drawing", "alt": "Five steps from top to bottom, each with a question and what its answer tells. 1 groups. 2 charges. 3 frame. 4 hands. 5 size."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

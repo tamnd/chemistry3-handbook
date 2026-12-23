@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
-<!-- figure o1-02-problem-leaflet from figs/O1/o1-02-problem-leaflet.py, function problem_leaflet; no label -->
-<metadata id="m3-figure">{"name": "o1-02-problem-leaflet", "source": "figs/O1/o1-02-problem-leaflet.py", "function": "problem_leaflet", "labels": [], "sha256": "d0fd670bf68963810b6975d3ac3ce464612702fbbf1719a7547605f3c54ebcd7", "kind": "structure", "alt": "Five skeletons. A is a ring with two N, a nitro group and an OH. B has two rings, two Cl, an NH and COOH. C is a ring with OH and an amide. D is a ring with an amine and an ester. E is a long molecule with an amide, an ether, an OH and an amine."}</metadata>
+<!-- figure o1-02-problem-leaflet from figs/O1/o1-02-problem-leaflet.py, function problem_leaflet; fig:drw-problem-leaflet -->
+<metadata id="m3-figure">{"name": "o1-02-problem-leaflet", "source": "figs/O1/o1-02-problem-leaflet.py", "function": "problem_leaflet", "labels": ["fig:drw-problem-leaflet"], "sha256": "d0fd670bf68963810b6975d3ac3ce464612702fbbf1719a7547605f3c54ebcd7", "kind": "structure", "alt": "Five skeletons. A is a ring with two N, a nitro group and an OH. B has two rings, two Cl, an NH and COOH. C is a ring with OH and an amide. D is a ring with an amine and an ester. E is a long molecule with an amide, an ether, an OH and an amine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

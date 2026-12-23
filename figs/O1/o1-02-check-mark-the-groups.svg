@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
-<!-- figure o1-02-check-mark-the-groups from figs/O1/o1-02-check-mark-the-groups.py, function check_mark_the_groups; no label -->
-<metadata id="m3-figure">{"name": "o1-02-check-mark-the-groups", "source": "figs/O1/o1-02-check-mark-the-groups.py", "function": "check_mark_the_groups", "labels": [], "sha256": "65ccc4da95fa583afebeea7429c0bb88831da9b72d9a8b1411c779ae63681673", "kind": "structure", "alt": "Three skeletons with the letters A, B and C and no colours."}</metadata>
+<!-- figure o1-02-check-mark-the-groups from figs/O1/o1-02-check-mark-the-groups.py, function check_mark_the_groups; fig:drw-mark -->
+<metadata id="m3-figure">{"name": "o1-02-check-mark-the-groups", "source": "figs/O1/o1-02-check-mark-the-groups.py", "function": "check_mark_the_groups", "labels": ["fig:drw-mark"], "sha256": "65ccc4da95fa583afebeea7429c0bb88831da9b72d9a8b1411c779ae63681673", "kind": "structure", "alt": "Three skeletons with the letters A, B and C and no colours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

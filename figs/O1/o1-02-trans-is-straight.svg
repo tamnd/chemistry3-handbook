@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
-<!-- figure o1-02-trans-is-straight from figs/O1/o1-02-trans-is-straight.py, function trans_is_straight; no label -->
-<metadata id="m3-figure">{"name": "o1-02-trans-is-straight", "source": "figs/O1/o1-02-trans-is-straight.py", "function": "trans_is_straight", "labels": [], "sha256": "095ffb6e441fcbbb93a98bb37427f8b3892382f395c4bb9264f6be2abb47b674", "kind": "structure", "alt": "Three chains of 18 carbon atoms. The one without a double bond and the one with a trans double bond are both straight and melt at 69 and 44 degrees Celsius. The one with a cis double bond is bent and melts at 16."}</metadata>
+<!-- figure o1-02-trans-is-straight from figs/O1/o1-02-trans-is-straight.py, function trans_is_straight; fig:drw-trans -->
+<metadata id="m3-figure">{"name": "o1-02-trans-is-straight", "source": "figs/O1/o1-02-trans-is-straight.py", "function": "trans_is_straight", "labels": ["fig:drw-trans"], "sha256": "095ffb6e441fcbbb93a98bb37427f8b3892382f395c4bb9264f6be2abb47b674", "kind": "structure", "alt": "Three chains of 18 carbon atoms. The one without a double bond and the one with a trans double bond are both straight and melt at 69 and 44 degrees Celsius. The one with a cis double bond is bent and melts at 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
