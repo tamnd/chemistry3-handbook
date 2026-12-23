@@ -1,0 +1,14 @@
+key: hedberg1991
+type: article
+authors: [Kenneth Hedberg, Lise Hedberg, Donald S. Bethune, C. A. Brown, H. C. Dorn, Robert D. Johnson, M. De Vries]
+title: "Bond Lengths in Free Molecules of Buckminsterfullerene, C60, from Gas-Phase Electron Diffraction"
+journal: Science
+volume: 254
+number: 5030
+year: 1991
+pages: "410-412"
+doi: 10.1126/science.254.5030.410
+open: false
+note: The two kinds of bonds and the size of the free molecule C60, measured in the hot gas. Only the abstract was read, at OpenAlex.
+uses:
+  I1/08: Bonds of 145.8 and 140.1 pm, and a distance of 711.3 pm from the centre of an atom to the centre of the one opposite.

@@ -10,7 +10,7 @@ Một bếp cồn dã ngoại đốt ethanol. Ngọn lửa lấy oxygen từ kh�
 
 $$ a\,\ce{C2H5OH} + b\,\ce{O2} \longrightarrow c\,\ce{CO2} + d\,\ce{H2O} $$
 
-Bây giờ đếm từng nguyên tố một. Mỗi ethanol mang vào 2 nguyên tử carbon, và mỗi $\ce{CO2}$ mang đi một. Vậy $2a = c$. Mỗi ethanol mang vào 6 nguyên tử hydrogen, và mỗi phân tử nước mang đi hai. Vậy $6a = 2d$. Oxygen vào cùng cả hai chất và ra cùng cả hai chất: $a + 2b = 2c + d$.
+Bây giờ đếm từng nguyên tố một. Mỗi phân tử ethanol mang vào 2 nguyên tử carbon, và mỗi $\ce{CO2}$ mang đi một. Vậy $2a = c$. Mỗi phân tử ethanol mang vào 6 nguyên tử hydrogen, và mỗi phân tử nước mang đi hai. Vậy $6a = 2d$. Oxygen vào cùng cả hai chất và ra cùng cả hai chất: $a + 2b = 2c + d$.
 
 Đó là ba phương trình nhỏ, giải nhẩm cũng được. Phương trình thứ nhất cho $c = 2a$. Phương trình thứ hai cho $d = 3a$. Thay cả hai vào phương trình thứ ba: $a + 2b = 4a + 3a$, vậy $2b = 6a$ và $b = 3a$. Hãy nhìn xem điều gì vừa xảy ra. Tất cả đều phụ thuộc vào $a$. Chọn $a = 1$ là mọi số khác được xác định:
 

@@ -17,3 +17,6 @@ diphenylammonium ion,(C6H5)2NH2+,,0,0.79,perrin603,pKaH1,approximate,P5
 4-bromophenol,BrC6H4OH,Br,1,9.36,serjeant2978,pKa1,approximate,B77
 3-cyanophenol,NCC6H4OH,,0,8.608,serjeant3522,pKa1,reliable,F12
 4-cyanophenol,NCC6H4OH,,0,7.967,serjeant3523,pKa1,reliable,F12
+trimethylammonioethanoic acid,(CH3)3N+CH2COOH,,0,1.833,perrin3099,pKaH1,approximate,W11
+2-hydroxybenzaldehyde,HOC6H4CHO,,0,8.37,serjeant3385,pKa1,approximate,G40
+4-hydroxybenzaldehyde,HOC6H4CHO,,0,7.61,serjeant3387,pKa1,approximate,L52

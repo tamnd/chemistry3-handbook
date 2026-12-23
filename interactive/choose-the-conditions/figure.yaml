@@ -1,0 +1,69 @@
+# A1, chapter 7. Three glasses with two metals each. The rules are those of the chapter: the metal that answers has log K' of 8 or more,
+# and the other one is silent if it is six units lower, or a solid, or masked. The still picture is figs/A1/a1-07-two-runs-two-metals.py.
+inputs:
+  - key: glass
+    label: {en: "Glass (1: calcium and magnesium, 2: zinc and magnesium, 3: zinc and aluminium)", vi: "Cốc (1: calcium và magnesium, 2: kẽm và magnesium, 3: kẽm và nhôm)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 2
+    max: 12.5
+    step: 0.1
+    start: 10
+  - key: mask
+    label: {en: "Mask that hides aluminium (0: no, 1: yes)", vi: "Chất che giấu nhôm (0: không, 1: có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: first
+    label: {en: "log K′ of the first metal", vi: "log K′ của kim loại thứ nhất"}
+    unit: ""
+    digits: 1
+  - key: second
+    label: {en: "log K′ of the second metal", vi: "log K′ của kim loại thứ hai"}
+    unit: ""
+    digits: 1
+  - key: count
+    label: {en: "Metals that answer", vi: "Số kim loại trả lời"}
+    unit: ""
+    digits: 0
+say:
+  one:
+    en: "One metal answers and the other one is silent. The volume belongs to one metal."
+    vi: "Một kim loại trả lời, kim loại kia im lặng. Thể tích đo được thuộc về một kim loại."
+  both:
+    en: "Both answer. The volume is the sum of the two, and nobody can see how it is shared."
+    vi: "Cả hai đều trả lời. Thể tích là tổng của hai kim loại, và không ai thấy được nó chia ra sao."
+  nearly:
+    en: "One metal answers, but the other one is less than six units lower and takes a few claws. The end is not sharp."
+    vi: "Một kim loại trả lời, nhưng kim loại kia thấp hơn chưa đến sáu đơn vị và lấy mất vài càng. Điểm cuối không rõ nét."
+  none:
+    en: "No metal is held firmly enough. There is no cliff at this pH."
+    vi: "Không kim loại nào được giữ đủ chặt. Ở pH này không có vách đứng."
+  hydroxide:
+    en: "Zinc falls out as its hydroxide in this water. A laboratory adds ammonia, or it stays at a lower pH."
+    vi: "Kẽm kết tủa thành hydroxide trong nước này. Phòng thí nghiệm thêm amoniac, hoặc dùng pH thấp hơn."
+# By another way: the share of each of the seven forms of EDTA from the constants multiplied out, with 50 digits; the words by the
+# rules of the chapter, by hand.
+checks:
+  - in: {glass: 1, ph: 10, mask: 0}
+    out: {first: 10.25255831, second: 8.352558305, count: 2, say: both}
+  - in: {glass: 1, ph: 5, mask: 0}
+    out: {first: 4.259093203, second: 2.359093203, count: 0, say: none}
+  - in: {glass: 1, ph: 8, mask: 0}
+    out: {first: 8.441310908, second: 6.541310908, count: 1, say: nearly}
+  - in: {glass: 1, ph: 12, mask: 0}
+    out: {first: 10.68251764, second: 8.782517644, count: 1, say: one}
+  - in: {glass: 2, ph: 5, mask: 0}
+    out: {first: 10.0690932, second: 2.359093203, count: 1, say: one}
+  - in: {glass: 3, ph: 5, mask: 0}
+    out: {first: 10.0690932, second: 9.869093203, count: 2, say: both}
+  - in: {glass: 3, ph: 5, mask: 1}
+    out: {first: 10.0690932, second: 9.869093203, count: 1, say: one}
+  - in: {glass: 2, ph: 10, mask: 0}
+    out: {first: 16.06255831, second: 8.352558305, count: 1, say: hydroxide}

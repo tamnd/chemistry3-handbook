@@ -59,13 +59,38 @@ Terms that need care from the first day, because everyday Vietnamese or an older
 | "rate law" | định luật tốc độ is a word for word translation, and "chu kỳ" is not the spelling of the school programme | phương trình tốc độ phản ứng and chu kì, as in GDPT 2018 |
 | "a constant part", "the same part" | cùng một phần can mean the same piece | cùng một tỉ lệ |
 | "order zero" in a yes or no question | "có hợp với bậc không?" asks if it fits the order | "có phù hợp với bậc 0 không?" |
-| "meetings that count", "expect", "on the way" | Word for word, chờ đợi and dọc đường sound translated | có tác dụng; "theo bạn, ..."; trong lúc phản ứng chạy |
+| "meetings that count", "expect", "on the way" | Word for word, chờ đợi and dọc đường sound translated | có tác dụng; "theo bạn, ..."; trong lúc phản ứng diễn ra |
 | Numbers in display equations | `chb` compares them with the English, so a bare 2.30 keeps its point | Write the number with `\qty{2.30}{}` in both languages |
 | Labels of figures | A Vietnamese label is often longer and runs out of its panel, and no check sees it | Look at each figure as an image, and shorten the label |
 | Older names | They were missing at first use, also in a safety box, where the bottle at home has the old name | Go through the first use of each substance at the end |
 | Emergency numbers | 113, 114 and 115 are being joined into 113 since 2026, and 115 is still in use | Copy the line of rule 7 above: 115 first, then 113 |
 
 It helped to translate the labels and the two labs first, and to read each section a second time beside the English on another day or by another reader. That reading found no wrong number. It found nearly fifty sentences that were right and still sounded translated.
+
+## What was hard in the whole first volume
+
+The thirteen chapters of P2 gave a second list. Most of these points were found on the second reading, a day or a chapter later, when the page was read without the English beside it.
+
+| Where | What went wrong | What to do |
+| --- | --- | --- |
+| "reading" of an instrument | số đọc and lần đọc are not used | số chỉ for what the display shows, số đo for one measured value, số liệu for a table |
+| "scatter", "uncertainty" | Two or three words for each in one volume | độ phân tán, độ không đảm bảo |
+| "run" | chạy for a reaction and for a measurement | lần đo for a measurement, lần chạy chương trình for a program; a reaction diễn ra or xảy ra |
+| "blue", "green" | xanh alone can be both | xanh lam, xanh lục, at least at first use in a section |
+| "exactly when" in a Lean box | đúng khi can be read as "is right when" | khi và chỉ khi |
+| "stands for", "shows" | chỉ before a noun can be read as "only" | là của, cho biết, đánh dấu |
+| "ice" and "stone" | đá is both | nước đá, hòn đá |
+| "dissolve", "melt" | tan is used for both in daily speech | tan only for dissolving, nóng chảy for melting |
+| "Your friend says" | Bạn của bạn stumbles | Một người bạn, then người bạn ấy |
+| Sugar in a home lab | The word đường also means a road or a line. The check for materials (H004) stops it in a lab that does not list sugar | vạch, đường thẳng outside the lab block, or another word |
+| Large numbers | Vietnamese writes 57 200 where English writes 57,200 | `\qty{57200}{}` in a displayed equation. In a figure the space comes by itself when the number is written as in the English file |
+| Lists of decimal numbers | 9,8, 1,3, 8,5 cannot be read | A semicolon between the numbers: 9,8; 1,3; 8,5 |
+| Names of axes | A plain word such as "mass" given to `f.axes` with a unit stays English and nothing reports it | Look at each picture. The key in the sidecar is the whole label in `$...$`, as `chb.figlib.physics.quantity` makes it |
+| Labels on two lines | The marks above and below the Vietnamese letters touch the next line | More space between the lines in the program of the figure, and draw both languages again |
+| Long labels | A long axis title makes the picture too wide (F007) | A shorter label |
+| A hash that is renewed after a change in English | The old sentence stays and no check sees it | Compare the sentence itself before the hash is renewed |
+
+One pull request for a whole chapter worked better than four small ones, because words that a later section settles can still be changed in an earlier one.
 
 ## Later languages
 

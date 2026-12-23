@@ -1,7 +1,7 @@
 ---
 title: Cơ chế phản ứng là gì
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/07-what-a-mechanism-is.md
-source_hash: 18381d3e
+source_hash: c6684363
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Các giai đoạn của @mech:fas-n2o5, với giai đoạn đầu được lấy
 Một **chất trung gian** là một chất mà một giai đoạn tạo ra và một giai đoạn sau dùng hết. Nó không có mặt trong tổng.
 :::
 
-Ở đây $\ce{NO3}$ và $\ce{NO}$ là các chất trung gian. Bạn đã gặp một chất trung gian nhìn thấy được: trong đồng hồ iodine, giai đoạn chậm tạo ra $\ce{I2}$, và vitamin C dùng hết nó. Sau lúc chuyển màu không còn vitamin C, nên chất trung gian ở lại và làm cốc chuyển xanh.
+Ở đây $\ce{NO3}$ và $\ce{NO}$ là các chất trung gian. Bạn đã gặp một chất trung gian nhìn thấy được: trong đồng hồ iodine, giai đoạn chậm tạo ra $\ce{I2}$, và vitamin C dùng hết nó. Sau lúc chuyển màu không còn vitamin C, nên chất trung gian ở lại và làm cốc chuyển xanh lam.
 
 Nhân tiện, "giai đoạn chậm" của đồng hồ iodine không phải là một giai đoạn sơ cấp. Phương trình của nó, @rxn:fas-slow-step, có năm hạt ở vế trái, và năm hạt không gặp nhau trong một sự kiện. Nó cũng là tổng của nhiều giai đoạn, và đó là lí do các bậc của nó phải được đo.
 
