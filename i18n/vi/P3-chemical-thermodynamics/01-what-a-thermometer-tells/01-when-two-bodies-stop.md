@@ -62,7 +62,7 @@ Một vật liệu làm việc này giỏi nhờ ba lẽ. Nó dẫn nhiệt tố
 ::: model mod:zer-touch (Hai vật chạm nhau)
 Hai vật dày có nhiệt độ $T_1$ và $T_2$ chạm vào nhau. Khi ấy, ngay từ lúc đầu, chỗ chạm có nhiệt độ
 $$ T_\mathrm{touch} = \frac{\beta_1 T_1 + \beta_2 T_2}{\beta_1 + \beta_2}. $$ {#eq:zer-touch}
-Đó là một giá trị trung bình, và vật có hệ số chạm lớn hơn thì nặng kí hơn trong phép tính. Mô hình đúng chừng nào nhiệt chưa đi đến mặt bên kia của vật mỏng hơn. Nó bỏ qua dòng máu và lớp không khí có thể có giữa hai vật.
+Đó là một giá trị trung bình, và vật có hệ số chạm lớn hơn thì có trọng số lớn hơn. Mô hình đúng chừng nào nhiệt chưa đi đến mặt bên kia của vật mỏng hơn. Nó bỏ qua dòng máu và lớp không khí có thể có giữa hai vật.
 :::
 
 Một nghiên cứu cho $\beta = 1450$ với ngón tay người và 331 với gỗ thông mềm, cả hai tính bằng $\mathrm{J/(m^2\,s^{1/2}\,K)}$ [@bhattacharjee2020]. Với thép không gỉ, chúng tôi tính ra khoảng 7200 từ ba tính chất của nó [@hust1975; @robie1995]. Hãy đặt các số ấy vào @eq:zer-touch, với da ở 32 °C và đồ vật ở 20 °C:

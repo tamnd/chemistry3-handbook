@@ -83,7 +83,7 @@ Với khí lí tưởng, $pV = nRT$, nên trên cả hai đường nó thay đ�
 Que đo nhận $30 \times 0{,}45 = \qty{13.5}{J}$ cho mỗi kelvin.
 
 1. 5 g trà cho 20,9 J cho mỗi kelvin, nên $t = (20{,}9 \times 80 + 13{,}5 \times 20)/(20{,}9 + 13{,}5) = \qty{56.5}{°C}$. Với 50 g là 76,4 °C và với 500 g là 79,6 °C.
-2. Cả ba đều đúng cho trà có que đo ở trong. Cho trà lúc trước thì chỉ số thứ ba là tốt, và nó vẫn thấp hơn 0,4 °C.
+2. Cả ba đều đúng cho trà có que đo ở trong. Cho trà lúc trước thì chỉ có số thứ ba là dùng được, và nó vẫn thấp hơn 0,4 °C.
 3. Hãy làm ấm que đo trước khi dùng. Nhúng nó vào một chén thứ hai của cùng ấm trà ấy; hoặc đọc nó, lấy nó ra, rồi nhúng ngay vào một phần trà mới. Nếu que bắt đầu ở 76 °C chứ không phải ở 20 °C thì sai số trong 50 g trà chỉ khoảng 0,2 °C. Một cách khác là tính ngược từ số chỉ, vì bạn biết cả hai nhiệt dung.
 :::
 

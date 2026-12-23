@@ -81,7 +81,7 @@ Tất cả những điều trên cần một điều kiện rất dễ quên. M�
 Một thanh đồng giữa một bể nóng và một bể lạnh. Cả thanh thì không có nhiệt độ. Một lát mỏng của nó thì có.
 :::
 
-Nhiệt chảy mãi qua thanh đồng, nên nó không ở trạng thái cân bằng, dù mỗi số đọc được giữ nguyên hàng giờ liền. "Không có gì thay đổi" thì chưa đủ. Bạn còn phải hỏi xem có gì đang chảy không. Hãy tách thanh đồng khỏi cả hai bể rồi chờ: chỉ khi ấy nó mới đi đến một nhiệt độ duy nhất.
+Nhiệt chảy mãi qua thanh đồng, nên nó không ở trạng thái cân bằng, dù con số ở mỗi chỗ trên thanh đứng yên hàng giờ liền. "Không có gì thay đổi" thì chưa đủ. Bạn còn phải hỏi xem có gì đang chảy không. Hãy tách thanh đồng khỏi cả hai bể rồi chờ: chỉ khi ấy nó mới đi đến một nhiệt độ duy nhất.
 
 Ta nói một hệ ở trạng thái cân bằng khi nó có một nhiệt độ và một áp suất, trong nó không có gì chảy, và không có gì thay đổi nếu ta để yên nó. Bản đồ các trạng thái chỉ có chỗ cho những trạng thái như thế. Khi khí phụt ra khỏi một chiếc chai, hoặc khi một phản ứng chạy trong một góc nóng, hệ rời khỏi bản đồ một lúc. Nó trở lại bản đồ ở một điểm khác. Ta sẽ dùng điều này nhiều lần: ta không cần biết chuyện gì xảy ra giữa hai điểm, nếu ta biết hai điểm ấy.
 
