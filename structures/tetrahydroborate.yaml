@@ -1,0 +1,9 @@
+# The minus sign is at boron, and boron has no lone pair.
+id: tetrahydroborate
+name: tetrahydroborate ion
+vi: ion tetrahydroborate
+formula: H4B
+charge: -1
+smiles: "[BH4-]"
+pairs: [0]
+layout: {by: hand, xy: [[0, 0]]}
