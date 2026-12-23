@@ -56,7 +56,7 @@ Read this first. The danger here is small things in small hands.
 ## A simulated run
 
 A program has played the lab with invented beans of about 60 mg and 200 mg. Twenty small ones had 1.22 g and twenty large ones 4.08 g. So $m_1$ is 0.061 g, $m_2$ is 0.204 g, and
-$$ \overline{m} = 0.60 \times \qty{0.061}{g} + 0.40 \times \qty{0.204}{g} = \qty{0.118}{g}. $$
+$$ \overline{m} = \qty{0.60}{} \times \qty{0.061}{g} + \qty{0.40}{} \times \qty{0.204}{g} = \qty{0.118}{g}. $$
 That is 118 mg.
 
 | Beans in a draw | Simulated means, mg | Largest error | Your means, mg | Your largest error |
