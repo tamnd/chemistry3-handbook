@@ -33,7 +33,7 @@ say:
     vi: "Vòng ngưng đi lên. Nước không nóng hơn 100 °C, toàn bộ nhiệt thêm vào đều tạo ra hơi."
   high:
     en: "The ring is above the middle. Here a chemist turns the heat down."
-    vi: "Vòng ngưng đã vượt quá nửa ống. Đến đây, nhà hóa học giảm nhiệt."
+    vi: "Vòng ngưng đã vượt quá nửa ống. Đến đây, nhà hoá học giảm nhiệt."
   out:
     en: "The whole condenser is in use, and the rest of the vapour goes into the room. With a liquid that burns this is a fire that waits for a spark."
     vi: "Cả ống sinh hàn đã dùng hết, phần hơi còn lại bay ra phòng. Với chất lỏng cháy được, chỉ cần một tia lửa là có đám cháy."

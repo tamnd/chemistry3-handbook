@@ -697,6 +697,26 @@ entries:
     home: F2
     source: choice of this project
     note: "the way from the hazard to a body. In a sentence the text can say tiếp xúc. No textbook was opened for this term yet"
+  - en: heating bath
+    vi: bể gia nhiệt
+    home: F2
+    source: choice of this project
+    note: "the text says bể, bể nước, bể dầu, bể cát for short. No textbook was opened for this term yet"
+  - en: reflux
+    vi: hồi lưu
+    home: F2
+    source: choice of this project
+    note: "to boil under reflux is đun hồi lưu, and the ring of wet glass is vòng ngưng. No textbook was opened for this term yet"
+  - en: accumulation
+    vi: sự tích tụ chất phản ứng
+    home: F2
+    source: choice of this project
+    note: "the reagent that waits. In a sentence the text says đang chờ. No textbook was opened for this term yet"
+  - en: scale-up
+    vi: tăng quy mô
+    home: F2
+    source: choice of this project
+    note: "one batch is một mẻ. No textbook was opened for this term yet"
   - en: near miss
     vi: lần suýt gặp nạn
     home: F2
