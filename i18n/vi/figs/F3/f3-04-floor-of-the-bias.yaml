@@ -1,0 +1,4 @@
+"typical error of the mean, g per 100 mL": "sai số điển hình của trung bình, g/100 mL"
+"P: small scatter, with a bias": "P: phân tán nhỏ, có độ chệch"
+"Q: large scatter, no bias": "Q: phân tán lớn, không độ chệch"
+"A graph with two logarithmic axes. The line of method Q falls from 0.4 for one reading to 0.04 for a hundred. The line of method P starts at 0.32 and stays at 0.30. The two cross between one and two readings.": "Một đồ thị có hai trục logarit. Đường của phương pháp Q đi xuống từ 0,4 cho một số đọc đến 0,04 cho một trăm số đọc. Đường của phương pháp P bắt đầu ở 0,32 rồi đi ngang ở 0,30. Hai đường cắt nhau giữa một và hai số đọc."
