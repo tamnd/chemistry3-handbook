@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:k-from-the-table
 1. Hai dấu cách nhau 6 đơn vị ở $\ln K$, vậy $6 \times 2{,}479 = \qty{14.9}{kJ/mol}$.
-2. $\Delta G$ và $\ln(Q_\mathrm{r}/K)$. Hai số kia chỉ bằng không nếu $K$ tình cờ bằng 1.
+2. $\Delta G$ và $\ln(Q_\mathrm{r}/K)$. Hai số kia chỉ bằng 0 nếu $K$ tình cờ bằng 1.
 3. Phương trình bị đảo ngược, vậy $\Delta G^\circ = \qty{+3.02}{kJ/mol}$ và $K = 1/1{,}438 = 0{,}695$.
 4. Một hỗn hợp chưa có sản phẩm có $Q_\mathrm{r} = 0$, nên ở nhiệt độ nào độ dốc của nó cũng âm rất mạnh. Ở 1100 K, từ mỗi chất một mol vẫn có 49,9 phần trăm phản ứng. Dấu của $\Delta G^\circ$ chỉ cho biết điểm thấp nhất nằm trước hay sau điểm giữa.
 :::
@@ -188,7 +188,7 @@ $$ \frac{\mathrm{d}\,\Delta G}{\mathrm{d}\xi} = RT\sum_\mathrm{B}\nu_\mathrm{B}\
 $$ \sum_\mathrm{B} n_\mathrm{B}\left(\frac{\nu_\mathrm{B}}{n_\mathrm{B}} - \frac{\Delta\nu}{n}\right)^2 = \sum_\mathrm{B}\frac{\nu_\mathrm{B}^2}{n_\mathrm{B}} - 2\,\frac{(\Delta\nu)^2}{n} + \frac{(\Delta\nu)^2}{n} = \sum_\mathrm{B}\frac{\nu_\mathrm{B}^2}{n_\mathrm{B}} - \frac{(\Delta\nu)^2}{n}. $$
 Vế trái là một tổng những bình phương với các thừa số dương, nên nó không bao giờ âm. Nó chỉ bằng không nếu $\nu_\mathrm{B}/n_\mathrm{B}$ có cùng giá trị với mọi chất. Không thể như thế được: nó âm với chất phản ứng và dương với sản phẩm. Vậy độ dốc tăng ở mọi điểm bên trong con đường.
 
-*Hai đầu.* Ở đầu bên trái, lượng của một sản phẩm tiến đến không, và độ dốc tiến đến âm vô cùng. Ở đầu bên phải, chất phản ứng hết đầu tiên cạn đi, và độ dốc tiến đến dương vô cùng. Một độ dốc chỉ có tăng thì đi qua số không đúng một lần. Nếu có thêm những khí khác không phản ứng thì $\nu$ của chúng bằng không, và lập luận không có gì thay đổi.
+*Hai đầu.* Ở đầu bên trái, lượng của một sản phẩm tiến đến 0, và độ dốc tiến đến âm vô cùng. Ở đầu bên phải, chất phản ứng hết đầu tiên cạn đi, và độ dốc tiến đến dương vô cùng. Một độ dốc chỉ có tăng thì đi qua số không đúng một lần. Nếu có thêm những khí khác không phản ứng thì $\nu$ của chúng bằng 0, và lập luận không có gì thay đổi.
 
 Với A ⇌ B và tổng cộng một mol, $\Delta\nu = 0$ và dấu ngoặc là $1/(1-x) + 1/x$, như ở @der:ext-one-minimum.
 :::

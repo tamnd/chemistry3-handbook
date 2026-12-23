@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p3-12-proof-in-four-lines from figs/P3/p3-12-proof-in-four-lines.py, function proof; fig:ext-proof-in-four-lines -->
-<metadata id="m3-figure">{"name": "p3-12-proof-in-four-lines", "source": "figs/P3/p3-12-proof-in-four-lines.py", "function": "proof", "labels": ["fig:ext-proof-in-four-lines"], "sha256": "005a31fc4166667e6afc591156cca1953f0e49c5d01ba5967c04a9052cdae0d4", "kind": "drawing", "sidecar": "40aaabdbf8344584aed591e4e05ccfcd60fb9312f35a00a388541dada7441810", "alt": "Four boxes under each other, joined by arrows. The slope is the sum of the prices times their numbers. Each price is a start plus RT times a logarithm. The starts make the standard Gibbs energy and the logarithms the quotient. At the lowest point the slope is zero and the quotient is K. Beside each box stands its reason."}</metadata>
+<metadata id="m3-figure">{"name": "p3-12-proof-in-four-lines", "source": "figs/P3/p3-12-proof-in-four-lines.py", "function": "proof", "labels": ["fig:ext-proof-in-four-lines"], "sha256": "005a31fc4166667e6afc591156cca1953f0e49c5d01ba5967c04a9052cdae0d4", "kind": "drawing", "sidecar": "fb5a1369e0af991c7f3826c7e846b35c9cc914880b724decfb5e97468620a93e", "alt": "Four boxes under each other, joined by arrows. The slope is the sum of the prices times their numbers. Each price is a start plus RT times a logarithm. The starts make the standard Gibbs energy and the logarithms the quotient. At the lowest point the slope is zero and the quotient is K. Beside each box stands its reason."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -177,6 +177,9 @@
 </g>
 <g id="glyph-2-39">
 <path d="M 2.62 -0.42 C 2.67 -0.16 2.77 0.09 3.22 0.09 C 3.56 0.09 3.88 -0.06 4.06 -0.23 C 4.05 -0.34 4.02 -0.42 3.92 -0.48 C 3.86 -0.42 3.7 -0.34 3.58 -0.34 C 3.33 -0.34 3.31 -0.69 3.31 -1.09 L 3.31 -2.41 C 3.31 -3.69 2.62 -3.92 1.97 -3.92 C 1.23 -3.92 0.48 -3.44 0.48 -2.94 C 0.48 -2.72 0.59 -2.61 0.8 -2.61 C 1.06 -2.61 1.22 -2.8 1.22 -2.91 C 1.22 -2.97 1.22 -3.03 1.2 -3.08 C 1.19 -3.09 1.19 -3.16 1.19 -3.25 C 1.19 -3.53 1.56 -3.62 1.89 -3.62 C 2.2 -3.62 2.62 -3.48 2.62 -2.47 C 2.62 -2.41 2.59 -2.38 2.56 -2.36 L 1.8 -2.17 C 0.94 -1.95 0.33 -1.48 0.33 -0.88 C 0.33 -0.14 0.83 0.09 1.45 0.09 C 1.77 0.09 2.03 0.02 2.42 -0.28 L 2.59 -0.42 Z M 2.62 -2.08 L 2.62 -0.91 C 2.62 -0.78 2.56 -0.72 2.5 -0.67 C 2.27 -0.48 1.95 -0.28 1.7 -0.28 C 1.27 -0.28 1.06 -0.64 1.06 -0.91 C 1.06 -1.31 1.25 -1.72 1.91 -1.89 Z M 0.88 -5.78 L 0.64 -5.67 C 0.77 -4.92 1.22 -4.47 1.84 -4.47 C 2.38 -4.47 2.94 -4.91 3.05 -5.67 L 2.81 -5.78 C 2.72 -5.27 2.31 -4.98 1.84 -4.98 C 1.36 -4.98 0.97 -5.31 0.88 -5.78 Z M 1.59 -6.69 C 1.56 -6.7 1.52 -6.72 1.48 -6.72 C 1.25 -6.72 1.09 -6.58 1.03 -6.53 L 1.03 -6.44 L 1.81 -5.59 C 1.92 -5.47 1.97 -5.42 2.02 -5.42 C 2.06 -5.42 2.11 -5.48 2.11 -5.52 C 2.11 -5.56 2.11 -5.62 2.08 -5.7 Z M 1.59 -6.69 "/>
+</g>
+<g id="glyph-2-40">
+<path d="M 2.03 0.09 C 2.72 0.09 3.77 -0.61 3.77 -2.7 C 3.77 -3.59 3.56 -4.36 3.16 -4.88 C 2.94 -5.19 2.56 -5.45 2.08 -5.45 C 1.19 -5.45 0.34 -4.39 0.34 -2.62 C 0.34 -1.67 0.64 -0.78 1.14 -0.28 C 1.39 -0.03 1.69 0.09 2.03 0.09 Z M 2.08 -5.14 C 2.22 -5.14 2.38 -5.08 2.47 -4.98 C 2.75 -4.75 3 -4.08 3 -2.88 C 3 -2.06 2.97 -1.5 2.84 -1.03 C 2.64 -0.3 2.2 -0.22 2.05 -0.22 C 1.22 -0.22 1.12 -1.75 1.12 -2.53 C 1.12 -4.73 1.67 -5.14 2.08 -5.14 Z M 2.08 -5.14 "/>
 </g>
 <g id="glyph-3-0">
 <path d="M 0.3 -1.55 C 0.3 -1.14 0.62 -0.81 1.05 -0.81 C 1.45 -0.81 1.8 -1.14 1.8 -1.55 C 1.8 -1.97 1.45 -2.3 1.05 -2.3 C 0.62 -2.3 0.3 -1.97 0.3 -1.55 Z M 0.59 -1.55 C 0.59 -1.8 0.8 -2 1.05 -2 C 1.3 -2 1.5 -1.8 1.5 -1.55 C 1.5 -1.31 1.3 -1.11 1.05 -1.11 C 0.8 -1.11 0.59 -1.31 0.59 -1.55 Z M 0.59 -1.55 "/>
@@ -540,27 +543,23 @@
 <use xlink:href="#glyph-2-11" x="234.169" y="179.823"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-12" x="240.877" y="179.823"/>
-<use xlink:href="#glyph-2-17" x="245.456" y="179.823"/>
-<use xlink:href="#glyph-2-18" x="250.268" y="179.823"/>
-<use xlink:href="#glyph-2-8" x="254.776" y="179.823"/>
-<use xlink:href="#glyph-2-11" x="259.624" y="179.823"/>
-<use xlink:href="#glyph-2-14" x="264.096" y="179.823"/>
+<use xlink:href="#glyph-2-40" x="240.877" y="179.823"/>
+<use xlink:href="#glyph-2-14" x="245.036" y="179.823"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-15" x="268.299" y="179.823"/>
-<use xlink:href="#glyph-2-16" x="272.745" y="179.823"/>
+<use xlink:href="#glyph-2-15" x="249.24" y="179.823"/>
+<use xlink:href="#glyph-2-16" x="253.685" y="179.823"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-13" x="279.068" y="179.823"/>
+<use xlink:href="#glyph-0-13" x="260.008" y="179.823"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-1" x="284.443" y="181.701"/>
+<use xlink:href="#glyph-1-1" x="265.384" y="181.701"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="289.643" y="179.823"/>
+<use xlink:href="#glyph-0-2" x="270.583" y="179.823"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-15" x="297.916" y="179.823"/>
+<use xlink:href="#glyph-0-15" x="278.857" y="179.823"/>
 </g>
 </svg>

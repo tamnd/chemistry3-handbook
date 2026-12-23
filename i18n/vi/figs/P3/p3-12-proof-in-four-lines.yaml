@@ -5,5 +5,5 @@
 "starts here, logarithms there": "giá khởi đầu và logarit"
 "a sum of logarithms is one of a product": "tổng logarit là logarit của tích"
 "at the lowest point": "ở điểm thấp nhất"
-"the slope is zero, and $Q_\\mathrm{r} = K$": "độ dốc bằng không, và $Q_\\mathrm{r} = K$"
+"the slope is zero, and $Q_\\mathrm{r} = K$": "độ dốc bằng 0, và $Q_\\mathrm{r} = K$"
 "Four boxes under each other, joined by arrows. The slope is the sum of the prices times their numbers. Each price is a start plus RT times a logarithm. The starts make the standard Gibbs energy and the logarithms the quotient. At the lowest point the slope is zero and the quotient is K. Beside each box stands its reason.": "Bốn ô xếp dưới nhau, nối bằng mũi tên. Độ dốc là tổng của các giá nhân với số của chúng. Mỗi giá là một giá khởi đầu cộng RT nhân một logarit. Các giá khởi đầu làm thành năng lượng Gibbs chuẩn và các logarit làm thành thương số. Ở điểm thấp nhất, độ dốc bằng không và thương số là K. Bên cạnh mỗi ô là lí do của nó."
