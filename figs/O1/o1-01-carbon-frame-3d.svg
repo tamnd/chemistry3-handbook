@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure o1-01-carbon-frame-3d from figs/O1/o1-01-carbon-frame-3d.py, function frames; fig:car-frames -->
-<metadata id="m3-figure">{"name": "o1-01-carbon-frame-3d", "source": "figs/O1/o1-01-carbon-frame-3d.py", "function": "frames", "labels": ["fig:car-frames"], "sha256": "06eb92fbef7d3073d19032d2b1e608d189d861c380a29cd4745ec1182cdb3ac5", "kind": "molecule-3d", "alt": "Four models of ten carbon atoms each, without the hydrogens: a chain with nine bonds, a chain with one branch and nine bonds, a ring with ten bonds, and a cage with twelve bonds."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-carbon-frame-3d", "source": "figs/O1/o1-01-carbon-frame-3d.py", "function": "frames", "labels": ["fig:car-frames"], "sha256": "43163fd7bd610c69a8e6f2af7a90418f0045068103bbe1a72016bdbc8342978c", "kind": "molecule-3d", "alt": "Four models of ten carbon atoms each, without the hydrogens: a chain with nine bonds, a chain with one branch and nine bonds, a ring with ten bonds, and a cage with twelve bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

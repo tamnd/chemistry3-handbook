@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o1-01-five-becomes-nine from figs/O1/o1-01-five-becomes-nine.py, function five_nine; fig:car-five-nine -->
-<metadata id="m3-figure">{"name": "o1-01-five-becomes-nine", "source": "figs/O1/o1-01-five-becomes-nine.py", "function": "five_nine", "labels": ["fig:car-five-nine"], "sha256": "19c9514042475e62614dd94c4b52cf4ff8c73c047814314fe20c0291d2a39936", "kind": "drawing", "alt": "Five skeletons with six carbon atoms in the upper row, nine skeletons with seven in the lower row. Lines join each hexane to the heptanes that one more carbon makes of it. The thickness stands for the number of places, 29 in all."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-five-becomes-nine", "source": "figs/O1/o1-01-five-becomes-nine.py", "function": "five_nine", "labels": ["fig:car-five-nine"], "sha256": "5bec2dfc521fcc3f97f4bbe075baef554a96c0c9d303ba5bf0757fdb781f6f27", "kind": "drawing", "alt": "Five skeletons with six carbon atoms in the upper row, nine skeletons with seven in the lower row. Lines join each hexane to the heptanes that one more carbon makes of it. The thickness stands for the number of places, 29 in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

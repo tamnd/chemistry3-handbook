@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure o1-01-two-questions from figs/O1/o1-01-two-questions.py, function questions; fig:car-two-questions -->
-<metadata id="m3-figure">{"name": "o1-01-two-questions", "source": "figs/O1/o1-01-two-questions.py", "function": "questions", "labels": ["fig:car-two-questions"], "sha256": "1b909b109f75730abbb0599f20faa37de24752c021218a19b3c36a8ab965068a", "kind": "drawing", "alt": "A table with four rows and a small path in each. Olive oil: a high hill, a low valley, it lasts for months. Disilane: a low hill, a low valley, it can catch fire by itself. Sand: no valley, it stays. Nitrogen with oxygen: a high hill, and the end lies higher than the start, it stays."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-two-questions", "source": "figs/O1/o1-01-two-questions.py", "function": "questions", "labels": ["fig:car-two-questions"], "sha256": "a3aa2caf7fe16393cabe8c6dd0941bee795034e66b446772fd1a351e49450ac3", "kind": "drawing", "alt": "A table with four rows and a small path in each. Olive oil: a high hill, a low valley, it lasts for months. Disilane: a low hill, a low valley, it can catch fire by itself. Sand: no valley, it stays. Nitrogen with oxygen: a high hill, and the end lies higher than the start, it stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

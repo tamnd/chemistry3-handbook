@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure o1-01-match-and-shelf from figs/O1/o1-01-match-and-shelf.py, function match; fig:car-match-shelf -->
-<metadata id="m3-figure">{"name": "o1-01-match-and-shelf", "source": "figs/O1/o1-01-match-and-shelf.py", "function": "match", "labels": ["fig:car-match-shelf"], "sha256": "293f0f1ab326f78fc65265693ec800db5c3089a530429b4ef08f6386aa2c1036", "kind": "drawing", "alt": "Three times the same path with a shelf, a hill and a valley. Left, all dots lie on the shelf. Middle, a match burns under the shelf, two dots fly over the hill and one lies in the valley. Right, there is no match. Many dots lie in the valley, and wavy arrows of heat go from the valley back to the dots on the shelf."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-match-and-shelf", "source": "figs/O1/o1-01-match-and-shelf.py", "function": "match", "labels": ["fig:car-match-shelf"], "sha256": "8393befc594d72b7f9ea55c2a0affdae47e02406b5ac11ace7e27a94935fc185", "kind": "drawing", "alt": "Three times the same path with a shelf, a hill and a valley. Left, all dots lie on the shelf. Middle, a match burns under the shelf, two dots fly over the hill and one lies in the valley. Right, there is no match. Many dots lie in the valley, and wavy arrows of heat go from the valley back to the dots on the shelf."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

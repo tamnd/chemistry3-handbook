@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-01-heat-of-two-butanes from figs/O1/o1-01-heat-of-two-butanes.py, function two_butanes; fig:car-two-butanes -->
-<metadata id="m3-figure">{"name": "o1-01-heat-of-two-butanes", "source": "figs/O1/o1-01-heat-of-two-butanes.py", "function": "two_butanes", "labels": ["fig:car-two-butanes"], "sha256": "0ac88ed3b9f4b53e6eee879ecf9d72080feabbc3bee94050d0e76972804111f9", "kind": "graph", "alt": "Two levels at the top and one at the bottom. Butane lies 8.5 kilojoules for one mole higher than 2-methylpropane. From butane an arrow with 2877.5 goes down, from 2-methylpropane one with 2869.0. Both end at the same level, 4 CO2 and 5 H2O."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-heat-of-two-butanes", "source": "figs/O1/o1-01-heat-of-two-butanes.py", "function": "two_butanes", "labels": ["fig:car-two-butanes"], "sha256": "065b5f1a438f5b3040e186b2935227365189aa40bfd84b1b668c15be101ba423", "kind": "graph", "alt": "Two levels at the top and one at the bottom. Butane lies 8.5 kilojoules for one mole higher than 2-methylpropane. From butane an arrow with 2877.5 goes down, from 2-methylpropane one with 2869.0. Both end at the same level, 4 CO2 and 5 H2O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

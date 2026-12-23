@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o1-01-dose-not-origin from figs/O1/o1-01-dose-not-origin.py, function dose; fig:car-dose -->
-<metadata id="m3-figure">{"name": "o1-01-dose-not-origin", "source": "figs/O1/o1-01-dose-not-origin.py", "function": "dose", "labels": ["fig:car-dose"], "sha256": "c9c67a490825de608a4c2a080a9201ef4edf74222916ea079ca17ac88e1edaf8", "kind": "drawing", "alt": "Three fields for the signal word of the pure substance. No signal word: sucrose with a leaf, sucralose and polyethylene with a flask. Warning: citric acid with a leaf, 2-phenoxyethanol with a flask. Danger: methanoic acid and capsaicin with a leaf, vinyl chloride with a flask."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-dose-not-origin", "source": "figs/O1/o1-01-dose-not-origin.py", "function": "dose", "labels": ["fig:car-dose"], "sha256": "30b116d764beb863d1d4019bc0b241aea6189c71d45d6e182c7abd9d3a1637dd", "kind": "drawing", "alt": "Three fields for the signal word of the pure substance. No signal word: sucrose with a leaf, sucralose and polyethylene with a flask. Warning: citric acid with a leaf, 2-phenoxyethanol with a flask. Danger: methanoic acid and capsaicin with a leaf, vinyl chloride with a flask."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,53 @@
+# O1, chapter 1. You choose one of the five hexanes and a carbon on it, and hang a seventh carbon there. The figure compares the new
+# skeleton with those of all places that come before it. The still picture is figs/O1/o1-01-five-becomes-nine.py.
+inputs:
+  - key: start
+    label: {en: "Which hexane", vi: "Chọn hexane"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: place
+    label: {en: "Which carbon gets the new one", vi: "Gắn carbon mới vào carbon số"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: which
+    label: {en: "Number of the heptane in the list (0: none)", vi: "Số thứ tự của heptane trong danh sách (0: không có)"}
+    digits: 0
+  - key: before
+    label: {en: "Earlier places that gave the same one", vi: "Số vị trí trước đó đã cho cùng phân tử này"}
+    digits: 0
+  - key: found
+    label: {en: "Different heptanes, if you tried every place up to this one", vi: "Số heptane khác nhau, nếu đã thử mọi vị trí đến đây"}
+    digits: 0
+say:
+  fresh:
+    en: "This one is new. No place before it gives the same skeleton."
+    vi: "Phân tử này là mới. Chưa có vị trí nào trước đó cho cùng khung này."
+  seen:
+    en: "You had this molecule already. The drawing looks different, but the same carbons are joined."
+    vi: "Phân tử này bạn đã gặp rồi. Hình vẽ trông khác, nhưng các carbon được nối với nhau y như cũ."
+  full:
+    en: "This carbon has four bonds to other carbons. There is no place for a fifth."
+    vi: "Carbon này đã có bốn liên kết với các carbon khác. Không còn chỗ cho liên kết thứ năm."
+# The values come from the program of the still picture in Python, which compares the skeletons by another way than the figure does.
+checks:
+  - in: {start: 1, place: 1}
+    out: {which: 1, before: 0, found: 1, say: fresh}
+  - in: {start: 1, place: 3}
+    out: {which: 3, before: 0, found: 3, say: fresh}
+  - in: {start: 1, place: 6}
+    out: {which: 1, before: 1, found: 3, say: seen}
+  - in: {start: 2, place: 2}
+    out: {which: 7, before: 0, found: 4, say: fresh}
+  - in: {start: 3, place: 4}
+    out: {which: 4, before: 0, found: 8, say: fresh}
+  - in: {start: 4, place: 2}
+    out: {which: 9, before: 0, found: 9, say: fresh}
+  - in: {start: 5, place: 2}
+    out: {which: 0, before: 0, found: 9, say: full}
+  - in: {start: 5, place: 6}
+    out: {which: 7, before: 1, found: 9, say: seen}

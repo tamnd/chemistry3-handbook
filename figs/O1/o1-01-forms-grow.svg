@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.54pt" height="212.47pt" viewBox="0 0 376.54 212.47">
 <!-- figure o1-01-forms-grow from figs/O1/o1-01-forms-grow.py, function forms_grow; fig:car-forms-grow -->
-<metadata id="m3-figure">{"name": "o1-01-forms-grow", "source": "figs/O1/o1-01-forms-grow.py", "function": "forms_grow", "labels": ["fig:car-forms-grow"], "sha256": "9c4909bebff3c29315c799f7d0b2d89fb8eb970ac56d88236799ee676e2c5d64", "kind": "graph", "alt": "Points for the number of alkanes against the number of carbon atoms, from 1 to 40. Each line of the scale is a hundred times the one below, from 1 to 10 to the power 14. After the first ten the points lie nearly on a straight line. Marked are 75 for ten carbons, 366,319 for twenty, 4.1 billion for thirty and 62 million million for forty. The scale on the right has the mass of one milligram of each, from 1 mg to 100,000 tonnes."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-forms-grow", "source": "figs/O1/o1-01-forms-grow.py", "function": "forms_grow", "labels": ["fig:car-forms-grow"], "sha256": "4881406ca3f0c954e3772a3e9fc15a42f09fa06cc600c2126e9ed9a22ec22d07", "kind": "graph", "alt": "Points for the number of alkanes against the number of carbon atoms, from 1 to 40. Each line of the scale is a hundred times the one below, from 1 to 10 to the power 14. After the first ten the points lie nearly on a straight line. Marked are 75 for ten carbons, 366,319 for twenty, 4.1 billion for thirty and 62 million million for forty. The scale on the right has the mass of one milligram of each, from 1 mg to 100,000 tonnes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

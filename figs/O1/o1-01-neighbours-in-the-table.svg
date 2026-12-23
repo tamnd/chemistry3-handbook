@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o1-01-neighbours-in-the-table from figs/O1/o1-01-neighbours-in-the-table.py, function neighbours; fig:car-neighbours -->
-<metadata id="m3-figure">{"name": "o1-01-neighbours-in-the-table", "source": "figs/O1/o1-01-neighbours-in-the-table.py", "function": "neighbours", "labels": ["fig:car-neighbours"], "sha256": "f5738d927bb8092cb90713b22052bf0aa2861f044d3c4daaa7263bf6bd5ed2db", "kind": "periodic-table", "alt": "Six cells of the periodic table. Carbon: chains, rings and cages, and they last. Nitrogen: pairs only, the gas N2. Oxygen: pairs only, the gas O2. Silicon: a hard crystal, and its chains with hydrogen burn. Phosphorus: groups of four, which burn, and red nets. Sulfur: rings of eight, and they last."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-neighbours-in-the-table", "source": "figs/O1/o1-01-neighbours-in-the-table.py", "function": "neighbours", "labels": ["fig:car-neighbours"], "sha256": "6d9194541de3e2378ba389d6dc3a3baa7b1a706b1092bc59f8153eb15b2af1a8", "kind": "periodic-table", "alt": "Six cells of the periodic table. Carbon: chains, rings and cages, and they last. Nitrogen: pairs only, the gas N2. Oxygen: pairs only, the gas O2. Silicon: a hard crystal, and its chains with hydrogen burn. Phosphorus: groups of four, which burn, and red nets. Sulfur: rings of eight, and they last."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

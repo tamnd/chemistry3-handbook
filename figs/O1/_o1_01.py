@@ -262,3 +262,39 @@ HEPTANES = ("heptane", "2-methylhexane", "3-methylhexane", "3-ethylpentane", "2-
 __all__ = ["BOND", "CENTRE", "FOUR", "GREY", "HEAT", "HEPTANES", "HEXANES", "IN", "OUT", "PALE", "RIGHT", "SINGLE", "STRUT", "WHOLE", "WRONG",
            "alkanes", "along", "apart", "branch", "centred", "cross", "cut", "dots", "grow", "hook", "laid", "longest", "near",
            "one_more", "page", "path", "ray", "read", "shape", "shape_of", "skeleton", "spheres", "sticks", "three", "tint", "whole", "zigzag"]
+
+
+# ------------------------------------------------------------------------------------------ models of clay
+def open_view(xyz):
+    """The view in which no ball hides behind another one: the smallest distance on the page is as large as it can be."""
+    def least(way):
+        q = models.view(xyz, *way)[:, :2]
+        return min(np.hypot(*(a - b)) for a, b in combinations(q, 2))
+
+    return max(((turn, tilt) for turn in range(0, 180, 10) for tilt in range(0, 91, 10)), key=least)
+
+
+def clay(c, mol, p, s, balls):
+    """A model of clay and toothpicks without its hydrogens. balls is {symbol: colour of the clay}. Gives the places of the balls."""
+    xyz = np.asarray(models.mo.solid(mol)[1], float)[: len(mol.atoms)]
+    q = models.view(xyz, *open_view(xyz))
+    mid = (q[:, :2].min(axis=0) + q[:, :2].max(axis=0)) / 2
+    at, r = np.asarray(p) + s * (q[:, :2] - mid), 0.42 * s
+    for b in mol.bonds:
+        c.segment(at[b.a], at[b.b], color="#A16207", width=2.4)
+    for i in np.argsort(q[:, 2]):
+        c.circle(at[i], r, n=40, fill=balls[mol.atoms[i].symbol], color="#1E293B", width=0.7)
+        c.circle((at[i][0] - 0.3 * r, at[i][1] + 0.35 * r), 0.16 * r, n=16, fill="#FFFFFF", color=None)
+    return at
+
+
+def holder(mol, symbol="Br"):
+    """The number of the carbon that holds this atom, and how many other carbons touch it."""
+    n = next(i for i, a in enumerate(mol.atoms, 1) if a.symbol == symbol)
+    k = near(mol, n)[0]
+    return k, sum(mol.atoms[m - 1].symbol == "C" for m in near(mol, k))
+
+
+def written(smiles, chain=None, up=False):
+    """A molecule without a record of its own, drawn as a level zigzag."""
+    return along(molecules.mole.read(smiles), chain, up)

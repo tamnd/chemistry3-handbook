@@ -21,7 +21,7 @@ Hans-Jürgen Schmidt gave tests about this to 7441 pupils of the last three scho
 :::
 
 ::: misconception mis:car-burns-falls (What burns well must fall apart by itself)
-Petrol has a lot of energy, so it must be unstable. Right?
+Petrol gives much heat when it burns, so it must be unstable. Right?
 
 This sentence uses one word for two things. In air, petrol lies far above the valley of carbon dioxide and water, and in this sense it is not stable. But between the two stands a hill, and at room temperature nearly nothing gets over it (@sec:car-two-questions). A closed can of petrol is the same petrol a month later.
 

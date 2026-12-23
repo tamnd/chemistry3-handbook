@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-01-one-two-three-bonds from figs/O1/o1-01-one-two-three-bonds.py, function three_bonds; fig:car-one-two-three -->
-<metadata id="m3-figure">{"name": "o1-01-one-two-three-bonds", "source": "figs/O1/o1-01-one-two-three-bonds.py", "function": "three_bonds", "labels": ["fig:car-one-two-three"], "sha256": "d692583aad81f0299ab267df1703faf4a290a85d36832e4c3603eed37e732aa9", "kind": "structure", "alt": "Ethane with one line between the two carbon atoms, 153.6 pm. Ethene with two lines, 133.9 pm. Ethyne with three lines, 120.3 pm. The places left on each carbon are three, two and one."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-one-two-three-bonds", "source": "figs/O1/o1-01-one-two-three-bonds.py", "function": "three_bonds", "labels": ["fig:car-one-two-three"], "sha256": "ee67cc6f52721cc97b0195096580374e91a858b56e7be0aeacf165de7f05cabd", "kind": "structure", "alt": "Ethane with one line between the two carbon atoms, 153.6 pm. Ethene with two lines, 133.9 pm. Ethyne with three lines, 120.3 pm. The places left on each carbon are three, two and one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

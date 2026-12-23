@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="77.12pt" viewBox="0 0 310.41 77.12">
 <!-- figure o1-01-check-how-many-chlorides from figs/O1/o1-01-check-how-many-chlorides.py, function chlorides; fig:car-chlorides -->
-<metadata id="m3-figure">{"name": "o1-01-check-how-many-chlorides", "source": "figs/O1/o1-01-check-how-many-chlorides.py", "function": "chlorides", "labels": ["fig:car-chlorides"], "sha256": "1f4dc9f8230cb4ef4bf9af188dce0b1225570ba07cbeeeb2ab372baeb51472fb", "kind": "drawing", "alt": "The skeleton of 2-methylbutane: a chain of four carbon atoms with one more carbon on the second. Beside it stands one chlorine atom, to be put in the place of one hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-check-how-many-chlorides", "source": "figs/O1/o1-01-check-how-many-chlorides.py", "function": "chlorides", "labels": ["fig:car-chlorides"], "sha256": "241b7bc6f29d98d99d9ca199ef18e1aa4d2f89663f4f970444c11e12518f0909", "kind": "drawing", "alt": "The skeleton of 2-methylbutane: a chain of four carbon atoms with one more carbon on the second. Beside it stands one chlorine atom, to be put in the place of one hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

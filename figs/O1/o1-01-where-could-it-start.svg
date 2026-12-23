@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-01-where-could-it-start from figs/O1/o1-01-where-could-it-start.py, function where; fig:car-where-start -->
-<metadata id="m3-figure">{"name": "o1-01-where-could-it-start", "source": "figs/O1/o1-01-where-could-it-start.py", "function": "where", "labels": ["fig:car-where-start"], "sha256": "55fc5b4884046b2a12e0141c19a6d1af1718bd12b8d24faa8dd65b31f1cea564", "kind": "drawing", "alt": "Left, butane with a letter for each atom: four carbon atoms, ten hydrogen atoms and thirteen lines, and no free pair. Right, four oxygen atoms in a row with a hydrogen at each end. Each oxygen atom has two free pairs, eight in all."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-where-could-it-start", "source": "figs/O1/o1-01-where-could-it-start.py", "function": "where", "labels": ["fig:car-where-start"], "sha256": "53919b153c9b87ad0b6756affe07b5b9cb69e34236e9d79d8af980a7405c0e7e", "kind": "drawing", "alt": "Left, butane with a letter for each atom: four carbon atoms, ten hydrogen atoms and thirteen lines, and no free pair. Right, four oxygen atoms in a row with a hydrogen at each end. Each oxygen atom has two free pairs, eight in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

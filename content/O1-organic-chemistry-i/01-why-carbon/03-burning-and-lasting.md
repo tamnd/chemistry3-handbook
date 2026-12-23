@@ -14,14 +14,16 @@ Bread burns, as every jammed toaster shows. In fact, bread in air is on the wron
 
 People say that something is "stable" and mean two different things by it. Pull them apart, and the puzzle goes away.
 
-- *How low is the valley?* Compare the energy at the start and at the end. If the end is much lower, a lot of heat comes out when the reaction runs.
+- *How low is the valley?* Compare the energy at the start and at the end. If the end is much lower, much heat comes out when the reaction runs.
 - *How high is the hill?* On the way, bonds must loosen before new ones can form. That costs energy first. If the hill is high, almost no molecule gets over it, and the reaction does not run although it would pay in the end.
+
+@fig:car-oil-air has both answers for oil in one picture.
 
 ::: figure fig:car-oil-air {fig=o1-01-oil-and-air width=1}
 Oil and air, drawn and not measured. The oil lies on a shelf high over the valley. Between the two stands a hill.
 :::
 
-@fig:car-oil-air has both in one picture. The answer to the first question tells you nothing about the second. A deep valley can lie behind a high hill or a low one. In fact, all combinations occur, and @fig:car-two-questions has four of them.
+The answer to the first question tells you nothing about the second. A low valley can lie behind a high hill or a low one. In fact, all combinations occur, and @fig:car-two-questions has four of them.
 
 ::: figure fig:car-two-questions {fig=o1-01-two-questions width=1}
 Four substances in air, and the two questions for each. Drawn, not measured.
@@ -33,7 +35,7 @@ Sand is stable for the other reason. Its silicon has all the oxygen that it can 
 
 ## What the match does {#sec:car-match}
 
-If the hill is so high, why does a candle burn at all? Because of the match. It does not make the valley deeper, and it does not lower the hill. It makes a small place hot. In a hot place the molecules move faster, and a few of them get over the hill. These few fall into the deep valley, and the heat that they give off warms their neighbours. Now the neighbours get over. From then on, the fire feeds itself (@fig:car-match-shelf).
+If the hill is so high, why does a candle burn at all? Because of the match. It does not make the valley deeper, and it does not lower the hill. It makes a small place hot. In a hot place the molecules move faster, and a few of them get over the hill. These few fall into the valley, and the heat that they give off warms their neighbours. Now the neighbours get over. From then on, the fire feeds itself (@fig:car-match-shelf).
 
 ::: figure fig:car-match-shelf {fig=o1-01-match-and-shelf width=1}
 Left, at room temperature, hardly a molecule gets over the hill. In the middle, a flame lifts a few of them. Right, the heat of these few lifts the next ones, and the flame of the match is not needed any more.
@@ -47,7 +49,7 @@ How rich is it? Let us take one drop.
 *The mass.* A drop has about 0.05 mL, and 1 mL of olive oil weighs about 0.92 g. The drop weighs $0.05 \times 0.92\ \text{g} = 0.046\ \text{g}$, that is 46 mg.
 
 *The number of molecules.* Let us say that it is all triolein, $\ce{C57H104O6}$, with 885.4 g/mol:
-$$ \frac{0.046\ \text{g}}{885.4\ \text{g/mol}} \times 6.022 \times 10^{23}\ \text{mol}^{-1} = 3.1 \times 10^{19}. $$
+$$ \frac{0.046\ \text{g}}{885.4\ \text{g/mol}} \times \const{N_A} = 3.1 \times 10^{19}. $$
 
 *What is on their side of the hill?* Each of these 31 million million million molecules could fall into the valley at any moment, and none of the laws of energy forbids it. You can leave the drop there overnight, and in the morning it is still a drop.
 :::
@@ -58,7 +60,7 @@ The bread had luck in this respect. The tomb was dry and dark. In damp air, moul
 
 ## The valley is measured {#sec:car-valley-measured}
 
-How deep the valley is can be measured. A chemist burns a weighed portion of a substance in a closed vessel and measures the heat. For the two butanes this was done with great care, and the result says something that a formula cannot say.
+How low the valley lies can be measured. A chemist burns a weighed portion of a substance in a closed vessel and measures the heat. For the two butanes this was done with great care, and the result says something that a formula cannot say.
 
 ::: example ex:car-butane-or-not (One formula, two heats)
 *Measured.* One mole of butane gives 2877.5 kJ when it burns to carbon dioxide and liquid water. One mole of 2-methylpropane gives 2869.0 kJ [@linstrom2026].
@@ -69,14 +71,14 @@ Both need the same amount of oxygen, too.
 
 *So the difference sits at the start.* 2-Methylpropane gives 8.5 kJ less, because it had 8.5 kJ/mol less to begin with. The branched molecule lies a little lower.
 
-*How large is this?* It is 0.3 percent of the heat. On a camping stove you would never notice. In a reaction that has a choice between two ways, a difference of 8.5 kJ/mol can mean a ratio of 30 to 1, and Chapter 7 shows why.
+*How large is this?* It is 0.3 percent of the heat. On a camping stove you would never notice. In a reaction that has a choice between two ways, a difference of 8.5 kJ/mol can mean a ratio of 30 to 1, and Chapter 7 shows why. @fig:car-two-butanes draws the two measurements.
 :::
 
 ::: figure fig:car-two-butanes {fig=o1-01-heat-of-two-butanes width=1}
 Two starts and one end. The step at the top is drawn 60 times too large, for otherwise it would be as thin as the line.
 :::
 
-If somebody still thinks that one formula means one substance, @fig:car-two-butanes is the answer from the laboratory. Two bottles, one formula, two heats.
+If somebody still thinks that one formula means one substance, this is the answer from the laboratory. Two bottles, one formula, two heats. In @fig:car-burns-or-lasts you can use both questions yourself.
 
 ::: figure fig:car-burns-or-lasts {fig=o1-01-check-burns-or-lasts width=1}
 For question 2. Four people talk about a bottle of oil.

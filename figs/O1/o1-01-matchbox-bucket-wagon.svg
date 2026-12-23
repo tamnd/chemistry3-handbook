@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o1-01-matchbox-bucket-wagon from figs/O1/o1-01-matchbox-bucket-wagon.py, function collection; fig:car-jar-train -->
-<metadata id="m3-figure">{"name": "o1-01-matchbox-bucket-wagon", "source": "figs/O1/o1-01-matchbox-bucket-wagon.py", "function": "collection", "labels": ["fig:car-jar-train"], "sha256": "09699c682dfa343c3d3b213eca6649c9b8d60aad9d43091819e7991f5c8df358", "kind": "drawing", "alt": "Four drawings. 10 carbon atoms, 75 forms, 75 milligrams: a pinch of powder. 20 carbon atoms, 366,319 forms, 366 grams: a jar. 30 carbon atoms, 4112 kilograms: a railway wagon with a thin layer on its floor. 40 carbon atoms, 62,000 tonnes: a train of 1042 wagons, each drawn as a tiny box."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-matchbox-bucket-wagon", "source": "figs/O1/o1-01-matchbox-bucket-wagon.py", "function": "collection", "labels": ["fig:car-jar-train"], "sha256": "9a1a45fcfbc77af734ee3610e57213c22ea9b4989174a0727292d01b2bda0488", "kind": "drawing", "alt": "Four drawings. 10 carbon atoms, 75 forms, 75 milligrams: a pinch of powder. 20 carbon atoms, 366,319 forms, 366 grams: a jar. 30 carbon atoms, 4112 kilograms: a railway wagon with a thin layer on its floor. 40 carbon atoms, 62,000 tonnes: a train of 1042 wagons, each drawn as a tiny box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

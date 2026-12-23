@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.98pt" height="176.47pt" viewBox="0 0 375.98 176.47">
 <!-- figure o1-01-woehler-letter from figs/O1/o1-01-woehler-letter.py, function letter; fig:car-letter -->
-<metadata id="m3-figure">{"name": "o1-01-woehler-letter", "source": "figs/O1/o1-01-woehler-letter.py", "function": "letter", "labels": ["fig:car-letter"], "sha256": "d1f9fc3fa8843e66e44bca4d46d78a6b54db8b353a10bf265693597ea91e5fb3", "kind": "story", "alt": "A desk with a glass dish of white needle crystals, a feather in an ink pot, and a large letter. The letter says: I must tell you that I can make urea without the use of kidneys. Behind it a sail ship goes from the town of Berlin to the town of Stockholm."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-woehler-letter", "source": "figs/O1/o1-01-woehler-letter.py", "function": "letter", "labels": ["fig:car-letter"], "sha256": "2f203ba91090932e9a49ed03096f61543ed74354dc47b3b2e37e1a9eaecc9f6d", "kind": "story", "alt": "A desk with a glass dish of white needle crystals, a feather in an ink pot, and a large letter. The letter says: I must tell you that I can make urea without the use of kidneys. Behind it a sail ship goes from the town of Berlin to the town of Stockholm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,7 +6,7 @@ You have written down a matchbox, a bucket or a wagon. Before we weigh anything,
 
 ## One more carbon {#sec:car-one-more}
 
-There are five hexanes. In Volume F4 you found them with a plan (@sec:chn-five). Now take one of them and put a seventh carbon on it. Where can it go? On any carbon that has a bond to spare. Hexane itself offers six places, but the chain is the same from both ends, so you get three heptanes and not six. The next hexane gives you some new ones and some that you had before.
+There are five hexanes. In Volume F4 you found them with a plan (@sec:chn-five). Now take one of them and put a seventh carbon on it. Where can it go? On any carbon that has a bond to spare. @fig:car-five-nine shows them all. Hexane itself offers six places, but the chain is the same from both ends, so you get three heptanes and not six. The next hexane gives you some new ones and some that you had before.
 
 ::: figure fig:car-five-nine {fig=o1-01-five-becomes-nine interactive=add-a-carbon width=1}
 From the five hexanes to the nine heptanes. Each line is one way to add a carbon, and a thicker line stands for more places. In the web edition you add the carbon yourself, and the figure says if the molecule is new.
@@ -41,7 +41,7 @@ That is a jar of jam. A matchbox is too small, and a bucket is far too large.
 *And forty?* 62,481,801,147,341 ways, and 62,000 tonnes. With 60 tonnes in each wagon, the train has 1042 wagons and is longer than 15 kilometres.
 :::
 
-So the bucket is wrong for both, and there is nothing wrong with you if you chose it. Ten more carbons on the paper take you from a jar to a wagon, and ten more to a train that you would watch for a quarter of an hour. Our feeling for numbers is made for apples, and it does not work here.
+So the bucket is wrong for both, and there is nothing wrong with you if you chose it. Ten more carbons on the paper take you from a jar to a wagon, and ten more to a train that you would watch for a quarter of an hour (@fig:car-jar-train). Our feeling for numbers is made for apples, and it does not work here.
 
 ::: figure fig:car-jar-train {fig=o1-01-matchbox-bucket-wagon width=1}
 One milligram of each form. With 10 carbon atoms it is a pinch, with 20 a jar, with 30 a wagon that is not a tenth full, and with 40 a train of 1042 wagons. The drawings are not to one scale.
@@ -55,7 +55,7 @@ So far we used nothing but carbon and hydrogen. What does a single atom of oxyge
 The two butanes in the left column, and the seven molecules $\ce{C4H10O}$ that one oxygen atom makes of them. In the teal ones oxygen sits at the end of the chain or on it, with its hydrogen. In the amber ones it sits between two carbons.
 :::
 
-Two molecules have become seven. Four of them are alcohols, with an O-H group, and three are ethers, with the oxygen between two carbons. One of the seven is the old narcotic that gave the ethers their name, and another one is a solvent in paint. Chapter 13 needs a whole chapter to tell the two families apart. The formula $\ce{C4H10O}$ says nothing of this.
+Two molecules have become seven. Four of them are alcohols, with an O-H group, and three are ethers, with the oxygen between two carbons. One of the seven, butan-1-ol, is a solvent in paint. Chapter 13 needs a whole chapter to tell the two families apart. The formula $\ce{C4H10O}$ says nothing of this.
 
 With other atoms the numbers run away at once. Nitrogen can go in, chlorine, sulfur, a double bond, a ring. A group of chemists let a computer write down all molecules up to 17 atoms of carbon, nitrogen, oxygen, sulfur and halogens that looked possible. They got 166 billion [@ruddigkeit2012]. How many substances have people ever described? The largest register had 219 million numbers in October 2024, and not all of them are carbon compounds [@wikipediachemicalspace2026]. @fig:car-made shows the two side by side.
 
@@ -63,7 +63,7 @@ With other atoms the numbers run away at once. Nitrogen can go in, chlorine, sul
 Each dot is 219 million substances. The one dark dot is all that people have registered. The others are the list of the computer, which stops at 17 atoms.
 :::
 
-There are two ways to look at this picture. One is despair: nobody can ever learn it all. That is true, and nobody has to. There is another way. The billions of molecules are made of a few kinds of bonds, and what happens at a bond depends mostly on the atoms next to it. If you know what an O-H group on a chain does, you know it for a million chains. That is what makes organic chemistry something that a person can learn.
+There are two ways to look at this picture. One is despair: nobody can ever learn it all. That is true, and nobody has to. There is another way. The billions of molecules are made of a few kinds of bonds, and what happens at a bond depends mostly on the atoms next to it. If you know what an O-H group on a chain does, you know it for a million chains. That is what makes organic chemistry something that a person can learn. @fig:car-chlorides belongs to the second question below.
 
 ::: figure fig:car-chlorides {fig=o1-01-check-how-many-chlorides width=0.8}
 For question 2. The skeleton of 2-methylbutane.

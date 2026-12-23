@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure o1-01-three-meanings from figs/O1/o1-01-three-meanings.py, function meanings; fig:car-meanings -->
-<metadata id="m3-figure">{"name": "o1-01-three-meanings", "source": "figs/O1/o1-01-three-meanings.py", "function": "meanings", "labels": ["fig:car-meanings"], "sha256": "283ace92bd58d8dd2c8e6ca8725a4b3c6e973d5e55e0f2bcff9cf49fd15ec81e", "kind": "drawing", "alt": "A food package, an old book of 1810 and this book, each with its question. The package asks: how was it farmed? Urea from an animal passes, urea from a factory does not. The book of 1810 asks: does it come from a body? Urea from an animal passes, urea from a factory does not. This book asks: does it have carbon? Both pass."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-three-meanings", "source": "figs/O1/o1-01-three-meanings.py", "function": "meanings", "labels": ["fig:car-meanings"], "sha256": "a4ed22a838046226b6fe5badb9d6d223c95fce000acd8e210d5edd8ce5b5175f", "kind": "drawing", "alt": "A food package, an old book of 1810 and this book, each with its question. The package asks: how was it farmed? Urea from an animal passes, urea from a factory does not. The book of 1810 asks: does it come from a body? Urea from an animal passes, urea from a factory does not. This book asks: does it have carbon? Both pass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

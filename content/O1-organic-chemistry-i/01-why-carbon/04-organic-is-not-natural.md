@@ -12,7 +12,7 @@ On a food package, "organic" is about farming. It says which fertilizers and whi
 
 Take urea and see what each of them says. Your body makes urea all day long, from the nitrogen in your food, and your kidneys get rid of it. So in 1810 it was organic without a doubt. Factories make it too, from ammonia and carbon dioxide, and more than 90 percent of that goes on the fields [@wikipediaurea2026]. But organic farming as a rule does without this urea, for it comes from a factory. And in the chemistry book? Urea is a carbon compound, $\ce{CO(NH2)2}$, and organic wherever it was made.
 
-Only the third meaning looks at the molecule. The other two look at its history. A molecule has no history that you could read from it, and a letter of 1828 is a good place to see that.
+Only the third meaning looks at the molecule. The other two look at its history. A molecule has no history that you could read from it, and a letter of 1828 is a good place to see that (@fig:car-letter).
 
 ## A letter and a white salt {#sec:car-letter}
 
@@ -20,7 +20,7 @@ Only the third meaning looks at the molecule. The other two look at its history.
 Berlin, 1828. Friedrich Wöhler, 27 years old, tells a friend and teacher in Stockholm what he has found.
 :::
 
-Friedrich Wöhler wanted to make a salt, ammonium cyanate. He brought a cyanate and ammonia together, and he got beautiful clear crystals. But they did not behave like a cyanate at all. He tested them for ammonia and found none. He tested them for cyanic acid and found none. With nitric acid they gave glistening scales, and he had seen these before, with a substance from urine.
+Friedrich Wöhler wanted to make a salt, ammonium cyanate. He brought a cyanate and ammonia together, and he got clear colourless crystals. But they did not behave like a cyanate at all. He tested them for ammonia and found none. He tested them for cyanic acid and found none. With nitric acid they gave glistening scales, and he had seen these before, with a substance from urine.
 
 So he took pure urea from urine and did all the tests again, side by side. In his paper he writes that the two "are absolutely identical compounds" [@wohler1828]. To his teacher Jöns Jacob Berzelius he wrote: "I must tell you that I can make urea without the use of kidneys, either man or dog" [@wikipediaurea2026].
 
@@ -66,7 +66,7 @@ Four substances from plants and animals, and four that people make. The place sh
 
 If origin decided, all the leaves would be on the left and all the flasks on the right. They are not. Ants make methanoic acid, and it burns the skin. The hot substance of the chilli has the same signal word as vinyl chloride. Sugar carries no signal word, and the sweetener sucralose carries none. The word on the bottle comes from what the molecule does in a body.
 
-The amount matters as much. There is citric acid in every lemon, and lemons are good for you. A spoonful of the pure white powder in your eye would be another story. What the figure cannot tell you is therefore how much of a thing is too much. For that you need the dose, and you need the reading on the label of the very product that you hold. The volume on poisons, B7, treats it with care.
+The amount matters as much. There is citric acid in every lemon, and lemons are good for you. A spoonful of the pure white powder in your eye would be another story. What the figure cannot tell you is therefore how much of a thing is too much. For that you need the dose, and you need the reading on the label of the product in your hand. The volume on poisons, B7, treats it with care.
 
 So when a package says "without chemicals", what is left? No water, no sugar, no starch and no salt. The package would have to be empty, and then the air in it would be the next problem.
 

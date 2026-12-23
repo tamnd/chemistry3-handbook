@@ -14,7 +14,7 @@ What does an atom need for that? Two things: enough bonds, and bonds that last.
 
 ## Enough bonds {#sec:car-places}
 
-An atom with one bond can only be an end. Hydrogen is such an atom. With two bonds you can make a chain, but every place is used up, and nothing can hang on it. With three bonds you can have a chain with one thing on each atom. With four there is room for a chain and two more places on each atom, for a branch, for a hydrogen, for an oxygen, for anything.
+An atom with one bond can only be an end. Hydrogen is such an atom. @fig:car-four-places counts the rest. With two bonds you can make a chain, but every place is used up, and nothing can hang on it. With three bonds you can have a chain with one thing on each atom. With four there is room for a chain and two more places on each atom, for a branch, for a hydrogen, for an oxygen, for anything.
 
 ::: figure fig:car-four-places {fig=o1-01-four-places width=1}
 The same story from left to right: one electron pair less to keep, one bond more to give. The dots are the pairs that stay at the atom.
@@ -70,15 +70,15 @@ A reaction needs a beginning. Somewhere an electron pair must be free to go, or 
 Two chains with four atoms. On the oxygen chain, each atom has two free pairs. On the carbon chain you look for a free pair and find none.
 :::
 
-Go along the carbon chain with your finger. Every carbon has four bonds and eight electrons. There is no free pair, and there is no gap. Whoever wants to react with this chain must first pull a bond apart, and at room temperature almost no visitor brings enough energy for that. The oxygen chain is another matter. Its bonds are weak, and free pairs sit on every atom. $\ce{H2O2}$ with two oxygen atoms in a row is sold in water, as a bleach. $\ce{H2O4}$ with four in a row is not a thing that you can put into a bottle.
+Go along the carbon chain with your finger. Every carbon has four bonds and eight electrons. There is no free pair, and there is no gap. A partner that is to react with this chain must first pull a bond apart, and at room temperature almost no visitor brings enough energy for that. The oxygen chain is another matter. Its bonds are weak, and free pairs sit on every atom. $\ce{H2O2}$ with two oxygen atoms in a row is sold in water, as a bleach. $\ce{H2O4}$ with four in a row is not a thing that you can put into a bottle.
 
-And silicon? It has no free pair either. But the atom is large, and four small hydrogens do not cover it. There is room for a fifth neighbour to come near, and oxygen has free pairs to bring. A chain of silicon can therefore begin to react without breaking first (@fig:car-silicon). What it turns into is very stable: in quartz, each bond between silicon and oxygen is worth 466 kJ/mol, much more than the 199 of the bond in the chain. $\ce{Si2H6}$ is much more reactive than ethane, and it can catch fire in air by itself, without a match [@wikipediadisilane2026]. Ethane, its brother with carbon, comes out of the ground in natural gas and has lain there for millions of years.
+And silicon? It has no free pair either. But the atom is large, and four small hydrogens do not cover it. There is room for a fifth neighbour to come near, and oxygen has free pairs to bring. A chain of silicon can therefore begin to react without breaking first (@fig:car-silicon). What it turns into lasts for ages: in quartz, each bond between silicon and oxygen is worth 466 kJ/mol, much more than the 199 of the bond in the chain. $\ce{Si2H6}$ is much more reactive than ethane, and it can catch fire in air by itself, without a match [@wikipediadisilane2026]. Ethane, its brother with carbon, comes out of the ground in natural gas and has lain there for millions of years.
 
 ::: figure fig:car-silicon {fig=o1-01-silicon-chain-in-air width=1}
 A visitor with a free pair comes to a carbon and to a silicon atom in a chain. The circles have the size of the atoms in a bond, drawn to one scale.
 :::
 
-Now you can answer the question about life and the rocks. There is plenty of silicon under your feet, but nearly all of it is bound to oxygen already. It sits in quartz and clay, where silicon and oxygen take turns, and there it stays. A living thing needs chains that it can build, carry through wet air and change when it wants to. Silicon with oxygen is too fixed for that, and silicon with silicon is not fixed enough. @fig:car-neighbours has the neighbours of carbon in one view.
+Now you can answer the question about life and the rocks. There is plenty of silicon under your feet, but nearly all of it is bound to oxygen already. It sits in quartz and clay, where silicon and oxygen take turns, and there it stays. A living thing needs chains that it can build, carry through wet air and change when it must. Silicon with oxygen is too fixed for that, and silicon with silicon is not fixed enough. @fig:car-neighbours has the neighbours of carbon in one view.
 
 ::: figure fig:car-neighbours {fig=o1-01-neighbours-in-the-table width=1}
 Carbon and its neighbours in the periodic table, and what each of them does with atoms of its own kind at room temperature.
@@ -86,9 +86,11 @@ Carbon and its neighbours in the periodic table, and what each of them does with
 
 One neighbour spoils a rule that is too simple. Sulfur makes chains and rings of its own atoms, and it has free pairs. The yellow powder in the picture is made of rings with eight sulfur atoms, and it lies in the air for years. So a free pair is a place where a reaction *could* begin. It is no promise that one will. How often a reaction does begin is a question about the height of a hill, and Section 1.3 looks at it.
 
-::: law law:car-why-chains (Why carbon makes chains) {lean="none: a summary of measured energies and of a model of the bond"}
+::: law law:car-why-chains (Why carbon makes chains) {evidence=lab:car-strong-chains lean="none: a summary of measured energies and of a model of the bond"}
 A carbon chain lasts because of three things together. A bond between two carbon atoms is strong. In the chain, a carbon atom has no free electron pair and no empty place where a partner could begin. And four bonds leave room for branches and for other atoms on the chain.
 :::
+
+With the three reasons you can judge a chain that you have never seen. @fig:car-which-lasts has four for the third question below.
 
 ::: figure fig:car-which-lasts {fig=o1-01-check-which-chain-lasts width=1}
 For question 3. Four chains. The hydrogens are written with their atoms.

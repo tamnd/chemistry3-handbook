@@ -35,7 +35,7 @@ You need skeletons from Volume F4: a corner or an end of a line is a carbon, and
 3. It takes 331 kJ to break one mole of C-C single bonds. How much energy comes back when one mole of them is made?
 4. Which weighs more, 1 mol of water or 1 mol of butane?
 
-The answers are: four carbon and ten hydrogen atoms; the order in which the atoms are joined, a chain in one and a branch in the other; 331 kJ; butane, with 58 g against 18 g.
+The answers are: four carbon and ten hydrogen atoms; the order in which the atoms are joined, a chain or a branch; 331 kJ; butane, with 58 g against 18 g.
 
 ## Predict
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.66pt" height="194.67pt" viewBox="0 0 376.66 194.67">
 <!-- figure o1-01-four-places from figs/O1/o1-01-four-places.py, function four_places; fig:car-four-places -->
-<metadata id="m3-figure">{"name": "o1-01-four-places", "source": "figs/O1/o1-01-four-places.py", "function": "four_places", "labels": ["fig:car-four-places"], "sha256": "5644c7c77fd744eae668db12fe05a28380c5992c5d749074982759b6a7cabfcf", "kind": "drawing", "alt": "Three columns. Oxygen has six outer electrons, two bonds and two free pairs, and in a chain it has no place left. Nitrogen has five, three bonds and one free pair, and one place is left on each atom of a chain. Carbon has four, four bonds and no free pair, and two places are left on each atom of a chain."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-four-places", "source": "figs/O1/o1-01-four-places.py", "function": "four_places", "labels": ["fig:car-four-places"], "sha256": "b609fd8c0f70e00b592f30bc58a1939e1724d91dfb4e1bfaee924091bedd6f77", "kind": "drawing", "alt": "Three columns. Oxygen has six outer electrons, two bonds and two free pairs, and in a chain it has no place left. Nitrogen has five, three bonds and one free pair, and one place is left on each atom of a chain. Carbon has four, four bonds and no free pair, and two places are left on each atom of a chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

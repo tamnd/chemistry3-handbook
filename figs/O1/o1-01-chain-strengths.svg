@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="137.07pt" viewBox="0 0 378.1 137.07">
 <!-- figure o1-01-chain-strengths from figs/O1/o1-01-chain-strengths.py, function strengths; fig:car-strengths -->
-<metadata id="m3-figure">{"name": "o1-01-chain-strengths", "source": "figs/O1/o1-01-chain-strengths.py", "function": "strengths", "labels": ["fig:car-strengths"], "sha256": "042979b5a794cb586a431372ef47651c9f9efae782153f442e69498d1bc17cfa", "kind": "graph", "alt": "Four bars for the energy of a single bond between two equal atoms, in kilojoules for one mole: carbon 331, silicon 199, nitrogen 158, oxygen 144."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-chain-strengths", "source": "figs/O1/o1-01-chain-strengths.py", "function": "strengths", "labels": ["fig:car-strengths"], "sha256": "6de1f73deb069cff710788698388dd286e40c67a483e97125db2b003801aed0c", "kind": "graph", "alt": "Four bars for the energy of a single bond between two equal atoms, in kilojoules for one mole: carbon 331, silicon 199, nitrogen 158, oxygen 144."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

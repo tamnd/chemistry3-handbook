@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="158.47pt" viewBox="0 0 378.1 158.47">
 <!-- figure o1-01-oil-and-air from figs/O1/o1-01-oil-and-air.py, function oil; fig:car-oil-air -->
-<metadata id="m3-figure">{"name": "o1-01-oil-and-air", "source": "figs/O1/o1-01-oil-and-air.py", "function": "oil", "labels": ["fig:car-oil-air"], "sha256": "276d846ad8336ac7b3fc738055dbb7f553de26b1de7b5ce0a6335642999f5b49", "kind": "energy-profile", "alt": "A path over a hill, drawn and not measured. At the left a bottle of oil stands on a high shelf in the air. Then the path rises to the top of a hill. Then it goes down to a valley far under the shelf, with carbon dioxide and water. One arrow shows how high the hill is over the shelf, another how low the valley is under the shelf."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-oil-and-air", "source": "figs/O1/o1-01-oil-and-air.py", "function": "oil", "labels": ["fig:car-oil-air"], "sha256": "6e5750cbb1759e53de6055ad28df1a865bb87a3fe195dea38d5e9650d27dbe5c", "kind": "energy-profile", "alt": "A path over a hill, drawn and not measured. At the left a bottle of oil stands on a high shelf in the air. Then the path rises to the top of a hill. Then it goes down to a valley far under the shelf, with carbon dioxide and water. One arrow shows how high the hill is over the shelf, another how low the valley is under the shelf."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

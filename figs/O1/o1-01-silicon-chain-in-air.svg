@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure o1-01-silicon-chain-in-air from figs/O1/o1-01-silicon-chain-in-air.py, function silicon; fig:car-silicon -->
-<metadata id="m3-figure">{"name": "o1-01-silicon-chain-in-air", "source": "figs/O1/o1-01-silicon-chain-in-air.py", "function": "silicon", "labels": ["fig:car-silicon"], "sha256": "1dcc8cfa492bab60ea2abb54ef7234a9f6cea7c0154fd067fcfb4582c30205c5", "kind": "drawing", "alt": "Two chains, cut flat and drawn to one scale. Left, three carbon atoms with a hydrogen over and under the middle one. The oxygen atom of the visitor cannot come as near as a bond is long, for the neighbours are in the way. Right, three silicon atoms. They are larger, and between a hydrogen and the next silicon atom the oxygen atom fits."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-silicon-chain-in-air", "source": "figs/O1/o1-01-silicon-chain-in-air.py", "function": "silicon", "labels": ["fig:car-silicon"], "sha256": "c2e774ead3b430a0586ee5e83047523d9cc8f6b8ab308a9e29015169bb10eeec", "kind": "drawing", "alt": "Two chains, cut flat and drawn to one scale. Left, three carbon atoms with a hydrogen over and under the middle one. The oxygen atom of the visitor cannot come as near as a bond is long, for the neighbours are in the way. Right, three silicon atoms. They are larger, and between a hydrogen and the next silicon atom the oxygen atom fits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

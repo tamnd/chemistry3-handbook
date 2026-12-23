@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure o1-01-check-burns-or-lasts from figs/O1/o1-01-check-burns-or-lasts.py, function say; fig:car-burns-or-lasts -->
-<metadata id="m3-figure">{"name": "o1-01-check-burns-or-lasts", "source": "figs/O1/o1-01-check-burns-or-lasts.py", "function": "say", "labels": ["fig:car-burns-or-lasts"], "sha256": "aeae216a568429e5cabf4905622b9988980cbf2715bb137bfcf399060296195b", "kind": "drawing", "alt": "A bottle of oil and four sentences. a: Oil gives much heat when it burns, for its valley lies low. b: Oil lasts in the bottle, for its hill is high. c: Oil gives so much heat that it cannot last for long. d: A lit wick helps a little oil over the hill, and then more."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-check-burns-or-lasts", "source": "figs/O1/o1-01-check-burns-or-lasts.py", "function": "say", "labels": ["fig:car-burns-or-lasts"], "sha256": "32a01349451d99885188289f51ddf86b990b8e98dca427891f4d7e6aca0c1799", "kind": "drawing", "alt": "A bottle of oil and four sentences. a: Oil gives much heat when it burns, for its valley lies low. b: Oil lasts in the bottle, for its hill is high. c: Oil gives so much heat that it cannot last for long. d: A lit wick helps a little oil over the hill, and then more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

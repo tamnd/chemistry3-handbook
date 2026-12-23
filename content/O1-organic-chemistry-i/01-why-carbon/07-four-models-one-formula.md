@@ -81,12 +81,12 @@ The boiling points are measured ones [@linstrom2026].
 - **Two of them boil at the same temperature.** 2-Bromobutane and 1-bromo-2-methylpropane cannot be told apart by a thermometer in the vapour. A single number is seldom enough to name a substance. In Chapter 14 you will see how chemists do it.
 - **One more secret.** Put the hydrogen on the marked carbon of 2-bromobutane, and this carbon holds four different things. Volume F4 told you what that means (Chapter 11 there). There are two such models, as there are two hands. The clay in this lab cannot show it without the hydrogen, and Chapter 6 takes it up.
 
-Why do we call them brothers? They have the same atoms, and they behave in quite different ways. If you give all four the same partner under the same conditions, one reacts at once, one takes its time, and one takes another road. The number in the second column has a great deal to do with it. Remember it for Chapter 8.
+Why do we call them brothers? They have the same atoms, and they do not behave alike. If you give all four the same partner under the same conditions, one reacts at once, one takes its time, and one takes another road. The number in the second column is a part of the reason. Remember it for Chapter 8.
 
 ## Change one thing
 
 These need paper and no clay.
 
-- Put a chlorine in place of one hydrogen of 1-bromobutane. In how many different places can it go?
+- On paper, change one hydrogen of 1-bromobutane into a chlorine. In how many different places can it go?
 - Take five carbons and one bromine, $\ce{C5H11Br}$. How many brothers are there? Go through the three pentanes one by one.
 - Which of the four brothers would you get back if you built the mirror image of its model and turned it a little? For which one does this fail, if you count the hydrogens?

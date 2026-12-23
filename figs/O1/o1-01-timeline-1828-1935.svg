@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure o1-01-timeline-1828-1935 from figs/O1/o1-01-timeline-1828-1935.py, function timeline; fig:car-timeline -->
-<metadata id="m3-figure">{"name": "o1-01-timeline-1828-1935", "source": "figs/O1/o1-01-timeline-1828-1935.py", "function": "timeline", "labels": ["fig:car-timeline"], "sha256": "edcafae130723ce4aceeb9b93ed2d8cccf34d1dd8ccd6269558e4229a0b1f37a", "kind": "graph", "alt": "A time line from 1820 to 1940. 1828 Wöhler makes urea, Chapter 1. 1848 Pasteur sorts crystals, Chapter 6. 1870 Markovnikov asks which side, Chapter 10. 1896 Walden turns a molecule inside out, Chapter 8. 1900 Gomberg finds a carbon with three bonds, Chapter 12. 1935 Hughes and two clocks, Chapter 8."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-timeline-1828-1935", "source": "figs/O1/o1-01-timeline-1828-1935.py", "function": "timeline", "labels": ["fig:car-timeline"], "sha256": "177837dd5479bdcb8c9d2c37dd71a488966b33965fa7160ff861cdb57665de99", "kind": "graph", "alt": "A time line from 1820 to 1940. 1828 Wöhler makes urea, Chapter 1. 1848 Pasteur sorts crystals, Chapter 6. 1870 Markovnikov asks which side, Chapter 10. 1896 Walden turns a molecule inside out, Chapter 8. 1900 Gomberg finds a carbon with three bonds, Chapter 12. 1935 Hughes and two clocks, Chapter 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure o1-01-three-views-drop-of-oil from figs/O1/o1-01-three-views-drop-of-oil.py, function drop; fig:car-drop -->
-<metadata id="m3-figure">{"name": "o1-01-three-views-drop-of-oil", "source": "figs/O1/o1-01-three-views-drop-of-oil.py", "function": "drop", "labels": ["fig:car-drop"], "sha256": "4a680f09788caaa1f08a55e147d1b32a49a3fec97076a975fe12354a64c4462c", "kind": "three-views", "alt": "Three views of a drop of olive oil. What you see: a yellow drop on a white plate. What the particles do: soft threads lie across each other, three threads on each molecule. What the symbols say: the skeleton of triolein, C57H104O6, three zigzags with 18 carbon atoms each that meet in a short piece in the middle. Red dots are its six oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-three-views-drop-of-oil", "source": "figs/O1/o1-01-three-views-drop-of-oil.py", "function": "drop", "labels": ["fig:car-drop"], "sha256": "f1a82f91830c2709b2cba699e6b030436e1fa2c86f7fcf39975486efc398163c", "kind": "three-views", "alt": "Three views of a drop of olive oil. What you see: a yellow drop on a white plate. What the particles do: soft threads lie across each other, three threads on each molecule. What the symbols say: the skeleton of triolein, C57H104O6, three zigzags with 18 carbon atoms each that meet in a short piece in the middle. Red dots are its six oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

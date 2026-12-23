@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o1-01-one-urea from figs/O1/o1-01-one-urea.py, function one_urea; fig:car-one-urea -->
-<metadata id="m3-figure">{"name": "o1-01-one-urea", "source": "figs/O1/o1-01-one-urea.py", "function": "one_urea", "labels": ["fig:car-one-urea"], "sha256": "eba1cd9b079ea3321dc0dd4869dcae369cfc2ecde638030f16ed3da36dbe95fd", "kind": "particles", "alt": "Left, a kidney and a box with six molecules of urea. Right, a factory and a box with six molecules of urea. Between them a larger box holds twelve molecules, all alike, with the question which came from where."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-one-urea", "source": "figs/O1/o1-01-one-urea.py", "function": "one_urea", "labels": ["fig:car-one-urea"], "sha256": "b443879bebdda4cf4541a891833ddd9e5d9df8ac4ffc56a353f004edfea2ad73", "kind": "particles", "alt": "Left, a kidney and a box with six molecules of urea. Right, a factory and a box with six molecules of urea. Between them a larger box holds twelve molecules, all alike, with the question which came from where."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

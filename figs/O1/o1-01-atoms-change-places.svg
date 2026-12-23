@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure o1-01-atoms-change-places from figs/O1/o1-01-atoms-change-places.py, function places; fig:car-change-places -->
-<metadata id="m3-figure">{"name": "o1-01-atoms-change-places", "source": "figs/O1/o1-01-atoms-change-places.py", "function": "places", "labels": ["fig:car-change-places"], "sha256": "2eaecd1c34ac20838f7ad357e8abd377887e706f06c4dd5511a025143577f8bb", "kind": "structure", "alt": "Left, the ammonium ion, a nitrogen with four hydrogen atoms and a plus, and the cyanate ion, oxygen, carbon and nitrogen in a line with a minus. An arrow leads to urea: a carbon with a double bond to oxygen and single bonds to two NH2 groups."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-atoms-change-places", "source": "figs/O1/o1-01-atoms-change-places.py", "function": "places", "labels": ["fig:car-change-places"], "sha256": "f688c643066d4cf0e824bca6494cb1b0eec5633a0cd17677cb38f5a5b7a17201", "kind": "structure", "alt": "Left, the ammonium ion, a nitrogen with four hydrogen atoms and a plus, and the cyanate ion, oxygen, carbon and nitrogen in a line with a minus. An arrow leads to urea: a carbon with a double bond to oxygen and single bonds to two NH2 groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

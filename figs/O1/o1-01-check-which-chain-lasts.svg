@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="90.07pt" viewBox="0 0 378.1 90.07">
 <!-- figure o1-01-check-which-chain-lasts from figs/O1/o1-01-check-which-chain-lasts.py, function which; fig:car-which-lasts -->
-<metadata id="m3-figure">{"name": "o1-01-check-which-chain-lasts", "source": "figs/O1/o1-01-check-which-chain-lasts.py", "function": "which", "labels": ["fig:car-which-lasts"], "sha256": "b42f4f4173bc074db0872b9b432d2480aa39f430570841394a9543f14d628cac", "kind": "drawing", "alt": "Four chains. a: SiH3, SiH2, SiH2, SiH3. b: NH2, NH, NH, NH2. c: CH3, CH2, CH2, CH2, CH3. d: OH, O, OH."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-check-which-chain-lasts", "source": "figs/O1/o1-01-check-which-chain-lasts.py", "function": "which", "labels": ["fig:car-which-lasts"], "sha256": "bb37876b558cead523bb170174ef7a17ffee54a1cee1c66772b4cac7c6275cc4", "kind": "drawing", "alt": "Four chains. a: SiH3, SiH2, SiH2, SiH3. b: NH2, NH, NH, NH2. c: CH3, CH2, CH2, CH2, CH3. d: OH, O, OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
