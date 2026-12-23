@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure s14-10-check-find-the-bond from figs/S14/s14-10-check-find-the-bond.py, function find; fig:ice-check-find-the-bond -->
-<metadata id="m3-figure">{"name": "s14-10-check-find-the-bond", "source": "figs/S14/s14-10-check-find-the-bond.py", "function": "find", "labels": ["fig:ice-check-find-the-bond"], "sha256": "c38a40994b105c8634fb7b741090dcb1eaf0c5ad68e8394711975ecc3d9e5f3f", "kind": "drawing", "alt": "A Lewis picture of ethanol between two molecules of water. Line a is dotted, from an H of the upper water to the O of ethanol. Line b is dotted, from an H on carbon to the O of the upper water. Line c is dotted, between an H of ethanol and an H of the lower water. Line d is the full line between O and H in the lower water. Line e is dotted, from the H on the O of ethanol to the O of the lower water."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-check-find-the-bond", "source": "figs/S14/s14-10-check-find-the-bond.py", "function": "find", "labels": ["fig:ice-check-find-the-bond"], "sha256": "50fbf54d1d164de41ab1cfbd2bf885b2758f64934d5b09e4285e49546683e5f2", "kind": "drawing", "alt": "A Lewis picture of ethanol between two molecules of water. Line a is dotted, from an H of the upper water to the O of ethanol. Line b is dotted, from an H on carbon to the O of the upper water. Line c is dotted, between an H of ethanol and an H of the lower water. Line d is the full line between O and H in the lower water. Line e is dotted, from the H on the O of ethanol to the O of the lower water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -134,7 +134,7 @@
 <path fill="#0f6868" stroke-width="0.199" stroke="#0f6868" stroke-miterlimit="10" d="M 237.72 -159.31 C 237.72 -158.56 237.11 -157.95 236.36 -157.95 C 235.6 -157.95 234.99 -158.56 234.99 -159.31 C 234.99 -160.06 235.6 -160.67 236.36 -160.67 C 237.11 -160.67 237.72 -160.06 237.72 -159.31 Z M 237.72 -159.31 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <path fill="#0f6868" stroke-width="0.199" stroke="#0f6868" stroke-miterlimit="10" d="M 241.83 -161.01 C 241.83 -160.26 241.22 -159.65 240.47 -159.65 C 239.71 -159.65 239.11 -160.26 239.11 -161.01 C 239.11 -161.76 239.71 -162.37 240.47 -162.37 C 241.22 -162.37 241.83 -161.76 241.83 -161.01 Z M 241.83 -161.01 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <path fill="#ffffff" stroke-width="0.996" stroke="#0f6868" stroke-miterlimit="10" d="M 223.2 -139.04 C 223.2 -135.6 220.41 -132.81 216.97 -132.81 C 213.52 -132.81 210.73 -135.6 210.73 -139.04 C 210.73 -142.49 213.52 -145.28 216.97 -145.28 C 220.41 -145.28 223.2 -142.49 223.2 -139.04 Z M 223.2 -139.04 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
-<path fill="#ffffff" stroke-width="0.996" stroke="#0f6868" stroke-miterlimit="10" d="M 271.59 -178.75 C 271.59 -175.31 268.8 -172.52 265.35 -172.52 C 261.91 -172.52 259.12 -175.31 259.12 -178.75 C 259.12 -182.2 261.91 -184.99 265.35 -184.99 C 268.8 -184.99 271.59 -182.2 271.59 -178.75 Z M 271.59 -178.75 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
+<path fill="#ffffff" stroke-width="0.996" stroke="#0f6868" stroke-miterlimit="10" d="M 273.23 -155.94 C 273.23 -152.49 270.44 -149.7 267 -149.7 C 263.56 -149.7 260.76 -152.49 260.76 -155.94 C 260.76 -159.38 263.56 -162.17 267 -162.17 C 270.44 -162.17 273.23 -159.38 273.23 -155.94 Z M 273.23 -155.94 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <g fill="#43474d">
 <use xlink:href="#glyph-0-0" x="86.903" y="120.941"/>
 </g>
@@ -193,7 +193,7 @@
 <use xlink:href="#glyph-0-6" x="209.478" y="143.003"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-7" x="257.43" y="183.729"/>
+<use xlink:href="#glyph-0-7" x="259.069" y="160.991"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="21.935" y="76.463"/>

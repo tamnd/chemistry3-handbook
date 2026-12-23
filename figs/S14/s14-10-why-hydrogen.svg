@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure s14-10-why-hydrogen from figs/S14/s14-10-why-hydrogen.py, function why; fig:ice-why-hydrogen -->
-<metadata id="m3-figure">{"name": "s14-10-why-hydrogen", "source": "figs/S14/s14-10-why-hydrogen.py", "function": "why", "labels": ["fig:ice-why-hydrogen"], "sha256": "ca55fb7ab4953e1785cd3927e76301634465dfd0933f4c5121d969e4afb0b537", "kind": "drawing", "alt": "Two pictures. On the left a carbon atom with a thick cloud full of electrons; the lone pair of a neighbour stops at a distance, and two arrows push apart. On the right an oxygen atom with a thick cloud and a hydrogen nucleus at its edge, with almost no cloud; the lone pair of a neighbour comes close, and two arrows pull."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-why-hydrogen", "source": "figs/S14/s14-10-why-hydrogen.py", "function": "why", "labels": ["fig:ice-why-hydrogen"], "sha256": "59a7817f90c63829c4dcde36486a22d15ca0ab7b64851e3938f5e57a1d821a91", "kind": "drawing", "alt": "Two pictures. On the left a carbon atom with a thick cloud full of electrons; the lone pair of a neighbour stops at a distance, and two arrows push apart. On the right an oxygen atom with a thick cloud and a hydrogen nucleus at its edge, with a small cloud and no other electrons; the lone pair of a neighbour comes close, and two arrows pull."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -283,38 +283,37 @@
 <use xlink:href="#glyph-0-12" x="334.588" y="131.613"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="228.595" y="151.794"/>
-<use xlink:href="#glyph-0-6" x="233.43" y="151.794"/>
-<use xlink:href="#glyph-0-1" x="237.417" y="151.794"/>
-<use xlink:href="#glyph-0-12" x="241.494" y="151.794"/>
-<use xlink:href="#glyph-0-15" x="244.812" y="151.794"/>
-<use xlink:href="#glyph-0-14" x="247.167" y="151.794"/>
+<use xlink:href="#glyph-0-15" x="229.696" y="151.794"/>
+<use xlink:href="#glyph-0-7" x="232.051" y="151.794"/>
+<use xlink:href="#glyph-0-17" x="234.469" y="151.794"/>
+<use xlink:href="#glyph-0-17" x="237.288" y="151.794"/>
+<use xlink:href="#glyph-0-15" x="240.106" y="151.794"/>
+<use xlink:href="#glyph-0-6" x="242.461" y="151.794"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="253.991" y="151.794"/>
-<use xlink:href="#glyph-0-1" x="258.389" y="151.794"/>
-<use xlink:href="#glyph-0-12" x="262.465" y="151.794"/>
+<use xlink:href="#glyph-0-16" x="248.679" y="151.794"/>
+<use xlink:href="#glyph-0-15" x="252.497" y="151.794"/>
+<use xlink:href="#glyph-0-10" x="254.852" y="151.794"/>
+<use xlink:href="#glyph-0-11" x="259.348" y="151.794"/>
+<use xlink:href="#glyph-0-19" x="264.084" y="151.794"/>
+<use xlink:href="#glyph-0-20" x="268.598" y="151.794"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="265.721" y="151.794"/>
-<use xlink:href="#glyph-0-20" x="269.708" y="151.794"/>
+<use xlink:href="#glyph-0-17" x="273.674" y="151.794"/>
+<use xlink:href="#glyph-0-9" x="276.492" y="151.794"/>
+<use xlink:href="#glyph-0-6" x="281.291" y="151.794"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="274.775" y="151.794"/>
-<use xlink:href="#glyph-0-9" x="277.594" y="151.794"/>
-<use xlink:href="#glyph-0-6" x="282.393" y="151.794"/>
+<use xlink:href="#glyph-0-15" x="287.509" y="151.794"/>
+<use xlink:href="#glyph-0-10" x="289.864" y="151.794"/>
+<use xlink:href="#glyph-0-5" x="294.36" y="151.794"/>
+<use xlink:href="#glyph-0-6" x="299.195" y="151.794"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="288.611" y="151.794"/>
-<use xlink:href="#glyph-0-10" x="290.966" y="151.794"/>
-<use xlink:href="#glyph-0-5" x="295.461" y="151.794"/>
-<use xlink:href="#glyph-0-6" x="300.296" y="151.794"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-24" x="306.514" y="151.794"/>
-<use xlink:href="#glyph-0-1" x="311.143" y="151.794"/>
-<use xlink:href="#glyph-0-7" x="315.22" y="151.794"/>
-<use xlink:href="#glyph-0-12" x="317.637" y="151.794"/>
+<use xlink:href="#glyph-0-24" x="305.412" y="151.794"/>
+<use xlink:href="#glyph-0-1" x="310.042" y="151.794"/>
+<use xlink:href="#glyph-0-7" x="314.118" y="151.794"/>
+<use xlink:href="#glyph-0-12" x="316.536" y="151.794"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-16" x="253.181" y="164.892"/>

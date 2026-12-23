@@ -53,8 +53,8 @@ def paper(c):
                 dots(c, flat, m, 0.19, 0.29, r=0.045, gap=0.15)
         if k:
             water(c, m, 90, **look)
-    for s, x in ((1, LEFT + 1.15), (-1, RIGHT - 1.15)):
-        c.arrow((x, 6.45), (x - s * 0.1, 7.35), color=MARK, width=2.2)
+    for s, x in ((1, LEFT + 1.75), (-1, RIGHT - 1.75)):
+        c.arrow((x, 6.35), (x - s * 0.1, 7.25), color=MARK, width=2.2)
     c.text(((1.1 + LEFT) / 2, 7.25), "fibre", size="small")
     c.text((RIGHT + 0.6, 7.25), "fibre", size="small")
     c.text((mid, 6.7), "the edge climbs", size="small", color=MARK)
