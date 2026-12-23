@@ -70,7 +70,7 @@ Một lượt dùng 14 hoặc 15 mL, nên cái bát đủ cho hai lượt và d�
 Vẽ một đồ thị, nước vitamin nằm ngang và nước iodine thẳng đứng, như trong @fig:fam-lab-straight-line. Điểm đầu tiên bạn có sẵn: không có vitamin thì không iodine nào bị dùng hết. Vậy đường thẳng bắt đầu từ số không.
 
 ::: figure fig:fam-lab-straight-line {fig=s13-11-lab-straight-line width=1}
-Các điểm của một chương trình làm mỗi số đọc tản ra đến 0,3 mL, và đường thẳng mà người viết đã tính.
+Các điểm do một chương trình tạo ra, trong đó mỗi số đọc lệch đi nhiều nhất 0,3 mL, và đường thẳng mà người viết đã tính.
 :::
 
 Các điểm của chương trình nằm sát một đường thẳng đi qua số không. Gấp đôi vitamin thì lấy gấp đôi iodine. Đó là điều bạn chờ đợi khi các hạt gặp nhau theo những số cố định: một phân tử vitamin C cho một phân tử iodine.
