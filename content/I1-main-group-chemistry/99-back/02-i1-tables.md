@@ -28,7 +28,7 @@ The value for iodide is printed without a decimal, so a lattice with iodide is s
 
 ## The sizes of ions {#sec:i1-table-sizes}
 
-In pm. Someone has to say where one ion ends and the next one begins, so there is more than one set. This one begins with 133 pm for fluoride (@sec:cyc-sizes). In Chapter 1 you meet another set, in which the positive ions are larger by 10 to 22 pm. Do not add an ion of one set to an ion of the other.
+In pm. Someone has to say where one ion ends and the next one begins, so there is more than one set. This one begins with 133 pm for fluoride (@sec:cyc-sizes). In Chapter 1 there is another set, and the positive ions that you meet there are larger by 10 to 22 pm. Do not add an ion of one set to an ion of the other.
 
 | Ion | pm | Ion | pm | Ion | pm |
 | --- | --: | --- | --: | --- | --: |
@@ -136,11 +136,13 @@ Many who did the work are not in our sources, and so they are not in this list. 
 | Henri Moissan, 1886 | sets fluorine free | @sec:hal-long-road |
 | Charles Hall and Paul Héroult, 1886 | make aluminium cheap on two sides of an ocean, and Julia Hall is a witness for the date | @sec:bor-two-of-22 |
 | the women and girls of Bryant and May, 1888 | stop working | @sec:pho-matchbox |
+| Marie and Pierre Curie, 1898 | find polonium | @sec:cri-who-found |
 | Alfred Stock, from 1909 | learns to handle the hydrides of boron | @sec:bor-stock |
 | Evgeny Biron, 1915 | sees a zigzag in the table | @sec:trd-hidden-charge |
 | Max Born and Alfred Landé, 1918 | guess what keeps ions apart | @sec:cyc-two-clouds |
 | Erwin Madelung, 1918 | adds up a crystal | @sec:cyc-one-number |
 | Harold Urey and George Murphy, 1931 | find hydrogen that weighs twice as much | @sec:hyd-urey |
+| Marguerite Perey, 1939 | finds francium, the last element that was found in nature | @sec:cri-who-found |
 | Christopher Longuet-Higgins and R. P. Bell, 1943 | explain a bond over three atoms | @sec:bor-price-of-a-bridge |
 | R. F. Bacon and R. Fanelli, 1943 | measure how stiff liquid sulfur is | @sec:sul-stiff |
 | Kenneth Hedberg and Verner Schomaker, 1951 | measure the bridge of diborane | @sec:bor-rings |

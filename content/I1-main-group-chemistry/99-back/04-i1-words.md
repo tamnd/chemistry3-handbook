@@ -63,7 +63,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | noble gas | an element of group 18 | @sec:nob-five-gases | khí hiếm |
 | noble-gas compound | a noble gas with a true bond, and not only in a cage | @sec:nob-count | |
 | lone pair | two outer electrons that no neighbour shares | @sec:nob-count | cặp electron riêng |
-| half-life | the time in which half of the atoms fall apart | @sec:nob-argon-from-rock | chu kì bán huỷ |
+| half-life | the time in which half of the atoms fall apart | @sec:nob-argon-from-rock | chu kì bán rã |
 
 ## The heavy ones {#sec:i1-words-heavy}
 
@@ -71,3 +71,13 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
 | inert pair effect | at the bottom of groups 13 to 15 the lower number, by two, is the more stable one | @sec:ine-two-below | hiệu ứng cặp electron trơ |
 | amalgam | an alloy of mercury with another metal | @sec:ine-amalgam | hỗn hống |
+
+## Elements in the world {#sec:i1-words-world}
+
+| Word | Its meaning | Read | In Vietnamese |
+| :------------------ | :-------------------------------------- | :--------------- | :-------------- |
+| residence time | the mean time that an atom stays in a store | @sec:cri-how-long | |
+| critical element | its supply can fail easily, and much is lost for somebody if it fails | @sec:cri-two-axes | |
+| concentration, $H$ | the squares of the shares of all countries, added up | @sec:cri-two-axes | |
+| companion | an element that comes out of the ground only with another one | @sec:cri-companions | |
+| reserve | what is known and pays to dig today | @sec:cri-runs-out | |

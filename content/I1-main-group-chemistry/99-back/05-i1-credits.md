@@ -49,6 +49,14 @@ These pictures are not ours, and each keeps its own licence. We cut some of them
 | blue corundum | James St. John | CC BY 2.0 |
 | sulfur at a hole on Vulcano | LucaLuca | public domain |
 | needles of sulfur at Krafla | Petr Dlouhý | CC BY-SA 3.0 |
+| a black smoker on the bottom of the Pacific | University of Washington; NOAA/OAR/OER | CC BY 2.0 |
+| a drop of mercury in a glass | А, a user of Wikimedia Commons | public domain |
+| a rod of cadmium | W. Oelen | CC BY-SA 3.0 |
+| roofs of zinc in Paris | besopha | CC BY 2.0 |
+| a crystal of bismuth | Hi-Res Images of Chemical Elements | CC BY 3.0 |
+| a white salt of bismuth | Oxetane lacx | CC BY 4.0 |
+| red lead | BXXXD at German Wikipedia | CC BY-SA 3.0 |
+| the face of the Girl with a Pearl Earring | Johannes Vermeer, picture of the Mauritshuis | public domain |
 
 ## The data
 
@@ -68,6 +76,7 @@ The data labs and many figures use measurements of other people. Each set stands
 | `halogen-spectra` | how strongly four elements take each colour | [@atkinson2007; @kellerrudek2013] |
 | `noble-prices` | the price of an electron for six gases and for $\ce{O2}$ | [@kramida2024; @linstrom2026] |
 | `heavy-ones` | the price of two electrons, mercury from the mines, and one zinc finger | [@wagman1968; @wagman1969; @kramida2024; @usgsds140; @pavletich1991] |
+| `industry-2024` | which country digs how much of twelve elements | [@usgs2025; @usgsgallium2025; @usgslithium2025; @usgsphosphate2025] and nine more sheets, named in the notes of Chapter 14 |
 
 One name stands behind more than half of this table. Donald Wagman and his colleagues at the National Bureau of Standards compared old measurements with each other until one number could stand beside the next. Every ladder of this volume stands on their floor.
 
