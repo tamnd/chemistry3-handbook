@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e1-06-hot-before-food from figs/E1/e1-06-hot-before-food.py, function hot_first; fig:pan-hot-first -->
-<metadata id="m3-figure">{"name": "e1-06-hot-before-food", "source": "figs/E1/e1-06-hot-before-food.py", "function": "hot_first", "labels": ["fig:pan-hot-first"], "sha256": "9ffc12276b1cc2df6ea7e990e6b91bd03459668a7e9bdbef064da815c1104eb5", "kind": "graph", "alt": "Two graphs of the temperature of the lowest 0.1 mm of an egg against time, with a dashed line at 84 degrees. Left, in a hot pan, the curve rises steeply and crosses the line after 0.09 seconds; the time axis ends at 0.3 seconds. Right, egg and cold pan together, a slow straight line crosses it after 64 seconds; the time axis ends at 90 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-hot-before-food", "source": "figs/E1/e1-06-hot-before-food.py", "function": "hot_first", "labels": ["fig:pan-hot-first"], "sha256": "dbe0963999348a68bccf2c1f04a26bf5911088ff9ed137eac6ca16a1edea9d9e", "kind": "graph", "alt": "Two graphs of the temperature of the lowest 0.1 mm of an egg against time, with a dashed line at 84 degrees. Left, in a hot pan, the curve rises steeply and crosses the line after 0.09 seconds; the time axis ends at 0.3 seconds. Right, egg and cold pan together, a slow straight line crosses it after 64 seconds; the time axis ends at 90 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

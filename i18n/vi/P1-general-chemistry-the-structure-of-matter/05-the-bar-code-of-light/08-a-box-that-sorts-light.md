@@ -98,7 +98,7 @@ Với $x = 74$ mm và $L = 300$ mm, căn bậc hai là 309,0 mm và $\lambda = 4
 
 **Một vạch bạn đã biết.** Đèn ngoài phố có một vạch vàng hẹp sửa được cây thước của bạn, như vạch calcium làm trong @lab:lin-balmer. Dải rộng thì không, nên nếu không có ngọn đèn như thế, hãy bỏ bước này. Giả sử màu vàng của nó nằm ở 90,0 mm, và một ánh sáng lam ở 67,5 mm. (Hai con số này do chúng tôi tự đặt.) Hộp cho 575 nm với màu vàng, nhưng đúng ra là 589 nm. Vậy hãy nhân mọi bước sóng của hộp với $589/575 = 1{,}025$. Màu lam đổi từ 439 nm thành 450 nm.
 
-**Chắc đến đâu?** Một milimét trên thang đo là 6 nm. Nếu $L$ sai 3 mm thì màu lam lệch 4 nm. Khe rộng nửa milimét, và điều đó thêm 3 nm nữa. Vậy bạn có thể tin kết quả của mình đúng trong khoảng 10 nm. Hãy đọc mỗi vị trí ba lần, mỗi lần chụp một tấm ảnh mới, rồi ghi giá trị trung bình và độ phân tán.
+**Chắc đến đâu?** Một milimét trên thang đo là 6 nm. Nếu $L$ sai 3 mm thì màu lam lệch 4 nm. Khe rộng nửa milimét, và điều đó thêm 3 nm nữa. Vậy bạn có thể tin kết quả của mình đúng trong khoảng 10 nm. Hãy đọc mỗi vị trí ba lần, mỗi lần chụp một tấm ảnh mới, rồi ghi giá trị trung bình và độ tản mát.
 
 **Số liệu của bạn bác bỏ điều gì.** Có thể có người nói rằng chính tấm phim tạo ra chỗ tối trong ánh sáng của đèn LED. Ngọn nến của bạn trả lời được. Ánh sáng của nó đi qua cùng tấm phim và cùng cái khe ấy mà không có khoảng trống ở đó. Vậy khoảng trống là của ngọn đèn. Hai thứ ánh sáng trông gần như nhau với mắt bạn, nhưng chúng là hai thứ ánh sáng khác nhau. Số liệu của bạn không nói vì sao đèn LED tạo ra màu lam chứ không phải màu khác. Không tấm ảnh quang phổ nào nói được điều đó.
 

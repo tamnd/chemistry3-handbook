@@ -29,7 +29,7 @@ Bây giờ đi chiều ngược lại. Hãy vẽ các khung, và với mỗi khu
 :::
 
 ::: exercise exr:ske-mistakes {level=1 kind=context}
-Mỗi hình trong @fig:ske-problem-mistakes có một lỗi, và công thức bên dưới là điều người vẽ định vẽ. Hãy tìm sáu lỗi ấy. Hình nào vẽ thành một phân tử khác có thể tồn tại, và hình nào chẳng chỉ một chất nào cả?
+Mỗi hình trong @fig:ske-problem-mistakes có một lỗi, và công thức bên dưới là điều người vẽ định vẽ. Hãy tìm sáu lỗi ấy. Hình nào vẽ thành một phân tử khác có thể tồn tại, và hình nào không phải là hình của chất nào cả?
 :::
 
 ::: figure fig:ske-problem-mistakes {fig=f4-05-problem-find-the-mistake width=1}
