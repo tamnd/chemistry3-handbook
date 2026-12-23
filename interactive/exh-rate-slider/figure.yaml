@@ -8,7 +8,7 @@ inputs:
     step: 0.02
     start: 0
   - key: distance
-    label: {en: "Distance of the two lines in hertz", vi: "Khoảng cách hai vạch, tính bằng hertz"}
+    label: {en: "Distance of the two lines in hertz", vi: "Khoảng cách hai vạch, tính bằng héc"}
     min: 20
     max: 300
     step: 10

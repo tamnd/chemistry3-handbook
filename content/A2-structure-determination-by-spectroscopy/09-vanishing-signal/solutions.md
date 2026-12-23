@@ -9,11 +9,11 @@ A, ethanol: $3 + 2 = 5$ of 6, so one is missing, and it sits on the oxygen atom.
 :::
 
 ::: answer chk:exh-what-goes
-A, lactic acid: two, that of the OH and that of the COOH. B, acetamide: two, both on N, and they can take some time. C, *N*-methylethanamide: one, on N. D, methyl ethanoate: none. E, ethane-1,2-diamine: four, two on each N.
+A, 2-hydroxypropanoic acid (lactic acid): two, that of the OH and that of the COOH. B, ethanamide (acetamide): two, both on N, and they can take some time. C, *N*-methylethanamide: one, on N. D, methyl ethanoate: none. E, ethane-1,2-diamine: four, two on each N.
 :::
 
 ::: answer chk:exh-wanders
-1. The signal moves when the solution becomes thinner, and to the right. So this hydrogen takes part in hydrogen bonds, and it sits on O or N. You did not need heavy water. A hydrogen on carbon would have stayed.
+1. The signal moves when the solution becomes thinner, and to the right. So this hydrogen takes part in hydrogen bonds, and it sits on O or N. Nobody needed heavy water for this. A hydrogen on carbon would have stayed.
 2. The place of an OH is no verdict. An alcohol in a thick solution can stand at 5.3 as well. Ask for the drop, and then for the carbon atom that carries the OH.
 3. Two teeth mean *one* hydrogen next door. Ethanol and propan-1-ol have $\ce{CH2-OH}$, which gives three teeth. Propan-2-ol has $\ce{CH-OH}$, and only this one stays on the list.
 :::
@@ -99,7 +99,7 @@ A, lactic acid: two, that of the OH and that of the COOH. B, acetamide: two, bot
 :::
 
 ::: solution exr:exh-three-amines
-1. Spectrum 1, at 74, is diethylamine with one NH. Spectrum 2, at 73, is *N*,*N*-dimethylethanamine with no hydrogen on N. Spectrum 3, at 75, is butan-1-amine with an $\ce{NH2}$.
+1. Spectrum 1, at 74, is *N*-ethylethanamine with one NH. Spectrum 2, at 73, is *N*,*N*-dimethylethanamine with no hydrogen on N. Spectrum 3, at 75, is butan-1-amine with an $\ce{NH2}$.
 2. No, the masses are enough for these three suspects. But there are other amines with $\ce{C4H11N}$, eight in all. For them you need the combs and the areas.
 3. The swap was not complete, for example because the substance met damp air on its way to the instrument. Or the sample is a mixture of several amines.
 :::
@@ -135,9 +135,9 @@ In question 1 the exchange has to add 1 Hz. In question 4 use $1/k$ = one day.
 
 ::: solution exr:exh-slowest
 1. $k/\pi = 1$ Hz, so $k \approx 3$ per second.
-2. $2.22 \times 5000 = 11\,000$ per second, about $10^4$.
-3. At 298 K: 70 kJ/mol for 3 per second, and 50 kJ/mol for 11 000 per second.
-4. $1/86\,400 = 1.2\times10^{-5}$ per second, and a hill of about 101 kJ/mol.
+2. $2.22 \times 5000 = 11{,}000$ per second, about $10^4$.
+3. At 298 K: 70 kJ/mol for 3 per second, and 50 kJ/mol for 11,000 per second.
+4. $1/86{,}400 = 1.2\times10^{-5}$ per second, and a hill of about 101 kJ/mol.
 5. At 25 °C the form of the lines tells about hills from 50 to 70 kJ/mol. For real pairs that stand close together the window is even smaller. Cyclohexane, with 43, flips too fast: you need a cold tube. The amide, with 88, turns too slowly: you need a hot one. A C=C with more than 250 does not turn in any tube that a molecule survives. There you separate the two forms and look at each by itself.
 :::
 
@@ -165,3 +165,9 @@ Areas are ratios. 2 to 3 is the same as 4 to 6. Ask for each number whether the 
 5. Its $\ce{CH2}$ between two oxygen atoms stands near 4.7, under the line of HOD. But its $\ce{CH2}$ and $\ce{CH3}$ groups are neighbours. They would show four teeth and three teeth, and the sheet has single lines. Also, it would not gain mass in heavy water. The diol gains two units.
 6. The mass after a bath in heavy water is a good choice: 106 for the diol, and 104 for both of the others. A sheet in DMSO is good, too. It shows the OH, and no water stands at 4.7 there.
 :::
+
+## The two labs
+
+*Two heaps* (@sec:exh-two-heaps-change). With 24 columns the heaps at the two ends get lower, and the middle fills. A slow molecule changes sides about once or twice in 24 moments, so many of them have been on both sides. This is like a weaker magnet: there the lines stand closer together in hertz, the camera needs a longer look, and more molecules turn during it.
+
+*Three files* (@sec:exh-three-files-change). With the formulas you can still say how many hydrogens are missing. You cannot say at which place they stand, for no sheet shows it. The atoms on which they sit are a guess from the formula: O or N, but not which one. Without the formulas you would not even know that somebody is missing.

@@ -17,7 +17,7 @@ assert round(COLD) == -66 and round(MELT) == 64 and round(rate(25) / 1e5, 1) == 
 
 @figure("a2-09-chair-flip-lines", size=(FULL, 2.9), aspect="auto", kind="graph",
         alt="A rising curve of the rate against the temperature from minus 100 to 40 degrees, on a scale where each step is a factor of ten, from 0.1 to a million. A dashed "
-            "line at 64 per second cuts it at minus 66 degrees. Under the line two signals are seen, above it one. At 25 degrees a point stands at 180 000.")
+            "line at 64 per second cuts it at minus 66 degrees. Under the line two signals are seen, above it one. At 25 degrees a point stands at 180,000.")
 def chair(c):
     page(c, FULL, 2.9)
     at = axes(c, (1.6, 13.0, 1.15, 6.6), (-100, 40), (-1, 6), range(-100, 41, 20), range(-1, 7), "temperature in °C", "flips in a second",
@@ -27,7 +27,7 @@ def chair(c):
     c.segment(at(COLD, -1), at(COLD, math.log10(MELT)), color=GREY, width=0.8, dash="dotted")
     c.point(at(COLD, math.log10(MELT)), color=WRONG, r=2.4)
     c.point(at(25, math.log10(rate(25))), color=PROTON, r=2.4)
-    c.text((at(25, 0)[0] - 0.15, at(0, math.log10(rate(25)))[1] + 0.35), STRUT + "25 °C: 180\\,000", pos="left", gap=0)
+    c.text((at(25, 0)[0] - 0.15, at(0, math.log10(rate(25)))[1] + 0.35), STRUT + "25 °C: 180,000", pos="left", gap=0)
     c.text((at(COLD, 0)[0] + 0.15, at(0, -0.4)[1]), STRUT + "$-66$ °C", pos="right", gap=0, color="mutedtext")
     c.text((at(38, 0)[0], at(0, math.log10(MELT))[1] - 0.3), STRUT + "64 per second", pos="left", gap=0, color=WRONG)
     for up, n in ((0.75, 2), (3.2, 1)):

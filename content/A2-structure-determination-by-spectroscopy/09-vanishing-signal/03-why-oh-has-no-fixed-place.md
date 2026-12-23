@@ -10,7 +10,7 @@ In Chapter 7 a $\ce{CH3}$ on oxygen stood near 3.8 in every tube. You could trus
 Where the hydrogens on oxygen stand. Each short bar is one OH of one substance, and a wide bar is a broad signal. For comparison, the last row has the $\ce{OCH3}$ groups of four of the same substances. Measured: records 520, 540, 582, 583, 585, 586, 592, 597, 602 and 612 of the BMRB [@bmrb2026]; the places of the OH are our reading of the curves.
 :::
 
-An OH on a chain stands near 1.7 in $\ce{CDCl3}$ and between 4.4 and 4.8 in DMSO. It is the same kind of group. An OH on a ring goes from 8.0 to 10.6 in one single solvent. If a table gave you one number for "OH", it would be useless. Books give a range from 1 to 5 for an alcohol, and this is an honest way to say that nobody knows. An encyclopedia says it without any number: such protons have no characteristic shift [@wikipediahnmr2026].
+An OH on a $\ce{CH2}$ group stands near 1.7 in $\ce{CDCl3}$ and between 4.4 and 4.8 in DMSO. It is the same kind of group. An OH on a ring goes from 8.0 to 10.6 in one single solvent. If a table gave you one number for "OH", it would be useless. Books give a range from 1 to 5 for an alcohol, and this is an honest way to say that nobody knows. An encyclopedia says it without any number: such protons have no characteristic shift [@wikipediahnmr2026].
 
 Why does this hydrogen wander so far, when the $\ce{OCH3}$ stands still? There are two reasons, and they work together.
 
@@ -60,11 +60,11 @@ In $\ce{CDCl3}$ the OH had no time. It went from house to house, and the neighbo
 There is a second witness for this. If the OH feels the $\ce{CH2}$, the $\ce{CH2}$ must feel the OH. In record 585 this is so: the $\ce{CH2}$ at 3.40 has four lines. It has the other $\ce{CH2}$ of the chain next door *and* the OH, three hydrogens in all. In heavy water it would lose one tooth. So a drop of heavy water changes even the signals that stay. Their combs become simpler, and that is often the better clue.
 
 ::: check chk:exh-wanders
-1. An unknown in $\ce{CDCl3}$ has a broad signal at 3.1. You take half as much substance and measure again. The signal now stands at 2.4, and all others have stayed. What have you learned, and did you need heavy water for it?
+1. An unknown in $\ce{CDCl3}$ has a broad signal at 3.1. A chemist takes half as much substance and measures again. The signal now stands at 2.4, and all others have stayed. What does this tell you, and was heavy water needed for it?
 2. A friend reads, "OH at 5.3, so it is a phenol, because my table has 4 to 7 for phenols". What do you answer?
 3. In a sheet in DMSO a comb with *two* teeth stands at 4.35, with the area 1, and it leaves with heavy water. How many hydrogens live next door to this OH? Which of these three can it be: ethanol, propan-1-ol, propan-2-ol?
 :::
 
-So never hang a verdict on the place of an OH. Hang it on what the OH *does*. It leaves with heavy water. It moves when you thin the solution or warm it. It swells when water comes in. No hydrogen on carbon does any of this.
+So never hang a verdict on the place of an OH. Hang it on what the OH *does*. It leaves with heavy water. It moves when the solution becomes thinner or warmer. It swells when water comes in. No hydrogen on carbon does any of this.
 
 One word came back all the time in this section: *fast*. Fast for whom? Where is the border between "I see two" and "I see one"?

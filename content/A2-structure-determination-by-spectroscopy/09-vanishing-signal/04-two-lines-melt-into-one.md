@@ -24,11 +24,11 @@ Say that a proton stands at place A, and its signal has the frequency $\nu_\math
 Two places, 60 Hz apart, and a proton that spends half of its time in each. The rate of the jump grows from the top to the bottom. Computed with the equations of Gutowsky and Holm for lines that are 1 Hz wide without any jump. The curves are drawn to the same height, so compare only their forms.
 :::
 
-- *Slow*, 5 per second: two sharp lines at the two places. Each is a little broader than before.
+- *Slow*, 5 per second: two sharp lines at the two places. Each is broader than before.
 - *Faster*, 40 per second: the lines grow broad, and they lean to each other.
 - *The melting point*, 133 per second: the valley between them is gone. There is one flat hill.
 - *Fast*, 1000 per second: one line in the middle, still broad.
-- *Faster still*, 20 000 per second: one sharp line in the middle, at a place where no proton ever stands.
+- *Faster still*, 20,000 per second: one sharp line in the middle, at a place where no proton ever stands.
 
 ::: definition def:exh-coalescence (Coalescence) {lean="none: a definition, with nothing to prove"}
 Two signals show **coalescence** when their places are exchanged just so fast that the valley between them disappears and one hill is left. The temperature at which this happens is the coalescence temperature.
@@ -62,15 +62,17 @@ Two lines stand 60 Hz apart in the cold. In the warm tube they are just one hill
 
 ## One molecule, two lines {#sec:exh-one-molecule-two-lines}
 
-Now to your prediction. In *N*,*N*-dimethylformamide both $\ce{CH3}$ groups sit on one nitrogen atom. If the bond between C and N were a normal single bond, it would turn, as all single bonds do, some billion times in a second. The two groups would change places all the time, and you would see one line.
+Now to your prediction. In *N*,*N*-dimethylmethanamide both $\ce{CH3}$ groups sit on one nitrogen atom. If the bond between C and N were a normal single bond, it would turn, as all single bonds do, some billion times in a second. The two groups would change places all the time, and you would see one line.
 
 You see two (@fig:exh-dmf-two-lines).
 
 ::: figure fig:exh-dmf-two-lines {fig=a2-09-dmf-two-lines width=1}
-*N*,*N*-dimethylformamide in benzene at 25 °C. The two $\ce{CH3}$ groups stand at 2.38 and 1.88. The hydrogen of H-C=O stands at 7.66, on the left of the solvent. The record does not explain the small line at 1.19. Measured: record 709 of the BMRB, by Francisca Jofre, Mark Anderson, John Markley and Ravi Rapolu, 500 MHz [@bmrb2026].
+*N*,*N*-dimethylmethanamide in benzene at 25 °C. The two $\ce{CH3}$ groups stand at 2.38 and 1.88. The hydrogen of H-C=O stands at 7.66, on the left of the solvent. The record does not explain the small line at 1.19. Measured: record 709 of the BMRB, with the name *N*,*N*-dimethylformamide, by Francisca Jofre, Mark Anderson, John Markley and Ravi Rapolu, 500 MHz [@bmrb2026].
 :::
 
-So the bond between C and N does not turn freely. Why? Draw the molecule in the second way (@fig:exh-partial). The lone pair of the nitrogen atom goes into the bond to carbon, and a pair of the C=O goes to the oxygen atom. Neither of the drawings is the molecule. The molecule is one thing between both, and its C-N bond is a part of a double bond. A double bond does not turn.
+The sheet is data, and the liquids stay in the laboratory. *N*,*N*-dimethylmethanamide can burn, it is harmful on the skin and when somebody breathes it in, and it may harm an unborn child [@pubchem2026]. Benzene causes cancer of the blood [@ncibenzene2024]. Only trained people handle them, under a hood.
+
+The bond between C and N does not turn freely, then. Why? Draw the molecule in the second way (@fig:exh-partial). The lone pair of the nitrogen atom goes into the bond to carbon, and a pair of the C=O goes to the oxygen atom. Neither of the drawings is the molecule. The molecule is one thing between both, and its C-N bond is a part of a double bond. A double bond does not turn.
 
 ::: figure fig:exh-partial {fig=a2-09-partial-double-bond width=1}
 The two drawings of the molecule. In the drawing on the right the bond between C and N is a double bond. One $\ce{CH3}$ stands on the side of the oxygen atom, and the other one on the side of the hydrogen atom.
@@ -81,7 +83,7 @@ This also answers a question that you may have felt. Why should the two groups h
 A part of a double bond turns after all, if you give it enough energy. In a warmer tube the molecule crosses the hill more often. The lines grow broad, and at some temperature they melt.
 
 ::: figure fig:exh-dmf-turns {fig=a2-09-dmf-turns interactive=exh-dmf-turns width=1}
-The bond between C and N turns, and the two $\ce{CH3}$ groups change places. On the web page you turn it yourself and watch the energy. At 90 degrees the lone pair has no neighbour to help, and this is the top of the hill. The curve is a simple model with the height of @ex:exh-hill.
+The bond between C and N turns, and the two $\ce{CH3}$ groups change places. On the web page you turn it yourself and watch the energy. At 90 degrees the lone pair has no neighbour to help, and this is the top of the hill. The curve is a simple model with a height of 88 kJ/mol.
 :::
 
 ## The height of the hill {#sec:exh-height}
@@ -97,7 +99,7 @@ Mordecai Rabinovitz and Alexander Pines measured this in 1969 with great care [@
 | 119 (the lines melt) | 15.61 |
 | 128 | 29.20 |
 
-Table: The exchange of the two methyl groups in liquid *N*,*N*-dimethylformamide. Six of twelve values from the paper [@rabinovitz1969]. {#tbl:exh-dmf-rates}
+Table: The exchange of the two methyl groups in liquid *N*,*N*-dimethylmethanamide. Six of twelve values from the paper, which found $k$ and the distance of the lines together, from the whole curves [@rabinovitz1969]. {#tbl:exh-dmf-rates}
 
 A rate constant and a temperature are enough for the height of a hill. Volume P4 gives the relation in @eq:pas-height. We repeat it here:
 
@@ -106,17 +108,21 @@ $$ \Delta G^\ddagger = RT\ln\frac{k_\mathrm{B}T}{h\,k}. $$ {#eq:exh-hill}
 The higher the hill, the smaller is $k$. The factor $k_\mathrm{B}T/h$ is the number of attempts in a second, about $10^{13}$.
 
 ::: example ex:exh-hill (A hill from two methyl groups)
-The lines of *N*,*N*-dimethylformamide melt at 119 °C, and there $k = \qty{15.61}{1/s}$. How far apart were the lines, and how high is the hill?
+The lines of *N*,*N*-dimethylmethanamide melt at 119 °C. The paper has their distance at 92 °C, 9.4 Hz, and at 112.5 °C, 8.6 Hz. It shrinks a little on the way up, so we take 8.5 Hz for 119 °C. How high is the hill?
 
-*Distance.* From @eq:exh-melting-rate, $\Delta\nu = \sqrt{2} \times 15.61/\pi = \qty{7.0}{Hz}$. At 60 MHz this is 0.12 ppm.
+*Rate.* From @eq:exh-melting-rate, $k_\mathrm{c} = 2.22 \times 8.5 = \qty{18.9}{1/s}$.
 
 *Attempts.* $T = \qty{392.15}{K}$, so
 $$ \frac{k_\mathrm{B}T}{h} = \frac{\qty{1.3806e-23}{J/K} \times \qty{392.15}{K}}{\qty{6.6261e-34}{J.s}} = \qty{8.17e12}{1/s}. $$
 
-*Hill.* $\ln(8.17\times10^{12}/15.61) = 26.98$, and $RT = 8.314 \times 392.15 = \qty{3260}{J/mol}$. So
-$$ \Delta G^\ddagger = 3.260 \times 26.98 = \qty{88.0}{kJ/mol}. $$
+*Hill.* $\ln(8.17\times10^{12}/18.9) = 26.79$, and $RT = 8.314 \times 392.15 = \qty{3260}{J/mol}$. So
+$$ \Delta G^\ddagger = 3.260 \times 26.79 = \qty{87.3}{kJ/mol}. $$
 
-*Compare.* The paper has 21.0 kcal/mol at 128 °C, which is 87.9 kJ/mol. A normal single bond, as in ethane, has a hill of about 12 kJ/mol. A full C=C double bond has more than 250. The C-N bond of this molecule lies between them.
+*Compare.* The whole curves gave 15.61 per second in @tbl:exh-dmf-rates, and with this rate the hill is $3.260 \times 26.98 = \qty{88.0}{kJ/mol}$. The rule was too high by a fifth, and the hill moved by less than 1 kJ/mol.
+
+*Why is the rule off?* It asks for narrow lines without a coupling. Here the hydrogen of H-C=O splits each line a little, by 0.5 and 0.75 Hz. Our sum with these couplings gives 17 to 18 per second. So this is a part of the answer, and the rest stays open. A top that is nearly flat also looks flat to the eye.
+
+*Is it reasonable?* The paper has 21.0 kcal/mol at 128 °C, which is 87.9 kJ/mol. A normal single bond, as in ethane, has a hill of about 12 kJ/mol. A full C=C double bond has more than 250. The C-N bond of this molecule lies between them.
 :::
 
 Look at what this experiment did not need. No clock was used, and no substance was used up. In every second as many molecules turn one way as the other way. All that the chemists did was to warm a tube and look when two lines become one.
@@ -136,7 +142,7 @@ Two signals stand 1.00 ppm apart. At which rate do they melt at 100 MHz, and at 
 
 *Read it.* Let the tube have a temperature at which $k$ is 500 per second. The small magnet shows one hill. The big one shows two. The molecules are the same.
 
-*And the two methyl groups?* In record 709 they stand $0.497 \times 499.84 = \qty{248}{Hz}$ apart. They would melt at 552 per second. With the hill of @ex:exh-hill this happens near 175 °C, far above the boiling point of the liquid.
+*And the two methyl groups?* In record 709 they stand $0.497 \times 499.84 = \qty{248}{Hz}$ apart. They would melt at 552 per second. With a hill of 88 kJ/mol this happens near 175 °C, far above the boiling point of the liquid. In a closed tube the pressure would rise, so this is a calculation, and nobody does it.
 :::
 
 So nobody can say "these lines melt at 119 °C" without naming the magnet. The hill is a property of the molecule. The melting temperature belongs to the molecule *and* the instrument.
@@ -151,7 +157,7 @@ The ring flips, and each flip makes the upright hydrogens outward ones. The hill
 The rate of the flip of cyclohexane against the temperature, for a hill of 43 kJ/mol. The dashed line is the rate at which lines 29 Hz apart melt. Above it one line is seen, and under it two. Computed; the half ppm is a rounded value.
 :::
 
-In a colder tube the flips become rare. @fig:exh-chair says that at about $-66$ °C the line splits into two. The chairs were there all the time. The cold only made them stand still long enough.
+In a colder tube the flips become rare. @fig:exh-chair says that at about $-66$ °C the line splits into two. The two kinds are coupled, and this moves the point by some degrees. The chairs were there all the time. The cold only made them stand still long enough.
 
 ::: check chk:exh-rate
 @fig:exh-check-rate shows four sheets of one substance at four temperatures. In the coldest tube the two lines stand 40 Hz apart.

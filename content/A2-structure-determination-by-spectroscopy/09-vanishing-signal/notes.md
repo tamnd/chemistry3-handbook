@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Herbert Gutowsky and Charles Holm published the equations of this chapter in 1956, in a paper on two amides [@gutowsky1956]. Their instrument worked at 17.7 MHz, and the two methyl lines of *N*,*N*-dimethylformamide stood only 3.25 Hz apart. On the instrument of record 709 they stand 248 Hz apart. Both experiments see the same bond.
+Herbert Gutowsky and Charles Holm published the equations of this chapter in 1956, in a paper on two amides [@gutowsky1956]. Their instrument worked at 17.7 MHz, and the two methyl lines of *N*,*N*-dimethylmethanamide stood only 3.25 Hz apart. On the instrument of record 709 they stand 248 Hz apart. Both experiments see the same bond.
 :::
 
 ::: note {for=history}
@@ -16,7 +16,7 @@ Thirteen years later Mordecai Rabinovitz and Alexander Pines took up the same mo
 
 The drop of heavy water is used wherever people need to know which hydrogens sit on O or N. The slow swap is a tool of its own. A protein in heavy water changes the hydrogens of its N-H groups within seconds, hours or months. Those that lie deep inside, or that are held by a hydrogen bond, change late. So the clock tells which parts of the protein are open to the water.
 
-The program that weakens the water is used every day for samples from living things, because such samples are nearly all water. The people who use it know that it can weaken neighbours, too, and also hydrogens that swap with the water [@nmrzgpr2022].
+The program that weakens the water is used every day for samples from living things, because such samples are nearly all water. The people who use it know that it can also weaken hydrogens that swap with the water [@nmrzgpr2022].
 
 ## Where it goes
 

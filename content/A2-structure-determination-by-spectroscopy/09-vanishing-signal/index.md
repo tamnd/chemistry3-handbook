@@ -42,7 +42,7 @@ The answers are: the oxonium ion, $\ce{H3O+}$; 1/20 of a second, or 50 ms; outwa
 
 ## Predict
 
-*N*,*N*-dimethylformamide, $\ce{H-CO-N(CH3)2}$, has two $\ce{CH3}$ groups on one nitrogen atom. How many signals do they give at room temperature: one or two? And how many in a hot tube? Write down both numbers and a reason. @sec:exh-one-molecule-two-lines has the answer.
+*N*,*N*-dimethylmethanamide, $\ce{H-CO-N(CH3)2}$, has the old name *N*,*N*-dimethylformamide, and many bottles say DMF. It has two $\ce{CH3}$ groups on one nitrogen atom. How many signals do they give at room temperature: one or two? And how many in a hot tube? Write down both numbers and a reason. @sec:exh-one-molecule-two-lines has the answer.
 
 ::: figure fig:exh-look-first {fig=a2-09-look-here-first width=1}
 Look here first. One molecule of ethanol among molecules of heavy water, now and a moment later. Compare the two boxes atom by atom. Which hydrogen is no longer where it was? And which five are?

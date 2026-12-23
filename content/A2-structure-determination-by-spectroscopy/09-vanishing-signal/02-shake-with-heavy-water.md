@@ -42,7 +42,7 @@ A tube holds 10 mg of 2-phenylethanol in deuterated chloroform. A drop of 0.05 m
 *Share the pot.* All atoms that can swap are mixed at random. The share of H is
 $$ \frac{0.082}{0.082 + 5.5} = 0.015. $$
 
-So 1.5 percent of the signal stays, and nobody sees it in the noise. We have taken for granted here that an oxygen atom has no wish for H or for D. This is nearly true, and it is good enough for a drop.
+So 1.5 percent of the signal stays, and nobody sees it in the noise. We have taken for granted here that an oxygen atom holds H and D equally well. This is nearly true, and it is good enough for a drop.
 :::
 
 And the H? It sits in HOD now. In heavy water its line stands at 4.79 ppm [@fulmer2010]. So the drop takes one signal away and can bring another one, near 4.8 (@fig:exh-after-drop). When the solvent is chloroform, most of the water floats on it as a layer of its own.
@@ -61,7 +61,7 @@ A hydrogen on oxygen has a partner with lone pairs, and the bond between O and H
 
 | Hydrogen on | Does a drop take it? |
 | --- | --- |
-| O, as in an alcohol, a phenol or an acid | yes, as fast as you can shake |
+| O, as in an alcohol, a phenol or an acid | yes, as fast as the chemist can shake |
 | N, as in an amine | yes |
 | N beside a C=O, as in an amide | yes, but it can take minutes or hours |
 | S, as in a thiol | yes |
@@ -98,6 +98,6 @@ Benzene-1,2-diol, $\ce{C6H6O2}$, has its molecular ion at 110. After a bath in h
 The molecular ions of three substances before and after a bath in heavy water: phenol with one OH, benzene-1,2-diol with two, benzene-1,2,3-triol with three. Computed from the formulas; the small lines of $\ce{^{13}C}$ are left out, and the swap is taken as complete.
 :::
 
-Two witnesses that do not know each other now tell the same story. The proton sheet says, "one signal is gone, and its area was one". The scale says, "one unit more". When they agree, you can write down "one OH" and strike out all the ethers. The infrared is the third one: the broad hill of the O-H bond near 3300 cm⁻¹ goes to about 2400 cm⁻¹, because the heavier atom swings more slowly (Chapter 5).
+Two witnesses that do not know each other now tell the same story. The proton sheet says, "one signal is gone, and its area was one". The scale says, "one unit more". When they agree, you can write down "one OH". If the formula has only one oxygen atom, this strikes out all the ethers. With two oxygen atoms it does not: one can sit in an OH and the other one in an ether, as in vanillin. The infrared is the third one: the broad hill of the O-H bond near 3300 cm⁻¹ goes to about 2400 cm⁻¹, because the heavier atom swings more slowly (Chapter 5).
 
 But look at the DMSO strip of @fig:exh-opening once more. If the hydrogens on oxygen are such travellers, how can one of them give a sharp signal at a fixed place? And if it can, why is this place 10.26 in one record and 1.69 in another one?

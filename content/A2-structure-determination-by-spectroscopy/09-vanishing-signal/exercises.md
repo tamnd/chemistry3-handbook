@@ -46,7 +46,7 @@ Do the account for these three substances, all in heavy water. The areas are sca
 ## Two ideas at once
 
 ::: exercise exr:exh-strike-out (Strike out) {level=2 kind=data}
-Three bottles with the formula $\ce{C3H6O2}$ have lost their labels. The suspects are propanoic acid, methyl ethanoate and ethyl methanoate. Each one was measured in $\ce{CDCl3}$ and again after a drop of heavy water (@fig:exh-strike-out).
+Three sheets of substances with the formula $\ce{C3H6O2}$ have lost their names. The suspects are propanoic acid, methyl ethanoate and ethyl methanoate. Each substance was measured in $\ce{CDCl3}$ and again after a drop of heavy water (@fig:exh-strike-out).
 
 1. Which sheet changes with the drop? Whom does it strike out for this sheet, and whom for the other two?
 2. Sheet A has a wide hill far on the left before the drop. A colleague printed the sheets only from 10 to 0 ppm. What would he have seen, and which mistake lay ready for him?
@@ -86,7 +86,7 @@ Acetamide, $\ce{CH3-CO-NH2}$, has one $\ce{NH2}$ group. In DMSO it shows *two* s
 :::
 
 ::: figure fig:exh-amide-pair {fig=a2-09-problem-amide-pair width=1}
-For @exr:exh-amide-pair. The left part of three sheets of acetamide. The numbers are areas. Computed curves with places that we rounded and rates that we invented.
+For @exr:exh-amide-pair. The left part of three sheets of ethanamide (acetamide). The numbers are areas. Computed curves with places that we rounded and rates that we invented.
 :::
 
 ::: exercise exr:exh-old-bottle {level=2 kind=computation}
@@ -108,7 +108,7 @@ A ketone has a $\ce{CH2}$ beside its C=O. It lies in heavy water with a trace of
 :::
 
 ::: exercise exr:exh-three-amines {level=2 kind=data}
-Three amines have the formula $\ce{C4H11N}$ and the molecular ion 73: butan-1-amine, diethylamine and *N*,*N*-dimethylethanamine. @fig:exh-three-amines shows their ions after a bath in heavy water, in another order.
+Three amines have the formula $\ce{C4H11N}$ and the molecular ion 73: butan-1-amine, *N*-ethylethanamine (diethylamine) and *N*,*N*-dimethylethanamine. @fig:exh-three-amines shows their ions after a bath in heavy water, in another order.
 
 1. Which spectrum belongs to which amine?
 2. Do you need the proton sheets for this? What could they add?
@@ -122,7 +122,7 @@ For @exr:exh-three-amines. The molecular ions after the bath. Computed for this 
 ## Three stars
 
 ::: exercise exr:exh-too-hot {level=3 kind=data}
-Here is the whole hill of *N*,*N*-dimethylformamide in one problem. Use the six values of @tbl:exh-dmf-rates [@rabinovitz1969]. @fig:exh-too-hot shows computed sheets for five of them.
+Here is the whole hill of *N*,*N*-dimethylmethanamide in one problem. Use the six values of @tbl:exh-dmf-rates [@rabinovitz1969]. @fig:exh-too-hot shows computed sheets for five of them.
 
 1. Compute $\Delta G^\ddagger$ for 80 and for 128 °C.
 2. Compute $1/T$ and $\ln k$ for all six, and draw them on paper. What does a straight line tell you?
@@ -132,7 +132,7 @@ Here is the whole hill of *N*,*N*-dimethylformamide in one problem. Use the six 
 :::
 
 ::: figure fig:exh-too-hot {fig=a2-09-problem-too-hot width=1}
-For @exr:exh-too-hot. The two $\ce{CH3}$ signals at 60 MHz, 7.0 Hz apart, for five rates of the table. Computed for lines of 0.5 Hz.
+For @exr:exh-too-hot. The two $\ce{CH3}$ signals at 60 MHz for five rates of the table. Computed for a distance of 8.5 Hz, with the couplings and the width of the paper. In the calculation a valley of 5 percent is left at 119 °C.
 :::
 
 ::: exercise exr:exh-unequal {level=3 kind=derivation}

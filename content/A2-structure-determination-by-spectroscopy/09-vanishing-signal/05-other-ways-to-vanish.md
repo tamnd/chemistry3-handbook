@@ -10,7 +10,7 @@ You can now explain one kind of missing signal: the hydrogen has swapped with th
 Five hiding places, and the test that opens each of them.
 :::
 
-**Under another line.** Two signals at one place look like one. In heavy water everything between 4.7 and 4.9 lies under the line of HOD. The test is another solvent or a stronger magnet. The area helps, too: a signal that is too large has a guest.
+**Under another line.** Two signals at one place look like one. In heavy water everything between about 4.6 and 4.9 lies under the line of HOD or in its feet. The test is another solvent or a stronger magnet. The area helps, too: a signal that is too large has a guest.
 
 **Outside the window.** Somebody chose where the sheet begins and where it ends. A sheet from 0 to 10 ppm shows no acid, because the hydrogen of a $\ce{COOH}$ often stands near 12. The test is easy: look at the numbers at both ends of the axis, and ask for a wider sheet.
 
@@ -70,7 +70,7 @@ From "something is missing" to a reason. Start with the account. Only then ask w
 3. *If O or N is left over*, think of a swap. Was the solvent heavy water? Then the sheet cannot say anything about OH, whether it is there or not.
 4. *Raise the scale.* Look for low hills, above all on the left.
 5. *Look at the areas.* Is one signal too large? Is the total too small everywhere?
-6. *Change one thing.* Another solvent, another temperature, another magnet. A real absence stays. A hidden signal comes out.
+6. *Change one thing.* Another solvent, another temperature, another magnet. A real absence stays. A hidden signal often comes out.
 
 If all six steps leave the signal missing, then write it down, together with the tests that you made. "No signal of an aldehyde between 9 and 10.5 in $\ce{CDCl3}$; the $\ce{CH3}$ signals are a hundred times above the noise." This sentence is worth much more than "no aldehyde". Another person can check it.
 
