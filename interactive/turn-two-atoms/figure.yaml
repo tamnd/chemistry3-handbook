@@ -1,0 +1,48 @@
+# I1, chapter 13. Calomel, Hg2Cl2, to turn: one piece of four atoms in a line, or this piece with its eight neighbours in the crystal.
+# Hg-Hg 252.6 pm (refs/kars2012.yaml), Hg-Cl 243 pm (refs/wikipediacalomel2026.yaml), cell a = 447.95, c = 1090.54 pm, body centred
+# (refs/handbookcalomel.yaml). The still picture is figs/I1/i1-13-three-metals.py, two-atoms-one-ion.
+uses: space
+inputs:
+  - key: around
+    label: {en: "Show: 0 one piece, 1 its neighbours too", vi: "Hiển thị: 0 một mẩu, 1 cả các mẩu lân cận"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 24
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: bond
+    label: {en: "Between the two joined mercury atoms", vi: "Giữa hai nguyên tử thủy ngân liên kết với nhau"}
+    unit: "pm"
+    digits: 0
+  - key: next
+    label: {en: "To the nearest mercury atom of another piece", vi: "Tới nguyên tử thủy ngân gần nhất của mẩu khác"}
+    unit: "pm"
+    digits: 0
+  - key: count
+    label: {en: "Atoms in the picture", vi: "Số nguyên tử trong hình"}
+    digits: 0
+say:
+  one:
+    en: "Four atoms on one line: chlorine, mercury, mercury, chlorine. The thick stick is the bond between the two metal atoms."
+    vi: "Bốn nguyên tử trên một đường thẳng: chlorine, thủy ngân, thủy ngân, chlorine. Thanh đậm là liên kết giữa hai nguyên tử kim loại."
+  crowd:
+    en: "The pieces stand side by side, and all point the same way. Mercury atoms of different pieces are much farther apart than the two of a pair."
+    vi: "Các mẩu đứng cạnh nhau và cùng hướng về một phía. Nguyên tử thủy ngân của các mẩu khác nhau cách nhau xa hơn nhiều so với hai nguyên tử của một cặp."
+# By hand: the next atom is 447.95/sqrt(2) = 316.75 pm to the side and 1090.54/2 - 252.6 = 292.67 pm up; the root of the squares is 431.26 pm.
+checks:
+  - in: {around: 0, turn: 24, tilt: 12}
+    out: {bond: 252.6, next: 431.2601652714982, count: 4, say: one}
+  - in: {around: 1, turn: 24, tilt: 12}
+    out: {bond: 252.6, next: 431.2601652714982, count: 36, say: crowd}

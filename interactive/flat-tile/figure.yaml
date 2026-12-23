@@ -22,27 +22,27 @@ inputs:
     start: 16
 readout:
   - key: tile
-    label: {en: "Change on the flat tile", vi: "Biến thiên trên miếng phẳng"}
+    label: {en: "Change on the flat tile", vi: "Độ biến thiên trên viên gạch phẳng"}
     unit: "mbar"
     digits: 1
   - key: sheet
-    label: {en: "Change on the sheet", vi: "Biến thiên trên mặt cong"}
+    label: {en: "Change on the sheet", vi: "Độ biến thiên trên mặt cong"}
     unit: "mbar"
     digits: 1
   - key: extra
-    label: {en: "The tile gives too much by", vi: "Miếng phẳng cho dư"}
+    label: {en: "The tile gives too much by", vi: "Viên gạch cho dư"}
     unit: "%"
     digits: 1
 say:
   large:
     en: "With a step like this the sheet bends away from the tile. Make the step smaller."
-    vi: "Với bước lớn như vậy, mặt cong uốn ra khỏi miếng phẳng. Hãy thu nhỏ bước."
+    vi: "Với bước lớn như vậy, mặt cong rời xa viên gạch phẳng. Hãy chọn bước nhỏ hơn."
   medium:
     en: "The gap closes. Half the step has half the error in percent, and a quarter of it in millibar."
-    vi: "Khe hở khép lại. Bước nhỏ đi một nửa thì sai số tính theo phần trăm còn một nửa, tính theo milibar còn một phần tư."
+    vi: "Khoảng hở khép lại. Bước nhỏ đi một nửa thì sai số tính theo phần trăm còn một nửa, tính theo milibar còn một phần tư."
   small:
     en: "You can hardly see the gap. For small steps the two slopes are enough."
-    vi: "Bạn gần như không còn thấy khe hở. Với bước nhỏ, hai độ dốc là đủ."
+    vi: "Bạn gần như không còn thấy khoảng hở. Với bước nhỏ, hai độ dốc là đủ."
 # By hand: the tile gives s x (10 x 4.15723 - 62.35847) mbar; the sheet gives this times 20/(20 + s), and so the tile is 5 s percent too much.
 checks:
   - in: {s: 10, turn: 152, tilt: 16}

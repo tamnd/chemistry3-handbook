@@ -1,0 +1,16 @@
+key: beusen2016
+type: article
+authors: [Arthur H. W. Beusen, Alexander F. Bouwman, Ludovicus P. H. Van Beek, José M. Mogollón, Jack J. Middelburg]
+title: "Global riverine N and P transport to ocean increased during the 20th century despite increased retention along the aquatic continuum"
+journal: "Biogeosciences"
+volume: 13
+number: "8"
+pages: "2441-2451"
+year: 2016
+doi: 10.5194/bg-13-2441-2016
+url: "https://bg.copernicus.org/articles/13/2441/2016/"
+accessed: 2026-12-23
+open: true
+note: "Only the abstract was read. The numbers come from a model: nitrogen from 19 to 37 and phosphorus from 2 to 4 million t a year between 1900 and 2000."
+uses:
+  I1/14: "Nitrogen and phosphorus in rivers before and after a century."

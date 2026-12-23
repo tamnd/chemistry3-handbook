@@ -1,0 +1,14 @@
+key: huckel1931
+type: article
+authors: [Erich Hückel]
+title: "Quantentheoretische Beiträge zum Benzolproblem"
+journal: Zeitschrift für Physik
+volume: 70
+number: "3-4"
+year: 1931
+pages: 204-286
+doi: 10.1007/bf01339530
+open: false
+note: "We read only the record of the paper."
+uses:
+  Q1/12: "The year and the length of the paper with which the method began."
