@@ -77,7 +77,7 @@ Bốn ester và mùi của chúng. Nhát cắt là nét đứt. Phía có màu l
 
 Mùi lộc đề xanh (wintergreen) trong @fig:grp-four-esters là mùi của một số loại dầu xoa bóp cho cơ bắp đau mỏi. Nuốt phải thì nó là chất độc. Chưa đến một thìa cà phê ester nguyên chất, bán dưới tên dầu lộc đề xanh (oil of wintergreen), có thể làm chết một em nhỏ [@pubchem2026]. Vì thế những tuýp hay chai như vậy phải để ở nơi không em nhỏ nào với tới. Phía acid của ester này có một vòng. Tên cũ của nó, methyl salicylate, cũng dựng theo cách ấy: *methyl* là phần gắn vào oxygen, *salicylate* là acid.
 
-Vậy đuôi *-oate* có nói gì với cái mũi của bạn không? Có, một chút. Nhiều ester nhỏ có mùi trái cây [@pubchem2026], và người pha chế nước hoa đọc thấy *-oate* thì chờ đợi một mùi ngọt ngào. Nhưng benzocaine, chất làm tê cổ họng đang đau, và các paraben, chất giữ cho kem bôi khỏi hỏng, cũng là ester. Cái đuôi cho biết các nguyên tử nối với nhau ra sao ở một chỗ. Còn phân tử có lọt vừa vào mũi bạn hay không thì phụ thuộc vào cả phân tử.
+Vậy đuôi *-oate* có nói gì với cái mũi của bạn không? Có, một chút. Nhiều ester nhỏ có mùi trái cây [@pubchem2026], và người pha chế nước hoa đọc thấy *-oate* thì nghĩ ngay đến một mùi ngọt ngào. Nhưng benzocaine, chất làm tê cổ họng đang đau, và các paraben, chất giữ cho kem bôi khỏi hỏng, cũng là ester. Cái đuôi cho biết các nguyên tử nối với nhau ra sao ở một chỗ. Còn phân tử có lọt vừa vào mũi bạn hay không thì phụ thuộc vào cả phân tử.
 
 ## Xà phòng là một muối {#sec:grp-soap}
 
