@@ -10,3 +10,5 @@ pages: 1021-1047
 doi: 10.1063/1.2183324
 open: true
 note: One formula for ice from 0 K to the melting point, fitted to the measurements of a century, with tables of the heat capacity, the entropy and the melting enthalpy. The National Institute of Standards and Technology has a free copy.
+uses:
+  P3/05: "The heat capacity of ice from 0 K and the rest of 3.4 J/(mol K) (section 3)."
