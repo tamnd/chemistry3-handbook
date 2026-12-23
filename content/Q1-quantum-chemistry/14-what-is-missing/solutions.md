@@ -68,7 +68,7 @@ title: Solutions
 
 *(b)* By 49, 62 and 68.
 
-*(c)* The first two.
+*(c)* From 4 to 36, a factor of 9. It is smaller, because there are fewer empty orbitals to go to.
 
 *(d)* No, it grows slowly. For a long row it comes close to a fixed number. This is what "multiplied by about the same factor" means in @rule:mis-growth.
 :::

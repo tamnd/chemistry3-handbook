@@ -2,7 +2,7 @@
 title: Two kinds of missing
 ---
 
-Two people share a small kitchen. Each of them cooks where the other one is not standing at the moment. Nobody has to plan that. Now two people share one bicycle, and one of them wants to go north and the other one south. They cannot settle this by stepping aside. They have to decide.
+Two people share a small kitchen. Each of them cooks where the other one is not standing at the moment. Nobody has to plan that. Now two people share one bicycle, and one of them has to go north and the other one south. They cannot settle this by stepping aside. They have to decide.
 
 Electrons know both situations. What a determinant leaves out comes in two kinds, and they need two different cures.
 
@@ -16,7 +16,7 @@ The chance for the second electron of helium on a line through the nucleus, when
 
 The best determinant does not care about the mark. Its curve is as high on the one side of the nucleus as on the other. The better curve is lower on the side of the first electron and higher on the far side. At the mark itself more than a third of the chance is gone. At the same distance on the far side the chance is 14 percent larger. Yet it is the same hill at nearly the same place.
 
-This is dodging. It goes on in each atom and each molecule at every moment, between all pairs. The picture of the determinant is right in outline, and a very large number of tiny changes makes it better. Its cost is what @sec:mis-count-pairs has counted, 1 to 2 eV for each pair.
+This is dodging. It goes on in each atom and each molecule at every moment, between all pairs. The picture of the determinant is right in outline, and a huge number of tiny changes makes it better. Its cost is what @sec:mis-count-pairs has counted, 1 to 2 eV for each pair.
 
 ## Electrons that must decide {#sec:mis-must-decide}
 

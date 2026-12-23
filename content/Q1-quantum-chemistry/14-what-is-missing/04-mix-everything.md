@@ -70,7 +70,7 @@ When the molecule and the set grow together, $D$ is *multiplied* by about the sa
 *The question.* How many determinants does one water molecule have in the set cc-pVDZ, with 24 functions? And two molecules?
 
 *The calculation.* There are 10 electrons, so
-$$ \binom{24}{5} = \frac{24 \times 23 \times 22 \times 21 \times 20}{5 \times 4 \times 3 \times 2 \times 1} = 42\,504, \qquad D = 42\,504^2 = 1.8 \times 10^{9} . $$
+$$ \binom{24}{5} = \frac{24 \times 23 \times 22 \times 21 \times 20}{5 \times 4 \times 3 \times 2 \times 1} = 42{,}504, \qquad D = 42{,}504^2 = 1.8 \times 10^{9} . $$
 For two molecules with 20 electrons and 48 functions
 $$ D = \binom{48}{10}^2 = (6.54 \times 10^{9})^2 = 4.3 \times 10^{19} . $$
 

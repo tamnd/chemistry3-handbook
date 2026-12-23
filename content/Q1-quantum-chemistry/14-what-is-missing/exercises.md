@@ -12,7 +12,7 @@ The three electrons of a lithium atom cost 5.392, 75.640 and 122.454 eV, one aft
 - *(a)* What is the measured energy of the whole atom, in $E_\mathrm{h}$?
 - *(b)* How large is the rest, in eV? How many percent of the whole is it?
 - *(c)* Helium has a rest of 1.14 eV. Why does the third electron add so little?
-- *(d)* You used a measured energy, and @def:mis-correlation-energy wants the exact one without relativity. For lithium the difference is about 0.02 eV. Does it matter here?
+- *(d)* You used a measured energy, and @def:mis-correlation-energy asks for the exact one without relativity. For lithium the difference is about 0.02 eV. Does it matter here?
 :::
 
 ::: exercise exr:mis-dodge-or-decide {level=1 kind=context}
@@ -30,7 +30,7 @@ Half of the electrons are up and half are down.
 
 - *(a)* How many determinants are there for 2 electrons in 4 orbitals, for 4 in 8, for 6 in 12, and for 8 in 16?
 - *(b)* By which factor does the number grow from each case to the next?
-- *(c)* Two of these cases stand in @fig:mis-ways-to-place. Which ones?
+- *(c)* The two cases of @fig:mis-ways-to-place have only as many orbitals as electrons. By which factor does the number grow from the one to the other? Is it larger or smaller than your factors, and why?
 - *(d)* Does the factor itself stay the same?
 :::
 

@@ -11,7 +11,7 @@ assert 0.0049 < REST / WHOLE < 0.0051 and 0.0033 < BOND / WHOLE < 0.0034
 
 
 @figure("q1-14-one-percent-is-a-bond", size=(FULL, H), kind="graph",
-        alt="Left a tall grey bar, the whole energy of nitrogen, 2981 electronvolts, with a hair-thin red strip at its top. Two thin lines lead to the right, where the strip is 200 times as high: the rest, 15 electronvolts. Beside it stands the bond with 9.9 electronvolts, clearly shorter.".replace(", clearly shorter", ", two thirds as high"))
+        alt="Left a tall grey bar, the whole energy of nitrogen, 2981 electronvolts, with a hair-thin red strip at its top. Two thin lines lead to the right, where the strip is 200 times as high: the rest, 15 electronvolts. Beside it stands the bond with 9.9 electronvolts, two thirds as high.")
 def one_percent(c):
     page(c, FULL, H)
     y, h = 0.95, 5.7

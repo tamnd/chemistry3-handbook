@@ -16,7 +16,7 @@ Heitler and London began in 1927 at the other end: with two atoms and one electr
 
 All calculations of this chapter were made for this book with the program PySCF, and most of them are in `data/Q1/bonds-hf`. A program compares the printed numbers with the tables, and no person has done so yet.
 
-- *One determinant* means equal orbitals for both spins in a molecule, and orbitals that may differ in an atom. The energy of an atom has no correction for the spin that is not quite pure then.
+- *One determinant* means equal orbitals for both spins in a molecule, and orbitals that may differ in an atom. The energy of an atom has no correction for the spin that is not fully pure then.
 - *Coupled clusters* means single and double changes and an estimate of the triple ones, called CCSD(T). For the bonds the inner electrons do not take part. For the rest of an atom they do.
 - *All configurations* are all that the named set can make. For two electrons this is easy. For water the set 6-31G is small, and its energy is far from the exact one.
 - The *measured depths* are the heats of formation at 25 °C [@cox1989], brought to 0 K, plus the lowest vibration [@huberherzberg2026]. The separate atoms of oxygen, fluorine, carbon and chlorine have several levels close together because of their spins. We did not correct for them. This changes a depth by some hundredths of an electronvolt.

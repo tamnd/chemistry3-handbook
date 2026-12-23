@@ -20,13 +20,13 @@ Three ways on from the best determinant. Q2 asks how good it can get and at whic
 Ask two things. *Are pairs broken?* If not, a length, a shape or a vibration can come from one determinant (Q2) or from the density (Q4). If yes, you need the rest, and Q3 or Q4 has it. *Do electrons have to decide?* If so, begin with more than one determinant (Q3).
 :::
 
-There is one reason why the configurations come in such numbers, and you have seen it in helium. Put one electron at a place and let the other one pass by. The exact function has a sharp point downward where they meet, a kink (@sec:hli-distance). Orbitals are smooth there. To build a kink from smooth curves you need very many of them (@fig:mis-cusp-of-two-electrons).
+There is one reason why the configurations come in such numbers, and you have seen it in helium. Put one electron at a place and let the other one pass by. The exact function has a sharp point downward where they meet, a kink (@sec:hli-distance). Orbitals are smooth there. To build a kink from smooth curves you need a great many of them (@fig:mis-cusp-of-two-electrons).
 
 ::: figure fig:mis-cusp-of-two-electrons {fig=q1-14-cusp-of-two-electrons width=1}
 The function of helium when both electrons are 0.5 bohr from the nucleus, against the angle between them. Four sets with more and more kinds of functions, from only s to s, p, d, f and g. They come nearer to a kink at 0° and never reach it. Computed.
 :::
 
-It is like a corner that you want to build from round stones. Smaller and smaller stones make it better, and no number of them makes it sharp. The cure is old: put the distance $r_{12}$ into the function itself, as Hylleraas did for helium (Chapter 8). Volume Q3 does it for molecules.
+It is like a corner that you build from round stones. Smaller and smaller stones make it better, and no number of them makes it sharp. The cure is old: put the distance $r_{12}$ into the function itself, as Hylleraas did for helium (Chapter 8). Volume Q3 does it for molecules.
 
 ## Two sets of orbitals, one molecule {#sec:mis-same-density}
 
@@ -58,7 +58,7 @@ So the question "which orbitals are the right ones?" has no answer, as long as y
 
 ## An honest answer {#sec:mis-honest}
 
-In 2004 a paper had the title "Tomographic imaging of molecular orbitals" [@itatani2004]. Nitrogen molecules were turned into one direction and hit with very short flashes of light. From the light that came back, the authors computed a picture that looks like the highest orbital of nitrogen, with its hills and its nodes. Was an orbital photographed?
+In 2004 a paper had the title "Tomographic imaging of molecular orbitals" [@itatani2004]. Nitrogen molecules were turned into one direction and hit with short flashes of laser light. From the light that came back, the authors computed a picture that looks like the highest orbital of nitrogen, with its hills and its nodes. Was an orbital photographed?
 
 The measurement is real, and so is the picture. But think of what was measured. An electron left the molecule and came back. Such an experiment compares *two states*: the molecule with 14 electrons, and the ion with 13. The function that connects the two has the form of one orbital, nearly. It has a name of its own, and it exists for the exact states also, where no determinant is left. Truhlar and four other authors say it plainly: what is seen in such experiments are not the orbitals of a determinant, but these functions between two states [@truhlar2019]. Krylov has written a whole article on how useful they are [@krylov2020].
 
