@@ -106,10 +106,10 @@ Hai điều mà ta đã bỏ qua cho đến giờ. Thứ nhất là số nguyên
 Cái gì làm một nguyên tử mềm? Hãy nhìn vào tổng. Các tử số lớn lên khi đám mây rộng, vì ở đó $z$ lớn. Các mẫu số nhỏ khi mức trống đầu tiên ở gần. Những nguyên tử lớn có một electron được giữ lỏng lẻo thì có cả hai.
 
 ::: figure fig:nud-softness {fig=q1-09-size-and-softness width=1}
-Mười nguyên tử với độ phân cực hoá của chúng. Cạnh của mỗi khối lập phương là căn bậc ba của thể tích. Helium là nguyên tử cứng nhất trong số đó, và potassium (kali) mềm hơn 200 lần. Các giá trị lấy từ cơ sở dữ liệu của bài thực hành với số liệu.
+Mười nguyên tử với độ phân cực hoá của chúng. Cạnh của mỗi khối lập phương là căn bậc ba của thể tích. Helium là nguyên tử cứng nhất trong số đó, và kali (potassium) mềm hơn 200 lần. Các giá trị lấy từ cơ sở dữ liệu của bài thực hành với số liệu.
 :::
 
-@fig:nud-softness cho thấy điều này đi xa đến đâu. Helium có 0,21 Å³, và potassium có 43 Å³. Hãy nhìn hai hàng xóm argon (agon) và potassium. Thêm một electron và thêm một proton, và độ mềm tăng 26 lần. Electron mới ở xa bên ngoài và được giữ yếu, và nó làm gần hết việc nghiêng.
+@fig:nud-softness cho thấy điều này đi xa đến đâu. Helium có 0,21 Å³, và kali có 43 Å³. Hãy nhìn hai hàng xóm argon (agon) và kali. Thêm một electron và thêm một proton, và độ mềm tăng 26 lần. Electron mới ở xa bên ngoài và được giữ yếu, và nó làm gần hết việc nghiêng.
 
 ::: figure fig:nud-neighbours {fig=q1-09-why-the-neighbours-attract width=1}
 Hai nguyên tử không có điện tích. Vào một khoảnh khắc, đám mây bên trái nghiêng, và trường của nó làm đám mây kia nghiêng theo. Hai đám mây hay nghiêng về cùng một phía hơn mức ngẫu nhiên.

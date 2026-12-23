@@ -113,7 +113,7 @@ $$ \frac{h}{2\pi}\int_{-w/2}^{w/2}\cos2\varphi\,\mathrm{d}\varphi = \frac{h}{2\p
 
 *(c)* Theo các đơn vị của nguyên tử có muon, bán kính lớn hơn 185,84 lần, nên $R^2$ tăng theo bình phương, và đơn vị năng lượng tăng thêm một lần nữa. Thừa số là $185{,}84^3 = 6{,}4\times10^6$. Độ dời là 0,029 eV, còn bản thân mức nằm ở −2528 eV.
 
-*(d)* Hãy so độ dời với mức. Nó là một phần $3\times10^{-10}$ ở hydrogen và $1{,}2\times10^{-5}$ ở nguyên tử có muon. Muon ở gần proton hơn nhiều và cảm thấy kích thước của nó mạnh hơn nhiều. Vì thế có thể đọc kích thước ấy từ phổ của nó chính xác hơn.
+*(d)* Hãy so độ dời với mức. Độ dời bằng $3\times10^{-10}$ lần mức ở hydrogen, và bằng $1{,}2\times10^{-5}$ lần mức ở nguyên tử có muon. Muon ở gần proton hơn nhiều và cảm thấy kích thước của nó mạnh hơn nhiều. Vì thế có thể đọc kích thước ấy từ phổ của nó chính xác hơn.
 :::
 
 ::: solution exr:nud-charge-near-argon

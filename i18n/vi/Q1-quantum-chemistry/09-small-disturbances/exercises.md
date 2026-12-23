@@ -74,7 +74,7 @@ Cho đến giờ, proton là một điểm. Một proton thật là một quả 
 
 - *(a)* Đám mây của 1s có mật độ $1/\pi$ ở hạt nhân, tính theo $a_0^{-3}$. Electron ở trong quả cầu với xác suất bao nhiêu?
 - *(b)* Hãy chứng tỏ rằng bậc một là $\tfrac25R^2$, và tính nó theo eV. Mức đi lên hay đi xuống?
-- *(c)* Muon là một người anh nặng của electron. Trong một nguyên tử gồm một proton và một muon, mọi chiều dài nhỏ hơn 185,84 lần và mọi năng lượng lớn hơn 185,84 lần. Ở đó độ dời lớn bao nhiêu?
+- *(c)* Muon là một người anh nặng cân của electron. Trong một nguyên tử gồm một proton và một muon, mọi chiều dài nhỏ hơn 185,84 lần và mọi năng lượng lớn hơn 185,84 lần. Ở đó độ dời lớn bao nhiêu?
 - *(d)* Vì sao những nhà vật lí muốn biết kích thước của proton lại chịu khó làm việc với muon?
 :::
 

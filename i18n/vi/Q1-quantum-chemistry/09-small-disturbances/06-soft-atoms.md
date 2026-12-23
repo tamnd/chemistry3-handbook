@@ -30,7 +30,7 @@ Bảng có độ phân cực hoá của mười nguyên tử [@cccbdbpolarizabil
 | Zn | 5,75 | 9,394 |
 
 1. *Đoán trước đã.* Hãy che cột giữa lại. Xếp mười nguyên tử từ cứng đến mềm, chỉ theo cột cuối. Rồi nhìn xem. Bao nhiêu nguyên tử đứng sai chỗ?
-2. *Làm ra một chiều dài.* Hãy lấy căn bậc ba của mỗi độ phân cực hoá. Với hydrogen, đó là 0,874 Å, hay 87 pm. Hãy tính cho helium, xenon và potassium. So với những gì bạn biết về kích thước của các nguyên tử này.
+2. *Làm ra một chiều dài.* Hãy lấy căn bậc ba của mỗi độ phân cực hoá. Với hydrogen, đó là 0,874 Å, hay 87 pm. Hãy tính cho helium, xenon và kali. So với những gì bạn biết về kích thước của các nguyên tử này.
 3. *Vẽ.* Hãy vẽ logarit của độ phân cực hoá theo logarit của năng lượng ion hoá. Bạn có thể dùng @fig:nud-lab-plot và chỉ vẽ thêm đường thẳng.
 4. *Đọc độ dốc.* Khi logarit của năng lượng tăng thêm một, logarit của độ phân cực hoá giảm bao nhiêu?
 5. *Thử một công thức.* Nếu bạn đặt năng lượng ion hoá vào mẫu số của bậc hai và không làm gì khác, bạn dự đoán độ dốc −1. Nếu kích thước của nguyên tử cũng do năng lượng quyết định, như ở các nguyên tử giống hydrogen, nơi một chiều dài tỉ lệ với $1/\sqrt{E_\mathrm{i}}$, bạn dự đoán −2. Bạn tìm thấy gì?
@@ -43,15 +43,15 @@ Mười nguyên tử của bài thực hành, trên các thang logarit. Hai đư
 
 ## So sánh
 
-- *Thứ tự.* Theo năng lượng ion hoá: He, Ne, Ar, Kr, H, Xe, Zn, Li, Na, K. Theo độ phân cực hoá: He, Ne, H, Ar, Kr, Xe, Zn, Na, Li, K. Chỉ có hydrogen ở xa chỗ của nó, còn lithium (liti) và sodium (natri) đổi chỗ cho nhau vì 1 phần trăm.
-- *Các chiều dài.* Helium 59 pm, hydrogen 87 pm, xenon 159 pm, potassium 351 pm. Đó là những chiều dài cỡ kích thước của một nguyên tử. Căn bậc ba của một độ mềm là một kích thước, dù chưa ai đặt thước vào đó.
+- *Thứ tự.* Theo năng lượng ion hoá: He, Ne, Ar, Kr, H, Xe, Zn, Li, Na, K. Theo độ phân cực hoá: He, Ne, H, Ar, Kr, Xe, Zn, Na, Li, K. Chỉ có hydrogen ở xa chỗ của nó, còn lithium (liti) và natri (sodium) đổi chỗ cho nhau vì 1 phần trăm.
+- *Các chiều dài.* Helium 59 pm, hydrogen 87 pm, xenon 159 pm, kali 351 pm. Đó là những chiều dài cỡ kích thước của một nguyên tử. Căn bậc ba của một độ mềm là một kích thước, dù chưa ai đặt thước vào đó.
 - *Độ dốc.* Một đường thẳng đi giữa cả mười điểm có độ dốc −2,9. Vậy không dự đoán nào trong hai dự đoán đơn giản là đúng. Năng lượng ở mẫu số cho một luỹ thừa, kích thước của đám mây cho luỹ thừa thứ hai, và còn thừa ra một luỹ thừa thứ ba.
-- *Luỹ thừa thứ ba ở đâu?* Ở số electron tham gia. Hydrogen có một electron để nghiêng, và helium có hai. Xenon có tám ở lớp vỏ ngoài và nhiều hơn nữa ở phía sau. Hãy nhân năng lượng trở lại và nhìn $\alpha_\mathrm{p}E_\mathrm{i}^2$ tính bằng Å³ eV²: 123 với H, 126 với He, nhưng 413 với argon, 589 với xenon và 818 với potassium. Các nguyên tử ở cuối danh sách có nhiều thứ để cho hơn mức mà một con số nói được.
+- *Luỹ thừa thứ ba ở đâu?* Ở số electron tham gia. Hydrogen có một electron để nghiêng, và helium có hai. Xenon có tám ở lớp vỏ ngoài và nhiều hơn nữa ở phía sau. Hãy nhân năng lượng trở lại và nhìn $\alpha_\mathrm{p}E_\mathrm{i}^2$ tính bằng Å³ eV²: 123 với H, 126 với He, nhưng 413 với argon, 589 với xenon và 818 với kali. Các nguyên tử ở cuối danh sách có nhiều thứ để cho hơn mức mà một con số nói được.
 - *Hydrogen thì lạ.* Trang nguồn gọi danh sách của mình là "thực nghiệm". Nhưng 0,667 Å³ chính là $\tfrac92a_0^3$ của @eq:nud-hydrogen, đúng đến mọi chữ số. Vì thế chúng tôi coi nó là một giá trị của lí thuyết. Trang ấy không nói như vậy, và chúng tôi chưa mở bộ sưu tập cũ mà nó nêu tên. Trước khi so một lí thuyết với một phép đo, hãy xem phép đo ấy có phải là phép đo không.
 
 ## Bài thực hành này không cho thấy điều gì?
 
-Mười điểm và một đường thẳng chưa phải là một định luật. Chúng tôi đã chọn những nguyên tử có lớp vỏ đầy hoặc có một electron ở ngoài, và zinc (kẽm). Các giá trị của hydrogen, lithium và potassium đến từ một bộ sưu tập cũ hơn bảy giá trị còn lại. Nguồn của chúng tôi không cho độ bất định của từng giá trị. Nếu bạn muốn đi tiếp, hãy lấy thêm mười nguyên tử nữa từ trang nguồn và vẽ chúng bằng một dấu khác. Chúng có theo cùng một đường thẳng không?
+Mười điểm và một đường thẳng chưa phải là một định luật. Chúng tôi đã chọn những nguyên tử có lớp vỏ đầy hoặc có một electron ở ngoài, và kẽm (zinc). Các giá trị của hydrogen, lithium và kali đến từ một bộ sưu tập cũ hơn bảy giá trị còn lại. Nguồn của chúng tôi không cho độ bất định của từng giá trị. Nếu bạn muốn đi tiếp, hãy lấy thêm mười nguyên tử nữa từ trang nguồn và vẽ chúng bằng một dấu khác. Chúng có theo cùng một đường thẳng không?
 
 ## Hãy đổi một điều
 

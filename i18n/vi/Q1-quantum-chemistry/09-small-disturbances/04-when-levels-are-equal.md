@@ -83,7 +83,7 @@ Năm 1913 không ai tính được điều này. Paul Epstein tìm ra công th�
 
 Trong một nguyên tử hydrogen thật, 2s và 2p có bằng nhau không? Không, nếu tính đến chữ số cuối cùng. Các bảng của NIST đặt mức 2p thấp nhất ở dưới 2s 0,035 cm⁻¹, và mức 2p kia ở trên nó 0,33 cm⁻¹ [@kramida2024]. Phương trình của Chương 5 bỏ qua thuyết tương đối và vài hiệu ứng nhỏ hơn nữa, và đây là chỗ chúng lộ ra. Các khoảng chênh ấy bé tí so với độ ghép của @ex:nud-second-level, 12,8 cm⁻¹. Vậy trường thắng, và sự tách đi theo đường thẳng.
 
-Trong một trường *yếu* thì ngược lại. Nếu độ ghép nhỏ hơn khoảng chênh nhiều, mỗi mức cảm thấy trường dưới dạng bình phương. Ranh giới ở đâu? Nó nằm ở chỗ độ ghép $3F$ lớn bằng khoảng chênh 0,33 cm⁻¹. Đó là ở chừng $3\times10^5$ V/m. Dưới nó là các parabol, trên nó là các đường thẳng, và ở giữa là cả ma trận (@fig:nud-gap-closes).
+Trong một trường *yếu* thì ngược lại. Nếu độ ghép nhỏ hơn khoảng chênh nhiều, mỗi mức cảm thấy trường dưới dạng bình phương. Ranh giới ở đâu? Nó nằm ở chỗ độ ghép $3F$ lớn bằng khoảng chênh 0,33 cm⁻¹. Đó là ở chừng $3\times10^5$ V/m. Dưới nó là các parabol, trên nó là các đường thẳng, và ở giữa thì phải dùng ma trận đầy đủ (@fig:nud-gap-closes).
 
 Vậy "bằng nhau" không phải là một tính chất của hai mức. Nó là một phép so sánh: *chúng có ở gần nhau hơn tầm với của nhiễu loạn không?* Nếu có, hãy đặt cả hai vào chung một ma trận. Nếu không thì bậc hai là đủ tốt. Trong một bài toán, bạn có thể làm cả hai việc: các trạng thái gần nhau vào một ma trận nhỏ, mọi trạng thái ở xa thì theo @law:nud-second-order.
 

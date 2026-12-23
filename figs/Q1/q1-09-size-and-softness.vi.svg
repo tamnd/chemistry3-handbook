@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure q1-09-size-and-softness from figs/Q1/q1-09-size-and-softness.py, function soft; fig:nud-softness -->
-<metadata id="m3-figure">{"name": "q1-09-size-and-softness", "source": "figs/Q1/q1-09-size-and-softness.py", "function": "soft", "labels": ["fig:nud-softness"], "sha256": "308606383629915158b23bb881a253b02f7cd9187c021d65371baf7f6db5e2ae", "kind": "drawing", "sidecar": "e958b64d02445c8a196005781814dbfe3b5c4ed649476ddc83ea7258058312e8", "alt": "Ten cubes in a row, from small to large: He 0.21, Ne 0.38, H 0.67, Ar 1.66, Kr 2.50, Xe 4.0, Zn 5.8, Na 24, Li 24 and K 43 cubic angstrom. The cube of helium is tiny, that of potassium has six times its edge."}</metadata>
+<metadata id="m3-figure">{"name": "q1-09-size-and-softness", "source": "figs/Q1/q1-09-size-and-softness.py", "function": "soft", "labels": ["fig:nud-softness"], "sha256": "308606383629915158b23bb881a253b02f7cd9187c021d65371baf7f6db5e2ae", "kind": "drawing", "sidecar": "15502e1dac92601badb76804f00c468a09bf40a3603bda0842e11a9d408faec0", "alt": "Ten cubes in a row, from small to large: He 0.21, Ne 0.38, H 0.67, Ar 1.66, Kr 2.50, Xe 4.0, Zn 5.8, Na 24, Li 24 and K 43 cubic angstrom. The cube of helium is tiny, that of potassium has six times its edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
