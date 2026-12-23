@@ -32,7 +32,7 @@ readout:
     unit: "g/mol"
     digits: 3
   - key: gram
-    label: {en: "From 2.00 g of salicylic acid, at most", vi: "Từ 2.00 g salicylic acid, nhiều nhất"}
+    label: {en: "From 2.00 g of salicylic acid, at most", vi: "Từ 2,00 g salicylic acid, nhiều nhất"}
     unit: "g"
     digits: 2
 say:
