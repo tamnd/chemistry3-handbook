@@ -152,6 +152,15 @@ def hydride(c, x, y, colour=IN):
     c.label((x + 0.21, y + 0.14), r"\scriptstyle -", pos="center", color=colour)
 
 
+def hydrogen(c, p, way):
+    """The hydrogen atom at the carbon atom with OH, and the third cut across its bond."""
+    x, y = p
+    c.segment((x, y), (x, y + 0.86 * way), color="ink", width=1.1)
+    c.label((x, y + 1.02 * way), r"\mathrm{H}", pos="center")
+    c.segment((x - 0.22, y + 0.6 * way), (x + 0.22, y + 0.6 * way), color=OUT, width=1.7, dash="dotted")
+    disc(c, (x + 0.42, y + 0.62 * way), "3")
+
+
 def giver(c, name, x, y, bond=0.5, left=False, **kw):
     """One giver of the deck: a carbon-metal reagent by its record, or "mild hydride" as its letters."""
     if name == "mild hydride":
@@ -204,5 +213,5 @@ def hill(p, q, top, n=60, at=0.5):
     return up + down[1:]
 
 
-__all__ = ["GREY", "WATER", "backward", "band", "cut", "disc", "ends", "field", "flat", "giver", "go", "halo", "hill", "hydride", "new", "phenyls", "plus", "put", "reagent",
+__all__ = ["GREY", "WATER", "backward", "band", "cut", "disc", "ends", "field", "flat", "giver", "go", "halo", "hill", "hydride", "hydrogen", "new", "phenyls", "plus", "put", "reagent",
            "rec", "rich_atom", "say", "sign", "sk", "slab", "tag"]

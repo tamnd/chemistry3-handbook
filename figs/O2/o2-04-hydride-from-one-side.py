@@ -9,7 +9,7 @@ from _o2_04 import rec, say, slab
 from chb import molecule as mo
 from chb.figlib import FULL, figure, models
 
-H = 2.55
+H = 2.75
 
 
 def lying(places):
@@ -34,7 +34,7 @@ def one_side(c):
     page(c, FULL, H)
     m = rec("pyruvate")
     q = lying(mo.solid(m)[1])
-    x, y, s = 3.7, 1.75, 0.95
+    x, y, s = 3.7, 2.4, 0.9
 
     def at(tilt, x, y, p):
         v = models.view(np.asarray(p, float), 0, tilt)
@@ -46,17 +46,18 @@ def one_side(c):
         models.molecule(c, m, 0, tilt, s, (x + s * mid[0], y + s * mid[1]), xyz=q)
 
     draw(28, x, y)
-    slab(c, x, 5.6, 4.4, 0.75, IN, "ring of NADH", lean=0.55)
+    slab(c, x, 6.3, 4.4, 0.75, IN, "ring of NADH", lean=0.55)
     h = at(28, x, y, (0, 2.9, 0))
     c.circle(h, 0.33, color=IN, width=1.1, fill=tint(IN, 0.8))
     c.label(h, r"\mathrm{H^-}", pos="center", color=IN)
     c.arrow((h[0], h[1] - 0.4), (h[0], h[1] - 1.45), color=IN, width=1.5)
     say(c, x, 0.3, "from the side", "mutedtext")
-    x, y = 10.0, 3.2
+    x, y = 9.6, 3.55
     draw(90, x, y)
-    r = 2.35
-    t = np.linspace(math.radians(-32), math.radians(-150), 40)
+    r = 2.75
+    t = np.linspace(math.radians(-18), math.radians(-98), 40)
     c.path([(x + r * math.cos(a), y + r * math.sin(a)) for a in t], color="#86198F", width=1.3, arrow="->")
-    t = np.linspace(math.radians(168), math.radians(35), 40)
-    say(c, x, 6.0, "seen from the hydride", "mutedtext")
+    t = np.linspace(math.radians(-166), math.radians(-215), 40)
+    c.path([(x + r * math.cos(a), y + r * math.sin(a)) for a in t], color="#86198F", width=1.3, arrow="->")
+    say(c, x, 6.55, "seen from the hydride", "mutedtext")
     say(c, x, 0.3, "clockwise: O, COO, CH$_3$", "mutedtext")

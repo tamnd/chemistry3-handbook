@@ -4,18 +4,21 @@ The list is closed. Left out: 2-methylbutan-2-ol, 3-methylpentan-3-ol, 3-ethylpe
 """
 
 from _o2 import cross, page
-from _o2_04 import cut, disc, field, giver, halo, plus, say, sk
+from _o2_04 import cut, disc, field, giver, halo, hydrogen, plus, rec, say, sk
 
-from chb.figlib import FULL, figure
+from chb.figlib import FULL, figure, molecules
+from chb.figlib.tikz import Canvas
 
 H = 3.6
+# Each alcohol: its height, the carbon atom with OH, the way of its hydrogen atom (1 up, -1 down, 0 none), the cuts, and the pairs of halves.
 ALCOHOLS = (
-    ("pentan-2-ol", 0.62, 4, (), ((4, 5, "1", -1), (3, 4, "2", 1), (4, 7, "3", -1)),
+    ("pentan-2-ol", 7.9, 4, -1, ((4, 5, "1", 1), (3, 4, "2", 1)),
      (("butanal", "methylmagnesium-bromide", True), ("ethanal", "propylmagnesium-bromide", True), ("pentan-2-one", "mild hydride", True))),
-    ("3-methylhexan-3-ol", 0.62, 4, (), ((4, 5, "1", -1), (4, 7, "2", 1), (3, 4, "3", 1)),
+    ("3-methylhexan-3-ol", 7.75, 4, 0, ((4, 5, "1", -1), (4, 7, "2", 1), (3, 4, "3", -1)),
      (("hexan-3-one", "methylmagnesium-bromide", True), ("pentan-2-one", "ethylmagnesium-bromide", True), ("butan-2-one", "propylmagnesium-bromide", True))),
-    ("butane-1-3-diol", 0.62, 2, (), ((1, 2, "1", 1), (2, 4, "2", 1), (2, 7, "3", -1)),
+    ("butane-1-3-diol", 7.5, 2, 1, ((1, 2, "1", 1), (2, 4, "2", 1)),
      (("3-hydroxypropanal", "methylmagnesium-bromide", False), ("ethanal", "2-hydroxyethylmagnesium-bromide", False), ("4-hydroxybutan-2-one", "mild hydride", True))))
+WIDE = {"methylmagnesium-bromide": 1.35, "ethylmagnesium-bromide": 1.4, "propylmagnesium-bromide": 1.75, "2-hydroxyethylmagnesium-bromide": 2.0, "mild hydride": 0.7}     # cm
 
 
 @figure("o2-04-halves-of-an-alcohol", size=(FULL, H), kind="drawing",
@@ -24,20 +27,25 @@ ALCOHOLS = (
             "methyl with a cross, ethanal and a reagent with its own OH group with a cross, 4-hydroxybutan-2-one and a mild hydride.")
 def halves(c):
     page(c, FULL, H)
-    for k, (name, bond, centre, letters, cuts, pairs) in enumerate(ALCOHOLS):
+    for k, (name, high, centre, way, cuts, pairs) in enumerate(ALCOHOLS):
         x0 = 0.05 + 4.48 * k
         field(c, x0, 0.05, x0 + 4.38, 9.1)
-        d = sk(c, name, x0 + 2.19, 7.75, bond, h=(centre,) if any(n == 7 for a, n, *_ in cuts if name != "3-methylhexan-3-ol") else ())
-        halo(c, d.atom(centre), r=0.24)
+        d = sk(c, name, x0 + 2.19, high, 0.88)
+        halo(c, d.atom(centre), r=0.22)
+        if way:
+            hydrogen(c, d.atom(centre), way)
         for a, b, words, side in cuts:
             cut(c, d, a, b, long=0.27, words=words, side=side)
-        say(c, x0 + 2.19, 6.35, name.replace("butane-1-3-diol", "butane-1,3-diol"), "mutedtext")
+        say(c, x0 + 2.19, 6.3, name.replace("butane-1-3-diol", "butane-1,3-diol"), "mutedtext")
         for j, (partner, giving, good) in enumerate(pairs):
-            y = 5.2 - 1.95 * j
-            c.segment((x0 + 0.15, y + 0.9), (x0 + 4.23, y + 0.9), color="light", width=0.7)
-            disc(c, (x0 + 0.3, y + 0.6), str(j + 1))
-            sk(c, partner, x0 + 1.25, y - 0.05, 0.42)
-            plus(c, x0 + 2.35, y - 0.05)
-            giver(c, giving, x0 + 3.35, y - 0.05, 0.42)
+            y = 5.05 - 1.95 * j
+            c.segment((x0 + 0.15, y + 0.95), (x0 + 4.23, y + 0.95), color="light", width=0.7)
+            disc(c, (x0 + 0.33, y + 0.65), str(j + 1))
+            b = molecules.skeletal(Canvas(), rec(partner), (0.0, 0.0), 0.42).box
+            wide = b[2] - b[0]
+            x = x0 + 2.19 - (wide + 0.5 + WIDE[giving]) / 2
+            sk(c, partner, x + wide / 2, y - 0.15, 0.42)
+            plus(c, x + wide + 0.25, y - 0.15)
+            giver(c, giving, x + wide + (0.75 if "hydroxy" in giving else 0.5), y - 0.15, 0.42, left=True)
             if not good:
-                cross(c, x0 + 4.1, y + 0.6, 0.15)
+                cross(c, x0 + 4.1, y + 0.65, 0.15)
