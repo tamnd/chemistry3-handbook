@@ -1,0 +1,59 @@
+# I1, chapter 7. A molecule X2Hn drawn flat, and its outer electrons laid on the links in pairs, the ends first.
+# The still picture is figs/I1/i1-07-two-electrons-short.py, twelve-for-eight.
+inputs:
+  - key: atom
+    label: {en: "Middle atoms: 0 boron, 1 carbon", vi: "Hai nguyên tử giữa: 0 boron, 1 carbon"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: hydrogens
+    label: {en: "Hydrogen atoms", vi: "Số nguyên tử hydrogen"}
+    min: 2
+    max: 6
+    step: 2
+    start: 6
+  - key: laid
+    label: {en: "Pairs laid on links", vi: "Số cặp đã đặt lên liên kết"}
+    min: 0
+    max: 7
+    step: 1
+    start: 0
+readout:
+  - key: electrons
+    label: {en: "Outer electrons", vi: "Số electron ngoài"}
+    digits: 0
+  - key: links
+    label: {en: "Links that must hold", vi: "Số liên kết phải giữ"}
+    digits: 0
+  - key: hand
+    label: {en: "Pairs still in your hand", vi: "Số cặp còn trên tay"}
+    digits: 0
+  - key: bare
+    label: {en: "Links without a pair", vi: "Số liên kết chưa có cặp"}
+    digits: 0
+say:
+  deal:
+    en: "There are pairs left in your hand. Lay the next one."
+    vi: "Trên tay vẫn còn cặp electron. Hãy đặt cặp tiếp theo."
+  short:
+    en: "Your hand is empty, and one link has no pair. Move the pairs as you like: one link always stays bare."
+    vi: "Tay đã hết cặp mà vẫn còn một liên kết trống. Xếp lại thế nào thì cũng luôn còn một liên kết trống."
+  exact:
+    en: "One pair for each link, and none left over."
+    vi: "Mỗi liên kết một cặp, không thừa cặp nào."
+  over:
+    en: "Each link has its pair, and there is more. The rest goes to the middle: a double or a triple bond."
+    vi: "Liên kết nào cũng có cặp, và vẫn còn thừa. Phần thừa vào giữa: liên kết đôi hoặc liên kết ba."
+# By hand: B2H6 has 2 x 3 + 6 = 12 electrons and 8 - 1 = 7 links. C2H6 has 14. C2H4 has 12 for 5 links. B2H4 has 10 for 5.
+checks:
+  - in: {atom: 0, hydrogens: 6, laid: 7}
+    out: {electrons: 12, links: 7, hand: 0, bare: 1, say: short}
+  - in: {atom: 1, hydrogens: 6, laid: 7}
+    out: {electrons: 14, links: 7, hand: 0, bare: 0, say: exact}
+  - in: {atom: 1, hydrogens: 6, laid: 0}
+    out: {electrons: 14, links: 7, hand: 7, bare: 7, say: deal}
+  - in: {atom: 1, hydrogens: 4, laid: 6}
+    out: {electrons: 12, links: 5, hand: 0, bare: 0, say: over}
+  - in: {atom: 0, hydrogens: 4, laid: 5}
+    out: {electrons: 10, links: 5, hand: 0, bare: 0, say: exact}
