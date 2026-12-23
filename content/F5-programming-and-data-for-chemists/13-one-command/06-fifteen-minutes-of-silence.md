@@ -70,7 +70,7 @@ You need a friend who is ten years old or more, a computer that is not yours, a 
 - **Eyes and back:** after the fifteen minutes both of you stand up and look out of the window for a while.
 - **Small child:** no child under six is at the table with the pencil and the cable.
 - **Throw away:** the sheets go to the waste paper, if you do not keep them with the notebook.
-- **If something goes wrong:** pull no hot or smoking plug with the bare hand. Leave the room, call an adult, and call the emergency number of your country. Write the number here before you start: ______
+- **If something goes wrong:** pull no hot or smoking plug with the bare hand. Leave the room and take everybody with you, call an adult, and call the emergency number of your country. Write the number here before you start: ______
 
 :::
 
