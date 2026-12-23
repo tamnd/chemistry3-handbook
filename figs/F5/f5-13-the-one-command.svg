@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure f5-13-the-one-command from figs/F5/f5-13-rebuild.py, function command; fig:onc-command -->
-<metadata id="m3-figure">{"name": "f5-13-the-one-command", "source": "figs/F5/f5-13-rebuild.py", "function": "command", "labels": ["fig:onc-command"], "sha256": "e2a80d8ed879232169a54d3720050dcc85b18fca7b0b41fa10b4e2b4efe88b8b", "kind": "drawing", "alt": "A table with eight rows, one for each step. Compare: the readings and the list go in, yes or no comes out, it stops if a file is another one. Clear, read, rates, bags, constants and write follow, each with what goes in, what comes out and why it stops. The last row is compare again, with the five files."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-the-one-command", "source": "figs/F5/f5-13-rebuild.py", "function": "command", "labels": ["fig:onc-command"], "sha256": "adbd6dde980e1826b2fe9e64495fef0168b16d853ea40ed8639708328f2aeb33", "kind": "drawing", "alt": "A table with eight rows, one for each step. Compare: the readings and the list go in, yes or no comes out, it stops if a file is another one. Clear, read, rates, bags, constants and write follow, each with what goes in, what comes out and why it stops. The last row is compare again, with the five files."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

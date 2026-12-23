@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure f5-13-map-of-the-volume from figs/F5/f5-13-end.py, function volume; fig:onc-volume -->
-<metadata id="m3-figure">{"name": "f5-13-map-of-the-volume", "source": "figs/F5/f5-13-end.py", "function": "volume", "labels": ["fig:onc-volume"], "sha256": "d245bd72dc32360ab5706db55348dfe472492de569063f9319106028cea695fd", "kind": "drawing", "alt": "Thirteen boxes. On the left, from an instrument: 3 files, then 6 peaks and 7 waves, then 4 plots and 5 fits. On the right, from a law: 8 small steps, 9 equilibrium, 10 dice. Below them 11 molecules and 12 data of the world. A long box at the bottom, 1 a program runs and 2 somebody tests it, carries all. A blue frame round the others is 13, one command, and an arrow leads from it to the screen of a stranger."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-map-of-the-volume", "source": "figs/F5/f5-13-end.py", "function": "volume", "labels": ["fig:onc-volume"], "sha256": "6667c7f17f9b25db3659880c3bab5dfd9f40bd1875f047421923a05f2d9a076a", "kind": "drawing", "alt": "Thirteen boxes. On the left, from an instrument: 3 files, then 6 peaks and 7 waves, then 4 plots and 5 fits. On the right, from a law: 8 small steps, 9 equilibrium, 10 dice. Below them 11 molecules and 12 data of the world. A long box at the bottom, 1 a program runs and 2 somebody tests it, carries all. A blue frame round the others is 13, one command, and an arrow leads from it to the screen of a stranger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

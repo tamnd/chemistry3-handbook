@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure f5-13-lab-rebuild-page from figs/F5/f5-13-end.py, function lab; fig:onc-lab-page -->
-<metadata id="m3-figure">{"name": "f5-13-lab-rebuild-page", "source": "figs/F5/f5-13-end.py", "function": "lab", "labels": ["fig:onc-lab-page"], "sha256": "d245bd72dc32360ab5706db55348dfe472492de569063f9319106028cea695fd", "kind": "apparatus", "alt": "A table with a computer. The screen shows the one command and seven lines with constants, the last one says: 5 files made. Beside the computer lies a sheet of paper with the first eight signs of the five checksums, and a pencil."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-lab-rebuild-page", "source": "figs/F5/f5-13-end.py", "function": "lab", "labels": ["fig:onc-lab-page"], "sha256": "6667c7f17f9b25db3659880c3bab5dfd9f40bd1875f047421923a05f2d9a076a", "kind": "apparatus", "alt": "A table with a computer. The screen shows the one command and seven lines with constants, the last one says: 5 files made. Beside the computer lies a sheet of paper with the first eight signs of the five checksums, and a pencil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

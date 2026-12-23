@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure f5-13-follow-one-point from figs/F5/f5-13-rebuild.py, function follow; fig:onc-follow -->
-<metadata id="m3-figure">{"name": "f5-13-follow-one-point", "source": "figs/F5/f5-13-rebuild.py", "function": "follow", "labels": ["fig:onc-follow"], "sha256": "e2a80d8ed879232169a54d3720050dcc85b18fca7b0b41fa10b4e2b4efe88b8b", "kind": "drawing", "alt": "On the left plot A with its 18 dots, and one of them has a ring: start 22.00, rate 11.77. An arrow leads to a line of the table rates.csv: 403,179,22.00,11.77,0.703. The 179 has a box. From there an arrow leads to the file readings.csv, where line 179 is 403,48.0,0.2387, between the lines 178 and 180."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-follow-one-point", "source": "figs/F5/f5-13-rebuild.py", "function": "follow", "labels": ["fig:onc-follow"], "sha256": "adbd6dde980e1826b2fe9e64495fef0168b16d853ea40ed8639708328f2aeb33", "kind": "drawing", "alt": "On the left plot A with its 18 dots, and one of them has a ring: start 22.00, rate 11.77. An arrow leads to a line of the table rates.csv: 403,179,22.00,11.77,0.703. The 179 has a box. From there an arrow leads to the file readings.csv, where line 179 is 403,48.0,0.2387, between the lines 178 and 180."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -182,8 +182,8 @@
 <path fill="none" stroke-width="1.295" stroke="#b45309" stroke-miterlimit="10" d="M 213.08 -71.29 L 229.41 -71.29 L 229.41 -56.61 L 213.08 -56.61 Z M 213.08 -71.29 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="none" stroke-width="1.295" stroke="#b45309" stroke-miterlimit="10" d="M 72.68 -106.95 L 178.6 -67.05 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="#b45309" stroke-width="0.953" stroke="#b45309" stroke-miterlimit="10" d="M 4.24 0 L 1.58 0.97 L 2.48 0 L 1.58 -0.97 Z M 4.24 0 " transform="matrix(0.933, -0.352, -0.352, -0.933, 171.208, 70.222)"/>
-<path fill="none" stroke-width="1.295" stroke="#b45309" stroke-miterlimit="10" d="M 221.25 -74.01 L 203.1 -140.12 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
-<path fill="#b45309" stroke-width="0.953" stroke="#b45309" stroke-miterlimit="10" d="M 4.24 0 L 1.58 0.97 L 2.48 0 L 1.58 -0.97 Z M 4.24 0 " transform="matrix(-0.264, 0.962, 0.962, 0.264, 198.331, 140.166)"/>
+<path fill="none" stroke-width="1.295" stroke="#b45309" stroke-miterlimit="10" d="M 221.25 -74.01 L 212.16 -144.11 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
+<path fill="#b45309" stroke-width="0.953" stroke="#b45309" stroke-miterlimit="10" d="M 4.24 0 L 1.58 0.97 L 2.48 0 L 1.58 -0.97 Z M 4.24 0 " transform="matrix(-0.128, 0.989, 0.989, 0.128, 207.064, 144.083)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 29.4 -173.48 L 29.4 -170.48 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 61.34 -173.48 L 61.34 -170.48 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 93.26 -173.48 L 93.26 -170.48 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
@@ -456,18 +456,18 @@
 <use xlink:href="#glyph-2-16" x="316.645" y="68.527"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-2-0" x="187.671" y="121.998"/>
-<use xlink:href="#glyph-2-3" x="192.366" y="121.998"/>
-<use xlink:href="#glyph-2-1" x="197.062" y="121.998"/>
-<use xlink:href="#glyph-2-19" x="201.758" y="121.998"/>
-<use xlink:href="#glyph-2-20" x="206.453" y="121.998"/>
-<use xlink:href="#glyph-2-21" x="211.149" y="121.998"/>
-<use xlink:href="#glyph-2-22" x="215.845" y="121.998"/>
-<use xlink:href="#glyph-2-4" x="220.54" y="121.998"/>
-<use xlink:href="#glyph-2-5" x="225.236" y="121.998"/>
-<use xlink:href="#glyph-2-6" x="229.931" y="121.998"/>
-<use xlink:href="#glyph-2-4" x="234.627" y="121.998"/>
-<use xlink:href="#glyph-2-7" x="239.323" y="121.998"/>
+<use xlink:href="#glyph-2-0" x="292.18" y="121.998"/>
+<use xlink:href="#glyph-2-3" x="296.876" y="121.998"/>
+<use xlink:href="#glyph-2-1" x="301.572" y="121.998"/>
+<use xlink:href="#glyph-2-19" x="306.267" y="121.998"/>
+<use xlink:href="#glyph-2-20" x="310.963" y="121.998"/>
+<use xlink:href="#glyph-2-21" x="315.658" y="121.998"/>
+<use xlink:href="#glyph-2-22" x="320.354" y="121.998"/>
+<use xlink:href="#glyph-2-4" x="325.05" y="121.998"/>
+<use xlink:href="#glyph-2-5" x="329.745" y="121.998"/>
+<use xlink:href="#glyph-2-6" x="334.441" y="121.998"/>
+<use xlink:href="#glyph-2-4" x="339.137" y="121.998"/>
+<use xlink:href="#glyph-2-7" x="343.832" y="121.998"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-2-12" x="186.348" y="139.642"/>

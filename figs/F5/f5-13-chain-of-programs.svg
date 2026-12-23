@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure f5-13-chain-of-programs from figs/F5/f5-13-rebuild.py, function chain; fig:onc-chain -->
-<metadata id="m3-figure">{"name": "f5-13-chain-of-programs", "source": "figs/F5/f5-13-rebuild.py", "function": "chain", "labels": ["fig:onc-chain"], "sha256": "e2a80d8ed879232169a54d3720050dcc85b18fca7b0b41fa10b4e2b4efe88b8b", "kind": "drawing", "alt": "Six steps from left to right in two rows. A grey sheet with the readings and a list of checksums go into step 1, compare. Then come 2 clear, 3 read, 4 compute with a seed, 5 write. Five sheets with a broken edge come out, and step 6 compares them with a second list. A blue frame round all six has the words: one command."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-chain-of-programs", "source": "figs/F5/f5-13-rebuild.py", "function": "chain", "labels": ["fig:onc-chain"], "sha256": "adbd6dde980e1826b2fe9e64495fef0168b16d853ea40ed8639708328f2aeb33", "kind": "drawing", "alt": "Six steps from left to right in two rows. A grey sheet with the readings and a list of checksums go into step 1, compare. Then come 2 clear, 3 read, 4 compute with a seed, 5 write. Five sheets with a broken edge come out, and step 6 compares them with a second list. A blue frame round all six has the words: one command."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

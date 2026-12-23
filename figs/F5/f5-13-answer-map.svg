@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.79pt" height="162.07pt" viewBox="0 0 366.79 162.07">
 <!-- figure f5-13-answer-map from figs/F5/f5-13-end.py, function answer; fig:onc-answer-map -->
-<metadata id="m3-figure">{"name": "f5-13-answer-map", "source": "figs/F5/f5-13-end.py", "function": "answer", "labels": ["fig:onc-answer-map"], "sha256": "d245bd72dc32360ab5706db55348dfe472492de569063f9319106028cea695fd", "kind": "drawing", "alt": "The way of the number 0.427 from left to right: a yellow glass cell with a planned 22.1 micromole of dye per litre; a red one after the enzyme; the instrument reads 0.427 when nothing changes any more; the number stands in runs.csv; it goes into each reading of run 403. An orange question mark stands at the third place: how long did they wait?"}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-answer-map", "source": "figs/F5/f5-13-end.py", "function": "answer", "labels": ["fig:onc-answer-map"], "sha256": "6667c7f17f9b25db3659880c3bab5dfd9f40bd1875f047421923a05f2d9a076a", "kind": "drawing", "alt": "The way of the number 0.427 from left to right: a yellow glass cell with a planned 22.1 micromole of dye per litre; a red one after the enzyme; the instrument reads 0.427 when nothing changes any more; the number stands in runs.csv; it goes into each reading of run 403. An orange question mark stands at the third place: how long did they wait?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

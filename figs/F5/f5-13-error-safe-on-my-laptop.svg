@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure f5-13-error-safe-on-my-laptop from figs/F5/f5-13-stranger.py, function safe; fig:onc-error-safe -->
-<metadata id="m3-figure">{"name": "f5-13-error-safe-on-my-laptop", "source": "figs/F5/f5-13-stranger.py", "function": "safe", "labels": ["fig:onc-error-safe"], "sha256": "fd1da343d495f317d182eb6f8d01b1f28f75db95115769b96cebd2e8d50e8c4d", "kind": "drawing", "alt": "A line of ten years with five places. Year 0: the file is on the laptop. Year 2: a new laptop, and the file is on a stick. Year 5: the stick lies in a drawer. Year 7: the work moves, and the old address of the author is dead. Year 10: a question comes, and nobody has the file. The sheet turns paler from place to place and has a cross at the end."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-error-safe-on-my-laptop", "source": "figs/F5/f5-13-stranger.py", "function": "safe", "labels": ["fig:onc-error-safe"], "sha256": "f81658b778feba199cd5bbda0e2cd4cef749576c2071d9df18769bbc1e9afde0", "kind": "drawing", "alt": "A line of ten years with five places. Year 0: the file is on the laptop. Year 2: a new laptop, and the file is on a stick. Year 5: the stick lies in a drawer. Year 7: the work moves, and the old address of the author is dead. Year 10: a question comes, and nobody has the file. The sheet turns paler from place to place and has a cross at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure f5-13-check-chain from figs/F5/f5-13-rebuild.py, function check; fig:onc-check-chain -->
-<metadata id="m3-figure">{"name": "f5-13-check-chain", "source": "figs/F5/f5-13-rebuild.py", "function": "check", "labels": ["fig:onc-check-chain"], "sha256": "e2a80d8ed879232169a54d3720050dcc85b18fca7b0b41fa10b4e2b4efe88b8b", "kind": "drawing", "alt": "A chain of files. From readings.csv an arrow with the program baseline leads to flat.csv. From flat.csv an arrow with the program fit leads to table.txt. From flat.csv and from table.txt arrows with the program draw lead to plot.svg."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-check-chain", "source": "figs/F5/f5-13-rebuild.py", "function": "check", "labels": ["fig:onc-check-chain"], "sha256": "adbd6dde980e1826b2fe9e64495fef0168b16d853ea40ed8639708328f2aeb33", "kind": "drawing", "alt": "A chain of files. From readings.csv an arrow with the program baseline leads to flat.csv. From flat.csv an arrow with the program fit leads to table.txt. From flat.csv and from table.txt arrows with the program draw lead to plot.svg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure f5-13-stranger-at-the-door from figs/F5/f5-13-stranger.py, function stranger; fig:onc-stranger -->
-<metadata id="m3-figure">{"name": "f5-13-stranger-at-the-door", "source": "figs/F5/f5-13-stranger.py", "function": "stranger", "labels": ["fig:onc-stranger"], "sha256": "fd1da343d495f317d182eb6f8d01b1f28f75db95115769b96cebd2e8d50e8c4d", "kind": "drawing", "alt": "On the left a person at a table with a new computer, and the screen says: go, command not found. On the right a sheet with five lines and a minute for each: what is Go, minute 1; which folder do I stand in, minute 4; which of the two files, minute 6; is it still running, minute 9; is this number right, minute 14."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-stranger-at-the-door", "source": "figs/F5/f5-13-stranger.py", "function": "stranger", "labels": ["fig:onc-stranger"], "sha256": "f81658b778feba199cd5bbda0e2cd4cef749576c2071d9df18769bbc1e9afde0", "kind": "drawing", "alt": "On the left a person at a table with a new computer, and the screen says: go, command not found. On the right a sheet with five lines and a minute for each: what is Go, minute 1; which folder do I stand in, minute 4; which of the two files, minute 6; is it still running, minute 9; is this number right, minute 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

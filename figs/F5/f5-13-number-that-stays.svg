@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure f5-13-number-that-stays from figs/F5/f5-13-stranger.py, function number; fig:onc-number -->
-<metadata id="m3-figure">{"name": "f5-13-number-that-stays", "source": "figs/F5/f5-13-stranger.py", "function": "number", "labels": ["fig:onc-number"], "sha256": "fd1da343d495f317d182eb6f8d01b1f28f75db95115769b96cebd2e8d50e8c4d", "kind": "drawing", "alt": "Above: a paper has the address of a web page of a group. After twenty years the arrow ends at a door that is crossed out: nobody is here. Below: a paper has the number 10.5281/zenodo.10059024. An arrow leads to a list, and from the list a new arrow leads to the door where the files are today. The old arrow from the list is grey and broken."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-number-that-stays", "source": "figs/F5/f5-13-stranger.py", "function": "number", "labels": ["fig:onc-number"], "sha256": "f81658b778feba199cd5bbda0e2cd4cef749576c2071d9df18769bbc1e9afde0", "kind": "drawing", "alt": "Above: a paper has the address of a web page of a group. After twenty years the arrow ends at a door that is crossed out: nobody is here. Below: a paper has the number 10.5281/zenodo.10059024. An arrow leads to a list, and from the list a new arrow leads to the door where the files are today. The old arrow from the list is grey and broken."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

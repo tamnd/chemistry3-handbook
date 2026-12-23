@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.7pt" height="191.5pt" viewBox="0 0 380.7 191.5">
 <!-- figure f5-13-what-we-did-differently from figs/F5/f5-13-rebuild.py, function differently; fig:onc-differently -->
-<metadata id="m3-figure">{"name": "f5-13-what-we-did-differently", "source": "figs/F5/f5-13-rebuild.py", "function": "differently", "labels": ["fig:onc-differently"], "sha256": "e2a80d8ed879232169a54d3720050dcc85b18fca7b0b41fa10b4e2b4efe88b8b", "kind": "graph", "alt": "Three rows. First: five dots give a K_M of 47.7 and eighteen dots give 48.7. Second: the reading at 48 seconds gives 48.3, a line between the two gives 48.7, and the reading at 51 seconds gives 49.7. Third: the bar of the paper is 2.7 and ours is 3.6, and what stands behind the first one is not said."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-what-we-did-differently", "source": "figs/F5/f5-13-rebuild.py", "function": "differently", "labels": ["fig:onc-differently"], "sha256": "adbd6dde980e1826b2fe9e64495fef0168b16d853ea40ed8639708328f2aeb33", "kind": "graph", "alt": "Three rows. First: five dots give a K_M of 47.7 and eighteen dots give 48.7. Second: the reading at 48 seconds gives 48.3, a line between the two gives 48.7, and the reading at 51 seconds gives 49.7. Third: the bar of the paper is 2.7 and ours is 3.6, and what stands behind the first one is not said."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

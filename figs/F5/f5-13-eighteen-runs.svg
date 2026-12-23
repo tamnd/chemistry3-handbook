@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure f5-13-eighteen-runs from figs/F5/f5-13-rebuild.py, function eighteen; fig:onc-eighteen -->
-<metadata id="m3-figure">{"name": "f5-13-eighteen-runs", "source": "figs/F5/f5-13-rebuild.py", "function": "eighteen", "labels": ["fig:onc-eighteen"], "sha256": "e2a80d8ed879232169a54d3720050dcc85b18fca7b0b41fa10b4e2b4efe88b8b", "kind": "graph", "alt": "The dye that is left, in micromole per litre, against the time from 0 to 78 seconds, for 18 runs. The dots lie in five groups that begin near 11, 22, 35, 53 and 65. Each run falls along its own curve, and the curves lie on the dots."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-eighteen-runs", "source": "figs/F5/f5-13-rebuild.py", "function": "eighteen", "labels": ["fig:onc-eighteen"], "sha256": "adbd6dde980e1826b2fe9e64495fef0168b16d853ea40ed8639708328f2aeb33", "kind": "graph", "alt": "The dye that is left, in micromole per litre, against the time from 0 to 78 seconds, for 18 runs. The dots lie in five groups that begin near 11, 22, 35, 53 and 65. Each run falls along its own curve, and the curves lie on the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

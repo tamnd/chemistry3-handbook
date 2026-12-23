@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure f5-13-error-same-computer from figs/F5/f5-13-stranger.py, function same; fig:onc-error-same-computer -->
-<metadata id="m3-figure">{"name": "f5-13-error-same-computer", "source": "figs/F5/f5-13-stranger.py", "function": "same", "labels": ["fig:onc-error-same-computer"], "sha256": "fd1da343d495f317d182eb6f8d01b1f28f75db95115769b96cebd2e8d50e8c4d", "kind": "drawing", "alt": "Two boxes. On the left, with a cross, a folder with a program, and arrows from the program to three things outside of the folder: a program of other people, a path on the own disk, a value from the memory. On the right, with a tick, the same three things lie inside the folder: a list of versions, a path from the folder on, a file with the number."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-error-same-computer", "source": "figs/F5/f5-13-stranger.py", "function": "same", "labels": ["fig:onc-error-same-computer"], "sha256": "f81658b778feba199cd5bbda0e2cd4cef749576c2071d9df18769bbc1e9afde0", "kind": "drawing", "alt": "Two boxes. On the left, with a cross, a folder with a program, and arrows from the program to three things outside of the folder: a program of other people, a path on the own disk, a value from the memory. On the right, with a tick, the same three things lie inside the folder: a list of versions, a path from the folder on, a file with the number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
