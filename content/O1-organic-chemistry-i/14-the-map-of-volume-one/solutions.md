@@ -2,6 +2,8 @@
 title: Solutions
 ---
 
+All of this is for paper, as the problems are. The partners have names here, and no page of this chapter is a recipe.
+
 ## Answers to the checks
 
 ::: answer chk:map-five
@@ -164,7 +166,7 @@ Which alkene gives the *meso* form with bromine? See card 9.
 1. Backwards: the *meso* form ⇒ (*E*)-but-2-ene and bromine ⇒ but-2-yne ⇒ the ion of propyne and bromomethane. Forwards: a strong base takes the proton at the end, and the pair goes to bromomethane. Sodium in liquid ammonia gives the (*E*) form, one electron at a time. Bromine adds from two sides.
 2. But-2-yne with hydrogen on a metal that stops early gives (*Z*)-but-2-ene. Bromine then gives the (2*R*,3*R*) and the (2*S*,3*S*) form in equal parts.
 3. The second step. Bromine does the same thing in both plans: it comes from two sides. The shape of the alkene decides what this means for the product.
-4. The alkene was a mixture of (*E*) and (*Z*), or the addition did not go cleanly from two sides, for instance because light was there and bromine atoms added. For the first, look at the alkene before bromine is added: the two forms boil at different temperatures. For the second, give pure (*E*)-but-2-ene to bromine in the dark and look again.
+4. The alkene was a mixture of (*E*) and (*Z*), or the addition did not go cleanly from two sides, for instance because light was there and bromine atoms added. For the first, look at the alkene before bromine is added: the two forms boil at different temperatures. For the second, a chemist would let pure (*E*)-but-2-ene meet bromine in the dark and look again.
 :::
 
 ::: hint exr:map-length-of-a-plan

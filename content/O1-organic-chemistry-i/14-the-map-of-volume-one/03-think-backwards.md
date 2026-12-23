@@ -64,7 +64,7 @@ Read forwards: but-1-ene, borane and then peroxide, to butan-1-ol; a proton and 
 The plan for pentanenitrile, read backwards with open arrows. The forward step stands above each arrow.
 :::
 
-This is a plan on paper and no recipe. A person who does it in a laboratory needs much more than the arrows. Cyanide in particular is a poison, and it is work for trained people with a hood and a written procedure.
+This is a plan on paper and no recipe. A person who does it in a laboratory needs much more than the arrows. Cyanide is a poison, borane and hydrogen bromide are dangerous as well, and all three are work for trained people with a hood and a written procedure.
 
 ## Groups that disturb {#sec:map-disturb}
 
