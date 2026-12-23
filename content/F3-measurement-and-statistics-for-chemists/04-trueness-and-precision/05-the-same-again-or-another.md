@@ -85,9 +85,9 @@ $$ s = \sqrt{\frac{d_1^2 + d_2^2 + \dots + d_N^2}{2N}}. $$ {#eq:tru-duplicates}
 
 ::: example ex:tru-duplicates (The 50 pairs of the rod)
 We count in thousandths of a percent again. The squares of the 50 differences add up to 896, so
-$$ s = \sqrt{\frac{896}{2 \cdot 50}} = 2.99. $$
+$$ s = \sqrt{\frac{896}{2 \cdot 50}} = \qty{2.99}{}. $$
 But step 3 does not hold here. The mean of $d$ is not zero, it is 2.20. So 2.99 holds the scatter and the shift as well. If we take the shift off first, we use the standard deviation of the 50 differences, which is 3.65:
-$$ s = \frac{3.65}{\sqrt{2}} = 2.58. $$
+$$ s = \frac{\qty{3.65}{}}{\sqrt{2}} = \qty{2.58}{}. $$
 A single analysis scatters by 0.0026 percent inside a round, and by 0.0030 percent if you do not know which round it comes from.
 :::
 
