@@ -10,3 +10,5 @@ pages: "89-96"
 doi: 10.6028/jres.081a.011
 open: true
 note: The relative humidity of the air over 28 saturated solutions of salts. Sodium chloride has 75.3 percent at 25 degrees Celsius.
+uses:
+  A1/03: "The air over a wet mass of table salt, 75.3 percent at 25 °C."

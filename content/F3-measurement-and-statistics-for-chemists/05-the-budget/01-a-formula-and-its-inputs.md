@@ -48,7 +48,7 @@ For the water in the cup, with the display $D$ and the volume $V$ by the marks, 
 $$ \rho = \frac{D}{V}\; k_\mathrm{air}\, k_\mathrm{scale}\, k_\mathrm{step}\, k_\mathrm{marks}\, k_\mathrm{hand}\, k_\mathrm{temp}. $$ {#eq:bud-density}
 
 The factor for the air is 1.00105, and the five others are 1:
-$$ \rho = \frac{\qty{50.7}{g}}{\qty{50}{mL}} \times 1.00105 = \qty{1.015}{g/mL}. $$
+$$ \rho = \frac{\qty{50.7}{g}}{\qty{50}{mL}} \times \qty{1.00105}{} = \qty{1.015}{g/mL}. $$
 
 The number is the same as before. But now the formula has five open places, and each of them asks: how far from 1 could I be? The rest of this chapter answers this question five times and then puts the answers together.
 

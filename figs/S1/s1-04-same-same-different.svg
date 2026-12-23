@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure s1-04-same-same-different from figs/S1/s1-04-same-same-different.py, function same_same_different; fig:wet-same-same-different -->
-<metadata id="m3-figure">{"name": "s1-04-same-same-different", "source": "figs/S1/s1-04-same-same-different.py", "function": "same_same_different", "labels": ["fig:wet-same-same-different"], "sha256": "0e45119b118f8c5e8e6b1e316777090636e64d08de108476bad8722c4b24259b", "kind": "drawing", "alt": "Two rows and three columns. In the first column are two equal yellow bowls with a sieve. In the second column are two equal wooden spoons. In the third column is a piece of violet cotton and a piece of pink wool. Over the first two columns stands the word same, and over the third stands the word different."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-same-same-different", "source": "figs/S1/s1-04-same-same-different.py", "function": "same_same_different", "labels": ["fig:wet-same-same-different"], "sha256": "6a6597ca027f3d6935beb9c608c89f475a8cd549124bc96f5633d0ac3e4e1d56", "kind": "drawing", "alt": "Two rows and three columns. In the first column are two equal yellow bowls with a sieve. In the second column are two equal wooden spoons. In the third column is a piece of violet cotton and a piece of pink wool. Over the first two columns stands the word same, and over the third stands the word different."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

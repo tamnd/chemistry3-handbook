@@ -8,3 +8,5 @@ url: https://staff.um.edu.mt/jgri1/teaching/che1700/un/uncertainty.pdf
 accessed: 2026-12-22
 open: true
 note: Table 1 has the tolerances of volumetric flasks. A handout of a laboratory course, with worked examples of the uncertainty of a solution.
+uses:
+  A1/03: "The tolerance of a flask of 250 mL, 0.12 mL, in Table 1."
