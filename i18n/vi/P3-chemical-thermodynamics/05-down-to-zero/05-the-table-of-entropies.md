@@ -40,7 +40,7 @@ Bảng có $169{,}69 - 126{,}15 = 43{,}5$.
 Entropy của các chất khí ở 25 °C theo khối lượng của một mol. Đường thẳng dành cho các khí gồm những nguyên tử đơn lẻ. Mọi phân tử khác nằm trên nó, vì chúng còn quay và rung được. Số liệu từ [@cox1989].
 :::
 
-Trong sự khớp nhau này có một cái bẫy. Các con số của khí hiếm trong bảng được *tính ra* bằng công thức của Sackur và Tetrode, mà trong công thức ấy đã có số hạng này. Vậy chúng không thể kiểm tra nó. Và chuyện này không chỉ riêng cho khí hiếm. Với các chất khí nhỏ trong bảng như nitrogen, hydrogen và ammonia, có người đã đếm các cách bay, cách quay và cách uốn, rồi lấy các bậc năng lượng từ ánh sáng của chúng. Muốn kiểm tra thì cần thêm đường kia: đo nhiệt từ gần không kelvin rồi so sánh. William Giauque đã làm thế với oxygen, và nhiệt với ánh sáng khớp nhau hoàn toàn [@giauque1949]. Với hydrogen thì không khớp, và @sec:low-slope kể chuyện gì đã xảy ra sau đó.
+Trong sự khớp nhau này có một cái bẫy. Các con số của khí hiếm trong bảng được *tính ra* bằng công thức của Sackur và Tetrode, mà trong công thức ấy đã có số hạng này. Vậy chúng không thể kiểm tra nó. Và chuyện này không chỉ riêng cho khí hiếm. Với các chất khí nhỏ trong bảng như nitơ, hydrogen và ammonia, có người đã đếm các cách bay, cách quay và cách uốn, rồi lấy các bậc năng lượng từ ánh sáng của chúng. Muốn kiểm tra thì cần thêm đường kia: đo nhiệt từ gần không kelvin rồi so sánh. William Giauque đã làm thế với oxygen, và nhiệt với ánh sáng khớp nhau hoàn toàn [@giauque1949]. Với hydrogen thì không khớp, và @sec:low-slope kể chuyện gì đã xảy ra sau đó.
 
 Hãy nhìn argon và carbon dioxide trong hình. Khối lượng của chúng gần như nhau, 40 và 44. Nhưng carbon dioxide có nhiều hơn 59 J/(mol K). Một phân tử ba nguyên tử thì quay và uốn được, còn một nguyên tử argon chỉ biết bay.
 
@@ -62,7 +62,7 @@ $$ \Delta S^\circ = 2 \times \qty{192.77}{} - \qty{191.609}{} - 3 \times \qty{13
 Trước và sau. Phần lớn entropy của vế trái nằm trong ba mol hydrogen. Tính từ [@cox1989].
 :::
 
-Lỗi hay gặp nhất ở đây là viết số không cho nitrogen và hydrogen, vì chúng là đơn chất. Khi ấy ammonia sẽ có $\Delta S$ *dương*, bằng 386. @fig:low-reaction-bars cho thấy như thế là quên mất bao nhiêu.
+Lỗi hay gặp nhất ở đây là viết số không cho nitơ và hydrogen, vì chúng là đơn chất. Khi ấy ammonia sẽ có $\Delta S$ *dương*, bằng 386. @fig:low-reaction-bars cho thấy như thế là quên mất bao nhiêu.
 
 ## Một cái lò đo entropy {#sec:low-slope}
 
@@ -70,7 +70,7 @@ Con số −198 có đúng không? Ba con số trong đó là đếm từ ánh s
 
 Có một trọng tài như thế. Bạn đã biết $\Delta G = \Delta H - T\Delta S$. Nếu bạn vẽ $\Delta G$ theo $T$ thì đường ấy có độ dốc $-\Delta S$. (Ở Chương 6, điều này thành một định luật chính xác.) Và bạn có thể tìm $\Delta G$ từ một hiệu suất phản ứng: $\Delta G^\circ = -RT\ln K$. Vậy hãy đo xem một cái lò làm ra bao nhiêu ammonia ở những nhiệt độ khác nhau. Độ dốc là một entropy.
 
-Năm 1923, A. T. Larson và R. L. Dodge đã làm các phép đo này [@larson1923]. Họ cho nitrogen và hydrogen đi qua một ống nóng chứa đầy chất xúc tác và đo xem có bao nhiêu ammonia đi ra. Ta lấy tám giá trị của họ ở 10 atm, từ 325 °C đến 500 °C.
+Năm 1923, A. T. Larson và R. L. Dodge đã làm các phép đo này [@larson1923]. Họ cho nitơ và hydrogen đi qua một ống nóng chứa đầy chất xúc tác và đo xem có bao nhiêu ammonia đi ra. Ta lấy tám giá trị của họ ở 10 atm, từ 325 °C đến 500 °C.
 
 ::: figure fig:low-slope {fig=p3-05-slope-check width=1}
 Năng lượng Gibbs của phản ứng ammonia, từ tám hiệu suất của năm 1923. Độ dốc của đường thẳng là một entropy đã đổi dấu. Tính từ [@larson1923].
@@ -82,7 +82,7 @@ $$ \Delta S = -\frac{\qty{39600}{J/mol}}{\qty{175}{K}} = \qty{-226}{J/(mol K)} $
 ở điểm giữa, tức là ở 686 K. Bảng có −198 ở 298 K. *Chúng có mâu thuẫn không?* Không, vì nhiệt độ khác nhau. Khi bạn làm nóng cả hai vế, bốn mol bên trái nhận nhiều hơn hai mol bên phải. Với nhiệt dung của ba chất khí, các bảng cho −227,5 ở 686 K [@janaf1998]. Với hydrogen của bộ đốt nóng, con số sẽ bớt âm đi 18,8, tức là khoảng −209.
 :::
 
-Vậy cái lò nói −226, ánh sáng nói −227,5, còn bộ đốt nóng nói −209. Trọng tài đã rõ ràng. Cái lò và ánh sáng cách nhau 0,7 phần trăm, còn bộ đốt nóng đã bỏ sót cái gì đó.
+Vậy cái lò nói −226, ánh sáng nói −227,5, còn bộ đốt nóng nói −209. Trọng tài nói rõ ràng. Cái lò và ánh sáng cách nhau 0,7 phần trăm, còn bộ đốt nóng đã bỏ sót cái gì đó.
 
 Nó bỏ sót gì? Hydrogen có hai loại phân tử, cứ một phân tử loại này thì có ba phân tử loại kia. Hai hạt nhân có spin cùng chiều hoặc ngược chiều nhau. Trong cái lạnh, hai loại không biến đổi thành nhau, nên chất rắn ở 13 K là một hỗn hợp không tự sắp xếp lại được, và các phân tử của loại đông hơn vẫn còn lựa chọn về hướng. Nó giữ một phần dư 6,3 J/(mol K), vì đúng lí do của nước đá: *lúc cần thì nó không làm được nữa*. Giauque đếm phần dư này, và khi có nó thì nhiệt khớp với ánh sáng [@giauque1930]. Vậy định luật thứ ba vẫn đứng vững, và nó cho ông biết rằng hydrogen rắn không có trật tự.
 
@@ -94,7 +94,7 @@ Hãy nghĩ xem hai nhân chứng này khác nhau đến mức nào. Một bên, 
 1. @fig:low-check-sign có ba phản ứng vẽ thành hình nhỏ. Ở phản ứng nào entropy tăng, ở phản ứng nào nó giảm, và ở phản ứng nào nó hầu như không đổi?
 2. Ở 25 °C, chất nào có $S^\circ$ lớn hơn, và vì sao: $\ce{Ne}$ hay $\ce{Kr}$; $\ce{H2O(l)}$ hay $\ce{H2O(g)}$; $\ce{CO}$ hay $\ce{CO2}$?
 3. Một đường $\Delta G$ theo $T$ giảm 17 kJ/mol trong 100 K. $\Delta S$ là bao nhiêu?
-4. Vì sao bảng có một con số cho $S^\circ$ của nitrogen, mà lại ghi không cho $\Delta_\mathrm{f}H^\circ$ của nó?
+4. Vì sao bảng có một con số cho $S^\circ$ của nitơ, mà lại ghi không cho $\Delta_\mathrm{f}H^\circ$ của nó?
 :::
 
 ::: figure fig:low-check-sign {fig=p3-05-check-sign width=1}

@@ -56,7 +56,7 @@ Phần ở dưới 100 K là 62 trên 270, tức là 23 phần trăm. Bước nh
 
 ## Đổi một điều
 
-- Giả sử ba nhà khoa học không có bể nào lạnh hơn nitrogen lỏng, 77 K. Họ sẽ phải bắt đầu ở đó với quy tắc một phần ba. $C_p$ ở 77 K là 54,45 J/(mol K). Họ sẽ mất bao nhiêu entropy? Bảng có 46,93 ở 77 K.
+- Giả sử ba nhà khoa học không có bể nào lạnh hơn nitơ lỏng, 77 K. Họ sẽ phải bắt đầu ở đó với quy tắc một phần ba. $C_p$ ở 77 K là 54,45 J/(mol K). Họ sẽ mất bao nhiêu entropy? Bảng có 46,93 ở 77 K.
 - Giả sử họ dừng ở 20 K. Khi ấy họ mất bao nhiêu?
 
 Đáp án: một phần ba của 54,45 là 18,15. Vậy sẽ thiếu 28,8 J/(mol K), tức là 17 phần trăm của giá trị ở 25 °C. Một phần ba của 11,00 là 3,67, còn bảng có 4,47. Vậy sẽ thiếu 0,8 J/(mol K). Hydrogen lỏng ở @fig:low-opening có mặt ở đó không phải vô cớ.

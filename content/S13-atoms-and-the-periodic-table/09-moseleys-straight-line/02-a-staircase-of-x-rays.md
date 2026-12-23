@@ -95,7 +95,7 @@ This is the picture that gave the chapter its name. Ten metals lie on one straig
 ::: law law:mos-line (Moseley's line) {evidence=xp:mos-ten-metals lean="none: an empirical law"}
 In words: from one element to the next, the square root of the frequency of the strong X-ray line goes up by the same step. As a rule for the metals from calcium to zinc:
 <!-- chb:allow U003 the text says in which count the frequency stands -->
-$$ \sqrt{f} = 0.0498 \times (Z - 1.08). $$ {#eq:mos-line}
+$$ \sqrt{f} = \qty{0.0498}{} \times (Z - \qty{1.08}{}). $$ {#eq:mos-line}
 Here $Z$ is the proton number, and $f$ is counted in billions of billions of waves for each second.
 :::
 
@@ -105,7 +105,7 @@ Now turn the rule round. Give it a line, and it gives you a proton number.
 
 ::: example ex:mos-read-the-line (Which place has copper?)
 Moseley measured 0.1549 nm for the strong line of copper. The last column of @fig:mos-from-line-to-number gives the root 1.391. Divide by the step, and add the 1.08:
-$$ \frac{1.391}{0.0498} + 1.08 = 27.93 + 1.08 = 29.01. $$
+$$ \frac{\qty{1.391}{}}{\qty{0.0498}{}} + \qty{1.08}{} = \qty{27.93}{} + \qty{1.08}{} = \qty{29.01}{}. $$
 So copper has the proton number 29. Nobody counted seats in a table for this. The number came out of a measurement.
 :::
 

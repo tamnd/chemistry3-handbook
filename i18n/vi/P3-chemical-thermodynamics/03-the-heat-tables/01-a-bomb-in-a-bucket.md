@@ -89,7 +89,7 @@ Năm bước từ nhiệt kế đến cái bảng, cho benzoic acid. Cạnh mỗ
 
 1. **Căn phòng.** Hai đường thẳng và một thời điểm, như ở trên.
 2. **Chiếc bình.** Nhân với $C$. Bây giờ bạn có số jun.
-3. **Dây mồi.** Sợi dây châm lửa cho mẫu cũng đã cháy. Và một ít nitrogen đã thành nitric acid. Cả hai đều toả nhiệt, mà nhiệt ấy không thuộc về mẫu. Trong 9313,6 calo, Dickinson trừ đi 10,8.
+3. **Dây mồi.** Sợi dây châm lửa cho mẫu cũng đã cháy. Và một ít nitơ đã thành nitric acid. Cả hai đều toả nhiệt, mà nhiệt ấy không thuộc về mẫu. Trong 9313,6 calo, Dickinson trừ đi 10,8.
 4. **Trạng thái chuẩn.** Trong bình thép, các khí ở áp suất 30 atm, và một ít carbon dioxide đã tan trong nước. Còn cái bảng dành cho từng chất ở 1 bar, đứng riêng một mình.
 5. **Chiếc bình hở.** Bình thép có thể tích cố định. Cái bảng thì dành cho áp suất không đổi. Mục sau nói về bước này.
 

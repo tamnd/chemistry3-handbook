@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure p3-05-stairs-of-entropy from figs/P3/p3-05-stairs-of-entropy.py, function stairs; fig:low-stairs -->
-<metadata id="m3-figure">{"name": "p3-05-stairs-of-entropy", "source": "figs/P3/p3-05-stairs-of-entropy.py", "function": "stairs", "labels": ["fig:low-stairs"], "sha256": "4831e261fc6b05b179cda5bd79c7cf0bd73327c2e6ad77c83c5e89c2c581e543", "kind": "graph", "sidecar": "414d0bc65b42dbb094dea1c3ee4f7b0b329dd3841bb614b80a6a833fe96e7b7d", "alt": "Entropy against temperature for two substances. Butadiene starts at zero, climbs to 85, jumps by 48.6 at 164 K, climbs to 187, jumps by 83.6 at 269 K and ends near 279 at 298 K. Water starts at 3.4, climbs to 41.5, jumps by 22 at 273 K, climbs to 87 and jumps by 109 at 373 K."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-stairs-of-entropy", "source": "figs/P3/p3-05-stairs-of-entropy.py", "function": "stairs", "labels": ["fig:low-stairs"], "sha256": "4831e261fc6b05b179cda5bd79c7cf0bd73327c2e6ad77c83c5e89c2c581e543", "kind": "graph", "sidecar": "a00f372ccc4cb296ad454eeed0b79455d2f8f0263d51758a08dfcd69a0563550", "alt": "Entropy against temperature for two substances. Butadiene starts at zero, climbs to 85, jumps by 48.6 at 164 K, climbs to 187, jumps by 83.6 at 269 K and ends near 279 at 298 K. Water starts at 3.4, climbs to 41.5, jumps by 22 at 273 K, climbs to 87 and jumps by 109 at 373 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

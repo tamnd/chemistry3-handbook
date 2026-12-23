@@ -13,10 +13,10 @@ Ngọn lửa gas trên bếp màu xanh và mỏng. Nó nóng được đến đ�
 Ý tưởng ấy là một cuốn sổ không có khoản chi. Giả sử methane và không khí đi vào ở 25 °C rồi cháy, và không chút nhiệt nào thoát ra. Nhiệt đi đâu? Chỉ còn một chỗ, là chính các sản phẩm. Chúng nóng lên cho đến khi chứa hết. @fig:tab-account vẽ điều đó.
 
 ::: figure fig:tab-account {fig=p3-03-flame-account width=1}
-Cuốn sổ của một ngọn lửa không mất gì. Khí nguội đi vào, khí nóng đi ra, và không có nhiệt qua ranh giới. Nitrogen của không khí có mặt ở cả hai bên.
+Cuốn sổ của một ngọn lửa không mất gì. Khí nguội đi vào, khí nóng đi ra, và không có nhiệt qua ranh giới. Nitơ của không khí có mặt ở cả hai bên.
 :::
 
-Hãy nhìn nitrogen. Nó không cháy, nhưng cũng phải được làm nóng. Trong không khí, cứ mỗi phân tử oxygen thì có 3,76 phân tử nitrogen (chúng tôi tính luôn argon vào đó). Vậy phương trình đầy đủ là
+Hãy nhìn nitơ. Nó không cháy, nhưng cũng phải được làm nóng. Trong không khí, cứ mỗi phân tử oxygen thì có 3,76 phân tử nitơ (chúng tôi tính luôn argon vào đó). Vậy phương trình đầy đủ là
 $$ \ce{CH4 + 2O2} + \qty{7.52}{}\,\ce{N2} \longrightarrow \ce{CO2 + 2H2O(g)} + \qty{7.52}{}\,\ce{N2}. $$
 
 ::: example ex:tab-flame (Ngọn lửa methane nóng nhất, nếu không có gì tan vỡ)
@@ -34,7 +34,7 @@ Ta cần 802,3. Số này cao hơn hàng thứ nhất 12,0, còn từ hàng này
 *Chắc chắn đến đâu?* Một bài báo tính cùng trường hợp này được 2326 K [@marzouk2023].
 :::
 
-Hãy nhìn cột của nitrogen. Nó lấy 64 phần trăm lượng nhiệt mà chẳng làm gì để đáp lại. Bỏ nó đi thì sao? Với oxygen nguyên chất, cũng cuốn sổ ấy cho 5210 K. (Bài báo có 5170 K cho trường hợp này, kém chúng tôi chưa đến một phần trăm.) Vì thế thợ hàn có một bình oxygen chứ không chỉ có bình gas.
+Hãy nhìn cột của nitơ. Nó lấy 64 phần trăm lượng nhiệt mà chẳng làm gì để đáp lại. Bỏ nó đi thì sao? Với oxygen nguyên chất, cũng cuốn sổ ấy cho 5210 K. (Bài báo có 5170 K cho trường hợp này, kém chúng tôi chưa đến một phần trăm.) Vì thế thợ hàn có một bình oxygen chứ không chỉ có bình gas.
 
 ::: figure fig:tab-nitrogen {fig=p3-03-nitrogen-is-a-load width=1}
 Những gì một phân tử methane phải làm nóng. Trong không khí, lúc cuối có hơn mười phân tử, còn trong oxygen chỉ có ba.
@@ -70,7 +70,7 @@ Hàng nào cũng thấp hơn hàng trên nó, và bạn nói được vì sao. �
 
 Cơ thể bạn cũng đốt đường, ở 37 °C và không có ngọn lửa. Trong bình thép, đường cho 16,5 kJ mỗi gam [@dickinson1915]. Trong cơ thể bạn, cũng gam đường ấy đi qua hàng chục bước. Cuối cùng nó cũng lại thành carbon dioxide và nước. Định luật Hess không hỏi về đường đi. Vậy năng lượng vẫn là 16,5 kJ cho mỗi gam, miễn là điểm đầu và điểm cuối như nhau.
 
-Điểm cuối có như nhau không? Với đường và chất béo thì gần như thế. Với protein thì không. Cơ thể không biến nitrogen trong protein thành $\ce{N2}$. Nó thải nitrogen ra theo nước tiểu dưới dạng urea (urê), mà urea thì vẫn còn cháy được. Vậy ở protein, bình thép tìm thấy nhiều nhiệt hơn cơ thể bạn. @fig:tab-body có các con số của một bảng kinh điển của Mỹ.
+Điểm cuối có như nhau không? Với đường và chất béo thì gần như thế. Với protein thì không. Cơ thể không biến nitơ trong protein thành $\ce{N2}$. Nó thải nitơ ra theo nước tiểu dưới dạng urea (urê), mà urea thì vẫn còn cháy được. Vậy ở protein, bình thép tìm thấy nhiều nhiệt hơn cơ thể bạn. @fig:tab-body có các con số của một bảng kinh điển của Mỹ.
 
 ::: figure fig:tab-body {fig=p3-03-body-as-slow-fire width=1}
 Từ bình thép đến cơ thể, tính bằng kcal cho một gam. Một phần đi ra theo nước tiểu, và một phần không được hấp thụ. Cột cuối đã được làm tròn ngay trong nguồn [@merrill1955].

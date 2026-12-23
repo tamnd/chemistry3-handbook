@@ -77,11 +77,11 @@ Có người đổ một lọ 1000 đồng xu ra sàn. Mỗi đồng xu ngửa m
 :::
 
 ::: exercise exr:low-sulfur {level=2 kind=context}
-Sulfur có hai dạng tinh thể. Dạng tà phương bền ở dưới 95,2 °C, dạng đơn tà bền ở trên nhiệt độ ấy. Nếu làm lạnh nhanh dạng đơn tà thì nó giữ nguyên như thế, ngay cả ở gần 0 K. Ở nhiệt độ chuyển dạng, 368,3 K, một mol nhận 401 J.
+Lưu huỳnh có hai dạng tinh thể. Dạng tà phương bền ở dưới 95,2 °C, dạng đơn tà bền ở trên nhiệt độ ấy. Nếu làm lạnh nhanh dạng đơn tà thì nó giữ nguyên như thế, ngay cả ở gần 0 K. Ở nhiệt độ chuyển dạng, 368,3 K, một mol nhận 401 J.
 
 Một bảng có các tổng tính từ không cho 368,3 K: dạng tà phương 37,01 J/(mol K), dạng đơn tà 38,10 J/(mol K) [@robie1995].
 
-1. Vẽ vòng đi cho sulfur như ở @fig:low-round-trip, với chỗ chuyển dạng ở 368,3 K. Nó có khép kín không?
+1. Vẽ vòng đi cho lưu huỳnh như ở @fig:low-round-trip, với chỗ chuyển dạng ở 368,3 K. Nó có khép kín không?
 2. Có người đề nghị một phép thử khác: làm tinh thể tà phương ấm lên từ không đến 25 °C, đốt nó, rồi làm y như vậy với tinh thể đơn tà. Phép thử này kiểm tra điều gì, định luật thứ nhất hay định luật thứ ba?
 3. Vì sao phép thử này gặp may khi tinh thể đơn tà biến đổi chậm?
 :::

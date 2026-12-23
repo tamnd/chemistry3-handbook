@@ -1,0 +1,16 @@
+key: smithso22011
+type: article
+authors: [S. J. Smith, J. van Aardenne, Z. Klimont, R. J. Andres, A. Volke, S. Delgado Arias]
+title: "Anthropogenic sulfur dioxide emissions: 1850-2005"
+journal: "Atmospheric Chemistry and Physics"
+volume: 11
+number: "3"
+pages: "1101-1116"
+year: 2011
+doi: 10.5194/acp-11-1101-2011
+url: "https://acp.copernicus.org/articles/11/1101/2011/"
+accessed: 2026-12-23
+open: true
+note: "Table 2 has the world for each tenth year: 2.06 million t in 1850, 130.8 in 1980 and 115.5 in 2005."
+uses:
+  I1/14: "How much sulfur dioxide people sent into the air."

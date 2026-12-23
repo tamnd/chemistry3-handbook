@@ -1,0 +1,44 @@
+# Q1, chapter 6. The function of two electrons in a flat box (states 1 and 2), its mirror image at the diagonal, and the factor between the two.
+# P is the point with electron 1 at 0.2 and electron 2 at 0.7 of the box. The still picture is figs/Q1/q1-06-exchange-is-a-mirror.py.
+inputs:
+  - key: kind
+    label: {en: "Kind: 1 plus, 2 minus", vi: "Loại: 1 cộng, 2 trừ"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+readout:
+  - key: before
+    label: {en: "Value at P", vi: "Giá trị tại P"}
+    digits: 2
+  - key: after
+    label: {en: "Value at P after the exchange", vi: "Giá trị tại P sau khi đổi chỗ"}
+    digits: 2
+say:
+  start:
+    en: "This is the function. Blue with + is above zero, orange with a minus sign is below zero. Go to step 2 to exchange the electrons."
+    vi: "Đây là hàm sóng. Xanh có dấu + là dương, cam có dấu trừ là âm. Sang bước 2 để đổi chỗ hai electron."
+  mirror:
+    en: "The exchange is a mirror at the diagonal. Each point goes to the other side."
+    vi: "Đổi chỗ là soi gương qua đường chéo. Mỗi điểm sang phía bên kia."
+  plus:
+    en: "The mirror image is the same picture. The factor is +1."
+    vi: "Ảnh gương là đúng bức hình cũ. Thừa số là +1."
+  minus:
+    en: "The mirror image has its colours exchanged. The factor is -1, and on the diagonal only zero is left."
+    vi: "Ảnh gương bị đổi màu. Thừa số là -1, và trên đường chéo chỉ còn số không."
+checks:
+  - in: {kind: 2, step: 3}
+    out: {before: -1.8786948648, after: 1.8786948648, say: minus}
+  - in: {kind: 1, step: 3}
+    out: {before: 0.2975560347, after: 0.2975560347, say: plus}
+  - in: {kind: 1, step: 1}
+    out: {before: 0.2975560347, say: start}
+  - in: {kind: 2, step: 2}
+    out: {after: 1.8786948648, say: mirror}

@@ -1,0 +1,14 @@
+key: usgsphosphate2025
+type: report
+authors: [Stephen M. Jasinski]
+title: Phosphate Rock
+publisher: U.S. Geological Survey
+number: Mineral Commodity Summaries 2025
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-phosphate.pdf
+accessed: 2026-12-23
+open: true
+note: Production and reserves by country, 240 million tonnes of rock mined in 2024 (an estimate) and 74,000 million tonnes of reserves. It says that no shortage is near and that nothing can take the place of phosphorus in farming.
+uses:
+  I1/09: "The rock that is mined and the rock that is known, in the data set group-15."
+  I1/14: "240 million t of phosphate rock in 2024, its producers and its reserves."

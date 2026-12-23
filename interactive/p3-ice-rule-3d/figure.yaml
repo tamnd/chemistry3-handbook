@@ -24,7 +24,7 @@ inputs:
     start: -32
 readout:
   - key: near
-    label: {en: "Hydrogen atoms near to the blue atom", vi: "Số nguyên tử hydrogen ở gần nguyên tử xanh"}
+    label: {en: "Hydrogen atoms near to the blue atom", vi: "Số nguyên tử hydrogen ở gần nguyên tử xanh lam"}
     unit: ""
     digits: 0
   - key: far
@@ -38,13 +38,13 @@ readout:
 say:
   first:
     en: "Look at the two yellow hydrogen atoms. They belong to the blue oxygen atom. Now pick another pattern."
-    vi: "Hãy nhìn hai nguyên tử hydrogen màu vàng. Chúng thuộc về nguyên tử oxygen màu xanh. Giờ hãy chọn hoạ tiết khác."
+    vi: "Hãy nhìn hai nguyên tử hydrogen màu vàng. Chúng thuộc về nguyên tử oxygen màu xanh lam. Giờ hãy chọn hoạ tiết khác."
   other:
     en: "The oxygen atoms did not move. Again two are near and two are far, but not the same ones."
     vi: "Các nguyên tử oxygen không đổi chỗ. Vẫn hai nguyên tử ở gần và hai ở xa, nhưng không còn là bộ cũ."
   again:
     en: "The blue atom has a way that you have seen before. Look at its neighbours: the pattern as a whole is new."
-    vi: "Nguyên tử xanh có một cách mà bạn đã gặp. Hãy nhìn các láng giềng của nó: cả hoạ tiết thì vẫn mới."
+    vi: "Nguyên tử xanh lam có một cách mà bạn đã gặp. Hãy nhìn các láng giềng của nó: cả hoạ tiết thì vẫn mới."
 # The rule was checked for all 27 atoms in all twelve patterns by the search in Python.
 checks:
   - in: {pattern: 1, turn: -6, tilt: -32}

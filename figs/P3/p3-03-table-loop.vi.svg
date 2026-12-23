@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p3-03-table-loop from figs/P3/p3-03-table-loop.py, function loop; fig:tab-loop -->
-<metadata id="m3-figure">{"name": "p3-03-table-loop", "source": "figs/P3/p3-03-table-loop.py", "function": "loop", "labels": ["fig:tab-loop"], "sha256": "ae2bcb6d55b6b9cf25f8fb1b632331fe8ea48bbc41a5cf7cb913406c20a9e053", "kind": "graph", "sidecar": "707b2cf8c9b72ab850f4445d4a7bf7d520629019196c94c9c1bcbbb69d26929f", "alt": "Left: three levels, the elements at 0, ammonia at minus 45.9 and nitrogen with liquid water at minus 428.7 kJ/mol, with the measured fire of minus 382.8 between the last two. Right: the formation value against the heat of burning, a falling line; the point for 382.8 stands at minus 45.9."}</metadata>
+<metadata id="m3-figure">{"name": "p3-03-table-loop", "source": "figs/P3/p3-03-table-loop.py", "function": "loop", "labels": ["fig:tab-loop"], "sha256": "ae2bcb6d55b6b9cf25f8fb1b632331fe8ea48bbc41a5cf7cb913406c20a9e053", "kind": "graph", "sidecar": "cf2c7936d7c362c74f8d785aeb31b51d3b1b91adccdc4f6f5b9a2c5283a0e57d", "alt": "Left: three levels, the elements at 0, ammonia at minus 45.9 and nitrogen with liquid water at minus 428.7 kJ/mol, with the measured fire of minus 382.8 between the last two. Right: the formation value against the heat of burning, a falling line; the point for 382.8 stands at minus 45.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

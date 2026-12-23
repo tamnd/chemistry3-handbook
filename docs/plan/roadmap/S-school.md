@@ -54,7 +54,7 @@ Take the first row that you cannot do with confidence. An adult who starts again
 
 | Code | Title | Level | Grades | Prerequisites | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- | --- |
-| S1 | What Things Are Made Of | elementary | 1, 2 | none | 200 | Choose the best material for a job with a fair test |
+| S1 | What Things Are Made Of | elementary | 1, 2 | none | 297 | Choose the best material for a job with a fair test |
 | S2 | Water, Ice and Steam | elementary | 1, 2 | none | 200 | Tell the journey of a drop, and show each step at home |
 | S3 | Mixing and Separating | elementary | 2, 3 | S1, S2 | 140 | Unmix salt, sand, paper clips and water |
 | S4 | Cooking, Rusting and Burning | elementary | 3, 4 | S3 | 150 | Say with evidence when a new substance has formed |
@@ -95,7 +95,7 @@ prereqs: []
 math3: []
 phys3: []
 cas: []
-pages: 200
+pages: 297
 status: planned
 ```
 

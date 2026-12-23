@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.36pt" height="255.67pt" viewBox="0 0 363.36 255.67">
 <!-- figure p3-05-entropy-table from figs/P3/p3-05-entropy-table.py, function scale; fig:low-entropy-table -->
-<metadata id="m3-figure">{"name": "p3-05-entropy-table", "source": "figs/P3/p3-05-entropy-table.py", "function": "scale", "labels": ["fig:low-entropy-table"], "sha256": "a39464d21679fef3b8055239cf22f9eae0e7cc470c4699f66d88e5b062924f01", "kind": "graph", "sidecar": "9e9f71fb92053f1b8633f8714959bba8a401d2c160651b098cd97f92ce3768d0", "alt": "Sixteen substances on one upright scale from 0 to 250, in four columns. Hard crystals from diamond, 2.4, to corundum, 51. Soft crystals from lead, 65, to benzoic acid, 168. Liquids from water, 70, to bromine, 152. Gases from helium, 126, to sulfur dioxide, 248."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-entropy-table", "source": "figs/P3/p3-05-entropy-table.py", "function": "scale", "labels": ["fig:low-entropy-table"], "sha256": "a39464d21679fef3b8055239cf22f9eae0e7cc470c4699f66d88e5b062924f01", "kind": "graph", "sidecar": "07466e3f4038349234f4d1d36485b78c6f5c405de79fc42b78d0b2c93484ced6", "alt": "Sixteen substances on one upright scale from 0 to 250, in four columns. Hard crystals from diamond, 2.4, to corundum, 51. Soft crystals from lead, 65, to benzoic acid, 168. Liquids from water, 70, to bromine, 152. Gases from helium, 126, to sulfur dioxide, 248."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -503,18 +503,12 @@
 <use xlink:href="#glyph-1-6" x="288.687" y="78.74"/>
 <use xlink:href="#glyph-1-1" x="293.538" y="78.74"/>
 <use xlink:href="#glyph-1-11" x="295.964" y="78.74"/>
-<use xlink:href="#glyph-1-23" x="298.792" y="78.74"/>
+<use xlink:href="#glyph-1-5" x="298.792" y="78.74"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-22" x="302.059" y="78.74"/>
-<use xlink:href="#glyph-1-7" x="306.57" y="78.74"/>
-<use xlink:href="#glyph-1-32" x="311.046" y="78.74"/>
-<use xlink:href="#glyph-1-6" x="315.047" y="78.74"/>
-</g>
-<g fill="#be123c">
-<use xlink:href="#glyph-1-21" x="322.126" y="78.74"/>
-<use xlink:href="#glyph-1-33" x="326.289" y="78.74"/>
-<use xlink:href="#glyph-1-8" x="330.451" y="78.74"/>
+<use xlink:href="#glyph-1-21" x="305.514" y="78.74"/>
+<use xlink:href="#glyph-1-33" x="309.676" y="78.74"/>
+<use xlink:href="#glyph-1-8" x="313.838" y="78.74"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-1-3" x="288.687" y="61.365"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.67pt" height="226.87pt" viewBox="0 0 374.67 226.87">
 <!-- figure p3-03-two-ways-at-723 from figs/P3/p3-03-two-ways-at-723.py, function ways; fig:tab-two-ways -->
-<metadata id="m3-figure">{"name": "p3-03-two-ways-at-723", "source": "figs/P3/p3-03-two-ways-at-723.py", "function": "ways", "labels": ["fig:tab-two-ways"], "sha256": "1a8ace552c0406ea2bd3089c0d85109b0eb8cc65a7f3afee74b2b2744bf87b14", "kind": "graph", "sidecar": "138e7d7e16764efa09d19112b22f437cd6059a0e6a43eb34dd6a78e0d06fcd83", "alt": "Four levels to scale. Cold nitrogen and hydrogen at 0. The left way goes up by 49.9 to hot gases and then down by 105.7. The right way goes down by 91.8 to cold ammonia and up by 36.0. Both end at hot ammonia, minus 55.8 kJ."}</metadata>
+<metadata id="m3-figure">{"name": "p3-03-two-ways-at-723", "source": "figs/P3/p3-03-two-ways-at-723.py", "function": "ways", "labels": ["fig:tab-two-ways"], "sha256": "1a8ace552c0406ea2bd3089c0d85109b0eb8cc65a7f3afee74b2b2744bf87b14", "kind": "graph", "sidecar": "088cfcc43d874f7746e891d6e8484275a9a9dc2481befe131a67d05b02f05590", "alt": "Four levels to scale. Cold nitrogen and hydrogen at 0. The left way goes up by 49.9 to hot gases and then down by 105.7. The right way goes down by 91.8 to cold ammonia and up by 36.0. Both end at hot ammonia, minus 55.8 kJ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
