@@ -1,7 +1,7 @@
 ---
 title: Nghiêng những chiếc lọ
 source: content/S1-what-things-are-made-of/09-runny-lumpy-powdery/04-tilt-the-jars.md
-source_hash: 5499111e
+source_hash: da8cc47a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

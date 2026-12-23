@@ -1,7 +1,7 @@
 ---
 title: Phẳng hay thành đống?
 source: content/S1-what-things-are-made-of/09-runny-lumpy-powdery/01-flat-or-heap.md
-source_hash: 4adc9414
+source_hash: baad54d9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

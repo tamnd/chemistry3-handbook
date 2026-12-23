@@ -1,7 +1,7 @@
 ---
 title: Cục, hạt, bột
 source: content/S1-what-things-are-made-of/09-runny-lumpy-powdery/03-lump-grains-powder.md
-source_hash: 9a5c4a54
+source_hash: 3e52ad44
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

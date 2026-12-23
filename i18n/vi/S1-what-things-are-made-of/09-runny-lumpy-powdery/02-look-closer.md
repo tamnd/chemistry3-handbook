@@ -1,7 +1,7 @@
 ---
 title: Nhìn gần hơn
 source: content/S1-what-things-are-made-of/09-runny-lumpy-powdery/02-look-closer.md
-source_hash: 7247fd43
+source_hash: 0f71d65d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

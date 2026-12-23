@@ -1,7 +1,7 @@
 ---
 title: Về tới con cừu
 source: content/S1-what-things-are-made-of/10-from-the-ground-from-plants-from-animals/01-back-to-the-sheep.md
-source_hash: f46b21b9
+source_hash: 4505685e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

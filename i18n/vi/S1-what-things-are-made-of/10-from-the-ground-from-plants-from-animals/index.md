@@ -1,7 +1,7 @@
 ---
 title: Từ đất, từ cây, từ con vật
 source: content/S1-what-things-are-made-of/10-from-the-ground-from-plants-from-animals/index.md
-source_hash: 987833b8
+source_hash: ab81c2f5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
