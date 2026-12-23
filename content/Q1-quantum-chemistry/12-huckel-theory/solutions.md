@@ -34,7 +34,7 @@ title: Solutions
 
 ::: answer chk:huc-beta
 1. The heat of a molecule with three rings: 75 kJ/mol from benzene. The heat of a chain with six atoms: 36 kJ/mol from butadiene. The light that hexatriene takes in: 446 kJ/mol from butadiene, and even this will be too small. The last question, the length of a bond, needs no $\beta$.
-2. $3.683 \cdot 75 = 277$ kJ/mol. The heats of formation of naphthalene and trans-decalin give $262 \pm 10$.
+2. $3.683 \cdot 75 = 276$ kJ/mol. The heats of formation of naphthalene and trans-decalin give $262 \pm 10$.
 3. 145.8 pm. It is 2.6 pm too short, but the bond is the longest in the model and in the molecule.
 4. "From the heat of hydrogenation of benzene."
 :::
@@ -107,7 +107,7 @@ Count the electrons: (a) 4, no. (b) 2, yes. (c) 4, no. (d) 8, no. (e) 10, yes.
 
 *(c)* The model says flat, by up to 29 kJ/mol. The molecule is turned by 44 degrees, and both ways out of there cost about 6 kJ/mol. The model does not know that the hydrogen atoms beside the joining bond come close to each other in the flat molecule. They belong to the frame. The two effects are nearly equal, and the molecule stops half way.
 
-*(d)* $154.9 - 0.370 \cdot 22.7 = 146.5$ pm for the flat molecule. When it is turned, the order falls to 0.274, and the length rises to 148.7 pm.
+*(d)* $154.9 - 0.370 \cdot 22.7 = 146.5$ pm for the flat molecule. When it is turned, the order falls to 0.275, and the length rises to 148.7 pm.
 :::
 
 ::: solution exr:huc-test-the-length-rule
@@ -175,7 +175,7 @@ Put $\mathsf A c = xc$ into both sides.
 
 *(c)* Butadiene: the filled levels become 1.152 and 0.535, the sum is 3.375, and two double bonds have 3.200. The gain is 0.175. For benzene it is $5.867 - 4.800 = 1.067$. The ratio was 4.2, and now it is 6.1.
 
-*(d)* It goes too far. The heats have the ratio $150.3/17.0 = 8.8$. With the overlap $\beta'$ is 141 kJ/mol from benzene and 98 from butadiene. They have come closer, a factor of 1.4 in place of 2.1, but they do not agree. The frame and the lengths of the bonds are still missing.
+*(d)* It goes too far. The heats have the ratio $150.3/17.0 = 8.8$. With the overlap $\beta'$ is 141 kJ/mol from benzene and 97 from butadiene. They have come closer, a factor of 1.4 in place of 2.1, but they do not agree. The frame and the lengths of the bonds are still missing.
 :::
 
 ::: hint exr:huc-gap-that-stays

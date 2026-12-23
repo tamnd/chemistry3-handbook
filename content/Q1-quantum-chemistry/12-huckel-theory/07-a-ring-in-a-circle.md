@@ -49,6 +49,6 @@ Do your own work first. This is what the formula gives.
 
 With a sharp pencil a height is good to about 1 mm, and this is 0.02 in $x$. So the sums should agree to about 0.1.
 
-For each electron, the winner is the smallest ring, with two electrons at $x = 2$. Did you expect that? A mean of 2 cannot be beaten, since no level lies lower. But a ring of three pays for it in the frame: its corners have 60 degrees. The compass does not know this. It knows the cloud and nothing else.
+For each electron, the winner is any ring with only two electrons. Both sit at $x = 2$, and a mean of 2 cannot be beaten, since no level lies lower. Did you expect a tie? Of the best numbers in the table, those of the rings of three and four reach it. But small rings pay for it in the frame: the corners of a ring of three have 60 degrees. The compass does not know this. It knows the cloud and nothing else.
 
 **What this lab leaves out.** You have drawn the model and not a molecule. The sheet cannot tell you whether a ring is flat, and it cannot tell you how large $\beta$ is. For this you need numbers that somebody measured. They come now.

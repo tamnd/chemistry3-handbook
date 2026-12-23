@@ -46,7 +46,7 @@ The third road is light. If the cloud of ethene takes up light, one electron goe
 *Butadiene.* The band is at 217 nm, and this is 5.71 eV. The step at the border is $2 \cdot 0.618\beta = 1.236\beta$. So $\beta$ has the size 4.62 eV, or 446 kJ/mol.
 :::
 
-Now the disagreement is no longer a factor of two. Light gives a $\beta$ that is five to twelve times that from heat. And from molecule to molecule it moves again: hexatriene, with its band at 252 nm, gives 5.5 eV (@fig:huc-one-letter-four-values).
+Now the disagreement is no longer a factor of two. Light gives a $\beta$ that is about five to twelve times that from heat. And from molecule to molecule it moves again: hexatriene, with its band at 252 nm, gives 5.5 eV (@fig:huc-one-letter-four-values).
 
 ::: figure fig:huc-one-letter-four-values {fig=q1-12-one-letter-four-values width=1}
 One letter and four values. The size of $\beta$ from two heats and from two colours, in kJ/mol and in eV.
@@ -60,7 +60,7 @@ Energy of the light that is taken in, against the gap at the border in units of 
 
 ## What the letter hides {#sec:huc-what-beta-hides}
 
-$\beta$ is not a constant of nature like the charge of the electron. It is a *place* where the model puts all that it does not say: the push of the electrons, the frame that gives way, the length of the bonds, the overlap. A heat compares two molecules in their lowest states, and in the difference much of this cancels. Light compares two states of one molecule. There two electrons leave one common function and go to two different ones, and the push changes a lot. So other things go into the letter, and another number comes out.
+$\beta$ is not a constant of nature like the charge of the electron. It is a *place* where the model puts all that it does not say: the push of the electrons, the frame that gives way, the length of the bonds, the overlap. A heat compares two molecules in their lowest states, and in the difference much of this cancels. Light compares two states of one molecule. There two electrons that shared one function sit in two different ones afterwards, and the push changes a lot. So other things go into the letter, and another number comes out.
 
 This does not make the letter useless. Take $\beta$ from one kind of measurement, and use it for the same kind and for similar molecules. The heat of naphthalene gives a $\beta$ of 71 kJ/mol, close to the 75 of benzene [@linstrom2026]. For the colour of naphthalene both are worth nothing. @fig:huc-check-beta asks you to choose.
 
