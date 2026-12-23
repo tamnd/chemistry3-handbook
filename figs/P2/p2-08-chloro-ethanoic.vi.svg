@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.69pt" height="115.49pt" viewBox="0 0 361.69 115.49">
 <!-- figure p2-08-chloro-ethanoic from figs/P2/p2-08-chloro-ethanoic.py, function chloro_ethanoic; fig:pro-chloro-ethanoic -->
-<metadata id="m3-figure">{"name": "p2-08-chloro-ethanoic", "source": "figs/P2/p2-08-chloro-ethanoic.py", "function": "chloro_ethanoic", "labels": ["fig:pro-chloro-ethanoic"], "sha256": "9f614b5daa2ebc27f0f4fbdba039b605d59abe8d67ccd4b51890e9ac9920caac", "kind": "structure", "sidecar": "0ddb7abe5b65eee452d689d157ee967b71303d340a59655bba1c6da6669a5e22", "alt": "Four structural formulas in a row. Ethanoic acid with a CH3 group has pKa 4.76. With one Cl atom in place of one H atom it has 2.87, with two 1.35 and with three 0.51. The acid constant is 78, 2,600 and 18,000 times larger than that of ethanoic acid."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-chloro-ethanoic", "source": "figs/P2/p2-08-chloro-ethanoic.py", "function": "chloro_ethanoic", "labels": ["fig:pro-chloro-ethanoic"], "sha256": "c5d37b77d802252975a47bce1c49fa86b85f7b52c981fb42c37d9da0ca008f14", "kind": "structure", "sidecar": "5e76292623f534afbcd67580e599bb6c4474e11e35127be9d39811554f930411", "alt": "Four structural formulas in a row. Ethanoic acid with a CH3 group has pKa 4.76. With one Cl atom in place of one H atom it has 2.87, with two 1.35 and with three 0.51. The acid constant is 78, 2600 and 18,000 times larger than that of ethanoic acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

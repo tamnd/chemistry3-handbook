@@ -30,7 +30,7 @@ def rectangles_and_squares(left, right):
         left.polygon([f(0, 0), f(p, 0), f(p, q), f(0, q)], fill=tint(LINE, 0.72), color=LINE, width=0.7)
         right.polygon([g(0, 0), g(p, 0), g(p, p), g(0, p)], fill=tint(READ, 0.72), color=READ, width=0.7)
         f.point(p, q, color=READ, r=2.2)
-    left.text(f(37, 70), "sum 14237", pos="center", color=LINE, gap=0)
+    left.text(f(37, 70), "sum 14,237", pos="center", color=LINE, gap=0)
     right.text(g(37, 48), "sum 9863", pos="center", color=READ, gap=0)
     left.caption = "width times height"
     right.caption = "width times width"

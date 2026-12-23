@@ -62,8 +62,9 @@ jobs:
       - name: Build the website and check it
         run: chb site sync --root handbook --site site
       - name: Use each moving figure in Chrome
-        # The list of faults goes to the summary of the run. When the list of main is empty for the first time, add --fail here.
-        run: chb site figures --site site --summary "$GITHUB_STEP_SUMMARY" --sheet figures.html
+        # The list of faults goes to the summary of the run, and a fault stops the run. The list was empty for the first time
+        # on 2026-12-23, with 266 moving figures in two languages.
+        run: chb site figures --site site --fail --summary "$GITHUB_STEP_SUMMARY" --sheet figures.html
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         if: ${{ !cancelled() && hashFiles('figures.html') != '' }}
         with:

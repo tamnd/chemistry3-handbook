@@ -52,10 +52,10 @@ The plan is only as good as its $s$. By @eq:sca-s-of-s, an $s$ from five old rea
 
 "The first five readings gave $P = 0.09$. So we took some more until it was clear." It sounds like careful work, and it is a machine for false alarms.
 
-We let a computer do it 20 000 times, with two groups from one bell, where there is nothing to find. It starts with five readings in each group. Then it adds one to each, tests again, and stops as soon as $P$ is below 0.05. After five readings there are 5 false alarms in 100, as promised. If one goes on up to ten, there are 12. Up to fifty there are 27 (@fig:two-until-it-works).
+We let a computer do it 20,000 times, with two groups from one bell, where there is nothing to find. It starts with five readings in each group. Then it adds one to each, tests again, and stops as soon as $P$ is below 0.05. After five readings there are 5 false alarms in 100, as promised. If one goes on up to ten, there are 12. Up to fifty there are 27 (@fig:two-until-it-works).
 
 ::: figure fig:two-until-it-works {fig=f3-08-until-it-works width=0.9}
-How many of 100 experiments have raised a false alarm, if you test after each new pair of readings and stop at the first $P$ below 0.05. The dashed line is what a single test promises. Simulated, 20 000 experiments.
+How many of 100 experiments have raised a false alarm, if you test after each new pair of readings and stop at the first $P$ below 0.05. The dashed line is what a single test promises. Simulated, 20,000 experiments.
 :::
 
 So fix $N$ before you start, and test once. If the range is too wide in the end, say so, and plan a new experiment. The first one has told you the $s$ for it.

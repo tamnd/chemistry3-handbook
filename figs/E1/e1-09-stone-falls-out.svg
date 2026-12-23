@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure e1-09-stone-falls-out from figs/E1/e1-09-stone-falls-out.py, function falls; fig:scl-falls-out -->
-<metadata id="m3-figure">{"name": "e1-09-stone-falls-out", "source": "figs/E1/e1-09-stone-falls-out.py", "function": "falls", "labels": ["fig:scl-falls-out"], "sha256": "ce93d650b86c0692fa269692a7e5aae9136ab9b99698f4fdb28927b82c4e8b21", "kind": "particles", "alt": "Two glasses of water as particles. Left, cold: three calcium ions and six hydrogencarbonate ions swim in the water. Right, hot: two calcium ions and two carbonate ions sit together as a solid on the floor, two molecules of carbon dioxide leave the water, and one calcium ion with two hydrogencarbonate ions still swims."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-stone-falls-out", "source": "figs/E1/e1-09-stone-falls-out.py", "function": "falls", "labels": ["fig:scl-falls-out"], "sha256": "8f319758254f0b4c03fcdaa8777cd29e195c8be9bd8dce73991307135ecef113", "kind": "particles", "alt": "Two glasses of water as particles. Left, cold: three calcium ions and six hydrogencarbonate ions swim in the water. Right, hot: two calcium ions and two carbonate ions sit together as a solid on the floor, two molecules of carbon dioxide leave the water, and one calcium ion with two hydrogencarbonate ions still swims."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

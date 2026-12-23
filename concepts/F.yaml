@@ -942,6 +942,7 @@
 - id: hydrate
   term:
     en: hydrate
+    vi: muối ngậm nước
   forms:
     en: [hydrates]
   home: F4/03-ions-and-salts/05-water-in-the-crystal
@@ -949,6 +950,7 @@
 - id: stock-name
   term:
     en: Stock name
+    vi: tên Stock
   forms:
     en: [Stock names]
   home: F4/03-ions-and-salts/04-the-roman-numeral

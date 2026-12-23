@@ -1,7 +1,7 @@
 ---
 title: Mol
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/02-the-mole.md
-source_hash: 19c63f44
+source_hash: 5f4a2ebb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

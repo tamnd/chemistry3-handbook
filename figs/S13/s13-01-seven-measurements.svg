@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.82pt" height="164.44pt" viewBox="0 0 295.82 164.44">
 <!-- figure s13-01-seven-measurements from figs/S13/s13-01-seven-measurements.py, function seven; fig:ray-seven -->
-<metadata id="m3-figure">{"name": "s13-01-seven-measurements", "source": "figs/S13/s13-01-seven-measurements.py", "function": "seven", "labels": ["fig:ray-seven"], "sha256": "34d70a17d451768be99b3e741ed6b24150ec2c6430a5e0141580cbf7e5cd2b7e", "kind": "graph", "alt": "A graph with seven points, one for each measurement, five with an aluminium cathode and two with a platinum cathode. The values in micrograms for one coulomb are 0.013, 0.011, 0.012, 0.015, 0.015, 0.013 and 0.011. A dashed line marks the mean, 0.0129."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-seven-measurements", "source": "figs/S13/s13-01-seven-measurements.py", "function": "seven", "labels": ["fig:ray-seven"], "sha256": "07e0250628f23640eac68090b6258f17663e8292579c69571b90dbb189f7123d", "kind": "graph", "alt": "A graph with seven points, one for each measurement, five with an aluminium cathode and two with a platinum cathode. The values in micrograms for one coulomb are 0.013, 0.011, 0.012, 0.015, 0.015, 0.013 and 0.011. A dashed line marks the mean, 0.0129."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,4 @@
+- Added: P2 Chapter 5 in Vietnamese, complete with its two labs, problems and solutions, and with its figures.
+- Added: Vietnamese words for eleven terms of chemical equilibrium in the glossary.
+- Fixed: the title of the example with carbon monoxide and steam in P2 Section 5.4 said that water takes the oxygen, and it is the water that loses it.
+- Fixed: the text for screen readers of the figure with ln K against 1/T in P2 Section 5.5 gave wrong values at the ends of the two lines.

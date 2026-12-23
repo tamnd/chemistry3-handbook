@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure s13-01-same-from-any-metal from figs/S13/s13-01-same-from-any-metal.py, function anymetal; fig:ray-any-metal -->
-<metadata id="m3-figure">{"name": "s13-01-same-from-any-metal", "source": "figs/S13/s13-01-same-from-any-metal.py", "function": "anymetal", "labels": ["fig:ray-any-metal"], "sha256": "4a3256a5d410b5501284bd3df978330adc306658f134bb3751a90c9e07b5ac77", "kind": "drawing", "alt": "At the left three blocks: aluminium, iron, platinum, with balls in three shades for their atoms. From each block a small blue ball with a minus flies to the right, and all three are equal. In the middle: air, hydrogen or carbon dioxide in the tube. At the right: the same mass for each unit of charge."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-same-from-any-metal", "source": "figs/S13/s13-01-same-from-any-metal.py", "function": "anymetal", "labels": ["fig:ray-any-metal"], "sha256": "4fe2cc456fc276d2feba9a2bc14285cf8a26c5a61609f4156857d9ce17f0e1d6", "kind": "drawing", "alt": "At the left three blocks: aluminium, iron, platinum, with balls in three shades for their atoms. From each block a small blue ball with a minus flies to the right, and all three are equal. In the middle: air, hydrogen or carbon dioxide in the tube. At the right: the same mass for each unit of charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

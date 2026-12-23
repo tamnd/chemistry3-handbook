@@ -1,0 +1,11 @@
+# The ring of three opens. The pair of the C-O bond at the carbon atom with two CH3 groups goes to the oxygen atom, which has a
+# proton too many. A carbon atom with three lines and a plus sign is left.
+id: protonated-dimethyloxirane-opens
+name: protonated 2,2-dimethyloxirane opens
+states:
+  - smiles: "[O+:1]1([H:7])[CH2:2][C:3]1([CH3:4])[CH3:5]"
+    xy: {1: [0.5, 0.866], 7: [0.5, 1.8], 2: [0, 0], 3: [1, 0], 4: [1.866, 0.5], 5: [1.5, -0.866]}
+    arrows:
+      - {from: 1-3, to: 1}
+  - smiles: "[O:1]([H:7])[CH2:2][C+:3]([CH3:4])[CH3:5]"
+    xy: {1: [-0.5, 0.866], 7: [-1.5, 0.866], 2: [0, 0], 3: [1, 0], 4: [1.5, 0.866], 5: [1.5, -0.866]}

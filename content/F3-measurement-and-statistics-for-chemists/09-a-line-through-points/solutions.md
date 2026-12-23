@@ -120,7 +120,7 @@ $b = 1.379 \pm 0.036$ s/mg, with $N - 1$ under the line. It is no gift. You paid
 ::: solution exr:fit-line-through-zero
 The sum of squares is
 $$ \sum (y_i - bx_i)^2 = b^2\sum x_i^2 - 2b\sum x_i y_i + \sum y_i^2 = \sum x_i^2\left(b - \frac{\sum x_i y_i}{\sum x_i^2}\right)^2 + \text{the rest}, $$
-and the rest has no $b$ in it. The bracket is zero at $b = \sum x_i y_i/\sum x_i^2$. For the clock, $\sum x_i y_i = 71704$ and $\sum x_i^2 = 51999$, so $b = 1.379$. The squares of the residuals add to 274. One number was fixed, so divide by $N - 1 = 4$: $u = \sqrt{274/4} = 8.3$ s, and $8.3/\sqrt{51999} = 0.036$.
+and the rest has no $b$ in it. The bracket is zero at $b = \sum x_i y_i/\sum x_i^2$. For the clock, $\sum x_i y_i = 71{,}704$ and $\sum x_i^2 = 51{,}999$, so $b = 1.379$. The squares of the residuals add to 274. One number was fixed, so divide by $N - 1 = 4$: $u = \sqrt{274/4} = 8.3$ s, and $8.3/\sqrt{51{,}999} = 0.036$.
 
 The uncertainty is small because the line has a pin at zero, far from the points, and we told the formula that this pin is exact. If the true line does not go through zero, $b$ is wrong by more than 0.036, and nothing warns you. The free line gave $1.44 \pm 0.09$, and the weighted one 1.57.
 :::

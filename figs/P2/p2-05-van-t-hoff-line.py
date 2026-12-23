@@ -10,7 +10,7 @@ from chb.figlib import physics as pl
 
 @figure("p2-05-van-t-hoff-line", size=(FULL, 3.0), aspect="auto", kind="graph",
         alt="ln K from minus 10 to 20 against 1000 K divided by T, from 1.4 to 3.8. The line of ammonia rises from minus 8 at the "
-            "hot left end to 18 at 0 degrees Celsius. The line of N2O4 falls from 7 to minus 4. Three measured points between 27 "
+            "hot left end to 17 at 0 degrees Celsius. The line of N2O4 falls from 12 to minus 4. Three measured points between 27 "
             "and 111 degrees lie on it. On top is a scale in degrees Celsius.")
 def van_t_hoff_line(c):
     pl.plot_frame(c, 1.4, 3.8, -10, 20, x="1000\\,\\mathrm{K}/T", y="", xticks=(1.5, 2, 2.5, 3, 3.5), yticks=(-10, -5, 0, 5, 10, 15, 20))

@@ -28,7 +28,7 @@ Salicylic acid, on the left, and aspirin. The hydrogen atom on the yellow patch 
 In a teaching laboratory a student starts with 2.00 g of salicylic acid. The other reactant is in excess. At the end she has 2.10 g of dry aspirin. What is the yield?
 
 First the promise. Salicylic acid has the molar mass 138.122 g/mol, so there is $2.00/138.122 = 0.01448$ mol. Each molecule gives one molecule of aspirin, with 180.159 g/mol. The promise is $0.01448 \times 180.159 = 2.61$ g. Then
-$$ \text{yield} = \frac{\qty{2.10}{g}}{\qty{2.61}{g}} = 0.805, \text{ or 80.5 percent.} $$
+$$ \text{yield} = \frac{\qty{2.10}{g}}{\qty{2.61}{g}} = \qty{0.805}{}, \text{ or 80.5 percent.} $$
 :::
 
 She got more grams than she started with, 2.10 g from 2.00 g. That does not make the yield larger than 100 percent. The molecule of aspirin is heavier, because it got something from the other reactant. So never divide the mass of the product by the mass of a reactant. First ask what was promised.
@@ -56,7 +56,7 @@ The five glasses have such a gap too. Part of the gas does not leave. It stays d
 A medicine is seldom made in one step. The product of the first reaction is the reactant of the second, and so on. What is left after five steps, if each step has a yield of 80 percent?
 
 It is not 80 percent. Each step takes its share from what the step before has left:
-$$ 0.80 \times 0.80 \times 0.80 \times 0.80 \times 0.80 = 0.80^5 = 0.33. $$ {#eq:lim-chain}
+$$ \qty{0.80}{} \times \qty{0.80}{} \times \qty{0.80}{} \times \qty{0.80}{} \times \qty{0.80}{} = \qty{0.80}{}^5 = \qty{0.33}{}. $$ {#eq:lim-chain}
 Two thirds of the work is gone, and no step was bad. @fig:lim-yield-chain has the same count for two other yields.
 
 ::: figure fig:lim-yield-chain {fig=p1-03-yield-chain width=0.86}
