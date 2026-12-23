@@ -27,10 +27,10 @@ say:
     vi: "Màu giảm cùng nhịp với A: {signal} trên 0,80 là {left} phần trăm."
   pressure:
     en: "The pressure rises from 40 to 80 kPa. It shows {signal} kPa now, and {left} percent of the way are still to come."
-    vi: "Áp suất tăng từ 40 lên 80 kPa. Bây giờ nó chỉ {signal} kPa, và còn {left} phần trăm quãng đường phía trước."
+    vi: "Áp suất tăng từ 40 lên 80 kPa. Bây giờ nó chỉ {signal} kPa, và {left} phần trăm quãng đường còn chưa đi."
   voltage:
     en: "The voltage is a logarithm, so it falls on a straight line and has no end. {signal} mV means that {left} percent are left."
-    vi: "Điện áp là một logarit, nên nó giảm theo đường thẳng và không có điểm cuối. {signal} mV nghĩa là còn {left} phần trăm."
+    vi: "Điện áp là một logarit, nên nó giảm trên một đường thẳng và không có lúc cuối. {signal} mV nghĩa là còn {left} phần trăm."
 # By hand at 7 minutes: exp(-0.7) = 0.496585, so 0.8 x 0.496585 = 0.397268, 40 x (2 - 0.496585) = 60.1366 and
 # 59.16 x log10(0.496585) = -17.985.
 checks:

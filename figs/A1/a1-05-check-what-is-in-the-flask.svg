@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-05-check-what-is-in-the-flask from figs/A1/a1-05-check-what-is-in-the-flask.py, function crowds; fig:abt-check-flask -->
-<metadata id="m3-figure">{"name": "a1-05-check-what-is-in-the-flask", "source": "figs/A1/a1-05-check-what-is-in-the-flask.py", "function": "crowds", "labels": ["fig:abt-check-flask"], "sha256": "c8439fca96146b564f382224b472125af83fd4852174599a031e751275e861ae", "kind": "particles", "alt": "Four boxes with 40 circles each. In A 20 circles are full and 20 open. In B all are open, with 5 dark dots between them. In C all are full. In D 3 are full and 37 are open."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-check-what-is-in-the-flask", "source": "figs/A1/a1-05-check-what-is-in-the-flask.py", "function": "crowds", "labels": ["fig:abt-check-flask"], "sha256": "68a03d691928a20f63f4ee0f375338ee85e2fcf883aea601f0c6df19dc10e76a", "kind": "particles", "alt": "Four boxes with 40 circles each. In A 20 circles are full and 20 open. In B all are open, with 5 dark dots between them. In C all are full. In D 3 are full and 37 are open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

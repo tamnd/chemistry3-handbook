@@ -23,7 +23,7 @@ Mối nguy hiểm hay rủi ro? Hãy xét từng câu, rồi đổi một từ t
 
 (e) Dầu trong cây đèn này cháy được.
 
-(f) Nitrogen lỏng có nhiệt độ −196 °C.
+(f) Nitơ lỏng có nhiệt độ −196 °C.
 
 (g) Có thể có người uống từ cái chai này, vì trước đây chai đựng nước chanh.
 
