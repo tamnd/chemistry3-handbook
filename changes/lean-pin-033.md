@@ -2,3 +2,4 @@
 - Added: Lean checks the six derivations of F1 Chapter 9, and Sections 9.2 to 9.6 have a Lean box each.
 - Added: Lean boxes in P1 for the ladder of hydrogen (Section 5.4) and for the mean speed of a gas (Section 13.4).
 - Added: Lean boxes in P2 for the entropy of the most likely split (Section 4.3), with the argument by hand, and for the turning temperature (Section 4.6).
+- Changed: The Vietnamese Chapter 4 of P2 has the same paragraph and the same two boxes.
