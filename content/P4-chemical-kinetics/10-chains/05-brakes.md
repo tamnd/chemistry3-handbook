@@ -6,7 +6,7 @@ A trace of the right substance can hold a chain still. A trace of the wrong one 
 
 Look back at the list of 1907. The best brake there was not the product. It was iodine. Bodenstein and Lind added a little, and the reaction needed four to twelve times as long (@fig:whl-list). They could only write it down. With the wheel you can guess the reason. *Something must happen to the carriers.* Later Bodenstein and Müller found what: iodine and bromine make iodine bromide, $\ce{I2 + Br2 <=> 2IBr}$, and so there are fewer bromine atoms [@hinshelwood1929, page 85].
 
-There are two ways to hold a wheel. You can turn it back, like the hydrogen bromide. Or you can take the carrier away, and then the whole chain is gone.
+There are two ways to hold a wheel. You can turn it back, like the hydrogen bromide. Or you can take the carrier away, and then the whole chain is gone. @fig:whl-takes shows the second way.
 
 ## Take the carrier {#sec:whl-take}
 
@@ -26,7 +26,7 @@ O1 has oil that goes bad in air (@sec:rad-oil), and vitamin E as its brake (@def
 
 ## Then it waits {#sec:whl-waits}
 
-Something odd happens to a chain with an inhibitor. It does not run slowly to the end. For a while there is nearly nothing, and then it runs at the old speed, as if nobody had touched it.
+Something odd happens to a chain with an inhibitor. It does not run slowly to the end. For a while there is nearly nothing, and then it runs at the old speed, as if nobody had touched it (@fig:whl-trace).
 
 ::: figure fig:whl-trace {fig=p4-10-trace-stops-it width=1}
 Product against time for an invented chain, without a brake and with a trace of it. The wait is 30 minutes. After it the line is as steep as the other one. Computed with the numbers of @ex:whl-wait.
@@ -36,7 +36,7 @@ The time before the bend in @fig:whl-trace is called the *induction time*. Durin
 
 So the wait has nothing to do with the speed of the chain. It counts the *starts*:
 $$ t_\mathrm{wait} = \frac{[\mathrm{In}]_0}{2r_\mathrm{i}}, $$ {#eq:whl-wait}
-if a start gives two carriers and each inhibitor takes one of them.
+if a start gives two carriers and each inhibitor takes one of them. @fig:whl-waiting draws this line.
 
 ::: example ex:whl-wait (Thirty minutes from almost nothing)
 An invented chain in a solution has $r_\mathrm{i}$ = $\qty{1.0e-9}{mol/(L.s)}$. Free, it runs at $\qty{2.0e-7}{mol/(L.s)}$, so its chain length is 200. You put in $\qty{3.6e-6}{mol/L}$ of an inhibitor.

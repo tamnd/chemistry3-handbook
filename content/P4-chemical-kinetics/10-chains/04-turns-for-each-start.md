@@ -9,7 +9,7 @@ The **chain length** $N_\mathrm{c}$ is the number of turns for each start. In a 
 $$ N_\mathrm{c} = \frac{\text{rate of the turns}}{\text{rate of the starts}} = \frac{r}{r_\mathrm{i}}. $$ {#eq:whl-chain-length}
 :::
 
-One start gives two carriers, so each of them makes half of the turns. And in a steady state there are as many ends as starts. So you may divide by the rate of the ends too.
+One start gives two carriers, so each of them makes half of the turns. And in a steady state there are as many ends as starts. So you may divide by the rate of the ends too. @fig:whl-turns shows three lengths.
 
 ::: figure fig:whl-turns {fig=p4-10-turns-for-each-start width=1}
 Three chains with one start each. The first makes 3 turns and the second 12. The reaction of 1907 makes about two hundred, and they do not fit on the page.
@@ -46,13 +46,13 @@ In a chain that light starts and that ends when two carriers meet, the rate goes
 $$ r \propto \sqrt{I}, \qquad N_\mathrm{c} = \frac{r}{I} \propto \frac{1}{\sqrt{I}}. $$ {#eq:whl-root-light}
 :::
 
-Here is the answer to the question of @sec:chains. With four times the light the reaction is **twice** as fast. If you wrote "four times", you are in good company, and your reason was good too: four times the light does give four times the *starts*. But it does not give four times the carriers. Why not?
+Here is the answer to the question of @sec:chains. With four times the light the reaction is **twice** as fast. If you wrote "four times", you are in good company, and your reason was good too: four times the light does give four times the *starts*. But it does not give four times the carriers. Why not? Count the lines in @fig:whl-pairs.
 
 ::: figure fig:whl-pairs {fig=p4-10-ends-in-pairs width=1}
 The same box with 4 and with 8 carriers. The lines are the pairs that could meet. There are 6 on the left and 28 on the right, more than four times as many.
 :::
 
-Because the ends come from pairs. With twice as many carriers each one meets a partner twice as often, and there are twice as many of them. So there are four times as many ends (for a crowd; in the small box of @fig:whl-pairs it is even a little more). At the double number of carriers the ends have caught up with four times the starts, and there the level stays.
+Because the ends come from pairs. With twice as many carriers each one meets a partner twice as often, and there are twice as many of them. So there are four times as many ends (for a crowd; in the small box of @fig:whl-pairs it is even a little more). At the double number of carriers the ends have caught up with four times the starts, and there the level stays. @fig:whl-root-light shows the rate.
 
 ::: figure fig:whl-root-light {fig=p4-10-root-of-the-light width=0.8}
 The rate against the light, both as a multiple of the start value. Dashed: how it would be if each start gave the same number of turns.

@@ -2,7 +2,7 @@
 title: Chains
 ---
 
-In 1907 two chemists in Leipzig print a small table. Hydrogen and bromine make hydrogen bromide, $\ce{H2 + Br2 -> 2HBr}$, in the dark of a warm bath. They run the reaction five times. Each time there is the same amount of hydrogen, the same amount of bromine, and the same time, 25 minutes. Only one thing is different: from the third run on, some hydrogen bromide is there from the beginning.
+In 1907 two chemists in Leipzig print a small table. Hydrogen and bromine make hydrogen bromide, $\ce{H2 + Br2 -> 2HBr}$, in the dark of a warm bath. They run the reaction five times. Each time there is the same amount of hydrogen, the same amount of bromine, and the same time, 25 minutes. Only one thing is different: from the third run on, some hydrogen bromide is there from the beginning. @fig:whl-opening shows the five runs.
 
 ::: figure fig:whl-opening {fig=p4-10-opening-table-1907 width=1}
 The five runs of 1907. The upper bar of each pair is the product that was put in at the start. The lower bar is what the reaction made in 25 minutes. Data: [@bodenstein1907], Table 7.
@@ -16,7 +16,7 @@ At first this sounds normal. A reaction with much product runs back, does it not
 
 Max Bodenstein and Samuel Lind looked for a reason and did not find one. They tried whether the product binds the bromine. It does not. They tried whether any heavy gas would do the same. It does not. At the end they wrote a guess and said about it honestly that it puts one riddle in the place of another [@bodenstein1907, page 190]. They had a law, and it fits their numbers well. But they did not know what the molecules do.
 
-The answer came twelve years later. It is a wheel. Once you see it you can understand why oil goes bad late and then fast, how a trace of a substance can keep a whole tank quiet, and why some reactions do nothing for a while and then run away.
+The answer came twelve years later. It is a wheel. Once you see it you can understand why oil goes bad late and then fast. You see how a trace of a substance can keep a whole tank quiet, and why some reactions do nothing for a while and then run away.
 
 *This chapter is for reading and computing.* Bromine burns the skin and harms the lungs, and hydrogen burns in air. The numbers of 1907 come from trained people in a laboratory. Where a reaction runs away in this chapter, the substances are invented, and the page gives a model and no recipe.
 

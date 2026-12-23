@@ -147,7 +147,7 @@ Write the balance of R: what goes in must go out by one of the two ways. You nee
 :::
 
 ::: solution exr:whl-two-partners
-*(a)* RX comes at the rate $k_x[\mathrm{R}][\mathrm{X_2}]$ and RY at $k_y[\mathrm{R}][\mathrm{Y_2}]$. In the ratio $[\mathrm{R}]$ drops out: it is $k_x[\mathrm{X_2}]/(k_y[\mathrm{Y_2}])$.
+*(a)* RX comes at the rate $k_x[\mathrm{R}][\mathrm{X_2}]$ and RY at $k_y[\mathrm{R}][\mathrm{Y_2}]$. In the ratio $[\mathrm{R}]$ drops out: it is $k_x[\mathrm{X_2}]/(k_y[\mathrm{Y_2}])$. @fig:whl-answer-derivation has both ways.
 
 ::: figure fig:whl-answer-derivation {fig=p4-10-answer-derivation width=1}
 For @exr:whl-two-partners. The carrier R stands where the way splits, and the two atoms bring it back.

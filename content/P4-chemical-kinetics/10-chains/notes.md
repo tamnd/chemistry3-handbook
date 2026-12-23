@@ -30,4 +30,4 @@ For a second voice on chains take the chapters on kinetics in *Chemical Principl
 2. The two chemists of 1907 printed all readings, also those that fit badly. What would we have lost without them?
 3. A great expert says that your result must be wrong. What do you do first, and what do you do second?
 
-And one thing to show: draw the wheel of @fig:whl-turn on a sheet of paper, put a coin on the bromine atom, and let somebody turn it four times and count the product on their fingers. Then ask how many atoms were used up.
+And one thing to show: draw the wheel of @fig:whl-turn on a sheet of paper and put a coin on the bromine atom. Let somebody turn it four times and count the product on their fingers. Then ask how many atoms were used up.

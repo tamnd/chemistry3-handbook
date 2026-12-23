@@ -2,7 +2,7 @@
 title: A chain that branches
 ---
 
-Up to now each step of a turn had one carrier on the left and one on the right. So the starts bring carriers, the ends take them away, and the number settles. What if a step gives *two* for one?
+Up to now each step of a turn had one carrier on the left and one on the right. So the starts bring carriers, the ends take them away, and the number settles. What if a step gives *two* for one, as in @fig:whl-branch?
 
 ::: figure fig:whl-branch {fig=p4-10-one-becomes-two width=0.8}
 An invented step: a carrier X meets a molecule A and two carriers fly away. The number goes up by one.
@@ -43,6 +43,8 @@ One carrier is born in each unit of time. How many are there after 10, 20 and 50
 *Look at the second and the fourth line.* At time 10 they are 6 and 17, and you might take them for the same kind of thing. At time 50 one is at rest at 10, and the other has gone past a thousand and will never rest. Between them is a small change of $\varphi$ through zero.
 :::
 
+In @fig:whl-runaway the same five lines run side by side.
+
 ::: figure fig:whl-runaway {fig=p4-10-steady-or-runaway width=1}
 The number of carriers for the five values of $\varphi$. The axis goes up in factors of ten, so a straight climb is an exponential. Two lines bend to a level, and two do not.
 :::
@@ -59,7 +61,7 @@ You will notice something. A little below zero the level gets higher and higher:
 
 ## A border on a map {#sec:whl-border}
 
-Now make $\varphi$ depend on the pressure. This is a model with invented gases A and B, but its three parts are real ideas.
+Now make $\varphi$ depend on the pressure. This is a model with invented gases A and B, but its three parts are real ideas. @fig:whl-walls shows two of them.
 
 - *Branches* need a meeting with A. Twice the pressure, twice as many: $\beta p$.
 - *Ends at the wall.* In a thin gas a carrier flies to the wall without a meeting. In a dense gas it is pushed about and takes long to get there: $\omega/p$.
@@ -86,7 +88,7 @@ Phosphorus glows in the dark in air. In the eighteenth century people noticed th
 
 Max Bodenstein, now the first man of the subject, said that this *must be wrong* [@nobelchemistry1956]. At that time nobody could see how a rate jumps from nothing to a flame. It was the same Bodenstein whose table of 1907 opened this chapter.
 
-Nikolai Semenov, the head of the laboratory in Leningrad, did not give up. He did the work again and found the border again, and a second one at high pressure. The reason came from an idea of Christiansen and Hendrik Kramers from 1923, which they had not followed: a step can give two carriers for one. The border is the place where $\varphi$ goes through zero. In Oxford, Cyril Hinshelwood found a second border too, with hydrogen and oxygen, and he saw its reason: the end with a third partner [@semenov1956, page 492]. In 1956 Semenov and Hinshelwood had the Nobel Prize together.
+Nikolai Semenov, the head of the laboratory in Leningrad, did not give up. He did the work again and found the border again, and a second one at high pressure. The reason came from an idea of Christiansen and Hendrik Kramers from 1923, which they had not followed: a step can give two carriers for one. The border is the place where $\varphi$ goes through zero. In Oxford, Cyril Hinshelwood found a second border too, with hydrogen and oxygen, and he saw its reason: the end with a third partner [@semenov1956, page 492]. In 1956 Semenov and Hinshelwood had the Nobel Prize together. @fig:whl-limits puts the years in a line.
 
 ::: figure fig:whl-limits {fig=p4-10-story-of-the-limits width=1}
 From a glow to a border. Sources: the speech at the Nobel ceremony [@nobelchemistry1956] and the lecture of Semenov [@semenov1956].

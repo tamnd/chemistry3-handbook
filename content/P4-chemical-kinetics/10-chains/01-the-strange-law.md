@@ -2,7 +2,7 @@
 title: The strange law
 ---
 
-Why did Bodenstein and Lind look at this reaction at all? Because they thought they knew it. Eight years before, Bodenstein had measured hydrogen with iodine, and it had the simplest law that two gases can have: the rate goes with the hydrogen and with the iodine [@bodenstein1899]. Bromine is the next element above iodine. The equation is the same. So they wanted a second example of the same kind, to compare it with the first. *A completely analogous reaction*, they wrote. It was not.
+Why did Bodenstein and Lind look at this reaction at all? Because they thought they knew it. Eight years before, Bodenstein had measured hydrogen with iodine, and it had the simplest law that two gases can have: the rate goes with the hydrogen and with the iodine [@bodenstein1899]. Bromine is the next element above iodine. The equation is the same. So they wanted a second example of the same kind, to compare it with the first. *A completely analogous reaction*, they wrote. It was not. @fig:whl-three-views shows it in three views.
 
 ::: figure fig:whl-three-views {fig=p4-10-three-views-chain width=1}
 The reaction in three views. In the glass the red-brown colour of bromine fades. In the gas a single atom goes from molecule to molecule. The curve of the product is not the one of a simple law.
@@ -18,7 +18,7 @@ Take the numbers of the first series. At the start there are 0.5637 units of hyd
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $x$ | 0.0669 | 0.0985 | 0.1262 | 0.1644 | 0.2093 | 0.2306 | 0.2502 | 0.2619 |
 
-With the law of iodine, $r = k[\mathrm{H_2}][\mathrm{Br_2}]$, each point should give the same $k$. In this series $k$ creeps from 0.033 to 0.039. That is not too bad. But in a series with half of both gases it is 0.045 to 0.056, and in one with much bromine 0.024 to 0.026. *A constant that depends on the amount is no constant.* It is too large when there is little bromine. So the law asks too much of the bromine: the true rate falls less than the bromine does.
+With the law of iodine, $r = k[\mathrm{H_2}][\mathrm{Br_2}]$, each point should give the same $k$. In this series $k$ creeps from 0.033 to 0.039. That is not too bad. But in a series with half of both gases it is 0.045 to 0.056, and in one with much bromine 0.024 to 0.026. *A constant that depends on the amount is no constant.* It is too large when there is little bromine. So the law asks too much of the bromine: the true rate falls less than the bromine does. @fig:whl-two-laws puts both halogens beside each other.
 
 ::: figure fig:whl-two-laws {fig=p4-10-two-laws-two-tables width=1}
 The rate for each unit of hydrogen, against the halogen. Left, iodine: a straight line, twice as much gives twice as much. Right, bromine at the start of eight series: the points bend, and four times as much gives twice as much. The left side is the simple law, not measured points. Right: computed from [@bodenstein1907], Table 5.

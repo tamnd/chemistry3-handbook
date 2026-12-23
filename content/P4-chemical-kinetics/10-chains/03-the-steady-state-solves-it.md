@@ -38,7 +38,7 @@ $$ r = \frac{k_2[\mathrm{Br}][\mathrm{H_2}]}{1 + \dfrac{k_{-2}[\mathrm{HBr}]}{k_
 $$ r = \frac{k_2\,(k_1/k_{-1})^{1/2}\,[\mathrm{H_2}][\mathrm{Br_2}]^{1/2}}{1 + \dfrac{k_{-2}}{k_3}\,\dfrac{[\mathrm{HBr}]}{[\mathrm{Br_2}]}}. $$ {#eq:whl-derived}
 :::
 
-Lay @eq:whl-derived beside the law of 1907 (@eq:whl-1907). Every part has its place. The hydrogen to the power one, the root of the bromine, the sum under the line, and the bromide over the bromine: *all of it comes out of five steps.* @fig:whl-lines has the way on one page. Cover the right side and try to do it again.
+Lay @eq:whl-derived beside the law of 1907 (@eq:whl-1907). Every part has its place: the hydrogen to the power one, the root of the bromine, the sum under the line, and the bromide over the bromine. *All of it comes out of five steps.* @fig:whl-lines has the way on one page. Cover the right side and try to do it again.
 
 ::: figure fig:whl-lines {fig=p4-10-seven-lines-to-the-law width=1}
 The derivation as a map. Two balances give the two hidden atoms, and each goes into the rate at its place.
@@ -51,7 +51,7 @@ Here $K$ is the equilibrium constant of $\ce{Br2 <=> 2Br}$. And this is a small 
 
 ## What the ten says {#sec:whl-ten}
 
-Ten is not a fudge factor any more. It compares two meetings of one hydrogen atom. If there is as much bromine as hydrogen bromide in its way, it reacts with the bromine ten times as often. Christiansen says it in nearly these words [@christiansen1919].
+Ten is not a fudge factor any more. It compares two meetings of one hydrogen atom. If there is as much bromine as hydrogen bromide in its way, it reacts with the bromine ten times as often. Christiansen says it in nearly these words [@christiansen1919]. @fig:whl-ten shows how the choice shifts.
 
 ::: figure fig:whl-ten {fig=p4-10-ten-means-what width=0.8}
 Which part of the hydrogen atoms goes on with bromine, against the bromide for each bromine. At ten to one it is a half. At the end of the first series, with 16 to one, it is 38 percent.
@@ -59,7 +59,7 @@ Which part of the hydrogen atoms goes on with bromine, against the bromide for e
 
 The part of the hydrogen atoms that goes on is
 $$ \frac{k_3[\mathrm{Br_2}]}{k_3[\mathrm{Br_2}] + k_{-2}[\mathrm{HBr}]} = \frac{1}{1 + [\mathrm{HBr}]/(10[\mathrm{Br_2}])}. $$
-This is the whole brake. Look back at @eq:whl-1907: the lower line of the law is nothing else than the choice of one atom.
+This is the whole brake. Look back at @eq:whl-1907: the lower line of the law is nothing else than the choice of one atom. In @fig:whl-law-and-points you see what it costs.
 
 ::: figure fig:whl-law-and-points {fig=p4-10-law-and-points width=1}
 The rate in the first series, against the time. Points: the slope between two readings. Full line: the law. Dashed: the same without the brake, for the same amounts of hydrogen and bromine. The distance between the two lines is the work of the backward steps. Points computed from [@bodenstein1907], Table 4.
@@ -94,7 +94,7 @@ With $K$ you can now do what nobody in 1907 could do: count the hidden atoms. Th
 $$ [\mathrm{Br}] = \sqrt{1.8 \times 10^{-14} \times 0.0131} = \qty{1.5e-8}{mol/L}, $$
 about one atom for 860,000 molecules of bromine. And $k_2 = k/K^{1/2}$ is about $\qty{1.0e4}{L/(mol.s)}$. With the hydrogen of the run, 0.0251 mol/L, a bromine atom waits $1/(k_2[\mathrm{H_2}])$ = 4 milliseconds until a meeting succeeds. For its small world this is a long time, with some tens of millions of meetings.
 
-The hydrogen atom that it leaves behind lives about a nanosecond. The same time ratio is the ratio of their numbers, and that is @fig:whl-which-end.
+The hydrogen atom that it leaves behind lives about a nanosecond. The same time ratio is the ratio of their numbers, and that is @fig:whl-which-end. All this was hidden in 1907, and @fig:whl-thirteen shows how long it took.
 
 ::: figure fig:whl-thirteen {fig=p4-10-thirteen-years width=1}
 From a table to a wheel. The law of 1907 waited twelve years for its reason. Sources: [@bodenstein1907], [@christiansen1919], [@hinshelwood1929], [@nobelchemistry1956].

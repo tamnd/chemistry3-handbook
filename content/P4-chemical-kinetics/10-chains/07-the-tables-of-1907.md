@@ -67,7 +67,7 @@ Do your own work first. These are our numbers.
 - **The two orders.** The mean rate is 0.00461 per minute in series 1 and 0.00127 in series 4, and the hydrogen is 0.530 and 0.146. The rate for each unit of hydrogen is 0.0087 in both. So the order in hydrogen is one. In bromine the eight starts give a slope of 0.49.
 - **The brake.** Runs 1 and 2 differ by 0.0003. The smallest change that the bromide makes is 0.013, forty times as much.
 - **Who loosens it?** At the end of series 1 the bromide is 0.51 units, and 45 percent of the free speed is left. At the end of series 3 the bromide is nearly the same, 0.49, and 73 percent is left. So the amount of bromide does not decide. The bromine that is left is 0.039 in the first case and 0.262 in the second. *Much bromine, weak brake.*
-- **The eight points.** In steps of half a minute you get 0.0657, 0.1008, 0.1297, 0.1640, 0.2103, 0.2303, 0.2478 and 0.2597. The largest distance from the readings is 0.0035. With finer steps it is 0.0030. Without the brake the last point is 0.289.
+- **The eight points.** In steps of half a minute you get 0.0657, 0.1008, 0.1297, 0.1640, 0.2103, 0.2303, 0.2478 and 0.2597. The largest distance from the readings is 0.0035. With finer steps it is 0.0030. Without the brake the last point is 0.289 (@fig:whl-data-lab-series).
 - **The heat in the constant.** 175 kJ/mol, with an uncertainty of 2 from the scatter of the line. It is half of the bond of bromine and the barrier of the first half of the turn (@ex:whl-the-constant-175).
 
 ::: figure fig:whl-data-lab-series {fig=p4-10-data-lab-series width=1}

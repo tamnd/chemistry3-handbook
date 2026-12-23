@@ -6,7 +6,7 @@ Think of one bromine atom in the hot gas. It is a radical: one of its electrons 
 $$ \ce{Br + H2 -> HBr + H}. $$
 Now there is one molecule of product. But an odd number of electrons cannot be sorted into pairs, so somebody must be left over, and here it is a hydrogen atom. What will it do? It meets a bromine molecule:
 $$ \ce{H + Br2 -> HBr + Br}. $$
-A second molecule of product. And what is left over? *A bromine atom.* We are where we began.
+A second molecule of product. And what is left over? *A bromine atom.* We are where we began, and @fig:whl-turn has the whole turn.
 
 ::: figure fig:whl-turn {fig=p4-10-turn-of-the-wheel width=1}
 One turn of the wheel. One molecule of hydrogen and one of bromine go in. Two molecules of hydrogen bromide come out. The bromine atom at the top is there before the turn and after it.
@@ -49,7 +49,7 @@ After four turns there are eight molecules of product from one atom, and the ato
 
 ## The account of one turn {#sec:whl-account}
 
-Is each step possible? A step that climbs costs time. Take the energy that is needed to make each particle from the elements. The tables have 111.87 kJ/mol for a bromine atom, 218.00 for a hydrogen atom, 30.91 for bromine gas and −36.29 for hydrogen bromide [@cox1989].
+Is each step possible? A step that climbs costs time. Take the energy that is needed to make each particle from the elements. The tables have 111.87 kJ/mol for a bromine atom, 218.00 for a hydrogen atom, 30.91 for bromine gas and −36.29 for hydrogen bromide [@cox1989]. @fig:whl-account has the heights.
 
 ::: figure fig:whl-account {fig=p4-10-account-of-one-turn width=0.8}
 The heights of one turn in kJ/mol. The first step climbs by 70. The second falls by 173. The tops of the two small hills are drawn by hand; only the levels are from the table.

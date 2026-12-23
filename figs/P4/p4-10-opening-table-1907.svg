@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure p4-10-opening-table-1907 from figs/P4/p4-10-opening-table-1907.py, function opening; fig:whl-opening -->
-<metadata id="m3-figure">{"name": "p4-10-opening-table-1907", "source": "figs/P4/p4-10-opening-table-1907.py", "function": "opening", "labels": ["fig:whl-opening"], "sha256": "dd587f123143dca45c7881668ebafb132af397d67dc60729734731d16c771f97", "kind": "graph", "alt": "Five runs, each with two bars. The upper bar is the hydrogen bromide put in at the start: 0, 0, 0.920, 1.250 and 1.692. The lower bar is what formed in 25 minutes: 0.1194, 0.1191, 0.1068, 0.0916 and 0.0806. The more was put in, the less was made."}</metadata>
+<metadata id="m3-figure">{"name": "p4-10-opening-table-1907", "source": "figs/P4/p4-10-opening-table-1907.py", "function": "opening", "labels": ["fig:whl-opening"], "sha256": "51ba51d968f247bce3f6322057880c86e4b0ec4e1761d9c277876fdcf1fb8a60", "kind": "graph", "alt": "Five runs, each with two bars. The upper bar is the hydrogen bromide put in at the start: 0, 0, 0.920, 1.250 and 1.692. The lower bar is what formed in 25 minutes: 0.1194, 0.1191, 0.1068, 0.0916 and 0.0806. The more was put in, the less was made."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
