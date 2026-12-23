@@ -163,6 +163,32 @@ def net(c, graph, at, r=0.2, atoms=None, bonds=None, colours=None, widths=None, 
             c.text(np.asarray(at[k - 1]) + (r + 0.17) * np.array([np.cos(t), np.sin(t)]), words, size=FINE, color=colour[0] if colour else CHOSEN)
 
 
+def ring(n, at, r, start=90.0, way=-1):
+    """The places of a ring with n corners. The first one stands at the angle `start`, and the way is that of a clock."""
+    return [np.asarray(at, float) + r * np.array([np.cos(t), np.sin(t)]) for t in (np.radians(start + way * 360 * k / n) for k in range(n))]
+
+
+def beside(p, angle, length):
+    t = np.radians(angle)
+    return np.asarray(p, float) + length * np.array([np.cos(t), np.sin(t)])
+
+
+def bare(c, graph, at, colours=None, widths=None, letters=(), size="", off=0.07):
+    """The graph as a line drawing: a corner is a carbon, and each other atom has its letters with its hydrogens."""
+    shown = {k: s for k, s in enumerate(graph.atoms, 1) if s != "C" or k in letters}
+    for k, (a, b, o) in enumerate(graph.bonds):
+        p, q = np.asarray(at[a - 1], float), np.asarray(at[b - 1], float)
+        u = (q - p) / np.hypot(*(q - p))
+        link(c, p + (0.24 * u if a in shown else 0), q - (0.24 * u if b in shown else 0), o, color=(colours or {}).get(k, "ink"), width=(widths or {}).get(k, 1.5), off=off)
+    for k, s in shown.items():
+        h = graph.h[k - 1]
+        tail = "" if not h else r"\mathrm{H}" if h == 1 else rf"\mathrm{{H_{h}}}"
+        left = all(at[j - 1][0] > at[k - 1][0] + 0.05 for j in graph.near(k)) and h
+        x, y = at[k - 1]
+        c.label((x + 0.15, y) if left else (x - 0.15, y), tail + rf"\mathrm{{{s}}}" if left else rf"\mathrm{{{s}}}" + tail, pos="left" if left else "right", gap=0, size=size,
+                color=el.word_colour(s))
+
+
 def outward(graph, at, k):
     """The widest gap between the bonds of an atom, as an angle in degrees."""
     used = sorted(np.degrees(np.arctan2(*(at[j - 1] - at[k - 1])[::-1])) % 360 for j in graph.near(k))
@@ -188,5 +214,5 @@ for _line, _formula, _n, _m, _r in ((CHOLESTEROL, "C27H46O", 28, 31, 4), (MENTHO
     assert (_g.formula(), len(_g.atoms), len(_g.bonds), len(_g.rings())) == (_formula, _n, _m, _r), _line
 
 __all__ = ["BAD", "CAFFEINE", "CHOLESTEROL", "CHOSEN", "FILL", "FINE", "GOOD", "Graph", "LOST", "MARK", "MENTHOL", "NAPHTHALENE", "PAPER", "PITCH",
-           "RAW", "STRUT", "SUCROSE", "card", "code", "cross", "layout", "lines", "link", "net", "outward", "page", "pairs", "put", "row",
+           "RAW", "STRUT", "SUCROSE", "bare", "beside", "card", "code", "cross", "layout", "lines", "link", "net", "outward", "page", "pairs", "put", "ring", "row",
            "strip", "tags", "tick", "tint", "tt"]

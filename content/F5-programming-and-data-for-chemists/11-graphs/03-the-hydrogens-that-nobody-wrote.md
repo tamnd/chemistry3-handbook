@@ -151,7 +151,7 @@ CC(C)(C)(C)C cannot be read: position 2: this C has 5 bonds, more than C has in 
 But it cannot see that a letter was forgotten. If you leave out a `C` in a long chain, each atom still gets its hydrogens, and the formula is clean. It is only the formula of another molecule. The rule fills up whatever you give it.
 
 ::: figure fig:gph-check-hydrogens {fig=f5-11-check-hydrogens width=0.95}
-For the check: paracetamol as a line drawing, with a number at each atom that is not hydrogen.
+For the check: paracetamol as points and lines, with a number at each atom. The hydrogens are left out, and the circle stands for the flat ring.
 :::
 
 ::: check chk:the-hydrogens-that-nobody-wrote
