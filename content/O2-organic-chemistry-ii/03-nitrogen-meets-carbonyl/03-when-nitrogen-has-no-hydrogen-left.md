@@ -43,7 +43,7 @@ The third line needs a word. A tertiary amine such as triethylamine has a lone p
 
 *Solution.* Aniline is $\ce{C6H5NH2}$, with two hydrogen atoms on N: an imine, $\ce{(CH3)2C=N-C6H5}$. Morpholine has one: an enamine, with $\ce{CH2=C(CH3)-N}$ in it. Triethylamine has none: no lasting product.
 
-*Check.* Count the atoms. Acetone with aniline is $\ce{C3H6O + C6H7N}$, and this makes $\ce{C9H13NO}$. Take away $\ce{H2O}$ and you have $\ce{C9H11N}$. The drawn imine has 3 + 6 carbon atoms and 6 + 5 hydrogen atoms. With morpholine it is $\ce{C3H6O + C4H9NO - H2O} = \ce{C7H13NO}$. The drawn enamine has $2 + 3 + 8 = 13$ hydrogen atoms. Both agree.
+*Check.* Count the atoms. Acetone with aniline is $\ce{C3H6O + C6H7N}$, and this makes $\ce{C9H13NO}$. Take away $\ce{H2O}$ and you have $\ce{C9H11N}$. The drawn imine has 3 + 6 carbon atoms and 6 + 5 hydrogen atoms. With morpholine it is $\ce{C3H6O + C4H9NO} - \ce{H2O} = \ce{C7H13NO}$. The drawn enamine has $2 + 3 + 8 = 13$ hydrogen atoms. Both agree.
 :::
 
 Aniline is poisonous, also through the skin, and it is suspected of causing cancer [@pubchemamines2026]. In this book it is a drawing.

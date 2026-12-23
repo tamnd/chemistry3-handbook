@@ -112,7 +112,7 @@ Why not? Acetone has six hydrogen atoms beside its C=O group, and each of them c
 A kitchen apron smells of fish. The smell comes for the most part from trimethylamine, $\ce{(CH3)3N}$, and its acid has the number 9.80 [@wikipediatrimethylamine2026; @iupac2026]. Water does not help much, but lemon juice does.
 
 1. A gas can reach your nose, and a salt cannot. Which of the two forms of the amine is a salt?
-2. Lemon juice has about 48 g of citric acid in a litre [@penniston2008]. The acid has 192 g/mol, and its first number is 3.13. Compute the pH of the juice. (Count the first proton only.)
+2. Lemon juice has about 48 g of citric acid in a litre [@penniston2008]. The acid has 192 g/mol, and its first number is about 3. Compute the pH of the juice. (Count the first proton only.)
 3. Which part of the amine is free at this pH? Which part was free in water of pH 7?
 4. Afterwards somebody washes the apron with soap, which is basic. What can happen, and what is the remedy?
 5. Fish has aldehydes too. Could the trimethylamine disappear as an imine?

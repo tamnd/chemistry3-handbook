@@ -55,7 +55,7 @@ Count the atoms that lie in the ring, and count nitrogen too. For question 4 ask
 :::
 
 ::: hint exr:imi-two-nitrogens
-Write the ratio of the two free parts as one fraction. Then let the pH become very small, and look which terms are left.
+Write the ratio of the two free parts as one fraction. Then make the pH as small as you like, and look which terms are left.
 :::
 
 ::: hint exr:imi-move-the-lysine
@@ -89,7 +89,7 @@ For *E* and *Z* each end of the C=N needs two different neighbours. The nitrogen
 4. Morpholine has one H on N, and the neighbour carbon atom in benzaldehyde has none. The second proton is missing.
 5. Triethylamine has no H on N. It can add, and then it can only leave again.
 
-Formulas: $\ce{C7H6O + C6H7N - H2O} = \ce{C13H11N}$, and $\ce{C2H4O + C4H9NO - H2O} = \ce{C6H11NO}$.
+Formulas: $\ce{C7H6O + C6H7N} - \ce{H2O} = \ce{C13H11N}$, and $\ce{C2H4O + C4H9NO} - \ce{H2O} = \ce{C6H11NO}$.
 :::
 
 ::: answer exr:imi-free-share
@@ -176,13 +176,13 @@ The way back for @exr:imi-way-back, in order and with the letters.
 :::
 
 ::: answer exr:imi-smell-of-fish
-1. The ion $\ce{(CH3)3NH+}$ is in the salt. 2. pH 1.9. 3. About $1.2 \times 10^{-8}$, and 0.16 % at pH 7. 4. The smell can come back. Rinse with much water before the soap. 5. No.
+1. The ion $\ce{(CH3)3NH+}$ is in the salt. 2. pH 1.8. 3. About $1 \times 10^{-8}$, and 0.16 % at pH 7. 4. The smell can come back. Rinse with much water before the soap. 5. No.
 :::
 
 ::: solution exr:imi-smell-of-fish
 1. The free amine has no charge and goes into the air. The ion has a charge and stays with its partner in the water.
-2. The amount is $48/192 = \qty{0.25}{mol/L}$. With $K = 10^{-3.13} = 7.4 \times 10^{-4}$ you get $h^2 = K(0.25 - h)$, so $h = 0.0132$ and the pH is 1.88.
-3. $1/(1 + 10^{9.80 - 1.88}) = 1.2 \times 10^{-8}$. At pH 7 it is $1/(1 + 10^{2.80}) = 1.6 \times 10^{-3}$. This is 130,000 times as much. The nose needs little. And what goes into the air is made again from the ion, so the smell goes on for a long time.
+2. The amount is $48/192 = \qty{0.25}{mol/L}$. With $K = 10^{-3}$ you get $h^2 = K(0.25 - h)$, so $h = 0.0153$ and the pH is 1.8.
+3. $1/(1 + 10^{9.80 - 1.8}) = 1.0 \times 10^{-8}$. At pH 7 it is $1/(1 + 10^{2.80}) = 1.6 \times 10^{-3}$. This is 160,000 times as much. The nose needs little. And what goes into the air is made again from the ion, so the smell goes on for a long time.
 4. Soap raises the pH, and the amine becomes free again. If the salt was rinsed away before, nothing is left that could smell.
 5. An imine needs two hydrogen atoms on nitrogen, and this amine has none. By @rule:imi-count-the-hydrogens nothing lasting comes.
 :::
