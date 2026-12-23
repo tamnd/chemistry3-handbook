@@ -5,12 +5,12 @@ from _q1_06 import INK, KINETIC, MOST, POTENTIAL, TOTAL, WALL, page, text, tint
 from chb.figlib import figure
 
 H = 2.3
-PARTS = (("motion", 0.80, KINETIC), ("pull of the nucleus", -2.09, POTENTIAL), ("push", 0.50, POTENTIAL), ("sum", -0.80, TOTAL))
+PARTS = (("motion", 0.80, KINETIC), ("pull of the nucleus", -2.10, POTENTIAL), ("push", 0.50, POTENTIAL), ("sum", -0.80, TOTAL))
 assert abs(sum(v for _, v, _ in PARTS[:3]) - PARTS[3][1]) < 0.011
 
 
 @figure("q1-06-who-lowers-the-triplet", size=(MOST, H), kind="graph",
-        alt="Four bars in electronvolts, triplet minus singlet. Motion plus 0.80, pull of the nucleus minus 2.09, push plus 0.50, and the sum minus 0.80. Only the pull goes to the left.")
+        alt="Four bars in electronvolts, triplet minus singlet. Motion plus 0.80, pull of the nucleus minus 2.10, push plus 0.50, and the sum minus 0.80. Only the pull goes to the left.")
 def parts(c):
     page(c, MOST, H)
     x0, k = 8.75, 2.05

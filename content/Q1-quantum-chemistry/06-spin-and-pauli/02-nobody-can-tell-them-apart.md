@@ -43,7 +43,7 @@ The factor $1/\sqrt2$ keeps the whole chance at one, because the two products ar
 The product with names, the plus kind and the minus kind, on the plane of two electrons. Blue with full lines is one sign of the function, orange with broken lines is the other. It is the sign of the function, not a charge. Computed for the states 1 and 2 of a flat box.
 :::
 
-The plus function is large on the diagonal, near the two ends. The minus function is zero on the whole diagonal. It has to be. On the diagonal $x_1 = x_2$, so an exchange changes nothing, and yet the function must change its sign. The only number that is its own opposite is zero.
+The plus function is large on the diagonal, about three tenths of the box from each end. The minus function is zero on the whole diagonal. It has to be. On the diagonal $x_1 = x_2$, so an exchange changes nothing, and yet the function must change its sign. The only number that is its own opposite is zero.
 
 In @fig:spi-exchange-is-a-mirror you can do the exchange step by step.
 

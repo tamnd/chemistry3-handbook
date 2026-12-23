@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.76pt" height="165.67pt" viewBox="0 0 305.76 165.67">
 <!-- figure q1-06-check-stone from figs/Q1/q1-06-check-stone.py, function stone; fig:spi-check-stone -->
-<metadata id="m3-figure">{"name": "q1-06-check-stone", "source": "figs/Q1/q1-06-check-stone.py", "function": "stone", "labels": ["fig:spi-check-stone"], "sha256": "76b7a443860dae72c35f273417c4bd165ed1d09f1edb8f976df555cd36419af9", "kind": "drawing", "alt": "Left a finger presses on a table top. A small circle marks the place of the touch, and lines lead to a large circle. In it are two rows of round clouds with nuclei, the row of the finger above and the row of the table below. They touch at their edges."}</metadata>
+<metadata id="m3-figure">{"name": "q1-06-check-stone", "source": "figs/Q1/q1-06-check-stone.py", "function": "stone", "labels": ["fig:spi-check-stone"], "sha256": "5a049649bb7e739d755d88d39ee3c2698c55e1afbfc38d535da39cf934f6fa23", "kind": "drawing", "alt": "Left a finger presses on a table top. A small circle marks the place of the touch, and lines lead to a large circle. In it are two rows of round clouds with nuclei, the row of the finger above and the row of the table below. They touch at their edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

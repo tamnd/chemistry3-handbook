@@ -24,7 +24,7 @@ readout:
     label: {en: "Determinant", vi: "Định thức"}
     digits: 2
   - key: energy
-    label: {en: "Energy, in units of level 1", vi: "Năng lượng, tính theo mức 1"}
+    label: {en: "Sum of the three levels, in units of level 1", vi: "Tổng ba mức, tính theo mức 1"}
     digits: 0
 say:
   zero:

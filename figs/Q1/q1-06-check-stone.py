@@ -1,4 +1,4 @@
-"""Q1, Chapter 6, fig:spi-check-stone. A finger on a table, and the place of the touch enlarged: full clouds that hardly overlap."""
+"""Q1, Chapter 6, fig:spi-check-stone. A finger of a hand on a table, and the place of the touch enlarged: full clouds that hardly overlap."""
 
 from _q1_06 import BACK, GREY, INK, SQUARE, WALL, math, np, nucleus, page, text, tint
 

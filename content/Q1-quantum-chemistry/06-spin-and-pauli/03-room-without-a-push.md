@@ -110,8 +110,8 @@ Now you would tell the story like this: "The triplet lies lower because its elec
 | Average, eV | Motion | Pull of the nucleus | Push | Sum |
 | --- | ---: | ---: | ---: | ---: |
 | Triplet | 59.19 | −125.68 | 7.30 | −59.19 |
-| Singlet | 58.40 | −123.59 | 6.79 | −58.40 |
-| Triplet minus singlet | 0.80 | −2.09 | 0.50 | −0.80 |
+| Singlet | 58.39 | −123.58 | 6.79 | −58.39 |
+| Triplet minus singlet | 0.80 | −2.10 | 0.50 | −0.80 |
 
 The last row was computed before the others were rounded.
 

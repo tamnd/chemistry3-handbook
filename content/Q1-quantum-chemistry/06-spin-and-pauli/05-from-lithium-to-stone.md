@@ -30,7 +30,7 @@ Go on along the elements, and always put all electrons into 1s. The first electr
 The first 18 elements of a world where electrons do not mind. The number is the price of the first electron in eV, from @eq:spi-all-in-1s. The circle shows the size of the cloud. The places are those of our table, but nothing repeats.
 :::
 
-Now look at the measured prices (@fig:spi-ionization-in-a-row). They rise, and then they fall, after helium, after neon and after argon. Each fall is an electron that finds all the cheap states taken and has to begin a new level farther out. The level $n$ has $n^2$ orbitals (Chapter 5) and each takes two electrons. So there are 2 places with $n = 1$ and 8 with $n = 2$. The first two rows of the table have the lengths 2 and 8.
+Now look at the measured prices (@fig:spi-ionization-in-a-row). They rise, and then they fall, after helium, after neon and after argon (its fall is not in the picture). Each fall is an electron that finds all the cheap states taken and has to begin a new level farther out. The level $n$ has $n^2$ orbitals (Chapter 5) and each takes two electrons. So there are 2 places with $n = 1$ and 8 with $n = 2$. The first two rows of the table have the lengths 2 and 8.
 
 ::: figure fig:spi-ionization-in-a-row {fig=q1-06-ionization-in-a-row width=1}
 The first ionization energies from hydrogen to argon. Dots: measured [@kramida2024]. Broken line: electrons with the plus sign, computed. The two agree for the first two elements and then never again.
@@ -40,7 +40,7 @@ The third row has 8 elements and not 18. The sign by itself does not explain tha
 
 ## Why the stone is hard {#sec:spi-stone}
 
-Press your hand on a table. It does not go in. The charges by themselves do not explain this. Take two helium atoms, for example. Real ones pass each other and make no molecule. We computed what they would do if all four electrons could share one orbital around both nuclei, as the two of hydrogen do. They would bind each other with about 25 eV, five times as strongly as two hydrogen atoms, and the nuclei would be only 44 pm apart. A bigger crowd would sink together even further.
+Press your hand on a table. It does not go in. The charges by themselves do not explain this. Take two helium atoms, for example. At room temperature real ones pass each other and make no molecule. We computed what they would do if all four electrons could share one orbital around both nuclei, as the two of hydrogen do. They would bind each other with about 25 eV, five times as strongly as two hydrogen atoms, and the nuclei would be only 44 pm apart. A bigger crowd would sink together even further.
 
 They do not, because the clouds cannot simply lie over each other. In helium, or in an ion of a salt, the states near the nucleus are full. When two full clouds are pushed into one room, the room has too many electrons for its lowest state, and some must climb to a higher one (@fig:spi-squeezed-stone). Your hand would have to pay for that.
 
@@ -74,5 +74,5 @@ One sign, then: it keeps two electrons of equal spin apart, it gives the table i
 :::
 
 ::: figure fig:spi-check-stone {fig=q1-06-check-stone width=0.85}
-For question 2. A hand, a table, and an enlarged view of the place where they touch.
+For question 2. One finger of the hand, the table, and an enlarged view of the place where they touch.
 :::
