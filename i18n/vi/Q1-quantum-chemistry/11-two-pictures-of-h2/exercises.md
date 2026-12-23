@@ -66,7 +66,7 @@ Với nguyên tử giữ nguyên ở 3 bohr, hai cấu hình có −0,9828 và �
 :::
 
 ::: exercise exr:pic-not-half-ionic {level=2 kind=computation views=true}
-Trong hydrogen fluoride, cặp electron của liên kết đã dời về phía fluorine. Từ momen lưỡng cực, Tập P1 tìm thấy rằng 41 phần trăm của một điện tích đã chuyển sang (@chk:between-the-corners). Hãy đặt cả hai electron vào một orbital $c_\mathrm{F}\,\mathrm{F} + c_\mathrm{H}\,\mathrm{H}$ và bỏ qua sự xen phủ.
+Trong hydrogen fluoride, cặp electron của liên kết đã dời về phía fluorine. Từ moment lưỡng cực, Tập P1 tìm thấy rằng 41 phần trăm của một điện tích đã chuyển sang (@chk:between-the-corners). Hãy đặt cả hai electron vào một orbital $c_\mathrm{F}\,\mathrm{F} + c_\mathrm{H}\,\mathrm{H}$ và bỏ qua sự xen phủ.
 
 1. Hãy mô tả liên kết theo ba góc nhìn: phép đo tìm thấy gì, cặp electron ở đâu, và ta viết nó thế nào.
 2. Mỗi electron mang đến cho fluorine điện tích $c_\mathrm{F}^2$. Một cặp chia đều thì mang đến một phần hai mỗi electron. Hãy chỉ ra rằng $c_\mathrm{F}^2 = 0{,}705$ và $c_\mathrm{H}^2 = 0{,}295$.
@@ -78,7 +78,7 @@ Trong hydrogen fluoride, cặp electron của liên kết đã dời về phía 
 Lithium (liti) cho đi một electron với giá 5,39 eV, và hydrogen nhận nó với 0,75 eV [@kramida2024; @linstrom2026]. @fig:pic-problem-lih có hai đường cong cho một cặp Li và H: hai nguyên tử trung hoà, và hai ion hút nhau với $14{,}40/R$ electronvolt, $R$ tính bằng ångström.
 
 1. Hai đường cong cắt nhau ở khoảng cách nào?
-2. Phân tử dài 1,596 Å và có momen lưỡng cực 5,88 D [@linstrom2026]. Một điện tích trọn vẹn ở khoảng cách này sẽ cho 7,66 D. Đó là tỉ lệ bao nhiêu?
+2. Phân tử dài 1,596 Å và có moment lưỡng cực 5,88 D [@linstrom2026]. Một điện tích trọn vẹn ở khoảng cách này sẽ cho 7,66 D. Đó là tỉ lệ bao nhiêu?
 3. Hãy mô tả cặp này ở gần điểm thấp nhất và ở 10 Å theo ba góc nhìn: bạn có thể đo được gì, các electron ở đâu, hàm có những số hạng nào.
 4. Một bức tranh có một orbital cho cả hai electron: nó có phải là bước đầu tiên tốt khi ở gần không, và khi ở xa?
 :::

@@ -117,10 +117,10 @@ Theo thứ tự AA, BB, AB, BA:
 :::
 
 ::: solution exr:pic-not-half-ionic
-1. *Phép đo tìm thấy gì:* một momen lưỡng cực 1,82 D, với phía âm ở fluorine. *Cặp electron ở đâu:* nó thuộc về cả hai nguyên tử và hay ở gần fluorine hơn. *Ta viết nó thế nào:* một orbital có hệ số lớn hơn trước F, hoặc một vạch với $\delta+$ và $\delta-$.
+1. *Phép đo tìm thấy gì:* một moment lưỡng cực 1,82 D, với phía âm ở fluorine. *Cặp electron ở đâu:* nó thuộc về cả hai nguyên tử và hay ở gần fluorine hơn. *Ta viết nó thế nào:* một orbital có hệ số lớn hơn trước F, hoặc một vạch với $\delta+$ và $\delta-$.
 2. Hai electron mang đến $2c_\mathrm{F}^2$. Fluorine đã góp một electron vào cặp, nên điện tích dư của nó là $2c_\mathrm{F}^2 - 1 = 0{,}41$. Khi ấy $c_\mathrm{F}^2 = 0{,}705$, và phần còn lại là 0,295.
 3. $0{,}705^2 = 0{,}497$, $0{,}295^2 = 0{,}087$ và $2 \times 0{,}705 \times 0{,}295 = 0{,}416$.
-4. Cả hai phải ở F trong 41 trên 100 lần nhìn, và trong 59 lần thì mỗi bên một electron. Điện tích trung bình vẫn là 0,41, nên momen lưỡng cực không phân xử được. Hàm thứ nhất có $\ce{H-}$ với $\ce{F+}$ trong 9 trên 100 lần nhìn. Điều đó khó tin, vì cặp này đắt hơn cặp kia nhiều. Vậy một tỉ lệ đo được là 41 phần trăm không có nghĩa là một nửa *hàm* là ion, hay bất kì phần nào khác của nó. Điều đó tuỳ vào bức tranh.
+4. Cả hai phải ở F trong 41 trên 100 lần nhìn, và trong 59 lần thì mỗi bên một electron. Điện tích trung bình vẫn là 0,41, nên moment lưỡng cực không phân xử được. Hàm thứ nhất có $\ce{H-}$ với $\ce{F+}$ trong 9 trên 100 lần nhìn. Điều đó khó tin, vì cặp này đắt hơn cặp kia nhiều. Vậy một tỉ lệ đo được là 41 phần trăm không có nghĩa là một nửa *hàm* là ion, hay bất kì phần nào khác của nó. Điều đó tuỳ vào bức tranh.
 :::
 
 ::: answer exr:pic-lithium-hydride
@@ -130,7 +130,7 @@ Theo thứ tự AA, BB, AB, BA:
 ::: solution exr:pic-lithium-hydride
 1. Cái giá của hai ion là $5{,}39 - 0{,}75 = 4{,}64$ eV. Chúng cắt nhau ở chỗ $14{,}40/R = 4{,}64$, tức ở 3,10 Å.
 2. $5{,}88/7{,}66 = 0{,}77$.
-3. *Ở gần:* momen lưỡng cực lớn; cả hai electron của liên kết phần lớn ở H; số hạng ion $\mathrm{H}(1)\mathrm{H}(2)$ có trọng số lớn nhất, cùng với một ít số hạng cộng hoá trị. *Ở 10 Å:* không có momen lưỡng cực; mỗi nguyên tử một electron; chỉ có các số hạng cộng hoá trị. Ở đó hai ion sẽ nằm cao hơn 3,2 eV. Giữa hai chỗ ấy, electron trở về nhà, và nó làm việc đó ở gần chỗ cắt nhau.
+3. *Ở gần:* moment lưỡng cực lớn; cả hai electron của liên kết phần lớn ở H; số hạng ion $\mathrm{H}(1)\mathrm{H}(2)$ có trọng số lớn nhất, cùng với một ít số hạng cộng hoá trị. *Ở 10 Å:* không có moment lưỡng cực; mỗi nguyên tử một electron; chỉ có các số hạng cộng hoá trị. Ở đó hai ion sẽ nằm cao hơn 3,2 eV. Giữa hai chỗ ấy, electron trở về nhà, và nó làm việc đó ở gần chỗ cắt nhau.
 4. Ở gần thì đó là một bước tốt. Một orbital có hệ số lớn trước H đặt cả hai electron ở H, và phân tử làm đúng như thế. Ở xa thì đó là một bước tồi, vì nó không thể có mỗi nguyên tử một electron.
 :::
 
