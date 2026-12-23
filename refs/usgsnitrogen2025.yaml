@@ -8,3 +8,5 @@ year: 2025
 url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-nitrogen.pdf
 open: true
 note: The world production of ammonia by country, in thousand metric tons of nitrogen content, 152,000 in 2023 and an estimate of 150,000 in 2024.
+uses:
+  I1/04: The nitrogen in the ammonia that the world made in 2023.

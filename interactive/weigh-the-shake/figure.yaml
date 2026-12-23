@@ -1,0 +1,42 @@
+# I1, chapter 4. One valley of 458.0 kJ/mol for every kind of hydrogen molecule. The smallest shake of H2 is 25.96 kJ/mol, from its
+# vibration, and it goes with one over the square root of the mass. The measured shake of D2 is 18.45, and this rule gives 18.36.
+# The still picture is figs/I1/i1-04-one-spring-two-masses.py.
+inputs:
+  - key: mass
+    label: {en: "Mass of each atom, in hydrogen atoms", vi: "Khối lượng mỗi nguyên tử, tính theo nguyên tử hydro"}
+    min: 1
+    max: 3
+    step: 0.1
+    start: 1
+readout:
+  - key: shake
+    label: {en: "Smallest shake", vi: "Dao động nhỏ nhất"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: out
+    label: {en: "The way out of the valley", vi: "Đường ra khỏi thung lũng"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  h:
+    en: "This is H₂. It stands highest, so its way out is the shortest."
+    vi: "Đây là H₂. Nó đứng cao nhất, nên đường ra ngắn nhất."
+  d:
+    en: "This is D₂ by the simple rule. The measured shake is 18.45, so the rule is good to half a percent."
+    vi: "Đây là D₂ theo quy tắc đơn giản. Dao động đo được là 18,45, nên quy tắc này chỉ sai nửa phần trăm."
+  t:
+    en: "This is T₂ by the simple rule. The valley is still the same, and the molecule sits deeper in it."
+    vi: "Đây là T₂ theo quy tắc đơn giản. Thung lũng vẫn như cũ, và phân tử nằm sâu hơn trong đó."
+  none:
+    en: "No atom of hydrogen has this mass. The valley does not change, only the line moves."
+    vi: "Không nguyên tử hydro nào có khối lượng này. Thung lũng không đổi, chỉ vạch này dời chỗ."
+# By hand: 25.96 / 1.41421 = 18.3565, and 458.0 - 18.3565 = 439.6435. 25.96 / 1.73205 = 14.9880.
+checks:
+  - in: {mass: 1}
+    out: {shake: 25.96, out: 432.04, say: h}
+  - in: {mass: 2}
+    out: {shake: 18.35649204, out: 439.643507962, say: d}
+  - in: {mass: 3}
+    out: {shake: 14.98801299, out: 443.01198701, say: t}
+  - in: {mass: 1.5}
+    out: {shake: 21.19625124, out: 436.80374876, say: none}

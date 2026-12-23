@@ -27,7 +27,9 @@
   term:
     en: evaporation
     vi: sự bay hơi
-  home: S2/01-the-lost-puddle
+  forms:
+    en: [evaporates]
+  home: S2/01-the-lost-puddle/02-into-the-air
   prerequisites: []
 - id: melting
   term:
@@ -39,7 +41,9 @@
   term:
     en: freezing
     vi: sự đông đặc
-  home: S2/03-back-to-ice
+  forms:
+    en: [freezes]
+  home: S2/03-back-to-ice/02-ice-keeps-its-shape
   prerequisites: [melting]
 - id: condensation
   term:

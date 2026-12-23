@@ -1177,13 +1177,13 @@
   term:
     en: molecularity
     vi: phân tử số
-  home: P4/04-one-step-or-many
+  home: P4/04-one-step-or-many/01-what-happens-in-one-step
   prerequisites: [elementary-step]
 - id: detailed-balance
   term:
     en: detailed balance
     vi: cân bằng chi tiết
-  home: P4/04-one-step-or-many
+  home: P4/04-one-step-or-many/04-forward-and-back
   prerequisites: [elementary-step, equilibrium-constant]
 - id: pre-equilibrium
   term:
@@ -1285,7 +1285,7 @@
   term:
     en: cage effect
     vi: hiệu ứng lồng
-  home: P4/12-in-a-crowd
+  home: P4/12-in-a-crowd/01-the-cage
   prerequisites: [elementary-step]
 - id: diffusion-controlled-reaction
   term:
@@ -1293,13 +1293,13 @@
     vi: phản ứng do khuếch tán quyết định
   forms:
     en: [diffusion-controlled reactions]
-  home: P4/12-in-a-crowd
+  home: P4/12-in-a-crowd/02-the-speed-limit
   prerequisites: [rate-constant]
 - id: kinetic-salt-effect
   term:
     en: kinetic salt effect
     vi: hiệu ứng muối động học
-  home: P4/12-in-a-crowd
+  home: P4/12-in-a-crowd/05-a-pinch-of-salt
   prerequisites: [rate-constant]
 - id: relaxation-time
   term:
@@ -1307,7 +1307,7 @@
     vi: thời gian hồi phục
   forms:
     en: [relaxation times]
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/02-a-small-push
   prerequisites: [equilibrium-constant, rate-constant]
 - id: stopped-flow
   term:
@@ -1315,19 +1315,19 @@
     vi: phương pháp dòng dừng
   forms:
     en: [stopped-flow]
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/01-a-length-is-a-time
   prerequisites: [rate-constant]
 - id: flash-photolysis
   term:
     en: flash photolysis
     vi: quang phân bằng chớp sáng
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/04-the-flash
   prerequisites: [reaction-intermediate]
 - id: autocatalysis
   term:
     en: autocatalysis
     vi: tự xúc tác
-  home: P4/14-back-and-forth
+  home: P4/14-back-and-forth/02-a-product-that-helps-itself
   prerequisites: [catalyst]
 - id: oscillating-reaction
   term:
@@ -1335,16 +1335,16 @@
     vi: phản ứng dao động
   forms:
     en: [oscillating reactions]
-  home: P4/14-back-and-forth
-  prerequisites: [autocatalysis, steady-state-approximation]
+  home: P4/14-back-and-forth/01-what-may-swing
+  prerequisites: [steady-state-approximation]
 - id: limit-cycle
   term:
     en: limit cycle
     vi: chu trình giới hạn
   forms:
     en: [limit cycles]
-  home: P4/14-back-and-forth
-  prerequisites: [oscillating-reaction]
+  home: P4/14-back-and-forth/04-a-loop-that-all-ways-reach
+  prerequisites: [autocatalysis, oscillating-reaction]
 
 # P7 Electrochemistry
 - id: nernst-equation

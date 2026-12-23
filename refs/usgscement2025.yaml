@@ -1,0 +1,11 @@
+key: usgscement2025
+type: report
+title: Cement
+publisher: U.S. Geological Survey
+number: Mineral Commodity Summaries 2025
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-cement.pdf
+open: true
+note: The world production of cement by country, an estimate of 4,000 million metric tons for 2024.
+uses:
+  I1/06: The world production of cement in 2024.

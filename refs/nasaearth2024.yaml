@@ -7,3 +7,5 @@ url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
 accessed: 2026-12-22
 open: true
 note: The speed that leaves the Earth, 11.186 km/s, and the size and the mass of the Earth.
+uses:
+  I1/12: "The speed that leaves the Earth, the mean temperature of 288 K, the mass of the air, and its argon, neon and helium."
