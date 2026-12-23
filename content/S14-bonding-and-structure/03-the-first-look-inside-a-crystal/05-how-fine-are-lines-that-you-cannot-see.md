@@ -40,7 +40,7 @@ Read this box to its end before the first step. No chemical is used here, so the
 **The lamp.** @fig:brg-lab-film shows the whole set-up from above.
 
 1. Leave the cells out for now. Join the long leg of the LED to one end of the resistor. Join the other end of the resistor to the plus wire of the holder, and the short leg of the LED to the minus wire.
-2. Tape a strip of white paper, 1 m long, along the wall at the height of your eyes when you sit. Tape the LED on the wall above the middle of the strip. It points into the room.
+2. Tape a strip of white paper, 2 m long, along the wall at the height of your eyes when you sit. Tape the LED on the wall above the middle of the strip. It points into the room.
 3. Put the cells into the holder. The LED shines. If it stays dark, take the cells out and turn the LED round.
 
 ::: figure fig:brg-lab-film {fig=s14-03-lab-light-through-a-film width=1}
@@ -105,6 +105,7 @@ Is the step of your disc smaller or larger than that of the film? Write down you
 - **Only one red lamp and no pictures.** The lines of the film stand the other way. Turn the film by a quarter.
 - **The two marks are far from equal.** The film is askew. Turn the books until both sides differ by less than 2 cm.
 - **Two pictures on each side.** That is right. You need the first one, close to the lamp. For the second one the waves are late by two whole waves.
+- **The pictures stand beside the strip.** Your film has finer lines than we thought of. Make the strip longer on both sides. Do not go nearer to the lamp.
 - **The disc stays dark.** You have moved too far or too little, or your eye is higher than the LED. Go back to the lamp and start again, slowly.
 
 ## How good is your number?
@@ -115,6 +116,6 @@ And what do you know at the end? You have not *seen* a line. You have an angle a
 
 ## Change one thing
 
-- Move the film to 50 cm from the lamp. What happens to the short side, and what to the step?
-- Measure the second red picture instead of the first. Its waves are late by two whole waves, so put 1260 nm in the place of 630 nm. Do you get the same step?
+- Move the film back, to 120 cm from the lamp. What happens to the short side, and what to the step? Both sides of the triangle should grow by one fifth, and the step should stay the same. Never go nearer than 1 m.
+- Measure the second red picture instead of the first. Its waves are late by two whole waves, so put 1260 nm in the place of 630 nm. Do you get the same step? You should, because the short side is now more than twice as long. A film with 1000 lines in 1 mm or more shows no second picture, because no angle is large enough for it.
 - Tilt the film a little, so that it no longer faces the wall. Which of the two marks moves more? Now you know why you measure both.

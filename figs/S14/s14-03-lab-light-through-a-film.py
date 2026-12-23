@@ -13,12 +13,12 @@ assert abs(SIDE - 33.2) < 0.05
 
 
 @figure("s14-03-lab-light-through-a-film", size=(FULL, 2.95), kind="apparatus",
-        alt="From above. A wall at the top with a strip of paper, 1 metre long. A red lamp stands in the middle of the strip, and two pale red pictures stand to its left and right. The film stands 100 centimetres in front of the wall, and an eye behind the film looks at the lamp. Dashed lines go from the film to the two pictures. A helper stands at the wall with a pencil.")
+        alt="From above. A wall at the top with a strip of paper, 2 metres long. A red lamp stands in the middle of the strip, and two pale red pictures stand to its left and right. The film stands 100 centimetres in front of the wall, and an eye behind the film looks at the lamp. Dashed lines go from the film to the two pictures. A helper stands at the wall with a pencil.")
 def lab_film(c):
     page(c, FULL, 2.95)
     x, wall, near = 5.6, 6.5, 6.5 - 100 * K
     c.path([(0.4, wall), (13.0, wall), (13.0, wall + 0.35), (0.4, wall + 0.35)], closed=True, color="ink", width=0.8, fill="light")
-    c.path([(x - 50 * K, wall - 0.12), (x + 50 * K, wall - 0.12), (x + 50 * K, wall), (x - 50 * K, wall)], closed=True, color="ink", width=0.7, fill="#FFFDF5")
+    c.path([(x - 100 * K, wall - 0.12), (x + 100 * K, wall - 0.12), (x + 100 * K, wall), (x - 100 * K, wall)], closed=True, color="ink", width=0.7, fill="#FFFDF5")
     for s in (1, -1):
         c.segment((x, near), (x + s * SIDE * K, wall - 0.3), color=tint(RED, 0.4), width=1.1, dash="dashed")
         c.circle((x + s * SIDE * K, wall - 0.3), 0.11, color=RED, width=0.8, fill=tint(RED, 0.7))

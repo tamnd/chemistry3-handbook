@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure s14-03-lab-light-through-a-film from figs/S14/s14-03-lab-light-through-a-film.py, function lab_film; fig:brg-lab-film -->
-<metadata id="m3-figure">{"name": "s14-03-lab-light-through-a-film", "source": "figs/S14/s14-03-lab-light-through-a-film.py", "function": "lab_film", "labels": ["fig:brg-lab-film"], "sha256": "112d4a8b5b3cbe87d3cd67e35159cb74ed16c9bac8d5a147cc5a1c6824f12b9f", "kind": "apparatus", "alt": "From above. A wall at the top with a strip of paper, 1 metre long. A red lamp stands in the middle of the strip, and two pale red pictures stand to its left and right. The film stands 100 centimetres in front of the wall, and an eye behind the film looks at the lamp. Dashed lines go from the film to the two pictures. A helper stands at the wall with a pencil."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-lab-light-through-a-film", "source": "figs/S14/s14-03-lab-light-through-a-film.py", "function": "lab_film", "labels": ["fig:brg-lab-film"], "sha256": "4255ff26fb14789be5a6f05cb47a046a1820786f6afb2cbd5397936e08441169", "kind": "apparatus", "alt": "From above. A wall at the top with a strip of paper, 2 metres long. A red lamp stands in the middle of the strip, and two pale red pictures stand to its left and right. The film stands 100 centimetres in front of the wall, and an eye behind the film looks at the lamp. Dashed lines go from the film to the two pictures. A helper stands at the wall with a pencil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -80,7 +80,7 @@
 </defs>
 <path fill="#e87272" d="M 161.54 37.79 C 161.54 33.9 158.39 30.75 154.5 30.75 C 150.61 30.75 147.45 33.9 147.45 37.79 C 147.45 41.68 150.61 44.83 154.5 44.83 C 158.39 44.83 161.54 41.68 161.54 37.79 Z M 161.54 37.79 "/>
 <path fill="#c9ced6" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 18.65 -26.99 L 361.28 -26.99 L 361.28 -17.49 L 18.65 -17.49 Z M 18.65 -26.99 " transform="matrix(0.998, 0, 0, -0.998, -5.196, 2.716)"/>
-<path fill="#fffdf5" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 94.79 -30.27 L 225.3 -30.27 L 225.3 -26.99 L 94.79 -26.99 Z M 94.79 -30.27 " transform="matrix(0.998, 0, 0, -0.998, -5.196, 2.716)"/>
+<path fill="#fffdf5" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 29.51 -30.27 L 290.58 -30.27 L 290.58 -26.99 L 29.51 -26.99 Z M 29.51 -30.27 " transform="matrix(0.998, 0, 0, -0.998, -5.196, 2.716)"/>
 <path fill="none" stroke-width="1.096" stroke="#ea7d7d" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 160.04 -157.52 L 203.36 -35.15 " transform="matrix(0.998, 0, 0, -0.998, -5.196, 2.716)"/>
 <path fill="#f4bebe" stroke-width="0.797" stroke="#dc2626" stroke-miterlimit="10" d="M 206.37 -35.15 C 206.37 -33.49 205.02 -32.14 203.36 -32.14 C 201.7 -32.14 200.36 -33.49 200.36 -35.15 C 200.36 -36.81 201.7 -38.15 203.36 -38.15 C 205.02 -38.15 206.37 -36.81 206.37 -35.15 Z M 206.37 -35.15 " transform="matrix(0.998, 0, 0, -0.998, -5.196, 2.716)"/>
 <path fill="none" stroke-width="1.096" stroke="#ea7d7d" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 160.04 -157.52 L 116.73 -35.15 " transform="matrix(0.998, 0, 0, -0.998, -5.196, 2.716)"/>

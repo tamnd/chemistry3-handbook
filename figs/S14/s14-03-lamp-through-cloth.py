@@ -38,9 +38,7 @@ def lamp_through_cloth(c):
         for u, v in ((1, 0), (-1, 0), (0, 1), (0, -1)):
             for i in range(19):
                 nm = 460 + 10 * i
-                far = 0.6 * n * nm / 560
-                if v < 0 and far > 1.9:
-                    continue
+                far = 0.55 * n * nm / 560
                 w = 0.105 - 0.02 * n
                 p = (x + u * far, y + v * far)
                 c.path([(p[0] - w * abs(v) - 0.022 * n * abs(u), p[1] - w * abs(u) - 0.022 * n * abs(v)), (p[0] + w * abs(v) + 0.022 * n * abs(u), p[1] - w * abs(u) - 0.022 * n * abs(v)),

@@ -33,7 +33,7 @@ In $\ce{NaF}$. Both $\ce{Na+}$ and $\ce{F-}$ have 10 electrons, so the two kinds
 :::
 
 ::: answer chk:brg-the-disc
-It is smaller. A CD has its tracks 1.6 μm apart, which is 1600 nm [@wikipediacompactdisc2026]. Then red light of 630 nm leaves at 23.2°. With the disc 50 cm away, your eye has to be 21 cm to the side of the lamp, and the long side is 54 cm. The film with 500 lines in each millimetre should give a short side of 33 cm and a long side of 105 cm. A result between 1500 and 1700 nm for the disc is good.
+It is smaller. A CD has its tracks 1.6 μm apart, which is 1600 nm [@wikipediacompactdisc2026]. Then red light of 630 nm leaves at 23.2°. With the disc 50 cm away, your eye has to be 21 cm to the side of the lamp, and the long side is 54 cm. The film with 500 lines in each millimetre should give a short side of 33 cm and a long side of 105 cm. A film with 1000 lines gives 81 cm and 129 cm. A result between 1500 and 1700 nm for the disc is good.
 :::
 
 ::: answer chk:brg-the-three-names
