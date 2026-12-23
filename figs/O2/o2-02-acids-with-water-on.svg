@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-02-acids-with-water-on from figs/O2/o2-02-acids-with-water-on.py, function acids; fig:add-acids-with-water -->
-<metadata id="m3-figure">{"name": "o2-02-acids-with-water-on", "source": "figs/O2/o2-02-acids-with-water-on.py", "function": "acids", "labels": ["fig:add-acids-with-water"], "sha256": "1a1332cbf826453602a0215624369b725b069c32de9b488f3e91fb82fc4a88dd", "kind": "structure", "alt": "Two lines. First: pyruvic acid plus water in balance with its hydrate, constant 1.4, and a bar that is full for 58 percent. Second: the pyruvate ion plus water in balance with its hydrate, constant 0.06, and a bar that is full for 5.7 percent. In each hydrate the carbon atom beside the acid group has two OH groups."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-acids-with-water-on", "source": "figs/O2/o2-02-acids-with-water-on.py", "function": "acids", "labels": ["fig:add-acids-with-water"], "sha256": "2a94cb7f4b1d40389e1932256949ba5c212d45476ab5311018be8ab139e87cc6", "kind": "structure", "alt": "Two lines. First: pyruvic acid plus water in balance with its hydrate, constant 1.4, and a bar that is full for 58 percent. Second: the pyruvate ion plus water in balance with its hydrate, constant 0.06, and a bar that is full for 5.7 percent. In each hydrate the carbon atom beside the acid group has two OH groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,14 +102,14 @@
 </g>
 </g>
 </defs>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 73.84 -43.09 L 57.66 -52.44 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 56.07 -52.44 L 56.07 -66.5 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 59.24 -52.44 L 59.24 -66.5 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 57.66 -52.44 L 41.44 -43.09 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 41.44 -43.09 L 30.11 -49.64 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 43.03 -43.09 L 43.03 -29.03 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 39.85 -43.09 L 39.85 -29.03 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 63.33 -52.44 C 63.33 -49.31 60.79 -46.77 57.66 -46.77 C 54.53 -46.77 51.99 -49.31 51.99 -52.44 C 51.99 -55.57 54.53 -58.11 57.66 -58.11 C 60.79 -58.11 63.33 -55.57 63.33 -52.44 Z M 63.33 -52.44 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 16.95 -52.44 L 33.17 -43.09 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 34.75 -43.09 L 34.75 -29.03 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 31.58 -43.09 L 31.58 -29.03 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 33.17 -43.09 L 49.35 -52.44 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 47.76 -52.44 L 47.76 -66.5 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 50.94 -52.44 L 50.94 -66.5 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 49.35 -52.44 L 60.72 -45.89 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 38.83 -43.09 C 38.83 -39.95 36.3 -37.42 33.17 -37.42 C 30.03 -37.42 27.5 -39.95 27.5 -43.09 C 27.5 -46.22 30.03 -48.75 33.17 -48.75 C 36.3 -48.75 38.83 -46.22 38.83 -43.09 Z M 38.83 -43.09 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 136.07 -46.06 L 167.25 -46.06 L 162.85 -43.49 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 167.25 -49.46 L 136.07 -49.46 L 140.46 -52.05 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 182.58 -63.04 L 198.77 -53.69 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
@@ -144,16 +144,16 @@
 <path fill="#0f6868" d="M 257.27 146.07 L 262.85 146.07 L 262.85 133.37 L 257.27 133.37 Z M 257.27 146.07 "/>
 <path fill="none" stroke-width="0.797" stroke="#c9ced6" stroke-miterlimit="10" d="M 2.84 -93.12 L 378.43 -93.12 " transform="matrix(0.996, 0, 0, -0.996, 3.243, 2.549)"/>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-0" x="57.518" y="76.272"/>
+<use xlink:href="#glyph-0-0" x="33.132" y="29.702"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-0" x="25.258" y="57.644"/>
+<use xlink:href="#glyph-0-0" x="49.248" y="76.272"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-1" x="18.528" y="57.644"/>
+<use xlink:href="#glyph-0-0" x="65.393" y="48.33"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-0" x="41.374" y="29.702"/>
+<use xlink:href="#glyph-0-1" x="71.647" y="48.33"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="92.08" y="52.429"/>

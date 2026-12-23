@@ -23,7 +23,7 @@ def places(c):
     c.text((2.15, y), "$+$")
     water(c, 2.95, y, True)
     sign(c, 4.3, y, "<=>", 1.0)
-    d = sk(c, "propane-2-2-diol", 6.45, y, bond=0.8)
+    d = sk(c, "propane-2-2-diol", 6.45, y, bond=0.8, bare=(4,))
     full_oh(c, d.atom(4))
     sign(c, 8.65, y, "<=>", 1.0)
     e = sk(c, "acetone", 10.4, y, bond=0.75)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure o2-02-plan-with-a-coat from figs/O2/o2-02-plan-with-a-coat.py, function plan; fig:add-plan -->
-<metadata id="m3-figure">{"name": "o2-02-plan-with-a-coat", "source": "figs/O2/o2-02-plan-with-a-coat.py", "function": "plan", "labels": ["fig:add-plan"], "sha256": "dd9677aa9826a41323659b77dd11b6f542dd412022c67ee12a3bf4283d869d6c", "kind": "structure", "alt": "Above, with a cross: the ring with a ketone and an ester meets a strong hydride, and both groups change, so that the product has two OH groups. Below, with a hook: the ketone gets a ring as a coat, the strong hydride changes only the ester into a CH2OH group, and acid with water takes the coat off. The product has the ketone and the CH2OH group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-plan-with-a-coat", "source": "figs/O2/o2-02-plan-with-a-coat.py", "function": "plan", "labels": ["fig:add-plan"], "sha256": "b9d9725e235ede4e6aa973635850d02595fc235ff991747bd741814ccdad4af9", "kind": "structure", "alt": "Above, with a cross: the ring with a ketone and an ester meets a strong hydride, and both groups change, so that the product has two OH groups. Below, with a hook: the ketone gets a ring as a coat, the strong hydride changes only the ester into a CH2OH group, and acid with water takes the coat off. The product has the ketone and the CH2OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

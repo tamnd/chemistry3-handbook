@@ -47,10 +47,14 @@ def mid(c, draw, x, y):
     return draw(c, (x - (b[0] + b[2]) / 2, y - (b[1] + b[3]) / 2))
 
 
-def sk(c, name, x, y, bond=0.66, left=False, turn=0, **kw):
-    """The skeletal formula of a record with its middle at (x, y), or its left side at x."""
+def sk(c, name, x, y, bond=0.66, left=False, turn=0, bare=(), **kw):
+    """The skeletal formula of a record with its middle at (x, y), or its left side at x. bare are atoms whose hydrogens are not
+    written, for full_oh."""
     m = mol(name) if isinstance(name, str) else name
     m = turned(m, turn) if turn else m
+    if bare:
+        m = dataclasses.replace(m, atoms=[dataclasses.replace(a, h=0) if n in bare else a for n, a in enumerate(m.atoms, 1)])
+        m._free = lambda i: 0  # else the missing hydrogen would be drawn as an unpaired electron
     return (put if left else mid)(c, lambda cc, p: molecules.skeletal(cc, m, p, bond=bond, **kw), x, y)
 
 
@@ -91,9 +95,9 @@ def full(c, p, r=0.2, colour="ink"):
 
 
 def full_oh(c, p, side=1, colour="ink"):
-    """The same mark for an OH group whose O is at p. side is +1 when the H is at the right of the O and -1 at the left."""
+    """The same mark for an OH group whose O is at p. side is +1 when the H is at the right of the O and -1 at the left. Draw the
+    molecule with this atom under bare: letters always lie above lines, so nothing can cover its own H."""
     x, y = p
-    c.rounded_rect(min(x, x + 0.45 * side), y - 0.17, max(x, x + 0.45 * side), y + 0.17, 0.01, color=None, fill="white", layer=4)
     full(c, p, colour=colour)
     c.text((x + 0.21 * side, y), STRUT + r"$\mathrm{H}$", pos="right" if side > 0 else "left", gap=0, color=colour)
 

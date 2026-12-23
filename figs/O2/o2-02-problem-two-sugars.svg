@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o2-02-problem-two-sugars from figs/O2/o2-02-problem-two-sugars.py, function two_sugars; fig:add-problem-sugars -->
-<metadata id="m3-figure">{"name": "o2-02-problem-two-sugars", "source": "figs/O2/o2-02-problem-two-sugars.py", "function": "two_sugars", "labels": ["fig:add-problem-sugars"], "sha256": "93022da10bdf29ac55257dce9ccebaf8ef5c18a2c2f0d93e11bca84d387a8a1d", "kind": "structure", "alt": "Maltose: two rings of six with an oxygen atom between them. The right ring has an OH group beside its ring oxygen atom. Sucrose: a ring of six and a ring of five with an oxygen atom between them. This oxygen atom sits at the carbon atom beside the ring oxygen atom in both rings."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-problem-two-sugars", "source": "figs/O2/o2-02-problem-two-sugars.py", "function": "two_sugars", "labels": ["fig:add-problem-sugars"], "sha256": "549e5c3cc5481428f618aab68725afa332efa57691be86f683e2c997855b080f", "kind": "structure", "alt": "Maltose: two rings of six with an oxygen atom between them. The right ring has an OH group beside its ring oxygen atom. Sucrose: a ring of six and a ring of five with an oxygen atom between them. This oxygen atom sits at the carbon atom beside the ring oxygen atom in both rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

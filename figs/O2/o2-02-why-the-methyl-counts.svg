@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-02-why-the-methyl-counts from figs/O2/o2-02-why-the-methyl-counts.py, function why; fig:add-why-methyl -->
-<metadata id="m3-figure">{"name": "o2-02-why-the-methyl-counts", "source": "figs/O2/o2-02-why-the-methyl-counts.py", "function": "why", "labels": ["fig:add-why-methyl"], "sha256": "e529a118e27d36ea743d0d1fae1030e9ed998378b04a144490dc73ab5fbdc9eb", "kind": "drawing", "alt": "Two fields. Left, before the step: the carbon atom of C=O with a small plus sign, and an arrow from the methyl group to it that means a little charge. The angle between the groups is about 120 degrees. Right, after the step: the carbon atom has four groups, the angles are about 109 degrees, and the circle of the methyl group touches its neighbours."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-why-the-methyl-counts", "source": "figs/O2/o2-02-why-the-methyl-counts.py", "function": "why", "labels": ["fig:add-why-methyl"], "sha256": "0601d439fcfc72c628af0653b4b162c1db6af0378d846f2cb6cffe61450f97bd", "kind": "drawing", "alt": "Two fields. Left, before the step: the carbon atom of C=O with a small plus sign, and an arrow from the methyl group to it that means a little charge. The angle between the groups is about 120 degrees. Right, after the step: the carbon atom has four groups, the angles are about 109 degrees, and the circle of the methyl group touches its neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

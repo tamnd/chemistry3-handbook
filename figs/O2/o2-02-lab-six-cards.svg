@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o2-02-lab-six-cards from figs/O2/o2-02-lab-six-cards.py, function cards; fig:add-lab-cards -->
-<metadata id="m3-figure">{"name": "o2-02-lab-six-cards", "source": "figs/O2/o2-02-lab-six-cards.py", "function": "cards", "labels": ["fig:add-lab-cards"], "sha256": "87d9c8abed4486151c7db01898f561dfcc702e5b8c71277ca7dcf07b27b79b93", "kind": "structure", "alt": "Eight cards with the letters a to h. a: a carbon atom with CH3, an OR group and an OH2 group with a positive charge. b: with an OH group and an OR group that has a proton and a positive charge. c: with an OR group and a negative oxygen atom. d: a cation with C=O and a chain at the oxygen atom. e: ethanal with a proton at the oxygen atom. f: with an OR group and an OR group that has a proton and a positive charge. g: with an OH group and an OR group. h: a free ion CH3CH2O minus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-lab-six-cards", "source": "figs/O2/o2-02-lab-six-cards.py", "function": "cards", "labels": ["fig:add-lab-cards"], "sha256": "428f916e3dd8f89141ba9a45f0140fae0804d74bd4a13e63db919d3bc4732d25", "kind": "structure", "alt": "Eight cards with the letters a to h. a: a carbon atom with CH3, an OR group and an OH2 group with a positive charge. b: with an OH group and an OR group that has a proton and a positive charge. c: with an OR group and a negative oxygen atom. d: a cation with C=O and a chain at the oxygen atom. e: ethanal with a proton at the oxygen atom. f: with an OR group and an OR group that has a proton and a positive charge. g: with an OH group and an OR group. h: a free ion CH3CH2O minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,11 +105,12 @@
 <g clip-path="url(#clip-3)">
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 113.47 -13.04 C 113.47 -9.44 110.55 -6.52 106.95 -6.52 C 103.35 -6.52 100.43 -9.44 100.43 -13.04 C 100.43 -16.64 103.35 -19.56 106.95 -19.56 C 110.55 -19.56 113.47 -16.64 113.47 -13.04 Z M 113.47 -13.04 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
 </g>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 113.22 -51.65 L 128.44 -60.44 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 128.44 -60.44 L 128.44 -73.36 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 128.44 -60.44 L 138.82 -54.43 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 148.51 -54.43 L 158.88 -60.44 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 158.88 -60.44 L 174.11 -51.65 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 113.22 -55.84 L 128.44 -64.63 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 128.44 -64.63 L 128.44 -77.56 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 128.44 -64.63 L 138.82 -58.65 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 148.51 -58.65 L 158.88 -64.63 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 158.88 -64.63 L 174.11 -55.84 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 143.66 -51.2 L 143.66 -42.92 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
 <path fill="#ffffff" d="M 284.56 108.43 L 285.44 108.32 L 286.25 107.98 L 286.96 107.44 L 287.5 106.73 L 287.84 105.92 L 287.95 105.04 L 287.95 8.76 L 287.84 7.89 L 287.5 7.07 L 286.96 6.36 L 286.25 5.82 L 285.44 5.49 L 284.56 5.38 L 197.88 5.38 L 197.01 5.49 L 196.19 5.82 L 195.48 6.36 L 194.95 7.07 L 194.61 7.89 L 194.49 8.76 L 194.49 105.04 L 194.61 105.92 L 194.95 106.73 L 195.48 107.44 L 196.19 107.98 L 197.01 108.32 L 197.88 108.43 Z M 284.56 108.43 "/>
 <g clip-path="url(#clip-4)">
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 282.51 -106.3 L 283.38 -106.19 L 284.2 -105.85 L 284.91 -105.31 L 285.45 -104.6 L 285.79 -103.78 L 285.91 -102.9 L 285.91 -6.24 L 285.79 -5.36 L 285.45 -4.53 L 284.91 -3.83 L 284.2 -3.29 L 283.38 -2.95 L 282.51 -2.84 L 195.48 -2.84 L 194.6 -2.95 L 193.78 -3.29 L 193.07 -3.83 L 192.53 -4.53 L 192.19 -5.36 L 192.08 -6.24 L 192.08 -102.9 L 192.19 -103.78 L 192.53 -104.6 L 193.07 -105.31 L 193.78 -105.85 L 194.6 -106.19 L 195.48 -106.3 Z M 282.51 -106.3 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
@@ -198,19 +199,19 @@
 <use xlink:href="#glyph-0-1" x="107.285" y="18.597"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-1-0" x="127.972" y="83.132"/>
+<use xlink:href="#glyph-1-0" x="127.972" y="87.31"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-1-1" x="134.256" y="83.132"/>
+<use xlink:href="#glyph-1-1" x="134.256" y="87.31"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-1-0" x="143.134" y="56.874"/>
+<use xlink:href="#glyph-1-0" x="143.134" y="61.053"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="143.009" y="43.547"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-1-1" x="143.009" y="47.726"/>
-</g>
-<g fill="#c30503">
-<use xlink:href="#glyph-2-1" x="150.523" y="49.358"/>
+<use xlink:href="#glyph-2-1" x="149.958" y="54.102"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="202.621" y="17.476"/>

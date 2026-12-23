@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.99pt" height="190.87pt" viewBox="0 0 348.99 190.87">
 <!-- figure o2-02-lower-pass-same-valleys from figs/O2/o2-02-lower-pass-same-valleys.py, function lower_pass; fig:add-lower-pass -->
-<metadata id="m3-figure">{"name": "o2-02-lower-pass-same-valleys", "source": "figs/O2/o2-02-lower-pass-same-valleys.py", "function": "lower_pass", "labels": ["fig:add-lower-pass"], "sha256": "f82e1ed4e5fe3ac827873b92b3be48ed18f98ac02e92d763ed0454d0b36498ed", "kind": "energy-profile", "alt": "Two curves from ethanal and water on the left to the hydrate on the right. The high curve is the way without a catalyst and the low one is the way with a catalyst. Both begin and end at the same places. The hydrate lies 0.5 kJ/mol lower than ethanal. The heights of the two passes have no numbers."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-lower-pass-same-valleys", "source": "figs/O2/o2-02-lower-pass-same-valleys.py", "function": "lower_pass", "labels": ["fig:add-lower-pass"], "sha256": "3b10c7a1b9d8c76705e6e9f4b8583e67e2f52e46bf876e96b39dc7f0f31cdbca", "kind": "energy-profile", "alt": "Two curves from ethanal and water on the left to the hydrate on the right. The high curve is the way without a catalyst and the low one is the way with a catalyst. Both begin and end at the same places. The hydrate lies 0.5 kJ/mol lower than ethanal. The heights of the two passes have no numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -184,54 +184,54 @@
 <use xlink:href="#glyph-1-0" x="202.415" y="12.818"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-3" x="149.89" y="88.198"/>
-<use xlink:href="#glyph-1-10" x="156.583" y="88.198"/>
-<use xlink:href="#glyph-1-0" x="159.011" y="88.198"/>
-<use xlink:href="#glyph-1-1" x="161.843" y="88.198"/>
+<use xlink:href="#glyph-1-3" x="149.89" y="96.299"/>
+<use xlink:href="#glyph-1-10" x="156.583" y="96.299"/>
+<use xlink:href="#glyph-1-0" x="159.011" y="96.299"/>
+<use xlink:href="#glyph-1-1" x="161.843" y="96.299"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-4" x="168.904" y="88.198"/>
-<use xlink:href="#glyph-1-11" x="172.998" y="88.198"/>
+<use xlink:href="#glyph-1-4" x="168.904" y="96.299"/>
+<use xlink:href="#glyph-1-11" x="172.998" y="96.299"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-4" x="180.095" y="88.198"/>
-<use xlink:href="#glyph-1-9" x="184.19" y="88.198"/>
-<use xlink:href="#glyph-1-10" x="188.025" y="88.198"/>
-<use xlink:href="#glyph-1-15" x="190.453" y="88.198"/>
+<use xlink:href="#glyph-1-4" x="180.095" y="96.299"/>
+<use xlink:href="#glyph-1-9" x="184.19" y="96.299"/>
+<use xlink:href="#glyph-1-10" x="188.025" y="96.299"/>
+<use xlink:href="#glyph-1-15" x="190.453" y="96.299"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-6" x="156.22" y="99.019"/>
-<use xlink:href="#glyph-1-8" x="160.736" y="99.019"/>
+<use xlink:href="#glyph-1-6" x="156.22" y="107.149"/>
+<use xlink:href="#glyph-1-8" x="160.736" y="107.149"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-4" x="166.31" y="99.019"/>
+<use xlink:href="#glyph-1-4" x="166.31" y="107.149"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-16" x="172.645" y="99.019"/>
-<use xlink:href="#glyph-1-4" x="177.062" y="99.019"/>
-<use xlink:href="#glyph-1-14" x="181.157" y="99.019"/>
-<use xlink:href="#glyph-1-2" x="184.651" y="99.019"/>
+<use xlink:href="#glyph-1-16" x="172.645" y="107.149"/>
+<use xlink:href="#glyph-1-4" x="177.062" y="107.149"/>
+<use xlink:href="#glyph-1-14" x="181.157" y="107.149"/>
+<use xlink:href="#glyph-1-2" x="184.651" y="107.149"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="25.849" y="153.833"/>
-<use xlink:href="#glyph-1-0" x="29.854" y="153.833"/>
-<use xlink:href="#glyph-1-1" x="32.686" y="153.833"/>
-<use xlink:href="#glyph-1-4" x="37.506" y="153.833"/>
-<use xlink:href="#glyph-1-11" x="41.601" y="153.833"/>
-<use xlink:href="#glyph-1-4" x="46.457" y="153.833"/>
-<use xlink:href="#glyph-1-13" x="50.552" y="153.833"/>
+<use xlink:href="#glyph-1-2" x="34.772" y="153.833"/>
+<use xlink:href="#glyph-1-0" x="38.777" y="153.833"/>
+<use xlink:href="#glyph-1-1" x="41.608" y="153.833"/>
+<use xlink:href="#glyph-1-4" x="46.429" y="153.833"/>
+<use xlink:href="#glyph-1-11" x="50.524" y="153.833"/>
+<use xlink:href="#glyph-1-4" x="55.38" y="153.833"/>
+<use xlink:href="#glyph-1-13" x="59.475" y="153.833"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="55.158" y="153.833"/>
-<use xlink:href="#glyph-1-11" x="59.253" y="153.833"/>
-<use xlink:href="#glyph-1-15" x="64.109" y="153.833"/>
+<use xlink:href="#glyph-1-4" x="64.081" y="153.833"/>
+<use xlink:href="#glyph-1-11" x="68.176" y="153.833"/>
+<use xlink:href="#glyph-1-15" x="73.032" y="153.833"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="70.883" y="153.833"/>
-<use xlink:href="#glyph-1-4" x="77.576" y="153.833"/>
-<use xlink:href="#glyph-1-0" x="81.671" y="153.833"/>
-<use xlink:href="#glyph-1-2" x="84.503" y="153.833"/>
-<use xlink:href="#glyph-1-8" x="88.508" y="153.833"/>
+<use xlink:href="#glyph-1-3" x="79.806" y="153.833"/>
+<use xlink:href="#glyph-1-4" x="86.499" y="153.833"/>
+<use xlink:href="#glyph-1-0" x="90.594" y="153.833"/>
+<use xlink:href="#glyph-1-2" x="93.426" y="153.833"/>
+<use xlink:href="#glyph-1-8" x="97.431" y="153.833"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="270.101" y="154.512"/>

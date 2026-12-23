@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure o2-02-ring-coat from figs/O2/o2-02-ring-coat.py, function ring_coat; fig:add-ring-coat -->
-<metadata id="m3-figure">{"name": "o2-02-ring-coat", "source": "figs/O2/o2-02-ring-coat.py", "function": "ring_coat", "labels": ["fig:add-ring-coat"], "sha256": "70383c4484f56744c641338eed74e3da81142e75d321d715a843b949249131c2", "kind": "structure", "alt": "Above: cyclohexanone and ethane-1,2-diol are in balance with an acetal that has a ring of five and with water. The moves are A, L and A. The balance is open: no constant is known to us. Below: with two alcohol molecules three molecules become two; with one diol two molecules become two."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-ring-coat", "source": "figs/O2/o2-02-ring-coat.py", "function": "ring_coat", "labels": ["fig:add-ring-coat"], "sha256": "2c8a81997143dc6b1e4bd122578c1160b80dd4de3a2772ea27eddeef08d7822f", "kind": "structure", "alt": "Above: cyclohexanone and ethane-1,2-diol are in balance with an acetal that has a ring of five and with water. The moves are A, L and A. The balance is open: no constant is known to us. Below: with two alcohol molecules three molecules become two; with one diol two molecules become two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

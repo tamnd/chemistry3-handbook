@@ -20,7 +20,7 @@ def two_methyls(c):
         c.text((1.12, y(g)), f"${g:+d}$" if g else "$0$", pos="left", gap=0, size="footnotesize")
     c.arrow((1.3, y(-23)), (1.3, y(24)), width=0.5)
     c.text((0.2, ZERO), r"\rotatebox{90}{$\Delta G^\circ$ at 25 °C, kJ/mol}")
-    xs = (2.9, 6.6, 10.3)
+    xs = (2.7, 6.6, 10.5)
     names = ("methanal", "ethanal", "acetone")
     hydrates = (ce("CH2(OH)2"), ce("CH3CH(OH)2"), ce("(CH3)2C(OH)2"))
     g = [height(K[n]) for n in names]
@@ -35,4 +35,4 @@ def two_methyls(c):
         c.segment((xa - 0.2, y(g[a + 1])), (xs[a + 1] - 0.85, y(g[a + 1])), color="muted", width=0.5)
         c.arrow((xa, y(g[a])), (xa, y(g[a + 1])), color="#B45309", width=1.3)
         t = f"$+{g[a + 1] - g[a]:.1f}$"
-        say(c, xa - 0.12, y(g[a]) + 1.75 if a == 0 else y(g[a]) + 1.7, "one methyl", "group more", t, pos="left", colour="#B45309")
+        say(c, xa - 0.12, y(g[a]) + 2.05 if a == 0 else y(g[a]) + 1.7, "one methyl", "group more", t, pos="left", colour="#B45309")

@@ -19,7 +19,7 @@ def between(c):
     d = sk(c, "1-1-diethoxyethane", 10.5, y, bond=0.68)
     for m in (a, b, d):
         ring(c, m.atom(2), CENTRE, 0.17)
-    ring(c, b.atom(3), OLD, 0.32)
+    ring(c, (b.atom(3)[0] + 0.12, b.atom(3)[1]), OLD, 0.36)
     ring(c, b.atom(4), NEW)
     ring(c, d.atom(3), NEW)
     ring(c, d.atom(6), NEW)
