@@ -16,4 +16,6 @@ uses:
   I1/05: "The first two ionization energies of the five metals."
   I1/06: The first three ionization energies of magnesium and calcium, and the strong line of radium.
   I1/12: "The first ionization energies of helium, neon, argon, krypton, xenon and radon, which are in data/I1/noble-prices, and the lowest 5d level of the xenon atom, 9.89 eV. Read on 2026-12-23."
+  I1/13: "One to five ionization energies of 17 elements, from aluminium to bismuth."
   Q1/01: Nine measured wavelengths of ions with one electron, eleven calculated energies of the same step, and single ionization energies.
+  Q1/03: "The level 5370.10 1/cm of the ion Kr II, which is the distance between its two lowest levels. Read on 2026-12-23."
