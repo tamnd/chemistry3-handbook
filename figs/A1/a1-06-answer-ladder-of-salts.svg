@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-06-answer-ladder-of-salts from figs/A1/a1-06-answer-ladder-of-salts.py, function one; fig:act-answer-ladder -->
-<metadata id="m3-figure">{"name": "a1-06-answer-ladder-of-salts", "source": "figs/A1/a1-06-answer-ladder-of-salts.py", "function": "one", "labels": ["fig:act-answer-ladder"], "sha256": "7427a126b562131d1a28b29f3ea6d88585d3cd3f4cda6604f06c3597968c262c", "kind": "graph", "alt": "The logarithm of the mean coefficient divided by the product of the charges, against the root of the ionic strength. Six points of three salts, at 0.001 and 0.01 mol/L, lie on one falling curve."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-answer-ladder-of-salts", "source": "figs/A1/a1-06-answer-ladder-of-salts.py", "function": "one", "labels": ["fig:act-answer-ladder"], "sha256": "6b56ca54fbbf1aa4437ba3473ac3e0b5085d4ff4eae3bf9adebf357405c890d4", "kind": "graph", "alt": "The logarithm of the mean coefficient divided by the product of the charges, against the root of the ionic strength. Six points of three salts, at 0.001 and 0.01 mol/L, lie on one falling curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

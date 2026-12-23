@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure a1-04-water-gives-too from figs/A1/a1-04-water-gives-too.py, function two; fig:spc-water-gives -->
-<metadata id="m3-figure">{"name": "a1-04-water-gives-too", "source": "figs/A1/a1-04-water-gives-too.py", "function": "two", "labels": ["fig:spc-water-gives"], "sha256": "8dc6290d4fd0c98597aba415982d9715bf7f2015bd1bdeb2c4c54c2c53ad40e5", "kind": "particles", "alt": "Two boxes. Left, pH 2.88: 26 orange oxonium ions and 26 blue ethanoate ions. Right, pH 6.79: 26 oxonium ions, 16 ethanoate ions and 10 green hydroxide ions."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-water-gives-too", "source": "figs/A1/a1-04-water-gives-too.py", "function": "two", "labels": ["fig:spc-water-gives"], "sha256": "239df92b0539a4d25daf1a4fbe2fb176ffffa9c6801118f04a9bcf99fb6a2052", "kind": "particles", "alt": "Two boxes. Left, pH 2.88: 26 orange oxonium ions and 26 blue ethanoate ions. Right, pH 6.79: 26 oxonium ions, 16 ethanoate ions and 10 green hydroxide ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
