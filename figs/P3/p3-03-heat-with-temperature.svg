@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure p3-03-heat-with-temperature from figs/P3/p3-03-heat-with-temperature.py, function heat; fig:tab-heat-T -->
-<metadata id="m3-figure">{"name": "p3-03-heat-with-temperature", "source": "figs/P3/p3-03-heat-with-temperature.py", "function": "heat", "labels": ["fig:tab-heat-T"], "sha256": "20fa25f5f77777586ed78c4fd4b7aa7639fa1bc5f2cd7cc7508754d2779bde31", "kind": "graph", "alt": "The heat of the ammonia reaction against temperature. The full line falls from minus 91.8 at 298 K to minus 105.7 at 723 K and bends. The dashed straight line falls to minus 110.6 at 723 K."}</metadata>
+<!-- figure p3-03-heat-with-temperature from figs/P3/p3-03-heat-with-temperature.py, function heat; fig:tab-with-temperature -->
+<metadata id="m3-figure">{"name": "p3-03-heat-with-temperature", "source": "figs/P3/p3-03-heat-with-temperature.py", "function": "heat", "labels": ["fig:tab-with-temperature"], "sha256": "7a9bdde4edb8e56ed960bcc381a92036c7d0a38b7aea533a6e45bd29b1da6697", "kind": "graph", "alt": "The heat of the ammonia reaction against temperature. The full line falls from minus 91.8 at 298 K to minus 105.7 at 723 K and bends. The dashed straight line falls to minus 110.6 at 723 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

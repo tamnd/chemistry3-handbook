@@ -1,4 +1,4 @@
-"""P3, Chapter 3, fig:tab-heat-T, the still picture of interactive/p3-heat-and-temperature."""
+"""P3, Chapter 3, fig:tab-with-temperature, the still picture of interactive/p3-heat-and-temperature."""
 
 import numpy as np
 from _p3_03 import CP, HEAT, STOCK, ammonia_heat, page, physics, words

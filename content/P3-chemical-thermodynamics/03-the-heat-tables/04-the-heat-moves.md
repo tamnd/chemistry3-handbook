@@ -63,9 +63,9 @@ This is what the two ways gave. The first answer has the right direction, and it
 The upper line is what the reactants cost, 1 mol of nitrogen and 3 mol of hydrogen. The lower one is what 2 mol of ammonia cost. The area between them is the change of $\Delta H$. Computed from [@janaf1998].
 :::
 
-@fig:tab-heat-T has both answers at all temperatures from 298 K to 800 K. For a step of a hundred kelvin the simple one is good enough for most uses. For a furnace it is not.
+@fig:tab-with-temperature has both answers at all temperatures from 298 K to 800 K. For a step of a hundred kelvin the simple one is good enough for most uses. For a furnace it is not.
 
-::: figure fig:tab-heat-T {fig=p3-03-heat-with-temperature width=1 interactive=p3-heat-and-temperature}
+::: figure fig:tab-with-temperature {fig=p3-03-heat-with-temperature width=1 interactive=p3-heat-and-temperature}
 The heat of the ammonia reaction against the temperature. Full line: from the tables. Dashed line: with $\Delta C_p$ of 298 K for the whole way. In the moving figure you choose the temperature.
 :::
 
@@ -92,7 +92,7 @@ On the left the line climbs by 32 J/(mol K), for liquid water costs much to warm
 ::: check chk:tab-moves
 1. @fig:tab-check-way has the heat capacities of two invented reactions, reactants against products. For each: does $\Delta H$ go up or down with temperature?
 2. A reaction gives 100 kJ/mol at 300 K, and $\Delta C_p = +20$ J/(mol K). What is $\Delta H$ at 800 K? Does the reaction give more heat or less?
-3. The two curves of @fig:tab-area come closer as it gets hotter. What does the full line of @fig:tab-heat-T do at a temperature where they meet?
+3. The two curves of @fig:tab-area come closer as it gets hotter. What does the full line of @fig:tab-with-temperature do at a temperature where they meet?
 4. "At 723 K the ammonia reaction gives more heat, so it should be run hot." Which question does this sentence not ask?
 :::
 
