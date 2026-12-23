@@ -20,6 +20,6 @@ def prob_power(c):
     g = ph.Frame(c, (0.9, 3), (-1, 2), box=(12.2, 0, 19.0, 8.2))
     log_lines(c, g, -1, 2)
     log_lines(c, g, 1, 3, axis="x")
-    g.axes("c", "r", r"\mathrm{mmol/L}", r"\mathrm{mmol/(L\,h)}", xticks=(1, 2, 3), xticklabels=("10", "100", r"1{,}000"), yticks=(-1, 0, 1, 2),
+    g.axes("c", "r", r"\mathrm{mmol/L}", r"\mathrm{mmol/(L\,h)}", xticks=(1, 2, 3), xticklabels=("10", "100", r"1000"), yticks=(-1, 0, 1, 2),
            yticklabels=("0.1", "1", "10", "100"), over=0.25)
     c.points([g(lg(x), lg(r)) for x, r in POINTS], color=BLUE, r=3.2)

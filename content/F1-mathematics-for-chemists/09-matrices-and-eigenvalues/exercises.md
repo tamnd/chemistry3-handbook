@@ -75,9 +75,9 @@ In @der:eig-co2 we looked at the two bonds. Now take the places $x_1, x_2, x_3$ 
 :::
 
 ::: exercise exr:eig-cs2 {level=2 kind=data}
-Carbon disulfide has the same shape as $\ce{CO2}$. A table lists 658 cm⁻¹ for its symmetric stretch and 1,535 cm⁻¹ for the antisymmetric one [@nistcs2vib2022]. The atom of ³²S has the mass 31.97 u.
+Carbon disulfide has the same shape as $\ce{CO2}$. A table lists 658 cm⁻¹ for its symmetric stretch and 1535 cm⁻¹ for the antisymmetric one [@nistcs2vib2022]. The atom of ³²S has the mass 31.97 u.
 
-1. How stiff is a bond of $\ce{CS2}$? Compare it with the 1,675 N/m of $\ce{CO2}$.
+1. How stiff is a bond of $\ce{CS2}$? Compare it with the 1675 N/m of $\ce{CO2}$.
 2. Predict the antisymmetric stretch from the 658. How far off is the model? Is it better or worse than for $\ce{CO2}$?
 3. In both molecules the miss has the same sign. What does this tell you about the bonds?
 :::
@@ -119,11 +119,11 @@ For @exr:eig-beat-reading. The place of one pendulum during 80 seconds.
 :::
 
 ::: exercise exr:eig-heavy-carbon {level=2 kind=data}
-Doctors use a breath test for a bacterium of the stomach. The patient drinks a little urea with carbon-13 in it. The bacterium makes carbon dioxide from the urea, and some minutes later the breath contains more ¹³CO₂ than before. An instrument can count the two kinds of carbon dioxide in one breath, because ¹²CO₂ takes light at about 2,349 cm⁻¹ and ¹³CO₂ at about 2,280 [@floresrangel2025].
+Doctors use a breath test for a bacterium of the stomach. The patient drinks a little urea with carbon-13 in it. The bacterium makes carbon dioxide from the urea, and some minutes later the breath contains more ¹³CO₂ than before. An instrument can count the two kinds of carbon dioxide in one breath, because ¹²CO₂ takes light at about 2349 cm⁻¹ and ¹³CO₂ at about 2280 [@floresrangel2025].
 
-1. Predict the 2,280 from the 2,349 and the masses. The springs do not change. The atom of ¹³C has the mass 13.003 u.
+1. Predict the 2280 from the 2349 and the masses. The springs do not change. The atom of ¹³C has the mass 13.003 u.
 2. In @pit:eig-two-for-two we wanted a third number as a test. Is this one? Show that the coupling between the two bonds does not change your prediction.
-3. What do you predict for $\ce{CO2}$ with two atoms of ¹⁸O, 17.999 u? And why can the 1,333 not tell ¹³C from ¹²C?
+3. What do you predict for $\ce{CO2}$ with two atoms of ¹⁸O, 17.999 u? And why can the 1333 not tell ¹³C from ¹²C?
 :::
 
 ## An evening each
@@ -150,7 +150,7 @@ In @der:eig-chain the two constants were different. Now let $k_1 = k_2 = k$.
 :::
 
 ::: exercise exr:eig-radon-chain {level=3 kind=context}
-Air from a cellar is drawn through a filter, and the filter catches dust with atoms from the decay of radon. Let us start with 1,000 atoms of polonium-218 and nothing else. Polonium-218 becomes lead-214, this becomes bismuth-214, and this becomes lead-210. (Between the last two there is an atom that lives for less than a thousandth of a second. We leave it out.) The half-lives are 3.10, 27.06 and 19.71 minutes. Lead-210 has 22 years, and in an evening it is an end [@iaearadonchain2026].
+Air from a cellar is drawn through a filter, and the filter catches dust with atoms from the decay of radon. Let us start with 1000 atoms of polonium-218 and nothing else. Polonium-218 becomes lead-214, this becomes bismuth-214, and this becomes lead-210. (Between the last two there is an atom that lives for less than a thousandth of a second. We leave it out.) The half-lives are 3.10, 27.06 and 19.71 minutes. Lead-210 has 22 years, and in an evening it is an end [@iaearadonchain2026].
 
 1. Write the table with four rows. Read the eigenvalues from it without a calculation. Why may you do this here?
 2. Which curve of @fig:eig-prob-four-boxes belongs to which atom? Give a reason for each.

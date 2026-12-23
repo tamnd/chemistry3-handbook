@@ -155,7 +155,7 @@ To repair it, add $x$ litres of stock. The amount is then $0.050 + 0.50\,x$, the
 ::: solution exr:sol-five-titres
 The mean is 27.97 mL, the standard deviation is 0.076 mL, and the standard error is $0.076/\sqrt{5} = 0.034$ mL. The amount in a portion is $27.97 \times 0.0500 = 1.3985$ mmol. The whole tablet has four portions, so 5.594 mmol, and times 176.12 g/mol this is 985 mg. The standard error of the titre is 0.12 percent, or 1.2 mg.
 
-If you stop here, the tablet is 12 standard errors below the packet, and you write an angry letter. But the iodine is known to 1 percent only. All five titres share this error, and the mean does not make it smaller. It is 10 mg. So the result is $985 \pm 10$ mg, and 1,000 mg lies one and a half uncertainties away. (The program had put 985 mg into the tablet.)
+If you stop here, the tablet is 12 standard errors below the packet, and you write an angry letter. But the iodine is known to 1 percent only. All five titres share this error, and the mean does not make it smaller. It is 10 mg. So the result is $985 \pm 10$ mg, and 1000 mg lies one and a half uncertainties away. (The program had put 985 mg into the tablet.)
 :::
 
 ::: answer exr:sol-coffee-filter
@@ -198,7 +198,7 @@ About a thousand.
 :::
 
 ::: solution exr:sol-glass-in-the-sea
-A glass has $(200/18.015) \times N_\mathrm{A} = 6.7 \times 10^{24}$ molecules. The sea has $1.335 \times 10^9$ km³. A cubic kilometre is $10^{12}$ L, so these are $1.335 \times 10^{21}$ L, or $6.7 \times 10^{21}$ glasses of 0.2 L. Divide: about 1,000 of your molecules are in each glass of the sea. A molecule is so small that a glass holds more molecules than the sea holds glasses.
+A glass has $(200/18.015) \times N_\mathrm{A} = 6.7 \times 10^{24}$ molecules. The sea has $1.335 \times 10^9$ km³. A cubic kilometre is $10^{12}$ L, so these are $1.335 \times 10^{21}$ L, or $6.7 \times 10^{21}$ glasses of 0.2 L. Divide: about 1000 of your molecules are in each glass of the sea. A molecule is so small that a glass holds more molecules than the sea holds glasses.
 
 Two things are not true in this picture. The sea needs a long time to mix. And water molecules exchange their hydrogen atoms all the time, so after a while "your" molecule is not the same three atoms any more. Count oxygen atoms, and the answer stays.
 :::
@@ -223,7 +223,7 @@ Write the wrong factor of one step as $1 + e$. After $s$ steps you have a produc
 With the same mistake each time the factor is $1.02^s$: 15 percent too much at glass eight, and more than 10 percent after 5 steps. With random signs the error is about $2\sqrt{s}$ percent: 5.3 percent at glass eight, and 10 percent after 25 steps (see the picture). Glass eight is seven steps from the first. You are in both cases at once. Weigh ten portions of water from your syringe. Their spread is the random part, and the distance of their mean from the right mass is the part that repeats.
 
 ::: figure fig:sol-ans-serial-error {fig=p2-02-answer-serial-error width=1}
-For @exr:sol-serial-error. The lines are $1.02^s - 1$ and $0.02\sqrt{s}$. Each point is the spread of 4,000 simulated rows with an error of 2 percent and a random sign in each step.
+For @exr:sol-serial-error. The lines are $1.02^s - 1$ and $0.02\sqrt{s}$. Each point is the spread of 4000 simulated rows with an error of 2 percent and a random sign in each step.
 :::
 :::
 

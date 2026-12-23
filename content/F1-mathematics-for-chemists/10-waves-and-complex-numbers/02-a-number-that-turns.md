@@ -4,7 +4,7 @@ title: A number that turns
 
 A tone with the amplitude 1 mV shows 0.5 mV. Is it going up or down? @fig:wav-turning-arrow answers with a trick. Think of an arrow of the length 1 that turns around one of its ends, at a steady pace and against the clock. Light from above throws its shadow on the level axis. The tip of the shadow runs to and fro, and its position is $\cos\theta$, where $\theta$ is the angle of the arrow. This is our tone.
 
-::: figure fig:wav-turning-arrow {fig=f1-10-turning-arrow width=1}
+::: figure fig:wav-turning-arrow {fig=f1-10-turning-arrow width=1 interactive=arrow-and-shadows}
 An arrow that turns, and its two shadows against the angle. The shadow on the level axis is the cosine, and the shadow on the upright axis is the sine. At 60° and at 300° the first shadow is the same, and the second one tells the two apart.
 :::
 
@@ -18,15 +18,15 @@ What does it do to an arrow when you multiply it by $-1$? The arrow from 0 to 3 
 
 Is there something that you can multiply by twice, to get one half turn? It would have to do a quarter turn each time. It would be a number whose square is $-1$. On the number line you will not find it, since each number there has a square that is zero or more. A quarter turn leaves the line, as you see in @fig:wav-quarter-turn. It points up.
 
-::: figure fig:wav-quarter-turn {fig=f1-10-quarter-turn width=0.8}
-Start at 1 and make quarter turns against the clock. Two of them lead to $-1$, so $\mathrm{i}$ times $\mathrm{i}$ is $-1$. Four of them lead back to 1.
-:::
-
 So give the quarter turn a name, $\mathrm{i}$, and give numbers a whole plane to live in.
 
 ::: definition def:wav-complex (Numbers in a plane) {lean="none: a definition, with nothing to prove"}
 A **complex number** is $z = x + \mathrm{i}\,y$ with two ordinary numbers $x$ and $y$. It is drawn as the arrow from 0 to the point $(x, y)$. The number $\mathrm{i}$ is the arrow $(0, 1)$, and
 $$ \mathrm{i}\cdot\mathrm{i} = -1. $$ {#eq:wav-i}
+:::
+
+::: figure fig:wav-quarter-turn {fig=f1-10-quarter-turn width=0.8}
+Start at 1 and make quarter turns against the clock. Two of them lead to $-1$, so $\mathrm{i}$ times $\mathrm{i}$ is $-1$. Four of them lead back to 1.
 :::
 
 The two shadows of the arrow have names too. The number $x$ is the *real part* and $y$ is the *imaginary part*. Both are ordinary numbers. The length of the arrow is $|z| = \sqrt{x^2 + y^2}$, as in Chapter 8, and its angle $\theta$ is counted from the level axis against the clock. @fig:wav-complex-plane shows $3 + 2\,\mathrm{i}$, with the length $\sqrt{13} = 3.61$ and the angle 33.7°.

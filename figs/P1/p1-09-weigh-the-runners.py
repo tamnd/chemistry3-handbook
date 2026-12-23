@@ -33,4 +33,4 @@ def weigh_the_runners(c):
     c.text((at(ION), 0.45), "copper ions: 64 g", pos="center", color=COPPER)
     a, b = at(ELECTRON), at(ION)
     c.arrow((a, -0.95), (b, -0.95), both=True, color="muted", width=0.8)
-    c.text(((a + b) / 2, -0.95), "more than 100 000 times", halo=True, color="muted")
+    c.text(((a + b) / 2, -0.95), "more than 100,000 times", halo=True, color="muted")

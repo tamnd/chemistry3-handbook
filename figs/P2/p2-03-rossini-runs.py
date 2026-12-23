@@ -30,7 +30,7 @@ assert [round(st.mean([q + p for q, p, _ in SETS[s]])) for s in "12"] == [285749
 def rossini_runs(c):
     f = pl.Frame(c, (285640, 285860), (0, 21), box=(0, 0, 11.6, 9.4))
     f.axes(r"\mathrm{heat\ of\ 1\ mol}", "", "J", xticks=range(285640, 285861, 40),
-           xticklabels=[rf"285\,{x - 285000}" for x in range(285640, 285861, 40)], yticks=[], over=(0.4, 0.5))
+           xticklabels=[rf"285{{,}}{x - 285000}" for x in range(285640, 285861, 40)], yticks=[], over=(0.4, 0.5))
     for s, top, words in (("1", 20.4, "Set I"), ("2", 9.6, "Set II")):
         m, e = MEAN[s], ERROR[s]
         c.path([f(m - e, top - 9.4), f(m + e, top - 9.4), f(m + e, top), f(m - e, top)], closed=True, color=None,

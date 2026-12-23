@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure f1-02-ph-three-views from figs/F1/f1-02-ph-three-views.py, function ph_three_views; fig:lgs-ph-three-views -->
-<metadata id="m3-figure">{"name": "f1-02-ph-three-views", "source": "figs/F1/f1-02-ph-three-views.py", "function": "ph_three_views", "labels": ["fig:lgs-ph-three-views"], "sha256": "8818d556ec771b02f5b78455b49ca0eccece4e40351f91cb5c84c2b533cdfb29", "kind": "three-views", "alt": "Three panels. What you see: two glasses of clear liquid with a meter, one at 3.00 and one at 5.00. What the particles do: two squares of the same size, one with 100 dots for hydrogen ions and one with a single dot. What the symbols say: a concentration of ten to the minus 3 and ten to the minus 5 mol per litre, and a ruler with two steps between them."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-ph-three-views", "source": "figs/F1/f1-02-ph-three-views.py", "function": "ph_three_views", "labels": ["fig:lgs-ph-three-views"], "sha256": "acce93cf132163821beedddd578abcdf7ad33cff4d73a370d40a521619bb0b67", "kind": "three-views", "alt": "Three panels. What you see: two glasses of clear liquid with a meter, one at 3.00 and one at 5.00. What the particles do: two squares of the same size, one with 100 dots for hydrogen ions and one with a single dot. What the symbols say: a concentration of ten to the minus 3 and ten to the minus 5 mol per litre, and a ruler with two steps between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

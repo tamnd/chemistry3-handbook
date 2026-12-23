@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="160.77pt" viewBox="0 0 363.25 160.77">
 <!-- figure f1-02-prob-gauges from figs/F1/f1-02-prob-gauges.py, function prob_gauges; fig:lgs-prob-gauges -->
-<metadata id="m3-figure">{"name": "f1-02-prob-gauges", "source": "figs/F1/f1-02-prob-gauges.py", "function": "prob_gauges", "labels": ["fig:lgs-prob-gauges"], "sha256": "bbc1e20ca6d5c7fd463be94ecb7a98e69670e56154f89f24df826c586cccf2fb", "kind": "drawing", "alt": "Three rain gauges with the same volume of water. The first, pH 4, has 100 dots for its hydrogen ions, the second, pH 5, has 10, and the third, pH 6, has one. Arrows lead from the three into one bottle with the label pH 5.00 and a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-prob-gauges", "source": "figs/F1/f1-02-prob-gauges.py", "function": "prob_gauges", "labels": ["fig:lgs-prob-gauges"], "sha256": "dd1ff6ed144bc3f5dca32f4dcfc7f0898f34711cbc25bd7aceb1cf83176ed598", "kind": "drawing", "alt": "Three rain gauges with the same volume of water. The first, pH 4, has 100 dots for its hydrogen ions, the second, pH 5, has 10, and the third, pH 6, has one. Arrows lead from the three into one bottle with the label pH 5.00 and a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

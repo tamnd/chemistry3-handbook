@@ -90,7 +90,7 @@ A cube root is slow. Eight times the carbon dioxide dissolves twice the stone, a
 The limestone in a litre of water at 25 °C against the pressure of carbon dioxide, on log axes. The line rises by one step for each three steps to the right. Computed from @der:sto-calcite-co2.
 :::
 
-The air in a real cave is not as fresh as the air outside. In the cave in Gibraltar of the chapter's first page it had 2,496 parts in a million, six times the outside air [@baker2014]. The water keeps 88 mg there and leaves 51. When wind blows through a cave, its stones grow faster.
+The air in a real cave is not as fresh as the air outside. In the cave in Gibraltar of the chapter's first page it had 2496 parts in a million, six times the outside air [@baker2014]. The water keeps 88 mg there and leaves 51. When wind blows through a cave, its stones grow faster.
 
 ::: simulation sim:sto-cave-drip (Your own cave) {sim=cave-drip}
 The program solves the six facts for one litre three times: in the rock, in the cave when the gas has just left, and in the cave after the stone has come out. Without any change it takes the hill of @fig:sto-cave-map.
@@ -139,7 +139,7 @@ A stalactite of one metre hangs in many show caves. How old is it? The theory of
 
 *The water.* A century has 877,000 hours. At \qty{0.040}{L} in an hour, 35,000 L run past.
 
-*The offer.* With 90 mg from each litre, the water could leave $35\,000 \times 0.090 = 3200$ g.
+*The offer.* With 90 mg from each litre, the water could leave $35{,}000 \times 0.090 = 3200$ g.
 
 So only about 7 percent of the offer stays on the stalactite (@fig:sto-seven). The rest drips off with the water, and a stalagmite grows below. At 1 cm in a century, one metre takes ten thousand years.
 :::

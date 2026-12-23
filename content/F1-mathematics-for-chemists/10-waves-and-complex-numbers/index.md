@@ -6,7 +6,7 @@ title: Waves and Complex Numbers
 The signal of ethanol in a strong magnet, computed for this chapter. (a) The whole record of 3.4 s. (b) Its first 20 ms. Only the shape matters here, so the voltage has no unit.
 :::
 
-A thin glass tube with a little ethanol in heavy water stands in the middle of a strong magnet. The nucleus of each hydrogen atom is a small magnet too. A short pulse of radio waves tips the small magnets over. After the pulse they turn around the direction of the strong magnet, 400 million times in a second, and a coil around the tube picks up a voltage from them [@ernst1992; @wikipediafid2026]. The instrument takes a fixed frequency away, and what is left is so slow that you could send it to a loudspeaker. You would hear two tones at once, one of 422 swings in a second and one of 1,410, and they would fade away in two or three seconds.
+A thin glass tube with a little ethanol in heavy water stands in the middle of a strong magnet. The nucleus of each hydrogen atom is a small magnet too. A short pulse of radio waves tips the small magnets over. After the pulse they turn around the direction of the strong magnet, 400 million times in a second, and a coil around the tube picks up a voltage from them [@ernst1992; @wikipediafid2026]. The instrument takes a fixed frequency away, and what is left is so slow that you could send it to a loudspeaker. You would hear two tones at once, one of 422 swings in a second and one of 1410, and they would fade away in two or three seconds.
 
 @fig:wav-hum shows this fading hum. It is not a measurement. We computed it, with 16,384 readings in 3.4 s, from the numbers that a database lists for ethanol [@bmse000297]. How fast it fades is our choice.
 

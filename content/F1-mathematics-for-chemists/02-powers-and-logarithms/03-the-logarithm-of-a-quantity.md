@@ -2,9 +2,9 @@
 title: The logarithm of a quantity
 ---
 
-The glass tip of a pH meter stands in a solution with 0.001 mol/L of hydrogen ions. The screen shows 3.00. Now write the same concentration in other units. It is 1 mmol/L, and it is 1,000 µmol/L. The logarithms of the three numbers are $-3$, 0 and 3. The solution is the same each time. Which of the three does the meter use?
+The glass tip of a pH meter stands in a solution with 0.001 mol/L of hydrogen ions. The screen shows 3.00. Now write the same concentration in other units. It is 1 mmol/L, and it is 1000 µmol/L. The logarithms of the three numbers are $-3$, 0 and 3. The solution is the same each time. Which of the three does the meter use?
 
-Look for the fault in the question before you choose. The numbers 0.001, 1 and 1,000 are not the concentration. Each is only a part of it, and the unit is the other part.
+Look for the fault in the question before you choose. The numbers 0.001, 1 and 1000 are not the concentration. Each is only a part of it, and the unit is the other part.
 
 ## Divide first {#sec:lgs-reference}
 
@@ -20,7 +20,7 @@ $$ \mathrm{pH} = -\log_{10}\frac{[\ce{H+}]}{\qty{1}{mol/L}}. $$ {#eq:lgs-ph}
 
 The square brackets mean "the concentration of". The minus sign is there because most solutions have less than 1 mol/L of hydrogen ions. Without it, almost each pH would be negative.
 
-Try the three units again. 1 mmol/L divided by 1 mol/L is one thousandth. 1,000 µmol/L divided by 1 mol/L is one thousandth too. The pH is 3 each time, and the choice of the unit no longer matters.
+Try the three units again. 1 mmol/L divided by 1 mol/L is one thousandth. 1000 µmol/L divided by 1 mol/L is one thousandth too. The pH is 3 each time, and the choice of the unit no longer matters.
 
 Most books print $\mathrm{pH} = -\log_{10}[\ce{H+}]$. They mean @eq:lgs-ph and leave out the reference to save ink. You can do the same, if you put the concentration into mol/L first. (A pH meter answers to a slightly different quantity, the activity. In thin solutions the two agree, and P2, Chapter 8, tells more.)
 
@@ -45,7 +45,7 @@ Now a smaller difference. Suppose the pH of a solution falls from 5.00 to 4.70. 
 
 | Difference in pH | 0.01 | 0.10 | 0.30 | 0.48 | 0.70 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Factor in $[\ce{H+}]$ | 1.02 | 1.26 | 2.0 | 3.0 | 5.0 | 10 | 100 | 1,000 |
+| Factor in $[\ce{H+}]$ | 1.02 | 1.26 | 2.0 | 3.0 | 5.0 | 10 | 100 | 1000 |
 
 You need to learn only two of its columns, 0.30 and 1. The others follow from them, or nearly so.
 
@@ -182,7 +182,7 @@ $K$ has no unit here. It is made of concentrations, and each of them was divided
 2. Acid A has a $\mathrm{p}K_\mathrm{a}$ of 4.8, and acid B has 2.8. Which one has the larger $K_\mathrm{a}$, and how many times as large is it?
 3. One litre of a solution of pH 2.00 is mixed with one litre of pure water. What is the pH now? And with nine litres of water in place of one?
 4. A coloured glass lets 20 % of the light through. What is its absorbance? What do two of them let through, and what is their absorbance together?
-5. A reaction has $K = 1{,}000$ at 25 °C. What is $\Delta_\mathrm{r}G^\circ$?
+5. A reaction has $K = 1000$ at 25 °C. What is $\Delta_\mathrm{r}G^\circ$?
 :::
 
 Two numbers in this section came without a reason: the 230 in the rule for small steps and the 5.708 in the law of the energy. They have the same origin. Both come up because we count in steps of ten, and nature has no reason to do so. Is there a base that fits better?

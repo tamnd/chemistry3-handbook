@@ -1,7 +1,7 @@
 title: Combining
-budget: 38
-concepts: [propagation-of-uncertainty]
-figures: [f3-06-opening, f3-06-four-boxes, f3-06-right-angle, f3-06-three-views-difference, f3-06-difference-gets-worse, f3-06-diamond-levels, f3-06-step-between-rods, f3-06-area, f3-06-density-in-the-head, f3-06-ball-layers, f3-06-powers, f3-06-two-moneys, f3-06-ph-step, f3-06-slope-carries, f3-06-sheet, f3-06-argon-result, f3-06-rate-step]
+budget: 43
+concepts: [propagation-of-uncertainty, correlated-uncertainties]
+figures: [f3-06-opening, f3-06-four-boxes, f3-06-right-angle, f3-06-three-views-difference, f3-06-difference-gets-worse, f3-06-diamond-levels, f3-06-step-between-rods, f3-06-area, f3-06-density-in-the-head, f3-06-ball-layers, f3-06-powers, f3-06-two-moneys, f3-06-ph-step, f3-06-slope-carries, f3-06-sheet, f3-06-argon-result, f3-06-rate-step, f3-06-pipettes, f3-06-shared-and-separate, f3-06-cloud-of-pairs, f3-06-diamond-roads, f3-06-one-over, f3-06-curve-bends, f3-06-both-ends, f3-06-crowd-through, f3-06-which-method, f3-06-wrong-quotient, f3-06-lab-fold, f3-06-lab-three-views, f3-06-lab-budget, f3-06-lab-two-roads, f3-06-lab-air-between, f3-06-two-oxygens, f3-06-data-three-molecules, f3-06-data-crowd, f3-06-problem-pieces, f3-06-problem-dilute, f3-06-problem-light, f3-06-problem-second-temperature, f3-06-problem-report, f3-06-summary-map]
 sims: []
-data: [rayleigh-1894]
-sources: [rayleigh1894, prosen1944, jcgm2008, ellison2012, noaa1976]
+data: [rayleigh-1894, rayleigh-1892-globe, atomic-weight-intervals]
+sources: [rayleigh1894, rayleigh1893, prosen1944, rossini1938, jcgm2008, ellison2012, noaa1976, ciaaw2026, possolo2015, poisoncontrolbattery2026, nhseye2026, nistattenuation2026]

@@ -32,7 +32,7 @@ def wound_up(*panels):
         m = np.mean(seen(trial, T))
         for s in (1, -1):
             c.segment((m.real - 0.28, m.imag - 0.28 * s), (m.real + 0.28, m.imag + 0.28 * s), width=1.8)
-        for x in (1, 2, 3):
+        for x in {3: (2,), 4: (1,), 5: (1, 2)}[trial]:
             c.text((x, 0), str(x), pos="below", gap=6, tick=True)
         c.caption = f"runner at {trial} Hz"
         c.view(-3.3, 3.7, -3.3, 3.6)

@@ -42,24 +42,24 @@ $$ \left(\frac{\partial Q}{\partial B}\right)_A = -2\sum_i x_i\,(y_i - A - Bx_i)
 $$ \begin{aligned} N A + B\sum_i x_i &= \sum_i y_i, \\ A\sum_i x_i + B\sum_i x_i^2 &= \sum_i x_i y_i. \end{aligned} $$ {#eq:var-normal}
 :::
 
-The first condition says that the distances of the points from the line add up to zero. The second says the same after each distance has been multiplied by its $x$, as in @fig:var-balance. Squares have gone in, and two equations of the simplest kind have come out. This is one good reason to square the distances. With fourth powers you would get cubes, and no pencil finds the line then.
+The first condition says that the distances of the points from the line add up to zero. The second says the same after each distance has been multiplied by its $x$, as in @fig:var-balance. Squares have gone in, and two equations of the simplest kind have come out. This is one good reason to square the distances. With fourth powers you would get cubes, and the two equations would be much harder to solve.
 
 ::: figure fig:var-balance {fig=f1-06-balance width=1}
 The two conditions for the clock. Left: how far each point lies above or below the best line. Right: the same numbers, each multiplied by its $x$. In both graphs the bars add up to zero. Data: [@kerr2019, Table 1], rounded.
 :::
 
 ::: example ex:var-line (Two equations for the clock)
-For the five points $\sum x_i = 459$, $\sum y_i = 626$, $\sum x_i^2 = 51999$ and $\sum x_i y_i = 71704$. The two conditions are
-$$ \begin{aligned} 5A + 459B &= 626, \\ 459A + 51999B &= 71704. \end{aligned} $$
-Multiply the first by $459/5 = 91.8$. It becomes $459A + 42136.2B = 57466.8$. Take this from the second, and $A$ is gone:
-$$ 9862.8\,B = 14237.2, \qquad B = \qty{1.4435}{s/mg}. $$
-The first condition then gives $A = (626 - 459 \times 1.4435)/5 = \qty{-7.3}{s}$. It is the line of F3, and even the numbers 9862.8 and 14237.2 are those of its table.
+For the five points $\sum x_i = 459$, $\sum y_i = 626$, $\sum x_i^2 = 51{,}999$ and $\sum x_i y_i = 71{,}704$. The two conditions are
+$$ \begin{aligned} 5A + 459B &= 626, \\ 459A + 51999B &= 71{,}704. \end{aligned} $$
+Multiply the first by $459/5 = 91.8$. It becomes $459A + 42{,}136.2B = 57{,}466.8$. Take this from the second, and $A$ is gone:
+$$ 9862.8\,B = 14{,}237.2, \qquad B = \qty{1.4435}{s/mg}. $$
+The first condition then gives $A = (626 - 459 \times 1.4435)/5 = \qty{-7.3}{s}$. It is the line of F3, and even the numbers 9862.8 and 14,237.2 are those of its table.
 :::
 
 ## A valley that lies aslant {#sec:var-aslant}
 
 Now try the walk itself. Start with the line $y = 1.4x$, so $A = 0$ and $B = 1.4$. Your feet say
-$$ \left(\frac{\partial Q}{\partial A}\right)_B = 2(5 \times 0 + 459 \times 1.4 - 626) = \qty{33.2}{s}, \qquad \left(\frac{\partial Q}{\partial B}\right)_A = 2(51999 \times 1.4 - 71704) = \qty{2189}{mg.s}. $$
+$$ \left(\frac{\partial Q}{\partial A}\right)_B = 2(5 \times 0 + 459 \times 1.4 - 626) = \qty{33.2}{s}, \qquad \left(\frac{\partial Q}{\partial B}\right)_A = 2(51{,}999 \times 1.4 - 71{,}704) = \qty{2189}{mg.s}. $$
 
 Do not compare the two numbers, for their units are not the same. But both are positive. The field rises when $A$ grows, and it rises when $B$ grows. So you should make $A$ smaller and $B$ smaller. Yet the best $B$ is 1.4435, and that is *larger* than 1.4. Do your feet lie? Look at the left map of @fig:var-valley-maps.
 
@@ -76,7 +76,7 @@ Lines of equal yield, in percent, in a model with made-up numbers. One round of 
 :::
 
 The cure for the line is a better pair of inputs. Give the height $C$ of the line at the mean of the $x$, 91.8 mg, in place of the height at $x = 0$. F3 does this too. Then
-$$ \left(\frac{\partial Q}{\partial C}\right)_B = 10\,(C - 125.2), \qquad \left(\frac{\partial Q}{\partial B}\right)_C = 19725.6\,(B - 1.4435). $$
+$$ \left(\frac{\partial Q}{\partial C}\right)_B = 10\,(C - 125.2), \qquad \left(\frac{\partial Q}{\partial B}\right)_C = 19{,}725.6\,(B - 1.4435). $$
 
 In the first there is no $B$, and in the second there is no $C$. Each foot now tells you its own number, and two steps are enough. @fig:var-bowl shows the field over $C$ and $B$.
 
@@ -102,7 +102,9 @@ $$ a h^2 + 2b\,hk + c k^2 = a\left(h + \frac{b}{a}k\right)^2 + \frac{ac - b^2}{a
 If $ac > b^2$, both parts are positive or zero, and they are zero together only for $h = k = 0$. So every step goes up. If $ac < b^2$, the step $k = 0$ goes up, but on the way $h = -bk/a$ the first part is zero and the second is negative. This way goes down.
 :::
 
-For the sum of squares over $A$ and $B$, step 1 gives $a = 2N = 10$. The others are $c = 2 \times 51999 = 103998$ and $b = 2 \times 459 = 918$. So $ac = 1.040 \times 10^6$ and $b^2 = 0.843 \times 10^6$. It is a bowl, but $b^2$ is not much smaller, and this is the narrow valley. With $C$ in place of $A$ the mixed number is zero.
+If $a < 0$, turn the surface upside down. Then $ac > b^2$ gives the top of a hill, and $ac < b^2$ is a pass again. If $ac = b^2$, these three numbers do not decide, and you have to look at the surface itself.
+
+For the sum of squares over $A$ and $B$, step 1 gives $a = 2N = 10$. The others are $c = 2 \times 51{,}999 = 103{,}998$ and $b = 2 \times 459 = 918$. So $ac = 1.040 \times 10^6$ and $b^2 = 0.843 \times 10^6$. It is a bowl, but $b^2$ is not much smaller, and this is the narrow valley. With $C$ in place of $A$ the mixed number is zero.
 
 There is a trap in it. You may think that it is enough if both cuts bend up. Take $f = x^2 + y^2 - 3xy$. With $y = 0$ it is $x^2$, and with $x = 0$ it is $y^2$, two good valleys. But go along the diagonal, $x = y$, and $f = -x^2$. You fall. Here $a = c = 2$ and $b = -3$, so $ac = 4$ is less than $b^2 = 9$ (@fig:var-trap).
 

@@ -1,7 +1,7 @@
 ---
 title: Khi nhiệt độ quyết định
 source: content/P2-general-chemistry-reactions-and-energy/04-why-does-anything-happen/06-temperature-decides.md
-source_hash: e103809f
+source_hash: 60e531e3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -25,10 +25,14 @@ Nhiều người nghĩ rằng đun nóng thì phản ứng nào cũng đi xa hơ
 
 ## Câu trả lời đổi ở đâu {#sec:why-turning-point}
 
-::: derivation der:why-turning-temperature (Nhiệt độ đổi chiều) {lean="none: giải một phương trình bậc nhất"}
+::: derivation der:why-turning-temperature (Nhiệt độ đổi chiều)
 Giả sử $\Delta H$ và $\Delta S$ không thay đổi theo nhiệt độ. Câu trả lời đổi ở chỗ $\Delta G$ bằng không, nên
 $$ 0 = \Delta H - T\,\Delta S, \qquad T = \frac{\Delta H}{\Delta S}. $$ {#eq:why-turning-temperature}
 Nếu $\Delta H$ và $\Delta S$ cùng dấu thì nhiệt độ này dương, và đường thẳng đi qua số không ở đó. Nếu chúng trái dấu, công thức cho một số âm. Theo kelvin không có nhiệt độ nào như thế, và câu trả lời không bao giờ đổi.
+:::
+
+::: lean der:why-turning-temperature
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra rằng $\Delta G$ bằng không ở $\Delta H/\Delta S$ và không ở nhiệt độ nào khác. Nếu entropy tăng thì $\Delta G$ âm ở phía trên nhiệt độ này, và chỉ ở đó. Nếu entropy giảm thì $\Delta G$ âm ở phía dưới nhiệt độ này, và chỉ ở đó. Nếu $\Delta H$ và $\Delta S$ trái dấu thì $\Delta G$ giữ nguyên dấu ở mọi nhiệt độ trên 0 K. Lean coi như đã cho trước rằng $\Delta H$ và $\Delta S$ không thay đổi theo nhiệt độ.
 :::
 
 Bạn đã biết một nhiệt độ như vậy. Với nước đá nó là $6007/21{,}99 = 273{,}2$ K, nhiệt độ nóng chảy. Bây giờ đến lượt đá vôi.

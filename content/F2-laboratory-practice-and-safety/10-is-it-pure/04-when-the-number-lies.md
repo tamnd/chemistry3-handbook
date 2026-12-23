@@ -38,7 +38,7 @@ For benzoic acid the sources agree within two degrees. For aspirin they run from
 A solid that makes its own strangers. While the crystal waits near its melting point, some molecules in the melt break in two. The pieces do not fit into the crystal.
 :::
 
-You know what the pieces do. They are strangers, and they lower the melting point of the crystals that are left. The longer the tube stays hot, the more of them there are, and the lower the last crystal goes. In 1919 a chemist put aspirin into a block that was hot already. In a block of 120 °C it melted at 132 °C, and in one of 130 °C, where it had to wait less, at 135 °C [@linstrom2026]. The first section told you to go slowly. For a solid of this kind slowness makes its own error, and there is no speed that is right. That is why good tables add a word, such as "with decomposition" or "rapid heating".
+You know what the pieces do. They are strangers, and they lower the melting point of the crystals that are left. The longer the tube stays hot, the more of them there are, and the lower the last crystal goes. In 1919 a chemist began with an apparatus that was hot already. In one of 120 °C the aspirin melted at 132 °C, and in one of 130 °C, where it had to wait less, at 135 °C [@linstrom2026]. The first section told you to go slowly. For a solid of this kind slowness makes its own error, and there is no speed that is right. That is why good tables add a word, such as "with decomposition" or "rapid heating".
 
 Often you can see it. A melt that was clear turns yellow, then brown, and bubbles rise, as in @fig:mel-brown. Sugar is a kitchen example: the sources give anything from 160 to 188 °C for it, and some of them add the word "decomposes" [@pubchem2026; @bradley2014].
 
@@ -80,7 +80,7 @@ What do you do when a number is not enough? You ask a test that looks at somethi
 Four tests for a white solid, and what each one can see and cannot see.
 :::
 
-The plate of Chapter 9 sees strangers that climb at another speed, even a small share of them, and it does not care about crystals. The mixed melting point sees whether two samples are one substance. A combustion tells how much carbon and hydrogen is in the solid, and it does not see how the atoms are joined. A spectrum looks at the bonds themselves, and a later volume is about it. No two of these can be fooled by the same accident. So two witnesses that agree are worth much more than one witness who was asked twice. @fig:mel-three-witnesses is a page that calls three.
+The plate of Chapter 9 sees strangers that climb at another speed, even a small share of them, and it does not care about crystals. The mixed melting point sees whether two samples are one substance. A combustion tells how much carbon and hydrogen is in the solid, and it does not see how the atoms are joined. A spectrum looks at the bonds themselves, and a later volume is about it. What deceives one of them seldom deceives another. So two witnesses that agree are worth much more than one witness who was asked twice. @fig:mel-three-witnesses is a page that calls three.
 
 ::: figure fig:mel-three-witnesses {fig=f2-10-three-witnesses-for-aspirin width=1}
 A page from a notebook about a white solid that should be aspirin. The page is invented; the kind of argument is not.

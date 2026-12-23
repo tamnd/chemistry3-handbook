@@ -8,9 +8,9 @@ In 2006 Dianne and James Watters published a study with first-year students who 
 You have come through a whole chapter without that button. The four boxes below test whether it has left you for good. Answer the question in each box before you read on.
 
 ::: misconception mis:lgs-button (A logarithm is a button)
-Your calculator is broken. Can you say between which two whole numbers $\log_{10} 5{,}000$ lies?
+Your calculator is broken. Can you say between which two whole numbers $\log_{10} 5000$ lies?
 
-Ask the question: ten to which power is 5,000? The third power is 1,000, and the fourth is 10,000. So the answer lies between 3 and 4. It is nearer to 4, because 5,000 is one halving below 10,000, and $4 - 0.30 = 3.70$. A machine answers without telling you the question (@fig:lgs-button). If you know the question, you can see that an answer is wrong (@sec:lgs-question).
+Ask the question: ten to which power is 5000? The third power is 1000, and the fourth is 10,000. So the answer lies between 3 and 4. It is nearer to 4, because 5000 is one halving below 10,000, and $4 - 0.30 = 3.70$. A machine answers without telling you the question (@fig:lgs-button). If you know the question, you can see that an answer is wrong (@sec:lgs-question).
 :::
 
 ::: figure fig:lgs-button {fig=f1-02-button width=1}

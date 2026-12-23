@@ -16,10 +16,10 @@ def block(c, x, columns, rows, top=6.0):
 
 
 @figure("f1-02-decades", size=(FULL, 2.0), kind="drawing",
-        alt="Four groups of dots: 1 dot, a column of 10, a square of 100 and a rectangle of 1,000. Between the groups are three "
+        alt="Four groups of dots: 1 dot, a column of 10, a square of 100 and a rectangle of 1000. Between the groups are three "
             "arrows, and each says times 10.")
 def decades(c):
-    groups = ((0.0, 1, 1, "1", "10^0"), (3.4, 1, 10, "10", "10^1"), (7.0, 10, 10, "100", "10^2"), (12.6, 40, 25, "1{,}000", "10^3"))
+    groups = ((0.0, 1, 1, "1", "10^0"), (3.4, 1, 10, "10", "10^1"), (7.0, 10, 10, "100", "10^2"), (12.6, 40, 25, "1000", "10^3"))
     for x, columns, rows, n, p in groups:
         assert block(c, x, columns, rows) == int(n.replace("{,}", ""))
         mid = x + STEP * (columns - 1) / 2

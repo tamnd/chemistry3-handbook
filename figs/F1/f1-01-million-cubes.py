@@ -20,7 +20,7 @@ def block(c, x, y, w, h, d, colour):
 
 @figure("f1-01-million-cubes", size=(FULL, 2.3), kind="drawing",
         alt="Three drawings of boxes one metre long. A thin rod is a row of 100 cubes of one centimetre. A flat plate is a floor of 100 rows, "
-            "10000 cubes. A full cube is 100 floors, one million cubes. Marks on the front edges stand every ten centimetres.")
+            "10,000 cubes. A full cube is 100 floors, one million cubes. Marks on the front edges stand every ten centimetres.")
 def million_cubes(c):
     c.fixed = 1.0
     for x, h, d, colour, name, count in ((0.1, 0.06, 0.06, UNIT, "a row", "100 cm³"), (4.5, 0.06, 2.6, NUMBER, "a floor", "10,000 cm³"),

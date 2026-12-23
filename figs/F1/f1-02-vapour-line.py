@@ -12,7 +12,7 @@ from chb.figlib import physics as ph
             "at the bottom. A triangle at the line shows a fall of 2.58 for a step of 0.5.")
 def vapour_line(c):
     f = ph.Frame(c, (2.6, 3.5), (7, 12), box=(0, 0, 17.0, 9.2))
-    f.axes(r"1{,}000\,\mathrm{K}/T", r"\ln (p/\mathrm{Pa})", "", "", xticks=(2.6, 2.8, 3.0, 3.2, 3.4), yticks=(7, 8, 9, 10, 11, 12), over=0.3)
+    f.axes(r"1000\,\mathrm{K}/T", r"\ln (p/\mathrm{Pa})", "", "", xticks=(2.6, 2.8, 3.0, 3.2, 3.4), yticks=(7, 8, 9, 10, 11, 12), over=0.3)
 
     def line(x):
         return V_HEIGHT + V_SLOPE * x
@@ -22,7 +22,7 @@ def vapour_line(c):
     c.path([f(a, line(a)), f(a, line(b)), f(b, line(b))], color=RED, width=1.0)
     c.label(f(a, (line(a) + line(b)) / 2), "-2.58", pos="left", gap=4, color=RED)
     c.label(f((a + b) / 2, line(b)), "0.5", pos="below", gap=3, color=RED)
-    c.label(f(3.08, 11.2), r"\frac{-2.58}{0.5} \times 1{,}000\,\mathrm{K} = -5{,}160\,\mathrm{K}", pos="right", gap=0, color=RED)
+    c.label(f(3.08, 11.2), r"\frac{-2.58}{0.5} \times 1000\,\mathrm{K} = -5160\,\mathrm{K}", pos="right", gap=0, color=RED)
     c.points(f.pts(INVERSE, LN_P), color="ink", r=3)
     for t, x, y in zip(WARM, INVERSE, LN_P, strict=True):
         c.text(f(x, y), f"{t} °C", pos="above right", gap=4)

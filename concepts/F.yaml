@@ -878,6 +878,7 @@
     en: [standard atomic weights]
   home: F3/12-atomic-weights/03-why-an-interval
   prerequisites: [isotope]
+  first_met: S13
 - id: isotope-delta
   term:
     en: isotope delta
@@ -925,6 +926,7 @@
 - id: formula-unit
   term:
     en: formula unit
+    vi: đơn vị công thức
   forms:
     en: [formula units]
   home: F4/02-symbols-and-formulas/03-what-a-formula-counts

@@ -15,7 +15,7 @@ $$ Q = I\,t. $$ {#eq:mol-charge}
 A water meter works the same way: litres per minute, times the minutes.
 
 And every electron carries the same charge, $e = \const[4]{e}$. Chapter 4 tells how it was found. So do with the charge what you did with the bag of coins: divide the whole by one. Take 60.0 mA for ten minutes. The charge is $\qty{0.0600}{A} \times \qty{600}{s} = \qty{36.0}{C}$, and the number of electrons is
-$$ \frac{Q}{e} = \frac{\qty{36.0}{C}}{\const[4]{e}} = 2.25\times10^{20}. $$
+$$ \frac{Q}{e} = \frac{\qty{36.0}{C}}{\const[4]{e}} = \qty{2.25e20}{}. $$
 In one second $3.7\times10^{17}$ of them pass, 46 million for each person on Earth. The third answer was right.
 
 In a real run the current does not stand still. A small battery gets tired. Then read the meter every 30 s, and treat each half minute as a short steady run. In @fig:mol-current-log you see twenty readings and twenty rectangles. The area of a rectangle is a charge, and all the areas together are the charge of the run.
@@ -71,11 +71,11 @@ $$ N_\mathrm{A} = \frac{N}{n} = \frac{Q/2e}{V_\mathrm{dry}/V_\mathrm{m}}. $$ {#e
 
 ::: example ex:mol-battery (One run, from the readings to the number)
 A tube at 25 °C and 100 kPa has 4.8 mL of gas after 600 s, and the mean current was 60.0 mA. These readings are simulated. The charge is \qty{36.0}{C}. The hydrogen in it, counted by its electrons, is
-$$ N = \frac{\qty{36.0}{C}}{2 \times \const[4]{e}} = 1.12\times10^{20}. $$
+$$ N = \frac{\qty{36.0}{C}}{2 \times \const[4]{e}} = \qty{1.12e20}{}. $$
 The hydrogen by its volume is $V_\mathrm{dry} = \qty{4.8}{mL} \times 0.9683 = \qty{4.65}{mL}$, and that is
 $$ n = \frac{\qty{4.65e-3}{L}}{\qty{24.79}{L/mol}} = \qty{1.88e-4}{mol}. $$
 Divide them, with all digits kept until the end:
-$$ N_\mathrm{A} = \frac{1.123\times10^{20}}{\qty{1.875e-4}{mol}} = 5.99\times10^{23}\ \unit{mol^{-1}}. $$
+$$ N_\mathrm{A} = \frac{\qty{1.123e20}{}}{\qty{1.875e-4}{mol}} = \qty{5.99e23}{}\ \unit{mol^{-1}}. $$
 The value in the table is $\const[4]{N_A}$. With the water vapour forgotten the result is $5.80\times10^{23}$.
 :::
 
@@ -104,7 +104,7 @@ The error budget of the run. Each bar says how far the result moves when one rea
 :::
 
 What do they make together? The sum of the five is 6.5 percent. But this would need five bad readings that all push to the same side. Mostly one pushes up while another pushes down. For errors that do not know of each other there is a rule. Add their squares and take the root:
-$$ \sqrt{2.1^2 + 2.0^2 + 1.1^2 + 1.0^2 + 0.3^2} = 3.3\ \text{percent}. $$ {#eq:mol-budget}
+$$ \sqrt{\qty{2.1}{}^2 + \qty{2.0}{}^2 + \qty{1.1}{}^2 + \qty{1.0}{}^2 + \qty{0.3}{}^2} = \qty{3.3}{}\ \text{percent}. $$ {#eq:mol-budget}
 It is the rule for a walk: 3 km to the east and 4 km to the north take you 5 km from home, not 7. In @fig:mol-walk-of-errors you can take the walk with our five errors. The first two steps take you most of the way. The last one, for the clock, hardly takes you farther from the start.
 
 ::: figure fig:mol-walk-of-errors {fig=p1-02-walk-of-errors width=0.8}

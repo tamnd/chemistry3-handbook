@@ -1,0 +1,45 @@
+# F1, chapter 10. A tone of 3 Hz (blue) and r readings in a second (points). The dashed curve is the slowest tone that goes through the
+# points. Only the first shadow is drawn, so the sign of a frequency does not show. The still picture is figs/F1/f1-10-points.py.
+inputs:
+  - key: r
+    label: {en: "Readings in a second", vi: "Số lần đọc trong một giây"}
+    min: 2
+    max: 20
+    step: 1
+    start: 20
+readout:
+  - key: limit
+    label: {en: "End of the window", vi: "Biên của cửa sổ"}
+    unit: "Hz"
+    digits: 1
+  - key: slow
+    label: {en: "Slowest tone through the points", vi: "Âm chậm nhất đi qua các điểm"}
+    unit: "Hz"
+    digits: 1
+say:
+  enough:
+    en: "The tone of 3 Hz lies inside the window, which ends at {limit} Hz. The points draw the right curve."
+    vi: "Âm 3 Hz nằm trong cửa sổ, vốn dừng ở {limit} Hz. Các điểm vẽ ra đúng đường cong."
+  edge:
+    en: "The tone stands at the edge of the window. Each swing has two points here, and with another phase they would all be zero."
+    vi: "Âm nằm đúng ở biên cửa sổ. Ở đây mỗi dao động có hai điểm, và với một pha khác thì mọi điểm có thể bằng không."
+  wrong:
+    en: "The window ends at {limit} Hz. The points now lie on a tone of {slow} Hz that nobody played."
+    vi: "Cửa sổ dừng ở {limit} Hz. Các điểm giờ nằm trên một âm {slow} Hz mà không ai phát ra."
+  still:
+    en: "Between two readings the tone makes one full swing. All the points are equal, as if nothing moved."
+    vi: "Giữa hai lần đọc, âm thực hiện trọn một dao động. Mọi điểm bằng nhau, như thể không có gì chuyển động."
+# By hand: 3 - 4 = -1, so 4 readings give 1 Hz. 3 - 5 = -2 gives 2 Hz. With 2 readings, 3 - 2 = 1 is the edge of a window that ends at 1 Hz.
+checks:
+  - in: {r: 20}
+    out: {limit: 10, slow: 3, say: enough}
+  - in: {r: 6}
+    out: {limit: 3, slow: 3, say: edge}
+  - in: {r: 5}
+    out: {limit: 2.5, slow: 2, say: wrong}
+  - in: {r: 4}
+    out: {limit: 2, slow: 1, say: wrong}
+  - in: {r: 3}
+    out: {limit: 1.5, slow: 0, say: still}
+  - in: {r: 2}
+    out: {limit: 1, slow: 1, say: wrong}

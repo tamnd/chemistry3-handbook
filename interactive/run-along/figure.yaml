@@ -1,0 +1,50 @@
+# F1, chapter 10. A tone of 3 Hz with the amplitude 2 and a tone of 5 Hz with the amplitude 1, as arrows. A runner goes along with k turns
+# in a second. Left: the way of the tip that he sees, with the mean as a cross. Right: the length of the mean for every pace. The still
+# picture is figs/F1/f1-10-wound-up.py.
+inputs:
+  - key: k
+    label: {en: "Pace of the runner (Hz)", vi: "Nhịp của người chạy (Hz)"}
+    min: 0
+    max: 8
+    step: 0.25
+    start: 3
+  - key: time
+    label: {en: "Length of the record (s)", vi: "Độ dài bản ghi (s)"}
+    min: 0.5
+    max: 4
+    step: 0.5
+    start: 1
+readout:
+  - key: size
+    label: {en: "Length of the mean", vi: "Độ dài của trung bình"}
+    unit: ""
+    digits: 2
+say:
+  slow:
+    en: "He runs along with the tone of 3 Hz. Its arrow stands still at 2, and the other one circles around it."
+    vi: "Người này chạy cùng âm 3 Hz. Mũi tên của nó đứng yên ở 2, còn mũi tên kia quay quanh."
+  fast:
+    en: "He runs along with the tone of 5 Hz. Its arrow stands still at 1, and the longer one circles around it."
+    vi: "Người này chạy cùng âm 5 Hz. Mũi tên của nó đứng yên ở 1, còn mũi tên dài hơn quay quanh."
+  none:
+    en: "Both arrows make whole turns for this runner, and nothing is left. There is no tone at this pace."
+    vi: "Với người chạy này cả hai mũi tên quay trọn số vòng, nên không còn lại gì. Không có âm nào ở nhịp này."
+  rest:
+    en: "A rest of {size} is left, though no tone has this pace. The arrows have not made whole turns. In a much longer record the rest is small."
+    vi: "Còn dư {size}, dù không âm nào có nhịp này. Các mũi tên chưa quay trọn số vòng. Với một bản ghi dài hơn nhiều thì phần dư nhỏ."
+# By hand: over whole seconds only the arrow that stands still is left, 2 or 1. At k = 4 and 0.5 s both arrows make half a turn, one with and
+# one against the clock. Half a turn has the mean 2/pi, upright: (1 - 2) 2/pi = -0.6366. At k = 2.5 and 1 s the arrows make 1/2 and 5/2 turns:
+# 2/pi (2 + 1/5) = 1.4006.
+checks:
+  - in: {k: 3, time: 1}
+    out: {size: 2, re: 2, im: 0, say: slow}
+  - in: {k: 5, time: 2}
+    out: {size: 1, say: fast}
+  - in: {k: 4, time: 1}
+    out: {size: 0, say: none}
+  - in: {k: 4, time: 0.5}
+    out: {size: 0.6366197724, im: -0.6366197724, say: rest}
+  - in: {k: 4.25, time: 4}
+    out: {size: 0, say: none}
+  - in: {k: 2.5, time: 1}
+    out: {size: 1.4005634992, say: rest}

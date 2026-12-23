@@ -62,7 +62,7 @@ It is a temperature. Multiply it by the gas constant in J/(mol K), and the kelvi
 $$ 2.16 \times 10^{3}\,\mathrm{K} \times 8.314\,\frac{\mathrm{J}}{\mathrm{mol\,K}} = 18.0\,\frac{\mathrm{kJ}}{\mathrm{mol}}. $$
 This energy says how strongly the wandering of the molecules speeds up with the temperature, between 20 and 40 °C. In P2 the same way of reading gives the activation energy of a reaction (@sec:the-line-of-arrhenius).
 
-Forget the thousand, and you have 18 J/mol. That is a common mistake with a loud alarm. At 25 °C the energy $RT$ of the random motion is 2,479 J/mol. A hill of 18 J/mol would be no hill at all, and warming would hardly change $D$. But the table says that $D$ grows by more than half between 20 and 40 °C.
+Forget the thousand, and you have 18 J/mol. That is a common mistake with a loud alarm. At 25 °C the energy $RT$ of the random motion is 2479 J/mol. A hill of 18 J/mol would be no hill at all, and warming would hardly change $D$. But the table says that $D$ grows by more than half between 20 and 40 °C.
 
 ::: figure fig:uni-lost-thousand {fig=f1-01-lost-thousand width=1}
 The logarithm of $D$ for water against $10^3\,\mathrm{K}/T$, from 0 to 100 °C. The slope between 20 and 40 °C is the number −2.16, and the name of the axis turns it into −2160 K. The line through the two points misses the cold end and the warm end, so this energy is not the same at all temperatures.

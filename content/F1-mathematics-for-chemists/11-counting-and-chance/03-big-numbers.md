@@ -2,7 +2,7 @@
 title: Big numbers
 ---
 
-Two friends throw coins. One throws 100 and gets 53 heads. The other one throws 10,000 and gets 5,036. "Mine came closer to half," says the first, "I am off by 3, and you are off by 36." "No, mine did," says the second. "You have 53 %, and I have 50.36 %."
+Two friends throw coins. One throws 100 and gets 53 heads. The other one throws 10,000 and gets 5036. "Mine came closer to half," says the first, "I am off by 3, and you are off by 36." "No, mine did," says the second. "You have 53 %, and I have 50.36 %."
 
 Who is right? Decide before you read on.
 
@@ -74,7 +74,7 @@ The share comes back to one half. How does the coin do it?
 ::: pitfall pit:cha-memory (Now it must be tails)
 You throw heads ten times in a row. "In the long run there are as many tails," says your neighbour, "so now some more tails must come." Many people have this feeling.
 
-A coin has no memory and no debts. The next throw is ½, as always. What about the long run? Say that ten heads were a surprise, and that from now on all goes as expected. After 100 more throws you have about $10 + 50 = 60$ heads of 110, or 54.5 %. After 10,000 more it is 5,010 of 10,010, or 50.05 %. The ten heads are still there. Nothing has paid them back. They only *drown* in the big number, as in @fig:cha-drown.
+A coin has no memory and no debts. The next throw is ½, as always. What about the long run? Say that ten heads were a surprise, and that from now on all goes as expected. After 100 more throws you have about $10 + 50 = 60$ heads of 110, or 54.5 %. After 10,000 more it is 5010 of 10,010, or 50.05 %. The ten heads are still there. Nothing has paid them back. They only *drown* in the big number, as in @fig:cha-drown.
 
 A radioactive atom that has lived for a long time is not "due" either, and neither is a molecule that has not reacted yet.
 :::
@@ -97,7 +97,7 @@ With 20 molecules it is one in a million. If the arrangement changed a thousand 
 
 Molecules do not fill the empty half *because* it is empty. No molecule knows that there is a free place. They move as they move, and nearly all the ways to be in the box are spread over both halves.
 
-How large is $2^{N}$ for a litre? It has $7\times10^{21}$ digits. With 3,000 digits on a page the number takes more than $10^{18}$ pages. Numbers like this cannot be written. But we can write their logarithm: $N \ln 2 = 1.7\times10^{22}$. If we want to count the ways of a real sample, we have to do it in logarithms.
+How large is $2^{N}$ for a litre? It has $7\times10^{21}$ digits. With 3000 digits on a page the number takes more than $10^{18}$ pages. Numbers like this cannot be written. But we can write their logarithm: $N \ln 2 = 1.7\times10^{22}$. If we want to count the ways of a real sample, we have to do it in logarithms.
 
 ## The logarithm of N! {#sec:cha-stirling}
 
@@ -142,7 +142,7 @@ Chemists who use the entropy live on this. They count the ways of the most likel
 1. You throw a million coins. How far from half do you expect to be, in heads and in percent?
 2. A detector counts single ions. How many must it count so that chance gives an error of only 0.01 %?
 3. How long is the edge of a cube of air at 1 bar and 25 °C that has 100 molecules on average? By how much does its pressure stray?
-4. After 1,000 throws you have 520 heads. You throw 1,000 more. How many heads do you expect in all 2,000? Your neighbour says 1,000. What has he mixed up?
+4. After 1000 throws you have 520 heads. You throw 1000 more. How many heads do you expect in all 2000? Your neighbour says 1000. What has he mixed up?
 5. Compute $\ln 50!$ with the short formula. The exact value is 148.48. Is the error larger or smaller than for $N = 100$, in number and as a share?
 :::
 

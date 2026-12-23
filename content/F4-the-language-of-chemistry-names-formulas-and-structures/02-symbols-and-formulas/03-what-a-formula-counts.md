@@ -36,10 +36,10 @@ There are two hydrogens for one oxygen, and the 2 has its reason. The full story
 
 ## From percent to numbers {#sec:sym-percent}
 
-Today we have the masses of the atoms, so the road is open in both directions. Try it with the two white powders of the first page. A laboratory burns a little of each and sends you percentages. In @fig:sym-percent they are the bars on the left.
+Today we have the masses of the atoms, so the road is open in both directions. Try it with the two white powders of the first page. A laboratory burns a little of each and sends you percentages. In @fig:sym-percent they are the upper bar of each pair.
 
 ::: figure fig:sym-percent {fig=f4-02-percent-to-ratio width=1}
-Glucose and aspirin by mass and by number of atoms. The bar of hydrogen is almost lost on the left. On the right it is long, because an atom of hydrogen is light and there are many.
+Glucose and aspirin by mass and by number of atoms. In the mass the part of hydrogen is almost lost. Among the atoms it is long, because an atom of hydrogen is light and there are many.
 :::
 
 ::: example ex:sym-sugar-and-aspirin (Two powders, from percent to formula)

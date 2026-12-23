@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.88pt" height="143.78pt" viewBox="0 0 350.88 143.78">
 <!-- figure f1-02-prob-two-glasses from figs/F1/f1-02-prob-two-glasses.py, function prob_two_glasses; fig:lgs-prob-two-glasses -->
-<metadata id="m3-figure">{"name": "f1-02-prob-two-glasses", "source": "figs/F1/f1-02-prob-two-glasses.py", "function": "prob_two_glasses", "labels": ["fig:lgs-prob-two-glasses"], "sha256": "4665bdea1523a17f98be1631d2ea1f3149eb92fed09d07b170fb89134487fe4d", "kind": "apparatus", "alt": "Two beams of light from the left. The upper beam goes through a dark glass with the absorbance 2.0 and then through a lighter glass with 0.30. The lower beam goes through two dark glasses with 2.0 each. The shares behind the glasses are question marks."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-prob-two-glasses", "source": "figs/F1/f1-02-prob-two-glasses.py", "function": "prob_two_glasses", "labels": ["fig:lgs-prob-two-glasses"], "sha256": "d9639c755ba53e4ae3b0b80747ef9c685156bd9443430d59ac9c2e8e402e3a3b", "kind": "apparatus", "alt": "Two beams of light from the left. The upper beam goes through a dark glass with the absorbance 2.0 and then through a lighter glass with 0.30. The lower beam goes through two dark glasses with 2.0 each. The shares behind the glasses are question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

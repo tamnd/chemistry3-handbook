@@ -99,7 +99,7 @@ Read the graph from right to left, and you see what happens to a spoon of washin
 
 ## The pH of rain {#sec:pro-rain}
 
-A drop of rain falls through a kilometre of air. Air is nitrogen, oxygen and argon, and none of these touches the pH. But of about 2,350 molecules of dry air one is $\ce{CO2}$, or 425 in a million [@lan2026]. Is that enough to matter?
+A drop of rain falls through a kilometre of air. Air is nitrogen, oxygen and argon, and none of these touches the pH. But of about 2350 molecules of dry air one is $\ce{CO2}$, or 425 in a million [@lan2026]. Is that enough to matter?
 
 ::: example ex:pro-rain (Clean rain is not neutral)
 First, how much $\ce{CO2}$ goes into the drop? The gas and the water have an equilibrium too, $\ce{CO2(g) <=> CO2(aq)}$. The Gibbs energies of formation of the two are $-394.36$ and \qty{-385.98}{kJ/mol} [@wagman1968], so before rounding $\Delta_\mathrm{r}G^\circ = \qty{8.374}{kJ/mol}$ and $K = \mathrm{e}^{-8374/(8.314 \times 298.15)} = 0.0341$. At 1 bar of air the pressure of $\ce{CO2}$ is $4.25\times10^{-4}$ bar, and
@@ -114,7 +114,7 @@ The pH is 5.60. This looks like the short formula, but here it is not a short cu
 So the cleanest rain is at 5.6, and it has 25 times the oxonium of pure water. The Environmental Protection Agency of the United States gives the same number for normal rain [@epa2026]. It calls rain acid when more than carbon dioxide is in it. Fuel with sulfur in it, and hot engines, put sulfur dioxide and nitrogen oxides into the air. They end as sulfuric and nitric acid, and the rain comes down at 4.2 to 4.4. @fig:pro-rain shows where this lies.
 
 ::: figure fig:pro-rain {fig=p2-08-rain width=1}
-Rain and its carbon dioxide. Left, one molecule in about 2,350 of dry air. The middle shows what it becomes in a drop. Right, the pH of normal rain computed in @ex:pro-rain, and the range that the EPA gives for acid rain [@epa2026].
+Rain and its carbon dioxide. Left, one molecule in about 2350 of dry air. The middle shows what it becomes in a drop. Right, the pH of normal rain computed in @ex:pro-rain, and the range that the EPA gives for acid rain [@epa2026].
 :::
 
 ::: check chk:why-this-proton
