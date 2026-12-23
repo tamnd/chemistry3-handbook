@@ -1,0 +1,11 @@
+key: wikipediaammonia2026
+type: web
+title: "Ammonia"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Ammonia"
+accessed: 2026-12-23
+open: true
+note: "The density of the liquid at -33.3 degrees Celsius, 0.6819 g/cm3."
+uses:
+  I1/05: "The density of liquid ammonia at its boiling point."

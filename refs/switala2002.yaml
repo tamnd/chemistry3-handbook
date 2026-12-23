@@ -10,3 +10,5 @@ pages: 145-154
 doi: 10.1016/s0003-9861(02)00049-8
 open: false
 note: The highest turnover rates of 16 catalases, 54,000 to 833,000 per second. Only the abstract was read.
+uses:
+  I1/10: "How many molecules of peroxide a catalase takes in a second."

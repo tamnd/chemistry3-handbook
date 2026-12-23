@@ -10,3 +10,5 @@ pages: 37919-37926
 doi: 10.1021/acsomega.6c03206
 open: true
 note: The introduction gives 210 kJ/mol for the O-O bond and says that a pure solution should be stable at room temperature.
+uses:
+  I1/10: "The hill of 210 kJ/mol when the bond between the two oxygen atoms breaks."

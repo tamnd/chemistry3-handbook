@@ -1,0 +1,11 @@
+key: fdafoodallergies2026
+type: web
+title: Food Allergies
+publisher: U.S. Food and Drug Administration
+year: 2026
+url: https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies
+accessed: 2026-12-23
+open: true
+note: The page was current as of 11 March 2026. Sulfites are declared on food from 10 parts per million on, because sensitive people can react, for example with asthma.
+uses:
+  I1/10: Who must read the words about sulfites on a label.
