@@ -59,7 +59,7 @@ Hãy thử. Chỗ đáp thứ hai sai 0,063 tại $x = 1{,}372$. Bình phương 
 
 Sai số một phần nghìn trở thành khoảng một phần triệu, rồi khoảng một phần triệu triệu. Ở gần nghiệm, mọi đường cong trơn tru và không nằm ngang đều cư xử như thế, vì một mẩu nhỏ của nó trông như một mẩu parabol. Công thức cũng chứa một lời cảnh báo. Bình phương của một sai số *lớn* còn lớn hơn nữa. Việc tăng gấp đôi chỉ bắt đầu khi bạn đã ở gần.
 
-Vì thế một điểm xuất phát tốt rất đáng giá. Công thức gần đúng ở @sec:pro-short cho không bạn một điểm như vậy: $\sqrt{1{,}738} = 1{,}3183$. Từ đó một bước nhảy là đáp xuống 1,3097. Với nhiều acid, "công thức gần đúng cộng một tiếp tuyến" là tất cả những gì bạn sẽ cần.
+Vì thế một điểm xuất phát tốt rất đáng giá. Công thức gần đúng ở @sec:pro-short cho bạn một điểm như vậy mà chẳng tốn gì: $\sqrt{1{,}738} = 1{,}3183$. Từ đó một bước nhảy là đáp xuống 1,3097. Với nhiều acid, "công thức gần đúng cộng một tiếp tuyến" là tất cả những gì bạn sẽ cần.
 
 ## Một bước nhảy vào chỗ vô định {#sec:num-jump-to-nowhere}
 

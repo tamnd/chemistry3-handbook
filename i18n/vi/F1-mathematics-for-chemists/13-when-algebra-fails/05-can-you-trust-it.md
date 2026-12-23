@@ -30,7 +30,7 @@ Bốn phép thử cho một con số tính ra. Hãy đọc cả cột cuối.
 Chuỗi phản ứng với những bước 2 phút. Bên phải, phần đi từ B sang C có đến C mà không được lấy ra khỏi B.
 :::
 
-Nhưng hãy nhớ chặng đi nổ tung ở @sec:num-still-rules. Nó nói $-11{,}068$ cho R và $+11{,}068$ cho P, mà tổng của nó là 1,000. Tổng chỉ thử việc ghi sổ, ngoài ra không thử gì khác.
+Nhưng hãy nhớ chặng đi nổ tung ở @sec:num-still-rules. Nó nói $-11\,068$ cho R và $+11\,068$ cho P, mà tổng của nó là 1,000. Tổng chỉ thử việc ghi sổ, ngoài ra không thử gì khác.
 
 **Nửa bước.** Bạn đã biết phép thử này từ @rem:num-two-runs. Nó dùng được cả khi không có sẵn công thức nào. Hãy lấy lại chuỗi ấy, nhưng bây giờ B chỉ đi tiếp được khi *hai* B gặp nhau. Khi đó tốc độ tỉ lệ với bình phương của B, và mẹo ở @sec:two-steps-in-a-row không dùng được nữa. Các bước thì chẳng bận tâm.
 

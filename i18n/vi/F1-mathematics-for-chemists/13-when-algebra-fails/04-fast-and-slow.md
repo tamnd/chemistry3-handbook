@@ -52,7 +52,7 @@ Vậy bạn muốn nhìn một phút, với những bước chừng một giây.
 Lượng R, tính bằng phần nghìn của lượng A lúc đầu. Trái: 0,2 s đầu tiên, với những bước tiến 0,025 s. Phải: 20 s, với những bước lùi của mục sau, mỗi bước dài 1 s. Các đường cong màu đen là công thức.
 :::
 
-Sau một giây, tức là 40 bước như thế, A bằng 0,905, đúng đến ba chữ số. Còn với R, bảng nói $-11{,}068$.
+Sau một giây, tức là 40 bước như thế, A bằng 0,905, đúng đến ba chữ số. Còn với R, bảng nói $-11\,068$.
 
 Bạn có thể đi bước ngắn lúc đầu rồi đi bước dài hơn về sau, khi R đã yên, được không? Không. Đúng là R đã yên, nhưng bước của bạn không biết điều đó. Giả sử R lệch đi một phần triệu. Một bước 0,025 s nhân sai số nhỏ ấy với $1 - 2{,}5 = -1{,}5$. Sau mười bước nó lớn gấp 58 lần, và sau một trăm bước nó lớn gấp $4 \times 10^{17}$ lần. Quá trình nhanh đã xong từ lâu mà vẫn quyết định độ dài của bước. Cho một phút, bạn cần ít nhất $60/0{,}020 = 3000$ bước, để đi theo một đường cong mà bạn vẽ được bằng một nét tay.
 

@@ -23,7 +23,7 @@ readout:
 say:
   calm:
     en: "Both walks come down without a swing. Make the step longer."
-    vi: "Cả hai chặng đi đều xuống êm ả. Hãy cho bước dài thêm."
+    vi: "Cả hai cách đều đi xuống êm ả. Hãy cho bước dài thêm."
   swing:
     en: "The forward walk jumps over zero in each step, and the jumps get smaller."
     vi: "Mỗi bước tiến nhảy qua đường không, và các cú nhảy nhỏ dần."
