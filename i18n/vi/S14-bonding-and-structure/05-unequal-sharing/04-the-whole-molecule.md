@@ -1,7 +1,7 @@
 ---
 title: Cả phân tử
 source: content/S14-bonding-and-structure/05-unequal-sharing/04-the-whole-molecule.md
-source_hash: 5de8f610
+source_hash: e2b225b3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ Bây giờ bạn trả lời được câu hỏi mở đầu. Bạn có câu tr�
 
 Các nhà hoá học đã làm phép thử ấy [@ziaeimoayyed2000]. Họ cho dòng nước rơi giữa hai bản, nơi điện trường ở hai phía mạnh như nhau. Ở đó phân tử có hai đầu bị xoay chứ không bị kéo sang bên nào. Vậy mà dòng nước vẫn uốn cong. Như thế phải có thứ khác kéo nó: dòng nước có *điện tích*.
 
-Điện tích ấy từ đâu ra? Quả bóng có điện tích, và nó tác động lên dòng nước trong lúc dòng nước còn nối liền với nước trong cốc. Điện tích trái dấu dồn về những giọt đang tách ra. Các giọt ấy không còn trung hoà nữa, và quả bóng hút chúng. Cũng những người ấy đã cho dòng nước hình thành bên trong một tấm chắn kim loại nối đất, nơi không điện tích nào tác động được lên nó. Sau đó nó không uốn cong nữa. @fig:une-what-the-stream-shows so sánh ba lí do với các phép thử này.
+Điện tích ấy từ đâu ra? Quả bóng có điện tích, và nó tác động lên dòng nước trong lúc dòng nước còn nối liền với nước trong cốc. Điện tích trái dấu dồn về những giọt đang tách ra. Các giọt ấy không còn trung hoà nữa, và quả bóng hút chúng. Hai nhà vật lí đã hứng từng giọt rơi từ một đầu kim ở gần một tấm tích điện, và đo điện tích của giọt [@brandenbourger2013]. Giọt nước có điện tích, và giọt octane (octan), chất mà phân tử không có hai đầu, cũng có. Vậy không cần đến hai đầu. Những người đã thử với dòng nước còn cho dòng nước hình thành bên trong một tấm chắn kim loại nối đất, nơi không điện tích nào tác động được lên nó. Sau đó nó không uốn cong nữa. @fig:une-what-the-stream-shows so sánh ba lí do với các phép thử này.
 
 ::: figure fig:une-what-the-stream-shows {fig=s14-05-what-the-stream-shows width=1}
 Ba lí do mà người ta đưa ra cho chỗ uốn cong, và điều các phép thử nói về chúng. Lí do thứ nhất làm phần việc chính.

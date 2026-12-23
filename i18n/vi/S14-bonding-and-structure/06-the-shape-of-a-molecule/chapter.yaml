@@ -1,5 +1,5 @@
 title: Hình dạng của một phân tử
-budget: 38
+budget: 40
 concepts: [tetrahedral-shape]
 figures: [s14-06-two-forms-on-paper, s14-06-what-counts-as-one-group, s14-06-check-count-groups, s14-06-groups-that-part, s14-06-two-and-three, s14-06-balloons-two-three-four,
   s14-06-cross-against-tetrahedron, s14-06-cube-with-four-corners, s14-06-net-of-a-tetrahedron, s14-06-three-lengths-in-a-cube, s14-06-wedge-and-dashes, s14-06-methane-in-three-drawings,
@@ -13,6 +13,6 @@ sims: []
 data: []
 sources: [cooper2010, cpsc5087, friedman1971, harrison1996, medlinelatex2026, nelson1967, nhsanaphylaxis2026, nioshh2s, nistgeometry2022, peterson1989, uyulgan2016, vanthoff1891, vanthoff1898, wikipediagaselectrondiffraction2026]
 source: content/S14-bonding-and-structure/06-the-shape-of-a-molecule/chapter.yaml
-source_hash: cad3d127
+source_hash: 11ea84b3
 translator: agent:vi-2026-12
 reviewed_by: ""
