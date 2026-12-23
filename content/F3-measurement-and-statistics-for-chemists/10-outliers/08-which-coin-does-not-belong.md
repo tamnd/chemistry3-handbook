@@ -124,9 +124,9 @@ So what do you report? One mean of 2.58 g describes no coin at all. There are tw
 
 **The particles:** a zinc atom is a little heavier than a copper atom. It has 65.4 against 63.5 atomic mass units. So if the new coin had as many atoms as the old one, it would be the heavier one. It must have fewer, and you can count them:
 
-$$ N_\text{old} = \frac{\qty{3.11}{g}}{\qty{63.64}{g/mol}}\times\qty{6.022e23}{mol^{-1}} = 2.94\times10^{22}, $$
+$$ N_\text{old} = \frac{\qty{3.11}{g}}{\qty{63.64}{g/mol}}\times\qty{6.022e23}{mol^{-1}} = \qty{2.94e22}{}, $$
 
-$$ N_\text{new} = \frac{\qty{2.50}{g}}{\qty{65.33}{g/mol}}\times\qty{6.022e23}{mol^{-1}} = 2.30\times10^{22}. $$
+$$ N_\text{new} = \frac{\qty{2.50}{g}}{\qty{65.33}{g/mol}}\times\qty{6.022e23}{mol^{-1}} = \qty{2.30e22}{}. $$
 
 The two molar masses are the means of each mixture. Both coins are 19.05 mm wide and 1.52 mm thick [@wikipediapennyus2026]. So where the old coin has 100 atoms, the new one has 78. In zinc the atoms take more room (@fig:odd-lab-same-size).
 

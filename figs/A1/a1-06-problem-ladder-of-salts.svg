@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-06-problem-ladder-of-salts from figs/A1/a1-06-problem-ladder-of-salts.py, function ladder; fig:act-ladder -->
-<metadata id="m3-figure">{"name": "a1-06-problem-ladder-of-salts", "source": "figs/A1/a1-06-problem-ladder-of-salts.py", "function": "ladder", "labels": ["fig:act-ladder"], "sha256": "0db34d8da4124672a2be1eb390fc2da102b3a73e03b6db18709aa5693176429e", "kind": "graph", "alt": "Three curves a, b and c against the concentration from 0.001 to 0.1 mol/L on an axis with factors of ten. At 0.01 mol/L they stand at 0.90, 0.72 and 0.53, at 0.001 mol/L at 0.97, 0.89 and 0.78."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-problem-ladder-of-salts", "source": "figs/A1/a1-06-problem-ladder-of-salts.py", "function": "ladder", "labels": ["fig:act-ladder"], "sha256": "a846ebc1710bee9127405742218020d0b0c867e05b5ed40e5bd9add84adc6c47", "kind": "graph", "alt": "Three curves a, b and c against the concentration from 0.001 to 0.1 mol/L on an axis with factors of ten. At 0.01 mol/L they stand at 0.90, 0.72 and 0.53, at 0.001 mol/L at 0.97, 0.89 and 0.78."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

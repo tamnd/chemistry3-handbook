@@ -1,0 +1,6 @@
+"only late": "chỉ đến muộn"
+"sensor": "cảm biến"
+"truth": "thật"
+"both": "cả hai"
+"only the sensor": "chỉ có cảm biến"
+"Three graphs with a thin true curve and a thick reading. Left, 0.02 per second over 100 seconds: the thick curve runs beside the thin one, about 5 seconds later. Middle, 0.2 per second over 30 seconds: the thick curve starts flat and falls much later. Right, 1 per second over 30 seconds: the thin curve is gone after 5 seconds, and the thick one falls slowly by itself.": "Ba đồ thị, mỗi đồ thị có một đường mảnh là sự thật và một đường đậm là số đọc. Bên trái, 0,02 mỗi giây trong 100 giây: đường đậm chạy cạnh đường mảnh, muộn khoảng 5 giây. Ở giữa, 0,2 mỗi giây trong 30 giây: đường đậm lúc đầu nằm ngang rồi giảm muộn hơn nhiều. Bên phải, 1 mỗi giây trong 30 giây: đường mảnh hết sau 5 giây, và đường đậm chậm rãi giảm một mình."

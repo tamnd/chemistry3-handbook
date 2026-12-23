@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-05-turn-the-question from figs/A1/a1-05-turn-the-question.py, function turned; fig:abt-turn-question -->
-<metadata id="m3-figure">{"name": "a1-05-turn-the-question", "source": "figs/A1/a1-05-turn-the-question.py", "function": "turned", "labels": ["fig:abt-turn-question"], "sha256": "de09fb5700fa9815c093809c9408f3b44e818ed8c239d3a5522926429e3f3bd0", "kind": "graph", "alt": "The same curve twice. On the left a vertical line at 20 mL has five numbered guesses for the pH that come nearer and nearer to the curve. On the right a horizontal line at pH 5 meets the curve once, and the way goes down to 15.9 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-turn-the-question", "source": "figs/A1/a1-05-turn-the-question.py", "function": "turned", "labels": ["fig:abt-turn-question"], "sha256": "d9e6816bf9fdc6cca4e98988ede1807c0b3f0069ce75565a5f9335e0ae0bfab4", "kind": "graph", "alt": "The same curve twice. On the left a vertical line at 20 mL has five numbered guesses for the pH that come nearer and nearer to the curve. On the right a horizontal line at pH 5 meets the curve once, and the way goes down to 15.9 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
