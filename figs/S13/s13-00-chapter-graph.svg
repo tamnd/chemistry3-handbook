@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
-<!-- figure s13-00-chapter-graph from figs/S13/s13-00-chapter-graph.py, function graph; no label -->
-<metadata id="m3-figure">{"name": "s13-00-chapter-graph", "source": "figs/S13/s13-00-chapter-graph.py", "function": "graph", "labels": [], "sha256": "8a0a8567241aa8aeba89e9f2422916b0dafa248aad1d413015a4eeeff6253996", "kind": "map", "alt": "A list of the twelve chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1, 2, 3, 4 in a row, 5, 6, 7 in a row, 8, 9, 10, 11 in a row, and also 7 to 10 and 3 to 12. Three columns on the right mark three ways: the whole book, a short way with Chapters 2, 3 and 8 and a part of 6, and the table first with Chapters 3, 4 and 6 to 11."}</metadata>
+<!-- figure s13-00-chapter-graph from figs/S13/s13-00-chapter-graph.py, function graph; fig:s13-chapter-graph -->
+<metadata id="m3-figure">{"name": "s13-00-chapter-graph", "source": "figs/S13/s13-00-chapter-graph.py", "function": "graph", "labels": ["fig:s13-chapter-graph"], "sha256": "8a0a8567241aa8aeba89e9f2422916b0dafa248aad1d413015a4eeeff6253996", "kind": "map", "alt": "A list of the twelve chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1, 2, 3, 4 in a row, 5, 6, 7 in a row, 8, 9, 10, 11 in a row, and also 7 to 10 and 3 to 12. Three columns on the right mark three ways: the whole book, a short way with Chapters 2, 3 and 8 and a part of 6, and the table first with Chapters 3, 4 and 6 to 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

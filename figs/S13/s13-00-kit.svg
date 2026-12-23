@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.66pt" height="226.87pt" viewBox="0 0 372.66 226.87">
-<!-- figure s13-00-kit from figs/S13/s13-00-kit.py, function matrix; no label -->
-<metadata id="m3-figure">{"name": "s13-00-kit", "source": "figs/S13/s13-00-kit.py", "function": "matrix", "labels": [], "sha256": "2e229aeef5632a588f0fb42db509cae963a47e3d73fff0873b724641a8b22b99", "kind": "map", "alt": "A table of dots with fourteen things of the kit in three groups against the twelve chapters. The pocket scale serves in Chapters 4 and 10, the syringes and the gloves in 10 and 11, the safety glasses in 1, 10 and 11. The beans serve in Chapter 4, the coins in 12, the cabbage, the sparkling water and the washing soda in 10, the iodine tincture and the vitamin C in 11, the film in 5, the clay in 2 and the balloons in 1."}</metadata>
+<!-- figure s13-00-kit from figs/S13/s13-00-kit.py, function matrix; fig:s13-kit-matrix -->
+<metadata id="m3-figure">{"name": "s13-00-kit", "source": "figs/S13/s13-00-kit.py", "function": "matrix", "labels": ["fig:s13-kit-matrix"], "sha256": "2e229aeef5632a588f0fb42db509cae963a47e3d73fff0873b724641a8b22b99", "kind": "map", "alt": "A table of dots with fourteen things of the kit in three groups against the twelve chapters. The pocket scale serves in Chapters 4 and 10, the syringes and the gloves in 10 and 11, the safety glasses in 1, 10 and 11. The beans serve in Chapter 4, the coins in 12, the cabbage, the sparkling water and the washing soda in 10, the iodine tincture and the vitamin C in 11, the film in 5, the clay in 2 and the balloons in 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

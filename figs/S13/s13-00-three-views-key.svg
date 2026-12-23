@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="127.52pt" viewBox="0 0 378.07 127.52">
-<!-- figure s13-00-three-views-key from figs/S13/s13-00-three-views-key.py, function key; no label -->
-<metadata id="m3-figure">{"name": "s13-00-three-views-key", "source": "figs/S13/s13-00-three-views-key.py", "function": "key", "labels": [], "sha256": "e3fa370a4620b68abd6d041f8e10520a8d8d9d034d179daf94999314c4a62298", "kind": "three-views", "alt": "Copper in three views. What you see: a coil of red-brown wire. What the particles are: one atom of copper with a heap of protons and neutrons in the middle and 29 electrons on four rings, 2, 8, 18 and 1. What the symbols say: Cu, the sign with the mass number 63 and the proton number 29, the shells 2, 8, 18, 1, and the mass 63.546 of the table."}</metadata>
+<!-- figure s13-00-three-views-key from figs/S13/s13-00-three-views-key.py, function key; fig:s13-three-views-key -->
+<metadata id="m3-figure">{"name": "s13-00-three-views-key", "source": "figs/S13/s13-00-three-views-key.py", "function": "key", "labels": ["fig:s13-three-views-key"], "sha256": "e4bb8a065b8523fedcc274931edd79c2957636032fa3a1204939fd875c00dad4", "kind": "three-views", "alt": "Copper in three views. What you see: a coil of red-brown wire. What the particles are: one atom of copper with a heap of protons and neutrons in the middle and 29 electrons on four rings, 2, 8, 18 and 1. What the symbols say: Cu, the sign with the mass number 63 and the proton number 29, the shells 2, 8, 18, 1, and the mass 63.546 of the table."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

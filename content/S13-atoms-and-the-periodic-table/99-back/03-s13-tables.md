@@ -13,7 +13,7 @@ The first 36 elements. Each cell has the proton number, the symbol, the relative
 The next table has the electron configuration (@sec:roo-write-it-down), the price of the first electron [@moore1958] and the atomic radius [@cordero2008]. The price is the ionization energy of one atom of the gas (@sec:the-price-of-one-electron). The radius is half the distance to a neighbour that the atom is bound to (@sec:tre-half-the-distance), so the values of helium and neon are estimates. Chromium and copper are the two that do not follow the order of filling.
 
 | $Z$ | Symbol | Element | Configuration | Price, eV | Radius, pm |
-| --: | :-- | :----------- | :--------------------------------- | -------: | -------: |
+| --: | :------- | :------------ | :------------------------------ | -------: | -------: |
 | 1 | H | hydrogen | $1\mathrm{s}^1$ | 13.60 | 31 |
 | 2 | He | helium | $1\mathrm{s}^2$ | 24.59 | 28 |
 | 3 | Li | lithium | $[\ce{He}]\,2\mathrm{s}^1$ | 5.39 | 128 |
@@ -101,9 +101,9 @@ After one half-life, half of a large number of atoms is left (@sec:dec-many-atom
 | $Z$ | proton number | the protons in the nucleus | @sec:count-the-plus |
 | $A$ | mass number | protons and neutrons together | @sec:zed-read-a-symbol |
 | $N$ | neutron number | $A - Z$ | @sec:zed-two-counts |
-| u | atomic mass unit | $\qty{1.66e-27}{kg}$ | @sec:iso-back-to-the-gram |
-| nm | nanometre | $\qty{e-9}{m}$, a billionth of a metre | @sec:fla-a-colour-has-a-length |
-| pm | picometre | $\qty{e-12}{m}$, a thousandth of a nanometre | @sec:tre-half-the-distance |
+| u | atomic mass unit | $1.66 \times 10^{-27}$ kg | @sec:iso-back-to-the-gram |
+| nm | nanometre | $10^{-9}$ m, a billionth of a metre | @sec:fla-a-colour-has-a-length |
+| pm | picometre | $10^{-12}$ m, a thousandth of a nanometre | @sec:tre-half-the-distance |
 | $\lambda$ | lambda | the wavelength | @sec:fla-a-colour-has-a-length |
 | $f$ | frequency | how many waves pass in one second | @sec:mos-from-a-line-to-a-number |
 | eV | electronvolt | the unit for the energy of one electron | @sec:fla-light-comes-in-packets |

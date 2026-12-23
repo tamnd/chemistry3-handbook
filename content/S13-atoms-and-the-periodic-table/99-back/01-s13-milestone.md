@@ -52,9 +52,7 @@ How do you find the percent? Take your number minus the measured one, divide by 
 
 **All six?** Then you did more than the forecast of 1871, because you gave a reason. **Something missed?** That is worth more than a lucky hit, if you find out where it came from. A wrong mass often means a slip in the mean, so do @ex:men-germanium-mass again. For a wrong formula go to @sec:formulas-that-repeat, for a wrong "why" to @sec:tre-from-place-to-property, and for the configurations to @sec:roo-write-it-down.
 
-::: note
 **Nobody has tried this page yet.** The limits of 15 percent and of nine out of ten are our guess of what a reader can do after twelve chapters. If you do it, tell us your numbers, also the bad ones. When ten readers have done it, this page will say how many passed.
-:::
 
 ## A second coin {#sec:s13-second-coin}
 

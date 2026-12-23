@@ -46,7 +46,7 @@ No person has compared these files with the papers yet. The number of a cell can
 
 ## Where to go next
 
-- **Volume S14** asks what happens when two atoms meet, and why salt is hard and wax is soft.
-- **Volume S15** counts atoms by weighing. With the relative atomic mass of Chapter 4 you have the key for it.
-- **Volume P1** has the orbitals of Chapter 7 with their mathematics. It waits for you until you know calculus.
-- **Mendeleev's own book** is free in old English translations [@mendeleev1897]. Read his page on the unknown elements. He says how sure he is, and what would show that he is wrong.
+- Volume S14 asks what happens when two atoms meet, and why salt is hard and wax is soft.
+- Volume S15 counts atoms by weighing. With the relative atomic mass of Chapter 4 you have half of the way.
+- Volume P1 has the orbitals of Chapter 7 with their mathematics. It waits for you until you know calculus.
+- Mendeleev's own book is free in old English translations [@mendeleev1897]. Read his page on the unknown elements. He says how sure he is, and what would show that he is wrong.

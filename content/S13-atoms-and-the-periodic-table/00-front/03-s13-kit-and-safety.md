@@ -12,14 +12,7 @@ Most of the book needs only paper and a pencil. @fig:s13-kit-matrix shows which 
 What the home labs need. The numbers on top are the chapters, and a large dot says that the lab of this chapter uses the thing. The column on the right is the amount for one time.
 :::
 
-| Kit | What is in it | US dollars, about |
-| :---------- | :----------------------------------------------- | -----------: |
-| Pharmacy | safety glasses, gloves, iodine tincture 2 %, vitamin C | 15 |
-| Measuring | a pocket scale with steps of 0.01 g, syringes with no needle | 25 |
-| Light | a film that splits light, a cardboard box, tape | 20 |
-| Models | clay, balloons | 0 to 5 |
-
-These are our estimates, and prices differ from place to place. All together it is about 60 dollars, and a class can share the scale and the film. The kitchen gives the rest: paper, a ruler, tape, open cups, a bowl, a towel, water, a coffee filter.
+The pharmacy shelf (safety glasses, gloves, iodine tincture 2 %, vitamin C) costs about 15 US dollars. The scale and the syringes cost about 25, the film and a cardboard box about 20, and clay and balloons up to 5. These are our estimates, and prices differ from place to place. All together it is about 60 dollars, and a class can share the scale and the film. The kitchen gives the rest: paper, a ruler, tape, open cups, a bowl, a towel, water, a coffee filter.
 
 - **Dry beans:** two sorts of different size, 100 pieces in all. No kidney beans, because they are poisonous when raw. A person with an allergy to soy or to other beans does not touch them.
 - **Clay:** some modelling clay has wheat in it. Read the pack if somebody has an allergy.

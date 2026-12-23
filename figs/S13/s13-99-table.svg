@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
-<!-- figure s13-99-table from figs/S13/s13-99-table.py, function table; no label -->
-<metadata id="m3-figure">{"name": "s13-99-table", "source": "figs/S13/s13-99-table.py", "function": "table", "labels": [], "sha256": "e1c565cb8cae2ff175bf31da9ab0ec8318dfeaf51f67268d226220b7e6269c5e", "kind": "map", "alt": "The first 36 elements as cells with the proton number, the symbol, the relative atomic mass and the shells. The first two and the last six groups stand in eight columns. The ten elements from scandium to zinc stand in a strip of their own below."}</metadata>
+<!-- figure s13-99-table from figs/S13/s13-99-table.py, function table; fig:s13-thirty-six -->
+<metadata id="m3-figure">{"name": "s13-99-table", "source": "figs/S13/s13-99-table.py", "function": "table", "labels": ["fig:s13-thirty-six"], "sha256": "e1c565cb8cae2ff175bf31da9ab0ec8318dfeaf51f67268d226220b7e6269c5e", "kind": "map", "alt": "The first 36 elements as cells with the proton number, the symbol, the relative atomic mass and the shells. The first two and the last six groups stand in eight columns. The ten elements from scandium to zinc stand in a strip of their own below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
