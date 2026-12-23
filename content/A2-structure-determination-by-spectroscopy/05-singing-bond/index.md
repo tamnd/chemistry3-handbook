@@ -8,7 +8,7 @@ A choir of bonds. Each singer has a place on the line, and the number below is t
 
 Three small bottles come to the desk of a laboratory. An alcohol, a ketone and an alkane are in them, and the labels say so. But the paper of one label has slipped from one bottle to the next once before, and today somebody wants to be sure.
 
-A drop from the first bottle goes on a crystal as small as a fingernail. Light falls on it from below, light that no eye can see. Then the crystal is cleaned, and the next drop comes. Out of the instrument come three lines on paper (@fig:ifr-three-spectra). Each of them runs along the top of the page, and at some places it dips down into a valley.
+A drop from the first bottle goes on a crystal as small as a fingernail. Light falls on it from below, light that no eye can see. Then the crystal is cleaned, and the next sample comes. Out of the instrument come three lines on paper (@fig:ifr-three-spectra). Each of them runs along the top of the page, and at some places it dips down into a valley.
 
 ::: figure fig:ifr-three-spectra {fig=a2-05-three-spectra width=1}
 An alcohol, a ketone and an alkane under one another. Look at the shaded strip in the middle first, and then at the left end. The alcohol and the alkane are ethanol and octane, computed from measured numbers for films of 8 and 10 µm [@myers2018]. The ketone is 1-(2-fluoro-3-methoxyphenyl)ethanone. Measured: Chemotion, <https://doi.org/10.14272/cywineaoqmfobh-uhfffaoysa-n/chmo0000630>, by S. Gräßle, N. Jung and S. Bräse, CC BY 4.0; we cut the range from 4000 to 600 cm⁻¹.

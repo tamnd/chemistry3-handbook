@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.98pt" height="234.07pt" viewBox="0 0 372.98 234.07">
 <!-- figure a2-05-check-absence from figs/A2/a2-05-check-absence.py, function absence; fig:ifr-check-absence -->
-<metadata id="m3-figure">{"name": "a2-05-check-absence", "source": "figs/A2/a2-05-check-absence.py", "function": "absence", "labels": ["fig:ifr-check-absence"], "sha256": "b8fd651a11de70aad642892a8407051f3c8e893e2086acc987ac940e32dd6b8e", "kind": "spectrum", "alt": "A measured curve from 4000 to 600. It is flat above 3100, has small valleys near 3000, a deep one near 1760 and many below 1500. Under it stand four small formulas: an acid, an amide, an ester of a phenol, and a ketone with an O-H on its ring."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-check-absence", "source": "figs/A2/a2-05-check-absence.py", "function": "absence", "labels": ["fig:ifr-check-absence"], "sha256": "b81af6ba7ab9572d376baf1ba833acf05bb938172299945538ace4deb9b5b928", "kind": "spectrum", "alt": "A measured curve from 4000 to 600. It is flat above 3100, has small valleys near 3000, a deep one near 1760 and many below 1500. Under it stand four small formulas: an acid, an amide, an ester of a phenol, and a ketone with an O-H on its ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -165,7 +165,7 @@
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 343.08 -168.04 L 343.08 -160.39 " transform="matrix(0.996, 0, 0, -0.996, -4.283, 2.546)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 340.62 -168.04 L 340.62 -160.39 " transform="matrix(0.996, 0, 0, -0.996, -4.283, 2.546)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 341.84 -168.04 L 353.2 -174.59 " transform="matrix(0.996, 0, 0, -0.996, -4.283, 2.546)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 307.79 -187.71 L 303.99 -189.9 " transform="matrix(0.996, 0, 0, -0.996, -4.283, 2.546)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 307.79 -174.59 L 303.99 -172.41 " transform="matrix(0.996, 0, 0, -0.996, -4.283, 2.546)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 15.93 -116.73 L 15.93 -111.74 " transform="matrix(0.996, 0, 0, -0.996, -4.283, 2.546)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 67.61 -116.73 L 67.61 -111.74 " transform="matrix(0.996, 0, 0, -0.996, -4.283, 2.546)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 119.26 -116.73 L 119.26 -111.74 " transform="matrix(0.996, 0, 0, -0.996, -4.283, 2.546)"/>
@@ -305,8 +305,8 @@
 <use xlink:href="#glyph-1-11" x="333.063" y="159.77"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-12" x="284.571" y="198.932"/>
-<use xlink:href="#glyph-1-11" x="291.091" y="198.932"/>
+<use xlink:href="#glyph-1-12" x="284.571" y="172.815"/>
+<use xlink:href="#glyph-1-11" x="291.091" y="172.815"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-22" x="292.268" y="217.816"/>

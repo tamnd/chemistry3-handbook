@@ -134,7 +134,7 @@ Light is an electric field that points up, then down, then up again. What can it
 In the molecule nitrogen, $\ce{N2}$, both ends are the same, and they stay the same while it swings. The field finds nothing to hold. The molecule swings, but no infrared light sets it going. So the rule is: a motion takes up infrared light only if the [[dipole-moment|dipole moment]] of the molecule *changes* in it (@fig:ifr-dipole-must-change).
 
 ::: figure fig:ifr-dipole-must-change {fig=a2-05-dipole-must-change width=1}
-Four motions. Nitrogen near 2330 cm⁻¹ gives no band, carbon monoxide at 2143 does. In carbon dioxide the two pulls cancel when both bonds stretch together, 1333, and they do not when one stretches and the other shrinks, 2349 [@nistn2vib2026; @nistcovib2026; @nistco2vib2026].
+Four motions. Nitrogen near 2330 cm⁻¹ gives no band, hydrogen chloride near 2885 does. In carbon dioxide the two pulls cancel when both bonds stretch together, 1333, and they do not when one stretches and the other shrinks, 2349 [@nistn2vib2026; @huberherzberg2026; @nistco2vib2026].
 :::
 
 Look at carbon dioxide again. The molecule has *no* dipole moment at rest. Still it takes up light at 2349 cm⁻¹. When one bond gets long and the other gets short, the two arrows no longer cancel. What counts is the change, not the moment at rest.

@@ -38,7 +38,7 @@ Not all zones tell you the same amount. So do not read from left to right, but i
 
 1. **The middle, 1650 to 1820.** Is there a strong band? If so, there is a C=O. No other common bond has a strong band here. If the zone is empty, there is none, and this is worth as much.
 2. **The left end, 2500 to 4000.** Is there a wide valley between 3200 and 3600? Then there is an O-H or N-H. Do narrow bands lie on both sides of 3000? Just below it, from 2850 to 2960, are the C-H of chains. Just above it, from 3000 to 3100, are the C-H of double bonds and rings.
-3. **The place that is mostly empty, 2000 to 2300.** Nearly nothing sings here. If there is a band, there is a triple bond, and few suspects have one.
+3. **The place that is mostly empty, 2000 to 2300.** Nearly nothing sings here. If there is a band, there is a triple bond or, seldom, one atom with two double bonds, as in carbon dioxide. Few suspects have either.
 4. **The forest, below 1500.** Look here last, and only with a question in your hand.
 
 The strip between 1500 and 1650 belongs to the double bonds of carbon. A benzene ring has bands near 1500 and 1600, and C=C in a chain lies from 1640 to 1680 [@wikipediairtable2026]. They can be weak, so they come after the C=O.
@@ -91,7 +91,7 @@ So a small thing near 2350 is no triple bond. First ask whether the air has been
 1. Which of the three has a C=O?
 2. Which has an O-H, and which has a triple bond?
 3. The third one has a group of narrow bands between 3000 and 3100 cm⁻¹, and hardly anything below 3000. What does this say about its C-H?
-4. A friend begins with the forest of the first one and finds a band at 1163 cm⁻¹. "C-O," he says. Is he wrong? What should he have asked first?
+4. A friend begins with the forest of the first one and finds a band at 1162 cm⁻¹. "C-O," he says. Is he wrong? What should he have asked first?
 :::
 
 ::: figure fig:ifr-check-zones {fig=a2-05-check-zones width=1}

@@ -45,7 +45,7 @@ The strip from 1850 to 1600 cm⁻¹ of the seven files A to G. Measured: Chemoti
 
 We cannot say from these files *which* group does it in D. The $\ce{NH2}$ could give electrons through the ring, and it could also make a hydrogen bond to the C=O of a neighbour in the solid. Both would lower the note.
 
-**The band at 1710.** The window goes from 1695 to 1725. A is out, F is out, and G is out. The ester on a ring stays, with C and D, and so does the acid, with the band at 1701. A ketone in a chain is not among the seven files, but it is on the ruler with 1715, and it stays as well.
+**The band at 1710.** The window goes from 1695 to 1725. A is out, F is out, and G is out. The ester on a ring stays, with C and D, and so does the acid, with the band at 1701. A ketone in a chain and an aldehyde in a chain are not among the seven files. But they are on the ruler, with 1715 and 1725, and they stay as well.
 
 **The two bands of E.** No. The two groups look the same on paper, and in the solid they still give two bands. Two groups that swing together give two notes, as with $\ce{NH2}$ in @sec:ifr-nh, or the two groups have different neighbours in the solid. A spectrum of a thin solution could help. The figure cannot.
 

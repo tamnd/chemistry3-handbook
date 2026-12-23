@@ -106,8 +106,8 @@ def frame(c, x0, x1, y0, y1, color=INK, width=1.0, dash="solid", fill=None):
 
 
 # ------------------------------------------------------------------------------------------------ balls and springs
-SIZE = {"H": 0.22, "D": 0.26, "C": 0.34, "N": 0.33, "O": 0.36}
-FACE = {"H": ("white", "ink"), "D": ("white", "ink"), "C": ("#4B5563", "white"), "N": ("#1D4ED8", "white"), "O": ("#BE123C", "white")}
+SIZE = {"H": 0.22, "Cl": 0.36, "D": 0.26, "C": 0.34, "N": 0.33, "O": 0.36}
+FACE = {"H": ("white", "ink"), "Cl": ("#15803D", "white"), "D": ("white", "ink"), "C": ("#4B5563", "white"), "N": ("#1D4ED8", "white"), "O": ("#BE123C", "white")}
 
 
 def ball(c, x, y, who, r=None, words=True):

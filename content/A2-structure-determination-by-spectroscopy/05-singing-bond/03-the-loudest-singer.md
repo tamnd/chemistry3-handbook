@@ -91,7 +91,7 @@ Three files have one band each. *Which suspects does it strike out?*
 
 *1762.* Now the chain and the ordinary ester are too low. Still on the list: an ester of a phenol, a ketone in a small ring, and one half of an anhydride. The anhydride would have a *second* band near 1820. There is none, and it is out.
 
-*2232.* Is this a C=O with a strange neighbour? No. With @eq:ifr-back it would need 2012 N/m, and no C=O of an organic molecule is as stiff. It is a triple bond, and C≡N is near 2250, or near 2230 when a ring stands beside it. The spring of C≡N is then 1897 N/m, with the reduced mass 6.462 u.
+*2232.* Is this a C=O with a strange neighbour? No. With @eq:ifr-back it would need 2012 N/m, and no C=O with two single bonds beside it is as stiff. It is a triple bond, and C≡N is near 2250, or near 2230 when a ring stands beside it. The spring of C≡N is then 1897 N/m, with the reduced mass 6.462 u.
 :::
 
 ::: check chk:ifr-carbonyl

@@ -8,7 +8,7 @@ In an old story a horse is taken out of its stable at night. There was a dog in 
 
 A laboratory has an acid with two COOH groups on a benzene ring, and wants each of them to become an ester, $\ce{COOCH3}$. Is the work done? You could look for the ester. Its C=O is at 1727, and that of the acid was at 1701. These two are close, and if a tenth of the acid is still there, its band hides under the other one.
 
-Look at the left end instead (@fig:ifr-empty-place). The acid has its giant valley there, from 2500 to 3300. In the spectrum of the ester this place holds two small C-H bands and nothing else. No O-H, so no acid that this instrument can see.
+Look at the left end instead (@fig:ifr-empty-place). The acid has its giant valley there, from 2500 to 3300. In the spectrum of the ester this place holds a few small C-H bands and nothing else. No O-H, so no acid that this instrument can see.
 
 ::: figure fig:ifr-empty-place {fig=a2-05-empty-place width=1}
 Above, 2-bromobenzene-1,3-dicarboxylic acid. Below, its dimethyl ester. The box is drawn round the place where the wide valley of the acid is missing. Measured: Chemotion, <https://doi.org/10.14272/loicbodwtpyjiw-uhfffaoysa-n/chmo0000630> and <https://doi.org/10.14272/ghpomfombisjgm-uhfffaoysa-n/chmo0000630>, by J. Haug, CC BY 4.0; we cut the range from 3800 to 1500 cm⁻¹.
@@ -65,7 +65,7 @@ A fingerprint does not tell you the age of a person or the colour of his hair. I
 The forest of three samples. The upper two are one substance, ethyl 3-amino-4-bromobenzoate, in the hands of two people. The third is 2-bromobenzene-1,3-dicarboxylic acid. Measured: Chemotion, <https://doi.org/10.14272/ppvxnrmivxwqkp-uhfffaoysa-n/chmo0000630> by S. Gräßle, the same number with .1 at its end by J. Barylko, and <https://doi.org/10.14272/loicbodwtpyjiw-uhfffaoysa-n/chmo0000630> by J. Haug, CC BY 4.0; we cut the range from 1500 to 600 cm⁻¹.
 :::
 
-Do it with @fig:ifr-forest-compared. We counted 19 valleys in the first line. For 10 of them the second line has one within 5 cm⁻¹, and the deep ones at 1293, 1014 and 752 are all among these. But look at the place around 1100. The first line has three valleys there, at 1123, 1109 and 1081, and the second line has one deep valley at 1102. Is it the same substance after all?
+Do it with @fig:ifr-forest-compared. We counted 19 valleys in the first line. For 10 of them the second line has one within 5 cm⁻¹, and the deep ones at 1293, 1014 and 752 are all among these. The second deepest, at 1247, is not. Its partner stands at 1237, 10 away. And look at the place around 1100. The first line has three valleys there, at 1123, 1109 and 1081, and the second line has one deep valley at 1102. Is it the same substance after all?
 
 The labels say so, and the bands of N-H and C=O agree to 2 cm⁻¹. In a solid the molecules can be packed in more than one way, and a little solvent can stay between them. So a real comparison is seldom perfect. We cannot say from the curves which reason is the right one here.
 
@@ -74,7 +74,7 @@ And the third line? For 5 of the 19 valleys it has one within 5 cm⁻¹. *And it
 ::: check chk:ifr-absence
 The spectrum in @fig:ifr-check-absence belongs to a solid. Four suspects stand beside it: an acid, an amide with $\ce{CONH2}$, an ester of a phenol, and a ketone with an O-H on its ring.
 
-1. Which suspects die because a band is missing?
+1. Which suspects are struck out because a band is missing?
 2. Which one fits the band in the middle?
 3. The spectrum shows nothing at 2200. May you say that there is no C≡C in the molecule?
 :::

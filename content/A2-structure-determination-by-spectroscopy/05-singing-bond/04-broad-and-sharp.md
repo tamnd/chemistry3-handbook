@@ -38,7 +38,7 @@ Now you can read the shape, too.
 
 The acid is a case of its own. Two acid molecules lie head to head, and each gives the other a hydrogen bond. These are strong, and they pull the band so far down that it runs *under* the C-H bands. The narrow C-H stand on it like trees on a hill. Beginners often do not see it, because they look for a valley and this one is far wider than they expect.
 
-And water? It is an O-H too. A sample that is a little wet shows a wide valley at the left end that does not belong to the substance. So one wide valley says "there is O-H on the crystal". It does not yet say "there is O-H in the molecule". Keep this in mind for the last problem of the chapter.
+And water? It is an O-H too. A sample that is a little wet shows a wide valley at the left end that does not belong to the substance. So one wide valley says "there is O-H on the crystal". It does not yet say "there is O-H in the molecule". Water also has its bend near 1595 as a gas and somewhat higher as a liquid, so a wet sample can show a weak band beside the C=O zone. Do not take it for an amide. Keep this in mind for the last problem of the chapter.
 
 ## Two teeth or one {#sec:ifr-nh}
 

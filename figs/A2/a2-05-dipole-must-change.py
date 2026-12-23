@@ -16,24 +16,24 @@ def row(c, y, atoms, xs, dash=False):
 
 
 @figure("a2-05-dipole-must-change", size=(FULL, H), kind="drawing",
-        alt="Four motions, each at its short and its long end. Nitrogen and carbon dioxide with both bonds long have no arrow or two equal ones, and a flat line beside them. Carbon monoxide and carbon dioxide with one bond long and one short have an arrow that changes, and a valley beside them.")
+        alt="Four motions, each at its short and its long end. Nitrogen and carbon dioxide with both bonds long have no arrow or two equal ones, and a flat line beside them. Hydrogen chloride and carbon dioxide with one bond long and one short have an arrow that changes, and a valley beside them.")
 def dipole(c):
     page(c, FULL, H)
     text(c, 2.6, 8.45, "one end of the swing", size="small")
     text(c, 7.3, 8.45, "the other end", size="small")
     text(c, 11.7, 8.45, "in the spectrum", size="small")
     L = 1.05
-    rows = ((7.2, "NN", ((-0.55, 0.55), (-0.85, 0.85)), 2330, False), (5.2, "CO", ((-0.55, 0.55), (-0.85, 0.85)), 2143, True),
+    rows = ((7.2, "NN", ((-0.55, 0.55), (-0.85, 0.85)), 2330, False), (5.2, ("H", "Cl"), ((-0.55, 0.55), (-0.85, 0.85)), 2885, True),
             (3.2, "OCO", ((-L, 0, L), (-1.45, 0, 1.45)), 1333, False), (1.2, "OCO", ((-1.4, -0.1, 0.9), (-0.9, 0.1, 1.4)), 2349, True))
     for y, atoms, ends, note, loud in rows:
         for mid, xs in zip((2.6, 7.3), ends, strict=True):
             at = [mid + x for x in xs]
             row(c, y, atoms, at)
-            if atoms != "NN":                                                  # the pull of each bond points to the oxygen atom and grows with the length
+            if atoms != "NN":                                                  # the pull of each bond points to the oxygen or chlorine atom and grows with the length
                 for a, b, x0, x1 in zip(atoms, atoms[1:], at, at[1:]):
                     length = 0.62 * (x1 - x0)
                     m = (x0 + x1) / 2
-                    s = 1 if b == "O" else -1
+                    s = 1 if b in ("O", "Cl") else -1
                     c.arrow((m - s * length / 2, y + 0.55), (m + s * length / 2, y + 0.55), color=INFRARED, width=1.6)
         x0, x1 = 10.2, 13.2
         top, deep = y + 0.45, 0.95 if loud else 0

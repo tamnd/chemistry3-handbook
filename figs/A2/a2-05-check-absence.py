@@ -24,5 +24,5 @@ def absence(c):
             end = {"acid": (3 * r, 0.5, "OH", 0.3), "amide": (3 * r, 0.5, "NH$_2$", 0.42), "ketone": (3 * r, 0.5)}[kind]
             formula(c, (x, y), [a, (2 * r, 1.0), (2 * r, 2.0, "O"), end], [(0, 1), (1, 2, 2), (1, 3)], unit=u)
         if kind == "ketone":
-            formula(c, (x, y), [(-r, -0.5), (-2 * r, -1.0, "HO", 0.32)], [(0, 1)], unit=u)
+            formula(c, (x, y), [(-r, 0.5), (-2 * r, 1.0, "HO", 0.32)], [(0, 1)], unit=u)
         text(c, x + 0.35, 0.55, name)
