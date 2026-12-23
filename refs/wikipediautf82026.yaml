@@ -1,0 +1,11 @@
+key: wikipediautf82026
+type: web
+title: "UTF-8"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/UTF-8"
+accessed: 2026-12-23
+open: true
+note: "How the bytes of a character are built, and how the code was drawn up on 2 September 1992 by Ken Thompson and Rob Pike."
+uses:
+  F5/01: "The number of bytes for a character and the evening on which the code was made."
