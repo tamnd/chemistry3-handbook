@@ -54,7 +54,7 @@ What is the mass of one mole of lead oxide, PbO? Take 15.999 for oxygen. First y
 *With the table.* Lead lies between 206.14 and 207.94, so a mole of the oxide has between 222.14 and 223.94 g. That is a width of 0.8 percent. With @eq:awt-interval it is 223.04 g with an uncertainty of 0.52 g.
 
 *With the mine.* The four counts add up to 68.608. Divide by it, and the shares are 1.5, 23.7, 22.4 and 52.4 percent. Now each mass gets its votes:
-$$ A_\mathrm{r} = 0.01458\times 203.973 + 0.23698\times 205.974 + 0.22427\times 206.976 + 0.52417\times 207.977 = 207.219. $$
+$$ A_\mathrm{r} = \qty{0.01458}{}\times \qty{203.973}{} + \qty{0.23698}{}\times \qty{205.974}{} + \qty{0.22427}{}\times \qty{206.976}{} + \qty{0.52417}{}\times \qty{207.977}{} = \qty{207.219}{}. $$
 So a mole has 223.218 g. The counts are good to about a part in a thousand, and this moves the atomic weight by only 0.0005. One line of knowledge about the origin has made the number a thousand times better.
 
 *Look back.* Is the mine special? Lead from the Demby-Weist mine in Wisconsin has a fifth more ²⁰⁶Pb (@fig:awt-lead-from-two-mines). Its atomic weight is 207.169 [@usgslead1995, table 1]. That is only 0.05 less.
