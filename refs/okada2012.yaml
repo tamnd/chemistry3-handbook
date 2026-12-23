@@ -1,0 +1,15 @@
+key: okada2012
+type: article
+authors: [J. T. Okada, P. H.-L. Sit, Y. Watanabe, Y. J. Wang, B. Barbiellini, T. Ishikawa, M. Itou, Y. Sakurai, A. Bansil, R. Ishikawa, M. Hamaishi, T. Masaki, P.-F. Paradis, K. Kimura, T. Ishikawa, S. Nanao]
+title: "Persistence of Covalent Bonding in Liquid Silicon Probed by Inelastic X-ray Scattering"
+journal: Physical Review Letters
+volume: 108
+pages: "067402"
+year: 2012
+doi: 10.1103/PhysRevLett.108.067402
+arxiv: "1201.0401"
+url: https://arxiv.org/abs/1201.0401
+open: true
+note: We read the first page of the preprint. Silicon turns into a metal when it melts, with a resistivity of 0.75 µΩ m at the melting point and a density about 10 % larger. A part of the covalent bonds is still there in the liquid.
+uses:
+  S14/12: Liquid silicon conducts like a metal.

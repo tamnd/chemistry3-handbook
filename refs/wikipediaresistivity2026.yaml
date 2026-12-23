@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Electrical_resistivities_of_the_elements_(dat
 accessed: 2026-12-23
 open: true
 note: Read for antimony (39 to 42 in units of 1e-8 ohm metre near room temperature), mercury (96), graphite (about 1000, depending on the direction) and silicon (about 100000). The handbooks that the page cites were not opened.
+uses:
+  S14/12: Which elements let a current through near room temperature.
