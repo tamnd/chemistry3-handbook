@@ -38,7 +38,7 @@ Hình đồ cảnh báo là dấu chấm than. Nó dành cho soda giặt, chất
 
 :::
 
-**Những thứ cần có.** Ba chiếc lọ giống nhau bằng nhựa trong, có nắp vặn, mỗi lọ từ 200 mL trở lên. Trước đó chúng đựng đồ ăn hoặc đồ uống, và chúng sạch. Một cốc nhựa, một cái chậu cho nước ấm, một cái thìa, một cây bút và một chiếc đồng hồ. Hai ống tiêm không kim: một ống 1 hoặc 2 mL cho xà phòng, và một ống 10 hoặc 20 mL cho nước. Viết XÀ PHÒNG và NƯỚC lên hai ống. Soda giặt nguyên chất (sodium carbonate), không phải bột giặt. Nửa lít nước mềm: nước mưa sạch, hoặc nước đóng chai không có ga mà nhãn ghi dưới 5 mg/L calcium. Chọn bánh xà phòng có nhãn bắt đầu bằng muối sodium của các chất béo, như *sodium palmate* hay *sodium tallowate*. @fig:soa-shakes-frames vẽ các bước.
+**Những thứ cần có.** Ba chiếc lọ giống nhau bằng nhựa trong, có nắp vặn, mỗi lọ từ 200 mL trở lên. Trước đó chúng đựng đồ ăn hoặc đồ uống, và chúng sạch. Một cốc nhựa, một cái chậu cho nước ấm, một cái thìa, một cây bút và một chiếc đồng hồ. Hai ống tiêm không kim: một ống 1 hoặc 2 mL cho xà phòng, và một ống 10 hoặc 20 mL cho nước. Viết XÀ PHÒNG và NƯỚC lên hai ống. Soda giặt nguyên chất (sodium carbonate), không phải bột giặt. Nửa lít nước mềm: nước mưa sạch, hoặc nước đóng chai không có ga mà nhãn ghi dưới 5 mg/L calcium. Chọn bánh xà phòng mà nhãn bắt đầu bằng một chất sodium làm từ chất béo, như *sodium palmate* hay *sodium tallowate*. @fig:soa-shakes-frames vẽ các bước.
 
 ::: figure fig:soa-shakes-frames {fig=e1-01-lab-shakes-frames width=1}
 Bài thực hành trong bốn khung. Khung 3 và khung 4 lặp đi lặp lại, cho đến khi bọt đứng được 30 giây.

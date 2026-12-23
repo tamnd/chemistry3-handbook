@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e1-01-surface-weakens from figs/E1/e1-01-surface-weakens.py, function surface_weakens; fig:soa-surface-weakens -->
-<metadata id="m3-figure">{"name": "e1-01-surface-weakens", "source": "figs/E1/e1-01-surface-weakens.py", "function": "surface_weakens", "labels": ["fig:soa-surface-weakens"], "sha256": "4580a286f73df4937904a364490606920a9a6a9606a044e0e42173e2963db832", "kind": "graph", "sidecar": "49ff9560f41a63a840e63e13552bfadafb54cfac2de504b7e0b60b034b11bba8", "alt": "The pull of the surface in millinewtons for a metre against the amount of surfactant from 0 to 25 thousandths of a mole in a litre. Clean water has 72. The measured points fall from 49 at 4.9 to 40 at about 8.3. There the line bends, and the points stay between 40 and 38."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-surface-weakens", "source": "figs/E1/e1-01-surface-weakens.py", "function": "surface_weakens", "labels": ["fig:soa-surface-weakens"], "sha256": "4580a286f73df4937904a364490606920a9a6a9606a044e0e42173e2963db832", "kind": "graph", "sidecar": "c1e2e3a9420ec5b1ab8aaf6be278c4ce6aad80db5995f1be4d3e6b8dde7098dd", "alt": "The pull of the surface in millinewtons for a metre against the amount of surfactant from 0 to 25 thousandths of a mole in a litre. Clean water has 72. The measured points fall from 49 at 4.9 to 40 at about 8.3. There the line bends, and the points stay between 40 and 38."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
