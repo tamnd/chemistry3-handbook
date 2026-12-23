@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.81pt" height="137.4pt" viewBox="0 0 374.81 137.4">
 <!-- figure i1-03-hill-or-valley from figs/I1/i1-03-a-map-with-valleys.py, function hill_or_valley; fig:fro-hill-or-valley -->
-<metadata id="m3-figure">{"name": "i1-03-hill-or-valley", "source": "figs/I1/i1-03-a-map-with-valleys.py", "function": "hill_or_valley", "labels": ["fig:fro-hill-or-valley"], "sha256": "182b125f9d0936097a047a8f9864eb7655882ee42eae925b587675531e3c9588", "kind": "drawing", "alt": "Two bent wires. Left, a hill: a ball at the top splits into two, one rolls down to the left and one to the right. Right, a valley: two balls roll down from both sides and meet in one at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-hill-or-valley", "source": "figs/I1/i1-03-a-map-with-valleys.py", "function": "hill_or_valley", "labels": ["fig:fro-hill-or-valley"], "sha256": "c5be8c21febb5ab6012964e17d4e552b1b537e8a85fe755388e950b89329164d", "kind": "drawing", "alt": "Two bent wires. Left, a hill: a ball at the top splits into two, one rolls down to the left and one to the right. Right, a valley: two balls roll down from both sides and meet in one at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

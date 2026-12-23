@@ -1,7 +1,7 @@
 """I1, Chapter 3, Section 5: high places that stay quiet, two ways out of one valley, and six maps in one frame."""
 
 import numpy as np
-from _i1_03 import DOWN, F, FINE, MARK, PULL, PUSH, frame, height, lines, near, page, slope, tex, tint, trace
+from _i1_03 import DOWN, F, FINE, MAPS, MARK, PULL, PUSH, frame, height, lines, near, page, slope, tex, tint, trace
 
 from chb.figlib import FULL, figure, photo
 
@@ -72,6 +72,7 @@ def peroxide(left, right):
             return y0 + k * e
 
         c.arrow((0.35, 0.3), (0.35, 6.0), width=1.0)
+        c.text((0.5, 5.9), "kJ/mol", size=FINE, pos="right", gap=0)
         c.segment((0.7, Y(0)), (2.1, Y(0)), width=2.6, color=PULL)
         c.segment((4.6, Y(-103)), (6.4, Y(-103)), width=2.6, color=PULL)
         way(c, lambda x: x, Y, 2.1, 4.6, 0, -103, top, colour)
@@ -82,7 +83,7 @@ def peroxide(left, right):
         c.label((5.5, Y(-50)), "103", pos="right", gap=4, size=FINE, color=DOWN)
         if top > 100:
             c.arrow((3.35, Y(0)), (3.35, Y(top) - 0.06), width=1.5, color=colour)
-            c.label((3.35, Y(0.45 * top)), "210", pos="right", gap=4, size=FINE, color=colour)
+            c.label((3.35, Y(top)), "210", pos="above", gap=5, size=FINE, color=colour)
         else:
             c.label((3.35, Y(top)), "13", pos="above", gap=5, size=FINE, color=colour)
         c.caption = words
@@ -113,7 +114,6 @@ def three_questions(c):
             "manganese falls to -2.364 at +2 and climbs to 5.196 at +7. Oxygen comes down to -2.458 at -2. Sulfur stays "
             "nearly flat after +4, near 2. Phosphorus falls to -2.011 at +5.")
 def fish_bones(c):
-    from _i1_03 import MAPS
     page(c, FULL, 3.55)
     f = frame(c, (1.2, 0.95, 12.2, 8.4), (-3.6, 7.9), (-3, 10.6), range(-2, 11, 2), range(-3, 8))
     for e, colour, dash, at in (("Cl", "#3F7D20", "solid", (7.35, 9.75)), ("N", PULL, "solid", (5.4, 6.4)), ("Mn", "#86198F", "dashed", (7.4, 5.2)),

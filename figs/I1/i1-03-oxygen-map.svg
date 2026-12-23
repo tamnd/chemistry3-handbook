@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.74pt" height="180.62pt" viewBox="0 0 365.74 180.62">
 <!-- figure i1-03-oxygen-map from figs/I1/i1-03-a-map-with-valleys.py, function oxygen_map; fig:fro-oxygen-map -->
-<metadata id="m3-figure">{"name": "i1-03-oxygen-map", "source": "figs/I1/i1-03-a-map-with-valleys.py", "function": "oxygen_map", "labels": ["fig:fro-oxygen-map"], "sha256": "182b125f9d0936097a047a8f9864eb7655882ee42eae925b587675531e3c9588", "kind": "graph", "alt": "Two maps of oxygen. In acid water stands at -2 and -2.458 volts, hydrogen peroxide at -1 and -0.695, oxygen at 0. The peroxide lies 0.534 volts above the straight line from water to oxygen. In base hydroxide stands at -0.802 and the ion HO2- at +0.065, which is 0.466 volts above the line."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-oxygen-map", "source": "figs/I1/i1-03-a-map-with-valleys.py", "function": "oxygen_map", "labels": ["fig:fro-oxygen-map"], "sha256": "c5be8c21febb5ab6012964e17d4e552b1b537e8a85fe755388e950b89329164d", "kind": "graph", "alt": "Two maps of oxygen. In acid water stands at -2 and -2.458 volts, hydrogen peroxide at -1 and -0.695, oxygen at 0. The peroxide lies 0.534 volts above the straight line from water to oxygen. In base hydroxide stands at -0.802 and the ion HO2- at +0.065, which is 0.466 volts above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -195,13 +195,13 @@
 <use xlink:href="#glyph-1-3" x="52.697" y="16.08"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-4" x="95.159" y="79.751"/>
-<use xlink:href="#glyph-1-5" x="99.32" y="79.751"/>
-<use xlink:href="#glyph-1-6" x="101.288" y="79.751"/>
-<use xlink:href="#glyph-1-7" x="105.449" y="79.751"/>
-<use xlink:href="#glyph-1-8" x="109.609" y="79.751"/>
+<use xlink:href="#glyph-1-4" x="93.971" y="94.831"/>
+<use xlink:href="#glyph-1-5" x="98.132" y="94.831"/>
+<use xlink:href="#glyph-1-6" x="100.1" y="94.831"/>
+<use xlink:href="#glyph-1-7" x="104.261" y="94.831"/>
+<use xlink:href="#glyph-1-8" x="108.421" y="94.831"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 102.88 115.36 L 52.94 115.36 C 52.39 115.36 51.95 115.81 51.95 116.36 L 51.95 125.13 C 51.95 125.68 52.39 126.12 52.94 126.12 L 102.88 126.12 C 103.43 126.12 103.87 125.68 103.87 125.13 L 103.87 116.36 C 103.87 115.81 103.43 115.36 102.88 115.36 Z M 102.88 115.36 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 98.9 115.36 L 52.94 115.36 C 52.39 115.36 51.95 115.81 51.95 116.36 L 51.95 125.13 C 51.95 125.68 52.39 126.12 52.94 126.12 L 98.9 126.12 C 99.45 126.12 99.89 125.68 99.89 125.13 L 99.89 116.36 C 99.89 115.81 99.45 115.36 98.9 115.36 Z M 98.9 115.36 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="53.436" y="122.741"/>
 </g>
@@ -212,37 +212,33 @@
 <use xlink:href="#glyph-2-2" x="63.238" y="122.741"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="75.982" y="122.741"/>
+<use xlink:href="#glyph-1-9" x="73.993" y="122.741"/>
+<use xlink:href="#glyph-1-10" x="79.791" y="122.741"/>
+<use xlink:href="#glyph-1-5" x="83.952" y="122.741"/>
+<use xlink:href="#glyph-1-8" x="85.92" y="122.741"/>
+<use xlink:href="#glyph-1-6" x="90.081" y="122.741"/>
+<use xlink:href="#glyph-1-11" x="94.241" y="122.741"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 114.1 54.31 L 64.86 54.31 C 64.32 54.31 63.87 54.76 63.87 55.3 L 63.87 64.08 C 63.87 64.63 64.32 65.07 64.86 65.07 L 114.1 65.07 C 114.64 65.07 115.09 64.63 115.09 64.08 L 115.09 55.3 C 115.09 54.76 114.64 54.31 114.1 54.31 Z M 114.1 54.31 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-1" x="65.362" y="61.69"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="83.766" y="122.741"/>
-<use xlink:href="#glyph-1-5" x="87.927" y="122.741"/>
-<use xlink:href="#glyph-1-8" x="89.895" y="122.741"/>
-<use xlink:href="#glyph-1-6" x="94.056" y="122.741"/>
-<use xlink:href="#glyph-1-11" x="98.216" y="122.741"/>
-</g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 116.09 54.31 L 62.88 54.31 C 62.33 54.31 61.88 54.76 61.88 55.3 L 61.88 64.08 C 61.88 64.63 62.33 65.07 62.88 65.07 L 116.09 65.07 C 116.63 65.07 117.08 64.63 117.08 64.08 L 117.08 55.3 C 117.08 54.76 116.63 54.31 116.09 54.31 Z M 116.09 54.31 "/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="63.373" y="61.69"/>
+<use xlink:href="#glyph-3-0" x="71.893" y="63.569"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="69.905" y="63.569"/>
+<use xlink:href="#glyph-2-2" x="75.164" y="61.69"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="73.176" y="61.69"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="79.457" y="63.569"/>
+<use xlink:href="#glyph-3-0" x="81.445" y="63.569"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-9" x="89.19" y="61.69"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="96.974" y="61.69"/>
-<use xlink:href="#glyph-1-5" x="101.135" y="61.69"/>
-<use xlink:href="#glyph-1-12" x="103.103" y="61.69"/>
-<use xlink:href="#glyph-1-13" x="107.264" y="61.69"/>
-<use xlink:href="#glyph-1-6" x="111.425" y="61.69"/>
+<use xlink:href="#glyph-1-4" x="94.988" y="61.69"/>
+<use xlink:href="#glyph-1-5" x="99.149" y="61.69"/>
+<use xlink:href="#glyph-1-12" x="101.117" y="61.69"/>
+<use xlink:href="#glyph-1-13" x="105.278" y="61.69"/>
+<use xlink:href="#glyph-1-6" x="109.438" y="61.69"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 136.48 34.03 L 125.93 34.03 C 125.38 34.03 124.94 34.47 124.94 35.02 L 124.94 43.8 C 124.94 44.34 125.38 44.79 125.93 44.79 L 136.48 44.79 C 137.03 44.79 137.47 44.34 137.47 43.8 L 137.47 35.02 C 137.47 34.47 137.03 34.03 136.48 34.03 Z M 136.48 34.03 "/>
 <g fill="#1f2328">
@@ -348,29 +344,27 @@
 <use xlink:href="#glyph-1-3" x="250.284" y="16.08"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-4" x="292.746" y="56.555"/>
-<use xlink:href="#glyph-1-5" x="296.906" y="56.555"/>
-<use xlink:href="#glyph-1-8" x="298.875" y="56.555"/>
-<use xlink:href="#glyph-1-12" x="303.035" y="56.555"/>
-<use xlink:href="#glyph-1-12" x="307.196" y="56.555"/>
+<use xlink:href="#glyph-1-4" x="291.558" y="70.646"/>
+<use xlink:href="#glyph-1-5" x="295.719" y="70.646"/>
+<use xlink:href="#glyph-1-8" x="297.687" y="70.646"/>
+<use xlink:href="#glyph-1-12" x="301.848" y="70.646"/>
+<use xlink:href="#glyph-1-12" x="306.008" y="70.646"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 301.55 67.73 L 250.52 67.73 C 249.98 67.73 249.53 68.17 249.53 68.72 L 249.53 76.02 C 249.53 76.57 249.98 77.02 250.52 77.02 L 301.55 77.02 C 302.11 77.02 302.55 76.57 302.55 76.02 L 302.55 68.72 C 302.55 68.17 302.11 67.73 301.55 67.73 Z M 301.55 67.73 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 296.42 75.4 L 249.37 75.4 C 248.82 75.4 248.37 75.84 248.37 76.39 L 248.37 83.69 C 248.37 84.24 248.82 84.69 249.37 84.69 L 296.42 84.69 C 296.97 84.69 297.41 84.24 297.41 83.69 L 297.41 76.39 C 297.41 75.84 296.97 75.4 296.42 75.4 Z M 296.42 75.4 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="251.022" y="75.434"/>
-<use xlink:href="#glyph-2-1" x="257.303" y="75.434"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="263.835" y="70.918"/>
+<use xlink:href="#glyph-2-2" x="249.863" y="83.105"/>
+<use xlink:href="#glyph-2-1" x="256.144" y="83.105"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="274.66" y="75.434"/>
+<use xlink:href="#glyph-4-0" x="262.675" y="78.59"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="282.444" y="75.434"/>
-<use xlink:href="#glyph-1-5" x="286.605" y="75.434"/>
-<use xlink:href="#glyph-1-11" x="288.573" y="75.434"/>
-<use xlink:href="#glyph-1-4" x="292.734" y="75.434"/>
-<use xlink:href="#glyph-1-10" x="296.895" y="75.434"/>
+<use xlink:href="#glyph-1-9" x="271.512" y="83.105"/>
+<use xlink:href="#glyph-1-4" x="277.31" y="83.105"/>
+<use xlink:href="#glyph-1-5" x="281.47" y="83.105"/>
+<use xlink:href="#glyph-1-11" x="283.439" y="83.105"/>
+<use xlink:href="#glyph-1-4" x="287.599" y="83.105"/>
+<use xlink:href="#glyph-1-10" x="291.76" y="83.105"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 309.33 31.8 L 264.8 31.8 C 264.25 31.8 263.81 32.25 263.81 32.8 L 263.81 41.9 C 263.81 42.45 264.25 42.89 264.8 42.89 L 309.33 42.89 C 309.88 42.89 310.32 42.45 310.32 41.9 L 310.32 32.8 C 310.32 32.25 309.88 31.8 309.33 31.8 Z M 309.33 31.8 "/>
 <g fill="#1f2328">

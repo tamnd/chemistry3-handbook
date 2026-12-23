@@ -94,7 +94,7 @@ def three_wrong_maps(iron, chlorine, manganese):
     for c, name, pts, xr, yr, ticks, xs in (
             (iron, "iron", ((0, "Fe", 0, "above right"), (2, "Fe^2+", -0.409, "below"), (3, "Fe^3+", -0.016, "above")), (-0.4, 3.6), (-0.75, 0.4), (-0.6, -0.4, -0.2, 0, 0.2), range(0, 4)),
             (chlorine, "chlorine", ((-1, "Cl-", 1.360, "above"), (0, "Cl2", 0, "below"), (1, "HClO", 1.630, "above")), (-1.5, 1.6), (-0.8, 2.4), (0, 1, 2), (-1, 0, 1)),
-            (manganese, "manganese", ((0, "Mn", 0, "above right"), (2, "Mn^2+", -2.364, "below right"), (4, "MnO2", 0.095, "above left"), (7, "MnO4-", 5.196, "above left")), (-0.8, 7.9), (-4, 6.8), range(-2, 7, 2), (0, 2, 4, 7))):
+            (manganese, "manganese", ((0, "Mn", 0, "above"), (2, "Mn^2+", -2.364, "below right"), (4, "MnO2", 0.095, "right"), (7, "MnO4-", 5.196, "above left")), (-0.8, 7.9), (-4, 6.8), range(-2, 7, 2), (0, 2, 4, 7))):
         c.view(0, 4.35, 0, 7.0)
         c.polygon([(0.05, 0.05), (4.3, 0.05), (4.3, 6.95), (0.05, 6.95)], fill="#FBFBF4", color="muted", width=0.8)
         c.text((2.2, 6.55), name, size=FINE)

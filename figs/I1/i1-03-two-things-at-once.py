@@ -39,13 +39,13 @@ def three_views_chlorine_water(see, do, symbols):
     see.polygon([(3.0, 1.9), (7.0, 1.9), (7.0, 3.9), (3.0, 3.9)], fill="white", width=0.7)
     see.text((5.0, 3.3), "chlorine", size=FINE)
     see.text((5.0, 2.5), "in water", size=FINE)
-    for x, y, a in ((1.6, 7.7, 20), (6.6, 7.6, -35), (2.0, 1.7, 75), (7.9, 1.6, 10)):
+    for x, y, a in ((1.6, 8.0, 20), (8.1, 8.0, -35), (1.4, 1.5, 75), (8.2, 1.4, 10)):
         pa.molecule(do, (x, y), "Cl2", r=0.72, turn=a, show="none")
-    for x, y in ((4.3, 7.5), (8.6, 4.7)):
+    for x, y in ((4.9, 8.1), (8.7, 4.9)):
         el.atom(do, (x, y), "Cl", r=0.8, show="symbol", charge=-1, size="scriptsize")
-    for x, y in ((4.0, 1.6), (5.6, 4.3)):
+    for x, y in ((6.6, 3.2), (6.0, 5.6)):
         el.atom(do, (x, y), "H", r=0.52, show="symbol", charge=1, size="scriptsize")
-    for x, y, a in ((2.4, 4.6, -20), (5.8, 1.7, 30)):
+    for x, y, a in ((1.8, 5.0, -20), (4.9, 1.2, 0)):
         pa.molecule(do, (x, y), "HClO", r=0.72, turn=a, show="none", shapes=SHAPES)
     symbols.label((5, 7.7), tex("Cl2") + "+" + tex("H2O"), pos="center", size="normalsize")
     symbols.arrow((4.6, 6.7), (4.6, 4.5), width=1.5)

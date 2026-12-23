@@ -38,12 +38,12 @@ def acid_and_base_maps(wide, near_zero):
         trace(g, pts, color=colour, dash=dash, width=2.0)
         near(pts[-1][1], v)
         near_zero.point(g(1, pts[-1][1]), r=3.0, color=colour)
-        near_zero.label(g(1, pts[-1][1]), f"{v:.3f}", pos="above left" if medium == "acid" else "below right", gap=4, size=FINE, color=colour)
+        near_zero.label(g(1, pts[-1][1]), f"{v:.3f}", pos="left" if medium == "acid" else "below", gap=6, size=FINE, color=colour)
     near_zero.point(g(-1, pts[0][1]), r=3.0, color="ink")
     near_zero.point(g(0, 0), r=3.0, color="ink")
-    near_zero.label(g(-1, pts[0][1]), tex("Cl-"), pos="above left", gap=3, size=FINE)
+    near_zero.label(g(-1, pts[0][1]), tex("Cl-"), pos="right", gap=6, size=FINE)
     near_zero.label(g(0, 0), tex("Cl2"), pos="above left", gap=3, size=FINE)
-    near_zero.label(g(0.1, 1.72), tex("HClO"), pos="center", size=FINE, color=ACID)
+    near_zero.label(g(1, 1.63), tex("HClO"), pos="above", gap=5, size=FINE, color=ACID)
     near_zero.label(g(1, 0.42), tex("ClO-"), pos="above", gap=5, size=FINE, color=BASE)
 
 

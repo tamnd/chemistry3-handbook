@@ -79,8 +79,8 @@ def fifteen(c):
 
 
 @figure("i1-03-weights-not-sums", size=(FULL, 2.4), kind="drawing",
-        alt="A beam with a scale from 1.0 to 1.8 volts. Two weights hang at 1.157 V, two at 1.673 V and one at 1.630 V. The "
-            "beam rests on a wedge at 1.458 V and is level. A dashed mark at 1.487 shows the plain mean.")
+        alt="A beam with a scale from 1.1 to 1.7 volts. Two weights hang at 1.157 V, two at 1.673 V and one at 1.630 V. The "
+            "beam rests on a wedge at 1.458 V and is level.")
 def weights_not_sums(c):
     page(c, FULL, 2.4)
     steps = ((1.157, 2, r"\mathrm{ClO_3^-}\rightarrow\mathrm{HClO_2}"), (1.673, 2, r"\mathrm{HClO_2}\rightarrow\mathrm{HClO}"),
@@ -142,7 +142,7 @@ def volts_add(c):
     c.label((m - 0.7, 2.4), r"0.360\,\mathrm{V}", pos="left", gap=0, color=WRONG)
     c.label((m + 1.45, 2.4), r"\text{sum} = -0.049", pos="right", gap=0, size=FINE)
     c.label((m + 1.45, 1.5), r"-0.049/3 = -0.016\,\mathrm{V}", pos="right", gap=0, color=MARK)
-    c.segment((m - 2.6, 2.05), (m - 0.6, 2.75), width=1.8, color=WRONG)
+    c.segment((m - 2.0, 2.2), (m - 0.6, 2.62), width=1.8, color=WRONG)
     lines(c, 0.4, 1.2, ("The two steps do not have", "the same electrons."), 0.48)
     lines(c, m + 0.35, 0.65, ("Three electrons share the sum.",))
 

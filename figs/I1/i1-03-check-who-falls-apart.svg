@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.06pt" height="190.87pt" viewBox="0 0 315.06 190.87">
 <!-- figure i1-03-check-who-falls-apart from figs/I1/i1-03-a-map-with-valleys.py, function who_falls_apart; fig:fro-who-falls-apart -->
-<metadata id="m3-figure">{"name": "i1-03-check-who-falls-apart", "source": "figs/I1/i1-03-a-map-with-valleys.py", "function": "who_falls_apart", "labels": ["fig:fro-who-falls-apart"], "sha256": "182b125f9d0936097a047a8f9864eb7655882ee42eae925b587675531e3c9588", "kind": "graph", "alt": "The map of an invented element X: X at 0 and 0 volts, X+ at +1 and 0.9, X2+ at +2 and 1.0, X3+ at +3 and 2.6, and X5+ at +5 and 3.4 volts."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-check-who-falls-apart", "source": "figs/I1/i1-03-a-map-with-valleys.py", "function": "who_falls_apart", "labels": ["fig:fro-who-falls-apart"], "sha256": "c5be8c21febb5ab6012964e17d4e552b1b537e8a85fe755388e950b89329164d", "kind": "graph", "alt": "The map of an invented element X: X at 0 and 0 volts, X+ at +1 and 0.9, X2+ at +2 and 1.0, X3+ at +3 and 2.6, and X5+ at +5 and 3.4 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

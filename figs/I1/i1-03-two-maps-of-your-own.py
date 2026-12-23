@@ -44,7 +44,7 @@ def lab_paper(c):
     for (z, h), s, v, pos in zip(pts, ("Cl-", "Cl2", "HClO"), (-1.36, 0, 1.63), ("below", "above left", "above"), strict=True):
         near(h, v, 2)
         c.point(p(z, h), r=3.0, color=PULL)
-        c.label(p(z, h), tex(s) + (rf"\ \ {v:.2f}" if v else ""), pos=pos, gap=5, size=FINE, halo=True)
+        c.label(p(z, h), tex(s) + (rf"\ \ {{{v:.2f}}}" if v else ""), pos=pos, gap=5, size=FINE, halo=True)
     c.label((ox - 0.12, y0 + 17 * k - 0.35), r"h", pos="left", gap=2)
     c.label((x0 + 18 * k - 0.35, oy + 0.1), r"z", pos="above", gap=2)
     a, b = p(-1, 0)[0], p(0, 0)[0]
@@ -78,11 +78,11 @@ def lab_thread(left, right):
             dot(f, z, h)
         kind = "valley" if gap < 0 else "hill"
         dot(f, 0, 0, tex("Cl2"), "below right" if gap < 0 else "above left", kind)
-        c.label(f(-1, a), tex("Cl-"), pos="above left" if gap < 0 else "above", gap=5, size=FINE)
+        c.label(f(-1, a), tex("Cl-"), pos="right", gap=9, size=FINE)
         c.label(f(1, b), tex(name), pos="above left" if gap < 0 else "above", gap=6, size=FINE)
         if gap > 0:
             c.arrow(f(0, -0.04), f(0, (a + b) / 2 + 0.05), color=PUSH, width=1.6)
-            c.label(f(0, (a + b) / 4), "0.47", pos="right", gap=4, size=FINE, color=PUSH)
+            c.label(f(0.05, (a + b) / 2), "0.47", pos="below right", gap=5, size=FINE, color=PUSH)
         else:
             c.label(f(-0.02, 0.32), "0.14", pos="left", gap=3, size=FINE, color=MARK)
         c.caption = words
@@ -105,7 +105,7 @@ def data_bromine(c):
     c.point(f(-1, a), r=3.0, color="ink")
     c.point(f(0, 0), r=3.0, color="ink")
     c.label(f(-1, a), tex("Br-") + r"\ \ {-1.077}", pos="below right", gap=4, size=FINE)
-    c.label(f(0, 0), tex("Br2"), pos="above left", gap=4, size=FINE)
+    c.label(f(0, 0), tex("Br2"), pos="above", gap=15, size=FINE)
     c.segment((9.5, 4.9), (10.3, 4.9), color=ACID, width=2.0)
     c.text((10.45, 4.9), "pH 0", size=FINE, pos="right", gap=0)
     c.segment((9.5, 4.2), (10.3, 4.2), color=BASE, width=2.0, dash="dashed")

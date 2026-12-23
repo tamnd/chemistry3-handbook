@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.46pt" height="191.94pt" viewBox="0 0 365.46 191.94">
 <!-- figure i1-03-one-point-two-lines from figs/I1/i1-03-a-map-with-valleys.py, function one_point_two_lines; fig:fro-two-lines -->
-<metadata id="m3-figure">{"name": "i1-03-one-point-two-lines", "source": "figs/I1/i1-03-a-map-with-valleys.py", "function": "one_point_two_lines", "labels": ["fig:fro-two-lines"], "sha256": "182b125f9d0936097a047a8f9864eb7655882ee42eae925b587675531e3c9588", "kind": "graph", "alt": "The point of manganese(III) oxide at +3 and -0.879 volts, twice. Left, the straight line from Mn 2+ to manganese dioxide passes at -1.135, below the point: a hill. Right, the straight line from Mn 2+ to permanganate passes at -0.852, a little above the point: a valley."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-one-point-two-lines", "source": "figs/I1/i1-03-a-map-with-valleys.py", "function": "one_point_two_lines", "labels": ["fig:fro-two-lines"], "sha256": "c5be8c21febb5ab6012964e17d4e552b1b537e8a85fe755388e950b89329164d", "kind": "graph", "alt": "The point of manganese(III) oxide at +3 and -0.879 volts, twice. Left, the straight line from Mn 2+ to manganese dioxide passes at -1.135, below the point: a hill. Right, the straight line from Mn 2+ to permanganate passes at -0.852, a little above the point: a valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -228,10 +228,10 @@
 <use xlink:href="#glyph-4-1" x="74.27" y="72.806"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-4" x="87.719" y="85.282"/>
-<use xlink:href="#glyph-1-5" x="91.882" y="85.282"/>
-<use xlink:href="#glyph-1-6" x="93.852" y="85.282"/>
-<use xlink:href="#glyph-1-7" x="98.015" y="85.282"/>
+<use xlink:href="#glyph-1-4" x="61.923" y="85.282"/>
+<use xlink:href="#glyph-1-5" x="66.086" y="85.282"/>
+<use xlink:href="#glyph-1-6" x="68.056" y="85.282"/>
+<use xlink:href="#glyph-1-7" x="72.219" y="85.282"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="35.346" y="183.843"/>

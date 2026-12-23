@@ -18,8 +18,8 @@ def height_is_energy(c):
     pts = [(z, h) for z, _, h in MAPS["Cl", "acid"] if z <= 3]
     for (a, ha), (b, hb), words in zip(pts, pts[1:], (r"1 \times 1.360", r"1 \times 1.630", r"2 \times 1.673"), strict=False):
         c.path([f(a, ha), f(b, ha), f(b, hb)], color=DOWN, width=1.0, dash="dashed")
-        c.label(f(b, (ha + hb) / 2), words, pos="right", gap=4, size=FINE, color=DOWN)
-        c.label(f(a + (0.8 if a == 0 else 0.5) * (b - a), ha), rf"{b - a}\,e^-", pos="below", gap=3, size=FINE)
+        c.label(f(b, ha + (0.2 if a < 0 else 0.5) * (hb - ha)), words, pos="right", gap=4, size=FINE, color=DOWN)
+        c.label(f((a + b) / 2, ha), rf"{b - a}\,e^-", pos="below", gap=3, size=FINE)
     assert abs(2 * 1.673 + 1.630 - height("Cl", "acid", 3)) < 1e-3
     trace(f, pts)
     for z, s, v, pos in ((-1, "Cl-", "-1.360", "left"), (0, "Cl2", "0", "above left"), (1, "HClO", "1.630", "above left"), (3, "HClO2", "4.976", "above left")):
@@ -179,7 +179,7 @@ def lowest_is_best(left, right):
         trace(f, [(z, h) for z, _, h in pts])
         low = min(pts, key=lambda t: t[2])
         c.circle(f(low[0], low[2]), 0.3, fill="none", color=WRONG, width=1.4)
-        for (z, s, h), pos, v in zip(pts, ("above right", "below left" if e == 0 else "above right", "above" if e == 0 else "below"), (None, v2, v3), strict=True):
+        for (z, s, h), pos, v in zip(pts, ("above right", "below left" if e == 0 else "above right", "above" if e == 0 else "below left"), (None, v2, v3), strict=True):
             dot(f, z, h, tex(s) + (rf"\ {v:.3f}" if v else ""), pos, gap=8 if z == low[0] else 4)
         c.caption = words
 
