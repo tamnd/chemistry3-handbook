@@ -1,0 +1,64 @@
+symbol,weight_1869,doubt,oxide,hydrogen,word
+H,1,,,,lightest gas
+Li,7,,Li2O,,"soft, wild"
+Be,9.4,,BeO,,light metal
+B,11,,B2O3,3,dark solid
+C,12,,CO2,4,coal
+N,14,,N2O5,3,lazy gas
+O,16,,,2,feeds fire
+F,19,,,1,nobody has it
+Na,23,,Na2O,,"soft, wild"
+Mg,24,,MgO,,light metal
+Al,27.4,,Al2O3,,light metal
+Si,28,,SiO2,4,in sand
+P,31,,P2O5,3,burns
+S,32,,SO3,2,yellow solid
+Cl,35.5,,Cl2O7,1,green gas
+K,39,,K2O,,"soft, wild"
+Ca,40,,CaO,,in lime
+Ti,50,,TiO2,,hard metal
+V,51,,V2O5,,hard metal
+Cr,52,,CrO3,,bright salts
+Mn,55,,Mn2O7,,bright salts
+Er,56,symbol,ErO,,rare earth
+Fe,56,,FeO3,,rusts
+Ni,59,,Ni2O3,,green salts
+Co,59,,CoO2,,pink salts
+Y,60,symbol,YO,,rare earth
+Cu,63.4,,CuO,,red metal
+Zn,65.2,,ZnO,,melts easily
+As,75,,As2O5,3,"grey, brittle"
+In,75.6,symbol,InO,,soft metal
+Se,79.4,,SeO3,2,red or grey
+Br,80,,Br2O7,1,brown liquid
+Rb,85.4,,Rb2O,,"soft, wild"
+Sr,87.6,,SrO,,white earth
+Zr,90,,ZrO2,,hard metal
+Ce,92,,CeO,,rare earth
+La,94,,LaO,,rare earth
+Nb,94,,Nb2O5,,hard metal
+Di,95,,DiO,,rare earth
+Mo,96,,MoO3,,hard metal
+Rh,104.4,,RhO3,,noble metal
+Ru,104.4,,RuO4,,noble metal
+Pd,106.6,,PdO2,,noble metal
+Ag,108,,Ag2O,,white metal
+Cd,112,,CdO,,melts easily
+U,116,,U2O3,,yellow salts
+Th,118,mass,ThO,,rare earth
+Sn,118,,SnO2,,soft metal
+Sb,122,,Sb2O5,3,"grey, brittle"
+I,127,,I2O7,1,violet gas
+Te,128,mass,TeO3,2,"grey, brittle"
+Cs,133,,Cs2O,,"soft, wild"
+Ba,137,,BaO,,white earth
+Ta,182,,Ta2O5,,hard metal
+W,186,,WO3,,"hard, heavy"
+Au,197,mass,Au2O3,,yellow metal
+Pt,197.4,,PtO2,,"noble, heavy"
+Ir,198,,IrO3,,"noble, heavy"
+Os,199,,OsO4,,"noble, heavy"
+Hg,200,,HgO,,liquid metal
+Tl,204,,Tl2O3,,"soft, heavy"
+Pb,207,,PbO2,,"soft, heavy"
+Bi,210,mass,Bi2O5,,brittle metal

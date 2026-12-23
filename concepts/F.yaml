@@ -1600,14 +1600,14 @@
     vi: bộ ba nguyên tố
   forms:
     en: [triads]
-  home: F6/09-the-table
+  home: F6/09-the-table/01-three-in-a-row
   prerequisites: [relative-atomic-mass]
 - id: forecast-by-neighbours
   term:
     en: forecast by neighbours
   forms:
     en: [forecasts by neighbours]
-  home: F6/09-the-table
+  home: F6/09-the-table/04-the-gap-under-aluminium
   prerequisites: [periodic-law]
 - id: synthetic-dye
   term:
