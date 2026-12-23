@@ -10,13 +10,16 @@ from _b1 import PROTEIN, RNA, STRUT, WATER, tint
 from _b1_numbers import cell_counts
 
 from chb.figlib.elements import atom
-from chb.figlib.tikz import FILL, MAIN
+from chb.figlib.tikz import BACK, FILL, MAIN
 
 COUNT = cell_counts()
 ACROSS = COUNT["across"]                         # nm: a mean protein, 4.24
 RIBOSOME = 21.0                                  # nm
 WATER_WIDTH = 0.28                               # nm: one molecule of water
+NEXT_WATER = 0.31                                # nm: from one molecule to the next in the liquid, the cube root of 0.030 nm³
 WET = "#4A90C8"                                  # the dots of water, darker than the pale blue of the areas
+
+SIDE = 50.0                                      # nm: the square of the inside that three figures show
 
 
 def scatter(n, width, height, across, seed, first=(), inside=False, gap=0.0):
@@ -35,6 +38,18 @@ def scatter(n, width, height, across, seed, first=(), inside=False, gap=0.0):
     raise ValueError(f"no room for {n} balls")
 
 
+def square_50():
+    """The square of 50 nm of the text: 35 proteins and one ribosome in a slice as thick as one protein."""
+    assert round(COUNT["protein"] / 0.9e9 * SIDE ** 2 * ACROSS) == 35
+    big = (15.0, 33.0)
+    return scatter(35, SIDE, SIDE, ACROSS, 21, first=[(*big, RIBOSOME)], inside=True), [big]
+
+
+def crossing(x, d=10.0):
+    """Seconds for a way of x µm by chance, with D = d µm²/s."""
+    return x * x / (6 * d)
+
+
 def free(x0, x1, y, holes):
     """The pieces of the line at the height y from x0 to x1 that are outside the round holes (x, y, radius)."""
     cuts = sorted((a - math.sqrt(r * r - (y - b) ** 2), a + math.sqrt(r * r - (y - b) ** 2)) for a, b, r in holes if abs(y - b) < r)
@@ -46,13 +61,17 @@ def free(x0, x1, y, holes):
     return [(p, q) for p, q in [*out, (at, x1)] if q - p > 1e-6 and p < x1]
 
 
-def wet(c, x0, y0, x1, y1, step, holes=(), colour=WET, part=0.8):
+def wet(c, x0, y0, x1, y1, step, holes=(), colour=WET, part=0.8, disc=None):
     """Water as dots, one for each molecule of a layer: rows of the distance step in centimetres, every second row moved by half
-    a step. Holes stay empty. A dot has the width part times step."""
+    a step. Holes stay empty, and with disc = (x, y, radius) all outside of this circle too. A dot has the width part times step."""
     c.pad = 0.0                                       # one unit of the canvas is one centimetre, as the dash needs it
     row, y, k = step * math.sqrt(3) / 2, y0 + step / 2, 0
     while y < y1 - 0.3 * step:
-        for p, q in free(x0 + step / 2, x1 - step / 2, y, [(a, b, r + step / 2) for a, b, r in holes]):
+        left, right = x0 + step / 2, x1 - step / 2
+        if disc:
+            half = math.sqrt(max((disc[2] - step / 2) ** 2 - (y - disc[1]) ** 2, 0))
+            left, right = max(left, disc[0] - half), min(right, disc[0] + half)
+        for p, q in free(left, right, y, [(a, b, r + step / 2) for a, b, r in holes]):
             start = x0 + step / 2 + (k % 2) * step / 2
             p = start + math.ceil((p - start) / step - 1e-9) * step
             if p <= q:
@@ -67,6 +86,39 @@ def bar(c, x, y, length, words):
     for a in (x, x + length):
         c.segment((a, y - 0.09), (a, y + 0.09), width=1.4)
     c.text((x + length + 0.12, y), STRUT + words, pos="right", gap=0)
+
+
+def frame(c, x, y, w, h, fill=None, color="ink", width=1.0, layer=MAIN):
+    """A rectangle with its lower left corner at (x, y)."""
+    c.polygon([(x, y), (x + w, y), (x + w, y + h), (x, y + h)], fill=fill, color=color, width=width, layer=layer)
+
+
+def crowd(c, x, y, scale, side, proteins, ribosomes=(), dots=True, solid=True, across=ACROSS):
+    """A square piece of the inside of a cell: proteins, ribosomes and water between them, all in nanometres times scale."""
+    frame(c, x, y, side * scale, side * scale, fill="#EEF5FB", color=None, layer=BACK)
+    holes = [(x + scale * a, y + scale * b, across / 2 * scale) for a, b in proteins] + [(x + scale * a, y + scale * b, RIBOSOME / 2 * scale) for a, b in ribosomes]
+    if solid:
+        for a, b, r in holes[:len(proteins)]:
+            ball(c, a, b, r)
+        for a, b in ribosomes:
+            ribosome(c, x + scale * a, y + scale * b, scale)
+    if dots:
+        wet(c, x, y, x + side * scale, y + side * scale, NEXT_WATER * scale, holes if solid else (), part=WATER_WIDTH / NEXT_WATER)
+    frame(c, x, y, side * scale, side * scale)
+
+
+def protons(n, length, wide, seed=2, edge=0.18):
+    """n places inside a rod with round ends, its middle at (0, 0), not too near to each other."""
+    rng = np.random.default_rng(seed)
+    r, h, out = wide / 2, length / 2 - wide / 2, []
+    least = 0.62 * math.sqrt(length * wide / 34)
+    for _ in range(100000):
+        if len(out) == n:
+            return out
+        x, y = rng.uniform(-length / 2, length / 2), rng.uniform(-r, r)
+        if math.hypot(max(abs(x) - h, 0), y) < r - edge and all(math.hypot(x - a, y - b) > least for a, b in out):
+            out.append((x, y))
+    raise ValueError(f"no room for {n} protons")
 
 
 def ball(c, x, y, r, colour=PROTEIN, k=0.55, width=0.6, layer=MAIN):
@@ -122,4 +174,5 @@ def lipid(c, x, y, up=True, head=0.09, tail=0.42, colour=None, width=1.1):
     c.circle((x, y), head, n=24, fill=colour or LIPID, color=None)
 
 
-__all__ = ["ACROSS", "COUNT", "RIBOSOME", "WATER", "WATER_WIDTH", "WET", "ball", "bar", "free", "lipid", "ribosome", "rod", "scatter", "water", "wavy", "wet"]
+__all__ = ["ACROSS", "COUNT", "NEXT_WATER", "RIBOSOME", "SIDE", "WATER", "WATER_WIDTH", "WET", "ball", "bar", "crossing", "crowd", "frame", "free", "lipid", "protons", "ribosome", "rod", "scatter", "square_50",
+           "water", "wavy", "wet"]
