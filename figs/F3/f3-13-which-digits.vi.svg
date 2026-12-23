@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.47pt" height="160.16pt" viewBox="0 0 336.47 160.16">
 <!-- figure f3-13-which-digits from figs/F3/f3-13-which-digits.py, function which_digits; fig:con-which-digits -->
-<metadata id="m3-figure">{"name": "f3-13-which-digits", "source": "figs/F3/f3-13-which-digits.py", "function": "which_digits", "labels": ["fig:con-which-digits"], "sha256": "947b5804d0b99b351aa10ee094a2483eefe7f5f82beda3af9e2842ee5f8f9324", "kind": "graph", "sidecar": "921131e866064fe81699856b105d431e37da5f83809121ef0edbff9b521904c5", "alt": "Bars on a scale where each step is a factor of ten. The gas constant cut to 8 is wrong by 4 percent, to 8.3 by 0.17 percent, to 8.31 by 0.05 percent, to 8.314 by 6 parts in a hundred thousand and to 8.3145 by 5 parts in a million. Lines mark 1 percent for kitchen work, 0.1 percent for good glass and 0.01 percent for a good balance."}</metadata>
+<metadata id="m3-figure">{"name": "f3-13-which-digits", "source": "figs/F3/f3-13-which-digits.py", "function": "which_digits", "labels": ["fig:con-which-digits"], "sha256": "947b5804d0b99b351aa10ee094a2483eefe7f5f82beda3af9e2842ee5f8f9324", "kind": "graph", "sidecar": "bf789d3f02a791424823929238841eb5d4606cac8d088183f75e8bcc78cbbe0b", "alt": "Bars on a scale where each step is a factor of ten. The gas constant cut to 8 is wrong by 4 percent, to 8.3 by 0.17 percent, to 8.31 by 0.05 percent, to 8.314 by 6 parts in a hundred thousand and to 8.3145 by 5 parts in a million. Lines mark 1 percent for kitchen work, 0.1 percent for good glass and 0.01 percent for a good balance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
