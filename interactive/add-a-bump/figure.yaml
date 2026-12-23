@@ -1,0 +1,43 @@
+# Q1, chapter 9. The lowest level of a box of 1 nm with a bump in its middle tenth, in first order and exactly, in eV.
+# The still picture is figs/Q1/q1-09-add-a-bump.py.
+inputs:
+  - key: h
+    label: {en: "Height of the bump, <var>h</var>, in eV", vi: "Chiều cao của gờ, <var>h</var>, theo eV"}
+    min: -1
+    max: 2
+    step: 0.05
+    start: 1
+readout:
+  - key: first
+    label: {en: "First order", vi: "Bậc một"}
+    unit: "eV"
+    digits: 3
+  - key: right
+    label: {en: "Right answer", vi: "Đáp số đúng"}
+    unit: "eV"
+    digits: 3
+  - key: miss
+    label: {en: "Right answer minus first order", vi: "Đáp số đúng trừ bậc một"}
+    unit: "meV"
+    digits: 1
+say:
+  flat:
+    en: "The floor is flat. There is nothing to compute."
+    vi: "Sàn phẳng. Không có gì để tính."
+  bump:
+    en: "The cloud leaves the bump a little. So the level rises less than the first order says."
+    vi: "Đám mây tránh gờ một chút. Vì vậy mức năng lượng tăng ít hơn bậc một nói."
+  hole:
+    en: "The cloud slides into the hole a little. So the level falls more than the first order says."
+    vi: "Đám mây trượt vào hố một chút. Vì vậy mức năng lượng giảm nhiều hơn bậc một nói."
+# The first order is h times 0.1 + sin(0.1 pi)/pi = 0.198363. The right answers are from another way of computing: the matrix of the box
+# with 400 of its functions, in figs/Q1/q1-09-add-a-bump.py with 160.
+checks:
+  - in: {h: 1}
+    out: {first: 0.1983631643083466, right: 0.18080596449204467, miss: -17.55719981630194, say: bump}
+  - in: {h: -1}
+    out: {first: -0.1983631643083466, right: -0.21752919662947517, miss: -19.16603232112857, say: hole}
+  - in: {h: 2}
+    out: {first: 0.3967263286166932, right: 0.33000336197365054, miss: -66.72296664304267, say: bump}
+  - in: {h: 0}
+    out: {first: 0, right: 0, miss: 0, say: flat}

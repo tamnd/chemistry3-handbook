@@ -1,0 +1,7 @@
+"fast part": "phần nhanh"
+"slow part": "phần chậm"
+"at rest": "đứng yên"
+"the flask": "cái bình"
+"start": "lúc đầu"
+"10 min": "10 phút"
+"Two rows of bars for A, B and C. At the start the fast part has 100, minus 133 and 33, the slow part 0, 133 and minus 133, and the part at rest 0, 0 and 100. Their sum is 100, 0, 0. After 10 minutes the fast part has 13.5, minus 18 and 4.5, the slow part 0, 80.9 and minus 80.9, the part at rest is the same, and the sum is 13.5, 62.8 and 23.6.": "Hai hàng gồm các thanh cho A, B và C. Lúc đầu, phần nhanh có 100; âm 133 và 33, phần chậm có 0; 133 và âm 133, và phần đứng yên có 0; 0 và 100. Tổng của chúng là 100; 0; 0. Sau 10 phút, phần nhanh có 13,5; âm 18 và 4,5, phần chậm có 0; 80,9 và âm 80,9, phần đứng yên vẫn thế, và tổng là 13,5; 62,8 và 23,6."
