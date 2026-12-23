@@ -22,13 +22,13 @@ say:
   line:
     en: "More pull, a thinner cloud, less shielding: the signal walks to the left."
     vi: "Kéo mạnh hơn, đám mây mỏng hơn, chắn ít hơn: tín hiệu đi sang trái."
-# By hand from the least squares line through (2.66, 2.2), (2.96, 2.7), (3.16, 3.0) and (3.98, 4.3): 1.585315 x - 2.007155.
+# By hand from the least squares line through (2.66, 2.2), (2.96, 2.7), (3.16, 3.0) and (3.98, 4.3): 1.585314977055 x - 2.007154776804.
 checks:
   - in: {pull: 2.54}
-    out: {shift: 2.019545, say: carbon}
+    out: {shift: 2.019545264914, say: carbon}
   - in: {pull: 3.16}
-    out: {shift: 3.002441, say: line}
+    out: {shift: 3.002440550688, say: line}
   - in: {pull: 3.44}
-    out: {shift: 3.446329, say: oxygen}
+    out: {shift: 3.446328744264, say: oxygen}
   - in: {pull: 4}
-    out: {shift: 4.334105, say: line}
+    out: {shift: 4.334105131414, say: line}

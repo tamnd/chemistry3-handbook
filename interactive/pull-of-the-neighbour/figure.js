@@ -2,7 +2,7 @@
 chbFigure("pull-of-the-neighbour", (function () {
 
   var W = 460, H = 250, L = 40, R = 430, AX = 212, BLUE = "#1D4ED8", TEAL = "#0F766E", ORANGE = "#B45309", RED = "#BE123C";
-  var SLOPE = 1.585314977, START = -2.007154777;                          // the straight line through the four points
+  var SLOPE = 1.5853149770547, START = -2.0071547768043;                          // the straight line through the four points
   var KNOWN = [["I", 2.66, 2.2], ["Br", 2.96, 2.7], ["Cl", 3.16, 3.0], ["F", 3.98, 4.3]];
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
