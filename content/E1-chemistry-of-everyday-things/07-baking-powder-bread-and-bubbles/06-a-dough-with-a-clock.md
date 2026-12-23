@@ -20,7 +20,7 @@ You need wheat flour, dry yeast, a pinch of sugar, warm water, a pocket scale th
 - **This dough is no food, before and after the lab.** Raw flour looks clean, but it is as raw as an egg. The grain comes from a field and can carry bacteria, and grinding does not kill them. Only cooking does [@fdaflour2024]. So nobody eats or tastes the flour or the dough, and this dough is not baked either. Write "lab, not food" on both jars.
 - **No child under six.** Small children put their hands in their mouths after they touched a dough.
 - **No pets in the room.** Raw dough with yeast is dangerous for animals [@fdapet2023]. A dog that has eaten some of it needs a vet at once.
-- **Wear** safety glasses, you and the adult, from the first spoon of flour to the wiped table. A jar can fall and break, and flour dust stings in the eye.
+- **Wear:** safety glasses, you and the adult, from the first spoon of flour to the wiped table. A jar can fall and break, and flour dust stings in the eye.
 - **Keep each jar open.** The yeast goes on making gas. Behind a lid, under a tight film or in a closed bag the pressure climbs until something bursts.
 - **Warm water, not hot:** 40 °C, and never above 50 °C. An adult takes it from the tap, reads the thermometer and pours.
 - **Keep the dust down.** Spoon the flour slowly, and have no flame in the room. Flour in the air can burn, and it is bad for the lungs.
@@ -36,7 +36,7 @@ You need wheat flour, dry yeast, a pinch of sugar, warm water, a pocket scale th
 1. Stick a strip of tape up the wall of each jar, from the foot to the rim. Write "room" on one and "bath" on the other, and "lab, not food" on both.
 2. Weigh 70 g of warm water, 40 °C, into the box. Add 2 g of yeast and 2 g of sugar, stir, and wait for five minutes.
 3. Add 100 g of flour with a spoon. Stir and press for five minutes, until the dough is smooth and one lump.
-4. Weigh the dough and cut it into two halves of the same mass. Press each half flat into its jar with the spoon, so that no large hole stays at the bottom.
+4. Weigh the dough and cut it with the spoon into two halves of the same mass. Press each half flat into its jar with the spoon, so that no large hole stays at the bottom.
 5. Pour 400 mL of warm water, 40 °C, into the bowl. Stand the jar "bath" in it. The other jar stands beside the bowl on the table. Neither of them has a lid.
 6. Draw the first mark on both tapes at the height of the dough, as in @fig:bak-lab-dough-ruler. Start the clock.
 7. Every 15 minutes, for an hour and a half: draw a mark on both tapes, and read the temperature of the air and of the bath. Do not refill the bath. It cools, and you write down how it cools.

@@ -29,7 +29,7 @@ In the last row the oven has no helper, so the gas is half. One sentence about w
 
 ::: lab lab:bak-recipe (Does this recipe have enough gas?) {kind=activity materials=none}
 
-On the table there is paper and nothing else, so you need no safety glasses.
+On the table there is paper and nothing else, so nothing can splash or break.
 
 1. Write your four recipes into the same table.
 2. For each one, write one sentence about what is left in the cake.
