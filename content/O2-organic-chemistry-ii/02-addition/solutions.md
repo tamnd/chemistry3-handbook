@@ -165,44 +165,50 @@ In line 2 you walk the other way. Both $\ce{OCH3}$ groups leave as methanol, and
 1\. A ring of five and a ring of six. 2. One at the end; the one in the middle. 3. The ring of five has a hand. Three molecules in all.
 :::
 
-::: solution exr:add-two-rings-from-one
-*Hint:* a ring has the carbon atom of acetone, two oxygen atoms, and the carbon atoms between the two OH groups that you use.
+::: hint exr:add-two-rings-from-one
+A ring has the carbon atom of acetone, two oxygen atoms, and the carbon atoms between the two OH groups that you use.
+:::
 
+:::: solution exr:add-two-rings-from-one
 1. Neighbours, OH at carbon atoms 1 and 2, give a ring with two oxygen atoms and three carbon atoms: five. The two ends, OH at 1 and 3, give a ring with two oxygen atoms and four carbon atoms: six.
 2. In the ring of five a $\ce{CH2OH}$ group is left over, and in the ring of six the OH group in the middle.
 3. In the ring of five the middle carbon atom of the old glycerol has four different neighbours, so there are two mirror images. The ring of six has a mirror plane through the middle carbon atom and the carbon atom of acetone. So there are three molecules: two hands of one, and one of the other. @fig:add-answer-rings has them.
 4. A proton goes on one ring oxygen, and the ring opens at the acetone carbon atom, move L. Now another OH group of the same molecule comes in, move A. In water the acetone could also leave altogether.
 5. For each molecule of the ring of six you draw three with the ring of five. If you want to be exact, half of these three have one hand and half the other, so a good box has two and six.
-:::
 
 ::: figure fig:add-answer-rings {fig=o2-02-answer-two-acetals width=1}
 For @exr:add-two-rings-from-one. The atoms of the old acetone are drawn in one colour and those of glycerol in another.
 :::
+::::
 
 ::: answer exr:add-bottom-of-the-curve
 2\. Between pH 5.5 and 6.0. 3. pH 3.7 for the acid and 7.8 for the base.
 :::
 
-::: solution exr:add-bottom-of-the-curve
-*Hint:* the product of the two parts that depend on $h$ does not depend on $h$.
+::: hint exr:add-bottom-of-the-curve
+The product of the two parts that depend on $h$ does not depend on $h$.
+:::
 
+:::: solution exr:add-bottom-of-the-curve
 1. Let $p = k_+ h$ and $q = k_- w/h$. Then $p\,q = k_+ k_- w$ is fixed. Now $p + q = (\sqrt{p} - \sqrt{q})^2 + 2\sqrt{p\,q}$, and the square is smallest when it is zero. So $p = q$, which means $k_+ h = k_- w/h$ and $h^2 = k_- w/k_+$. With a derivative you get the same: $k_+ - k_- w/h^2 = 0$.
 2. For 100: $h = \sqrt{100 \times 10^{-14}} = 10^{-6}$, so the pH is 6.0. For 1,000: $h = 10^{-5.5}$, so it is 5.5.
 3. The acid: $5{,}000\,h = 1$, so $h = 2.0 \times 10^{-4}$ and the pH is 3.7. The base: $k_- = 1.5 \times 10^6$, so $w/h = 6.7 \times 10^{-7}$, and the pH is $14 - 6.18 = 7.8$.
 4. @fig:add-answer-curve has the curve. Between pH 4.5 and 7 it is almost flat, because water does the work there. At the bottom the acid and the base together add only 1.7 % to the part of water. Outside, the curve rises by a factor of ten for each unit of pH. So "the slowest pH" is a place in a wide valley and not a sharp point.
-:::
 
 ::: figure fig:add-answer-curve {fig=o2-02-answer-bottom-of-the-curve width=1}
 For @exr:add-bottom-of-the-curve. The three parts as thin lines and their sum as a thick one.
 :::
+::::
 
 ::: answer exr:add-share-of-an-acetal
 3\. $a = 0.60$. 4. 1.2 % and 90 %. 5. For those with much water.
 :::
 
-::: solution exr:add-share-of-an-acetal
-*Hint:* start with the ratio acetal over ethanal.
+::: hint exr:add-share-of-an-acetal
+Start with the ratio acetal over ethanal.
+:::
 
+::: solution exr:add-share-of-an-acetal
 1. The law of mass action in shares of molecules is $K = (\text{acetal}/\text{ethanal}) \times (1 - a)/a^2$. So the ratio is $r = K a^2/(1 - a)$, and $s = r/(1 + r)$ as in @law:add-share. Multiply above and below by $1 - a$.
 2. At $a = 0$ there is no ethanol, and $s = 0$. At $a = 1$ there is no water, and $s = K/K = 1$: every molecule is acetal in the end.
 3. $s = 1/2$ means $K a^2 = 1 - a$, or $1.1\,a^2 + a - 1 = 0$. So $a = (-1 + \sqrt{1 + 4.4})/2.2 = 0.60$.
@@ -214,9 +220,11 @@ For @exr:add-bottom-of-the-curve. The three parts as thin lines and their sum as
 About $6 \times 10^{16}$, some seven million for each person.
 :::
 
-::: solution exr:add-free-molecules
-*Hint:* first the amount in mol, then the share, then the number of molecules in a mole.
+::: hint exr:add-free-molecules
+First the amount in mol, then the share, then the number of molecules in a mole.
+:::
 
+::: solution exr:add-free-molecules
 In 0.200 L there are $2 \times 10^{-4}$ mol. One of 2,001 has C=O, which is $1.0 \times 10^{-7}$ mol. Times $6.02 \times 10^{23}$ this gives $6 \times 10^{16}$ molecules. With about 8 billion people it is some 7 million for each. The other constant of @exr:add-share-and-heat, 1,271, gives $9 \times 10^{16}$, so the estimate is good to a factor of two.
 
 "C=O is gone" is a sentence about a share. An instrument that needs one percent sees nothing. A reagent that takes C=O still finds an enormous number of them, and the balance makes new ones.
@@ -226,9 +234,11 @@ In 0.200 L there are $2 \times 10^{-4}$ mol. One of 2,001 has C=O, which is $1.0
 1\. 1,000 and 700. 2. 1,200 and 840. 3. The numbers are off by 0.1 to 2.6 kJ/mol.
 :::
 
-::: solution exr:add-predict-a-neighbour
-*Hint:* a factor in the constant is a sum in the energy.
+::: hint exr:add-predict-a-neighbour
+A factor in the constant is a sum in the energy.
+:::
 
+::: solution exr:add-predict-a-neighbour
 1. $2.0/0.0020 = 1{,}000$, and $1.4/0.0020 = 700$.
 2. $1.2 \times 1{,}000 = 1{,}200$, and $1.2 \times 700 = 840$.
 3. For 2-oxopropanal: $2.479 \times \ln(1{,}270/1{,}200) = 0.1$ and $2.479 \times \ln(2{,}700/1{,}200) = 2.0$ kJ/mol. For the acid: $2.479 \times \ln(300/840) = -2.6$ and $2.479 \times \ln(1{,}100/840) = +0.7$ kJ/mol. Your numbers lie between the measured ones in both cases. The scatter of the measurements is larger than the error of the idea.
@@ -239,9 +249,11 @@ In 0.200 L there are $2 \times 10^{-4}$ mol. One of 2,001 has C=O, which is $1.0
 2\. It is needed but not enough. 3. The cation after move L. 4. A forgotten proton, or a negative ion that was drawn in an acid.
 :::
 
-::: solution exr:add-charge-in-each-frame
-*Hint:* the charge of a field is the number of protons in all nuclei minus the number of all electrons.
+::: hint exr:add-charge-in-each-frame
+The charge of a field is the number of protons in all nuclei minus the number of all electrons.
+:::
 
+::: solution exr:add-charge-in-each-frame
 1. An arrow moves a pair from one place in the field to another. No nucleus and no electron leaves the field. So the sum of the nuclei and the sum of the electrons stay, and their difference, the charge, stays too. It is true for one arrow, and so for each step with two arrows, and for seven steps one after the other. At the start the charge is that of $\ce{CH3CH2OH2+}$, +1.
 2. The count tests only that nothing was lost. It does not test if the step is possible. A frame in which water gives its pair to the *oxygen* atom of C=O with a proton has the right charge and is wrong, as in @exr:add-judge-three. So is one in which an ion $\ce{RO-}$ meets a particle with two plus signs.
 3. The charge sits on oxygen in each frame. Only in the cation of step 5 there are two drawings, one with the plus sign on carbon and one with it on oxygen.

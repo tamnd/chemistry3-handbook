@@ -15,7 +15,7 @@ Write down your guess: how many of the cards will you put in the right place at 
 @fig:add-lab-cards has eight particles with the letters a to h. The start is ethanal, and the end is its acetal with ethanol. Six of the eight stand between the start and the end. The two others are jokers: they never appear in a flask with a strong acid.
 
 ::: figure fig:add-lab-cards {fig=o2-02-lab-six-cards width=1}
-Eight particles in no order. Ethanol, water and the acid are left out, because you have to add them yourself.
+Eight particles in no order. The acid and the small molecules that come in or go out are left out, because you have to add them yourself.
 :::
 
 1. Tear the sheet into eight slips and write one letter on each. Beside the letter write the charge of the particle, and how many bonds go from the old C=O carbon atom to oxygen. A double line counts as two.
