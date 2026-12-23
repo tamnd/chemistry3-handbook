@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="255.67pt" viewBox="0 0 302.5 255.67">
 <!-- figure q1-01-problem-iron-with-one-electron from figs/Q1/q1-01-problem-iron-with-one-electron.py, function iron; fig:col-problem-iron -->
-<metadata id="m3-figure">{"name": "q1-01-problem-iron-with-one-electron", "source": "figs/Q1/q1-01-problem-iron-with-one-electron.py", "function": "iron", "labels": ["fig:col-problem-iron"], "sha256": "c354f36c68405920ef6fb1013e27d6acbc9ad19b70c94b63d38bf3ca263a37f6", "kind": "graph", "sidecar": "cd97995aefcd308773b0a69d355ca83adc61cd6c54b9370644894e54c67fe150", "alt": "Two graphs against the square of the charge from 0 to 700. Above, six points up to 9278 electronvolts lie on a line through zero. Below, the difference between the points and the line grows from zero to 80 electronvolts at iron, faster and faster."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-problem-iron-with-one-electron", "source": "figs/Q1/q1-01-problem-iron-with-one-electron.py", "function": "iron", "labels": ["fig:col-problem-iron"], "sha256": "f9d9f6851dd359e088b98fb02d3d7b3eae939d9e18de8ff4392291d3a79f6bf1", "kind": "graph", "sidecar": "cd97995aefcd308773b0a69d355ca83adc61cd6c54b9370644894e54c67fe150", "alt": "Two graphs against the square of the charge from 0 to 700. Above, six points up to 9278 electronvolts lie on a line through zero. Below, the difference between the points and the line grows from zero to 80 electronvolts at iron, faster and faster."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,11 +181,13 @@
 <use xlink:href="#glyph-0-0" x="35.85" y="70.472"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="21.05" y="30.795"/>
-<use xlink:href="#glyph-0-0" x="24.75" y="30.795"/>
-<use xlink:href="#glyph-0-0" x="28.45" y="30.795"/>
-<use xlink:href="#glyph-0-0" x="32.15" y="30.795"/>
-<use xlink:href="#glyph-0-0" x="35.85" y="30.795"/>
+<use xlink:href="#glyph-0-5" x="19.724" y="30.795"/>
+<use xlink:href="#glyph-0-0" x="23.424" y="30.795"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="28.445" y="30.795"/>
+<use xlink:href="#glyph-0-0" x="32.145" y="30.795"/>
+<use xlink:href="#glyph-0-0" x="35.845" y="30.795"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="47.63" y="15.644"/>
