@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Mỗi dòng cho nghĩa dễ hiểu của một từ và mục giải thích từ ấy. Trong ngoặc là từ tiếng Anh, để bạn tra sách nước ngoài. Nghĩa ở đây giúp bạn nhớ lại. Muốn có nghĩa chính xác, hãy mở mục ghi ở cột cuối. Những từ của Tập P1, như nguyên tử, ion hay mol, không có trong danh sách này.
 
-## A đến C
+## A đến B
 
 | Từ | Nghĩa của nó | Đọc ở |
 | ---------------- | ------------------------------------------ | -------- |
@@ -22,6 +22,11 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và mục giải thích từ
 | Anti, gauche, syn | Ba vị trí của hai đầu một mạch bốn nguyên tử, ở 180°, ở 60° và ở 0° | @sec:dep-staggered |
 | Benzyl | Nhánh gồm một vòng benzene và thêm một carbon, và carbon này nối với phần còn lại | @sec:rin-parent |
 | Bộ số thấp hơn (lower set) | Trong hai bộ số chỉ vị trí, bộ có số nhỏ hơn ở chỗ đầu tiên mà hai bộ khác nhau | @sec:chn-difference |
+
+## C
+
+| Từ | Nghĩa của nó | Đọc ở |
+| ---------------- | ------------------------------------------ | -------- |
 | Cách viết một dòng (line notation) | Cách ghi một phân tử thành một dòng gồm những kí tự thông thường | @sec:smi-start |
 | Che khuất (eclipsed) | Khi nhìn dọc một liên kết, các vạch phía sau nấp sau các vạch phía trước | @sec:dep-staggered |
 | Chỉ số (subscript) | Con số nhỏ đứng sau một kí hiệu; nó đếm số nguyên tử | @sec:sym-front |
