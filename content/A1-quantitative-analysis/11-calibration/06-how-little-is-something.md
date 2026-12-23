@@ -83,7 +83,7 @@ $$ \frac{960 + 180 + 20 + 1}{59{,}049} = \frac{1161}{59{,}049} = 0.020 . $$
 
 *So?* Luck does it in 2 of 100 cases. With six right answers it would be 8 of 100, and most people would not call this proof.
 
-*Is it sensible?* On the mean, luck gives 3.3 right answers in ten rounds. Seven is twice as much.
+*Is it sensible?* On average, luck gives 3.3 right answers in ten rounds. Seven is twice as much.
 :::
 
 You see that the eye gets the same treatment as the instrument. There is a blank, there is a line that you draw *before* you begin, and there is a stated chance of a false alarm. In @sec:cal-drop-question you do the test yourself.

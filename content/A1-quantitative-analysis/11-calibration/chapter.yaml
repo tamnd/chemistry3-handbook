@@ -1,0 +1,7 @@
+title: Calibration
+budget: 48
+concepts: [calibration-line, standard-addition, matrix-effect, detection-limit, internal-standard]
+figures: [a1-11-opening-two-lines, a1-11-look-here-first, a1-11-five-standards-and-a-blank, a1-11-three-views-standards, a1-11-order-by-chance, a1-11-one-big-dilution-or-many, a1-11-place-the-points, a1-11-bracket-not-reach, a1-11-check-plan-the-points, a1-11-line-and-its-arch, a1-11-take-the-line-away, a1-11-three-patterns, a1-11-same-r2-four-sets, a1-11-line-or-square, a1-11-check-which-pattern, a1-11-read-back, a1-11-bar-with-a-waist, a1-11-more-points-or-more-readings, a1-11-numbers-of-the-bar, a1-11-check-read-back, a1-11-soup-dims-the-light, a1-11-why-the-slope-changes, a1-11-shift-or-tilt, a1-11-one-known-addition, a1-11-check-shift-or-tilt, a1-11-run-back-to-zero, a1-11-additions-slider, a1-11-what-additions-cannot-mend, a1-11-runner-at-your-side, a1-11-ratio-stays, a1-11-check-which-way, a1-11-blank-has-a-width, a1-11-where-to-draw-the-line, a1-11-three-zones, a1-11-eye-against-instrument, a1-11-not-found-is-not-zero, a1-11-check-report-it, a1-11-error-r2-is-a-mark, a1-11-lab-additions-setup, a1-11-lab-additions-line, a1-11-lab-three-glasses, a1-11-lab-luck-table, a1-11-data-lab-pontius, a1-11-problem-additions, a1-11-problem-lie-eleven, a1-11-problem-funnel, a1-11-answer-additions, a1-11-summary-choose-a-ruler]
+sources: [domenech2010, fdaq2r22024, harveylimit2026, harveystd2026, nistloadcell2012, poisoncontrolbattery2026, wikipediainternalstandard2026, wikipediastandardaddition2026]
+sims: []
+data: [pontius]
