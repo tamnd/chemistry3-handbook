@@ -64,7 +64,7 @@ $3.1\times10^{-10}$, $2.2\times10^{-5}$ and $4.7\times10^{-5}$. The mass of the 
 
 ::: solution exr:con-relative
 Put the digits of the brackets under the last digits of the number. For the electron
-$$ \frac{0.0000000028}{9.1093837139} = 3.1\times10^{-10}, $$
+$$ \frac{\qty{0.0000000028}{}}{\qty{9.1093837139}{}} = \qty{3.1e-10}{}, $$
 for $G$ it is $0.00015/6.67430 = 2.2\times10^{-5}$, and for copper $0.003/63.546 = 4.7\times10^{-5}$. Then $4.7\times10^{-5}/3.1\times10^{-10} = 1.5\times10^{5}$.
 
 *Look back.* The bracket of copper is not of the same kind. It is half the width of a range. For a standard uncertainty you divide it by $\sqrt{3}$, and it is $2.7\times10^{-5}$, nearly the same as for $G$.
@@ -110,11 +110,11 @@ $2.1525641\times10^{25}$ atoms, $2.1\times10^{21}$ fewer than the first ball. $N
 
 ::: solution exr:con-second-ball
 With @eq:con-atoms, $a_\mathrm{Si}^3 = (\qty{5.430996166e-8}{cm})^3 = \qty{1.60191139e-22}{cm^3}$, and
-$$ N = \frac{8\times431.0271095}{1.60191139\times10^{-22}} = 2.1525641\times10^{25}. $$
+$$ N = \frac{8\times\qty{431.0271095}{}}{\qty{1.60191139e-22}{}} = \qty{2.1525641e25}{}. $$
 The first ball has $2.1527754\times10^{25}$. The difference is $2.1\times10^{21}$, or 0.0035 mol. This is the 0.1 g by which the second ball is lighter.
 
 The amount is $\qty{1000.012550}{g}/\qty{27.976942644}{g/mol} = \qty{35.744168}{mol}$. The quotient, with all digits of the calculator, is 6.022140540. The paper has 6.022140539(84). The fixed value is higher by 0.000000221, and
-$$ \frac{0.000000221}{0.000000084} = 2.6. $$
+$$ \frac{\qty{0.000000221}{}}{\qty{0.000000084}{}} = \qty{2.6}{}. $$
 
 *Look back.* The first ball was 2.9 too low and this one 2.6. Two results that both miss by nearly three look like strong evidence against the table. They are not two witnesses. They share the X-rays, the light and the standard of mass.
 :::
@@ -143,7 +143,7 @@ About $5\times10^{18}$ atoms. The count takes 165,000 years.
 *Mass.* The same number of atoms is the same amount, 35.747677 mol. Times 28.0855 g/mol this is 1003.99 g. The ball is 3.88 g heavier, only because some of its atoms have one or two neutrons more.
 
 *Width.* The same number of cells has to fit in, so the width grows as the edge does:
-$$ \frac{543.10205}{543.09962} = 1.0000045, $$
+$$ \frac{\qty{543.10205}{}}{\qty{543.09962}{}} = \qty{1.0000045}{}, $$
 and $\qty{93.72}{mm}\times0.0000045 = \qty{0.42}{\micro m}$.
 
 *Range.* From 28.0855 to 28.084 is 0.0015, which is 53 parts in a million, or 54 mg for the ball. To the other end, 28.086, it is 18 mg. This is thousands of times more than the 6 µg with which such a ball is weighed. So nobody can find $N_\mathrm{A}$ from ordinary silicon with a number from a table.
@@ -179,7 +179,7 @@ $\varepsilon_0 = e^2/(2\alpha hc) = 8.85419\times10^{-12}$ F/m, with a relative 
 Multiply by $\varepsilon_0$ and divide by $\alpha$: $\varepsilon_0 = e^2/(2\alpha hc)$. On the right, $e$, $h$ and $c$ are exact since 2019. But $\alpha$ is a pure number. No choice of units can change it, so no vote can fix it, and it has to be measured. So $\varepsilon_0$ is measured as well. Its relative uncertainty is $0.0000000000011/0.0072973525643 = 1.5\times10^{-10}$.
 
 In numbers,
-$$ \varepsilon_0 = \frac{(1.602177\times10^{-19})^2}{2\times0.00729735\times6.62607\times10^{-34}\times2.997925\times10^{8}} = 8.85419\times10^{-12}\ \mathrm{F/m}. $$
+$$ \varepsilon_0 = \frac{(\qty{1.602177e-19}{})^2}{2\times\qty{0.00729735}{}\times\qty{6.62607e-34}{}\times\qty{2.997925e8}{}} = \qty{8.85419e-12}{}\ \mathrm{F/m}. $$
 
 *Look back.* Before 2019 $\varepsilon_0$ was exact, and $e$ and $h$ were measured. One equation joins the four constants to $\alpha$, and the doubt of $\alpha$ has to sit somewhere in it.
 :::
@@ -194,7 +194,7 @@ $$ \varepsilon_0 = \frac{(1.602177\times10^{-19})^2}{2\times0.00729735\times6.62
 *The cell.* An atom at a corner belongs to eight cells, and one on a face to two. So a cell has $8\times\frac18 + 6\times\frac12 + 4 = 8$ atoms of its own. The four that lie inside are the ones that belong to it only.
 
 *The formula.* A cell has the mass $8M/N_\mathrm{A}$ and the volume $a_\mathrm{Si}^3$:
-$$ \rho = \frac{8\times\qty{27.97694}{g/mol}}{6.022141\times10^{23}\ \mathrm{mol^{-1}}\times\qty{1.601911e-22}{cm^3}} = \qty{2.3201}{g/cm^3}. $$
+$$ \rho = \frac{8\times\qty{27.97694}{g/mol}}{\qty{6.022141e23}{}\ \mathrm{mol^{-1}}\times\qty{1.601911e-22}{cm^3}} = \qty{2.3201}{g/cm^3}. $$
 
 The ball has $1000.1107/431.0694 = 2.3201$ g/cm³. Look at what the density is in the middle picture. It is the mass of eight atoms and the size of one box, and nothing else.
 :::
