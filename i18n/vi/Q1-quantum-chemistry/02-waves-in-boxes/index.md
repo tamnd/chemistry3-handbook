@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Trên một cái bàn trắng có bốn cái cốc đứng thành hàng. Cốc nào cũng đựng một ít thuốc nhuộm tan trong alcohol. Cốc thứ nhất màu vàng. Cốc thứ hai tím đỏ rực rỡ. Cốc thứ ba xanh lam lục. Cốc thứ tư gần như nhạt hết màu, nhưng một máy ảnh hồng ngoại thấy nó đen như mực.
 
-Bạn sẽ đoán đó là bốn chất khác hẳn nhau. Thế mà bốn phân tử ấy gần như một. Hai đầu của chúng giống nhau, và giữa hai đầu là một mạch nguyên tử carbon. Ở thuốc nhuộm thứ nhất, có ba nguyên tử carbon nằm giữa hai nguyên tử nitơ (nitrogen), rồi năm, rồi bảy, rồi chín. Ngoài ra không có gì thay đổi (@fig:box-opening-four-dyes).
+Bạn sẽ đoán đó là bốn chất khác hẳn nhau. Thế mà bốn phân tử ấy gần như một. Hai đầu của chúng giống nhau, và giữa hai đầu là một mạch nguyên tử carbon (cacbon). Ở thuốc nhuộm thứ nhất, có ba nguyên tử carbon nằm giữa hai nguyên tử nitơ (nitrogen), rồi năm, rồi bảy, rồi chín. Ngoài ra không có gì thay đổi (@fig:box-opening-four-dyes).
 
 ::: figure fig:box-opening-four-dyes {fig=q1-02-opening-four-dyes width=1}
 Bốn thuốc nhuộm cùng một họ phân tử. Dưới mỗi cốc là ánh sáng mà thuốc nhuộm hấp thụ mạnh nhất, đo được [@lakehead2013, Table 7.1]. Ánh sáng cuối cùng nằm ở rìa của vùng mắt nhìn thấy. Đây là hình vẽ, không phải ảnh chụp.
