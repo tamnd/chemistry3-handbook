@@ -105,7 +105,7 @@ $36.0 \pm 0.5$ percent with the sheet, ±0.6 by steps. The sheet is right.
 
 ::: solution exr:prp-water-in-a-crystal
 With $m_0$, $m_1$ and $m_2$ for the three weighings, the share is
-$$ \frac{m_1 - m_2}{m_1 - m_0} = \frac{0.90}{2.50} = 0.360. $$
+$$ \frac{m_1 - m_2}{m_1 - m_0} = \frac{\qty{0.90}{}}{\qty{2.50}{}} = \qty{0.360}{}. $$
 Move each weighing by 0.01 g. The share moves by $+0.14$ percent for the empty crucible, $+0.25$ for the full one and $-0.40$ for the last weighing. The squares add to $0.50^2$.
 
 By steps the water has $0.014/0.90 = 1.57$ percent and the salt $0.014/2.50 = 0.57$ percent. Together this is 1.67 percent of 36.0, or 0.60. The weighing $m_1$ stands above and below the line. If it is too high, both differences are too large, and a part of this cancels in the quotient. The way by steps does not see it. The sheet has only one cell for $m_1$.

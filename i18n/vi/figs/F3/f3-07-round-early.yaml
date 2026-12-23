@@ -1,0 +1,7 @@
+"edge, cm": "cạnh, cm"
+"face, cm²": "mặt, cm²"
+"volume, cm³": "thể tích, cm³"
+"mass, g": "khối lượng, g"
+"density, g/cm³": "kh. l. riêng, g/cm³"
+"rounded to two digits after every step:": "làm tròn đến hai chữ số sau mỗi bước:"
+"Two rows of boxes for edge, face, volume, mass and density of a cube. The upper row has 1.24, 1.5376, 1.906624, 5.15 and 2.7011, and ends at 2.70. The lower row has 1.2, 1.4, 1.7, 5.2 and 3.1.": "Hai hàng ô cho cạnh, mặt, thể tích, khối lượng và khối lượng riêng của một khối lập phương. Hàng trên có 1,24; 1,5376; 1,906624; 5,15 và 2,7011, và kết thúc ở 2,70. Hàng dưới có 1,2; 1,4; 1,7; 5,2 và 3,1."

@@ -1,0 +1,14 @@
+key: shaik2021
+type: article
+authors: [Sason Shaik, David Danovich, Philippe C. Hiberty]
+title: "Valence Bond Theory: Its Birth, Struggles with Molecular Orbital Theory, Its Present State and Future Prospects"
+journal: Molecules
+volume: 26
+number: 6
+year: 2021
+pages: 1624
+doi: 10.3390/molecules26061624
+open: true
+note: "The history of the two theories by three authors who work with valence bonds. We read the parts on the first years, on the hydrogen molecule and on the dispute."
+uses:
+  Q1/11: "The years of both theories, the functions of 1949 that lean, and the sentence about the picture that is stamped in the minds of chemists."

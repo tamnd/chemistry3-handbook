@@ -1,0 +1,14 @@
+key: sax2015
+type: article
+authors: [Alexander F. Sax]
+title: "Chemical Bonding: The Orthogonal Valence-Bond View"
+journal: International Journal of Molecular Sciences
+volume: 16
+number: 4
+year: 2015
+pages: 8896-8933
+doi: 10.3390/ijms16048896
+open: true
+note: "Bonds from functions of atoms without overlap. We read the part on the hydrogen molecule, through a tool that gave us passages and not the whole page."
+uses:
+  Q1/11: "The length and the depth of the hydrogen molecule from unchanged atoms with ionic terms, 0.884 angstrom and 311.6 kJ/mol, as a check of our program."

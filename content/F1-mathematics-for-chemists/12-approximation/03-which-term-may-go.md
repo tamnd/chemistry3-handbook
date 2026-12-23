@@ -4,7 +4,7 @@ title: Which term may go?
 
 Two people compute the pH of ethanoic acid with 0.10 mol/L. They have the same equation, from @sec:pro-by-hand. With $c$ for the acid that was put in and $h$ for the oxonium, both as pure numbers of mol/L, it is
 <!-- chb:allow U003 pure numbers of mol/L and shares, and not the quantities with these letters elsewhere -->
-$$ h^2 + K_\mathrm{a}h = K_\mathrm{a}c, \qquad K_\mathrm{a} = 1.74\times10^{-5}. $$ {#eq:apx-quadratic}
+$$ h^2 + K_\mathrm{a}h = K_\mathrm{a}c, \qquad K_\mathrm{a} = \qty{1.74}{}\times10^{-5}. $$ {#eq:apx-quadratic}
 
 The first one says: "$h$ is small. So $K_\mathrm{a}h$ is tiny, and I drop it." What is left is $h^2 = K_\mathrm{a}c$, and $h = 0.00132$.
 
@@ -110,7 +110,7 @@ $$ x_\text{new} = \sqrt{K_\mathrm{a}\,(c - x_\text{old})}. $$ {#eq:apx-steps}
 ::: example ex:apx-iterate (Two steps instead of a quadratic)
 <!-- chb:allow U003 pure numbers of mol/L and shares, and not the quantities with these letters elsewhere -->
 Take $c = 0.0010$ and $K_\mathrm{a} = 10^{-4.76} = 1.7378\times10^{-5}$, with more digits so that no rounding gets in the way. The short formula gives $x_0 = 1.318\times10^{-4}$. Then
-$$ x_1 = \sqrt{1.7378\times10^{-5}\,(0.0010 - 0.0001318)} = 1.228\times10^{-4}. $$
+$$ x_1 = \sqrt{\qty{1.7378}{}\times10^{-5}\,(\qty{0.0010}{} - \qty{0.0001318}{})} = \qty{1.228}{}\times10^{-4}. $$
 Once more with this value: $x_2 = 1.2346\times10^{-4}$, and then $x_3 = 1.2342\times10^{-4}$. The quadratic gives 1.2342 as well. The first step already had an error of only half a percent.
 :::
 
