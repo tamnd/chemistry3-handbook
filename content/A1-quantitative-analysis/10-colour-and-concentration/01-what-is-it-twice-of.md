@@ -68,7 +68,7 @@ Tea in three views: what you see, what a photon meets, and what the chemist writ
 
 The coefficient $\varepsilon$ can be huge. This volume will use one yellow dye again and again. It is tartrazine, the food colour with the number E 102. The purity rules of the European Union give its strength for violet light of about 426 nm. A solution with one gram in 100 mL would have an absorbance of 530 in a cell of 1 cm [@eudirective9545]. No instrument could read this 530. If you believe @fig:bee-ruler, no photon of that light comes through. It is computed from a thin solution, and it is only a way to write down a slope. In units for the kitchen,
 
-$$ a = \frac{530}{10{,}000 \text{ mg/L} \cdot 1 \text{ cm}} = 0.053 \text{ L/(mg cm)} . $$ {#eq:bee-slope-of-yellow}
+$$ a = \frac{530}{\qty{10000}{} \text{ mg/L} \cdot 1 \text{ cm}} = \qty{0.053}{} \text{ L/(mg cm)} . $$ {#eq:bee-slope-of-yellow}
 
 So one milligram in a litre has an absorbance of 0.053 in a cell of 1 cm. That is as much as a few grains of sugar, in a full litre of water. The light loses 11 parts in 100, and you would see a pale yellow. With the molar mass of 534.37 g/mol, the molar coefficient is $\varepsilon = 0.053 \cdot 534.37 \cdot 1000 = 28{,}300$ L/(mol cm).
 

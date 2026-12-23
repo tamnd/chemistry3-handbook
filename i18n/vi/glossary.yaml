@@ -2975,6 +2975,51 @@ entries:
     home: A1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: slit
+    vi: khe
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bandwidth
+    vi: bề rộng dải
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: absorption spectrum
+    vi: phổ hấp thụ
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: detector
+    vi: đầu dò
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffraction grating
+    vi: cách tử
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cuvette
+    vi: cuvette
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: isosbestic point
+    vi: điểm đẳng quang
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: colorimeter
+    vi: máy so màu
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: methylene blue
+    vi: xanh methylene
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # A2 Structure Determination by Spectroscopy
   - en: molecular ion
     vi: ion phân tử
