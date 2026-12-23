@@ -65,7 +65,7 @@ def vessel(c, x0, y0, x1, y1):
 def meter(c, x, y, r=0.42, letter="V"):
     """A meter in a line of wire: a ring with the letter of its unit."""
     c.circle((x, y), r, width=1.0, fill="white", layer=MARK)
-    c.text((x, y), letter, layer=MARK)
+    c.text((x, y), letter)
 
 
 def measured(c, points, colour="ink", r=0.07):
