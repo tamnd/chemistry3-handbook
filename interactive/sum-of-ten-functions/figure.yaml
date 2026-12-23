@@ -1,0 +1,71 @@
+# Q1, chapter 3. A sum of the first five levels of a box of 1 nm. The shares are made normal: divided by the root of the sum of their squares.
+# By hand: shares 1 and 1 for levels 1 and 2 give (0.376 + 1.504)/2 = 0.940 eV. The tent has the shares 0.993, 0, -0.110, 0, 0.040.
+# The checks were computed a second time in Python, by integrals. The still picture is figs/Q1/q1-03-sum-of-ten-functions.py.
+inputs:
+  - key: a
+    label: {en: "Share of level 1", vi: "Phần của mức 1"}
+    min: -1
+    max: 1
+    step: 0.01
+    start: 1
+  - key: b
+    label: {en: "Share of level 2", vi: "Phần của mức 2"}
+    min: -1
+    max: 1
+    step: 0.01
+    start: 0
+  - key: c
+    label: {en: "Share of level 3", vi: "Phần của mức 3"}
+    min: -1
+    max: 1
+    step: 0.01
+    start: 0
+  - key: d
+    label: {en: "Share of level 4", vi: "Phần của mức 4"}
+    min: -1
+    max: 1
+    step: 0.01
+    start: 0
+  - key: e
+    label: {en: "Share of level 5", vi: "Phần của mức 5"}
+    min: -1
+    max: 1
+    step: 0.01
+    start: 0
+readout:
+  - key: energy
+    label: {en: "Average energy", vi: "Năng lượng trung bình"}
+    unit: "eV"
+    digits: 3
+  - key: first
+    label: {en: "Chance of level 1", vi: "Xác suất của mức 1"}
+    unit: "%"
+    digits: 1
+  - key: same
+    label: {en: "Tent in your sum (share squared)", vi: "Phần lều trong tổng (bình phương)"}
+    unit: "%"
+    digits: 2
+say:
+  none:
+    en: "All shares are zero. A function that is zero everywhere is no electron."
+    vi: "Mọi phần đều bằng không. Hàm bằng không ở khắp nơi thì không có electron."
+  level:
+    en: "One level. A measurement of the energy gives this one value, and the cloud stands still."
+    vi: "Một mức. Phép đo năng lượng luôn cho đúng giá trị này, và đám mây đứng yên."
+  tent:
+    en: "Your sum lies on the dashed tent."
+    vi: "Tổng của bạn nằm trên chiếc lều nét đứt."
+  sum:
+    en: "A sum. One measurement gives one of the levels, and the cloud moves."
+    vi: "Một tổng. Mỗi phép đo cho một trong các mức, và đám mây chuyển động."
+checks:
+  - in: {a: 1, b: 0, c: 0, d: 0, e: 0}
+    out: {energy: 0.37603, first: 100, same: 98.55342964496961, say: level}
+  - in: {a: 1, b: 1, c: 0, d: 0, e: 0}
+    out: {energy: 0.9400749999999997, first: 49.999999999999986, same: 49.27671482248479, say: sum}
+  - in: {a: 1, b: 0, c: -0.11, d: 0, e: 0.04}
+    out: {energy: 0.42618217125382263, first: 98.64851533984414, same: 99.92770392178444, say: tent}
+  - in: {a: 0.5, b: -0.5, c: 0.3, d: 0.2, e: -1}
+    out: {energy: 6.390203067484662, first: 15.337423312883432, same: 11.00681248332094, say: sum}
+  - in: {a: 0, b: 0, c: 0, d: 0, e: 0}
+    out: {energy: 0, first: 0, same: 0, say: none}
