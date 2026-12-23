@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a1-02-wash-slider from figs/A1/a1-02-wash-slider.py, function beds; fig:sep-wash-row -->
-<metadata id="m3-figure">{"name": "a1-02-wash-slider", "source": "figs/A1/a1-02-wash-slider.py", "function": "beds", "labels": ["fig:sep-wash-row"], "sha256": "b596093074e97142afaaa9ed85adb742c16651a52b606db930adb5a9cae9157f", "kind": "particles", "alt": "Three square beds of sand grains with water between them. The water is clearly blue in the first one, 10.0 percent of the salt after one portion; pale in the second one, 3.3 percent after two portions; nearly without colour in the third one, 1.6 percent after three portions."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-wash-slider", "source": "figs/A1/a1-02-wash-slider.py", "function": "beds", "labels": ["fig:sep-wash-row"], "sha256": "059e9bdaba898eca78620bb552fbdf3f9557fb28a75133d1ac9cdb260648c894", "kind": "particles", "alt": "Three square beds of sand grains with water between them. The water is clearly blue in the first one, 10.0 percent of the salt after one portion; pale in the second one, 3.3 percent after two portions; nearly without colour in the third one, 1.6 percent after three portions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

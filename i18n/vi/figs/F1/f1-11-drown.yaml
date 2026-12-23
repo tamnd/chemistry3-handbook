@@ -1,0 +1,5 @@
+"$\\text{throws}$": "$\\text{lần tung}$"
+"(a)~heads minus half": "(a)~mặt ngửa trừ một nửa"
+"(b)~share of heads": "(b)~tỉ lệ mặt ngửa"
+"Two graphs over the number of throws, from 10 to 10,000 on a logarithmic axis. Left: heads minus half stays on a flat line at 5. Right: the share of heads falls from 1 at 10 throws to 0.55 at 100 and to 0.5005 at 10,000.": "Hai đồ thị theo số lần tung, từ 10 đến 10 000 trên trục logarit. Trái: số mặt ngửa trừ một nửa nằm mãi trên một đường ngang ở 5. Phải: tỉ lệ mặt ngửa giảm từ 1 ở 10 lần tung xuống 0,55 ở 100 và 0,5005 ở 10 000."
+"$10,000$": "$10\\,000$"

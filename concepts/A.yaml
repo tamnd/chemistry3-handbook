@@ -401,7 +401,7 @@
     vi: phổ hồng ngoại
   forms:
     en: [infrared spectra]
-  home: A2/05-singing-bond
+  home: A2/05-singing-bond/01-two-balls-and-a-spring
   prerequisites: [photon, dipole-moment]
 - id: wavenumber
   term:
@@ -409,7 +409,7 @@
     vi: số sóng
   forms:
     en: [wavenumbers]
-  home: A2/05-singing-bond
+  home: A2/05-singing-bond/01-two-balls-and-a-spring
   prerequisites: [photon]
 - id: force-constant
   term:
@@ -417,13 +417,13 @@
     vi: hằng số lực
   forms:
     en: [force constants]
-  home: A2/05-singing-bond
+  home: A2/05-singing-bond/01-two-balls-and-a-spring
   prerequisites: [covalent-bond]
 - id: fingerprint-region
   term:
     en: fingerprint region
     vi: vùng dấu vân tay
-  home: A2/05-singing-bond
+  home: A2/05-singing-bond/05-the-empty-place-and-the-fingerprint
   prerequisites: [infrared-spectrum]
 - id: chromophore
   term:
@@ -431,7 +431,7 @@
     vi: nhóm mang màu
   forms:
     en: [chromophores]
-  home: A2/05-singing-bond
+  home: A2/05-singing-bond/06-ultraviolet-and-visible-light
   prerequisites: [conjugation, absorbance]
 - id: nmr-spectrum
   term:
@@ -439,7 +439,7 @@
     vi: phổ cộng hưởng từ hạt nhân
   forms:
     en: [NMR spectra]
-  home: A2/06-quiet-carbons
+  home: A2/06-quiet-carbons/01-one-carbon-in-a-hundred
   prerequisites: [photon, isotope]
 - id: chemical-shift
   term:
@@ -447,25 +447,25 @@
     vi: độ chuyển dịch hoá học
   forms:
     en: [chemical shifts]
-  home: A2/06-quiet-carbons
+  home: A2/06-quiet-carbons/02-a-ruler-of-220
   prerequisites: [nmr-spectrum]
 - id: equivalent-nuclei
   term:
     en: equivalent nuclei
     vi: hạt nhân tương đương
-  home: A2/06-quiet-carbons
+  home: A2/06-quiet-carbons/03-kinds-not-atoms
   prerequisites: [chemical-shift]
 - id: dept
   term:
     en: DEPT
     vi: DEPT
-  home: A2/06-quiet-carbons
+  home: A2/06-quiet-carbons/04-how-many-hydrogens-on-it
   prerequisites: [nmr-spectrum]
 - id: nuclear-shielding
   term:
     en: shielding of a nucleus
     vi: sự chắn hạt nhân
-  home: A2/07-shielded-proton
+  home: A2/07-shielded-proton/01-electrons-in-the-way
   prerequisites: [chemical-shift, electronegativity]
 - id: ring-current
   term:
@@ -473,13 +473,13 @@
     vi: dòng vòng
   forms:
     en: [ring currents]
-  home: A2/07-shielded-proton
+  home: A2/07-shielded-proton/05-the-ring-current
   prerequisites: [aromaticity, nuclear-shielding]
 - id: spin-spin-coupling
   term:
     en: spin-spin coupling
     vi: tương tác spin-spin
-  home: A2/08-talking-neighbours
+  home: A2/08-talking-neighbours/01-up-or-down
   prerequisites: [chemical-shift]
 - id: coupling-constant
   term:
@@ -487,7 +487,7 @@
     vi: hằng số tương tác
   forms:
     en: [coupling constants]
-  home: A2/08-talking-neighbours
+  home: A2/08-talking-neighbours/02-pascal-and-the-step
   prerequisites: [spin-spin-coupling]
 - id: karplus-curve
   term:
@@ -495,19 +495,19 @@
     vi: đường cong Karplus
   forms:
     en: [Karplus curves]
-  home: A2/08-talking-neighbours
+  home: A2/08-talking-neighbours/04-the-angle-speaks
   prerequisites: [coupling-constant, dihedral-angle]
 - id: chemical-exchange
   term:
     en: chemical exchange
     vi: trao đổi hoá học
-  home: A2/09-vanishing-signal
+  home: A2/09-vanishing-signal/02-shake-with-heavy-water
   prerequisites: [chemical-shift, rate-constant]
 - id: coalescence
   term:
     en: coalescence
     vi: sự nhập vạch
-  home: A2/09-vanishing-signal
+  home: A2/09-vanishing-signal/04-two-lines-melt-into-one
   prerequisites: [chemical-exchange]
 - id: cosy
   term:

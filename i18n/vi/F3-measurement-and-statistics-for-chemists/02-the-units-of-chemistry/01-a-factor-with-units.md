@@ -1,7 +1,7 @@
 ---
 title: Một hệ số có đơn vị
 source: content/F3-measurement-and-statistics-for-chemists/02-the-units-of-chemistry/01-a-factor-with-units.md
-source_hash: ad6e7d40
+source_hash: bc94fd80
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Con số 13 597 là đúng. Nó nằm trên thang phía trên, và người ta �
 
 Làm sao đi từ thang phía trên xuống thang phía dưới? Có thể bạn nhớ "nhân với 0,45 hay chia cho 0,45", nhưng nhân hay chia? Ở đây không cần quy tắc nào, vì đơn vị sẽ quyết định.
 
-::: derivation der:usi-factor-one (Vì sao hệ số đổi đơn vị không làm thay đổi gì)
+::: derivation der:usi-factor-one (Vì sao hệ số đổi đơn vị không làm thay đổi gì) {lean="none: chứng minh chỉ là chia một số cho chính nó"}
 Pound được định nghĩa qua kilôgam, và con số là chính xác [@thompson2008, Appendix B.8]:
 $$ 1\ \mathrm{lb} = \qty{0.45359237}{kg}. $$
 Bên trái và bên phải là cùng một khối lượng. Hãy chia cả hai vế cho khối lượng ấy, một lần viết là 1 lb, một lần viết là 0,45359237 kg:
