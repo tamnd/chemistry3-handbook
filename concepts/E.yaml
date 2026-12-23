@@ -161,14 +161,14 @@
     vi: danh sách thành phần
   forms:
     en: [ingredient lists, list of ingredients]
-  home: E1/13-reading-a-label
+  home: E1/13-reading-a-label/02-most-comes-first
   prerequisites: [trivial-name]
 - id: product-claim
   term:
     en: product claim
   forms:
     en: [product claims, claim, claims]
-  home: E1/13-reading-a-label
+  home: E1/13-reading-a-label/03-words-on-the-front
   prerequisites: [ingredient-list]
 
 # E2 Environmental Chemistry

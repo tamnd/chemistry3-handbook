@@ -1,0 +1,49 @@
+# S13, chapter 11. One halogen in water meets one salt of a halogen: nine cases. The higher halogen of the column takes the electrons.
+# The still picture is figs/S13/s13-11-displacement-chooser.py.
+inputs:
+  - key: x
+    label: {en: "Halogen in water: 1 chlorine, 2 bromine, 3 iodine", vi: "Halogen trong nước: 1 chlor, 2 brom, 3 iod"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: salt
+    label: {en: "Salt: 1 chloride, 2 bromide, 3 iodide", vi: "Muối: 1 chloride, 2 bromide, 3 iodide"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: look
+    label: {en: "0 foretell, 1 look", vi: "0 đoán trước, 1 xem"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: moved
+    label: {en: "Electrons that move for each pair", vi: "Số electron chuyển đi cho mỗi cặp"}
+    digits: 0
+say:
+  foretell:
+    en: "Say it first: which halogen stands higher in the column, and what colour will you see?"
+    vi: "Hãy nói trước: halogen nào đứng cao hơn trong cột, và bạn sẽ thấy màu gì?"
+  change:
+    en: "The halogen from the water stands higher. It took one electron from each ion of the salt, and the lower halogen is free."
+    vi: "Halogen trong nước đứng cao hơn. Nó lấy một electron của mỗi ion trong muối, và halogen đứng thấp hơn được giải phóng."
+  nothing:
+    en: "Nothing. The halogen from the water stands lower and cannot take the electrons."
+    vi: "Không có gì xảy ra. Halogen trong nước đứng thấp hơn nên không lấy được electron."
+  same:
+    en: "Nothing to see. The atom that takes and the ion that gives are the same element."
+    vi: "Không thấy gì. Nguyên tử nhận và ion cho là cùng một nguyên tố."
+checks:
+  - in: {x: 1, salt: 3, look: 0}
+    out: {moved: 0, say: foretell}
+  - in: {x: 1, salt: 3, look: 1}
+    out: {moved: 2, say: change}
+  - in: {x: 2, salt: 1, look: 1}
+    out: {moved: 0, say: nothing}
+  - in: {x: 2, salt: 3, look: 1}
+    out: {moved: 2, say: change}
+  - in: {x: 3, salt: 3, look: 1}
+    out: {moved: 0, say: same}

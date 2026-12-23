@@ -1,3 +1,0 @@
-- Changed: F4: large numbers have one form, with a comma from 10,000 on and no sign in numbers of four digits, in the text and in the figure of the double dose.
-- Fixed: F4 Chapter 13: two rounded products in the solution about the words for the elements have the sign for "about".
-- Added: F4: the ten words of Chapter 9 stand in the list of data at the end of the book.
