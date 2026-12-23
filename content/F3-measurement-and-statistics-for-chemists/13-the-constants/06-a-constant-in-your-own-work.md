@@ -68,7 +68,7 @@ So before you copy a number, ask what kind of number it is:
 - *Measured, and the same everywhere.* $G$, the mass of the electron, the molar mass of carbon-12. It has an uncertainty, and the next table may have another value.
 - *Measured, and different from case to case.* The density of water, the boiling point of ethanol, the volume of a mole of gas, the molar mass of lithium. It is not complete without its conditions.
 
-Most mistakes with constants are made in the last group, and not with too few digits. @fig:con-four-kinds-of-numbers says what to write beside a number of each kind.
+Most mistakes with constants are made in the last group, and not with too few digits. @fig:con-four-kinds-of-numbers says what to write beside each kind of number.
 
 ::: figure fig:con-four-kinds-of-numbers {fig=f3-13-four-kinds-of-numbers width=1}
 One number of each kind, and under it what belongs beside it when you copy it. For water there are two values, because one is not enough. Data: [@mohr2025] and [@nistfluid2026].

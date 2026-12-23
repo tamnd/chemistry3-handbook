@@ -7,7 +7,7 @@ The first two of these ideas are on the list of misreadings that we used in @sec
 ::: misconception mis:two-not-equal (No proof of a gap is not a proof of no gap)
 A new and cheaper filter is tested against the old one, with three samples each. $P = 0.35$. The report says: "The filters are equally good." Is it so?
 
-With three samples in each group, a test finds a gap as large as $s$ in only 16 of 100 cases (@fig:two-sixteen-of-a-hundred). So a large $P$ was to be expected, whatever the filter does. What the report needs is the range. If it goes from $-20$ to $+45$ percent of the iron, nobody will call the filters equal. Two things are shown to be equal when the *whole range* lies in the zone that does not matter, as in case 2 of @fig:two-interval-and-verdict.
+With three samples in each group, a test finds a gap as large as $s$ in only 16 of 100 cases (@sec:two-three-numbers and @fig:two-sixteen-of-a-hundred). So a large $P$ was to be expected, whatever the filter does. What the report needs is the range. If it goes from $-20$ to $+45$ percent of the iron, nobody will call the filters equal. Two things are shown to be equal when the *whole range* lies in the zone that does not matter, as in case 2 of @fig:two-interval-and-verdict.
 
 ::: figure fig:two-sixteen-of-a-hundred {fig=f3-08-sixteen-of-a-hundred width=0.7}
 One hundred comparisons of three samples with three. In each of them there is a real gap, as large as $s$, and the limit is 5 percent.
