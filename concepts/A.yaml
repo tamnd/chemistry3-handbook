@@ -202,7 +202,7 @@
   term:
     en: gravimetry
     vi: phân tích khối lượng
-  home: A1/09-precipitates-and-gravimetry
+  home: A1/09-precipitates-and-gravimetry/01-weigh-what-you-cannot-see
   prerequisites: [precipitate, constant-mass]
 - id: gravimetric-factor
   term:
@@ -210,7 +210,7 @@
     vi: hệ số chuyển
   forms:
     en: [gravimetric factors]
-  home: A1/09-precipitates-and-gravimetry
+  home: A1/09-precipitates-and-gravimetry/01-weigh-what-you-cannot-see
   prerequisites: [gravimetry]
 - id: supersaturation-ratio
   term:
@@ -218,13 +218,13 @@
     vi: tỉ số quá bão hoà
   forms:
     en: [supersaturation ratios]
-  home: A1/09-precipitates-and-gravimetry
+  home: A1/09-precipitates-and-gravimetry/02-few-large-or-many-small
   prerequisites: [supersaturation]
 - id: coprecipitation
   term:
     en: coprecipitation
     vi: sự cộng kết
-  home: A1/09-precipitates-and-gravimetry
+  home: A1/09-precipitates-and-gravimetry/03-stowaways
   prerequisites: [gravimetry]
 - id: beer-lambert-law
   term:
