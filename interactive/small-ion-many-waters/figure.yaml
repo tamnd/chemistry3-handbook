@@ -1,0 +1,43 @@
+# I1, chapter 5. Two crowds of water at one scale. The radii of the ions and of the oxygen atom in water are those of chapter 2
+# (137 pm for the oxygen atom). The heat of the water comes from the data set I1/alkali-metals (NBS Technical Note 270).
+# The still picture is figs/I1/i1-05-why-lithium-is-first.py, small-ion-many-waters.
+inputs:
+  - key: ion
+    label: {en: "Ion on the right: 1 Na, 2 K, 3 Rb, 4 Cs", vi: "Ion bên phải: 1 Na, 2 K, 3 Rb, 4 Cs"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: turn
+    label: {en: "Turn both", vi: "Xoay cả hai"}
+    unit: "°"
+    min: 0
+    max: 360
+    step: 5
+    start: 25
+readout:
+  - key: far
+    label: {en: "From the middle of the right ion to an oxygen atom", vi: "Từ tâm ion bên phải tới một nguyên tử oxygen"}
+    unit: "pm"
+    digits: 0
+  - key: less
+    label: {en: "The water pays back less than for lithium, by", vi: "So với lithium, nước trả lại ít hơn"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  near:
+    en: "Lithium holds four water molecules, at 205 pm. Around sodium there is room for more, and they sit a little further out."
+    vi: "Lithium giữ bốn phân tử nước, cách 205 pm. Quanh natri có chỗ cho nhiều phân tử hơn, và chúng ở xa hơn một chút."
+  far:
+    en: "Lithium holds four water molecules, at 205 pm. Around the larger ion the crowd is loose, and the pull on each molecule is weaker."
+    vi: "Lithium giữ bốn phân tử nước, cách 205 pm. Quanh ion lớn hơn, đám nước lỏng lẻo và mỗi phân tử bị hút yếu hơn."
+# By a second program (Python, over the data set): 964.27 - 849.48 = 114.79 and 964.27 - 716.24 = 248.03 kJ/mol; 177 + 137 = 314 pm.
+checks:
+  - in: {ion: 4, turn: 25}
+    out: {far: 314, less: 248.03, say: far}
+  - in: {ion: 1, turn: 0}
+    out: {far: 236, less: 114.79, say: near}
+  - in: {ion: 2, turn: 90}
+    out: {far: 271, less: 197.64, say: far}
+  - in: {ion: 3, turn: 180}
+    out: {far: 286, less: 223, say: far}
