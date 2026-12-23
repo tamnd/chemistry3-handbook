@@ -73,7 +73,7 @@ Three alcohols and their ladders. The hydrogen atoms that can be traded are mark
 An aldehyde is a rung on which many reactions do not stop. Why not? With water around, an aldehyde takes up a molecule of water. Then its carbon atom has an OH *and* a hydrogen atom again, like an alcohol, and it goes up once more. So chemists who want the aldehyde keep the water out. They use a mild oxidant in a dry solvent, for example the periodinane of Dess and Martin from 1983 [@libretextsalcoholoxidation2026]. With water and a strong oxidant they get the acid. In @fig:oxy-slider you choose an alcohol and climb.
 
 ::: figure fig:oxy-slider {fig=o1-13-oxidation-slider width=1 interactive=oxidation-slider}
-Climb the ladder with four alcohols. The counter shows the electrons that have gone to the oxidant.
+Climb the ladder with four alcohols. Methanol has three hydrogen atoms on its carbon atom, and so one rung more than ethanol. The counter shows the electrons that have gone to the oxidant.
 :::
 
 ::: misconception mis:oxy-needs-oxygen (Oxidation needs oxygen)

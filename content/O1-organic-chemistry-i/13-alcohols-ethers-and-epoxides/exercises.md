@@ -77,7 +77,7 @@ How much energy comes free from the strain when the rings in one gram of oxirane
 :::
 
 ::: exercise exr:oxy-three-steps {level=3 kind=context views=true}
-You want 1-methoxybutane from but-1-ene. @fig:oxy-problem-order shows three steps on cards: borane, followed by peroxide; tosyl chloride; methoxide in methanol. Find the order that works, and draw the molecule after each step. Then take two other orders and say at which card nothing useful happens. Which *one* card would you change to get 2-methoxybutane?
+You want 1-methoxybutane from but-1-ene. @fig:oxy-problem-order shows three steps on cards: methoxide in methanol; borane, followed by peroxide; tosyl chloride. Find the order that works, and draw the molecule after each step. Then take two other orders and say at which card nothing useful happens. Which *one* card would you change to get 2-methoxybutane?
 :::
 
 ::: figure fig:oxy-problem-order {fig=o1-13-problem-order-of-steps width=1}

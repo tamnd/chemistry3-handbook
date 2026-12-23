@@ -1,0 +1,27 @@
+# Opening with an acid: the ring takes a proton, methanol comes from behind to the carbon atom with two CH3 groups, and another
+# methanol takes the proton. The acid of the start is there again at the end.
+id: methanol-opens-protonated-dimethyloxirane
+name: methanol opens 2,2-dimethyloxirane with an acid
+states:
+  - smiles: "[CH2:3]1[O:4][C:5]1([CH3:6])[CH3:7].[H:8][O+:9]([H:10])[CH3:11]"
+    xy: {3: [0, 0], 4: [0.5, 0.866], 5: [1, 0], 6: [1.866, 0.5], 7: [1.5, -0.866], 8: [2.1, 1.35], 9: [3.05, 1.2], 10: [3.6, 2.0], 11: [3.6, 0.35]}
+    arrows:
+      - {from: 4, to: 4-8}
+      - {from: 8-9, to: 9}
+    then: "<=>"
+  - enters: [1, 2, 12]
+    leaves: [9, 10, 11]
+    smiles: "[CH2:3]1[O+:4]([H:8])[C:5]1([CH3:6])[CH3:7].[O:1]([H:12])[CH3:2]"
+    xy: {3: [0, 0], 4: [0.5, 0.866], 8: [0.5, 1.8], 5: [1, 0], 6: [1.866, 0.5], 7: [1.1, -1.0], 1: [2.6, -0.95], 12: [2.6, -1.9], 2: [3.45, -0.45]}
+    arrows:
+      - {from: 1, to: 1-5}
+      - {from: 4-5, to: 4}
+  - enters: [9, 10, 11]
+    smiles: "[CH2:3]([O:4][H:8])[C:5]([CH3:6])([CH3:7])[O+:1]([H:12])[CH3:2].[O:9]([H:10])[CH3:11]"
+    xy: {8: [-1.35, 0.9], 4: [-0.5, 0.866], 3: [0, 0], 5: [1, 0], 6: [1, 1], 7: [1, -1], 1: [2.05, 0], 12: [2.6, -0.8], 2: [2.6, 0.85], 9: [4.1, -0.8], 10: [4.6, -1.65], 11: [4.75, 0]}
+    arrows:
+      - {from: 9, to: 9-12}
+      - {from: 12-1, to: 1}
+    then: "<=>"
+  - smiles: "[CH2:3]([O:4][H:8])[C:5]([CH3:6])([CH3:7])[O:1][CH3:2].[H:12][O+:9]([H:10])[CH3:11]"
+    xy: {8: [-1.35, 0.9], 4: [-0.5, 0.866], 3: [0, 0], 5: [1, 0], 6: [1, 1], 7: [1, -1], 1: [2, 0], 2: [2.5, 0.866], 12: [3.45, 0.0], 9: [4.4, 0], 10: [4.95, -0.8], 11: [4.95, 0.85]}

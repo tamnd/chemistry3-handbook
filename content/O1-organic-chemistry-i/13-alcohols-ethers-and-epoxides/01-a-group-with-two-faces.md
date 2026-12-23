@@ -74,10 +74,10 @@ Ethanol with a strong base and with a strong acid. In the first line the lone pa
 *"NaOH has OH and is a base. Ethanol has OH, so it is a base too."* Teachers meet this sentence, but we have found no study that counts how often. In solid NaOH there are ions $\ce{HO-}$ from the start, with a full negative charge. In ethanol the OH shares a pair with a carbon atom, and it does not come off when the liquid is mixed with water. A solution of ethanol in water is neutral, and nobody could tell it from water with an indicator. As a base ethanol acts like water does, with a lone pair, and only towards a strong acid (@sec:oxy-takes).
 :::
 
-It helps to see where the charge sits. In @fig:oxy-turn three molecules turn side by side: water, methanol and methoxymethane. In all three a red place marks the lone pairs. Blue places are on the hydrogen atoms of OH. Methanol has one, water has two, and the ether has none.
+It helps to see where the charge sits. In @fig:oxy-turn three molecules turn side by side: water, methanol and methoxymethane. In all three a red place marks the lone pairs. The clear blue places are on the hydrogen atoms of OH. Methanol has one and water has two. The ether has only a faint blue over its CH$_3$ groups.
 
 ::: figure fig:oxy-turn {fig=o1-13-alcohol-turn width=1 interactive=alcohol-turn}
-Water, methanol and methoxymethane, with the calculated charge on their surface. Red is rich and blue is poor. Each carbon group that takes the place of a hydrogen atom takes away a blue place.
+Water, methanol and methoxymethane, with the calculated charge on their surface. Red is rich and blue is poor. Each carbon group that takes the place of a hydrogen atom takes away a clear blue place.
 :::
 
 You will need the picture of the poor hydrogen atom again in the next section. The bond O−H is not the only one that oxygen pulls at. The bond between carbon and oxygen is polar too, and the carbon atom is the poor end. So a partner with a pair should come to this carbon atom and push the OH out. Why does it not?

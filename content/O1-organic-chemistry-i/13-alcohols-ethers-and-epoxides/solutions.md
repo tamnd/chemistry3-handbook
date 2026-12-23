@@ -185,7 +185,7 @@ Go backwards from the aim. Methoxide brings the $\ce{CH3O}$. What must sit on th
 :::
 
 ::: answer exr:oxy-three-steps
-Borane and peroxide, then tosyl chloride, then methoxide. For 2-methoxybutane change the first card to acid and water.
+B, then C, then A: borane and peroxide, tosyl chloride, methoxide. For 2-methoxybutane change the first card to acid and water.
 :::
 
 ::: solution exr:oxy-three-steps
