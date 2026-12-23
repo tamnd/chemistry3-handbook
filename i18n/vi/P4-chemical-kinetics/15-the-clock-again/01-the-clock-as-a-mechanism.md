@@ -57,12 +57,12 @@ Hãy giữ lấy con số $x$. Cả chương treo vào nó. Nếu $x$ là 0,01 t
 
 ## Lại năm dòng {#sec:clo-derive}
 
-Trước khi đọc phép suy ra, hãy lấy một tờ giấy và tự làm. Bạn đã có các giai đoạn. Viết cân bằng thu chi của $\ce{HOI}$, cho nó bằng không, giải ra, rồi thế vào. Chỉ năm dòng.
+Trước khi đọc phép suy ra, hãy lấy một tờ giấy và tự làm. Bạn đã có các giai đoạn. Viết bản cân đối của $\ce{HOI}$, cho nó bằng không, giải ra, rồi thế vào. Chỉ năm dòng.
 
-::: derivation der:clo-whole-law (Định luật đầy đủ của chiếc đồng hồ) {lean="none: cân bằng thu chi của một chất ẩn và bốn bước đại số"}
+::: derivation der:clo-whole-law (Định luật đầy đủ của chiếc đồng hồ) {lean="none: bản cân đối của một chất ẩn và bốn bước đại số"}
 *Một.* Tốc độ của ba giai đoạn là $k_2[\ce{I-}][\ce{H2O2}]$, $k_3[\ce{HOI}][\ce{I-}]$ và $k_4[\ce{HOI}][\ce{H2O2}]$.
 
-*Hai.* Cân bằng thu chi của chất ẩn có một khoản thu và hai khoản chi. Ở trạng thái dừng, thu bằng chi:
+*Hai.* Bản cân đối của chất ẩn có một khoản thu và hai khoản chi. Ở trạng thái dừng, thu bằng chi:
 $$ k_2[\ce{I-}][\ce{H2O2}] = k_3[\ce{HOI}][\ce{I-}] + k_4[\ce{HOI}][\ce{H2O2}]. $$
 
 *Ba.* Giải ra chất ẩn:
