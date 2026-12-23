@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure i1-02-shells-around-an-ion from figs/I1/i1-02-a-sum-without-end.py, function shells_around; fig:cyc-shells-around-an-ion -->
-<metadata id="m3-figure">{"name": "i1-02-shells-around-an-ion", "source": "figs/I1/i1-02-a-sum-without-end.py", "function": "shells_around", "labels": ["fig:cyc-shells-around-an-ion"], "sha256": "533618db4caaa13cbeb19427d7e956979ff9fa03d1f58379e35d163c66460d1e", "kind": "crystal", "sidecar": "5c21e8e058497212cc22a4ef71c09b7972af2447538c4ca76ddeec4a5de97184", "alt": "Five drawings of one sodium ion with one shell of ions around it. Six chloride ions at the distance 1, share plus 6. Twelve sodium ions at the root of 2, minus 8.49. Eight chloride ions at the root of 3, plus 4.62. Six sodium ions at 2, minus 3. Twenty-four chloride ions at the root of 5, plus 10.73."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-shells-around-an-ion", "source": "figs/I1/i1-02-a-sum-without-end.py", "function": "shells_around", "labels": ["fig:cyc-shells-around-an-ion"], "sha256": "533618db4caaa13cbeb19427d7e956979ff9fa03d1f58379e35d163c66460d1e", "kind": "crystal", "sidecar": "65f41b701273c6a780b941a06fd33c6ca02cb8061af7567f56c82cf6b49a5eaa", "alt": "Five drawings of one sodium ion with one shell of ions around it. Six chloride ions at the distance 1, share plus 6. Twelve sodium ions at the root of 2, minus 8.49. Eight chloride ions at the root of 3, plus 4.62. Six sodium ions at 2, minus 3. Twenty-four chloride ions at the root of 5, plus 10.73."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

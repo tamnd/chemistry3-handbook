@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure i1-02-sum-that-settles from figs/I1/i1-02-a-sum-without-end.py, function sum_that_settles; fig:cyc-sum-that-settles -->
-<metadata id="m3-figure">{"name": "i1-02-sum-that-settles", "source": "figs/I1/i1-02-a-sum-without-end.py", "function": "sum_that_settles", "labels": ["fig:cyc-sum-that-settles"], "sha256": "533618db4caaa13cbeb19427d7e956979ff9fa03d1f58379e35d163c66460d1e", "kind": "graph", "sidecar": "5c21e8e058497212cc22a4ef71c09b7972af2447538c4ca76ddeec4a5de97184", "alt": "The sum in neutral cubes against the steps to each side: 1.4560, 1.7518, 1.7470, 1.7477, 1.7475, then a level line at 1.7476. A small frame with a scale a hundred times finer shows the points from the third on, which still move a little up and down around the line."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-sum-that-settles", "source": "figs/I1/i1-02-a-sum-without-end.py", "function": "sum_that_settles", "labels": ["fig:cyc-sum-that-settles"], "sha256": "533618db4caaa13cbeb19427d7e956979ff9fa03d1f58379e35d163c66460d1e", "kind": "graph", "sidecar": "65f41b701273c6a780b941a06fd33c6ca02cb8061af7567f56c82cf6b49a5eaa", "alt": "The sum in neutral cubes against the steps to each side: 1.4560, 1.7518, 1.7470, 1.7477, 1.7475, then a level line at 1.7476. A small frame with a scale a hundred times finer shows the points from the third on, which still move a little up and down around the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

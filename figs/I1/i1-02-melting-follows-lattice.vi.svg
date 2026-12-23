@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.5pt" height="126.01pt" viewBox="0 0 346.5 126.01">
 <!-- figure i1-02-melting-follows-lattice from figs/I1/i1-02-a-guess-from-sizes.py, function melting_follows_lattice; fig:cyc-melting-follows-lattice -->
-<metadata id="m3-figure">{"name": "i1-02-melting-follows-lattice", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "melting_follows_lattice", "labels": ["fig:cyc-melting-follows-lattice"], "sha256": "67d719f3ce0b34b0a8db6239963acd9e85cb9d90f0aaa333aa6b917973adc9ea", "kind": "graph", "sidecar": "71da35bf904273cbc7639958abd7767b4aeafd08966b597d3dbd1a0e3171fd59", "alt": "Four points that rise from left to right: sodium iodide with 700 kJ/mol and 933 K, the bromide with 751 and 1020, the chloride with 787 and 1074, the fluoride with 928 and 1269."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-melting-follows-lattice", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "melting_follows_lattice", "labels": ["fig:cyc-melting-follows-lattice"], "sha256": "ada565d4721d7d00c472a052dfe5c17a3a833a64fcd2b3257db7955e7a70d319", "kind": "graph", "sidecar": "71da35bf904273cbc7639958abd7767b4aeafd08966b597d3dbd1a0e3171fd59", "alt": "Four points that rise from left to right: sodium iodide with 700 kJ/mol and 933 K, the bromide with 751 and 1020, the chloride with 787 and 1074, the fluoride with 928 and 1269."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
