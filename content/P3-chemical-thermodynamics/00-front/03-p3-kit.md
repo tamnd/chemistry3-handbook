@@ -45,6 +45,7 @@ The rules in eight pictures.
 - **Somebody has drunk salt water or swallowed something else from a lab:** call the poison centre at once, and do not make the person vomit.
 - **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026]. A grain of sand is rinsed and not rubbed. If something has *hit* the eye, get medical help at once.
 - **Cold skin that hurts, turns white or goes numb:** stop, and call a doctor or the emergency number at once.
+- **A burn:** hold it under cool running water for 20 minutes. A large burn, or a burn in the face, needs a doctor at once [@nhsburns2026].
 - **A broken thermometer:** only the adult picks up the pieces, with thick paper and with shoes on.
 - **If you are not sure, call.**
 
