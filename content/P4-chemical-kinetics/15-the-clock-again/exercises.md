@@ -75,7 +75,7 @@ You want to know $x$ as well as you can, from one ratio $R$ with five times less
 :::
 
 ::: exercise exr:clo-no-verdict {level=3 kind=context}
-A class does the lab in a hurry. Four pairs give the ratios 1.1, 3.9, 2.0 and 4.6. Use the rule @prac:clo-verdict. What is the verdict? Write the sentence for the report. What would you look at in the film, and what would you do next week?
+A class does the lab in a hurry. Four pairs give the ratios 1.1, 3.9, 2.0 and 4.6. Use the rule @alg:clo-verdict. What is the verdict? Write the sentence for the report. What would you look at in the film, and what would you do next week?
 :::
 
 ::: exercise exr:clo-your-paper {level=3 kind=context}

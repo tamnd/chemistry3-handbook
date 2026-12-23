@@ -88,7 +88,7 @@ What you cannot cancel you must write down. It goes into the report.
 
 There is one more thing to do, and it is the hardest. Write down what you will conclude from each result *before* you mix. Afterwards everybody finds a reason to be pleased.
 
-::: rule prac:clo-verdict (A verdict with a number)
+::: algorithm alg:clo-verdict (A verdict with a number)
 1. Take the logarithm of the ratio for each pair. Compute the mean and its standard error $u$.
 2. Make the 95 percent interval: the mean, plus and minus $t$ times $u$. For four pairs $t$ = 3.18. Turn both ends back into ratios.
 3. Hold the interval against the two forecasts.

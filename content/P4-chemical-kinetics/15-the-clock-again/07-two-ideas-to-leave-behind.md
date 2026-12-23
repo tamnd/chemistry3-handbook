@@ -7,7 +7,7 @@ Both ideas come from people who think. We found no study that counted how many l
 ::: misconception mis:clo-one-must-be-wrong (When two papers disagree, one is wrong)
 "Two groups give two laws for the same clock. So one of them has made a mistake."
 
-It can be so. But look first at what each group *changed*. One of them kept the peroxide the same in all glasses. Its law says nothing about peroxide, and it cannot be wrong about something that it did not measure. Two laws can also be two ends of one longer law, as in @law:clo-both-ends. And there may be a difference that nobody wrote down, such as the temperature of the glass or the iodine molecules at the start.
+It can be so. But look first at what each group *changed*. One of them kept the peroxide the same in all glasses. Its law says nothing about peroxide, and it cannot be wrong about something that it did not measure. Two laws can also be two ends of one longer law, as in @law:clo-both-ends (@sec:clo-nobody-saw). And there may be a difference that nobody wrote down, such as the temperature of the glass or the iodine molecules at the start.
 
 **Where the idea comes from.** From tests in school, where each question has one right answer, and from debates, where one side wins.
 

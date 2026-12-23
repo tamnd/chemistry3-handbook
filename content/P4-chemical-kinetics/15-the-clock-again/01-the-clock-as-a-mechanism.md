@@ -31,7 +31,7 @@ The way forward, with $k_3$. A second iodide ion makes a molecule of iodine.
 $$ \ce{HOI + I- -> I2 + OH-} $$
 The way back, with $k_4$. A second molecule of peroxide turns the $\ce{HOI}$ into iodide again.
 $$ \ce{HOI + H2O2 -> I- + O2 + H2O + H+} $$
-The ions $\ce{H+}$ and $\ce{OH-}$ find each other at once. They have no share in the names of the constants.
+The ions $\ce{H+}$ and $\ce{OH-}$ find each other at once. They get no constant of their own. The evidence for the list is the rate law of 2025, which fits its first two steps [@alsaleh2025]. Neither group saw the $\ce{HOI}$ itself.
 :::
 
 The numbers 2, 3 and 4 are those of the paper of 2025 [@alsaleh2025]. Its number 1 is the fast step with the vitamin C, and we keep that one in words.

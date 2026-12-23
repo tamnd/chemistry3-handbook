@@ -122,18 +122,30 @@ A chain. The order is one half in $\ce{X2}$ and one in $\ce{Y2}$, the slope of t
 *(a)* Is the absorbance in proportion to the amount, and does the product absorb too? A reading at the end tells you (Chapter 1). *(b)* Over which part of the way? A bend shows only when most of the substance is gone, and residuals tell more than $R^2$ (Chapters 2 and 3). *(c)* The error of the fit is not the scatter between runs. How many runs were there (Chapter 3)? *(d)* The law tells which particles are in the step that counts, together with all balances before it. $\ce{N2O5}$ has one partner in the law and needs three steps (Chapters 4 and 6). *(e)* Not at all. The slope can be the sum of a barrier and the energy of a balance before it, and then it can be negative (@law:war-composite in Chapter 5).
 :::
 
+::: hint exr:clo-both-ways-back
+The order of a sum is the mean of the orders of its terms, weighted with their shares.
+:::
+
 ::: solution exr:clo-both-ways-back
 The balance is $k_2[\ce{I-}][\ce{H2O2}] = [\ce{HOI}](k_3[\ce{I-}] + k_4[\ce{H2O2}] + k_{-2}[\ce{OH-}])$, and so
 $$ r = \frac{k_2k_3[\ce{I-}]^2[\ce{H2O2}]}{k_3[\ce{I-}] + k_4[\ce{H2O2}] + k_{-2}[\ce{OH-}]}. $$
 Call the shares of the three terms in the sum $a$, $b$ and $c$, with $a + b + c$ = 1. The order in a partner is its power above the line minus the share of its term below: $n = 2 - a$ and $p = 1 - b$. So $n + p = 3 - a - b = 2 + c$. The share $c$ lies between 0 and 1, and the sum lies between 2 and 3.
 
-A sum of 2.5 says $c$ = 0.5: half of the $\ce{HOI}$ goes back by the way that needs no peroxide. *Hint, if you got stuck:* the order of a sum is the mean of the orders of its terms, weighted with their shares.
+A sum of 2.5 says $c$ = 0.5: half of the $\ce{HOI}$ goes back by the way that needs no peroxide.
+:::
+
+::: hint exr:clo-second-story
+A balance does not know by which way it was reached. For the test you must leave the balance: which experiment makes atoms in another way than warmth does?
 :::
 
 ::: solution exr:clo-second-story
 In the dark the balance $\ce{Br2 <=> 2Br}$ fixes the number of atoms: $[\ce{Br}]^2 = K[\ce{Br2}]$. A balance does not know by which way it was reached. If the wall opens molecules faster, it also joins atoms faster, by the same factor (Chapter 4, each step balances by itself). So the number of atoms is the same, the turns are the same, and the law is the same, letter for letter. No table of rates from the dark can part the two stories.
 
-*Hint for the test:* leave the balance. Under a lamp the light makes the atoms, and their number hangs on how fast they are lost. If they join in the gas with a third partner, the rate goes with the square root of the light, and more of an idle gas makes the reaction slower. If they are lost at the wall one by one, the rate goes with the light itself, and an idle gas makes the way to the wall longer and the reaction faster. A wider vessel does the same. Compute the forecasts for your vessel, take $g$, and choose.
+*The test:* leave the balance. Under a lamp the light makes the atoms, and their number hangs on how fast they are lost. If they join in the gas with a third partner, the rate goes with the square root of the light, and more of an idle gas makes the reaction slower. If they are lost at the wall one by one, the rate goes with the light itself, and an idle gas makes the way to the wall longer and the reaction faster. A wider vessel does the same. Compute the forecasts for your vessel, take $g$, and choose.
+:::
+
+::: hint exr:clo-best-mixture
+Bring the slope into the form $4/(6 + x + 5/x)$. The product of $x$ and $5/x$ is always 5. When is the sum of two such numbers smallest?
 :::
 
 ::: answer exr:clo-best-mixture
@@ -143,9 +155,13 @@ $x = \sqrt5$ = 2.24 in the strong glass and $1/\sqrt5$ = 0.45 in the thin one; 1
 ::: solution exr:clo-best-mixture
 $\ln R = \ln(5 + x) - \ln(1 + x)$. Write $y = \ln x$. Then
 $$ \frac{\mathrm{d}\ln R}{\mathrm{d}y} = \frac{x}{5 + x} - \frac{x}{1 + x} = -\frac{4x}{(5 + x)(1 + x)} = -\frac{4}{6 + x + 5/x}. $$
-This is largest when $x + 5/x$ is smallest, so at $x = \sqrt5$. *Hint:* the product of the two terms is always 5, and the sum of two such numbers is smallest when they are equal. The thin glass has $x/5 = 1/\sqrt5$. The two glasses lie on both sides of the meeting point, at the same distance on a logarithmic scale.
+This is largest when $x + 5/x$ is smallest, so at $x = \sqrt5$. The product of the two terms is always 5, and the sum of two such numbers is smallest when they are equal. The thin glass has $x/5 = 1/\sqrt5$. The two glasses lie on both sides of the meeting point, at the same distance on a logarithmic scale.
 
 The slope there is $4/(6 + 2\sqrt5)$ = 0.38. A standard error of 0.05 in $\ln R$ makes $0.05/0.38$ = 0.13 in $\ln x$, so 13 percent. At $x$ = 0.1 the slope is 0.071, and the same error makes 70 percent. For a factor $f$ the term 5 becomes $f$, and $x = \sqrt f$.
+:::
+
+::: hint exr:clo-no-verdict
+Take the logarithms first. With four pairs the interval goes $3.18\,u$ to each side. Which of the two forecasts lie in it?
 :::
 
 ::: answer exr:clo-no-verdict
@@ -160,8 +176,10 @@ The logarithms have the mean 0.919 and the scatter 0.65, so $u$ = 0.33, and $3.1
 *The film:* one time scatters by $0.65/\sqrt2$, nearly half of its value. The clock does not do this by itself. Look for a pair that was poured at different moments, for starch that nobody stirred, and for cups that were mixed up. A ratio of 1.1 beside one of 4.6 looks like two cups of the same kind. *Next week:* do not throw away the 1.1 because you dislike it. Find the cause, do four new pairs with signs on the cups, and report both weeks.
 :::
 
+::: hint exr:clo-your-paper
+Begin with the third mark, "your own guess". Whoever has no guess on the page has not asked question 4.
+:::
+
 ::: solution exr:clo-your-paper
 There is no single answer. For the paper of 2019 a page could begin like this. *One:* a person sees the blue and stops a watch, so the signal is one time for each glass (stands in the paper). *Two:* no curve was followed, so the shape within one glass is not seen (follows). *Three:* the vitamin C and the iodine were changed, and the peroxide was the same in all glasses (stands in the paper). *Four:* one list with one slow step (stands in the paper); the fork and the door give the same for these glasses (this chapter). *Five:* one temperature, no gas, no pH (follows). *Six:* half the peroxide (your forecast, and your run).
-
-*Hint:* the third mark, "your own guess", is the most useful one. Whoever has no guess on the page has not asked question 4.
 :::

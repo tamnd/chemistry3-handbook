@@ -16,7 +16,7 @@ Four moves: derive the law, find the gap, plan the run, decide with a number.
 - Constants from other experiments put each kitchen glass at the first end. That is a forecast and not a measurement.
 - Other lists give the same law, and the door of @eq:clo-door gives a law that looks alike until you change the peroxide.
 - Before a run, compute the gap over the scatter (@def:clo-gap-over-scatter). With 4 or more, one of the stories must fall. A better mixture beats many repeats.
-- Write down the rule of the verdict before you pour (@prac:clo-verdict).
+- Write down the rule of the verdict before you pour (@alg:clo-verdict).
 - A mechanism is consistent with the data, or tested, or not yet killed. It is never proved.
 
 ## The formulas and their limits
