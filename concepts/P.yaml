@@ -889,7 +889,7 @@
     vi: nội năng
   forms:
     en: [internal energies]
-  home: P3/02-where-did-the-energy-go
+  home: P3/02-where-did-the-energy-go/02-one-account
   prerequisites: [state-function]
 - id: heat-capacity
   term:
@@ -897,7 +897,7 @@
     vi: nhiệt dung
   forms:
     en: [heat capacities]
-  home: P3/02-where-did-the-energy-go
+  home: P3/02-where-did-the-energy-go/04-two-heat-capacities
   prerequisites: [internal-energy, enthalpy]
 - id: reversible-process
   term:
