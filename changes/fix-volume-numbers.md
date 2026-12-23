@@ -1,0 +1,1 @@
+- Fixed: The notes of S13 Chapter 4 and of S14 Chapters 9 and 12 now name the right school volumes for the mole (S15) and for the states of matter and solutions (S16).
