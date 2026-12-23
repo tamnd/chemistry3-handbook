@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o1-11-error-double-bonds-jump from figs/O1/o1-11-error-double-bonds-jump.py, function jump; fig:cjg-error-jump -->
-<metadata id="m3-figure">{"name": "o1-11-error-double-bonds-jump", "source": "figs/O1/o1-11-error-double-bonds-jump.py", "function": "jump", "labels": ["fig:cjg-error-jump"], "sha256": "5413c800deefa6410670d3e60193dd4ef0d7fdc00f211dc2e087dc8e70b3653c", "kind": "mechanism", "alt": "Two rows with the same two drawings of the but-3-en-2-yl cation. Above, two half arrows as between two substances, marked wrong. Below, one arrow with a head at each end, marked right."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-error-double-bonds-jump", "source": "figs/O1/o1-11-error-double-bonds-jump.py", "function": "jump", "labels": ["fig:cjg-error-jump"], "sha256": "f015240519451d10a9507bce7770a8cc40126277e52a307ce8d0ac969b004419", "kind": "mechanism", "alt": "Two rows with the same two drawings of the but-3-en-2-yl cation. Above, two half arrows as between two substances, marked wrong. Below, one arrow with a head at each end, marked right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

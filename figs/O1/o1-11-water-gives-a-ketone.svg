@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o1-11-water-gives-a-ketone from figs/O1/o1-11-water-gives-a-ketone.py, function water; fig:cjg-water -->
-<metadata id="m3-figure">{"name": "o1-11-water-gives-a-ketone", "source": "figs/O1/o1-11-water-gives-a-ketone.py", "function": "water", "labels": ["fig:cjg-water"], "sha256": "bf655bf570c25ce5e564dedc0cf7f4a6f321267ba9a58f70c6ee1dc858529213", "kind": "mechanism", "alt": "Upper row: propyne and water give prop-1-en-2-ol, an enol. Lower row: the pi bond of the enol takes a proton from the oxonium ion at the end carbon; then water takes the proton of the OH group and the pair of the O-H bond closes the C=O bond of propanone."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-water-gives-a-ketone", "source": "figs/O1/o1-11-water-gives-a-ketone.py", "function": "water", "labels": ["fig:cjg-water"], "sha256": "f629e459b824aa42250cffd3e3bcccff54f78c3a798b14792e4d393ce427f380", "kind": "mechanism", "alt": "Upper row: propyne and water give prop-1-en-2-ol, an enol. Lower row: the pi bond of the enol takes a proton from the oxonium ion at the end carbon; then water takes the proton of the OH group and the pair of the O-H bond closes the C=O bond of propanone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

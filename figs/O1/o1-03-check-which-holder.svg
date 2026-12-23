@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="231.92pt" viewBox="0 0 386.72 231.92">
 <!-- figure o1-03-check-which-holder from figs/O1/o1-03-check-which-holder.py, function pairs; fig:whe-check-holder -->
-<metadata id="m3-figure">{"name": "o1-03-check-which-holder", "source": "figs/O1/o1-03-check-which-holder.py", "function": "pairs", "labels": ["fig:whe-check-holder"], "sha256": "7d444c0e9557054bab954c1ef4e5ab435383cf0815809c071409db131d4bdc13", "kind": "structure", "alt": "Five pairs of structures. A: ethanol and ethanethiol. B: 2,2,2-trifluoroethanol and ethanol. C: 2-phenylethanol, with the group OH on a chain, and 4-methylphenol, with the group OH on the ring. D: ethyne and ethene. E: methylamine and methanol."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-check-which-holder", "source": "figs/O1/o1-03-check-which-holder.py", "function": "pairs", "labels": ["fig:whe-check-holder"], "sha256": "7b22af14f21047152cc91c00f070bd97388464424646361700f0d14c1161d535", "kind": "structure", "alt": "Five pairs of structures. A: ethanol and ethanethiol. B: 2,2,2-trifluoroethanol and ethanol. C: 2-phenylethanol, with the group OH on a chain, and 4-methylphenol, with the group OH on the ring. D: ethyne and ethene. E: methylamine and methanol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

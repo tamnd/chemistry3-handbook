@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure e1-11-three-lights-three-spectra from figs/E1/e1-11-three-lights-three-spectra.py, function three; fig:led-three-lights-three-spectra -->
-<metadata id="m3-figure">{"name": "e1-11-three-lights-three-spectra", "source": "figs/E1/e1-11-three-lights-three-spectra.py", "function": "three", "labels": ["fig:led-three-lights-three-spectra"], "sha256": "1ef234bea6fea6cd890b4fc0ed359b3dba747894f72142321e75004ae32dc0a5", "kind": "spectrum", "alt": "Three curves of light from 400 to 700 nanometres. Daylight: nearly level. Candle: almost nothing in the blue, and a steep climb to the red. White LED: a blue peak, a valley, a broad hill. Under each curve lies its band of colours."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-three-lights-three-spectra", "source": "figs/E1/e1-11-three-lights-three-spectra.py", "function": "three", "labels": ["fig:led-three-lights-three-spectra"], "sha256": "41dcb09526c04b428c3e3d33e24b824b19af807aa8e692fc6e891fda3ae2ed47", "kind": "spectrum", "alt": "Three curves of light from 400 to 700 nanometres. Daylight: nearly level. Candle: almost nothing in the blue, and a steep climb to the red. White LED: a blue peak, a valley, a broad hill. Under each curve lies its band of colours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

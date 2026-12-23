@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-11-why-blue-was-hard from figs/E1/e1-11-why-blue-was-hard.py, function story; fig:led-why-blue-was-hard -->
-<metadata id="m3-figure">{"name": "e1-11-why-blue-was-hard", "source": "figs/E1/e1-11-why-blue-was-hard.py", "function": "story", "labels": ["fig:led-why-blue-was-hard"], "sha256": "43cecc5fddb7666699e7085cb9c8de762b6d6251e7f9c39ff28c964beaa7844b", "kind": "graph", "alt": "A line of time from 1955 to 2020. End of the 1950s: red LEDs. 1986: a good crystal of gallium nitride. 1992: bright blue light. 2014: Nobel Prize for the blue LED. A bracket over the time between red and blue says: more than thirty years."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-why-blue-was-hard", "source": "figs/E1/e1-11-why-blue-was-hard.py", "function": "story", "labels": ["fig:led-why-blue-was-hard"], "sha256": "d79c67f3c3c5989686cfca337a79538b09e2f4c43ecb694fdb95859256914392", "kind": "graph", "alt": "A line of time from 1955 to 2020. End of the 1950s: red LEDs. 1986: a good crystal of gallium nitride. 1992: bright blue light. 2014: Nobel Prize for the blue LED. A bracket over the time between red and blue says: more than thirty years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

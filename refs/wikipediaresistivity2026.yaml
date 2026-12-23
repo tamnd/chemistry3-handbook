@@ -10,3 +10,4 @@ note: A table of the electrical resistivity of the elements near room temperatur
 uses:
   S13/08: Antimony (39 to 42 in units of 1e-8 ohm metre near room temperature), mercury (96), graphite (about 1000, depending on the direction) and silicon (about 100000).
   S14/08: Twenty metals at 298 kelvin, titanium and tin at 273 kelvin, in data/S14/twenty-metals.
+  S14/12: Which elements let a current through near room temperature.

@@ -50,7 +50,7 @@
     vi: độ thu hồi
   forms:
     en: [recoveries]
-  home: A1/02-from-the-sample-to-the-clear-solution
+  home: A1/02-from-the-sample-to-the-clear-solution/04-what-came-through
   prerequisites: [analyte]
 - id: interference
   term:
@@ -58,13 +58,13 @@
     vi: sự cản trở
   forms:
     en: [interferences]
-  home: A1/02-from-the-sample-to-the-clear-solution
+  home: A1/02-from-the-sample-to-the-clear-solution/05-hide-it-or-take-it-out
   prerequisites: [analyte, matrix-of-a-sample]
 - id: masking
   term:
     en: masking
     vi: sự che
-  home: A1/02-from-the-sample-to-the-clear-solution
+  home: A1/02-from-the-sample-to-the-clear-solution/05-hide-it-or-take-it-out
   prerequisites: [interference]
 - id: primary-standard
   term:

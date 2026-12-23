@@ -31,9 +31,9 @@ Here is a part of the table again, with a head that follows @eq:uni-number:
 The diffusion coefficient of water at normal pressure, measured by A. J. Easteal and others in 1989 and collected with the results of eight other papers in [@dietrich2018].
 
 Read each cell as an equation. On the left stands the head of its row, on the right stands the number:
-$$ \frac{D}{10^{-9}\,\mathrm{m^2/s}} = 2.296. $$
+$$ \frac{D}{10^{-9}\,\mathrm{m^2/s}} = \qty{2.296}{}. $$
 What is $D$? Multiply both sides by the thing below the line. It leaves the left side and arrives on the right:
-$$ D = 2.296 \times 10^{-9}\,\mathrm{m^2/s}. $$
+$$ D = \qty{2.296}{} \times 10^{-9}\,\mathrm{m^2/s}. $$
 
 That is all. You need no rule about "to the left" or "to the right", and you do not have to guess what the author meant. @fig:uni-head-as-equation shows the two steps.
 
@@ -42,7 +42,7 @@ From a cell of a table to the quantity. Write "head = number", and solve for the
 :::
 
 Now go to the table of the opening. Its head is "$D \times 10^9$, m²/s". Read it in the same way. The author has multiplied $D$ by $10^9$, and what came out was 2.296 m²/s:
-$$ D \times 10^9 = 2.296\,\mathrm{m^2/s}, \qquad\text{so}\qquad D = \frac{2.296\,\mathrm{m^2/s}}{10^9} = 2.296 \times 10^{-9}\,\mathrm{m^2/s}. $$
+$$ D \times 10^9 = \qty{2.296}{}\,\mathrm{m^2/s}, \qquad\text{so}\qquad D = \frac{\qty{2.296}{}\,\mathrm{m^2/s}}{10^9} = \qty{2.296}{} \times 10^{-9}\,\mathrm{m^2/s}. $$
 Ben is right, if the author kept this rule. The factor in the head tells you what *was done* to the quantity, before it came into the table. It is not an order to you to do it again.
 
 ## Three heads for one number {#sec:uni-three-heads}
@@ -63,7 +63,7 @@ What do you do when you meet one? Look for a value that you know. Or ask whether
 *In a table on the gas* $\ce{N2O5}$ *the head of a column is* $10^5\,k/\mathrm{s^{-1}}$*, and at 25 °C stands 3.38 [@daniels1921]. What is* $k$*, and is the size possible?*
 
 The cell says $10^5\,k/\mathrm{s^{-1}} = 3.38$. Solve it for $k$:
-$$ k = 3.38 \times 10^{-5}\,\mathrm{s^{-1}}. $$
+$$ k = \qty{3.38}{} \times 10^{-5}\,\mathrm{s^{-1}}. $$
 A half-life is $\ln 2$ divided by $k$ (@sec:straight-lines-from-curves), so it is $0.693/(\qty{3.38e-5}{1/s}) = \qty{2.05e4}{s}$, or 5.7 hours.
 
 *Test:* The other reading, $3.38 \times 10^{5}\,\mathrm{s^{-1}}$, gives a half-life of two millionths of a second. Daniels and Johnston read a pressure gauge every few minutes for hours. With such a gas there would have been nothing left to read.
@@ -82,7 +82,7 @@ A square centimetre, drawn larger. A millimetre is a tenth of a centimetre, but 
 :::
 
 Now the test:
-$$ 2.296\,\frac{\text{µm}^2}{\mathrm{ms}} = 2.296 \times \frac{10^{-12}\,\mathrm{m^2}}{10^{-3}\,\mathrm{s}} = 2.296 \times 10^{-9}\,\mathrm{m^2/s}. $$
+$$ \qty{2.296}{}\,\frac{\text{µm}^2}{\mathrm{ms}} = \qty{2.296}{} \times \frac{10^{-12}\,\mathrm{m^2}}{10^{-3}\,\mathrm{s}} = \qty{2.296}{} \times 10^{-9}\,\mathrm{m^2/s}. $$
 It is the same. The table of the source is printed in this unit, and its author wrote below the head what one unit of it is in m²/s. That costs one line, and it saves the reader from Anna's mistake.
 
 With a volume the prefix counts three times. So $\qty{1}{cm^3} = 10^{-6}\,\mathrm{m^3}$, and a litre, which is $1000\,\mathrm{cm^3}$, is $10^{-3}\,\mathrm{m^3}$. You will need both in a moment.

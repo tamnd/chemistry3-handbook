@@ -1,0 +1,55 @@
+# I1, chapter 2. Six formulas that nobody finds in a bottle, with a lattice on loan from a neighbour, and the question how wrong
+# the loan may be. The numbers are those of the text, single values of the edition of 1982 (refs/wagman1982.yaml).
+# Loans: NaCl2 and AlCl2 from MgCl2, KCl2 from CaCl2, MgCl3 from AlCl3, MgCl from NaCl, CaCl from KCl.
+# The still picture is figs/I1/i1-02-the-salt-that-is-not-there.py, which-formula-wins.
+inputs:
+  - key: who
+    label: {en: "Formula: 0 NaCl₂, 1 KCl₂, 2 MgCl₃, 3 MgCl, 4 CaCl, 5 AlCl₂", vi: "Công thức: 0 NaCl₂, 1 KCl₂, 2 MgCl₃, 3 MgCl, 4 CaCl, 5 AlCl₂"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+  - key: part
+    label: {en: "Lattice, in percent of the loan", vi: "Mạng lưới, tính theo phần trăm của giá trị mượn"}
+    unit: "%"
+    min: 80
+    max: 220
+    step: 2
+    start: 100
+readout:
+  - key: lat
+    label: {en: "Lattice enthalpy that you grant", vi: "Enthalpy mạng lưới bạn cho nó"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: heat
+    label: {en: "Heat of formation", vi: "Nhiệt tạo thành"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: gap
+    label: {en: "Height above its neighbours", vi: "Độ cao so với các chất lân cận"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  elements:
+    en: "Fails at the first test: the elements lie lower. How strong must the lattice become?"
+    vi: "Trượt phép thử thứ nhất: các đơn chất nằm thấp hơn. Mạng lưới phải mạnh tới mức nào?"
+  neighbours:
+    en: "Passes the first test and fails at the second: it is lower than its elements, but the neighbours lie lower still."
+    vi: "Qua phép thử thứ nhất và trượt phép thử thứ hai: thấp hơn đơn chất, nhưng các chất lân cận còn thấp hơn."
+  stays:
+    en: "With this lattice it would pass both tests. Compare the percentage with a fair error of a loan, some 10 percent."
+    vi: "Với mạng lưới này nó qua cả hai phép thử. Hãy so phần trăm này với sai số hợp lí của giá trị mượn, chừng 10 phần trăm."
+# From a second program (Python). By hand for NaCl2: 5176.99 - 2 * 233.13 = 4710.73, and 4710.73 - 2523.56 = +2187.
+checks:
+  - in: {who: 0, part: 100}
+    out: {lat: 2523.56, heat: 2187.1699999999996, gap: 2598.3199999999997, say: elements}
+  - in: {who: 0, part: 190}
+    out: {lat: 4794.763999999999, heat: -84.03399999999965, gap: 327.1160000000003, say: neighbours}
+  - in: {who: 3, part: 100}
+    out: {lat: 787.38, heat: -128.88, gap: 191.78000000000003, say: neighbours}
+  - in: {who: 3, part: 130}
+    out: {lat: 1023.5939999999999, heat: -365.09399999999994, gap: -44.43399999999991, say: stays}
+  - in: {who: 1, part: 130}
+    out: {lat: 2932.072, heat: 173.96799999999985, gap: 610.7179999999998, say: elements}
+  - in: {who: 5, part: 100}
+    out: {lat: 2523.56, heat: -257.5999999999999, gap: 211.87000000000012, say: neighbours}

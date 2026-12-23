@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o1-11-what-is-taken-what-is-seen from figs/O1/o1-11-what-is-taken-what-is-seen.py, function taken; fig:cjg-taken -->
-<metadata id="m3-figure">{"name": "o1-11-what-is-taken-what-is-seen", "source": "figs/O1/o1-11-what-is-taken-what-is-seen.py", "function": "taken", "labels": ["fig:cjg-taken"], "sha256": "247b617e32dda4457a285481488222765647a4177f4895644bf7867903989930", "kind": "spectrum", "alt": "A curve against the wavelength from 380 to 700 nanometres. It is high in the violet, blue and blue-green part, with tops at 451 and 478, and falls to almost nothing at 520. Under it a strip shows the colours: the green, yellow, orange and red part is not touched."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-what-is-taken-what-is-seen", "source": "figs/O1/o1-11-what-is-taken-what-is-seen.py", "function": "taken", "labels": ["fig:cjg-taken"], "sha256": "df7e262821a4df7a5c3233c66d04fe26654d66f273c0c803f9981760f10d48ca", "kind": "spectrum", "alt": "A curve against the wavelength from 380 to 700 nanometres. It is high in the violet, blue and blue-green part, with tops at 451 and 478, and falls to almost nothing at 520. Under it a strip shows the colours: the green, yellow, orange and red part is not touched."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
