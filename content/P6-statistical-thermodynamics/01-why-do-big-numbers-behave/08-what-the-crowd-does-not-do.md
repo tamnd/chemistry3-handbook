@@ -13,7 +13,7 @@ It was common in the tests of Bennett and Sözbilir with 91 students to read ent
 ::: misconception mis:thr-small-sample (Ten things show what a thousand would)
 You count ten molecules in a computer, and seven are in the left half. Is the left half the better place?
 
-The spread for ten is 1.6, so seven is an ordinary result. It comes, or a larger one, in 17 % of all looks. A small sample does not look like the whole (@mis:cha-small-sample). The title of a paper by Tversky and Kahneman calls the mistake a belief in the "law of small numbers" [@tversky1971]. (We saw only the title and the record.) Before you explain a difference, compute how wide chance alone would be.
+The spread for ten is 1.6, so seven is an ordinary result. It comes, or a larger one, in 17 % of all looks. A small sample does not look like the whole (@mis:cha-small-sample). The title of a paper by Tversky and Kahneman calls the mistake a belief in the "law of small numbers" [@tversky1971]. (We saw only the title and the record.) Before you explain a difference, compute how wide pure chance would be.
 :::
 
 ::: misconception mis:thr-middle (A rule pushes the crowd to the middle)
@@ -23,7 +23,7 @@ No. The next 100 will have about 50, as always. After 200 throws there are about
 :::
 
 ::: misconception mis:thr-only-one (Only the most probable distribution happens)
-We work with the largest distribution alone. So a gas is always in it?
+We work only with the largest distribution. So a gas is always in it?
 
 Hardly ever. With $10^{22}$ molecules, an exactly even split comes about once in $10^{11}$ looks. What happens is a narrow band of distributions around it, and no instrument can tell them from the middle one. We take the largest one for its *logarithm* (@sec:thr-largest-term). The small swings inside the band are real. In Chapter 12 they turn out to be useful.
 :::

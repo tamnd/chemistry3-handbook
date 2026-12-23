@@ -1364,7 +1364,7 @@
     vi: trạng thái vi mô
   forms:
     en: [microstates]
-  home: P6/01-why-do-big-numbers-behave
+  home: P6/01-why-do-big-numbers-behave/01-a-way-and-a-distribution
   prerequisites: [binomial-distribution]
 - id: macrostate
   term:
@@ -1372,13 +1372,13 @@
     vi: trạng thái vĩ mô
   forms:
     en: [macrostates]
-  home: P6/01-why-do-big-numbers-behave
+  home: P6/01-why-do-big-numbers-behave/01-a-way-and-a-distribution
   prerequisites: [microstate]
 - id: most-probable-distribution
   term:
     en: most probable distribution
     vi: phân bố có xác suất lớn nhất
-  home: P6/01-why-do-big-numbers-behave
+  home: P6/01-why-do-big-numbers-behave/01-a-way-and-a-distribution
   prerequisites: [macrostate]
 - id: boltzmann-factor
   term:

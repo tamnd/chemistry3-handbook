@@ -41,7 +41,7 @@ $$ R\ln2 = \qty{5.76}{J/(K mol)}, $$
 as in P2 (@ex:why-two-flasks). For three times the room it is $R\ln3 = \qty{9.13}{J/(K mol)}$. And for half as much again it is $R\ln1.5 = \qty{3.37}{J/(K mol)}$.
 :::
 
-In P3 you got the same formula without a single atom. You let the gas push a piston very slowly, you added up the heat, and you divided by the temperature (@eq:one-gas-entropy). @fig:thr-same-as-in-p3 puts the two roads side by side. They share no step. One road used a thermometer, the other one used cells and a coin. That they end at the same number is the first reason to believe in this volume.
+In P3 you got the same formula without a single atom. You let the gas push a piston slowly, you added up the heat, and you divided by the temperature (@eq:one-gas-entropy). @fig:thr-same-as-in-p3 puts the two roads side by side. They share no step. One road used a thermometer, the other one used cells and a coin. That they end at the same number is the first reason to believe in this volume.
 
 ::: figure fig:thr-same-as-in-p3 {fig=p6-01-same-as-in-p3 width=1}
 One mole of an ideal gas gets twice the room. Left: the entropy from heat and temperature, as in P3. Right: the entropy from the number of ways.
@@ -86,8 +86,4 @@ A gas stands in the first of three equal parts of a vessel, as in @fig:thr-check
 
 ::: figure fig:thr-check-three-parts {fig=p6-01-check-three-parts width=1}
 A vessel with three equal parts. The gas is in the first one.
-:::
-
-::: answer chk:thr-three-parts
-Each atom gets three places for one, so two atoms have $3^2 = 9$ times as many ways. One mole gains $R\ln3 = 9.13$ J/(K mol). With only the first wall gone it gains $R\ln2 = 5.76$ J/(K mol). When the second wall goes later, the room grows by half as much again, and $R\ln\tfrac32 = 3.37$ is added. The sum is 9.13 again. The entropy does not remember in how many steps you did it.
 :::

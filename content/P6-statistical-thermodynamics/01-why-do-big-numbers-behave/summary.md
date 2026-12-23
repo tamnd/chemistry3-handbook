@@ -11,7 +11,7 @@ From a count to its logarithm. Left: things that multiply. Right: what becomes o
 - *Way and distribution.* A way says for each thing where it is. A distribution says only how many are where (@def:thr-way, @def:thr-distribution).
 - *One name, many ways.* Single ways are equally likely. A result is likely when many ways carry its name (@sec:thr-no-way-is-special).
 - *Narrow.* The number strays more in a larger crowd, and the share strays less (@law:thr-width). The size of the crowd stands in the exponent of the price (@law:thr-price).
-- *Logarithm.* Ways multiply and logarithms add. What stays for each thing depends on the shares alone (@der:thr-shares).
+- *Logarithm.* Ways multiply and logarithms add. What stays for each thing depends only on the shares (@der:thr-shares).
 - *One move.* From a full state to an emptier one there are more ways (@eq:thr-one-move). Chapter 2 begins here.
 - *The largest is enough.* Not for the ways, but for their logarithm (@sec:thr-largest-term).
 - *Room.* A gas with more room has more ways, and its pressure is the gain (@der:thr-equal-pressure).
@@ -50,6 +50,6 @@ Answer them with the book closed, a day from now. If one does not come, go to th
 1. Why does a 10 come more often than a 9 with three dice? (@sec:thr-nine-or-ten)
 2. You throw four times as many squares. What happens to the width of the number, and to the width of the share? (@sec:thr-how-wide)
 3. Why is $\ln W$ the entropy, and not $W$? (@sec:thr-only-shares)
-4. The even split of 1000 squares has 2.5 % of the ways. Why may we still work with it alone? (@sec:thr-largest-term)
+4. The even split of 1000 squares has 2.5 % of the ways. Why may we still work with nothing but this one? (@sec:thr-largest-term)
 5. A wall slides between two gases. Where does it stop, and why there? (@sec:thr-wall-that-slides)
 6. What does the one assumption not say? (@sec:thr-not-visited)

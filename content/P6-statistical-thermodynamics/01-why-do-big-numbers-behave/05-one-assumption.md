@@ -7,7 +7,7 @@ We have counted ways and turned them into chances. For squares of paper nobody o
 Nobody can prove it. It is the one assumption of this volume, and everything after this page stands on it.
 
 ::: law law:thr-equal-ways (Each way has the same chance) {lean="none: an assumption about nature, not a theorem"}
-A sample is closed: no energy and no molecule goes in or out, and its volume is fixed. It was left alone for long enough. Then each of its ways has the same chance.
+A sample is closed: no energy and no molecule goes in or out, and its volume is fixed. Nobody has touched it for long enough. Then each of its ways has the same chance.
 :::
 
 P2 used this sentence as a model (@mod:why-equal-arrangements). Here we read it slowly, because each half of it can be misunderstood.
@@ -16,11 +16,11 @@ P2 used this sentence as a model (@mod:why-equal-arrangements). Here we read it 
 The assumption on a card. Left: what it says. Right: what it does not say.
 :::
 
-**"Closed."** The energy is fixed. Only ways with the same total energy are compared. A sample on your table is not closed, since it trades energy with the room. Then its ways do *not* have the same chance, and Chapter 2 finds what they have. It does so by putting the sample and the room into one large closed box and using this law for the whole box.
+*"Closed."* The energy is fixed. Only ways with the same total energy are compared. A sample on your table is not closed, since it trades energy with the room. Then its ways do *not* have the same chance, and Chapter 2 finds what they have. It does so by putting the sample and the room into one large closed box and using this law for the whole box.
 
-**"Left alone for long enough."** A gas that was let out of its flask a microsecond ago is still near the valve. Glass can wait for longer than there have been people to look at it, and its molecules never get round to the other ways. The law does not say how long is enough. That is a question for P4.
+*"For long enough."* A gas that was let out of its flask a microsecond ago is still near the valve. Glass can wait for longer than there have been people to look at it, and its molecules never get round to the other ways. The law does not say how long is enough. That is a question for P4.
 
-**"Each way."** Not each distribution. This is the difference of the first section, and it does all the work.
+*"Each way."* Not each distribution. This is the difference of the first section, and it does all the work.
 
 ## Not every way gets its turn {#sec:thr-not-visited}
 
@@ -54,8 +54,4 @@ A closed sample moves from few ways to many, because many are more. The other di
 
 ::: check chk:thr-which-has-entropy
 A friend shows you two photographs of 100 squares on a floor. In the first one 50 dots are up, and they form a neat chessboard. In the second one 50 dots are up, and they lie about without any pattern. She says that the second photograph has more entropy. What do you answer?
-:::
-
-::: answer chk:thr-which-has-entropy
-Each photograph shows one way, and both ways have the same chance, $2^{-100}$. A single way has no entropy. If the rule is "50 dots up", both photographs obey the same rule with the same number of ways, $1.0\times10^{29}$. If she means the rule "no pattern", she must first say what a pattern is. Then she can count, and she will find many more ways without a pattern than with one. The entropy belongs to that rule and not to the photograph.
 :::

@@ -2,6 +2,28 @@
 title: Solutions
 ---
 
+## Check yourself
+
+::: answer chk:thr-more-ways
+The order is B, D, A, C. B has all five things in one state: 1 way. D has 4 and 1: 5 ways. A has 3 and 2: 10 ways. C has 2, 2 and 1: $5!/(2!\,2!\,1!) = 30$ ways.
+:::
+
+::: answer chk:thr-how-wide
+For 400 squares the share has the width $1/(2\sqrt{400}) = 2.5\,\%$. This is the curve B, which falls to 0.61 of its height at 47.5 % and 52.5 %. The widest curve A has 5 %, for 100 squares. The narrowest, C, has 1.25 %, for 1600. Four times as many squares make the curve half as wide.
+:::
+
+::: answer chk:thr-add-or-multiply
+The pair has $\mathrm{e}^{20}\times\mathrm{e}^{30} = \mathrm{e}^{50}$ ways, so its entropy is $50\,k$. The third box multiplies the ways by 1 and adds $\ln 1 = 0$ to the entropy. Nothing changes. A sample with one single way has no entropy, and that is the third law in the language of counting (@law:why-third-law).
+:::
+
+::: answer chk:thr-three-parts
+Each atom gets three places for one, so two atoms have $3^2 = 9$ times as many ways. One mole gains $R\ln3 = 9.13$ J/(K mol). With only the first wall gone it gains $R\ln2 = 5.76$ J/(K mol). When the second wall goes later, the room grows by half as much again, and $R\ln\tfrac32 = 3.37$ is added. The sum is 9.13 again. The entropy does not remember in how many steps you did it.
+:::
+
+::: answer chk:thr-which-has-entropy
+Each photograph shows one way, and both ways have the same chance, $2^{-100}$. A single way has no entropy. If the rule is "50 dots up", both photographs obey the same rule with the same number of ways, $1.0\times10^{29}$. If she means the rule "no pattern", she must first say what a pattern is. Then she can count, and she will find many more ways without a pattern than with one. The entropy belongs to that rule and not to the photograph.
+:::
+
 ## First steps
 
 ::: solution exr:thr-nine-or-ten
@@ -65,7 +87,7 @@ On average 15, with the spread $\tfrac12\sqrt{30} = 2.7$. This takes each half o
 ::: solution exr:thr-election
 *(a)* $\tfrac12\sqrt{1000} = 15.8$ people, or 1.6 %.
 
-*(b)* $20/15.8 = 1.3$ widths. A gap that chance alone makes in one of nine polls is not a clear majority. "We cannot tell" would be the honest headline.
+*(b)* $20/15.8 = 1.3$ widths. A gap that pure chance makes in one of nine polls is not a clear majority. "We cannot tell" would be the honest headline.
 
 *(c)* Two widths are $1/\sqrt N = 0.02$, so $N = 2500$.
 
@@ -123,7 +145,7 @@ A rare event with the mean number $m$ has the spread $\sqrt m$. To turn a power 
 
 *(b)* 0.1 % are $2.4\times10^{16}$ molecules, which is $4.9\times10^6$ widths.
 
-*(c)* $z^2/2 = 1.2\times10^{13}$, so the chance is about $10^{-5\times10^{12}}$. The exponent alone has thirteen digits.
+*(c)* $z^2/2 = 1.2\times10^{13}$, so the chance is about $10^{-5\times10^{12}}$. The exponent by itself has thirteen digits.
 
 *(d)* A third of all looks lie outside one width. So one width must be 0.1 %, and $1/\sqrt N = 0.001$ gives $N = 10^6$. The cube then has $10^6/(2.4\times10^{19}) = 4.2\times10^{-14}$ cm³ and an edge of 0.35 µm.
 :::
@@ -153,5 +175,5 @@ The spread of one throw is $\tfrac12\sqrt{30}$, and the mean of 20 throws strays
 
 *(c)* No. A way with $k$ dots has the chance $0.6^k\,0.4^{30-k}$. Ways with more dots are more likely. All ways with the *same* $k$ still have equal chances.
 
-*(d)* Its chance is $0.6^{30} = 2\times10^{-7}$, and it is alone. There are $1.5\times10^8$ ways with 15 dots and $8.6\times10^7$ ways with 18 dots. Each of them is less likely, but there are so many. The most likely single way is not the most likely distribution. In Chapter 2 this happens to molecules: the lowest level is the most likely one, and still most of the sample is somewhere else.
+*(d)* Its chance is $0.6^{30} = 2\times10^{-7}$, and only one way shows 30 dots. There are $1.5\times10^8$ ways with 15 dots and $8.6\times10^7$ ways with 18 dots. Each of them is less likely, but there are so many. The most likely single way is not the most likely distribution. In Chapter 2 this happens to molecules: the lowest level is the most likely one, and still most of the sample is somewhere else.
 :::

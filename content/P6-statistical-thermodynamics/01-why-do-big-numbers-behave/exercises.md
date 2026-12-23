@@ -131,7 +131,7 @@ A thousand squares have the largest number of ways at 500 dots.
 
 *(b)* Show with the same idea that $W(510)/W(500)$ is about $\mathrm{e}^{-0.2}$. The exact value is 0.8189.
 
-*(c)* The even split alone has 2.5 % of all ways. Estimate how many splits around it you must take together to have 99.9 % of them.
+*(c)* The even split by itself has 2.5 % of all ways. Estimate how many splits around it you must take together to have 99.9 % of them.
 
 *(d)* Which part of the 1001 splits is this? And for $10^{22}$ molecules?
 :::

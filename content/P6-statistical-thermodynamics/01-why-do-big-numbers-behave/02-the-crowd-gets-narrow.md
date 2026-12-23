@@ -16,7 +16,7 @@ For a thousand coins the ways from 450 to 550 heads have to be added. A program 
 The chance of each number of heads, for 10 coins and for 1000. The part that wins the bet is dark with oblique lines. The lower axis is the share of heads in both pictures.
 :::
 
-In @fig:thr-two-bets both axes at the bottom show the *share* of heads. Drawn like this, the thousand coins are a needle. Your bicycle is not quite safe with a chance of 0.9986. With ten thousand coins the same bet loses less than once in $10^{20}$ times, and you may add the house.
+In @fig:thr-two-bets both axes at the bottom show the *share* of heads. Drawn like this, the thousand coins are a needle. Your bicycle is not safe, even with a chance of 0.9986. With ten thousand coins the same bet loses less than once in $10^{20}$ times, and you may add the house.
 
 ## How wide {#sec:thr-how-wide}
 
@@ -45,7 +45,7 @@ Dice have no half and half. Does the narrowing work for them too? One die shows 
 The chance of each mean value for 1, 2, 10 and 100 dice, counted in full. The spread is 49 %, 35 %, 15 % and 4.9 % of the mean.
 :::
 
-@fig:thr-mean-of-many-dice begins as a flat row and ends as a narrow hill. The die could have had any numbers on its sides. The hill would stand at another place, and it would get narrow in the same way. For $N$ parts that act alone, the relative spread is a constant divided by $\sqrt N$. Remember this. A molecule is a die with very many sides, and its energy is the number on top.
+@fig:thr-mean-of-many-dice begins as a flat row and ends as a narrow hill. The die could have had any numbers on its sides. The hill would stand at another place, and it would get narrow in the same way. For $N$ parts that do not know of each other, the relative spread is a constant divided by $\sqrt N$. Remember this. A molecule is a die with thousands of sides, and its energy is the number on top.
 
 Now put in the $N$ of chemistry. One cubic centimetre of a gas at 25 °C and 1 bar has $2.4\times10^{19}$ molecules, and one divided by the root of this is $2\times10^{-10}$. No gauge has ten digits. The needle stands still because the crowd is large, and not because the molecules are calm.
 
@@ -57,7 +57,7 @@ How much the number of molecules in a small open cube of a gas goes up and down,
 
 ## The price of a gap {#sec:thr-price}
 
-How unlikely is a result that is off by a given amount? Let the share of marks be $\tfrac12 + \delta$. F1 found that the logarithm of the chance is a parabola (@der:cha-gauss). Read as a number of ways, the same result says something new.
+How unlikely is a result that is off by a given amount? Let the share of marks be $\tfrac12 + \delta$. F1 found that the logarithm of the chance is a parabola (@der:cha-gauss). Read for ways and not for chances, the same result says something new.
 
 ::: law law:thr-price (The price of a gap) {lean="none: an approximation for a small gap, checked against the count"}
 Let $W(\delta)$ be the number of ways with the share $\tfrac12 + \delta$ of marks. For a gap $\delta$ that is small beside ½ and a large $N$,
@@ -80,8 +80,4 @@ One of the three curves in @fig:thr-check-how-wide belongs to 400 squares. The o
 
 ::: figure fig:thr-check-how-wide {fig=p6-01-check-how-wide width=1}
 Three curves for the share of marks. Each is drawn as high as the others, so only the width counts.
-:::
-
-::: answer chk:thr-how-wide
-For 400 squares the share has the width $1/(2\sqrt{400}) = 2.5\,\%$. This is the curve B, which falls to 0.61 of its height at 47.5 % and 52.5 %. The widest curve A has 5 %, for 100 squares. The narrowest, C, has 1.25 %, for 1600. Four times as many squares make the curve half as wide.
 :::

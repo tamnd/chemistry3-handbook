@@ -19,11 +19,11 @@ The sum 7 has 6 ways: 1 and 6, 2 and 5, 3 and 4, 4 and 3, 5 and 2, 6 and 1. The 
 You need two words for this, and they go through the whole volume.
 
 ::: definition def:thr-way (Way)
-A **way** says for each single thing in which state it is. When the things are the molecules of a sample, books also call it a **microstate**.
+A *way* says for each single thing in which state it is. When the things are the molecules of a sample, books also call it a **microstate**.
 :::
 
 ::: definition def:thr-distribution (Distribution)
-A **distribution** says only how many things are in each state, or it gives another number of the whole crowd, such as a sum. Its number of ways is $W$. Books also call it a **macrostate**. The distribution with the largest $W$ is the **most probable distribution**.
+A *distribution* says only how many things are in each state, or it gives another number of the whole crowd, such as a sum. Its number of ways is $W$. Books also call it a **macrostate**. The distribution with the largest $W$ is the **most probable distribution**.
 :::
 
 Volume P2 had the same pair of ideas under the names arrangement and split (@def:why-ways). We need the wider word, because soon there will be more than two places for a molecule to be. "Way" is short, and you will read it several hundred times.
@@ -46,7 +46,7 @@ The triples of the sums 9 and 10, and in how many orders the three dice can show
 
 A triple is not a way. Paint the dice blue, red and green. The triple 2 3 4 can now fall in $3\times2\times1 = 6$ orders, 1 4 4 in three orders, and 3 3 3 in only one. @fig:thr-three-dice-by-hand adds them up: 25 ways for the 9 and 27 ways for the 10, out of $6^3 = 216$. The 10 wins, by one throw in 108.
 
-So before each count, ask yourself: are the things **marked**, so that you can tell them apart, or are they **alike**? Real dice are marked, also when all of them are white. You could follow each one with your eyes. In this chapter all things are marked. Molecules of one gas are a harder case, and Chapter 4 has to pay for it.
+So before each count, ask yourself: are the things *marked*, so that you can tell them apart, or are they *alike*? Real dice are marked, also when all of them are white. You could follow each one with your eyes. In this chapter all things are marked. Molecules of one gas are a harder case, and Chapter 4 has to pay for it.
 
 ## No way is special {#sec:thr-no-way-is-special}
 
@@ -88,8 +88,4 @@ Look at @fig:thr-check-more-ways. Five marked squares are on the table, or five 
 
 ::: figure fig:thr-check-more-ways {fig=p6-01-check-which-has-more-ways width=1}
 Four distributions of five marked things over three states. Which has the fewest ways, and which has the most?
-:::
-
-::: answer chk:thr-more-ways
-The order is B, D, A, C. B has all five things in one state: 1 way. D has 4 and 1: 5 ways. A has 3 and 2: 10 ways. C has 2, 2 and 1: $5!/(2!\,2!\,1!) = 30$ ways.
 :::

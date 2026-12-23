@@ -2,7 +2,7 @@
 title: Flashes in the dark
 ---
 
-Squares of paper were made for this chapter. Atoms were not. In 1910 Ernest Rutherford and Hans Geiger counted flashes on a small screen, one for each particle that a weak source sent out. They wanted to know if the atoms fall apart by chance alone [@rutherford1910]. Volume F1 tells the story and shows their table (@xp:cha-rutherford-geiger). You now ask the table a sharper question.
+Squares of paper were made for this chapter. Atoms were not. In 1910 Ernest Rutherford and Hans Geiger counted flashes on a small screen, one for each particle that a weak source sent out. They wanted to know if the atoms fall apart by nothing but chance [@rutherford1910]. Volume F1 tells the story and shows their table (@xp:cha-rutherford-geiger). You now ask the table a sharper question.
 
 ::: lab lab:thr-flashes (Is it chance, and nothing else?) {kind=data data=F1/rutherford-geiger-1910}
 
@@ -11,7 +11,7 @@ All the work here is with numbers. There is no source, and none is needed.
 If a flash comes by pure chance, how wide is the count? There are very many atoms, and each has a tiny chance to fall apart in the next seconds. F1 found the rule for this case (@der:cha-rare): the variance, the square of the spread, is equal to the mean. So one single number tests the idea:
 $$ \text{ratio} = \frac{\text{variance of the counts}}{\text{mean of the counts}}. $$
 
-Chance alone gives 1. If the atoms took turns, as people at a counter do, the counts would be too even, and the ratio would be below 1. If one atom could set off its neighbours, the flashes would come in bursts, and the ratio would be above 1.
+Pure chance gives 1. If the atoms took turns, as people at a counter do, the counts would be too even, and the ratio would be below 1. If one atom could set off its neighbours, the flashes would come in bursts, and the ratio would be above 1.
 
 **The table.** In 2608 intervals of 7.5 seconds they counted 10 097 flashes. The paper gives the table in four parts, for four lengths of the paper tape.
 

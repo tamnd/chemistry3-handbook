@@ -6,7 +6,7 @@ title: Thirty squares of paper
 
 You have read that a crowd of squares gets narrow. Now make the crowd. This lab costs one sheet of paper and about 40 minutes.
 
-::: lab lab:thr-thirty-squares (Thirty squares, twenty throws) {kind=home kit=kitchen materials="paper 1 piece"}
+::: lab lab:thr-thirty-squares (Thirty squares, twenty throws) {kind=home kit=kitchen materials="paper 1 piece, paper-bag 1 piece"}
 
 You need one sheet of paper, a pencil, a ruler, scissors with round ends, and a large envelope or a paper bag.
 

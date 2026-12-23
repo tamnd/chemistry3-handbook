@@ -59,7 +59,7 @@ $$ -(0.4\ln0.4 + 0.3\ln0.3 + 0.2\ln0.2 + 0.1\ln0.1) = \qty{1.280}{}. $$
 So $\ln W$ is about 1.280 for each thing. For ten things that gives 12.80. The true value is $\ln 12\,600 = 9.44$, which is bad. For a hundred things it is 128.0 against 121.3. For a million it is 1 279 854 against 1 279 834, and nobody could tell the two apart with an instrument.
 :::
 
-@fig:thr-shares-to-ways shows the four sizes together. Two things are worth your attention. The formula gets better with the size of the crowd, and what stays of $W$ in the end is *one number for each thing*, which depends on the shares alone. Two litres of a gas have twice the $\ln W$ of one litre, because the shares are the same. In P3 you called such a quantity extensive, and you had to believe it. Now you can count it.
+@fig:thr-shares-to-ways shows the four sizes together. Two things are worth your attention. The formula gets better with the size of the crowd, and what stays of $W$ in the end is *one number for each thing*, which depends only on the shares. Two litres of a gas have twice the $\ln W$ of one litre, because the shares are the same. In P3 you called such a quantity extensive, and you had to believe it. Now you can count it.
 
 ::: figure fig:thr-peak-in-logarithm {fig=p6-01-peak-in-logarithm width=1}
 The logarithm of the number of ways for $N$ squares, divided by $N$, against the share of marks. The curves for 10, 100 and 1000 squares move up to one limit, the dashed line.
@@ -86,7 +86,7 @@ So as long as one state is fuller than the other, a move to the emptier one lead
 
 ## The largest term is enough {#sec:thr-largest-term}
 
-The ways of all distributions together are $2^N$ for $N$ squares. The even split has only a part of them, and the part gets smaller: 25 % for 10 squares, 8 % for 100, 2.5 % for 1000. So it seems wrong to work with the even split alone.
+The ways of all distributions together are $2^N$ for $N$ squares. The even split has only a part of them, and the part gets smaller: 25 % for 10 squares, 8 % for 100, 2.5 % for 1000. So it seems wrong to work with nothing but the even split.
 
 In the logarithm it is right. Compare two numbers, both exact. The even split has at most all the ways, $2^N$. And it has at least one part in $N+1$ of them, because there are $N+1$ splits and none of them has more. Take the logarithm of both:
 $$ N\ln2 - \ln(N+1) \;\le\; \ln W_\text{max} \;\le\; N\ln2. $$ {#eq:thr-largest}
@@ -98,7 +98,7 @@ For $10^{22}$ molecules the loss is at most $\ln(10^{22}) = \qty{50.7}{}$, and $
 :::
 
 ::: figure fig:thr-largest-term {fig=p6-01-largest-term-takes-all width=1}
-How much of $N\ln2$ the largest term holds alone. Points: the count. Shaded: where @eq:thr-largest allows it to be.
+How much of $N\ln2$ the largest term holds by itself. Points: the count. Shaded: where @eq:thr-largest allows it to be.
 :::
 
 This is the reason for the most common shortcut of the volume. We look for the one distribution with the most ways, and we take its $\ln W$ for the whole sample. @fig:thr-largest-term shows how fast the shortcut gets good.
@@ -113,8 +113,4 @@ Two closed boxes stand side by side in @fig:thr-check-add. One has $\mathrm{e}^{
 
 ::: figure fig:thr-check-add {fig=p6-01-check-add-or-multiply width=1}
 Two closed boxes, and a third one with a single way. What multiplies here, and what adds?
-:::
-
-::: answer chk:thr-add-or-multiply
-The pair has $\mathrm{e}^{20}\times\mathrm{e}^{30} = \mathrm{e}^{50}$ ways, so its entropy is $50\,k$. The third box multiplies the ways by 1 and adds $\ln 1 = 0$ to the entropy. Nothing changes. A sample with one single way has no entropy, and that is the third law in the language of counting (@law:why-third-law).
 :::
