@@ -1,0 +1,55 @@
+# Q1, chapter 5. A flat cut through a state of the third level of hydrogen. The cut stands upright and moves away from the nucleus. Blue is plus and orange is minus, dashed lines are nodes.
+# The colours keep one scale for each state, so the pattern grows pale far from the nucleus. The still picture is figs/Q1/q1-05-slice-through-a-cloud.py.
+uses: space
+inputs:
+  - key: state
+    label: {en: "State (1 3s, 2 3p along z, 3 3d xz)", vi: "Trạng thái (1 là 3s, 2 là 3p theo z, 3 là 3d xz)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: away
+    label: {en: "Distance of the cut from the nucleus, pm", vi: "Khoảng cách từ vết cắt đến hạt nhân, pm"}
+    min: 0
+    max: 1000
+    step: 10
+    start: 0
+readout:
+  - key: rings
+    label: {en: "Round nodes in this cut", vi: "Số nút tròn trong vết cắt này"}
+    digits: 0
+  - key: wide
+    label: {en: "Radius of the outer ring", vi: "Bán kính của vòng ngoài"}
+    unit: "pm"
+    digits: 0
+say:
+  all:
+    en: "The cut meets each round node as a ring. Move the cut away from the nucleus and watch the smallest ring."
+    vi: "Vết cắt gặp mỗi nút cầu thành một vòng tròn. Hãy đưa vết cắt ra xa hạt nhân và nhìn vòng nhỏ nhất."
+  one-left:
+    en: "The inner ball lies wholly on one side of the cut now, so its ring is gone. The outer ring is left."
+    vi: "Mặt cầu bên trong nay nằm hẳn về một phía của vết cắt nên vòng của nó đã biến mất. Chỉ còn vòng ngoài."
+  gone:
+    en: "The cut has left the last round node behind. A straight node, when the state has one, is still here."
+    vi: "Vết cắt đã đi qua khỏi nút cầu cuối cùng. Nút thẳng, nếu trạng thái có, thì vẫn còn đây."
+  lines:
+    en: "This state has no round node. Its two planes stay two lines in each cut, and only the colours grow pale."
+    vi: "Trạng thái này không có nút cầu. Hai mặt phẳng nút vẫn là hai đường thẳng trong mọi vết cắt, chỉ có màu là nhạt dần."
+# The round nodes of 3s lie at (9 - 3 root 3)/2 and (9 + 3 root 3)/2 bohr, and the one of 3p lies at 6 bohr. A cut at the distance d gives a ring of the radius root(r^2 - d^2).
+checks:
+  - in: {state: 1, away: 0}
+    out: {rings: 2, wide: 375.61401697527, say: all}
+  - in: {state: 1, away: 100}
+    out: {rings: 2, wide: 362.0578541453, say: all}
+  - in: {state: 1, away: 110}
+    out: {rings: 1, wide: 359.14605628949, say: one-left}
+  - in: {state: 1, away: 380}
+    out: {rings: 0, wide: 0, say: gone}
+  - in: {state: 2, away: 0}
+    out: {rings: 1, wide: 317.5063263264, say: all}
+  - in: {state: 2, away: 200}
+    out: {rings: 1, wide: 246.59737885324, say: all}
+  - in: {state: 2, away: 320}
+    out: {rings: 0, wide: 0, say: gone}
+  - in: {state: 3, away: 300}
+    out: {rings: 0, wide: 0, say: lines}
