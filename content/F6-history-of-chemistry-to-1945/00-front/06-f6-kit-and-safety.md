@@ -32,7 +32,7 @@ Find the number of the poison centre of your country before the first lab, and w
 
 ## When something goes wrong
 
-- **Something is in an eye:** vinegar, baking soda, a grain. Do not rub, because a splinter may be in it. Take contact lenses out if that is easy, and rinse at once with a gentle stream of water that is not hot, for 15 to 20 minutes [@poisoncontrol2026]. Somebody else calls the poison centre while you rinse. Whoever is alone rinses first and calls then.
+- **Something is in an eye:** vinegar, baking soda, a grain. Do not rub, because a splinter may be in it. Take contact lenses out if that is easy, and rinse at once with a gentle stream of water that is not hot, for 15 to 20 minutes [@poisoncontrol2026]. Somebody else calls the poison centre while you rinse. When there is nobody else, rinse first and call then.
 - **A splinter of steel wool sticks in the eye.** Nobody rubs or touches the eye, and nobody at home pulls the splinter out. Go to the emergency department of a hospital [@nhseye2026].
 - **Somebody chokes, cannot breathe, falls down, has a seizure or cannot be awakened.** Call the emergency number at once [@poisoncontrolfirstaid2026].
 
