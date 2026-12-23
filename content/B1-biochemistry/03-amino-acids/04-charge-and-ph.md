@@ -90,6 +90,7 @@ With three groups there is a short way too. Look for the form *without* a charge
 Find the pI of free aspartic acid (1.88, 3.65, 9.60) and of free lysine (2.18, 8.95, 10.53).
 
 *Solution.* *Aspartic acid.* At pH 1 it has one plus and no minus. The first proton leaves with 1.88, and then the molecule has one plus and one minus: this is the form without a charge. The next proton leaves with 3.65. So $\mathrm{pI} = (1.88 + 3.65)/2 = 2.77$.
+
 *Lysine.* It begins with two plus charges. The first proton (2.18) brings it to $+1$ and the second (8.95) to zero. The third leaves with 10.53, so $\mathrm{pI} = (8.95 + 10.53)/2 = 9.74$.
 
 *Check.* The group that we left out must not matter. At pH 2.77 the amino group of aspartic acid has lost only one proton in seven million. So the rule for two groups holds.
@@ -129,7 +130,9 @@ This is a general rule. *A protein dissolves worst at its isoelectric point.* It
 How much casein is in 200 mL of milk? How much vinegar does this casein need?
 
 *Solution.* Four fifths of 32 g/L are 26 g/L, so 0.200 L hold $26 \times 0.200 = 5.2$ g.
+
 For the vinegar, count charges. From their sequences the two most common caseins have a mean charge of $-10$ and $-6$ at pH 6.7. (Groups with phosphate, which they also carry, make it more negative.) Take $-10$ and 24,000 g/mol. Then 5.2 g are 0.22 mmol, and they need about 2.2 mmol of protons.
+
 Vinegar with 50 g of acetic acid in a litre has 0.83 mol/L, so one small spoon of 5 mL holds 4.2 mmol. At pH 4.6 only 41 percent of it has given its proton away, that is 1.7 mmol.
 
 *Check.* So the casein needs more than *one* small spoon. Milk also has phosphate and citrate, which take protons too, so expect several. You can count them in @lab:ami-casein.
