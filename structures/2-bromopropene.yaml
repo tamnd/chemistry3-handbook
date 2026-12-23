@@ -1,0 +1,12 @@
+id: 2-bromopropene
+name: 2-bromopropene
+formula: C3H5Br
+charge: 0
+smiles: "CC(Br)=C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0, 1]
+    - [0.866, -0.5]

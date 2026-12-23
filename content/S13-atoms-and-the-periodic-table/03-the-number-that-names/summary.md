@@ -4,7 +4,7 @@ title: Summary
 
 Three cards without names stood at the beginning. One number was enough to name them, and it is the plus of the nucleus.
 
-- *The protons give the name.* The atomic number $Z$ is the number of protons. All atoms with the same $Z$ are one element (@def:zed-proton-number). No flame and no acid changes it.
+- *The protons give the name.* The proton number $Z$ is the number of protons in the nucleus. All atoms with the same $Z$ are one element (@def:zed-proton-number). No flame and no acid changes it.
 - *The neutrons give mass.* A neutron has no charge and nearly the mass of a proton (@def:zed-neutron). Atoms with the same $Z$ and different $N$ are isotopes of one element.
 - *Isotopes are the usual thing.* Each atom is an isotope of its element. Most isotopes in nature never decay.
 - *The electrons give the charge.* An atom that loses or gains electrons becomes an ion. The name stays (@sec:electrons-come-and-go).
@@ -20,11 +20,11 @@ Which number answers which question?
 
 | Symbol | Meaning | Where |
 | ------------ | -------------------------------------- | ------------ |
-| $Z$ | atomic number: how many protons | @def:zed-proton-number |
+| $Z$ | proton number: how many protons | @def:zed-proton-number |
 | $N$ | how many neutrons | @def:zed-neutron |
 | $A$ | mass number: protons and neutrons together | @sec:zed-two-counts |
 | p, n, $\ce{e-}$ | proton, neutron, electron | @sec:zed-chadwick |
-| $\ce{^{35}_{17}Cl-}$ | mass number above, atomic number below, charge on the right | @sec:zed-read-a-symbol |
+| $\ce{^{35}_{17}Cl-}$ | mass number above, proton number below, charge on the right | @sec:zed-read-a-symbol |
 
 ## Six questions for tomorrow
 

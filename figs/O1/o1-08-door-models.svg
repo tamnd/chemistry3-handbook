@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.29pt" height="126.07pt" viewBox="0 0 361.29 126.07">
 <!-- figure o1-08-door-models from figs/O1/o1-08-door-models.py, function door_models; fig:sub-doors -->
-<metadata id="m3-figure">{"name": "o1-08-door-models", "source": "figs/O1/o1-08-door-models.py", "function": "door_models", "labels": ["fig:sub-doors"], "sha256": "4b2099e57ab415c0dd13defbd2b1f9d7fbd1e1b3f884dc9fb1d71664efba41d8", "kind": "molecule-3d", "alt": "Five molecules in a row, seen from the side away from bromine, as balls that touch. In the first one a large part of the green carbon atom is free. In the next three a chain stands beside it. In the last one a methyl group stands in front of it, and only a thin part is seen."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-door-models", "source": "figs/O1/o1-08-door-models.py", "function": "door_models", "labels": ["fig:sub-doors"], "sha256": "7be7ee1cc1cedf0059ecaaf66e0a2636ba6eda072833b792d2e42eee31ea7b47", "kind": "molecule-3d", "alt": "Five molecules in a row, seen from the side away from bromine, as balls that touch. In the first one a large part of the green carbon atom is free. In the next three a chain stands beside it. In the last one a methyl group stands in front of it, and only a thin part is seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

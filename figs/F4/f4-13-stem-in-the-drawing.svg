@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-13-stem-in-the-drawing from figs/F4/f4-13-stem-in-the-drawing.py, function stem_in_the_drawing; fig:wor-stem-drawing -->
-<metadata id="m3-figure">{"name": "f4-13-stem-in-the-drawing", "source": "figs/F4/f4-13-stem-in-the-drawing.py", "function": "stem_in_the_drawing", "labels": ["fig:wor-stem-drawing"], "sha256": "650b1e791c208900000929f38661ddac7dcabbe121b583e3f7172abf143a939f", "kind": "structure", "alt": "The skeletal formulas of atenolol and propranolol. In colour is the part that both have: an oxygen atom, a carbon atom, a carbon atom with OH, another carbon atom, NH and a carbon atom with two methyl groups. The rings at the right ends differ."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-stem-in-the-drawing", "source": "figs/F4/f4-13-stem-in-the-drawing.py", "function": "stem_in_the_drawing", "labels": ["fig:wor-stem-drawing"], "sha256": "1eb5591989a8c8c2e0894edaa88758d364acd0de01a1826f26f97273be8611c3", "kind": "structure", "alt": "The skeletal formulas of atenolol and propranolol. In colour is the part that both have: an oxygen atom, a carbon atom, a carbon atom with OH, another carbon atom, NH and a carbon atom with two methyl groups. The rings at the right ends differ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

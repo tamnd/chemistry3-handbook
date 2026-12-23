@@ -1,0 +1,41 @@
+# O1, chapter 2. Stearic and oleic acid turn together, and the readout gives the bend that the eye sees from this side. The still
+# picture is figs/O1/o1-02-oil-models-3d.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -15
+    max: 15
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: stearic
+    label: {en: "Bend you see, stearic acid", vi: "Góc gập nhìn thấy, stearic acid"}
+    unit: "°"
+    digits: 0
+  - key: oleic
+    label: {en: "Bend you see, oleic acid", vi: "Góc gập nhìn thấy, oleic acid"}
+    unit: "°"
+    digits: 0
+say:
+  shows:
+    en: "The bend is in view. It belongs to the double bond, and it is there from every side, even when you cannot see it."
+    vi: "Chỗ gập đang lộ ra. Nó thuộc về liên kết đôi, và nhìn từ phía nào thì nó vẫn ở đó, ngay cả khi bạn không thấy."
+  hides:
+    en: "From this side the bend hides, and both chains look straight. One view of a molecule can deceive you."
+    vi: "Nhìn từ phía này, chỗ gập bị giấu đi và cả hai mạch trông đều thẳng. Chỉ một góc nhìn có thể đánh lừa bạn."
+# Calculated a second time with numpy from the places in structures/: 0.1 and 68.3 at the start, 0.0 and 0.2 after a tilt of 90,
+# 0.0 and 37.1 after a tilt of 60.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {stearic: 0.0758982429576841, oleic: 68.34034243770611, say: shows}
+  - in: {turn: 0, tilt: 60}
+    out: {stearic: 0.03795115791519386, oleic: 37.083386966010885, say: shows}
+  - in: {turn: 0, tilt: 90}
+    out: {stearic: 0.0, oleic: 0.16879857183418503, say: hides}

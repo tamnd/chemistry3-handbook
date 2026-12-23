@@ -138,6 +138,14 @@ milk:
     elementary: {amount: 200 mL}
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+butter:
+  name: {en: "butter", vi: "bơ"}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 20 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin, in a closed bag; not the sink", vi: "thùng rác, trong túi buộc kín; không đổ vào bồn rửa"}
+  note: "Never heated in a lab. A person with an allergy to milk does not take part. What was in the lab is not food any more. If it stands in a refrigerator, it is covered, has a label that says it is no food, and stands on a tray away from food and out of the reach of children. It goes into the bin at the latest after five days. Butter on the floor is slippery, so it is wiped up at once with paper and then with soap and water."
 egg:
   name: {en: "egg", vi: "trứng"}
   words: {en: ["egg", "eggs", "egg white"], vi: ["trứng", "lòng trắng trứng"]}
@@ -219,10 +227,12 @@ sand:
   words: {en: ["sand"], vi: ["cát"]}
   kit: kitchen
   limits:
-    high: {amount: 50 g}
+    elementary: {amount: 100 g}
+    middle: {amount: 50 g}
+  adult: true
   buy: {en: "a shop for toys or for aquariums", vi: "cửa hàng đồ chơi hoặc cửa hàng cá cảnh"}
   disposal: {en: "the waste bin, never the sink", vi: "thùng rác, không bao giờ đổ vào bồn rửa"}
-  note: "Washed sand with grains that one can see, never fine quartz powder. It is poured slowly and near the bowl, and nobody blows at it, because the dust is bad for the lungs. Glasses on. In the sink it blocks the pipe."
+  note: "Washed sand with grains that one can see, never fine quartz powder. It is poured slowly and near the bowl, and nobody blows at it, because the dust is bad for the lungs. Glasses on. In the sink it blocks the pipe. At the elementary level it is washed and dry play sand, at most 100 g, and only in a clear plastic jar of at most 200 mL that an adult has filled, closed and taped, so no grain is loose. From the middle level on an open bowl is allowed, and the limit is 50 g."
 paper-clips:
   name: {en: "steel paper clips", vi: "kẹp giấy bằng thép"}
   words: {en: ["paper clip", "paper clips"], vi: ["kẹp giấy"]}
@@ -237,10 +247,11 @@ magnet:
   words: {en: ["magnet", "magnets"], vi: ["nam châm"]}
   kit: kitchen
   limits:
-    high: {amount: 1 piece}
-  buy: {en: "the door of the fridge", vi: "cửa tủ lạnh"}
+    elementary: {amount: 1 piece}
+  adult: true
+  buy: {en: "a shop for school things: one dark grey ceramic magnet in one piece, larger than the fist of a child; from high school on also the door of the fridge", vi: "cửa hàng thiết bị trường học: một nam châm gốm màu xám đen, nguyên khối, lớn hơn nắm tay trẻ em; từ cấp trung học phổ thông có thể lấy ở cửa tủ lạnh"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
-  note: "One large and weak magnet, never a small strong one, and never two. A magnet and a piece of steel, or two magnets, can pull at each other through the walls of the gut of a child who swallows them. It is counted before and after the lab. When one is swallowed, call the emergency number at once and go to a hospital. No iron filings."
+  note: "One large and weak magnet, never a small strong one, and never two. A magnet and a piece of steel, or two magnets, can pull at each other through the walls of the gut of a child who swallows them. It is counted before and after the lab. When one is swallowed, call the emergency number at once and go to a hospital. No iron filings. At the elementary level and the middle level only the adult holds it, the whole time, and it is never small and shiny, never one of a set and never from a fridge or a toy. A magnet that is chipped or broken goes away. The adult asks everybody in the home about a pacemaker or another implant before the magnet comes out: it stays at least 15 cm away from such a device. At the end the adult counts it and locks it up."
 dry-beans:
   name: {en: "dry beans", vi: "đậu hạt khô"}
   words: {en: ["dry bean", "dry beans", "dried bean", "dried beans", "bean", "beans"], vi: ["đậu hạt khô", "hạt đậu", "đậu khô"]}
@@ -279,6 +290,69 @@ tea-bag:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched. In water only from the undergraduate level: at most 3 bags in one run, with tap water up to 50 °C and no stove; an adult pours the warm water and stands beside it. Wet bags are never drunk from: tea from a lab table is no drink, whatever is in it, and a wet bag from a lab goes into the bin. The glasses of the lab do not go back to the kitchen."
+
+# For the youngest readers (volume S1, docs/plan/volumes/S1.md, Section 7). The plain words "paper", "cloth", "towel" and "stone" are not in the words of these entries, because many home labs have a sheet to write on, a cloth to wipe with or a stone that a text only speaks of. An elementary lab lists the entry all the same.
+
+paper:
+  name: {en: "sheets of paper", vi: "tờ giấy"}
+  words: {en: ["used paper", "baking paper"], vi: ["giấy đã dùng", "giấy nướng bánh"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 10 pieces}
+  adult: true
+  buy: {en: "the home: writing paper, newspaper, kitchen paper, baking paper or card", vi: "có sẵn ở nhà: giấy viết, giấy báo, giấy bếp, giấy nướng bánh hoặc bìa"}
+  disposal: {en: "the paper recycling when it is clean and dry; wet paper and pulp into the waste bin, never into the sink", vi: "thùng tái chế giấy nếu sạch và khô; giấy ướt và bột giấy bỏ thùng rác, không đổ vào bồn rửa"}
+  note: "No staples, no till receipt, no glossy paper and no envelope with a window. An adult cuts it before the lab. Nobody puts it into the mouth. Ink comes off on wet hands, so hands are washed, and a bowl, a sieve or a spoon that had printed paper in it does not go back to the kitchen. No flame, no iron and no heater near it."
+cloth:
+  name: {en: "pieces of cloth", vi: "mảnh vải"}
+  words: {en: ["cotton square", "wool square", "squares of cloth"], vi: ["mảnh vải bông", "mảnh vải len", "mảnh vải vuông"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 5 pieces}
+  adult: true
+  buy: {en: "the home: old clean clothes, a sock or a towel", vi: "có sẵn ở nhà: quần áo cũ đã giặt sạch, tất hoặc khăn"}
+  disposal: {en: "wash it and keep it", vi: "giặt sạch rồi giữ lại"}
+  note: "Squares of about 15 cm that an adult cuts before the lab, or a whole sock, a towel or a piece of clothing. No long strip, no loose thread, no cord, no scarf and no loose button. Nothing goes round a neck or over a face, and nobody snaps a towel."
+plastic-sheet:
+  name: {en: "stiff plastic sheet", vi: "tấm nhựa cứng"}
+  words: {en: ["plastic sheet", "clear sheet"], vi: ["tấm nhựa", "tấm nhựa trong"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 1 piece}
+  adult: true
+  buy: {en: "the cover of a school folder", vi: "bìa nhựa của kẹp tài liệu"}
+  disposal: {en: "keep it for the next lab, out of reach of a child", vi: "giữ lại cho lần sau, để xa tầm tay trẻ em"}
+  note: "One flat piece of about 15 cm that keeps its shape when one edge is held. An adult cuts it, rounds the corners, holds it or lays it down, and takes it away after the test. Never a bag, never cling film and never the thin cover of clothes from the cleaner's shop, because they can close a nose and a mouth. It never goes over a face, and no doll and no child wears it."
+sponge:
+  name: {en: "new sponge", vi: "miếng bọt biển mới"}
+  words: {en: ["new sponge"], vi: ["miếng bọt biển mới"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 1 piece}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "let it dry and keep it", vi: "để khô rồi giữ lại"}
+  note: "New, larger than the fist of the child and without a cleaning product in it. Nobody bites it, and a sponge that loses pieces goes into the waste bin, because a piece can choke."
+hand-lens:
+  name: {en: "large hand lens of plastic", vi: "kính lúp nhựa cỡ lớn"}
+  words: {en: ["hand lens"], vi: ["kính lúp nhựa"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 1 piece}
+  adult: true
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "keep it, away from every window, because it can start a fire in the Sun", vi: "giữ lại, để xa cửa sổ, vì kính có thể gây cháy dưới nắng"}
+  note: "Of plastic, wider than 5 cm. Nobody looks at the Sun or at a lamp through it, and it is not used near a window with Sun: it can burn an eye, the skin or paper. The adult takes it away after the lab."
+large-stone:
+  name: {en: "stone larger than a fist", vi: "hòn đá to hơn nắm tay"}
+  words: {en: ["large stone"], vi: ["hòn đá to"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 1 piece}
+  adult: true
+  buy: {en: "outside, washed with water", vi: "nhặt ngoài trời, rửa bằng nước"}
+  disposal: {en: "put it back outside", vi: "để lại ngoài trời"}
+  note: "Larger than the fist of the child, without a sharp edge. Only the adult lifts it and lowers it into the water, because it can fall on a foot or a finger. Nobody throws it."
 
 spearmint-leaves:
   name: {en: "dried spearmint leaves", vi: "lá bạc hà lục khô"}
@@ -319,6 +393,16 @@ carrot:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin; the oil is taken up with paper first, and it does not go into the sink", vi: "thùng rác; thấm hết dầu bằng giấy trước, không đổ vào bồn rửa"}
   note: "Raw, and never heated. An adult grates it, because a grater cuts the skin. In oil or water it is thrown away on the same day: a raw vegetable under oil can make a poison (botulism) that nobody can see, smell or taste. Nobody tastes it or keeps the oil for the kitchen, and no child under six years is in the room."
+carrot-in-water:
+  name: {en: "carrot in water", vi: "cà rốt ngâm nước"}
+  words: {en: ["carrot in water", "slices of carrot"], vi: ["cà rốt ngâm nước", "lát cà rốt"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 50 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin on the same day; the water goes into the sink", vi: "bỏ vào thùng rác ngay trong ngày; nước đổ vào bồn rửa"}
+  note: "Raw, in plain water or in water with sugar or salt, and never in oil: for oil the row carrot holds, with its smaller amount. An adult cuts it, because a knife cuts the skin. It is thrown away on the same day. Nobody eats it or drinks the water, and no child under six years is in the room."
 soap:
   name: {en: "bar soap for the hands", vi: "bánh xà phòng rửa tay"}
   words: {en: ["bar soap", "soap flakes", "flakes of soap"], vi: ["bánh xà phòng", "vụn xà phòng"]}
@@ -365,6 +449,17 @@ vitamin-c:
   buy: {en: "a pharmacy", vi: "nhà thuốc"}
   disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
   note: "A tablet of a lab is not eaten."
+effervescent-tablet:
+  name: {en: "effervescent vitamin C tablet", vi: "viên sủi vitamin C"}
+  words: {en: ["effervescent tablet", "effervescent tablets", "effervescent vitamin C tablet", "effervescent vitamin C tablets"], vi: ["viên sủi", "viên sủi vitamin C"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 3 tablets}
+    undergraduate: {amount: 6 tablets}
+  adult: true
+  buy: {en: "a pharmacy", vi: "nhà thuốc"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "Vitamin C only, never a tablet with a pain medicine or another medicine in it. One tablet in one open cup. Never water in the tube of the tablets, and never a wet tablet in a bottle or a box with a lid, because the gas bursts it. Nobody drinks it. The tube is closed and out of the reach of children, because a tablet looks like a sweet."
 hydrogen-peroxide:
   name: {en: "hydrogen peroxide, 3 percent", vi: "nước oxy già 3 %"}
   words: {en: ["hydrogen peroxide"], vi: ["hydrogen peroxide", "nước oxy già", "oxy già"]}
@@ -501,7 +596,7 @@ syringe:
     middle: {amount: 4 pieces}
   buy: {en: "a pharmacy", vi: "nhà thuốc"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
-  note: "Never with a needle. A closed syringe has air in it, and nothing that makes gas. An open barrel with no plunger may collect at most 5 mL of hydrogen over water, as in lab:mol-battery of P1."
+  note: "Never with a needle. A closed syringe has air in it, and nothing that makes gas. One other case is allowed from the undergraduate level up: a new syringe of at most 20 mL, closed with a new plastic cap that fits it, with at most 5 mL of tap water of up to 50 °C and no air. A finger never closes it, because the pull is then on the skin and warm water can spurt. An adult is there and draws up the water, the piston is pulled slowly and led back by hand and not let go, glasses are on for everybody, and the syringe is never used for a medicine afterwards. The cap is a small part, and a child can choke on it: no child under six years is in the room, and the cap is put away or thrown away after the lab. Fizzy water never goes into a closed syringe. An open barrel with no plunger may collect at most 5 mL of hydrogen over water, as in lab:mol-battery of P1."
 pocket-scale:
   name: {en: "pocket scale", vi: "cân bỏ túi"}
   words: {en: ["pocket scale", "pocket scales"], vi: ["cân bỏ túi"]}
@@ -519,7 +614,7 @@ thermometer:
     high: {amount: 1 piece}
   buy: {en: "a shop for kitchen things", vi: "cửa hàng đồ dùng nhà bếp"}
   disposal: {en: "wash it with soap and keep it; an old battery goes to the collection of old batteries", vi: "rửa bằng xà phòng rồi giữ lại; pin cũ đem đến điểm thu gom pin"}
-  note: "One with a display or with a coloured liquid, and never one with mercury, because its vapour is a poison and a broken one needs help from outside. It shows 0 °C to 60 °C or more. With a display it can have a button battery: the lid of the battery stays closed and it lies where no small child can reach it, as with the pocket scale."
+  note: "One with a display or with a coloured liquid, and never one with mercury, because its vapour is a poison and a broken one needs help from outside. It shows 0 °C to 60 °C or more. For a lab with salt water in a freezer it is a model that shows −10 °C or lower as well. With a display it can have a button battery: the lid of the battery stays closed and it lies where no small child can reach it, as with the pocket scale."
 
 # The light kit: high and up
 
@@ -541,6 +636,15 @@ diffraction-film:
   buy: {en: "a shop for teaching materials", vi: "cửa hàng thiết bị dạy học"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
   note: "Never look at the sun through it."
+polarising-film:
+  name: {en: "polarising film", vi: "phim phân cực"}
+  words: {en: ["polarising film", "polarising sunglasses"], vi: ["phim phân cực", "kính râm phân cực"]}
+  kit: light
+  limits:
+    middle: {amount: 2 pieces}
+  buy: {en: "a shop for teaching materials, or whole polarising sunglasses", vi: "cửa hàng thiết bị dạy học, hoặc dùng cả chiếc kính râm phân cực"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Never look at the sun through it, and not through two pieces either: it makes the light darker, but it does not protect an eye from the sun. The sunglasses stay whole: nobody breaks or takes out a lens. Sunglasses do not take the place of safety glasses."
 old-disc:
   name: {en: "old disc (CD or DVD)", vi: "đĩa CD hoặc DVD cũ"}
   words: {en: ["old disc", "old discs", "disc", "CD", "DVD"], vi: ["đĩa cũ", "đĩa CD", "đĩa DVD"]}

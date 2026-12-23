@@ -13,7 +13,7 @@ Take a change, put its new number into the table, and add the squares again. The
 Here are five ways to spend the afternoon. The minutes are our guesses.
 
 | What you do | Minutes | The line that changes, percent | New total, percent |
-| ---------------------------------------- | --- | ------------------ | ----- |
+| ------------------------------------ | -------- | ------------------ | ------- |
 | measure the temperature of the water to 0.3 °C | 5 | temperature 0.04 to 0.003 | 2.62 |
 | fill 20 times and not 5 times | 15 | hand 0.43 to 0.22, steps 0.08 to 0.02 | 2.59 |
 | test the scale with ten coins | 10 | scale 1.15 to 0.15 | 2.36 |

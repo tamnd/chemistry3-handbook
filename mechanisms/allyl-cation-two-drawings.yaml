@@ -1,0 +1,11 @@
+# Two drawings of one ion, and not two states in time: the sign between them is <->. The arrow only says which pair the pencil moves.
+id: allyl-cation-two-drawings
+name: the two drawings of the allyl cation
+states:
+  - smiles: "[CH2:1]=[CH:2][CH2+:3]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5]}
+    arrows:
+      - {from: 1-2, to: 2-3}
+    then: "<->"
+  - smiles: "[CH2+:1][CH:2]=[CH2:3]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5]}

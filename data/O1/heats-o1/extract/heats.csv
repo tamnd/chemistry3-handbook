@@ -1,0 +1,43 @@
+substance,heat_of_formation,uncertainty,method,authors,used
+ethane,-84,0.4,Review,"Manion, 2002",yes
+ethane,-83.8,0.3,Ccb,"Pittam and Pilcher, 1972",no
+ethane,-84.67,0.49,Ccb,"Prosen and Rossini, 1945",no
+propane,-104.7,0.50,Ccb,"Pittam and Pilcher, 1972",yes
+propane,-103.8,0.59,Ccb,"Prosen and Rossini, 1945",no
+butane,-125.6,0.67,Ccb,"Pittam and Pilcher, 1972",yes
+butane,-127.1,0.67,Cm,"Prosen, Maron, et al., 1951",no
+2-methylpropane,-134.2,0.63,Ccb,"Pittam and Pilcher, 1972",yes
+2-methylpropane,-135.6,0.54,Cm,"Prosen, Maron, et al., 1951",no
+2-methylbutane,-153.7,0.59,Ccb,"Good, 1970",yes
+2-methylbutane,-154.1,0.96,Cm,"Pilcher and Chadwick, 1967",no
+2-methylbutane,-154.5,0.84,Ccb,"Prosen and Rossini, 1945",no
+"2,3-dimethylbutane",-177.8,1.0,Ccb,"Prosen and Rossini, 1945",yes
+cyclohexane,-124.6,,N/A,"Spitzer and Huffman, 1947",no
+cyclohexane,-123.1,0.79,Ccb,"Prosen, Johnson, et al., 1946",yes
+cyclohexane,-123.3,,N/A,"Moore, Renquist, et al., 1940",no
+ethene,52.47,,Review,"Chase, 1998",no
+ethene,52.4,0.5,Review,"Manion, 2002",yes
+propene,20.41,,Eqk,"Furuyama, Golden, et al., 1969",yes
+propene,20.41,,Cm,"Lacher, Walden, et al., 1950",no
+but-1-ene,-0.63,0.79,Cm,"Prosen, Maron, et al., 1951",yes
+(Z)-but-2-ene,-7.7,1.3,Cm,"Prosen, Maron, et al., 1951",yes
+(E)-but-2-ene,-10.8,1.0,Cm,"Prosen, Maron, et al., 1951",yes
+2-methylpropene,-17.9,1.1,Cm,"Prosen, Maron, et al., 1951",yes
+3-methylbut-1-ene,-25.5,,N/A,"Good and Smith, 1979",yes
+2-methylbut-1-ene,-35.1,0.84,Eqk,"Wiberg and Hao, 1991",yes
+2-methylbut-1-ene,-34.8,,N/A,"Good and Smith, 1979",no
+2-methylbut-2-ene,-41.5,0.88,Eqk,"Wiberg and Hao, 1991",yes
+2-methylbut-2-ene,-41.0,,N/A,"Good and Smith, 1979",no
+"2,3-dimethylbut-2-ene",-70.3,1.5,Eqk,"Wiberg and Hao, 1991",yes
+"2,3-dimethylbut-2-ene",-68.4,1.5,Eqk,"Rodgers and Wu, 1971",no
+cyclohexene,-4.32,0.98,Ccr,"Steele, Chirico, et al., 1996",yes
+cyclohexene,-4.7,,N/A,"Good and Smith, 1969",no
+cyclohexene,-5.3,,N/A,"Labbauf and Rossini, 1961",no
+cyclohexene,-7.1,,N/A,"Epstein, Pitzer, et al., 1949",no
+1-bromopropane,-82.93,,Chyd,"Davies, Lacher, et al., 1965",no
+1-bromopropane,-92.0,1.7,Ccr,"Bjellerup, 1961",yes
+2-bromopropane,-95.6,1.0,Chyd,"Davies, Lacher, et al., 1965",no
+2-bromopropane,-98.5,1.9,Eqk,"Rozhnov and Andreevskii, 1962",no
+2-bromopropane,-98.5,1.9,Ccr,"Bjellerup, 1961",yes
+hydrogen bromide,-36.29,0.16,Review,"Cox, Wagman, et al., 1984",yes
+hydrogen bromide,-36.44,,Review,"Chase, 1998",no

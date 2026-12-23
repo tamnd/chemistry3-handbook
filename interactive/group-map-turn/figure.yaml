@@ -1,0 +1,47 @@
+# O1, chapter 2. Three molecules that turn, with a patch of colour under each group. The still picture is
+# figs/O1/o1-02-group-map-turn.py.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Show: 1 cholic acid, 2 propranolol, 3 vanillin", vi: "Hiện: 1 cholic acid, 2 propranolol, 3 vanillin"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: groups
+    label: {en: "Groups", vi: "Số nhóm chức"}
+    digits: 0
+  - key: heavy
+    label: {en: "Atoms without H", vi: "Số nguyên tử, không kể H"}
+    digits: 0
+say:
+  cholic:
+    en: "Cholic acid. Turn it until you see the frame from its edge. On which side are the three OH groups?"
+    vi: "Cholic acid. Hãy xoay đến khi thấy bộ khung từ phía cạnh. Ba nhóm OH nằm ở phía nào?"
+  propranolol:
+    en: "Propranolol. One end is flat and oily. The other end has the ether, the alcohol and the amine."
+    vi: "Propranolol. Một đầu phẳng và kị nước. Đầu kia có nhóm ether, nhóm alcohol và nhóm amine."
+  vanillin:
+    en: "Vanillin. Three groups sit on one flat ring. Seen from the edge, almost all of it is a line."
+    vi: "Vanillin. Ba nhóm chức nằm trên một vòng phẳng. Nhìn từ cạnh, gần như cả phân tử là một đường."
+# By hand on the drawings: C24H40O5 has 24 + 5 = 29 atoms without H, C16H21NO2 has 16 + 1 + 2 = 19, C8H8O3 has 8 + 3 = 11.
+checks:
+  - in: {pick: 1}
+    out: {groups: 4, heavy: 29, say: cholic}
+  - in: {pick: 2}
+    out: {groups: 3, heavy: 19, say: propranolol}
+  - in: {pick: 3}
+    out: {groups: 3, heavy: 11, say: vanillin}

@@ -85,7 +85,7 @@ The oxygen in these numbers is computed from the label of the bottle. The rest i
 **The particles:** each catalase in the yeast works through one peroxide after the other. Twice the yeast has twice the pockets, so twice as many molecules fall apart in a second. But the cup holds the same number of them. Cup D has grains of starch and no enzyme, so its peroxide falls apart too slowly to see. Yeast that was boiled would foam hardly at all. Its enzyme is still in it, but the chain has lost its fold, and the pocket is gone (@sec:cat-too-warm).
 
 **The symbols:** 20 g of peroxide with 3 percent are 0.600 g of $\ce{H2O2}$, or 17.6 mmol. The equation $\ce{2H2O2 -> 2H2O + O2}$ gives half as much oxygen:
-$$ n(\ce{O2}) = \qty{8.8}{mmol}, \qquad m(\ce{O2}) = 8.8 \times 10^{-3} \times 32.00 = \qty{0.28}{g}. $$
+$$ n(\ce{O2}) = \qty{8.8}{mmol}, \qquad m(\ce{O2}) = \qty{8.8e-3}{} \times \qty{32.00}{} = \qty{0.28}{g}. $$
 At 20 °C this is about 210 mL of gas. The yeast is not in the equation.
 
 ## The analysis

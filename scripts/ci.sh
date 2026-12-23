@@ -16,7 +16,9 @@
 #   PHYSICS3_ROADMAP  the same for physics3-handbook, at physics3_commit of EDITION
 #   SIMS_CHECK=0    the same as --no-go
 #   GO              the go command (default: go on PATH)
-#   CHANGES_BASE    the commit that the pull request starts from, as origin/main; then the check asks for a change note
+#   CHANGES_BASE    the commit that the pull request starts from, as origin/main; then the check asks for a change note,
+#                   and a fault of `chb check` that this commit has too, in a volume that the pull request does not
+#                   change, is only printed
 #
 # Steps: read the pins in EDITION, install chb at the pinned tag with uv, check the change notes, the data folders and
 # elements.yaml, check the roadmap (roadmap.yaml is current, catalogue.py check and coverage, regen.py --check), check the text for
@@ -214,13 +216,13 @@ go_part() {
 
 english_part() {
   step "chb check"
-  chb check
+  chb check ${CHANGES_BASE:+--changed-since "$CHANGES_BASE"}
 }
 
 # --no-web leaves out the dry run of the web reader (P001), to save time.
 vietnamese_part() {
   step "chb check --lang vi"
-  chb check --lang vi --no-web
+  chb check --lang vi --no-web ${CHANGES_BASE:+--changed-since "$CHANGES_BASE"}
 }
 
 # A pull request that changes no file which the Go tests read does not run them. A push to main and a release always do.

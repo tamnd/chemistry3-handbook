@@ -1,0 +1,49 @@
+# E1, chapter 5. A pot that stands on its powder until nothing changes. The yield is 20.7 percent (Liang and co-authors 2021), and all
+# the water counts. 20.7 is the mean of all brews with at least 3 g of water for 1 g of coffee, and they go up to 25 g; outside this the figure says so. The still picture is
+# figs/E1/e1-05-brew-planner.py.
+inputs:
+  - key: g
+    label: {en: "Ground coffee", vi: "Bột cà phê"}
+    unit: "g"
+    min: 10
+    max: 60
+    step: 1
+    start: 30
+  - key: w
+    label: {en: "Hot water", vi: "Nước nóng"}
+    unit: "mL"
+    min: 200
+    max: 1000
+    step: 50
+    start: 500
+readout:
+  - key: strength
+    label: {en: "Strength", vi: "Độ đậm"}
+    unit: "%"
+    digits: 2
+  - key: solved
+    label: {en: "Dissolved from the powder", vi: "Tan ra từ bột"}
+    unit: "g"
+    digits: 1
+  - key: ratio
+    label: {en: "Water for 1 g of coffee", vi: "Nước cho 1 g cà phê"}
+    unit: "g"
+    digits: 1
+say:
+  inside:
+    en: "The powder gives 20.7 percent of its mass. Change only the water: the dissolved mass stays, and the strength changes."
+    vi: "Bột cho ra 20,7 phần trăm khối lượng của nó. Hãy chỉ đổi lượng nước: khối lượng tan ra giữ nguyên, còn độ đậm thay đổi."
+  outside:
+    en: "This is outside the experiments that we use: they go from 3 to 25 g of water for 1 g of coffee. The dashed line is a guess."
+    vi: "Chỗ này nằm ngoài các thí nghiệm mà chúng tôi dùng: từ 3 đến 25 g nước cho 1 g cà phê. Đường đứt nét chỉ là phỏng đoán."
+# By hand: 30 g give 30 x 0.207 = 6.21 g, and 6.21 / 506.21 = 1.227 percent. 60 g give 12.42 g, and 12.42 / 212.42 = 5.85 percent.
+# 10 g give 2.07 g, and 2.07 / 1002.07 = 0.2066 percent.
+checks:
+  - in: {g: 30, w: 500}
+    out: {strength: 1.226763596135991, solved: 6.21, ratio: 16.666666666666668, say: inside}
+  - in: {g: 60, w: 200}
+    out: {strength: 5.846907070897279, solved: 12.42, ratio: 3.3333333333333335, say: inside}
+  - in: {g: 10, w: 1000}
+    out: {strength: 0.20657239514205591, solved: 2.07, ratio: 100, say: outside}
+  - in: {g: 40, w: 200}
+    out: {strength: 3.975417706932974, solved: 8.28, ratio: 5, say: inside}

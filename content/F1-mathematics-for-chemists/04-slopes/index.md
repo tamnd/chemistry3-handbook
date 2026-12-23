@@ -32,10 +32,10 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. A straight line goes through the points $(2, 3)$ and $(6, 11)$. What is its slope? Volume S14 of the school books has the slope of a graph.
+1. A straight line goes through the points $(2, 3)$ and $(6, 11)$. What is its slope? Volume math3:S14 has the slope of a graph.
 2. What is $-4.5 - (-2.0)$?
 3. Multiply out $(x + 3)^2$.
-4. What are $\ln \mathrm{e}^2$ and $\ln 1$? Chapter 2 of this volume has the logarithm, and so has volume S17.
+4. What are $\ln \mathrm{e}^2$ and $\ln 1$? Chapter 2 of this volume has the logarithm, and so has volume math3:S18.
 5. A litre of solution holds 0.50 mol of sugar. You pour half of it into another glass. What is the concentration there?
 
 The answers are $2$; $-2.5$; $x^2 + 6x + 9$; $2$ and $0$; still \qty{0.50}{mol/L}, because half of the sugar went with half of the water.

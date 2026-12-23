@@ -28,7 +28,7 @@ Look at sodium and chlorine again, now with their electrons, in @fig:tre-shield-
 Sodium and chlorine. The grey zone holds the electrons between the nucleus and the outer shell. This picture is wrong about the nucleus, which is drawn far too large, and about the rings: they count electrons and show no path.
 :::
 
-The grey zone is the same in both atoms. It holds the inner shells, 2 and 8, which makes ten electrons. In this book we call them the *electrons between*. Chemists say that these electrons *shield* the outer ones, and they call it *shielding*. Think of a street lamp behind a hedge: some of the light comes through, and the rest does not.
+The grey zone is the same in both atoms. It holds the inner shells, 2 and 8, which makes ten electrons. In this book we call them the *electrons between*. Chemists say that these electrons *shield* the outer ones, and they call it *[shielding]{.idx}*. Think of a street lamp behind a hedge: some of the light comes through, and the rest does not.
 
 ::: example ex:tre-core (What comes through)
 How much plus is left for an outer electron of sodium, and of chlorine?

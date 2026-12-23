@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The paper of 1908 by "Student" ends with four examples, and the sleeping drugs are the first [@student1908]. He did not set a limit and then say yes or no. He gave odds. Odds of 50 to 1, he wrote, would for most purposes be considered significant. For seed that had been dried in a kiln he had 1660 to 1 from a rough way and 416 to 1 from the true curve. It matters little which of them is right, he added. He also saw why it helps to compare the ten patients with themselves: the differences scatter little, probably because the two drugs act alike on the same patient.
+The paper of 1908 by "Student" ends with five examples, and the sleeping drugs are the first [@student1908]. He did not set a limit and then say yes or no. He gave odds. Odds of 50 to 1, he wrote, would for most purposes be considered significant. For seed that had been dried in a kiln he had 1660 to 1 from a rough way and 416 to 1 from the true curve. It matters little which of them is right, he added. He also saw why it helps to compare the ten patients with themselves: the differences scatter little, probably because the two drugs act alike on the same patient.
 :::
 
 One of his examples is as small as a test can be. Small seed and large seed of barley grew in pots in two years, and the small seed gave more both times. The odds are 6 to 1. A slip in the arithmetic made them 33 to 1 in his paper, and the copy that we read corrects it in a note. To the odds he added a warning: they are those of a man who knows nothing about the matter except these two trials [@student1908]. A test counts only what you put into it. What you knew before, you have to add yourself.

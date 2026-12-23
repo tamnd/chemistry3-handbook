@@ -11,7 +11,7 @@
     vi: mạch carbon
   forms:
     en: [carbon skeletons]
-  home: O1/01-why-carbon
+  home: O1/01-why-carbon/01-four-bonds-and-a-chain
   prerequisites: [covalent-bond]
 - id: organic-compound
   term:
@@ -19,7 +19,7 @@
     vi: hợp chất hữu cơ
   forms:
     en: [organic compounds]
-  home: O1/01-why-carbon
+  home: O1/01-why-carbon/04-organic-is-not-natural
   prerequisites: [carbon-skeleton]
 - id: functional-group
   term:
@@ -27,14 +27,14 @@
     vi: nhóm chức
   forms:
     en: [functional groups]
-  home: O1/02-drawing-without-fear
+  home: O1/02-drawing-without-fear/02-the-places-that-react
   prerequisites: [covalent-bond]
   first_met: S21
 - id: homologous-series
   term:
     en: homologous series
     vi: dãy đồng đẳng
-  home: O1/02-drawing-without-fear
+  home: O1/02-drawing-without-fear/03-families-that-climb
   prerequisites: [functional-group, carbon-skeleton]
 - id: inductive-effect
   term:
@@ -88,7 +88,7 @@
 - id: chirality
   term:
     en: chirality
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/01-does-it-have-a-hand
   prerequisites: [electron-pair-repulsion]
 - id: stereocentre
   term:
@@ -96,7 +96,7 @@
     vi: trung tâm lập thể
   forms:
     en: [stereocentres]
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/01-does-it-have-a-hand
   prerequisites: [chirality]
 - id: enantiomers
   term:
@@ -104,14 +104,14 @@
     vi: đồng phân đối quang
   forms:
     en: [enantiomer]
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/01-does-it-have-a-hand
   prerequisites: [chirality]
 - id: diastereomers
   term:
     en: diastereomers
   forms:
     en: [diastereomer]
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/04-more-than-one-centre
   prerequisites: [enantiomers, stereocentre]
 - id: racemate
   term:
@@ -119,7 +119,7 @@
     vi: hỗn hợp racemic
   forms:
     en: [racemates]
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/03-half-and-half
   prerequisites: [enantiomers]
 - id: specific-rotation
   term:
@@ -127,13 +127,13 @@
     vi: độ quay cực riêng
   forms:
     en: [specific rotations]
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/02-turning-light
   prerequisites: [enantiomers]
 - id: enantiomeric-excess
   term:
     en: enantiomeric excess
     vi: lượng dư đối quang
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/03-half-and-half
   prerequisites: [enantiomers, racemate]
 - id: energy-profile
   term:
@@ -141,7 +141,7 @@
     vi: giản đồ năng lượng của phản ứng
   forms:
     en: [energy profiles]
-  home: O1/07-the-energy-hill
+  home: O1/07-the-energy-hill/01-a-map-of-one-reaction
   prerequisites: [activation-energy]
 - id: carbocation
   term:
@@ -149,7 +149,7 @@
     vi: carbocation
   forms:
     en: [carbocations]
-  home: O1/07-the-energy-hill
+  home: O1/07-the-energy-hill/04-which-charge-is-most-stable
   prerequisites: [formal-charge]
 - id: carbanion
   term:
@@ -157,19 +157,19 @@
     vi: carbanion
   forms:
     en: [carbanions]
-  home: O1/07-the-energy-hill
+  home: O1/07-the-energy-hill/04-which-charge-is-most-stable
   prerequisites: [formal-charge]
 - id: hyperconjugation
   term:
     en: hyperconjugation
     vi: siêu liên hợp
-  home: O1/07-the-energy-hill
+  home: O1/07-the-energy-hill/04-which-charge-is-most-stable
   prerequisites: [carbocation, sigma-bond]
 - id: hammond-postulate
   term:
     en: Hammond postulate
     vi: định đề Hammond
-  home: O1/07-the-energy-hill
+  home: O1/07-the-energy-hill/05-the-pass-looks-like-its-neighbour
   prerequisites: [energy-profile]
 - id: nucleophile
   term:
@@ -259,7 +259,7 @@
     vi: phản ứng cộng
   forms:
     en: [addition reactions]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/01-a-cloud-to-share
   prerequisites: [pi-bond]
 - id: markovnikov-rule
   term:
@@ -267,20 +267,20 @@
     vi: quy tắc Markovnikov
   forms:
     en: [rule of Markovnikov]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/03-two-cations-two-hills
   prerequisites: [addition-reaction, carbocation]
 - id: stereospecific
   term:
     en: stereospecific
     vi: đặc thù lập thể
-  home: O1/10-alkenes
+  home: O1/10-alkenes/04-bromine-from-two-sides
   prerequisites: [diastereomers]
 - id: hydroboration
   term:
     en: hydroboration
   forms:
     en: [hydroborations]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/05-water-in-two-ways
   prerequisites: [addition-reaction]
 - id: rearrangement
   term:
@@ -288,25 +288,75 @@
     vi: sự chuyển vị
   forms:
     en: [rearrangements]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/03-two-cations-two-hills
   prerequisites: [carbocation]
+- id: alkyne
+  term:
+    en: alkyne
+    vi: alkyne
+  forms:
+    en: [alkynes]
+  home: O1/11-alkynes-and-conjugation/01-a-third-bond
+  prerequisites: [pi-bond]
+- id: enol
+  term:
+    en: enol
+    vi: enol
+  forms:
+    en: [enols]
+  home: O1/11-alkynes-and-conjugation/02-once-or-twice
+  prerequisites: [alkyne]
+- id: diene
+  term:
+    en: diene
+    vi: diene
+  forms:
+    en: [dienes]
+  home: O1/11-alkynes-and-conjugation/03-every-second-bond
+  prerequisites: [pi-bond]
 - id: conjugation
   term:
     en: conjugation
     vi: sự liên hợp
-  home: O1/11-alkynes-and-conjugation
+  forms:
+    en: [conjugated]
+  home: O1/11-alkynes-and-conjugation/03-every-second-bond
   prerequisites: [pi-bond, delocalization]
+- id: allylic
+  term:
+    en: allylic
+    vi: ở vị trí allyl
+  forms:
+    en: [allylic cation, allylic cations]
+  home: O1/11-alkynes-and-conjugation/03-every-second-bond
+  prerequisites: [conjugation]
+- id: one-two-addition
+  term:
+    en: "1,2-addition"
+    vi: "cộng 1,2"
+  forms:
+    en: ["1,2-additions"]
+  home: O1/11-alkynes-and-conjugation/04-cold-and-warm
+  prerequisites: [addition-reaction, conjugation]
+- id: one-four-addition
+  term:
+    en: "1,4-addition"
+    vi: "cộng 1,4"
+  forms:
+    en: ["1,4-additions"]
+  home: O1/11-alkynes-and-conjugation/04-cold-and-warm
+  prerequisites: [addition-reaction, conjugation]
 - id: kinetic-control
   term:
     en: kinetic control
     vi: kiểm soát động học
-  home: O1/11-alkynes-and-conjugation
+  home: O1/11-alkynes-and-conjugation/04-cold-and-warm
   prerequisites: [activation-energy]
 - id: thermodynamic-control
   term:
     en: thermodynamic control
     vi: kiểm soát nhiệt động
-  home: O1/11-alkynes-and-conjugation
+  home: O1/11-alkynes-and-conjugation/04-cold-and-warm
   prerequisites: [chemical-equilibrium, kinetic-control]
 - id: homolysis
   term:

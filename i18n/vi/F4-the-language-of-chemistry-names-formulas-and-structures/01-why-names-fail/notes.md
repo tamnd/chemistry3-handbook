@@ -38,9 +38,9 @@ Chương 2 hỏi công thức nói điều gì và giấu điều gì. Chương 
 
 Đọc tiếp thì hay nhất là chính quyển *Méthode de nomenclature chimique*, kể cả khi vốn tiếng Pháp của bạn ít ỏi [@guyton1787]. Bản chụp sách ai cũng xem được. Danh sách dài, có tên cũ bên trái và tên mới bên phải, bắt đầu sau các bài nói của những tác giả, và bạn mở trang nào cũng được. Về các hành tinh và kim loại của chúng, Carmen Giunta giữ một bảng giải nghĩa các từ hoá học cũ, viết cho người đọc những bài báo xưa [@giunta2026].
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. Một bà cô lớn tuổi gọi mọi thứ bột trắng trong bếp là "soda". Bạn có sửa lời bà không? Bạn sẽ nói gì, và làm gì với các lọ?
-2. Đi xin phiếu chống dihydrogen monoxide có trung thực không? Bạn học sinh làm việc đó chỉ nói những điều đúng. Mẹo nằm ở đâu?
+2. Đi xin người ta phản đối dihydrogen monoxide có trung thực không? Bạn học sinh làm việc đó chỉ nói những điều đúng. Mẹo nằm ở đâu?
 3. Bốn tác giả bỏ đi hàng trăm cái tên mà người ta yêu thích. Khi *cristaux de lune* trở thành silver nitrate thì ta mất điều gì? Có chỗ nào mà bạn sẽ giữ lại tên cũ không?
 4. Một hệ thống tên gọi nên viết bằng thứ tiếng nào? Năm 1787 đó là tiếng Pháp, có tiếng Latin bên cạnh. Ngày nay ai thấy dễ, ai thấy khó?

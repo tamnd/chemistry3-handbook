@@ -119,7 +119,7 @@ The rates are 12.0 and 1.6 mL per minute, so draw 15 bubbles for the start and 2
 :::
 
 ::: solution exr:are-work-5-25
-Slowly: $w = -nRT\ln 5 = -\qty{2479}{J} \times 1.609 = -\qty{3990}{J}$. At once: the final pressure is $p = nRT/V = \qty{2479}{J}/\qty{25}{L}$, which is 99.17 kPa. It pushes back over 20 L, so $w = -99.17 \times 20 = -1983$ J. In the graph this is the low rectangle under the curve, as high as the right end. What is lost is the piece between the rectangle and the curve.
+Slowly: $w = -nRT\ln 5 = -\qty{2479}{J} \times 1.609 = -\qty{3990}{J}$. At once: the final pressure is $p = nRT/V = \qty{2479}{J}/\qty{25}{L}$, which is 99.16 kPa. It pushes back over 20 L, so $w = -99.16 \times 20 = -1983$ J. In the graph this is the low rectangle under the curve, as high as the right end. What is lost is the piece between the rectangle and the curve.
 :::
 
 ::: answer exr:are-low-baseline
@@ -155,7 +155,7 @@ About 600 and 300 mV s. The program took 38 mV s from the second peak, an eighth
 :::
 
 ::: solution exr:are-overlap
-The first peak is 80 mV high at 20 s. On its free side, the left one, it is at 40 mV at 16.5 s. So half of its width is 3.5 s, and the whole width is 7.1 s. The area is $1.064 \times 80 \times 7.1 = 604$ mV s. The second is 30 mV high at 31 s, and on the right it reaches 15 mV at 35.7 s. Its width is 9.4 s and its area is $1.064 \times 30 \times 9.4 = 300$ mV s. The picture was made from bells of 602 and 301 mV s. At the cut the second peak has already begun, and the program counts this foot as a part of the first one. The sum of both, 902 mV s, is right in each case. A cut can only move the border.
+The first peak is 80 mV high at 20 s. On its free side, the left one, it is at 40 mV at 16.5 s. So half of its width is 3.5 s, and the whole width is 7.0 s. The area is $1.064 \times 80 \times 7.0 = 596$ mV s. The second is 30 mV high at 31 s, and on the right it reaches 15 mV at 35.7 s. Its width is 9.4 s and its area is $1.064 \times 30 \times 9.4 = 300$ mV s. The picture was made from bells of 602 and 301 mV s. At the cut the second peak has already begun, and the program counts this foot as a part of the first one. The sum of both, 902 mV s, is right in each case. A cut can only move the border.
 :::
 
 ::: answer exr:are-mean-range

@@ -1,0 +1,10 @@
+key: hust1984
+type: web
+authors: [J. G. Hust, A. B. Lankford]
+title: "Standard Reference Materials: Update of Thermal Conductivity and Electrical Resistivity of Electrolytic Iron, Tungsten, and Stainless Steel"
+publisher: National Bureau of Standards, Special Publication 260-90
+year: 1984
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication260-90.pdf
+accessed: 2026-12-23
+open: true
+note: Stainless steel has 14.3 W/(m K) at 300 K, 16.2 at 400 K and 17.8 at 500 K.

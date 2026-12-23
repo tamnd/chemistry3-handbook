@@ -1,0 +1,58 @@
+# O1, chapter 7. Two valleys and a pass from a formula, to turn: 60 (x^2 - 1)^2 - 10 (x + 1) + 90 s^2 in kJ/mol, where s is the distance
+# beside the lowest way y = 0.45 (1 - x^2). The still picture is figs/O1/o1-07-landscape-two-valleys.py.
+uses: space
+inputs:
+  - key: x
+    label: {en: "Along the way", vi: "Dọc theo đường đi"}
+    min: -1.1
+    max: 1.1
+    step: 0.05
+    start: -0.05
+  - key: s
+    label: {en: "Beside the way", vi: "Lệch sang bên"}
+    min: -0.6
+    max: 0.6
+    step: 0.05
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: 24
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 40
+readout:
+  - key: high
+    label: {en: "Height above the first valley", vi: "Độ cao so với thung lũng đầu"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  valley:
+    en: "The floor of a valley. Each step from here goes up."
+    vi: "Đáy thung lũng. Mọi bước từ đây đều đi lên."
+  pass:
+    en: "You stand on the pass. Along the way it goes down on both sides. Beside the way it goes up."
+    vi: "Đây là đỉnh đèo. Dọc theo đường, cả hai phía đều đi xuống. Lệch sang bên thì đi lên."
+  way:
+    en: "On the lowest way between the two valleys."
+    vi: "Trên con đường thấp nhất giữa hai thung lũng."
+  side:
+    en: "Beside the way the ground is higher. It costs energy to leave the way."
+    vi: "Lệch khỏi đường, mặt đất cao hơn. Rời khỏi đường thì tốn năng lượng."
+# By hand: at x = 0 60 - 10 = 50; at x = -1 zero; at x = 1 -20; at x = 0 and s = 0.4 50 + 90 * 0.16 = 64.4.
+checks:
+  - in: {x: 0, s: 0, turn: 24, tilt: 40}
+    out: {high: 50, say: pass}
+  - in: {x: -1, s: 0, turn: 24, tilt: 40}
+    out: {high: 0, say: valley}
+  - in: {x: 1, s: 0, turn: 24, tilt: 40}
+    out: {high: -20, say: valley}
+  - in: {x: 0, s: 0.4, turn: 24, tilt: 40}
+    out: {high: 64.4, say: side}
+  - in: {x: 0.5, s: 0, turn: 24, tilt: 40}
+    out: {high: 18.75, say: way}

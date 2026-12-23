@@ -73,7 +73,7 @@ $$ \qty{1.33e-7}{mol}\times\qty{6.022e23}{mol^{-1}} = 8.0\times10^{16}\ \text{at
 **Does the size make sense?** Eighty million billion atoms sound like a slip in the powers of ten. Compare them with the water around them. The litre has $55.3\times6.022\times10^{23} = 3.3\times10^{25}$ water molecules. So there is one atom of arsenic for 400 million molecules of water. It is a trace, and it is a huge number. Both are true.
 :::
 
-Remember this when somebody says that a glass of water has "not a single molecule" of some poison in it. No instrument could show that. The honest sentence says what was looked for, and how small an amount the method can see. Chapter 9 is about this.
+Remember this when somebody says that a glass of water has "not a single molecule" of some poison in it. No instrument could show that. The honest sentence says what was looked for, and how small an amount the method can see. More about this is in @sec:close-to-nothing.
 
 ## Two lines {#sec:usi-two-lines}
 

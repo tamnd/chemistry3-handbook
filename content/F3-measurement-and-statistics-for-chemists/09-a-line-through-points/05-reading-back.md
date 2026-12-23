@@ -4,7 +4,7 @@ title: Reading back
 
 Up to now we knew the $x$ and read the $y$. For the label of C05 we need the way back. The instrument gave the ratio 0.9918, and we ask for the fraction that belongs to it.
 
-Chemists do this every day. Most instruments do not count particles. They give a voltage, a colour, a mass or a time, and something must turn this signal into an amount. So you take a few samples whose amounts you know. They are called standards. You read them, you find the line, and then you read the unknown (@fig:fit-three-views-line). The whole work is called a calibration, and volume P2 did one with a phone and blue glasses (@sec:sol-known-glasses).
+Chemists do this every day. Most instruments do not count particles. They give a voltage, a colour, a mass or a time, and something must turn this signal into an amount. So you take a few samples whose amounts you know. They are called standards. You read them, you find the line, and then you read the unknown (@fig:fit-three-views-line). The whole work is called a [calibration]{.idx}, and volume P2 did one with a phone and blue glasses (@sec:sol-known-glasses).
 
 ::: figure fig:fit-three-views-line {fig=f3-09-three-views-line width=1}
 A calibration in three views. The glasses get darker, because the same volume holds more particles of dye. Four known glasses give four points, and the points give the two numbers $A$ and $B$. The numbers of particles are for the drawing only; a real glass has far more.

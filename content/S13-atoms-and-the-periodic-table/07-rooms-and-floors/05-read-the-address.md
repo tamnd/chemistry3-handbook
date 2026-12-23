@@ -2,7 +2,7 @@
 title: Read the address
 ---
 
-Can you say where element 32 stands in the periodic table without a look at it? You can now. The configuration is like an address on a letter. It names the row, the region and the group.
+Can you say where element 32 stands in the periodic table without a look at it? You can now. The configuration is like an address on a letter. It names the row, the region and the group. A *group* is a column of the table, and the groups have the numbers 1 to 18 from left to right.
 
 ## Four regions {#sec:roo-four-regions}
 

@@ -174,7 +174,7 @@ The student left out the water of the bottle. With it, $K = 4.0$ in both flasks.
 
 ::: solution exr:cat-water-in-the-bottle
 Water is a product, so it stands in $K$. In flask 1 each mole of ester comes with a mole of water: $K = 0.667^2/0.333^2 = 4.0$. In flask 2 there are $2.00 + 0.465 = 2.465$ mol of water at the end:
-$$ K = \frac{0.465 \times 2.465}{0.535^2} = 4.0. $$
+$$ K = \frac{\qty{0.465}{} \times \qty{2.465}{}}{\qty{0.535}{}^2} = \qty{4.0}{}. $$
 (All four amounts are in the same volume, so the volume falls out.) The end did move, but the added water moved it, not the catalyst. The same water without any catalyst would do it too, only much later. To foretell the 0.465, solve $x(2 + x) = 4(1 - x)^2$, which is $3x^2 - 10x + 4 = 0$.
 :::
 
