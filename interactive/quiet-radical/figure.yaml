@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: show
-    label: {en: "1 radical of the kind RO, 2 ring part of vitamin E", vi: "1 gốc kiểu RO, 2 phần vòng của vitamin E"}
+    label: {en: "1 radical of the kind RO, 2 ring part of vitamin E", vi: "1 gốc loại RO, 2 phần vòng của vitamin E"}
     min: 1
     max: 2
     step: 1
@@ -42,7 +42,7 @@ say:
     vi: "Bạn đang nhìn thẳng xuống vòng. Các đám mây lớn nằm ở oxygen phía ngoài, ở hai nguyên tử hai bên và ở đầu kia của vòng."
   spread:
     en: "Two thirds of the electron have left the oxygen atom. Tilt to 0 to look down on the ring, or to 90 to see it from its edge."
-    vi: "Hai phần ba electron đã rời nguyên tử oxygen. Nghiêng về 0 để nhìn thẳng xuống vòng, hoặc về 90 để nhìn vòng từ cạnh."
+    vi: "Hai phần ba electron đã rời nguyên tử oxygen. Đặt độ nghiêng về 0 để nhìn thẳng xuống vòng, hoặc về 90 để nhìn vòng từ cạnh."
 # The shares were computed twice in Python: with the eigenvectors of the 8 by 8 table, and from the roots of its polynomial with one solve of
 # the linear equations. Both ways give 33.1 percent for the outer oxygen atom.
 checks:
