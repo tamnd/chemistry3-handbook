@@ -7,3 +7,5 @@ url: "https://en.wikipedia.org/wiki/Association_football_pitch"
 accessed: 2026-12-23
 open: true
 note: "The size of a field for matches between countries, 105 m times 68 m. The papers that the page cites were not opened."
+uses:
+  S15/01: "The length of a football field, for the line of lengths."

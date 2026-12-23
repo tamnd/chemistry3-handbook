@@ -484,7 +484,7 @@
     vi: chất dư
   forms:
     en: [reagents in excess]
-  home: S15/07-who-runs-out-first
+  home: S15/07-the-first-to-run-out
   prerequisites: [limiting-reagent]
 - id: theoretical-yield
   term:
