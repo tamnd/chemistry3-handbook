@@ -52,7 +52,7 @@ Trong @fig:drw-packed, bạn thấy cái giá của chỗ gập. Trong hộp bê
 
 ## Từ hình vẽ đến nhiệt độ nóng chảy {#sec:drw-order}
 
-Thêm mỗi chỗ gập thì xếp lại càng khó. @fig:drw-double-bonds có nhiệt độ nóng chảy của bốn acid 18 nguyên tử carbon, với không đến ba liên kết đôi.
+Thêm mỗi chỗ gập thì xếp lại càng khó. @fig:drw-double-bonds có nhiệt độ nóng chảy của bốn acid 18 nguyên tử carbon, có từ 0 đến 3 liên kết đôi.
 
 ::: figure fig:drw-double-bonds {fig=o1-02-solid-against-double-bonds width=1}
 Nhiệt độ nóng chảy của các acid có 18 nguyên tử carbon [@linstrom2026; @pubchem2026]. Hai đường ngang là một căn phòng ấm và một cái tủ lạnh.

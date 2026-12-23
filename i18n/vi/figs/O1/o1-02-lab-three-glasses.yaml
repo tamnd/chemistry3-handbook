@@ -1,6 +1,6 @@
 "LAB,": "\\scriptsize BÀI THỰC"
 "NOT": "\\scriptsize HÀNH,"
-"FOOD": "\\scriptsize KHÔNG\\kern.1em ĂN"
+"FOOD": "\\fontsize{6.2}{8}\\selectfont KHÔNG\\kern.25em ĂN"
 "butter": "bơ"
 "olive oil": "dầu ô liu"
 "sunflower oil": "dầu hướng dương"
