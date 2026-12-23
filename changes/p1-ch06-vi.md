@@ -1,3 +1,6 @@
 - Added: P1 Chapter 6, An Electron Is Not a Planet, in Vietnamese, with its 43 figures.
 - Changed: P1 Chapter 6, four displayed equations in Sections 6.1, 6.4 and 6.9 write their numbers with `\qty`, so that each language gets its own decimal sign. The values are the same.
 - Fixed: P1 Chapter 6, the graph of the lab in Section 6.8 has its two axis names in upright words, not in the italic of symbols.
+- Changed: P1 Chapters 1 to 6 in Vietnamese take the Vietnamese names of sodium, potassium, nitrogen and sulfur (natri, kali, nitơ, lưu huỳnh), as `docs/languages.md` says, in the text and in the figures.
+- Changed: P1 Chapters 3, 4 and 5 in Vietnamese, about 60 sentences after the second reading. The line about a swallowed battery in the lab of Section 3.7 now gives the numbers 115 and 113, and in the lab of Section 4.8 the friend who hides the coins is called "người giấu" in each step.
+- Changed: P1 Chapters 2 to 6 in Vietnamese no longer say "số đọc" for a reading: "số chỉ" is what an instrument shows, "số đo" is a measured value, "số liệu" is simulated data.

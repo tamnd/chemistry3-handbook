@@ -57,7 +57,7 @@ Thiên nhiên có những căn phòng kiểu này, và có lẽ bạn đã từn
 Mỗi mức nhận hai electron, vì một lí do sẽ gặp ở @sec:orb-two-in-one. Với 6 electron thì các mức 1, 2 và 3 đã đầy. Bước nhảy nhỏ nhất đi từ mức 3 lên mức 4, và thuốc nhuộm hấp thụ đúng ánh sáng ứng với bước nhảy này. Mỗi lần mạch dài thêm một nấc, có thêm hai electron và hai liên kết. Căn phòng rộng ra, và các mức xích lại gần nhau.
 
 ::: figure fig:orb-dye-colour-from-a-box {fig=p1-06-dye-colour-from-a-box width=1}
-Mỗi mạch carbon đi từ một nguyên tử nitrogen đến một nguyên tử nitrogen khác. Hình bỏ đi các vòng ở hai đầu. Căn phòng gồm cả mạch, cộng thêm một liên kết ở mỗi đầu, mỗi liên kết tính là 139 pm. Vòng tròn rỗng: ánh sáng ứng với bước nhảy nhỏ nhất, tính ra. Chấm đặc: ánh sáng mà thuốc nhuộm hấp thụ mạnh nhất, đo được, tô đúng màu của nó. Chấm cuối cùng nằm ở rìa của vùng mà mắt nhìn thấy được.
+Mỗi mạch carbon đi từ một nguyên tử nitơ đến một nguyên tử nitơ khác. Hình bỏ đi các vòng ở hai đầu. Căn phòng gồm cả mạch, cộng thêm một liên kết ở mỗi đầu, mỗi liên kết tính là 139 pm. Vòng tròn rỗng: ánh sáng ứng với bước nhảy nhỏ nhất, tính ra. Chấm đặc: ánh sáng mà thuốc nhuộm hấp thụ mạnh nhất, đo được, tô đúng màu của nó. Chấm cuối cùng nằm ở rìa của vùng mà mắt nhìn thấy được.
 :::
 
 Kết quả này tốt đến đâu? Cái hộp nói rằng thuốc nhuộm đầu tiên không có màu, vì 328 nm là tử ngoại. Thật ra nó hấp thụ ánh sáng tím. Cả bốn bước sóng tính ra đều quá ngắn, thiếu từ 52 đến 104 nm. Nhưng thứ tự thì đúng, và độ lớn của mỗi nấc cũng đúng, chừng 100 nm cho mỗi lần mạch dài thêm. Với một mô hình không biết gì về thuốc nhuộm ngoài chiều dài của nó, đó là một kết quả tốt. Tường của một phân tử thật thì mềm, và các electron đẩy nhau. Mô hình bỏ qua cả hai điều ấy.

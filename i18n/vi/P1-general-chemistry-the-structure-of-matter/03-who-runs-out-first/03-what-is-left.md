@@ -12,7 +12,7 @@ Bạn có thể tính lần lượt từng số, rồi đánh rơi một số gi
 
 ## Ban đầu, thay đổi, cuối
 
-Hãy bắt đầu với hộp ammonia trong @fig:lim-ammonia-box, ở đó bạn đếm được. Có bốn phân tử nitrogen, sáu phân tử hydrogen, và phản ứng xảy ra hai lần.
+Hãy bắt đầu với hộp ammonia trong @fig:lim-ammonia-box, ở đó bạn đếm được. Có bốn phân tử nitơ, sáu phân tử hydrogen, và phản ứng xảy ra hai lần.
 
 | | $\ce{N2}$ | $\ce{H2}$ | $\ce{NH3}$ |
 | --- | --- | --- | --- |
@@ -83,7 +83,7 @@ Bốn phân tử methane và sáu phân tử oxygen, trước và sau. Còn dư 
 :::
 
 ::: pitfall pit:lim-flame (Ngọn lửa thật làm gì)
-Bảng chỉ đếm điều phương trình nói, còn ngọn lửa thật khi thiếu oxygen thì không theo đúng như thế. Một phần carbon chỉ nhận được một nguyên tử oxygen, và carbon monoxide sinh ra. Đó là khí độc mà bạn không nhìn thấy, cũng không ngửi thấy. Vì vậy lò sưởi hay nồi hơi trong nhà phải luôn có đủ không khí tươi. Cái bảng không nói dối. Nó đếm một phản ứng, mà phản ứng ấy không phải là phản ứng duy nhất.
+Bảng chỉ đếm điều phương trình nói, còn ngọn lửa thật khi thiếu oxygen thì không theo đúng như thế. Một phần carbon chỉ nhận được một nguyên tử oxygen, và carbon monoxide sinh ra. Đó là khí độc mà bạn không nhìn thấy, cũng không ngửi thấy. Vì vậy lò sưởi hay nồi hơi trong nhà phải luôn có đủ không khí từ bên ngoài vào. Cái bảng không nói dối. Nó đếm một phản ứng, mà phản ứng ấy không phải là phản ứng duy nhất.
 :::
 
 Vì thế, những người làm đầu đốt cố ý để chất khác hết trước. Đầu đốt nhận nhiều không khí hơn mức phương trình cần. Khi ấy khí đốt là chất phản ứng hết, còn oxygen dư. Làm sao một kĩ thuật viên biết không khí thừa đến đâu là quá nhiều? Chị đặt một cảm biến vào ống khói. Trong @fig:lim-chimney, chính chỗ oxygen còn dư báo cho chị biết.
@@ -92,7 +92,7 @@ Vì thế, những người làm đầu đốt cố ý để chất khác hết 
 Khí khô trong ống khói gồm những gì khi methane cháy hoàn toàn. Ở số 1, methane nhận vừa đúng lượng không khí nó cần. Tính cho không khí có 20,95 phần trăm oxygen, không kể hơi nước.
 :::
 
-Hãy thử xem. Cảm biến chỉ 4 phần trăm oxygen. Từ số 4 trên trục đứng, đi ngang đến đường màu đỏ rồi đi xuống. Đầu đốt đang nhận chừng 1,2 lần lượng không khí nó cần. Không có ý tưởng về chất phản ứng hết thì con số kia chẳng nói lên điều gì.
+Hãy thử xem. Cảm biến báo 4 phần trăm oxygen. Từ số 4 trên trục đứng, đi ngang đến đường màu đỏ rồi đi xuống. Đầu đốt đang nhận chừng 1,2 lần lượng không khí nó cần. Không có ý tưởng về chất phản ứng hết thì con số kia chẳng nói lên điều gì.
 
 ## Cố ý
 

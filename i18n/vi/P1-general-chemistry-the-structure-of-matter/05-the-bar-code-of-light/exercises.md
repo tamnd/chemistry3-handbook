@@ -47,7 +47,7 @@ Dùng cho @exr:lin-three-drawings. Vạch dưới cùng của mỗi hình là m�
 Trong cửa kính một tiệm hàng, chữ OPEN sáng lên màu đỏ cam. Đó là một ống chứa neon. Hãy nhìn dải của neon trong @fig:lin-element-codes. Ánh sáng của tấm biển có phải chỉ có một màu không? Nhìn qua phim cách tử, bạn sẽ thấy gì? Bên cạnh có một tấm biển sáng màu lam đậm. Người bán gọi nó là "neon xanh". Bạn nghĩ sao?
 :::
 
-## Hai ý cùng lúc
+## Hai ý cùng một lúc
 
 ::: exercise exr:lin-camera-in-the-dark {level=2 kind=data}
 Giả sử máy ảnh của một chiếc điện thoại còn thấy được ánh sáng đến 910 nm. Bạn hướng nó vào một ống có nguyên tử hydrogen. Dãy Paschen kết thúc ở mức 3, và giới hạn của dãy nằm ở 820,6 nm. Các vạch từ 820,6 đến 910 nm đến từ những mức nào? Theo quy tắc thì có bao nhiêu vạch? Bạn có nghĩ mình sẽ thấy hết không?
@@ -65,7 +65,7 @@ Một bóng đèn LED lấy 5 W từ ổ điện. Mỗi giây nó phát ra bao n
 @fig:lin-problem-mixed-lamp cho thấy ánh sáng của một ngọn đèn. Dụng cụ của bạn đọc mỗi vạch chính xác đến 1 nm.
 
 1. Trong đèn có những nguyên tố nào? Hãy dùng @fig:lin-element-codes và các con số của chương này.
-2. Một bạn thấy cặp vạch vàng và nói: "Trong đó có sodium." Bạn ấy có đúng không?
+2. Một bạn thấy cặp vạch vàng và nói: "Trong đó có natri." Bạn ấy có đúng không?
 3. Một dụng cụ rẻ hơn không tách được hai vạch cách nhau chưa đến 5 nm. Nó cho thấy bao nhiêu vạch, và bạn còn gọi được tên cả hai nguyên tố không?
 :::
 
@@ -74,7 +74,7 @@ Dùng cho @exr:lin-mixed-lamp. Vị trí của chín vạch, tính bằng nm.
 :::
 
 ::: exercise exr:lin-far-galaxy {level=2 kind=data}
-Ánh sáng của một thiên hà xa có bốn vạch sáng như trong @fig:lin-problem-galaxy. Không bảng nào của chương này có vạch ở 689,1 nm. Hãy chia mỗi bước sóng cho bước sóng ở bên trái nó, như trong @sec:lin-a-game-with-fractions. Đó là nguyên tố nào? Điều gì đã xảy ra với ánh sáng, và nhiều đến mức nào? Trong ánh sáng này, bạn sẽ tìm vạch vàng của sodium ở đâu?
+Ánh sáng của một thiên hà xa có bốn vạch sáng như trong @fig:lin-problem-galaxy. Không bảng nào của chương này có vạch ở 689,1 nm. Hãy chia mỗi bước sóng cho bước sóng ở bên trái nó, như trong @sec:lin-a-game-with-fractions. Đó là nguyên tố nào? Điều gì đã xảy ra với ánh sáng, và nhiều đến mức nào? Trong ánh sáng này, bạn sẽ tìm vạch vàng của natri ở đâu?
 :::
 
 ::: figure fig:lin-problem-galaxy {fig=p1-05-problem-galaxy width=1}
@@ -92,7 +92,7 @@ Từ mỗi vạch, hãy tìm khoảng cách giữa các rãnh, rồi lấy trung
 :::
 
 ::: exercise exr:lin-atoms-in-the-flame {level=2 kind=estimation}
-Mắt của Bunsen thấy được chưa đến một phần ba của một phần triệu miligam muối sodium trong ngọn lửa (@sec:every-element-has-its-code). Hãy coi đó là $\ce{NaCl}$. Đoán trước đã: đó là một nghìn nguyên tử sodium, một triệu, hay nhiều hơn? Sau đó hãy tính. Một chiếc cân tốt ở trường đọc được đến 0,1 mg. Ngọn lửa cho thấy một lượng nhỏ hơn thế bao nhiêu lần?
+Mắt của Bunsen thấy được chưa đến một phần ba của một phần triệu miligam muối natri trong ngọn lửa (@sec:every-element-has-its-code). Hãy coi đó là $\ce{NaCl}$. Đoán trước đã: đó là một nghìn nguyên tử natri, một triệu, hay nhiều hơn? Sau đó hãy tính. Một chiếc cân tốt ở trường đọc được đến 0,1 mg. Ngọn lửa cho thấy một lượng nhỏ hơn thế bao nhiêu lần?
 :::
 
 ::: exercise exr:lin-wavelength-of-a-level {level=2 kind=computation}

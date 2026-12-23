@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này trên giấy và bằng một chương trình nhỏ. Chưa ai thả cây bút cho cuốn sách, nên mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này trên giấy và bằng một chương trình nhỏ. Chưa ai thả cây bút cho cuốn sách, nên mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi {#sec:orb-lab-dots-question}
 
