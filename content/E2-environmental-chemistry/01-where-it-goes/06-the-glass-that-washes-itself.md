@@ -10,7 +10,7 @@ How fast does a box get clean when its source has stopped? A glass of coloured w
 
 Write three predictions before you start. After 5 rounds I have taken out five fifths, so the glass is (clean, half as strong, a third as strong). After 10 rounds I (can, cannot) still see the colour. The number of rounds until one half of the colour is gone is ______.
 
-::: lab lab:wdg-wash-out (Ten rounds of clean water) {kind=home kit=kitchen adult=true materials="red-cabbage 100 g, warm-water 250 mL, water, coffee-filter 1 piece, measuring-jug 1 piece, safety-glasses 1 piece"}
+::: lab lab:wdg-wash-out (Ten rounds of clean water) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 100 g, warm-water 250 mL, water, coffee-filter 1 piece, measuring-jug 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 This is a model with a kitchen colour. It says nothing about how to clean any real water. It takes about an hour, and half an hour before it for the juice.
 
@@ -23,13 +23,14 @@ This is a model with a kitchen colour. It says nothing about how to clean any re
 - **Small children and pets:** no child under six years and no pet is in the room while the lab runs. Older children work beside an adult.
 - **A wet floor** is slippery. Wipe up each spill at once.
 - **A broken glass:** an adult picks up the pieces, with shoes on and with a thick cloth. Clear plastic cups are the better choice, because wet hands drop things.
+- **The scale:** a small scale often has a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
 - **In an eye:** rinse with running water, and take out contact lenses. If it goes on burning, call the poison centre.
 - **Throw away:** the coloured water goes into the sink. The cabbage goes to the food waste.
 - **If something goes wrong, call the poison centre.** If somebody cannot breathe, has a seizure or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
 
 :::
 
-**What you need.** Red cabbage, 100 g. A clear glass or cup that holds 300 mL, with straight sides. A measuring jug. A small cup on which you mark the heights of 20 mL and of 40 mL, with 20 g and 40 g of water on a kitchen scale. Eight small clear cups of one kind, two litres of tap water, a spoon, a pen, white paper, and safety glasses for everybody. @fig:wdg-lab shows the table.
+**What you need.** Red cabbage, 100 g. A clear glass or cup that holds 300 mL, with straight sides. A measuring jug. A small cup on which you mark the heights of 20 mL and of 40 mL, with 20 g and 40 g of water on a pocket scale. Eight small clear cups of one kind, two litres of tap water, a spoon, a pen, white paper, and safety glasses for everybody. @fig:wdg-lab shows the table.
 
 ::: figure fig:wdg-lab {fig=e2-01-lab-wash-out width=1}
 What stands on the table. Left: the glass, which is the box. In the middle the marked cup, which takes a fifth out and brings a fifth in. Right: the scale of six cups, and below it the sample of one round. The colours are our drawing and no photograph.
