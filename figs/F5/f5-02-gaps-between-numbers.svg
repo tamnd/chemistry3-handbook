@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.22pt" height="136.87pt" viewBox="0 0 363.22 136.87">
-<!-- figure f5-02-gaps-between-numbers from figs/F5/f5-02-near.py, function gaps; no label -->
-<metadata id="m3-figure">{"name": "f5-02-gaps-between-numbers", "source": "figs/F5/f5-02-near.py", "function": "gaps", "labels": [], "sha256": "158203daafbc20428f91990317ee516d9fe7b8b5cea91ef326ef9c87e604afea", "kind": "graph", "alt": "The numbers of a small machine with three binary digits after the first one, as strokes on a line from 1 to 16. From 1 to 2 there are eight steps of one eighth, from 2 to 4 eight steps of a quarter, from 4 to 8 eight steps of a half, and from 8 to 16 eight steps of one."}</metadata>
+<!-- figure f5-02-gaps-between-numbers from figs/F5/f5-02-near.py, function gaps; fig:tst-gaps -->
+<metadata id="m3-figure">{"name": "f5-02-gaps-between-numbers", "source": "figs/F5/f5-02-near.py", "function": "gaps", "labels": ["fig:tst-gaps"], "sha256": "fc0d67d7faefd66b657cf21f2bdd407666b200c1fa374b1d4422fc21d326c5eb", "kind": "graph", "alt": "The numbers of a small machine with three binary digits after the first one, as strokes on a line from 1 to 16. From 1 to 2 there are eight steps of one eighth, from 2 to 4 eight steps of a quarter, from 4 to 8 eight steps of a half, and from 8 to 16 eight steps of one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

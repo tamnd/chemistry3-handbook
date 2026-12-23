@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
-<!-- figure f5-02-check-which-test from figs/F5/f5-02-lamps.py, function check; no label -->
-<metadata id="m3-figure">{"name": "f5-02-check-which-test", "source": "figs/F5/f5-02-lamps.py", "function": "check", "labels": [], "sha256": "f7b67990edb721d6c489981b3fca45403f6598335e20ab015dae5253b7cec96a", "kind": "drawing", "alt": "Check question. A copy of the parser adds the numbers of two digits: it reads 12 as 1 plus 2, which is 3. Four tests are offered: A, H2O. B, C6H6. C, C2H5OH. D, C10H22."}</metadata>
+<!-- figure f5-02-check-which-test from figs/F5/f5-02-lamps.py, function check; fig:tst-check-which -->
+<metadata id="m3-figure">{"name": "f5-02-check-which-test", "source": "figs/F5/f5-02-lamps.py", "function": "check", "labels": ["fig:tst-check-which"], "sha256": "f7b67990edb721d6c489981b3fca45403f6598335e20ab015dae5253b7cec96a", "kind": "drawing", "alt": "Check question. A copy of the parser adds the numbers of two digits: it reads 12 as 1 plus 2, which is 3. Four tests are offered: A, H2O. B, C6H6. C, C2H5OH. D, C10H22."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

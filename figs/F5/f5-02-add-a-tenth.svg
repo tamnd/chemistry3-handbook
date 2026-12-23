@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure f5-02-add-a-tenth from figs/F5/f5-02-near.py, function add_a_tenth; no label -->
-<metadata id="m3-figure">{"name": "f5-02-add-a-tenth", "source": "figs/F5/f5-02-near.py", "function": "add_a_tenth", "labels": [], "sha256": "158203daafbc20428f91990317ee516d9fe7b8b5cea91ef326ef9c87e604afea", "kind": "graph", "alt": "The distance from the true sum when 0.1 is added again and again, up to 1000 times. The curve first stays near zero, goes up to 0.64 times ten to the minus 12 and then runs down in straight pieces, to minus 1.4 times ten to the minus 12 after 1000 steps."}</metadata>
+<!-- figure f5-02-add-a-tenth from figs/F5/f5-02-near.py, function add_a_tenth; fig:tst-add-tenth -->
+<metadata id="m3-figure">{"name": "f5-02-add-a-tenth", "source": "figs/F5/f5-02-near.py", "function": "add_a_tenth", "labels": ["fig:tst-add-tenth"], "sha256": "fc0d67d7faefd66b657cf21f2bdd407666b200c1fa374b1d4422fc21d326c5eb", "kind": "graph", "alt": "The distance from the true sum when 0.1 is added again and again, up to 1000 times. The curve first stays near zero, goes up to 0.64 times ten to the minus 12 and then runs down in straight pieces, to minus 1.4 times ten to the minus 12 after 1000 steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -58,7 +58,7 @@ The second set has ten formulas, and they are all like water: `CO2`, `NH3`, `CH4
 The same 24 planted mistakes against four sets of tests. The last set has five more tests at the edges, and it looks at one message.
 :::
 
-For the last set we went from survivor to survivor and asked each time which input was missing. `NaCl` has a symbol with two letters at the very end. `C8H9NO2` has the 9. `Na2SO4*10H2O` has a star for the dot and a 0 in a number. Two bad inputs came in: a bracket that closes and was never opened, and an empty text. And the test for `Water` now looks at the whole message, with the place in it.
+For the last set we went from survivor to survivor and asked each time which input was missing. `NaCl` has a symbol with two letters at the end of the text. `C8H9NO2` has the 9. `Na2SO4*10H2O` has a star for the dot and a 0 in a number. Two bad inputs came in: a bracket that closes and was never opened, and an empty text. And the test for `Water` now looks at the whole message, with the place in it.
 
 One change got through everything. It says `r < 'z'` where `r <= 'z'` was. To see it you need a symbol whose second letter is a z, and no element has one. The rule was broken, and no formula in the world can show it. Such changes exist, and you must look at them one by one. So do not expect 24 of 24.
 

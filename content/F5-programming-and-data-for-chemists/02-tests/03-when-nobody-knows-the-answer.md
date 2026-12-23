@@ -48,6 +48,7 @@ The parser of Chapter 1 does the reading. The inner round takes each element of 
 ::: example ex:tst-atoms-stay (Propane and four oxygen molecules)
 In a gas cooker propane burns. A list of equations, typed by somebody late at night, has this one:
 
+<!-- chb:allow Q002 the text shows an equation that is not balanced -->
 $$\ce{C3H8 + 4 O2 -> 3 CO2 + 4 H2O}$$
 
 Do it by hand first. On the left there are 3 C, 8 H and $4 \times 2 = 8$ O. On the right there are 3 C, $4 \times 2 = 8$ H and $3 \times 2 + 4 = 10$ O. The program says the same:

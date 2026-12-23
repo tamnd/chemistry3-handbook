@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
-<!-- figure f5-02-check-near from figs/F5/f5-02-near.py, function check; no label -->
-<metadata id="m3-figure">{"name": "f5-02-check-near", "source": "figs/F5/f5-02-near.py", "function": "check", "labels": [], "sha256": "158203daafbc20428f91990317ee516d9fe7b8b5cea91ef326ef9c87e604afea", "kind": "drawing", "alt": "Check question with four pairs of numbers and the share one thousandth. A: got 18.02, want 18.015. B: got 0.0012, want 0.0010. C: got 96485, want 96500. D: got ten to the minus 9, want 0."}</metadata>
+<!-- figure f5-02-check-near from figs/F5/f5-02-near.py, function check; fig:tst-check-near -->
+<metadata id="m3-figure">{"name": "f5-02-check-near", "source": "figs/F5/f5-02-near.py", "function": "check", "labels": ["fig:tst-check-near"], "sha256": "fc0d67d7faefd66b657cf21f2bdd407666b200c1fa374b1d4422fc21d326c5eb", "kind": "drawing", "alt": "Check question with four pairs of numbers and the share one thousandth. A: got 18.02, want 18.015. B: got 0.0012, want 0.0010. C: got 96485, want 96500. D: got ten to the minus 9, want 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

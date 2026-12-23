@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
-<!-- figure f5-02-check-survivor from figs/F5/f5-02-break.py, function survivor; no label -->
-<metadata id="m3-figure">{"name": "f5-02-check-survivor", "source": "figs/F5/f5-02-break.py", "function": "survivor", "labels": [], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Check question. The line that knows the two signs for the dot of a hydrate has lost its star. All tests are green. Four new tests are offered: A CuSO4 dot 5H2O, B CuSO4 star 5H2O, C Na2SO4 dot 10H2O, D Ca(OH)2. Which one turns red?"}</metadata>
+<!-- figure f5-02-check-survivor from figs/F5/f5-02-break.py, function survivor; fig:tst-check-survivor -->
+<metadata id="m3-figure">{"name": "f5-02-check-survivor", "source": "figs/F5/f5-02-break.py", "function": "survivor", "labels": ["fig:tst-check-survivor"], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Check question. The line that knows the two signs for the dot of a hydrate has lost its star. All tests are green. Four new tests are offered: A CuSO4 dot 5H2O, B CuSO4 star 5H2O, C Na2SO4 dot 10H2O, D Ca(OH)2. Which one turns red?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure f5-02-set-the-tolerance from figs/F5/f5-02-near.py, function tolerance; no label -->
-<metadata id="m3-figure">{"name": "f5-02-set-the-tolerance", "source": "figs/F5/f5-02-near.py", "function": "tolerance", "labels": [], "sha256": "158203daafbc20428f91990317ee516d9fe7b8b5cea91ef326ef9c87e604afea", "kind": "graph", "alt": "A line of shares from ten to the minus 16 to ten to the minus 1, with a tolerance at ten to the minus 4. Five answers for blue vitriol, 249.677. Left of the tolerance, near: the same sum in another order, and a label with 249.68. Right of it, not near: two digits that changed places, 249.767, one lost hydrogen, and one lost water."}</metadata>
+<!-- figure f5-02-set-the-tolerance from figs/F5/f5-02-near.py, function tolerance; fig:tst-tolerance -->
+<metadata id="m3-figure">{"name": "f5-02-set-the-tolerance", "source": "figs/F5/f5-02-near.py", "function": "tolerance", "labels": ["fig:tst-tolerance"], "sha256": "fc0d67d7faefd66b657cf21f2bdd407666b200c1fa374b1d4422fc21d326c5eb", "kind": "graph", "alt": "A line of shares from ten to the minus 16 to ten to the minus 1, with a tolerance at ten to the minus 4. Five answers for blue vitriol, 249.677. Left of the tolerance, near: the same sum in another order, and a label with 249.68. Right of it, not near: two digits that changed places, 249.767, one lost hydrogen, and one lost water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

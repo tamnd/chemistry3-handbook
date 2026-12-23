@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
-<!-- figure f5-02-four-questions from figs/F5/f5-02-unknown.py, function four; no label -->
-<metadata id="m3-figure">{"name": "f5-02-four-questions", "source": "figs/F5/f5-02-unknown.py", "function": "four", "labels": [], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "drawing", "alt": "Four cards with a question each. What must stay the same? The atoms before and after. What must change with the input, and how? Twice the formula has twice the mass. Where do I know the answer? Far on the acid side the share is 1. Is there a second way? Two programs that share no line."}</metadata>
+<!-- figure f5-02-four-questions from figs/F5/f5-02-unknown.py, function four; fig:tst-four -->
+<metadata id="m3-figure">{"name": "f5-02-four-questions", "source": "figs/F5/f5-02-unknown.py", "function": "four", "labels": ["fig:tst-four"], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "drawing", "alt": "Four cards with a question each. What must stay the same? The atoms before and after. What must change with the input, and how? Twice the formula has twice the mass. Where do I know the answer? Far on the acid side the share is 1. Is there a second way? Two programs that share no line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

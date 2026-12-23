@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure f5-02-plant-a-bug from figs/F5/f5-02-break.py, function plant; no label -->
-<metadata id="m3-figure">{"name": "f5-02-plant-a-bug", "source": "figs/F5/f5-02-break.py", "function": "plant", "labels": [], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Four steps in a ring. One: change one sign, 10 times n becomes 9 times n. Two: run the tests. Three: look for red; the test of C12H22O11 is red and got 11 C, 20 H and 10 O. Four: put the sign back, and all lamps are green again."}</metadata>
+<!-- figure f5-02-plant-a-bug from figs/F5/f5-02-break.py, function plant; fig:tst-plant -->
+<metadata id="m3-figure">{"name": "f5-02-plant-a-bug", "source": "figs/F5/f5-02-break.py", "function": "plant", "labels": ["fig:tst-plant"], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Four steps in a ring. One: change one sign, 10 times n becomes 9 times n. Two: run the tests. Three: look for red; the test of C12H22O11 is red and got 11 C, 20 H and 10 O. Four: put the sign back, and all lamps are green again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

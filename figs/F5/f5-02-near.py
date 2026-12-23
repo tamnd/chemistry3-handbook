@@ -92,7 +92,7 @@ ANSWERS = (("the same sum in another order", None, True), ("rounded on a label: 
 def shares():
     want = mass(parse(BLUE))
     first = 0.0
-    for name, n in (("H", 10), ("O", 9), ("S", 1), ("Cu", 1)):
+    for name, n in (("Cu", 1), ("S", 1), ("O", 9), ("H", 10)):
         for _ in range(n):
             first += {"H": 1.008, "O": 15.999, "S": 32.06, "Cu": 63.546}[name]
     return [max(abs((first if got is None else got) - 249.677) / 249.677, 1e-16) for _, got, _ in ANSWERS], want

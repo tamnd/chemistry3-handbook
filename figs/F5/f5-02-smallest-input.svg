@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.57pt" height="131.83pt" viewBox="0 0 336.57 131.83">
-<!-- figure f5-02-smallest-input from figs/F5/f5-02-lamps.py, function smallest; no label -->
-<metadata id="m3-figure">{"name": "f5-02-smallest-input", "source": "figs/F5/f5-02-lamps.py", "function": "smallest", "labels": [], "sha256": "f7b67990edb721d6c489981b3fca45403f6598335e20ab015dae5253b7cec96a", "kind": "drawing", "alt": "A formula gets shorter in four steps, and the lamp of copy h stays red: Al2(SO4)3, then Ca(OH)2, then (OH)2. The last step, OH2 with no bracket, is green. So the smallest input that fails is (OH)2."}</metadata>
+<!-- figure f5-02-smallest-input from figs/F5/f5-02-lamps.py, function smallest; fig:tst-smallest -->
+<metadata id="m3-figure">{"name": "f5-02-smallest-input", "source": "figs/F5/f5-02-lamps.py", "function": "smallest", "labels": ["fig:tst-smallest"], "sha256": "f7b67990edb721d6c489981b3fca45403f6598335e20ab015dae5253b7cec96a", "kind": "drawing", "alt": "A formula gets shorter in four steps, and the lamp of copy h stays red: Al2(SO4)3, then Ca(OH)2, then (OH)2. The last step, OH2 with no bracket, is green. So the smallest input that fails is (OH)2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

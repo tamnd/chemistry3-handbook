@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure f5-02-whole-number-turns-over from figs/F5/f5-02-near.py, function turns_over; no label -->
-<metadata id="m3-figure">{"name": "f5-02-whole-number-turns-over", "source": "figs/F5/f5-02-near.py", "function": "turns_over", "labels": [], "sha256": "158203daafbc20428f91990317ee516d9fe7b8b5cea91ef326ef9c87e604afea", "kind": "graph", "alt": "The product 1 times 2 and so on up to n, in a whole number of 64 bits, for n from 15 to 22, in units of ten to the 18. Up to 19 the points lie near zero, 20 is at 2.43, 21 is at minus 4.25 and 22 at minus 1.25. A dashed line at 9.22 is the largest number that fits. An arrow says that the true value of 21 is 51."}</metadata>
+<!-- figure f5-02-whole-number-turns-over from figs/F5/f5-02-near.py, function turns_over; fig:tst-turns -->
+<metadata id="m3-figure">{"name": "f5-02-whole-number-turns-over", "source": "figs/F5/f5-02-near.py", "function": "turns_over", "labels": ["fig:tst-turns"], "sha256": "fc0d67d7faefd66b657cf21f2bdd407666b200c1fa374b1d4422fc21d326c5eb", "kind": "graph", "alt": "The product 1 times 2 and so on up to n, in a whole number of 64 bits, for n from 15 to 22, in units of ten to the 18. Up to 19 the points lie near zero, 20 is at 2.43, 21 is at minus 4.25 and 22 at minus 1.25. A dashed line at 9.22 is the largest number that fits. An arrow says that the true value of 21 is 51."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

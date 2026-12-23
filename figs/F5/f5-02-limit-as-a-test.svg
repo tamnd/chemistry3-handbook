@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure f5-02-limit-as-a-test from figs/F5/f5-02-unknown.py, function limit; no label -->
-<metadata id="m3-figure">{"name": "f5-02-limit-as-a-test", "source": "figs/F5/f5-02-unknown.py", "function": "limit", "labels": [], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "graph", "alt": "The share of acetic acid that still has its proton, against pH from 0 to 10. The curve falls from 1 to 0. Four rings mark places where the answer is known without the program: 1 far on the left, one half at pH 4.76, one eleventh at pH 5.76, and 0 far on the right."}</metadata>
+<!-- figure f5-02-limit-as-a-test from figs/F5/f5-02-unknown.py, function limit; fig:tst-limit -->
+<metadata id="m3-figure">{"name": "f5-02-limit-as-a-test", "source": "figs/F5/f5-02-unknown.py", "function": "limit", "labels": ["fig:tst-limit"], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "graph", "alt": "The share of acetic acid that still has its proton, against pH from 0 to 10. The curve falls from 1 to 0. Four rings mark places where the answer is known without the program: 1 far on the left, one half at pH 4.76, one eleventh at pH 5.76, and 0 far on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

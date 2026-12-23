@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure f5-02-tenth-in-binary from figs/F5/f5-02-near.py, function tenth; no label -->
-<metadata id="m3-figure">{"name": "f5-02-tenth-in-binary", "source": "figs/F5/f5-02-near.py", "function": "tenth", "labels": [], "sha256": "158203daafbc20428f91990317ee516d9fe7b8b5cea91ef326ef9c87e604afea", "kind": "drawing", "alt": "One tenth built from halves. The places are 1/2, 1/4, 1/8 and so on. The places 1/16, 1/32, 1/256, 1/512, 1/4096 and 1/8192 are taken, two taken and two left out without end. The sum so far is 0.0625, 0.09375, 0.09765625, 0.099609375, 0.0998535 and 0.0999756, always a little less than 0.1."}</metadata>
+<!-- figure f5-02-tenth-in-binary from figs/F5/f5-02-near.py, function tenth; fig:tst-binary -->
+<metadata id="m3-figure">{"name": "f5-02-tenth-in-binary", "source": "figs/F5/f5-02-near.py", "function": "tenth", "labels": ["fig:tst-binary"], "sha256": "fc0d67d7faefd66b657cf21f2bdd407666b200c1fa374b1d4422fc21d326c5eb", "kind": "drawing", "alt": "One tenth built from halves. The places are 1/2, 1/4, 1/8 and so on. The places 1/16, 1/32, 1/256, 1/512, 1/4096 and 1/8192 are taken, two taken and two left out without end. The sum so far is 0.0625, 0.09375, 0.09765625, 0.099609375, 0.0998535 and 0.0999756, always a little less than 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

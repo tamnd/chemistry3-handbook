@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure f5-02-table-of-cases from figs/F5/f5-02-lamps.py, function cases; no label -->
-<metadata id="m3-figure">{"name": "f5-02-table-of-cases", "source": "figs/F5/f5-02-lamps.py", "function": "cases", "labels": [], "sha256": "f7b67990edb721d6c489981b3fca45403f6598335e20ab015dae5253b7cec96a", "kind": "drawing", "alt": "Two parts of a test file. Above: four lines of data, each with a formula and the atoms that a person counted. Below: one loop that goes through them with parse, compare, and say what is wrong. An arrow goes back from the end of the loop to the next line."}</metadata>
+<!-- figure f5-02-table-of-cases from figs/F5/f5-02-lamps.py, function cases; fig:tst-cases -->
+<metadata id="m3-figure">{"name": "f5-02-table-of-cases", "source": "figs/F5/f5-02-lamps.py", "function": "cases", "labels": ["fig:tst-cases"], "sha256": "f7b67990edb721d6c489981b3fca45403f6598335e20ab015dae5253b7cec96a", "kind": "drawing", "alt": "Two parts of a test file. Above: four lines of data, each with a formula and the atoms that a person counted. Below: one loop that goes through them with parse, compare, and say what is wrong. An arrow goes back from the end of the loop to the next line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

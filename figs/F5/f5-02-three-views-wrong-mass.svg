@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="116.61pt" viewBox="0 0 373.2 116.61">
-<!-- figure f5-02-three-views-wrong-mass from figs/F5/f5-02-lamps.py, function three_views; no label -->
-<metadata id="m3-figure">{"name": "f5-02-three-views-wrong-mass", "source": "figs/F5/f5-02-lamps.py", "function": "three_views", "labels": [], "sha256": "f7b67990edb721d6c489981b3fca45403f6598335e20ab015dae5253b7cec96a", "kind": "three-views", "alt": "Three views of one wrong mass. What you see: a balance with a white powder that shows 5.81 g. What the particles do: a hundred units were planned, and only 78 of the 100 dots are filled. What the symbols say: the copy h reads Ca(OH)2 as 1 Ca, 1 O and 2 H, with 58.093 in place of 74.092 gram per mole."}</metadata>
+<!-- figure f5-02-three-views-wrong-mass from figs/F5/f5-02-lamps.py, function three_views; fig:tst-three-views -->
+<metadata id="m3-figure">{"name": "f5-02-three-views-wrong-mass", "source": "figs/F5/f5-02-lamps.py", "function": "three_views", "labels": ["fig:tst-three-views"], "sha256": "f7b67990edb721d6c489981b3fca45403f6598335e20ab015dae5253b7cec96a", "kind": "three-views", "alt": "Three views of one wrong mass. What you see: a balance with a white powder that shows 5.81 g. What the particles do: a hundred units were planned, and only 78 of the 100 dots are filled. What the symbols say: the copy h reads Ca(OH)2 as 1 Ca, 1 O and 2 H, with 58.093 in place of 74.092 gram per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

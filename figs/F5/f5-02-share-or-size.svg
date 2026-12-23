@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure f5-02-share-or-size from figs/F5/f5-02-near.py, function share_or_size; no label -->
-<metadata id="m3-figure">{"name": "f5-02-share-or-size", "source": "figs/F5/f5-02-near.py", "function": "share_or_size", "labels": [], "sha256": "158203daafbc20428f91990317ee516d9fe7b8b5cea91ef326ef9c87e604afea", "kind": "drawing", "alt": "A table with two pairs of numbers and two rules. Wanted 1.8 times ten to the minus 10, got 3.6 times ten to the minus 10, twice as much: the rule not more than ten to the minus 9 apart says near, which is wrong, and the rule not more than a millionth of the number says not near. Wanted 100000, got 100000.0000013: the first rule says not near, which is wrong, and the second says near."}</metadata>
+<!-- figure f5-02-share-or-size from figs/F5/f5-02-near.py, function share_or_size; fig:tst-share -->
+<metadata id="m3-figure">{"name": "f5-02-share-or-size", "source": "figs/F5/f5-02-near.py", "function": "share_or_size", "labels": ["fig:tst-share"], "sha256": "fc0d67d7faefd66b657cf21f2bdd407666b200c1fa374b1d4422fc21d326c5eb", "kind": "drawing", "alt": "A table with two pairs of numbers and two rules. Wanted 1.8 times ten to the minus 10, got 3.6 times ten to the minus 10, twice as much: the rule not more than ten to the minus 9 apart says near, which is wrong, and the rule not more than a millionth of the number says not near. Wanted 100000, got 100000.0000013: the first rule says not near, which is wrong, and the second says near."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -27,7 +27,7 @@ title: Solutions
 
 ::: answer chk:break-it-on-purpose
 1. Test B, the only one with a star. The program says: position 6: found "*", which is no element.
-2. A formula with a number of two digits, such as sugar. In a number with one digit the 9 is multiplied by 0.
+2. A formula with two digits in one number, such as sugar. In a number with one digit the 9 is multiplied by 0.
 3. B. It sees more, and it runs faster. Then look at the five mistakes that B did not catch, one after the other, and add a test for each.
 4. Take the last planted mistake out again, and run the tests once more. They must be green.
 :::
@@ -84,7 +84,7 @@ In case E the share of 0 is 0, and only an exact 0 would be near.
 
 (b) The list has two elements, sodium and chlorine. So the lamp is green, and the mass would be 2.6 times too large.
 
-(c) Nitrogen and carbon are two elements as well. The very formula that should show mistake 1 does not show it, because the test asks the wrong thing.
+(c) Nitrogen and carbon are two elements as well. The formula that should show mistake 1 does not show it, because the test asks the wrong thing.
 
 (d) `if err != nil || atoms["Na"] != 1 || atoms["Cl"] != 1 {`. A parser that finds a third element would still pass. You see that too if you add `|| len(atoms) != 2`.
 :::
@@ -140,7 +140,7 @@ There is no single right answer. A message that names line 87, with all other li
 
 (b) Rule 2: one at each edge. His four molecules are all small. The question "and what is the largest molecule that somebody will type?" would have led him to 21.
 
-(c) $21!$ is $5.1 \times 10^{19}$, and the largest whole number of 64 bits is $9.2 \times 10^{18}$. The product turns over and gets a minus sign. A number of pairs that is less than zero makes everybody stop. The 0 at 22 is worse. In a sum over many molecules nobody would see it.
+(c) $21!$ is $5.1 \times 10^{19}$, and the largest whole number of 64 bits is $9.2 \times 10^{18}$. The product turns over and gets a minus sign. Fewer pairs than none: this makes everybody stop. The 0 at 22 is worse. In a sum over many molecules nobody would see it.
 
 (d) The program computes $n(n-1)$ before it divides, and this must stay under $9.2 \times 10^{18}$. The root is $3.0 \times 10^9$. So many carbon atoms weigh $3.0 \times 10^9/(6.0 \times 10^{23}) \times 12\ \mathrm{g} = 6 \times 10^{-14}\ \mathrm{g}$. You could not see this piece. So the edge exists here as well. It only lies much further out.
 :::
@@ -224,7 +224,7 @@ Three tests for eight mistakes. One long formula does the work of four short one
 
 All six wrong lists are different, so one answer is enough for them. If the list is right, ask for `Water`. A copy that answers with a list has mistake 7, and a copy that says "error" has mistake 8.
 
-The line for mistake 4 needs a word. In our copy the number behind the bracket multiplies the oxygen of the bracket as a whole, and there are two of them. If your friend doubles only the very last O, the answer is O 13. It is still different from all others.
+The line for mistake 4 needs a word. In our copy the number behind the bracket multiplies the oxygen of the bracket as a whole, and there are two of them. If your friend doubles only the last O, the answer is O 13. It is still different from all others.
 
 (e) A red lamp should point to the place. The long formula says "something is wrong", and you need the table to find out what. Among the six small ones the red one names the rule. Also, a program can have two mistakes at once, and then the lists of this table do not help.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure f5-02-summary-tests from figs/F5/f5-02-break.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "f5-02-summary-tests", "source": "figs/F5/f5-02-break.py", "function": "summary", "labels": [], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Five questions before you trust a number. One: which small input would come out wrong? Two: how near is near enough? Three: what must stay the same? Four: did a planted mistake turn a lamp red? Five: do the names of the data agree?"}</metadata>
+<!-- figure f5-02-summary-tests from figs/F5/f5-02-break.py, function summary; fig:tst-summary -->
+<metadata id="m3-figure">{"name": "f5-02-summary-tests", "source": "figs/F5/f5-02-break.py", "function": "summary", "labels": ["fig:tst-summary"], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Five questions before you trust a number. One: which small input would come out wrong? Two: how near is near enough? Three: what must stay the same? Four: did a planted mistake turn a lamp red? Five: do the names of the data agree?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

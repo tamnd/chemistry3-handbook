@@ -120,6 +120,7 @@ Permanganate takes electrons from iron. Somebody has typed the equation in @fig:
 
 (d) A purple solution drips into a pale one that has iron. With the wrong equation you would think that one drop of permanganate can deal with how many times too little iron?
 
+<!-- chb:allow Q003 the question shows an ion before and after, and the electron is left out on purpose -->
 (e) Show that you may add $\ce{Fe^2+ -> Fe^3+}$ to any equation as often as you like, and the test for atoms stays green. So why must a program test the charge as well?
 :::
 

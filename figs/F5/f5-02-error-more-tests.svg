@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure f5-02-error-more-tests from figs/F5/f5-02-break.py, function more; no label -->
-<metadata id="m3-figure">{"name": "f5-02-error-more-tests", "source": "figs/F5/f5-02-break.py", "function": "more", "labels": [], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Two sets of tests against the same 24 planted mistakes, drawn as dots. Ten formulas of one kind, H2O, CO2, NH3 and seven more like them, catch 6 of 24. Six chosen tests catch 16 of 24."}</metadata>
+<!-- figure f5-02-error-more-tests from figs/F5/f5-02-break.py, function more; fig:tst-more -->
+<metadata id="m3-figure">{"name": "f5-02-error-more-tests", "source": "figs/F5/f5-02-break.py", "function": "more", "labels": ["fig:tst-more"], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Two sets of tests against the same 24 planted mistakes, drawn as dots. Ten formulas of one kind, H2O, CO2, NH3 and seven more like them, catch 6 of 24. Six chosen tests catch 16 of 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

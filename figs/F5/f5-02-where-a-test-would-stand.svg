@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
-<!-- figure f5-02-where-a-test-would-stand from figs/F5/f5-02-break.py, function where; no label -->
-<metadata id="m3-figure">{"name": "f5-02-where-a-test-would-stand", "source": "figs/F5/f5-02-break.py", "function": "where", "labels": [], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Two rows of boxes. Files, then pairs, then mean, then paper: the test stands between files and pairs and asks if the names are equal. Measured columns, then the small program, then the model, then paper: the test stands after the small program and asks if one known protein comes out with the right hand."}</metadata>
+<!-- figure f5-02-where-a-test-would-stand from figs/F5/f5-02-break.py, function where; fig:tst-where -->
+<metadata id="m3-figure">{"name": "f5-02-where-a-test-would-stand", "source": "figs/F5/f5-02-break.py", "function": "where", "labels": ["fig:tst-where"], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Two rows of boxes. Files, then pairs, then mean, then paper: the test stands between files and pairs and asks if the names are equal. Measured columns, then the small program, then the model, then paper: the test stands after the small program and asks if one known protein comes out with the right hand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

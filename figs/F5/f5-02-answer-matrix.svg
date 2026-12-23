@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure f5-02-answer-matrix from figs/F5/f5-02-break.py, function answer; no label -->
-<metadata id="m3-figure">{"name": "f5-02-answer-matrix", "source": "figs/F5/f5-02-break.py", "function": "answer", "labels": [], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "The table of the solution. Three tests and eight mistakes. Ca(CH3COO)2 dot 10H2O turns the mistakes 1 to 6 red. Water turns 7 red. Ca(OH2 turns 8 red. So three tests catch all eight."}</metadata>
+<!-- figure f5-02-answer-matrix from figs/F5/f5-02-break.py, function answer; fig:tst-answer -->
+<metadata id="m3-figure">{"name": "f5-02-answer-matrix", "source": "figs/F5/f5-02-break.py", "function": "answer", "labels": ["fig:tst-answer"], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "The table of the solution. Three tests and eight mistakes. Ca(CH3COO)2 dot 10H2O turns the mistakes 1 to 6 red. Water turns 7 red. Ca(OH2 turns 8 red. So three tests catch all eight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
