@@ -86,7 +86,7 @@ tức là 50 mL. Chất lỏng thì hầu như không nén lại được. Nếu
 Một buổi sáng mát và một buổi chiều ấm. Bên trái không còn chỗ cho chất lỏng nở ra.
 :::
 
-Cái vạch còn làm cho phép tính thành thật. Một chai 5 L chứa 4 L chất thải, và ta tính được ngày nào chai đầy. @fig:was-fills vẽ phép tính của ví dụ cho ba cách tráng.
+Nhờ cái vạch, phép tính cũng trung thực. Một chai 5 L chứa 4 L chất thải, và ta tính được ngày nào chai đầy. @fig:was-fills vẽ phép tính của ví dụ cho ba cách tráng.
 
 ::: example ex:was-rinse-acetone (Một cái chai dùng được bao lâu?)
 Mỗi ngày một lớp 24 sinh viên vào phòng thí nghiệm giảng dạy. Cuối giờ mỗi người tráng bằng 20 mL acetone. Chai chất thải chứa được 5 L. Chai dùng được mấy ngày?

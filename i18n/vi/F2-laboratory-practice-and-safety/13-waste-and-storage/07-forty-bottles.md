@@ -94,7 +94,7 @@ Danh sách chung là mức ít nhất mà một cái nhãn phải ghi, và nhà 
 
 Nếu bạn xếp diol vào các dung môi hay hypochlorite vào các base thì bạn có lí do, và một người phụ trách có thể đồng ý. Trong một cái kho thật, bạn sẽ ghi "hỏi" và không tự mình quyết định.
 
-**Một mã, nhiều nhóm.** H314 đứng trên 13 chất. Trong đó có acid, base, chất oxi hoá, chất lỏng cháy được và một muối, và hai chất không có nhóm. Vậy mã này xuất hiện trong cả năm nhóm. Nó bảo bạn giữ da mình, và không nói gì về chai hàng xóm.
+**Một mã, nhiều nhóm.** H314 đứng trên 13 chất. Trong đó có acid, base, chất oxi hoá, chất lỏng cháy được và một muối, và hai chất không có nhóm. Vậy mã này xuất hiện trong cả năm nhóm. Nó bảo bạn bảo vệ da, và không nói gì về chai hàng xóm.
 
 **Bảng chữ cái một lần nữa.** Bỏ năm chất ấy ra thì còn 35 chai, với 34 khe. Ở 22 khe bảng ghi "tách riêng", ở 3 khe ghi "hỏi" và ở 9 khe ghi "đứng chung". Còn nhắm mắt thì được gì? Giữa 35 chai có $35 \times 34/2 = 595$ cặp, và 461 cặp trong đó phải tách ra, tức là 77 phần trăm. Vậy một cái kệ không có thứ tự nào có khoảng 26 khe xấu trên 34. Bảng chữ cái có 22. Nó khá hơn một chút, vì một số tên bắt đầu bằng tên kim loại, và các muối của cùng một kim loại đứng cạnh nhau.
 

@@ -53,9 +53,9 @@ Hàng cốc và hai cái tô. Cân đứng dưới cốc đang nhận nước, v
 
 **Hàng cốc.**
 
-1. Cho 180 g nước vào mỗi cốc từ 2 đến 6 và vào cốc W. Cho 200 g vào cốc 1. Trước mỗi lần, hãy đưa cân về không cùng với cốc rỗng.
+1. Cho 180 g nước vào mỗi cốc từ 2 đến 6 và vào cốc W. Cho 200 g vào cốc 1. Trước mỗi lần, hãy đặt cốc rỗng lên cân rồi đưa cân về 0.
 2. Để một giọt màu rơi vào cốc 1. Khuấy cho đến khi trong nước không còn vệt nào.
-3. Đặt cốc 2 lên cân và đưa cân về không. Rót từ cốc 1 sang cho đến khi cân hiện khoảng 20 g. Hãy viết ra số cân hiện. Không cần phải đúng 20.
+3. Đặt cốc 2 lên cân và đưa cân về 0. Rót từ cốc 1 sang cho đến khi cân hiện khoảng 20 g. Hãy viết ra số cân hiện. Không cần phải đúng 20.
 4. Tráng thìa ở bồn rửa rồi khuấy cốc 2. Cũng làm như thế, mang khoảng 20 g từ cốc 2 sang cốc 3, và đi tiếp đến cốc 6. Không mang gì ra khỏi cốc 6.
 
 **Màu hết ở đâu?** Người giúp bạn đã không nhìn lúc bạn rót.
@@ -66,7 +66,7 @@ Hàng cốc và hai cái tô. Cân đứng dưới cốc đang nhận nước, v
 
 Một người đoán mò chỉ đúng cả năm lần trong 1 của 32 lượt. Vậy hãy coi "năm trên năm" là "đã thấy".
 
-**Tất cả chung lại.** Đổ sáu cốc vào tô "tất cả". Trong các cốc chỉ có nước và cùng một màu, không có gì khác, và chỉ vì thế chúng mới được gặp nhau. Đặt tô "thẳng" lên cân, đưa về không, rồi cho vào đúng chừng ấy nước như trong sáu cốc, 1100 g. Để một giọt từ cùng cái lọ rơi vào đó, và khuấy. So hai cái tô trên giấy trắng.
+**Tất cả chung lại.** Đổ sáu cốc vào tô "tất cả". Trong các cốc chỉ có nước và cùng một màu, không có gì khác, và chỉ vì thế chúng mới được gặp nhau. Đặt tô "thẳng" lên cân, đưa cân về 0, rồi cho vào đúng chừng ấy nước như trong sáu cốc, 1100 g. Để một giọt từ cùng cái lọ rơi vào đó, và khuấy. So hai cái tô trên giấy trắng.
 
 :::
 

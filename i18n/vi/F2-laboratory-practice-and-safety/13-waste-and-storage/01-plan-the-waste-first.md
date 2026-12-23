@@ -87,7 +87,7 @@ Ba cái bình đã đổ hết, và trong mỗi bình còn 0,5 mL dung dịch b�
 
 **Tráng hai lần, mỗi lần 5 mL.** Chất thải là $3 \times 2 \times \qty{5}{mL} = \qty{30}{mL}$. Phần ở lại là $(0{,}5/5{,}5)^2 = 0{,}0083$, tức là 0,8 phần trăm. Chất thải còn một nửa, và bình sạch hơn gấp ba.
 
-**Lần tráng thứ hai đi tiếp.** Nước tráng lần hai của một bình gần như sạch. Nó có thể là lần tráng thứ nhất của bình sau. Bây giờ bình đầu cần 10 mL, và hai bình kia mỗi bình chỉ cần 5 mL acetone mới: 20 mL. Trong bình thứ ba còn lại 0,9 phần trăm chất bẩn, hầu như không nhiều hơn trước.
+**Lần tráng thứ hai đi tiếp.** Phần acetone tráng lần hai của một bình gần như sạch. Phần ấy có thể dùng làm lần tráng thứ nhất của bình sau. Bây giờ bình đầu cần 10 mL, và hai bình kia mỗi bình chỉ cần 5 mL acetone mới: 20 mL. Trong bình thứ ba còn lại 0,9 phần trăm chất bẩn, hầu như không nhiều hơn trước.
 :::
 
 Quy tắc đứng sau chuyện này là quy tắc của Chương 5: tráng vài lần ít một thì sạch hơn tráng một lần thật nhiều. Ở đó nó giữ lại được muối. Ở đây nó tiết kiệm hai phần ba lượng acetone. @fig:was-less đặt thêm cách thứ tư bên cạnh ba cách kia.

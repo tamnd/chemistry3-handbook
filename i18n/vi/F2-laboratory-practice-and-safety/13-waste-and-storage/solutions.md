@@ -12,7 +12,7 @@ reviewed_by: ""
 1. Cát ướt và giấy: thùng rác. Nước rửa đồ thuỷ tinh: bồn rửa. Muối không phải là chất thải, và cát cũng không, nếu có người dùng lại được. Nước đã khô đi thì vào không khí, và nó được phép như thế.
 2. Chữ "chất thải" nói ta muốn gì ở một thứ, không nói thứ ấy làm được gì. Chất lỏng lúc ba giờ có thể làm hại mắt thì lúc năm giờ vẫn thế. Cuối ngày còn tệ hơn, vì người ta mệt và đổ những thứ cuối cùng cho nhanh.
 3. $\qty{5.00}{g}/(\qty{138.12}{g/mol}) = \qty{0.0362}{mol}$, và $\qty{0.0362}{mol} \times \qty{60.05}{g/mol} = \qty{2.17}{g}$. Nhiều gấp hai lần rưỡi so với 0,87 g của @ex:was-aspirin-line.
-4. Trước hết hãy hỏi xem xà phòng và bàn chải có làm được không. Nếu không, tráng mỗi bình hai lần 5 mL: 40 mL chất thải chứ không phải 120 mL, và các bình sạch hơn. Nếu nước tráng lần hai của bình này thành lần tráng thứ nhất của bình sau thì chỉ còn 25 mL.
+4. Trước hết hãy hỏi xem xà phòng và bàn chải có làm được không. Nếu không, tráng mỗi bình hai lần 5 mL: 40 mL chất thải chứ không phải 120 mL, và các bình sạch hơn. Nếu phần acetone tráng lần hai của bình này thành lần tráng thứ nhất của bình sau thì chỉ còn 25 mL.
 :::
 
 ::: answer chk:water-does-not-take-away
