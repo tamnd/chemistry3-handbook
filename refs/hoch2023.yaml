@@ -8,9 +8,9 @@ number: D1
 pages: "D368-D376"
 year: 2023
 doi: 10.1093/nar/gkac1050
-url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9825541/
 accessed: 2026-12-23
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9825541/
 open: true
-note: "For the data folder of A2 Chapters 7 and 8 we read only the abstract. For A2 Chapter 14 we read the part on the archive of spectra of small molecules, which belongs to the data bank."
+note: "Chapter 7 read only the abstract. Chapter 6 read the paper for the archive of spectra of small molecules, which belongs to the data bank."
 uses:
   A2/14: "The archive of spectra of small molecules and what it is for."
