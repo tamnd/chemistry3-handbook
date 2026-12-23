@@ -12,7 +12,7 @@ Look at the real valley of $\ce{H2}$. On the inner side it is steeper than a par
 The energy of two H atoms against their distance. The curve is a calculation to more than ten digits [@pachucki2010]. The parabola has the same bend at the bottom. The dotted curve is a formula with one number more, by Philip Morse [@wikipediamorse2026].
 :::
 
-This departure from the equal steps is the **anharmonicity** of the bond. For $\ce{H2}$ we solved the wave equation in the exact valley, with a table of 900 places in the computer. The valley holds 15 levels, from $v = 0$ to 14. The first step is 4,163 cm⁻¹ and the last one 619 (@fig:vib-steps-get-smaller). The constants that others took from measured lines give 4,159 cm⁻¹ for the first step [@huberherzberg2026]. So the calculation is sound.
+This departure from the equal steps is the **anharmonicity** of the bond. For $\ce{H2}$ we solved the wave equation in the exact valley, with a table of 900 places in the computer. The valley holds 15 levels, from $v = 0$ to 14. The first step is 4,163 cm⁻¹ and the last one 619 (@fig:vib-steps-get-smaller). The measured first step is 4,161 cm⁻¹ [@dickenson2013]. So the calculation is sound.
 
 ::: figure fig:vib-steps-get-smaller {fig=q1-04-steps-get-smaller width=0.95}
 All 15 levels of $\ce{H2}$ in its real valley, and beside them the ladder of a perfect spring with the same bottom. Computed for this book from the curve of the figure before.

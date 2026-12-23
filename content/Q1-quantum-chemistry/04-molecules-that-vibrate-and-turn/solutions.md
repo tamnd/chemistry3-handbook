@@ -54,7 +54,7 @@ title: Solutions
 ::: solution exr:vib-which-is-which
 *(a)* In the order of the lines: $\ce{H^{35}Cl}$, $\ce{H^{37}Cl}$, $\ce{D^{35}Cl}$, $\ce{T^{35}Cl}$. The heavier the pair, the lower the line.
 
-*(b)* The reduced masses are 0.9796, 0.9811, 1.9044 and 2.7766 u. With 2885 cm⁻¹ for the first one, perfect springs give 2883, 2069 and 1714 for the others. The real lines are 2883, 2091 and 1739. The last two lie higher, because the heavy molecules feel less of the soft outer side of the valley.
+*(b)* The reduced masses are 0.9796, 0.9811, 1.9044 and 2.7766 u. With 2886 cm⁻¹ for the first one, perfect springs give 2884, 2070 and 1714 for the others. The real lines are 2884, 2091 and 1739. The last two lie higher, because the heavy molecules feel less of the soft outer side of the valley.
 
 *(c)* The light atom does nearly all of the moving. The two parts of chlorine are 5 to 6 percent apart, and the reduced mass changes by 0.15 percent only.
 :::

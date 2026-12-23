@@ -22,7 +22,7 @@ The constants of $\ce{N2}$ are 2358.6 and 14.3 cm⁻¹ [@huberherzberg2026].
 :::
 
 ::: exercise exr:vib-which-is-which {level=1 kind=computation}
-Four kinds of hydrogen chloride have their first lines at 2885, 2883, 2091 and 1739 cm⁻¹. The molecules are $\ce{H^{35}Cl}$, $\ce{H^{37}Cl}$, $\ce{D^{35}Cl}$ and $\ce{T^{35}Cl}$. The mass of T is 3.016 u.
+Four kinds of hydrogen chloride have their first lines at 2886, 2884, 2091 and 1739 cm⁻¹. The molecules are $\ce{H^{35}Cl}$, $\ce{H^{37}Cl}$, $\ce{D^{35}Cl}$ and $\ce{T^{35}Cl}$. The mass of T is 3.016 u.
 
 - *(a)* Which line belongs to which? Guess first.
 - *(b)* Check your guess with the reduced masses.
@@ -77,7 +77,7 @@ The share of a level is proportional to $(2J+1)\,\mathrm{e}^{-aJ(J+1)}$ with $a 
 :::
 
 ::: exercise exr:vib-warm-iodine {level=2 kind=data}
-The table has the shares of the levels of $\ce{I2}$, in percent, computed from its constants [@huberherzberg2026].
+The table has the shares of the levels of $\ce{I2}$, in percent, computed from its constants [@huberherzberg2026]. Each number is rounded, so a row can miss 100 by a tenth.
 
 | $v$ | 0 | 1 | 2 | 3 | 4 | 5 | all above |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

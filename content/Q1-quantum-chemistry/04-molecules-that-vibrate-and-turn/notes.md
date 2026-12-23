@@ -18,7 +18,7 @@ James Dewar was the first person to collect solid hydrogen, in 1899 [@wikipedias
 
 ## Our numbers
 
-The vibrations and lengths of the nine molecules are the constants of the WebBook [@huberherzberg2026], and the masses are from a list of isotopes [@nistisotopes2015]. A program computed the force constants, the zero-point energies and the spreads from them. The 15 levels of $\ce{H2}$ come from the curve of Pachucki [@pachucki2010] and a table of 900 places. This curve is for two nuclei that stand still, and we added none of the small corrections for their motion. That is why our first step is 4,163 cm⁻¹ and the measured one 4,159. The lines of $\ce{CO}$ were copied by a program from the catalog [@jplco2026]. No person has compared the copies with the pages. Of Mulliken's paper we read the summary and not the full text. The story of Planck, Einstein and Stern is from an encyclopedia, and we did not read their papers.
+The vibrations and lengths of the nine molecules are the constants of the WebBook [@huberherzberg2026], and the masses are from a list of isotopes [@nistisotopes2015]. A program computed the force constants, the zero-point energies and the spreads from them. The 15 levels of $\ce{H2}$ come from the curve of Pachucki [@pachucki2010] and a table of 900 places. This curve is for two nuclei that stand still, and we added none of the small corrections for their motion. That is why our first step is 4,163 cm⁻¹ and the measured one 4,161.17 [@dickenson2013]. The formula with two constants gives 4,159. The lines of $\ce{CO}$ were copied by a program from the catalog [@jplco2026]. No person has compared the copies with the pages. Of Mulliken's paper we read the summary and not the full text. The story of Planck, Einstein and Stern is from an encyclopedia, and we did not read their papers.
 
 ## One open question
 
@@ -38,4 +38,4 @@ The article on the Morse potential has the formula of the dotted curve, with all
 2. We called 113.09 pm and 112.83 pm both right. How can one bond have two lengths? Which one would you print in a table?
 3. The spring of a bond is not a thing. Is the force constant a thing that you measure, or a number that belongs to our picture?
 
-And one thing to show. Hold a ruler at the edge of a table, so that its free half can swing, and let it hum. Shorten the free part and listen. Then ask a friend what would change if the ruler had the size of a molecule. Which of the tones would be left?
+And one thing to show. Hold a ruler at the edge of a table, so that its free half can swing, turn your face to the side, because a ruler can slip or break, and let it hum. Shorten the free part and listen. Then ask a friend what would change if the ruler had the size of a molecule. Which of the tones would be left?

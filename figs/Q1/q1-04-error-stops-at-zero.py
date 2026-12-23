@@ -23,6 +23,6 @@ def zero(c):
     cross(c, x - 0.3, y - 0.3, x + 0.3, y + 0.3)
     f.curve(mean, 0, 12000, color=TOTAL, width=2.1)
     c.point(f(0, mean(0)), color=TOTAL, r=2.6)
-    text(c, *f(300, 36), "half a step, 26.3", INK, "right", gap=0)
+    text(c, *f(300, 46), "half a step, 26.3", INK, "right", gap=0)
     text(c, *f(8700, 97), "real", TOTAL, "left", gap=0)
     text(c, *f(5200, 34), "wrong", GREY, "right", gap=2)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.69pt" height="188.92pt" viewBox="0 0 350.69 188.92">
 <!-- figure q1-04-error-stops-at-zero from figs/Q1/q1-04-error-stops-at-zero.py, function zero; fig:vib-error-stops-at-zero -->
-<metadata id="m3-figure">{"name": "q1-04-error-stops-at-zero", "source": "figs/Q1/q1-04-error-stops-at-zero.py", "function": "zero", "labels": ["fig:vib-error-stops-at-zero"], "sha256": "075a019e8e7aa3591429ee2ecdb17e2828425de55b034e50316cbc2e885be73a", "kind": "graph", "alt": "The average energy against the temperature from 0 to 12,000 kelvin. The wrong line, grey and crossed out, falls straight to zero. The right curve comes down beside it, bends, and ends flat at 26.3 kilojoules per mole. A dashed line marks half a step."}</metadata>
+<metadata id="m3-figure">{"name": "q1-04-error-stops-at-zero", "source": "figs/Q1/q1-04-error-stops-at-zero.py", "function": "zero", "labels": ["fig:vib-error-stops-at-zero"], "sha256": "1c5c73101c7f843c6879347ae51ecdc4a2b499972e63eaa73e4354ed26776766", "kind": "graph", "alt": "The average energy against the temperature from 0 to 12,000 kelvin. The wrong line, grey and crossed out, falls straight to zero. The right curve comes down beside it, bends, and ends flat at 26.3 kilojoules per mole. A dashed line marks half a step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -265,28 +265,28 @@
 <use xlink:href="#glyph-2-1" x="96.326" y="24.491"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-15" x="41.436" y="123.888"/>
-<use xlink:href="#glyph-1-5" x="46.256" y="123.888"/>
-<use xlink:href="#glyph-1-14" x="50.35" y="123.888"/>
-<use xlink:href="#glyph-1-16" x="52.715" y="123.888"/>
+<use xlink:href="#glyph-1-15" x="41.436" y="112.814"/>
+<use xlink:href="#glyph-1-5" x="46.256" y="112.814"/>
+<use xlink:href="#glyph-1-14" x="50.35" y="112.814"/>
+<use xlink:href="#glyph-1-16" x="52.715" y="112.814"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="57.732" y="123.888"/>
+<use xlink:href="#glyph-1-5" x="57.732" y="112.814"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-17" x="64.065" y="123.888"/>
-<use xlink:href="#glyph-1-0" x="67.559" y="123.888"/>
-<use xlink:href="#glyph-1-1" x="70.39" y="123.888"/>
-<use xlink:href="#glyph-1-3" x="74.394" y="123.888"/>
+<use xlink:href="#glyph-1-17" x="64.065" y="112.814"/>
+<use xlink:href="#glyph-1-0" x="67.559" y="112.814"/>
+<use xlink:href="#glyph-1-1" x="70.39" y="112.814"/>
+<use xlink:href="#glyph-1-3" x="74.394" y="112.814"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-18" x="78.963" y="123.888"/>
+<use xlink:href="#glyph-1-18" x="78.963" y="112.814"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-19" x="83.165" y="123.888"/>
-<use xlink:href="#glyph-1-20" x="87.33" y="123.888"/>
-<use xlink:href="#glyph-1-21" x="91.496" y="123.888"/>
-<use xlink:href="#glyph-1-22" x="93.467" y="123.888"/>
+<use xlink:href="#glyph-1-19" x="83.165" y="112.814"/>
+<use xlink:href="#glyph-1-20" x="87.33" y="112.814"/>
+<use xlink:href="#glyph-1-21" x="91.496" y="112.814"/>
+<use xlink:href="#glyph-1-22" x="93.467" y="112.814"/>
 </g>
 <g fill="#111827">
 <use xlink:href="#glyph-1-4" x="197.855" y="57.287"/>

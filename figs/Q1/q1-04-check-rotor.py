@@ -20,12 +20,9 @@ def two(c):
         e = A * j * (j + 1)
         if e < TOP:
             rungs(c, f(1.2, 0)[0], f(4.0, 0)[0], [f(0, e)[1]])
-    j, last = 0, -9.0
-    while B * j * (j + 1) < TOP:
-        y = f(0, B * j * (j + 1))[1]
-        if y - last > 0.045:
-            rungs(c, f(5.8, 0)[0], f(8.6, 0)[0], [y], color=GREY, width=0.7)
-            last = y
+    j = 0
+    while B * j * (j + 1) < TOP:                                   # all of them: at the bottom they run together
+        rungs(c, f(5.8, 0)[0], f(8.6, 0)[0], [f(0, B * j * (j + 1))[1]], color=GREY, width=0.5)
         j += 1
     rungs(c, f(5.8, 0)[0], f(8.6, 0)[0], [f(0, 0)[1]], color=TOTAL, width=1.2)
     text(c, f(2.6, 0)[0], 0.45, "A", INK, size="normalsize")

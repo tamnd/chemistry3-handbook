@@ -54,7 +54,7 @@ Do your own work first. These are our numbers.
 - **The line.** It starts at 115,271.936 MHz and falls by 0.73395 MHz for each unit. So $B$ = 57,635.97 MHz and $D$ = 0.1835 MHz.
 - **The length.** $I = \qty{1.45604e-46}{kg.m^2}$ and $R$ = 113.09 pm.
 - **The stiffness.** $k_\mathrm{f}$ = 1,880 N/m. With it a perfect spring would have its line at 2155 cm⁻¹. The constant $\tilde\omega_\mathrm{e}$ in the table is 2170 cm⁻¹, and the first step is 2143.
-- **The two chlorides.** The first steps are 2885.3 and 2090.8 cm⁻¹, with the ratio 1.380. The ratio of the $\tilde\omega_\mathrm{e}$ is 1.3943, and the root of the mass ratio is 1.3943, too.
+- **The two chlorides.** The first steps are 2885.3 and 2090.8 cm⁻¹, with the ratio 1.380. The line of $\ce{HCl}$ in Section 1 stands at 2886, because a third, small constant adds 0.7. The ratio of the $\tilde\omega_\mathrm{e}$ is 1.3943, and the root of the mass ratio is 1.3943, too.
 - **The corrections.** Their ratio is 1.943, and the mass ratio itself is 1.944.
 
 **What the data say.** The bond is one spring. It shows itself in the turning and in the shaking, and the exchange of H for D does not change it. The first line of a molecule is not the pure spring, and this is the whole reason for the ratio 1.380 in place of 1.394.

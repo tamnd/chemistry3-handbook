@@ -5,7 +5,7 @@ from _q1_04 import FULL, INK, POTENTIAL, frame, math, page, rungs, text
 from chb.figlib import figure
 
 H = 2.8
-CASES = (("the same spring and mass", 1, 1), ("spring four times as stiff", 4, 1), ("mass four times as large", 1, 4))
+CASES = (("one spring, one mass", 1, 1), ("spring four times as stiff", 4, 1), ("mass four times as large", 1, 4))
 TOP = 6.2
 
 

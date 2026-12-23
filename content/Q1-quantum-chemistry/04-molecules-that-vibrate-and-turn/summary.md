@@ -29,7 +29,7 @@ Two ladders. The spring has equal steps and a lowest rung above the bottom. The 
 | $L = \hbar\sqrt{J(J+1)}$, $L_z = M\hbar$ | @eq:vib-length-of-l | each state with sharp $J$ and $M$ |
 | $h\nu = \frac{\hbar^2}{2I}\,2(J+1)$ | @eq:vib-lines | light that turns a molecule with two different ends |
 
-Three numbers are worth knowing by heart. A stiff double or triple bond has 1,000 to 2,300 N/m, and a single bond has about 500. A warm room has 207 cm⁻¹, or 2.5 kJ/mol. And 1 cm⁻¹ is 0.012 kJ/mol.
+Three numbers are worth knowing by heart. A stiff double or triple bond has 1,000 to 2,300 N/m, and single bonds go from under 200 to nearly 600. A warm room has 207 cm⁻¹, or 2.5 kJ/mol. And 1 cm⁻¹ is 0.012 kJ/mol.
 
 ## Symbols
 
