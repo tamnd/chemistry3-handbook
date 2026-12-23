@@ -932,6 +932,36 @@ entries:
     home: F2
     source: choice of this project
     note: "the paper one is sổ giấy. No textbook was opened for this term yet"
+  - en: hazardous waste
+    vi: chất thải nguy hại
+    home: F2
+    source: choice of this project
+    note: "the words of the Vietnamese law on waste. No textbook was opened for this term yet"
+  - en: incompatible
+    vi: kị nhau
+    home: F2
+    source: choice of this project
+    note: "said of two substances; the concept is các chất kị nhau. No textbook was opened for this term yet"
+  - en: secondary containment
+    vi: vật chứa thứ hai
+    home: F2
+    source: choice of this project
+    note: "mostly a tray, which is khay. No textbook was opened for this term yet"
+  - en: peroxide former
+    vi: chất tạo peroxide
+    home: F2
+    source: choice of this project
+    note: "the substance, not the peroxide. No textbook was opened for this term yet"
+  - en: treatment plant
+    vi: nhà máy xử lí nước thải
+    home: F2
+    source: choice of this project
+    note: "its sludge is bùn. No textbook was opened for this term yet"
+  - en: storage map
+    vi: sơ đồ kho
+    home: F2
+    source: choice of this project
+    note: "the store is kho, a board of a shelf is tầng. No textbook was opened for this term yet"
   - en: near miss
     vi: lần suýt gặp nạn
     home: F2

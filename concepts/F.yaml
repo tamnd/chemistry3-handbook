@@ -1238,6 +1238,7 @@
 - id: hazardous-waste
   term:
     en: hazardous waste
+    vi: chất thải nguy hại
   forms:
     en: [hazardous wastes]
   home: F2/13-waste-and-storage/01-plan-the-waste-first
@@ -1245,6 +1246,7 @@
 - id: incompatible-substances
   term:
     en: incompatible substances
+    vi: các chất kị nhau
   forms:
     en: [incompatible, incompatible liquids]
   home: F2/13-waste-and-storage/03-the-right-bottle
@@ -1252,11 +1254,13 @@
 - id: secondary-containment
   term:
     en: secondary containment
+    vi: vật chứa thứ hai
   home: F2/13-waste-and-storage/03-the-right-bottle
   prerequisites: [hazardous-waste]
 - id: peroxide-former
   term:
     en: peroxide former
+    vi: chất tạo peroxide
   forms:
     en: [peroxide former, peroxide formers]
   home: F2/13-waste-and-storage/04-who-stands-beside-whom
