@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Boiling and melting temperatures of 38 substances from the NIST Chemistry WebBook: get the pages, and check the numbers.
+"""Boiling and melting temperatures of 36 substances from the NIST Chemistry WebBook: get the pages, and check the numbers.
 
 usage:
   python fetch.py --check   check the numbers, without the network

@@ -15,7 +15,7 @@ The normal boiling temperature of the straight alkanes with 1 to 12 carbons, the
 | `extract/boiling.csv` | 32 rows: family, number of carbons, name, CAS number without its signs, temperature in kelvin, plus or minus, and where the number comes from |
 | `extract/melting.csv` | 12 rows with the same columns |
 
-`fetch.py` reads the numbers from the pages of the WebBook ("Phase change data"). Nothing was typed by hand.
+`fetch.py` reads the numbers from the pages of the WebBook ("Phase change data"). Nothing was typed by hand. `SHA256SUMS` has the checksums of the 36 pages as they were on that day. NIST may change a page later.
 
 ## Uncertainty
 
