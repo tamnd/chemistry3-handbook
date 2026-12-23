@@ -64,7 +64,7 @@ Do not read a speed out of this. A large heat says how far down the fall goes, a
 
 ## Water gives a surprise {#sec:cjg-water}
 
-Water can add too, with a mercury salt as the catalyst, which is poisonous [@mcmurry2023c]. From propyne you expect prop-1-en-2-ol, with $\ce{OH}$ on the middle carbon atom and a double bond beside it. A compound with an $\ce{OH}$ group on a double bond is called an **enol**. But if you look into the flask, you find propanone, the main part of many nail polish removers. Where is the enol?
+Water can add too, with a mercury salt as the catalyst [@mcmurry2023c]. Such salts are poisonous. From propyne you expect prop-1-en-2-ol, with $\ce{OH}$ on the middle carbon atom and a double bond beside it. A compound with an $\ce{OH}$ group on a double bond is called an **enol**. But if you look into the flask, you find propanone, the main part of many nail polish removers. Where is the enol?
 
 It was there for a short time. Then one hydrogen ion came to the end carbon atom, and another one left the oxygen atom, as in @fig:cjg-water.
 
