@@ -1143,7 +1143,7 @@
     vi: định luật tốc độ dạng tích phân
   forms:
     en: [integrated rate laws]
-  home: P4/02-the-shape-of-a-fading-line
+  home: P4/02-the-shape-of-a-fading-line/02-one-law-for-every-order
   prerequisites: [order-of-reaction]
 - id: steady-state-approximation
   term:
@@ -1171,7 +1171,7 @@
   term:
     en: isolation method
     vi: phương pháp cô lập
-  home: P4/02-the-shape-of-a-fading-line
+  home: P4/02-the-shape-of-a-fading-line/03-one-partner-in-excess
   prerequisites: [order-of-reaction]
 - id: molecularity
   term:
