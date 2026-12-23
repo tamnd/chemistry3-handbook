@@ -26,7 +26,7 @@ readout:
     unit: ""
     digits: 0
   - key: walk
-    label: {en: "Ions that walk to a plate", vi: "Số ion đi về phía một bản"}
+    label: {en: "Ions that walk to a plate", vi: "Số ion đi về phía một tấm"}
     unit: ""
     digits: 0
 say:
@@ -35,10 +35,10 @@ say:
     vi: "Pin chưa nối, nên không có gì đẩy các ion về một phía. Đèn tối."
   solid:
     en: "The box is full of ions, but each one stays between its neighbours. The lamp is dark, however long you wait."
-    vi: "Hộp đầy ion, nhưng mỗi ion ở yên giữa các ion bên cạnh. Đèn tối, dù bạn đợi bao lâu."
+    vi: "Hộp đầy ion, nhưng mỗi ion ở yên giữa các hàng xóm. Đèn tối, dù bạn đợi bao lâu."
   melt:
     en: "The melt has the same ions, and now they can pass each other. Plus goes to the minus plate, minus goes to the plus plate. The lamp shines."
-    vi: "Khối nóng chảy có cùng các ion đó, và giờ chúng có thể lách qua nhau. Ion dương về bản âm, ion âm về bản dương. Đèn sáng."
+    vi: "Muối nóng chảy có cùng các ion đó, và giờ chúng lách qua nhau được. Ion dương về tấm âm, ion âm về tấm dương. Đèn sáng."
   water:
     en: "Fewer ions, far apart, with water between them. They walk too, and the lamp shines. No heat was needed."
     vi: "Ít ion hơn, xa nhau, có nước ở giữa. Chúng cũng đi, và đèn sáng. Không cần đun nóng."

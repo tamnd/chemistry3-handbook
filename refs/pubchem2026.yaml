@@ -33,6 +33,7 @@ uses:
   F4/11: The systematic names, melting and boiling points and rotations of the two carvones (439570 and 16724), the but-2-enes (62695 and 5287573), oleic, elaidic and stearic acid (445639, 637517 and 5281), geraniol (637566), nerol (643820), limonene (440917), tartaric acid (444305 and 439655), alanine (5950), cysteine (5862), menthol (16666), aspartame (134601), dexibuprofen (39912), lactic acid, glyceraldehyde and glucose. Read on 2026-12-22 and 2026-12-23.
   F4/12: The SMILES of aspirin and theobromine (5429), the descriptions of theobromine and cis-3-hexen-1-ol (5281167), and the names, the keys and the CAS numbers of cisplatin (5702198 and 5460033), Prussian blue (2724251), iron(III) oxide (518696), β-D-glucose (64689), stearic acid (5281) and urea (1176).
   I1/04: Electronegativities, and the hazard statements of lithium hydride.
+  I1/10: "The first aid for sulfuric acid (1118) on the skin and in the eye, and that hydrogen sulfide (402) is extremely flammable. Read on 2026-12-23."
   O1/02: The solubility of the alcohols C4 to C10 in water at 25 °C, the melting points of the acids with 18 carbon atoms and of triolein, the constants and the solubility of ibuprofen, the constant of the ion of atenolol, and the constant and the task of cholic acid (221493). Read on 2026-12-23.
   O1/03: The hazard statements of phenol (996), chloroethanoic acid (300), trichloroethanoic acid (6421), sodium ethoxide (2723922) and sodium amide (24533). Read on 2026-12-23.
   O1/06: The rotations of glucose, limonene, L-tartaric acid, quinine, L-alanine, penicillin G, escitalopram and strychnine, the melting points of maleic acid (444266) and fumaric acid (444972), and the records of the tartaric acids and of lactic acid. Read on 2026-12-23.
@@ -46,3 +47,4 @@ uses:
   S14/11: The temperature of 2600 °C at which silicon carbide (9863) breaks up, as it was read for Chapter 12.
   S14/12: The melting points, boiling points, densities and solubilities of 40 substances in data/S14/thirty-substances, and the melting points of magnesium chloride, sodium bromide and sodium iodide. Read on 2026-12-23.
   I1/12: "The warning on helium: it takes the place of oxygen."
+  S15/02: "The density of gold (23985), for the cubes from one atom to one mole."

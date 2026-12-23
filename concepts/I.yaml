@@ -137,14 +137,14 @@
     en: oxoacid
   forms:
     en: [oxoacids]
-  home: I1/11-the-halogens
+  home: I1/11-the-halogens/04-four-acids-of-chlorine
   prerequisites: [acid, oxidation-number]
 - id: interhalogen
   term:
     en: interhalogen
   forms:
     en: [interhalogens]
-  home: I1/11-the-halogens
+  home: I1/11-the-halogens/06-neighbours-and-a-missing-row
   prerequisites: [halogen]
 - id: noble-gas-compound
   term:
@@ -160,7 +160,7 @@
     vi: hiệu ứng cặp electron trơ
   forms:
     en: [inert pair]
-  home: I1/13-mercury-and-the-inert-pair
+  home: I1/13-mercury-and-the-inert-pair/02-the-pair-that-stays
   prerequisites: [ionization-energy, oxidation-number]
 - id: amalgam
   term:
@@ -168,14 +168,15 @@
     vi: hỗn hống
   forms:
     en: [amalgams]
-  home: I1/13-mercury-and-the-inert-pair
+  home: I1/13-mercury-and-the-inert-pair/01-three-metals-after-the-d-block
   prerequisites: [metallic-bond]
 - id: critical-element
   term:
     en: critical element
+    vi: nguyên tố thiết yếu có rủi ro nguồn cung
   forms:
     en: [critical elements]
-  home: I1/14-elements-in-the-world
+  home: I1/14-elements-in-the-world/02-what-makes-an-element-critical
   prerequisites: [element]
 
 # I2 Coordination Chemistry

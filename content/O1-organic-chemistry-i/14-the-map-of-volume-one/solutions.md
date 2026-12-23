@@ -47,7 +47,7 @@ title: Solutions
 3. Three methyl groups shut the way from behind. You get 2-methylpropene, and also the alcohol if there is water.
 4. All C-H bonds could react. The weakest one, at the middle carbon atom, has the lowest pass, so 2-bromopropane is ahead.
 5. The new acid would be carbonic acid with a $\mathrm{p}K_\mathrm{a}$ of 6.35, and the old one is phenol with 9.99. $K = 10^{6.35 - 9.99} \approx 2 \times 10^{-4}$. Hardly a proton moves.
-6. The nitrogen atom of the ammonium ion has four bonds and no free pair. There is nothing that could begin.
+6. The nitrogen atom of the ammonium ion has four bonds and no lone pair. There is nothing that could begin.
 7. The proton goes to the end, because the tertiary cation bears its charge best. Water takes the cation, and 2-methylpropan-2-ol forms.
 8. There is no hydrogen atom at the triple bond. The acidic place of but-1-yne is missing here.
 :::

@@ -1,0 +1,16 @@
+key: graedel2015
+type: article
+authors: [T. E. Graedel, E. M. Harper, N. T. Nassar, Philip Nuss, Barbara K. Reck]
+title: "Criticality of metals and metalloids"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 112
+number: "14"
+pages: "4257-4262"
+year: 2015
+doi: 10.1073/pnas.1500415112
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4394315/"
+accessed: 2026-12-23
+open: true
+note: "The text was read, not the supplement. The numbers are of 2008."
+uses:
+  I1/14: "Three axes of criticality for 62 metals, and that each measure has equal weight by choice."

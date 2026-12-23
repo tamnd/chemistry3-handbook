@@ -357,6 +357,31 @@ entries:
     home: S14
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  - en: thermal motion
+    vi: chuyển động nhiệt
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  # S15 Moles and Equations
+  - en: relative gas density
+    vi: tỉ khối của chất khí
+    home: S15
+    source: GDPT 2018
+  - en: reagent in excess
+    vi: chất dư
+    home: S15
+    source: choice of this project
+    note: "beside chất phản ứng hết, the reagent that runs out"
+  - en: theoretical yield
+    vi: khối lượng sản phẩm theo lí thuyết
+    home: S15
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: parts per million
+    vi: phần triệu
+    home: S15
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
   - en: slope
     vi: độ dốc
@@ -390,6 +415,21 @@ entries:
     home: F1
     source: GDPT 2018
     note: the word of school geometry; the handbook uses it for the angle between two planes of bonds too
+  - en: vector product
+    vi: tích có hướng
+    home: F1
+    source: choice of this project
+    note: "the word of school mathematics for a × b. No textbook was opened for this term yet"
+  - en: triple product
+    vi: tích hỗn tạp
+    home: F1
+    source: choice of this project
+    note: "a · (b × c). No textbook was opened for this term yet"
+  - en: fractional coordinates
+    vi: toạ độ phân số
+    home: F1
+    source: choice of this project
+    note: "shares of the edges of a unit cell. No textbook was opened for this term yet"
   - en: normal mode
     vi: mode chuẩn
     home: F1
@@ -425,6 +465,16 @@ entries:
     home: F1
     source: choice of this project
     note: "a term of physics; it follows bảo toàn khối lượng. No textbook was opened for this term yet"
+  - en: partial derivative
+    vi: đạo hàm riêng
+    home: F1
+    source: choice of this project
+    note: "the slope with one variable changed and the others held. A term of university mathematics. No textbook was opened for this term yet"
+  - en: exact differential
+    vi: vi phân chính xác
+    home: F1
+    source: choice of this project
+    note: "its sum does not depend on the way. The words vi phân toàn phần are kept for the total differential, the sum of all partial changes. No textbook was opened for this term yet"
   # F2 Laboratory Practice and Safety
   - en: hazard
     vi: mối nguy hiểm
@@ -472,6 +522,41 @@ entries:
     home: F2
     source: choice of this project
     note: "something went wrong and nobody was hurt. No textbook was opened for this term yet"
+  - en: signal word
+    vi: từ cảnh báo
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the two words are Nguy hiểm and Cảnh báo. The circular was read in a copy that is not on a page of the government"
+  - en: hazard statement
+    vi: câu cảnh báo nguy cơ
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the text says câu cảnh báo for short. The sentences H200 to H420 are those of the circular, with the spelling of this project"
+  - en: precautionary statement
+    vi: câu phòng ngừa
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the P sentences are translations of this project"
+  - en: safety data sheet
+    vi: phiếu an toàn hoá chất
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the text says tờ phiếu for short. A section of a sheet is phần, and Mục is a section of the book"
+  - en: flash point
+    vi: điểm chớp cháy
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "closed cup is cốc kín, open cup is cốc hở"
+  - en: flammable range
+    vi: khoảng bắt cháy
+    home: F2
+    source: choice of this project
+    note: "its ends are giới hạn dưới and giới hạn trên. No textbook was opened for this term yet"
+  - en: undiluted
+    vi: chưa pha loãng
+    home: F2
+    source: choice of this project
+    note: "an acid as it is sold for a laboratory. No textbook was opened for this term yet"
   # F3 Measurement and Statistics for Chemists
   - en: measurand
     vi: đại lượng đo
@@ -517,6 +602,11 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: blank
+    vi: mẫu trắng
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: repeatability
     vi: độ lặp lại
     home: F3
@@ -586,6 +676,16 @@ entries:
     vi: trung vị
     home: F3
     source: GDPT 2018
+  - en: histogram
+    vi: biểu đồ tần số
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard deviation of the mean
+    vi: độ lệch chuẩn của trung bình
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: reproducibility
     vi: độ tái lập
     home: F3
@@ -1201,6 +1301,21 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: energy distribution
     vi: sự phân bố năng lượng
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bond order
+    vi: bậc liên kết
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: antibonding orbital
+    vi: orbital phản liên kết
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: nonbonding orbital
+    vi: orbital không liên kết
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -2370,6 +2485,157 @@ entries:
     home: A1
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  # A2 Structure Determination by Spectroscopy
+  - en: molecular ion
+    vi: ion phân tử
+    home: A2
+    source: choice of this project
+    note: "the whole molecule without one electron. No textbook was opened for this term yet"
+  - en: base peak
+    vi: pic cơ sở
+    home: A2
+    source: choice of this project
+    note: "the tallest peak of a mass spectrum. No textbook was opened for this term yet"
+  - en: exact mass
+    vi: khối lượng chính xác
+    home: A2
+    source: choice of this project
+    note: "the mass of a molecule that has one isotope of each element. No textbook was opened for this term yet"
+  - en: resolving power of a mass spectrometer
+    vi: năng suất phân giải khối
+    home: A2
+    source: choice of this project
+    note: "other than the resolution of a reading and the resolution of a column. No textbook was opened for this term yet"
+  - en: nitrogen rule
+    vi: quy tắc nitơ
+    home: A2
+    source: choice of this project
+    note: "an odd mass of a molecule means an odd number of nitrogen atoms. No textbook was opened for this term yet"
+  - en: isotope pattern
+    vi: cụm pic đồng vị
+    home: A2
+    source: choice of this project
+    note: "the group of peaks that the isotopes of one molecule make. No textbook was opened for this term yet"
+  - en: fragment ion
+    vi: ion mảnh
+    home: A2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: neutral loss
+    vi: phần trung hoà bị mất
+    home: A2
+    source: choice of this project
+    note: "the piece without a charge that leaves; the instrument does not see it. No textbook was opened for this term yet"
+  - en: McLafferty rearrangement
+    vi: chuyển vị McLafferty
+    home: A2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: infrared spectrum
+    vi: phổ hồng ngoại
+    home: A2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: wavenumber
+    vi: số sóng
+    home: A2
+    source: choice of this project
+    note: "one divided by the wavelength. No textbook was opened for this term yet"
+  - en: force constant
+    vi: hằng số lực
+    home: A2
+    source: choice of this project
+    note: "how stiff the bond is as a spring. No textbook was opened for this term yet"
+  - en: fingerprint region
+    vi: vùng dấu vân tay
+    home: A2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: chromophore
+    vi: nhóm mang màu
+    home: A2
+    source: choice of this project
+    note: "the part of a molecule that takes light out. No textbook was opened for this term yet"
+  - en: NMR spectrum
+    vi: phổ cộng hưởng từ hạt nhân
+    home: A2
+    source: choice of this project
+    note: "the short form is phổ NMR. No textbook was opened for this term yet"
+  - en: chemical shift
+    vi: độ chuyển dịch hoá học
+    home: A2
+    source: choice of this project
+    note: "in millionths of the frequency. No textbook was opened for this term yet"
+  - en: equivalent nuclei
+    vi: hạt nhân tương đương
+    home: A2
+    source: choice of this project
+    note: "nuclei that a symmetry or a quick turn makes alike. No textbook was opened for this term yet"
+  - en: DEPT
+    vi: DEPT
+    home: A2
+    source: choice of this project
+    note: "the letters are kept. No textbook was opened for this term yet"
+  - en: shielding of a nucleus
+    vi: sự chắn hạt nhân
+    home: A2
+    source: choice of this project
+    note: "electrons weaken the field at the nucleus; the shielding of an electron in an atom is hiệu ứng chắn. No textbook was opened for this term yet"
+  - en: ring current
+    vi: dòng vòng
+    home: A2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: spin-spin coupling
+    vi: tương tác spin-spin
+    home: A2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: coupling constant
+    vi: hằng số tương tác
+    home: A2
+    source: choice of this project
+    note: "the full form is hằng số tương tác spin-spin. No textbook was opened for this term yet"
+  - en: Karplus curve
+    vi: đường cong Karplus
+    home: A2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: chemical exchange
+    vi: trao đổi hoá học
+    home: A2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: coalescence
+    vi: sự nhập vạch
+    home: A2
+    source: choice of this project
+    note: "two lines of a spectrum become one. No textbook was opened for this term yet"
+  - en: COSY
+    vi: COSY
+    home: A2
+    source: choice of this project
+    note: "the letters are kept. No textbook was opened for this term yet"
+  - en: HSQC
+    vi: HSQC
+    home: A2
+    source: choice of this project
+    note: "the letters are kept. No textbook was opened for this term yet"
+  - en: HMBC
+    vi: HMBC
+    home: A2
+    source: choice of this project
+    note: "the letters are kept. No textbook was opened for this term yet"
+  - en: nuclear Overhauser effect
+    vi: hiệu ứng Overhauser hạt nhân
+    home: A2
+    source: choice of this project
+    note: "the short form is NOE. No textbook was opened for this term yet"
+  - en: revision of a structure
+    vi: hiệu đính cấu trúc
+    home: A2
+    source: choice of this project
+    note: "a published structure is found wrong and replaced. No textbook was opened for this term yet"
   # I1 Main Group Chemistry
   - en: Born-Haber cycle
     vi: chu trình Born-Haber
