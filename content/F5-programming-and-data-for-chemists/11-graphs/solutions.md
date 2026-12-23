@@ -230,7 +230,7 @@ The oxygen goes away on both sides, and $R + X = (2C + 2 + N - H)/2$ is left.
 
 (d) `[Na+`: position 1, this bracket is never closed. `[+Na]`: position 2, found "+", but a symbol must stand first. `[Nx]`: position 2, found "Nx", which is no element. A place counts from 1.
 
-(e) It should stop, or read on and say clearly that the hand was lost. In a list of medicines the two hands of a molecule can be two substances that work in different ways. A reader that passes over the sign makes one line out of two.
+(e) It should stop, or read on and say in plain words that the hand was lost. In a list of medicines the two hands of a molecule can be two substances that work in different ways. A reader that passes over the sign makes one line out of two.
 :::
 
 ::: answer exr:gph-two-faults

@@ -81,7 +81,7 @@ For @exr:gph-sugar. Table sugar, sucrose, with the numbers that the line in @ex:
 :::
 
 ::: exercise exr:gph-two-counts {level=2 kind=derivation views=true}
-In F4 you found the rings together with the extra bonds from the formula alone (@eq:ske-unsaturation). Now you have a second way, from the graph.
+In F4 you found the rings together with the extra bonds from nothing but the formula (@eq:ske-unsaturation). Now you have a second way, from the graph.
 
 (a) Take cholesterol, $\ce{C27H46O}$. What does the formula say? What does the graph say? Which bond explains the difference?
 
