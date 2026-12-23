@@ -12,7 +12,7 @@ The water lies flat by itself. Nobody pats it. The sand makes a heap, and so doe
 
 "Water is runny," says grandfather. "Milk is runny too."
 
-Now tilt the two jars.
+Now look at two closed jars. Somebody tilts them.
 
 ::: figure fig:grn-tilt-the-jar {fig=s1-09-tilt-the-jar interactive=tilt-the-jar width=1}
 The top of the water stays flat. The top of the sand tilts with the jar.

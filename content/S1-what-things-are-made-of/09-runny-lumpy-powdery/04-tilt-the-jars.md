@@ -12,16 +12,18 @@ Now you can test your guess with real jars.
 
 This box is for the adult. No person has tested this lab yet, so try it first without the child.
 
+- **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here before you start: ______. A child who chokes needs the emergency number at once. When a child has eaten salt, call the poison centre at once, and do not make the child vomit [@poisoncontrolfirstaid2026].
+- **A grain in an eye:** nobody rubs. Rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Stay:** you are in arm's reach from the first step to the last. No child under six is in the room. When the phone or the door rings, take the child along.
-- **The jars:** take three clear plastic jars that held only food and hold at most 200 mL, no glass. Each lid is wider than the fist of the child. Fill them before the child comes, each with four level tablespoons: cold water, dry table salt, washed and dry play sand. Never take fine quartz powder, because its dust is bad for the lungs. Pour slowly. Screw the lids on, tape them and write a label on each jar. Turn the jar of water over the sink. When it drips, take another jar.
+- **The jars:** take three clear plastic jars that held only food and hold at most 200 mL, no glass. They are washed and dry, because damp salt sticks. Each lid is wider than the fist of the child. Fill them before the child comes, each with four level tablespoons: cold water, dry table salt, washed and dry play sand. Never take fine quartz powder, because its dust is bad for the lungs. Pour slowly. Screw the lids on, tape them and write a label on each jar. Turn the jar of water over the sink. When it drips, take another jar.
+- **Before and after:** the closed and taped jars and the packets of salt, sugar and sand stand where no child can reach them, before the lab and until you open the jars.
 - **Closed:** the jars stay closed and taped as long as the child is at the table, because sand and salt hurt in an eye. The child tilts slowly. Nobody shakes a jar, and nobody blows on the grains.
 - **The mouth:** nobody tastes salt, sugar or sand. Much salt is poison for a small child [@poisoncontrolsalt2026].
 - **The grains:** only you lay out the salt and the sugar, one pinch of each. The child looks and does not touch the eyes.
 - **The lens:** take one of plastic that is wider than 5 cm. The table stands away from the window, and no Sun falls on it. The Sun through a lens burns an eye and can start a fire. Put the lens away right after the lab.
 - **Table:** the child sits at the table, and the jars stand in the middle. When a jar falls and opens, take the child away first. Then wipe the floor, because water, sand and salt are slippery.
 - **Safety glasses:** wear them when you fill the jars and when you open them. The child needs none, because the jars stay closed and the grains lie still.
-- **At the end:** send the child to wash the hands with another adult, or open the jars later, when the child is not in the room. The sand goes into the waste bin, never into the sink, because it blocks the pipe. The salt and the sugar go into the bin too, and not back to the kitchen. The water goes into the sink. Everybody washes the hands.
-- **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here: ______. A child who chokes needs the emergency number at once. When a child has eaten salt, call the poison centre at once, and do not make the child vomit. A grain in an eye: nobody rubs. Rinse the eye with clean lukewarm water, and see a doctor when it still hurts.
+- **At the end:** send the child to wash the hands with another adult, or put the closed jars back where no child can reach them, and open them later, when no child is in the room. The sand goes into the waste bin, never into the sink, because it blocks the pipe. The salt and the sugar go into the bin too, and not back to the kitchen. The water goes into the sink. Everybody washes the hands.
 
 :::
 
