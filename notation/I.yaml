@@ -24,7 +24,7 @@ conventions:
   - "I2: Λ and Δ, upright and in front of a bracket, are the two hands of a complex. Δ is also a gap, and then it has a subscript."
   - "I2: a gap is in cm⁻¹ first, because the instrument gives it so, and in kJ/mol beside it: 1000 cm⁻¹ is 11.96 kJ/mol. The older name 10 Dq stands once."
   - "I2: t₂g, e_g, t₂ and e are names of two shelves of d orbitals. The words are \"aims between\" and \"aims at a ligand\", and a figure has a colour and the words."
-  - "I2: a magnetic susceptibility is in cm³/mol, as in the old tables. The factor 4π × 10⁻⁶ to m³/mol stands once. A moment is given as a number of Bohr magnetons."
+  - "I2: a magnetic susceptibility is in cm³/mol, as in the old tables. The factor 4π × 10⁻⁶ to m³/mol stands once. A moment is given in Bohr magnetons, as in μ_eff = 5.9 μ_B. The square root of n(n + 2) is a number, and μ_B stands behind it. The rule with 2.828 and the root of χ_m times T is for numbers in cm³/mol and kelvin, and the text says so where it stands."
   - "I2: a constant of a complex has its ionic strength beside it. The text never takes the difference of two constants of different ionic strengths without saying so."
   - "I2: \"stable\" is a constant and \"inert\" is a time. The text never writes \"stable\" for \"slow\"."
   - "I2: the passport of a complex has eight lines: formula, neighbours and shape, oxidation number, d electrons, gap, spin, strongest constant, and how long one ligand stays. A line without a number says \"open\"."
@@ -118,7 +118,7 @@ symbols:
     local: false
   - latex: '\mu_\mathrm{eff}'
     macro: ""
-    meaning: "magnetic moment of one complex, as a number of Bohr magnetons"
+    meaning: "magnetic moment of one complex, in Bohr magnetons"
     concept: spin-only-moment
     volume: I2/06-high-spin-and-low-spin
     local: false

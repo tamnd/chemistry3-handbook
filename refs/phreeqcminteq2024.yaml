@@ -4,7 +4,7 @@ authors: [D. L. Parkhurst, C. A. J. Appelo]
 title: "minteq.v4.dat, a database of the program PHREEQC, version 3"
 publisher: U.S. Geological Survey
 year: 2024
-url: https://github.com/usgs-coupled/phreeqc3
+url: https://github.com/phreeqc-dev/phreeqc3
 accessed: 2026-12-24
 open: true
 note: "Constants of complexes in water at an ionic strength of 0, in a text file. Read for ethane-1,2-diamine on six metals and for EDTA on ten. The program is a work of the government of the United States and in the public domain. Some of its values differ from those of NIST, so a chapter names which table it uses."
