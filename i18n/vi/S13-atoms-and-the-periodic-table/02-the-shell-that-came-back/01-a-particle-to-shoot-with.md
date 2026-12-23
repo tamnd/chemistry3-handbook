@@ -49,7 +49,7 @@ Một hạt alpha nặng bao nhiêu? Với nguyên tử, gam là một đơn v�
 Còn electron thì sao? Hãy nhìn @fig:foi-alpha-electron. Bạn cần 7300 electron mới cân bằng được với một hạt alpha.
 
 ::: figure fig:foi-alpha-electron {fig=s13-02-alpha-against-electron width=1}
-Khối lượng và điện tích của hai hạt. Không phải thanh của electron bị bỏ quên. Ở tỉ lệ này nó mỏng quá, không in ra được.
+Khối lượng và điện tích của hai hạt. Thanh của electron không bị bỏ quên. Ở tỉ lệ này nó mỏng quá, không in ra được.
 :::
 
 Hãy nhớ con số này. Khi một hạt alpha gặp một electron, electron văng đi. Hạt alpha hầu như chẳng hề hấn gì. Điều này sẽ quan trọng ở @sec:a-small-heavy-centre.

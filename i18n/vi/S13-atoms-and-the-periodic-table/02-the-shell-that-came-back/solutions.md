@@ -156,7 +156,7 @@ Một câu trả lời tốt hơn: "Nguyên tử có một hạt nhân nhỏ và
 :::
 
 ::: answer exr:foi-which-shape
-(a) Tròn, phẳng, góc nhọn, theo thứ tự từ (a) đến (c). (b) Bề ngang: khoảng 19 cm. (c) Có.
+(a) Tròn, phẳng, có góc chĩa ra, theo thứ tự từ (a) đến (c). (b) Bề ngang: khoảng 19 cm. (c) Có.
 :::
 
 ::: solution exr:foi-which-shape

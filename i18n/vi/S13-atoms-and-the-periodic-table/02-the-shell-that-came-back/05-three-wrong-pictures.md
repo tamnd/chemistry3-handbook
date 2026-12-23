@@ -16,7 +16,7 @@ Trong nhiều hình vẽ, các nguyên tử của một kim loại là những q
 Nó sẽ chặn hết, vì có 1560 lớp cầu và không có khe nào để lọt qua. Nhưng hầu hết các hạt bay xuyên qua. Vậy quả cầu là một hình tốt cho một câu hỏi: các nguyên tử nằm cạnh nhau như thế nào? Với câu hỏi của chương này thì nó sai. Một đám mây có cái tâm nặng và rất nhỏ thì hợp hơn, như ở @sec:foi-spread-or-one-place.
 :::
 
-::: misconception mis:foi-big-centre (Hạt nhân không chiếm một phần đáng kể của nguyên tử)
+::: misconception mis:foi-big-centre (Hạt nhân chỉ chiếm một chỗ rất nhỏ trong nguyên tử)
 Trong @fig:foi-nucleus, nguyên tử chỉ rộng gấp khoảng 12 lần hạt nhân. Giả sử hạt nhân rộng 3,4 mm, như trên trang in. Nguyên tử phải rộng bao nhiêu?
 
 Nó phải rộng 62 m, vì $18\,300 \times \qty{3.4}{mm} = \qty{62000}{mm}$. Không cuốn sách nào có trang giấy như thế. Vậy hình nào vẽ cả nguyên tử cũng phải nói sai về hạt nhân. Hãy tìm dòng chữ "vẽ to quá mức" ở dưới hình. Nếu không có dòng ấy, hãy tự nói ra. Kích thước thật có ở @sec:foi-the-pitch.

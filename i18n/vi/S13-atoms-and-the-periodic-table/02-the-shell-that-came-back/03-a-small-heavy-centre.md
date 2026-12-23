@@ -1,7 +1,7 @@
 ---
 title: Một tâm nhỏ và nặng
 source: content/S13-atoms-and-the-periodic-table/02-the-shell-that-came-back/03-a-small-heavy-centre.md
-source_hash: 52744283
+source_hash: 28966e1a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Một nguyên tử vàng có 79 electron, và khối lượng của nó là 197 
 *Giải.* Tất cả các electron cộng lại:
 $$ 79 \times \qty{0.00055}{u} = \qty{0.043}{u}. $$
 So với cả nguyên tử:
-$$ 0{,}043 \div 197 = 0{,}000\,22 = 0{,}022\,\%. $$
+$$ \qty{0.043}{} \div 197 = \qty{0.00022}{} = \qty{0.022}{}\,\%. $$
 
 *Nhìn lại.* Một người nặng 50 kg cũng làm từ nguyên tử. Nếu 0,022 phần trăm của người ấy là electron thì đó là 11 g, bằng hai tờ giấy. Tất cả phần còn lại phải nằm ở chỗ khác.
 :::
