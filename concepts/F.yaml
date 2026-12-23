@@ -1260,6 +1260,7 @@
 - id: token
   term:
     en: token
+    vi: token
   forms:
     en: [tokens]
   home: F5/01-hello-water/02-one-letter-at-a-time
@@ -1267,6 +1268,7 @@
 - id: parser
   term:
     en: parser
+    vi: bộ phân tích cú pháp
   forms:
     en: [parsers]
   home: F5/01-hello-water/03-the-pile-of-open-brackets
