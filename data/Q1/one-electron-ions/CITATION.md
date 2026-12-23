@@ -17,7 +17,7 @@ An ion with one electron is excited, and its electron falls from the second leve
 
 ## How the numbers came here
 
-A program took them from the text output of the database. For sodium and boron the database gives one measured value for the two parts together. No person has compared the table with the pages yet. `fetch.py --check` computes the energies again, fits the line of the data lab without sulfur, and compares each measured value with the calculated one.
+A program took them from the text output of the database. The first line of `SHA256SUMS` is the checksum of this output, read on 2026-12-23. It is one table of the form for lines, with the spectra of the one-electron ions from H I to Fe XXVI, wavelengths in vacuum from 0.05 to 125 nm, and energies in eV. The output is not in this folder. For sodium and boron the database gives one measured value for the two parts together. No person has compared the table with the pages yet. `fetch.py --check` computes the energies again, fits the line of the data lab without sulfur, and compares each measured value with the calculated one.
 
 ## Uncertainty
 
