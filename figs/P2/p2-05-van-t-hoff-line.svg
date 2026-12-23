@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.5pt" height="205.25pt" viewBox="0 0 382.5 205.25">
 <!-- figure p2-05-van-t-hoff-line from figs/P2/p2-05-van-t-hoff-line.py, function van_t_hoff_line; fig:far-van-t-hoff-line -->
-<metadata id="m3-figure">{"name": "p2-05-van-t-hoff-line", "source": "figs/P2/p2-05-van-t-hoff-line.py", "function": "van_t_hoff_line", "labels": ["fig:far-van-t-hoff-line"], "sha256": "e2742a82ba1ad3b9e5b52b426f9206e7e6d86d818c8e8100a2782458abe27bdb", "kind": "graph", "alt": "ln K from minus 10 to 20 against 1000 K divided by T, from 1.4 to 3.8. The line of ammonia rises from minus 8 at the hot left end to 18 at 0 degrees Celsius. The line of N2O4 falls from 7 to minus 4. Three measured points between 27 and 111 degrees lie on it. On top is a scale in degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-van-t-hoff-line", "source": "figs/P2/p2-05-van-t-hoff-line.py", "function": "van_t_hoff_line", "labels": ["fig:far-van-t-hoff-line"], "sha256": "7089ff95e7beb9d333884fbf8726fcff89c896048b7da9d8a5ab64dbea5c18a2", "kind": "graph", "alt": "ln K from minus 10 to 20 against 1000 K divided by T, from 1.4 to 3.8. The line of ammonia rises from minus 8 at the hot left end to 17 at 0 degrees Celsius. The line of N2O4 falls from 12 to minus 4. Three measured points between 27 and 111 degrees lie on it. On top is a scale in degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

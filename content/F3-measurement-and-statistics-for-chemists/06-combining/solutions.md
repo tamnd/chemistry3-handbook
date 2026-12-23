@@ -146,11 +146,11 @@ $M = \frac{0.4540 \times 8.314 \times 295}{101.0 \times 0.2500} = 44.10$ g/mol, 
 :::
 
 ::: answer exr:prp-one-day-of-air
-About 11 000 litres, with an uncertainty of about 3000.
+About 11,000 litres, with an uncertainty of about 3000.
 :::
 
 ::: solution exr:prp-one-day-of-air
-Our guess was $15 \pm 3$ breaths in a minute and $0.5 \pm 0.1$ L for one breath. That gives $15 \times 0.5 \times 1440 = 10\,800$ L in a day. Both inputs have 20 percent, so the result has $\sqrt{20^2 + 20^2} = 28$ percent, or 3000 L. Ten minutes of counting make your *count* better. But you do not sit all day, and the 3 in our guess stands for stairs, sleep and sport. A longer count at the table does not touch this doubt, and it does nothing for the volume of one breath.
+Our guess was $15 \pm 3$ breaths in a minute and $0.5 \pm 0.1$ L for one breath. That gives $15 \times 0.5 \times 1440 = 10{,}800$ L in a day. Both inputs have 20 percent, so the result has $\sqrt{20^2 + 20^2} = 28$ percent, or 3000 L. Ten minutes of counting make your *count* better. But you do not sit all day, and the 3 in our guess stands for stairs, sleep and sport. A longer count at the table does not touch this doubt, and it does nothing for the volume of one breath.
 :::
 
 ::: answer exr:prp-sixty-carbons
@@ -188,13 +188,13 @@ Write the square of the uncertainty of the difference. Then ask what one filling
 ::: answer exr:prp-members-that-cannot-be
 The middle one is 6.9 h, and the ends are 5.0 and 11.1 h, close to the 5.0 and 11.6 h of the two steps. These three hardly move. The mean and the standard deviation jump. In four runs of ours the mean was 8.0, 7.2, 16.8 and 6.4 h, and the standard deviation was between 129 and 895 h.
 
-The reason is in the bell. Zero is only 2.5 standard uncertainties below the middle, and about 60 of the 10 000 members have a rate below zero. No reaction has such a rate. Others are nearly zero, and their half-life is a year. One such member moves the mean of all. Counting from both ends does not care how far out a member lies.
+The reason is in the bell. Zero is only 2.5 standard uncertainties below the middle, and about 60 of the 10,000 members have a rate below zero. No reaction has such a rate. Others are nearly zero, and their half-life is a year. One such member moves the mean of all. Counting from both ends does not care how far out a member lies.
 
 Two things follow. Give the middle and the ends when the heap is so lopsided. And when a crowd has members that cannot exist, the bell was the wrong shape for the input. We know that a rate is above zero, and the shape should know it too.
 :::
 
 ::: hint exr:prp-members-that-cannot-be
-Sort the 10 000 rate constants, and look at the smallest hundred.
+Sort the 10,000 rate constants, and look at the smallest hundred.
 :::
 
 ::: answer exr:prp-find-three-faults

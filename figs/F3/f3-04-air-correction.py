@@ -31,7 +31,7 @@ def air_correction(c):
         c.label(f(log10(600), k), str(k), pos="left", size="footnotesize", tick=True)
     for d in (1000, 2000, 5000, 10000, 20000):
         c.segment(f(log10(d), -25), f(log10(d), -29), width=0.5)
-        c.text(f(log10(d), -39), f"{d:,}".replace(",", "\u2009") if d >= 10000 else str(d), size="footnotesize", pos="center")
+        c.text(f(log10(d), -39), f"{d:,}" if d >= 10000 else str(d), size="footnotesize", pos="center")
     c.segment(f(log10(600), -25), f(log10(25000), -25), width=0.5)
     c.text(f(log10(3900), -58), "density of the body, kg/m³", pos="center")
     c.text(f(log10(600), 203), "to add, in mg", pos="right", gap=0)

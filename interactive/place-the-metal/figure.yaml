@@ -1,0 +1,47 @@
+# S13, chapter 9. One metal is lifted out of Moseley's plate of 1913 and put into any place. The metals are counted in the order of the
+# mass, so nickel is the seventh and cobalt the eighth. The wavelengths are from data/P1/moseley-1914. The still picture is
+# figs/S13/s13-09-place-the-metal.py, with cobalt and nickel in both places.
+inputs:
+  - key: metal
+    label: {en: "Which metal, counted by the mass", vi: "Kim loại thứ mấy, đếm theo khối lượng"}
+    min: 1
+    max: 10
+    step: 1
+    start: 7
+  - key: place
+    label: {en: "Its place", vi: "Vị trí của nó"}
+    min: 20
+    max: 30
+    step: 1
+    start: 27
+readout:
+  - key: root
+    label: {en: "Root of the frequency", vi: "Căn của tần số"}
+    digits: 3
+  - key: line
+    label: {en: "The line at this place", vi: "Đường thẳng tại vị trí này"}
+    digits: 3
+  - key: steps
+    label: {en: "Steps to the line", vi: "Số bậc tới đường thẳng"}
+    digits: 1
+say:
+  fits:
+    en: "The point is on the line. This is the place of the metal."
+    vi: "Điểm nằm trên đường thẳng. Đây là vị trí của kim loại này."
+  over:
+    en: "The point is over the line. The place is too small."
+    vi: "Điểm nằm trên cao so với đường thẳng. Vị trí này quá nhỏ."
+  under:
+    en: "The point is under the line. The place is too large."
+    vi: "Điểm nằm dưới đường thẳng. Vị trí này quá lớn."
+# By hand. Nickel has the line at 0.1662 nm: 0.2998/0.1662 = 1.804, root 1.343. The line at 27 is 0.0498 x 25.92 = 1.291, and
+# 0.052/0.0498 = 1.05 steps. At 28 it is 0.0498 x 26.92 = 1.341, 0.05 of a step. Cobalt: 0.2998/0.1798 = 1.667, root 1.291.
+checks:
+  - in: {metal: 7, place: 27}
+    out: {root: 1.343, line: 1.291, steps: 1.0, say: over}
+  - in: {metal: 7, place: 28}
+    out: {root: 1.343, line: 1.341, steps: 0.0, say: fits}
+  - in: {metal: 8, place: 28}
+    out: {root: 1.291, line: 1.341, steps: 1.0, say: under}
+  - in: {metal: 8, place: 27}
+    out: {root: 1.291, line: 1.291, steps: 0.0, say: fits}
