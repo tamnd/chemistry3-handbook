@@ -1,0 +1,11 @@
+key: wikipediacarbanion2026
+type: web
+title: "Carbanion"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Carbanion
+accessed: 2026-12-24
+open: true
+note: "An estimate of 56 for the pKa of methane. CC BY-SA 4.0."
+uses:
+  O2/01: "The number for methane in Section 1.4."

@@ -115,7 +115,7 @@ The frames of @exr:mov-name-the-moves with their arrows and letters.
 
 *B.* The lone pair goes to carbon and the π pair to oxygen. Nitrogen now shares a pair that was its own, so it has the charge +1. Oxygen has got a pair to itself, so it has −1. Ammonia and acetone had no charge, and the sum is still zero.
 
-*C.* The first arrow is good. The second one breaks the bond to $\ce{CH3}$ and makes $\ce{CH3-}$. This ion holds its pair badly, as the number 60 for methane says. Oxygen holds a pair far better, and a pair is ready there, in the π bond.
+*C.* The first arrow is good. The second one breaks the bond to $\ce{CH3}$ and makes $\ce{CH3-}$. This ion holds its pair badly, as the number 56 for methane says. Oxygen holds a pair far better, and a pair is ready there, in the π bond.
 :::
 
 ::: answer exr:mov-dipoles-and-charges

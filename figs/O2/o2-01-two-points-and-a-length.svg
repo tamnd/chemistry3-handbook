@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o2-01-two-points-and-a-length from figs/O2/o2-01-two-points-and-a-length.py, function points; fig:mov-two-points -->
-<metadata id="m3-figure">{"name": "o2-01-two-points-and-a-length", "source": "figs/O2/o2-01-two-points-and-a-length.py", "function": "points", "labels": ["fig:mov-two-points"], "sha256": "e171f730018f5a8c397993f63ff26e124e1a4eb03db892696e41614d55441dd0", "kind": "mechanism", "alt": "Two rows. In each row a plus point and a minus point are 1.205 angstroms apart, and beside them stands an arrow for the dipole moment. Above, the points have one whole charge and the arrow is 5.78 debye long. Below, the points have 0.40 of a charge and the arrow is 2.33 debye long, the measured value."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-two-points-and-a-length", "source": "figs/O2/o2-01-two-points-and-a-length.py", "function": "points", "labels": ["fig:mov-two-points"], "sha256": "b1d476cf19f8ba9826f16c5987442564f36af85fda60e6252bc15bd3149b2445", "kind": "mechanism", "alt": "Two rows. In each row a plus point and a minus point are 1.205 angstroms apart, and beside them stands an arrow for the dipole moment. Above, the points have one whole charge and the arrow is 5.78 debye long. Below, the points have 0.40 of a charge and the arrow is 2.33 debye long, the measured value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
