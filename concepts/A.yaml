@@ -5,6 +5,67 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # A1 Quantitative Analysis
+- id: analyte
+  term:
+    en: analyte
+    vi: chất phân tích
+  forms:
+    en: [analytes]
+  home: A1/01-the-question-before-the-balance
+  prerequisites: [mixture]
+- id: matrix-of-a-sample
+  term:
+    en: matrix of a sample
+    vi: nền mẫu
+  forms:
+    en: [matrix of the sample]
+  home: A1/01-the-question-before-the-balance
+  prerequisites: [analyte]
+- id: representative-sample
+  term:
+    en: representative sample
+    vi: mẫu đại diện
+  forms:
+    en: [representative samples]
+  home: A1/01-the-question-before-the-balance
+  prerequisites: [analyte]
+- id: sampling-error
+  term:
+    en: sampling error
+    vi: sai số lấy mẫu
+  forms:
+    en: [sampling errors]
+  home: A1/01-the-question-before-the-balance
+  prerequisites: [representative-sample, standard-deviation]
+- id: sampling-constant
+  term:
+    en: sampling constant
+  forms:
+    en: [sampling constants]
+  home: A1/01-the-question-before-the-balance
+  prerequisites: [sampling-error]
+- id: recovery
+  term:
+    en: recovery
+    vi: độ thu hồi
+  forms:
+    en: [recoveries]
+  home: A1/02-from-the-sample-to-the-clear-solution
+  prerequisites: [analyte]
+- id: interference
+  term:
+    en: interference
+    vi: sự cản trở
+  forms:
+    en: [interferences]
+  home: A1/02-from-the-sample-to-the-clear-solution
+  prerequisites: [analyte, matrix-of-a-sample]
+- id: masking
+  term:
+    en: masking
+    vi: sự che
+  home: A1/02-from-the-sample-to-the-clear-solution
+  prerequisites: [interference]
 - id: primary-standard
   term:
     en: primary standard
@@ -13,11 +74,29 @@
     en: [primary standards]
   home: A1/03-standards
   prerequisites: [standard-solution]
+- id: standardisation
+  term:
+    en: standardisation
+    vi: sự chuẩn hoá
+  home: A1/03-standards
+  prerequisites: [primary-standard]
 - id: speciation
   term:
     en: speciation
   home: A1/04-speciation
   prerequisites: [chemical-equilibrium]
+- id: proton-balance
+  term:
+    en: proton balance
+  forms:
+    en: [proton balances]
+  home: A1/04-speciation
+  prerequisites: [speciation, acid]
+- id: mean-charge
+  term:
+    en: mean charge
+  home: A1/04-speciation
+  prerequisites: [speciation]
 - id: titration
   term:
     en: titration
@@ -27,6 +106,30 @@
   home: A1/05-acid-base-titration
   prerequisites: [neutralization, standard-solution]
   first_met: S15
+- id: equivalence-point
+  term:
+    en: equivalence point
+    vi: điểm tương đương
+  forms:
+    en: [equivalence points]
+  home: A1/05-acid-base-titration
+  prerequisites: [titration]
+- id: end-point
+  term:
+    en: end point
+    vi: điểm cuối
+  forms:
+    en: [end points]
+  home: A1/05-acid-base-titration
+  prerequisites: [titration, equivalence-point]
+- id: titration-curve
+  term:
+    en: titration curve
+    vi: đường chuẩn độ
+  forms:
+    en: [titration curves]
+  home: A1/05-acid-base-titration
+  prerequisites: [titration, ph]
 - id: ionic-strength
   term:
     en: ionic strength
@@ -35,12 +138,114 @@
     en: [ionic strengths]
   home: A1/06-activity
   prerequisites: [ion, amount-concentration]
+- id: ionic-atmosphere
+  term:
+    en: ionic atmosphere
+    vi: khí quyển ion
+  forms:
+    en: [ionic atmospheres]
+  home: A1/06-activity
+  prerequisites: [ionic-strength]
+- id: mean-activity-coefficient
+  term:
+    en: mean activity coefficient
+    vi: hệ số hoạt độ trung bình
+  forms:
+    en: [mean activity coefficients]
+  home: A1/06-activity
+  prerequisites: [ionic-strength]
+- id: edta
+  term:
+    en: EDTA
+    vi: EDTA
+  home: A1/07-complexes-and-hard-water
+  prerequisites: [chelator]
+- id: conditional-constant
+  term:
+    en: conditional constant
+    vi: hằng số bền điều kiện
+  forms:
+    en: [conditional constants]
+  home: A1/07-complexes-and-hard-water
+  prerequisites: [edta, equilibrium-constant]
+- id: metal-indicator
+  term:
+    en: metal indicator
+    vi: chất chỉ thị kim loại
+  forms:
+    en: [metal indicators]
+  home: A1/07-complexes-and-hard-water
+  prerequisites: [indicator, edta]
+- id: back-titration
+  term:
+    en: back titration
+    vi: chuẩn độ ngược
+  forms:
+    en: [back titrations]
+  home: A1/07-complexes-and-hard-water
+  prerequisites: [titration]
+- id: iodometry
+  term:
+    en: iodometry
+    vi: phép chuẩn độ iodine
+  home: A1/08-redox-titration
+  prerequisites: [titration, oxidation-number]
+- id: formal-potential
+  term:
+    en: formal potential
+    vi: thế điều kiện
+  forms:
+    en: [formal potentials]
+  home: A1/08-redox-titration
+  prerequisites: [electrode-potential]
+- id: gravimetry
+  term:
+    en: gravimetry
+    vi: phân tích khối lượng
+  home: A1/09-precipitates-and-gravimetry
+  prerequisites: [precipitate, constant-mass]
+- id: gravimetric-factor
+  term:
+    en: gravimetric factor
+    vi: hệ số chuyển
+  forms:
+    en: [gravimetric factors]
+  home: A1/09-precipitates-and-gravimetry
+  prerequisites: [gravimetry]
+- id: supersaturation-ratio
+  term:
+    en: supersaturation ratio
+    vi: tỉ số quá bão hoà
+  forms:
+    en: [supersaturation ratios]
+  home: A1/09-precipitates-and-gravimetry
+  prerequisites: [supersaturation]
+- id: coprecipitation
+  term:
+    en: coprecipitation
+    vi: sự cộng kết
+  home: A1/09-precipitates-and-gravimetry
+  prerequisites: [gravimetry]
 - id: beer-lambert-law
   term:
     en: Beer-Lambert law
     vi: định luật Beer-Lambert
   home: A1/10-colour-and-concentration
   prerequisites: [amount-concentration]
+- id: transmittance
+  term:
+    en: transmittance
+    vi: độ truyền qua
+  forms:
+    en: [transmittances]
+  home: A1/10-colour-and-concentration
+  prerequisites: [absorbance]
+- id: stray-light
+  term:
+    en: stray light
+    vi: ánh sáng lạc
+  home: A1/10-colour-and-concentration
+  prerequisites: [absorbance]
 - id: calibration-line
   term:
     en: calibration line
@@ -49,3 +254,73 @@
     en: [calibration lines]
   home: A1/11-calibration
   prerequisites: [standard-solution]
+- id: matrix-effect
+  term:
+    en: matrix effect
+    vi: ảnh hưởng của nền mẫu
+  forms:
+    en: [matrix effects]
+  home: A1/11-calibration
+  prerequisites: [calibration-line, matrix-of-a-sample]
+- id: standard-addition
+  term:
+    en: standard addition
+    vi: phương pháp thêm chuẩn
+  forms:
+    en: [standard additions]
+  home: A1/11-calibration
+  prerequisites: [calibration-line, matrix-effect]
+- id: internal-standard
+  term:
+    en: internal standard
+    vi: chất nội chuẩn
+  forms:
+    en: [internal standards]
+  home: A1/11-calibration
+  prerequisites: [calibration-line]
+- id: detection-limit
+  term:
+    en: detection limit
+    vi: giới hạn phát hiện
+  forms:
+    en: [detection limits]
+  home: A1/11-calibration
+  prerequisites: [calibration-line, blank]
+- id: reference-electrode
+  term:
+    en: reference electrode
+    vi: điện cực so sánh
+  forms:
+    en: [reference electrodes]
+  home: A1/12-electrodes-in-use
+  prerequisites: [electrode-potential]
+- id: gran-plot
+  term:
+    en: Gran plot
+    vi: đồ thị Gran
+  forms:
+    en: [Gran plots]
+  home: A1/12-electrodes-in-use
+  prerequisites: [titration-curve]
+- id: control-chart
+  term:
+    en: control chart
+    vi: biểu đồ kiểm soát
+  forms:
+    en: [control charts]
+  home: A1/14-quality
+  prerequisites: [standard-deviation, bias]
+- id: quality-control-sample
+  term:
+    en: quality control sample
+    vi: mẫu kiểm soát chất lượng
+  forms:
+    en: [quality control samples]
+  home: A1/14-quality
+  prerequisites: [reference-material]
+- id: method-validation
+  term:
+    en: method validation
+    vi: thẩm định phương pháp
+  home: A1/14-quality
+  prerequisites: [recovery, detection-limit, repeatability]
