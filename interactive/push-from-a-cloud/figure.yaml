@@ -1,0 +1,39 @@
+# Q1, chapter 8. An electron at the distance x = zeta r in the cloud exp(-2 zeta r) of another electron. Only the charge that is nearer to the nucleus pushes it (eq:hli-cloud-charge),
+# and the energy is eq:hli-cloud-potential, here divided by its value in the middle. The length of the arrow is the push. The nucleus is drawn, and its pull is left out.
+# The still picture is figs/Q1/q1-08-push-from-a-cloud.py.
+inputs:
+  - key: x
+    label: {en: "Distance from the nucleus, x = ζr", vi: "Khoảng cách tới hạt nhân, x = ζr"}
+    min: 0
+    max: 4
+    step: 0.05
+    start: 1
+readout:
+  - key: share
+    label: {en: "Share of the cloud nearer to the nucleus", vi: "Phần đám mây nằm gần hạt nhân hơn"}
+    digits: 2
+  - key: energy
+    label: {en: "Energy in the cloud, compared with the middle", vi: "Năng lượng trong đám mây, so với ở chính giữa"}
+    digits: 2
+say:
+  middle:
+    en: "In the middle the pushes from all sides cancel. The energy is highest here, and there is no push."
+    vi: "Ở chính giữa, các lực đẩy từ mọi phía triệt tiêu nhau. Năng lượng cao nhất ở đây, và không có lực đẩy."
+  inside:
+    en: "Most of the cloud lies outside of the electron, and that part does not push at all."
+    vi: "Phần lớn đám mây nằm phía ngoài electron, và phần đó không đẩy chút nào."
+  half:
+    en: "More than a third of the cloud is now behind the electron. The push gets weaker again, because the way to the middle is longer."
+    vi: "Giờ hơn một phần ba đám mây nằm phía sau electron. Lực đẩy lại yếu đi, vì đường tới chính giữa đã dài hơn."
+  outside:
+    en: "Nearly the whole cloud is behind the electron. It pushes almost as if all of it sat in the nucleus."
+    vi: "Gần như cả đám mây nằm phía sau electron. Nó đẩy gần như thể toàn bộ nằm ở hạt nhân."
+checks:
+  - in: {x: 1}
+    out: {share: 0.323323583817, energy: 0.729329433527, say: inside}
+  - in: {x: 0}
+    out: {share: 0, energy: 1, say: middle}
+  - in: {x: 2}
+    out: {share: 0.761896694446, energy: 0.472526541667, say: half}
+  - in: {x: 4}
+    out: {share: 0.986246032256, energy: 0.249580671715, say: outside}
