@@ -146,7 +146,7 @@ The ends are 3.27 Å apart. The middle between the two limits is 3.20 Å, so it 
 
 ::: solution exr:dep-half-way
 At 90° the two hands are at a right angle. Across the bond the ends are $\sqrt{1.44^2 + 1.44^2} = 2.04$ Å apart. With the part along the bond:
-$$ \sqrt{2.55^2 + 2.04^2} = 3.27. $$
+$$ \sqrt{\qty{2.55}{}^2 + \qty{2.04}{}^2} = \qty{3.27}{}. $$
 
 The mean of 2.55 and 3.85 is 3.20. The curve of @fig:dep-distance is not a straight line, so the middle of the angle does not have to be the middle of the distance. In fact the curve reaches 3.20 Å already at 84°.
 :::
@@ -224,7 +224,7 @@ The answer to @exr:dep-crystal. The two dashed lines are the ideal chair and the
 
 1. The nine values lie between 2.888 Å and 2.977 Å, and their mean is 2.92 Å. The ideal chair has 2.93 Å. Even the largest value stays 0.08 Å below the flat ring. In the crystal the ring of menthol is a chair.
 2. All distances of the ideal chair grow and shrink with the bond:
-$$ 2.93 \times \frac{1.515}{1.53} = 2.90. $$
+$$ \qty{2.93}{} \times \frac{\qty{1.515}{}}{\qty{1.53}{}} = \qty{2.90}{}. $$
 This is 0.02 Å below the measured mean. So the real ring is a little wider than an ideal chair with these bonds. Its angles are larger than 109.47°.
 3. Corner 1 has $\ce{OH}$, and corners 3, 4 and 6 have no large group. Corners 2 and 5 have the two groups made of carbon. The table says that these two corners stand farther apart than the others. It does not say why, and one crystal is not enough for a rule.
 :::

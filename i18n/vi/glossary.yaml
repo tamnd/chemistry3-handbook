@@ -521,6 +521,81 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: wedge drawing
+    vi: công thức nét nêm
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: full wedge
+    vi: nét nêm đậm
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: broken wedge
+    vi: nét nêm đứt
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: wavy line
+    vi: nét lượn sóng
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Newman projection
+    vi: công thức chiếu Newman
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Fischer projection
+    vi: công thức chiếu Fischer
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Haworth projection
+    vi: công thức chiếu Haworth
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: chair form
+    vi: dạng ghế
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: boat form
+    vi: dạng thuyền
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: turn angle
+    vi: góc xoay
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: staggered
+    vi: xen kẽ
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: eclipsed
+    vi: che khuất
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: axial position
+    vi: vị trí trục (axial)
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: equatorial position
+    vi: vị trí biên (equatorial)
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ring flip
+    vi: vòng đảo
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
