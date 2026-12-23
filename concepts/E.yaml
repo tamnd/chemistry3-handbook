@@ -121,7 +121,7 @@
     en: phosphor
   forms:
     en: [phosphors]
-  home: E1/11-batteries-lamps-and-screens
+  home: E1/11-batteries-lamps-and-screens/04-blue-becomes-white
   prerequisites: [photon, energy-level]
 - id: lithium-ion-cell
   term:
@@ -129,7 +129,7 @@
     vi: pin lithium-ion
   forms:
     en: [lithium-ion cells, lithium-ion battery, lithium-ion batteries]
-  home: E1/11-batteries-lamps-and-screens
+  home: E1/11-batteries-lamps-and-screens/01-ions-that-commute
   prerequisites: [galvanic-cell]
 - id: active-ingredient
   term:

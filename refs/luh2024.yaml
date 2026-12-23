@@ -1,0 +1,13 @@
+key: luh2024
+type: article
+authors: [Matthias Luh, Thomas Blank]
+title: "Comprehensive battery aging dataset: capacity and impedance fade measurements of a lithium-ion NMC/C-SiO cell"
+journal: Scientific Data
+volume: 11
+year: 2024
+pages: "1004"
+doi: 10.1038/s41597-024-03831-x
+url: "https://www.nature.com/articles/s41597-024-03831-x"
+accessed: 2026-12-23
+open: true
+note: 228 cells, more than a year. Resting cells age fastest at high charge and high temperature; fast charging at 0 degrees C ages a cell within some hundred cycles.
