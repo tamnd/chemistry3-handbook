@@ -14,8 +14,8 @@ def eye(c, x, y, r=0.32):
 
 
 @figure("e1-11-lab-film-frames", size=(FULL, 3.5), kind="apparatus",
-        alt="Four frames. 1: an eye with a film before it, a card with a slit half a metre away, and a lamp behind the card. 2: a phone with the card on its screen, half a "
-            "metre from the eye. 3: a candle on a plate one metre away, with a lid and a cup of water, the card and the paper are gone, and an adult is there. "
+        alt="Four frames. 1: an eye with a film before it, a card with a slit half a metre away, and a lamp behind the card. 2: a black screen with one narrow white strip, half a "
+            "metre from the eye. 3: a candle on a plate one metre away, with a lid and a cup of water, the card and the paper are gone, and the words above it say with an adult. "
             "4: the sun with a thick cross over it.")
 def frames(c):
     page(c, FULL, 3.5)
@@ -37,16 +37,15 @@ def frames(c):
     words(c, x + 2.75, y + 0.35, "half a metre", size="footnotesize")
     c.segment((x + 1.45, y + 2.1), (x + 3.95, y + 2.1), color=LIGHT["warm"], width=0.9, dash="dashed")
     x = 6.8
-    words(c, x + 3.4, y + 3.72, "a white, a red, a yellow page")
+    words(c, x + 3.4, y + 3.72, "a white, a red, a yellow strip")
     eye(c, x + 0.75, y + 2.1)
-    phone(c, x + 4.9, y + 2.1, 2.5, on=True, screen="white")
-    box(c, x + 4.4, y + 1.45, x + 5.4, y + 2.75, fill="#27272A")
-    box(c, x + 4.87, y + 1.65, x + 4.93, y + 2.55, fill="white", color=None)
+    phone(c, x + 4.9, y + 2.1, 2.5, on=True, screen="#18181B")
+    box(c, x + 4.86, y + 1.45, x + 4.94, y + 2.75, fill="white", color=None)
     c.segment((x + 1.45, y + 2.1), (x + 4.1, y + 2.1), color=LIGHT["warm"], width=0.9, dash="dashed")
     c.arrow((x + 1.5, y + 0.65), (x + 4.0, y + 0.65), color="muted", width=0.9)
     c.arrow((x + 4.0, y + 0.65), (x + 1.5, y + 0.65), color="muted", width=0.9)
     words(c, x + 2.75, y + 0.35, "half a metre", size="footnotesize")
-    words(c, x + 4.05, y + 2.85, ["card on", "the screen"], pos="left", size="footnotesize")
+    words(c, x + 4.05, y + 2.85, ["black page,", "one strip"], pos="left", size="footnotesize")
     x, y = 0.15, 0.25
     words(c, x + 3.4, y + 3.72, "last, the candle, with an adult")
     eye(c, x + 0.75, y + 2.1)

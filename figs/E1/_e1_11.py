@@ -252,7 +252,8 @@ def frame(c, x0, y0, wide, high, xs, ys, xname, yname, form=str):
 
 
 def thousands(x):
-    return f"{x:,}"
+    """A comma from 10,000 on, and none in a number of four digits."""
+    return f"{x:,}" if x >= 10000 else str(x)
 
 
 def capacities(path):

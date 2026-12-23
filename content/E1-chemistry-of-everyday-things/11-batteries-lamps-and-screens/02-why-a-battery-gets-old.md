@@ -24,7 +24,7 @@ How fast does it go? Some people have measured it and given away their tables. I
 What a cell can still hold, in percent of its first charge. Each line is one cell, computed from the open tables of @zhu2022. Some lines end early, because the file of that cell ends there. A few charges that were broken off are left out.
 :::
 
-Read one line from left to right. It is steep at first: the new skin is being built. Then it runs down evenly. The cell at 25 °C with the thick line holds 95 percent after 100 charges, 89 percent after 300 and 78 percent after 480. Near the end the line bends down again. Another large study found the same three parts in nearly all of its 228 cells [@luh2024].
+Read one line from left to right. It is steep at first: the new skin is being built. Then it runs down evenly. The cell at 25 °C with the thick line holds 95 percent after 100 charges, 89 percent after 300 and 78 percent after 480. (Four cells ran at 25 °C until they were tired, and this one is the best of the four.) Near the end the line bends down again. Another large study found the same three parts in nearly all of the cells that it charged and emptied again and again [@luh2024].
 
 A *charge* here is a full one, from empty to full. If you charge your phone from 50 to 100 percent, that is half a charge. A phone that takes five full charges in a week has five hundred behind it after about two years.
 
@@ -32,15 +32,15 @@ Do not take the numbers for your own phone. These cells were emptied in an hour 
 
 ## Too warm, and too cold {#sec:led-too-cold}
 
-Now compare the three groups, and there is a surprise. Warmth makes the skin grow, so the coolest cells should live longest. But the cells at 25 °C were the first to be tired, after 307 to 480 charges. The four at 35 °C needed 1124 to 1277. At 45 °C it was between the two, 855 to 933.
+Now compare the three groups, and there is a surprise. Warmth makes the skin grow, so the coolest cells should live longest. But of the cells at 25 °C, the four that ran to the end were tired first, after 307 to 480 charges. The four at 35 °C needed 1124 to 1277. At 45 °C it was between the two, 855 to 933.
 
-So there is a second way to grow old, and it belongs to the cold. When a cell is charged, the ions must find their rooms in the carbon. In the cold they are slow to go in, and more of them arrive than can enter. Then some of them take their electron at the door and become lithium *metal*, on top of the carbon. Below about 25 °C this is the larger loss, and above it the skin is [@preger2020]. (That holds for cells of this kind. With other substances the middle lies elsewhere.) Most of this metal is lost for the commute. It can also grow in the shape of needles. If a needle reaches through the plastic sheet, the two sides touch [@nobelchemistry2019background]. You know from the warning in @sec:led-inside what happens then.
+So there is a second way to grow old, and it belongs to the cold. When a cell is charged, the ions must find their rooms in the carbon. In the cold they are slow to go in, and more of them arrive than can enter. Then some of them take their electron at the door and become lithium *metal*, on top of the carbon. In one study the turning point lay at about 25 °C: below it the metal was the larger loss, and above it the skin [@preger2020]. In the cells of our table it lies higher, between 25 and 45 °C. It depends on the substances and on how fast the cell is charged. Most of this metal is lost for the commute. It can also grow in the shape of needles. If a needle reaches through the plastic sheet, the two sides touch [@nobelchemistry2019background]. You know from the warning in @sec:led-inside what happens then.
 
 This is no reason to warm your phone. The cells in the table worked day and night. A phone rests most of the time, and a resting cell keeps best when it is cool and not charged to the top [@luh2024].
 
 ## Dark in the snow {#sec:led-cold-pocket}
 
-A phone that goes dark in winter has another trouble, and that one passes. The liquid gets thick in the cold, and ions move through it more slowly. At −20 °C the usual liquid carries them only about a third as well as in a warm room [@tan2021]. The phone asks for its current, the ions cannot come fast enough, and the voltage falls below the edge of @fig:led-volts-while-it-empties. The phone switches itself off (@fig:led-cold-phone).
+A phone that goes dark in winter has another trouble, and that one passes. The liquid gets thick in the cold, and ions move through it more slowly. At −20 °C the usual liquid carries them only about a third as well as in a warm room [@tan2021]. The phone asks for its current, the ions cannot come fast enough, and the voltage falls below the edge of @fig:led-volts-while-it-empties. The phone switches itself off (@fig:led-cold-phone). It gets warm by itself in the room, not on a heater and not with hot air.
 
 ::: figure fig:led-cold-phone {fig=e1-11-cold-phone width=1}
 How well the liquid of a cell carries ions in a warm room and at −20 °C [@tan2021], and what the phone makes of it.
@@ -70,7 +70,7 @@ A flat battery and a swollen one, seen from the side. The right one is not charg
 :::
 
 ::: pitfall pit:led-swollen (A battery that is thick, hot, leaking or smells)
-A battery that changes its shape or its colour, that gets hot, leaks, smells or makes a noise is damaged, and it can catch fire. Nobody uses or charges it any more [@usfabattery2026]. Nobody presses it, and nobody pricks it to let something out. It lies in a cool place, away from people and from things that burn, and you ask the maker, the shop or the waste office of your town what comes next [@epabatteryfaq2026]. If it burns or smokes, do not try to put it out. Everybody leaves, and you call the emergency number of your country [@usfabatterycommunity2026].
+A battery that changes its shape or its colour, that gets hot, leaks, smells or makes a noise is damaged, and it can catch fire. Nobody uses or charges it any more [@usfabattery2026]. Nobody presses it, and nobody pricks it to let something out. If it is hot, hisses, smells or leaks, nobody picks it up: everybody goes out, and you call the emergency number. A cool, thick one is moved only by an adult. It lies in a cool place, away from people and from things that burn, and you ask the maker, the shop or the waste office of your town what comes next [@epabatteryfaq2026]. If it burns or smokes, do not try to put it out. Everybody leaves, and you call the emergency number of your country [@usfabatterycommunity2026].
 :::
 
 And an ordinary old battery, thin and quiet? It does not go into the household waste, and not into the bin for paper and plastic either. There it is crushed between other things, and it still has enough energy to start a fire. Tape over its ends or a small plastic bag for each one keeps the metal ends from touching. Then it goes to a place that collects batteries [@epabattery2026] (@fig:led-where-batteries-go).

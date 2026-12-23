@@ -34,7 +34,7 @@ The first and the last line are counting. The third is a law of light, and the f
 
 | Symbol | Meaning and unit | Where |
 | ------------ | -------------------------------------------- | ------------ |
-| Ah, mAh | ampere hour, a number of electrons: 1 Ah is 3600 coulombs | @sec:led-one-gram |
+| Ah, mAh | ampere hour, an amount of charge, and so a count of electrons: 1 Ah is 3600 coulombs | @sec:led-one-gram |
 | V | volt: the energy for each electron, in eV | @sec:led-one-gram |
 | W, Wh, kWh | power, and two units of energy: 1 kWh is 3.6 MJ | @sec:led-box |
 | eV | electronvolt, a small unit of energy | @sec:led-step |

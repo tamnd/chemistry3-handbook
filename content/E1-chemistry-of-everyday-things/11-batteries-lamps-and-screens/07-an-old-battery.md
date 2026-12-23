@@ -24,7 +24,7 @@ Two cells of the same type were charged and emptied again and again. The table s
 3. **Steps.** How many mAh does each cell lose from one column to the next? Which cell loses more in the first hundred, and which one in the last?
 4. **Foretell.** For cell A use only the columns 100 and 300 at first. Lay the ruler through these two points. Where does it meet 2500 mAh? Then do the same with the columns 300 and 400. Write both numbers down.
 5. **Cell B.** Lay the ruler through its last two points. Where does it meet 2500 mAh?
-6. **Grams.** Suppose that all the loss of cell A is lithium that got stuck. How many grams is it after 400 charges? A battery of 4000 mAh moves 1.03 g (@ex:led-phone).
+6. **Grams.** Suppose that all the loss of cell A is lithium that got stuck. How many grams is it after 400 charges? A battery of 4000 mAh moves 1.04 g (@ex:led-phone).
 
 :::
 
@@ -36,11 +36,11 @@ Write down your three numbers before you read on.
 - **Steps.** Cell A loses 159, 93, 101 and 158 mAh, and cell B 198, 82, 60 and 53. So the warmer cell is the worse one at first and the better one later. Whoever had stopped after 100 charges would have praised the wrong one.
 - **Foretell.** The columns 100 and 300 of cell A give a loss of 0.97 mAh for each charge, and the ruler meets 2500 after about 665 charges. The last two columns give 1.58 mAh for each charge, and the end comes at about 524. In the laboratory it came after 480.
 - **Cell B.** The loss is 0.53 mAh for each charge, and the ruler gives about 990. The cell reached 1124.
-- **Grams.** $3207 - 2696 = 511$ mAh are lost, and this is $\tfrac{511}{4000} \times 1.03 = 0.13$ g of lithium.
+- **Grams.** $3207 - 2696 = 511$ mAh are lost, and this is $\tfrac{511}{4000} \times 1.04 = 0.13$ g of lithium.
 
 A straight line was too kind to cell A and too strict with cell B. The line of A bends down, and that of B was still getting flatter. A ruler knows nothing of a bend. It carries on what was there, and the metal on the carbon does not ask the ruler.
 
-There is a second thing to learn. Cell A lived the longest of all the cells at 25 °C in this data set. The others that ran to the end were tired after 307 to 345 charges. So two batteries from one factory, treated in the same way, do not reach the same age. A maker who promises "500 charges" speaks of a mean or of a least value, and it is worth asking which.
+There is a second thing to learn. Only four of the 23 cells at 25 °C ran to the end in this data set, and cell A lived the longest of the four. The other three were tired after 307 to 345 charges. So two batteries from one factory, treated in the same way, do not reach the same age. A maker who promises "500 charges" speaks of a mean or of a least value, and it is worth asking which.
 
 ## Change one thing
 
