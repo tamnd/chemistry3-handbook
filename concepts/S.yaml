@@ -43,7 +43,9 @@
   term:
     en: freezing
     vi: sự đông đặc
-  home: S2/03-back-to-ice
+  forms:
+    en: [freezes]
+  home: S2/03-back-to-ice/02-ice-keeps-its-shape
   prerequisites: [melting]
 - id: condensation
   term:
