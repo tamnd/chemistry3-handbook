@@ -3779,6 +3779,16 @@ entries:
     home: O1
     source: choice of this project
     note: "stereoisomers that are not mirror images. Some books write đồng phân lập thể không đối quang. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: diastereotopic
+    vi: diastereotopic
+    home: A2
+    source: choice of this project
+    note: "two atoms or groups of one molecule that a test with a third group tells apart. No textbook was opened for this term yet"
+  - en: chiral derivatising agent
+    vi: chất trợ giúp chiral
+    home: A2
+    source: choice of this project
+    note: "a substance with one hand that is joined to a sample; in short: chất trợ giúp. No textbook was opened for this term yet"
   - en: solvolysis
     vi: phản ứng dung môi phân
     home: O1
