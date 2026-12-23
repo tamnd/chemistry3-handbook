@@ -1,0 +1,11 @@
+key: wikipediagolanguage2026
+type: web
+title: "Go (programming language)"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Go_(programming_language)"
+accessed: 2026-12-23
+open: true
+note: "Who designed the language, and when: Robert Griesemer, Rob Pike and Ken Thompson from 2007, public since November 2009."
+uses:
+  F5/01: "The three designers of Go."

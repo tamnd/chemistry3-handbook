@@ -76,8 +76,8 @@ A second way to the length shows that the odd number $J(J + 1)$ is no accident. 
 
 In @fig:vib-turn-the-ball you can see the functions themselves for some $J$ and $M$. The number $J$ counts all the lines where the function is zero. Of these, $M$ lines run through the poles, and the others go around like circles of latitude.
 
-::: figure fig:vib-turn-the-ball {fig=q1-04-turn-the-ball width=1}
-Functions on the ball for $J$ = 1, 2 and 3. Blue is plus, orange is minus, and the strength of the colour is the height of the function. For $M$ other than zero the real form with the cosine is drawn.
+::: figure fig:vib-turn-the-ball {fig=q1-04-turn-the-ball interactive=turn-the-ball width=1}
+Functions on the ball for $J$ = 1, 2 and 3. Blue is plus, orange is minus, and the strength of the colour is the height of the function. For $M$ other than zero the real form with the cosine is drawn. In the web edition you can choose $J$ and $M$ and turn the ball.
 :::
 
 ## How fast does carbon monoxide turn? {#sec:vib-co-turns}
@@ -108,8 +108,8 @@ So $J = 7$ is the most frequent level. It has 8.3 % of the molecules, a little m
 
 A cold gas has its hill at a small $J$, and a hot gas has a wide hill far out (@fig:vib-warm-the-molecules). So the pattern of the lines is a thermometer. Astronomers use it to read the temperature of gas clouds that nobody will ever visit.
 
-::: figure fig:vib-warm-the-molecules {fig=q1-04-warm-the-molecules width=1}
-The shares of the levels of $\ce{CO}$ at 10, 100, 298 and 1,000 K. The hill moves out as the root of the temperature, and it gets lower, because more levels share the molecules.
+::: figure fig:vib-warm-the-molecules {fig=q1-04-warm-the-molecules interactive=warm-the-molecules width=1}
+The shares of the levels of $\ce{CO}$ at 10, 100, 298 and 1,000 K. The hill moves out as the root of the temperature, and it gets lower, because more levels share the molecules. In the web edition you can choose the temperature.
 :::
 
 ::: remark

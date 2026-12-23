@@ -78,7 +78,7 @@ $\phi$ của ammonia ở 723 K, khi tinh khiết và trong hỗn hợp của @ex
 $pV_\mathrm{m}/(RT)$ của một hỗn hợp có 17,4 % ammonia, 20,7 % nitơ và 62,0 % hydrogen ở 300 °C. Các điểm là đo được [@kazarnovskiy1940], còn đường cong được tính với mọi $k_{ij} = 0$.
 :::
 
-Ở 100 bar, phương trình cho số thấp hơn 0,6 phần trăm, ở 280 bar là 1,5 phần trăm, và trên 1100 bar là 5,5 phần trăm. Các tác giả ghi sai số của chính họ là đến một phần trăm. Vậy đến 300 bar, lời phỏng đoán đơn giản đủ tốt cho một bản thiết kế đầu tiên, và trên mức đó thì không. Có một điều bạn nên biết: các tác giả không cân chất khí. Họ lấy lượng khí từ số đọc đầu tiên của mình và một phương trình trạng thái khác. Một sai số ở đó sẽ dời tất cả các điểm đi cùng nhau.
+Ở 100 bar, phương trình cho số thấp hơn 0,6 phần trăm, ở 280 bar là 1,5 phần trăm, và trên 1100 bar là 5,5 phần trăm. Các tác giả ghi sai số của chính họ là đến một phần trăm. Vậy đến 300 bar, lời phỏng đoán đơn giản đủ tốt cho một bản thiết kế đầu tiên, và trên mức đó thì không. Có một điều bạn nên biết: các tác giả không cân chất khí. Họ lấy lượng khí từ số đo đầu tiên của mình và một phương trình trạng thái khác. Một sai số ở đó sẽ dời tất cả các điểm đi cùng nhau.
 
 @fig:fug-steps có con đường bạn đi cho bất cứ chất khí nào trong bất cứ hỗn hợp nào.
 

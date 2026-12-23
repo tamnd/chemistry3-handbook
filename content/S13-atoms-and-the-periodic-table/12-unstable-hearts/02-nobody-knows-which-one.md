@@ -63,16 +63,16 @@ What is left after 0, 1, 2, 3 and 4 half-lives. Each bar is half as high as the 
 ::: example ex:dec-how-much-is-left (How much francium is left?)
 You have francium-223 with $T_{1/2} = \qty{22.0}{min}$. What share is left after one hour? How many half-lives are that?
 <!-- chb:allow U003 n is a count of half-lives here -->
-$$ n = \frac{\qty{60}{min}}{\qty{22.0}{min}} = 2.73 $$
+$$ n = \frac{\qty{60}{min}}{\qty{22.0}{min}} = \qty{2.73}{} $$
 This is not a whole number. After two half-lives 25 percent is left, and after three 12.5 percent. So the answer lies between them. The button for powers on a calculator gives it:
-$$ \left(\tfrac{1}{2}\right)^{2.73} = 0.151 $$
+$$ \left(\tfrac{1}{2}\right)^{\qty{2.73}{}} = \qty{0.151}{} $$
 About 15 percent is left. Three hours are 8.18 half-lives. Then the share is 0.0034, about 3 atoms of 1000.
 :::
 
 ::: example ex:dec-iodine (When is the iodine gone?)
 Doctors use iodine-131 against some illnesses of the thyroid, a gland in the neck. Its half-life is 8.03 days [@iaealivechart2026]. After 24 days three half-lives have passed, all but a little:
 <!-- chb:allow U003, N004 n is a count of half-lives here, for another case -->
-$$ n = \frac{\qty{24}{d}}{\qty{8.03}{d}} = 2.99, \qquad \left(\tfrac{1}{2}\right)^{2.99} = 0.126 $$
+$$ n = \frac{\qty{24}{d}}{\qty{8.03}{d}} = \qty{2.99}{}, \qquad \left(\tfrac{1}{2}\right)^{\qty{2.99}{}} = \qty{0.126}{} $$
 About 13 percent is left. After 80 days $n$ is close to 10. Then one part in a thousand is left. "Gone" is never the right word, but there comes a time when it is little enough.
 :::
 

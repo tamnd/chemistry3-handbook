@@ -1,0 +1,15 @@
+key: sein2006
+type: article
+authors: [Lawrence T. Sein Jr.]
+title: "Using Punnett Squares To Facilitate Students' Understanding of Isotopic Distributions in Mass Spectrometry"
+journal: Journal of Chemical Education
+volume: 83
+number: 2
+pages: "228"
+year: 2006
+doi: 10.1021/ed083p228
+url: https://doi.org/10.1021/ed083p228
+open: false
+note: Known only from the abstract. The paper was not opened.
+uses:
+  A2/03: "A way to teach isotope patterns with the squares of the biologists."
