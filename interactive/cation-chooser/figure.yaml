@@ -1,0 +1,42 @@
+# O1, chapter 10. The reader puts a proton on one end of a double bond or on the other and sees which cation is left. The still
+# picture is figs/O1/o1-10-cation-chooser.py.
+inputs:
+  - key: pick
+    label: {en: "Alkene: 1 propene, 2 2-methylpropene, 3 2-methylbut-2-ene", vi: "Alkene: 1 propene, 2 2-methylpropene, 3 2-methylbut-2-ene"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: to
+    label: {en: "The proton goes to: 1 a, 2 b", vi: "Proton đi vào: 1 a, 2 b"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: groups
+    label: {en: "Alkyl groups at the plus sign", vi: "Số nhóm alkyl ở nguyên tử mang dấu cộng"}
+    digits: 0
+  - key: other
+    label: {en: "Alkyl groups at the plus sign with the other choice", vi: "Số nhóm alkyl nếu chọn đầu kia"}
+    digits: 0
+say:
+  better:
+    en: "This is the better cation of the two. The hill to it is lower, so most molecules go this way."
+    vi: "Đây là cation bền hơn trong hai cation. Ngọn đồi dẫn tới nó thấp hơn, nên phần lớn phân tử đi đường này."
+  worse:
+    en: "The other place for the proton leaves a better cation. Move the second slider."
+    vi: "Nếu proton vào đầu kia, cation còn lại sẽ bền hơn. Hãy kéo thanh trượt thứ hai."
+# By hand: propene, H to b leaves (CH3)2CH+ with 2 alkyl groups, H to a leaves CH3CH2CH2+ with 1. 2-Methylpropene: 3 and 1.
+# 2-Methylbut-2-ene: 3 and 2.
+checks:
+  - in: {pick: 1, to: 1}
+    out: {groups: 1, other: 2, say: worse}
+  - in: {pick: 1, to: 2}
+    out: {groups: 2, other: 1, say: better}
+  - in: {pick: 2, to: 2}
+    out: {groups: 3, other: 1, say: better}
+  - in: {pick: 3, to: 1}
+    out: {groups: 2, other: 3, say: worse}
+  - in: {pick: 3, to: 2}
+    out: {groups: 3, other: 2, say: better}

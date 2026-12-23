@@ -259,7 +259,7 @@
     vi: phản ứng cộng
   forms:
     en: [addition reactions]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/01-a-cloud-to-share
   prerequisites: [pi-bond]
 - id: markovnikov-rule
   term:
@@ -267,20 +267,20 @@
     vi: quy tắc Markovnikov
   forms:
     en: [rule of Markovnikov]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/03-two-cations-two-hills
   prerequisites: [addition-reaction, carbocation]
 - id: stereospecific
   term:
     en: stereospecific
     vi: đặc thù lập thể
-  home: O1/10-alkenes
+  home: O1/10-alkenes/04-bromine-from-two-sides
   prerequisites: [diastereomers]
 - id: hydroboration
   term:
     en: hydroboration
   forms:
     en: [hydroborations]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/05-water-in-two-ways
   prerequisites: [addition-reaction]
 - id: rearrangement
   term:
@@ -288,7 +288,7 @@
     vi: sự chuyển vị
   forms:
     en: [rearrangements]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/03-two-cations-two-hills
   prerequisites: [carbocation]
 - id: conjugation
   term:
