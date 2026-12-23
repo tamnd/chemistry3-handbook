@@ -6,7 +6,7 @@ The numbers that the volume uses again and again, in one place, and then its rul
 
 ## Acids
 
-The strength of an acid is its p$K_\mathrm{a}$ in water at 25 °C. A smaller number means a stronger acid, and one unit is a factor of ten (@sec:whe-meaning). The last column says how sure the value is. A value without a word comes from the table of the IUPAC data [@iupac2026] or from Volume P2, and the experts trust it or did not judge it. *Uncertain* is their own word. *Estimate* means that water cannot show the value at all: it comes from other solvents, and other books print other numbers [@libretextsalkynes2026].
+The strength of an acid is its p$K_\mathrm{a}$ in water at 25 °C. A smaller number means a stronger acid, and one unit is a factor of ten (@sec:whe-meaning). The last column says how sure the value is. A value without a word comes from the table of the IUPAC data [@iupac2026] or from Volume P2, and the experts call it reliable or approximate, or they did not judge it. *Uncertain* is their own word. *Estimate* means that water cannot show the value at all: it comes from other solvents, and other books print other numbers [@libretextsalkynes2026].
 
 | Acid | Formula | p$K_\mathrm{a}$ | How sure |
 | ---------------- | --------- | --- | --- |

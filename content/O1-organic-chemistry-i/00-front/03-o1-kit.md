@@ -9,13 +9,13 @@ This volume speaks of bromine, of strong bases and of ethers that can explode. N
 @fig:o1-kit-matrix shows which chapter uses what, and how much all the labs use together. Buy only what your chapters need.
 
 ::: figure fig:o1-kit-matrix {fig=o1-00-kit-matrix width=1}
-The kit of the home labs. A dot means that a home lab of this chapter uses the thing. The last column gives the amount for one run of all labs, rounded up. Chapters 3, 8, 9, 13 and 14 have no home lab. Not in the picture: water, cups, spoons, paper, pencil and ruler.
+The kit of the home labs. A dot means that a home lab of this chapter uses the thing. The last column gives the amount for one run of all labs, rounded up. Chapters 3, 8, 9, 13 and 14 have no home lab. Not in the picture: water, glasses, cups, spoons, pencil, ruler, tape and the thermometer.
 :::
 
 | Kit | What it holds for this volume | Our estimate |
 | --- | ------------------------------------ | --- |
 | Models | modelling clay in four colours, wooden toothpicks, two pipe cleaners, dry beans. A box of plastic models from a shop is good to have, and no lab needs it | from 0 US dollars |
-| Kitchen | sugar, salt, butter, vegetable oil, turmeric, a carrot, a lemon, food vinegar with 5 % acid, plain hand soap, coffee filters, a paper bag, clear glasses, a kitchen scale | it is there |
+| Kitchen | sugar, salt, butter, vegetable oil, turmeric, a carrot, a lemon, food vinegar with 5 % acid, plain hand soap, coffee filters, a paper bag, clear glasses, three clear plastic cups with lids, a kitchen scale | it is there |
 | Measuring | a measuring jug, a thermometer without mercury, a ruler, rubber bands of one kind, safety glasses for everybody at the table | 25 US dollars |
 | Light, for Chapter 6 | one piece of polarising film, and a phone or a tablet on its battery | 10 US dollars |
 
@@ -40,7 +40,7 @@ Eight rules for the kitchen table. The text gives the reason for each one.
 7. **Ask about allergies first.** Milk, oils, spices, lemon, soap, carrot, beans and the latex in rubber make some people ill. A person who is allergic to one of them does not do this lab and does not sit at its table.
 8. **The number on the wall.** Find the number of the poison centre of your country before the first lab, and write it here: ______. Write the emergency number beside it: ______.
 
-Two rules belong to one lab each. **Nothing under oil is kept.** Vegetables, garlic or water under oil can grow a poison that nobody sees or smells [@cdcbotulism2026]. So the glasses with the carrot stand for one day, and then their content goes into the bin. **Never look at the sun through the film.** It makes the light weaker to your eye, and it does not protect the eye.
+Two rules belong to one lab each. **Nothing under oil is kept.** Vegetables, garlic or water under oil can grow a poison that nobody sees or smells [@cdcbotulism2026]. So the glasses with the carrot stand for two hours at most, and then their content goes into the bin. No glass stands until the next day. **Never look at the sun through the film.** It makes the light weaker to your eye, and it does not protect the eye.
 
 **The screen and the syrup.** In the lab of Chapter 6 a phone or a tablet stands behind a glass of syrup. It runs on its battery, with no cable in it, and it lies in a closed plastic bag.
 

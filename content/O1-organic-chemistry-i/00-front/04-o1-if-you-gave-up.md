@@ -28,7 +28,7 @@ Four rules go with it.
 
 1. **Stop after half an hour**, also in the middle of a section. Tomorrow you begin with the drawing on which you stopped.
 2. **On day 4 the book stays closed.** Take an empty sheet and draw the reactions of the last three days from memory, with the lone pairs and the arrows. Then open the book and repair the sheet with the second colour. The second colour is the result of the day.
-3. **On day 6 go back.** The summary of each chapter ends with some questions for tomorrow. Do those of a chapter that you finished one or two weeks ago.
+3. **On day 6 go back.** The summary of each chapter but Chapter 2 ends with some questions for tomorrow. Do those of a chapter that you finished one or two weeks ago.
 4. **A lost day is a lost day.** Do not do two on the next one. Move the plan by a day and go on.
 
 If a section speaks of something that you never understood, go back for it: to Chapter 2 for line drawings, to Chapter 3 for rich and poor places, to Chapter 6 for hands. The plan has room for this in the third and the fourth week.
@@ -47,6 +47,6 @@ We read the abstracts of the three papers only, and none of them says a word abo
 
 ## How to use the wrong ideas
 
-Near the end of each chapter there is a section with wrong ideas, in the words of the person who has them. Read them *before* you read the chapter, too. Mark each one that sounds right to you. Then you know which pages to read slowly. @sec:o1-tables has a list of all of them. In Chapter 4 there are also whole pictures of wrong arrows (@fig:psh-grammar and @fig:psh-error-atoms). Cover the caption with your hand and find the fault yourself.
+Each chapter takes some wrong ideas apart, in the words of the person who has them. In Chapters 1, 2, 5, 6, 7, 11 and 12 they have a section of their own near the end. In the other chapters they stand in boxes inside the sections. Read them *before* you read the chapter, too. Mark each one that sounds right to you. Then you know which pages to read slowly. @sec:o1-tables has a list of all of them. In Chapter 4 there are also whole pictures of wrong arrows (@fig:psh-grammar and @fig:psh-error-atoms). Cover the caption with your hand and find the fault yourself.
 
 And one last thing. If you take one idea from this volume, take this: ask where the electrons are. A day on which you draw only one molecule, with all of its lone pairs, is a good day.

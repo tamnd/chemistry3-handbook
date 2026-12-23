@@ -21,7 +21,7 @@ The fourteen chapters. An arc on the left joins a chapter to a later one that us
 1. **The opening.** Something that you can see, or a story, and a question about it. Then come the goals, a short test with the title "Are you ready?", and a prediction for you to write down.
 2. **The sections.** Each one has one new idea. It starts with something that happens, looks at the molecules, and only then gives the idea a name. Two or three questions let you check yourself, with the answers at the end of the chapter.
 3. **The labs.** Most chapters have one for the kitchen table and one with numbers that other people measured.
-4. **The wrong ideas.** Ideas that many learners bring along, each with the evidence against it.
+4. **The wrong ideas.** Ideas that many learners bring along, each with the evidence against it. In seven chapters they have a section of their own. In the others each one stands in a box, at the place where the evidence is.
 5. **The summary.** The sentences to keep, and the reactions with their arrows.
 6. **The problems**, and then **the notes**: who found it, what is still argued about, and what to read next.
 
@@ -65,4 +65,4 @@ Read the safety box of a home lab from its first to its last line before you put
 
 ## Figures that move
 
-In the reader on the website, forty-two figures of this volume move. You turn a molecule, you pull a hill up or down, or you choose a partner and see where the arrow goes. In the PDF and in the EPUB they stand still, and the text never needs the movement.
+In the reader on the website, 44 figures of this volume move. You turn a molecule, you pull a hill up or down, or you choose a partner and see where the arrow goes. In the PDF and in the EPUB they stand still, and the text never needs the movement.

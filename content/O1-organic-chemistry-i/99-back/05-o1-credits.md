@@ -29,7 +29,7 @@ The data labs and many figures use measurements of other people. Each set stands
 | Folder | What was measured | Source |
 | ---------------- | ------------------------------------ | ------------ |
 | `a-values` | the price of the upright place, two tables | [@wikipediaavalue2026; @ubcavalues2012] |
-| `acids-o1` | the strength of 35 acids in water | [@iupac2026] |
+| `acids-o1` | 35 values for the strength of acids in water, two of them for a second proton | [@iupac2026] |
 | `angles-1937` | the turn of light by two halides and by what forms from them | [@hughes1937octyl; @hughes1937phenyl] |
 | `boiling-o1` | boiling points of small molecules | [@linstrom2026] |
 | `bond-energies-o1` | **computed**: mean bond energies | from [@wagman1968] |
