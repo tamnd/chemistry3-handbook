@@ -38,6 +38,9 @@ say:
   same:
     en: "The average follows the ball nearly everywhere. The two differ only near the turning points."
     vi: "Đường trung bình đi theo quả cầu ở hầu hết mọi chỗ. Hai đường chỉ khác nhau gần hai điểm quay lại."
+  wider:
+    en: "In the middle the average follows the ball already. Climb, and the part where they agree gets wider."
+    vi: "Ở giữa, đường trung bình đã đi theo quả cầu. Hãy lên cao hơn, và phần trùng nhau sẽ rộng ra."
   few:
     en: "Here are too few hills for an average. Climb to level 3 or higher."
     vi: "Ở đây có quá ít đỉnh để lấy trung bình. Hãy lên mức 3 hoặc cao hơn."
@@ -49,6 +52,8 @@ checks:
     out: {hills: 2, middle: 31.772966966377748, beyond: 11.161022509470442, say: few}
   - in: {n: 1, avg: 0}
     out: {hills: 2, middle: 31.772966966377748, beyond: 11.161022509470442, say: low}
+  - in: {n: 5, avg: 1}
+    out: {hills: 6, middle: 36.72347046150261, beyond: 7.403423706610733, say: wider}
   - in: {n: 12, avg: 0}
     out: {hills: 13, middle: 31.75619262229169, beyond: 5.6844489174, say: many}
   - in: {n: 30, avg: 1}

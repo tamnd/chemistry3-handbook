@@ -2,13 +2,13 @@
 uses: space
 inputs:
   - key: j
-    label: {en: "Length of the turn, <var>J</var>", vi: "Độ lớn của chuyển động quay, <var>J</var>"}
+    label: {en: "Level, <var>J</var>", vi: "Mức, <var>J</var>"}
     min: 0
     max: 4
     step: 1
     start: 2
   - key: m
-    label: {en: "Part along the axis, <var>M</var>", vi: "Phần dọc theo trục, <var>M</var>"}
+    label: {en: "Size of the part along the axis, <var>M</var>", vi: "Độ lớn của phần dọc theo trục, <var>M</var>"}
     min: 0
     max: 4
     step: 1
@@ -49,8 +49,8 @@ say:
     en: "Both kinds of lines cut the ball into patches. Behind each line the sign changes."
     vi: "Cả hai loại đường chia quả cầu thành các mảnh. Qua mỗi đường, dấu lại đổi."
   over:
-    en: "M cannot be larger than J: a part is never longer than the whole. The picture shows M = J."
-    vi: "M không thể lớn hơn J: một phần không bao giờ dài hơn toàn bộ. Hình vẽ M = J."
+    en: "The whole arrow has the length √(J(J + 1)), a little more than J. A part is never longer than the whole, so M ends at J. The picture shows M = J."
+    vi: "Cả mũi tên dài √(J(J + 1)), lớn hơn J một chút. Một phần không bao giờ dài hơn toàn bộ, nên M dừng ở J. Hình vẽ M = J."
 # The numbers of zero lines were counted by a second program from the roots of the polynomials.
 checks:
   - in: {j: 0, m: 0, turn: 60, tilt: 22}

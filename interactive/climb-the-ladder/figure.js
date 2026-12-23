@@ -24,7 +24,7 @@ chbFigure("climb-the-ladder", (function () {
     model: function (v) {
       var turn = Math.sqrt(2 * v.n + 1);
       return { hills: v.n + 1, middle: 200 * area(v.n, 0, turn / 2), beyond: 200 * area(v.n, turn, turn + 8),
-        say: v.avg ? (v.n < 3 ? "few" : "same") : v.n === 0 ? "bottom" : v.n < 3 ? "low" : "many" };
+        say: v.avg ? (v.n < 3 ? "few" : v.n < 9 ? "wider" : "same") : v.n === 0 ? "bottom" : v.n < 3 ? "low" : "many" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", turn = Math.sqrt(2 * v.n + 1), all = 1240, step = 2 * EDGE / all, p = [], out, k, s, at = [], y;

@@ -1,4 +1,4 @@
-/* Q1, chapter 4: one valley, six pairs of nuclei. VALLEY is the energy in kJ/mol above the lowest point at 44, 46, ... pm, and LEVEL holds the lowest levels. Both are
+/* Q1, chapter 4: one valley, six pairs of nuclei. VALLEY is the energy in kJ/mol above the lowest point at 52, 54, ... pm, and LEVEL holds the lowest levels. Both are
    computed by figs/Q1/_q1_04h2.py. The pair of 1 (H), 2 (D) and 3 (T) is the key, the lighter one first. */
 chbFigure("swap-the-isotope", (function () {
   var W = 420, H = 262, X0 = 40, X1 = 262, Y0 = 222, R0 = 50, R1 = 136, TOP = 130, DEEP = 458.086, TEAL = "#0F6868";
