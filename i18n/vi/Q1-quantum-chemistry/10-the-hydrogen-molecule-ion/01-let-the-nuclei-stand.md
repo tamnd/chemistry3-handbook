@@ -28,7 +28,7 @@ Vậy ta chia công việc làm hai.
 Rồi nhổ đinh ra, đổi $R$ một chút, và làm lại từ đầu.
 
 ::: definition def:ion-born-oppenheimer (Hạt nhân đứng yên) {lean="none: một định nghĩa, không có gì để chứng minh"}
-Trong **gần đúng Born-Oppenheimer**, các hạt nhân đứng yên trong khi ta giải phương trình sóng của các electron. Năng lượng thu được, cộng với lực đẩy giữa các hạt nhân, là một hàm của vị trí các hạt nhân. Với hai hạt nhân, đó là **đường cong thế năng** $E(R)$.
+Trong **gần đúng Born-Oppenheimer**, các hạt nhân đứng yên trong khi ta giải phương trình sóng của các electron. Năng lượng thu được, cộng với năng lượng đẩy giữa các hạt nhân, là một hàm của vị trí các hạt nhân. Với hai hạt nhân, đó là **đường cong thế năng** $E(R)$.
 :::
 
 ## Một đường cong từ nhiều bài toán {#sec:ion-one-curve}

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Khi ở xa nhau, ta biết đáp án. Electron ở proton A và có hàm của nguyên tử hydrogen, hoặc nó ở proton B và có cũng hàm ấy ở đó. Theo bohr và hartree, hai hàm là
+Khi hai proton ở xa nhau, ta biết đáp án. Electron ở proton A và có hàm của nguyên tử hydrogen, hoặc nó ở proton B và cũng có hàm ấy ở đó. Theo bohr và hartree, hai hàm là
 $$ \phi_\mathrm{A} = \frac{1}{\sqrt{\pi}}\,\mathrm{e}^{-r_\mathrm{A}}, \qquad \phi_\mathrm{B} = \frac{1}{\sqrt{\pi}}\,\mathrm{e}^{-r_\mathrm{B}}, $$
 trong đó $r_\mathrm{A}$ và $r_\mathrm{B}$ là khoảng cách từ electron đến hai proton. Khi ở gần nhau, không hàm nào trong hai hàm có thể đúng, vì không có gì chọn riêng một trong hai proton giống hệt nhau. Vậy ta làm điều mà Chương 7 đã làm với hai hàm: ta trộn chúng.
 
@@ -38,7 +38,7 @@ Một lớp vỏ mỏng giữa $\lambda$ và $\lambda + \mathrm{d}\lambda$ có t
 *Bước 4. Cộng các lớp vỏ lại.*
 $$ S = \int_1^\infty \frac1\pi\,\mathrm{e}^{-\lambda R}\,\frac{\pi R^3}{6}\,(3\lambda^2 - 1)\,\mathrm{d}\lambda = \frac{R^3}{6}\int_1^\infty (3\lambda^2 - 1)\,\mathrm{e}^{-\lambda R}\,\mathrm{d}\lambda. $$
 
-*Bước 5. Hai diện tích dưới một đường cong đi xuống.* Tính từ 1 trở ra, $\mathrm{e}^{-\lambda R}$ có diện tích $\mathrm{e}^{-R}/R$, còn $\lambda^2\mathrm{e}^{-\lambda R}$ có $\mathrm{e}^{-R}\,(1/R + 2/R^2 + 2/R^3)$. Đặt chúng vào:
+*Bước 5. Hai diện tích dưới một đường cong đi xuống.* Tính từ 1 trở ra, $\mathrm{e}^{-\lambda R}$ có diện tích $\mathrm{e}^{-R}/R$, còn $\lambda^2\mathrm{e}^{-\lambda R}$ có $\mathrm{e}^{-R}\,(1/R + 2/R^2 + 2/R^3)$. Thay chúng vào:
 $$ S = \mathrm{e}^{-R}\left(1 + R + \frac{R^2}{3}\right). $$ {#eq:ion-overlap}
 :::
 
@@ -48,7 +48,7 @@ $$ S = \mathrm{e}^{-R}\left(1 + R + \frac{R^2}{3}\right). $$ {#eq:ion-overlap}
 *Công thức có hợp lí không?* Ở $R = 0$, nó cho 1, vì khi ấy cả hai là một hàm. Ở 6 bohr, nó cho 0,047. Độ xen phủ tắt dần nhanh như cái đuôi của một nguyên tử, nhân với một cái ngoặc lớn dần.
 :::
 
-Hai diện tích còn lại có năng lượng ở trong. Gọi $\hat H$ là năng lượng của electron với cả hai proton, và cho lực đẩy $1/R$ là một phần của nó. Khi ấy
+Hai diện tích còn lại có năng lượng ở trong. Gọi $\hat H$ là năng lượng của electron với cả hai proton, và cho năng lượng đẩy $1/R$ là một phần của nó. Khi ấy
 $$ \alpha = \int\phi_\mathrm{A}\,\hat H\,\phi_\mathrm{A}\,\mathrm{d}\tau, \qquad \beta = \int\phi_\mathrm{A}\,\hat H\,\phi_\mathrm{B}\,\mathrm{d}\tau. $$ {#eq:ion-alpha-beta}
 Trông chúng như hai anh em sinh đôi, nhưng chúng kể hai câu chuyện khác nhau.
 
@@ -67,12 +67,12 @@ Ba diện tích, vẽ dọc theo đường thẳng qua hai proton ở 2 bohr. Tr
 ## Hai năng lượng {#sec:ion-two-energies}
 
 ::: law law:ion-lcao (Hai mức từ hai nguyên tử) {evidence=lab:ion-the-true-curve lean="none: phép đại số với ba con số, có trong bài"}
-Hai hàm bằng nhau ở hai hạt nhân bằng nhau cho hai năng lượng:
+Hai hàm như nhau ở hai hạt nhân như nhau cho hai năng lượng:
 $$ E_+ = \frac{\alpha + \beta}{1 + S}, \qquad E_- = \frac{\alpha - \beta}{1 - S}. $$ {#eq:ion-lcao}
 Tổng có $E_+$ và hiệu có $E_-$.
 :::
 
-Chứng minh chỉ dài một dòng. Đặt $\psi_+$ vào năng lượng trung bình. Tích $(\phi_\mathrm{A} + \phi_\mathrm{B})\hat H(\phi_\mathrm{A} + \phi_\mathrm{B})$ có bốn số hạng, hai $\alpha$ và hai $\beta$, rồi bạn chia cho $2 + 2S$. Với hiệu, cả hai $\beta$ mang dấu trừ.
+Chứng minh chỉ dài một dòng. Thay $\psi_+$ vào năng lượng trung bình. Tích $(\phi_\mathrm{A} + \phi_\mathrm{B})\hat H(\phi_\mathrm{A} + \phi_\mathrm{B})$ có bốn số hạng, hai $\alpha$ và hai $\beta$, rồi bạn chia cho $2 + 2S$. Với hiệu, cả hai $\beta$ mang dấu trừ.
 
 Tập P1 cũng có hai mức ấy, với một độ ghép và không có độ xen phủ (@der:mag-two-levels). Độ xen phủ đi đâu? Hãy trừ $\alpha$ ở cả hai vế:
 $$ E_+ - \alpha = \frac{\beta - \alpha S}{1 + S}, \qquad E_- - \alpha = -\frac{\beta - \alpha S}{1 - S}. $$ {#eq:ion-shift}
@@ -89,7 +89,7 @@ Khi có xen phủ, hiệu nâng lên nhiều hơn tổng hạ xuống. Tỉ số
 Đó là lí do hai nguyên tử helium (heli) không làm thành một phân tử. Hai electron trong tổng được lợi một ít, còn hai electron kia trong hiệu mất nhiều hơn.
 
 ::: example ex:ion-curve-by-hand (Đường cong tính bằng tay)
-*Chỗ tốt nhất ở đâu, và nó đáng giá bao nhiêu?* Lấy năm khoảng cách rồi làm việc với @eq:ion-overlap, @eq:ion-alpha, @eq:ion-beta và @eq:ion-lcao.
+*Chỗ tốt nhất ở đâu, và độ sâu ở đó là bao nhiêu?* Lấy năm khoảng cách rồi làm việc với @eq:ion-overlap, @eq:ion-alpha, @eq:ion-beta và @eq:ion-lcao.
 
 | $R$, bohr | $S$ | $\alpha$, $E_\mathrm{h}$ | $\beta$, $E_\mathrm{h}$ | $E_+$, $E_\mathrm{h}$ |
 | --: | --: | --: | --: | --: |

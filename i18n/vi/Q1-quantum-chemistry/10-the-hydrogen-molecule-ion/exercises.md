@@ -109,7 +109,7 @@ Một tạp chí in hình $\ce{H2+}$: hai quả bóng đỏ ở bên trái và b
 
 1. Hãy chứng tỏ rằng ở khoảng cách lớn, năng lượng của ion đi theo $-0{,}5 - 2{,}25/R^4$.
 2. Ở 10 bohr, hai năng lượng chính xác là −0,500579 và −0,499901. Trung bình của chúng không có $\beta$ ở trong. Hãy so nó với công thức của bạn.
-3. Ở cùng khoảng cách ấy, phần của liên kết đến từ việc dùng chung lớn bao nhiêu? Một nửa khoảng cách giữa hai mức là một thước đo tốt.
+3. Ở cùng khoảng cách ấy, phần của liên kết đến từ việc dùng chung lớn bao nhiêu? Một nửa khoảng chênh năng lượng giữa hai mức là một thước đo tốt.
 4. Phần nào trong hai phần thắng ở 15 bohr? Ở đó, hai năng lượng là −0,5000489 và −0,5000421.
 :::
 
@@ -140,7 +140,7 @@ Cho @exr:ion-three-protons: ba proton với một electron và với hai electro
 Bạn được nhờ đánh giá một báo cáo: "Chúng tôi có một tinh thể trong đó hai nguyên tử carbon được giữ bằng *một* electron."
 
 1. Tia X cho khoảng cách giữa hai nguyên tử. Những khoảng cách nào sẽ chống lại lời khẳng định, và vì sao một khoảng cách giữa 154 và 335 pm chưa phải là bằng chứng?
-2. Một electron không có bạn cặp có thể được nhận ra bằng nam châm. Điều đó cho thấy gì, và không cho thấy gì?
+2. Một electron độc thân (electron không có bạn cặp) có thể được nhận ra bằng nam châm. Điều đó cho thấy gì, và không cho thấy gì?
 3. Hai nguyên tử đung đưa ngược chiều nhau. Tần số cho bạn biết điều gì mà khoảng cách không cho biết?
 4. Hãy nêu thêm một điều có thể giữ hai nguyên tử ở 292 pm mà không cần liên kết nào giữa chúng. Bạn sẽ thử điều đó thế nào?
 :::

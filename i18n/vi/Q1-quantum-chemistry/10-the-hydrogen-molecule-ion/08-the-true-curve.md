@@ -65,7 +65,7 @@ Bên trái: mười một năng lượng chính xác và đường cong của ha
 | 5,00 | 0,0171 | 0,439 | 0,442 |
 
 - **Đọc.** Đường cong cắt vạch ở giữa 2,25 và 4 bohr. (Chỗ chính xác là 2,70 bohr.) Ở 4 bohr, electron có *ít hơn* 0,06 hartree năng lượng chuyển động so với trong nguyên tử. Ở 1,5 bohr, nó có nhiều hơn 0,24.
-- **Các độ dốc tốt đến đâu?** Từ 1,5 bohr trở đi, chúng đúng trong vòng hai phần trăm hartree. Ở 1,25 bohr, đường cong cong nhiều đến mức hai điểm kề cho một độ dốc xấu.
+- **Các độ dốc tốt đến đâu?** Từ 1,5 bohr trở đi, chúng sai không quá 0,02 hartree. Ở 1,25 bohr, đường cong cong nhiều đến mức hai điểm kề cho một độ dốc xấu.
 - **Cái bẫy.** Định lí virial dành cho một hàm được tự chọn kích thước của mình. Các hàm giữ nguyên thì không được. Một cách làm đúng với đáp án chính xác có thể sai với một phỏng đoán, và không có gì trong con số báo cho bạn biết.
 
 **Bạn đã tìm thấy gì?** Bạn có một đường cong, đường của toàn bộ năng lượng. Các quy luật chuyển động của electron nằm ở bên trong nó, và chỉ cần một độ dốc là lấy chúng ra được. Chúng tôi không biết dụng cụ nào cho thấy động năng của một electron ở giữa hai proton cách nhau 1,5 bohr. Có định luật này thì bạn vẫn biết nó.

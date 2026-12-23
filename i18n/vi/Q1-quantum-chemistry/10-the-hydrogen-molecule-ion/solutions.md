@@ -73,7 +73,7 @@ Thêm hai bohr thì lần thứ nhất nó giảm 2,5 lần và lần thứ hai 
 1. $\ce{H2}$: 74 pm; 4,75 eV. $\ce{H2+}$: 106 pm; 2,79 eV. $\ce{Li2}$: 267 pm; 1,06 eV. $\ce{Li2^+}$: 311 pm; 1,30 eV.
 2. $2{,}79/4{,}75 = 0{,}59$. Đó là hơn một nửa, mặc dù một trong hai electron đã ra đi.
 3. $1{,}30/1{,}06 = 1{,}23$. Không, ở đây một electron giữ hai phần mạnh hơn hai electron. Hai electron đẩy nhau, và mỗi nguyên tử lithium còn có hai electron bên trong cần chỗ của chúng. Thêm nữa, nguyên tử lithium có một đám mây lớn và mềm, và điện tích của bạn nó kéo đám mây ấy sang. Vậy câu trên là một quy tắc kinh nghiệm cho hydrogen, chứ không phải là một định luật.
-4. Độ sâu nói việc chia tay tốn bao nhiêu. Nó không nói gì về chỗ của thung lũng. $\ce{Li2^+}$ sâu hơn *và* dài hơn.
+4. Độ sâu nói việc tách ra tốn bao nhiêu. Nó không nói gì về chỗ của thung lũng. $\ce{Li2^+}$ sâu hơn *và* dài hơn.
 :::
 
 ::: answer exr:ion-which-has-a-node
@@ -148,7 +148,7 @@ Chia cho $2 \pm 2S$ thì được 1 trong cả hai trường hợp. Với $1/\sq
 ::: solution exr:ion-jellyfish
 1. Hai hạt nhân dùng chung một electron, và nó ở giữa chúng thường xuyên hơn so với khi có hai nửa nguyên tử tách rời.
 2. *Đúng ở chính giữa.* Đám mây chính xác có 64 phần trăm ở giữa hai mặt phẳng, và 36 phần trăm ở ngoài. Những chỗ đặc nhất là ở hai proton. *Dán.* Khi liên kết bắt đầu, thế năng tăng và động năng giảm. Lực hút giữ vai chính về sau, khi hai nguyên tử co lại. *Giải phóng năng lượng được cất.* Năng lượng thoát ra khi liên kết được *tạo thành*. Làm gãy nó thì tốn 2,65 eV.
-3. Ví dụ: "Một electron thuộc về hai proton. Như thế rẻ hơn thuộc về một proton 2,65 eV, nên cả ba ở lại với nhau." (Có 23 chữ.)
+3. Ví dụ: "Một electron thuộc về hai proton. Như thế nó tốn ít hơn 2,65 eV so với khi chỉ thuộc về một proton, nên cả ba ở lại với nhau." (Có 29 chữ.)
 :::
 
 ## Cho một buổi tối dài
@@ -179,8 +179,8 @@ Một điện tích bằng 1 tạo ra điện trường nào ở khoảng cách 
 ::: solution exr:ion-far-away
 1. Điện trường của proton ở nguyên tử là $F = 1/R^2$. Vậy phần lợi là $\frac12 \times 4{,}5/R^4 = 2{,}25/R^4$. Ở khoảng cách này, lực đẩy của proton và lực hút của nguyên tử chưa nghiêng triệt tiêu nhau, vì nguyên tử trung hoà.
 2. Trung bình là −0,500240, nên phần lợi là 0,000240. Công thức cho $2{,}25/10^4 = 0{,}000225$. Nó nhỏ quá 6 phần trăm, vì ở 10 bohr điện trường không như nhau trên khắp nguyên tử.
-3. Một nửa khoảng cách giữa hai mức là $(0{,}500579 - 0{,}499901)/2 = 0{,}000339$. Vậy ở 10 bohr, việc dùng chung vẫn là phần lớn hơn.
-4. Trung bình được lợi 0,0000455, và công thức cho 0,0000444. Một nửa khoảng cách giữa hai mức chỉ là 0,0000034. Phần lợi nhờ dùng chung giảm như một hàm mũ, còn phần lợi nhờ nghiêng giảm như một luỹ thừa của $R$. Đi đủ xa thì luỹ thừa luôn luôn thắng. Khi ấy hai trạng thái có năng lượng gần như nhau, và đó là cái thung lũng nông trên đường cong phía trên ở gần 12,5 bohr.
+3. Một nửa khoảng chênh năng lượng giữa hai mức là $(0{,}500579 - 0{,}499901)/2 = 0{,}000339$. Vậy ở 10 bohr, việc dùng chung vẫn là phần lớn hơn.
+4. Trung bình được lợi 0,0000455, và công thức cho 0,0000444. Một nửa khoảng chênh năng lượng giữa hai mức chỉ là 0,0000034. Phần lợi nhờ dùng chung giảm như một hàm mũ, còn phần lợi nhờ nghiêng giảm như một luỹ thừa của $R$. Đi đủ xa thì luỹ thừa luôn luôn thắng. Khi ấy hai trạng thái có năng lượng gần như nhau, và đó là cái thung lũng nông trên đường cong phía trên ở gần 12,5 bohr.
 :::
 
 ::: answer exr:ion-let-them-lean
@@ -223,7 +223,7 @@ Với mỗi phép đo, hãy hỏi: câu chuyện nào *khác* cũng cho kết qu
 
 ::: solution exr:ion-one-electron-of-carbon
 1. Một khoảng cách gần 154 pm hợp với một liên kết có hai electron, và một khoảng cách từ 335 pm trở lên hợp với hai nguyên tử chỉ chạm vào nhau. Ở giữa hai số ấy thì nhiều điều đều có thể. Một phân tử cứng có thể giữ hai nguyên tử ở bất kì khoảng cách nào.
-2. Nó cho thấy có một electron không có bạn cặp. Nó không cho thấy electron ấy ở đâu. Electron có thể nằm ở một phần khác của phân tử.
+2. Nó cho thấy có một electron độc thân. Nó không cho thấy electron ấy ở đâu. Electron có thể nằm ở một phần khác của phân tử.
 3. Một liên kết kéo hai nguyên tử trở lại khi chúng đung đưa ra xa nhau. Độ mạnh của nó hiện ra trong tần số. Hai nguyên tử chỉ bị ép vào nhau thì có một tần số khác. Một phép tính có liên kết và một phép tính không có liên kết cho biết mỗi trường hợp phải có tần số nào.
 4. Khung có thể ép hai nguyên tử vào nhau, hoặc các phân tử bên cạnh trong tinh thể có thể làm thế. *Phép thử:* so với chính phân tử ấy trước khi một electron bị lấy ra, và sau khi *cả hai* electron đã đi. Nếu chỉ có cái khung quyết định thì ba khoảng cách sẽ bằng nhau. Phép thử thứ hai là một bản đồ mật độ tính ra được, có một cái đèo giữa hai nguyên tử.
 :::

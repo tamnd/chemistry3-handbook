@@ -24,7 +24,7 @@ Bạn cần @fig:ion-lab-sheet, một cây bút chì, giấy và một máy tín
 
 - **Mối nguy:** các bước không có mối nguy nào, vì bạn chỉ đọc, viết và tính.
 - **Mắt và tay:** không cần kính bảo hộ và găng tay.
-- **Đổ bỏ:** các tờ giấy bỏ vào chỗ gom giấy vụn.
+- **Vứt bỏ:** các tờ giấy bỏ vào chỗ gom giấy vụn.
 - **Nếu dù vậy vẫn có người bị thương:** hãy gọi số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::
@@ -59,7 +59,7 @@ Hãy tự đếm trước. Một chương trình đã đọc mật độ ở gi�
 
 *Phép đếm nói gì.* Chừng 0,51 phần của electron ở giữa hai mặt phẳng với hai nửa nguyên tử, và chừng 0,57 với tổng.
 
-*Nó tốt đến đâu?* Các giá trị đúng là 0,488 và 0,552 (@ex:ion-charge-between). Phép đếm quá cao 0,017 trong cả hai trường hợp. Mật độ cong đi ở bên trong một ô, và điểm giữa của ô không biết điều đó. Nhưng *hiệu số* là 0,064, và nó đúng đến chữ số cuối cùng. Khi hai phép đo có cùng một lỗi, hiệu số của chúng có thể tốt hơn từng phép đo. Khi bạn tự đọc các đường, sai số sẽ thêm vài phần trăm.
+*Nó tốt đến đâu?* Các giá trị đúng là 0,488 và 0,552 (@ex:ion-charge-between). Phép đếm quá cao 0,017 trong cả hai trường hợp. Mật độ cong đi ở bên trong một ô, và điểm giữa của ô không biết điều đó. Nhưng *hiệu số* là 0,064, và nó đúng đến chữ số cuối cùng. Khi hai phép đo có cùng một lỗi, hiệu số của chúng có thể tốt hơn từng phép đo. Khi bạn tự đọc các đường, sai số sẽ thêm vài phần trăm của một electron.
 
 *Hãy nhìn hàng 1.* Ô ở proton (ô 2) có ít hơn trong tổng so với trong hai nửa nguyên tử, còn ô ở chính giữa thì có nhiều hơn. Và hàng nào góp nhiều nhất vào kết quả? Đó là hàng 2 trên cả hai tờ, chứ không phải hàng nằm sát đường thẳng nối hai proton, nơi mật độ cao nhất. Cái vành nằm xa hơn thì dài hơn.
 

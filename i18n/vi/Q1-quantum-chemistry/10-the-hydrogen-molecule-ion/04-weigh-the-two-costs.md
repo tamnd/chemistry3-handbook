@@ -24,7 +24,7 @@ Hãy đi vào từ bên phải và đọc chậm.
 
 *Ở chỗ tốt nhất,* 2,00 bohr, mọi thứ ngược hẳn với lúc đầu. Động năng là 0,603 $E_\mathrm{h}$, so với 0,5 trong nguyên tử. Thế năng là −1,205, so với −1.
 
-Vậy đáp án cho phần dự đoán của chương này là "cao hơn". Nếu bạn đã nói "thấp hơn", bạn có cái mũi thính. Nó thấp hơn trên đoạn đầu của con đường, và chính đoạn ấy đưa hai nguyên tử lại với nhau.
+Vậy đáp án cho phần dự đoán của chương này là "cao hơn". Nếu bạn đã nói "thấp hơn", bạn đoán khá tinh. Nó thấp hơn trên đoạn đầu của con đường, và chính đoạn ấy đưa hai nguyên tử lại với nhau.
 
 ## Liên kết trong ba bước {#sec:ion-three-steps}
 
@@ -34,9 +34,9 @@ Một đường cong cho bạn biết điều gì xảy ra, chứ không cho bi�
 Ba bước ở 2 bohr. Trên: hàm được phép làm gì. Dưới: mỗi bước làm thay đổi động năng (đỏ), thế năng (lục) và tổng (đen) thế nào, tính bằng electronvolt.
 :::
 
-**Bước 1. Dùng chung.** Hai hàm giữ nguyên, và electron trải ra trên cả hai. Căn phòng của nó bây giờ lớn hơn, và phòng lớn hơn là phòng rẻ hơn. Trên đường thẳng giữa hai proton, tổng cũng phẳng hơn một nguyên tử, mà sóng phẳng thì có ít năng lượng chuyển động. Động năng giảm 3,10 eV. Thế năng *tăng* 1,63 eV, vì điện tích đã rời hai proton, như bạn đã thấy trên bản đồ. Cộng lại, electron được lợi 1,46 eV.
+**Bước 1. Dùng chung.** Hai hàm giữ nguyên, và electron trải ra trên cả hai. Căn phòng của nó bây giờ lớn hơn, và phòng lớn hơn là phòng rẻ hơn. Trên đường thẳng giữa hai proton, tổng cũng thoải hơn một nguyên tử, mà sóng thoải thì có ít năng lượng chuyển động. Động năng giảm 3,10 eV. Thế năng *tăng* 1,63 eV, vì điện tích đã rời hai proton, như bạn đã thấy trên bản đồ. Cộng lại, electron được lợi 1,46 eV.
 
-**Bước 2. Co lại.** Bây giờ electron có nhiều chỗ hơn mức có lợi cho nó. Mỗi nguyên tử trong cặp được phép nhỏ đi. Ta cho số mũ thay đổi, từ $\mathrm{e}^{-r}$ thành $\mathrm{e}^{-\zeta r}$, và lấy $\zeta$ tốt nhất theo nguyên lí biến phân. Nó là 1,24: cả hai nguyên tử co lại một phần năm. Đám mây trở về với hai proton và được nhiều lực hút của chúng, 6,36 eV. Căn phòng nhỏ hơn tốn 5,47 eV. Phần lợi là 0,89 eV.
+**Bước 2. Co lại.** Bây giờ electron có nhiều chỗ hơn mức có lợi cho nó. Mỗi nguyên tử trong cặp được phép nhỏ đi. Ta cho số mũ thay đổi, từ $\mathrm{e}^{-r}$ thành $\mathrm{e}^{-\zeta r}$, và lấy $\zeta$ tốt nhất theo nguyên lí biến phân. Nó là 1,24: cả hai nguyên tử co lại một phần năm. Đám mây trở về với hai proton và được lợi nhiều nhờ lực hút của chúng, 6,36 eV. Căn phòng nhỏ hơn tốn 5,47 eV. Phần lợi là 0,89 eV.
 
 **Bước 3. Định hình.** Cuối cùng, hàm được lấy bất kì hình dạng nào mà phương trình sóng muốn cho nó. Từ mỗi proton, nó nghiêng về phía proton kia. Phần lợi là 0,44 eV, và tổng của ba bước là 2,79 eV, độ sâu của đường cong chính xác.
 
@@ -63,7 +63,7 @@ $$ E(\zeta) = \zeta^2E_\mathrm{k} + \zeta E_\mathrm{p} \quad\text{ở khoảng c
 
 *Kích thước tốt nhất.* Độ dốc theo $\zeta$ bằng 0 ở $\zeta = -E_\mathrm{p}/(2E_\mathrm{k})$, và ở đó $E = -E_\mathrm{p}^2/(4E_\mathrm{k})$.
 
-*Đặt số vào.* Ở 2,48 bohr, các hàm giữ nguyên có $E_\mathrm{k}$ = 0,3827 và $E_\mathrm{p}$ = −0,9476 $E_\mathrm{h}$. Vậy
+*Thay số vào.* Ở 2,48 bohr, các hàm giữ nguyên có $E_\mathrm{k}$ = 0,3827 và $E_\mathrm{p}$ = −0,9476 $E_\mathrm{h}$. Vậy
 $$ \zeta = \frac{\qty{0.9476}{}}{2 \times \qty{0.3827}{}} = \qty{1.238}{}, \qquad E = -\frac{\qty{0.9476}{}^2}{4 \times \qty{0.3827}{}} = \qty{-0.5866}{}\,E_\mathrm{h}, $$
 ở khoảng cách $2{,}48/1{,}238 = 2{,}003$ bohr.
 
