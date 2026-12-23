@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o2-01-check-name-the-moves from figs/O2/o2-01-check-name-the-moves.py, function three; fig:mov-check-name -->
-<metadata id="m3-figure">{"name": "o2-01-check-name-the-moves", "source": "figs/O2/o2-01-check-name-the-moves.py", "function": "three", "labels": ["fig:mov-check-name"], "sha256": "ab452cff13b8930b51fc5cd5580904a147987d9f6226db48687bad860f8b3d32", "kind": "mechanism", "alt": "Three reactions. 1: methyl acetate and ammonia give acetamide and methanol. 2: pentan-3-one and a hydride ion, then water, give pentan-3-ol. 3: ethanal and methanal with a base give 3-hydroxypropanal."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-check-name-the-moves", "source": "figs/O2/o2-01-check-name-the-moves.py", "function": "three", "labels": ["fig:mov-check-name"], "sha256": "2432286722939a083f9cf9345a52155f6e1d328351c572a06c0dec78359c18bb", "kind": "mechanism", "alt": "Three reactions. 1: methyl acetate and ammonia give acetamide and methanol. 2: pentan-3-one and a hydride ion, then water, give pentan-3-ol. 3: ethanal and methanal with a base give 3-hydroxypropanal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

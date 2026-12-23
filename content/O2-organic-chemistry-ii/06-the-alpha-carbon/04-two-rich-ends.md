@@ -44,7 +44,7 @@ Ketone, enol and enolate are the corners of a triangle. If you know two sides, y
 
 ## A partner that is a carbon atom {#sec:alp-carbon-partner}
 
-Now let a carbon atom be the partner, for example that of C=O in methanal, or the carbon atom of bromoethane. @fig:alp-at-c-at-o has both products.
+Now let a carbon atom be the partner, for example that of C=O in methanal, or the carbon atom of bromoethane. Bromoethane is a liquid that catches fire easily, is harmful when it is breathed in or swallowed, and is suspected of causing cancer [@pubchem2026], so it is a substance for trained people. @fig:alp-at-c-at-o has both products.
 
 ::: figure fig:alp-at-c-at-o {fig=o2-06-at-carbon-at-oxygen width=1}
 One enolate, one partner R, two products. Above, the new bond is at the alpha carbon, and C=O is back. Below, it is at oxygen, and C=C stays.
@@ -98,5 +98,5 @@ So the base does two things. It decides *how much* enolate there is, and with a 
 :::
 
 ::: figure fig:alp-check-attack {fig=o2-06-check-where-it-attacks width=1}
-Three enolates, each with a partner, for @chk:alp-where.
+Three enolates, each with a partner, for @chk:alp-where. The partners stay on paper: bromoethane has its warning above, and bromomethane is a gas that is toxic to breathe [@pubchem2026].
 :::

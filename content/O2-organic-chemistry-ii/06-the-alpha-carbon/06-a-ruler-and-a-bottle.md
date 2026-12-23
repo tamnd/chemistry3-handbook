@@ -60,7 +60,7 @@ The two strips. The arrow stands at 15.9, the number of ethanol, so the ruler is
 
 You need the two tables, a pencil and a calculator. Nothing is mixed or opened.
 
-**The first tube.** It holds ethyl 3-oxobutanoate in $\ce{CDCl3}$ at 25 °C. The spectrum is an open record [@bmrb2026]. We added up the areas from the file and set that of the keto $\ce{CH2}$ to 2.00. (The record names the sodium salt as the product in the bottle. The lines are those of the free ester.)
+**The first tube.** It holds ethyl 3-oxobutanoate in $\ce{CDCl3}$ at 25 °C. The spectrum was measured at 500 MHz and is an open record [@bmrb2026]. We added up the areas from the file and set that of the keto $\ce{CH2}$ to 2.00. (The record names the sodium salt as the product in the bottle. The lines are those of the free ester.)
 
 | Shift in ppm | Which H | Form | H atoms | Area |
 | ------------ | ---------------------------- | -------- | ------- | ------ |
@@ -71,15 +71,13 @@ You need the two tables, a pencil and a calculator. Nothing is mixed or opened.
 | 2.28 | $\ce{CH3}$ beside C=O | keto | 3 | 2.79 |
 | 1.96 | $\ce{CH3}$ at C=C | enol | 3 | 0.269 |
 
-Table: The proton spectrum of ethyl 3-oxobutanoate, 500 MHz. {#tbl:alp-tube-one}
-
 1. Divide each area by its number of H atoms. Which lines tell of the enol, and which of the keto form?
 2. Compute the share of enol from the CH at 4.98 and the $\ce{CH2}$ at 3.46.
 3. Compute it again from the OH and the same $\ce{CH2}$, and then from the two $\ce{CH3}$ lines.
 4. A friend has another way. The $\ce{OCH2}$ counts *all* molecules, and the $\ce{CH2}$ at 3.46 counts the keto form. So the enol is the difference. Compute the share in this way.
 5. Which of the four results do you trust least? Look at the areas that should be equal and are not.
 
-**The second tube.** For pentane-2,4-dione there is an open picture of a spectrum at 300 MHz [@commonsacac2020]. We could read only the *heights* of the lines from it, in units of its own.
+**The second tube.** For pentane-2,4-dione there is an open picture of a spectrum at 300 MHz [@commonsacac2020]. We could read only the *heights* of the lines from it, in units of its own. The page of the picture does not name the solvent.
 
 | Shift in ppm | Which H | Form | H atoms | Height |
 | ------------ | ---------------------------- | -------- | ------- | ------ |
@@ -87,8 +85,6 @@ Table: The proton spectrum of ethyl 3-oxobutanoate, 500 MHz. {#tbl:alp-tube-one}
 | 3.40 | $\ce{CH2}$ between two C=O | keto | 2 | 11.0 |
 | 2.01 | two $\ce{CH3}$ beside C=O | keto | 6 | 36.3 |
 | 1.82 | two $\ce{CH3}$ | enol | 6 | 95.7 |
-
-Table: Heights in a proton spectrum of pentane-2,4-dione. The page of the picture does not name the solvent. {#tbl:alp-tube-two}
 
 6. Use the heights as if they were areas. Compute the share of enol from the CH and the $\ce{CH2}$, and then from the $\ce{CH3}$ lines.
 7. The table of @sec:alp-ring-of-hydrogen has 85 % in $\ce{CDCl3}$. Which pair of lines comes nearer? Why can a height mislead where an area does not?

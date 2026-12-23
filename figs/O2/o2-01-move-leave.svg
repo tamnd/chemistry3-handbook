@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="113.12pt" viewBox="0 0 386.72 113.12">
 <!-- figure o2-01-move-leave from figs/O2/o2-01-move-leave.py, function step; fig:mov-leave -->
-<metadata id="m3-figure">{"name": "o2-01-move-leave", "source": "figs/O2/o2-01-move-leave.py", "function": "step", "labels": ["fig:mov-leave"], "sha256": "113597ff462de69f087a532fdefc53135d36e36c89abf80dde8736e50f1b65c6", "kind": "mechanism", "alt": "A carbon atom with four single bonds, to a CH3 group, to OH, to an oxygen atom with a minus and to an OCH3 group in brown. One curved arrow goes from a lone pair of the oxygen atom with the minus into its bond to carbon, a second one from the bond to OCH3 to the oxygen atom of this group. The arrow with the letter L leads to acetic acid and a methoxide ion."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-move-leave", "source": "figs/O2/o2-01-move-leave.py", "function": "step", "labels": ["fig:mov-leave"], "sha256": "327788331b51b9a2611e9668d6f6bd4e18b4d6834448bf8d3178016e9dfbe41e", "kind": "mechanism", "alt": "A carbon atom with four single bonds, to a CH3 group, to OH, to an oxygen atom with a minus and to an OCH3 group in brown. One curved arrow goes from a lone pair of the oxygen atom with the minus into its bond to carbon, a second one from the bond to OCH3 to the oxygen atom of this group. The arrow with the letter L leads to acetic acid and a methoxide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

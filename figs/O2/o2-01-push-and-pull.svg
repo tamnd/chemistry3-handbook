@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure o2-01-push-and-pull from figs/O2/o2-01-push-and-pull.py, function sort; fig:mov-push-pull -->
-<metadata id="m3-figure">{"name": "o2-01-push-and-pull", "source": "figs/O2/o2-01-push-and-pull.py", "function": "sort", "labels": ["fig:mov-push-pull"], "sha256": "929c4f12f5ef4f9d4a0d2437364c6e5a2f228177954429e956d2b5cb4ce42f02", "kind": "mechanism", "alt": "Seven groups C=O with different neighbours. On the left, under the word push, a blue arrow points from the neighbour to carbon, thin for a carbon group R, a little thicker for SR, thicker for OR, thick for NH2 and thickest for O with a minus. On the right, under the word pull, a brown arrow points from carbon to a second C=O group and to Cl."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-push-and-pull", "source": "figs/O2/o2-01-push-and-pull.py", "function": "sort", "labels": ["fig:mov-push-pull"], "sha256": "ef69ea6f1e28258c152b960ca48382c50bec77823b50961d3dda1929e0588c8e", "kind": "mechanism", "alt": "Seven groups C=O with different neighbours. On the left, under the word push, a blue arrow points from the neighbour to carbon, thin for a carbon group R, a little thicker for SR, thicker for OR, thick for NH2 and thickest for O with a minus. On the right, under the word pull, a brown arrow points from carbon to a second C=O group and to Cl."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

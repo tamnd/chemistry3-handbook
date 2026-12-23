@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o2-01-readiness-line from figs/O2/o2-01-readiness-line.py, function line; fig:mov-line -->
-<metadata id="m3-figure">{"name": "o2-01-readiness-line", "source": "figs/O2/o2-01-readiness-line.py", "function": "line", "labels": ["fig:mov-line"], "sha256": "a8c17cddd28098cb1a00ffe3fb5dee93f9730c72cabe71078d7ff80598a30765", "kind": "mechanism", "alt": "A long arrow from ready on the left to patient on the right. On it stand seven compounds: an acyl chloride with R, methanal, an aldehyde, a ketone, an ester, an amide and a carboxylate ion. Under each one is its reason: Cl pulls, only H, one alkyl group, two alkyl groups, O pushes, N pushes more, a whole minus. A bracket joins the first two."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-readiness-line", "source": "figs/O2/o2-01-readiness-line.py", "function": "line", "labels": ["fig:mov-line"], "sha256": "3b8a6784f96af8e16989d14f28909f9032b9786791cc42f272866739b1f9380a", "kind": "mechanism", "alt": "A long arrow from ready on the left to patient on the right. On it stand seven compounds: an acyl chloride with R, methanal, an aldehyde, a ketone, an ester, an amide and a carboxylate ion. Under each one is its reason: Cl pulls, only H, one alkyl group, two alkyl groups, O pushes, N pushes more, a whole minus. A bracket joins the first two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

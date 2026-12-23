@@ -6,7 +6,7 @@ You can make an enolate on paper, and you know its rich end. Now let it work. In
 
 ## A chain grows {#sec:alp-chain-grows}
 
-Take a molecule with a C−H between two C=O groups, methyl 3-oxobutanoate. An alkoxide is enough to turn nearly all of it into its enolate (@sec:alp-two-acids). The enolate meets bromoethane. This is a liquid that catches fire easily, is harmful when it is breathed in or swallowed, and is suspected of causing cancer [@pubchem2026], so it is a substance for trained people. @fig:alp-chain has the two moves.
+Take a molecule with a C−H between two C=O groups, methyl 3-oxobutanoate. An alkoxide is enough to turn nearly all of it into its enolate (@sec:alp-two-acids). The enolate meets bromoethane, the substance for trained people from @sec:alp-carbon-partner. @fig:alp-chain has the two moves.
 
 ::: figure fig:alp-chain {fig=o2-06-carbon-chain-grows width=1}
 H, then E. The base takes the proton between the two C=O groups. Then the alpha carbon gives a pair to the carbon atom of bromoethane, and bromide leaves.
@@ -77,7 +77,7 @@ Follow the pair of the C−C bond that breaks. It moves in between the alpha car
 *Check.* Ten half-lives make $1/1024$, about one in a thousand. A third of one more makes it a little less. (The ion of the acid lasts longer. Its half-life is 130 hours, 56 times as much, for it has no proton to give to the ketone.)
 :::
 
-This happens in you. The liver makes 3-oxobutanoic acid from fat, mostly in the form of its ion. A small part falls apart, and the acetone leaves with the breath. A little of it is in everybody's breath, about 1 to 3 mg in a day [@wikipediaacetone2026]. It is a normal thing and no sign of an illness.
+This happens in you. The liver makes 3-oxobutanoic acid from fat, mostly in the form of its ion. A small part falls apart, and the acetone leaves with the breath. A little of it is in everybody's breath, about 1 to 3 mg in a day [@wikipediaacetone2026].
 
 ## One idea in four coats {#sec:alp-one-idea}
 
