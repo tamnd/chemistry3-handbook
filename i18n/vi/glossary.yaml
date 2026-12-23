@@ -1086,6 +1086,58 @@ entries:
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: ester
+    vi: ester
+    home: P2
+    source: GDPT 2018
+  - en: reversible reaction
+    vi: phản ứng thuận nghịch
+    home: P2
+    source: GDPT 2018
+  - en: dynamic equilibrium
+    vi: cân bằng động
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: partial pressure
+    vi: áp suất riêng phần
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: reaction quotient
+    vi: thương số phản ứng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: law of mass action
+    vi: định luật tác dụng khối lượng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ICE table
+    vi: bảng ICE
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: halving method
+    vi: phương pháp chia đôi
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: degree of dissociation
+    vi: độ phân li
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Le Chatelier's principle
+    vi: nguyên lí chuyển dịch cân bằng Le Chatelier
+    home: P2
+    source: GDPT 2018
+  - en: van 't Hoff equation
+    vi: phương trình van 't Hoff
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: oxonium ion
     vi: ion oxonium
     home: P2
