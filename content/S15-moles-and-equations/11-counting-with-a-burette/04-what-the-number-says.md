@@ -51,7 +51,7 @@ And if the flask was still wet with water, before the vinegar went in? Think abo
 A titration counts each H⁺ that an OH⁻ can take. It does not ask where the H⁺ came from.
 
 ::: figure fig:bur-counts-all-acids {fig=s15-11-counts-all-acids width=1}
-Six molecules of acetic acid and one molecule of citric acid, the acid of lemons. A molecule of citric acid gives three H⁺. So the titration counts nine, and a reader who thinks of vinegar only would say nine molecules of acetic acid.
+Six molecules of acetic acid and one molecule of citric acid, the acid of lemons. Each H⁺ that can go is drawn as a ball. A molecule of citric acid gives three H⁺. So the titration counts nine, and a reader who thinks of vinegar only would say nine molecules of acetic acid.
 :::
 
 If somebody has put some lemon juice into the vinegar, the titration counts its acid too. The number is right, but the name on it is wrong. So a chemist says: "The acid in this bottle is as much as 5.1 g of acetic acid in 100 mL."

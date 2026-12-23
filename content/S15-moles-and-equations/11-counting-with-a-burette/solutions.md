@@ -189,7 +189,7 @@ Hint: cover the dot that lies far out, and look at the heap.
 
 (a) The dot at 6.2 lies far from all the others. Ask this pupil for the readings. Perhaps the flask was strongly pink, or a reading was wrong by 1 mL.
 
-(b) Ten results lie at or below 5.0 g and the other ten lie at or above it, so the middle is 5.0 g. The mean of all twenty is 5.06 g. Without the far one it is 4.99 g. The middle does not care about one far dot, and the mean does.
+(b) In order of size, the tenth and the eleventh result are both 5.0 g, so the middle is 5.0 g. The mean of all twenty is 5.06 g. Without the far one it is 4.99 g. The middle does not care about one far dot, and the mean does.
 
 (c) The heap stands around 5 g, so the label is right as far as one digit can say.
 

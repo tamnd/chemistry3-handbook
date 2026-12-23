@@ -16,8 +16,8 @@ The tube in @fig:bur-parts-of-a-burette is a *burette*. It has the known solutio
 
 The scale stands on its head. Zero is at the top, and 50 mL is at the bottom. When liquid leaves the tube, the level sinks, and the number grows.
 
-::: figure fig:bur-burette-in-a-school {fig=s15-11-burette-in-a-school width=0.62}
-A real burette, seen from near. Each small line is one tenth of a millilitre.
+::: figure fig:bur-water-in-a-burette {fig=s15-11-water-in-a-burette width=0.62}
+Water in a real burette, seen from near. Each small line is one tenth of a millilitre. The lowest point of the water is a hair above the line for 21. The person who took the photograph read 21.00 mL, and 20.95 mL would be as good. Photograph: Akaniji, CC BY-SA 3.0.
 :::
 
 You look at burettes in this chapter, and you read them on paper. The solution of NaOH in such a tube destroys skin and eyes. So a titration with it belongs into a school, with a teacher (@sec:bur-school). At home you count with baking soda (@lab:bur-spoon-titration).
@@ -40,7 +40,7 @@ One level and three eyes. Only the eye at the height of the liquid reads the rig
 
 How large is the slip? Take the eye 10 cm too high, as in @fig:bur-raise-your-eye. The line of sight crosses the scale about 0.18 cm above the curve. On this tube 1 cm of height is about 0.95 mL, so the reading is 0.17 mL too small. This is more than three drops.
 
-So bring your eye to the level, each time. On many burettes the long lines go around the whole tube. When the front and the back of such a ring become one line, your eye is right.
+So bring your eye to the level, each time. On many burettes the long lines go around the whole tube. When the front and the back of such a ring become one line, your eye is right. In @fig:bur-water-in-a-burette the camera was right for the ring at 21. The rings at 20 and 22 look like bows.
 
 ## Between two lines {#sec:bur-between-lines}
 
@@ -75,10 +75,10 @@ What if somebody reads both times with the eye too high? Then both numbers are t
 How pink is pink enough? As little as you can see.
 
 ::: figure fig:bur-pink-that-stays {fig=s15-11-pink-that-stays width=0.62}
-The end of a titration with phenolphthalein. A faint pink is enough. A strong pink says that too much has run in.
+The end of a titration. The person who took this photograph calls the pink faint, and even less of it is enough. Photograph: Aya Taj al-Din, CC BY-SA 4.0.
 :::
 
-A strong pink looks better, but it is wrong. It means that several drops too many are in the flask. They count acid that was never there.
+A strong pink looks better, but it says that too much has run in. It means that several drops too many are in the flask. They count acid that was never there.
 
 After some minutes the faint pink fades again, also when you did everything right. Carbon dioxide from the air dissolves in the water and takes the last OH⁻ away [@wikipediaphenolphthalein2026]. So people wait only about half a minute. If the pink is still there after that, the point counts.
 
