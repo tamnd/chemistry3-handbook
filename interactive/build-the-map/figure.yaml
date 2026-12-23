@@ -39,7 +39,7 @@ checks:
   - in: {point: 1, height: 0}
     out: {slope: 0, need: 1.6296, say: low}
   - in: {point: 2, height: 5}
-    out: {slope: 1.6852, need: 1.6734, say: hit}
+    out: {slope: 1.6852, need: 1.67345, say: hit}
   - in: {point: 0, height: -1.35}
     out: {slope: 1.35, need: 1.3601, say: hit}
   - in: {point: 4, height: 11}

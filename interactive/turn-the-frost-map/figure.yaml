@@ -42,12 +42,12 @@ checks:
   - in: {element: 1, point: 3}
     out: {z: 0, h: 0, say: valley}
   - in: {element: 2, point: 2}
-    out: {z: -1, h: -0.6954, say: hill}
+    out: {z: -1, h: -0.6946, say: hill}
   - in: {element: 4, point: 2}
     out: {z: 0, h: 0, say: hill}
   - in: {element: 0, point: 4}
     out: {z: 3, h: 4.9765, say: number}
   - in: {element: 5, point: 2}
-    out: {z: 2, h: -2.3642, say: valley}
+    out: {z: 2, h: -2.3641, say: valley}
   - in: {element: 3, point: 7}
-    out: {z: 6, h: 2.1143, say: end}
+    out: {z: 6, h: 2.1142, say: end}

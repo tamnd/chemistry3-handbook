@@ -31,6 +31,6 @@ checks:
   - in: {ph: 0}
     out: {right: 1.6296, left: 1.3601, say: valley}
   - in: {ph: 14}
-    out: {right: 0.4198, left: 1.3601, say: hill}
+    out: {right: 0.41982, left: 1.3601, say: hill}
   - in: {ph: 7}
-    out: {right: 1.2155, left: 1.3601, say: hill}
+    out: {right: 1.21548, left: 1.3601, say: hill}

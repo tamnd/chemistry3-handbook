@@ -40,10 +40,10 @@ say:
 # From a second program (Python, over the data set). By hand for ClO3- to Cl2: 2 x 1.157 + 2 x 1.673 + 1.630 = 7.290, and 7.290/5 = 1.458.
 checks:
   - in: {from: 1, skip: 2}
-    out: {electrons: 5, sum: 7.2906, mean: 1.4581, say: skipped}
+    out: {electrons: 5, sum: 7.2906, mean: 1.45812, say: skipped}
   - in: {from: 0, skip: 4}
-    out: {electrons: 8, sum: 11.1025, mean: 1.3878, say: skipped}
+    out: {electrons: 8, sum: 11.1025, mean: 1.3878125, say: skipped}
   - in: {from: 3, skip: 0}
     out: {electrons: 1, sum: 1.6296, mean: 1.6296, say: one}
   - in: {from: 3, skip: 4}
-    out: {electrons: 2, sum: 2.9897, mean: 1.4949, say: end}
+    out: {electrons: 2, sum: 2.9897, mean: 1.49485, say: end}
