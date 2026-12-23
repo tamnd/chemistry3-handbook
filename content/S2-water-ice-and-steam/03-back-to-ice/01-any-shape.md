@@ -7,7 +7,7 @@ What shape is water? Mai wants to find out.
 She pours a small cup of water into a bowl. From the bowl it goes into a long box. From the box it goes into a tall jug.
 
 ::: figure fig:bck-one-cup-three-pots {fig=s2-03-one-cup-three-pots width=1}
-The same water in a bowl, a box and a jug.
+The same water in a cup, a bowl, a box and a jug.
 :::
 
 In the bowl the water is round. In the box it is long. In the jug it is tall.

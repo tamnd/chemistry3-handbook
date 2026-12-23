@@ -10,21 +10,21 @@ Now you can test it. The same cup of water goes into three pots, and a night goe
 
 ::: safety {}
 
-This box is for the adult. No person has tested this lab yet, so try it first without the child. The sizes and times for the ice are our own judgement and come from no source.
+This box is for the adult. No person has tested this lab yet, so try it first without the child. The sizes and times for the ice are our own judgement.
 
-- **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here before you start: ______. A child who chokes or cannot breathe needs the emergency number at once [@poisoncontrolfirstaid2026].
+- **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here first: ______. A child who chokes or cannot breathe needs the emergency number at once [@poisoncontrolfirstaid2026].
 - **Stay:** you are in arm's reach from the first step to the last. No child under six is in the room.
-- **The pots:** take three small plastic boxes that may go into a freezer. They are open at the top. The water in each one is at least 3 cm deep, and the box is at most three quarters full. Nothing closed and no glass goes into the freezer, because ice needs more room than its water and can burst it. No glove and no balloon is a pot for ice.
-- **The freezer is yours:** only you open it, put things in and take things out. The child does not reach into it.
+- **The pots:** take three small plastic boxes that may go into a freezer. They are open at the top. The water in each one is at least 3 cm deep, and the box is at most three quarters full. Nothing closed and no glass goes into the freezer, because ice needs more room than its water and can burst it.
+- **The freezer is yours:** only you open it, put things in and take things out.
 - **Ice that sticks:** ice straight from the freezer can stick to skin. Each block waits on the plate until its surface is wet, before a child comes near it.
 - **Cold fingers:** the child looks first. Then one touch with dry fingers, while you count to three, and no second touch before the fingers are warm. When a finger is numb or hurts, stop and warm it in your hands, and do not rub it. Skin that looks frozen and feels hard needs a hospital at once [@nhsfrostbite2026]. A child with a skin illness that cold makes worse only looks.
 - **Large blocks only:** a small piece of ice can close the windpipe of a child. Each block is at least as large as the closed fist of the child, and nobody puts ice near the mouth. When a block breaks, it goes into the sink at once, and only you touch the pieces.
-- **If a child chokes on something** (over one year of age): when it coughs loudly, let it cough and stay with it. When the cough is silent or the child cannot breathe in, shout for help. Give up to five blows with the heel of your hand on the back between the shoulder blades. When this does not help, give up to five abdominal thrusts, and go on in turn. Do not poke in the mouth with your fingers. Call the emergency number when the thing does not come out, and go on until help is there. When the child is unconscious, call at once and start resuscitation. A doctor looks at the child also when the thing is out [@nhschoking2026].
+- **When a child over one year chokes:** when it coughs loudly, let it cough and stay. When the cough is silent or it cannot breathe in, shout for help. Give up to five blows with the heel of your hand between the shoulder blades. When this does not help, give up to five abdominal thrusts, and go on in turn. Do not poke in the mouth. Call the emergency number when the thing does not come out. When the child is unconscious, call at once and start resuscitation. A doctor looks at the child also when the thing is out [@nhschoking2026].
 - **While the ice waits:** it stands high up and far back, where no child can reach it, or you stay in the room the whole time.
 - **The end of the ice:** all blocks go into the sink after one hour at the latest, and earlier when one looks smaller than half of what it was.
 - **The floor:** wipe up each drop on the table and on the floor at once, because a wet floor is slippery.
 - **The place:** the table stands away from sockets, lamps, phones and heaters, because water and electricity together are a danger.
-- **Safety glasses:** nobody needs them, because nothing splashes or flies. Nobody hits the ice.
+- **Safety glasses:** nobody needs them, because nothing splashes or flies, and nobody hits the ice.
 - **Throw away:** the ice and the water go into the sink. Nobody drinks the water or eats the ice.
 - **At the end:** everybody washes and dries the hands.
 
