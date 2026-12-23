@@ -1,1 +1,1 @@
-- Changed: O1 front and back matter: seven tables have wider columns for their long words, the self-test ends in one paragraph, and the way from an alkene to an epoxide in the table of ways names bromine and water, then a base, as Chapter 13 tells it.
+- Changed: O1 front and back matter: thirteen tables have wider columns for their long words, the self-test ends in one paragraph, and the way from an alkene to an epoxide in the table of ways names bromine and water, then a base, as Chapter 13 tells it.

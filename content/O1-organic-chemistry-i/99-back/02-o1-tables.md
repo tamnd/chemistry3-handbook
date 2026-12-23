@@ -9,7 +9,7 @@ The numbers that the volume uses again and again, in one place, and then its rul
 The strength of an acid is its p$K_\mathrm{a}$ in water at 25 °C. A smaller number means a stronger acid, and one unit is a factor of ten (@sec:whe-meaning). The last column says how sure the value is. A value without a word comes from the table of the IUPAC data [@iupac2026] or from Volume P2, and the experts call it reliable or approximate, or they did not judge it. *Uncertain* is their own word. *Estimate* means that water cannot show the value at all: it comes from other solvents, and other books print other numbers [@libretextsalkynes2026].
 
 | Acid | Formula | p$K_\mathrm{a}$ | How sure |
-| ---------------- | --------- | --- | --- |
+| ---------------- | ---------- | ------- | ---------- |
 | hydrogen chloride | $\ce{HCl}$ | −7.0 | estimate |
 | hydronium ion | $\ce{H3O+}$ | 0.0 |  |
 | trichloroethanoic acid | $\ce{CCl3COOH}$ | 0.51 |  |
@@ -56,7 +56,7 @@ A bond in a table can mean two things. The first table has *means*: the energy o
 | Si−H | 323 | N≡N | 945 |
 
 | One definite bond | kJ/mol | One definite bond | kJ/mol |
-| ------------------ | --- | ------------------ | --- |
+| ------------------ | -------- | ------------------ | ---------- |
 | CH₃−H in methane | 439 | H−F | 570 |
 | primary C−H, in ethane | 423 | H−Cl | 432 |
 | secondary C−H, in propane | 413 | H−Br | 366 |
@@ -145,7 +145,7 @@ The share of alkene with much ethoxide in ethanol at 55 °C is 1 percent for bro
 An order is a summary of measurements. It holds for like cases, and each row names the section that says where it stops.
 
 | What | From the best to the worst | Read |
-| ------------ | ------------------------------------ | --- |
+| ------------ | ---------------------------------- | ------------- |
 | carbocations | tertiary, secondary, primary, methyl; a double bond, a benzene ring or an oxygen atom with a lone pair beside the plus helps more than an alkyl group | @sec:hil-two-measurements |
 | radicals | the same order, with smaller steps | @sec:rad-weakest |
 | carbanions | methyl, primary, secondary, tertiary: the order turns round | @sec:hil-radicals-and-anions |
@@ -174,7 +174,7 @@ An order is a summary of measurements. It holds for like cases, and each row nam
 Chapter 14 draws these ways as a map (@sec:map-ways). A way is not a recipe. The last column is the section where you find the hill, the arrows and the limits.
 
 | Way | From | Partner | To | Read |
-| --- | --- | ------------ | ------------ | --- |
+| ------ | ------------ | ------------------ | -------------- | ------------- |
 | 1 | alkane | bromine and light | haloalkane | @sec:rad-hasty |
 | 2 | alkene | a hydrogen halide | haloalkane | @sec:alk-two-cations |
 | 3 | alkene | hydrogen bromide and a radical | haloalkane | @sec:rad-bromine-first |
@@ -219,7 +219,7 @@ Look for these five in your own drawings, in this order. @sec:psh-refuse shows e
 Many readers come with one of these sentences in their head. Each of them stands here as people say it, so none of them is true. The box in the last column has the evidence against it.
 
 | Chapter | The sentence | Read |
-| -------- | ---------------------------------- | ------------------ |
+| -------- | ------------------------------- | ---------------------- |
 | 1 | Natural is safe, and made is dangerous. | @mis:car-natural-safe |
 |  | One formula is one substance. | @mis:car-one-formula |
 |  | What burns well falls apart by itself. | @mis:car-burns-falls |
@@ -276,7 +276,7 @@ Many readers come with one of these sentences in their head. Each of them stands
 The names stand in the order of the years. The list has the people that this volume speaks of, and it is not a history of the field. Many who did the work are not in our sources.
 
 | Year | Who | What | Read |
-| --- | ------------ | ------------------------------------ | --- |
+| ------ | -------------- | ------------------------------ | ------------- |
 | 1815 | Jean-Baptiste Biot | found that liquids of living nature turn plane light | @sec:mir-fence |
 | 1828 | Friedrich Wöhler | made urea with no kidney | @sec:car-letter |
 | 1845 | Hermann Kolbe | made acetic acid from carbon disulfide | @sec:car-myth |
