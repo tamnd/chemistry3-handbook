@@ -1,0 +1,27 @@
+key: saunois2025
+type: article
+authors:
+  - "Marielle Saunois"
+  - "Adrien Martinez"
+  - "Benjamin Poulter"
+  - "Zhen Zhang"
+  - "Peter A. Raymond"
+  - "Pierre A. G. Regnier"
+  - "Josep G. Canadell"
+  - "Robert B. Jackson"
+  - "Prabir Kumar Patra"
+  - "Philippe Bousquet"
+  - "Philippe Ciais"
+  - "Ed J. Dlugokencky"
+  - "and others"
+title: "Global Methane Budget 2000-2020"
+journal: "Earth System Science Data"
+volume: "17"
+number: "5"
+year: 2025
+pages: "1873-1958"
+doi: "10.5194/essd-17-1873-2025"
+open: true
+note: "Read in parts: the abstract, Table 3, and the sections on the sinks, on the residence time and on the gap between the two ways. Licence CC BY 4.0. Table 3 is in data/E2/methane-budget."
+uses:
+  E2/01: "The sources and sinks of methane for 2010 to 2019 from below and from above, with their ranges, the number of 2.75 Tg for 1 ppb, and the time of about 12 years after which an extra tonne has faded."

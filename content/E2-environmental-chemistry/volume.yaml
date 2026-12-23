@@ -14,7 +14,7 @@ units: SI
 lean_lib: E2
 status: draft                    # the frame of the volume; the chapters come one by one
 chapters:
-  - 01-where-does-it-go
+  - 01-where-it-goes
   - 02-will-it-move-will-it-last
   - 03-the-air-we-have
   - 04-the-ozone-layer

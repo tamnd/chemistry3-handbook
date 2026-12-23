@@ -222,7 +222,7 @@
     vi: mô hình hộp
   forms:
     en: [box models]
-  home: E2/01-where-does-it-go
+  home: E2/01-where-it-goes/01-boxes-and-arrows
   prerequisites: [conservation-of-mass]
 - id: residence-time
   term:
@@ -230,7 +230,7 @@
     vi: thời gian lưu
   forms:
     en: [residence times]
-  home: E2/01-where-does-it-go
+  home: E2/01-where-it-goes/02-store-and-flow
   prerequisites: [box-model, half-life]
 - id: mixing-ratio
   term:
@@ -238,7 +238,7 @@
     vi: tỉ lệ mol trong không khí
   forms:
     en: [shares of molecules in air, mixing ratio, mixing ratios]
-  home: E2/01-where-does-it-go
+  home: E2/01-where-it-goes/01-boxes-and-arrows
   prerequisites: [mixture, molecule]
 - id: octanol-water-ratio
   term:
