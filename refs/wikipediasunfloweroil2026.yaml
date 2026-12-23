@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Sunflower_oil
 accessed: 2026-12-23
 open: true
 note: "The shares of the fatty acids in the kinds of sunflower oil."
+uses:
+  O1/12: "The share of linoleic acid in the usual sunflower oil, more than half."
