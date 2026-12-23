@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.94pt" height="115.27pt" viewBox="0 0 358.94 115.27">
 <!-- figure s15-08-side-product from figs/S15/s15-08-side-product.py, function f; fig:yld-side-product -->
-<metadata id="m3-figure">{"name": "s15-08-side-product", "source": "figs/S15/s15-08-side-product.py", "function": "f", "labels": ["fig:yld-side-product"], "sha256": "d0db0aaa2ba39bf12ca3ec2734a8c65d380a47fae8cc8c754c287f4023ab468a", "kind": "particles", "alt": "Left: six atoms of carbon and five molecules of oxygen. An arrow goes to two boxes. The upper box has four molecules of CO2, the wanted product. The lower box has two molecules of CO, a side product and a poisonous gas."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-side-product", "source": "figs/S15/s15-08-side-product.py", "function": "f", "labels": ["fig:yld-side-product"], "sha256": "a0b3e822cd8d3b635b3025493e5e4de3e0bce71681ddc02547ff99ff4b932773", "kind": "particles", "alt": "Left: six atoms of carbon and five molecules of oxygen. An arrow goes to two boxes. The upper box has four molecules of CO2, the wanted product. The lower box has two molecules of CO, a side product and a poisonous gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

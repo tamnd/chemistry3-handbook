@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s15-08-lime-kiln-in-numbers from figs/S15/s15-08-lime-kiln-in-numbers.py, function f; fig:yld-lime-kiln-in-numbers -->
-<metadata id="m3-figure">{"name": "s15-08-lime-kiln-in-numbers", "source": "figs/S15/s15-08-lime-kiln-in-numbers.py", "function": "f", "labels": ["fig:yld-lime-kiln-in-numbers"], "sha256": "c706bb565a089dcb5c7b9654787c655c53e911fc407c7ca079f380b6194c6f0d", "kind": "graph", "alt": "Three bars under each other, all in the same measure. In the kiln: 100 kg of limestone. The equation says: 56.0 kg of lime and 44.0 kg of CO2. On the scale: 50.4 kg of lime, and a dashed empty part of 5.6 kg."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-lime-kiln-in-numbers", "source": "figs/S15/s15-08-lime-kiln-in-numbers.py", "function": "f", "labels": ["fig:yld-lime-kiln-in-numbers"], "sha256": "8138d71825d691848225531eaaf4b44f103875899c4fa97620805c431aead6ff", "kind": "graph", "alt": "Three bars under each other, all in the same measure. In the kiln: 100 kg of limestone. The equation says: 56.0 kg of lime and 44.0 kg of CO2. On the scale: 50.4 kg of lime, and a dashed empty part of 5.6 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

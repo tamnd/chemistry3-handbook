@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.35pt" height="179.25pt" viewBox="0 0 365.35 179.25">
 <!-- figure s15-08-two-ways-to-iron from figs/S15/s15-08-two-ways-to-iron.py, function f; fig:yld-two-ways-to-iron -->
-<metadata id="m3-figure">{"name": "s15-08-two-ways-to-iron", "source": "figs/S15/s15-08-two-ways-to-iron.py", "function": "f", "labels": ["fig:yld-two-ways-to-iron"], "sha256": "dab0892d7bd9916d95597288fc9aae9879d065a97e04f8e4462b7ffe6b991c8f", "kind": "particles", "alt": "Two rows. Upper row: Fe2O3 and three molecules of CO give two atoms of iron in the metal and three molecules of CO2 in the gas. Lower row: Fe2O3 and three molecules of H2 give the same two atoms of iron and three molecules of water. Eleven atoms stand on the left in each row."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-two-ways-to-iron", "source": "figs/S15/s15-08-two-ways-to-iron.py", "function": "f", "labels": ["fig:yld-two-ways-to-iron"], "sha256": "8e430473138ae4252061f530d9c04354d4180347ad382bccff950f0d23e32b70", "kind": "particles", "alt": "Two rows. Upper row: Fe2O3 and three molecules of CO give two atoms of iron in the metal and three molecules of CO2 in the gas. Lower row: Fe2O3 and three molecules of H2 give the same two atoms of iron and three molecules of water. Eleven atoms stand on the left in each row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s15-08-solution-chain from figs/S15/s15-08-solution-chain.py, function f; fig:yld-solution-chain -->
-<metadata id="m3-figure">{"name": "s15-08-solution-chain", "source": "figs/S15/s15-08-solution-chain.py", "function": "f", "labels": ["fig:yld-solution-chain"], "sha256": "5f11d19dc510418e757661ee6bc31f7c12a8859c1a68299589c0ae43b61042b1", "kind": "graph", "alt": "Two plans with bars. Plan A, three steps of 80 percent: 100, 80, 64, 51.2. Plan B, six steps of 90 percent: 100, 90, 81, 72.9, 65.6, 59.0, 53.1."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-solution-chain", "source": "figs/S15/s15-08-solution-chain.py", "function": "f", "labels": ["fig:yld-solution-chain"], "sha256": "7d9ce7c9a782f9725d59415f37e55a229ac315a0d7eba4594515369d4da7044a", "kind": "graph", "alt": "Two plans with bars. Plan A, three steps of 80 percent: 100, 80, 64, 51.2. Plan B, six steps of 90 percent: 100, 90, 81, 72.9, 65.6, 59.0, 53.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

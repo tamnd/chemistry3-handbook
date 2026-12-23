@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.68pt" height="147.87pt" viewBox="0 0 362.68 147.87">
 <!-- figure s15-08-still-a-little-wet from figs/S15/s15-08-still-a-little-wet.py, function f; fig:yld-still-a-little-wet -->
-<metadata id="m3-figure">{"name": "s15-08-still-a-little-wet", "source": "figs/S15/s15-08-still-a-little-wet.py", "function": "f", "labels": ["fig:yld-still-a-little-wet"], "sha256": "1b945c69c6bcb759f136665fdbebbe171bd47c3eb604eb956fdd5d7b4ed45c0b", "kind": "graph", "alt": "A graph. To the right the hours from 0 to 8, up the mass from 0.80 to 1.15 g, and at the right edge the yield in percent. The curve begins at 1.12 g, falls fast and then slowly, and comes close to a dashed line at 0.87 g. It crosses the promise of 1.00 g after about one hour. Points at 0, 2, 4, 6 and 8 hours: 1.12, 0.93, 0.89, 0.87 and 0.87 g."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-still-a-little-wet", "source": "figs/S15/s15-08-still-a-little-wet.py", "function": "f", "labels": ["fig:yld-still-a-little-wet"], "sha256": "f2e22a4097d723509f1a154b476a35f2f1f4f4fe319bf463629a4ee494f63095", "kind": "graph", "alt": "A graph. To the right the hours from 0 to 8, up the mass from 0.80 to 1.15 g, and at the right edge the yield in percent. The curve begins at 1.12 g, falls fast and then slowly, and comes close to a dashed line at 0.87 g. It crosses the promise of 1.00 g after about one hour. Points at 0, 2, 4, 6 and 8 hours: 1.12, 0.93, 0.89, 0.87 and 0.87 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -225,33 +225,33 @@
 <use xlink:href="#glyph-0-21" x="253.728" y="67.887"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="57.255" y="110.058"/>
-<use xlink:href="#glyph-0-12" x="60.086" y="110.058"/>
-<use xlink:href="#glyph-0-13" x="64.906" y="110.058"/>
+<use xlink:href="#glyph-0-11" x="57.255" y="114.986"/>
+<use xlink:href="#glyph-0-12" x="60.086" y="114.986"/>
+<use xlink:href="#glyph-0-13" x="64.906" y="114.986"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-22" x="71.15" y="110.058"/>
-<use xlink:href="#glyph-0-15" x="75.683" y="110.058"/>
+<use xlink:href="#glyph-0-22" x="71.15" y="114.986"/>
+<use xlink:href="#glyph-0-15" x="75.683" y="114.986"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-23" x="79.15" y="110.058"/>
+<use xlink:href="#glyph-0-23" x="79.15" y="114.986"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-24" x="86.003" y="110.058"/>
-<use xlink:href="#glyph-0-12" x="89.837" y="110.058"/>
-<use xlink:href="#glyph-0-25" x="94.657" y="110.058"/>
-<use xlink:href="#glyph-0-26" x="98.751" y="110.058"/>
-<use xlink:href="#glyph-0-27" x="101.116" y="110.058"/>
-<use xlink:href="#glyph-0-20" x="105.703" y="110.058"/>
+<use xlink:href="#glyph-0-24" x="86.003" y="114.986"/>
+<use xlink:href="#glyph-0-12" x="89.837" y="114.986"/>
+<use xlink:href="#glyph-0-25" x="94.657" y="114.986"/>
+<use xlink:href="#glyph-0-26" x="98.751" y="114.986"/>
+<use xlink:href="#glyph-0-27" x="101.116" y="114.986"/>
+<use xlink:href="#glyph-0-20" x="105.703" y="114.986"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-0" x="109.913" y="110.058"/>
-<use xlink:href="#glyph-0-1" x="114.079" y="110.058"/>
-<use xlink:href="#glyph-0-2" x="116.05" y="110.058"/>
-<use xlink:href="#glyph-0-10" x="120.215" y="110.058"/>
+<use xlink:href="#glyph-0-0" x="109.913" y="114.986"/>
+<use xlink:href="#glyph-0-1" x="114.079" y="114.986"/>
+<use xlink:href="#glyph-0-2" x="116.05" y="114.986"/>
+<use xlink:href="#glyph-0-10" x="120.215" y="114.986"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-21" x="126.621" y="110.058"/>
+<use xlink:href="#glyph-0-21" x="126.621" y="114.986"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="150.555" y="140.973"/>

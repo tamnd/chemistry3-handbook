@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s15-08-balance-of-mass from figs/S15/s15-08-balance-of-mass.py, function f; fig:yld-balance-of-mass -->
-<metadata id="m3-figure">{"name": "s15-08-balance-of-mass", "source": "figs/S15/s15-08-balance-of-mass.py", "function": "f", "labels": ["fig:yld-balance-of-mass"], "sha256": "93f15eff5eec62b72986aa070095bea4b54f0111f772ddc7470e146997aee000", "kind": "graph", "alt": "Two bars of equal length. The upper one is the promise, 56.0 kg of lime. The lower one has three parts: 50.4 kg on the scale, 4.5 kg of lime that is still limestone, and 1.1 kg of dust."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-balance-of-mass", "source": "figs/S15/s15-08-balance-of-mass.py", "function": "f", "labels": ["fig:yld-balance-of-mass"], "sha256": "8a4d547706d5f9ca29930fb487d12b4bf1f2131f26ff7e2dfa2a0f86e67c11c7", "kind": "graph", "alt": "Two bars of equal length. The upper one is the promise, 56.0 kg of lime. The lower one has three parts: 50.4 kg on the scale, 4.5 kg of lime that is still limestone, and 1.1 kg of dust."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

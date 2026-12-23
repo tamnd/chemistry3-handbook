@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s15-08-problem-chain from figs/S15/s15-08-problem-chain.py, function f; fig:yld-problem-chain -->
-<metadata id="m3-figure">{"name": "s15-08-problem-chain", "source": "figs/S15/s15-08-problem-chain.py", "function": "f", "labels": ["fig:yld-problem-chain"], "sha256": "350b17b0978696a0784d9a9142946b93425d71ca3a6f3ac642f14c6f83cbe65e", "kind": "graph", "alt": "Two plans. Plan A: a bar of 100 at the start and three empty places, each step keeps 80 percent. Plan B: a bar of 100 at the start and six empty places, each step keeps 90 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-problem-chain", "source": "figs/S15/s15-08-problem-chain.py", "function": "f", "labels": ["fig:yld-problem-chain"], "sha256": "5ad588335b8c695eb53ee3d738c387238c582acc6135f6606a8bdc44b2b9fba4", "kind": "graph", "alt": "Two plans. Plan A: a bar of 100 at the start and three empty places, each step keeps 80 percent. Plan B: a bar of 100 at the start and six empty places, each step keeps 90 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

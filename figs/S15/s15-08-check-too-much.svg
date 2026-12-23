@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure s15-08-check-too-much from figs/S15/s15-08-check-too-much.py, function f; fig:yld-check-too-much -->
-<metadata id="m3-figure">{"name": "s15-08-check-too-much", "source": "figs/S15/s15-08-check-too-much.py", "function": "f", "labels": ["fig:yld-check-too-much"], "sha256": "4d6c01a9cf96b5b080d459d6b532f6b01868eda83a7ac07fc9daaed6e0e01b29", "kind": "graph", "alt": "Four bars and a dashed line for the promise at 2.50 g. Group 1 has 2.21 g, group 2 has 2.46 g, group 3 has 2.60 g and group 4 has 1.98 g."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-check-too-much", "source": "figs/S15/s15-08-check-too-much.py", "function": "f", "labels": ["fig:yld-check-too-much"], "sha256": "c3b53772605ba68ef0810b182a435324ed5a185eae1d5ab337f5df5720895f54", "kind": "graph", "alt": "Four bars and a dashed line for the promise at 2.50 g. Group 1 has 2.21 g, group 2 has 2.46 g, group 3 has 2.60 g and group 4 has 1.98 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

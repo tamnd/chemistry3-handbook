@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure s15-08-promised-bar from figs/S15/s15-08-promised-bar.py, function f; fig:yld-promised-bar -->
-<metadata id="m3-figure">{"name": "s15-08-promised-bar", "source": "figs/S15/s15-08-promised-bar.py", "function": "f", "labels": ["fig:yld-promised-bar"], "sha256": "be71efca57dbcf8599ecbd5ede3371285945035070bf1788a723a0a94df4f593", "kind": "graph", "alt": "A dashed bar is the promise, 56.0 kg. A filled bar in it is what is made, 50.4 kg. Under it runs a line from 0 to 100 percent. The filled bar ends at 90 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-promised-bar", "source": "figs/S15/s15-08-promised-bar.py", "function": "f", "labels": ["fig:yld-promised-bar"], "sha256": "a97b19e7aca4c7ddd18a602f5645ebfc8d69d761bea11e7065bede1be474d855", "kind": "graph", "alt": "A dashed bar is the promise, 56.0 kg. A filled bar in it is what is made, 50.4 kg. Under it runs a line from 0 to 100 percent. The filled bar ends at 90 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

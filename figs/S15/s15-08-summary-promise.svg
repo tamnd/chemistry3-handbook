@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure s15-08-summary-promise from figs/S15/s15-08-summary-promise.py, function f; fig:yld-summary-promise -->
-<metadata id="m3-figure">{"name": "s15-08-summary-promise", "source": "figs/S15/s15-08-summary-promise.py", "function": "f", "labels": ["fig:yld-summary-promise"], "sha256": "792f854ae4decadeadf17a9941c3d59874f7c5877e46d07d0b63c0815d65a682", "kind": "map", "alt": "A map. From the start one arrow, atom economy, goes to the promise, and another goes to what has to leave, such as a gas. From the promise one arrow, yield, goes to what is made, on the scale. Another goes to the rest: on the things, in the water, not reacted, something else."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-summary-promise", "source": "figs/S15/s15-08-summary-promise.py", "function": "f", "labels": ["fig:yld-summary-promise"], "sha256": "6cfb3ebe542e3cb22fcdbeba09f9f97d2ac1f6ec53edc861f55d4ae790201aee", "kind": "map", "alt": "A map. From the start one arrow, atom economy, goes to the promise, and another goes to what has to leave, such as a gas. From the promise one arrow, yield, goes to what is made, on the scale. Another goes to the rest: on the things, in the water, not reacted, something else."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -333,27 +333,27 @@
 <use xlink:href="#glyph-0-2" x="331.144" y="114.517"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="74.959" y="45.678"/>
-<use xlink:href="#glyph-0-0" x="79.048" y="45.678"/>
-<use xlink:href="#glyph-0-11" x="81.876" y="45.678"/>
-<use xlink:href="#glyph-0-12" x="86.386" y="45.678"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="95.691" y="45.678"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-14" x="99.754" y="45.678"/>
-<use xlink:href="#glyph-0-11" x="103.583" y="45.678"/>
-<use xlink:href="#glyph-0-9" x="108.093" y="45.678"/>
-<use xlink:href="#glyph-0-11" x="112.943" y="45.678"/>
-<use xlink:href="#glyph-0-12" x="117.453" y="45.678"/>
-<use xlink:href="#glyph-0-15" x="124.521" y="45.678"/>
-</g>
-<g fill="#4b5563">
 <use xlink:href="#glyph-0-15" x="225.756" y="25.933"/>
 <use xlink:href="#glyph-0-13" x="230.364" y="25.933"/>
 <use xlink:href="#glyph-0-2" x="232.789" y="25.933"/>
 <use xlink:href="#glyph-0-7" x="236.789" y="25.933"/>
 <use xlink:href="#glyph-0-16" x="239.151" y="25.933"/>
+</g>
+<g fill="#4b5563">
+<use xlink:href="#glyph-0-4" x="67.066" y="40.119"/>
+<use xlink:href="#glyph-0-0" x="71.156" y="40.119"/>
+<use xlink:href="#glyph-0-11" x="73.983" y="40.119"/>
+<use xlink:href="#glyph-0-12" x="78.493" y="40.119"/>
+</g>
+<g fill="#4b5563">
+<use xlink:href="#glyph-0-2" x="87.799" y="40.119"/>
+</g>
+<g fill="#4b5563">
+<use xlink:href="#glyph-0-14" x="91.861" y="40.119"/>
+<use xlink:href="#glyph-0-11" x="95.691" y="40.119"/>
+<use xlink:href="#glyph-0-9" x="100.2" y="40.119"/>
+<use xlink:href="#glyph-0-11" x="105.05" y="40.119"/>
+<use xlink:href="#glyph-0-12" x="109.56" y="40.119"/>
+<use xlink:href="#glyph-0-15" x="116.629" y="40.119"/>
 </g>
 </svg>

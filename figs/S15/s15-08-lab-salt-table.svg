@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure s15-08-lab-salt-table from figs/S15/s15-08-lab-salt-table.py, function f; fig:yld-lab-salt-table -->
-<metadata id="m3-figure">{"name": "s15-08-lab-salt-table", "source": "figs/S15/s15-08-lab-salt-table.py", "function": "f", "labels": ["fig:yld-lab-salt-table"], "sha256": "30ad52eb5123b3fb0204df44e90abe7ca6ec2fe969113cd563211501e59fc864", "kind": "drawing", "alt": "A table with an invented run and an empty column for your numbers. Salt at the start 10.00 g. The heap 9.31 g. Sticks to the plate 0.31 g. In the filter 0.22 g. Together 9.84 g. Still missing 0.16 g."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-lab-salt-table", "source": "figs/S15/s15-08-lab-salt-table.py", "function": "f", "labels": ["fig:yld-lab-salt-table"], "sha256": "44cffe291093317c6f26fd59f42380bcc8094fdf1b7d32f7dbe84fcea85db94c", "kind": "drawing", "alt": "A table with an invented run and an empty column for your numbers. Salt at the start 10.00 g. The heap 9.31 g. Sticks to the plate 0.31 g. In the filter 0.22 g. Together 9.84 g. Still missing 0.16 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

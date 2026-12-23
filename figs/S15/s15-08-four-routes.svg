@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s15-08-four-routes from figs/S15/s15-08-four-routes.py, function f; fig:yld-four-routes -->
-<metadata id="m3-figure">{"name": "s15-08-four-routes", "source": "figs/S15/s15-08-four-routes.py", "function": "f", "labels": ["fig:yld-four-routes"], "sha256": "1d77b93bed1fb17efe119df813f465d48287b5c3ee06a75ef873ab67320c0e5a", "kind": "graph", "alt": "A table with a bar for each reaction. Iron with CO: 45.8 percent. Iron with H2: 67.4 percent. Ethanol from sugar, with CO2 as the other product: 51.1 percent. Ethanol from ethene and water: 100 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-four-routes", "source": "figs/S15/s15-08-four-routes.py", "function": "f", "labels": ["fig:yld-four-routes"], "sha256": "d0ff264040e276940544ec02590bac1a0d5ea7c0a94810dd35e77fd8265ba3a8", "kind": "graph", "alt": "A table with a bar for each reaction. Iron with CO: 45.8 percent. Iron with H2: 67.4 percent. Ethanol from sugar, with CO2 as the other product: 51.1 percent. Ethanol from ethene and water: 100 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
