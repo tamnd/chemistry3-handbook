@@ -18,7 +18,7 @@ You do this with an adult who stays at the table. It takes about half an hour. R
 
 ::: safety
 
-- **Swallowed magnets are dangerous.** A magnet and a piece of steel can pull on each other through the walls of the gut and hurt a person badly [@poisoncontrolmagnets2026]. When somebody has swallowed the magnet or a clip, call the emergency number at once and go to a hospital. Do not wait for signs.
+- **Swallowed magnets are dangerous.** A magnet and a piece of steel can pull on each other through the walls of the gut and hurt a person badly [@poisoncontrolmagnets2026]. When somebody has swallowed the magnet or a clip, or perhaps has done so, call the emergency number at once and go to a hospital. Do not wait for signs. If a piece is missing after the count and a child was near, treat it in the same way.
 - **Small children.** Nobody under six is in the room while the magnet and the clips are on the table. This is true for a brother or a sister who only looks on, too. No clip and no magnet goes into a mouth.
 - **One magnet, never two.** It is one flat piece, at least 3 cm wide, sold as a magnet for a door or a fridge. Do not take one out of a toy, a phone case or a device. Never use small shiny magnets, and never one from a set of balls.
 - **A whole magnet only.** A magnet that is chipped or broken is not used.
@@ -47,7 +47,7 @@ The magnet is held flat, and the clips hang under it. On the left the first clip
 
 1. Count the clips and the magnet with the adult, and write down the numbers.
 2. Lay the clips in a row, 30 cm away from the magnet.
-3. One hand holds the magnet flat, 20 cm over the table.
+3. One hand holds the magnet flat, so high that the chain does not touch the table. Ten clips can reach down about 30 cm.
 
 **Measure.**
 
