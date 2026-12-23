@@ -10,3 +10,5 @@ pages: 1637-1641
 doi: 10.1351/PAC-REC-10-01-02
 open: false
 note: Only the abstract was read. It defines the hydrogen bond as an attraction between a hydrogen atom of a molecule or fragment X-H, with X more electronegative than H, and an atom or group in which there is evidence of bond formation. It names no list of elements.
+uses:
+  S14/10: The wider definition of the hydrogen bond.

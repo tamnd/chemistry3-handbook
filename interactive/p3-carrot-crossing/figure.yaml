@@ -1,0 +1,46 @@
+# P3, chapter 11. A stick of carrot in sugar water. The reader chooses the strength inside and outside. The still picture is
+# figs/P3/p3-11-carrot-crossing.py. The line is invented: 34 percent of mass for each mol/L of difference. The pressure is c R T at 20 °C.
+inputs:
+  - key: c
+    label: {en: "Sugar in the water (mol/L)", vi: "Đường trong nước (mol/L)"}
+    min: 0
+    max: 0.6
+    step: 0.01
+    start: 0
+  - key: i
+    label: {en: "Strength inside the carrot (mol/L)", vi: "Nồng độ bên trong cà rốt (mol/L)"}
+    min: 0.2
+    max: 0.5
+    step: 0.01
+    start: 0.35
+readout:
+  - key: w
+    label: {en: "Change of the mass (invented line)", vi: "Thay đổi khối lượng (đường tự đặt)"}
+    unit: "%"
+    digits: 1
+  - key: p
+    label: {en: "Osmotic pressure inside minus outside", vi: "Áp suất thẩm thấu trong trừ ngoài"}
+    unit: "bar"
+    digits: 1
+say:
+  into:
+    en: "The water outside has the higher potential. It goes into the cells, and the stick gets heavy and stiff."
+    vi: "Nước bên ngoài có thế cao hơn. Nó đi vào tế bào, và miếng cà rốt nặng lên và cứng."
+  still:
+    en: "The mass stays. Now the sugar water that you mixed tells you the strength inside the cells."
+    vi: "Khối lượng không đổi. Bây giờ nước đường ta đã pha cho biết nồng độ bên trong tế bào."
+  leaves:
+    en: "The water in the cells has the higher potential. It goes out, and the stick gets light and soft."
+    vi: "Nước trong tế bào có thế cao hơn. Nó đi ra, và miếng cà rốt nhẹ đi và mềm."
+# computed again in Python: 34 (i - c) and 0.0831446 x 293.15 (i - c)
+checks:
+  - in: {c: 0, i: 0.35}
+    out: {w: 11.9, p: 8.5308465, say: into}
+  - in: {c: 0.35, i: 0.35}
+    out: {w: 0.0, p: 0.0, say: still}
+  - in: {c: 0.6, i: 0.35}
+    out: {w: -8.5, p: -6.0934617911667495, say: leaves}
+  - in: {c: 0.3, i: 0.5}
+    out: {w: 6.8, p: 4.8747694329334, say: into}
+  - in: {c: 0.45, i: 0.2}
+    out: {w: -8.5, p: -6.0934617911667495, say: leaves}

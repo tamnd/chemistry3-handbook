@@ -222,3 +222,33 @@
   dim: L
   unit: m
   home: P4/02-the-shape-of-a-fading-line
+- symbol: a
+  name: distance from the coming atom to the middle atom
+  dim: L
+  unit: m
+  home: P4/08-over-the-pass
+- symbol: b
+  name: distance from the middle atom to the last atom
+  dim: L
+  unit: m
+  home: P4/08-over-the-pass
+- symbol: q
+  name: number of states that the warmth can reach
+  dim: 1
+  unit: 1
+  home: P4/08-over-the-pass
+- symbol: q^\ddagger
+  name: the same number at the pass, without the motion along the way
+  dim: 1
+  unit: 1
+  home: P4/08-over-the-pass
+- symbol: \delta
+  name: length of the short piece at the top
+  dim: L
+  unit: m
+  home: P4/08-over-the-pass
+- symbol: h
+  name: Planck constant
+  dim: M L^2 T^-1
+  unit: J s
+  home: P4/08-over-the-pass
