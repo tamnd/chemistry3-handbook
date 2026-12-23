@@ -8,4 +8,8 @@ year: 1953
 doi: 10.6028/NBS.CIRC.539v1
 url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v1.pdf
 open: true
-note: Page 15 has copper. The edge of the cell is 3.6150 angstroms at 25 degrees Celsius, face-centred cubic, so two neighbours are 255.6 pm apart. For P1, Chapter 8, the edges of the cells of sodium fluoride (4.6344 angstroms), potassium fluoride (5.347), potassium chloride (6.2931) and magnesium oxide (4.213), all with the crystal form of rock salt. Page 37 has magnesium oxide, so an ion of magnesium and one of oxygen are 210.7 pm apart. For S14, Chapter 2, also the edges of potassium bromide (6.6000 angstroms, page 67) and calcium oxide (4.8105, page 44).
+note: Page 15 has copper. The edge of the cell is 3.6150 angstroms at 25 degrees Celsius, face-centred cubic, so two neighbours are 255.6 pm apart. Also the edges of the cells of sodium fluoride (4.6344 angstroms), potassium fluoride (5.347), potassium chloride (6.2931) and magnesium oxide (4.213), all with the crystal form of rock salt. Page 37 has magnesium oxide, so an ion of magnesium and one of oxygen are 210.7 pm apart. Also the edges of potassium bromide (6.6000 angstroms, page 67) and calcium oxide (4.8105, page 44).
+uses:
+  P1/08: The edges of the cells of NaF, KF, KCl and MgO.
+  S14/02: The edges of the cells of KBr and CaO.
+  S14/03: The peaks of KCl, KF, NaF and MgO with copper rays, and the edges of their cells.
