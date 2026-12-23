@@ -19,7 +19,7 @@ TOPS = (78.3, 74.0)                                    # the second one is drawn
             "a bromine atom, it is at minus 103.5. That is a fall of 173.3.")
 def account(c):
     page(c, WIDE, 2.9)
-    y = lambda e: 3.55 + 0.0235 * e                                            # noqa: E731
+    y = lambda e: 3.55 + 0.0235 * e
     xs = ((0.9, 3.0), (4.4, 6.5), (7.9, 10.0))
     for i in range(2):
         a, b = xs[i][1], xs[i + 1][0]

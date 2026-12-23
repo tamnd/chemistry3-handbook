@@ -15,7 +15,7 @@ EVENTS = ((1899, 1.55, 1, FORWARD, ("Bodenstein:", "iodine has a simple law")), 
 def years(c):
     page(c, FULL, 2.35)
     y = 2.95
-    at = lambda t: 0.9 + 0.362 * (t - 1897) if t < 1950 else 12.55             # noqa: E731
+    at = lambda t: 0.9 + 0.362 * (t - 1897) if t < 1950 else 12.55
     c.segment((0.3, y), (11.4, y), width=1.2)
     c.segment((11.4, y), (12.0, y), width=1.2, dash="dotted")
     c.arrow((12.0, y), (13.35, y), width=1.2)

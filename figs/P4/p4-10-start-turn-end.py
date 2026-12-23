@@ -8,7 +8,7 @@ COLOURS = "real"
 ROWS = (("start", HIDDEN, ("Br2", "M"), ("Br", "Br", "M"), "k_1"), ("turn", FORWARD, ("Br", "H2"), ("HBr", "H"), "k_2"),
         ("turn", FORWARD, ("H", "Br2"), ("HBr", "Br"), "k_3"), ("brake", BACK, ("H", "HBr"), ("H2", "Br"), "k_{-2}"),
         ("end", GREY, ("Br", "Br", "M"), ("Br2", "M"), "k_{-1}"))
-count = lambda side: sum(s in ("H", "Br") for s in side)                       # noqa: E731
+count = lambda side: sum(s in ("H", "Br") for s in side)
 assert [(count(a), count(b)) for _, _, a, b, _ in ROWS] == [(0, 2), (1, 1), (1, 1), (1, 1), (2, 0)]
 for _, _, _a, _b, _ in ROWS:
     pt.conserved({s: _a.count(s) for s in _a if s != "M"}, {s: _b.count(s) for s in _b if s != "M"})

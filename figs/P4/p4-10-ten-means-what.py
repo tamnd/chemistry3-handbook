@@ -4,7 +4,7 @@ from _p4_10 import BACK, FORWARD, SERIES, UNDER, WIDE, frame, np, page, tint
 
 from chb.figlib import figure
 
-on = lambda q: 100 / (1 + q / 10)                                              # noqa: E731  percent
+on = lambda q: 100 / (1 + q / 10)
 A, B, _, X = SERIES[1]
 LAST = 2 * X[-1] / (B - X[-1])
 assert round(LAST) == 16 and round(on(16)) == 38 and on(10) == 50

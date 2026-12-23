@@ -37,7 +37,7 @@ def free(a, b, x):
 
 def law(a, b, ten=10.0, end=150.0, h=0.05):
     """The times and x from the law, from x = 0. ten is the constant of the brake; None leaves the brake out."""
-    f = lambda x: free(a, b, x) / (1 + (2 * x / (ten * max(b - x, 1e-9)) if ten else 0))          # noqa: E731
+    f = lambda x: free(a, b, x) / (1 + (2 * x / (ten * max(b - x, 1e-9)) if ten else 0))
     ts, xs = [0.0], [0.0]
     for i in range(round(end / h)):
         x = xs[-1]

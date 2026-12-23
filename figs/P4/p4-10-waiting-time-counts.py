@@ -4,7 +4,7 @@ from _p4_10 import BACK, WIDE, frame, page
 
 from chb.figlib import figure
 
-wait = lambda a: a * 1e-6 / (2 * 1.0e-9) / 60                                  # noqa: E731  µmol/L to minutes
+wait = lambda a: a * 1e-6 / (2 * 1.0e-9) / 60
 assert round(wait(3.6)) == 30
 
 
