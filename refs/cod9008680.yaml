@@ -9,3 +9,4 @@ open: true
 note: "Pattern of rock salt, a = 4.880 Å, four formula units in a cell, density 1.372 g/cm³. The entry takes them from R. W. G. Wyckoff, Crystal Structures, volume 1, second edition, 1963, pages 85 to 237."
 uses:
   I1/04: The edge of the cell of sodium hydride.
+  Q1/08: The distance between two neighbours in sodium hydride, half of the edge of its cell.

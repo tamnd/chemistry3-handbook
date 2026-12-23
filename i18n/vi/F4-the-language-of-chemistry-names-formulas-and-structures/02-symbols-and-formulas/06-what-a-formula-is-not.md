@@ -20,7 +20,7 @@ Bốn học sinh nói về công thức. Một bạn nói đúng. Hãy xem đó 
 
 Trong $\ce{CO2}$, carbon đứng ở giữa, mỗi bên một oxygen. Trong $\ce{H2O}$, chính oxygen đứng ở giữa, mà nó lại được viết cuối cùng. Trong $\ce{NH3}$, nguyên tử ở giữa được viết đầu tiên. Nếu thứ tự các chữ là một bức tranh thì đó là bức tranh cứ mỗi lần lại đổi ý. Thứ tự đến từ thói quen (@sec:sym-order), và @sec:sym-hidden xếp hình dạng vào những điều bạn phải hỏi thêm.
 
-Hình vẽ thì tốt hơn, nhưng cũng có thể làm ta nhầm theo cách ấy. Ở Hoa Kì, hai nhà nghiên cứu nói chuyện với học sinh về các hình vẽ liên kết, hình của học sinh và hình của chuyên gia, rồi cho 1072 người học ở trường phổ thông và đại học làm một bài kiểm tra. Một trong bốn nhóm ý nghĩ sai mà họ kể ra liên quan đến *những nét bề ngoài*, tức là hình vẽ trông ra sao [@luxford2014]. (Chúng tôi chỉ đọc phần tóm tắt.) Vậy với mỗi dấu trên giấy, hãy hỏi: ai đã đặt nó ở đó, tự nhiên hay người viết?
+Hình vẽ thì tốt hơn, nhưng cũng có thể làm ta nhầm theo cách ấy. Ở Hoa Kỳ, hai nhà nghiên cứu nói chuyện với học sinh về các hình vẽ liên kết, hình của học sinh và hình của chuyên gia, rồi cho 1072 người học ở trường phổ thông và đại học làm một bài kiểm tra. Một trong bốn nhóm ý nghĩ sai mà họ kể ra liên quan đến *những nét bề ngoài*, tức là hình vẽ trông ra sao [@luxford2014]. (Chúng tôi chỉ đọc phần tóm tắt.) Vậy với mỗi dấu trên giấy, hãy hỏi: ai đã đặt nó ở đó, tự nhiên hay người viết?
 :::
 
 ::: misconception mis:sym-salt-molecule (Muối ăn không có phân tử)

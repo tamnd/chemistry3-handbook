@@ -46,7 +46,7 @@ L-alanine và D-alanine. Hai dòng khác nhau một dấu, và hai hình vẽ l�
 
 Một người khác đi qua cũng phân tử ấy theo lối khác, và gặp các láng giềng theo thứ tự khác. Dấu sẽ ra sao?
 
-Hãy thử với mặt đồng hồ. Ba vạch đi theo thứ tự 2, 3, 4, theo chiều kim đồng hồ. Đổi tên hai vạch cho nhau thì thứ tự 2, 3, 4 lại đi ngược chiều. Vậy mỗi lần đổi chỗ hai láng giềng, `@` thành `@@` hoặc ngược lại. Đổi hai lần thì dấu trở về như cũ. Điều này vẫn đúng khi một trong hai là láng giềng nơi đặt mắt. Nếu bạn còn ngờ, hãy thử trên một mô hình bằng đất nặn và tăm, với hộp an toàn của @lab:dep-clay-chain ở trước mặt.
+Hãy thử với mặt đồng hồ. Ba vạch đi theo thứ tự 2, 3, 4, theo chiều kim đồng hồ. Đổi tên hai vạch cho nhau thì thứ tự 2, 3, 4 lại đi ngược chiều. Vậy mỗi lần đổi chỗ hai láng giềng, `@` thành `@@` hoặc ngược lại. Đổi hai lần thì dấu trở về như cũ. Điều này vẫn đúng khi một trong hai là láng giềng nơi đặt mắt. Nếu bạn còn ngờ, hãy thử trên một mô hình bằng đất nặn và tăm, với khung an toàn của @lab:dep-clay-chain ở trước mặt.
 
 Bốn dòng này đều là L-alanine:
 
