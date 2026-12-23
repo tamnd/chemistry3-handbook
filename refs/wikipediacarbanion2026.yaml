@@ -1,0 +1,11 @@
+key: wikipediacarbanion2026
+type: web
+title: "Carbanion"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Carbanion
+accessed: 2026-12-24
+open: true
+note: "Read for the table of carbon acids; methane has a pKa of about 56 in dimethyl sulfoxide."
+uses:
+  O2/04: "A second estimate of the pKa of methane."
