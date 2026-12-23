@@ -17,7 +17,7 @@ A water molecule has a slightly negative side and two slightly positive ends, so
 That last sentence is most of this section. @fig:soa-water-holds-water shows what it means in the glass. A molecule in the middle holds on to neighbours on every side, about four at a time. It lets go of one and takes another, over and over, much faster than you can blink. So the water flows. But a molecule in the middle always has partners.
 
 ::: figure fig:soa-water-holds-water {fig=e1-01-water-holds-water width=1}
-Water molecules beside a drop of oil. The dashed lines are the places where one molecule holds on to another. A molecule in the middle has partners on all sides. A molecule at the edge has a side with no partner. The picture is flat, and real water is not.
+Water molecules beside a drop of oil. The dashed lines are the places where one molecule holds on to another. A molecule in the middle has partners on all sides. A molecule at the edge has a side with no water partner. Oil pulls at it too, but so weakly that we draw no line for it. The picture is flat, and real water is not.
 :::
 
 Now look at the edge. A molecule there has water on one side only. It has fewer partners than the others. To bring a molecule from the middle to the edge you must pull it away from some of them, and this costs work. So an edge costs something, and a larger edge costs more.

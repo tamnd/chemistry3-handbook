@@ -178,8 +178,8 @@ The core has the volume $Nv$ and also the volume $\frac{4}{3}\pi r^3$. Its surfa
 ::: solution exr:soa-no-hole
 1. The heads are at the surface of the core. A tail reaches at most $l$ inwards from there. If $r$ were larger than $l$, no tail would reach the middle, and there would be a hole.
 2. From $Nv = \frac{4}{3}\pi r^3$ we get $N = 4\pi r^3/(3v)$. The surface for each head is $4\pi r^2/N = 3v/r$.
-3. Take $r = l = \qty{1.51}{nm}$. Then $N = 4\pi \times 1.51^3/(3 \times 0.375) = 38$, and each head has $3 \times 0.375/1.51 = 0.75$ nm². A smaller ball has more area for each head and not less. So 0.75 is the smallest area that a round ball allows. Real balls hold more molecules than 38, and so they cannot be round.
-4. $v/l = 0.375/1.51 = 0.25$ nm². This is three times less. When calcium pulls the heads together, each has less room than a ball needs. The tails then can stand side by side only in flat layers. This is what @fig:soa-scum-three-views shows.
+3. One mole of dodecane fills 227.2 mL, so one molecule has $v = \qty{0.377}{nm^3}$. Take $r = l = \qty{1.51}{nm}$. Then $N = 4\pi \times 1.51^3/(3 \times 0.377) = 38$, and each head has $3 \times 0.377/1.51 = 0.75$ nm². A smaller ball has more area for each head and not less. So 0.75 is the smallest area that a round ball allows. Measurements with neutrons found about 60 to 110 molecules of sodium dodecyl sulfate in a ball at 21 °C, more in a stronger solution [@hammouda2013, Figure 12]. So these balls cannot be round, and the same measurements found them pressed flat.
+4. $v/l = 0.377/1.51 = 0.25$ nm². This is three times less. When calcium pulls the heads together, each has less room than a ball needs. The tails then can stand side by side only in flat layers. This is what @fig:soa-scum-three-views shows.
 :::
 
 ::: answer exr:soa-three-waters

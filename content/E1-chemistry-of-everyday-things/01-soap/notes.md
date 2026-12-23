@@ -12,7 +12,7 @@ The balls of tails came later. James McBain and his co-workers brought the idea 
 
 ## One open question
 
-What does the middle of a ball look like? We drew tails like the spokes of a wheel. Our own calculation shows that this cannot be right, because the round core has room for 38 tails of 12 carbon atoms, and there is no hole for the rest (@exr:soa-no-hole). The tails are bent and mixed, and the shape is never at rest. No camera sees one ball for long enough. What people have are averages over a crowd of them, and computer models that must agree with these averages. How far the water reaches in between the heads is a question that people have asked for a long time.
+What does the middle of a ball look like? We drew tails like the spokes of a wheel. Our own calculation shows that this cannot be right, because the round core has room for 38 tails of 12 carbon atoms, and there is no hole for the rest (@exr:soa-no-hole). Measured balls have more, and they are pressed flat [@hammouda2013]. The tails are bent and mixed, and the shape is never at rest. No camera sees one ball for long enough. What people have are averages over a crowd of them, and computer models that must agree with these averages. How far the water reaches in between the heads is a question that people have asked for a long time.
 
 ## Where it goes
 

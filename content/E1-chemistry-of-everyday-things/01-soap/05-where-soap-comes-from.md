@@ -23,7 +23,7 @@ There are many films about soap making, and this book has no recipe. The reason 
 Sodium hydroxide, also called lye or caustic soda, and what it does. Children are never near it.
 :::
 
-The base is sodium hydroxide, sold as lye or caustic soda. It does to you what it does to the fat. Skin and eyes are built with fats and proteins, and lye cuts both. It burns each tissue that it touches, it can blind, and it gets hot when it meets water [@poisoncontrollye2026]. A splash in an eye is a matter of seconds. In 2020 six brands of it were called back in one country, because their packs had no lock against children [@poisoncontrollye2026].
+The base is sodium hydroxide, sold as lye or caustic soda. It does to you what it does to the fat. Skin and eyes are built with fats and proteins, and lye cuts both. It burns each tissue that it touches, it can blind, and it gets hot when it meets water [@poisoncontrollye2026]. A splash in an eye is a matter of seconds. In 2020 six brands of it were called back in the United States, because their packs had no lock against children [@poisoncontrollye2026].
 
 Lye also stands in some homes as a drain cleaner. If it gets on the skin or into an eye, rinse at once with a lot of running water, call the poison centre or the emergency number while you rinse, and do not stop until they tell you to. If somebody has swallowed it, call the emergency number at once, and do not make the person vomit [@poisoncontrollye2026; @poisoncontrolfirstaid2026].
 
@@ -51,15 +51,15 @@ Three things stand at the basin of a bathroom: a bar, a bottle, and a bar that s
 Three packs that we invented, with the first lines of their lists. The marked words tell you what you hold.
 :::
 
-Two things follow from the head. The first one you know: calcium takes the $\ce{COO-}$ of a real soap, so the ring in the bath belongs to the first bar. The second is the pH, a number for how acidic or basic a water is. Pure water has 7, lemon juice about 2, and each step up is ten times less acidic. A $\ce{COO-}$ head takes a little of the acid out of water, so soap water is basic. Other heads do not. A study measured many bars and shampoos from shops, a gram in 100 mL of water. Most soaps were at 9 to 10, and most shampoos at 6 to 7 [@tarun2014]. @fig:soa-ph-of-bars puts them on one ladder.
+Two things follow from the head. The first one you know: calcium takes the $\ce{COO-}$ of a real soap, so the ring in the bath belongs to the first bar. The second is the pH, a number for how acidic or basic a water is. Pure water has 7, lemon juice about 2, and each step up is ten times less acidic. A $\ce{COO-}$ head takes a little of the acid out of water, so soap water is basic. Other heads do not. A study measured bars and shampoos from shops, each in a little water. Of 64 soaps, 53 were at 9 to 10, and most shampoos were at 6 to 7 [@tarun2014]. @fig:soa-ph-of-bars puts them on one ladder.
 
 ::: figure fig:soa-ph-of-bars {fig=e1-01-ph-of-three-bars width=0.9}
-Where most soaps and most shampoos stand on the scale of pH, from a study of products in India [@tarun2014]. Baking soda in water stands at about 8.3 and washing soda at about 11.6, as in Volume P2, Chapter 8.
+Where most soaps and most shampoos stand on the scale of pH, from a study of products in India [@tarun2014]. Baking soda in water stands at about 8.3 and washing soda at about 11.6, as in @fig:pro-ph-ladder.
 :::
 
 ## Hands and eyes {#sec:soa-hands}
 
-Does it matter which one you take for your hands? For the washing, hardly. A bar and a liquid can work equally well [@poisoncontrolsoap2026]. The time matters more. The health service of England says to rub all sides of both hands with soap, for as long as it takes to sing a birthday song twice, about 20 seconds [@nhshands2026]. @fig:soa-twenty-seconds shows where the seconds go.
+Does it matter which one you take for your hands? For the washing, hardly. A bar and a liquid can work equally well [@poisoncontrolsoap2026]. The time matters more. The health service of England says to wash all sides of both hands for as long as it takes to sing a birthday song twice, about 20 seconds [@nhshands2026]. @fig:soa-twenty-seconds shows where the seconds go.
 
 ::: figure fig:soa-twenty-seconds {fig=e1-01-twenty-seconds width=1}
 Twenty seconds: wet, soap, all sides, rinse, dry. The steps are those of a health service [@nhshands2026].

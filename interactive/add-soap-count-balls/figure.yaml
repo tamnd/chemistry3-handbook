@@ -25,14 +25,19 @@ say:
   few:
     en: "All molecules are single. No ball yet. Add more."
     vi: "Mọi phân tử đều đơn lẻ, chưa có quả cầu nào. Hãy thêm nữa."
+  first:
+    en: "The first molecules of a ball. The picture draws only these few. In the glass a ball has dozens."
+    vi: "Những phân tử đầu tiên của một quả cầu. Hình chỉ vẽ vài phân tử này, còn trong cốc một quả cầu có hàng chục."
   many:
     en: "The number of single molecules stands still at 8.2. Each further molecule goes into a ball."
-    vi: "Số phân tử đơn lẻ dừng ở 8.2. Mỗi phân tử thêm vào đều đi vào một quả cầu."
-# By hand: 20 - 8.2 = 11.8.
+    vi: "Số phân tử đơn lẻ dừng ở 8,2. Mỗi phân tử thêm vào đều đi vào một quả cầu."
+# By hand: 10 - 8.2 = 1.8 and 20 - 8.2 = 11.8.
 checks:
   - in: {add: 0}
     out: {single: 0, balls: 0, say: none}
   - in: {add: 8}
     out: {single: 8, balls: 0, say: few}
+  - in: {add: 10}
+    out: {single: 8.2, balls: 1.8, say: first}
   - in: {add: 20}
     out: {single: 8.2, balls: 11.8, say: many}

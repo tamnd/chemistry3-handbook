@@ -17,7 +17,7 @@ def gives(i, j):
 
 @figure("e1-01-water-holds-water", size=(FULL, 2.55), kind="particles",
         alt="Molecules of water in rows, with dashed lines between neighbours, and at the right the edge of a drop of oil. A marked molecule in the "
-            "middle has four dashed lines to four partners. A marked molecule at the edge has three partners, and its side to the oil has none.")
+            "middle has four dashed lines to four partners. A marked molecule at the edge has three partners, and no water stands on its side to the oil.")
 def water_holds_water(c):
     page(c, FULL, 2.55)
     edge = X0 + (COLS - 1) * STEP + 0.62
@@ -36,7 +36,7 @@ def water_holds_water(c):
         h2o(c, p, {(1, 1): 45, (-1, 1): 135, (-1, -1): 225, (1, -1): 315}[dx, dy])
     inside, side = (3, 2), (COLS - 1, 1)
     assert partners[inside] == 4 and partners[side] == 3
-    for k, words in ((inside, "four partners"), (side, "three, and none here")):
+    for k, words in ((inside, "four partners"), (side, "three, and no water here")):
         c.circle(at[k], 0.5, color="#1D4ED8", width=1.2)
         if k == inside:
             c.segment(polar(at[k], 60, 0.5), (at[k][0] + 0.72, 5.2), color="#1D4ED8", width=0.8)

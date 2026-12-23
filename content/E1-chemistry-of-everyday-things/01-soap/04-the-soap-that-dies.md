@@ -85,7 +85,7 @@ $$ \ce{Ca^2+(aq) + CO3^2-(aq) -> CaCO3(s)}. $$ {#eq:soa-soda}
 Carbonate goes first. Left: hard water with carbonate from washing soda. Middle: the calcium is in the chalk. Right: soap comes, and it stays free. The sodium ions are left out.
 :::
 
-One carbonate ion does the work of two soap ions, and it is a much lighter thing. For the basin of @ex:soa-basin the sum gives 0.0125 mol of it, or 1.3 g of dry washing soda, and 7.7 g of soap would be saved. This is a sum and not a recipe for your wash: a powder for the laundry has its share in it already. The powders for the laundry still do this, and Chapter 8 takes them apart. So does a [water softener]{.idx}, in another way. It lets the water run over small beads that hold sodium ions, and they swap them for calcium.
+One carbonate ion does the work of two soap ions, and it is a much lighter thing. For the basin of @ex:soa-basin the sum gives 0.0125 mol of it, or 1.3 g of dry washing soda, and 7.7 g of soap would be saved. This is a sum and not a recipe for your wash. A powder for the laundry has washing soda or a relative of it in it already, and Chapter 8 takes such powders apart. A [water softener]{.idx} takes the calcium out in another way. It lets the water run over small beads that hold sodium ions, and they swap them for calcium.
 
 And dish liquid? Many of its surfactants have a sulfate head, $\ce{ROSO3-}$, where R is the tail, and calcium holds this head less firmly than the head of a soap. So the second sister gets a foam from her dish liquid and none from the bar. It is a smaller foam than in the hills, because hard water takes some of the lather there too [@dwihardness2026].
 

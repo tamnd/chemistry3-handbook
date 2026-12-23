@@ -94,7 +94,7 @@ A ball of $N$ surfactant molecules has a core of tails. Each tail has the volume
 
 1. Why can the radius of the core not be larger than $l$?
 2. Show that each head has the area $3v/r$ on the surface of a core with the radius $r$.
-3. For 12 carbon atoms take $v = \qty{0.375}{nm^3}$ and $l = \qty{1.51}{nm}$. What is the largest number of molecules in a round ball? What is the smallest area for each head?
+3. For a tail with 12 carbon atoms, $l = \qty{1.51}{nm}$. For $v$ take the room of one molecule of dodecane, $\ce{C12H26}$, in the liquid: it has 170.3 g/mol and 0.7495 g/mL at 20 °C [@pubchem2026]. Compute $v$. What is the largest number of molecules in a round ball? What is the smallest area for each head?
 4. In a flat double layer each head has the area $v/l$. Compute it. Calcium pulls two heads close together. What shape do you expect for scum?
 :::
 

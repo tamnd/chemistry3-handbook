@@ -25,7 +25,7 @@ chbFigure("add-soap-count-balls", (function () {
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
-      return { single: Math.min(v.add, CMC), balls: Math.max(0, v.add - CMC), say: v.add === 0 ? "none" : v.add <= CMC ? "few" : "many" };
+      return { single: Math.min(v.add, CMC), balls: Math.max(0, v.add - CMC), say: v.add === 0 ? "none" : v.add <= CMC ? "few" : v.add < 12 ? "first" : "many" };
     },
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], vi = t.lang === "vi", k, a, n, r;

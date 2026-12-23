@@ -8,7 +8,7 @@ The same plate with a cold film of fat, twice. Left: water stands on the fat in 
 
 Dinner is over. On one plate the fat of the roast has gone cold, and it lies there as a thin white film. Somebody holds the plate under the tap. The water does not wet it. It draws together into round drops, and the drops roll over the fat and off the rim. After a minute the film is still there.
 
-Then comes one drop of dish soap, no larger than a pea. The water lies flat at once. A sponge goes round, the water turns cloudy, and the fat runs down the drain. A finger on the clean plate squeaks (@fig:soa-opening).
+Then comes one drop of dish soap, no larger than a lentil. The water lies flat at once. A sponge goes round, the water turns cloudy, and the fat runs down the drain. A finger on the clean plate squeaks (@fig:soa-opening).
 
 Look at the amounts. The fat on the plates of a family weighs a few grams. The part of the drop that does the work weighs about a hundredth of a gram. How can so little do so much?
 

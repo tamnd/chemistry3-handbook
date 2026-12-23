@@ -7,7 +7,6 @@ from _e1_ghs import pictogram
 from chb.figlib import FILL, FULL, figure
 
 COLOURS = "real"
-SODIUM = "#A16207"
 
 
 def piece(c, x, y0, y1):
@@ -34,6 +33,6 @@ def fat_to_soap(c):
     piece(c, 8.3, ys[0], ys[-1])
     c.text((8.3, 0.6), STRUT + "glycerol")
     for y in ys:
-        ion(c, (9.45, y), r"\mathrm{Na^+}", 0.3, SODIUM)
+        ion(c, (9.45, y), r"\mathrm{Na^+}", 0.3)
         surfactant(c, (10.15, y), 0, length=2.5, r=0.2, corners=17, swing=0.09)
     c.text((11.3, 0.6), STRUT + "three soap ions")

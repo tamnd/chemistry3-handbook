@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure e1-01-water-holds-water from figs/E1/e1-01-water-holds-water.py, function water_holds_water; fig:soa-water-holds-water -->
-<metadata id="m3-figure">{"name": "e1-01-water-holds-water", "source": "figs/E1/e1-01-water-holds-water.py", "function": "water_holds_water", "labels": ["fig:soa-water-holds-water"], "sha256": "4691ec480b15b6ce20917d58736bbbb303d1277c92bd14672f14cb982d6cf237", "kind": "particles", "alt": "Molecules of water in rows, with dashed lines between neighbours, and at the right the edge of a drop of oil. A marked molecule in the middle has four dashed lines to four partners. A marked molecule at the edge has three partners, and its side to the oil has none."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-water-holds-water", "source": "figs/E1/e1-01-water-holds-water.py", "function": "water_holds_water", "labels": ["fig:soa-water-holds-water"], "sha256": "3ff4e53dc745fdf4cb4c187129f229ea0ce075ed0d3fbb3fa482f23429a4c0b5", "kind": "particles", "alt": "Molecules of water in rows, with dashed lines between neighbours, and at the right the edge of a drop of oil. A marked molecule in the middle has four dashed lines to four partners. A marked molecule at the edge has three partners, and no water stands on its side to the oil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -523,7 +523,7 @@
 <use xlink:href="#glyph-0-3" x="152.784" y="33.122"/>
 <use xlink:href="#glyph-0-9" x="156.102" y="33.122"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 314.4 102.49 L 238.35 102.49 C 237.8 102.49 237.36 102.93 237.36 103.48 L 237.36 115.37 C 237.36 115.92 237.8 116.36 238.35 116.36 L 314.4 116.36 C 314.95 116.36 315.39 115.92 315.39 115.37 L 315.39 103.48 C 315.39 102.93 314.95 102.49 314.4 102.49 Z M 314.4 102.49 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 328.68 102.49 L 238.35 102.49 C 237.8 102.49 237.36 102.93 237.36 103.48 L 237.36 115.37 C 237.36 115.92 237.8 116.36 238.35 116.36 L 328.68 116.36 C 329.22 116.36 329.67 115.92 329.67 115.37 L 329.67 103.48 C 329.67 102.93 329.22 102.49 328.68 102.49 Z M 328.68 102.49 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-6" x="238.842" y="111.606"/>
 <use xlink:href="#glyph-0-10" x="241.661" y="111.606"/>
@@ -546,16 +546,21 @@
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-7" x="277.503" y="111.606"/>
 <use xlink:href="#glyph-0-1" x="282.337" y="111.606"/>
-<use xlink:href="#glyph-0-7" x="286.833" y="111.606"/>
-<use xlink:href="#glyph-0-8" x="291.668" y="111.606"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-10" x="297.885" y="111.606"/>
-<use xlink:href="#glyph-0-8" x="302.685" y="111.606"/>
-<use xlink:href="#glyph-0-3" x="306.672" y="111.606"/>
+<use xlink:href="#glyph-0-13" x="289.063" y="111.606"/>
+<use xlink:href="#glyph-0-5" x="295.727" y="111.606"/>
+<use xlink:href="#glyph-0-6" x="299.803" y="111.606"/>
+<use xlink:href="#glyph-0-8" x="302.622" y="111.606"/>
+<use xlink:href="#glyph-0-3" x="306.609" y="111.606"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-8" x="309.928" y="111.606"/>
+<use xlink:href="#glyph-0-10" x="312.158" y="111.606"/>
+<use xlink:href="#glyph-0-8" x="316.957" y="111.606"/>
+<use xlink:href="#glyph-0-3" x="320.944" y="111.606"/>
+</g>
+<g fill="#1d4ed8">
+<use xlink:href="#glyph-0-8" x="324.2" y="111.606"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-13" x="35.721" y="172.069"/>
