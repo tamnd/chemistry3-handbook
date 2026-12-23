@@ -21,7 +21,7 @@ All that the short formula asks for. For CaCl₂: three ions, the charges 2 and 
 ::: model mod:cyc-kapustinskii (The short formula of Kapustinskii) {lean="none: a fit to measured crystals, not a law"}
 A formula unit has $\nu$ ions with the charges $z_+$ and $z_-$, and $r$ is the sum of the sizes of the two ions. Then
 $$ E_\mathrm{latt} \approx \qty{121380}{kJ.pm/mol} \times \frac{\nu\,\lvert z_+z_-\rvert}{r}\left(1 - \frac{\qty{34.5}{pm}}{r}\right). $$ {#eq:cyc-kapustinskii}
-It is a fit. In this chapter it comes out 4 to 5 percent too small for the salts of lithium to rubidium, 8 percent too small for those of caesium, and within 2 percent for the halides of magnesium to barium.
+It is a fit. For the salts of lithium to rubidium it comes out 4 to 5 percent too small, and for those of caesium 8 percent. For the halides of magnesium to barium it is right within 2 percent.
 :::
 
 The constant is no mystery. It is $C$ times one half of the Madelung constant of rock salt: $138{,}935 \times 0.874 = 121{,}400$. So the formula treats every crystal as if it were rock salt. The 34.5 pm stand for the push. For salt $34.5/282$ is 0.122, as if $n$ were 8.2.
@@ -72,7 +72,7 @@ The formula gives 560, 659, 762, 999, 2054, 2254, 2630 and 3855 kJ/mol for them.
 
 ## What is it good for? {#sec:cyc-melting}
 
-You cannot feel a lattice enthalpy, but you can melt a crystal. In the melt the ions are loose, though still close together, so melting costs only a small part of the lattice. Still, the order may be kept. @fig:cyc-melting-follows-lattice has four sodium salts. From fluoride to iodide the lattice becomes weaker, and the melting point falls from 1269 to 933 K [@janaf2026].
+No thermometer shows a lattice enthalpy, but it does show when a crystal melts. In the melt the ions are loose, though still close together, so melting costs only a small part of the lattice. Still, the order may be kept. @fig:cyc-melting-follows-lattice has four sodium salts. From fluoride to iodide the lattice becomes weaker, and the melting point falls from 1269 to 933 K [@janaf2026].
 
 ::: figure fig:cyc-melting-follows-lattice {fig=i1-02-melting-follows-lattice width=0.9}
 The melting points of four sodium salts against their lattice enthalpies. Data: [@janaf2026; @wagman1982].
@@ -87,7 +87,7 @@ Sizes tempt us to ask for more. Could they also foretell the *pattern*? There is
 It is a fine idea with a clear forecast. @fig:cyc-size-ratio-map tests it with 17 salts of the alkali metals.
 
 ::: figure fig:cyc-size-ratio-map {fig=i1-02-size-ratio-map width=1}
-The ratio of the two sizes for 17 salts, and the pattern that each one has. In the band where a point lies, the rule wants the number of neighbours that is written there. Full points obey, open ones do not.
+The ratio of the two sizes for 17 salts, and the pattern that each one has. In the band where a point lies, the rule foretells the number of neighbours that is written there. Full points obey, open ones do not.
 :::
 
 It is right for 10 of 17. Five salts should have eight neighbours and have six, and two should have four and have six. A textbook says the same of the rule: for these salts it gets about half [@libretextsradius2026]. Why does it fail so often? You know the reason already. The Madelung constants for six and eight neighbours differ by less than one percent. Where so little is at stake, small things decide, such as the push between ions of one sign or the leaning clouds. A rule about balls does not see them.

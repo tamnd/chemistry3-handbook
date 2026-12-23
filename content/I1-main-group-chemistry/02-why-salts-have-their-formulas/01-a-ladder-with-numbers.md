@@ -24,7 +24,7 @@ Now go up from the elements, one step at a time.
 4. *An electron in.* $\ce{Cl + e- -> Cl-}$: −354.81 kJ. This is the only step down.
 5. *The ions come together.* $\ce{Na+ + Cl- -> NaCl(s)}$: here is the gap.
 
-@fig:cyc-ladder-of-salt draws it to scale. After step 4 you stand high above the start. The crystal lies deep below it. The long arrow between them is the step that nobody can do in one piece, and yet its length is fixed. Both of its ends are known.
+@fig:cyc-ladder-of-salt draws it to scale. After step 4 you stand high above the start. The crystal lies far below it. The long arrow between them is the step that nobody can do in one piece, and yet its length is fixed. Both of its ends are known.
 
 ::: figure fig:cyc-ladder-of-salt {fig=i1-02-ladder-of-salt width=1}
 The ladder of one mole of NaCl at 25 °C, to scale. Four steps lead from the elements to the ions in the gas, and the heat of formation leads to the crystal. The long arrow closes the gap. Data: [@wagman1982].
@@ -109,7 +109,7 @@ Now read the ladder of salt for its story. Three steps cost, together 731 kJ/mol
 ::: misconception mis:cyc-breaking-gives (A crystal gives energy when it breaks)
 *"The lattice energy is stored in the crystal. When the crystal breaks, it comes out."* The words *lattice energy* invite this thought. The belief that a broken bond gives energy is old and strong. In one survey more than 600 students of biology and medicine were asked, and the title of the paper calls the idea "persistent" [@galley2004]. In another study 250 students were followed through a whole course on energy and bonds [@barker2000].
 
-Look at @fig:cyc-breaking-costs. If the crystal gave 787 kJ when it broke, then the free ions would lie *below* the crystal. Each grain of salt would fly apart into ions by itself. The salt stays in its shaker, so the ions lie above. The energy comes out when the crystal *forms*. The lattice enthalpy is not a store. It is a debt that somebody must pay who wants the ions back.
+Go back to the ladder of @sec:cyc-five-steps, and look at @fig:cyc-breaking-costs. If the crystal gave 787 kJ when it broke, then the free ions would lie *below* the crystal. Each grain of salt would fly apart into ions by itself. The salt stays in its shaker, so the ions lie above. The energy comes out when the crystal *forms*. The lattice enthalpy is not a store. It is a debt, and whoever asks for the free ions must pay it.
 :::
 
 ::: figure fig:cyc-breaking-costs {fig=i1-02-breaking-costs width=0.9}

@@ -77,9 +77,9 @@ This is where the simple rule comes from that you learned first: groups 1, 2 and
 
 ::: misconception mis:cyc-full-shell (The full shell is the reason)
 <!-- chb:allow W006 the wrong idea in the words of the people who hold it -->
-*"Magnesium gives two electrons because it wants a full shell, and with a full shell it is stable."* Ask students in college which species are stable, and many choose every one with a full outer shell, even $\ce{Na^7-}$ or $\ce{C^4+}$. They do not look at the charge or at the surroundings [@taber2009].
+*"Magnesium gives two electrons because it wants a full shell, and with a full shell it is stable."* Ask students in college which species are stable. Many choose every one with a full outer shell, even $\ce{Na^7-}$ or $\ce{C^4+}$. They do not look at the charge or at the surroundings [@taber2009].
 
-Test it with @fig:cyc-full-shell-costs. A magnesium atom by itself lies 2201 kJ/mol *below* the ion $\ce{Mg^2+}$ with its full shell. By itself it would never go there. In a crystal with chloride it does, since the crystal pays 2524. The full shell tells you where the cheap electrons end. What pays for them is the pull between the charges.
+Test it with the prices of @sec:cyc-who-pays, which @fig:cyc-full-shell-costs shows once more. A magnesium atom by itself lies 2201 kJ/mol *below* the ion $\ce{Mg^2+}$ with its full shell. By itself it would never go there. In a crystal with chloride it does, since the crystal pays 2524. The full shell tells you where the cheap electrons end. What pays for them is the pull between the charges.
 :::
 
 ::: figure fig:cyc-full-shell-costs {fig=i1-02-full-shell-costs width=0.9}

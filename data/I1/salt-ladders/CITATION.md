@@ -29,7 +29,7 @@ The numbers behind Chapter 2 of volume I1. From them `fetch.py` builds the ladde
 
 The enthalpy of formation of Na+ in the gas is the enthalpy of the atom, plus the ionization energy, plus 5/2 RT. The last part is 6.197 kJ/mol. It is there because the source counts the free electron as a gas at 25 °C. For Cl- the electron affinity and 5/2 RT go off the enthalpy of the atom. In a salt the two parts of 5/2 RT cancel.
 
-The Technical Note prints its own values for these ions, and this folder does not use them. In part 3 the ions of the halogens come from older electron affinities: the chloride ion has -58.8 kcal/mol, which is 13 kJ/mol above the value of today. In part 8 the ion of lithium in the gas does not have the 5/2 RT in it. The Bureau repaired both in its edition of 1982.
+The Technical Note prints its own values for these ions, and this folder does not use them. In part 3 the ions of the halogens come from older electron affinities: the chloride ion has -58.8 kcal/mol, which is 13 kJ/mol lower than the value of today. In part 8 the ion of lithium in the gas does not have the 5/2 RT in it. The Bureau repaired both in its edition of 1982.
 
 ## The edition of 1982
 

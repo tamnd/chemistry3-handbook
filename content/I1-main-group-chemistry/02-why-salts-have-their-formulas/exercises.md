@@ -15,7 +15,7 @@ For @exr:cyc-five-loose-numbers. The ladder of CsF to scale, without its numbers
 :::
 
 ::: exercise exr:cyc-ladder-of-rubidium {level=1 kind=computation}
-For rubidium chloride: metal to atoms +80.88, half a mole of $\ce{Cl2}$ to atoms +121.68, an electron out of rubidium +409.22, an electron into chlorine −354.81, and the heat of formation −435.35 kJ/mol. How large is the lattice enthalpy? Between which two chlorides of the text should it lie? Does it?
+These are the steps for rubidium chloride, in kJ/mol. Metal to atoms +80.88, half a mole of $\ce{Cl2}$ to atoms +121.68, an electron out of rubidium +409.22, an electron into chlorine −354.81. The heat of formation is −435.35. How large is the lattice enthalpy? Between which two chlorides of the text should it lie? Does it?
 :::
 
 ::: exercise exr:cyc-who-pays-for-the-second {level=1 kind=context}
@@ -41,7 +41,7 @@ Find the lattice enthalpy of $\ce{CaCl2}$ from the ions of the table in Section 
 :::
 
 ::: exercise exr:cyc-wrong-sign {level=2 kind=context}
-A student wants the lattice enthalpy of $\ce{NaF}$ and hands in the page of @fig:cyc-problem-judge-page. The result is −220 kJ/mol, and the student writes: "Negative, so the crystal falls apart by itself." Find the slip. Then say how you can see from the size of the number that something is wrong, before you look for the slip.
+A student computes the lattice enthalpy of $\ce{NaF}$ and hands in the page of @fig:cyc-problem-judge-page. The result is −220 kJ/mol, and the student writes: "Negative, so the crystal falls apart by itself." Find the slip. Then say how you can see from the size of the number that something is wrong, before you look for the slip.
 :::
 
 ::: figure fig:cyc-problem-judge-page {fig=i1-02-problem-judge-page width=0.9}
@@ -98,7 +98,7 @@ A classmate does not like the loan for $\ce{ArCl}$. "Compute the crystal," she s
 :::
 
 ::: exercise exr:cyc-seven-or-nine {level=3 kind=estimation}
-Is the exponent of salt 7 or 9? Someone wants to decide it with a better ladder. How good must the lattice enthalpy be, in percent? The ladder is good to about 0.1 percent. Why does the plan fail all the same? What should be measured instead?
+Is the exponent of salt 7 or 9? Someone plans to decide it with a better ladder. How good must the lattice enthalpy be, in percent? The ladder is good to about 0.1 percent. Why does the plan fail all the same? What should be measured instead?
 :::
 
 ::: exercise exr:cyc-one-sided-error {level=3 kind=data}

@@ -77,7 +77,7 @@ The second chloride ion pays 233, and the crystal pays 1538 more than before. To
 ::: solution exr:cyc-who-pays-for-the-second
 Going from $\ce{CaCl}$ to $\ce{CaCl2}$, three things change. One electron more leaves calcium: +1152. One chlorine atom more is made and takes it: −233 from the elements. The crystal of $\ce{Ca^2+}$ and two $\ce{Cl-}$ holds with 2255 in place of 718: −1538.
 
-The sum is $1152 - 233 - 1538 = -619$. This is just the difference of the two heats of formation, −796 and −177. The crystal pays more than the whole price of the second electron.
+The sum is $1152 - 233 - 1538 = -619$. It is the difference of the two heats of formation, −796 and −177. The crystal pays more than the whole price of the second electron.
 :::
 
 ::: answer exr:cyc-rank-three
@@ -87,7 +87,7 @@ $\ce{KBr} < \ce{NaF} < \ce{MgO}$. The formula gives 659, 892 and about 3850 kJ/m
 ::: solution exr:cyc-rank-three
 Look at the charges first. Magnesium oxide has 2 and 2, so a factor of 4 against the others. Then the sizes: both ions of $\ce{NaF}$ are smaller than those of $\ce{KBr}$, 232 against 330 pm. This gives a factor of about 1.4. The two factors together are 5.6, and the magnesium and oxide ions are a little closer still.
 
-With @eq:cyc-kapustinskii: $121380 \times 2/330 \times (1 - 34.5/330) = 659$ for $\ce{KBr}$. The same way gives $121380 \times 2/232 \times 0.851 = 891$ for $\ce{NaF}$ and $121380 \times 8/211 \times 0.836 = 3850$ for $\ce{MgO}$.
+With @eq:cyc-kapustinskii: $121380 \times 2/330 \times (1 - 34.5/330) = 659$ for $\ce{KBr}$. The same way gives $121380 \times 2/231.7 \times 0.851 = 892$ for $\ce{NaF}$ and $121380 \times 8/210.7 \times 0.836 = 3853$ for $\ce{MgO}$.
 :::
 
 ::: answer exr:cyc-news-line
@@ -274,5 +274,5 @@ $A$ is multiplied by $1.01^2 = 1.0201$. From $r_0 = (nB/A)^{1/7}$ the distance i
 
 The energy is $-\dfrac{A}{r_0}\left(1 - \tfrac18\right)$, so it is multiplied by $1.0201/0.99716 = 1.0230$.
 
-It is more than 2 percent. The stronger charge gives 2.0 directly, and the ions come a little closer, which gives the rest. In general $E$ goes with $A^{n/(n-1)}$. The world of this problem is only half built, of course. With another charge the clouds and their push would change too.
+It is more than 2 percent. The stronger charge gives 2.0 directly, and the ions come a little closer, which gives the rest. In general $E$ goes with $A^{n/(n-1)}$. The world of this problem is only half built. With another charge the clouds and their push would change too.
 :::

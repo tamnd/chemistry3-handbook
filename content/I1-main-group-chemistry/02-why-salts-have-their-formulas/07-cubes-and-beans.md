@@ -18,19 +18,19 @@ Write down your guess first: of ten crystals, ______ will fit into a corner of 9
 The dish under its roof of paper, and three paper corners beside a crystal, seen from above. A drawing. Your crystals will be smaller and less even.
 :::
 
-::: lab lab:cyc-salt-cubes (Ten crystals and three corners) {kind=home kit=kitchen,pharmacy,measuring materials="salt 40 g, warm-water 100 mL, paper 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:cyc-salt-cubes (Ten crystals and three corners) {kind=home kit=kitchen,pharmacy,measuring materials="salt 40 g, warm-water 100 mL, water 1 L, paper 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
-You need 40 g of table salt, 100 mL of warm water from the tap, a cup and a spoon, a wide flat dish of plastic, best a dark one, two sheets of paper, a ruler and a pencil. A phone that takes pictures is a good help. Work for half an hour, wait for some days, and look for another half an hour.
+You need 40 g of table salt, 100 mL of warm water from the tap, a cup and a spoon, and a wide flat dish of plastic, best a dark one. You also need two sheets of paper, a ruler and a pencil. A phone that takes pictures is a good help. Work for half an hour, wait for some days, and look for another half an hour.
 
 ::: safety
 
 Read this first. The danger here is salt water that somebody drinks, because it looks like water.
 
-- **The salt water:** this cup holds more than 30 g of salt. So much salt makes a person very ill, and a small child even more easily [@poisoncontrolsalt2026]. So write "salt water, do not drink" on the cup and on the dish. While they stand for days, they are in a place that no child and no animal can reach.
+- **The salt water:** this cup holds more than 30 g of salt. So much salt makes a person badly ill, and a small child even more easily [@poisoncontrolsalt2026]. So write "salt water, do not drink" on the cup and on the dish. While they stand for days, they are in a place that no child and no animal can reach.
 - **The warm water:** it comes from the tap and is at most 50 °C warm. An adult pours it. Nothing in this lab is heated, on a stove or in any other way.
 - **Eyes and hands:** wear safety glasses while you pour and stir, and when you lift crystals out of the dish. A splash of salt water burns in the eye. Rinse it with plenty of water from the tap. Wash your hands at the end.
 - **Not for food:** nobody tastes the crystals, and the salt does not go back to the kitchen. Wash the cup, the spoon and the dish well.
-- **Throw away:** the salt and the salt water go into the sink with a lot of water.
+- **Throw away:** the salt and the salt water go into the sink with plenty of water.
 - **If something goes wrong:** when a child has eaten salt or has drunk salt water, call the poison centre at once, also when the child feels well. Do not make the child vomit. Write the number here before you start: ______
 
 :::

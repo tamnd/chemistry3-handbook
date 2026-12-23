@@ -15,6 +15,8 @@ The ladder as a tool. Four questions, each at the place on the ladder where it i
 
 And what stands behind the second question: the pull of all the ions adds up to a fixed multiple of the pull of one pair, if you count in neutral pieces (@def:cyc-madelung-constant). The push of the clouds takes back about one eighth (@der:cyc-born-lande). For the salts of the alkali metals this picture of charged balls is right within 3 to 7 percent. Where the ladder lies far above it, as for silver chloride, electrons are shared too (@sec:cyc-too-strong).
 
+Two things you can touch belong to it. The corners of a salt crystal repeat the pattern of its ions (@lab:cyc-salt-cubes), and a flat crystal of beans shows why you must cut in half what lies on the frame (@lab:cyc-sum-with-beans).
+
 ## Formulas
 
 | Formula | What it is good for | When it fails |

@@ -47,14 +47,14 @@ Five more lattices for loans: $\ce{MgF2}$ 2961, $\ce{AlCl3}$ 5488, $\ce{LiCl}$ 8
 | $\ce{NeF}$ | $\ce{NaF}$ | | | | | |
 | $\ce{XeF}$ | $\ce{CsF}$ | | | | | |
 | $\ce{XeCl}$ | $\ce{CsCl}$ | | | | | |
-| $\ce{HCl}$ as $\ce{H+Cl-}$ | $\ce{LiCl}$ | | | | | |
+| $\ce{HCl}$ as $\ce{H^+Cl^-}$ | $\ce{LiCl}$ | | | | | |
 
 1. *Warm up.* Close the ladder of $\ce{NaCl}$: ions minus lattice. You should land at −411. If you do not, find the slip now. It would go through the whole page.
 2. *Guess.* Before you compute, put a small mark beside each formula that you would strike out.
-3. *Test 1.* Compute the heat of formation of the twelve. Which lie above zero, so that the elements are better off alone? Write "fails" there.
+3. *Test 1.* Compute the heat of formation of the twelve. Which lie above zero, so that the elements are better off as they are? Write "fails" there.
 4. *Test 2.* Some are left. Each of them could fall apart into the metal and the chloride that you know. The heats of formation of the known chlorides are −641 for $\ce{MgCl2}$, −796 for $\ce{CaCl2}$ and −704 for $\ce{AlCl3}$. Write the equation with whole numbers, and compute how much heat comes out for one mole of the candidate.
 5. *Shake the loan.* Make each borrowed lattice 10 percent stronger and then 10 percent weaker. Does any verdict change?
-6. *The last row.* Your ladder says something about $\ce{H+Cl-}$. But there is hydrogen chloride in the bottle of every laboratory, and its heat of formation is −92. Who is wrong?
+6. *The last row.* Your ladder says something about $\ce{H^+Cl^-}$. But there is hydrogen chloride in the bottle of every laboratory, and its heat of formation is −92. Who is wrong?
 
 Do not turn the page before you have written your twelve verdicts.
 
@@ -68,7 +68,7 @@ Do not turn the page before you have written your twelve verdicts.
 Eighteen formulas and their heats of formation. Full points are measured salts. Open points have a lattice on loan, and the bar shows 10 percent more or less. Above the line the elements are better off.
 :::
 
-**Test 1.** Nine fail. $\ce{LiF2}$ is worst with +4518, then come $\ce{MgCl3}$ with +3900, $\ce{NaCl2}$ with +2187, $\ce{NeF}$ with +903, $\ce{KCl2}$ with +851, $\ce{ArCl}$ with +576, $\ce{H+Cl-}$ with +442, $\ce{XeCl}$ with +275 and $\ce{XeF}$ with +165. In the first three an electron would have to come from behind the wall. Potassium has the same wall, but a lower one, since its inner electrons are farther from the nucleus. In a noble gas the wall stands before the first electron.
+**Test 1.** Nine fail. $\ce{LiF2}$ is worst with +4518, then come $\ce{MgCl3}$ with +3900, $\ce{NaCl2}$ with +2187, $\ce{NeF}$ with +903, $\ce{KCl2}$ with +851, $\ce{ArCl}$ with +576, $\ce{H^+Cl^-}$ with +442, $\ce{XeCl}$ with +275 and $\ce{XeF}$ with +165. In the first three an electron would have to come from behind the wall. Potassium has the same wall, but a lower one, since its inner electrons are farther from the nucleus. In a noble gas the wall stands before the first electron.
 
 **Test 2.** Three pass the first test: $\ce{MgCl}$ with −129, $\ce{CaCl}$ with −177 and $\ce{AlCl2}$ with −258. All three fall at the second:
 
@@ -93,6 +93,6 @@ A fair judge says what was not looked at.
 1. *Heat is not Gibbs energy.* Half a mole of chlorine gas brings 33 kJ/mol of $T\Delta S$ against each salt, and $\ce{MgCl3}$ needs three such halves. This moves the open points in @fig:cyc-milestone-verdict up by some tens of kilojoules, and by about 100 at most. No verdict of test 1 changes.
 2. *A salt that is not the lowest can live.* Test 2 says where the way leads and not how long it takes.
 3. *Only the pressure of the air.* At some hundred thousand times that pressure other formulas win (Section 2.2).
-4. *Only ions.* You have just seen it with $\ce{HCl}$.
+4. *Only ions.* The candidate before this one was $\ce{HCl}$.
 
 You have done something here that chemists do each day. They ask a table before they ask a flask. It saves work, and with some substances it saves more than that.

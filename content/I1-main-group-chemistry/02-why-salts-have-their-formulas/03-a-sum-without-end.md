@@ -52,7 +52,7 @@ This is smaller than $1/R$ by the factor $a/R$. And if beside this block stands 
 The number of blocks at the distance $R$ grows with $R^2$. With charged blocks the total per shell grows with $R^2 \times 1/R = R$, and it runs away. With neutral blocks that cancel so well, each shell adds less than the one before.
 :::
 
-There is a lesson in this that goes beyond salt. The sum has infinitely many pulls and infinitely many pushes, and what comes out depends on the order in which you add them. Mathematics alone does not choose the order. The thing on your table does: a grain of salt is neutral, whichever way you cut it.
+There is a lesson in this that goes beyond salt. The sum has infinitely many pulls and infinitely many pushes, and what comes out depends on the order in which you add them. Mathematics by itself does not choose the order. The thing on your table does: a grain of salt is neutral, whichever way you cut it.
 
 ## One number for each pattern {#sec:cyc-one-number}
 

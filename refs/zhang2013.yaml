@@ -1,0 +1,14 @@
+key: zhang2013
+type: article
+authors: [Weiwei Zhang, Artem R. Oganov, Alexander F. Goncharov, Qiang Zhu, Salah Eddine Boulfelfel, Andriy O. Lyakhov, Elissaios Stavrou, Maddury Somayazulu, Vitali B. Prakapenka, Zuzana Konôpková]
+title: "Unexpected Stable Stoichiometries of Sodium Chlorides"
+journal: Science
+volume: 342
+number: 6165
+year: 2013
+pages: 1502-1505
+doi: 10.1126/science.1244989
+open: false
+note: Only the abstract was read. The authors computed which chlorides of sodium should exist under high pressure, and then made NaCl3 and Na3Cl.
+uses:
+  I1/02: The strange chlorides under pressure.
