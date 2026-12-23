@@ -40,4 +40,4 @@ Chapter 9 explains why an OH group shows no comb in most tubes, and what happens
 2. A program made the list with three lines for carvacrol. Whose mistake is it, if somebody writes "triplet" in a report: the program's, the reader's, or nobody's?
 3. "Large or small is safe, and 148 degrees is not." Where else in your life do you trust an order more than a number?
 
-And one thing to show. Hide your hands under the table and throw two coins. Your friend may ask only one question: "How many heads?" After 20 rounds your friend has to say how many coins you have. How sure can he be, and what would he have to see to be surer?
+And one thing to show. Hide your hands under the table and throw two coins. Your friend may ask only one question: "How many heads?" After 20 rounds your friend has to say how many coins you have. How sure can he be, and what would he have to see to be surer? The safety box of @lab:cpl-coins holds here, too.

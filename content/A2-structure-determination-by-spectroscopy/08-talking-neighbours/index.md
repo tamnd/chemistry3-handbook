@@ -12,7 +12,7 @@ But look at the signal itself. The three hydrogens of a $\ce{CH3}$ group change 
 
 Is the tube dirty? Are there three kinds of $\ce{CH3}$ group? Then it is strange that they stand there as 1 to 2 to 1. The ethyl group of any other clean substance shows the same three lines, with the same heights. So this is no accident of one tube.
 
-Now look at the second signal, at 2.40 ppm. It comes from the $\ce{CH2}$ group next door, and it has *four* lines. Take a pair of dividers. Open them to the gap between two lines of the first signal, and carry them over to the second one. The gap is the same.
+Now look at the second signal, at 2.40 ppm. It comes from the $\ce{CH2}$ group next door, and it has *four* lines. Take a pair of dividers, or a strip of paper with two marks. The strip has no sharp points. Take the gap between two lines of the first signal, and carry it over to the second one. The gap is the same.
 
 Two signals with the same step know each other. In this chapter you learn their language. It will tell you who lives next door to whom, how many live there, and at which angle.
 

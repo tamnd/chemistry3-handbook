@@ -22,7 +22,7 @@ You throw coins, count heads and fill squares on paper. It takes about 40 minute
 - **How to throw:** shake the coins in your closed hands and let them drop on a cloth from a hand's height. Nobody throws a coin at anybody, so you need no safety glasses.
 - **Afterwards:** wash your hands with soap. Many people have touched the coins.
 - **Throw away:** nothing. The coins go back into the purse.
-- **If something goes wrong:** if somebody has swallowed a coin, or perhaps has, call the emergency number of your country at once. Do not wait for a sign that something is wrong, and do not make the person vomit. Write the number here before you start: ______
+- **If something goes wrong:** if somebody had a coin in the mouth and cannot breathe, or breathes badly, call the emergency number of your country at once. Do the same if somebody has swallowed a coin, or perhaps has. Do not wait for a sign that something is wrong, and do not make the person vomit. Write the number here before you start: ______
 
 :::
 
@@ -73,5 +73,7 @@ In P1 and in Chapter 3 coins or cards stood for isotopes. There the two sides we
 - *There are more than 60 squares.* Someone filled a square twice. Make a stroke for each throw at the edge of the paper.
 
 ## Change one thing {#sec:cpl-lab-change}
+
+The safety box of the lab holds here, too, and you count these three coins before and after.
 
 Take two kinds of coins, one large and two small. A head of the large coin counts 3, and a head of a small one counts 1. Fill the squares for the sums 0 to 5. Which comb is this, and what is its tree? Predict the heights before you throw. (With 64 throws the six columns should have about 8, 16, 8, 8, 16 and 8 squares.)
