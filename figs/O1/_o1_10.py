@@ -60,6 +60,32 @@ def flat(m, a, b, xyz=None):
     return p @ np.stack([x, y, z], axis=1)
 
 
+def built(smiles, xyz):
+    """A molecule or an ion with places that are built by hand and not taken from a record: heavy atoms first, then their hydrogens."""
+    m = mo.read(smiles)
+    m.record = {"space": {"xyz": [list(map(float, p)) for p in xyz]}}
+    assert len(m.with_hydrogens().atoms) == len(xyz)
+    return m
+
+
+def bridge(coming=None):
+    """The bridged ion of ethene and bromine from round lengths: C to C 1.5, C to Br 2.1 and C to H 1.09 angstroms. The two carbon atoms
+    are on x and bromine is above. coming is a place for the bromide ion, a separate piece. Gives a list of molecules."""
+    high = math.sqrt(2.1 ** 2 - 0.75 ** 2)
+    hs = [(s * (0.75 + 0.47), -0.22, t * 0.96) for s in (-1, 1) for t in (-1, 1)]
+    out = [built("[CH2]1[CH2][Br+]1", [(-0.75, 0, 0), (0.75, 0, 0), (0, high, 0), *hs])]
+    assert all(abs(math.dist((0.75 * (1 if k > 1 else -1), 0, 0), h) - 1.09) < 0.01 for k, h in enumerate(hs))
+    if coming is not None:
+        out.append(built("[Br-]", [coming]))
+    return out
+
+
+def together(c, parts, turn, tilt, scale, at, more=()):
+    """Several molecules in one picture, mixed in depth."""
+    rest = [q for m in parts[1:] for q in models.pieces(c, m, turn, tilt, scale, at)]
+    models.molecule(c, parts[0], turn, tilt, scale, at, more=[*rest, *more])
+
+
 def lobe(half, side, turn, tilt, scale, at, iso=0.3, zeta=3.07, n=28):
     """The outline on the page of one half of the pi cloud, for two carbon atoms at -half and +half on x: the surface on which the sum
     of the two 2p orbitals (Slater, 1.625 for carbon) has the share iso of its largest value. Gives the outline and the depth."""
@@ -115,6 +141,26 @@ def clouded(c, m, a, b, turn, tilt, scale, at, colour=RICH, opacity=0.55, sheet=
     return p
 
 
+def bones(c, x, y, pts, bonds, unit=0.72, plus=None, marks=(), colour="ink"):
+    """A small skeleton for an ion that has no record: corners in bonds from (x, y), bonds as pairs of corners or (a, b, 2), and a plus
+    sign with a ring at the corner `plus`. marks are (corner, text, dx, dy). Gives the places of the corners."""
+    at = [np.array([x + unit * u, y + unit * v]) for u, v in pts]
+    for a, b, *n in bonds:
+        c.segment(at[a], at[b], color=colour, width=0.9)
+        if n:
+            u = (at[b] - at[a]) / np.linalg.norm(at[b] - at[a])
+            w = np.array([-u[1], u[0]]) * 0.11 * (1 if n[0] == 2 else -1)
+            c.segment(at[a] + 0.12 * u + w, at[b] - 0.12 * u + w, color=colour, width=0.9)
+    if plus is not None:
+        ring(c, at[plus], 0.17, POOR, 1.1)
+        ways = sorted(math.atan2(*(at[b if a == plus else a] - at[plus])[::-1]) for a, b, *_ in bonds if plus in (a, b))
+        gap, start = max((v - u, u) for u, v in zip(ways, [*ways[1:], ways[0] + 2 * math.pi], strict=True))
+        c.text(at[plus] + 0.38 * np.array([math.cos(start + gap / 2), math.sin(start + gap / 2)]), "$+$", color=POOR, gap=0)
+    for k, text, dx, dy in marks:
+        words(c, at[k][0] + dx, at[k][1] + dy, text)
+    return at
+
+
 def letters(c, atoms, bonds, at=(0.0, 0.0), unit=0.95, colour="ink", trim=0.23):
     """A small formula with letters: atoms {key: (x, y, text)} in bonds from `at`, bonds as pairs of keys, or (a, b, 2)."""
     spot = {k: (at[0] + unit * x, at[1] + unit * y) for k, (x, y, _) in atoms.items()}
@@ -129,6 +175,6 @@ def letters(c, atoms, bonds, at=(0.0, 0.0), unit=0.95, colour="ink", trim=0.23):
     return spot
 
 
-__all__ = ["ALKENES", "CENTRE", "GREY", "HEAT", "HIGH", "IN", "LOW", "ORANGE", "OUT", "POOR", "RICH", "RIGHT", "STRUT", "WRONG", "bent", "box",
-           "bubble", "clouded", "cross", "flat", "hook", "letters", "link", "lobe", "mid", "middle", "mol", "page", "put", "ring", "skel",
-           "state", "step", "table", "tint", "under", "way", "words"]
+__all__ = ["ALKENES", "CENTRE", "GREY", "HEAT", "HIGH", "IN", "LOW", "ORANGE", "OUT", "POOR", "RICH", "RIGHT", "STRUT", "WRONG", "bent", "bones",
+           "box", "bridge", "bubble", "built", "clouded", "cross", "flat", "hook", "letters", "link", "lobe", "mid", "middle", "mol", "page", "put", "ring", "skel",
+           "state", "step", "table", "tint", "together", "under", "way", "words"]
