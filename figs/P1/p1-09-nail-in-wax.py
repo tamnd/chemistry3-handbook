@@ -21,7 +21,7 @@ def chain(c, x, y, slope=0.0, color=MARK):
 
 @figure("p1-09-nail-in-wax", size=(FULL, 2.2), panels=2, kind="particles",
         alt="Left, a pile of zigzag lines, the molecules of wax, in five rows with small gaps between them. Right, a "
-            "wedge, the tip of a nail, has gone in from above. The lines beside it have moved apart and tilt down along "
+            "wedge, the tip of a fingernail, has gone in from above. The lines beside it have moved apart and tilt down along "
             "the wedge. Each line still has all its corners and is in one piece.")
 def nail_in_wax(a, b):
     for c in (a, b):

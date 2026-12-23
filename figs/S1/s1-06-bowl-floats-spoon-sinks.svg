@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s1-06-bowl-floats-spoon-sinks from figs/S1/s1-06-bowl-floats-spoon-sinks.py, function bowl_floats_spoon_sinks; fig:flo-bowl-floats-spoon-sinks -->
-<metadata id="m3-figure">{"name": "s1-06-bowl-floats-spoon-sinks", "source": "figs/S1/s1-06-bowl-floats-spoon-sinks.py", "function": "bowl_floats_spoon_sinks", "labels": ["fig:flo-bowl-floats-spoon-sinks"], "sha256": "c7d65fa5e82c4f6be6c54e496d81d12f04340f65e7266c7a93b80b2874958319", "kind": "drawing", "alt": "A wide clear tub with water. A metal bowl lies at the top of the water. A metal spoon lies on the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-bowl-floats-spoon-sinks", "source": "figs/S1/s1-06-bowl-floats-spoon-sinks.py", "function": "bowl_floats_spoon_sinks", "labels": ["fig:flo-bowl-floats-spoon-sinks"], "sha256": "a8d0e26fa2210b3ed7b829886be9aa5332c847fda724146bdbded2f67b3dd648", "kind": "drawing", "alt": "A wide clear tub with water. A metal bowl lies at the top of the water. A metal spoon lies on the bottom."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 216 123 L 305 123 L 305 181.29 L 216 181.29 Z M 216 123 "/>

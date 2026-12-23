@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure s1-06-lab-guess-and-see from figs/S1/s1-06-lab-guess-and-see.py, function lab_guess_and_see; fig:flo-guess-and-see -->
-<metadata id="m3-figure">{"name": "s1-06-lab-guess-and-see", "source": "figs/S1/s1-06-lab-guess-and-see.py", "function": "lab_guess_and_see", "labels": ["fig:flo-guess-and-see"], "sha256": "94bfac7809f61020c36fde77f0cc982131cb2a29d8ea7d980187dac4113e3df2", "kind": "graph", "alt": "An empty chart with six rows: a wooden board, a metal spoon, a wooden spoon, an apple, a plastic bottle and a stone. Each row has two small tubs with water, one under the words my guess and one under the words I saw."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-lab-guess-and-see", "source": "figs/S1/s1-06-lab-guess-and-see.py", "function": "lab_guess_and_see", "labels": ["fig:flo-guess-and-see"], "sha256": "9edcf651802aa97ba4d21ce36a0cc784e93f16953a57ca65aa2d72fbc6ce88e9", "kind": "graph", "alt": "An empty chart with six rows: a wooden board, a metal spoon, a wooden spoon, an apple, a plastic bottle and a stone. Each row has two small tubs with water, one under the words my guess and one under the words I saw."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s1-04-not-fair from figs/S1/s1-04-not-fair.py, function not_fair; fig:wet-not-fair -->
-<metadata id="m3-figure">{"name": "s1-04-not-fair", "source": "figs/S1/s1-04-not-fair.py", "function": "not_fair", "labels": ["fig:wet-not-fair"], "sha256": "47dd00fd072efc479a34ae77885e8f8e3def3cfccf6332aa93fc5f7d4e15c1d3", "kind": "story", "alt": "Sam and Mai stand at a table, and the grandfather stands between them. In front of each one a kitchen sieve sits on a yellow bowl. A piece of violet cotton lies in the sieve of Sam. He pours water on it from a large spoon, and drops fall into his bowl. A piece of pink wool lies in the sieve of Mai. She pours water on it from a small spoon, and no drop falls."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-not-fair", "source": "figs/S1/s1-04-not-fair.py", "function": "not_fair", "labels": ["fig:wet-not-fair"], "sha256": "1289cb378feda56ba5d8737e57c70281c2c8a8d7cc0829742cae88c14f648466", "kind": "story", "alt": "Sam and Mai stand at a table, and the grandfather stands between them. In front of each one a kitchen sieve sits on a yellow bowl. A piece of violet cotton lies in the sieve of Sam. He pours water on it from a large spoon, and drops fall into his bowl. A piece of pink wool lies in the sieve of Mai. She pours water on it from a small spoon, and no drop falls."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.02 2 L 367 2 L 367 191.96 L 2.02 191.96 Z M 2.02 2 "/>

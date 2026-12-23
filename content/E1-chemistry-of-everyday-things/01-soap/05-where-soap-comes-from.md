@@ -25,7 +25,7 @@ Sodium hydroxide, also called lye or caustic soda, and what it does. Children ar
 
 The base is sodium hydroxide, sold as lye or caustic soda. It does to you what it does to the fat. Skin and eyes are built with fats and proteins, and lye cuts both. It burns each tissue that it touches, it can blind, and it gets hot when it meets water [@poisoncontrollye2026]. A splash in an eye is a matter of seconds. In 2020 six brands of it were called back in the United States, because their packs had no lock against children [@poisoncontrollye2026].
 
-Lye also stands in some homes as a drain cleaner. If it gets on the skin or into an eye, rinse at once with a lot of running water, call the poison centre or the emergency number while you rinse, and do not stop until they tell you to. If somebody has swallowed it, call the emergency number at once, and do not make the person vomit [@poisoncontrollye2026; @poisoncontrolfirstaid2026].
+Lye also stands in some homes as a drain cleaner. If it gets on the skin or into an eye, rinse at once with plenty of running water. Call the poison centre or the emergency number while you rinse, and do not stop until they tell you to. If nobody can call, rinse for at least 20 minutes first. If somebody has swallowed it, call the emergency number at once, and do not make the person vomit [@poisoncontrollye2026; @poisoncontrolfirstaid2026].
 
 A factory has closed vessels, face shields, showers in the wall, and a laboratory that tests each batch for lye that is left over. A kitchen has none of these. If you would like soap with your own colours and shapes, shops sell soap that is ready and only needs to be melted. In that soap the lye is used up already. Melted soap is hot and sticks to the skin, so an adult does the melting, as the pack says, and children keep away.
 
@@ -71,14 +71,14 @@ A few rules belong to every soap, and @fig:soa-soap-in-the-eye has the one for w
 
 ::: pitfall pit:soa-safe (Safe with soap)
 - **One product at a time.** Dish soap never meets another cleaner. It can hold an acid, and another one can hold bleach, and then a dangerous gas can form [@poisoncontroldishsoap2026]. Nobody can see this from the colour or the smell of the bottle.
-- **In an eye:** soap stings. Take out contact lenses. Rinse at once with running water for at least 15 minutes, with the eye open, and call the poison centre while you rinse [@poisoncontrol2026].
+- **In an eye:** soap stings. Rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Swallowed:** a small amount of soap for the hands usually does no serious harm [@poisoncontrolsoap2026]. This is not true for the capsules and powders for the laundry or the dishwasher. Call the poison centre at once all the same, and do not make the person throw up.
 - **In the laundry:** capsules of liquid soap look like sweets, and small children bite into them. They are locked away. If a child has bitten into one, call the poison centre at once, even when nothing is to be seen [@poisoncontrolpods2026]. If the child has trouble breathing or does not wake up, call the emergency number.
 - The product stays in its first bottle with its label, locked away or out of sight and reach of children, and never in a cup or a drink bottle.
 :::
 
 ::: figure fig:soa-soap-in-the-eye {fig=e1-01-soap-in-the-eye width=1}
-Soap in an eye: open eye, running water, a clock, and the telephone.
+Soap in an eye. Water comes first, and somebody calls while it runs. The clock is for the case that nobody can call.
 :::
 
 ::: check chk:where-soap-comes-from
