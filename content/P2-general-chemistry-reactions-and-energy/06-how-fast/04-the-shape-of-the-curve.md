@@ -44,7 +44,7 @@ Run 26 at 55 °C [@daniels1921]. Each step has half the height of the step befor
 The **half-life** $t_{1/2}$ is the time in which the concentration of a substance falls to one half.
 :::
 
-What do the molecules do? Think of 1,000 dice. Every minute you throw all of them and take away each six. After the first throw about 833 are left, after the second about 694. Each throw takes away fewer dice, but always about the same part. After four throws a little more than half are gone, and after four more a little more than half of the rest.
+What do the molecules do? Think of 1000 dice. Every minute you throw all of them and take away each six. After the first throw about 833 are left, after the second about 694. Each throw takes away fewer dice, but always about the same part. After four throws a little more than half are gone, and after four more a little more than half of the rest.
 
 The gas behaves like the dice. In each minute, about 9 percent of the $\ce{N2O5}$ molecules that are left fall apart. A molecule that has survived for half an hour is no weaker than on its first minute. It has the same chance in the next minute as all the others. (Why does a molecule fall apart in this minute and not in another? The next section asks that.)
 

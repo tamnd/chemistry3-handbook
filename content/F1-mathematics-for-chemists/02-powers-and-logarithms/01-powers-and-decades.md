@@ -26,22 +26,22 @@ Twenty steps, then, and a drop goes from a syrup to nothing. The number 30,000,0
 
 ## Counting zeros {#sec:lgs-zeros}
 
-The number 1,000 is three tens multiplied, $10 \times 10 \times 10$. We write it $10^3$ and say "ten to the third". The small 3 is called the [exponent]{.idx}. It says how many tens are multiplied. For ten it also says how many zeros the number has.
+The number 1000 is three tens multiplied, $10 \times 10 \times 10$. We write it $10^3$ and say "ten to the third". The small 3 is called the [exponent]{.idx}. It says how many tens are multiplied. For ten it also says how many zeros the number has.
 
-Multiply 100 by 1,000. You get 100,000. Two zeros and three zeros make five zeros. In the new way of writing this is
+Multiply 100 by 1000. You get 100,000. Two zeros and three zeros make five zeros. In the new way of writing this is
 
 $$ 10^2 \times 10^3 = 10^{2+3} = 10^5. $$ {#eq:lgs-add}
 
 Read the line twice. On the left two numbers are *multiplied*. In the exponent, two numbers are *added*. Everything in this chapter comes from this one line.
 
-Division takes zeros away. $100{,}000/100 = 1{,}000$, or $10^5/10^2 = 10^{5-2} = 10^3$. What happens when no zero is left? A hundred divided by a hundred is 1. The exponents say $10^{2-2} = 10^0$. So $10^0$ is 1. It must be, or the rule would stop here.
+Division takes zeros away. $100{,}000/100 = 1000$, or $10^5/10^2 = 10^{5-2} = 10^3$. What happens when no zero is left? A hundred divided by a hundred is 1. The exponents say $10^{2-2} = 10^0$. So $10^0$ is 1. It must be, or the rule would stop here.
 
 Go on in the same way. A hundred divided by a thousand is 0.1, and the exponents say $10^{2-3} = 10^{-1}$. So $10^{-1}$ is 0.1. The minus does not make the number negative. It says that you *divide* by ten and do not multiply.
 
 | Steps from 1 | −3 | −2 | −1 | 0 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Written as a power | $10^{-3}$ | $10^{-2}$ | $10^{-1}$ | $10^0$ | $10^1$ | $10^2$ | $10^3$ |
-| The number | 0.001 | 0.01 | 0.1 | 1 | 10 | 100 | 1,000 |
+| The number | 0.001 | 0.01 | 0.1 | 1 | 10 | 100 | 1000 |
 
 One place to the right is always "times ten", and one place to the left is always "divided by ten". Such a step has a name, a [decade]{.idx}. In a calendar a decade is ten years more. Here it is ten times as much. @fig:lgs-decades shows three of them.
 
@@ -49,7 +49,7 @@ One place to the right is always "times ten", and one place to the left is alway
 Three steps, from one dot to a thousand. Each step has ten times as many dots as the one before. The next step would need ten pictures like the last one.
 :::
 
-The dots tell you why people misjudge such numbers. The step from 100 to 1,000 has the same name as the step from 1 to 10, and it brings a hundred times as many new dots.
+The dots tell you why people misjudge such numbers. The step from 100 to 1000 has the same name as the step from 1 to 10, and it brings a hundred times as many new dots.
 
 ## The second ruler {#sec:lgs-second-ruler}
 
@@ -87,7 +87,7 @@ $$ 3.16 \times 3.16 = 9.99, \qquad\text{so}\qquad 10^{0.5} = \sqrt{10} = 3.16. $
 
 An exponent does not have to be a whole number. It says how far you go, and you can go half a step.
 
-Where is 2? Double again and again, and count: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024. After ten doublings you are at 1,024, a little more than 1,000. A thousand is three steps from 1. So ten doublings are about three steps, and one doubling is about 0.30 of a step.
+Where is 2? Double again and again, and count: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024. After ten doublings you are at 1024, a little more than 1000. A thousand is three steps from 1. So ten doublings are about three steps, and one doubling is about 0.30 of a step.
 
 From this one number you get most of the others.
 
@@ -124,7 +124,7 @@ This is also where the new ruler plays tricks on the eye. In @fig:lgs-reading th
 A ruler as it stands on the axis of a graph, with only the powers of ten named. The short marks between them are 2, 3, 4 and so on to 9.
 :::
 
-Read them first. Arrow A points at the third short mark after 1. The first is 2, the second is 3, so A is 4. Arrow B is on the mark 10. Arrow C is one short mark behind the 100, on 200, and D is at 4,000. From B to C the number grows by 190, and from C to D by 3,800. The two *differences* have nothing in common, but the two *quotients* are the same: $200/10 = 20$ and $4{,}000/200 = 20$.
+Read them first. Arrow A points at the third short mark after 1. The first is 2, the second is 3, so A is 4. Arrow B is on the mark 10. Arrow C is one short mark behind the 100, on 200, and D is at 4000. From B to C the number grows by 190, and from C to D by 3800. The two *differences* have nothing in common, but the two *quotients* are the same: $200/10 = 20$ and $4000/200 = 20$.
 
 ::: pitfall pit:lgs-middle (What is in the middle of 1 and 100?)
 On an ordinary ruler it is 50.5. On this ruler it is 10, because 10 is ten times 1, and 100 is ten times 10. When you read a graph with such an axis, look first at the numbers beside it. If they go 1, 10, 100, a point half-way between two of them is *not* half-way in the glass.

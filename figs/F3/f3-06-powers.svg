@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.78pt" height="106.94pt" viewBox="0 0 319.78 106.94">
 <!-- figure f3-06-powers from figs/F3/f3-06-powers.py, function powers; fig:prp-powers -->
-<metadata id="m3-figure">{"name": "f3-06-powers", "source": "figs/F3/f3-06-powers.py", "function": "powers", "labels": ["fig:prp-powers"], "sha256": "401f2d90869b64c99bd2e98aa462c4f7269a0a59f818eb0627a804e64432790f", "kind": "graph", "alt": "Five bars that show what an uncertainty of 1 percent in x becomes: 3 percent in the third power, 2 in the square, 1 in x itself, 1 in one over x, and 0.5 in the square root."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-powers", "source": "figs/F3/f3-06-powers.py", "function": "powers", "labels": ["fig:prp-powers"], "sha256": "0ef1f8a57bce9ea0eb224d10569b4b6fe4d5d090d68a4126a5ee58713360802d", "kind": "graph", "alt": "Five bars that show what an uncertainty of 1 percent in x becomes: 3 percent in the third power, 2 in the square, 1 in x itself, 1 in one over x, and 0.5 in the square root."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -19,7 +19,7 @@ assert [v for _, v, _ in ROWS] == [285775, 285889, 285822, 285830]
 def rossini_against_table(c):
     f = pl.Frame(c, (285720, 285940), (0, 4.6), box=(4.2, 0, 9.0, 4.4))
     f.axes(r"\mathrm{heat\ of\ 1\ mol}", "", "J", xticks=range(285720, 285941, 40),
-           xticklabels=[rf"285\,{x - 285000}" for x in range(285720, 285941, 40)], yticks=[], over=(0.3, 0.01))
+           xticklabels=[rf"285{{,}}{x - 285000}" for x in range(285720, 285941, 40)], yticks=[], over=(0.3, 0.01))
     c.segment(f(TABLE, 0), f(TABLE, 4.4), color="ink", width=0.7, dash="dashed")
     for i, (words, v, colour) in enumerate(ROWS):
         y = 3.9 - i

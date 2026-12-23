@@ -1,4 +1,4 @@
-"""P2, Chapter 5, fig:far-crowd-fluctuates. Coins that turn with the roll of a die: 24 coins jump, 10 000 hardly move. Simulated."""
+"""P2, Chapter 5, fig:far-crowd-fluctuates. Coins that turn with the roll of a die: 24 coins jump, 10,000 hardly move. Simulated."""
 
 from _p2_05 import BACKWARD, crowd
 
@@ -16,7 +16,7 @@ for n, up, down in RUNS:                               # the mean of the last 30
 
 @figure("p2-05-crowd-fluctuates", size=(FULL, 2.6), panels=2, aspect="auto", share=True, kind="graph",
         alt="Two graphs of the part of tails against the round, from 0 to 40, simulated. One run starts with heads only and one "
-            "with tails only. With 24 coins both lines jump up and down around two thirds. With 10000 coins both are smooth and "
+            "with tails only. With 24 coins both lines jump up and down around two thirds. With 10,000 coins both are smooth and "
             "stay at two thirds after ten rounds.")
 def crowd_fluctuates(*panels):
     for c, (n, up, down) in zip(panels, RUNS, strict=True):
@@ -24,5 +24,5 @@ def crowd_fluctuates(*panels):
         c.segment((0, 2 / 3), (ROUNDS, 2 / 3), color="muted", width=0.8, dash="dashed")
         c.path([(i, v / n) for i, v in enumerate(up)], color="accent", width=1.2)
         c.path([(i, v / n) for i, v in enumerate(down)], color=BACKWARD, width=1.2)
-        c.caption = f"{n:,} coins".replace(",", " ")
+        c.caption = f"{n:,} coins"
         c.text((0, 1), "part of tails", pos="above", gap=14)

@@ -68,7 +68,7 @@ assert round(W2[0], 1) == 24.5 and round(W2[1], 1) == 26.1 and round((W2[1] - W2
 
 
 def heavy(o, k):
-    """The antisymmetric stretch from the 2,349 of the light molecule, with the masses o and k."""
+    """The antisymmetric stretch from the 2349 of the light molecule, with the masses o and k."""
     return ANTI * math.sqrt((1 / o + 2 / k) / (1 / 15.995 + 2 / 12))
 
 

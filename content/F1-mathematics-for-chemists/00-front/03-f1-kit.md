@@ -30,7 +30,7 @@ These need this book, a pencil and a calculator. A spreadsheet is a help and not
 | ------- | ------------------ | ------------------------------------------------ |
 | 1 | @lab:uni-hidden-length | how fast water molecules move and how thick water is, from 0 to 100 °C |
 | 2 | @lab:lgs-emanation | eight readings of a radioactive gas, from 1900 |
-| 3 | @lab:bal-long | an equation with a coefficient of 1,399 |
+| 3 | @lab:bal-long | an equation with a coefficient of 1399 |
 | 5 | @lab:are-ice | the heat capacity of ice |
 | 6 | @lab:var-water | the density of water from 25 to 65 °C and under pressure |
 | 7 | @lab:req-active-deposit | the readings of a radioactive deposit, from 1905 |

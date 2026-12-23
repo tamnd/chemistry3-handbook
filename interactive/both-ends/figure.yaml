@@ -1,0 +1,54 @@
+# F3, chapter 6. How long a solution lasts in a refrigerator, with each input moved down and up. The still picture is figs/F3/f3-06-both-ends.py.
+inputs:
+  - key: ue
+    label: {en: "Uncertainty of the energy", vi: "Độ không đảm bảo của năng lượng"}
+    unit: "kJ/mol"
+    min: 0
+    max: 15
+    step: 1
+    start: 10
+  - key: ut
+    label: {en: "Uncertainty of the refrigerator", vi: "Độ không đảm bảo của tủ lạnh"}
+    unit: "°C"
+    min: 0
+    max: 3
+    step: 0.5
+    start: 2
+  - key: ud
+    label: {en: "Uncertainty of the time at 25 °C", vi: "Độ không đảm bảo của thời gian ở 25 °C"}
+    unit: "d"
+    min: 0
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: low
+    label: {en: "Low end of all three", vi: "Đầu thấp của cả ba"}
+    unit: "d"
+    digits: 0
+  - key: high
+    label: {en: "High end of all three", vi: "Đầu cao của cả ba"}
+    unit: "d"
+    digits: 0
+say:
+  energy:
+    en: "The energy rules. Its bar is longer on the right side."
+    vi: "Năng lượng quyết định. Thanh của nó dài hơn ở bên phải."
+  cold:
+    en: "The refrigerator rules now."
+    vi: "Bây giờ tủ lạnh quyết định."
+  days:
+    en: "The time at 25 °C rules now, and both sides are alike."
+    vi: "Bây giờ thời gian ở 25 °C quyết định, và hai bên bằng nhau."
+  none:
+    en: "Nothing is uncertain, so all bars are gone."
+    vi: "Không có gì không chắc chắn, nên các thanh biến mất."
+checks:
+  - in: {ue: 10, ut: 2, ud: 2}
+    out: {low: 201.53580787909215, high: 441.62282310698885, say: energy}
+  - in: {ue: 2, ut: 3, ud: 1}
+    out: {low: 209.06696105885777, high: 446.9446033766641, say: cold}
+  - in: {ue: 0, ut: 0, ud: 6}
+    out: {low: 244.35726866134527, high: 366.5359029920179, say: days}
+  - in: {ue: 15, ut: 3, ud: 6}
+    out: {low: 149.77453131556294, high: 531.3714739233519, say: energy}

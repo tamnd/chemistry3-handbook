@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.65pt" height="120.06pt" viewBox="0 0 370.65 120.06">
 <!-- figure p2-13-misconception-acid-sea from figs/P2/p2-13-misconception-acid-sea.py, function misconception_acid_sea; fig:sea-misconception-acid-sea -->
-<metadata id="m3-figure">{"name": "p2-13-misconception-acid-sea", "source": "figs/P2/p2-13-misconception-acid-sea.py", "function": "misconception_acid_sea", "labels": ["fig:sea-misconception-acid-sea"], "sha256": "8f37594fc7ccf3399349a8202ce91ab1e8bdca96ea34aea29ad8db9a60df53a9", "kind": "graph", "alt": "A ruler of pH from 6 to 8.5. The part below 6.6 is red and called acid in sea water. Marks: 6.6 neutral in sea water, 7 neutral in pure water, 7.4 aragonite starts to dissolve, 8.04 the sea in 2023, 8.11 the sea in 1988. Below, a second scale with the carbon dioxide of the air: 14,000, 5,000, 2,000, 1,000, 407 microatmospheres."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-misconception-acid-sea", "source": "figs/P2/p2-13-misconception-acid-sea.py", "function": "misconception_acid_sea", "labels": ["fig:sea-misconception-acid-sea"], "sha256": "25d33997d47f51742cc7e528e955e37850bfc5cee9ffc0885941c0c21514c272", "kind": "graph", "alt": "A ruler of pH from 6 to 8.5. The part below 6.6 is red and called acid in sea water. Marks: 6.6 neutral in sea water, 7 neutral in pure water, 7.4 aragonite starts to dissolve, 8.04 the sea in 2023, 8.11 the sea in 1988. Below, a second scale with the carbon dioxide of the air: 14,000, 5,000, 2,000, 1,000, 407 microatmospheres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -323,25 +323,22 @@
 <use xlink:href="#glyph-0-16" x="102.949" y="96.832"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-26" x="147.884" y="96.841"/>
-<use xlink:href="#glyph-0-29" x="152.021" y="96.841"/>
-<use xlink:href="#glyph-0-16" x="153.979" y="96.841"/>
-<use xlink:href="#glyph-0-16" x="158.116" y="96.841"/>
-<use xlink:href="#glyph-0-16" x="162.253" y="96.841"/>
+<use xlink:href="#glyph-0-26" x="148.863" y="96.841"/>
+<use xlink:href="#glyph-0-16" x="153" y="96.841"/>
+<use xlink:href="#glyph-0-16" x="157.137" y="96.841"/>
+<use xlink:href="#glyph-0-16" x="161.274" y="96.841"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-15" x="201.128" y="96.832"/>
-<use xlink:href="#glyph-0-29" x="205.265" y="96.832"/>
-<use xlink:href="#glyph-0-16" x="207.222" y="96.832"/>
-<use xlink:href="#glyph-0-16" x="211.359" y="96.832"/>
-<use xlink:href="#glyph-0-16" x="215.496" y="96.832"/>
+<use xlink:href="#glyph-0-15" x="202.107" y="96.832"/>
+<use xlink:href="#glyph-0-16" x="206.243" y="96.832"/>
+<use xlink:href="#glyph-0-16" x="210.38" y="96.832"/>
+<use xlink:href="#glyph-0-16" x="214.517" y="96.832"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-18" x="239.718" y="96.832"/>
-<use xlink:href="#glyph-0-29" x="243.855" y="96.832"/>
-<use xlink:href="#glyph-0-16" x="245.812" y="96.832"/>
-<use xlink:href="#glyph-0-16" x="249.949" y="96.832"/>
-<use xlink:href="#glyph-0-16" x="254.086" y="96.832"/>
+<use xlink:href="#glyph-0-18" x="240.696" y="96.832"/>
+<use xlink:href="#glyph-0-16" x="244.833" y="96.832"/>
+<use xlink:href="#glyph-0-16" x="248.97" y="96.832"/>
+<use xlink:href="#glyph-0-16" x="253.107" y="96.832"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-28" x="289.511" y="96.868"/>

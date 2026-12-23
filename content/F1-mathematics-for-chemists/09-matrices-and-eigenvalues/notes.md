@@ -8,7 +8,7 @@ The glucose of this chapter was measured long ago. In 1917 Hudson and Dale publi
 
 ## One open question
 
-One spring for each bond gives 2,552 cm⁻¹ in place of 2,349. A second constant between the bonds repairs this, and it costs one more unknown. Is it a fact about the electrons, or a patch for something else? Real bonds do not pull back in proportion to the stretch, and a real molecule is never at rest, not even in its lowest state. Both change the numbers a little, and our second constant swallows it all. The isotopes of the problems do not settle it, because the constant cancels there. What would you measure?
+One spring for each bond gives 2552 cm⁻¹ in place of 2349. A second constant between the bonds repairs this, and it costs one more unknown. Is it a fact about the electrons, or a patch for something else? Real bonds do not pull back in proportion to the stretch, and a real molecule is never at rest, not even in its lowest state. Both change the numbers a little, and our second constant swallows it all. The isotopes of the problems do not settle it, because the constant cancels there. What would you measure?
 
 ## Where it goes
 
@@ -22,7 +22,7 @@ There are studies of how students learn this subject. One is by Michael Thomas a
 
 ## Talk about it
 
-1. "The 2,349 is the C=O bond of carbon dioxide." You find lines like this in many lists. What is useful about it, and what is wrong?
+1. "The 2349 is the C=O bond of carbon dioxide." You find lines like this in many lists. What is useful about it, and what is wrong?
 2. A company says that its process has ten reactions, and that it has measured all ten constants. You may ask for one number. Which one do you ask for if you want to know when a batch is finished?
 3. The same table describes two pendulums and two orbitals. Does this mean that an electron swings between two atoms like a pendulum? Which part of the comparison would you keep?
 

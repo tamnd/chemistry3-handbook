@@ -88,7 +88,7 @@ Is it true? Dry air has 0.934 percent of argon and 78.08 percent of nitrogen [@n
 The share of argon in "nitrogen from the air", from two mean masses of a globe, and the value of today. Data: [@rayleigh1894], [@noaa1976, Table 3].
 :::
 
-Look at it for a moment. When Rayleigh weighed these gases, nobody knew that argon exists. His weighings, and one division, tell us how much of it is in the air, to within a tenth. The whole result hangs on half a milligram in the second mass. So if you want a better value, you know where to go: not to the air, but to the nitrogen from compounds. One of the problems of this chapter goes there.
+Look at it for a moment. When Rayleigh weighed these gases, nobody knew that argon exists. His weighings, and one division, tell us how much of it is in the air, to within a tenth. The whole result hangs on half a milligram in the second mass. So if you want a better value, you know where to go: not to the air, but to the nitrogen from compounds. @exr:prp-argon-four goes there.
 
 ## A clock that runs with the heat {#sec:prp-arrhenius}
 

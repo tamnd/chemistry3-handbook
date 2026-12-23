@@ -46,7 +46,7 @@ $$ \mathrm{pH} = 6.105 + \log_{10}\frac{24}{1.23} = 6.105 + 1.290 = 7.40. $$
 
 *A sick lung lets the pressure climb to* \qty{8.00}{kPa}. Now there are \qty{1.84}{mmol/L}, and the pH is $6.105 + \log_{10}(24/1.84) = 7.22$.
 
-*High on Mount Everest, at 8,400 m,* the air is thin, and climbers breathe much more air than at home. Doctors took blood there, and the mean pressure of $\ce{CO2}$ was only \qty{1.77}{kPa} [@grocott2009]. That is \qty{0.41}{mmol/L}. If the hydrogencarbonate were still 24, the pH would be $6.105 + \log_{10}(24/0.41) = 7.87$.
+*High on Mount Everest, at 8400 m,* the air is thin, and climbers breathe much more air than at home. Doctors took blood there, and the mean pressure of $\ce{CO2}$ was only \qty{1.77}{kPa} [@grocott2009]. That is \qty{0.41}{mmol/L}. If the hydrogencarbonate were still 24, the pH would be $6.105 + \log_{10}(24/0.41) = 7.87$.
 :::
 
 Healthy blood stays between 7.35 and 7.45 [@tucker2025]. So 7.87 is far outside, and still these climbers walked. The sum has an "if" in it. Such a climb takes weeks, and in weeks the kidneys can let much hydrogencarbonate go. How far must it fall for a pH of 7.40? The ratio must be 19.5 again, so it is $19.5 \times 0.41 = \qty{8.0}{mmol/L}$, a third of the usual value. (The doctors measured the pH too. We have read only the summary of their paper, and it does not give the number.) @fig:buf-blood-ratios sets the four cases side by side.
@@ -58,7 +58,7 @@ The two partners in the blood, on one scale. The amounts are far apart in the fi
 @fig:buf-blood-map puts all this on one map. The lungs move you from one curve to another. The kidneys move you along a curve.
 
 ::: figure fig:buf-blood-map {fig=p2-09-blood-map width=1}
-A map of the blood. On each curve the pressure of $\ce{CO2}$ is the same. The coloured dot is a person at rest. Black dots: six rowers in a race of 2,000 m, measured at rest, after 2, 4 and 6 minutes, and twice in the rest after it [@nielsen2022]. Salt water ran into a vein during the race, as the trial compared it with another liquid. The arrows are the sum for Everest: first the lungs, then the kidneys.
+A map of the blood. On each curve the pressure of $\ce{CO2}$ is the same. The coloured dot is a person at rest. Black dots: six rowers in a race of 2000 m, measured at rest, after 2, 4 and 6 minutes, and twice in the rest after it [@nielsen2022]. Salt water ran into a vein during the race, as the trial compared it with another liquid. The arrows are the sum for Everest: first the lungs, then the kidneys.
 :::
 
 Now find the rowers of the first page. In six minutes the lactate in their blood rose by \qty{17.4}{mmol/L}, and the hydrogencarbonate fell by \qty{14.0}{mmol/L}. The other protons went to other buffers, such as the proteins of the blood. The kidneys are far too slow for a race. But look at the black dots again. They do not climb to higher pressures of $\ce{CO2}$, although 14 mmol of it were made in each litre. They even go a little down. The rowers breathed it all out.

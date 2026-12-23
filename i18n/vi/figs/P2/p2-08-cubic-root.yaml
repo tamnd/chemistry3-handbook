@@ -1,0 +1,8 @@
+"(a)~vinegar, 0.83 mol/L": "(a)~giấm, 0,83 mol/L"
+"(b)~0.000010 mol/L": "(b)~0,000010 mol/L"
+"plus": "dương"
+"minus": "âm"
+"2.42": "2,42"
+"5.15": "5,15"
+"Two graphs with the pH from 0 to 14 below and the charge in powers of ten at the side. In both the line of the plus charges falls from left to right and the curve of the minus charges rises, first along a flat step. They cross once: at pH 2.42 for vinegar, and at pH 5.15 for the very dilute acid.": "Hai đồ thị, bên dưới là pH từ 0 đến 14 và bên cạnh là điện tích theo luỹ thừa của mười. Trong cả hai, đường điện tích dương đi xuống từ trái sang phải, còn đường cong điện tích âm đi lên, lúc đầu theo một bậc bằng phẳng. Chúng cắt nhau đúng một lần: ở pH 2,42 với giấm, và ở pH 5,15 với acid rất loãng."
+"$\\text{charge}\\;(\\mathrm{mol/L})$": "$\\text{điện tích}\\;(\\mathrm{mol/L})$"

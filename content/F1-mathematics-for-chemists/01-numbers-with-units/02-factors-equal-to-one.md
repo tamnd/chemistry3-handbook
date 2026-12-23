@@ -40,7 +40,7 @@ Begin with the first book. The joule stands on top, so it must stand below in th
 $$ 8.314\,\frac{\mathrm{J}}{\mathrm{mol\,K}} \times \frac{1\,\mathrm{L\,bar}}{100\,\mathrm{J}} = 0.08314\,\frac{\mathrm{L\,bar}}{\mathrm{mol\,K}}. $$
 
 From the bar to the torr. Both 101,325 Pa and 760 Torr are the same pressure, and a bar is 100,000 Pa:
-$$ 0.08314\,\frac{\mathrm{L\,bar}}{\mathrm{mol\,K}} \times \frac{100\,000\,\mathrm{Pa}}{1\,\mathrm{bar}} \times \frac{760\,\mathrm{Torr}}{101\,325\,\mathrm{Pa}} = 62.36\,\frac{\mathrm{L\,Torr}}{\mathrm{mol\,K}}. $$
+$$ 0.08314\,\frac{\mathrm{L\,bar}}{\mathrm{mol\,K}} \times \frac{100{,}000\,\mathrm{Pa}}{1\,\mathrm{bar}} \times \frac{760\,\mathrm{Torr}}{101{,}325\,\mathrm{Pa}} = 62.36\,\frac{\mathrm{L\,Torr}}{\mathrm{mol\,K}}. $$
 
 And from the joule to the calorie:
 $$ 8.314\,\frac{\mathrm{J}}{\mathrm{mol\,K}} \times \frac{1\,\mathrm{cal}}{4.184\,\mathrm{J}} = 1.987\,\frac{\mathrm{cal}}{\mathrm{mol\,K}}. $$
@@ -112,7 +112,7 @@ That is 239 kJ/mol. The metres cancel, and so do the seconds. The factor "nano" 
 One energy on four scales. Three of them grow together: kilojoules per mole, electronvolts per molecule and waves per centimetre. The wavelength runs the other way, because it stands below the line in the law.
 :::
 
-Spectra use waves per centimetre, the *wavenumber* $\tilde\nu = 1/\lambda$. One electronvolt for each molecule is 96.485 kJ/mol, or 8,065.5 waves per centimetre. You will not need the four numbers by heart. You need to know that the first two scales differ by a factor equal to one, and that the last two need the law of Planck.
+Spectra use waves per centimetre, the *wavenumber* $\tilde\nu = 1/\lambda$. One electronvolt for each molecule is 96.485 kJ/mol, or 8065.5 waves per centimetre. You will not need the four numbers by heart. You need to know that the first two scales differ by a factor equal to one, and that the last two need the law of Planck.
 
 ::: check chk:factors-equal-to-one
 1. A pressure is 2.50 bar. Change it to torr with one factor that is equal to one.

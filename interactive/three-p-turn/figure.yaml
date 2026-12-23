@@ -1,0 +1,54 @@
+# S13, chapter 7. The three p clouds of energy step 2 of hydrogen, to turn with a finger. The still picture is
+# figs/S13/s13-07-three-p-turn.py.
+uses: space
+inputs:
+  - key: k
+    label: {en: "Cloud (1 along x, 2 along y, 3 along z, 4 all three)", vi: "Đám mây (1 theo x, 2 theo y, 3 theo z, 4 cả ba)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 35
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: one
+    label: {en: "Dots in the one half", vi: "Số chấm ở nửa này"}
+    unit: ""
+    digits: 0
+  - key: other
+    label: {en: "Dots in the other half", vi: "Số chấm ở nửa kia"}
+    unit: ""
+    digits: 0
+say:
+  x:
+    en: "This cloud lies along x. Turn it until you look along x: the two halves hide each other."
+    vi: "Đám mây này nằm dọc theo x. Hãy xoay đến khi nhìn dọc theo x: hai nửa che nhau."
+  "y":
+    en: "The same cloud, now along y. Only the direction is new."
+    vi: "Vẫn đám mây ấy, nay nằm dọc theo y. Chỉ có hướng là mới."
+  z:
+    en: "The cloud along z. One electron belongs to both halves, and you find it in each half about as often."
+    vi: "Đám mây dọc theo z. Một electron thuộc về cả hai nửa, và số lần thấy nó ở mỗi nửa gần bằng nhau."
+  all:
+    en: "All three together. Turn them: the gaps are filled, and from each side you see a ball."
+    vi: "Cả ba cùng một lúc. Hãy xoay: các khe đã đầy, và nhìn từ phía nào cũng thấy một quả cầu."
+# The two halves are equal, so in the long run each gets half of the dots. The counts below are from this program.
+checks:
+  - in: {k: 1}
+    out: {one: 368, other: 332, say: x}
+  - in: {k: 2}
+    out: {one: 359, other: 341, say: "y"}
+  - in: {k: 3}
+    out: {one: 331, other: 369, say: z}
+  - in: {k: 4}
+    out: {one: 579, other: 621, say: all}

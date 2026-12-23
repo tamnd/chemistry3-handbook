@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.09pt" height="184.94pt" viewBox="0 0 356.09 184.94">
 <!-- figure f1-02-log-log from figs/F1/f1-02-log-log.py, function log_log; fig:lgs-log-log -->
-<metadata id="m3-figure">{"name": "f1-02-log-log", "source": "figs/F1/f1-02-log-log.py", "function": "log_log", "labels": ["fig:lgs-log-log"], "sha256": "8841a99cf97a49e48a5e5858f8f91f399ba4594dcc55f7eb77740295fad67aaa", "kind": "graph", "alt": "A graph with powers of ten on both axes. The edge of a cube goes from 0.01 to 10 centimetres. Two straight lines rise. The line of the surface climbs two steps for one step to the right, and the line of the volume climbs three. At the right side a lump of 1 centimetre has 6 square centimetres, and a grain of 0.01 centimetres has 0.0006."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-log-log", "source": "figs/F1/f1-02-log-log.py", "function": "log_log", "labels": ["fig:lgs-log-log"], "sha256": "9d0ec0d862fc5f990b98e74921ecaa7de606c0efb0715c615e2f2e598f03fc36", "kind": "graph", "alt": "A graph with powers of ten on both axes. The edge of a cube goes from 0.01 to 10 centimetres. Two straight lines rise. The line of the surface climbs two steps for one step to the right, and the line of the volume climbs three. At the right side a lump of 1 centimetre has 6 square centimetres, and a grain of 0.01 centimetres has 0.0006."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

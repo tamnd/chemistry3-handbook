@@ -98,7 +98,7 @@ With a ratio of 100 you are 1.4 percent off if you forget the fast step. With a 
 The mean time until a molecule is C, as two waits in a row. The two upper rows have the slow step first and last, and they are equally long. In the third row the steps are equal. In the last one the fast step is a thin line that you may forget.
 :::
 
-One warning belongs here. All of this holds for steps that go forward only. If B can go back to A, a molecule may have to wait as A many times, and then the mean time is longer than the sum. The constants of the two forward steps no longer tell you which step the product waits for, because the way back counts too. In the example with $\ce{N2O5}$ in @sec:fas-not-the-first the first step runs 1,300 times for each molecule that gets through. @exr:req-way-back works this out.
+One warning belongs here. All of this holds for steps that go forward only. If B can go back to A, a molecule may have to wait as A many times, and then the mean time is longer than the sum. The constants of the two forward steps no longer tell you which step the product waits for, because the way back counts too. In the example with $\ce{N2O5}$ in @sec:fas-not-the-first the first step runs 1300 times for each molecule that gets through. @exr:req-way-back works this out.
 
 ## A substance that nearly hides {#sec:req-steady}
 

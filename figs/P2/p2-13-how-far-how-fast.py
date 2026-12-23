@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 from chb.figlib import chem as ch
 
 # after how long, least and most that is still in the air, colour
-STEPS = (("at the start", 100, 100, GAS), ("some decades", 50, 67, GAS), ("1,000 years", 15, 40, WATER), ("10,000 years", 10, 25, SHELL),
+STEPS = (("at the start", 100, 100, GAS), ("some decades", 50, 67, GAS), ("1000 years", 15, 40, WATER), ("10,000 years", 10, 25, SHELL),
          ("several 100,000 years", 0, 0, BICARB))
 REACTIONS = (("sea, plants", None, None), ("the sea", {"CO2": 1, "CO3^2-": 1, "H2O": 1}, {"HCO3-": 2}),
              ("lime", {"CO2": 1, "CaCO3": 1, "H2O": 1}, {"Ca^2+": 1, "HCO3-": 2}), ("rock", {"CO2": 1, "CaSiO3": 1}, {"CaCO3": 1, "SiO2": 1}))
@@ -18,7 +18,7 @@ H = 4.2
 
 @figure("p2-13-how-far-how-fast", size=(FULL, 2.9), kind="graph", aspect="auto",
         alt="Five columns. Of an extra amount of 100 of carbon dioxide all is in the air at the start. After some tens of years 50 to 67 are left, after "
-            "1000 years 15 to 40, after 10000 years 10 to 25, and after some hundred thousand years none. Between the columns stands what takes them: "
+            "1000 years 15 to 40, after 10,000 years 10 to 25, and after some hundred thousand years none. Between the columns stands what takes them: "
             "sea and plants, the sea, lime and rock.")
 def how_far_how_fast(c):
     for k, (when, lo, hi, _) in enumerate(STEPS):

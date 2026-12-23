@@ -1,0 +1,35 @@
+# S13, chapter 1. The green spot of the ray of 1897. The first line of the table of thomson1897 (data/S13/thomson-1897): with
+# 225 V between the plates the ray leaves its way by 8 mm on each 110 mm, and the shift grows in proportion to the voltage.
+# The scale stands 110 mm behind the middle of the plates. The still picture is figs/S13/s13-01-steer-the-spot.py.
+inputs:
+  - key: u
+    label: {en: "Voltage of the upper plate against the lower one (V)", vi: "Hiệu điện thế giữa bản trên và bản dưới (V)"}
+    min: -225
+    max: 225
+    step: 25
+    start: 0
+readout:
+  - key: shift
+    label: {en: "Place of the spot, up is plus", vi: "Vị trí vết sáng, phía trên là dương"}
+    unit: "mm"
+    digits: 1
+say:
+  rest:
+    en: "No voltage, and the ray goes straight. Now give the upper plate a plus."
+    vi: "Không có hiệu điện thế, tia đi thẳng. Bây giờ hãy cho bản trên mang điện dương."
+  up:
+    en: "The upper plate is plus, and the spot goes up by {size} mm. The ray is pulled by plus. So its own charge is minus."
+    vi: "Bản trên mang điện dương và vết sáng đi lên {size} mm. Điện dương hút tia. Vậy tia mang điện âm."
+  down:
+    en: "The lower plate is plus now, and the spot goes down by {size} mm. It follows the plus again."
+    vi: "Bây giờ bản dưới mang điện dương và vết sáng đi xuống {size} mm. Nó lại đi theo điện dương."
+# By hand: 8 mm x 100/225 = 3.556 mm, and 8 mm x 25/225 = 0.889 mm.
+checks:
+  - in: {u: 0}
+    out: {shift: 0, say: rest}
+  - in: {u: 100}
+    out: {shift: 3.5555555555555554, size: 3.5555555555555554, say: up}
+  - in: {u: 225}
+    out: {shift: 8, size: 8, say: up}
+  - in: {u: -25}
+    out: {shift: -0.8888888888888888, size: 0.8888888888888888, say: down}

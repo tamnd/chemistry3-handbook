@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.7pt" height="140.7pt" viewBox="0 0 373.7 140.7">
 <!-- figure f1-11-two-spots from figs/F1/f1-11-two-spots.py, function two_spots; fig:cha-two-spots -->
-<metadata id="m3-figure">{"name": "f1-11-two-spots", "source": "figs/F1/f1-11-two-spots.py", "function": "two_spots", "labels": ["fig:cha-two-spots"], "sha256": "74531d285ad9e9af4a1b124b0d11a647022ecf3b5230d77d29c641a17143e3ed", "kind": "graph", "alt": "Three graphs of the amount against the way divided by the way of the front. The hills stand at 0.4 and 0.5. After 100 steps they are one broad heap, after 400 steps two hills that touch at their feet, and after 1600 steps two slim peaks far apart."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-two-spots", "source": "figs/F1/f1-11-two-spots.py", "function": "two_spots", "labels": ["fig:cha-two-spots"], "sha256": "c0754941b937ea1c834bc45ec7ea3fb48508525bcbfa42010bf984fd84c68f8e", "kind": "graph", "alt": "Three graphs of the amount against the way divided by the way of the front. The hills stand at 0.4 and 0.5. After 100 steps they are one broad heap, after 400 steps two hills that touch at their feet, and after 1600 steps two slim peaks far apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -65,9 +65,6 @@
 <path d="M 3.56 -0.81 C 3.53 -0.89 3.45 -0.94 3.38 -0.94 C 3.08 -0.55 2.69 -0.34 2.3 -0.34 C 1.64 -0.34 1.09 -1.02 1.09 -2.06 C 1.09 -3.05 1.53 -3.64 2.12 -3.64 C 2.66 -3.64 2.72 -3.33 2.75 -3.02 C 2.78 -2.77 2.91 -2.69 3.09 -2.69 C 3.28 -2.69 3.53 -2.8 3.53 -3.08 C 3.53 -3.58 3.03 -3.94 2.17 -3.94 C 1.28 -3.94 0.33 -3.14 0.33 -1.86 C 0.33 -0.7 0.97 0.09 2.11 0.09 C 2.64 0.09 3.11 -0.08 3.56 -0.81 Z M 3.56 -0.81 "/>
 </g>
 <g id="glyph-1-12">
-<path d="M 0.94 -0.84 C 0.66 -0.84 0.45 -0.66 0.45 -0.41 C 0.45 -0.14 0.69 -0.05 0.84 -0.02 C 1.02 0 1.17 0.05 1.17 0.27 C 1.17 0.45 0.84 0.86 0.39 0.97 C 0.39 1.06 0.41 1.12 0.47 1.19 C 1 1.09 1.52 0.66 1.52 0.03 C 1.52 -0.5 1.3 -0.84 0.94 -0.84 Z M 0.94 -0.84 "/>
-</g>
-<g id="glyph-1-13">
 <path d="M 1.3 -3.08 C 1.53 -3.89 2.11 -4.8 3.3 -5.23 C 3.3 -5.34 3.27 -5.42 3.19 -5.47 C 2.28 -5.2 1.73 -4.83 1.23 -4.25 C 0.67 -3.59 0.39 -2.78 0.39 -2.08 C 0.39 -0.27 1.42 0.09 2.11 0.09 C 3.28 0.09 3.77 -1.03 3.77 -1.81 C 3.77 -2.58 3.36 -3.27 2.14 -3.27 C 1.91 -3.27 1.56 -3.2 1.3 -3.08 Z M 1.2 -2.75 C 1.5 -2.95 1.8 -2.95 1.95 -2.95 C 2.83 -2.95 3.03 -2.09 3.03 -1.64 C 3.03 -0.66 2.66 -0.22 2.22 -0.22 C 1.64 -0.22 1.14 -0.52 1.14 -2.05 C 1.14 -2.25 1.16 -2.48 1.2 -2.75 Z M 1.2 -2.75 "/>
 </g>
 </g>
@@ -259,24 +256,23 @@
 <use xlink:href="#glyph-0-7" x="365.982" y="115.31"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="293.162" y="133.007"/>
+<use xlink:href="#glyph-1-0" x="294.146" y="133.007"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-11" x="295.685" y="133.007"/>
-<use xlink:href="#glyph-1-2" x="299.514" y="133.007"/>
+<use xlink:href="#glyph-1-11" x="296.669" y="133.007"/>
+<use xlink:href="#glyph-1-2" x="300.499" y="133.007"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="304.409" y="133.007"/>
-<use xlink:href="#glyph-1-12" x="308.569" y="133.007"/>
-<use xlink:href="#glyph-1-13" x="310.538" y="133.007"/>
-<use xlink:href="#glyph-1-4" x="314.698" y="133.007"/>
-<use xlink:href="#glyph-1-4" x="318.859" y="133.007"/>
+<use xlink:href="#glyph-1-3" x="305.393" y="133.007"/>
+<use xlink:href="#glyph-1-12" x="309.553" y="133.007"/>
+<use xlink:href="#glyph-1-4" x="313.714" y="133.007"/>
+<use xlink:href="#glyph-1-4" x="317.874" y="133.007"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="325.256" y="133.007"/>
-<use xlink:href="#glyph-1-6" x="328.745" y="133.007"/>
-<use xlink:href="#glyph-1-7" x="331.573" y="133.007"/>
-<use xlink:href="#glyph-1-8" x="335.572" y="133.007"/>
-<use xlink:href="#glyph-1-5" x="340.216" y="133.007"/>
+<use xlink:href="#glyph-1-5" x="324.272" y="133.007"/>
+<use xlink:href="#glyph-1-6" x="327.761" y="133.007"/>
+<use xlink:href="#glyph-1-7" x="330.588" y="133.007"/>
+<use xlink:href="#glyph-1-8" x="334.588" y="133.007"/>
+<use xlink:href="#glyph-1-5" x="339.232" y="133.007"/>
 </g>
 </svg>

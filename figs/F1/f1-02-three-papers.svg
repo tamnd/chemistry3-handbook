@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.49pt" height="224.71pt" viewBox="0 0 369.49 224.71">
 <!-- figure f1-02-three-papers from figs/F1/f1-02-three-papers.py, function three_papers; fig:lgs-three-papers -->
-<metadata id="m3-figure">{"name": "f1-02-three-papers", "source": "figs/F1/f1-02-three-papers.py", "function": "three_papers", "labels": ["fig:lgs-three-papers"], "sha256": "8309d7f7f239f629191011fbabeaac0ded48bac1ed4d85b25f578c4fa438ba1b", "kind": "graph", "alt": "Six small graphs in two rows. Above are three curves: one that falls, one that rises from zero, and one that rises steeply with the temperature. Below each is a straight line of ln y: against x with the slope b, against ln x with the slope n, and against 1/T with the slope minus B."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-three-papers", "source": "figs/F1/f1-02-three-papers.py", "function": "three_papers", "labels": ["fig:lgs-three-papers"], "sha256": "2a9bfa4def400f315220f6c396d35f76af80da210496a6425a37a26226bbaf5a", "kind": "graph", "alt": "Six small graphs in two rows. Above are three curves: one that falls, one that rises from zero, and one that rises steeply with the temperature. Below each is a straight line of ln y: against x with the slope b, against ln x with the slope n, and against 1/T with the slope minus B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

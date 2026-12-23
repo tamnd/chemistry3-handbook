@@ -194,7 +194,7 @@
     vi: số hiệu nguyên tử
   forms:
     en: [atomic numbers]
-  home: S13/03-the-number-that-names
+  home: S13/03-the-number-that-names/01-count-the-plus
   prerequisites: [atomic-nucleus]
 - id: electron-shell
   term:
@@ -218,7 +218,7 @@
     vi: electron
   forms:
     en: [electrons]
-  home: S13/01-smaller-than-an-atom
+  home: S13/01-smaller-than-an-atom/03-the-same-from-any-metal
   prerequisites: [atom]
 - id: alpha-particle
   term:
@@ -234,7 +234,7 @@
     vi: proton
   forms:
     en: [protons]
-  home: S13/03-the-number-that-names
+  home: S13/03-the-number-that-names/01-count-the-plus
   prerequisites: [atomic-nucleus]
 - id: neutron
   term:
@@ -242,7 +242,7 @@
     vi: neutron
   forms:
     en: [neutrons]
-  home: S13/03-the-number-that-names
+  home: S13/03-the-number-that-names/02-the-silent-partner
   prerequisites: [atomic-nucleus]
 - id: atom-symbol
   term:
@@ -250,7 +250,7 @@
     vi: kí hiệu nguyên tử
   forms:
     en: [symbols of atoms, atom symbol, atom symbols]
-  home: S13/03-the-number-that-names
+  home: S13/03-the-number-that-names/02-the-silent-partner
   prerequisites: [proton-number, neutron]
 - id: relative-atomic-mass
   term:

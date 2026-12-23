@@ -25,7 +25,7 @@ assert all(error(KA * 10 ** (k / 10)) < bound(10 ** (k / 10)) for k in range(0, 
 
 @figure("p2-08-short-formula-error", size=(0.85 * FULL, 2.6), kind="graph", aspect="auto",
         alt="The error of the short formula in percent against the ratio of concentration and acid constant, from 10 to "
-            "100 000. It falls from 17 percent at 10 over 5 percent at 100 to 0.7 percent at 5800. A dashed line marks 5 "
+            "100,000. It falls from 17 percent at 10 over 5 percent at 100 to 0.7 percent at 5800. A dashed line marks 5 "
             "percent, and two points mark ethanoic acid of 0.0010 and of 0.10 moles in a litre.")
 def short_formula_error(c):
     pl.plot_frame(c, 1, 5, 0, 20, x="c/K_\\mathrm{a}", y="\\text{error of } h", yunit="\\%", xticks=range(1, 6),

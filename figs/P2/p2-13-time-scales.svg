@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.1pt" height="196.35pt" viewBox="0 0 372.1 196.35">
 <!-- figure p2-13-time-scales from figs/P2/p2-13-time-scales.py, function time_scales; fig:sea-time-scales -->
-<metadata id="m3-figure">{"name": "p2-13-time-scales", "source": "figs/P2/p2-13-time-scales.py", "function": "time_scales", "labels": ["fig:sea-time-scales"], "sha256": "c7297f1a2ff5d97c06e3677807d68bef2a450c476e2ce1572461c578ca379693", "kind": "graph", "alt": "Six bars on a logarithmic scale of time from 1 second to 1 million years. Half of the gas reacts with water in 19 seconds. The upper water follows the air in 1 to 2 years. The record of Hawaii has 35 years. The deep sea fills up in 10 to 1000 years. Lime on the sea floor dissolves in 1000 to 10000 years. Rock takes the gas in 10000 to 1 million years."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-time-scales", "source": "figs/P2/p2-13-time-scales.py", "function": "time_scales", "labels": ["fig:sea-time-scales"], "sha256": "79ae751afab74a5a5bd23e676e1931419450128747f00ff376a01f867320f90c", "kind": "graph", "alt": "Six bars on a logarithmic scale of time from 1 second to 1 million years. Half of the gas reacts with water in 19 seconds. The upper water follows the air in 1 to 2 years. The record of Hawaii has 35 years. The deep sea fills up in 10 to 1000 years. Lime on the sea floor dissolves in 1000 to 10,000 years. Rock takes the gas in 10,000 to 1 million years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
