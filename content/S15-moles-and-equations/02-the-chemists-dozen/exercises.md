@@ -21,7 +21,7 @@ For @exr:doz-box-of-ammonia. Blue balls are nitrogen, and white balls are hydrog
 ::: exercise exr:doz-complete-sentence {level=1 kind=context}
 Which of these can you act on, and which leave a question open? For an open one, write the question.
 
-(a) "Take 0.2 mol of chlorine." (b) "Take 0.2 mol of Cl₂." (c) "Take 3 mol of helium atoms." (d) "Take 18 g of water." (e) "Take one mole of salt grains."
+(a) "Take 0.2 mol of nitrogen." (b) "Take 0.2 mol of N₂." (c) "Take 3 mol of helium atoms." (d) "Take 18 g of water." (e) "Take one mole of salt grains."
 :::
 
 ::: exercise exr:doz-four-on-the-ladder {level=1 kind=data views=true}

@@ -46,7 +46,7 @@ Each molecule of NH₃ has 1 + 3 = 4 atoms, so there are 6 × 4 = 24. Each drawn
 :::
 
 ::: answer exr:doz-complete-sentence
-(b), (c), (d) and (e) are complete. In (a) the question is: atoms Cl, or molecules Cl₂?
+(b), (c), (d) and (e) are complete. In (a) the question is: atoms N, or molecules N₂?
 :::
 
 ::: solution exr:doz-complete-sentence
