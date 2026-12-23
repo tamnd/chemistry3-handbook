@@ -402,6 +402,36 @@ entries:
     vi: đạo hàm
     home: F1
     source: GDPT 2018
+  - en: linear approximation
+    vi: phép gần đúng tuyến tính
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: loss of digits
+    vi: mất chữ số
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: cancellation
+    vi: triệt tiêu
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Taylor series
+    vi: chuỗi Taylor
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: stiffness
+    vi: độ cứng
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Morse curve
+    vi: đường cong Morse
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
   - en: integral
     vi: tích phân
     home: F1
