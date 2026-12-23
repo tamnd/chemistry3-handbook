@@ -19,3 +19,4 @@ uses:
   P1/12: The bond lengths of O2, H2 and the ion H2+, the energy to break H2 (36118.1 per centimetre) and the ionization energies of H and H2, from which the bond of H2+ follows as 2.65 eV.
   P1/14: The equations of Antoine for bromine and iodine (Stull 1947), which give their boiling points.
   S14/02: The temperature at which the table of liquid potassium fluoride starts, 1131 K. Read on 2026-12-23.
+  S14/04: The heat of formation of diazene as a gas, 212.97 kJ/mol (Chase 1998, reviewed in 1965). Read on 2026-12-23.
