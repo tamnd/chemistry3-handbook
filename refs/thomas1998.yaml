@@ -1,0 +1,15 @@
+key: thomas1998
+type: article
+authors: [Peter L. Thomas, Richard W. Schwenz]
+title: "College physical chemistry students' conceptions of equilibrium and fundamental thermodynamics"
+journal: Journal of Research in Science Teaching
+volume: 35
+number: 10
+year: 1998
+pages: 1151-1160
+doi: 10.1002/(sici)1098-2736(199812)35:10<1151::aid-tea6>3.0.co;2-k
+url: https://doi.org/10.1002/(sici)1098-2736(199812)35:10%3C1151::aid-tea6%3E3.0.co;2-k
+open: false
+note: Interviews of an hour with 16 volunteers from four classes of physical chemistry. 29 ideas that differ from those of experts were found in more than a quarter of them. For this book only the abstract was read.
+uses:
+  P3/12: Research on wrong ideas about balance and the Gibbs energy.
