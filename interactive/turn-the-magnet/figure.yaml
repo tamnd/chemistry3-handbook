@@ -1,0 +1,48 @@
+# Q1, chapter 6. The magnet in the room is turned; the state on paper goes half as far. The shares are the squares of its two parts.
+# The still picture is figs/Q1/q1-06-turn-the-magnet.py.
+inputs:
+  - key: angle
+    label: {en: "The second magnet is turned by, degrees", vi: "Nam châm thứ hai được xoay một góc, độ"}
+    min: 0
+    max: 180
+    step: 5
+    start: 60
+readout:
+  - key: up
+    label: {en: "Up", vi: "Lên"}
+    unit: "%"
+    digits: 1
+  - key: down
+    label: {en: "Down", vi: "Xuống"}
+    unit: "%"
+    digits: 1
+  - key: mean
+    label: {en: "Average of +1 and -1", vi: "Trung bình của +1 và -1"}
+    digits: 3
+say:
+  same:
+    en: "Both magnets ask the same question. All atoms give the same answer again."
+    vi: "Hai nam châm hỏi cùng một câu. Mọi nguyên tử lặp lại đúng câu trả lời cũ."
+  most:
+    en: "Most atoms go up, and some go down. Each atom goes to one of the two spots, never between them."
+    vi: "Đa số nguyên tử đi lên, một số đi xuống. Mỗi nguyên tử tới một trong hai vết, không bao giờ nằm giữa."
+  half:
+    en: "A quarter turn in the room is 45 degrees on paper. Half of the atoms go up and half go down."
+    vi: "Xoay một phần tư vòng trong phòng là 45 độ trên giấy. Một nửa số nguyên tử đi lên, một nửa đi xuống."
+  few:
+    en: "Now most atoms go down."
+    vi: "Bây giờ đa số nguyên tử đi xuống."
+  none:
+    en: "Half a turn in the room is a right angle on paper. No atom goes up."
+    vi: "Xoay nửa vòng trong phòng là một góc vuông trên giấy. Không nguyên tử nào đi lên."
+checks:
+  - in: {angle: 60}
+    out: {up: 75, down: 25, mean: 0.5, say: most}
+  - in: {angle: 0}
+    out: {up: 100, down: 0, mean: 1, say: same}
+  - in: {angle: 90}
+    out: {up: 50, down: 50, mean: 0, say: half}
+  - in: {angle: 150}
+    out: {up: 6.6987298108, down: 93.3012701892, mean: -0.8660254038, say: few}
+  - in: {angle: 180}
+    out: {up: 0, down: 100, mean: -1, say: none}

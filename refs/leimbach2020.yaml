@@ -11,3 +11,5 @@ url: https://europepmc.org/article/PMC/PMC7393155
 accessed: 2026-12-22
 open: true
 note: The text at Europe PMC was read. The electron affinity of astatine is 2.41578(7) eV, measured with a laser on ions made at CERN. With the ionization energy it gives the electronegativity of Mulliken, half of the sum, 5.87 eV for astatine and 7.18 eV for hydrogen. Licence CC BY 4.0.
+uses:
+  I1/11: "The electron affinity of astatine."
