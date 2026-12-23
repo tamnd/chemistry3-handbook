@@ -28,7 +28,7 @@ inputs:
     start: 26
 readout:
   - key: p
-    label: {en: "Pressure at the point", vi: "Áp suất tại điểm này"}
+    label: {en: "Pressure at the point", vi: "Áp suất tại điểm ấy"}
     unit: "bar"
     digits: 2
   - key: slopeT
@@ -42,7 +42,7 @@ readout:
 say:
   middle:
     en: "Two cuts go through one point, and each has its own slope. Move one of the two inputs and watch both numbers."
-    vi: "Hai nhát cắt đi qua cùng một điểm, và mỗi nhát có độ dốc riêng. Hãy đổi một trong hai đại lượng và xem cả hai con số."
+    vi: "Hai nhát cắt đi qua cùng một điểm, và mỗi nhát cắt có độ dốc riêng. Hãy thay đổi một trong hai đầu vào và xem cả hai con số."
   narrow:
     en: "The gas has little room here. Both cuts are steep: a kelvin counts for more, and a litre counts for much more."
     vi: "Ở đây khí có ít chỗ. Cả hai nhát cắt đều dốc: một kelvin có ảnh hưởng lớn hơn, và một lít có ảnh hưởng lớn hơn nhiều."
@@ -51,7 +51,7 @@ say:
     vi: "Ở đây khí có nhiều chỗ. Cả hai nhát cắt đều gần như nằm ngang."
   above:
     en: "You look straight down. The sheet is a map now, and the two cuts are two straight ways on it."
-    vi: "Bạn đang nhìn thẳng từ trên xuống. Bây giờ tấm này là một bản đồ, và hai nhát cắt là hai đường thẳng trên đó."
+    vi: "Bạn đang nhìn thẳng từ trên xuống. Bây giờ mặt ấy là một bản đồ, và hai nhát cắt là hai đường thẳng trên đó."
 # By hand: 0.0831446 x 300 / 20 = 1.24717 bar; divided by 300 K it is 4.1572 mbar/K, and divided by 20 L it is 62.358 mbar/L.
 checks:
   - in: {T: 300, V: 20, turn: 142, tilt: 26}

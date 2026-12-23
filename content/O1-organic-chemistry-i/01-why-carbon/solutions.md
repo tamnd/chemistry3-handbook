@@ -11,9 +11,9 @@ title: Answers
 :::
 
 ::: answer chk:car-what-waits
-1. In $\ce{CH3OH}$, at the oxygen, and in $\ce{CH3NH2}$, at the nitrogen. The other two have only carbon and hydrogen, and no free pair.
+1. In $\ce{CH3OH}$, at the oxygen, and in $\ce{CH3NH2}$, at the nitrogen. The other two have only carbon and hydrogen, and no lone pair.
 2. It is right that Si-O is strong, so the valley behind the reaction is low. But a low valley is not enough for a fast reaction. Two things are missing: the bond between two silicon atoms is weak, and a visitor finds room at the large atom to begin.
-3. Chain c, pentane. All its atoms have four bonds and no free pair. In a, a visitor finds room at the silicon atoms. In b and d, weak bonds and free pairs stand side by side.
+3. Chain c, pentane. All its atoms have four bonds and no lone pair. In a, a visitor finds room at the silicon atoms. In b and d, weak bonds and lone pairs stand side by side.
 :::
 
 ::: answer chk:car-how-many
@@ -113,7 +113,7 @@ That is one molecule in about 40 litres, a big bucket or a small bath. A molecul
 :::: solution exr:car-eight-amines
 1. There are eight, and @fig:car-eight-amines has them all.
 2. Four have one carbon on the nitrogen, three have two, and one has three.
-3. *The liquid.* The label says that nearly everything in the bottle has this formula. It does not say if it is one substance or a mixture of the eight. *The molecule.* It hides the most important thing: how many hydrogens sit on the nitrogen, and how open its free pair is. *The formula.* It is complete, and it is right for all eight. A chemist would refuse such a label.
+3. *The liquid.* The label says that nearly everything in the bottle has this formula. It does not say if it is one substance or a mixture of the eight. *The molecule.* It hides the most important thing: how many hydrogens sit on the nitrogen, and how open its lone pair is. *The formula.* It is complete, and it is right for all eight. A chemist would refuse such a label.
 
 ::: figure fig:car-eight-amines {fig=o1-01-answer-eight-amines width=1}
 The eight amines $\ce{C4H11N}$, sorted by the number of carbon atoms on the nitrogen.
@@ -222,7 +222,7 @@ Take two oxygen atoms out of the middle of the chain and close the gap. How many
 
 2. One. Oxygen has two bonds, and the chain uses both. There is no branch and nothing to exchange, except the two hydrogens at the ends. (You could close it to a ring without hydrogen, and that is one more.)
 
-3. No. The chains would not fall apart by themselves, and all of them would be alike. A rich chemistry needs both: bonds that last, and places to spare. In a chain, a carbon atom has two bonds to spare and an oxygen atom has none. In addition, each oxygen atom has two free pairs, and a partner with an empty place could begin there.
+3. No. The chains would not fall apart by themselves, and all of them would be alike. A rich chemistry needs both: bonds that last, and places to spare. In a chain, a carbon atom has two bonds to spare and an oxygen atom has none. In addition, each oxygen atom has two lone pairs, and a partner with an empty place could begin there.
 :::
 
 ::: hint exr:car-three-wrong-sentences
