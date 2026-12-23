@@ -10,7 +10,7 @@ You could draw both and turn one of them in your head. This works on a good day.
 
 Turn a sheet of paper on the table by 30°. Every point of it moves, and each one moves in another way. That sounds like much work. But a place is a sum of steps: $x$ times the unit arrow to the right, plus $y$ times the unit arrow up. When the whole sheet turns, the two unit arrows turn, and the numbers of steps stay the same. So you only need to know where the *two unit arrows* go.
 
-::: derivation der:vec-rotation (The table of a turn)
+::: derivation der:vec-rotation (The table of a turn) {lean="none: two tips read from the drawing, and one addition"}
 Turn by the angle $\varphi$ against the clock about the zero. Look at @fig:vec-rotation-table.
 
 1. *The first unit arrow,* (1, 0), keeps the length 1 and now makes the angle $\varphi$ with the first axis. Its tip is at $(\cos\varphi, \sin\varphi)$.
@@ -72,6 +72,10 @@ Take three arrows $\mathbf{a}$, $\mathbf{b}$, $\mathbf{c}$ that do not lie in on
 2. *The turn.* The size of $T$ is the volume of the box on the three arrows. The box keeps its edges and its angles, so this size stays. Only the sign could change. But you can make the turn slowly, from 0° to the full angle. $T$ then changes without a jump. To come from $+V$ to $-V$ it would have to pass through zero, and it never does. So the sign stays.
 
 A turn keeps the triple product. A mirror changes its sign.
+:::
+
+::: lean der:vec-hand
+**A computer checked this.** Lean let four atoms move in any way, as long as nothing jumps and all six distances between them stay the same. It checked that $T$ is then the same number at every moment. If $T$ is not zero, no such motion brings the three arrows to their mirror images. It also checked that the mirror turns $T$ into $-T$ for any three arrows. That the molecule is stiff went in as it is. When one end of a molecule turns about a bond, distances change, and the statement says nothing.
 :::
 
 So the sign of $T$ is a property of the molecule and not of its position. A mirror image with another sign can never be reached by turning. @fig:vec-turn-and-mirror shows it with a mitten.
