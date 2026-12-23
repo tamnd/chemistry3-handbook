@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure e1-11-bill-of-a-year from figs/E1/e1-11-bill-of-a-year.py, function bill; fig:led-bill-of-a-year -->
-<metadata id="m3-figure">{"name": "e1-11-bill-of-a-year", "source": "figs/E1/e1-11-bill-of-a-year.py", "function": "bill", "labels": ["fig:led-bill-of-a-year"], "sha256": "07ad40b9608aee031cf31a4cdd6d766e9f4c7ba4373158a7f58c59ae7d904ad6", "kind": "graph", "alt": "Four bars for the energy of a lamp in a year. Old bulb 82.1 kilowatt hours, tube with powder 20.8, LED lamp 9.9, best LEDs of 2014 4.0."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-bill-of-a-year", "source": "figs/E1/e1-11-bill-of-a-year.py", "function": "bill", "labels": ["fig:led-bill-of-a-year"], "sha256": "7785692f2be8f2f7211358cd69003f137899efc99a854880300aee909276f060", "kind": "graph", "alt": "Four bars for the energy of a lamp in a year. Old bulb 82.1 kilowatt hours, tube with powder 20.8, LED lamp 9.9, best LEDs of 2014 4.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

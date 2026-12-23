@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-11-summary-ion-electron-photon from figs/E1/e1-11-summary-ion-electron-photon.py, function summary; fig:led-summary -->
-<metadata id="m3-figure">{"name": "e1-11-summary-ion-electron-photon", "source": "figs/E1/e1-11-summary-ion-electron-photon.py", "function": "summary", "labels": ["fig:led-summary"], "sha256": "9ab9a237a50b0a0f230b1e52a56b9d33309b24143e5aa1905bab9d1433c611a3", "kind": "drawing", "alt": "A battery at the left with a wire that goes to a small crystal at the right and back. Inside the battery ions with a plus go to and fro through the liquid. In the wire electrons go round in one direction. From the crystal a wave of light goes out to the right and does not come back."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-summary-ion-electron-photon", "source": "figs/E1/e1-11-summary-ion-electron-photon.py", "function": "summary", "labels": ["fig:led-summary"], "sha256": "e5de72e850138aa753818ab6a39b02c24a678b183c7cc2b1e54199cd758a161e", "kind": "drawing", "alt": "A battery at the left with a wire that goes to a small crystal at the right and back. Inside the battery ions with a plus go to and fro through the liquid. In the wire electrons go round in one direction. From the crystal a wave of light goes out to the right and does not come back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

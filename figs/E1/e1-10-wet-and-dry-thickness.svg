@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure e1-10-wet-and-dry-thickness from figs/E1/e1-10-wet-and-dry-thickness.py, function layers; fig:glu-wet-and-dry-thickness -->
-<metadata id="m3-figure">{"name": "e1-10-wet-and-dry-thickness", "source": "figs/E1/e1-10-wet-and-dry-thickness.py", "function": "layers", "labels": ["fig:glu-wet-and-dry-thickness"], "sha256": "5bed64483a7c2844b38a603a8724cdc32d334c2a7c8350bc662152c9aa0b842a", "kind": "drawing", "alt": "Two layers on a wall and the round cut of a hair, all at the same scale. The wet film is 0.10 mm high and has small balls in pale blue water. The dry film is 0.04 mm high and has the same balls close together. The hair is a circle 0.07 mm wide, higher than the dry film and lower than the wet one."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-wet-and-dry-thickness", "source": "figs/E1/e1-10-wet-and-dry-thickness.py", "function": "layers", "labels": ["fig:glu-wet-and-dry-thickness"], "sha256": "c866a727c391add524cdee2d330d486434eae714534c48dce9e7ea0883c54fb7", "kind": "drawing", "alt": "Two layers on a wall and the round cut of a hair, all at the same scale. The wet film is 0.10 mm high and has small balls in pale blue water. The dry film is 0.04 mm high and has the same balls close together. The hair is a circle 0.07 mm wide, higher than the dry film and lower than the wet one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
