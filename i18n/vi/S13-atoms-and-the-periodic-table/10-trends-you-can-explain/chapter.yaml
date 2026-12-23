@@ -1,0 +1,50 @@
+title: Những xu hướng bạn giải thích được
+budget: 42
+concepts: [periodic-law]
+figures:
+  - s13-10-the-bet
+  - s13-10-three-questions-again
+  - s13-10-shield-of-ten
+  - s13-10-along-or-down
+  - s13-10-tug-meter
+  - s13-10-check-three-pairs
+  - s13-10-how-to-measure-a-size
+  - s13-10-radii-as-circles
+  - s13-10-radius-along-row-three
+  - s13-10-three-views-shrinking-row
+  - s13-10-radius-against-number
+  - s13-10-order-the-circles
+  - s13-10-ion-smaller-or-larger
+  - s13-10-five-ions-ten-electrons
+  - s13-10-price-map
+  - s13-10-opposite-arrows
+  - s13-10-two-small-dips
+  - s13-10-metal-corner
+  - s13-10-same-balls-both-sides
+  - s13-10-balance-in-three-steps
+  - s13-10-acid-base-first-look
+  - s13-10-red-cabbage-nine-tubes
+  - s13-10-oxides-of-row-three
+  - s13-10-slide-along-the-oxides
+  - s13-10-both-sides-aluminium
+  - s13-10-rain-from-an-oxide
+  - s13-10-place-to-property
+  - s13-10-trend-has-holes
+  - s13-10-lab-fizz-turns-red
+  - s13-10-lab-colour-card
+  - s13-10-lab-two-maps
+  - s13-10-misconception-more-is-larger
+  - s13-10-summary-two-arrows
+  - s13-10-problem-four-circles
+  - s13-10-problem-three-prices
+  - s13-10-problem-judge-the-rows
+  - s13-10-problem-unknown-oxide
+  - s13-10-problem-phosphorus-oxide
+  - s13-10-problem-invented-row
+sims: []
+data: [S13/covalent-radii, P1/moore-1958]
+sources: [cordero2008, epa2026, huberherzberg2026, libretexts2026b, libretextsoxides2026, mendeleev1897, moore1958, poisoncontrol2026, poisoncontrolbattery2026, pubchem2026, salame2011, swanson1953, swanson1953a, taber2003]
+source: content/S13-atoms-and-the-periodic-table/10-trends-you-can-explain/chapter.yaml
+source_hash: 83255fbc
+translator: agent:vi-2026-12
+reviewed_by: ""

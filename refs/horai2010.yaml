@@ -1,12 +1,13 @@
 key: horai2010
 type: article
-authors: [Hisayuki Horai, Masanori Arita, Shigehiko Kanaya, Yoshito Nihei, Tasuku Ikeda, Kazuhiro Suwa, et al.]
+authors: [Hisayuki Horai, Masanori Arita, Shigehiko Kanaya, Yoshito Nihei, Tasuku Ikeda]
 title: "MassBank: a public repository for sharing mass spectral data for life sciences"
-journal: "Journal of Mass Spectrometry"
+journal: Journal of Mass Spectrometry
 volume: 45
 number: 7
-pages: 703-714
+pages: "703-714"
 year: 2010
 doi: 10.1002/jms.1777
+accessed: 2026-12-23
 open: false
-note: "Only the abstract was read. The paper has 35 authors."
+note: "We read only the abstract. The paper has more authors than the first five that stand here."

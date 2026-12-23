@@ -1,0 +1,43 @@
+# S2, chapter 2. Four equal blocks of ice in four places, at each full hour from eight in the morning to six in the evening. The hours are
+# those of the story: 2 for the window, 4 for the table, 8 for the cellar, 12 for the refrigerator. The still picture is
+# figs/S2/s2-02-four-places.py, after four hours.
+inputs:
+  - key: hours
+    label: {en: "Hours", vi: "Số giờ"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: blocks
+    label: {en: "Plates that still have ice", vi: "Số đĩa vẫn còn đá"}
+    digits: 0
+say:
+  start:
+    en: "It is eight o'clock. The four blocks are equal. Which one will be a puddle first? Guess, then move on."
+    vi: "Bây giờ là tám giờ. Bốn khối đá bằng nhau. Khối nào sẽ thành vũng nước trước? Hãy đoán, rồi đi tiếp."
+  wet:
+    en: "One hour later all four blocks are wet. Which one is the smallest?"
+    vi: "Một giờ sau, cả bốn khối đều ướt. Khối nào nhỏ nhất?"
+  window:
+    en: "The ice in the window is all water now. Which one is next?"
+    vi: "Đá ở cửa sổ đã thành nước hết. Tiếp theo là khối nào?"
+  table:
+    en: "The ice on the table is all water too. The cellar and the refrigerator still have ice."
+    vi: "Đá trên bàn cũng đã thành nước hết. Hầm nhà và tủ lạnh vẫn còn đá."
+  cellar:
+    en: "The ice in the cellar is all water too. Only the refrigerator still has ice."
+    vi: "Đá trong hầm nhà cũng đã thành nước hết. Chỉ tủ lạnh vẫn còn đá."
+checks:
+  - in: {hours: 0}
+    out: {blocks: 4, hour: 8, say: start}
+  - in: {hours: 1}
+    out: {blocks: 4, hour: 9, say: wet}
+  - in: {hours: 3}
+    out: {blocks: 3, hour: 11, say: window}
+  - in: {hours: 4}
+    out: {blocks: 2, hour: 12, say: table}
+  - in: {hours: 8}
+    out: {blocks: 1, hour: 4, say: cellar}
+  - in: {hours: 10}
+    out: {blocks: 1, hour: 6, say: cellar}
