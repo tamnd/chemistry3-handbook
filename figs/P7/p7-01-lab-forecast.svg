@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p7-01-lab-forecast from figs/P7/p7-01-lab-forecast.py, function forecast; fig:mob-lab-forecast -->
-<metadata id="m3-figure">{"name": "p7-01-lab-forecast", "source": "figs/P7/p7-01-lab-forecast.py", "function": "forecast", "labels": ["fig:mob-lab-forecast"], "sha256": "0264175c81e8aa65f908c1db175c2bda99da8749742789f64a9dbcec53dda568", "kind": "graph", "alt": "Three straight lines from zero against the distance from 0 to 7 centimetres. At 6 centimetres thin vinegar has 830 millivolts for each milliampere, vinegar 260 and vinegar with salt 27. Dotted lines stand at 3 and 6 centimetres, the two distances of the lab."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-lab-forecast", "source": "figs/P7/p7-01-lab-forecast.py", "function": "forecast", "labels": ["fig:mob-lab-forecast"], "sha256": "3d77518fda199d8f83f9a6b8cd6e95a71e9065b97f0c35a37c325a9b1e6adea6", "kind": "graph", "alt": "Three straight lines from zero against the distance from 0 to 7 centimetres. At 6 centimetres thin vinegar has 830 millivolts for each milliampere, vinegar 260 and vinegar with salt 27. Dotted lines stand at 3 and 6 centimetres, the two distances of the lab."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

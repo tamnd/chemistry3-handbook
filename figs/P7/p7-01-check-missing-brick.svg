@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.69pt" height="162.07pt" viewBox="0 0 332.69 162.07">
 <!-- figure p7-01-check-missing-brick from figs/P7/p7-01-check-missing-brick.py, function missing; fig:mob-check-missing-brick -->
-<metadata id="m3-figure">{"name": "p7-01-check-missing-brick", "source": "figs/P7/p7-01-check-missing-brick.py", "function": "missing", "labels": ["fig:mob-check-missing-brick"], "sha256": "6764f95a97b4440d5e12cc71ac01eb848134a3bdfa19bfb2ed29df4923e6271e", "kind": "drawing", "alt": "Four columns. Potassium chloride is 150.0 high, potassium nitrate 145.1 and sodium chloride 126.4. The fourth, sodium nitrate, has a dashed outline without a top and a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-check-missing-brick", "source": "figs/P7/p7-01-check-missing-brick.py", "function": "missing", "labels": ["fig:mob-check-missing-brick"], "sha256": "039ddde6b23005ea4430621115a1cccb892d95c5abb1ba08600dc419b2237a8e", "kind": "drawing", "alt": "Four columns. Potassium chloride is 150.0 high, potassium nitrate 145.1 and sodium chloride 126.4. The fourth, sodium nitrate, has a dashed outline without a top and a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

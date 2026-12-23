@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.89pt" height="133.27pt" viewBox="0 0 328.89 133.27">
 <!-- figure p7-01-drag-balance from figs/P7/p7-01-drag-balance.py, function balance; fig:mob-drag-balance -->
-<metadata id="m3-figure">{"name": "p7-01-drag-balance", "source": "figs/P7/p7-01-drag-balance.py", "function": "balance", "labels": ["fig:mob-drag-balance"], "sha256": "7902ca5d64688a30d0e316652a331fa02461288bb03d65e838fedfae0c40ee29", "kind": "drawing", "alt": "A plus ion in water between a plus plate on the left and a minus plate on the right. An arrow to the right is the push of the field, an equally long arrow to the left is the drag of the water. A dashed arrow above the ion shows its steady speed to the right."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-drag-balance", "source": "figs/P7/p7-01-drag-balance.py", "function": "balance", "labels": ["fig:mob-drag-balance"], "sha256": "2696c98e2b576dd984a4ae83e5eb6acbaa230e73943dc7609c3bb042d6387c37", "kind": "drawing", "alt": "A plus ion in water between a plus plate on the left and a minus plate on the right. An arrow to the right is the push of the field, an equally long arrow to the left is the drag of the water. A dashed arrow above the ion shows its steady speed to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

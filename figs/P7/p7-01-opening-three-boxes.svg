@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure p7-01-opening-three-boxes from figs/P7/p7-01-opening-three-boxes.py, function three_boxes; fig:mob-opening-three-boxes -->
-<metadata id="m3-figure">{"name": "p7-01-opening-three-boxes", "source": "figs/P7/p7-01-opening-three-boxes.py", "function": "three_boxes", "labels": ["fig:mob-opening-three-boxes"], "sha256": "15c1f538a88fe81a22af195876c6586bf1fceb3e79cb15170b407a93430f8285", "kind": "apparatus", "alt": "Three equal boxes, each with a zinc strip on the left, a copper strip on the right and a resistor between their upper ends. The first holds the purest water, with 0.0000055 siemens per metre. The second holds vinegar, with 0.15. The third holds vinegar with table salt, with about 1.4."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-opening-three-boxes", "source": "figs/P7/p7-01-opening-three-boxes.py", "function": "three_boxes", "labels": ["fig:mob-opening-three-boxes"], "sha256": "ca198721b22c9936e06a16fe5c50dc2d19afe1e717657ffb194b788cd94f6928", "kind": "apparatus", "alt": "Three equal boxes, each with a zinc strip on the left, a copper strip on the right and a resistor between their upper ends. The first holds the purest water, with 0.0000055 siemens per metre. The second holds vinegar, with 0.15. The third holds vinegar with table salt, with about 1.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

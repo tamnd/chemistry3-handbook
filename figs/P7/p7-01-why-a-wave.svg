@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p7-01-why-a-wave from figs/P7/p7-01-why-a-wave.py, function wave; fig:mob-why-a-wave -->
-<metadata id="m3-figure">{"name": "p7-01-why-a-wave", "source": "figs/P7/p7-01-why-a-wave.py", "function": "wave", "labels": ["fig:mob-why-a-wave"], "sha256": "6059faf592a8fb397902442831c0714fe032a2bf9ed9da170a7b9720602a6cca", "kind": "graph", "alt": "Two graphs of the current against the time for a voltage of 0.1 volt. Above, a steady voltage: the current starts at 0.2 milliamperes and falls to almost nothing in 0.2 seconds. Below, a voltage that swings a thousand times in a second: the current swings between plus and minus 0.2 milliamperes and does not fade."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-why-a-wave", "source": "figs/P7/p7-01-why-a-wave.py", "function": "wave", "labels": ["fig:mob-why-a-wave"], "sha256": "459c30c937f0d368c0b42c70387756fddcd796bed1d26cabf476263c260f7c6f", "kind": "graph", "alt": "Two graphs of the current against the time for a voltage of 0.1 volt. Above, a steady voltage: the current starts at 0.2 milliamperes and falls to almost nothing in 0.2 seconds. Below, a voltage that swings a thousand times in a second: the current swings between plus and minus 0.2 milliamperes and does not fade."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

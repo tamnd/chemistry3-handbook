@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p7-01-per-mole from figs/P7/p7-01-per-mole.py, function per_mole; fig:mob-per-mole -->
-<metadata id="m3-figure">{"name": "p7-01-per-mole", "source": "figs/P7/p7-01-per-mole.py", "function": "per_mole", "labels": ["fig:mob-per-mole"], "sha256": "75db3f5298db1373c79f89382c20990283a3ae662bb58244e5ee98772a1af862", "kind": "graph", "alt": "Two graphs for hydrochloric acid at 25 degrees Celsius against the concentration from 0 to 6.5 moles in a litre. Left: the conductivity rises from 0, is largest at 5.5 with 84 siemens per metre, and falls a little. Right: the molar conductivity falls all the way from 425 to 128."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-per-mole", "source": "figs/P7/p7-01-per-mole.py", "function": "per_mole", "labels": ["fig:mob-per-mole"], "sha256": "343e91534a7710ebb50f0eddf74db8288964c422f5468a68b30818112dc57986", "kind": "graph", "alt": "Two graphs for hydrochloric acid at 25 degrees Celsius against the concentration from 0 to 6.5 moles in a litre. Left: the conductivity rises from 0, is largest at 5.5 with 84 siemens per metre, and falls a little. Right: the molar conductivity falls all the way from 425 to 128."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

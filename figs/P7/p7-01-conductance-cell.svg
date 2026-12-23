@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p7-01-conductance-cell from figs/P7/p7-01-conductance-cell.py, function conductance_cell; fig:mob-conductance-cell -->
-<metadata id="m3-figure">{"name": "p7-01-conductance-cell", "source": "figs/P7/p7-01-conductance-cell.py", "function": "conductance_cell", "labels": ["fig:mob-conductance-cell"], "sha256": "aeae1d2f9a8e08fd7347e4f3bdd5cb56f064957818b26e082474c1b088a2aae6", "kind": "apparatus", "alt": "Two flat plates of platinum face each other in a liquid. Each has the area A, and the distance between them is l. Straight lines go from plate to plate through the liquid. A wire joins the plates to a source with a wave in it and to an ammeter."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-conductance-cell", "source": "figs/P7/p7-01-conductance-cell.py", "function": "conductance_cell", "labels": ["fig:mob-conductance-cell"], "sha256": "2bd96b030921566bf52904d36ae68e4e435213e62022586f152b422af28a8717", "kind": "apparatus", "alt": "Two flat plates of platinum face each other in a liquid. Each has the area A, and the distance between them is l. Straight lines go from plate to plate through the liquid. A wire joins the plates to a source with a wave in it and to an ammeter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

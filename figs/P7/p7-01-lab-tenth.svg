@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.52pt" height="169.27pt" viewBox="0 0 350.52 169.27">
 <!-- figure p7-01-lab-tenth from figs/P7/p7-01-lab-tenth.py, function tenth; fig:mob-lab-tenth -->
-<metadata id="m3-figure">{"name": "p7-01-lab-tenth", "source": "figs/P7/p7-01-lab-tenth.py", "function": "tenth", "labels": ["fig:mob-lab-tenth"], "sha256": "31ff8df75c2dacb3bee3f38c4cb8f151660081e6e4582a5c38536483ac30fe16", "kind": "graph", "alt": "Two pairs of bars for the conductivity in siemens per metre. Vinegar has 0.148 before and 0.047 after nine parts of water, which is 0.31 of it. Hydrochloric acid with 0.01 moles in a litre has 0.426 before and 0.043 after, a tenth."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-lab-tenth", "source": "figs/P7/p7-01-lab-tenth.py", "function": "tenth", "labels": ["fig:mob-lab-tenth"], "sha256": "b52c73e75481ef6205c7f672fcc4792ce01ed95a6cd55cf8926c7181ad60acba", "kind": "graph", "alt": "Two pairs of bars for the conductivity in siemens per metre. Vinegar has 0.148 before and 0.047 after nine parts of water, which is 0.31 of it. Hydrochloric acid with 0.01 moles in a litre has 0.426 before and 0.043 after, a tenth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

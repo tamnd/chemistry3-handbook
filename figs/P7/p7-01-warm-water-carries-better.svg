@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p7-01-warm-water-carries-better from figs/P7/p7-01-warm-water-carries-better.py, function warm; fig:mob-warm-water-carries-better -->
-<metadata id="m3-figure">{"name": "p7-01-warm-water-carries-better", "source": "figs/P7/p7-01-warm-water-carries-better.py", "function": "warm", "labels": ["fig:mob-warm-water-carries-better"], "sha256": "9fb381739bae8214401a777e7aefc7a6c68de813bcc7e532232bc110a08fa6ff", "kind": "graph", "alt": "The conductivity of an ion divided by its value at 25 degrees Celsius, against the temperature from 0 to 100. A line for one over the viscosity of water rises from 0.5 to 3.2. The points of the potassium ion stay a little below the line and reach 2.8. The points of the hydrogen ion rise far less and reach 1.8."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-warm-water-carries-better", "source": "figs/P7/p7-01-warm-water-carries-better.py", "function": "warm", "labels": ["fig:mob-warm-water-carries-better"], "sha256": "c9ac76d3fd586f8984d1cac2088bdf10bf0d67c7c4d87c8c572fbc2adfd08566", "kind": "graph", "alt": "The conductivity of an ion divided by its value at 25 degrees Celsius, against the temperature from 0 to 100. A line for one over the viscosity of water rises from 0.5 to 3.2. The points of the potassium ion stay a little below the line and reach 2.8. The points of the hydrogen ion rise far less and reach 1.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -246,35 +246,35 @@
 <use xlink:href="#glyph-1-10" x="159.63" y="18.316"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-12" x="268.836" y="39.474"/>
-<use xlink:href="#glyph-1-8" x="273.339" y="39.474"/>
-<use xlink:href="#glyph-1-1" x="278.181" y="39.474"/>
+<use xlink:href="#glyph-1-12" x="268.836" y="25.944"/>
+<use xlink:href="#glyph-1-8" x="273.339" y="25.944"/>
+<use xlink:href="#glyph-1-1" x="278.181" y="25.944"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-12" x="284.409" y="39.474"/>
+<use xlink:href="#glyph-1-12" x="284.409" y="25.944"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-20" x="288.858" y="39.474"/>
+<use xlink:href="#glyph-1-20" x="288.858" y="25.944"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="293.227" y="39.474"/>
-<use xlink:href="#glyph-1-4" x="297.221" y="39.474"/>
+<use xlink:href="#glyph-1-1" x="293.227" y="25.944"/>
+<use xlink:href="#glyph-1-4" x="297.221" y="25.944"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="302.77" y="39.474"/>
-<use xlink:href="#glyph-1-11" x="305.593" y="39.474"/>
-<use xlink:href="#glyph-1-1" x="310.4" y="39.474"/>
+<use xlink:href="#glyph-1-0" x="302.77" y="25.944"/>
+<use xlink:href="#glyph-1-11" x="305.593" y="25.944"/>
+<use xlink:href="#glyph-1-1" x="310.4" y="25.944"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-20" x="268.836" y="51.648"/>
-<use xlink:href="#glyph-1-7" x="273.276" y="51.648"/>
-<use xlink:href="#glyph-1-15" x="275.698" y="51.648"/>
-<use xlink:href="#glyph-1-21" x="279.182" y="51.648"/>
-<use xlink:href="#glyph-1-12" x="283.006" y="51.648"/>
-<use xlink:href="#glyph-1-15" x="287.509" y="51.648"/>
-<use xlink:href="#glyph-1-7" x="290.994" y="51.648"/>
-<use xlink:href="#glyph-1-0" x="293.415" y="51.648"/>
-<use xlink:href="#glyph-1-14" x="296.238" y="51.648"/>
+<use xlink:href="#glyph-1-20" x="268.836" y="38.118"/>
+<use xlink:href="#glyph-1-7" x="273.276" y="38.118"/>
+<use xlink:href="#glyph-1-15" x="275.698" y="38.118"/>
+<use xlink:href="#glyph-1-21" x="279.182" y="38.118"/>
+<use xlink:href="#glyph-1-12" x="283.006" y="38.118"/>
+<use xlink:href="#glyph-1-15" x="287.509" y="38.118"/>
+<use xlink:href="#glyph-1-7" x="290.994" y="38.118"/>
+<use xlink:href="#glyph-1-0" x="293.415" y="38.118"/>
+<use xlink:href="#glyph-1-14" x="296.238" y="38.118"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-22" x="268.836" y="57.278"/>

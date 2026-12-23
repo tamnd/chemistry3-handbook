@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.52pt" height="234.07pt" viewBox="0 0 375.52 234.07">
 <!-- figure p7-01-bricks-of-ions from figs/P7/p7-01-bricks-of-ions.py, function bricks; fig:mob-bricks-of-ions -->
-<metadata id="m3-figure">{"name": "p7-01-bricks-of-ions", "source": "figs/P7/p7-01-bricks-of-ions.py", "function": "bricks", "labels": ["fig:mob-bricks-of-ions"], "sha256": "02b44c7779884dafbd4b38bd8c47b9bc9792c6a135fa642673f5c975a2b5b87d", "kind": "drawing", "alt": "Four columns, each made of two bricks whose heights are the molar conductivities of the ions. Sodium chloride is 50.9 plus 75.5, together 126.4. Hydrochloric acid is 350 plus 75.5, together 425.5. Sodium ethanoate is 50.9 plus 40.8, together 91.7. Ethanoic acid is 350 plus 40.8, together 390.8."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-bricks-of-ions", "source": "figs/P7/p7-01-bricks-of-ions.py", "function": "bricks", "labels": ["fig:mob-bricks-of-ions"], "sha256": "994bcb8c8db6b5a2ae4ce77ac660d78d5eee0c6655d4e16a42a396751978a9ec", "kind": "drawing", "alt": "Four columns, each made of two bricks whose heights are the molar conductivities of the ions. Sodium chloride is 50.9 plus 75.5, together 126.4. Hydrochloric acid is 350 plus 75.5, together 425.5. Sodium ethanoate is 50.9 plus 40.8, together 91.7. Ethanoic acid is 350 plus 40.8, together 390.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

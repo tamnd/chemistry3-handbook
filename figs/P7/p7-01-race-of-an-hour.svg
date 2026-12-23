@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p7-01-race-of-an-hour from figs/P7/p7-01-race-of-an-hour.py, function race; fig:mob-race-of-an-hour -->
-<metadata id="m3-figure">{"name": "p7-01-race-of-an-hour", "source": "figs/P7/p7-01-race-of-an-hour.py", "function": "race", "labels": ["fig:mob-race-of-an-hour"], "sha256": "836d1c477f5e61e7fe7d25287f3708ed624733e32177063c8788ad33a95765d6", "kind": "drawing", "alt": "Nine lanes with a scale in centimetres from 0 to 14. In one hour at one volt per centimetre the hydrogen ion comes 13.1 centimetres far, hydroxide 7.2, chloride and potassium 2.8, nitrate 2.6, silver 2.4, sodium 1.9, ethanoate 1.5 and lithium 1.4."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-race-of-an-hour", "source": "figs/P7/p7-01-race-of-an-hour.py", "function": "race", "labels": ["fig:mob-race-of-an-hour"], "sha256": "6dbb8047a8d536a0b828bc52b204752a71750eb84f74ec2369ca27f444be132f", "kind": "drawing", "alt": "Nine lanes with a scale in centimetres from 0 to 14. In one hour at one volt per centimetre the hydrogen ion comes 13.1 centimetres far, hydroxide 7.2, chloride and potassium 2.8, nitrate 2.6, silver 2.4, sodium 1.9, ethanoate 1.5 and lithium 1.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

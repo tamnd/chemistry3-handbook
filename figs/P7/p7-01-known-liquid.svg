@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-01-known-liquid from figs/P7/p7-01-known-liquid.py, function known; fig:mob-known-liquid -->
-<metadata id="m3-figure">{"name": "p7-01-known-liquid", "source": "figs/P7/p7-01-known-liquid.py", "function": "known", "labels": ["fig:mob-known-liquid"], "sha256": "e7bea166006a46e0b48aee181fcbed3451d66cc986b68e735478ebe6cf04e1f0", "kind": "graph", "alt": "The conductivity in siemens per metre against the temperature from 0 to 50 degrees Celsius, on a scale with powers of ten. Three rows of points rise slowly and stay almost parallel. At 25 degrees they are at 0.14, 1.28 and 10.9 for 0.01, 0.1 and 1 mole of potassium chloride in a kilogram of water."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-known-liquid", "source": "figs/P7/p7-01-known-liquid.py", "function": "known", "labels": ["fig:mob-known-liquid"], "sha256": "f70a605fb5bb4da415766aeafa48a94d2db29208a4bd12d82128df6c4c4fda34", "kind": "graph", "alt": "The conductivity in siemens per metre against the temperature from 0 to 50 degrees Celsius, on a scale with powers of ten. Three rows of points rise slowly and stay almost parallel. At 25 degrees they are at 0.14, 1.28 and 10.9 for 0.01, 0.1 and 1 mole of potassium chloride in a kilogram of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

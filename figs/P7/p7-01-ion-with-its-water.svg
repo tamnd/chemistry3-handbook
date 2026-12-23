@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.56pt" height="190.87pt" viewBox="0 0 352.56 190.87">
 <!-- figure p7-01-ion-with-its-water from figs/P7/p7-01-ion-with-its-water.py, function ion_water; fig:mob-ion-with-its-water -->
-<metadata id="m3-figure">{"name": "p7-01-ion-with-its-water", "source": "figs/P7/p7-01-ion-with-its-water.py", "function": "ion_water", "labels": ["fig:mob-ion-with-its-water"], "sha256": "2750d5a21861c1b792831c109167afccd1bcb458ce8a03f6714fd952bb116cac", "kind": "particles", "alt": "Left a small lithium ion with four molecules of water close around it, the oxygen toward the ion. A dashed circle with the drag radius of 239 picometres goes through these molecules. Right a larger potassium ion with four molecules of water that lie farther from its middle. Its dashed circle of 124 picometres is smaller than the ion."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-ion-with-its-water", "source": "figs/P7/p7-01-ion-with-its-water.py", "function": "ion_water", "labels": ["fig:mob-ion-with-its-water"], "sha256": "6728c7199d38a0d18368e3aa62c25a0eec58e29d1b887fd6acf300e4b5f86e82", "kind": "particles", "alt": "Left a small lithium ion with four molecules of water close around it, the oxygen toward the ion. A dashed circle with the drag radius of 239 picometres goes through these molecules. Right a larger potassium ion with four molecules of water that lie farther from its middle. Its dashed circle of 124 picometres is smaller than the ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

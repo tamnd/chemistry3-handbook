@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p7-01-same-ion-two-jobs from figs/P7/p7-01-same-ion-two-jobs.py, function two_jobs; fig:mob-same-ion-two-jobs -->
-<metadata id="m3-figure">{"name": "p7-01-same-ion-two-jobs", "source": "figs/P7/p7-01-same-ion-two-jobs.py", "function": "two_jobs", "labels": ["fig:mob-same-ion-two-jobs"], "sha256": "8fd4b5d4844edaaab807c3126d5273bb88e89a952e4049a4e8ff0c5d03ce32f2", "kind": "particles", "alt": "A tube with a plus plate at the right end and a minus plate at the left end. Plus ions are crowded at the left and become fewer to the right. An arrow above the tube points to the right: spreading. An arrow below points to the left: driven by the field."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-same-ion-two-jobs", "source": "figs/P7/p7-01-same-ion-two-jobs.py", "function": "two_jobs", "labels": ["fig:mob-same-ion-two-jobs"], "sha256": "245cf874eb014fd7a0bd248ea37b4556b4496b3d28cae214af39e0fe58d05452", "kind": "particles", "alt": "A tube with a plus plate at the right end and a minus plate at the left end. Plus ions are crowded at the left and become fewer to the right. An arrow above the tube points to the right: spreading. An arrow below points to the left: driven by the field."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

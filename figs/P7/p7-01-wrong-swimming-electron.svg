@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p7-01-wrong-swimming-electron from figs/P7/p7-01-wrong-swimming-electron.py, function swimming; fig:mob-wrong-swimming-electron -->
-<metadata id="m3-figure">{"name": "p7-01-wrong-swimming-electron", "source": "figs/P7/p7-01-wrong-swimming-electron.py", "function": "swimming", "labels": ["fig:mob-wrong-swimming-electron"], "sha256": "516c42d5ae6126889e67d18ef84b5d79a19389c3829f810f730a6b2e02c15428", "kind": "drawing", "alt": "Two drawings of a box with a zinc strip and a copper strip joined by a wire. Left, crossed out: an electron goes through the wire to the copper and on through the liquid back to the zinc. Right: the electrons go through the wire and end at the copper. In the liquid a plus ion goes to the copper and a minus ion goes to the zinc."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-wrong-swimming-electron", "source": "figs/P7/p7-01-wrong-swimming-electron.py", "function": "swimming", "labels": ["fig:mob-wrong-swimming-electron"], "sha256": "5166d9916b98f4ddb9d0f7721e7ce61e26210efc018644c58a912ba20d458fe0", "kind": "drawing", "alt": "Two drawings of a box with a zinc strip and a copper strip joined by a wire. Left, crossed out: an electron goes through the wire to the copper and on through the liquid back to the zinc. Right: the electrons go through the wire and end at the copper. In the liquid a plus ion goes to the copper and a minus ion goes to the zinc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

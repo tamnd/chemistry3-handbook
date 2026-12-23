@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure p7-01-where-the-question-stands from figs/P7/p7-01-where-the-question-stands.py, function stands; fig:mob-where-the-question-stands -->
-<metadata id="m3-figure">{"name": "p7-01-where-the-question-stands", "source": "figs/P7/p7-01-where-the-question-stands.py", "function": "stands", "labels": ["fig:mob-where-the-question-stands"], "sha256": "7f32979b1eea661140a9894374d86eb666c35846cd3f142cc38a26efa1468ce9", "kind": "story", "alt": "Four boxes in a row with arrows between them. The resistance R, then the conductivity, then the molar conductivity, then the share of one ion, its speed. The words at the arrows say what is taken out: the size of the box, the amount of salt, the other ion. The first two steps are done, and the third comes next."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-where-the-question-stands", "source": "figs/P7/p7-01-where-the-question-stands.py", "function": "stands", "labels": ["fig:mob-where-the-question-stands"], "sha256": "f93d478498bee0ff160c0c398a6ca8dedef0adf1874e96e1eb1ebb8e73c14797", "kind": "story", "alt": "Four boxes in a row with arrows between them. The resistance R, then the conductivity, then the molar conductivity, then the share of one ion, its speed. The words at the arrows say what is taken out: the size of the box, the amount of salt, the other ion. The first two steps are done, and the third comes next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

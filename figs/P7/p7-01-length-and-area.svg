@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure p7-01-length-and-area from figs/P7/p7-01-length-and-area.py, function boxes; fig:mob-length-and-area -->
-<metadata id="m3-figure">{"name": "p7-01-length-and-area", "source": "figs/P7/p7-01-length-and-area.py", "function": "boxes", "labels": ["fig:mob-length-and-area"], "sha256": "61399061704e6243683f4ecf5aaf14f7273fa32d766a5a7c0cb36323de31c9f3", "kind": "drawing", "alt": "Three blocks of the same liquid between two plates. The first has the length l and the area A, and the resistance R. The second is twice as long and has the resistance 2 R. The third has twice the area and the resistance R over 2."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-length-and-area", "source": "figs/P7/p7-01-length-and-area.py", "function": "boxes", "labels": ["fig:mob-length-and-area"], "sha256": "9111169d262a8ffae5d029aa56c15b56fdcc0a61fb10a49d6c91d91113fe33a7", "kind": "drawing", "alt": "Three blocks of the same liquid between two plates. The first has the length l and the area A, and the resistance R. The second is twice as long and has the resistance 2 R. The third has twice the area and the resistance R over 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

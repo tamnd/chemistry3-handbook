@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.2pt" height="187.02pt" viewBox="0 0 362.2 187.02">
 <!-- figure p7-01-count-at-a-line from figs/P7/p7-01-count-at-a-line.py, function count; fig:mob-count-at-a-line -->
-<metadata id="m3-figure">{"name": "p7-01-count-at-a-line", "source": "figs/P7/p7-01-count-at-a-line.py", "function": "count", "labels": ["fig:mob-count-at-a-line"], "sha256": "f711152131a6ee9dd4c590b3c9566ec96fa25c4588e953e02874014d4d869f9c", "kind": "particles", "alt": "Two pipes, one above the other, between a zinc side on the left and a copper side on the right, each with a dashed line across it. Above, the wire: ten electrons with arrows to the right. Below, the liquid: six plus ions with arrows to the right and four minus ions with arrows to the left. Both counts give ten."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-count-at-a-line", "source": "figs/P7/p7-01-count-at-a-line.py", "function": "count", "labels": ["fig:mob-count-at-a-line"], "sha256": "0fb0dffbca55152da7091f908fa2f5b859ec238b5d0df8a55c59c63968f46bea", "kind": "particles", "alt": "Two pipes, one above the other, between a zinc side on the left and a copper side on the right, each with a dashed line across it. Above, the wire: ten electrons with arrows to the right. Below, the liquid: six plus ions with arrows to the right and four minus ions with arrows to the left. Both counts give ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

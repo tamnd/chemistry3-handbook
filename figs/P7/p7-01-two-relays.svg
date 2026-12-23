@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.34pt" viewBox="0 0 378.07 125.34">
 <!-- figure p7-01-two-relays from figs/P7/p7-01-two-relays.py, function two_relays; fig:mob-two-relays -->
-<metadata id="m3-figure">{"name": "p7-01-two-relays", "source": "figs/P7/p7-01-two-relays.py", "function": "two_relays", "labels": ["fig:mob-two-relays"], "sha256": "71fd54440b4699a916d9d871597af21aae49ce7e4fd5456206b719c74d4d33ed", "kind": "three-views", "alt": "Three views of one loop. What you see: a box of liquid with a zinc strip and a copper strip, joined by a wire with a meter that shows milliamperes. What the particles do: electrons go to the right through the wire, plus ions go to the right and minus ions to the left through the liquid. What the symbols say: in one second ten electrons in the wire carry the same charge as six plus and four minus in the liquid."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-two-relays", "source": "figs/P7/p7-01-two-relays.py", "function": "two_relays", "labels": ["fig:mob-two-relays"], "sha256": "7f5eee11ed9d4289292e6f09fd9aa3f6dd877ea0ba2702baee1b956d6529e2ba", "kind": "three-views", "alt": "Three views of one loop. What you see: a box of liquid with a zinc strip and a copper strip, joined by a wire with a meter that shows milliamperes. What the particles do: electrons go to the right through the wire, plus ions go to the right and minus ions to the left through the liquid. What the symbols say: in one second ten electrons in the wire carry the same charge as six plus and four minus in the liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

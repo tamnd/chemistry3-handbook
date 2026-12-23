@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.13pt" height="198.07pt" viewBox="0 0 353.13 198.07">
 <!-- figure p7-01-problem-paths from figs/P7/p7-01-problem-paths.py, function paths; fig:mob-problem-paths -->
-<metadata id="m3-figure">{"name": "p7-01-problem-paths", "source": "figs/P7/p7-01-problem-paths.py", "function": "paths", "labels": ["fig:mob-problem-paths"], "sha256": "312f48167d54558f9dfd9e4e7d6ef910e12f19675ceeed59d749bb8cd70c3490", "kind": "graph", "alt": "The place of four ions in millimetres against the time from 0 to 10 minutes. All start at zero. The plus ions A and B come to plus 6 and plus 4, the minus ions C and D to minus 4 and minus 2. The lines are straight."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-problem-paths", "source": "figs/P7/p7-01-problem-paths.py", "function": "paths", "labels": ["fig:mob-problem-paths"], "sha256": "daa4727d8814c06305b53674d043f094212bd7a611a332ae2e8a98c112602042", "kind": "graph", "alt": "The place of four ions in millimetres against the time from 0 to 10 minutes. All start at zero. The plus ions A and B come to plus 6 and plus 4, the minus ions C and D to minus 4 and minus 2. The lines are straight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

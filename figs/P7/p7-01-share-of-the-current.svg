@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p7-01-share-of-the-current from figs/P7/p7-01-share-of-the-current.py, function share; fig:mob-share-of-the-current -->
-<metadata id="m3-figure">{"name": "p7-01-share-of-the-current", "source": "figs/P7/p7-01-share-of-the-current.py", "function": "share", "labels": ["fig:mob-share-of-the-current"], "sha256": "003f59dbfd63d086ce1a075fc1cdf8acdaf85b85b8554411647a541c4f18371c", "kind": "particles", "alt": "Two pictures of a row of plus ions above a row of minus ions with a dashed line through the middle. Before: the ions that start on the left of the line are full, those on the right are light. After: four full plus ions stand on the right of the line, and one light minus ion stands on its left."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-share-of-the-current", "source": "figs/P7/p7-01-share-of-the-current.py", "function": "share", "labels": ["fig:mob-share-of-the-current"], "sha256": "8893ac1f782da5eff3fbd1f327ce3ff79aeb7b6b681f93ce2d727031835283b2", "kind": "particles", "alt": "Two pictures of a row of plus ions above a row of minus ions with a dashed line through the middle. Before: the ions that start on the left of the line are full, those on the right are light. After: four full plus ions stand on the right of the line, and one light minus ion stands on its left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

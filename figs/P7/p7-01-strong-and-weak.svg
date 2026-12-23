@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-01-strong-and-weak from figs/P7/p7-01-strong-and-weak.py, function strong_and_weak; fig:mob-strong-and-weak -->
-<metadata id="m3-figure">{"name": "p7-01-strong-and-weak", "source": "figs/P7/p7-01-strong-and-weak.py", "function": "strong_and_weak", "labels": ["fig:mob-strong-and-weak"], "sha256": "f9ff3f0fc273a67f41a3a72de3863d127c6c2f542b2ab3dabcd813ffdb3f5caf", "kind": "graph", "alt": "The molar conductivity at 18 degrees Celsius against the root of the concentration. Hydrochloric acid: points between 350 and 374 on a line that rises gently to 379 at the left edge. Ethanoic acid: points below 15, and a curve that lies near zero and shoots up to 347 only at the left edge."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-strong-and-weak", "source": "figs/P7/p7-01-strong-and-weak.py", "function": "strong_and_weak", "labels": ["fig:mob-strong-and-weak"], "sha256": "9750725bff29c3d707e46b8a22a18c593e130bd86c72342e7b3ee6a409ae2a9c", "kind": "graph", "alt": "The molar conductivity at 18 degrees Celsius against the root of the concentration. Hydrochloric acid: points between 350 and 374 on a line that rises gently to 379 at the left edge. Ethanoic acid: points below 15, and a curve that lies near zero and shoots up to 347 only at the left edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

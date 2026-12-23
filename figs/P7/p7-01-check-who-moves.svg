@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.43pt" height="205.27pt" viewBox="0 0 336.43 205.27">
 <!-- figure p7-01-check-who-moves from figs/P7/p7-01-check-who-moves.py, function who; fig:mob-check-who-moves -->
-<metadata id="m3-figure">{"name": "p7-01-check-who-moves", "source": "figs/P7/p7-01-check-who-moves.py", "function": "who", "labels": ["fig:mob-check-who-moves"], "sha256": "5d5b8ef3a9b7a2a9fc2774e18d829d68ffc9bba35dbc35b241f44088c3669ad3", "kind": "drawing", "alt": "A box of liquid with a zinc strip and a copper strip joined by a wire, and four sentences. A: electrons go through the wire and through the liquid. B: in the liquid plus goes to the copper, minus to the zinc, and both count. C: the current is smaller in the liquid, because ions are slow. D: in the wire the electrons go to the zinc."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-check-who-moves", "source": "figs/P7/p7-01-check-who-moves.py", "function": "who", "labels": ["fig:mob-check-who-moves"], "sha256": "5720f8d70bc7c5f46a9b049e1c7f0c4dbe8e2fa38f8bf36f9d34d55c85818abe", "kind": "drawing", "alt": "A box of liquid with a zinc strip and a copper strip joined by a wire, and four sentences. A: electrons go through the wire and through the liquid. B: in the liquid plus goes to the copper, minus to the zinc, and both count. C: the current is smaller in the liquid, because ions are slow. D: in the wire the electrons go to the zinc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

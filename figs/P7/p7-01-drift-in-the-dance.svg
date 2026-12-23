@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p7-01-drift-in-the-dance from figs/P7/p7-01-drift-in-the-dance.py, function dance; fig:mob-drift-in-the-dance -->
-<metadata id="m3-figure">{"name": "p7-01-drift-in-the-dance", "source": "figs/P7/p7-01-drift-in-the-dance.py", "function": "dance", "labels": ["fig:mob-drift-in-the-dance"], "sha256": "452f8101d58d55cc2b8cabfb5c013341521eae54014dba0a3a48dd2237a5a5cd", "kind": "particles", "alt": "Two boxes with twelve crooked paths each, all from one point in the middle. Left, without a field, the ends lie around the start and their mean is near it. Right, with a field to the right, the paths are as crooked, but their mean end lies to the right of the start."}</metadata>
+<metadata id="m3-figure">{"name": "p7-01-drift-in-the-dance", "source": "figs/P7/p7-01-drift-in-the-dance.py", "function": "dance", "labels": ["fig:mob-drift-in-the-dance"], "sha256": "20f9e520c700a2156e1a6dfbf7130d4771c1168ffe7571434274170ff6529c5a", "kind": "particles", "alt": "Two boxes with twelve crooked paths each, all from one point in the middle. Left, without a field, the ends lie around the start and their mean is near it. Right, with a field to the right, the paths are as crooked, but their mean end lies to the right of the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
