@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure e1-03-why-saliva-counts from figs/E1/e1-03-why-saliva-counts.py, function saliva; fig:tee-saliva -->
-<metadata id="m3-figure">{"name": "e1-03-why-saliva-counts", "source": "figs/E1/e1-03-why-saliva-counts.py", "function": "saliva", "labels": ["fig:tee-saliva"], "sha256": "e9c070d540fc5299798b8303c85ecbbfddfa43564d322ca0316bc5f2ce8a3f9b", "kind": "drawing", "alt": "Three pictures of saliva over enamel. In the first an arrow carries sugar and acid away. In the second a hydrogen carbonate ion takes a hydrogen ion, and water and carbon dioxide come out. In the third calcium and phosphate ions go down to the enamel."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-why-saliva-counts", "source": "figs/E1/e1-03-why-saliva-counts.py", "function": "saliva", "labels": ["fig:tee-saliva"], "sha256": "eeabac6a6c017c2e8fd7f0ce440ad8b69d39b37a4a2cc49512b5af7498c8875a", "kind": "drawing", "alt": "Three pictures of saliva over enamel. In the first an arrow carries sugar and acid away. In the second a hydrogen carbonate ion takes a hydrogen ion, and water and carbon dioxide come out. In the third calcium and phosphate ions go down to the enamel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

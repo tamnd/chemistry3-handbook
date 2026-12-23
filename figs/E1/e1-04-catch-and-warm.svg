@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure e1-04-catch-and-warm from figs/E1/e1-04-catch-and-warm.py, function story; fig:sun-catch -->
-<metadata id="m3-figure">{"name": "e1-04-catch-and-warm", "source": "figs/E1/e1-04-catch-and-warm.py", "function": "story", "labels": ["fig:sun-catch"], "sha256": "277fc29407b29f81877d5afcb32a3a83c2e18f0b4815ddaa36af383bb5d2b4eb", "kind": "story", "alt": "Four pictures. A wave of UVB runs to a molecule. The molecule has caught it and is bright. The molecule shakes, and the shaking goes into the cream around it. The molecule is as it was, ready for the next photon, and an arrow leads back to the start."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-catch-and-warm", "source": "figs/E1/e1-04-catch-and-warm.py", "function": "story", "labels": ["fig:sun-catch"], "sha256": "6747d88de2aa91f5eaf585c7e59a1432f573c45ced62ea3376d14360f770c1dc", "kind": "story", "alt": "Four pictures. A wave of UVB runs to a molecule. The molecule has caught it and is bright. The molecule shakes, and the shaking goes into the cream around it. The molecule is as it was, ready for the next photon, and an arrow leads back to the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

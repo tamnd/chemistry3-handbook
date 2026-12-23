@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o1-10-there-and-back-water from figs/O1/o1-10-there-and-back-water.py, function there; fig:alk-there-and-back -->
-<metadata id="m3-figure">{"name": "o1-10-there-and-back-water", "source": "figs/O1/o1-10-there-and-back-water.py", "function": "there", "labels": ["fig:alk-there-and-back"], "sha256": "1b5e425ebbaf6fd4dd599eaaabde17cbb6a3d5d9039b1dd57ac2b38463aab354", "kind": "energy-profile", "alt": "A path over three hills between 2-methylpropene with water on the left and 2-methylpropan-2-ol on the right. The highest hill stands beside the alkene, and the valley behind it is the tertiary cation. An arrow to the right above the path says: cold and much water. An arrow to the left says: heat, and the alkene leaves as a gas."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-there-and-back-water", "source": "figs/O1/o1-10-there-and-back-water.py", "function": "there", "labels": ["fig:alk-there-and-back"], "sha256": "fcc1522429606135a0a9ba2ad2123fc6bbc56ac588f1a09e8d7c478bb15e8717", "kind": "energy-profile", "alt": "A path over three hills between 2-methylpropene with water on the left and 2-methylpropan-2-ol on the right. The highest hill stands beside the alkene, and the valley behind it is the tertiary cation. An arrow to the right above the path says: cold and much water. An arrow to the left says: heat, and the alkene leaves as a gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

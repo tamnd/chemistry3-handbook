@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-04-sun-on-the-ground from figs/E1/e1-04-sun-on-the-ground.py, function onground; fig:sun-ground -->
-<metadata id="m3-figure">{"name": "e1-04-sun-on-the-ground", "source": "figs/E1/e1-04-sun-on-the-ground.py", "function": "onground", "labels": ["fig:sun-ground"], "sha256": "713f062c4392f1982739807cf2b22f4d80e97fdd72e3d1569f3b5d441f13dd47", "kind": "graph", "alt": "The power of sunlight against the wavelength from 280 to 420 nm. Above the air it begins at 280 nm. On the ground almost nothing arrives below 300 nm, half arrives at 350 nm, and two thirds arrive at 400 nm."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-sun-on-the-ground", "source": "figs/E1/e1-04-sun-on-the-ground.py", "function": "onground", "labels": ["fig:sun-ground"], "sha256": "c65e1c6375cd48bf126ee409f9a43378d78fe76f0cd33210769da578972940d0", "kind": "graph", "alt": "The power of sunlight against the wavelength from 280 to 420 nm. Above the air it begins at 280 nm. On the ground almost nothing arrives below 300 nm, half arrives at 350 nm, and two thirds arrive at 400 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

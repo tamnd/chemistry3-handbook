@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure e1-03-problem-acid-box from figs/E1/e1-03-problem-acid-box.py, function box; fig:tee-exr-box -->
-<metadata id="m3-figure">{"name": "e1-03-problem-acid-box", "source": "figs/E1/e1-03-problem-acid-box.py", "function": "box", "labels": ["fig:tee-exr-box"], "sha256": "0c480e275c160d417f1ba1cf6065b9797bfa7eefc9f1455c502ee9869646cedd", "kind": "particles", "alt": "The edge of a crystal at the bottom of a box of water. From left to right: calcium, hydroxide, calcium, phosphate. Three hydrogen ions are in the water above. Beside it is an empty box with the words: a moment later."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-problem-acid-box", "source": "figs/E1/e1-03-problem-acid-box.py", "function": "box", "labels": ["fig:tee-exr-box"], "sha256": "04ec61580778b9f4e7d5839d63cd9ec1249e4307e6d6886f2e09d28dfb145497", "kind": "particles", "alt": "The edge of a crystal at the bottom of a box of water. From left to right: calcium, hydroxide, calcium, phosphate. Three hydrogen ions are in the water above. Beside it is an empty box with the words: a moment later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

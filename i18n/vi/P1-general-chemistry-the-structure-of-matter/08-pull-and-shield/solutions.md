@@ -102,7 +102,7 @@ $1239{,}8/5{,}139 = 241$ nm, thuộc vùng tử ngoại. Một photon 589 nm đe
 ::: solution exr:pul-which-end
 Các con số là 2,20 cho H, 1,90 cho Si, 2,55 cho C, 3,04 cho N và 3,44 cho O. Hãy lấy hiệu, và bên có số lớn hơn là đầu âm. Hydrogen nằm ở khoảng giữa của các con số, nên nó có thể là đầu này hay đầu kia.
 
-Với N-Cl, một thang nói 3,16 so với 3,04, còn thang kia nói 2,87 so với 3,07. Khi hai cách tính chỉ về hai phía ngược nhau, cặp electron được chia gần như đều, và câu trả lời thành thật là "gần như không có hiệu nào, và tôi không nói được dấu". Một phép đo trên một phân tử có liên kết này có thể cho bạn biết thêm.
+Với N-Cl, một thang nói 3,16 so với 3,04, còn thang kia nói 2,87 so với 3,07. Khi hai cách tính cho hai câu trả lời ngược nhau, cặp electron được chia gần như đều, và câu trả lời thành thật là "gần như không có hiệu nào, và tôi không nói được dấu". Một phép đo trên một phân tử có liên kết này có thể cho bạn biết thêm.
 :::
 
 ::: answer exr:pul-tell-a-friend

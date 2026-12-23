@@ -47,7 +47,7 @@ You need one number from it for this whole chapter. One mole of pairs with the c
 The electron has moved, and 147.3 kJ/mol are missing. Two ions at the distance $d$ pay back
 $$ \qty{1389.4}{kJ/mol} \times \frac{\qty{100}{pm}}{d}. $$
 The bill is paid when the two are equal:
-$$ d = \frac{1389.4}{147.3} \times \qty{100}{pm} = \qty{943}{pm}. $$
+$$ d = \frac{\qty{1389.4}{}}{\qty{147.3}{}} \times \qty{100}{pm} = \qty{943}{pm}. $$
 Farther apart than this, two neutral atoms have the lower energy. Closer than this, two ions have it.
 :::
 
@@ -71,7 +71,7 @@ A row of ions. Above, the share of each neighbour for the sodium ion in the midd
 
 ::: derivation der:bon-row (The sum along a row)
 Count the energy of one pair at the distance $d$ as 1, and call the sum $\mathcal{M}$. Each step has two ions, one on each side, and the signs change from step to step:
-$$ \mathcal{M} = 2\left(1 - \frac12 + \frac13 - \frac14 + \dots\right) = 2\ln 2 = 1.386. $$ {#eq:bon-row}
+$$ \mathcal{M} = 2\left(1 - \frac12 + \frac13 - \frac14 + \dots\right) = 2\ln 2 = \qty{1.386}{}. $$ {#eq:bon-row}
 The sum in the brackets is a well-known series of mathematics, and its value is the natural logarithm of 2.
 :::
 
@@ -111,7 +111,7 @@ After one, two and three terms the sum is $6$, $-2.49$ and $2.13$. This does not
 The crystal is fine. The way of counting is at fault. When you add ions in balls of growing size, the ball has a different number of positive and negative ions at each step. You add up the energy in a charged lump, and no real grain of salt is charged like that.
 
 So count in cubes, and cut the outer ions. An ion on a face of the cube is half inside, so it counts one half. On an edge it counts one quarter, and on a corner one eighth. @fig:bon-cut-the-outer-ions shows the cut. Each cube is then neutral. For the smallest one, with the ion in the middle and one step to each side,
-$$ \mathcal{M} = \frac{6}{2} - \frac{12}{4\sqrt2} + \frac{8}{8\sqrt3} = 1.456. $$
+$$ \mathcal{M} = \frac{6}{2} - \frac{12}{4\sqrt2} + \frac{8}{8\sqrt3} = \qty{1.456}{}. $$
 
 ::: figure fig:bon-cut-the-outer-ions {fig=p1-09-cut-the-outer-ions width=0.8}
 The smallest cube around one ion, cut out of the crystal. The ions are drawn smaller than in salt, so that you can see between them. (a) The layer in the middle, with the whole ion that the sum starts from. (b) The layer on top. Its ions also lose their upper half. The layer at the bottom looks the same.
@@ -137,13 +137,13 @@ $$ \qty{495.8}{kJ/mol} - \qty{348.6}{kJ/mol} = \qty{147.2}{kJ/mol}, $$
 and with one more digit in each number it is 147.3. What do the ions pay back?
 
 *As a pair in the gas.* At 236.1 pm they pay
-$$ \qty{1389.4}{kJ/mol} \times \frac{100}{236.1} = \qty{588.5}{kJ/mol}. $$
+$$ \qty{1389.4}{kJ/mol} \times \frac{100}{\qty{236.1}{}} = \qty{588.5}{kJ/mol}. $$
 This is four times the bill.
 
 *In the crystal.* A pair at 282.0 pm would pay
-$$ \qty{1389.4}{kJ/mol} \times \frac{100}{282.0} = \qty{492.7}{kJ/mol}. $$
+$$ \qty{1389.4}{kJ/mol} \times \frac{100}{\qty{282.0}{}} = \qty{492.7}{kJ/mol}. $$
 Each ion feels 1.7476 times as much. One mole of salt has two moles of ions, and each energy belongs to two ions, so the 2 and the ½ cancel:
-$$ 1.7476 \times \qty{492.7}{kJ/mol} = \qty{861}{kJ/mol}. $$
+$$ \qty{1.7476}{} \times \qty{492.7}{kJ/mol} = \qty{861}{kJ/mol}. $$
 
 The neighbours in the crystal are farther away than the partner in the gas, and still the crystal pays much more. Many neighbours at a fair distance win against one that is close. @fig:bon-pair-against-crystal has these numbers side by side.
 :::
