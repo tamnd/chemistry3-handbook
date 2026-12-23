@@ -16,9 +16,9 @@ func main() {
 	for _, step := range []float64{0.05, 0.1, 0.2, 0.5, 1} {
 		x := peaks.Times(-3, 3, step)
 		// region noise
-		strips := peaks.Noise(x, -3, 3, 0.01)     // noise: 1 percent of the height
-		one := 6 * 0.01 / math.Sqrt(2)            // the floor rests on two readings
-		ten := 6 * 0.01 / math.Sqrt(2*10)         // or on two means of ten readings
+		strips := peaks.Noise(x, -3, 3, 0.01) // noise: 1 percent of the height
+		one := 6 * 0.01 / math.Sqrt(2)        // the floor rests on two readings
+		ten := 6 * 0.01 / math.Sqrt(2*10)     // or on two means of ten readings
 		withOne := math.Sqrt(strips*strips + one*one)
 		withTen := math.Sqrt(strips*strips + ten*ten)
 		// endregion
