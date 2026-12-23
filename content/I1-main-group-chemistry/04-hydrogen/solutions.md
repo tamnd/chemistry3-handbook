@@ -85,7 +85,7 @@ A salt-like hydride. The gas that forms with water and the liquid that burns ski
 :::
 
 ::: solution exr:hyd-read-the-tin
-Look at @fig:hyd-problem-hydride-label. "In contact with water releases flammable gases" is the first statement. A molecular hydride such as methane does nothing with water, and palladium with hydrogen does not either. "Causes severe skin burns and eye damage" is the second. It fits the hydroxide ion that is left.
+Look at @fig:hyd-problem-hydride-label. "In contact with water releases flammable gases which may ignite spontaneously" is the first statement. Its last four words are the reason for the line on the fire: water brings more gas, and nobody has to bring a flame. A molecular hydride such as methane does nothing with water, and palladium with hydrogen does not either. "Causes severe skin burns and eye damage" is the second. It fits the hydroxide ion that is left.
 
 The equation for the fire is $\ce{H- + H2O -> H2 + OH-}$. Each molecule of water that hits the solid makes one molecule of a gas that burns, and heat comes out as well. The label does not say which metal is in the tin, and you cannot tell from these lines.
 
@@ -152,7 +152,7 @@ For @exr:hyd-draw-both-waters. Heavy water in the lower row. The angle, the leng
 :::
 
 ::: answer exr:hyd-why-it-leaks
-Its molecules are the lightest and among the smallest, so they fly fast and fit through fine gaps. A leak need not burn at all, and in daylight the flame can hardly be seen.
+Its molecules are the lightest and among the smallest, so they fly fast and fit through fine gaps. A leak need not burn at all, and in daylight the flame can hardly be seen. So nobody looks for a leak with a flame. Detectors do it, and trained people read them.
 :::
 
 ::: solution exr:hyd-why-it-leaks
@@ -257,7 +257,7 @@ $$ 1168 - 81 = \qty{1087}{g}, \qquad 1168 - 161 = \qty{1007}{g}. $$
 
 Helium is twice as heavy, but it carries 93 percent of what hydrogen carries. The *air* does the lifting, and both gases are light against it.
 
-For 200,000 m³ the difference is $200000 \times 0.080 = \qty{16000}{kg}$. The ship itself, its engines and its fuel need most of the lift, so 16 tonnes are a large part of what is left for passengers and goods. Against this stands a gas that does not burn. All airships and toy balloons should use helium, and nobody should fill a balloon with hydrogen.
+For 200,000 m³ the difference is $200000 \times 0.080 = \qty{16000}{kg}$. The ship itself, its engines and its fuel need most of the lift, so 16 tonnes are a large part of what is left for passengers and goods. Against this stands a gas that does not burn. All airships and toy balloons should use helium, and nobody should fill a balloon with hydrogen. And nobody breathes in helium, not even for a joke: it takes the place of the air.
 :::
 
 ::: answer exr:hyd-deuterium-in-a-glass

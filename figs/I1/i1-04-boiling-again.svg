@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.31pt" height="200.45pt" viewBox="0 0 315.31 200.45">
 <!-- figure i1-04-boiling-again from figs/I1/i1-04-hydrogen-that-shares.py, function boiling_again; fig:hyd-boiling-again -->
-<metadata id="m3-figure">{"name": "i1-04-boiling-again", "source": "figs/I1/i1-04-hydrogen-that-shares.py", "function": "boiling_again", "labels": ["fig:hyd-boiling-again"], "sha256": "cc2c2c36ac4dafb646586b3f209e66f7a51c11f059e436f18b389e7b1a1e7404", "kind": "graph", "alt": "A graph of boiling points against the period, 2 to 5, for the hydrides of groups 14, 16 and 17. A dashed line through H2S, H2Se and H2Te foretells minus 93 degrees Celsius for water. Water is at 100, and an arrow says 193 degrees. Methane lies near the line of its group, hydrogen fluoride far above its sisters."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-boiling-again", "source": "figs/I1/i1-04-hydrogen-that-shares.py", "function": "boiling_again", "labels": ["fig:hyd-boiling-again"], "sha256": "00f5592122957a1052ffd19df654861c8610523f99cb1b248c43a2fd754761fd", "kind": "graph", "alt": "A graph of boiling points against the period, 2 to 5, for the hydrides of groups 14, 16 and 17. A dashed line through H2S, H2Se and H2Te foretells minus 93 degrees Celsius for water. Water is at 100, and an arrow says 193 degrees. Methane lies near the line of its group, hydrogen fluoride far above its sisters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.48pt" height="162.07pt" viewBox="0 0 294.48 162.07">
 <!-- figure i1-04-heavy-ice-sinks from figs/I1/i1-04-twice-as-heavy.py, function heavy_ice; fig:hyd-heavy-ice -->
-<metadata id="m3-figure">{"name": "i1-04-heavy-ice-sinks", "source": "figs/I1/i1-04-twice-as-heavy.py", "function": "heavy_ice", "labels": ["fig:hyd-heavy-ice"], "sha256": "022a1ccf48fa6e39a7aba91209f42bbd9c3fb9223b3ce613f831725760aba1af", "kind": "drawing", "alt": "One wide glass with ice-cold common water and two cubes. The white cube of common ice swims, with a small part above the water. The blue cube of heavy ice lies on the ground. A note says that the blue is only for the drawing."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-heavy-ice-sinks", "source": "figs/I1/i1-04-twice-as-heavy.py", "function": "heavy_ice", "labels": ["fig:hyd-heavy-ice"], "sha256": "cb061d898b0bb3efda99639a121a1c2e3e65bd9dc638d3aedabce60cfb9de0cb", "kind": "drawing", "alt": "One wide glass with ice-cold common water and two cubes. The white cube of common ice swims, with a small part above the water. The blue cube of heavy ice lies on the ground. A note says that the blue is only for the drawing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -142,43 +142,43 @@
 <use xlink:href="#glyph-0-13" x="106.21" y="128.083"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-9" x="145.972" y="52.45"/>
-<use xlink:href="#glyph-0-14" x="148.79" y="52.45"/>
-<use xlink:href="#glyph-0-5" x="153.586" y="52.45"/>
+<use xlink:href="#glyph-0-9" x="166.178" y="52.579"/>
+<use xlink:href="#glyph-0-14" x="168.995" y="52.579"/>
+<use xlink:href="#glyph-0-5" x="173.792" y="52.579"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-15" x="159.8" y="52.45"/>
-<use xlink:href="#glyph-0-16" x="164.195" y="52.45"/>
-<use xlink:href="#glyph-0-17" x="166.549" y="52.45"/>
-<use xlink:href="#glyph-0-5" x="171.283" y="52.45"/>
+<use xlink:href="#glyph-0-15" x="180.006" y="52.579"/>
+<use xlink:href="#glyph-0-16" x="184.401" y="52.579"/>
+<use xlink:href="#glyph-0-17" x="186.755" y="52.579"/>
+<use xlink:href="#glyph-0-5" x="191.488" y="52.579"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-3" x="177.497" y="52.45"/>
-<use xlink:href="#glyph-0-18" x="179.913" y="52.45"/>
+<use xlink:href="#glyph-0-3" x="197.702" y="52.579"/>
+<use xlink:href="#glyph-0-18" x="200.118" y="52.579"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="185.618" y="52.45"/>
-<use xlink:href="#glyph-0-20" x="190.112" y="52.45"/>
-<use xlink:href="#glyph-0-16" x="194.944" y="52.45"/>
-<use xlink:href="#glyph-0-21" x="197.297" y="52.45"/>
+<use xlink:href="#glyph-0-19" x="205.824" y="52.579"/>
+<use xlink:href="#glyph-0-20" x="210.317" y="52.579"/>
+<use xlink:href="#glyph-0-16" x="215.149" y="52.579"/>
+<use xlink:href="#glyph-0-21" x="217.503" y="52.579"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-22" x="204.117" y="52.45"/>
-<use xlink:href="#glyph-0-19" x="206.881" y="52.45"/>
-<use xlink:href="#glyph-0-10" x="211.374" y="52.45"/>
+<use xlink:href="#glyph-0-22" x="165.688" y="63.797"/>
+<use xlink:href="#glyph-0-19" x="168.452" y="63.797"/>
+<use xlink:href="#glyph-0-10" x="172.945" y="63.797"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-9" x="216.92" y="52.45"/>
-<use xlink:href="#glyph-0-14" x="219.737" y="52.45"/>
-<use xlink:href="#glyph-0-5" x="224.533" y="52.45"/>
+<use xlink:href="#glyph-0-9" x="178.49" y="63.797"/>
+<use xlink:href="#glyph-0-14" x="181.307" y="63.797"/>
+<use xlink:href="#glyph-0-5" x="186.104" y="63.797"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-23" x="230.747" y="52.45"/>
-<use xlink:href="#glyph-0-10" x="235.258" y="52.45"/>
-<use xlink:href="#glyph-0-8" x="238.575" y="52.45"/>
-<use xlink:href="#glyph-0-7" x="242.649" y="52.45"/>
-<use xlink:href="#glyph-0-3" x="249.309" y="52.45"/>
-<use xlink:href="#glyph-0-20" x="251.725" y="52.45"/>
-<use xlink:href="#glyph-0-24" x="256.557" y="52.45"/>
+<use xlink:href="#glyph-0-23" x="192.318" y="63.797"/>
+<use xlink:href="#glyph-0-10" x="196.829" y="63.797"/>
+<use xlink:href="#glyph-0-8" x="200.145" y="63.797"/>
+<use xlink:href="#glyph-0-7" x="204.219" y="63.797"/>
+<use xlink:href="#glyph-0-3" x="210.879" y="63.797"/>
+<use xlink:href="#glyph-0-20" x="213.295" y="63.797"/>
+<use xlink:href="#glyph-0-24" x="218.127" y="63.797"/>
 </g>
 </svg>

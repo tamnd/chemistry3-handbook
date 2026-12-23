@@ -109,7 +109,7 @@ def valley(r, a=0.019427):
             "H2 and 439.5 for D2. Right: the bottom of the valley, made larger. H2 stands 25.96 above the lowest point and D2 18.45.")
 def one_spring(c):
     f = ph.Frame(c, (30, 270), (0, 540), box=(0, 0, 6.4, 6.0))
-    f.axes("distance", "", "pm", "", xticks=(50, 100, 150, 200, 250), yticks=(0, 200, 400), grid=False)
+    f.axes(r"\mathrm{distance}", "", "pm", "", xticks=(50, 100, 150, 200, 250), yticks=(0, 200, 400), grid=False)
     c.text(f(33, 540), "energy (kJ/mol)", pos="right", gap=4, size="footnotesize")
     f.curve(valley, 36.6, 270, color="ink", width=1.8)
     c.path([f(30, DEPTH), f(270, DEPTH)], color="muted", width=0.8, dash="dashed")
@@ -123,7 +123,7 @@ def one_spring(c):
     g = ph.Frame(c, (55, 95), (0, 42), box=(9.5, 0, 13.0, 6.0))
     g.axes("", "", "", "", xticks=(60, 70, 80, 90), yticks=(0, 10, 20, 30, 40), grid=False)
     xs = np.linspace(55, 95, 200)
-    xs = [x for x in xs if valley(x) <= 42]
+    xs = [x for x in xs if valley(x) <= 38]
     g.curve((xs, [valley(x) for x in xs]), color="ink", width=1.8)
     c.text(g(56, 42), "the bottom, larger", pos="right", gap=4, size="footnotesize")
     for s, colour in (("H", DOWN), ("D", PULL)):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure i1-04-cost-and-gain from figs/I1/i1-04-three-places.py, function cost_and_gain; fig:hyd-cost-and-gain -->
-<metadata id="m3-figure">{"name": "i1-04-cost-and-gain", "source": "figs/I1/i1-04-three-places.py", "function": "cost_and_gain", "labels": ["fig:hyd-cost-and-gain"], "sha256": "040a77a857a52fbf6b687f39dfb5400de3c7896be0318b7ea54cc0a42e6d176a", "kind": "energy-profile", "alt": "Steps from the free atom to its ions, all to one scale. Up, the price of one electron: hydrogen 1312.0, lithium 520.2, fluorine 1681.0 kJ/mol. Down, the gain for an extra electron: 72.8, 59.6 and 328.2. The step up of hydrogen is two and a half times that of lithium, and its step down is a small part of that of fluorine."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-cost-and-gain", "source": "figs/I1/i1-04-three-places.py", "function": "cost_and_gain", "labels": ["fig:hyd-cost-and-gain"], "sha256": "792ba652b2b9b003d887e2df15958a810e376e6d1e2cc426cfe957f2da6fcfcb", "kind": "energy-profile", "alt": "Steps from the free atom to its ions, all to one scale. Up, the price of one electron: hydrogen 1312.0, lithium 520.2, fluorine 1681.0 kJ/mol. Down, the gain for an extra electron: 72.8, 59.6 and 328.2. The step up of hydrogen is two and a half times that of lithium, and its step down is a small part of that of fluorine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

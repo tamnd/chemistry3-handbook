@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.54pt" height="214.82pt" viewBox="0 0 372.54 214.82">
 <!-- figure i1-04-heats-along-the-rows from figs/I1/i1-04-hydrogen-that-shares.py, function heats; fig:hyd-heats-along-the-rows -->
-<metadata id="m3-figure">{"name": "i1-04-heats-along-the-rows", "source": "figs/I1/i1-04-hydrogen-that-shares.py", "function": "heats", "labels": ["fig:hyd-heats-along-the-rows"], "sha256": "cc2c2c36ac4dafb646586b3f209e66f7a51c11f059e436f18b389e7b1a1e7404", "kind": "graph", "alt": "A graph of the heat of formation at 25 degrees against the period of the partner, 2 to 5, with one line for each group. Group 14 runs from CH4 at minus 75 up to SnH4 at 163, group 15 from NH3 at minus 46 to SbH3 at 145, group 16 from water at minus 242 to H2Te at 100, group 17 from HF at minus 271 to HI at 26 kJ/mol. Every line climbs, and the zero line crosses all of them."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-heats-along-the-rows", "source": "figs/I1/i1-04-hydrogen-that-shares.py", "function": "heats", "labels": ["fig:hyd-heats-along-the-rows"], "sha256": "00f5592122957a1052ffd19df654861c8610523f99cb1b248c43a2fd754761fd", "kind": "graph", "alt": "A graph of the heat of formation at 25 degrees against the period of the partner, 2 to 5, with one line for each group. Group 14 runs from CH4 at minus 75 up to SnH4 at 163, group 15 from NH3 at minus 46 to SbH3 at 145, group 16 from water at minus 242 to H2Te at 100, group 17 from HF at minus 271 to HI at 26 kJ/mol. Every line climbs, and the zero line crosses all of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

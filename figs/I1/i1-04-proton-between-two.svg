@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure i1-04-proton-between-two from figs/I1/i1-04-hydrogen-that-shares.py, function between_two; fig:hyd-proton-between-two -->
-<metadata id="m3-figure">{"name": "i1-04-proton-between-two", "source": "figs/I1/i1-04-hydrogen-that-shares.py", "function": "between_two", "labels": ["fig:hyd-proton-between-two"], "sha256": "cc2c2c36ac4dafb646586b3f209e66f7a51c11f059e436f18b389e7b1a1e7404", "kind": "molecule-3d", "alt": "Left: the ion FHF minus, a hydrogen exactly in the middle between two fluorines, 114 pm from each. Right: an ion H3O plus with three equal hydrogens, each with a dashed line to the oxygen of a water molecule around it."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-proton-between-two", "source": "figs/I1/i1-04-hydrogen-that-shares.py", "function": "between_two", "labels": ["fig:hyd-proton-between-two"], "sha256": "00f5592122957a1052ffd19df654861c8610523f99cb1b248c43a2fd754761fd", "kind": "molecule-3d", "alt": "Left: the ion FHF minus, a hydrogen exactly in the middle between two fluorines, 114 pm from each. Right: an ion H3O plus with three equal hydrogens, each with a dashed line to the oxygen of a water molecule around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

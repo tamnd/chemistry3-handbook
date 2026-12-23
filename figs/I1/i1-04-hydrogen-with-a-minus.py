@@ -56,11 +56,15 @@ def hydride_ladder(c):
     c.text((xx + 0.2, (low + top) / 2 - 0.86), STRUT + "kJ/mol", pos="right", gap=0, color=MARK, size="footnotesize")
 
 
-def layer(c, x, y, k, d, cation, anion, ra, rb, n=3, small="footnotesize"):
+def layer(c, x, y, k, d, cation, anion, ra, rb, n=3, small="footnotesize", bare=None):
     """n by n ions of rock salt, d pm apart, with the lower left centre at (x, y)."""
     for i in range(n):
         for j in range(n):
             minus = (i + j) % 2 == 0
+            if (i, j) == bare:                               # the arrow of the radius stands here, so no letters
+                f = tint(HYDRIDE, 0.62) if anion == "H" else "#" + el.element(anion).fill
+                c.circle((x + k * d * i, y + k * d * j), k * rb, n=72, fill=f, color="ink", width=0.7)
+                continue
             ions(c, x + k * d * i, y + k * d * j, anion if minus else cation, k * (rb if minus else ra), -1 if minus else 1, size=small)
 
 
@@ -74,7 +78,7 @@ def size_of_hydride(c):
     for x, d, an, rb, f, name in ((1.15, 249.0, "H", 150.3, "NaH", "150 pm"), (8.0, 231.7, "F", 133.0, "NaF", "133 pm")):
         assert abs(d - SIZE["Na"] - rb) < 0.1
         y = 1.9
-        layer(c, x, y, k, d, "Na", an, SIZE["Na"], rb)
+        layer(c, x, y, k, d, "Na", an, SIZE["Na"], rb, bare=(2, 2))
         s = k * d
         c.brace((x + s, 0.5), (x, 0.5), f"{d:g} pm", math=False, size="footnotesize")
         for u in (x, x + s):

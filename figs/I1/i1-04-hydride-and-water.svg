@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure i1-04-hydride-and-water from figs/I1/i1-04-hydrogen-with-a-minus.py, function hydride_and_water; fig:hyd-and-water -->
-<metadata id="m3-figure">{"name": "i1-04-hydride-and-water", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "hydride_and_water", "labels": ["fig:hyd-and-water"], "sha256": "d4c80b4a579f32b8295a22a904d3945c3589c0096caa20b362a029e674a42a02", "kind": "particles", "alt": "Before and after. Before: a hydride ion with its pair of electrons beside a water molecule, and an arrow from the pair to one hydrogen of the water. After: a hydrogen molecule with one yellow and one white atom, and a hydroxide ion with a minus. On both sides there are three hydrogens, one oxygen and the charge minus one."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-hydride-and-water", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "hydride_and_water", "labels": ["fig:hyd-and-water"], "sha256": "33e29e78bf73ca6f09da917ba7021c2da7ce5872e2013a68cb67c0c6c14e923e", "kind": "particles", "alt": "Before and after. Before: a hydride ion with its pair of electrons beside a water molecule, and an arrow from the pair to one hydrogen of the water. After: a hydrogen molecule with one yellow and one white atom, and a hydroxide ion with a minus. On both sides there are three hydrogens, one oxygen and the charge minus one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.44pt" height="93.67pt" viewBox="0 0 335.44 93.67">
 <!-- figure i1-04-check-which-end from figs/I1/i1-04-hydrogen-that-shares.py, function which_end; fig:hyd-check-which-end -->
-<metadata id="m3-figure">{"name": "i1-04-check-which-end", "source": "figs/I1/i1-04-hydrogen-that-shares.py", "function": "which_end", "labels": ["fig:hyd-check-which-end"], "sha256": "cc2c2c36ac4dafb646586b3f209e66f7a51c11f059e436f18b389e7b1a1e7404", "kind": "molecule-3d", "alt": "Four bonds to hydrogen with the electronegativities under the letters: Si 1.90 and H 2.20, P 2.19 and H 2.20, S 2.58 and H 2.20, O 3.44 and H 2.20. No end is marked."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-check-which-end", "source": "figs/I1/i1-04-hydrogen-that-shares.py", "function": "which_end", "labels": ["fig:hyd-check-which-end"], "sha256": "00f5592122957a1052ffd19df654861c8610523f99cb1b248c43a2fd754761fd", "kind": "molecule-3d", "alt": "Four bonds to hydrogen with the electronegativities under the letters: Si 1.90 and H 2.20, P 2.19 and H 2.20, S 2.58 and H 2.20, O 3.44 and H 2.20. No end is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.92pt" height="204.73pt" viewBox="0 0 376.92 204.73">
 <!-- figure i1-04-map-of-hydrides from figs/I1/i1-04-hydrogen-with-a-minus.py, function map_of_hydrides; fig:hyd-map -->
-<metadata id="m3-figure">{"name": "i1-04-map-of-hydrides", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "map_of_hydrides", "labels": ["fig:hyd-map"], "sha256": "d4c80b4a579f32b8295a22a904d3945c3589c0096caa20b362a029e674a42a02", "kind": "periodic-table", "alt": "The periodic table with three colours. Groups 1 and 2 except beryllium and magnesium: salt-like. Groups 13 to 17, the lighter elements: molecular. Twelve metals of the middle block, among them titanium, nickel, palladium and copper: metallic. Beryllium, magnesium and aluminium are marked as doubtful. The other boxes are pale."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-map-of-hydrides", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "map_of_hydrides", "labels": ["fig:hyd-map"], "sha256": "33e29e78bf73ca6f09da917ba7021c2da7ce5872e2013a68cb67c0c6c14e923e", "kind": "periodic-table", "alt": "The periodic table with three colours. Groups 1 and 2 except beryllium and magnesium: salt-like. Groups 13 to 17, the lighter elements: molecular. Twelve metals of the middle block, among them titanium, nickel, palladium and copper: metallic. Beryllium, magnesium and aluminium are marked as doubtful. The other boxes are pale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

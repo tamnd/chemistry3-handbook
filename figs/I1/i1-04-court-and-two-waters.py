@@ -7,28 +7,28 @@ from chb.figlib import figure
 PALE = {"H": HYDRO, "Li": tint(COLOUR["Li"], 0.8), "F": tint(COLOUR["F"], 0.78), "C": tint(COLOUR["C"], 0.8)}
 
 
-@figure("i1-04-lab-cards", size=(FULL, 4.1), kind="drawing",
+@figure("i1-04-lab-cards", size=(FULL, 3.55), kind="drawing",
         alt="Eight cards in two rows of four. Each has the name of a property and its values for hydrogen, lithium, fluorine and carbon. They are "
             "the eight rows of the table in the lab.")
 def lab_cards(c):
-    page(c, FULL, 4.1)
+    page(c, FULL, 3.55)
     m = lambda s: rf"\mathrm{{{s}}}"                                                     # noqa: E731
     cards = (("outer electrons", ("1 of 2", "1 of 8", "7 of 8", "4 of 8")),
              ("simple ions", ((m("H^-"),), (m("Li^+"),), (m("F^-"),), "hardly any")),
              ("element at 25 °C", ("gas", "metal", "gas", "solid")),
              ("with chlorine", ((m("HCl"),), (m("LiCl"),), (m("ClF"),), (m("CCl_4"),))),
              ("with oxygen", ((m("H_2O"),), (m("Li_2O"),), (m("OF_2"),), (m("CO_2"),))),
-             ("price of one electron", tuple((f"{FIRST[s]:.1f}",) for s in PALE)),
-             ("gain for one electron", tuple((f"{GAIN[s]:.1f}",) for s in PALE)),
+             ("electron: price", tuple((f"{FIRST[s]:.1f}",) for s in PALE)),
+             ("electron: gain", tuple((f"{GAIN[s]:.1f}",) for s in PALE)),
              ("electronegativity", tuple((f"{CHI[s]:.2f}",) for s in PALE)))
     for i, (name, values) in enumerate(cards):
-        x, y = 0.1 + 3.33 * (i % 4), 5.35 - 5.2 * (i // 4)
-        card(c, x, y, x + 3.2, y + 4.95, color="ink", width=0.9)
-        c.label((x + 0.35, y + 4.5), rf"\mathbf{{{i + 1}}}", pos="center")
-        c.text((x + 1.75, y + 4.5), STRUT + name, size="footnotesize")
+        x, y = 0.1 + 3.33 * (i % 4), 4.6 - 4.5 * (i // 4)
+        card(c, x, y, x + 3.2, y + 4.3, color="ink", width=0.9)
+        c.label((x + 0.35, y + 3.9), rf"\mathbf{{{i + 1}}}", pos="center")
+        c.text((x + 1.75, y + 3.9), STRUT + name, size="footnotesize")
         for j, (s, v) in enumerate(zip(PALE, values, strict=True)):
-            u = y + 3.6 - 0.95 * j
-            c.rounded_rect(x + 0.15, u - 0.38, x + 3.05, u + 0.38, 0.08, fill=PALE[s], color=None)
+            u = y + 3.1 - 0.84 * j
+            c.rounded_rect(x + 0.15, u - 0.35, x + 3.05, u + 0.35, 0.08, fill=PALE[s], color=None)
             c.label((x + 0.5, u), rf"\mathrm{{{s}}}", pos="center")
             if isinstance(v, tuple):
                 c.label((x + 2.0, u), v[0], pos="center")

@@ -68,11 +68,11 @@ People have dreamed of hydrogen for a long time. In 1923 the biologist J. B. S. 
 
 The light gas had a dream of its own, and it ended in 1937. The German airship *Hindenburg* was filled with hydrogen, because the United States did not sell their helium abroad. At its landing in Lakehurst near New York it caught fire (@fig:hyd-hindenburg). Of the 97 people on board 35 died, and one man on the ground [@wikipediahindenburgdisaster2026]. What lit the fire was never settled. That the gas burned is certain.
 
-::: figure fig:hyd-hindenburg {fig=i1-04-hindenburg-and-after width=0.85}
+::: figure fig:hyd-hindenburg {fig=i1-04-hindenburg-and-after width=1}
 The *Hindenburg* on 6 May 1937. The photograph is in the public domain.
 :::
 
-Hydrogen burns in air over a wide range of mixtures, and its flame is nearly invisible in daylight. Its small, fast molecules get out through gaps that hold other gases back. That is why people who work with it have detectors, open air and training, and why this book has no experiment with hydrogen.
+Hydrogen burns in air over a wide range of mixtures, and its flame is nearly invisible in daylight. Its small, fast molecules get out through gaps that hold other gases back. That is why people who work with it have detectors, open air and training, and why this chapter has no experiment with hydrogen. Nobody looks for a leak with a flame.
 
 ::: check chk:where-hydrogen-comes-from
 1. In @eq:hyd-steam, which atoms of the four $\ce{H2}$ come from the water? How many is that?

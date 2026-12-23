@@ -9,7 +9,7 @@ The discovery of deuterium stood on a wrong number, and it came out right. Two w
 
 The first rest of liquid hydrogen from Washington was a disappointment for another reason. The gas had been made from water with electricity, and in such a cell the light hydrogen leaves first. The sample was *poorer* in the heavy kind than common hydrogen. The same effect, turned round, collects heavy water: what stays in the cell grows richer in it.
 
-In 1935 Urey asked how heavy water tastes, and he and a colleague reported no difference at all. A paper of 2021 says that people do notice one: it is slightly sweet [@wikipediaheavywater2026]. The experiment is closed, and you do not have to repeat it.
+In 1935 Urey asked how heavy water tastes, and he and a colleague reported no difference at all. A paper of 2021 says that people do notice one: it is slightly sweet [@wikipediaheavywater2026]. Do not repeat it. Nobody tastes anything from a laboratory.
 
 We did not open the paper of 1932 or the paper of Cronyn. We know their titles, and of the second one the abstract. If you find them, look for one thing in the first: what did the authors do to exclude that the weak line was a fault of their instrument?
 :::

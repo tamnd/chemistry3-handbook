@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure i1-04-carbon-is-the-neighbour-too from figs/I1/i1-04-three-places.py, function carbon_too; fig:hyd-carbon-neighbour -->
-<metadata id="m3-figure">{"name": "i1-04-carbon-is-the-neighbour-too", "source": "figs/I1/i1-04-three-places.py", "function": "carbon_too", "labels": ["fig:hyd-carbon-neighbour"], "sha256": "040a77a857a52fbf6b687f39dfb5400de3c7896be0318b7ea54cc0a42e6d176a", "kind": "graph", "alt": "Two graphs for the elements from lithium to fluorine, with a dashed line for hydrogen. Left, electronegativity: the line of hydrogen at 2.20 runs between boron, 2.04, and carbon, 2.55. Right, first ionization energy: the line of hydrogen at 1312.0 kJ/mol runs far above carbon, 1086.5, and beside oxygen, 1313.9."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-carbon-is-the-neighbour-too", "source": "figs/I1/i1-04-three-places.py", "function": "carbon_too", "labels": ["fig:hyd-carbon-neighbour"], "sha256": "792ba652b2b9b003d887e2df15958a810e376e6d1e2cc426cfe957f2da6fcfcb", "kind": "graph", "alt": "Two graphs for the elements from lithium to fluorine, with a dashed line for hydrogen. Left, electronegativity: the line of hydrogen at 2.20 runs between boron, 2.04, and carbon, 2.55. Right, first ionization energy: the line of hydrogen at 1312.0 kJ/mol runs far above carbon, 1086.5, and beside oxygen, 1313.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -267,13 +267,13 @@
 <use xlink:href="#glyph-3-2" x="53.173" y="85.67"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-13" x="104.832" y="90.152"/>
+<use xlink:href="#glyph-2-13" x="73.424" y="75.19"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-0" x="112.831" y="90.152"/>
-<use xlink:href="#glyph-3-1" x="116.982" y="90.152"/>
-<use xlink:href="#glyph-3-3" x="118.947" y="90.152"/>
-<use xlink:href="#glyph-3-3" x="123.098" y="90.152"/>
+<use xlink:href="#glyph-3-0" x="81.423" y="75.19"/>
+<use xlink:href="#glyph-3-1" x="85.575" y="75.19"/>
+<use xlink:href="#glyph-3-3" x="87.539" y="75.19"/>
+<use xlink:href="#glyph-3-3" x="91.69" y="75.19"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="224.419" y="155.29"/>

@@ -72,10 +72,10 @@ def steam_and_methane(c):
         bond(c, (x, y), p, width=2)
         hydrogen(c, *p, True)
     el.atom(c, (x, y), "C", r=0.4)
-    c.text((2.85, 3.0), "+")
-    water(c, 3.95, 3.25)
+    c.text((2.7, 3.0), "+")
+    water(c, 3.75, 3.25)
     water(c, 5.55, 3.25)
-    c.arrow((6.6, 3.0), (7.6, 3.0), width=1.8)
+    c.arrow((6.45, 3.0), (7.25, 3.0), width=1.8)
     x = 8.75
     for d in (-0.88, 0.88):
         for s in (-0.07, 0.07):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure i1-04-misconception-hydrogen-is-a-metal from figs/I1/i1-04-three-places.py, function not_a_metal; fig:hyd-misconception-metal -->
-<metadata id="m3-figure">{"name": "i1-04-misconception-hydrogen-is-a-metal", "source": "figs/I1/i1-04-three-places.py", "function": "not_a_metal", "labels": ["fig:hyd-misconception-metal"], "sha256": "040a77a857a52fbf6b687f39dfb5400de3c7896be0318b7ea54cc0a42e6d176a", "kind": "particles", "alt": "Left, marked wrong: the box H on top of the box Li, and the sentence it stands over lithium, so it does what lithium does. Right, marked right: three partners. With sodium, hydrogen is a minus ion in NaH. With carbon it shares, in CH4. In water its proton sits on a water molecule, as H3O plus."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-misconception-hydrogen-is-a-metal", "source": "figs/I1/i1-04-three-places.py", "function": "not_a_metal", "labels": ["fig:hyd-misconception-metal"], "sha256": "792ba652b2b9b003d887e2df15958a810e376e6d1e2cc426cfe957f2da6fcfcb", "kind": "particles", "alt": "Left, marked wrong: the box H on top of the box Li, and the sentence it stands over lithium, so it does what lithium does. Right, marked right: three partners. With sodium, hydrogen is a minus ion in NaH. With carbon it shares, in CH4. In water its proton sits on a water molecule, as H3O plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

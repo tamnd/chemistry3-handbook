@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.34pt" viewBox="0 0 378.07 125.34">
 <!-- figure i1-04-three-views-hydride from figs/I1/i1-04-hydrogen-with-a-minus.py, function three_views_hydride; fig:hyd-three-views -->
-<metadata id="m3-figure">{"name": "i1-04-three-views-hydride", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "three_views_hydride", "labels": ["fig:hyd-three-views"], "sha256": "d4c80b4a579f32b8295a22a904d3945c3589c0096caa20b362a029e674a42a02", "kind": "three-views", "alt": "Three views of sodium hydride. What you see: a heap of grey powder on a dish. What the particles do: sodium ions and larger hydride ions in rows, each between ions of the other kind. What the symbols say: Na plus and H minus, and the formula NaH."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-three-views-hydride", "source": "figs/I1/i1-04-hydrogen-with-a-minus.py", "function": "three_views_hydride", "labels": ["fig:hyd-three-views"], "sha256": "33e29e78bf73ca6f09da917ba7021c2da7ce5872e2013a68cb67c0c6c14e923e", "kind": "three-views", "alt": "Three views of sodium hydride. What you see: a heap of grey powder on a dish. What the particles do: sodium ions and larger hydride ions in rows, each between ions of the other kind. What the symbols say: Na plus and H minus, and the formula NaH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

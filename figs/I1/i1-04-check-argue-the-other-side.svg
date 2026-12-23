@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.01pt" height="122.47pt" viewBox="0 0 325.01 122.47">
 <!-- figure i1-04-check-argue-the-other-side from figs/I1/i1-04-three-places.py, function other_side; fig:hyd-check-other-side -->
-<metadata id="m3-figure">{"name": "i1-04-check-argue-the-other-side", "source": "figs/I1/i1-04-three-places.py", "function": "other_side", "labels": ["fig:hyd-check-other-side"], "sha256": "040a77a857a52fbf6b687f39dfb5400de3c7896be0318b7ea54cc0a42e6d176a", "kind": "drawing", "alt": "Four cards with arguments. One: one electron in the outermost shell, like lithium. Two: its ion can have the charge plus one, like lithium. Three: a gas of pairs, like fluorine. Four: an outermost shell that is half full, like carbon."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-check-argue-the-other-side", "source": "figs/I1/i1-04-three-places.py", "function": "other_side", "labels": ["fig:hyd-check-other-side"], "sha256": "792ba652b2b9b003d887e2df15958a810e376e6d1e2cc426cfe957f2da6fcfcb", "kind": "drawing", "alt": "Four cards with arguments. One: one electron in the outermost shell, like lithium. Two: its ion can have the charge plus one, like lithium. Three: a gas of pairs, like fluorine. Four: an outermost shell that is half full, like carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,6 +1,6 @@
 """I1, Chapter 4, the problems: five partners, a cell of LiH, an advertisement, and two loads of hydrogen."""
 
-from _i1_04 import FULL, HYDRO, PULL, STRUT, bond, card, el, ions, math, np, page, tint, words
+from _i1_04 import FULL, HYDRIDE, HYDRO, PULL, STRUT, bond, card, el, math, np, page, tint, words
 
 from chb.figlib import figure, ptable
 
@@ -8,12 +8,12 @@ PARTNERS = {"K": "A", "Be": "B", "Pd": "C", "Si": "D", "S": "E"}
 EDGE, SMALL = 408.3, 68.3                                          # pm: wikipedialithiumhydride2026, and Chapter 2
 
 
-@figure("i1-04-problem-five-partners", size=(FULL, 3.05), kind="periodic-table",
+@figure("i1-04-problem-five-partners", size=(FULL, 2.35), kind="periodic-table",
         alt="An empty periodic table with numbers of the groups. Hydrogen stands at the top left. A is in group 1, period 4. B is in group 2, period 2. C is in group "
             "10, period 5. D is in group 14, period 3. E is in group 16, period 3.")
 def five_partners(c):
-    page(c, FULL, 3.05)
-    k, x0, y0 = 0.72, 0.0, 7.35
+    page(c, FULL, 2.35)
+    k, x0, y0 = 0.72, 0.0, 5.85
     place = {s: ptable.cell(s) for s in el.SYMBOLS}
     for s, (g, p) in place.items():
         if p < -7.2 or 57 <= el.element(s).number <= 71 or 89 <= el.element(s).number <= 103:
@@ -42,9 +42,11 @@ def cell_of_lih(c):
     big, x0, y0 = k * (EDGE / 2 - SMALL), 2.15, 1.85
     a = k * EDGE
     for u, v in ((0, 0), (1, 0), (0, 1), (1, 1), (0.5, 0.5)):
-        ions(c, x0 + u * a, y0 + v * a, "H", big, -1, size="normalsize")
+        c.circle((x0 + u * a, y0 + v * a), big, n=72, fill=tint(HYDRIDE, 0.62), color="ink", width=0.7)
+        c.label((x0 + u * a + 0.55 * (2 * u - 1), y0 + v * a + 0.45 * (2 * v - 1)), r"\mathrm{H^-}", pos="center", tick=True)
     for u, v in ((0.5, 0), (0, 0.5), (1, 0.5), (0.5, 1)):
-        ions(c, x0 + u * a, y0 + v * a, "Li", k * SMALL, 1, size="footnotesize")
+        el.atom(c, (x0 + u * a, y0 + v * a), "Li", r=k * SMALL, show="none")
+        c.label((x0 + u * a + 0.26 * (2 * u - 1), y0 + v * a + 0.26 * (2 * v - 1)), r"\mathrm{Li^+}", pos="center", size="footnotesize", tick=True)
     c.path([(x0, y0), (x0 + a, y0), (x0 + a, y0 + a), (x0, y0 + a)], closed=True, width=1.0, dash="dashed")
     y = 0.32
     for x in (x0, x0 + a):
@@ -67,7 +69,7 @@ def blue_advert(c):
     c.polygon([(x, y + 0.62), *((x + 0.36 * math.cos(-a), y + 0.36 * math.sin(-a)) for a in t[::-1])][:1]
               + [(x + 0.36 * math.cos(a), y - 0.08 + 0.36 * math.sin(a)) for a in t[::-1]], fill="white", color=None)
     c.text((1.95, h - 0.93), STRUT + "Our hydrogen is BLUE.", pos="right", gap=0, size="Large", color="white")
-    words(c, 0.6, 2.65, ("It comes from clean natural gas and gives nothing but water.", "Our plant catches up to 95 percent of the carbon dioxide."), size="normalsize", lead=0.62)
+    words(c, 0.6, 2.65, ("It comes from clean natural gas and gives nothing but water.", "Our plant catches up to 95 percent of the carbon dioxide."), lead=0.62)
     c.text((0.6, 0.75), STRUT + "Blue. For your children.", pos="right", gap=0, color="#1F5F99")
 
 
@@ -76,8 +78,8 @@ def blue_advert(c):
             "of the total mass, and 0.78 kg in each litre. A question mark stands for each total mass.")
 def mass_of_tank(c):
     page(c, FULL, 2.45)
-    for x, name, lines in ((0.1, "tank of pressed gas", ("hydrogen: 5.6 kg", "that is 5.7 \\% of the total", "total mass: ?")),
-                           (6.8, "block of lithium hydride", ("hydrogen: 5.6 kg", "that is 12.7 \\% of the total", "0.78 kg in one litre", "total mass: ?", "volume: ?"))):
+    for x, name, lines in ((0.1, "tank of pressed gas", ("hydrogen: 5.6 kg", "5.7 \\% of the total", "total mass: ?")),
+                           (6.8, "block of lithium hydride", ("hydrogen: 5.6 kg", "12.7 \\% of the total", "0.78 kg in one litre", "total mass: ?", "volume: ?"))):
         card(c, x, 0.1, x + 6.55, 6.1)
         c.text((x + 3.27, 5.65), STRUT + name)
         words(c, x + 3.15, 4.3, lines, lead=0.58)

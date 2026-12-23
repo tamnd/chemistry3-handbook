@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure i1-04-bare-proton from figs/I1/i1-04-three-places.py, function bare_proton; fig:hyd-bare-proton -->
-<metadata id="m3-figure">{"name": "i1-04-bare-proton", "source": "figs/I1/i1-04-three-places.py", "function": "bare_proton", "labels": ["fig:hyd-bare-proton"], "sha256": "040a77a857a52fbf6b687f39dfb5400de3c7896be0318b7ea54cc0a42e6d176a", "kind": "drawing", "alt": "Two circles and a dot, for a scale at which the proton is 1 mm wide. The hydrogen atom is a hall 63 m wide. A person of 1.7 m in the hall is a tiny figure. The hydrogen ion is one grain of sand of 1 mm. The lithium ion is a ball 81 m wide, larger than the hall."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-bare-proton", "source": "figs/I1/i1-04-three-places.py", "function": "bare_proton", "labels": ["fig:hyd-bare-proton"], "sha256": "792ba652b2b9b003d887e2df15958a810e376e6d1e2cc426cfe957f2da6fcfcb", "kind": "drawing", "alt": "Two circles and a dot, for a scale at which the proton is 1 mm wide. The hydrogen atom is a hall 63 m wide. A person of 1.7 m in the hall is a tiny figure. The hydrogen ion is one grain of sand of 1 mm. The lithium ion is a ball 81 m wide, larger than the hall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,7 +106,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 52.89 -133.03 L 94.28 -133.03 " transform="matrix(0.996, 0, 0, -0.996, -5.629, 2.546)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 84.42 -133.03 L 84.42 -130.91 " transform="matrix(0.996, 0, 0, -0.996, -5.629, 2.546)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 84.96 -130.45 C 84.96 -130.15 84.71 -129.92 84.42 -129.92 C 84.12 -129.92 83.88 -130.15 83.88 -130.45 C 83.88 -130.75 84.12 -130.99 84.42 -130.99 C 84.71 -130.99 84.96 -130.75 84.96 -130.45 Z M 84.96 -130.45 " transform="matrix(0.996, 0, 0, -0.996, -5.629, 2.546)"/>
-<path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 74.41 -80.67 C 74.41 -80.22 74.04 -79.85 73.59 -79.85 C 73.13 -79.85 72.77 -80.22 72.77 -80.67 C 72.77 -81.13 73.13 -81.5 73.59 -81.5 C 74.04 -81.5 74.41 -81.13 74.41 -80.67 Z M 74.41 -80.67 " transform="matrix(0.996, 0, 0, -0.996, -5.629, 2.546)"/>
+<path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 74.95 -80.67 C 74.95 -79.92 74.34 -79.31 73.59 -79.31 C 72.84 -79.31 72.23 -79.92 72.23 -80.67 C 72.23 -81.43 72.84 -82.03 73.59 -82.03 C 74.34 -82.03 74.95 -81.43 74.95 -80.67 Z M 74.95 -80.67 " transform="matrix(0.996, 0, 0, -0.996, -5.629, 2.546)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 181.84 -80.67 C 181.84 -79.92 181.24 -79.31 180.48 -79.31 C 179.73 -79.31 179.12 -79.92 179.12 -80.67 C 179.12 -81.43 179.73 -82.03 180.48 -82.03 C 181.24 -82.03 181.84 -81.43 181.84 -80.67 Z M 181.84 -80.67 " transform="matrix(0.996, 0, 0, -0.996, -5.629, 2.546)"/>
 <path fill="#e2d3ef" d="M 359.5 80.2 C 359.5 40.37 327.21 8.08 287.38 8.08 C 247.55 8.08 215.27 40.37 215.27 80.2 C 215.27 120.03 247.55 152.31 287.38 152.31 C 327.21 152.31 359.5 120.03 359.5 80.2 Z M 359.5 80.2 "/>
 <g clip-path="url(#clip-1)">
