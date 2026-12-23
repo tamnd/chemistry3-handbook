@@ -10,3 +10,5 @@ pages: 105-116
 doi: 10.1039/C2RP20015E
 open: false
 note: One reason for the mistakes that the authors found is that students mix thermodynamics, which says how far, with kinetics, which says how fast. We read the abstract.
+uses:
+  P4/04: "Students mix how far a reaction goes with how fast it goes."
