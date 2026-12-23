@@ -276,7 +276,7 @@ In percent of the beginning the lower tubs have 100, 97.5, 93.9 and 89.8 in both
 ::: solution exr:wdg-closes-for-the-wrong-reason
 1. $80 + 30 - 100 = 10$, as measured. The animals are 20 too high and the swamps 20 too low. The two mistakes cancel in the sum, and the office checked only the sum.
 2. The office expects 40 less, so $10 - 40 = -30$. The animals give only 60, so the half is 30, and $10 - 30 = -20$. The plan works, but by a quarter less than promised. People will then say that the science was wrong. It was one row of the account.
-3. A measurement of a row and not of the sum. For example: hold a chamber on the swamp at many places and in all seasons, or measure the air on both sides of a herd.
+3. A measurement of a row and not of the sum. For example, the office could hold a chamber on the swamp at many places and in all seasons. It could also measure the air on both sides of a herd.
 4. The sources change the difference by $-25$. The sink gets smaller by $0.07 \times 560 = 39$, and this changes the difference by $+39$. Together it is $+14$ Tg a year. A sink that stays and sources that grow by 14 Tg a year do the same to the air. This is why the amount of methane does not decide between the stories.
 5. For example: "An account that closes can still be wrong in each of its rows, so measure the rows."
 :::

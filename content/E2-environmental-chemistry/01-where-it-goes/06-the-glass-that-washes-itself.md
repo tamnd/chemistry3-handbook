@@ -23,8 +23,8 @@ This is a model with a kitchen colour. It says nothing about how to clean any re
 - **Small children and pets:** no child under six years and no pet is in the room while the lab runs. Older children work beside an adult.
 - **A wet floor** is slippery. Wipe up each spill at once.
 - **A broken glass:** an adult picks up the pieces, with shoes on and with a thick cloth. Clear plastic cups are the better choice, because wet hands drop things.
-- **The scale:** a small scale often has a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
-- **In an eye:** rinse with running water, and take out contact lenses. If it goes on burning, call the poison centre.
+- **The scale:** a small scale often has a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. If you think that a child has swallowed one, call the poison centre or the emergency number at once, and do not wait for a sign. After the lab the scale goes where no small child can reach it.
+- **In an eye:** rinse with running water, and take out contact lenses. Call the poison centre while you rinse.
 - **Throw away:** the coloured water goes into the sink. The cabbage goes to the food waste.
 - **If something goes wrong, call the poison centre.** If somebody cannot breathe, has a seizure or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
 
