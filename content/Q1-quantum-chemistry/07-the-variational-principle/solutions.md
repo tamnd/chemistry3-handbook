@@ -137,7 +137,7 @@ State 2 is odd about the middle, and the bump is even. Its coupling to both stat
 
 *(c)* The first row gives $c_3 = \frac{3.436 - 3.060}{1.654}\,c_1 = 0.227\,c_1$, and normalized (0.975, 0.222). At the middle the function is $\sqrt2\,(0.975 - 0.222) = 1.065$. At 0.29 it is $\sqrt2\,(0.975 \times 0.790 + 0.222 \times 0.397) = 1.214$. The cloud there is 1.47, and in the middle it is 1.14. So B is right: two hills with a shallow dip.
 
-*(d)* The energy 3.06 lies below the top of the bump at 4. A ball would have to be on one side. The electron is still in the middle quite often, as in the walls of Chapter 2. With many functions the energy comes to 3.048.
+*(d)* The energy 3.06 lies below the top of the bump at 4. A ball would have to be on one side. The electron is still often in the middle, as in the walls of Chapter 2. With many functions the energy comes to 3.048.
 :::
 
 ::: solution exr:gue-energy-against-density
@@ -171,7 +171,7 @@ What is the area under the product of an odd and an even function? Which states 
 :::
 
 ::: solution exr:gue-odd-state
-*(a)* The states 1, 3, 5, … are even about the middle. An odd guess has no share of them. Its energy is an average of $E_2, E_4, \ldots$ only, and none of these lies below $E_2$.
+*(a)* The states with an odd number are even about the middle. An odd guess has no share of them. Its energy is an average of $E_2, E_4, \ldots$ only, and none of these lies below $E_2$.
 
 *(b)* $\phi = x - 3x^2 + 2x^3$ has the slope $1 - 6x + 6x^2$. The area under the square of the slope is $\tfrac15$, and under the square of the height $\tfrac1{210}$. So $E/E_1 = 42/\pi^2 = 4.255$. The right value is 4, and the error is 6 percent.
 
@@ -205,7 +205,7 @@ Two blocks without overlap make a matrix with two rows. Write its lower energy w
 
 *(c)* The gain is $0.130^2/8.22 = 0.0021$, and $1.7765 - 0.0021 = 1.7744$. It agrees.
 
-*(d)* A function of the wrong symmetry: state 2 for the box with a bump in the middle. A function that repeats what is there: the bell with 0.21 beside the one with 0.20. A function with a very high energy and a weak coupling: a sine with many waves in the box with the step.
+*(d)* A function of the wrong symmetry: state 2 for the box with a bump in the middle. A function that repeats what is there: the bell with 0.21 beside the one with 0.20. A function with a high energy and a weak coupling: a sine with many waves in the box with the step.
 :::
 
 ::: hint exr:gue-learning-machine

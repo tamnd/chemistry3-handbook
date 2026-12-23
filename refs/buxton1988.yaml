@@ -1,0 +1,16 @@
+key: buxton1988
+type: article
+authors: [George V. Buxton, Clive L. Greenstock, W. Phillip Helman, Alberta B. Ross]
+title: "Critical Review of rate constants for reactions of hydrated electrons, hydrogen atoms and hydroxyl radicals in Aqueous Solution"
+journal: Journal of Physical and Chemical Reference Data
+volume: 17
+number: 2
+year: 1988
+pages: 513-886
+doi: 10.1063/1.555805
+url: https://srd.nist.gov/jpcrdreprint/1.555805.pdf
+accessed: 2026-12-23
+open: true
+note: "Thousands of constants near the limit in water, and the diffusion coefficients of the three partners in Table 1. We compared the values that we use with the pictures of the pages."
+uses:
+  P4/12: "Twelve constants near the limit, the diffusion coefficient of the electron in water, and the salt law on page 521."

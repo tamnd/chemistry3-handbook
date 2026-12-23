@@ -6,9 +6,7 @@ A friend sits down with a pencil and draws a curve from one wall of a box to the
 
 The floor of this box is uneven, and nobody at the table can solve its equation. So you do not know the right lowest energy. Your friend does not know it either. And still, from this moment on, you know something about it *for sure*. What is it?
 
-1. Nothing. A curve drawn at random gives a number at random.
-2. The right energy lies somewhere near 0.40 eV, on one side or the other.
-3. The right lowest energy is 0.40 eV or lower. It cannot be higher.
+Is it nothing, because a curve drawn at random gives a number at random? Does the right energy lie somewhere near 0.40 eV, on one side or the other? Or is the right lowest energy 0.40 eV or lower, and never higher? Choose one answer now.
 
 ::: figure fig:gue-opening {fig=q1-07-opening-five-hands width=1}
 Five curves by five hands for one box with a flat floor, and the energy that belongs to each. The unit is the lowest level of the box. The drawings have nothing in common, but all five energies stand on the same side of the line.

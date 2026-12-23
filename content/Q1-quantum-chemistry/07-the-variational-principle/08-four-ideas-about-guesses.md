@@ -17,7 +17,7 @@ The wrong idea and the right one. Left, crossed out: guesses that scatter to bot
 ::: misconception mis:gue-right-everywhere (The lowest energy means the right function everywhere)
 Two people compute the same molecule. The function of one has the lower energy. Is it the better function for every question?
 
-It is better for the question "how large is the energy?". Other questions look at other places. The guess A of @ex:gue-two-guesses wins with its energy and loses when you ask on which side the electron is. Four bells give the energy of hydrogen to 0.14 percent and miss the density at the nucleus by 16 percent (@fig:gue-error-everywhere).
+It is better for the question "how large is the energy?". Other questions look at other places. The guess A of @ex:gue-two-guesses wins with its energy and loses when you ask on which side the electron is. Four bells give the energy of hydrogen to 0.14 percent and miss the density at the nucleus by 16 percent (@fig:gue-error-everywhere). @sec:gue-what-energy-hides gives the reason.
 :::
 
 ::: figure fig:gue-error-everywhere {fig=q1-07-error-low-energy-right-function width=1}
