@@ -10,7 +10,7 @@ from chb.figlib import figure
         aspect="auto",
         kind="graph",
         alt="A logarithmic scale of the ratio from 0.8 to 10. Two upright lines are the forecasts: 1 for the law of 2019 and 5.2 "
-        "for that of 2025. Four rings, invented, lie at 4.90, 5.07, 5.19 and 6.16. Their mean is 5.31 with an interval from 4.5"
+        "for that of 2025. Four rings, invented, lie at 4.89, 5.08, 5.19 and 6.15. Their mean is 5.31 with an interval from 4.5"
         " to 6.2, which holds 5.2 and not 1.")
 def verdict_with_a_number(c):
     page(c, FULL, 2.35)

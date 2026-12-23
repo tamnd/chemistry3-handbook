@@ -21,7 +21,7 @@ The slow reaction is $\ce{H2O2 + 2I- + 2H+ -> I2 + 2H2O}$. Read from left to rig
 What does the first step look like? Chemists have proposed for a long time that one iodide ion meets one molecule of peroxide and takes an oxygen atom from it. This gives $\ce{HOI}$, hypoiodous acid. It is iodine with an OH group on it, and it lives for a short time.
 
 ::: figure fig:clo-steps {fig=p4-15-hidden-hoi width=1}
-The steps of the clock in frames. Upper row: iodide takes an oxygen atom from the peroxide, and $\ce{HOI}$ appears; then a second iodide ion makes iodine of it. Lower row: another molecule of peroxide meets the $\ce{HOI}$ first and turns it back into iodide, and oxygen goes off. A drawing of the counts, not of the shapes.
+The steps of the clock in frames. Upper row: iodide takes an oxygen atom from the peroxide, and $\ce{HOI}$ and $\ce{OH-}$ appear; then a second iodide ion makes iodine of the $\ce{HOI}$, and a second $\ce{OH-}$ is left. Lower row: another molecule of peroxide meets the $\ce{HOI}$ first and turns it back into iodide. Oxygen goes off, and the $\ce{H+}$ of this step makes water with the $\ce{OH-}$ of the first. A drawing of the counts, not of the shapes.
 :::
 
 ::: mechanism mech:clo-fork (The clock with a fork) {reaction=rxn:fas-slow-step intermediates="HOI"}
@@ -47,7 +47,9 @@ The fork. The width of each road is the number of molecules that take it, here f
 How many take which road? Each partner counts with its concentration times its constant. For each $\ce{HOI}$ that goes forward, the number that goes back is
 $$ x = \frac{k_4\,[\ce{H2O2}]}{k_3\,[\ce{I-}]}. $$ {#eq:clo-x}
 
-Keep this $x$. The whole chapter hangs on it. If $x$ is 0.01, one in a hundred turns back, and you will never notice. If it is 100, nearly all turn back. The share that goes forward is $1/(1 + x)$.
+A careful reader finds a third partner in the glass. Could the vitamin C not take the $\ce{HOI}$ itself? It could. That meeting would cost one vitamin C and give the iodide back, so for the vitamin C it counts like a step forward. If nearly all $\ce{HOI}$ goes forward anyway, no wait changes by it. We leave it out.
+
+Keep the number $x$. The whole chapter hangs on it. If $x$ is 0.01, one in a hundred turns back, and you will never notice. If it is 100, nearly all turn back. The share that goes forward is $1/(1 + x)$.
 
 ## Five lines once more {#sec:clo-derive}
 
@@ -91,5 +93,5 @@ One more word on the way back, because it is easy to miss. The equation of the t
 :::
 
 ::: figure fig:clo-check-fork {fig=p4-15-check-the-fork width=1}
-For question 1. Left, the fork before the change, with equal roads. The widths are numbers of molecules.
+For question 1. Left, the fork before the change, with equal roads. The widths are shares of the same number of $\ce{HOI}$, before and after.
 :::

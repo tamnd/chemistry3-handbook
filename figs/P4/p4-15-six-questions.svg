@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p4-15-six-questions from figs/P4/p4-15-six-questions.py, function six_questions; fig:clo-six -->
-<metadata id="m3-figure">{"name": "p4-15-six-questions", "source": "figs/P4/p4-15-six-questions.py", "function": "six_questions", "labels": ["fig:clo-six"], "sha256": "ebe51911b700b00177a530858a7210ec8c0aa1766732a92a42c25cb853670f2d", "kind": "drawing", "alt": "A page with six numbered questions. 1: what do I see, and of what is it the amount? 2: how does it fall, over most of its way? 3: what does each partner do, if I change only this one? 4: which lists of steps give this law? At least two. 5: what else must the list pass: warmth, light, a product, a borrowed constant? 6: in which run do the lists that are left differ most?"}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-six-questions", "source": "figs/P4/p4-15-six-questions.py", "function": "six_questions", "labels": ["fig:clo-six"], "sha256": "b6863bac57344b78d5a106347c4a2bbfbf6a5641d112eb2c87edbf6b8bfbfbff", "kind": "drawing", "alt": "A page with six numbered questions. 1: what do I see, and of what is it the amount? 2: how does it fall, over most of its way? 3: what does each partner do, if I change only this one? 4: which lists of steps give this law? At least two. 5: what else must the list pass: warmth, light, a product, a borrowed constant? 6: in which run do the lists that are left differ most?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

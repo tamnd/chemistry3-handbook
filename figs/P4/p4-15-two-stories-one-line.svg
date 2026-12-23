@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.19pt" height="183.67pt" viewBox="0 0 378.19 183.67">
 <!-- figure p4-15-two-stories-one-line from figs/P4/p4-15-two-stories-one-line.py, function two_stories_one_line; fig:clo-two-stories -->
-<metadata id="m3-figure">{"name": "p4-15-two-stories-one-line", "source": "figs/P4/p4-15-two-stories-one-line.py", "function": "two_stories_one_line", "labels": ["fig:clo-two-stories"], "sha256": "905eb171233f2c0878536a4c2ff47b5a780d1415f74155397f649c4b0ab55ee5", "kind": "graph", "alt": "Two graphs with logarithmic axes. Left, the vitamin C over the wait, a rate, against the iodine atoms: five dots of 2019 lie near a line with the slope 2, from 3.5 to 13.3 millimoles per litre. Right, the same rate against the peroxide, with no points: the fork at its second end gives a flat line, and the door a line with the slope 1."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-two-stories-one-line", "source": "figs/P4/p4-15-two-stories-one-line.py", "function": "two_stories_one_line", "labels": ["fig:clo-two-stories"], "sha256": "4f416d7b830d80ec171002dd111ef95a4ceeac25d2d9c13c08173c900e57ea7d", "kind": "graph", "alt": "Two graphs with logarithmic axes. Left, the vitamin C over the wait, a rate, against the iodine atoms: five dots of 2019 lie near a line with the slope 2, from 3.5 to 13.3 millimoles per litre. Right, the same rate against the peroxide, with no points: the fork at its second end gives a flat line, and the door a line with the slope 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

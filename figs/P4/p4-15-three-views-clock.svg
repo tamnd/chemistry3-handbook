@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.19pt" height="176.47pt" viewBox="0 0 378.19 176.47">
 <!-- figure p4-15-three-views-clock from figs/P4/p4-15-three-views-clock.py, function three_views_clock; fig:clo-three-views -->
-<metadata id="m3-figure">{"name": "p4-15-three-views-clock", "source": "figs/P4/p4-15-three-views-clock.py", "function": "three_views_clock", "labels": ["fig:clo-three-views"], "sha256": "4978a96f74bc3e571c2084a616ef9259ee5cf798aeb3381ac192c88a081c90ef", "kind": "three-views", "alt": "Three pictures. Left, a glass that is clear and later the same glass, dark blue. Middle, the hidden molecule HOI with two roads: with an iodide ion forward to iodine, with a peroxide molecule back to iodide. Right, the wait against the peroxide from 35 to 176 millimoles per litre: one law gives a flat line at 478 seconds, the other falls from 774 to 149 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-three-views-clock", "source": "figs/P4/p4-15-three-views-clock.py", "function": "three_views_clock", "labels": ["fig:clo-three-views"], "sha256": "19b86d54f252e6497f1b6253cd89e4c4557bd6481390aeeecb7725f94b9a44b1", "kind": "three-views", "alt": "Three pictures. Left, a glass that is clear and later the same glass, dark blue. Middle, the hidden molecule HOI with two roads: with an iodide ion forward to iodine, with a peroxide molecule back to iodide. Right, the wait against the peroxide from 35 to 176 millimoles per litre: one law gives a flat line at 478 seconds, the other falls from 774 to 149 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

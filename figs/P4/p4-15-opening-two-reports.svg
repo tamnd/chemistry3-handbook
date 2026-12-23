@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure p4-15-opening-two-reports from figs/P4/p4-15-opening-two-reports.py, function opening_two_reports; fig:clo-opening -->
-<metadata id="m3-figure">{"name": "p4-15-opening-two-reports", "source": "figs/P4/p4-15-opening-two-reports.py", "function": "opening_two_reports", "labels": ["fig:clo-opening"], "sha256": "440e6baaad6e6aff1aa460f9f03a308c3be328fa931083066e56b876ec08b204", "kind": "drawing", "alt": "Two cards with a glass of blue liquid between them. Left, the report of 2019: the rate is k times iodide squared, with no peroxide in it; with half the peroxide the time stays. Right, the report of 2025: the rate is k times iodide times peroxide; with half the peroxide the time doubles."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-opening-two-reports", "source": "figs/P4/p4-15-opening-two-reports.py", "function": "opening_two_reports", "labels": ["fig:clo-opening"], "sha256": "f7d24ab0ea046d7c1fcce1a70a1bb6b972c4301e673f14cd19bc2c5f622c8b84", "kind": "drawing", "alt": "Two cards with a glass of blue liquid between them. Left, the report of 2019: the rate is k times iodide squared, with no peroxide in it; with half the peroxide the time stays. Right, the report of 2025: the rate is k times iodide times peroxide; with half the peroxide the time doubles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure p4-15-order-that-slides from figs/P4/p4-15-order-that-slides.py, function order_that_slides; fig:clo-order-slides -->
-<metadata id="m3-figure">{"name": "p4-15-order-that-slides", "source": "figs/P4/p4-15-order-that-slides.py", "function": "order_that_slides", "labels": ["fig:clo-order-slides"], "sha256": "e3f49513b3cb863eb9bb09f53a6a130f7c5cbbe0993af0c982ed3d40fa502646", "kind": "graph", "alt": "A graph of two orders against x, from 0.01 to 100 on a logarithmic axis. The order in peroxide goes from 1 down to 0, the order in iodide from 1 up to 2. At x = 1 they are one half and one and a half. The part from x = 1/9 to x = 9 is shaded: there most of the change takes place."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-order-that-slides", "source": "figs/P4/p4-15-order-that-slides.py", "function": "order_that_slides", "labels": ["fig:clo-order-slides"], "sha256": "d633e13a06b0fac60e06fa57b310ba5217c507f4df561b1e491b0357e30263c6", "kind": "graph", "alt": "A graph of two orders against x, from 0.01 to 100 on a logarithmic axis. The order in peroxide goes from 1 down to 0, the order in iodide from 1 up to 2. At x = 1 they are one half and one and a half. The part from x = 1/9 to x = 9 is shaded: there most of the change takes place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

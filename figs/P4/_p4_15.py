@@ -47,13 +47,13 @@ assert [round(PER19 / m) for m in (max(r[2] for r in KERR), min(r[2] for r in KE
 
 # ------------------------------------------------------------------------------- the pairs of the lab (invented, with the law of 2025)
 PAIRS = ((154, 947), (163, 846), (157, 798), (158, 773))
-RATIOS = (6.16, 5.19, 5.07, 4.90)  # from the times before the rounding
+RATIOS = tuple(b / a for a, b in PAIRS)
 _l = [math.log(r) for r in RATIOS]
 MEAN = sum(_l) / 4
 ERR = math.sqrt(sum((v - MEAN) ** 2 for v in _l) / 3) / 2
 LOW, MID, HIGH = (math.exp(MEAN + k * 3.18 * ERR) for k in (-1, 0, 1))
 assert f"{LOW:.1f} {MID:.2f} {HIGH:.1f}" == "4.5 5.31 6.2"
-assert all(abs(b / a - r) < 0.03 for (a, b), r in zip(PAIRS, RATIOS, strict=True))
+assert [f"{r:.2f}" for r in RATIOS] == ["6.15", "5.19", "5.08", "4.89"]
 
 
 # ------------------------------------------------------------------------------- the whole law

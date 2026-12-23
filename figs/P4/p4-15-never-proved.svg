@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p4-15-never-proved from figs/P4/p4-15-never-proved.py, function never_proved; fig:clo-never-proved -->
-<metadata id="m3-figure">{"name": "p4-15-never-proved", "source": "figs/P4/p4-15-never-proved.py", "function": "never_proved", "labels": ["fig:clo-never-proved"], "sha256": "93aea7610af07898b4ba533764f554ada17d978428623596589f2dbaf85da128", "kind": "drawing", "alt": "A map of squares. A path goes from the lower left to the upper right over coloured squares, each with a tick for a test that the path has passed. Some squares are grey: rivals that a test has ended. The rest are white with a question mark here and there: lists that nobody has written down."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-never-proved", "source": "figs/P4/p4-15-never-proved.py", "function": "never_proved", "labels": ["fig:clo-never-proved"], "sha256": "07f02369114897d7d1990862159510ba774c563862e46cfcda825ea36e893df2", "kind": "drawing", "alt": "A map of squares. A path goes from the lower left to the upper right over coloured squares, each with a tick for a test that the path has passed. Some squares are grey: rivals that a test has ended. The rest are white with a question mark here and there: lists that nobody has written down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

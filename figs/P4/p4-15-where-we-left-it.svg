@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure p4-15-where-we-left-it from figs/P4/p4-15-where-we-left-it.py, function where_we_left_it; fig:clo-where-we-left-it -->
-<metadata id="m3-figure">{"name": "p4-15-where-we-left-it", "source": "figs/P4/p4-15-where-we-left-it.py", "function": "where_we_left_it", "labels": ["fig:clo-where-we-left-it"], "sha256": "a5327df31c469e25ffda02714937ba41893c0be480cde180ba77a9661a6585bf", "kind": "drawing", "alt": "Two columns of cards. We know: a slow reaction makes iodine and a fast one takes it away; the wait is the vitamin C divided by the rate; one time is one rate. Still open: two groups give two orders for the iodide, two or one; does the peroxide count; what are the single steps."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-where-we-left-it", "source": "figs/P4/p4-15-where-we-left-it.py", "function": "where_we_left_it", "labels": ["fig:clo-where-we-left-it"], "sha256": "ef8e4f1a01fbd4b182e215f763ee81b2c56dddbfe62532b407a20523a9d053d9", "kind": "drawing", "alt": "Two columns of cards. We know: a slow reaction makes iodine and a fast one takes it away; the wait is the vitamin C divided by the rate; one time is one rate. Still open: two groups give two orders for the iodide, two or one; does the peroxide count; what are the single steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

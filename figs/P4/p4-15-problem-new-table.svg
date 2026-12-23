@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="247.42pt" viewBox="0 0 378.1 247.42">
 <!-- figure p4-15-problem-new-table from figs/P4/p4-15-problem-new-table.py, function problem_new_table; fig:clo-problem-new-table -->
-<metadata id="m3-figure">{"name": "p4-15-problem-new-table", "source": "figs/P4/p4-15-problem-new-table.py", "function": "problem_new_table", "labels": ["fig:clo-problem-new-table"], "sha256": "4c0cf3fc655fc1c28ed649df02dd8d88d5bff06ab8bb5e84938b7b5b405466d4", "kind": "graph", "alt": "Four small graphs, all invented. (a) The rate against X2 at 1, 4 and 9 millimoles per litre: 2.0, 4.1 and 5.9. (b) The rate against Y2 at 5, 10 and 20: 1.02, 2.0 and 3.9. (c) The wait against Q at 0.10, 0.20 and 0.40 micromoles per litre: 50, 98 and 205 seconds. (d) The rate against the temperature at 500, 520, 540 and 560 kelvins: 2.0, 6.4, 19 and 51."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-problem-new-table", "source": "figs/P4/p4-15-problem-new-table.py", "function": "problem_new_table", "labels": ["fig:clo-problem-new-table"], "sha256": "27e832648256cf656446db75d9e4f0d06d871a84d7b04d91410f2ea7a1106f7c", "kind": "graph", "alt": "Four small graphs, all invented. (a) The rate against X2 at 1, 4 and 9 millimoles per litre: 2.0, 4.1 and 5.9. (b) The rate against Y2 at 5, 10 and 20: 1.02, 2.0 and 3.9. (c) The wait against Q at 0.10, 0.20 and 0.40 micromoles per litre: 50, 98 and 205 seconds. (d) The rate against the temperature at 500, 520, 540 and 560 kelvins: 2.0, 6.4, 19 and 51."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure p4-15-check-which-end from figs/P4/p4-15-check-which-end.py, function check_which_end; fig:clo-check-end -->
-<metadata id="m3-figure">{"name": "p4-15-check-which-end", "source": "figs/P4/p4-15-check-which-end.py", "function": "check_which_end", "labels": ["fig:clo-check-end"], "sha256": "868e1805afe9c111549c8c0cf10b1b148f4ab8486b971842b05274e24f114477", "kind": "graph", "alt": "A curve of the rate against the peroxide on logarithmic axes, first climbing with the slope 1 and then flat. Point P lies on the climbing part, point Q at the bend, where x = 1, and point R on the flat part. The points are invented."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-check-which-end", "source": "figs/P4/p4-15-check-which-end.py", "function": "check_which_end", "labels": ["fig:clo-check-end"], "sha256": "21565ac88081e9760c5475fc4b82d1d6f5f38b645efb011f1c0f59cb4a418847", "kind": "graph", "alt": "A curve of the rate against the peroxide on logarithmic axes, first climbing with the slope 1 and then flat. Point P lies on the climbing part, point Q at the bend, where x = 1, and point R on the flat part. The points are invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

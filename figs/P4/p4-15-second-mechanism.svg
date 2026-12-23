@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure p4-15-second-mechanism from figs/P4/p4-15-second-mechanism.py, function second_mechanism; fig:clo-second-mechanism -->
-<metadata id="m3-figure">{"name": "p4-15-second-mechanism", "source": "figs/P4/p4-15-second-mechanism.py", "function": "second_mechanism", "labels": ["fig:clo-second-mechanism"], "sha256": "bc671314d108797680099b57d02864990b6c5b2310b1ba248ae48ba4457e91b3", "kind": "mechanism", "alt": "Three lists of steps. Upper, the fork: iodide and peroxide give HOI; HOI goes on to iodine or back to iodide. Middle: the same with one more stop, Y, between HOI and iodine. These two give the same law. Lower, the door: iodide and peroxide give HOI and hydroxide in a step that goes both ways; then HOI goes on to iodine. Its law is another one."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-second-mechanism", "source": "figs/P4/p4-15-second-mechanism.py", "function": "second_mechanism", "labels": ["fig:clo-second-mechanism"], "sha256": "75b2d16e6cb5f0eb5ea53934e9e20ce9bcfce881e3cdd62aab201bf2b8de7da6", "kind": "mechanism", "alt": "Three lists of steps. Upper, the fork: iodide and peroxide give HOI; HOI goes on to iodine or back to iodide. Middle: the same with one more stop, Y, between HOI and iodine. These two give the same law. Lower, the door: iodide and peroxide give HOI and hydroxide in a step that goes both ways; then HOI goes on to iodine. Its law is another one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -43,8 +43,8 @@ say:
     en: "The list must pass more tests. Only one box is filled so far."
     vi: "Danh sách còn phải qua nhiều phép thử nữa. Đến giờ mới có một ô được tô."
   s6:
-    en: "A rival: a side road where B meets A. The most B that you can take parts the two best."
-    vi: "Một đối thủ: đường phụ, ở đó B gặp A. Càng nhiều B, hai câu chuyện càng tách xa nhau."
+    en: "A rival: a side road where B meets A. Much B and much C part the two best."
+    vi: "Một đối thủ: đường phụ, ở đó B gặp A. Càng nhiều B và C, hai câu chuyện càng tách xa nhau."
 # The numbers come from the formula of the chapter, computed in Python. The table and the side road are invented.
 checks:
   - in: {step: 3, b: 100, c: 100}

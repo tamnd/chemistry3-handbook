@@ -13,8 +13,8 @@ Four moves: derive the law, find the gap, plan the run, decide with a number.
 - The law has two simple ends (@law:clo-both-ends). With small $x$ the orders are one and one. With large $x$ the iodide has the order two and the peroxide has none. Between them the orders slide, and their sum is 2.
 - The ratio of two waits gives $x$ (@eq:clo-ratio). The best place to measure it is around $x$ = 1.
 - The two groups did *not* stand at two different ends. Their mixtures lie in the same place on the map (@fig:clo-where-each-stood). In 2019 nobody changed the peroxide. Why the order in iodine came out near two is an open question.
-- Constants from other experiments put each kitchen glass at the first end. That is a forecast and not a measurement.
-- Other lists give the same law, and the door of @eq:clo-door gives a law that looks alike until you change the peroxide.
+- Constants from other experiments put each kitchen glass of pH 4 to 6 at the first end. That is a forecast and not a measurement.
+- Other lists give the same law, and the door of @eq:clo-door gives a law that looks alike. But the energies of its first step kill it at a desk (@sec:clo-desk).
 - Before a run, compute the gap over the scatter (@def:clo-gap-over-scatter). With 4 or more, one of the stories must fall. A better mixture beats many repeats.
 - Write down the rule of the verdict before you pour (@alg:clo-verdict).
 - A mechanism is consistent with the data, or tested, or not yet killed. It is never proved.
@@ -52,6 +52,6 @@ Close the book and answer on paper.
 1. What are the two ways out for $\ce{HOI}$, and what does each do to the vitamin C? (@sec:clo-fork)
 2. Why does peroxide drop out of the law when there is a great deal of it? (@sec:clo-ends)
 3. The wait grows by the factor 3 for five times less peroxide. What is $x$? (@sec:clo-backwards)
-4. Which list has the order 2 in iodide and the order 1 in peroxide? (@sec:clo-rival)
+4. Which list can have the order 2 in iodide and the order 1 in peroxide, and what killed it? (@sec:clo-rival, @sec:clo-desk)
 5. Why do we ask for $g$ = 4, and why is 2 not enough? (@sec:clo-gap-over-scatter)
 6. Why is a mechanism never proved? (@sec:clo-never-proved)

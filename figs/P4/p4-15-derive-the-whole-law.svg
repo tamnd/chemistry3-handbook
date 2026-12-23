@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p4-15-derive-the-whole-law from figs/P4/p4-15-derive-the-whole-law.py, function derive_the_whole_law; fig:clo-derive -->
-<metadata id="m3-figure">{"name": "p4-15-derive-the-whole-law", "source": "figs/P4/p4-15-derive-the-whole-law.py", "function": "derive_the_whole_law", "labels": ["fig:clo-derive"], "sha256": "51cecd641a5cda1552aed2b349762e901cfd45da4ca035f520f9ebc19a4fac0e", "kind": "drawing", "alt": "Five lines with a number, a move and a formula. One, the rates of the three steps. Two, gain equals loss for the hidden HOI. Three, solve for HOI: k2 times iodide times peroxide over the sum k3 iodide plus k4 peroxide. Four, iodine comes from one step only: r is k3 times HOI times iodide. Five, put it in: the whole law with the sum below the line."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-derive-the-whole-law", "source": "figs/P4/p4-15-derive-the-whole-law.py", "function": "derive_the_whole_law", "labels": ["fig:clo-derive"], "sha256": "2b80bd451a67ec7d566ee56f896edaa4585b02c086dffecc0d7d308b1fd44058", "kind": "drawing", "alt": "Five lines with a number, a move and a formula. One, the rates of the three steps. Two, gain equals loss for the hidden HOI. Three, solve for HOI: k2 times iodide times peroxide over the sum k3 iodide plus k4 peroxide. Four, iodine comes from one step only: r is k3 times HOI times iodide. Five, put it in: the whole law with the sum below the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

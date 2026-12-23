@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p4-15-one-mechanism-two-ends from figs/P4/p4-15-one-mechanism-two-ends.py, function one_mechanism_two_ends; fig:clo-one-mechanism -->
-<metadata id="m3-figure">{"name": "p4-15-one-mechanism-two-ends", "source": "figs/P4/p4-15-one-mechanism-two-ends.py", "function": "one_mechanism_two_ends", "labels": ["fig:clo-one-mechanism"], "sha256": "80b7823d50d6d39f03ea3b19500a5819f2388353d3299c2c83c7e643fd4fd533", "kind": "graph", "alt": "A graph of the rate against x, from 0.01 to 100, both on logarithmic axes. The curve climbs with the slope 1 on the left and becomes flat on the right. Two dashed lines, one climbing and one flat, cross at x = 1. There the curve lies at one half of the crossing."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-one-mechanism-two-ends", "source": "figs/P4/p4-15-one-mechanism-two-ends.py", "function": "one_mechanism_two_ends", "labels": ["fig:clo-one-mechanism"], "sha256": "9938fb0b78a9d97ab196c8ac4085c04ea70914bb8d6a6bf4b2d42be3335398b2", "kind": "graph", "alt": "A graph of the rate against x, from 0.01 to 100, both on logarithmic axes. The curve climbs with the slope 1 on the left and becomes flat on the right. Two dashed lines, one climbing and one flat, cross at x = 1. There the curve lies at one half of the crossing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p4-15-summary-clock from figs/P4/p4-15-summary-clock.py, function summary_clock; fig:clo-summary -->
-<metadata id="m3-figure">{"name": "p4-15-summary-clock", "source": "figs/P4/p4-15-summary-clock.py", "function": "summary_clock", "labels": ["fig:clo-summary"], "sha256": "736cd17019a3ef41c941c1123a8c2bc0d876ac212e00dffe83655b837398bc91", "kind": "drawing", "alt": "Four cards in a row with arrows. Derive: HOI with two roads. Find the gap: a flat line and a climbing line that part. Plan: two rows of cups. Decide: a point with a bar, near one of two lines."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-summary-clock", "source": "figs/P4/p4-15-summary-clock.py", "function": "summary_clock", "labels": ["fig:clo-summary"], "sha256": "3f7572f1dad19ed8ccadd17a4feebebf29dfd664d78b107adbc1ede8532c8591", "kind": "drawing", "alt": "Four cards in a row with arrows. Derive: HOI with two roads. Find the gap: a flat line and a climbing line that part. Plan: two rows of cups. Decide: a point with a bar, near one of two lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

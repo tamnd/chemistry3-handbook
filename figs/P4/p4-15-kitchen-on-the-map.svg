@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p4-15-kitchen-on-the-map from figs/P4/p4-15-kitchen-on-the-map.py, function kitchen_on_the_map; fig:clo-kitchen-map -->
-<metadata id="m3-figure">{"name": "p4-15-kitchen-on-the-map", "source": "figs/P4/p4-15-kitchen-on-the-map.py", "function": "kitchen_on_the_map", "labels": ["fig:clo-kitchen-map"], "sha256": "95143b163083374e50803f347e8034746999a34ab4299d415bb087217a77ea6c", "kind": "graph", "alt": "A curve that falls from 5 on the left to 1 on the right. It shows the ratio of two waits against x from 0.01 to 100 on a logarithmic axis. At x = 0.25 the ratio is 4.2, and at x = 1 it is 3. Near the ends the curve is flat."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-kitchen-on-the-map", "source": "figs/P4/p4-15-kitchen-on-the-map.py", "function": "kitchen_on_the_map", "labels": ["fig:clo-kitchen-map"], "sha256": "7d0b2fe437beb5473f0306fb87f141ad696c51ba9af16d3bd70fa45fe40ce280", "kind": "graph", "alt": "A curve that falls from 5 on the left to 1 on the right. It shows the ratio of two waits against x from 0.01 to 100 on a logarithmic axis. At x = 0.25 the ratio is 4.2, and at x = 1 it is 3. Near the ends the curve is flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

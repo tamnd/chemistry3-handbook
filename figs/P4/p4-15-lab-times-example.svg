@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p4-15-lab-times-example from figs/P4/p4-15-lab-times-example.py, function lab_times_example; fig:clo-lab-times -->
-<metadata id="m3-figure">{"name": "p4-15-lab-times-example", "source": "figs/P4/p4-15-lab-times-example.py", "function": "lab_times_example", "labels": ["fig:clo-lab-times"], "sha256": "cdb5aab294f73e13d286d291541bfa45214bfdf4146ad77a2e0437ffbc79d0a8", "kind": "graph", "alt": "A graph with two places on the horizontal axis, strong and thin, and the wait on a logarithmic axis. Four rings at strong lie between 154 and 163 seconds, and four rings at thin between 773 and 947 seconds. A line joins the two glasses of each pair. A dashed flat line starts at the mean of the strong glasses: the law of 2019."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-lab-times-example", "source": "figs/P4/p4-15-lab-times-example.py", "function": "lab_times_example", "labels": ["fig:clo-lab-times"], "sha256": "46c078f6350fdbd32fc48d73581c59b4f75aca0218458db4c3ca13f065229e76", "kind": "graph", "alt": "A graph with two places on the horizontal axis, strong and thin, and the wait on a logarithmic axis. Four rings at strong lie between 154 and 163 seconds, and four rings at thin between 773 and 947 seconds. A line joins the two glasses of each pair. A dashed flat line starts at the mean of the strong glasses: the law of 2019."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

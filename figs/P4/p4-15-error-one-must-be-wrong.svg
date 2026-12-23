@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p4-15-error-one-must-be-wrong from figs/P4/p4-15-error-one-must-be-wrong.py, function error_one_must_be_wrong; fig:clo-error-one-wrong -->
-<metadata id="m3-figure">{"name": "p4-15-error-one-must-be-wrong", "source": "figs/P4/p4-15-error-one-must-be-wrong.py", "function": "error_one_must_be_wrong", "labels": ["fig:clo-error-one-wrong"], "sha256": "cc8af52f990cfa8f86dd60683cb714c9dce30d7f4b7191f7790e2c2c181e24fc", "kind": "drawing", "alt": "Two pictures. Left, crossed out: a pair of scales with the reports 2019 and 2025, as if one had to go down. Right: one bent line; a piece of it on the climbing part and a piece on the flat part are drawn thick, and between them is a gap with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-error-one-must-be-wrong", "source": "figs/P4/p4-15-error-one-must-be-wrong.py", "function": "error_one_must_be_wrong", "labels": ["fig:clo-error-one-wrong"], "sha256": "8b00fcfe4610d8e6688a0a3e9307dd45ac140b16074c6a1007ba04543a2404b1", "kind": "drawing", "alt": "Two pictures. Left, crossed out: a pair of scales with the reports 2019 and 2025, as if one had to go down. Right: one bent line; a piece of it on the climbing part and a piece on the flat part are drawn thick, and between them is a gap with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

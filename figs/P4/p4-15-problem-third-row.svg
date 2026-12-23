@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p4-15-problem-third-row from figs/P4/p4-15-problem-third-row.py, function problem_third_row; fig:clo-problem-third-row -->
-<metadata id="m3-figure">{"name": "p4-15-problem-third-row", "source": "figs/P4/p4-15-problem-third-row.py", "function": "problem_third_row", "labels": ["fig:clo-problem-third-row"], "sha256": "645e73a11141f2aa3cb2defcf7394d3d28cd98b3a28224d9b588483d8769ef44", "kind": "graph", "alt": "A graph with three columns of rings and the wait as a multiple of the mean of row A on a logarithmic axis. Row A, around 1. Row B, five times less peroxide: 2.9, 3.2, 3.0, 2.8. Row C, half the iodide: 2.8, 3.1, 3.3, 2.9. Invented."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-problem-third-row", "source": "figs/P4/p4-15-problem-third-row.py", "function": "problem_third_row", "labels": ["fig:clo-problem-third-row"], "sha256": "f8a15663089c4c5568282113cba4574b619d5d2fc2eff0949ee408243a20bc7d", "kind": "graph", "alt": "A graph with three columns of rings and the wait as a multiple of the mean of row A on a logarithmic axis. Row A, around 1. Row B, five times less peroxide: 2.9, 3.2, 3.0, 2.8. Row C, half the iodide: 2.8, 3.1, 3.3, 2.9. Invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

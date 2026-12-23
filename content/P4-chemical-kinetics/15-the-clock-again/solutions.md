@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:what-a-mechanism-is-worth
-1. "Consistent with", "tested", "not yet killed". After that run you may call the fork at its first end "tested" against the law without peroxide. It is only "consistent with" when the rival is the door.
+1. "Consistent with", "tested", "not yet killed". After that run you may call the fork at its first end "tested" against the law without peroxide. It is only "consistent with" when the rival has one more stop, or no way back at all.
 2. No. If nothing can come out that would speak against it, the mechanism foretells nothing.
 3. Rows 1 and 2. Without C, twice as much B changes nothing.
 :::
@@ -59,7 +59,7 @@ By @eq:clo-ratio, $x = (5 - 2.5)/(2.5 - 1)$ = 1.67. By @eq:clo-orders, $p = 1/2.
 ::: solution exr:clo-derive-door
 *One.* The rates are $k_2[\ce{I-}][\ce{H2O2}]$, $k_{-2}[\ce{HOI}][\ce{OH-}]$ and $k_3[\ce{HOI}][\ce{I-}]$. *Two.* The steady state: $k_2[\ce{I-}][\ce{H2O2}] = [\ce{HOI}](k_{-2}[\ce{OH-}] + k_3[\ce{I-}])$. *Three.* Solve for $[\ce{HOI}]$. *Four.* $r = k_3[\ce{HOI}][\ce{I-}]$. *Five.* Put it in: this is @eq:clo-door.
 
-If $k_3[\ce{I-}]$ is the large part of the sum, one iodide cancels, and $r = k_2[\ce{I-}][\ce{H2O2}]$: the orders are 1 and 1. If $k_{-2}[\ce{OH-}]$ is the large part, $r = (k_2k_3/k_{-2})[\ce{I-}]^2[\ce{H2O2}]/[\ce{OH-}]$: the orders are 2 and 1. The peroxide stands above the line and not in the sum, so doubling it doubles the rate for each mixture. The order is 1. At the second end the $\ce{OH-}$ is a brake. That is one more forecast for somebody with a pH meter.
+If $k_3[\ce{I-}]$ is the large part of the sum, one iodide cancels, and $r = k_2[\ce{I-}][\ce{H2O2}]$: the orders are 1 and 1. If $k_{-2}[\ce{OH-}]$ is the large part, $r = (k_2k_3/k_{-2})[\ce{I-}]^2[\ce{H2O2}]/[\ce{OH-}]$: the orders are 2 and 1. The peroxide stands above the line and not in the sum, so doubling it doubles the rate for each mixture. The order is 1. At the second end the $\ce{OH-}$ is a brake. On paper this would be a forecast for somebody with a pH meter. In a real glass the second end cannot be reached (@sec:clo-desk).
 :::
 
 ::: answer exr:clo-time-from-law
@@ -115,7 +115,7 @@ A chain. The order is one half in $\ce{X2}$ and one in $\ce{Y2}$, the slope of t
 
 *Five.* The slope of $\ln r$ against $1/T$ gives 126 kJ/mol. Half the bond is 95, so about 31 kJ/mol are left for the turn. That is a reasonable barrier, and it is a test that the list could have failed.
 
-*Six.* A rival: the start happens at the wall. In the dark it gives the same law. Shine a light that opens $\ce{X2}$, or change the vessel, and look at the end of the chain. And add XY at the start, to see if the product is a brake.
+*Six.* A rival: the start happens at the wall. In the dark it gives the same law. The numbers even speak for it. If a bond of 190 kJ/mol opens only by hits in the gas, about $10^{-8}$ µmol/(L s) is all that you can expect at 500 K, and the table needs 0.002. So change the vessel first. Shine a light that opens $\ce{X2}$, too, and look at the end of the chain. And add XY at the start, to see if the product is a brake.
 :::
 
 ::: solution exr:clo-five-sentences
@@ -131,7 +131,7 @@ The balance is $k_2[\ce{I-}][\ce{H2O2}] = [\ce{HOI}](k_3[\ce{I-}] + k_4[\ce{H2O2
 $$ r = \frac{k_2k_3[\ce{I-}]^2[\ce{H2O2}]}{k_3[\ce{I-}] + k_4[\ce{H2O2}] + k_{-2}[\ce{OH-}]}. $$
 Call the shares of the three terms in the sum $a$, $b$ and $c$, with $a + b + c$ = 1. The order in a partner is its power above the line minus the share of its term below: $n = 2 - a$ and $p = 1 - b$. So $n + p = 3 - a - b = 2 + c$. The share $c$ lies between 0 and 1, and the sum lies between 2 and 3.
 
-A sum of 2.5 says $c$ = 0.5: half of the $\ce{HOI}$ goes back by the way that needs no peroxide.
+A sum of 2.5 says $c$ = 0.5: half of the $\ce{HOI}$ goes back by the way that needs no peroxide. In a real glass $c$ is zero to twenty places (@sec:clo-desk), so there the sum is 2.
 :::
 
 ::: hint exr:clo-second-story
@@ -181,5 +181,5 @@ Begin with the third mark, "your own guess". Whoever has no guess on the page ha
 :::
 
 ::: solution exr:clo-your-paper
-There is no single answer. For the paper of 2019 a page could begin like this. *One:* a person sees the blue and stops a watch, so the signal is one time for each glass (stands in the paper). *Two:* no curve was followed, so the shape within one glass is not seen (follows). *Three:* the vitamin C and the iodine were changed, and the peroxide was the same in all glasses (stands in the paper). *Four:* one list with one slow step (stands in the paper); the fork and the door give the same for these glasses (this chapter). *Five:* one temperature, no gas, no pH (follows). *Six:* half the peroxide (your forecast, and your run).
+There is no single answer. For the paper of 2019 a page could begin like this. *One:* a person sees the blue and stops a watch, so the signal is one time for each glass (stands in the paper). *Two:* no curve was followed, so the shape within one glass is not seen (follows). *Three:* the vitamin C and the iodine were changed, and the peroxide was the same in all glasses (stands in the paper). *Four:* one list with one slow step (stands in the paper); the fork at its second end gives the same for these glasses, and borrowed constants speak against it (this chapter). *Five:* one temperature, no gas, no pH (follows). *Six:* half the peroxide (your forecast, and your run).
 :::

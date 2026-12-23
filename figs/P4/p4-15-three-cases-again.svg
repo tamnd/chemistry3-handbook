@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p4-15-three-cases-again from figs/P4/p4-15-three-cases-again.py, function three_cases_again; fig:clo-three-cases -->
-<metadata id="m3-figure">{"name": "p4-15-three-cases-again", "source": "figs/P4/p4-15-three-cases-again.py", "function": "three_cases_again", "labels": ["fig:clo-three-cases"], "sha256": "d0ebe420277c01445945fd97132b8041383466b8cee99f1aee9ac16bdbd9383f", "kind": "drawing", "alt": "A table with three columns. N2O5: the hidden NO3 was seen by its colour; constants from other experiments; strongest case. Hydrogen and bromine: five steps in a chain; a strange law, and a lamp that fits; how many turns there are is computed, not seen. The clock: a hidden molecule at a fork; two laws, borrowed constants; the order two of 2019 is open."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-three-cases-again", "source": "figs/P4/p4-15-three-cases-again.py", "function": "three_cases_again", "labels": ["fig:clo-three-cases"], "sha256": "337aef3109729f4ec5cdc0fa0e4665449dfa23e6bbcda834b2c4215cc21a54fc", "kind": "drawing", "alt": "A table with three columns. N2O5: the hidden NO3 was seen by its colour; constants from other experiments; strongest case. Hydrogen and bromine: five steps in a chain; a strange law, and a lamp that fits; how many turns there are is computed, not seen. The clock: a hidden molecule at a fork; two laws, borrowed constants; the order two of 2019 is open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p4-15-error-proved from figs/P4/p4-15-error-proved.py, function error_proved; fig:clo-error-proved -->
-<metadata id="m3-figure">{"name": "p4-15-error-proved", "source": "figs/P4/p4-15-error-proved.py", "function": "error_proved", "labels": ["fig:clo-error-proved"], "sha256": "522d5f572f6a44f5e91f3707a4f9128038478c3762ac2ce563219bcc28eec3a5", "kind": "drawing", "alt": "Three cards on the left: the fork with HOI, the fork with an unknown X, the fork with one more stop Y. From each an arrow leads to one card on the right, the law with the sum below the line. A dashed arrow with a question mark goes back from the law to the three lists."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-error-proved", "source": "figs/P4/p4-15-error-proved.py", "function": "error_proved", "labels": ["fig:clo-error-proved"], "sha256": "1c11410a4897c758243a207d2541620d95f127b34cfbb450b21c3a7f8644baee", "kind": "drawing", "alt": "Three cards on the left: the fork with HOI, the fork with an unknown X, the fork with one more stop Y. From each an arrow leads to one card on the right, the law with the sum below the line. A dashed arrow with a question mark goes back from the law to the three lists."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

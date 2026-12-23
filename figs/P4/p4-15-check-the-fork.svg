@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure p4-15-check-the-fork from figs/P4/p4-15-check-the-fork.py, function check_the_fork; fig:clo-check-fork -->
-<metadata id="m3-figure">{"name": "p4-15-check-the-fork", "source": "figs/P4/p4-15-check-the-fork.py", "function": "check_the_fork", "labels": ["fig:clo-check-fork"], "sha256": "add633f02e77239ddc1bfc3d4237529139fd5e92d08110dc1cb46435da678dff", "kind": "mechanism", "alt": "Four small forks. The first one is the fork before the change: from HOI two roads of equal width, forward and back. A: equal roads again, both as before. B: the forward road is twice as wide as the way back. C: the way back is twice as wide as the forward road."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-check-the-fork", "source": "figs/P4/p4-15-check-the-fork.py", "function": "check_the_fork", "labels": ["fig:clo-check-fork"], "sha256": "9d672a1912d4d9a5919984931c1cdc639352742646c36ddbb52cdaee326568e3", "kind": "mechanism", "alt": "Four small forks. The first one is the fork before the change: from HOI two roads of equal width, forward and back. A: equal roads again, both as before. B: the forward road is twice as wide as the way back. C: the way back is twice as wide as the forward road."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

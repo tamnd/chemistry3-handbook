@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p4-15-map-of-the-volume from figs/P4/p4-15-map-of-the-volume.py, function map_of_the_volume; fig:clo-map -->
-<metadata id="m3-figure">{"name": "p4-15-map-of-the-volume", "source": "figs/P4/p4-15-map-of-the-volume.py", "function": "map_of_the_volume", "labels": ["fig:clo-map"], "sha256": "5f7bf5f41fb6e8e693b05ba3f5d0ccf951da8653fa3e65239bf2345331ea6a3b", "kind": "map", "alt": "A ring of six boxes with arrows. A signal, Chapter 1; an amount and an order, Chapter 2; a constant with an error, Chapter 3; lists of steps, Chapters 4, 6, 10 and 14; barriers and meetings, Chapters 5, 7 and 8; the lists that are left. From the last one an arrow named a new forecast leads back to the signal. In the middle four questions: pressure, Chapter 9; helpers, Chapter 11; the crowd, Chapter 12; the fastest, Chapter 13."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-map-of-the-volume", "source": "figs/P4/p4-15-map-of-the-volume.py", "function": "map_of_the_volume", "labels": ["fig:clo-map"], "sha256": "ee847fc29cd2a5ac30f1c093d94fd9ff130afcbbe90bc7ba32cd828d78b7bb2f", "kind": "map", "alt": "A ring of six boxes with arrows. A signal, Chapter 1; an amount and an order, Chapter 2; a constant with an error, Chapter 3; lists of steps, Chapters 4, 6, 10 and 14; barriers and meetings, Chapters 5, 7 and 8; the lists that are left. From the last one an arrow named a new forecast leads back to the signal. In the middle four questions: pressure, Chapter 9; helpers, Chapter 11; the crowd, Chapter 12; the fastest, Chapter 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

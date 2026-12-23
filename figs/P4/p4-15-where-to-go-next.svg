@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p4-15-where-to-go-next from figs/P4/p4-15-where-to-go-next.py, function where_to_go_next; fig:clo-where-next -->
-<metadata id="m3-figure">{"name": "p4-15-where-to-go-next", "source": "figs/P4/p4-15-where-to-go-next.py", "function": "where_to_go_next", "labels": ["fig:clo-where-next"], "sha256": "4a36bc3c4406113f0f0b6ddfab3941d248ec440e118d01bee3ab37ca4e0909a4", "kind": "map", "alt": "A box in the middle, rates and steps, with six arrows to six volumes. P7 Electrochemistry: a voltage turns the rate. P9 Photochemistry: a molecule with a clock of its own. P14 Chemical Reaction Dynamics: one collision at a time. P17 Reaction Networks: a hundred steps, and chance. I7 Inorganic Reaction Mechanisms: a metal ion swaps partners. B6 Enzymes: a helper with a pocket."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-where-to-go-next", "source": "figs/P4/p4-15-where-to-go-next.py", "function": "where_to_go_next", "labels": ["fig:clo-where-next"], "sha256": "b65643b8ca2ff3f441ae65fd332ead87b586b1223c02c5878d4c6c0f6cf17d6e", "kind": "map", "alt": "A box in the middle, rates and steps, with six arrows to six volumes. P7 Electrochemistry: a voltage turns the rate. P9 Photochemistry: a molecule with a clock of its own. P14 Chemical Reaction Dynamics: one collision at a time. P17 Reaction Networks: a hundred steps, and chance. I7 Inorganic Reaction Mechanisms: a metal ion swaps partners. B6 Enzymes: a helper with a pocket."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

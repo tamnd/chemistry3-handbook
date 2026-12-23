@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p4-15-plan-the-run from figs/P4/p4-15-plan-the-run.py, function plan_the_run; fig:clo-plan -->
-<metadata id="m3-figure">{"name": "p4-15-plan-the-run", "source": "figs/P4/p4-15-plan-the-run.py", "function": "plan_the_run", "labels": ["fig:clo-plan"], "sha256": "101d273db359649d339455b5fd5d72697ce9ef5304332c94b700720843a670d9", "kind": "graph", "alt": "A logarithmic scale of the ratio of two waits, from 0.5 to 20. One forecast stands at 1 and the other at 5, each with a short bar. The plan: five times less peroxide, a scatter of 10 percent, four pairs. The gap over the scatter is 23, and the plan decides."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-plan-the-run", "source": "figs/P4/p4-15-plan-the-run.py", "function": "plan_the_run", "labels": ["fig:clo-plan"], "sha256": "5b5cc7db0bd5398ebdf825d673cdce0a6aada4d228f9fb43f9514631b6ce54dd", "kind": "graph", "alt": "A logarithmic scale of the ratio of two waits, from 0.5 to 20. One forecast stands at 1 and the other at 5, each with a short bar. The plan: five times less peroxide, a scatter of 10 percent, four pairs. The gap over the scatter is 23, and the plan decides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

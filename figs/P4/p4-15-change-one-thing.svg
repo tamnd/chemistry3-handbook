@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p4-15-change-one-thing from figs/P4/p4-15-change-one-thing.py, function change_one_thing; fig:clo-change-one -->
-<metadata id="m3-figure">{"name": "p4-15-change-one-thing", "source": "figs/P4/p4-15-change-one-thing.py", "function": "change_one_thing", "labels": ["fig:clo-change-one"], "sha256": "48734329bdb9a21d5f34ce03013797c67f5454c5beaaa6e71cc79883533ca49e", "kind": "drawing", "alt": "Three jars on the left: jar A for all glasses, starch water for all, and two jars of peroxide, strong and thin. Arrows lead to two rows of four glasses. Every glass gets 7.5 millilitres of A and 4.5 millilitres of starch water. The upper row gets 3.0 millilitres of strong peroxide, the lower row 3.0 millilitres of thin peroxide."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-change-one-thing", "source": "figs/P4/p4-15-change-one-thing.py", "function": "change_one_thing", "labels": ["fig:clo-change-one"], "sha256": "a5b9925ef281af87ebdefa288f4dca7418354ac72f0e3cdb51ceb939392d5b20", "kind": "drawing", "alt": "Three jars on the left: jar A for all glasses, starch water for all, and two jars of peroxide, strong and thin. Arrows lead to two rows of four glasses. Every glass gets 7.5 millilitres of A and 4.5 millilitres of starch water. The upper row gets 3.0 millilitres of strong peroxide, the lower row 3.0 millilitres of thin peroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

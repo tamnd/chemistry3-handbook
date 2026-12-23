@@ -34,7 +34,7 @@ Why logarithms? A time that scatters by 10 percent does so whether it is long or
 
 How large must $g$ be? Put a story at each end of a road of length $g$. Your result falls somewhere on this road, or near its ends. If it is more than two standard errors from a story, you give the story up. With $g$ = 2 a result can sit in the middle, one step from each, and you have learned nothing. With $g$ = 4 or more there is no such place: *wherever the result falls, at least one story goes*. So we ask for 4.
 
-This takes the scatter as known, from an earlier record. If you learn it only from four pairs, two standard errors are not enough, and the factor is 3.18 (Student, in F3). Then ask for a $g$ of 6 or more.
+This takes the scatter as known, from an earlier record. If you learn it only from four pairs, two standard errors are not enough, and the factor is 3.18 (Student, in F3). Then ask for a $g$ of 6.4 or more, twice 3.18.
 
 ::: example ex:clo-gap (One pair or many?)
 Our record says that one time scatters by 5 percent. How many pairs do we need, for a gap of a factor of 5, and for a gap of 10 percent?
@@ -103,9 +103,9 @@ There is one more thing to do, and it is the hardest. Write down what you will c
 Four pairs, their mean and its interval, on a logarithmic scale of the ratio. The lines are the forecasts of both stories. The four points are invented.
 :::
 
-Do it with the invented points of @fig:clo-verdict. The ratios are 6.16, 5.19, 5.07 and 4.90. The mean of the logarithms is 1.670, that is a ratio of 5.31. The logarithms scatter by 0.102, so $u$ = 0.051, and the interval goes from 4.5 to 6.2. The first story foretells 1. It is dead. The second foretells 5.2. It has passed.
+Do it with the invented points of @fig:clo-verdict. The ratios are 6.15, 5.19, 5.08 and 4.89. The mean of the logarithms is 1.669, that is a ratio of 5.31. The logarithms scatter by 0.101, so $u$ = 0.051, and the interval goes from 4.5 to 6.2. The first story foretells 1. It is dead. The second foretells 5.2. It has passed.
 
-Say more, if you can. The lower end of the interval is 4.5, and @eq:clo-ratio makes of it $x$ = 0.14. So in the strong glass *at most one $\ce{HOI}$ goes back for each seven that go forward*, if the fork is the right list. You have a number on something that no eye has seen, out of a cup.
+Say more, if you can. The lower end of the interval is 4.5, and @eq:clo-ratio makes of it $x$ = 0.14. That formula leaves out the peroxide that is used up. We counted it with a small program: then $R$ is 5.2 for $x$ = 0 and 4.5 for $x$ = 0.20. So in the strong glass *at most one $\ce{HOI}$ goes back for each five that go forward*, if the fork is the right list. You have a number on something that no eye has seen, out of a cup.
 
 And the sentence for the report: "We mixed four pairs at 22 °C, with 176 and 35 mmol/L of peroxide and 6.4 mmol/L of iodine atoms. Five times less peroxide made the wait 5.3 times as long (95 percent: 4.5 to 6.2). This rules out a law without peroxide for these glasses. It is consistent with the order one."
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p4-15-which-one-is-dead-clock from figs/P4/p4-15-which-one-is-dead-clock.py, function which_one_is_dead_clock; fig:clo-which-dead -->
-<metadata id="m3-figure">{"name": "p4-15-which-one-is-dead-clock", "source": "figs/P4/p4-15-which-one-is-dead-clock.py", "function": "which_one_is_dead_clock", "labels": ["fig:clo-which-dead"], "sha256": "b71df66582f6a948e63bfd387258a49cc01e088e90d7084be0a2ef28a0777bf1", "kind": "drawing", "alt": "Three cards on the left: no fork, HOI goes forward only; the fork, back with peroxide; the door, back with hydroxide. On the right the record, invented: with half the peroxide the wait is 1.5 times as long, with half the iodide 3.0 times."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-which-one-is-dead-clock", "source": "figs/P4/p4-15-which-one-is-dead-clock.py", "function": "which_one_is_dead_clock", "labels": ["fig:clo-which-dead"], "sha256": "b4ad8ecad32018f1b95012df48bb60146977daa739c0c37c60e28fec709deccd", "kind": "drawing", "alt": "Three cards on the left: no fork, HOI goes forward only; the fork, back with peroxide; the door, back with hydroxide. On the right the record, invented: with half the peroxide the wait is 1.5 times as long, with half the iodide 3.0 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

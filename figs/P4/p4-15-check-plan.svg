@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure p4-15-check-plan from figs/P4/p4-15-check-plan.py, function check_plan; fig:clo-check-plan -->
-<metadata id="m3-figure">{"name": "p4-15-check-plan", "source": "figs/P4/p4-15-check-plan.py", "function": "check_plan", "labels": ["fig:clo-check-plan"], "sha256": "037470541a73ffdaff9cbc2916d48b88ed99ca8ac69c3dac99a5b5538a70de32", "kind": "drawing", "alt": "Three cards. Plan 1: eight glasses, all with the same mixture. Plan 2: two pairs, the second glass with five times less peroxide. Plan 3: two pairs, the second glass with 10 percent less peroxide."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-check-plan", "source": "figs/P4/p4-15-check-plan.py", "function": "check_plan", "labels": ["fig:clo-check-plan"], "sha256": "3e1354291553dee10a820ddba6bcb557e200541191fcdd4bcdd3ffa982dd16d3", "kind": "drawing", "alt": "Three cards. Plan 1: eight glasses, all with the same mixture. Plan 2: two pairs, the second glass with five times less peroxide. Plan 3: two pairs, the second glass with 10 percent less peroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

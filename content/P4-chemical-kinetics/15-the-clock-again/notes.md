@@ -28,4 +28,4 @@ The two papers on the clock are free, and after this chapter you can read them w
 2. Your ratio is 3.0, and the borrowed constants say 5. Whom do you believe, and what do you do before you tell anybody?
 3. A company says that a cleaning product works "by a proven mechanism". What would you ask?
 
-And one thing to show: set up one pair of glasses in front of friends. Before you pour, let each of them write down which law will win and by which factor. The adult of @lab:clo-two-clocks and its safety box come first.
+And one thing to show: set up one pair of glasses in front of friends. Before you pour, let each of them write down which law will win and by which factor. The adult of @lab:clo-two-clocks and its safety box come first. Everybody who watches wears glasses, and nobody with an allergy to iodine sits there.

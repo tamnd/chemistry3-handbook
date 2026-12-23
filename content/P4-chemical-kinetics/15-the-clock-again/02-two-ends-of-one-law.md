@@ -48,7 +48,7 @@ $$ \frac{[\ce{H2O2}]}{[\ce{I-}]} = \frac{k_3}{k_4}. $$
 
 ## What the two laws foretell {#sec:clo-foretell}
 
-Now take the numbers of the papers. We use the first glass of @lab:fas-clock. It starts with 4.54 mmol/L of vitamin C and 1.58 mmol/L of iodine molecules. It has 6.36 mmol/L of iodine atoms in all, and 176 mmol/L of peroxide. The room has 22 °C.
+Now take the numbers of the papers. We use the first glass of @lab:fas-clock. It starts with 4.544 mmol/L of vitamin C and 1.576 mmol/L of iodine molecules. It has 6.36 mmol/L of iodine atoms in all, and 176 mmol/L of peroxide. The room has 22 °C.
 
 ::: example ex:clo-half (Half the peroxide)
 *The constants.* The law of 2019 has 0.57 L/(mol s) and the order two in iodide [@kerr2019]. The law of 2025 has 0.0663 L/(mol s) and the orders one and one [@alsaleh2025]. Both belong to mixtures with water of 40 °C. With the slope of 56 kJ/mol that P2 took from a teaching text [@dolhun2012], both are smaller by the factor 0.269 at 22 °C: 0.154 and 0.0179.

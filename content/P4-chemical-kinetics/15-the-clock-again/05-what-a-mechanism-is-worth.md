@@ -59,7 +59,7 @@ The order of the three is no accident. The first has been tested by many hands, 
 From a signal to a mechanism, with the chapters. The way goes round: a mechanism that is left gives a forecast, and the forecast needs a new signal.
 :::
 
-If you followed one path through these chapters, it was this one. A signal becomes an amount (Chapter 1). An amount becomes an order (Chapter 2) and a constant with an honest error (Chapter 3). The order goes to the lists of steps, and most of them die (Chapters 4 and 6). Warmth gives a slope, and the slope speaks of the strongest bond in the way (Chapters 5 and 7). Pressure, light, helpers and the crowd of a liquid each ask a question of their own (Chapters 8 to 13). And then the way begins again.
+If you followed one path through these chapters, it was this one. A signal becomes an amount (Chapter 1). An amount becomes an order (Chapter 2) and a constant with an honest error (Chapter 3). The order goes to the lists of steps, and most of them die (Chapters 4 and 6). Warmth gives a slope, and the slope speaks of the highest barrier in the way (Chapters 5 and 7). Pressure, light, helpers and the crowd of a liquid each ask a question of their own (Chapters 8 to 13). And then the way begins again.
 
 ## Six questions for a reaction that you do not know {#sec:clo-six}
 
@@ -99,7 +99,7 @@ A falls apart first, without B, and one of its pieces is C. The other piece is h
 $$ \ce{A <=> I + C}, \qquad \ce{I + B -> D}, \qquad k' = \frac{k_1\,[\mathrm{B}]}{[\mathrm{B}] + q\,[\mathrm{C}]}, \quad q = \frac{k_{-1}}{k_2}. $$ {#eq:clo-unknown}
 With $k_1$ = 0.0200 per second and $q$ = 2 it gives all six rows. Check one of them. For the last row it is $0.0200 \times 100/(100 + 400)$ = 0.0040.
 
-*Five.* The list must pass more. If $k_1$ is the breaking of a bond, then the runs without C must have a steep slope with temperature. *Six.* And a rival? Perhaps B can also attack A directly, a little. With a constant of 0.00002 L/(mmol s) for this side road, the six rows would change by 0.002 or more at 100 mmol/L of B. That is a tenth of the first row, and rows 1 and 2 would differ. They do not, so a side road of this size is dead. A side road ten times narrower would hide in the scatter. To find it, you would take the most B that the glass can hold. That is where the two stories differ most.
+*Five.* The list must pass more. If $k_1$ is the breaking of a bond, then the runs without C must have a steep slope with temperature. *Six.* And a rival? Perhaps B can also attack A directly, a little. With a constant of 0.00002 L/(mmol s) for this side road, the six rows would change by 0.002 or more at 100 mmol/L of B. That is a tenth of the first row, and rows 1 and 2 would differ. They do not, so a side road of this size is dead. A side road ten times narrower would hide in the scatter. To find it, take much B *and* much C. The C blocks the main road and leaves the side road open. For the wide side road the factor between the two stories is $1 + 0.001\,([\mathrm{B}] + 2[\mathrm{C}])$, in mmol/L. With 500 of B and no C it is 1.5, and with 200 of C as well it is 1.9.
 
 You have done this without knowing what A is.
 

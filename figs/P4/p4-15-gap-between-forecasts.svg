@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p4-15-gap-between-forecasts from figs/P4/p4-15-gap-between-forecasts.py, function gap_between_forecasts; fig:clo-gap-graph -->
-<metadata id="m3-figure">{"name": "p4-15-gap-between-forecasts", "source": "figs/P4/p4-15-gap-between-forecasts.py", "function": "gap_between_forecasts", "labels": ["fig:clo-gap-graph"], "sha256": "00a3a00177fc0ebc4bf3a38f0e3730f036dece652e9b3546e0b7923e3e30f61b", "kind": "graph", "alt": "A graph with logarithmic axes: the wait, as a multiple of the wait with 3.0 millilitres of peroxide, against the peroxide from 0.3 to 3 millilitres. The story of 2019 is a flat band at 1. The story of 2025 is a band that climbs to the left: 2.0 at 1.5 millilitres, 5.2 at 0.6 and 10.9 at 0.3."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-gap-between-forecasts", "source": "figs/P4/p4-15-gap-between-forecasts.py", "function": "gap_between_forecasts", "labels": ["fig:clo-gap-graph"], "sha256": "0221e7e8ea8e6965f2562f9bae468bfb437b4266f4b89d54f91712b8abebec41", "kind": "graph", "alt": "A graph with logarithmic axes: the wait, as a multiple of the wait with 3.0 millilitres of peroxide, against the peroxide from 0.3 to 3 millilitres. The story of 2019 is a flat band at 1. The story of 2025 is a band that climbs to the left: 2.0 at 1.5 millilitres, 5.2 at 0.6 and 10.9 at 0.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

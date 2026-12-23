@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p4-15-two-partners-for-one from figs/P4/p4-15-two-partners-for-one.py, function two_partners_for_one; fig:clo-two-partners -->
-<metadata id="m3-figure">{"name": "p4-15-two-partners-for-one", "source": "figs/P4/p4-15-two-partners-for-one.py", "function": "two_partners_for_one", "labels": ["fig:clo-two-partners"], "sha256": "69cb1fc14e9ba43c7c05d2625174eb96f15eb47d59762ff2edb8306ba06a03ed", "kind": "mechanism", "alt": "One broad road of four parts leads to the hidden molecule HOI. From there a road of three parts goes forward to iodine, with an iodide ion as partner, and a road of one part goes back to iodide, with a peroxide molecule as partner. Here x is one third."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-two-partners-for-one", "source": "figs/P4/p4-15-two-partners-for-one.py", "function": "two_partners_for_one", "labels": ["fig:clo-two-partners"], "sha256": "02beffd1d7ad529d8202fab8fca88960ad440155f029b766f65e199f07da522a", "kind": "mechanism", "alt": "One broad road of four parts leads to the hidden molecule HOI. From there a road of three parts goes forward to iodine, with an iodide ion as partner, and a road of one part goes back to iodide, with a peroxide molecule as partner. Here x is one third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

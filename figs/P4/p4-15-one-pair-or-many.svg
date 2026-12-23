@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p4-15-one-pair-or-many from figs/P4/p4-15-one-pair-or-many.py, function one_pair_or_many; fig:clo-pairs -->
-<metadata id="m3-figure">{"name": "p4-15-one-pair-or-many", "source": "figs/P4/p4-15-one-pair-or-many.py", "function": "one_pair_or_many", "labels": ["fig:clo-pairs"], "sha256": "034941f789817209c79e9cb7a9fce17b600eeb32baae2d4df7e74f64be181079", "kind": "graph", "alt": "A graph with a logarithmic scale for the number of pairs, from 0.01 to 1000, against the factor between two stories, from 1.1 to 5. Three falling curves for a scatter of 5, 10 and 20 percent. For a factor of 1.1 they start at 9, 35 and 141 pairs. For a factor of 5 all of them lie at or below about one pair."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-one-pair-or-many", "source": "figs/P4/p4-15-one-pair-or-many.py", "function": "one_pair_or_many", "labels": ["fig:clo-pairs"], "sha256": "f187f74b77c8b05fb7635501926235f7bcb63af3c71fb0c6ef954eb9af4008a2", "kind": "graph", "alt": "A graph with a logarithmic scale for the number of pairs, from 0.01 to 1000, against the factor between two stories, from 1.1 to 5. Three falling curves for a scatter of 5, 10 and 20 percent. For a factor of 1.1 they start at 9, 35 and 141 pairs. For a factor of 5 all of them lie at or below about one pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

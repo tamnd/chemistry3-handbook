@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="182.85pt" viewBox="0 0 378.1 182.85">
 <!-- figure p4-15-unknown-reaction from figs/P4/p4-15-unknown-reaction.py, function unknown_reaction; fig:clo-unknown -->
-<metadata id="m3-figure">{"name": "p4-15-unknown-reaction", "source": "figs/P4/p4-15-unknown-reaction.py", "function": "unknown_reaction", "labels": ["fig:clo-unknown"], "sha256": "50d4d2e865448e5a8c7e17fa39c61555874e0df4dc69a6f6347ac70e8358e40d", "kind": "drawing", "alt": "Question 3 of 6: what does each partner do? A bar chart of the constant for six runs. With 100 and 200 of B and no C: 0.0200 and 0.0200 per second. With 100 of C and 100, 200 and 400 of B: 0.0067, 0.0100 and 0.0133. With 200 of C and 100 of B: 0.0040. Without C, the partner B does nothing; C is a brake. The numbers are invented."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-unknown-reaction", "source": "figs/P4/p4-15-unknown-reaction.py", "function": "unknown_reaction", "labels": ["fig:clo-unknown"], "sha256": "f1caa7921440a5505bc944acfa6c4765c836bc2d61e739cb0738b602cbb7ca53", "kind": "drawing", "alt": "Question 3 of 6: what does each partner do? A bar chart of the constant for six runs. With 100 and 200 of B and no C: 0.0200 and 0.0200 per second. With 100 of C and 100, 200 and 400 of B: 0.0067, 0.0100 and 0.0133. With 200 of C and 100 of B: 0.0040. Without C, the partner B does nothing; C is a brake. The numbers are invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

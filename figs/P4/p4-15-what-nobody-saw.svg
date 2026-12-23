@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure p4-15-what-nobody-saw from figs/P4/p4-15-what-nobody-saw.py, function what_nobody_saw; fig:clo-nobody-saw -->
-<metadata id="m3-figure">{"name": "p4-15-what-nobody-saw", "source": "figs/P4/p4-15-what-nobody-saw.py", "function": "what_nobody_saw", "labels": ["fig:clo-nobody-saw"], "sha256": "c34f84e17a928bd654f90306e22f181be28148a24daa8faaef4b2579d8f8193c", "kind": "drawing", "alt": "A table with seven rows and two columns, 2019 and 2025. Vitamin C: changed, changed. Iodine: changed, changed. Peroxide: the same in all, changed. Warmth of the water: 40 degrees, once, in both. A gas: not looked at, in both. Sour or not (pH): not looked at, in both. The hidden HOI: not looked at, in both."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-what-nobody-saw", "source": "figs/P4/p4-15-what-nobody-saw.py", "function": "what_nobody_saw", "labels": ["fig:clo-nobody-saw"], "sha256": "c56c46bae625e035e00b77e63e9f6e1be664e218272545ed6087217ccceccbd6", "kind": "drawing", "alt": "A table with seven rows and two columns, 2019 and 2025. Vitamin C: changed, changed. Iodine: changed, changed. Peroxide: the same in all, changed. Warmth of the water: 40 degrees, once, in both. A gas: not looked at, in both. Sour or not (pH): not looked at, in both. The hidden HOI: not looked at, in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

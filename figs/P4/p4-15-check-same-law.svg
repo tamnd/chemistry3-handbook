@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure p4-15-check-same-law from figs/P4/p4-15-check-same-law.py, function check_same_law; fig:clo-check-same-law -->
-<metadata id="m3-figure">{"name": "p4-15-check-same-law", "source": "figs/P4/p4-15-check-same-law.py", "function": "check_same_law", "labels": ["fig:clo-check-same-law"], "sha256": "033a556478c6f8678e7749b23dd7af902a8979f75a4f63304f7b8b86bc37f605", "kind": "mechanism", "alt": "Three lists. In each, A and B give a hidden X, and X goes on with A to the product. P: X can go back when it meets B. Q: the same, and after X there is one more stop, Y, before the product. S: X can fall back to A and B with no partner."}</metadata>
+<metadata id="m3-figure">{"name": "p4-15-check-same-law", "source": "figs/P4/p4-15-check-same-law.py", "function": "check_same_law", "labels": ["fig:clo-check-same-law"], "sha256": "b59dcb3109ee5fc3e7059cd25d5445420936e6bc19153b1338ad3a53aa3fe133", "kind": "mechanism", "alt": "Three lists. In each, A and B give a hidden X, and X goes on with A to the product. P: X can go back when it meets B. Q: the same, and after X there is one more stop, Y, before the product. S: X can fall back to A and B with no partner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
