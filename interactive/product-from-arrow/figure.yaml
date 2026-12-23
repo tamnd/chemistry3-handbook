@@ -1,0 +1,47 @@
+# O1, chapter 4. The two arrows of mechanisms/ammonia-and-chloromethane.yaml carried out one after the other with a pencil and an eraser:
+# 1 the arrows, 2 the old line goes, 3 the new line comes, 4 the charges. The figure counts the lines and the outer electrons in the lower drawing.
+# The still picture is figs/O1/o1-04-break-this-make-that.py.
+inputs:
+  - key: step
+    label: {en: "Moment: 1 the arrows, 2 the old line goes, 3 the new line comes, 4 the charges", vi: "Thời điểm: 1 hai mũi tên, 2 xoá liên kết cũ, 3 vẽ liên kết mới, 4 ghi điện tích"}
+    unit: ""
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+readout:
+  - key: atc
+    label: {en: "Lines at carbon", vi: "Số liên kết của carbon"}
+    unit: ""
+    digits: 0
+  - key: atn
+    label: {en: "Lines at nitrogen", vi: "Số liên kết của nitrogen"}
+    unit: ""
+    digits: 0
+  - key: all
+    label: {en: "Outer electrons in all", vi: "Tổng số electron lớp ngoài"}
+    unit: ""
+    digits: 0
+say:
+  s1:
+    en: "The lower drawing is a copy without arrows. Say both orders aloud before you go on: which pair goes, and where to?"
+    vi: "Hình dưới là bản chép lại, không có mũi tên. Hãy nói to cả hai mệnh lệnh trước khi đi tiếp: cặp electron nào đi, và đi đến đâu?"
+  s2:
+    en: "Arrow 2 is done. The line between C and Cl is rubbed out, and its pair is now two dots at Cl."
+    vi: "Mũi tên 2 đã xong. Gạch nối giữa C và Cl đã được xoá, và cặp electron của nó giờ là hai chấm ở Cl."
+  s3:
+    en: "Arrow 1 is done. The two dots of N are now a line from N to C. Only your pencil works in this order. In the flask both changes are one step."
+    vi: "Mũi tên 1 đã xong. Hai chấm của N giờ là một gạch nối từ N đến C. Chỉ cây bút của bạn làm theo thứ tự này. Trong bình, cả hai thay đổi là một bước."
+  s4:
+    en: "N gave a pair and shares it now, so its charge is +1. Cl shared a pair and has it for itself now, so its charge is −1. Go back to moment 1 and do it with your own pencil."
+    vi: "N đã cho một cặp electron và giờ dùng chung cặp đó, nên có điện tích +1. Cl từng dùng chung một cặp và giờ giữ riêng cặp đó, nên có điện tích −1. Hãy quay lại thời điểm 1 và tự làm bằng bút của bạn."
+# By hand: NH3 brings 8 outer electrons and CH3Cl brings 14, so 22 at each moment.
+checks:
+  - in: {step: 1}
+    out: {atc: 4, atn: 3, all: 22, say: s1}
+  - in: {step: 2}
+    out: {atc: 3, atn: 3, all: 22, say: s2}
+  - in: {step: 3}
+    out: {atc: 4, atn: 4, all: 22, say: s3}
+  - in: {step: 4}
+    out: {atc: 4, atn: 4, all: 22, say: s4}

@@ -14,7 +14,7 @@ Nine families of molecules. The tenth box, on the left, is a door out of the map
 
 Here is the full sheet. Each number in @fig:map-full is a way, that is, one reaction of this volume that leads from one family to another. If two or three numbers sit on one arrow, there are as many ways between the same two boxes, and they differ in the place or in the side.
 
-::: figure fig:map-full {fig=o1-14-map-full width=1}
+::: figure fig:map-full {fig=o1-14-map-full width=1 interactive=map-walk}
 The map of the volume. The colour of an arrow says from which family it starts. The table after it says what each number means.
 :::
 
@@ -91,7 +91,7 @@ The same 26 ways, coloured by what the electrons do. There are six kinds of step
 
 What is this good for? Suppose you meet a new partner next year, one that is not in the table. You will not find its number. But you can ask which of the six kinds it could belong to. If it brings a rich pair, it can come where a group goes. If it brings a proton, a cloud can take it. So you have a first guess for a reaction that you have never seen, and the five gates will tell you if the guess is any good.
 
-The six kinds are our choice and no law of nature. Chemists sort in more than one way, and at the borders it is a matter of taste. Way 12 can go in one step or by a cation, and we put both under one colour, for in both a pair comes and a group goes.
+The six kinds are our choice and no law of nature. Chemists sort in more than one way, and at the borders it is a matter of taste. Way 12 can go in one step or by a cation, and we put both under one colour, for in both a pair comes and a group goes. Way 8 is two reactions, one after the other. We sort it by the second one, which closes the ring.
 
 ::: misconception mis:map-a-list (Organic chemistry is a list of reactions with names)
 A name is short and feels like knowledge. "Williamson's ether synthesis: an alkoxide and a bromide give an ether." Now somebody asks for ethoxybenzene, and in @fig:map-error-name two people use this name. The first takes ethoxide and bromobenzene. The name fits, and nothing happens. The carbon atom with bromine is a part of the flat ring, and the ring itself stands where the pair would have to come from. The second takes the ion of phenol and bromoethane, and the ether is made. The name did not see the difference, and gate 4 did. The students in the study of Bhattacharyya and Bodner had the product in mind and drew arrows that would lead to it [@bhattacharyya2005], and a list of names invites you to do the same. Some wrong ideas of the first year are still there in the fourth [@rushton2008]. We read the abstracts only. The table of @sec:map-ways is a list too, but do not learn it as one. Learn the six kinds, and ask the five questions.
