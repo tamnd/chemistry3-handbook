@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.1pt" height="208.87pt" viewBox="0 0 368.1 208.87">
 <!-- figure a1-05-lost-carbon-dioxide from figs/A1/a1-05-lost-carbon-dioxide.py, function lost; fig:abt-lost-gas -->
-<metadata id="m3-figure">{"name": "a1-05-lost-carbon-dioxide", "source": "figs/A1/a1-05-lost-carbon-dioxide.py", "function": "lost", "labels": ["fig:abt-lost-gas"], "sha256": "4052c7edc7ee52331c3f62a18ea344ff8f4aa88104b6f49390d3659ca549fd56", "kind": "graph", "alt": "The pH against the share of the washing soda from 60 to 120 percent. Up to 90 percent four curves lie close together between pH 5.6 and 6.8. Without gas there is a cliff at 100 percent up to pH 11.5. With 0.1 mmol/L the curve reaches 8.4, with 1 mmol/L 7.5, and with 3 mmol/L it is a flat slope up to 7.1."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-lost-carbon-dioxide", "source": "figs/A1/a1-05-lost-carbon-dioxide.py", "function": "lost", "labels": ["fig:abt-lost-gas"], "sha256": "b4c74f8800b14f9d02dfd0692868ee98577563f9f128a2365578422c2678200f", "kind": "graph", "alt": "The pH against the share of the washing soda from 60 to 120 percent. Up to 90 percent four curves lie close together between pH 5.6 and 6.8. Without gas there is a cliff at 100 percent up to pH 11.5. With 0.1 mmol/L the curve reaches 8.4, with 1 mmol/L 7.5, and with 3 mmol/L it is a flat slope up to 7.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

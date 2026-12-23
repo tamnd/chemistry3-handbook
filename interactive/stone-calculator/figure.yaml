@@ -15,15 +15,15 @@ inputs:
     start: 1.5
 readout:
   - key: water
-    label: {en: "Stone in the water of one year, g", vi: "Đá vôi trong nước của một năm, g"}
+    label: {en: "Stone in the water of one year, g", vi: "Đá trong nước của một năm, g"}
     digits: 0
   - key: kettle
-    label: {en: "In the kettle, if 30 percent falls out, g", vi: "Trong ấm, nếu 30 phần trăm lắng xuống, g"}
+    label: {en: "In the kettle, if 30 percent falls out, g", vi: "Trong ấm, nếu 30 phần trăm ở lại, g"}
     digits: 0
 say:
   none:
     en: "This is water like rain. It leaves no stone, in no matter how many years."
-    vi: "Nước này giống nước mưa. Dù bao nhiêu năm nó cũng không để lại đá vôi."
+    vi: "Nước này giống nước mưa. Dù bao nhiêu năm nó cũng không để lại đá."
   little:
     en: "Less than 20 g in a year. You see a thin veil on the floor of the kettle."
     vi: "Chưa đến 20 g trong một năm. Đáy ấm chỉ có một lớp mờ mỏng."
@@ -32,7 +32,7 @@ say:
     vi: "Sau một năm sẽ có một lớp cặn rõ rệt. Ở nhà, bạn có thể thay đổi thanh trượt nào?"
   rock:
     en: "More than 60 g in a year. This kettle needs its acid several times."
-    vi: "Hơn 60 g trong một năm. Cái ấm này cần được tẩy cặn nhiều lần."
+    vi: "Hơn 60 g trong một năm. Cái ấm này cần chất tẩy cặn vôi nhiều lần."
 # By hand: 250 mg/L * 1.5 L * 365 = 136.9 g, and 30 percent of it is 41.1 g. 350 * 5 * 365 = 638.75 g and 191.6 g. 50 * 1.5 * 365 = 27.4 g and 8.2 g.
 checks:
   - in: {hard: 250, litres: 1.5}

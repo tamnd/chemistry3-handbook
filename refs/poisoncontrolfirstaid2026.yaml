@@ -10,10 +10,14 @@ note: Swallowed poisons, do not induce vomiting; call the emergency number at on
 uses:
   A1/14: "No vomiting after something was swallowed, and when to call the emergency number, for the coin of the home lab."
   A2/02: "A child who chokes needs the emergency number at once, in the lab with two balls."
+  A2/12: "Trouble with breathing needs the emergency number at once, in the lab with gloves."
+  F6/00: "When to call the emergency number at once, on the safety page."
   P4/11: "Nobody is made to throw up after a swallow, in the lab with yeast and peroxide."
   S1/09: Nobody makes a child vomit after salt, in the lab with closed jars.
   S1/10: A child who chokes needs the emergency number at once, in the lab with clothes.
   S15/06: "What to do when somebody has swallowed something from the lab."
+  S15/07: "What to do when somebody has swallowed something from the lab with five cups."
+  S15/08: "What to do when somebody has swallowed something from the lab."
   S2/00: When to call the emergency number at once, on the page for the wall.
   S2/01: A child who chokes needs the emergency number at once, in the lab with two wet stars.
   S2/03: A child who chokes needs the emergency number at once, in the lab with three blocks of ice.

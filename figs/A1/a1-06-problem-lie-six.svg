@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a1-06-problem-lie-six from figs/A1/a1-06-problem-lie-six.py, function lie; fig:act-lie -->
-<metadata id="m3-figure">{"name": "a1-06-problem-lie-six", "source": "figs/A1/a1-06-problem-lie-six.py", "function": "lie", "labels": ["fig:act-lie"], "sha256": "5b2bfd6ada3dd49ede7534e5502278d2a614da06471f85bd6a5a502261df6863", "kind": "drawing", "alt": "A page of a notebook. Magnesium 0.010, chloride 0.020, sodium 0.020 and sulfate 0.010 mol/L, with their charges. The charges balance: 0.040 and 0.040. The ionic strength is half of the sum of 0.010, 0.020, 0.020 and 0.010, 0.030 mol/L. The coefficient of magnesium is 0.522."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-problem-lie-six", "source": "figs/A1/a1-06-problem-lie-six.py", "function": "lie", "labels": ["fig:act-lie"], "sha256": "87a65bd3005fd5d3c57ca14bdc00486a471108e9842e0cdde5af51d2429a37d3", "kind": "drawing", "alt": "A page of a notebook. Magnesium 0.010, chloride 0.020, sodium 0.020 and sulfate 0.010 mol/L, with their charges. The charges balance: 0.040 and 0.040. The ionic strength is half of the sum of 0.010, 0.020, 0.020 and 0.010, 0.030 mol/L. The coefficient of magnesium is 0.522."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

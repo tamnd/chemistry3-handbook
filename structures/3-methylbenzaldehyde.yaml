@@ -1,0 +1,17 @@
+id: 3-methylbenzaldehyde
+name: "3-methylbenzaldehyde"
+formula: C8H8O
+charge: 0
+smiles: "Cc1cccc(C=O)c1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.978, -0.832]
+    - [1.141, -0.285]
+    - [1.196, 0.713]
+    - [0.359, 1.26]
+    - [-0.534, 0.808]
+    - [-0.589, -0.19]
+    - [-1.481, -0.642]
+    - [-2.318, -0.095]
+    - [0.248, -0.737]

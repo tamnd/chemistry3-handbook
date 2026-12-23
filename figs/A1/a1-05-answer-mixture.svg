@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure a1-05-answer-mixture from figs/A1/a1-05-answer-mixture.py, function mixture; fig:abt-mixture-answer -->
-<metadata id="m3-figure">{"name": "a1-05-answer-mixture", "source": "figs/A1/a1-05-answer-mixture.py", "function": "mixture", "labels": ["fig:abt-mixture-answer"], "sha256": "b5a98e1f4ab2fc4d56d6983952e8727567b34c73826e74f1cd7209041663629f", "kind": "graph", "alt": "The same curve with three marks: the cliff at 8.0 mL, pH 9.25 at 14.0 mL, and the hidden end at 20.0 mL. Arrows show 6.0 mL from the first to the second mark and 6.0 mL from the second to the third."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-answer-mixture", "source": "figs/A1/a1-05-answer-mixture.py", "function": "mixture", "labels": ["fig:abt-mixture-answer"], "sha256": "363e56580560f89c3b5ce65f5bf777cdef1723d585faf3c959eb1808d6a8fdb7", "kind": "graph", "alt": "The same curve with three marks: the cliff at 8.0 mL, pH 9.25 at 14.0 mL, and the hidden end at 20.0 mL. Arrows show 6.0 mL from the first to the second mark and 6.0 mL from the second to the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a1-05-check-stir-or-wait from figs/A1/a1-05-check-stir-or-wait.py, function wait; fig:abt-check-stir -->
-<metadata id="m3-figure">{"name": "a1-05-check-stir-or-wait", "source": "figs/A1/a1-05-check-stir-or-wait.py", "function": "wait", "labels": ["fig:abt-check-stir"], "sha256": "a5a986984d754e7e71bd83e3317f4cbc32392cc27a55c4e18f031b6144aaf8c5", "kind": "graph", "alt": "Two drawn curves of the pH against the time. In flask A the pH jumps up at the arrow and then comes slowly back, but not all the way. In flask B it jumps up a little at the arrow and then climbs on slowly."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-check-stir-or-wait", "source": "figs/A1/a1-05-check-stir-or-wait.py", "function": "wait", "labels": ["fig:abt-check-stir"], "sha256": "985be57bcd693611cdaf39ee94f4cc57d2ffa364719db35f7897c6cf9d354fa4", "kind": "graph", "alt": "Two drawn curves of the pH against the time. In flask A the pH jumps up at the arrow and then comes slowly back, but not all the way. In flask B it jumps up a little at the arrow and then climbs on slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

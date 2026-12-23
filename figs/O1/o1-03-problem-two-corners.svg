@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.57pt" height="199.52pt" viewBox="0 0 301.57 199.52">
 <!-- figure o1-03-problem-two-corners from figs/O1/o1-03-problem-two-corners.py, function corners; fig:whe-problem-corners -->
-<metadata id="m3-figure">{"name": "o1-03-problem-two-corners", "source": "figs/O1/o1-03-problem-two-corners.py", "function": "corners", "labels": ["fig:whe-problem-corners"], "sha256": "6fb18efeda6b8d8a3862ca4f81c359dc5c91efecd7c8025b4d02a684b3513143", "kind": "graph", "alt": "A graph with the pKa for a group at place 3 to the right and for the same group at place 4 upward, and a dashed line where both are equal. CH3 is near 10.1 and 10.3, OCH3 near 9.65 and 10.2, Cl near 9.1 and 9.4, Br near 9.0 and 9.35, all above the line. CN is near 8.6 and 8.0 and NO2 near 8.35 and 7.15, below it. A hollow point on the line at 9.99 is phenol."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-problem-two-corners", "source": "figs/O1/o1-03-problem-two-corners.py", "function": "corners", "labels": ["fig:whe-problem-corners"], "sha256": "e40c6f2c61820bb26b1da8c1fdc7f4cbe1504acab168a487ad3adee124162f8f", "kind": "graph", "alt": "A graph with the pKa for a group at place 3 to the right and for the same group at place 4 upward, and a dashed line where both are equal. CH3 is near 10.1 and 10.3, OCH3 near 9.65 and 10.2, Cl near 9.1 and 9.4, Br near 9.0 and 9.35, all above the line. CN is near 8.6 and 8.0 and NO2 near 8.35 and 7.15, below it. A hollow point on the line at 9.99 is phenol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

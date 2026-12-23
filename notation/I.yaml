@@ -18,6 +18,16 @@ conventions:
   - "Distances in crystals and molecules are in pm."
   - "An arrow of a reaction carries a substance or the word heat, light or electricity. It has no amounts, no times and no temperatures of a working procedure."
   - "Positive and negative ions have the two colours of the ion tiles of P1. The size of a sphere follows a measured distance, or the caption says that it does not."
+  - "I2: M is a metal ion, L any ligand, X a ligand with one negative charge and AA a ligand that holds with two atoms, all upright. A, B and C are kinds of ligands and never elements. In I1 X is any halogen."
+  - "I2: the words coordination number are written out, because CN is cyanide."
+  - "I2: κ says which atom of a ligand holds, μ that a ligand joins two metals, η how many atoms in a row hold. η is shown once and has its home in I3."
+  - "I2: Λ and Δ, upright and in front of a bracket, are the two hands of a complex. Δ is also a gap, and then it has a subscript."
+  - "I2: a gap is in cm⁻¹ first, because the instrument gives it so, and in kJ/mol beside it: 1000 cm⁻¹ is 11.96 kJ/mol. The older name 10 Dq stands once."
+  - "I2: t₂g, e_g, t₂ and e are names of two shelves of d orbitals. The words are \"aims between\" and \"aims at a ligand\", and a figure has a colour and the words."
+  - "I2: a magnetic susceptibility is in cm³/mol, as in the old tables. The factor 4π × 10⁻⁶ to m³/mol stands once. A moment is given in Bohr magnetons, as in μ_eff = 5.9 μ_B. The square root of n(n + 2) is a number, and μ_B stands behind it. The rule with 2.828 and the root of χ_m times T is for numbers in cm³/mol and kelvin, and the text says so where it stands."
+  - "I2: a constant of a complex has its ionic strength beside it. The text never takes the difference of two constants of different ionic strengths without saying so."
+  - "I2: \"stable\" is a constant and \"inert\" is a time. The text never writes \"stable\" for \"slow\"."
+  - "I2: the passport of a complex has eight lines: formula, neighbours and shape, oxidation number, d electrons, gap, spin, strongest constant, and how long one ligand stays. A line without a number says \"open\"."
 
 symbols:
   # I1 Main Group Chemistry
@@ -27,7 +37,7 @@ symbols:
     concept: ""
     volume: I1/02-why-salts-have-their-formulas
     local: false
-  - latex: \Delta_\mathrm{L}H
+  - latex: \Delta H_\mathrm{latt}
     macro: ""
     meaning: 'lattice enthalpy, always positive'
     concept: lattice-enthalpy
@@ -69,3 +79,106 @@ symbols:
     concept: ""
     volume: I1/13-mercury-and-the-inert-pair
     local: true
+  # I2 Coordination Chemistry
+  - latex: '\Lambda_\mathrm{m}'
+    macro: ""
+    meaning: "molar conductivity; the values of 1893 stay in the unit of their paper"
+    concept: ""
+    volume: I2/01-werner-against-jorgensen
+    local: false
+  - latex: '\Delta_\mathrm{o}'
+    macro: ""
+    meaning: "gap between the two shelves of d orbitals in an octahedron, in cm⁻¹"
+    concept: crystal-field-splitting
+    volume: I2/04-the-crystal-field
+    local: false
+  - latex: '\Delta_\mathrm{t}'
+    macro: ""
+    meaning: "gap between the two shelves of d orbitals in a tetrahedron, in cm⁻¹"
+    concept: crystal-field-splitting
+    volume: I2/04-the-crystal-field
+    local: false
+  - latex: '\mathrm{d}^n'
+    macro: ""
+    meaning: "a metal ion with n electrons in its d orbitals, counted from the oxidation number"
+    concept: crystal-field-splitting
+    volume: I2/04-the-crystal-field
+    local: false
+  - latex: 'P'
+    macro: ""
+    meaning: "cost of putting two electrons into one orbital, in cm⁻¹; pressure does not occur in I2"
+    concept: pairing-energy
+    volume: I2/06-high-spin-and-low-spin
+    local: false
+  - latex: '\chi_\mathrm{m}'
+    macro: ""
+    meaning: "molar magnetic susceptibility, in cm³/mol"
+    concept: magnetic-susceptibility
+    volume: I2/06-high-spin-and-low-spin
+    local: false
+  - latex: '\mu_\mathrm{eff}'
+    macro: ""
+    meaning: "magnetic moment of one complex, in Bohr magnetons"
+    concept: spin-only-moment
+    volume: I2/06-high-spin-and-low-spin
+    local: false
+  - latex: 'n'
+    macro: ""
+    meaning: "number of unpaired electrons"
+    concept: spin-only-moment
+    volume: I2/06-high-spin-and-low-spin
+    local: true
+  - latex: 'e_\sigma'
+    macro: ""
+    meaning: "shift of a d orbital by one ligand along the bond, in cm⁻¹"
+    concept: ligand-field
+    volume: I2/08-from-charges-to-orbitals
+    local: false
+  - latex: 'e_\pi'
+    macro: ""
+    meaning: "shift of a d orbital by one ligand beside the bond, in cm⁻¹"
+    concept: ligand-field
+    volume: I2/08-from-charges-to-orbitals
+    local: false
+  - latex: 'K_n'
+    macro: ""
+    meaning: "constant of the step in which the metal takes ligand number n, for concentrations in mol/L; a number"
+    concept: stepwise-constant
+    volume: I2/10-stability-constants
+    local: false
+  - latex: '\beta_n'
+    macro: ""
+    meaning: "constant for n ligands together, the product of the first n steps; a number"
+    concept: stability-constant
+    volume: I2/10-stability-constants
+    local: false
+  - latex: '\bar{n}'
+    macro: ""
+    meaning: "mean number of ligands on one metal"
+    concept: stepwise-constant
+    volume: I2/10-stability-constants
+    local: false
+  - latex: '\alpha_n'
+    macro: ""
+    meaning: "share of the metal that carries n ligands"
+    concept: stepwise-constant
+    volume: I2/10-stability-constants
+    local: false
+  - latex: 'I'
+    macro: ""
+    meaning: "ionic strength"
+    concept: ""
+    volume: I2/10-stability-constants
+    local: false
+  - latex: 'k_\mathrm{ex}'
+    macro: ""
+    meaning: "rate constant of the exchange of one ligand, in 1/s"
+    concept: ligand-exchange
+    volume: I2/12-ligands-that-come-and-go
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: "mean time that one ligand stays, one over the rate constant of the exchange"
+    concept: ligand-exchange
+    volume: I2/12-ligands-that-come-and-go
+    local: false

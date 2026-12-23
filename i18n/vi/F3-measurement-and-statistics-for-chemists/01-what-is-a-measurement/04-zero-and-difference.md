@@ -68,7 +68,7 @@ Chúng có như nhau không? Cân nóng dần lên, một luồng gió chạm v�
 
 Bạn có thể canh chừng nó. Lấy một cái đựng thứ hai mà bạn không bao giờ động đến, gọi là vật đối chứng. Cân nó trước, rồi làm hai lần cân của bạn, rồi cân lại nó. Bản thân nó không thay đổi, nên nếu số hiện của nó thay đổi thì cân đã trôi.
 
-Một tài liệu hướng dẫn của NIST, viện đo lường của Hoa Kì, có một ví dụ như thế [@possolo2015, example E1]. Theo thứ tự các lần cân, các số hiện là:
+Một tài liệu hướng dẫn của NIST, viện đo lường của Hoa Kỳ, có một ví dụ như thế [@possolo2015, example E1]. Theo thứ tự các lần cân, các số hiện là:
 
 | Lần cân | 1 | 2 | 3 | 4 |
 | ----------- | ----------- | ----------- | ----------- | ----------- |

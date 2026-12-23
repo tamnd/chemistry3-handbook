@@ -2,7 +2,7 @@
 # picture is figs/O1/o1-02-family-ladder.py.
 inputs:
   - key: pick
-    label: {en: "Family: 1 alkanes, 2 alcohols, 3 acids", vi: "Dãy: 1 alkane, 2 alcohol, 3 acid"}
+    label: {en: "Family: 1 alkanes, 2 alcohols, 3 acids", vi: "Họ: 1 alkane, 2 alcohol, 3 acid"}
     min: 1
     max: 3
     step: 1
@@ -24,13 +24,13 @@ readout:
 say:
   first:
     en: "The first member. It has no neighbour on the left, and it is often the odd one of its family."
-    vi: "Chất đầu dãy. Nó không có chất nào đứng trước, và thường khác biệt nhất trong dãy."
+    vi: "Thành viên đầu tiên của họ. Trước nó không có chất nào, và nó thường khác biệt nhất trong họ."
   step:
     en: "The last CH2 lifted the boiling point by {step} degrees."
     vi: "Nhóm CH2 cuối cùng làm nhiệt độ sôi tăng thêm {step} độ."
   end:
     en: "Our table ends at {shown} carbon atoms for this family. Foretell the next value from the steps before."
-    vi: "Bảng của ta dừng ở {shown} nguyên tử carbon với dãy này. Hãy đoán giá trị tiếp theo từ các bước trước."
+    vi: "Bảng của ta dừng ở {shown} nguyên tử carbon với họ này. Hãy đoán giá trị tiếp theo từ các bước trước."
 # From the table by hand: butan-1-ol 117.5 and propan-1-ol 97.2, step 20.3, about 20; dodecane 215.9; hexanoic acid 203.9.
 checks:
   - in: {pick: 2, n: 4}

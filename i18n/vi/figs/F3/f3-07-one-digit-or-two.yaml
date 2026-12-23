@@ -1,0 +1,5 @@
+"change by rounding, in percent": "thay đổi do làm tròn, phần trăm"
+"uncertainty before rounding, in units of its first place": "độ không đảm bảo trước khi làm tròn, theo đơn vị của hàng đầu"
+"one digit": "một chữ số"
+"two digits below 3, one digit above": "hai chữ số khi dưới 3, một khi trên 3"
+"A graph of how much an uncertainty changes when it is rounded, against the uncertainty from 1 to 10. The line for one digit has teeth: 33 percent near 1.5, 20 near 2.5, 14 near 3.5, and then less and less. The line for the rule stays below 5 percent up to 3 and joins the other one after that.": "Đồ thị cho thấy một độ không đảm bảo thay đổi bao nhiêu khi được làm tròn, theo giá trị của nó từ 1 đến 10. Đường cho một chữ số có hình răng cưa: 33 phần trăm ở gần 1,5; 20 ở gần 2,5; 14 ở gần 3,5; rồi giảm dần. Đường cho quy tắc nằm dưới 5 phần trăm cho đến 3 rồi nhập vào đường kia."
