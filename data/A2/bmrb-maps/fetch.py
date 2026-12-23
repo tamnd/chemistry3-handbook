@@ -11,6 +11,7 @@ extract/axes.csv        the first shift and the step of the rows (down) and of t
 extract/cells-*.csv     the points of a map above a limit, as row, column, height
 extract/spots.csv       the height of each spot that the book names: the largest height in a small window around it
 extract/lines.csv       the line lists of the two records that the book prints
+extract/cuts-1138.csv   two cuts down through the HMBC map of linalool, at 1.284 and at 0.95 ppm
 extract/trace-1138.csv  the proton spectrum of linalool in steps of 0.002 ppm, the tallest step is 1
 """
 
@@ -162,6 +163,16 @@ def trace(folder):
     return [[f"{k * 0.002:.3f}", f"{h / most:.5f}"] for k, h in means]
 
 
+def cuts(m):
+    """For each row the largest height in 0.012 ppm around the shift of the tall CH3 and around an empty place."""
+    out = []
+    for i, row in enumerate(m.z):
+        y = m.shift(m.down, i)
+        if 8 <= y <= 160:
+            out.append([f"{y:.2f}"] + [round(max(v for j, v in enumerate(row) if abs(m.shift(m.across, j) - x) <= 0.006), 1) for x in (1.284, 0.95)])
+    return out
+
+
 def make(folder, out):
     os.makedirs(out, exist_ok=True)
     axes, spots = [], []
@@ -173,6 +184,8 @@ def make(folder, out):
         write(os.path.join(out, f"cells-{name}.csv"), ["row", "column", "height"],
               [[i, j, round(v)] for i, row in enumerate(m.z) if down[0] <= m.shift(m.down, i) <= down[1]
                for j, v in enumerate(row) if v >= limit and across[0] <= m.shift(m.across, j) <= across[1]])
+        if name == "1138-hmbc":
+            write(os.path.join(out, "cuts-1138.csv"), ["down_ppm", "height_at_1.284", "height_at_0.95"], cuts(m))
         hs, cs = (LINALOOL_H, LINALOOL_C) if n == 1138 else (VANILLIN_H, VANILLIN_C)
         for a, x in hs.items():
             for b, y in (hs if "cosy" in name else cs).items():
@@ -212,6 +225,8 @@ def check():
         cells = rows(f"cells-{name}.csv")
         if len(cells) < 500 or min(int(r["height"]) for r in cells) < limit:
             fault(f"cells-{name}.csv is not complete")
+    if len(rows("cuts-1138.csv")) < 600:
+        fault("cuts-1138.csv is not complete")
     if len(rows("trace-1138.csv")) < 2700:
         fault("trace-1138.csv is not complete")
     print(f"{len(spots)} spots in {len(MAPS)} maps")

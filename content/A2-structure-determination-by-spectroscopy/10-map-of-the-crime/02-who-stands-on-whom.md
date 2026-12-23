@@ -50,7 +50,7 @@ The shifts of the map differ from those of the carbon list by up to 0.2 ppm. The
 
 Now the bush at 1.6 ppm is open. In the proton spectrum h lies half under g, and in COSY both were lost in the crowd. In the HSQC map g stands at 17.74 and h at 41.81, far apart. The second axis has pulled them away from each other, as if two people who stand behind each other had been seen from the side.
 
-*Two spots on one line.* Look at D again. One carbon atom, two spots, 5.22 and 5.07. This is the sign of a $\ce{CH2}$ whose two hydrogen atoms are different. In $\ce{CH2=}$ one of them points to the side of its neighbour's hydrogen atom and the other one away from it.
+*Two spots on one line.* Look at D again. One carbon atom, two spots, 5.22 and 5.07. This is the sign of a $\ce{CH2}$ whose two hydrogen atoms are different. At the end of a double bond one of them points to the side of its neighbour's hydrogen atom and the other one away from it.
 
 ::: figure fig:crs-two-spots {fig=a2-10-two-spots-one-carbon width=1}
 A cut from the measured map, and the end of the molecule that belongs to it. Two hydrogen atoms on one carbon atom, in two different places. Measured: record 1138 of the BMRB, by M. Nesterova, L. Clos, C. Stancic, M. Anderson and J. Markley, 500 MHz, in CDCl₃; we drew the lines from the raw file.

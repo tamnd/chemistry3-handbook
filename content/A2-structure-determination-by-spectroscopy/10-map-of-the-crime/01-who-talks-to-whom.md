@@ -69,7 +69,7 @@ This gives a longer card. The one hydrogen atom of c sits on $\ce{CH=C}$, and e 
 
 $$ \ce{CH2-CH2-CH=C(CH3)2} $$
 
-The clue strikes out every molecule in which the $\ce{CH2-CH2}$ does not hang on the $\ce{CH=}$. Four cards have become three.
+The clue strikes out every molecule in which the $\ce{CH2-CH2}$ does not hang on the CH of a double bond. Four cards have become three.
 
 *What is left over.* There are two weak spots 1.69/5.12 and 1.61/5.12. They join c with f and g, the two $\ce{CH3}$ on the other side of the double bond. Count the bonds: H, C, C, C, H are four. @sec:crs-four-bonds comes back to it.
 

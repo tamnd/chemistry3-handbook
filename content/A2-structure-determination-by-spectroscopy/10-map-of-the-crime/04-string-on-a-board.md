@@ -30,7 +30,7 @@ So the question is small and sharp: which card stands beside the C-OH, and on wh
 
 We write a line for each joint, and into the line go the threads. A thread is a spot that this joint explains. One thread is a hint. Two threads that come from different protons are good. If you find none, say so.
 
-*Joint 1: $\ce{CH2=CH}$ to the C-OH.* In HMBC b and d, the two hydrogen atoms of the $\ce{CH2=}$, both see E, over three bonds. The proton a sees E over two. From the other side i sees A. Four threads, from four different protons, and three of them have more than 500 times the height of the noise.
+*Joint 1: $\ce{CH2=CH}$ to the C-OH.* In HMBC b and d, the two hydrogen atoms of the $\ce{CH2}$, both see E, over three bonds. The proton a sees E over two. From the other side i sees A. Four threads, from four different protons, and three of them have more than 500 times the height of the noise.
 
 *Joint 2: the C-OH to $\ce{CH2-CH2}$.* The proton signal i sees F, over three bonds. The $\ce{CH2}$ protons h see E over two bonds and G over three. So it is the carbon atom F that touches E, and not I.
 

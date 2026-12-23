@@ -17,6 +17,7 @@ The raw maps are the processed files `2rr` of the records, with the scales in `p
 - `extract/cells-NAME.csv`: the points of a map that lie above a limit. The limit is 12 times the noise for the HMBC maps and the HSQC map of linalool, 25 for the HSQC map of vanillin and 600 for the COSY map. The limits are ours. `cells-1138-cosy-twins.csv` keeps from each pair of points on the two sides of the diagonal the smaller height, with a limit of 250.
 - `extract/spots.csv`: for each proton signal and each carbon line (or second proton signal) the largest height in a small window around the place where a spot would be. Letters go from left to right through the spectrum, as in the book.
 - `extract/lines.csv`: the line lists of the two records, as they stand there.
+- `extract/cuts-1138.csv`: two cuts down through the HMBC map of linalool, at 1.284 ppm, where the tall CH3 signal stands, and at 0.95 ppm, where no signal is.
 - `extract/trace-1138.csv`: the proton spectrum of linalool in steps of 0.002 ppm. The tallest step is 1.
 
 ## Uncertainty

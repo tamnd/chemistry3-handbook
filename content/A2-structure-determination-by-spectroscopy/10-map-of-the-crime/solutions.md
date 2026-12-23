@@ -36,7 +36,7 @@ title: Answers
 1. Two lines and two spots. The two $\ce{CH3}$ are alike, and the OH has no spot.
 2. Four lines and three spots.
 3. Three lines and two spots. The carbon atoms with the $\ce{CH3}$ have no hydrogen.
-4. Three lines and four spots. The two hydrogen atoms of $\ce{CH2=}$ are different.
+4. Three lines and four spots. The two hydrogen atoms of the $\ce{CH2}$ at the double bond are different.
 5. A ring with two kinds of $\ce{CH2}$: oxolane (tetrahydrofuran). $D = 1$ is the ring.
 :::
 

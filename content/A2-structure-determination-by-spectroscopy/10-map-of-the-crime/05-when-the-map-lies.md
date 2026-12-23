@@ -6,7 +6,7 @@ A map is made by a machine that has been told what to wait for. It can show spot
 
 ## A spot of one bond slips through {#sec:crs-one-bond}
 
-HMBC is made for small couplings, and the machine tries to remove the large ones. It does not succeed for a signal that is very tall. Look at the strip of the $\ce{CH3}$ at 1.28 again, at the height of its *own* carbon atom, G at 27.9.
+HMBC is made for small couplings, and the machine tries to remove the large ones. It does not succeed for a signal as tall as this one. Look at the strip of the $\ce{CH3}$ at 1.28 again, at the height of its *own* carbon atom, G at 27.9.
 
 ::: figure fig:crs-slips-through {fig=a2-10-one-bond-slips-through width=1}
 Two spots at the level of G, one at each side of the proton signal, and nothing under the signal itself. Their distance is 126 Hz, and this is the coupling over one bond. Measured: record 1138 of the BMRB, by M. Nesterova, L. Clos, C. Stancic, M. Anderson and J. Markley, 500 MHz, in CDCl₃; we drew the lines from the raw file.
