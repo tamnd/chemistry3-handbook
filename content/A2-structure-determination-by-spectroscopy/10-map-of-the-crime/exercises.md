@@ -9,7 +9,7 @@ One star is a first step. Two stars need two ideas, or a picture, or numbers fro
 ::: exercise exr:crs-partners {level=1 kind=data}
 @fig:crs-partners is the COSY map of a substance $\ce{C5H10O2}$. Its proton signals are a 4.02 (t, 2H), b 2.04 (s, 3H), c 1.65 (m, 2H) and d 0.94 (t, 3H).
 
-::: figure fig:crs-partners {fig=a2-10-problem-partners width=0.8}
+::: figure fig:crs-partners {fig=a2-10-problem-partners width=1}
 A COSY map with four signals on the diagonal. Computed from the shifts of the problem.
 :::
 
@@ -32,7 +32,7 @@ How many carbon lines and how many HSQC spots do you expect?
 ::: exercise exr:crs-in-reach {level=1 kind=context views=true}
 A colleague wants to know what an HMBC map of 4-methylpentan-2-one can show. Help with @fig:crs-in-reach.
 
-::: figure fig:crs-in-reach {fig=a2-10-problem-reach width=0.8}
+::: figure fig:crs-in-reach {fig=a2-10-problem-reach width=1}
 4-Methylpentan-2-one with numbers at its carbon atoms.
 :::
 
@@ -59,7 +59,7 @@ The three suspects. In the first two the same pieces stand on the two sides of t
 ::: exercise exr:crs-two-chains {level=2 kind=data}
 The COSY map of @fig:crs-two-chains belongs to an ester $\ce{C6H12O2}$. The signals are a 4.12 (q, 2H), b 2.28 (t, 2H), c 1.65 (m, 2H), d 1.25 (t, 3H) and e 0.95 (t, 3H).
 
-::: figure fig:crs-two-chains {fig=a2-10-problem-two-chains width=0.8}
+::: figure fig:crs-two-chains {fig=a2-10-problem-two-chains width=1}
 Two walks that never meet. Computed from the shifts of the problem.
 :::
 
@@ -135,7 +135,7 @@ Left: the COSY map. Right: the HSQC map of the same substance. Computed from the
 ::: exercise exr:crs-whole-way {level=3 kind=data}
 Here is a whole file. Mass: the ion of the whole molecule has 116 u, formula $\ce{C6H12O2}$. Infrared: a strong band at 1743 cm⁻¹ and one at 1230 cm⁻¹, nothing above 3000 cm⁻¹. Carbon: A 171.1, B 70.6, C 27.7, D 20.9, E 19.1 (2C). Proton: a 3.85 (d, 6.7 Hz, 2H), b 2.05 (s, 3H), c 1.93 (m, 1H), d 0.93 (d, 6.7 Hz, 6H). HSQC: a/B, b/D, c/C, d/E. COSY: a with c, c with d. HMBC: see the figure.
 
-::: figure fig:crs-whole-way {fig=a2-10-problem-c6-ester width=0.85}
+::: figure fig:crs-whole-way {fig=a2-10-problem-c6-ester width=1}
 The HMBC map of the file. Computed from the shifts of the problem.
 :::
 

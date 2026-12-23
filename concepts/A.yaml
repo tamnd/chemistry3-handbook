@@ -512,19 +512,19 @@
   term:
     en: COSY
     vi: COSY
-  home: A2/10-map-of-the-crime
+  home: A2/10-map-of-the-crime/01-who-talks-to-whom
   prerequisites: [spin-spin-coupling]
 - id: hsqc
   term:
     en: HSQC
     vi: HSQC
-  home: A2/10-map-of-the-crime
+  home: A2/10-map-of-the-crime/02-who-stands-on-whom
   prerequisites: [spin-spin-coupling]
 - id: hmbc
   term:
     en: HMBC
     vi: HMBC
-  home: A2/10-map-of-the-crime
+  home: A2/10-map-of-the-crime/03-over-two-and-three-bonds
   prerequisites: [spin-spin-coupling]
 - id: nuclear-overhauser-effect
   term:

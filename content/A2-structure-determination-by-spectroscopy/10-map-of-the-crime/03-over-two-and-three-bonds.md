@@ -68,7 +68,7 @@ The numbers come from record 597 of the BMRB, by F. Jofre, M. Anderson and J. Ma
 | HSQC | H | C | a hydrogen atom and its own carbon atom | one bond |
 | HMBC | H | C | a hydrogen atom and a carbon atom near it | two or three bonds, now and then four |
 
-::: figure fig:crs-check-hmbc {fig=a2-10-check-hmbc width=0.95}
+::: figure fig:crs-check-hmbc {fig=a2-10-check-hmbc width=1}
 For the question below: ethyl propanoate, with numbers at the carbon atoms.
 :::
 

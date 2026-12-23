@@ -46,7 +46,7 @@ The HMBC map of vanillin. Some of the spots stand as a pair at both sides of a p
 
 **The ring.** b and d are partners, so F stands beside E. Now we have G, D, E, F in a row, and only B and C are left. Which one stands beside F? For d on F the way to the direct neighbour has two bonds, and the way to the next one has three. d has 870 with C and 329 with B. So C is the far one, and B stands beside F. The ring is D, E, F, B, C, G.
 
-::: figure fig:crs-vanillin-solved {fig=a2-10-vanillin-solved width=0.95}
+::: figure fig:crs-vanillin-solved {fig=a2-10-vanillin-solved width=1}
 The ring of vanillin with the letters of the lines, and the threads that we used. Blue: COSY. Dashed: HMBC.
 :::
 

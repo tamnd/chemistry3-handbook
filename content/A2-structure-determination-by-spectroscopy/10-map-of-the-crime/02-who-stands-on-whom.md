@@ -58,7 +58,7 @@ A cut from the measured map, and the end of the molecule that belongs to it. Two
 
 An HSQC map is also the best start for all that follows. From now on you can say "proton a" and "carbon A" and mean one place in the molecule.
 
-::: figure fig:crs-check-hsqc {fig=a2-10-check-hsqc width=0.9}
+::: figure fig:crs-check-hsqc {fig=a2-10-check-hsqc width=1}
 For the question below. A table of an HSQC map with two gaps. The numbers are written for this page.
 :::
 

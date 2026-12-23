@@ -10,19 +10,23 @@ Guess first: there are three joints. If all threads of one joint are gone, can y
 
 No person has done this lab yet. We tried it on paper only, by writing down all ways to join the cards.
 
-::: lab lab:crs-string (Which joint has no thread?) {kind=home kit=none adult=true materials="Two sheets of paper; a pencil; an eraser; scissors; a second person"}
+::: lab lab:crs-string (Which joint has no thread?) {kind=home kit=kitchen materials="paper 2 pieces"}
 
 ::: safety {}
 
-- **Scissors:** children cut only with an adult beside them. Or an adult cuts the four cards. You can also fold the paper along a line and tear it.
-- **No pins and no string.** A line with a pencil does the same work, and nobody steps on it.
-- **At the end:** close the scissors and put them away. The paper goes into the paper bin.
+- **No scissors, no pins, no string.** You fold the paper and tear it. A line with a pencil does the work of the string.
+- **The pencil:** you sit at the table while you hold it, because a point can hurt an eye.
+- **An edge of paper** can cut a finger. Then rinse the cut with clean water and put a plaster on it.
+- **Small child:** a child under six years does not get the cards, because a small child can choke on a piece of paper.
+- **Safety glasses:** nobody needs them, because nothing flies and nothing splashes.
+- **If something goes wrong:** call the emergency number of your country. Write it here before you start: ______.
+- **Throw away:** the paper goes into the bin for waste paper.
 
 :::
 
-**You need.** Two sheets of paper, a pencil, an eraser and scissors, and a second person.
+**You need.** Two sheets of paper, a pencil, an eraser and a second person. It takes about half an hour.
 
-1. Cut one sheet into four cards. Write on them: $\ce{CH2=CH}$, $\ce{CH2-CH2}$, $\ce{CH=C(CH3)2}$ and $\ce{C(CH3)(OH)}$.
+1. Fold one sheet twice, so that you see four equal parts, and tear it along the folds. These are four cards. Write on them: $\ce{CH2=CH}$, $\ce{CH2-CH2}$, $\ce{CH=C(CH3)2}$ and $\ce{C(CH3)(OH)}$.
 2. Write the letters of the carbon lines beside the carbon atoms: D and A on the first card, F and I on the second one, C, B, H and J on the third, E and G on the fourth.
 3. Make a small ring at each free end: one on the first card, two on the second, one on the third, two on the fourth.
 4. Lay the cards on the second sheet with much space between them.

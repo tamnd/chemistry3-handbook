@@ -10,7 +10,7 @@ So ask in another way. Take the proton spectrum and lay it across the top of a s
 
 Here is what it does, in short. It pushes the protons, waits a moment, pushes them a second time, and then listens. During the wait each proton turns with its own frequency. After the second push it is heard. The machine repeats this with a longer wait, and with a still longer one, more than a hundred times. From the way the signal changes with the wait it can work out which frequency each part of the signal had *before* the second push. So every signal gets two numbers: what it was before, and what it is now. How a push does this is told in volume P15.
 
-For most protons the two numbers are the same. They turned with 5.12 ppm before, and they turn with 5.12 ppm now. Their spots lie on the line from corner to corner, the **diagonal**. It is as long as the spectrum, and it says nothing new.
+For most protons the two numbers are the same. They turned with 5.12 ppm before, and they turn with 5.12 ppm now. Their spots lie on the line from corner to corner, the diagonal. It is as long as the spectrum, and it says nothing new.
 
 But if two protons are coupled, the second push can hand over a part of the signal from one to the other. This part turned with the frequency of one proton before and with the frequency of its partner now. It gets a spot away from the diagonal. And because the partner hands over, too, there is a second spot on the other side of the diagonal, with the numbers changed round.
 

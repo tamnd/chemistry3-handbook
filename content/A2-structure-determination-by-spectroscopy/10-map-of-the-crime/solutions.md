@@ -114,9 +114,11 @@ title: Answers
 
 ## An evening
 
-::: solution exr:crs-whole-way
-*Hint: look for the only singlet first. Two suspects lose their place by it.*
+::: hint exr:crs-whole-way
+Look for the only singlet first. Two suspects lose their place by it.
+:::
 
+::: solution exr:crs-whole-way
 1. $D = (12 + 2 - 12)/2 = 1$. The C=O uses it up, so there is no ring.
 2. Methyl 3-methylbutanoate would have an $\ce{OCH3}$ near 3.7 as its singlet, and here it stands at 2.05. Ethyl 2-methylpropanoate has no singlet. Butyl ethanoate has a triplet at the $\ce{OCH2}$ and a $\ce{CH3}$ with 3H at the end, and here is a doublet with 6H. Butan-2-yl ethanoate would have one hydrogen atom at the oxygen side and not two. Still here: 2-methylpropyl ethanoate.
 3. See the table.
@@ -132,9 +134,11 @@ title: Answers
 5. For example: "2-Methylpropyl ethanoate is still on the list, and the other four are excluded by the proton list and by HMBC. We did not think of esters that are not on the list, and we have not compared the file with a measured spectrum of the pure substance."
 :::
 
-::: solution exr:crs-pair-the-ends
-*Hint: take one end into your hand and ask who may be its partner. Then do the same with what is left.*
+::: hint exr:crs-pair-the-ends
+Take one end into your hand and ask who may be its partner. Then do the same with what is left.
+:::
 
+::: solution exr:crs-pair-the-ends
 1. The first end has $2n - 1$ possible partners. After that $2n - 2$ ends are left, and the next one has $2n - 3$ partners, and so on. For $n = 3$: $5 \times 3 \times 1 = 15$.
 2. A single chain begins at one card with one end and stops at the other one. Between them stand the $k$ cards in any order, $k!$ ways, and each of them can be turned round, $2^k$ ways.
 3. The number of ends is $2k + 2$. For $k = 2$: $8/15 = 0.53$. For $k = 3$: $48/105 = 0.46$.
@@ -142,27 +146,33 @@ title: Answers
 5. The pieces fit always, in $k!$ orders at least. So the sentence excludes nothing. Only threads do.
 :::
 
-::: solution exr:crs-time-of-a-map
-*Hint: rows times repeats times the time of one round.*
+::: hint exr:crs-time-of-a-map
+Rows times repeats times the time of one round.
+:::
 
+::: solution exr:crs-time-of-a-map
 1. COSY: $128 \times 8 \times 2.2 = 2250$ s, 38 minutes. HMBC of linalool: $256 \times 4 \times 2.34 = 2400$ s, 40 minutes. HMBC of vanillin: $512 \times 4 \times 5.34 = 10\,900$ s, 3 hours.
 2. The number of rows, from 256 to 1024. It takes four times as long, about 2 hours and 40 minutes.
 3. The quality grows with the root of the number of repeats. For ten times less signal you need a hundred times as many: 400 repeats and 67 hours. Nobody does this gladly. A better idea is to dissolve the little you have in less solvent.
 4. Ask whether the spot is missing in the whole row, or only for one proton. If all spots are weak, you need more repeats. If one is missing between strong ones, its coupling may not fit the window, and a longer wait can help. A longer wait also loses signal.
 :::
 
-::: solution exr:crs-weak-thread
-*Hint: the most important word in the report is "1.28".*
+::: hint exr:crs-weak-thread
+The most important word in the report is "1.28".
+:::
 
+::: solution exr:crs-weak-thread
 1. The height is right: we read 73 as well. The conclusion does not follow. The spot is a fact of the file, but not every spot is a pair of atoms.
 2. First, the place: it stands exactly under the tallest signal of the spectrum. Second, the neighbours: the same column has spots at 75.98 (93) and at 153.3 (75), where the carbon list is empty as well. Third, the twin: a carbon atom of a double bond would have to show itself to other protons, and in the carbon list. A second measurement is the best test. A true spot comes back at the same place, and a strip changes.
 3. The signal b is small, and its column is clean. There 55 stands over a floor of 1. In the column of i the floor itself has peaks of 70 and more.
 4. Small lines in the proton and carbon spectra that fit no place of linalool, and a set of tall spots that belong to each other and not to linalool.
 :::
 
-::: solution exr:crs-break-it
-*Hint: begin with the singlet.*
+::: hint exr:crs-break-it
+Begin with the singlet.
+:::
 
+::: solution exr:crs-break-it
 1. In the verdict the singlet d is the $\ce{CH3}$ on the ring. d to 134.9: two bonds. d to 197.8: H, C, then four carbon atoms of the ring to the far side, then the C=O, six bonds. This is the thread too much. c with e in COSY: three bonds. c to 150.0, the ring: three. a to 197.8: three. e to 28.9: two.
 2. $\ce{CH3}$, $\ce{CH2-CH3}$, the ring $\ce{C6H4}$ and CO. The ring and the CO are symmetric, so only their order counts, and there are two molecules: the verdict, and 1-(4-ethylphenyl)ethanone.
 3. Yes. d sits on the C=O: to 197.8 two bonds, to 134.9 three. c sits on the ring: to 150.0 two. The other three are as before.
