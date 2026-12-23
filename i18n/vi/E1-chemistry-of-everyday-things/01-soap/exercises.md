@@ -62,7 +62,7 @@ Cho @exr:soa-two-towns. Hai gia đình tự nghĩ ra. Xà phòng được tính 
 :::
 
 ::: exercise exr:soa-three-lists {level=2 kind=context}
-Đây là những dòng đầu của ba bảng thành phần.
+Đây là những dòng đầu của ba danh sách thành phần.
 
 1. sodium palmate, sodium palm kernelate, water (nước), glycerin
 2. sodium cocoyl isethionate, stearic acid, water, sodium stearate

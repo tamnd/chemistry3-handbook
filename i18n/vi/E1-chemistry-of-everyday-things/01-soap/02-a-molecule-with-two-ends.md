@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy lấy một bánh xà phòng thường và đọc bảng thành phần. Gần đầu bảng có một cái tên như *sodium stearate* (natri stearat), *sodium palmate* hay *sodium tallowate*. Tên thứ nhất là một chất duy nhất, hai tên kia là hỗn hợp làm từ dầu cọ và mỡ bò. Tất cả đều có chung một kiểu cấu tạo. @fig:soa-head-and-tail vẽ kiểu ấy.
+Hãy lấy một bánh xà phòng thường và đọc danh sách thành phần. Gần đầu danh sách có một cái tên như *sodium stearate* (natri stearat), *sodium palmate* hay *sodium tallowate*. Tên thứ nhất là một chất duy nhất, hai tên kia là hỗn hợp làm từ dầu cọ và mỡ bò. Tất cả đều có chung một kiểu cấu tạo. @fig:soa-head-and-tail vẽ kiểu ấy.
 
 ::: figure fig:soa-head-and-tail {fig=e1-01-head-and-tail width=1}
 Sodium stearate vẽ theo ba cách. Trên: công thức như các nhà hoá học vẽ, mỗi góc của đường gấp khúc là một nguyên tử carbon cùng với các hydrogen của nó. Giữa: đánh dấu phần đầu và phần đuôi. Dưới: dấu hiệu mà tập sách này dùng, một cái đầu tròn có điện tích và một cái đuôi xám.

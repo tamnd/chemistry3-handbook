@@ -52,7 +52,7 @@ Trên bồn rửa mặt có ba thứ: một bánh, một chai, và một bánh g
 - **Một bánh "không xà phòng"** chứa những chất hoạt động bề mặt có đầu không phải là $\ce{COO-}$, ví dụ *sodium cocoyl isethionate*. Nó không hề thiếu chất hoạt động bề mặt, và nó rửa theo cùng một cách.
 
 ::: figure fig:soa-bar-liquid-syndet {fig=e1-01-bar-liquid-syndet width=1}
-Ba gói hàng do chúng tôi tự nghĩ ra, với những dòng đầu của bảng thành phần. Các từ được tô cho biết bạn đang cầm thứ gì.
+Ba gói hàng do chúng tôi tự nghĩ ra, với những dòng đầu của danh sách thành phần. Các từ được tô cho biết bạn đang cầm thứ gì.
 :::
 
 Từ cái đầu suy ra hai điều. Điều thứ nhất bạn đã biết: calcium lấy $\ce{COO-}$ của xà phòng thật, nên cái vòng trong bồn tắm là của bánh thứ nhất. Điều thứ hai là pH, con số cho biết nước có tính acid hay tính base đến mức nào. Nước tinh khiết có pH 7, nước chanh khoảng 2, và cứ lên một bậc thì tính acid giảm mười lần. Đầu $\ce{COO-}$ lấy đi một chút phần acid của nước, nên nước xà phòng có tính base. Các loại đầu khác thì không. Một nghiên cứu đã đo xà phòng bánh và dầu gội mua ở cửa hàng, mỗi thứ hoà trong một ít nước. Trong 64 loại xà phòng, 53 loại có pH từ 9 đến 10, còn phần lớn dầu gội có pH từ 6 đến 7 [@tarun2014]. @fig:soa-ph-of-bars đặt chúng lên cùng một cái thang.
@@ -86,7 +86,7 @@ Xà phòng vào mắt. Nước là việc đầu tiên, và có người gọi �
 :::
 
 ::: check chk:where-soap-comes-from
-1. Một bảng thành phần bắt đầu bằng *sodium tallowate, sodium cocoate, water* (nước). Đó có phải xà phòng không? Nó là thứ nào trong ba thứ ở @fig:soa-bar-liquid-syndet?
+1. Một danh sách thành phần bắt đầu bằng *sodium tallowate, sodium cocoate, water* (nước). Đó có phải xà phòng không? Nó là thứ nào trong ba thứ ở @fig:soa-bar-liquid-syndet?
 2. Một phân tử chất béo cho bao nhiêu ion xà phòng, và mẩu nhỏ ở giữa đi đâu?
 3. Một bánh ghi "không xà phòng". Nó có để lại vòng cặn trong bồn tắm có nước cứng không? Hãy nêu lí do.
 4. Một người bạn vừa xem một đoạn phim và định làm xà phòng ở nhà. Bạn khuyên đừng làm với lí do gì, trong hai câu?
