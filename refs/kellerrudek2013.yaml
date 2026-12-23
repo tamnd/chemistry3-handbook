@@ -11,6 +11,6 @@ doi: 10.5194/essd-5-365-2013
 url: https://www.uv-vis-spectral-atlas-mainz.org/uvvis/
 accessed: 2026-12-23
 open: true
-note: "The atlas itself was used, for the band of fluorine by R. K. Steunenberg and R. C. Vogel (1956), from 210 to 500 nm. The atlas asks for this citation. Of the paper only the title page was read."
+note: "The atlas itself was used, for the band of fluorine by R. K. Steunenberg and R. C. Vogel (1956), from 210 to 500 nm, and for the values of bromine that the Jet Propulsion Laboratory recommends (2011), from 510 to 650 nm and at 420 nm. The atlas asks for this citation. Of the paper only the title page was read."
 uses:
-  I1/11: "The band of fluorine with its top at 284.5 nm."
+  I1/11: "The band of fluorine with its top at 284.5 nm, and the long foot of bromine."

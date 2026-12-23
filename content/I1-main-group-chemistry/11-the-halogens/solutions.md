@@ -214,7 +214,7 @@ The bonds are 281 and 211 kJ/mol. Each new bond in $\ce{IF7}$ is worth 140, half
 ::: hint exr:hal-seven-round-one
 A bond of $\ce{IF}$ is the way from the molecule to two atoms: $106.8 + 79.0 + 95.6$. For the step from $\ce{IF5}$ to $\ce{IF7}$ the heat is $943.9 - 822.5 = 121.4$, and the bond of $\ce{F2}$, 158.0, has been paid out of the two new bonds.
 
-"The same part of their strength" is a guess, and the result is small, so be careful with the verdict. The price alone is enough to explain why the step does not pay. Room may play a part as well, because crowded atoms are one reason why the last bonds are weak. The classmate named a possible reason and did not test it.
+"The same part of their strength" is a guess, and the result is small, so be careful with the verdict. The price by itself is enough to explain why the step does not pay. Room may play a part as well, because crowded atoms are one reason why the last bonds are weak. The classmate named a possible reason and did not test it.
 :::
 
 ::: answer exr:hal-limit-as-balance

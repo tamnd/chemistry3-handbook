@@ -32,7 +32,7 @@ or $2.36 \times 96.485 = \qty{228}{kJ/mol}$. Now go the other way. Which light w
 @fig:hal-colours-over-gaps has the measured bands of the four gases, one below the other.
 
 ::: figure fig:hal-colours-over-gaps {fig=i1-11-colours-over-gaps width=1}
-How strongly the four gases take light, each curve scaled to its own highest point. The coloured strip marks what an eye can see. Data: [@kellerrudek2013] for fluorine, [@atkinson2007] for the others.
+How strongly the four gases take light, each curve scaled to its own highest point. The coloured strip marks what an eye can see. Data: [@kellerrudek2013] for fluorine and for bromine above 500 nm, [@atkinson2007] for the rest.
 :::
 
 | | strongest at | gap | what is taken from the light that you see | what stays |

@@ -1,12 +1,13 @@
-"""Fetch the two sources of the data set halogen-spectra and check every number that the chapter takes from it.
+"""Fetch the sources of the data set halogen-spectra and check every number that the chapter takes from it.
 
 Bands of Cl2, Br2 and I2: R. Atkinson and others, "Evaluated kinetic and photochemical data for atmospheric chemistry:
 Volume III - gas phase reactions of inorganic halogens", Atmospheric Chemistry and Physics 7, 981-1191 (2007).
+Band of Br2 from 510 nm on and at 420 nm: the evaluation of the Jet Propulsion Laboratory (2011), from the same atlas as the next.
 Band of F2: R. K. Steunenberg and R. C. Vogel (1956), from the MPI-Mainz UV/VIS Spectral Atlas.
 Atoms: NIST Chemistry WebBook, S. Rothe and others (2013), D. Leimbach and others (2020).
 
 usage:
-  python3 -I fetch.py DIR       download the paper and the file of the atlas to DIR, compare them, then check the numbers
+  python3 -I fetch.py DIR       download the paper and the two files of the atlas to DIR, compare them, then check the numbers
   python3 -I fetch.py --check   check the numbers only, without the network
   python3 -I fetch.py --lab     print the numbers of the lab: the gaps and the forecasts for astatine
 
@@ -24,7 +25,8 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 ATLAS = "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/"
 FILES = {"acp-7-981-2007.pdf": "https://acp.copernicus.org/articles/7/981/2007/acp-7-981-2007.pdf",
-         "f2-1956.txt": ATLAS + urllib.parse.quote("Halogens+mixed halogens/F2_SteunenbergVogel(1956)_298K_210-500nm.txt")}
+         "f2-1956.txt": ATLAS + urllib.parse.quote("Halogens+mixed halogens/F2_SteunenbergVogel(1956)_298K_210-500nm.txt"),
+         "br2-2011.txt": ATLAS + urllib.parse.quote("Halogens+mixed halogens/Br2_JPL-2010(2011)_298K_200-650nm(rec).txt")}
 HC = 1239.84198                                          # eV nm
 TOP = {"F2": 284.5, "Cl2": 330.0, "Br2": 415.0, "I2": 525.0}
 GAP = {"F2": 4.36, "Cl2": 3.76, "Br2": 2.99, "I2": 2.36}
@@ -116,15 +118,16 @@ def fetch(out):
         if name in want and got != want[name]:
             fault(f"{name} has another sum than on the first day")
         print(name, got)
-    curve = bands()["F2"]
-    with open(os.path.join(out, "f2-1956.txt"), encoding="utf-8", errors="replace") as f:
-        for row in f:
-            try:
-                w, s = map(float, row.split())
-            except ValueError:
-                continue
-            if w in curve and abs(curve[w] - s * 1e20) > 1e-3 * s * 1e20 + 1e-4:
-                fault(f"F2 at {w}: {curve[w]} here, {s * 1e20} in the atlas")
+    for gas, name, slack in (("F2", "f2-1956.txt", 1e-3), ("Br2", "br2-2011.txt", 6e-3)):
+        curve = bands()[gas]
+        with open(os.path.join(out, name), encoding="utf-8", errors="replace") as f:
+            for row in f:
+                try:
+                    w, s = map(float, row.split())
+                except ValueError:
+                    continue
+                if w in curve and (gas == "F2" or w >= 350) and abs(curve[w] - s * 1e20) > slack * s * 1e20 + 1e-4:
+                    fault(f"{gas} at {w}: {curve[w]} here, {s * 1e20} in the atlas")
 
 
 if __name__ == "__main__":

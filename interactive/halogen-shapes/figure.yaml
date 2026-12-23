@@ -1,0 +1,71 @@
+# I1, chapter 11. Four molecules of two halogens by the rule of the pairs: ideal angles and one length for all bonds. IF7 has five fluorine atoms
+# 72 degrees apart on a ring. The still picture is figs/I1/i1-11-neighbours.py, shapes-of-two-halogens.
+uses: space
+inputs:
+  - key: which
+    label: {en: "Molecule: 0 ClF, 1 ClF₃, 2 BrF₅, 3 IF₇", vi: "Phân tử: 0 ClF, 1 ClF₃, 2 BrF₅, 3 IF₇"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: lone
+    label: {en: "Lone pairs: 0 hidden, 1 shown", vi: "Cặp electron riêng: 0 ẩn, 1 hiện"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: bonds
+    label: {en: "Bonds", vi: "Số liên kết"}
+    unit: ""
+    digits: 0
+  - key: lone
+    label: {en: "Lone pairs on the middle atom", vi: "Số cặp electron riêng trên nguyên tử giữa"}
+    unit: ""
+    digits: 0
+  - key: pairs
+    label: {en: "Pairs together", vi: "Tổng số cặp"}
+    unit: ""
+    digits: 0
+say:
+  line:
+    en: "Two atoms always lie on a line. The three lone pairs share the other side."
+    vi: "Hai nguyên tử luôn nằm trên một đường thẳng. Ba cặp electron riêng chia nhau phía bên kia."
+  tee:
+    en: "Two lone pairs take places in the triangle. Hide them and look for the T."
+    vi: "Hai cặp electron riêng chiếm chỗ trong tam giác. Hãy ẩn chúng đi và tìm chữ T."
+  pyramid:
+    en: "One lone pair takes one of six places. Hide it and look for the pyramid on a square."
+    vi: "Một cặp electron riêng chiếm một trong sáu chỗ. Hãy ẩn nó đi và tìm hình chóp trên đáy vuông."
+  ring:
+    en: "Seven bonds and no lone pair. Tilt it by 90 degrees to see the ring of five."
+    vi: "Bảy liên kết và không có cặp electron riêng nào. Hãy nghiêng 90 độ để thấy vòng năm nguyên tử."
+  off:
+    en: "The lone pairs are hidden. The atoms that are left give the shape its name."
+    vi: "Các cặp electron riêng đã ẩn. Những nguyên tử còn lại cho hình dạng cái tên của nó."
+# By counting: 7 electrons of the middle atom and one from each fluorine, in pairs. ClF 8/2 = 4, ClF3 10/2 = 5, BrF5 12/2 = 6, IF7 14/2 = 7.
+checks:
+  - in: {which: 0, lone: 1, turn: 20, tilt: 15}
+    out: {bonds: 1, lone: 3, pairs: 4, say: line}
+  - in: {which: 1, lone: 1, turn: 20, tilt: 15}
+    out: {bonds: 3, lone: 2, pairs: 5, say: tee}
+  - in: {which: 2, lone: 1, turn: 20, tilt: 15}
+    out: {bonds: 5, lone: 1, pairs: 6, say: pyramid}
+  - in: {which: 3, lone: 1, turn: 20, tilt: 15}
+    out: {bonds: 7, lone: 0, pairs: 7, say: ring}
+  - in: {which: 1, lone: 0, turn: 20, tilt: 15}
+    out: {bonds: 3, lone: 2, pairs: 5, say: off}
+  - in: {which: 3, lone: 0, turn: 20, tilt: 15}
+    out: {bonds: 7, lone: 0, pairs: 7, say: ring}
