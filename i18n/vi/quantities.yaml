@@ -266,3 +266,21 @@ constant for several ligands together: hằng số bền chung cho nhiều phố
 mean number of ligands on a metal: số phối tử trung bình trên một kim loại
 share of the metal that carries a number of ligands: phần kim loại mang một số phối tử nhất định
 mean time that one ligand stays: thời gian lưu trung bình của một phối tử
+
+diffusion coefficient: hệ số khuếch tán
+distance between two neighbours in a cell: khoảng cách giữa hai phân tử cạnh nhau trong tế bào
+distance that a molecule goes: quãng đường mà một phân tử đi được
+mean charge of a molecule in charges of a proton: điện tích trung bình của một phân tử, tính theo điện tích proton
+isoelectric point: điểm đẳng điện
+melting temperature of a protein or of a double helix: nhiệt độ nóng chảy của protein hoặc chuỗi xoắn kép
+partial pressure of oxygen: áp suất riêng phần của oxygen
+pressure at which half of the seats are taken: áp suất tại đó một nửa số chỗ đã có oxygen
+share of the seats that are taken: tỉ lệ số chỗ đã có phân tử gắn vào
+Hill number: hệ số Hill
+rate constant without the enzyme: hằng số tốc độ khi không có enzyme
+turnover number: số vòng xúc tác
+rate constant for joining: hằng số tốc độ của bước gắn vào
+rate constant for parting: hằng số tốc độ của bước tách ra
+constant of an inhibitor: hằng số của chất ức chế
+permeability of a membrane: độ thấm của màng
+specific activity: hoạt độ riêng
