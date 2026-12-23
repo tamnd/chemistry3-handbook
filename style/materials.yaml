@@ -14,7 +14,7 @@
 #
 # Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
 #
-# Fruit, flour, the tea candle, the coin, the dice, the beads, the dry beans, the foil, the tea bag and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
+# Fruit, flour, the tea candle, the coin, the dice, the beads, the dry beans, the foil, the tea bag, the balloon, the plastic mirror and the paper straw are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
 
 # The kitchen kit: elementary and up
 
@@ -781,6 +781,26 @@ balloon:
   buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "A small part: a piece of a balloon can choke a small child. Not for a person with an allergy to latex."
+plastic-mirror:
+  name: {en: "flat plastic mirror", vi: "gương phẳng bằng nhựa"}
+  words: {en: ["plastic mirror", "plastic mirrors"], vi: ["gương nhựa", "gương phẳng bằng nhựa"]}
+  kit: models
+  limits:
+    middle: {amount: 2 pieces}
+  adult: true
+  buy: {en: "a shop for school things or craft things; the packet says acrylic or unbreakable", vi: "cửa hàng văn phòng phẩm hoặc đồ thủ công; trên bao bì ghi là mica hoặc không vỡ"}
+  disposal: {en: "keep them for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Flat, of plastic that does not break, about 10 cm by 15 cm, whole, with tape on all edges. No glass mirror, no mirror from a bathroom, a purse or a car, no curved or magnifying mirror and no broken piece. The table is away from the window and no direct sun falls on it. Nobody looks at the sun, a lamp or a laser in a mirror or sends their light with it. After the lab the mirrors go into a drawer or an envelope, never on a window sill: a thin mirror bends, and a bent mirror collects the light of the sun and can start a fire. No child under six years and no animal is in the room. Each lab with mirrors has a printed picture for a reader who has none."
+paper-straw:
+  name: {en: "paper straw", vi: "ống hút giấy"}
+  words: {en: ["paper straw", "paper straws"], vi: ["ống hút giấy"]}
+  kit: models
+  limits:
+    middle: {amount: 12 pieces}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin; the cut pieces are swept up", vi: "thùng rác; quét gọn các mẩu đã cắt"}
+  note: "Dry straws of paper, for the rods of a model. They are cut with scissors on a table, in pieces of 3 cm or more. No straw of a lab goes into the mouth, and none is used for drinking afterwards. A short piece can choke: no child under six years and no animal is in the room, and the pieces are counted before and after. Nobody runs or walks about with a straw or a model in the hand. Not near a flame."
 
 # The three home labs of O2: a table of smells, a fish with lemon, and two saucers
 
