@@ -1,0 +1,37 @@
+# P3, chapter 13. One mole of N2 with three of H2 at 450 °C and 100 atm, ideal gases, K = 4.896e-5. Argon goes in with fixed walls
+# (the amounts stay and the gauge rises) and under a piston (the extent at balance is found by halves). The balls are not to
+# scale: 4 for each mole of argon, 14 for each mole of ammonia. The still picture is figs/P3/p3-13-argon-two-ways.py.
+inputs:
+  - key: n
+    label: {en: "Argon (mol)", vi: "Argon (mol)"}
+    min: 0
+    max: 3
+    step: 0.25
+    start: 1
+readout:
+  - key: gauge
+    label: {en: "Fixed walls: pressure", vi: "Thành cố định: áp suất"}
+    unit: atm
+    digits: 0
+  - key: a
+    label: {en: "Fixed walls: ammonia", vi: "Thành cố định: amoniac"}
+    unit: mol
+    digits: 3
+  - key: b
+    label: {en: "Piston: ammonia", vi: "Có pit-tông: amoniac"}
+    unit: mol
+    digits: 3
+say:
+  none:
+    en: "No argon yet. Both vessels have the same mixture."
+    vi: "Chưa có argon. Hai bình có cùng một hỗn hợp."
+  in:
+    en: "On the left the gauge rises and nothing else happens. On the right the gas gets thinner, and {lost} percent of the ammonia breaks up."
+    vi: "Bên trái, áp kế tăng và không có gì khác xảy ra. Bên phải, khí loãng ra và {lost} phần trăm amoniac bị phân huỷ."
+checks:
+  - in: {n: 0}
+    out: {gauge: 100, a: 0.5569997228529384, b: 0.5569997228529384, volume: 100, lost: 0, say: none}
+  - in: {n: 1}
+    out: {gauge: 129.04443565216962, a: 0.5569997228529384, b: 0.47391031840870346, volume: 131.4577205129273, lost: 15, say: in}
+  - in: {n: 2}
+    out: {gauge: 158.08887130433925, a: 0.5569997228529384, b: 0.41450336626927864, volume: 162.22759756380196, lost: 26, say: in}
