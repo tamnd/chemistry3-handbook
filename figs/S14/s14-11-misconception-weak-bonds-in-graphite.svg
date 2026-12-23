@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure s14-11-misconception-weak-bonds-in-graphite from figs/S14/s14-11-misconception-weak-bonds-in-graphite.py, function two_lines; fig:gia-two-lines -->
-<metadata id="m3-figure">{"name": "s14-11-misconception-weak-bonds-in-graphite", "source": "figs/S14/s14-11-misconception-weak-bonds-in-graphite.py", "function": "two_lines", "labels": ["fig:gia-two-lines"], "sha256": "46c6ec6710ad3113f511993eb3640e75eba351442c8a0157827db53ff238c46f", "kind": "particles", "alt": "Left, a sentence about the gap: two layers seen from the edge, 335 pm apart with no line between them, and arrows that pull the upper layer up and the lower one down. Right, a sentence about the line: one ring of six with one line marked, 142 pm long, 4.95 eV to break it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-misconception-weak-bonds-in-graphite", "source": "figs/S14/s14-11-misconception-weak-bonds-in-graphite.py", "function": "two_lines", "labels": ["fig:gia-two-lines"], "sha256": "b27220a1bc8169cc80e34c6bcbebf20db09d0d97ada36739cec2c76d868b9590", "kind": "particles", "alt": "Left, a sentence about the gap: two layers seen from the edge, 335 pm apart with no line between them, and arrows that pull the upper layer up and the lower one down. Right, a sentence about the line: one ring of six with one line marked, 142 pm long, 4.95 eV to break it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

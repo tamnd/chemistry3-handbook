@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure s14-11-one-layer from figs/S14/s14-11-one-layer.py, function one_layer; fig:gia-one-layer -->
-<metadata id="m3-figure">{"name": "s14-11-one-layer", "source": "figs/S14/s14-11-one-layer.py", "function": "one_layer", "labels": ["fig:gia-one-layer"], "sha256": "93b2a02dda24a78768a9502e6f5a6aed1fa1ff1e71f476ef9b2e77e1a2053133", "kind": "crystal", "alt": "One flat layer of balls and lines, seen at an angle. All lines form rings of six, and the rings share their sides. Nothing lies over it or under it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-one-layer", "source": "figs/S14/s14-11-one-layer.py", "function": "one_layer", "labels": ["fig:gia-one-layer"], "sha256": "e14b5c0a67b7e087a0e4c8b6452034b9fd5ae9edc7c3cb44138eb6e9fe411bae", "kind": "crystal", "alt": "One flat layer of balls and lines, seen at an angle. All lines form rings of six, and the rings share their sides. Nothing lies over it or under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

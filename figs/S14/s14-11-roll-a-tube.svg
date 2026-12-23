@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure s14-11-roll-a-tube from figs/S14/s14-11-roll-a-tube.py, function roll_a_tube; fig:gia-roll-a-tube -->
-<metadata id="m3-figure">{"name": "s14-11-roll-a-tube", "source": "figs/S14/s14-11-roll-a-tube.py", "function": "roll_a_tube", "labels": ["fig:gia-roll-a-tube"], "sha256": "ff24424d934385434af235194528cc9110915f65520d7189467ae9d93b6bbcf0", "kind": "crystal", "alt": "Three steps. Left: a flat strip of a layer with its rings of six. Middle: the same strip bent to a gutter. Right: the two long sides have met, and the strip is a tube, with rings of six all round."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-roll-a-tube", "source": "figs/S14/s14-11-roll-a-tube.py", "function": "roll_a_tube", "labels": ["fig:gia-roll-a-tube"], "sha256": "a573a8029212c59012b4a18f699317252fde2c9d5c210a335e96d622388a48ce", "kind": "crystal", "alt": "Three steps. Left: a flat strip of a layer with its rings of six. Middle: the same strip bent to a gutter. Right: the two long sides have met, and the strip is a tube, with rings of six all round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

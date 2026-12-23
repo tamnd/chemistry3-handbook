@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure s14-11-three-views-diamond from figs/S14/s14-11-three-views-diamond.py, function three_views_diamond; fig:gia-three-views-diamond -->
-<metadata id="m3-figure">{"name": "s14-11-three-views-diamond", "source": "figs/S14/s14-11-three-views-diamond.py", "function": "three_views_diamond", "labels": ["fig:gia-three-views-diamond"], "sha256": "16f1bbbdcd3ded80f205966ea2d98a762a7d7a8f2a572a47287c04a6b55297b9", "kind": "three-views", "alt": "Three views of diamond. What you see: small rough diamonds, yellow and clear. What the particles do: carbon atoms in a net, each with four neighbours, and lines that go on at the edge. What the symbols say: C(s), only a count, and no molecule of one atom."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-three-views-diamond", "source": "figs/S14/s14-11-three-views-diamond.py", "function": "three_views_diamond", "labels": ["fig:gia-three-views-diamond"], "sha256": "a96432de66f55ee3dd3423583760e0bc721290e93e6241d30aea0e387c776a9c", "kind": "three-views", "alt": "Three views of diamond. What you see: small rough diamonds, yellow and clear. What the particles do: carbon atoms in a net, each with four neighbours, and lines that go on at the edge. What the symbols say: C(s), only a count, and no molecule of one atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

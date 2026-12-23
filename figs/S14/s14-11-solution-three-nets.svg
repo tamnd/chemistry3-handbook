@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure s14-11-solution-three-nets from figs/S14/s14-11-solution-three-nets.py, function solution_three_nets; fig:gia-solution-three-nets -->
-<metadata id="m3-figure">{"name": "s14-11-solution-three-nets", "source": "figs/S14/s14-11-solution-three-nets.py", "function": "solution_three_nets", "labels": ["fig:gia-solution-three-nets"], "sha256": "b7cbc93d1f2c0570601f56384161f35a4f373fb8a163ca604cded3358924e188", "kind": "structure", "alt": "The three cuts of the problem again. In A one atom is picked out with its 4 lines: diamond or silicon. In B one atom is picked out with 3 lines: graphite. In C a dark atom is picked out with 4 lines and a light atom with 2 lines: quartz."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-solution-three-nets", "source": "figs/S14/s14-11-solution-three-nets.py", "function": "solution_three_nets", "labels": ["fig:gia-solution-three-nets"], "sha256": "e356270ce09952b2b5dd9ac68ab9270e8099ec95731244a44a60b89821266371", "kind": "structure", "alt": "The three cuts of the problem again. In A one atom is picked out with its 4 lines: diamond or silicon. In B one atom is picked out with 3 lines: graphite. In C a dark atom is picked out with 4 lines and a light atom with 2 lines: quartz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

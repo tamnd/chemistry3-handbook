@@ -26,7 +26,7 @@ The sources are [@wyckoff1963; @handbookgraphite; @handbookquartz; @codata2022; 
 1. **Plot.** Put the bond length on the lower axis of @fig:gia-data-lab and the hardness on the other one. Use diamond, silicon, quartz and graphite, with 1.5 for graphite.
 2. **Look for the odd one.** Three points tell a story: the shorter the bond, the harder the solid. One point does not follow. Which one?
 3. **Repair the rule.** Add half a sentence, so that the rule holds for all four. Think of the question "in how many directions?".
-4. **Conducting.** Divide the solids into those whose atoms have four bonds and those whose atoms have three. What do you find? Which value do you expect for graphene, and in which directions?
+4. **Conducting.** Divide the solids into those whose atoms have four bonds and those whose atoms have three. In quartz, look at the silicon atoms. What do you find? Which value do you expect for graphene, and in which directions?
 5. **Density.** Diamond and silicon have the same net. For the density you need the mass of the atom and the length of the bond. Compute $m/d^3$ for both, with $m$ in u and $d$ in units of 100 pm. Then divide the density by the result. For the same net both solids must give the same number.
 
 ::: figure fig:gia-data-lab {fig=s14-11-data-lab-carbon width=0.9}

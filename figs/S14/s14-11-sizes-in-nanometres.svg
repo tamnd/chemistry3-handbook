@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s14-11-sizes-in-nanometres from figs/S14/s14-11-sizes-in-nanometres.py, function sizes; fig:gia-sizes-in-nanometres -->
-<metadata id="m3-figure">{"name": "s14-11-sizes-in-nanometres", "source": "figs/S14/s14-11-sizes-in-nanometres.py", "function": "sizes", "labels": ["fig:gia-sizes-in-nanometres"], "sha256": "b98e451b1f5aeaa5ecf5b95d01c80776bd9d56359cb496c2b336acd56aac3135", "kind": "graph", "alt": "A scale from 0.1 nm to 100,000 nm in steps of ten. A carbon atom 0.15 nm, C60 1 nm, nanoparticles from 1 to 100 nm as a band, viruses from 20 to 300 nm, and a hair at 60,000 to 80,000 nm."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-sizes-in-nanometres", "source": "figs/S14/s14-11-sizes-in-nanometres.py", "function": "sizes", "labels": ["fig:gia-sizes-in-nanometres"], "sha256": "5aded3f1ea2e1aa9318c5dff45e95b7e869c6d34cc0d27d52e2fd789c04df93f", "kind": "graph", "alt": "A scale from 0.1 nm to 100,000 nm in steps of ten. A carbon atom 0.15 nm, C60 1 nm, nanoparticles from 1 to 100 nm as a band, viruses from 20 to 300 nm, and a hair at 60,000 to 80,000 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

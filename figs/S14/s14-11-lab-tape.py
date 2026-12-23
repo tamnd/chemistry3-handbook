@@ -1,4 +1,4 @@
-"""S14, Chapter 11, fig:gia-lab-tape. A dark field, the tape on it, and the fold that makes the next print."""
+"""S14, Chapter 11, fig:gia-lab-tape. A dark field, piece 0 on it, and piece 1 that splits print 0."""
 
 import math
 
@@ -6,25 +6,22 @@ from _s14_11 import CARBON, LONE, STRUT, page, tint
 
 from chb.figlib import FULL, figure
 
-TAPE = "#F3E7BE"
-EDGE = "#C9A227"
+TAPE, EDGE = "#F3E7BE", "#C9A227"
+TILT = math.radians(34)
 
 
-def strip(c, x0, x1, y, h=0.8):
-    c.polygon([(x0, y - h / 2), (x1, y - h / 2), (x1, y + h / 2), (x0, y + h / 2)], fill=TAPE, color=EDGE, width=1.0)
-
-
-def field(c, x, y, pale=0.0, a=0.5):
-    c.polygon([(x - a / 2, y - a / 2), (x + a / 2, y - a / 2), (x + a / 2, y + a / 2), (x - a / 2, y + a / 2)], fill=tint(CARBON, pale), color=None)
+def block(c, x0, y0, x1, y1, **style):
+    c.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], **style)
 
 
 @figure("s14-11-lab-tape", size=(FULL, 2.2), kind="apparatus",
-        alt="Three steps from above. 1: a pencil fills a square of 1 cm on paper. 2: the end of a strip of tape lies on the dark square, and the free end is held. "
-            "3: the strip has a grey print 0, and an arrow shows how it folds over to the clean place beside it. There lies the paler print 1, then the paler print 2, and clean places follow.")
+        alt="Three steps. 1, from above: a pencil fills a square of 1 cm on paper. 2, from above: the sticky end of piece 0 lies on the dark square, and its handle points to the right. "
+            "3, from the side: piece 0 and piece 1 open like a book. Their handles are pulled apart, and each piece keeps some of the dark layers.")
 def lab_tape(c):
     page(c, FULL, 2.2)
-    c.polygon([(0.2, 1.1), (3.4, 1.1), (3.4, 5.0), (0.2, 5.0)], fill="white", color="ink", width=1.0)
-    field(c, 1.55, 2.7, a=1.0)
+    # 1: the field, from above
+    block(c, 0.2, 1.1, 3.4, 5.0, fill="white", color="ink", width=1.0)
+    block(c, 1.05, 2.2, 2.05, 3.2, fill=CARBON, color=None)
     c.text((1.55, 1.85), STRUT + "1 cm")
     a = math.radians(55)
     u, n = (math.cos(a), math.sin(a)), (-math.sin(a), math.cos(a))
@@ -36,21 +33,31 @@ def lab_tape(c):
     c.polygon([at(0, 0), at(0.45, 0.16), at(0.45, -0.16)], fill="#E9D3A7", color="ink", width=0.8)
     c.polygon([at(0.45, 0.16), at(2.1, 0.16), at(2.1, -0.16), at(0.45, -0.16)], fill="#2B6CB0", color="ink", width=0.8)
     c.polygon([at(0, 0), at(0.16, 0.057), at(0.16, -0.057)], fill=CARBON, color=None)
-    c.polygon([(4.2, 1.1), (7.4, 1.1), (7.4, 5.0), (4.2, 5.0)], fill="white", color="ink", width=1.0)
-    strip(c, 4.55, 8.3, 3.05, h=1.3)
-    field(c, 5.35, 3.05, 0.15, a=1.0)
-    c.arrow((8.0, 3.85), (7.6, 4.65), color=LONE, width=1.6)
-    c.text((8.62, 5.0), STRUT + "pull slowly", color=LONE)
-    strip(c, 9.1, 13.3, 2.7, h=1.0)
-    for k, pale in enumerate((0.15, 0.45, 0.68)):
-        field(c, 9.65 + 0.8 * k, 2.7, pale, a=0.62)
-        c.text((9.65 + 0.8 * k, 1.85), STRUT + str(k))
-    for k in range(3, 5):
-        x = 9.65 + 0.8 * k
-        c.path([(x - 0.31, 2.39), (x + 0.31, 2.39), (x + 0.31, 3.01), (x - 0.31, 3.01)], closed=True, color="muted", width=0.7, dash="dashed")
-    for k in range(2):
-        x = 9.65 + 0.8 * k
-        c.path([(x + 0.4 - 0.4 * math.cos(s), 3.35 + 0.42 * math.sin(s)) for s in (math.pi * j / 20 for j in range(21))], color=LONE, width=1.3, arrow="->")
-    c.text((11.2, 4.25), STRUT + "fold, press, open", color=LONE)
-    for x, words in ((1.8, "1. fill a square"), (5.9, "2. lift it"), (11.2, "3. split it")):
-        c.text((x, 0.45), STRUT + words)
+    # 2: piece 0 on the field, from above. The sticky end is 2 cm long, and so is the handle
+    block(c, 4.2, 1.1, 8.3, 5.0, fill="white", color="ink", width=1.0)
+    block(c, 4.35, 2.05, 6.3, 4.05, fill=TAPE, color=EDGE, width=1.0)
+    block(c, 4.83, 2.55, 5.83, 3.55, fill=tint(CARBON, 0.15), color=None)
+    block(c, 6.3, 2.05, 8.15, 4.05, fill=tint(EDGE, 0.45), color=EDGE, width=1.0)
+    c.text((7.22, 2.95), STRUT + "handle")
+    c.text((7.22, 3.5), STRUT + "0")
+    c.text((5.33, 1.5), STRUT + "sticky end")
+    # 3: two pieces that open, from the side
+    x, y = 9.0, 1.75
+
+    def low(d, h):
+        return x + d, y + h
+
+    def top(d, h):
+        return x + d * math.cos(TILT) + h * math.sin(TILT), y + 0.36 + d * math.sin(TILT) - h * math.cos(TILT)
+
+    for put in (low, top):
+        c.path([put(0, 0), put(1.95, 0)], color=EDGE, width=3.0)
+        c.path([put(1.95, 0), put(3.7, 0)], color=EDGE, width=6.0)
+        for k in range(3):
+            c.segment(put(0.88, 0.13 + 0.11 * k), put(1.82, 0.13 + 0.11 * k), color=CARBON, width=2.2)
+    c.arrow(top(3.3, -0.2), top(3.3, -0.95), color=LONE, width=1.6)
+    c.arrow(low(3.3, -0.15), low(3.3, -0.7), color=LONE, width=1.6)
+    c.text((x + 2.6, 1.28), STRUT + "piece 0", pos="left", gap=0)
+    c.text((9.0, 3.45), STRUT + "piece 1", pos="right", gap=0)
+    for v, words in ((1.8, "1. fill a square"), (6.25, "2. lift it"), (11.0, "3. split it")):
+        c.text((v, 0.45), STRUT + words)

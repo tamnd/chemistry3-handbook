@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s14-11-carbon-family from figs/S14/s14-11-carbon-family.py, function carbon_family; fig:gia-carbon-family -->
-<metadata id="m3-figure">{"name": "s14-11-carbon-family", "source": "figs/S14/s14-11-carbon-family.py", "function": "carbon_family", "labels": ["fig:gia-carbon-family"], "sha256": "75a3683ef268ed44440544a951a1dc72f28553984c8a03b249f974077086bfa5", "kind": "map", "alt": "Five small drawings in a row, each with two numbers. Diamond: 4 neighbours, the net goes on in 3 directions. Graphite: 3 neighbours, 2 directions, many layers. Graphene: 3 neighbours, 2 directions, one layer. Nanotube: 3 neighbours, 1 direction. C60: 3 neighbours, 0 directions."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-carbon-family", "source": "figs/S14/s14-11-carbon-family.py", "function": "carbon_family", "labels": ["fig:gia-carbon-family"], "sha256": "1ad296e143da0ab485f86e07af3eada754d6a5f9fef0235ba05ea09846241eed", "kind": "map", "alt": "Five small drawings in a row, each with two numbers. Diamond: 4 neighbours, the net goes on in 3 directions. Graphite: 3 neighbours, 2 directions, many layers. Graphene: 3 neighbours, 2 directions, one layer. Nanotube: 3 neighbours, 1 direction. C60: 3 neighbours, 0 directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

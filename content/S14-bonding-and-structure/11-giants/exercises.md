@@ -17,10 +17,10 @@ Here are eight solids and what a lab saw. Sort them into three heaps: crystals o
 | rock salt, $\ce{NaCl}$ | 801 °C | soft | molten, it conducts well |
 | silicon, $\ce{Si}$ | 1412 °C | hard | conducts very little |
 | quartz, $\ce{SiO2}$ | about 1700 °C | hard | does not conduct |
-| silicon carbide, $\ce{SiC}$ | about 2700 °C | hard | goes straight to a gas |
+| silicon carbide, $\ce{SiC}$ | 2600 to 2700 °C | hard | breaks up, and gives no liquid |
 | diamond, $\ce{C}$ | far higher than 2700 °C | hard | does not conduct |
 
-The temperatures are from [@robie1995; @linstrom2026; @wikipediasiliconcarbide2026].
+The temperatures are from [@robie1995; @linstrom2026; @pubchem2026; @wikipediasiliconcarbide2026]. For silicon carbide we found two numbers, 2600 and 2700 °C.
 :::
 
 ::: exercise exr:gia-three-nets {level=1 kind=data views=true}
@@ -82,7 +82,7 @@ Silicon carbide has the net of diamond, with silicon and carbon in turn. The dis
 :::
 
 ::: exercise exr:gia-atoms-in-a-carat {level=2 kind=computation}
-Gem stones are weighed in carats, and one carat is 0.200 g. How many atoms are in a diamond of one carat, with 12.01 g for one mole? How many bonds are in it? What does it cost in kilojoules to take it apart into atoms, at 7.43 eV for each atom? One eV is $1.602 \times 10^{-19}$ J. Compare the result with 1 g of water that you heat from 20 °C to 100 °C, which takes 0.33 kJ.
+Gem stones are weighed in carats, and one carat is 0.200 g. How many atoms are in a diamond of one carat, with 12.01 g for one mole? How many bonds are in it? What does it cost in kilojoules to take it apart into atoms, at 7.41 eV for each atom? One eV is $1.602 \times 10^{-19}$ J. Compare the result with 1 g of water that you heat from 20 °C to 100 °C, which takes 0.33 kJ.
 :::
 
 ## Longer ones

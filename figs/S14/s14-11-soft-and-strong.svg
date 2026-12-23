@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure s14-11-soft-and-strong from figs/S14/s14-11-soft-and-strong.py, function soft_and_strong; fig:gia-soft-and-strong -->
-<metadata id="m3-figure">{"name": "s14-11-soft-and-strong", "source": "figs/S14/s14-11-soft-and-strong.py", "function": "soft_and_strong", "labels": ["fig:gia-soft-and-strong"], "sha256": "fa4a4bb99026c081cb9a52c9dbb34bb4b195a89958882f8c5967e738baf5d955", "kind": "crystal", "alt": "Two pictures of two layers of graphite. Left, the start: the upper layer lies over the lower one. Right, later: the upper layer has moved to the right by one ring and a half. Its rings are whole, and an arrow with two tips shows that the gap is as wide as before."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-soft-and-strong", "source": "figs/S14/s14-11-soft-and-strong.py", "function": "soft_and_strong", "labels": ["fig:gia-soft-and-strong"], "sha256": "3ad4c77117be1d3281414bca83aae758bafcedb4595833752a25f114319d59c0", "kind": "crystal", "alt": "Two pictures of two layers of graphite. Left, the start: the upper layer lies over the lower one. Right, later: the upper layer has moved to the right by one ring and a half. Its rings are whole, and an arrow with two tips shows that the gap is as wide as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

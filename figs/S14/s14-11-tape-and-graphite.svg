@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure s14-11-tape-and-graphite from figs/S14/s14-11-tape-and-graphite.py, function tape_and_graphite; fig:gia-tape-and-graphite -->
-<metadata id="m3-figure">{"name": "s14-11-tape-and-graphite", "source": "figs/S14/s14-11-tape-and-graphite.py", "function": "tape_and_graphite", "labels": ["fig:gia-tape-and-graphite"], "sha256": "6cbb8be8c6b8b35361bf421dd881d73d50602fceefa99f4b107a69ddd6e46418", "kind": "apparatus", "alt": "Three steps from the side. 1: a strip of tape is pressed on a pile of dark layers. 2: the tape is folded, and a flake of eight layers sits between two sticky sides. 3: the tape is pulled open, and each side has four layers."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-tape-and-graphite", "source": "figs/S14/s14-11-tape-and-graphite.py", "function": "tape_and_graphite", "labels": ["fig:gia-tape-and-graphite"], "sha256": "8a421b78d2eb805c415cff881115ede591b7a81fddc2ea1d8ebd8362e2238ed2", "kind": "apparatus", "alt": "Three steps from the side. 1: a strip of tape is pressed on a pile of dark layers. 2: the tape is folded, and a flake of eight layers sits between two sticky sides. 3: the tape is pulled open, and each side has four layers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

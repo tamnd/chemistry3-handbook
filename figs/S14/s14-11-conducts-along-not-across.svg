@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.12pt" height="171.54pt" viewBox="0 0 365.12 171.54">
 <!-- figure s14-11-conducts-along-not-across from figs/S14/s14-11-conducts-along-not-across.py, function conducts; fig:gia-conducts -->
-<metadata id="m3-figure">{"name": "s14-11-conducts-along-not-across", "source": "figs/S14/s14-11-conducts-along-not-across.py", "function": "conducts", "labels": ["fig:gia-conducts"], "sha256": "da55beced4a941bbff1078f6564fd37b3505519b32e21ee57de5eb8ad3b86d2d", "kind": "graph", "alt": "Six rows of points on a scale from 10 to the minus 18 to 10 to the 9 siemens per metre. From right to left: copper 6 times 10 to the 7, graphite along the layers 2 to 3 times 10 to the 5, graphite across them 330, silicon 4 times 10 to the minus 4, diamond about 10 to the minus 13, quartz glass 10 to the minus 18."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-conducts-along-not-across", "source": "figs/S14/s14-11-conducts-along-not-across.py", "function": "conducts", "labels": ["fig:gia-conducts"], "sha256": "41115c77e0a75f31d4543007142aa8ec7678f30931b8b69a03ffdf9dd3b5e9ee", "kind": "graph", "alt": "Six rows of points on a scale from 10 to the minus 18 to 10 to the 9 siemens per metre. From right to left: copper 6 times 10 to the 7, graphite along the layers 2 to 3 times 10 to the 5, graphite across them 330, silicon 4 times 10 to the minus 4, diamond about 10 to the minus 13, quartz glass 10 to the minus 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

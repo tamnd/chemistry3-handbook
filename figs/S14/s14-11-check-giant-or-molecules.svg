@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure s14-11-check-giant-or-molecules from figs/S14/s14-11-check-giant-or-molecules.py, function check_giant; fig:gia-check-giant -->
-<metadata id="m3-figure">{"name": "s14-11-check-giant-or-molecules", "source": "figs/S14/s14-11-check-giant-or-molecules.py", "function": "check_giant", "labels": ["fig:gia-check-giant"], "sha256": "b4bd97218ab96c83d8cea2088e29b20b76ceaf15d22e2503c808a80efe3ce6f2", "kind": "structure", "alt": "Four square cuts. A: separate pairs of balls, each with one line. B: dark balls in a net with four lines each, and the lines go on to the frame. C: separate rings of eight yellow balls. D: a net of rings of two kinds of balls, and the lines go on to the frame."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-check-giant-or-molecules", "source": "figs/S14/s14-11-check-giant-or-molecules.py", "function": "check_giant", "labels": ["fig:gia-check-giant"], "sha256": "e1479c74b69db5131b115132103bc192748cf255311790c2cc5f74eb489601ac", "kind": "structure", "alt": "Four square cuts. A: separate pairs of balls, each with one line. B: dark balls in a net with four lines each, and the lines go on to the frame. C: separate rings of eight yellow balls. D: a net of rings of two kinds of balls, and the lines go on to the frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

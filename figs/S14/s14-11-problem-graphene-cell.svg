@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.44pt" height="176.47pt" viewBox="0 0 296.44 176.47">
 <!-- figure s14-11-problem-graphene-cell from figs/S14/s14-11-problem-graphene-cell.py, function problem_graphene_cell; fig:gia-problem-graphene-cell -->
-<metadata id="m3-figure">{"name": "s14-11-problem-graphene-cell", "source": "figs/S14/s14-11-problem-graphene-cell.py", "function": "problem_graphene_cell", "labels": ["fig:gia-problem-graphene-cell"], "sha256": "427be8672799c5a89fd100e9f91c19071570848576fab47fdc5d3079074b7963", "kind": "crystal", "alt": "A piece of a layer with rings of six. A rhomb is laid over it, with an atom at each of its four corners and one atom inside. One side is marked 246 pm, the angle 60 degrees, and one line between two atoms 142 pm."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-problem-graphene-cell", "source": "figs/S14/s14-11-problem-graphene-cell.py", "function": "problem_graphene_cell", "labels": ["fig:gia-problem-graphene-cell"], "sha256": "51c1c9b60c92b3b36e93aa44e30a846cccb2b4ffbbb695c5505bb6fd7fd8b34a", "kind": "crystal", "alt": "A piece of a layer with rings of six. A rhomb is laid over it, with an atom at each of its four corners and one atom inside. One side is marked 246 pm, the angle 60 degrees, and one line between two atoms 142 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s14-11-why-no-sio2-molecule from figs/S14/s14-11-why-no-sio2-molecule.py, function why_no_molecule; fig:gia-why-no-sio2-molecule -->
-<metadata id="m3-figure">{"name": "s14-11-why-no-sio2-molecule", "source": "figs/S14/s14-11-why-no-sio2-molecule.py", "function": "why_no_molecule", "labels": ["fig:gia-why-no-sio2-molecule"], "sha256": "a04f4b69e294a48f2588d228b406839ce0732ba7fa9755c6786dfd2d10bd6d45", "kind": "graph", "alt": "Four bars of energy in eV for one atom with its bonds. Carbon: the molecule with two double bonds 16.7, four single bonds 13.6. Silicon: the molecule with two double bonds 13.0, four single bonds in quartz 19.3."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-why-no-sio2-molecule", "source": "figs/S14/s14-11-why-no-sio2-molecule.py", "function": "why_no_molecule", "labels": ["fig:gia-why-no-sio2-molecule"], "sha256": "7b6a6a09528b042a84ad037eefad620eb85cc18f523867bd7f63083597540c9c", "kind": "graph", "alt": "Four bars of energy in eV for one atom with its bonds. Carbon: the molecule with two double bonds 16.7, four single bonds 13.6. Silicon: the molecule with two double bonds 13.0, four single bonds in quartz 19.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

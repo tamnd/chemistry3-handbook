@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.51pt" height="190.87pt" viewBox="0 0 297.51 190.87">
 <!-- figure s14-11-data-lab-carbon from figs/S14/s14-11-data-lab-carbon.py, function data_lab; fig:gia-data-lab -->
-<metadata id="m3-figure">{"name": "s14-11-data-lab-carbon", "source": "figs/S14/s14-11-data-lab-carbon.py", "function": "data_lab", "labels": ["fig:gia-data-lab"], "sha256": "a5f559b30dde3a9627f8d964c75a2bea0abf2610a7bfc0cc656e6b274e0e2df3", "kind": "graph", "alt": "Empty axes with a grid. Lower axis: length of the bond from 130 to 250 pm. Upright axis: hardness of Mohs from 0 to 10."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-data-lab-carbon", "source": "figs/S14/s14-11-data-lab-carbon.py", "function": "data_lab", "labels": ["fig:gia-data-lab"], "sha256": "f2b4f11c50f7c81099c39ec37db0620e8cb572de8f1e60000c56973717354766", "kind": "graph", "alt": "Empty axes with a grid. Lower axis: length of the bond from 130 to 250 pm. Upright axis: hardness of Mohs from 0 to 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

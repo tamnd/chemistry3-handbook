@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure s14-11-summary-one-element from figs/S14/s14-11-summary-one-element.py, function summary; fig:gia-summary -->
-<metadata id="m3-figure">{"name": "s14-11-summary-one-element", "source": "figs/S14/s14-11-summary-one-element.py", "function": "summary", "labels": ["fig:gia-summary"], "sha256": "08a15d931667fd58a7cf2c59c0833af1c84f7a08ab6726d185c74daa4aa8ab21", "kind": "map", "alt": "A map with two questions. Carbon at the top. First question, how many neighbours has each atom: 4 or 3. Second question, where does the net go. 4 neighbours, in space: diamond, hard, no current. 3 neighbours, in a plane: graphite, splits into sheets, conducts along them. 3 neighbours, round a ball: C60, a molecule, it dissolves. A small picture stands over each name."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-summary-one-element", "source": "figs/S14/s14-11-summary-one-element.py", "function": "summary", "labels": ["fig:gia-summary"], "sha256": "47f1d6483ef9bc8f8e96eaabc87e50016fb3a68950d6566069377210da8bb6d6", "kind": "map", "alt": "A map with two questions. Carbon at the top. First question, how many neighbours has each atom: 4 or 3. Second question, where does the net go. 4 neighbours, in space: diamond, hard, no current. 3 neighbours, in a plane: graphite, splits into sheets, conducts along them. 3 neighbours, round a ball: C60, a molecule, it dissolves. A small picture stands over each name."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

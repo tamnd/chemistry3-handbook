@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:gia-explain-soft
-Chi is right. Against An: an atom is neither soft nor hard, and the same atoms make diamond with its hardness of 10. Against Binh: a bond in graphite costs 4.95 eV, and a bond in diamond costs 3.71 eV. The length says the same, 142 pm against 154 pm. For Chi speak the 335 pm from layer to layer.
+Chi is right. Against An: an atom is neither soft nor hard, and the same atoms make diamond with its hardness of 10. Against Binh: a bond in graphite costs 4.95 eV, and a bond in diamond costs 3.70 eV. The length says the same, 142 pm against 154 pm. For Chi speak the 335 pm from layer to layer.
 :::
 
 ::: answer chk:gia-molecule-or-giant
@@ -27,7 +27,7 @@ Chi is right. Against An: an atom is neither soft nor hard, and the same atoms m
 :::
 
 ::: answer chk:gia-one-layer-at-last
-You could answer: "Perhaps, but this test cannot show it." The sum takes it that each fold halves each flake. In truth some flakes go over whole, some stay, and the print has holes. Also the pale grey is a mean of thick flakes and of tape without any. What is missing is a measurement of the thickness of one flake. Geim and Novoselov needed a plate with a skin of $\ce{SiO2}$, a microscope, and further instruments.
+You could answer: "Perhaps, but this test cannot show it." The sum takes it that each split halves each flake. In truth some flakes go over whole, some stay, and the print has holes. Also the pale grey is a mean of thick flakes and of tape without any. What is missing is a measurement of the thickness of one flake. Geim and Novoselov needed a plate with a skin of $\ce{SiO2}$, a microscope, and further instruments.
 :::
 
 ::: answer chk:gia-which-goes-together
@@ -166,7 +166,7 @@ The ratio is $4.83/0.26 = 19$. Did you compare with the bond C=O? This bond is e
 :::
 
 ::: answer exr:gia-silicon-carbide
-(a) $\ce{SiC}$, and each C has four Si neighbours. (b) Between 6.5 and 10. (c) 3.20 g/cm³. (d) No.
+(a) $\ce{SiC}$, and each C has four Si neighbours. (b) Between 6.5 and 10. (c) 3.19 g/cm³. (d) No.
 :::
 
 ::: solution exr:gia-silicon-carbide
@@ -188,7 +188,7 @@ $0.200/12.01 = 0.01665$ mol, and times $6.022 \times 10^{23}$ this is $1.00 \tim
 
 Each atom has four bonds, and each bond belongs to two atoms. So there are two bonds for each atom.
 
-The energy is $1.00 \times 10^{22} \times 7.43 \times 1.602 \times 10^{-19} = 1.19 \times 10^{4}$ J, or 11.9 kJ. This is as much as you need to heat 36 g of water from 20 °C to 100 °C, and the stone weighs only 0.2 g. If you got 23.9 kJ, you paid 7.43 eV for each bond instead of each atom.
+The energy is $1.00 \times 10^{22} \times 7.41 \times 1.602 \times 10^{-19} = 1.19 \times 10^{4}$ J, or 11.9 kJ. This is as much as you need to heat 36 g of water from 20 °C to 100 °C, and the stone weighs only 0.2 g. If you got 23.8 kJ, you paid 7.41 eV for each bond instead of each atom.
 :::
 
 ::: hint exr:gia-press-a-diamond

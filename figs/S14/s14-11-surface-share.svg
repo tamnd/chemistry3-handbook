@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.3pt" height="176.67pt" viewBox="0 0 291.3 176.67">
 <!-- figure s14-11-surface-share from figs/S14/s14-11-surface-share.py, function surface_share; fig:gia-surface-share -->
-<metadata id="m3-figure">{"name": "s14-11-surface-share", "source": "figs/S14/s14-11-surface-share.py", "function": "surface_share", "labels": ["fig:gia-surface-share"], "sha256": "636a8d74fc0c3abcc6926d6fd3c810572ef70a9062b7f2e7310935f2d12cd236", "kind": "graph", "alt": "A curve that falls from left to right. Lower axis: atoms on a side of the cube, from 2 to 1000, each large step ten times as many. Under it the width of the cube: 2.5 nm for 10 atoms, 25 nm for 100, 250 nm for 1000. Share on the surface: 87.5 in 100 for 4 atoms, 49 for 10, 6 for 100, 0.6 for 1000."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-surface-share", "source": "figs/S14/s14-11-surface-share.py", "function": "surface_share", "labels": ["fig:gia-surface-share"], "sha256": "d874aa1030fe0c6447a4f7531a29459ce0b850cda3a92c87cc47b1b1a9444aae", "kind": "graph", "alt": "A curve that falls from left to right. Lower axis: atoms on a side of the cube, from 2 to 1000, each large step ten times as many. Under it the width of the cube: 2.5 nm for 10 atoms, 25 nm for 100, 250 nm for 1000. Share on the surface: 87.5 in 100 for 4 atoms, 49 for 10, 6 for 100, 0.6 for 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure s14-11-fourth-electron from figs/S14/s14-11-fourth-electron.py, function fourth_electron; fig:gia-fourth-electron -->
-<metadata id="m3-figure">{"name": "s14-11-fourth-electron", "source": "figs/S14/s14-11-fourth-electron.py", "function": "fourth_electron", "labels": ["fig:gia-fourth-electron"], "sha256": "1fe8ccba662809d3f780d78ba86c3aa050ca730d00fe5f3d582a58c46bbc47a7", "kind": "particles", "alt": "Left, diamond: a dark atom with four neighbours, and an electron of its own in each of the four bonds. Right, graphite: a layer seen at an angle. The dark atom has three neighbours and an electron in each of the three bonds. Its fourth electron is in a pale cloud above and below the whole layer."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-fourth-electron", "source": "figs/S14/s14-11-fourth-electron.py", "function": "fourth_electron", "labels": ["fig:gia-fourth-electron"], "sha256": "83c7b033e58963a585d7ff2fff7d2173771344df70ef19d13b9e1bef6a7fc409", "kind": "particles", "alt": "Left, diamond: a dark atom with four neighbours, and an electron of its own in each of the four bonds. Right, graphite: a layer seen at an angle. The dark atom has three neighbours and an electron in each of the three bonds. Its fourth electron is in a pale cloud above and below the whole layer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

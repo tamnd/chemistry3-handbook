@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.43pt" height="151.27pt" viewBox="0 0 365.43 151.27">
 <!-- figure s14-11-chain-of-a-plastic from figs/S14/s14-11-chain-of-a-plastic.py, function chain_of_a_plastic; fig:gia-chain-of-a-plastic -->
-<metadata id="m3-figure">{"name": "s14-11-chain-of-a-plastic", "source": "figs/S14/s14-11-chain-of-a-plastic.py", "function": "chain_of_a_plastic", "labels": ["fig:gia-chain-of-a-plastic"], "sha256": "5d1bc0437551fed8bf65319451130831223cfcb247a655ce3b6dfd05ef376af0", "kind": "structure", "alt": "Three long zigzag chains of dark carbon atoms, one over the other, each carbon atom with two small white hydrogen atoms. Dots at both ends show that the chains go on. No line joins one chain to the next. A mark along a chain says strong, and a mark between two chains says weak."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-chain-of-a-plastic", "source": "figs/S14/s14-11-chain-of-a-plastic.py", "function": "chain_of_a_plastic", "labels": ["fig:gia-chain-of-a-plastic"], "sha256": "5fd78688ba011a8498b0b04e24781afecf660bd36cced5291c943527253392d3", "kind": "structure", "alt": "Three long zigzag chains of dark carbon atoms, one over the other, each carbon atom with two small white hydrogen atoms. Dots at both ends show that the chains go on. No line joins one chain to the next. A mark along a chain says strong, and a mark between two chains says weak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

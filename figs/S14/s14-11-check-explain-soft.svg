@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
 <!-- figure s14-11-check-explain-soft from figs/S14/s14-11-check-explain-soft.py, function check_explain; fig:gia-check-explain -->
-<metadata id="m3-figure">{"name": "s14-11-check-explain-soft", "source": "figs/S14/s14-11-check-explain-soft.py", "function": "check_explain", "labels": ["fig:gia-check-explain"], "sha256": "a9c864b08ce85d3228fe63e7800350e1e66cb03d57ad2fe07e2609e0c2631a19", "kind": "particles", "alt": "Three drawings. An: a ball that is pressed flat between two arrows. Binh: a ring of six balls in which two lines are torn. Chi: three layers seen from the edge, the upper one is pushed to the side, and all its lines are whole."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-check-explain-soft", "source": "figs/S14/s14-11-check-explain-soft.py", "function": "check_explain", "labels": ["fig:gia-check-explain"], "sha256": "c56790512fc21a7a7162bab61a4115f5fb0f0413e050be753d2dacc566143244", "kind": "particles", "alt": "Three drawings. An: a ball that is pressed flat between two arrows. Binh: a ring of six balls in which two lines are torn. Chi: three layers seen from the edge, the upper one is pushed to the side, and all its lines are whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

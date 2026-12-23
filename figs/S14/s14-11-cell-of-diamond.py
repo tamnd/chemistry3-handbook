@@ -17,7 +17,7 @@ def cell_of_diamond(c):
     inner = [i for i, q in enumerate(p) if all(0.1 < x < EDGE - 0.1 for x in q)]
     b = near(p, EDGE * 3 ** 0.5 / 4)
     assert (len(p), len(inner), len(b)) == (18, 4, 16)
-    v = View(1.5, 1.05, 1.17, az=18, el=16)
+    v = View(1.5, 1.05, 1.17, az=32, el=12)
     edges(c, v, (0, 0, 0), EDGE)
     paint(c, v, p, b, r=0.2, colour=PALE, colours={i: MARK for i in inner}, line=MARK, most=0.45)
     ph.dimension(c, v((0, 0, 0)), v((EDGE, 0, 0)), None, offset=-0.45)

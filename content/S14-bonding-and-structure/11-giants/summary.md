@@ -5,7 +5,7 @@ title: Summary
 You began with the price of a diamond and the question what you pay for. Now you can say it with two drawings and four numbers.
 
 - *A net without an end.* In a giant covalent structure shared pairs join all atoms of the solid. There is no molecule in it, and the formula is only a count (@def:gia-giant-covalent).
-- *Hard, and hard to melt.* To change such a solid you must open bonds. In diamond one bond costs 3.71 eV (@sec:gia-one-molecule-to-hold).
+- *Hard, and hard to melt.* To change such a solid you must open bonds. In diamond one bond costs 3.70 eV (@sec:gia-one-molecule-to-hold).
 - *Gas or stone.* Two double bonds hold carbon better than four single ones, so $\ce{CO2}$ is a molecule. For silicon it is the other way round, so $\ce{SiO2}$ is a net (@sec:gia-why-not-a-molecule).
 - *Two distances.* In graphite it is 142 pm along the layer and 335 pm to the next one. Strong bonds and a wide gap are in the same crystal (@sec:gia-two-distances).
 - *The fourth electron.* In diamond it sits in a bond. In graphite it belongs to the whole layer, and there it carries the current (@sec:gia-the-fourth-electron).

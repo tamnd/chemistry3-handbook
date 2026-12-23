@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s14-11-layers-of-graphite from figs/S14/s14-11-layers-of-graphite.py, function layers_of_graphite; fig:gia-layers-of-graphite -->
-<metadata id="m3-figure">{"name": "s14-11-layers-of-graphite", "source": "figs/S14/s14-11-layers-of-graphite.py", "function": "layers_of_graphite", "labels": ["fig:gia-layers-of-graphite"], "sha256": "19c9f5cbe2041be2aef1a56936f7956d40134be4a883d2cfde9c1a63cc29d948", "kind": "crystal", "alt": "Three flat layers of rings of six, one over the other, seen from the side and a little from above. A short mark in the lowest layer: 142 pm from atom to atom. A long mark between two layers: 335 pm to the next layer. No line joins two layers."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-layers-of-graphite", "source": "figs/S14/s14-11-layers-of-graphite.py", "function": "layers_of_graphite", "labels": ["fig:gia-layers-of-graphite"], "sha256": "453dbbf55f266632b29551c8b8ceb59f3f909267d8c37c339a2ea3b915b658d6", "kind": "crystal", "alt": "Three flat layers of rings of six, one over the other, seen from the side and a little from above. A short mark in the lowest layer: 142 pm from atom to atom. A long mark between two layers: 335 pm to the next layer. No line joins two layers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

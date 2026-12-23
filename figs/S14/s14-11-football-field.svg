@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure s14-11-football-field from figs/S14/s14-11-football-field.py, function football_field; fig:gia-football-field -->
-<metadata id="m3-figure">{"name": "s14-11-football-field", "source": "figs/S14/s14-11-football-field.py", "function": "football_field", "labels": ["fig:gia-football-field"], "sha256": "e5d4cfc700977ca28d778ac139d143c6a43a07dc0d0392069c44d57e676d5a40", "kind": "drawing", "alt": "Left: a football field seen at an angle, 105 m by 68 m, with a thin grey net over it, 5.4 g. Right: one sheet of paper, 5 g. Between them stands: as heavy as."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-football-field", "source": "figs/S14/s14-11-football-field.py", "function": "football_field", "labels": ["fig:gia-football-field"], "sha256": "ee01b70465d4d161ee20f0811080706c95ee9596d8350ed5a73eb6351e58302a", "kind": "drawing", "alt": "Left: a football field seen at an angle, 105 m by 68 m, with a thin grey net over it, 5.4 g. Right: one sheet of paper, 5 g. Between them stands: as heavy as."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

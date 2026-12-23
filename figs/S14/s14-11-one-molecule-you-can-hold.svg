@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s14-11-one-molecule-you-can-hold from figs/S14/s14-11-one-molecule-you-can-hold.py, function one_molecule; fig:gia-one-molecule -->
-<metadata id="m3-figure">{"name": "s14-11-one-molecule-you-can-hold", "source": "figs/S14/s14-11-one-molecule-you-can-hold.py", "function": "one_molecule", "labels": ["fig:gia-one-molecule"], "sha256": "a4560d678dd0132f4935103f8e9156297f69e4becda2c8574e03afd440464660", "kind": "particles", "alt": "Left: a crystal of small molecules of two atoms each. One molecule stands outside with an arrow, its place is empty, and no line is cut. Right: a net in which each atom has four lines. One atom stands outside with an arrow, and four cut lines end round its empty place."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-one-molecule-you-can-hold", "source": "figs/S14/s14-11-one-molecule-you-can-hold.py", "function": "one_molecule", "labels": ["fig:gia-one-molecule"], "sha256": "b39320960c0c4b46e99bf3c0fe224f53f0d6088016871e77d60878a5fa66d64a", "kind": "particles", "alt": "Left: a crystal of small molecules of two atoms each. One molecule stands outside with an arrow, its place is empty, and no line is cut. Right: a net in which each atom has four lines. One atom stands outside with an arrow, and four cut lines end round its empty place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

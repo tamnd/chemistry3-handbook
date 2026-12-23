@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure s14-11-quartz-and-dry-ice from figs/S14/s14-11-quartz-and-dry-ice.py, function quartz_and_dry_ice; fig:gia-quartz-and-dry-ice -->
-<metadata id="m3-figure">{"name": "s14-11-quartz-and-dry-ice", "source": "figs/S14/s14-11-quartz-and-dry-ice.py", "function": "quartz_and_dry_ice", "labels": ["fig:gia-quartz-and-dry-ice"], "sha256": "05e222345b7b14655f21164627a97390ab5dabbbd1cddcd8643d23f82a303114", "kind": "structure", "alt": "Two square cuts. Left: dry ice, nine separate molecules of one dark and two red balls, with free room between them. Right: quartz, a net of rings. Each large silicon ball has lines to red oxygen balls, each oxygen ball joins two silicon balls, and the lines go on to the frame."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-quartz-and-dry-ice", "source": "figs/S14/s14-11-quartz-and-dry-ice.py", "function": "quartz_and_dry_ice", "labels": ["fig:gia-quartz-and-dry-ice"], "sha256": "54a7242df699f756628d7c5b95c2f1ddb22e8c9296a46e598cc5eea92bfc508c", "kind": "structure", "alt": "Two square cuts. Left: dry ice, nine separate molecules of one dark and two red balls, with free room between them. Right: quartz, a net of rings. Each large silicon ball has lines to red oxygen balls, each oxygen ball joins two silicon balls, and the lines go on to the frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

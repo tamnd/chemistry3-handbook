@@ -15,7 +15,7 @@ Three layers of graphite, drawn to scale. The next layer lies more than twice as
 Now read the two distances. In the layer it is 142 pm from atom to atom. From one layer to the next it is 335 pm [@handbookgraphite]. That is 2.4 times as far. No shared pair reaches over 335 pm. The layers are held together only by the weak forces that also hold the molecules in dry ice.
 
 ::: misconception mis:gia-weak-bonds-in-graphite (Graphite is soft, so its bonds are weak)
-The bonds in graphite are *stronger* than those in diamond. They are shorter, 142 pm against 154 pm. To take graphite apart into atoms costs 7.43 eV for each atom [@wagman1968]. An atom with three neighbours has 1½ bonds to itself, so one bond costs 4.95 eV. In diamond it is 3.71 eV. When you write, you break hardly any of these bonds. You pull layers off each other, and between the layers there is no bond. @fig:gia-two-lines has the two kinds of holding side by side, and @sec:gia-two-distances has the lengths. We found no study that counts how many learners mix up the two.
+The bonds in graphite are *stronger* than those in diamond. They are shorter, 142 pm against 154 pm. To take graphite apart into atoms costs 7.43 eV for each atom [@wagman1968]. An atom with three neighbours has 1½ bonds to itself, so one bond costs 4.95 eV. In diamond it is 3.70 eV, from 7.41 eV for each atom. When you write, you break hardly any of these bonds. You pull layers off each other, and between the layers there is no bond. @fig:gia-two-lines has the two kinds of holding side by side, and @sec:gia-two-distances has the lengths. We found no study that counts how many learners mix up the two.
 :::
 
 ::: figure fig:gia-two-lines {fig=s14-11-misconception-weak-bonds-in-graphite width=1}

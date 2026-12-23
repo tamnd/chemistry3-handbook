@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s14-11-cut-the-cube from figs/S14/s14-11-cut-the-cube.py, function cut_the_cube; fig:gia-cut-the-cube -->
-<metadata id="m3-figure">{"name": "s14-11-cut-the-cube", "source": "figs/S14/s14-11-cut-the-cube.py", "function": "cut_the_cube", "labels": ["fig:gia-cut-the-cube"], "sha256": "8e0ca7497419f3d2d27343109c849c53221fbad626acd330837e5ce22e878e28", "kind": "crystal", "alt": "Cuts through the middle of three cubes of atoms. The first has 10 atoms on a side, with one row of dark atoms round many pale ones, 49 in 100 atoms of the cube are on its surface. The second has 6 atoms on a side, 70 in 100. The third has 4 atoms on a side, 88 in 100, and only four pale atoms are left in the cut."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-cut-the-cube", "source": "figs/S14/s14-11-cut-the-cube.py", "function": "cut_the_cube", "labels": ["fig:gia-cut-the-cube"], "sha256": "2f4f3be4f66ce5a384eb90914f0c9ff2338e51cd404c39862c7177100738a0e5", "kind": "crystal", "alt": "Cuts through the middle of three cubes of atoms. The first has 10 atoms on a side, with one row of dark atoms round many pale ones, 49 in 100 atoms of the cube are on its surface. The second has 6 atoms on a side, 70 in 100. The third has 4 atoms on a side, 88 in 100, and only four pale atoms are left in the cut."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

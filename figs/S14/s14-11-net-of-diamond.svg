@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s14-11-net-of-diamond from figs/S14/s14-11-net-of-diamond.py, function net_of_diamond; fig:gia-net-of-diamond -->
-<metadata id="m3-figure">{"name": "s14-11-net-of-diamond", "source": "figs/S14/s14-11-net-of-diamond.py", "function": "net_of_diamond", "labels": ["fig:gia-net-of-diamond"], "sha256": "f1b5c4814897caaf1fa102c973afaf5216b0f4beb75e130d39431243975272e9", "kind": "crystal", "alt": "Three steps from left to right. One dark atom with four short lines. The same atom with its four neighbours in the corners of a tetrahedron, each with three short lines. The same net with 17 atoms, and 36 short lines at its edge."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-net-of-diamond", "source": "figs/S14/s14-11-net-of-diamond.py", "function": "net_of_diamond", "labels": ["fig:gia-net-of-diamond"], "sha256": "6662aa4c68dd0faeb18ca76e936428733ca6215170224ccd0d0a5e175553a1eb", "kind": "crystal", "alt": "Three steps from left to right. One dark atom with four short lines. The same atom with its four neighbours in the corners of a tetrahedron, each with three short lines. The same net with 17 atoms, and 36 short lines at its edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

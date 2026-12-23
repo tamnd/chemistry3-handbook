@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s14-11-problem-three-nets from figs/S14/s14-11-problem-three-nets.py, function problem_three_nets; fig:gia-problem-three-nets -->
-<metadata id="m3-figure">{"name": "s14-11-problem-three-nets", "source": "figs/S14/s14-11-problem-three-nets.py", "function": "problem_three_nets", "labels": ["fig:gia-problem-three-nets"], "sha256": "c647103364f7df2b5d1162527f323460ee9df7e58e55bdcba02069418e91509d", "kind": "structure", "alt": "Three cuts, A, B and C. A: dark balls in rows and columns, each with four lines to the next dark balls. B: dark balls in rings of six, each with three lines. C: dark balls in rows and columns, each with four lines, and a light ball sits on each line between two dark ones. In all three the lines go on to the frame."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-problem-three-nets", "source": "figs/S14/s14-11-problem-three-nets.py", "function": "problem_three_nets", "labels": ["fig:gia-problem-three-nets"], "sha256": "e0995650b5d041ea87219faff7ad3a1e9d51dc8375afc19654371f4c8674db28", "kind": "structure", "alt": "Three cuts, A, B and C. A: dark balls in rows and columns, each with four lines to the next dark balls. B: dark balls in rings of six, each with three lines. C: dark balls in rows and columns, each with four lines, and a light ball sits on each line between two dark ones. In all three the lines go on to the frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

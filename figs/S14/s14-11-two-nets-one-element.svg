@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure s14-11-two-nets-one-element from figs/S14/s14-11-two-nets-one-element.py, function two_nets; fig:gia-two-nets -->
-<metadata id="m3-figure">{"name": "s14-11-two-nets-one-element", "source": "figs/S14/s14-11-two-nets-one-element.py", "function": "two_nets", "labels": ["fig:gia-two-nets"], "sha256": "a2ccef54efd35a47df7d4c0255199b3d0b0beeaad9ea04e86637027f29c8b9c9", "kind": "crystal", "alt": "Left: a block of diamond, a net in which each atom has four neighbours in all directions, with no free gap. Right: a piece of graphite at the same scale, three flat layers with wide gaps between them."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-two-nets-one-element", "source": "figs/S14/s14-11-two-nets-one-element.py", "function": "two_nets", "labels": ["fig:gia-two-nets"], "sha256": "43e6d87779473229e92b00c1a218f1d880a165a3acd0cc627212073596ff0224", "kind": "crystal", "alt": "Left: a block of diamond, a net in which each atom has four neighbours in all directions, with no free gap. Right: a piece of graphite at the same scale, three flat layers with wide gaps between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

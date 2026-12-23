@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure s14-11-pencil-on-paper from figs/S14/s14-11-pencil-on-paper.py, function pencil_on_paper; fig:gia-pencil-on-paper -->
-<metadata id="m3-figure">{"name": "s14-11-pencil-on-paper", "source": "figs/S14/s14-11-pencil-on-paper.py", "function": "pencil_on_paper", "labels": ["fig:gia-pencil-on-paper"], "sha256": "e4354c3e143e811164c093d0ba5d62a70c70b2c1491d89de66d39c974c7ca071", "kind": "particles", "alt": "The tip of a pencil from the side, over a rough row of pale round fibres. An arrow shows that it moves to the right. Behind it small dark piles of plates lie on the tops of the fibres. In front of it the fibres are free."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-pencil-on-paper", "source": "figs/S14/s14-11-pencil-on-paper.py", "function": "pencil_on_paper", "labels": ["fig:gia-pencil-on-paper"], "sha256": "e9a5e3a0f5b1d1e56d161144381519330598515fbe80fb6059a701d9d4c918c6", "kind": "particles", "alt": "The tip of a pencil from the side, over a rough row of pale round fibres. An arrow shows that it moves to the right. Behind it small dark piles of plates lie on the tops of the fibres. In front of it the fibres are free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
