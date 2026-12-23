@@ -27,7 +27,7 @@ The fresh slice is on the left. The dry slice is on the right.
 The dry slice is lighter. The water that went into the air is missing in it.
 
 ::: note {for=parents}
-Ask: Where did the water go? Do not say: It got old. Whole grapes and raisins are not for a small brother or sister, because they can stop the breath. The days and the sizes in these pictures belong to the story, and nobody measured them.
+Ask: Where did the water go? Do not say: It got old. The grape on the plate is a story and not a thing to try. Do not let a grape or a raisin lie where a small child can reach it. Whole grapes and raisins are not for a small brother or sister, because they can stop the breath. The days and the sizes in these pictures belong to the story, and nobody measured them.
 :::
 
 ::: check chk:dry-it-out

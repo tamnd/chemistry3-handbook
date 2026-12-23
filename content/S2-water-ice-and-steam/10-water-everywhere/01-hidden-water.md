@@ -27,7 +27,7 @@ Under a lens this stone has small holes. Water is in them.
 Point to a thing in the room. Say: much water, or little water.
 
 ::: note {for=parents}
-Ask: Why is a cut apple wet? Do not say: It is juice and not water. Juice is mostly water, with sugar and other things in it. The blue spoons are a sign, because the water is everywhere in the apple and not in one part of it. This page is for looking, so nobody has to cut or squeeze a thing.
+Ask: Why is a cut apple wet? Do not say: It is juice and not water. Juice is mostly water, with sugar and other things in it. The blue spoons are a sign, because the water is everywhere in the apple and not in one part of it. This page is for looking, so nobody has to cut or squeeze a thing. A lens never goes into the Sun, because it can burn eyes and paper.
 :::
 
 ::: check chk:hidden-water

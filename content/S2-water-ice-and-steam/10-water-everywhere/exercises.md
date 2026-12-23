@@ -3,7 +3,7 @@ title: Problems
 ---
 
 ::: note {for=parents}
-A problem with one star needs one idea. A problem with two stars needs two. No problem needs a new test at home. No child needs to put a grape, a raisin or a slice into the mouth for an answer.
+A problem with one star needs one idea. A problem with two stars needs two. No problem needs a new test at home. No child needs to put a grape, a raisin, a plum or a slice into the mouth for an answer.
 :::
 
 ::: exercise exr:wtr-pairs {level=1 kind=context}

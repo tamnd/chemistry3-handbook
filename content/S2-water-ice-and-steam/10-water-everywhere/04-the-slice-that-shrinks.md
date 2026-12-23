@@ -14,7 +14,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 
 - **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here before you start: ______. A child who chokes or cannot breathe needs the emergency number at once [@poisoncontrolfirstaid2026].
 - **Nobody eats the slices,** not on the first day and not on the last, because they lie open for days and can spoil, and because a piece can stop the breath.
-- **When a child over one year chokes:** if it coughs loudly, let it cough and stay with it. If the cough is silent or it cannot breathe in, shout for help. Give up to five back blows between the shoulder blades, then up to five abdominal thrusts, and go on in turn until the object is out. Do not poke into the mouth with a finger. If it does not come out, call the emergency number and go on. A doctor looks at the child afterwards too [@nhschoking2026].
+- **When a child over one year chokes:** if it coughs loudly, let it cough and stay with it. If the cough is silent or it cannot breathe in, shout for help. Give up to five back blows between the shoulder blades, then up to five abdominal thrusts, and go on in turn until the object is out. Do not poke into the mouth with a finger. If it does not come out, call the emergency number and go on. When the child is not conscious, lay it on a firm flat place, call at once and start resuscitation. A doctor looks at the child afterwards too [@nhschoking2026].
 - **Stay:** you are in arm's reach each time the child touches a slice. No child under six is in the room then.
 - **The knife:** cut the slices and take out the core before the child comes. Then wash the knife and put it away, because the child must not reach it.
 - **Allergy:** a person with an allergy to apple does not touch the slices.
@@ -39,7 +39,7 @@ The grown-up has cut. You draw the lines.
 
 3. The grown-up lays baking paper on the rack and the slices on it. Kitchen paper goes over them.
 4. Wash your hands.
-5. Look once a day with the grown-up. The grown-up turns the slices over.
+5. Look once a day with the grown-up. The grown-up takes the rack down and turns the slices over.
 6. After five sleeps lay each slice back on its line. Look at the gap.
 
 ::: figure fig:wtr-lab-slices-steps-2 {fig=s2-10-lab-slices-steps-2 width=1}
