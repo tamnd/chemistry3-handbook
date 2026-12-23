@@ -51,6 +51,6 @@ Do your own work first.
 
 ## Change one thing
 
-- The file `extract/count.csv` counts all 20 016 substances of the open collection in steps of 2 °C. How many melt from 156 up to 162 °C? We count 506. So how much does "it melts like salicylic acid" say?
+- The file `extract/count.csv` counts all 20,016 substances of the open collection in steps of 2 °C. How many melt from 156 up to 162 °C? We count 506. So how much does "it melts like salicylic acid" say?
 - Leave out each value that you believe to be a copy. How many are left for benzoic acid, and does the middle move?
 - Take the melting point of ice from three sources, a school book, a web page and the label of a thermometer. Why do they agree so well?

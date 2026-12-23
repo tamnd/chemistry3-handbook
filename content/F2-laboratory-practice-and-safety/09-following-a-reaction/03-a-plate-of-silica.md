@@ -65,7 +65,7 @@ One microlitre is one millionth of a litre, so the spot holds
 $$ \qty{10}{g/L} \times \qty{1e-6}{L} = \qty{1e-5}{g} = \qty{10}{µg}. $$
 Of the 2 g this is
 $$ \frac{\qty{1e-5}{g}}{\qty{2}{g}} = 5 \times 10^{-6}, $$
-one part in 200 000. If one gram of the solid fills about 0.8 cm³, the 10 µg are a cube with an edge of 0.2 mm. You could test it a hundred times and still have 99.95 percent of your product.
+one part in 200,000. If one gram of the solid fills about 0.8 cm³, the 10 µg are a cube with an edge of 0.2 mm. You could test it a hundred times and still have 99.95 percent of your product.
 :::
 
 @fig:tlc-sample-of-a-pin puts the two amounts side by side.
