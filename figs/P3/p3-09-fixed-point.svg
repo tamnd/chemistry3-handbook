@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="212.47pt" viewBox="0 0 302.5 212.47">
 <!-- figure p3-09-fixed-point from figs/P3/p3-09-fixed-point.py, function cell; fig:ice-cell -->
-<metadata id="m3-figure">{"name": "p3-09-fixed-point", "source": "figs/P3/p3-09-fixed-point.py", "function": "cell", "labels": ["fig:ice-cell"], "sha256": "73fe662344579fd974ee8e97e145de8dbfc562fdd2443d58bf15b80ad0f51c90", "kind": "apparatus", "alt": "A sealed glass cylinder with a tube that goes in from above. Water fills most of it, a coat of ice sits round the tube, and vapour stands above the water. A thermometer is in the tube. It shows 273.16 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-fixed-point", "source": "figs/P3/p3-09-fixed-point.py", "function": "cell", "labels": ["fig:ice-cell"], "sha256": "53880e400f32012f16b3e5143087cb8957929185005afa7e01bcd35e76004bfe", "kind": "apparatus", "alt": "A sealed glass cylinder with a tube that goes in from above. Water fills most of it, a coat of ice sits round the tube, and vapour stands above the water. A thermometer is in the tube. It shows 273.16 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

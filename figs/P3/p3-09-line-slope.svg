@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.11pt" height="219.67pt" viewBox="0 0 366.11 219.67">
 <!-- figure p3-09-line-slope from figs/P3/p3-09-line-slope.py, function slopes; fig:ice-slope-moves -->
-<metadata id="m3-figure">{"name": "p3-09-line-slope", "source": "figs/P3/p3-09-line-slope.py", "function": "slopes", "labels": ["fig:ice-slope-moves"], "sha256": "365fbe2a53a2114d89f60cab35f3ff852c07591298de1c7a8df7200d2b96c1d5", "kind": "graph", "alt": "Pressure against temperature, both counted from the start of each line. Ice to water leans steeply to the left, ammonium nitrate less steeply to the left, an organic solid to the right, and water to steam is flat on this scale."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-line-slope", "source": "figs/P3/p3-09-line-slope.py", "function": "slopes", "labels": ["fig:ice-slope-moves"], "sha256": "8e38c0c04fb90fd623932aa41f33fa5c2e4abe57bac3222697162056484bccf7", "kind": "graph", "alt": "Pressure against temperature, both counted from the start of each line. Ice to water leans steeply to the left, ammonium nitrate less steeply to the left, an organic solid to the right, and water to steam is flat on this scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

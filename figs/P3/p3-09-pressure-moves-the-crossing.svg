@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.16pt" viewBox="0 0 378.1 234.16">
 <!-- figure p3-09-pressure-moves-the-crossing from figs/P3/p3-09-pressure-moves-the-crossing.py, function crossing; fig:ice-moved-crossing -->
-<metadata id="m3-figure">{"name": "p3-09-pressure-moves-the-crossing", "source": "figs/P3/p3-09-pressure-moves-the-crossing.py", "function": "crossing", "labels": ["fig:ice-moved-crossing"], "sha256": "4d34a676a38b2973af4abfdaa411ee5a5019616be414738a0f33f77adb9bfe11", "kind": "graph", "alt": "Two pairs of lines from minus 3 to plus 1.5 degrees. At 1 bar the flat line of water is at zero and the line of ice climbs through it at 0 degrees. At 200 bar water lies at 359 and ice climbs through it at minus 1.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-pressure-moves-the-crossing", "source": "figs/P3/p3-09-pressure-moves-the-crossing.py", "function": "crossing", "labels": ["fig:ice-moved-crossing"], "sha256": "17bcbedd54834ce6c68e5d02bbf19d86378da62507424ad51c23ca1e124c483b", "kind": "graph", "alt": "Two pairs of lines from minus 3 to plus 1.5 degrees. At 1 bar the flat line of water is at zero and the line of ice climbs through it at 0 degrees. At 200 bar water lies at 359 and ice climbs through it at minus 1.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="148.24pt" viewBox="0 0 378.07 148.24">
 <!-- figure p3-09-three-views-boiling from figs/P3/p3-09-three-views-boiling.py, function views; fig:ice-three-views -->
-<metadata id="m3-figure">{"name": "p3-09-three-views-boiling", "source": "figs/P3/p3-09-three-views-boiling.py", "function": "views", "labels": ["fig:ice-three-views"], "sha256": "3ca0b160e2dfec76a93f2fe9e162b5a1ec59200e4d0855a271c8ebb58da2f4ef", "kind": "three-views", "alt": "Three views. What you see: a closed syringe with its tip up, water with bubbles in it, and an empty looking space above. What the particles do: crowded water molecules, and in the middle a round space with a few water molecules that fly about. What the symbols say: the vapour pressure at 50 degrees is 0.124 bar, and the pressure outside is 0.124 bar."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-three-views-boiling", "source": "figs/P3/p3-09-three-views-boiling.py", "function": "views", "labels": ["fig:ice-three-views"], "sha256": "eea2b9e74a0e12995a4347518672b86a5f451cd66b5c3813ba17b975f3ad2b40", "kind": "three-views", "alt": "Three views. What you see: a closed syringe with its tip up, water with bubbles in it, and an empty looking space above. What the particles do: crowded water molecules, and in the middle a round space with a few water molecules that fly about. What the symbols say: the vapour pressure at 50 degrees is 0.124 bar, and the pressure outside is 0.124 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

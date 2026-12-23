@@ -21,7 +21,7 @@ So **water boils where its vapour pressure is equal to the pressure outside.** T
 @fig:ice-flask-cold has a scene that looks wrong at first. Cold makes the water boil. The cold water takes away the pressure and not the heat of the liquid, and the pressure outside a bubble is half of the story.
 
 ::: figure fig:ice-flask-cold {fig=p3-09-boil-by-cold width=1}
-A demonstration for a trained person behind a screen, and not for you: a closed flask can break inward. Water boiled in the flask until the steam had pushed the air out. Then the flask was closed and taken from the heat. Cold water on its top turns the steam there into liquid, the pressure falls, and the water boils again.
+A demonstration for a trained person behind a screen, and not for you: a closed flask can break inward, and one that is heated while it is closed can burst. Water boiled in the open flask until the steam had pushed the air out. The flask was taken from the heat first, and closed after that. Cold water on its top turns the steam there into liquid, the pressure falls, and the water boils again.
 :::
 
 ## From a slope to a formula {#sec:ice-cc}

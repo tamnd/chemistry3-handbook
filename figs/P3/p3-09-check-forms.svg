@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="169.27pt" viewBox="0 0 302.5 169.27">
 <!-- figure p3-09-check-forms from figs/P3/p3-09-check-forms.py, function table; fig:ice-check-forms -->
-<metadata id="m3-figure">{"name": "p3-09-check-forms", "source": "figs/P3/p3-09-check-forms.py", "function": "table", "labels": ["fig:ice-check-forms"], "sha256": "a43981629082d0306a9364d70416978f8ed23aa5d7d133f99083b13308cc58f8", "kind": "graph", "alt": "A table with the columns: in its own field, a lower form exists, can change by itself. Row A: yes, no, gap. Row B: no, gap, yes. Row C: gap, yes, no. Row D: yes, no, yes."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-check-forms", "source": "figs/P3/p3-09-check-forms.py", "function": "table", "labels": ["fig:ice-check-forms"], "sha256": "aaf39f2f44babda5e283347bef9d4e406b1952b8cd4db028045cedc44fac0026", "kind": "graph", "alt": "A table with the columns: in its own field, a lower form exists, can change by itself. Row A: yes, no, gap. Row B: no, gap, yes. Row C: gap, yes, no. Row D: yes, no, yes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

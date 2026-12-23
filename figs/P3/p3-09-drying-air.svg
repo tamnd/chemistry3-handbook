@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p3-09-drying-air from figs/P3/p3-09-drying-air.py, function dew; fig:ice-dew -->
-<metadata id="m3-figure">{"name": "p3-09-drying-air", "source": "figs/P3/p3-09-drying-air.py", "function": "dew", "labels": ["fig:ice-dew"], "sha256": "0366c26a81048fe622e0cfbb54617b8fa4d72c28dd1d9cf85dd4b6a0547446aa", "kind": "graph", "alt": "The vapour line of water from 5 to 35 degrees. A walk starts at 25 degrees and 0.0190 bar below the line and goes left at the same pressure until it meets the line at 16.7 degrees, the dew point."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-drying-air", "source": "figs/P3/p3-09-drying-air.py", "function": "dew", "labels": ["fig:ice-dew"], "sha256": "5da5577ac7686b3a5ec578e2a5f2bfcb4a64c9e8ac6bfd723746c1856136468b", "kind": "graph", "alt": "The vapour line of water from 5 to 35 degrees. A walk starts at 25 degrees and 0.0190 bar below the line and goes left at the same pressure until it meets the line at 16.7 degrees, the dew point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

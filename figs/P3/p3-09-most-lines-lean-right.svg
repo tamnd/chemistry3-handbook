@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.13pt" height="219.67pt" viewBox="0 0 364.13 219.67">
 <!-- figure p3-09-most-lines-lean-right from figs/P3/p3-09-most-lines-lean-right.py, function lean; fig:ice-lean -->
-<metadata id="m3-figure">{"name": "p3-09-most-lines-lean-right", "source": "figs/P3/p3-09-most-lines-lean-right.py", "function": "lean", "labels": ["fig:ice-lean"], "sha256": "0508d06850249a6c9b7af06664a4f50c91be1025700b734b5ccc9508b21feaef", "kind": "graph", "alt": "Nine bars. Seven go to the right, from monoclinic sulfur with 0.024 to camphor with 0.13 kelvin for one atmosphere. Two go to the left: ice with 0.0075 and ammonium nitrate with 0.0148."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-most-lines-lean-right", "source": "figs/P3/p3-09-most-lines-lean-right.py", "function": "lean", "labels": ["fig:ice-lean"], "sha256": "d2e206a9d2a9ee9801583de78bd76e54b003f9150a9d3a1ffd04812b3eed0615", "kind": "graph", "alt": "Nine bars. Seven go to the right, from monoclinic sulfur with 0.024 to camphor with 0.13 kelvin for one atmosphere. Two go to the left: ice with 0.0075 and ammonium nitrate with 0.0148."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

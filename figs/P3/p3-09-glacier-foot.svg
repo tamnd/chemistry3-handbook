@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p3-09-glacier-foot from figs/P3/p3-09-glacier-foot.py, function glacier; fig:ice-glacier -->
-<metadata id="m3-figure">{"name": "p3-09-glacier-foot", "source": "figs/P3/p3-09-glacier-foot.py", "function": "glacier", "labels": ["fig:ice-glacier"], "sha256": "6459ca70364d10fa5fdb7033c669ecf509ed0cebb14225e37520e9858b0bcfe7", "kind": "drawing", "alt": "A thick body of ice on rock, with an arrow of 2000 metres from top to foot. At the foot a thin layer of water. There the pressure is 18.0 megapascals and the melting point minus 1.3 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-glacier-foot", "source": "figs/P3/p3-09-glacier-foot.py", "function": "glacier", "labels": ["fig:ice-glacier"], "sha256": "69a006667fe5e7ff2335aa1f34d99c1af15e7415f4628b05052a2795003ebde2", "kind": "drawing", "alt": "A thick body of ice on rock, with an arrow of 2000 metres from top to foot. At the foot a thin layer of water. There the pressure is 18.0 megapascals and the melting point minus 1.3 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p3-09-diamond-and-graphite from figs/P3/p3-09-diamond-and-graphite.py, function carbon; fig:ice-diamond -->
-<metadata id="m3-figure">{"name": "p3-09-diamond-and-graphite", "source": "figs/P3/p3-09-diamond-and-graphite.py", "function": "carbon", "labels": ["fig:ice-diamond"], "sha256": "deea931706c6458f3b9ff8b85524f48637b33b7374d6e212a1efbf060db50fab", "kind": "graph", "alt": "Three parallel lines that fall with the pressure. They cross zero at 1.5 gigapascals for 298 kelvin, at 3.1 for 1000 kelvin and at 4.4 for 1500 kelvin. Over zero graphite is lower, under zero diamond is lower."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-diamond-and-graphite", "source": "figs/P3/p3-09-diamond-and-graphite.py", "function": "carbon", "labels": ["fig:ice-diamond"], "sha256": "7b57549f11a7261a96cf5ad81c54d32db002caf5e63c138efa37f4f99ddd55b8", "kind": "graph", "alt": "Three parallel lines that fall with the pressure. They cross zero at 1.5 gigapascals for 298 kelvin, at 3.1 for 1000 kelvin and at 4.4 for 1500 kelvin. Over zero graphite is lower, under zero diamond is lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -290,12 +290,12 @@
 <use xlink:href="#glyph-1-9" x="142.265" y="116.113"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-25" x="226.03" y="179.883"/>
-<use xlink:href="#glyph-1-26" x="230.189" y="179.883"/>
-<use xlink:href="#glyph-1-27" x="234.349" y="179.883"/>
+<use xlink:href="#glyph-1-25" x="217.744" y="179.883"/>
+<use xlink:href="#glyph-1-26" x="221.903" y="179.883"/>
+<use xlink:href="#glyph-1-27" x="226.063" y="179.883"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-28" x="240.744" y="179.883"/>
+<use xlink:href="#glyph-1-28" x="232.459" y="179.883"/>
 </g>
 <g fill="#86198f">
 <use xlink:href="#glyph-1-29" x="196.656" y="116.113"/>

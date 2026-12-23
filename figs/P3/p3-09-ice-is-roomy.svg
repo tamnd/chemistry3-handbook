@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="190.87pt" viewBox="0 0 302.5 190.87">
 <!-- figure p3-09-ice-is-roomy from figs/P3/p3-09-ice-is-roomy.py, function roomy; fig:ice-roomy -->
-<metadata id="m3-figure">{"name": "p3-09-ice-is-roomy", "source": "figs/P3/p3-09-ice-is-roomy.py", "function": "roomy", "labels": ["fig:ice-roomy"], "sha256": "2218129786ab88d0fa99b66a306f6ed4c8ffefa18a22fc9fa4bd3aaacb89732f", "kind": "crystal", "alt": "Left: rings of six oxygen atoms with a hydrogen atom on each line between them, and an open channel in the middle of each ring. Right: two columns, 19.65 cubic centimetres for a mole of ice and 18.02 for a mole of water."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-ice-is-roomy", "source": "figs/P3/p3-09-ice-is-roomy.py", "function": "roomy", "labels": ["fig:ice-roomy"], "sha256": "52456fda64728038a44af4ef3b5acdf881121c626d0d271c486ef1a85685d3e1", "kind": "crystal", "alt": "Left: rings of six oxygen atoms with a hydrogen atom on each line between them, and an open channel in the middle of each ring. Right: two columns, 19.65 cubic centimetres for a mole of ice and 18.02 for a mole of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure p3-09-mu-lines-of-water from figs/P3/p3-09-mu-lines-of-water.py, function lines; fig:ice-mu-lines -->
-<metadata id="m3-figure">{"name": "p3-09-mu-lines-of-water", "source": "figs/P3/p3-09-mu-lines-of-water.py", "function": "lines", "labels": ["fig:ice-mu-lines"], "sha256": "e39d74c4dbd207e11978149769a729f2a5c34300c0728c4e7d85f96446e55c3e", "kind": "graph", "alt": "Two graphs. Upper one: chemical potential against temperature from 200 to 430 kelvin. All three lines fall. Ice is lowest up to 0 degrees, water from 0 to 100 degrees, steam above, and steam is steepest. Lower one: the potential of ice minus that of water from minus 20 to plus 20 degrees, a line that climbs through zero at 0 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-mu-lines-of-water", "source": "figs/P3/p3-09-mu-lines-of-water.py", "function": "lines", "labels": ["fig:ice-mu-lines"], "sha256": "bbf7aa25aa9a3a3b8e4dd28c059396a7b071f11a99b80780064780cea5096109", "kind": "graph", "alt": "Two graphs. Upper one: chemical potential against temperature from 200 to 430 kelvin. All three lines fall. Ice is lowest up to 0 degrees, water from 0 to 100 degrees, steam above, and steam is steepest. Lower one: the potential of ice minus that of water from minus 20 to plus 20 degrees, a line that climbs through zero at 0 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

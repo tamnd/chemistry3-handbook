@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p3-09-misconception-bubbles-are-air from figs/P3/p3-09-misconception-bubbles-are-air.py, function bubbles; fig:ice-bubble -->
-<metadata id="m3-figure">{"name": "p3-09-misconception-bubbles-are-air", "source": "figs/P3/p3-09-misconception-bubbles-are-air.py", "function": "bubbles", "labels": ["fig:ice-bubble"], "sha256": "4786815152683daf2b041d949e4bc390505a5cc87932d6cb63d2372682ceabff", "kind": "particles", "alt": "Left: a small bubble in warm water, with six pairs of blue balls, the molecules of air, and one water molecule. Right: a large bubble in boiling water, with only water molecules, far apart. The molecules of the liquid around both are the same, close together."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-misconception-bubbles-are-air", "source": "figs/P3/p3-09-misconception-bubbles-are-air.py", "function": "bubbles", "labels": ["fig:ice-bubble"], "sha256": "3a8ea215ee4e651fdec21e6ed0677e2500a52b0b93214a286b09d3eb9271cbc5", "kind": "particles", "alt": "Left: a small bubble in warm water, with six pairs of blue balls, the molecules of air, and one water molecule. Right: a large bubble in boiling water, with only water molecules, far apart. The molecules of the liquid around both are the same, close together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

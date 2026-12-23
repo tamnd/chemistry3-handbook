@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p3-09-sulfur-four-corners from figs/P3/p3-09-sulfur-four-corners.py, function sulfur; fig:ice-sulfur -->
-<metadata id="m3-figure">{"name": "p3-09-sulfur-four-corners", "source": "figs/P3/p3-09-sulfur-four-corners.py", "function": "sulfur", "labels": ["fig:ice-sulfur"], "sha256": "312f137393e931d0cd749b410db24991bba83a87b06c82ae5f3641c08aa8eaad", "kind": "phase-map", "alt": "Pressure against temperature from 80 to 180 degrees. Two lines start at the bottom at 95.5 and 120 degrees, lean to the right and meet at 151 degrees and 1288 atmospheres. Between them is the narrow field of monoclinic sulfur. Rhombic sulfur is at the left, liquid at the right. A dotted line from an open circle at 114.5 degrees goes to the same corner."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-sulfur-four-corners", "source": "figs/P3/p3-09-sulfur-four-corners.py", "function": "sulfur", "labels": ["fig:ice-sulfur"], "sha256": "93bb9f5e49ab9a35c2693513d635d9747439b0b32251ce299c4db696cdbd6bad", "kind": "phase-map", "alt": "Pressure against temperature from 80 to 180 degrees. Two lines start at the bottom at 95.5 and 120 degrees, lean to the right and meet at 151 degrees and 1288 atmospheres. Between them is the narrow field of monoclinic sulfur. Rhombic sulfur is at the left, liquid at the right. A dotted line from an open circle at 114.5 degrees goes to the same corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

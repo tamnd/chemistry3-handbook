@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p3-09-count-freedoms from figs/P3/p3-09-count-freedoms.py, function count; fig:ice-count -->
-<metadata id="m3-figure">{"name": "p3-09-count-freedoms", "source": "figs/P3/p3-09-count-freedoms.py", "function": "count", "labels": ["fig:ice-count"], "sha256": "1f6469b65c51824a32e91e381c06c25f7e4999df33df0c326edb3950b717e895", "kind": "graph", "alt": "Six rows with components, phases and circles for the unknowns. Conditions cross circles out. Left over are 2 for vapour, 1 for ice and water, 0 for ice, water and vapour, 3 for salt water, 2 for salt water and ice, and 1 for the lime kiln."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-count-freedoms", "source": "figs/P3/p3-09-count-freedoms.py", "function": "count", "labels": ["fig:ice-count"], "sha256": "ba1afd2e9ccbd7480b831ed3729b873c1e3f6c3eead748d1a3a8e359d91c911f", "kind": "graph", "alt": "Six rows with components, phases and circles for the unknowns. Conditions cross circles out. Left over are 2 for vapour, 1 for ice and water, 0 for ice, water and vapour, 3 for salt water, 2 for salt water and ice, and 1 for the lime kiln."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -31,7 +31,7 @@ def waits(c):
     for name, col, hollow in (("water", WATER, True), ("ice", ICE, False)):
         for p in OLD[name]:
             dot(c, f(*p), col, 0.09, hollow)
-    words(c, *f(-12.4, 2.55), "cold water", WATER, pos="left")
+    words(c, *f(-15.3, 1.95), "cold water", WATER, pos="left")
     words(c, *f(-8.6, 1.75), "ice", ICE, pos="right")
     # the closed box with the two dishes
     c.path([(2.1, 4.35), (7.0, 4.35), (7.0, 7.0), (2.1, 7.0)], closed=True, fill="white", color="ink", width=1.4)

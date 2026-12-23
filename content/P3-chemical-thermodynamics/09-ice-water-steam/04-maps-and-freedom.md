@@ -34,7 +34,9 @@ The line of vapour ends too, at the critical point, 647.10 K and 220.6 bar. The 
 
 ## Three maps {#sec:ice-three-maps}
 
-The same picture for carbon dioxide has one surprise, and it is a number. Its triple point lies at 216.58 K and 5.185 bar [@nistphase2026]. The air presses with only 1 bar. So at our pressure no temperature exists at which liquid carbon dioxide is the lowest phase. A block of dry ice goes from solid to gas, at −78.4 °C, and leaves no puddle (@fig:ice-dry-ice). That is called *sublimation*, and @eq:ice-clapeyron holds for its line too. Frost goes the same way on a cold and dry winter day. The vapour of water in that air has less than 0.0061 bar, so the frost cannot turn into a liquid first.
+The same picture for carbon dioxide has one surprise, and it is a number. Its triple point lies at 216.58 K and 5.185 bar [@nistphase2026]. The air presses with only 1 bar. So at our pressure no temperature exists at which liquid carbon dioxide is the lowest phase. A block of dry ice goes from solid to gas, at −78.4 °C, and leaves no puddle (@fig:ice-dry-ice). That is called *sublimation*, and @eq:ice-clapeyron holds for its line too. Dry ice comes into some homes with parcels of frozen food. Its cold hurts the skin, and its gas takes the place of the air in a small room or a car. In a closed vessel that is not made for it, the pressure climbs until the vessel bursts. Section 6.4 of F2 has more on this.
+
+Frost goes from solid to gas too, on a cold and dry winter day. The vapour of water in that air has less than 0.0061 bar, so the frost cannot turn into a liquid first.
 
 ::: figure fig:ice-dry-ice {fig=p3-09-dry-ice width=1}
 The corner of carbon dioxide lies above the pressure of the air. At 1 bar you go from solid to gas. In a closed steel bottle the pressure is higher, and there the carbon dioxide is liquid. Data: [@nistvapour2026; @nistphase2026].

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="212.47pt" viewBox="0 0 302.5 212.47">
 <!-- figure p3-09-check-freedom from figs/P3/p3-09-check-freedom.py, function places; fig:ice-check-freedom -->
-<metadata id="m3-figure">{"name": "p3-09-check-freedom", "source": "figs/P3/p3-09-check-freedom.py", "function": "places", "labels": ["fig:ice-check-freedom"], "sha256": "b5a25f7d32539c8eb8f161146e638cae57a9365c6e42c26c0aff9b6adad039d6", "kind": "phase-map", "alt": "A map with three lines that meet at C. The melting line goes up from C and leans to the right. A stands in the field at the left, B on the melting line, C at the corner, and D at the left at a pressure lower than that of the corner."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-check-freedom", "source": "figs/P3/p3-09-check-freedom.py", "function": "places", "labels": ["fig:ice-check-freedom"], "sha256": "5a2d7d74e4ef5a83317d276c40ddacdaa344990b45e5f774bca5a0a4d8112592", "kind": "phase-map", "alt": "A map with three lines that meet at C. The melting line goes up from C and leans to the right. A stands in the field at the left, B on the melting line, C at the corner, and D at the left at a pressure lower than that of the corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

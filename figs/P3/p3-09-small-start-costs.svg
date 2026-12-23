@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p3-09-small-start-costs from figs/P3/p3-09-small-start-costs.py, function start; fig:ice-small-start -->
-<metadata id="m3-figure">{"name": "p3-09-small-start-costs", "source": "figs/P3/p3-09-small-start-costs.py", "function": "start", "labels": ["fig:ice-small-start"], "sha256": "90b8bc4f14e25c05608318f9140cce1a33f414e1c7d749a3a23829170437f025", "kind": "graph", "alt": "Left: cubes with 3, 10 and 27 molecules along an edge, cut to show the coloured border. In the smallest nearly all molecules are at the border. Right: the sum of cost and gain climbs to a hill at 18 molecules along the edge and falls below zero at 27."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-small-start-costs", "source": "figs/P3/p3-09-small-start-costs.py", "function": "start", "labels": ["fig:ice-small-start"], "sha256": "4dbe3f1047bc3f1630a95973e7ff5ee188515076821fc8c11153b850e2d4029e", "kind": "graph", "alt": "Left: cubes with 3, 10 and 27 molecules along an edge, cut to show the coloured border. In the smallest nearly all molecules are at the border. Right: the sum of cost and gain climbs to a hill at 18 molecules along the edge and falls below zero at 27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

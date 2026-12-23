@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="198.07pt" viewBox="0 0 302.5 198.07">
 <!-- figure p3-09-check-boiling from figs/P3/p3-09-check-boiling.py, function boil; fig:ice-check-boiling -->
-<metadata id="m3-figure">{"name": "p3-09-check-boiling", "source": "figs/P3/p3-09-check-boiling.py", "function": "boil", "labels": ["fig:ice-check-boiling"], "sha256": "67d395d39ce3eed9dd4cb7bc9df909848377fd36555cec95439336d3dc9108ff", "kind": "graph", "alt": "Three curves of vapour pressure from 0 to 100 degrees. A reaches 1 bar at 35 degrees. B passes 0.6 bar at 60 degrees and reaches 1 bar at about 74. C reaches 1 bar last, at about 92."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-check-boiling", "source": "figs/P3/p3-09-check-boiling.py", "function": "boil", "labels": ["fig:ice-check-boiling"], "sha256": "aa2bef460682d413a72b414f4352828e2c8d58d3fea3d5fe6da829716bdfefbd", "kind": "graph", "alt": "Three curves of vapour pressure from 0 to 100 degrees. A reaches 1 bar at 35 degrees. B passes 0.6 bar at 60 degrees and reaches 1 bar at about 74. C reaches 1 bar last, at about 92."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

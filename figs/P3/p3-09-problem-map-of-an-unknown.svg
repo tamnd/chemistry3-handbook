@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="219.67pt" viewBox="0 0 302.5 219.67">
 <!-- figure p3-09-problem-map-of-an-unknown from figs/P3/p3-09-problem-map-of-an-unknown.py, function unknown; fig:ice-problem-unknown -->
-<metadata id="m3-figure">{"name": "p3-09-problem-map-of-an-unknown", "source": "figs/P3/p3-09-problem-map-of-an-unknown.py", "function": "unknown", "labels": ["fig:ice-problem-unknown"], "sha256": "cccca76cfdd98f0dfbcd5ce74254fee0f87ce44d867aba895c9dcc6743f23fa0", "kind": "phase-map", "alt": "A map with three lines that meet at 260 kelvin and 0.2 bar. Place 1 is in the field at the left at 0.05 bar, place 2 in the field at the top, place 3 in the field at the right and below. The line between places 2 and 3 crosses 1 bar at 295 kelvin. The upright line leans to the right."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-problem-map-of-an-unknown", "source": "figs/P3/p3-09-problem-map-of-an-unknown.py", "function": "unknown", "labels": ["fig:ice-problem-unknown"], "sha256": "a17bfcd3479153372bb8236dc3c7aaadc279a63a3e8b2ff290fb537a39d0e6fd", "kind": "phase-map", "alt": "A map with three lines that meet at 260 kelvin and 0.2 bar. Place 1 is in the field at the left at 0.05 bar, place 2 in the field at the top, place 3 in the field at the right and below. The line between places 2 and 3 crosses 1 bar at 295 kelvin. The upright line leans to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="219.67pt" viewBox="0 0 302.5 219.67">
 <!-- figure p3-09-answer-cooling-curve from figs/P3/p3-09-answer-cooling-curve.py, function curves; fig:ice-answer-cooling -->
-<metadata id="m3-figure">{"name": "p3-09-answer-cooling-curve", "source": "figs/P3/p3-09-answer-cooling-curve.py", "function": "curves", "labels": ["fig:ice-answer-cooling"], "sha256": "bd81fc8aa11957ee0ae2e01f2c5ef9d5d4cfb3df13047face932576f09a1e25c", "kind": "graph", "alt": "Temperature against lost heat. Curve A falls to 100 degrees, stays level for 40.65 kilojoules, falls to 0 degrees, stays level for 6.01 kilojoules and falls to minus 20. Curve B falls quickly to minus 8 degrees, stays level for 51 kilojoules, and falls to minus 20."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-answer-cooling-curve", "source": "figs/P3/p3-09-answer-cooling-curve.py", "function": "curves", "labels": ["fig:ice-answer-cooling"], "sha256": "d61d31b7ce2aeda96116c2fe214eae05f7c7b4e86fd5c6cbf583affe5b7d35ea", "kind": "graph", "alt": "Temperature against lost heat. Curve A falls to 100 degrees, stays level for 40.65 kilojoules, falls to 0 degrees, stays level for 6.01 kilojoules and falls to minus 20. Curve B falls quickly to minus 8 degrees, stays level for 51 kilojoules, and falls to minus 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -320,44 +320,44 @@
 <use xlink:href="#glyph-1-18" x="247.881" y="96.732"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-26" x="226.878" y="154.718"/>
-<use xlink:href="#glyph-1-25" x="231.04" y="154.718"/>
-<use xlink:href="#glyph-1-24" x="233.009" y="154.718"/>
-<use xlink:href="#glyph-1-28" x="237.172" y="154.718"/>
+<use xlink:href="#glyph-1-26" x="245.244" y="156.982"/>
+<use xlink:href="#glyph-1-25" x="249.407" y="156.982"/>
+<use xlink:href="#glyph-1-24" x="251.376" y="156.982"/>
+<use xlink:href="#glyph-1-28" x="255.539" y="156.982"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-29" x="89.6" y="166.067"/>
-<use xlink:href="#glyph-1-19" x="94.863" y="166.067"/>
+<use xlink:href="#glyph-1-29" x="89.6" y="181.434"/>
+<use xlink:href="#glyph-1-19" x="94.863" y="181.434"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="99.214" y="166.067"/>
-<use xlink:href="#glyph-1-3" x="102.705" y="166.067"/>
-<use xlink:href="#glyph-1-5" x="105.534" y="166.067"/>
-<use xlink:href="#glyph-1-6" x="109.535" y="166.067"/>
-<use xlink:href="#glyph-1-12" x="113.626" y="166.067"/>
+<use xlink:href="#glyph-1-2" x="99.214" y="181.434"/>
+<use xlink:href="#glyph-1-3" x="102.705" y="181.434"/>
+<use xlink:href="#glyph-1-5" x="105.534" y="181.434"/>
+<use xlink:href="#glyph-1-6" x="109.535" y="181.434"/>
+<use xlink:href="#glyph-1-12" x="113.626" y="181.434"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-3" x="122.935" y="166.067"/>
-<use xlink:href="#glyph-1-1" x="125.764" y="166.067"/>
+<use xlink:href="#glyph-1-3" x="122.935" y="181.434"/>
+<use xlink:href="#glyph-1-1" x="125.764" y="181.434"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-7" x="132.514" y="166.067"/>
-<use xlink:href="#glyph-1-30" x="134.94" y="166.067"/>
-<use xlink:href="#glyph-1-5" x="138.771" y="166.067"/>
+<use xlink:href="#glyph-1-7" x="132.514" y="181.434"/>
+<use xlink:href="#glyph-1-30" x="134.94" y="181.434"/>
+<use xlink:href="#glyph-1-5" x="138.771" y="181.434"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-22" x="142.692" y="166.067"/>
+<use xlink:href="#glyph-1-22" x="142.692" y="181.434"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-27" x="146.89" y="166.067"/>
-<use xlink:href="#glyph-1-28" x="151.052" y="166.067"/>
+<use xlink:href="#glyph-1-27" x="146.89" y="181.434"/>
+<use xlink:href="#glyph-1-28" x="151.052" y="181.434"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-9" x="157.453" y="166.067"/>
-<use xlink:href="#glyph-1-10" x="162.036" y="166.067"/>
-<use xlink:href="#glyph-1-11" x="164.918" y="166.067"/>
-<use xlink:href="#glyph-1-12" x="167.81" y="166.067"/>
-<use xlink:href="#glyph-1-1" x="174.881" y="166.067"/>
-<use xlink:href="#glyph-1-0" x="179.393" y="166.067"/>
+<use xlink:href="#glyph-1-9" x="157.453" y="181.434"/>
+<use xlink:href="#glyph-1-10" x="162.036" y="181.434"/>
+<use xlink:href="#glyph-1-11" x="164.918" y="181.434"/>
+<use xlink:href="#glyph-1-12" x="167.81" y="181.434"/>
+<use xlink:href="#glyph-1-1" x="174.881" y="181.434"/>
+<use xlink:href="#glyph-1-0" x="179.393" y="181.434"/>
 </g>
 </svg>

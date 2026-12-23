@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p3-09-vapour-line-of-water from figs/P3/p3-09-vapour-line-of-water.py, function line; fig:ice-vapour-line -->
-<metadata id="m3-figure">{"name": "p3-09-vapour-line-of-water", "source": "figs/P3/p3-09-vapour-line-of-water.py", "function": "line", "labels": ["fig:ice-vapour-line"], "sha256": "a37f674d77e2b46c19e29fd98977df049bafc8bb60289213bcc96d2ede01d4e3", "kind": "graph", "alt": "A curve that climbs slowly at first and then steeply: 0.03 bar at 25 degrees, 1.01 bar at 100 degrees and 4.8 bar at 150 degrees. Liquid is above it and vapour below it."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-vapour-line-of-water", "source": "figs/P3/p3-09-vapour-line-of-water.py", "function": "line", "labels": ["fig:ice-vapour-line"], "sha256": "c8b81b2e5fe316be6f73a079cdbd750837927527d07c3204672aa147330748aa", "kind": "graph", "alt": "A curve that climbs slowly at first and then steeply: 0.03 bar at 25 degrees, 1.01 bar at 100 degrees and 4.8 bar at 150 degrees. Liquid is above it and vapour below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
