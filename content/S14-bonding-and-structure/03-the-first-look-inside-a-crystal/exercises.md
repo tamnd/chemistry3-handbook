@@ -79,7 +79,7 @@ In @sec:brg-why-is-one-simpler the first peak of the cut corner was missing for 
 :::
 
 ::: exercise exr:brg-electron-waves {level=3 kind=context}
-Electrons travel as waves too. In an electron microscope with 300 000 volts their wavelength is 0.0020 nm. Electrons have a charge, and X-rays have none. Use these two facts. Will electrons also give spots behind a crystal? Will the angles be larger or smaller than for X-rays of 0.11 nm? Magnets can bend a beam of electrons. What can one build from this that nobody can build for X-rays with a glass lens? And why must a crystal for electrons be so much thinner than a grain of salt?
+Electrons travel as waves too. In an electron microscope with 300,000 volts their wavelength is 0.0020 nm. Electrons have a charge, and X-rays have none. Use these two facts. Will electrons also give spots behind a crystal? Will the angles be larger or smaller than for X-rays of 0.11 nm? Magnets can bend a beam of electrons. What can one build from this that nobody can build for X-rays with a glass lens? And why must a crystal for electrons be so much thinner than a grain of salt?
 :::
 
 ::: exercise exr:brg-why-so-sharp {level=3 kind=derivation}

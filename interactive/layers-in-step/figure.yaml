@@ -1,0 +1,48 @@
+# S14, chapter 3. A beam of 110 pm on layers that are 282.01 pm apart, half the cell edge of salt in NBS Circular 539, volume
+# II, 5.6402 angstroms. Each layer is late by 2 d sin(angle) / wavelength waves. The counter is the square of the sum of the
+# waves of all layers, in percent of the largest value. A real layer lets a little less through to the next one, and that is
+# left out. The still picture is figs/S14/s14-03-layers-in-step.py.
+inputs:
+  - key: angle
+    label: {en: "Angle between beam and layer", vi: "Góc giữa chùm tia và lớp"}
+    unit: "°"
+    min: 5
+    max: 40
+    step: 0.2
+    start: 8
+  - key: layers
+    label: {en: "Number of layers", vi: "Số lớp"}
+    min: 2
+    max: 40
+    step: 1
+    start: 8
+readout:
+  - key: late
+    label: {en: "Each layer is late by", vi: "Mỗi lớp trễ"}
+    unit: {en: "waves", vi: "bước sóng"}
+    digits: 2
+  - key: counter
+    label: {en: "Counter, of the largest value", vi: "Máy đếm, so với giá trị lớn nhất"}
+    unit: "%"
+    digits: 0
+say:
+  "yes":
+    en: "The waves of all layers are in step, and the counter jumps. Write this angle down."
+    vi: "Sóng của mọi lớp cùng nhịp, và máy đếm vọt lên. Hãy ghi góc này lại."
+  some:
+    en: "The layers are a little out of step, and only a part is left. Turn a little further, or add more layers."
+    vi: "Các lớp hơi lệch nhịp, và chỉ còn lại một phần. Hãy xoay thêm một chút, hoặc thêm lớp."
+  "no":
+    en: "The layers put each other out, and the counter is almost silent."
+    vi: "Các lớp triệt tiêu lẫn nhau, và máy đếm gần như im lặng."
+# By hand: 2 x 282.01 / 110 = 5.1275. Times the sine of 11.2 degrees, 0.19423, it is 0.9959. With 2 layers the counter is the
+# square of the cosine of 180 degrees times the part of a wave: for 8.0 degrees 0.7136 waves, cosine of 128.45 degrees, 38.7 %.
+checks:
+  - in: {angle: 11.2, layers: 8}
+    out: {late: 0.9959, counter: 99.66, say: "yes"}
+  - in: {angle: 8, layers: 2}
+    out: {late: 0.7136, counter: 38.67, say: some}
+  - in: {angle: 17, layers: 8}
+    out: {late: 1.4991, counter: 0, say: "no"}
+  - in: {angle: 23, layers: 40}
+    out: {late: 2.0035, counter: 93.87, say: "yes"}

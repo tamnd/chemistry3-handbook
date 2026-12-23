@@ -1,0 +1,52 @@
+# S14, chapter 3. Light through a film with fine lines, seen from above. The film is square to the light, so the picture
+# number n stands at the angle whose sine is n times the wavelength divided by the step. The still picture is
+# figs/S14/s14-03-finer-steps-wider-spots.py.
+inputs:
+  - key: step
+    label: {en: "Step from line to line", vi: "Bước từ vạch này đến vạch kia"}
+    unit: nm
+    min: 800
+    max: 4000
+    step: 100
+    start: 4000
+  - key: wave
+    label: {en: "Wavelength of the light", vi: "Bước sóng của ánh sáng"}
+    unit: nm
+    min: 430
+    max: 680
+    step: 10
+    start: 630
+readout:
+  - key: angle
+    label: {en: "Angle of the first picture", vi: "Góc của ảnh thứ nhất"}
+    unit: "°"
+    digits: 1
+  - key: count
+    label: {en: "Pictures on each side", vi: "Số ảnh ở mỗi bên"}
+    unit: ""
+    digits: 0
+  - key: lines
+    label: {en: "Lines in 1 mm", vi: "Số vạch trong 1 mm"}
+    unit: ""
+    digits: 0
+say:
+  many:
+    en: "The lines stand far apart, and the {count} pictures on each side stand close together. Make the step smaller."
+    vi: "Các vạch cách xa nhau, và {count} ảnh ở mỗi bên nằm sát nhau. Hãy làm bước nhỏ lại."
+  few:
+    en: "The first picture stands at {angle}°. A smaller step moves it out, and a shorter wave moves it in."
+    vi: "Ảnh thứ nhất nằm ở {angle}°. Bước nhỏ hơn đẩy nó ra xa, còn sóng ngắn hơn kéo nó vào gần."
+  one:
+    en: "Only one picture is left on each side. For the second one the ray would have to turn by more than a right angle."
+    vi: "Mỗi bên chỉ còn một ảnh. Muốn có ảnh thứ hai, tia sáng phải lệch quá một góc vuông."
+# By hand: 630/4000 = 0.1575 is the sine of 9.06 degrees, and 6 x 630 is less than 4000. 630/2000 = 0.315: 18.36 degrees and 3
+# pictures. 630/1000 = 0.63: 39.05 degrees and 1 picture. 450/2000 = 0.225: 13.00 degrees and 4 pictures.
+checks:
+  - in: {step: 4000, wave: 630}
+    out: {angle: 9.06, count: 6, lines: 250, say: many}
+  - in: {step: 2000, wave: 630}
+    out: {angle: 18.36, count: 3, lines: 500, say: few}
+  - in: {step: 1000, wave: 630}
+    out: {angle: 39.05, count: 1, lines: 1000, say: one}
+  - in: {step: 2000, wave: 450}
+    out: {angle: 13.00, count: 4, lines: 500, say: few}

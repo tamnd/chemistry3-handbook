@@ -2,7 +2,7 @@
 title: Too small for light
 ---
 
-A microscope at school shows the cells of an onion. A better one shows bacteria. So why not build a still better one, and look at an atom? People have built very good ones since then. With light, no microscope has ever shown the atoms in a grain of salt. The reason is not the glass.
+A microscope at school shows the cells of an onion. A better one shows bacteria. So why not build a still better one, and look at an atom? With light, no microscope has ever shown the atoms in a grain of salt. The reason is not the glass.
 
 ## How far down must we go? {#sec:brg-how-far-down-must-we-go}
 

@@ -5,7 +5,7 @@ title: A mirror of layers
 Laue could compute where spots may be. But his rule allowed many more spots than the plate showed. Why were some of them missing? This was the question that Bragg took to the river [@bragg1922]. His answer was a picture: a crystal is a stack of mirrors.
 
 ::: figure fig:brg-father-and-son {fig=s14-03-father-and-son width=0.75}
-William Henry Bragg, the father, and William Lawrence Bragg, the son, in 1915. In that year they got the Nobel Prize together. The son was 25.
+William Henry Bragg, the father, and William Lawrence Bragg, the son, in 1915. In that year they got the Nobel Prize together. The son was 25. Portraits: Nobel Foundation, *Les Prix Nobel*, 1915, public domain.
 :::
 
 The son had the idea, and the father built the instrument (@fig:brg-father-and-son). From the end of 1912 they worked on crystals together.
@@ -24,7 +24,7 @@ One layer gives next to nothing. Thousands of layers can give a strong beam, but
 The lower ray goes farther by the two marked pieces, one on the way in and one on the way out. For the third layer it is twice as much, and so on.
 :::
 
-If the two pieces together are one whole wavelength, then the second layer is late by one wave, the third by two, the fourth by three. All of them are in step. The crystal reflects. Turn the crystal by one degree, and the pieces are a bit longer. The second layer is a little out of step, and the hundredth layer is out of step by a lot. Somewhere below there is a layer for each layer that puts it out. The beam is gone.
+If the two pieces together are one whole wavelength, then the second layer is late by one wave, the third by two, the fourth by three. All of them are in step. The crystal reflects. Turn the crystal by one degree, and the pieces are a bit longer. The second layer is a little out of step, and each layer below it a little more. Somewhere in the depth there is a partner for each layer that puts it out. The beam is gone.
 
 So a crystal is a strange mirror. A mirror at home reflects at each angle. This one reflects only at a few. Turn it yourself in @fig:brg-layers-in-step.
 
@@ -33,7 +33,7 @@ Three angles for the same crystal and the same rays. At which of them does the c
 :::
 
 ::: misconception mis:brg-photo-of-atoms (An X-ray picture of a crystal is a photo of the atoms)
-The spots are not atoms. A spot is a *direction* in which the waves are in step. A counter that turns gives a list of angles, and nothing in the list looks like an atom. The atoms are found by thinking: which pattern of layers gives just these angles? We found no study on how learners read such pictures. A picture of a hand and a picture of a crystal have the same name, though, and @fig:brg-photo-or-list shows how different they are.
+The spots are not atoms. A spot is a *direction* in which the waves are in step. A counter that turns gives a list of angles, and nothing in the list looks like an atom. The atoms are found by thinking: which pattern of layers gives these angles and no others? We found no study on how learners read such pictures. A picture of a hand and a picture of a crystal have the same name, though, and @fig:brg-photo-or-list shows how different they are.
 :::
 
 ::: figure fig:brg-photo-or-list {fig=s14-03-misconception-photo-of-atoms width=1}
@@ -45,7 +45,7 @@ What many people expect from an X-ray picture of salt, and what comes out of the
 @fig:brg-spectrometer is the instrument of the father. It has no photographic plate.
 
 ::: figure fig:brg-spectrometer {fig=s14-03-spectrometer width=0.62}
-The X-ray spectrometer of William Henry Bragg. The brass tube on the right is the chamber that measures the rays. The round table in the middle carries the crystal.
+The X-ray spectrometer of William Henry Bragg. The brass tube on the right is the chamber that measures the rays. The round table in the middle carries the crystal. Photograph: Science Museum London / Science and Society Picture Library, CC BY-SA 2.0.
 :::
 
 A tube sends X-rays through a slit on the crystal. The crystal stands on a table that turns. The reflected beam goes into a chamber with a gas, 15 cm long and 5 cm wide [@bragg1913a]. X-rays make ions in the gas, so that a current can flow. The stronger the beam, the larger the current. @fig:brg-crystal-meter has the parts with their names.

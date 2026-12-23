@@ -97,7 +97,7 @@ The two crystals, turned with the cut corner in front, for rays of 110 pm. The a
 
 At the first angle, one chloride layer and the next chloride layer are in step. The metal layer stands half way between them, so it is late by half a wave. It works against the others. How well it does so depends on how strongly an ion throws X-rays back.
 
-It is the *electrons* of an ion that do this. @fig:brg-eighteen-and-eighteen counts them. The ion $\ce{Cl-}$ has 18 electrons and $\ce{Na+}$ has 10. The metal layer takes away some of the beam, and a weak peak is left. But $\ce{K+}$ has 18 electrons, just as many as $\ce{Cl-}$. Now the metal layer takes away *all* of it. The peak is missing.
+It is the *electrons* of an ion that do this. @fig:brg-eighteen-and-eighteen counts them. The ion $\ce{Cl-}$ has 18 electrons and $\ce{Na+}$ has 10. The metal layer takes away some of the beam, and a weak peak is left. But $\ce{K+}$ has 18 electrons, as many as $\ce{Cl-}$. Now the metal layer takes away *all* of it. The peak is missing.
 
 ::: figure fig:brg-eighteen-and-eighteen {fig=s14-03-eighteen-and-eighteen width=1}
 Three ions with their electrons in shells. For X-rays the one in the middle and the one on the right look almost the same.

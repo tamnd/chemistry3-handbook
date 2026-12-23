@@ -10,7 +10,7 @@ In the summer of 1912 a strange photograph went round among the physicists of Eu
 
 Many people asked what the spots said about the rays. Are X-rays waves? Are they small particles?
 
-William Lawrence Bragg was 22 years old and had just begun to do research. He went for a walk by the river (@fig:brg-river-walk), and he asked the question the other way round [@wikipediabragg2026]. **What do the spots say about the crystal?**
+William Lawrence Bragg was 22 years old and at the start of his work in research. He went for a walk by the river (@fig:brg-river-walk), and he asked the question the other way round [@wikipediabragg2026]. **What do the spots say about the crystal?**
 
 It was a good question. Until then nobody knew how the atoms stand in any solid thing. People had guessed, and some had guessed well. But no guess had met a measurement. One year later Bragg knew the place of each atom in a grain of table salt.
 

@@ -71,7 +71,7 @@ Red light of such an LED has a wavelength of about 630 nm. So
 
 $$ \text{step} = 630\ \mathrm{nm} \times \frac{\text{long side}}{\text{short side}}. $$
 
-One millimetre has 1 000 000 nm. Divide it by your step, and you have the number of lines in one millimetre.
+One millimetre has 1,000,000 nm. Divide it by your step, and you have the number of lines in one millimetre.
 
 | | Short side | Long side | Step | Lines in 1 mm |
 | -------------- | ------------ | ------------ | ------------ | ------------ |
