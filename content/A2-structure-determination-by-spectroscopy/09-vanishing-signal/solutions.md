@@ -165,9 +165,3 @@ Areas are ratios. 2 to 3 is the same as 4 to 6. Ask for each number whether the 
 5. Its $\ce{CH2}$ between two oxygen atoms stands near 4.7, under the line of HOD. But its $\ce{CH2}$ and $\ce{CH3}$ groups are neighbours. They would show four teeth and three teeth, and the sheet has single lines. Also, it would not gain mass in heavy water. The diol gains two units.
 6. The mass after a bath in heavy water is a good choice: 106 for the diol, and 104 for both of the others. A sheet in DMSO is good, too. It shows the OH, and no water stands at 4.7 there.
 :::
-
-## The two labs
-
-*Two heaps* (@sec:exh-two-heaps-change). With 24 columns the heaps at the two ends get lower, and the middle fills. A slow molecule changes sides about once or twice in 24 moments, so many of them have been on both sides. This is like a weaker magnet: there the lines stand closer together in hertz, the camera needs a longer look, and more molecules turn during it.
-
-*Three files* (@sec:exh-three-files-change). With the formulas you can still say how many hydrogens are missing. You cannot say at which place they stand, for no sheet shows it. The atoms on which they sit are a guess from the formula: O or N, but not which one. Without the formulas you would not even know that somebody is missing.

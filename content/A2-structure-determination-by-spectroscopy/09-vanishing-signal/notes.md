@@ -31,6 +31,12 @@ The paper of Rabinovitz and Pines is short, and its Table I is the source of @tb
 1. We found the missing $\ce{CH2}$ of record 540 only because we compared the list with the curve. Should a collection of data store both? Who should look at the difference?
 2. "Absence of evidence is not evidence of absence." When is this sentence right for a proton sheet, and when is it wrong?
 
+## Answers to the last question of the two labs
+
+*Two heaps* (@sec:exh-two-heaps-change). With 24 columns the heaps at the two ends get lower, and the middle fills. A slow molecule changes sides about once or twice in 24 moments, so many of them have been on both sides. This is like a weaker magnet: there the lines stand closer together in hertz, the camera needs a longer look, and more molecules turn during it.
+
+*Three files* (@sec:exh-three-files-change). With the formulas you can still say how many hydrogens are missing. You cannot say at which place they stand, for no sheet shows it. The atoms on which they sit are a guess from the formula: O or N, but not which one. Without the formulas you would not even know that somebody is missing.
+
 ## Credits of the records {#sec:exh-credits}
 
 All measured shifts and curves of this chapter that name a record come from the BMRB, the Biological Magnetic Resonance Data Bank, https://bmrb.io [@bmrb2026; @hoch2023]. We took them on 23 December 2026. The data policy says that the data are free for everybody, and it names no licence. The charter of the Worldwide Protein Data Bank, to which the BMRB belongs, puts its core archives under CC0 1.0. No page states a licence for a single record, and we say so openly.
