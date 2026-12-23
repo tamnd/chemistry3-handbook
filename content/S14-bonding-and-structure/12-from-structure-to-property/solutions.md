@@ -127,7 +127,7 @@ For the first explanation, melt the powder without water, if it melts, and measu
 :::
 
 ::: solution exr:des-hundred-grams
-(a) $39.8 - 36.0 = \qty{3.8}{g}$ and $487.2 - 203.9 = \qty{283.3}{g}$. (b) If one molecule of sugar has the mass 5.86, one pair of ions has the mass 1. Then $36.0/1$ gives $N$, and $203.9/5.86 = 34.8$. The ratio is $34.8/36.0 = 0.97$. In grams far more sugar dissolves. But for each pair of ions in the salt water there is about one molecule in the sugar water at 20 °C. If you count each ion alone, the salt gives about twice as many particles. The equal numbers are chance and no law. At 100 °C the ratio is about 2.1.
+(a) $39.8 - 36.0 = \qty{3.8}{g}$ and $487.2 - 203.9 = \qty{283.3}{g}$. (b) If one molecule of sugar has the mass 5.86, one pair of ions has the mass 1. Then $36.0/1$ gives $N$, and $203.9/5.86 = 34.8$. The ratio is $34.8/36.0 = 0.97$. In grams far more sugar dissolves. But for each pair of ions in the salt water there is about one molecule in the sugar water at 20 °C. If you count each ion by itself, the salt gives about twice as many particles. The equal numbers are chance and no law. At 100 °C the ratio is about 2.1.
 :::
 
 ::: answer exr:des-order-ten
