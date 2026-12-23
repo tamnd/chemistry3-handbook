@@ -28,7 +28,7 @@ def hum_to_lines(c):
         c.curve(g.pts(nu, line(nu).real), color=colour, width=1.0)
         for tick in (-1420, -1400) if centre == CH3 else (-430, -410):
             c.tick(g(tick, 0), (0, 1))
-            c.text(g(tick, 0), f"−{abs(tick):,}", pos="below", gap=3, tick=True)
+            c.text(g(tick, 0), f"−{abs(tick)}", pos="below", gap=3, tick=True)
         c.text(g(centre, 0.80), words, pos="above", gap=0, color=colour)
     for x in (11.17, 11.33):
         c.segment((x - 0.08, -0.16), (x + 0.08, 0.16), width=0.7)

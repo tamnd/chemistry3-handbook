@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.71pt" height="173.34pt" viewBox="0 0 299.71 173.34">
 <!-- figure p2-05-root-finding from figs/P2/p2-05-root-finding.py, function root_finding; fig:far-root-finding -->
-<metadata id="m3-figure">{"name": "p2-05-root-finding", "source": "figs/P2/p2-05-root-finding.py", "function": "root_finding", "labels": ["fig:far-root-finding"], "sha256": "4514608a3fb5f0c991e3655d0d45e1952fed1af01b464172e40eca3a484ef6b5", "kind": "graph", "sidecar": "47f61ba9bd9bcb9e16279467cd4b4d3d73f73b39f68c801ff1c7e5378ab6dc11", "alt": "The quotient on a log scale from 0.001 to 10000 against the extent from 0 to 1 mole. The curve comes up from minus infinity at 0, grows all the way, and goes up without a limit at 1. It crosses the level K = 55 once, at 0.94."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-root-finding", "source": "figs/P2/p2-05-root-finding.py", "function": "root_finding", "labels": ["fig:far-root-finding"], "sha256": "6bf5dc1d15c3e230b64e36506c5ab4c0466e82287a1f27ca6414e79e75ff75c1", "kind": "graph", "sidecar": "a4c52be2a63bbacfd445f0be4674bcb441d6509b12ef65acde8bba9b76b303d2", "alt": "The quotient on a log scale from 0.001 to 10,000 against the extent from 0 to 1 mole. The curve comes up from minus infinity at 0, grows all the way, and goes up without a limit at 1. It crosses the level K = 55 once, at 0.94."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

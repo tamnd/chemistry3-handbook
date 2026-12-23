@@ -4,11 +4,11 @@ from _f1_02 import BLUE, GREEN, RED, lg
 
 from chb.figlib import FULL, figure, tint
 
-PAIRS = (("0.01", 0.01, "-2"), ("1", 1, "0"), ("2", 2, "0.301"), ("1{,}000", 1000, "3"), ("10^9", 1e9, "9"))
+PAIRS = (("0.01", 0.01, "-2"), ("1", 1, "0"), ("2", 2, "0.301"), ("1000", 1000, "3"), ("10^9", 1e9, "9"))
 
 
 @figure("f1-02-which-power", size=(FULL, 1.85), kind="drawing",
-        alt="Two rows of five boxes. The upper row has the numbers 0.01, 1, 2, 1,000 and ten to the 9. The lower row has their logarithms, "
+        alt="Two rows of five boxes. The upper row has the numbers 0.01, 1, 2, 1000 and ten to the 9. The lower row has their logarithms, "
             "minus 2, 0, 0.301, 3 and 9. An arrow down between the rows says: ten to which power? An arrow up says: ten to this power.")
 def which_power(c):
     for i, (words, value, answer) in enumerate(PAIRS):

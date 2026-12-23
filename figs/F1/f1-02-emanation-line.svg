@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.27pt" height="242.59pt" viewBox="0 0 349.27 242.59">
 <!-- figure f1-02-emanation-line from figs/F1/f1-02-emanation-line.py, function emanation_line; fig:lgs-emanation-line -->
-<metadata id="m3-figure">{"name": "f1-02-emanation-line", "source": "figs/F1/f1-02-emanation-line.py", "function": "emanation_line", "labels": ["fig:lgs-emanation-line"], "sha256": "e5992cc77076f37e8b577229f5fd73a8c59df393697757c9036c1a55592add49", "kind": "graph", "alt": "Above are eight points of ln of the current, from 0 to minus 4, against the time from 0 to 360 seconds. A line with a half-life of 60.6 seconds runs through them, and a dashed line with 55.8 seconds runs below the last points. In the graph below, the rests of the points go up and down between minus 0.22 and plus 0.18."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-emanation-line", "source": "figs/F1/f1-02-emanation-line.py", "function": "emanation_line", "labels": ["fig:lgs-emanation-line"], "sha256": "e930c808bf0ad92c0f4480359ffdcc6e9b3714963d43ef74dd5874bc573627e2", "kind": "graph", "alt": "Above are eight points of ln of the current, from 0 to minus 4, against the time from 0 to 360 seconds. A line with a half-life of 60.6 seconds runs through them, and a dashed line with 55.8 seconds runs below the last points. In the graph below, the rests of the points go up and down between minus 0.22 and plus 0.18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

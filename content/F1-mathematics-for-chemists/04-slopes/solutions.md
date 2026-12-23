@@ -108,7 +108,7 @@ In the first sentence the amount rises, and its slope gets smaller: a cap that s
 :::
 
 ::: solution exr:slo-80
-The relative slope is $E_\mathrm{a}/(RT^2)$. With 80000 J/mol it is 0.108 per kelvin at 298.15 K and 0.0691 at 373.15 K. Ten times this, in the exponent, gives factors of 2.95 and 2.00. The law with $1/T_1 - 1/T_2$ gives 2.85 and 1.96. The slope of $\ln k$ gets smaller on the way up, so the tangent promises a little too much. The rule of ten degrees depends on two things: on the activation energy and on the temperature at which you start.
+The relative slope is $E_\mathrm{a}/(RT^2)$. With 80,000 J/mol it is 0.108 per kelvin at 298.15 K and 0.0691 at 373.15 K. Ten times this, in the exponent, gives factors of 2.95 and 2.00. The law with $1/T_1 - 1/T_2$ gives 2.85 and 1.96. The slope of $\ln k$ gets smaller on the way up, so the tangent promises a little too much. The rule of ten degrees depends on two things: on the activation energy and on the temperature at which you start.
 :::
 
 ::: answer exr:slo-inverse-square
@@ -154,7 +154,7 @@ About 19 days for the whole lake, and less than 5 hours for the top 10 cm.
 :::
 
 ::: solution exr:slo-cold-lake
-Take one square metre. Below it stand 10 m³ of water, so 10000 kg. To cool them by 4 K takes $10000 \times 4.2 \times 4 = 168000$ kJ. At 0.1 kJ in each second this lasts 1.68 million seconds, or 19 days. A layer of 10 cm has 100 kg. It cools by 4 K in 16800 seconds, or 4.7 hours. The ratio of the times is the ratio of the depths. While the water sinks, the whole lake has to be cooled. When the sinking stops, only the top has to be. So a shallow pond is ready for ice many days before a deep lake. The model leaves out the sun, the wind, the heat that comes up from the warmer water, and all the heat that the freezing itself gives off.
+Take one square metre. Below it stand 10 m³ of water, so 10,000 kg. To cool them by 4 K takes $10{,}000 \times 4.2 \times 4 = 168{,}000$ kJ. At 0.1 kJ in each second this lasts 1.68 million seconds, or 19 days. A layer of 10 cm has 100 kg. It cools by 4 K in 16,800 seconds, or 4.7 hours. The ratio of the times is the ratio of the depths. While the water sinks, the whole lake has to be cooled. When the sinking stops, only the top has to be. So a shallow pond is ready for ice many days before a deep lake. The model leaves out the sun, the wind, the heat that comes up from the warmer water, and all the heat that the freezing itself gives off.
 :::
 
 ::: answer exr:slo-best-gap

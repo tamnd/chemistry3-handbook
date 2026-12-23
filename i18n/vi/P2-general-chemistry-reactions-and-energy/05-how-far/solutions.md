@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-general-chemistry-reactions-and-energy/05-how-far/solutions.md
-source_hash: decfe7d3
+source_hash: 52e6f75b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ reviewed_by: ""
 ::: answer chk:push-the-balance
 1. Không thay đổi. Mỗi áp suất riêng phần tăng gấp đôi, và các thừa số 2 triệt tiêu nhau, vì mỗi bên có hai phân tử khí.
 2. Nhỏ hơn. Phản ứng toả nhiệt, nên hằng số của nó giảm khi nóng lên.
-3. $\ln(K_2/0{,}148) = -\dfrac{57200}{8{,}314}\left(\dfrac{1}{273{,}15} - \dfrac{1}{298{,}15}\right) = -2{,}11$, nên $K_2 = 0{,}018$.
+3. $\ln(K_2/0{,}148) = -\dfrac{57\,200}{8{,}314}\left(\dfrac{1}{273{,}15} - \dfrac{1}{298{,}15}\right) = -2{,}11$, nên $K_2 = 0{,}018$.
 4. Chất xúc tác đứng ở cả hai vế của phương trình và không có mặt trong $Q_\mathrm{r}$. Nó không làm thay đổi $K$, cũng không làm thay đổi thương số, nên hỗn hợp lúc cuối vẫn như cũ. Nó chỉ giúp đến đó sớm hơn.
 :::
 
@@ -161,7 +161,7 @@ tức là 0,184 hoặc −0,96. Không thể có −0,96 mol iodine, nên $y = 0
 
 ::: solution exr:far-sulfur
 1. $\Delta G^\circ = 2 \times (-371{,}06) - 2 \times (-300{,}19) = -141{,}74$ kJ/mol, và $K = \mathrm{e}^{141{,}74/2{,}479} = 6{,}8\times10^{24}$. Hằng số không nói nhanh đến đâu. Ở 25 °C, một nhà máy có đợi bao lâu đi nữa thì hai khí này vẫn chưa phản ứng.
-2. $\ln\dfrac{K_2}{6{,}8\times10^{24}} = \dfrac{197780}{8{,}314}\left(\dfrac{1}{723{,}15} - \dfrac{1}{298{,}15}\right) = -46{,}9$, nên $K_2 = 2{,}9\times10^{4}$. Qua nhiều độ như thế, đây chỉ là một ước lượng.
+2. $\ln\dfrac{K_2}{6{,}8\times10^{24}} = \dfrac{197\,780}{8{,}314}\left(\dfrac{1}{723{,}15} - \dfrac{1}{298{,}15}\right) = -46{,}9$, nên $K_2 = 2{,}9\times10^{4}$. Qua nhiều độ như thế, đây chỉ là một ước lượng.
 3. Theo phép đo năm 1923, ở nhiệt độ này ammonia có hằng số $4{,}2\times10^{-5}$. Chia ra: $2{,}9\times10^{4}/(4{,}2\times10^{-5}) = 7\times10^{8}$. Cả hai phản ứng đều toả nhiệt, và cả hai đều thiệt khi nóng lên. Nhưng phản ứng này bắt đầu từ một chỗ cao đến mức ở 450 °C vẫn còn đủ. Áp suất cũng có ích, vì ba phân tử thành hai, nhưng ngay ở 1 bar thì gần như toàn bộ $\ce{SO2}$ đã phản ứng.
 :::
 
@@ -215,7 +215,7 @@ Hai ý đầu làm tăng số phần trăm lúc cân bằng. Ý thứ ba chỉ l
 :::
 
 ::: solution exr:far-hot-engine
-1. $\ln\dfrac{K_2}{4{,}6\times10^{-31}} = -\dfrac{180500}{8{,}314}\left(\dfrac{1}{2000} - \dfrac{1}{298{,}15}\right) = 61{,}96$. Từ đó $K_2 = 3{,}7\times10^{-4}$, hoặc $3{,}8\times10^{-4}$ nếu bạn giữ nhiều chữ số hơn của hằng số ban đầu.
+1. $\ln\dfrac{K_2}{4{,}6\times10^{-31}} = -\dfrac{180\,500}{8{,}314}\left(\dfrac{1}{2000} - \dfrac{1}{298{,}15}\right) = 61{,}96$. Từ đó $K_2 = 3{,}7\times10^{-4}$, hoặc $3{,}8\times10^{-4}$ nếu bạn giữ nhiều chữ số hơn của hằng số ban đầu.
 2. $p(\ce{NO}) = \sqrt{3{,}8\times10^{-4} \times 0{,}78 \times 0{,}21} = 0{,}0079$ bar, chưa đến một phần trăm khối khí. Để tạo ra nó, mỗi khí kia mất 0,004 bar, nên chúng hầu như không thay đổi.
 3. Hằng số cho biết hỗn hợp muốn đi đến đâu. Để đến đó, hai phân tử $\ce{NO}$ phải gặp nhau với nhiều năng lượng, mà trong khí đã nguội bớt thì điều đó hiếm. Khí nguội nhanh hơn là nó kịp phản ứng, và hỗn hợp của ngọn lửa nóng bị giữ lại như đông cứng. Trong ống xả của ô tô có một chất xúc tác giúp nó đi tiếp.
 :::
@@ -227,7 +227,7 @@ Hai ý đầu làm tăng số phần trăm lúc cân bằng. Ý thứ ba chỉ l
 :::
 
 ::: solution exr:far-dew
-1. $\ln\dfrac{0{,}016}{0{,}0317} = -0{,}684 = -\dfrac{44010}{8{,}314}\left(\dfrac{1}{T_2} - \dfrac{1}{298{,}15}\right)$. Vậy $1/T_2 = 3{,}354\times10^{-3} + 1{,}292\times10^{-4} = 3{,}483\times10^{-3}$ trên mỗi kelvin, và $T_2 = \qty{287}{K}$, tức là 14 °C.
+1. $\ln\dfrac{0{,}016}{0{,}0317} = -0{,}684 = -\dfrac{44\,010}{8{,}314}\left(\dfrac{1}{T_2} - \dfrac{1}{298{,}15}\right)$. Vậy $1/T_2 = 3{,}354\times10^{-3} + 1{,}292\times10^{-4} = 3{,}483\times10^{-3}$ trên mỗi kelvin, và $T_2 = \qty{287}{K}$, tức là 14 °C.
 2. Dưới 14 °C, thương số 0,016 lớn hơn $K$. Hơi nước ngưng tụ thành nước lỏng, và bạn thấy các giọt nước.
 3. Độ ẩm tính bằng phần trăm là $Q_\mathrm{r}/K$. Nó thay đổi trong ngày, dù lượng nước trong không khí vẫn thế, vì $K$ thay đổi theo nhiệt độ. Trong điểm sương thì chỉ có áp suất của hơi nước.
 :::

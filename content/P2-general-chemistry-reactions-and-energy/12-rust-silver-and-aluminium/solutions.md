@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: solution exr:cor-coat-of-copper
-The charge is $\qty{2.00}{A} \times \qty{1800}{s} = \qty{3600}{C}$, and $3600/96485 = 0.03731$ mol of electrons. Copper needs two for each atom, so it is 0.01866 mol or 1.19 g. For silver take twice as many atoms, and each is heavier by $107.87/63.55$. So the mass is $2 \times 1.697 = 3.39$ times as large, 4.02 g.
+The charge is $\qty{2.00}{A} \times \qty{1800}{s} = \qty{3600}{C}$, and $3600/96{,}485 = 0.03731$ mol of electrons. Copper needs two for each atom, so it is 0.01866 mol or 1.19 g. For silver take twice as many atoms, and each is heavier by $107.87/63.55$. So the mass is $2 \times 1.697 = 3.39$ times as large, 4.02 g.
 :::
 
 ::: answer exr:cor-who-protects
@@ -103,7 +103,7 @@ $\qty{0.500}{A} \times \qty{2400}{s} = \qty{1200}{C}$, which is 0.01244 mol of e
 :::
 
 ::: solution exr:cor-silver-fork
-5.0 g are 0.04635 mol of silver, and they need $0.04635 \times 96485 = \qty{4472}{C}$. At 0.20 A that takes 22,400 s or 6.2 h. The coat has $5.0/10.5 = 0.476$ cm³, and on 60 cm² this is $7.9 \times 10^{-3}$ cm.
+5.0 g are 0.04635 mol of silver, and they need $0.04635 \times 96{,}485 = \qty{4472}{C}$. At 0.20 A that takes 22,400 s or 6.2 h. The coat has $5.0/10.5 = 0.476$ cm³, and on 60 cm² this is $7.9 \times 10^{-3}$ cm.
 
 With 20 A it would take less than four minutes on paper. But the ions near the fork are used up, and new ones must wander through the water, as the oxygen does in the drop. If the source still pushes, something else takes the electrons. Then there is less silver than the sum says. The law is not broken, but the sum used an assumption that no longer holds.
 :::

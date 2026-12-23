@@ -65,7 +65,7 @@ For @exr:sol-added-litre. The label is what the friend wrote.
 :::
 
 ::: exercise exr:sol-five-titres {level=2 kind=data}
-Iodine takes vitamin C one to one: $\ce{C6H8O6 + I2 -> C6H6O6 + 2HI}$. A tablet is dissolved to 100 mL. Portions of 25.00 mL are titrated with iodine of 0.0500 mol/L. The titres are 28.05, 28.05, 27.95, 27.90 and 27.90 mL. (They are simulated, and we do not say from what tablet.) Vitamin C has $M = \qty{176.12}{g/mol}$. How many milligrams are in the tablet? Give the standard error. The concentration of the iodine is known to 1 percent. The packet says 1,000 mg. Do you complain?
+Iodine takes vitamin C one to one: $\ce{C6H8O6 + I2 -> C6H6O6 + 2HI}$. A tablet is dissolved to 100 mL. Portions of 25.00 mL are titrated with iodine of 0.0500 mol/L. The titres are 28.05, 28.05, 27.95, 27.90 and 27.90 mL. (They are simulated, and we do not say from what tablet.) Vitamin C has $M = \qty{176.12}{g/mol}$. How many milligrams are in the tablet? Give the standard error. The concentration of the iodine is known to 1 percent. The packet says 1000 mg. Do you complain?
 :::
 
 ::: exercise exr:sol-coffee-filter {level=2 kind=context}

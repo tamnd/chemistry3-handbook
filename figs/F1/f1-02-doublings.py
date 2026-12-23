@@ -9,7 +9,7 @@ UNIT = 2.1
 
 @figure("f1-02-doublings", size=(FULL, 1.55), kind="graph",
         alt="A ruler from ten to the 0 to ten to the 9 with thirty equal jumps above it. After 10 jumps the place is a little past ten to "
-            "the 3, at 1,024. After 20 jumps it is at 1,048,576. After 30 jumps it is a little past ten to the 9, at 1,073,741,824.")
+            "the 3, at 1024. After 20 jumps it is at 1,048,576. After 30 jumps it is a little past ten to the 9, at 1,073,741,824.")
 def doublings(c):
     at = ruler(c, 0, 0, UNIT, 0, 9, color=GREEN)
     for n in range(30):

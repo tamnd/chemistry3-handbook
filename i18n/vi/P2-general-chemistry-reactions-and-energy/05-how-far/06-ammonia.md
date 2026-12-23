@@ -1,7 +1,7 @@
 ---
 title: Chất khí nuôi một nửa chúng ta
 source: content/P2-general-chemistry-reactions-and-energy/05-how-far/06-ammonia.md
-source_hash: 11de7ce0
+source_hash: 85317be3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ và ở 25 °C
 <!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.06 kJ/mol away -->
 $$ K = \mathrm{e}^{\qty{32.90}{}/\qty{2.479}{}} = \qty{5.8e5}{}. $$
 Cho 450 °C, tức là 723 K, hãy dùng @eq:far-van-t-hoff. Hiệu của $1/T$ là $-1{,}971\times10^{-3}$ trên mỗi kelvin:
-$$ \ln\frac{K_2}{\qty{5.8e5}{}} = -\frac{92220}{\qty{8.314}{}} \times \qty{1.971e-3}{} = \qty{-21.86}{}, \qquad K_2 = \qty{1.9e-4}{}. $$
+$$ \ln\frac{K_2}{\qty{5.8e5}{}} = -\frac{\qty{92220}{}}{\qty{8.314}{}} \times \qty{1.971e-3}{} = \qty{-21.86}{}, \qquad K_2 = \qty{1.9e-4}{}. $$
 :::
 
 Từ 25 °C đến 450 °C, hằng số giảm đi ba tỉ lần. Lí do vẫn là lí do quen thuộc. Phản ứng toả nhiệt, và bốn phân tử khí trở thành hai. Entropy của khí giảm, và càng nóng thì phần mất ấy càng nặng. Trong @fig:far-ammonia-zero bạn thấy cả hai phía. Ở gần 190 °C, $\Delta G^\circ$ đi qua số không, và $K$ bằng 1.

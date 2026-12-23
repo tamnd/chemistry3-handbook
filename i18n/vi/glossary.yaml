@@ -456,6 +456,11 @@ entries:
     home: F4
     source: GDPT 2018
     note: "the word of the programme for complexes; for alkenes the programme says đồng phân hình học (cis, trans)"
+  - en: formula unit
+    vi: đơn vị công thức
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất

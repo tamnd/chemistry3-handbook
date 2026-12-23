@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.76pt" height="151.68pt" viewBox="0 0 336.76 151.68">
 <!-- figure f3-06-four-boxes from figs/F3/f3-06-four-boxes.py, function four_boxes; fig:prp-four-boxes -->
-<metadata id="m3-figure">{"name": "f3-06-four-boxes", "source": "figs/F3/f3-06-four-boxes.py", "function": "four_boxes", "labels": ["fig:prp-four-boxes"], "sha256": "fdf8a41cfdc353558e14e310d12d5436130c149dd00c8bc5ebb63b1db7d10c77", "kind": "graph", "alt": "Two squares of four boxes each. The columns are the first error, plus 1 or minus 1, the rows the second. In the sum the boxes hold 2 and 0 in the upper row, 0 and minus 2 in the lower. In the difference they hold 0 and minus 2, then 2 and 0. The boxes that are not zero are coloured: two in each square."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-four-boxes", "source": "figs/F3/f3-06-four-boxes.py", "function": "four_boxes", "labels": ["fig:prp-four-boxes"], "sha256": "0421d91dbae56d371b35297825b0b5722df05dc736010c3a0056f9652b3adb0d", "kind": "graph", "alt": "Two squares of four boxes each. The columns are the first error, plus 1 or minus 1, the rows the second. In the sum the boxes hold 2 and 0 in the upper row, 0 and minus 2 in the lower. In the difference they hold 0 and minus 2, then 2 and 0. The boxes that are not zero are coloured: two in each square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.5pt" height="176.47pt" viewBox="0 0 263.5 176.47">
 <!-- figure f1-09-prob-far-levels from figs/F1/f1-09-prob-far-levels.py, function prob_far_levels; fig:eig-prob-far-levels -->
-<metadata id="m3-figure">{"name": "f1-09-prob-far-levels", "source": "figs/F1/f1-09-prob-far-levels.py", "function": "prob_far_levels", "labels": ["fig:eig-prob-far-levels"], "sha256": "b8a0cc9c4d95630c2dac769648c3158f622c0545ce83f6319a71393e852bacce", "kind": "graph", "alt": "Two falling curves against the gap from 0 to 20. The exact one starts at 1 and is at 0.19 for a gap of 5. The dashed one, the short formula, comes from above, meets 1 at a gap of 1, and joins the exact one for gaps of more than about 6."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-prob-far-levels", "source": "figs/F1/f1-09-prob-far-levels.py", "function": "prob_far_levels", "labels": ["fig:eig-prob-far-levels"], "sha256": "62f10506bf30179ffedf477d8b61560f644096dee6fa6f34392716db21e16511", "kind": "graph", "alt": "Two falling curves against the gap from 0 to 20. The exact one starts at 1 and is at 0.19 for a gap of 5. The dashed one, the short formula, comes from above, meets 1 at a gap of 1, and joins the exact one for gaps of more than about 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

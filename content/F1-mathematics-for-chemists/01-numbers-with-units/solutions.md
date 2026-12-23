@@ -37,13 +37,13 @@ title: Solutions
 ## Problems
 
 ::: answer exr:uni-four-heads
-(a) and (b) are both $4.5 \times 10^{-3}$ mol/L. (c) says 4,500 mol/L, which is impossible. (d) is 4,500 mol/L or 0.0045 mol/L.
+(a) and (b) are both $4.5 \times 10^{-3}$ mol/L. (c) says 4500 mol/L, which is impossible. (d) is 4500 mol/L or 0.0045 mol/L.
 :::
 
 ::: solution exr:uni-four-heads
 1. (a) $c/(\mathrm{mmol/L}) = 4.5$, so $c = 4.5$ mmol/L $= 4.5 \times 10^{-3}$ mol/L. (b) $10^3\,c/(\mathrm{mol/L}) = 4.5$, so $c = 4.5 \times 10^{-3}$ mol/L. (c) $c/(10^3\,\mathrm{mol/L}) = 4.5$, so $c = 4.5 \times 10^{3}$ mol/L. The first two agree.
-2. Column (c). A litre that is full of water has 55 mol in it, and 4,500 mol of anything do not fit. The writer multiplied his values by a thousand and put the thousand on the wrong side of the line. He meant $10^3\,c/(\mathrm{mol/L})$ or $c/(10^{-3}\,\mathrm{mol/L})$.
-3. If the power belongs to $c$, we have $10^{-3}\,c = 4.5$ mol/L, so $c$ is 4,500 mol/L. If it belongs to the unit, $c = 4.5 \times 10^{-3}$ mol/L $= 0.0045$ mol/L. The head of (a) is the best one, because it has no power at all.
+2. Column (c). A litre that is full of water has 55 mol in it, and 4500 mol of anything do not fit. The writer multiplied his values by a thousand and put the thousand on the wrong side of the line. He meant $10^3\,c/(\mathrm{mol/L})$ or $c/(10^{-3}\,\mathrm{mol/L})$.
+3. If the power belongs to $c$, we have $10^{-3}\,c = 4.5$ mol/L, so $c$ is 4500 mol/L. If it belongs to the unit, $c = 4.5 \times 10^{-3}$ mol/L $= 0.0045$ mol/L. The head of (a) is the best one, because it has no power at all.
 :::
 
 ::: answer exr:uni-pump
@@ -71,7 +71,7 @@ In the first line the kelvin does not cancel. It stands on top twice, and nobody
 :::
 
 ::: answer exr:uni-rain
-1 mm. One millimetre of rain is one litre on each square metre. The roof gets 1,600 L, which is 1.6 tonnes.
+1 mm. One millimetre of rain is one litre on each square metre. The roof gets 1600 L, which is 1.6 tonnes.
 :::
 
 ::: solution exr:uni-rain
@@ -83,13 +83,13 @@ The sentence does not say "on each square metre", and it does not have to. A vol
 :::
 
 ::: answer exr:uni-ionization
-1,312 kJ/mol, and 91.2 nm. The wavelength needs the law of Planck.
+1312 kJ/mol, and 91.2 nm. The wavelength needs the law of Planck.
 :::
 
 ::: solution exr:uni-ionization
 One electronvolt for each molecule is 96.485 kJ/mol, so $13.6 \times 96.485 = 1312$ kJ/mol. This is a factor equal to one: the same energy, counted once for an atom and once for a mole of atoms.
 
-One electronvolt is also 8,065.5 waves per centimetre. So $\tilde\nu = 13.6 \times 8065.5\,\mathrm{cm^{-1}} = 1.097 \times 10^{5}\,\mathrm{cm^{-1}}$, and $\lambda = 1/\tilde\nu = 9.12 \times 10^{-6}$ cm $= 91.2$ nm. Waves for each centimetre are not an energy. The law $E = hc/\lambda$ is inside the 8,065.5.
+One electronvolt is also 8065.5 waves per centimetre. So $\tilde\nu = 13.6 \times 8065.5\,\mathrm{cm^{-1}} = 1.097 \times 10^{5}\,\mathrm{cm^{-1}}$, and $\lambda = 1/\tilde\nu = 9.12 \times 10^{-6}$ cm $= 91.2$ nm. Waves for each centimetre are not an energy. The law $E = hc/\lambda$ is inside the 8065.5.
 :::
 
 ::: answer exr:uni-which-kelvin
@@ -255,5 +255,5 @@ Write N/m with kg, m and s. The metre leaves it.
 1. N/m is $\mathrm{kg/s^2}$. For $r^a\rho^b\gamma^c$ the second gives $-2c = 1$, so $c = -\frac12$. The kilogram gives $b + c = 0$, so $b = \frac12$. The metre gives $a - 3b = 0$, so $a = \frac32$. There is one solution, $t = C\sqrt{\rho r^3/\gamma}$.
 2. $\sqrt{997 \times 0.050^3/0.0720} = 1.3$ s, and $\sqrt{997 \times 0.0010^3/0.0720} = 3.7 \times 10^{-3}$ s. The factor is $50^{3/2} = 354$. The unknown $C$ is the same for both, so it leaves the quotient. A comparison of two cases is safer than one number.
 3. Hardly. Between two pictures 33 ms go by, and in this time the drop wobbles several times, unless $C$ is as large as nine. You need a faster camera. The large ball is easy to film.
-4. $\mathrm{(kg/m^3)\,m^2/(kg/(m\,s)) = s}$. For the drop it is 1.1 s, and for the ball 2,800 s. The viscosity needs this time, up to a pure number, to stop the motion. For the drop it is 300 times longer than one wobble, and for the ball 2,000 times, so we may leave the viscosity out of the first question. Both wobble many times before they are at rest.
+4. $\mathrm{(kg/m^3)\,m^2/(kg/(m\,s)) = s}$. For the drop it is 1.1 s, and for the ball 2800 s. The viscosity needs this time, up to a pure number, to stop the motion. For the drop it is 300 times longer than one wobble, and for the ball 2000 times, so we may leave the viscosity out of the first question. Both wobble many times before they are at rest.
 :::

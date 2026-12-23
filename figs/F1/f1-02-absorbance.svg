@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="105.37pt" viewBox="0 0 377.47 105.37">
 <!-- figure f1-02-absorbance from figs/F1/f1-02-absorbance.py, function absorbance; fig:lgs-absorbance -->
-<metadata id="m3-figure">{"name": "f1-02-absorbance", "source": "figs/F1/f1-02-absorbance.py", "function": "absorbance", "labels": ["fig:lgs-absorbance"], "sha256": "1cf11b881057ce10e12599aceb6cae8edcb68f89d51dbd2701324aaf427df26d", "kind": "apparatus", "alt": "A lamp sends light from the left through three equal grey glasses. Before the first there is 100 per cent, after it 10, after the second 1, and after the third 0.1 per cent. Below, the absorbance is 0, 1, 2 and 3."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-absorbance", "source": "figs/F1/f1-02-absorbance.py", "function": "absorbance", "labels": ["fig:lgs-absorbance"], "sha256": "23608803eeec9dd493848347140b1a99d145d6cc5ed415dee7fcebc61de97b06", "kind": "apparatus", "alt": "A lamp sends light from the left through three equal grey glasses. Before the first there is 100 per cent, after it 10, after the second 1, and after the third 0.1 per cent. Below, the absorbance is 0, 1, 2 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

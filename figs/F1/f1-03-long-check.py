@@ -15,8 +15,8 @@ COL = (RED, PURPLE, BLUE, RED, PURPLE, GREEN, VIOLET, BLUE, GREEN)
 
 
 @figure("f1-03-long-check", size=(FULL, 2.7), kind="graph",
-        alt="Two bars of the same length, 10,540 oxygen atoms each. In: 240 in G, 4,704 in permanganate and 5,596 in sulfuric acid. Out: 245 in dichromate, "
-            "4,704 in manganese sulfate, 840 in carbon dioxide, 1,980 in potassium nitrate, 892 in potassium sulfate and 1,879 in water.")
+        alt="Two bars of the same length, 10,540 oxygen atoms each. In: 240 in G, 4704 in permanganate and 5596 in sulfuric acid. Out: 245 in dichromate, "
+            "4704 in manganese sulfate, 840 in carbon dioxide, 1980 in potassium nitrate, 892 in potassium sulfate and 1879 in water.")
 def long_check(c):
     w = 17.0 / 10540
     for y, part, word in ((5.0, range(0, 3), "goes in"), (1.6, range(3, 9), "comes out")):
@@ -27,7 +27,7 @@ def long_check(c):
             c.polygon([(x, y - 0.55), (x1, y - 0.55), (x1, y + 0.55), (x, y + 0.55)], fill=tint(COL[j], 0.65), color=COL[j], width=1.0)
             mid, small = (x + x1) / 2, x1 - x < 1.2
             name = r"\mathrm{G}" if j == 0 else ch.tex(LIST[j])
-            n = f"{O[j]:,}".replace(",", "{,}")
+            n = str(O[j])
             if small:
                 c.label((max(mid, 0.35), y + 1.0), name, pos="center", size="footnotesize")
                 c.label((max(mid, 0.35), y - 1.0), n, pos="center", size="footnotesize")

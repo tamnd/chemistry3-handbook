@@ -1,7 +1,7 @@
 ---
 title: Làm lệch cân bằng
 source: content/P2-general-chemistry-reactions-and-energy/05-how-far/05-push-the-balance.md
-source_hash: 975def76
+source_hash: 73523987
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $$ \ce{N2O4(g) <=> 2NO2(g)} $$
 thu vào
 $$ \Delta H^\circ = (2 \times \qty{33.18}{} - \qty{9.16}{})\ \unit{kJ/mol} = \qty{57.20}{kJ/mol}. $$
 Từ 25 °C đến 50 °C, hiệu của $1/T$ là $-2{,}595\times10^{-4}$ trên mỗi kelvin, nên
-$$ \ln\frac{K_2}{\qty{0.148}{}} = \frac{57200}{\qty{8.314}{}} \times \qty{2.595e-4}{} = \qty{1.785}{}, \qquad K_2 = \qty{0.88}{}. $$
+$$ \ln\frac{K_2}{\qty{0.148}{}} = \frac{\qty{57200}{}}{\qty{8.314}{}} \times \qty{2.595e-4}{} = \qty{1.785}{}, \qquad K_2 = \qty{0.88}{}. $$
 :::
 
 Tức là lớn gấp sáu lần, chỉ vì 25 độ. Và điều này kiểm tra được. Hai anh em Natanson đã đo khối lượng riêng của khí ở 49,7 °C, và năm điểm của họ cho 0,88 trong @fig:far-alpha-against-pressure. Còn bảng số mà ta dựa vào thì được lập từ nhiệt và entropy ở 25 °C. Hai con đường gặp nhau, và @fig:far-van-t-hoff-line cho thấy điều đó với nhiều điểm hơn.

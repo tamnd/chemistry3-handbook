@@ -24,7 +24,7 @@ title: Solutions
 1. The start (4, 4) is one mode by itself, so the pendulums swing side by side for all time, and nothing is exchanged. With (4, −4) they swing against each other for all time.
 2. (0, 6) = 3 (1, 1) − 3 (1, −1). The two parts add up at the second pendulum and cancel at the first.
 3. Only the mode (1, −1) notices it, since the string does nothing in the other one. The two frequencies are farther apart now, so the modes are half a swing apart after a shorter time. The exchange is faster.
-4. Only in the antisymmetric stretch, because the carbon rests in the symmetric one. So 2,349 gets lower with ¹³C, and 1,333 stays.
+4. Only in the antisymmetric stretch, because the carbon rests in the symmetric one. So 2349 gets lower with ¹³C, and 1333 stays.
 5. $\sqrt{1 + 2 \times 31.97/12.00} = 2.516$. The heavier the outer atoms are, the more the carbon does the moving, and the farther apart are the two numbers.
 :::
 
@@ -111,7 +111,7 @@ The eigenvalue nearest to zero is −0.030 per minute, so in the end everything 
 :::
 
 ::: answer exr:eig-four-pictures
-(b) is the symmetric stretch, 1,333 cm⁻¹. (c) is the antisymmetric stretch, 2,349 cm⁻¹. (d) is the whole molecule on its way. (a) does not keep its form.
+(b) is the symmetric stretch, 1333 cm⁻¹. (c) is the antisymmetric stretch, 2349 cm⁻¹. (d) is the whole molecule on its way. (a) does not keep its form.
 :::
 
 ::: solution exr:eig-four-pictures
@@ -148,7 +148,7 @@ In (b) both bonds get longer together, and the carbon rests. In (c) the carbon g
 :::
 
 ::: answer exr:eig-cs2
-1. About 816 N/m, half of the 1,675 N/m of $\ce{CO2}$.
+1. About 816 N/m, half of the 1675 N/m of $\ce{CO2}$.
 2. $2.5156 \times 658 = 1655$ cm⁻¹, 7.8 % too high. For $\ce{CO2}$ it was 9 %.
 3. The two bonds notice each other in both molecules, and in the same way.
 :::
@@ -210,17 +210,17 @@ At the first standstill the two modes are half a swing apart. This takes 20 s, s
 :::
 
 ::: answer exr:eig-heavy-carbon
-1. 2,282 cm⁻¹.
+1. 2282 cm⁻¹.
 2. It is a real test, but only of the masses.
-3. 2,313 cm⁻¹. In the motion of the 1,333 the carbon rests.
+3. 2313 cm⁻¹. In the motion of the 1333 the carbon rests.
 :::
 
 ::: solution exr:eig-heavy-carbon
 1. The stiffness cancels in the ratio of the two frequencies:
 $$ \sqrt{\frac{1/15.995 + 2/13.003}{1/15.995 + 2/12.000}} = 0.9715, $$
-and $0.9715 \times 2349 = 2282$. The measured value is about 2,280.
+and $0.9715 \times 2349 = 2282$. The measured value is about 2280.
 2. Give the bonds a second constant $k'$, so that the force of a bond is $k s_1 + k' s_2$. In the antisymmetric stretch $s_2 = -s_1$, and the force is $(k - k')\,s_1$. So $\omega_\mathrm{a}^2 = (k - k')(1/m_\mathrm{O} + 2/m_\mathrm{C})$. The bracket with $k$ and $k'$ cancels in the ratio. The third number agrees, and this says that the springs do not know the isotope and that the masses stand in the right places. About $k'$ it says nothing. The simple model with one spring makes the same prediction.
-3. $\sqrt{(1/17.999 + 2/12)/(1/15.995 + 2/12)} \times 2349 = 2313$ cm⁻¹. We have not compared this number with a measurement. The 1,333 belongs to $k/m_\mathrm{O}$, and there is no carbon in it. With ¹⁸O it would go down to about 1,257.
+3. $\sqrt{(1/17.999 + 2/12)/(1/15.995 + 2/12)} \times 2349 = 2313$ cm⁻¹. We have not compared this number with a measurement. The 1333 belongs to $k/m_\mathrm{O}$, and there is no carbon in it. With ¹⁸O it would go down to about 1257.
 :::
 
 ## An evening each
