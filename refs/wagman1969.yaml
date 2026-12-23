@@ -10,3 +10,5 @@ url: https://doi.org/10.6028/NBS.TN.270-4
 accessed: 2026-12-22
 open: true
 note: Gibbs energies of formation at 298.15 K of the silver ion, of silver with one and with two molecules of ammonia, and of ammonia in water. Page 34 has silver.
+uses:
+  P3/12: "The Gibbs energies of copper sulfate with five, three, one and no water."

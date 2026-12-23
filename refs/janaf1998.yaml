@@ -11,3 +11,4 @@ note: "Heat capacity, entropy, enthalpy and the constants of formation of substa
 uses:
   P3/03: "The tables of N2, H2, NH3, CO, CO2, H2O and O2 as gases; 16 rows of each are in data/P3/gas-heats."
   P3/02: "The enthalpy of formation of ammonia, -45.898 kJ/mol."
+  P3/12: "The Gibbs energies of formation of CO, CO2 and H2O from 298 to 1500 K, in data/P3/water-gas."
