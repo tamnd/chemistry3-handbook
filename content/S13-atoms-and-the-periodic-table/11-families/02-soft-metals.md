@@ -17,7 +17,7 @@ An **alkali metal** is an element of group 1 other than hydrogen: lithium, sodiu
 Now go back to your prediction. @fig:fam-metal-on-water-frames shows the three metals on water. Each of them is lighter than water, so it floats. Lithium fizzes calmly. Sodium melts to a silver ball that runs over the water. Potassium catches fire at once, and its flame is lilac. The lowest of the three is the fastest.
 
 ::: figure fig:fam-metal-on-water-frames {fig=s13-11-metal-on-water-frames width=1}
-Three metals of one family on water. The two on the left are drawings. The photograph of potassium is by Ozone aurora / Philip Evans, CC BY-SA 3.0.
+Three metals of one family on water. The two on the left are drawings. In the photograph of potassium an indicator colours the water, and the flame is lilac. It is by Ozone aurora / Philip Evans, CC BY-SA 3.0.
 :::
 
 The next two go further. Rubidium and caesium react violently, and caesium can break the vessel [@pubchemelements2026]. So the order is lithium, sodium, potassium, rubidium, caesium: down the column.
@@ -65,7 +65,7 @@ The metals of group 1 melt at 180.5, 97.8, 63.7, 39.3 and 28.5 °C. The steps be
 $$ 82.7, \quad 34.1, \quad 24.4, \quad 10.8. $$
 Each step is smaller than the one before. So the next step should lie between 0 and 10.8, as in @fig:fam-foretell-the-next-one. Francium then melts between $28.5 - 10.8 = 17.7$ and 28.5 °C, so about 18 to 29 °C. On a warm day it would be a liquid.
 
-Can you test it? Nobody can. Francium falls apart so fast that no one has ever seen a piece of it. Physicists compute a value near 27 °C.
+Can you test it? Nobody can. Francium falls apart so fast that no one has ever seen a piece of it. The value in the lists, near 27 °C, is an estimate [@narayana2024].
 :::
 
 ::: figure fig:fam-foretell-the-next-one {fig=s13-11-foretell-the-next-one width=0.85 interactive=foretell-the-next-one}

@@ -16,7 +16,7 @@ THREE = ((SOFT, "alkali metals", "group 1", ALKALI, ("one outer electron,", "and
 def three(c):
     page(c, FULL, 2.35)
     for k, (colour, name, group, members, words) in enumerate(THREE):
-        x = 0.3 + 4.5 * k
+        x = 0.3 + (0.0, 4.35, 9.0)[k]
         c.text((x, 5.55), name, pos="right", gap=0, color=colour)
         c.text((x + 2.6, 5.55), group, pos="right", gap=0, size="footnotesize", color="mutedtext")
         for j, s in enumerate(members):

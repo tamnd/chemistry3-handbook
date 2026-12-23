@@ -24,11 +24,11 @@ readout:
     digits: 1
 say:
   high:
-    en: "Too high. The steps go down the whole column, so the next one is lower."
-    vi: "Cao quá. Cả cột đi xuống dần, nên thành viên tiếp theo phải thấp hơn."
+    en: "Too high. The melting points go down the whole column, so the next one is lower."
+    vi: "Cao quá. Nhiệt độ nóng chảy giảm dần xuống cả cột, nên thành viên tiếp theo phải thấp hơn."
   low:
-    en: "Too low. Each step is smaller than the one before it."
-    vi: "Thấp quá. Mỗi bước nhỏ hơn bước trước nó."
+    en: "Too low. The steps shrink faster than this."
+    vi: "Thấp quá. Các bước còn thu nhỏ nhanh hơn thế."
   near:
     en: "Within 6 °C of the measured value, the open ring. The family told you this number."
     vi: "Chỉ lệch chưa tới 6 °C so với giá trị đo được, là vòng tròn rỗng. Con số này do cả họ nguyên tố mách cho bạn."

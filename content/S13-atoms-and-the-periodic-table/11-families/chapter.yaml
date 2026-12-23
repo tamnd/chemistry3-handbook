@@ -39,4 +39,4 @@ figures:
   - s13-11-summary-three-families
 sims: []
 data: [F3/rayleigh-1894, S13/element-cards]
-sources: [rayleigh1894, rayleigh1895, rayleighramsay1895, nobelrayleigh1904, noaa1976, pubchemelements2026, pubchem2026, clark2023halogens, lower2020activity, cox1989, taber1998, taber2003]
+sources: [rayleigh1894, rayleigh1895, rayleighramsay1895, nobelrayleigh1904, noaa1976, pubchemelements2026, pubchem2026, clark2023halogens, lower2020activity, cox1989, taber1998, taber2003, narayana2024, wikipediaoganesson2026, poisoncontrol2026, kasilo1991]

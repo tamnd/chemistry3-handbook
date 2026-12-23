@@ -40,7 +40,7 @@ The first three rows of our table read like this. All three float. Lithium keeps
 
 ::: lab lab:fam-foretell (How good is a forecast from a column?) {kind=data data=element-cards}
 
-For each row of the table the last known member is hidden. Its value stands farther down on this page, so do not look yet.
+For each row of the table one member is hidden. Its value stands farther down on this page, so do not look yet.
 
 | Property | Members in order, with their values | Foretell |
 | ---------------- | ------------------------------------------------ | -------- |
@@ -65,7 +65,7 @@ For each row of the table the last known member is hidden. Its value stands fart
 | Cs density, g/cm³ | 2.20 | 1.91 | +0.30 |
 | I melts at, °C | 87 | 114 | −27 |
 | I boils at, °C | 153 | 185 | −32 |
-| Xe boils at, °C | −121 | −108 | −12 |
+| Xe boils at, °C | −121 | −108 | −13 |
 
 The second way always gets the direction right, and it is off each time. Is your hand better? It can be, because an eye may see that the steps change. The density is the hard one. Potassium broke the row, so the last step was too large, from a value that lay too low.
 

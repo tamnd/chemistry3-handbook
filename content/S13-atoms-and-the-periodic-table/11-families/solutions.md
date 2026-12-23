@@ -140,7 +140,7 @@ Gold stands at the bottom of the ladder. Its electrons go to neither water nor a
 :::
 
 ::: answer exr:fam-foretell-astatine
-A solid, dark or black. It melts somewhere between 207 and 235 °C, and the first price is about 9.2 eV.
+A solid, dark or black. It melts somewhere between 207 and 235 °C, and the first price lies between 9.1 and 9.3 eV.
 :::
 
 ::: hint exr:fam-foretell-astatine
@@ -160,7 +160,7 @@ About 56 mL, four tablespoons. In a day about 100 L go in, and the same 100 L co
 :::
 
 ::: hint exr:fam-argon-in-you
-$6 \times 0.00934 = 0.056$ L. For the day, take 15 breaths in a minute, if you have not counted. A day has 1440 minutes. That gives $15 \times 1440 \times 0.5 = 10800$ L of air. Now take the share of argon. Does your body have any use for it? What does this chapter say about its reactions?
+$6 \times 0.00934 = 0.056$ L. For the day, take 15 breaths in a minute, if you have not counted. A day has 1440 minutes. That gives $15 \times 1440 \times 0.5 = 10{,}800$ L of air. Now take the share of argon. Does your body have any use for it? What does this chapter say about its reactions?
 :::
 
 ::: answer exr:fam-false-member

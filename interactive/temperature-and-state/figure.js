@@ -30,7 +30,7 @@ chbFigure("temperature-and-state", (function () {
       var n = [0, 0, 0];
       SET.forEach(function (s) { n[state(s, v.t)] += 1; });
       return { solid: n[0], liquid: n[1], gas: n[2],
-        say: n[2] === 0 ? "frozen" : n[2] === 4 ? "hot" : v.t >= SET[2].b ? "warm" : v.t >= SET[2].m ? "room" : "cold" };
+        say: n[2] === 0 ? "frozen" : n[2] === 4 ? "hot" : v.t >= SET[2].b ? "warm" : v.t >= SET[2].m ? "room" : n[1] === 1 && n[2] === 1 ? "three" : "cold" };
     },
     draw: function (v, m, t) {
       var lang = t.lang === "vi" ? "vi" : "en", y = 170 - 110 * (v.t + 250) / 450, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];

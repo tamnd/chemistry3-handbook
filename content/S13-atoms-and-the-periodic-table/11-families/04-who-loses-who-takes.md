@@ -43,7 +43,7 @@ This bill is the end of "the atoms want it". If a full shell were a reward, one 
 ::: pitfall pit:fam-fluorine-gives-back-less (One number that does not fit)
 Fluorine is the strongest taker. So it should give back the most. It gives back 3.40 eV, and that is *less* than the 3.61 eV of chlorine. The place in the small atom is near the nucleus, but seven electrons already crowd there and push.
 
-Now add a second number. The atoms of the element come in pairs, and a pair must be split first. It costs 1.65 eV for $\ce{F2}$ and 2.51 eV for $\ce{Cl2}$ [@cox1989]. Half of it falls on each atom. What is left for one atom is $3.40 - 0.82 = 2.58$ eV for fluorine and $3.61 - 1.26 = 2.35$ eV for chlorine. So fluorine wins, because its pair is easy to split. Never judge a reaction by one of its steps.
+Now add a second number. The atoms of the element come in pairs, and a pair must be split first. It costs 1.65 eV for $\ce{F2}$ and 2.51 eV for $\ce{Cl2}$ [@cox1989]. Half of it falls on each atom. What is left for one atom is $3.40 - 0.82 = 2.58$ eV for fluorine and $3.61 - 1.26 = 2.35$ eV for chlorine. So fluorine wins in this sum, because its pair is easy to split. In water or in a salt it wins by more, since the small fluoride ion is held more strongly by its neighbours. Never judge a reaction by one of its steps.
 :::
 
 ## A ladder of metals {#sec:fam-ladder}
@@ -56,7 +56,7 @@ The order of @fig:fam-order-of-metals comes from tests. Which metal gives its el
 Seven metals in the order in which they give electrons away [@lower2020activity]. Hydrogen stands between iron and copper: only the metals above it set hydrogen free from a weak acid.
 :::
 
-Why does the first price fail here? The metals in the test are not single atoms in a gas. The atoms must leave a solid piece. Zinc and copper give *two* electrons. Then water surrounds the ions, and that pays something back. Inside one family these other parts change little, so the price shows the order. Between two families they change much more.
+Why does the first price fail here? The metals in the test are not single atoms in a gas. The atoms must leave a solid piece. Zinc and copper give *two* electrons. Then water surrounds the ions, and that pays something back. Inside one family these other parts change little, so the price shows the order. Lithium is an exception. In a list made from voltages it stands at the top, because water holds its small ion so strongly. Between two families they change much more.
 
 ::: example ex:fam-six-in-order (Six elements in order)
 Put these givers in order, the best one first: iron, sodium, gold, potassium, magnesium, copper.

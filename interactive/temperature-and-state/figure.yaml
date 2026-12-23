@@ -24,6 +24,9 @@ say:
   cold:
     en: "Cold. The lighter halogens at the left stay gases longest."
     vi: "Lạnh. Các halogen nhẹ hơn ở bên trái giữ thể khí lâu nhất."
+  three:
+    en: "Cold, and still three states: fluorine is a gas, chlorine a liquid, bromine and iodine are solids. This holds from minus 101 to minus 34 °C."
+    vi: "Lạnh mà vẫn có ba trạng thái: fluor là khí, chlor là lỏng, brom và iod là rắn. Điều này đúng từ âm 101 đến âm 34 °C."
   room:
     en: "Two gases, a liquid and a solid: one family in three states. This holds from minus 7 to 59 °C."
     vi: "Hai chất khí, một chất lỏng và một chất rắn: một họ nguyên tố ở ba trạng thái. Điều này đúng từ âm 7 đến 59 °C."
@@ -38,6 +41,10 @@ checks:
     out: {solid: 4, liquid: 0, gas: 0, say: frozen}
   - in: {t: -200}
     out: {solid: 3, liquid: 1, gas: 0, say: frozen}
+  - in: {t: -150}
+    out: {solid: 3, liquid: 0, gas: 1, say: cold}
+  - in: {t: -60}
+    out: {solid: 2, liquid: 1, gas: 1, say: three}
   - in: {t: -20}
     out: {solid: 2, liquid: 0, gas: 2, say: cold}
   - in: {t: 20}

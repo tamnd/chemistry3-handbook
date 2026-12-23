@@ -62,7 +62,7 @@ A face explains nothing. A price does. The rings are a count and not a path.
 
 ## A column that nobody had foretold {#sec:fam-new-column}
 
-Argon had no place in the table. Its mass, 39.95 u, would put it beside potassium and calcium, and there was no gap. Then more such gases came. Helium was known from sunlight since 1868, and in 1895 it was found on the earth. Cold, liquid air gave neon, krypton and xenon in 1898 [@pubchemelements2026]. One lonely element is a puzzle. Five of them are a column, the one in @fig:fam-new-column.
+Argon had no place in the table. Its mass, 39.95 u, would put it beside potassium and calcium, and there was no gap. Then more such gases came. Helium was known from sunlight since 1868, and in 1895 it was found on the earth. Cold, liquid air gave neon, krypton and xenon in 1898, and radon came in 1900 [@pubchemelements2026]. One lonely element is a puzzle. Six of them are a column, the one in @fig:fam-new-column.
 
 ::: figure fig:fam-new-column {fig=s13-11-new-column width=1}
 The new column, with the year in which each gas was found. For helium it is the year in which it was found on the earth.
@@ -88,7 +88,7 @@ Four jobs for gases that do nothing: lifting, glowing, keeping air away from hot
 
 
 ::: pitfall pit:fam-never (Never is too strong)
-Rayleigh was careful. He did not say that argon can *never* be made to react. In 1962 Neil Bartlett made the first compound of xenon, and today there are many, for example $\ce{XeF2}$ and $\ce{XeF4}$ [@pubchemelements2026]. The first electron of xenon costs 12.13 eV, much less than the 21.57 eV of neon. The partner is fluorine, the strongest taker of all.
+Rayleigh was careful. He did not say that argon can *never* be made to react. In 1962 Neil Bartlett made the first compound of xenon, and today there are many, for example $\ce{XeF2}$ and $\ce{XeF4}$ [@pubchemelements2026]. The first electron of xenon costs 12.13 eV, much less than the 21.56 eV of neon. The partner is fluorine, the strongest taker of all.
 :::
 
 ::: check chk:too-heavy-nitrogen
