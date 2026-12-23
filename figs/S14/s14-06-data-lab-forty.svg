@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure s14-06-data-lab-forty from figs/S14/s14-06-data-lab-forty.py, function twenty; fig:shp-data-lab-forty -->
-<metadata id="m3-figure">{"name": "s14-06-data-lab-forty", "source": "figs/S14/s14-06-data-lab-forty.py", "function": "twenty", "labels": ["fig:shp-data-lab-forty"], "sha256": "f39c46093886157c1f4d7cf8b7e9ceffcb611a87f77a2fd1585cdb024915118c", "kind": "graph", "alt": "A graph of twenty points in four columns, for the ideal angles 90, 109.5, 120 and 180 degrees. Upward stands the measured angle minus the ideal one, from minus 20 to plus 5 degrees. A pale band reaches 5 degrees to each side of zero. Sixteen points lie in it. Nitrogen trifluoride lies a little below the band, and phosphane, hydrogen sulfide and hydrogen selenide lie far below it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-data-lab-forty", "source": "figs/S14/s14-06-data-lab-forty.py", "function": "twenty", "labels": ["fig:shp-data-lab-forty"], "sha256": "010ca691facbd5f097b39b754646e0db2df13a5d12e15b5c16ed5ced66c80019", "kind": "graph", "alt": "A graph of twenty points in four columns, for the ideal angles 90, 109.5, 120 and 180 degrees. Upward stands the measured angle minus the ideal one, from minus 20 to plus 5 degrees. A pale band reaches 5 degrees to each side of zero. Sixteen points lie in it. Nitrogen trifluoride lies a little below the band, and phosphane, hydrogen sulfide and hydrogen selenide lie far below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

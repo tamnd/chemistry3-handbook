@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure e1-03-two-authorities from figs/E1/e1-03-two-authorities.py, function texts; fig:tee-two-texts -->
-<metadata id="m3-figure">{"name": "e1-03-two-authorities", "source": "figs/E1/e1-03-two-authorities.py", "function": "texts", "labels": ["fig:tee-two-texts"], "sha256": "9dcb2829d1ee99eabd5905025ba958635b940cce50747cf0fee002787d9da312", "kind": "drawing", "alt": "A table for three ages. The health service of England asks for a smear with at least 1000 ppm under the age of three and for a pea from three to six. The institute in the United States asks for no fluoride paste under the age of two unless advised, and to ask a dentist or doctor."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-two-authorities", "source": "figs/E1/e1-03-two-authorities.py", "function": "texts", "labels": ["fig:tee-two-texts"], "sha256": "c94f21a83de954e192fe6a9f799083ec1cbc4b42b0f8df999c7664e862c242fa", "kind": "drawing", "alt": "A table for three ages. The health service of England asks for a smear with at least 1000 ppm under the age of three and for a pea from three to six. The institute in the United States asks for no fluoride paste under the age of two unless advised, and to ask a dentist or doctor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure e1-03-white-spot-before-hole from figs/E1/e1-03-white-spot-before-hole.py, function spot; fig:tee-spot -->
-<metadata id="m3-figure">{"name": "e1-03-white-spot-before-hole", "source": "figs/E1/e1-03-white-spot-before-hole.py", "function": "spot", "labels": ["fig:tee-spot"], "sha256": "1d02f9973438916ea3272a781f8e53eea248e1399175cd9b25e08f84e3fc4b2c", "kind": "drawing", "alt": "A cut through enamel. At the top is a closed layer 70 micrometres thick. Under it lies a zone, 100 to 200 micrometres thick, full of small pores. Under that is sound enamel."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-white-spot-before-hole", "source": "figs/E1/e1-03-white-spot-before-hole.py", "function": "spot", "labels": ["fig:tee-spot"], "sha256": "987f7c99d3486bac2b3952fc2ea8be89003e19183ddb99deca2df7c60935bb56", "kind": "drawing", "alt": "A cut through enamel. At the top is a closed layer 70 micrometres thick. Under it lies a zone, 100 to 200 micrometres thick, full of small pores. Under that is sound enamel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

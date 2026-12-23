@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="137.07pt" viewBox="0 0 378.1 137.07">
 <!-- figure o1-06-excess-as-bars from figs/O1/o1-06-excess-as-bars.py, function bars; fig:mir-bars -->
-<metadata id="m3-figure">{"name": "o1-06-excess-as-bars", "source": "figs/O1/o1-06-excess-as-bars.py", "function": "bars", "labels": ["fig:mir-bars"], "sha256": "08c994b63cdcf55f753719b037cbe8e6a27bdb8df1a795d93b7ed27e2ba9545d", "kind": "graph", "alt": "Upper row: a long bar for 90 molecules that turn light to the right and a short bar for 10 that turn it to the left. Lower row: the long bar is cut into 80 that are left over and 10 that pair with the other 10."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-excess-as-bars", "source": "figs/O1/o1-06-excess-as-bars.py", "function": "bars", "labels": ["fig:mir-bars"], "sha256": "3d3a01fb091462fc58a999a81a298ba782a0441dbcd9a50ef76905eea6d224a4", "kind": "graph", "alt": "Upper row: a long bar for 90 molecules that turn light to the right and a short bar for 10 that turn it to the left. Lower row: the long bar is cut into 80 that are left over and 10 that pair with the other 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

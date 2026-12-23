@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e1-03-lab-mouth-table from figs/E1/e1-03-lab-mouth-table.py, function table; fig:tee-lab-table -->
-<metadata id="m3-figure">{"name": "e1-03-lab-mouth-table", "source": "figs/E1/e1-03-lab-mouth-table.py", "function": "table", "labels": ["fig:tee-lab-table"], "sha256": "f62650080139ea77ceb5420e38b9f10f8a1757f0e677199eb1088b70df9bceea", "kind": "drawing", "alt": "A table with nine rows. The pH falls from 6.390 to 3.765 and the calcium rises from 0.101 to 36.42 millimoles in a litre. A third column for the logarithm is empty."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-lab-mouth-table", "source": "figs/E1/e1-03-lab-mouth-table.py", "function": "table", "labels": ["fig:tee-lab-table"], "sha256": "5906b2f4c2e9c62d01ff21777e046ef23bd6078b107d32e626be028169be4f3d", "kind": "drawing", "alt": "A table with nine rows. The pH falls from 6.390 to 3.765 and the calcium rises from 0.101 to 36.42 millimoles in a litre. A third column for the logarithm is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

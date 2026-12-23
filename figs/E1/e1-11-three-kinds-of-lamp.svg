@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure e1-11-three-kinds-of-lamp from figs/E1/e1-11-three-kinds-of-lamp.py, function three_lamps; fig:led-three-kinds-of-lamp -->
-<metadata id="m3-figure">{"name": "e1-11-three-kinds-of-lamp", "source": "figs/E1/e1-11-three-kinds-of-lamp.py", "function": "three_lamps", "labels": ["fig:led-three-kinds-of-lamp"], "sha256": "ddf4edd177419cc4ce49de2699d081fbdcd8af4fa4be01ed0d8ec11ac4c33c0f", "kind": "drawing", "alt": "Three lamps. Left: a round glass with a coiled wire that glows. Middle: a tube with a gas; an atom sends out light that the eye cannot see, and a white powder on the glass turns it into light that one can see. Right: a small crystal on a sheet of metal that shines."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-three-kinds-of-lamp", "source": "figs/E1/e1-11-three-kinds-of-lamp.py", "function": "three_lamps", "labels": ["fig:led-three-kinds-of-lamp"], "sha256": "a88aadeae8d68349535510deb1f105bbfb638afe943b95ee3d66b8b8c07ab405", "kind": "drawing", "alt": "Three lamps. Left: a round glass with a coiled wire that glows. Middle: a tube with a gas; an atom sends out light that the eye cannot see, and a white powder on the glass turns it into light that one can see. Right: a small crystal on a sheet of metal that shines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

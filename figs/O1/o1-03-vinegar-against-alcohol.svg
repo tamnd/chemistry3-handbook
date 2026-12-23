@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure o1-03-vinegar-against-alcohol from figs/O1/o1-03-vinegar-against-alcohol.py, function valleys; fig:whe-two-valleys -->
-<metadata id="m3-figure">{"name": "o1-03-vinegar-against-alcohol", "source": "figs/O1/o1-03-vinegar-against-alcohol.py", "function": "valleys", "labels": ["fig:whe-two-valleys"], "sha256": "8e7004fdbce01645457450e2264bbc83e83671f9237eff9f5996a7357dd552da", "kind": "energy-profile", "alt": "Two steps upward from one level at zero. For ethanoic acid the ions CH3COO- and H3O+ lie at 27 kJ/mol. For ethanol the ions CH3CH2O- and H3O+ lie at 91 kJ/mol. A line with two heads marks the difference of 64 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-vinegar-against-alcohol", "source": "figs/O1/o1-03-vinegar-against-alcohol.py", "function": "valleys", "labels": ["fig:whe-two-valleys"], "sha256": "811333b34b161a0fbe8825db8f617f6672c0eb248ec9e227495228ff81e40718", "kind": "energy-profile", "alt": "Two steps upward from one level at zero. For ethanoic acid the ions CH3COO- and H3O+ lie at 27 kJ/mol. For ethanol the ions CH3CH2O- and H3O+ lie at 91 kJ/mol. A line with two heads marks the difference of 64 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

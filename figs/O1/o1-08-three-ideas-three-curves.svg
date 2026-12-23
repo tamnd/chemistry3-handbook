@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure o1-08-three-ideas-three-curves from figs/O1/o1-08-three-ideas-three-curves.py, function three_ideas; fig:sub-three-ideas -->
-<metadata id="m3-figure">{"name": "o1-08-three-ideas-three-curves", "source": "figs/O1/o1-08-three-ideas-three-curves.py", "function": "three_ideas", "labels": ["fig:sub-three-ideas"], "sha256": "dac6176dce26008e21cb792b8270f35336cdf0b660743898267481b366cea26b", "kind": "graph", "alt": "A graph of the part of the rotation that is left against the acts for each molecule, from 0 to 1.4. The upper line stays at 1: no act turns. The middle curve falls to 0.25: half and half. The lowest curve falls to 0.06: each act turns. Nine measured points lie on the lowest curve."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-three-ideas-three-curves", "source": "figs/O1/o1-08-three-ideas-three-curves.py", "function": "three_ideas", "labels": ["fig:sub-three-ideas"], "sha256": "309dc9180fae75b465108c4408f1a128ab12bf69a6b24c0ac41a8c98953d5a71", "kind": "graph", "alt": "A graph of the part of the rotation that is left against the acts for each molecule, from 0 to 1.4. The upper line stays at 1: no act turns. The middle curve falls to 0.25: half and half. The lowest curve falls to 0.06: each act turns. Nine measured points lie on the lowest curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

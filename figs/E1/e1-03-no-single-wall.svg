@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.71pt" height="183.67pt" viewBox="0 0 355.71 183.67">
 <!-- figure e1-03-no-single-wall from figs/E1/e1-03-no-single-wall.py, function wall; fig:tee-wall -->
-<metadata id="m3-figure">{"name": "e1-03-no-single-wall", "source": "figs/E1/e1-03-no-single-wall.py", "function": "wall", "labels": ["fig:tee-wall"], "sha256": "fef85e7ea143a6eb54f9566df47ac8bf885507c741c22ac4098f64a1eb169ac1", "kind": "graph", "alt": "A line that falls from pH 6.6 at 0.1 millimoles of calcium in a litre to pH 4.8 at 3 millimoles. Under it the mineral goes, over it the mineral comes. Three points lie on it: 0.5 and 5.7, 1 and 5.3, 2 and 5.0."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-no-single-wall", "source": "figs/E1/e1-03-no-single-wall.py", "function": "wall", "labels": ["fig:tee-wall"], "sha256": "2b73788f604aa0f2d9f228abe9976b58d2ef7527a17e079c45ac8af279f0cadf", "kind": "graph", "alt": "A line that falls from pH 6.6 at 0.1 millimoles of calcium in a litre to pH 4.8 at 3 millimoles. Under it the mineral goes, over it the mineral comes. Three points lie on it: 0.5 and 5.7, 1 and 5.3, 2 and 5.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
