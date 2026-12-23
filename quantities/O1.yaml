@@ -1,0 +1,94 @@
+# O1 Organic Chemistry I (quantities/README.md)
+#
+# O1 takes the letters of P2 for energies, constants and rates. P2 is no prerequisite of O1, so the entries stand here again. The writer of a chapter adds its own. The specific rotation has square brackets in its sign and the height of the hill has a double dagger, so chb takes neither as one symbol. Chapters 6 and 7 write their units in words.
+
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
+  home: O1
+- symbol: R
+  name: gas constant
+  dim: M L^2 T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: O1
+- symbol: H
+  name: molar enthalpy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: O1
+- symbol: G
+  name: molar Gibbs energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: O1
+- symbol: K
+  name: equilibrium constant
+  dim: 1
+  unit: 1
+  home: O1
+- symbol: K_\mathrm{a}
+  name: acid constant
+  dim: 1
+  unit: 1
+  home: O1
+- symbol: \mathrm{p}K_\mathrm{a}
+  name: strength of an acid as a logarithm
+  dim: 1
+  unit: 1
+  home: O1
+- symbol: \varphi
+  name: turn angle of a bond
+  dim: 1
+  unit: rad
+  home: O1/05-molecules-that-turn
+- symbol: \alpha
+  name: measured rotation of light
+  dim: 1
+  unit: rad
+  home: O1/06-left-and-right
+- symbol: l
+  name: length of the tube of the polarimeter
+  dim: L
+  unit: m
+  home: O1/06-left-and-right
+- symbol: \rho
+  name: mass of dissolved substance in a volume
+  dim: M L^-3
+  unit: kg/m^3
+  home: O1/06-left-and-right
+- symbol: e
+  name: excess of one hand
+  dim: 1
+  unit: 1
+  home: O1/06-left-and-right
+- symbol: E_\mathrm{a}
+  name: activation energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: O1
+- symbol: r
+  name: rate of reaction
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: O1
+- symbol: k
+  name: rate constant of a first-order reaction
+  dim: T^-1
+  unit: 1/s
+  home: O1
+- symbol: k_2
+  name: rate constant of a second-order reaction
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: O1
+- symbol: t_{1/2}
+  name: half-life
+  dim: T
+  unit: s
+  home: O1
+- symbol: x
+  name: number of acts of exchange for each molecule
+  dim: 1
+  unit: 1
+  home: O1/08-sn2-and-sn1
