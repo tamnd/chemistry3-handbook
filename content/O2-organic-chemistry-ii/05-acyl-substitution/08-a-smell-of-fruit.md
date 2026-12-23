@@ -14,6 +14,7 @@ Neither acetic acid nor an alcohol smells of fruit. The ester of the two does. H
 
 Not at home. In a laboratory this needs a strong acid, which burns skin and eyes and eats holes into clothes, and it gives a vapour that catches fire. It is work for a class with a trained person in the room, with safety glasses, gloves and moving air, and with no flame anywhere. The instructions come from the laboratory, from its own written procedure. You find none on this page.
 
+- Nobody holds the nose over a flask or a tube. What comes into the room by itself is enough, and the vapour of acetic acid irritates the nose and the lungs.
 - What is left over is waste, and the laboratory collects it. Nothing goes into the sink.
 - For an accident the laboratory has its emergency number on the wall. Do you know the one of your country?
 

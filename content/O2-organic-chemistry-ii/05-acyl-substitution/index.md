@@ -14,7 +14,7 @@ The smell is a message. Vinegar is ethanoic acid (acetic acid) in water, and nob
 
 Look at the two bonds in @fig:acy-opening. A C=O group and one neighbour: that is all there is to see. The neighbour is oxygen in one molecule and nitrogen in the other. Can one atom make the difference between a bottle that gives up and a jumper that you can pass on to your children?
 
-It can. The way it does so is move A and move L from Chapter 1, one after the other. With these two moves you will also cut a fat into soap, build a thread of nylon, and find out how long a molecule waits in a glass of water. Some wait a day. Some wait longer than there have been cities.
+It can. The way it does so is move A and move L from Chapter 1, one after the other. With these two moves you will also, on paper, cut a fat into soap and build a thread of nylon. And you will find out how long a molecule waits in a glass of water. Some wait a day. Some wait longer than there have been cities.
 
 ## Goals
 
@@ -36,6 +36,6 @@ The answers are these. In question 1 it is chloride. It is the base of one of th
 
 ## Predict
 
-Ethyl acetate is the smell of many nail varnish removers. Acetamide is a white solid. The two molecules differ in one place only: after the C=O comes $\ce{OCH2CH3}$ in the first and $\ce{NH2}$ in the second. Put a little of each into its own glass of pure water of pH 7, at room temperature, and wait.
+Ethyl acetate is the smell of many nail varnish removers. Acetamide is a white solid. The two molecules differ in one place only: after the C=O comes $\ce{OCH2CH3}$ in the first and $\ce{NH2}$ in the second. Imagine a little of each in its own glass of pure water of pH 7, at room temperature. (Only imagine it: ethyl acetate catches fire easily, and the wait would be long.)
 
 How long does it take until half of the ester is gone? And half of the amide? Choose one answer for each: days, years, centuries, or longer. Write your two words down. The measured numbers come in @sec:acy-clock.

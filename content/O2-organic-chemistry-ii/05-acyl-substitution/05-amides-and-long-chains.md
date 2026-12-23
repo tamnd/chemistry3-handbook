@@ -4,7 +4,7 @@ title: Amides and Long Chains
 
 Making an ester was easy: an acid, an alcohol, a drop of patience. An amide stands one step *lower* on the ladder. So it should be easier still. Put an acid and an amine together, and wait?
 
-Try it on paper first, with acetic acid and ammonia. Which move comes?
+Try it on paper, with acetic acid and ammonia. Which move comes?
 
 ## They make a salt first {#sec:acy-salt-first}
 
