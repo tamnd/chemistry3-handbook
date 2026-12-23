@@ -4,11 +4,12 @@ Pengli Liu, Xiaoming Lu, Ningyang Li, Zhenjia Zheng, Xuguang Qiao, "Characteriza
 
 ## Files
 
-- `extract/browning.csv`: Figure 8, the white bars. The absorbance at 420 nm of a solution of fructose and histidine after it was kept hot, for eight values of the pH at the start. The last column is half the length of the thin line on each bar. The paper gives this line as the standard deviation of three experiments.
+- `extract/browning.csv`: Figure 8, the white bars. The absorbance at 420 nm of a solution of fructose and histidine after it was kept hot, for eight values of the pH at the start. The last column is half the length of the thin line on each bar. The paper gives this line as the standard deviation of three experiments. The book uses this file.
+- `extract/browning-second-reading.csv`: the same eight bars, measured a second time with another rule.
 
 ## Two readings
 
-The paper prints no table of these numbers, so they were measured on the picture. `extract/` came from the dark pixels of the upper line of each bar. `typed-again/` came from a second measurement with another rule: the centre of the grey of the same line, to a part of a pixel. The scale has 112.2 pixels for 0.5. The two readings differ by 0.003 at most, and `fetch.py --check` fails when they differ by more than 0.004. Programs made both, on the same picture. No person has measured the picture yet. `fetch.py` gets it, so that a person can do it.
+The paper prints no table of these numbers, so they were measured on the picture. `browning.csv` came from the dark pixels of the upper line of each bar. `browning-second-reading.csv` came from a second measurement with another rule: the centre of the grey of the same line, to a part of a pixel. The scale has 112.2 pixels for 0.5. The two readings differ by 0.003 at most, and `fetch.py --check` fails when they differ by more than 0.004. Programs made both, on the same picture. No person has measured the picture yet. `fetch.py` gets it, so that a person can do it.
 
 ## Uncertainty
 

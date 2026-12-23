@@ -42,7 +42,7 @@ def sums():
 
 
 def check():
-    first, again = table("extract", "browning")[1:], table("typed-again", "browning")[1:]
+    first, again = table("extract", "browning")[1:], table("extract", "browning-second-reading")[1:]
     if [row[0] for row in first] != [row[0] for row in again]:
         fault("the two readings have not the same values of the pH")
     for a, b in zip(first, again):
