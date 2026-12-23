@@ -28,8 +28,8 @@ def _below(shape, level):
 
 
 @figure("o1-02-lab-three-glasses", size=(FULL, H), aspect="auto", kind="apparatus",
-        alt="Left, three small glasses with a little butter, olive oil and sunflower oil. Each has a lid of paper with a name. Right, one glass "
-            "lies against a book, so that each glass leans at the same angle, and a clock shows 60 seconds.")
+        alt="Left, three small glasses with a little butter, olive oil and sunflower oil. Each has a lid and the words LAB, NOT FOOD. Right, one glass "
+            "lies against a book on a tray, so that each glass leans at the same angle, and a clock shows 60 seconds.")
 def lab_glasses(c):
     page(c, FULL, H)
     for k, (name, colour, high) in enumerate(FATS):
@@ -37,9 +37,12 @@ def lab_glasses(c):
         c.polygon([(x - 0.62, 1.35), (x + 0.62, 1.35), (x + 0.65, 1.35 + high), (x - 0.65, 1.35 + high)], fill=colour, color=None)
         c.path([(x - 0.75, 3.6), (x - 0.62, 1.3), (x + 0.62, 1.3), (x + 0.75, 3.6)], color="#64748B", width=1.2)
         c.polygon([(x - 0.95, 3.6), (x + 0.95, 3.6), (x + 0.95, 3.72), (x - 0.95, 3.72)], fill="#F1F5F9", color="#64748B", width=0.7)
+        for y, word in ((3.22, "LAB,"), (2.83, "NOT"), (2.44, "FOOD")):
+            c.text((x, y), STRUT + word, size="small")
         c.text((x, 0.75), STRUT + name)
     c.text((3.85, 4.6), STRUT + "in the cold")
-    c.segment((7.6, 1.3), (13.2, 1.3), color="ink", width=1.0)
+    c.path([(7.7, 1.62), (7.9, 1.3), (12.95, 1.3), (13.15, 1.62)], color="ink", width=1.4)
+    c.text((10.7, 0.75), STRUT + "tray")
     c.polygon([(8.3, 1.3), (9.9, 1.3), (9.9, 2.3), (8.3, 2.3)], fill="#94A3B8", color="#475569", width=0.8)
     c.text((9.1, 1.8), STRUT + "book", color="white")
     # the glass leans by 60 degrees: its foot on the table, its upper part on the edge of the book
