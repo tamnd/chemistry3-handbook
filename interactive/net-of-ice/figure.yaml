@@ -1,0 +1,33 @@
+# S14, chapter 10. A piece of the net of ice from the measured places of the oxygen atoms (data/F1/cod-1538173-ice), to turn and to
+# tilt. The still picture is figs/S14/s14-10-net-of-ice.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 12
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: angle
+    label: {en: "From your eye to the direction of the channels, degrees", vi: "Góc giữa hướng nhìn và hướng của các kênh, độ"}
+    digits: 0
+say:
+  side:
+    en: "From the side the net looks crowded. Tilt it to 90 degrees, and look for the holes."
+    vi: "Nhìn từ bên cạnh, mạng lưới trông rất dày. Hãy nghiêng nó đến 90 độ và tìm các lỗ trống."
+  through:
+    en: "Now you look along the channels. Rings of six, and in the middle of each ring there is nothing."
+    vi: "Bây giờ bạn nhìn dọc theo các kênh. Đó là những vòng sáu phân tử, và ở giữa mỗi vòng không có gì."
+# From a second program (numpy, the function net of figs/S14/_s14_10.py): the number of molecules and of dotted lines.
+checks:
+  - in: {turn: 12, tilt: 15}
+    out: {angle: 75, molecules: 96, lines: 156, say: side}
+  - in: {turn: 0, tilt: -90}
+    out: {angle: 0, molecules: 96, lines: 156, say: through}

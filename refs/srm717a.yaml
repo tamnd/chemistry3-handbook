@@ -1,0 +1,11 @@
+key: srm717a
+type: web
+title: "Certificate, Standard Reference Material 717a: Borosilicate Glass"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://tsapps.nist.gov/srmext/certificates/717a.pdf
+accessed: 2026-12-23
+open: true
+note: The certified viscosity of a borosilicate glass over the temperature, with its composition.
+uses:
+  I1/08: The glass softens at 719 °C and has 68.0 percent SiO2 and 18.5 percent B2O3 by weight.
