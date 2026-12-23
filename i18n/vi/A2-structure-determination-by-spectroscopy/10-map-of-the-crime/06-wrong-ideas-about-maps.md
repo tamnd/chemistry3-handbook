@@ -15,7 +15,7 @@ Hai người nhìn cùng một phân tử. Một người nói: "Hai hydrogen n�
 Hai cặp hydrogen trong linalool. Các proton b và i ở gần nhau trên hình vẽ và cách nhau năm liên kết. Giữa các proton c và e có ba liên kết. Chỉ c và e có một đốm trong COSY.
 :::
 
-Ba tấm bản đồ của chương này không đo khoảng cách trong không gian. Tương tác đi qua các liên kết, từ nguyên tử này sang nguyên tử kia (@sec:crs-square). Vậy hãy đếm liên kết và để cây thước trong ngăn kéo. Ý nghĩ này có lí do chính đáng, đó là chữ *bản đồ*. Bản đồ đi bộ cho thấy cái gì nằm gần cái gì. Tấm bản đồ này thì giống sơ đồ tàu điện ngầm hơn, ở đó chỉ số ga nằm giữa mới đáng kể.
+Ba tấm bản đồ của chương này không đo khoảng cách trong không gian. Tương tác đi qua các liên kết, từ nguyên tử này sang nguyên tử kia (@sec:crs-square). Vậy hãy đếm liên kết và để cây thước trong ngăn kéo. Ý nghĩ này có lí do chính đáng, đó là chữ *bản đồ*. Bản đồ đi bộ cho thấy cái gì nằm gần cái gì. Tấm bản đồ này thì giống sơ đồ tàu điện ngầm hơn, ở đó chỉ có số ga nằm giữa là đáng kể.
 
 Có một tấm bản đồ cho sự gần nhau trong không gian. Nó dùng một hiệu ứng khác, và Chương 11 giải một vụ án bằng nó.
 :::
