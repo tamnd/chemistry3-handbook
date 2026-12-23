@@ -1,0 +1,1 @@
+- Changed: The page budget of S1 is counted in the draft of the whole volume in the 14 pt type for young children: 297 pages, of which 232 are the eleven chapters, 37 the front matter, the back matter and the index, and 28 the solutions.
