@@ -38,7 +38,7 @@ Hãy đọc phần này trước. Ở đây không có gì nóng hay độc, nh�
 
 | Đồ vật | Cần chú ý gì |
 | --- | --- |
-| Hai mươi đồng xu cùng loại | đồng xu nhỏ nhất của nước bạn thường là tốt nhất; gặp đồng nào lấy đồng ấy, cũ và mới |
+| Hai mươi đồng xu cùng loại | đồng xu nhỏ nhất ở nơi bạn sống thường là tốt nhất; gặp đồng nào lấy đồng ấy, cũ và mới |
 | Cân bỏ túi | bước số 0,01 g |
 | Nam châm | một cái, to và yếu |
 | Tờ giấy có hai mươi ô, đánh số từ 1 đến 20 | mỗi đồng xu một ô |
