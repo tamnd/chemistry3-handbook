@@ -51,7 +51,7 @@ One choice at the top, and all numbers under it follow. Both columns agree with 
 
 Some numbers changed, and some did not. Potassium stayed at 39. In the old list calcium, 20, was far from potassium. In the new list the two are neighbours, 39 and 40. A list with a mistake in it hides its order. Nobody could build a good table of the elements from it.
 
-You see now why the chemists were unhappy. Two people could do the same good work, and each wrote down another formula. At Karlsruhe August Kekulé warned of a mix that was common: water written HO with the number 9, and beside it ammonia with the number 17 [@wurtz1860]. The first number uses O = 8, and the second one needs N = 14, which belongs to the other list.
+You see now why the chemists were unhappy. Two people could do the same good work, and each wrote down another formula. At Karlsruhe August Kekulé warned of a mix that was common: water written HO with the number 9, and beside it ammonia with the number 17 [@wurtz1860]. The 9 uses O = 8, the number that goes with one hydrogen. Count nitrogen in the same way. In ammonia 14 g of nitrogen go with 3 g of hydrogen, so nitrogen gets 14/3, about 4.7. The 17 uses N = 14 in place of this. So O = 8 and N = 14 come from two ways of counting. Many chemists had both in one list all the same, and the old list of our lab in @sec:two-tables-on-paper has them too.
 
 ::: check chk:two-numbers-for-one-atom
 1. @fig:kar-check-third-card has a third card, HO₂. Which number for oxygen belongs on it?
