@@ -1,0 +1,51 @@
+# E1, chapter 12. The amount in the blood after one tablet of a substance with no name, as a share of the amount in the tablet:
+# k/(k - q) (exp(-q t) - exp(-k t)), with q = ln 2 / half-life and k the speed of entry. It gives no advice on any medicine.
+# The still picture is figs/E1/e1-12-curve-in-the-blood.py.
+inputs:
+  - key: half
+    label: {en: "Half-life (h)", vi: "Thời gian bán hủy (h)"}
+    min: 1
+    max: 12
+    step: 0.5
+    start: 4
+  - key: enter
+    label: {en: "Share that enters in an hour, at the start (percent)", vi: "Tỉ lệ đi vào trong một giờ, lúc đầu (phần trăm)"}
+    min: 5
+    max: 200
+    step: 5
+    start: 120
+readout:
+  - key: when
+    label: {en: "Time of the top", vi: "Lúc đạt đỉnh"}
+    unit: "h"
+    digits: 1
+  - key: top
+    label: {en: "Height of the top", vi: "Chiều cao của đỉnh"}
+    unit: "%"
+    digits: 0
+  - key: day
+    label: {en: "Left after 24 hours", vi: "Còn lại sau 24 giờ"}
+    unit: "%"
+    digits: 1
+say:
+  fast:
+    en: "The substance comes in quickly. The top is early, and after it the curve falls with the half-life."
+    vi: "Chất đi vào nhanh. Đỉnh đến sớm, và sau đó đường cong giảm theo thời gian bán hủy."
+  middle:
+    en: "Now the coming in takes nearly as long as the going out. The top is lower and later."
+    vi: "Bây giờ việc đi vào lâu gần bằng việc đi ra. Đỉnh thấp hơn và đến muộn hơn."
+  slow:
+    en: "The substance comes in more slowly than it could leave. The curve is low and wide: this is what a slow coat does."
+    vi: "Chất đi vào chậm hơn mức nó có thể đi ra. Đường cong thấp và rộng: đó là việc của lớp vỏ chậm."
+# By hand: for a half-life of 4 h, q = 0.17329 and k = 1.2. The top is at ln(1.2/0.17329)/(1.2 - 0.17329) = 1.885 h.
+checks:
+  - in: {half: 4, enter: 120}
+    out: {when: 1.8847803158, top: 72.1366794754, day: 1.82621591997, say: fast}
+  - in: {half: 4, enter: 20}
+    out: {when: 5.3669849806, top: 39.4542810245, day: 5.53677702824, say: middle}
+  - in: {half: 4, enter: 10}
+    out: {when: 7.50173084036, top: 27.2545175947, day: 10.2464506936, say: slow}
+  - in: {half: 12, enter: 200}
+    out: {when: 1.82499118781, top: 89.995040323, day: 25.7435014778, say: fast}
+  - in: {half: 1, enter: 60}
+    out: {when: 1.54929759888, top: 34.1676374772, day: 0.000320644632399, say: slow}
