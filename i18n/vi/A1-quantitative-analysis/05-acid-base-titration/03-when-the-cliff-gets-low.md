@@ -83,7 +83,7 @@ Vậy mà ngày nào các phòng thí nghiệm cũng chuẩn độ boric acid v�
 
 *Làm cho acid mạnh lên.* Mannitol, một sugar alcohol có trong kẹo, gắn vào ion borate. Việc đó kéo proton ra khỏi boric acid, và bây giờ nó cư xử như một acid có $K_\mathrm{a} = 1{,}5 \times 10^{-4}$. Vách đứng của hỗn hợp cao 2,9 đơn vị.
 
-*Xoay ngược câu hỏi.* Ion ammonium là một acid vô vọng, nhưng ammonia, bạn cặp của nó, là một base khá tốt. Một base mạnh đuổi ammonia ra, hơi được hứng vào một bình khác, và ở đó một acid chuẩn độ nó. Lượng protein trong bánh mì và phô mai được tìm ra theo cách này, từ nitrogen của nó.
+*Xoay ngược câu hỏi.* Ion ammonium là một acid vô vọng, nhưng ammonia, bạn cặp của nó, là một base khá tốt. Một base mạnh đuổi ammonia ra, hơi được hứng vào một bình khác, và ở đó một acid chuẩn độ nó. Lượng protein trong bánh mì và phô mai được tìm ra theo cách này, từ nitơ của nó.
 
 *Rời khỏi nước.* Đối thủ là nước, vậy hãy lấy một dung môi khó cho proton hơn. Khi đó cái thang dài hơn, và các acid yếu có chỗ để nhảy.
 

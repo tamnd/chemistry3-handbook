@@ -18,7 +18,7 @@ Adolf von Baeyer, người đầu tiên làm ra phenolphthalein, báo cáo về 
 
 ## Ngày nay người ta dùng ở đâu
 
-Nitrogen của bánh mì, phô mai và hạt ngũ cốc vẫn được chuyển thành ammonia rồi chuẩn độ, và từ lượng nitrogen người ta tính ra lượng protein. Các nhà máy nước chuẩn độ độ kiềm của một con sông. Một số thuốc là acid yếu hoặc base yếu, và các phòng thí nghiệm chuẩn độ chúng để biết chúng tinh khiết đến đâu [@harveyac92]. Bây giờ phần lớn việc ấy do máy làm: một động cơ đẩy chất chuẩn độ, một điện cực theo dõi pH, và một chương trình tìm độ dốc lớn nhất. Chương trình dùng các ý của @sec:abt-slope, và nó rơi vào đúng cái bẫy ấy khi các số đọc không yên.
+Nitơ của bánh mì, phô mai và hạt ngũ cốc vẫn được chuyển thành ammonia rồi chuẩn độ, và từ lượng nitơ người ta tính ra lượng protein. Các nhà máy nước chuẩn độ độ kiềm của một con sông. Một số thuốc là acid yếu hoặc base yếu, và các phòng thí nghiệm chuẩn độ chúng để biết chúng tinh khiết đến đâu [@harveyac92]. Bây giờ phần lớn việc ấy do máy làm: một động cơ đẩy chất chuẩn độ, một điện cực theo dõi pH, và một chương trình tìm độ dốc lớn nhất. Chương trình dùng các ý của @sec:abt-slope, và nó rơi vào đúng cái bẫy ấy khi các số đọc không yên.
 
 Vì sao chưa có máy móc hiện đại nào thay được phương pháp này? Vì nó không cần so với một mẫu khác của cùng chất ấy. Nó đếm các hạt bằng một phản ứng, đối chiếu với một chất chuẩn mà có người đã cân. Nhiều máy nhanh hơn lấy con số đầu tiên của mình từ một phép chuẩn độ.
 

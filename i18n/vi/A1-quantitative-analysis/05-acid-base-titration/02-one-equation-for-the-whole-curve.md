@@ -1,7 +1,7 @@
 ---
 title: Một phương trình cho cả đường cong
 source: content/A1-quantitative-analysis/05-acid-base-titration/02-one-equation-for-the-whole-curve.md
-source_hash: 2716de21
+source_hash: f0598a13
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Hằng số $K_\mathrm{a}$ nấp trong $\bar{z}$. Với một proton, $\bar{z} =
 
 1. $h = 10^{-5}$ mol/L, và $K_\mathrm{w}/h = 10^{-9}$ mol/L. Vậy $\Delta = 1{,}0 \times 10^{-5}$ mol/L.
 2. $K_\mathrm{a} = 10^{-4{,}757} = 1{,}750 \times 10^{-5}$ mol/L. Vậy $\bar{z} = 1{,}750/(1{,}000 + 1{,}750) = 0{,}6364$.
-3. $$ V = 25.00 \text{ mL} \cdot \frac{0.06364 - 0.00001}{0.10000 + 0.00001} = 15.91 \text{ mL}. $$
+3. $$ V = \qty{25.00}{mL} \cdot \frac{\qty{0.06364}{} - \qty{0.00001}{}}{\qty{0.10000}{} + \qty{0.00001}{}} = \qty{15.91}{mL}. $$
 
 Máy tính, với nhiều chữ số hơn, cho 15,904 mL. Và @fig:abt-ten-lines cho thấy cũng ba bước ấy như một con đường từ trái sang phải.
 :::

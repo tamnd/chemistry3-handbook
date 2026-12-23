@@ -37,7 +37,7 @@ Với một dung dịch đặc vừa phải, nước để ngoài không khí kh
 
 Còn nếu bạn dừng dưới pH 6? Khi ấy phần lớn chất khí vẫn là khí chứ không phải ion, và nó hầu như chưa lấy base nào [@harveyac92]. Ở pH 6 khoảng 31 phần trăm của nó là ion, và ở pH 5 chỉ có 4 phần trăm. Với nước vừa sủi bọt một phút trước, hàng cuối của bảng, sai số là 0,15 mL ở pH 6 và 0,02 mL ở pH 5. Một acid mạnh cùng methyl đỏ thậm chí không để ý đến không khí.
 
-Vậy có hai cách sống chung với chất khí. Dừng ở một pH thấp, nếu vách đứng đủ cao để làm thế. Hoặc đuổi khí ra: khuấy, đợi, cho một dòng không khí sạch hay nitrogen đi qua, hoặc dùng nước đã đun sôi rồi để nguội. Các phòng thí nghiệm làm cả hai.
+Vậy có hai cách sống chung với chất khí. Dừng ở một pH thấp, nếu vách đứng đủ cao để làm thế. Hoặc đuổi khí ra: khuấy, đợi, cho một dòng không khí sạch hay nitơ đi qua, hoặc dùng nước đã đun sôi rồi để nguội. Các phòng thí nghiệm làm cả hai.
 
 Chai chất chuẩn độ cũng có vị khách ấy. Sodium hydroxide lấy carbon dioxide từ không khí và từ từ biến thành sodium carbonate. Mỗi phân tử khí làm mất hai ion hydroxide. Carbonate vẫn nhận được hai proton, nếu bạn chuẩn độ xuống đến pH 4, nên với methyl da cam thì không mất gì. Nhưng ở pH 8,2 nó mới nhận một proton. Khi ấy cùng một chai cũ cho hai nồng độ khác nhau với hai chất màu. Chương 3 bảo bạn chuẩn hoá một base theo đúng cách mà bạn sẽ dùng nó, và đây là thêm một lí do nữa.
 
