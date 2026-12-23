@@ -54,7 +54,7 @@ But @eq:pot-du shows something that @eq:pot-dg hides. Look at its three terms si
 Three terms of one equation. In each of them a quantity that pushes stands before a quantity that moves.
 :::
 
-In front stands a quantity that does not depend on the size of the system: $T$, $p$ and $\mu$. Behind it stands the change of a quantity that does: $S$, $V$ and $n$. Two bodies with different temperatures exchange entropy, and we call it heat. Two gases with different pressures exchange volume, when a piston lets them. So there should be a rule of the same kind for the third pair. @sec:pot-downhill derives it.
+In front stands a quantity that does not depend on the size of the system: $T$, $p$ and $\mu$. Behind it stands the change of a quantity that does: $S$, $V$ and $n$. Two bodies with different temperatures exchange entropy, and we call it heat. Two gases with different pressures exchange volume, when a piston lets them. The volume goes to the gas with the *higher* pressure, and this is what the minus sign in front of $p\,\mathrm{d}V$ says. So there should be a rule of the same kind for the third pair. @sec:pot-downhill derives it.
 
 ## The sum with no correction {#sec:pot-plain-sum}
 

@@ -4,7 +4,7 @@ title: Down the slope
 
 Everybody learns a rule about matter at school: it goes from much to little. A drop of ink spreads in a glass. The smell of coffee fills a flat. The rule works so often that it is taken for a law of nature.
 
-Now hang a wet towel above the sea. The sea is full of salt, 35 g in each litre, and the air has none. From much to little, the salt should climb into the air. It has had some time to do so, and rain is still not salty. Or look at the grass on a clear morning. A litre of air holds about 0.02 g of water vapour, and a litre of dew holds nearly a kilogram. Yet the water went *into* the dew. The rich side got richer.
+Now hang a wet towel above the sea. The sea is full of salt, 35 g in each litre, and the air has none. From much to little, the salt should climb into the air. It has had some time to do so, and rain is still not salty. Or look at the grass on a clear morning. A litre of the cold air holds about 0.01 g of water vapour, and a litre of dew holds nearly a kilogram. Yet the water went *into* the dew. The rich side got richer.
 
 So "much" and "little" are the wrong words. @sec:pot-same-price-in-u gave us a candidate for the right ones.
 
@@ -42,7 +42,7 @@ Air has 8.5 mmol of oxygen in a litre. Water that has stood in this air holds 0.
 
 ## Four times the wrong way {#sec:pot-four-times}
 
-@fig:pot-much-to-little-fails collects four cases from a house in which matter goes from little to much, or stays put when it has a large difference in front of it.
+@fig:pot-much-to-little-fails collects four cases in which matter goes from little to much, or stays put when it has a large difference in front of it.
 
 ::: figure fig:pot-much-to-little-fails {fig=p3-07-much-to-little-fails width=1}
 In each row the first rule points the wrong way. The chemical potential points the right way in all four.
