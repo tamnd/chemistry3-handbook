@@ -9,7 +9,7 @@ On 27 January 1913 H. C. Dickinson sat at the National Bureau of Standards in th
 A small dish with a few grams of a solid cannot burn cleanly in air. A part of it turns to soot, and hot gas carries heat away. So chemists put the sample into a closed vessel of steel and fill it with oxygen, at about 30 times the pressure of the air. Then it burns in a flash, and completely. The vessel must stand the pressure, so its wall is thick. It has been called a *bomb* for more than a hundred years, although its whole purpose is not to go off.
 
 ::: figure fig:tab-bomb {fig=p3-03-bomb-3d width=1 interactive=p3-bomb}
-The steel vessel in its bucket, cut open. A thin wire lights the sample. The oxygen goes in through the valve in the lid. In the moving figure you turn the vessel. A drawing for the idea and not a plan: such a vessel is for trained people only.
+The steel vessel in its bucket, cut open. A thin wire lights the sample. The oxygen goes in through the valve in the lid. In the moving figure you put the parts together and turn them. A drawing for the idea and not a plan: such a vessel is for trained people only.
 :::
 
 ::: figure fig:tab-parts {fig=p3-03-parts-of-1915 width=0.8}
@@ -33,7 +33,7 @@ The second way is the easy one, and laboratories use it today. But somebody has 
 His thermometer was a platinum wire. Its electric resistance grows when it gets warmer, and he could read it to 0.00001 ohm, which is 0.0001 K. In @fig:tab-trace we have turned his resistances into degrees above the first reading.
 
 ::: figure fig:tab-trace {fig=p3-03-bomb-trace width=1 interactive=p3-bomb-trace}
-The readings of 27 January 1913. The heater was on for 300 seconds. Lower row: the parts before and after, with the scale made larger. In the moving figure you slide the two lines and look at the rise between them. Data: [@dickinson1915, page 228].
+The readings of 27 January 1913. The heater was on for 300 seconds. Lower row: the parts before and after, with the scale made larger. In the moving figure you slide the moment of the step until the two grey areas are equal. Data: [@dickinson1915, page 228].
 :::
 
 Look at the lower row first. Before the heater is switched on, the thermometer is already moving. It climbs by 0.0105 K in each minute. Why? The jacket around the bucket is kept a few degrees warmer than the water, so heat leaks in, and the stirrer adds a little work. After the heating the water is about as warm as the jacket. Now the thermometer falls, by 0.001 K in a minute.
