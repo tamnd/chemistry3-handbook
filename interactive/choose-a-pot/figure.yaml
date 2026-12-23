@@ -1,0 +1,36 @@
+# S2, chapter 3. The child chooses one of five pots. The same cup of water goes in, freezes in the freezer, and comes out as ice with the
+# shape of the pot. The still picture is figs/S2/s2-03-choose-a-pot.py: all five pots with their water and their ice.
+inputs:
+  - key: pot
+    label: {en: "Pot", vi: "Khuôn"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: step
+    label: {en: "What happens next", vi: "Chuyện gì xảy ra tiếp"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: cups
+    label: {en: "Cups of water we poured in", vi: "Số cốc nước đã rót vào"}
+    digits: 0
+say:
+  water:
+    en: "One cup of water is in the pot. It takes the shape of the pot. What will the ice look like? Guess, then move on."
+    vi: "Một cốc nước ở trong khuôn. Nước có hình của khuôn. Nước đá sẽ có hình gì? Hãy đoán, rồi đi tiếp."
+  ice:
+    en: "Grandfather put the pot into the freezer. A night went by. The water froze. It is ice now."
+    vi: "Ông đã đặt khuôn vào ngăn đá. Một đêm trôi qua. Nước đã đông lại. Bây giờ nó là nước đá."
+  out:
+    en: "The pot is off. The ice keeps its shape. It is still the same cup of water."
+    vi: "Khuôn đã được lấy ra. Nước đá giữ nguyên hình. Nó vẫn là cốc nước ấy."
+checks:
+  - in: {pot: 1, step: 1}
+    out: {cups: 1, say: water}
+  - in: {pot: 4, step: 2}
+    out: {cups: 1, say: ice}
+  - in: {pot: 5, step: 3}
+    out: {cups: 1, say: out}

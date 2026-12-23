@@ -1285,7 +1285,7 @@
   term:
     en: cage effect
     vi: hiệu ứng lồng
-  home: P4/12-in-a-crowd
+  home: P4/12-in-a-crowd/01-the-cage
   prerequisites: [elementary-step]
 - id: diffusion-controlled-reaction
   term:
@@ -1293,13 +1293,13 @@
     vi: phản ứng do khuếch tán quyết định
   forms:
     en: [diffusion-controlled reactions]
-  home: P4/12-in-a-crowd
+  home: P4/12-in-a-crowd/02-the-speed-limit
   prerequisites: [rate-constant]
 - id: kinetic-salt-effect
   term:
     en: kinetic salt effect
     vi: hiệu ứng muối động học
-  home: P4/12-in-a-crowd
+  home: P4/12-in-a-crowd/05-a-pinch-of-salt
   prerequisites: [rate-constant]
 - id: relaxation-time
   term:
@@ -1307,7 +1307,7 @@
     vi: thời gian hồi phục
   forms:
     en: [relaxation times]
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/02-a-small-push
   prerequisites: [equilibrium-constant, rate-constant]
 - id: stopped-flow
   term:
@@ -1315,13 +1315,13 @@
     vi: phương pháp dòng dừng
   forms:
     en: [stopped-flow]
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/01-a-length-is-a-time
   prerequisites: [rate-constant]
 - id: flash-photolysis
   term:
     en: flash photolysis
     vi: quang phân bằng chớp sáng
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/04-the-flash
   prerequisites: [reaction-intermediate]
 - id: autocatalysis
   term:
