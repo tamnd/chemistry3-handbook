@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure a1-05-three-views-one-drop from figs/A1/a1-05-three-views-one-drop.py, function views; fig:abt-three-views -->
-<metadata id="m3-figure">{"name": "a1-05-three-views-one-drop", "source": "figs/A1/a1-05-three-views-one-drop.py", "function": "views", "labels": ["fig:abt-three-views"], "sha256": "52caaf4af36241cae3dfb6338305b3d268e2bb4e15671a799704346c97f61e42", "kind": "three-views", "alt": "Three views. What you see: a drop falls into a red flask, and the flask stays red. What the particles do: two hydroxide ions meet two of seven oxonium ions, and sodium and chloride ions stay as they are. What the symbols say: oxonium and hydroxide give two water, 5 of 247.5 micromoles."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-three-views-one-drop", "source": "figs/A1/a1-05-three-views-one-drop.py", "function": "views", "labels": ["fig:abt-three-views"], "sha256": "0d54b56c8fc3547bf38819352bb9917347127281e7c814ba782e7734ab7a5ddd", "kind": "three-views", "alt": "Three views. What you see: a drop falls into a red flask, and the flask stays red. What the particles do: two hydroxide ions meet two of seven oxonium ions, and sodium and chloride ions stay as they are. What the symbols say: oxonium and hydroxide give two water, 5 of 247.5 micromoles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

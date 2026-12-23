@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure a1-04-what-counts-double from figs/A1/a1-04-what-counts-double.py, function five; fig:spc-counts-double -->
-<metadata id="m3-figure">{"name": "a1-04-what-counts-double", "source": "figs/A1/a1-04-what-counts-double.py", "function": "five", "labels": ["fig:spc-counts-double"], "sha256": "ac192983cd7a4f2a351774b149dd01a1ed0e725f4cf9ea863099527ed7ad62cf", "kind": "drawing", "alt": "Five ions in a row, with the digits 1, 2, 1, 3 and 2. In the first line below, each has one tally mark, five in all. In the second line, each has as many minus signs as charges, nine in all."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-what-counts-double", "source": "figs/A1/a1-04-what-counts-double.py", "function": "five", "labels": ["fig:spc-counts-double"], "sha256": "88c1a0bb8dc1ff9daffabff1c74f6ef1d6ada3e32c58a1c5ddfefe9f444b025f", "kind": "drawing", "alt": "Five ions in a row, with the digits 1, 2, 1, 3 and 2. In the first line below, each has one tally mark, five in all. In the second line, each has as many minus signs as charges, nine in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+"of 100 ranges hold the true value": "số khoảng trên 100 chứa giá trị thật"
+"number of readings N": "số lượng số đọc N"
+"Dots for the number of ranges in 100 that hold the true value, against the number of readings from 2 to 10. They climb fast and then slowly: 70 for two readings, 82 for three, 86 for four, 88 for five and 92 for ten. All stay below a dashed line at 95.": "Các chấm cho số khoảng trong 100 khoảng chứa giá trị thật, theo số lượng số đọc từ 2 đến 10. Chúng lên nhanh rồi chậm dần: 70 với hai số đọc, 82 với ba, 86 với bốn, 88 với năm và 92 với mười. Tất cả ở dưới một đường gạch ở 95."

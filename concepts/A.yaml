@@ -533,19 +533,19 @@
     vi: hiệu ứng Overhauser hạt nhân
   forms:
     en: [nuclear Overhauser effects]
-  home: A2/11-spice-jar
+  home: A2/11-spice-jar/04-near-in-space
   prerequisites: [nmr-spectrum]
 - id: diastereotopic
   term:
     en: diastereotopic
-  home: A2/12-two-hands
+  home: A2/12-two-hands/04-two-hydrogens-that-are-not-twins
   prerequisites: [diastereomers, equivalent-nuclei]
 - id: chiral-derivatising-agent
   term:
     en: chiral helper
   forms:
     en: [chiral helpers]
-  home: A2/12-two-hands
+  home: A2/12-two-hands/03-a-helper-with-a-hand
   prerequisites: [enantiomers, diastereomers]
 - id: structure-revision
   term:

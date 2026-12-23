@@ -46,7 +46,7 @@ chbFigure("digits-in-grey", (function () {
         x += i === 0 ? 36 : 46;
       }
       out.push(text("lab", x - 10, 60, "g", "middle", 'style="font-size:20px"'));
-      out.push(text("lab", 8, 122, vi ? "khả năng (%) giá trị đúng, làm tròn đến đây," : "chance in percent that the true value, rounded here,", "start", 'style="fill:color-mix(in srgb, ' + MARK + ' 78%, var(--ink, #1a1a1a))"'));
+      out.push(text("lab", 8, 122, vi ? "khả năng (%) giá trị thật, làm tròn đến đây," : "chance in percent that the true value, rounded here,", "start", 'style="fill:color-mix(in srgb, ' + MARK + ' 78%, var(--ink, #1a1a1a))"'));
       out.push(text("lab", 8, 140, vi ? "cho cùng một số" : "gives the same number", "start", 'style="fill:color-mix(in srgb, ' + MARK + ' 78%, var(--ink, #1a1a1a))"'));
       return out.join("");
     },

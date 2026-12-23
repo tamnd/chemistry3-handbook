@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="168.42pt" viewBox="0 0 378.1 168.42">
 <!-- figure a1-04-answer-amino-acid from figs/A1/a1-04-answer-amino-acid.py, function curves; fig:spc-solution-glycine -->
-<metadata id="m3-figure">{"name": "a1-04-answer-amino-acid", "source": "figs/A1/a1-04-answer-amino-acid.py", "function": "curves", "labels": ["fig:spc-solution-glycine"], "sha256": "dbfb0107dae5978f29624610f0d84d9c2de5895993b1b36ec4b0ab04a706d3e6", "kind": "graph", "alt": "Three curves of shares against the pH from 0 to 14. The form with a plus charge falls and crosses the middle form at pH 2.35. The middle form stays near 100 percent from pH 4 to 8 and crosses the form with a minus charge at 9.78. A dashed line at 6.06 marks where the mean charge is zero."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-answer-amino-acid", "source": "figs/A1/a1-04-answer-amino-acid.py", "function": "curves", "labels": ["fig:spc-solution-glycine"], "sha256": "06e1dee7fe5a54ac816279c85a0559ff15cc94abf1eb98d474e4ab48287ede53", "kind": "graph", "alt": "Three curves of shares against the pH from 0 to 14. The form with a plus charge falls and crosses the middle form at pH 2.35. The middle form stays near 100 percent from pH 4 to 8 and crosses the form with a minus charge at 9.78. A dashed line at 6.06 marks where the mean charge is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
