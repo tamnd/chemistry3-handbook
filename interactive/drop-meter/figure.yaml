@@ -1,0 +1,46 @@
+# E1, chapter 6. Two readings with a ruler give the contact angle of a small drop, theta = 2 arctan(2h/w), and the volume of the piece of
+# a ball, pi h (3 (w/2)^2 + h^2)/6. The still picture is figs/E1/e1-06-angle-read-three-times.py.
+inputs:
+  - key: width
+    label: {en: "Width of the drop on the floor, mm", vi: "Bề rộng của giọt trên mặt chảo, mm"}
+    min: 2
+    max: 10
+    step: 0.5
+    start: 6
+  - key: height
+    label: {en: "Height of the drop, mm", vi: "Chiều cao của giọt, mm"}
+    min: 0.5
+    max: 4.5
+    step: 0.1
+    start: 3
+readout:
+  - key: angle
+    label: {en: "Contact angle, degrees", vi: "Góc tiếp xúc, độ"}
+    digits: 0
+  - key: volume
+    label: {en: "Water in the drop, mm³", vi: "Lượng nước trong giọt, mm³"}
+    digits: 0
+say:
+  flat:
+    en: "A flat drop. The floor pulls at the water, as clean glass and the skin of a metal do."
+    vi: "Giọt nằm bẹt. Mặt chảo kéo nước về phía nó, như thủy tinh sạch và lớp vỏ của kim loại."
+  middle:
+    en: "In between. The floor holds the water, but not well."
+    vi: "Ở mức giữa. Mặt chảo có giữ nước, nhưng không chặt."
+  half:
+    en: "Exactly half a ball. The height is half the width, and the line at the edge stands upright."
+    vi: "Đúng một nửa quả cầu. Chiều cao bằng nửa bề rộng, và đường ở mép giọt đứng thẳng."
+  tall:
+    en: "The drop leans over its own edge. The floor hardly holds the water."
+    vi: "Giọt nhô ra ngoài mép của nó. Mặt chảo hầu như không giữ nước."
+# By hand: 2 * 1.5/8 = 0.375 has the arctan 20.556 degrees, twice is 41.112; pi * 1.5 * (3 * 16 + 2.25)/6 = 39.466. 2 * 3.5/5 = 1.4 has 54.462
+# degrees, twice is 108.925; pi * 3.5 * (3 * 6.25 + 12.25)/6 = 56.810. 6 and 3: half a ball of radius 3, 2 pi 27/3 = 56.549.
+checks:
+  - in: {width: 8, height: 1.5}
+    out: {angle: 41.11209043916693, volume: 39.46625771072178, say: flat}
+  - in: {width: 5, height: 3.5}
+    out: {angle: 108.92464441605124, volume: 56.81046715241542, say: tall}
+  - in: {width: 6, height: 3}
+    out: {angle: 90, volume: 56.548667764616276, say: half}
+  - in: {width: 5, height: 2}
+    out: {angle: 77.31961650818019, volume: 23.823744289722598, say: middle}
