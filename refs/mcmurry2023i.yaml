@@ -8,3 +8,5 @@ url: "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistr
 accessed: 2026-12-23
 open: true
 note: "Wavelengths of buta-1,3-diene (217 nm), hexa-1,3,5-triene (258 nm) and octa-1,3,5,7-tetraene (290 nm). CC BY-NC-SA 4.0."
+uses:
+  A2/05: "The two cyclohexadienes: a band at 256 nm for the 1,3 isomer, and the row lengths of the figure."

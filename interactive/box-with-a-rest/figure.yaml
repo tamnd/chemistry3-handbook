@@ -1,0 +1,61 @@
+# S15, chapter 7. A box with H2 and O2. Each step takes two H2 and one O2 and makes two H2O, until one of the reagents is gone.
+# The still picture is figs/S15/s15-07-box-with-a-rest.py.
+inputs:
+  - key: h
+    label: {en: "H₂ at the start", vi: "Số H₂ lúc đầu"}
+    min: 2
+    max: 8
+    step: 2
+    start: 6
+  - key: o
+    label: {en: "O₂ at the start", vi: "Số O₂ lúc đầu"}
+    min: 1
+    max: 5
+    step: 1
+    start: 4
+  - key: k
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+readout:
+  - key: h2
+    label: {en: "H₂ in the box", vi: "Số H₂ trong hộp"}
+    digits: 0
+  - key: o2
+    label: {en: "O₂ in the box", vi: "Số O₂ trong hộp"}
+    digits: 0
+  - key: w
+    label: {en: "H₂O in the box", vi: "Số H₂O trong hộp"}
+    digits: 0
+say:
+  start:
+    en: "Nothing has reacted yet. Which of the two will run out first? Guess, and then go step by step."
+    vi: "Chưa có gì phản ứng. Chất nào sẽ hết trước? Hãy đoán rồi đi từng bước."
+  going:
+    en: "Two H₂ and one O₂ are needed for the next step, and both are there. The reaction goes on."
+    vi: "Bước tiếp theo cần hai H₂ và một O₂, và trong hộp có đủ cả hai. Phản ứng tiếp tục."
+  hydrogen:
+    en: "The H₂ has run out. The reaction stops, and O₂ is left over."
+    vi: "H₂ đã hết. Phản ứng dừng lại, và O₂ còn dư."
+  oxygen:
+    en: "The O₂ has run out. The reaction stops, and H₂ is left over."
+    vi: "O₂ đã hết. Phản ứng dừng lại, và H₂ còn dư."
+  both:
+    en: "Both have run out in the same step. Nothing is left over."
+    vi: "Cả hai cùng hết trong một bước. Không còn dư chất nào."
+# By hand: 6 H2 are enough for 3 steps and 4 O2 for 4, so 3 steps happen: 6 - 6 = 0, 4 - 3 = 1, 2 x 3 = 6.
+checks:
+  - in: {h: 6, o: 4, k: 0}
+    out: {h2: 6, o2: 4, w: 0, say: start}
+  - in: {h: 6, o: 4, k: 2}
+    out: {h2: 2, o2: 2, w: 4, say: going}
+  - in: {h: 6, o: 4, k: 3}
+    out: {h2: 0, o2: 1, w: 6, say: hydrogen}
+  - in: {h: 6, o: 4, k: 5}
+    out: {h2: 0, o2: 1, w: 6, say: hydrogen}
+  - in: {h: 8, o: 2, k: 4}
+    out: {h2: 4, o2: 0, w: 4, say: oxygen}
+  - in: {h: 8, o: 4, k: 4}
+    out: {h2: 0, o2: 0, w: 8, say: both}

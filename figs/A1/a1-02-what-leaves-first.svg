@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="173.07pt" viewBox="0 0 378.1 173.07">
 <!-- figure a1-02-what-leaves-first from figs/A1/a1-02-what-leaves-first.py, function leaves; fig:sep-what-leaves -->
-<metadata id="m3-figure">{"name": "a1-02-what-leaves-first", "source": "figs/A1/a1-02-what-leaves-first.py", "function": "leaves", "labels": ["fig:sep-what-leaves"], "sha256": "73784607786013936a30b0e6fd1ced5fa66bff64aff72e6c3090bb19a4fb710f", "kind": "drawing", "alt": "Three pictures. (a) A grain with small water balls on its outside; some fly off. (b) A regular crystal with a water ball in each cell; two leave it. (c) A leaf with water balls and brown triangles; both kinds rise from it. The triangles are the smell of mint."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-what-leaves-first", "source": "figs/A1/a1-02-what-leaves-first.py", "function": "leaves", "labels": ["fig:sep-what-leaves"], "sha256": "3ebe1880d81fba699b29fc60c3942bb71c250e47cc9f88fa0a7f2cd4b00cc3ac", "kind": "drawing", "alt": "Three pictures. (a) A grain with small water balls on its outside; some fly off. (b) A regular crystal with a water ball in each cell; two leave it. (c) A leaf with water balls and brown triangles; both kinds rise from it. The triangles are the smell of mint."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
