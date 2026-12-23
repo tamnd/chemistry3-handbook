@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-In 1903 Arthur Lapworth printed the paper whose logic you followed in @sec:add-lapworth [@lapworth1903]. The electron was only a few years old then, and nobody drew curved arrows. He spoke of ions, and he asked which particle comes first. We read the pages with his argument in a scan of the journal, and not the part with his other compounds.
+In 1903 Arthur Lapworth printed the paper whose logic you followed in @sec:add-lapworth [@lapworth1903]. The electron was known for only a few years then, and nobody drew curved arrows. He spoke of ions, and he asked which particle comes first. We read the pages with his argument in a scan of the journal, and not the part with his other compounds.
 
 The constants of this chapter have a long history of their own. The collection that we use has values from the 1950s to our days, and for some substances they differ by a factor of two or three [@doussin2013]. For methanal in water between 20 and 60 °C, a group in Groningen measured again in 2002 [@winkelman2002].
 :::

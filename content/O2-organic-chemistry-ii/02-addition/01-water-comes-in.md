@@ -2,7 +2,7 @@
 title: Water Comes In
 ---
 
-Let a little ethanal go into water. This is an experiment for the mind only: ethanal catches fire easily, and it is suspected of causing cancer. The liquid was clear, and it stays clear. No gas comes out, no solid falls, and the colour does not change. Did anything happen? With your eyes you cannot tell, so look at @fig:add-three-views, where the particles stand beside the glass.
+Let a little ethanal go into water. This is an experiment for the mind only: ethanal catches fire easily, and it may cause cancer [@pubchem2026]. The liquid was clear, and it stays clear. No gas comes out, no solid falls, and the colour does not change. Did anything happen? With your eyes you cannot tell, so look at @fig:add-three-views, where the particles stand beside the glass.
 
 ::: figure fig:add-three-views {fig=o2-02-three-views-hydrate width=1}
 Ethanal in water in three views. In the field of the particles only two of many water molecules are drawn. The oxygen atom of the water molecule that came in is drawn darker than the other oxygen atoms.
@@ -61,7 +61,7 @@ The form of the law is worth a look, because you will meet it again for enols, f
 The share against the constant, and the energy on a second line. Each step to the right is a factor of ten. The three compounds stand on one curve.
 :::
 
-The curve is flat at both ends and steep in the middle. If a constant is 2,000, you may double it and the share hardly moves. Near $K = 1$ the same factor of two moves the share by 17 %. So a chemist who wants to change a share by a small effect needs a substance like ethanal, and not one like methanal.
+The curve is flat at both ends and steep in the middle. If a constant is 2,000, you may double it and the share hardly moves. Near $K = 1$ the same factor of two moves the share from 50 % to 67 %. So a chemist who wants to change a share by a small effect needs a substance like ethanal, and not one like methanal.
 
 ## What is a methyl group worth? {#sec:add-methyl}
 

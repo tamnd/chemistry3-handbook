@@ -32,7 +32,7 @@ Now compare the two routes. The base helps the one that gives the pair, and the 
 Both routes as wheels. The helper goes in at the top and comes out again after each turn.
 :::
 
-A substance that makes a reaction faster and comes back unchanged is a *catalyst*, as you know from P2, Chapter 7. @fig:add-catalyst-back shows why a small amount is enough. One hydroxide ion can serve one molecule after the other. How large is its effect? For each mole in a litre, the oxonium ion adds 1,000 to 10,000 times as much to the speed as the bare number for water, and the hydroxide ion adds 100 to 1,000 times more than that [@doussin2013]. In water at pH 7 both are so thin that they do not help much. This is why the reaction is slowest near the middle of the pH scale (@exr:add-bottom-of-the-curve).
+A substance that makes a reaction faster and comes back unchanged is a *catalyst*, as you know from P2, Chapter 7. @fig:add-catalyst-back shows why a small amount is enough. One hydroxide ion can serve one molecule after the other. How large is its effect? One mole of oxonium ions in a litre makes the reaction 1,000 to 10,000 times faster than water alone. One mole of hydroxide ions in a litre does 100 to 1,000 times more than that [@doussin2013]. In water at pH 7 both are so thin that they do not help much. This is why the reaction is slowest near the middle of the pH scale (@exr:add-bottom-of-the-curve).
 
 ## Why the end does not move {#sec:add-end-stays}
 

@@ -18,4 +18,4 @@ def cards(c):
         x0, y0 = 0.05 + 3.363 * (k % 4), 3.87 if k < 4 else 0.05
         card(c, x0, y0, x0 + w, y0 + h)
         tag(c, x0 + 0.36, y0 + h - 0.36, letter)
-        sk(c, name, x0 + w / 2, y0 + h / 2 - 0.2, bond=0.62)
+        sk(c, name, x0 + w / 2, y0 + h / 2 - 0.2, bond=0.62, h=(4,) if letter == "b" else ())

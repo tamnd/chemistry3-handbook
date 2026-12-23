@@ -53,7 +53,7 @@ title: Solutions
 ::: solution exr:add-shares-and-back
 1. Hydroxyethanal: $15.7/16.7 = 0.940$, and $-2.479 \times \ln 15.7 = -6.8$. Butanal: $0.60/1.60 = 0.375$, and $-2.479 \times \ln 0.60 = +1.3$.
 2. Changed over unchanged is $25/75 = 0.33$.
-3. A share of 1 % is $K = 1/99 = 0.0101$. Ten times this is 0.101, and the share is $0.101/1.101 = 9.2$ %. A share of 50 % is $K = 1$, and with 10 the share is $10/11 = 91$ %. The same change in energy, 5.7 kJ/mol, gives 8 percent in the first case and 41 percent in the second.
+3. A share of 1 % is $K = 1/99 = 0.0101$. Ten times this is 0.101, and the share is $0.101/1.101 = 9.2$ %. A share of 50 % is $K = 1$, and with 10 the share is $10/11 = 91$ %. The same change in energy, 5.7 kJ/mol, gives 8 percentage points in the first case and 41 in the second.
 :::
 
 ::: answer exr:add-name-the-moves
@@ -241,7 +241,7 @@ A factor in the constant is a sum in the energy.
 ::: solution exr:add-predict-a-neighbour
 1. $2.0/0.0020 = 1{,}000$, and $1.4/0.0020 = 700$.
 2. $1.2 \times 1{,}000 = 1{,}200$, and $1.2 \times 700 = 840$.
-3. For 2-oxopropanal: $2.479 \times \ln(1{,}270/1{,}200) = 0.1$ and $2.479 \times \ln(2{,}700/1{,}200) = 2.0$ kJ/mol. For the acid: $2.479 \times \ln(300/840) = -2.6$ and $2.479 \times \ln(1{,}100/840) = +0.7$ kJ/mol. Your numbers lie between the measured ones in both cases. The scatter of the measurements is larger than the error of the idea.
+3. For 2-oxopropanal: $2.479 \times \ln(1{,}270/1{,}200) = 0.1$ and $2.479 \times \ln(2{,}700/1{,}200) = 2.0$ kJ/mol. For the acid: $2.479 \times \ln(300/840) = -2.6$ and $2.479 \times \ln(1{,}100/840) = +0.7$ kJ/mol. For the acid, your number lies between the two measured ones. For 2-oxopropanal it is a little below both, but only 0.1 kJ/mol from the nearer one, while the two measured ones are 1.9 kJ/mol apart. The scatter of the measurements is about as large as the error of the idea.
 4. You used that the effect of a group does not depend on its neighbour. This must fail when two groups touch each other, for example when a crowd is already there, or when two strong pullers stand at the same C=O and each gets less than it would get without the other. It also fails for a molecule in which the group itself changes with the pH.
 :::
 

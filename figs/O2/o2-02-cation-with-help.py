@@ -11,7 +11,7 @@ H = 1.85
             "bonds, and a curved arrow goes from a lone pair of the oxygen atom to the bond between them. Right: C=O with the positive charge at the oxygen atom.")
 def cation(c):
     page(c, FULL, H)
-    y = 2.75
+    y = 3.05
     _, p = st(c, M, 1, 3.1, y, bond=1.05)
     _, q = st(c, M, 2, 10.3, y, bond=1.05)
     ring(c, p(2), CENTRE, 0.2)

@@ -86,16 +86,23 @@ def ring(c, p, colour, r=0.24, width=1.1):
 
 def full(c, p, r=0.2, colour="ink"):
     """A full disc with a white O: an oxygen atom with a mark."""
-    c.circle(tuple(p), r, color=colour, width=0.6, fill=colour, layer=2)
+    c.circle(tuple(p), r, color=colour, width=0.6, fill=colour, layer=4)
     c.text(tuple(p), r"\textbf{O}", color="white")
 
 
 def full_oh(c, p, side=1, colour="ink"):
     """The same mark for an OH group whose O is at p. side is +1 when the H is at the right of the O and -1 at the left."""
     x, y = p
-    c.rounded_rect(min(x, x + 0.45 * side), y - 0.17, max(x, x + 0.45 * side), y + 0.17, 0.01, color=None, fill="white", layer=2)
+    c.rounded_rect(min(x, x + 0.45 * side), y - 0.17, max(x, x + 0.45 * side), y + 0.17, 0.01, color=None, fill="white", layer=4)
     full(c, p, colour=colour)
     c.text((x + 0.21 * side, y), STRUT + r"$\mathrm{H}$", pos="right" if side > 0 else "left", gap=0, color=colour)
+
+
+def balance(c, x, y0, y1):
+    """The sign of a balance that stands upright between y0 and y1: two half arrows, down at the left and up at the right."""
+    for u, a, b, s in ((x - 0.07, y1, y0, 1), (x + 0.07, y0, y1, -1)):
+        c.polyline([(u, a), (u, b)], color="ink", width=0.9)
+        c.polyline([(u, b), (u - 0.13 * s, b + 0.2 * s)], color="ink", width=0.9)
 
 
 def dots(c, x, y, many, changed, across, step=0.26, r=0.085, colour=CENTRE):
@@ -147,6 +154,6 @@ def number(v, digits=2):
 
 
 __all__ = ["CENTRE", "FULL", "GREY", "HYDRATION", "IN", "K", "MOVES", "NEW", "OLD", "OUT", "PT", "R", "RIGHT", "ROUTE", "RT", "STRUT", "SUGAR",
-           "TRAFFIC", "WRONG", "bent", "both", "card", "ce", "corner", "cross", "dots", "figure", "flipped", "full", "full_oh", "glass", "height", "hook", "math", "mid",
+           "TRAFFIC", "WRONG", "balance", "bent", "both", "card", "ce", "corner", "cross", "dots", "figure", "flipped", "full", "full_oh", "glass", "height", "hook", "math", "mid",
            "mixed", "mol", "molecules", "move", "np", "number", "page", "place", "put", "record", "ring", "say", "share", "sign", "sk", "st", "tag",
            "tint", "turned", "word"]
