@@ -24,7 +24,7 @@ Nhìn thì không biết được, và cái từ cũng chẳng giúp gì. Đây 
 
 Baking soda là $\ce{NaHCO3}$, thứ bột của Mục 1.1. Soda giặt là $\ce{Na2CO3}$, sodium carbonate (natri cacbonat). Nó gây kích ứng mắt, nên người làm việc với nó đeo kính. Nước soda thì hoàn toàn không phải là muối của natri. Đó là nước có carbon dioxide ở trong.
 
-Thứ thứ tư nguy hiểm. Caustic soda, tức xút hay xút ăn da, là $\ce{NaOH}$, sodium hydroxide (natri hiđroxit), và nó làm bỏng da và mắt rất nặng. Người ta bán nó để thông cống, nên nó có thể đang ở trong một cái tủ nhà bạn. Chỗ của nó là trong cái chai riêng, đậy kín, ngoài tầm với của trẻ em, vì chỉ một giọt bắn lên cũng có thể làm hỏng một con mắt.
+Còn thứ cuối cùng thì nguy hiểm. Caustic soda, tức xút hay xút ăn da, là $\ce{NaOH}$, sodium hydroxide (natri hiđroxit), và nó làm bỏng da và mắt rất nặng. Người ta bán nó để thông cống, nên nó có thể đang ở trong một cái tủ nhà bạn. Chỗ của nó là trong cái chai riêng, đậy kín, ngoài tầm với của trẻ em, vì chỉ một giọt bắn lên cũng có thể làm hỏng một con mắt.
 
 Hãy so sánh hai tấm nhãn trong @fig:nam-caustic. Caustic soda và soda giặt nghe như hai anh em. Ô nguy hiểm trên nhãn thì không.
 
@@ -32,7 +32,7 @@ Hãy so sánh hai tấm nhãn trong @fig:nam-caustic. Caustic soda và soda gi�
 Ô nguy hiểm của nhãn nói bằng những câu quy định sẵn rằng chất ấy có thể gây ra điều gì [@pubchem2026]. "Nguy hiểm" là từ cảnh báo mạnh hơn, "Cảnh báo" là từ nhẹ hơn.
 :::
 
-Đến máy cũng mắc bẫy của từ này. Khi chúng tôi xem, hồ sơ của soda giặt trong PubChem có một câu lạ ở gần đầu trang: "Soda is a beverage consisting of carbonated water and a flavoring", nghĩa là soda là đồ uống gồm nước có ga và hương liệu. Một người nào đó, hay một chương trình nào đó, đã ghép theo từ chứ không theo chất. Đừng uống soda giặt chỉ vì một cơ sở dữ liệu gọi nó là đồ uống.
+Đến máy tính cũng mắc bẫy vì từ này. Khi chúng tôi xem, hồ sơ của soda giặt trong PubChem có một câu lạ ở gần đầu trang: "Soda is a beverage consisting of carbonated water and a flavoring", nghĩa là soda là đồ uống gồm nước có ga và hương liệu. Một người nào đó, hay một chương trình nào đó, đã ghép theo từ chứ không theo chất. Đừng uống soda giặt chỉ vì một cơ sở dữ liệu gọi nó là đồ uống.
 
 Còn cái mã trên gói bánh quy? Trong @fig:nam-four-labels đó là E 500(ii), và chữ (ii) nhỏ xíu ấy là quan trọng. Trong danh mục phụ gia thực phẩm, E 500(i) là sodium carbonate. Đó chính là chất của soda giặt, được làm đủ sạch cho thực phẩm. E 500(ii) là sodium hydrogencarbonate. Nhiều bao bì chỉ in "E 500". Khi đó bạn biết họ mà không biết tên.
 
@@ -53,7 +53,7 @@ Trong 5,0 g mỗi thứ bột có bao nhiêu natri?
 
 *Soda giặt.* Một mol $\ce{Na2CO3}$ nặng 105,988 g. Vậy 5,0 g là $5{,}0 / 105{,}988 = 0{,}0472$ mol. Ở đây mỗi đơn vị có hai ion sodium: $2 \times 0{,}0472 \times 22{,}990 = 2{,}17$ g.
 
-*So sánh.* $2{,}17 / 1{,}37$ vào khoảng 1,6. Cùng một gam, soda giặt có lượng natri nhiều hơn một lần rưỡi so với baking soda. Hình vẽ cũng nói thế: $16 / 10 = 1{,}6$.
+*So sánh.* $2{,}17 / 1{,}37$ vào khoảng 1,6. Cùng một gam, soda giặt có lượng natri gấp hơn một lần rưỡi baking soda. Hình vẽ cũng nói thế: $16 / 10 = 1{,}6$.
 :::
 
 ::: example ex:nam-foam (Có bao nhiêu khí?)
@@ -106,9 +106,9 @@ Người làm bánh, người phụ việc và người trên tàu đáng lẽ n
 Ba câu hỏi trước khi có ai rót gì. Cái tên không nằm trong đó, vì chính cái tên là thứ ta không tin.
 :::
 
-Câu hỏi tốt nhất đứng đầu: có công thức không? Nếu không có, hãy tìm một con số. Nếu số cũng không có, hãy hỏi người đã đổ vào chai. Và nếu không ai biết thì không ai dùng. Đừng nếm, đừng ngửi, và đừng trộn với thứ khác để xem có gì xảy ra, vì chất bên trong có thể làm bạn bị bỏng hoặc toả ra khí độc.
+Câu hỏi tốt nhất đứng đầu: có công thức không? Nếu không có, hãy tìm một con số. Nếu số cũng không có, hãy hỏi người đã đổ chất ấy vào chai. Và nếu không ai biết thì không ai dùng. Đừng nếm, đừng ngửi, và đừng trộn với thứ khác để xem có gì xảy ra, vì chất bên trong có thể làm bạn bị bỏng hoặc toả ra khí độc.
 
-Có một thói quen giúp bạn khỏi mọi rắc rối này. Bột hay chất lỏng ở nguyên trong bao bì lúc mua về, còn nguyên nhãn. Lọ mứt cũ đựng bột trắng thì chẳng có nhãn nào, và một em nhỏ sẽ tưởng đó là đường.
+Có một thói quen giúp bạn tránh được mọi rắc rối này. Bột hay chất lỏng ở nguyên trong bao bì lúc mua về, còn nguyên nhãn. Lọ mứt cũ đựng bột trắng thì chẳng có nhãn nào, và một em nhỏ sẽ tưởng đó là đường.
 
 ::: check chk:one-word
 1. Một gói ngũ cốc ghi "E 500". Đó có thể là hai chất nào?
