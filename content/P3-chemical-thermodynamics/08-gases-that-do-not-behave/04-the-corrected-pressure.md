@@ -90,7 +90,7 @@ The same formula has a gift in it. Put the liquid volume in, and you get $\phi$ 
 By the law of corresponding states you need no new sum for each gas. @fig:fug-phi-map has $\phi$ for round molecules, with both axes in critical units.
 
 ::: figure fig:fug-phi-map {fig=p3-08-phi-map width=1}
-$\phi$ for a gas with $\omega = 0$, by the equation of Peng and Robinson. Find your temperature and your pressure in critical units. For argon, methane and nitrogen it is good to a few percent.
+$\phi$ for a gas with $\omega = 0$, by the equation of Peng and Robinson. Find your temperature and your pressure in critical units. For argon, methane and nitrogen it reads a little low: by 4 percent at the critical pressure and by 5 to 7 percent at three times that.
 :::
 
 Read it from the left to the right: at low pressure $\phi$ is 1. Near the critical temperature it falls fast. Above about three times the critical temperature it stays close to 1 and then goes over it.
