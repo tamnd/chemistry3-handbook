@@ -1,0 +1,48 @@
+# O2, chapter 5. Half-lives in water at 25 °C from three constants, k = kA 10^-pH + kN + kB 10^(pH - 14), W. Mabey and T. Mill, J. Phys. Chem. Ref. Data 7
+# (1978) 383, Tables 5.6 (ethyl acetate) and 5.8 (acetamide); data set data/O2/acyl-half-lives. The amide was measured at 75 °C and carried to 25 °C by the
+# authors. The still picture is figs/O2/o2-05-half-life-at-ph.py.
+inputs:
+  - key: ph
+    label: {en: "pH of the water", vi: "pH của nước"}
+    min: 0
+    max: 14
+    step: 0.1
+    start: 7
+readout:
+  - key: ester
+    label: {en: "Half-life of ethyl acetate", vi: "Chu kỳ bán hủy của ethyl acetate"}
+    unit: {en: years, vi: năm}
+    digits: 2
+  - key: amide
+    label: {en: "Half-life of acetamide", vi: "Chu kỳ bán hủy của acetamide"}
+    unit: {en: years, vi: năm}
+    digits: 2
+  - key: times
+    label: {en: "The amide waits so many times as long", vi: "Amide chờ lâu hơn bấy nhiêu lần"}
+    digits: 0
+say:
+  rest:
+    en: "Near neutral water both are at their most patient. The ester has months or years, and the amide has centuries."
+    vi: "Gần môi trường trung tính cả hai đều kiên nhẫn nhất. Ester có nhiều tháng hoặc nhiều năm, còn amide có hàng thế kỷ."
+  acid:
+    en: "The acid does the work now. One unit of pH less, and each half-life is about ten times shorter."
+    vi: "Bây giờ acid làm việc. pH giảm một đơn vị thì mỗi chu kỳ bán hủy ngắn đi khoảng mười lần."
+  base:
+    en: "Hydroxide does the work now. One unit of pH more, and each half-life is about ten times shorter."
+    vi: "Bây giờ hydroxide làm việc. pH tăng một đơn vị thì mỗi chu kỳ bán hủy ngắn đi khoảng mười lần."
+  life:
+    en: "At this pH half of the acetamide would be gone within one human life of 80 years."
+    vi: "Ở pH này, một nửa lượng acetamide sẽ mất đi trong vòng một đời người 80 năm."
+# By hand at pH 7: 1.1e-4 * 1e-7 + 1.5e-10 + 0.11 * 1e-7 = 1.1e-11 + 1.5e-10 + 1.1e-8 = 1.1161e-8 per second, ln 2 over it is 6.21e7 s = 1.97 years.
+# Acetamide at pH 14: 4.71e-5 per second and 8.36e-20, so 1.47e4 s, about four hours.
+checks:
+  - in: {ph: 7}
+    out: {ester: 1.967969601795, amide: 3960.423499032, times: 2012.441399207, say: rest}
+  - in: {ph: 4.8}
+    out: {ester: 11.19046516709, amide: 165.7363684321, times: 14.8104985769, say: acid}
+  - in: {ph: 8.5}
+    out: {ester: 0.06311624288094, amide: 147.4427792851, times: 2336.051269136, say: base}
+  - in: {ph: 2}
+    out: {ester: 0.01996501070716, amide: 0.2627333578141, times: 13.15969030359, say: life}
+  - in: {ph: 14}
+    out: {ester: 1.996773517789e-7, amide: 0.0004663377648754, times: 2335.456478769, say: life}

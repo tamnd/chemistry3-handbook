@@ -62,7 +62,7 @@ Why can you not climb? Take an ester and a chloride ion. The chloride can come i
 In @fig:acy-stairs you choose the start and the end, and you see which group would leave. Try to find a pair where your guess is wrong.
 
 ::: figure fig:acy-stairs {fig=o2-05-acyl-stairs width=1 interactive=acyl-stairs}
-Two steps of the ladder, and what stands in the middle between them. The number beside each group is the p$K_\mathrm{a}$ of its acid. "Down" and "up" mean the direction on the ladder only. R is any chain.
+Two steps of the ladder, and what stands in the middle between them. The number beside each group is the p$K_\mathrm{a}$ of its acid. "Down" and "up" mean the direction on the ladder only. A carboxylate starts as an OH that comes in, with the 14 of water. R is any chain.
 :::
 
 ## A witness who was not asked {#sec:acy-witness}

@@ -37,11 +37,11 @@ def back(c):
         x, y = 11.24 + 0.42 * k, 5.45
         c.rounded_rect(x - 0.16, y - 0.16, x + 0.16, y + 0.16, 0.04, color="ink", width=0.8, fill="white")
         c.circle((x, y), 0.08, n=24, color=None, fill=HEAVY, layer=MARK)          # an acid keeps both oxygen atoms of the middle
-    bent(c, (5.9, 3.2), (4.35, 1.6), rise=-0.35, colour="ink")
+    bent(c, (5.9, 3.2), (4.9, 1.7), rise=-0.35, colour="ink")
     words(c, 6.0, 2.4, "one of the two OH goes out again", pos="right")
-    panel(c, 0.1, 0.35, 4.2, 2.9)
-    words(c, 2.15, 2.5, "4 turn back to ester")
-    crowd(c, 1.52, 1.75, 2, 2)
-    words(c, 2.15, 1.0, "2 with the mark, 2 without it")
+    panel(c, 0.1, 0.35, 4.75, 2.9)
+    words(c, 2.42, 2.5, "4 turn back to ester")
+    crowd(c, 1.79, 1.75, 2, 2)
+    words(c, 2.42, 1.0, "2 with the mark, 2 without it")
     heavy(c, (6.1, 0.75), (0, 0))
     words(c, 6.35, 0.75, "the mark: one atom of heavy oxygen", pos="right")

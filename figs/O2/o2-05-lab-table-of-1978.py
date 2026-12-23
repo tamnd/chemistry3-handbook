@@ -24,7 +24,7 @@ def table(c):
     page(c, FULL, H)
     y0, dy = 1.35, 0.68
     top = y0 + dy * len(ROWS)
-    at = scale(c, 4.75, 13.0, y0 - 0.25, math.log10(600), math.log10(1000 * YEAR))
+    at = scale(c, 4.75, 13.0, y0 - 0.25, math.log10(600), math.log10(1000 * YEAR), marks=False)
     for t, s in (("1 hour", 3600), ("1 day", 86400), ("1 year", YEAR), ("100 years", 100 * YEAR)):
         x = at(math.log10(s))
         c.segment((x, y0 - 0.25), (x, top), color="light", width=0.7, layer=BACK)

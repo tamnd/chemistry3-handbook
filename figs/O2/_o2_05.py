@@ -158,7 +158,7 @@ def zig(tokens, up=True):
     """The SMILES with atom maps and the places of an open zigzag chain. The tokens are C, O, N (with its H), CO (with =O), CM (with a CH3 branch)
     and P (a benzene ring that is joined at 1 and 4). Gives (smiles, xy, first and last number, list of the numbers of each token)."""
     smiles, xy, groups, n = "", {}, [], 0
-    x, y, s = 0.0, 0.0, 1 if up else -1
+    x, y = 0.0, 0.0
     low = not up
     for k, t in enumerate(tokens):
         n += 1
@@ -216,16 +216,28 @@ def bottle(c, x, y, high, colour="ink"):
         c.segment((x - 0.9 * w, y + v * h), (x + 0.9 * w, y + v * h), color="muted", width=0.5)
 
 
+def tablets(c, x, y, w=1.5, h=2.1):
+    """An open bottle with tablets and its cap beside it."""
+    r = 0.42 * w
+    side = [(-w / 2, 0), (-w / 2, 0.68 * h), (-r, 0.8 * h), (-r, h), (r, h), (r, 0.8 * h), (w / 2, 0.68 * h), (w / 2, 0)]
+    c.polygon([(x + a, y + b) for a, b in side], fill=tint("#B45309", 0.72), color="ink", width=1.0)
+    c.rounded_rect(x - w / 2 + 0.06, y + 0.5, x + w / 2 - 0.06, y + 1.2, 0.05, fill="white", color="ink", width=0.7)
+    words(c, x, y + 0.85, "tablets")
+    for a, b in ((-0.5, 0.13), (-0.17, 0.13), (0.17, 0.13), (0.5, 0.13), (-0.34, 0.34), (0.0, 0.34), (0.34, 0.34)):
+        c.rounded_rect(x + a - 0.15, y + b - 0.075, x + a + 0.15, y + b + 0.075, 0.07, fill="white", color="ink", width=0.6)
+    c.rounded_rect(x + 0.95, y, x + 1.95, y + 0.42, 0.06, fill=tint("ink", 0.8), color="ink", width=0.8)
+
+
 def seconds(name):
     return half_life(name)
 
 
-def scale(c, x0, x1, y, lo, hi, ticks=(), colour="ink"):
+def scale(c, x0, x1, y, lo, hi, ticks=(), colour="ink", marks=True):
     """A line of powers of ten from 10**lo to 10**hi. ticks are (exponent or value in log10, words). Gives the function from log10 to x."""
     def at(e):
         return x0 + (x1 - x0) * (e - lo) / (hi - lo)
     c.path([(x0, y), (x1, y)], color=colour, width=0.8, arrow="")
-    for e in range(math.ceil(lo), math.floor(hi) + 1):
+    for e in range(math.ceil(lo), math.floor(hi) + 1) if marks else ():
         c.segment((at(e), y - 0.07), (at(e), y + 0.07), color=colour, width=0.6)
     for e, t in ticks:
         c.segment((at(e), y - 0.12), (at(e), y + 0.12), color=colour, width=0.9)
@@ -235,5 +247,5 @@ def scale(c, x0, x1, y, lo, hi, ticks=(), colour="ink"):
 
 __all__ = ["CENTRE", "CROSS", "Canvas", "FILL", "FLAT", "HEAVY", "HYDROLYSIS", "IN", "MARK", "OUT", "PKA", "PLACES", "POOR", "PT", "R3", "RICH", "RIGHT", "STRUT",
            "TAIL", "TRAFFIC", "WRONG", "YEAR", "acyl", "bent", "both", "bottle", "corner", "cross", "dots", "general", "half_life", "heavy", "hook", "lines",
-           "mark", "molecules", "move", "np", "page", "panel", "put", "record", "ring", "scale", "seconds", "shape", "share", "short", "state", "step", "tint", "way", "word",
+           "mark", "molecules", "move", "np", "page", "panel", "put", "record", "ring", "scale", "seconds", "shape", "share", "short", "state", "step", "tablets", "tint", "way", "word",
            "words", "zig"]

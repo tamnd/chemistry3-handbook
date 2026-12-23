@@ -41,7 +41,7 @@ The word of this reaction is A L, two letters. Every reaction of this chapter ha
 @fig:acy-intermediate-turn shows the middle from all sides. If you read on paper, hold three pencils flat in one hand, like the three neighbours of the C=O, and let a fourth one come from above. The three have to bend down.
 
 ::: figure fig:acy-intermediate-turn {fig=o2-05-intermediate-turn width=1 interactive=intermediate-turn}
-Flat, then tetrahedral, then flat again. The three small numbers are the angles between the old neighbours. Turn the molecule and look along the C=O: you see the plane as a line, and the free room on both sides of it.
+Flat, then tetrahedral, then flat again. The small number is the angle at the carbon atom between O and R, two of the old neighbours. Turn the molecule and look along the C=O: you see the plane as a line, and the free room on both sides of it.
 :::
 
 ## Does the middle exist? {#sec:acy-heavy-oxygen}

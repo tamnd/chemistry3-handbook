@@ -2,23 +2,11 @@
 # left out on purpose: the names of the substances from which such an ester is made
 
 import numpy as np
-from _o2_05 import CENTRE, IN, OUT, PLACES, bent, general, mark, page, panel, ring, tint, words
+from _o2_05 import CENTRE, IN, OUT, PLACES, bent, general, mark, page, panel, ring, tablets, words
 
 from chb.figlib import FULL, figure
 
 H = 2.35
-
-
-def bottle(c, x, y, w=1.5, h=2.1):
-    """An open bottle with tablets and its cap beside it."""
-    r = 0.42 * w
-    side = [(-w / 2, 0), (-w / 2, 0.68 * h), (-r, 0.8 * h), (-r, h), (r, h), (r, 0.8 * h), (w / 2, 0.68 * h), (w / 2, 0)]
-    c.polygon([(x + a, y + b) for a, b in side], fill=tint("#B45309", 0.72), color="ink", width=1.0)
-    c.rounded_rect(x - w / 2 + 0.06, y + 0.5, x + w / 2 - 0.06, y + 1.2, 0.05, fill="white", color="ink", width=0.7)
-    words(c, x, y + 0.85, "tablets")
-    for a, b in ((-0.5, 0.13), (-0.17, 0.13), (0.17, 0.13), (0.5, 0.13), (-0.34, 0.34), (0.0, 0.34), (0.34, 0.34)):
-        c.rounded_rect(x + a - 0.15, y + b - 0.075, x + a + 0.15, y + b + 0.075, 0.07, fill="white", color="ink", width=0.6)
-    c.rounded_rect(x + 0.95, y, x + 1.95, y + 0.42, 0.06, fill=tint("ink", 0.8), color="ink", width=0.8)
 
 
 @figure("o2-05-three-views-old-tablet", size=(FULL, H), aspect="auto", kind="three-views",
@@ -31,7 +19,7 @@ def three(c):
     for x, t in zip(xs, ("what you notice", "what the molecules do", "what a chemist writes"), strict=True):
         panel(c, x, 0.05, x + 4.35, 5.2)
         words(c, x + 2.18, 5.55, t)
-    bottle(c, 1.6, 0.55)
+    tablets(c, 1.6, 0.55)
     s = np.linspace(0, 1, 40)
     for k in (-1, 0, 1):
         c.path(np.stack([1.6 + 0.34 * k + 0.09 * np.sin(9 * s + k), 2.8 + 0.95 * s], axis=1), color="muted", width=1.0)

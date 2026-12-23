@@ -22,7 +22,7 @@ def nylon(c):
     dots(c, at(ends[0]), -1)
     dots(c, at(ends[1]), 1)
     a, n = at(groups[6][0]), at(groups[7][0])
-    c.circle(((a[0] + n[0]) / 2, (a[1] + n[1]) / 2 + 0.25), 1.12, n=60, fill="#FDE9D3", color="#B45309", width=1.0, dash="dashed", layer=BACK)
+    c.circle(((a[0] + n[0]) / 2, (a[1] + n[1]) / 2 + 0.3), 1.28, n=60, fill="#FDE9D3", color="#B45309", width=1.0, dash="dashed", layer=BACK)
     words(c, (a[0] + n[0]) / 2, 4.6, "one link", "#B45309")
     for lo, hi, t in ((groups[1][0], groups[6][0], "six carbon atoms, from the acid"), (groups[7][0], groups[14][0], "six carbon atoms, from the amine")):
         c.brace((at(hi)[0] + 0.15, 1.25), (at(lo)[0] - 0.15, 1.25), color="ink")

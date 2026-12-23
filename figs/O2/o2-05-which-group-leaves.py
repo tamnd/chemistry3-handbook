@@ -21,7 +21,7 @@ def groups(c):
     page(c, FULL, H)
     places = CROSS | {5: (1.5, 0.866), 7: (2.5, 0.866)}
     for k, (title, new, a, ta, tail, b, tb) in enumerate(ROWS):
-        x0 = 0.05 + 4.48 * k
+        x0 = 0.05 + 4.46 * k
         panel(c, x0, 0.75, x0 + 4.38, 5.2)
         words(c, x0 + 2.19, 5.6, title)
         d, at = general(c, "[CH3:1][C:2]([O-:3])(" + new + ")" + tail, places, x0 + 1.75, 3.1, None, {6: IN, 4: OUT}, letters=(1,), anchor=2, bond=0.85)

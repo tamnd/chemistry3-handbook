@@ -107,7 +107,7 @@ So "ethyl acetate lives for two years in water" is not wrong. It is only half a 
 In @fig:acy-half-life-at-ph you move the pH yourself. Find the pH at which acetamide would be half gone within one human life, if there is one.
 
 ::: figure fig:acy-half-life-at-ph {fig=o2-05-half-life-at-ph width=1 interactive=half-life-at-ph}
-The half-life of an ester and an amide at a pH that you choose, at 25 °C. The bar on the right has ten powers of ten, from a minute to a million years. The amide was measured hot, and its numbers are extrapolated.
+The half-life of an ester and an amide at a pH that you choose, at 25 °C. The two bars run on a line of nearly twelve powers of ten, from a minute to a million years. The amide was measured hot, and its numbers are extrapolated. From the rounded constants it comes out at 3,960 years at pH 7, where the table prints 3,950.
 :::
 
 ## A low valley or a high pass? {#sec:acy-high-pass}

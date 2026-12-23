@@ -44,11 +44,11 @@ def fat(c):
     c.path(spine, width=0.9)
     for y in ys:
         c.path([(0.55, y), (1.05, y)], width=0.9)
-        side(c, 1.25, y, b, 9, False)
+        side(c, 1.25, y, b, 7, False)
     c.path([(1.5, 7.2), (1.5, 1.35)], color="#BE123C", width=1.2, dash="dashed")
     words(c, 1.75, 1.15, "the bonds that open", "#BE123C", "right")
     words(c, 2.6, 7.5, "a fat: three esters in one molecule")
-    way(c, 6.15, 3.95, 0.9)
+    way(c, 5.75, 3.95, 1.0)
     x = 7.65
     c.path([(x, y) for y in ys], width=0.9)
     for y in ys:
