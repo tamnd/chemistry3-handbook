@@ -22,7 +22,7 @@ A young reader does this lab with an adult.
 - **No sun and no lamp in the mirrors.** The table stands away from the window, where no direct sun falls on it. A mirror sends the full light of the sun into an eye. Nobody looks at the sun, a lamp or a laser in a mirror.
 - **Children and animals.** No child under six years and no animal is in the room. Tape and small pieces of paper go into the mouth quickly.
 - **If a person chokes or has swallowed a thing, call the emergency number at once** [@poisoncontrolfirstaid2026]. Write the number here before you start: ______
-- **Wear:** nothing special. Nothing here splashes. Do not bend the mirrors, because plastic can crack and then has sharp edges. A mirror that has a crack or a sharp edge is not used: an adult wraps it in thick paper and puts it into the bin.
+- **Wear:** safety glasses, because plastic that cracks can throw a sharp piece. Do not bend the mirrors for the same reason. A mirror that has a crack or a sharp edge is not used: an adult wraps it in thick paper and puts it into the bin.
 - **Throw away and keep:** the paper goes into the bin for paper. The mirrors go into a drawer or a closed envelope, never on a window sill. A thin mirror bends, and a bent mirror collects the light of the sun and can start a fire. Keep them, because you need one in Chapter 3.
 
 :::
