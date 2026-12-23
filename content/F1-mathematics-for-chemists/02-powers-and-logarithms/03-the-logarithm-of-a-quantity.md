@@ -95,7 +95,7 @@ Suppose a pH meter is right to 0.02, and it shows 4.26. Then the pH is somewhere
 
 ::: derivation der:lgs-small (What a step of 0.01 means) {lean="none: a table of powers of ten"}
 Two solutions differ by 0.01 in pH. By @eq:lgs-difference the factor between their concentrations is
-$$ 10^{0.01} = 1.0233. $$
+$$ 10^{\qty{0.01}{}} = \qty{1.0233}{}. $$
 The larger one is 2.33 % above the smaller one. For larger steps do the same:
 
 | Step in pH | Factor | More hydrogen ions | 230 % times the step |
@@ -113,7 +113,7 @@ Where does the 230 come from? For now it is only something that we see in the ta
 
 ::: example ex:lgs-meter (What a reading is worth)
 The meter shows 4.26 and is right to 0.02. The best value is
-$$ [\ce{H+}] = 10^{-4.26}\ \mathrm{mol/L} = \qty{5.5e-5}{mol/L}. $$
+$$ [\ce{H+}] = 10^{-\qty{4.26}{}}\ \mathrm{mol/L} = \qty{5.5e-5}{mol/L}. $$
 At 4.28 it would be $\qty{5.2e-5}{mol/L}$, and at 4.24 it would be $\qty{5.8e-5}{mol/L}$. So the concentration is known to about 5 %, in agreement with the table.
 
 That is why the result has two digits, 5.5, and not three. In a pH, the number before the point gives only the power of ten. The digits *after* the point carry the measurement. A pH with two decimals is worth a concentration with two digits.
@@ -167,7 +167,7 @@ The energy of a reaction and its equilibrium constant at 25 °C. The upper ruler
 <!-- chb:allow N007 the energy is given in the question, and it belongs to no reaction of a table -->
 A reaction has $\Delta_\mathrm{r}G^\circ = \qty{-20}{kJ/mol}$ at 25 °C. How large is $K$? From @eq:lgs-gibbs
 <!-- chb:allow N007 the energy is given in the question, and it belongs to no reaction of a table -->
-$$ \log_{10} K = \frac{\qty{20}{kJ/mol}}{\qty{5.708}{kJ/mol}} = 3.504, \qquad K = 10^{3.504} = 3.2\times10^{3}. $$
+$$ \log_{10} K = \frac{\qty{20}{kJ/mol}}{\qty{5.708}{kJ/mol}} = \qty{3.504}{}, \qquad K = 10^{\qty{3.504}{}} = \qty{3.2}{}\times10^{3}. $$
 
 <!-- chb:allow N007 the energy is given in the question, and it belongs to no reaction of a table -->
 Now double the energy, to $\qty{-40}{kJ/mol}$. The logarithm doubles to 7.008, and $K = 1.0\times10^{7}$. That is not twice the first constant. It is its *square*, by @eq:lgs-power.

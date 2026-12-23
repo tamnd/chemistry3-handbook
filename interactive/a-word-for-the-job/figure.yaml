@@ -1,0 +1,47 @@
+# S1, chapter 3. The child chooses a job (a pillow, a chair or a sock) and one of two words, and sees what comes of it. Word 1 is soft
+# or stretchy, word 2 is hard or stiff. The still picture is figs/S1/s1-03-a-word-for-the-job.py, with all six.
+inputs:
+  - key: job
+    label: {en: "Choose a thing", vi: "Chọn đồ vật"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: word
+    label: {en: "Choose a word for it", vi: "Chọn từ cho đồ vật"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+say:
+  pillow-soft:
+    en: "The pillow is soft. The head of Teddy sinks in. He sleeps well."
+    vi: "Cái gối mềm. Đầu của Teddy lún xuống gối. Teddy ngủ ngon."
+  pillow-hard:
+    en: "This pillow is hard. It is a stone. Can Teddy sleep on it?"
+    vi: "Cái gối này cứng. Nó là một hòn đá. Teddy có ngủ trên đó được không?"
+  chair-soft:
+    en: "This chair is soft. It folds up under Teddy. What must a chair do?"
+    vi: "Cái ghế này mềm. Nó gập lại dưới người Teddy. Một cái ghế phải làm được gì?"
+  chair-hard:
+    en: "The chair is hard. It holds Teddy up."
+    vi: "Cái ghế cứng. Nó đỡ được Teddy."
+  sock-stretchy:
+    en: "The sock is stretchy. It opens wide, and the foot goes in."
+    vi: "Chiếc tất co giãn. Nó mở rộng ra, và bàn chân xỏ vào được."
+  sock-stiff:
+    en: "This sock is stiff. It is made of wood. The foot does not go in."
+    vi: "Chiếc tất này cứng đơ. Nó làm bằng gỗ. Bàn chân không xỏ vào được."
+checks:
+  - in: {job: 1, word: 1}
+    out: {good: 1, say: pillow-soft}
+  - in: {job: 1, word: 2}
+    out: {good: 0, say: pillow-hard}
+  - in: {job: 2, word: 1}
+    out: {good: 0, say: chair-soft}
+  - in: {job: 2, word: 2}
+    out: {good: 1, say: chair-hard}
+  - in: {job: 3, word: 1}
+    out: {good: 1, say: sock-stretchy}
+  - in: {job: 3, word: 2}
+    out: {good: 0, say: sock-stiff}

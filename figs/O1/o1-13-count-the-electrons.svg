@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure o1-13-count-the-electrons from figs/O1/o1-13-count-the-electrons.py, function count; fig:oxy-count -->
-<metadata id="m3-figure">{"name": "o1-13-count-the-electrons", "source": "figs/O1/o1-13-count-the-electrons.py", "function": "count", "labels": ["fig:oxy-count"], "sha256": "6c1a2e216b83ec103d0ccdaba4f900970e0325f36d7767e9d1ee47ebd8339317", "kind": "structure", "alt": "Ethanol, ethanal and ethanoic acid, with a number at each bond of the carbon atom that has the oxygen. Ethanol: 0, minus 1, minus 1, plus 1, and the sum is minus 1. Ethanal: 0, plus 2, minus 1, and the sum is plus 1. Ethanoic acid: 0, plus 2, plus 1, and the sum is plus 3. Over each of the two arrows stands: two electrons leave."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-count-the-electrons", "source": "figs/O1/o1-13-count-the-electrons.py", "function": "count", "labels": ["fig:oxy-count"], "sha256": "71390b9dc26febe22026073bc00fdb1f92ff6403cb9c2242d1b01a773ee957b6", "kind": "structure", "alt": "Ethanol, ethanal and ethanoic acid, with a number at each bond of the carbon atom that has the oxygen. Ethanol: 0, minus 1, minus 1, plus 1, and the sum is minus 1. Ethanal: 0, plus 2, minus 1, and the sum is plus 1. Ethanoic acid: 0, plus 2, plus 1, and the sum is plus 3. Over each of the two arrows stands: two electrons leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

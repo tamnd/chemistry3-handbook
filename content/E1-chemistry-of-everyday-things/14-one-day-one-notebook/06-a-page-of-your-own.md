@@ -16,6 +16,8 @@ Three invented packs, eight names on each, and one job for each name. The jobs o
 
 A job is something that you could see if the substance were missing. "Holds water, so that the paste does not dry" is a job. "Cares for your teeth" is not, because nobody could say what would be different without it. Some names have a job that has nothing to do with the thing. Perfume washes nothing, and a dye cleans no tooth. Write that too.
 
+A sunscreen is a good pack for this too. Its filters are in @sec:sun-limits, and the drops of its cream are in @sec:sun-cream.
+
 Has your pack fewer than eight names? Then take a second one to it. And if a name is left over that no list explains, put a question mark there.
 
 ## One day of cups {#sec:day-cups}

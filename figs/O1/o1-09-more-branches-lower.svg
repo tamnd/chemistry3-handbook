@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure o1-09-more-branches-lower from figs/O1/o1-09-more-branches-lower.py, function branches; fig:eli-branches-lower -->
-<metadata id="m3-figure">{"name": "o1-09-more-branches-lower", "source": "figs/O1/o1-09-more-branches-lower.py", "function": "branches", "labels": ["fig:eli-branches-lower"], "sha256": "853cb8cf957a70d6d519f69b6317e99b90d32ea54b55c0cfefa41f98cfe1246c", "kind": "graph", "alt": "Four levels above one common line for butane or 2-methylpropane, the products with hydrogen. But-1-ene is highest, 125.0 kJ/mol above it, then Z-but-2-ene with 117.9, 2-methylpropene with 116.3 and E-but-2-ene with 114.8. The lower part of the axis is cut."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-more-branches-lower", "source": "figs/O1/o1-09-more-branches-lower.py", "function": "branches", "labels": ["fig:eli-branches-lower"], "sha256": "c629009f8b94d374fe1583ea44ab4547dcad0f3ad1f220a73f1d76c0a0a97a60", "kind": "graph", "alt": "Four levels above one common line for butane or 2-methylpropane, the products with hydrogen. But-1-ene is highest, 125.0 kJ/mol above it, then Z-but-2-ene with 117.9, 2-methylpropene with 116.3 and E-but-2-ene with 114.8. The lower part of the axis is cut."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
