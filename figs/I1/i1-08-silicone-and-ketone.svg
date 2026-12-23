@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure i1-08-silicone-and-ketone from figs/I1/i1-08-a-gas-and-a-rock.py, function silicone_and_ketone; fig:sil-silicone-and-ketone -->
-<metadata id="m3-figure">{"name": "i1-08-silicone-and-ketone", "source": "figs/I1/i1-08-a-gas-and-a-rock.py", "function": "silicone_and_ketone", "labels": ["fig:sil-silicone-and-ketone"], "sha256": "793e13aabca4eebcbd9ce011155a6b8762ceff710022e0a64dc03ccf2239b50d", "kind": "structure", "alt": "Left, acetone: a carbon atom with a double bond to one oxygen and single bonds to two methyl groups, and there it ends. Right, a piece of a silicone: silicon and oxygen in turn in a long chain, with two methyl groups on each silicon atom and open ends on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-silicone-and-ketone", "source": "figs/I1/i1-08-a-gas-and-a-rock.py", "function": "silicone_and_ketone", "labels": ["fig:sil-silicone-and-ketone"], "sha256": "043482a722837d2e866464dcaa92d3334dbbeae46c5addb9d091151e7bd21cb1", "kind": "structure", "alt": "Left, acetone: a carbon atom with a double bond to one oxygen and single bonds to two methyl groups, and there it ends. Right, a piece of a silicone: silicon and oxygen in turn in a long chain, with two methyl groups on each silicon atom and open ends on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

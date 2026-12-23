@@ -107,17 +107,17 @@ def five(c):
     tri(c, (8.5, 5.4), 90, s)
     for sign in (-1, 1):
         tri(c, (11.6 + sign * s / R3, 5.6), 0 if sign < 0 else 180, s)
-    for m, a in ring(3, (8.5, 2.35), s):
-        tri(c, m, a, s)
-    two = double(4, (10.1, 1.75), 0.72)
+    for m, a in ring(3, (8.3, 2.35), 0.85):
+        tri(c, m, a, 0.85)
+    two = double(4, (10.15, 1.8), 0.66)
     for m, a in two:
-        tri(c, m, a, 0.72, dots=0.06)
+        tri(c, m, a, 0.66, dots=0.06)
     count = shared(double(12, (0, 0), 1.0))
     assert set(count[2:-2]) >= {2, 3} and set(shared(sheet(9, 5))) == {1, 2, 3}
-    for y in (1.75, 1.75 + 0.72 * R3):
-        dots(c, (13.0, y), (1, 0))
-        dots(c, (10.05, y), (-1, 0))
-    for x, y, name in ((3.55, 0.3, "A"), (8.5, 4.4, "B"), (11.6, 4.4, "C"), (8.5, 0.3, "D"), (11.55, 0.3, "E")):
+    for y in (1.8, 1.8 + 0.66 * R3):
+        dots(c, (12.85, y), (1, 0))
+        dots(c, (10.1, y), (-1, 0))
+    for x, y, name in ((3.55, 0.3, "A"), (8.5, 4.4, "B"), (11.6, 4.4, "C"), (8.3, 0.3, "D"), (11.47, 0.3, "E")):
         c.label((x, y), rf"\mathrm{{{name}}}", pos="center", gap=0)
 
 

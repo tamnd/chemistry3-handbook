@@ -49,6 +49,21 @@ def surveys():
     return _load("blood-lead").read()
 
 
+def blood(c, f, dots=0.075, dark="ink", pale=DOWN):
+    """Both curves of the surveys, broken where more than three years lie between two surveys. Gives back the points."""
+    rows = [((a + b) / 2, m, h) for a, b, m, h in surveys()]
+    gaps = 0
+    for col, colour, width in ((2, tint(pale, 0.35), 1.6), (1, dark, 2.0)):
+        for p, q in zip(rows, rows[1:], strict=False):
+            far = q[0] - p[0] > 3
+            gaps += far
+            c.segment(f(p[0], p[col]), f(q[0], q[col]), color=colour, width=width, dash="dashed" if far else "solid")
+        for r in rows:
+            c.circle(f(r[0], r[col]), dots, fill=colour, width=0.4)
+    assert gaps == 4 or gaps == 6, gaps
+    return rows
+
+
 def say(value, printed, digits=0, slack=None):
     """The printed number as TeX. It must be the rounded one."""
     slack = 0.51 * 10 ** -digits if slack is None else slack
@@ -93,18 +108,18 @@ def seen(p, turn=24, tilt=17):
 
 
 def model(c, at, k, atoms, bonds=(), turn=24, tilt=17, stick=1.8, show="none", colours=None, fade=0.0, size="scriptsize"):
-    """Balls [(place, symbol, radius in cm)] and sticks [(i, j)] around the point `at`, from back to front. k is the length
-    of one unit in cm. fade > 0 makes the balls at the back paler."""
+    """Balls [(place, symbol, radius in cm)] and sticks [(i, j)] or [(i, j, colour, width)] around the point `at`, from back to
+    front. k is the length of one unit in cm. fade > 0 makes the balls at the back paler."""
     q = [seen(p, turn, tilt) for p, _, _ in atoms]
     zs = [v[2] for v in q] or [0]
     low, high = min(zs), max(zs)
     parts = [(v[2], 1, i) for i, v in enumerate(q)]
-    parts += [((q[i][2] + q[j][2]) / 2 - 1e-6, 0, (i, j)) for i, j in bonds]
+    parts += [((q[b[0]][2] + q[b[1]][2]) / 2 - 1e-6, 0, b) for b in bonds]
     for _, what, d in sorted(parts, key=lambda t: t[:2]):
         if what == 0:
-            i, j = d
+            i, j, colour, width = (*d, STICK, stick) if len(d) == 2 else d
             a, b = np.array(at) + k * q[i][:2], np.array(at) + k * q[j][:2]
-            c.segment(a, b, color=STICK, width=stick)
+            c.segment(a, b, color=colour, width=width)
         else:
             p, s, r = atoms[d]
             place = np.array(at) + k * q[d][:2]

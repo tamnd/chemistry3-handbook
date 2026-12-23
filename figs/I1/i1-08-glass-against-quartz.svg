@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-08-glass-against-quartz from figs/I1/i1-08-glass.py, function glass_against_quartz; fig:sil-glass-quartz -->
-<metadata id="m3-figure">{"name": "i1-08-glass-against-quartz", "source": "figs/I1/i1-08-glass.py", "function": "glass_against_quartz", "labels": ["fig:sil-glass-quartz"], "sha256": "3d6a4f19b92f7dc81a9d491b6920139fad79d9f729a9ffca412d4d93ecc2f90d", "kind": "crystal", "alt": "Two nets drawn flat, each large pale atom with three red oxygen atoms around it. Left, a crystal: every ring has six pale atoms and the pattern repeats. Right, a glass: every pale atom again has three red neighbours, but the rings have four, five, six, seven or eight members and nothing repeats."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-glass-against-quartz", "source": "figs/I1/i1-08-glass.py", "function": "glass_against_quartz", "labels": ["fig:sil-glass-quartz"], "sha256": "fb2b32a1e974a6ce0be00395083d5b0d5bf3a6abc4d87ae89daa1223c8649121", "kind": "crystal", "alt": "Two nets drawn flat, each large pale atom with three red oxygen atoms around it. Left, a crystal: every ring has six pale atoms and the pattern repeats. Right, a glass: every pale atom again has three red neighbours, but the rings have four, five, six, seven or eight members and nothing repeats."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

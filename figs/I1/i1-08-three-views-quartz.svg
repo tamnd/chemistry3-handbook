@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.34pt" viewBox="0 0 378.07 125.34">
 <!-- figure i1-08-three-views-quartz from figs/I1/i1-08-a-gas-and-a-rock.py, function three_views_quartz; fig:sil-three-views-quartz -->
-<metadata id="m3-figure">{"name": "i1-08-three-views-quartz", "source": "figs/I1/i1-08-a-gas-and-a-rock.py", "function": "three_views_quartz", "labels": ["fig:sil-three-views-quartz"], "sha256": "793e13aabca4eebcbd9ce011155a6b8762ceff710022e0a64dc03ccf2239b50d", "kind": "three-views", "alt": "Three views of sand. What you see: a heap of yellowish grains. What the particles do: a frame of large pale balls and red balls, where each pale ball has sticks to four red ones and each red ball joins two pale ones. What the symbols say: the formula SiO2, one silicon for two oxygens, a ratio and no molecule."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-three-views-quartz", "source": "figs/I1/i1-08-a-gas-and-a-rock.py", "function": "three_views_quartz", "labels": ["fig:sil-three-views-quartz"], "sha256": "043482a722837d2e866464dcaa92d3334dbbeae46c5addb9d091151e7bd21cb1", "kind": "three-views", "alt": "Three views of sand. What you see: a heap of yellowish grains. What the particles do: a frame of large pale balls and red balls, where each pale ball has sticks to four red ones and each red ball joins two pale ones. What the symbols say: the formula SiO2, one silicon for two oxygens, a ratio and no molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

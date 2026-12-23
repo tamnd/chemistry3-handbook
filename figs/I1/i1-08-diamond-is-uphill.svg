@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.33pt" height="182.85pt" viewBox="0 0 349.33 182.85">
 <!-- figure i1-08-diamond-is-uphill from figs/I1/i1-08-one-element-many-faces.py, function uphill; fig:sil-diamond-uphill -->
-<metadata id="m3-figure">{"name": "i1-08-diamond-is-uphill", "source": "figs/I1/i1-08-one-element-many-faces.py", "function": "uphill", "labels": ["fig:sil-diamond-uphill"], "sha256": "a02417feb9e1573be14d9f5c469f10cfb914a628173c82039b56863991508f30", "kind": "energy-profile", "alt": "Three levels on one scale: graphite at 0, diamond at 2.9, so near that the two lines are almost one height, and free atoms far above at 717 kJ/mol. A broken hill with a question mark stands between graphite and diamond. A round window shows the small step at a scale fifty times larger."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-diamond-is-uphill", "source": "figs/I1/i1-08-one-element-many-faces.py", "function": "uphill", "labels": ["fig:sil-diamond-uphill"], "sha256": "854a4dc5a918b60b6514a759fec0d22c82878baf4860da72ee4960b0b892fbff", "kind": "energy-profile", "alt": "Three levels on one scale: graphite at 0, diamond at 2.9, so near that the two lines are almost one height, and free atoms far above at 717 kJ/mol. A broken hill with a question mark stands between graphite and diamond. A round window shows the small step at a scale fifty times larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

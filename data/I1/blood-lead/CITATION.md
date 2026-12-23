@@ -15,6 +15,12 @@ Thirteen surveys of the blood of children of one to five years in the United Sta
 - The surveys are samples. The source gives the errors in the report and not in this sheet. It asks for caution with some values and marks them there.
 - The numbers are for one country. They do not say what happened elsewhere.
 
+## Uncertainty
+
+- Each number is an estimate from a sample of children, and not a count of all children. The sheet gives no error for a value, so this file gives none.
+- The 95th percentile rests on few children of each survey and is less sure than the median.
+- The numbers are printed with one or two figures after the point. A small step from one survey to the next says little. The fall from the first survey to the last is far larger than any rounding.
+
 ## Who has read the numbers
 
 `fetch.py` compares each number with the cell of the sheet. No person has done it yet.

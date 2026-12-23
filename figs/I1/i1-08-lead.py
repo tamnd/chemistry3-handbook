@@ -3,11 +3,11 @@
 import math
 
 import numpy as np
-from chb.figlib import FULL, figure, tint
+from chb.figlib import FULL, figure
 from chb.figlib import elements as el
 from chb.figlib import physics as ph
 
-from _i1_08 import DOWN, MARK, NUMBER, UP, box, ce, page, rect, say, surveys
+from _i1_08 import DOWN, MARK, NUMBER, UP, blood, box, ce, page, rect, say
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -200,21 +200,6 @@ def patterson(c):
 
 
 # ----------------------------------------------------------------------------------------------------------- the blood
-def blood(c, f, dots=0.075, dark="ink", pale=DOWN):
-    """Both curves of the surveys, broken where more than three years lie between two surveys. Gives back the points."""
-    rows = [((a + b) / 2, m, h) for a, b, m, h in surveys()]
-    gaps = 0
-    for col, colour, width in ((2, tint(pale, 0.35), 1.6), (1, dark, 2.0)):
-        for p, q in zip(rows, rows[1:], strict=False):
-            far = q[0] - p[0] > 3
-            gaps += far
-            c.segment(f(p[0], p[col]), f(q[0], q[col]), color=colour, width=width, dash="dashed" if far else "solid")
-        for r in rows:
-            c.circle(f(r[0], r[col]), dots, fill=colour, width=0.4)
-    assert gaps == 4 or gaps == 6, gaps
-    return rows
-
-
 @figure("i1-08-lead-in-blood-over-time", size=(FULL, 2.8), kind="graph",
         alt="A graph of the lead in the blood of children in the United States in micrograms in a decilitre over the years 1976 to 2020. The median falls from 15 "
             "around 1978 to 3.5 around 1990 and to 0.6 around 2018. The 95th percentile falls from 29 to 12 and to 2.1. Both lines are broken between "
@@ -223,11 +208,11 @@ def blood_curve(c):
     page(c, FULL, 2.8)
     f = ph.Frame(c, (1974, 2022), (0, 30), box=(1.15, 0.85, 13.1, 6.45))
     f.axes("", "", "", "", xticks=(1980, 1990, 2000, 2010, 2020), yticks=(0, 5, 10, 15, 20, 25, 30), over=0.15)
-    c.label((0.95, 6.8), r"\text{lead}\ (\mathrm{\mu g/dL})", pos="right", gap=0, size="footnotesize")
+    c.label((0.95, 6.8), r"\text{lead}\ (\mu\mathrm{g/dL})", pos="right", gap=0, size="footnotesize")
     c.text((13.1, 0.12), "year", pos="left", gap=0, size="footnotesize")
     rows = blood(c, f)
     c.text(f(1984.5, 22), "95 of 100 children lie under it", pos="right", gap=0, size="footnotesize", color=DOWN)
-    c.text(f(1983.5, 6.3), "the child in the middle", pos="left", gap=0, size="footnotesize")
+    c.text(f(1975.2, 1.7), "the child in the middle", pos="right", gap=0, size="footnotesize")
     for r, col, words, pos in ((rows[0], 1, "15", "below left"), (rows[0], 2, "29", "right"), (rows[-1], 1, "0.6", "below"), (rows[-1], 2, "2.1", "above")):
         assert abs(r[col] - float(words)) < 1e-9
         if words != "0.6":

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure i1-08-sheet-and-clay from figs/I1/i1-08-corners-that-meet.py, function sheets; fig:sil-sheets -->
-<metadata id="m3-figure">{"name": "i1-08-sheet-and-clay", "source": "figs/I1/i1-08-corners-that-meet.py", "function": "sheets", "labels": ["fig:sil-sheets"], "sha256": "92e200d098fe1b9a395f916c6254ba7778105e1368ad1b68cabdcdbccd6bf205", "kind": "crystal", "alt": "Three stacks from the side. Talc: packages of two rows of triangles with a green layer of magnesium between them, and empty gaps between the packages. Mica: the same packages with aluminium in some triangles, and potassium ions in every gap. Kaolinite: packages of one row of triangles and one green layer, with OH groups on the upper face."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-sheet-and-clay", "source": "figs/I1/i1-08-corners-that-meet.py", "function": "sheets", "labels": ["fig:sil-sheets"], "sha256": "2c7897f114c2e5fdd66aa76aa1a6f8a78a0b9d0c813343df6b3bef3b8436dd51", "kind": "crystal", "alt": "Three stacks from the side. Talc: packages of two rows of triangles with a green layer of magnesium between them, and empty gaps between the packages. Mica: the same packages with aluminium in some triangles, and potassium ions in every gap. Kaolinite: packages of one row of triangles and one green layer, with OH groups on the upper face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure i1-08-misconception-sio2-molecule from figs/I1/i1-08-a-gas-and-a-rock.py, function misconception; fig:sil-misconception-molecule -->
-<metadata id="m3-figure">{"name": "i1-08-misconception-sio2-molecule", "source": "figs/I1/i1-08-a-gas-and-a-rock.py", "function": "misconception", "labels": ["fig:sil-misconception-molecule"], "sha256": "793e13aabca4eebcbd9ce011155a6b8762ceff710022e0a64dc03ccf2239b50d", "kind": "crystal", "alt": "Two pictures of sand. Left, crossed out in red: a heap of separate molecules, each a pale ball between two red ones. Right: one net in which every pale ball has four red neighbours and every red ball two pale ones, with open ends at the edge."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-misconception-sio2-molecule", "source": "figs/I1/i1-08-a-gas-and-a-rock.py", "function": "misconception", "labels": ["fig:sil-misconception-molecule"], "sha256": "043482a722837d2e866464dcaa92d3334dbbeae46c5addb9d091151e7bd21cb1", "kind": "crystal", "alt": "Two pictures of sand. Left, crossed out in red: a heap of separate molecules, each a pale ball between two red ones. Right: one net in which every pale ball has four red neighbours and every red ball two pale ones, with open ends at the edge."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 1.99 2 L 187 2 L 187 163.34 L 1.99 163.34 Z M 1.99 2 "/>

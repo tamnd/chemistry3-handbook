@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure i1-08-opening-bubble-and-sand from figs/I1/i1-08-opening-bubble-and-sand.py, function opening; fig:sil-opening -->
-<metadata id="m3-figure">{"name": "i1-08-opening-bubble-and-sand", "source": "figs/I1/i1-08-opening-bubble-and-sand.py", "function": "opening", "labels": ["fig:sil-opening"], "sha256": "a433bcc8475d7b217686c570a66818757c969ee216c3a4ddf829cc1983d655d7", "kind": "drawing", "alt": "Left, a round bubble in blue water and, in a circle drawn from it, five separate molecules, each a dark ball between two red ones, with empty space around them. Right, a yellowish grain of the same size, and in its circle a net of large pale balls and red balls that fills the circle from edge to edge."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-opening-bubble-and-sand", "source": "figs/I1/i1-08-opening-bubble-and-sand.py", "function": "opening", "labels": ["fig:sil-opening"], "sha256": "7acacc84fce37a0355f4ca8381344c385d0705685868b7e82d3c679c1a41d942", "kind": "drawing", "alt": "Left, a round bubble in blue water and, in a circle drawn from it, five separate molecules, each a dark ball between two red ones, with empty space around them. Right, a yellowish grain of the same size, and in its circle a net of large pale balls and red balls that fills the circle from edge to edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

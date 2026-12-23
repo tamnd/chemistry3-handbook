@@ -272,7 +272,7 @@ Drawing 1 has bonds between the sheets. Drawing 2 has the gap as short as a bond
 ::: solution exr:sil-judge-graphite
 *Drawing 1: bonds from sheet to sheet.* Then graphite would be one frame like diamond. You could not split it with a knife, and it would be hard.
 
-*Drawing 2: a gap as short as a bond.* The true gap is 336 pm and a bond in the sheet about 142. With the short gap one mole would take less than half the room, and the density would be above 5 g/cm³ and not 2.27.
+*Drawing 2: a gap as short as a bond.* The true gap is 336 pm and a bond in the sheet about 142. With the short gap one mole would take less than half the room, and the density would be above 5 g/cm³ and not 2.26.
 
 *Drawing 3: loose atoms between the sheets.* A carbon atom without neighbours would lie some 700 kJ/mol higher, and it would bind to the next thing it meets. The picture is an attempt to explain the sliding. The film of @sec:sil-pencil does that better, and it lies on the outside.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.22pt" height="225.54pt" viewBox="0 0 370.22 225.54">
 <!-- figure i1-08-two-ways-to-pay from figs/I1/i1-08-a-gas-and-a-rock.py, function two_ways_to_pay; fig:sil-two-ways-to-pay -->
-<metadata id="m3-figure">{"name": "i1-08-two-ways-to-pay", "source": "figs/I1/i1-08-a-gas-and-a-rock.py", "function": "two_ways_to_pay", "labels": ["fig:sil-two-ways-to-pay"], "sha256": "793e13aabca4eebcbd9ce011155a6b8762ceff710022e0a64dc03ccf2239b50d", "kind": "energy-profile", "alt": "Two diagrams on one scale. At the top of each stand the free atoms, one of carbon or silicon and two of oxygen. Carbon: down to the small molecule 1609, down to a frame only 1310, so the molecule is lower. Silicon: down to the small molecule 1276, down to the frame 1865, so the frame is lower. All in kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-two-ways-to-pay", "source": "figs/I1/i1-08-a-gas-and-a-rock.py", "function": "two_ways_to_pay", "labels": ["fig:sil-two-ways-to-pay"], "sha256": "043482a722837d2e866464dcaa92d3334dbbeae46c5addb9d091151e7bd21cb1", "kind": "energy-profile", "alt": "Two diagrams on one scale. At the top of each stand the free atoms, one of carbon or silicon and two of oxygen. Carbon: down to the small molecule 1609, down to a frame only 1310, so the molecule is lower. Silicon: down to the small molecule 1276, down to the frame 1865, so the frame is lower. All in kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

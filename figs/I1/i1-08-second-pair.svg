@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-08-second-pair from figs/I1/i1-08-a-gas-and-a-rock.py, function second_pair; fig:sil-second-pair -->
-<metadata id="m3-figure">{"name": "i1-08-second-pair", "source": "figs/I1/i1-08-a-gas-and-a-rock.py", "function": "second_pair", "labels": ["fig:sil-second-pair"], "sha256": "793e13aabca4eebcbd9ce011155a6b8762ceff710022e0a64dc03ccf2239b50d", "kind": "graph", "alt": "Left, bars: for carbon the second pair on one oxygen brings 477, a new single bond 327; for silicon 172 against 466. Right, a graph of the sideways overlap of two clouds over the distance from 100 to 200 pm. The curve of silicon with oxygen lies above the one of carbon with oxygen. At 116 pm carbon has 0.21, and at 151 pm silicon has 0.18."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-second-pair", "source": "figs/I1/i1-08-a-gas-and-a-rock.py", "function": "second_pair", "labels": ["fig:sil-second-pair"], "sha256": "043482a722837d2e866464dcaa92d3334dbbeae46c5addb9d091151e7bd21cb1", "kind": "graph", "alt": "Left, bars: for carbon the second pair on one oxygen brings 477, a new single bond 327; for silicon 172 against 466. Right, a graph of the sideways overlap of two clouds over the distance from 100 to 200 pm. The curve of silicon with oxygen lies above the one of carbon with oxygen. At 116 pm carbon has 0.21, and at 151 pm silicon has 0.18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

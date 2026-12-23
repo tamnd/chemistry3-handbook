@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure i1-08-frame-and-zeolite from figs/I1/i1-08-corners-that-meet.py, function rooms; fig:sil-zeolite -->
-<metadata id="m3-figure">{"name": "i1-08-frame-and-zeolite", "source": "figs/I1/i1-08-corners-that-meet.py", "function": "rooms", "labels": ["fig:sil-zeolite"], "sha256": "92e200d098fe1b9a395f916c6254ba7778105e1368ad1b68cabdcdbccd6bf205", "kind": "crystal", "alt": "Two frames drawn flat, each with pale and grey centres that share red oxygen atoms. Left, small rings that leave no room. Right, a wide ring of twelve centres with a large room inside; two ions and three molecules of water sit in it, and arrows show that they can go in and out."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-frame-and-zeolite", "source": "figs/I1/i1-08-corners-that-meet.py", "function": "rooms", "labels": ["fig:sil-zeolite"], "sha256": "2c7897f114c2e5fdd66aa76aa1a6f8a78a0b9d0c813343df6b3bef3b8436dd51", "kind": "crystal", "alt": "Two frames drawn flat, each with pale and grey centres that share red oxygen atoms. Left, small rings that leave no room. Right, a wide ring of twelve centres with a large room inside; two ions and three molecules of water sit in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -32,7 +32,7 @@ Give carbon only carbon, and the question of @sec:sil-four-prices comes back. Fo
 Four faces of one element, drawn from the positions of the atoms: a piece of diamond, a piece of graphite, one single sheet, and the cage of sixty atoms. Under each: how many neighbours an atom has.
 :::
 
-@fig:sil-diamond-and-graphite has both crystals at one scale, and you can turn them. Look for the empty space. A mole of carbon takes 3.42 cm³ as diamond and 5.30 cm³ as graphite. The sheets are packed as well as they can be, and the gaps between them cost all this room.
+@fig:sil-diamond-and-graphite has both crystals at one scale, and you can turn them. Look for the empty space. A mole of carbon takes 3.42 cm³ as diamond and 5.31 cm³ as graphite. The sheets are packed as well as they can be, and the gaps between them cost all this room.
 
 ::: figure fig:sil-diamond-and-graphite {fig=i1-08-diamond-and-graphite-3d width=1 interactive=turn-two-carbons}
 Diamond (left) and graphite (right) at one scale. In diamond every direction has bonds. In graphite you can put a knife between the sheets.
@@ -67,8 +67,8 @@ Diamond, graphite and free atoms on one scale, in kJ/mol. The step of 2.9 is as 
 ::: example ex:sil-diamond (When is diamond the lower one?)
 Diamond takes less room. So press on both, and the one with less room gains. Under a pressure $p$, one mole of graphite pays $p\,V$ for its volume, and the difference to diamond is
 $$ \Delta G(p) = \Delta G^\circ - p\,(V_\mathrm{graphite} - V_\mathrm{diamond}). $$ {#eq:sil-pressure}
-Here $\Delta G^\circ = \qty{2900}{J/mol}$ for the way from graphite to diamond, and $5.297 - 3.417 = \qty{1.880}{cm^3/mol}$ are $1.880\times10^{-6}$ m³/mol. The two are equal at
-$$ p = \frac{2900}{1.880\times10^{-6}} = \qty{1.54e9}{Pa}. $$
+Here $\Delta G^\circ = \qty{2900}{J/mol}$ for the way from graphite to diamond, and $5.312 - 3.416 = \qty{1.896}{cm^3/mol}$ are $1.896\times10^{-6}$ m³/mol. The two are equal at
+$$ p = \frac{2900}{1.896\times10^{-6}} = \qty{1.53e9}{Pa}. $$
 That is 1.5 GPa, about 15,000 times the pressure of the air, at 25 °C.
 :::
 
@@ -98,7 +98,7 @@ For the check: five sentences about a ring.
 
 ::: check chk:one-element-many-faces
 1. Judge the five sentences in @fig:sil-check-forever. Repair the ones that are wrong.
-2. Diamond has a density of 3.52 g/cm³ and graphite one of 2.27. Which of the two gains when you press on both? Give the reason without a formula.
+2. Diamond has a density of 3.52 g/cm³ and graphite one of 2.26. Which of the two gains when you press on both? Give the reason without a formula.
 3. Silicon can build the diamond frame too, but in the ground you find it bound to oxygen. Which two prices tell you why?
 4. A sheet of rings of six is flat. What happens when you put in one ring of five?
 :::

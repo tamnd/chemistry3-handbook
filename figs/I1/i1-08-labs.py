@@ -1,10 +1,8 @@
 """I1, Chapter 8, the pages of the reader: paper tetrahedra, and the lead in the blood beside the years of the rules."""
 
-import importlib.util
 import math
-import os
 
-from _i1_08 import MARK, STICK, page, rect, tri
+from _i1_08 import MARK, STICK, blood, page, rect, ring, tri
 
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
@@ -12,15 +10,6 @@ from chb.figlib import physics as ph
 COLOURS = "real"   # dark mode of the site keeps them
 
 PAPER = "#FBF7EA"
-
-_spec = importlib.util.spec_from_file_location("i1_08_lead", os.path.join(os.path.dirname(os.path.abspath(__file__)), "i1-08-lead.py"))
-
-
-def _blood():
-    module = importlib.util.module_from_spec(_spec)
-    _spec.loader.exec_module(module)
-    return module.blood
-
 
 @figure("i1-08-lab-paper-tetrahedra", size=(FULL, 3.0), kind="drawing",
         alt="Left, a large triangle with sides of 12 cm and three broken fold lines from middle to middle; an arrow leads to the tetrahedron that it "
@@ -70,15 +59,14 @@ def paper(c):
     c.arrow((x0 + 21 * k + 0.25, y0 + 17.5 * k), (x0 + 21 * k + 0.25, y0 + (17.5 + h) * k), both=True, width=0.8)
     c.label((x0 + 21 * k + 0.3, y0 + (17.5 + h / 2) * k), r"5.2\ \mathrm{cm}", pos="right", gap=3, size="footnotesize")
     # a pair and a ring of three
-    s = 1.45
+    s = 1.3
     d = s / r3
     for sign in (-1, 1):
-        tri(c, (11.95 + sign * d, 2.35 + 0.0), 0 if sign < 0 else 180, s, fill=PAPER)
-    c.text((11.95, 1.25), "a pair", pos="center", gap=0, size="footnotesize")
-    from _i1_08 import ring
-    for at, angle in ring(3, (11.95, 5.7), s, 90):
+        tri(c, (12.08 + sign * d, 2.35 + 0.0), 0 if sign < 0 else 180, s, fill=PAPER)
+    c.text((12.08, 1.25), "a pair", pos="center", gap=0, size="footnotesize")
+    for at, angle in ring(3, (12.08, 5.6), s, 90):
         tri(c, at, angle, s, fill=PAPER)
-    c.text((11.95, 3.85), "a ring of three", pos="center", gap=0, size="footnotesize")
+    c.text((12.08, 3.85), "a ring of three", pos="center", gap=0, size="footnotesize")
 
 
 @figure("i1-08-data-blood-lead", size=(FULL, 3.1), kind="graph",
@@ -91,8 +79,8 @@ def data_blood(c):
     for year, side in ((1973, "above left"), (1975, "above"), (1978, "above right"), (1986, "above"), (1995, "above left"), (1996, "above right")):
         c.segment(f(year, 0), f(year, 31.2), color=MARK, width=0.9)
         c.label(f(year, 31), str(year), pos=side, gap=2, size="scriptsize", color=MARK)
-    c.label((0.95, 7.55), r"\text{lead}\ (\mathrm{\mu g/dL})", pos="right", gap=0, size="footnotesize")
+    c.label((0.95, 7.55), r"\text{lead}\ (\mu\mathrm{g/dL})", pos="right", gap=0, size="footnotesize")
     c.text((13.1, 0.12), "year", pos="left", gap=0, size="footnotesize")
-    _blood()(c, f)
+    blood(c, f)
     c.text(f(1997, 11.5), "high", pos="right", gap=0, size="footnotesize", color="#B45309")
     c.text(f(1984.5, 6.4), "middle", pos="left", gap=0, size="footnotesize")

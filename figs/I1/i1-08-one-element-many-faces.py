@@ -9,17 +9,17 @@ from chb.figlib import FULL, figure, photo, tint
 from chb.figlib import elements as el
 from chb.figlib import physics as ph
 
-from _i1_08 import DOWN, MARK, NUMBER, UP, box, cage, ce, model, near, page, say
+from _i1_08 import DOWN, MARK, NUMBER, UP, box, cage, ce, model, near, page, say, seen
 
 COLOURS = "real"   # dark mode of the site keeps them
 
 DARK = el.colour("C")
 R3 = math.sqrt(3)
-A_DIAMOND, A_SHEET, GAP = 356.7, 246.1, 336.0         # pm: the edge of the cube, the cell of a sheet, the gap of the sheets
-V_GRAPHITE, V_DIAMOND = 5.297, 3.417                  # cm3/mol
-assert abs(A_DIAMOND * R3 / 4 - 154.5) < 0.1 and abs(A_SHEET / R3 - 142.1) < 0.1
+A_DIAMOND, A_SHEET, GAP = 356.7, 246.4, 335.55         # pm: the edge of the cube, the cell of a sheet, the gap of the sheets
+V_GRAPHITE, V_DIAMOND = 5.312, 3.416                  # cm3/mol
+assert abs(A_DIAMOND * R3 / 4 - 154.5) < 0.1 and abs(A_SHEET / R3 - 142.3) < 0.1
 assert abs(6.02214e23 * (A_DIAMOND * 1e-10) ** 3 / 8 - V_DIAMOND) < 0.004
-assert abs(6.02214e23 * A_SHEET ** 2 * R3 / 2 * GAP * 1e-30 / 2 - V_GRAPHITE) < 0.02
+assert abs(6.02214e23 * A_SHEET ** 2 * R3 / 2 * GAP * 1e-30 / 2 - V_GRAPHITE) < 0.001
 
 
 def diamond(half):
@@ -90,22 +90,22 @@ def own_bond(c):
         c.label(f(x + 0.33, 0), ce(f"{s}-{s}"), pos="below", gap=4, size="footnotesize")
         if two:
             c.label(f(x + 1.05, 0), ce(f"{s}-O"), pos="below", gap=4, size="footnotesize")
-    for x, fill, words in ((1.6, tint(MARK, 0.15), "to its own kind"), (5.6, tint("#B45309", 0.72), "to oxygen")):
+    for x, fill, words in ((1.6, tint(MARK, 0.15), r"\strut to its own kind"), (5.6, tint("#B45309", 0.72), r"\strut to oxygen")):
         c.polygon([(x, 0.1), (x + 0.28, 0.1), (x + 0.28, 0.34), (x, 0.34)], fill=fill, width=0.5)
         c.text((x + 0.38, 0.22), words, pos="right", gap=0, size="footnotesize")
 
 
-@figure("i1-08-faces-of-carbon", size=(FULL, 1.95), kind="crystal",
+@figure("i1-08-faces-of-carbon", size=(FULL, 2.2), kind="crystal",
         alt="Four models of black balls. Diamond: a block in which each ball has sticks to four others in all directions. Graphite: "
             "three flat sheets of rings of six with wide empty gaps. One sheet: flat rings of six. The cage: sixty balls in "
             "rings of five and six that close to a ball. Neighbours of each atom: 4, 3, 3, 3.")
 def faces(c):
-    page(c, FULL, 1.95)
-    balls(c, (1.65, 2.95), 0.0036, tidy(diamond(290), 160), 0.1, 20, 14, stick=1.1)
-    balls(c, (5.1, 2.95), 0.0034, tidy(graphite(330, 290, 3), 160), 0.09, 14, 16, stick=1.1)
-    balls(c, (8.55, 2.95), 0.0034, tidy(sheet(330, 370), 160), 0.095, 10, 58, stick=1.1, fade=0.35)
+    page(c, FULL, 2.2)
+    balls(c, (1.65, 3.3), 0.0041, tidy(diamond(330), 160), 0.1, 20, 14, stick=1.1)
+    balls(c, (5.1, 3.3), 0.0034, tidy(graphite(440, 330, 3), 160), 0.09, 14, 16, stick=1.1)
+    balls(c, (8.55, 3.3), 0.0034, tidy(sheet(450, 480), 160), 0.095, 10, 58, stick=1.1, fade=0.35)
     atoms, _ = cage()
-    balls(c, (11.85, 2.95), 0.0037, atoms, 0.1, 20, 12, stick=1.1, fade=0.7)
+    balls(c, (11.85, 3.3), 0.0041, atoms, 0.1, 20, 12, stick=1.1, fade=0.7)
     for x, words, n in ((1.65, "diamond", 4), (5.1, "graphite", 3), (8.55, "one sheet", 3), (11.85, "", 3)):
         if words:
             c.text((x, 0.85), words, pos="center", gap=0, size="footnotesize")
@@ -131,11 +131,11 @@ def two_blocks(c):
     c.label((5.55 + 250 * k, 0.25), r"250\ \mathrm{pm}", pos="right", gap=4, size="footnotesize")
 
 
-@figure("i1-08-photo-graphite-stm", size=(0.48 * FULL, 2.9), kind="photograph",
+@figure("i1-08-photo-graphite-stm", size=(0.48 * FULL, 2.3), kind="photograph",
         alt="A grey picture of the surface of graphite. Bright round spots stand in a regular pattern, each with six others "
             "around it at equal distances.")
 def graphite_stm(c):
-    photo.show(c, photo.read("photos/graphite-stm"), 6.35)
+    photo.show(c, photo.read("photos/graphite-stm"), 6.35, bar=False, credit=False)
 
 
 @figure("i1-08-cage-of-sixty", size=(0.85 * FULL, 2.7), kind="molecule-3d",
@@ -146,8 +146,6 @@ def cage_of_sixty(c):
     page(c, 0.85 * FULL, 2.7)
     atoms, fives = cage()
     at, k, turn, tilt = (3.4, 3.4), 0.0083, 20, 12
-    from _i1_08 import seen
-
     for r in fives:
         q = [seen(atoms[i], turn, tilt) for i in r]
         middle = sum(q) / 5
@@ -155,7 +153,7 @@ def cage_of_sixty(c):
         front = middle[2] > 0
         c.polygon([(at[0] + k * p[0], at[1] + k * p[1]) for p in order], fill=tint(MARK, 0.35 if front else 0.88), color=None)
     balls(c, at, k, atoms, 0.15, turn, tilt, fade=0.8, stick=1.6)
-    x, y, r = 9.2, 3.55, 1.15
+    x, y, r = 9.0, 3.45, 1.0
     pts = [(x + r * math.cos(math.radians(90 + 72 * i)), y + r * math.sin(math.radians(90 + 72 * i))) for i in range(5)]
     side = math.dist(pts[0], pts[1])
     c.polygon(pts, fill=tint(MARK, 0.35), width=1.4, color="#6B7280")
@@ -210,7 +208,7 @@ def balance(c):
     f = ph.Frame(c, (0, 3), (-3, 3), box=(1.2, 0.65, 10.6, 5.5))
     dv = V_GRAPHITE - V_DIAMOND
     cross = 2.900 / dv
-    assert abs(cross - 1.54) < 0.005
+    assert abs(cross - 1.53) < 0.005
     for x0, x1, fill in ((0, cross, tint("#6B7280", 0.8)), (cross, 3, tint(UP, 0.86))):
         a, b = f(x0, -3), f(x1, 3)
         c.polygon([a, (b[0], a[1]), b, (a[0], b[1])], fill=fill, color=None)

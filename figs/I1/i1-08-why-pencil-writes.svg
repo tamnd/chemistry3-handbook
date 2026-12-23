@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure i1-08-why-pencil-writes from figs/I1/i1-08-one-element-many-faces.py, function pencil; fig:sil-pencil -->
-<metadata id="m3-figure">{"name": "i1-08-why-pencil-writes", "source": "figs/I1/i1-08-one-element-many-faces.py", "function": "pencil", "labels": ["fig:sil-pencil"], "sha256": "a02417feb9e1573be14d9f5c469f10cfb914a628173c82039b56863991508f30", "kind": "drawing", "alt": "Two pictures of the tip of a pencil over the fibres of paper, with flakes of graphite from the side, each a stack of lines. Left, in air: small molecules of water sit on all faces of the flakes, and the flakes lie apart. Right, in a vacuum: no water; the flakes touch and stand across each other."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-why-pencil-writes", "source": "figs/I1/i1-08-one-element-many-faces.py", "function": "pencil", "labels": ["fig:sil-pencil"], "sha256": "854a4dc5a918b60b6514a759fec0d22c82878baf4860da72ee4960b0b892fbff", "kind": "drawing", "alt": "Two pictures of the tip of a pencil over the fibres of paper, with flakes of graphite from the side, each a stack of lines. Left, in air: small molecules of water sit on all faces of the flakes, and the flakes lie apart. Right, in a vacuum: no water; the flakes touch and stand across each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

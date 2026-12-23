@@ -15,7 +15,6 @@ from _i1_08 import (
     NUMBER,
     UP,
     box,
-    ce,
     cross,
     model,
     near,
@@ -246,7 +245,7 @@ def silicone_and_ketone(c):
     c.text((x0 + 3.5 * dx, 0.35), "a piece of a silicone", pos="center", gap=0, size="footnotesize")
 
 
-@figure("i1-08-check-which-is-a-gas", size=(NINE, 1.35), kind="drawing",
+@figure("i1-08-check-which-is-a-gas", size=(NINE, 1.45), kind="drawing",
         alt="A table of four invented elements with the prices of the double and the single bond to oxygen in kJ/mol. "
             "A: 700 and 300. B: 450 and 400. C: 600 and 290. D: 520 and 350. Under it: each price may be wrong by 10.")
 def check_gas(c):
@@ -255,5 +254,5 @@ def check_gas(c):
         assert abs(2 * m - 4 * s) > 60 and (2 * m > 4 * s) == (best == "molecule")
     assert abs(2 * 600 - 4 * 290) < 60
     table.Table(c, rows, at=(0, 0), head=[r"\mathrm{A}", r"\mathrm{B}", r"\mathrm{C}", r"\mathrm{D}"],
-                    left=[ce("E=O"), ce("E-O")], widths=[1.8] * 4)
-    c.text((0, -1.35), "each price may be wrong by 10", pos="right", gap=0, size="footnotesize")
+                    left=[r"\mathrm{E}{=}\mathrm{O}", r"\mathrm{E}{-}\mathrm{O}"], widths=[1.8] * 4)
+    c.text((0, -2.3), "each price may be wrong by 10", pos="right", gap=0, size="footnotesize")

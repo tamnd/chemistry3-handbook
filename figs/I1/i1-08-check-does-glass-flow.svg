@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.46pt" height="122.47pt" viewBox="0 0 289.46 122.47">
 <!-- figure i1-08-check-does-glass-flow from figs/I1/i1-08-glass.py, function eight_panes; fig:sil-check-pane -->
-<metadata id="m3-figure">{"name": "i1-08-check-does-glass-flow", "source": "figs/I1/i1-08-glass.py", "function": "eight_panes", "labels": ["fig:sil-check-pane"], "sha256": "3d6a4f19b92f7dc81a9d491b6920139fad79d9f729a9ffca412d4d93ecc2f90d", "kind": "drawing", "alt": "Eight panes of one window, cut through, with the numbers 1 to 8. Panes 1, 3, 4, 6 and 8 are thicker at the bottom. Panes 2, 5 and 7 are thicker at the top."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-check-does-glass-flow", "source": "figs/I1/i1-08-glass.py", "function": "eight_panes", "labels": ["fig:sil-check-pane"], "sha256": "fb2b32a1e974a6ce0be00395083d5b0d5bf3a6abc4d87ae89daa1223c8649121", "kind": "drawing", "alt": "Eight panes of one window, cut through, with the numbers 1 to 8. Panes 1, 3, 4, 6 and 8 are thicker at the bottom. Panes 2, 5 and 7 are thicker at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

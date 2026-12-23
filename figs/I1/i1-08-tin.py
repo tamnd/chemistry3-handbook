@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure, photo, tint
 from chb.figlib import elements as el
 from chb.figlib import physics as ph
 
-from _i1_08 import DOWN, MARK, NUMBER, box, model, near, page, rect
+from _i1_08 import DOWN, MARK, NUMBER, STICK, box, model, near, page, rect
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -15,11 +15,11 @@ TIN = el.colour("Sn")
 WHITE, GREY = (583.1, 318.2), 648.9                             # pm, the cells of the two handbook sheets at 25 degrees
 
 
-@figure("i1-08-tin-pest-photo", size=(0.9 * FULL, 3.1), kind="photograph",
+@figure("i1-08-tin-pest-photo", size=(0.9 * FULL, 2.85), kind="photograph",
         alt="A photograph of two clear boxes over a ruler in centimetres. On the left about sixty smooth beads of a light, shining "
             "metal, 3 to 4 millimetres wide. On the right as many dark grey beads of the same size with a rough skin and cracks.")
 def tin_photo(c):
-    photo.show(c, photo.read("photos/tin-white-and-gray"), 2.54 * 0.9 * FULL - 0.1, bar=False)
+    photo.show(c, photo.read("photos/tin-white-and-gray"), 2.54 * 0.9 * FULL - 0.1, bar=False, credit=False)
 
 
 # --------------------------------------------------------------------------------------------------------- two tins
@@ -56,22 +56,30 @@ def _prove_tins():
 _prove_tins()
 
 
+def around(atoms, limit):
+    """The atoms not farther than `limit` from the atom that is nearest to the middle; this atom comes first, at 0."""
+    i = int(np.argmin(np.linalg.norm(atoms, axis=1)))
+    p = atoms - atoms[i]
+    d = np.linalg.norm(p, axis=1)
+    return p[np.argsort(d, kind="stable")][: int(np.sum(d <= limit))]
+
+
 @figure("i1-08-two-tins", size=(FULL, 2.6), kind="crystal",
-        alt="Two blocks of tin atoms at one scale. Left, white tin: the atoms stand close, each with four neighbours at 302 pm and two more "
-            "at 318, drawn as thin sticks. Right, grey tin: each atom has four neighbours at 281 pm, at the corners of a tetrahedron, and wide channels "
-            "stay open between them.")
+        alt="Two pieces of tin at one scale, each with one dark atom in the middle and all atoms not farther than 500 pm from it. "
+            "Left, white tin, 23 atoms: thick coloured sticks go to four neighbours, and two thin ones go straight up and straight down. Right, grey "
+            "tin, 17 atoms: four thick sticks go to the corners of a tetrahedron, and there is open space between the atoms.")
 def two_tins(c):
     page(c, FULL, 2.6)
-    k = 0.0035
-    for x, atoms, thick, thin, words in ((3.3, white(2, 4), 303, 319, "white tin"), (9.9, grey(2), 282, None, "grey tin")):
+    k = 0.0050
+    for x, atoms, thick, thin, words, count in ((3.3, around(white(4, 7), 500), 303, 319, "white tin", 23), (9.9, around(grey(4), 500), 282, None, "grey tin", 17)):
+        assert len(atoms) == count
         at = (x, 3.65)
-        if thin:
-            far = [p for p in near(atoms, thin) if np.linalg.norm(atoms[p[0]] - atoms[p[1]]) > thick]
-        else:
-            far = []
         close = near(atoms, thick)
-        model(c, at, k, [(p, "Sn", 0.0) for p in atoms], far, turn=20, tilt=12, stick=0.9)
-        model(c, at, k, [(p, "Sn", 0.155) for p in atoms], close, turn=20, tilt=12, stick=2.0, fade=0.45)
+        far = [p for p in near(atoms, thin) if p not in set(close)] if thin else []
+        q = [(p, "Sn", 0.17) for p in atoms]
+        sticks = [(i, j, STICK, 1.8) for i, j in close] + [(i, j, STICK, 0.8) for i, j in far]
+        sticks = [(i, j, MARK if i == 0 else colour, 1.6 * w if i == 0 else w) for i, j, colour, w in sticks]
+        model(c, at, k, q, sticks, turn=24, tilt=14, fade=0.5, colours={0: MARK})
         c.text((x, 0.25), words, pos="center", gap=0, size="footnotesize")
     c.segment((5.75, 0.25), (5.75 + 300 * k, 0.25), width=2.2)
     c.label((5.75 + 300 * k, 0.25), r"300\ \mathrm{pm}", pos="right", gap=4, size="footnotesize")
@@ -107,9 +115,11 @@ def tin_balance(c):
     for s in (1.05, 0.95):
         c.segment(f(-60, push(-60, s)), f(40, push(40, s)), color=tint(MARK, 0.5), width=1.2)
     c.segment(f(-60, push(-60)), f(40, push(40)), color=MARK, width=2.2)
-    for s, words, colour, side in ((0.95, r"-5", tint(MARK, 0.2), "above left"), (1, r"9\ \text{°C}", "ink", "above left"), (1.05, r"24", tint(MARK, 0.2), "below right")):
+    for s, words, colour, side in ((0.95, r"-5", tint(MARK, 0.2), "above left"), (1, "", "ink", ""), (1.05, r"24", tint(MARK, 0.2), "below right")):
         c.circle(f(zero(s), 0), 0.11 if s == 1 else 0.08, fill=MARK if s == 1 else tint(MARK, 0.5), width=0.6)
-        c.label(f(zero(s), 0), words, pos=side, gap=5, size="footnotesize", color=colour if s == 1 else MARK)
+        if words:
+            c.label(f(zero(s), 0), words, pos=side, gap=5, size="footnotesize", color=colour if s == 1 else MARK)
+    c.label(f(zero(), 300), r"9\ \text{°C}", pos="left", gap=4, size="footnotesize")
     c.text(f(-50, 230), "grey tin is lower", pos="right", gap=0, size="footnotesize")
     c.text(f(39, -540), "white tin is lower", pos="left", gap=0, size="footnotesize")
 
@@ -125,7 +135,7 @@ def cold_store(c):
     c.label((11.0, 0.1), r"\text{temperature}\ (\text{°C})", pos="left", gap=0, size="footnotesize")
     c.segment(f(-45, 0), f(30, 0), color="ink", width=0.7)
     c.segment(f(-45, push(-45)), f(30, push(30)), color=MARK, width=2.0)
-    for t, name, side in ((20, "A", "above left"), (5, "B", "above left"), (-30, "C", "above left")):
+    for t, name, side in ((20, "A", "above left"), (5, "B", "below right"), (-30, "C", "above left")):
         c.circle(f(t, push(t)), 0.12, fill=DOWN, width=0.6)
         c.label(f(t, push(t)), rf"\mathrm{{{name}}}", pos=side, gap=5)
 

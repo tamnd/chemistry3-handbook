@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.93pt" height="189.92pt" viewBox="0 0 345.93 189.92">
 <!-- figure i1-08-window-thickness from figs/I1/i1-08-glass.py, function window_time; fig:sil-window -->
-<metadata id="m3-figure">{"name": "i1-08-window-thickness", "source": "figs/I1/i1-08-glass.py", "function": "window_time", "labels": ["fig:sil-window"], "sha256": "3d6a4f19b92f7dc81a9d491b6920139fad79d9f729a9ffca412d4d93ecc2f90d", "kind": "graph", "alt": "A graph on two scales of powers of ten: the time in years that a pane needs to become one percent shorter over the viscosity from ten to the 12 to ten to the 26 Pa s. A straight line rises. Level lines mark a day, the 800 years of a church, and the age of the Earth. The point for a cool church, ten to the 24, lies above the age of the Earth."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-window-thickness", "source": "figs/I1/i1-08-glass.py", "function": "window_time", "labels": ["fig:sil-window"], "sha256": "fb2b32a1e974a6ce0be00395083d5b0d5bf3a6abc4d87ae89daa1223c8649121", "kind": "graph", "alt": "A graph on two scales of powers of ten: the time in years that a pane needs to become one percent shorter over the viscosity from ten to the 12 to ten to the 26 Pa s. A straight line rises. Level lines mark a day, the 800 years of a church, and the age of the Earth. The point for a cool church, ten to the 24, lies above the age of the Earth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -305,46 +305,46 @@
 <use xlink:href="#glyph-2-5" x="321.826" y="145.335"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-6" x="45.035" y="102.014"/>
-<use xlink:href="#glyph-2-7" x="49.202" y="102.014"/>
-<use xlink:href="#glyph-2-7" x="53.37" y="102.014"/>
+<use xlink:href="#glyph-2-6" x="218.074" y="102.014"/>
+<use xlink:href="#glyph-2-7" x="222.242" y="102.014"/>
+<use xlink:href="#glyph-2-7" x="226.409" y="102.014"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-5" x="59.778" y="102.014"/>
+<use xlink:href="#glyph-2-5" x="232.818" y="102.014"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-2" x="64.331" y="102.014"/>
-<use xlink:href="#glyph-2-4" x="68.337" y="102.014"/>
-<use xlink:href="#glyph-2-8" x="72.433" y="102.014"/>
-<use xlink:href="#glyph-2-9" x="75.767" y="102.014"/>
-<use xlink:href="#glyph-2-10" x="79.263" y="102.014"/>
+<use xlink:href="#glyph-2-2" x="237.371" y="102.014"/>
+<use xlink:href="#glyph-2-4" x="241.377" y="102.014"/>
+<use xlink:href="#glyph-2-8" x="245.473" y="102.014"/>
+<use xlink:href="#glyph-2-9" x="248.807" y="102.014"/>
+<use xlink:href="#glyph-2-10" x="252.302" y="102.014"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-11" x="83.466" y="102.014"/>
-<use xlink:href="#glyph-2-12" x="86.298" y="102.014"/>
-<use xlink:href="#glyph-2-2" x="91.12" y="102.014"/>
+<use xlink:href="#glyph-2-11" x="256.506" y="102.014"/>
+<use xlink:href="#glyph-2-12" x="259.338" y="102.014"/>
+<use xlink:href="#glyph-2-2" x="264.16" y="102.014"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-4" x="97.367" y="102.014"/>
-<use xlink:href="#glyph-2-13" x="101.463" y="102.014"/>
-<use xlink:href="#glyph-2-2" x="105.944" y="102.014"/>
+<use xlink:href="#glyph-2-4" x="270.407" y="102.014"/>
+<use xlink:href="#glyph-2-13" x="274.503" y="102.014"/>
+<use xlink:href="#glyph-2-2" x="278.984" y="102.014"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-0" x="112.191" y="102.014"/>
-<use xlink:href="#glyph-2-14" x="116.709" y="102.014"/>
+<use xlink:href="#glyph-2-0" x="285.231" y="102.014"/>
+<use xlink:href="#glyph-2-14" x="289.748" y="102.014"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-4" x="121.728" y="102.014"/>
+<use xlink:href="#glyph-2-4" x="294.767" y="102.014"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-15" x="128.064" y="102.014"/>
-<use xlink:href="#glyph-2-12" x="131.9" y="102.014"/>
-<use xlink:href="#glyph-2-16" x="136.722" y="102.014"/>
-<use xlink:href="#glyph-2-8" x="141.481" y="102.014"/>
+<use xlink:href="#glyph-2-15" x="301.104" y="102.014"/>
+<use xlink:href="#glyph-2-12" x="304.94" y="102.014"/>
+<use xlink:href="#glyph-2-16" x="309.762" y="102.014"/>
+<use xlink:href="#glyph-2-8" x="314.521" y="102.014"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-15" x="144.753" y="102.014"/>
-<use xlink:href="#glyph-2-12" x="148.589" y="102.014"/>
+<use xlink:href="#glyph-2-15" x="317.792" y="102.014"/>
+<use xlink:href="#glyph-2-12" x="321.628" y="102.014"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-11" x="45.035" y="48.517"/>

@@ -5,7 +5,7 @@ title: Summary
 One question went down the column: how does an atom with four outer electrons spend them? @fig:sil-summary-group has the answers on one page.
 
 ::: figure fig:sil-summary-group {fig=i1-08-summary-group-14 width=1}
-Group 14 from top to bottom. For each element: what it does with its own kind, what its oxide is, and which oxidation number it likes.
+Group 14 from top to bottom. For each element: what it does with its own kind, what its oxide is, and which oxidation number is the more stable one. The larger circle is the more stable number.
 :::
 
 1. *How far do the bonds reach?* Compare two double bonds with four single ones. Carbon pays more for the double bond and makes a molecule. Silicon pays more for four single bonds and makes a frame (@ex:sil-two-bills). You can do this for any oxide $\ce{EO2}$ whose prices you know.

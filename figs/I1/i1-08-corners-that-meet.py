@@ -19,6 +19,7 @@ from _i1_08 import (
     model,
     page,
     ring,
+    seen,
     shared,
     sheet,
     tri,
@@ -102,7 +103,6 @@ def one_tetrahedron(c):
     turn, tilt = 22, 12
     atoms = [(np.zeros(3), "Si", 0.36)] + [(p * r, "O", 0.24) for p in corners]
     model(c, (2.2, 2.75), 1.0, atoms, [(0, i) for i in range(1, 5)], turn=turn, tilt=tilt, stick=3.0)
-    from _i1_08 import seen
 
     at = np.array((6.7, 2.75))
     q = [at + r * seen(p, turn, tilt)[:2] for p in corners]
@@ -141,7 +141,7 @@ def counter(c):
     page(c, FULL, 3.55)
     w, h = 13.46 / 3, 9.0 / 3
     kinds = ("island", "pair", "ring", "chain", "double chain", "sheet", "sheet", "frame", "frame")
-    size = (0.95, 0.78, 0.5, 0.38, 0.46, 0.44, 0.44, 0.42, 0.42)
+    size = (0.95, 0.78, 0.5, 0.38, 0.42, 0.37, 0.37, 0.42, 0.42)
     for n, (name, formula, hard, si, o, _, tris) in enumerate(NINE):
         x, y = w * (n % 3), 9.0 - h * (n // 3 + 1)
         box(c, x + 0.05, y + 0.05, x + w - 0.05, y + h - 0.05, fill="#FBFBFA")
@@ -155,25 +155,25 @@ def counter(c):
         xr = x + 2.3
         c.text((xr, y + 1.95), name, pos="right", gap=0, size="footnotesize")
         c.text((xr, y + 1.5), kinds[n], pos="right", gap=0, size="footnotesize", color=MARK)
-        c.label((xr, y + 0.95), rf"\mathrm{{O:Si}}\ {o / si:g}", pos="right", gap=0, size="footnotesize")
+        c.label((xr, y + 0.95), rf"\mathrm{{O{{:}}Si}}\ \ {o / si:g}", pos="right", gap=0, size="footnotesize")
         c.label((xr, y + 0.45), rf"\text{{hard }}\ \text{{{hard}}}", pos="right", gap=0, size="footnotesize")
 
 
-@figure("i1-08-chain-and-asbestos", size=(FULL, 2.3), kind="crystal",
+@figure("i1-08-chain-and-asbestos", size=(FULL, 2.85), kind="crystal",
         alt="Left above, a single chain of tetrahedra from above, each with two shared corners. Left below, a double chain: two chains "
             "that also share corners across; a broken frame marks four tetrahedra, Si4O11. Right, a bundle of "
             "thin parallel fibres, some of them splitting off at the end.")
 def threads(c):
-    page(c, FULL, 2.3)
+    page(c, FULL, 2.85)
     s = 0.92
-    flat(c, chain(8), (3.85, 4.75), s, corners=0.06)
+    flat(c, chain(8), (3.85, 6.15), s, corners=0.06)
     flat(c, double(8), (3.85, 2.4), s, corners=0.06)
     # the piece that repeats is two triangles long
     x = 3.85 - 0.0 * s
-    c.path([(x - s, 1.02), (x + s, 1.02), (x + s, 3.78), (x - s, 3.78), (x - s, 1.02)], dash="dashed", color="#BE123C", width=1.4)
-    c.label((x + s, 0.95), ce("Si4O11"), pos="below left", gap=3, size="footnotesize", color="#BE123C")
-    c.text((0.2, 5.5), "single chain", pos="right", gap=0, size="footnotesize")
-    c.text((0.2, 0.55), "double chain", pos="right", gap=0, size="footnotesize")
+    c.path([(x - s, 0.68), (x + s, 0.68), (x + s, 4.12), (x - s, 4.12), (x - s, 0.68)], dash="dashed", color="#BE123C", width=1.4)
+    c.label((x + s, 0.62), ce("Si4O11"), pos="below left", gap=3, size="footnotesize", color="#BE123C")
+    c.text((0.2, 4.85), "single chain", pos="right", gap=0, size="footnotesize")
+    c.text((0.2, 0.35), "double chain", pos="right", gap=0, size="footnotesize")
     rng = random.Random(9)
     for i in range(26):
         t = (i - 12.5) / 12.5
@@ -182,7 +182,7 @@ def threads(c):
         end = rng.uniform(0, 0.9)
         pts = [(8.4 + (4.8 - end) * u, y0 + spread * max(0, u - 0.45) ** 1.8) for u in np.linspace(0, 1, 30)]
         c.path(pts, color=rng.choice(("#5F7D8C", "#8FA9B5", "#A9BCC4", "#74909D")), width=rng.uniform(1.0, 2.0))
-    c.text((10.8, 0.55), "a bundle of fibres", pos="center", gap=0, size="footnotesize")
+    c.text((10.8, 0.35), "a bundle of fibres", pos="center", gap=0, size="footnotesize")
 
 
 def package(c, x, y, n, s, both=True, al=False):
@@ -230,8 +230,7 @@ def sheets(c):
 
 @figure("i1-08-frame-and-zeolite", size=(FULL, 2.5), kind="crystal",
         alt="Two frames drawn flat, each with pale and grey centres that share red oxygen atoms. Left, small rings that leave no room. Right, "
-            "a wide ring of twelve centres with a large room inside; two ions and three molecules of water sit in it, and arrows show "
-            "that they can go in and out.")
+            "a wide ring of twelve centres with a large room inside; two ions and three molecules of water sit in it.")
 def rooms(c):
     page(c, FULL, 2.5)
 

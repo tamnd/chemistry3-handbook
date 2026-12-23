@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.45pt" height="175.51pt" viewBox="0 0 308.45 175.51">
 <!-- figure i1-08-pressure-and-balance from figs/I1/i1-08-one-element-many-faces.py, function balance; fig:sil-pressure-balance -->
-<metadata id="m3-figure">{"name": "i1-08-pressure-and-balance", "source": "figs/I1/i1-08-one-element-many-faces.py", "function": "balance", "labels": ["fig:sil-pressure-balance"], "sha256": "a02417feb9e1573be14d9f5c469f10cfb914a628173c82039b56863991508f30", "kind": "graph", "alt": "A graph of the Gibbs energy of the way from graphite to diamond over the pressure from 0 to 3 GPa. A straight line falls from 2.9 kJ/mol at zero pressure, passes zero at 1.5 GPa, and is at minus 2.7 at 3 GPa. Left of the crossing the field has the name graphite, right of it diamond."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-pressure-and-balance", "source": "figs/I1/i1-08-one-element-many-faces.py", "function": "balance", "labels": ["fig:sil-pressure-balance"], "sha256": "854a4dc5a918b60b6514a759fec0d22c82878baf4860da72ee4960b0b892fbff", "kind": "graph", "alt": "A graph of the Gibbs energy of the way from graphite to diamond over the pressure from 0 to 3 GPa. A straight line falls from 2.9 kJ/mol at zero pressure, passes zero at 1.5 GPa, and is at minus 2.7 at 3 GPa. Left of the crossing the field has the name graphite, right of it diamond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,13 +112,13 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0.997, 0, 0, -0.997, 282.762, 153.244)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.32 -151.12 L 42.32 -21.12 " transform="matrix(0.997, 0, 0, -0.997, -7.78, 2.548)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.93 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0, -0.997, -0.997, 0, 34.424, 25.158)"/>
-<path fill="#e1e3e6" d="M 34.43 153.24 L 162.2 153.24 L 162.2 25.02 L 34.43 25.02 Z M 34.43 153.24 "/>
-<path fill="#dceef7" d="M 162.2 153.24 L 282.93 153.24 L 282.93 25.02 L 162.2 25.02 Z M 162.2 153.24 "/>
+<path fill="#e1e3e6" d="M 34.43 153.24 L 161.12 153.24 L 161.12 25.02 L 34.43 25.02 Z M 34.43 153.24 "/>
+<path fill="#dceef7" d="M 161.12 153.24 L 282.93 153.24 L 282.93 25.02 L 161.12 25.02 Z M 161.12 153.24 "/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="1.993" stroke="#b45309" stroke-miterlimit="10" d="M 42.32 -24.66 L 291.52 -145.53 " transform="matrix(0.997, 0, 0, -0.997, -7.78, 2.548)"/>
+<path fill="none" stroke-width="1.993" stroke="#b45309" stroke-miterlimit="10" d="M 42.32 -24.66 L 291.52 -146.55 " transform="matrix(0.997, 0, 0, -0.997, -7.78, 2.548)"/>
 </g>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 170.45 -151.12 L 170.45 -86.83 " transform="matrix(0.997, 0, 0, -0.997, -7.78, 2.548)"/>
-<path fill="#b45309" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 173.11 -86.83 C 173.11 -85.35 171.92 -84.16 170.45 -84.16 C 168.98 -84.16 167.79 -85.35 167.79 -86.83 C 167.79 -88.3 168.98 -89.49 170.45 -89.49 C 171.92 -89.49 173.11 -88.3 173.11 -86.83 Z M 173.11 -86.83 " transform="matrix(0.997, 0, 0, -0.997, -7.78, 2.548)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 169.37 -151.12 L 169.37 -86.83 " transform="matrix(0.997, 0, 0, -0.997, -7.78, 2.548)"/>
+<path fill="#b45309" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 172.04 -86.83 C 172.04 -85.35 170.85 -84.16 169.37 -84.16 C 167.9 -84.16 166.71 -85.35 166.71 -86.83 C 166.71 -88.3 167.9 -89.49 169.37 -89.49 C 170.85 -89.49 172.04 -88.3 172.04 -86.83 Z M 172.04 -86.83 " transform="matrix(0.997, 0, 0, -0.997, -7.78, 2.548)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.32 -152.59 L 42.32 -149.61 " transform="matrix(0.997, 0, 0, -0.997, -7.78, 2.548)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 125.38 -152.59 L 125.38 -149.61 " transform="matrix(0.997, 0, 0, -0.997, -7.78, 2.548)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 208.46 -152.59 L 208.46 -149.61 " transform="matrix(0.997, 0, 0, -0.997, -7.78, 2.548)"/>
@@ -167,14 +167,14 @@
 <use xlink:href="#glyph-0-3" x="26.439" y="27.405"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="167.389" y="83.812"/>
-<use xlink:href="#glyph-1-1" x="171.547" y="83.812"/>
-<use xlink:href="#glyph-1-2" x="173.514" y="83.812"/>
+<use xlink:href="#glyph-1-0" x="166.315" y="83.812"/>
+<use xlink:href="#glyph-1-1" x="170.473" y="83.812"/>
+<use xlink:href="#glyph-1-2" x="172.44" y="83.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="179.907" y="83.812"/>
-<use xlink:href="#glyph-2-1" x="186.032" y="83.812"/>
-<use xlink:href="#glyph-2-2" x="190.869" y="83.812"/>
+<use xlink:href="#glyph-2-0" x="178.833" y="83.812"/>
+<use xlink:href="#glyph-2-1" x="184.958" y="83.812"/>
+<use xlink:href="#glyph-2-2" x="189.795" y="83.812"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="65.709" y="133.93"/>
