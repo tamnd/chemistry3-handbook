@@ -105,13 +105,6 @@ Ten runs of one sample. The two signals jump together, because in each run a dif
 
 It works only with the right friend. She must run in the same wind. The second substance has to be like the first in everything that can happen on the way: it must dissolve, stick, evaporate and pass a filter in the same way. And in one thing it must be different, or the instrument could not tell the two apart. The best friend is the same molecule with a few heavier atoms in it, for an instrument that weighs molecules. Volume A3 has such instruments. And if the substance is in the sample already, it is the wrong friend, because then you do not know how much of it there is.
 
-| What goes wrong | What helps |
-| --- | --- |
-| The sample adds a height of its own | a blank of the matrix |
-| The matrix changes the slope | standard additions, or standards in the same matrix |
-| A different share is lost in each run | an internal standard |
-| The stock is wrong | none of the three: a second stock |
-
 ::: check chk:cal-which-way
 @fig:cal-check-which-way describes three samples. Choose a way for each one: the line made in water, standard additions, or an internal standard. Give the reason in one sentence.
 :::

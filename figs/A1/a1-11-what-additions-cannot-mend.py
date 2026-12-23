@@ -23,6 +23,6 @@ def fail(c):
     p, q = f(-2.5, 0), f(-2, 0)
     c.segment((p[0], p[1] + 0.02), (q[0], q[1] + 0.02), color=WRONG, width=6)
     c.text((p[0] - 0.05, p[1] + 0.5), "$-2.5$", color=WRONG)
-    c.text((q[0] + 0.62, q[1] + 0.28), "$-2.0$", color=WATER)
+    c.text((q[0] + 1.15, q[1] + 0.18), "$-2.0$", pos="right", color=WATER)
     c.text(tuple(f(1.45, 0.215)), STRUT + "with 0.020 more", pos="left", color=WRONG)
     c.text(tuple(f(2.7, 0.145)), STRUT + "without a background", pos="right", color=WATER)

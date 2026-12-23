@@ -47,7 +47,7 @@ Keep all digits. You are after the third digit behind the point, and it is the d
 :::
 
 ::: figure fig:cal-data-pontius {fig=a1-11-data-lab-pontius width=1}
-Your two sheets. Left, five points for the ruler. Right, the empty axes for what is left, with a scale that is 400 times as fine. The first three points of the arch are in place. Data: [@nistloadcell2012].
+Your two sheets. Left, five points for the ruler. Right, the empty axes for what is left, with a scale that is 200 times as fine. The first three points of the arch are in place. Data: [@nistloadcell2012].
 :::
 
 ## Compare {#sec:cal-cell-compare}

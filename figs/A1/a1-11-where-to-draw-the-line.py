@@ -33,7 +33,7 @@ def line(c):
     c.text(tuple(f(LINE, 1.2) + (0, 0.3)), STRUT + "the line", color=TITRANT)
     c.text(tuple(f(-1.3, 0.6)), STRUT + "blank", pos="left", color=WATER)
     c.text(tuple(f(4.2, 0.75)), STRUT + "0.072 mg/L", pos="right", color=ANALYTE)
-    c.text(tuple(f(2.15, 0.2)), STRUT + r"50 \%", color=WRONG)
+    c.text(tuple(f(2.58, 0.3)), STRUT + r"50 \%", color=WRONG)
     c.text(tuple(f(1.55, 1.02)), STRUT + "misses", color=WRONG)
     c.arrow(tuple(f(1.7, 0.93)), tuple(f(2.15, 0.5)), color=WRONG, width=1.0)
     c.text(tuple(f(5.0, 0.36)), STRUT + r"false alarms, 0.13 \%", pos="right", color=WRONG)

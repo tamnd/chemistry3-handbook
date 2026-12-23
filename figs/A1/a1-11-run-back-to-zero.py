@@ -23,7 +23,6 @@ def back(c):
     for x, y in zip(X, Y, strict=True):
         c.text(tuple(f(x, y) + (0.2, -0.28)), f"{y:.3f}", pos="right", size="small")
     c.circle(tuple(f(-2, 0)), 0.13, n=20, fill="white", color=TITRANT, width=1.8)
-    c.brace(tuple(f(-2, 0.004) + (0, 0.1)), tuple(f(0, 0.004) + (0, 0.1)), color=TITRANT)
-    c.text(tuple(f(-0.6, 0.026) + (0, 0)), STRUT + "in the soup", color=TITRANT)
+    c.brace(tuple(f(0, 0) + (0, -0.55)), tuple(f(-2, 0) + (0, -0.55)), color=TITRANT)
     c.text(tuple(f(2.2, 0) + (0, -0.85)), STRUT + "added, mg/L", color="mutedtext")
-    c.text(tuple(f(-2, 0) + (0, -0.95)), STRUT + "2.0 mg/L were there", color=TITRANT)
+    c.text(tuple(f(-1, 0) + (0, -1.1)), STRUT + "2.0 mg/L were in the soup", color=TITRANT)

@@ -102,11 +102,7 @@ Not "0". You do not know that. There may be 0.05 in it, and you would not have s
 
 > Below 0.08 mg/L (three times the scatter of the blank).
 
-This sentence says what you looked for, how well you could see, and what you can exclude (@fig:cal-not-zero). We rounded the 0.072 up, because a promise may be a little too careful and never a little too bold.
-
-::: figure fig:cal-not-zero {fig=a1-11-not-found-is-not-zero width=1}
-Four ways to write one result. Three of them say too much or too little.
-:::
+This sentence says what you looked for, how well you could see, and what you can exclude. We rounded the 0.072 up, because a promise may be a little too careful and never a little too bold.
 
 It matters most when somebody goes on computing. Take ten samples of water, all of them "below 0.08". If you type in ten zeros, the mean is zero, and a poison has disappeared from a river by typing. If you type in ten times 0.08, you have invented one. Say what you can say: the mean is somewhere below 0.08. In your own notebook, keep the 0.03 with its bar. One such reading says nothing. A hundred of them, all a little above the blank, can say something.
 
@@ -115,7 +111,7 @@ And now you can answer the person with the kitchen. "We found less than so much 
 ::: check chk:cal-report-it
 @fig:cal-check-report has four readings from a method with a detection limit of 0.08 mg/L and a limit for numbers of 0.24 mg/L.
 
-1. What do you write for each sample?
+1. What do you write for each of the samples A to D?
 2. For which of them would you read a second glass before you write anything?
 3. A colleague has a new instrument with twice the slope and twice the scatter of the blank. Is her limit lower?
 :::

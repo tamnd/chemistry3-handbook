@@ -11,7 +11,7 @@ A load cell is a piece of metal that bends a little under a weight. An electric 
 At the national institute of standards of the United States, Paul Pontius put known loads on such a cell, 20 different ones, from 150,000 to 3,000,000 units. Then he did it all again. The institute has published the forty points as a test for computer programs [@nistloadcell2012]. On the left of @fig:cal-arch you see them with their best line.
 
 ::: figure fig:cal-arch {fig=a1-11-line-and-its-arch width=1}
-The load cell of Pontius. Left: the forty points and their best line. Right: the same forty points after the line was taken away, drawn 200 times as tall. Data: [@nistloadcell2012].
+The load cell of Pontius. Left: the forty points and their best line. Right: the same forty points after the line was taken away, drawn more than 200 times as tall. Data: [@nistloadcell2012].
 :::
 
 You can look for a long time, and with a ruler, and you will not find a fault on the left. The number $r^2$ is 0.99999. On the right side there is an arch. The ends lie low, the middle lies high, and hardly a point is out of place.
@@ -32,7 +32,7 @@ Ten times more error, and it is a gift: the arch is not in the cell. It is in th
 
 ## Is an arch large or small? {#sec:cal-lack-of-fit}
 
-The arch on the right looks dramatic because we drew it 200 times as tall. If you magnify enough, every line has some shape. So you need something to compare it with, and Pontius had it, because he put each load on *twice*.
+The arch on the right looks dramatic because we drew it more than 200 times as tall. If you magnify enough, every line has some shape. So you need something to compare it with, and Pontius had it, because he put each load on *twice*.
 
 Two readings of the same load do not agree. Their difference has nothing to do with lines or curves, since the load is the same. From the 20 pairs you get the scatter of one reading, 0.000215. This is the noise of the cell itself. Now compare.
 
@@ -75,17 +75,13 @@ In A you may use the line. In B you need a curve. In C you must look for a glass
 
 The line has an arch. What now?
 
-**Take a curve.** One more term, $A = A_0 + B c + C c^2$, and a spreadsheet finds the three numbers. @fig:cal-line-or-square shows what it does with the load cell. The price is that you need more standards, at least six or seven, because a curve needs points in the middle that hold it. And stop at the square. A curve with five terms can pass through six points *exactly*, and between the points it swings about freely. Then nothing is left over, and there is nothing left that could warn you.
+**Take a curve.** One more term, $A = A_0 + B c + C c^2$, and a spreadsheet finds the three numbers. For the load cell the scatter that is left falls from 0.00217 to 0.000205, and the arch is gone (choose the curve in @fig:cal-take-away). The price is that you need more standards, at least six or seven, because a curve needs points in the middle that hold it. And stop at the square. A curve with five terms can pass through six points *exactly*, and between the points it swings about freely. Then nothing is left over, and there is nothing left that could warn you.
 
-::: figure fig:cal-line-or-square {fig=a1-11-line-or-square width=1}
-What is left of the load cell after a line, and after a curve with a square. The scale is the same. Data: [@nistloadcell2012].
-:::
-
-**Take a shorter range.** Every curve looks straight if you take a piece that is short enough. With the loads up to 1,050,000 only, the largest error of the line falls from 5600 units to about 600. If your samples all lie in this piece, you have no reason to calibrate the rest. The arch has not gone away, it has become smaller than you care about.
+**Take a shorter range.** Every curve looks straight if you take a piece that is short enough. With the loads up to 1,050,000 only, the largest error of a single reading falls from 5920 units to 940. If your samples all lie in this piece, you have no reason to calibrate the rest. The arch has not gone away, it has become smaller than you care about.
 
 **Let the points speak with different voices.** This is the way out of the funnel. The point with 100 mg/L jumps ten times as far as the point with 10 mg/L, so it should have less to say. The rule comes from Volume F3: each squared residual is divided by the variance of its point (@eq:fit-weights). When all points have the same error in percent, the weight is $1/c^2$. This makes a large difference at the low end, and @exr:cal-funnel lets you find out how large.
 
-Which one do you take? Ask how good the answer must be. If somebody needs the load to 1 percent, then the straight line of Pontius does the work above 600,000 units, arch or no arch. Nobody should calibrate the cell again to get a prettier picture. If somebody needs it to 0.1 percent, the line fails nearly everywhere. A residual is not good or bad. It is smaller or larger than what you need.
+Which one do you take? Ask how good the answer must be. If somebody needs the load to 1 percent, then the straight line of Pontius does the work above 600,000 units, arch or no arch. Nobody should calibrate the cell again to get a prettier picture. If somebody needs it to 0.1 percent, the line fails at fourteen of the twenty loads. A residual is not good or bad. It is smaller or larger than what you need.
 
 ::: check chk:cal-which-pattern
 @fig:cal-check-pattern shows what is left of four calibrations.

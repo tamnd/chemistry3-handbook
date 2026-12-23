@@ -31,5 +31,5 @@ def order(c):
         g = plot(c, (x0, 1.0, x0 + 5.0, 3.5), (0, 10.5), (-0.006, 0.006), (0, 2, 4, 6, 8, 10), (-0.005, 0, 0.005), "mg/L", "what is left", yl=("$-0.005$", "0", "0.005"))
         rests(g, C, d)
         for v, e in zip(C, d, strict=True):
-            c.text(tuple(g(v, e) + (0.12, 0.3 if e > -1e-6 else -0.3)), STRUT + str(o.index(v) + 1), color=SOUP, size="small")
+            c.text(tuple(g(v, e) + ((0.12, 0.3) if e > -1e-6 else (0.12, -0.3) if e > -0.004 else (0.3, 0.12))), STRUT + str(o.index(v) + 1), color=SOUP, size="small")
         c.text((x0 + 5.1, 4.0), STRUT + "red: 1st, 2nd, 3rd reading", pos="left", color=SOUP, size="small")

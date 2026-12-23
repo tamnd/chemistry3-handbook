@@ -53,11 +53,7 @@ The first two extra readings bring much. After that you pay more and more for le
 The bar at 4.60 mg/L against the number of readings of the sample, for a line of 6 and a line of 12 glasses. Each curve comes down to its own floor.
 :::
 
-For one sample the rule is simple. When $M$ equals $N$, the two terms are the same size, and then stop. For forty samples it is different. Now each extra reading costs you forty readings, and the line is made only once. With many samples, a better line is the cheaper way. @fig:cal-bar-numbers names the three terms, and beside each one what you can do about it.
-
-::: figure fig:cal-bar-numbers {fig=a1-11-numbers-of-the-bar width=1}
-The three terms under the root, for the sample of the example. Each one asks for something else from you.
-:::
+For one sample the rule is simple. When $M$ equals $N$, the two terms are the same size, and then stop. For forty samples it is different. Now each extra reading costs you forty readings, and the line is made only once. With many samples, a better line is the cheaper way.
 
 And what is a repeat? If you read one and the same glass three times, you average the noise of the instrument. If you thin the drink three times and read each glass once, you average the noise of the instrument *and* your pipette. The second costs a little more time and says much more. A result whose bar comes from three readings of one glass has a bar that is too short, and you will not notice.
 

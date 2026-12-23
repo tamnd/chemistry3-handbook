@@ -5,7 +5,7 @@ title: Summary
 The two lines of the opening have the same number at the bottom of the page. You know now where to look. Take the line away, and one of them leaves a cloud and the other one an arch. @fig:cal-summary has the questions of this chapter in the order in which you ask them.
 
 ::: figure fig:cal-summary {fig=a1-11-summary-choose-a-ruler width=1}
-Which ruler? Four questions, and the way that each answer opens.
+Which ruler? Four questions, and the way that each answer opens. One sample can need more than one of them: after a repair, go on with the next question. A drift is a pattern too, and its cure is a mixed order on another day.
 :::
 
 - *A calibration line turns a signal into a concentration.* It comes from standards, and the blank is one of them (@def:cal-calibration-line, @sec:cal-five-and-blank).

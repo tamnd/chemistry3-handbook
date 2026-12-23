@@ -26,7 +26,7 @@ def views(c):
         c.polygon([(3.45, y - 0.05), (7.75, y - 0.05), (7.75, y + 1.5), (3.45, y + 1.5)], fill="#EFF6FB", color="light", width=0.6)
         for x, z in places(n, (3.7, y + 0.18, 7.5, y + 1.28), 0.42, 20 + k):
             c.circle((x, z), 0.13, n=20, fill="#F2C40F", color="#8A6A00", width=0.7)
-    f = plot(c, (9.35, 1.85, 13.0, 5.4), (0, 10), (0, 0.55), (0, 5, 10), (0, 0.25, 0.5), "mg/L", "$A$")
+    f = plot(c, (9.35, 2.3, 13.0, 5.4), (0, 10), (0, 0.55), (0, 5, 10), (0, 0.25, 0.5), "mg/L", "$A$")
     f.curve(lambda t: A0 + B * t, 0, 10, color="ink", width=1.2)
     dots(f, C, A)
     c.text((11.1, 0.85 - 0.02), "$A = A_0 + B\\,c$", color=ANALYTE)

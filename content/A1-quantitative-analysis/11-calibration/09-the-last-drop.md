@@ -45,7 +45,7 @@ One round. Behind the screen the die says where the blue cup goes. Then the scre
 
 **Ten rounds.**
 
-3. The second person puts 100 g of plain water into two cups and 100 g of blue 1 into the third. The marks for the three cups are under the floor, where nobody sees them.
+3. The second person puts 100 g of plain water into two cups and 100 g of blue 1 into the third. The mark of each cup is on the underside of its floor, where nobody sees it. After every third round the blue goes into another cup, and the old cup is rinsed and dried. A scratch or a drop on one cup would give it away, and then ten answers would be one answer ten times.
 4. Behind the screen the second person throws the die. With 1 or 2 the blue cup goes to the left, with 3 or 4 to the middle, and with 5 or 6 to the right. The cups stand on the white paper.
 5. The screen goes away. The reader looks for ten seconds, from above, and names one cup. "I do not know" is not allowed. Who does not know, guesses.
 6. The second person writes down right or wrong, says nothing, and makes no face. Then comes the next round.
@@ -74,7 +74,7 @@ Fewer rounds need nearly all answers right. With eighteen rounds, ten are enough
 
 **What a "no" means.** Suppose that you see blue 3 in every second round and guess in the others. Then you are right in two of three rounds. In ten rounds you still come to seven or more only 56 times in 100. So with six right answers you have not shown that you are blind to blue 3. You have not shown that you see it. This is the same sentence as "below the limit" (@sec:cal-promise).
 
-**One more trap.** You do four tests, and each gives luck a chance of 2 percent. With no eye at all, somebody passes at least one of them in 8 of 100 cases. So a single good result after two bad ones is no reason to be proud.
+**One more trap.** Suppose that you do all four tests, also after a bad one. Each gives luck a chance of 2 percent. With no eye at all, somebody passes at least one of them in 8 of 100 cases. So a single good result after two bad ones is no reason to be proud, and this is why step 7 says stop.
 
 **Eye against phone.** In @sec:cal-blue-change the phone had a limit of about 0.2 mL of the thin blue in 100 g. That lies between blue 3 and blue 4. Where is yours? One millilitre of the thin blue in 100 g is about one drop of food colour in 10 litres. So blue 1 is ten drops in a bath tub, and you can compare this with your guess.
 

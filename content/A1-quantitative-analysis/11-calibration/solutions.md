@@ -38,13 +38,13 @@ title: Answers
 
 ::: answer chk:cal-which-way
 1. The mineral waters: the line made in water. The addition was found again, there are forty samples, and nothing else is needed.
-2. The sauce: standard additions. The slope is lower by a third, and there is no sauce without the substance in which you could make standards.
+2. The sauce: standard additions. The slope is lower by three tenths, and there is no sauce without the substance in which you could make standards.
 3. The blood: an internal standard, added at the beginning. In each run another share is lost, and only a friend on the same way tells you how much.
 :::
 
 ::: answer chk:cal-report-it
-1. Sample 1: below 0.08 mg/L. Sample 2: found, between 0.08 and 0.24 mg/L, no number given. Sample 3: 0.90 mg/L, with a bar of 0.03. Sample 4: below 0.08 mg/L.
-2. For samples 2 and 4. Both lie close to a border, and a second glass can move them to the other side. If you read again, say in the report that you did, and use both readings.
+1. Sample A: below 0.08 mg/L. Sample B: found, between 0.08 and 0.24 mg/L, no number given. Sample C: 0.90 mg/L, with a bar of 0.03. Sample D: below 0.08 mg/L.
+2. For samples B and D. Both lie close to a border, and a second glass can move them to the other side. If you read again, say in the report that you did, and use both readings.
 3. No. In $3 s_0/B$ both numbers have doubled, and the limit is the same.
 :::
 
@@ -161,7 +161,7 @@ For the wine this is 0.14 mg/L.
 
 (c) The juice looks paler than the water with the same amount of dye. A held molecule does not take light at this colour.
 
-(d) Each partner holds one molecule and no more. When all partners are taken, each new dye molecule stays free, and the signal grows by 0.060 for each mg/L again. But the molecules that are held stay held. So the line of the juice first is flat, then it bends and runs parallel to the water line, below it. It never meets it. This is a residual pattern that you can now read as a story about molecules.
+(d) Each partner holds one molecule and no more. When all partners are taken, each new dye molecule stays free, and the signal grows by 0.060 for each mg/L again. But the molecules that are held stay held. So the line of the juice is flatter first, then it bends and runs parallel to the water line, below it. It never meets it. This is a residual pattern that you can now read as a story about molecules.
 :::
 
 ::: answer exr:cal-ends-or-spread
@@ -171,7 +171,7 @@ For the wine this is 0.14 mg/L.
 ::: solution exr:cal-ends-or-spread
 (a) E: $6 \times 5^2 = 150$, and $0.0012/\sqrt{150} = 0.000098$. S: $25 + 9 + 1 + 1 + 9 + 25 = 70$, and $0.0012/\sqrt{70} = 0.000143$.
 
-(b) At 0 there is water only. At 5 nearly all molecules are single, with a pair here and there. At 10 there are twice as many molecules and *four times* as many pairs, because a pair needs two that meet. To the eye the glass with 10 is darker than the one with 5, but not twice as strong as it should be.
+(b) At 0 there is water only. At 5 nearly all molecules are single, with a pair here and there. At 10 there are twice as many molecules and *four times* as many pairs, because a pair needs two that meet. To the eye the glass with 10 is darker than the one with 5, but a little less than twice as strong.
 
 (c) At 10 mg/L the signal is 0.500, and at 0 it is 0. The line of plan E has the slope 0.050 and gives 0.250 at 5 mg/L. The truth is $0.2625 - 0.00625 = 0.2563$. The difference is 0.0063, five times $s$. The six points of E lie well on their line, and there is no hint. In plan S the residuals are $-3.3$, 0.7, 2.7, 2.7, 0.7 and $-3.3$ thousandths, an arch.
 
@@ -277,11 +277,11 @@ Begin with the test that can save you all the others.
 ::: solution exr:cal-plan-lead
 (a) $3 \times 0.0004/0.020 = 0.06$ µg/L. With half the slope it is 0.12 µg/L.
 
-(b) One plan for a bottle: five small flasks with 3 mL of wine each. They get 0, 1, 2, 3 and 4 portions of a lead standard and are all filled up to 5 mL with the same acid. This takes 15 mL of wine, and 5 mL stay in reserve. A sixth flask has everything except wine; it is the blank for the reagents. Each flask can be read twice, and the order is drawn. The first flask is read again at the end, because of the drift. How large is a portion? Nobody knows before the first reading. So the flask without an addition is read first, once, and then you choose the last addition about twice as large as what is there. If nothing is found, it is about ten times the limit.
+(b) One plan for a bottle: four small flasks with 3 mL of wine each. They get 1, 2, 3 and 4 portions of a lead standard and are filled up to 5 mL with the same acid. A fifth flask gets no lead and is twice as large, with 6 mL of wine filled up to 10 mL, because it is read most often. This takes 18 mL of wine, and 2 mL stay in reserve. A sixth flask has everything except wine; it is the blank for the reagents. Each flask is read twice, which takes 4 of its 5 mL, and the order is drawn. How large is a portion? Nobody knows before the first reading. So the flask without an addition is read first, once, and then you choose the last addition about twice as large as what is there. This flask is read again at the end, because of the drift. That makes four readings, or 8 of its 10 mL. If nothing is found, it is about ten times the limit.
 
 A good plan also says what it does *not* find. If the wine itself gives a height without any lead, the additions do not see it. A second method, or a colour that no lead takes, has to answer this.
 
 (c) After three or four bottles you compare the slopes. If they agree within their bars, take one slope for all. Then each further bottle needs two flasks: one as it is, and one with a single addition as a check.
 
-(d) The 3 mL of wine were thinned to 5 mL. A limit of 0.12 µg/L in the flask is $0.12 \times 5/3 = 0.20$ µg/L in the wine. For example: "Below 0.20 µg/L of lead in the wine (three times the scatter of the blank, with the slope that we measured in this wine)."
+(d) In each flask 3 mL of wine were thinned to 5 mL, or 6 mL to 10 mL. A limit of 0.12 µg/L in the flask is $0.12 \times 5/3 = 0.20$ µg/L in the wine. For example: "Below 0.20 µg/L of lead in the wine (three times the scatter of the blank, with the slope that we measured in this wine)."
 :::

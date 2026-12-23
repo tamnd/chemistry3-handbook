@@ -21,4 +21,4 @@ def arch(c):
              yl=("$-0.004$", "$-0.002$", "0", "0.002", "0.004"))
     rests(g, X, D, r=0.07, stem=False)
     c.text((3.5, 0.02 + 0.0 + 6.62), "$r^2 = 0.99999$", color=ANALYTE)
-    c.text((10.5, 6.62), STRUT + "200 times as tall", color=ANALYTE)
+    c.text((10.5, 6.62), STRUT + "more than 200 times as tall", color=ANALYTE)

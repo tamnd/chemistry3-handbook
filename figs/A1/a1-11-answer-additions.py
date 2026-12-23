@@ -24,4 +24,4 @@ def answer(c):
     y = f(0, 0)[1]
     c.segment((f(-ZERO - U, 0)[0], y), (f(-ZERO + U, 0)[0], y), color=TITRANT, width=6)
     c.text((f(-ZERO - U, 0)[0] - 0.1, y + 0.35), r"$-2.53 \pm 0.05$", pos="left", color=TITRANT)
-    c.text((f(-LESS, 0)[0] + 0.45, y + 0.3), "$-2.33$", pos="right", color=WATER)
+    c.text((f(-LESS, 0)[0] + 0.95, y + 0.18), "$-2.33$", pos="right", color=WATER)

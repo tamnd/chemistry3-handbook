@@ -41,7 +41,7 @@ You have six glasses on the table. It is natural to read them from the thin one 
 
 Suppose that the lamp of the instrument gets warm, and each reading comes out 0.002 higher than the one before. We take six perfect glasses, with no other error at all. Read in the order 0, 2, 4, 6, 8, 10, they give the points of a line with the slope 0.051. The line is 2 percent too steep, and *no point lies off it*. The drift and the dye went up together, and nobody can tell them apart.
 
-Read the same glasses in the order 6, 0, 10, 4, 2, 8. Now the slope is 0.0501, which is wrong by only 0.3 percent. The points scatter with 0.0041, more than three times as much as they did before. This is good news. The drift can no longer pretend to be dye. It shows itself as a mess, and a mess makes you ask (@fig:cal-order).
+Read the same glasses in the order 6, 0, 10, 4, 2, 8. Now the slope is 0.0501, which is wrong by only 0.3 percent. The points scatter with 0.0041, more than three times as much as the 0.0012 of our real set. This is good news. The drift can no longer pretend to be dye. It shows itself as a mess, and a mess makes you ask (@fig:cal-order).
 
 ::: figure fig:cal-order {fig=a1-11-order-by-chance width=1}
 A drift of 0.002 for each reading. Left, the glasses were read in the order of their strength. Right, in a mixed order. Above the line, below what is left of each point. Computed.

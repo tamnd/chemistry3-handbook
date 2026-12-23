@@ -9,7 +9,7 @@ Somebody shows you a calibration with $r^2 = 0.996$ and says: "Better than 0.99,
 
 In @fig:cal-error-r2 you see this line. In the middle the points lie above it, and at both ends they lie below. The glass with 5 mg/L is read back as 5.16. That is 3 percent too much, and perhaps nobody minds. The glass with 1 mg/L comes back as 0.78, and that is 22 percent too little. One number stands at the bottom of the page for both of them.
 
-A mark in school says how good something is. This number says how much more the signal climbs than it scatters, and a curve climbs too. It would be even closer to 1 if you made the range wider, and the arch would grow with it. So ask for the residuals (@sec:cal-shape-and-cause), and ask what the lowest glass comes back as.
+A mark in school says how good something is. This number says how much more the signal climbs than it scatters, and a curve climbs too. So ask for the residuals (@sec:cal-shape-and-cause), and ask what the lowest glass comes back as.
 :::
 
 ::: figure fig:cal-error-r2 {fig=a1-11-error-r2-is-a-mark width=1}
