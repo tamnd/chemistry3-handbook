@@ -10,3 +10,5 @@ pages: 1144-1150
 doi: 10.1021/ja01298a023
 open: false
 note: The heat capacity of ice and the entropy that ice keeps near 0 K.
+uses:
+  P3/05: "The year of the measurement on ice and its range from 15 to 273 K."

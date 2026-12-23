@@ -8,4 +8,8 @@ year: 1955
 url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v4.pdf
 accessed: 2026-12-23
 open: true
-note: Pages 45 and 46 have silver chloride and silver bromide, both with the lattice of rock salt. The edges of the cells are 5.5491 and 5.7745 angstroms at 26 degrees Celsius.
+note: The volume holds X-ray patterns of pure powders, with the edge of the cell, the density and a comparison with older measurements.
+uses:
+  I1/02: The cells of sodium iodide, of two rubidium salts, of caesium iodide, of the chlorides of silver, thallium and copper, of silver bromide, and of the bromide and iodide of copper.
+  S14/02: Pages 45 and 46 have silver chloride and silver bromide, both with the lattice of rock salt. The edges of the cells are 5.5491 and 5.7745 angstroms at 26 degrees Celsius.
+  S14/08: Page 3 has iron. The edge of the cell is 2.8664 angstroms at 25 degrees Celsius, and the density from the cell is 7.874.

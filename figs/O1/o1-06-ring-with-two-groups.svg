@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="118.87pt" viewBox="0 0 378.1 118.87">
 <!-- figure o1-06-ring-with-two-groups from figs/O1/o1-06-ring-with-two-groups.py, function ring; fig:mir-ring-two -->
-<metadata id="m3-figure">{"name": "o1-06-ring-with-two-groups", "source": "figs/O1/o1-06-ring-with-two-groups.py", "function": "ring", "labels": ["fig:mir-ring-two"], "sha256": "354f2f03eaa6fec3ec0254f9ad5935122509807a2ff59f245e5f26bd547c3e3d", "kind": "structure", "alt": "Three drawings of 1,2-dimethylcyclopropane. In cis both methyl groups stand on wedges of the same kind, and a broken line runs between them. In the two trans forms, (1R,2R) and (1S,2S), one group stands on a full wedge and the other on a broken one."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-ring-with-two-groups", "source": "figs/O1/o1-06-ring-with-two-groups.py", "function": "ring", "labels": ["fig:mir-ring-two"], "sha256": "75539735aaf39550110a607535892cbfb40a88716c3e6b0dab90da7532215243", "kind": "structure", "alt": "Three drawings of 1,2-dimethylcyclopropane. In cis both methyl groups stand on wedges of the same kind, and a broken line runs between them. In the two trans forms, (1R,2R) and (1S,2S), one group stands on a full wedge and the other on a broken one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

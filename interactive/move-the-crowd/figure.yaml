@@ -1,0 +1,43 @@
+# P4, chapter 5. The reader warms a gas and moves the limit. The curve is the spread of the energies in the simplest model, exp(-E/RT)/RT, and
+# the filled part reacts. The thin blue curve stays at 300 K. The still picture is figs/P4/p4-05-move-the-crowd.py: 600 K and 15 kJ/mol.
+inputs:
+  - key: t
+    label: {en: "Temperature (K)", vi: "Nhiệt độ (K)"}
+    min: 300
+    max: 1000
+    step: 20
+    start: 300
+  - key: e
+    label: {en: "Limit, the least energy that reacts (kJ/mol)", vi: "Ngưỡng, năng lượng nhỏ nhất để phản ứng (kJ/mol)"}
+    min: 5
+    max: 25
+    step: 1
+    start: 15
+readout:
+  - key: all
+    label: {en: "Mean of all (kJ/mol)", vi: "Trung bình của tất cả (kJ/mol)"}
+    digits: 1
+  - key: react
+    label: {en: "Mean of those that react (kJ/mol)", vi: "Trung bình của các phân tử phản ứng (kJ/mol)"}
+    digits: 1
+  - key: share
+    label: {en: "Share that is ready (%)", vi: "Tỉ lệ sẵn sàng (%)"}
+    digits: 2
+say:
+  few:
+    en: "Only {share} percent are ready. The two means are {gap} kJ/mol apart."
+    vi: "Chỉ {share} phần trăm sẵn sàng. Hai giá trị trung bình cách nhau {gap} kJ/mol."
+  some:
+    en: "Now {share} percent are ready. Both means have moved, and they are still {gap} kJ/mol apart."
+    vi: "Bây giờ {share} phần trăm sẵn sàng. Cả hai giá trị trung bình đã dịch chuyển, và chúng vẫn cách nhau {gap} kJ/mol."
+  many:
+    en: "As many as {share} percent are ready. The distance of the means is {gap} kJ/mol, as before."
+    vi: "Có đến {share} phần trăm sẵn sàng. Khoảng cách giữa hai giá trị trung bình là {gap} kJ/mol, như trước."
+# By hand at 600 K and 15 kJ/mol: RT = 4.98868, 15/4.98868 = 3.00681, and exp(-3.00681) = 0.04945.
+checks:
+  - in: {t: 300, e: 15}
+    out: {all: 2.4943387854, react: 17.4943387854, share: 0.24452259377495594, gap: 15, say: few}
+  - in: {t: 600, e: 15}
+    out: {all: 4.9886775708, react: 19.9886775708, share: 4.94492258559177, gap: 15, say: some}
+  - in: {t: 1000, e: 5}
+    out: {all: 8.314462618, react: 13.314462618, share: 54.80647866409151, gap: 5, say: many}

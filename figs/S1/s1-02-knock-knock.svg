@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s1-02-knock-knock from figs/S1/s1-02-knock-knock.py, function knock_knock; fig:mat-knock-knock -->
-<metadata id="m3-figure">{"name": "s1-02-knock-knock", "source": "figs/S1/s1-02-knock-knock.py", "function": "knock_knock", "labels": ["fig:mat-knock-knock"], "sha256": "9656ac6fa6d00796dbbc1c63c9810beab9b1ac7e1343f4346c1cec0eb0cfe8a8", "kind": "drawing", "alt": "Three cards. Teddy knocks on a wooden door with his paw, and the word is tock. He knocks on a pan of metal, and large curved lines run away from it: the word is ding. He knocks on a pillow, and no line runs away from it: the word is puff."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-knock-knock", "source": "figs/S1/s1-02-knock-knock.py", "function": "knock_knock", "labels": ["fig:mat-knock-knock"], "sha256": "6704bc4473731756a6f73a9d41ff4159b31106a6bb899f309197621c918b7eea", "kind": "drawing", "alt": "Three cards. Teddy knocks on a wooden door with his paw, and the word is tock. He knocks on a pan of metal, and large curved lines run away from it: the word is ding. He knocks on a pillow, and no line runs away from it: the word is puff."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

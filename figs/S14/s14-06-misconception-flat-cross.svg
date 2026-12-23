@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure s14-06-misconception-flat-cross from figs/S14/s14-06-misconception-flat-cross.py, function flat_cross; fig:shp-misconception-flat-cross -->
-<metadata id="m3-figure">{"name": "s14-06-misconception-flat-cross", "source": "figs/S14/s14-06-misconception-flat-cross.py", "function": "flat_cross", "labels": ["fig:shp-misconception-flat-cross"], "sha256": "b2b0e60be660b731ade21b7a11c3f9889416b172a60708b550d51f127b0700de", "kind": "molecule-3d", "alt": "Three drawings of methane. Left, the cross with a pale band on each line and a tick: four shared pairs. Middle, the same cross with an angle of 90 degrees, struck out. Right, a model with the true angle, 109.5 degrees, and a tick."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-misconception-flat-cross", "source": "figs/S14/s14-06-misconception-flat-cross.py", "function": "flat_cross", "labels": ["fig:shp-misconception-flat-cross"], "sha256": "f9e5de510ab65c34668109d1981aec7e5d1839e62d56497a36ccae3ea56b3f2d", "kind": "molecule-3d", "alt": "Three drawings of methane. Left, the cross with a pale band on each line and a tick: four shared pairs. Middle, the same cross with an angle of 90 degrees, struck out. Right, a model with the true angle, 109.5 degrees, and a tick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

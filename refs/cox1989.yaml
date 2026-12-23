@@ -8,5 +8,8 @@ accessed: 2026-12-22
 open: true
 note: The enthalpy of formation and the entropy at 298.15 K of 150 substances, each with its uncertainty. The table on the web gives the final results of the book (Hemisphere, New York, 1989).
 uses:
-  S14/01: The heats of formation of the atoms and of small molecules at 25 °C, for the price of nine bonds.
+  P3/05: "The entropy of elements and small molecules at 25 °C."
+  P3/12: "The doubts of the heats of formation of CO, CO2, steam and ammonia."
   P4/10: "The heats of formation of the atoms, for the account of one turn and for the bond in the 175 kJ/mol."
+  S14/01: The heats of formation of the atoms and of small molecules at 25 °C, for the price of nine bonds.
+  S14/05: The heats of formation for the prices of H-H, Cl-Cl and H-Cl.

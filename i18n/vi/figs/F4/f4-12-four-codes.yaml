@@ -1,0 +1,7 @@
+"you can": "bạn có thể"
+"draw from it": "vẽ từ nó"
+"the same": "giống nhau"
+"for everybody": "với mọi người"
+"make it": "tự làm ra"
+"CAS number": "số CAS"
+"A table with four rows. From a SMILES you can draw the molecule, and you can make it yourself, but it is not the same for everybody. An InChI does all three. An InChIKey is the same for everybody and a program makes it, but you cannot draw from it. A CAS number is the same for everybody, but you can neither draw from it nor make it.": "Một bảng bốn hàng. Từ một SMILES bạn vẽ được phân tử, và bạn tự viết được nó, nhưng nó không giống nhau với mọi người. Một InChI làm được cả ba. Một InChIKey giống nhau với mọi người và một chương trình làm ra nó, nhưng bạn không vẽ được từ nó. Một số CAS giống nhau với mọi người, nhưng bạn không vẽ được từ nó mà cũng không tự làm ra được."

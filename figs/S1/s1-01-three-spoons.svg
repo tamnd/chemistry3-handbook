@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s1-01-three-spoons from figs/S1/s1-01-three-spoons.py, function three_spoons; fig:cho-three-spoons -->
-<metadata id="m3-figure">{"name": "s1-01-three-spoons", "source": "figs/S1/s1-01-three-spoons.py", "function": "three_spoons", "labels": ["fig:cho-three-spoons"], "sha256": "55fc7080469bfcde0d10827bee11c4d225367a166e3d38a5128ad90a43dfb513", "kind": "drawing", "alt": "Three spoons of the same shape and size. The first is of wood, brown with grain. The second is of metal, grey with a white shine. The third is of plastic, red with light dots."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-three-spoons", "source": "figs/S1/s1-01-three-spoons.py", "function": "three_spoons", "labels": ["fig:cho-three-spoons"], "sha256": "a8e362d553d9f9dea3cc5bd8b114e365449b3a0623b730435138ffdcd4c34289", "kind": "drawing", "alt": "Three spoons of the same shape and size. The first is of wood, brown with grain. The second is of metal, grey with a white shine. The third is of plastic, red with light dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

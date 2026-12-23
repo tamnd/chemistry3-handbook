@@ -361,13 +361,13 @@
     vi: tinh thể
   forms:
     en: [crystals]
-  home: S14/03-the-first-look-inside-a-crystal
+  home: S14/03-the-first-look-inside-a-crystal/01-too-small-for-light
   prerequisites: [atom]
 - id: x-ray-diffraction
   term:
     en: X-ray diffraction
     vi: nhiễu xạ tia X
-  home: S14/03-the-first-look-inside-a-crystal
+  home: S14/03-the-first-look-inside-a-crystal/02-spots-on-a-plate
   prerequisites: [crystal]
 - id: lone-pair
   term:
@@ -446,5 +446,5 @@
     en: link between structure and property
   forms:
     en: [links between structure and property]
-  home: S14/12-from-structure-to-property
+  home: S14/12-from-structure-to-property/01-four-questions-for-a-solid
   prerequisites: [intermolecular-force, giant-covalent-structure, ionic-lattice, metallic-bond]

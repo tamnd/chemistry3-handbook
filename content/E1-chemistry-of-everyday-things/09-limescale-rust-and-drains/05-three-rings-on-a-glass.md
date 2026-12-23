@@ -30,7 +30,7 @@ You work for ten minutes today and for twenty minutes tomorrow. In between the w
 - **Small children and pets:** the dishes stand for a day where neither can reach them, with a paper beside them that says "not for drinking".
 - **Throw away:** pour the drops and the rest of the vinegar down the kitchen sink, if nobody has used a cleaner there today, with plenty of water. The wet paper towels go into the bin. Rinse the dishes, the cups and the spoons and keep them for other labs. They do not go back to the kitchen. Then wash your hands.
 - **Stop at once:** if it smells of chlorine, as in a swimming pool, or stings in the nose, go out together, leave everything as it is, and call from outside.
-- **If something goes wrong:** vinegar in an eye is rinsed out at once with running water, for at least 20 minutes, and somebody calls while you rinse. The call goes to the poison centre or to the emergency number of your country. Write the number here before you start: ______
+- **If something goes wrong:** vinegar in an eye is rinsed out at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number of your country while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026]. Write the number here before you start: ______
 
 :::
 

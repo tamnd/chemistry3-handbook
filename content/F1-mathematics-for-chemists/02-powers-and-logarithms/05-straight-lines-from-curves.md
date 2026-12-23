@@ -109,7 +109,7 @@ Here $\Delta_\mathrm{vap}H$ is the heat that you must bring in to turn one mole 
 *What does the table say about the energy that sets one mole of water molecules free?*
 
 Plot the last row against the row above it (@fig:lgs-vapour-line). The six points look like a straight line. First take the slope from the two ends:
-$$ \frac{11.5270 - 7.7575}{(2.6799 - 3.4112) \times 10^{-3}\,\mathrm{1/K}} = \qty{-5155}{K}. $$
+$$ \frac{\qty{11.5270}{} - \qty{7.7575}{}}{(\qty{2.6799}{} - \qty{3.4112}{}) \times 10^{-3}\,\mathrm{1/K}} = \qty{-5155}{K}. $$
 
 The best line through all six points has the slope $-5160$ K. It must be equal to $-\Delta_\mathrm{vap}H/R$. So
 $$ \Delta_\mathrm{vap}H = \qty{5160}{K} \times \const[5]{R} = \qty{42.9}{kJ/mol}. $$
@@ -123,7 +123,7 @@ The logarithm of the vapour pressure of water against $1/T$, for the six tempera
 
 Is the line straight? It looks so. But look at what is left when you take the line away from the points (@fig:lgs-vapour-residuals). These rests are called *residuals*:
 
-$$ -0.013, \quad -0.004, \quad +0.012, \quad +0.017, \quad +0.006, \quad -0.017. $$
+$$ -\qty{0.013}{}, \quad -\qty{0.004}{}, \quad +\qty{0.012}{}, \quad +\qty{0.017}{}, \quad +\qty{0.006}{}, \quad -\qty{0.017}{}. $$
 
 They are small. A rest of 0.017 in $\ln p$ is 1.7 % of the pressure. But they have a pattern. They are negative at both ends and positive in the middle. Errors of measurement jump up and down without a plan. An arch is a message. It says that the points lie on a curve which bends a little.
 

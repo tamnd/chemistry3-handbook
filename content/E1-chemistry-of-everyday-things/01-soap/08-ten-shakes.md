@@ -25,11 +25,11 @@ The pictogram is the exclamation mark. It stands for washing soda, which irritat
 - **Jars of plastic,** at most half full and cold. Wet glass slips out of a soapy hand and breaks. Take clean empty jars that held food or drink, never a jar that held a product for the house.
 - **No cleaner on the table.** You take a plain bar for the hands, and no dish soap, no washing powder and no product for the house. The washing soda is pure.
 - **Not for drinking.** Write NOT A DRINK on each jar and on the cup. The jars, the cup, the spoon and the syringes do not go back to the kitchen.
-- **The battery of the scale:** a pocket scale can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once.
+- **The battery of the scale:** a pocket scale can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it at once, because a floor with soap is slippery.
 - **Throw away:** everything goes down the sink with plenty of water. At the end everybody washes the hands.
-- **In an eye:** rinse at once with running water, take out contact lenses, and rinse on for at least 15 to 20 minutes [@poisoncontrol2026]. Somebody calls the poison centre while you rinse.
-- **Swallowed:** rinse the mouth, drink some water, and call the poison centre [@poisoncontrolsoap2026].
+- **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
+- **Swallowed:** rinse the mouth, drink some water, and call the poison centre [@poisoncontrolsoap2026]. Do not make the person throw up.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::

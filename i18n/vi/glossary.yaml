@@ -251,6 +251,26 @@ entries:
     home: S13
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  - en: electric charge
+    vi: điện tích
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: neutral (without charge)
+    vi: trung hoà về điện
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: coulomb
+    vi: culông
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: voltage
+    vi: điện áp
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # S14 Bonding and Structure
   - en: ionic lattice
     vi: mạng tinh thể ion
@@ -727,6 +747,41 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: molecular graph
+    vi: đồ thị phân tử
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: line notation
+    vi: cách viết một dòng
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: InChI
+    vi: InChI
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: InChIKey
+    vi: InChIKey
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: CAS number
+    vi: số CAS
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: nonproprietary name
+    vi: tên chung
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: systematic element name
+    vi: tên hệ thống của nguyên tố
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
@@ -1031,6 +1086,11 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: van der Waals radius
     vi: bán kính van der Waals
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: delocalization
+    vi: sự giải toả electron
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -1704,6 +1764,11 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: Faraday's law
     vi: định luật Faraday
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ocean acidification
+    vi: acid hoá đại dương
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet

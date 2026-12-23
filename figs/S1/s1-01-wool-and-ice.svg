@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure s1-01-wool-and-ice from figs/S1/s1-01-wool-and-ice.py, function wool_and_ice; fig:cho-wool-and-ice -->
-<metadata id="m3-figure">{"name": "s1-01-wool-and-ice", "source": "figs/S1/s1-01-wool-and-ice.py", "function": "wool_and_ice", "labels": ["fig:cho-wool-and-ice"], "sha256": "5d0fa33e1ae4061a3f4e86064f9bcfb160da79ac868b2403ee3bd424f40c1f95", "kind": "story", "alt": "Four pictures. One: hot tea runs into the pink wool pot. Two: tea drips out of the wool on all sides and makes a puddle. Three: hot tea runs into the clear ice pot. Four: the ice pot is much smaller and stands in a light brown puddle of tea and water. Teddy is sad."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-wool-and-ice", "source": "figs/S1/s1-01-wool-and-ice.py", "function": "wool_and_ice", "labels": ["fig:cho-wool-and-ice"], "sha256": "027d1cf8030a42a0e515b411c3179dbc5808d6d77d07278020ca68512180091a", "kind": "story", "alt": "Four pictures. One: hot tea runs into the pink wool pot. Two: tea drips out of the wool on all sides and makes a puddle. Three: hot tea runs into the clear ice pot. Four: the ice pot is much smaller and stands in a light brown puddle of tea and water. Teddy is sad."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s1-02-lab-hunt-chart from figs/S1/s1-02-lab-hunt-chart.py, function lab_hunt_chart; fig:mat-hunt-chart -->
-<metadata id="m3-figure">{"name": "s1-02-lab-hunt-chart", "source": "figs/S1/s1-02-lab-hunt-chart.py", "function": "lab_hunt_chart", "labels": ["fig:mat-hunt-chart"], "sha256": "01e5f9a335660e3bcd02a61900815620b2e0dcb5d4eef287854a978d94c9080d", "kind": "drawing", "alt": "A page to fill in, with nine rows. In front of each row are a piece of a material and its name: wood, metal, plastic, glass, pottery, paper, cloth, rubber, stone. Behind each name are ten empty boxes."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-lab-hunt-chart", "source": "figs/S1/s1-02-lab-hunt-chart.py", "function": "lab_hunt_chart", "labels": ["fig:mat-hunt-chart"], "sha256": "e92fea9d923d500114b68a78c22c419f84d58944e482d2970b1c1b3337fe046f", "kind": "drawing", "alt": "A page to fill in, with nine rows. In front of each row are a piece of a material and its name: wood, metal, plastic, glass, pottery, paper, cloth, rubber, stone. Behind each name are ten empty boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

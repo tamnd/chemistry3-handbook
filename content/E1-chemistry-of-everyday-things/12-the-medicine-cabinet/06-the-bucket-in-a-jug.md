@@ -22,7 +22,7 @@ This is a model with water and colour, and it says nothing about any medicine. I
 - **Cups of plastic,** because wet hands drop things. Wipe up each spill at once, because a wet floor is slippery.
 - **Not for drinking.** Coloured water looks like juice. Write NOT A DRINK on the jug and on each cup, and nobody tastes it. The jug and the cups do not go back to the kitchen.
 - **Small children:** no child under six years is at the table. The bottle of colour stands where no small child can reach it.
-- **In an eye:** rinse at once with running water, call the poison centre or the emergency number while you rinse, and do not stop until they tell you to.
+- **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Throw away:** everything goes into the sink with water. It is a colour that is made for food.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 

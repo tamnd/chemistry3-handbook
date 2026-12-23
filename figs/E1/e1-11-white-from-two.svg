@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e1-11-white-from-two from figs/E1/e1-11-white-from-two.py, function two; fig:led-white-from-two -->
-<metadata id="m3-figure">{"name": "e1-11-white-from-two", "source": "figs/E1/e1-11-white-from-two.py", "function": "two", "labels": ["fig:led-white-from-two"], "sha256": "45f8faaa43965957558948def31f9a6ec67ebefb8e9a114e9fa2e1aa8d870513", "kind": "spectrum", "alt": "A curve of light against wavelength from 400 to 700 nanometres. A narrow blue peak stands at 450, then a valley near 480, then a broad low hill with its top near 540 that reaches from green to red. A coloured band below shows the same light."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-white-from-two", "source": "figs/E1/e1-11-white-from-two.py", "function": "two", "labels": ["fig:led-white-from-two"], "sha256": "87f7089ac4f22dc347de1d0e3c27e3efa77ce9517a02f600622838ba9c47ac97", "kind": "spectrum", "alt": "A curve of light against wavelength from 400 to 700 nanometres. A narrow blue peak stands at 450, then a valley near 480, then a broad low hill with its top near 540 that reaches from green to red. A coloured band below shows the same light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

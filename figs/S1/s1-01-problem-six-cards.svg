@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s1-01-problem-six-cards from figs/S1/s1-01-problem-six-cards.py, function problem_six_cards; fig:cho-problem-six-cards -->
-<metadata id="m3-figure">{"name": "s1-01-problem-six-cards", "source": "figs/S1/s1-01-problem-six-cards.py", "function": "problem_six_cards", "labels": ["fig:cho-problem-six-cards"], "sha256": "fb098082d296f266b41c410829848f0aa72ae9e907efd841baf1ce633f7877e6", "kind": "drawing", "alt": "Six cards in two rows, each with its word: a chair, a flat piece of metal, a flat piece of rubber, a pencil, a pillow, and a flat piece of paper."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-problem-six-cards", "source": "figs/S1/s1-01-problem-six-cards.py", "function": "problem_six_cards", "labels": ["fig:cho-problem-six-cards"], "sha256": "de7a59c6bbf16a79ac6fa2bf333f30473c971087f4bca09a35a490587985d530", "kind": "drawing", "alt": "Six cards in two rows, each with its word: a chair, a flat piece of metal, a flat piece of rubber, a pencil, a pillow, and a flat piece of paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

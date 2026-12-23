@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure e1-03-summary-out-and-in from figs/E1/e1-03-summary-out-and-in.py, function summary; fig:tee-summary -->
-<metadata id="m3-figure">{"name": "e1-03-summary-out-and-in", "source": "figs/E1/e1-03-summary-out-and-in.py", "function": "summary", "labels": ["fig:tee-summary"], "sha256": "99aa476908cdc7ff87e500f2f691aaa8fae91f77f791733fa321e8fe200bca38", "kind": "map", "alt": "In the middle a box: the mineral of the tooth. An arrow goes out of it to the left, for acid from bacteria and acid from drinks. An arrow comes in from the right, for saliva, time without sugar, and fluoride. Below stand the things a person can change: how often, brush, spit, water."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-summary-out-and-in", "source": "figs/E1/e1-03-summary-out-and-in.py", "function": "summary", "labels": ["fig:tee-summary"], "sha256": "531b07a990febee928fa4ea63a29b3516cdbe2b2f6c8ed8540c937253d8bb0fb", "kind": "map", "alt": "In the middle a box: the mineral of the tooth. An arrow goes out of it to the left, for acid from bacteria and acid from drinks. An arrow comes in from the right, for saliva, time without sugar, and fluoride. Below stand the things a person can change: how often, brush, spit, water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

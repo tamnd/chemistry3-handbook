@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s1-02-three-red-things from figs/S1/s1-02-three-red-things.py, function three_red_things; fig:mat-three-red-things -->
-<metadata id="m3-figure">{"name": "s1-02-three-red-things", "source": "figs/S1/s1-02-three-red-things.py", "function": "three_red_things", "labels": ["fig:mat-three-red-things"], "sha256": "4d6e16c3324f93693c4f096906265de8a661cbbc796df282e649c0eacde43779", "kind": "drawing", "alt": "Three cards with red things. A spoon: at its ends the paint has gone, and brown lines look out. A bucket with white dots and two scratches, and it is red in the scratches too. A watering can: at its foot and at the end of its spout the paint has gone, and grey looks out that shines."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-three-red-things", "source": "figs/S1/s1-02-three-red-things.py", "function": "three_red_things", "labels": ["fig:mat-three-red-things"], "sha256": "19c8972e61921345ac9fd1b146a400bcdcf0efdbc508fb09457f475ee452e41d", "kind": "drawing", "alt": "Three cards with red things. A spoon: at its ends the paint has gone, and brown lines look out. A bucket with white dots and two scratches, and it is red in the scratches too. A watering can: at its foot and at the end of its spout the paint has gone, and grey looks out that shines."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.53 1.98 L 136 1.98 L 136 119.96 L 2.53 119.96 Z M 2.53 1.98 "/>

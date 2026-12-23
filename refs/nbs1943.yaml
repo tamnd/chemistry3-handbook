@@ -1,0 +1,13 @@
+key: nbs1943
+type: report
+authors: [John L. Everhart, W. Earl Lindlief, James Kanegis, Pearl G. Weissler, Frieda Siegel]
+title: "Mechanical Properties of Metals and Alloys"
+publisher: National Bureau of Standards, Washington, D.C.
+number: Circular C447
+year: 1943
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular447.pdf
+open: true
+accessed: 2026-12-23
+note: Tables and curves for the strength, the hardness and the stretching of metals and alloys, collected from the papers of many laboratories. The alloys are those of 1943.
+uses:
+  S14/08: Three curves. Figure 27 on page 63 has the electrical conductivity of aluminium with small amounts of other elements, Figure 47 on page 123 the hardness of copper with tin, and Figure 85 on page 232 the hardness of annealed cast steels with carbon.
