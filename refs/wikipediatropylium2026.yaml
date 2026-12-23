@@ -1,10 +1,12 @@
 key: wikipediatropylium2026
 type: web
-title: Tropylium cation
+title: "Tropylium cation"
 publisher: Wikipedia
 year: 2026
-url: https://en.wikipedia.org/w/index.php?title=Tropylium_cation&oldid=1392542518
+url: "https://en.wikipedia.org/wiki/Tropylium_cation"
 accessed: 2026-12-23
 open: true
+note: "The making of the bromide in 1891 and the paper of Doering and Knox in 1954. The papers that the page cites were not opened. Chapter 4 of A2 used the version with the number 1392542518."
 uses:
-  A2/04: The ion at 91 from a benzyl group can turn into a ring of seven carbon atoms.
+  A2/04: "The ion at 91 from a benzyl group can turn into a ring of seven carbon atoms."
+  Q1/12: "The history of the ion with a ring of seven."
