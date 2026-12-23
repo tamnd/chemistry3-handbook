@@ -63,7 +63,7 @@ def breath(c):
     arrow(c, (8.35, 3.4), (9.25, 3.4))
     lines(c, 8.25, 3.4, ["breath with", "ethanol"], pos="left")
     arrow(c, (9.25, 1.8), (8.35, 1.8))
-    words(c, 8.25, 1.8, "ethanal", pos="left")
+    lines(c, 8.25, 1.8, ["a higher", "rung"], pos="left")
     arrow(c, (11.95, 3.4), (11.1, 3.4))
     lines(c, 12.05, 3.4, ["oxygen", "of the air"], pos="right")
     arrow(c, (11.1, 1.8), (11.95, 1.8))

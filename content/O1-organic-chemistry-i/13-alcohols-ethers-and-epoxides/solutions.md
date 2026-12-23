@@ -9,7 +9,7 @@ From the highest to the lowest: butan-1-ol (117 °C), butan-2-ol (99 °C), 2-met
 :::
 
 ::: answer chk:oxy-which-way-out
-In the first line $\ce{PBr3}$: the bromide comes from behind, and the hand turns. In the second line a strong acid: the tertiary cation loses a proton. In the third line $\ce{SOCl2}$. In the fourth line tosyl chloride, and in a second step methoxide. The first step keeps the hand and the second one turns it.
+In the first line $\ce{PBr3}$: the bromide comes from behind, and the hand turns. In the second line a strong acid: the tertiary cation loses a proton. In the third line $\ce{SOCl2}$ with a weak base such as pyridine. In the fourth line tosyl chloride, and in a second step methoxide. The first step keeps the hand and the second one turns it.
 :::
 
 ::: answer chk:oxy-where-it-stops

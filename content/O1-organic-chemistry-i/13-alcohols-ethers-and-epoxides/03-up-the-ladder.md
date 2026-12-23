@@ -88,7 +88,7 @@ For most of the last century the usual oxidant for alcohols was a salt of chromi
 A breath test then and now. The old instrument counted electrons by a colour. A fuel cell counts them as an electric current.
 :::
 
-The instruments of today do it in other ways. Some look for the bonds of ethanol with infrared light. The small ones that a police officer carries have a fuel cell. There the ethanol gives its electrons to a wire, and the current tells how many. It is @eq:oxy-first-step in a box, and the oxidant is the oxygen of the air.
+The instruments of today do it in other ways. Some look for the bonds of ethanol with infrared light. The small ones that a police officer carries have a fuel cell. There the ethanol gives its electrons to a wire, and the current tells how many. It is the ladder in a box, and the oxidant is the oxygen of the air.
 
 And the orange salt? It has left most laboratories, because chromium with the number +6 causes cancer in people who breathe its dust or mist at work [@spinazze2026]. The chemistry was good. But a good oxidant for alcohols takes electrons from other molecules as well, and some of those are in us.
 

@@ -17,20 +17,20 @@ def hand(c):
     page(c, FULL, H)
     b = 0.55
     shape(c, "1-phenylpropan-2-ol-s", 1.55, 4.2, bond=b, highlight=(2, 3))
-    words(c, 1.55, 5.35, "(S)", HAND)
+    words(c, 1.55, 5.35, r"(\textit{S})", HAND)
     arrow(c, (2.75, 4.9), (3.75, 5.9))
     arrow(c, (2.75, 3.5), (3.55, 2.75))
     shape(c, "1-phenylpropan-2-olate-s", 5.35, 6.45, bond=b, highlight=(2, 3))
     shape(c, "1-phenylpropan-2-yl-tosylate-s", 5.4, 2.15, bond=0.46, highlight=(2, 3))
-    for y, said, name, ink, angle, s, h in ((6.45, r"$\mathrm{CH_3CH_2Br}$", "2-ethoxy-1-phenylpropane-s", HAND, "+23.5", "(S)", (2, 3)),
-                                            (2.15, r"$\mathrm{CH_3CH_2OH}$", "2-ethoxy-1-phenylpropane-r", TURNED, "-19.9", "(R)", ())):
+    for y, said, name, ink, angle, s, h in ((6.45, r"$\mathrm{CH_3CH_2Br}$", "2-ethoxy-1-phenylpropane-s", HAND, "+23.5", r"(\textit{S})", (2, 3)),
+                                            (2.15, r"$\mathrm{CH_3CH_2OH}$", "2-ethoxy-1-phenylpropane-r", TURNED, "-19.9", r"(\textit{R})", ())):
         arrow(c, (7.5, y), (9.1, y))
         words(c, 8.3, y + 0.35, said)
         shape(c, name, 10.65, y, bond=b, highlight=h)
         words(c, 10.65, y - 1.35, s, ink)
         words(c, 12.8, y, r"$%s^\circ$" % angle, ink)
-    words(c, 8.25, 5.95, "the bond C-O stays", HAND)
-    lines(c, 8.3, 1.45, ["the bond C-O", "is replaced"], TURNED)
-    words(c, 5.35, 5.15, "(S)", HAND)
-    words(c, 5.35, 0.35, "(S)", HAND)
+    words(c, 8.12, 5.95, "the bond C$-$O stays", HAND)
+    lines(c, 8.3, 1.45, ["the bond C$-$O", "is replaced"], TURNED)
+    words(c, 5.35, 5.15, r"(\textit{S})", HAND)
+    words(c, 5.35, 0.35, r"(\textit{S})", HAND)
     assert molecules and record

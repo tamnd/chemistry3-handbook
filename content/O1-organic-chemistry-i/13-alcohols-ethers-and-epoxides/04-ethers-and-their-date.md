@@ -2,7 +2,7 @@
 title: Ethers and Their Date
 ---
 
-Chemists use ethers as places where other molecules meet. An ether dissolves fats and many salts of metals with carbon, it boils away at a low temperature, and it does not join in. Why does it not? It has no hydrogen atom on oxygen, so a base finds nothing to take. The groups on its oxygen atom would have to leave as alkoxides, and these are as bad at leaving as $\ce{HO-}$. No metal, no base and no weak acid moves it.
+Chemists use ethers as places where other molecules meet. An ether dissolves fats and many salts of metals with carbon, it boils away at a low temperature, and it does not join in. Why does it not? It has no hydrogen atom on oxygen, so a base finds nothing to take. The groups on its oxygen atom would have to leave as alkoxides, and these are as bad at leaving as $\ce{HO-}$. No sodium, no hydroxide ion and no weak acid moves it.
 
 But the bottle of the opening had a last date. In this section you first make ethers on paper, and then you find the weak place.
 
@@ -74,7 +74,7 @@ And a bottle without a date, or one that is years old? Its rule is short, and it
 
 | The ether meets | What happens |
 | ----------------------- | ------------------------------------------------------------ |
-| a base, sodium metal | nothing, and so an ether is a good solvent for them |
+| hydroxide ion, sodium metal | nothing, and so an ether is a good solvent for them |
 | water, a weak acid | nothing |
 | a strong acid with iodide or bromide | a proton comes to the oxygen atom, and the halide pushes one side out [@libretextsethercleavage2026] |
 | a flame or a spark | fire: the vapour is heavy, creeps along the bench and burns back |

@@ -46,7 +46,7 @@ First with a trace of base. The base makes some methoxide, $\ce{CH3O-}$. It is a
 The opening with a base. The oxygen atom of the ring leaves as an alkoxide and takes a proton from methanol, so that a new methoxide stands there.
 :::
 
-## An acid asks for the better cation {#sec:oxy-with-acid}
+## With an acid the better cation decides {#sec:oxy-with-acid}
 
 Now with a trace of acid. There is no methoxide in an acid. The proton goes to the oxygen atom of the ring. This atom now pulls hard at both bonds, and the two are no longer equal. The carbon atom with two groups $\ce{CH3}$ can bear a plus sign, and the $\ce{CH2}$ cannot. So the bond to the branched carbon atom gets longer, and that carbon atom carries a large part of the charge. Methanol is a weak partner. It goes where the plus sign is (@fig:oxy-opens-acid).
 
@@ -65,7 +65,7 @@ You have met this before. The bridge of bromine in Chapter 10 had a plus sign an
 :::
 
 ::: figure fig:oxy-two-answers {fig=o1-13-one-ring-two-answers width=1}
-The answer to the prediction. The base looks for room, and the acid looks for the place that can bear a plus sign.
+The answer to the prediction. With a base the free side wins, and with an acid the place that can best bear a plus sign.
 :::
 
 Be careful with the acid rule. It holds when one of the carbon atoms is tertiary. If both are primary or secondary, neither can bear much charge, crowding counts again, and the partner goes mostly to the freer side [@libretextsepoxides2026].

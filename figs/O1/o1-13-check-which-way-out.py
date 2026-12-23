@@ -5,8 +5,8 @@ from _o1_13 import page, shape, way, words
 from chb.figlib import FULL, figure
 
 H = 2.3
-FOUR = (("butan-2-ol-r", "2-bromobutane-s", "(R)", "(S)"), ("2-methylpropan-2-ol", "2-methylpropene", "", ""),
-        ("butan-1-ol", "1-chlorobutane", "", ""), ("butan-2-ol-r", "2-methoxybutane-s", "(R)", "(S)"))
+FOUR = (("butan-2-ol-r", "2-bromobutane-s", r"(\textit{R})", r"(\textit{S})"), ("2-methylpropan-2-ol", "2-methylpropene", "", ""),
+        ("butan-1-ol", "1-chlorobutane", "", ""), ("butan-2-ol-r", "2-methoxybutane-s", r"(\textit{R})", r"(\textit{S})"))
 
 
 @figure("o1-13-check-which-way-out", size=(FULL, H), aspect="auto", kind="structure",

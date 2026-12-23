@@ -28,7 +28,7 @@ assert 57 < min(SMALL) and max(SMALL) < 64 and 99 < min(LARGE) and max(LARGE) < 
 
 @figure("o1-13-ring-of-three-turn", size=(FULL, H), aspect="auto", kind="molecule-3d",
         alt="Two molecules as balls and sticks to one scale. Left: oxirane, a ring of three, with bent bonds that bulge out of the triangle and angles near 60 degrees. Right: oxolane, a "
-            "ring of five with straight bonds and angles from 101 to 110 degrees.")
+            "ring of five with straight bonds and angles from 102 to 108 degrees.")
 def ring_of_three_turn(c):
     page(c, FULL, H)
     turn, tilt, at = 25.0, -15.0, (3.2, 3.6)

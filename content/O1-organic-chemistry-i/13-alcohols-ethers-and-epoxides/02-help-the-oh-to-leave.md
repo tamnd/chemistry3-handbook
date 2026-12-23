@@ -40,7 +40,7 @@ There are three common ways to turn OH into something that leaves (@fig:oxy-thre
 
 **A sulfonate.** The OH is not replaced. Its oxygen atom gets a new neighbour, a sulfur atom with two more oxygen atoms and a ring. The group is long, so chemists write OTs for it and say *tosylate*. The bond between carbon and oxygen was never touched. When this group leaves, three oxygen atoms share the charge, and so it is a weak base and goes well. No acid is needed.
 
-**A phosphorus or a sulfur partner.** $\ce{PBr3}$ makes a bromide and $\ce{SOCl2}$ makes a chloride from a primary or a secondary alcohol. Both work in two moves. First the oxygen atom takes hold of phosphorus or sulfur, and this makes it part of a good leaving group. Then the halide that was set free comes from behind.
+**A phosphorus or a sulfur partner.** $\ce{PBr3}$ makes a bromide and $\ce{SOCl2}$ makes a chloride from a primary or a secondary alcohol. Both work in two moves. First the oxygen atom takes hold of phosphorus or sulfur, and this makes it part of a good leaving group. Then the halide that was set free comes from behind. With $\ce{SOCl2}$ the chemist adds a weak base such as pyridine. Without it you cannot rely on this last step.
 
 ::: figure fig:oxy-three-ways {fig=o1-13-three-ways-out width=1}
 Three helpers and what each of them makes of the OH. The part that leaves is marked.
@@ -80,7 +80,7 @@ Follow the bond between the middle and its oxygen atom in @fig:oxy-hand. On the 
 One alcohol and two ways to the same ether. On the upper way the bond C−O of the alcohol stays. On the lower way it is replaced from behind. The angles are those of Phillips, in green light and in a tube of 10 cm [@phillips1923].
 :::
 
-So here is the rule for the pencil: ask *which bond breaks*. Making a sulfonate keeps the hand. Replacing the sulfonate turns it. $\ce{PBr3}$ and $\ce{SOCl2}$ turn it too, because the halide comes from behind. A proton and a tertiary alcohol lose it, because the cation is flat. In @fig:oxy-chooser you can combine alcohols and helpers.
+So here is the rule for the pencil: ask *which bond breaks*. Making a sulfonate keeps the hand. Replacing the sulfonate turns it. $\ce{PBr3}$ turns it too, and so does $\ce{SOCl2}$ with pyridine, because the halide comes from behind. A proton and a tertiary alcohol lose it, because the cation is flat. In @fig:oxy-chooser you can combine alcohols and helpers.
 
 ::: figure fig:oxy-chooser {fig=o1-13-exit-chooser width=1 interactive=exit-chooser}
 An alcohol and a helper give a product. The line below says what happens to the hand.

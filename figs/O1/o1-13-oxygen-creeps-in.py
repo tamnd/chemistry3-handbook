@@ -28,7 +28,7 @@ def creeps(c):
     c.text((x + 1.95, y + 1.5), "$\\mathrm{H}$")
     words(c, x + 0.25, y + 1.85, "a weak bond", OUT, "left")
     arrow(c, (5.35, y), (7.0, y))
-    words(c, 6.18, y + 0.35, "$\\mathrm{O_2}$, light")
+    words(c, 6.18, y + 0.35, "$\\mathrm{O_2}$")
     words(c, 6.18, y - 0.4, "months", "mutedtext")
     words(c, 2.9, 0.25, "ethoxyethane", "mutedtext")
     words(c, 9.65, 0.25, "a peroxide", "mutedtext")

@@ -61,7 +61,7 @@ The table has boiling points in kelvin at normal pressure [@linstrom2026]. In ea
 | decan-1-ol | 505 | undecane | 468 |
 
 1. For each row compute the gap. What is one OH worth in methanol, and what in decan-1-ol?
-2. Go down the alcohols one by one. How much does one more $\ce{CH2}$ bring? Do the same with the alkanes. Which of the two lists grows faster?
+2. Go down the alcohols one by one. How much does one more $\ce{CH2}$ bring? The last two rows jump by two carbon atoms, so divide by two there. Do the same with the alkanes. Which of the two lists grows faster?
 3. Make a graph of the gap over the number of carbon atoms of the alcohol. Where would you put dodecan-1-ol? Do you think that the gap ever becomes zero?
 4. Ethane-1,2-diol weighs 62 g/mol, only 2 more than propan-1-ol, and it boils at 470.5 K. Has the second OH the same worth as the first one?
 5. The ethers methoxymethane, ethoxyethane, 1-propoxypropane and 1-butoxybutane boil at 248.2, 307.7, 363 and 415 K. Compare them with propane, pentane, heptane and nonane. What is an oxygen atom worth that has no hydrogen atom?
@@ -70,4 +70,4 @@ The table has boiling points in kelvin at normal pressure [@linstrom2026]. In ea
 
 **What you should find.** The gap falls from 153 K for methanol to 120, 97, 81, 69, 59, 44 and 37 K for decan-1-ol. The alcohols grow by 14 to 20 K for each $\ce{CH2}$, and the short alkanes by more, up to 47 K from ethane to propane. So the alkanes catch up, and the gap closes. For dodecan-1-ol a smooth curve gives about 30 K. It never reaches zero as long as the OH holds a neighbour, but it can become smaller than the error of the measurement.
 
-The second OH brings 100 K, from 370.3 to 470.5. That is nearly as much as the first one brought to butane. And the ethers are 17 K above, 1.5 K below, 9 K below and 9 K below their alkanes. Only the smallest one gains, because it is the most polar for its size.
+The second OH brings 100 K, from 370.3 to 470.5. That is about as much as the first one brought to butane (97 K). And the ethers are 17 K above, 1.5 K below, 9 K below and 9 K below their alkanes. Only the smallest one gains, because it is the most polar for its size.
