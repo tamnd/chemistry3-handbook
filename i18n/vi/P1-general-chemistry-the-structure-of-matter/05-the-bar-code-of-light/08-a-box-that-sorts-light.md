@@ -22,15 +22,15 @@ Bạn dựng một chiếc hộp, nhìn qua nó vào ba thứ ánh sáng, và đ
 
 Ở đây không dùng hoá chất nào, nên không có hình cảnh báo. Những mối nguy là ánh sáng mạnh, ngọn lửa và cạnh sắc. Bạn không cần kính bảo hộ, vì ở đây không có gì bắn ra được.
 
-- **Không bao giờ nhìn mặt trời, không bao giờ nhìn tia laser.** Không nhìn qua hộp, không nhìn qua phim, không nhìn trên đĩa. Ánh sáng như vậy có thể làm hại mắt bạn suốt đời. Hãy làm sau khi mặt trời lặn, để không tia nắng nào lọt được vào hộp. Bút chỉ laser phải để ngoài phòng.
+- **Không bao giờ nhìn mặt trời, không bao giờ nhìn tia laser.** Không nhìn qua hộp, không nhìn qua phim, không nhìn hình phản chiếu trên đĩa CD. Ánh sáng như vậy có thể làm hại mắt bạn suốt đời. Hãy làm sau khi mặt trời lặn, để không tia nắng nào lọt được vào hộp. Bút chỉ laser phải để ngoài phòng.
 - **Đèn.** Dùng một ngọn đèn trong phòng có chụp trắng, cách khe nửa mét. Đừng nhìn gần vào một bóng LED trần hay vào đèn của điện thoại. Không ai mở đèn ra hay chạm vào dây điện của đèn. Đừng dùng đèn ống huỳnh quang hay bóng đèn tiết kiệm điện loại cũ, vì khi vỡ chúng làm thoát thuỷ ngân.
-- **Nến.** Người lớn thắp nến và ở bên cạnh cho đến khi nến tắt. Nến đứng trên một cái đĩa, bên cạnh có một cái nắp kim loại và một cốc nước. Chiếc hộp làm bằng giấy và cháy được, nên nó đứng trên một cái bàn khác, cách một mét. Nó ở yên đó, kể cả khi ngọn nến trông mờ qua phim. Gần ngọn lửa không có rèm, không có giấy nào khác và không có cồn y tế. Buộc tóc dài ra sau.
+- **Nến.** Người lớn thắp nến và ở bên cạnh cho đến khi nến tắt. Nến đứng trên một cái đĩa sứ, bên cạnh có một cái nắp kim loại và một cốc nước. Chiếc hộp làm bằng giấy và cháy được, nên nó đứng trên một cái bàn khác, cách một mét. Nó ở yên đó, kể cả khi ngọn nến trông mờ qua phim. Gần ngọn lửa không có rèm, không có giấy nào khác và không có cồn y tế. Buộc tóc dài ra sau.
 - **Không đổ nước lên sáp nến đang cháy.** Không ai dội nước lên đó, vì nước làm sáp nóng văng tung toé [@humberside2019] và có thể làm lửa lan ra. Nếu nến cháy quá cao, người lớn lấy nắp kim loại úp lên. Một sở cứu hoả cũng khuyên như vậy khi mỡ cháy trong chảo [@fdnypassover2026]. Cốc nước chỉ dành cho giấy bị cháy.
 - **Cắt.** Người lớn cắt các lỗ trên hộp.
-- **Chỉ dùng đĩa khi bạn không có phim, và chỉ dùng đĩa nguyên vẹn.** Không ai cắt, bẻ hay bóc nó, vì mảnh vỡ có cạnh sắc như dao. Đừng dùng đĩa đã có vết nứt.
+- **Chỉ dùng đĩa CD khi bạn không có phim, và chỉ dùng đĩa CD còn nguyên vẹn.** Không ai cắt, bẻ hay bóc nó, vì mảnh vỡ có cạnh sắc như dao. Đừng dùng đĩa CD đã có vết nứt.
 - **Đèn ngoài phố.** Hãy nhìn nó từ trong nhà, qua cửa sổ đóng kín.
 - **Bị bỏng:** để chỗ bỏng dưới vòi nước mát đang chảy trong 20 phút. Vết bỏng rộng, hoặc bỏng ở mặt, phải gặp bác sĩ ngay [@nhsburns2026].
-- **Sau khi làm:** người lớn dùng nắp để tắt nến. Thổi có thể làm bắn tàn lửa. Hãy để sáp cứng lại rồi mới dời cái đĩa. Giữ lại hộp và phim. Không đổ gì xuống bồn rửa.
+- **Sau khi làm:** người lớn dùng nắp để tắt nến. Thổi có thể làm bắn tàn lửa. Hãy để sáp cứng lại rồi mới dời cái đĩa sứ. Giữ lại hộp và phim. Không đổ gì xuống bồn rửa.
 - **Nếu có chuyện không ổn, hãy gọi số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::
@@ -41,7 +41,7 @@ Bạn dựng một chiếc hộp, nhìn qua nó vào ba thứ ánh sáng, và đ
 - Một hộp có nắp, dài chừng 30 cm và rộng ít nhất 17 cm, bên trong màu đen hoặc tối. Hộp giày là vừa.
 - Một dải giấy trắng có thang milimét, hai miếng bìa mỏng có mép thẳng, băng dính sẫm màu, một cây thước, và một điện thoại có máy ảnh.
 - Một ngọn đèn trong phòng dùng LED. Chiếc LED trắng trong danh sách chính là chiếc nằm trong ngọn đèn này, nên bạn đừng mua thêm.
-- Một cây nến nhỏ (nến tealight) đặt trên đĩa, kèm nắp kim loại và cốc nước, ở bàn kia. Nắp phải rộng hơn cây nến.
+- Một cây nến nhỏ (nến tealight) đặt trên đĩa sứ, kèm nắp kim loại và cốc nước, ở bàn kia. Nắp phải rộng hơn cây nến.
 - Đĩa CD cũ trong danh sách chỉ dành cho bạn đọc không có phim.
 
 ::: figure fig:lin-lab-setup {fig=p1-05-lab-setup width=1}
@@ -74,7 +74,7 @@ Màu lam của đèn LED không giống nhau ở mọi ngọn đèn. Giá trị 
 
 :::
 
-**Không có phim?** Khi đó một chiếc đĩa nguyên vẹn trả lời được nửa đầu của câu hỏi, không có con số. Làm việc này với đèn LED cách hai mét, và chỉ sau khi mặt trời lặn. Cầm đĩa nằm ngang như bưng một cái đĩa ăn, thấp hơn mắt, rồi nghiêng nó cho đến khi bạn thấy ngọn đèn trong đó như trong gương. Nghiêng thêm một chút nữa. Những dải màu hiện ra bên cạnh hình ngọn đèn. Giữa màu lam và màu lục có chỗ nào tối hơn không? Làm lại với nến. Đĩa luôn cách ngọn lửa một mét.
+**Không có phim?** Khi đó một chiếc đĩa CD nguyên vẹn trả lời được nửa đầu của câu hỏi, không có con số. Làm việc này với đèn LED cách hai mét, và chỉ sau khi mặt trời lặn. Cầm đĩa CD nằm ngang như bưng một cái đĩa ăn, thấp hơn mắt, rồi nghiêng nó cho đến khi bạn thấy ngọn đèn trong đó như trong gương. Nghiêng thêm một chút nữa. Những dải màu hiện ra bên cạnh hình ngọn đèn. Giữa màu lam và màu lục có chỗ nào tối hơn không? Làm lại với nến. Đĩa CD luôn cách ngọn lửa một mét.
 
 ## Điều bạn thấy, điều các hạt làm, điều kí hiệu nói
 
