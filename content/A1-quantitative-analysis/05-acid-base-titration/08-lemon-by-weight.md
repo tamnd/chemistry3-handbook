@@ -30,6 +30,7 @@ Read this box and the next one first. The pictogram is the exclamation mark. It 
 - **Wear:** everybody at the table, the adult too, wears safety glasses the whole time, and gloves from the first powder to the last rinse. The cabbage stains cloth.
 - **An adult** cuts the cabbage and the lemons, and pours the warm water. It is never hotter than 50 °C. No child under six years and no animal is in the room.
 - **Dust:** the powders irritate the nose and the airways, too. Pour them slowly and low over the cup, so that no dust rises. A person with asthma does not weigh them.
+- **Throw away:** plan this before you open a packet. One cup after another goes into the sink while the water runs. The next box has the details.
 
 :::
 
@@ -37,6 +38,7 @@ Read this box and the next one first. The pictogram is the exclamation mark. It 
 
 This is the second half: the work itself and the end of it.
 
+- **Still on:** the safety glasses stay on, and the gloves too, until the last cup is rinsed, because each cup can throw small drops.
 - **Open cups:** the acid makes gas with the washing soda. Every cup with acid in it is wide, holds at least 250 mL and stays open, because a closed vessel with gas can burst. Add the soda solution by the spoon and never all at once, because the foam can run over. Keep your face away from the top of the cup, because the bubbles throw small drops. Look at the colour from the side. The cups stand on a tray, which catches what runs over.
 - **Never mix with a cleaning product.** No bleach, no drain cleaner, no soap in any cup. You need the materials of the list and nothing else.
 - **Not for food.** Nobody eats, drinks or tastes anything at this table, not the lemon juice either. Every cup has a label, and none is a drinking glass or a bottle, because somebody could drink from it. The cups and the spoons do not go back to the kitchen. Keep them with your lab things, or put them in the waste.
