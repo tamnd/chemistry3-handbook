@@ -3,7 +3,7 @@
 # down to 20 degrees when no hydrogen bond holds it, and to 80 degrees when three sulfur bridges hold it.
 inputs:
   - key: state
-    label: {en: "State: 1 dry, 2 wet, 3 wet after a perm", vi: "Trạng thái: 1 khô, 2 ướt, 3 ướt sau khi uốn hóa chất"}
+    label: {en: "State: 1 dry, 2 wet, 3 wet after a perm", vi: "Trạng thái: 1 khô, 2 ướt, 3 ướt sau khi uốn bằng thuốc"}
     min: 1
     max: 3
     step: 1
@@ -20,7 +20,7 @@ readout:
     unit: ""
     digits: 0
   - key: links
-    label: {en: "Sulfur bridges in the new place", vi: "Cầu sulfur ở chỗ mới"}
+    label: {en: "Sulfur bridges in the new place", vi: "Cầu lưu huỳnh ở chỗ mới"}
     unit: ""
     digits: 0
   - key: bend
@@ -36,7 +36,7 @@ say:
     vi: "Ướt: nước nằm ở chỗ các thanh. Hai chuỗi trượt lên nhau, và lọn tóc mở ra khi kéo."
   perm:
     en: "Wet after a perm: water has opened the bars, but it does not open the sulfur bridges. They hold most of the curl."
-    vi: "Ướt sau khi uốn: nước đã mở các thanh, nhưng không mở được cầu sulfur. Chúng giữ lại phần lớn độ cong."
+    vi: "Ướt sau khi uốn: nước đã mở các thanh, nhưng không mở được cầu lưu huỳnh. Chúng giữ lại phần lớn độ cong."
 # By hand: half of the pull opens half of the way from 100 to 20 degrees, 100 - 0.5 x 80 = 60; after a perm 100 - 0.5 x 20 = 90.
 checks:
   - in: {state: 1, pull: 100}

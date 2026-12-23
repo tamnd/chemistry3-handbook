@@ -16,6 +16,12 @@ The shell of a motorcycle helmet can be made of polycarbonate. Its chains are lo
 
 Under the shell lies foam of polystyrene. This is the same solid as in a hard clear cup, but blown up with gas. Its thin walls break and fold when the helmet hits the ground. So the head stops over the thickness of the foam and not at one hard point. The longer the way, the smaller the push.
 
+::: figure fig:des-foam-before-and-after {fig=s14-12-foam-before-and-after width=1}
+A heavy ball stands for the head. It comes with the same speed each time. Where it stops on a way ten times as long, the mean push is a tenth.
+:::
+
+@fig:des-foam-before-and-after has an example. On the hard floor the ball stops within 2 mm. The foam gives way by 20 mm, and the mean push is ten times smaller.
+
 Now you also see why a helmet is used up after one fall. The walls that folded do not stand up again. From outside you may see nothing at all.
 
 Would a helmet of salt work? The question sounds silly, but the answer shows the method. Salt is hard, and when one layer slides by one place, plus stands above plus (@sec:giv-snap). It would snap. Would a shell of steel work? It bends and does not break, but it is heavy. The structure decides what is possible. The mass, the price and the comfort decide the rest.

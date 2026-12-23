@@ -26,7 +26,7 @@ say:
     vi: "Bên trong, nhìn dọc sợi tóc: các sợi protein rất mảnh, tâm sợi này cách tâm sợi kia 9 nanômét."
   bond:
     en: "Two chains, tied by a bridge of two sulfur atoms. The bond between the two is 0.21 nanometres long."
-    vi: "Hai chuỗi được buộc bằng một cầu gồm hai nguyên tử sulfur. Liên kết giữa hai nguyên tử này dài 0,21 nanômét."
+    vi: "Hai chuỗi được buộc bằng một cầu gồm hai nguyên tử lưu huỳnh. Liên kết giữa hai nguyên tử này dài 0,21 nanômét."
 # By hand: 70 000/6500 = 10.8, 70 000/500 = 140, 70 000/9 = 7778, 70 000/0.21 = 333 333.
 checks:
   - in: {look: 1}

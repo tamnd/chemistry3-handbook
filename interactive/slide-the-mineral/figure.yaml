@@ -23,13 +23,13 @@ readout:
 say:
   goes:
     en: "Under the line. More mineral goes than comes. Two ways lead back: a higher pH, or more calcium."
-    vi: "Dưới đường. Khoáng ra nhiều hơn vào. Có hai cách để trở lại: pH cao hơn, hoặc nhiều calcium hơn."
+    vi: "Phía dưới đường cong. Khoáng chất ra nhiều hơn vào. Có hai cách để trở lại: pH cao hơn, hoặc nhiều calcium hơn."
   comes:
     en: "Over the line. More mineral comes than goes."
-    vi: "Trên đường. Khoáng vào nhiều hơn ra."
+    vi: "Phía trên đường cong. Khoáng chất vào nhiều hơn ra."
   still:
     en: "On the line. As much comes as goes, and the crystal stays as it is."
-    vi: "Ngay trên đường. Vào bao nhiêu thì ra bấy nhiêu, và tinh thể giữ nguyên."
+    vi: "Nằm đúng trên đường cong. Vào bao nhiêu thì ra bấy nhiêu, và tinh thể giữ nguyên."
 # The same sum in Python (figs/E1/_e1_03.py, balance) gives 5.687549, 5.337811 and 4.991291 for 0.5, 1 and 2 mmol/L.
 checks:
   - in: {ca: 0.5, ph: 5.5}
