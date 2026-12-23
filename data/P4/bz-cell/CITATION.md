@@ -1,6 +1,6 @@
 # Citation
 
-S. Agostini, D. M. Segura, V. Zarth, R. Lovchik, J. Perez-Mercader, A. W. Knoll, H. Wolf and P. Schwaller, "Experimental dataset for hypothesis-driven experimentation and bayesian optimization of the Belousov–Zhabotinsky reaction", Zenodo, version 2 (2026). doi:[10.5281/zenodo.24685778](https://doi.org/10.5281/zenodo.24685778).
+S. Agostini, D. M. Segura, V. Zarth, R. Lovchik, J. Perez-Mercader, A. W. Knoll, H. Wolf and P. Schwaller, "Experimental dataset for hypothesis-driven experimentation and bayesian optimization of the Belousov-Zhabotinsky reaction", Zenodo, version 2 (2026). doi:[10.5281/zenodo.24685778](https://doi.org/10.5281/zenodo.24685778).
 
 The book reference is `agostini2026` in `refs/agostini2026.yaml`.
 
