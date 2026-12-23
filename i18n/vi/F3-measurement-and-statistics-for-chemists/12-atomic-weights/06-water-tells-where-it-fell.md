@@ -74,7 +74,7 @@ Sự bay hơi đi một lối khác. Trong lòng chảo sa mạc, oxygen ở $+3
 
 ## Ai muốn biết nước từ đâu đến? {#sec:awt-who-asks}
 
-Nước cam ở đầu chương là một câu trả lời. Cây cam hút nước mưa của nơi nó sống, rồi lá cây làm bay hơi một phần. Vì vậy nước trong quả nặng hơn mưa ở đó, có khi đến 40 ‰ [@usgsranges2002, p. 6]. Ai pha đầy xi rô bằng nước của một nơi mát hơn thì kéo delta xuống.
+Nước cam ở đầu chương là một câu trả lời. Cây cam hút nước mưa của nơi nó sống, rồi lá cây làm bay hơi một phần. Vì vậy nước trong quả nặng hơn mưa ở đó, có khi đến 40 ‰ [@usgsranges2002, p. 6]. Ai pha đầy si-rô bằng nước của một nơi mát hơn thì kéo delta xuống.
 
 Tuyết cũng giữ delta của mình. Vào thời lạnh, các đám mây mất nhiều nước hơn trước khi tới vùng băng, và tuyết nhẹ hơn. Một lõi băng dài lấy từ sông băng giữ các lớp chồng lên nhau, và các delta phân biệt thời lạnh với thời ấm. Với nước ngầm, ta có thể hỏi nó đã rơi thành mưa ở đâu và khi nào [@usgsranges2002, p. 5]. @fig:awt-who-asks-for-origin đặt ba câu hỏi ấy cạnh nhau.
 
