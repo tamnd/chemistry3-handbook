@@ -1,0 +1,37 @@
+# S13, chapter 2. The reader aims one alpha particle past a gold nucleus and sees how far it turns and how near it comes.
+# The push goes with one over the square of the distance; a head-on particle of the source of 1913 turns 2.11 nucleus widths from
+# the middle (P1, chapter 4: 29.6 fm, and the nucleus is 14.04 fm wide). The still picture is figs/S13/s13-02-aim-the-alpha.py.
+inputs:
+  - key: aim
+    label: {en: "Aimed beside the middle by (nucleus widths)", vi: "Nhắm lệch khỏi tâm (bề rộng hạt nhân)"}
+    min: 0
+    max: 10
+    step: 0.25
+    start: 8
+readout:
+  - key: turn
+    label: {en: "It turns by (degrees)", vi: "Nó lệch đi (độ)"}
+    digits: 0
+  - key: near
+    label: {en: "Nearest to the middle (nucleus widths)", vi: "Chỗ gần tâm nhất (bề rộng hạt nhân)"}
+    digits: 1
+say:
+  bend:
+    en: "The particle goes on and bends a little. The edge of the atom is about 9,000 nucleus widths away."
+    vi: "Hạt đi tiếp và chỉ lệch một ít. Mép của nguyên tử ở xa khoảng 9 000 lần bề rộng hạt nhân."
+  much:
+    en: "Now it turns much. The push grows fast near the nucleus."
+    vi: "Bây giờ nó lệch nhiều. Lực đẩy tăng nhanh khi đến gần hạt nhân."
+  back:
+    en: "It comes back, and it never touched the nucleus."
+    vi: "Nó quay lại mà không hề chạm vào hạt nhân."
+# By hand: turn = 2 arctan(2.11/(2 aim)); aim 8: 2 x 7.51 = 15.0; nearest 1.055 (1 + 1/sin(7.51)) = 9.1. aim 2: 2 x 27.8 = 55.6, nearest 3.3.
+checks:
+  - in: {aim: 0}
+    out: {turn: 180, near: 2.1, say: back}
+  - in: {aim: 1}
+    out: {turn: 93, near: 2.5, say: back}
+  - in: {aim: 2}
+    out: {turn: 56, near: 3.3, say: much}
+  - in: {aim: 8}
+    out: {turn: 15, near: 9.1, say: bend}

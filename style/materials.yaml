@@ -14,7 +14,7 @@
 #
 # Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
 #
-# Fruit, the tea candle, the coin, the dry beans, the foil, the tea bag and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
+# Fruit, flour, the tea candle, the coin, the dry beans, the foil, the tea bag and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
 
 # The kitchen kit: elementary and up
 
@@ -250,6 +250,15 @@ dry-beans:
   buy: {en: "a food shop, two kinds of different size, as mung beans and soybeans", vi: "cửa hàng thực phẩm, hai loại to nhỏ khác nhau, như đậu xanh và đậu nành"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "At most 100 pieces or 100 g, whichever is less. A small part that can choke: never in the mouth, the nose or the ear, and no child under six years in the room. No kidney beans, because raw ones are poisonous. Beans stay dry, nobody cooks or eats a bean of the lab, and they are counted or weighed before and after. Then they go into the waste bin."
+flour:
+  name: {en: "wheat flour", vi: "bột mì"}
+  words: {en: ["flour", "wheat flour", "dough"], vi: ["bột mì", "bột nhào"]}
+  kit: kitchen
+  limits:
+    high: {amount: 100 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin, in paper that is not sealed; never the sink, because it blocks the pipe", vi: "thùng rác, gói trong giấy không bịt kín; không đổ vào bồn rửa vì làm nghẹt ống"}
+  note: "Raw flour is a raw food and can carry bacteria, so nobody eats or tastes it or a dough made from it, and hands, table and things are washed with soap and warm water. Ask about wheat allergy and asthma before the bag is opened. Spoon it slowly, make no dust, and keep it away from every flame. A dough with yeast makes gas, so its vessel is always open. It is kept away from pets, because raw dough with yeast is dangerous for them, and from children under six years. If it stands in a fridge it has a label that says it is no food, and it stands away from food."
 aluminium-foil:
   name: {en: "aluminium foil", vi: "giấy nhôm"}
   words: {en: ["aluminium foil", "kitchen foil", "foil"], vi: ["giấy nhôm", "giấy bạc"]}
@@ -266,9 +275,10 @@ tea-bag:
   kit: kitchen
   limits:
     middle: {amount: 20 pieces}
+    undergraduate: {amount: 20 pieces}
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
-  note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched."
+  note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched. In water only from the undergraduate level: at most 3 bags in one run, with tap water up to 50 °C and no stove; an adult pours the warm water and stands beside it. Wet bags are never drunk from: tea from a lab table is no drink, whatever is in it, and a wet bag from a lab goes into the bin. The glasses of the lab do not go back to the kitchen."
 
 spearmint-leaves:
   name: {en: "dried spearmint leaves", vi: "lá bạc hà lục khô"}
