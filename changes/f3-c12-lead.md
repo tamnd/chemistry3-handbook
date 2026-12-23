@@ -1,0 +1,2 @@
+- Changed: F3 Chapter 12 tells the story of the atomic weights of lead from sources that are open to all: the address of Richards, the Nobel lecture of Soddy and the book of Aston. The value for thorium lead is now 207.77, which was weighed; the old value 207.74 came from the density.
+- Changed: the budget of F3 Chapter 12 in the plan is the counted number of pages.

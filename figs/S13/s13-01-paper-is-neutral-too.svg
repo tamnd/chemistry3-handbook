@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.45pt" height="154.87pt" viewBox="0 0 294.45 154.87">
 <!-- figure s13-01-paper-is-neutral-too from figs/S13/s13-01-paper-is-neutral-too.py, function paper; fig:ray-paper-neutral -->
-<metadata id="m3-figure">{"name": "s13-01-paper-is-neutral-too", "source": "figs/S13/s13-01-paper-is-neutral-too.py", "function": "paper", "labels": ["fig:ray-paper-neutral"], "sha256": "329856369f225e553ee85edf76d7400bedf29510b5a1d9af8022315968cf1cec", "kind": "particles", "alt": "Two pictures. Left: a bit of paper with nothing near it, with four plus and four minus at the same height. Right: the lower edge of a balloon with minus charge over the paper. In the paper the plus have moved up and the minus have moved down. A long arrow up is named pull, and a shorter arrow down is named push."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-paper-is-neutral-too", "source": "figs/S13/s13-01-paper-is-neutral-too.py", "function": "paper", "labels": ["fig:ray-paper-neutral"], "sha256": "638a45356feff57a19a22aa537f483a2c8bdd45f7937e5c4b3b126379bce69fd", "kind": "particles", "alt": "Two pictures. Left: a bit of paper with nothing near it, with four plus and four minus at the same height. Right: the lower edge of a balloon with minus charge over the paper. In the paper the plus have moved up and the minus have moved down. A long arrow up is named pull, and a shorter arrow down is named push."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

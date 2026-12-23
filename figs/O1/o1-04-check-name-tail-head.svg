@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-04-check-name-tail-head from figs/O1/o1-04-check-name-tail-head.py, function check; fig:psh-check-tails -->
-<metadata id="m3-figure">{"name": "o1-04-check-name-tail-head", "source": "figs/O1/o1-04-check-name-tail-head.py", "function": "check", "labels": ["fig:psh-check-tails"], "sha256": "e1d9ae8d4ec4fff31dd3c5aebffe6ab12baaaae6790ad0ea6114f1a7b6f74513", "kind": "mechanism", "alt": "Four drawings with six numbered arrows. A: water and hydrogen chloride, 1 from a lone pair of oxygen to hydrogen, 2 from the line to chlorine. B: methanal, 3 from the double bond to oxygen. C: the ethanoate ion, 4 from a lone pair of the oxygen atom with the minus sign to the place beside it, 5 from the double bond to the other oxygen atom. D: water and a carbon atom with a plus sign, 6 from a lone pair of water to carbon."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-check-name-tail-head", "source": "figs/O1/o1-04-check-name-tail-head.py", "function": "check", "labels": ["fig:psh-check-tails"], "sha256": "c701adb3c4c4b27d9b3340143322823562f3daa62b12f5bd2189f1e80aeece0c", "kind": "mechanism", "alt": "Four drawings with six numbered arrows. A: water and hydrogen chloride, 1 from a lone pair of oxygen to hydrogen, 2 from the line to chlorine. B: methanal, 3 from the double bond to oxygen. C: the ethanoate ion, 4 from a lone pair of the oxygen atom with the minus sign to the place beside it, 5 from the double bond to the other oxygen atom. D: water and a carbon atom with a plus sign, 6 from a lone pair of water to carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

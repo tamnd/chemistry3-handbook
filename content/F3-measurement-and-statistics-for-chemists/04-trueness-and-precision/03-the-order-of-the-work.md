@@ -24,18 +24,18 @@ Suppose that nothing changed between the rounds. Then both results of a pair com
 We use only the direction of each difference and not its size.
 
 1. The 4 equal pairs speak for neither side, so we leave them out. There remain 46 pairs.
-2. If nothing changed, each pair goes down or up with the chance $\frac12$, and no pair knows of the others. So each row of 46 signs is equally likely. There are $2^{46} = 70\,368\,744\,177\,664$ rows.
+2. If nothing changed, each pair goes down or up with the chance $\frac12$, and no pair knows of the others. So each row of 46 signs is equally likely. There are $2^{46} = 70{,}368{,}744{,}177{,}664$ rows.
 3. How many of these rows have 8 ups or fewer? There is one row without any up, there are 46 rows with one up, $46 \cdot 45/2 = 1035$ rows with two, and so on up to eight. The sum is 325 374 515.
 4. A count of 38 ups and 8 downs would have made us equally suspicious. So we take these rows too, and that doubles the number.
 5. The chance is the share of these rows among all rows:
-$$ P = \frac{2 \cdot 325\,374\,515}{2^{46}} = 9.2\times10^{-6}. $$ {#eq:tru-signs}
+$$ P = \frac{2 \cdot 325{,}374{,}515}{2^{46}} = 9.2\times10^{-6}. $$ {#eq:tru-signs}
 :::
 
 ::: lean der:tru-signs
-**A computer checked this.** Lean counted the rows. Of all rows of 46 signs, $2 \cdot 325\,374\,515$ have 8 ups or fewer, or 38 ups or more. This is less than one row in 100 000. That each row is equally likely went in as it is. It is what we mean by "nothing changed", and the count puts it to the test.
+**A computer checked this.** Lean counted the rows. Of all rows of 46 signs, $2 \cdot 325{,}374{,}515$ have 8 ups or fewer, or 38 ups or more. This is less than one row in 100,000. That each row is equally likely went in as it is. It is what we mean by "nothing changed", and the count puts it to the test.
 :::
 
-That is about once in 108 000 rods. @fig:tru-forty-six-tosses shows how far out the rod lies. Chance could do it, but nobody would bet on it. So we give up the idea that nothing changed.
+That is about once in 108,000 rods. @fig:tru-forty-six-tosses shows how far out the rod lies. Chance could do it, but nobody would bet on it. So we give up the idea that nothing changed.
 
 ::: figure fig:tru-forty-six-tosses {fig=f3-04-forty-six-tosses width=0.85}
 How often a coin shows heads in 46 tosses. Nearly all cases lie between 13 and 33. At 38 the bar is there, but it is too low to be seen.

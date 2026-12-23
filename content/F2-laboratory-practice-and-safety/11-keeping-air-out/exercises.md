@@ -48,7 +48,7 @@ Name the five things. For each one add a sentence of your own: what can go wrong
 ## Two ideas at once
 
 ::: exercise exr:air-how-many-steps {level=2 kind=computation}
-Less than one part in 100 000 of the first oxygen may stay in a flask. How many steps does it take with a pump that leaves 5 percent each time, and how many with one that leaves 20 percent? How good must a pump be that does it in two steps? Then name one thing in the flask for which none of these numbers is right.
+Less than one part in 100,000 of the first oxygen may stay in a flask. How many steps does it take with a pump that leaves 5 percent each time, and how many with one that leaves 20 percent? How good must a pump be that does it in two steps? Then name one thing in the flask for which none of these numbers is right.
 :::
 
 ::: exercise exr:air-humid-day {level=2 kind=computation}

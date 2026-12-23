@@ -1,1 +1,0 @@
-- Safety: P1, Chapter 11, the lab with seven balloons: if breathing gets hard or the face swells, the reader calls the emergency number at once and does not only leave the room.

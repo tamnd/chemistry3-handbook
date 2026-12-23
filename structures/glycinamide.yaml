@@ -1,0 +1,13 @@
+id: glycinamide
+name: 2-aminoacetamide
+formula: C2H6N2O
+charge: 0
+smiles: "NCC(=O)N"
+layout:
+  by: hand
+  xy:
+    - [-1.732, 0]
+    - [-0.866, 0.5]
+    - [0, 0]
+    - [0, -1]
+    - [0.866, 0.5]
