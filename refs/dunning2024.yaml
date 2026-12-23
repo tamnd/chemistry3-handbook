@@ -1,0 +1,14 @@
+key: dunning2024
+type: article
+authors: [Thom H. Dunning, Lu T. Xu]
+title: "Electronic structure of Li1,2,3+,0,- and nature of the bonding in Li2,3+,0,-"
+journal: Journal of Computational Chemistry
+volume: 45
+year: 2024
+pages: 405-418
+doi: 10.1002/jcc.27246
+url: https://www.osti.gov/servlets/purl/2580623
+open: true
+note: "The ion Li₂⁺ is bound more strongly than the molecule Li₂. We read the manuscript of the authors at OSTI."
+uses:
+  Q1/10: "The measured depths of Li2+ (29.92 kcal/mol) and Li2 (24.35 kcal/mol) and their lengths, 3.11 and 2.673 angstroms."

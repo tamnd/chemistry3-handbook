@@ -16,7 +16,7 @@ Trong bài thứ hai, William Kermack và Robert Robinson muốn kể một câu
 
 ## Ngày nay dùng ở đâu
 
-Mũi tên cong là chữ viết hằng ngày của hoá học hữu cơ. Một bài báo về một phản ứng mới thường có một hình vẽ với những mũi tên ấy, cho biết các tác giả nghĩ rằng electron đi thế nào. Đó là một đề xuất. Các mũi tên qua được phép đếm, rồi thí nghiệm phải phân định giữa chúng và những mũi tên khác cũng qua được.
+Mũi tên cong là chữ viết hằng ngày của hoá học hữu cơ. Một bài báo về một phản ứng mới thường có một hình vẽ với những mũi tên ấy, cho biết các tác giả nghĩ rằng electron đi thế nào. Đó là một đề xuất. Các mũi tên qua được phép đếm, rồi thí nghiệm phải chọn giữa chúng và những mũi tên khác cũng qua được.
 
 Máy tính cũng đọc được mũi tên, nhưng chúng cần nhiều hơn một hình vẽ. Hình động của @fig:arr-push làm một phần nhỏ của việc ấy: nó nhận mũi tên của bạn, chuyển cặp electron, rồi đếm ở từng nguyên tử.
 

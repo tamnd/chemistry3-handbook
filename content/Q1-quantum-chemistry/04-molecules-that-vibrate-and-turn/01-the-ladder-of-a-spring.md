@@ -125,8 +125,8 @@ Where a photograph finds the ball, and where the lowest state finds the bond. Th
 
 So is the picture of the ball wrong? It is, for the lowest level. Climb the ladder and it gets better. In @fig:vib-climb-the-ladder the cloud of level 12 has a row of hills, and the outer ones are the highest. Average over the small hills, and you have the curve of the ball. The classical spring that you know from the rubber band is the upper end of the same ladder. A weight of 100 g that swings by 2 cm sits near the rung number $10^{30}$ and does not notice the steps.
 
-::: figure fig:vib-climb-the-ladder {fig=q1-04-climb-the-ladder width=1}
-The cloud of four levels, and in grey the curve of a ball with the same energy. The higher the level, the more the cloud looks like the ball.
+::: figure fig:vib-climb-the-ladder {fig=q1-04-climb-the-ladder interactive=climb-the-ladder width=1}
+The cloud of four levels, and in grey the curve of a ball with the same energy. The higher the level, the more the cloud looks like the ball. In the web edition you can climb to level 30 and average over the small hills.
 :::
 
 ::: check chk:vib-ladder

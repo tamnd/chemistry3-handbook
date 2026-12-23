@@ -1,0 +1,15 @@
+key: lieb1976
+type: article
+authors: [Elliott H. Lieb]
+title: The stability of matter
+journal: Reviews of Modern Physics
+volume: 48
+number: 4
+year: 1976
+pages: 553-569
+doi: 10.1103/RevModPhys.48.553
+accessed: 2026-12-23
+open: false
+note: We read the abstract. It says that the review treats the stability of a single atom first, and then why bulk matter with its many electrons is stable, for which the principle of Pauli is needed.
+uses:
+  Q1/01: That the lowest energy of an atom has a floor, and that bulk matter needs the principle of Pauli as well.
