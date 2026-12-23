@@ -26,7 +26,7 @@ You do this with an adult. The first part takes a few minutes in the evening and
 - **No child under six years and no pets** in the room while ice or oil is on the table. A cube of ice can block the throat of a small child. An adult stays at the table until the oil is cleared away.
 - **Nothing here is food.** Write *not for eating* on all cups, also on the one in the freezer. Nobody eats the ice, drinks the water or uses the oil in the kitchen afterwards. At the end the cups go into the bin.
 - **Oil on the floor is slippery.** Work on a tray, and wipe up drops at once with a paper towel.
-- **After the lab:** soak up the oil and the water under it with paper towels, and put them into the waste bin, outside the house if you can, and far from heat. Oil does not go down the sink. The water of the other cups does. Wash your hands with soap.
+- **After the lab:** soak up the oil and the water under it with paper towels. Oily paper in a heap can get hot by itself (@sec:air-heap in volume F2). So make such paper wet with water, close it in a bag, and put it into the bin away from anything hot, outside the house if you can. Oil does not go down the sink. The water of the other cups does. Wash your hands with soap.
 - **Oil in an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Call the poison centre while you rinse [@poisoncontrol2026], and do not stop until they tell you to.
 - **Somebody chokes or cannot breathe:** call the emergency number at once. Write both numbers here before you start: ______
 
