@@ -41,7 +41,7 @@ Trên chai rượu vang bạn thấy cách thứ năm: "12 % vol". Ba chữ cái
 
 Trong sáu cách, cách nào tốt nhất? Điều đó tuỳ bạn dùng để làm gì. Phần khối lượng làm bằng cân, còn nồng độ là thứ mà pipette cần. Vì vậy bạn hay có cái này mà lại cần cái kia. Không cần quy tắc mới nào. Giữa gam và lít của dung dịch là khối lượng riêng, giữa gam và mol là khối lượng mol, và cả hai đều là hệ số loại thứ hai trong @sec:usi-two-sorts.
 
-::: derivation der:usi-fraction-to-concentration (Từ phần khối lượng đến nồng độ)
+::: derivation der:usi-fraction-to-concentration (Từ phần khối lượng đến nồng độ) {lean="none: ba hệ số trên một dòng, và các đơn vị triệt tiêu"}
 Hãy lấy một lít dung dịch. Khối lượng riêng $\rho$ cho biết lít này nặng bao nhiêu. Phần khối lượng cho biết bao nhiêu trong đó là B. Khối lượng mol $M$ cho biết như thế là bao nhiêu mol. Viết thành một dòng, với tên của mỗi thứ bên cạnh đơn vị:
 $$ \frac{\rho\ \text{g dung dịch}}{\text{1 L dung dịch}}\times\frac{w\ \text{g B}}{\text{1 g dung dịch}}\times\frac{\text{1 mol B}}{M\ \text{g B}} = \frac{w\rho}{M}\ \frac{\text{mol B}}{\text{L dung dịch}}. $$
 Gam dung dịch rời đi, rồi gam B rời đi. Cái còn lại là đơn vị của nồng độ, vậy
