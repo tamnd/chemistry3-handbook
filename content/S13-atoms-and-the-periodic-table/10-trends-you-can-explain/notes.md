@@ -28,7 +28,7 @@ The experiment with the three cups, @lab:tre-oxide-in-water, is made for a kitch
 
 ## Where it goes
 
-Chapter 11 walks down four columns and asks what the elements of one group have in common. The milestone at the end of the volume goes the way back, from the properties of an element to its place in the table. Volume S14 gives electronegativity numbers and uses them for bonds. Volume S10 is about acids and bases, and there you learn what the pH counts. Volume P1 has the trends once more, with a number for how much of the plus an electron feels.
+Chapter 11 walks down three columns and asks what the elements of one group have in common. The milestone at the end of the volume goes the way back, from the properties of an element to its place in the table. Volume S14 gives electronegativity numbers and uses them for bonds. Volume S10 is about acids and bases, and there you learn what the pH counts. Volume P1 has the trends once more, with a number for how much of the plus an electron feels.
 
 ## Talk about it
 
