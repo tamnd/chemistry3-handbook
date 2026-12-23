@@ -62,7 +62,7 @@ Read the last column first. The summaries of the chapters have more formulas tha
 - An elementary step has the order that its picture shows. One molecule makes order one, and two that meet make order two.
 - The rate of change of a substance is a sum over all steps: its number in the step times the rate of the step.
 - At equilibrium each step runs forward as often as back, one by one. In a closed ring of steps the constants are not all free (@eq:ste-ring).
-- A steady state needs a hidden substance that is used up much faster than it is made, and some time to begin.
+- In a steady state the hidden substance is made as fast as it is used up. This needs some time to begin, and it needs a hidden substance that stays only a short time, so that there is little of it beside A.
 - A list that gives another law than the measured one is dead. A list that gives the right law is not proved.
 
 ## Ten degrees more {#sec:p4-table-ten-degrees}
@@ -122,8 +122,8 @@ The sixth temperature is 0 °C, and there the pentoxide was a solid. Each chapte
 | minutes and hours | a scale, a gauge, a colour | mixing | a clock on the wall | @sec:from-a-signal-to-an-amount |
 | seconds | a film of the cup | mixing | the pictures of the film | @sec:the-cup-on-the-scale |
 | down to about 1 ms | a stream, or a stream that stops | mixing | a length, or a sensor | @sec:jum-stream-is-the-clock |
-| down to about 0.3 µs | a small push on a mixture at rest | a jump of temperature, pressure or field | electronics | @sec:jum-three-pushes |
-| from about 10 µs | two lamps | a flash | the delay of the second lamp | @sec:jum-two-flashes |
+| down to about a microsecond | a small push on a mixture at rest | a jump of temperature, pressure or field | electronics | @sec:jum-three-pushes |
+| down to microseconds | two lamps | a flash | the delay of the second lamp | @sec:jum-two-flashes |
 | down to about 10 fs | two flashes of a laser and a mirror | a flash | a way of light | @sec:jum-longer-way |
 
 The limits are rounded. Each instrument also hides something, and its dead time is the first thing to ask for (@sec:jum-dead-time).
@@ -138,14 +138,14 @@ The stories and their sources are in the notes of the chapters. Of some of these
 | Svante Arrhenius | 1889: a small part of the sugar is "active", and warmth makes this part larger | 5 |
 | Max Bodenstein | 1899: hydrogen iodide on both ways; 1907, with Samuel Lind: the strange law of hydrogen bromide | 4, 10 |
 | C. S. Hudson | 1907: acid, base and water in one sum | 11 |
-| David Chapman, L. K. Underhill | 1913: for a hidden substance the gain is equal to the loss | 6 |
+| David Chapman, L. K. Underhill | 1913: for something hidden the gain is equal to the loss; Max Bodenstein wrote it in the same year | 6 |
 | Leonor Michaelis, Maud Menten | 1913: an enzyme that is full | 11 |
 | Max Trautz, William Lewis | 1916 and 1918: rate constants from the sizes of molecules | 7 |
 | Marian Smoluchowski | 1918, after his death: a stream to a ball, the speed limit in a liquid | 12 |
 | Jens Anton Christiansen | 1919: asks where the hydrogen atom goes, and finds the wheel | 10 |
 | Farrington Daniels, Elmer Johnston | 1921: the pressure over $\ce{N2O5}$, all readings printed | 1, 3, 5 |
 | Alfred Lotka | 1910 and 1920: equations that swing | 14 |
-| William Bray | 1921: hydrogen peroxide and iodine that swing in a beaker | 14 |
+| William Bray | 1921: hydrogen peroxide and iodate, a reaction that swings in one solution | 14 |
 | Frederick Lindemann | 1922: a molecule gets its energy from a hit and waits | 9 |
 | Hamilton Hartridge, Francis Roughton | 1923: a length is a time | 13 |
 | G. E. Briggs, J. B. S. Haldane | 1925: the same curve of the enzyme without a fast balance | 11 |

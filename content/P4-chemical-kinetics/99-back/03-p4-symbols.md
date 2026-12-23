@@ -38,6 +38,8 @@ There are more things to name in this volume than there are letters. The chapter
 | | an area; how much of a signal is still to come | Chapters 2 and 3 |
 | $c$ | a concentration | everywhere |
 | | the speed of light | Chapter 13 |
+| $d$ | the diameter of a molecule, or the distance of two that meet | Chapter 7 |
+| | the length from the mixer to the sensor | Chapter 13 |
 | $D$ | the difference of two partners at the start | Chapter 2 |
 | | the diffusion coefficient | Chapter 12 |
 | $E$ | an energy, with an index | from Chapter 5 on |
@@ -67,14 +69,19 @@ There are more things to name in this volume than there are letters. The chapter
 | $q$ | the factor of one step in time | Chapter 3 |
 | | the hidden substance as a part of A | Chapter 6 |
 | | the number of states | Chapter 8 |
+| | a number of the model that swings | Chapter 14 |
 | $r$ | the rate of a reaction | everywhere |
 | | the correlation of two numbers | Chapter 3 |
 | | the ratio of two constants of a chain of steps | Chapter 6 |
+| $r_0$ | the rate at the start | from Chapter 1 on |
+| | the distance at the start | Chapter 12 |
 | $s$ | the standard deviation, the scatter | Chapters 3 and 15 |
 | | the number of springs; the second is an upright s | Chapter 9 |
 | $S$ | a signal | Chapter 1 |
 | | the substance that an enzyme takes | Chapter 11 |
 | | entropy, always with a $\Delta$ | Chapter 8 |
+| $T$ | the temperature, in kelvin | everywhere |
+| | a length of time, and no temperature | Chapter 3 |
 | $w$ | the weight of a point | Chapter 3 |
 | | how often a step runs for one turn | Chapter 4 |
 | | the share of one way | Chapters 5 and 11 |

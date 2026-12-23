@@ -9,7 +9,7 @@ title: The kit and the rules
 Nine chapters have no home lab, and for those you need a pencil, some paper and a few coins. For the other six @fig:p4-kit-matrix shows which thing belongs to which chapter. The programs of the book read this list from the lab pages, so it is the same list. Cups, basins, tape and an empty plastic bottle are only on the lab page.
 
 ::: figure fig:p4-kit-matrix {fig=p4-00-kit-matrix width=1}
-What the home labs need. The numbers on top are the chapters, and a large dot says that a lab of this chapter uses the thing. The column on the right is the amount for one time.
+What the home labs need. The numbers on top are the chapters, and a large dot says that a lab of this chapter uses the thing. The column on the right is the amount for one time. Two numbers there stand for two chapters, in the order of the dots.
 :::
 
 - **The tablets** are vitamin C and nothing else, as the page of the lab says. A tablet with a medicine against pain or a cold never takes their place.

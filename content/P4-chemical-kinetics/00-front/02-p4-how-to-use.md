@@ -53,7 +53,7 @@ The stars tell you how long the way is. â˜… needs one idea of the chapter, and â
 
 Two kinds of problem belong to this volume.
 
-**Which one is dead?** You get a set of measured numbers and two or three stories about them. At least one story cannot be true. Which number ends it? @exr:nev-which-is-dead is one, and @exr:ste-dead-twice has a story that dies twice. A good answer names the number and not only the story.
+**Which one is dead?** This name has two forms. In the first, two vessels look alike, and in one of them the reaction has come to its end or stands at equilibrium. Which test tells them apart? @exr:nev-which-is-dead is one of this form. In the second, you get measured numbers and a story about them, and one number does not fit the story. Which one? @exr:jum-two-parents asks this, and @exr:ste-dead-twice has a story that dies twice. A good answer names the test or the number, and says what you expect to see.
 
 **What would you measure next?** The table is there, and two stories are still alive. You may do one more run. Which one? @exr:fad-next-cold-run and @exr:whl-next-in-1907 are of this kind. "More data" is no answer. A good answer has a number in it: at this concentration the first story says 40 seconds and the second says 90.
 

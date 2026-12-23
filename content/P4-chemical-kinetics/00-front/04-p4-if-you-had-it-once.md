@@ -35,4 +35,4 @@ A plan for eight weeks. The numbers in the middle are sections: 2.3 is the third
 
 Leave out every section that is not on the plan, and the problems with two and three stars. The pages with the wrong ideas are short and good for the bus. After the eighth week take the other chapters as you like: collisions, a map with a pass, chains, enzymes, light that sees a bond open.
 
-And the milk? In week five you compute it. What the fridge changes is not the barrier.
+And the milk? In week five you compute what the cold does to one reaction. What the fridge changes is not the barrier. But milk is no single reaction, and it has no one barrier. @sec:war-living says why.

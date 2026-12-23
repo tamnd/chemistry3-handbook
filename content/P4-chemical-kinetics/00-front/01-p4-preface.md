@@ -28,7 +28,7 @@ Volume P2 has one chapter on rates. It showed you a clock that turns blue, an or
 
 ## The milestone
 
-Three data labs hold the volume together. In Chapter 5 you take the gas of 1921 at five temperatures, and you should find a slope near 103 kJ/mol. In Chapter 9 you draw the curve of a constant that falls when the gas gets thin. In Chapter 10 you work through the tables of 1907 yourself. And in Chapter 15 there is a run at the kitchen table that two published papers leave open: they put one clock reaction at two ends of one law. Your two rows of cups say where yours stands.
+Three data labs hold the volume together. In Chapter 5 you take the gas of 1921 at five temperatures, and you should find a slope near 104 kJ/mol. In Chapter 9 you draw the curve of a constant that falls when the gas gets thin. In Chapter 10 you work through the tables of 1907 yourself. And in Chapter 15 there is a run at the kitchen table that two published papers leave open: they put one clock reaction at two ends of one law. Your two rows of cups say where yours stands.
 
 ## What you need
 
