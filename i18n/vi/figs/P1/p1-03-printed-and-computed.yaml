@@ -1,0 +1,5 @@
+"case 1": "trường hợp 1"
+"case 2": "trường hợp 2"
+"$\\text{printed yield}\\;(\\mathrm{\\%})$": "$\\text{hiệu suất in}\\;(\\mathrm{\\%})$"
+"$\\text{computed over printed}$": "$\\text{số tính chia số in}$"
+"A graph with one dot for each of 569 products. To the right is the printed yield, from 0 to 100 percent. Upward, in steps of ten times, is the computed yield divided by the printed one, from 0.1 to 1000. Most dots lie on the line at 1. A few lie in a row on the line at 2, and single dots are far above, one at 850. Two dots are larger: case 1 at 86, and case 2 at 2.": "Đồ thị có một chấm cho mỗi sản phẩm trong 569 sản phẩm. Sang phải là hiệu suất in, từ 0 đến 100 phần trăm. Lên trên, mỗi nấc gấp mười, là hiệu suất tính chia cho hiệu suất in, từ 0,1 đến 1000. Phần lớn các chấm nằm trên vạch 1. Một ít nằm thành hàng trên vạch 2, và vài chấm lẻ nằm rất cao, một chấm ở 850. Hai chấm to hơn: trường hợp 1 ở 86, và trường hợp 2 ở 2."

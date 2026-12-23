@@ -44,7 +44,7 @@ How much of a packet of Epsom salt is water?
 *The water.* Seven molecules have $7 \times 18.015 = 126.105$ g/mol.
 
 *The share.* The whole has 246.466 g/mol, and
-$$ \frac{126.105}{246.466} = 0.5117. $$
+$$ \frac{\qty{126.105}{}}{\qty{246.466}{}} = \qty{0.5117}{}. $$
 
 So 51.2 percent of the packet is water, although it feels dry.
 :::

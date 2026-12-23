@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure e1-08-from-drum-to-river from figs/E1/e1-08-from-drum-to-river.py, function river; fig:lau-river -->
-<metadata id="m3-figure">{"name": "e1-08-from-drum-to-river", "source": "figs/E1/e1-08-from-drum-to-river.py", "function": "river", "labels": ["fig:lau-river"], "sha256": "c528614a8b36e78d81fb84492216cb8a74ee85d5dd13626f64f6c7aa7ddfdfef", "kind": "story", "alt": "A house, a tank of a treatment plant with bacteria, and a river, joined by arrows. Below the tank is a heap of sludge with zeolite, calcium and more than half of the brightener. In the tank bacteria eat the surfactants. Salts, a rest of the brightener and phosphorus that was not taken out reach the river."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-from-drum-to-river", "source": "figs/E1/e1-08-from-drum-to-river.py", "function": "river", "labels": ["fig:lau-river"], "sha256": "49829f4d40160744899993b2d3e1801c0410f578da385681996bf21c3a17655f", "kind": "story", "alt": "A house, a tank of a treatment plant with bacteria, and a river, joined by arrows. Below the tank is a heap of sludge with zeolite, calcium and more than half of the brightener. In the tank bacteria eat the surfactants. Salts, some of the brightener and phosphorus that was not taken out reach the river."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -265,27 +265,22 @@
 <use xlink:href="#glyph-0-4" x="181.793" y="168.037"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="292.919" y="94.121"/>
-<use xlink:href="#glyph-0-7" x="296.398" y="94.121"/>
-<use xlink:href="#glyph-0-11" x="300.474" y="94.121"/>
-<use xlink:href="#glyph-0-5" x="302.829" y="94.121"/>
-<use xlink:href="#glyph-0-3" x="305.648" y="94.121"/>
-<use xlink:href="#glyph-0-19" x="309.127" y="94.121"/>
+<use xlink:href="#glyph-0-3" x="293.333" y="94.121"/>
+<use xlink:href="#glyph-0-7" x="296.812" y="94.121"/>
+<use xlink:href="#glyph-0-11" x="300.889" y="94.121"/>
+<use xlink:href="#glyph-0-5" x="303.244" y="94.121"/>
+<use xlink:href="#glyph-0-3" x="306.063" y="94.121"/>
+<use xlink:href="#glyph-0-19" x="309.542" y="94.121"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="313.319" y="94.121"/>
+<use xlink:href="#glyph-0-3" x="313.734" y="94.121"/>
+<use xlink:href="#glyph-0-1" x="317.213" y="94.121"/>
+<use xlink:href="#glyph-0-8" x="321.709" y="94.121"/>
+<use xlink:href="#glyph-0-4" x="328.756" y="94.121"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="319.626" y="94.121"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="322.882" y="94.121"/>
-<use xlink:href="#glyph-0-3" x="326.869" y="94.121"/>
-<use xlink:href="#glyph-0-5" x="330.348" y="94.121"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="335.388" y="94.121"/>
-<use xlink:href="#glyph-0-15" x="339.884" y="94.121"/>
+<use xlink:href="#glyph-0-1" x="334.973" y="94.121"/>
+<use xlink:href="#glyph-0-15" x="339.469" y="94.121"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="283.151" y="105.684"/>

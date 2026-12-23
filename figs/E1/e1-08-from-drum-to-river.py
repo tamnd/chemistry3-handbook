@@ -12,7 +12,7 @@ GREY, BROWN, GREEN = "#6B7280", "#92400E", "#15803D"
 
 @figure("e1-08-from-drum-to-river", size=(FULL, 2.55), kind="story",
         alt="A house, a tank of a treatment plant with bacteria, and a river, joined by arrows. Below the tank is a heap of sludge with zeolite, calcium and more than "
-            "half of the brightener. In the tank bacteria eat the surfactants. Salts, a rest of the brightener and phosphorus that was not taken out reach the river.")
+            "half of the brightener. In the tank bacteria eat the surfactants. Salts, some of the brightener and phosphorus that was not taken out reach the river.")
 def river(c):
     page(c, FULL, 2.55)
     c.path([(0.5, 3.6), (2.6, 3.6), (2.6, 5.0), (1.55, 5.95), (0.5, 5.0)], closed=True, width=1.1, fill=tint(GREY, 0.88), layer=FILL)
@@ -37,5 +37,5 @@ def river(c):
     for j, t in enumerate(("zeolite with calcium,", "more than half", "of the brightener")):
         c.text((6.35, 1.95 - 0.43 * j), STRUT + t)
     c.text((6.35, 0.4), STRUT + "sludge")
-    for j, t in enumerate(("salts, a rest of", "the brightener, and", "phosphorus that was", "not taken out")):
+    for j, t in enumerate(("salts, some of", "the brightener, and", "phosphorus that was", "not taken out")):
         c.text((11.7, 3.15 - 0.43 * j), STRUT + t)

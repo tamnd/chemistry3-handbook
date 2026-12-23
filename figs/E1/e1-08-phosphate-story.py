@@ -13,7 +13,7 @@ DATES = ((1.9, "2003", "the makers of phosphate:", "others bring more"), (6.7, "
 
 @figure("e1-08-phosphate-story", size=(FULL, 2.7), kind="map",
         alt="A time line: in 2003 the makers of phosphate say that others bring more phosphorus, in March 2012 the European Union passes a law, and from 30 June "
-            "2013 a dose has less than half a gram of phosphorus. Below, two lakes: with much phosphorus full of algae and with a dead fish at the bottom, and with little.")
+            "2013 a dose has less than half a gram of phosphorus. Below, two lakes: with a lot of phosphorus full of algae and with a dead fish at the bottom, and with little.")
 def story(c):
     page(c, FULL, 2.7)
     c.arrow((0.3, 5.1), (13.3, 5.1), color="muted", width=1.2)
@@ -23,7 +23,7 @@ def story(c):
         c.text((x, 4.65), STRUT + a, color="mutedtext")
         c.text((x, 4.23), STRUT + b, color="mutedtext")
     dice = random.Random(5)
-    for x0, much, words in ((0.4, 1, ("much phosphorus:", "algae, then too little oxygen")), (7.1, 0, ("little phosphorus:", "light and oxygen reach the floor"))):
+    for x0, much, words in ((0.4, 1, ("a lot of phosphorus:", "algae, then too little oxygen")), (7.1, 0, ("little phosphorus:", "light and oxygen reach the floor"))):
         w, top, low = 6.0, 3.3, 1.1
         c.path([(x0, top), (x0 + 0.7, low + 0.35), (x0 + 1.6, low), (x0 + w - 1.6, low), (x0 + w - 0.7, low + 0.35), (x0 + w, top)], closed=True, color="#0369A1", width=1.0,
                fill=tint("#0284C7", 0.8), layer=BACK)

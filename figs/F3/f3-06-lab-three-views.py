@@ -28,4 +28,4 @@ def lab_three_views(cs):
         parts.point((4.9, y), r=0.9)
     says.label((5.0, 6.4), r"t = \frac{m}{\rho\,a\,b}", pos="center")
     says.text((5.0, 3.9), "= 15.2 µm", color=MEAN)
-    says.text((5.0, 2.0), "59 000 atoms thick", color=READ)
+    says.text((5.0, 2.0), "59,000 atoms thick", color=READ)

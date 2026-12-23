@@ -9,7 +9,7 @@ from chb.figlib import FULL, figure
 
 CUPS = ((5, 15), (10, 10), (15, 5), (20, 0))               # mL of soda solution and of plain water, with 25 mL of hard water
 assert len({25 + a + b for a, b in CUPS}) == 1
-LEFT = [max(0.0, 1 - a / 10.8) for a, _ in CUPS]
+LEFT = [max(0.0, 1 - a / 10.7) for a, _ in CUPS]
 
 
 def syringe(c, x, y):

@@ -30,7 +30,7 @@ Citrate does the same, the ion of citric acid. So a citric acid cleaner can take
 
 The substances in rust removers differ, and so do their dangers. The acid of the oxalate in the figure is oxalic acid. By the European list it is harmful when it is swallowed and when it comes on the skin [@clp2026, Annex VI]. Some removers for rust contain hydrofluoric acid. The same list gives this acid the words "fatal in contact with skin" and "causes severe skin burns and eye damage". It also attacks each kind of stone, granite too [@naturalstone2026].
 
-Such an acid may not hurt at first. After a thin solution the burn can show itself up to a day later [@ukhsa2024]. If a rust remover has touched the skin and you do not know what is in it, do not wait for pain. Take off what is wet, rinse at once with a lot of running water, and call the emergency number while you rinse.
+Such an acid may not hurt at first. After a thin solution the burn can show itself up to a day later [@ukhsa2024]. If a rust remover has touched the skin and you do not know what is in it, do not wait for pain. Take off what is wet, rinse at once with plenty of running water, and call the emergency number while you rinse.
 
 The front of the pack may say "rust" in friendly letters in both cases. The difference is in the small print on the back.
 
@@ -50,7 +50,7 @@ Chlorine bleach works by taking electrons. Take them from a dye, and its colour 
 The same cloth with the same iron. Left, a rinse still takes it along. Right, the bleach has turned it into a solid that holds on to the threads.
 :::
 
-For rust that is already there, bleach does nothing at all. The iron has lost all that it loses. There is nothing left to take. So rust stays brown under any amount of bleach, and more bleach is only more bleach. Many rust removers are acids, and an acid must not meet bleach. This makes the mistake dangerous as well as useless. Section 9.4 tells why.
+For rust that is already there, bleach does nothing at all. The iron has lost all that it loses. There is nothing left to take. So rust stays brown under any amount of bleach, and more bleach is only more bleach. Many rust removers are acids, and an acid must not meet bleach. This makes the mistake dangerous as well as useless. @sec:scl-bleach tells why.
 
 ## Why paint comes off in hills {#sec:scl-hills}
 

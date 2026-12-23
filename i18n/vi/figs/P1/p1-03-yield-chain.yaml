@@ -1,0 +1,6 @@
+"95 \\% in each step": "mỗi bước 95 \\%"
+"80 \\% in each step": "mỗi bước 80 \\%"
+"60 \\% in each step": "mỗi bước 60 \\%"
+"A graph of what is left, in percent, after 0 to 10 steps. With 95 percent in each step 77 percent are left after five steps and 60 after ten. With 80 percent it is 33 and 11, and with 60 percent it is 8 and less than 1.": "Đồ thị của phần còn lại, tính bằng phần trăm, sau 0 đến 10 bước. Với 95 phần trăm mỗi bước, sau năm bước còn 77 phần trăm và sau mười bước còn 60. Với 80 phần trăm là 33 và 11, với 60 phần trăm là 8 và chưa đến 1."
+"$\\mathrm{steps}$": "$\\text{số bước}$"
+"$\\mathrm{left}\\;(\\mathrm{\\%})$": "$\\text{còn lại}\\;(\\mathrm{\\%})$"
