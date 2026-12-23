@@ -19,7 +19,7 @@ The same 72 pairs of ions. (a) In a crowded solution many seeds begin at once, a
 What makes the difference is the crowd. We need a number for it.
 
 ::: definition def:grv-supersaturation-ratio (Supersaturation ratio) {lean="none: a definition, with nothing to prove"}
-Let $Q$ be the concentration of the dissolved solid in the moment of mixing, before anything has fallen. Let $S$ be its solubility. The **supersaturation ratio** is
+Let $Q$ be the concentration of the dissolved solid at the moment of mixing, before anything has fallen. Let $S$ be its solubility. The **supersaturation ratio** is
 $$ \mathrm{RSS} = \frac{Q - S}{S} . $$ {#eq:grv-rss}
 It says how many times the solubility is there too much. Many books call it *relative supersaturation*, and the three letters come from this name.
 :::

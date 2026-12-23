@@ -18,8 +18,8 @@ The strip also shows how things get smaller. A ship becomes a bag, the bag a spo
 | sample | Which part speaks for the whole? | from the edge, too few, too small | 1 |
 | prepare | Is all of it in the solution? | a rest on the filter, dirt from the vessel | 2 |
 | separate | What else gives a signal? | a neighbour is counted as analyte | 2, 9 |
-| measure | How large is the signal? | a bad reading, a drift | 5 to 10, 12 |
-| compare | With what known amount? | a standard that is not what it says | 3, 11 |
+| measure | How large is the signal? | a bad reading, a drift | 5, 7 to 10, 12 |
+| compare | With what known amount? | a standard that is not what it says | 3, 4, 6, 11 |
 | tell | How sure are you? | no uncertainty, no word about the sample | 13, 14 |
 
 ## A report on the strip {#sec:qst-report}

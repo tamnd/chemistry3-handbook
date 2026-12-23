@@ -10,8 +10,10 @@ url: https://doi.org/10.6028/NBS.CIRC.500
 open: true
 note: Boiling points and heats of boiling of small molecules, in Series II, pages 539 to 649. The values that the book uses are in data/P1/rossini-1952, typed from the pictures of the pages.
 uses:
+  I1/04: The boiling points of the hydrides of three groups.
   I1/08: The melting of quartz, the point where dry ice turns to gas, and the heats of both steps.
   P1/14: The boiling points and the heats of boiling of small molecules.
   S14/01: The boiling point of argon.
   S14/09: The boiling points of the noble gases, of the halogens and of small molecules, and the prices to leave the liquid.
+  S14/10: The boiling points of the hydrides of four families, and the prices to melt ice and to boil water at 0 °C.
   S14/12: A second value for 36 temperatures, the melting point of calcium fluoride and the temperature at which aluminium chloride goes to gas.

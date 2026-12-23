@@ -1,0 +1,12 @@
+key: morse1914
+type: book
+authors: [Harmon Northrop Morse]
+title: "The Osmotic Pressure of Aqueous Solutions"
+publisher: Carnegie Institution of Washington
+number: Publication 198
+year: 1914
+url: https://archive.org/details/osmoticpressureo00morsuoft
+open: true
+note: "Table 60 on page 184 has the osmotic pressure of cane sugar for ten strengths and twelve temperatures; Tables 7 and 8 on pages 104 and 107 have volumes and freezing points. All three are in data/P3/morse-1914."
+uses:
+  P3/11: "The measured osmotic pressures of cane sugar."

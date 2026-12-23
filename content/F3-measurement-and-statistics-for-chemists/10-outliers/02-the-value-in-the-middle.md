@@ -25,9 +25,13 @@ Take five readings in order, $x_1 \le x_2 \le x_3 \le x_4 \le x_5$. The median i
 
 1. Move $x_5$ up by any amount. It stays the last one, so the order does not change, and $x_3$ is still in the middle.
 2. Move $x_1$ instead, from the lower end to a place far above all others. Now the order is $x_2, x_3, x_4, x_5, x_1$, and the middle is $x_4$.
-3. So whatever happens to one reading, the median stays or goes to a neighbour. The three readings in the middle hold it.
+3. So whatever happens to one reading, the median cannot leave the space between $x_2$ and $x_4$. The three readings in the middle hold it.
 4. The mean moves by one fifth of the distance that the one reading has moved, and there is no end to that.
 5. Let three of the five go far out on the same side. Then the middle one is among them, and the median is lost too.
+:::
+
+::: lean der:odd-median
+**A computer checked this.** Lean checked the rule for any odd number of readings, $2k + 1$. When $j$ of them change, and $j$ is not more than $k$, the median moves by at most $j$ places along the old row. When more than half of the readings lie beyond a mark, the median lies beyond it too. An even number of readings is not in the proof.
 :::
 
 Step 5 is the limit of the method. The median holds as long as less than half of the readings are bad. For the 24 results of the flour that would be 11.

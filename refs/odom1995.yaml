@@ -11,3 +11,5 @@ doi: 10.1002/tea.3660320106
 url: https://doi.org/10.1002/tea.3660320106
 open: false
 note: A test of two steps for each question, about diffusion and osmosis. For this book we read the abstract, and the description of the test in the paper of Fisher and others of 2011.
+uses:
+  P3/11: How students think about osmosis and diffusion, for the section on wrong ideas.

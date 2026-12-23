@@ -1,0 +1,11 @@
+title: Phép đo là gì?
+budget: 42
+concepts: [measurand, resolution, standard-uncertainty, measurement-error]
+figures: [f3-01-opening, f3-01-four-digits, f3-01-count-of-pieces, f3-01-one-length-three-scales, f3-01-parts-of-a-result, f3-01-twice-as-warm, f3-01-loose-and-pressed, f3-01-density-of-which-water, f3-01-same-water-in-a-neck, f3-01-question-ladder, f3-01-room-temperature, f3-01-how-sharp, f3-01-coin-forty-times, f3-01-scale-through-a-lens, f3-01-ten-digits, f3-01-rectangle, f3-01-step-or-scatter, f3-01-eye-above, f3-01-offset-and-factor, f3-01-difference-removes-the-zero, f3-01-what-stays, f3-01-three-drifts, f3-01-tare-and-drift, f3-01-error-and-uncertainty, f3-01-mistake-in-the-table, f3-01-result-as-a-band, f3-01-three-views-of-a-weighing, f3-01-fine-step-bad-zero, f3-01-calculator-digits, f3-01-summary-map, f3-01-problem-three-instruments, f3-01-problem-zero-and-factor, f3-01-problem-three-tares, f3-01-problem-last-digits, f3-01-problem-letter-by-drops, f3-01-lab-setup, f3-01-lab-stairs, f3-01-lab-three-people, f3-01-lab-three-views, f3-01-lab-cards, f3-01-lab-rows, f3-01-lab-shuffled-class]
+sims: []
+data: [youden-sp672, nist-water-density]
+sources: [youden1984, jcgm2012, thompson2008, sibrochure2019, nistfluid2026, shkedy2006, possolo2015, jcgm2008, sere1993, lubben1996, poisoncontrolbattery2026]
+source: content/F3-measurement-and-statistics-for-chemists/01-what-is-a-measurement/chapter.yaml
+source_hash: e53d33e9
+translator: agent:vi-2026-12
+reviewed_by: ""
