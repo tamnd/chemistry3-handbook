@@ -53,10 +53,11 @@ say:
 # By hand: the steps 4, 4, -2, 3, -4, -5 have the squares 16 + 16 + 4 + 9 + 16 + 25 = 86. The sum of a*a + a*b + b*b over the
 # pieces is 16 + 112 + 148 + 171 + 151 + 25 = 623. The energy is 86 * 36 * 3 / 623 / pi^2 = 1.5105.
 # The hill 3.5, 6, 7, 6, 3.5 gives 39 * 36 * 3 / 417 / pi^2 = 1.0234, the hill 5, 9, 10, 9, 5 gives 84 * 108 / 894 / pi^2.
+# The checks have more digits than the sums by hand; a program found them by integration, apart from the figure.
 checks:
   - in: {a: 4, b: 8, c: 6, d: 9, e: 5}
-    out: {energy: 1.51055, over: 51.055, say: rough}
+    out: {energy: 1.51054759819, over: 51.0547598186, say: rough}
   - in: {a: 5, b: 9, c: 10, d: 9, e: 5}
-    out: {energy: 1.02817, over: 2.817, say: near}
+    out: {energy: 1.02817201119, over: 2.8172011189, say: near}
   - in: {a: 3.5, b: 6, c: 7, d: 6, e: 3.5}
-    out: {energy: 1.02342, over: 2.342, say: best}
+    out: {energy: 1.02341684773, over: 2.3416847725, say: best}
