@@ -18,7 +18,7 @@ You need a pencil, a calculator and an hour. All numbers are in kJ/mol at 25 °C
 | --- | --: | --- | --: | --- | --: |
 | $\ce{Na+}$ | 609 | $\ce{Na^2+}$ | 5177 | $\ce{Mg^3+}$ | 10,087 |
 | $\ce{K+}$ | 514 | $\ce{K^2+}$ | 3572 | $\ce{H+}$ | 1536 |
-| $\ce{Li+}$ | 686 | $\ce{Li^2+}$ | 7990 | $\ce{Ne+}$ | 2086 |
+| $\ce{Li+}$ | 686 | $\ce{Li^2+}$ | 7990 | $\ce{Ne+}$ | 2087 |
 | $\ce{Mg+}$ | 892 | $\ce{Mg^2+}$ | 2349 | $\ce{Ar+}$ | 1527 |
 | $\ce{Ca+}$ | 774 | $\ce{Ca^2+}$ | 1926 | $\ce{Xe+}$ | 1177 |
 | $\ce{Cs+}$ | 458 | $\ce{Al^2+}$ | 2732 | $\ce{Cl-}$ | −233 |
@@ -54,7 +54,7 @@ Five more lattices for loans: $\ce{MgF2}$ 2961, $\ce{AlCl3}$ 5488, $\ce{LiCl}$ 8
 3. *Test 1.* Compute the heat of formation of the twelve. Which lie above zero, so that the elements are better off as they are? Write "fails" there.
 4. *Test 2.* Some are left. Each of them could fall apart into the metal and the chloride that you know. The heats of formation of the known chlorides are −641 for $\ce{MgCl2}$, −796 for $\ce{CaCl2}$ and −704 for $\ce{AlCl3}$. Write the equation with whole numbers, and compute how much heat comes out for one mole of the candidate.
 5. *Shake the loan.* Make each borrowed lattice 10 percent stronger and then 10 percent weaker. Does any verdict change?
-6. *The last row.* Your ladder says something about $\ce{H^+Cl^-}$. But there is hydrogen chloride in the bottle of every laboratory, and its heat of formation is −92. Who is wrong?
+6. *The last row.* Your ladder says something about $\ce{H^+Cl^-}$. But hydrogen chloride is a well-known gas, and its heat of formation is −92. Who is wrong?
 
 Do not turn the page before you have written your twelve verdicts.
 
@@ -68,7 +68,7 @@ Do not turn the page before you have written your twelve verdicts.
 Eighteen formulas and their heats of formation. Full points are measured salts. Open points have a lattice on loan, and the bar shows 10 percent more or less. Above the line the elements are better off.
 :::
 
-**Test 1.** Nine fail. $\ce{LiF2}$ is worst with +4518, then come $\ce{MgCl3}$ with +3900, $\ce{NaCl2}$ with +2187, $\ce{NeF}$ with +903, $\ce{KCl2}$ with +851, $\ce{ArCl}$ with +576, $\ce{H^+Cl^-}$ with +442, $\ce{XeCl}$ with +275 and $\ce{XeF}$ with +165. In the first three an electron would have to come from behind the wall. Potassium has the same wall, but a lower one, since its inner electrons are farther from the nucleus. In a noble gas the wall stands before the first electron.
+**Test 1.** Nine fail. $\ce{LiF2}$ is worst with +4518, then come $\ce{MgCl3}$ with +3900, $\ce{NaCl2}$ with +2187, $\ce{NeF}$ with +904, $\ce{KCl2}$ with +851, $\ce{ArCl}$ with +576, $\ce{H^+Cl^-}$ with +442, $\ce{XeCl}$ with +275 and $\ce{XeF}$ with +165. In the first three an electron would have to come from behind the wall. Potassium has the same wall, but a lower one, since its inner electrons are farther from the nucleus. In a noble gas the wall stands before the first electron.
 
 **Test 2.** Three pass the first test: $\ce{MgCl}$ with −129, $\ce{CaCl}$ with −177 and $\ce{AlCl2}$ with −258. All three fall at the second:
 
@@ -84,7 +84,7 @@ So none of the twelve is a salt that you could buy. The six on the shelf are the
 
 It is worth a moment to see that the *same* error of 10 percent means nothing in one row and everything in another. An error bar has no size of its own. It is large or small beside the question that you ask.
 
-**The last row.** Nobody is wrong. You asked: "Is there a crystal of $\ce{H+}$ and $\ce{Cl-}$ ions?" and the answer is no, by 442 kJ/mol. The bottle answers another question: "Can hydrogen and chlorine bind?" They can. They share a pair of electrons, and no proton has to be paid for. This is what the verdict "no salt" means each time. It strikes out a *way to bind*, and not the partners. Read the row of $\ce{XeF}$ once more with this in mind. Xenon will not give fluorine an electron at this price. May it share?
+**The last row.** Nobody is wrong. You asked: "Is there a crystal of $\ce{H+}$ and $\ce{Cl-}$ ions?" and the answer is no, by 442 kJ/mol. The gas answers another question: "Can hydrogen and chlorine bind?" They can. They share a pair of electrons, and no proton has to be paid for. This is what the verdict "no salt" means each time. It strikes out a *way to bind*, and not the partners. Read the row of $\ce{XeF}$ once more with this in mind. Xenon will not give fluorine an electron at this price. May it share?
 
 ## What the judge has not seen {#sec:cyc-what-judge}
 

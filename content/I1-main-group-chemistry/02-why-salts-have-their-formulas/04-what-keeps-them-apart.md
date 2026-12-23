@@ -77,7 +77,7 @@ It is a custom to take the mean of the two ions: for $\ce{NaCl}$ it is $(7 + 9)/
 
 ## Thirteen salts on one line {#sec:cyc-test-the-model}
 
-One good result can be luck. @fig:cyc-ladder-against-balls compares the two numbers for thirteen salts of lithium, sodium, potassium and rubidium. The ladder comes from heat and light. The estimate comes from X-rays and charges. Neither knows of the other.
+One good result can be luck. @fig:cyc-ladder-against-balls compares the two numbers for thirteen salts of lithium, sodium, potassium and rubidium. The ladder comes from heat and light. The estimate comes from X-rays and charges. Neither knows of the other. The table has ten of the thirteen, without those of rubidium.
 
 ::: figure fig:cyc-ladder-against-balls {fig=i1-02-ladder-against-balls width=0.9}
 The lattice enthalpy from the ladder against the estimate of Born and Landé. On the thin line both would be equal. All points lie a little to one side of it. Data: [@wagman1982; @swanson1953; @swanson1953a; @swanson1954; @swanson1955; @swanson1957].
@@ -98,10 +98,10 @@ The lattice enthalpy from the ladder against the estimate of Born and Landé. On
 
 The points stand in a row, and that is a strong sign. These crystals are held by charges, in the main. If an ion of salt were half an ion, with half a charge, the pull would be a quarter of what we compute.
 
-But look at the last column too. Every salt is short by 3 to 6 percent, and always on the same side. Such a one-sided error is not chance. Something small is missing that also pulls. Part of it is known: all clouds lean together a little, as in @sec:clouds-that-lean, and our formula has no term for this. And an energy at rest is not the same as an enthalpy at 25 °C. For salt this last difference is only about 2 kJ/mol.
+But look at the last column too. Every salt is short by 3 to 6 percent, and always on the same side. Such a one-sided error is not chance. Something small is missing that also pulls. Part of it is known: all clouds lean together a little, as in @sec:clouds-that-lean, and our formula has no term for this. And an energy at rest is not the same as an enthalpy at 25 °C. For salt this last difference is only a few kJ/mol.
 
 ::: remark rem:cyc-ladder-backwards (A step that only a crystal can measure)
-You can also run the machine backwards. If you trust the estimate for the crystal, the ladder gives you a step that nobody can measure. Two electrons on one oxygen atom are such a case: the free ion $\ce{O^2-}$ throws one of them out (@sec:pul-second-electron). For $\ce{MgO}$, $\ce{CaO}$ and $\ce{SrO}$ the estimate and the ladder together put the free $\ce{O^2-}$ at 1002, 972 and 939 kJ/mol above oxygen gas. Taking the ion $\ce{O-}$ from 102 up to there costs about 840 to 900. The published values that P1 quotes are 744 and 844. Our result is less sure than its three digits look: with an exponent larger by 2 it moves by more than 100.
+You can also run the machine backwards. If you trust the estimate for the crystal, the ladder gives you a step that nobody can measure. Two electrons on one oxygen atom are such a case: the free ion $\ce{O^2-}$ throws one of them out (@sec:pul-second-electron). For $\ce{MgO}$, $\ce{CaO}$ and $\ce{SrO}$ the estimate and the ladder together put the free $\ce{O^2-}$ at 1002, 972 and 939 kJ/mol above oxygen gas. Taking the ion $\ce{O-}$ from 102 up to there costs about 840 to 900. The published values that P1 quotes are 744 and 844. Our result is less sure than its three digits look: with an exponent larger by 2 it moves by 80 to 150.
 :::
 
 ::: figure fig:cyc-check-slope-zero {fig=i1-02-check-slope-zero width=0.8}

@@ -49,7 +49,7 @@ Now a block with one $+$ and one $-$ in it, at the distance $a$ from each other.
 $$ \frac1R - \frac1{R+a} \approx \frac{a}{R^2}. $$
 This is smaller than $1/R$ by the factor $a/R$. And if beside this block stands another one with the order turned round, even this difference is nearly cancelled by the next, and the rest goes with $a^2/R^3$.
 
-The number of blocks at the distance $R$ grows with $R^2$. With charged blocks the total per shell grows with $R^2 \times 1/R = R$, and it runs away. With neutral blocks that cancel so well, each shell adds less than the one before.
+The number of blocks at the distance $R$ grows with $R^2$. With charged blocks the total per shell grows with $R^2 \times 1/R = R$, and it runs away. With neutral blocks it goes with $R^2 \times a^2/R^3 = a^2/R$, so each shell adds less than the one before. That is not yet enough, since $1 + \tfrac12 + \tfrac13 + \dots$ grows without end. But the cube looks the same from its six sides. What the blocks on one pair of sides add, those on the others take away, and what is left falls off much faster.
 :::
 
 There is a lesson in this that goes beyond salt. The sum has infinitely many pulls and infinitely many pushes, and what comes out depends on the order in which you add them. Mathematics by itself does not choose the order. The thing on your table does: a grain of salt is neutral, whichever way you cut it.

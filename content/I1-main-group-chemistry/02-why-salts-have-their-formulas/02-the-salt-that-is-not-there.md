@@ -61,7 +61,7 @@ A reaction in which one substance gives two, one with more and one with less of 
 
 $\ce{NaCl2}$ fails at the first. $\ce{MgCl}$ passes the first and fails at the second. $\ce{NaCl}$ and $\ce{MgCl2}$ pass both.
 
-Nature agrees, and with a fine detail. In a hot gas there are no crystals. There the molecule $\ce{MgCl}$ exists, and the table lists it with −42 kJ/mol. When two such molecules meet a cold wall, the second test begins. In 2007 chemists held magnesium at +1 in a solid that could be kept, and they needed two large organic groups around it. The magnesium atoms stand there in pairs, with a bond between them [@green2007].
+Nature agrees, and with a fine detail. In a hot gas there are no crystals. There the molecule $\ce{MgCl}$ exists, and the table lists it with −42 kJ/mol. When two such molecules meet a cold wall, the second test begins. In 2007 chemists held magnesium at +1 in a solid that could be kept, and they needed a large organic group on each magnesium atom. The magnesium atoms stand there in pairs, with a bond between them [@green2007].
 
 ## The count stops at a wall {#sec:cyc-the-wall}
 
@@ -96,7 +96,7 @@ You have judged salts on paper that nobody can touch. That is a strong tool, so 
 
 *Other bonds.* We assumed ions. A formula that fails as a salt may exist as a molecule, as $\ce{MgCl}$ does in the hot gas. $\ce{HCl}$ is the best case, and it waits for you in the milestone of this chapter.
 
-*Pressure.* All of this is for the pressure of the air. In 2013 a group pressed salt together with more sodium or with more chlorine, at more than 200,000 times the pressure of the air. They first computed what should happen, and then they found it: $\ce{Na3Cl}$ and $\ce{NaCl3}$ [@zhang2013]. The authors write that such substances go against chemical intuition. At the bottom of our ocean of air, $\ce{NaCl}$ is the only one.
+*Pressure.* All of this is for the pressure of the air. In 2013 a group computed that from about 200,000 times the pressure of the air on salt should not be the only one. Then they pressed salt together with more sodium or with more chlorine, at more than 500,000 times, and found two of the new solids: $\ce{Na3Cl}$ and $\ce{NaCl3}$ [@zhang2013]. The authors write that such substances go against chemical intuition. At the bottom of our ocean of air, $\ce{NaCl}$ is the only one.
 
 ::: figure fig:cyc-check-exists-or-not {fig=i1-02-check-exists-or-not width=0.9}
 For the check: four formulas with the enthalpy of their ions and with a lattice on loan. All numbers in kJ/mol.

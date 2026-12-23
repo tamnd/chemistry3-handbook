@@ -107,7 +107,7 @@ Three chlorides on one scale. For caesium the way up is shorter and the way down
 Now read the ladder of salt for its story. Three steps cost, together 731 kJ/mol. The atom of chlorine takes the electron and pays back 355 of them. If the story ended here, sodium would never burn in chlorine. What makes it happen is the last step.
 
 ::: misconception mis:cyc-breaking-gives (A crystal gives energy when it breaks)
-*"The lattice energy is stored in the crystal. When the crystal breaks, it comes out."* The words *lattice energy* invite this thought. The belief that a broken bond gives energy is old and strong. In one survey more than 600 students of biology and medicine were asked, and the title of the paper calls the idea "persistent" [@galley2004]. In another study 250 students were followed through a whole course on energy and bonds [@barker2000].
+*"The lattice energy is stored in the crystal. When the crystal breaks, it comes out."* The words *lattice energy* invite this thought. The belief that a broken bond gives energy is old and strong. In one survey more than 600 students of biochemistry and physiology were asked, and the title of the paper calls the idea "persistent" [@galley2004]. In another study 250 students were followed through a whole course on energy and bonds [@barker2000].
 
 Go back to the ladder of @sec:cyc-five-steps, and look at @fig:cyc-breaking-costs. If the crystal gave 787 kJ when it broke, then the free ions would lie *below* the crystal. Each grain of salt would fly apart into ions by itself. The salt stays in its shaker, so the ions lie above. The energy comes out when the crystal *forms*. The lattice enthalpy is not a store. It is a debt, and whoever asks for the free ions must pay it.
 :::

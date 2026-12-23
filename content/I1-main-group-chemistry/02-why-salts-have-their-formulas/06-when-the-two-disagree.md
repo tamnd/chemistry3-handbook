@@ -10,7 +10,7 @@ Every beginner in the laboratory learns that they are not alike. A spoon of salt
 
 Build both numbers for silver chloride. The ladder gives
 $$ 1021.73 - 233.13 + 127.07 = \qty{915.7}{kJ/mol}. $$
-The estimate of Born and Landé, with $r_0 = \qty{277.5}{pm}$ and the exponent 9.5, gives 783. The gap is 133 kJ/mol. For $\ce{NaCl}$ it was 34.
+The estimate of Born and Landé, with $r_0 = \qty{277.5}{pm}$ and the exponent 9.5, gives 783. (By custom silver counts here like krypton, with 10, copper(I) like argon and thallium like xenon.) The gap is 133 kJ/mol. For $\ce{NaCl}$ it was 34.
 
 @fig:cyc-silver-does-not-fit shows the gap for more salts. The alkali metals make a low row. Silver, thallium and copper stand far above it.
 

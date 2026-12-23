@@ -21,7 +21,7 @@ All that the short formula asks for. For CaCl₂: three ions, the charges 2 and 
 ::: model mod:cyc-kapustinskii (The short formula of Kapustinskii) {lean="none: a fit to measured crystals, not a law"}
 A formula unit has $\nu$ ions with the charges $z_+$ and $z_-$, and $r$ is the sum of the sizes of the two ions. Then
 $$ E_\mathrm{latt} \approx \qty{121380}{kJ.pm/mol} \times \frac{\nu\,\lvert z_+z_-\rvert}{r}\left(1 - \frac{\qty{34.5}{pm}}{r}\right). $$ {#eq:cyc-kapustinskii}
-It is a fit. For the salts of lithium to rubidium it comes out 4 to 5 percent too small, and for those of caesium 8 percent. For the halides of magnesium to barium it is right within 2 percent.
+It is a fit. For the salts of lithium to rubidium it comes out 2 to 5 percent too small, and for those of caesium 8 percent. For the fluorides and chlorides of magnesium to barium it is right within 2 percent.
 :::
 
 The constant is no mystery. It is $C$ times one half of the Madelung constant of rock salt: $138{,}935 \times 0.874 = 121{,}400$. So the formula treats every crystal as if it were rock salt. The 34.5 pm stand for the push. For salt $34.5/282$ is 0.122, as if $n$ were 8.2.
@@ -40,7 +40,7 @@ X-rays measure distances from nucleus to nucleus, not sizes. P1 showed that the 
 
 Do such numbers mean anything? Test them where they were not used. For $\ce{NaBr}$ they foretell $99 + 196 = 295$ pm, and 298.9 is measured. For $\ce{RbI}$ it is 368 against 367. Good.
 
-For $\ce{LiCl}$ they foretell 248, and the crystal has 257. That is a miss of 9 pm, the largest of all. @fig:cyc-chlorides-touch shows why. The lithium ion is so small that the chloride ions touch *each other* before they touch it. It rattles in its hole. But then the distance between two chlorides must be twice the size of $\ce{Cl-}$. In $\ce{LiCl}$ it is $\sqrt2 \times 257.0 = \qty{363}{pm}$, and half of this is 182 pm. Our table says 180. Two different ways lead to nearly the same size, and that is the best proof that the idea of a size has some truth in it.
+For $\ce{LiCl}$ they foretell 248, and the crystal has 257. That is a miss of 9 pm, the largest in our table. @fig:cyc-chlorides-touch shows why. The lithium ion is so small that the chloride ions touch *each other* before they touch it. It rattles in its hole. But then the distance between two chlorides must be twice the size of $\ce{Cl-}$. In $\ce{LiCl}$ it is $\sqrt2 \times 257.0 = \qty{363}{pm}$, and half of this is 182 pm. Our table says 180. Two different ways lead to nearly the same size, and that is the best proof that the idea of a size has some truth in it.
 
 ::: figure fig:cyc-chlorides-touch {fig=i1-02-chlorides-touch width=1}
 One layer of KCl and one of LiCl, to scale. In KCl unlike ions touch. In LiCl the chlorides touch each other, and the lithium ion has room to spare.
