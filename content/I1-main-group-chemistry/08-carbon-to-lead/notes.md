@@ -9,7 +9,7 @@ The lead in this chapter has a longer past than petrol. Layers of old ice in Gre
 
 The cage of sixty atoms was found in 1985 by people who asked about stars. They wanted to know which chains of carbon can form near a hot star, and one number stood out: sixty [@nobelfullerene1996]. The pattern was not new to everybody. A football has it, and so had a dome that the architect Buckminster Fuller built for a world exhibition in Montreal in 1967. He gave the molecule its name without knowing it.
 
-Of the older history we say little, since we did not open the old papers. For the first pictures of silicates from X-rays, for the first gray tin and for the burning of diamonds you will find dates in many books. We have not checked them, so they are not here.
+Of the older history we say little, since we did not open the old papers. For the first pictures of silicates from X-rays, for the first grey tin and for the burning of diamonds you will find dates in many books. We have not checked them, so they are not here.
 :::
 
 ## For teachers

@@ -163,7 +163,7 @@ Strike out "food-safe", and the sentence about the port too. A number to print w
 :::
 
 ::: solution exr:sil-food-safe-crystal
-"24 % PbO" says what is *in* the glass. What matters is what comes *out*, how fast, and into what. In four months the port took up 20 to 60 times what it had before. That is a rise to 2 to 5 mg in one litre. No food law calls this safe, so "food-safe" goes, and "for years" is the worst part of the label: it asks the reader to do what the measurement warns of.
+"24 % PbO" says what is *in* the glass. What matters is what comes *out*, how fast, and into what. In four months the port took up 20 to 60 times what it had before. That is a rise to 2 to 5 mg in one litre. A small glass of 0.1 L then has 200 to 500 µg, and further down you see how that compares with 8.8 µg a day. So "food-safe" goes, and "for years" is the worst part of the label: it asks the reader to do what the measurement warns of.
 
 One glass of wine is not the same thing. In four hours the wine rose from 33 to 99 µg/L, so 0.2 L took up 13 µg. That is small beside the decanter. It is not nothing: the FDA counts with 8.8 µg a day for a woman who may become pregnant [@fdalead2026]. An honest label: "Contains 24 % lead oxide. Lead goes into the drink, more with time. Do not keep drinks in it. Not for children and not in pregnancy."
 :::
@@ -175,9 +175,9 @@ In every month of the curve that lies below 13 °C, and that is all of them. Fas
 ::: solution exr:sil-tin-in-a-hut
 The warmest month in the figure has −4 °C. White tin is the higher solid all year long. The curve lies between −30 and −40 °C from May to September, where the change is fastest [@calcetinpest2026].
 
-White tin: $1000/7.288 = \qty{137.2}{cm^3}$. Gray tin: $1000/5.772 = \qty{173.3}{cm^3}$. The difference is 36 cm³, about two table spoons.
+White tin: $1000/7.288 = \qty{137.2}{cm^3}$. Grey tin: $1000/5.772 = \qty{173.3}{cm^3}$. The difference is 36 cm³, about two table spoons.
 
-Unchanged after a year is possible. The change needs a first grain of gray tin, and this can take months or years. A trace of bismuth or lead makes it take longer still. "Can turn" is a statement about $\Delta G$. "Has turned" is a statement about the hut.
+Unchanged after a year is possible. The change needs a first grain of grey tin, and this can take months or years. A trace of bismuth or lead makes it take longer still. "Can turn" is a statement about $\Delta G$. "Has turned" is a statement about the hut.
 :::
 
 ::: answer exr:sil-two-pipes

@@ -2,7 +2,7 @@
 title: One element, many faces
 ---
 
-A jeweller sells you a stone that cuts glass. A shop around the corner sells you a pencil that leaves a mark on paper when you barely touch it. Both are carbon and nothing else. Burn a gram of each, and you get the same mass of the same gas. How can one element be the hardest stone on the counter and the softest?
+A jeweller sells you a stone that cuts glass. A shop around the corner sells you a pencil that leaves a mark on paper when you barely touch it. Both are carbon and nothing else. A gram of each, burnt with enough oxygen, gives the same mass of the same gas. How can one element be the hardest stone on the counter and the softest?
 
 ## Atoms that hold their own kind {#sec:sil-own-kind}
 
@@ -12,7 +12,7 @@ All these solids exist because carbon atoms hold other carbon atoms well. You me
 **Catenation** is the ability of an element to bind its own atoms to each other in chains, rings, sheets or frames.
 :::
 
-Go down the group and ask each element what it pays for one bond to its own kind. From the heats of its hydrides you get the prices of @fig:sil-own-bond. Carbon has 331 kJ/mol, silicon 199, germanium 162. For tin we take the gray solid that you will meet in Section 8.5, where each atom has four bonds, and get 152.
+Go down the group and ask each element what it pays for one bond to its own kind. From the heats of its hydrides you get the prices of @fig:sil-own-bond. Carbon has 331 kJ/mol, silicon 199, germanium 162. For tin we take the grey solid that you will meet in @sec:sil-two-tins, where each atom has four bonds, and get 152.
 
 ::: figure fig:sil-own-bond {fig=i1-08-own-bond width=0.85}
 The mean price of a bond between two equal atoms. Carbon, silicon and germanium: from $\ce{C2H6}$, $\ce{Si2H6}$ and $\ce{Ge2H6}$. Tin: from the solid. Beside it, for carbon and silicon, the bond to oxygen. Data: [@wagman1968].
@@ -22,7 +22,7 @@ The steps get smaller, but the pale bars matter more. For carbon the bond to its
 
 ## Sticks, sheets and balls {#sec:sil-faces}
 
-Give carbon only carbon, and the question of Section 8.1 comes back. Four single bonds, or fewer partners with more electrons between them? This time both ways pay almost the same. That is why carbon has more than one face.
+Give carbon only carbon, and the question of @sec:sil-four-prices comes back. Four single bonds, or fewer partners with more electrons between them? This time both ways pay almost the same. That is why carbon has more than one face.
 
 *Diamond* takes four single bonds. Each atom has four neighbours at 154.5 pm, at the corners of a tetrahedron. All bonds are alike, and they run through the whole stone. To scratch it you must break them.
 
@@ -58,7 +58,7 @@ Put the three words in a row. *Isotopes* have different nuclei. *Isomers* are di
 
 ## Why your diamond stays {#sec:sil-diamond-stays}
 
-Which face lies lowest? P2 gave you the answer with a surprise in it. Graphite is lower, by 2.90 kJ/mol (@ex:why-diamond). A diamond on a finger sits one step above the lead of a pencil, and still it does not come down. @fig:sil-diamond-uphill shows why. The step down is tiny. The hill before it is not. To reach graphite, atoms must let go of neighbours, and to take a mole of graphite fully apart into atoms costs 717 kJ.
+Which face lies lowest? P2 gave you the answer with a surprise in it. Graphite is lower, by 2.90 kJ/mol (@ex:why-diamond). A diamond on a finger sits one step above the graphite of a pencil, and still it does not come down. @fig:sil-diamond-uphill shows why. The step down is tiny. The hill before it is not. To reach graphite, atoms must let go of neighbours, and to take a mole of graphite fully apart into atoms costs 717 kJ.
 
 ::: figure fig:sil-diamond-uphill {fig=i1-08-diamond-is-uphill width=0.95}
 Diamond, graphite and free atoms on one scale, in kJ/mol. The step of 2.9 is as thin as the line that shows it. The height of the hill between the two solids is not known to us, so it is drawn with a broken line.

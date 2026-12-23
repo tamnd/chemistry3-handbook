@@ -24,7 +24,7 @@ Why two? The two electrons that stay are s electrons, close to a heavy nucleus. 
 
 ## What people liked about it {#sec:sil-lead-use}
 
-Now the other side of the story. Lead is soft enough to bend by hand, and damp air covers it with a skin of oxide and carbonate that protects the rest [@atsdrlead2020]. So it makes pipes that are easy to lay and that last. Its Latin name, *plumbum*, still sits in the word *plumber*. Its carbonate is the white of old paints. Its oxide makes glazes and glasses that melt early: the lead glass of @fig:sil-soften is as soft at 613 °C as window glass at 729. And from the early 1920s oil companies mixed a compound with four ethyl groups, tetraethyl lead, into petrol, for engines that knock less [@epa1996].
+Now the other side of the story. Lead is soft enough to bend by hand, and damp air covers it with a skin of oxide and carbonate that protects the rest [@atsdrlead2020]. So it makes pipes that are easy to lay and that last. Its Latin name, *plumbum*, still sits in the word *plumber*. Its carbonate is the white of old paints. Its oxide makes glazes and glasses that melt early: the lead glass of @fig:sil-soften is as soft at 613 °C as window glass at 729, both read from the fitted curves. And from the early 1920s oil companies mixed a compound with four ethyl groups, tetraethyl lead, into petrol, for engines that knock less [@epa1996].
 
 ::: figure fig:sil-ways-in {fig=i1-08-lead-in-roman-and-modern width=1}
 Four uses and the way from each into a body. Water and food carry it from pipes and glazes, dust from paint, air and dust from petrol.
@@ -64,7 +64,7 @@ Lead in the blood of children of 1 to 5 years in the United States. The dark lin
 
 The child in the middle had 15 µg in a decilitre around 1978 and 0.6 around 2018. That is 25 times less. Today the health offices are asked to act at 3.5 [@epaleadwater2026]. Around 1978 half of all children had more than four times that amount. More than 170 million people who lived in that country in 2015 had over 5 µg in a decilitre when they were small [@mcfarland2022].
 
-Petrol did not do it alone, and the curve does not prove that it did. In the same years solder with lead left the cans of food, and paint with lead left the shops [@fdalead2026; @atsdrlead2020]. You take the curve apart in Section 8.8.
+Petrol did not do it alone, and the curve does not prove that it did. In the same years solder with lead left the cans of food, and paint with lead left the shops [@fdalead2026; @atsdrlead2020]. You take the curve apart in @sec:sil-law-lab.
 
 ## An old wall {#sec:sil-lead-wall}
 

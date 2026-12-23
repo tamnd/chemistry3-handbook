@@ -10,7 +10,7 @@ Breathe out. Some of what leaves your lungs is carbon dioxide, $\ce{CO2}$, a gas
 
 Put the two formulas beside each other. One atom from group 14, two of oxygen. Carbon and silicon stand one above the other in the table, both with four outer electrons. On paper the two oxides look like twins. Why is one in your breath and the other under your feet?
 
-This chapter goes down one column. It begins with a gas and a rock, and it passes diamonds, clay, windows and tin cans on its way. It ends with a soft grey metal that was once added to petrol, and that turned up in the blood of the children who lived beside the roads. Six elements would be too many stories if each stood by itself. One question holds them together: *how does an atom with four outer electrons spend them?* Carbon, silicon and lead give three different answers.
+This chapter goes down one column. It begins with a gas and a rock, and it passes diamonds, clay, windows and tin cans on its way. It ends with a soft grey metal that was once added to petrol, and that turned up in the blood of the children who lived beside the roads. Five elements would be too many stories if each stood by itself. One question holds them together: *how does an atom with four outer electrons spend them?* Carbon, silicon and lead give three different answers.
 
 ## Goals
 

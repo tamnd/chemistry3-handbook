@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-Prices of bonds are in Sections 8.1 and 8.2, the rule of the corners is @law:sil-corners. Molar masses in g/mol: C 12.011, O 15.999, Si 28.086, Sn 118.71, Pb 207.2.
+Prices of bonds are in @sec:sil-four-prices and @sec:sil-own-kind, the rule of the corners is @law:sil-corners. Molar masses in g/mol: C 12.011, O 15.999, Si 28.086, Sn 118.71, Pb 207.2.
 
 ## First steps
 
@@ -51,7 +51,7 @@ A stone in a ring has 0.20 g of diamond. From diamond to graphite $\Delta H$ is 
 :::
 
 ::: exercise exr:sil-diamond-from-its-cell {level=2 kind=computation}
-The cell of diamond is a cube with an edge of 356.7 pm, and it holds eight atoms [@swanson1953]. Compute the density. Gray tin has the same pattern, with an edge of 648.9 pm. Compute its density too. A jeweller weighs a stone and measures its volume. Could a density of 2.65 g/cm³ belong to a diamond?
+The cell of diamond is a cube with an edge of 356.7 pm, and it holds eight atoms [@swanson1953]. Compute the density. Grey tin has the same pattern, with an edge of 648.9 pm. Compute its density too. A jeweller weighs a stone and measures its volume. Could a density of 2.65 g/cm³ belong to a diamond?
 :::
 
 ::: exercise exr:sil-glass-with-lead {level=2 kind=computation}
@@ -67,7 +67,7 @@ Chips of old paint have been found with 1 to 5 mg of lead on each square centime
 :::
 
 ::: exercise exr:sil-tin-in-a-hut {level=2 kind=data}
-@fig:sil-problem-hut has the temperature in a hut in the far south that nobody heats, for one year. In the hut stands 1.00 kg of pure tin. In which months can gray tin grow? In which is it likely to grow fastest? If all of it turned, how much more room would it take? And why might you find the tin unchanged after a year?
+@fig:sil-problem-hut has the temperature in a hut in the far south that nobody heats, for one year. In the hut stands 1.00 kg of pure tin. In which months can grey tin grow? In which is it likely to grow fastest? If all of it turned, how much more room would it take? And why might you find the tin unchanged after a year?
 :::
 
 ::: figure fig:sil-problem-hut {fig=i1-08-problem-tin-in-antarctica width=0.9}

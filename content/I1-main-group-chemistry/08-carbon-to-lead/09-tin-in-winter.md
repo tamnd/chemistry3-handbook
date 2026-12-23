@@ -2,7 +2,7 @@
 title: Tin in winter
 ---
 
-In Section 8.5 we got 9 °C from the table and 13 °C from people who watched the metal. Is a table that misses by four degrees a bad table? Shake it and see.
+In @sec:sil-tin-balance we got 9 °C from the table and 13 °C from people who watched the metal. Is a table that misses by four degrees a bad table? Shake it and see.
 
 ## One quotient, four numbers {#sec:sil-winter}
 
@@ -10,7 +10,7 @@ In Section 8.5 we got 9 °C from the table and 13 °C from people who watched th
 
 You need a pencil, a calculator and half an hour. The table of heats and entropies gives these four numbers [@wagman1968]:
 
-| At 25 °C, for one mole | White tin | Gray tin |
+| At 25 °C, for one mole | White tin | Grey tin |
 | --- | --: | --: |
 | heat of formation (kcal) | 0 | −0.50 |
 | entropy (cal/K) | 12.32 | 10.55 |
@@ -22,7 +22,7 @@ One calorie is 4.184 J.
 3. *Shake the difference of entropies* by 5 percent, up and down.
 4. *Guess first:* now only the entropy of white tin is wrong, by 1 percent. Is this less bad than 5 percent of the difference, or worse? Then compute.
 5. *Turn it round.* People saw the balance at 13.2 °C [@calcetinpest2026]. Keep $\Delta S$ and find the $\Delta H$ that belongs to it, in J/mol and in kcal/mol. Does it round to the number of the table?
-6. *Go down.* Compute $\Delta G$ of the way from white to gray at 13.2, 0, −30 and −40 °C. Where is the push largest? Is gray tin fastest there? Why do we need a second reason?
+6. *Go down.* Compute $\Delta G$ of the way from white to grey at 13.2, 0, −30 and −40 °C. Where is the push largest? Is grey tin fastest there? Why do we need a second reason?
 
 :::
 

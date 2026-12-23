@@ -10,7 +10,7 @@ Group 14 from top to bottom. For each element: what it does with its own kind, w
 
 1. *How far do the bonds reach?* Compare two double bonds with four single ones. Carbon pays more for the double bond and makes a molecule. Silicon pays more for four single bonds and makes a frame (@ex:sil-two-bills). You can do this for any oxide $\ce{EO2}$ whose prices you know.
 2. *Does it hold its own kind?* Carbon does, so strongly that one element has many faces. Below it the bond to an equal atom gets weak and the bond to oxygen stays strong (@def:sil-catenation).
-3. *Which solid lies lower, and does it matter?* Graphite is lower than diamond, and gray tin is lower than white tin in the cold. In both cases a hill stands in the way, and a balance of energies says nothing about how long you wait (@sec:sil-diamond-stays, @sec:sil-slow-tin).
+3. *Which solid lies lower, and does it matter?* Graphite is lower than diamond, and grey tin is lower than white tin in the cold. In both cases a hill stands in the way, and a balance of energies says nothing about how long you wait (@sec:sil-diamond-stays, @sec:sil-slow-tin).
 4. *How many corners are shared?* The count gives you the formula, the charge and the shape of a silicate (@law:sil-corners). Glass keeps the tetrahedra and loses the order.
 5. *Two or four?* Silicon stays at +4. Lead stops at +2, for the last two electrons pay too little (@ex:sil-lead-two-or-four).
 

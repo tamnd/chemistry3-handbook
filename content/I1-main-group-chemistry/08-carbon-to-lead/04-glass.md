@@ -38,7 +38,7 @@ $$ \frac{N(\ce{O})}{N(\ce{Si})} = \frac{2\times1.173 + 0.429}{1.173} = 2.366. $$
 Now read @eq:sil-corners backwards. $s = 2\,(4 - 2.366) = 3.27$. A silicon atom of this glass shares 3.27 corners on average and has 0.73 of a corner cut.
 :::
 
-So window glass lies between a frame and a sheet. Out of every eleven tetrahedra three still have all four ties and eight have lost one, if no tetrahedron loses two. This is enough to change everything for the glass maker, as @fig:sil-soften shows. The glass of @ex:sil-window is soft enough to sag under its own weight at 724 °C [@napolitano1964]. That is 900 degrees below the melting point of quartz.
+So window glass lies between a frame and a sheet. Out of every eleven tetrahedra three still have all four ties and eight have lost one, if no tetrahedron loses two. This is enough to change everything for the glass maker, as @fig:sil-soften shows. The glass of @ex:sil-window is soft enough to sag under its own weight at 724 °C [@napolitano1964]. That is almost 900 degrees below the melting point of quartz. The fitted curve in the figure has the same softness at 729 °C, and we use this number when we compare two curves.
 
 ::: figure fig:sil-soften {fig=i1-08-make-a-glass-less-hot width=1}
 How stiff three glasses are over the temperature. The viscosity $\eta$ says how hard it is to make a liquid flow, and each step of the scale is a factor of 1000. The curves are formulas that were fitted to measurements. Data: [@napolitano1974; @srm717a].
@@ -46,7 +46,7 @@ How stiff three glasses are over the temperature. The viscosity $\eta$ says how 
 
 With soda and nothing else you would get a glass that water dissolves. The sodium ions leave, and the ends of the frame follow. Calcium has two charges and holds two ends at once, so lime goes in too. The recipe of windows and bottles is thus a compromise with three partners: sand for the frame, soda to cut it, and lime to keep the rain out.
 
-Lead oxide cuts the frame as well, and it makes the glass heavy and full of sparkle. A glass with 45 percent $\ce{PbO}$ reaches the same softness more than 110 degrees lower [@napolitano1974]. Remember it when you come to Section 8.6.
+Lead oxide cuts the frame as well, and it makes the glass heavy and full of sparkle. A glass with 45 percent $\ce{PbO}$ reaches the same softness more than 110 degrees lower [@napolitano1974]. Remember it when you come to @sec:sil-lead-use.
 
 ## Is a window a slow liquid? {#sec:sil-flow}
 
@@ -71,7 +71,7 @@ To get one percent shorter, the strip needs $0.01/(8.2\times10^{-21}) = 1.2\time
 And we chose the smaller of the two values. In 800 years the strip becomes shorter by two parts in ten thousand million. On a pane of one metre that is about the size of one atom. The group from 2018 made a more careful sum for glass that runs down a wall, and got at most one nanometre in a thousand million years [@gulbiten2018].
 
 ::: figure fig:sil-window {fig=i1-08-window-thickness width=0.95}
-The time that the strip of @mod:sil-pane needs for one percent, for each viscosity. For flow within the 800 years of a church, the glass would have to be at about 480 °C.
+The time that the strip of @mod:sil-pane needs for one percent, for each viscosity. For flow within the 800 years of a church, the glass would have to be at about 480 °C. This temperature comes from the fitted curve of @fig:sil-soften, a little below the range of its measurements.
 :::
 
 ::: misconception mis:sil-liquid (Glass is a slow liquid)

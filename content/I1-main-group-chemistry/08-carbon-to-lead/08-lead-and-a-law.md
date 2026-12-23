@@ -48,7 +48,7 @@ And these are the rules, with the years:
    a. The ban of 1996 brought the lead in the blood down.
    b. Most of the fall came while the lead in petrol was going down.
    c. Petrol was the only cause of the fall.
-   d. In 1984 the middle was near 8 µg/dL.
+   d. In 1984 the middle was near 9 µg/dL.
    e. In 2017 to 2020 no child had more than 3.5 µg/dL.
    f. From 2014 to 2016 things got worse for the children with the most lead.
 7. *Ask.* Which one further table would you want, if you had to show that the petrol did it?
@@ -70,7 +70,7 @@ The page as you may have drawn it. The six upright lines are the years of the ru
 - *a. Speaks against it.* Six sevenths of the fall lie before 1996. A cause does not come after its effect. The ban closed a door through which almost nobody still walked.
 - *b. The page shows it.* The petrol of 1986 had about one twenty-fifth of the lead of 1973, and the steep part of the curve lies in just these years. But "while" is not "because".
 - *c. Cannot say.* Paint and cans changed in the same years. A list of causes needs other data.
-- *d. Cannot say.* There is no point between 1980 and 1988. Eight lies on the straight line of your ruler, and the ruler has not taken any blood.
+- *d. Cannot say.* There is no point between 1980 and 1988. Nine lies on the straight line of your ruler, and the ruler has not taken any blood.
 - *e. Cannot say, and it is most likely false.* The table says that 95 of 100 children had less than 2.1. It is silent about the other five.
 - *f. Cannot say.* The high value went from 2.24 to 2.76 and back to 2.1. It hangs on a few children, and other children would have given another number. One step up is no trend.
 

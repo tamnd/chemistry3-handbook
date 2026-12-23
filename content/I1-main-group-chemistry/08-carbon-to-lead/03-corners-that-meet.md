@@ -2,13 +2,13 @@
 title: Corners that meet
 ---
 
-Of every 100 grams of the rocks of the Earth, 46.6 are oxygen. Of the rocks that once were molten, 28.5 are silicon [@hem1985]. Count atoms and not grams, and there are nearly three oxygens for each silicon. That is more than the two of quartz. So most rock is not quartz. What does silicon do with the oxygen that is left over?
+In 100 grams of the outer rocks of the Earth, 46.6 are oxygen. For silicon the same table has 28.5, though only for rocks that once were molten [@hem1985]. So the two do not have exactly the same base, but they are near enough to count with. Count atoms and not grams, and there are nearly three oxygens for each silicon. That is more than the two of quartz. So most rock is not quartz. What does silicon do with the oxygen that is left over?
 
 Emerald, talc, clay, asbestos, the grey flakes in granite: all of them have silicon and oxygen, and their formulas look like a bad joke. $\ce{Be3Al2Si6O18}$. $\ce{Mg3Si4O10(OH)2}$. Nobody can learn these by heart. You will not have to. One small shape is behind all of them, and one small rule.
 
 ## One tetrahedron {#sec:sil-one-tetrahedron}
 
-The shape comes from Section 8.1. Silicon holds four oxygen atoms with four single bonds, and the four sit at the corners of a tetrahedron.
+The shape comes from @sec:sil-four-prices. Silicon holds four oxygen atoms with four single bonds, and the four sit at the corners of a tetrahedron.
 
 Now cut one out, with its four corners. Count electrons as if every bond gave both of them to oxygen, as you do for an oxidation number. Silicon has +4, and each oxygen has −2. This gives $4 - 4\times2 = -4$. The free tetrahedron is the ion $\ce{SiO4^4-}$. Such ions need partners with a positive charge, for example two $\ce{Mg^2+}$ in the green mineral forsterite, $\ce{Mg2SiO4}$ [@handbookforsterite].
 
