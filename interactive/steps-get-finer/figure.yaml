@@ -1,0 +1,39 @@
+# P3, chapter 4. One mole of a thin gas at 25 °C between 2 bar and 1 bar, in N equal steps of the pressure. The still picture is figs/P3/p3-04-steps-get-finer.py.
+inputs:
+  - key: n
+    label: {en: "Number of steps", vi: "Số bước"}
+    min: 1
+    max: 50
+    step: 1
+    start: 4
+readout:
+  - key: out
+    label: {en: "Work out, J", vi: "Công lấy ra, J"}
+    digits: 0
+  - key: back
+    label: {en: "Work for the way back, J", vi: "Công cho đường về, J"}
+    digits: 0
+  - key: gap
+    label: {en: "Lost on both ways together, J", vi: "Mất trên cả hai chiều, J"}
+    digits: 0
+say:
+  one:
+    en: "One jump. The way back costs twice what the way out gave."
+    vi: "Một bước nhảy. Đường về tốn gấp đôi công mà đường đi cho ra."
+  few:
+    en: "Double the number of steps and look at the loss."
+    vi: "Hãy tăng gấp đôi số bước rồi xem phần mất."
+  many:
+    en: "The two works come close to 1718 J from two sides. At which number of steps would the loss be zero?"
+    vi: "Hai công tiến gần 1718 J từ hai phía. Với bao nhiêu bước thì phần mất bằng không?"
+# By hand: RT = 2478.957 J. In one step the gas pushes against 1 bar over half of its final volume: RT/2 out, and RT back. In two steps: RT/6 + RT/3 ... = 0.58333 RT out, 0.83333 RT back.
+# The loss is RT/2 divided by the number of steps.
+checks:
+  - in: {n: 1}
+    out: {out: 1239.4785147784, back: 2478.9570295567, gap: 1239.4785147784, say: one}
+  - in: {n: 2}
+    out: {out: 1446.0582672414, back: 2065.7975246306, gap: 619.7392573892, say: few}
+  - in: {n: 4}
+    out: {out: 1572.9572580401, back: 1882.8268867347, gap: 309.8696286946, say: few}
+  - in: {n: 50}
+    out: {out: 1705.9492614464, back: 1730.7388317419, gap: 24.7895702956, say: many}

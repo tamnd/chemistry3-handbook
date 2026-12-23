@@ -11,7 +11,7 @@ COLOURS = "real"
 
 @figure("f4-11-answer-tartaric-two-ways", size=(WIDE, 2.0), aspect="auto", kind="structure",
         alt="Left, a cross with COOH above and below, the upper OH at the right and the lower OH at the left. Right, a zigzag of four carbon atoms "
-            "with an OH on each of the two in the middle, one on a full and one on a broken wedge. Both show (2R,3R)-tartaric acid.")
+            "with an OH on each of the two in the middle, both on a broken wedge. Both show (2R,3R)-tartaric acid.")
 def tartaric_two_ways(c):
     page(c, WIDE, 2.0)
     ways = ("right", "left")

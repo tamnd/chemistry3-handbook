@@ -1,0 +1,18 @@
+id: iodomethane
+name: iodomethane
+formula: CH3I
+charge: 0
+smiles: "CI"
+layout:
+  by: hand
+  xy:
+    - [0, 0]
+    - [1, 0]
+space:
+  source: "calculated: the places with the least energy with B3LYP/def2-SVPD, PySCF 2.15.1, data/O1/charges-o1"
+  xyz:
+    - [0, 0, 0]
+    - [2.1706, 0.0608, 0.0011]
+    - [-0.3309, -0.0641, 1.0406]
+    - [-0.3577, 0.919, -0.4731]
+    - [-0.3072, -0.8829, -0.568]

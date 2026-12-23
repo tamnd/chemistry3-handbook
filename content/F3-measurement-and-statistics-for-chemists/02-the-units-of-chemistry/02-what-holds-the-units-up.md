@@ -6,7 +6,11 @@ How heavy is a kilogram? For 130 years there was only one good answer: as heavy 
 
 That is a clear definition, and it has a strange side. Suppose that somebody touches the cylinder and leaves a trace of fat on it. Now it is heavier, but it cannot be, because it is the kilogram. So all the other things in the world have become lighter.
 
-This is not only a joke. Forty copies were made at about the same time, and countries took them home. In 1946, and again around 1990, the copies came back and were compared with the original. After a hundred years the typical copy was about 25 µg away from it [@sibrochure2019, Appendix 4]. Had the copies gained, or had the original lost? Nobody could say. There was no third thing to ask.
+This is not only a joke. Forty copies were made at about the same time, and countries took them home. In 1946, and again around 1990, the copies came back and were compared with the original. After a hundred years the typical copy was about 25 µg away from it [@sibrochure2019, Appendix 4]. Had the copies gained, or had the original lost? Nobody could say. There was no third thing to ask (@fig:usi-who-has-changed).
+
+::: figure fig:usi-who-has-changed {fig=f3-02-who-has-changed width=1}
+Two stories and one picture. On the left stand the original and a copy after a hundred years, first if the copy has gained, and then if the original has lost. The balance on the right shows the same in both cases. The change is drawn far too large.
+:::
 
 ## Fix the number, not the thing {#sec:usi-fix-the-number}
 
