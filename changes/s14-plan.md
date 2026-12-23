@@ -1,0 +1,2 @@
+- Added: The detailed plan of S14, "Bonding and Structure", the second high school volume: 12 chapters with their sections, worked numbers, figures, labs, problems and sources, and the milestone with ten formulas. Eight chapters can start at once.
+- Changed: S14 has a budget of 441 pages, counted from its sections. Its labs use clay, one thermometer, cooking oil and Epsom salt solution, no longer marshmallows, two thermometers, cyclohexane and salt water.
