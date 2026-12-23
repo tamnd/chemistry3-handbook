@@ -1,7 +1,7 @@
 ---
 title: Trong đó có bao nhiêu?
 source: content/F3-measurement-and-statistics-for-chemists/02-the-units-of-chemistry/03-how-much-is-in-it.md
-source_hash: e1da7cbb
+source_hash: 6576b477
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
