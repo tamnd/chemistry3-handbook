@@ -2,7 +2,7 @@
 chbFigure("turn-until-it-goes", (function () {
   var W = 420, H = 250, CX = 150, CY = 122, R = 38, GO = "#7C3AED", OUT = "#B45309";
   // the groups in front after Br, and those behind after H, all with the clock
-  var F = [["CH₃", "CH₃"], ["Ph", "CH₃"], ["Ph", "CH₃"]], B = [["CH₃", "CH₃"], ["Ph", "CH₃"], ["CH₃", "Ph"]], FORM = ["open", "openE", "openZ"];
+  var F = [["CH₃", "CH₃"], ["Ph", "CH₃"], ["Ph", "CH₃"]], B = [["CH₃", "CH₃"], ["Ph", "CH₃"], ["CH₃", "Ph"]], FORM = ["open", "open-e", "open-z"];
   function gap(a) { a = ((a % 360) + 360) % 360; return a > 180 ? 360 - a : a; }
   return {
     view: "0 0 " + W + " " + H,

@@ -2,7 +2,7 @@
 title: Which Double Bond?
 ---
 
-Here is the answer to the question on the opening page. 2-Bromo-2-methylbutane has two inner hydrogen atoms and six outer ones. By chance, one quarter of the alkene would come from the inner ones. In London the measured part was 71 % [@dhar1948tertiary]. The two inner hydrogen atoms give more than twice as much alkene as the six outer ones.
+Here is the answer to the question on the opening page. 2-Bromo-2-methylbutane has two inner hydrogen atoms and six outer ones. By chance, one quarter of the alkene would come from the inner ones. In London the measured part was 71 % [@dhar1948tertiary], as @fig:eli-chance shows. The two inner hydrogen atoms give more than twice as much alkene as the six outer ones.
 
 Did you write "less"? That was a good thought. The outer hydrogen atoms are more, and they are easier to reach. So something must work against the count, and it must be strong.
 
@@ -38,13 +38,13 @@ One inner hydrogen atom leaves 7.4 times as often as one outer one. At 25 °C th
 
 What is better about the inner way? Compare the two alkenes. 2-Methylbut-2-ene has three carbon groups on its double bond, and 2-methylbut-1-ene has two. More groups on the double bond make an alkene more stable. You can see this by its heat. When hydrogen joins an alkene, heat comes out, and an alkene that is lower from the start gives less. @fig:eli-branches-lower has the numbers for four small alkenes. Chapter 10 tells how they are measured, and why the groups help.
 
-::: figure fig:eli-branches-lower {fig=o1-09-more-branches-lower width=0.9}
+::: figure fig:eli-branches-lower {fig=o1-09-more-branches-lower width=1}
 Four alkenes with the formula $\ce{C4H8}$, and the heat that comes out when each one takes up hydrogen [@linstrom2026]. The more groups the double bond has, the less heat is left to give.
 :::
 
-But an alkene lies behind the pass, and the choice falls on the pass. So why should the lower alkene help? In the E2 step the double bond is already half made on the pass. What helps the whole double bond helps the half one too, in part. This is the thought of @mod:hil-hammond, and the numbers fit it. The two alkenes differ by 6.4 kJ/mol, and the two hills by 5.0 kJ/mol for each hydrogen atom.
+But an alkene lies behind the pass, and the choice falls on the pass. So why should the lower alkene help? Look at the two ways in @fig:eli-two-hills. In the E2 step the double bond is already half made on the pass. What helps the whole double bond helps the half one too, in part. This is the thought of @mod:hil-hammond, and the numbers fit it. The two alkenes differ by 6.4 kJ/mol, and the two hills by 5.0 kJ/mol for each hydrogen atom.
 
-::: figure fig:eli-two-hills {fig=o1-09-two-alkenes-two-hills width=0.9}
+::: figure fig:eli-two-hills {fig=o1-09-two-alkenes-two-hills width=1}
 Two ways from one valley, counted for one hydrogen atom each. The lower alkene has the lower pass, and most of its advantage is there already on the pass.
 :::
 
@@ -86,7 +86,7 @@ But be fair to the small numbers. This molecule has six outer hydrogen atoms at 
 
 There is a second limit, and it is harder. In the bromide of @fig:eli-bridge two rings share three atoms, and the bromine stands at the head of the bridge. Its neighbours have hydrogen atoms. A strong base should give an alkene. Yet such small bridges do not form a double bond at the head.
 
-::: figure fig:eli-bridge {fig=o1-09-not-on-the-bridge width=0.9}
+::: figure fig:eli-bridge {fig=o1-09-not-on-the-bridge width=1}
 1-Bromobicyclo[2.2.1]heptane, a cage of seven carbon atoms. A double bond at the head would need three groups in one plane. The cage holds them in the shape of a tent.
 :::
 
@@ -95,7 +95,7 @@ Look at the carbon atom at the head. In an alkene each of the two carbon atoms h
 For a hundred years his rule stood in the books as a wall. In 2024 a group in California made such alkenes after all, for a moment only, and caught them at once with a partner [@mcdermott2024]. The rule still tells you what to expect: you will not find such an alkene as a product in a flask.
 
 ::: misconception mis:eli-rule-is-law
-"By the Zaitsev rule the product is 2-methylbut-2-ene, so the other alkene does not form." A rule that names the main product is easily read as a law that forbids the rest. But 29 of 100 molecules went the other way in the first line of the table. A large base makes the "wrong" alkene the main one, and a cage forbids the "right" one. Say the part and the conditions, and not the name of the rule alone (@sec:eli-rule).
+"By the Zaitsev rule the product is 2-methylbut-2-ene, so the other alkene does not form." A rule that names the main product is easily read as a law that forbids the rest. But in the first line of the table 29 of 100 alkene molecules went the other way. A large base makes the "wrong" alkene the main one, and a cage forbids the "right" one. Say the part and the conditions, and not only the name of the rule (@sec:eli-rule).
 :::
 
 ::: check chk:eli-main-alkene

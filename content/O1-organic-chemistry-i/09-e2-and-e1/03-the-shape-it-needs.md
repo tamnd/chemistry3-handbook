@@ -22,6 +22,8 @@ There are two shapes in which the two bonds lie in one plane. In one of them the
 **Antiperiplanar.** Two bonds on neighbour atoms are **antiperiplanar** when they lie in one plane and point to opposite sides. In a Newman projection the angle between them is 180°.
 :::
 
+@fig:eli-one-plane shows such a shape, and one that does not fit.
+
 ::: figure fig:eli-one-plane {fig=o1-09-one-plane width=1 interactive=turn-until-it-goes}
 2-Bromo-2,3-dimethylbutane, seen along its middle bond. The carbon atom behind has one hydrogen atom. In the shape on the left it stands opposite to bromine, and the way to the inner alkene is open. In the shape on the right the two are at 60°, and this way is closed.
 :::
@@ -50,11 +52,13 @@ Follow the first form with your finger. The bromine atom points up and the hydro
 
 In a ring of six the bonds cannot turn freely. A group on a carbon atom of the ring has two kinds of places, upright and flat (Chapter 5). When do two neighbour atoms of the ring hold two bonds at 180°? Only when both bonds are upright: one goes up, and the one next door goes down. So in a ring there is a short test. The leaving group must stand upright, and it needs an upright hydrogen atom on a neighbour.
 
+The test needs a ring that holds still. @fig:eli-upright has one.
+
 ::: figure fig:eli-upright {fig=o1-09-upright-or-nothing width=1 interactive=ring-with-a-lock}
 Two forms of 1-bromo-4-*tert*-butylcyclohexane. The large group keeps its flat place and locks the ring. Left, the *cis* form: bromine is upright and has an upright hydrogen atom on each side. Right, the *trans* form: bromine is flat, and only bonds of the ring stand opposite to it.
 :::
 
-@fig:eli-upright has a ring with a lock. The *tert*-butyl group is so large that it stays in a flat place. Then the bromine atom of the *cis* form must be upright, and this form loses hydrogen bromide fast. In the *trans* form the bromine atom is flat. This form reacts slowly with hydroxide, and mostly by substitution [@farmer2022ring].
+The lock of this ring is the *tert*-butyl group. It is so large that it stays in a flat place. Then the bromine atom of the *cis* form must be upright, and this form loses hydrogen bromide fast. In the *trans* form the bromine atom is flat. This form reacts slowly with hydroxide, and mostly by substitution [@farmer2022ring].
 
 Rings without a lock can flip, but the flip has a price. In *cis*-1-chloro-2-methylcyclohexane the chlorine atom is upright while the methyl group is flat. That is a cheap shape. There is an upright hydrogen atom at both neighbours, so the reaction can choose, and it prefers 1-methylcyclohexene as the rule says. The *trans* form reacts much more slowly. Its chlorine atom stands upright only when the methyl group is upright too, and few molecules have this shape at any moment. And then the neighbour with the methyl group has its hydrogen atom in a flat place. Only the hydrogen atom on the other side can leave, and 3-methylcyclohexene is the product [@farmer2022ring].
 

@@ -33,10 +33,10 @@ say:
   open:
     en: "H stands opposite to Br, and E2 can happen."
     vi: "H đứng đối diện Br, và E2 có thể xảy ra."
-  openE:
+  open-e:
     en: "H stands opposite to Br. The two phenyl groups are on opposite sides, and E forms."
     vi: "H đứng đối diện Br. Hai nhóm phenyl ở hai phía khác nhau, và dạng E tạo thành."
-  openZ:
+  open-z:
     en: "H stands opposite to Br. The two phenyl groups are on one side, and Z forms."
     vi: "H đứng đối diện Br. Hai nhóm phenyl ở cùng một phía, và dạng Z tạo thành."
 # The forms E and Z from the hands of the two centres were found a second time with rdkit, from the three-dimensional shapes.
@@ -46,9 +46,9 @@ checks:
   - in: {pick: 1, angle: 180}
     out: {gap: 180, say: open}
   - in: {pick: 2, angle: 180}
-    out: {gap: 180, say: openE}
+    out: {gap: 180, say: open-e}
   - in: {pick: 3, angle: 180}
-    out: {gap: 180, say: openZ}
+    out: {gap: 180, say: open-z}
   - in: {pick: 2, angle: 195}
     out: {gap: 165, say: near}
   - in: {pick: 1, angle: 360}

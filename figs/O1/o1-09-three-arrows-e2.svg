@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure o1-09-three-arrows-e2 from figs/O1/o1-09-three-arrows-e2.py, function three_arrows; fig:eli-three-arrows -->
-<metadata id="m3-figure">{"name": "o1-09-three-arrows-e2", "source": "figs/O1/o1-09-three-arrows-e2.py", "function": "three_arrows", "labels": ["fig:eli-three-arrows"], "sha256": "0a35123afca2c3a04aeee8e3bc83e85e023293f1c76ae736ca7743bf843c516b", "kind": "mechanism", "alt": "Ethoxide and 2-bromo-2-methylpropane with three numbered curved arrows. 1 goes from the pair of oxygen to a hydrogen atom of a methyl group. 2 goes from the C-H bond to the bond between the two carbon atoms. 3 goes from the C-Br bond to bromine. The products are ethanol, 2-methylpropene and bromide."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-three-arrows-e2", "source": "figs/O1/o1-09-three-arrows-e2.py", "function": "three_arrows", "labels": ["fig:eli-three-arrows"], "sha256": "e64386c04fec10916a3d87603c958ca87dc472e7a9e000a3c2421736248973dd", "kind": "mechanism", "alt": "Ethoxide and 2-bromo-2-methylpropane with three numbered curved arrows. 1 goes from the pair of oxygen to a hydrogen atom of a methyl group. 2 goes from the C-H bond to the bond between the two carbon atoms. 3 goes from the C-Br bond to bromine. The products are ethanol, 2-methylpropene and bromide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

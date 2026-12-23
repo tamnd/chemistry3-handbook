@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure o1-09-three-views-elimination from figs/O1/o1-09-three-views-elimination.py, function three_views; fig:eli-three-views -->
-<metadata id="m3-figure">{"name": "o1-09-three-views-elimination", "source": "figs/O1/o1-09-three-views-elimination.py", "function": "three_views", "labels": ["fig:eli-three-views"], "sha256": "18438ab0894cbbcd6d65768113e900983168ccd7615439235cb2188dfa2476f9", "kind": "three-views", "alt": "Three views of the elimination. What you see: a tube with a clear liquid and a balloon on top that fills. What the particles do: an ethoxide ion with a blue oxygen ball touches a hydrogen atom of a methyl group, and on the other side the brown bromine ball leaves the central carbon atom. What the symbols say: C4H9Br and C2H5O minus give C4H8, C2H5OH and Br minus."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-three-views-elimination", "source": "figs/O1/o1-09-three-views-elimination.py", "function": "three_views", "labels": ["fig:eli-three-views"], "sha256": "43fe7952d5435dbbce44f71eaa6b8a6d03dbae7ddd31af392846f8e308de498a", "kind": "three-views", "alt": "Three views of the elimination. What you see: a tube with a clear liquid and a balloon on top that fills. What the particles do: an ethoxide ion with a blue oxygen ball touches a hydrogen atom of a methyl group, and on the other side the brown bromine ball leaves the central carbon atom. What the symbols say: C4H9Br and C2H5O minus give C4H8, C2H5OH and Br minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

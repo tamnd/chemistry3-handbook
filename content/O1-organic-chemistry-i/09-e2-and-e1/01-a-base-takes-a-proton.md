@@ -12,7 +12,7 @@ The same event in three views. A gas goes into the balloon. An ethoxide ion take
 
 ## Three arrows {#sec:eli-three-arrows}
 
-Let us draw the event with arrows, one reason for each. The oxygen atom gives its pair to a hydrogen atom, and this is the first arrow. But a hydrogen atom can hold one pair only. So the pair that held it before, the pair of the $\ce{C-H}$ bond, must go somewhere else.
+Let us draw the event with arrows, one reason for each. @fig:eli-three-arrows has all three. The oxygen atom gives its pair to a hydrogen atom, and this is the first arrow. But a hydrogen atom can hold one pair only. So the pair that held it before, the pair of the $\ce{C-H}$ bond, must go somewhere else.
 
 Where to? It cannot stay at its carbon atom as a lone pair at a low cost, because carbon holds a negative charge badly (@def:hil-carbanion). It can move into the space between the two carbon atoms and make a second bond there. This is the second arrow. Now the carbon atom next door would have five bonds. So it must let one pair go, and the bond to bromine is the one that breaks. This is the third arrow.
 
@@ -49,7 +49,7 @@ One line of the table does not fit this law. Without any ethoxide the stream of 
 
 Now a careful reader objects. The rate says that the base takes part. It does not say that everything happens in one act. Perhaps the base first takes a proton, quickly and back again, many times over. And then, once in a while, the bromine atom leaves from the ion that is left. This story has the same law of the rate. How can you tell the two stories apart?
 
-Heavy hydrogen can. Its nucleus has a neutron beside the proton, and chemists write D for it. Suppose that all the $\ce{O-H}$ hydrogen in the alcohol is heavy. If the first story is wrong and the proton goes back and forth, then the bromide takes up D from the alcohol on the way back. So you stop the reaction half way and look into the bromide that is still there. In 1945 Skell and Hauser did this with (2-bromoethyl)benzene and ethoxide [@skell1945]. @fig:eli-no-exchange shows what they found: no heavy hydrogen in the rest of the bromide.
+Heavy hydrogen can. Its nucleus has a neutron beside the proton, and chemists write D for it. Suppose that all the $\ce{O-H}$ hydrogen in the alcohol is heavy. If the proton goes back and forth, then the bromide takes up D from the alcohol on the way back. So you stop the reaction half way and look into the bromide that is still there. In 1945 Skell and Hauser did this with (2-bromoethyl)benzene and ethoxide [@skell1945]. @fig:eli-no-exchange shows what they found: no heavy hydrogen in the rest of the bromide.
 
 ::: figure fig:eli-no-exchange {fig=o1-09-no-exchange-in-the-rest width=1}
 The experiment of 1945. If the proton went back and forth, the bromide that is left would hold heavy hydrogen. It holds none.
@@ -95,7 +95,7 @@ A factor of 6 or 7 says that the bond to this hydrogen atom breaks in the step t
 
 ## Find the hydrogens {#sec:eli-find}
 
-Which hydrogen atoms can leave? The second arrow gives the answer. The new bond forms between two carbon atoms: the one that loses the proton and the one that loses the halogen atom. So the proton comes from a *neighbour* of the carbon atom with the halogen. You find all of them in four moves.
+Which hydrogen atoms of 2-bromobutane in @fig:eli-find can leave? The second arrow gives the answer. The new bond forms between two carbon atoms: the one that loses the proton and the one that loses the halogen atom. So the proton comes from a *neighbour* of the carbon atom with the halogen. You find all of them in four moves.
 
 1. Mark the carbon atom that holds the leaving group.
 2. Go to each of its neighbours that is a carbon atom.
