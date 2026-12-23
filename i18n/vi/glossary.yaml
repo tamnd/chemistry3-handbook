@@ -4401,6 +4401,13 @@ entries:
     note: "no textbook was opened for this term yet"
   - en: pairing rule
     vi: quy tắc ghép cặp
+  - en: ionic term
+    vi: số hạng ion
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: covalent term
+    vi: số hạng cộng hoá trị
     home: Q1
     source: choice of this project
     note: "no textbook was opened for this term yet"
