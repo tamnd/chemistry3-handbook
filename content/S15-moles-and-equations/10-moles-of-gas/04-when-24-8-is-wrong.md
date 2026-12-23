@@ -2,17 +2,17 @@
 title: When 24.8 is wrong
 ---
 
-On a cold day a balloon gets smaller. Bring it back into the warm room, and it grows again. No gas went in or out, so the number of moles is the same. The volume is not. What does this do to our 24.8 L?
+On a cold day a balloon gets smaller. In the warm room it grows again. No gas went in or out, so the number of moles is the same. The volume is not. What does this do to our 24.8 L?
 
 ## Warm gas needs more room {#sec:lit-warm-gas}
 
 At 0 °C one mole of a gas fills 22.7 L, if the pressure is 1 bar. At 25 °C it fills 24.8 L, and at the 37 °C of your body 25.8 L. Each step of one degree adds about 0.083 L.
 
 ::: figure fig:lit-warm-the-litre {fig=s15-10-warm-the-litre width=1 interactive=warm-the-litre}
-One mole of a gas at 1 bar in the cold, in a warm room, and at the warmth of a body. The masses are the same, and only the gaps have changed.
+One mole of a gas at 1 bar in the cold, in a warm room, and at the temperature of a body. The masses are the same, and only the gaps have changed.
 :::
 
-The other thing that counts is the pressure. Push the piston of a closed syringe in, and the gas gets smaller. With twice the pressure one mole has half the room. Volume S16 tells why, and it has a law for all states together. For now one rule is enough.
+The other thing that counts is the pressure. When somebody pushes the piston of a closed syringe in, the gas gets smaller. With twice the pressure one mole has half the room. Volume S16 tells why, and it has a law for all states together. For now one rule is enough.
 
 ::: figure fig:lit-press-it-smaller {fig=s15-10-press-it-smaller width=0.9}
 The same gas at 1 bar and at 2 bar. The number of molecules is equal. This is a drawing for a sum on paper.

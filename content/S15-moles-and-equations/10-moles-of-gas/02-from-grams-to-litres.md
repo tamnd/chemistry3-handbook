@@ -68,9 +68,9 @@ $$ \rho = \frac{\qty{44.01}{g/mol}}{\qty{24.79}{L/mol}} = \qty{1.78}{g/L}. $$
 
 **The volume.** 4 m × 4 m × 2.5 m = 40 m³, and this is 40,000 L.
 
-**Go to the moles.** 40,000 L divided by 24.79 L/mol is 1,614 mol.
+**Go to the moles.** 40,000 L divided by 24.79 L/mol is 1614 mol.
 
-**Go to the grams.** 1,614 mol × 28.97 g/mol = 46,800 g, which is 47 kg.
+**Go to the grams.** 1614 mol × 28.97 g/mol = 46,800 g, which is 47 kg.
 
 **In your head.** 40,000/25 = 1600, and 1600 × 30 = 48,000.
 

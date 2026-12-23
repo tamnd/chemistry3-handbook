@@ -49,18 +49,18 @@ Read this first. The danger is a gas that needs a way out, sharp crumbs or drops
 2. Put on the glasses. Put the shell into the paper bag and fold the bag shut. Press it with your hand until the pieces are as small as grains of rice.
 3. Set the shell cup on the scale and set the display to zero. Bring in the crumbs from the bag, about 2.00 g. Write down the mass, to 0.01 g.
 4. Put 100 mL of vinegar into the blank cup, and another 100 mL into the pour cup.
-5. Weigh the three cups, one after the other. Write down the masses and the time.
+5. Take everything off the scale, and set the display to zero with nothing on it. Weigh the three cups, one after the other. Write down the masses and the time.
 
 **Part 2: the wait.**
 
 6. Pour the vinegar slowly onto the shell, and put the pour cup aside. Lay a loose paper cover on each of the two cups.
-7. Weigh the empty pour cup, with the drops that are still in it.
+7. Look at the empty scale: it must show zero. Weigh the empty pour cup, with the drops that are still in it.
 8. Swirl both cups slowly on the table now and then. Go on for about two hours, until no more bubbles come.
 9. Take the covers off. Let both cups stand open for ten minutes more, because the gas is heavier than air and lies in the cup.
 
 **Part 3: after.**
 
-10. Weigh the shell cup and the blank cup without their covers.
+10. Most scales switch off by themselves while you wait. Set the empty scale to zero again. Weigh the shell cup and the blank cup without their covers.
 11. Add the pour cup to the shell cup, before and after. How much have the two lost together?
 12. What has the blank cup lost? This is water and acid that have gone into the air. Take it off from the loss of step 11. The rest is the gas.
 

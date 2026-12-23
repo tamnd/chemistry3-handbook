@@ -27,7 +27,7 @@ The three misconceptions of this chapter come from our own plan. We found no stu
 
 @sec:lit-what-the-ratio-hides is the one part of the chapter that nobody should skip. No person with training in safety has read this book. Please read the section with your class, and put the emergency number of your country on the board.
 
-@lab:lit-eggshell takes two and a half hours, and most of it is waiting. A class can weigh in one lesson and again in a later one, if the blank cup waits beside it. The result is a wide band and not a number for the shell. @lab:lit-rayleigh needs only paper.
+@lab:lit-eggshell takes two and a half hours, and most of it is waiting. In a class there is one pair of cups for everybody, and not one for each group. The class can weigh in one lesson and again in a later one on the same day. Between the two lessons both cups stand side by side, open under their loose paper, with a sign "lab, not food". The place has air from a window, and no small child can reach it. Before anybody touches the cups again, everybody at the table puts the safety glasses on. The result is a wide band and not a number for the shell. @lab:lit-rayleigh needs only paper.
 
 The page @sec:lit-school has no amounts and no steps, because these belong to the teacher and to the rules of the school. Please do not let anybody do the problems on the tablet, the cup and the balloons with real things. They were written for paper.
 :::

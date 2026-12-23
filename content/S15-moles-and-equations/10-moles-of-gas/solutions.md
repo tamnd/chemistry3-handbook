@@ -71,7 +71,7 @@ A volume of a gas needs its temperature and its pressure. In a classroom at 25 �
 :::
 
 ::: solution exr:lit-ten-litres-of-methane
-One molecule of CH₄ needs two molecules of O₂ and gives one molecule of CO₂. So each litre of methane needs two litres of oxygen and gives one litre of carbon dioxide. The water at 25 °C is mostly liquid, so its litres do not count. A burning stove takes the oxygen from the air of the kitchen, so the window has a job.
+One molecule of CH₄ needs two molecules of O₂ and gives one molecule of CO₂. So each litre of methane needs two litres of oxygen and gives one litre of carbon dioxide. The water at 25 °C is mostly liquid, so its litres do not count. A burning stove takes the oxygen from the air of the kitchen, so the window has a job. With too little air a stove also makes carbon monoxide, and @sec:lit-what-the-ratio-hides says what that does.
 :::
 
 ::: answer exr:lit-three-lines

@@ -2,7 +2,7 @@
 # picture is figs/S15/s15-10-warm-the-litre.py. The molecules are too large and too few, as always.
 inputs:
   - key: celsius
-    label: {en: "Warmth of the gas, °C", vi: "Nhiệt độ của khí, °C"}
+    label: {en: "Temperature of the gas, °C", vi: "Nhiệt độ của khí, °C"}
     min: 0
     max: 40
     step: 1

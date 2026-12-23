@@ -2,7 +2,7 @@
 title: One mole of any gas
 ---
 
-A mole of iron is a block of 7 mL, no larger than a thimble. A mole of sugar fills a mug. For each solid you need its own density. For gases one number is enough for all of them. @fig:lit-same-cube-four-gases shows it with four gases.
+A mole of iron is a block of 7 mL, a cube with an edge of 1.9 cm. A mole of sugar fills a mug. For each solid you need its own density. For gases one number is enough for all of them. @fig:lit-same-cube-four-gases shows it with four gases.
 
 ::: figure fig:lit-same-cube-four-gases {fig=s15-10-same-cube-four-gases width=1}
 Four equal cubes at 25 °C and 1 bar, with one mole in each. The masses differ by a factor of 22. This picture is wrong about the molecules: there are far more of them, and each is far smaller.
@@ -49,7 +49,7 @@ Left: what the sentence thinks of. Right: the same two kinds of molecules as a g
 The number 24.79 belongs to a gas whose molecules take no room and never pull at each other. No real gas is like this, but most come close. At 25 °C and 1 bar one mole of hydrogen fills 24.80 L, oxygen 24.77 L, carbon dioxide 24.67 L and ammonia 24.53 L [@webbook2026]. Ammonia is one percent off, and the others are better. For our sums this is good enough.
 
 ::: figure fig:lit-three-views-cube {fig=s15-10-three-views-cube width=1}
-One mole of a gas in three views. You see a cube of air and nothing in it. The particles are few and far apart. The symbols say the number and the volume.
+One mole of a gas in three views. You see a cube of nitrogen, and it looks empty. The particles are few and far apart. The symbols say the number and the volume.
 :::
 
 Two warnings go with the number. It is for *gases* only. One mole of liquid water is 18 mL, and that is a large sip. And it is for *one* state, 25 °C and 1 bar. @sec:when-24-8-is-wrong tells what happens on other days.
