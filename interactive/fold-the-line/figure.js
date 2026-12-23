@@ -17,7 +17,7 @@ chbFigure("fold-the-line", (function () {
         x = x0 + w * (k % v.n); y = 14 + (h + 3) * Math.floor(k / v.n); c = OX[k] ? INK[OX[k] - 1] : "#6B7280";
         out.push('<rect x="' + t.f2(x + 1.5) + '" y="' + t.f2(y) + '" width="' + (w - 3) + '" height="' + h + '" rx="3" stroke-width="1.3" fill-opacity="' + (OX[k] ? 0.18 : 0) + '" fill="' + c + '" ' + ink("stroke", c) + "/>");
         out.push('<text class="lab" x="' + t.f2(x + w / 2) + '" y="' + t.f2(y + 21) + '" text-anchor="middle">' + LINE[k] + "</text>");
-        out.push('<text class="num" x="' + t.f2(x + w / 2) + '" y="' + t.f2(y + 41) + '" text-anchor="middle">' + (OX[k] || "–") + "</text>");
+        out.push('<text class="num" x="' + t.f2(x + w / 2) + '" y="' + t.f2(y + 41) + '" text-anchor="middle">' + (OX[k] || "") + "</text>");
       }
       return out.join("");
     },
