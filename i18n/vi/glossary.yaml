@@ -647,6 +647,11 @@ entries:
     home: F2
     source: choice of this project
     note: "a series of dilutions is dãy pha loãng. No textbook was opened for this term yet"
+  - en: quantitative transfer
+    vi: chuyển định lượng
+    home: F2
+    source: choice of this project
+    note: "all of a weighed solid or its solution goes into the flask. No textbook was opened for this term yet"
   - en: layers of protection
     vi: các lớp bảo vệ
     home: F2
@@ -2404,6 +2409,71 @@ entries:
     note: "no textbook was opened for this term yet"
   - en: state of a system
     vi: trạng thái của một hệ
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: first law of thermodynamics
+    vi: định luật thứ nhất của nhiệt động lực học
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: adiabatic process
+    vi: quá trình đoạn nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isothermal process
+    vi: quá trình đẳng nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: volume work
+    vi: công thể tích
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat of combustion
+    vi: nhiệt cháy
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat of vaporisation
+    vi: nhiệt hoá hơi
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: efficiency of an engine
+    vi: hiệu suất của động cơ
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Carnot cycle
+    vi: chu trình Carnot
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat pump
+    vi: bơm nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Trouton's rule
+    vi: quy tắc Trouton
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: zero-point motion
+    vi: chuyển động điểm không
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: perfect crystal
+    vi: tinh thể hoàn hảo
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: glass
+    vi: thuỷ tinh
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"

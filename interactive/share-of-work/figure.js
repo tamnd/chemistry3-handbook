@@ -2,7 +2,7 @@
    See figure.yaml. */
 chbFigure("share-of-work", (function () {
   var W = 400, H = 225, X0 = 42, X1 = 290, Y0 = 180, Y1 = 34, WORK = "#1D4ED8", COLD = "#0E7490", INK = "#5A6470";
-  var WORDS = { en: ["hot bath, °C", "largest share, %", "work", "waste"], vi: ["bể nóng, °C", "tỉ lệ lớn nhất, %", "công", "thải"] };
+  var WORDS = { en: ["hot bath, °C", "largest share, %", "work", "waste"], vi: ["nguồn nóng, °C", "hiệu suất lớn nhất, %", "công", "thải"] };
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }
   function share(hot, cold) { return 1 - (cold + 273.15) / (hot + 273.15); }
