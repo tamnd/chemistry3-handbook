@@ -1,0 +1,30 @@
+# Q1, chapter 6. Two electrons without charge in the states 1 and 2 of a flat box. One is held, and the curves show where the other one is found.
+# The still picture is figs/Q1/q1-06-hold-one-electron.py.
+inputs:
+  - key: first
+    label: {en: "Place of the first electron, in lengths of the box", vi: "Chỗ của electron thứ nhất, tính theo chiều dài hộp"}
+    min: 0.05
+    max: 0.95
+    step: 0.05
+    start: 0.4
+readout:
+  - key: minus
+    label: {en: "Average distance, minus kind", vi: "Khoảng cách trung bình, loại trừ"}
+    digits: 3
+  - key: plus
+    label: {en: "Average distance, plus kind", vi: "Khoảng cách trung bình, loại cộng"}
+    digits: 3
+say:
+  side:
+    en: "The curve of the minus kind is zero where the first electron is. The hole goes with the electron."
+    vi: "Đường của loại trừ bằng không ngay tại chỗ electron thứ nhất. Lỗ trống đi theo electron."
+  middle:
+    en: "In the middle one of the two products is zero, because the state 2 is zero there. Both kinds give the same curve."
+    vi: "Ở chính giữa, một trong hai tích bằng không, vì trạng thái 2 bằng không tại đó. Hai loại cho cùng một đường."
+checks:
+  - in: {first: 0.4}
+    out: {minus: 0.300638702304, plus: 0.156035599587, say: side}
+  - in: {first: 0.5}
+    out: {minus: 0.250000000000, plus: 0.250000000000, say: middle}
+  - in: {first: 0.8}
+    out: {minus: 0.461193743792, plus: 0.155480558099, say: side}
