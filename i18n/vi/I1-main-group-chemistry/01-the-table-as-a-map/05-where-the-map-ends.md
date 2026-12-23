@@ -82,7 +82,7 @@ Bốn halogen đứng trên astatine, đường thẳng qua hai nguyên tố cu�
 
 Đây là năm chỗ đã hứa. Hãy đánh dấu chúng trên tấm bản đồ của riêng bạn.
 
-1. **Hydrogen.** Nó không có họ nào. Nó đứng trên lithium vì có một electron, mà nó không phải là kim loại (@sec:fam-hydrogen, và Chương 3).
+1. **Hydrogen.** Nó không có họ nào. Nó đứng trên lithium vì có một electron, mà nó không phải là kim loại (@sec:fam-hydrogen, và Chương 4).
 2. **Các nguyên tố đầu nhóm,** ở chu kì 2, từ boron đến fluorine. Chúng nhỏ, có liên kết đôi bền và chỉ đủ chỗ cho bốn láng giềng.
 3. **Chu kì 4 sau mười electron,** từ gallium đến bromine. Mười electron d che hạt nhân kém.
 4. **Chu kì 6 sau mười bốn electron,** từ thallium đến bismuth và xa hơn. Các electron f che còn kém hơn nữa, phần còn lại là do những electron chạy nhanh ở gần một hạt nhân nặng.
