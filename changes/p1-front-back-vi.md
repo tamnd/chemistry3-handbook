@@ -1,0 +1,1 @@
+- Added: the front pages and the back pages of P1, "General Chemistry: The Structure of Matter", in Vietnamese, with the Vietnamese title of the volume and the labels of six figures.
