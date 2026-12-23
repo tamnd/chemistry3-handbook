@@ -9,7 +9,7 @@ PAIRS = {"H2": 1, "HCl": 1, "HF": 1, "Cl2": 1, "F2": 1, "O2": 1, "CO": 2, "N2": 
 
 
 @figure("q1-14-data-lab-errors", size=(FULL, H), kind="graph",
-        alt="Eight pairs of bars, the part of the measured bond that is missing in the calculation, in electronvolts. One determinant misses between 1 and 5, most for nitrogen and oxygen. Coupled clusters miss less than one half everywhere.")
+        alt="Eight pairs of bars, the part of the measured bond that is missing in the calculation, in electronvolts. One determinant misses between 1 and 5, most for nitrogen and oxygen. Coupled clusters miss about one half for nitrogen and less for the others.")
 def errors(c):
     page(c, FULL, H)
     f = frame(c, (0, 8), (0, 5.4), (1.0, 1.35, 13.2, 6.1))
