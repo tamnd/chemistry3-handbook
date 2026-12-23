@@ -89,7 +89,7 @@ $$ S = R \ln\tfrac{3}{2} = \qty{3.37}{J/(mol K)}. $$ {#eq:why-residual}
 
 Entropy của một mol chất ở áp suất 1 bar là [entropy chuẩn]{.idx} $S^\circ$ của nó. Các bảng cho giá trị này ở 25 °C, đã tính cả phần dư. Với nước, các bảng cho \qty{69.91}{J/(mol K)} [@wagman1968] và, trong một bảng năm 1989, $69{,}95 \pm 0{,}03$ [@cox1989].
 
-@fig:why-standard-entropies có một quy luật mà bạn dùng được không cần bảng. Một chất khí có entropy lớn hơn nhiều so với một chất rắn hay chất lỏng gồm các hạt tương tự. Một phân tử lớn có nhiều hơn một phân tử nhỏ, vì nó có nhiều cách dao động và quay hơn. Một chất rắn cứng như kim cương thì có ít.
+@fig:why-standard-entropies có một quy luật mà bạn dùng được không cần bảng. Một chất khí có entropy lớn hơn nhiều so với một chất rắn hay chất lỏng gồm các hạt tương tự. Một phân tử lớn có entropy lớn hơn một phân tử nhỏ, vì nó có nhiều cách dao động và quay hơn. Một chất rắn cứng như kim cương thì có ít.
 
 ::: figure fig:why-standard-entropies {fig=p2-04-standard-entropies width=1}
 Entropy chuẩn ở 25 °C, tính bằng J/(mol K) [@wagman1968]. Các chất khí có nhiều nhất. Trong mỗi nhóm, entropy tăng dần từ trên xuống dưới, và kích thước cùng khối lượng của các hạt cũng thế, trừ vài ngoại lệ.

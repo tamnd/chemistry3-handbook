@@ -37,7 +37,7 @@ def table(name):
 
 def check():
     acids, warm, more = table("acids.csv"), table("warm.csv"), table("problems.csv")
-    if len(more) != 18 or {r["acid"] for r in more} & {r["acid"] for r in acids}:
+    if len(more) != 21 or {r["acid"] for r in more} & {r["acid"] for r in acids}:
         fault("the acids of the problems")
     ring = {r["acid"]: float(r["pKa"]) for r in acids + more if r["acid"][0] in "34"}
     for g, sharing in (("methyl", False), ("methoxy", False), ("chloro", False), ("bromo", False), ("cyano", True), ("nitro", True)):

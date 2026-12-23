@@ -28,7 +28,7 @@ Nếu muốn nghe một giọng nói thứ hai, hãy tìm *Chemical Principles* 
 
 Không mệnh đề nào của chương này có chứng minh hình thức trong Lean. Mỗi phép suy ra ở đây chỉ là một dòng số học, và một chứng minh bằng máy sẽ không thêm được gì.
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. Một cái chai trong cửa hàng ghi rằng thứ bên trong đã được pha loãng ba mươi lần liên tiếp, mỗi lần còn một phần mười, và nó vẫn có tác dụng nhờ giọt đầu tiên. Bạn hỏi người bán điều gì?
 2. "Không tan" trong sách này nghĩa là dưới 0,1 g trong 100 g nước. Ai sẽ cần một ranh giới khác, và vì sao?

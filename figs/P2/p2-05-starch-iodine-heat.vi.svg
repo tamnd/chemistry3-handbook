@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.81pt" height="207.51pt" viewBox="0 0 300.81 207.51">
 <!-- figure p2-05-starch-iodine-heat from figs/P2/p2-05-starch-iodine-heat.py, function heat; fig:far-starch-iodine-heat -->
-<metadata id="m3-figure">{"name": "p2-05-starch-iodine-heat", "source": "figs/P2/p2-05-starch-iodine-heat.py", "function": "heat", "labels": ["fig:far-starch-iodine-heat"], "sha256": "017fce08dd38cc8f7bf44ea31efb3e7c1588842a983f8eefe9a9dacd138044ce", "kind": "graph", "sidecar": "49bb25ae72bb6da7766e71842b3556f5c0ed7cc76fd29b8913f453ce1098b251", "alt": "ln K, up to a constant, against 1000 divided by the temperature in kelvin from 3.15 to 3.6. The same six readings are drawn three times with their lines. For a full absorbance of 0.50 the line is steep and the points bend around it. For 0.55 and 0.70 the points lie on lines that are less steep."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-starch-iodine-heat", "source": "figs/P2/p2-05-starch-iodine-heat.py", "function": "heat", "labels": ["fig:far-starch-iodine-heat"], "sha256": "017fce08dd38cc8f7bf44ea31efb3e7c1588842a983f8eefe9a9dacd138044ce", "kind": "graph", "sidecar": "219ef88007a5b29a650fb9bc4e1f9ecbb0df856ee4d54a2ef1b08dfdf52a3b80", "alt": "ln K, up to a constant, against 1000 divided by the temperature in kelvin from 3.15 to 3.6. The same six readings are drawn three times with their lines. For a full absorbance of 0.50 the line is steep and the points bend around it. For 0.55 and 0.70 the points lie on lines that are less steep."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

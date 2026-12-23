@@ -43,7 +43,7 @@ Lần tiếp theo xuống đến 32,3, ngay trước điểm 32,0 lúc 26 phút.
 Ba khoảng thời gian gần như bằng nhau, như @fig:fas-halves cho thấy. Vậy câu trả lời cho câu hỏi là "đúng bằng thế". Khí còn lại ngày càng ít, nhưng điều đó không quan trọng.
 
 ::: figure fig:fas-halves {fig=p2-06-halves width=0.8}
-Lần chạy 26 ở 55 °C [@daniels1921]. Mỗi bậc thang cao bằng một nửa bậc thang trước nó và rộng gần như nhau: 7,5, 7,6 và 7,8 phút, đọc giữa các điểm.
+Lần chạy 26 ở 55 °C [@daniels1921]. Mỗi bậc thang cao bằng một nửa bậc thang trước nó và rộng gần như nhau: 7,5; 7,6 và 7,8 phút, đọc giữa các điểm.
 :::
 
 ::: definition def:fas-half-life (Chu kì bán huỷ) {lean="none: một định nghĩa, không có gì để chứng minh"}
@@ -52,7 +52,7 @@ Lần chạy 26 ở 55 °C [@daniels1921]. Mỗi bậc thang cao bằng một n�
 
 Các phân tử làm gì? Hãy nghĩ đến 1000 con xúc xắc. Mỗi phút bạn gieo tất cả và lấy đi những con ra mặt sáu. Sau lần gieo thứ nhất còn khoảng 833 con, sau lần thứ hai còn khoảng 694. Mỗi lần gieo lấy đi ít con hơn, nhưng tỉ lệ mất đi lần nào cũng gần như nhau. Sau bốn lần gieo, hơn một nửa một chút đã mất, và sau bốn lần nữa, hơn một nửa một chút của phần còn lại.
 
-Chất khí cư xử như những con xúc xắc. Trong mỗi phút, khoảng 9 phần trăm số phân tử $\ce{N2O5}$ còn lại vỡ ra. Một phân tử đã tồn tại nửa giờ cũng không yếu đi so với phút đầu tiên. Khả năng nó vỡ ra trong phút tiếp theo vẫn bằng khả năng của mọi phân tử khác. (Vì sao một phân tử vỡ ra trong phút này chứ không phải phút khác? Mục sau sẽ hỏi điều đó.)
+Chất khí giống như những con xúc xắc. Trong mỗi phút, khoảng 9 phần trăm số phân tử $\ce{N2O5}$ còn lại vỡ ra. Một phân tử đã tồn tại nửa giờ cũng không yếu đi so với phút đầu tiên. Khả năng nó vỡ ra trong phút tiếp theo vẫn bằng khả năng của mọi phân tử khác. (Vì sao một phân tử vỡ ra trong phút này chứ không phải phút khác? Mục sau sẽ hỏi điều đó.)
 
 ## Đường cong của bậc một {#sec:fas-first-order}
 

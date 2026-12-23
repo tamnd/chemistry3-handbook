@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/notes.md
-source_hash: e9f49375
+source_hash: 7df6658b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

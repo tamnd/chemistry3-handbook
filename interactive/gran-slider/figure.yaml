@@ -1,0 +1,74 @@
+# A1, chapter 12. The plot of Gran with the four points of the example: 12, 14, 16 and 18 mL with pH 4.936, 5.128, 5.362 and 5.714. The ruler is the
+# line of the least squares through the points that are not covered. A wrong slope of the meter turns its line round pH 7.
+# By hand, no error: the products are 139.1, 104.3, 69.5 and 34.8; the steepness is 34.8/2 = 17.4, so the end is at 20.0 mL and pKa is 6 - lg 17.4 = 4.76.
+# By hand, all pH values too high by 0.10: the products are smaller by the factor 0.794, the end stays, and pKa is 4.86.
+inputs:
+  - key: cover
+    label: {en: "Points covered, from the left", vi: "Số điểm bị che, từ bên trái"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: one
+    label: {en: "Error of the pH at 12 mL only", vi: "Sai số pH chỉ ở điểm 12 mL"}
+    min: -0.05
+    max: 0.05
+    step: 0.01
+    start: 0
+  - key: zero
+    label: {en: "Error of all pH values", vi: "Sai số chung của mọi giá trị pH"}
+    min: -0.1
+    max: 0.1
+    step: 0.01
+    start: 0
+  - key: slope
+    label: {en: "Slope of the meter, percent of the true one", vi: "Độ dốc của máy đo, phần trăm so với đúng"}
+    min: 95
+    max: 105
+    step: 1
+    start: 100
+readout:
+  - key: end
+    label: {en: "End point", vi: "Điểm cuối"}
+    unit: "mL"
+    digits: 2
+  - key: away
+    label: {en: "Away from the true end by", vi: "Lệch khỏi điểm cuối thật"}
+    unit: "mL"
+    digits: 2
+  - key: pk
+    label: {en: "pKa from the steepness", vi: "pKa tính từ độ dốc"}
+    unit: ""
+    digits: 2
+say:
+  exact:
+    en: "Four points without an error. The ruler meets the axis at 20.00 mL."
+    vi: "Bốn điểm không có sai số. Thước gặp trục ở 20,00 mL."
+  turn:
+    en: "All pH values are wrong by the same amount. The line turns round the crossing, and the end stays. Only pKa is wrong."
+    vi: "Mọi giá trị pH sai một lượng như nhau. Đường thẳng xoay quanh giao điểm, và điểm cuối đứng yên. Chỉ pKa bị sai."
+  lever:
+    en: "One wrong point far from the end moves the crossing. Cover it and look again."
+    vi: "Một điểm sai ở xa điểm cuối làm giao điểm dịch đi. Hãy che nó lại rồi nhìn lần nữa."
+  covered:
+    en: "The wrong point is covered. The other three find the end."
+    vi: "Điểm sai đã bị che. Ba điểm còn lại tìm ra điểm cuối."
+  slope:
+    en: "The meter has a wrong slope. The error is different in each point, and the crossing moves."
+    vi: "Máy đo có độ dốc sai. Sai số ở mỗi điểm một khác, và giao điểm dịch đi."
+  mixed:
+    en: "A wrong slope and one wrong point. The errors may add or cancel, and the drawing does not tell you which."
+    vi: "Độ dốc sai và một điểm sai. Các sai số có thể cộng lại hoặc triệt tiêu, và hình vẽ không cho bạn biết là trường hợp nào."
+checks:
+  - in: {cover: 0, one: 0, zero: 0, slope: 100}
+    out: {end: 20.00055276054476, away: 0.0005527605447603889, pk: 4.759982214458638, say: exact}
+  - in: {cover: 0, one: 0, zero: 0.1, slope: 100}
+    out: {end: 20.00055276054476, away: 0.0005527605447603889, pk: 4.859982214458638, say: turn}
+  - in: {cover: 0, one: 0.05, zero: 0, slope: 100}
+    out: {end: 20.501015646514716, away: 0.5010156465147162, pk: 4.820723094157968, say: lever}
+  - in: {cover: 1, one: 0.05, zero: 0, slope: 100}
+    out: {end: 20.001888160048054, away: 0.0018881600480540328, pk: 4.76015613777164, say: covered}
+  - in: {cover: 2, one: 0, zero: 0, slope: 96}
+    out: {end: 20.138155927831274, away: 0.13815592783127428, pk: 4.84020686842025, say: slope}
+  - in: {cover: 0, one: -0.05, zero: -0.1, slope: 104}
+    out: {end: 19.399017025221546, away: -0.6009829747784536, pk: 4.5093698379298495, say: mixed}

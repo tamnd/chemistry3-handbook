@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này từ bảng số liệu của chương và một chương trình máy tính nhỏ. Chưa ai pha hai cốc này cho cuốn sách, nên mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này từ bảng số liệu của chương và một chương trình máy tính nhỏ. Chưa ai pha hai cốc này cho cuốn sách, nên mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 
@@ -75,7 +75,7 @@ Mọi thứ cho hai cốc, vẽ cùng một tỉ lệ. Hàng dưới: những g�
 | 330 | 16,0 | | 37,0 | |
 | 360 | 16,0 | | 36,9 | |
 
-Bảng ghi lại cứ ba số đọc thì một. Chương trình đã dùng các enthalpy mà bạn sẽ thấy bên dưới, ở phần "So sánh". Nó thêm vào độ tản mát 0,1 K, và một chỗ rò 0,25 J mỗi giây cho mỗi kelvin. Chỗ rò và tốc độ của hai phản ứng là do chúng tôi đoán, nên đồ thị của bạn có thể trông khác.
+Bảng ghi lại cứ ba số đo thì một. Chương trình đã dùng các enthalpy mà bạn sẽ thấy bên dưới, ở phần "So sánh". Nó thêm vào độ phân tán 0,1 K, và một chỗ rò 0,25 J mỗi giây cho mỗi kelvin. Chỗ rò và tốc độ của hai phản ứng là do chúng tôi đoán, nên đồ thị của bạn có thể trông khác.
 
 :::
 
@@ -92,7 +92,7 @@ Cả hai cốc theo @eq:hea-cup, $\Delta H = -C_p\,\Delta T/\xi$.
 
 ## Phân tích
 
-**Nhiệt độ.** Hãy làm như ở @sec:hea-leak. Vẽ tất cả các số đọc. Kẻ một đường thẳng qua các số đọc từ 180 s trở đi, và kéo nó ngược về thời điểm không. Hiệu với nhiệt độ lúc đầu là $\Delta T$. @fig:hea-lab-two-reactions cho thấy điều này với hai cốc mô phỏng.
+**Nhiệt độ.** Hãy làm như ở @sec:hea-leak. Vẽ tất cả các số đo. Kẻ một đường thẳng qua các số đo từ 180 s trở đi, và kéo nó ngược về thời điểm không. Hiệu với nhiệt độ lúc đầu là $\Delta T$. @fig:hea-lab-two-reactions cho thấy điều này với hai cốc mô phỏng.
 
 ::: figure fig:hea-lab-two-reactions {fig=p2-03-lab-two-reactions width=1}
 Cả hai cốc, mỗi cốc với đường thẳng kéo ngược về. Các vòng tròn là nhiệt độ mà một chiếc cốc không rò sẽ chỉ. **Mô phỏng.** Hãy vẽ các điểm của bạn bên cạnh.
@@ -147,8 +147,8 @@ Các con số này là cho nhiều nước. Trong cốc của bạn, các ion ch
 Đây là những nguyên nhân mà chúng tôi dự đoán. Chưa có bạn đọc nào gửi kết quả về.
 
 - **Cốc peroxide hầu như không ấm lên.** Chai để lâu quá, hoặc men đã chết. Hãy thêm một gam men nữa. Nếu nó lại sủi bọt thì lỗi là ở men.
-- **Sau 2 phút cốc soda vẫn còn lạnh thêm.** Soda nằm dưới đáy. Hãy khuấy, và chỉ dùng các số đọc sau số thấp nhất.
-- **Các số đọc về sau không nằm trên một đường thẳng.** Phản ứng còn chưa xong, hoặc nhiệt kế chạm vào thành cốc. Hãy đợi lâu hơn.
+- **Sau 2 phút cốc soda vẫn còn lạnh thêm.** Soda nằm dưới đáy. Hãy khuấy, và chỉ dùng các số đo sau số thấp nhất.
+- **Các số đo về sau không nằm trên một đường thẳng.** Phản ứng còn chưa xong, hoặc nhiệt kế chạm vào thành cốc. Hãy đợi lâu hơn.
 - **Giá trị peroxide của bạn thấp đi 20 phần trăm.** Nhãn có thể sai, xem bên dưới.
 
 ## Thay đổi một điều

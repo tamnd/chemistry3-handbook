@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy hình dung ba pin làm từ kẽm, đồng và bạc, mỗi kim loại đi với 1 mol/L ion của chính nó. Kẽm với đồng cho 1,10 V. Đồng với bạc cho 0,46 V. Kẽm với bạc cho 1,56 V. Cộng hai số đầu lại, bạn được số thứ ba. Đáng lẽ bạn đã đỡ được công dựng pin thứ ba.
+Hãy hình dung ba pin làm từ kẽm, đồng và bạc, mỗi kim loại đi với 1 mol/L ion của chính nó. Kẽm với đồng cho 1,10 V. Đồng với bạc cho 0,46 V. Kẽm với bạc cho 1,56 V. Cộng hai số đầu lại, bạn được số thứ ba. Vậy là không cần dựng pin thứ ba bạn cũng biết số của nó.
 
 Đó không phải là tình cờ. Sức điện động cho biết một electron rơi bao xa. Một electron rơi từ kẽm xuống đồng, rồi từ đồng xuống bạc, là đã rơi hết quãng từ kẽm xuống bạc, và nó có dừng lại giữa đường hay không thì cũng thế. Vậy mỗi nửa có độ cao riêng của mình, và một pin cho biết hiệu của hai độ cao, như @fig:ele-ladder-to-voltage vẽ. Hai mươi nửa thì cần hai mươi độ cao, chứ không cần 190 pin.
 

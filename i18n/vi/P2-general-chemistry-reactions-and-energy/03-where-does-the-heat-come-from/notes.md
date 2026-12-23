@@ -30,9 +30,9 @@ Túi lạnh leo dốc về năng lượng, và không ai đẩy nó. Chương 4 
 
 ## Các sách khác
 
-*Chemical Principles* của Atkins, Jones và Laverman [@atkins2016] đi qua cùng vùng đất này, nói nhiều hơn về nội năng và công. Cuốn sách của Flowers và các đồng tác giả đọc miễn phí được, và có nhiều bài tập loại đơn giản hơn hẳn [@flowers2019]. Ở cả hai cuốn, hãy tìm chữ "thermochemistry" (nhiệt hoá học) trong bảng tra cứu. Chúng tôi không lấy con số nào và hình nào từ hai cuốn ấy.
+*Chemical Principles* của Atkins, Jones và Laverman [@atkins2016] trình bày cùng những nội dung này, nói nhiều hơn về nội năng và công. Cuốn sách của Flowers và các đồng tác giả đọc miễn phí được, và có nhiều bài tập loại đơn giản hơn hẳn [@flowers2019]. Ở cả hai cuốn, hãy tìm chữ "thermochemistry" (nhiệt hoá học) trong bảng tra cứu. Chúng tôi không lấy con số nào và hình nào từ hai cuốn ấy.
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. "Món ăn giàu năng lượng", "thức uống tăng lực, cho bạn năng lượng", "tiết kiệm năng lượng". Ở câu nào từ ấy được dùng giống như trong chương này?
 2. Lửa cần củi và không khí. Ta trả tiền mua củi, rồi nói rằng nhiệt nằm trong củi. Ta có nói khác đi không, nếu phải mua cả oxygen?
