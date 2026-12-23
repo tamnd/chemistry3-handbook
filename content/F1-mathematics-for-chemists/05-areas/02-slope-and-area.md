@@ -75,7 +75,7 @@ $$ -I_0\,\tau\,\mathrm{e}^{-t/\tau} \qquad\text{has the slope}\qquad I_0\,\mathr
 Now the two ends, from 0 to $t$. At the start the power of e is 1, and minus minus is plus:
 $$ Q = -I_0\,\tau\,\mathrm{e}^{-t/\tau} + I_0\,\tau = I_0\,\tau\,\bigl(1 - \mathrm{e}^{-t/\tau}\bigr). $$ {#eq:are-charge}
 After ten minutes $t/\tau = 1$, and
-$$ Q = \qty{0.50}{A} \times \qty{600}{s} \times (1 - 0.368) = \qty{190}{C}. $$
+$$ Q = \qty{0.50}{A} \times \qty{600}{s} \times (1 - \qty{0.368}{}) = \qty{190}{C}. $$
 Two electrons make one atom of copper, and one mole of electrons has the charge $\const[4]{F}$ (@law:cor-faraday). With $\qty{63.55}{g/mol}$ this gives 62 mg of copper.
 :::
 
