@@ -4,7 +4,7 @@ title: Higher than before
 
 **Not yet tested by a person.** We planned this lab with a sum on paper. No person has done it yet, and we print no readings.
 
-## The question {#sec:ice-lab-question}
+## The question {#sec:ice-the-question}
 
 How much more room does ice need than the water it came from? You need no balance for this. A cup, a pen, a ruler and a freezer are enough, and one night of waiting.
 

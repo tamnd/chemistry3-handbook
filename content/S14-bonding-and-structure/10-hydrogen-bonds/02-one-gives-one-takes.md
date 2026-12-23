@@ -26,7 +26,7 @@ A *[hydrogen bond]{.idx}* needs three atoms.
 We draw the hydrogen bond as a dotted line from the H to the second atom. It is strongest when the three atoms stand in one line.
 :::
 
-::: figure fig:ice-three-views {fig=s14-10-three-views-ice width=1}
+::: figure fig:ice-three-looks {fig=s14-10-three-views-ice width=1}
 Ice in three views. Left, what you see. Middle, a piece of the net of molecules, with the oxygen atoms as balls and each hydrogen bond as a dotted line. Right, one molecule of water with the signs of chemistry, and the four dotted lines that end at it.
 :::
 

@@ -13,7 +13,7 @@ Ice floats because its molecules hold each other at a distance. What holds them 
 - *Four things that water does:* it has a skin, it climbs in paper, it warms slowly, and it dissolves what has places for it (@sec:ice-skin to @sec:ice-dissolves).
 - *Elsewhere.* Alcohols, sugar, ammonia and proteins have hydrogen bonds. In DNA two or three of them hold each pair of letters (@ex:ice-dna).
 
-::: figure fig:ice-summary {fig=s14-10-summary-dotted-line width=1}
+::: figure fig:ice-on-one-page {fig=s14-10-summary-dotted-line width=1}
 One dotted line and what comes from it. The numbers are from the chapter.
 :::
 
