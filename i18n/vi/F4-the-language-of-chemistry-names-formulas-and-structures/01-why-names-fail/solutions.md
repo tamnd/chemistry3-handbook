@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:one-word
 1. Sodium carbonate, E 500(i), hoặc sodium hydrogencarbonate, E 500(ii). Thiếu con số nhỏ thì bạn không nói được là chất nào.
 2. $2{,}0 / 105{,}988 = 0{,}01887$ mol, và $2 \times 0{,}01887 \times 22{,}990 = 0{,}87$ g.
-3. Baking soda. Từ 2,0 g bạn chờ đợi $2{,}0 / 84{,}006 \times 44{,}009 = 1{,}05$ g khí với baking soda và $2{,}0 / 105{,}988 \times 44{,}009 = 0{,}83$ g với soda giặt. Một phần khí ở lại trong chất lỏng, nên lượng mất đi đo được nhỏ hơn số tính được một chút. 1,0 g đã là nhiều hơn mức soda giặt có thể cho.
+3. Baking soda. Theo phép tính, 2,0 g cho $2{,}0 / 84{,}006 \times 44{,}009 = 1{,}05$ g khí với baking soda và $2{,}0 / 105{,}988 \times 44{,}009 = 0{,}83$ g với soda giặt. Một phần khí ở lại trong chất lỏng, nên lượng mất đi đo được nhỏ hơn số tính được một chút. 1,0 g đã là nhiều hơn mức soda giặt có thể cho.
 4. Một tên cho hai chất. Với hai mươi tên, bạn có thể không tìm ra món đồ, hoặc mua nó hai lần. Với một tên cho hai thứ, bạn có thể lấy nhầm mà không hề nhận ra.
 :::
 

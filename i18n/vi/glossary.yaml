@@ -415,6 +415,41 @@ entries:
     home: F1
     source: GDPT 2018
     note: the word of school geometry; the handbook uses it for the angle between two planes of bonds too
+  - en: eigenvalue
+    vi: giá trị riêng
+    home: F1
+    source: choice of this project
+    note: "the number that belongs to a direction a matrix keeps. No textbook was opened for this term yet"
+  - en: eigenvector
+    vi: vectơ riêng
+    home: F1
+    source: choice of this project
+    note: "the text of F1 also says mũi tên giữ nguyên hướng. No textbook was opened for this term yet"
+  - en: determinant
+    vi: định thức
+    home: F1
+    source: choice of this project
+    note: "the word that stands in Slater determinant too. No textbook was opened for this term yet"
+  - en: symmetric stretch
+    vi: dao động kéo dãn đối xứng
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: antisymmetric stretch
+    vi: dao động kéo dãn phản đối xứng
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: bending vibration
+    vi: dao động uốn
+    home: F1
+    source: choice of this project
+    note: "a motion of a molecule. No textbook was opened for this term yet"
+  - en: coupling
+    vi: sự ghép
+    home: F1
+    source: choice of this project
+    note: "of two pendulums, of two motions or of two orbitals. No textbook was opened for this term yet"
   - en: vector product
     vi: tích có hướng
     home: F1
@@ -2134,6 +2169,66 @@ entries:
     note: "no textbook was opened for this term yet"
   - en: Ellingham diagram
     vi: giản đồ Ellingham
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: zeroth law of thermodynamics
+    vi: định luật thứ không của nhiệt động lực học
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermal effusivity
+    vi: hệ số thấm nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: touch factor
+    vi: hệ số chạm
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: gas thermometer
+    vi: nhiệt kế khí
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Boltzmann constant
+    vi: hằng số Boltzmann
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: open system
+    vi: hệ mở
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: closed system
+    vi: hệ kín
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isolated system
+    vi: hệ cô lập
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: equation of state
+    vi: phương trình trạng thái
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: extensive quantity
+    vi: đại lượng quảng tính
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: intensive quantity
+    vi: đại lượng cường tính
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: state of a system
+    vi: trạng thái của một hệ
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
