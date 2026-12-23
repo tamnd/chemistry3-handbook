@@ -19,7 +19,7 @@ You know the four concentrations. So you can do what is hardly ever possible: yo
 1. Run the program for each of the four files.
 2. Divide each area by the concentration in the name of the file, 1.00, 0.50, 0.25 or 0.10 mg/mL.
 3. For the right floor all four quotients must be the same. Compare.
-4. Run it for the blank.
+4. Run it for the blank. It prints the three areas, and then it stops with a message: there is no peak whose foot it could find.
 5. Move the right limit from 5.2 to 5.4 min and do it again. How much does each floor change?
 
 ::::
