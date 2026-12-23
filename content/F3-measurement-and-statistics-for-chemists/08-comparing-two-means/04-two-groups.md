@@ -83,7 +83,7 @@ Sometimes the scatter is the question. Is the new balance steadier than the old 
 $$ F = \frac{s_1^2}{s_2^2}, $$ {#eq:two-f}
 with the larger one on top. If the true scatter is the same, $F$ is near 1, and tables say how far from 1 chance can bring it. Such a table needs two numbers, the degrees of freedom on top and below.
 
-For the globe $F = 93$ with 7 on top and 6 below (@fig:two-squares-of-scatter). The table of NIST has 8.26 as the limit that chance passes in 1 of 100 cases [@nistftable], and our program finds the same 8.26. This is for someone who named the upper group before the first reading. If you look first and then put the larger one on top, count twice the chance. For the ratio 93 it is still only 1 in 47 000. So the larger scatter of the compounds is not an accident of these fifteen fillings.
+For the globe $F = 93$ with 7 on top and 6 below (@fig:two-squares-of-scatter). The table of NIST has 8.26 as the limit that chance passes in 1 of 100 cases [@nistftable], and our program finds the same 8.26. This is for someone who named the upper group before the first reading. If you look first and then put the larger one on top, count twice the chance. For the ratio 93 it is still only 1 in 47,000. So the larger scatter of the compounds is not an accident of these fifteen fillings.
 
 ::: figure fig:two-squares-of-scatter {fig=f3-08-squares-of-scatter width=0.8}
 The squares of the two standard deviations, drawn as areas. The ratio of the areas is $F$. The dashed square is 8.26 times as large as the small one, the limit for 1 case in 100. Data: [@rayleigh1894].
