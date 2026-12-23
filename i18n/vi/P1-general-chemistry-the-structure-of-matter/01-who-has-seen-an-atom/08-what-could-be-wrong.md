@@ -85,7 +85,7 @@ Bên trái là 500 bước **mô phỏng**, vẽ tất cả từ một điểm, 
 
 ## Độ bất định nào là trung thực? {#sec:ato-lab-perrin-honest}
 
-Người chỉ tin vào độ tản mát sẽ viết $N_\mathrm{A} = (7{,}1 \pm 0{,}1)\times10^{23}$. Con số 1,6 phần trăm được tính đúng, vậy mà giá trị thật nằm ngoài hẳn. Nhìn thêm nhiều lần cũng không cứu được. Với một triệu hạt, bạn sẽ có $7{,}12 \pm 0{,}01$, và sai một cách tự tin hơn.
+Người chỉ tin vào độ phân tán sẽ viết $N_\mathrm{A} = (7{,}1 \pm 0{,}1)\times10^{23}$. Con số 1,6 phần trăm được tính đúng, vậy mà giá trị thật nằm ngoài hẳn. Nhìn thêm nhiều lần cũng không cứu được. Với một triệu hạt, bạn sẽ có $7{,}12 \pm 0{,}01$, và sai một cách tự tin hơn.
 
 Có hai loại sai số, và chúng cần hai cách chữa. *Ngẫu nhiên* làm các con số lệch về cả hai phía, và nó nhỏ lại khi bạn đếm nhiều hơn. Sai số *cố định*, chẳng hạn bán kính sai, đẩy mọi kết quả về cùng một phía. Đếm thêm không bao giờ làm lộ nó. Chỉ một cách thứ hai mới làm được, một cách ít dựa hay không dựa vào con số ấy. Ở cách thứ nhất, bán kính đi vào với luỹ thừa bậc ba, ở cách thứ hai chỉ một lần. Nếu bán kính là chỗ yếu, hai cách phải lệch nhau. Bạn được 7,1 và 6,5.
 

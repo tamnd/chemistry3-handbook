@@ -7,3 +7,5 @@ url: https://data.energizer.com/pdfs/alkaline_appman.pdf
 accessed: 2026-12-22
 open: true
 note: Fourteen pages of a maker of batteries. Parts of the cell and the reactions on pages 2 and 3, run time of an AA cell on page 10.
+uses:
+  P3/02: "The run time of an AA cell at 100 mA, about 25 hours, from the graph on page 10."

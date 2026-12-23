@@ -1,0 +1,14 @@
+key: mcdermott2024
+type: article
+authors: [Luca McDermott, Zach G. Walters, Sarah A. French, Allison M. Clark, Jiaming Ding, Andrew V. Kelleghan, K. N. Houk, Neil K. Garg]
+title: "A solution to the anti-Bredt olefin synthesis problem"
+journal: Science
+volume: 386
+number: 6721
+year: 2024
+pages: "eadq3519"
+doi: 10.1126/science.adq3519
+open: false
+note: "Alkenes with a double bond at the head of a small bridge were made for a moment and caught by a partner. Only the abstract was read."
+uses:
+  O1/09: The rule about bridges has an exception.

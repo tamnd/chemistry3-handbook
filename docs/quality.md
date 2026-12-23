@@ -8,7 +8,7 @@ This file gives how Chemistry 3.0 knows that a chapter and a volume are right, s
 
 ### What chb checks today
 
-These checks are in chb 0.1.13.
+These checks are in chb 0.1.14.
 
 | Check | Codes | What it finds |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ These are not in `chb` yet. The check of the data folders is a script of this re
 
 GitHub does not check a pull request or a push. The writer runs the checks of the changed volume on a computer before the merge and writes the commit and the result in the pull request. The release of the day runs the full check once.
 
-`scripts/ci.sh` is the script that CI runs: the roadmap checks, the dash check, the Go tests, and `chb check` and `chb check --lang vi --no-web` with the version that `EDITION` pins. In a pull request `chb check` has the option `--changed-since`: a fault that main has too, in a volume that the pull request does not change, is printed as "already on main" and does not make the pull request red. On main and before a release every fault counts. The figures and the books build on a server (D21).
+`scripts/ci.sh` is the script that CI runs: the roadmap checks, the dash check, the Go tests, and `chb check` and `chb check --lang vi --no-web` with the version that `EDITION` pins. In a pull request `chb check` has the option `--changed-since`: a fault that main has too, in a volume that the pull request does not change, is printed as "already on main" and does not make the pull request red. On main and before a release every fault counts. Before a merge, `chb check --merged origin/main` finds what the branch and main break together, as two equal labels. The figures and the books build on a server (D21).
 
 A machine cannot see whether a chapter is clear, whether a picture misleads, or whether a mechanism is the right one. People and careful second readers do that.
 

@@ -10,7 +10,7 @@ $$
 $$
 :::
 
-Two molecules of gas become five, so the pressure in the closed vessel rises. A gauge follows it. From each reading the authors computed how much $\ce{N2O5}$ was left (@sec:fas-gauge shows why this takes some care). They gave it as a pressure, the pressure that this gas has when it fills the vessel with nothing else in it. Here are six of the 16 readings of their run 26. The unit is the millimetre of mercury: \qty{1}{mmHg} is 133.322 Pa.
+Two molecules of gas become five, so the pressure in the closed vessel rises. A gauge follows it. The authors plotted their readings, drew a curve through them, and took the pressures of their table from the curve. From each pressure they computed how much $\ce{N2O5}$ was left (@sec:fas-gauge shows why this takes some care). They gave it as a pressure, the pressure that this gas has when it fills the vessel with nothing else in it. Here are six of the 16 points of their run 26. The unit is the millimetre of mercury: \qty{1}{mmHg} is 133.322 Pa.
 
 | Time, min | 3 | 6 | 9 | 12 | 22 | 30 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -26,12 +26,12 @@ Do not make this gas. It is a strong oxidizer, and the brown $\ce{NO2}$ that com
 
 ## The rate over an interval {#sec:fas-average-rate}
 
-How fast does the gas fall apart? Take two readings and compare. From 3 to 9 minutes the pressure of $\ce{N2O5}$ falls by $258.4 - 148.5 = 109.9$ mmHg. That is \qty{18.3}{mmHg} in each minute, on the average. From 22 to 30 minutes it falls by 23.3 mmHg, which is only \qty{2.9}{mmHg} in each minute.
+How fast does the gas fall apart? Take two points and compare. From 3 to 9 minutes the pressure of $\ce{N2O5}$ falls by $258.4 - 148.5 = 109.9$ mmHg. That is \qty{18.3}{mmHg} in each minute, on the average. From 22 to 30 minutes it falls by 23.3 mmHg, which is only \qty{2.9}{mmHg} in each minute.
 
 A change divided by the time that it took is an [average rate]{.idx}. In @fig:fas-two-averages it is the slope of the straight line through two points of the curve. The first line is steep and the second is nearly flat. So "the rate" of this reaction is not one number. The reaction gets slower while it runs.
 
 ::: figure fig:fas-two-averages {fig=p2-06-two-averages width=0.8}
-The average rate falls. Run 26 of [@daniels1921] at 55 °C: 18.3 mmHg per minute from 3 to 9 min, 2.9 from 22 to 30 min. The curve is the fit of the 16 readings.
+The average rate falls. Run 26 of [@daniels1921] at 55 °C: 18.3 mmHg per minute from 3 to 9 min, 2.9 from 22 to 30 min. The curve is the fit of the 16 points.
 :::
 
 Chemists count in moles, so they want a rate in moles for each litre and each second. A gas at a pressure $p$ has the concentration $c = p/RT$, from the gas law of volume P1, Chapter 13.
@@ -43,12 +43,12 @@ The pressure falls by $\Delta p = \qty{109.9}{mmHg}$ in $\Delta t = \qty{6}{min}
 $$ \frac{\Delta p}{R\,T\,\Delta t} = \frac{\Delta p}{\const[4]{R} \times T \times \Delta t} = \qty{1.49e-5}{mol/(L s)}. $$
 In one second, 15 millionths of a mole of $\ce{N2O5}$ vanish from each litre.
 
-Is that slow? The gas starts with 331.3 mmHg, which is $\qty{331.3}{mmHg} / (\const[4]{R} \times T) = \qty{0.01619}{mol/L}$. At this rate all of it would be gone after $\qty{0.01619}{mol/L} / \qty{1.49e-5}{mol/(L s)} = \qty{1090}{s}$, about 18 minutes. The table says that some is still there after 30 minutes. That fits: the rate falls on the way.
+Is that slow? The authors computed a start of 331.3 mmHg, which is $\qty{331.3}{mmHg} / (\const[4]{R} \times T) = \qty{0.01619}{mol/L}$. At this rate all of it would be gone after $\qty{0.01619}{mol/L} / \qty{1.49e-5}{mol/(L s)} = \qty{1090}{s}$, about 18 minutes. The table says that some is still there after 30 minutes. That fits: the rate falls on the way.
 :::
 
 ## The rate at one moment {#sec:fas-rate-at-a-moment}
 
-How fast is the reaction at 9 minutes, and not over some interval around it? Make the interval shorter. The readings are a minute or more apart, so use the curve that fits all 16 of them.
+How fast is the reaction at 9 minutes, and not over some interval around it? Make the interval shorter. The points are a minute or more apart, so use the curve that fits all 16 of them.
 
 | Interval | Its length, min | Slope, mmHg/min |
 | --- | --- | --- |
@@ -59,7 +59,7 @@ How fast is the reaction at 9 minutes, and not over some interval around it? Mak
 The slopes settle down. The straight line through the two points turns into the [tangent]{.idx}, the line that touches the curve at 9 minutes and has its direction there. Its slope is the derivative $\mathrm{d}p/\mathrm{d}t$ of math3:N1, Chapter 7: $-13.4$ mmHg/min at this moment. In @fig:fas-tangent-on-curve you see the line turn.
 
 ::: figure fig:fas-tangent-on-curve {fig=p2-06-tangent-on-curve width=1 interactive=tangent-on-curve}
-The slope at one time. The line through two points 12 min apart falls by 14.1 mmHg per minute, the curve at 9 min by 13.4. The closer the two points, the nearer the two slopes. The dots are readings of run 26 [@daniels1921], the curve is the fit to them.
+The slope at one time. The line through two points 12 min apart falls by 14.1 mmHg per minute, the curve at 9 min by 13.4. The closer the two points, the nearer the two slopes. The dots are the points of run 26 [@daniels1921], the curve is the fit to them.
 :::
 
 The minus sign says that $\ce{N2O5}$ goes away. It says nothing about the reaction running backward.

@@ -24,6 +24,12 @@ $$ 1.96\,\sqrt{2}\,s = 2.8\,s. $$ {#eq:man-limit}
 4. For two results from one laboratory put $s = s_\mathrm{r}$. For one result from each of two laboratories put $s = s_\mathrm{R}$.
 :::
 
+In @fig:man-where-the-28-comes-from you see the bell of step 1 grow wider, and the two limits of step 3.
+
+::: figure fig:man-where-the-28-comes-from {fig=f3-11-where-the-28-comes-from width=1}
+Above, the bell of one result. Below, the bell of the difference between two results. It is 1.41 times as wide, and so its limits stand at $2.8\,s$ and not at $1.96\,s$.
+:::
+
 ::: example ex:man-two-reports (The shop and the magazine)
 Do 123 and 141 mg/kg disagree? Each is a single result from one portion.
 
@@ -49,7 +55,11 @@ The picture also tells the other half of the story. If *one* laboratory had foun
 Most of us never see a trial. We see one report, with a mean of $N$ results and perhaps an $s$. What is the uncertainty of this mean? The $s/\sqrt{N}$ of Chapter 3 contains only the repeats. The error of the laboratory is in it as well, and the laboratory does not know its size. A trial does. By step 2 of @der:man-two-parts
 $$ u = \sqrt{s_\mathrm{L}^2 + \frac{s_\mathrm{r}^2}{N}}. $$ {#eq:man-one-report}
 
-For L118 its own three results give $1.0/\sqrt{3} = 0.6$ mg/kg. With the trial it is $\sqrt{12.9^2 + 6.8^2/3} = 13.5$ mg/kg, more than twenty times as much. The certified value lies 10 mg/kg away from its mean. Measured with the 0.6 that is a disaster. Measured with the 13.5 it is ordinary.
+For L118 its own three results give $1.0/\sqrt{3} = 0.6$ mg/kg. With the trial it is $\sqrt{12.9^2 + 6.8^2/3} = 13.5$ mg/kg, more than twenty times as much. The certified value lies 10 mg/kg away from its mean. Measured with the 0.6 that is a disaster. Measured with the 13.5 it is ordinary (@fig:man-honest-bar).
+
+::: figure fig:man-honest-bar {fig=f3-11-honest-bar width=1}
+One mean with two bars. Each bar reaches one standard uncertainty to each side, and so does the band of the certified value. Computed from [@phillips2016, Table 2 and page 6].
+:::
 
 So how do you know the numbers of a method without a trial of your own? Good written methods come with them. Behind such a method there was a trial, and at its end you find a line like "$s_\mathrm{r} = 0.9$ percent, $s_\mathrm{R} = 1.6$ percent". After thousands of trials with foods and medicines there is also a rule of thumb: the scatter inside a laboratory is typically one half to two thirds of the scatter among laboratories [@horwitz2006, page 1095]. In our trial without L137 it is $6.8/14.6 = 0.47$, a little less than a half.
 

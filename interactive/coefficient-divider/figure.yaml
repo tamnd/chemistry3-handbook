@@ -1,0 +1,43 @@
+# P4, chapter 1. The reader chooses a substance and a way to write the equation, and sees its slope at the start, its number in the
+# equation and the quotient. The bulb is run 26 of 1921: 331.3 mmHg = 44.17 kPa of N2O5 and k = 0.0900 per minute, as if all NO2 were
+# single. The still picture is figs/P4/p4-01-coefficient-divider.py: NO2 with the two equations.
+inputs:
+  - key: what
+    label: {en: "Substance (1 N₂O₅, 2 NO₂, 3 O₂)", vi: "Chất (1 N₂O₅, 2 NO₂, 3 O₂)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: way
+    label: {en: "Equation (1 as in the text, 2 all numbers doubled)", vi: "Phương trình (1 như trong bài, 2 nhân đôi mọi hệ số)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: slope
+    label: {en: "Slope at the start", vi: "Độ dốc lúc đầu"}
+    unit: "kPa/min"
+    digits: 2
+  - key: front
+    label: {en: "Number in the equation, with a minus for what is used up", vi: "Hệ số trong phương trình, mang dấu trừ nếu chất bị tiêu thụ"}
+    digits: 1
+  - key: rate
+    label: {en: "Slope divided by the number", vi: "Độ dốc chia cho hệ số"}
+    unit: "kPa/min"
+    digits: 2
+say:
+  single:
+    en: "Three substances have three slopes, and each slope divided by its number gives {rate}. This is the rate of this equation."
+    vi: "Ba chất có ba độ dốc, và mỗi độ dốc chia cho hệ số của nó đều cho {rate}. Đó là tốc độ của phương trình này."
+  double:
+    en: "The slope of the substance is the same as before. The numbers are doubled, so the rate is half as large: {rate}."
+    vi: "Độ dốc của chất vẫn như trước. Các hệ số tăng gấp đôi nên tốc độ chỉ còn một nửa: {rate}."
+# By hand: 0.0900 x 44.1696 = 3.97526. The slope of NO2 is 2 x 3.97526 = 7.95052, and that of oxygen 1.98763.
+checks:
+  - in: {what: 2, way: 1}
+    out: {slope: 7.9505241479999995, front: 2, rate: 3.9752620739999998, say: single}
+  - in: {what: 1, way: 2}
+    out: {slope: -3.9752620739999998, front: -2, rate: 1.9876310369999999, say: double}
+  - in: {what: 3, way: 1}
+    out: {slope: 1.9876310369999999, front: 0.5, rate: 3.9752620739999998, say: single}

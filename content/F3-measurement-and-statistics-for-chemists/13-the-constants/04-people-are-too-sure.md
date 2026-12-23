@@ -68,7 +68,11 @@ Take the two causes one by one, because you will meet both.
 
 *A budget has only the lines that somebody thought of.* The authors knew their scatter and wrote it down. Nobody has a line "the peak is not an echo". What you have not thought of gives you no feeling of doubt. So a budget is always a lower limit of the uncertainty.
 
-*We stop searching when the result looks right.* Suppose that you titrate a vinegar whose label says 5 percent. You find 6.1. You check the burette, the standard solution and the sum, and you find a mistake. The next day you find 5.1, and you write it down and go home. There may be as many mistakes in this result as in the other one, but nobody has searched for them. So results that agree with what we expect get through more easily, and the next person expects them even more.
+*We stop searching when the result looks right.* Suppose that you titrate a vinegar whose label says 5 percent. You find 6.1. You check the burette, the standard solution and the sum, and you find a mistake. The next day you find 5.1, and you write it down and go home. There may be as many mistakes in this result as in the other one, but nobody has searched for them. So results that agree with what we expect get through more easily, and the next person expects them even more. @fig:con-when-the-search-stops shows how such a search moves the results of a hundred people.
+
+::: figure fig:con-when-the-search-stops {fig=f3-13-when-the-search-stops width=1}
+**Simulated.** One hundred people titrate a vinegar with 5.4 percent of acid, and the label says 5. Half of all titrations have a mistake in them. Above, everybody does the work a second time and reports the second result. Below, only people who are more than 0.3 from the label do it again, up to three times.
+:::
 
 This is not a fault of astronomers, or of the year 1958. One study collected 41,000 results for 3200 quantities and compared them in pairs [@bailey2017, Table I]. It asked how often two results are more than two uncertainties apart. For honest bars this happens in 5 of 100 pairs. @fig:con-two-disagree has the answers.
 
