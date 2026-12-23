@@ -44,9 +44,9 @@ The sheet for the lab. The line of experiment A is filled in up to the third ste
 | B | 54 | 1.86 | 1.79 to 1.92 | carbon dioxide |
 | C | 35 | 1.34 | 1.26 to 1.42 | oxygen |
 
-**A cannot decide.** Two grains more or less are a lot when the gas has only three and a half. A small difference between two large numbers is a weak number. With a band of one grain the experiment does not even shut out carbon dioxide.
+**A cannot decide.** Two grains more or less are too many when the gas has only three and a half. A small difference between two large numbers is a weak number. With a band of one grain the experiment does not even shut out carbon dioxide.
 
-**B is sharp and wrong.** Here the amounts are twelve times larger, and the band is narrow. It says carbon dioxide, and the gas was oxygen. How can that be? By the volume, 78 cubic inches of oxygen weigh about 39 grains. But 54 grains were missing. So 15 grains went somewhere else, perhaps as small drops of metal that nobody found. Lavoisier says himself that he lays the *whole* loss of weight on the gas. The doubt of one grain that we allowed was a doubt about the balance. The fault was not in the balance.
+**B is sharp and wrong.** Here the amounts are about thirteen times larger, and the band is narrow. It says carbon dioxide, and the gas was oxygen. How can that be? By the volume, 78 cubic inches of oxygen weigh about 39 grains. But 54 grains were missing. So 15 grains went somewhere else, perhaps as small drops of metal that nobody found. Lavoisier says himself that he lays the *whole* loss of weight on the gas. The doubt of one grain that we allowed was a doubt about the balance. The fault was not in the balance.
 
 He was not deceived, by the way. He shook the gas with lime water, and it did not turn milky, as it does with fixed air. An animal lived in it, and a candle burned more brightly [@lavoisier1775]. The weight by itself would have led him to the wrong gas, and three other tests held him back.
 

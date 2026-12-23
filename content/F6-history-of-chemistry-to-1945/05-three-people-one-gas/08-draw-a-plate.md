@@ -13,7 +13,7 @@ In @sec:tpo-read-plate you read a plate of 1789. Now you make one. You need a th
 You need about 40 minutes, the paper and a pencil.
 
 ::: safety
-- **Empty and cold:** the thing that you draw is empty, clean and cold, because hot drinks and steam burn the skin. Nothing is heated in this lab, and nothing is filled in.
+- **Empty and cold:** the thing that you draw is empty, clean and cold, because hot drinks and steam burn the skin. Take nothing with a cable or a plug, because the thing is washed afterwards, and an electric thing that gets wet can give a shock. Nothing is heated in this lab, and nothing is filled in.
 - **Who:** a reader under 14 asks an adult first which thing may leave the shelf. A glass vessel stays on the shelf, and you draw it there, because broken glass cuts. With whole and unbroken things you need no safety glasses.
 - **Whole things:** do not take anything apart that stays in one piece when you wash it. A pump or a whistle can have a spring or a small part, and a small part can block the throat of a child.
 - **Small children:** no child under six is in the room.

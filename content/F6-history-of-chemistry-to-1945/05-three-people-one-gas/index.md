@@ -8,9 +8,9 @@ Three desks and a drawing board, each with a year. At the first desk a gas was m
 
 Would you trust a mouse?
 
-On 8 March 1775 Joseph Priestley procured a mouse. He had a new kind of air in a glass vessel, and he had already measured it in his usual way. The number was so good that he did not believe it. So he wanted a second opinion, and he put the mouse into the air. In common air, he writes, a mouse of this size would have lived about a quarter of an hour. This one lived a full half hour. He took it out, and it seemed to be dead. But it was only chilled. He held it to the fire, and it "presently revived" [@priestley1775, page 16].
+On 8 March 1775 Joseph Priestley procured a mouse. He had a strange air in a glass vessel. A week before he had tested it in his usual way, and the test said: common air. He was "perfectly satisfied" with this. He wanted the mouse only "for the satisfaction of others", and he put it into the air. In common air, he writes, a mouse of this size would have lived about a quarter of an hour. This one lived a full half hour. He took it out, and it seemed to be dead. But it was only chilled. He held it to the fire, and it "presently revived" [@priestley1775, page 16]. He had taken the mouse to convince other people. Now it was he who began to doubt.
 
-Priestley told it to everybody, for he never made a secret of what he saw. What he did not know was that a pharmacist in Sweden had made the same air at least two years before him, and had written it into his notes. In Paris a third man would soon say that both of them had the gas in their hands and the wrong idea in their heads. And at a drawing table in the same house in Paris sat a woman who made the plates from which chemists all over Europe learned how the thing was done.
+Priestley told it to everybody, for he never made a secret of what he saw. What he did not know was that a pharmacist in Sweden had made the same air about two years before him, and had written it into his notes. In Paris a third man would soon say that both of them had the gas in their hands and the wrong idea in their heads. And at a drawing table in the same house in Paris sat a woman who made the plates from which chemists all over Europe learned how the thing was done.
 
 Who discovered oxygen?
 

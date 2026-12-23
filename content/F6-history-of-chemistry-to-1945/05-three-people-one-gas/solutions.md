@@ -9,7 +9,7 @@ title: Answers
 :::
 
 ::: answer chk:tpo-close
-The sheet is not good, although it closes. 4 1/2 grains are 239 mg, and 6 cubic inches are 119 cm³. This makes 2.01 g/L. Oxygen has 1.33 g/L, and even carbon dioxide has only 1.83. By the volume the gas weighed about 3.0 grains. So 1 1/2 grains went somewhere else, and a good place to look for them is under the table.
+The sheet is not good, although it closes. 6 grains are 319 mg, and 9 cubic inches are 179 cm³. This makes 1.79 g/L, and oxygen has only 1.33. By the volume the gas weighed about 4.5 grains. So 1 1/2 grains of the lost weight were no gas. They are metal that nobody has weighed, and a good place to look for it is under the table.
 :::
 
 ::: answer chk:tpo-plate
@@ -17,7 +17,7 @@ In the bottle in which the tube from the left ends in the liquid, the gas has to
 :::
 
 ::: answer chk:tpo-ice
-$100 \times 334 = 33\,400$ J for each gram, or 33.4 kJ/g. This is 9.1 more than 24.3, and $9.1/24.3 = 0.37$. So the old number is 37 percent too *high*. With charcoal 2 percent too low, hydrogen 30 percent too low and phosphorus 37 percent too high, no single leak in the machine can explain all three.
+$100 \times 334 = 33{,}400$ J for each gram, or 33.4 kJ/g. This is 9.1 more than 24.3, and $9.1/24.3 = 0.37$. So the old number is 37 percent too *high*. With charcoal 2 percent too low, hydrogen 30 percent too low and phosphorus 37 percent too high, no single leak in the machine can explain all three.
 :::
 
 ::: answer chk:tpo-which-stay
@@ -41,7 +41,7 @@ A may stay: many have tried and nobody could divide it. B goes, because somebody
 :::
 
 ::: solution exr:tpo-wax-and-oil
-1. Wax: $133.2 \times 334 = 44\,500$ J/g, or 44.5 kJ/g. Oil: $148.9 \times 334 = 49\,700$ J/g, or 49.7 kJ/g.
+1. Wax: $133.2 \times 334 = 44{,}500$ J/g, or 44.5 kJ/g. Oil: $148.9 \times 334 = 49{,}700$ J/g, or 49.7 kJ/g.
 2. Charcoal 32.2, wax 44.5, oil 49.7, hydrogen 98.7.
 3. That both lie between carbon and hydrogen is no surprise. That the oil lies above the wax is one, for oxygen in a fuel makes its heat smaller, since a part of the fuel is as good as burned already. One of the two numbers must be poor. From these numbers we cannot say which.
 4. The ice and the fuel are weighed in the same unit, and it goes away in the ratio.
@@ -66,13 +66,13 @@ A may stay: many have tried and nobody could divide it. B goes, because somebody
 ::: solution exr:tpo-mouse-as-instrument
 1. For example its size, its age, how warm it is, how much it moves, and whether it is ill or afraid.
 2. A lower limit. We know only that it would have lived at least so long.
-3. The mouse breathes out carbon dioxide, and in a closed jar this gas grows with each breath. It can harm the mouse while there is still oxygen enough. The cold of the glass is another possible reason: the first mouse was chilled.
+3. The mouse breathes out carbon dioxide, and in a closed jar this gas grows with each breath. It can harm the mouse while there is still oxygen enough. Priestley himself suspects another reason, the cold: he had not put the vessel in a warm place.
 4. The two have different faults. If a mouse is ill, the second test does not know it. When both say the same, one common error is hard to imagine. If you use the mouse twice, you get the same fault twice.
 :::
 
 ::: solution exr:tpo-two-sentences
 1. "The air itself entire" has become "the most salubrious and purest portion of the air". Between them lies the idea that air has parts.
-2. That Lavoisier knew in 1775 that air has parts, one year after the visit of Priestley. In fact it took him up to three years more.
+2. That Lavoisier knew in 1775 that air has parts, half a year after the visit of Priestley. In fact it took him up to three years more.
 3. It is not wrong, and every good author does it. It would have been fair to print beside the paper which sentences are new and when they were written.
 4. "Received" helps when two people have the same result: it shows who had it finished, so it serves the first meaning. "Published" serves the second one. For the third meaning no date helps. One has to read the paper.
 :::
@@ -110,7 +110,7 @@ Write first what comes in and what stays behind: $m_0 + m_\text{r} - m_\text{w}$
 
 ::: solution exr:tpo-room-gets-in
 1. The mass $m_\text{ice} = m_0 + m_\text{r} - m_\text{w}$ runs out. So $q = L\,m_\text{ice}/m_\text{fuel} = (L\,m_0/m_\text{fuel})\,(1 + (m_\text{r} - m_\text{w})/m_0)$, and the first bracket is $q_0$.
-2. $32\,800/334 = 98.2$ pounds. The book has 96.5, so $m_\text{r} - m_\text{w} = -1.7$ pounds. A little water stayed inside.
+2. $32{,}800/334 = 98.2$ pounds. The book has 96.5, so $m_\text{r} - m_\text{w} = -1.7$ pounds. A little water stayed inside.
 3. No. It shows only that the *difference* is small. If the room had melted 10 pounds and 11.7 pounds of water had stayed in the ice, the result would be the same. Two faults can hide each other.
 4. $m_0$ is ten times smaller and the difference is the same, so the error in percent is ten times as large. That is why one burns as much as one can.
 5. Fill the machine in the same way, put nothing into the cage, or a cold body, and wait as long as before. What runs out is $m_\text{r}$, less the water that stays. For $m_\text{w}$ one can weigh the wet ice, or begin with ice that is wet already. The outer jacket of the machine was there to make $m_\text{r}$ small.

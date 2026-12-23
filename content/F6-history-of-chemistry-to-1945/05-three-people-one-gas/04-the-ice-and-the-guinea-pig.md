@@ -59,7 +59,7 @@ One pound of charcoal melted 96 pounds and 8 ounces of ice [@lavoisier1789, page
 
 *The ratio.* 8 ounces are half a pound, so it is 96.5.
 
-*The heat.* $96.5 \times 334 = 32\,200$ J/g, or 32.2 kJ/g.
+*The heat.* $96.5 \times 334 = 32{,}200$ J/g, or 32.2 kJ/g.
 
 *Today.* One mole of carbon, 12.01 g, gives 393.5 kJ when it burns to carbon dioxide [@nistcarbondioxide2026]. That is $393.5/12.01 = 32.8$ kJ/g.
 
@@ -73,7 +73,7 @@ One pound of hydrogen melted 295 pounds, 9 ounces and 3 1/2 *gros* of ice [@lavo
 
 *The ratio.* 9 ounces are $9/16 = 0.5625$ pound. 3 1/2 *gros* are $3.5/128 = 0.0273$ pound. Together 295.59.
 
-*The heat.* $295.59 \times 334 = 98\,700$ J/g, or 98.7 kJ/g.
+*The heat.* $295.59 \times 334 = 98{,}700$ J/g, or 98.7 kJ/g.
 
 *Today.* 2.016 g of hydrogen give 285.8 kJ when liquid water forms [@nistwater2026]. That is $285.8/2.016 = 141.8$ kJ/g.
 
@@ -127,13 +127,13 @@ In ten hours the guinea pig melted 13 ounces, 1 *gros* and 13 1/2 grains of ice,
 
 *The ratio.* $10.4/13.15 = 0.79$. The burning of charcoal explains 79 percent of the heat.
 
-*In units of today.* 13.15 ounces are 403 g of ice, and they take 134 kJ. In 36 000 seconds this is 3.7 W.
+*In units of today.* 13.15 ounces are 403 g of ice, and they take 134 kJ. In 36,000 seconds this is 3.7 W.
 
 *Check.* A small lamp of a bicycle has about this power. And 79 percent is far too close to be an accident, and too far from 100 to be the end of the matter.
 :::
 
 ::: figure fig:tpo-animal {fig=f6-05-animal-and-ember width=0.9}
-The same fixed air, and nearly the same ice. The left bar is the glowing charcoal, the right bar is the guinea pig. The gap has two reasons, and they knew one of them.
+The same fixed air, and nearly the same ice. The left bar is the glowing charcoal, the right bar is the guinea pig. The gap has three reasons. They knew two of them, the cold feet and the water of the breath, and they did not know the third one, the hydrogen in the food.
 :::
 
 They looked for the missing part. The feet and ears of the animal had become colder in the machine, and this heat was no new heat. Some water of its breath had run into the vessel. So they say that one should take off an ounce or two, or even more. Then the two numbers lie close together. Their sentence has become famous, and here it is in our words: "So breathing is a burning, a slow one, it is true, but otherwise perfectly like that of charcoal" [@lavoisierlaplace1783].
@@ -152,7 +152,7 @@ What did they think they were measuring? In the paper of 1783 the two authors gi
 **Caloric** was the name for a fluid without a weight that was thought to be the cause of heat. It goes between the parts of a body and drives them apart; so ice melts and water turns into steam. No such substance exists.
 :::
 
-It explained a lot. A gas was for Lavoisier a base joined with much caloric. When oxygen gas goes into the metal, the caloric comes free, and the fire is hot. This is why he says that the metal takes "the base" of the good air. In his system the heat of a flame does not come from the fuel but from the oxygen gas.
+It explained many things at once. A gas was for Lavoisier a base joined with much caloric. When oxygen gas goes into the metal, the caloric comes free, and the fire is hot. This is why he says that the metal takes "the base" of the good air. In his system the heat of a flame does not come from the fuel but from the oxygen gas.
 
 He was careful with it all the same. One is not obliged to take it for a real substance, he writes; it is enough to think of it as "the repulsive cause, whatever that may be, which separates the particles of matter from each other" [@lavoisier1790, part I, chapter I].
 

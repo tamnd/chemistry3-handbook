@@ -5,14 +5,14 @@ from _f6_05 import (
     math, page, say, sheet, smooth, tint,
 )
 
-FOOT = (["thought that fire", "air and phlogiston", "make heat"], ["kept phlogiston", "to the end"], ["did not say who", "had told him of", "the gas"], ["wrote her name", "very small, in a", "corner"])
+FOOT = (["thought that fire", "air and phlogiston", "make heat"], ["kept phlogiston", "to the end"], ["did not say who", "had told him of", "the gas"], ["wrote her name in", "small letters, in", "a corner"])
 
 
 @figure("f6-05-summary-three-people", size=(FULL, 2.95), aspect="auto", kind="drawing",
         alt="Four cards. Scheele: the gas, with a bladder. Priestley: the news, with a letter. Lavoisier: the meaning, with a "
             "balance. Paulze Lavoisier: the picture, with a drawing of a bulb and a bell. At the foot: Scheele thought that fire "
             "air and phlogiston make heat; Priestley kept phlogiston to the end; Lavoisier did not say who had told him; she wrote "
-            "her name very small in a corner.")
+            "her name in small letters in a corner.")
 def summary_three_people(c):
     page(c, FULL, 2.95)
     people = (("Scheele", "the gas", SCHEELE, FOOT[0]), ("Priestley", "the news", PRIESTLEY, FOOT[1]), ("Lavoisier", "the meaning", LAVOISIER, FOOT[2]), ("Paulze Lavoisier", "the picture", PAULZE, FOOT[3]))

@@ -18,8 +18,8 @@ readout:
     digits: 0
 say:
   s0:
-    en: "Before 1773. Scheele has the gas in Uppsala, and it stands in his notes. Nobody else knows it."
-    vi: "Trước năm 1773. Scheele đã có khí này ở Uppsala, và nó nằm trong sổ ghi chép của ông. Không ai khác biết."
+    en: "Before 1773. Scheele has the gas in Uppsala, and it stands in his notes. We know of nobody else who had it."
+    vi: "Trước năm 1773. Scheele đã có khí này ở Uppsala, và nó nằm trong sổ ghi chép của ông. Chúng ta không biết còn ai khác đã có khí này."
   s1:
     en: "1 August 1774. Priestley has the gas in England. He does not know what he has."
     vi: "Ngày 1 tháng 8 năm 1774. Priestley có khí này ở Anh. Ông không biết mình đang có gì."
