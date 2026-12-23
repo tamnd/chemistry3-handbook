@@ -2,7 +2,7 @@
 # Movement leaves the share 7.8/11.3, which was measured for ethanol and is used for all five liquids. The still picture is figs/F2/f2-03-glove-clock.py.
 inputs:
   - key: liquid
-    label: {en: "Liquid: 1 acetone, 2 acetic acid, 3 ethanol, 4 hexane, 5 isopropyl alcohol", vi: "Chất lỏng: 1 axeton, 2 axit axetic, 3 etanol, 4 hexan, 5 cồn isopropyl"}
+    label: {en: "Liquid: 1 acetone, 2 acetic acid, 3 ethanol, 4 hexane, 5 isopropyl alcohol", vi: "Chất lỏng: 1 acetone, 2 acetic acid, 3 ethanol, 4 hexane, 5 isopropyl alcohol"}
     min: 1
     max: 5
     step: 1
@@ -14,7 +14,7 @@ inputs:
     step: 0.2
     start: 1
   - key: moves
-    label: {en: "Hand: 1 at rest, 2 it works", vi: "Bàn tay: 1 để yên, 2 đang làm việc"}
+    label: {en: "Hand: 1 at rest, 2 it works", vi: "Bàn tay: 1 để yên, 2 cử động"}
     min: 1
     max: 2
     step: 1

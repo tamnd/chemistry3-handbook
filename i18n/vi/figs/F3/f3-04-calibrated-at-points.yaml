@@ -1,0 +1,5 @@
+"display minus true, in degrees": "số hiện trừ giá trị thật, độ"
+"temperature, in degrees Celsius": "nhiệt độ, độ Celsius"
+"one year later": "một năm sau"
+"on the day": "vào ngày ấy"
+"The error of a thermometer in degrees against the temperature from 0 to 100. Three dots at 0, 50 and 100 are joined by dashed straight lines. A solid curve goes through the three dots too, but at 25 it is 0.3 degrees above the straight line and at 75 it is 0.2 below it. A second curve, one year later, has the same shape and is a quarter of a degree higher, so it misses the dots.": "Sai số của một nhiệt kế, tính bằng độ, theo nhiệt độ từ 0 đến 100. Ba chấm ở 0, 50 và 100 nối với nhau bằng các đoạn thẳng đứt nét. Một đường cong liền nét cũng đi qua ba chấm ấy, nhưng ở 25 nó cao hơn đoạn thẳng 0,3 độ và ở 75 nó thấp hơn 0,2 độ. Đường cong thứ hai, một năm sau, có cùng hình dạng và cao hơn một phần tư độ, nên nó không đi qua các chấm."
