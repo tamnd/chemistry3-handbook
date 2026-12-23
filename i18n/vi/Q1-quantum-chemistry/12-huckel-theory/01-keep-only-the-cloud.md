@@ -89,7 +89,7 @@ Bốn phân tử có bốn nguyên tử carbon, các bảng và các mức của
 :::
 
 ::: remark rem:huc-not-only-carbon (Các nguyên tử khác)
-Một nguyên tử nitrogen (nitơ) hay oxygen (oxi) trong vòng có một $\alpha$ khác và một $\beta$ khác. Người ta cộng một con số vào số không trên đường chéo, và thay đổi các số bên cạnh nó. Các con số ấy có trong những bảng số, và bảng nào cũng được làm ra cho khớp với một điều gì đó. Chúng ta ở lại với carbon, vì ở đó mô hình không có con số nào để người ta vặn cho đến khi khớp.
+Một nguyên tử nitơ (nitrogen) hay oxygen (oxi) trong vòng có một $\alpha$ khác và một $\beta$ khác. Người ta cộng một con số vào số không trên đường chéo, và thay đổi các số bên cạnh nó. Các con số ấy có trong những bảng số, và bảng nào cũng được làm ra cho khớp với một điều gì đó. Chúng ta ở lại với carbon, vì ở đó mô hình không có con số nào để người ta vặn cho đến khi khớp.
 :::
 
 ::: check chk:huc-tables
