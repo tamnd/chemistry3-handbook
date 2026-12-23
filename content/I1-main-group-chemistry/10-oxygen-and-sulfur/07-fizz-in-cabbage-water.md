@@ -16,7 +16,7 @@ Sulfur dioxide in water is an acid, and it is gone when the gas is gone. You wil
 The two open cups in the evening and in the next morning. The colours are what we expect, and no photograph.
 :::
 
-::: lab lab:sul-fizzy-cabbage (Does an acid leave when its gas leaves?) {kind=home kit=kitchen adult=true materials="red-cabbage 50 g, warm-water 100 mL, sparkling-water 100 mL, water, coffee-filter 1 piece, safety-glasses 2 pieces"}
+::: lab lab:sul-fizzy-cabbage (Does an acid leave when its gas leaves?) {kind=home kit=kitchen,pharmacy adult=true materials="red-cabbage 50 g, warm-water 100 mL, sparkling-water 100 mL, water, coffee-filter 1 piece, safety-glasses 2 pieces"}
 
 You and an adult do this together. It takes an hour in the evening and ten minutes in the morning.
 
