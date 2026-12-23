@@ -53,6 +53,6 @@ The mean of the densities is 4.25 g/cm³, and measured is 4.809. That is 12 perc
 
 A part of that success is luck. Sulfur and tellurium, the pair above and below, give 4.15, and that is 13.7 percent too low, with no bromine in it. Arsenic and bromine, the pair left and right, give 4.35, and that is 9.5 percent too low. So you may leave bromine out only for a reason that you have before you look at the answer. "The number does not suit me" is no reason.
 
-Many tables have 3.10 g/cm³ for bromine at 25 °C [@pubchem2026], and our source has 2.928 [@robie1995]. With 3.10 the mean of all four is 4.29, which is 10.7 percent too low. The answer stays the same.
+Many tables have 3.10 g/cm³ for bromine at 25 °C [@pubchembromine2026], and our source has 2.928 [@robie1995]. With 3.10 the mean of all four is 4.29, which is 10.7 percent too low. The answer stays the same.
 
 The formula is $\ce{H2Se}$, and the shells are 2, 8, 18, 6. This time the mean of left and right gives the right number of hydrogen atoms too, two between three and one. It did not with the chlorides. A rule that works once is a guess, and the column has the reason.

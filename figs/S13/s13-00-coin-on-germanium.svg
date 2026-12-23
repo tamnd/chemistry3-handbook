@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure s13-00-coin-on-germanium from figs/S13/s13-00-coin-on-germanium.py, function nine; fig:s13-coin-on-germanium -->
-<metadata id="m3-figure">{"name": "s13-00-coin-on-germanium", "source": "figs/S13/s13-00-coin-on-germanium.py", "function": "nine", "labels": ["fig:s13-coin-on-germanium"], "sha256": "ba1730945d04fbe7ca89f004b105a580a218dd44b415ca6499309812c1f6c565", "kind": "map", "alt": "Nine cells of the periodic table in three rows: Al, Si, P, then Ga, a coin with a question mark, As, then In, Sn, Sb. Each cell has its proton number, from 13 to 51, and the coin lies on the number 32. Beside it stand five questions: the mass of an atom, the mass of one cubic centimetre, the oxide, the chloride, and why."}</metadata>
+<metadata id="m3-figure">{"name": "s13-00-coin-on-germanium", "source": "figs/S13/s13-00-coin-on-germanium.py", "function": "nine", "labels": ["fig:s13-coin-on-germanium"], "sha256": "fa71c1e08a1cd48ccccec4d2e95fdc7a5e0bb11ad78290fdd87db20375e2b26c", "kind": "map", "alt": "Nine cells of the periodic table in three rows: Al, Si, P, then Ga, a coin with a question mark, As, then In, Sn, Sb. Each cell has its proton number, from 13 to 51, and the coin lies on the number 32. Beside it stand five questions: the mass of an atom, the mass of one cubic centimetre, the oxide, the chloride, and why."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

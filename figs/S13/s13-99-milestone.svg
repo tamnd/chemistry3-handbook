@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure s13-99-milestone from figs/S13/s13-99-milestone.py, function cross; fig:s13-milestone -->
-<metadata id="m3-figure">{"name": "s13-99-milestone", "source": "figs/S13/s13-99-milestone.py", "function": "cross", "labels": ["fig:s13-milestone"], "sha256": "b3eba6989be0fc77510d83ffacfd9d0f68bf902c3bce5478209655a4599e9999", "kind": "map", "alt": "A coin with a question mark on the place 32, and four cards around it. Above: silicon, 14, mass 28.085, density 2.33, SiO2, SiCl4, shells 2, 8, 4. Left: gallium, 31, mass 69.723, density 5.907, Ga2O3, GaCl3, shells 2, 8, 18, 3. Right: arsenic, 33, mass 74.922, density 5.78, As2O5, AsCl3, shells 2, 8, 18, 5. Below: tin, 50, mass 118.71, density 7.287, SnO2, SnCl4, shells 2, 8, 18, 18, 4."}</metadata>
+<metadata id="m3-figure">{"name": "s13-99-milestone", "source": "figs/S13/s13-99-milestone.py", "function": "cross", "labels": ["fig:s13-milestone"], "sha256": "722a8a90150ea5e358539b9b33f5d4cceeccfca211f6f7a456113f2422bbbeb5", "kind": "map", "alt": "A coin with a question mark on the place 32, and four cards around it. Above: silicon, 14, mass 28.085, density 2.33, SiO2, SiCl4, shells 2, 8, 4. Left: gallium, 31, mass 69.723, density 5.907, Ga2O3, GaCl3, shells 2, 8, 18, 3. Right: arsenic, 33, mass 74.922, density 5.78, As2O5, AsCl3, shells 2, 8, 18, 5. Below: tin, 50, mass 118.71, density 7.287, SnO2, SnCl4, shells 2, 8, 18, 18, 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
