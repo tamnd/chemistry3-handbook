@@ -48,7 +48,7 @@ There is a second story in the same report. For $\ce{H+ + PO4^{3-} <=> HPO4^{2-}
 ::: misconception mis:eqc-constants-exact (Constants from a table are exact)
 *The idea:* a number with three decimals in a printed table is a fact, like the number of letters in a word.
 
-*What is true:* each constant is a measurement that somebody made, with an uncertainty, at one temperature and in one water. Others copied it, sometimes with a slip. The three decimals tell you how it was written and not how sure it is. The two tables of @ex:eqc-which-constant differ by a factor of a hundred thousand. We found no study on how many people hold this idea.
+*What is true:* each constant is a measurement that somebody made, with an uncertainty, at one temperature and in one water. Others copied it, sometimes with a slip. The three decimals tell you how it was written and not how sure it is. The two tables of @ex:eqc-which-constant differ by a factor of a hundred thousand. How far this moves an answer, you see in @sec:eqc-shake. We found no study on how many people hold this idea.
 :::
 
 ## Shake the constants {#sec:eqc-shake}
@@ -74,7 +74,7 @@ The phosphate of the well water with the full list and with a list that lacks on
 ::: misconception mis:eqc-not-listed (What the program does not list is not there)
 *The idea:* the program would tell me if there were something else in the water.
 
-*What is true:* the program knows the 15 names that you gave it, and it divides the totals among them. If a species is missing, its share goes to the others, and every balance still closes. A program can find amounts. It cannot find names. For these you need chemistry, a second list to compare with, or a measurement. We found no study on this idea.
+*What is true:* the program knows the 15 names that you gave it, and it divides the totals among them. If a species is missing, its share goes to the others, and every balance still closes. A program can find amounts. It cannot find names. For these you need chemistry, a second list to compare with, or a measurement (@lab:eqc-phosphate-buffers). We found no study on this idea.
 :::
 
 ::: figure fig:eqc-error-found {fig=f5-09-error-program-found-it width=0.95}

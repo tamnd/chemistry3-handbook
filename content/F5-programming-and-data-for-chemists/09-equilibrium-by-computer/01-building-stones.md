@@ -68,7 +68,7 @@ Reactions that follow one another multiply their constants, so their logarithms 
 
 Now take the logarithm on both sides, for any species. A product becomes a sum, and a power becomes a factor.
 
-::: law law:eqc-mass-action (The amount of a word) {evidence=ex:eqc-one-amount lean="none: the empirical law of mass action, written with logarithms"}
+::: law law:eqc-mass-action (The amount of a word) {evidence=lab:eqc-phosphate-buffers lean="none: the empirical law of mass action, written with logarithms"}
 Let $x_j$ be the logarithm of the amount of the stone $j$, in mol/L. Then the amount $c_i$ of the species $i$ is given by
 $$ \lg c_i = \lg K_i + \sum_j a_{ij}\, x_j . $$ {#eq:eqc-mass-action}
 It holds at rest and at one temperature. As it stands here it takes amounts for activities, which is good for water with little salt (@sec:eqc-salt).
