@@ -26,6 +26,8 @@ Calcium and magnesium need another idea, and you have met it in Chapter 2 (@sec:
 $$ [\ce{Mg^2+}] = \frac{6.9 \times 10^{-12}}{(0.010)^2} = 6.9 \times 10^{-8}\ \mathrm{mol/L} $$
 can stay in the water. The water of the lower village had $9.0 \times 10^{-4}$. So of ten thousand magnesium ions, not even one is left. The others sit in a fine white solid at the bottom of the flask, and a claw at pH 12 leaves them there for the short time of a titration (@fig:edt-magnesium-out). Calcium hydroxide is far more soluble, and calcium stays.
 
+Do the same sum for pH 10, and you get a surprise. With $1.0 \times 10^{-4}$ mol/L of hydroxide ions the limit is $6.9 \times 10^{-4}$ mol/L, a little less than the lower village has. So pH 10 is not far inside the safe side. It is the border. The claws help, for each one that closes takes a magnesium ion out of this sum. But a flask with the buffer in it should not stand and wait.
+
 ::: figure fig:edt-magnesium-out {fig=a1-07-magnesium-falls-out width=1}
 The same water at pH 10 and at pH 12. Left, both metals swim and both get a claw. Right, magnesium is in the solid, and only calcium answers.
 :::
@@ -43,7 +45,7 @@ The same water at pH 10 and at pH 12. Left, both metals swim and both get a claw
 :::
 
 ::: figure fig:edt-two-runs {fig=a1-07-two-runs-two-metals interactive=choose-the-conditions width=1}
-Two accounts for one water. The run at pH 10 counts both metals, and the run at pH 12 counts calcium. In the web edition you choose the pH and the mask for four metals, and you see who answers.
+Two accounts for one water. The run at pH 10 counts both metals, and the run at pH 12 counts calcium. In the web edition you choose a glass with two metals, the pH and a mask, and you see who answers.
 :::
 
 The dye has to be another one, too. Calmagite is blue only between pH 8.5 and 11 [@harveyedta2026]. Murexide is one that is used for calcium up to pH 13 [@harveyedta2026].
