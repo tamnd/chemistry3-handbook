@@ -48,7 +48,7 @@ def cards(c):
         f.curve(g, 400, 1600, color=colour, width=2.0)
         end = f(1600, g(1600))
         words(c, (end[0] + 0.08, end[1] + dy), text, pos="right", colour=colour)
-    zero, unit = 10.75, 0.082
+    zero, unit = 10.7, 0.077
     for k, (t, _) in enumerate(CARDS):
         y = 7.6 - 2.62 * k
         c.rounded_rect(6.7, y - 2.0, 13.4, y + 0.45, 0.12, color=GREY, fill=tint(GREY, 0.96), width=0.8)
