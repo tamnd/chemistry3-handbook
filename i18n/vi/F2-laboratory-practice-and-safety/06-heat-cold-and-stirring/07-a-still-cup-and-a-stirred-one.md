@@ -77,7 +77,7 @@ Hãy đọc phần này trước.
 | 1,5 | | | |
 | cứ thế đến 6 | | | |
 
-Vẽ cả ba đường cong lên một tờ giấy, thời gian sang phải và nhiệt độ lên trên.
+Vẽ kết quả của cả ba lượt lên một tờ giấy, thời gian sang phải và nhiệt độ lên trên.
 
 :::
 
