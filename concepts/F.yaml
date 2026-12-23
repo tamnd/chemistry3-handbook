@@ -1260,6 +1260,7 @@
 - id: token
   term:
     en: token
+    vi: token
   forms:
     en: [tokens]
   home: F5/01-hello-water/02-one-letter-at-a-time
@@ -1267,6 +1268,7 @@
 - id: parser
   term:
     en: parser
+    vi: bộ phân tích cú pháp
   forms:
     en: [parsers]
   home: F5/01-hello-water/03-the-pile-of-open-brackets
@@ -1274,6 +1276,7 @@
 - id: unit-test
   term:
     en: unit test
+    vi: bài kiểm thử đơn vị
   forms:
     en: [unit tests]
   home: F5/02-tests/01-eight-green-lamps
@@ -1281,6 +1284,7 @@
 - id: tolerance
   term:
     en: tolerance
+    vi: dung sai
   forms:
     en: [tolerances]
   home: F5/02-tests/02-nearly-the-same
@@ -1288,6 +1292,7 @@
 - id: rounding-error
   term:
     en: rounding error
+    vi: sai số làm tròn
   forms:
     en: [rounding errors]
   home: F5/02-tests/02-nearly-the-same
