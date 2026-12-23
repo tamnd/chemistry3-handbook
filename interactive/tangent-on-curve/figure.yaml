@@ -1,7 +1,7 @@
 # P2, chapter 6. A straight line through two points of the curve turns into the tangent when the points come together.
 # The curve is the fit of run 26 of Daniels and Johnston (1921) at 55 °C, p = p0 exp(-k t) with p0 = 335.346 mmHg and
-# k = 0.0900240 per minute, from the sixteen readings in data/P2/daniels-johnston-1921/extract/run-26.csv (the same fit
-# as in figs/P2/_p2_06.py). The dots are the readings. The still picture is figs/P2/p2-06-tangent-on-curve.py.
+# k = 0.0900240 per minute, from the sixteen points in data/P2/daniels-johnston-1921/extract/run-26.csv (the same fit
+# as in figs/P2/_p2_06.py). The dots are the points of the table. The still picture is figs/P2/p2-06-tangent-on-curve.py.
 inputs:
   - key: t
     label: {en: "Time, <var>t</var> (min)", vi: "Thời điểm, <var>t</var> (min)"}
