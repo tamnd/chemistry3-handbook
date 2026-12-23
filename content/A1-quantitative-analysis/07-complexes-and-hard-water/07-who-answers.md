@@ -21,7 +21,7 @@ Write your guess down first. Of the four glasses I will manage ______ with the p
 - Two helpers: "mask that hides aluminium" and "way back with zinc".
 
 ::: figure fig:edt-lab-cards {fig=a1-07-lab-four-cards width=1}
-Four of the twelve cards. Each metal has its $\log_{10} K'$ on it, for the pH values where it can be titrated.
+Four of the twelve cards. A card for a metal has its row of the table on it.
 :::
 
 **The numbers.** Copy the row of each metal onto its card.

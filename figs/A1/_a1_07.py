@@ -7,6 +7,7 @@ its letters or its own shape, so that the figures read in grey too.
 
 import csv
 import math
+import random
 from pathlib import Path
 
 import numpy as np
@@ -17,7 +18,7 @@ from _a1_numbers import LOGK_EDTA, PKA_EDTA, shares
 W = 13.46                                                    # the width of a page across the text, in centimetres
 CLAW = TITRANT
 CA, MG, ZN, AL, FE, NI = ANALYTE, PRODUCT, "#475569", "#7E22CE", "#9A3412", "#4D7C0F"
-EDGE, INK = "#9AA3AF", "#1F2937"
+EDGE, INK, SALT = "#9AA3AF", "#1F2937", "#7C3AED"
 RED, VIOLET, BLUE = "#B0204C", "#7B3FA0", "#2456C8"          # the flask with calmagite: wine red, both, blue; our shades
 LOGK = {**LOGK_EDTA, "Fe": LOGK_EDTA["Fe(III)"], "Ni": 18.62, "Cd": 16.46}
 DYE = {"Mg": 5.69, "Ca": 3.64}                               # log K' of calmagite at pH 10
@@ -130,6 +131,45 @@ def box(c, x0, y0, x1, y1, head="", foot="", r=0.1, fill=None):
         c.text(((x0 + x1) / 2, y0 - 0.36), STRUT + foot, color="mutedtext")
 
 
+def rows(nx, ny, room):
+    """Places in nx columns and ny rows, each moved a little from its corner of the net, the same at each run."""
+    x0, y0, x1, y1 = room
+    rng = random.Random(7)
+    dx, dy = (x1 - x0) / nx, (y1 - y0) / ny
+    return [(x0 + dx * (i + 0.5 + rng.uniform(-0.14, 0.14)), y0 + dy * (j + 0.5 + rng.uniform(-0.14, 0.14))) for j in range(ny) for i in range(nx)]
+
+
+def softener(c, answer):
+    """The water of the lower village in front of a softener and behind it. One ion stands for 0.1 mmol/L."""
+    page(c, 5.3, 2.4)
+    order = list("CMCCMCCMCCMCCMCMCCMCMCCMC")
+    assert (order.count("C"), order.count("M")) == (16, 9) and 2 * 16 + 2 * 9 == 50
+    for x0, head in ((0.1, "in front of the softener"), (8.16, "behind the softener")):
+        box(c, x0, 1.35, x0 + 5.2, 5.2, head, fill="#F6FAFD")
+    for m, (x, y) in zip(order, rows(5, 5, (0.2, 1.45, 5.2, 5.1)), strict=True):
+        metal(c, x, y, {"C": "Ca", "M": "Mg"}[m], 0.14)
+    c.text((2.7, 0.98), STRUT + "50 plus charges", color="mutedtext")
+    if answer:
+        for x, y in rows(10, 5, (8.25, 1.45, 13.27, 5.1)):
+            sodium(c, x, y)
+        c.text((10.76, 0.98), STRUT + "50 plus charges", color="mutedtext")
+    else:
+        c.text((10.76, 3.3), "?", size="Large", color="mutedtext")
+    c.arrow((5.45, 3.28), (8.0, 3.28), width=1.4)
+    c.polygon([(5.85, 2.2), (7.55, 2.2), (7.55, 4.4), (5.85, 4.4)], fill="#F3E3C8", color="#8A6D3B", width=1.2)
+    c.text((6.7, 3.55), STRUT + "resin", color="#6B4F1D")
+    c.text((6.7, 3.0), STRUT + "with Na$^+$", color="#6B4F1D")
+    for x, words, what in ((1.3, "Ca$^{2+}$", "Ca"), (3.9, "Mg$^{2+}$", "Mg"), (6.5, "Na$^+$", "Na")):
+        sodium(c, x, 0.32) if what == "Na" else metal(c, x, 0.32, what, 0.14)
+        c.text((x + 0.35, 0.32), STRUT + words, pos="right", gap=0, color="mutedtext")
+    c.text((8.6, 0.32), STRUT + "one ion for 0.1 mmol/L", pos="right", gap=0, color="mutedtext")
+
+
+def sodium(c, x, y, r=0.13):
+    """A sodium ion: a small violet triangle."""
+    c.polygon([(x - r, y - 0.75 * r), (x + r, y - 0.75 * r), (x, y + r)], fill=SALT, color=SALT, width=0.6)
+
+
 def rivers():
     """The forty rivers in mmol/L: name, calcium, magnesium, hardness, and the plus charges of sodium with potassium."""
     f, out = Path(__file__).resolve().parents[2] / "data/A1/rivers-1963/extract/rivers.csv", []
@@ -144,6 +184,7 @@ def rivers():
     return out
 
 
-__all__ = ["AL", "ANALYTE", "BLUE", "CA", "CLAW", "DYE", "EDGE", "FE", "GREY", "INDICATOR", "INK", "K10", "LOGK", "MG", "NI", "PRODUCT", "RED", "RIGHT", "STRUT",
+__all__ = ["AL", "ANALYTE", "BLUE", "CA", "CLAW", "DYE", "EDGE", "FE", "GREY", "INDICATOR", "INK", "K10", "LOGK", "MG", "NI", "PRODUCT", "RED", "RIGHT", "SALT", "STRUT",
            "TITRANT", "VIOLET", "W", "WRONG", "ZN", "alpha", "box", "burette", "claw", "cross", "curve", "dot", "draw", "drop", "dye", "flask", "free", "graph",
-           "hook", "logk", "metal", "page", "pm", "ring", "rivers", "tint"]
+           "hook", "logk", "metal", "page", "pm", "ring", "rivers", "sodium", "softener",
+           "tint"]
