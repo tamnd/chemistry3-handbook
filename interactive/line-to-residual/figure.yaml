@@ -22,7 +22,7 @@ say:
     vi: "Đường thẳng đang được đặt nằm ngang. Các điểm đi theo nó."
   zoom:
     en: "The line lies flat, and the picture is enlarged. A bow appears."
-    vi: "Đường thẳng đã nằm ngang và hình được phóng to. Một vòng cung hiện ra."
+    vi: "Đường thẳng đã nằm ngang và hình được phóng to. Một hình cung hiện ra."
   bow:
     en: "The largest residual is 3.8 mV. The voltages are known a hundred times better than that."
     vi: "Phần dư lớn nhất là 3,8 mV. Các điện thế được biết chính xác hơn thế khoảng một trăm lần."
