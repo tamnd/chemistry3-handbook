@@ -3,7 +3,7 @@ title: For the adult
 ---
 
 ::: note {for=parents}
-**What the chapter is for.** The child learns two words, waterproof and soak up, and meets the first fair test. The words are in the school programme of England for Year 1, which also asks for the best material for an umbrella [@dfescience2013]. The fair test is the harder idea. Children like to change everything at once. Ask "What is different?" before each test, and leave the answer to the child.
+**What the chapter is for.** The child learns two words, waterproof and soak up, and meets the first fair test. The words are in the school programme of England for Year 1, which also gives the best material for an umbrella as an example of a test [@dfescience2013]. The fair test is the harder idea. Children like to change everything at once. Ask "What is different?" before each test, and leave the answer to the child.
 
 **What children say.** In a class of five and six year olds, one child said that only plastic is waterproof, and another one said that waterproof things are soft. A third child changed her mind while the others gave their reasons [@mcguigan2018]. These are single children, so we do not know how many think so. We found no study for this age about a test with two changes.
 

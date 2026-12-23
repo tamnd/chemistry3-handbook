@@ -32,11 +32,11 @@ title: Answers
 ## The problems
 
 ::: answer exr:wet-on-top-or-in
-On top: the window, the boot and the pan. In: the shirt, the paper and the towel.
+The shirt, the paper and the towel.
 :::
 
 ::: solution exr:wet-on-top-or-in
-Glass, rubber and metal are waterproof. Cloth and paper soak up water. The three things of cloth and paper are soft or thin, but this is not the reason. A rubber boot is soft too.
+Cloth and paper soak up water. Glass, rubber and metal are waterproof. A drop can fall into the open boot. It stays in there as a drop, and the rubber does not soak it up.
 :::
 
 ::: answer exr:wet-umbrella
@@ -104,7 +104,7 @@ Cotton has little holes between its threads. It soaks up the water of the puddle
 :::
 
 ::: answer exr:wet-in-or-out
-For example: sponge, in; window, on top.
+For example: a sponge soaks up, and on a window the water stays on top.
 :::
 
 ::: solution exr:wet-in-or-out

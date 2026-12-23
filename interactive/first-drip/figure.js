@@ -16,11 +16,11 @@ chbFigure("first-drip", (function () {
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
-      var k = kind(v), n = Math.round(v.spoons), drips = n >= DRIP[k];
-      return { drips: drips ? 1 : 0, say: n === 0 ? "start" : drips ? "drip" : k === 4 ? "on-top" : "not-yet" };
+      var k = kind(v), n = Math.min(Math.round(v.spoons), DRIP[k]), drips = n === DRIP[k];     // the test stops at the first drip
+      return { count: n, say: n === 0 ? "start" : drips ? "drip" : k === 4 ? "on-top" : "not-yet" };
     },
     draw: function (v) {
-      var k = kind(v), n = Math.round(v.spoons), drips = n >= DRIP[k], out = [], i, x;
+      var k = kind(v), n = Math.min(Math.round(v.spoons), DRIP[k]), drips = n === DRIP[k], out = [], i, x;
       function path(d, fill, line, width) {
         out.push('<path d="' + d + '" fill="' + fill + '" stroke="' + line + '" stroke-width="' + width + '" stroke-linejoin="round" stroke-linecap="round"/>');
       }
@@ -39,7 +39,7 @@ chbFigure("first-drip", (function () {
       // the bowl, and the water in it
       path("M" + (X - 91) + " " + (Y - 70) + "Q" + (X - 84) + " " + Y + " " + X + " " + Y + "Q" + (X + 84) + " " + Y + " " + (X + 91) + " " + (Y - 70) + "Z", "#FCEBAE", "#8A6A1E", 2.2);
       if (drips) {
-        var h = 9 + 2 * Math.min(n - DRIP[k], 8), u = Math.sqrt(h / 70), w = 0.93 * u * (91 * u + 168 * (1 - u));
+        var h = 9, u = Math.sqrt(h / 70), w = 0.93 * u * (91 * u + 168 * (1 - u));
         path("M" + (X - w) + " " + (Y - h) + "Q" + (X - 0.7 * w) + " " + (Y - 2) + " " + X + " " + (Y - 2) + "Q" + (X + 0.7 * w) + " " + (Y - 2) + " " + (X + w) + " " + (Y - h) + "Z", "#A9DBF2", "none", 0);
         oval(X, Y - h, w, 5, "#D3EEFA", "#4A9CC7", 1.4);
       }

@@ -27,7 +27,7 @@ Which two soak up water? Which two keep it out?
 :::
 
 ::: note {for=parents}
-Ask: Where did the water go? Do not say: It is gone.
+Ask: Where did the water go? Do not say: It is gone. Keep a hand lens out of the sun, and nobody looks at the sun through it.
 :::
 
 ::: check chk:rain-on-teddy

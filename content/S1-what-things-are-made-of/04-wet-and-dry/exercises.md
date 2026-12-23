@@ -7,7 +7,7 @@ A problem with one star needs one idea. A problem with two stars needs two.
 :::
 
 ::: exercise exr:wet-on-top-or-in {level=1 kind=context}
-A drop of water falls on each thing. Does it stay on top, or does it go in?
+A drop of water falls on each thing. Which things soak it up?
 
 ::: figure fig:wet-problem-six-things {fig=s1-04-problem-six-things width=1}
 Six things in the rain.
@@ -60,7 +60,7 @@ Teddy makes boots of cotton. He steps into a puddle. What happens?
 :::
 
 ::: exercise exr:wet-in-or-out {level=1 kind=context}
-A game for two. One says a thing, such as a sponge or a window. The other one calls "in" or "on top". Then change over.
+A game for two. One says a thing, such as a sponge or a window. The other one calls "soaks up" or "stays on top". Then change over.
 :::
 
 ::: exercise exr:wet-snails {level=2 kind=context}
