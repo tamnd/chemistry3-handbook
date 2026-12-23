@@ -22,7 +22,7 @@ You drop half an effervescent vitamin C tablet into an open cup with 100 mL of w
 - **Do not put your face over the cup.** Look from the side.
 - **Warm water, not hot:** 45 °C is the top. No kettle and no cooker. Water from a tap can be hotter than this and burn the skin. So the adult pours cold water into the jug first and adds warm water after it. The thermometer tells the temperature before a hand goes in. Wipe up water on the floor at once.
 - **Not for drinking.** Nobody drinks what is in a cup, and nobody eats a tablet. Close the tube at once and put it where no child can reach it, because the tablets look like sweets.
-- **The thermometer** is one without mercury. Some have a button battery, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the thermometer goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
+- **The thermometer** has a display or a red liquid. An old one with a silver thread inside does not belong in this lab. Some have a button battery, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the thermometer goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Throw away:** pour each cup down the sink with water. Wipe up drops with a wet cloth. Rinse the cups well.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Under 14 years:** an adult stays at the table. No child under six years and no animal is near it.
@@ -30,7 +30,7 @@ You drop half an effervescent vitamin C tablet into an open cup with 100 mL of w
 
 :::
 
-**On the table.** You need two light plastic cups of a quarter of a litre, a plastic measuring jug, a thermometer without mercury, a spoon, a phone that films or a clock with seconds, and five dry tablets. @fig:war-lab-five-cups shows the plan.
+**On the table.** You need two light plastic cups of a quarter of a litre, a plastic measuring jug, a thermometer with a display or a red liquid, a spoon, a phone that films or a clock with seconds, and five dry tablets. @fig:war-lab-five-cups shows the plan.
 
 ::: figure fig:war-lab-five-cups {fig=p4-05-lab-five-cups width=1}
 Ten runs, two in each water. The two halves of one tablet go into the same temperature. The order is mixed, and the numbers on the cups show it. A drawing.
