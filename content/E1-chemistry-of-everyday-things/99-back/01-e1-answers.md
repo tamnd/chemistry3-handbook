@@ -32,6 +32,6 @@ One sentence for a door is short, and something is missing in each. The section 
 9. **Limescale, rust and drains.** The kind of dirt decides, and not the strength of the cleaner: an acid takes limescale, and grease needs something else (@sec:scl-kinds-of-dirt).
 10. **Paint, glue and plastic.** A glue must first flow into all the small valleys of both sides, and then it must stop flowing, so that it can carry a load (@law:glu-wet-then-stop).
 11. **Batteries, lamps and screens.** A crystal gives blue light, a powder turns a part of it into yellow, and your eye sees both together as white (@def:led-phosphor).
-12. **The medicine cabinet.** After one half-life, whatever the amount was at the start, because for most medicines the body takes away a share and not an amount (@law:pil-share-not-amount).
+12. **The medicine cabinet.** After one half-life. For most medicines this is the same time for a large and for a small amount, because the body takes away a share and not an amount (@law:pil-share-not-amount). A pharmacist can tell you the number for one medicine.
 13. **Reading a label.** The list of a cosmetic names what was put in, with the largest amount first, and it does not say how much of each (@law:cla-order).
 14. **One day, one notebook.** Yes. You need one thing, one number and one page, and somebody else who tries to get your number (@sec:day-one-thing, @sec:day-the-page).

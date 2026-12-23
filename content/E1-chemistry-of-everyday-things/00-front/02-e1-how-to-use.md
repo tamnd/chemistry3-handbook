@@ -12,7 +12,7 @@ You choose your own way, and @fig:e1-three-paths has three proposals.
 Three ways through the fourteen chapters. The order of the chapters is never a condition.
 :::
 
-- **From morning to evening** goes through all fourteen chapters in their order. One chapter is about a week, if you read a little each day.
+- **From morning to evening** goes through all fourteen chapters in their order. We think that one chapter takes about a week, if you read a little each day.
 - **I have a small child in the house** begins at the cupboard under the sink. Then come the label, the medicine cabinet, the laundry and the toothpaste. In these five places a small child can come to harm, and each chapter says what a house can do about it. Read @sec:led-button too, on the small round battery.
 - **I want to measure something** takes the chapters whose labs give you a number or a picture to compare, and ends with your own page.
 

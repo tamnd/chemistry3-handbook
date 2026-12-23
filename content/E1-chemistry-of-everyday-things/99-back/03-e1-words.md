@@ -20,7 +20,7 @@ Each line has the plain meaning of a word and the place that explains it. The ex
 | catalyst | a substance that makes a reaction faster and is still there at the end | @rem:bak-protein-enzyme | chất xúc tác |
 | acid, base | an acid gives hydrogen ions to water, and a base takes them away | @rem:bak-acid-base | acid, base |
 | hazard | what a thing can do | @sec:scl-hazard | mối nguy hiểm |
-| risk | how likely that is, with the way you use it | @sec:scl-hazard | rủi ro |
+| risk | how likely that is, and how bad it would be, with the way you use it | @sec:scl-hazard | rủi ro |
 
 ## Hair, teeth and skin {#sec:e1-words-body}
 
@@ -70,4 +70,4 @@ Each line has the plain meaning of a word and the place that explains it. The ex
 | ingredient list | the names of what was put into a product on purpose | @def:cla-ingredient-list | danh sách thành phần |
 | product claim | a word or a picture that says that a product has a property | @def:cla-product-claim |  |
 | mole | a pack of $6.022 \times 10^{23}$ particles | @rem:day-from-zero-mole | mole |
-| standard | a sample with a known amount, measured in the same way as the unknown one | @def:day-standard | dung dịch chuẩn |
+| standard, standard solution | a sample with a known amount, measured in the same way as the unknown one | @def:day-standard | dung dịch chuẩn |

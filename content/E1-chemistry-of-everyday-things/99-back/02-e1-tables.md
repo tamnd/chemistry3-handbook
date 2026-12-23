@@ -79,7 +79,7 @@ The chapters use these sentences again and again, always in the same words. Here
 | half-life | The time after which half is left. | @rem:pil-from-zero-half |
 | concentration | How much of a substance is in a certain amount of a mixture. | @rem:day-from-zero-amount |
 | mole | A pack of $6.022 \times 10^{23}$ particles, as a dozen is a pack of twelve. | @rem:day-from-zero-mole |
-| hazard, risk | Hazard is what a thing can do. Risk is how likely that is, with the way you use it. | @sec:scl-hazard |
+| hazard, risk | Hazard is what a thing can do. Risk is how likely that is, and how bad it would be, with the way you use it. | @sec:scl-hazard |
 
 Table: The short sentences of the boxes "From zero".
 
@@ -99,7 +99,7 @@ Table: Classes of hardness as one authority in England draws them [@dwihardness2
 
 ## Caffeine in one portion {#sec:e1-caffeine-table}
 
-The middle number is good for an estimate, and the other two say how wrong it can be. This is the table of @lab:tea-caffeine-day.
+The middle number is good for an estimate, and the other two say how wrong it can be. This is the table of @lab:tea-caffeine-day. Where all three numbers are equal, we have only one number, and it does not mean that all such portions are the same.
 
 | One portion | Low, mg | Middle, mg | High, mg |
 | :-------------------------------------------- | ------------: | ------------: | ------------: |
@@ -110,8 +110,8 @@ The middle number is good for an estimate, and the other two say how wrong it ca
 | green tea, 220 mL | 23 | 23 | 23 |
 | cola, 355 mL | 23 | 40 | 83 |
 | energy drink, 250 mL | 29 | 80 | 173 |
-| plain chocolate, 50 g |  | 25 |  |
-| milk chocolate, 50 g |  | 10 |  |
+| plain chocolate, 50 g | 25 | 25 | 25 |
+| milk chocolate, 50 g | 10 | 10 | 10 |
 
 Table: Milligrams of caffeine in one portion [@efsacaffeine2015; @fdacaffeine2024; @wierzejska2024]. A cup without caffeine still has a little: 2 to 15 mg in 237 mL of such coffee [@fdacaffeine2024].
 

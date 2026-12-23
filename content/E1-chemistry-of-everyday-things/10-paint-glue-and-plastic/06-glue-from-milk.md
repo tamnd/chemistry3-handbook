@@ -22,7 +22,7 @@ What happens to the balls of casein. Left: in milk they push each other away. Mi
 
 People have used such a glue for a long time. In Europe it held furniture and the backs of books, and in the First World War it held together parts of aeroplanes [@truax1929].
 
-::: lab lab:glu-milk (Thin or thick, now or tomorrow?) {kind=home kit=kitchen,pharmacy adult=true materials="milk 100 mL, vinegar 30 mL 5 %, baking-soda 1 g, coffee-filter 1 piece, warm-water 500 mL, water, coin 20 pieces, paper-bag 1 piece, paper-clips 2 pieces, safety-glasses 2 pieces"}
+::: lab lab:glu-milk (Thin or thick, now or tomorrow?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="milk 100 mL, vinegar 30 mL 5 %, baking-soda 1 g, coffee-filter 1 piece, warm-water 500 mL, water, thermometer 1 piece, coin 20 pieces, paper-bag 1 piece, paper-clips 2 pieces, safety-glasses 2 pieces"}
 
 The glue takes about half an hour, and the first test comes an hour later. The second test is on the next day. An adult works with you.
 
@@ -36,6 +36,7 @@ All substances here come from the food shop, so there is no pictogram. The dange
 - **Wear:** safety glasses, one pair for each person at the table, the adult too. They stay on from the vinegar until the foam is gone.
 - **Vinegar:** take vinegar for food with 5 percent acid or less, and nothing sold for cleaning. No cleaning product is on the table.
 - **An open cup.** Baking soda foams with the rest of the vinegar, because carbon dioxide comes out. The cup stays open, and the glue is never kept in a closed vessel.
+- **The battery:** if the thermometer has a button battery, the lid of the battery stays closed, and after the lab the thermometer goes where no small child can reach it [@poisoncontrolbattery2026]. If a child has swallowed the battery, call the emergency number at once, and do not make the child vomit.
 - **Falling coins:** the bag hangs a hand's breadth above a folded towel on the floor. Keep your feet and your fingers away from below it. The heavy book lies well inside the table, so that it does not fall with the strip.
 - **For the night:** the strips, the rest of the paste, the coins and the clips stay together in a steady place that no small child and no animal can reach. Lay the note "lab, not for eating" on them.
 - **Scissors:** sit down while you cut, and keep the points away from you.

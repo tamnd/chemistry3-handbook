@@ -18,13 +18,13 @@ GROUPS = [("from the kitchen and the drawer", [
               ("syringes, no needle", ("syringe",), "1 to 4"), ("diffraction film, candle", ("diffraction-film", "candle"), "1 of each")])]
 SHOWN = {name for _, rows in GROUPS for _, names, _ in rows for name in names}
 assert SHOWN | PLAIN_WATER == set(STUFF), SHOWN ^ set(STUFF)
-assert STUFF["safety-glasses"] == {1, 3, 6, 7, 8, 9, 10, 12, 14} and STUFF["syringe"] == {1, 6, 8, 14} and STUFF["pocket-scale"] == {1, 7, 8}
+assert STUFF["safety-glasses"] == {1, 3, 6, 7, 8, 9, 10, 12, 14} and STUFF["syringe"] == {1, 6, 8, 14} and STUFF["pocket-scale"] == {1, 7, 8} and STUFF["thermometer"] == {7, 10}
 DX, DY = 0.46, 0.38
 
 
 @figure("e1-00-kit-matrix", size=(FULL, 3.6), aspect="auto", kind="map",
         alt="A table of dots with twenty rows of things against the fourteen chapters. Safety glasses serve in Chapters 1, 3, 6, 7, 8, 9, 10, 12 and 14, gloves in 1, 8 and 14, "
-            "syringes in 1, 6, 8 and 14, the pocket scale in 1, 7 and 8, vinegar in 3, 9 and 10. Most other things serve in one chapter. Chapters 4 and 13 need nothing.")
+            "syringes in 1, 6, 8 and 14, the pocket scale in 1, 7 and 8, the thermometer in 7 and 10, vinegar in 3, 9 and 10. Most other things serve in one chapter. Chapters 4 and 13 need nothing.")
 def matrix(c):
     for ch in range(1, 15):
         c.text((ch * DX, 0.08), r"\strut " + str(ch), size="small")

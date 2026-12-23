@@ -6,7 +6,7 @@ title: The kit
 
 ## What to buy, and what is there {#sec:e1-what-to-buy}
 
-Chapters 4 and 13 have no home lab, and you can answer everything in them with a pencil. For the others @fig:e1-kit-matrix shows which thing belongs to which chapter. The programs of the book read this list from the lab pages, so it is the same list.
+Chapters 4 and 13 have no home lab, and you can answer everything in them with a pencil. For the others @fig:e1-kit-matrix shows which thing belongs to which chapter. The programs of the book read this list from the lab pages, so it is the same list. Common things of a kitchen, such as bowls and spoons, are only on the lab page. One of them is easy to forget: Chapter 14 needs a kitchen scale that can weigh 200 g.
 
 ::: figure fig:e1-kit-matrix {fig=e1-00-kit-matrix width=1}
 What the home labs need. The numbers on top are the chapters, and a large dot says that a lab of this chapter uses the thing. The column on the right is the amount for one time.
@@ -17,10 +17,10 @@ Three shelves are enough:
 | Shelf | What it holds | About, in US dollars |
 | :------------------ | :------------------------------------------------------ | ------: |
 | the pharmacy | safety glasses for two, gloves, iodine tincture 2 %, vitamin C | 15 |
-| the measuring shelf | a pocket scale, a thermometer without mercury, syringes with no needle: one of 1 mL, three of 5 mL, one of 10 mL | 35 |
+| the measuring shelf | a pocket scale, a thermometer without mercury, syringes with no needle: two of 1 mL, three of 5 mL, one of 10 mL | 35 |
 | the small extras | washing soda, calcium lactate, one piece of diffraction film | 25 |
 
-These are our estimates, and prices differ from place to place. All together it is about 75 dollars. Nobody needs all of it: with safety glasses, one syringe, a bit of wool yarn and the things of a kitchen you can do the labs of Chapters 2, 3, 5, 6, 9, 10 and 12. A class can share the scale, the thermometer and the film. The kitchen gives the rest, and most of it is there already.
+These are our estimates, and prices differ from place to place. All together it is about 75 dollars. Nobody needs all of it: with safety glasses, a thermometer, one syringe of 1 mL, a bit of wool yarn and the things of a kitchen you can do the labs of Chapters 2, 3, 5, 6, 9, 10 and 12. A class can share the scale, the thermometer and the film. The kitchen gives the rest, and most of it is there already.
 
 You also need cups, jars, spoons and a tray that do not go back to the kitchen. The lab page says which of them go into the bin after the lab. A box with the word "lab" on it is a good home for the others.
 
@@ -33,7 +33,7 @@ You also need cups, jars, spoons and a tray that do not go back to the kitchen. 
 - **Vitamin C** is a plain tablet of 1000 mg, not a fizzy one.
 - **Vinegar** is vinegar for food, with 5 percent of acid or less. Vinegar sold for cleaning is not for the labs.
 - **Gloves:** buy a kind without latex, for example nitrile, if anybody at the table may have an allergy to latex.
-- **Syringes** are new, come without a needle, and are never used again for a medicine or for food.
+- **Syringes** are new, come without a needle, and are never used again for a medicine or for food. One of the two small ones is for the soap of Chapter 1, and the other one is only for the drops of Chapter 6. A trace of soap would make these drops flat.
 - **The film** is a diffraction film with 500 lines in each millimetre.
 
 ## Ask before the lab {#sec:e1-ask-first}
