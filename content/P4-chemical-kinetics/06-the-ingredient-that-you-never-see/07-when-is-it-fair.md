@@ -8,7 +8,7 @@ title: When is it fair?
 
 You have nine mechanisms of the kind $\ce{A <=> B}$, $\mathrm{B} \longrightarrow \mathrm{C}$. In how many of them may you use the steady state? In how many the short way $Kk_2$? And could you have known it before you had the exact answer?
 
-::: lab lab:nev-when-is-it-fair (When is it fair?) {kind=data}
+::: lab lab:nev-when-is-it-fair (When is it fair?) {kind=activity materials=none}
 
 For each set of constants a program followed A, B and C from the start, with nothing left out. After some time A and B fade together, and the table has the constant of this common fading. This is what a patient chemist would measure.
 
