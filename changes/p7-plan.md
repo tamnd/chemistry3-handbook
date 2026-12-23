@@ -1,1 +1,2 @@
-- Added: the plan of volume P7, Electrochemistry (`docs/plan/volumes/P7.md`): fourteen chapters, the shared signs and tables, labs, open data and sources.
+- Added: the plan of volume P7, Electrochemistry (`docs/plan/volumes/P7.md`): fourteen chapters, the shared signs and tables, the labs, the open data and the sources.
+- Changed: Breaking: in the roadmap the home of the Butler-Volmer equation is now P7 Chapter 7 and no longer P12 Chapter 2, because M8 and T15 need it without P12. The entries of P7 and P12 and the tables of homes say so.
