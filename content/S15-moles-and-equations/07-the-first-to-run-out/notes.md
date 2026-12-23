@@ -8,7 +8,7 @@ The *limiting reagent* is also called the *limiting reactant*. Both mean the sam
 
 A chemist says "the hydrogen is in excess by 0.98 mol". This is what is there minus what is needed.
 
-Does a reaction always go on until something has run out? No. Many reactions stop before that, and all substances are then in the pot together. The ammonia of @ex:run-ammonia is such a case: in the factory only a part of the gases reacts on each pass. Volume S19 has this story. In this chapter each reaction goes to the end.
+Does a reaction always go on until something has run out? No. Many reactions stop before that, and all substances are then in the pot together. The ammonia of @ex:run-ammonia is such a case: in the factory only a part of the gases reacts on each pass. Volume S18 has this story. In this chapter each reaction goes to the end.
 
 The masses of the atoms are those of the commission for isotopes and atomic weights, in four digits [@ciaaw2026].
 
