@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="140.47pt" viewBox="0 0 292.75 140.47">
 <!-- figure s13-01-steer-the-spot from figs/S13/s13-01-steer-the-spot.py, function steer; fig:ray-steer -->
-<metadata id="m3-figure">{"name": "s13-01-steer-the-spot", "source": "figs/S13/s13-01-steer-the-spot.py", "function": "steer", "labels": ["fig:ray-steer"], "sha256": "7432988b1e5bcd3eda4891fa450144b26c940555179c103578abe62f6e0dfe0b", "kind": "graph", "alt": "A ray comes from the left between two plates, the upper one plus. After the plates three blue lines go to a scale in millimetres at the right. The spot is at 0 mm for 0 volts, at 2.7 mm for 75 volts, at 5.3 mm for 150 volts and at 8.0 mm for 225 volts."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-steer-the-spot", "source": "figs/S13/s13-01-steer-the-spot.py", "function": "steer", "labels": ["fig:ray-steer"], "sha256": "fd4fb622821b3b8a0ae5ca21701caaa02f7c808238667e5c07f9e637b040663a", "kind": "graph", "alt": "A ray comes from the left between two plates, the upper one plus. After the plates three blue lines go to a scale in millimetres at the right. The spot is at 0 mm for 0 volts, at 2.7 mm for 75 volts, at 5.3 mm for 150 volts and at 8.0 mm for 225 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
