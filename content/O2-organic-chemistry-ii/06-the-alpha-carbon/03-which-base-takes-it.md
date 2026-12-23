@@ -87,7 +87,7 @@ When the partner is another substance, it is the other way round. Then you want 
 | nearly all, C−H between two C=O | another partner waits | an alkoxide is enough |
 | nearly all, simple ketone or ester | another partner waits | a base near 36 |
 
-Table: How much enolate for which purpose. {#tbl:alp-plan}
+Table: How much enolate for which purpose.
 
 There is one more trap. A base can also be a nucleophile. A hydroxide ion that meets an ester can add to C=O, move A, and then the ester falls apart. The two moves run side by side. So one chooses for an ester an alkoxide with the same OR as the ester has. When it adds and a group leaves, the same ester is there again. Or one takes a base that is so crowded that it reaches an H atom at the edge of the molecule, and not a carbon atom in the middle. The amine with 36 has two branched groups for this reason.
 

@@ -90,7 +90,7 @@ Now you can foretell what the liquid does. In a solvent that offers no hydrogen 
 | dimethyl sulfoxide | 2 | 67 % | −1.7 |
 | water | 0.23 | 19 % | +3.6 |
 
-Table: The two forms of pentane-2,4-dione in different surroundings. {#tbl:alp-solvents}
+Table: The two forms of pentane-2,4-dione in different surroundings.
 
 The energies are for 25 °C, and the source does not give the temperature of each row. For water another list has 0.27, which is 21 % [@wikipediaenol2026]. So say "one fifth". From cyclohexane to water the energy moves by \qty{13}{kJ/mol}. That is less than the strength of one hydrogen bond in water, and it is enough to turn 98 % into 19 %.
 

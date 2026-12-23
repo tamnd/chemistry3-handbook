@@ -97,7 +97,7 @@ In Chapter 1 you put compounds with C=O in an order of readiness, and the reason
 | ethyl 3-oxobutanoate, in the middle | $\ce{CH3}$ and $\ce{OCH2CH3}$ | 10.68 [@iupac2026] |
 | pentane-2,4-dione, in the middle | $\ce{CH3}$ twice | 8.95 [@iupac2026] |
 
-Table: Acid numbers of alpha C−H bonds. {#tbl:alp-numbers}
+Table: Acid numbers of alpha C−H bonds.
 
 Why should the lone pair of nitrogen make the *hydrogen on the other side* a weaker acid? Because the place is taken. In acetamide the pair of nitrogen already flows into C=O, and oxygen is already rich. When the pair of the C−H bond comes too, it finds a crowded home. So the push that makes an amide patient in move A also makes it slow to start move H. One cause has two effects.
 

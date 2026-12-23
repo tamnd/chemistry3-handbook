@@ -90,7 +90,7 @@ The table below has the four stories side by side. In each of them the alpha car
 | heavy hydrogen moves in | a proton | $\ce{D+}$ |
 | carbon dioxide moves out | $\ce{CO2}$ | a proton |
 
-Table: Four things that happen at the alpha carbon. {#tbl:alp-four}
+Table: Four things that happen at the alpha carbon.
 
 In Chapter 7 the partner will be the C=O of a second molecule. You need one more row for it, and no new idea.
 
