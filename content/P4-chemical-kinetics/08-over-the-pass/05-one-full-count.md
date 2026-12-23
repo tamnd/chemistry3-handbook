@@ -19,7 +19,7 @@ The energy along the way for $\ce{H + H2}$. The curve is the surface: 40.2 kJ/mo
 :::
 
 ::: figure fig:pas-three-hydrogens-swing {fig=p4-08-three-hydrogens-swing width=1 interactive=three-hydrogens-swing}
-The motions of three hydrogen atoms at the pass. In the first, the outer atoms go out and in together. In the second, the row bends (there are two of these, up and down, and forward and back). In the third, the middle atom goes from one partner to the other, and nothing pulls it back: this is the way over. On the web page you can turn the row and start each motion.
+The motions of three hydrogen atoms at the pass. In the first, the outer atoms go out and in together. In the second, the row bends (there are two of these, up and down, and forward and back). In the third, the middle atom goes from one partner to the other, and nothing pulls it back: this is the way over. On the web page you choose a motion, push the atoms along it, and see what the energy does.
 :::
 
 Our computation gives the stiffness of each motion from the curves of the map near the pass. The first motion has 2054 waves per centimetre and each bend 892. The third has no frequency, because no force pulls it back. If you compute one all the same, you get the root of a negative number, $1499\,\mathrm{i}$. A program marks a pass in this way: *exactly one imaginary frequency*.

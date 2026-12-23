@@ -147,6 +147,31 @@ def on_the_way(s):
     return tuple(float(np.interp(s, WAY_S, v)) for v in (WAY_A, WAY_B, WAY_E))
 
 
+def bands(c, f, values, fills, over, n=84):
+    """The map as nested filled regions: the region below each value gets its colour, the largest value first. `over` fills the rest."""
+    (x0, x1), (y0, y1) = f.xr, f.yr
+    c.path([f(x0, y0), f(x1, y0), f(x1, y1), f(x0, y1)], closed=True, color=None, fill=over, layer=FILL)
+    hx, hy = (x1 - x0) / n, (y1 - y0) / n
+
+    def walled(a, b):
+        return energy(a, b) if x0 - 1e-6 < a < x1 + 1e-6 and y0 - 1e-6 < b < y1 + 1e-6 else 1e7
+    for v, k in sorted(zip(values, fills, strict=True), reverse=True):
+        for p in pl.contour(walled, (x0 - hx, x1 + hx, y0 - hy, y1 + hy), v, n=n + 2):
+            c.path([f(min(max(a, x0), x1), min(max(b, y0), y1)) for a, b in p], closed=True, color=None, fill=k, layer=FILL)
+
+
+VALLEY, HILL = "#D5EBDD", "#E9DCC3"
+STEPS = (10, 20, 30, 40, 50, 75, 100, 150, 200, 250, 300, 350, 400)
+
+
+def the_map(c, f, values=STEPS, n=84):
+    """The drawn map of three hydrogen atoms: green in the valleys, brown on the hills."""
+    m = len(values) - 1
+    bands(c, f, values, [mix(VALLEY, HILL, (i / m) ** 0.8) for i in range(m + 1)], mix(HILL, "#C9B48C", 0.55), n)
+    levels(c, f, values, [mix("#3F7F63", LAND, min(1, 1.4 * i / m)) for i in range(m + 1)], 0.55, n)
+    c.path([f(a, b) for a, b in ((f.xr[0], f.yr[0]), (f.xr[1], f.yr[0]), (f.xr[1], f.yr[1]), (f.xr[0], f.yr[1]))], closed=True, color="muted", width=0.7)
+
+
 def levels(c, f, values, colors, width=0.8, n=150):
     """Lines of equal energy of the map in the frame f."""
     (x0, x1), (y0, y1) = f.xr, f.yr
@@ -188,7 +213,36 @@ def boxed(c, x0, y0, x1, y1, *words, color=INK, k=0.92, step=0.42, size=SMALL):
         c.text(((x0 + x1) / 2, y - i * step), w, pos="center", size=size)
 
 
+def turn(c, p, q, r=0.3, color=PASS, width=1.2):
+    """A round arrow about the middle of the bond from p to q: this bond turns."""
+    p, q = np.array(p, float), np.array(q, float)
+    u = (q - p) / np.hypot(*(q - p))
+    n, m = np.array([-u[1], u[0]]), (p + q) / 2
+    pts = [tuple(m + 0.38 * r * math.cos(a) * u + r * math.sin(a) * n) for a in np.radians(np.linspace(125, 400, 40))]
+    c.path(pts, color=color, width=width)
+    c.arrow(pts[-3], tuple(np.array(pts[-1]) + 0.35 * (np.array(pts[-1]) - np.array(pts[-3]))), color=color, width=width)
+
+
+# The exchange H + H2 (cm3 per second and pair). The count is the one of ex:pas-hydrogen at other temperatures. The quantum computation and the
+# constants of Schulz and Le Roy (1965) are from the review of 2014 (key lique2014): sums over its Table I, and our reading of its figure 4.
+COUNT = {200: 3.75e-20, 300: 5.29e-17, 500: 1.79e-14, 700: 2.36e-13, 1000: 1.87e-12, 1500: 1.16e-11}
+QUANTUM = {200: 1.81e-18, 300: 2.76e-16, 500: 3.44e-14, 700: 3.29e-13, 1000: 2.03e-12, 1500: 9.57e-12}
+FLASK = {301: 2.77e-16, 323: 5.00e-16, 344: 7.91e-16, 364: 1.37e-15, 383: 2.03e-15, 404: 3.34e-15, 423: 5.24e-15, 444: 7.72e-15}
+
+
+def through(points):
+    """log10 k as a smooth function of the temperature through the given points, drawn over 1/T."""
+    x = np.array([1 / t for t in points][::-1])
+    y = np.log10(np.array(list(points.values())[::-1]))
+    w = _bends(x * 1e3, y)
+
+    def f(t):
+        i, a, b = _weights(x * 1e3, 1e3 / t)
+        return float(a @ y[i:i + 2] + b @ w[i:i + 2])
+    return f
+
+
 __all__ = ["BACK", "CAL", "Eyring", "FILL", "FORMED", "FORWARD", "FULL", "GAS", "GREY", "GRID", "INK", "KB", "LAND", "N2O5", "NA", "PASS", "PLANCK",
            "R", "SMALL", "SOLID", "TOP", "TOP_AT", "UNDER", "USED", "WAY", "WAY_A", "WAY_B", "WAY_E", "WAY_S", "WIDE", "Z", "area", "ball", "bar",
            "bond", "boxed", "card", "constant", "dots", "energy", "frame", "height", "land", "levels", "lines", "math", "mix", "np", "often",
-           "on_the_way", "page", "pl", "rings", "text", "tint", "walker", "_read"]
+           "on_the_way", "page", "pl", "rings", "text", "tint", "walker", "_read", "bands", "the_map", "turn", "through", "COUNT", "QUANTUM", "FLASK"]

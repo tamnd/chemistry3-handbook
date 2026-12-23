@@ -3,7 +3,7 @@
 The energy of the three electrons is the exact one inside a set of basis functions (full configuration interaction, FCI). It needs PySCF
 (https://pyscf.org), and nothing is downloaded. `--grid` makes the map for three atoms in a row with cc-pVTZ. `--pass` finds the pass
 and the curvatures there with cc-pVQZ, and the curve of H2 near its lowest point. A distance is in pm, an energy in kJ/mol above
-H + H2 at rest, with the nuclei fixed."""
+H + H2 at rest, with the nuclei fixed. `--check` looks at the tables only."""
 
 import csv
 import math
@@ -140,5 +140,21 @@ def the_pass(basis="cc-pvqz"):
     print("done", flush=True)
 
 
+def check():
+    """The numbers of the tables that the chapter uses, without PySCF and without the network."""
+    here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "extract")
+    with open(os.path.join(here, "map.csv"), newline="") as f:
+        rows = [{k: float(v) for k, v in r.items()} for r in csv.DictReader(f)]
+    side = {r["a_pm"] for r in rows} | {r["b_pm"] for r in rows}
+    assert len(rows) == len(side) * (len(side) + 1) // 2 == 946, "a point of the map is missing"
+    with open(os.path.join(here, "near-the-pass.csv"), newline="") as f:
+        near = list(csv.DictReader(f))
+    both = {float(r["a_pm"]): float(r["energy_kJ_per_mol"]) for r in near if r["what"] == "both"}
+    assert min(both, key=both.get) == 93.0 and round(both[93.0], 2) == 40.64, "the pass is at another place"
+    assert all(float(r["energy_kJ_per_mol"]) < both[93.0] for r in near if r["what"] == "one-longer"), "the way does not go down"
+    assert all(float(r["energy_kJ_per_mol"]) > both[93.0] for r in near if r["what"] == "bent"), "a bent row is lower"
+    print("the tables are right")
+
+
 if __name__ == "__main__":
-    {"--grid": grid, "--pass": the_pass}[sys.argv[1]]()
+    {"--grid": grid, "--pass": the_pass, "--check": check}[sys.argv[1]]()
