@@ -1,0 +1,51 @@
+# P4, chapter 7. From all meetings of a pair of gases to its measured constant at 25 °C, for a cross section that the reader chooses. The laws
+# k = A exp(-B/T) are those of data/P4/air-factors-2004. P = A / (sqrt(e) x area x mean relative speed). The still picture is
+# figs/P4/p4-07-factor-finder.py: pair 6 and 0.35 square nanometres.
+inputs:
+  - key: pick
+    label: {en: "Pair: 1 O + O₃, 2 O + H₂O₂, 3 HO + H₂, 4 HO + NH₃, 5 HO + O₃, 6 NO + O₃, 7 NO₂ + O₃", vi: "Cặp: 1 O + O₃, 2 O + H₂O₂, 3 HO + H₂, 4 HO + NH₃, 5 HO + O₃, 6 NO + O₃, 7 NO₂ + O₃"}
+    min: 1
+    max: 7
+    step: 1
+    start: 6
+  - key: area
+    label: {en: "Cross section (nm²)", vi: "Tiết diện va chạm (nm²)"}
+    min: 0.05
+    max: 1
+    step: 0.05
+    start: 0.35
+readout:
+  - key: all
+    label: {en: "All meetings", vi: "Mọi lần gặp"}
+    unit: "10⁻¹⁰ cm³/s"
+    digits: 1
+  - key: part
+    label: {en: "Share with enough energy", vi: "Tỉ lệ đủ năng lượng"}
+    unit: "%"
+    digits: 2
+  - key: factor
+    label: {en: "Steric factor P", vi: "Hệ số không gian P"}
+    unit: ""
+    digits: 4
+  - key: need
+    label: {en: "Area that would give P = 1", vi: "Tiết diện cho P = 1"}
+    unit: "nm²"
+    digits: 4
+say:
+  small:
+    en: "P is {factor}. For P = 1 the area would be {need} nm², the disc of a pair only {wide} pm wide. A molecule of hydrogen is 270 pm wide."
+    vi: "P bằng {factor}. Để P = 1, tiết diện phải là {need} nm², ứng với cặp phân tử chỉ rộng {wide} pm. Một phân tử hydrogen rộng 270 pm."
+  some:
+    en: "P is {factor}, more than one in a hundred. For P = 1 the area would still be only {need} nm², with a width of {wide} pm."
+    vi: "P bằng {factor}, hơn một phần trăm. Để P = 1, tiết diện vẫn chỉ là {need} nm², với độ rộng {wide} pm."
+# By hand for pair 6 and 0.35 nm2: the reduced mass is 18.463 g/mol, the speed 584.7 m/s, all meetings 2.0465e-10 cm3/s, and P = 1.4e-12/(1.64872 x
+# 2.0465e-10) = 0.00415.
+checks:
+  - in: {pick: 6, area: 0.35}
+    out: {all: 2.0465254742488965, part: 2.0368584727551595, factor: 0.004149193031224466, need: 0.0014522175609285632, wide: 21.50012108182819, say: small}
+  - in: {pick: 1, area: 0.35}
+    out: {all: 2.5386074489338335, part: 0.1646219461464831, factor: 0.019113806980039064, need: 0.006689832443013672, wide: 46.14585358972475, say: some}
+  - in: {pick: 7, area: 1}
+    out: {all: 5.183982650878081, part: 0.04161683909534655, factor: 0.00016380126647488994, need: 0.00016380126647488994, wide: 7.220772984132861, say: small}
+  - in: {pick: 3, area: 0.05}
+    out: {all: 0.9357394624654027, part: 0.14395358944993916, factor: 0.04991011138380789, need: 0.0024955055691903948, wide: 28.184110660086656, say: some}

@@ -1,0 +1,11 @@
+key: srm186g
+type: web
+title: "Certificate of Analysis, Standard Reference Material 186g, pH Standards (Potassium Dihydrogen Phosphate and Disodium Hydrogen Phosphate)"
+publisher: "National Institute of Standards and Technology"
+year: 2018
+url: "https://tsapps.nist.gov/srmext/certificates/186g.pdf"
+accessed: 2026-12-23
+open: true
+note: "Issue of 14 August 2018. The certification was valid until 30 April 2023. The values hold only for the two salts together, and neither salt is certified for purity."
+uses:
+  A1/12: "The certified pH of the two phosphate buffers from 5 to 50 °C, with their uncertainties."

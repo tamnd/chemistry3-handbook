@@ -1,0 +1,52 @@
+# A1, chapter 14. The 217 values of the check on the kilogram from November 1975 to June 1988 (data/A1/mass-check-1975). The middle and the limits at
+# three standard deviations come from the 99 values up to the end of 1984. The years after the chosen one are covered. The still picture is
+# figs/A1/a1-14-cover-the-years.py.
+inputs:
+  - key: year
+    label: {en: "Uncovered to the end of", vi: "Mở đến hết năm"}
+    unit: ""
+    min: 1984
+    max: 1988
+    step: 1
+    start: 1984
+readout:
+  - key: fresh
+    label: {en: "New points since 1985", vi: "Số điểm mới từ năm 1985"}
+    unit: ""
+    digits: 0
+  - key: up
+    label: {en: "Above the middle", vi: "Nằm trên đường giữa"}
+    unit: ""
+    digits: 0
+  - key: out
+    label: {en: "Outside the limits", vi: "Nằm ngoài giới hạn"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "These years set the lines. Uncover one year more. Would you go on with the work?"
+    vi: "Những năm này đặt ra các đường. Hãy mở thêm một năm. Bạn có cho làm tiếp không?"
+  one:
+    en: "No point is outside. Two of three lie above the middle. Would you stop?"
+    vi: "Không điểm nào nằm ngoài. Hai phần ba nằm trên đường giữa. Bạn có dừng lại không?"
+  two:
+    en: "One point rings. Now count the points on each side of the middle."
+    vi: "Một điểm báo động. Bây giờ hãy đếm số điểm ở mỗi bên đường giữa."
+  three:
+    en: "Two of the points are outside, and nearly all of this year lie above. The kilogram, or the work, has changed."
+    vi: "Hai điểm nằm ngoài, và gần như cả năm nay nằm phía trên. Quả cân, hoặc cách làm, đã thay đổi."
+  all:
+    en: "All years are open. When did you stop, and which point told you?"
+    vi: "Mọi năm đã mở. Bạn đã dừng lại khi nào, và điểm nào báo cho bạn?"
+# By hand, counted in the file: 15, 64, 28 and 11 new values in the four years, and 10, 50, 27 and 10 of them above the middle.
+checks:
+  - in: {year: 1984}
+    out: {fresh: 0, up: 0, out: 0, say: start}
+  - in: {year: 1985}
+    out: {fresh: 15, up: 10, out: 0, say: one}
+  - in: {year: 1986}
+    out: {fresh: 79, up: 60, out: 1, say: two}
+  - in: {year: 1987}
+    out: {fresh: 107, up: 87, out: 2, say: three}
+  - in: {year: 1988}
+    out: {fresh: 118, up: 97, out: 2, say: all}

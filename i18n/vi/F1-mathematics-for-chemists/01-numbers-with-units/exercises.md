@@ -183,7 +183,7 @@ Hai phân tử trong nước chỉ phản ứng được khi đã gặp nhau. V�
 :::
 
 ::: exercise exr:uni-wobbling-drop {level=3 kind=derivation}
-Trong một trạm vũ trụ, một quả cầu nước lơ lửng giữa không khí. Có người chạm vào, và nó rung rinh. Bề mặt kéo nó về hình cầu, còn khối lượng của nước đưa nó vượt quá hình tròn, cứ thế lặp đi lặp lại.
+Trong một trạm vũ trụ, một quả cầu nước lơ lửng giữa không khí. Có người chạm vào, và nó rung rinh. Bề mặt kéo nó về hình cầu, còn khối lượng của nước đưa nó đi quá hình cầu, cứ thế lặp đi lặp lại.
 
 1. Thời gian $t$ của một lần rung có thể phụ thuộc vào bán kính $r$, khối lượng riêng $\rho$ = 997 kg/m³ và sức căng bề mặt $\gamma$ = 0,0720 N/m. Hãy tìm xem phụ thuộc thế nào.
 2. Hãy tính thời gian ấy với một quả cầu có $r$ = 5,0 cm và một giọt có $r$ = 1,0 mm. Hai thời gian chênh nhau bao nhiêu lần? Con số này có phụ thuộc vào con số thuần tuý đứng trước không?

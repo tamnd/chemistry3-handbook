@@ -102,6 +102,11 @@
   dim: 1
   unit: 1
   home: A1
+- symbol: s
+  name: step, minus the logarithm of the activity coefficient of an ion with one charge
+  dim: 1
+  unit: 1
+  home: A1/06-activity
 - symbol: 'K'''
   name: conditional constant
   dim: 1
@@ -117,3 +122,163 @@
   dim: 1
   unit: 1
   home: A1/10-colour-and-concentration
+- symbol: P_0
+  name: light that comes out of the cell with the blank
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/10-colour-and-concentration
+- symbol: P
+  name: light that comes out of the cell with the sample
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/10-colour-and-concentration
+- symbol: s
+  name: share of stray light
+  dim: 1
+  unit: 1
+  home: A1/10-colour-and-concentration
+- symbol: a
+  name: absorbance in one centimetre divided by the concentration in grams per kilogram
+  dim: L^-1
+  unit: 1/cm
+  home: A1/10-colour-and-concentration
+- symbol: S
+  name: slope of an electrode
+  dim: M L^2 T^-3 I^-1
+  unit: mV
+  home: A1/12-electrodes-in-use
+- symbol: \mathrm{pH}_0
+  name: pH at which an electrode gives no voltage
+  dim: 1
+  unit: 1
+  home: A1/12-electrodes-in-use
+- symbol: c_0
+  name: concentration of the analyte before the titration
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1/05-acid-base-titration
+- symbol: V_0
+  name: volume of the analyte before the titration
+  dim: L^3
+  unit: m^3
+  home: A1/05-acid-base-titration
+- symbol: c_\mathrm{b}
+  name: concentration of the base in the burette
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1/05-acid-base-titration
+- symbol: \Delta
+  name: surplus of oxonium over hydroxide
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1/05-acid-base-titration
+- symbol: \bar{n}
+  name: mean number of protons that a molecule of a base has taken
+  dim: 1
+  unit: 1
+  home: A1/05-acid-base-titration
+- symbol: f
+  name: part of the titrant that is missing or too much
+  dim: 1
+  unit: 1
+  home: A1/05-acid-base-titration
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: A1/03-standards
+- symbol: c
+  name: mass of the substance in a volume of the solution
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: \bar{c}
+  name: mean concentration of the standards
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: A_0
+  name: signal of a sample with nothing in it
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: B
+  name: slope of the calibration line
+  dim: L^3 M^-1
+  unit: m^3/kg
+  home: A1/11-calibration
+- symbol: s
+  name: scatter of the points around the calibration line
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: s_0
+  name: scatter of the blank
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: S
+  name: signal, as an absorbance
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: S_{cc}
+  name: sum of the squared distances of the standards from their mean
+  dim: M^2 L^-6
+  unit: kg^2/m^6
+  home: A1/11-calibration
+- symbol: u
+  name: uncertainty of a concentration that is read back
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: M
+  name: number of readings of the sample
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: x
+  name: added concentration
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: c_0
+  name: concentration in the sample before an addition
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: k
+  name: slope of the line of the additions
+  dim: L^3 M^-1
+  unit: m^3/kg
+  home: A1/11-calibration
+- symbol: c_\mathrm{L}
+  name: detection limit
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: c_\mathrm{s}
+  name: concentration of the standard that is added
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: V_0
+  name: volume of the sample before an addition
+  dim: L^3
+  unit: m^3
+  home: A1/11-calibration
+- symbol: v
+  name: volume of the standard that is added
+  dim: L^3
+  unit: m^3
+  home: A1/11-calibration
+- symbol: L
+  name: load on the load cell, in the units of the source
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: y
+  name: deflection of the load cell
+  dim: 1
+  unit: 1
+  home: A1/11-calibration

@@ -25,5 +25,5 @@ def strange(c):
     seen = set()
     for atom, h in hydrogens(MOL, order):
         if atom not in seen:
-            tag(c, d, h, LETTER[atom], (0.19, 0.04) if LETTER[atom] == "c" else (0.17, -0.16))
+            tag(c, d, h, LETTER[atom], (0.21, -0.09) if LETTER[atom] == "c" else (0.17, -0.16))
         seen.add(atom)
