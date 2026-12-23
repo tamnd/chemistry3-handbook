@@ -345,7 +345,7 @@
     vi: mạng tinh thể ion
   forms:
     en: [ionic lattices]
-  home: S14/02-give-and-take
+  home: S14/02-give-and-take/04-a-floor-of-plus-and-minus
   prerequisites: [ionic-bond]
 - id: state-symbol
   term:
@@ -353,7 +353,7 @@
     vi: kí hiệu trạng thái
   forms:
     en: [state symbols]
-  home: S14/02-give-and-take
+  home: S14/02-give-and-take/01-an-electron-moves-over
   prerequisites: [chemical-reaction]
 - id: crystal
   term:

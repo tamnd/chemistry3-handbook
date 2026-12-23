@@ -1,0 +1,9 @@
+salt,charge,cell_edge_angstrom,edge_at_C,edge_source,edge_page,melting,unit,melting_source,melting_page
+KBr,1,6.6000,25,swanson1953a,67,1007,K,robie1995,246
+KCl,1,6.2931,25,swanson1953a,66,1043,K,robie1995,252
+AgBr,1,5.7745,26,swanson1955,46,703,K,robie1995,245
+NaCl,1,5.6402,26,swanson1953,41,1073.8,K,robie1995,255
+AgCl,1,5.5491,26,swanson1955,45,728,K,robie1995,247
+NaF,1,4.6344,26,swanson1953a,64,1269,K,robie1995,261
+CaO,2,4.8105,27,swanson1953a,44,2614,C,schneider1963,11
+MgO,2,4.213,25,swanson1953a,38,2852,C,schneider1963,19

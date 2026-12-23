@@ -1,0 +1,64 @@
+# S14, chapter 2. A block of 27 ions of table salt that the reader turns. A search for the partner of the ion in the middle:
+# each of the six nearest ions can be tested, and each has the same sign and the same distance. The distance is half the
+# cell edge of NBS Circular 539, volume II, 5.6402 angstroms. The still picture is figs/S14/s14-02-six-the-same.py.
+uses: space
+inputs:
+  - key: middle
+    label: {en: "In the middle: 0 Na⁺, 1 Cl⁻", vi: "Ở giữa: 0 Na⁺, 1 Cl⁻"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: test
+    label: {en: "Test a neighbour, 1 to 6 (0 none)", vi: "Thử một ion bên cạnh, 1 đến 6 (0: không)"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+  - key: touch
+    label: {en: "Balls: 0 small, 1 so large that they touch", vi: "Quả cầu: 0 nhỏ, 1 lớn đến mức chạm nhau"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 16
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 28
+readout:
+  - key: r
+    label: {en: "Distance to the tested ion", vi: "Khoảng cách tới ion đang thử"}
+    unit: "pm"
+    digits: 0
+  - key: other
+    label: {en: "Other ions at this distance", vi: "Số ion khác cũng ở khoảng cách này"}
+    unit: ""
+    digits: 0
+say:
+  none:
+    en: "Which of the ions around the middle one is its partner? Test the six nearest, one after the other."
+    vi: "Ion nào quanh ion ở giữa là bạn cặp của nó? Hãy thử lần lượt sáu ion gần nhất."
+  tested:
+    en: "The ion number {test} has the other sign and stands {r} pm away. So do {other} more. Nothing marks it as the partner."
+    vi: "Ion số {test} trái dấu và cách {r} pm. Có {other} ion khác cũng như vậy. Không có gì cho thấy nó là bạn cặp."
+  touch:
+    en: "Now the balls touch, as the ions do. You see less, because the outer ions hide the middle one. No gap parts one pair from the rest."
+    vi: "Bây giờ các quả cầu chạm nhau, như các ion thật. Bạn thấy ít hơn, vì các ion ngoài che ion ở giữa. Không khe nào tách một cặp khỏi phần còn lại."
+# By hand: 564.02 / 2 = 282.01, and 6 - 1 = 5.
+checks:
+  - in: {middle: 0, test: 0, touch: 0}
+    out: {r: 0, other: 0, say: none}
+  - in: {middle: 0, test: 1, touch: 0}
+    out: {r: 282.01, other: 5, say: tested}
+  - in: {middle: 1, test: 6, touch: 0}
+    out: {r: 282.01, other: 5, say: tested}
+  - in: {middle: 0, test: 3, touch: 1}
+    out: {r: 282.01, other: 5, say: touch}
