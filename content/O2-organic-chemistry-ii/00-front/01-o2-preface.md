@@ -4,7 +4,11 @@ title: Preface
 
 A thick book of organic chemistry has a second half, and many readers fear it. It has hundreds of reactions with the names of people who died long ago. The names say who found a reaction, and they do not say what happens in it. So the readers make cards again, a larger pack than the first one.
 
-This volume takes one group of two atoms, a carbon atom and an oxygen atom with a double bond between them. It asks what this group can do, and the answer is short. *A partner adds to it. A group leaves. A base takes the proton beside it. And what is left then attacks another molecule.* These are the four moves of the volume. Reactions with twenty different names are words of one, two, three or four of these moves.
+This volume takes one group of two atoms, a carbon atom and an oxygen atom with a double bond between them. It asks what this group can do, and the answer is short. *A partner adds to it. A group leaves. A base takes the proton beside it. And what is left then attacks another molecule.* These are the four moves of the volume. Reactions with twenty different names are words of one, two, three or four of these moves. @fig:o2-doors shows where each move happens, and it spells six reactions.
+
+::: figure fig:o2-doors {fig=o2-00-four-doors width=1}
+The four moves of this volume and six reactions made of them. Find the place of each letter on the left, then read the words on the right from left to right. The names of the reactions come later in the book.
+:::
 
 The second half of the volume is about rings. Benzene has three double bonds in its drawing and does not behave like them. You will see how large its calm is, in kilojoules, and how a group on the ring decides where the next one goes. In the last part the group and the ring come together with nitrogen, in amines, sugars, peptides and medicines.
 
@@ -22,7 +26,7 @@ The second half of the volume is about rings. Benzene has three double bonds in 
 
 ## The milestone
 
-At the end of Chapter 8 you take one large sheet of paper and draw two dozen reactions from memory, as combinations of the four moves. In Chapter 2 you put three small molecules in order by the water that they hold. Then you compare your order with measured constants. From the first to the last there is a factor of more than a million, and two small groups make it.
+At the end of Chapter 8 you take one large sheet of paper and draw two dozen reactions from memory, as combinations of the four moves. In Chapter 2 you put three small molecules in order by the water that they hold. Then you compare your order with measured constants. From the first to the last there is a factor of about a million, and two methyl groups make it.
 
 ## What you need
 
