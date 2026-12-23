@@ -49,7 +49,7 @@ Barium được cân dưới dạng barium sulfate. Chất rắn có khối lư�
 :::
 
 ::: exercise exr:grv-crucible-lost-mass {level=2 kind=data}
-@fig:grv-lie là một trang sổ ghi chép. Cái chén nung không chỉ được sấy khô trong tủ sấy. Về sau, barium sulfate được nung trong chén ấy mạnh hơn nhiều. Có một câu trên trang này không thể đúng.
+@fig:grv-lie là một trang sổ ghi chép. Cái chén nung rỗng chỉ được sấy khô trong tủ sấy. Về sau, barium sulfate được nung trong chén ấy mạnh hơn nhiều. Có một câu trên trang này không thể đúng.
 
 1. Câu nào, và làm sao bạn thấy điều đó?
 2. Bây giờ chất rắn có thể có hai khối lượng. Hãy tính cả hai, và sulfate cho cả hai.

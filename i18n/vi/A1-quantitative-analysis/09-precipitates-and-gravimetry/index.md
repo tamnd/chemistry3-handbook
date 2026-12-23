@@ -31,7 +31,7 @@ Phương pháp cổ nhất của phân tích hoá học trông đơn giản, v�
 Sau chương này bạn có thể:
 
 - đổi khối lượng của một chất rắn thành khối lượng của một ion, và nói kết quả ấy tốt đến đâu;
-- nói vì sao trộn chậm trong những dung dịch loãng, ấm lại cho tinh thể lớn và sạch;
+- nói vì sao trộn chậm, trong những dung dịch loãng và ấm, thì cho tinh thể lớn và sạch;
 - kể tên ba loại khách trong một chất rắn màu trắng, và cách chữa cho từng loại;
 - vẽ đường cong của một phép chuẩn độ bằng bạc, và nói iodide, bromide và chloride rơi xuống theo thứ tự nào;
 - nói khi nào phương pháp cổ nhất vẫn là phương pháp tốt nhất, và khi nào thì không.

@@ -53,7 +53,7 @@ reviewed_by: ""
 ## So sánh {#sec:grv-powder-compare}
 
 - **Giọt ấy** rơi vào phần trong, vì ở đó người ta nhìn thấy được một đám mây mới. Trong một cái cốc trắng xoá thì không ai nhận ra nó.
-- **Hai nhóm.** Ở nhóm thứ nhất, các hạt nhỏ đã chạy qua cái lọc, nên thiếu chất rắn. Nhóm thứ hai có một người khách trong chất rắn, hoặc có nước, hoặc cái chén nung *không* vẫn còn ấm khi đặt lên cân. (Không khí ấm bay lên phía trên nó và nâng đĩa cân lên một chút, nên cái chén không có vẻ quá nhẹ, và về sau chất rắn có vẻ quá nặng.)
+- **Hai nhóm.** Ở nhóm thứ nhất, các hạt nhỏ đã chạy qua cái lọc, nên thiếu chất rắn. Nhóm thứ hai có một người khách trong chất rắn, hoặc có nước, hoặc cái chén nung *rỗng* vẫn còn ấm khi đặt lên cân. (Không khí ấm bay lên phía trên nó và nâng đĩa cân lên một chút, nên cái chén rỗng có vẻ quá nhẹ, và về sau chất rắn có vẻ quá nặng.)
 - **Chất rắn màu tím** đã mất một ít chlorine và có một ít bạc ở dạng kim loại. Nó nhẹ hơn, nên kết quả quá thấp.
 
 ## Thay đổi một điều {#sec:grv-powder-change}
