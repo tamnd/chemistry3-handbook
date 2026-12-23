@@ -23,7 +23,7 @@ The sheet of the first case. Mass, infrared, carbon at 100 MHz and proton at 400
 
 *Step 6. Joints.* The pieces are a ring, OH, CH₃CO-O- and CH₃-. Together they are $\ce{C9H10O3}$, so nothing is missing. Three different groups on a ring of benzene can sit in ten ways (@fig:cld-case-board). Now the comb speaks. Two hydrogen atoms beside each other would share 7 to 9 Hz. There is no step of this size on the whole sheet. The largest is 1.7 Hz. So no two hydrogen atoms of the ring are neighbours, and only one pattern does this: 1, 3, 5. Nine of the ten fall with one clue.
 
-*Step 7. Test.* The two CH₃ stand 0.01 ppm apart. Which is which? The proton list cannot say, and we do not have to say it to write the structure. Each other line has its atom (@fig:cld-case-solved). What remains is not a doubt about the structure but a gap in the table, and we leave it open.
+*Step 7. Test.* The two CH₃ stand 0.01 ppm apart. Which is which? The proton list cannot say, and we do not have to say it to write the structure. The two CH at 114.4 and 114.1 are such a pair as well: one stands beside the OH, the other beside the ester. Each of the other lines has its atom (@fig:cld-case-solved). What remains is not a doubt about the structure. It is a gap in the table, and we leave it open.
 
 *Verdict.* 3-Hydroxy-5-methylphenyl ethanoate. No suspect of our list is left but one.
 :::
@@ -37,7 +37,7 @@ Did you see where the case turned? Not at the C=O and not at the ring. It turned
 Look also at what we did not use. The record has thirty-three bands in the infrared, and we named two. Is this careless? No. We asked the infrared two questions, and it answered them. The bands below 1500 belong to swings of the whole molecule (Chapter 5). They fit, or at least we see nothing that speaks against us, and more we cannot say.
 
 ::: figure fig:cld-case-solved {fig=a2-14-case-solved width=1}
-The solved case. Each letter on the structure is one line of the carbon list, from the left. The two CH₃ groups may change places: the sheet does not part them.
+The solved case. Each letter on the structure is one line of the carbon list, from the left. E and F may change places, and so may H and I: the sheet does not part them.
 :::
 
 ## The sheet beside it {#sec:cld-second-case}

@@ -16,6 +16,8 @@ A few words on what the sheets have and what they do not have. This is no small 
 
 **The solvent.** Look at it before you count hydrogen atoms. In heavy water, and in methanol or ethanol with heavy hydrogen, each OH and each COOH swaps its proton for a D (Chapter 9), and it is not on the list. In heavy water these samples had a pH of 7.4. An acid is there without its proton, as a negative ion, and its C=O stands farther to the left than that of an acid in $\ce{CDCl3}$. On two of the sheets one proton line belongs to water. It has no number beside it.
 
+**The drawings.** The number over a carbon line is the number of hydrogen atoms on this atom. Each proton signal has a letter, *a* for the first one from the left. A step of 7 Hz is thinner than a printed line, so each comb stands once more on a slip above the axis. All slips of one file have the same scale in Hz, and each has its own height. In 22 files the lines are as tall as in the record. The records of files 5, 9, 12, 13, 19, 21, 26 and 27 give no heights. There we drew each carbon line with hydrogen equally tall, and one without hydrogen half as tall. A flat block stands for a heap of lines of which the record gives only the two ends. The maps show every spot above a height that we chose, and the text names only the spots that you need.
+
 **Not there.** The thirty sheets have no infrared, because the larger one of the two collections has none for its samples. The sealed case has it.
 
 ## How to use a hint {#sec:cld-use-hint}
@@ -23,7 +25,7 @@ A few words on what the sheets have and what they do not have. This is no small 
 Each file has three hints, at the end of this section. They stand in three lists: all first hints together, then all second ones, then all third ones. So you can read a first hint without seeing the next one (@fig:cld-peel).
 
 ::: figure fig:cld-peel {fig=a2-14-peel-the-hints interactive=peel-the-hints width=1}
-Three hints for one file, and what each of them does. The first says where to look, the second says what it means, and the third joins the pieces.
+Three hints for the first case of @sec:cld-first-case, and what each of them does. The first says where to look, the second says what it means, and the third joins the pieces. Peel them off one by one.
 :::
 
 When do you take one? Not when it gets hard, for that is the part from which you learn. Take one when you have done nothing new for five minutes. Before you look, write one sentence: "I am in step 4, and I do not know where the eighth carbon atom is." Often the sentence is the hint, and you can leave the list closed. If not, read *one* hint, write a stroke in the margin, and go on.
@@ -52,7 +54,7 @@ Files 1 and 2. Both samples lay in heavy water, and heavy water swallows some pr
 :::
 
 ::: figure fig:cld-sheet-03-04 {fig=a2-14-sheet-03-04 width=1}
-Files 3 and 4. On the left the same formula as in file 2. Look for what has moved. Drawn from measured lists; records: see the solutions of files 3 and 4.
+Files 3 and 4. File 3 has the same formula as file 2. Look for what has moved. Drawn from measured lists; records: see the solutions of files 3 and 4.
 :::
 
 ::: exercise exr:cld-file-3 {level=1 kind=data}
@@ -264,7 +266,7 @@ From here on you have a mass and no formula. Throw the net of Chapter 2. A width
 Four of these files come with a map. We read the spots ourselves from the raw maps of the records. Read a spot as in Chapter 10: HMBC reaches over two or three bonds, and a missing spot says little.
 
 ::: figure fig:cld-sheet-23 {fig=a2-14-sheet-23 width=1}
-File 23, with the HMBC below. The CH₃ at 2.31 sees three carbon atoms of the ring. Drawn from a measured list; record: see the solution of file 23.
+File 23, with the HMBC beside the carbon. The CH₃ at 2.31 sees three carbon atoms of the ring. Drawn from a measured list; record: see the solution of file 23.
 :::
 
 ::: exercise exr:cld-file-23 {level=3 kind=data}
@@ -329,7 +331,7 @@ File 28, with the HMBC. Only the CH₃ gives spots that you can trust. Drawn fro
 
 - Carbon: 194.2 (CH), 150.8 (CH), 148.4 (C), 141.3 (C), 109.6 (CH₂), 40.7 (CH), 31.8 (CH₂), 26.4 (CH₂), 21.6 (CH₂), 20.7 (CH₃)
 - Proton: 9.44 (s, 1H), 6.84 (m, 1H), 4.79 (s, 1H), 4.74 (s, 1H), 2.51 to 2.42 (m, 2H), 2.30 to 2.20 (m, 2H), 2.16 to 2.09 (m, 1H), 1.94 to 1.90 (m, 1H), 1.77 (s, 3H), 1.50 to 1.43 (m, 1H)
-- Maps: HSQC: 40.7 with 2.25; 31.8 with 2.49 and 2.25; 26.4 with 1.92 and 1.45; 21.6 with 2.46 and 2.13. HMBC: 1.77 with 148.4, 109.6 and 40.7. The other spots of this map do not rise out of the noise.
+- Maps: HSQC: 40.7 with 2.25; 31.8 with 2.49 and 2.25; 26.4 with 1.92 and 1.45; 21.6 with 2.46 and 2.13. HMBC: 1.77 with 148.4, 109.6 and 40.7. No other place in this map rises clearly out of the noise.
 :::
 
 ::: figure fig:cld-sheet-29 {fig=a2-14-sheet-29 width=1}
@@ -345,7 +347,7 @@ File 29, with the HMBC. The two CH₃ at 1.07 are the key to the ring. Drawn fro
 :::
 
 ::: figure fig:cld-sheet-30 {fig=a2-14-sheet-30 width=1}
-File 30. The septet is drawn once more, ten times as high. Drawn from a measured list; record: see the solution of file 30.
+File 30. On the full scale the septet at 2.96 nearly disappears. The slip above it shows it tall. Drawn from a measured list; record: see the solution of file 30.
 :::
 
 ::: exercise exr:cld-file-30 {level=3 kind=data}

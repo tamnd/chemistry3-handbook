@@ -50,6 +50,12 @@ The lines of each file are from the record that is named with it. We changed the
 
 The hazards are from the pages of PubChem. "Reports" are the reports of companies to the chemicals agency of the European Union that PubChem adds up. The line says what the substance *can* do. It does not say how much is needed.
 
+The ten structures stand together in @fig:cld-answers-one. If you have not opened all the files yet, skip it for now.
+
+::: figure fig:cld-answers-one {fig=a2-14-answers-01-10 width=1}
+Files 1 to 10. Seven of them lay in heavy water. There an OH has a D in the place of its H, and an acid has lost its proton.
+:::
+
 ::: answer exr:cld-file-1
 Prop-2-yn-1-ol, $\ce{HC#C-CH2-OH}$ (old name propargyl alcohol).
 :::
@@ -191,6 +197,12 @@ $D = 2$: the CHO at 198.4 and one C=C, 171.5 and 129.4. The CHO and the CH share
 :::
 
 ## Files 11 to 22
+
+::: figure fig:cld-answers-two {fig=a2-14-answers-11-22 width=1}
+Files 11 to 22. Look at 11, 12 and 13 side by side, and at 15 and 16: each time the same formula and another file.
+:::
+
+@fig:cld-answers-two shows all twelve.
 
 ::: answer exr:cld-file-11
 4-Methylbenzaldehyde, $\ce{CH3-C6H4-CHO}$ in 1,4 (*p*-tolualdehyde).
@@ -361,6 +373,12 @@ $D = 3$: a ketone at 200.0, one C=C (160.4 and 125.5), and a ring.
 :::
 
 ## Files 23 to 30
+
+::: figure fig:cld-answers-three {fig=a2-14-answers-23-30 width=1}
+Files 23 to 30. File 28 has two cards. Its data allow both, and the solution says what would decide.
+:::
+
+@fig:cld-answers-three shows the last eight, on nine cards.
 
 ::: answer exr:cld-file-23
 2-Hydroxy-4-methylbenzoic acid (4-methylsalicylic acid).

@@ -26,12 +26,16 @@ With three lines it does not matter much. File 29 has twenty, and there the work
 Look here first. On every sheet the top line has the formula, or the mass from which you get it. All the rest hangs on this line.
 :::
 
-So this chapter teaches one new thing only: a way to work that carries you through a whole file. It has seven steps, and it fits on a card. You see it at work in two cases that are solved before your eyes. Then the cabinet is yours. Ten files are warm-ups, twelve are of the usual size, and eight can take an evening. Each has three hints, and they stand far away from the sheet, so that you do not see one by accident. At the end waits the sealed case, a substance with twelve carbon atoms and all the witnesses you know.
+So this chapter teaches one new thing only: a way to work that carries you through a whole file (@fig:cld-field). It has seven steps, and it fits on a card. You see it at work in two cases that are solved before your eyes. Then the cabinet is yours. Ten files are warm-ups, twelve are of the usual size, and eight can take an evening. Each has three hints, and they stand far away from the sheet, so that you do not see one by accident. At the end waits the sealed case, a substance with twelve carbon atoms and all the witnesses you know.
+
+::: figure fig:cld-field {fig=a2-14-field-verdict width=1}
+The fourteen questions of this volume. This chapter has the last one. It brings no new witness, and it needs all the answers of the others.
+:::
 
 All the numbers were measured. They come from two open collections, and each solution names the people who made the record and gave it away (@fig:cld-three-views). A few of the sheets have a small fault of their own, as real files do.
 
 ::: figure fig:cld-three-views {fig=a2-14-three-views-file width=1}
-One file in three views: the lines on the sheet, the structure that explains them, and the table that joins a line to an atom. A case is closed when the table is full.
+One small file in three views: the lines on the sheet, the structure that explains them, and the table that joins a line to an atom. A case is closed when the table is full. This one is bottle B of Chapter 1.
 :::
 
 One thing before you begin. The files are numbers on paper, and paper is all that you need. Some of the thirty substances are poisonous, some burn the skin, and one may cause cancer. So a file is no reason to buy a bottle, and no page of this chapter says how to make a substance. And if you ever find a real bottle without a label, the rule of Chapter 1 holds: nobody opens it, smells it, tastes it or lights it to find out what it is.
