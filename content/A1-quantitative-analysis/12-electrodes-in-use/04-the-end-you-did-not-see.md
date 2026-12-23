@@ -21,7 +21,7 @@ $$ V \cdot 10^{-\mathrm{pH}} = K_\mathrm{a}\,(V_\mathrm{e} - V) $$ {#eq:elc-gran
 At the left stands something that you can compute from each point of your page. At the right stands a straight line in $V$. It falls, and it reaches zero where $V = V_\mathrm{e}$. The curve that bent is gone (@fig:elc-make-straight).
 
 ::: figure fig:elc-make-straight {fig=a1-12-make-it-straight width=1}
-What is left of the acid, turned into a line in three steps. The bars are the acid that is left after 5, 10 and 15 mL of 20.
+From the pH to a line in three steps, after 5, 10 and 15 mL of 20. In the last step the bars go down like the acid that is left, and a ruler finds the end.
 :::
 
 (Perhaps you have met this line already, at the end of the data lab in Chapter 5. There it was a trick. Here you learn how far you may trust it.)

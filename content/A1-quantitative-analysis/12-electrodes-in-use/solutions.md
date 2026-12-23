@@ -12,9 +12,9 @@ title: Answers
 :::
 
 ::: answer chk:elc-old-electrode
-1. The healthiest is the one with the full slope and the zero near 7. The shifted one has the same steepness and crosses zero somewhere else.
+1. B has the full slope and its zero at 7.0. A is as steep and crosses zero at 7.7.
 2. Yes. Two buffers measure its zero, and the shift does no harm. A zero that goes on walking would be a problem.
-3. The one with the low slope. At pH 6.86 it was set right, and it loses a little with each unit on the way to 4. The shifted one is right at pH 4 as well.
+3. C, with its low slope. At pH 6.86 it was set right, and it loses a little with each unit on the way to 4. Stick A is right at pH 4 as well.
 4. Of a buffer: a wrong or old bottle, or one that is colder than the meter thinks. No electrode gets better than the equation of Nernst.
 :::
 

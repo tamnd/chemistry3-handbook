@@ -80,5 +80,5 @@ Use @fig:elc-check-sure.
 :::
 
 ::: figure fig:elc-check-sure {fig=a1-12-check-how-sure width=0.98}
-For the check. The error of the activity in percent against the error of the pH, up to 0.1.
+For the check. The error of the activity in percent, against the error of the pH (below) and of the voltage (above), for ions with one and with two charges.
 :::
