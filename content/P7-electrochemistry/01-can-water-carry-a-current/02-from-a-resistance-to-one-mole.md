@@ -50,7 +50,7 @@ The system is one cell at 25 °C, with invented readings. It shows 713 ohm with 
 *Check.* Three times the resistance is a third of the conductivity, and $0.1408/3 = 0.047$.
 :::
 
-Look at the temperature in @fig:mob-known-liquid, too. From 0 to 50 °C the conductivity grows by a factor of 2.7. That is about 2 percent for each degree near 25 °C. So a number for a liquid without its temperature is half a number.
+Look at the temperature in @fig:mob-known-liquid, too. From 0 to 50 °C the conductivity of the two thin solutions grows by a factor of 2.7, and that of the strong one by 2.5. That is about 2 percent for each degree near 25 °C. So a number for a liquid without its temperature is half a number.
 
 ## Why the voltage has to swing {#sec:mob-why-a-wave}
 
@@ -75,7 +75,7 @@ Hydrochloric acid at 25 °C. Left: the conductivity rises, bends near 5.5 mol/L 
 To see what each mole does, divide by the concentration.
 
 ::: definition def:mob-molar-conductivity (Molar conductivity) {lean="none: a definition"}
-The [[molar-conductivity|**molar conductivity**]] of a dissolved substance is the conductivity of its solution, without the part of the water, divided by the concentration:
+The **molar conductivity** of a dissolved substance is the conductivity of its solution, without the part of the water, divided by the concentration:
 $$ \Lambda = \frac{\kappa}{c}. $$ {#eq:mob-molar}
 With $\kappa$ in S/m and $c$ in mol/m³ its unit is S m²/mol. The numbers are near 0.01, so tables give them in $10^{-4}$ S m²/mol. This is the same as S cm²/mol.
 :::

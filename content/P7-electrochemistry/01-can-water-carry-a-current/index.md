@@ -8,7 +8,7 @@ Three open boxes with the same two strips and the same resistor. Only the liquid
 
 The purest water that a laboratory can make is a poor thing to send a current through. It carries so little that people use the current as a test of purity: the less, the cleaner. Stir one gram of table salt into a litre of it. The water looks the same and pours the same. But now it carries more than thirty thousand times as much.
 
-Where did the change come from? The salt did not bring any metal. No free electron came with it, and none could live in water for long. So whatever crosses the box in @fig:mob-opening-three-boxes, it is not what crosses the wire outside.
+Where did the change come from? The salt did not bring any piece of metal. No free electron came with it, and none could live in water for long. So whatever crosses the box in @fig:mob-opening-three-boxes, it is not what crosses the wire outside.
 
 You know a part of the answer from volume P2. Salt falls apart into ions, and ions have a charge (P2, Chapter 2). A charge that moves is a current. That is true, and it leaves the good questions open. How fast does an ion move? A lamp lights up as soon as you close the switch, so is an ion as quick as the lamp? Is a small ion faster than a large one? Do both kinds of ion do half of the work each? And why does the sour part of vinegar beat most others by a factor of almost five, although there is so little of it?
 

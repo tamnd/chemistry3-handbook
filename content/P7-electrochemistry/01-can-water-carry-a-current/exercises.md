@@ -61,7 +61,7 @@ Somebody follows a titration with a conductivity meter. In the beaker are 100 mL
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | $\kappa$, S/m | 0.553 | 0.434 | 0.314 | 0.194 | 0.237 | 0.334 | 0.432 |
 
-(a) Draw the points and find the volume at the kink. (b) Which concentration had the acid? (c) Say for both sides of the kink which ion comes and which one goes, and compute both slopes from the bricks. (d) Would the kink be as sharp for ethanoic acid? Sketch what you expect.
+There are four parts: (a) Draw the points and find the volume at the kink. (b) Which concentration had the acid? (c) Say for both sides of the kink which ion comes and which one goes, and compute both slopes from the bricks. (d) Would the kink be as sharp for ethanoic acid? Sketch what you expect.
 :::
 
 ::: exercise exr:mob-ions-of-water {level=3 kind=computation}

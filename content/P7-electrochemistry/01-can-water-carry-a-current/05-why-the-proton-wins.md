@@ -27,7 +27,7 @@ Two warnings. The relay needs a chain of water molecules, so it works in water a
 In a salt both kinds of ion carry, and they are not equally quick. So they do not carry equal shares.
 
 ::: definition def:mob-transport-number (Transport number) {lean="none: a definition"}
-The [[transport-number|**transport number**]] of an ion B is the part of the current that this kind of ion carries:
+The **transport number** of an ion B is the part of the current that this kind of ion carries:
 $$ t_\mathrm{B} = \frac{I_\mathrm{B}}{I} = \frac{c_\mathrm{B}\lambda_\mathrm{B}}{\sum_i c_i\lambda_i}. $$ {#eq:mob-share}
 It has no unit. All transport numbers of a solution add up to 1.
 :::

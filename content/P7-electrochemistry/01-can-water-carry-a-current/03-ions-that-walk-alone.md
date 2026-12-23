@@ -48,7 +48,7 @@ Hydrochloric acid with 100 mmol/L has 350.6 in the same table. So the vinegar ac
 Two acids at 18 °C. The points are from Table 422 of [@fowle1920], free of copyright in the United States. The line for the weak acid is computed from its constant. A ruler on its points would lead to a wrong limit.
 :::
 
-The reason is in the second row of numbers. Only ions carry, and in a weak acid most molecules are no ions. When you add water, more of them fall apart (P2, @sec:pro-more-water). So here $\Lambda$ counts how many ions there are, and the crowd hardly matters. If each ion carried the same as at the limit, the part $\alpha$ of the molecules that fell apart would be
+The reason is in the second row of numbers. Only ions carry, and in a weak acid most molecules are no ions. When you add water, more of them fall apart (@sec:pro-more-water). So here $\Lambda$ counts how many ions there are, and the crowd hardly matters. If each ion carried the same as at the limit, the part $\alpha$ of the molecules that fell apart would be
 $$ \alpha = \frac{\Lambda}{\Lambda^\circ}. $$ {#eq:mob-degree}
 Svante Arrhenius used this ratio in 1887, when he claimed that salts and acids fall apart in water without any current [@arrhenius1887, pages 49 to 52]. The third row of the table tests it. From $\alpha$ you get the acid constant, $K_\mathrm{a} = c\,\alpha^2/(1-\alpha)$, and it should not care how thin the acid is. From 100 to 10 mmol/L it stays within 2 percent.
 

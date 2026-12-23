@@ -14,7 +14,7 @@ Our table of bricks comes from a book of tables of 1920. Its authors took the nu
 
 - *Why the root?* @law:mob-root-line has no reason in this chapter. Chapter 3 puts a cloud of the opposite charge around each ion, and then the root appears.
 - *The fifth brick.* The brick of $\ce{OH-}$ is 192 here and 198.6 in newer tables. The other gaps between the two tables go from 0.2 percent for ethanoate to 2.6 percent for silver, and this one is 3.4. We do not know what was wrong in the old measurement, or in the new one.
-- *The sums at 18 °C.* If you exchange chloride for nitrate in the potassium salts, the limit falls by 3.8. In the acids it falls by only 2.0. By the law both should be equal. The limits of the two acids are long extensions of a line, and they are uncertain by a unit or two.
+- *The sums at 18 °C.* The brick of nitrate is smaller than the brick of chloride by 3.8. The limit of nitric acid is below that of hydrochloric acid by only 2.0. By the law both numbers should be equal. The limits of the two acids are long extensions of a line, and they are uncertain by a unit or two.
 - *One radius for a thing with no edge.* The radius from the drag is a number that makes the law of Stokes right. There is no surface in the water at that place. Water molecules come and go.
 - *What the picture of the relay leaves out.* The steps of a real relay are not in a row and not on a straight chain. Which molecules share the proton, and for how long, is still a question of research.
 

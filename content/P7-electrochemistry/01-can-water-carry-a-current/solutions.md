@@ -131,7 +131,7 @@ Each value of $\Lambda$ enters the height of the line at zero with a fixed weigh
 ::: solution exr:mob-last-digit
 *The formula.* The best line goes through the mean point $(\bar{s}, \bar\Lambda)$ with the slope $b = \sum(s_i - \bar{s})\Lambda_i/\sum(s_j - \bar{s})^2$. Its height at $s = 0$ is $\bar\Lambda - b\bar{s}$. The first part has the weight 1/3 for each value. The second part gives $-\bar{s}(s_i - \bar{s})/\sum(s_j - \bar{s})^2$.
 
-*The numbers.* The roots are 0.01000, 0.02236 and 0.03162, their mean is 0.02133, and the sum of the squares is $2.352\times10^{-4}$. The weights are 1.36, 0.24 and −0.60. Their sum is 1, as it has to be.
+*The numbers.* The roots are 0.01000, 0.02236 and 0.03162, their mean is 0.02133, and the sum of the squares is $2.354\times10^{-4}$. The weights are 1.36, 0.24 and −0.60. Their sum is 1, as it has to be.
 
 *The result.* The thinnest solution counts most. The uncertainty is $0.1 \times \sqrt{1.36^2 + 0.24^2 + 0.60^2} = 0.15$. So 426.0 is good to about two units of its last digit. The thinnest solution is also the hardest to measure, because the water itself carries something there.
 :::
