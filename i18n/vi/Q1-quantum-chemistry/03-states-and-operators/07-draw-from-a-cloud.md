@@ -1,7 +1,7 @@
 ---
 title: Rút thăm từ một đám mây
 source: content/Q1-quantum-chemistry/03-states-and-operators/07-draw-from-a-cloud.md
-source_hash: 41994a6d
+source_hash: 9bb991ff
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bạn cần giấy kẻ ô vuông, bút chì và hai con xúc xắc mười mặ
 
 ::: safety {ghs=none}
 
-Bài này không dùng hoá chất, không có gì nóng và không cần dụng cụ nào, nên không có hình cảnh báo. Chỉ có một điều: con xúc xắc nhỏ ở trong miệng trẻ nhỏ có thể làm trẻ bị nghẹt thở. Không cho trẻ dưới sáu tuổi cùng chơi. Đếm xúc xắc trước khi bắt đầu, và đếm lại khi xong.
+Bài này không dùng hoá chất, không có gì nóng và không cần dụng cụ nào, nên không có hình cảnh báo. Chỉ có một điều: con xúc xắc nhỏ ở trong miệng trẻ nhỏ có thể làm trẻ bị nghẹt thở. Trong phòng không có trẻ dưới sáu tuổi và không có con vật nào, kể cả để đứng xem. Không cho xúc xắc vào miệng. Dùng xúc xắc còn nguyên, từ mặt này sang mặt đối diện 12 mm trở lên, không có nam châm và không có pin. Đếm hai con xúc xắc trước khi bắt đầu và đếm lại khi xong. Con nào rơi xuống sàn thì nhặt lên ngay. Nếu có người đã nuốt một con xúc xắc, hoặc có thể đã nuốt, hoặc khó thở sau khi ngậm xúc xắc, hãy gọi ngay số cấp cứu của nước bạn, và không gây nôn cho người ấy. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 
 :::
 
