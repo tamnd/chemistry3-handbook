@@ -229,7 +229,7 @@ Bracket $\ce{[CoCl2(NH3)3(H2O)]Cl}$, one free chloride. Werner can say that wate
 :::
 
 ::: solution exr:wer-jorgensen-answers
-1. Three arms from cobalt. Put one of the four pieces into each arm, and the fourth behind one of them. Jørgensen himself put the water into one arm, one ammonia into the second and two into the third [@jorgensen1894, p. 155]. A chlorine atom sits at each end. All three are loose.
+1. Three arms from cobalt. Put one of the four pieces into each arm, and the fourth behind one of them. Jørgensen himself put the water into one arm, one ammonia into the second and two into the third [@jorgensen1894, p. 153]. A chlorine atom sits at each end. All three are loose.
 2. Six places: three ammonia, one water, two chlorine atoms. $\ce{[CoCl2(NH3)3(H2O)]Cl}$. Silver should find one of three, and it found 2.90. That is a heavy blow.
 3. Water may have gone in and pushed the two chlorides out while the salt dissolved, as with the green bromide. Then silver counts what is free *afterwards*. Silver ions may even help to pull chloride out.
 4. Dissolve and read the needle at once, then again and again. If it starts near the value of two ions and climbs, Werner can keep his bracket. If it stands at the value of four ions from the first moment, he is in trouble. Our sources do not have this measurement.
