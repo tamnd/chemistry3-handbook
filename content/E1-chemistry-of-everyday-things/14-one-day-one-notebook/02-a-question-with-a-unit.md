@@ -12,9 +12,9 @@ Nothing is the matter with the juice. The question has no end, because each pers
 One wish on its way to a question. On each step somebody asks back, and the answer makes the question smaller. Only the last line can be measured.
 :::
 
-*Good for what?* Say, for its vitamin C. That is a substance now, and no longer a feeling. *Has it a lot?* A lot beside what? So: *how much is in it?* In the glass or in the carton? A large glass has more than a small one, and that says nothing about the juice. So you need an amount of juice that is the same for everybody. And which juice, and when? The one from this orange, pressed today.
+*Good for what?* Say, for its vitamin C. That is a substance now, and no longer a feeling. *Has it much?* Much beside what? So: *how much is in it?* In the glass or in the carton? A large glass has more than a small one, and that says nothing about the juice. So you need an amount of juice that is the same for everybody. And which juice, and when? The one from this orange, pressed today.
 
-At the bottom stands a question that you could give to a stranger: **How many milligrams of vitamin C are in 100 mL of the juice of this orange, pressed today?** It has four parts: a substance, a unit, a sample and a time. If one of them is missing, two honest people can come back with different numbers. (F3 shows this with a glass of water, in @sec:val-which-water.)
+At the bottom stands a question that you could give to a stranger. **How many milligrams of vitamin C are in 100 mL of the juice of this orange, pressed today?** It has four parts: a substance, a unit, a sample and a time. If one of them is missing, two honest people can come back with different numbers. (@sec:val-which-water shows this with a glass of water.)
 
 ::: remark rem:day-from-zero-amount (From zero: concentration)
 A concentration tells how much of a substance is in a certain amount of a mixture. "40 mg in 100 mL" is one. A larger glass holds more vitamin C, but its concentration is the same, as each slice of a loaf has the same taste as the whole loaf.
@@ -48,7 +48,7 @@ Six stop signs. If your plan meets one of them, there is no lab. The question it
 
 - **A cleaner.** Bleach, drain cleaner, descaler and the rest are made to attack things, and some pairs give off a poisonous gas. Their label is the only plan that they have.
 - **A medicine.** A tablet is measured for a body, and what is left over on the table is a danger for the next small child.
-- **A body.** Nothing goes on skin, into an eye or into a mouth in order to see what happens. Yours counts too.
+- **A body.** Nothing goes on skin, into an eye or into a mouth to see what happens. Your own body counts too.
 - **A flame.** Many bottles in a bathroom hold alcohol or a gas that burns.
 - **A closed vessel.** A gas that cannot get out breaks the vessel sooner or later, and the pieces fly.
 - **No label.** If you do not know what it is, you do not know what it does. Nobody opens it, and nobody smells at it. The place that takes old chemicals in your town will tell you what to do.
@@ -67,7 +67,7 @@ Look at the row with the painkiller. The number of milligrams is printed on the 
 
 You want to know what three days in the fridge do to a juice. So you press an orange today, and you compare it with the carton that has been open since Monday. The carton needs fewer drops. Did the days do it?
 
-You cannot know. The two juices differ in their age, and also in the orange, the factory, the pulp and the water. Whatever you find, five causes can claim it.
+You cannot know. The two juices differ in their age, and also in the orange, the factory, the pulp and the water. Whatever you find, five causes can claim it (@fig:day-one-thing).
 
 ::: figure fig:day-one-thing {fig=e1-14-one-thing-at-a-time width=1}
 Two comparisons of an old juice with a new one. Left: one thing is different, and the difference in the drops belongs to it. Right: four things are different, and the drops belong to nobody.

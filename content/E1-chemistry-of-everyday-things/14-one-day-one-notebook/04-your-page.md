@@ -2,7 +2,7 @@
 title: Your page
 ---
 
-Go back to the empty page of the opening. You can now fill its three lines: a thing, a question with a unit, and soon a number. But three lines are not enough for the person who reads it. Who is that person? Somebody who was not in your kitchen, who does not know you, and who wants to do the same.
+Go back to the empty page of the opening. You can now fill its three lines: a thing, a question with a unit, and soon a number. But three lines are not enough for the person who reads it. Who is that person? Somebody who was not in your kitchen, who does not know you, and who will do the same after you.
 
 ## Eight fields {#sec:day-eight-fields}
 
@@ -52,25 +52,25 @@ A good sentence has five parts: the thing, the number, the doubt, the unit, and 
 
 ## Who says so? {#sec:day-who-says-so}
 
-Some numbers on your page will not be yours. Take the question "How much caffeine did I drink today?" You cannot measure that at home. But a can has a number, a food table has one, and an advertisement has a runner on a mountain. Are they worth the same?
+Some numbers on your page will not be yours. Take the question "How much caffeine did I drink today?" You cannot measure that at home. But a can has a number, a food table has one, and an advertisement has a runner on a mountain. Are they worth the same? @fig:day-source-ladder puts five voices side by side.
 
 ::: figure fig:day-source-ladder {fig=e1-14-source-ladder width=1}
 Five voices, and what each one can tell you. Ask of each: who measured it, on what, and what does the speaker gain if you believe it?
 :::
 
-@fig:day-source-ladder does not say that one voice is always right. It says what each of them *can* know. A label knows what is in this can, and nothing about you. An authority has read hundreds of studies and speaks about people in general. The European one says that up to 400 mg of caffeine in a day raise no safety concern for healthy adults, except pregnant women, for whom it says 200 mg [@efsacaffeine2015]. It does not know your heart, your medicines or your sleep. For these you ask a doctor or a pharmacist. A paper knows how twenty or two thousand people were measured, on which days. An advertisement knows what you would like to hear.
+The table does not say that one voice is always right. It says what each of them *can* know. A label knows what is in this can, and nothing about you. An authority has read hundreds of studies and speaks about people in general. The European one says that up to 400 mg of caffeine in a day raise no safety concern for healthy adults, except pregnant women, for whom it says 200 mg [@efsacaffeine2015]. It does not know your heart, your medicines or your sleep. For these you ask a doctor or a pharmacist. A paper knows how twenty or two thousand people were measured, on which days. An advertisement knows what you would like to hear.
 
 So write down who says it, and where you read it, and on which day. And if you read only a summary, write that too. We do it in this book, and you met it twice in the last section.
 
 ## Give it to somebody {#sec:day-repeat-it}
 
-Now comes the test. You give your page to a friend, and she does what stands there with your tap. In the evening she calls. "I get 14.1 litres."
+Now comes the test. You give your page to a friend, and she does what stands there with your tap. In the evening she calls. "I get 14.1 litres." @fig:day-repeat-it has both numbers.
 
 ::: figure fig:day-repeat-it {fig=e1-14-repeat-it width=1}
 One page, two people, two numbers. The bands do not touch, so one of the two did something that the page does not say.
 :::
 
-Your 11.5 ± 0.2 and her 14.1 ± 0.2 are far apart. Who made the mistake? Perhaps nobody. Go through the page together, line by line, as in @fig:day-repeat-it. You both used 100 g. You both timed it five times. "When did you do it?" you ask. "At eleven at night," she says.
+Your 11.5 ± 0.2 and her 14.1 ± 0.2 are far apart. Who made the mistake? Perhaps nobody. Go through the page together, line by line. You both used 100 g. You both timed it five times. "When did you do it?" you ask. "At eleven at night," she says.
 
 At night nearly nobody in the house draws water, so the pressure in the pipes may be higher, and the tap drips faster. The page had the hour in it, and she did not see that it mattered. Neither did you. Now you know more than each of you knew before, and you have a better question: how does the loss change over a day?
 
@@ -78,7 +78,7 @@ This is the best thing that can happen to a page. If the second number agrees, y
 
 ## Three ways to begin {#sec:day-three-ways}
 
-Your page is empty, and you have no idea? Take one of these three. They need water, paper or a closed pack, and nothing else.
+Your page is empty, and you have no idea? Take one of the three in @fig:day-three-pages. They need water, paper or a closed pack, and nothing else.
 
 ::: figure fig:day-three-pages {fig=e1-14-three-pages-to-choose width=1}
 Three starts. Each has its question and the first thing to look for.
@@ -94,7 +94,7 @@ Or take the tap. It has been dripping all this time.
 
 ::: check chk:your-page
 1. Which two fields do you fill before you touch anything, and why these two?
-2. "The juice is very healthy: 46 mg!" Repair this sentence with the five parts.
+2. "The juice is so healthy: 46 mg!" Repair this sentence with the five parts.
 3. A pack says "nine of ten users felt it". Who measured, on what, and who gains? What would you want to know?
 4. Your friend finds 11.8 ± 0.2 litres for the tap, and you have 11.5 ± 0.2. Do the two disagree?
 :::

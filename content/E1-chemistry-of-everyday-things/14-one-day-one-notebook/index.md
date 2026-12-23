@@ -2,7 +2,7 @@
 title: One Day, One Notebook
 ---
 
-::: figure fig:day-opening {fig=e1-14-empty-page width=0.75}
+::: figure fig:day-opening {fig=e1-14-empty-page width=0.8}
 A page with three empty lines. The bottle beside it has no label yet, because you choose it.
 :::
 
@@ -12,7 +12,7 @@ So look round. The soap at the sink, the paste on the brush, the tablet in its f
 
 Most people find the thing in a second. Then they write a question, and it sounds like this: "Is it any good?" The pen stops there, because no line of the page can hold the answer. What is wrong with the question?
 
-In this chapter we take one thing, an orange, and go the whole way with it: from a wish to a question, from the question to a plan, and from drops in a cup to a number that you can defend. Then the page is yours.
+In this chapter we take one thing, an orange, and go the whole way with it. A wish becomes a question, the question becomes a plan, and drops in a cup become a number that you can defend. Then the page is yours.
 
 ## Goals
 

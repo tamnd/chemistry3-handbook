@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure e1-14-repeat-it from figs/E1/e1-14-repeat-it.py, function repeat_it; fig:day-repeat-it -->
-<metadata id="m3-figure">{"name": "e1-14-repeat-it", "source": "figs/E1/e1-14-repeat-it.py", "function": "repeat_it", "labels": ["fig:day-repeat-it"], "sha256": "9496d30fb5e76c8eb0f581a8a8d74b74674c44834866b9a77cef174eebed2413", "kind": "graph", "alt": "Two people beside one line of numbers, the litres that a tap loses in a day. You, between 9 and 11 in the morning: 11.5 plus or minus 0.2. Your friend, at 11 at night: 14.1 plus or minus 0.2. The two bands are far apart."}</metadata>
+<metadata id="m3-figure">{"name": "e1-14-repeat-it", "source": "figs/E1/e1-14-repeat-it.py", "function": "repeat_it", "labels": ["fig:day-repeat-it"], "sha256": "5f6e594e2dd04ccf34db014851e936c85a0cb7edbdbf307aa739ef7a02b655b9", "kind": "graph", "alt": "Two people beside one line of numbers, the litres that a tap loses in a day. You, between 9 and 11 in the morning: 11.5 plus or minus 0.2. Your friend, at 11 at night: 14.1 plus or minus 0.2. The two bands are far apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

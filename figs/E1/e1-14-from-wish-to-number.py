@@ -6,12 +6,12 @@ from _e1_ideas import box, link
 
 from chb.figlib import FULL, figure
 
-STEPS = (("Is it good?", "good for what?"), ("Is it good for its vitamin C?", "how good is good?"), ("Has it a lot of vitamin C?", "in the glass or in the carton?"),
+STEPS = (("Is it good?", "good for what?"), ("Is it good for its vitamin C?", "how good is good?"), ("Has it much vitamin C?", "in the glass or in the carton?"),
          ("How much is in 100 mL?", "of which juice, and when?"), ("How many mg of vitamin C are in 100 mL of the juice", ""))
 
 
 @figure("e1-14-from-wish-to-number", size=(FULL, 3.0), kind="map",
-        alt="Five boxes on a stair that goes down. Is it good? Is it good for its vitamin C? Has it a lot of vitamin C? How much is in 100 mL? At the bottom: "
+        alt="Five boxes on a stair that goes down. Is it good? Is it good for its vitamin C? Has it much vitamin C? How much is in 100 mL? At the bottom: "
             "how many milligrams of vitamin C are in 100 mL of the juice of this orange, pressed today? Beside each step stands the question that somebody asks back.")
 def from_wish_to_number(c):
     page(c, FULL, 3.0)

@@ -2,7 +2,7 @@
 title: Three cups of juice
 ---
 
-**Not yet tested by a person.** We planned this lab with the iodine stock of @lab:fas-clock in P2, with the sums of @sec:one-orange and with published measurements of juice. No person has counted the drops yet. Each number that we print here is computed.
+**Not yet tested by a person.** We planned this lab with the iodine stock of @lab:fas-clock, with the sums of @sec:one-orange and with published measurements of juice. No person has counted the drops yet. Each number that we print here is computed.
 
 ## The question
 
@@ -51,7 +51,7 @@ The table from above. The window is open. What is not there matters as much: no 
 
 **Three days before.** Press one orange and pour the juice through the strainer. Put it into the fridge in an open cup, with a note on it: *lab, do not drink*.
 
-**The liquids.** @fig:day-frames-one shows the steps.
+**The liquids.** @fig:day-frames-one shows the steps, and @fig:day-iodine-stock the amounts of step 6.
 
 1. Write V, J, I and W on the syringes. V (5 mL) is for vitamin C, J (5 mL) for juice, I (5 mL) for iodine, and W (10 mL) for water and for the thin standard. Rinse J with water between two juices.
 2. **Strong vitamin C.** Crush the tablet between two spoons. Stir it into 200 g of water, weighed on the scale. A little white powder stays at the bottom.
@@ -64,7 +64,7 @@ The table from above. The window is open. What is not there matters as much: no 
 The liquids. (1) The strong vitamin C. (2) The standard. (3) The juice goes through a strainer, because pulp blocks a syringe. (4) The iodine stock.
 :::
 
-::: figure fig:day-iodine-stock {fig=e1-14-stock-of-iodine width=0.75}
+::: figure fig:day-iodine-stock {fig=e1-14-stock-of-iodine width=0.8}
 The iodine stock is made once and lasts for all 13 cups. It takes 4.5 mL of tincture, and the limit of this book for one home lab is 5 mL.
 :::
 
@@ -75,7 +75,7 @@ The iodine stock is made once and lasts for all 13 cups. It takes 4.5 mL of tinc
 3. Fill syringe I from the iodine stock. Hold it upright over the cup and let one drop fall. Swirl. Go on, and count.
 4. When the blue takes longer to go, wait after each drop. Stop at the first colour that stays for 20 seconds. In a yellow juice it looks grey or green at first.
 5. Write the count into the table at once. Rinse the cup with water.
-6. Do the cups in the order of the table.
+6. Do the cups in the order of the table (@fig:day-results).
 
 ::: figure fig:day-frames-two {fig=e1-14-lab-frames-two width=1}
 One cup. (5) The sample. (6) Ten drops of starch water. (7) Iodine, drop by drop, with the syringe upright. (8) The blue stays, and the count goes into the table.
@@ -103,16 +103,16 @@ The last colour goes with vitamin C. Then the sink, with much water, and the bot
 
 1. Take the drops of the blank off every count.
 2. Take the mean of the three standards, and the mean of each juice.
-3. For each juice, multiply 2.0 mg by the ratio of the means (@eq:day-ratio). This is the vitamin C in 5.0 mL. Multiply by 20 for 100 mL.
+3. For each juice, multiply 2.0 mg by the ratio of the means, as in @eq:day-ratio. This is the vitamin C in 5.0 mL. Multiply by 20 for 100 mL.
 4. **The doubt.** Look at the three counts of one juice. If they differ by one or two drops, use the 4.5 percent of @ex:day-doubt. If they differ by more, compute with your own spread: half the distance from the smallest to the largest count, in percent, in place of the one drop.
-5. **The sentence.** Write one for each juice: thing, number, doubt, unit, day. "The juice of an orange, pressed on ______, had ______ ± ______ mg of vitamin C in 100 mL, and other substances that take iodine are counted in it."
+5. **The sentence.** Write one for each juice: thing, number, doubt, unit, day. "The juice of an orange, pressed on ______, had ______ ± ______ mg of vitamin C in 100 mL, and other substances that take iodine are counted in it." Draw it as a band into @fig:day-three-juices.
 6. **The comparison.** Two juices are different on your page if the difference is more than twice the doubt of the difference. For 46 ± 2 and 40 ± 2 the doubt of the difference is $\sqrt{2^2 + 2^2} = 2.8$, and twice this is 5.7. The difference of 6 lies a hair above it.
 
 ::: figure fig:day-three-juices {fig=e1-14-three-juices width=0.8}
 Draw your three bands here. The page is empty, because no person has filled it yet.
 :::
 
-**What others found.** In fresh juices from machines in shops, at the end of the days on which they could be sold, a group found one third more vitamin C than in commercial juices of four countries [@salar2024]. In stored juice the vitamin C falls slowly, and faster when it is warm [@klimczak2007] or when air gets in [@remini2015]. We read only the summaries of these papers. None of them had an open cup in a home fridge for three days. How much is lost there, we do not know. You will.
+**What others found.** A group compared fresh juices from machines in shops with commercial juices of four countries. On their last day of sale the fresh ones still had one third more vitamin C [@salar2024]. In stored juice the vitamin C falls slowly, and faster when it is warm [@klimczak2007] or when air gets in [@remini2015]. We read only the summaries of these papers. None of them had an open cup in a home fridge for three days. How much is lost there, we do not know. You will.
 
 **Errors that a repeat does not show.** The tablet can have more or less than its label says. The strong liquid can have a rest of powder at the bottom. Which way does each of them push your result? And why does a wrong label on the tincture push it nowhere?
 
@@ -120,8 +120,8 @@ Draw your three bands here. The page is empty, because no person has filled it y
 
 These are the causes that we expect, because no reader has sent a result yet.
 
-- **The blue stays at the first drop, in a juice too.** The juice is very old, or the cup got no juice. Take the standard: it must need many drops.
-- **No blue after 60 drops.** The starch stayed at the bottom, or the tincture is a colourless one with no iodine molecules. Put one drop of the iodine stock into starch water: it must turn blue.
+- **The blue stays at the first drop, in a juice too.** The juice is too old, or the cup got no juice. Take the standard: it must need many drops.
+- **No blue after 60 drops.** The starch stayed at the bottom, or the tincture is a colourless one with no iodine molecules. A test tells which: one drop of the iodine stock in starch water must turn it blue.
 - **The counts of one juice jump by five drops.** The syringe was not upright, or it ran in a stream and not in drops. Do these cups again.
 - **The colour goes again after a minute.** This is normal. Slow substances in the juice take iodine too, and this is why the rule says 20 seconds.
 

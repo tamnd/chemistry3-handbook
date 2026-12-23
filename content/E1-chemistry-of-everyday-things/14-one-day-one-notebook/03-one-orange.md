@@ -14,36 +14,36 @@ A drop of brown iodine falls into orange juice. A cloud spreads, and then it is 
 The same moment three times. You see a brown cloud that fades. One molecule of vitamin C meets one molecule of iodine, and the iodine falls apart into two ions with no colour. The equation counts them: one for one.
 :::
 
-An iodine molecule is two atoms of iodine, $\ce{I2}$, and it is brown in water. A vitamin C molecule can give away two electrons, and with them two hydrogen atoms go as $\ce{H+}$. The iodine takes the electrons and becomes two iodide ions, $\ce{I-}$, and iodide has no colour. In symbols:
+An iodine molecule is two atoms of iodine, $\ce{I2}$, and it is brown in water. A vitamin C molecule can give away two electrons, and with them two hydrogen atoms go as $\ce{H+}$. The iodine takes the electrons and becomes two iodide ions, $\ce{I-}$, and iodide has no colour. @fig:day-gives-takes shows the molecule before and after. In symbols:
 $$ \ce{C6H8O6 + I2 -> C6H6O6 + 2 H+ + 2 I-} $$ {#eq:day-iodine}
 
 ::: figure fig:day-gives-takes {fig=e1-14-vitamin-gives-iodine-takes width=1}
 Vitamin C before and after. Two hydrogen atoms are gone, at the two marked places, and each of the two oxygen atoms there now holds to its carbon twice. All the rest is as it was.
 :::
 
-The important thing in @fig:day-gives-takes is a small number: *one*. One molecule of vitamin C uses up one molecule of iodine and no more. So if you count the iodine, you have counted the vitamin C.
+The important thing is a small number: *one*. One molecule of vitamin C uses up one molecule of iodine and no more. So if you count the iodine, you have counted the vitamin C.
 
 ::: remark rem:day-from-zero-mole (From zero: a dozen and a mole)
-Nobody counts molecules one by one. A baker does not count rolls one by one either. He says "a dozen" and means 12. A chemist says "a mole" and means $6.022 \times 10^{23}$. It is a number of particles, as a dozen is a number of rolls.
+Nobody counts molecules one by one. A baker does not count rolls one by one either. He says "a dozen" and means 12. A chemist says "a mole" and means $6.022 \times 10^{23}$. It counts particles, as a dozen counts rolls.
 
 A dozen eggs weighs more than a dozen cherries. In the same way a mole of iodine molecules weighs 253.8 g, and a mole of vitamin C weighs 176.1 g. So "one for one" does not mean one gram for one gram. It means 253.8 g for 176.1 g.
 :::
 
 ## How you see the last one {#sec:day-last-one}
 
-There is a difficulty. The juice is yellow, and a trace of brown in yellow is hard to see. So starch helps. With iodine it turns a blue that is nearly black, and a trace is enough.
+There is a difficulty. The juice is yellow, and a trace of brown in yellow is hard to see. So starch helps. With iodine it turns a blue that is nearly black, and a trace is enough (@fig:day-starch-blue).
 
 ::: figure fig:day-starch-blue {fig=e1-14-why-starch-turns-blue width=0.8}
 A piece of a starch chain. The chain winds into a coil, and iodine lies in the tunnel in the middle. Where the blue comes from is still discussed [@pesek2024].
 :::
 
-One of the two kinds of starch is a long chain that winds into a coil, and iodine fits into the tunnel inside it [@pesek2024]. Iodide alone does not make the blue. This is why the pair is so useful: as long as one bit of vitamin C is left, each new iodine molecule becomes iodide before the starch can hold it for long. The blue comes and goes. When no vitamin C is left, the blue stays (@fig:day-last-one).
+One of the two kinds of starch is a long chain that winds into a coil, and iodine fits into the tunnel inside it [@pesek2024]. Iodide by itself does not make the blue. This is why the pair is so useful: as long as one bit of vitamin C is left, each new iodine molecule becomes iodide before the starch can hold it for long. The blue comes and goes. When no vitamin C is left, the blue stays (@fig:day-last-one).
 
 ::: figure fig:day-last-one {fig=e1-14-colour-waits-for-the-last width=1}
 The same cup at three moments. V is a vitamin C molecule, and V′ is one that has given its electrons away. The pairs of dark balls are iodine, and the single pale ones are iodide. In the third box no V is left, and the next iodine stays.
 :::
 
-So the rule of the lab is short. Add iodine drop by drop and swirl. **The first blue that stays for 20 seconds is the end.** Count the drops.
+So the rule of the lab is short. The iodine goes in drop by drop, and the cup is swirled after each. **The first blue that stays for 20 seconds is the end.** Count the drops.
 
 Chemists call this way of measuring a titration. A1 has a whole chapter on it.
 
@@ -54,10 +54,10 @@ Say that the juice needed 33 drops. How many milligrams is that? You could work 
 There is a better way. Let the same drops work on an amount of vitamin C that you know.
 
 ::: definition def:day-standard (Standard) {lean="none: a definition, with nothing to prove"}
-A **standard** is a sample in which you know the amount, and which you measure in the same way as the unknown one.
+A standard is a sample in which you know the amount, and which you measure in the same way as the unknown one.
 :::
 
-(F2 has a stricter form of the word, @def:mak-standard-solution.) A pharmacy sells such a standard for a few coins: a tablet with 1000 mg of vitamin C, and the number is on the pack. A whole tablet is far too much for drops, so you thin it twice, as in @fig:day-standard-path.
+(@def:mak-standard-solution is a stricter form of the word.) A pharmacy sells such a standard for a few coins: a tablet with 1000 mg of vitamin C, and the number is on the pack. A whole tablet is far too much for drops, so you thin it twice, as in @fig:day-standard-path.
 
 ::: figure fig:day-standard-path {fig=e1-14-standard-from-a-tablet width=1}
 From 1000 mg down to 2 mg, with a scale and a syringe. Each arrow says what you take, and each cup says how much vitamin C is in it.
@@ -100,20 +100,20 @@ $$ m_x = k N_x, \qquad m_\mathrm{s} = k N_\mathrm{s}. $$
 Divide the first equation by the second one. On the right $k$ stands above and below the line, and it falls out. What is left is @eq:day-ratio.
 :::
 
+@fig:day-strength shows what this buys you. With iodine of half the strength you count 58 and 66 in place of 29 and 33. The counts double, and the answer stays. An old bottle, a wide syringe, a label with a wrong number: all of them hit both cups alike. This is the reason for a standard, here and in every laboratory.
+
 ::: figure fig:day-strength {fig=e1-14-why-the-strength-falls-out width=0.8}
 The drops for the standard and for the juice, for a weak, a normal and a strong iodine. All three points lie on one line through zero, because the ratio of the counts is the same.
 :::
 
-@fig:day-strength shows what this buys you. With iodine of half the strength you count 58 and 66 in place of 29 and 33. The counts double, and the answer stays. An old bottle, a wide syringe, a label with a wrong number: all of them hit both cups alike. This is the reason for a standard, here and in every laboratory.
-
 ::: example ex:day-juice (The juice of one orange)
-We take 5.0 mL of juice, with 15 mL of water, so that there are 20 mL as in the standard. First comes a cup with water and starch only. It turns blue at the first drop. This drop makes the blue and measures nothing, so you take it off all counts. What is left are 33 drops for the juice and 29 for the standard. Then
+We take 5.0 mL of juice, with 15 mL of water, so that there are 20 mL as in the standard. First comes a cup with water and starch only. It turns blue at the first drop. This drop makes the blue and measures nothing, so you take it off all counts. What is left are 33 drops for the juice and 29 for the standard (@fig:day-two-counts). Then
 $$ m_x = \qty{2.0}{mg} \times \frac{33}{29} = \qty{2.28}{mg}. $$
 This is in 5.0 mL. In 100 mL there is 20 times as much:
 $$ 20 \times \qty{2.28}{mg} = \qty{46}{mg}. $$
 :::
 
-::: figure fig:day-two-counts {fig=e1-14-ratio-of-two-counts width=0.75}
+::: figure fig:day-two-counts {fig=e1-14-ratio-of-two-counts width=0.8}
 Drops on the left scale, milligrams on the right one. The standard ties the two together: 29 drops are 2.0 mg.
 :::
 
@@ -132,7 +132,7 @@ With three runs of each you divide by $\sqrt{3}$, and 2.7 percent are left.
 
 *The tablet.* Is it 1000 mg to the milligram? We say 2 percent. This is our guess, and we found no open source for it.
 
-All together:
+All together (@fig:day-doubt):
 $$ \sqrt{2.7^2 + 3^2 + 2^2} = 4.5 \text{ percent.} $$
 This is 2 mg of 46. So the result is **46 ± 2 mg in 100 mL**.
 :::
@@ -147,15 +147,15 @@ Look at @fig:day-doubt once more. Would ten runs in place of three help? The dro
 
 ## What the number says {#sec:day-says}
 
-Say that a carton in the shop has "40 mg in 100 mL" on it. (We made this carton up.) Your orange has 46 ± 2. Is it better than the carton?
+Say that a carton in the shop has "40 mg in 100 mL" on it. (We made this carton up.) Your orange has 46 ± 2. Is it better than the carton? @fig:day-band puts the two on one line.
 
 ::: figure fig:day-band {fig=e1-14-result-with-a-band width=0.8}
 A result is a band and not a point. The number of the carton lies three doubts away from the middle of yours.
 :::
 
-The difference is 6, and your doubt is 2. So it is hard to blame on your drops (@fig:day-band). You may write: "The juice of this orange had more vitamin C than the label of this carton says." If you had found 42 ± 2, you would have to write: "I cannot tell them apart." That is a result too, and an honest one.
+The difference is 6, and your doubt is 2. So it is hard to blame on your drops. You may write this: "The juice of this orange had more vitamin C than the label of this carton says." If you had found 42 ± 2, you would have to write this: "I cannot tell them apart." That is a result too, and an honest one.
 
-You may *not* write that oranges are better than cartons. You had one orange. And you must say one more thing: what else could have taken the iodine?
+You may *not* write that oranges are better than cartons. You had one orange. And you must say one more thing: what else could have taken the iodine (@fig:day-what-else)?
 
 ::: figure fig:day-what-else {fig=e1-14-what-else-takes-iodine width=1}
 Who takes iodine in a juice, and who does not. Everything on the left counts as vitamin C on your page.
