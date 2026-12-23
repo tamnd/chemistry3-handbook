@@ -1,7 +1,7 @@
 ---
 title: Năm độ đậm của một muối
 source: content/A1-quantitative-analysis/10-colour-and-concentration/08-five-strengths-of-one-salt.md
-source_hash: 220d322c
+source_hash: 175bb22a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
