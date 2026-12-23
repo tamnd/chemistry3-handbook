@@ -20,8 +20,8 @@ say:
     en: "One electron falls, and one photon of this colour comes out. A higher step gives a shorter wave. No height gives white."
     vi: "Một electron rơi xuống thì một photon màu này đi ra. Bậc càng cao thì sóng càng ngắn. Không độ cao nào cho màu trắng."
   uv:
-    en: "The step is higher than violet. The eye does not see this light, although it carries more energy."
-    vi: "Bậc cao hơn mức của màu tím. Mắt không thấy ánh sáng này, dù nó mang nhiều năng lượng hơn."
+    en: "The step is higher than violet. The eye does not see this light, although it carries more energy, and it can harm the eye all the same."
+    vi: "Bậc cao hơn mức của màu tím. Mắt không thấy ánh sáng này, dù nó mang nhiều năng lượng hơn, và nó vẫn có thể làm hại mắt."
 # By hand: 1240 / 1.9 = 652.63; / 2.76 = 449.28; / 2.34 = 529.91; / 1.3 = 953.85; / 3.4 = 364.71.
 checks:
   - in: {e: 1.9}
