@@ -1,0 +1,3 @@
+- Added: Chapter 12 of volume P2 in Vietnamese, "Gỉ sắt, bạc và nhôm", with its 36 figures, its labs, its problems and its solutions.
+- Added: terms for corrosion and electrolysis in the Vietnamese glossary.
+- Changed: decimals in displayed equations of Chapter 12 of volume P2 are written so that each language prints its own decimal sign.

@@ -1,0 +1,45 @@
+# P3, chapter 2. The machine of Joule: 26.32 kg of lead sink by 1.60 m in each fall and stir 6316 g of water. The losses are left out.
+# The still picture is figs/P3/p3-02-paddle-in-water.py.
+inputs:
+  - key: falls
+    label: {en: "Number of falls", vi: "Số lần rơi"}
+    min: 0
+    max: 40
+    step: 1
+    start: 1
+readout:
+  - key: deep
+    label: {en: "The lead has sunk by", vi: "Chì đã hạ xuống"}
+    unit: "m"
+    digits: 1
+  - key: work
+    label: {en: "Work on the water, <var>w</var>", vi: "Công lên nước, <var>w</var>"}
+    unit: "J"
+    digits: 0
+  - key: rise
+    label: {en: "The water is warmer by", vi: "Nước nóng thêm"}
+    unit: "K"
+    digits: 3
+say:
+  none:
+    en: "The lead hangs at the top. Nothing has crossed the border of the water yet."
+    vi: "Chì đang treo ở trên cao. Chưa có gì đi qua ranh giới của nước."
+  few:
+    en: "A few falls. No ordinary thermometer sees this warming, but the account is already complete."
+    vi: "Mới vài lần rơi. Nhiệt kế thường không thấy được độ nóng thêm này, nhưng sổ sách đã đủ."
+  joule:
+    en: "Twenty falls, one experiment of Joule. He measured 0.313 K."
+    vi: "Hai mươi lần rơi, một thí nghiệm của Joule. Ông đo được 0,313 K."
+  many:
+    en: "The two bars grow at the same rate. What the lead loses, the water has."
+    vi: "Hai cột cao lên cùng một nhịp. Chì mất bao nhiêu thì nước có bấy nhiêu."
+# By hand: 26.32 x 9.81 x 1.60 = 413 J for one fall; 413 / (6316 x 4.186) = 0.0156 K.
+checks:
+  - in: {falls: 0}
+    out: {deep: 0, work: 0, rise: 0, say: none}
+  - in: {falls: 1}
+    out: {deep: 1.6, work: 413.11872, rise: 0.01562548583943523, say: few}
+  - in: {falls: 20}
+    out: {deep: 32, work: 8262.3744, rise: 0.31250971678870465, say: joule}
+  - in: {falls: 40}
+    out: {deep: 64, work: 16524.7488, rise: 0.6250194335774093, say: many}

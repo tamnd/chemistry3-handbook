@@ -1,0 +1,41 @@
+# P3, chapter 7. The two partial molar volumes in alcohol and water at 20 °C, read with a tangent.
+# The densities are those of Osborne, McKelvy and Bearce (1913), data/P3/ethanol-water-1913/extract/table-49.csv. The tangent
+# at a row is that of a parabola through five rows. The still picture is figs/P3/p3-07-tangent-two-amounts.py.
+inputs:
+  - key: w
+    label: {en: "Alcohol by weight (%)", vi: "Cồn theo khối lượng (%)"}
+    min: 2
+    max: 92
+    step: 2
+    start: 44
+readout:
+  - key: x
+    label: {en: "Mole fraction of alcohol", vi: "Phần mol của cồn"}
+    digits: 2
+  - key: va
+    label: {en: "One mole of water takes", vi: "Một mol nước chiếm"}
+    unit: "cm³"
+    digits: 1
+  - key: vb
+    label: {en: "One mole of alcohol takes", vi: "Một mol cồn chiếm"}
+    unit: "cm³"
+    digits: 1
+say:
+  hollow:
+    en: "Little alcohol: each mole of it has {lostB} cm³ less than in the pure liquid. A mole of water has as much as at home, or a little more."
+    vi: "Ít cồn: mỗi mol cồn chiếm ít hơn {lostB} cm³ so với khi nguyên chất. Một mol nước thì chiếm bằng khi nguyên chất, hoặc nhiều hơn một chút."
+  middle:
+    en: "Both have less room than at home: the alcohol {lostB} cm³ for each mole, the water {lostA} cm³."
+    vi: "Cả hai đều chiếm ít chỗ hơn khi nguyên chất: cồn ít hơn {lostB} cm³ mỗi mol, nước ít hơn {lostA} cm³."
+  rich:
+    en: "Much alcohol: now a mole of water has lost more, {lostA} cm³. The alcohol is nearly as at home."
+    vi: "Nhiều cồn: giờ một mol nước mất nhiều hơn, {lostA} cm³. Cồn thì gần như khi nguyên chất."
+# The row of 44 percent is the example of Section 7.4, there with a chord from 40 to 48 percent: 17.5 and 56.1.
+# The same values come from numpy.polyfit in figs/P3/_p3_07.py.
+checks:
+  - in: {w: 44}
+    out: {x: 0.23503465060589632, va: 17.4761861039, vb: 56.0859067307, say: middle}
+  - in: {w: 16}
+    out: {x: 0.06932118913833359, va: 18.1084866890, vb: 52.5398692002, say: hollow}
+  - in: {w: 80}
+    out: {x: 0.61001108957157, va: 16.3597764558, vb: 57.8166285127, say: rich}
