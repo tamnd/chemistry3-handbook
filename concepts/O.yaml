@@ -58,32 +58,32 @@
     vi: cấu dạng
   forms:
     en: [conformations]
-  home: O1/05-molecules-that-turn
+  home: O1/05-molecules-that-turn/01-a-bond-that-turns
   prerequisites: [covalent-bond]
 - id: conformer
   term:
     en: conformer
   forms:
     en: [conformers]
-  home: O1/05-molecules-that-turn
+  home: O1/05-molecules-that-turn/01-a-bond-that-turns
   prerequisites: [conformation]
 - id: torsional-strain
   term:
     en: torsional strain
     vi: sức căng xoắn
-  home: O1/05-molecules-that-turn
+  home: O1/05-molecules-that-turn/01-a-bond-that-turns
   prerequisites: [conformation]
 - id: steric-hindrance
   term:
     en: steric hindrance
     vi: án ngữ không gian
-  home: O1/05-molecules-that-turn
+  home: O1/05-molecules-that-turn/02-the-curve-of-butane
   prerequisites: [conformation]
 - id: ring-strain
   term:
     en: ring strain
     vi: sức căng vòng
-  home: O1/05-molecules-that-turn
+  home: O1/05-molecules-that-turn/04-rings-under-strain
   prerequisites: [torsional-strain]
 - id: chirality
   term:
@@ -290,23 +290,73 @@
     en: [rearrangements]
   home: O1/10-alkenes/03-two-cations-two-hills
   prerequisites: [carbocation]
+- id: alkyne
+  term:
+    en: alkyne
+    vi: alkyne
+  forms:
+    en: [alkynes]
+  home: O1/11-alkynes-and-conjugation/01-a-third-bond
+  prerequisites: [pi-bond]
+- id: enol
+  term:
+    en: enol
+    vi: enol
+  forms:
+    en: [enols]
+  home: O1/11-alkynes-and-conjugation/02-once-or-twice
+  prerequisites: [alkyne]
+- id: diene
+  term:
+    en: diene
+    vi: diene
+  forms:
+    en: [dienes]
+  home: O1/11-alkynes-and-conjugation/03-every-second-bond
+  prerequisites: [pi-bond]
 - id: conjugation
   term:
     en: conjugation
     vi: sự liên hợp
-  home: O1/11-alkynes-and-conjugation
+  forms:
+    en: [conjugated]
+  home: O1/11-alkynes-and-conjugation/03-every-second-bond
   prerequisites: [pi-bond, delocalization]
+- id: allylic
+  term:
+    en: allylic
+    vi: ở vị trí allyl
+  forms:
+    en: [allylic cation, allylic cations]
+  home: O1/11-alkynes-and-conjugation/03-every-second-bond
+  prerequisites: [conjugation]
+- id: one-two-addition
+  term:
+    en: "1,2-addition"
+    vi: "cộng 1,2"
+  forms:
+    en: ["1,2-additions"]
+  home: O1/11-alkynes-and-conjugation/04-cold-and-warm
+  prerequisites: [addition-reaction, conjugation]
+- id: one-four-addition
+  term:
+    en: "1,4-addition"
+    vi: "cộng 1,4"
+  forms:
+    en: ["1,4-additions"]
+  home: O1/11-alkynes-and-conjugation/04-cold-and-warm
+  prerequisites: [addition-reaction, conjugation]
 - id: kinetic-control
   term:
     en: kinetic control
     vi: kiểm soát động học
-  home: O1/11-alkynes-and-conjugation
+  home: O1/11-alkynes-and-conjugation/04-cold-and-warm
   prerequisites: [activation-energy]
 - id: thermodynamic-control
   term:
     en: thermodynamic control
     vi: kiểm soát nhiệt động
-  home: O1/11-alkynes-and-conjugation
+  home: O1/11-alkynes-and-conjugation/04-cold-and-warm
   prerequisites: [chemical-equilibrium, kinetic-control]
 - id: homolysis
   term:
@@ -346,7 +396,7 @@
     vi: epoxide
   forms:
     en: [epoxides]
-  home: O1/13-alcohols-ethers-and-epoxides
+  home: O1/13-alcohols-ethers-and-epoxides/05-a-ring-of-three
   prerequisites: [functional-group]
 
 # O2 Organic Chemistry II

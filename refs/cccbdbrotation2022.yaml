@@ -1,0 +1,9 @@
+key: cccbdbrotation2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental barriers to internal rotation"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/exprotbar2x.asp?casno=106978&ti=1
+accessed: 2026-12-23
+open: true
+note: "The energy of ethane and of butane against the turn angle, in steps of 15°. The curve of butane comes from Herrebout and co-authors 1995, and the one of ethane from a table of Gurvich, Veyts and Alcock 1989. The page of ethane has the heading ethane cation by mistake."

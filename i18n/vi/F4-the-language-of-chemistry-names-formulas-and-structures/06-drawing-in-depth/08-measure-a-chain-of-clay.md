@@ -57,7 +57,7 @@ Hãy xem bảng này khi bạn đã có chín con số của mình. Trong mô h�
 | 180° | 15,1 cm | 3,85 Å | lệch đến 0,4 cm |
 
 - **Kết quả nói gì.** Hai đầu lại gần nhau khoảng một phần ba chứ không phải một nửa. Hai góc không cho chúng gặp nhau.
-- **Sai số của góc.** Cùng sai 5°, ở 0° bạn trả giá gấp hơn hai lần ở 180°. Khi mạch là đường gấp khúc phẳng, hai đầu nằm xa ra ngoài, và đổi góc thì chúng chủ yếu dịch sang ngang. Nếu số đo ở 0° của bạn lệch nhiều nhất thì đó là lí do.
+- **Sai số của góc.** Cùng sai 5°, ở 0° khoảng cách lệch nhiều hơn gấp đôi so với ở 180°. Khi mạch là đường gấp khúc phẳng, hai đầu nằm xa ra ngoài, và đổi góc thì chúng chủ yếu dịch sang ngang. Nếu số đo ở 0° của bạn lệch nhiều nhất thì đó là lí do.
 - **Độ phân tán.** Hãy lấy số lớn nhất và số nhỏ nhất trong ba lần đo ở một góc. Nếu chúng chỉ khác nhau 2 mm mà giá trị trung bình lệch bảng đến 8 mm thì đừng đổ lỗi cho cây thước. Lỗi ở mô hình, và lần nào nó cũng sai như thế.
 - **Tăm khác.** Nếu khoảng cách giữa hai tâm là $L$ thì ba khoảng cách bằng 1,67; 1,92 và 2,52 lần $L$. Với $L$ bằng 5,0 cm, bạn phải đo được 8,3 cm; 9,6 cm và 12,6 cm.
 - **Điều đất nặn không cho thấy.** Mạch của bạn đứng yên ở góc nào mà bạn để nó. Phân tử butane thì không. Nó có những góc ưa thích, và đất nặn không biết gì về các góc ấy.

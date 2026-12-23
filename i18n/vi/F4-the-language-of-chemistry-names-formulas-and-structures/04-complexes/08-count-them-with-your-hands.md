@@ -98,7 +98,7 @@ Con xúc xắc cũng có giới hạn. Nó coi mọi chỗ như nhau, còn ion c
 - **Các tay rũ xuống.** Đất nặn quá mềm, hoặc các viên nhỏ quá nặng. Hãy để đất nặn nghỉ trong một phòng mát, hoặc vo các viên nhỏ bé hơn.
 - **Bạn không chắc hai mô hình có trùng nhau không.** Đặt một B của mỗi mô hình lên trên cùng. Rồi chỉ xoay cả hai quanh trục đứng, mỗi lần một phần tư vòng. Sau bốn lần, bạn đã thấy hết. Làm lại lần nữa với B kia ở trên.
 - **Bạn có bảy dạng.** Trong đó có hai cái là một. Hãy viết danh sách cặp cho mỗi dạng, và xem lại những dạng có danh sách giống nhau.
-- **Hết đất nặn.** Theo phép tính của chúng tôi, sáu mô hình cần 82 xăng-ti-mét khối. Nếu có ít hơn, hãy dựng mỗi lần ba cái và ghi danh sách của các dạng khác ra giấy.
+- **Hết đất nặn.** Theo phép tính của chúng tôi, sáu mô hình cần 82 xentimét khối. Nếu có ít hơn, hãy dựng mỗi lần ba cái và ghi danh sách của các dạng khác ra giấy.
 
 ## Thay đổi một điều
 

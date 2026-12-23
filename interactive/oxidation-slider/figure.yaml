@@ -1,0 +1,84 @@
+# O1, chapter 13. Four alcohols climb the ladder of oxidation. Each rung takes two electrons and one hydrogen atom from the carbon atom with the oxygen. The still
+# picture is figs/O1/o1-13-oxidation-slider.py, with the same oxidation numbers.
+inputs:
+  - key: alcohol
+    label: {en: "Alcohol: 1 methanol, 2 ethanol, 3 propan-2-ol, 4 2-methylpropan-2-ol", vi: "Alcohol: 1 methanol, 2 ethanol, 3 propan-2-ol, 4 2-methylpropan-2-ol"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: steps
+    label: {en: "Steps up the ladder", vi: "Số bậc leo lên"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: electrons
+    label: {en: "Electrons that have gone to the oxidant", vi: "Số electron đã sang chất oxi hoá"}
+    digits: 0
+  - key: hydrogens
+    label: {en: "Hydrogen atoms left on this carbon atom", vi: "Số nguyên tử hydrogen còn trên nguyên tử carbon này"}
+    digits: 0
+  - key: number
+    label: {en: "Oxidation number of this carbon atom", vi: "Số oxi hoá của nguyên tử carbon này"}
+    digits: 0
+say:
+  a1r0:
+    en: "Methanol has three hydrogen atoms on its carbon atom, so three steps are open."
+    vi: "Methanol có ba nguyên tử hydrogen trên nguyên tử carbon, nên còn ba bậc."
+  a1r1:
+    en: "Methanal, an aldehyde with two hydrogen atoms on the carbon atom."
+    vi: "Methanal, aldehyde có hai nguyên tử hydrogen trên nguyên tử carbon."
+  a1r2:
+    en: "Methanoic acid still has one hydrogen atom on its carbon atom, so one more step is open."
+    vi: "Methanoic acid vẫn còn một nguyên tử hydrogen trên nguyên tử carbon, nên còn một bậc nữa."
+  a1r3:
+    en: "Carbon dioxide: this carbon atom has given all that it can."
+    vi: "Carbon dioxide: nguyên tử carbon này đã cho hết những gì có thể cho."
+  a2r0:
+    en: "Ethanol, a primary alcohol. Two steps are open."
+    vi: "Ethanol, một alcohol bậc một. Còn hai bậc."
+  a2r1:
+    en: "Ethanal. With water around, it soon goes up once more."
+    vi: "Ethanal. Khi có nước, chất này sớm leo thêm một bậc."
+  a2r2:
+    en: "Ethanoic acid. No hydrogen atom is left on this carbon atom."
+    vi: "Ethanoic acid. Trên nguyên tử carbon này không còn nguyên tử hydrogen nào."
+  a3r0:
+    en: "Propan-2-ol, a secondary alcohol. One step is open."
+    vi: "Propan-2-ol, một alcohol bậc hai. Còn một bậc."
+  a3r1:
+    en: "Propanone, a ketone. The two carbon groups stay on."
+    vi: "Propanone, một ketone. Hai nhóm carbon vẫn ở lại."
+  a4r0:
+    en: "2-Methylpropan-2-ol, a tertiary alcohol, has no hydrogen atom to give."
+    vi: "2-Methylpropan-2-ol, một alcohol bậc ba, không có nguyên tử hydrogen nào để cho."
+  a2end:
+    en: "The ladder ends here. The next step needs a hydrogen atom on the carbon atom with the oxygen, and there is none."
+    vi: "Chiếc thang hết ở đây. Bước sau cần một nguyên tử hydrogen trên nguyên tử carbon mang oxygen, mà không còn nguyên tử nào."
+  a3end:
+    en: "The ladder ends here. The next step needs a hydrogen atom on the carbon atom with the oxygen, and there is none."
+    vi: "Chiếc thang hết ở đây. Bước sau cần một nguyên tử hydrogen trên nguyên tử carbon mang oxygen, mà không còn nguyên tử nào."
+  a4end:
+    en: "The ladder ends here. The next step needs a hydrogen atom on the carbon atom with the oxygen, and there is none."
+    vi: "Chiếc thang hết ở đây. Bước sau cần một nguyên tử hydrogen trên nguyên tử carbon mang oxygen, mà không còn nguyên tử nào."
+checks:
+  - in: {alcohol: 1, steps: 0}
+    out: {electrons: 0, hydrogens: 3, number: -2, say: a1r0}
+  - in: {alcohol: 1, steps: 3}
+    out: {electrons: 6, hydrogens: 0, number: 4, say: a1r3}
+  - in: {alcohol: 2, steps: 1}
+    out: {electrons: 2, hydrogens: 1, number: 1, say: a2r1}
+  - in: {alcohol: 2, steps: 2}
+    out: {electrons: 4, hydrogens: 0, number: 3, say: a2r2}
+  - in: {alcohol: 2, steps: 3}
+    out: {electrons: 4, hydrogens: 0, number: 3, say: a2end}
+  - in: {alcohol: 3, steps: 1}
+    out: {electrons: 2, hydrogens: 0, number: 2, say: a3r1}
+  - in: {alcohol: 3, steps: 2}
+    out: {electrons: 2, hydrogens: 0, number: 2, say: a3end}
+  - in: {alcohol: 4, steps: 0}
+    out: {electrons: 0, hydrogens: 0, number: 1, say: a4r0}
+  - in: {alcohol: 4, steps: 3}
+    out: {electrons: 0, hydrogens: 0, number: 1, say: a4end}

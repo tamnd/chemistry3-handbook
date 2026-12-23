@@ -60,7 +60,7 @@ def rows(first, last, cells):
 T_ROWS = rows(1, 30, lambda nu: (str(nu), f"{T95[nu]:.2f}" if nu > 1 else f"{T95[nu]:.1f}"))
 G_ROWS = rows(3, 30, lambda n: (str(n), f"{GS[n]:.2f}", f"{TOP[n]:.2f}"))
 Z_ROWS = [f"| {z:g} | {100 * inside(z):.{d}f} | {100 * (1 - inside(z)):.{d}f} | {1 / (1 - inside(z)):{f}} |"
-          for z, d, f in zip(ZS, (1, 1, 1, 1, 2, 2, 2, 3, 4), (".1f", ".1f", ".1f", ".0f", ".0f", ".0f", ".0f", ".0f", ".0f"), strict=True)]
+          for z, d, f in zip(ZS, (1, 1, 1, 1, 2, 2, 2, 3, 4), (".1f", ".1f", ".1f", ".0f", ".0f", ".0f", ".0f", ".0f", ",.0f"), strict=True)]
 
 
 def check_page():

@@ -22,7 +22,7 @@ A careful book draws the cross whenever it means the second habit. Not all books
 **Water in both habits.** *Each O-H bond of water has a dipole moment of 1.51 D, and the angle between the bonds is 104.48°. Add the two arrows, first in the habit of this series and then in the other one. Which end of the molecule is negative?*
 
 *Solution.* Hold the molecule with oxygen at the top, as in @fig:arr-water-dipole. Each arrow of this series runs from oxygen down to a hydrogen atom. It makes an angle of $104.48° \div 2 = 52.24°$ with the middle line. The parts to the left and to the right cancel. The parts along the middle add up to
-$$ 2 \times 1.51 \times \cos 52.24° = 2 \times 1.51 \times 0.6124 = 1.85, $$ {#eq:arr-water-sum}
+$$ 2 \times \qty{1.51}{} \times \cos \qty{52.24}{}° = 2 \times \qty{1.51}{} \times \qty{0.6124}{} = \qty{1.85}{}, $$ {#eq:arr-water-sum}
 so the sum is 1.85 D and points down, to the hydrogen side. This side is the positive one.
 
 In the other habit both arrows start at hydrogen, with a cross, and end at oxygen. The numbers in @eq:arr-water-sum stay the same, and the sum points up. Its tip is at oxygen, and in this habit the tip is the negative side.

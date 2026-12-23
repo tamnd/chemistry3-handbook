@@ -1,0 +1,35 @@
+# E1, chapter 10. A chain of instant glue grows by one unit with each step. The still picture is figs/E1/e1-10-chain-grows.py.
+# One unit is ethyl cyanoacrylate, C6H7NO2, 125.127 g/mol. The water that starts the chain has 18.015 g/mol.
+inputs:
+  - key: n
+    label: {en: "Steps after the start", vi: "Số bước sau khi bắt đầu"}
+    min: 0
+    max: 11
+    step: 1
+    start: 0
+readout:
+  - key: units
+    label: {en: "Units in the chain", vi: "Số mắt xích trong mạch"}
+    digits: 0
+  - key: mass
+    label: {en: "One mole of such chains, with the water", vi: "Một mol mạch như vậy, kể cả nước"}
+    unit: "g"
+    digits: 0
+say:
+  start:
+    en: "Water has taken hold of the first unit. The negative charge is at the other end."
+    vi: "Nước đã bám vào mắt xích đầu tiên. Điện tích âm nằm ở đầu kia."
+  grow:
+    en: "The charged end takes hold of the next unit, and the charge moves on to it."
+    vi: "Đầu mang điện bám vào mắt xích kế tiếp, và điện tích chuyển sang đó."
+  more:
+    en: "The end looks the same after each step. So the next unit can come, and one more after it."
+    vi: "Sau mỗi bước, đầu mạch vẫn như cũ. Vì vậy mắt xích kế tiếp lại có thể bám vào, rồi thêm một mắt xích nữa."
+# By hand: ten units are 1251.27 g, and with 18.015 g of water 1269.285 g.
+checks:
+  - in: {n: 0}
+    out: {units: 1, mass: 143.142, say: start}
+  - in: {n: 1}
+    out: {units: 2, mass: 268.269, say: grow}
+  - in: {n: 9}
+    out: {units: 10, mass: 1269.285, say: more}

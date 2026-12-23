@@ -1,0 +1,19 @@
+# Opening with a base: methoxide comes from behind to the carbon atom with two hydrogen atoms, and the oxygen atom of the ring
+# takes its pair. The alkoxide then takes a proton from methanol, and a new methoxide ion stands there.
+id: methoxide-opens-dimethyloxirane
+name: methoxide opens 2,2-dimethyloxirane
+states:
+  - smiles: "[CH3:1][O-:2].[CH2:3]1[O:4][C:5]1([CH3:6])[CH3:7]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [1.9, 0], 4: [2.4, 0.866], 5: [2.9, 0], 6: [3.766, 0.5], 7: [3.4, -0.866]}
+    arrows:
+      - {from: 2, to: 2-3}
+      - {from: 3-4, to: 4}
+  - enters: [8, 9, 10]
+    smiles: "[CH3:1][O:2][CH2:3][C:5]([CH3:6])([CH3:7])[O-:4].[H:8][O:9][CH3:10]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5], 5: [1.732, 0], 6: [2.3, -0.85], 7: [1.1, 0.78], 4: [2.4, 0.75], 8: [3.9, 0.75], 9: [4.8, 0.75], 10: [5.3, -0.116]}
+    arrows:
+      - {from: 4, to: 4-8}
+      - {from: 8-9, to: 9}
+    then: "<=>"
+  - smiles: "[CH3:1][O:2][CH2:3][C:5]([CH3:6])([CH3:7])[O:4][H:8].[O-:9][CH3:10]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5], 5: [1.732, 0], 6: [2.3, -0.85], 7: [1.1, 0.78], 4: [2.4, 0.75], 8: [3.35, 0.75], 9: [4.8, 0.75], 10: [5.3, -0.116]}

@@ -1,0 +1,10 @@
+# The pair of bromide goes to the other end of the cation: (E)-1-bromobut-2-ene.
+id: bromide-at-the-far-place
+name: bromide at the fourth carbon
+states:
+  - smiles: "[CH3:1][CH:2]=[CH:3][CH2+:4].[Br-:5]"
+    xy: {1: [0, 0], 2: [0.95, 0.5], 3: [1.9, 0], 4: [2.85, 0.5], 5: [2.85, 2.2]}
+    arrows:
+      - {from: 5, to: 4-5}
+  - smiles: "[CH3:1][CH:2]=[CH:3][CH2:4][Br:5]"
+    xy: {1: [0, 0], 2: [0.95, 0.5], 3: [1.9, 0], 4: [2.85, 0.5], 5: [2.85, 1.6]}
