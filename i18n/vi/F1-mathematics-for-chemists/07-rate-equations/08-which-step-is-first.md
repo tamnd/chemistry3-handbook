@@ -64,7 +64,7 @@ Hãy tự làm trước. Chúng tôi tìm được những con số sau.
 
 - **Điểm thấp nhất** ở 57,0 min (@fig:req-lab-parabola, đường cong ở giữa). Ở đó độ lệch khớp là 1,1 phần trăm của đỉnh.
 - **Đổi chỗ.** Ở 60 min, đường cong là 0,634 trong cả hai thứ tự, và đỉnh ở 217 min trong cả hai. Chẳng có gì thay đổi. Nhưng ở đỉnh, B bằng 7,1 phần trăm lượng ban đầu khi bước chậm đi trước, và 79 phần trăm khi bước chậm đi sau.
-- **Đồng hồ** (@fig:req-clock). Với $t + 5$ min, parabol có điểm thấp nhất ở gần 64 min, và với $t - 5$ min thì ở gần 47 min. Các điểm này nằm ở mép của ba lời đoán hoặc ở ngoài, nơi parabol chỉ còn là một phác hoạ. Đoán mịn hơn, bạn được 65 và 49 min.
+- **Đồng hồ** (@fig:req-clock). Với $t + 5$ min, parabol có điểm thấp nhất ở gần 64 min, và với $t - 5$ min thì ở gần 47 min. Các điểm này nằm ở mép của ba lời đoán hoặc ở ngoài, nơi parabol chỉ còn là một phác hoạ. Với các lời đoán sát nhau hơn, bạn được 65 và 49 min.
 
 ::: figure fig:req-lab-parabola {fig=f1-07-lab-parabola width=1}
 Trái: các logarit của bảng thứ nhất và đường thẳng tốt nhất. Phải: tổng $Q$ ứng với mỗi lời đoán về chu kì bán rã nhanh. Ba đường cong ứng với ba lúc bắt đầu của đồng hồ. Vạch đứng là chu kì bán rã ngày nay.

@@ -159,7 +159,7 @@ Với thứ tự kia, $t_\mathrm{max}$ không đổi, do tính đối xứng c�
 ::: solution exr:req-tea
 Đường cong là $T = 20 + 65\,\mathrm{e}^{-0{,}030t}$, tính bằng °C và phút. Sau 20 phút, nhiệt độ là $20 + 65\,\mathrm{e}^{-0{,}60} = 20 + 65 \times 0{,}5488 = 55{,}7$. Để đến 60 °C, hiệu phải giảm từ 65 xuống 40, nên $t = \ln(65/40)/0{,}030 = 0{,}4855/0{,}030 = 16{,}2$ phút.
 
-Người bạn ấy chia đôi nhầm con số. Cứ để bạn ấy đi tiếp: sau 115 phút, trà của bạn ấy sẽ có $85/32 = 2{,}7$ °C trong một căn phòng 20 °C. Cái giảm một nửa là khoảng cách đến giá trị dừng: 65; 32,5; 16,25 và cứ thế. Nếu bạn ấy tính bằng kenvin thì lỗi còn lớn hơn, vì một nửa của 358 K là 179 K. Khoảng cách thì như nhau trên cả hai thang.
+Người bạn ấy chia đôi nhầm con số. Cứ để bạn ấy đi tiếp: sau 115 phút, trà của bạn ấy sẽ có $85/32 = 2{,}7$ °C trong một căn phòng 20 °C. Cái giảm một nửa là khoảng cách đến giá trị dừng: 65; 32,5; 16,25 và cứ thế. Nếu bạn ấy tính bằng kelvin thì lỗi còn lớn hơn, vì một nửa của 358 K là 179 K. Khoảng cách thì như nhau trên cả hai thang.
 :::
 
 ::: answer exr:req-milk
