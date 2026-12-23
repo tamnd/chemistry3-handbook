@@ -76,7 +76,7 @@ Do what the arrows say. The second line goes away. A new line goes from the left
 
 You have drawn a particle that you have perhaps never seen, and the arrow tells you what it will do next. An atom with an empty place is a head for another arrow. Whatever pair comes by, from water or from a chloride ion, can go there. With ethene this first step is hard, and it takes a strong acid. Chapter 7 tells you how to measure "hard", and in Chapter 10 this step opens a whole family of reactions.
 
-One warning belongs here. An arrow says what the step would be. It does not say that the step happens, or how fast it is. For ammonia and the oxonium ion the step takes place at almost every meeting that is well aimed. For ethene in dilute acid at room temperature you could wait for years. Both drawings follow the grammar. The next three sections give you ways to see the difference.
+One warning belongs here. An arrow says what the step would be. It does not say that the step happens, or how fast it is. For ammonia and the oxonium ion the step takes place at almost every meeting that is well aimed. For ethene in dilute acid at room temperature you could wait all your life and see nothing. Both drawings follow the grammar. The next three sections give you ways to see the difference.
 
 ::: check chk:psh-products
 1. Draw the product of each step in @fig:psh-check-products. Do what the arrows say, and change nothing else.

@@ -71,7 +71,7 @@ A place that is rich in electrons and gives a pair to an atom has a name of its 
 A sentence can be wrong even if each word is a good word. It is the same with arrows. @fig:psh-grammar has six arrows, or pairs of arrows, that say something, and six that do not. Cover the right half first. Say the tail and the head of each arrow on the left. Then look at the right half and find the fault in each picture before you read on.
 
 ::: figure fig:psh-grammar {fig=o1-04-grammar-six-right-six-wrong width=1}
-Six arrows with a full tail and a place at the head, and six without. The proton in the second picture of each half is drawn by itself to save room. In a flask it always sits on some molecule.
+Six arrows with a full tail and a place at the head, and six without. In each half one proton is drawn by itself to save room. In a flask it always sits on some molecule.
 :::
 
 On the right, three arrows have nothing at the tail. The first starts at a hydrogen atom, the second at a carbon atom with an empty place, and one starts in the empty paper. Three others have no place at the head. One ends in the empty paper. One ends at nitrogen that already has four bonds. The last one goes from a hydrogen atom to another hydrogen atom, and both its ends are wrong.
