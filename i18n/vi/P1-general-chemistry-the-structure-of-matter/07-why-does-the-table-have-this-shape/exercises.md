@@ -29,7 +29,7 @@ Năm đỉnh, không có tên. Các độ sâu là số đo được [@williams2
 :::
 
 ::: exercise exr:per-draw-fluorine {level=1 kind=data}
-Bây giờ hãy đi theo chiều ngược lại. Fluorine (flo) là $1\mathrm{s}^2\,2\mathrm{s}^2\,2\mathrm{p}^5$. Hãy vẽ phổ quang electron của nó trên trục lôgarit, độ sâu lớn ở bên trái. Lấy các độ sâu từ @fig:per-ridges-against-z, đọc được chính xác đến đâu thì lấy đến đó. Mỗi diện tích lớn bao nhiêu?
+Bây giờ hãy đi theo chiều ngược lại. Fluorine (flo) là $1\mathrm{s}^2\,2\mathrm{s}^2\,2\mathrm{p}^5$. Hãy vẽ phổ quang electron của nó trên trục logarit, độ sâu lớn ở bên trái. Lấy các độ sâu từ @fig:per-ridges-against-z, đọc được chính xác đến đâu thì lấy đến đó. Mỗi diện tích lớn bao nhiêu?
 :::
 
 ::: exercise exr:per-three-drawings {level=1 kind=context}
@@ -45,7 +45,7 @@ Phần lớn các bảng đặt hydrogen phía trên lithium. Có người đặ
 :::
 
 ::: exercise exr:per-old-coin {level=1 kind=data}
-Tia X gồm những photon 1487,0 eV chiếu vào một đồng xu cũ. Ba đỉnh mạnh là của những electron có động năng 1202,8, 554,3 và 465,2 eV. Hãy tính ba độ sâu và gọi tên các nguyên tố. Đây là các độ sâu đo được, tính bằng eV [@williams2000]: carbon 1s 284,2, oxygen 1s 543,1, sắt 2p 706,8. Với 2p của nickel, đồng và kẽm thì lần lượt là 852,7, 932,7 và 1021,8. Đồng xu làm bằng gì? Một trong ba nguyên tố không thuộc về kim loại của đồng xu. Nó có thể từ đâu đến? Đồng xu này là tưởng tượng.
+Tia X gồm những photon 1487,0 eV chiếu vào một đồng xu cũ. Ba đỉnh mạnh là của những electron có động năng 1202,8; 554,3 và 465,2 eV. Hãy tính ba độ sâu và gọi tên các nguyên tố. Đây là các độ sâu đo được, tính bằng eV [@williams2000]: carbon 1s 284,2, oxygen 1s 543,1, sắt 2p 706,8. Với 2p của nickel, đồng và kẽm thì lần lượt là 852,7; 932,7 và 1021,8. Đồng xu làm bằng gì? Một trong ba nguyên tố không thuộc về kim loại của đồng xu. Nó có thể từ đâu đến? Đồng xu này là tưởng tượng.
 :::
 
 ::: exercise exr:per-gram-of-sodium {level=1 kind=estimation}
@@ -63,7 +63,7 @@ Một ngọn đèn phát ra các photon 40,8 eV. Ánh sáng của nó đi vào m
 :::
 
 ::: exercise exr:per-argon-key {level=2 kind=computation}
-Các mức của argon nằm ở 3205,9, 326,3, 248,4, 29,2 và 15,8 eV.
+Các mức của argon nằm ở 3205,9; 326,3; 248,4; 29,2 và 15,8 eV.
 
 1. Ánh sáng phải có bước sóng nhiều nhất là bao nhiêu để giải phóng một electron 1s của argon?
 2. Một ống tia X dùng nhôm phát ra những photon sinh ra khi một electron 2p rơi vào một chỗ trống ở 1s. Trong nhôm, các mức này nằm ở 1559,6 và 72,6 eV [@williams2000]. Với ống ấy, bạn thấy bao nhiêu đỉnh của argon, và thiếu đỉnh nào?
@@ -116,7 +116,7 @@ Bảng sau có những năng lượng đo được, tính bằng eV, mỗi số 
 | | Trạng thái thấp nhất | Các trạng thái khác |
 | --- | --- | --- |
 | $\ce{Sc^2+}$ | $3\mathrm{d}^1$: 0 | $4\mathrm{s}^1$: 3,17 |
-| $\ce{Sc^+}$ | $3\mathrm{d}^1\,4\mathrm{s}^1$: 0 | $3\mathrm{d}^2$: 0,60, $4\mathrm{s}^2$: 1,46 |
+| $\ce{Sc^+}$ | $3\mathrm{d}^1\,4\mathrm{s}^1$: 0 | $3\mathrm{d}^2$: 0,60; $4\mathrm{s}^2$: 1,46 |
 | $\ce{Sc}$ | $3\mathrm{d}^1\,4\mathrm{s}^2$: 0 | $3\mathrm{d}^2\,4\mathrm{s}^1$: 1,43 |
 
 Hãy lập một mô hình có bốn con số. Một electron ở 4s đắt hơn một electron ở 3d một lượng $\Delta$. Ngoài ra, mỗi cặp electron đẩy nhau: $J_\mathrm{dd}$ cho hai electron ở 3d, $J_\mathrm{ss}$ cho hai electron ở 4s, và $J_\mathrm{ds}$ khi mỗi nơi có một electron. Hãy tìm $\Delta$ từ dòng thứ nhất, rồi $J_\mathrm{dd} - J_\mathrm{ds}$ và $J_\mathrm{ss} - J_\mathrm{ds}$ từ dòng thứ hai. Cặp nào đẩy nhau mạnh nhất? Sau đó đoán trước dòng thứ ba, và so sánh. Mô hình đúng ở điểm nào, và chưa đúng ở điểm nào?
