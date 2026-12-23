@@ -1,0 +1,1 @@
+- Added: the frame of volume F6, History of Chemistry to 1945 (`status: draft`), with 30 concepts, its signs and quantities, ten Vietnamese terms, the first four pages of the front matter, and the shared helpers for its figures: the strip of the fourteen days, the old page, the line of time and the empty chair.
