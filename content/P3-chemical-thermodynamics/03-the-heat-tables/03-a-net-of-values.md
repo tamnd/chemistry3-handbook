@@ -30,7 +30,7 @@ Follow one path with a finger. Ammonia burns with oxygen to nitrogen and liquid 
 Suppose that a calorimeter gives, after all five steps, for
 $$ \ce{NH3(g) + 3/4 O2(g) -> 1/2 N2(g) + 3/2 H2O(l)} \qquad \Delta H^\circ = \qty{-382.8}{kJ/mol}. $$
 What is $\Delta_\mathrm{f}H^\circ$ of ammonia? Call it $x$. The products are worth $1.5 \times (-285.83) = -428.7$, for nitrogen has zero. So
-$$ -382.8 = -428.7 - x, \qquad x = \qty{-45.9}{kJ/mol}. $$
+$$ -\qty{382.8}{} = -\qty{428.7}{} - x, \qquad x = \qty{-45.9}{kJ/mol}. $$
 
 *How sure is it?* Say that the heat of burning is good to 0.1 percent. That is 0.38 kJ/mol. The water adds $1.5 \times 0.04 = 0.06$. Together the error is 0.39 kJ/mol. In the answer this is 0.8 percent, and not 0.1. The table has $-45.94 \pm 0.35$ [@cox1989].
 :::
