@@ -66,7 +66,7 @@ We used one acid to learn the second brake, and then we were right with another 
 What seven salts and acids lose at 2 mmol/L and 18 °C, against their molar conductivity at the limit. Dots: Table 422 of [@fowle1920]. Line: the wind, which is the same for all, and the late cloud, which takes a fixed part. Computed with the viscosity and $\varepsilon_\mathrm{r}$ of water at 18 °C [@iapws2011].
 :::
 
-@fig:com-two-brakes is a harder test, with numbers that are a hundred years old. The line says that *every* salt loses at least 2.3, and the quick ones lose more. Table salt lies on it, potassium chloride and silver nitrate are less than 0.2 above it, and the two acids are below it. Ammonium chloride is off by 1.0 of its 4.6. The old table gives one decimal, and its limits are long extensions of a line. So we cannot say if the salt or the table is to blame.
+@fig:com-two-brakes is a harder test, with numbers that are a hundred years old. The line says that *every* salt loses at least 2.3, and the quick ones lose more. Table salt lies on it, potassium chloride and silver nitrate are less than 0.2 above it, and the two acids are below it. Ammonium chloride is off by 1.0 of its 4.6, and sodium ethanoate by 0.5 of its 3.6. The old table gives one decimal, and its limits are long extensions of a line. So we cannot say if the salt or the table is to blame.
 
 How long does a late cloud need? About the time in which an ion spreads over the length of the cloud, $\lambda_\mathrm{D}^2/(2D)$. At 0.010 mol/L that is 2.3 nanoseconds. In this time and in a field of 1 V/cm the ion walks 0.00002 nm. The shift is nearly nothing, and still you can measure it. The field between an ion and its own cloud is some twenty thousand times as strong as the field from outside.
 

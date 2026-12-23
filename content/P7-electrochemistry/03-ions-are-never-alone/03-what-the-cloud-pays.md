@@ -38,7 +38,7 @@ A1 gave you this law with $A = 0.509$ and no reason (@law:act-limiting-law). Her
 ::: example ex:com-price (The price of a cloud)
 How much energy does the cloud take from one mole of single ions at 0.010 mol/kg? How much is $\gamma$?
 
-*Solution.* $\ln\gamma = -0.715/(2 \times 3.04) = -0.1174$, so $\gamma = 0.889$. The energy is $0.1174\,RT = 0.1174 \times 2.479 = \qty{0.29}{kJ/mol}$. That is less than an eighth of $RT$.
+*Solution.* $\ln\gamma = -0.715/(2 \times 3.045) = -0.1174$, so $\gamma = 0.889$. The energy is $0.1174\,RT = 0.1174 \times 2.479 = \qty{0.29}{kJ/mol}$. That is less than an eighth of $RT$.
 
 *Second way.* $10^{-0.510\times\sqrt{0.010}} = 10^{-0.0510} = 0.889$.
 :::

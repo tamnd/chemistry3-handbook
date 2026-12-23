@@ -58,7 +58,7 @@ The size $a$ from each row of three tables. For table salt it is nearly constant
 
 Table salt is a model student. Its 0.47 nm is larger than the 0.28 nm between $\ce{Na+}$ and $\ce{Cl-}$ in a crystal. That makes sense, because a layer of water can stand between the two. Hydrochloric acid does not behave. Its $a$ grows as the acid gets stronger, and no ion grows because you add more of it.
 
-Potassium nitrate is the best of the three. It asks for 0.20 nm. But potassium and fluoride, a smaller partner than nitrate, have their centres 0.27 nm apart when they touch [@wikipediaionicradius2026]. Two ions cannot be closer than touching. So 0.20 nm is not a distance. It is the place where the formula hides something that it does not know. Its ions stay close together more often than the smooth haze allows, and a too small $a$ is the only knob for that.
+Potassium nitrate is the clearest example of the three. It asks for 0.20 nm. But potassium and fluoride, a smaller partner than nitrate, have their centres 0.27 nm apart when they touch [@wikipediaionicradius2026]. Two ions cannot be closer than touching. So 0.20 nm is not a distance. It is the place where the formula hides something that it does not know. Its ions stay close together more often than the smooth haze allows, and a too small $a$ is the only knob for that.
 
 *A number that you fit always comes out. That it comes out is no sign that it means what its name says.* Keep this sentence for the rest of the book. You will fit many numbers.
 

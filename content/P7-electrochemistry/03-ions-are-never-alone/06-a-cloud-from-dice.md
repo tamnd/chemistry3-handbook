@@ -33,7 +33,7 @@ The sheet. Left: 36 fields around the ion, in three rings with 4, 12 and 20 fiel
 
 **Twenty of them.**
 
-9. Do steps 4 to 8 twenty times on the same sheet. That is about a hundred throws. Do not start a new sheet, so that the moments lie on top of each other.
+9. Do steps 4 to 8 twenty times on the same sheet. That is about 120 throws. Do not start a new sheet, so that the moments lie on top of each other.
 10. Count the − and the + in each ring. Fill in the table.
 
 | Ring | fields | minus | plus | surplus | surplus for one field |

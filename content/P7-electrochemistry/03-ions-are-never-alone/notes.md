@@ -17,6 +17,7 @@ The word "activity" is older than the cloud. Gilbert Lewis brought it in 1907, s
 - *Molality or concentration?* The cloud counts ions in a volume, so the theory asks for mol/L. The tables have mol/kg. We put the density of clean water between them. At 0.1 mol/kg the error of this is less than half a percent of $\lambda_\mathrm{D}$.
 - *0.509 or 0.510?* We use $\varepsilon_\mathrm{r} = 78.4$. Another table of water gives another last digit. No measurement of $\gamma$ is good enough to care.
 - *Is the root in the data?* The makers of the tables smoothed their points with equations that have a root in them [@hamer1972; @bates1954]. So a smooth table cannot serve as a proof of the root. The strongest support is that the theory gives the *slope* with no number fitted. It does so for the voltage, for the solubility and for the conductivity.
+- *Energy or free energy?* We bring the charge at a fixed temperature, and $\varepsilon_\mathrm{r}$ of water depends on the temperature. So the work in @der:com-limiting-law is a free energy. That is what a chemical potential needs.
 - *The second brake.* We took its size from one acid. Onsager's theory computes it, with a factor that comes from the geometry of a cloud that is pushed out of the middle.
 
 ## The labs

@@ -14,7 +14,7 @@ title: Solutions
 ::: answer chk:how-thick-is-the-cloud
 1. For $\ce{KCl}$ $I_m = 0.0010$ and $\lambda_\mathrm{D} = \qty{9.6}{nm}$. For $\ce{MgSO4}$ $I_m = 0.0040$, and the cloud is half as thick, 4.8 nm.
 2. Density is charge for each cubic metre, and near the ion there are few cubic metres. A city is densest in its centre, and most people live outside of the centre.
-3. $T$ in the upper part grows, and that makes the cloud thicker: the heat blurs it. $\varepsilon_\mathrm{r}$ of water falls, and that makes it thinner: the pull gets stronger. In water the second one wins by a little. At 50 °C the length is 2 percent smaller than at 25 °C. ($\rho$ changes, too, but by only 1 percent.)
+3. $T$ in the upper part grows, and that makes the cloud thicker: the heat blurs it. $\varepsilon_\mathrm{r}$ of water falls, and that makes it thinner: the pull gets stronger. In water the second one wins by a little. At 50 °C the length is about 1 percent smaller than at 25 °C. ($\rho$ falls, too, by 1 percent, and gives a part back.)
 4. Around $\ce{Al^3+}$ the straight line in step 3. Close to any ion the smooth water in step 4: at 0.3 nm there is one molecule and no smooth stuff.
 :::
 
