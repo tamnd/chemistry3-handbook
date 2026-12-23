@@ -54,13 +54,13 @@ From five readings to their MAD. Above, the distance of each from the median. Be
 :::
 
 The MAD is not a standard deviation. Half of the readings lie nearer to the median than one MAD and half lie farther out. On the bell, half of the readings lie within 0.6745 standard deviations of the middle. So for a heap that looks like a bell, one MAD is about $0.6745\,s$, and
-$$ s \approx \frac{\mathrm{MAD}}{0.6745} = 1.4826\,\mathrm{MAD}. $$ {#eq:odd-robust-s}
+$$ s \approx \frac{\mathrm{MAD}}{\qty{0.6745}{}} = \qty{1.4826}{}\,\mathrm{MAD}. $$ {#eq:odd-robust-s}
 
 ::: example ex:odd-flour-middle (The middle and the width of the flour)
 What do the 24 results say when the far values may not shout?
 
 In order, the 12th result is 3.37 and the 13th is 3.40. So the median is \qty{3.385}{\micro g/g}. The distances from it, in order, have 0.355 at the 12th and at the 13th place. So the MAD is 0.355, and
-$$ 1.4826 \times \qty{0.355}{\micro g/g} = \qty{0.53}{\micro g/g}. $$
+$$ \qty{1.4826}{} \times \qty{0.355}{\micro g/g} = \qty{0.53}{\micro g/g}. $$
 Does it make sense? Leave both far values out and compute the usual way. The 22 results of the heap have the standard deviation 0.53. The MAD has found the same width with the far values still in the list.
 :::
 

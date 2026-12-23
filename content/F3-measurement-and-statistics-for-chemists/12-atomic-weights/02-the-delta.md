@@ -45,9 +45,9 @@ The machine gives a delta, and the table has atomic weights. Four short steps le
 2. Go from the ratio to the share. For each light atom there are $R$ heavy ones, and together they are $1 + R$ atoms. So the share of the heavy ones is
 $$ x = \frac{R}{1 + R}. $$ {#eq:awt-ratio-to-share}
 3. Put the share on the seesaw of @eq:awt-weight:
-$$ A_\mathrm{r} = 1.0078250\,(1 - x) + 2.0141018\,x = 1.0078250 + 1.0062768\,x. $$ {#eq:awt-hydrogen-weight}
+$$ A_\mathrm{r} = \qty{1.0078250}{}\,(1 - x) + \qty{2.0141018}{}\,x = \qty{1.0078250}{} + \qty{1.0062768}{}\,x. $$ {#eq:awt-hydrogen-weight}
 4. How much does 1 ‰ do? Since $R$ is so small, $1 + R$ is almost 1 and $x$ almost $R$. A step of 0.001 in $\delta$ changes $x$ by $0.001\times 155.76\times 10^{-6}$ and $A_\mathrm{r}$ by
-$$ 1.0062768\times 0.001\times 155.76\times 10^{-6} = 1.57\times 10^{-7}. $$ {#eq:awt-step}
+$$ \qty{1.0062768}{}\times \qty{0.001}{}\times \qty{155.76e-6}{} = \qty{1.57e-7}{}. $$ {#eq:awt-step}
 :::
 
 The standard water has $A_\mathrm{r} = 1.0079817$, and each per mill adds 0.000000157. That is a straight line (@fig:awt-delta-to-weight), and you can go along it in both directions. It also carries the uncertainty. The delta of the juice has a standard uncertainty of 1.7 ‰, so its atomic weight has $1.7\times 1.57\times 10^{-7} = 2.7\times 10^{-7}$.

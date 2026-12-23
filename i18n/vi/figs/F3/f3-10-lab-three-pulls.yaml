@@ -1,0 +1,5 @@
+"mean": "trung bình"
+"median": "trung vị"
+"limited vote": "lá phiếu có hạn"
+"distance from the middle, in widths": "khoảng cách đến điểm giữa, tính bằng bề rộng"
+"Three small graphs of the pull of a result against its distance from the middle, from minus 4 to 4 widths. Mean: a straight line that never ends. Median: a step from minus one to one. Limited vote: a straight line that becomes level at 1.5 widths on each side.": "Ba đồ thị nhỏ của sức kéo của một kết quả theo khoảng cách đến điểm giữa, từ âm 4 đến 4 bề rộng. Trung bình: một đường thẳng không bao giờ dừng. Trung vị: một bậc từ âm một lên một. Lá phiếu có hạn: một đường thẳng trở nên nằm ngang ở 1,5 bề rộng về mỗi phía."
