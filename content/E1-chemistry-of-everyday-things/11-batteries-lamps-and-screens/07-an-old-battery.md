@@ -40,7 +40,7 @@ Write down your three numbers before you read on.
 
 A straight line was too kind to cell A and too strict with cell B. The line of A bends down, and that of B was still getting flatter. A ruler knows nothing of a bend. It carries on what was there, and the metal on the carbon does not ask the ruler.
 
-There is a second thing to learn. Cell A lived the longest of all the cells at 25 °C in this data set. The others that ran to the end were tired after ZZ to ZZ charges. So two batteries from one factory, treated in the same way, do not reach the same age. A maker who promises "500 charges" speaks of a mean or of a least value, and it is worth asking which.
+There is a second thing to learn. Cell A lived the longest of all the cells at 25 °C in this data set. The others that ran to the end were tired after 307 to 345 charges. So two batteries from one factory, treated in the same way, do not reach the same age. A maker who promises "500 charges" speaks of a mean or of a least value, and it is worth asking which.
 
 ## Change one thing
 

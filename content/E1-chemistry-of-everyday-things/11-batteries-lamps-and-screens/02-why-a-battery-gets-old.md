@@ -21,7 +21,7 @@ So two things happen in an old battery. There are fewer travellers, and they nee
 How fast does it go? Some people have measured it and given away their tables. In one laboratory 55 cells of one type, each as big as a finger, were charged and emptied again and again until they were tired [@zhu2022]. Some lay in a cabinet at 25 °C, some at 35 °C and some at 45 °C. @fig:led-five-hundred-charges shows what they could still hold.
 
 ::: figure fig:led-five-hundred-charges {fig=e1-11-five-hundred-charges width=1}
-What a cell can still hold, in percent of its first charge. Each line is one cell, computed from the open tables of @zhu2022. Lines that end early belong to cells that were taken out for other tests.
+What a cell can still hold, in percent of its first charge. Each line is one cell, computed from the open tables of @zhu2022. Some lines end early, because the file of that cell ends there. A few charges that were broken off are left out.
 :::
 
 Read one line from left to right. It is steep at first: the new skin is being built. Then it runs down evenly. The cell at 25 °C with the thick line holds 95 percent after 100 charges, 89 percent after 300 and 78 percent after 480. Near the end the line bends down again. Another large study found the same three parts in nearly all of its 228 cells [@luh2024].
@@ -32,7 +32,7 @@ Do not take the numbers for your own phone. These cells were emptied in an hour 
 
 ## Too warm, and too cold {#sec:led-too-cold}
 
-Now compare the three groups, and there is a surprise. Warmth makes the skin grow, so the coolest cells should live longest. But the cells at 25 °C were the first to be tired, after ZZ to ZZ charges. The four at 35 °C needed 1124 to 1277. At 45 °C it was between the two, ZZ to ZZ.
+Now compare the three groups, and there is a surprise. Warmth makes the skin grow, so the coolest cells should live longest. But the cells at 25 °C were the first to be tired, after 307 to 480 charges. The four at 35 °C needed 1124 to 1277. At 45 °C it was between the two, 855 to 933.
 
 So there is a second way to grow old, and it belongs to the cold. When a cell is charged, the ions must find their rooms in the carbon. In the cold they are slow to go in, and more of them arrive than can enter. Then some of them take their electron at the door and become lithium *metal*, on top of the carbon. Below about 25 °C this is the larger loss, and above it the skin is [@preger2020]. (That holds for cells of this kind. With other substances the middle lies elsewhere.) Most of this metal is lost for the commute. It can also grow in the shape of needles. If a needle reaches through the plastic sheet, the two sides touch [@nobelchemistry2019background]. You know from the warning in @sec:led-inside what happens then.
 

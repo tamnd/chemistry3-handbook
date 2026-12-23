@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="142.77pt" viewBox="0 0 378.07 142.77">
 <!-- figure e1-11-battery-in-three-views from figs/E1/e1-11-battery-in-three-views.py, function three; fig:led-battery-in-three-views -->
-<metadata id="m3-figure">{"name": "e1-11-battery-in-three-views", "source": "figs/E1/e1-11-battery-in-three-views.py", "function": "three", "labels": ["fig:led-battery-in-three-views"], "sha256": "6c348a78ed9397237ca25cba22e74d6d4555ff48b0ae182aa53061a794e18867", "kind": "three-views", "alt": "Three views of a battery in use. What you see: a phone that shines, and a battery sign that is half full. What the particles do: a lithium ion goes from the carbon side through the liquid to the oxide side, and an electron goes round through the wire. What the symbols say: the two half equations and their sum."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-battery-in-three-views", "source": "figs/E1/e1-11-battery-in-three-views.py", "function": "three", "labels": ["fig:led-battery-in-three-views"], "sha256": "b0259a59ca60d77f331a8a0372a5344d07c87bbedb6bf772eab61bd224c6e39f", "kind": "three-views", "alt": "Three views of a battery in use. What you see: a phone that shines, and a battery sign that is half full. What the particles do: a lithium ion goes from the carbon side through the liquid to the oxide side, and an electron goes round through the wire. What the symbols say: the two half equations and their sum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

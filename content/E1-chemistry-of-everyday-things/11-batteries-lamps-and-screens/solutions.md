@@ -108,11 +108,13 @@ A red petal sends back red light and takes in the rest. The green page has no re
 :::
 
 ::: answer exr:led-two-batteries
-QQANSWER
+After 300 charges P holds about 85 percent and Q about 90 percent. P falls to 80 percent after about 340 charges, and Q after about 1030. P is the cell at 25 °C.
 :::
 
 ::: solution exr:led-two-batteries
-QQSOLUTION
+Go up from 300 to each curve and read the height at the left. Then go along the line of 80 percent until it meets each curve, and read the number below. For P the capacity was 2668 of 3154 mAh after 300 charges, which is 84.6 percent. For Q it was 2941 of 3261 mAh, which is 90.2 percent.
+
+The forms of the two curves help with the last question. Both fall fast at the start, while the skin is built. Q then goes down almost in a straight line, as a skin does that grows slowly. P bends down more and more, so something else takes its lithium. In these cells that is the metal on the carbon, and it comes when the ions are slow, in the cooler cell. So P was at 25 °C, although "cooler is better" would let you guess the opposite.
 :::
 
 ::: answer exr:led-photons-per-second

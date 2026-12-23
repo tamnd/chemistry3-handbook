@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure e1-11-why-lithium from figs/E1/e1-11-why-lithium.py, function why_lithium; fig:led-why-lithium -->
-<metadata id="m3-figure">{"name": "e1-11-why-lithium", "source": "figs/E1/e1-11-why-lithium.py", "function": "why_lithium", "labels": ["fig:led-why-lithium"], "sha256": "90bb3d8e8fbeb31657bcc03732165f150b081079f9c9769604c6ff482cf3c945", "kind": "graph", "alt": "Four bars for the grams of metal that bring one mole of electrons: lithium 6.9, sodium 23, zinc 33 and lead 104. The bar of lithium is by far the shortest."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-why-lithium", "source": "figs/E1/e1-11-why-lithium.py", "function": "why_lithium", "labels": ["fig:led-why-lithium"], "sha256": "3c889b6cd37eb633a1dfdfffb606f226830171db23080715f39c1cbc65c63bf5", "kind": "graph", "alt": "Four bars for the grams of metal that bring one mole of electrons: lithium 6.9, sodium 23, zinc 33 and lead 104. The bar of lithium is by far the shortest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

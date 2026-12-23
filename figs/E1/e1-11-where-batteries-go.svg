@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
 <!-- figure e1-11-where-batteries-go from figs/E1/e1-11-where-batteries-go.py, function way; fig:led-where-batteries-go -->
-<metadata id="m3-figure">{"name": "e1-11-where-batteries-go", "source": "figs/E1/e1-11-where-batteries-go.py", "function": "way", "labels": ["fig:led-where-batteries-go"], "sha256": "35a8a8d6a8725bda6d0c5b9b9ca75b6124c743c2c76dba8b9572c8b726b9061e", "kind": "drawing", "alt": "Three steps in a row: a battery with tape on both ends, a small bag with one battery, a box with the words old batteries and a green tick. At the right, apart from them, a waste bin with a red cross."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-where-batteries-go", "source": "figs/E1/e1-11-where-batteries-go.py", "function": "way", "labels": ["fig:led-where-batteries-go"], "sha256": "7071cf7b532ed85be05805aa5672181ead0cefc0ae008856b297ae2032aecd35", "kind": "drawing", "alt": "Three steps in a row: a battery with tape on both ends, a small bag with one battery, a box with the words old batteries and a green tick. At the right, apart from them, a waste bin with a red cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e1-11-step-in-a-crystal from figs/E1/e1-11-step-in-a-crystal.py, function step; fig:led-step-in-a-crystal -->
-<metadata id="m3-figure">{"name": "e1-11-step-in-a-crystal", "source": "figs/E1/e1-11-step-in-a-crystal.py", "function": "step", "labels": ["fig:led-step-in-a-crystal"], "sha256": "78a2ad435135f989b8841a490d6941ca637c0a401e5d01c04af7e1dbe2d5557e", "kind": "energy-profile", "alt": "Two bands one above the other, the upper floor and the lower floor, with an empty height between them that is called the step. Electrons come in on the upper floor from the left. Empty places come in on the lower floor from the right. In the middle an electron falls into an empty place, and a wave of blue light goes out."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-step-in-a-crystal", "source": "figs/E1/e1-11-step-in-a-crystal.py", "function": "step", "labels": ["fig:led-step-in-a-crystal"], "sha256": "9664015ed33de1933c25da209aabf107c0caa84e44eaee42183934d091e278f6", "kind": "energy-profile", "alt": "Two bands one above the other, the upper floor and the lower floor, with an empty height between them that is called the step. Electrons come in on the upper floor from the left. Empty places come in on the lower floor from the right. In the middle an electron falls into an empty place, and a wave of blue light goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

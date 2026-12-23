@@ -5,6 +5,7 @@ blue ball with a minus, and light is a wavy arrow whose colour is named in words
 dark sheets, the oxide side as teal sheets with red dots for oxygen.
 """
 
+import csv
 import math
 
 from _e1 import METAL, MINUS, polar, sign
@@ -226,3 +227,42 @@ def waves(c, x0, y0, wide, marks=(400, 500, 600, 700), lo=LO, hi=HI, name=True):
         c.text((x, y0 - 0.1), str(m), pos="below", gap=2, size="footnotesize")
     if name:
         c.text((x0 + wide / 2, y0 - 0.75), STRUT + "wavelength in nm")
+
+
+# ---------------------------------------------------------------- the measured cells
+
+def frame(c, x0, y0, wide, high, xs, ys, xname, yname, form=str):
+    """Axes with thin lines across. xs and ys are the marks, and the first and the last one are the ends. Gives the rule (x, y) -> place."""
+    def at(x, y):
+        return (x0 + wide * (x - xs[0]) / (xs[-1] - xs[0]), y0 + high * (y - ys[0]) / (ys[-1] - ys[0]))
+
+    for y in ys:
+        a = at(xs[0], y)
+        c.segment(a, (x0 + wide, a[1]), color="muted", width=0.3)
+        c.text(a, STRUT + form(y), pos="left", gap=3)
+    c.segment((x0, y0), (x0, y0 + high), color="ink", width=0.8)
+    c.segment((x0, y0), (x0 + wide, y0), color="ink", width=0.8)
+    for x in xs:
+        a = at(x, ys[0])
+        c.segment(a, (a[0], y0 - 0.1), color="ink", width=0.8)
+        c.text((a[0], y0 - 0.1), STRUT + form(x), pos="below", gap=1)
+    c.text((x0 + wide / 2, y0 - 0.85), STRUT + xname)
+    c.text((x0 - 0.95, y0 + high + 0.45), STRUT + yname, pos="right", gap=0)
+    return at
+
+
+def thousands(x):
+    return f"{x:,}"
+
+
+def capacities(path):
+    """The capacity of each cell of data/E1/cell-ageing in percent of its first charge, without the cycles that were broken off."""
+    cells = {}
+    with open(path, encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            cells.setdefault(r["cell"], []).append((int(r["cycle"]), float(r["capacity_mAh"])))
+    out = {}
+    for name, q in cells.items():
+        good = [q[0]] + [b for a, b, d in zip(q, q[1:], q[2:], strict=False) if b[1] > 0.96 * min(a[1], d[1]) and b[1] > 0.6 * q[0][1]] + [q[-1]]
+        out[name] = [(k, 100 * v / q[0][1]) for k, v in good]
+    return out

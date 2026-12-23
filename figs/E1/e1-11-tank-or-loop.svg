@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.79pt" height="162.07pt" viewBox="0 0 366.79 162.07">
 <!-- figure e1-11-tank-or-loop from figs/E1/e1-11-tank-or-loop.py, function tank_or_loop; fig:led-tank-or-loop -->
-<metadata id="m3-figure">{"name": "e1-11-tank-or-loop", "source": "figs/E1/e1-11-tank-or-loop.py", "function": "tank_or_loop", "labels": ["fig:led-tank-or-loop"], "sha256": "950da6de192ed4dd9c1729f9b0287809b0ae2d4fa2496389d62097ee95a99ba2", "kind": "drawing", "alt": "Left: a tank of water with a tap; the water runs out and is gone. Right: a battery and a lamp in a closed loop of wire. Eight electrons go round, out at the minus end, through the lamp and back in at the plus end. Only light leaves the loop."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-tank-or-loop", "source": "figs/E1/e1-11-tank-or-loop.py", "function": "tank_or_loop", "labels": ["fig:led-tank-or-loop"], "sha256": "94e2722259a6ee2f4fcd97a699f3f3c6b6798d03b5140f02d2ef7fa41932047a", "kind": "drawing", "alt": "Left: a tank of water with a tap; the water runs out and is gone. Right: a battery and a lamp in a closed loop of wire. Eight electrons go round, out at the minus end, through the lamp and back in at the plus end. Only light leaves the loop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

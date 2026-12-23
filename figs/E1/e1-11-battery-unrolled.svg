@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure e1-11-battery-unrolled from figs/E1/e1-11-battery-unrolled.py, function unrolled; fig:led-battery-unrolled -->
-<metadata id="m3-figure">{"name": "e1-11-battery-unrolled", "source": "figs/E1/e1-11-battery-unrolled.py", "function": "unrolled", "labels": ["fig:led-battery-unrolled"], "sha256": "2b295823c4da52b3a985534fd78e8b23f55073b96918e14f56ea049256f10935", "kind": "drawing", "alt": "Left: a cell as a roll, seen from its end, as a spiral of thin layers in a case. Right: the layers one above the other: a sheet of metal, carbon, a plastic sheet with holes, an oxide of a metal, and another sheet of metal."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-battery-unrolled", "source": "figs/E1/e1-11-battery-unrolled.py", "function": "unrolled", "labels": ["fig:led-battery-unrolled"], "sha256": "3cba591602178b48faa88cd945eb2732d9c3be0a825fdccec3735aef4c0047e4", "kind": "drawing", "alt": "Left: a cell as a roll, seen from its end, as a spiral of thin layers in a case. Right: the layers one above the other: a sheet of metal, carbon, a plastic sheet with holes, an oxide of a metal, and another sheet of metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
