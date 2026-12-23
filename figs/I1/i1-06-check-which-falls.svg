@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.02pt" height="165.67pt" viewBox="0 0 331.02 165.67">
 <!-- figure i1-06-check-which-falls from figs/I1/i1-06-solid-or-dissolved.py, function falls; fig:ear-which-falls -->
-<metadata id="m3-figure">{"name": "i1-06-check-which-falls", "source": "figs/I1/i1-06-solid-or-dissolved.py", "function": "falls", "labels": ["fig:ear-which-falls"], "sha256": "575f6803575159534bebe6e255e5e240337a9ee4b811ccfc86881e0ffe6ce20e", "kind": "drawing", "alt": "Four glasses with a clear liquid and two kinds of ions in each. Glass 1: Mg2+ and SO4 2-, solubility product 1.2 times ten to the 5. Glass 2: Ba2+ and SO4 2-, 1.1 times ten to the -10. Glass 3: Ca2+ and F-, 1.5 times ten to the -10. Glass 4: Ca2+ and OH-, 4.7 times ten to the -6."}</metadata>
+<metadata id="m3-figure">{"name": "i1-06-check-which-falls", "source": "figs/I1/i1-06-solid-or-dissolved.py", "function": "falls", "labels": ["fig:ear-which-falls"], "sha256": "d7b936e2a3196195b681544cd294a027b15b5d28f9f73f3af91ebf8c7b2d6cec", "kind": "drawing", "alt": "Four glasses with a clear liquid and two kinds of ions in each. Glass 1: Mg2+ and SO4 2-, solubility product 1.2 times ten to the 5. Glass 2: Ba2+ and SO4 2-, 1.1 times ten to the -10. Glass 3: Ca2+ and F-, 1.5 times ten to the -10. Glass 4: Ca2+ and OH-, 4.7 times ten to the -6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

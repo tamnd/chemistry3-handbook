@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-06-misconception-one-trend from figs/I1/i1-06-solid-or-dissolved.py, function one_trend; fig:ear-one-trend -->
-<metadata id="m3-figure">{"name": "i1-06-misconception-one-trend", "source": "figs/I1/i1-06-solid-or-dissolved.py", "function": "one_trend", "labels": ["fig:ear-one-trend"], "sha256": "575f6803575159534bebe6e255e5e240337a9ee4b811ccfc86881e0ffe6ce20e", "kind": "graph", "alt": "Left, marked wrong: one arrow down beside Mg, Ca, Sr and Ba, with the words less and less dissolves, for all salts. Right, marked right: a graph of the solubility products. The sulfates go down from 5.0 to -10.0, and the hydroxides go up from -11.2 over -5.3 to -3.6."}</metadata>
+<metadata id="m3-figure">{"name": "i1-06-misconception-one-trend", "source": "figs/I1/i1-06-solid-or-dissolved.py", "function": "one_trend", "labels": ["fig:ear-one-trend"], "sha256": "d7b936e2a3196195b681544cd294a027b15b5d28f9f73f3af91ebf8c7b2d6cec", "kind": "graph", "alt": "Left, marked wrong: one arrow down beside Mg, Ca, Sr and Ba, with the words less and less dissolves, for all salts. Right, marked right: a graph of the solubility products. The sulfates go down from 5.0 to -10.0, and the hydroxides go up from -11.2 over -5.3 to -3.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

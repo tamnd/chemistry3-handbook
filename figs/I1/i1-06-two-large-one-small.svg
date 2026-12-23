@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.5pt" height="205.47pt" viewBox="0 0 370.5 205.47">
 <!-- figure i1-06-two-large-one-small from figs/I1/i1-06-solid-or-dissolved.py, function giants; fig:ear-two-large -->
-<metadata id="m3-figure">{"name": "i1-06-two-large-one-small", "source": "figs/I1/i1-06-solid-or-dissolved.py", "function": "giants", "labels": ["fig:ear-two-large"], "sha256": "575f6803575159534bebe6e255e5e240337a9ee4b811ccfc86881e0ffe6ce20e", "kind": "energy-profile", "alt": "From a line at the top, the free ions Ca2+ and two F-, two long arrows go down. The left one, into the crystal, is 2634.7 kJ/mol long, and the right one, into the water, 2623.2. They seem to end at one height. A circle shows the ends enlarged: the crystal lies 11.5 lower than the water."}</metadata>
+<metadata id="m3-figure">{"name": "i1-06-two-large-one-small", "source": "figs/I1/i1-06-solid-or-dissolved.py", "function": "giants", "labels": ["fig:ear-two-large"], "sha256": "d7b936e2a3196195b681544cd294a027b15b5d28f9f73f3af91ebf8c7b2d6cec", "kind": "energy-profile", "alt": "From a line at the top, the free ions Ca2+ and two F-, two long arrows go down. The left one, into the crystal, is 2634.7 kJ/mol long, and the right one, into the water, 2623.2. They seem to end at one height. A circle shows the ends enlarged: the crystal lies 11.5 lower than the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
