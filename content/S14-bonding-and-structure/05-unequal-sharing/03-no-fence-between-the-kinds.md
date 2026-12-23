@@ -54,7 +54,7 @@ Fifteen substances on the ruler of the school rule. A circle is a substance with
 Eleven of them stand on the right side. Four do not, and three of these show what the rule cannot know.
 
 ::: example ex:une-school-rule (Three times the rule is wrong)
-*Hydrogen fluoride, HF.* $3.98 - 2.20 = 1.78$. The rule says ionic. But HF boils at 20 °C [@rossini1952], and its gas is made of molecules. Salt boils far above 1000 °C.
+*Hydrogen fluoride, HF.* $3.98 - 2.20 = 1.78$. The rule says ionic. But HF boils at 20 °C [@rossini1952], and its gas is made of molecules. Salt melts only at 801 °C [@robie1995].
 
 *Silicon tetrafluoride,* $\ce{SiF4}$. $3.98 - 1.90 = 2.08$. This is nearly as much as in table salt, with 2.23. Yet it is a gas already at −86 °C [@pubchem2026], and a molecule has one silicon atom and four fluorine atoms.
 

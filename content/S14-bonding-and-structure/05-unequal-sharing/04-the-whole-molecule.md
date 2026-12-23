@@ -104,7 +104,7 @@ Now you can answer the opening question. You have the short answer, "the balloon
 
 Chemists have done it [@ziaeimoayyed2000]. They let the stream fall between two plates, where the field is even on both sides. There a molecule with two ends is turned and not pulled over. The stream bent all the same. So something else must pull it: the stream has a *charge*.
 
-Where does the charge come from? The balloon has a charge, and it acts on the stream while it still hangs together with the water in the cup. Charge of the opposite sign gathers in the drops that break off. The drops are not neutral any more, and the balloon pulls them. The same people also let the stream form inside a shield of metal, where no charge can act on it. After that the plates did not bend it.
+Where does the charge come from? The balloon has a charge, and it acts on the stream while it still hangs together with the water in the cup. Charge of the opposite sign gathers in the drops that break off. The drops are not neutral any more, and the balloon pulls them. The same people also let the stream form inside a shield of metal, where no charge can act on it. After that it did not bend.
 
 ::: figure fig:une-what-the-stream-shows {fig=s14-05-what-the-stream-shows width=1}
 Three reasons that people give for the bend, and what the tests say about them. The first one does the work.
