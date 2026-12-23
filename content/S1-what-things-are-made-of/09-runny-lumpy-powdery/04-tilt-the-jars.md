@@ -20,7 +20,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 - **Closed:** the jars stay closed and taped as long as the child is at the table, because sand and salt hurt in an eye. The child tilts slowly. Nobody shakes a jar, and nobody blows on the grains.
 - **The mouth:** nobody tastes salt, sugar or sand. Much salt is poison for a small child [@poisoncontrolsalt2026].
 - **The grains:** only you lay out the salt and the sugar, one pinch of each. The child looks and does not touch the eyes.
-- **The lens:** take one of plastic that is wider than 5 cm. The table stands away from the window, and no Sun falls on it. The Sun through a lens burns an eye and can start a fire. Put the lens away right after the lab.
+- **The lens:** take one of plastic that is wider than 5 cm. The table stands away from the window, and no sun falls on it. The sun through a lens burns an eye and can start a fire. Put the lens away right after the lab.
 - **Table:** the child sits at the table, and the jars stand in the middle. When a jar falls and opens, take the child away first. Then wipe the floor, because water, sand and salt are slippery.
 - **Safety glasses:** wear them when you fill the jars and when you open them. The child needs none, because the jars stay closed and the grains lie still.
 - **At the end:** send the child to wash the hands with another adult, or put the closed jars back where no child can reach them, and open them later, when no child is in the room. The sand goes into the waste bin, never into the sink, because it blocks the pipe. The salt and the sugar go into the bin too, and not back to the kitchen. The water goes into the sink. Everybody washes the hands.
