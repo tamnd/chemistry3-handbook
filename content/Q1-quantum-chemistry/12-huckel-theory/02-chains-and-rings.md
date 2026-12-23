@@ -99,7 +99,7 @@ The six functions of benzene from above. The area of a disc grows with the squar
 :::
 
 ::: pitfall pit:huc-equal-partners (Two equal levels are one thing)
-In a drawing the first function of the pair has a small coefficient at two atoms and a large one at the others or zero at two of them. It looks as if benzene had special corners. It has none. The pictures of the two functions depend on where you began to count, and only the two *together* mean something. Add their squares, and every atom gets the same. Whoever reads a chemical fact out of one function of such a pair reads the choice of the artist.
+In the drawing one function of the pair is large at two atoms and small at the other four. The other one is zero at two atoms. It looks as if benzene had special corners. It has none. The pictures of the two functions depend on where you began to count, and only the two *together* mean something. Add their squares, and every atom gets the same. Whoever reads a chemical fact out of one function of such a pair reads the choice of the artist.
 :::
 
 ::: check chk:huc-chains-and-rings
