@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p4-12-seven-billion from figs/P4/p4-12-seven-billion.py, function seven; fig:cro-seven -->
-<metadata id="m3-figure">{"name": "p4-12-seven-billion", "source": "figs/P4/p4-12-seven-billion.py", "function": "seven", "labels": ["fig:cro-seven"], "sha256": "ed434cbb8ef4562c295217d3e0d2deb28500b9da0bd0b81872a8ee8677289600", "kind": "drawing", "alt": "Three lines one below the other. First the viscosity of water at 25 °C, 8.90 times ten to the minus four pascal seconds. Then 8 R T over 3 eta, which is 7.4 times ten to the sixth cubic metres per mole and second. Then the same in litres, 7.4 times ten to the ninth."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-seven-billion", "source": "figs/P4/p4-12-seven-billion.py", "function": "seven", "labels": ["fig:cro-seven"], "sha256": "973dfadb48b0ffb5dd9a42e64eca94462704a0128b00cd7ab373a7f99a327553", "kind": "drawing", "alt": "Three lines one below the other. First the viscosity of water at 25 °C, 8.90 times ten to the minus four pascal seconds. Then 8 R T over 3 eta, which is 7.4 times ten to the sixth cubic metres per mole and second. Then the same in litres, 7.4 times ten to the ninth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

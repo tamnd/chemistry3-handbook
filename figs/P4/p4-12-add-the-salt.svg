@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p4-12-add-the-salt from figs/P4/p4-12-add-the-salt.py, function add; fig:cro-add-salt -->
-<metadata id="m3-figure">{"name": "p4-12-add-the-salt", "source": "figs/P4/p4-12-add-the-salt.py", "function": "add", "labels": ["fig:cro-add-salt"], "sha256": "5c00019478fb6ad12491ecdb922951558f7110899577d2328e4245f885699af8", "kind": "graph", "alt": "Three pairs of bars. For the product plus 2 the constant grows from 1 to 2.36 with salt. For the product zero it stays at 1. For the product minus 2 it falls from 1 to 0.42."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-add-the-salt", "source": "figs/P4/p4-12-add-the-salt.py", "function": "add", "labels": ["fig:cro-add-salt"], "sha256": "f299d66fb5d7f30ad437f0225e6028e6044b04905a54dffcc0cc71de7794abed", "kind": "graph", "alt": "Three pairs of bars. For the product plus 2 the constant grows from 1 to 2.36 with salt. For the product zero it stays at 1. For the product minus 2 it falls from 1 to 0.42."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

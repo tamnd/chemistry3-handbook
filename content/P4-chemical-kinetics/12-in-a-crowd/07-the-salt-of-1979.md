@@ -43,7 +43,7 @@ All the work here is with numbers.
 
 Do your own work first. These are our numbers.
 
-- **The line.** At 25 °C it is a good one. The slope is $1.22 \pm 0.03$, and the points lie within 0.02 of it in $\lg k$, which is 4 percent in $k$. For the line itself, no number is out of place (@fig:cro-salt-1979).
+- **The line.** At 25 °C it is a good one. The slope is $1.22 \pm 0.03$, and the points scatter by about 0.02 in $\lg k$, which is 4 percent in $k$. The farthest one lies 0.03 off. For the line itself, no number is out of place (@fig:cro-salt-1979).
 - **The uncertainty.** The law says 2.04, and the measured slope is 25 standard uncertainties away from it. No scatter explains this.
 - **The other form.** Against $\sqrt I/(1 + \sqrt I)$ the slope is 3.6, now *above* 2.04, and the points scatter nearly twice as much. So one form is too steep and the other too flat, and between the two you could get any answer that you wish.
 - **The other temperatures.** The slopes are 1.22, 1.05, 0.93 and 0.77 at 25, 30, 35 and 40 °C. In 15 degrees a third of the slope is gone. The 1.02 in the law grows a little with the temperature, by a few percent. So charges on thin clouds do not do this.

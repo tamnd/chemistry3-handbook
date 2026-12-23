@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p4-12-one-step-many-solvents from figs/P4/p4-12-one-step-many-solvents.py, function solvents; fig:cro-solvents -->
-<metadata id="m3-figure">{"name": "p4-12-one-step-many-solvents", "source": "figs/P4/p4-12-one-step-many-solvents.py", "function": "solvents", "labels": ["fig:cro-solvents"], "sha256": "cc0a3b67f49813b0bf8690e34b097b08c45ca6b479bc37fe1a939530132d6748", "kind": "graph", "alt": "Five points of the rate against the relative permittivity. Methanol at 33 and water at 78 lie at the bottom, at 1 and 7. Dimethylformamide at 37, acetonitrile at 38 and dimethyl sulfoxide at 49 lie at the top, between 1300 and 5000. There is no line through them."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-one-step-many-solvents", "source": "figs/P4/p4-12-one-step-many-solvents.py", "function": "solvents", "labels": ["fig:cro-solvents"], "sha256": "75ab35a06f0475f6716a0fd448c8a1e332f8bbd29000f0b478e0fd03ad3e4741", "kind": "graph", "alt": "Five points of the rate against the relative permittivity. Methanol at 33 and water at 78 lie at the bottom, at 1 and 7. Dimethylformamide at 37, acetonitrile at 38 and dimethyl sulfoxide at 49 lie at the top, between 1300 and 5000. There is no line through them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

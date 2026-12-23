@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.89pt" height="185.46pt" viewBox="0 0 378.89 185.46">
 <!-- figure p4-12-limit-against-viscosity from figs/P4/p4-12-limit-against-viscosity.py, function liquids; fig:cro-liquids -->
-<metadata id="m3-figure">{"name": "p4-12-limit-against-viscosity", "source": "figs/P4/p4-12-limit-against-viscosity.py", "function": "liquids", "labels": ["fig:cro-liquids"], "sha256": "6e117a60f9a9bf9c3a3af21876a85118d6123fe5e03f088f82ab0392b8ebbbfb", "kind": "graph", "alt": "A straight falling line on two axes with powers of ten. Hexane, methanol, water and ethanol stand close together at the upper left, near ten to the tenth. Olive oil is two steps lower, and glycerol more than three steps lower."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-limit-against-viscosity", "source": "figs/P4/p4-12-limit-against-viscosity.py", "function": "liquids", "labels": ["fig:cro-liquids"], "sha256": "fb9963b582b677f54a65a18339ab75e020fc748cd05881a68817c83fe6baf4df", "kind": "graph", "alt": "A straight falling line on two axes with powers of ten. Hexane, methanol, water and ethanol stand close together at the upper left, near ten to the tenth. Olive oil is two steps lower, and glycerol more than three steps lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

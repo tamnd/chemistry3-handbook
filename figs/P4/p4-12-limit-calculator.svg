@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-12-limit-calculator from figs/P4/p4-12-limit-calculator.py, function settings; fig:cro-calculator -->
-<metadata id="m3-figure">{"name": "p4-12-limit-calculator", "source": "figs/P4/p4-12-limit-calculator.py", "function": "settings", "labels": ["fig:cro-calculator"], "sha256": "a944d0fc8bf20eea11a4c58dae6a5db2c2eaf1cb01d5038b7fe5cdedd8d8fc7d", "kind": "graph", "alt": "Three bars for the limit. Water at 25 °C has 7.4 and water at 60 °C has 15.8 times ten to the ninth litres per mole and second. The bar of olive oil, 0.12, is a thin line on the axis. Below stand the mean lives of A: 0.13 microseconds, 0.063 microseconds and 8.5 microseconds."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-limit-calculator", "source": "figs/P4/p4-12-limit-calculator.py", "function": "settings", "labels": ["fig:cro-calculator"], "sha256": "854f4f1f76f8c5a398340738f874c31808a7bc02ce56486a65739dba5f017720", "kind": "graph", "alt": "Three bars for the limit. Water at 25 °C has 7.4 and water at 60 °C has 15.8 times ten to the ninth litres per mole and second. The bar of olive oil, 0.12, is a thin line on the axis. Below stand the mean lives of A: 0.13 microseconds, 0.063 microseconds and 8.5 microseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

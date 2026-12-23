@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.82pt" height="174.69pt" viewBox="0 0 375.82 174.69">
 <!-- figure p4-12-salt-data-1979 from figs/P4/p4-12-salt-data-1979.py, function data; fig:cro-salt-1979 -->
-<metadata id="m3-figure">{"name": "p4-12-salt-data-1979", "source": "figs/P4/p4-12-salt-data-1979.py", "function": "data", "labels": ["fig:cro-salt-1979"], "sha256": "ca1dfaa25fa6bbd1936f1895ff6f400784192dc964a28a916df0a0a81c49e17c", "kind": "graph", "alt": "Eight filled points from 0.46 to 1.03 on the axis of the root of the ionic strength, close to a solid straight line. A dashed line through the first point is steeper, and at the right end it stands far above the points."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-salt-data-1979", "source": "figs/P4/p4-12-salt-data-1979.py", "function": "data", "labels": ["fig:cro-salt-1979"], "sha256": "43ec45c294a0afee602d93364eabd7517e8b10cf8cbb9ac375fc140cbadb2dad", "kind": "graph", "alt": "Eight filled points from 0.46 to 1.03 on the axis of the root of the ionic strength, close to a solid straight line. A dashed line through the first point is steeper, and at the right end it stands far above the points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

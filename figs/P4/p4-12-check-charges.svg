@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.09pt" height="86.47pt" viewBox="0 0 350.09 86.47">
 <!-- figure p4-12-check-charges from figs/P4/p4-12-check-charges.py, function pairs; fig:cro-check-charges -->
-<metadata id="m3-figure">{"name": "p4-12-check-charges", "source": "figs/P4/p4-12-check-charges.py", "function": "pairs", "labels": ["fig:cro-check-charges"], "sha256": "fd94ea661c3e06f7ed8109f797bd70596eef3f4e171120956349f7148b81fbc3", "kind": "drawing", "alt": "Three cards with two ions of the same size each. In A one plus charge and two minus charges, in B two plus charges and two plus charges, in C one plus charge and one plus charge."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-check-charges", "source": "figs/P4/p4-12-check-charges.py", "function": "pairs", "labels": ["fig:cro-check-charges"], "sha256": "aae59239e96e1e7b6036fff2e04e75484f790d97e47d20cb39ef7a71a4a34536", "kind": "drawing", "alt": "Three cards with two ions of the same size each. In A one plus charge and two minus charges, in B two plus charges and two plus charges, in C one plus charge and one plus charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

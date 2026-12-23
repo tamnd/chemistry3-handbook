@@ -37,7 +37,7 @@ say:
     vi: "Mỗi proton được đánh dấu chỉ đi một bước ngắn. Điện tích giờ cách chỗ đầu {far} nm."
   end:
     en: "The charge is at the other end, {far} nm away, and no oxygen atom has moved."
-    vi: "Điện tích đã ở đầu kia, cách {far} nm, và không nguyên tử oxy nào di chuyển."
+    vi: "Điện tích đã ở đầu kia, cách {far} nm, và không nguyên tử oxygen nào di chuyển."
 # From the functions of the figure programs in Python (figs/P4/_p4_12.py).
 checks:
   - in: {handed: 0, turn: 16, tilt: 20}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-12-hold-start-hold-pass from figs/P4/p4-12-hold-start-hold-pass.py, function hold; fig:cro-hold -->
-<metadata id="m3-figure">{"name": "p4-12-hold-start-hold-pass", "source": "figs/P4/p4-12-hold-start-hold-pass.py", "function": "hold", "labels": ["fig:cro-hold"], "sha256": "d770bd78d2589c5c8af40d9e0f12ac041a4afaeb1b4310b8403aa48d0355f6c9", "kind": "energy-profile", "alt": "Three curves with a start, a pass and an end. In the middle nobody is held. On the left the start lies much lower and the pass a little lower, so the arrow from the start to the pass is longer than in the middle. On the right the pass lies much lower and the arrow is shorter. On the left and on the right the hill of the middle is repeated as a dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-hold-start-hold-pass", "source": "figs/P4/p4-12-hold-start-hold-pass.py", "function": "hold", "labels": ["fig:cro-hold"], "sha256": "26b93098270a5f29e46d8bbc67685b220cde1ab0a54c9cf1ccdc247157988f9d", "kind": "energy-profile", "alt": "Three curves with a start, a pass and an end. In the middle nobody is held. On the left the start lies much lower and the pass a little lower, so the arrow from the start to the pass is longer than in the middle. On the right the pass lies much lower and the arrow is shorter. On the left and on the right the hill of the middle is repeated as a dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

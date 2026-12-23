@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.72pt" height="180.07pt" viewBox="0 0 296.72 180.07">
 <!-- figure p4-12-pair-in-the-cage from figs/P4/p4-12-pair-in-the-cage.py, function cage; fig:cro-cage -->
-<metadata id="m3-figure">{"name": "p4-12-pair-in-the-cage", "source": "figs/P4/p4-12-pair-in-the-cage.py", "function": "cage", "labels": ["fig:cro-cage"], "sha256": "b89b97d9f6d8c08c62301beb13b53bf06995ac35a57b0a1ec6d91bf645e128ab", "kind": "particles", "alt": "A blue ball A and a rose ball B touch each other in the middle of a crowd of grey water balls. The balls of the ring next to them are darker and nearly touch each other. No gap in the ring is as wide as a partner."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-pair-in-the-cage", "source": "figs/P4/p4-12-pair-in-the-cage.py", "function": "cage", "labels": ["fig:cro-cage"], "sha256": "2a7958b789f76976b429a817d95ec22adf405a25e3c5ee73348d07a8b35516ac", "kind": "particles", "alt": "A blue ball A and a rose ball B touch each other in the middle of a crowd of grey water balls. The balls of the ring next to them are darker and nearly touch each other. No gap in the ring is as wide as a partner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

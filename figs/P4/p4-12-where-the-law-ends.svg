@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p4-12-where-the-law-ends from figs/P4/p4-12-where-the-law-ends.py, function ends; fig:cro-law-ends -->
-<metadata id="m3-figure">{"name": "p4-12-where-the-law-ends", "source": "figs/P4/p4-12-where-the-law-ends.py", "function": "ends", "labels": ["fig:cro-law-ends"], "sha256": "453ddd6c4ed4d97f37cb018179c948410c6b3b2c407e586b70b9b36b7857fa0b", "kind": "graph", "alt": "Three curves from one point at 1. Up to about 0.005 moles per litre they cannot be told apart. At 0.1 the plain root has reached 4.4, the form with the divisor 3.1, and the rule of Davies 2.7."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-where-the-law-ends", "source": "figs/P4/p4-12-where-the-law-ends.py", "function": "ends", "labels": ["fig:cro-law-ends"], "sha256": "e58f112b69231281d6ec7d9d4d1f31d5e50d3d1059e23acfb55677e09e97929d", "kind": "graph", "alt": "Three curves from one point at 1. Up to about 0.005 moles per litre they cannot be told apart. At 0.1 the plain root has reached 4.4, the form with the divisor 3.1, and the rule of Davies 2.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

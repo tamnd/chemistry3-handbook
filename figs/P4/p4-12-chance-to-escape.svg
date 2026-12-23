@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.99pt" height="166.58pt" viewBox="0 0 299.99 166.58">
 <!-- figure p4-12-chance-to-escape from figs/P4/p4-12-chance-to-escape.py, function escape; fig:cro-escape -->
-<metadata id="m3-figure">{"name": "p4-12-chance-to-escape", "source": "figs/P4/p4-12-chance-to-escape.py", "function": "escape", "labels": ["fig:cro-escape"], "sha256": "13b5be63868c9fc01827e9c44d450230b685451ef9d6d1cee15346afc9ac0b89", "kind": "graph", "alt": "A curve that starts at zero where the distance is one touching distance, rises steeply, passes 0.5 at two and 0.9 at ten, and gets flat below the dashed line at 1."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-chance-to-escape", "source": "figs/P4/p4-12-chance-to-escape.py", "function": "escape", "labels": ["fig:cro-escape"], "sha256": "fd64c80cb781a76633225584dbaaaa6551ecbb6ecf270abd294f682eddbce851", "kind": "graph", "alt": "A curve that starts at zero where the distance is one touching distance, rises steeply, passes 0.5 at two and 0.9 at ten, and gets flat below the dashed line at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

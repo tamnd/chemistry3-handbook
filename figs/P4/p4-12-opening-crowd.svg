@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.6pt" height="230.47pt" viewBox="0 0 372.6 230.47">
 <!-- figure p4-12-opening-crowd from figs/P4/p4-12-opening-crowd.py, function opening; fig:cro-opening -->
-<metadata id="m3-figure">{"name": "p4-12-opening-crowd", "source": "figs/P4/p4-12-opening-crowd.py", "function": "opening", "labels": ["fig:cro-opening"], "sha256": "c92726cd6528fb1ada7bbdc48d559a3336df9e195d0acd40945be723c8882bc0", "kind": "drawing", "alt": "A square from above, full of grey circles that nearly touch each other. A blue circle stands at the lower left and a rose circle at the upper right. A thin line leaves the blue one, winds between the grey circles in wide bends, and ends at the rose one."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-opening-crowd", "source": "figs/P4/p4-12-opening-crowd.py", "function": "opening", "labels": ["fig:cro-opening"], "sha256": "0cb165a2e696b447bc0bad0b9cc53bb942e14edef2175ee02043fd3a1078bba7", "kind": "drawing", "alt": "A square from above, full of grey circles that nearly touch each other. A blue circle stands at the lower left and a rose circle at the upper right. A thin line leaves the blue one, winds between the grey circles in wide bends, and ends at the rose one."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.21 201 L 25 201 L 25 227.96 L 2.21 227.96 Z M 2.21 201 "/>

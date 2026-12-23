@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.44pt" height="194.94pt" viewBox="0 0 374.44 194.94">
 <!-- figure p4-12-reactions-at-the-limit from figs/P4/p4-12-reactions-at-the-limit.py, function real; fig:cro-real -->
-<metadata id="m3-figure">{"name": "p4-12-reactions-at-the-limit", "source": "figs/P4/p4-12-reactions-at-the-limit.py", "function": "real", "labels": ["fig:cro-real"], "sha256": "7c3f1d38c1000f38760b3a65e5ac477561c4d4f0629680641f792fcc772a60f8", "kind": "graph", "alt": "Twelve rows with one measured rate constant each, on an axis with powers of ten. Eight of them stand in a shaded band around the dashed line of the limit, two of these on the far side of the line at 2 times ten to the tenth. The hydrogen atom with ethanol and the hydroxyl radical with hydrogencarbonate stand far to the left, near ten to the seventh."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-reactions-at-the-limit", "source": "figs/P4/p4-12-reactions-at-the-limit.py", "function": "real", "labels": ["fig:cro-real"], "sha256": "33965cfb9b18753aad9b7a0471bf487e95f2f7a0504fa39e87ab3b45fdd1e81e", "kind": "graph", "alt": "Twelve rows with one measured rate constant each, on an axis with powers of ten. Eight of them stand in a shaded band around the dashed line of the limit, two of these on the far side of the line at 2 times ten to the tenth. The hydrogen atom with ethanol and the hydroxyl radical with hydrogencarbonate stand far to the left, near ten to the seventh."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

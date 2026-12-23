@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p4-12-protons-hand-to-hand from figs/P4/p4-12-protons-hand-to-hand.py, function protons; fig:cro-protons -->
-<metadata id="m3-figure">{"name": "p4-12-protons-hand-to-hand", "source": "figs/P4/p4-12-protons-hand-to-hand.py", "function": "protons", "labels": ["fig:cro-protons"], "sha256": "91fd0154bb0d3042ae36fd8704766cbb9beb09a16bbd59574439aaea7d995312", "kind": "molecule-3d", "alt": "Two pictures of the same chain of five water molecules, joined by dashed hydrogen bonds. In the upper one the first oxygen atom at the left carries three hydrogen atoms and a plus sign. Four hydrogen atoms in the bonds are violet. In the lower one each violet atom sits on the next oxygen atom, and the last molecule at the right carries three hydrogen atoms and the plus sign. The oxygen atoms have not moved."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-protons-hand-to-hand", "source": "figs/P4/p4-12-protons-hand-to-hand.py", "function": "protons", "labels": ["fig:cro-protons"], "sha256": "5625ff42039db98e3fa969d8e1b6796de1783fd2ed55b1027293eb4001b03ff3", "kind": "molecule-3d", "alt": "Two pictures of the same chain of five water molecules, joined by dashed hydrogen bonds. In the upper one the first oxygen atom at the left carries three hydrogen atoms and a plus sign. Four hydrogen atoms in the bonds are violet. In the lower one each violet atom sits on the next oxygen atom, and the last molecule at the right carries three hydrogen atoms and the plus sign. The oxygen atoms have not moved."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

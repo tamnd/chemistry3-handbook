@@ -34,6 +34,8 @@ B is dissolved in water, 1 mol/L. A molecule in a liquid has about twelve places
 *Check.* In a gas all meetings together had $1.7 \times 10^{11}$ L/(mol s). In water the first meetings are 23 times *rarer* than that. But the bumps, visits times a hundred, are about $7 \times 10^{11}$ and so *more* than in the gas. The 100 stands on a guess, and it can be wrong by a factor of three. The pattern does not depend on it.
 :::
 
+One visit is longer than one cage. A cage holds for only about $10^{-11}$ s. But a pair that slips out is still close together, and often it falls into a new cage at once. The visit counts all these cages.
+
 So the question "do molecules in a liquid meet less often?" has two answers. New partners: yes, less often. Bumps: no, more often. *Which of the two counts for a reaction?* That depends on the partners. If they react at the first touch, only the visits count, and all later bumps come too late. If only one bump in a million succeeds, each bump counts the same, whether it comes at once or in a group. Then the crowd costs nothing. Keep these two cases in mind. The chapter goes back and forth between them.
 
 Let the two walkers go in @fig:cro-two-in-a-cage and count.

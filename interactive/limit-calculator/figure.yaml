@@ -2,7 +2,7 @@
 # how many powers of ten it is thicker than water of the same temperature. The still picture is figs/P4/p4-12-limit-calculator.py.
 inputs:
   - key: thick
-    label: {en: "Thicker than water, in powers of ten (ethanol 0.1, olive oil 1.8, glycerol 3.2 at 25 °C)", vi: "Đặc hơn nước, tính theo lũy thừa của mười (etanol 0,1, dầu ô liu 1,8, glyxerol 3,2 ở 25 °C)"}
+    label: {en: "Thicker than water, in powers of ten (ethanol 0.1, olive oil 1.8, glycerol 3.2 at 25 °C)", vi: "Đặc hơn nước, tính theo luỹ thừa của mười (ethanol 0,1, dầu ô liu 1,8, glycerol 3,2 ở 25 °C)"}
     min: -0.5
     max: 3.5
     step: 0.1
@@ -32,13 +32,13 @@ readout:
 say:
   water:
     en: "A liquid about as thin as water. Partners of any size have this limit."
-    vi: "Một chất lỏng loãng gần như nước. Các chất tham gia có kích thước bất kỳ đều có giới hạn này."
+    vi: "Một chất lỏng loãng gần như nước. Các chất tham gia có kích thước bất kì đều có giới hạn này."
   warm:
     en: "Warm water is thinner, and the limit goes up. No hill between the partners was needed for that."
     vi: "Nước ấm loãng hơn, và giới hạn tăng lên. Điều đó không cần một ngọn đồi nào giữa hai chất."
   thin:
     en: "Thinner than water, like hexane. The way is short work here."
-    vi: "Loãng hơn nước, như hexan. Ở đây quãng đường không tốn nhiều thời gian."
+    vi: "Loãng hơn nước, như hexane. Ở đây quãng đường không tốn nhiều thời gian."
   thick:
     en: "Ten times as thick, a tenth of the limit. In such a liquid even eager partners wait for the way."
     vi: "Đặc gấp mười lần thì giới hạn chỉ còn một phần mười. Trong chất lỏng như thế, cả những chất rất dễ phản ứng cũng phải chờ quãng đường."

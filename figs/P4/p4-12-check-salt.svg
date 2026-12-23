@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p4-12-check-salt from figs/P4/p4-12-check-salt.py, function check; fig:cro-check-salt -->
-<metadata id="m3-figure">{"name": "p4-12-check-salt", "source": "figs/P4/p4-12-check-salt.py", "function": "check", "labels": ["fig:cro-check-salt"], "sha256": "f3e47fb12bf8d67dd04dffdf77afebca9e6ae0be331aaa00891e74372fccd237", "kind": "graph", "alt": "Three straight lines with rings from one point at zero. At 0.2 on the lower axis line 1 stands at 0.41, line 2 at minus 0.20 and line 3 at minus 0.61."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-check-salt", "source": "figs/P4/p4-12-check-salt.py", "function": "check", "labels": ["fig:cro-check-salt"], "sha256": "242fd9c49e52ab226781887b6b4e9bdd76d8feec618ffe8d12a55ecff65cd27b", "kind": "graph", "alt": "Three straight lines with rings from one point at zero. At 0.2 on the lower axis line 1 stands at 0.41, line 2 at minus 0.20 and line 3 at minus 0.61."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

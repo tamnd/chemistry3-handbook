@@ -91,13 +91,13 @@ By @eq:cro-limit a liquid that is ten times as thick has a tenth of the limit. T
 | olive oil | 56 | $1.2 \times 10^{8}$ |
 | glycerol | 1400 | $4.7 \times 10^{6}$ |
 
-The viscosities are from a collection [@wikipediaviscosities2026] and for water from [@iapws2011]. All these limits are computed, and nobody has to believe them to 10 percent.
+The viscosities are from a collection [@wikipediaviscosities2026] and for water from [@iapws2011]. The one of olive oil was measured at 29 °C, so at 25 °C the oil is a little thicker still. All these limits are computed, and nobody has to believe them to 10 percent.
 
 ::: figure fig:cro-liquids {fig=p4-12-limit-against-viscosity width=0.95}
 The limit against the viscosity at 25 °C. On both axes one step is a factor of ten, so the line falls by one step for each step to the right. Computed from @eq:cro-limit.
 :::
 
-Temperature acts twice. $T$ stands above the line, and the viscosity below it gets smaller in warm water. Water of 10 °C has a limit of $4.8 \times 10^{9}$, and water of 40 °C has $1.06 \times 10^{10}$ L/(mol s). So a diffusion-controlled reaction gets about twice as fast over these *thirty* degrees. If you draw its constants against $1/T$, you get an activation energy of about 19 kJ/mol. There may be no hill at all between the partners. What you measure is the hill that the *water* has to climb so that a molecule can slip past its neighbours. Keep this in mind when a table shows you an $E_\mathrm{a}$ below 20.
+Temperature acts twice. $T$ stands above the line, and the viscosity below it gets smaller in warm water. Water of 10 °C has a limit of $4.8 \times 10^{9}$, and water of 40 °C has $1.06 \times 10^{10}$ L/(mol s). So a diffusion-controlled reaction gets about twice as fast over these *thirty* degrees. If you draw its constants against $1/T$, you get an activation energy of 19 to 20 kJ/mol. There may be no hill at all between the partners. What you measure is the hill that the *water* has to climb so that a molecule can slip past its neighbours. Keep this in mind when a table shows you an $E_\mathrm{a}$ below 20.
 
 How long does a molecule live at the limit? If B is in excess, it lives for $1/(k_\mathrm{D}[\mathrm{B}])$. With 1 mol/L of B in water this is 0.13 nanoseconds. With 1 mmol/L it is 0.13 *micro*seconds. In @fig:cro-calculator you choose the liquid, the temperature and the partner.
 

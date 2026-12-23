@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p4-12-lab-two-walkers from figs/P4/p4-12-lab-two-walkers.py, function lab; fig:cro-lab-walkers -->
-<metadata id="m3-figure">{"name": "p4-12-lab-two-walkers", "source": "figs/P4/p4-12-lab-two-walkers.py", "function": "lab", "labels": ["fig:cro-lab-walkers"], "sha256": "d5c66ea14467335bed9d7f54adf3909dc8db1e144cc8424994dccba61b1dfe72", "kind": "drawing", "alt": "Three pieces of squared paper. First, A and B in two squares side by side. Second, a walker with four arrows, 1 up, 2 to the right, 3 down, 4 to the left, and the words 5 and 6 stay. Third, B stands 3 squares to the right of A and 1 square higher, together 4, and the game is over."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-lab-two-walkers", "source": "figs/P4/p4-12-lab-two-walkers.py", "function": "lab", "labels": ["fig:cro-lab-walkers"], "sha256": "860ebfd140fc85acae14210d5c45f7a77aadd19ad2684e48837c2a7a04a91651", "kind": "drawing", "alt": "Three pieces of squared paper. First, A and B in two squares side by side. Second, a walker with four arrows, 1 up, 2 to the right, 3 down, 4 to the left, and the words 5 and 6 stay. Third, B stands 3 squares to the right of A and 1 square higher, together 4, and the game is over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

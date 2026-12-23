@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.93pt" height="157.11pt" viewBox="0 0 379.93 157.11">
 <!-- figure p4-12-problem-glue-that-thickens from figs/P4/p4-12-problem-glue-that-thickens.py, function glue; fig:cro-problem-glue -->
-<metadata id="m3-figure">{"name": "p4-12-problem-glue-that-thickens", "source": "figs/P4/p4-12-problem-glue-that-thickens.py", "function": "glue", "labels": ["fig:cro-problem-glue"], "sha256": "d6103b25d9fe325bbf1d64deea6ae08764761dfa64b98814b093cd6eebee3719", "kind": "graph", "alt": "A curve that stays at 1 until about 35 percent has hardened, falls through one half at 48 percent, and is close to zero from 65 percent on."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-problem-glue-that-thickens", "source": "figs/P4/p4-12-problem-glue-that-thickens.py", "function": "glue", "labels": ["fig:cro-problem-glue"], "sha256": "d049c4d2f4290834c46a7dad178679d514ee08433a73a0438f20216fb4b62a57", "kind": "graph", "alt": "A curve that stays at 1 until about 35 percent has hardened, falls through one half at 48 percent, and is close to zero from 65 percent on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

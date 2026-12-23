@@ -243,9 +243,9 @@ def _part(c, x, y, sign, r):
 def before(c, x, y, which, r=0.4):
     """The start of a step: a whole molecule, or two partners apart."""
     a, b, bound = KINDS[which][0]
-    d = 1.05 * r if bound else 1.75 * r
+    d = 1.3 * r if bound else 1.75 * r
     if bound:
-        c.segment((x - d, y), (x + d, y), width=2.4, layer=UNDER)
+        c.segment((x - d, y), (x + d, y), width=3.0, layer=UNDER)
     _part(c, x - d, y, a, r)
     _part(c, x + d, y, b, r)
 

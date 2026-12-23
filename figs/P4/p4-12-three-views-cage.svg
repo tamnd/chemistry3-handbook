@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p4-12-three-views-cage from figs/P4/p4-12-three-views-cage.py, function views; fig:cro-three-views -->
-<metadata id="m3-figure">{"name": "p4-12-three-views-cage", "source": "figs/P4/p4-12-three-views-cage.py", "function": "views", "labels": ["fig:cro-three-views"], "sha256": "ba74bd8572dbaac1fc600982fb29be72396175f45a2e2661d1056f4595a787b3", "kind": "three-views", "alt": "Three pictures side by side. Left, a glass of water at rest. Middle, a box full of grey water molecules with a blue partner A and a rose partner B side by side among them. Right, A plus B goes to a pair with a rate constant k with the index D, and below it the formula 8 R T over 3 eta, with the value 7.4 times ten to the ninth litres per mole and second in water."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-three-views-cage", "source": "figs/P4/p4-12-three-views-cage.py", "function": "views", "labels": ["fig:cro-three-views"], "sha256": "584affd6bca832b6829788861d1f65d5e73909bb9c4bada2fe7e8aa1eb3adb76", "kind": "three-views", "alt": "Three pictures side by side. Left, a glass of water at rest. Middle, a box full of grey water molecules with a blue partner A and a rose partner B side by side among them. Right, A plus B goes to a pair with a rate constant k with the index D, and below it the formula 8 R T over 3 eta, with the value 7.4 times ten to the ninth litres per mole and second in water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

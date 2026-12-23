@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure p4-12-two-in-a-cage from figs/P4/p4-12-two-in-a-cage.py, function moments; fig:cro-two-in-a-cage -->
-<metadata id="m3-figure">{"name": "p4-12-two-in-a-cage", "source": "figs/P4/p4-12-two-in-a-cage.py", "function": "moments", "labels": ["fig:cro-two-in-a-cage"], "sha256": "1fab1210ca6b07c30804938be2fe075e7ed8e8d770e1f866093b66fd73dc09b3", "kind": "drawing", "alt": "Three pieces of squared paper with two walkers A and B. At the start they stand side by side. After 4 turns they are side by side again, with short lines for their ways, and 3 of 4 marks below are filled. After 7 turns they are 4 squares apart, and 4 of 7 marks are filled."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-two-in-a-cage", "source": "figs/P4/p4-12-two-in-a-cage.py", "function": "moments", "labels": ["fig:cro-two-in-a-cage"], "sha256": "bb045deea6918c0cd72a879fd0ed475944f79ac9deae9d469beba2b9d91aec60", "kind": "drawing", "alt": "Three pieces of squared paper with two walkers A and B. At the start they stand side by side. After 4 turns they are side by side again, with short lines for their ways, and 3 of 4 marks below are filled. After 7 turns they are 4 squares apart, and 4 of 7 marks are filled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

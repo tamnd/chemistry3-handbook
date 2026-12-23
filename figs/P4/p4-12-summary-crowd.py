@@ -50,4 +50,4 @@ def summary(c):
     c.path(pts, color=ACT, width=2.0)
     c.arrow((9.75, 1.6), (9.75, 1.1), color=FORWARD, width=1.6)
     c.arrow((11.2, 2.7), (11.2, 2.2), color=FORWARD, width=1.6)
-    lines(c, 11.22, 0.75, "only the difference", "of the two counts", size="footnotesize", step=0.36)
+    lines(c, 11.22, 0.98, "only the difference", "of the two counts", size="footnotesize", step=0.36)

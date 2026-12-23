@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-12-where-pull-equals-heat from figs/P4/p4-12-where-pull-equals-heat.py, function heat; fig:cro-reach -->
-<metadata id="m3-figure">{"name": "p4-12-where-pull-equals-heat", "source": "figs/P4/p4-12-where-pull-equals-heat.py", "function": "heat", "labels": ["fig:cro-reach"], "sha256": "993a951c3a624bef41a2c113f385683074e74be172b1ca32a2e77f7d21692a96", "kind": "drawing", "alt": "Above, in water, a plus ion and a minus ion with 0.72 nanometres between the centres. Water molecules at the same scale fill the room, and one or two of them fit between the ions. Below, in hexane and at a much smaller scale, a line of 30 nanometres, and beside it the 0.72 nanometres of water as a short mark."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-where-pull-equals-heat", "source": "figs/P4/p4-12-where-pull-equals-heat.py", "function": "heat", "labels": ["fig:cro-reach"], "sha256": "64838c723f43f6318e2abca455fcbf611370abeb300efda7c4ad719aa1c3c713", "kind": "drawing", "alt": "Above, in water, a plus ion and a minus ion with 0.72 nanometres between the centres. Water molecules at the same scale fill the room, and one or two of them fit between the ions. Below, in hexane and at a much smaller scale, a line of 30 nanometres, and beside it the 0.72 nanometres of water as a short mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

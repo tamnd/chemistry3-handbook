@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.44pt" height="176.47pt" viewBox="0 0 296.44 176.47">
 <!-- figure p4-12-stream-to-a-ball from figs/P4/p4-12-stream-to-a-ball.py, function stream; fig:cro-stream -->
-<metadata id="m3-figure">{"name": "p4-12-stream-to-a-ball", "source": "figs/P4/p4-12-stream-to-a-ball.py", "function": "stream", "labels": ["fig:cro-stream"], "sha256": "c195f05c61975219940390297acaaf350c17230b4a2d0fd634157a3d095373f2", "kind": "drawing", "alt": "A blue ball A in the middle of three rings. Twelve arrows come from all sides and pass through all rings to the inner one, where they end. Far out the arrows stand wide apart, and near the ball they stand close together."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-stream-to-a-ball", "source": "figs/P4/p4-12-stream-to-a-ball.py", "function": "stream", "labels": ["fig:cro-stream"], "sha256": "5b32b9e57a4e9e6148f61519d59325b5a8f3f9aa48b4ca654cf2391c5fa63489", "kind": "drawing", "alt": "A blue ball A in the middle of three rings. Twelve arrows come from all sides and pass through all rings to the inner one, where they end. Far out the arrows stand wide apart, and near the ball they stand close together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -159,7 +159,7 @@
 <use xlink:href="#glyph-0-0" x="104.892" y="90.704"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="121.636" y="100.866"/>
+<use xlink:href="#glyph-1-0" x="105.928" y="104.625"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="208.88" y="38.263"/>

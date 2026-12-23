@@ -147,13 +147,13 @@ The graph gives only the product. A 3+ ion with a 1− ion and a 3− ion with a
 :::
 
 ::: answer exr:cro-glue
-At 48 percent. At 70 percent less than a hundredth of the rate is left.
+At 48 percent. At 70 percent less than a hundredth of the rate constant is left.
 :::
 
 ::: solution exr:cro-glue
 At the start $k_\mathrm{D} = 8RT/(3\eta) = 8 \times 2479/30 = 661\ \mathrm{m^3/(mol\,s)}$, which is $6.6 \times 10^{5}$ L/(mol s). The act has 10, so the way must lose a factor of $6.6 \times 10^{4}$. That is 4.8 powers of ten and so 4.8 tenths of the glue: 48 percent. At 70 percent $k_\mathrm{D}$ is $6.6 \times 10^{5}/10^{7} = 0.066$, and $k/k_\mathrm{act}$ is 0.0066.
 
-At first nothing seems to happen to the rate although the glue gets thicker and thicker, and then the rate dies within two tenths. The last partners are shut in. Warmth helps at this stage because it makes the glue less thick, and not because of the act.
+At first nothing seems to happen to the constant although the glue gets thicker and thicker, and then it dies within two tenths. (The rate itself falls earlier, because the partners are used up.) The last partners are shut in. Warmth helps at this stage because it makes the glue less thick, and not because of the act.
 
 The law is poor here because it is made for balls that walk through a smooth liquid. In a hard glue the long molecules are tied into a net. The ends still wiggle, and a small partner slips through the net faster than the viscosity says.
 :::

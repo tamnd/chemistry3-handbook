@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.09pt" height="86.47pt" viewBox="0 0 350.09 86.47">
 <!-- figure p4-12-check-limit-in-water from figs/P4/p4-12-check-limit-in-water.py, function four; fig:cro-check-limit -->
-<metadata id="m3-figure">{"name": "p4-12-check-limit-in-water", "source": "figs/P4/p4-12-check-limit-in-water.py", "function": "four", "labels": ["fig:cro-check-limit"], "sha256": "b1694056362c5a4234105c1031043ce913da771e154e5c5407d460d2a2efc8cf", "kind": "drawing", "alt": "Four cards with a rate constant in litres per mole and second. A has 2 times ten to the third, B has 5 times ten to the ninth, C has 6 times ten to the eleventh, D has 9 times ten to the sixth."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-check-limit-in-water", "source": "figs/P4/p4-12-check-limit-in-water.py", "function": "four", "labels": ["fig:cro-check-limit"], "sha256": "2e00dd5082919c43af13846b15d82ea53509182e7bf1626063133fc0293d2f6c", "kind": "drawing", "alt": "Four cards with a rate constant in litres per mole and second. A has 2 times ten to the third, B has 5 times ten to the ninth, C has 6 times ten to the eleventh, D has 9 times ten to the sixth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

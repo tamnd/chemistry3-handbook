@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.79pt" height="175.75pt" viewBox="0 0 367.79 175.75">
 <!-- figure p4-12-viscosity-test from figs/P4/p4-12-viscosity-test.py, function test; fig:cro-test -->
-<metadata id="m3-figure">{"name": "p4-12-viscosity-test", "source": "figs/P4/p4-12-viscosity-test.py", "function": "test", "labels": ["fig:cro-test"], "sha256": "18432bba94fa8b576c2ae363591621f4df151f4c5f833ecdb33c3b1ca71539eb", "kind": "graph", "alt": "Three graphs with the same axes, one over k against the viscosity, each with a line and five rings. The slope is the same in all three. With a slow act the line starts at 10, with a middle act at 2.5, and with a fast act close to zero."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-viscosity-test", "source": "figs/P4/p4-12-viscosity-test.py", "function": "test", "labels": ["fig:cro-test"], "sha256": "69721326356eddc4d45bb26e1d568b7f6db47e51dd08726ab014c90e9a86bc51", "kind": "graph", "alt": "Three graphs with the same axes, one over k against the viscosity, each with a line and five rings. The slope is the same in all three. With a slow act the line starts at 10, with a middle act at 2.5, and with a fast act close to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

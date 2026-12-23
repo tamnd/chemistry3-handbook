@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p4-12-error-slow-so-rare from figs/P4/p4-12-error-slow-so-rare.py, function slow; fig:cro-error-slow -->
-<metadata id="m3-figure">{"name": "p4-12-error-slow-so-rare", "source": "figs/P4/p4-12-error-slow-so-rare.py", "function": "slow", "labels": ["fig:cro-error-slow"], "sha256": "a4114b9977ee455be868dd9f949e22caaada53842239e100deda4fbda5d18f0f", "kind": "particles", "alt": "Two boxes with the same four A and four B at the same places. In the left box, marked as the wrong idea, there is nothing between them. In the right box, marked as a liquid, grey water molecules fill all the room, and one A and one B stand side by side in a ring of them."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-error-slow-so-rare", "source": "figs/P4/p4-12-error-slow-so-rare.py", "function": "slow", "labels": ["fig:cro-error-slow"], "sha256": "1fa15c70624f6e8eb589a003c573d89b30c7a964af3d2ee2cbdbda981066c57e", "kind": "particles", "alt": "Two boxes with the same four A and four B at the same places. In the left box, marked as the wrong idea, there is nothing between them. In the right box, marked as a liquid, grey water molecules fill all the room, and one A and one B stand side by side in a ring of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

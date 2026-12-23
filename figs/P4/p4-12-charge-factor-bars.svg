@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.75pt" height="181.46pt" viewBox="0 0 377.75 181.46">
 <!-- figure p4-12-charge-factor-bars from figs/P4/p4-12-charge-factor-bars.py, function bars; fig:cro-bars -->
-<metadata id="m3-figure">{"name": "p4-12-charge-factor-bars", "source": "figs/P4/p4-12-charge-factor-bars.py", "function": "bars", "labels": ["fig:cro-bars"], "sha256": "e1340340e349949a54bcdebc4e630113141211bead2b9f479955df0322aac9f2", "kind": "graph", "alt": "Nine bars for the products of charges from minus 4 to plus 4. The factors are 3.90, 3.03, 2.24, 1.55, then 1 without charge, then 0.60, 0.33, 0.17 and 0.086."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-charge-factor-bars", "source": "figs/P4/p4-12-charge-factor-bars.py", "function": "bars", "labels": ["fig:cro-bars"], "sha256": "2319eaae484de60ca82dbb0c04afbcd05ee68eec17b6cd36b37302912412fa2a", "kind": "graph", "alt": "Nine bars for the products of charges from minus 4 to plus 4. The factors are 3.90, 3.03, 2.24, 1.55, then 1 without charge, then 0.60, 0.33, 0.17 and 0.086."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

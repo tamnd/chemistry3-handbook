@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.89pt" height="162.53pt" viewBox="0 0 378.89 162.53">
 <!-- figure p4-12-thicker-liquid from figs/P4/p4-12-thicker-liquid.py, function thicker; fig:cro-thicker -->
-<metadata id="m3-figure">{"name": "p4-12-thicker-liquid", "source": "figs/P4/p4-12-thicker-liquid.py", "function": "thicker", "labels": ["fig:cro-thicker"], "sha256": "0f40c19fd48f5d230af0695286292f79e57e0bf575b175c44f40bdfd3b8b6571", "kind": "graph", "alt": "Two curves from one point at the viscosity of water. The violet one stays at 1. The teal one falls, to about one half at twice the viscosity and to about one tenth at ten times the viscosity."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-thicker-liquid", "source": "figs/P4/p4-12-thicker-liquid.py", "function": "thicker", "labels": ["fig:cro-thicker"], "sha256": "55eb978f0e64a2527e3825f8a78c33fbbc3e1dc7f89e6e64f2e22d7d353435f7", "kind": "graph", "alt": "Two curves from one point at the viscosity of water. The violet one stays at 1. The teal one falls, to about one half at twice the viscosity and to about one tenth at ten times the viscosity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

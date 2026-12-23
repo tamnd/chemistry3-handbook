@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.79pt" height="168.51pt" viewBox="0 0 300.79 168.51">
 <!-- figure p4-12-thin-near-the-ball from figs/P4/p4-12-thin-near-the-ball.py, function thin; fig:cro-thin -->
-<metadata id="m3-figure">{"name": "p4-12-thin-near-the-ball", "source": "figs/P4/p4-12-thin-near-the-ball.py", "function": "thin", "labels": ["fig:cro-thin"], "sha256": "ee127299d1c816039bc0144a8a96e38c4ed63a443b75f1e6f1baf6b65f13d85a", "kind": "graph", "alt": "A curve of the concentration of B against the distance from A. It is zero at the touching distance d, one half of the far value at 2 d, nine tenths at 10 d, and comes near the dashed line of the far value. The room from zero to d is shaded for A and B in touch."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-thin-near-the-ball", "source": "figs/P4/p4-12-thin-near-the-ball.py", "function": "thin", "labels": ["fig:cro-thin"], "sha256": "29f8ae02e8eeb0812007231604442e7eb7b409a03046c4d6f39f362450d2b055", "kind": "graph", "alt": "A curve of the concentration of B against the distance from A. It is zero at the touching distance d, one half of the far value at 2 d, nine tenths at 10 d, and comes near the dashed line of the far value. The room from zero to d is shaded for A and B in touch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

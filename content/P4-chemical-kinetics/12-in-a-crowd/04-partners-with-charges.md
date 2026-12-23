@@ -70,7 +70,7 @@ These two ions walk like nothing else in water. How? They do not carry themselve
 A chain of water molecules with one proton too many at the left. The dashed lines are hydrogen bonds. If each marked proton moves over to its neighbour, the extra charge is at the right end, and no molecule has left its place. Computed positions, an ideal chain. In the reader you turn it.
 :::
 
-This also tells you why 0.75 nm is not a silly distance. The two ions need not touch. As soon as a chain of water molecules stands between them, the proton runs along it. Eigen says it so: at this distance each meeting leads to the reaction [@eigen1967, page 193].
+This also tells you why 0.75 nm is not a silly distance. The two ions need not touch. As soon as a chain of water molecules stands between them, the proton runs along it. Eigen says that each meeting leads to the reaction, and that the proton passes through a whole chain of hydrogen bonds [@eigen1967, page 193]. He gives no distance there, so the 0.75 nm is our choice.
 
 And now a pair that shows the limit of the limit. The electron in water and $\ce{H3O+}$ pull at each other and walk fast. By the law they should come to about $10^{11}$ L/(mol s). Measured is $2.3 \times 10^{10}$ [@buxton1988]. So here the act is *not* free, and the way is no prediction. It is an upper limit and nothing more.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p4-12-cloud-round-an-ion from figs/P4/p4-12-cloud-round-an-ion.py, function cloud; fig:cro-cloud -->
-<metadata id="m3-figure">{"name": "p4-12-cloud-round-an-ion", "source": "figs/P4/p4-12-cloud-round-an-ion.py", "function": "cloud", "labels": ["fig:cro-cloud"], "sha256": "920cd56e062797a3ea24b4a50a1e3fabf66940ff1b9e0d420aa50631be9977d5", "kind": "particles", "alt": "Two squares with a plus ion in the middle. On the left, one moment: a few plus and minus ions stand about without a visible order. On the right, a hundred moments laid over each other: small dots everywhere, and close to the middle more of them are blue, that is minus."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-cloud-round-an-ion", "source": "figs/P4/p4-12-cloud-round-an-ion.py", "function": "cloud", "labels": ["fig:cro-cloud"], "sha256": "bf9c5085a25a85a402030b7f430e95b8a9b51b1dd4aceff8cc1db66702ddf784", "kind": "particles", "alt": "Two squares with a plus ion in the middle. On the left, one moment: a few plus and minus ions stand about without a visible order. On the right, a hundred moments laid over each other: small dots everywhere, and close to the middle more of them are blue, that is minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

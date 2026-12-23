@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p4-12-check-viscosity from figs/P4/p4-12-check-viscosity.py, function three; fig:cro-check-viscosity -->
-<metadata id="m3-figure">{"name": "p4-12-check-viscosity", "source": "figs/P4/p4-12-check-viscosity.py", "function": "three", "labels": ["fig:cro-check-viscosity"], "sha256": "166ce5e0728c228b588650cbc855e19c43a591ed2e4f3583a2b5adbb5f5c6e3e", "kind": "graph", "alt": "Three rows of rings against the viscosity, from the same first point. Row A falls to one half at twice the viscosity and to one fifth at five times. Row B stays at 1. Row C rises to 1.9."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-check-viscosity", "source": "figs/P4/p4-12-check-viscosity.py", "function": "three", "labels": ["fig:cro-check-viscosity"], "sha256": "208092ae910185bd9b5ab3b2574dbe42fc38cbdc4a992e1ef298bd0d53d40209", "kind": "graph", "alt": "Three rows of rings against the viscosity, from the same first point. Row A falls to one half at twice the viscosity and to one fifth at five times. Row B stays at 1. Row C rises to 1.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

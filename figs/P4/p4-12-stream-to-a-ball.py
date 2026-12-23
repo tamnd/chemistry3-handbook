@@ -24,7 +24,7 @@ def stream(c):
             ball(c, x + 3.05 * u[0], y + 3.05 * u[1], "", B_COL, 0.13, k=0.4)
     partner(c, x, y, "A", 0.36)
     c.path([(x, y), (x + RINGS[0] * 0.62, y - RINGS[0] * 0.78)], color="ink", width=0.9)
-    c.label((x + 0.42, y - 0.36), "d", pos="right", gap=1)
+    c.label((x + 0.02, y - 0.5), "d", pos="center")
     lines(c, 7.6, 5.1, "far away:", "large ring,", "thin stream", pos="right")
     way(c, (7.5, 4.8), (x + 2.35, y + 1.15))
     lines(c, 7.6, 2.0, "at the ball:", "small ring,", "dense stream", pos="right")

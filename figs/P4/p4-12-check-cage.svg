@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure p4-12-check-cage from figs/P4/p4-12-check-cage.py, function rows; fig:cro-check-cage -->
-<metadata id="m3-figure">{"name": "p4-12-check-cage", "source": "figs/P4/p4-12-check-cage.py", "function": "rows", "labels": ["fig:cro-check-cage"], "sha256": "44d287b2e957b30508d71c10e087772f6ba80bf9f4ac9d496ae6856a86cd9b34", "kind": "drawing", "alt": "Two rows of 24 short strokes along the time, marked 1 and 2. In the upper row the strokes stand one by one over the whole length. In the lower row they stand in four groups with wide gaps between them."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-check-cage", "source": "figs/P4/p4-12-check-cage.py", "function": "rows", "labels": ["fig:cro-check-cage"], "sha256": "b2f499f00043f12456789abb1d04d2bd6657dc4f20016b576a6b3d62d858497a", "kind": "drawing", "alt": "Two rows of 24 short strokes along the time, marked 1 and 2. In the upper row the strokes stand one by one over the whole length. In the lower row they stand in four groups with wide gaps between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

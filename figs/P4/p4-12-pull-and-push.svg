@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.64pt" height="188.55pt" viewBox="0 0 378.64 188.55">
 <!-- figure p4-12-pull-and-push from figs/P4/p4-12-pull-and-push.py, function pull; fig:cro-pull-push -->
-<metadata id="m3-figure">{"name": "p4-12-pull-and-push", "source": "figs/P4/p4-12-pull-and-push.py", "function": "pull", "labels": ["fig:cro-pull-push"], "sha256": "e5cd9350bfdb8f46f82a4d0526b978628bac624182b234d160924a586b6c6278", "kind": "graph", "alt": "Two curves of the energy against the distance. The upper one, for equal signs, falls from 6 to nearly zero. The lower one, for opposite signs, is its mirror image. A shaded band shows plus and minus RT. Both curves enter the band at 0.72 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-pull-and-push", "source": "figs/P4/p4-12-pull-and-push.py", "function": "pull", "labels": ["fig:cro-pull-push"], "sha256": "b71c9655282059404a575d3ca25de7274400f67d3837dd8280018cb4fa91c690", "kind": "graph", "alt": "Two curves of the energy against the distance. The upper one, for equal signs, falls from 6 to nearly zero. The lower one, for opposite signs, is its mirror image. A shaded band shows plus and minus RT. Both curves enter the band at 0.72 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p4-12-joined-again from figs/P4/p4-12-joined-again.py, function joined; fig:cro-joined -->
-<metadata id="m3-figure">{"name": "p4-12-joined-again", "source": "figs/P4/p4-12-joined-again.py", "function": "joined", "labels": ["fig:cro-joined"], "sha256": "5cf5f44a2180762122314aa9c6fc602e04f72b7a9856d747787c4ffbed10d9c1", "kind": "particles", "alt": "On the left, light meets a molecule of two violet atoms in a crowd of grey balls. In the middle the two atoms stand apart, but side by side in one cage. From there one arrow goes to the upper right, where the two atoms are one molecule again, and one to the lower right, where they are far apart with grey balls between them."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-joined-again", "source": "figs/P4/p4-12-joined-again.py", "function": "joined", "labels": ["fig:cro-joined"], "sha256": "4b3863bc0c00296ec576d31f7f0f98b2c317bfbf65e574bebf974bc614924185", "kind": "particles", "alt": "On the left, light meets a molecule of two violet atoms in a crowd of grey balls. In the middle the two atoms stand apart, but side by side in one cage. From there one arrow goes to the upper right, where the two atoms are one molecule again, and one to the lower right, where they are far apart with grey balls between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure p4-12-salt-lines from figs/P4/p4-12-salt-lines.py, function fan; fig:cro-salt-lines -->
-<metadata id="m3-figure">{"name": "p4-12-salt-lines", "source": "figs/P4/p4-12-salt-lines.py", "function": "fan", "labels": ["fig:cro-salt-lines"], "sha256": "adced4e2350a2f09fc327a491031680b29d6e296b2b106f9736450c20c675a31", "kind": "graph", "alt": "Five straight lines from one point. The lines for the products plus 4 and plus 2 rise, the line for zero is flat, and the lines for minus 2 and minus 4 fall. The upper axis has the ionic strength from 0 to 0.1 moles per litre."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-salt-lines", "source": "figs/P4/p4-12-salt-lines.py", "function": "fan", "labels": ["fig:cro-salt-lines"], "sha256": "9bebf4b690d22c0947d2ffb02fe66c01e584a537188c0b3a55f5e4a8ce1f9b66", "kind": "graph", "alt": "Five straight lines from one point. The lines for the products plus 4 and plus 2 rise, the line for zero is flat, and the lines for minus 2 and minus 4 fall. The upper axis has the ionic strength from 0 to 0.1 moles per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

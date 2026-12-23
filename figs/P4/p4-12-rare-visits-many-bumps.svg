@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure p4-12-rare-visits-many-bumps from figs/P4/p4-12-rare-visits-many-bumps.py, function visits; fig:cro-visits -->
-<metadata id="m3-figure">{"name": "p4-12-rare-visits-many-bumps", "source": "figs/P4/p4-12-rare-visits-many-bumps.py", "function": "visits", "labels": ["fig:cro-visits"], "sha256": "a471df9bc401e810221da7f81a9d92fc76567c64b73b5f61710a60f05662861b", "kind": "drawing", "alt": "Two rows of short strokes along the time. In the upper row, a gas, single strokes stand far apart. In the lower row, a liquid, there are long empty stretches, and then groups with many strokes close together. One group has a bracket with the words one visit."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-rare-visits-many-bumps", "source": "figs/P4/p4-12-rare-visits-many-bumps.py", "function": "visits", "labels": ["fig:cro-visits"], "sha256": "9fd8003a07067330150915aeca2270fcc270b6c99c7317934a3a42aa11258c5e", "kind": "drawing", "alt": "Two rows of short strokes along the time. In the upper row, a gas, single strokes stand far apart. In the lower row, a liquid, there are long empty stretches, and then groups with many strokes close together. One group has a bracket with the words one visit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

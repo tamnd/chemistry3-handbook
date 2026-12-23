@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p4-12-size-cancels from figs/P4/p4-12-size-cancels.py, function size; fig:cro-size -->
-<metadata id="m3-figure">{"name": "p4-12-size-cancels", "source": "figs/P4/p4-12-size-cancels.py", "function": "size", "labels": ["fig:cro-size"], "sha256": "20bbe9337ef94f497be55b002cca4560358aef3916cd7649f286e848b53c958e", "kind": "drawing", "alt": "Two rows. Above, a small A and a small B with long arrows for their speed and a small target. Below, an A and a B of twice the size with arrows half as long and a target twice as wide. On the right of both rows the same words stand: the same limit."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-size-cancels", "source": "figs/P4/p4-12-size-cancels.py", "function": "size", "labels": ["fig:cro-size"], "sha256": "c4b9be5365530665a0b964295e2956c7af1b75992250c59da8755f2ecef24b64", "kind": "drawing", "alt": "Two rows. Above, a small A and a small B with long arrows for their speed and a small target. Below, an A and a B of twice the size with arrows half as long and a target twice as wide. On the right of both rows the same words stand: the same limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

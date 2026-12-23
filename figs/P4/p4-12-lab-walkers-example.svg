@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p4-12-lab-walkers-example from figs/P4/p4-12-lab-walkers-example.py, function example; fig:cro-lab-example -->
-<metadata id="m3-figure">{"name": "p4-12-lab-walkers-example", "source": "figs/P4/p4-12-lab-walkers-example.py", "function": "example", "labels": ["fig:cro-lab-example"], "sha256": "5b90c64b0857a0b7358691163d33f74381a00f1543d8cff6fee1fc5e3a4332dc", "kind": "graph", "alt": "Twenty boxes in columns, one box for each game, with its number of turns. Seven games have no touch, five have one, four have two, two have three, one has four and one has six."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-lab-walkers-example", "source": "figs/P4/p4-12-lab-walkers-example.py", "function": "example", "labels": ["fig:cro-lab-example"], "sha256": "85158df868b8832abfc9762f39be8cfda62c22f522bfaeb138e836ebee487020", "kind": "graph", "alt": "Twenty boxes in columns, one box for each game, with its number of turns. Seven games have no touch, five have one, four have two, two have three, one has four and one has six."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

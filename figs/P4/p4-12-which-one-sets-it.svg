@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.1pt" height="171.63pt" viewBox="0 0 369.1 171.63">
 <!-- figure p4-12-which-one-sets-it from figs/P4/p4-12-which-one-sets-it.py, function which; fig:cro-which-one -->
-<metadata id="m3-figure">{"name": "p4-12-which-one-sets-it", "source": "figs/P4/p4-12-which-one-sets-it.py", "function": "which", "labels": ["fig:cro-which-one"], "sha256": "935ade9094fce4b39e7dbf2d79d4793070292736f6f8c7307045b24953bf8481", "kind": "graph", "alt": "A dark curve on two axes with powers of ten. On the left it climbs along a dashed violet line, the act. Near 7 times ten to the ninth it bends, and on the right it runs along a dashed teal line, the limit. A dot marks the middle of the bend, at half of the limit."}</metadata>
+<metadata id="m3-figure">{"name": "p4-12-which-one-sets-it", "source": "figs/P4/p4-12-which-one-sets-it.py", "function": "which", "labels": ["fig:cro-which-one"], "sha256": "a5bd2d3f3d9d90bcd1d99a6545a1c215fccb03ca0c5bc3f7a06d4ee47eda86ee", "kind": "graph", "alt": "A dark curve on two axes with powers of ten. On the left it climbs along a dashed violet line, the act. Near 7 times ten to the ninth it bends, and on the right it runs along a dashed teal line, the limit. A dot marks the middle of the bend, at half of the limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
