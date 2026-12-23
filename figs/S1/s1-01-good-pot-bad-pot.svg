@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure s1-01-good-pot-bad-pot from figs/S1/s1-01-good-pot-bad-pot.py, function good_pot_bad_pot; fig:cho-good-pot-bad-pot -->
-<metadata id="m3-figure">{"name": "s1-01-good-pot-bad-pot", "source": "figs/S1/s1-01-good-pot-bad-pot.py", "function": "good_pot_bad_pot", "labels": ["fig:cho-good-pot-bad-pot"], "sha256": "8644d683a3e5c38d14f7518cad753faa14dd8d4bef2ff7e65749a55cae9906ce", "kind": "drawing", "alt": "A table to fill in. Over its two columns stand a white pottery pot and a brown chocolate pot. Its three rows are: holds tea, stays hard, cool handle. The six boxes are empty."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-good-pot-bad-pot", "source": "figs/S1/s1-01-good-pot-bad-pot.py", "function": "good_pot_bad_pot", "labels": ["fig:cho-good-pot-bad-pot"], "sha256": "a5fb73be974a7ac5b8bd10f853e31dfa62f17a26b8400470f3305d3ece30c102", "kind": "drawing", "alt": "A table to fill in. Over its two columns stand a white pottery pot and a brown chocolate pot. Its three rows are: holds tea, stays hard, cool handle. The six boxes are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
