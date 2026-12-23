@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o1-14-answer-pictures-eleven-to-twenty from figs/O1/o1-14-answer-pictures-eleven-to-twenty.py, function answers_eleven_to_twenty; fig:map-answers-two -->
-<metadata id="m3-figure">{"name": "o1-14-answer-pictures-eleven-to-twenty", "source": "figs/O1/o1-14-answer-pictures-eleven-to-twenty.py", "function": "answers_eleven_to_twenty", "labels": ["fig:map-answers-two"], "sha256": "0e66f99d5620b5e560ba93c5330109f58a1c9b79bae24ca29427dbc3c8678c2b", "kind": "drawing", "alt": "Ten answers. 11: 3-bromobut-1-ene and 1-bromobut-2-ene, 71 to 29 when cold and 15 to 85 when warm. 12: 2-bromo-2-methylpropane. 13: 1-bromopropane with a radical and 2-bromopropane without one. 14: 2-chloro-2-methylpropane. 15: phenol is nearly all an ion, and of ethanol about 1 in 80. 16: 2-methoxy-2-methylpropan-1-ol with acid and 1-methoxy-2-methylpropan-2-ol with base. 17: 4-tert-butylcyclohexene; the cis bromide is faster. 18: butanoic acid, butan-2-one, and no reaction. 19: the hydrogen atom of the O-H group moves. 20: oxolane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-answer-pictures-eleven-to-twenty", "source": "figs/O1/o1-14-answer-pictures-eleven-to-twenty.py", "function": "answers_eleven_to_twenty", "labels": ["fig:map-answers-two"], "sha256": "1f96552ea2a983f7cf5722c29d8bba86d4e432e61a8343a6bcb005a5d0961df7", "kind": "drawing", "alt": "Ten answers. 11: 3-bromobut-1-ene and 1-bromobut-2-ene, 71 to 29 when cold and 15 to 85 when warm. 12: 2-bromo-2-methylpropane. 13: 1-bromopropane with a radical and 2-bromopropane without one. 14: 2-chloro-2-methylpropane. 15: phenol is nearly all an ion, and of ethanol about 1 in 80. 16: 2-methoxy-2-methylpropan-1-ol with acid and 1-methoxy-2-methylpropan-2-ol with base. 17: 4-tert-butylcyclohexene; the cis bromide is faster. 18: butanoic acid, butan-2-one, and no reaction. 19: the hydrogen atom of the O-H group moves. 20: oxolane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -122,9 +122,6 @@
 <path d="M 2.91 -3.56 C 3.39 -3.53 3.45 -3.42 3.27 -2.97 L 2.53 -1.2 C 2.39 -0.86 2.34 -0.86 2.2 -1.23 L 1.56 -2.97 C 1.39 -3.39 1.36 -3.5 1.83 -3.56 C 1.89 -3.61 1.89 -3.81 1.83 -3.86 C 1.55 -3.84 1.23 -3.84 0.94 -3.84 C 0.64 -3.84 0.36 -3.84 0.09 -3.86 C 0.05 -3.81 0.05 -3.61 0.09 -3.56 C 0.58 -3.52 0.64 -3.36 0.81 -2.91 L 1.95 -0.08 C 2.02 0.05 2.06 0.11 2.19 0.11 C 2.28 0.11 2.34 0.05 2.41 -0.09 L 3.59 -2.91 C 3.77 -3.3 3.86 -3.52 4.36 -3.56 C 4.41 -3.61 4.41 -3.81 4.36 -3.86 C 4.19 -3.84 3.97 -3.84 3.73 -3.84 C 3.44 -3.84 3.14 -3.84 2.91 -3.86 C 2.86 -3.81 2.86 -3.61 2.91 -3.56 Z M 2.91 -3.56 "/>
 </g>
 </g>
-<clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 210 1.99 L 240 1.99 L 240 36 L 210 36 Z M 210 1.99 "/>
-</clipPath>
 </defs>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 21.91 -22.7 L 34.19 -15.62 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 24.41 -24.07 L 34.1 -18.45 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
@@ -154,20 +151,18 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 37.13 -178.24 L 45.92 -193.47 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 37.13 -178.24 L 31.01 -167.67 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 2.84 -202.59 L 186.24 -202.59 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 214.05 -37.39 L 214.05 -28.69 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 214.05 -28.69 L 225.58 -22.02 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 225.58 -22.02 L 218.92 -10.49 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-</g>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 225.58 -22.02 L 232.25 -33.56 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 225.58 -22.02 L 232.27 -18.17 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 241.97 -18.17 L 248.66 -22.02 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 261.59 -33.65 L 268.27 -29.79 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 277.94 -29.79 L 284.66 -33.65 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 284.66 -33.65 L 296.2 -26.99 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 296.2 -26.99 L 289.53 -15.45 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 296.2 -26.99 L 302.86 -38.52 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 296.2 -26.99 L 302.88 -23.13 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 255.4 -11.22 L 255.4 -19.9 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 250.56 -27.35 L 243.87 -31.21 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 243.87 -31.21 L 250.53 -42.75 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 243.87 -31.21 L 237.2 -19.67 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 243.87 -31.21 L 232.33 -37.87 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 232.33 -37.87 L 225.64 -34.02 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 269.97 -33.65 L 276.66 -29.79 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 286.36 -29.79 L 293.05 -33.65 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 293.05 -33.65 L 304.59 -26.99 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 304.59 -26.99 L 297.93 -15.45 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 304.59 -26.99 L 311.25 -38.52 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 304.59 -26.99 L 311.28 -23.13 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 193.33 -52.07 L 376.73 -52.07 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 245.12 -99.5 L 252.91 -86 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 252.91 -86 L 260.71 -72.51 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
@@ -428,35 +423,35 @@
 <use xlink:href="#glyph-0-35" x="202.538" y="31.704"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-36" x="213.298" y="47.411"/>
+<use xlink:href="#glyph-0-36" x="254.611" y="29.968"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-23" x="219.6" y="47.411"/>
+<use xlink:href="#glyph-0-36" x="220.037" y="36.623"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-36" x="236.347" y="20.794"/>
+<use xlink:href="#glyph-0-23" x="213.285" y="36.623"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-36" x="272.309" y="32.404"/>
+<use xlink:href="#glyph-0-36" x="280.691" y="32.404"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-36" x="306.883" y="25.749"/>
+<use xlink:href="#glyph-0-36" x="315.265" y="25.749"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-23" x="313.158" y="25.749"/>
+<use xlink:href="#glyph-0-23" x="321.539" y="25.749"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="328.482" y="25.758"/>
-<use xlink:href="#glyph-0-3" x="332.576" y="25.758"/>
-<use xlink:href="#glyph-0-28" x="336.409" y="25.758"/>
-<use xlink:href="#glyph-0-6" x="338.836" y="25.758"/>
-<use xlink:href="#glyph-0-29" x="343.368" y="25.758"/>
+<use xlink:href="#glyph-0-12" x="336.864" y="25.758"/>
+<use xlink:href="#glyph-0-3" x="340.957" y="25.758"/>
+<use xlink:href="#glyph-0-28" x="344.791" y="25.758"/>
+<use xlink:href="#glyph-0-6" x="347.218" y="25.758"/>
+<use xlink:href="#glyph-0-29" x="351.75" y="25.758"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-24" x="328.482" y="37.651"/>
-<use xlink:href="#glyph-0-12" x="332.898" y="37.651"/>
-<use xlink:href="#glyph-0-20" x="336.991" y="37.651"/>
-<use xlink:href="#glyph-0-18" x="340.484" y="37.651"/>
+<use xlink:href="#glyph-0-24" x="336.864" y="37.651"/>
+<use xlink:href="#glyph-0-12" x="341.28" y="37.651"/>
+<use xlink:href="#glyph-0-20" x="345.373" y="37.651"/>
+<use xlink:href="#glyph-0-18" x="348.866" y="37.651"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-0" x="198.373" y="81.825"/>

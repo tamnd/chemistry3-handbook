@@ -23,7 +23,7 @@ def gate_four(c):
     c.segment(o + 0.13 * (near - o), near - 0.14 * (near - o), color="accent", width=1.2, dash="dashed")
     words(c, 3.7, 0.35, "oxygen, carbon and bromine nearly in one line", "mutedtext")
     m = step("bromobutanolate-closes")
-    d, _ = state(c, m, 1, 7.2, 2.7, bond=0.8)
-    x = d.box[2] + 0.5
+    d, _ = state(c, m, 1, 6.6, 2.7, bond=0.68)
+    x = d.box[2] + 0.35
     c.path([(x, 2.7), (x + 0.9, 2.7)], width=0.8, arrow="->")
-    state(c, m, 2, x + 1.4, 2.7, bond=0.8)
+    state(c, m, 2, x + 1.3, 2.7, bond=0.68)

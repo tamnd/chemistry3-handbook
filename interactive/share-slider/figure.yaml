@@ -1,0 +1,58 @@
+# O1, chapter 8. The share of the stream with the base, from the constants that Bateman and his colleagues printed in 1940 for ethanol
+# with 20 percent water at 55 °C, in 10^-5: without the base 0.349, 0.139, 0.237 and 1010 1/s, with it 2140, 171 and 4.75 L/(mol s), and
+# none that they could measure for the fourth one. The still picture is figs/O1/o1-08-share-slider.py.
+inputs:
+  - key: r
+    label: {en: "Bromide: 1 bromomethane, 2 bromoethane, 3 2-bromopropane, 4 2-bromo-2-methylpropane", vi: "Bromide: 1 bromomethane, 2 bromoethane, 3 2-bromopropane, 4 2-bromo-2-methylpropane"}
+    unit: ""
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+  - key: l
+    label: {en: "Base, as a power of ten", vi: "Lượng base, dưới dạng lũy thừa của mười"}
+    unit: ""
+    min: -5
+    max: 0
+    step: 0.1
+    start: -2
+readout:
+  - key: q
+    label: {en: "Base", vi: "Base"}
+    unit: "mol/L"
+    digits: 5
+  - key: s
+    label: {en: "Share of the stream with the base", vi: "Phần của dòng có base"}
+    unit: "%"
+    digits: 1
+  - key: k
+    label: {en: "Constant of both streams, in 0.00001 1/s", vi: "Hằng số của cả hai dòng, tính theo 0,00001 1/s"}
+    unit: ""
+    digits: 3
+say:
+  low:
+    en: "Nearly every molecule goes without the base."
+    vi: "Hầu như mọi phân tử đều đi theo dòng không có base."
+  both:
+    en: "Both streams run at the same time. Neither name is right for the whole flask."
+    vi: "Cả hai dòng cùng chảy một lúc. Không tên gọi nào đúng cho cả bình."
+  high:
+    en: "Nearly every molecule meets the base on its way."
+    vi: "Hầu như mọi phân tử đều gặp base trên đường đi."
+  none:
+    en: "Base changes nothing here. No stream with the base could be measured."
+    vi: "Ở đây base không làm thay đổi gì. Không đo được dòng nào có base."
+# From a second program with decimal numbers of thirty digits; the share is computed as 100 minus the part without the base.
+checks:
+  - in: {r: 3, l: -2}
+    out: {q: 0.010000000000, s: 16.6959578207, k: 0.2845000000, say: both}
+  - in: {r: 3, l: -1.3}
+    out: {q: 0.050118723363, s: 50.1119781878, k: 0.4750639360, say: both}
+  - in: {r: 3, l: 0}
+    out: {q: 1.000000000000, s: 95.2476438741, k: 4.9870000000, say: high}
+  - in: {r: 1, l: -3.8}
+    out: {q: 0.000158489319, s: 49.2855764104, k: 0.6881671432, say: both}
+  - in: {r: 2, l: -5}
+    out: {q: 0.000010000000, s: 1.2152654396, k: 0.1407100000, say: low}
+  - in: {r: 4, l: -1}
+    out: {q: 0.100000000000, s: 0.0000000000, k: 1010.0000000000, say: none}

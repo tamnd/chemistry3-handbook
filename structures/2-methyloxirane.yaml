@@ -1,0 +1,12 @@
+id: 2-methyloxirane
+name: 2-methyloxirane
+formula: C3H6O
+charge: 0
+smiles: "CC1CO1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.183, 0]
+    - [0.183, 0]
+    - [-0.683, 0.5]
+    - [-0.683, -0.5]

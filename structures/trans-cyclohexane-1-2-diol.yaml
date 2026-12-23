@@ -1,0 +1,16 @@
+id: trans-cyclohexane-1-2-diol
+name: (1R,2R)-cyclohexane-1,2-diol
+formula: C6H12O2
+charge: 0
+smiles: "O[C@@H]1CCCC[C@H]1O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.299, -1]
+    - [-0.433, -0.5]
+    - [0.433, -1]
+    - [1.299, -0.5]
+    - [1.299, 0.5]
+    - [0.433, 1]
+    - [-0.433, 0.5]
+    - [-1.299, 1]
