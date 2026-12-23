@@ -32,11 +32,11 @@ say:
     vi: "Bạn nhìn từ bên cạnh. Mạch carbon cong như móng ngựa, và oxygen ở phía bên kia của nguyên tử carbon so với bromine."
 # By hand: the bond C-Br is (1.913, 0.515, -0.057), and its length is 1.982. At 0 and 0 degrees the angle is acos(0.057/1.982) = 88.4, and at 90
 # and 0 it is acos(1.913/1.982) = 15.2. The bond climbs by asin(0.515/1.982) = 15.1 degrees and leaves the plane by atan(0.057/1.913) = 1.7, so at
-# -90 and 15 about 1.65 is left.
+# -90 and 15 about 1.65 is left. The long numbers come from the three coordinates with a Python program, which is not the model of the figure.
 checks:
   - in: {turn: 0, tilt: 0}
-    out: {angle: 88.35, say: side}
+    out: {angle: 88.3519542667, say: side}
   - in: {turn: 90, tilt: 0}
-    out: {angle: 15.16, say: between}
+    out: {angle: 15.1552009664, say: between}
   - in: {turn: -90, tilt: 15}
-    out: {angle: 1.65, say: along}
+    out: {angle: 1.6494235784, say: along}
