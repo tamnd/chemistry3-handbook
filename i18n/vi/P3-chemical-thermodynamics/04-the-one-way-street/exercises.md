@@ -92,7 +92,7 @@ Lấy nước của @lab:one-ice-and-water, và coi như không mất chút nhi�
 :::
 
 ::: exercise exr:one-hand-and-cup {level=2 kind=estimation}
-Bạn cầm một cốc có 200 g trà lạnh. Da tay bạn ở 33 °C, và trà ấm lên từ 10 °C đến 12 °C. Bao nhiêu entropy đã sinh ra? Trước hết hãy ước lượng xem nó gần 0,004, 0,4 hay 40 J/K hơn.
+Bạn cầm một cốc có 200 g trà lạnh. Da tay bạn ở 33 °C, và trà ấm lên từ 10 °C đến 12 °C. Bao nhiêu entropy đã sinh ra? Trước hết hãy ước lượng xem nó gần 0,004; 0,4 hay 40 J/K hơn.
 :::
 
 ::: exercise exr:one-real-stations {level=2 kind=data}

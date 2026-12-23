@@ -164,7 +164,7 @@ Trà nhận $200\times4{,}18\times2 = 1672$ J ở khoảng 284 K, nên nó đư�
 :::
 
 ::: answer exr:one-real-stations
-0,71, 0,50, 0,95 và 1,00 J/K. Sizewell B sinh ít nhất, nên nhà máy có hiệu suất cao nhất không phải lúc nào cũng là nhà máy sinh ít nhất.
+0,71; 0,50; 0,95 và 1,00 J/K. Sizewell B sinh ít nhất, nên nhà máy có hiệu suất cao nhất không phải lúc nào cũng là nhà máy sinh ít nhất.
 :::
 
 ::: solution exr:one-real-stations

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p3-04-freeze-below-zero from figs/P3/p3-04-freeze-below-zero.py, function three; fig:one-freeze-below-zero -->
-<metadata id="m3-figure">{"name": "p3-04-freeze-below-zero", "source": "figs/P3/p3-04-freeze-below-zero.py", "function": "three", "labels": ["fig:one-freeze-below-zero"], "sha256": "ca85543071a0aff25e9b5f4fc984d5e98b2f3cb3b9d5873bebd50a8fe90bd1fb", "kind": "graph", "sidecar": "7e376b0db3229f32a0012c63c53d5c5a0360e3abe76b405ae85dcfb00bd0fc98", "alt": "Three groups of bars for a bath of minus 10, 0 and plus 10 degrees. Water: minus 20.58, minus 22.00, minus 23.38 joules per kelvin. Bath: 21.39, 22.00, 22.57. Sums: 0.81, 0 and minus 0.80."}</metadata>
+<metadata id="m3-figure">{"name": "p3-04-freeze-below-zero", "source": "figs/P3/p3-04-freeze-below-zero.py", "function": "three", "labels": ["fig:one-freeze-below-zero"], "sha256": "ca85543071a0aff25e9b5f4fc984d5e98b2f3cb3b9d5873bebd50a8fe90bd1fb", "kind": "graph", "sidecar": "7f7c3b9531761cd4850c6cab8baf93f9e45c62b295cf6eee91d6e4d9afd6d83d", "alt": "Three groups of bars for a bath of minus 10, 0 and plus 10 degrees. Water: minus 20.58, minus 22.00, minus 23.38 joules per kelvin. Bath: 21.39, 22.00, 22.57. Sums: 0.81, 0 and minus 0.80."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

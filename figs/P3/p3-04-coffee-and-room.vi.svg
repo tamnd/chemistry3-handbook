@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.66pt" height="247.42pt" viewBox="0 0 366.66 247.42">
 <!-- figure p3-04-coffee-and-room from figs/P3/p3-04-coffee-and-room.py, function rows; fig:one-coffee-and-room -->
-<metadata id="m3-figure">{"name": "p3-04-coffee-and-room", "source": "figs/P3/p3-04-coffee-and-room.py", "function": "rows", "labels": ["fig:one-coffee-and-room"], "sha256": "6c1a1504b90d0811f11fa5cd26b73bf3f12492ea88a3707bdf466ecd35e44a92", "kind": "graph", "sidecar": "9f7eed1e5e57ad254c5718ed91bc99a0318ea7dca5db4ed2c7e11750137c883d", "alt": "Two rows of bars for a start at 80, 60, 40, 25, 20, 10, 5 and 0 degrees. Upper row: the coffee has minus 194.6 at 80 degrees and the room 213.9; the bars shrink to nothing at 20 degrees and change sides below. Lower row: the sum is 19.3, 8.9, 2.3, 0.15, 0, 0.62, 1.4 and 2.6 joules per kelvin, never below zero."}</metadata>
+<metadata id="m3-figure">{"name": "p3-04-coffee-and-room", "source": "figs/P3/p3-04-coffee-and-room.py", "function": "rows", "labels": ["fig:one-coffee-and-room"], "sha256": "6c1a1504b90d0811f11fa5cd26b73bf3f12492ea88a3707bdf466ecd35e44a92", "kind": "graph", "sidecar": "e13f80079575ea457e767c488b11410c5483b669fd5db1dd7ac3baeddac0d5f6", "alt": "Two rows of bars for a start at 80, 60, 40, 25, 20, 10, 5 and 0 degrees. Upper row: the coffee has minus 194.6 at 80 degrees and the room 213.9; the bars shrink to nothing at 20 degrees and change sides below. Lower row: the sum is 19.3, 8.9, 2.3, 0.15, 0, 0.62, 1.4 and 2.6 joules per kelvin, never below zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

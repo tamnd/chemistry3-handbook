@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure p3-04-check-sum-for-both from figs/P3/p3-04-check-sum-for-both.py, function table; fig:one-check-sum-for-both -->
-<metadata id="m3-figure">{"name": "p3-04-check-sum-for-both", "source": "figs/P3/p3-04-check-sum-for-both.py", "function": "table", "labels": ["fig:one-check-sum-for-both"], "sha256": "153629aadf437d49d3531dbf39be3d8e48db0aa903f00e158e5ef6d453d5be43", "kind": "drawing", "sidecar": "a10dd8e7d99ad35b0e60801195847afecf0b87a4333a1afbc68a54299838c489", "alt": "A table with the entropy of the system, of the room and the sum. Soup gets cold: minus 97, empty, plus 10. Ice melts in a room of 0 degrees: 22.0, minus 22.0, empty. Ice melts in a freezer of minus 10 degrees: 20.6, minus 21.4, minus 0.8. A gas streams into an empty flask: 5.8, 0, 5.8."}</metadata>
+<metadata id="m3-figure">{"name": "p3-04-check-sum-for-both", "source": "figs/P3/p3-04-check-sum-for-both.py", "function": "table", "labels": ["fig:one-check-sum-for-both"], "sha256": "153629aadf437d49d3531dbf39be3d8e48db0aa903f00e158e5ef6d453d5be43", "kind": "drawing", "sidecar": "0e5f0437104ded03ef8128961e8c1ff27369524e41cdaeb952ae58ae8b53668d", "alt": "A table with the entropy of the system, of the room and the sum. Soup gets cold: minus 97, empty, plus 10. Ice melts in a room of 0 degrees: 22.0, minus 22.0, empty. Ice melts in a freezer of minus 10 degrees: 20.6, minus 21.4, minus 0.8. A gas streams into an empty flask: 5.8, 0, 5.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
