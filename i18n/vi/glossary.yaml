@@ -1514,6 +1514,49 @@ entries:
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: saturated solution
+    vi: dung dịch bão hoà
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: solubility
+    vi: độ tan
+    home: P2
+    source: GDPT 2018
+  - en: common-ion effect
+    vi: hiệu ứng ion chung
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: saturation ratio
+    vi: tỉ số bão hoà
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: selective precipitation
+    vi: kết tủa chọn lọc
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stalactite
+    vi: nhũ đá
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stalagmite
+    vi: măng đá
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: gypsum
+    vi: thạch cao
+    home: P2
+    source: GDPT 2018
+  - en: titration curve
+    vi: đường cong chuẩn độ
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: half-reaction
     vi: nửa phản ứng
     home: P2
@@ -1556,46 +1599,16 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: Faraday constant
     vi: hằng số Faraday
-  - en: saturated solution
-    vi: dung dịch bão hoà
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
-  - en: solubility
-    vi: độ tan
-    home: P2
-    source: GDPT 2018
-  - en: common-ion effect
-    vi: hiệu ứng ion chung
+  - en: scatter
+    vi: độ phân tán
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
-  - en: saturation ratio
-    vi: tỉ số bão hoà
-    home: P2
-    source: choice of this project
-    note: No school or university textbook was opened for this term yet
-  - en: selective precipitation
-    vi: kết tủa chọn lọc
-    home: P2
-    source: choice of this project
-    note: No school or university textbook was opened for this term yet
-  - en: stalactite
-    vi: nhũ đá
-    home: P2
-    source: choice of this project
-    note: No school or university textbook was opened for this term yet
-  - en: stalagmite
-    vi: măng đá
-    home: P2
-    source: choice of this project
-    note: No school or university textbook was opened for this term yet
-  - en: gypsum
-    vi: thạch cao
-    home: P2
-    source: GDPT 2018
-  - en: titration curve
-    vi: đường cong chuẩn độ
+  - en: salinity
+    vi: độ muối
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
