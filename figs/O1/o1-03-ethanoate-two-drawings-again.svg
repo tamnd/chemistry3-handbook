@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure o1-03-ethanoate-two-drawings-again from figs/O1/o1-03-ethanoate-two-drawings-again.py, function ethanoate; fig:whe-ethanoate -->
-<metadata id="m3-figure">{"name": "o1-03-ethanoate-two-drawings-again", "source": "figs/O1/o1-03-ethanoate-two-drawings-again.py", "function": "ethanoate", "labels": ["fig:whe-ethanoate"], "sha256": "16d9ddb7c91c5fdd3b4fc6dad3adaff85357d81779806e68d852a768babe983a", "kind": "mechanism", "alt": "The ethanoate ion. First drawing: a double bond to the upper oxygen and a minus on the lower one, with two curved arrows. After a sign with two heads the second drawing with the double bond and the minus exchanged. On the right the ion with a full and a dashed line to each oxygen atom, a pale red spot on both, and one half of a minus at each."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-ethanoate-two-drawings-again", "source": "figs/O1/o1-03-ethanoate-two-drawings-again.py", "function": "ethanoate", "labels": ["fig:whe-ethanoate"], "sha256": "1900b43886f78025a5f1fd8b5f2c602ddc1323b72b4ffd28ce1bc5a6542787ca", "kind": "mechanism", "alt": "The ethanoate ion. First drawing: a double bond to the upper oxygen and a minus on the lower one, with two curved arrows. After a sign with two heads the second drawing with the double bond and the minus exchanged. On the right the ion with a full and a dashed line to each oxygen atom, a pale red spot on both, and one half of a minus at each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

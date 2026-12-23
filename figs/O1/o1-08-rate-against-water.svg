@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure o1-08-rate-against-water from figs/O1/o1-08-rate-against-water.py, function against_water; fig:sub-against-water -->
-<metadata id="m3-figure">{"name": "o1-08-rate-against-water", "source": "figs/O1/o1-08-rate-against-water.py", "function": "against_water", "labels": ["fig:sub-against-water"], "sha256": "3b7ecaf8d5b74aa898a2b60756ed6da24e9e0066ac48809a8022012827149f99", "kind": "graph", "alt": "The constant of the first order against the share of water, on an axis with powers of ten. Six points of 2-chloro-2-methylpropane rise from 0.00000171 per second at 10 percent water to 0.00129 at 60 percent. Two points of 2-bromo-2-methylpropane stand at 0 and 20 percent, and the second one lies 40 times higher than the chloride with the same water. Half-lives on the right side go from 113 hours to 9 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-rate-against-water", "source": "figs/O1/o1-08-rate-against-water.py", "function": "against_water", "labels": ["fig:sub-against-water"], "sha256": "597269c886147f2bfa2687288ded781001264e2100aeb79586001381f59abd04", "kind": "graph", "alt": "The constant of the first order against the share of water, on an axis with powers of ten. Six points of 2-chloro-2-methylpropane rise from 0.00000171 per second at 10 percent water to 0.00129 at 60 percent. Two points of 2-bromo-2-methylpropane stand at 0 and 20 percent, and the second one lies 40 times higher than the chloride with the same water. Half-lives on the right side go from 113 hours to 9 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

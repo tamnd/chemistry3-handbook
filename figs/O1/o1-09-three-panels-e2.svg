@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure o1-09-three-panels-e2 from figs/O1/o1-09-three-panels-e2.py, function three_panels; fig:eli-three-panels -->
-<metadata id="m3-figure">{"name": "o1-09-three-panels-e2", "source": "figs/O1/o1-09-three-panels-e2.py", "function": "three_panels", "labels": ["fig:eli-three-panels"], "sha256": "2574675ef186c1cc36ca9c591ac8a5597b064e3c4cddca9e93462fa8c76d7f60", "kind": "mechanism", "alt": "Three rows with the moments 1, 2 and 3. Arrows: ethoxide and 2-bromo-2-methylpropane with three curved arrows, then the state on top with dashed bonds, then ethanol, the alkene and bromide. Energy: one hill of 82 kJ/mol. Space: hydrogen stands above the left carbon atom with oxygen over it, and bromine stands below the right one, on the opposite side; in 3 the other groups lie flat around a double bond."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-three-panels-e2", "source": "figs/O1/o1-09-three-panels-e2.py", "function": "three_panels", "labels": ["fig:eli-three-panels"], "sha256": "9610db5120d8695f06eaa8140e8539622b3dd9ce8ee35de8dea3767bbb61dafc", "kind": "mechanism", "alt": "Three rows with the moments 1, 2 and 3. Arrows: ethoxide and 2-bromo-2-methylpropane with three curved arrows, then the state on top with dashed bonds, then ethanol, the alkene and bromide. Energy: one hill of 82 kJ/mol. Space: hydrogen stands above the left carbon atom with oxygen over it, and bromine stands below the right one, on the opposite side; in 3 the other groups lie flat around a double bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

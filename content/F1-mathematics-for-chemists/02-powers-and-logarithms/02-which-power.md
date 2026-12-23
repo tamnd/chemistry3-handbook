@@ -8,7 +8,7 @@ Suppose first that every round made *ten* pieces out of one. Then you would know
 
 But the machine doubles. You could go on by hand, 2, 4, 8, 16 and so on, until you pass a billion. There is a shorter way. On the ruler of powers of ten (@sec:lgs-second-ruler) a billion is 9 steps from 1. One doubling is 0.301 of a step. How often does 0.301 fit into 9?
 
-$$ \frac{9}{0.301} = 29.9 $$ {#eq:lgs-rounds}
+$$ \frac{9}{\qty{0.301}{}} = \qty{29.9}{} $$ {#eq:lgs-rounds}
 
 So 30 rounds are enough, as @fig:lgs-doublings shows. The answer agrees with a sheet of the National Human Genome Research Institute of the United States. It says that the process is repeated "as many as 30 or 40 times" and gives more than one billion copies [@genomepcr2020].
 
@@ -83,7 +83,7 @@ With @eq:lgs-power the sum of the thirty rounds takes one line. We want $2^n = 1
 ::: example ex:lgs-by-hand (Numbers with powers, by hand)
 *From the number to the logarithm.* What is $\log_{10}$ of $\const[4]{N_A}$, without the unit? Split the number into its two factors and use @eq:lgs-product:
 <!-- chb:allow U008 the number is taken apart by hand here -->
-$$ \log_{10}(6.022 \times 10^{23}) = \log_{10} 6.022 + 23 = 0.78 + 23 = 23.78. $$
+$$ \log_{10}(\qty{6.022}{} \times 10^{23}) = \log_{10} \qty{6.022}{} + 23 = \qty{0.78}{} + 23 = \qty{23.78}{}. $$
 
 *From the logarithm to the number.* The logarithm of a number is $-3.30$. What is the number? Go down to the next whole number, $-4$, and see what is missing: $-3.30 = -4 + 0.70$. The place 0.70 belongs to 5. So the number is $5.0 \times 10^{-4}$.
 

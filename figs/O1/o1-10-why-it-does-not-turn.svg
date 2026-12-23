@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.95pt" height="219.67pt" viewBox="0 0 371.95 219.67">
 <!-- figure o1-10-why-it-does-not-turn from figs/O1/o1-10-why-it-does-not-turn.py, function turn; fig:alk-why-flat -->
-<metadata id="m3-figure">{"name": "o1-10-why-it-does-not-turn", "source": "figs/O1/o1-10-why-it-does-not-turn.py", "function": "turn", "labels": ["fig:alk-why-flat"], "sha256": "7af09d4d5503f7cdbbc4e2788742dbe8a70f6d6254c31e323c06ed6044d9a28b", "kind": "energy-profile", "alt": "Energy against the angle by which one end is turned, from 0 to 180 degrees. The curve of ethene goes up to 272 kilojoules per mole at 90 degrees and down again. The curve of ethane has three low waves of 12.5. Small pictures above ethene show the two halves of the cloud: side by side at 0 and 180 degrees, and crossed at 90 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-why-it-does-not-turn", "source": "figs/O1/o1-10-why-it-does-not-turn.py", "function": "turn", "labels": ["fig:alk-why-flat"], "sha256": "11a7e0969fbbd980bd460de49210da9331d5c9cca1e77c2bfd9ee0637ce1bc88", "kind": "energy-profile", "alt": "Energy against the angle by which one end is turned, from 0 to 180 degrees. The curve of ethene goes up to 272 kilojoules per mole at 90 degrees and down again. The curve of ethane has three low waves of 12.5. Small pictures above ethene show the two halves of the cloud: side by side at 0 and 180 degrees, and crossed at 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

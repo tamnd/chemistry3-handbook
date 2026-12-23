@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure e1-10-why-not-below-five-degrees from figs/E1/e1-10-why-not-below-five-degrees.py, function limits; fig:glu-why-not-below-five-degrees -->
-<metadata id="m3-figure">{"name": "e1-10-why-not-below-five-degrees", "source": "figs/E1/e1-10-why-not-below-five-degrees.py", "function": "limits", "labels": ["fig:glu-why-not-below-five-degrees"], "sha256": "115b8e03a25ac77fa6feffbef38dece86d3da3c9ac709f9504d7133821c46dba", "kind": "graph", "alt": "Three bars over a scale of temperature from 0 to 30 degrees Celsius. In each bar the left part is white with round grey balls and gaps, and the right part is a filled film. The border stands at 5 degrees for a soft binder, at 18 degrees for a harder one, and at 8 degrees for the harder one with a helper."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-why-not-below-five-degrees", "source": "figs/E1/e1-10-why-not-below-five-degrees.py", "function": "limits", "labels": ["fig:glu-why-not-below-five-degrees"], "sha256": "60f1d9e856b63347e0ea61fe0e01aec8c6510a858a8596f4aeee690077588db9", "kind": "graph", "alt": "Three bars over a scale of temperature from 0 to 30 degrees Celsius. In each bar the left part is white with round grey balls and gaps, and the right part is a filled film. The border stands at 5 degrees for a soft binder, at 18 degrees for a harder one, and at 8 degrees for the harder one with a helper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

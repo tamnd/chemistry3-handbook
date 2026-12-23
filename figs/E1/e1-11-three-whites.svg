@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure e1-11-three-whites from figs/E1/e1-11-three-whites.py, function whites; fig:led-three-whites -->
-<metadata id="m3-figure">{"name": "e1-11-three-whites", "source": "figs/E1/e1-11-three-whites.py", "function": "whites", "labels": ["fig:led-three-whites"], "sha256": "d8c84c15ac6429c8e161a3438a04cc758a6eb0c62e97c14958c89479378b1cf5", "kind": "spectrum", "alt": "Three bands of colour from 400 to 700 nanometres. Daylight: bright all the way from blue to red. A lamp: a bright blue line, a dark place, then a wide band from green to red. A screen: three separate bright places, blue, green and red."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-three-whites", "source": "figs/E1/e1-11-three-whites.py", "function": "whites", "labels": ["fig:led-three-whites"], "sha256": "f062c38e86185347a709c704e233762c3efdab6807933e616a35013b42e64a37", "kind": "spectrum", "alt": "Three bands of colour from 400 to 700 nanometres. Daylight: bright all the way from blue to red. A lamp: a bright blue line, a dark place, then a wide band from green to red. A screen: three separate bright places, blue, green and red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

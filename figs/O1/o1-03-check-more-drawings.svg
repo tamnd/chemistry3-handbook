@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="116.72pt" viewBox="0 0 386.72 116.72">
 <!-- figure o1-03-check-more-drawings from figs/O1/o1-03-check-more-drawings.py, function more; fig:whe-check-drawings -->
-<metadata id="m3-figure">{"name": "o1-03-check-more-drawings", "source": "figs/O1/o1-03-check-more-drawings.py", "function": "more", "labels": ["fig:whe-check-drawings"], "sha256": "fdd131f60ab5724dcababeb2e3be6fb30c5c91d6540c030ff54ce2c601e03b45", "kind": "structure", "alt": "Three Lewis structures of ions. A: methanoate, a hydrogen on carbon, a double bond to one oxygen and a minus on the other. B: ethenolate, CH2=CH-O with a minus on oxygen. C: nitrate, a plus on nitrogen, a double bond to one oxygen and a minus on each of the two others."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-check-more-drawings", "source": "figs/O1/o1-03-check-more-drawings.py", "function": "more", "labels": ["fig:whe-check-drawings"], "sha256": "5011552d9d25344f6f37cec91a766c3b8c84a083142e7f1f2011dc50b04b2de5", "kind": "structure", "alt": "Three Lewis structures of ions. A: methanoate, a hydrogen on carbon, a double bond to one oxygen and a minus on the other. B: ethenolate, CH2=CH-O with a minus on oxygen. C: nitrate, a plus on nitrogen, a double bond to one oxygen and a minus on each of the two others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
