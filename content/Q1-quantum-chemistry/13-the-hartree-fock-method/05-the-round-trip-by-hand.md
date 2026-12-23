@@ -37,7 +37,7 @@ Then $k = 6.65$, $c_1 = 0.929$ and $c_2 = 0.140$. An electron without a partner 
 $$ F_{11} = -2.6527 + 1.1287 + 0.1135 + 0.0202 = -1.3903 $$
 $$ F_{22} = -1.7318 + 0.0151 + 0.0809 + 0.8929 = -0.7428 $$
 $$ F_{12} = -1.3472 + 0.3776 + 0.0061 - 0.0096 = -0.9731 $$
-The place at the helium has lost half of its depth, because both electrons are there. The energy of this cloud is −4.1416 $E_\mathrm{h}$. The new level is −1.5044, with $k = 2.58$. The cloud flows back to the hydrogen: $P$ is 1.3342, 0.5166 and 0.2000.
+The place at the helium has lost half of its depth, because both electrons are there. The energy of this cloud is −4.1417 $E_\mathrm{h}$. The new level is −1.5044, with $k = 2.58$. The cloud flows back to the hydrogen: $P$ is 1.3342, 0.5166 and 0.2000.
 
 You can follow the whole of round 2 in @fig:scf-round-one.
 
@@ -46,10 +46,12 @@ You can follow the whole of round 2 in @fig:scf-round-one.
 | Round | Electrons at He, at the start | $E_\mathrm{el}$ | with the nuclei | $\varepsilon$ | $k$ |
 | --- | --- | --- | --- | --- | --- |
 | 1 | no push | | | −2.6740 | 6.65 |
-| 2 | 1.844 | −4.1416 | −2.7748 | −1.5044 | 2.583 |
+| 2 | 1.844 | −4.1417 | −2.7748 | −1.5045 | 2.583 |
 | 3 | 1.567 | −4.2263 | −2.8595 | −1.5880 | 2.396 |
 | 4 | 1.533 | −4.2274 | −2.8605 | −1.5966 | 2.382 |
-| 5 | 1.530 | −4.2273 | −2.8605 | −1.5973 | 2.381 |
+| 5 | 1.530 | −4.2274 | −2.8605 | −1.5973 | 2.381 |
+
+The table comes from the program of @sec:scf-program, which keeps all its figures. On a page where you round each line, the last figure of a number can differ by one or two, as the level of round 2 does.
 
 *The nuclei.* Their push is $2/1.4632 = 1.3669$ $E_\mathrm{h}$, and it is the same in each round.
 

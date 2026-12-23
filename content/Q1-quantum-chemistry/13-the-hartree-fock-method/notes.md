@@ -12,7 +12,7 @@ In 1951 Roothaan and Hall replaced the tables of numbers by mixtures of given fu
 
 The search for $\ce{HeH+}$ in the sky took decades. The ion was made in the laboratory in 1925. The line at 149.1 micrometres lies in a region where the air takes up the light, so the instrument flew in an aeroplane. We read the abstract of the paper of 2019 [@gusten2019]. It names the nebula NGC 7027.
 
-The numbers of this chapter come from three places. The cards and the rounds come from programs of our own. The large calculations were done with the free program PySCF, version 2.15.1. The measured numbers have their source beside them. @ex:scf-one-of-each was checked on a grid.
+The numbers of this chapter come from three places. The cards and the rounds come from programs of our own. The choice of the example does not: $\ce{HeH+}$ at 1.4632 bohr with $\zeta$ = 2.0925 and 1.24 is the worked example of the textbook *Modern Quantum Chemistry* of Szabo and Ostlund. We know this from others, we did not open the book, and we did not compare our numbers with its numbers. The large calculations were done with the free program PySCF, version 2.15.1. The measured numbers have their source beside them. @ex:scf-one-of-each was checked on a grid.
 
 ## One open question
 

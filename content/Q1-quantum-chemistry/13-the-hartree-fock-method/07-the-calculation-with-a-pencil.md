@@ -59,4 +59,4 @@ Your last figure may differ by a few units. If a number differs in the second de
 
 **The second start.** The first page has $F_{11} = -1.3455$ and $\varepsilon \approx -1.438$, and the second page the energy −2.856. After two rounds from no push you were at −2.775. So a better guess saves you one round.
 
-**What this lab leaves out.** You used the distance 1.4632 bohr and did not look for the best one. You used one function at each atom. And you have the average cloud in each number. How far you are from the truth you know from @sec:scf-never: 0.117 $E_\mathrm{h}$.
+**What this lab leaves out.** You used the distance 1.4632 bohr and did not look for the best one. You used one function at each atom. And you have the average cloud in each number. How far you are from the truth you know from @sec:scf-never: about 0.12 $E_\mathrm{h}$.

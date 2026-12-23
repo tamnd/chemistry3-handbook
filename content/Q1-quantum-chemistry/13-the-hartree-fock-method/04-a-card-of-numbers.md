@@ -20,7 +20,7 @@ Our set is one of the smallest. Each atom gets one function, and each function i
 
 And for another $\zeta$? Make the function narrower by the factor $\zeta$, and each bell gets narrower by the same factor. So each exponent is multiplied by $\zeta^2$, and the weights stay. One fit serves for all atoms.
 
-In a molecule the best $\zeta$ is a little larger than in the single atom, because the bond pulls the cloud together. For hydrogen in molecules people take $\zeta$ = 1.24 in place of 1. For our helium we take the 1.6875 of Chapter 8, also times 1.24, which is 2.0925. Remember this choice. It is one of two places where we chose a number and could have chosen another one.
+In a molecule the best $\zeta$ is a little larger than in the single atom, because the bond pulls the cloud together. For hydrogen in molecules people take $\zeta$ = 1.24 in place of 1. For our helium we take the 1.6875 of Chapter 8, also times 1.24, which is 2.0925. Remember this choice. It is one of two places where we chose a number and could have chosen another one. The choice is not our own idea. This ion, with these two numbers and three bells for each function, is the well-known worked example in the textbook *Modern Quantum Chemistry* of Attila Szabo and Neil Ostlund. We did not open the book, and we computed all numbers of the example anew.
 
 ## Sixteen pushes, six numbers {#sec:scf-six-numbers}
 
@@ -65,9 +65,9 @@ $$ H_{11} = 2.1643 - 4.1398 - 0.6772 = -2.6527 $$
 $$ H_{12} = 0.1670 - 1.1029 - 0.4113 = -1.3472 $$
 
 *At the hydrogen.*
-$$ H_{22} = 0.7600 - 1.2266 - 1.2653 = -1.7318 $$
+$$ H_{22} = 0.7600 - 1.2266 - 1.2652 = -1.7318 $$
 
-*Check.* The last line has a surprise. The pull of the helium nucleus on an electron at the *hydrogen*, −1.2653, is larger than the pull of its own proton, −1.2266. The helium is farther away, but it has twice the charge. So even a single electron would sit lower at the helium: $H_{11}$ is the lowest of the three.
+*Check.* The last line has a surprise. The pull of the helium nucleus on an electron at the *hydrogen*, −1.2652, is larger than the pull of its own proton, −1.2266. The helium is farther away, but it has twice the charge. So even a single electron would sit lower at the helium: $H_{11}$ is the lowest of the three.
 :::
 
 The card of $\ce{H2}$ is shorter. The two atoms are equal, so 1 and 2 can change places as well, and the six pushes become four (@fig:scf-card-of-h2).

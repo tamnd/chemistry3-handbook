@@ -2,7 +2,7 @@
 # The still picture is figs/Q1/q1-13-walk-the-circle.py.
 inputs:
   - key: start
-    label: {en: "Electrons at the helium at the start", vi: "Số electron ở heli lúc bắt đầu"}
+    label: {en: "Electrons at the helium at the start", vi: "Số electron ở helium lúc bắt đầu"}
     min: 0
     max: 2
     step: 0.1
@@ -15,7 +15,7 @@ inputs:
     start: 0
 readout:
   - key: at
-    label: {en: "Electrons at the helium now", vi: "Số electron ở heli lúc này"}
+    label: {en: "Electrons at the helium now", vi: "Số electron ở helium lúc này"}
     digits: 4
   - key: energy
     label: {en: "Energy with the nuclei, in <var>E</var><sub>h</sub>", vi: "Năng lượng kể cả hạt nhân, theo <var>E</var><sub>h</sub>"}

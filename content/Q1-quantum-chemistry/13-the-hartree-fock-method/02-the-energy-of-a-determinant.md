@@ -31,7 +31,7 @@ Test it with one orbital. The second sum has a single term, $2J_{11} - K_{11} = 
 What do $J$ and $K$ look like? Both are the push between two clouds of charge. For $J_{12}$ these are the two clouds that you know. For $K_{12}$ take the *product* of the two orbitals, a cloud with plus and minus parts, and let it push itself. Where one of the orbitals is small, the product is small too. Therefore $K$ is large only for orbitals that share the same room (@fig:scf-coulomb-and-exchange).
 
 ::: figure fig:scf-coulomb-and-exchange {fig=q1-13-coulomb-and-exchange width=1}
-The two kinds of push for the 1s and the 2s orbital of beryllium, from simple functions of one exponent each. Top: the two clouds lie in different places and push with $J_{12}$. Bottom: the product of the two orbitals is small everywhere, and its push on itself, $K_{12}$, is about twenty times smaller.
+The two kinds of push for the 1s and the 2s orbital of beryllium, from simple functions of one exponent each. Top: the two clouds lie in different places and push with $J_{12}$. Bottom: the product of the two orbitals is small everywhere, and its push on itself, $K_{12}$, is about twenty times smaller. With the right functions of the atom the two numbers are 0.481 and 0.025 $E_\mathrm{h}$.
 :::
 
 ::: example ex:scf-three-atoms (Helium, lithium, beryllium)
@@ -46,7 +46,7 @@ $$ -8.8863 - 0.8274 + 1.6499 + 0.6454 - 0.0143 = -7.4327 $$
 *Beryllium, four electrons.* $h_1 = -7.9421$, $h_2 = -1.5890$, $J_{11} = 2.2730$, $J_{22} = 0.3432$, $J_{12} = 0.4809$, $K_{12} = 0.0254$.
 $$ -15.8842 - 3.1779 + 2.2730 + 0.3432 + 1.9236 - 0.0507 = -14.5730 $$
 
-*Check.* The measured energies, from all ionization energies of each atom, are −2.9034, −7.4780 and −14.6684 [@kramida2024]. The sums miss about one percent for helium and less for the others, and they lie above the measured values.
+*Check.* The measured energies, from all ionization energies of each atom, are −2.9034, −7.4780 and −14.6684 [@kramida2024]. The sums miss 1.4 percent for helium and less for the others, and they lie above the measured values.
 :::
 
 ::: figure fig:scf-helium-lithium-beryllium {fig=q1-13-helium-lithium-beryllium-sums width=1}

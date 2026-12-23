@@ -85,7 +85,7 @@ A program for real molecules has the same circle. What it adds is work. It compu
 
 ## What it never gives {#sec:scf-never}
 
-Take more and more functions. The energy goes down each time, because a larger set can do all that the smaller one can. It goes down more and more slowly, and then it stops, and it stops *above* the true energy (@fig:scf-never-gives).
+Take more and more functions. The energy goes down, because a set to which you *add* functions can do all that it did before, and in practice a larger set of another kind does better too. It goes down more and more slowly, and then it stops, and it stops *above* the true energy (@fig:scf-never-gives).
 
 ::: figure fig:scf-never-gives {fig=q1-13-what-it-never-gives width=1}
 Hydrogen at 1.4 bohr with sets of growing size. Blue: one determinant. Purple: all arrangements of the two electrons in the same functions. Dashed: the exact energy, −1.1745 $E_\mathrm{h}$. The blue points come to rest 0.041 $E_\mathrm{h}$ too high.

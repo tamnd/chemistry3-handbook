@@ -93,7 +93,7 @@ Would you have found a mistake like 0.5697 turned into 0.5679? No rule finds thi
 
 *(b)* $F_{11} = -1.5444$, $F_{12} = -1.1145$, $F_{22} = -0.8935$. The energy of the first cloud is −4.0480. The level is −1.6966 and $k = 2.297$.
 
-*(c)* The new cloud has $P$ = 1.2642, 0.5504 and 0.2396, and the energy −4.2271. The end with this card is −4.2274, so you are 0.0003 away after a single round. The start is much better than "no push", because it is a cloud at all. And no cloud of one orbital from these two functions can lie below the end: that is the principle of Chapter 7.
+*(c)* The new cloud has $P$ = 1.2642, 0.5504 and 0.2396, and the energy −4.2271. The end with this card is −4.2274, so you are 0.0002 away after a single round. The start is much better than "no push", because it is a cloud at all. And no cloud of one orbital from these two functions can lie below the end: that is the principle of Chapter 7.
 :::
 
 ::: solution exr:scf-hydrogen-at-two-bohr

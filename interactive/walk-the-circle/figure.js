@@ -53,7 +53,7 @@ chbFigure("walk-the-circle", (function () {
       });
       out.push(text("lab", 90, 30, vi ? "đám mây lúc này" : "the cloud now"));
       // the electrons at the helium
-      out.push(text("lab", 186, 14, vi ? "electron ở heli" : "electrons at the helium", "start"));
+      out.push(text("lab", 186, 14, vi ? "electron ở helium" : "electrons at the helium", "start"));
       [0, 1, 2].forEach(function (n) { out.push(line("grid", X(0), up(n), X(8), up(n)), text("num", X(0) - 8, up(n) + 4, String(n), "end")); });
       out.push(line("", X(0), up(END_N), X(8), up(END_N), ' stroke-width="1" stroke-dasharray="4 4" ' + ink("stroke", BOTH)));
       // the energy
