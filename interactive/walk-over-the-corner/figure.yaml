@@ -1,0 +1,46 @@
+# S15, chapter 7. 50 mL of vinegar of 5 percent, and more and more soda: grams of CO2, and what is left in the cup. A sum, not a measurement.
+# The still picture is figs/S15/s15-07-walk-over-the-corner.py.
+inputs:
+  - key: s
+    label: {en: "Soda", vi: "Soda"}
+    unit: "g"
+    min: 0
+    max: 5
+    step: 0.01
+    start: 1
+readout:
+  - key: gas
+    label: {en: "CO₂ that forms", vi: "CO₂ sinh ra"}
+    unit: "g"
+    digits: 2
+  - key: acid
+    label: {en: "Acid left over", vi: "Acid còn dư"}
+    unit: "mol"
+    digits: 4
+  - key: soda
+    label: {en: "Soda left over", vi: "Soda còn dư"}
+    unit: "mol"
+    digits: 4
+say:
+  none:
+    en: "No soda is in the cup, so no gas forms. All of the acid is still there."
+    vi: "Trong cốc chưa có soda nên không có khí sinh ra. Toàn bộ acid vẫn còn."
+  up:
+    en: "The soda runs out, and acid is left over. A little more soda gives more gas."
+    vi: "Soda hết trước, acid còn dư. Thêm một ít soda thì có thêm khí."
+  corner:
+    en: "This is the corner. Both run out together, and nothing is left over."
+    vi: "Đây là chỗ gãy của đường. Cả hai cùng hết, không còn dư chất nào."
+  flat:
+    en: "The acid runs out, and soda is left over. More soda gives no more gas."
+    vi: "Acid hết trước, soda còn dư. Thêm soda cũng không có thêm khí."
+# By hand: 50.2 g x 0.05 / 60.052 g/mol = 0.0417971 mol of acid. 2 g / 84.008 g/mol = 0.0238073 mol of soda, x 44.01 g/mol = 1.047757 g of CO2.
+checks:
+  - in: {s: 0}
+    out: {gas: 0, acid: 0.04179710917, soda: 0, say: none}
+  - in: {s: 2}
+    out: {gas: 1.047757356, acid: 0.01798985272, soda: 0, say: up}
+  - in: {s: 3.51}
+    out: {gas: 1.838814161, acid: 1.53740992e-05, soda: 0, say: corner}
+  - in: {s: 5}
+    out: {gas: 1.839490775, acid: 0, soda: 0.01772103196, say: flat}

@@ -75,7 +75,7 @@ Vậy ngẫu nhiên không phải là lời giải thích tốt, mà cũng chưa
 
 **Làm sao tìm ra được?** Không phải với bảng này. Nó đã làm ta tò mò, nên nó không thể kiêm luôn vai người phân xử. Phải có người lấy các điểm mới, ghi giờ của mỗi lần phân tích, và xáo các điểm trước khi làm. Và họ phải nói trước là sẽ nhìn vào hình nào, chỉ một hình thôi. Bạn chờ đợi thấy gì trong hình ấy nếu nguyên nhân là thời gian, và thấy gì nếu nguyên nhân là vị trí?
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Hãy nhìn riêng vòng thứ nhất. Các kết quả ở điểm 1 có cao hơn các kết quả ở điểm 10 không? Còn trong vòng thứ hai? Điều đó gợi ý gì, và vì sao bây giờ bạn phải đếm chín lần nhìn chứ không phải bảy?
 - Bỏ cặp có con số 0,082 lẻ loi ra. Trung bình thay đổi thế nào, và số đếm các dấu thay đổi thế nào? Cái nào trong hai cái cảm thấy một kết quả lạ rõ hơn?
