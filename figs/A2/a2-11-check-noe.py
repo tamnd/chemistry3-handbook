@@ -18,6 +18,12 @@ def pairs(c):
     _, right = sorted((i for i in (2, 3, 8, 9) if ring_h[i][1] > methyl[1]), key=lambda i: ring_h[i][0])
     a, b = sorted((i for i in (2, 3, 8, 9) if ring_h[i][1] < methyl[1]), key=lambda i: ring_h[i][0])
     for p, q, t, bend, away in ((ring_h[a], ring_h[b], "P", -0.35, (0, -0.32)), (methyl, ring_h[a], "Q", -0.25, (-0.25, -0.22)),
-                                (ring_h[right], ring_h[5], "R", 0.2, (0.1, 0.33)), (methyl, ring_h[5], "S", 3.1, (0, 0.33))):
+                                (ring_h[right], ring_h[5], "R", -0.3, (-0.02, -0.36))):
         m = between(c, p, q, colour=NOE, bend=bend, short=0.32, width=1.9)
         words(c, m[0] + away[0], m[1] + away[1], t, colour=NOE)
+    p, q, t = methyl, ring_h[5], np.linspace(0, 1, 90)[:, None]
+    up = (1 - t) ** 3 * p + 3 * t * (1 - t) ** 2 * (p + (0, 4.5)) + 3 * t ** 2 * (1 - t) * (q + (0.35, 3.6)) + t ** 3 * q
+    up = up[(np.hypot(*(up - p).T) > 0.32) & (np.hypot(*(up - q).T) > 0.32)]
+    c.path(up, color=NOE, width=1.9, dash="dotted", arrow="<->")
+    m = max(up, key=lambda z: z[1])
+    words(c, m[0], m[1] + 0.33, "S", colour=NOE)
