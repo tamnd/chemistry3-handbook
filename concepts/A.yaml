@@ -230,7 +230,7 @@
   term:
     en: Beer-Lambert law
     vi: định luật Beer-Lambert
-  home: A1/10-colour-and-concentration
+  home: A1/10-colour-and-concentration/01-what-is-it-twice-of
   prerequisites: [amount-concentration]
 - id: transmittance
   term:
@@ -238,13 +238,13 @@
     vi: độ truyền qua
   forms:
     en: [transmittances]
-  home: A1/10-colour-and-concentration
+  home: A1/10-colour-and-concentration/01-what-is-it-twice-of
   prerequisites: [absorbance]
 - id: stray-light
   term:
     en: stray light
     vi: ánh sáng lạc
-  home: A1/10-colour-and-concentration
+  home: A1/10-colour-and-concentration/05-when-the-line-bends
   prerequisites: [absorbance]
 - id: calibration-line
   term:
