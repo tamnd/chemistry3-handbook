@@ -70,8 +70,8 @@ def three_views(see, do, symbols):
             "one lone pair between three of them.")
 def domains_counted(a, b, d):
     six, axis = pushed()
-    for c, words, places, lone, turn, tilt in ((a, "5 pairs: 2 bonds, 3 lone pairs", POLES, BELT, 20, 14), (b, "6 pairs: 4 bonds, 2 lone pairs", CROSS, POLES, 28, 18),
-                                               (d, "7 pairs: 6 bonds, 1 lone pair", six, [axis], -20, 14)):
+    for c, words, places, lone, turn, tilt in ((a, "5 pairs: 2 bonds, 3 lone", POLES, BELT, 20, 14), (b, "6 pairs: 4 bonds, 2 lone", CROSS, POLES, 28, 18),
+                                               (d, "7 pairs: 6 bonds, 1 lone", six, [axis], -20, 14)):
         c.view(-2.1, 2.1, -2.6, 2.2)
         shape(c, (0, 0), places, ["F"] * len(places), lone, turn=turn, tilt=tilt, scale=1.15)
         c.caption = words

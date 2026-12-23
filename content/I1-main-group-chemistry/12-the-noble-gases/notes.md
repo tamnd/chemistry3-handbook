@@ -21,7 +21,7 @@ The second is the d orbital. Many of us learned it in school, and a paper from 2
 
 The third is the gas in a cage. A class can play it: one person stands in a ring of others who do not touch, and then in a ring that holds hands with the one in the middle. Which one is a compound?
 
-The milestone @lab:nob-bartlett-bet needs an hour and paper. Let groups write their verdict on a card and turn all cards at the same time. Keep the three cards that say "krypton", for they lead to the best talk. Nobody has tested the page with a class yet, and we would like to hear how it went.
+The milestone @lab:nob-bartlett-bet needs an hour and paper. Let groups write their verdict on a card and turn all cards at the same time. Keep the cards that say "krypton", for they lead to the best talk. Nobody has tested the page with a class yet, and we would like to hear how it went.
 
 There is no experiment with a compound of this chapter, not even as a film to copy. If a learner asks how one makes them, the honest answer is that this belongs to a few laboratories, and that the numbers are the part for everybody.
 :::

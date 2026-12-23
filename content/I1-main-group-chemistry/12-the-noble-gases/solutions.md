@@ -35,7 +35,7 @@ title: Solutions
 ::: answer chk:gases-with-a-job
 1. Carbon dioxide comes back: a plant can build it in. Argon stays in the air. Helium leaves the Earth in the end.
 2. Argon-36 and argon-38. No potassium decays into them, so they were there from the beginning.
-3. Krypton atoms are much heavier than the molecules of the air, so they are slower and carry heat more slowly. And krypton does not react with the metal and the glass of the window.
+3. Krypton atoms are much heavier than the molecules of the air, so they are slower and carry heat more slowly. And krypton comes as single atoms. They carry only the energy of their flight, while the molecules of the air also turn and carry that energy too.
 4. The harm does not come from the electrons of radon but from its nucleus. It decays, and what is left is solid, stays in the lung and decays further.
 :::
 
@@ -54,7 +54,7 @@ Iodine brings 7, two chlorine atoms add 2, and the charge adds 1. That is 10 aga
 :::
 
 ::: answer exr:nob-which-lamp
-Krypton. Helium has a line near 587 too, but its other strong lines, at 668, 502 and 447 nm, are missing, and the green line at 557 is not a line of helium.
+Krypton. Helium has a line near 587 too, but its other strong lines, at 668 and 502 nm, are missing, and the green line at 557 is not a line of helium.
 :::
 
 ::: solution exr:nob-which-lamp
@@ -132,7 +132,7 @@ The belt has more room than the poles. So the lone pairs and the bond to oxygen,
 :::
 
 ::: answer exr:nob-does-it-exist
-$\ce{RnF2}$ −228, $\ce{KrF2}$ +60, $\ce{KrCl2}$ +177 and $\ce{ArF2}$ +158 kJ/mol. Only the first one lies below its elements. Radon and krypton with chlorine are guesses. $\ce{KrF2}$ has been made.
+$\ce{RnF2}$ −228, $\ce{KrF2}$ +60, $\ce{KrCl2}$ +177 and $\ce{ArF2}$ +158 kJ/mol. Only the first one lies below its elements. Only the 49 of $\ce{KrF2}$ comes from a measurement. Behind the others stand a line through two points, a loan and an argument. $\ce{KrF2}$ has been made.
 :::
 
 ::: solution exr:nob-does-it-exist
@@ -153,7 +153,7 @@ Write $L = K/r - Kb/r^2$ and take the derivative of each part. For the second qu
 :::
 
 ::: answer exr:nob-bet-with-sizes
-$\dfrac{\mathrm{d}L}{\mathrm{d}r} = -\dfrac{K}{r^2}\left(1 - \dfrac{2b}{r}\right)$, which is −1.15 kJ/mol for each picometre at 420 pm. For 21 pm that is 24. The distance would have to grow to about 656 pm.
+$\dfrac{\mathrm{d}L}{\mathrm{d}r} = -\dfrac{K}{r^2}\left(1 - \dfrac{2b}{r}\right)$, which is −1.15 kJ/mol for each picometre at 420 pm. For 21 pm that is 24. The distance would have to grow to about 657 pm.
 :::
 
 ::: solution exr:nob-bet-with-sizes
@@ -163,7 +163,7 @@ Times 21 it gives 24. The full formula gave 23, since the slope becomes flatter 
 
 The bet on krypton with the same distance as oxygen is worse by its electron, 186.2. The bet on xenon is worse by 5.8 and by the loss of the lattice. So the loss may be 180.4, and the lattice may fall to $530.5 - 180.4 = 350.1$. Solve
 $$ \frac{242760}{r}\left(1 - \frac{34.5}{r}\right) = 350.1. $$
-By trying, or with the formula for squares, $r = \qty{656}{pm}$. That is 56 percent more than 420. No single electron less makes an ion so much larger. So the unknown sizes cannot turn the verdict, and this is worth more than a good guess for one size.
+By trying, or with the formula for squares, $r = \qty{657}{pm}$. That is 56 percent more than 420. The step from one ion with a single charge to another does not change the distance by so much. So the unknown sizes cannot turn the verdict, and this is worth more than a good guess for one size.
 :::
 
 ::: hint exr:nob-fastest-atom
@@ -179,7 +179,7 @@ With $x = 5.0$ the share is $7.8 \times 10^{-11}$, with 4.95 it is $1.3 \times 1
 
 Helium: $\sqrt{2RT/M} = \sqrt{2 \times 8.314 \times 1000/0.004003} = \qty{2038}{m/s}$, times 4.98 is 10.2 km/s. Argon has $\qty{645}{m/s}$ and 3.2 km/s.
 
-At 11.2 km/s $x$ is 5.49, and the share is $5 \times 10^{-13}$. At 12.2 km/s $x$ is 5.98 and the share $2 \times 10^{-15}$. The exponent has the square of the speed, so the end of the curve falls faster and faster. For argon $x$ at 11.2 km/s is 17.3, and $x^2$ is 301. No crowd of atoms is large enough for that.
+At 11.2 km/s $x$ is 5.50, and the share is $5 \times 10^{-13}$. At 12.2 km/s $x$ is 5.99 and the share $2 \times 10^{-15}$. The exponent has the square of the speed, so the end of the curve falls faster and faster. For argon $x$ at 11.2 km/s is 17.4, and $x^2$ is 301. No crowd of atoms is large enough for that.
 :::
 
 ::: hint exr:nob-age-of-a-rock

@@ -26,7 +26,7 @@ A small piece of the spectrum, in the yellow. Sodium has two lines here, helium 
 
 Look at @fig:nob-helium-in-the-sun and ask what you would have said in 1868. Is a shift of 1.4 nm a new element, or a bad instrument? The two sodium lines are 0.6 nm apart, and everybody could see them as two. So the instrument could tell the difference, and the line was real.
 
-Next came cold. Air can be made liquid, and a liquid mixture can be boiled apart. In 1898 Ramsay and Morris Travers found three gases more in what liquid air left behind: krypton, neon and xenon. Radon followed in 1900. It comes from radium, and it is radioactive [@pubchemelements2026].
+Next came cold. Air can be made liquid, and a liquid mixture can be boiled apart. In 1898 Ramsay and Morris Travers found three gases more by boiling liquid air and liquid argon apart: krypton, neon and xenon. Radon followed in 1900. It comes from radium, and it is radioactive [@pubchemelements2026].
 
 Who did all this? A name stands on each line of @fig:nob-five-gases, but a name on a paper is not a whole laboratory. Somebody built the pumps. Somebody watched the glass for weeks. We know few of these names, and we say so.
 
@@ -44,7 +44,9 @@ A single gap is easy to see. Dmitri Mendeleev saw several and foretold what woul
 A part of the table before 1894 and after 1900. No old card changes its neighbour above or below. The new column slips in between the halogens and the alkali metals.
 :::
 
-The first way out failed at the sound. The speed of sound in argon is that of single atoms. So the mass of 40 belongs to one atom, and $\ce{N3}$ is out. The second and the third were decided by the other four gases. Each had a mass that put it between a halogen and an alkali metal, as in @fig:nob-where-to-put-them. One guest without a chair is a trouble. Five guests who all sit down in one empty row show that the row was there.
+The first way out failed at the sound. The speed of sound in argon is that of single atoms. So the mass of 40 belongs to one atom, and $\ce{N3}$ is out. The second and the third were decided by the other four gases. Each of the four had a mass that put it between a halogen and an alkali metal, as in @fig:nob-where-to-put-them. One guest without a chair is a trouble. Five guests who all sit down in one empty row show that the row was there.
+
+One thing in the figure should disturb you. Argon has 39.9, and potassium, one place later, has 39.1. By mass argon stands on the wrong side. The chemists put it before potassium all the same, since only there do both fit their families. The reason came later: the order of the table is the charge of the nucleus and not the mass. Argon has 18 and potassium 19.
 
 What does a missing column teach about a table? It teaches that a good order is stronger than its maker's knowledge. The table did not foretell the noble gases. But when they came, it had exactly one place for them, and it told at once what else to look for. In 1897, with argon and helium in hand, Ramsay gave a talk about a gas that nobody had seen, with a mass between the two [@ramsay1897]. A year later he had neon.
 

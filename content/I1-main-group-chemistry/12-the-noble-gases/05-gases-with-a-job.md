@@ -15,10 +15,10 @@ From a potassium ion in a mineral to a gas in the sky. The arrows show the way a
 :::
 
 ::: example ex:nob-argon (Is there enough potassium?)
-A story needs a check on its size. The Earth is 4.54 billion years old. That is $4.54/1.25 = 3.63$ half-lives, so $2^{-3.63} = 0.081$ of the first potassium-40 is left, and 0.919 has decayed. Of these 10.7 percent became argon, or 0.099 of the first amount. So one tenth of all potassium-40 of the young Earth is argon now.
+A story needs a check on its size. The Earth is 4.54 billion years old. That is $4.54/1.25 = 3.63$ half-lives, so $2^{-3.63} = 0.081$ of the first potassium-40 is left, and 0.919 has decayed. Of these 10.7 percent became argon, or 0.098 of the first amount. So one tenth of all potassium-40 of the young Earth is argon now.
 
 The air has $6.6 \times 10^{16}$ kg of argon. Both nuclei have nearly the same mass, so the first potassium-40 had at least
-$$ \frac{6.6 \times 10^{16}}{0.099} = \qty{6.7e17}{kg}, $$
+$$ \frac{6.6 \times 10^{16}}{0.098} = \qty{6.7e17}{kg}, $$
 and $0.081 \times 6.7 \times 10^{17} = \qty{5.4e16}{kg}$ of it is left. Today potassium-40 is only 0.0117 percent of all potassium [@iaealivechart2026]. So the Earth must hold $5.4 \times 10^{16}/0.000117 = \qty{4.6e20}{kg}$ of potassium. Divide by the mass of the Earth, $5.97 \times 10^{24}$ kg, and you get 0.008 percent. Is this easy to believe? A common mineral, potassium feldspar $\ce{KAlSi3O8}$, has 14 percent of its mass in potassium. So a little of it in much rock is enough.
 :::
 
@@ -53,11 +53,11 @@ Four jobs, drawn and not photographed. A lamp, a window, a magnet in a hospital,
 What do you want from a gas that does nothing? Go through @fig:nob-gases-at-work.
 
 - *Keep others away.* Argon flows over the hot metal of a weld, and the oxygen of the air cannot reach it.
-- *Carry little heat.* Heavy atoms are slow, and slow atoms carry heat slowly. So argon or krypton stands between the two panes of a good window.
+- *Carry little heat.* Heavy atoms are slow, and slow atoms carry heat slowly. Single atoms also have less to carry, for a molecule of the air turns as well as flies. So argon or krypton stands between the two panes of a good window.
 - *Give light.* A current through neon makes the red of old signs. Xenon gives a white light with something of everything.
 - *Be the coldest liquid.* Helium boils at 4 K, lower than anything else. It cools the magnets with which a hospital looks into a body, and no other substance can take its place there [@usgshelium2025].
 
-**Nobody breathes in helium,** not from a balloon, not from a bottle, and not for a funny voice either. It is no poison, but it takes the place of the oxygen. The body gives no warning. A person can faint and die [@pubchem2026].
+**Nobody breathes in helium,** not from a balloon, not from a bottle, and not for a funny voice either. It is no poison, but it takes the place of the oxygen. The body gives no warning. A person can faint and die [@pubchem2026]. Argon, krypton and xenon do the same. Argon is heavier than air and has no smell, so in a small room or a pit it can take the place of the air, and nobody notices.
 
 The last one of the family is the sad one. Radon comes from uranium too, by way of radium. It has a half-life of 3.8 days, and that is long enough to come out of the ground into a cellar. The gas itself does not stay in your lungs. The solid atoms into which it decays do, and they go on decaying there. Radon is the first cause of lung cancer among people who never smoked [@eparadonrisk2026].
 

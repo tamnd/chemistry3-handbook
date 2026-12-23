@@ -26,13 +26,15 @@ From the elements over the atoms to the square. The dashed rung is the solid. Da
 
 For $\ce{XeF6}$ the calculation of Section 12.3 gives −268 kJ/mol for the gas, so its mean bond has 124. Two, four or six fluorine atoms, and each one is held with 124 to 132. One line, two lines, three lines: each new line finds a pair of its own at xenon. The numbers fit with the model.
 
-Is 130 much? @fig:nob-weak-but-enough has a few neighbours. Carbon holds fluorine with 489. Next to it a xenon bond is weak. It is about a quarter as strong, and half a bond is no surprise after the last section.
+Is 130 much? @fig:nob-weak-but-enough has a few neighbours. Carbon holds fluorine with 489. Next to it a xenon bond is weak. It is about a quarter as strong. After the last section this is no surprise, for each fluorine has only half a bond.
 
 ::: figure fig:nob-weak-but-enough {fig=i1-12-weak-but-enough width=1}
-Bonds to fluorine, and the bond in fluorine itself. The dotted line is half of 158. Everything that lies above it can form from $\ce{F2}$ with a gain. Data: [@wagman1982; @cccbdbxenon2022; @gunn1967].
+Bonds to fluorine, and the bond in fluorine itself. The dotted line is half of 158. A noble gas comes as single atoms, so for it every bond above the line is a gain. Data: [@wagman1982; @cccbdbxenon2022; @gunn1967].
 :::
 
 Now look at the dotted line. A bond that is *weak* can still win if the bond that you have to break is weaker *for each new bond*. One $\ce{F2}$ costs 158 and gives two new bonds. So the new bond needs only 79 to break even. Xenon has 132. That is enough.
+
+This short way holds only because xenon comes as single atoms. Carbon must first be torn out of its solid, and oxygen out of its molecule. The bond of oxygen to fluorine is far above 79 too, and still $\ce{OF2}$ lies above its elements.
 
 ## Why not chlorine? {#sec:nob-why-not-chlorine}
 

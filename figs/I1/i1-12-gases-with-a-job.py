@@ -91,7 +91,8 @@ def where_from(c):
     c.polygon([(x, 5.25), (x + 2.95, 5.25), (x + 2.95, 5.8), (x, 5.8)], fill=SKY, color=None)
     c.segment((x + 1.47, 5.7), (x + 1.47, 3.95), width=2.0)
     dots(c, x + 1.15, x + 1.8, 3.45, 3.85, 6, 5, he)
-    c.text((x + 0.1, 4.75), "tight rock", pos="right", gap=0, size="scriptsize")
+    c.text((x + 0.06, 4.75), "tight", pos="right", gap=0, size="scriptsize")
+    c.text((x + 0.06, 4.35), "rock", pos="right", gap=0, size="scriptsize")
     x = 6.84
     c.circle((x + 1.47, 3.7), 1.2, fill="#D7DBE0", color="ink", width=1.2)
     c.circle((x + 1.47, 3.7), 0.98, fill=tint(he, 0.7), color=he, width=0.8)

@@ -12,7 +12,7 @@ Now put yourself into the middle of the 1930s. A foretelling by a great chemist,
 
 ## A salt with oxygen in the wrong place {#sec:nob-wrong-place}
 
-Bartlett did not start with xenon. He worked with fluorides of platinum. One of them, $\ce{PtF6}$, takes electrons from others with great force. He had a red solid from this work. It turned out to be a salt with the formula $\ce{O2PtF6}$, and its two ions are $\ce{O2+}$ and $\ce{PtF6-}$ [@bartlettlohmann1962].
+Bartlett did not start with xenon. He worked with fluorides of platinum. One of them, $\ce{PtF6}$, takes electrons from others with great force. That makes it dangerous, and it belongs to a few laboratories in the world. He had a red solid from this work. It turned out to be a salt with the formula $\ce{O2PtF6}$, and its two ions are $\ce{O2+}$ and $\ce{PtF6-}$ [@bartlettlohmann1962].
 
 ::: figure fig:nob-red-solid {fig=i1-12-the-red-solid width=1}
 What the crystal said. The oxygen molecule has lost an electron, and the platinum fluoride has it. A flat drawing of a pattern in space. The sizes are only roughly right.
@@ -27,9 +27,9 @@ The price of the first electron, in kJ/mol. The dashed line is the price that th
 :::
 
 ::: example ex:nob-bet (From electron volts to a bet)
-The first ionization energy is 12.0697 eV for the oxygen molecule and 12.1298 eV for the xenon atom. One electron volt for each particle is 96.485 kJ for one mole. So
-$$ \ce{O2}: \quad 12.0697 \times 96.485 = \qty{1164.5}{kJ/mol}, $$
-$$ \ce{Xe}: \quad 12.1298 \times 96.485 = \qty{1170.4}{kJ/mol}. $$
+The first ionization energy is 12.0697 eV for the oxygen molecule and 12.12984 eV for the xenon atom. One electron volt for each particle is 96.4853 kJ for one mole. So
+$$ \ce{O2}: \quad 12.0697 \times 96.4853 = \qty{1164.5}{kJ/mol}, $$
+$$ \ce{Xe}: \quad 12.12984 \times 96.4853 = \qty{1170.4}{kJ/mol}. $$
 The gap is 0.060 eV, or 5.8 kJ/mol. That is half a percent of the price.
 
 It is a strange echo. Half a percent too *much* had given the noble gases to the world. Half a percent too *little* to matter took their name away.
@@ -79,10 +79,10 @@ This is what makes the argument strong. It does not need the affinity $A$, which
 
 It worked at once. The colourless gas and the red one made a yellow solid [@jolly2008]. Bartlett wrote a short note, and it was printed in June 1962 with the formula $\ce{Xe^+[PtF6]^-}$ [@bartlett1962]. Within the same year others had $\ce{XeF4}$ [@claassen1962] and a fluoride of radon [@fields1962].
 
-::: evidence ev:nob-bartlett (Xenon reacts)
+::: experiment xp:nob-bartlett (Xenon reacts)
 **Claim.** Xenon is not inert. It can lose electrons to other atoms.
 
-**Evidence.** Xenon and a platinum fluoride, two gases, became a solid that has both in it. Before the experiment the reason was written down as a number: 1170 against 1164 kJ/mol.
+**Evidence.** Xenon and a platinum fluoride, two gases, became a solid that has both in it [@bartlett1962]. Before the experiment the reason was there as a number: 1170 against 1165 kJ/mol.
 
 **What it rules out.** The rule that a full shell never takes part in a compound. One case is enough for that.
 
@@ -116,7 +116,7 @@ For the check. How the way with a gas compares with the way of the oxygen salt, 
 1. In the salt of @fig:nob-red-solid, which particle lost the electron? How do you see it in the formula with charges?
 2. @fig:nob-check-krypton has krypton at about +210. How far below its gases must the oxygen salt lie, so that a krypton salt can exist? Do we know if it does?
 3. Why did Bartlett not need the electron affinity of $\ce{PtF6}$?
-4. A friend says: "He was lucky, since 1170 and 1164 only happen to be close." What is right in this, and what is wrong?
+4. A friend says: "He was lucky, since 1170 and 1165 only happen to be close." What is right in this, and what is wrong?
 :::
 
-A fluoride of this kind is dangerous and belongs to a few laboratories in the world. Nothing in this chapter is for your hands, and you will not find out here how any of these fluorides is made. But the numbers belong to everybody. Next we ask what a xenon atom looks like when it has two or four fluorine atoms around it.
+The fluorides of this section are dangerous. Nothing in this chapter is for your hands, and you will not find out here how any of these fluorides is made. But the numbers belong to everybody. Next we ask what a xenon atom looks like when it has two or four fluorine atoms around it.

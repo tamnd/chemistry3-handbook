@@ -1,6 +1,6 @@
 /* I1, chapter 12: xenon difluoride with its three lone pairs, to turn. See figure.yaml. */
 chbFigure("xef2-line", (function () {
-  var S = chbSpace, W = 420, H = 260, LONG = 1.977, MOLECULE = { atoms: [["Xe", 0, 0, 0], ["F", LONG, 0, 0], ["F", -LONG, 0, 0]], bonds: [[0, 1, 1], [0, 2, 1]] };
+  var S = chbSpace, W = 420, H = 260, LONG = 1.97, MOLECULE = { atoms: [["Xe", 0, 0, 0], ["F", LONG, 0, 0], ["F", -LONG, 0, 0]], bonds: [[0, 1, 1], [0, 2, 1]] };
   var BELT = [90, 210, 330].map(function (a) { return [0, Math.sin(a * Math.PI / 180), Math.cos(a * Math.PI / 180)]; });
   return {
     view: "0 0 " + W + " " + H,

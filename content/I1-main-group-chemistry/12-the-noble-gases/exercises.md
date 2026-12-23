@@ -51,7 +51,7 @@ In $\ce{XeOF2}$ xenon holds two fluorine atoms and one oxygen atom. The oxygen t
 :::
 
 ::: exercise exr:nob-does-it-exist {level=2 kind=computation}
-Does it exist? Say for each molecule on which side of its elements it lies: $\ce{RnF2}$ with 193 kJ/mol for its bond, $\ce{KrF2}$ with 49, $\ce{KrCl2}$ with two thirds of 49, and $\ce{ArF2}$ with nothing at all. Two of these bonds were measured or lie near a measured one, and two are guesses. Which are guesses? One of the four has been made although it lies on the wrong side. Which one, and how is this possible?
+Does it exist? Say for each molecule on which side of its elements it lies: $\ce{RnF2}$ with 193 kJ/mol for its bond, $\ce{KrF2}$ with 49, $\ce{KrCl2}$ with two thirds of 49, and $\ce{ArF2}$ with nothing at all. Only one of the four bonds comes from a measurement. Which one, and what stands behind the other three? One of the four has been made although it lies on the wrong side. Which one, and how is this possible?
 :::
 
 ## Two ideas together

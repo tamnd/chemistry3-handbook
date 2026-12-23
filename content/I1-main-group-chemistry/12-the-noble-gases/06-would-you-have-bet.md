@@ -37,7 +37,7 @@ You need a pencil, a ruler, a calculator and an hour. All energies are for one m
 **What is not known.** How gladly $\ce{PtF6}$ takes an electron. How large the ions are. We *assume* 420 pm for the distance in the red solid.
 
 1. *Guess first.* Write down for each of the six gases: yes, no or perhaps.
-2. *Prices.* Fill the two empty columns of the table.
+2. *Prices.* Fill the two empty columns of the table. Your last digit may differ from ours by one.
 3. *See it.* Draw a bar for each of the seven, with the zero of the axis on the paper. Then draw a line at the height of $\ce{O2}$. Which bars end near it?
 4. *Two ladders.* Write the steps from the gases to the crystal for $\ce{O2}$, and beside them for xenon. Strike out every step that is the same.
 5. *The crystal.* Compute the lattice for 420 pm with @eq:cyc-kapustinskii, with two ions of one charge. Then do it for a distance that is 5 percent longer. How much is lost?
