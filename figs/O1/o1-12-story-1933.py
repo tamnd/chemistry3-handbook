@@ -14,7 +14,7 @@ AIR = [(-0.18, 2.2), (0.15, 2.0), (-0.05, 1.72), (0.2, 1.55), (-0.22, 1.42)]
 def story_1933(c):
     page(c, FULL, H)
     for x, title, air, stop, time in ((2.3, "without air", False, False, "about ten days"), (6.75, "with air", True, False, "in one case an hour"),
-                                      (11.2, "with air and a stopper", True, True, "slow again")):
+                                      (11.2, "with air and an antioxidant", True, True, "slow again")):
         words(c, x, 6.2, title)
         y = 2.95
         c.rounded_rect(x - 0.36, y + 0.02, x + 0.36, y + 1.1, 0.3, fill="#DCE9F5", color=None)
@@ -41,6 +41,6 @@ def story_1933(c):
         else:
             c.polygon([(a, 1.35), (a + w * 100, 1.35), (a + w * 100, 2.0), (a, 2.0)], fill=tint(IN, 0.85), color="ink", width=0.7, dash="dashed")
             words(c, x, 1.67, "most of it 1,2")
-    for x, colour, t in ((1.3, IN, "% of 1,2-dibromopropane"), (7.4, BR, "% of 1,3-dibromopropane")):
+    for x, colour, t in ((1.3, IN, "\\% of 1,2-dibromopropane"), (7.4, BR, "\\% of 1,3-dibromopropane")):
         c.polygon([(x, 0.3), (x + 0.45, 0.3), (x + 0.45, 0.65), (x, 0.65)], fill=tint(colour, 0.6), color="ink", width=0.7)
         words(c, x + 0.6, 0.48, t, pos="right")

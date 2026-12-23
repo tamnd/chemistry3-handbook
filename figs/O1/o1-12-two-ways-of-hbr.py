@@ -18,7 +18,7 @@ def two_ways_of_hbr(c):
     d = put(c, lambda cc, p: skeletal(cc, "propene", p, bond=0.95), 0.35, 2.75)
     x0 = d.box[2] + 0.2
     for y, first, left, then, name, t, colour in ((4.3, r"\mathrm{H^{+}}", r"\mathrm{CH_3{-}\overset{+}{C}H{-}CH_3}", r"\mathrm{Br^{-}}", "2-bromopropane", "2-bromopropane", IN),
-                                                  (1.35, r"\mathrm{Br\,{\bullet}}", r"\mathrm{CH_3{-}\overset{\bullet}{C}H{-}CH_2Br}", r"\mathrm{H\ of\ HBr}", "1-bromopropane", "1-bromopropane", BR)):
+                                                  (1.35, r"\mathrm{Br\,{\bullet}}", r"\mathrm{CH_3{-}\overset{\textstyle\bullet}{C}H{-}CH_2Br}", r"\mathrm{H\ of\ HBr}", "1-bromopropane", "1-bromopropane", BR)):
         c.path([(x0, 2.8 + (0.25 if y > 3 else -0.25)), (3.2, y)], color=colour, width=1.0, arrow="->")
         c.rounded_rect(3.35, y - 0.36, 4.65, y + 0.36, 0.12, fill=tint(colour, 0.85), color=colour, width=0.9)
         c.label((4.0, y), first, pos="center")
