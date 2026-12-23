@@ -32,8 +32,8 @@ def coat(c):
             x, y = x0 + 1.38 + 0.84, 0.99 + 0.42 * 6
             ion(c, x0 + 3.3, 3.1, 1, 0.2, ink=INK, width=1.6)
             c.arrow((x + 0.25, y - 0.05), (x0 + 3.05, 3.2), color="ink", width=1.2)
-            ion(c, x0 + 5.0, 2.85, 1, 0.2, ink=INK, width=1.6)
-            c.arrow((x0 + 5.25, 2.95), (x0 + 6.75, 3.3), color="ink", width=1.4)
+            ion(c, x0 + 4.65, 2.85, 1, 0.2, ink=INK, width=1.6)
+            c.arrow((x0 + 4.9, 2.9), (x0 + 6.2, 3.17), color="ink", width=1.4)
         else:
             x, y = x0 + 1.38 + 1.26, 0.99 + 0.42 * 5
             ion(c, x, y, 1, 0.2, ink=INK, width=1.6)

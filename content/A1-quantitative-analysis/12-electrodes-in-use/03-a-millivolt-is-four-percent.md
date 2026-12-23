@@ -30,7 +30,7 @@ The error of the activity against the error of the voltage, for ions with one an
 
 How large is the error in a real measurement? The same stick in the same glass repeats to about 0.1 mV on a good day. That is 0.4 percent. But you compare two glasses, the buffer and the sample, and at the plug of the reference each of them makes its own small voltage. David Harvey gives ±1 mV for this comparison in the best case [@harveyacpotentiometry2026]. So 4 percent is a good result, and a burette with a clear end point does ten times better.
 
-So why do people use electrodes at all? Because many questions do not need better. "Is this river sour?" "Has the milk turned?" A pH between 4 and 9 is a range of 100 000 in the acid. Against that, 5 percent is nothing. When the question needs a percent or less, use the electrode in another way: to find an *end point*. There the voltage does not have to be right. It only has to jump (Chapter 5), or to lie on a line (@sec:elc-gran).
+So why do people use electrodes at all? Because many questions do not need better. "Is this river sour?" "Has the milk turned?" A pH between 4 and 9 is a range of 100,000 in the acid. Against that, 5 percent is nothing. When the question needs a percent or less, use the electrode in another way: to find an *end point*. There the voltage does not have to be right. It only has to jump (Chapter 5), or to lie on a line (@sec:elc-gran).
 
 ## It counts the eager ones {#sec:elc-activity}
 

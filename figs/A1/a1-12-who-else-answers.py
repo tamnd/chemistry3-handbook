@@ -7,7 +7,7 @@ from chb.figlib import physics as ph
 
 # the coefficients of Harvey, Analytical Chemistry 2.1, Section 11.2, tables of electrodes
 ROWS = (("potassium", TITRANT, ((1.9, "Rb", "1.9"), (0.38, "Cs", "0.38"), (1e-4, "Li", "0.0001"))),
-        ("chloride", ANALYTE, ((1e6, "iodide", "1 000 000"), (100, "bromide", "100"), (0.01, "hydroxide", "0.01"))),
+        ("chloride", ANALYTE, ((1e6, "iodide", "1,000,000"), (100, "bromide", "100"), (0.01, "hydroxide", "0.01"))),
         ("fluoride", PRODUCT, ((0.1, "hydroxide", "0.1"),)))
 
 
@@ -36,7 +36,7 @@ def rivals(c):
             dot(c, *f(x, y), ink, 0.13)
             side = "right" if who == "Rb" else "left" if who in ("Cs", "Li", "hydroxide") else "below"
             if side == "below":
-                c.text(f(x, y), STRUT + f"{who} {num}".replace(" 000", r"\,000"), pos="below", gap=6)
+                c.text(f(x, y) + (-0.35 if who == "iodide" else 0, 0), STRUT + f"{who} {num}", pos="below", gap=6)
             else:
                 c.text(f(x, y), STRUT + f"{who} {num}", pos="above right" if side == "right" else "above left", gap=3)
     c.text((2.1, f(0, 3)[1] + 0.3), STRUT + "made for", pos="left", gap=0, color="mutedtext")

@@ -69,7 +69,7 @@ Boric acid is weak, $\mathrm{p}K_\mathrm{a} = 9.24$. When you add a base, the pH
 Boric acid with sodium hydroxide in 1955. Left: the pH, and no cliff anywhere. Right: the last eight points after the sum, and the ruler. The line meets the axis at 50.0 mL. Data: [@bower1955].
 :::
 
-@fig:elc-boric has the last eight points of the table as a Gran plot. The best line through them meets the axis at 50.04 mL. The measured pH alone gives an end point that no eye sees, to a tenth of a percent.
+@fig:elc-boric has the last eight points of the table as a Gran plot. The best line through them meets the axis at 50.04 mL. The measured pH gives an end point that no eye sees, to a tenth of a percent.
 
 Is this luck? A little of it is. The authors say that their pH may be off by 0.02. If this error ran evenly from $-0.02$ at the first of the eight points to $+0.02$ at the last, or the other way round, the crossing would move by 0.6 mL. So write 50.0 mL with one percent beside it, and be glad about the small number. You do the sum yourself in @lab:elc-gran-ruler.
 
@@ -81,7 +81,7 @@ If the last points are good, why not take all 23? Look at @fig:elc-bends.
 All 23 points of the table after the sum. The line is the one through the last eight. The first points lie high above it. Data: [@bower1955].
 :::
 
-The first points leave the line. If you lay a ruler through the first eight, it meets the axis at 35 mL, which is nonsense. So @eq:elc-gran does not hold there. What did it assume? That HA turns into $\ce{A-}$ and into nothing else. Boric acid is not so obedient. Above about 0.025 mol/L its molecules join with borate ions to larger ions, for example with three atoms of boron [@wikipediaborate2026]. The flask had 0.05 mol/L. These larger ions are the stronger acids, so the pH is lower than our formula says, and the product is higher. Later, when most of the boric acid is used up, few partners are left for this game.
+The first points leave the line. If you lay a ruler through the first eight, it meets the axis at 35 mL, which is nonsense. So @eq:elc-gran does not hold there. What did it assume? That HA turns into $\ce{A-}$ and into nothing else. Boric acid is not so obedient. Above about 0.025 mol/L its molecules join with borate ions to larger ions, for example with three atoms of boron [@wikipediaborate2026]. The flask had 0.05 mol/L. A boric acid that has joined with borate gives its proton away more easily than one that swims by itself. So the pH is lower than our formula says, and the product is higher. Later, when most of the boric acid is used up, few partners are left for this game.
 
 Ethanoic acid bends at the start for another reason. A part of it is split before the first drop comes. The formula has $V = 0$ there and expects no $\ce{A-}$. Both kinds of acid bend once more at the last points: the pH is now so high that some hydroxide from the burette stays free and turns no acid. For boric acid at 46.2 mL this is about 0.2 mL.
 

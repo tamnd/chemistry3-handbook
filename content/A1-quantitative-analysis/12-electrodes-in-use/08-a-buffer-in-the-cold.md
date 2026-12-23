@@ -46,7 +46,7 @@ In step 4 the meter calls 6.864 what is 6.951, so all readings are too low by 0.
 
 The five differences are $-0.001$, $+0.002$, $-0.002$, $+0.001$ and 0.000. The signs change without order, and a bow would show the same sign in the middle and the other one at both ends. The largest is 0.002, which is 0.12 mV. So over 6.4 units of pH, a factor of more than two million in the acid, the voltage follows one straight line to a tenth of a millivolt. This is the evidence for @law:elc-slope.
 
-It is good to say what these numbers do *not* show. The report gives no slope in millivolts for this stick. So they show that the line is straight, and not that it has 59.16 mV. And one good stick in the hands of the people who make the standards is no promise for the one in your drawer.
+It is good to say what these numbers do *not* show. The report gives no slope in millivolts for this stick. So they show that the line is straight, and not that it has 59.16 mV. For the size of the slope the authors made their second test, with one buffer and the perfect slope (@sec:elc-zero-slope). And one good stick in the hands of the people who make the standards is no promise for the one in your drawer.
 
 ## Change one thing {#sec:elc-cold-change}
 

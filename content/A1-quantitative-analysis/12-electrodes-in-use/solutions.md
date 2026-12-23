@@ -27,7 +27,7 @@ title: Answers
 
 ::: answer chk:elc-find-the-end
 1. At 14.0 mL.
-2. Better not. It is far from the end, so a small error in it moves the crossing a lot, and it may already belong to the part that bends. Lay the ruler on the later points.
+2. Better not. It is far from the end, so a small error in it moves the crossing far, and it may already belong to the part that bends. Lay the ruler on the later points.
 3. Yes, it reaches zero at the same place, because $V_\mathrm{e} - V$ is still in it. But it is a curve, and you cannot follow a curve with a ruler.
 4. Nothing. All products grow by the same factor, $10^{0.10} = 1.26$, and the line turns round the crossing. Only $K_\mathrm{a}$ gets the factor.
 :::
@@ -83,7 +83,7 @@ About 16.4 mL, and $\mathrm{p}K_\mathrm{a} = 4.20$. A tenth of a millilitre is m
 1. In units of $10^{-6}$ mL: 529, 407, 275 and 150.
 2. The best line meets the axis at 16.4 mL. A ruler gives something between 16.2 and 16.6.
 3. The line falls by $(529 - 150)/6.00 = 63$ units of $10^{-6}$ for each millilitre. This is $K_\mathrm{a} = 6.3 \times 10^{-5}$, so $\mathrm{p}K_\mathrm{a} = 4.20$.
-4. One unit in the last digit is 0.01, which is 2.3 percent. We let a computer change the four values at random within half a unit. The end point went from 16.3 to 16.5 mL. So the rounding alone costs a tenth, and a real meter adds its own scatter.
+4. One unit in the last digit is 0.01, which is 2.3 percent. We let a computer change the four values at random within half a unit. The end point went from 16.3 to 16.5 mL. So the rounding costs a tenth by itself, and a real meter adds its own scatter.
 :::
 
 ::: answer exr:elc-lie
@@ -105,7 +105,7 @@ The check in the second buffer. The slope is 52.5 mV, and the juice has pH 3.50.
 ::: solution exr:elc-calcium-two-millivolts
 1. The slope is 29.58 mV. The factor is $10^{2/29.58} = 1.168$. So the value lies between $1.20/1.168 = 1.03$ and $1.20 \times 1.168 = 1.40$ mmol/L.
 2. $10^{2/59.16} = 1.081$, so 8.1 percent.
-3. $29.58 \times \log_{10} 1.02 = 0.25$ mV. A stick in one glass can repeat to this. But between a standard and a sample the plug alone costs about 1 mV. A titration of the calcium (Chapter 7) is the better way.
+3. $29.58 \times \log_{10} 1.02 = 0.25$ mV. A stick in one glass can repeat to this. But between a standard and a sample the plug costs about 1 mV. A titration of the calcium (Chapter 7) is the better way.
 :::
 
 ::: answer exr:elc-ions-to-voltage

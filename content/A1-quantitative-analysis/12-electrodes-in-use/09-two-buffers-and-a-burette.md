@@ -17,7 +17,7 @@ title: Two Buffers and a Burette
 - **Hazard:** some old reference electrodes hold mercury and its chloride. When such a one breaks, everybody steps back, and the supervisor takes over.
 - **Mains and water:** the box and the stirrer have a cable. Spilled liquid is told to the supervisor at once.
 - **Wear:** safety glasses the whole time, and the gloves that the laboratory names.
-- **In an eye:** rinse at once with a lot of running water, for at least 30 minutes. Contact lenses come out if this is easy, and the water goes on. Somebody else calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to [@poisoncontrol2026; @pubchem2026].
+- **In an eye:** rinse at once with much running water, for at least 30 minutes. Contact lenses come out if this is easy, and the water goes on. Somebody else calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to [@poisoncontrol2026; @pubchem2026].
 - **On the skin:** wet clothes come off, and running water goes over the skin for at least 15 minutes. Then a doctor looks at it [@pubchem2026].
 - **Waste:** the laboratory collects it.
 

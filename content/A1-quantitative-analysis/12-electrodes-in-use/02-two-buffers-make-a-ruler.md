@@ -17,7 +17,7 @@ Here $\mathrm{pH}_0$ is the pH at which the voltage is zero, and $S$ is the *slo
 $$ S = \frac{RT \ln 10}{F} = \qty{0.19842}{mV/K} \times T, \qquad S = \qty{59.16}{mV} \text{ at 25 °C.} $$ {#eq:elc-slope}
 :::
 
-For an ion with the charge $z$ the slope is $S/z$. A plus ion makes the voltage go up when there is more of it, a minus ion makes it go down. Why the factor is $RT/F$ is a matter for P7, Chapter 5. That real electrodes follow it is a matter of measurement. In 1988 the National Bureau of Standards reported a test with one glass stick and five buffers from pH 3.6 to 10.0. All five lay on one straight line, and none was more than 0.002 of a unit off [@wu1988]. You will meet the five numbers in @lab:elc-buffer-with-temperature.
+For an ion with the charge $z$ the slope is $S/z$. A plus ion makes the voltage go up when there is more of it, a minus ion makes it go down. Why the factor is $RT/F$ is a matter for P7, Chapter 5. That real electrodes follow it is a matter of measurement. In 1988 the National Bureau of Standards reported a test with one glass stick and five buffers from pH 3.6 to 10.0. All five lay on one straight line, and none was more than 0.002 of a unit off [@wu1988]. You will meet the five numbers in @lab:elc-buffer-with-temperature. In a second test they set the zero with one buffer, took the perfect slope of @eq:elc-slope as given, and measured all the others. The two tests agreed, and the report trusts its scale to 0.003 of a unit. So the slope of a good stick has the right size, too.
 
 But *which* line? A perfect stick with the same liquid inside as outside would have its zero at the pH of that liquid, near 7. A real one has its zero somewhere near it. The two skins of the glass are not alike, one is older or dirtier. The plug adds its few millivolts. All of this shifts the line, and it changes from day to day. The slope changes, too. A tired skin has lost places for protons, and it gives perhaps 56 mV where 59 would be right.
 
@@ -45,7 +45,11 @@ At 25 °C a stick gives 5.4 mV in the buffer with pH 6.86 and 172.0 mV in the bu
 
 You did nothing in this example that the meter does not do. When you press "calibrate", it stores two voltages. When you dip the stick into the sample, it draws the line.
 
-Choose the two buffers so that the sample lies between them. Beyond them you trust the line without having looked. Lemonade at 2.4 is such a case: 4.01 and 6.86 are both on the same side of it. A better second bottle would be the buffer with pH 1.68. And why two and not one? With one buffer you set the zero, and you must believe the slope. @exr:elc-lie shows what this belief can cost.
+Choose the two buffers so that the sample lies between them. Beyond them you trust the line without having looked. Lemonade at 2.4 is such a case: 4.01 and 6.86 are both on the same side of it. A better second bottle would be the buffer with pH 1.68.
+
+Now you can explain the first page of this chapter. The old stick gives 242 mV in the lemonade. A meter that believes in a zero at 7.00 and in the perfect slope says $7.00 - 242/59.16 = 2.91$. The two bottles show that the zero has moved to 6.72 and that the slope is only 56.14 mV. So the same voltage means $6.72 - 242/56.14 = 2.41$.
+
+Why two bottles and not one? With one buffer you set the zero, and you must believe the slope. @exr:elc-lie shows what this belief can cost.
 
 A look at the slope is also the cheapest health check of a stick. Write it down each time. When it falls week after week, the skin of the glass is getting tired or dirty. How low is too low? This depends on your question. With two buffers round the sample even an old stick gives a right number, because its line is measured. It only stretches your errors a little more.
 

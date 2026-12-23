@@ -16,7 +16,7 @@ There are three common walls [@harveyacpotentiometry2026].
 
 - *A wire of the metal itself.* For silver ions you need no wall at all. A bare silver wire answers to silver. It also answers to chloride, bromide and iodide, because these decide how many silver ions are left.
 - *A crystal.* For fluoride the wall is a slice of lanthanum fluoride with a little europium in it. Fluoride ions can jump from hole to hole in this crystal, and few other ions fit in.
-- *A plastic film with a guest house.* For potassium or calcium one takes a soft plastic and dissolves a large molecule in it that holds just this ion. For potassium this is valinomycin, a ring that some bacteria make, and a strong poison [@wikipediavalinomycin2026].
+- *A plastic film with a guest house.* For potassium or calcium one takes a soft plastic and dissolves a large molecule in it that holds this ion and few others. For potassium this is valinomycin, a ring that some bacteria make, and a strong poison [@wikipediavalinomycin2026].
 
 @fig:elc-ring has a smaller ring that does the same, crown ether 18-crown-6. Six oxygen atoms look to the middle, and a potassium ion fits in between them. A sodium ion is smaller than the hole. In water each ion wears a coat of water molecules, and it goes into the ring only if the ring pays for the lost coat. This ring pays well for potassium.
 
@@ -75,7 +75,7 @@ Look at what you did not need. The zero of the line dropped out, and with it the
 
 ## Volts for a titration {#sec:elc-silver-volts}
 
-In Chapter 8 a dye showed the end of a titration with silver. A silver wire shows more. @fig:elc-silver-volts has a mixture of iodide and chloride. The solid that dissolves worst comes first: silver iodide. As long as iodide is there, it holds the silver ions down, and the wire sits at a low potential. Then the iodide is gone, and the voltage jumps to the next stair. At the end of the chloride it jumps again.
+In Chapter 9 a dye showed the end of a titration with silver. A silver wire shows more. @fig:elc-silver-volts has a mixture of iodide and chloride. The solid that dissolves worst comes first: silver iodide. As long as iodide is there, it holds the silver ions down, and the wire sits at a low potential. Then the iodide is gone, and the voltage jumps to the next stair. At the end of the chloride it jumps again.
 
 ::: figure fig:elc-silver-volts {fig=a1-12-silver-titration-in-volts width=0.98}
 Iodide and chloride, 0.0100 mol/L of each in 50 mL, with silver nitrate of 0.100 mol/L. The voltage of a silver wire against a reference of silver with its chloride. Two jumps give two amounts. Computed, as if no solid took ions of the other kind with it.
