@@ -12,7 +12,7 @@ H = 2.75
             "proton, in the pocket of the protein.")
 def three_waves(c):
     page(c, FULL, H)
-    at = axes(c, (0.9, 1.2, 12.9, 4.9), (300, 620), (0, 1.1), range(300, 601, 50), (), "wavelength in nm", "")
+    at = axes(c, (0.9, 1.2, 12.9, 6.08), (300, 620), (0, 1.45), range(300, 601, 50), (), "wavelength in nm", "light taken up")
     x = np.linspace(300, 620, 321)
     for nm, colour, dash, rows, dx in ((380, OUT, "dash dot", ("no proton", "380"), -0.6), (440, IN, "dashed", ("proton,", "in solution", "440"), 0),
                                        (498, "accent", "solid", ("proton,", "in the pocket", "498"), 0.5)):
