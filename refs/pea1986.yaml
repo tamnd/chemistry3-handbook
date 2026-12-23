@@ -1,0 +1,14 @@
+key: pea1986
+type: article
+authors: [Roy D. Pea]
+title: "Language-Independent Conceptual “Bugs” in Novice Programming"
+journal: Journal of Educational Computing Research
+volume: 2
+number: 1
+year: 1986
+pages: 25-36
+doi: 10.2190/689t-1r2a-x4w4-29j2
+open: false
+note: "Only the abstract was read. Beginners from primary school to college make the same mistakes in different programming languages. The author traces them to one idea: that a hidden mind in the language understands what the writer meant."
+uses:
+  F5/01: "The idea of beginners that a program knows what they mean."
