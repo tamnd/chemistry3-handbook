@@ -49,11 +49,11 @@ Chai A có hai chất hoạt động bề mặt lấy mỡ đi, và không có g
 :::
 
 ::: answer exr:hai-own-hair
-Bề mặt: 0,22 m² cho mỗi centimét chiều dài. Thể tích: 3,8 cm³ cho mỗi centimét.
+Bề mặt: 0,22 m² cho mỗi xentimét chiều dài. Thể tích: 3,8 cm³ cho mỗi xentimét.
 :::
 
 ::: solution exr:hai-own-hair
-Một centimét của 100 000 sợi tóc có bề mặt $10^5 \times \pi \times 7{,}0\times10^{-5} \times 0{,}01 = \qty{0.22}{m^2}$ và thể tích $10^5 \times \pi \times (0{,}0035)^2 \times 1 = \qty{3.8}{cm^3}$. Tóc ngắn 5 cm có 1,1 m², bằng một chiếc bàn học nhỏ, và 19 cm³, hơn một thìa to một chút. Tóc 20 cm có 4,4 m² và 77 cm³, bằng một phần ba cốc. Tóc 50 cm có 11 m², bằng sàn của một căn phòng nhỏ, và 190 cm³, bằng một tách. Một sợi mảnh có nhiều bề mặt mà ít tóc, vì thế một lớp màng trên đó làm được nhiều đến vậy.
+Một xentimét của 100 000 sợi tóc có bề mặt $10^5 \times \pi \times 7{,}0\times10^{-5} \times 0{,}01 = \qty{0.22}{m^2}$ và thể tích $10^5 \times \pi \times (0{,}0035)^2 \times 1 = \qty{3.8}{cm^3}$. Tóc ngắn 5 cm có 1,1 m², bằng một chiếc bàn học nhỏ, và 19 cm³, hơn một thìa to một chút. Tóc 20 cm có 4,4 m² và 77 cm³, bằng một phần ba cốc. Tóc 50 cm có 11 m², bằng sàn của một căn phòng nhỏ, và 190 cm³, bằng một tách. Một sợi mảnh có nhiều bề mặt mà ít tóc, vì thế một lớp màng trên đó làm được nhiều đến vậy.
 :::
 
 ::: answer exr:hai-fog
@@ -145,7 +145,7 @@ Khoảng $4\times10^{17}$ cầu trong một sợi tóc, và một nửa là $2\t
 :::
 
 ::: hint exr:hai-bridges
-Trước hết là thể tích của sợi tóc, rồi khối lượng của nó, rồi số mol amino acid. Hãy cẩn thận ở bước đổi từ milimét sang centimét.
+Trước hết là thể tích của sợi tóc, rồi khối lượng của nó, rồi số mol amino acid. Hãy cẩn thận ở bước đổi từ milimét sang xentimét.
 :::
 
 ::: solution exr:hai-bridges
@@ -159,7 +159,7 @@ $h = \qty{1.3}{nm}$. Các đuôi nằm nghiêng hoặc cong. Nếu đuôi đứn
 :::
 
 ::: hint exr:hai-one-or-ten
-Một lớp là một cái hộp dẹt. Thể tích của nó là diện tích nhân với bề dày, và cũng là khối lượng chia cho khối lượng riêng. Trước tiên hãy đổi tất cả ra centimét.
+Một lớp là một cái hộp dẹt. Thể tích của nó là diện tích nhân với bề dày, và cũng là khối lượng chia cho khối lượng riêng. Trước tiên hãy đổi tất cả ra xentimét.
 :::
 
 ::: solution exr:hai-one-or-ten
@@ -220,5 +220,5 @@ Một kế hoạch dùng được:
 - **Bao nhiêu lần.** Với mỗi chai mười lần gội, bạn thấy được một khác biệt lớn, còn khác biệt nhỏ thì vẫn ẩn. Hãy ghi lại tất cả.
 - **Thoả thuận trước.** Chẳng hạn: "Chúng ta tin là có khác biệt nếu trong ít nhất tám trên mười cặp, một chai cần ít nhát lược hơn."
 
-Phép thử này nói về một mái đầu và hai cái chai. Nó không nói chai nào tốt hơn cho loại tóc khác, và nó không nói *vì sao*. Nếu một trong hai chai làm da bị rát, hãy ngừng dùng, và phép thử kết thúc.
+Phép thử này nói về một mái đầu và hai cái chai. Nó không nói chai nào tốt hơn cho loại tóc khác, và nó không nói *vì sao*. Nếu một trong hai chai làm da bị kích ứng (ngứa, rát hoặc đỏ), hãy ngừng dùng, và phép thử kết thúc.
 :::
