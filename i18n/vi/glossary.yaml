@@ -425,6 +425,16 @@ entries:
     home: F1
     source: choice of this project
     note: "a term of physics; it follows bảo toàn khối lượng. No textbook was opened for this term yet"
+  - en: partial derivative
+    vi: đạo hàm riêng
+    home: F1
+    source: choice of this project
+    note: "the slope with one variable changed and the others held. A term of university mathematics. No textbook was opened for this term yet"
+  - en: exact differential
+    vi: vi phân chính xác
+    home: F1
+    source: choice of this project
+    note: "its sum does not depend on the way. The words vi phân toàn phần are kept for the total differential, the sum of all partial changes. No textbook was opened for this term yet"
   # F2 Laboratory Practice and Safety
   - en: hazard
     vi: mối nguy hiểm
