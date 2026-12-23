@@ -51,12 +51,12 @@ Hãy lấy một phân tử, nằm theo một hướng nào đó trong chùm sá
 
 Bây giờ hãy đặt một tấm gương dọc theo chùm sáng, để chùm sáng chạy trong mặt phẳng của gương. Trong gương, bạn thấy ảnh của phân tử ở vị trí đối xứng, và phương dao động của ánh sáng quay một góc $\varepsilon$ sang *trái*. Điều xảy ra trong gương cũng có thể xảy ra ở phía bên này. Vậy ảnh trong gương của phân tử, khi nằm ở vị trí ấy, làm ánh sáng quay một góc $-\varepsilon$.
 
-*Phân tử không có tay.* Khi ấy ảnh của nó trong gương là cùng một loại phân tử. Trong một giọt chất lỏng, ở vị trí nào cũng có rất nhiều phân tử, nên số phân tử ở vị trí đối xứng bằng số phân tử ở vị trí ban đầu. Ứng với mỗi $\varepsilon$ có một $-\varepsilon$. Tổng bằng không.
+*Phân tử không có tay.* Khi ấy ảnh của nó trong gương là cùng một loại phân tử. Trong một giọt chất lỏng, ở vị trí nào cũng có rất nhiều phân tử, nên số phân tử ở vị trí đối xứng bằng số phân tử ở vị trí ban đầu. Ứng với mỗi $\varepsilon$ có một $-\varepsilon$. Tổng bằng 0.
 
 *Phân tử có tay.* Khi ấy người bạn có thể xoá việc nó làm là một phân tử của tay kia, và trong dung dịch của một tay thì không có phân tử nào như thế. Các góc nhỏ không buộc phải triệt tiêu nhau, và nói chung chúng không triệt tiêu.
 :::
 
-Lập luận này không cho biết góc lớn bao nhiêu hay quay về phía nào. Nó cho biết khi nào góc phải bằng không. Muốn có độ lớn và dấu, bạn cần một phép đo, hoặc một phép tính dài bằng cơ học lượng tử.
+Lập luận này không cho biết góc lớn bao nhiêu hay quay về phía nào. Nó cho biết khi nào góc phải bằng 0. Muốn có độ lớn và dấu, bạn cần một phép đo, hoặc một phép tính dài bằng cơ học lượng tử.
 
 Một phân tử riêng lẻ làm ánh sáng quay gần như không đáng kể. Nhưng trong nước đường đặc của chương này, 100 g đường trong 200 mL, mỗi milimét khối có khoảng $9 \times 10^{17}$ phân tử, và tất cả cùng một tay.
 

@@ -46,7 +46,7 @@ Hãy dành một giờ. Một người lớn có mặt từ bước đầu đế
 Cách sắp đặt nhìn từ bên cạnh, và tờ bìa nhìn từ trên xuống. Người đo nhìn thẳng xuống. Đây là hình vẽ, và chưa ai dựng nó cho cuốn sách.
 :::
 
-**Tìm số không.**
+**Tìm số 0.**
 
 4. Đặt màn hình nằm phẳng trong túi đóng kín. Đặt lên đó chiếc cốc có 5 cm nước thường. Giữ tờ bìa có tấm phim ở trên cốc.
 5. Nhìn thẳng xuống cốc qua tấm phim. Xoay tấm phim cho đến khi nền trong cốc tối nhất. Rồi xoay tờ bìa, không xoay tấm phim, cho đến khi mũi tên chỉ 0°. Từ giờ trở đi, tờ bìa giữ nguyên hướng này. Một vạch bút chì trên túi giúp bạn nhớ hướng.
@@ -67,11 +67,11 @@ Trang này đoán trước những đường thẳng trong @fig:mir-lab-line. V�
 Góc ứng với bốn độ sâu của một dung dịch có 0,50 g đường trong mỗi mililít. Dải rộng là của ánh sáng xanh lục, nét mảnh là của ánh sáng vàng. Các thanh cho thấy sai số 3° về mỗi phía, là mức mà chúng tôi chờ đợi khi đi tìm điểm tối nhất.
 :::
 
-- **Có phải một đường thẳng đi qua số không không?** Đặt thước qua bốn điểm của bạn và qua 0. Nếu mọi điểm cách thước không quá 3° thì số liệu của bạn khớp với @eq:mir-angle.
+- **Có phải một đường thẳng đi qua số 0 không?** Đặt thước qua bốn điểm của bạn và qua 0. Nếu mọi điểm cách thước không quá 3° thì số liệu của bạn khớp với @eq:mir-angle.
 - **Ánh sáng quay về phía nào?** Theo chiều kim đồng hồ, khi nhìn từ trên xuống. Ánh sáng đi tới bạn từ phía dưới, và bạn nhìn về phía nguồn của nó. Đó là dấu (+).
 - **Góc của bạn quá nhỏ ở mọi độ sâu.** Khi ấy nước đường loãng hơn bạn nghĩ. Bạn đã thêm nước *đến* 200 mL, hay đã thêm 200 mL nước vào đường? Với 200 mL nước và 100 g đường, bạn được khoảng 260 mL.
 - **Nền không bao giờ đen, chỉ xanh lam sẫm hoặc đỏ sẫm.** Màu xanh lục của màn hình có lẫn những màu khác, và mỗi màu quay một góc riêng (@sec:mir-conditions). Hãy lấy vị trí ở giữa xanh lam và đỏ.
-- **Mọi điểm lệch đi cùng một góc.** Khi ấy số không đã dời chỗ. Tờ bìa có bị xoay không?
+- **Mọi điểm lệch đi cùng một góc.** Khi ấy số 0 đã dời chỗ. Tờ bìa có bị xoay không?
 
 Có điều mà bài thực hành này không cho thấy: nó không nói được rằng chính *tay* của đường làm việc ấy. Muốn biết thế, bạn cần ảnh trong gương của đường, mà không cửa hàng nào có. Còn bạn chứng tỏ được là muối không làm được việc ấy.
 

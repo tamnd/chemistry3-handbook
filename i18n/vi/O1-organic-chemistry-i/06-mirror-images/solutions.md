@@ -68,7 +68,7 @@ Với +34, $e = 85\,\%$ của *S*. Các phần là 92,5 và 7,5, và 925 trong 1
 
 Với −10, $e = 25\,\%$ của *R*, phần của *S* là 37,5 phần trăm, và 375 trong 1000 là *S*.
 
-Với 0, lượng dư bằng không, và 500 trong 1000 là *S*.
+Với 0, lượng dư bằng 0, và 500 trong 1000 là *S*.
 :::
 
 ::: answer exr:mir-medicine-forms
@@ -88,7 +88,7 @@ Các dòng của (*S*)-limonene, quinine và (±)-tartaric acid.
 :::
 
 ::: solution exr:mir-false-table
-(*S*)-Limonene phải có −123,8, vì nó là ảnh trong gương của dòng thứ nhất. Quinine thiếu dung môi. Giá trị ấy là của chloroform, còn trong cồn thì là −169 (@fig:mir-rotations). Dấu (±) nghĩa là hỗn hợp racemic, và độ quay của nó bằng không. Giá trị +12,4 thuộc về một tay của tartaric acid. Vậy với quinine, bạn sẽ tra dung môi, và với tartaric acid, bạn sẽ xem các chữ cái hoặc dấu trên chai.
+(*S*)-Limonene phải có −123,8, vì nó là ảnh trong gương của dòng thứ nhất. Quinine thiếu dung môi. Giá trị ấy là của chloroform, còn trong cồn thì là −169 (@fig:mir-rotations). Dấu (±) nghĩa là hỗn hợp racemic, và độ quay của nó bằng 0. Giá trị +12,4 thuộc về một tay của tartaric acid. Vậy với quinine, bạn sẽ tra dung môi, và với tartaric acid, bạn sẽ xem các chữ cái hoặc dấu trên chai.
 :::
 
 ## Hai ý cùng lúc
@@ -118,7 +118,7 @@ Một hỗn hợp racemic, một dung dịch quá loãng hoặc một cái nhãn
 :::
 
 ::: solution exr:mir-zero
-Đó có thể là một hỗn hợp racemic. Đó có thể là một tay trong một dung dịch quá loãng, hoặc là một chất khác với chất ghi trên nhãn. Góc cũng có thể quá nhỏ nên không đọc được. Thứ nhất, hãy đo một dung dịch đặc hơn trong một ống dài hơn. Nếu bây giờ thang nhích đi thì có lượng dư. Thứ hai, hãy đo nhiệt độ sôi và khối lượng riêng rồi so với một cái bảng: chúng cho biết nhãn có đúng không, và chúng như nhau ở cả hai tay. Thứ ba, hãy cho mẫu chảy qua một ống nhồi một chất rắn chỉ có một tay. Hai phần bằng nhau ra cái trước cái sau nghĩa là hỗn hợp racemic. Chỉ một phần đi ra nghĩa là một tay, và khi ấy số không cần một lí do khác.
+Đó có thể là một hỗn hợp racemic. Đó có thể là một tay trong một dung dịch quá loãng, hoặc là một chất khác với chất ghi trên nhãn. Góc cũng có thể quá nhỏ nên không đọc được. Thứ nhất, hãy đo một dung dịch đặc hơn trong một ống dài hơn. Nếu bây giờ thang nhích đi thì có lượng dư. Thứ hai, hãy đo nhiệt độ sôi và khối lượng riêng rồi so với một cái bảng: chúng cho biết nhãn có đúng không, và chúng như nhau ở cả hai tay. Thứ ba, hãy cho mẫu chảy qua một ống nhồi một chất rắn chỉ có một tay. Hai phần bằng nhau ra cái trước cái sau nghĩa là hỗn hợp racemic. Chỉ một phần đi ra nghĩa là một tay, và khi ấy số 0 cần một lí do khác.
 :::
 
 ::: answer exr:mir-syrup
@@ -178,7 +178,7 @@ Hãy hỏi các phân tử nằm ở những vị trí nào.
 :::
 
 ::: answer exr:mir-crystal-turns
-a. Ion formate phẳng, nên nó là ảnh của chính nó trong gương. Trong dung dịch, các ion nằm ở mọi vị trí, và ứng với mỗi vị trí có bấy nhiêu ion ở vị trí đối xứng. Tổng bằng không. b. "Số phân tử ở vị trí đối xứng bằng số phân tử ở vị trí ban đầu." Trong tinh thể, mỗi ion có một chỗ cố định, và các chỗ ấy đi vòng lên như một cầu thang xoắn, tất cả về một phía. Các chỗ đối xứng thì bỏ trống. Chúng có ion trong tinh thể kia. c. Với formate, tay nằm ở cách xếp các mảnh, và nó mất đi khi tinh thể tan. Với tartaric acid, tay nằm trong mỗi phân tử, và nó còn lại.
+a. Ion formate phẳng, nên nó là ảnh của chính nó trong gương. Trong dung dịch, các ion nằm ở mọi vị trí, và ứng với mỗi vị trí có bấy nhiêu ion ở vị trí đối xứng. Tổng bằng 0. b. "Số phân tử ở vị trí đối xứng bằng số phân tử ở vị trí ban đầu." Trong tinh thể, mỗi ion có một chỗ cố định, và các chỗ ấy đi vòng lên như một cầu thang xoắn, tất cả về một phía. Các chỗ đối xứng thì bỏ trống. Chúng có ion trong tinh thể kia. c. Với formate, tay nằm ở cách xếp các mảnh, và nó mất đi khi tinh thể tan. Với tartaric acid, tay nằm trong mỗi phân tử, và nó còn lại.
 :::
 
 ::: hint exr:mir-ring-count

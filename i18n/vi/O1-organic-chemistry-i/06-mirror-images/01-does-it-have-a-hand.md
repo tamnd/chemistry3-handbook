@@ -70,7 +70,7 @@ Trong 2-bromobutane, bốn láng giềng là $\ce{Br}$, $\ce{H}$, $\ce{CH3}$ và
 Một nguyên tử là **trung tâm lập thể** nếu đổi chỗ hai nhóm của nó thì được một phân tử mà không phép xoay nào đưa về trùng với phân tử ban đầu. Trong chương này, đó gần như luôn là một nguyên tử carbon có bốn liên kết đơn với bốn nhóm khác nhau, và ta gọi tắt là *tâm*.
 :::
 
-Bạn có thể thử cả hai phân tử trong @fig:mir-onto-itself. Những viên lớn là phân tử, những viên nhỏ là ảnh của nó trong gương. Con số cho biết các nguyên tử cùng loại cách nhau trung bình bao xa. Với 2-bromopropane, có một phép xoay đưa nó về không. Với 2-bromobutane thì nó không bao giờ về đến không.
+Bạn có thể thử cả hai phân tử trong @fig:mir-onto-itself. Những viên lớn là phân tử, những viên nhỏ là ảnh của nó trong gương. Con số cho biết các nguyên tử cùng loại cách nhau trung bình bao xa. Với 2-bromopropane, có một phép xoay đưa con số về 0. Với 2-bromobutane thì con số không bao giờ về đến 0.
 
 ::: figure fig:mir-onto-itself {fig=o1-06-mirror-onto-itself width=0.95 interactive=mirror-onto-itself}
 Một phân tử với ảnh của nó trong gương chồng lên, khớp hết mức mà phép xoay cho phép. Trái: 2-bromopropane, hai bên trùng nhau. Phải: 2-bromobutane, hai bên không trùng. Các nguyên tử hydrogen không vẽ ra.

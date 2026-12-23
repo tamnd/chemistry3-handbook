@@ -6,14 +6,14 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một nhà hoá học làm ra 2-bromobutane từ but-1-ene và hydrogen bromide. Sản phẩm có một tâm, nên nó phải có tay. Bà đưa nó vào phân cực kế, và thang chỉ số không. Có phải phép thử ở Mục 6.1 đã hỏng?
+Một nhà hoá học làm ra 2-bromobutane từ but-1-ene và hydrogen bromide. Sản phẩm có một tâm, nên nó phải có tay. Bà đưa nó vào phân cực kế, và thang chỉ số 0. Có phải phép thử ở Mục 6.1 đã hỏng?
 
 ## Hai phần bằng nhau {#sec:mir-equal}
 
 Chẳng có gì hỏng cả. Phân tử nào trong ống cũng có tay. Nhưng tay này nhiều bằng tay kia, như trong @fig:mir-equal, và mỗi phân tử quay trái xoá đi việc của một phân tử quay phải.
 
 ::: figure fig:mir-equal {fig=o1-06-equal-parts-dark width=1}
-Mỗi tay một trăm phân tử, trộn lẫn ngẫu nhiên. Các góc quay sang phải và sang trái cộng lại bằng không.
+Mỗi tay một trăm phân tử, trộn lẫn ngẫu nhiên. Các góc quay sang phải và sang trái cộng lại bằng 0.
 :::
 
 ::: definition def:mir-racemate (Hỗn hợp racemic) {lean="none: một định nghĩa bằng lời"}
@@ -22,15 +22,15 @@ Mỗi tay một trăm phân tử, trộn lẫn ngẫu nhiên. Các góc quay san
 
 Cái tên lấy từ một từ Latinh chỉ chùm nho. Lúc đầu người ta đặt nó cho một acid có trong nghề làm rượu vang [@flack2009], và ta sẽ gặp acid ấy ở @sec:mir-pasteur. Nhà hoá học nào làm ra một phân tử có một tâm từ những phân tử không có tay thì được một hỗn hợp racemic. Vì sao phải như vậy là câu hỏi cuối cùng của chương này.
 
-## Số không có hai lí do {#sec:mir-zero}
+## Số 0 có hai lí do {#sec:mir-zero}
 
-Vậy số không trên thang không nói "không có tay". @fig:mir-zero có hai lí do mà bạn đoán được, và một lí do thứ ba là lời cảnh báo.
+Vậy số 0 trên thang không nói "không có tay". @fig:mir-zero có hai lí do mà bạn đoán được, và một lí do thứ ba là lời cảnh báo.
 
 ::: figure fig:mir-zero {fig=o1-06-zero-has-two-reasons width=1}
-Thang chỉ số không, và những thứ có thể đang ở trong ống. Chỉ riêng thang thì không nói được là thứ nào trong ba thứ.
+Thang chỉ số 0, và những thứ có thể đang ở trong ống. Chỉ riêng thang thì không nói được là thứ nào trong ba thứ.
 :::
 
-Dòng thứ ba không hiếm như bạn tưởng. L-Alanine trong nước có độ quay cực riêng chỉ là +2,4. Một dung dịch 0,05 g/mL trong ống 10 cm làm ánh sáng quay 0,12°. Dụng cụ của trường học đọc được đến nửa độ sẽ chỉ số không.
+Dòng thứ ba không hiếm như bạn tưởng. L-Alanine trong nước có độ quay cực riêng chỉ là +2,4. Một dung dịch 0,05 g/mL trong ống 10 cm làm ánh sáng quay 0,12°. Dụng cụ của trường học đọc được đến nửa độ sẽ chỉ số 0.
 
 ## Phần còn dư {#sec:mir-excess}
 
@@ -66,7 +66,7 @@ $$ x = \frac{100 + e}{2}, \qquad y = \frac{100 - e}{2}. $$ {#eq:mir-share}
 Bằng lời thì thế này. Phần của mẫu không nằm trong lượng dư là một hỗn hợp racemic, và nó chia đôi thành hai nửa bằng nhau. Vậy tay còn dư có $e$ và thêm một nửa của phần còn lại.
 
 ::: figure fig:mir-angle-share {fig=o1-06-angle-to-share width=1 interactive=angle-to-share}
-Phần của tay quay phải theo góc, cả hai so với tay tinh khiết. Góc bằng không nghĩa là một nửa, chứ không phải là chẳng có gì.
+Phần của tay quay phải theo góc, cả hai so với tay tinh khiết. Góc bằng 0 nghĩa là một nửa, chứ không phải là chẳng có gì.
 :::
 
 ::: example ex:mir-excess (Đi và về)

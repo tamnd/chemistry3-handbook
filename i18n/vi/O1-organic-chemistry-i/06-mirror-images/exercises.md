@@ -107,7 +107,7 @@ Một hạt 1 mg 2-bromobutane có lượng dư 0,001% của một tay. Trong đ
 ::: exercise exr:mir-crystal-turns {level=3 kind=derivation}
 Tinh thể strontium formate làm ánh sáng quay, và có tinh thể trái, có tinh thể phải. Nếu bạn hoà tan một tinh thể, dung dịch không làm ánh sáng quay [@flack2009]. Ion formate $\ce{HCOO-}$ thì phẳng.
 
-a. Hãy dùng @der:mir-crowd để chứng minh rằng dung dịch phải cho số không. b. Câu nào của chứng minh không đúng với tinh thể? c. Với tartaric acid thì cả dung dịch cũng làm ánh sáng quay. Hai trường hợp này cho biết gì về chỗ ở của tay?
+a. Hãy dùng @der:mir-crowd để chứng minh rằng dung dịch phải cho số 0. b. Câu nào của chứng minh không đúng với tinh thể? c. Với tartaric acid thì cả dung dịch cũng làm ánh sáng quay. Hai trường hợp này cho biết gì về chỗ ở của tay?
 :::
 
 ::: exercise exr:mir-ring-count {level=3 kind=computation}
