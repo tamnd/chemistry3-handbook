@@ -1,0 +1,43 @@
+# P4, chapter 6. The reader makes the second step of A -> B -> C faster. The first step has 1 per hour. The numbers are invented. The still
+# picture is figs/P4/p4-06-make-it-reactive.py, for 5 per hour.
+inputs:
+  - key: r
+    label: {en: "Constant of the second step, <var>k</var>₂", vi: "Hằng số của bước thứ hai, <var>k</var>₂"}
+    unit: "1/h"
+    min: 2
+    max: 100
+    step: 1
+    start: 5
+readout:
+  - key: most
+    label: {en: "Most of B, in parts of A at the start", vi: "Lượng B lớn nhất, so với A ban đầu"}
+    unit: "%"
+    digits: 1
+  - key: when
+    label: {en: "This comes after", vi: "Đạt được sau"}
+    unit: min
+    digits: 0
+  - key: prod
+    label: {en: "C after 2 hours", vi: "C sau 2 giờ"}
+    unit: "%"
+    digits: 1
+say:
+  big:
+    en: "B is easy to see: at its top it is a seventh of the start or more."
+    vi: "Dễ thấy B: lúc nhiều nhất, B bằng một phần bảy lượng ban đầu hoặc hơn."
+  small:
+    en: "B sinks, and its top moves to the left. The curve of C hardly changes."
+    vi: "B giảm xuống và đỉnh của nó dời sang trái. Đường của C gần như không đổi."
+  rare:
+    en: "B is a thin line near zero, and still each molecule of C was a B before."
+    vi: "B chỉ còn là một đường mảnh gần số không, vậy mà mỗi phân tử C đều từng là B."
+# By hand for 5: 5^(-5/4) = 0.1337, and ln 5/4 = 0.402 h = 24.1 min.
+checks:
+  - in: {r: 5}
+    out: {most: 13.374806099528442, when: 24.141568686511505, prod: 83.08422459366747, say: small}
+  - in: {r: 2}
+    out: {most: 25.0, when: 41.58883083359672, prod: 74.76450724155089, say: big}
+  - in: {r: 10}
+    out: {most: 7.742636826811269, when: 15.350567286626971, prod: 84.96274632994474, say: small}
+  - in: {r: 100}
+    out: {most: 0.9545484566618337, when: 2.7910122339321766, prod: 86.32976937003912, say: rare}

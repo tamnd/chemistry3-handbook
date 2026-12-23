@@ -9,7 +9,7 @@ reviewed_by: ""
 Hai chất lỏng, hai phút im lặng, và một cốc chuyển sang màu xanh lam. @fig:fas-summary-three-views gom cả chương vào một hình: bạn thấy gì, các hạt làm gì, và kí hiệu nói gì.
 
 ::: figure fig:fas-summary-three-views {fig=p2-06-summary-three-views width=1}
-Đồng hồ iodine theo ba cách nhìn. Cốc của hỗn hợp thứ ba chuyển xanh sau 120 s, trung bình của các thời gian đo được [@kerr2019]. Các hạt cho biết vì sao cốc chờ. Các định luật cho biết chờ bao lâu, và ấm hơn thì có tác dụng gì.
+Đồng hồ iodine theo ba cách nhìn. Cốc của hỗn hợp thứ ba chuyển xanh lam sau 120 s, trung bình của các thời gian đo được [@kerr2019]. Các hạt cho biết vì sao cốc chờ. Các định luật cho biết chờ bao lâu, và ấm hơn thì có tác dụng gì.
 :::
 
 - *Tốc độ.* Tốc độ của một phản ứng là độ dốc của một nồng độ theo thời gian, chia cho số tỉ lượng. Nhờ vậy một phản ứng có một tốc độ (@def:fas-rate).

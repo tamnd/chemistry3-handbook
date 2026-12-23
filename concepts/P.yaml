@@ -1149,7 +1149,7 @@
   term:
     en: steady-state approximation
     vi: phép gần đúng trạng thái dừng
-  home: P4/06-the-ingredient-that-you-never-see
+  home: P4/06-the-ingredient-that-you-never-see/02-the-steady-state
   prerequisites: [reaction-mechanism]
 - id: transition-state
   term:
@@ -1191,13 +1191,13 @@
     vi: cân bằng nhanh ở bước đầu
   forms:
     en: [pre-equilibria]
-  home: P4/06-the-ingredient-that-you-never-see
+  home: P4/06-the-ingredient-that-you-never-see/03-the-fast-first-balance
   prerequisites: [reaction-mechanism, detailed-balance]
 - id: rate-control
   term:
-    en: rate control
+    en: degree of rate control
     vi: mức kiểm soát tốc độ
-  home: P4/06-the-ingredient-that-you-never-see
+  home: P4/06-the-ingredient-that-you-never-see/04-which-step-controls
   prerequisites: [rate-determining-step]
 - id: collision-frequency
   term:
