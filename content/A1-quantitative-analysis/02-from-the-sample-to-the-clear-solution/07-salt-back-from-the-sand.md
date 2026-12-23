@@ -81,7 +81,7 @@ What the two plates should show. The points are computed for sand that keeps 6 m
 But your sand does not know that it should keep 6 mL. You have weighed the cup each time, so you can compute *your own* prediction before the plates are dry. Say that in plan A the cup holds 58.6 g of salt water. In went $60.0 + 5.0 = \qty{65.0}{g}$ of water and salt, so 6.4 g stayed in the sand, the paper and the first cup. That is $6.4/65.0 = 0.098$ of everything that is dissolved, and 90.2 percent should come back.
 
 In plan B do the same for each wash. If $K_1$, $K_2$ and $K_3$ are the grams that stay after each wash, the share that stays is
-$$ \frac{K_1}{25.0} \times \frac{K_2}{K_1 + 20.0} \times \frac{K_3}{K_2 + 20.0} . $$
+$$ \frac{K_1}{\qty{25.0}{}} \times \frac{K_2}{K_1 + \qty{20.0}{}} \times \frac{K_3}{K_2 + \qty{20.0}{}} . $$
 
 Now compare three things: your first guess, the sum from your cup, and the plate.
 
