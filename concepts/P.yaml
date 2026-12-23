@@ -1265,7 +1265,7 @@
     vi: độ dài dây chuyền
   forms:
     en: [chain lengths]
-  home: P4/10-chains/04-how-long-is-a-chain
+  home: P4/10-chains/04-turns-for-each-start
   prerequisites: [chain-reaction]
 - id: chain-branching
   term:

@@ -18,9 +18,7 @@ Max Bodenstein and Samuel Lind looked for a reason and did not find one. They tr
 
 The answer came twelve years later. It is a wheel. Once you see it you can understand why oil goes bad late and then fast, how a trace of a substance can keep a whole tank quiet, and why some reactions do nothing for a while and then run away.
 
-::: safety {ghs=none}
-This chapter is for reading and computing. Bromine burns the skin and harms the lungs, and hydrogen burns in air. The numbers of 1907 come from trained people in a laboratory. Where a reaction runs away in this chapter, the substances are invented, and the page gives a model and no recipe.
-:::
+*This chapter is for reading and computing.* Bromine burns the skin and harms the lungs, and hydrogen burns in air. The numbers of 1907 come from trained people in a laboratory. Where a reaction runs away in this chapter, the substances are invented, and the page gives a model and no recipe.
 
 ## Goals
 
@@ -43,4 +41,4 @@ The answers are these. In question 1 a chlorine atom is used up in one step and 
 
 ## Predict
 
-A lamp starts a chain in a gas, and you measure how fast the product comes. Now you take a lamp that is four times as bright. Is the reaction twice as fast, four times as fast, or sixteen times as fast? Write down one of the three and your reason. @sec:how-long-is-a-chain has the answer, and it says something about the *length* of the chain too.
+A lamp starts a chain in a gas, and you measure how fast the product comes. Now you take a lamp that is four times as bright. Is the reaction twice as fast, four times as fast, or sixteen times as fast? Write down one of the three and your reason. @sec:turns-for-each-start has the answer, and it says something about the *length* of the chain too.

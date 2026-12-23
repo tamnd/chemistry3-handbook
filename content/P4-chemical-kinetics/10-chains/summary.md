@@ -38,9 +38,9 @@ The first line was found from measurements. The second to the fifth follow from 
 | $k_1$, $k_{-1}$ | constants of the start and the end, with a third partner M | @sec:the-wheel |
 | $k_2$, $k_3$, $k_{-2}$ | constants of the turn and of the brake, L/(mol s) | @sec:the-wheel |
 | $K$ | equilibrium constant of $\ce{Br2 <=> 2Br}$, mol/L | @sec:the-steady-state-solves-it |
-| $N_\mathrm{c}$ | chain length, no unit | @sec:how-long-is-a-chain |
-| $r_\mathrm{i}$ | rate of the starts, mol/(L s) | @sec:how-long-is-a-chain |
-| $I$, $k_\mathrm{e}$ | light that is swallowed, mol/(L s), and the constant of the end | @sec:how-long-is-a-chain |
+| $N_\mathrm{c}$ | chain length, no unit | @sec:turns-for-each-start |
+| $r_\mathrm{i}$ | rate of the starts, mol/(L s) | @sec:turns-for-each-start |
+| $I$, $k_\mathrm{e}$ | light that is swallowed, mol/(L s), and the constant of the end | @sec:turns-for-each-start |
 | $t_\mathrm{wait}$ | waiting time, s | @sec:brakes |
 | $\varphi$ | branches minus ends for one carrier in one unit of time | @sec:a-chain-that-branches |
 | $\beta$, $\omega$, $\tau$ | branches, ends at the wall and ends with a partner in the model | @sec:a-chain-that-branches |
@@ -51,7 +51,7 @@ Answer them with the book closed, a day from now. If one does not come, go to th
 
 1. How can a product slow a reaction that does not run back? (@sec:the-wheel)
 2. Where does the root of the bromine come from, and where the sum under the line? (@sec:the-steady-state-solves-it)
-3. Four times the light: how much faster is the reaction, and how long are the chains? (@sec:how-long-is-a-chain)
+3. Four times the light: how much faster is the reaction, and how long are the chains? (@sec:turns-for-each-start)
 4. Why is a trace enough to hold a chain, and why does it stop to work all at once? (@sec:brakes)
 5. Two chains have $\varphi$ = −0.1 and +0.1. When can you first tell them apart? (@sec:a-chain-that-branches)
 6. What do the numbers of 1907 prove, and what do they leave open? (@sec:the-tables-of-1907)

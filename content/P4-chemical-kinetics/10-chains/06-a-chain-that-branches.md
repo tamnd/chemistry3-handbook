@@ -37,7 +37,7 @@ One carrier is born in each unit of time. How many are there after 10, 20 and 50
 | −1 | 1.0 | 1.0 | 1.0 |
 | −0.1 | 6.3 | 8.6 | 9.9 |
 | 0 | 10 | 20 | 50 |
-| 0.1 | 17 | 64 | 1,474 |
+| 0.1 | 17 | 64 | 1474 |
 | 1 | 22,026 | 490 million | 5 × 10²¹ |
 
 *Look at the second and the fourth line.* At time 10 they are 6 and 17, and you might take them for the same kind of thing. At time 50 one is at rest at 10, and the other has gone past a thousand and will never rest. Between them is a small change of $\varphi$ through zero.
@@ -52,10 +52,10 @@ In a real gas nothing grows without end. The substance is used up, and before th
 Take a moment with @fig:whl-dial. Turn the two numbers and look for the place where the level jumps away.
 
 ::: figure fig:whl-dial {fig=p4-10-difference-dial width=1 interactive=difference-dial}
-Branches and ends for each carrier. Three settings: ends win by a lot, ends win by a little, branches win by a little. In the reader you set both numbers.
+Branches and ends for each carrier. Three settings: ends win by far, ends win by a little, branches win by a little. In the reader you set both numbers.
 :::
 
-You will notice something. Just below zero the level gets higher and higher: at $\varphi$ = −0.1 it is 10, at −0.01 it is 100, at −0.001 it is 1000. A quiet reaction and a runaway do not look alike from far away. But close to the border, the quiet one gives hardly a warning.
+You will notice something. A little below zero the level gets higher and higher: at $\varphi$ = −0.1 it is 10, at −0.01 it is 100, at −0.001 it is 1000. A quiet reaction and a runaway do not look alike from far away. But close to the border, the quiet one gives hardly a warning.
 
 ## A border on a map {#sec:whl-border}
 

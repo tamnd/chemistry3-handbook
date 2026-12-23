@@ -5,7 +5,7 @@ title: The strange law
 Why did Bodenstein and Lind look at this reaction at all? Because they thought they knew it. Eight years before, Bodenstein had measured hydrogen with iodine, and it had the simplest law that two gases can have: the rate goes with the hydrogen and with the iodine [@bodenstein1899]. Bromine is the next element above iodine. The equation is the same. So they wanted a second example of the same kind, to compare it with the first. *A completely analogous reaction*, they wrote. It was not.
 
 ::: figure fig:whl-three-views {fig=p4-10-three-views-chain width=1}
-The reaction in three views. In the glass the red-brown colour of bromine fades. In the gas a single atom goes from molecule to molecule. The curve of the product bends more than a simple law allows.
+The reaction in three views. In the glass the red-brown colour of bromine fades. In the gas a single atom goes from molecule to molecule. The curve of the product is not the one of a simple law.
 :::
 
 This chapter takes the way from the right side of @fig:whl-three-views to the middle: from numbers to a law, and from the law to the atoms.
@@ -45,7 +45,7 @@ So the order in bromine is one half at the start. If you draw the same points ag
 :::
 
 ::: figure fig:whl-root {fig=p4-10-root-of-bromine width=0.8}
-The same eight starts against the square root of the bromine. The line goes through zero, and its slope is 0.0169. Data: [@bodenstein1907], Table 5.
+The same eight starts against the square root of the bromine. The line goes through zero, and its slope is 0.0167. Data: [@bodenstein1907], Table 5.
 :::
 
 What can half an order mean? A molecule cannot take part as a half. But an *atom* of bromine is half a molecule. If a few molecules are open, $\ce{Br2 <=> 2Br}$, then at equilibrium $[\mathrm{Br}]^2 = K[\mathrm{Br_2}]$, and so $[\mathrm{Br}] = \sqrt{K[\mathrm{Br_2}]}$. A square root in a law whispers: *something has come apart into two.* Bodenstein and Lind heard it. They wrote that the bromine reacts as single atoms, and this half of the riddle was open in 1907 already.
@@ -70,7 +70,7 @@ Runs 1 and 2 are the same run twice, and they differ by 0.0003. So a difference 
 
 But a brake for whom? The bromide could spoil the hydrogen or the bromine. Compare two series. In the first there is much hydrogen and little bromine, and in the third it is the other way round. When the product *per bromine* goes up fast, the reaction falls behind fast. When the product per hydrogen goes up fast, it falls behind only a little. So the brake pulls at the bromine. After some trying they found a form that holds for all runs.
 
-::: law law:whl-1907 (The law of 1907) {lean="none: a law found from measured numbers"}
+::: law law:whl-1907 (The law of 1907) {evidence=lab:whl-the-tables-of-1907 lean="none: a law found from measured numbers"}
 For $\ce{H2 + Br2 -> 2HBr}$ in the gas between about 225 and 301 °C, in the dark, the rate is
 $$ r = \frac{k\,[\mathrm{H_2}]\,[\mathrm{Br_2}]^{1/2}}{1 + \dfrac{[\mathrm{HBr}]}{10\,[\mathrm{Br_2}]}}. $$ {#eq:whl-1907}
 :::

@@ -25,8 +25,8 @@ title: Solutions
 4. The last term of line 1 is gone, and so is its place in lines 2, 5 and 6. Lines 3 and 4 stay. Nothing stands under the line any more: $r = k_2(k_1/k_{-1})^{1/2}[\mathrm{A}][\mathrm{X_2}]^{1/2}$.
 :::
 
-::: answer chk:how-long-is-a-chain
-1. $\num{8e-6}/\num{2e-9} = 4000$ turns for each start, and 2000 for each carrier.
+::: answer chk:turns-for-each-start
+1. $(8 \times 10^{-6})/(2 \times 10^{-9}) = 4000$ turns for each start, and 2000 for each carrier.
 2. The carriers that are there go on until they meet a partner. The reaction fades and does not stop at once.
 3. The rate falls to a tenth. The chain is ten times as long.
 4. The bent line needs four times the light for the double rate, and its ends are in pairs. The straight line needs twice the light, and there each carrier ends by itself.
@@ -69,7 +69,7 @@ The number of carriers goes with the root of the light, $\sqrt{9} = 3$, and the 
 :::
 
 ::: solution exr:whl-account-of-iodine
-*First half,* $\ce{I + H2 -> HI + H}$: $26.50 + 218.00 - 106.76 = +137.7$ kJ/mol. *Second half,* $\ce{H + I2 -> HI + I}$: $26.50 + 106.76 - 218.00 - 62.42 = -147.2$ kJ/mol. The sum is −9.4 kJ/mol, the heat of the whole reaction. With bromine the climb was 69.8, so iodine must climb 67.9 kJ/mol more. At 574 K this gives a factor $e^{-67{,}900/(8.314 \times 574)} = \num{6.7e-7}$. The wheel of iodine hardly turns at this temperature. The reaction that Bodenstein measured in 1899 must go another way, without a long chain, and so its law can be simple. The same equation does not mean the same steps.
+*First half,* $\ce{I + H2 -> HI + H}$: $26.50 + 218.00 - 106.76 = +137.7$ kJ/mol. *Second half,* $\ce{H + I2 -> HI + I}$: $26.50 + 106.76 - 218.00 - 62.42 = -147.2$ kJ/mol. The sum is −9.4 kJ/mol, the heat of the whole reaction. With bromine the climb was 69.8, so iodine must climb 67.9 kJ/mol more. At 574 K this gives a factor $e^{-67{,}900/(\const{R} \times 574)} = 6.7 \times 10^{-7}$. The wheel of iodine hardly turns at this temperature. The reaction that Bodenstein measured in 1899 must go another way, without a long chain, and so its law can be simple. The same equation does not mean the same steps.
 :::
 
 ::: answer exr:whl-length-from-rates
@@ -77,7 +77,7 @@ The number of carriers goes with the root of the light, $\sqrt{9} = 3$, and the 
 :::
 
 ::: solution exr:whl-length-from-rates
-The turns are $\num{6.0e-7}/2 = \num{3.0e-7}$ mol/(L s), because one turn makes two P. The starts are $\num{2.0e-9}$. So $N_\mathrm{c} = 150$. A start gives two carriers, and each makes 75 turns. Who forgets the 2 of the product gets 300.
+The turns are $6.0 \times 10^{-7}/2 = 3.0 \times 10^{-7}$ mol/(L s), because one turn makes two P. The starts are $2.0 \times 10^{-9}$. So $N_\mathrm{c} = 150$. A start gives two carriers, and each makes 75 turns. Who forgets the 2 of the product gets 300.
 :::
 
 ::: answer exr:whl-start-and-end
@@ -93,7 +93,7 @@ The starts are $\qty{1.7e-9}{mol/(L.s)}$, the chain length is 300, and three tim
 :::
 
 ::: solution exr:whl-count-the-starts
-The slope of the line is the wait for each unit of inhibitor, and this is one over the rate at which carriers are born, $1/(2r_\mathrm{i})$. So $r_\mathrm{i} = \num{2.0e-5}/(2 \times 6000\ \mathrm{s}) = \qty{1.7e-9}{mol/(L.s)}$. The chain length is $\num{5.0e-7}/\num{1.67e-9} = 300$. The line goes through zero, so three times the amount waits 300 minutes. *The drop:* $2 \times \num{1.67e-9} \times \num{5e-5} \times \num{6.02e23} = \num{1.0e11}$ carriers in a second. Did you guess less? And still this is only one molecule in many billions.
+The slope of the line is the wait for each unit of inhibitor, and this is one over the rate at which carriers are born, $1/(2r_\mathrm{i})$. So $r_\mathrm{i} = 2.0 \times 10^{-5}/(2 \times 6000\ \mathrm{s}) = \qty{1.7e-9}{mol/(L.s)}$. The chain length is $(5.0 \times 10^{-7})/(1.67 \times 10^{-9}) = 300$. The line goes through zero, so three times the amount waits 300 minutes. *The drop:* $2 \times 1.67 \times 10^{-9} \times 5 \times 10^{-5} \times \const{N_A} = 1.0 \times 10^{11}$ carriers in a second. Did you guess less? And still this is only one molecule in many billions.
 :::
 
 ::: answer exr:whl-brake-from-two-pieces
@@ -135,7 +135,7 @@ Fresh oil lasts 50 weeks, and the mixture lasts 5 weeks. Do not mix them.
 :::
 
 ::: solution exr:whl-fresh-and-old
-Fresh oil: $1/0.02 = 50$ weeks. Old oil has nine times the starts, so it would use up 0.18 units in a week, if it had any. The mixture has 0.5 units of antioxidant, and its starts are the mean, $(0.02 + 0.18)/2 = 0.10$ units in a week. This is a wait of 5 weeks. The old oil brings no brake and many starts. So your friend does not save the old oil and loses the fresh one. The numbers are invented, but the direction is not: finish the old bottle or throw it away, and then open the new one.
+Fresh oil: $1/0.02 = 50$ weeks. Old oil has nine times the starts, so it would use up 0.18 units in a week, if it had any. The mixture has 0.5 units of antioxidant, and its starts are the mean, $(0.02 + 0.18)/2 = 0.10$ units in a week. This is a wait of 5 weeks. The old oil brings no brake and many starts. So your friend does not save the old oil and loses the fresh one. The numbers are invented, but the direction is not: if the old oil smells bad, throw it away. If it does not, finish it first, and then open the new one.
 :::
 
 ::: hint exr:whl-two-partners
@@ -181,7 +181,7 @@ After about 5 units of time. A million carriers are there after 115, 61 and 14 u
 :::
 
 ::: solution exr:whl-just-wins
-With the series for $e^{\varphi t}$ you get $n = r_\mathrm{i}t\,(1 + \varphi t/2 + \ldots)$. For $\varphi \to 0$ only $r_\mathrm{i}t$ is left: neither a level nor an exponential, but a straight line. The first correction is $\varphi t/2$. The two numbers for +0.01 and −0.01 differ by the part $\varphi t = 0.01t$, and this is 5 percent at $t$ = 5. There are 5.13 and 4.88 carriers then. At $t$ = 100 there are 172 and 63. *A million:* $t = \ln(1 + 10^6\varphi)/\varphi$, which gives 115, 61 and 13.8. Twice the $\varphi$ is nearly half the time. The number by itself warns badly, because a high level just below the border can be larger than a young runaway. The change warns better: in a chain that settles the growth gets slower with time, and in a runaway it gets faster.
+With the series for $e^{\varphi t}$ you get $n = r_\mathrm{i}t\,(1 + \varphi t/2 + \ldots)$. For $\varphi \to 0$ only $r_\mathrm{i}t$ is left: neither a level nor an exponential, but a straight line. The first correction is $\varphi t/2$. The two numbers for +0.01 and −0.01 differ by the part $\varphi t = 0.01t$, and this is 5 percent at $t$ = 5. There are 5.13 and 4.88 carriers then. At $t$ = 100 there are 172 and 63. *A million:* $t = \ln(1 + 10^6\varphi)/\varphi$, which gives 115, 61 and 13.8. Twice the $\varphi$ is nearly half the time. The number by itself warns badly, because a high level a little below the border can be larger than a young runaway. The change warns better: in a chain that settles the growth gets slower with time, and in a runaway it gets faster.
 :::
 
 ::: hint exr:whl-critical-line

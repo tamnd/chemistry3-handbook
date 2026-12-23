@@ -45,7 +45,7 @@ People who see the five steps for the first time read them as a list: first step
 A box after 0, 1 and 4 turns. The molecules of hydrogen and bromine go down by one in each turn, and the hydrogen bromide goes up by two. The one bromine atom is still there. In the reader you turn the wheel yourself.
 :::
 
-After four turns there are eight molecules of product from one atom, and the atom is ready for the next turn. How often it goes round is a question of numbers, and @sec:how-long-is-a-chain answers it for 1907: about two hundred turns for each start.
+After four turns there are eight molecules of product from one atom, and the atom is ready for the next turn. How often it goes round is a question of numbers, and @sec:turns-for-each-start answers it for 1907: about two hundred turns for each start.
 
 ## The account of one turn {#sec:whl-account}
 

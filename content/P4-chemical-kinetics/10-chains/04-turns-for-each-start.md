@@ -21,8 +21,8 @@ How long was the chain in Leipzig? The turns are easy. At the start of the first
 
 ::: estimate est:whl-two-hundred (From collisions to a length)
 Atoms of bromine at 301 °C, with a diameter of 0.37 nm, have $\qty{1.4e11}{L/(mol.s)}$ as the constant of their collisions with each other. (Chapter 7 shows how to get it. We chose the diameter from the size of the atom.) One in a thousand counts, so the ends have a rate of about
-$$ \num{1.4e8} \times (\num{1.5e-8})^2 / 2 \approx \qty{2e-8}{mol/(L.s)}. $$
-The turns are $\num{3.9e-6}$. So $N_\mathrm{c} \approx \num{3.9e-6}/\num{2e-8} \approx 200$. Read this as *some hundreds*. The one in a thousand is a round number, and so is our diameter.
+$$ 1.4 \times 10^{8} \times (1.5 \times 10^{-8})^2 / 2 \approx \qty{2e-8}{mol/(L.s)}. $$
+The turns are $3.9 \times 10^{-6}$. So $N_\mathrm{c} \approx (3.9 \times 10^{-6})/(2 \times 10^{-8}) \approx 200$. Read this as *some hundreds*. The one in a thousand is a round number, and so is our diameter.
 :::
 
 Two hundred turns, four milliseconds each, for two atoms: a bromine atom carries the chain for about half a second. Then it finds its partner.
@@ -76,7 +76,7 @@ The rate went with the square root of the light. It was about three hundred time
 Suppose that a chain ends in another way: a carrier flies to the glass and sticks there. Then one carrier makes one end, and the balance is $2I = k_\mathrm{w}n$. Now $n = 2I/k_\mathrm{w}$, and four times the light gives four times the rate. *The order in the light tells you how the chain ends*: one half for ends in pairs, one for ends that a carrier finds by itself. You turn a lamp, and you learn who meets whom.
 :::
 
-::: check chk:how-long-is-a-chain
+::: check chk:turns-for-each-start
 1. A chain makes $\qty{8e-6}{mol/(L.s)}$ of turns and has $\qty{2e-9}{mol/(L.s)}$ of starts. How long is it? How many turns does each carrier make, if a start gives two of them?
 2. You switch the lamp off. Why does the reaction not stop at the same moment?
 3. The light is divided by 100. What happens to the rate and to the chain length?

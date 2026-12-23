@@ -51,7 +51,7 @@ Here $K$ is the equilibrium constant of $\ce{Br2 <=> 2Br}$. And this is a small 
 
 ## What the ten says {#sec:whl-ten}
 
-Ten is not a fudge factor any more. It compares two meetings of one hydrogen atom. Put the same amount of bromine and of hydrogen bromide in its way. It reacts with the bromine ten times as often. Christiansen says it in nearly these words [@christiansen1919].
+Ten is not a fudge factor any more. It compares two meetings of one hydrogen atom. If there is as much bromine as hydrogen bromide in its way, it reacts with the bromine ten times as often. Christiansen says it in nearly these words [@christiansen1919].
 
 ::: figure fig:whl-ten {fig=p4-10-ten-means-what width=0.8}
 Which part of the hydrogen atoms goes on with bromine, against the bromide for each bromine. At ten to one it is a half. At the end of the first series, with 16 to one, it is 38 percent.
@@ -72,14 +72,14 @@ The paper used the same ten at four temperatures from 225 to 301 °C, and it fit
 The paper has four temperatures, and four constants. Their line gives an activation energy of 175 kJ/mol. Chapter 5 met such numbers as slopes. Here you can take one apart.
 
 ::: example ex:whl-the-constant-175 (The 175 has two parts)
-The constants of the paper are 0.0856, 0.0159, 0.00260 and 0.000324 at 301.3, 277.5, 251.4 and 225.7 °C. The slope of $\ln k$ against $1/T$ gives $E_\mathrm{a}$ = 175 ± 2 kJ/mol.
+The constants of the paper are 0.0856, 0.0159, 0.00260 and 0.000324 at 301.3, 277.5, 251.4 and 225.7 °C. The slope of $\ln k$ against $1/T$ gives $E_\mathrm{a}$ = 174.7 ± 2.3 kJ/mol.
 
 By @eq:whl-constants $k = k_2K^{1/2}$. A product in $k$ is a sum in $\ln k$, so
 $$ E_\mathrm{a} = E_2 + \tfrac{1}{2}E_\mathrm{bond}. $$
 
 *The bond.* To open one mole of $\ce{Br2}$ takes $2 \times 111.87 - 30.91 = 192.8$ kJ. Half of it is 96.4.
 
-*The rest.* $E_2 = 175 - 96 = 78$ kJ/mol. This is the barrier of the first half of the turn.
+*The rest.* $E_2 = 174.7 - 96.4 = 78.3$ kJ/mol, or 78. This is the barrier of the first half of the turn.
 
 *Is it possible?* This step climbs by 69.8 kJ/mol, and a barrier cannot be lower than the climb. The 78 passes the test, with 8 or 9 left for the way back. So a hydrogen atom that meets a hydrogen bromide needs to climb only 8 or 9. No wonder that the brake works.
 :::
@@ -91,7 +91,7 @@ One number was measured with a thermometer and a clock. The other two come from 
 ## How few they are {#sec:whl-how-few}
 
 With $K$ you can now do what nobody in 1907 could do: count the hidden atoms. The tables of heats and entropies give $K$ = $\qty{1.8e-14}{mol/L}$ at 301 °C. (F1 and P2 show how to come from a table to a constant.) In the first series the bromine at the start is 0.0131 mol/L. So
-$$ [\mathrm{Br}] = \sqrt{\num{1.8e-14} \times 0.0131} = \qty{1.5e-8}{mol/L}, $$
+$$ [\mathrm{Br}] = \sqrt{1.8 \times 10^{-14} \times 0.0131} = \qty{1.5e-8}{mol/L}, $$
 about one atom for 860,000 molecules of bromine. And $k_2 = k/K^{1/2}$ is about $\qty{1.0e4}{L/(mol.s)}$. With the hydrogen of the run, 0.0251 mol/L, a bromine atom waits $1/(k_2[\mathrm{H_2}])$ = 4 milliseconds until a meeting succeeds. For its small world this is a long time, with some tens of millions of meetings.
 
 The hydrogen atom that it leaves behind lives about a nanosecond. The same time ratio is the ratio of their numbers, and that is @fig:whl-which-end.

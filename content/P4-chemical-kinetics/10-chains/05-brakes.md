@@ -11,7 +11,7 @@ There are two ways to hold a wheel. You can turn it back, like the hydrogen brom
 ## Take the carrier {#sec:whl-take}
 
 ::: figure fig:whl-takes {fig=p4-10-brake-takes-the-carrier width=1}
-An antioxidant in oil. The carrier takes a hydrogen atom from it and becomes a harmless molecule. The antioxidant is now a radical, but a lazy one: it does not go on with the chain.
+An antioxidant in oil. The carrier takes a hydrogen atom from it and becomes a molecule that does not go on with the chain. The antioxidant is now a radical, but a lazy one: it does not go on with the chain.
 :::
 
 ::: definition def:whl-inhibitor (Inhibitor) {lean="none: a definition, with nothing to prove"}
@@ -41,7 +41,7 @@ if a start gives two carriers and each inhibitor takes one of them.
 ::: example ex:whl-wait (Thirty minutes from almost nothing)
 An invented chain in a solution has $r_\mathrm{i}$ = $\qty{1.0e-9}{mol/(L.s)}$. Free, it runs at $\qty{2.0e-7}{mol/(L.s)}$, so its chain length is 200. You put in $\qty{3.6e-6}{mol/L}$ of an inhibitor.
 
-*How long does it wait?* $\num{3.6e-6}/(2 \times \num{1.0e-9})$ = 1800 s, or 30 minutes.
+*How long does it wait?* $3.6 \times 10^{-6}/(2 \times 1.0 \times 10^{-9})$ = 1800 s, or 30 minutes.
 
 *How large is this trace?* If there is 1 mol/L of the substance that reacts, it is one molecule in 280,000.
 

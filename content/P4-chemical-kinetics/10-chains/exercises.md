@@ -11,7 +11,7 @@ Oil goes bad in air by a chain. RH is a molecule of the oil, and AH is an antiox
 
 - *(a)* $\ce{R^. + O2 -> ROO^.}$
 - *(b)* $\ce{ROO^. + RH -> ROOH + R^.}$
-- *(c)* $\ce{ROO^. + ROO^. ->}$ molecules without a dot
+- *(c)* $\ce{ROO^.}$ and $\ce{ROO^.}$ give molecules without a dot
 - *(d)* $\ce{ROO^. + AH -> ROOH + A^.}$
 - *(e)* $\ce{ROOH -> RO^. + HO^.}$
 

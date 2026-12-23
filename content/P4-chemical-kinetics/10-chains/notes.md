@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The paper of 1907 has the wheel in its hands and does not see it. Bodenstein and Lind write that the bromine reacts as single atoms. For the brake they guess at a short-lived molecule of two hydrogen atoms and one bromine atom, and then they say that this explains one riddle with another [@bodenstein1907, pages 184 and 190]. What they did not ask is where the *hydrogen* atom goes that is left over. Twelve years later Christiansen asked just that [@christiansen1919].
+The paper of 1907 has the wheel in its hands and does not see it. Bodenstein and Lind write that the bromine reacts as single atoms. For the brake they guess at a short-lived molecule of two hydrogen atoms and one bromine atom, and then they say that this explains one riddle with another [@bodenstein1907, pages 184 and 190]. What they did not ask is where the *hydrogen* atom goes that is left over. Twelve years later Christiansen asked exactly that [@christiansen1919].
 :::
 
 Three names stand at the birth of the wheel: Christiansen, Herzfeld and Polanyi. We read the paper of Christiansen. The other two we know only from the book of Hinshelwood, who names all three together [@hinshelwood1929, page 84]. So we cannot tell you who said what first.
