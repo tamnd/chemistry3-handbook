@@ -40,7 +40,7 @@ def no_gas(dry, wet):
     for x, name, colour in ((0.2, "baking soda", BASE), (3.0, "dry acid", ACID), (5.0, "starch", STARCH)):
         dry.circle((x + 0.1, 0.55), 0.1, color=colour, fill=tint(colour, 0.5), width=0.8)
         dry.text((x + 0.25, 0.55), name, pos="right", gap=2)
-    swim(wet, (0.1, 1.15, 6.5, 6.1), {"HCO3-": 3, "Na+": 4, "H+": 3, "CO2": 2, "H2O": 2}, r=0.3, seed=11, gap=0.2)
+    swim(wet, (0.1, 1.15, 6.5, 6.1), {"HCO3-": 3, "Na+": 5, "H+": 3, "CO2": 2, "H2O": 2}, r=0.3, seed=11, gap=0.2)
     for x, s in ((0.5, "HCO3-"), (2.35, "Na+"), (3.75, "H+"), (5.2, "CO2")):
         ch.molecule(wet, (x, 0.55), s, r=0.15 if s != "HCO3-" else 0.14, shapes=SHAPES)
         wet.label((x + (0.25 if s in ("Na+", "H+") else 0.32), 0.55), ch.tex(s), pos="right", gap=2)

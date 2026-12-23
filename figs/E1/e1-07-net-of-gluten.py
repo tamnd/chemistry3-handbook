@@ -56,5 +56,5 @@ def net_of_gluten(a, b):
     b.text((3.2, 1.3), "pull")
     a.point((0.5, 0.5), color=JOINT, r=2.4)
     a.text((0.5, 0.5), "joint: two sulfur atoms", pos="right", gap=4)
-    b.point((0.5, 0.5), color=CRUST, r=2.6)
+    b.circle((0.42, 0.5), 0.16, n=30, color=CRUST, fill=tint(CRUST, 0.6), width=0.7)
     b.text((0.5, 0.5), "small round protein", pos="right", gap=4)

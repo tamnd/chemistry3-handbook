@@ -6,7 +6,7 @@ title: Small Cooks
 
 A bread dough has no baking powder in it. It has flour, water, salt and a few grams of yeast, and it stands under a cloth for an hour. Then it is twice as large. Who made the gas?
 
-Yeast is alive. Each grain in the packet holds a great number of cells of a fungus, dried and at rest. One cell is round, and most are only 3 to 4 µm wide [@wikipediayeast2026]. Three hundred of them in a row are one millimetre. In warm water they wake up within minutes, and then they do what every living thing does: they eat.
+Yeast is alive. Each grain in the packet holds a great number of cells of a fungus, dried and at rest. One cell is round or a little oval, and it is only 5 to 10 µm wide [@wikipediabakersyeast2026]. One to two hundred of them in a row are one millimetre. In warm water they wake up within minutes, and then they do what every living thing does: they eat.
 
 @fig:bak-yeast-near shows the whole cook. It has no mouth and no hands. Sugar goes in through its skin, and carbon dioxide and alcohol come out. For a cell this is a way to get energy without oxygen. For us it is bread and beer.
 
@@ -15,7 +15,7 @@ In a fermentation small living cells take sugar apart without using oxygen and l
 :::
 
 ::: figure fig:bak-yeast-near {fig=e1-07-yeast-near width=0.8}
-Yeast cells in a light microscope. A small cell grows out of the side of a large one, and that is how yeast has children. The page of the photograph gives no scale, so the label has the usual size of a cell.
+Yeast cells in a light microscope. A small cell grows out of the side of a large one, and that is how yeast has children [@wikipediayeast2026]. The page of the photograph gives no scale, so the label has the usual size of a cell.
 :::
 
 The sugar that a cell uses first is glucose, $\ce{C6H12O6}$. One molecule of it becomes two of alcohol and two of carbon dioxide, as @fig:bak-sugar-to-gas-and-alcohol shows:
@@ -73,7 +73,7 @@ How far one dough rises at three temperatures. The curves are a model with simpl
 So why not make it hotter still? @fig:bak-yeast-by-warmth has the answer. The curve climbs, and then it falls off a cliff.
 
 ::: figure fig:bak-yeast-by-warmth {fig=e1-07-yeast-by-warmth width=0.85}
-How fast yeast makes gas in a dough, compared with its best speed. The line is a smooth curve through three measured facts. Yeasts of this family stop between 1 and 4 °C [@salvado2011]. The gas comes fastest at 40 °C [@chiotellis2003]. Above 50 °C the cells die within minutes [@channaiah2016].
+How fast yeast makes gas in a dough, compared with its best speed. The line is a smooth curve through three measured facts. Bread yeast and its nearest relatives stop between 1 and 4 °C [@salvado2011]. The gas comes fastest at 40 °C [@chiotellis2003]. Above 50 °C the cells die within minutes [@channaiah2016].
 :::
 
 Two things happen at once in the heat. All reactions get faster when it is warmer, because the molecules hit each other harder and more often. That is the climb. But an enzyme works only as long as it keeps its shape, and heat shakes it. Above some temperature the folds come undone, the hollow is gone, and the tool is a loose thread. A boiled egg shows the same on a larger scale. It does not become liquid again when it cools, and a cell whose proteins have come undone does not wake up again.

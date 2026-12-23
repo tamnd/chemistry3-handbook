@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.32pt" height="183.95pt" viewBox="0 0 361.32 183.95">
 <!-- figure e1-07-net-of-gluten from figs/E1/e1-07-net-of-gluten.py, function net_of_gluten; fig:bak-net-of-gluten -->
-<metadata id="m3-figure">{"name": "e1-07-net-of-gluten", "source": "figs/E1/e1-07-net-of-gluten.py", "function": "net_of_gluten", "labels": ["fig:bak-net-of-gluten"], "sha256": "bb910cea94fd7e4806a710020273c01876f4a6ba05bb4d482186aa373150574b", "kind": "particles", "alt": "Two nets of five blue chains with orange joints and small brown balls in the holes. At rest the chains lie in high loops. In the stretched net the loops are flat, the net is one and a half times as wide, and all joints still hold."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-net-of-gluten", "source": "figs/E1/e1-07-net-of-gluten.py", "function": "net_of_gluten", "labels": ["fig:bak-net-of-gluten"], "sha256": "c31c078ab209e6492d204993a58afa537c5060362a36552c31fa0b197bf5327b", "kind": "particles", "alt": "Two nets of five blue chains with orange joints and small brown balls in the holes. At rest the chains lie in high loops. In the stretched net the loops are flat, the net is one and a half times as wide, and all joints still hold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -88,6 +88,9 @@
 </clipPath>
 <clipPath id="clip-5">
 <path clip-rule="nonzero" d="M 199.62 17 L 358.66 17 L 358.66 75 L 199.62 75 Z M 199.62 17 "/>
+</clipPath>
+<clipPath id="clip-6">
+<path clip-rule="nonzero" d="M 199.62 137 L 225 137 L 225 164.26 L 199.62 164.26 Z M 199.62 137 "/>
 </clipPath>
 </defs>
 <path fill="#d0b7a0" stroke-width="0.697" stroke="#8a4b12" stroke-miterlimit="10" d="M 64.23 -107.07 C 64.23 -104.91 62.48 -103.15 60.32 -103.15 C 58.16 -103.15 56.41 -104.91 56.41 -107.07 C 56.41 -109.23 58.16 -110.98 60.32 -110.98 C 62.48 -110.98 64.23 -109.23 64.23 -107.07 Z M 64.23 -107.07 " transform="matrix(0.998, 0, 0, -0.998, -10.121, 2.705)"/>
@@ -214,7 +217,10 @@
 <path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.88 Z M 3.81 0 " transform="matrix(-0.998, 0, 0, 0.998, 219.885, 132.007)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 303.51 -129.55 L 349.28 -129.55 " transform="matrix(0.998, 0, 0, -0.998, -10.121, 2.705)"/>
 <path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.88 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(0.998, 0, 0, -0.998, 336.497, 132.007)"/>
-<path fill="#8a4b12" d="M 214.96 151.5 C 214.96 150.07 213.81 148.91 212.38 148.91 C 210.95 148.91 209.79 150.07 209.79 151.5 C 209.79 152.93 210.95 154.09 212.38 154.09 C 213.81 154.09 214.96 152.93 214.96 151.5 Z M 214.96 151.5 "/>
+<path fill="#d0b7a0" d="M 214.33 151.5 C 214.33 149.34 212.59 147.6 210.43 147.6 C 208.27 147.6 206.52 149.34 206.52 151.5 C 206.52 153.66 208.27 155.41 210.43 155.41 C 212.59 155.41 214.33 153.66 214.33 151.5 Z M 214.33 151.5 "/>
+<g clip-path="url(#clip-6)">
+<path fill="none" stroke-width="0.697" stroke="#8a4b12" stroke-miterlimit="10" d="M 224.87 -149.07 C 224.87 -146.91 223.13 -145.17 220.96 -145.17 C 218.8 -145.17 217.05 -146.91 217.05 -149.07 C 217.05 -151.24 218.8 -152.99 220.96 -152.99 C 223.13 -152.99 224.87 -151.24 224.87 -149.07 Z M 224.87 -149.07 " transform="matrix(0.998, 0, 0, -0.998, -10.121, 2.705)"/>
+</g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="261.37" y="13.184"/>
 <use xlink:href="#glyph-0-1" x="264.86" y="13.184"/>

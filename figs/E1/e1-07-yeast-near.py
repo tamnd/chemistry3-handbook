@@ -1,4 +1,4 @@
-"""E1, Chapter 7, fig:bak-yeast-near. A photograph of yeast cells in a light microscope, by Masur, 2006."""
+"""E1, Chapter 7, fig:bak-yeast-near. A photograph of yeast cells in a light microscope, by Masur, 2010."""
 
 from _e1_07 import page, pointer
 
@@ -13,6 +13,6 @@ def yeast_near(c):
     page(c, WIDE, H)
     q = photo.show(c, photo.read("photos/yeast-cells-dic"), 6.3, at=(0.2, 6.1))
     pointer(c, q.p((490, 200)), (6.9, 4.7), "one cell, usually")
-    c.text((6.9, 4.2), "3 to 4 µm wide", pos="right", gap=2)
+    c.text((6.9, 4.2), "5 to 10 µm wide", pos="right", gap=2)
     pointer(c, q.p((660, 520)), (6.9, 2.9), "a young cell")
     pointer(c, q.p((800, 690)), (6.9, 1.5), "the old cell")

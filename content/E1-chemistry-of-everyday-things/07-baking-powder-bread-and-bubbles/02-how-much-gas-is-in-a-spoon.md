@@ -25,7 +25,7 @@ That is a milk carton and a half. The gas has a mass too. With $M_\mathrm{g} = \
 @fig:bak-spoon-to-litres draws the powder and its gas to the same scale. The powder filled 5 mL. The gas fills nearly 300 times as much. This is why a small spoon can lift a whole cake.
 
 ::: figure fig:bak-spoon-to-litres {fig=e1-07-spoon-to-litres width=1}
-A teaspoon of baking soda as a cube of 5 mL, and its gas as a cube of 1.46 L, both to the same scale. The litre carton of milk is there for comparison.
+A teaspoon of baking soda as a cube of 5 mL, and its gas as a cube of 1.46 L, and a litre carton of milk for comparison. All three have the same scale.
 :::
 
 ::: law law:bak-one-for-one (One for one with acid, one for two by heat) {evidence=lab:nam-two-powders lean="none: a count of particles in two equations; the atoms are checked by the book program"}
@@ -108,7 +108,7 @@ How one litre of gas in wet dough would grow on the way through the oven, if no 
 
 At 70 °C the litre has grown to 1.6 L, and at 95 °C it would be 7.3 L. No cake grows sevenfold. By then its walls are stiff, and many have torn, so the steam finds a way out. But the curve shows why a batter still climbs when all the powder is used up, and why it climbs most in the last minutes before it sets. Yorkshire puddings and cream puffs go up with steam and nearly nothing else [@wikipedialeavening2026].
 
-How does the spoon in a real recipe compare with this? A group in France baked pound cakes with 100 g of flour in about 340 g of batter and changed only the baking powder [@asamoah2023]. Their powder held 42 percent baking soda, more than the one above. The best cake had 2.75 g of it. This gives 0.34 L of gas at 25 °C, about as much as the batter itself takes up. With 4.52 g there was more gas, and the cake was *smaller*. The bubbles grew too large for their walls and broke. So more powder is not more cake, and @sec:bak-walls is about the walls.
+How does the spoon in a real recipe compare with this? A group in France baked pound cakes with 100 g of flour in about 340 g of batter and changed only the baking powder [@asamoah2023]. Their powder held 42 percent baking soda, more than the one above. The best cake had 2.75 g of it. This gives 0.34 L of gas at 25 °C, about as much as the batter itself takes up. With 4.52 g there was more gas, and the cake was *smaller*. The authors think that the bubbles in this batter swelled until little was left between them. Then they ran together, came to the top and burst. So more powder is not more cake, and @sec:bak-walls is about the walls.
 
 ::: check chk:bak-spoon
 1. How many litres of gas do 10 g of baking soda give with enough acid, and how many with heat and no acid?

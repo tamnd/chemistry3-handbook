@@ -19,7 +19,7 @@ The third heap is starch, the same white powder that thickens a sauce. It makes 
 A packet of baking soda holds only the first heap. That is the whole difference between the two powders in @fig:bak-two-cups-cold-water. In the left cup the acid is missing.
 
 ::: remark rem:bak-acid-base (From zero: acid and base)
-An acid gives hydrogen ions to water, a base takes them away; one step of pH is a factor of ten. An ion is an atom or a group of atoms with an electric charge, plus or minus. The hydrogen ion is the smallest of all, $\ce{H+}$, and it is what tastes sour in lemon juice, in vinegar and in sour milk.
+An acid gives hydrogen ions to water, and a base takes them away. An ion is an atom or a group of atoms with an electric charge, plus or minus. The hydrogen ion is the smallest of all, $\ce{H+}$, and it is what tastes sour in lemon juice, in vinegar and in sour milk.
 
 The pH is the number for this. Pure water has pH 7. Below 7 there are more hydrogen ions than in pure water, above 7 there are fewer. A drink of pH 3 has ten times as many as a drink of pH 4. Baking soda is a weak base: it takes hydrogen ions away.
 :::
@@ -31,7 +31,7 @@ Where is the gas before the water comes? Many people think of a sponge: the powd
 ::: misconception mis:bak-gas-in-powder (The gas is in the powder)
 *"Baking powder is full of gas, and the water lets it out."*
 
-In one test, 100 g of a baking powder gave 15.6 g of carbon dioxide [@lubasch2018]. In a warm room this gas fills 8.7 L. But a teaspoon of baking powder has a volume of 5 mL and a mass of about 5 g, so the 100 g fill only 100 mL. Gas for a big cooking pot would sit in a small coffee cup, 87 times squeezed. Such a tin would be a pressure bottle, and it would hiss when the lid comes off. It does not. There is no gas in the powder. It is made in the moment when the parts meet, as @sec:bak-two-powders shows. We found no study that says how many people have this thought.
+In one test, 100 g of a baking powder gave 16.0 g of carbon dioxide [@lubasch2018]. In a warm room this gas fills 8.9 L. But a teaspoon of baking powder has a volume of 5 mL and a mass of about 5 g, so the 100 g fill only 100 mL. Gas for a big cooking pot would sit in a small coffee cup, 89 times squeezed. Such a tin would be a pressure bottle, and it would hiss when the lid comes off. It does not. There is no gas in the powder. It is made in the moment when the parts meet, as @sec:bak-two-powders shows. We found no study that says how many people have this thought.
 :::
 
 @fig:bak-no-gas-in-the-tin shows why the tin waits and the cup does not. In a dry grain each ion sits in its place, held by its neighbours. The acid and the baking soda touch only where two grains touch, and that is almost nowhere. Water takes the grains apart. Now the ions swim, and in a drop of water they meet each other many times in a second.
@@ -69,13 +69,13 @@ Now the old recipe makes sense. Fresh milk has almost no acid. When milk turns, 
 There is a second reason to prefer the tin. Nobody knows how sour the milk is today. The makers of the powder weigh their acid, and @fig:bak-acids-of-the-kitchen shows with which number.
 
 ::: figure fig:bak-acids-of-the-kitchen {fig=e1-07-acids-of-the-kitchen width=1}
-Acids for baking. The number in the third column says how many grams of baking soda 100 g of the acid can use up. The value of citric acid is computed in this chapter, the others are from a table.
+Acids for baking. The number in the third column says how many grams of baking soda 100 g of the acid can use up. The values of lactic acid and citric acid are computed in this chapter, the others are from a table [@wikipediabakingpowder2026].
 :::
 
 The last column is as important as the number. Lemon juice, vinegar and cream of tartar act as soon as they are wet. Then the cook has to hurry, because the gas escapes from the bowl while the oven is still getting warm. Other salts dissolve or react slowly in the cold, and they give most of their gas in the heat. @fig:bak-now-and-in-the-oven compares four of them.
 
 ::: figure fig:bak-now-and-in-the-oven {fig=e1-07-now-and-in-the-oven width=1}
-How much of the gas comes in the bowl and how much in the oven. SAPP is sodium pyrophosphate, sold in several grades; its number is the share in the bowl. The grade depends on how the factory makes it.
+How much of the gas comes in the bowl and how much in the oven. SAPP is sodium pyrophosphate, sold in several grades; its number is the share in the bowl [@asamoah2023]. The value of the phosphate is from another source [@wikipediabakingpowder2026]. The grade depends on how the factory makes it.
 :::
 
 Look at the lowest bar and at the highest one. A powder with only the acid of the lowest bar loses two thirds of its gas within about two minutes after mixing [@wikipediabakingpowder2026]. With the acid of the highest bar, nine tenths wait for the oven [@asamoah2023]. A maker who mixes a quick acid with a slow one gets both: small bubbles now, which make the batter light, and a second push in the oven. On the tin this is called *double-acting*.
@@ -89,7 +89,7 @@ At the back of the shelf stands a tin that somebody opened two winters ago. Is i
 In the test of @fig:bak-old-tin-test, sachets with 10 g of powder stood in a store for 90 days and had lost nearly nothing. Others stood at 40 °C in damp air. They had lost a third. Another mixture in the same test, with an acid that is quicker and not protected, kept only 4 percent of its gas. So damp and warmth decide, and the date on the tin is a guess about your shelf.
 
 ::: figure fig:bak-old-tin-test {fig=e1-07-old-tin-test width=0.85}
-Carbon dioxide from 100 g of a baking powder, in paper sachets, before and after storage [@lubasch2018]. Two bars stand for 90 days: one sachet lay in the store, the other in warm and damp air.
+Carbon dioxide from 100 g of a baking powder, in sachets of paper lined with plastic, before and after storage [@lubasch2018]. Two bars stand for 90 days: one sachet lay in the store, the other in warm and damp air.
 :::
 
 The simple test is the one in @fig:bak-foam-in-hot-water. Cooks stir a little of the powder into a cup of hot water. A good powder foams at once.
@@ -97,7 +97,7 @@ The simple test is the one in @fig:bak-foam-in-hot-water. Cooks stir a little of
 ::: misconception mis:bak-one-powder (Baking soda and baking powder are the same)
 *"The recipe says baking powder, I have baking soda. White is white."*
 
-Compare the lists in @sec:bak-two-powders. A spoon of baking powder holds less than a third of a spoon of baking soda, and it has its acid with it. A full spoon of baking soda in its place brings three times too much of the base and no acid at all. The cake turns out yellow, it tastes of soap, and it can even be flatter. We found no study that counts this mistake.
+Compare the lists in @sec:bak-two-powders. A spoon of baking powder holds less than a third of a spoon of baking soda, and it has its acid with it. A full spoon of baking soda in its place brings more than three times as much baking soda, and no acid at all. The cake turns out yellow, it tastes of soap, and it can even be flatter. We found no study that counts this mistake.
 :::
 
 ::: figure fig:bak-foam-in-hot-water {fig=e1-07-foam-in-hot-water width=0.8}

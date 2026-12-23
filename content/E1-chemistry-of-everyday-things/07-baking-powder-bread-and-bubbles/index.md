@@ -10,7 +10,7 @@ Many families have an old cookbook with a page like @fig:bak-old-recipe-line. On
 
 Why should a cake care whether the milk is sour? Milk that has turned is what most people throw away, and here it is part of the plan. And what is in the tin that is not in the soda? Both are white powders, and both make a cake rise.
 
-Such lines were good practice in their time. Around 1800, cooks in North America lifted their cakes with a salt from wood ash and an acid such as sour milk. Later they used baking soda with sour milk, vinegar or cream of tartar, and in the 1840s the first ready mixtures in a tin came on sale [@wikipediabakingpowder2026]. The cooks knew what worked. The reason for it is chemistry, and it fits in one spoon.
+Such lines were good practice in their time. Around 1800, cooks in North America lifted their cakes with a salt from wood ash and an acid such as sour milk. Later they used baking soda with sour milk, vinegar or cream of tartar, and in the 1840s the first ready mixtures came on sale [@wikipediabakingpowder2026]. The cooks knew what worked. The reason for it is chemistry, and it fits in one spoon.
 
 Look at the two cups in @fig:bak-two-cups-cold-water. In both is the same cold water from the tap. A spoon of baking soda goes into the left one, falls to the bottom and slowly disappears. A spoon of baking powder goes into the right one, and at once the water turns white and foams. Nothing else was added.
 

@@ -32,7 +32,7 @@ The example in @sec:bak-gas-in-a-spoon had 1.46 L from a spoon of baking soda. A
 
 Why does an open cola not turn to foam in one moment? There is far too much gas in it, and all of it should come out. But look at a glass: the bubbles come in strings, each from one fixed point on the wall, and the clear liquid between them stays clear.
 
-A bubble has a skin of water, and this skin pulls together like the rubber of a balloon. In a small bubble it pulls hardest, and it squeezes the gas back into the water. In a drink the limit is a radius of about 0.7 µm [@ligerbelair2021]. A smaller bubble disappears, a larger one grows. A few molecules that meet by chance are much smaller than that. They never get over the limit.
+A bubble has a skin of water, and this skin pulls together like the rubber of a balloon. In a small bubble it pulls hardest, and it squeezes the gas back into the water. In a cold beer the limit is a radius of about 0.7 µm [@ligerbelair2021]. A smaller bubble disappears, a larger one grows. A few molecules that meet by chance are much smaller than that. They never get over the limit.
 
 So almost every bubble needs a start that is large enough. It finds one where air was caught when the drink was poured: in a hollow fibre from a kitchen towel, in dust, in a scratch in the glass (@fig:bak-bubble-needs-a-place). Gas goes from the drink into this small pocket. The pocket gets larger, a bubble tears off, and some gas stays behind for the next one. That is how a string of pearls comes from one point.
 
@@ -57,7 +57,7 @@ Why does it grow? The first idea is the pressure: deep water presses harder, and
 ::: misconception mis:bak-bubbles-are-air (Bubbles in a drink are air)
 *"The bubbles in cola are air, and so are the bubbles in boiling water."*
 
-The bubbles in cola are carbon dioxide with a little water vapour. Air was only the seed in the scratch (@sec:bak-gas-that-waits). In boiling water the large bubbles are water itself, as a vapour. Only the first small ones, which sit on the wall of the pot long before the water boils, come from air that was dissolved. The thought that a boiling liquid falls apart into something else is well known from studies in schools [@schmidt2009]. We found no study that asks about cola.
+The bubbles in cola are carbon dioxide with a little water vapour. Air was only the seed in the scratch (@sec:bak-gas-that-waits). In boiling water the large bubbles are water itself, as a vapour. Only the first small ones, which sit on the wall of the pot long before the water boils, come from air that was dissolved. The thought that a boiling liquid falls apart into something else was found in a study in schools [@schmidt2009]. We found no study that asks about cola.
 :::
 
 ## Why it goes flat
@@ -65,7 +65,7 @@ The bubbles in cola are carbon dioxide with a little water vapour. Air was only 
 An open bottle loses its gas until the drink holds no more than the thin carbon dioxide of the room air can press in. That is nearly nothing. How fast it goes shows in a test with cola at 23 °C: after 24 hours in the open bottle about 40 percent of the gas was left [@taylor2014]. @fig:bak-cola-loses-mass has the curve.
 
 ::: figure fig:bak-cola-loses-mass {fig=e1-07-cola-loses-mass width=0.85}
-How much gas an open half-litre bottle still holds, if it starts with 3 g. The line for 23 °C goes through the value of the test after one day, with the same share lost in each hour. The dashed line for the fridge only shows the direction; we have no measured number for it.
+How much gas an open half-litre bottle still holds, if it starts with 3 g. The test had a cola without sugar and counted from ten minutes after the opening. The line for 23 °C goes through its value after one day, with the same share lost in each hour. The dashed line for the fridge only shows the direction; we have no measured number for it.
 :::
 
 In the warm it goes faster, for two reasons. A warm drink holds less gas. Under carbon dioxide at the pressure of the air a litre of beer takes up about 1.6 g at 20 °C and 2.4 g at 6 °C [@ligerbelair2021]. And in the warm all molecules move faster, so they find the way out sooner. Shaking is worse than warmth, because it beats air into the drink, and each small bubble of air is a place to start.
