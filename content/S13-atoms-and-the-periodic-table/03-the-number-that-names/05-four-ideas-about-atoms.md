@@ -9,7 +9,7 @@ Each of these ideas sounds good, and each has a grain of truth. Say yes or no fi
 
 Ask the question for a red neon lamp. It has three kinds of neon atoms in it, as @fig:zed-isotopes-in-a-lamp shows, and all three are isotopes of neon. All three are stable. Not one of them is "the normal one". In @sec:zed-build you built all three.
 
-*Each* atom is an isotope of its element, as each day is a day of the week. Of the 47 kinds of atoms that nature has for the elements 1 to 20, 45 count as stable [@iaealivechart2026]. The word became known through the news, and the news tell of the few that decay.
+*Each* atom is an isotope of its element, as each day is a day of the week. Of the 47 kinds of atoms that nature has for the elements 1 to 20, 45 count as stable [@iaealivechart2026]. The word became known through the news, and the news tells of the few that decay.
 :::
 
 ::: figure fig:zed-isotopes-in-a-lamp {fig=s13-03-misconception-isotope-danger width=1}

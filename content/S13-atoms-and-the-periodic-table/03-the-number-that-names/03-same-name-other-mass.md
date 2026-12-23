@@ -8,7 +8,7 @@ Cards A and B are both carbon. One has six neutrons, and the other one has eight
 *Isotopes* of an element are atoms with the same $Z$ and with different $N$. They have the same name, and they stand in the same box of the table. The word is made from two Greek words for "same place". Volume P1 has the definition and tells how to weigh them.
 :::
 
-@fig:zed-hydrogen-family has the three isotopes of hydrogen. They are the only isotopes with names of their own. The second one is called deuterium, and the third one tritium.
+@fig:zed-hydrogen-family has the three isotopes of hydrogen. They are the only isotopes that have names of their own today. The second one is called deuterium, and the third one tritium.
 
 ::: figure fig:zed-hydrogen-family {fig=s13-03-hydrogen-family width=1}
 Three atoms, and each is hydrogen. The nuclei are drawn far too large.

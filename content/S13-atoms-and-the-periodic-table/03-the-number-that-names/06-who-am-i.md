@@ -56,7 +56,7 @@ The lab takes about an hour, with one player or with two. You need four sheets o
 3. Sort all 24 cards by element, one row for each. @fig:zed-lab-cards shows the beginning. How many rows do you get, and which row is the longest?
 4. Now sort the same cards by the number of electrons. Which heap is the largest? How many elements are in it?
 
-**For two players.** One player covers one more number or sign on a card with a finger. The other one works it out. Never cover two, because then no card can be solved for sure. On which cards does it still work?
+**For two players.** One player covers one more number or sign on a card with a finger. The other one works it out. Never cover two, because then no card can be solved for sure. On which cards can the other player still work it out, if you choose the right place to cover?
 
 :::
 
@@ -98,7 +98,7 @@ Finish your own cards before you read on. The bold ones were missing.
 - **The two open cards.** Card 10 has a name and a charge, but nothing about the mass. Calcium has six isotopes, and the card does not say which one it is. Card 20 is nitrogen-15 for sure. It does not say how many electrons are there, so it could be an atom or an ion.
 - **By element.** There are 14 rows. Carbon and oxygen have three cards each. In the row of oxygen you find oxygen-18, and oxygen-16 twice, once as an atom and once as an ion.
 - **By electrons.** The largest heap has ten electrons, and there are seven cards in it. They belong to six elements. The next heap has 18 electrons and five cards. So a heap is not an element.
-- **One more covered.** It works on eight cards: 2, 7, 9, 14, 15, 19, 21 and 23. All of them have the symbol and a number that tells the mass. The symbol is worth two numbers, because it gives $Z$ and the electrons together.
+- **One more covered.** It works on eight cards, if you cover the right entry: 2, 7, 9, 14, 15, 19, 21 and 23. All of them have the symbol and a number that tells the mass. The symbol is worth two numbers, because it gives $Z$ and the electrons together.
 
 ## Change one thing
 

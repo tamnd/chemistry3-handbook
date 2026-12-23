@@ -12,7 +12,7 @@ The charge and the mass of four nuclei, both counted in protons. The two bars ar
 
 ## A guess that adds up {#sec:zed-a-guess}
 
-What would you guess? In the 1920s only two particles were known, the proton and the electron [@chadwick1935]. So many people thought like this. Helium has four protons in the nucleus and two electrons beside them, in the same tiny place. The charge is $4 - 2 = 2$. The mass is that of four protons, because electrons weigh next to nothing. Everything fits, as @fig:zed-guess-electrons shows.
+What would you guess? In the 1920s only two building blocks of matter were known, the proton and the electron [@chadwick1935]. So many people thought like this. Helium has four protons in the nucleus and two electrons beside them, in the same tiny place. The charge is $4 - 2 = 2$. The mass is that of four protons, because electrons weigh next to nothing. Everything fits, as @fig:zed-guess-electrons shows.
 
 ::: figure fig:zed-guess-electrons {fig=s13-03-guess-electrons-inside width=1}
 Two pictures of the same helium nucleus. Both have the right charge and the right mass. So the sum cannot tell us which one is right.
@@ -70,7 +70,7 @@ Card C has $Z = 7$, so it is nitrogen. $A = 7 + 7 = 14$, and the charge is $7 - 
 *Look back.* Cards B and C have the same mass number, 14, and they are different elements. Card C is not a whole atom. It is a nitrogen atom that has lost one electron. This happens in the air when a spark goes through it.
 :::
 
-So A is from the pencil and C is from the bottle. Card B is from the old wood. Among the carbon atoms of wood a few, a tiny share, are like this one.
+So A is from the pencil and C is from the bottle. In the bottle C had seven electrons. It lost one when it was taken out for the card. Card B is from the old wood. Among the carbon atoms of wood a few, a tiny share, are like this one.
 
 ::: example ex:zed-gold (The neutrons of gold)
 All gold in nature is made of atoms with $Z = 79$ and $A = 197$ [@iaealivechart2026]. How many neutrons does such an atom have, and how many electrons?

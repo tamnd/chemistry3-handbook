@@ -127,7 +127,7 @@ The number of protons is the same, and the ion is lighter, not heavier.
 :::
 
 ::: solution exr:zed-find-the-mistake
-"The ion $\ce{Na+}$ has one *electron less* than the sodium atom. So it is a little *lighter*." How much lighter? An electron has about 1/1800 of the mass of a proton, and sodium-23 has 23 particles in its nucleus. So the difference is about one part in $1800 \times 23 = 41\,400$.
+"The ion $\ce{Na+}$ has one *electron less* than the sodium atom. So it is a little *lighter*." How much lighter? An electron has about 1/1800 of the mass of a proton, and sodium-23 has 23 particles in its nucleus. So the difference is about one part in $1800 \times 23 = 41{,}400$.
 :::
 
 ::: answer exr:zed-neutrons-per-proton
@@ -155,7 +155,7 @@ Write $v_1$ for hydrogen and $v_{14}$ for nitrogen. In $v_1 \div v_{14}$ the $2M
 :::
 
 ::: answer exr:zed-weigh-the-invisible
-(a) $\dfrac{v_1}{v_{14}} = \dfrac{M+14}{M+1}$. The speed $v$ disappears. (b) $M = 0.89$. (c) It is about 11 percent too small.
+(a) $\dfrac{v_1}{v_{14}} = \dfrac{M+14}{M+1}$. The speed $v$ disappears. (b) $M = 0.89$. (c) It is about 12 percent too small.
 :::
 
 ::: solution exr:zed-weigh-the-invisible
@@ -163,9 +163,9 @@ Write $v_1$ for hydrogen and $v_{14}$ for nitrogen. In $v_1 \div v_{14}$ the $2M
 $$ \frac{v_1}{v_{14}} = \frac{M+14}{M+1}. $$
 The unknown speed $v$ of the neutron is gone, and so is the factor $2M$.
 
-(b) The quotient of the speeds is $37\,000 \div 4700 = 7.87$. So $M + 14 = 7.87\,M + 7.87$. This gives $6.13 = 6.87\,M$ and $M = 0.89$.
+(b) The quotient of the speeds is $37{,}000 \div 4700 = 7.87$. So $M + 14 = 7.87\,M + 7.87$. This gives $6.13 = 6.87\,M$ and $M = 0.89$.
 
-(c) The best value today is 1.0087 u. The answer is about 11 percent too small, because both speeds were hard to measure. But it settles the question. A particle of light has no mass of this kind, and an electron would be 1800 times lighter than what was found. The particle has about the mass of a proton.
+(c) The best value today is 1.0087 u. The answer is about 12 percent too small, because both speeds were hard to measure. But it settles the question. A particle of light has no mass of this kind, and an electron would be 1800 times lighter than what was found. The particle has about the mass of a proton.
 :::
 
 ::: hint exr:zed-protons-in-you

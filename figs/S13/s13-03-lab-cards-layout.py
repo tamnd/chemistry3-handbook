@@ -24,9 +24,10 @@ def layout(c):
             blank(x + 1.12 * i, 4.35)
     c.segment((0.3, 3.75), (13.1, 3.75), color="light", width=0.8)
     c.text((0.3, 3.25), r"\textbf{by the number of electrons}", pos="right", gap=0)
-    for k, (e, n) in enumerate(((6, 3), (7, 1), (10, 5))):
+    for k, (e, n) in enumerate(((6, 3), (7, 1), (10, 7))):
         x = 0.3 + 4.35 * k
         c.text((x, 2.55), f"{e} electrons", pos="right", gap=0, size="footnotesize")
+        step = 0.11 if n < 5 else 0.08
         for i in range(n):
-            blank(x + 0.11 * (n - 1 - i), 0.98 + 0.11 * (n - 1 - i))
+            blank(x + step * (n - 1 - i), 0.98 + step * (n - 1 - i))
     c.text((0.3, 0.45), "a row holds one element, and a heap can hold several", pos="right", gap=0, color="mutedtext", size="footnotesize")
