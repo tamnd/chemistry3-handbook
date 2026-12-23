@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure s1-04-cloth-holes from figs/S1/s1-04-cloth-holes.py, function cloth_holes; fig:wet-cloth-holes -->
-<metadata id="m3-figure">{"name": "s1-04-cloth-holes", "source": "figs/S1/s1-04-cloth-holes.py", "function": "cloth_holes", "labels": ["fig:wet-cloth-holes"], "sha256": "5321f542a1d1fb9276f61ba4ed7ec74dc81ef293f7d7e1ed8f6892d1c791383e", "kind": "drawing", "alt": "Two round hand lenses. The first one lies on a violet cloth. It shows threads that go over and under each other, with a little hole between them each time. The second one lies on a red plastic sheet. It shows a smooth red face with no hole."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-cloth-holes", "source": "figs/S1/s1-04-cloth-holes.py", "function": "cloth_holes", "labels": ["fig:wet-cloth-holes"], "sha256": "4d5bbd5a78605488fc7f7c2d0465614b5f56ccb8318287b946f66bf13356215d", "kind": "drawing", "alt": "Two round hand lenses. The first one lies on a violet cloth. It shows threads that go over and under each other, with a little hole between them each time. The second one lies on a red plastic sheet. It shows a smooth red face with no hole."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.24 1.98 L 125 1.98 L 125 169 L 2.24 169 Z M 2.24 1.98 "/>

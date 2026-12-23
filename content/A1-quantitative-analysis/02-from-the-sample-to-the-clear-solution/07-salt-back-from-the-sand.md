@@ -16,12 +16,15 @@ The sand in the paper, the cup below it, and the three plates that dry for some 
 
 ::: lab lab:sep-salt-back (Salt back from the sand) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, salt 10 g, sand 40 g, coffee-filter 2 pieces, measuring-jug 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
-You wash salt out of sand in two ways, let the water dry in the air, and weigh what is left. The work takes about an hour, and the plates then stand for some days. An adult is there while you work.
+You wash salt out of sand in two ways, let the water dry in the air, and weigh what is left. The work takes about an hour, and the plates then stand for some days.
 
 ::: safety
 
 Read this first. The dangers are sand in an eye, a wet floor, a small battery, and salt water that somebody drinks.
 
+- **If something goes wrong,** call the poison centre or the emergency number of your country. Write the number here before you start: ______
+- **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
+- **Who is in the room:** an adult is there the whole time. No child under six years and no animal is in the room, because of the salt, the sand and the battery.
 - **Glasses:** each person at the table wears safety glasses, because sand and salt water hurt an eye.
 - **The sand** is washed play sand with grains that you can see. Never take fine quartz powder, because its dust harms the lungs. Pour the sand slowly and from low above the cup, and do not blow at it. Wipe up what falls with a wet cloth.
 - **The floor:** wipe up water at once, because a wet floor is slippery. Take plastic things, and no glass.
@@ -29,9 +32,8 @@ Read this first. The dangers are sand in an eye, a wet floor, a small battery, a
 - **The plates that dry** have a label, "Lab. Salt. Do not eat". For all the days they stand where no child and no animal can reach them. A label is not enough, because a small child cannot read it.
 - **The scale:** it can have a button battery in it. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If somebody has perhaps swallowed one, call the emergency number of your country at once.
 - **Nothing is heated.** No oven, no stove, no hair dryer and no candle. The air does the work.
-- **In an eye:** rinse at once with a lot of running water, and call the poison centre while you rinse.
 - **Throw away:** the sand and the papers go into the bin. They do not go into the garden, because salt harms plants, and not into the sink, because sand blocks the pipe. The salt goes into the sink with water. The cups and plates do not go back to the food.
-- **If something goes wrong,** call the poison centre or the emergency number of your country. Write the number here before you start: ______
+- **At the end:** wash your hands with soap when the table is clean.
 
 :::
 

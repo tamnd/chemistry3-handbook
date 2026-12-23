@@ -1,0 +1,39 @@
+# P4, chapter 5. The reader tilts the fitted line of the five constants of 1921 about its middle and sees what happens at the points and at
+# the far edge, where the factor A is read. The still picture is figs/P4/p4-05-lever-in-your-hand.py: 3 kJ/mol more.
+inputs:
+  - key: d
+    label: {en: "Change of the activation energy (kJ/mol)", vi: "Thay đổi năng lượng hoạt hoá (kJ/mol)"}
+    min: -5
+    max: 5
+    step: 0.5
+    start: 0
+readout:
+  - key: e
+    label: {en: "Activation energy (kJ/mol)", vi: "Năng lượng hoạt hoá (kJ/mol)"}
+    digits: 1
+  - key: dev
+    label: {en: "Largest error at the points (%)", vi: "Độ lệch lớn nhất tại các điểm (%)"}
+    digits: 1
+  - key: fac
+    label: {en: "The factor A is multiplied by", vi: "Hệ số A được nhân với"}
+    digits: 2
+say:
+  fit:
+    en: "This is the fitted line. Tilt it a little and look at both ends."
+    vi: "Đây là đường thẳng đã khớp. Hãy nghiêng nó một chút và nhìn cả hai đầu."
+  near:
+    en: "The five points cannot tell this line from the best one. And yet the factor at the edge is multiplied by {fac}."
+    vi: "Năm điểm không phân biệt được đường này với đường tốt nhất. Vậy mà hệ số ở mép đã được nhân với {fac}."
+  far:
+    en: "At the points the line is off by at most {dev} percent. At the edge the factor is multiplied by {fac}."
+    vi: "Tại các điểm, đường này lệch nhiều nhất {dev} phần trăm. Ở mép, hệ số được nhân với {fac}."
+# By hand at 3 kJ/mol: 3000/8.314463 = 360.817 K; times 3.149402e-3 is 1.13636, and exp(1.13636) = 3.115.
+checks:
+  - in: {d: 0}
+    out: {fac: 1.0, dev: 0.0, e: 103.58902, say: fit}
+  - in: {d: 1}
+    out: {fac: 1.460510622182028, dev: 2.4914595220485225, e: 104.58902, say: near}
+  - in: {d: 3}
+    out: {fac: 3.1154024688821256, dev: 7.662146223892141, e: 106.58902, say: far}
+  - in: {d: -5}
+    out: {fac: 0.15047917462116758, dev: 13.09369369494815, e: 98.58902, say: far}

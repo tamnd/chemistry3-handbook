@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure o1-03-pull-fades from figs/O1/o1-03-pull-fades.py, function pull; fig:whe-pull -->
-<metadata id="m3-figure">{"name": "o1-03-pull-fades", "source": "figs/O1/o1-03-pull-fades.py", "function": "pull", "labels": ["fig:whe-pull"], "sha256": "61db2d1f861dd6c368e1938cad18989f4d8475b21a877a1460df0c7182e11859", "kind": "structure", "alt": "The Lewis structure of chloroethanoic acid. Beside the bonds stand four arrows that point to chlorine. The first, at the bond from chlorine to carbon, is thick and dark. The arrows at the next bonds are thinner and paler, and the one at the bond O-H is faint."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-pull-fades", "source": "figs/O1/o1-03-pull-fades.py", "function": "pull", "labels": ["fig:whe-pull"], "sha256": "33db56279a18e91df857d0a5f333f998cb5db8ba29255057a4d3a5641fb607b8", "kind": "structure", "alt": "The Lewis structure of chloroethanoic acid. Beside the bonds stand four arrows that point to chlorine. The first, at the bond from chlorine to carbon, is thick and dark. The arrows at the next bonds are thinner and paler, and the one at the bond O-H is faint."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

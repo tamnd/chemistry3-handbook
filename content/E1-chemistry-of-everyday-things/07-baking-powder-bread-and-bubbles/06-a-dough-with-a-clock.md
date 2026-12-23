@@ -36,7 +36,7 @@ Where to read. The top of a dough is round, so the mark stands where the dough t
 - **The batteries:** the scale and the thermometer can each have a button battery in it, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lids of the batteries stay closed, and after the lab the scale and the thermometer go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Throw away:** scrape all dough into paper that is not sealed, and put it into a bin that no pet can open. No dough and no flour goes into the sink, because it blocks the pipe. The jars, the box, the bowl and the spoon do not go back to the kitchen. Then wash the table, the things and your hands with soap and warm water.
 - **Under 14 years:** an adult stays at the table.
-- **Flour or dough in the eye:** rinse at once with plenty of running water, for at least 20 minutes [@nhseye2026]. Take out contact lenses. Call while you rinse, and do not stop until they tell you to.
+- **Flour or dough in an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Somebody has eaten raw dough:** rinse the mouth and call the poison centre.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 

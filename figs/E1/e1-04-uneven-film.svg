@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e1-04-uneven-film from figs/E1/e1-04-uneven-film.py, function uneven; fig:sun-uneven -->
-<metadata id="m3-figure">{"name": "e1-04-uneven-film", "source": "figs/E1/e1-04-uneven-film.py", "function": "uneven", "labels": ["fig:sun-uneven"], "sha256": "3e707a7ddbccd7f692032b7d9c7563bb524cf26144236dc1aca89ba1c4cc4e64", "kind": "graph", "alt": "The number of a film against the part of the cream that has moved from one half to the other. It falls from 30 for the even film to 10.6 when half of it has moved, and to 2.0 when all of it has moved. Beside the curve stand the three films: even, thin and thick, bare and double."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-uneven-film", "source": "figs/E1/e1-04-uneven-film.py", "function": "uneven", "labels": ["fig:sun-uneven"], "sha256": "823429efef2528300108c959c60853c20e6c77be2a39c387ded945d772ed3dcc", "kind": "graph", "alt": "The number of a film against the part of the cream that has moved from one half to the other. It falls from 30 for the even film to 10.6 when half of it has moved, and to 2.0 when all of it has moved. Beside the curve stand the three films: even, thin and thick, bare and double."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

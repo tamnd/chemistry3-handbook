@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.01pt" height="194.47pt" viewBox="0 0 354.01 194.47">
 <!-- figure e1-03-a-day-of-meals from figs/E1/e1-03-a-day-of-meals.py, function day; fig:tee-day -->
-<metadata id="m3-figure">{"name": "e1-03-a-day-of-meals", "source": "figs/E1/e1-03-a-day-of-meals.py", "function": "day", "labels": ["fig:tee-day"], "sha256": "0e89bffc2c459725fc348d36e88add75b81811b775d339e7500ee51e9cb001e4", "kind": "graph", "alt": "The pH in the film from 6 in the morning to midnight, twice. With three meals there are three short falls below 5.5. With four snacks more there are seven."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-a-day-of-meals", "source": "figs/E1/e1-03-a-day-of-meals.py", "function": "day", "labels": ["fig:tee-day"], "sha256": "7bf17859541a525da17864df105b05739f5a5d0957ee8e0d76ae32309d6592ab", "kind": "graph", "alt": "The pH in the film from 6 in the morning to midnight, twice. With three meals there are three short falls below 5.5. With four snacks more there are seven."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

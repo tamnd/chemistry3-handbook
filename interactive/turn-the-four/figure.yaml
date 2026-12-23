@@ -1,0 +1,66 @@
+# S14, chapter 12. A piece of each of the four structures without its name: copper, solid carbon dioxide, silicon and table salt.
+# The reader turns it, says the name and then looks. The still picture is figs/S14/s14-12-four-structures.py.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Piece", vi: "Mẫu số"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: show
+    label: {en: "Show the name (0 or 1)", vi: "Hiện tên (0 hoặc 1)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 24
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 16
+readout:
+  - key: balls
+    label: {en: "Balls in the piece", vi: "Số quả cầu trong mẫu"}
+    unit: ""
+    digits: 0
+  - key: sticks
+    label: {en: "Sticks in the piece", vi: "Số que nối trong mẫu"}
+    unit: ""
+    digits: 0
+say:
+  hidden:
+    en: "Turn the piece. Can you find small groups that end? Are there balls of two colours in turn? Say the name, and then set the name to 1."
+    vi: "Hãy xoay mẫu này. Bạn có tìm thấy những nhóm nhỏ tách rời nhau không? Có hai màu xen kẽ nhau không? Hãy nói tên, rồi đặt tên thành 1."
+  metal:
+    en: "A metal, copper. All balls are the same, and they lie close together. The pool of electrons between them is not drawn."
+    vi: "Kim loại, đồng. Mọi quả cầu giống nhau và nằm sát nhau. Biển electron ở giữa không được vẽ."
+  molecules:
+    en: "Small molecules, solid carbon dioxide. Each group of three ends, and no stick goes from one group to the next."
+    vi: "Phân tử nhỏ, carbon dioxide rắn. Mỗi nhóm ba nguyên tử tách riêng, và không que nào nối nhóm này với nhóm kia."
+  giant:
+    en: "One net of covalent bonds, silicon. Follow the sticks: you get from each ball to each other ball. In the real crystal every atom has four neighbours."
+    vi: "Một mạng liên kết cộng hoá trị, silicon. Đi theo các que nối, bạn tới được mọi quả cầu. Trong tinh thể thật, mỗi nguyên tử có bốn nguyên tử lân cận."
+  ions:
+    en: "Ions, table salt. The two colours stand in turn in all three directions, and there is no pair that belongs together."
+    vi: "Ion, muối ăn. Hai màu xen kẽ nhau theo cả ba hướng, và không có cặp nào thuộc riêng về nhau."
+# Counted by hand: a cube with atoms at 8 corners and 6 faces has 14; 14 molecules have 42 atoms and 28 bonds. The cell of silicon has
+# 18 atoms, 4 of them inside, with 4 bonds each, so 16 bonds; 4 inside, 6 on faces and 4 of the 8 corners are joined. Salt has 3 x 3 x 3.
+checks:
+  - in: {n: 1, show: 0}
+    out: {balls: 14, sticks: 0, say: hidden}
+  - in: {n: 1, show: 1}
+    out: {balls: 14, sticks: 0, say: metal}
+  - in: {n: 2, show: 1}
+    out: {balls: 42, sticks: 28, say: molecules}
+  - in: {n: 3, show: 1}
+    out: {balls: 14, sticks: 16, say: giant}
+  - in: {n: 4, show: 1}
+    out: {balls: 27, sticks: 0, say: ions}

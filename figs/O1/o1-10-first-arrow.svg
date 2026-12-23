@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-10-first-arrow from figs/O1/o1-10-first-arrow.py, function first; fig:alk-first-arrow -->
-<metadata id="m3-figure">{"name": "o1-10-first-arrow", "source": "figs/O1/o1-10-first-arrow.py", "function": "first", "labels": ["fig:alk-first-arrow"], "sha256": "0a8ff2229fac4e116e67c03923ef7a55bd96b4474715213514aa9635a46eecbf", "kind": "mechanism", "alt": "Ethene with a proton above it. A curved arrow goes from the second line of the double bond to the proton. After it, the left carbon atom has three hydrogen atoms, and the right one has two, a plus sign and a dashed blue ring with the words: 6 electrons here."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-first-arrow", "source": "figs/O1/o1-10-first-arrow.py", "function": "first", "labels": ["fig:alk-first-arrow"], "sha256": "3456a617accd61f1b212b74bc9e0170c80100377fc79ece856c2308c42ad007e", "kind": "mechanism", "alt": "Ethene with a proton above it. A curved arrow goes from the second line of the double bond to the proton. After it, the left carbon atom has three hydrogen atoms, and the right one has two, a plus sign and a dashed blue ring with the words: 6 electrons here."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

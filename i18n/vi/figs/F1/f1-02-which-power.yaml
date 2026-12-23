@@ -1,0 +1,5 @@
+"the number": "con số"
+"the exponent": "số mũ"
+"down: $\\log_{10}$": "xuống: $\\log_{10}$"
+"up: $10^{\\,y}$": "lên: $10^{\\,y}$"
+"Two rows of five boxes. The upper row has the numbers 0.01, 1, 2, 1000 and ten to the 9. The lower row has their logarithms, minus 2, 0, 0.301, 3 and 9. An arrow down between the rows says: ten to which power? An arrow up says: ten to this power.": "Hai hàng, mỗi hàng năm ô. Hàng trên có các số 0,01, 1, 2, 1000 và mười mũ 9. Hàng dưới có logarit của chúng, âm 2, 0, 0,301, 3 và 9. Một mũi tên đi xuống giữa hai hàng nói: mười mũ mấy? Một mũi tên đi lên nói: mười mũ số này."

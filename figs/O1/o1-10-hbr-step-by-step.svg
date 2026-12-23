@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-10-hbr-step-by-step from figs/O1/o1-10-hbr-step-by-step.py, function steps; fig:alk-hbr-steps -->
-<metadata id="m3-figure">{"name": "o1-10-hbr-step-by-step", "source": "figs/O1/o1-10-hbr-step-by-step.py", "function": "steps", "labels": ["fig:alk-hbr-steps"], "sha256": "41bd2a71227cf97f9e227aa98c826a9c6834535b512b00bd11f3562d18064537", "kind": "mechanism", "alt": "Three states. Propene with hydrogen bromide and two curved arrows: from the double bond to hydrogen and from the H to Br bond to bromine. After step 1, the slow one, a cation with a plus sign in the middle and a bromide ion, with an arrow from a lone pair to the middle carbon atom. After step 2, 2-bromopropane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-hbr-step-by-step", "source": "figs/O1/o1-10-hbr-step-by-step.py", "function": "steps", "labels": ["fig:alk-hbr-steps"], "sha256": "3ab3f78cca665782d71e6c8ca68b9fdc6f034a0c63911fe996c3fc8c43ef491a", "kind": "mechanism", "alt": "Three states. Propene with hydrogen bromide and two curved arrows: from the double bond to hydrogen and from the H to Br bond to bromine. After step 1, the slow one, a cation with a plus sign in the middle and a bromide ion, with an arrow from a lone pair to the middle carbon atom. After step 2, 2-bromopropane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o1-09-two-hydrogens-two-forms from figs/O1/o1-09-two-hydrogens-two-forms.py, function two_forms; fig:eli-two-forms -->
-<metadata id="m3-figure">{"name": "o1-09-two-hydrogens-two-forms", "source": "figs/O1/o1-09-two-hydrogens-two-forms.py", "function": "two_forms", "labels": ["fig:eli-two-forms"], "sha256": "5fe0439dee7f456dbc24d94d7b4ce567312b0a17a04a216e49a9d4831548bfca", "kind": "structure", "alt": "Two Newman circles, each with Br at the top in front and a hydrogen atom straight below behind. In the first circle the front methyl group is on the right and the back one on the left; the arrow leads to E-but-2-ene. In the second both are on the right, side by side; the arrow leads to Z-but-2-ene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-two-hydrogens-two-forms", "source": "figs/O1/o1-09-two-hydrogens-two-forms.py", "function": "two_forms", "labels": ["fig:eli-two-forms"], "sha256": "b28a2a5b4f93f2d89554e8947ac96ef8e3107007c3d0e9688e1fcff774040a31", "kind": "structure", "alt": "Two Newman circles, each with Br at the top in front and a hydrogen atom straight below behind. In the first circle the front methyl group is on the right and the back one on the left; the arrow leads to E-but-2-ene. In the second both are on the right, side by side; the arrow leads to Z-but-2-ene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
