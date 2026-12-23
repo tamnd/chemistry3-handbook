@@ -13,6 +13,7 @@ from _o1_05 import B, CHEAP, COLD, DEAR, GAUCHE, H_LENGTH, RT, SHAPE, TETRA, ph,
 from _o1_numbers import FORMATION, R
 
 from chb.figlib import models, molecules
+from chb.molecule import Atom, Bond, Molecule
 
 COLOURS = "real"
 LINE, SMALL, WIDTH = molecules.LINE, molecules.SMALL, molecules.WIDTH
@@ -39,7 +40,8 @@ STRAIN = {n: h - n * STEP for n, h in RINGS.items()}
 assert [round(STRAIN[n], 1) for n in RINGS] == [115.4, 109.4, 27.1, 1.1, 27.0, 39.5]
 
 # ------------------------------------------------------------------------------------------------ letters
-GROUPS = {"H": ["H"], "CH3": ["C", "H3"], "NH2": ["N", "H2"], "OH": ["O", "H"], "Cl": ["Cl"], "Br": ["Br"], "F": ["F"],
+GROUPS = {"H": ["H"], "CH3": ["C", "H3"], "NH2": ["N", "H2"], "OH": ["O", "H"], "Cl": ["Cl"], "Br": ["Br"], "F": ["F"], "CN": ["C", "N"],
+          "OCH3": ["O", "C", "H3"], "COOH": ["C", "O", "O", "H"],
           "C2H5": ["C2", "H5"], "CH(CH3)2": ["C", "H", "(", "C", "H3", ")2"], "C(CH3)3": ["C", "(", "C", "H3", ")3"], "R": ["R"]}
 
 
@@ -72,6 +74,11 @@ def group(c, p, name, side="right", color=None):
     c.label((x, p[1]), rf"\smash{{{''.join(t for t, _ in done)}}}\vphantom{{\mathrm{{H}}}}", pos="center", color=color,
             box=(total, CAP))
     return (p[0] - own / 2, p[1] - CAP / 2, p[0] + own / 2, p[1] + CAP / 2)
+
+
+def formula(name):
+    """The letters of a group as one word, for a label."""
+    return "$" + "".join(_part(s)[0] for s in GROUPS[name]) + "$"
 
 
 def clear(p, q, box):
@@ -227,4 +234,15 @@ def methyl_ring(theta, k=0):
     return np.array(at), symbols, bonds, m
 
 
-__all__ = ["B", "CENTRE", "CHEAP", "COLD", "COST", "DEAR", "GAUCHE", "LINE", "METHYL", "OUTWARD", "PT", "R", "RINGS", "RT", "SHAPE", "STEP", "STRAIN", "UPRIGHT", "chair", "clear", "draw_chair", "flat", "group", "methyl_ring", "outward_share", "page", "ph", "ratio", "ring", "standing", "tint", "twist", "two_places", "unit", "words"]
+def space_model(c, xyz, symbols, bonds, turn, tilt, scale, at, ring=None, color=DEAR):
+    """A model of balls and sticks from places in space, with the axis of the ring upright. ring marks one atom."""
+    p = standing(xyz)
+    p = p - p[:6].mean(0)
+    mol = Molecule("", [Atom(s) for s in symbols], [Bond(*b) for b in bonds], record={"space": {"xyz": p.tolist()}})
+    models.molecule(c, mol, turn, tilt, scale, at)
+    if ring is not None:
+        c.circle(models._place(p[ring], turn, tilt, at, scale)[0], 0.62 * scale, n=48, color=color, width=1.6)
+    return [models._place(q, turn, tilt, at, scale)[0] for q in p]
+
+
+__all__ = ["B", "CENTRE", "CHEAP", "COLD", "COST", "DEAR", "GAUCHE", "LINE", "METHYL", "OUTWARD", "PT", "R", "RINGS", "RT", "SHAPE", "STEP", "STRAIN", "UPRIGHT", "chair", "clear", "draw_chair", "flat", "formula", "group", "methyl_ring", "outward_share", "page", "ph", "ratio", "ring", "space_model", "standing", "tint", "twist", "two_places", "unit", "words"]
