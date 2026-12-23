@@ -1,0 +1,38 @@
+# P3, chapter 7. Oxygen between 1 L of air and 1 L of water at 25 °C, 8.47 mmol in all (1 L at 0.21 bar).
+# In the air mu = RT ln(p/1 bar), counted from pure oxygen at 1 bar. In the water mu = 16.4 kJ/mol + RT ln(c/(1 mol/L)),
+# with the Gibbs energy of formation of O2(aq) in data/thermo. The still picture is figs/P3/p3-07-downhill-to-equal.py.
+inputs:
+  - key: w
+    label: {en: "Oxygen in the litre of water (mmol)", vi: "Oxygen trong một lít nước (mmol)"}
+    min: 0.003
+    max: 0.801
+    step: 0.003
+    start: 0.051
+readout:
+  - key: air
+    label: {en: "<var>μ</var> in the air", vi: "<var>μ</var> trong không khí"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: water
+    label: {en: "<var>μ</var> in the water", vi: "<var>μ</var> trong nước"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  into:
+    en: "The air lies higher by {gap} kJ/mol. Oxygen goes into the water."
+    vi: "Mức trong không khí cao hơn {gap} kJ/mol. Oxygen đi vào nước."
+  out:
+    en: "The water lies higher by {gap} kJ/mol. Oxygen goes into the air, from little to much."
+    vi: "Mức trong nước cao hơn {gap} kJ/mol. Oxygen đi ra không khí, từ nơi ít sang nơi nhiều."
+  rest:
+    en: "Both levels are equal. No oxygen moves on the whole, and a litre of air still has 30 times as much."
+    vi: "Hai mức bằng nhau. Tính chung oxygen không đi về phía nào, và một lít không khí vẫn có nhiều gấp 30 lần."
+# By hand for 0.273 mmol: RT ln(0.273/1000) = 2.479 x (-8.206) = -20.34, and 16.4 - 20.34 = -3.94. The air has 8.20 mmol, that is
+# 0.2033 bar, and 2.479 x ln 0.2033 = -3.95.
+checks:
+  - in: {w: 0.05}
+    out: {air: -3.8834535515936, water: -8.150320085486712, say: into}
+  - in: {w: 0.273}
+    out: {air: -3.9499822638663917, water: -3.9424174758065504, say: rest}
+  - in: {w: 0.6}
+    out: {air: -4.050884638920142, water: -1.9903432782025625, say: out}
