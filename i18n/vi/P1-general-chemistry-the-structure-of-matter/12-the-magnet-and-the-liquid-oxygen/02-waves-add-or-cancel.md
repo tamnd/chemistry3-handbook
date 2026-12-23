@@ -152,7 +152,7 @@ $$ \frac{2\beta}{1+S} - \frac{2\beta}{1-S} = \frac{-4\beta S}{1-S^2}, $$
 lớn hơn không, vì $\beta$ âm. Hai nguyên tử helium lại gần nhau thì đẩy nhau ra.
 :::
 
-Đó là lí do đứng sau cái tên "khí hiếm", ít nhất là với helium. Con số 0,00000015 eV nhỏ xíu còn lại trong bảng có nguồn gốc khác, một lực hút yếu giữa mọi nguyên tử, và lực ấy có một chương riêng ở cuối tập này. Trong một quả bóng bay ở nhiệt độ phòng, một cú va trung bình mang năng lượng gấp hơn một trăm nghìn lần. Một cặp nguyên tử helium sẽ không sống sót qua cú va đầu tiên.
+Đó là lí do đứng sau cái tên "khí hiếm", ít nhất là với helium. Con số 0,00000015 eV nhỏ xíu còn lại trong bảng có nguồn gốc khác, một lực hút yếu giữa mọi nguyên tử, và lực ấy có một chương riêng ở phần sau của tập này. Trong một quả bóng bay ở nhiệt độ phòng, một cú va trung bình mang năng lượng gấp hơn một trăm nghìn lần. Một cặp nguyên tử helium sẽ không sống sót qua cú va đầu tiên.
 
 ## Orbital ở trên là có thật
 
