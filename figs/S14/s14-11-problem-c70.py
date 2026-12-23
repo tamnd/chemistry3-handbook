@@ -12,7 +12,7 @@ def problem_c70(c):
     p, b = ball70()
     p = [(q[2], q[0], q[1]) for q in p]             # the long axis lies level
     v = View(5.4, 2.92, 0.66, az=0, el=14)
-    front = {i for i, q in enumerate(p) if v.depth(q) > -0.75}
+    front = {i for i, q in enumerate(p) if v.depth(q) > 0}
     keep = sorted(front)
     new = {i: k for k, i in enumerate(keep)}
     five = [tuple(new[i] for i in f) for f in rings(b, 5) if set(f) <= front]

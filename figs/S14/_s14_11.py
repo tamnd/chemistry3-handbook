@@ -207,7 +207,7 @@ def paint(c, view, atoms, bonds=(), stubs=(), r=0.13, colour=CARBON, line=LINE, 
         a, e, cut = (p[i], end, True) if b > z[i] else (end, p[i], False)
         todo.append(((z[i] + b) / 2, 0, (a, e, cut), line))
     for ids, tone in faces:
-        todo.append((sum(z[i] for i in ids) / len(ids) - 0.02, 2, [p[i] for i in ids], tone))
+        todo.append((min(z[i] for i in ids) - 0.5, 2, [p[i] for i in ids], tone))     # behind its own atoms and lines
     for d, kind, what, tone in sorted(todo, key=lambda t: t[0]):
         if kind == 1:
             c.circle(view(what), r * (0.88 + 0.16 * u(d)), n=36, fill=fog(tone, u(d), most), color="white", width=0.6)

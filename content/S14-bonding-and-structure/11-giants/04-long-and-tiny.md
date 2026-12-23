@@ -48,7 +48,7 @@ The share of the atoms on the surface of a cube. We computed it for a plain cube
 A piece of a solid or a liquid that is between about 1 nm and 100 nm wide is called a **nanoparticle**. The limit of 100 nm is a rule for speaking, and nothing jumps there.
 :::
 
-@fig:gia-sizes-in-nanometres puts these sizes in a row. A ball of $\ce{C60}$ is 1 nm wide. A virus has 20 to 300 nm [@wikipediavirus2026], and a hair of your head has 60,000 to 80,000 nm [@bionumbershair2026].
+@fig:gia-sizes-in-nanometres puts these sizes in a row. A ball of $\ce{C60}$ is 0.7 nm wide from nucleus to nucleus, and 1 nm with its clouds. A virus has 20 to 300 nm [@wikipediavirus2026], and a hair of your head has 60,000 to 80,000 nm [@bionumbershair2026].
 
 ::: figure fig:gia-sizes-in-nanometres {fig=s14-11-sizes-in-nanometres width=1}
 From an atom to a hair. Each large step to the right is ten times as long as the one before it.
