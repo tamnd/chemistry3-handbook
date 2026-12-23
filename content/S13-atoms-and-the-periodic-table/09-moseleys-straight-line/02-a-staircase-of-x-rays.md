@@ -55,12 +55,12 @@ A mixture gives the lines of all its metals. The cobalt of Moseley had some nick
 Sodium and potassium are alike, and neon is not like either. So the price of an electron goes up and down through the table (Chapter 6). The X-rays go up in even steps, with no family in sight. Why? @fig:mos-x-ray-in-one-picture shows how one X-ray is made.
 
 ::: figure fig:mos-x-ray-in-one-picture {fig=s13-09-x-ray-in-one-picture width=1}
-How a metal atom makes an X-ray, in three steps. The rings are a count of electrons and not a path. This picture is wrong about the sizes: the nucleus is drawn much too large.
+How a metal atom makes an X-ray, in three steps. The rings are a count of electrons and not a path, and only the first two shells are drawn. This picture is wrong about the sizes: the nucleus is drawn much too large.
 :::
 
 Follow the three steps. A fast electron from outside knocks an electron out of the *first* shell. Now there is a gap close to the nucleus. An electron of the second shell drops into it, and one packet of light leaves. It is a large packet, because the drop near the nucleus is large.
 
-How large? The rule of Chapter 5 gives it: 1240 divided by the wavelength in nm. For copper that is $1240/0.1549 = 8010$ eV. The first electron on the *outside* of a copper atom costs 7.73 eV [@moore1958]. That is about a thousand times less.
+How large? The rule of Chapter 5 gives it: 1240 divided by the wavelength in nm. For copper that is $1240/0.1549 = 8005$ eV, about 8000 eV. The first electron on the *outside* of a copper atom costs 7.73 eV [@moore1958]. That is about a thousand times less.
 
 @fig:mos-inside-not-outside has the outside and the inside of the same ten atoms.
 
@@ -74,7 +74,7 @@ The first shell is the innermost one. It has two electrons in calcium, and it ha
 
 A staircase is good, and a straight line is better. A straight line you can continue. Moseley looked for a number that goes up by the *same* step each time. The wavelength does not do that. Its steps get smaller and smaller.
 
-First he turned the wavelength into a frequency. The *frequency* $f$ is the number of waves that pass in one second. A short wave has a high frequency. For X-rays the frequency is huge, so we count it in billions of billions for each second. In a billionth of a billionth of a second light goes 0.2998 nm. So divide 0.2998 by the wavelength in nm, and you have $f$.
+First he turned the wavelength into a frequency. The *frequency* $f$ is the number of waves that pass in one second. A short wave has a high frequency. For X-rays the frequency is huge, so we count it in billions of billions for each second. In a billionth of a billionth of a second light goes 0.2998 nm. As many waves pass in this time as fit into this length. So divide 0.2998 by the wavelength in nm, and you have $f$.
 
 Then he took the square root. @fig:mos-from-line-to-number does the two steps for you, for all ten metals. You do not have to do them again in this chapter.
 
@@ -108,6 +108,8 @@ Moseley measured 0.1549 nm for the strong line of copper. The last column of @fi
 $$ \frac{1.391}{0.0498} + 1.08 = 27.93 + 1.08 = 29.01. $$
 So copper has the proton number 29. Nobody counted seats in a table for this. The number came out of a measurement.
 :::
+
+Is that a circle? We made the rule with the places, and copper was among them. But the step can be had without any table. Hydrogen has one proton. Its drop from step 2 to step 1 gives 10.2 eV (Chapter 5). That is a wave of 121.6 nm, and the root is $\sqrt{0.2998/121.6} = 0.0497$. This is the step, and only hydrogen was used for it. For copper $1.391/0.0497 = 28.0$, and one hidden charge makes 29.
 
 ## The third judge {#sec:mos-the-third-judge}
 

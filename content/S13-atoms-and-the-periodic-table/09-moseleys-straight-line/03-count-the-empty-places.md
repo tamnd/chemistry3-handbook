@@ -2,7 +2,7 @@
 title: Count the empty places
 ---
 
-Mendeleev left holes in his table, and three of them were soon filled as he had foretold. But he could not know if there were more. Between two masses there is always room. Between 58.93 and 58.69, between 95.95 and 101.07, how many elements can hide? A scale gives no answer.
+Mendeleev left holes in his table, and three of them were soon filled as he had foretold. But he could not know if there were more. Between two masses there is always room. Between 55.85 and 58.93, between 95.95 and 101.07, how many elements can hide? A scale gives no answer.
 
 A straight line with whole numbers gives one.
 
@@ -22,10 +22,10 @@ That is new. With the mass you could never say: "Here is nothing more to find." 
 
 ## The holes {#sec:mos-the-holes}
 
-In 1914 Moseley went on with more than thirty other elements, up to gold. For the heavy ones he used another family of X-ray lines, from the second shell. They have their own straight line. @fig:mos-holes-in-the-line has them in their places.
+In 1914 Moseley went on with nearly thirty other elements, up to gold. For the heavy ones he used another family of X-ray lines, from the second shell. They have their own straight line. @fig:mos-holes-in-the-line has them in their places.
 
 ::: figure fig:mos-holes-in-the-line {fig=s13-09-holes-in-the-line width=1}
-The line of the heavy elements [@moseley1914]. A dot is an element that Moseley measured. A short stroke is an element that was known, but not measured by him. The three rings are places for which nobody knew an element.
+The line of the heavy elements [@moseley1914]. A dot is an element that Moseley measured. A short stroke is an element that was known, but not measured by him. The three rings are places for which nobody knew an element. The red stroke at 72 is his mistake: he took this place as filled. The text says how it came.
 :::
 
 Three rings, at 43, 61 and 75. Moseley named these three, and he wrote that no others are likely to exist between aluminium and gold [@moseley1914, p. 712]. He added that they should not be difficult to find, because everybody could now compute their X-rays.
@@ -95,7 +95,7 @@ It nearly is, and that is why the idea lives so long. Mendeleev himself began wi
 Who was the man with the third judge? @fig:mos-young-man-1915 has his years.
 
 ::: figure fig:mos-young-man-1915 {fig=s13-09-young-man-1915 width=1}
-The life of Henry Moseley [@nistmoseley2024; @hsmmoseley]. The dark part is all the time that he had for research.
+The life of Henry Moseley [@nistmoseley2024; @hsmmoseley]. The part named research is all the time that he had for research.
 :::
 
 The staircase was published in December 1913, and the holes in April 1914. In August the war began. Moseley became an officer who looked after telephones and signals. On 10 August 1915 he was killed at Gallipoli, in Turkey. He was 27 years old. His mother wrote in her pocket diary: "My Harry was killed in the Dardanelles" [@hsmmoseley].

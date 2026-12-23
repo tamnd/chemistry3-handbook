@@ -25,5 +25,5 @@ def graphs(outside, inside):
     for z in TEN:
         inside.point((z, 1240 / STRONG[z]), color=TEAL, r=2.0)
     inside.caption = "inside: the X-ray"
-    for c, v, e in ((outside, 29, PRICE[29]), (inside, 29, 1240 / STRONG[29])):
-        c.label((v, e), rf"\mathrm{{{SYMBOL[v]}}}", pos="above left", size="footnotesize", gap=3)
+    for c, v, e, side in ((outside, 29, PRICE[29], "below"), (inside, 29, 1240 / STRONG[29], "above")):
+        c.label((v, e), rf"\mathrm{{{SYMBOL[v]}}}", pos=side, size="footnotesize", gap=5)

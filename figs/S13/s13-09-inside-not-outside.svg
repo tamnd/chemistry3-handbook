@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.85pt" height="183.24pt" viewBox="0 0 377.85 183.24">
 <!-- figure s13-09-inside-not-outside from figs/S13/s13-09-inside-not-outside.py, function graphs; fig:mos-inside-not-outside -->
-<metadata id="m3-figure">{"name": "s13-09-inside-not-outside", "source": "figs/S13/s13-09-inside-not-outside.py", "function": "graphs", "labels": ["fig:mos-inside-not-outside"], "sha256": "c9fc8cd479fab08c14ab40ae604deb7b21f3da6807cae545c2ccd4d3c712738c", "kind": "graph", "alt": "Two graphs over the places 20 to 30. On the left, the price of the first electron: it goes from 6 to 9 electronvolts up and down, with no rule for the eye. On the right, the energy of the X-ray packet: it goes up at each step, from 3680 to 8580 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "s13-09-inside-not-outside", "source": "figs/S13/s13-09-inside-not-outside.py", "function": "graphs", "labels": ["fig:mos-inside-not-outside"], "sha256": "800f5015bd1409fe8237153f95fd52adb7757fa00df70b00c1a58464c20aaa90", "kind": "graph", "alt": "Two graphs over the places 20 to 30. On the left, the price of the first electron: it goes from 6 to 9 electronvolts up and down, with no rule for the eye. On the right, the energy of the X-ray packet: it goes up at each step, from 3680 to 8580 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -215,8 +215,8 @@
 <use xlink:href="#glyph-1-2" x="55.144" y="9.992"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="119.333" y="51.311"/>
-<use xlink:href="#glyph-2-7" x="125.101" y="51.311"/>
+<use xlink:href="#glyph-2-6" x="128.363" y="67.762"/>
+<use xlink:href="#glyph-2-7" x="134.131" y="67.762"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-8" x="37.412" y="175.123"/>
@@ -379,8 +379,8 @@
 <use xlink:href="#glyph-1-2" x="270.454" y="9.992"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="319.171" y="47.923"/>
-<use xlink:href="#glyph-2-7" x="324.939" y="47.923"/>
+<use xlink:href="#glyph-2-6" x="328.201" y="45.072"/>
+<use xlink:href="#glyph-2-7" x="333.97" y="45.072"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-8" x="249.657" y="175.123"/>
