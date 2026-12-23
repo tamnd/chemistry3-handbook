@@ -16,7 +16,7 @@ for _h, _o in LINKS:
 for _a, _b in itertools.combinations([m[0] for m in M[1:]], 2):
     assert abs(math.degrees(math.acos(float(_a @ _b) / 2.76 ** 2)) - 109.47) < 0.01
 # seen from a side where no ball hides another
-VIEW = {"turn": 284, "tilt": 14, "at": (6.4, 3.75), "scale": 1.1}
+VIEW = {"turn": 84, "tilt": -12, "at": (6.4, 3.6), "scale": 1.1}
 
 
 @figure("s14-10-four-neighbours", size=(FULL, 3.1), kind="molecule-3d",
@@ -24,7 +24,7 @@ VIEW = {"turn": 284, "tilt": 14, "at": (6.4, 3.75), "scale": 1.1}
             "at its own H, and two end at its O.")
 def neighbours(c):
     page(c, FULL, 3.1)
-    in_space(c, M, LINKS, VIEW["turn"], VIEW["tilt"], VIEW["scale"], VIEW["at"], dot=0.05, k=1.05)
+    in_space(c, M, LINKS, VIEW["turn"], VIEW["tilt"], VIEW["scale"], VIEW["at"], dot=0.05, k=1.09)
     put = lambda p: models._place(np.asarray(p, float), **VIEW)[0]  # noqa: E731
     for m, words, colour in ((M[1], "takes", MARK), (M[2], "takes", MARK), (M[3], "gives", LONE), (M[4], "gives", LONE)):
         p, o = put(m[0]), put(M[0][0])
