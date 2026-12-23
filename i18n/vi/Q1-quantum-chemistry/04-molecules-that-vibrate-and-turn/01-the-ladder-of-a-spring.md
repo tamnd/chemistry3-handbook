@@ -44,7 +44,7 @@ $$ \omega = \sqrt{\frac{k_\mathrm{f}}{m_\mathrm{r}}}. $$ {#eq:vib-omega}
 
 Bạn đã gặp $m_\mathrm{r}$ ở Chương 1, cho một electron và một hạt nhân. Với hai nguyên tử giống nhau, nó bằng nửa một nguyên tử. Với một nguyên tử nhẹ và một nguyên tử nặng, nó gần bằng nguyên tử nhẹ: trong $\ce{HCl}$ nó là 0,980 u, còn nguyên tử H có 1,008 u. Hầu như chỉ có nguyên tử nhẹ chuyển động.
 
-Con số $\omega$ là tần số góc, bằng $2\pi$ lần số lượt dao động trong một giây. Trong các bảng, bạn không gặp số nào trong hai số ấy. Ở đó, mỗi dao động có một *số sóng* $\tilde\nu$ tính bằng cm⁻¹, tức là một chia cho bước sóng của thứ ánh sáng dao động nhanh như nó. Nhân nó với $c$ thì được số lượt dao động, nhân tiếp với $2\pi$ thì được $\omega$. Một mol bước, mỗi bước 1 cm⁻¹, đáng giá 0,01196 kJ, và 8066 cm⁻¹ là 1 eV.
+Con số $\omega$ là tần số góc, bằng $2\pi$ lần số lượt dao động trong một giây. Trong các bảng, bạn không gặp số nào trong hai số ấy. Ở đó, mỗi dao động có một *số sóng* $\tilde\nu$ tính bằng cm⁻¹, tức là một chia cho bước sóng của thứ ánh sáng dao động nhanh như nó. Nhân nó với $c$ thì được số lượt dao động, nhân tiếp với $2\pi$ thì được $\omega$. Một mol bước, mỗi bước 1 cm⁻¹, ứng với 0,01196 kJ, và 8066 cm⁻¹ là 1 eV.
 
 ## Hình chuông thì vừa {#sec:vib-bell}
 

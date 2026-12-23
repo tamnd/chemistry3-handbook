@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:vib-rest
 1. $\omega$ tăng gấp đôi, và năng lượng điểm không cũng vậy. Bình phương của độ trải giảm còn một nửa, nên độ trải nhỏ đi $\sqrt2$ lần.
 2. Lí do không nằm ở chỗ đó. Phương trình không có mức nào thấp hơn, ở bất cứ nhiệt độ nào. Một nhiệt kế xuống được đến 0 K cũng không thay đổi gì.
-3. Liên kết của nước nặng. Liên kết O−D bắt đầu ở chỗ thấp hơn và có đường lên đỉnh dài hơn.
+3. Phản ứng của nước nặng. Liên kết O−D bắt đầu ở chỗ thấp hơn và có đường lên đỉnh dài hơn.
 :::
 
 ::: answer chk:vib-anharmonic

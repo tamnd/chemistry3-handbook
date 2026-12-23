@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Nửa bước ấy già hơn phương trình sóng. Khoảng năm 1912, Max Planck sửa lại lí thuyết của ông về ánh sáng của vật nóng. Trong bản mới, một dao động tử nhỏ vẫn còn lại năng lượng $\tfrac12h\nu$ ở nhiệt độ thấp nhất. Năm 1913, Albert Einstein và Otto Stern thử chứng minh điều này bằng lượng nhiệt mà khí hydrogen lạnh nhận vào. Chẳng bao lâu họ rút lại, và Einstein viết cho một người bạn rằng năng lượng điểm không đã "chết cứng như một cái đinh cửa" [@wikipediazeropoint2026].
+Nửa bước ấy có trước phương trình sóng. Khoảng năm 1912, Max Planck sửa lại lí thuyết của ông về ánh sáng của vật nóng. Trong bản mới, một dao động tử nhỏ vẫn còn lại năng lượng $\tfrac12h\nu$ ở nhiệt độ thấp nhất. Năm 1913, Albert Einstein và Otto Stern thử chứng minh điều này bằng lượng nhiệt mà khí hydrogen lạnh nhận vào. Chẳng bao lâu họ rút lại, và Einstein viết cho một người bạn rằng năng lượng điểm không đã "chết cứng như một cái đinh cửa" [@wikipediazeropoint2026].
 :::
 
 ::: note {for=history}
@@ -38,7 +38,7 @@ Bài viết về thế Morse có công thức của đường chấm chấm, v�
 
 ## Hãy trò chuyện
 
-1. "Ở 0 K, mọi thứ đứng yên." Câu này sai, hay là một sự thật thô? Với ai thì nó đủ tốt?
+1. "Ở 0 K, mọi thứ đứng yên." Câu này sai, hay chỉ đúng một cách đại khái? Với ai thì nó đủ tốt?
 2. Chúng tôi nói cả 113,09 pm lẫn 112,83 pm đều đúng. Làm sao một liên kết lại có hai độ dài? Bạn sẽ in số nào vào bảng?
 3. Lò xo của một liên kết không phải là một vật. Vậy hằng số lực là thứ mà bạn đo được, hay là một con số thuộc về bức tranh của chúng ta?
 

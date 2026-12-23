@@ -97,7 +97,7 @@ Bảng này có tỉ lệ của các mức của $\ce{I2}$, tính bằng phần 
 ::: exercise exr:vib-glow-of-the-ground {level=2 kind=context views=true}
 Mặt đất ấm và phát sáng, bằng ánh sáng hồng ngoại mà bạn không nhìn thấy. Không khí phần lớn là $\ce{N2}$ và $\ce{O2}$, với một ít $\ce{CO2}$. Ánh sáng chỉ làm rung được một phân tử nếu sự rung ấy đưa điện tích qua lại (@fig:vib-problem-greenhouse).
 
-- *(a)* Bước của $\ce{N2}$ là 2330 cm⁻¹ và của $\ce{O2}$ là 1556. Không khí nào trong hai khí này nhận ánh sáng ở đó. Vì sao?
+- *(a)* Bước của $\ce{N2}$ là 2330 cm⁻¹ và của $\ce{O2}$ là 1556. Cả hai khí này đều không nhận ánh sáng ở đó. Vì sao?
 - *(b)* $\ce{CO2}$ là một phân tử thẳng, $\ce{O=C=O}$. Nó có thể rung theo ba cách: hai nguyên tử O cùng đi ra rồi cùng đi vào (1333 cm⁻¹), nguyên tử C đi về phía O này rồi về phía O kia (2349), hoặc phân tử uốn cong (667) [@nistco2vib2026]. Hãy vẽ chúng. Cách nào có thể nhận ánh sáng?
 - *(c)* Hai trong số các vạch này mạnh. Vạch nào lấy nhiều ánh sáng của mặt đất hơn? Hãy đọc từ hình.
 - *(d)* Một người bạn nói: "$\ce{CO2}$ chỉ chiếm 0,04 phần trăm không khí, nên nó không thể quan trọng." Câu này thiếu điều gì?
@@ -149,7 +149,7 @@ Có người đo các vạch của một chất khí có phân tử quay, qua m�
 :::
 
 ::: exercise exr:vib-spring-of-a-hydrogen-bond {level=3 kind=estimation}
-Một liên kết hydrogen giữa hai phân tử nước đáng giá chừng 20 kJ/mol. Khi hai phân tử xa nhau thêm chừng 50 pm thì liên kết gần như không còn. Cả hai con số đều thô.
+Một liên kết hydrogen giữa hai phân tử nước mạnh chừng 20 kJ/mol. Khi hai phân tử xa nhau thêm chừng 50 pm thì liên kết gần như không còn. Cả hai con số đều thô.
 
 - *(a)* Dựng một parabol từ hai con số này và ước tính hằng số lực. So với $\ce{HCl}$ thì thế nào?
 - *(b)* Coi mỗi phân tử nước là một quả cầu 18 u. Bước đầu tiên nằm ở đâu, tính bằng cm⁻¹?

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hydrogen đông đặc ở 14 K, tức là âm 259 °C [@wikipediasolidhydrogen2026]. Hãy nghĩ đến một giọt hydrogen đã đông lại trong một ống thuỷ tinh nhỏ, và một nhiệt kế cứ tiếp tục hạ xuống: 10 K, 4 K, 1 K. Bạn lấy nhiệt đi, rồi lấy thêm nữa, cho đến khi không còn gì để lấy. Lúc này các phân tử trong giọt ấy làm gì?
+Hydrogen đông đặc ở 14 K, tức là âm 259 °C [@wikipediasolidhydrogen2026]. Hãy nghĩ đến một giọt hydrogen đã đông lại trong một cái cốc thuỷ tinh nhỏ, và một nhiệt kế cứ tiếp tục hạ xuống: 10 K, 4 K, 1 K. Bạn lấy nhiệt đi, rồi lấy thêm nữa, cho đến khi không còn gì để lấy. Lúc này các phân tử trong giọt ấy làm gì?
 
 Chúng vẫn rung. Trong mỗi phân tử $\ce{H2}$, hai hạt nhân vẫn chuyển động so với nhau. Nếu bạn đo được khoảng cách giữa chúng ở nhiều phân tử, bạn sẽ không được một con số duy nhất. Bạn sẽ được một đám mây các con số quanh 75 pm, với độ trải 9 pm. Đó là 12 phần trăm độ dài liên kết (@fig:vib-opening-cold-crystal).
 

@@ -40,7 +40,7 @@ $$ \bigl(J(J-1) + 2J\bigr)\,r^{J-2} = J(J+1)\,r^{J-2} . $$
 Bây giờ hãy chọn những hàm có độ cong toàn phần bằng không. Khi đó, trên quả cầu bán kính $r$, độ cong phải là số đối của số trên, tức là $-J(J+1)/r^2$ nhân với hàm. Trên quả cầu bán kính $R$, năng lượng chuyển động là $-\hbar^2/(2m_\mathrm{r})$ nhân với độ cong:
 $$ E_J = \frac{\hbar^2}{2m_\mathrm{r}R^2}\,J(J+1) = \frac{\hbar^2}{2I}\,J(J+1) . $$ {#eq:vib-rotor}
 
-*Có bao nhiêu hàm như thế?* Với $J$ chữ, bạn viết được $\tfrac12(J+1)(J+2)$ số hạng khác nhau. Độ cong toàn phần biến chúng thành những số hạng có $J - 2$ chữ, và số này có $\tfrac12(J-1)J$. Mỗi số hạng ấy phải bằng không, nên ta mất đi chừng ấy điều kiện. Còn lại
+*Có bao nhiêu hàm như thế?* Với $J$ chữ, bạn viết được $\tfrac12(J+1)(J+2)$ số hạng khác nhau. Độ cong toàn phần biến chúng thành những số hạng có $J - 2$ chữ, và số này có $\tfrac12(J-1)J$. Mỗi số hạng ấy phải bằng không. Đó là chừng ấy điều kiện, và mỗi điều kiện bớt đi một hàm. Còn lại
 $$ \tfrac12(J+1)(J+2) - \tfrac12(J-1)J = 2J + 1 . $$
 :::
 
@@ -60,7 +60,7 @@ Các mức của một phân tử quay, tính bằng đơn vị $\hbar^2/(2I)$. 
 
 ## Mũi tên không bao giờ chỉ thẳng lên {#sec:vib-arrow}
 
-Hãy so quả cầu với vòng tròn. Trên vòng tròn, năng lượng là $L_z^2/(2I)$. Trên quả cầu, nó phải là $L^2/(2I)$, với cả moment động lượng. Vậy các năng lượng cho ta biết độ dài của nó.
+Hãy so quả cầu với vòng tròn. Trên vòng tròn, năng lượng là $L_z^2/(2I)$. Trên quả cầu, nó phải là $L^2/(2I)$, với toàn bộ moment động lượng. Vậy các năng lượng cho ta biết độ dài của nó.
 
 ::: law law:vib-angular-momentum (Độ dài và hình chiếu của moment động lượng) {evidence=lab:vib-co-and-its-lines lean="none: phần dẫn ra có trong bài"}
 Ở trạng thái có các số $J$ và $M$, moment động lượng có độ dài
