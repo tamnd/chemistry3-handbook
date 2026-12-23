@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.1pt" height="176.47pt" viewBox="0 0 375.1 176.47">
 <!-- figure a1-09-richards-ratios from figs/A1/a1-09-richards-ratios.py, function ratios; fig:grv-richards -->
-<metadata id="m3-figure">{"name": "a1-09-richards-ratios", "source": "figs/A1/a1-09-richards-ratios.py", "function": "ratios", "labels": ["fig:grv-richards"], "sha256": "d0b42ec6f4ea7a0fd3d52aa881a77e806f509ee15c7a44c45179b3f84d411f21", "kind": "graph", "alt": "Two rows of points on an axis from 132.860 to 132.872 grams of silver chloride from 100 grams of silver. Seven points with the filter lie from 132.862 to 132.870. Three points from the dish lie at 132.866, 132.866 and 132.870. A dashed line marks the mean of all ten, 132.8667."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-richards-ratios", "source": "figs/A1/a1-09-richards-ratios.py", "function": "ratios", "labels": ["fig:grv-richards"], "sha256": "e603334db0fead6b6221db52b50f848e90e4dbd39a3fec17087a266f609cc40c", "kind": "graph", "alt": "Two rows of points on an axis from 132.860 to 132.872 grams of silver chloride from 100 grams of silver. Seven points with the filter lie from 132.862 to 132.870. Three points from the dish lie at 132.866, 132.866 and 132.870. A dashed line marks the mean of all ten, 132.8667."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

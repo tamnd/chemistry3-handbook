@@ -87,7 +87,7 @@ $$ c = \qty{0.10056}{} \pm \qty{0.00012}{} \text{ mol/L.} $$ {#eq:std-label}
 Burette làm gì? Nó biến một chất lỏng thành một con số. Cái cân làm việc đó tốt hơn. Có những phòng thí nghiệm cho base vào một cái lọ nhỏ có vòi và cân lọ trước và sau (@fig:std-by-mass). Đó là chuẩn độ theo khối lượng.
 
 ::: figure fig:std-by-mass {fig=a1-03-by-volume-by-mass width=1}
-Cùng một lần chuẩn hoá, đọc trên burette và đọc trên cân. Nỗi ngờ của số đọc giảm từ 0,116 phần trăm xuống dưới 0,01 phần trăm.
+Cùng một lần chuẩn hoá, đọc trên burette và đọc trên cân. Nỗi ngờ của số chỉ giảm từ 0,116 phần trăm xuống dưới 0,01 phần trăm.
 :::
 
 Ở lần đo đầu tiên của ta, cái lọ nhẹ đi 24,92 g, đã hiệu chính theo không khí. Vậy một kilôgam dung dịch chứa $2{,}5010/24{,}92 = 0{,}10036$ mol base. Đơn vị là mol trên kilôgam dung dịch. Bù lại, con số này không quan tâm phòng ấm đến đâu, vì khối lượng không nở ra vào mùa hè. Một lít thì có.

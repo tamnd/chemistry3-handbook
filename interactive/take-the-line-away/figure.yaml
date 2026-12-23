@@ -2,13 +2,13 @@
 # millions of units. Data: data/A1/pontius/extract/points.csv. The still picture is figs/A1/a1-11-take-the-line-away.py.
 inputs:
   - key: part
-    label: {en: "Taken away, percent", vi: "Phần đã bớt đi, phần trăm"}
+    label: {en: "Taken away, percent", vi: "Đã lấy đi, phần trăm"}
     min: 0
     max: 100
     step: 1
     start: 0
   - key: curve
-    label: {en: "0: the best line; 1: the best curve with a square", vi: "0: đường thẳng tốt nhất; 1: đường cong bậc hai tốt nhất"}
+    label: {en: "0: the best line; 1: the best curve with a square", vi: "0: đường thẳng tốt nhất; 1: đường cong tốt nhất có số hạng bình phương"}
     min: 0
     max: 1
     step: 1
@@ -19,22 +19,22 @@ readout:
     unit: ""
     digits: 2
   - key: taller
-    label: {en: "The scale is so many times as fine", vi: "Thang đo mịn hơn bao nhiêu lần"}
+    label: {en: "The scale is so many times as fine", vi: "Thang chia mịn gấp bao nhiêu lần"}
     unit: ""
     digits: 0
 say:
   line:
     en: "Forty points on a line. No eye finds a fault here."
-    vi: "Bốn mươi điểm trên một đường thẳng. Mắt không thấy chỗ nào sai."
+    vi: "Bốn mươi điểm trên một đường thẳng. Ở đây không con mắt nào thấy lỗi."
   nearly:
     en: "The line is nearly gone, and the scale is finer. Go on to 100."
-    vi: "Đường thẳng gần như đã hết, và thang đo mịn hơn. Hãy đi tiếp đến 100."
+    vi: "Đường thẳng gần như đã hết, và thang chia mịn hơn. Hãy đi tiếp đến 100."
   arch:
     en: "The line is gone, and an arch is left. The points do not lie on a line."
-    vi: "Đường thẳng đã hết, còn lại một vòm cong. Các điểm không nằm trên một đường thẳng."
+    vi: "Đường thẳng đã hết, và còn lại một hình cung. Các điểm không nằm trên một đường thẳng."
   cloud:
     en: "The curve is gone, and a cloud without a pattern is left. That is the scatter of the cell."
-    vi: "Đường cong đã hết, còn lại một đám điểm không có quy luật. Đó là độ phân tán của cảm biến."
+    vi: "Đường cong đã hết, và còn lại một đám mây không có kiểu nào. Đó là độ phân tán của cảm biến."
 checks:
   - in: {part: 0, curve: 0}
     out: {big: 2168.44, taller: 1, say: line}

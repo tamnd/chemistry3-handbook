@@ -35,7 +35,7 @@ Thiosulfate cannot be weighed in as a standard. Its solution slowly decomposes, 
 Dichromate is poisonous and can cause cancer. The weighing and the titration belong in a supervised laboratory, and here you do the sum.
 
 A portion of 0.2551 g is weighed. With $M = \qty{294.18}{g/mol}$ this is
-$$ n = \frac{\qty{0.2551}{g} \times 0.99995}{\qty{294.18}{g/mol}} = \qty{0.8671}{mmol}. $$
+$$ n = \frac{\qty{0.2551}{g} \times \qty{0.99995}{}}{\qty{294.18}{g/mol}} = \qty{0.8671}{mmol}. $$
 Each dichromate ion takes six electrons, by way of the iodine, and each thiosulfate gives one. So the flask needs
 $$ 6 \times \qty{0.8671}{mmol} = \qty{5.203}{mmol} $$
 of thiosulfate. The burette shows 47.30 mL at the end. The concentration is $5.203/47.30 = \qty{0.1100}{mol/L}$.
