@@ -37,7 +37,7 @@ Một người lớn làm bài này cùng bạn, từ lúc mở chai đầu tiê
 
 :::
 
-**Trên bàn.** Bạn cần một viên vitamin C loại thường, không phải viên sủi, và cồn iodine 2 phần trăm, không đặc hơn. Bạn cũng cần hai ống tiêm 5 mL, năm cái cốc nhỏ trong suốt, một cái bát rộng và một chiếc lọ. Sau cùng là hai cái thìa, một cốc đong, một cây bút, giấy trắng và nước. @fig:fam-lab-drops-that-fade cho thấy những thứ chính.
+**Trên bàn.** Bạn cần một viên vitamin C loại thường, không phải loại sủi bọt, và cồn iodine 2 phần trăm, không đặc hơn. Bạn cũng cần hai ống tiêm 5 mL, năm cái cốc nhỏ trong suốt, một cái bát rộng và một chiếc lọ. Sau cùng là hai cái thìa, một cốc đong, một cây bút, giấy trắng và nước. @fig:fam-lab-drops-that-fade cho thấy những thứ chính.
 
 ::: figure fig:fam-lab-drops-that-fade {fig=s13-11-lab-drops-that-fade width=1}
 Một bát nước iodine và bốn cốc nước vitamin. Tất cả đều để hở.
