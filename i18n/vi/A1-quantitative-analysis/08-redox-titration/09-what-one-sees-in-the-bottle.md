@@ -22,7 +22,7 @@ reviewed_by: ""
 - **Mối nguy hiểm:** một cái chai đầy sẽ tràn khi có chất lỏng được cho vào, và thứ tràn ra có tính base. Vì vậy chai đứng trong một cái khay.
 - **Không dùng ở đây:** một số quy trình thêm sodium azide để trừ nitrite. Azide là một chất độc mạnh, và với một acid mạnh, nó tạo ra một chất độc khác, chất này dễ bay vào không khí [@wikipediaazide2026]. Một lớp học làm mà không cần đến nó.
 - **Đồ bảo hộ:** kính bảo hộ kín hai bên trong suốt thời gian đó, áo choàng, và loại găng tay mà phòng thí nghiệm chỉ định.
-- **Vào mắt:** rửa ngay bằng nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng ra. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
+- **Vào mắt:** rửa ngay bằng nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng ra. Sau đó gọi trung tâm chống độc hoặc số cấp cứu [@poisoncontrol2026]. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Đổ bỏ:** phòng thí nghiệm thu lại tất cả các chai và phần còn thừa. Không có gì được đổ trở lại sông hay đổ xuống bồn rửa.
 
 :::
