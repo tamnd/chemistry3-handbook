@@ -14,7 +14,7 @@ Phương trình như một độ cong, các mức của cái hộp, cái đuôi 
 
 - *Phương trình.* Độ cong của sóng chia cho độ cao cho biết năng lượng chuyển động ở một chỗ (@law:box-wave-equation). Nơi nào $E$ cao hơn $V$ thì hàm sóng quay về phía trục. Nơi nào thấp hơn thì nó rời xa trục (@sec:box-bend-away).
 - *Các mức.* Với năng lượng nào phương trình cũng có một đường cong. Gần như tất cả đều chạy vọt đi. Số ít đường vừa ở cả hai đầu là các mức (@sec:box-too-low-too-high).
-- *Cái hộp phẳng.* Các năng lượng tăng theo $j^2$ và giảm theo $1/L^2$ (@law:box-levels). Hàm số $j$ có $j - 1$ nút (@der:box-nodes).
+- *Cái hộp phẳng.* Các năng lượng tăng theo $j^2$ và giảm theo $1/L^2$ (@law:box-levels). Hàm thứ $j$ có $j - 1$ nút (@der:box-nodes).
 - *Xác suất.* Diện tích dưới $\psi^2$ bằng một, và diện tích trên một đoạn là xác suất của đoạn ấy (@def:box-normalized). Mức không phải là một chỗ (@sec:box-level-is-not-a-place).
 - *Thuốc nhuộm.* Đếm electron và đếm liên kết, rồi cái hộp cho màu, sai chừng một phần năm. Mạch dài hơn thì hấp thụ ánh sáng đỏ hơn (@ex:box-four-dyes). Thêm một đoạn ở hai đầu chữa được phần lớn sai số, nhưng không hết (@lab:box-the-dyes-of-kuhn).
 - *Tường mềm.* Sóng ngấm vào tường, và mức nào cũng thấp xuống. Trên đỉnh tường, năng lượng nào cũng được phép (@sec:box-soft-levels).

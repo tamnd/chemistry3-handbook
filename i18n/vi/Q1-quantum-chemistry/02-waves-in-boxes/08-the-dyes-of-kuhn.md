@@ -48,4 +48,4 @@ Kuhn cũng đã làm việc này, với đúng bốn thuốc nhuộm ấy. Ông 
 
 **Điều còn lại.** Khi mạch dài ra, các sai số đi từ âm sang dương. Các bước thật là 134, 93 và 108 nm, còn cái hộp thì lúc nào cũng cho chừng 127. Kéo dài hai đầu không đổi được điều ấy. Trong mô hình có gì đó sai ở *dọc theo mạch*, chứ không phải ở hai đầu. Các electron đẩy nhau, mà mô hình không có lời nào cho chuyện đó. Bốn con số không nói được gì hơn.
 
-**Câu hỏi cuối bài.** Bạn đã thêm một con số tự do vào mô hình, và nó khớp hơn. Nó buộc phải thế: thêm một con số tự do thì chỗ khớp tốt nhất không bao giờ xấu đi. Điều gì sẽ thuyết phục bạn rằng đoạn thêm không chỉ là một miếng vá? Hãy nghĩ đến một thuốc nhuộm có cùng cái mạch mà hai đầu khác đi. Viết ra điều bạn chờ đợi, rồi làm @exr:box-without-the-rings.
+**Câu hỏi cuối bài.** Bạn đã thêm một con số tự do vào mô hình, và nó khớp hơn. Nó buộc phải thế: thêm một con số tự do thì chỗ khớp tốt nhất không bao giờ xấu đi. Điều gì sẽ thuyết phục bạn rằng đoạn thêm không chỉ là một miếng vá? Hãy nghĩ đến một thuốc nhuộm có cùng cái mạch mà hai đầu khác đi. Viết ra điều bạn dự đoán, rồi làm @exr:box-without-the-rings.

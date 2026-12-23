@@ -83,7 +83,7 @@ $$ \frac{\const{h}\,\const{c}}{\qty{630}{nm}} = \qty{1.97}{eV}, $$
 còn với 525 nm là 2,36 eV và với 465 nm là 2,67 eV.
 
 ::: figure fig:box-lab-led-curves {fig=q1-02-lab-led-curves width=0.9}
-Điều chúng tôi chờ đợi: dòng điện theo điện áp của ba ngọn đèn. Các dấu là năm mạch của bài thực hành, với nguồn 3,0 V. Các đường nét đứt là năng lượng của photon chia cho $e$. Tính từ một mô hình đơn giản, không phải số đo.
+Điều chúng tôi dự đoán: dòng điện theo điện áp của ba ngọn đèn. Các dấu là năm mạch của bài thực hành, với nguồn 3,0 V. Các đường nét đứt là năng lượng của photon chia cho $e$. Tính từ một mô hình đơn giản, không phải số đo.
 :::
 
 Hãy đặt điện áp bạn đọc được ở dòng điện *nhỏ nhất* bên cạnh photon. Mô hình của chúng tôi cho những số này khi có năm điện trở:

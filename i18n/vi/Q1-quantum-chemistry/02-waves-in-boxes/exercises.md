@@ -131,7 +131,7 @@ Trong carotene và những chất họ hàng của nó, liên kết đôi và li
 - *(a)* Mỗi liên kết đôi mang đến hai electron, và cái hộp có $2q + 1$ liên kết. Trong những mạch này, Kuhn lấy 146 pm cho liên kết đơn và 135 pm cho liên kết đôi. Hãy dùng trung bình của hai số. Chứng tỏ rằng bước nhảy của cái hộp phẳng là $19{,}0\ \mathrm{eV}/(2q + 1)$. (Kuhn in 18,8.) Nó cho kết quả gì với $q = 2$ và với $q = 15$?
 - *(b)* Vẽ năng lượng photon đo được theo $1/(2q + 1)$, và kẻ một đường thẳng qua các điểm. Nó nói gì về một mạch dài vô tận?
 - *(c)* Làm như thế với bốn thuốc nhuộm của ta, theo $1/N$. Có gì khác?
-- *(d)* Một cái sàn có đồi và thung lũng giữ các electron của mức đầy cao nhất trong các thung lũng, tức là ở các liên kết đôi. Mức kế tiếp có các ngọn đồi của $\psi^2$ ở các liên kết đơn. Dựa vào đó, hãy giải thích vì sao luôn còn lại một khoảng cách.
+- *(d)* Một cái sàn có đồi và thung lũng giữ các electron của mức đầy cao nhất trong các thung lũng, tức là ở các liên kết đôi. Mức kế tiếp có các ngọn đồi của $\psi^2$ ở các liên kết đơn. Dựa vào đó, hãy giải thích vì sao luôn còn lại một khoảng chênh năng lượng.
 - *(e)* Một mạch dài loại này có thể trông xanh lam không?
 :::
 

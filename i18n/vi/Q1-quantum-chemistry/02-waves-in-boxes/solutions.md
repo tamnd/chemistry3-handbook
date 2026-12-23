@@ -33,7 +33,7 @@ reviewed_by: ""
 1. Quá thấp. Nó không có nút nào và không tới được trục, nên ngay cả với mức 1 nó cũng cong chưa đủ.
 2. Giữa mức 1 và mức 2. Nó đã cắt trục một lần, nên với mức 1 nó cong quá nhiều. Muốn thành mức 2, nó phải quay trở lại trục.
 3. Đi lên. Sóng có ít chỗ hơn ở trong tường. Mức phải nằm giữa 0,272 eV và 0,376 eV của tường cứng. (Giá trị tính ra là 0,298 eV.)
-4. Dòng ấy sẽ thêm $-0{,}004$ thay cho $+0{,}035$. Đường cong sẽ đi vào tường dốc hơn nhiều, như thể giếng rộng hơn. Mức sẽ ra 0,247 eV, thấp hơn 9 %.
+4. Hàng ấy sẽ thêm $-0{,}004$ thay cho $+0{,}035$. Đường cong sẽ đi vào tường dốc hơn nhiều, như thể giếng rộng hơn. Mức sẽ ra 0,247 eV, thấp hơn 9 %.
 :::
 
 ::: answer chk:box-wall
@@ -169,7 +169,7 @@ Với (b), hãy dùng hai đầu của bảng, $1/(2q+1) = 0{,}2$ và 0,032. M�
 :::
 
 ::: answer exr:box-gap-that-stays
-*(a)* Trung bình là 140,5 pm. Có $2q$ electron, nên bước nhảy đi từ mức $q$ lên mức $q + 1$. Trong cái hộp dài $2q + 1$ liên kết, nó bằng $0{,}376\,(2q + 1)/[(2q + 1) \times 0{,}1405]^2 = 19{,}0/(2q + 1)$ eV. Như thế được 3,81 eV với $q = 2$ và 0,61 eV với $q = 15$. Các photon đo được có 5,71 và 2,46 eV. Vậy cái hộp phẳng không đúng, và với mạch dài nó sai bốn lần.
+*(a)* Trung bình là 140,5 pm. Có $2q$ electron, nên bước nhảy đi từ mức $q$ lên mức $q + 1$. Trong cái hộp dài $2q + 1$ liên kết, nó bằng $0{,}376\,(2q + 1)/[(2q + 1) \times 0{,}1405]^2 = 19{,}0/(2q + 1)$ eV. Như thế được 3,81 eV với $q = 2$ và 0,61 eV với $q = 15$. Các photon đo được có 5,71 và 2,46 eV. Vậy cái hộp phẳng không đúng, và với mạch dài nó lệch tới bốn lần.
 
 *(b)* Đường thẳng của chúng tôi là $1{,}86\ \mathrm{eV} + 19{,}7\ \mathrm{eV}/(2q + 1)$. Với mạch dài vô tận còn lại 1,86 eV. Độ dốc gần với số 19,0 của cái hộp.
 

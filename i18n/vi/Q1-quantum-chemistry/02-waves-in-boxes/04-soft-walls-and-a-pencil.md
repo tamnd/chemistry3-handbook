@@ -53,16 +53,16 @@ Ta đoán một năng lượng. Tường cứng cho 0,376 eV. Tường mềm đ�
 | 9 | 0,45 | 0,3634 | −0,0064 | −0,1270 |
 | 10 | 0,50 | 0,2364 | +0,0346 | −0,0924 |
 
-Lấy dòng 1 làm ví dụ: độ cao là $1 - 0{,}0089 = 0{,}9911$. Độ cong thêm vào $-0{,}0177 \times 0{,}9911 = -0{,}0176$, và thay đổi trở thành $-0{,}0089 - 0{,}0176 = -0{,}0264$ (chúng tôi giữ thêm một chữ số).
+Lấy hàng 1 làm ví dụ: độ cao là $1 - 0{,}0089 = 0{,}9911$. Độ cong thêm vào $-0{,}0177 \times 0{,}9911 = -0{,}0176$, và thay đổi trở thành $-0{,}0089 - 0{,}0176 = -0{,}0264$ (chúng tôi giữ thêm một chữ số).
 
-Đến dòng 10 thì dấu đảo lại. Đường cong đã tới tường với độ cao 0,24. Ở đó nó *không* bằng không.
+Đến hàng 10 thì dấu đảo lại. Đường cong đã tới tường với độ cao 0,24. Ở đó nó *không* bằng không.
 :::
 
 ::: figure fig:box-pencil-table {fig=q1-02-pencil-table width=0.9}
-Một dòng của bảng, tháo rời ra. Hai số đến từ dòng trên, một số tính từ độ cao, và hai số đi tiếp xuống dòng dưới.
+Một hàng của bảng, tháo rời ra. Hai số đến từ hàng trên, một số tính từ độ cao, và hai số đi tiếp xuống hàng dưới.
 :::
 
-Hãy cầm bút chì và tự làm các dòng từ 1 đến 5. Chỉ mất vài phút, và sau đó phương trình sóng không còn là một công thức để ngắm nữa. Nó là một quy tắc cho biết phải làm gì tiếp theo.
+Hãy cầm bút chì và tự làm các hàng từ 1 đến 5. Chỉ mất vài phút, và sau đó phương trình sóng không còn là một công thức để ngắm nữa. Nó là một quy tắc cho biết phải làm gì tiếp theo.
 
 ## Quá thấp, quá cao {#sec:box-too-low-too-high}
 
@@ -109,7 +109,7 @@ Có ba điều để thấy. Thứ nhất, mức nào cũng thấp hơn người
 1. Trong @fig:box-check-runaway có một đường cong trong giếng chạy vọt lên trên. Nó không có nút nào. Năng lượng quá cao hay quá thấp?
 2. Một đường khác trong hình ấy có một nút và chạy vọt xuống dưới. Năng lượng của nó nằm giữa hai mức nào?
 3. Hãy nâng tường lên 10 eV. Mức thấp nhất đi lên hay đi xuống? Nó phải nằm giữa hai số nào?
-4. Ở dòng 10 của bảng, ta đã dùng 2,5 eV. Nếu bạn quên điều đó và dùng 0 thì có gì thay đổi?
+4. Ở hàng 10 của bảng, ta đã dùng 2,5 eV. Nếu bạn quên điều đó và dùng 0 thì có gì thay đổi?
 :::
 
 ::: figure fig:box-check-runaway {fig=q1-02-check-runaway width=0.95}

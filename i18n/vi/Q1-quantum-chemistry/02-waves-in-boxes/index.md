@@ -18,7 +18,7 @@ Vậy mạch dài hơn thì hấp thụ ánh sáng đỏ hơn. Vì sao? Không n
 
 Năm 1949, Hans Kuhn trả lời bằng một phép tính chỉ cần một cây thước và bốn hằng số. Ông coi mạch là một cái hộp, và các electron là những sóng ở trong đó [@kuhn1949]. Bạn đã gặp cái hộp này trong P1, và đã thấy nó gần đúng. Chương này đi thêm một bậc nữa. Ta hỏi *phương trình* nào mà sóng của electron phải tuân theo. Có phương trình rồi, bạn tìm được cả hàm sóng, không chỉ năng lượng. Bạn bỏ được những bức tường cứng, và nói được bức tường làm gì với một sóng không đủ sức vượt qua nó.
 
-Bạn còn giải một bài toán không có công thức gọn gàng nào, chỉ bằng bút chì và một bảng hai mươi dòng. Một chương trình lớn tính các phân tử rốt cuộc cũng làm đúng như thế, chỉ là với nhiều dòng hơn.
+Bạn còn giải một bài toán không có công thức gọn gàng nào, chỉ bằng bút chì và một bảng hai mươi hàng. Một chương trình lớn tính các phân tử rốt cuộc cũng làm đúng như thế, chỉ là với nhiều hàng hơn.
 
 ## Mục tiêu
 
