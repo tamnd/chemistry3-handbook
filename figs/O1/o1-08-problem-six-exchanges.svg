@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o1-08-problem-six-exchanges from figs/O1/o1-08-problem-six-exchanges.py, function six; fig:sub-problem-six -->
-<metadata id="m3-figure">{"name": "o1-08-problem-six-exchanges", "source": "figs/O1/o1-08-problem-six-exchanges.py", "function": "six", "labels": ["fig:sub-problem-six"], "sha256": "ceb1ba1d2c2f1b20bc71ec99123f326729a24f1a3ab9c2d82b791dcf663ce647", "kind": "structure", "alt": "Six bromides or iodides, each with the arrow of a reaction and a partner. A: 1-bromobutane and iodide. B: 2-bromobutane with one hand and cyanide. C: 2-iodooctane with one hand and hydroxide. D: a ring of six with bromine and a methyl group at opposite corners, both on the same side, and the ion CH3S minus. E: 3-bromo-3-methylhexane with one hand, in water. F: CH3Br and ammonia."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-problem-six-exchanges", "source": "figs/O1/o1-08-problem-six-exchanges.py", "function": "six", "labels": ["fig:sub-problem-six"], "sha256": "ed6508799fc71519afc1eecfbaca282548172368c7e62473c7d1ce0ba5d5975a", "kind": "structure", "alt": "Six bromides or iodides, each with the arrow of a reaction and a partner. A: 1-bromobutane and iodide. B: 2-bromobutane with one hand and cyanide. C: 2-iodooctane with one hand and hydroxide. D: a ring of six with bromine and a methyl group at opposite corners, both on the same side, and the ion CH3S minus. E: 3-bromo-3-methylhexane with one hand, in water. F: CH3Br and ammonia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,14 +75,14 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 58.85 -45.72 L 66.36 -50.03 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 82.29 -49.61 L 104.96 -49.61 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.995, 0, 0, -0.995, 105.935, 51.92)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 141.34 -45.72 L 154.83 -37.9 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 154.83 -37.9 L 168.32 -45.72 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 168.32 -45.72 L 181.81 -37.9 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="0.747" stroke="#1f2328" stroke-miterlimit="10" d="M 167.73 -47.14 L 168.92 -47.14 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="0.747" stroke="#1f2328" stroke-miterlimit="10" d="M 167.33 -49.52 L 169.31 -49.52 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="0.747" stroke="#1f2328" stroke-miterlimit="10" d="M 166.94 -51.9 L 169.71 -51.9 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="0.747" stroke="#1f2328" stroke-miterlimit="10" d="M 166.54 -54.28 L 170.11 -54.28 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="0.747" stroke="#1f2328" stroke-miterlimit="10" d="M 166.14 -56.67 L 170.51 -56.67 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 141.34 -61.28 L 154.83 -53.49 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="0.747" stroke="#1f2328" stroke-miterlimit="10" d="M 155.42 -52.07 L 154.23 -52.07 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="0.747" stroke="#1f2328" stroke-miterlimit="10" d="M 155.82 -49.69 L 153.84 -49.69 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="0.747" stroke="#1f2328" stroke-miterlimit="10" d="M 156.22 -47.31 L 153.44 -47.31 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="0.747" stroke="#1f2328" stroke-miterlimit="10" d="M 156.62 -44.93 L 153.05 -44.93 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="0.747" stroke="#1f2328" stroke-miterlimit="10" d="M 157.01 -42.55 L 152.65 -42.55 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 154.83 -53.49 L 168.32 -61.28 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 168.32 -61.28 L 181.81 -53.49 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 191.74 -49.61 L 214.41 -49.61 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.995, 0, 0, -0.995, 214.865, 51.92)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 241.88 -53.52 L 255.38 -61.32 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
@@ -148,8 +148,8 @@
 <use xlink:href="#glyph-1-0" x="96.223" y="42.424"/>
 </g>
 <g fill="#691310">
-<use xlink:href="#glyph-0-0" x="166.566" y="66.422"/>
-<use xlink:href="#glyph-0-1" x="171.814" y="66.422"/>
+<use xlink:href="#glyph-0-0" x="153.137" y="43.147"/>
+<use xlink:href="#glyph-0-1" x="158.385" y="43.147"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-0" x="126.323" y="20.247"/>

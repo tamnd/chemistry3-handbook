@@ -72,7 +72,7 @@ In lines 5 and 6 the leaving atom had a plus sign in the molecule. It gets the p
 ::: solution exr:sub-six-exchanges
 In A and F the carbon atom has two or three equal hydrogen atoms, so you cannot see the turn, though it happens.
 
-In B, C and D the new bond stands on the side away from the old one. Draw the new group where the old one was, and change the wedge into a hatched bond, or the other way round. (@fig:sub-answer-six has the wedge of B at the methyl group and not at CN. It says the same thing.) In B the order of the groups by the rules of Chapter 6 is CN, then $\ce{CH2CH3}$, then $\ce{CH3}$, then H. It is the same order as with bromine, so a turned centre also gets the other letter. In C the same holds.
+In B, C and D the new bond stands on the side away from the old one. Draw the new group where the old one was, and change the wedge into a hatched bond, or the other way round. (@fig:sub-answer-six has the wedge of B at the methyl group and not at CN. It says the same thing.) In B the order of the groups by the ranking of F4 is CN, then $\ce{CH2CH3}$, then $\ce{CH3}$, then H. It is the same order as with bromine, so a turned centre also gets the other letter. In C the same holds.
 
 In D nothing has a hand, for the ring has a mirror plane. But the two groups were on the same side of the ring, and now they are on opposite sides.
 
