@@ -2,7 +2,7 @@
 title: The calm reaction that broke
 ---
 
-We have slopes now, and a slope is all that a step of Euler needs. So let us start with one A for each second of patience and walk to 40 seconds. How long shall a step be? A waits 25 seconds, on average, so a tenth of a second seems careful. We are more careful still, and take a thousandth.
+We have slopes now, and a slope is all that a step of Euler needs. So let us start with A = 1 and nothing else, and walk to 40 seconds. How long shall a step be? A waits 25 seconds, on average, so a tenth of a second seems careful. We are more careful still, and take a thousandth.
 
 ## Nine good seconds {#sec:mny-nine-seconds}
 

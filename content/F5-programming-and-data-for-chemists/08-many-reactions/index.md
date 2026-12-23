@@ -8,7 +8,7 @@ One reaction, computed twice. Both programs had the same three rate laws. The su
 
 A computer steps through a reaction in steps of a thousandth of a second. For nine seconds nothing seems wrong. Then one amount is negative, the next one is a million, and soon after that the program prints only `NaN`, "not a number". Nothing at all has happened in the glass. What has happened in the program?
 
-@fig:mny-opening shows the trace of B from two programs. The left curve is a dark band, because B jumps up and down a thousand times in each second. At 9.4 seconds it leaves the picture. The right curve is calm. It goes on to 400,000 seconds, which is more than four days, and it took fewer steps than the left one.
+@fig:mny-opening shows the trace of B from two programs. The left curve is a dark band, because B jumps with each step, a thousand times in each second. At 9.4 seconds it leaves the picture. The right curve is calm. It goes on to 400,000 seconds, which is more than four days, and it took fewer steps than the left one.
 
 You could think that the left program has a bug. It has none. It does what it was told, without a mistake in one single line. The fault is in the plan, and you can compute with a pencil when it will show.
 
