@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s15-03-which-way-to-divide from figs/S15/s15-03-which-way-to-divide.py, function f; fig:tbl-which-way-to-divide -->
-<metadata id="m3-figure">{"name": "s15-03-which-way-to-divide", "source": "figs/S15/s15-03-which-way-to-divide.py", "function": "f", "labels": ["fig:tbl-which-way-to-divide"], "sha256": "91a23a22b740a653c5e5983994ffeac672e653af9ace8671401cb5306370f862", "kind": "drawing", "alt": "Two rows. Both start with 10 g of salt on a scale. In the upper row the sum divides by 58.4 and gives 0.17 mol, less than the number of grams: it can be right. In the lower row it multiplies and gives 584 mol, and this would be a sack of 34 kg."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-which-way-to-divide", "source": "figs/S15/s15-03-which-way-to-divide.py", "function": "f", "labels": ["fig:tbl-which-way-to-divide"], "sha256": "e853a5b3212560f9048be5508f725b4f671471defd481f4f849276e97402ee24", "kind": "drawing", "alt": "Two rows. Both start with 10 g of salt on a scale. In the upper row the sum divides by 58.4 and gives 0.17 mol, less than the number of grams: it can be right. In the lower row it multiplies and gives 584 mol, and this would be a sack of 34 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -169,11 +169,13 @@
 <use xlink:href="#glyph-0-2" x="51.223" y="62.171"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-0" x="107.84" y="43.373"/>
-<use xlink:href="#glyph-1-1" x="113.638" y="43.373"/>
-<use xlink:href="#glyph-1-2" x="117.798" y="43.373"/>
-<use xlink:href="#glyph-1-3" x="121.959" y="43.373"/>
-<use xlink:href="#glyph-1-4" x="123.927" y="43.373"/>
+<use xlink:href="#glyph-1-0" x="107.094" y="43.373"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-1-1" x="114.377" y="43.373"/>
+<use xlink:href="#glyph-1-2" x="118.538" y="43.373"/>
+<use xlink:href="#glyph-1-3" x="122.698" y="43.373"/>
+<use xlink:href="#glyph-1-4" x="124.667" y="43.373"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="156.608" y="54.113"/>
@@ -194,11 +196,13 @@
 <use xlink:href="#glyph-0-2" x="51.223" y="141.345"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-5" x="108.457" y="122.576"/>
-<use xlink:href="#glyph-1-1" x="113.02" y="122.576"/>
-<use xlink:href="#glyph-1-2" x="117.181" y="122.576"/>
-<use xlink:href="#glyph-1-3" x="121.341" y="122.576"/>
-<use xlink:href="#glyph-1-4" x="123.31" y="122.576"/>
+<use xlink:href="#glyph-1-5" x="107.711" y="122.576"/>
+</g>
+<g fill="#b45309">
+<use xlink:href="#glyph-1-1" x="113.76" y="122.576"/>
+<use xlink:href="#glyph-1-2" x="117.92" y="122.576"/>
+<use xlink:href="#glyph-1-3" x="122.081" y="122.576"/>
+<use xlink:href="#glyph-1-4" x="124.049" y="122.576"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="157.92" y="133.327"/>

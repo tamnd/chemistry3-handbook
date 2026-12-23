@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure s15-03-why-the-same-number from figs/S15/s15-03-why-the-same-number.py, function f; fig:tbl-why-the-same-number -->
-<metadata id="m3-figure">{"name": "s15-03-why-the-same-number", "source": "figs/S15/s15-03-why-the-same-number.py", "function": "f", "labels": ["fig:tbl-why-the-same-number"], "sha256": "42f26b3baf85504d8c9a041474f2ed81f381545ff5206bc9eabd7c7e18a49fa2", "kind": "drawing", "alt": "On the left one oxygen atom on a scale that shows 16.00 u. On the right a pile, one mole of oxygen atoms, on a scale that shows 16.00 g. Two arrows go from left to right: the number of atoms times 6.02 times ten to the 23, and the unit times 6.02 times ten to the 23."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-why-the-same-number", "source": "figs/S15/s15-03-why-the-same-number.py", "function": "f", "labels": ["fig:tbl-why-the-same-number"], "sha256": "b20629a2960e4b42499fbd992c9ed0b03ed6b21b312f32f467edc1207755cd00", "kind": "drawing", "alt": "On the left one oxygen atom on a scale that shows 16.00 u. On the right a pile, one mole of oxygen atoms, on a scale that shows 16.00 g. Two arrows go from left to right: the number of atoms times 6.02 times ten to the 23, and the unit times 6.02 times ten to the 23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -216,24 +216,24 @@
 <use xlink:href="#glyph-0-14" x="199.609" y="39.491"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-0" x="159.497" y="59.655"/>
+<use xlink:href="#glyph-2-0" x="159.87" y="59.655"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-1" x="166.297" y="59.655"/>
-<use xlink:href="#glyph-2-2" x="170.457" y="59.655"/>
-<use xlink:href="#glyph-2-3" x="172.425" y="59.655"/>
-<use xlink:href="#glyph-2-4" x="176.585" y="59.655"/>
+<use xlink:href="#glyph-2-1" x="165.918" y="59.655"/>
+<use xlink:href="#glyph-2-2" x="170.078" y="59.655"/>
+<use xlink:href="#glyph-2-3" x="172.046" y="59.655"/>
+<use xlink:href="#glyph-2-4" x="176.206" y="59.655"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-0" x="182.731" y="59.655"/>
+<use xlink:href="#glyph-2-0" x="182.352" y="59.655"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-5" x="189.28" y="59.655"/>
-<use xlink:href="#glyph-2-3" x="193.44" y="59.655"/>
+<use xlink:href="#glyph-2-5" x="188.91" y="59.655"/>
+<use xlink:href="#glyph-2-3" x="193.07" y="59.655"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-0" x="197.604" y="56.3"/>
-<use xlink:href="#glyph-3-1" x="200.378" y="56.3"/>
+<use xlink:href="#glyph-3-0" x="197.232" y="56.3"/>
+<use xlink:href="#glyph-3-1" x="200.005" y="56.3"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-3" x="159.077" y="89.437"/>
@@ -253,24 +253,24 @@
 <use xlink:href="#glyph-0-4" x="201.241" y="89.437"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-0" x="159.497" y="111.669"/>
+<use xlink:href="#glyph-2-0" x="159.87" y="111.669"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-1" x="166.297" y="111.669"/>
-<use xlink:href="#glyph-2-2" x="170.457" y="111.669"/>
-<use xlink:href="#glyph-2-3" x="172.425" y="111.669"/>
-<use xlink:href="#glyph-2-4" x="176.585" y="111.669"/>
+<use xlink:href="#glyph-2-1" x="165.918" y="111.669"/>
+<use xlink:href="#glyph-2-2" x="170.078" y="111.669"/>
+<use xlink:href="#glyph-2-3" x="172.046" y="111.669"/>
+<use xlink:href="#glyph-2-4" x="176.206" y="111.669"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-0" x="182.731" y="111.669"/>
+<use xlink:href="#glyph-2-0" x="182.352" y="111.669"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-5" x="189.28" y="111.669"/>
-<use xlink:href="#glyph-2-3" x="193.44" y="111.669"/>
+<use xlink:href="#glyph-2-5" x="188.91" y="111.669"/>
+<use xlink:href="#glyph-2-3" x="193.07" y="111.669"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-0" x="197.604" y="108.314"/>
-<use xlink:href="#glyph-3-1" x="200.378" y="108.314"/>
+<use xlink:href="#glyph-3-0" x="197.232" y="108.314"/>
+<use xlink:href="#glyph-3-1" x="200.005" y="108.314"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="154.962" y="137.54"/>

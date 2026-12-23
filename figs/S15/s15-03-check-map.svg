@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
 <!-- figure s15-03-check-map from figs/S15/s15-03-check-map.py, function f; fig:tbl-check-map -->
-<metadata id="m3-figure">{"name": "s15-03-check-map", "source": "figs/S15/s15-03-check-map.py", "function": "f", "labels": ["fig:tbl-check-map"], "sha256": "13f3bc415addd5ac6c0005e8e33f7af80dbd7365e8d17243a68cff4b13c5c116", "kind": "map", "alt": "The map for water. Mass 9.0 g, then a road with the sign: divide by 18.0 g/mol. The place in the middle has an empty field for the moles. The second road has an empty sign. On the right stands 3.0 times ten to the 23 molecules."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-check-map", "source": "figs/S15/s15-03-check-map.py", "function": "f", "labels": ["fig:tbl-check-map"], "sha256": "97aa50ba7a4db257e79c2a5ac4b1dc1785b6a6124a58c9302f7002e287f4116b", "kind": "map", "alt": "The map for water. Mass 9.0 g, then a road with the sign: divide by 18.0 g/mol. The place in the middle has an empty field for the moles. The second road has an empty sign. On the right stands 3.0 times ten to the 23 molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -185,11 +185,13 @@
 <use xlink:href="#glyph-1-9" x="109.13" y="70.307"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-10" x="103.055" y="50.574"/>
-<use xlink:href="#glyph-1-8" x="108.823" y="50.574"/>
-<use xlink:href="#glyph-1-11" x="112.962" y="50.574"/>
-<use xlink:href="#glyph-1-2" x="117.101" y="50.574"/>
-<use xlink:href="#glyph-1-3" x="119.059" y="50.574"/>
+<use xlink:href="#glyph-1-10" x="102.314" y="50.574"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-1-8" x="109.559" y="50.574"/>
+<use xlink:href="#glyph-1-11" x="113.698" y="50.574"/>
+<use xlink:href="#glyph-1-2" x="117.837" y="50.574"/>
+<use xlink:href="#glyph-1-3" x="119.795" y="50.574"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-1-12" x="246.456" y="50.574"/>

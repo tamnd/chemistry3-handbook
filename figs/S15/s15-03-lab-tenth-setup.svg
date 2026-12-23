@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s15-03-lab-tenth-setup from figs/S15/s15-03-lab-tenth-setup.py, function f; fig:tbl-lab-tenth-setup -->
-<metadata id="m3-figure">{"name": "s15-03-lab-tenth-setup", "source": "figs/S15/s15-03-lab-tenth-setup.py", "function": "f", "labels": ["fig:tbl-lab-tenth-setup"], "sha256": "7b8eb38a5ac335fe9a80a3a0a9565ebd45917cb60258202f6d9c08e529a4ece7", "kind": "apparatus", "alt": "Four equal clear cups in a row with the labels salt, sugar, baking soda and water, all still empty. On the right a pocket scale that shows 0.00 g and a spoon."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-lab-tenth-setup", "source": "figs/S15/s15-03-lab-tenth-setup.py", "function": "f", "labels": ["fig:tbl-lab-tenth-setup"], "sha256": "b6a3dbc5faf9d2b7a91d3ab85e0dfc32e5cfe1a45c350ef4cd669423f18cd27a", "kind": "apparatus", "alt": "Four equal clear cups in a row with the labels salt, sugar, baking soda and water, all still empty. On the right a pocket scale that shows 0.00 g and a spoon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,7 +96,7 @@
 <path clip-rule="nonzero" d="M 270 74 L 361.05 74 L 361.05 115 L 270 115 Z M 270 74 "/>
 </clipPath>
 <clipPath id="clip-3">
-<path clip-rule="nonzero" d="M 288 14 L 361.05 14 L 361.05 78 L 288 78 Z M 288 14 "/>
+<path clip-rule="nonzero" d="M 279 15 L 361.05 15 L 361.05 78 L 279 78 Z M 279 15 "/>
 </clipPath>
 </defs>
 <g clip-path="url(#clip-0)">
@@ -118,9 +118,9 @@
 </g>
 <path fill="#aaabad" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 355.44 -83.14 L 355.72 -83.09 L 355.98 -83 L 356.21 -82.83 L 356.38 -82.6 L 356.49 -82.35 L 356.52 -82.06 L 356.52 -80.99 L 356.49 -80.73 L 356.38 -80.47 L 356.21 -80.25 L 355.98 -80.08 L 355.72 -79.96 L 355.44 -79.94 L 296.28 -79.94 L 296.03 -79.96 L 295.77 -80.08 L 295.55 -80.25 L 295.37 -80.47 L 295.26 -80.73 L 295.23 -80.99 L 295.23 -82.06 L 295.26 -82.35 L 295.37 -82.6 L 295.55 -82.83 L 295.77 -83 L 296.03 -83.09 L 296.28 -83.14 Z M 355.44 -83.14 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
 <path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 349.85 -98.05 L 350.2 -97.99 L 350.51 -97.88 L 350.79 -97.66 L 351.02 -97.37 L 351.13 -97.06 L 351.19 -96.72 L 351.19 -87.14 L 351.13 -86.77 L 351.02 -86.46 L 350.79 -86.18 L 350.51 -85.98 L 350.2 -85.83 L 349.85 -85.81 L 301.89 -85.81 L 301.55 -85.83 L 301.21 -85.98 L 300.96 -86.18 L 300.73 -86.46 L 300.59 -86.77 L 300.56 -87.14 L 300.56 -96.72 L 300.59 -97.06 L 300.73 -97.37 L 300.96 -97.66 L 301.21 -97.88 L 301.55 -97.99 L 301.89 -98.05 Z M 349.85 -98.05 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
-<path fill="#d2d3d4" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 298.49 -47.42 L 298.78 -49.04 L 299.68 -50.57 L 301.16 -51.96 L 303.14 -53.18 L 305.52 -54.11 L 308.19 -54.8 L 311.08 -55.11 L 314.02 -55.11 L 316.89 -54.8 L 319.58 -54.11 L 321.96 -53.18 L 323.92 -51.96 L 325.39 -50.57 L 326.3 -49.04 L 326.61 -47.42 Z M 298.49 -47.42 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
+<path fill="#d2d3d4" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 291.77 -47.42 L 292.06 -48.9 L 292.88 -50.29 L 294.21 -51.56 L 296 -52.64 L 298.15 -53.52 L 300.59 -54.11 L 303.23 -54.43 L 305.89 -54.43 L 308.5 -54.11 L 310.93 -53.52 L 313.12 -52.64 L 314.9 -51.56 L 316.24 -50.29 L 317.06 -48.9 L 317.34 -47.42 Z M 291.77 -47.42 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
 <g clip-path="url(#clip-3)">
-<path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 326.61 -47.42 L 336.48 -43.91 L 371.17 -40.39 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
+<path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 317.34 -47.42 L 326.3 -44.22 L 357.85 -41.02 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
 </g>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 16.78 -100.71 L 363.18 -100.71 " transform="matrix(0.996, 0, 0, -0.996, -8.27, 2.547)"/>
 <g fill="#1f2328">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s15-03-summary-map from figs/S15/s15-03-summary-map.py, function f; fig:tbl-summary-map -->
-<metadata id="m3-figure">{"name": "s15-03-summary-map", "source": "figs/S15/s15-03-summary-map.py", "function": "f", "labels": ["fig:tbl-summary-map"], "sha256": "c8f12d45c400be6b3db08b832b7cad2010505d54d6138470f21368f07fc67157", "kind": "map", "alt": "The map with mass m, moles n in the middle and particles N, and the two roads with M and N A. Under the place in the middle two dashed empty places wait: the roads of Chapter 9 and of Chapter 10."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-summary-map", "source": "figs/S15/s15-03-summary-map.py", "function": "f", "labels": ["fig:tbl-summary-map"], "sha256": "1d1cfdf7245e0879c94a61056ba410492c03096749fc05511c10492a4584f88a", "kind": "map", "alt": "The map with mass m, moles n in the middle and particles N, and the two roads with M and N A. Under the place in the middle two dashed empty places wait: the roads of Chapter 9 and of Chapter 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -164,12 +164,16 @@
 <use xlink:href="#glyph-1-3" x="111.448" y="61.785"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-4" x="108.551" y="41.656"/>
-<use xlink:href="#glyph-1-3" x="114.345" y="41.656"/>
+<use xlink:href="#glyph-1-4" x="107.805" y="41.656"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-5" x="109.168" y="81.886"/>
-<use xlink:href="#glyph-1-3" x="113.728" y="81.886"/>
+<use xlink:href="#glyph-1-3" x="115.084" y="41.656"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-1-5" x="108.422" y="81.886"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-1-3" x="114.467" y="81.886"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="249.358" y="60.867"/>
@@ -178,18 +182,22 @@
 <use xlink:href="#glyph-2-0" x="255.385" y="62.745"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-5" x="247.078" y="39.82"/>
-<use xlink:href="#glyph-1-2" x="251.638" y="39.82"/>
+<use xlink:href="#glyph-1-5" x="246.333" y="39.82"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-0" x="257.665" y="41.698"/>
+<use xlink:href="#glyph-1-2" x="252.377" y="39.82"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-4" x="246.461" y="81.886"/>
-<use xlink:href="#glyph-1-2" x="252.255" y="81.886"/>
+<use xlink:href="#glyph-2-0" x="258.41" y="41.698"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-0" x="258.282" y="83.764"/>
+<use xlink:href="#glyph-1-4" x="245.716" y="81.886"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-1-2" x="252.994" y="81.886"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-2-0" x="259.027" y="83.764"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="81.986" y="161.124"/>

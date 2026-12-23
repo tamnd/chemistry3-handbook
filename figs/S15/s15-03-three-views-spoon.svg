@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure s15-03-three-views-spoon from figs/S15/s15-03-three-views-spoon.py, function views; fig:tbl-three-views-spoon -->
-<metadata id="m3-figure">{"name": "s15-03-three-views-spoon", "source": "figs/S15/s15-03-three-views-spoon.py", "function": "views", "labels": ["fig:tbl-three-views-spoon"], "sha256": "c74f502b9f3abb6fdb98d0c22274a45ac198157d54b0f02118c24256d9c674e4", "kind": "three-views", "alt": "A spoon of sugar in three views. What you see: a teaspoon with 4.0 g of sugar. What the particles do: six blocks, each one a molecule of sugar, that stay in their places. What the symbols say: n is 0.0117 mol, and N is 7.0 times ten to the 21."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-three-views-spoon", "source": "figs/S15/s15-03-three-views-spoon.py", "function": "views", "labels": ["fig:tbl-three-views-spoon"], "sha256": "1c3ef9151c08422944e03056c7fc3f7c161828739099a5781f6fe6911f535eb4", "kind": "three-views", "alt": "A spoon of sugar in three views. What you see: a teaspoon with 4.0 g of sugar. What the particles do: six blocks, each one a molecule of sugar, that stay in their places. What the symbols say: n is 0.0117 mol, and N is 7.0 times ten to the 21."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -144,10 +144,10 @@
 <path clip-rule="nonzero" d="M 2 2.13 L 111.82 2.13 L 111.82 101 L 2 101 Z M 2 2.13 "/>
 </clipPath>
 <clipPath id="clip-1">
-<path clip-rule="nonzero" d="M 1.99 34 L 67 34 L 67 69 L 1.99 69 Z M 1.99 34 "/>
+<path clip-rule="nonzero" d="M 1.99 34 L 59 34 L 59 68 L 1.99 68 Z M 1.99 34 "/>
 </clipPath>
 <clipPath id="clip-2">
-<path clip-rule="nonzero" d="M 26 7 L 111.82 7 L 111.82 75 L 26 75 Z M 26 7 "/>
+<path clip-rule="nonzero" d="M 18 8 L 111.82 8 L 111.82 75 L 18 75 Z M 18 8 "/>
 </clipPath>
 <clipPath id="clip-3">
 <path clip-rule="nonzero" d="M 133.68 2.13 L 243.5 2.13 L 243.5 101 L 133.68 101 Z M 133.68 2.13 "/>
@@ -171,13 +171,13 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 4.31 -98.05 L 113.27 -98.05 L 113.27 0 L 4.31 0 Z M 4.31 -98.05 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.698)"/>
 </g>
-<path fill="#e1ba9d" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 19.19 -43.57 L 27.55 -34.78 L 36.96 -31.86 L 46.37 -36.03 L 52.67 -43.57 Z M 19.19 -43.57 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.698)"/>
-<path fill="#d2d3d4" d="M 13.21 46.16 L 13.67 48.54 L 15.02 50.82 L 17.2 52.92 L 20.11 54.7 L 23.65 56.11 L 27.64 57.07 L 31.91 57.58 L 36.26 57.58 L 40.53 57.07 L 44.52 56.11 L 48.05 54.7 L 50.96 52.92 L 53.14 50.82 L 54.5 48.54 L 54.95 46.16 Z M 13.21 46.16 "/>
+<path fill="#e1ba9d" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 15.82 -43.57 L 23.16 -35.89 L 31.38 -33.31 L 39.63 -36.99 L 45.13 -43.57 Z M 15.82 -43.57 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.698)"/>
+<path fill="#d2d3d4" d="M 10.39 46.16 L 10.78 48.25 L 11.97 50.26 L 13.86 52.07 L 16.44 53.62 L 19.52 54.87 L 23 55.72 L 26.73 56.14 L 30.55 56.14 L 34.28 55.72 L 37.79 54.87 L 40.87 53.62 L 43.41 52.07 L 45.34 50.26 L 46.52 48.25 L 46.92 46.16 Z M 10.39 46.16 "/>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 15 -43.57 L 15.45 -45.95 L 16.81 -48.24 L 18.99 -50.34 L 21.91 -52.13 L 25.46 -53.55 L 29.45 -54.51 L 33.73 -55.02 L 38.1 -55.02 L 42.38 -54.51 L 46.37 -53.55 L 49.92 -52.13 L 52.84 -50.34 L 55.02 -48.24 L 56.38 -45.95 L 56.83 -43.57 Z M 15 -43.57 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.698)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 12.16 -43.57 L 12.56 -45.67 L 13.75 -47.68 L 15.65 -49.49 L 18.23 -51.05 L 21.32 -52.3 L 24.8 -53.15 L 28.55 -53.57 L 32.37 -53.57 L 36.11 -53.15 L 39.63 -52.3 L 42.72 -51.05 L 45.27 -49.49 L 47.2 -47.68 L 48.39 -45.67 L 48.79 -43.57 Z M 12.16 -43.57 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.698)"/>
 </g>
 <g clip-path="url(#clip-2)">
-<path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 56.83 -43.57 L 71.49 -38.35 L 123.08 -33.11 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.698)"/>
+<path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 48.79 -43.57 L 61.6 -39.01 L 106.75 -34.41 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.698)"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="32.466" y="87.353"/>

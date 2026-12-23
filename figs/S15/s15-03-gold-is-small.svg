@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s15-03-gold-is-small from figs/S15/s15-03-gold-is-small.py, function f; fig:tbl-gold-is-small -->
-<metadata id="m3-figure">{"name": "s15-03-gold-is-small", "source": "figs/S15/s15-03-gold-is-small.py", "function": "f", "labels": ["fig:tbl-gold-is-small"], "sha256": "5dade2bbc1f5be3a73a313f6175932a4fbe9bccbfdd9d3ca56d67db5f1ae3be0", "kind": "particles", "alt": "On the left a cube of gold, 10.2 mL and 197.0 g, and a larger cube of water, 18.0 mL and 18.02 g. On the right a look inside: a square with sixteen gold atoms and a larger square with sixteen molecules of water."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-gold-is-small", "source": "figs/S15/s15-03-gold-is-small.py", "function": "f", "labels": ["fig:tbl-gold-is-small"], "sha256": "82729d66138aea0eac92ec7bddda8f88943f4f6710cb817650b9f43197af5972", "kind": "particles", "alt": "On the left a cube of gold, 10.2 mL and 197.0 g, and a larger cube of water, 18.0 mL and 18.02 g. On the right a look inside: a square with sixteen gold atoms and a larger square with sixteen molecules of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,8 +181,8 @@
 <path fill="#ffffff" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 355.73 -54.57 C 355.73 -52.5 354.05 -50.83 351.98 -50.83 C 349.91 -50.83 348.24 -52.5 348.24 -54.57 C 348.24 -56.63 349.91 -58.31 351.98 -58.31 C 354.05 -58.31 355.73 -56.63 355.73 -54.57 Z M 355.73 -54.57 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="#c30503" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 360.69 -60.58 C 360.69 -57.71 358.36 -55.39 355.5 -55.39 C 352.63 -55.39 350.31 -57.71 350.31 -60.58 C 350.31 -63.44 352.63 -65.77 355.5 -65.77 C 358.36 -65.77 360.69 -63.44 360.69 -60.58 Z M 360.69 -60.58 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="#ffffff" d="M 350.14 63.04 C 350.14 62.07 349.35 61.29 348.38 61.29 C 347.41 61.29 346.63 62.07 346.63 63.04 C 346.63 64.01 347.41 64.79 348.38 64.79 C 349.35 64.79 350.14 64.01 350.14 63.04 Z M 350.14 63.04 "/>
-<path fill="none" stroke-width="1.096" stroke="#0f6868" stroke-miterlimit="10" d="M 180.51 -89.32 L 208.43 -89.32 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
-<path fill="#0f6868" stroke-width="0.889" stroke="#0f6868" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.998, 0, 0, -0.998, 199.59, 91.712)"/>
+<path fill="none" stroke-width="1.096" stroke="#0f6868" stroke-miterlimit="10" d="M 196.73 -89.32 L 215.18 -89.32 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
+<path fill="#0f6868" stroke-width="0.889" stroke="#0f6868" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.998, 0, 0, -0.998, 206.32, 91.712)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="20.702" y="138.407"/>
 <use xlink:href="#glyph-0-1" x="25.21" y="138.407"/>

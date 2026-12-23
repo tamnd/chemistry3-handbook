@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.3pt" height="72.07pt" viewBox="0 0 309.3 72.07">
 <!-- figure s15-03-check-tile from figs/S15/s15-03-check-tile.py, function f; fig:tbl-check-tile -->
-<metadata id="m3-figure">{"name": "s15-03-check-tile", "source": "figs/S15/s15-03-check-tile.py", "function": "f", "labels": ["fig:tbl-check-tile"], "sha256": "555523fdefc935fd643d7c7890dbcb8f626ca5020d8a85da663b9c226efa85dc", "kind": "drawing", "alt": "Three tiles of the wall table: aluminium with 26.98, copper with 63.55, gold with 197.0."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-check-tile", "source": "figs/S15/s15-03-check-tile.py", "function": "f", "labels": ["fig:tbl-check-tile"], "sha256": "1c45a866a0083f88e2cfd8d410c9eb16b1dcc8c14d56586d879b1a1a2c9a895a", "kind": "drawing", "alt": "Three tiles of the wall table: aluminium with 26.98, copper with 63.55, gold with 197.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

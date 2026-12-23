@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.8pt" height="111.67pt" viewBox="0 0 322.8 111.67">
 <!-- figure s15-03-check-molar-mass from figs/S15/s15-03-check-molar-mass.py, function f; fig:tbl-check-molar-mass -->
-<metadata id="m3-figure">{"name": "s15-03-check-molar-mass", "source": "figs/S15/s15-03-check-molar-mass.py", "function": "f", "labels": ["fig:tbl-check-molar-mass"], "sha256": "580a6207f2c66ad2778a88167bada4374f8368e1d987c158e477088bc2a45720", "kind": "drawing", "alt": "A table with the columns atom, how many, each, together. Mg: 1, 24.31, 24.31. O: 2, 16.00, 32.00. H: 1, 1.008, 1.008. The sum says 57.32."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-check-molar-mass", "source": "figs/S15/s15-03-check-molar-mass.py", "function": "f", "labels": ["fig:tbl-check-molar-mass"], "sha256": "7c8b35002cab2e84f2079a99220a22c513492ae94d6e67d2e6a82f6cfa1bdb4a", "kind": "drawing", "alt": "A table with the columns atom, how many, each, together. Mg: 1, 24.31, 24.31. O: 2, 16.00, 32.00. H: 1, 1.008, 1.008. The sum says 57.32."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
