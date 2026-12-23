@@ -382,6 +382,31 @@ entries:
     home: S15
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  - en: bond angle
+    vi: góc liên kết
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electron group
+    vi: nhóm electron
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: repulsion of electron pairs
+    vi: sự đẩy nhau giữa các cặp electron
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: trigonal planar
+    vi: tam giác phẳng
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: trigonal bipyramid
+    vi: hình chóp đôi
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # F1 Mathematics for Chemists
   - en: complex number
     vi: số phức
