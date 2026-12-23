@@ -2317,6 +2317,56 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: fugacity
+    vi: hoạt áp
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fugacity coefficient
+    vi: hệ số hoạt áp
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: van der Waals equation
+    vi: phương trình van der Waals
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Boyle temperature
+    vi: nhiệt độ Boyle
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: lever rule
+    vi: quy tắc đòn bẩy
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: acentric factor
+    vi: hệ số lệch tâm
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: law of corresponding states
+    vi: định luật các trạng thái tương ứng
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: throttling
+    vi: sự tiết lưu
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Maxwell construction
+    vi: phép dựng Maxwell
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: critical temperature
+    vi: nhiệt độ tới hạn
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
