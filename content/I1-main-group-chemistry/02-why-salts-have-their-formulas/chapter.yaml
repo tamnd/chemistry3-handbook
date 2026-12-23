@@ -1,0 +1,55 @@
+title: Why Salts Have Their Formulas
+budget: 48
+concepts: [born-haber-cycle, lattice-enthalpy, madelung-constant]
+figures:
+  - i1-02-opening-sodium-and-chlorine
+  - i1-02-three-views-salt-ladder
+  - i1-02-ladder-of-salt
+  - i1-02-two-ways-same-height
+  - i1-02-who-measured-which-step
+  - i1-02-three-ladders
+  - i1-02-breaking-costs
+  - i1-02-check-missing-step
+  - i1-02-second-electron-wall
+  - i1-02-ladder-of-nacl2
+  - i1-02-mgcl-falls-apart
+  - i1-02-which-formula-wins
+  - i1-02-full-shell-costs
+  - i1-02-check-exists-or-not
+  - i1-02-shells-around-an-ion
+  - i1-02-sum-that-jumps
+  - i1-02-neutral-cubes
+  - i1-02-sum-that-settles
+  - i1-02-three-patterns-three-numbers
+  - i1-02-caesium-trap
+  - i1-02-check-line-of-ions
+  - i1-02-two-clouds-meet
+  - i1-02-pull-and-push
+  - i1-02-exponent-makes-the-wall
+  - i1-02-squeeze-for-exponent
+  - i1-02-ladder-against-balls
+  - i1-02-check-slope-zero
+  - i1-02-guess-without-a-structure
+  - i1-02-chlorides-touch
+  - i1-02-small-and-charged
+  - i1-02-melting-follows-lattice
+  - i1-02-size-ratio-map
+  - i1-02-check-rank-four
+  - i1-02-silver-does-not-fit
+  - i1-02-from-balls-to-pairs
+  - i1-02-four-neighbours
+  - i1-02-salt-in-water-ladder
+  - i1-02-hydration-over-size
+  - i1-02-check-warm-or-cold
+  - i1-02-lab-salt-cubes
+  - i1-02-lab-bean-crystal
+  - i1-02-milestone-verdict
+  - i1-02-summary-ladder
+  - i1-02-problem-loose-numbers
+  - i1-02-problem-two-ladders
+  - i1-02-problem-judge-page
+  - i1-02-problem-melting
+  - i1-02-problem-layer-crystal
+sims: []
+data: [I1/salt-ladders]
+sources: [barker2000, decker1965, galley2004, green2007, janaf2026, jenkins1999, kramida2024, libretextsbornlande2026, libretextsionic2026, libretextskapustinskii2026, libretextslattice2026, libretextsradius2026, libretextssilver2026, libretextsursinus2026, linstrom2026, luxford2014, poisoncontrol2026, poisoncontrolbattery2026, poisoncontrolsalt2026, swanson1953, swanson1953a, swanson1954, swanson1955, swanson1955a, swanson1957, taber1998, taber2003, taber2009, taber2012, wagman1968, wagman1982, zhang2013]

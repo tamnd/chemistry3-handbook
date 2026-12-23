@@ -1,0 +1,14 @@
+key: taber2009
+type: article
+authors: [Keith S. Taber]
+title: "College Students’ Conceptions of Chemical Stability: The widespread adoption of a heuristic rule out of context and beyond its range of application"
+journal: International Journal of Science Education
+volume: 31
+number: 10
+year: 2009
+pages: 1333-1358
+doi: 10.1080/09500690801975594
+open: false
+note: Only the abstract was read. Students at college level judged the stability of atoms and ions from the full outer shell, also for species such as a sodium ion with seven negative charges.
+uses:
+  I1/02: The belief that every species with a full outer shell is stable.
