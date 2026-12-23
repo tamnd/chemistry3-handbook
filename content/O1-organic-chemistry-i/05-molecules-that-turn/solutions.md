@@ -98,7 +98,7 @@ Eclipsed 20.8, 20.8 and 17.8, staggered 7.6, 3.8 and 3.8 kJ/mol. The shares are 
 
 The weights are $\mathrm{e}^{-3.8/2.479} = 0.216$ for the crowded form and 1 for each of the other two, when you count from the lowest valley. That gives $0.216/2.216 = 9.7$ percent and two times 45.1.
 
-The curve has three hills of nearly equal height, one shallow valley between the two highest hills, and two deep valleys.
+The curve has three hills of nearly equal height, one shallow valley between the two highest hills, and two low valleys.
 
 ::: figure fig:trn-answer-sums {fig=o1-05-answer-sums width=1}
 For @exr:trn-methylbutane. The six stops of 2-methylbutane with their sums in kJ/mol.
@@ -106,7 +106,7 @@ For @exr:trn-methylbutane. The six stops of 2-methylbutane with their sums in kJ
 :::
 
 ::: answer exr:trn-menthols
-In A all three groups are outward. The costs of the drawn and of the other chair are 0 and 19.9 for A, 3.6 and 16.3 for B, 7.1 and 12.8 for C, 10.7 and 9.2 for D. So D is drawn in the wrong chair, by 1.5 kJ/mol.
+In A all three groups are outward. The drawn chair and the other one cost 0 and 19.9 for A, and 3.6 and 16.3 for B. For C they cost 7.1 and 12.8, and for D 10.7 and 9.2. So D is drawn in the wrong chair, by 1.5 kJ/mol.
 :::
 
 ::: solution exr:trn-menthols
@@ -140,7 +140,7 @@ In A all three groups are outward. The costs of the drawn and of the other chair
 :::
 
 ::: solution exr:trn-half-anti
-Half of the molecules are anti when the two gauche forms have the weight 1 together: $2\,\mathrm{e}^{-E/(RT)} = 1$. So $T = E/(R \ln 2)$. This gives $3800/(8.314 \times 0.693) = 659$ K and $2800/(8.314 \times 0.693) = 486$ K.
+Half of the molecules are anti when the two gauche forms have the weight 1 together: $2\,\mathrm{e}^{-E/(RT)} = 1$. So $T = E/(R \ln 2)$. With $R \ln 2 = 5.763$ J/(mol K) this gives $3800/5.763 = 659$ K and $2800/5.763 = 486$ K.
 
 At this temperature each gauche form has 25 percent. Anti is still the most common single shape, and it is so at every temperature. There are two gauche valleys and one anti valley, and that is the whole reason for the "half".
 :::

@@ -72,7 +72,7 @@ If a distance is wrong by up to half a centimetre, you need no other reason than
 These are the causes that we expect. No reader has sent a result yet.
 
 - **The chair falls apart when you lift it.** Leave it on the table. The three low balls carry it.
-- **Ball 6 does not fit.** One of the high balls is too low. Their undersides should be 2.0 cm above the table, and a spare ball of clay has just this height.
+- **Ball 6 does not fit.** One of the high balls is too low. Their undersides should be 2.0 cm above the table, and a spare ball of clay has this height.
 - **The ring looks like a bath tub.** One ball that should be high is low, or the other way round. Go round and say aloud: low, high, low, high, low, high.
 
 ## Where the model ends

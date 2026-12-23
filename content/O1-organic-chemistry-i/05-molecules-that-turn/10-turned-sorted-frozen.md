@@ -15,7 +15,7 @@ What helps is one question: which bond must I *break* to come from the first dra
 :::
 
 ::: misconception mis:trn-two-bottles (Anti and gauche in two bottles)
-A company wants to sell pure anti butane, because it has the lowest energy. What does it have to do?
+A company plans to sell pure anti butane, because it has the lowest energy. What does it have to do?
 
 It can do nothing that lasts, as you saw in @sec:trn-shares. It would have to sort the molecules, and the first ones would turn again long before the next ones are sorted. @law:trn-one-population says it: at room temperature all conformers that pass into each other quickly are one substance, with one boiling point and one label.
 
@@ -23,7 +23,7 @@ Do not make the rule too strong. It speaks about hills and about temperature. At
 :::
 
 ::: misconception mis:trn-frozen (The molecule finds its best shape and stays there)
-Here is a sentence as many books have it: "Hexane is a zigzag." Of ten molecules of hexane, how many are a zigzag at this moment?
+Here is a sentence as many books have it: "Hexane is a zigzag." Of ten molecules of hexane, how many are a zigzag at this moment? Guess first, and then count them in @fig:trn-frozen.
 
 ::: figure fig:trn-frozen {fig=o1-05-error-frozen width=1}
 The drawing of hexane, and ten simulated molecules of hexane at 25 °C with a fixed seed.

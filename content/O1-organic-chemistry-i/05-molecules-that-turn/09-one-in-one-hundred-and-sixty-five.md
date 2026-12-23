@@ -42,7 +42,7 @@ Step 1 gives 7.29 kJ/mol, so the ratio and the energy of the abstract belong tog
 
 Now read it the other way. A ratio that is wrong by 18 percent gives an energy that is wrong by only 3 percent. That is why chemists like to measure ratios: a poor count still gives a good energy.
 
-The price list leads to 203 to 1. This is a little outside the range, so the sum of two gauche pairs is close and not exact. Chlorine gives 3.5 to 1 and OH 12 to 1, and both are easy to count. For *tert*-butyl the ratio is 1.7 million to one. No one finds the small signal beside the large one. The number 20.5 must come from another kind of measurement, and the tables say it with caution: one of them has only "more than 4.5 kcal/mol", which is 18.8 kJ/mol [@ubcavalues2012].
+The price list leads to 203 to 1. This is a little outside the range, so the sum of two gauche pairs is close and not exact. Chlorine gives 3.5 to 1 and OH 12 to 1, and both are easy to count. For *tert*-butyl the ratio is 1.7 million to one. No one finds the small signal beside the large one. The number 20.5 must come from another kind of measurement, and the tables say it with caution. One of them has only "more than 4.5 kcal/mol", which is 18.8 kJ/mol [@ubcavalues2012].
 
 **What can be wrong?** The areas of two signals can be read only as well as the small one stands out of the noise. The energy is that of one solvent at 172 K, and we used it at 25 °C as if it did not change. The tables that collect such values have 7.1 and 7.5 kJ/mol for the methyl group. Your last digit is not safe.
 
