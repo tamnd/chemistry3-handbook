@@ -6,6 +6,6 @@ sims: []
 data: [I1/ionization-i1]
 sources: [appelman1968, cao2021, cordero2008, kramida2024, libretextsoxides2026, narayana2024, parker1971, robie1995, rothe2013, salame2011, taber2003, tan2005, tan2009, wagman1968, wagman1981, wagman1982, wang2020, wikipediaaluminiumchloride2026, wikipediaaluminiumfluoride2026, wikipediaamphoterism2026, wikipediaboron2026, wikipediacovalentradius2026, wikipediadiagonal2026, wikipediagallium2026, wikipediahexafluorosilicic2026, wikipediaindium2026, wikipediainterhalogen2026, wikipediaionicradius2026, wikipedialithium2026, wikipedialithiumnitride2026, wikipediamagnesiumnitride2026, wikipedialithiumsoap2026, wikipediametalloid2026, wikipediaresistivity2026, wikipediaresistivityphysics2026, wikipediathallium2026]
 source: content/I1-main-group-chemistry/01-the-table-as-a-map/chapter.yaml
-source_hash: db60465c
+source_hash: 4ee4a085
 translator: agent:vi-2026-12
 reviewed_by: ""

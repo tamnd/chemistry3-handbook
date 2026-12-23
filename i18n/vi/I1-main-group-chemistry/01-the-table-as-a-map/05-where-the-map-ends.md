@@ -1,7 +1,7 @@
 ---
 title: Nơi tấm bản đồ kết thúc
 source: content/I1-main-group-chemistry/01-the-table-as-a-map/05-where-the-map-ends.md
-source_hash: c6fa9205
+source_hash: d1449ca7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
