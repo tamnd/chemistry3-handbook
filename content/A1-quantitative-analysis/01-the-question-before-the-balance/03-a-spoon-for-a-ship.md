@@ -54,7 +54,7 @@ A field has no belt. You have nine bags, and you must decide where to go with yo
 Nine samples in a field, by three plans. The dark corner has more of the analyte than the rest. The places of the first and the third plan were drawn by a computer with a fixed start, so the picture is simulated.
 :::
 
-**By chance.** You draw nine pairs of numbers and go there, also when the place is wet or far away. No secret order in the field can cheat you. But chance leaves gaps. In the picture nobody has looked at the dark corner.
+**By chance.** You draw nine pairs of numbers and go there, also when the place is wet or far away. No secret order in the field can cheat you. But chance leaves gaps. In the picture nobody has looked at the dark corner. It was chosen for that: when the corner is one tenth of the field, 39 of 100 such plans miss it.
 
 **By a grid.** Nine places at equal distances. There is no large gap, it is easy to do, and you find your places again next year. The danger is an order in the field that has the same step as your grid.
 

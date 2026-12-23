@@ -63,7 +63,7 @@ The scatter in percent against the number of grains, for three shares. Both scal
 To make the scatter half as large, you need four times as many grains. That is expensive if a grain is a kernel, and it is cheap if you own a mill.
 
 ::: example ex:qst-maize-bag (Why the maize laboratories disagree)
-In kernels that had the poison, a study of single kernels found amounts of thousands of µg/kg, and most kernels had none [@chavez2020]. For a model, a later paper gives 40,000 µg/kg as the most probable content of a bad kernel [@cheng2021]. So take a cargo right at the limit of 20 µg/kg. How many kernels in it are bad, and what does a sample of 1.13 kg do?
+A review of studies on single kernels says the same from all sides: most kernels have little of the poison or none, and a few have thousands of µg/kg [@chavez2020]. For a model, a later paper gives 40,000 µg/kg as the most probable content of a bad kernel [@cheng2021]. So take a cargo right at the limit of 20 µg/kg. How many kernels in it are bad, and what does a sample of 1.13 kg do?
 
 If each bad kernel has 40,000 µg/kg and the mean is 20, then one kernel in 2,000 is bad. A sample of 1.13 kg has $1130/0.3 = 3{,}767$ kernels, and so you expect $Np = 1.88$ bad ones. From @eq:qst-relative
 
@@ -110,7 +110,7 @@ First $K_s = 0.50 \text{ g} \cdot 2.0^2 = 2.0$ g. Then $m = K_s/R^2 = 2.0/0.5^2 
 How much does the mill give? The mass of a grain goes with the third power of its width. Half the width is an eighth of the mass, and so $K_s$ falls to an eighth (@fig:qst-portion).
 
 ::: figure fig:qst-portion {fig=a1-01-portion-and-scatter width=1}
-The scatter of the sampling against the portion, for one powder in two grinds. One grain in 1,000 is of the rare kind, and a cubic centimetre of grain weighs 2 g. Computed with [@eq:qst-constant].
+The scatter of the sampling against the portion, for one powder in two grinds. One grain in 1,000 is of the rare kind, and a cubic centimetre of grain weighs 2 g. Computed with @eq:qst-constant.
 :::
 
 ::: example ex:qst-grain (From a grain to the constant)
@@ -124,7 +124,7 @@ Grind to 0.05 mm. A gram now has 7.6 million grains, the scatter falls to 1.14 p
 The people who sell reference materials know all this. @fig:qst-certificate has three of their labels. Each says how much you must take at least. If you take less, the certificate is no longer about your spoon.
 
 ::: figure fig:qst-certificate {fig=a1-01-certificate-spoon width=1}
-The smallest portion in three certificates of NIST, on one scale by factors of ten. Data: [@srm1548b], [@srm3233], [@srm84l].
+The portions in three certificates of NIST, on one scale by factors of ten. Data: [@srm1548b], [@srm3233], [@srm84l].
 :::
 
 ## The quiet mistake {#sec:qst-too-low}

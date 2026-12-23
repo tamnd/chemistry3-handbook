@@ -26,7 +26,7 @@ Read this first. The danger is small things in small hands.
 - **The beans:** a bean can stick in the throat of a small child. So do the lab where no child under six years is in the room. No bean goes into the mouth, the nose or the ear. Use 100 beans and not more, and count them before and after. If one is missing, look for it on the floor, because a small child finds it later.
 - **The bag** is of paper. No plastic bag, because a child can pull it over the head.
 - **The floor:** a bean on a hard floor rolls under a foot. Pick it up at once.
-- **Hands and food:** nobody eats or drinks at this table during the lab. Keep the beans dry. Wash your hands and the spoon at the end. Safety glasses are not needed, because nothing is thrown, heated or poured from above the table.
+- **Hands and food:** nobody eats or drinks at this table during the lab. Keep the beans dry. Wash your hands and the spoon at the end. Safety glasses are not needed, because nothing is thrown or heated, and the beans run out low above the tray.
 - **Throw away:** all beans go into the waste bin. Nobody cooks or eats them. The paper goes to the waste paper.
 - **If something goes wrong:** when somebody cannot breathe or has a bean stuck in the throat, call the emergency number of your country at once. A bean in the nose or the ear is not pulled out at home. A doctor does it on the same day. Write the number here before you start: ______
 
