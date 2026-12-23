@@ -37,7 +37,7 @@ chbFigure("ellingham-turn", (function () {
   function px(t) { return X0 + (X1 - X0) * (t - 200) / 1400; }
   function py(q) { return Y0 - (Y0 - Y1) * (q - LOW) / -LOW; }
   function coal(t) { return Math.min(at("CO", t), at("CO2", t)); }
-  function name(k, vi) { return k === "Fe0.947O" && vi ? "wüstit" : NAME[k] || k; }
+  function name(k) { return NAME[k] || k; }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -66,9 +66,9 @@ chbFigure("ellingham-turn", (function () {
       rows.forEach(function (k, i) {
         y = 38 + 24 * i;
         if (k === "C") {
-          out.push(line(284, y - 4, 312, y - 4, "#111827", 2.4), text("lab", 318, y, vi ? "cacbon" : "carbon", "start"));
+          out.push(line(284, y - 4, 312, y - 4, "#111827", 2.4), text("lab", 318, y, "carbon", "start"));
         } else {
-          out.push(dot(290, y - 4, 4, HEX[k]), text("lab", 300, y, name(k, vi), "start", HEX[k]));
+          out.push(dot(290, y - 4, 4, HEX[k]), text("lab", 300, y, name(k), "start", HEX[k]));
           if (high(k) > m.coal) out.push(text("num", 352, y, vi ? "nhường O" : "gives its O", "start"));
         }
       });

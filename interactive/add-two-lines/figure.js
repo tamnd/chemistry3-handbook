@@ -37,7 +37,7 @@ chbFigure("add-two-lines", (function () {
       return { split: split, burn: burn, sum: sum, power: -sum / (0.008314463 * v.T * Math.LN10), say: Math.abs(sum) < 5 ? "near" : sum < 0 ? "down" : "up" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", k = ORE[v.ore - 1], ore = v.ore === 3 && vi ? "wüstit" : NAME[v.ore - 1], out = [BG];
+      var vi = t.lang === "vi", k = ORE[v.ore - 1], ore = NAME[v.ore - 1], out = [BG];
       function curve(fn, hex, width) {
         var d = G[k].map(function (q, i) { return (i ? "L" : "M") + f1(px(kelvin(i))) + "," + f1(py(fn(i))); }).join(" ");
         out.push('<path fill="none" stroke-width="' + width + '" d="' + d + '" ' + ink("stroke", hex) + "/>");

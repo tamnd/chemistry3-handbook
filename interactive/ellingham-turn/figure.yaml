@@ -10,34 +10,34 @@ inputs:
     start: 1000
 readout:
   - key: coal
-    label: {en: "Lower line of carbon", vi: "Đường thấp hơn trong hai đường của cacbon"}
+    label: {en: "Lower line of carbon", vi: "Đường thấp hơn trong hai đường của carbon"}
     unit: kJ
     digits: 1
   - key: tin
-    label: {en: "SnO₂ lies above carbon by", vi: "SnO₂ nằm trên cacbon"}
+    label: {en: "SnO₂ lies above carbon by", vi: "SnO₂ nằm trên carbon"}
     unit: kJ
     digits: 1
   - key: iron
-    label: {en: "Wüstite lies above carbon by", vi: "Wüstit nằm trên cacbon"}
+    label: {en: "Wüstite lies above carbon by", vi: "Wüstite nằm trên carbon"}
     unit: kJ
     digits: 1
   - key: zinc
-    label: {en: "ZnO lies above carbon by", vi: "ZnO nằm trên cacbon"}
+    label: {en: "ZnO lies above carbon by", vi: "ZnO nằm trên carbon"}
     unit: kJ
     digits: 1
 say:
   copper:
     en: "Only the oxides of copper and lead lie above carbon. Tin and all the others hold their oxygen."
-    vi: "Chỉ oxit của đồng và chì nằm trên cacbon. Thiếc và các kim loại còn lại vẫn giữ oxi của mình."
+    vi: "Chỉ oxide của đồng và chì nằm trên carbon. Thiếc và các kim loại còn lại vẫn giữ oxygen của mình."
   tin:
     en: "Now carbon can take the oxygen of tin ore. The last oxygen of iron still stays."
-    vi: "Lúc này cacbon lấy được oxi của quặng thiếc. Phần oxi cuối cùng của sắt vẫn còn ở lại."
+    vi: "Lúc này carbon lấy được oxygen của quặng thiếc. Phần oxygen cuối cùng của sắt vẫn còn ở lại."
   iron:
     en: "Now carbon can take the last oxygen of iron too. Zinc still holds its oxygen."
-    vi: "Lúc này cacbon lấy được cả phần oxi cuối cùng của sắt. Kẽm vẫn giữ oxi của mình."
+    vi: "Lúc này carbon lấy được cả phần oxygen cuối cùng của sắt. Kẽm vẫn giữ oxygen của mình."
   zinc:
     en: "Now zinc gives way too. Aluminium and magnesium lie far below carbon."
-    vi: "Lúc này kẽm cũng phải nhường oxi. Nhôm và magie vẫn nằm thấp hơn cacbon rất xa."
+    vi: "Lúc này kẽm cũng phải nhường oxygen. Nhôm và magnesium vẫn nằm thấp hơn carbon rất xa."
 # By hand at 1000 K, from the table of the chapter: carbon has -399.8 (to CO), tin -367.3, wüstite -398.0 and zinc -495.4.
 checks:
   - in: {T: 300}

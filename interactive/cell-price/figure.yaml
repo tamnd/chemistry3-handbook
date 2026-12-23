@@ -9,7 +9,7 @@ inputs:
     step: 0.125
     start: 0.875
   - key: P
-    label: {en: "Phosphate", vi: "Phosphat"}
+    label: {en: "Phosphate", vi: "Phosphate"}
     unit: mM
     min: 1
     max: 20

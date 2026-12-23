@@ -2,7 +2,7 @@
 # carbon burns to CO at 1 bar. The still picture is figs/P3/p3-14-add-two-lines.py, for tin.
 inputs:
   - key: ore
-    label: {en: "Oxide: 1 Cu₂O, 2 SnO₂, 3 wüstite, 4 ZnO, 5 Al₂O₃", vi: "Oxit: 1 Cu₂O, 2 SnO₂, 3 wüstit, 4 ZnO, 5 Al₂O₃"}
+    label: {en: "Oxide: 1 Cu₂O, 2 SnO₂, 3 wüstite, 4 ZnO, 5 Al₂O₃", vi: "Oxide: 1 Cu₂O, 2 SnO₂, 3 wüstite, 4 ZnO, 5 Al₂O₃"}
     min: 1
     max: 5
     step: 1
@@ -16,7 +16,7 @@ inputs:
     start: 1000
 readout:
   - key: split
-    label: {en: "The oxide splits", vi: "Oxit bị tách"}
+    label: {en: "The oxide splits", vi: "Oxide bị tách"}
     unit: kJ/mol
     digits: 1
   - key: burn
@@ -39,7 +39,7 @@ say:
     vi: "Tổng gần bằng không và K gần bằng 1. Chỉ cần nhiệt độ thay đổi một chút là phản ứng đổi chiều."
   down:
     en: "The sum is below zero. By itself the oxide would not split. On the way to CO the metal can come out."
-    vi: "Tổng nhỏ hơn không. Riêng oxit thì không tự tách. Theo đường tạo ra CO thì kim loại có thể sinh ra."
+    vi: "Tổng nhỏ hơn không. Riêng oxide thì không tự tách. Theo đường tạo ra CO thì kim loại có thể sinh ra."
 # By hand for tin at 1000 K: 367.3 - 399.8 = -32.5 kJ/mol, and 32.5 / (8.314 x 1000 x 2.303 / 1000) = 1.70, so K is 50.
 checks:
   - in: {ore: 2, T: 1000}
