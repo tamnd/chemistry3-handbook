@@ -14,7 +14,7 @@ Các khí ấy phá huỷ ozone ra sao là chuyện của Tập E6.
 
 ## Câu hỏi {#sec:twp-halons-question}
 
-Bạn có tìm được các halogen trong mỗi nhóm pic mà không nhìn tên không? Và một thiết bị tốt có thể cách chiều cao tính được bao xa?
+Bạn có tìm được các halogen trong mỗi nhóm pic mà không nhìn tên không? Và chiều cao đo trên một thiết bị tốt có thể lệch bao nhiêu so với chiều cao tính được?
 
 ::: lab lab:twp-five-halons (Năm bản ghi, năm chữ kí) {kind=data data=empa-ei}
 

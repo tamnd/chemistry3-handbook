@@ -66,7 +66,7 @@ Cả hai đều khớp. Ở đây chỉ có quy tắc của carbon bị dẫn sa
 Carbon oxide sulfide. Bên trái: ba cột trên thang quen thuộc. Bên phải: hai cột nhỏ dưới kính lúp, và những gì làm nên chúng. Số liệu đo: Empa, bản ghi MSBNK-Empa_Air_Pollution-EAP__COS của MassBank, CC BY; chúng tôi vẽ lại các cột từ danh sách.
 :::
 
-Khí này độc khi hít phải và rất dễ bắt lửa [@pubchem2026]. Trong một phổ thì nó là thầy giáo tốt, vì các chữ số thập phân của nó cũng kể đúng chuyện ấy. Pic ở 62 đứng cao hơn pic ở 60 đúng 1,9958 u. Bước từ ³²S đến ³⁴S là 1,9958 u. Hai ¹³C sẽ cho 2,0067 u, còn một ¹⁸O sẽ cho 2,0042 u. Thiết bị tốt thấy được chỗ khác nhau này, và khi ấy cả chiều cao lẫn khối lượng đều nói: lưu huỳnh.
+Khí này độc khi hít phải và rất dễ bắt lửa [@pubchem2026]. Trong một phổ thì nó là thầy giáo tốt, vì các chữ số thập phân của nó cũng kể đúng chuyện ấy. Pic ở 62 nặng hơn pic ở 60 đúng 1,9958 u. Bước từ ³²S đến ³⁴S là 1,9958 u. Hai ¹³C sẽ cho 2,0067 u, còn một ¹⁸O sẽ cho 2,0042 u. Thiết bị tốt thấy được chỗ khác nhau này, và khi ấy cả chiều cao lẫn khối lượng đều nói: lưu huỳnh.
 
 Nhưng hãy cẩn thận với phân tử lớn. Hai nguyên tử ¹³C cho
 $$ \frac{\text{M+2}}{\text{M}} = \frac{n(n-1)}{2}\cdot \qty{0.0108}{}^2. $$ {#eq:twp-two-heavy}

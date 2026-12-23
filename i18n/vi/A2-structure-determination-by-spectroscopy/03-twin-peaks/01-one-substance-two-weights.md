@@ -27,7 +27,7 @@ Hãy nhìn các con số. Hai tỉ lệ cho $49{,}31/50{,}69 = 0{,}973$. Vậy p
 Bạn sẽ không tìm thấy ở 95 u một pic nào dành cho "khối lượng trung bình", dù khối lượng mol của bromomethane là 94,94 g/mol. Số trung bình là của cả đám đông (@def:iso-relative-atomic-mass). Không phân tử nào có khối lượng ấy. Ở 95 có một cột nhỏ, nhưng nó có nguyên nhân khác, và @sec:twp-peel sẽ gỡ nó ra.
 
 ::: definition def:twp-isotope-pattern (Cụm pic đồng vị) {lean="none: tên gọi của một nhóm pic trong phép đo, không có gì để chứng minh"}
-**Cụm pic đồng vị** của một ion là nhóm pic do cùng một công thức tạo ra, vì các nguyên tử của ion được bốc từ các đồng vị của những nguyên tố ấy. Ta ghi nó thành một dãy chiều cao, trong đó pic cao nhất là 100. Pic chỉ gồm những đồng vị nhẹ nhất gọi là M, còn các pic cao hơn nó một, hai và bốn đơn vị là M+1, M+2 và M+4.
+**Cụm pic đồng vị** của một ion là nhóm pic do cùng một công thức tạo ra, vì các nguyên tử của ion được bốc từ các đồng vị của những nguyên tố ấy. Ta ghi nó thành một dãy chiều cao, trong đó pic cao nhất là 100. Pic chỉ gồm những đồng vị nhẹ nhất gọi là M, còn các pic nặng hơn nó một, hai và bốn đơn vị là M+1, M+2 và M+4.
 :::
 
 Định nghĩa nói *ion* chứ không nói *phân tử*. Một mảnh cũng có cụm pic, và cụm ấy chỉ cho thấy những nguyên tử còn ở trong mảnh. Điều này sẽ giúp ta rất nhiều.
@@ -45,7 +45,7 @@ Túi của chlorine được trộn theo cách khác. Trong 10 000 nguyên tử 
 - Ba với một, cách nhau hai đơn vị: *một nguyên tử chlorine*.
 - Một với một, cách nhau hai đơn vị: *một nguyên tử bromine*.
 
-Người ta học thuộc hai chữ kí này, và chỉ mất khoảng một phút. Nhà hoá học bên máy in đã có sẵn chúng trong mắt. Không axit nào, không ngọn lửa nào đổi được chúng, vì các phản ứng thường gặp hầu như không phân biệt mình nhận đồng vị nào. Trong một giọt nước biển và trong một phân tử trên kệ hiệu thuốc, chữ kí vẫn là một.
+Người ta học thuộc hai chữ kí này, và chỉ mất khoảng một phút. Nhà hoá học bên máy in đã có sẵn chúng trong mắt. Không acid nào, không ngọn lửa nào đổi được chúng, vì các phản ứng thường gặp hầu như không phân biệt mình nhận đồng vị nào. Trong một giọt nước biển và trong một phân tử trên kệ hiệu thuốc, chữ kí vẫn là một.
 
 ## Còn ai có cột thứ hai cao? {#sec:twp-shares}
 

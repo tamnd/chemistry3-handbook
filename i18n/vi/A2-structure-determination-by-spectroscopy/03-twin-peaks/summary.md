@@ -15,7 +15,7 @@ Tám hình dáng để nhớ trong đầu. Mỗi nhóm bắt đầu bằng ion n
 - *Một chất, nhiều khối lượng.* Phân tử nào cũng bốc nguyên tử từ những cái túi đồng vị. Phổ khối lượng cho thấy đám đông, không bao giờ cho thấy số trung bình.
 - *Hai chữ kí.* Một nguyên tử chlorine cho 100 : 32, và một nguyên tử bromine cho 100 : 97. Trong cả hai cặp, hai pic cách nhau hai đơn vị.
 - *Nhân, rồi cộng.* Nhân các tỉ lệ dọc theo một con đường, và cộng những con đường kết thúc ở cùng một khối lượng. Với $n$ nguyên tử cùng loại, ta được $P_k = \binom{n}{k}p^{n-k}q^k$.
-- *Đọc ngược lại.* Số pic cách nhau hai đơn vị nhiều hơn số nguyên tử halogen một. Bước đầu tiên là $32{,}0\,a + 97{,}3\,b$ phần trăm.
+- *Đọc ngược lại.* Số pic cách nhau hai đơn vị bằng số nguyên tử halogen cộng một. Bước đầu tiên là $32{,}0\,a + 97{,}3\,b$ phần trăm.
 - *Carbon tự đếm mình.* Mỗi nguyên tử carbon cho M+1 thêm 1,08 phần trăm của M, và sai một điểm thì gần như sai một nguyên tử.
 - *Lưu huỳnh* cho 4,5 phần trăm ở M+2. Trước đó hãy trừ đi phần của hai nguyên tử ¹³C.
 - *Mảnh giữ cụm pic của những nguyên tử còn ở trong nó.* Nhờ thế bạn thấy lần mất nào đã mang halogen đi.

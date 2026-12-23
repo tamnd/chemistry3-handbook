@@ -59,7 +59,7 @@ Hãy nghĩ phân tử là một hàng gồm $n$ chỗ, mỗi chỗ cho một ngu
 ::: theorem thm:twp-binomial (Cụm pic của n nguyên tử cùng loại) {lean="none: phân bố nhị thức, được chứng minh bằng phép đếm trong mục này"}
 Một ion có $n$ nguyên tử của một nguyên tố có hai đồng vị. Đồng vị nặng hơn đồng vị nhẹ $d$ đơn vị. Nguyên tử nhẹ có tỉ lệ $p$, nguyên tử nặng có tỉ lệ $q = 1 - p$, và mỗi nguyên tử được bốc mà không để ý đến các nguyên tử khác. Khi đó tỉ lệ các ion có đúng $k$ nguyên tử nặng là
 $$ P_k = \binom{n}{k}\, p^{\,n-k}\, q^{\,k}, $$ {#eq:twp-binomial}
-và pic của chúng đứng cao hơn pic nhẹ nhất $k\,d$ đơn vị.
+và pic của chúng nằm bên phải pic nhẹ nhất, cách $k\,d$ đơn vị.
 :::
 
 ::: proof {of=thm:twp-binomial}
