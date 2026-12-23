@@ -70,7 +70,7 @@ The bare chord is too low by 18 percent. The bend explains the larger part of th
 
 Follow the line of run 26 back to the left. At time zero it does not reach 331.3 mmHg. It reaches 335, with an uncertainty of 2. Or say it in time: it passes 331.3 mmHg at 0.13 min, eight seconds after the clock was started. It looks as if the reaction began a little late.
 
-The paper gives no reason for this, and with an uncertainty of 2 in 335 it may be chance. But there would be a good one. A cold bulb that is put into a bath of 55 °C needs some time to get warm. The authors give their constants only from the second reading on.
+With an uncertainty of 2 in 335 it may be chance. But the authors warn us themselves (page 56). They started the clock when the cold bulb went into the warm bath, and a bulb needs some time to get warm. A part of the gas had also reacted before that, while the bulb was closed. So they say that only the *differences* of their times have a meaning, and they take each constant from two readings.
 
 Your cup has the same trouble, and far worse. Look at what the program knows and the scale does not.
 
@@ -79,6 +79,8 @@ Your cup has the same trouble, and far worse. Look at what the program knows and
 | 10 | 0.149 | 0.054 | 0.074 | 0.022 |
 | 20 | 0.265 | 0.100 | 0.130 | 0.036 |
 | 30 | 0.352 | 0.143 | 0.166 | 0.045 |
+
+(The three places add up to 0.002 g more than was made. That is water that went into the air, and the scale sees it too.)
 
 At second 30 the scale has seen less than half of the gas. At second zero it is worse: 16.7 mg/s are made, and the scale falls by 5.5 mg/s. An initial rate from this film would be too small by a factor of three, and no fit can save it, because the film is right. It answers another question.
 

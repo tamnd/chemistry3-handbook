@@ -62,7 +62,7 @@ Divide by the number in front: $0.090/6 = 0.015$ mol/(L s). This is the rate. $\
 :::
 
 ::: solution exr:rat-five-hundredths
-$0.05/44.0 = \qty{1.1e-3}{mol}$, or about $7 \times 10^{20}$ molecules. At 24.8 L/mol this is 28 mL. It is a bubble as large as a small egg. A scale that jumps by 0.01 g misses a bubble of 6 mL, and that is still a big one.
+$0.05/44.0 = \qty{1.1e-3}{mol}$, or about $7 \times 10^{20}$ molecules. At 24.8 L/mol this is 28 mL. It is a bubble a little smaller than a table tennis ball. A scale that jumps by 0.01 g misses a bubble of 6 mL, and that is still a big one.
 :::
 
 ::: answer exr:rat-chord-eight

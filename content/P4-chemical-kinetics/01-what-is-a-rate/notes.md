@@ -5,10 +5,10 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The first law of a rate that we name in this book is from 1850. Ludwig Wilhelmy followed cane sugar in water with an acid, and he put the word *law* in the title of his paper [@wilhelmy1850]. Of this paper we saw only the title.
+The first law of a rate that we name in this book is from 1850. Ludwig Wilhelmy followed cane sugar in water with an acid, and he put the word *law* in the title of his paper [@wilhelmy1850]. We read a part of it in an English translation [@leicester1952], and not the paper itself.
 :::
 
-Farrington Daniels and Elmer Johnston did something in 1921 that deserves a word of praise. They printed the total pressure *and* what they made of it, side by side, reading by reading [@daniels1921]. This is why you can repeat their translation a hundred years later, and even find a misprint. Many papers print only the final constant. Then nobody can look below it.
+Farrington Daniels and Elmer Johnston did something in 1921 that deserves a word of praise. They printed the total pressure *and* what they made of it, side by side, and they say which numbers are computed and how [@daniels1921]. This is why you can repeat their translation a hundred years later, and even find a misprint. Many papers print only the final constant. Then nobody can look below it.
 
 ## One open question
 

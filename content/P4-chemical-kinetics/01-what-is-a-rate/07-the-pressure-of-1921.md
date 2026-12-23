@@ -6,13 +6,13 @@ title: The pressure of 1921
 
 ## The question
 
-A gauge showed Farrington Daniels and Elmer Johnston the *total* pressure in their bulb [@daniels1921]. How do you get from this one number to the amount of $\ce{N2O5}$, and what does it cost if you forget one kind of molecule?
+A gauge showed Farrington Daniels and Elmer Johnston the *total* pressure in their bulb [@daniels1921]. How do you get from this one number to the amount of $\ce{N2O5}$? What does it cost if you forget one kind of molecule? And which of your numbers did nobody ever read from a gauge?
 
 ::: lab lab:rat-pressure-with-a-pair (A gauge that counts pairs as one) {kind=data data=daniels-johnston-1921}
 
 Do not make this substance. It is a strong oxidizer, and the brown gas that comes out of it damages the lungs. All the work here is with numbers.
 
-**Run 26, at 55 °C.** At the start the bulb held $p_0 = 331.3$ mmHg of $\ce{N2O5}$ and nothing else. After a long time the gauge stood at 673.7 mmHg.
+**Run 26, at 55 °C.** After a long time the gauge stood at $P_\infty = 673.7$ mmHg. The authors plotted their readings, drew a curve through them, and took the pressures of this table from the curve (page 56). The start is missing here, and this is no slip. Some of the gas had reacted before anybody could read a pressure. The authors say that the start "could not be observed experimentally" (page 59), and they computed it from the end.
 
 | Time, min | $P$, mmHg | Time, min | $P$, mmHg |
 | --- | --- | --- | --- |
@@ -27,39 +27,46 @@ Do not make this substance. It is a strong oxidizer, and the brown gas that come
 
 **Your work.**
 
-1. **Count without pairs.** Say that all $\ce{NO2}$ is single. What should the gauge show when everything has reacted? Compare with 673.7 mmHg.
-2. **The quick way.** Take the signal as it is. Plot $\ln(P_\infty - P)$ against the time for the twelve points from 3 to 22 minutes, and read $k$ from the slope. Do it again with the first 8 points and with all 16.
-3. **Count at the end.** At the end all $\ce{N2O5}$ is gone. The oxygen is easy. The nitrogen atoms are in singles and in pairs. Find the pressure of the pairs and of the singles, and from them $K = p(\ce{NO2})^2/p(\ce{N2O4})$ in mmHg.
-4. **Take the pairs out.** For each reading compute how much $\ce{N2O5}$ has reacted, with the formula below. Plot $\ln$ of what is left and read $k$ again, for the same choices of points.
+1. **The start without pairs.** Say that all $\ce{NO2}$ is single. How much $\ce{N2O5}$ must there have been, if the gauge ends at 673.7 mmHg?
+2. **The quick way.** Take the signal as it is. Plot $\ln(P_\infty - P)$ against the time for the twelve points from 3 to 18 minutes, and read $k$ from the slope. Do it again with the first 8 points and with all 16.
+3. **The start with pairs.** The authors took the balance of the pairs from older work of others. In our way of writing it is $K = p(\ce{NO2})^2/p(\ce{N2O4}) = 813$ mmHg at 55 °C. Find the start $p_0$ from $K$ and $P_\infty$, with the first formula below.
+4. **Take the pairs out.** For each reading compute how much $\ce{N2O5}$ has reacted, with the second formula. Plot $\ln$ of what is left and read $k$ again, for the same choices of points.
 5. **The other table.** The authors print what has reacted at each time. For 3, 6, 9, 12, 22 and 38 minutes they have 72.9, 135.2, 182.8, 217.8, 285.7 and 320.0 mmHg. How far are you from them?
-6. **A test from outside.** Is your $K$ believable? A table has $\Delta_\mathrm{f}G^\circ$ = 51.31 and 97.89 kJ/mol for $\ce{NO2}$ and $\ce{N2O4}$ at 25 °C, and $\Delta_\mathrm{f}H^\circ$ = 33.18 and 9.16 kJ/mol [@wagman1968]. Compute $K$ at 25 °C, carry it to 55 °C, and compare.
+6. **Another $K$.** Is this $K$ believable? A table has $\Delta_\mathrm{f}G^\circ$ = 51.31 and 97.89 kJ/mol for $\ce{NO2}$ and $\ce{N2O4}$ at 25 °C, and $\Delta_\mathrm{f}H^\circ$ = 33.18 and 9.16 kJ/mol [@wagman1968]. Compute $K$ at 25 °C, carry it to 55 °C, and compare. Then do steps 3 and 4 once more with your new $K$. What happens to $k$?
 
 :::
 
-## The formula that you need {#sec:rat-pair-formula}
+## The formulas that you need {#sec:rat-pair-formula}
 
 Let $x$ be the pressure of $\ce{N2O5}$ that has gone, and let $\Delta = P - p_0$ be what the gauge has gained. The singles have the pressure $m$ and the pairs $d$.
 
 Each $\ce{N2O5}$ gave two nitrogen atoms to the brown gas, so $m + 2d = 2x$. The gauge lost $x$ and gained $\tfrac{1}{2}x$ of oxygen, $m$ and $d$. Together $\Delta = m + d - \tfrac{1}{2}x$. Solve the two for $m$ and $d$:
 $$ m = 2\Delta - x, \qquad d = \tfrac{3}{2}x - \Delta. $$
-The balance says $m^2 = Kd$, and this is a quadratic equation for $x$. Of its two solutions the smaller one is right:
+*The start.* At the end all is gone, so $x = p_0$ and $\Delta = P_\infty - p_0$. Then $m = 2P_\infty - 3p_0$ and $d = \tfrac{5}{2}p_0 - P_\infty$. The balance says $m^2 = Kd$, and this is a quadratic equation for $p_0$. Of its two solutions the smaller one is right, because the larger one makes $m$ negative:
+$$ p_0 = \frac{b - \sqrt{b^2 - 36c}}{18}, \qquad b = 12P_\infty + \tfrac{5}{2}K, \quad c = 4P_\infty^2 + KP_\infty. $$ {#eq:rat-start-from-the-end}
+
+*Any other time.* Now $p_0$ is known, and $m^2 = Kd$ is a quadratic equation for $x$. Again the smaller solution is right:
 $$ x = \frac{B - \sqrt{B^2 - 4C}}{2}, \qquad B = 4\Delta + \tfrac{3}{2}K, \quad C = 4\Delta^2 + K\Delta. $$ {#eq:rat-take-out-the-pairs}
 
-Try it at 12 minutes, with $K = 809$ mmHg. There $\Delta = 240.9$, so $B = 2177$ and $C = 427{,}019$, and $x = 218.0$ mmHg.
+Try them. With $K = 813$ and $P_\infty = 673.7$ mmHg you have $b = 10{,}116.9$ and $c = 2{,}363{,}205$, and $p_0 = 331.1$ mmHg. At 12 minutes $\Delta = 572.2 - 331.1 = 241.1$, so $B = 2183.9$ and $C = 428{,}531$, and $x = 218.0$ mmHg.
 
 ## Compare
 
 Do your own work first. These are our numbers.
 
-- **Without pairs:** the end would be at $2.5 \times 331.3 = 828$ mmHg. The gauge stopped 155 mmHg below.
+- **The start without pairs:** $673.7/2.5 = 269.5$ mmHg.
 - **The quick way:** it gives 0.0973 per minute for the twelve points, 0.102 for the first 8, and 0.0935 for all 16. The number depends on the points that you choose. A right line would not do that so strongly. This is the best warning that the raw signal gives you.
-- **At the end:** oxygen has 165.65 mmHg. For the brown gas 508.05 are left, and it holds 662.6 mmHg worth of nitrogen atoms. So there are 154.55 of pairs and 353.5 of singles, and $K = 809$ mmHg.
-- **With the pairs taken out:** the twelve points give 0.0916 and all 16 give 0.0906 per minute. The authors have 0.0909. The first 8 points give 0.0930. So another choice of points moves the number by 3 percent at the most, and before it was 9.
-- **The other table.** You agree within 0.5 mmHg everywhere, except at 9 minutes. There you have 183.8 and the paper has 182.8. The printed pressure at this time does not fit its own neighbours, and 539.0 in place of 539.8 mmHg would. It is a misprint, and a calculation found it after a hundred years (P2, @lab:fas-n2o5).
-- **From outside.** At 25 °C the step $\ce{N2O4 -> 2NO2}$ costs 4.73 kJ/mol of Gibbs energy and 57.20 kJ/mol of heat [@wagman1968]. This gives $K = 0.148$ bar at 25 °C. Carried to 55 °C with the constant heat, it is 1.22 bar or 917 mmHg. Your 809 is 12 percent lower.
+- **The start with pairs:** 331.1 mmHg. The authors read 331.3 from a large drawn curve. The end then holds 354 mmHg of singles and 154 of pairs.
+- **With the pairs taken out:** the twelve points give 0.0917, all 16 give 0.0908 and the first 8 give 0.0931 per minute. So another choice of points moves the number by 3 percent at the most, and before it was 9. The authors have 0.0909 for this run. It is the mean of the constants between one reading and the next.
+- **The other table.** You agree within 0.6 mmHg everywhere, except at 9 minutes. There you have 183.9 and the paper has 182.8. The printed pressure at this time does not fit its own neighbours, and 539.0 in place of 539.8 mmHg would. It is a misprint, and a calculation found it after a hundred years (P2, @lab:fas-n2o5).
+- **Another $K$.** At 25 °C the step $\ce{N2O4 -> 2NO2}$ costs 4.73 kJ/mol of Gibbs energy and 57.20 kJ/mol of heat [@wagman1968]. This gives $K = 0.148$ bar at 25 °C. Carried to 55 °C with the constant heat, it is 1.22 bar or 917 mmHg. That is 13 percent more than 813. With 917 the start moves to 327.5 mmHg, and the twelve points give $k$ = 0.0917 per minute, the same as before.
 
-Is 12 percent bad? Look at what it does. With 917 in place of 809, the twelve points give 0.0860. So the constant that you find for $\ce{N2O5}$ leans on a constant of another reaction, and an error of 12 percent in one makes 6 percent in the other. The two values of $K$ need not agree fully. Yours takes in all that was a little wrong at the end of the run, and the table was carried over 30 degrees.
+Did you expect this? The start and the readings go through the same $K$, and its error nearly drops out. But try to mend only half. Take 917 for the readings and keep the old start of 331.1, and the twelve points give 0.0863. That is 6 percent too low, and you did it with the better $K$. The 331.1 looks like a measured number, and it has the old $K$ in it.
 
-**What the data rule out.** All $\ce{NO2}$ single: no. The end is 155 mmHg too low for it, and the gauge was read to a tenth of a millimetre.
+::: pitfall pit:rat-computed-start (A start that nobody measured)
+Compute $K$ from $p_0 = 331.3$ and $P_\infty = 673.7$ mmHg. You get 809, very near to 813, and it looks like a fine test of the pairs. It is a circle. The authors put their $K$ in to get the start, and you only take it out again. Before you test a number with a table, ask which numbers of the table were read and which were computed.
+:::
 
-**What they cannot rule out.** Your $K$ and your $k$ come from the same end point. If the last pressure is wrong, both are, and nothing in this run would tell you. A second run with another start would.
+**What the data rule out.** That the raw pressure is a simple sum: no. If all $\ce{NO2}$ were single, all choices of points would give one constant, and they give 0.102, 0.0973 and 0.0935.
+
+**What they cannot tell.** The size of $K$. With any $K$ from 700 to 1100 mmHg the twelve points give the same $k$ within half a percent, and the line is nearly as straight. For $K$ you need something from outside. The authors had it: with weighed amounts of $\ce{N2O5}$ the pressure at the end was what they had computed (page 57).

@@ -37,17 +37,17 @@ What must be true? Three things, and we test each of them in turn. The signal mu
 
 What did you predict for the bulb? For each $\ce{N2O5}$ that goes, two and a half molecules come. Half of it is gone: $0.5 + 1.25 = 1.75$. So the pressure should be up by three quarters, from 331 to 580 mmHg.
 
-The gauge of 1921 says about 522 mmHg, which is up by 58 percent. It was a good gauge. The trouble is among the molecules. Two $\ce{NO2}$ can join to one $\ce{N2O4}$, and for the pressure this pair counts as *one*. A second reaction runs beside the first, so fast that it is always at its balance.
+The gauge of 1921 says about 522 mmHg, which is up by 58 percent [@daniels1921]. It was a good gauge. The trouble is among the molecules. Two $\ce{NO2}$ can join to one $\ce{N2O4}$, and for the pressure this pair counts as *one*. A second reaction runs beside the first, so fast that it is always at its balance.
 
 ::: figure fig:rat-pairs-count-as-one {fig=p4-01-pairs-count-as-one width=1}
 Two boxes with the same 24 nitrogen atoms. Left, each $\ce{NO2}$ is single, and the walls feel 24 molecules. Right, some are in pairs, and the walls feel 18. A drawing.
 :::
 
 ::: figure fig:rat-pressure-with-a-pair {fig=p4-01-pressure-with-a-pair width=1}
-The pressure in run 26. The upper curve is what the equation promises if all $\ce{NO2}$ is single. The dots are what the gauge showed [@daniels1921]. The gap is the pressure of the pairs, and it grows from the start to the end.
+The pressure in run 26. The upper curve is what the equation promises if all $\ce{NO2}$ is single. The dots are the pressures of the paper [@daniels1921]. The gap is what the pairs take away, and it grows from the start to the end. The start, 331 mmHg, is not a reading: the authors computed it from the end, with the pairs in the sum.
 :::
 
-Is this a small matter? Pretend that you do not know about the pairs. The bulb begins at 331.3 mmHg and ends at 673.7. You take @eq:rat-linear-signal, you plot the logarithm of what is still to come, and you read the constant from the slope. The twelve readings from 3 to 22 minutes give 0.0973 per minute. The authors, who knew about the pairs, got 0.0900. You are 8 percent too high, and your line looks good. In @lab:rat-pressure-with-a-pair you take the pairs out yourself, and you need only one more number from the same table.
+Is this a small matter? Pretend that you do not know about the pairs. The gauge ends at 673.7 mmHg. You take @eq:rat-linear-signal, you plot the logarithm of what is still to come, and you read the constant from the slope. The twelve pressures from 3 to 18 minutes give 0.0973 per minute. The same twelve give 0.0917 when the pairs are taken out. You are 6 percent too high, and your line looks good. In @lab:rat-pressure-with-a-pair you take the pairs out yourself, and you find out how anybody can know the start.
 
 ::: pitfall pit:rat-straight-is-not-proof (A straight line does not prove the translation)
 The wrong line through the raw pressures is nearly straight. It only has the wrong slope. A plot tells you when something is badly wrong. It does not tell you that all is right. Ask what the instrument counts before you ask what the points do.
@@ -79,7 +79,7 @@ And the colour? What a photometer shows as absorbance is a sum, by the law of Be
 
 The third condition looks harmless: know the end. Many runs stop early, because the people went home. Then someone writes the last reading into the place of $S_\infty$, or guesses it.
 
-How much does this cost? Take the true curve of run 26 and spoil only the end. Say that the last pressure of the $\ce{N2O5}$ is not zero but 5 mmHg off, in 331. That is an error of 1.5 percent in one number. The constant from the straight line moves from 0.0900 to 0.1025 or to 0.0816, depending on the side, by 14 and 9 percent.
+How much does this cost? Take the true curve of run 26 and spoil only the end. Say that the last pressure of the $\ce{N2O5}$ is not zero but 5 mmHg off, in 331. That is an error of 1.5 percent in one number. The constant from the straight line through all 16 points moves from 0.0900 to 0.1025 or to 0.0816, depending on the side, by 14 and 9 percent.
 
 ::: figure fig:rat-the-end-that-nobody-waited-for {fig=p4-01-the-end-that-nobody-waited-for width=1}
 The logarithm of what is still to come, for run 26, with the right end and with an end that is 5 mmHg too low or too high. Near the start the three lines lie together. At the end they fly apart.

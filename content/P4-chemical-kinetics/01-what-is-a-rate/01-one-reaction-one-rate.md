@@ -37,7 +37,7 @@ The amount $n_\mathrm{J}$ of each substance J, with the stoichiometric number $\
 Read it aloud: turns in each second, for each litre. Why "for each litre"? Two equal cups on one tray make twice as much gas as one. The chemistry in them is the same. A rate should not change when you put a second cup beside the first, so we divide by the volume.
 
 ::: example ex:rat-run-26 (Four slopes and one rate)
-We take the gas of P2 again. In run 26 of 1921 the bulb held $\ce{N2O5}$ with a pressure of 44.17 kPa (331.3 mmHg) at 55 °C, and 9.00 percent of what was there went in each minute at first [@daniels1921]. What are the slopes at the start?
+We take the gas of P2 again, run 26 of 1921 at 55 °C. At the start the bulb held $\ce{N2O5}$ with a pressure of 44.17 kPa (331.3 mmHg). At first it went away at a rate of 9.00 percent per minute [@daniels1921]. What are the slopes at the start?
 
 The $\ce{N2O5}$ falls by $0.0900 \times 44.17 = 3.98$ kPa in a minute. Each molecule gives two $\ce{NO2}$ and half an $\ce{O2}$. So $\ce{NO2}$ rises by 7.95 kPa/min and $\ce{O2}$ by 1.99 kPa/min. A gauge that shows all of them together rises by $-3.98 + 7.95 + 1.99 = 5.96$ kPa/min, if nothing else happens.
 
@@ -87,7 +87,7 @@ $$ \frac{\mathrm{d}c}{\mathrm{d}t} = \nu\,r - \frac{c}{V}\,\frac{\mathrm{d}V}{\m
 When the volume stays, the second term is zero, and we are back at $r = \frac{1}{\nu}\,\mathrm{d}c/\mathrm{d}t$.
 :::
 
-Try it on the salt. There $r = 0$, and the slope is $-\frac{0.100}{100} \times 10 = -0.010$ mol/(L min). The table above said 0.009 for the first whole minute. The slope is the value at the first moment, and the volume grows on the way.
+Try it on the salt. There $r = 0$, and the slope is $-\frac{0.100}{100} \times 10 = -0.010$ mol/(L min). The sum above gave 0.009 for the first whole minute. The slope is the value at the first moment, and the volume grows on the way.
 
 A gas behind a piston makes the same trap larger. Let $\ce{N2O5}$ fall apart at constant *pressure*, and suppose that all the $\ce{NO2}$ stays single. When half of it is gone, there are $0.5 + 1.25 = 1.75$ times as many molecules as before, and so 1.75 times the volume. The concentration of $\ce{N2O5}$ is $0.5/1.75 = 0.286$ of the first one. Half of the substance is there and less than a third of the concentration.
 

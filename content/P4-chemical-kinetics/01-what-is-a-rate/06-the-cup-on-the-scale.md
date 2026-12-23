@@ -16,7 +16,7 @@ You drop an effervescent vitamin C tablet into an open cup of water on a pocket 
 
 ::: safety {ghs=none}
 
-- **Wear:** safety glasses for everybody at the table, the adult and the helper too, from the first tablet to the last rinse. The bubbles throw small drops of an acid liquid into the air.
+- **Wear:** safety glasses for everybody at the table, one pair for each person, the adult and the helper too, from the first tablet to the last rinse. The bubbles throw small drops of an acid liquid into the air.
 - **Which tablet:** vitamin C only. Never take a tablet with a pain medicine or another medicine in it. Read the tube together with the adult.
 - **One tablet, one open cup.** The cup is at most half full. Never put a wet tablet or water into the tube, a bottle, or a box with a lid. The gas can burst it.
 - **Do not put your face over the cup.** The phone looks from the side.
@@ -24,7 +24,7 @@ You drop an effervescent vitamin C tablet into an open cup of water on a pocket 
 - **The scale:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit. Water is near, so the scale runs on its battery and never on a cable.
 - **Throw away:** pour the cup down the sink with water. Wipe up drops with a wet cloth. Rinse the cup well.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
-- **Under 14 years:** an adult stays at the table.
+- **Under 14 years:** an adult stays at the table. No child under six years is at the table.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
@@ -37,7 +37,7 @@ The place of the cup, the scale and the phone. The camera looks from the side, a
 
 **One run.**
 
-1. Put the plate on the scale and the cup on the plate. Pour in 100 mL of water. Lay the dry tablet on the plate beside the cup. Nothing may touch the table or a wall.
+1. Pour 100 mL of water into the cup beside the scale, not over it, so that no water runs into the scale. Put the plate on the scale and the full cup on the plate. Lay the dry tablet on the plate beside the cup. Nothing may touch the table or a wall.
 2. Let the phone film the number. Wait until the number stands still for ten seconds, and read it.
 3. Lift the tablet with dry fingers, hold it close above the water, and let it go. This is second zero.
 4. Do not touch the table for five minutes. Keep doors and fans quiet, because a breath of air moves the number.
@@ -60,7 +60,9 @@ The place of the cup, the scale and the phone. The camera looks from the side, a
 | 80 | 148.61 | 149.09 | 148.30 | | |
 | 90 | 148.61 | 149.07 | 148.32 | | |
 | 120 | 148.59 | 149.07 | 148.30 | | |
+| 150 | 148.58 | 149.04 | 148.31 | | |
 | 180 | 148.58 | 149.05 | 148.28 | | |
+| 240 | 148.56 | 149.04 | 148.25 | | |
 | 300 | 148.54 | 149.00 | 148.25 | 144.39 | |
 
 :::

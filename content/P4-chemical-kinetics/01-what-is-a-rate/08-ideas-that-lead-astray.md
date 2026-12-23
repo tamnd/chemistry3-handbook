@@ -7,7 +7,7 @@ A study asked 191 school and university students in Turkey about rates, and seve
 ::: misconception mis:rat-more-rate-when-less (The rate goes up when A gets less)
 The substance A is used up in a reaction. After an hour, a quarter of it is left. Is the reaction faster or slower than at the start?
 
-Slower, nearly always. In a study with 70 teachers of chemistry, some wrote that the rate increases as the concentration of A decreases [@kolomuc2011]. How can one come to this? Perhaps by looking at the *product*. Its amount goes up all the time, and it is easy to say "it goes up" and mean the rate. @fig:rat-error-rate-goes-up-when-less puts the two beside each other. The height of a curve is an amount. The rate is its slope, and the slope gets flatter (@sec:one-reaction-one-rate).
+Slower, nearly always. In a study with 70 teachers of chemistry, some wrote that the rate increases as the concentration of A decreases [@kolomuc2011, page 90]. How can one come to this? Perhaps by looking at the *product*. Its amount goes up all the time, and it is easy to say "it goes up" and mean the rate. @fig:rat-error-rate-goes-up-when-less puts the two beside each other. The height of a curve is an amount. The rate is its slope, and the slope gets flatter (@sec:one-reaction-one-rate).
 :::
 
 ::: figure fig:rat-error-rate-goes-up-when-less {fig=p4-01-error-rate-goes-up-when-less width=1}
@@ -29,7 +29,7 @@ No. The slopes differ and the rate does not (@fig:rat-three-slopes-one-rate). Th
 ::: misconception mis:rat-steep-signal (The steepest signal is not the fastest reaction)
 Two cups stand on two scales. The first falls by 5 mg in a second and the second by 10. In which one is the reaction faster?
 
-It depends on what one turn of the counter weighs, and on the volume. @fig:rat-error-slope-of-the-signal has two such cups. In the first, hydrogen leaves, 2 g for each mole. In the second, carbon dioxide leaves, 44 g for each mole. In moles the first is eleven times as fast. The slope of a signal is $b$ times the slope of the extent, and $b$ belongs to the instrument and the substance (@sec:rat-good-case). (We found no study on this idea.)
+It depends on what one turn of the counter weighs, and on the volume. @fig:rat-error-slope-of-the-signal has two such cups. In the first, hydrogen leaves, 2 g for each mole. (This cup is only for thinking, because hydrogen burns.) In the second, carbon dioxide leaves, 44 g for each mole. In moles the first is eleven times as fast. The slope of a signal is $b$ times the slope of the extent, and $b$ belongs to the instrument and the substance (@sec:rat-good-case). (We found no study on this idea.)
 :::
 
 ::: figure fig:rat-error-slope-of-the-signal {fig=p4-01-error-slope-of-the-signal width=1}

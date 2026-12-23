@@ -21,7 +21,7 @@ Which of these signals is a sum over the substances, so that you may use @eq:rat
 :::
 
 ::: exercise exr:rat-five-hundredths {level=1 kind=estimation}
-The scale falls by 0.05 g while carbon dioxide leaves the cup. How many moles is this, how many molecules, and how large a bubble would it make at 25 °C and 1 bar? Guess the bubble first: a pea, an egg or a bucket?
+The scale falls by 0.05 g while carbon dioxide leaves the cup. How many moles is this, how many molecules, and how large a bubble would it make at 25 °C and 1 bar? Guess the bubble first: a pea, a table tennis ball or a bucket?
 :::
 
 ::: exercise exr:rat-chord-eight {level=1 kind=computation}
