@@ -22,7 +22,7 @@ Bốn cốc nhựa trong giống nhau, một cái thìa và một cái cân bỏ
 
 ::: lab lab:tbl-one-tenth-of-a-mole (Một phần mười mol) {kind=home kit=kitchen,measuring materials="salt 6 g, sugar 35 g, baking-soda 9 g, water 2 mL, pocket-scale 1 piece"}
 
-Bạn cần bốn cốc nhựa trong giống nhau, một cái thìa khô, một cái thước, một cái cân bỏ túi có bước 0,01 g, và khoảng 40 phút. Hãy tìm xem cân chịu được khối lượng lớn nhất là bao nhiêu. Con số ấy ghi trên cân hoặc trong tờ hướng dẫn. Cốc và đường cộng lại phải nhẹ hơn thế.
+Bạn cần bốn cốc nhựa trong giống nhau, một cái thìa khô, một cái thước, một cái cân bỏ túi có độ chia 0,01 g, và khoảng 40 phút. Hãy tìm xem cân chịu được khối lượng lớn nhất là bao nhiêu. Con số ấy ghi trên cân hoặc trong tờ hướng dẫn. Cốc và đường cộng lại phải nhẹ hơn thế.
 
 ::: safety
 
@@ -46,7 +46,7 @@ Hãy đọc phần này trước. Mối nguy là một viên pin nhỏ, và nh�
 
 **Phần 2: cái cân.**
 
-3. Viết tên lên các cốc. Đặt cốc thứ nhất lên cân, cốc còn trống và khô, rồi chỉnh số về không.
+3. Viết tên lên các cốc. Đặt cốc thứ nhất lên cân, cốc còn trống và khô, rồi chỉnh số về 0.
 4. Dùng thìa cho muối ăn vào cho đến khi số chỉ gần với con số của bạn. Những hạt cuối cùng quyết định. Hãy ghi số mà cân chỉ, chứ không ghi số mà bạn muốn.
 5. Làm như vậy với đường và với baking soda. Lau thìa giữa hai lần.
 6. Làm nước sau cùng. Để nước rơi từ mũi thìa, từng giọt một.

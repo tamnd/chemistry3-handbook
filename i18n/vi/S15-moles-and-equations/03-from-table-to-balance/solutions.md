@@ -186,7 +186,7 @@ Trong một gam có bao nhiêu u? Trong một thìa có bao nhiêu u?
 
 (b) 5,95/58,44 = 0,1018, và 6,05/58,44 = 0,1035.
 
-(c) Chữ số cuối của "0,103" có nghĩa là bạn phân biệt được 0,103 với 0,102. Cái cân này thì không: cả hai số đều nằm giữa hai đầu của câu (b). Cái nhãn cũ là trung thực. Với cái cân có bước 0,01 g, bạn viết ba chữ số được.
+(c) Chữ số cuối của "0,103" có nghĩa là bạn phân biệt được 0,103 với 0,102. Cái cân này thì không: cả hai số đều nằm giữa hai đầu của câu (b). Cái nhãn cũ là trung thực. Với cái cân có độ chia 0,01 g, bạn viết ba chữ số được.
 :::
 
 ::: answer exr:tbl-recipe-in-moles
