@@ -1,0 +1,47 @@
+# S13, chapter 6. The energy of one packet of light against the price of the first electron of sodium, 5.1391 eV (NIST
+# Atomic Spectra Database). The still picture is figs/S13/s13-06-threshold-light.py. The ions in the tube are a sign and
+# not a count of real ions.
+inputs:
+  - key: w
+    label: {en: "Wavelength of the light in nm", vi: "Bước sóng của ánh sáng, nm"}
+    min: 200
+    max: 700
+    step: 1
+    start: 230
+  - key: b
+    label: {en: "Number of lamps", vi: "Số đèn"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: packet
+    label: {en: "Energy of one packet", vi: "Năng lượng của một gói"}
+    unit: "eV"
+    digits: 2
+  - key: price
+    label: {en: "Price of the electron", vi: "Giá của electron"}
+    unit: "eV"
+    digits: 2
+say:
+  small:
+    en: "Each packet is too small, so no current flows. More lamps send more packets, but not larger ones."
+    vi: "Mỗi gói đều quá nhỏ nên không có dòng điện. Thêm đèn thì có nhiều gói hơn, nhưng gói không lớn hơn."
+  near:
+    en: "Nearly enough, and still no current. A packet that is a little too small pays for nothing."
+    vi: "Gần đủ, nhưng vẫn không có dòng điện. Một gói thiếu chút ít cũng không trả được gì."
+  enough:
+    en: "One packet pays for one electron, and a current flows. Now more lamps give more ions."
+    vi: "Một gói trả đủ cho một electron, và có dòng điện chạy. Lúc này thêm đèn thì có thêm ion."
+# By hand: 1239.84198 / 230 = 5.391; / 241 = 5.1446; / 242 = 5.1233; / 589 = 2.105; / 200 = 6.199.
+checks:
+  - in: {w: 230, b: 1}
+    out: {packet: 5.390617304347826, ions: 1, say: enough}
+  - in: {w: 241, b: 3}
+    out: {packet: 5.144572531120332, ions: 3, say: enough}
+  - in: {w: 242, b: 3}
+    out: {packet: 5.123313966942148, ions: 0, say: near}
+  - in: {w: 589, b: 3}
+    out: {packet: 2.1049948726655345, ions: 0, say: small}
+  - in: {w: 200, b: 2}
+    out: {packet: 6.1992099, ions: 2, say: enough}

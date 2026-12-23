@@ -57,7 +57,7 @@ Three tubes with the same vapour. Only the packets of the third light are large 
 
 Somewhere between 400 nm and 230 nm the current begins. This place gives the price. @fig:tea-threshold-light shows it as a graph. To the left of 241 nm the curve of the packets lies above the price.
 
-::: figure fig:tea-threshold-light {fig=s13-06-threshold-light width=1}
+::: figure fig:tea-threshold-light {fig=s13-06-threshold-light width=1 interactive=packet-and-price}
 A shorter wave has a larger packet. The packets reach the price of sodium at 241 nm. The eye sees light only from about 400 nm on.
 :::
 
