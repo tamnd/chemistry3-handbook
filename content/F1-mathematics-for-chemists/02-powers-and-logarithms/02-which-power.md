@@ -27,7 +27,7 @@ $$ y = \log_{10} x \qquad\text{means}\qquad 10^y = x. $$
 
 So $\log_{10}$ is a question: *ten to which power is this?* Whenever you meet the sign, read the question aloud. Then the first answers need no button. @fig:lgs-which-power has them as a picture.
 
-- $\log_{10} 1{,}000$: ten to which power is a thousand? The third. So it is 3.
+- $\log_{10} 1000$: ten to which power is a thousand? The third. So it is 3.
 - $\log_{10} 0.01$: ten to which power is a hundredth? The power $-2$.
 - $\log_{10} 1$: ten to which power is one? The power 0.
 - $\log_{10} 2$: ten to which power is two? This is the place of 2 on the ruler, 0.301.
@@ -73,7 +73,7 @@ $$ \log_{10}\frac{a}{b} = \log_{10} a - \log_{10} b. $$ {#eq:lgs-quotient}
 <!-- chb:allow U003, U004 the letters are pure numbers, and p and q are exponents -->
 $$ \log_{10} a^n = n \log_{10} a. $$ {#eq:lgs-power}
 
-Test each one with numbers that you can do in your head. $\log_{10}(100 \times 1{,}000) = 2 + 3 = 5$, and 100,000 has five zeros. $\log_{10}(1{,}000/10) = 3 - 1 = 2$. $\log_{10} 100^3 = 3 \times 2 = 6$, and a hundred times a hundred times a hundred is a million.
+Test each one with numbers that you can do in your head. $\log_{10}(100 \times 1000) = 2 + 3 = 5$, and 100,000 has five zeros. $\log_{10}(1000/10) = 3 - 1 = 2$. $\log_{10} 100^3 = 3 \times 2 = 6$, and a hundred times a hundred times a hundred is a million.
 :::
 
 The third rule has a second use. With $n = -1$ it says that $\log_{10}(1/a) = -\log_{10} a$. Turn a number over, and its logarithm changes its sign. The rule holds for $n = \frac12$ as well: the logarithm of a square root is half of the logarithm.
@@ -133,7 +133,7 @@ Ten to the power $x$, and the logarithm of $x$. Fold the page along the dashed l
 2. $\log_{10} 3 = 0.477$. Find $\log_{10} 9$, $\log_{10} 30$ and $\log_{10} \frac13$.
 3. The logarithm of a number is $-6.70$. What is the number?
 4. How many rounds of PCR make a million pieces out of one? And how many make a million out of a thousand?
-5. A page of homework says $\log_{10}(1{,}000 - 10) = 3 - 1 = 2$. What is the right value, and what was the writer thinking of?
+5. A page of homework says $\log_{10}(1000 - 10) = 3 - 1 = 2$. What is the right value, and what was the writer thinking of?
 :::
 
-So far each number has been a bare number, 2 or 1,000 or $10^{-4}$. But a concentration is 0.001 *mol/L*, and it has a unit. Ten to which power is a mole in a litre? The question has no answer. How, then, can a pH meter take the logarithm of a concentration?
+So far each number has been a bare number, 2 or 1000 or $10^{-4}$. But a concentration is 0.001 *mol/L*, and it has a unit. Ten to which power is a mole in a litre? The question has no answer. How, then, can a pH meter take the logarithm of a concentration?

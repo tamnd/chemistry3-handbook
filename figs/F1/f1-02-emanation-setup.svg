@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.82pt" height="141.81pt" viewBox="0 0 369.82 141.81">
 <!-- figure f1-02-emanation-setup from figs/F1/f1-02-emanation-setup.py, function emanation_setup; fig:lgs-emanation-setup -->
-<metadata id="m3-figure">{"name": "f1-02-emanation-setup", "source": "figs/F1/f1-02-emanation-setup.py", "function": "emanation_setup", "labels": ["fig:lgs-emanation-setup"], "sha256": "48ed172c2e9e3ea7a7afc9b7a937576e75694ced8b81908ae598fc898497c8bd", "kind": "apparatus", "alt": "From left to right: an arrow for the stream of air, a plug of cotton wool, a long metal tube with a paper box of thorium oxide in it, and a wider metal cylinder with small holes at its end and a rod in the middle. A battery of 100 volts is joined to the cylinder, and an electrometer to the rod. Red dots of the gas come out of the paper box and fill the cylinder."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-emanation-setup", "source": "figs/F1/f1-02-emanation-setup.py", "function": "emanation_setup", "labels": ["fig:lgs-emanation-setup"], "sha256": "a7ad59278ec25459fd6a0fb52c74eefb622ee31eacb6a72de796f90df8859ab6", "kind": "apparatus", "alt": "From left to right: an arrow for the stream of air, a plug of cotton wool, a long metal tube with a paper box of thorium oxide in it, and a wider metal cylinder with small holes at its end and a rod in the middle. A battery of 100 volts is joined to the cylinder, and an electrometer to the rod. Red dots of the gas come out of the paper box and fill the cylinder."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

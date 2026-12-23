@@ -144,7 +144,7 @@ Two protons for each molecule would give half the amount and 244 g/mol. One step
 ::: solution exr:buf-dye
 One step below the $\mathrm{p}K_\mathrm{a}$ of the dye the ratio is 1 to 10, so $\frac{1}{11} = 9$ percent have the colour of the base form. One step above it is $\frac{10}{11} = 91$ percent. Between the two the eye sees the change.
 
-For ethanoic acid the ratio at pH 6.2 is $10^{6.2 - 4.76} = 27.5$. One molecule in 28.5 still has its proton, or 3.5 percent. The burette shows 24.1 mL and not 25.0. At pH 8.2 the ratio is 2,750, and one molecule in 2,750 is missed. That is far less than one drop.
+For ethanoic acid the ratio at pH 6.2 is $10^{6.2 - 4.76} = 27.5$. One molecule in 28.5 still has its proton, or 3.5 percent. The burette shows 24.1 mL and not 25.0. At pH 8.2 the ratio is 2750, and one molecule in 2750 is missed. That is far less than one drop.
 :::
 
 ::: answer exr:buf-warm

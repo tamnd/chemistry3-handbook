@@ -6,17 +6,17 @@ We have a row of heaps: 1.008 g of hydrogen, 12.011 g of carbon, 15.999 g of oxy
 
 Do what you did with the bag. Divide the mass of the heap by the mass of one. For carbon the heap is 12.011 g, and one atom is 12.011 u on the average. So we need one more fact: how heavy is 1 u in grams? It has been measured. One u is $\const[4]{m_u}$, and a kilogram has 1000 g, so
 
-$$ \qty{1}{u} = 1.661\times10^{-24}\ \unit{g}. $$
+$$ \qty{1}{u} = \qty{1.661e-24}{}\ \unit{g}. $$
 
 The number is hard to picture, and you need not try. Written out, it has 23 zeros behind the point before the first other digit. Take it for now as you take the mass on a packet of flour. In the last section of this chapter you measure the same thing yourself, with a battery and a syringe.
 
 ::: derivation der:mol-gram-bridge (Why the digits agree) {lean="none: one quotient, in which the same factor cancels"}
 Let one atom have the mass $a \times \qty{1}{u}$. For carbon, $a$ is 12.011. Take a heap of the same digits in grams, $a \times \qty{1}{g}$. The number of atoms in the heap is
-$$ N = \frac{a \times \qty{1}{g}}{a \times \qty{1}{u}} = \frac{\qty{1}{g}}{\qty{1}{u}} = \frac{1}{1.660\,54\times10^{-24}} = 6.022\times10^{23}. $$ {#eq:mol-gram-bridge}
+$$ N = \frac{a \times \qty{1}{g}}{a \times \qty{1}{u}} = \frac{\qty{1}{g}}{\qty{1}{u}} = \frac{1}{\qty{1.66054e-24}{}} = \qty{6.022e23}{}. $$ {#eq:mol-gram-bridge}
 The factor $a$ cancels. So the number does not depend on the atom.
 :::
 
-This is the number of the row: 602 200 000 000 000 000 000 000. It is not a secret of nature. It says how many times 1 u goes into 1 g, as 1000 says how many times a gram goes into a kilogram. If chemists had weighed in ounces, their number would be another one, and the atoms would be the same.
+This is the number of the row: 602,200,000,000,000,000,000,000. It is not a secret of nature. It says how many times 1 u goes into 1 g, as 1000 says how many times a gram goes into a kilogram. If chemists had weighed in ounces, their number would be another one, and the atoms would be the same.
 
 Look at it on a ruler in @fig:mol-gram-bridge. Each step to the right makes the mass ten times larger. The arrow is the factor of @eq:mol-gram-bridge. It has one length, for the light atom and for the heavy one. It starts among masses that nobody can feel, and ends where a kitchen scale works.
 
@@ -70,7 +70,7 @@ To go back, turn each step around. Try them on the teaspoon of salt from the sta
 The spoon holds $m = \qty{5.00}{g}$ of $\ce{NaCl}$. One pair of ions weighs $22.990 + 35.45 = 58.44$ u, so one mole of pairs weighs 58.44 g. The amount is
 $$ n = \frac{\qty{5.00}{g}}{\qty{58.44}{g/mol}} = \qty{0.0856}{mol}. $$
 The number of pairs is
-$$ N = n\,N_\mathrm{A} = \frac{\qty{5.00}{g}}{\qty{58.44}{g/mol}} \times \const[4]{N_A} = 5.15\times10^{22}. $$
+$$ N = n\,N_\mathrm{A} = \frac{\qty{5.00}{g}}{\qty{58.44}{g/mol}} \times \const[4]{N_A} = \qty{5.15e22}{}. $$
 Each pair has two ions, so there are $1.03\times10^{23}$ ions in the spoon.
 :::
 
@@ -84,13 +84,13 @@ A small amount like \qty{0.0856}{mol} is nothing strange. It is a part of a mole
 
 ::: example ex:mol-sugar-cube (A lump of sugar)
 A lump of sugar has $m = \qty{4.00}{g}$, and one mole of $\ce{C12H22O11}$ weighs 342.30 g. So
-$$ n = \frac{\qty{4.00}{g}}{\qty{342.30}{g/mol}} = \qty{0.01169}{mol}, \qquad N = \frac{\qty{4.00}{g}}{\qty{342.30}{g/mol}} \times \const[4]{N_A} = 7.04\times10^{21}. $$
+$$ n = \frac{\qty{4.00}{g}}{\qty{342.30}{g/mol}} = \qty{0.01169}{mol}, \qquad N = \frac{\qty{4.00}{g}}{\qty{342.30}{g/mol}} \times \const[4]{N_A} = \qty{7.04e21}{}. $$
 The lump is almost as heavy as the spoon of salt, but it has far fewer units, because each of them is heavy.
 :::
 
 ::: example ex:mol-nail (An iron nail)
 A nail weighs $m = \qty{5.0}{g}$. We take it as pure iron, 55.845 g for a mole. Then
-$$ n = \frac{\qty{5.0}{g}}{\qty{55.845}{g/mol}} = \qty{0.090}{mol}, \qquad N = \frac{\qty{5.0}{g}}{\qty{55.845}{g/mol}} \times \const[4]{N_A} = 5.4\times10^{22}. $$
+$$ n = \frac{\qty{5.0}{g}}{\qty{55.845}{g/mol}} = \qty{0.090}{mol}, \qquad N = \frac{\qty{5.0}{g}}{\qty{55.845}{g/mol}} \times \const[4]{N_A} = \qty{5.4e22}{}. $$
 The mass has two digits, so the results have two.
 :::
 

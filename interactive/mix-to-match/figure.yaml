@@ -1,0 +1,49 @@
+# S13, chapter 4. The three isotopes of magnesium with 23.98504, 24.98584 and 25.98259 u (ciaaw2026). You set the shares of the
+# two heavier ones; the rest is magnesium-24. The mean of nature is 24.305, and many mixtures have it. The still picture is
+# figs/S13/s13-04-mix-to-match.py.
+inputs:
+  - key: b
+    label: {en: "Share of magnesium-25, percent", vi: "Phần trăm magie-25"}
+    min: 0
+    max: 40
+    step: 1
+    start: 20
+  - key: c
+    label: {en: "Share of magnesium-26, percent", vi: "Phần trăm magie-26"}
+    min: 0
+    max: 40
+    step: 1
+    start: 20
+readout:
+  - key: a
+    label: {en: "Share of magnesium-24, percent", vi: "Phần trăm magie-24"}
+    digits: 0
+  - key: mean
+    label: {en: "Mean mass", vi: "Khối lượng trung bình"}
+    unit: "u"
+    digits: 3
+say:
+  high:
+    en: "The mean is too high. Take away some of the heavy atoms."
+    vi: "Trung bình quá lớn. Hãy bớt các nguyên tử nặng."
+  low:
+    en: "The mean is too low. Add some heavy atoms."
+    vi: "Trung bình quá nhỏ. Hãy thêm nguyên tử nặng."
+  match:
+    en: "This mixture fits the wall: 24.305. Is it the only one? Try another."
+    vi: "Hỗn hợp này khớp với bảng: 24,305. Có phải chỉ có một không? Hãy thử hỗn hợp khác."
+  nature:
+    en: "This is the magnesium of nature, rounded: 79, 10 and 11 percent. But other mixtures fit as well."
+    vi: "Đây là magie trong tự nhiên, đã làm tròn: 79, 10 và 11 phần trăm. Nhưng các hỗn hợp khác cũng khớp."
+# By hand: 0.79 * 23.98504 + 0.10 * 24.98584 + 0.11 * 25.98259 = 24.3048505; 0.84 * 23.98504 + 0.16 * 25.98259 = 24.304648.
+checks:
+  - in: {b: 10, c: 11}
+    out: {a: 79, mean: 24.3048505, say: nature}
+  - in: {b: 0, c: 16}
+    out: {a: 84, mean: 24.304648, say: match}
+  - in: {b: 30, c: 1}
+    out: {a: 69, mean: 24.3052555, say: match}
+  - in: {b: 20, c: 20}
+    out: {a: 60, mean: 24.58471, say: high}
+  - in: {b: 0, c: 0}
+    out: {a: 100, mean: 23.98504, say: low}

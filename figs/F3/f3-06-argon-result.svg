@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.35pt" height="103.52pt" viewBox="0 0 311.35 103.52">
 <!-- figure f3-06-argon-result from figs/F3/f3-06-argon-result.py, function argon_result; fig:prp-argon-result -->
-<metadata id="m3-figure">{"name": "f3-06-argon-result", "source": "figs/F3/f3-06-argon-result.py", "function": "argon_result", "labels": ["fig:prp-argon-result"], "sha256": "4d8a47b761a9cafb05f021064de65b089025e5d62262eac92f78ec9f25aa3e4a", "kind": "graph", "alt": "An axis of the share of argon from 0.9 to 1.3 percent. A point at 1.09 with a range of 0.05 on each side, and a dashed line at 1.18, the value of today, outside the range."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-argon-result", "source": "figs/F3/f3-06-argon-result.py", "function": "argon_result", "labels": ["fig:prp-argon-result"], "sha256": "f778a74c35b33221492dba69df4419c7ac307baf5025413bada2f504533ca16e", "kind": "graph", "alt": "An axis of the share of argon from 0.9 to 1.3 percent. A point at 1.09 with a range of 0.05 on each side, and a dashed line at 1.18, the value of today, outside the range."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

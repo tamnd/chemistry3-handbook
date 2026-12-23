@@ -97,7 +97,7 @@ The map with numbers, for 5.00 g of carbon dioxide. Every road starts or ends at
 Now the ruler. Measure your room. We take one that is 5 m long, 4 m wide and 2.5 m high.
 
 ::: example ex:mol-room (What does the air in a room weigh?)
-The volume is $5 \times 4 \times 2.5 = 50$ m³, which is 50 000 L. The amount of gas is
+The volume is $5 \times 4 \times 2.5 = 50$ m³, which is 50,000 L. The amount of gas is
 $$ n = \frac{V}{V_\mathrm{m}} = \frac{\qty{50000}{L}}{\qty{24.79}{L/mol}} = \qty{2.0e3}{mol}. $$
 Air is a mixture, mostly $\ce{N2}$ and $\ce{O2}$, and one mole of it weighs 28.97 g [@williams2024]. So
 $$ m = n\,M = \frac{\qty{50000}{L}}{\qty{24.79}{L/mol}} \times \qty{28.97}{g/mol} = \qty{5.8e4}{g}. $$
@@ -109,7 +109,7 @@ And how much of it is in you? A quiet breath of an adult is about half a litre. 
 
 ::: example ex:mol-breath (One breath)
 For $V = \qty{0.50}{L}$ the number of molecules is
-$$ N = \frac{V}{V_\mathrm{m}}\,N_\mathrm{A} = \frac{\qty{0.50}{L}}{\qty{24.79}{L/mol}} \times \const[4]{N_A} = 1.2\times10^{22}. $$
+$$ N = \frac{V}{V_\mathrm{m}}\,N_\mathrm{A} = \frac{\qty{0.50}{L}}{\qty{24.79}{L/mol}} \times \const[4]{N_A} = \qty{1.2e22}{}. $$
 In the lungs the air is warmer, so half a litre of it has a few percent less. That changes nothing in what follows.
 :::
 

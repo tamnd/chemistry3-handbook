@@ -9,7 +9,7 @@ assert all(n == 10 ** (6 - p) for p, n in ROWS)
 
 
 @figure("f1-02-times-or-plus", size=(FULL, 2.1), kind="graph",
-        alt="Four boxes for pH 6, 5, 4 and 3 with 1, 10, 100 and 1,000 dots. An arrow with times ten leads from each box to the next.")
+        alt="Four boxes for pH 6, 5, 4 and 3 with 1, 10, 100 and 1000 dots. An arrow with times ten leads from each box to the next.")
 def times_or_plus(c):
     side = 3.2
     for i, (p, n) in enumerate(ROWS):

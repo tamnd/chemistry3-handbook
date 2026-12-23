@@ -7,4 +7,4 @@ year: 1963
 url: https://nvlpubs.nist.gov/nistpubs/Legacy/HB/nbshandbook91.pdf
 accessed: 2026-12-23
 open: true
-note: NBS Handbook 91. Chapter 17 is on the treatment of outliers, and Table A-14 has the limits of the criterion of Dixon.
+note: NBS Handbook 91. Chapter 17 is on the treatment of outliers, and Table A-14 has the limits of the criterion of Dixon. Table A-1 has the area under the bell curve and Table A-4 the factors of Student.

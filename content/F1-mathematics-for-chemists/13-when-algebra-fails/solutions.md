@@ -106,7 +106,7 @@ The line of 3 minutes. It should be 0.512, 0.434, 0.054. What went to C was not 
 :::
 
 ::: solution exr:num-wrong-line
-Add up each line. The sums are 1, 1, 1, 1.034 and 1.034. The line of 3 minutes is wrong. In this step C got 0.034 from B, and nobody took it out of B. The line should be 0.512, 0.434 and 0.054.
+Add up each line. The sums are 1, 1, 1, 1.034 and 1.035 (the last digit is rounding). The line of 3 minutes is wrong. In this step C got 0.034 from B, and nobody took it out of B. The line should be 0.512, 0.434 and 0.054.
 
 The next line was computed from the wrong one. The step itself is done correctly, since the sum did not change any more, but B and C are too large. One fault travels through all the lines after it, so look for the *first* line where the sum breaks.
 :::
@@ -255,7 +255,7 @@ The next term of the series is $-x^3/6$. An amount that is wrong by a small piec
 2. A piece that is made in one step shrinks in all the later ones, as the substance does. At the end each step has therefore added about $\frac{1}{6}x^3\,\mathrm{e}^{-kt}$. With $N$ steps and $x = kt/N$ the sum is
 $$ N \cdot \frac{1}{6}\left(\frac{kt}{N}\right)^3 \mathrm{e}^{-kt} = \frac{(kt)^3}{6N^2}\,\mathrm{e}^{-kt}. $$
 $N$ stands squared below the line. Twice as many steps make a quarter of the error.
-3. With $kt = 0.9$ the formula is $0.0494/N^2$. For 5, 10 and 20 steps it gives 0.001 98, 0.000 49 and 0.000 123. The true errors are larger by 15, 8 and 4 percent. The estimate gets better as the step gets shorter, which is what "about, for a small $x$" promises.
+3. With $kt = 0.9$ the formula is $0.0494/N^2$. For 5, 10 and 20 steps it gives 0.001 98, 0.000 49 and 0.000 123. The true errors are larger by about 15, 7 and 3.5 percent. The estimate gets better as the step gets shorter, which is what "about, for a small $x$" promises.
 4. With the true end the method takes away too much, because the curve of the rate hangs below the slanted line. The area between them is about $x^3/12$. But the trial of Heun lands at $1 - x$ and not at $\mathrm{e}^{-x}$, so it lands too low, by about $\frac{1}{2}x^2$. The second rate is too small by this, the mean of the two by half of it, and the loss in the step by $\frac{1}{4}x^3$. Together that is $\frac{1}{12}x^3 - \frac{1}{4}x^3 = -\frac{1}{6}x^3$. The loss is too small, and too much is left, exactly as in part 1.
 :::
 

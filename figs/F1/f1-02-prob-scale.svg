@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="127.15pt" viewBox="0 0 365.4 127.15">
 <!-- figure f1-02-prob-scale from figs/F1/f1-02-prob-scale.py, function prob_scale; fig:lgs-prob-scale -->
-<metadata id="m3-figure">{"name": "f1-02-prob-scale", "source": "figs/F1/f1-02-prob-scale.py", "function": "prob_scale", "labels": ["fig:lgs-prob-scale"], "sha256": "2ef34d61a11d5e3c90948e5e2ea6837a45150293c17e00a063daff9d6e01f10b", "kind": "graph", "alt": "Three axes with 1, 10 and 100 at equal distances. On axis A the short marks between the powers crowd together towards 10 and towards 100. On axis B the short marks are at equal distances. Axis C has only the marks 1, 3, 10, 30 and 100."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-prob-scale", "source": "figs/F1/f1-02-prob-scale.py", "function": "prob_scale", "labels": ["fig:lgs-prob-scale"], "sha256": "23ab692121f4c769dca8f3fc7f9cf13a95285e8a6d874d6f10f5a6385da7f09b", "kind": "graph", "alt": "Three axes with 1, 10 and 100 at equal distances. On axis A the short marks between the powers crowd together towards 10 and towards 100. On axis B the short marks are at equal distances. Axis C has only the marks 1, 3, 10, 30 and 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

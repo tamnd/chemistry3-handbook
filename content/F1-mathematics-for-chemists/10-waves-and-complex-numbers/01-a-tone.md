@@ -57,7 +57,7 @@ One swing takes $1/\nu = \qty{1.42e-14}{s}$, or 14.2 fs. A femtosecond, fs, is \
 @fig:wav-ladder puts such swings on one scale. Between the hum and the vibration lie eleven powers of ten. No single instrument covers them all, but the mathematics of this chapter does not care. A tone is a tone.
 
 ::: figure fig:wav-ladder {fig=f1-10-ladder width=1}
-Six things that swing, on a scale on which each step is a factor of 1,000. Below the line stand the frequency and the time for one swing.
+Six things that swing, on a scale on which each step is a factor of 1000. Below the line stand the frequency and the time for one swing.
 :::
 
 ## Two tones at once {#sec:wav-two-tones}
@@ -83,7 +83,7 @@ With two equal amplitudes the sum can even be nothing. Two loudspeakers can play
 
 What if the two frequencies differ a little? Then the tones cannot stay in step. @fig:wav-two-tones-beat starts with both on a crest. The faster one gains a little in each swing. After some time it is half a swing ahead, and the two cancel. After the same time again it is a whole swing ahead, and they are back in step.
 
-::: figure fig:wav-two-tones-beat {fig=f1-10-two-tones-beat width=1}
+::: figure fig:wav-two-tones-beat {fig=f1-10-two-tones-beat width=1 interactive=beat-of-two}
 Two tones of 10 Hz and 11 Hz, and their sum. In one second the faster one makes one swing more. So the sum is strong once in each second.
 :::
 
@@ -106,9 +106,9 @@ The formula holds for any two tones, but you do not always see a beat. The sum m
 ::: example ex:wav-beat (Which tones of the hum beat?)
 Each of the two tones of ethanol is itself a small group of lines. From the lines in the database, the neighbours inside a group are 7.1 Hz apart [@bmse000297]. Their beat comes once in
 $$ \frac{1}{\qty{7.1}{Hz}} = \qty{0.141}{s}. $$
-In this time a tone of 1,410 Hz makes 199 swings, so there is plenty that can swell and shrink.
+In this time a tone of 1410 Hz makes 199 swings, so there is plenty that can swell and shrink.
 
-Do the two groups beat with each other too? They lie at 422 and 1,410 Hz, 988 Hz apart, and are in step once in 1.01 ms. In this time the slower tone makes less than half a swing. Nothing can swell in so short a time. Look at @fig:wav-hum (b). In 20 ms you count 28 crests, which belong to the fast tone. They ride on a slower wave that goes up and down about 8 times. You see two tones there, and no beat.
+Do the two groups beat with each other too? They lie at 422 and 1410 Hz, 988 Hz apart, and are in step once in 1.01 ms. In this time the slower tone makes less than half a swing. Nothing can swell in so short a time. Look at @fig:wav-hum (b). In 20 ms you count 28 crests, which belong to the fast tone. They ride on a slower wave that goes up and down about 8 times. You see two tones there, and no beat.
 :::
 
 Can you see the beat of the neighbours? @fig:wav-beads shows the first 0.8 s of the hum. It looks like beads on a string, and the thin places are 0.141 s apart. A ruler on this picture gives you the distance of two lines in the spectrum, before anybody has computed a spectrum.

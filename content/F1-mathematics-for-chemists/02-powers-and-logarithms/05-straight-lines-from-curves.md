@@ -37,7 +37,7 @@ $$ \ln N = \ln N_0 - kt. $$ {#eq:lgs-line}
 
 A straight line has the form $y = b + mx$. Here $y$ is $\ln N$, $x$ is the time, and the slope $m$ is $-k$. In our table $\ln N$ falls from $\ln 100 = 4.605$ to $\ln 10 = 2.303$ in 10 hours. So $k = 2.303/(\qty{10}{h}) = \qty{0.2303}{1/h}$, and the half-life is $0.6931/0.2303 = 3.01$ hours.
 
-But a logarithm takes a pure number, and $N$ has a unit. So $\ln N$ is a short way to write $\ln (N/\qty{1}{mg})$. With grams in place of milligrams every number in the row is smaller by $\ln 1{,}000 = 6.9$. The whole line moves down, and its slope stays as it was. The half-life does not care about your unit.
+But a logarithm takes a pure number, and $N$ has a unit. So $\ln N$ is a short way to write $\ln (N/\qty{1}{mg})$. With grams in place of milligrams every number in the row is smaller by $\ln 1000 = 6.9$. The whole line moves down, and its slope stays as it was. The half-life does not care about your unit.
 
 ::: pitfall pit:lgs-paper (The low points shout)
 Suppose that a balance is wrong by 1 mg. At 100 mg you do not see it: $\ln 101 - \ln 100 = 0.01$. At 2 mg the same error can make 3 mg, and $\ln 3 - \ln 2 = 0.41$. On this paper the last points of a decay jump up and down, although nobody measured them with less care (@fig:lgs-low-points). A line that treats all points alike lets the worst ones pull it. And a reading of zero has no place on the paper at all. No power of ten is zero.
@@ -95,8 +95,8 @@ Wet clothes dry faster on a warm day. In warm water more molecules have enough e
 
 | Temperature, °C | 20 | 25 | 40 | 60 | 80 | 100 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Vapour pressure $p$, Pa | 2,339 | 3,170 | 7,385 | 19,947 | 47,416 | 101,418 |
-| $1{,}000\,\mathrm{K}/T$ | 3.4112 | 3.3540 | 3.1934 | 3.0017 | 2.8317 | 2.6799 |
+| Vapour pressure $p$, Pa | 2339 | 3170 | 7385 | 19,947 | 47,416 | 101,418 |
+| $1000\,\mathrm{K}/T$ | 3.4112 | 3.3540 | 3.1934 | 3.0017 | 2.8317 | 2.6799 |
 | $\ln (p/\mathrm{Pa})$ | 7.7575 | 8.0615 | 8.9072 | 9.9008 | 10.7667 | 11.5270 |
 
 From 20 to 100 °C the pressure grows 43 times. Volume P3 derives the law for it, and here we take it on trust. It is the third one of our three:
@@ -111,7 +111,7 @@ Here $\Delta_\mathrm{vap}H$ is the heat that you must bring in to turn one mole 
 Plot the last row against the row above it (@fig:lgs-vapour-line). The six points look like a straight line. First take the slope from the two ends:
 $$ \frac{11.5270 - 7.7575}{(2.6799 - 3.4112) \times 10^{-3}\,\mathrm{1/K}} = \qty{-5155}{K}. $$
 
-The best line through all six points has the slope $-5{,}160$ K. It must be equal to $-\Delta_\mathrm{vap}H/R$. So
+The best line through all six points has the slope $-5160$ K. It must be equal to $-\Delta_\mathrm{vap}H/R$. So
 $$ \Delta_\mathrm{vap}H = \qty{5160}{K} \times \const[5]{R} = \qty{42.9}{kJ/mol}. $$
 
 One mole is 18 g, a tablespoon of water. We found the energy with a thermometer and a pressure gauge, and nobody measured any heat.

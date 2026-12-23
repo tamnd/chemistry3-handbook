@@ -10,10 +10,6 @@ A switch turns a voltage from $+1$ to $-1$ and back, with nothing between. The c
 
 $$ \frac{4}{\pi}\left(\sin\theta + \frac{1}{3}\sin 3\theta + \frac{1}{5}\sin 5\theta + \frac{1}{7}\sin 7\theta + \dots\right). $$ {#eq:wav-square}
 
-::: figure fig:wav-square-from-sines {fig=f1-10-square-from-sines width=1}
-A square wave (pale) and the sum of the first 1, 2, 4 and 50 of its sines.
-:::
-
 ::: example ex:wav-square (Four sines and a roof)
 How good is the sum in the middle of the roof, at $\theta = \pi/2$? There $\sin\theta = 1$, $\sin 3\theta = -1$, $\sin 5\theta = 1$ and $\sin 7\theta = -1$. The four heights are $4/\pi = 1.273$, then 0.424, 0.255 and 0.182. So the sum goes
 $$ 1.273, \qquad 1.273 - 0.424 = 0.849, \qquad 0.849 + 0.255 = 1.103, \qquad 1.103 - 0.182 = 0.922. $$
@@ -21,6 +17,10 @@ $$ 1.273, \qquad 1.273 - 0.424 = 0.849, \qquad 0.849 + 0.255 = 1.103, \qquad 1.1
 :::
 
 So there are two ways to tell a friend about this curve. You can send the curve. Or you can send a short list: so much of the first tone, so much of the third, so much of the fifth. @fig:wav-tone-bars draws the list as bars. A list of tones with their amplitudes is called a [spectrum]{.idx}.
+
+::: figure fig:wav-square-from-sines {fig=f1-10-square-from-sines width=1}
+A square wave (pale) and the sum of the first 1, 2, 4 and 50 of its sines.
+:::
 
 ::: figure fig:wav-tone-bars {fig=f1-10-tone-bars width=0.8}
 The spectrum of the square wave. Each bar stands at the number of swings in one period, and its height is the amplitude of this tone. The even places are empty.
@@ -44,10 +44,6 @@ An arrow that stands still is another matter. The mean of its places is the arro
 
 So here is the trick. You suspect that a certain tone is in the sum. Do what the friend beside the merry-go-round does: run along with it. We know how from @eq:wav-carrier. Multiply the whole signal by $\mathrm{e}^{-\mathrm{i}2\pi\nu t}$, with the frequency $\nu$ that you suspect. If the tone is there, its arrow now stands still. All the others still turn, only at other paces. Then take the mean over a long time. The others go to zero, and what is left is the arrow you were looking for, with its amplitude and its phase. @fig:wav-sieve shows the three steps for the right frequency and for a wrong one: the signal, the signal times a turning arrow, and the mean.
 
-::: figure fig:wav-sieve {fig=f1-10-sieve width=1}
-A signal of one tone, 3 Hz with the amplitude 2, goes through the sieve twice. Upper row: run along at 3 Hz, and the arrow stands still at 2. Lower row: run along at 5 Hz, and the arrow still turns. Its mean over the second is zero.
-:::
-
 How long is a "long time"? The next lines tell us.
 
 ::: derivation der:wav-orthogonal (How well the others go away) {lean="none: the integral of a complex exponential, which the library Mathlib has"}
@@ -58,6 +54,10 @@ We used that the slope of $\mathrm{e}^{\mathrm{i}2\pi\delta t}$ is $\mathrm{i}2\
 If $\delta t_\mathrm{r}$ is a whole number such as 1 or 2, the arrow has made full turns. Then the power is 1, and the mean is exactly zero.
 
 If not, look above the bar of the fraction. There stands the way from one point of the circle to another, so its length is at most 2. The mean is therefore not longer than $1/(\pi\,|\delta|\,t_\mathrm{r})$.
+:::
+
+::: figure fig:wav-sieve {fig=f1-10-sieve width=1}
+A signal of one tone, 3 Hz with the amplitude 2, goes through the sieve twice. Upper row: run along at 3 Hz, and the arrow stands still at 2. Lower row: run along at 5 Hz, and the arrow still turns. Its mean over the second is zero.
 :::
 
 Two things follow. If all tones fit into the time with whole numbers of swings, one period is enough, and the sieve is perfect. The square wave is of this kind. For any other sum of tones you need patience: to push a neighbour that is 1 Hz away below 1 percent, the last formula asks for 32 s. Tones that lie closer together need more time. That is the first sign of a law that @sec:points-in-time makes exact.
@@ -74,7 +74,7 @@ What would a pure $\sin\theta$ with the amplitude 1 give? The mean of $\sin^2\th
 
 @fig:wav-wound-up shows the sieve from the side of the arrows. The signal has two tones: 3 Hz with the amplitude 2, and 5 Hz with the amplitude 1. It lasts 1 s. The curve is the way of the tip, as someone sees it who runs along at 3, at 4 or at 5 turns in a second.
 
-::: figure fig:wav-wound-up {fig=f1-10-wound-up width=1}
+::: figure fig:wav-wound-up {fig=f1-10-wound-up width=1 interactive=run-along}
 The same signal, seen by three runners. The tones have 3 Hz and 5 Hz with the amplitudes 2 and 1. The cross is the mean of all the places. At 3 Hz it lies at 2, at 5 Hz at 1, and at 4 Hz in the centre.
 :::
 

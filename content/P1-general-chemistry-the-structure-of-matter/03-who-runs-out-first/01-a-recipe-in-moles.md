@@ -16,7 +16,7 @@ A recipe can be made larger. Let the reaction run a dozen times, and each number
 | --- | --- | --- | --- |
 | once | 2 | 1 | 2 |
 | a dozen times | 24 | 12 | 24 |
-| a million times | 2 000 000 | 1 000 000 | 2 000 000 |
+| a million times | 2,000,000 | 1,000,000 | 2,000,000 |
 | $6.022\times10^{23}$ times | \qty{2}{mol} | \qty{1}{mol} | \qty{2}{mol} |
 
 So you may read the equation in two ways, and both are true. Two *molecules* and one *molecule* make two *molecules*. Two *moles* and one *mole* make two *moles*.

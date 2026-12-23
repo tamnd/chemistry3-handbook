@@ -165,7 +165,7 @@ About 65 kg and 36 m³, a little more than one room.
 :::
 
 ::: solution exr:eqp-car
-$4 \times 7 = 28$ L of petrol are 21 kg. Each kilogram gives 3.1 kg of $\ce{CO2}$ (@ex:eqp-petrol), so 65 kg. That is as much as a grown person. In moles it is $65\,000/44 = 1500$ mol, and $1500 \times 24.8$ L is about 36 m³.
+$4 \times 7 = 28$ L of petrol are 21 kg. Each kilogram gives 3.1 kg of $\ce{CO2}$ (@ex:eqp-petrol), so 65 kg. That is as much as a grown person. In moles it is $65{,}000/44 = 1500$ mol, and $1500 \times 24.8$ L is about 36 m³.
 :::
 
 ::: answer exr:eqp-two-fuels
@@ -173,7 +173,7 @@ $4 \times 7 = 28$ L of petrol are 21 kg. Each kilogram gives 3.1 kg of $\ce{CO2}
 :::
 
 ::: solution exr:eqp-two-fuels
-One kilogram of $\ce{CO2}$ is 22.72 mol. Ethanol gives two for each molecule: 11.36 mol, which is 0.523 kg, and $11.36 \times 1367 = 15\,500$ kJ. Octane gives eight: 2.840 mol, which is 0.324 kg, and $2.840 \times 5471 = 15\,500$ kJ.
+One kilogram of $\ce{CO2}$ is 22.72 mol. Ethanol gives two for each molecule: 11.36 mol, which is 0.523 kg, and $11.36 \times 1367 = 15{,}500$ kJ. Octane gives eight: 2.840 mol, which is 0.324 kg, and $2.840 \times 5471 = 15{,}500$ kJ.
 
 So a kilogram of ethanol does make less $\ce{CO2}$ than a kilogram of octane. It makes less heat too, and you need more of it for the same way. For the same heat the two are equal, to better than one part in a hundred. The bars show why you need more grams of ethanol: it brings a part of the oxygen itself.
 

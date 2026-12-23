@@ -13,7 +13,7 @@ COLOURS = "real"
             "carbon moves 2.67 times as far as each oxygen, in the opposite direction.")
 def co2_modes(*cs):
     for c, moves, colour, words in zip(cs, ((-0.36, 0, 0.36), (-0.105, -0.105 * CARBON, -0.105)), (KEEP, OTHER),
-                                       (f"symmetric: {SYM:,} cm⁻¹", f"antisymmetric: {ANTI:,} cm⁻¹"), strict=True):
+                                       (f"symmetric: {SYM} cm⁻¹", f"antisymmetric: {ANTI} cm⁻¹"), strict=True):
         c.fixed = 1.0
         for x in (-1.45, 0, 1.45):
             c.path([(x, -0.5), (x, 2.75)], color="light", width=0.8, dash="dashed")

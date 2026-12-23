@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.03pt" height="86.94pt" viewBox="0 0 371.03 86.94">
 <!-- figure f3-06-right-angle from figs/F3/f3-06-right-angle.py, function right_angle; fig:prp-right-angle -->
-<metadata id="m3-figure">{"name": "f3-06-right-angle", "source": "figs/F3/f3-06-right-angle.py", "function": "right_angle", "labels": ["fig:prp-right-angle"], "sha256": "75f45b6a507f857c62d2870c9f31e1553fac1ffd5b9624aec34a3916e9f3939c", "kind": "graph", "alt": "Three pictures of a side of 4 and a side of 3 that starts at its end. With a square corner the distance from start to end is 5. In one straight line it is 7. Folded back it is 1."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-right-angle", "source": "figs/F3/f3-06-right-angle.py", "function": "right_angle", "labels": ["fig:prp-right-angle"], "sha256": "240e2dbc5cee51aa84a1a82a5aa8be744360a9c63003da4104576b6d707ed915", "kind": "graph", "alt": "Three pictures of a side of 4 and a side of 3 that starts at its end. With a square corner the distance from start to end is 5. In one straight line it is 7. Folded back it is 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

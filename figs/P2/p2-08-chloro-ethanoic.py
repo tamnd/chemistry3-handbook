@@ -12,7 +12,7 @@ ROWS = (("ethanoic-acid", PKA["CH3COOH"]), ("chloroethanoic-acid", PKA["CH2ClCOO
 @figure("p2-08-chloro-ethanoic", size=(FULL, 1.7), kind="structure",
         alt="Four structural formulas in a row. Ethanoic acid with a CH3 group has pKa 4.76. With one Cl atom in place "
             "of one H atom it has 2.87, with two 1.35 and with three 0.51. The "
-            "acid constant is 78, 2,600 and 18,000 times larger than that of ethanoic acid.")
+            "acid constant is 78, 2600 and 18,000 times larger than that of ethanoic acid.")
 def chloro_ethanoic(c):
     c.fixed = 1.0
     for k, (name, pk) in enumerate(ROWS):
@@ -24,7 +24,7 @@ def chloro_ethanoic(c):
         x = (d.box[0] + d.box[2]) / 2
         c.label((x, -1.95), f"\\mathrm{{p}}K_\\mathrm{{a}} = {pk:.2f}", pos="center")
         times = 10 ** (PKA["CH3COOH"] - pk)
-        words = {0: "1", 1: "78", 2: "2,600", 3: "18,000"}[k]
+        words = {0: "1", 1: "78", 2: "2600", 3: "18,000"}[k]
         assert abs(times / float(words.replace(",", "")) - 1) < 0.02
         if k:
             c.text((x, -2.45), words + " times stronger", pos="center", tick=True)

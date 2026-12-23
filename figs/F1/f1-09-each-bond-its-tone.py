@@ -9,8 +9,8 @@ COLOURS = "real"
 
 @figure("f1-09-each-bond-its-tone", size=(FULL, 2.5), panels=2, kind="drawing",
         alt="Left, the idea: two carbon dioxide molecules, in the first only the left bond is marked, in the second only the right one, each "
-            "with a question mark instead of a number. Right, the molecule: three motions of all its atoms, both bonds together at 1,333, "
-            "one long and one short at 2,349, and the bend at 667 reciprocal centimetres.")
+            "with a question mark instead of a number. Right, the molecule: three motions of all its atoms, both bonds together at 1333, "
+            "one long and one short at 2349, and the bend at 667 reciprocal centimetres.")
 def each_bond(*cs):
     a, b = cs
     a.fixed = b.fixed = 1.0
@@ -28,7 +28,7 @@ def each_bond(*cs):
         for x, v in zip((-1.45, 0, 1.45), moves, strict=True):
             if v:
                 b.arrow((x - 0.25 * v, y + 0.44), (x + 0.25 * v, y + 0.44), color=KEEP if n == SYM else OTHER, width=1.4)
-        b.text((2.0, y), f"{n:,}", pos="right", gap=0, color=KEEP if n == SYM else OTHER)
+        b.text((2.0, y), str(n), pos="right", gap=0, color=KEEP if n == SYM else OTHER)
     for x in (-0.72, 0.72):
         for dy in (-0.06, 0.06):
             b.path([(x - 0.44, dy - 0.1), (x + 0.44, dy - 0.1)], color="ink", width=1.0)

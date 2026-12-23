@@ -9,14 +9,14 @@ from chb.figlib import FULL, figure
 
 # m/s. Sound: US Standard Atmosphere 1976, Table III, sea level. The way out: NASA, Earth Fact Sheet, 11.186 km/s.
 WALK, CAR, SOUND, OUT = 5 / 3.6, 100 / 3.6, 340.29, 11186.0
-ABOVE = ((WALK, "a walker", "1.4"), (CAR, "a car", "28"), (SOUND, "sound in air", "340"), (OUT, "out into space", "11 200"))
+ABOVE = ((WALK, "a walker", "1.4"), (CAR, "a car", "28"), (SOUND, "sound in air", "340"), (OUT, "out into space", "11,200"))
 BELOW = (("CO2", r"$\mathrm{CO_2}$"), ("N2", r"$\mathrm{N_2}$"), ("He", "He"), ("H2", r"$\mathrm{H_2}$"))
 assert round(WALK, 1) == 1.4 and round(CAR) == 28
 
 
 @figure("p1-13-ladder-of-speeds", size=(FULL, 1.75), kind="graph",
-        alt="A ruler of speeds from 1 to 20 000 metres per second, on which each long mark is ten times the last. Above "
-            "it: a walker at 1.4, a car at 28, sound in air at 340, and the speed that leaves the Earth at 11 200. "
+        alt="A ruler of speeds from 1 to 20,000 metres per second, on which each long mark is ten times the last. Above "
+            "it: a walker at 1.4, a car at 28, sound in air at 340, and the speed that leaves the Earth at 11,200. "
             "Below it the molecules at 25 degrees Celsius: carbon dioxide 411, nitrogen 515, helium 1363 and hydrogen 1921.")
 def ladder_of_speeds(c):
     x = lambda v: 5.6 * math.log10(v)
@@ -25,7 +25,7 @@ def ladder_of_speeds(c):
         for m in range(1, 10):
             if m * 10 ** k <= 20000:
                 c.segment((x(m * 10 ** k), 0), (x(m * 10 ** k), 0.55 if m == 1 else 0.28), width=0.9 if m == 1 else 0.5)
-        c.text((x(10 ** k), -0.62), ("1", "10", "100", "1000", "10 000")[k], size="footnotesize")
+        c.text((x(10 ** k), -0.62), ("1", "10", "100", "1000", "10,000")[k], size="footnotesize")
     c.text((x(20000) + 0.35, 0), "m/s", pos="right")
     for v, name, words in ABOVE:
         c.arrow((x(v), 1.75), (x(v), 0.65), color=MARK, width=1.1)

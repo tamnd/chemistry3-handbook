@@ -171,7 +171,7 @@ About $2 \times 10^{28}$ electrons, of which $8 \times 10^{27}$ are in shared pa
 :::
 
 ::: solution exr:lew-electrons-in-you
-60 kg of water are $60\,000/18 = 3300$ mol of molecules. One molecule has $8 + 1 + 1 = 10$ electrons, so there are 33 000 mol of electrons, or $2.0 \times 10^{28}$. Of the ten electrons in a molecule four are in the two bonds, so 40 percent: $8 \times 10^{27}$. The mass is $2.0 \times 10^{28} \times \const[3]{m_e} = 0.018$ kg.
+60 kg of water are $60{,}000/18 = 3300$ mol of molecules. One molecule has $8 + 1 + 1 = 10$ electrons, so there are 33,000 mol of electrons, or $2.0 \times 10^{28}$. Of the ten electrons in a molecule four are in the two bonds, so 40 percent: $8 \times 10^{27}$. The mass is $2.0 \times 10^{28} \times \const[3]{m_e} = 0.018$ kg.
 
 A real body has fat, protein and bone too. In most light atoms there is one electron for two units of mass, and in hydrogen one for one, so the number changes by less than 10 percent. All the bonds that hold you together are made by less than 10 g of electrons.
 :::

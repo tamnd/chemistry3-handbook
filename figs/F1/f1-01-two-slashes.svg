@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.27pt" height="101.78pt" viewBox="0 0 381.27 101.78">
 <!-- figure f1-01-two-slashes from figs/F1/f1-01-two-slashes.py, function two_slashes; fig:uni-two-slashes -->
-<metadata id="m3-figure">{"name": "f1-01-two-slashes", "source": "figs/F1/f1-01-two-slashes.py", "function": "two_slashes", "labels": ["fig:uni-two-slashes"], "sha256": "14806ad451131a706b0323c03b7e258cd12d0ddc0dae2553a7acba504a5b6a51", "kind": "drawing", "alt": "Two panels. In the first the keys are 100000 divided by 8.314 times 298.15. The fraction has 298.15 on top, and the result is 3585920. In the second the product 8.314 times 298.15 is in parentheses. It stands below the line, and the result is 40.3."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-two-slashes", "source": "figs/F1/f1-01-two-slashes.py", "function": "two_slashes", "labels": ["fig:uni-two-slashes"], "sha256": "93e446037e4a3f13395d1924dc0ec312aeaad4373ee89c4bc416520dca7c3eaa", "kind": "drawing", "alt": "Two panels. In the first the keys are 100000 divided by 8.314 times 298.15. The fraction has 298.15 on top, and the result is 3,586,000. In the second the product 8.314 times 298.15 is in parentheses. It stands below the line, and the result is 40.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
