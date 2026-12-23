@@ -56,7 +56,7 @@ Numbers 3 and 6 were typed wrong: 57-05-1 should be 57-50-1, and 471-43-1 should
 :::
 
 ::: answer exr:dbs-read-status
-200 read, 301 ask at the new address, 404 stop, 429 wait and ask again, 500 stop for today. For the salt on its shelf the 404 means nothing.
+200 read, 301 stop and correct the list, 404 stop, 429 wait and ask again, 500 stop for today. For the salt on its shelf the 404 means nothing.
 :::
 
 ::: solution exr:dbs-read-status

@@ -134,8 +134,9 @@ func TestRulesOfAPlace(t *testing.T) {
 		{404, "none", "", 3, ""}, // no page of rules: all is open
 		{200, "User-agent: *\nDisallow: /", "", 1, "close this address"},
 		{200, "User-agent: ask-test\nDisallow: /r", "", 1, "close this address"},
-		{503, "busy", "", 2, "cannot read the rules"},
+		{503, "busy", "", 1, "cannot read the rules"},
 		{200, "User-agent: *\nDisallow:", "", 3, ""},
+		{200, "User-agent: *\nDisallow: /record/1?all=", "", 3, ""},
 	}
 	for _, c := range cases {
 		n, name := 0, ""
@@ -163,6 +164,15 @@ func TestRulesOfAPlace(t *testing.T) {
 		if name != "ask-test/1.0" {
 			t.Errorf("the server saw the name %q", name)
 		}
+	}
+}
+
+func TestRulesForWhatStandsBehindTheQuestionMark(t *testing.T) {
+	a, _ := asker(t)
+	a.rules["http://127.0.0.1:1"] = "User-agent: *\nDisallow: /search?q="
+	_, err := a.Get("http://127.0.0.1:1/search?q=water")
+	if err == nil || !strings.Contains(err.Error(), "close this address") || a.Asked != 0 {
+		t.Errorf("%d questions, %v", a.Asked, err)
 	}
 }
 
@@ -208,6 +218,16 @@ func TestClosed(t *testing.T) {
 	}
 	if Closed("", "ask-lab", "/x") {
 		t.Error("a page with no line closes nothing")
+	}
+	ours := "User-agent: *\nAllow: /record/\n\nUser-agent: ask-lab\nDisallow: /\n"
+	if !Closed(ours, "ask-lab/1.0", "/record/water") {
+		t.Error("the group with our own name counts, and not the group with the star")
+	}
+	if !Closed("User-agent: *\nDisallow: *", "ask-lab/1.0", "/record/water") {
+		t.Error("a star at the beginning closes everything")
+	}
+	if Closed("User-agent: *\nDisallow:", "ask-lab/1.0", "/record/water") {
+		t.Error("an empty rule closes nothing")
 	}
 }
 

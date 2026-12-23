@@ -44,21 +44,22 @@ Many places have a page of rules for programs. It always has the same address: t
 The page of rules of our practice server. The first group is for every program. The second group is for one program with a name, and it closes the whole place for it.
 :::
 
-The page has groups. A group begins with a name, and a star means everybody. Below it stand the paths that are closed. `Disallow: /drafts/` closes everything that begins with `/drafts/`. If a path fits two lines, the longer one counts: `/drafts/old/` is open again. The line about the pause, `Crawl-delay`, is not in the standard. Some places write it all the same, and we obey it.
+The page has groups. A group begins with a name, and a star means everybody. If a page has a group with your own name, only that group counts for you, and not the star. Below the name stand the paths that are closed. `Disallow: /drafts/` closes everything that begins with `/drafts/`. If a path fits two lines, the longer one counts: `/drafts/old/` is open again. The line about the pause, `Crawl-delay`, is not in the standard. Some places write it all the same, and we obey it.
 
-It takes a short function to read this. The helper `cutRule`, not shown, cuts a line at its colon.
+It takes a short function to read this. Two helpers are not shown. `cutRule` cuts a line at its colon, and `group` says which group is for us: our own name if the page has it, else the star.
 
 ```go file=examples/F5/ask/rules.go region=closed
 // Closed says whether a page of rules closes a path for the program with this name.
 // Of all beginnings that fit the path, the longest one counts.
 func Closed(rules, name, path string) bool {
+    whose := group(rules, name)
     forUs, names, closed, longest := false, false, false, 0
     for _, line := range strings.Split(rules, "\n") {
         word, rest := cutRule(line)
         switch word {
         case "user-agent":
             forUs = names && forUs // a new group begins after other lines
-            forUs = forUs || rest == "*" || isName(rest, name)
+            forUs = forUs || strings.EqualFold(rest, whose)
         case "allow", "disallow":
             if forUs && strings.HasPrefix(path, rest) && len(rest) > longest {
                 closed, longest = word == "disallow", len(rest)
@@ -72,7 +73,7 @@ func Closed(rules, name, path string) bool {
 }
 ```
 
-Follow it with the path `/drafts/water` and the name `ask-lab/1.0`. The first group has a star, so `forUs` becomes true. The path begins with `/drafts/`, so `closed` becomes true and `longest` 8. The path does not begin with `/drafts/old/`, so nothing changes. The second group has another name, and `forUs` is false again. The answer is: closed.
+Follow it with the path `/drafts/water` and the name `ask-lab/1.0`. The page has no group with our name, so `whose` is the star. The first group has a star, so `forUs` becomes true. The path begins with `/drafts/`, so `closed` becomes true and `longest` 8. The path does not begin with `/drafts/old/`, so nothing changes. The second group has another name, and `forUs` is false again. The answer is: closed.
 
 These rules are no lock. A program that does not read them gets the page. They are a request, as the sign "please do not walk on the grass" is a request. We obey it, and there is a second reason besides good manners. Whoever closes a path often knows something that you do not: behind it are drafts, or half a million pages that all look alike, or a machine that is easily overloaded.
 

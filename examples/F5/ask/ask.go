@@ -21,6 +21,7 @@ type Asker struct {
 	Tell  func(string)  // is told when the program waits; may be nil
 
 	rules  map[string]string   // the page of rules of each place
+	unread map[string]error    // the places with a page of rules that we could not read
 	last   time.Time           // when the last answer came
 	sleep  func(time.Duration) // a test puts another one here
 	client http.Client
@@ -28,7 +29,7 @@ type Asker struct {
 
 // New gives an asker with an empty store, or with the store of the last time.
 func New(name, store string, pause time.Duration) (*Asker, error) {
-	a := Asker{Name: name, Pause: pause, Store: store, rules: map[string]string{}, sleep: time.Sleep}
+	a := Asker{Name: name, Pause: pause, Store: store, rules: map[string]string{}, unread: map[string]error{}, sleep: time.Sleep}
 	a.client.Timeout = 10 * time.Second
 	a.client.CheckRedirect = func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse }
 	return &a, os.MkdirAll(store, 0o755)

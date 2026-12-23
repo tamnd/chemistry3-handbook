@@ -25,7 +25,7 @@ You need a computer with Go and the folder `examples` of this book. No substance
 1. Start the server in the first window with `go run ./F5/cmd/12-server`. Look at its address. It must begin with `127.0.0.1`. The server is for this computer only, so do not change that.
 2. Read the page of rules in a browser: `http://127.0.0.1:8012/robots.txt`. Which folder is closed for you? How long must you wait between two questions?
 3. Write your own program for the list. Begin with the listing of @sec:dbs-two-programs and add one thing after the other: a round over the names, the three digits, the pause, the store. If you do not want to write one, start ours in the second window with `go run ./F5/cmd/12-ask`.
-4. Go to the first window and read the log. Each line has the time in seconds, the three digits, the path, and the name of the program that asked. Find the four places where the program waited, and say why it waited.
+4. Go to the first window and read the log. Each line has the time in seconds, the three digits, the path, and the name of the program that asked. Find the four kinds of waiting, and say why the program waited each time.
 5. Look at the records that came. Which of them does `Check` refuse? Test it with a pencil and the masses of Chapter 1.
 6. Start your program a second time. Count the new lines in the log. For which names did it ask again, and is that right?
 
@@ -95,7 +95,7 @@ the practice server listens at http://127.0.0.1:8012
  31.2 s  404  /record/vinegar     ask-lab/1.0
 ```
 
-- **Good records.** Three names of the list passed everything: water, salt and caffeine. The other seven did not, and each of them for a reason of its own.
+- **Good records.** Three names of the list passed everything: water, salt and caffeine. The other six did not, and each of them for a reason of its own.
 - **Questions.** The program counted 16, and the log has 16 lines. The first one is the page of rules. The closed address `/drafts/water` is not in the log, because the program never asked it.
 - **The four kinds of waiting.** One second after each answer, because the rules ask for it. Three seconds for caffeine, because the answer was slow. One and two seconds for sugar, and then the third question worked. One, two, four and eight for ice, and then the program gave up. The times in the log are a little longer than these pauses, for our computer had other work to do.
 - **The refusal of `Check`.** The record of sugar came with 200, in good JSON, with a good number and a source. But 324.297 is not the mass of $\ce{C12H22O11}$. Two digits changed places. The three digits of the answer cannot know that.

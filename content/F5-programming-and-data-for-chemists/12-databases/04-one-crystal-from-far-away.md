@@ -91,7 +91,7 @@ The cell of ice has a volume of 129.171 Å³ and holds four molecules of water. 
 
 *Divide.* $72.06 / 77.789 = \qty{0.926}{g/cm^3}$.
 
-*Compare.* Ice at 0 °C has 0.917 g/cm³ [@iapws2009]. The crystal was measured at −30 °C, and cold ice is a little denser. The two agree within 1 percent. And 0.926 is less than 1, so the crystal would float.
+*Compare.* Ice at 0 °C has 0.917 g/cm³ [@iapws2009]. The crystal was measured at −30 °C, and cold ice is a little denser. The two agree to about 1 percent. And 0.926 is less than 1, so the crystal would float.
 
 *What would a mistake look like?* If somebody had typed $Z$ = 2, we would get 0.463, which is only half of the ice that you know. With $Z$ = 8 it is 1.853, and this ice would go down like a stone. Nobody needs a table to see that.
 :::
@@ -106,7 +106,7 @@ The cell of ice with its four oxygen atoms. All four lie inside the box, two nea
 
 This test is strong for some mistakes and blind for others. It sees a wrong $Z$, a wrong edge, two digits that changed places in the volume. It does not see the temperature. And it does not see where the atoms sit. In this same file, one oxygen and one hydrogen are 1.001 Å apart, while the summary of the paper says 0.82 Å for the same bond. We noticed this when we worked with the same crystal in Volume F1. We do not know which of the two is a slip, or whether there is a good reason. The density is the same in both cases, because an atom that moves inside the box does not change the mass of the box.
 
-So a test that a record passes makes it better, but not perfect. Say what you tested. "The density of the cell agrees within 1 percent" is a good sentence. "The record is right" is not.
+So a test that a record passes makes it better, but not perfect. Say what you tested. "The density of the cell agrees to about 1 percent" is a good sentence. "The record is right" is not.
 
 ::: figure fig:dbs-check-cell {fig=f5-12-check-cell width=1}
 For question 2 of the check below. Three cells with the density that somebody measured on a balance. One of them does not fit.
