@@ -1,0 +1,48 @@
+# A1, chapter 11. Six glasses in equal steps between a lowest and a highest one, and a sample that is read once. The scatter is
+# 0.012, ten times the one of the example. The still picture is figs/A1/a1-11-place-the-points.py.
+inputs:
+  - key: lo
+    label: {en: "Lowest glass, mg/L", vi: "Cốc loãng nhất, mg/L"}
+    min: 0
+    max: 5
+    step: 0.5
+    start: 0
+  - key: hi
+    label: {en: "Highest glass, mg/L", vi: "Cốc đặc nhất, mg/L"}
+    min: 6
+    max: 12
+    step: 0.5
+    start: 10
+  - key: c
+    label: {en: "The sample, mg/L", vi: "Mẫu, mg/L"}
+    min: 0.5
+    max: 11
+    step: 0.1
+    start: 8
+readout:
+  - key: u
+    label: {en: "Bar to each side", vi: "Độ không đảm bảo về mỗi phía"}
+    unit: "mg/L"
+    digits: 2
+  - key: share
+    label: {en: "Bar in percent of the sample", vi: "Tính theo phần trăm của mẫu"}
+    unit: "%"
+    digits: 1
+say:
+  inside:
+    en: "The sample lies between the glasses. Here the bar is short."
+    vi: "Mẫu nằm giữa các cốc. Ở đây độ không đảm bảo nhỏ."
+  thin:
+    en: "The sample lies between the glasses, but it is thin. The bar is as long as before, and that is a large part of a small number."
+    vi: "Mẫu nằm giữa các cốc nhưng loãng. Độ không đảm bảo vẫn thế, nên là một phần lớn của một số nhỏ."
+  outside:
+    en: "The sample lies beyond the glasses. The bar grows, and nothing has shown that the line is still straight there."
+    vi: "Mẫu nằm ngoài các cốc. Độ không đảm bảo tăng, và chưa có gì cho thấy đường vẫn thẳng ở đó."
+# By hand: for glasses from 0 to 10 the mean is 5 and the sum of the squares is 70; 0.24 * sqrt(1 + 1/6 + 9/70) = 0.2731.
+checks:
+  - in: {lo: 0, hi: 10, c: 8}
+    out: {u: 0.27314046621786797, say: inside}
+  - in: {lo: 4, hi: 6, c: 8}
+    out: {u: 0.5023373937333923, say: outside}
+  - in: {lo: 0, hi: 10, c: 1}
+    out: {u: 0.2834884729327002, share: 28.34884729327002, say: thin}
