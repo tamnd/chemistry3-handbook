@@ -46,6 +46,12 @@ When the two partners meet, the two levels mix. One new level lies lower than bo
 
 This picture also tells you why two full places do not join. If both levels are full, there are four electrons. Two go down and two must go up, and nothing is gained. The rule from Section 4.1 and this one are the same rule, seen from two sides.
 
+Where are these two levels in space? Look at @fig:psh-pair-in-space. The full place of ammonia is on the side of nitrogen where no hydrogen atom sits. The empty place of chloromethane belongs to the bond between carbon and chlorine, and its largest part lies behind the carbon atom, on the side away from chlorine. So not every side is open to the pair. It comes from behind, between the three hydrogen atoms. Chapter 8 tells you what follows from this for the shape of the product.
+
+::: figure fig:psh-pair-in-space {fig=o1-04-pair-to-place-turn width=1 interactive=pair-to-place-turn}
+The full place at nitrogen and the empty place behind carbon, the dark ball. The atoms stand where measurements put them. The distance between the two molecules and the two drops are drawn by hand.
+:::
+
 ## One base, two places {#sec:psh-two-places}
 
 Take the hydroxide ion as the giver, with one of its three pairs. In @fig:psh-carbon-or-proton it meets ethanoic acid first and then chloromethane.
