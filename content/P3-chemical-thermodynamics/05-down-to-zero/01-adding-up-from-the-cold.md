@@ -64,7 +64,7 @@ The table has 168.49 at 300 K [@furukawa1951]. *We are 0.6 percent too high, wit
 :::
 
 ::: figure fig:low-strips {fig=p3-05-strips-and-table width=1}
-Ten strips and the true curve. Under each strip stands its area, and in the lowest row the sum so far. The third row has the values of the table at the right edge of each strip.
+Ten strips and the true curve. Under each strip you find its area, then the sum so far, and in the lowest row the value of the table at the right edge of the strip.
 :::
 
 Where does the error come from? Look at the first two strips in @fig:low-strips. They are too high, by 0.75 and by 0.43, because the curve bends strongly there. After that the errors are small, and some have the other sign. So a good measurement needs many points in the cold and may take larger steps in the warm. The three scientists knew it. Below 50 K their table has a line every 2 K, and above it every 5 K.

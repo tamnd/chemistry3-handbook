@@ -13,10 +13,10 @@ The **standard entropy** $S^\circ$ of a substance is the entropy of one mole of 
 Three things are worth a look. It is an $S$ and not a $\Delta S$, because the third law gives the start. The elements do *not* have zero. One mole of iron or of oxygen has been warmed like everything else. And if a crystal keeps a rest, the rest belongs to the number. So water has 69.95 J/(mol K), with the 3.4 of the ice inside.
 
 ::: figure fig:low-entropy-table {fig=p3-05-entropy-table width=1}
-Sixteen substances on one scale, in J/(mol K) at 25 °C. The gases stand together at the top. Values from [@cox1989; @robie1995; @furukawa1951].
+Sixteen substances on one scale, in J/(mol K) at 25 °C. The gases stand high, and helium, the lightest of the four, stands lowest among them. Values from [@cox1989; @robie1995; @furukawa1951].
 :::
 
-@fig:low-entropy-table sorts itself. The hard crystals are at the bottom, then come soft crystals and liquids, and the gases are at the top. The largest molecule of the solids, benzoic acid, reaches up to the gases with 15 atoms in each molecule. This is not a law, but it is a good first guess.
+@fig:low-entropy-table sorts itself. The hard crystals are at the bottom, then come soft crystals and liquids, and the gases are at the top. Only helium stands lower than its neighbours, and you see soon why. The largest molecule of the solids, benzoic acid, reaches up to the gases with 15 atoms in each molecule. This is not a law, but it is a good first guess.
 
 ## Heavy, soft and large {#sec:low-size}
 

@@ -6,7 +6,7 @@ The table of benzoic acid begins at 0 K. The measurements began at 13 K. The fir
 
 ## The corner that nobody measured {#sec:low-near-zero}
 
-First look at how much is at stake. At 13 K the table has 1.42 J/(mol K). At 25 °C it has 167.59. So the part that nobody measured is less than one percent of the whole. If it were wrong by a tenth, the last number would move by 0.14.
+First look at how much is at stake. At 13 K the table gives 1.40 J/(mol K). At 25 °C it has 167.59. So the part that nobody measured is less than one percent of the whole. If it were wrong by a tenth, the last number would move by 0.14.
 
 And here is the answer to the question of the first page. At 2 K the heat capacity is 0.0155 J/(mol K). At 25 °C it is 146.8. *That is nine thousand times as much.* A crystal at 2 K takes up nearly nothing, so there is nearly nothing to miss.
 

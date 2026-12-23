@@ -19,7 +19,7 @@ The gap in @fig:low-two-numbers is 3.4 J/(mol K). It is small, but it is more th
 You met the reason in P2, on a flat drawing. @fig:low-ice-3d has the real crystal. Turn it, and look at one oxygen atom. It has four neighbours, and a hydrogen atom sits on each line between two of them, nearer to one end. Two hydrogen atoms are near to your oxygen atom, and these are its own. Two are far, and they belong to neighbours. This holds for every oxygen atom, and yet it does not say *which* two are near.
 
 ::: figure fig:low-ice-3d {fig=p3-05-ice-rule-3d width=0.8 interactive=p3-ice-rule-3d}
-A piece of ice. The oxygen atoms are in perfect order, and the hydrogen atoms follow one rule: two near, two far. The pattern shown is one of very many. In the moving figure you turn the piece and pick another pattern.
+A piece of ice. The oxygen atoms are in perfect order, and the hydrogen atoms follow one rule: two near, two far. The oxygen atom in the middle and its own two hydrogen atoms have other colours. The pattern shown is one of very many. In the moving figure you turn the piece and pick another pattern.
 :::
 
 ::: example ex:low-ice-rest (The rest of ice)
