@@ -30,7 +30,7 @@ Taking a part out of a mixture with a liquid has a name: [extraction]{.idx}. The
 A grain of coffee powder is much larger than one room. When the bean is ground, the cut goes through some rooms and opens them. What lies in these open rooms is gone in seconds. The rest sits deeper, behind walls with small holes. A molecule from there must find its way through one room after another until it is outside (@fig:tea-in-a-grain).
 
 ::: figure fig:tea-in-a-grain {fig=e1-05-water-in-a-grain width=1}
-Water in a grain. The open rooms at the edge are empty after seconds. From the inner rooms the molecules come out slowly, each on a crooked way. The small dots stand for all that dissolves; the water is the pale ground.
+Water in a grain. The open rooms at the edge are empty after seconds. From the inner rooms the molecules come out slowly, each on a crooked way. The small dots stand for all that dissolves; the water is the pale background.
 :::
 
 Nobody pulls the molecule out. It is knocked about by the water around it and moves now here, now there. Inside the grain it is crowded and outside it is not, so more molecules leave than come back. This wandering is [diffusion]{.idx}. It is slow over long ways, and a long way is what a coarse grain has.
@@ -90,7 +90,7 @@ Four ways to make coffee. The grain size, the time and the way of the water belo
 - *Espresso.* Fine powder, little water, and a pump. Half a minute is enough.
 - *Cold brew.* Coarse powder in cold water. Here the clock does the work of the heat.
 
-Some people boil a powder as fine as dust in a small pot with a long handle. It gives all it can, and it sinks to the ground of the cup.
+Some people boil a powder as fine as dust in a small pot with a long handle. It gives all it can, and it sinks to the bottom of the cup.
 
 A tea bag is the same idea once more. Its leaves are broken small, and the bag is flat, so each piece has water near it.
 
@@ -99,7 +99,7 @@ A tea bag is the same idea once more. Its leaves are broken small, and the bag i
 @fig:tea-three-views puts three pictures of one cup side by side. The chemist looks at the first one and thinks of the second, and writes the third.
 
 ::: figure fig:tea-three-views {fig=e1-05-coffee-in-three-views width=1}
-A cup of coffee in three views: what you see, a few of its molecules among the water, and the formulas of two of them. The water molecules are left out in the middle, because there would be far too many.
+A cup of coffee in three views: what you see, a few of its molecules among the water, and the formulas of two of them: caffeine, and chlorogenic acid, one of the acids of coffee. The water molecules are left out in the middle, because there would be far too many.
 :::
 
 How many caffeine molecules is that? A cup of filter coffee has about 90 mg, and one mole of caffeine weighs \qty{194.19}{g}. A mole is a number, as a dozen is, and the number is about $6 \times 10^{23}$.

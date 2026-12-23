@@ -18,7 +18,7 @@ Calcium in the water is the subject of Chapter 1, with soap, and of Chapter 9, w
 
 ## Other books
 
-The paper on the yield of coffee has a short model that fits on one page, and everybody can read it [@liang2021]. The paper on the caffeine of shops has a table with all 13 kinds of shops and is free as well [@wierzejska2024]. For a day with caffeine the page of the European Food Safety Authority is the best start, because it says for whom each number holds [@efsacaffeine2015].
+The paper on the yield of coffee has a short model that fits on one page, and everybody can read it [@liang2021]. The paper on the caffeine of shops has a table with all 13 chains and groups of shops and is free as well [@wierzejska2024]. For a day with caffeine the page of the European Food Safety Authority is the best start, because it says for whom each number holds [@efsacaffeine2015].
 
 No statement of this chapter has a formal proof in Lean. Its sums are a line of arithmetic each.
 

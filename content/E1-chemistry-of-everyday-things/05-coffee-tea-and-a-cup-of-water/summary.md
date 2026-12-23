@@ -23,7 +23,7 @@ From the bean to the night. Above the line is what happens, and below it is the 
 | ---------------------------- | ---------------------------- |
 | strength = dissolved mass / mass of the drink | always, it is a definition; the drink must be well stirred |
 | yield = dissolved mass / mass of the dry powder | always, it is a definition; say if the liquid in the wet powder is counted |
-| yield near 20 percent | the powder stood in hot water until nothing changed, with 5 to 25 times as much water |
+| yield near 20 percent | the powder stood in hot water until nothing changed, with 3 to 25 times as much water |
 | $n$ times smaller, $n$ times the surface | the pieces have the same shape as the whole |
 | left = start × $(1/2)^k$ after $k$ half-lives | amounts of a normal day, after the first hour; the half-life is that of this person |
 

@@ -2,7 +2,7 @@
 title: The skin on the tea
 ---
 
-Back to the two friends on the telephone. The one with the dull cup looks closely. The skin is as thin as nothing, it shines like oil, and it breaks into plates with straight edges (@fig:tea-skin). Is it dirt? Is it wax from the leaves? People thought so once. Then somebody made tea with distilled water, which is water with nothing in it. The leaves were the same, and there was no skin [@giacomin2023].
+Back to the two friends on the telephone. The one with the dull cup looks closely. The skin is as thin as nothing, it shines like oil, and it breaks into plates (@fig:tea-skin). Is it dirt? Is it wax from the leaves? People thought so once. Then somebody made tea with distilled water, which is water with nothing in it. The leaves were the same, and there was no skin [@giacomin2023].
 
 ::: figure fig:tea-skin {fig=e1-05-skin-breaks width=1}
 The skin on green tea from near, in three waters. The hardness rises from left to right, and the plates get longer. The authors broke the skin with their instrument [@giacomin2023].
@@ -71,7 +71,7 @@ Tea in hard water, without and with a slice of lemon. The skin goes, and the col
 
 **Another plant.** Rooibos is red and tastes like tea, but it comes from another plant with other molecules. It gave no skin in any water.
 
-And milk? With milk the instrument felt a weaker skin or another kind of skin. The proteins of the milk hold on to the brown molecules too, and so they are guests who take the seats of the others.
+And milk? With milk there is a film that one can see, but in earlier experiments the instrument felt no strength in it [@giacomin2023]. Our guess is that the proteins of the milk hold on to the brown molecules too, and so they are guests who take the seats of the others.
 
 Does boiling help? A little. When hard water boils, a part of its calcium falls out as limescale and stays in the kettle (@fig:tea-kettle). This is the equation of @sec:scl-gas-leaves. The tea water has less calcium after that, and it still has some. The kettle pays for it with a crust.
 

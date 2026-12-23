@@ -49,17 +49,17 @@ Somebody drinks two cups of filter coffee of 200 mL and one cup of black tea, an
 :::
 
 ::: example ex:tea-spread (One espresso is not one number)
-Two researchers in Warsaw had 58 samples of espresso from 13 kinds of shops and measured each serving [@wierzejska2024]. The lowest had 32.5 mg and the highest had 153 mg. The mean was about 75 mg.
+Two researchers in Warsaw had 58 samples of espresso from 13 chains and groups of shops and measured each serving [@wierzejska2024]. The lowest had 32.5 mg and the highest had 153 mg. The mean was about 75 mg.
 
 **How many times more?** $153 / 32.5 = 4.7$.
 
 **What does this do to a day?** Three espressos are between about 100 mg and 460 mg. The table value of 80 mg would give 240 mg. So a sum from a table is the middle of a wide range, and nobody can say it to the milligram.
 :::
 
-@fig:tea-spread shows the 13 kinds of shops. Even within one shop the servings differ, from one month to the next.
+@fig:tea-spread shows the 13 chains and groups. Even within one shop the servings differ, from one month to the next.
 
 ::: figure fig:tea-spread {fig=e1-05-one-coffee-is-no-number width=1}
-Caffeine in one espresso from 13 kinds of shops in Poland. The line goes from the lowest to the highest sample, and the dot is the mean. The names of the shops are in the paper and not here [@wierzejska2024].
+Caffeine in one espresso from 13 chains and groups of shops in Poland. The line goes from the lowest to the highest sample, and the dot is the mean. The names of the shops are in the paper and not here [@wierzejska2024].
 :::
 
 And the cup "without"? The office for food and medicines in the United States, the FDA, writes that a cup of 8 fluid ounces (237 mL) of decaffeinated coffee typically has 2 to 15 mg [@fdacaffeine2024]. In another study ten decaffeinated coffees were bought, and the largest had 13.9 mg in a serving of twice this size [@mccusker2006]. That is little, and it is not zero (@fig:tea-decaf).

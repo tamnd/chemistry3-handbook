@@ -6,13 +6,13 @@ from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
 CUPS = {"A": (15, 250, 3.15, HARD, "15 g of powder"), "B": (25, 250, 5.25, AMBER, "25 g of powder"), "C": (15, 250, 2.25, BLUE, "15 g, off too early"),
-        "D": (10, 250, 2.50, GREEN, "10 g, very long")}
+        "D": (10, 250, 2.10, GREEN, "10 g of powder")}
 AT = {n: (100 * d / w, 100 * d / g) for n, (g, w, d, _, _) in CUPS.items()}
-assert {n: (round(a, 2), round(b)) for n, (a, b) in AT.items()} == {"A": (1.26, 21), "B": (2.10, 21), "C": (0.90, 15), "D": (1.00, 25)}
+assert {n: (round(a, 2), round(b)) for n, (a, b) in AT.items()} == {"A": (1.26, 21), "B": (2.10, 21), "C": (0.90, 15), "D": (0.84, 21)}
 
 
 @figure("e1-05-strength-and-yield", size=(FULL, 2.6), kind="graph",
-        alt="A plane with the strength in percent across and the yield in percent upward. A is at 1.26 and 21, B at 2.10 and 21, C at 0.90 and 15, and D at 1.00 and 25.")
+        alt="A plane with the strength in percent across and the yield in percent upward. A is at 1.26 and 21, B at 2.10 and 21, C at 0.90 and 15, and D at 0.84 and 21.")
 def plane(c):
     page(c, FULL, 2.6)
     f = ph.Frame(c, (0, 2.5), (10, 30), box=(1.2, 0.95, 9.9, 5.7))
@@ -22,4 +22,7 @@ def plane(c):
     for n, (g, w, d, colour, words) in CUPS.items():
         p = f(*AT[n])
         c.circle(p, 0.13, color=colour, width=0.8, fill=colour)
-        say(c, p[0] + 0.28, p[1] + 0.22, rf"\textbf{{{n}}}, {words}", pos="right")
+        if n == "A":
+            say(c, p[0], p[1] - 0.4, rf"\textbf{{{n}}}, {words}")
+        else:
+            say(c, p[0] + (0 if n == "D" else 0.28), p[1] + (0.4 if n == "D" else 0.22), rf"\textbf{{{n}}}, {words}", pos="center" if n == "D" else "right")

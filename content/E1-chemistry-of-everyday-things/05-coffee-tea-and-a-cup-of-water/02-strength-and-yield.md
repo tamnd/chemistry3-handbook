@@ -49,18 +49,18 @@ Nobody in a coffee shop waits for a crust. They put a drop on a small instrument
 Back to the father and the daughter. @fig:tea-plane has strength on one axis and yield on the other. Every cup in the world is a point in this plane.
 
 ::: figure fig:tea-plane {fig=e1-05-strength-and-yield width=1}
-Four invented cups as points. A and B have the same yield, and B is stronger, because it is made with more powder. A and C are made with the same powder, and C came off too early.
+Four invented cups as points, each with 250 g of drink. A, B and D have the same yield and different masses of powder. A and C are made with the same powder, and C came off too early.
 :::
 
-More time moves a cup up and to the right, because the powder gives more. This works until it has nothing more to give, and then time does nothing. More powder with the same water moves the cup to the right only. So the father can repair cup C and not cup A, and the daughter can make any cup stronger. She pays with more powder.
+More time moves a cup up and to the right, because the powder gives more. This works until it has nothing more to give, and then time does nothing. More powder with the same water moves the cup to the right only. The cups C and D are almost equally thin, and for two reasons: C had too little time, and D has too little powder. So the father can repair cup C and not cup A, and the daughter can make any cup stronger. She pays with more powder.
 
-Is it true that more powder leaves the yield where it was? In a laboratory in California coffee stood in hot water until its strength did not change any more. They used from 5 to 25 times as much water as coffee [@liang2021]. The strength fell from 4 percent to less than 1 percent, as anyone would expect. The yield is the surprise (@fig:tea-near-21).
+Is it true that more powder leaves the yield where it was? In a laboratory in California coffee stood in hot water until its strength did not change any more. They used up to 25 times as much water as coffee [@liang2021]. The strength fell from 4 percent to less than 1 percent, as anyone would expect. The yield is the surprise (@fig:tea-near-21).
 
 ::: figure fig:tea-near-21 {fig=e1-05-yield-stays-near-21 width=1}
 The same coffee with little and with much water. The strength falls, and the yield stays near 20 percent. Computed from the strengths in [@liang2021].
 :::
 
-All of the powders gave about a fifth of their mass, 20.7 percent on average. The authors explain it like this. What can dissolve is partly in the water and partly on the walls of the rooms, and it goes to and fro. At the end as much sits down in each second as goes off.
+@fig:tea-near-21 has five of the brews, and each powder gave about a fifth of its mass. Over all their brews with at least 3 times as much water as coffee the mean was 20.7 percent. The authors explain it like this. What can dissolve is partly in the water and partly on the walls of the rooms, and it goes to and fro. At the end as much sits down in each second as goes off.
 
 On the website you can turn the two knobs yourself (@fig:tea-planner).
 

@@ -15,7 +15,7 @@ chbFigure("brew-planner", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var solved = v.g * Y, ratio = v.w / v.g;
-      return { solved: solved, ratio: ratio, strength: (100 * solved) / (v.w + solved), say: ratio >= 5 - 1e-9 && ratio <= 25 + 1e-9 ? "inside" : "outside" };
+      return { solved: solved, ratio: ratio, strength: (100 * solved) / (v.w + solved), say: ratio >= 3 - 1e-9 && ratio <= 25 + 1e-9 ? "inside" : "outside" };
     },
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", k, x, y, h = 30 + (90 * v.w) / 1000, off = m.ratio > RMAX, dark = Math.min(0.95, 0.12 + m.strength / 3);
@@ -25,8 +25,8 @@ chbFigure("brew-planner", (function () {
       out.push('<line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '"/><line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X0 + '" y2="' + (Y0 - TOP) + '"/>');
       out.push('<text class="num" x="' + X0 + '" y="18">' + (vi ? "độ đậm (%)" : "strength (%)") + '</text><text class="num" x="' + (X0 + X1) / 2 + '" y="' + (Y0 + 31) + '" text-anchor="middle">' +
         (vi ? "gam nước cho 1 g cà phê" : "grams of water for 1 g of coffee") + "</text>");
-      out.push('<path d="' + path(5, 25, t) + '" fill="none" stroke-width="2.6" ' + ink("stroke", HARD) + "/>");
-      out.push('<path d="' + path(3.3, 5, t) + path(25, 30, t) + '" fill="none" stroke-width="1.8" stroke-dasharray="4 4" ' + ink("stroke", HARD) + "/>");
+      out.push('<path d="' + path(3.3, 25, t) + '" fill="none" stroke-width="2.6" ' + ink("stroke", HARD) + "/>");
+      out.push('<path d="' + path(25, 30, t) + '" fill="none" stroke-width="1.8" stroke-dasharray="4 4" ' + ink("stroke", HARD) + "/>");
       x = off ? X1 : px(m.ratio); y = py(m.strength);
       if (off) out.push('<path d="M' + X1 + " " + t.f2(y - 7) + "l10 7l-10 7z" + '" ' + ink("fill", DOT) + "/>");
       else out.push('<circle cx="' + t.f2(x) + '" cy="' + t.f2(y) + '" r="6" ' + ink("fill", DOT) + "/>");

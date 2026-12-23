@@ -31,7 +31,8 @@ def views(see, do, symbols):
     dice = random.Random(2)
     for x, y in ((4.8, 8.0), (1.0, 5.6), (8.9, 3.2), (4.9, 3.1), (1.1, 2.4), (9.0, 8.1), (5.2, 0.9)):
         do.circle((x + 0.1 * dice.random(), y), 0.3, color=CREMA, width=0.9, fill="#F1DDB9")
-    sketch(symbols, MOL, (5, 6.2), 1.3)
-    symbols.label((5, 2.9), r"\mathrm{C_8H_{10}N_4O_2}", pos="center")
-    symbols.text((5, 1.65), "chlorogenic acid", size="footnotesize")
-    symbols.label((5, 0.75), r"\mathrm{C_{16}H_{18}O_9}", pos="center")
+    sketch(symbols, MOL, (5, 6.75), 1.0)
+    symbols.text((5, 3.55), "caffeine", size="footnotesize")
+    symbols.label((5, 2.65), r"\mathrm{C_8H_{10}N_4O_2}", pos="center")
+    symbols.text((5, 1.55), "chlorogenic acid", size="footnotesize")
+    symbols.label((5, 0.65), r"\mathrm{C_{16}H_{18}O_9}", pos="center")
