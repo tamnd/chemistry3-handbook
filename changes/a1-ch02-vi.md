@@ -1,0 +1,3 @@
+- Added: A1 Chapter 2, "From the Sample to the Clear Solution", in Vietnamese, with its 43 figures.
+- Changed: A1 Chapter 2, displayed equations write their decimals with `\qty`. The values are the same.
+- Changed: the Vietnamese words of the two moving figures of A1 Chapter 2 are the words of the chapter.
