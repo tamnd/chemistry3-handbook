@@ -29,7 +29,7 @@ Mỗi phép tính trong bài lấy mọi chữ số của hằng số và chỉ 
 Trong sách này có hai loại số, và @fig:p1-reading-a-value có mỗi loại một số.
 
 ::: figure fig:p1-reading-a-value {fig=p1-00-reading-a-value width=1.0}
-Một giá trị do định nghĩa và một giá trị do đo. Các chữ số trong ngoặc thuộc về những chữ số cuối đứng trước chúng. Vậy cạnh ô mạng của silicon là 5,431 020 511 với độ bất định 0,000 000 089, cả hai nhân với $10^{-10}$ m. Cạnh của ô mạng này là cái thước mà Chương 2 dùng để đếm số nguyên tử trong một quả cầu.
+Một giá trị do định nghĩa và một giá trị do đo. Các chữ số trong ngoặc thuộc về những chữ số cuối đứng trước chúng. Vậy cạnh ô mạng của silicon là 5,431 020 511 với độ không đảm bảo 0,000 000 089, cả hai nhân với $10^{-10}$ m. Cạnh của ô mạng này là cái thước mà Chương 2 dùng để đếm số nguyên tử trong một quả cầu.
 :::
 
 Con số nào không có ngoặc thì chắc đến khoảng một hay hai đơn vị ở chữ số cuối. Nếu bài viết ghi 95,84 pm thì phép đo không nói 96 pm, và cũng không nói 95,8400 pm. Khi bạn tính, đáp số không thể chắc hơn con số kém chắc nhất đã đưa vào. Máy tính bỏ túi không biết điều đó. Cái gì nó cũng cho ra mười chữ số, tự tin như nhau.

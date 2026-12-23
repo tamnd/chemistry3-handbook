@@ -54,7 +54,7 @@ Một cuốn sách mà trang nào cũng hỏi "làm sao bạn biết?" thì ph�
 - Các chương trình máy tính của tập này có phép thử, và mỗi chương trình được so với một kết quả đã biết bằng cách khác.
 - Một tác tử AI khác, chỉ làm một việc này, đã đọc lại các câu về an toàn và sơ cứu. Chưa có người nào được đào tạo về an toàn đọc chúng.
 
-Có những việc còn chưa làm. Chưa có người nào đọc tập này từ trang đầu đến trang cuối. Chưa có người nào làm mười bốn bài thực hành ở nhà của nó, và những số đọc in trong các bài ấy đều có chữ "mô phỏng". Chưa có người nào xét lại danh sách các lượng và nồng độ mà các bài thực hành được phép dùng. Nếu bạn làm một bài, hãy viết cho chúng tôi biết đồng hồ và cái cân của bạn nói gì, cả khi bài làm không thành. Cái đó mới là bằng chứng, còn của chúng tôi chỉ là một phép tính.
+Có những việc còn chưa làm. Chưa có người nào đọc tập này từ trang đầu đến trang cuối. Chưa có người nào làm mười bốn bài thực hành ở nhà của nó, và những số đo in trong các bài ấy đều có chữ "mô phỏng". Chưa có người nào xét lại danh sách các lượng và nồng độ mà các bài thực hành được phép dùng. Nếu bạn làm một bài, hãy viết cho chúng tôi biết đồng hồ và cái cân của bạn nói gì, cả khi bài làm không thành. Cái đó mới là bằng chứng, còn của chúng tôi chỉ là một phép tính.
 
 Bản tiếng Việt cũng do các tác tử AI viết theo bản tiếng Anh. Chưa có thầy cô nào dạy hoá bằng tiếng Việt đọc lại nó.
 

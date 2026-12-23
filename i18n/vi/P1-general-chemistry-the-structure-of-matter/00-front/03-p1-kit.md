@@ -73,7 +73,7 @@ Trong lúc làm bài thực hành, trong phòng không có trẻ dưới sáu tu
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026]. Nếu có vật gì đập vào mắt hoặc cắm trong mắt, không dụi, không rút nó ra, và đi cấp cứu ngay lập tức.
 - **Bị bỏng:** để chỗ bỏng dưới vòi nước mát đang chảy trong 20 phút. Vết bỏng lớn, hoặc vết bỏng ở mặt, phải được bác sĩ khám ngay [@nhsburns2026].
 - **Sáp nến cháy quá cao:** người lớn đậy cái nắp kim loại lên. Không bao giờ đổ nước vào sáp đang cháy, vì nước làm sáp nóng bắn tung toé. Cốc nước chỉ dành cho giấy bị cháy. Nếu lửa lớn lên, hãy ra khỏi đó và gọi số cấp cứu.
-- **Có mùi như ở bể bơi:** đó là chlorine. Hãy tháo pin nếu bạn làm được mà không phải cúi mặt trên cái bát, rồi ra khỏi phòng và để không khí trong phòng thay đổi.
+- **Có mùi như ở bể bơi:** đó là chlorine. Hãy tháo pin nếu bạn làm được mà không phải cúi mặt trên cái bát, rồi ra khỏi phòng và để không khí trong phòng thoát hết ra ngoài.
 - **Nuốt phải thứ gì:** gọi trung tâm chống độc ngay, và không gây nôn cho người ấy [@kasilo1991].
 - **Bị đứt tay hoặc bị đâm:** rửa bằng nước sạch rồi băng lại. Nếu máu không ngừng chảy, hãy gọi số cấp cứu.
 - **Nếu không chắc, cứ gọi.** Không ai ở đầu dây bên kia cười bạn đâu.

@@ -101,7 +101,7 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và mục giải thích từ
 
 | Từ | Nghĩa của nó | Đọc ở |
 | ---------------- | ------------------------------------------ | -------- |
-| Phân bố xuyên tâm (radial distribution) | Electron hay ở mỗi khoảng cách đến hạt nhân nhiều đến đâu, tính chung mọi hướng | @sec:near-the-nucleus-or-at-a-distance |
+| Phân bố xuyên tâm (radial distribution) | Ở mỗi khoảng cách đến hạt nhân, electron có mặt thường xuyên đến đâu, tính chung mọi hướng | @sec:near-the-nucleus-or-at-a-distance |
 | Phân lớp electron (subshell) | Các orbital của một lớp và một loại, như 2p | @sec:the-mountains |
 | Photon | Một gói ánh sáng có năng lượng $h\nu$ | @sec:light-comes-in-packets |
 | Phổ quang electron (photoelectron spectrum) | Đường cong cho thấy mỗi nhóm electron được giữ chặt đến đâu trong nguyên tử | @sec:electrons-weighed-by-light |
