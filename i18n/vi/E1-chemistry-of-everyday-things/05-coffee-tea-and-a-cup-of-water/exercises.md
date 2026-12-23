@@ -31,7 +31,7 @@ Dùng cho @exr:tea-three-cups. Khối màu nâu dưới mỗi tách là bột kh
 :::
 
 ::: exercise exr:tea-bag-shape {level=1 kind=context views=true}
-Túi trà thì dẹt và rộng, còn lá trà bên trong được vụn nhỏ. Hãy vẽ một mảnh lá ở trong nước, ngay sau khi nó ướt và một phút sau, với mười chấm thay cho các phân tử màu nâu. Rồi nói xem điều gì sẽ khác đi nếu đó là một viên tròn gồm những lá trà nguyên buộc chặt lại.
+Túi trà thì dẹt và rộng, còn lá trà bên trong đã vụn nhỏ. Hãy vẽ một mảnh lá ở trong nước, ngay sau khi nó ướt và một phút sau, với mười chấm thay cho các phân tử màu nâu. Rồi nói xem điều gì sẽ khác đi nếu đó là một viên tròn gồm những lá trà nguyên buộc chặt lại.
 :::
 
 ::: exercise exr:tea-late-espresso {level=1 kind=context}

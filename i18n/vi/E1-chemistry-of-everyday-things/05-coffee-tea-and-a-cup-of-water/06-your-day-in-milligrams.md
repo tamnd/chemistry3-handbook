@@ -33,7 +33,7 @@ Dữ liệu là hàm lượng của các tách, lấy từ ba nơi. Nơi thứ n
 1. **Một ngày tự nghĩ ra.** Có người uống một tách cà phê lọc lúc 7:30, một tách espresso mua ở quán lúc 10:00, một tách trà đen lúc 15:00, và ăn 25 g chocolate đen lúc 20:00. Hãy viết hàm lượng thấp, giữa và cao của mỗi thứ vào bảng thứ nhất. Cộng từng cột.
 2. **Còn lại bao nhiêu.** Lấy cột giữa và chu kì bán huỷ 5 h. Tính xem lúc 23:00 mỗi phần còn lại bao nhiêu, rồi cộng lại.
 3. **Vẽ.** Lấy giấy kẻ ô, với các giờ từ 6 đến 24 ở phía dưới và số miligam theo chiều đứng. Mỗi phần uống là một bước nhảy lên. Giữa hai bước nhảy, đường cong đi xuống, và cứ 5 giờ thì xuống còn một nửa. Mỗi đoạn chỉ cần bốn hay năm điểm.
-4. **Tuần của bạn.** Chép lại trang trong @fig:tea-lab-page. Trong bảy ngày, hãy ghi từng phần uống, kèm giờ và cỡ. Đo chiếc cốc của bạn một lần, bằng nước máy lạnh và một ca đong sạch của nhà bếp, không dùng ca của phòng thí nghiệm, vì chẳng có chiếc cốc nào của ai chứa đúng 200 mL. Nếu cốc chứa gấp rưỡi, hãy lấy số miligam gấp rưỡi.
+4. **Tuần của bạn.** Chép lại trang trong @fig:tea-lab-page. Trong bảy ngày, hãy ghi từng phần uống, kèm giờ và cỡ. Đo chiếc cốc của bạn một lần, bằng nước máy lạnh và một ca đong sạch của nhà bếp, không dùng ca đã dùng cho các bài thực hành, vì chẳng có chiếc cốc nào của ai chứa đúng 200 mL. Nếu cốc chứa gấp rưỡi, hãy lấy số miligam gấp rưỡi.
 5. **Khoảng của bạn.** Với mỗi ngày, hãy viết tổng thấp và tổng cao, đừng viết một con số duy nhất. Vào hai cột cuối, hãy viết sau bao lâu thì bạn ngủ được, và đêm ấy thế nào.
 
 ::: figure fig:tea-lab-page {fig=e1-05-lab-caffeine-page width=1}

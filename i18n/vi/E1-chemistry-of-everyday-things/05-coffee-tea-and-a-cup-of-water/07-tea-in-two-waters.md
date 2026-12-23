@@ -26,7 +26,7 @@ Nếu nước máy nhà bạn mềm, hãy lấy một chai nước cứng cho c�
 - **Nước:** mọi loại nước đều ở nhiệt độ phòng. Bài này không dùng ấm đun, không dùng nồi và không dùng bếp, vì nước nóng làm bỏng.
 - **Thuỷ tinh:** hãy lấy cốc thuỷ tinh dày, không có vết nứt, hoặc cốc nhựa trong. Nếu một cốc vỡ, người lớn nhặt các mảnh, và không ai khác chạm vào chúng.
 - **Chanh:** người lớn cắt nó trước khi bài thực hành bắt đầu, và cất dao đi.
-- **Mặc gì:** với trà và nước thì không cần che mắt. Ai cầm chanh thì không đưa ngón tay lên mắt, và sau đó rửa tay.
+- **Mặc gì:** với trà và nước thì không cần kính bảo hộ. Ai cầm chanh thì không đưa ngón tay lên mắt, và sau đó rửa tay.
 - **Không phải để ăn uống.** Trong bài này không ai uống hay nếm bất cứ thứ gì. Trà trên bàn thực hành không phải là đồ uống, dù bên trong là gì. Hãy viết "thực hành, không được uống" lên từng cốc trước khi rót nước vào.
 - **Dọn đi:** đổ trà vào bồn rửa và cho nước chảy theo sau. Các túi trà và chanh thì vào thùng rác. Tráng các cốc, viết "thực hành" lên chúng, và cất chung với đồ thực hành, không để trong bếp. Lau khô bàn, rồi mọi người rửa tay.
 - **Chanh vào mắt:** rửa ngay với thật nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong khi bạn vẫn đang rửa. Không ngừng rửa cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026].
@@ -68,7 +68,7 @@ $$ \ce{HCO3-(aq) + H+(aq) -> CO2(aq) + H2O(l)} $$
 
 Hãy điền xong bảng của bạn trước đã.
 
-Chúng tôi dự đoán trà trong nước mềm sẽ trong và hơi đỏ, còn trà trong nước cứng sẽ sẫm hơn và đục hơn. Chúng tôi dự đoán cốc 3 sẽ nhạt đi trong phút đầu tiên sau khi có chanh. Điều chúng tôi ít chắc nhất là lớp váng. Trong phòng thí nghiệm, nó xuất hiện trên 150 mL nước 60 °C có 3 g trà, và với nước cứng thì nhìn thấy được [@giacomin2023]. Trong nước mát, lá trà cho ra ít hơn, và mọi thứ đi chậm hơn. Vậy nếu có một lớp màng trên cốc 2 thì đó là một kết quả đẹp, và nếu không có thì đó cũng là một kết quả. Khi ấy nó nói rằng chỉ có nước cứng thì chưa đủ, và nhiệt cũng góp phần.
+Chúng tôi dự đoán trà trong nước mềm sẽ trong và hơi đỏ, còn trà trong nước cứng sẽ sẫm hơn và xỉn hơn. Chúng tôi dự đoán cốc 3 sẽ nhạt đi trong phút đầu tiên sau khi có chanh. Điều chúng tôi ít chắc nhất là lớp váng. Trong phòng thí nghiệm, nó xuất hiện trên 150 mL nước 60 °C có 3 g trà, và với nước cứng thì nhìn thấy được [@giacomin2023]. Trong nước mát, lá trà cho ra ít hơn, và mọi thứ đi chậm hơn. Vậy nếu có một lớp màng trên cốc 2 thì đó là một kết quả đẹp, và nếu không có thì đó cũng là một kết quả. Khi ấy nó nói rằng chỉ có nước cứng thì chưa đủ, và nhiệt cũng góp phần.
 
 Bạn đã cho thấy điều gì? Cốc 1 và cốc 2 khác nhau ở nước, và không khác gì nữa. Vậy sự khác nhau giữa chúng là do nước. Cốc 2 và cốc 3 khác nhau ở chanh, và không khác gì nữa. Cả nghệ thuật nằm ở đó, và vì thế mà phải cùng một phút, cùng một cách nhúng và cùng một gói trà.
 

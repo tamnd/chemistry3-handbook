@@ -162,7 +162,7 @@ Khoảng 0,6 phần triệu gam trong một lít.
 :::
 
 ::: solution exr:tea-river
-Thành phố uống hai trăm nghìn tách, mỗi tách 0,090 g, tức 18 kg caffeine trong một ngày. Ba phần trong 100 là 0,54 kg. Mỗi ngày con sông mang theo $10 \times 86\,400 = 864\,000$ m³, tức là $8{,}64 \times 10^{8}$ L. Vậy một lít có $540/(8{,}64 \times 10^{8}) = 6 \times 10^{-7}$ g, hay 0,6 µg. Muốn được bằng một tách, bạn phải uống hơn một trăm nghìn lít nước sông. Chỉ để tìm ra nó, phòng thí nghiệm đã cần một phương pháp thấy được một phần trong một nghìn triệu. Chỗ ngờ lớn nhất là con số 3 trong 100 mà chúng ta đã giả sử, và nhà máy xử lí nước cũng lấy bớt đi một phần.
+Thành phố uống hai trăm nghìn tách, mỗi tách 0,090 g, tức 18 kg caffeine trong một ngày. Ba phần trong 100 là 0,54 kg. Mỗi ngày con sông mang theo $10 \times 86\,400 = 864\,000$ m³, tức là $8{,}64 \times 10^{8}$ L. Vậy một lít có $540/(8{,}64 \times 10^{8}) = 6 \times 10^{-7}$ g, hay 0,6 µg. Muốn được bằng một tách, bạn phải uống hơn một trăm nghìn lít nước sông. Chỉ để tìm ra nó, phòng thí nghiệm đã cần một phương pháp thấy được một phần tỉ. Chỗ ngờ lớn nhất là con số 3 trong 100 mà chúng ta đã giả sử, và nhà máy xử lí nước cũng lấy bớt đi một phần.
 :::
 
 ## Cho một buổi tối dài
