@@ -1,0 +1,48 @@
+# P4, chapter 13. The reader walks along the ruler of times, one power of ten with each step. The bars are those of the still picture
+# figs/P4/p4-13-walk-along-the-ruler.py. "start" is the concentration in mmol/L at which two partners that react at each meeting
+# (7.4e9 L/(mol s), neutral partners in water) have this time as their first half-life.
+inputs:
+  - key: e
+    label: {en: "Power of ten of the time in seconds", vi: "Số mũ của 10 cho thời gian tính bằng giây"}
+    min: -14
+    max: 6
+    step: 1
+    start: 0
+readout:
+  - key: methods
+    label: {en: "Methods that reach this time, of five", vi: "Số phương pháp tới được thời gian này, trong năm"}
+    digits: 0
+say:
+  bond:
+    en: "Here a bond opens. It takes some hundred femtoseconds, and only two flashes and a mirror come this far."
+    vi: "Ở đây một liên kết mở ra. Việc đó mất vài trăm femto giây, và chỉ hai chớp sáng cùng một tấm gương tới được đây."
+  packet:
+    en: "Here the atoms of sodium iodide run apart and come back, in step, after a flash."
+    vi: "Ở đây các nguyên tử của natri iodide chạy ra xa rồi quay lại, cùng nhịp, sau một chớp sáng."
+  meet:
+    en: "Two partners in water that react at each meeting are half gone in this time, when each starts with {start} mmol/L."
+    vi: "Hai chất trong nước phản ứng ở mỗi lần gặp nhau sẽ hết một nửa trong thời gian này, khi mỗi chất bắt đầu với {start} mmol/L."
+  ions:
+    en: "Here the extra ions of pure water find each other after a jump. It takes 36 millionths of a second."
+    vi: "Ở đây các ion dư của nước tinh khiết tìm thấy nhau sau một cú nhảy nhiệt độ. Việc đó mất 36 phần triệu giây."
+  jets:
+    en: "Here two thin jets are at home. For a hand with a watch it is still too fast."
+    vi: "Đây là chỗ của hai tia chất lỏng mảnh. Với bàn tay cầm đồng hồ thì vẫn còn quá nhanh."
+  gas:
+    en: "Here a person can follow. Half of some dinitrogen pentoxide is gone in 4.5 s at 100 °C, in 6 hours at 25 °C and in 10 days at 0 °C."
+    vi: "Ở đây con người theo kịp. Một nửa lượng dinitrogen pentoxide mất đi trong 4,5 s ở 100 °C, trong 6 giờ ở 25 °C và trong 10 ngày ở 0 °C."
+checks:
+  - in: {e: -14}
+    out: {methods: 1, start: 13513513.513513515, say: bond}
+  - in: {e: -12}
+    out: {methods: 1, start: 135135.13513513515, say: packet}
+  - in: {e: -7}
+    out: {methods: 0, start: 1.3513513513513513, say: meet}
+  - in: {e: -5}
+    out: {methods: 2, start: 0.013513513513513514, say: ions}
+  - in: {e: -3}
+    out: {methods: 3, start: 0.00013513513513513514, say: jets}
+  - in: {e: 0}
+    out: {methods: 3, start: 1.3513513513513515e-07, say: jets}
+  - in: {e: 4}
+    out: {methods: 1, start: 1.3513513513513513e-11, say: gas}

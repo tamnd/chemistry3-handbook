@@ -18,7 +18,7 @@ Five kinds of evidence, what each one can say, and what it cannot say.
 
 **The hand** tells you from which side the partner came. In 1935 two clocks showed that each exchange in 2-iodooctane turns the molecule inside out. The ratio of the clocks was 1.92 with an error of 0.16, and 2 was expected for inside out at each act. A value of 1 was expected for half and half. So the second story was dead. Chapter 8 has the whole case.
 
-**The heavy hydrogen** tells you if a C-H bond opens in the slowest step. A bond to deuterium opens more slowly. In an E2 reaction the factor is between 2 and 6. A factor of 1 says that this bond opens at another time, or does not open.
+**The heavy hydrogen** tells you if a C-H bond opens in the slowest step. A bond to deuterium opens more slowly. In an E2 reaction the factor is 6 or 7, as Chapter 9 shows. A factor near 1 says that this bond opens at another time, or does not open.
 
 **The solvent** tells you if charges appear on the way up. 2-Chloro-2-methylpropane reacts 757 times faster in ethanol with 60 % water than in ethanol with 10 % water. Water holds charges well, so charges must grow on the way to the pass.
 
@@ -45,7 +45,7 @@ Compare two people. One says: "The product is the inner alkene." The other says:
 
 *Solution.* Gate 1: the pairs of the two double bonds. Gate 2: the proton of hydrogen bromide. Gate 3: the proton goes to the end, and the plus sign is shared by two carbon atoms. So the bromide ion has two places. Gate 4: both are open. Gate 5: which pass is lower, and which product?
 
-These are two questions, and they have two answers. In the cold the products cannot go back, and the lower pass decides: 71 % of 3-bromobut-1-ene and 29 % of 1-bromobut-2-ene. In the warm they can go back, and the lower valley decides: 15 % and 85 %.
+These are two questions, and they have two answers. In the cold the products cannot go back, and the lower pass decides: 71 % of 3-bromobut-1-ene and 29 % of 1-bromobut-2-ene. These two are from one textbook, and another one has 60 % and 40 % (Chapter 11). In the warm they can go back, and the lower valley decides: 15 % and 85 % in both books.
 
 So you say: "I expect both. In the cold mostly 3-bromobut-1-ene, because the pass to it is lower. In the warm mostly 1-bromobut-2-ene, because it lies lower. I would test it with the mixture from the cold. I would warm it with the acid still in it and look at the shares again." If the shares move from the first pair to the second, the reaction can run back. Then your story has lived through a test that could have killed it.
 
@@ -64,7 +64,7 @@ Three sentences from habit, and three numbers from the laboratory.
 
 *"A secondary bromide gives substitution."* With ethoxide of 1 mol/L in ethanol at 55 °C, 2-bromopropane gives 79 % of the alkene. The exchange is the smaller stream.
 
-*"A tertiary bromide and a strong base give an ether."* They give nearly 100 % of the alkene. This one is no matter of shares. The sentence is wrong.
+*"A tertiary bromide and a strong base give an ether."* In the warm they give nearly 100 % of the alkene. This one is no matter of shares. The sentence is wrong.
 
 Do not throw the rules away. The rule "a tertiary centre goes by a cation" is good and will serve you for years. But a rule is a summary of measurements, and the measurements have shares. When a share matters, for example when somebody has to throw away the other 29 %, go back to the number.
 
