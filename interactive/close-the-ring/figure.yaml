@@ -1,0 +1,34 @@
+# Q1, chapter 2. A wave around a ring, seen from above. It begins at the top and goes once around with the clock. The thin circle is the height zero.
+# The still picture is figs/Q1/q1-02-close-the-ring.py.
+inputs:
+  - key: waves
+    label: {en: "Waves on one way around", vi: "Số bước sóng trên một vòng"}
+    min: 0
+    max: 6
+    step: 0.1
+    start: 2.4
+readout:
+  - key: gap
+    label: {en: "Step from the end to the beginning, in heights of the wave", vi: "Bậc từ điểm cuối tới điểm đầu, tính theo độ cao của sóng"}
+    digits: 2
+say:
+  flat:
+    en: "No wave at all. The function has the same height everywhere, and it closes. This is the lowest level, with energy zero."
+    vi: "Không có sóng nào. Hàm có cùng độ cao ở mọi nơi, và nó khép kín. Đây là mức thấp nhất, năng lượng bằng không."
+  closed:
+    en: "The end meets the beginning, and the wave can go around again. This is a state of the ring."
+    vi: "Điểm cuối gặp điểm đầu, và sóng có thể đi tiếp vòng nữa. Đây là một trạng thái của vòng."
+  open:
+    en: "The end does not meet the beginning. At one place the function would have two heights. This is no state."
+    vi: "Điểm cuối không gặp điểm đầu. Ở cùng một chỗ, hàm sẽ có hai độ cao. Đây không phải là một trạng thái."
+checks:
+  - in: {waves: 2.4}
+    out: {gap: 1.80901699437, say: open}
+  - in: {waves: 0}
+    out: {gap: 0, say: flat}
+  - in: {waves: 3}
+    out: {gap: 0, say: closed}
+  - in: {waves: 2.5}
+    out: {gap: 2, say: open}
+  - in: {waves: 5.9}
+    out: {gap: 0.190983005625, say: open}

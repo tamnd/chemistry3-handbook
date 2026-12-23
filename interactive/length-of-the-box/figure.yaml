@@ -1,0 +1,41 @@
+# Q1, chapter 2. The levels of an electron in a box with hard walls, and the light that lifts one electron from level 1 to level 2. The visible light is taken from 380 to 750 nm.
+# The still picture is figs/Q1/q1-02-length-of-the-box.py.
+inputs:
+  - key: length
+    label: {en: "Length of the box, nm", vi: "Chiều dài hộp, nm"}
+    min: 0.5
+    max: 2
+    step: 0.05
+    start: 1
+readout:
+  - key: lowest
+    label: {en: "Lowest level", vi: "Mức thấp nhất"}
+    unit: "eV"
+    digits: 3
+  - key: jump
+    label: {en: "Jump from level 1 to level 2", vi: "Bước nhảy từ mức 1 lên mức 2"}
+    unit: "eV"
+    digits: 2
+  - key: light
+    label: {en: "Light for this jump", vi: "Ánh sáng cho bước nhảy này"}
+    unit: "nm"
+    digits: 0
+say:
+  ultraviolet:
+    en: "A short box has wide steps. This jump needs ultraviolet light."
+    vi: "Hộp ngắn có các bậc rộng. Bước nhảy này cần tia tử ngoại."
+  visible:
+    en: "Visible light is enough for this jump. How little can you pull the wall until it is infrared?"
+    vi: "Ánh sáng nhìn thấy đủ cho bước nhảy này. Kéo tường thêm bao nhiêu thì thành tia hồng ngoại?"
+  infrared:
+    en: "The levels are close together, and infrared light is enough. Twice the length gives a quarter of the energy."
+    vi: "Các mức nằm sát nhau, và tia hồng ngoại là đủ. Dài gấp đôi thì năng lượng còn một phần tư."
+checks:
+  - in: {length: 1}
+    out: {lowest: 0.37603, jump: 1.12809, light: 1099.06301802, say: infrared}
+  - in: {length: 0.5}
+    out: {lowest: 1.50412, jump: 4.51236, light: 274.765754505, say: ultraviolet}
+  - in: {length: 0.7}
+    out: {lowest: 0.767408163265, jump: 2.3022244898, light: 538.540878831, say: visible}
+  - in: {length: 2}
+    out: {lowest: 0.0940075, jump: 0.2820225, light: 4396.25207209, say: infrared}
