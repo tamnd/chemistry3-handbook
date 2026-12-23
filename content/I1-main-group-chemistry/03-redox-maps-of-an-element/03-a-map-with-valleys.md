@@ -79,7 +79,7 @@ A species whose point lies *above* the straight line between two others can disp
 @fig:fro-hill-or-valley has the picture to remember.
 
 ::: figure fig:fro-hill-or-valley {fig=i1-03-hill-or-valley width=1}
-A ball on a hill can roll down on both sides. In a valley two balls come together. A species that falls apart must go down on *both* sides at once, or the electrons do not come out even.
+A ball on a hill can roll down on both sides. In a valley two balls come together. A species that falls apart must go to *both* sides at once, or the electrons do not come out even. One of its two neighbours may even stand higher, as for $\ce{NO}$. A hill means above the line between the two.
 :::
 
 There is a limit to the picture. A ball rolls to one side. Atoms cannot do this: whatever one of them gives, another one must take.

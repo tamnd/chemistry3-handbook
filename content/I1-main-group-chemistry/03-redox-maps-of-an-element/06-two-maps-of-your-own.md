@@ -40,7 +40,7 @@ Read this first. There is no substance in this lab. What is left is one piece of
 
 **The thread.**
 
-6. Choose a species in the middle. Lay the yarn over its left and its right neighbour and pull it straight, as in @fig:fro-lab-thread.
+6. Choose a species in the middle. Lay the yarn over its left and its right neighbour and pull it straight, as in @fig:fro-lab-thread. If two neighbours stand too far apart for the yarn, take the long edge of a sheet of paper.
 7. Look at the point in the middle. Is it above the yarn, below it, or so close that you cannot say?
 8. Measure the gap with the ruler, straight up, and turn it into volts.
 9. Do the same for nitrogen with *all* pairs around $\ce{N2}$, not only the next ones.

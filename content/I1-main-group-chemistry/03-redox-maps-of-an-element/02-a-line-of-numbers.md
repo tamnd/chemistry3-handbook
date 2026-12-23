@@ -2,7 +2,7 @@
 title: A line of numbers
 ---
 
-Choose two steps of the staircase, and there is a half equation between them, with its own potential. Six species make fifteen pairs. In acid and in base that is thirty equations for one element, each with its water, its $\ce{H+}$ and its electrons.
+Choose two steps of the staircase, and there is a half equation between them, with its own potential. Six species make fifteen pairs. In acid and in base that is thirty half equations for one element, and one of them is the same in both. Most have their own water, their $\ce{H+}$ and their electrons.
 
 Wendell Latimer wrote five numbers instead. He put the species in a row and a potential over each gap. The rest you can work out.
 

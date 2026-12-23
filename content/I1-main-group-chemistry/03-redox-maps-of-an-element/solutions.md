@@ -107,7 +107,7 @@ Heights 0, +0.065 and −0.802 V. The hill is 0.466 V high, and one mole of $\ce
 
 *With potentials.* $0.867 - (-0.065) = \qty{0.932}{V}$, and two electrons serve two ions, so $0.932 \times 96.485 = \qty{89.9}{kJ/mol}$.
 
-The two ways must agree, and they do. The first shows that there is a hill, the second gives the number faster.
+The two ways must agree, and they do. The first shows that there is a hill, the second gives the number faster. Neither of them tells how fast peroxide falls apart in base. A map has no clock.
 :::
 
 ::: answer exr:fro-waterworks
