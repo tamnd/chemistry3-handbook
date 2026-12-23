@@ -194,7 +194,7 @@ In (b) the limits are as far from each other as in a pair of ±2 $\sigma$, and t
 ::: solution exr:pks-amount
 (a) $35\,000/117\,600 = 0.298$. The relative uncertainties add as squares: $\sqrt{2^2 + 1^2} = 2.2$ percent, 0.007 mg/mL.
 
-(b) The area is about six times as large as that of the blank. So there is something at this time. $1200/117\,600 = 0.010$ mg/mL, and with the 211 of the blank taken into account 0.012. The difference between the two shows how well we know it. Write "about 0.01 mg/mL, below the lowest standard". One blank is not enough for more. Ten would show how much an empty place scatters.
+(b) The area is about six times as far from zero as that of the blank, and on the other side. So there is something at this time. $1200/117\,600 = 0.010$ mg/mL, and with the 211 of the blank taken into account 0.012. The difference between the two shows how well we know it. Write "about 0.01 mg/mL, below the lowest standard". One blank is not enough for more. Ten would show how much an empty place scatters.
 
 (c) The result would be 2.6 mg/mL, but the strongest standard has 1.00. This one already gives more for each milligram than the others. Nobody tested the line beyond it. Dilute the solution and measure again (@def:cal-calibration-line).
 :::
