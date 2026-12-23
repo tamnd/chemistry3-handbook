@@ -1,5 +1,11 @@
 page,substance,ethanol_percent,celsius,alkene_percent
-2109,2-bromopropane,60,80,4.6
-2109,2-bromobutane,60,80,8.5
+2108,2-bromopropane,60,80,4.6
+2108,2-bromobutane,60,80,8.5
+2108,3-bromopentane,60,80,15.1
+2108,2-bromopentane,60,80,6.8
 2109,2-chloro-2-methylpropane,80,65,36.3
+2109,tert-butyldimethylsulfonium,80,65,35.7
 2109,2-chloro-2-methylbutane,80,50,40.3
+2109,tert-amyldimethylsulfonium,60,65,39.8
+2109,tert-amyldimethylsulfonium,80,65,49.4
+2109,tert-amyldimethylsulfonium,80,83,53.4

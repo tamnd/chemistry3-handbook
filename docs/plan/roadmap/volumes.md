@@ -9,10 +9,10 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 940 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,575 |
-| undergraduate | 48 | 21,278 |
+| undergraduate | 48 | 21,538 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 100,503 |
+| total | 248 | 100,763 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,760 |
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 7,560 |
 | [I Inorganic chemistry](I-inorganic.md) | 15 | 6,170 |
-| [O Organic chemistry](O-organic.md) | 21 | 9,100 |
+| [O Organic chemistry](O-organic.md) | 21 | 9,360 |
 | [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 11,540 |
 | [M Polymers and materials](M-materials.md) | 24 | 10,100 |
 | [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 8,120 |
@@ -88,7 +88,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 
 ## Undergraduate
 
-### Year 1 (8 volumes, 3,918 pages)
+### Year 1 (8 volumes, 4,178 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -98,7 +98,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [F4](F-foundations.md#f4-the-language-of-chemistry-names-formulas-and-structures) | The Language of Chemistry: Names, Formulas and Structures | S21 |  |  | 300 |
 | [P1](P-physical.md#p1-general-chemistry-the-structure-of-matter) | General Chemistry: The Structure of Matter | S18 |  |  | 460 |
 | [P2](P-physical.md#p2-general-chemistry-reactions-and-energy) | General Chemistry: Reactions and Energy | P1 | N1 |  | 460 |
-| [O1](O-organic.md#o1-organic-chemistry-i) | Organic Chemistry I | F4, P1 |  |  | 500 |
+| [O1](O-organic.md#o1-organic-chemistry-i) | Organic Chemistry I | F4, P1 |  |  | 760 |
 | [E1](E-environment-food.md#e1-chemistry-of-everyday-things) | Chemistry of Everyday Things | S20, S22 |  |  | 320 |
 
 ### Year 2 (11 volumes, 4,820 pages)

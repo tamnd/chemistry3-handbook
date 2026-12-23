@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.18pt" height="168.59pt" viewBox="0 0 375.18 168.59">
 <!-- figure p2-02-light-through-glass from figs/P2/p2-02-light-through-glass.py, function light_through_glass; fig:sol-light-through-glass -->
-<metadata id="m3-figure">{"name": "p2-02-light-through-glass", "source": "figs/P2/p2-02-light-through-glass.py", "function": "light_through_glass", "labels": ["fig:sol-light-through-glass"], "sha256": "376fa2558860e8bce4200f0874d7fcf5b96aa8030aa54f7a03cd9db7ae30cbdd", "kind": "drawing", "sidecar": "be932399f0fc1aefe8d355b83dcdbc5433aa5c76e2f6415fb2574f30873a6844", "alt": "A beam of red light goes through four equal glasses of blue liquid. Its height is halved in each: 100, 50, 25, 12.5 and 6.25 percent. Below, a row of bars shows the absorbance after each glass: 0, 0.30, 0.60, 0.90 and 1.20, equal steps."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-light-through-glass", "source": "figs/P2/p2-02-light-through-glass.py", "function": "light_through_glass", "labels": ["fig:sol-light-through-glass"], "sha256": "376fa2558860e8bce4200f0874d7fcf5b96aa8030aa54f7a03cd9db7ae30cbdd", "kind": "drawing", "sidecar": "bf0f9c4a97abc07398ce7225df8ce54acb9842bb17391383b1cf6fa2440b5272", "alt": "A beam of red light goes through four equal glasses of blue liquid. Its height is halved in each: 100, 50, 25, 12.5 and 6.25 percent. Below, a row of bars shows the absorbance after each glass: 0, 0.30, 0.60, 0.90 and 1.20, equal steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

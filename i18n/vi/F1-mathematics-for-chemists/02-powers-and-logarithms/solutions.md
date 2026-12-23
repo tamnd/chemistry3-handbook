@@ -45,7 +45,7 @@ reviewed_by: ""
 1. (a) $\ln y$ theo $\ln x$, với độ dốc 2. (b) $\ln y$ theo $x$, với độ dốc $\ln 2$. (c) Nó đã là đường thẳng sẵn, trên các trục thường.
 2. Từ 80 xuống 40, xuống 20, xuống 10: ba lần chia đôi trong 12 giờ, vậy là 4 giờ.
 3. $3/2$. Định luật là $y = a\,x^{1{,}5}$.
-4. Mép dưới không phải là số không. Nó là một số nhỏ nào đó, chẳng hạn 1 mg hay 0,1 mg, tuỳ chỗ tờ giấy kết thúc. Số không nằm thấp hơn mọi mép giấy. Một số đọc bằng không chỉ nói rằng lượng chất nhỏ hơn mức dụng cụ nhìn thấy được.
+4. Mép dưới không phải là số không. Nó là một số nhỏ nào đó, chẳng hạn 1 mg hay 0,1 mg, tuỳ chỗ tờ giấy kết thúc. Số không nằm thấp hơn mọi mép giấy. Một số đo bằng không chỉ nói rằng lượng chất nhỏ hơn mức dụng cụ nhìn thấy được.
 5. Bộ thứ hai. Các phần dư âm ở hai đầu và dương ở giữa, nên các điểm nằm trên một đường cong. Bộ thứ nhất gần như lần nào cũng đổi dấu, như khi do ngẫu nhiên.
 :::
 
@@ -89,7 +89,7 @@ Giữa 6 và 7. Chính xác là 6,64 chu kì bán rã, với radon-222 là 25,4 
 :::
 
 ::: solution exr:lgs-one-percent
-$2^6 = 64$ và $2^7 = 128$, và 100 nằm giữa hai số ấy. Lấy logarit của $2^n = 100$: $0{,}3010\,n = 2$, nên $n = 6{,}64$. Khi đó $6{,}64 \times 3{,}8232 = 25{,}4$ ngày. Với một phần nghìn thì là 9,97 chu kì bán rã. Vậy cứ giảm thêm mười lần nữa thì tốn thêm 3,32 chu kì bán rã.
+$2^6 = 64$ và $2^7 = 128$, và 100 nằm giữa hai số ấy. Lấy logarit của $2^n = 100$: $0{,}3010\,n = 2$, nên $n = 6{,}64$. Khi đó $6{,}64 \times 3{,}8232 = 25{,}4$ ngày. Với một phần nghìn thì là 9,97 chu kì bán rã. Vậy cứ giảm thêm mười lần nữa thì mất thêm 3,32 chu kì bán rã.
 :::
 
 ::: answer exr:lgs-three-axes
@@ -198,7 +198,7 @@ Hãy xem bảng số ra sao sau 30 phút.
 ::: solution exr:lgs-background
 1. Lúc đầu nó đi xuống như một đường thẳng. Sau đó nó cong đi và nằm ngang ở gần 40. Mẫu thì hết dần, còn phông thì không. Trên tờ giấy này, một hằng số là một đường nằm ngang, và tổng của hai phần đi từ đường này sang đường kia.
 2. Các số đếm cuối, 43 và 41, tiến đến khoảng 40. Bỏ phần ấy đi thì các số đếm là 800, 400, 200, 100, 50, 25, 12, 3 và 1. Cứ 5 phút thì còn một nửa.
-3. Khi trừ 30, các logarit là 6,70; 6,02; 5,35; 4,70; 4,09; 3,56; 3,09 và 2,56, cho đến 40 phút. Các bước đi xuống nhỏ dần, vì trong đó vẫn còn 10 số đếm của phông. Khi trừ 45, chúng là 6,68; 5,98; 5,27; 4,55; 3,81; 3,00 và 1,95, cho đến 30 phút. Các bước lớn dần, còn số đọc ở 40 phút thì thành số âm và không có logarit nào cả.
+3. Khi trừ 30, các logarit là 6,70; 6,02; 5,35; 4,70; 4,09; 3,56; 3,09 và 2,56, cho đến 40 phút. Các bước đi xuống nhỏ dần, vì trong đó vẫn còn 10 số đếm của phông. Khi trừ 45, chúng là 6,68; 5,98; 5,27; 4,55; 3,81; 3,00 và 1,95, cho đến 30 phút. Các bước lớn dần, còn số đo ở 40 phút thì thành số âm và không có logarit nào cả.
 4. Hãy chọn phông sao cho đồ thị là đường thẳng. Nguy cơ là bạn đã *giả định* chính định luật mà bạn muốn kiểm tra. Nếu sự phân rã thật không cho đường thẳng thì bạn đã giấu điều đó vào trong phông. Tám điểm của @lab:lgs-emanation có cùng cái bẫy ấy. Đếm một lần khi không có mẫu thì tốt hơn mọi phép tính khớp.
 :::
 
@@ -211,7 +211,7 @@ Sai số 1 % của $p$ là sai số 0,01 của $\ln p$, theo @eq:lgs-small-x.
 :::
 
 ::: solution exr:lgs-hidden-bend
-Tổng bình phương của sáu phần dư là $9{,}4\times10^{-4}$, và căn bậc hai của nó là 0,031. Nếu mỗi số đọc có sai số 0,01 thì hình vòm lớn gấp khoảng ba lần sai số, và bạn có thể khá chắc chắn là có nó. Với 0,03 thì hình vòm chỉ lớn bằng cái mà sự ngẫu nhiên làm ra từ sáu số đọc. Khi ấy không ai nói được là có hình vòm hay không. Đây chỉ là một ước lượng, nhưng nó nói được điều quan trọng. Một chỗ cong mà bạn không thấy không phải là một chỗ cong không có. Một áp kế tốt hơn, hay nhiều số đọc hơn, có thể làm nó hiện ra.
+Tổng bình phương của sáu phần dư là $9{,}4\times10^{-4}$, và căn bậc hai của nó là 0,031. Nếu mỗi số đo có sai số 0,01 thì hình vòm lớn gấp khoảng ba lần sai số, và bạn có thể khá chắc chắn là có nó. Với 0,03 thì hình vòm chỉ lớn bằng cái mà sự ngẫu nhiên làm ra từ sáu số đo. Khi ấy không ai nói được là có hình vòm hay không. Đây chỉ là một ước lượng, nhưng nó nói được điều quan trọng. Một chỗ cong mà bạn không thấy không phải là một chỗ cong không có. Một áp kế tốt hơn, hay nhiều số đo hơn, có thể làm nó hiện ra.
 :::
 
 ::: answer exr:lgs-other-solvent
