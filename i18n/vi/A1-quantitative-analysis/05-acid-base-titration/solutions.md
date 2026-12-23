@@ -63,7 +63,7 @@ Phép thứ nhất: chất nào trong ba chất cũng được; phenolphthalein;
 ::: solution exr:abt-which-dye
 *Hydrochloric acid.* Vách đứng đi từ 3,7 đến 10,3 trong vòng hai giọt mỗi bên, nên cả ba cửa sổ đều nằm trên đó.
 
-*Macetic acid.* Phenolphthalein bắt đầu ở 8,2, ngay tại điểm tương đương. Bromothymol xanh cũng tốt, nếu bạn đi đến màu cuối cùng của nó: ở pH 7,6 phần acid còn lại là $10^{-7{,}6}/10^{-3{,}745} = 0{,}00014$.
+*Formic acid.* Phenolphthalein bắt đầu ở 8,2, ngay tại điểm tương đương. Bromothymol xanh cũng tốt, nếu bạn đi đến màu cuối cùng của nó: ở pH 7,6 phần acid còn lại là $10^{-7{,}6}/10^{-3{,}745} = 0{,}00014$.
 
 *Ammonia.* Methyl đỏ, với 5,3 nằm ở giữa cửa sổ của nó.
 

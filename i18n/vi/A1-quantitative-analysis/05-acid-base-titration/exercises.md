@@ -22,7 +22,7 @@ Một phòng thí nghiệm chuẩn độ 2,000 g giấm. Chất chuẩn độ đ
 Bốn phép chuẩn độ, tất cả đều với 0,100 mol/L trong bình và trong burette:
 
 - hydrochloric acid với sodium hydroxide, kết thúc ở pH 7,0;
-- macetic acid, $\mathrm{p}K_\mathrm{a} = 3{,}745$, với sodium hydroxide, kết thúc ở pH 8,2;
+- formic acid, $\mathrm{p}K_\mathrm{a} = 3{,}745$, với sodium hydroxide, kết thúc ở pH 8,2;
 - ammonia với hydrochloric acid, kết thúc ở pH 5,3;
 - ammonium chloride với sodium hydroxide, kết thúc ở pH 11,0.
 
