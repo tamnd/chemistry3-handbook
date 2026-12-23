@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure o1-13-ether-by-exchange from figs/O1/o1-13-ether-by-exchange.py, function ether_by_exchange; fig:oxy-ether-by-exchange -->
-<metadata id="m3-figure">{"name": "o1-13-ether-by-exchange", "source": "figs/O1/o1-13-ether-by-exchange.py", "function": "ether_by_exchange", "labels": ["fig:oxy-ether-by-exchange"], "sha256": "1b174dbcbe03a25a8a4650edd851582068a25f7ae616db1525ae2970fc337727", "kind": "mechanism", "alt": "A lone pair of the oxygen atom of an ethoxide ion goes to the carbon atom of bromomethane, and the pair of the bond between carbon and bromine goes to bromine. The products are methoxyethane and a bromide ion."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-ether-by-exchange", "source": "figs/O1/o1-13-ether-by-exchange.py", "function": "ether_by_exchange", "labels": ["fig:oxy-ether-by-exchange"], "sha256": "86b87a4c5628d01729065648d74359c11bee3c74b8464b4bddf3053ff886d06f", "kind": "mechanism", "alt": "A lone pair of the oxygen atom of an ethoxide ion goes to the carbon atom of bromomethane, and the pair of the bond between carbon and bromine goes to bromine. The products are methoxyethane and a bromide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

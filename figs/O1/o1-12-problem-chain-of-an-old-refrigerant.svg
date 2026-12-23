@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o1-12-problem-chain-of-an-old-refrigerant from figs/O1/o1-12-problem-chain-of-an-old-refrigerant.py, function ozone_wheel; fig:rad-problem-ozone -->
-<metadata id="m3-figure">{"name": "o1-12-problem-chain-of-an-old-refrigerant", "source": "figs/O1/o1-12-problem-chain-of-an-old-refrigerant.py", "function": "ozone_wheel", "labels": ["fig:rad-problem-ozone"], "sha256": "5944c8866d6bef0a0c85befeff251941fca2f064c0b73f665713cf1613fed551", "kind": "mechanism", "alt": "Left, a molecule CF2Cl2 and ultraviolet light give a chlorine atom, which goes to the top of a wheel. On the right side of the wheel ozone goes in and oxygen comes out. At the bottom is a radical with a question mark. On the left side a single oxygen atom goes in and oxygen comes out."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-problem-chain-of-an-old-refrigerant", "source": "figs/O1/o1-12-problem-chain-of-an-old-refrigerant.py", "function": "ozone_wheel", "labels": ["fig:rad-problem-ozone"], "sha256": "31e00f98bd365b77a5c296876654190952062eb11228a0a5d0c4d8b0b9515199", "kind": "mechanism", "alt": "Left, a molecule CF2Cl2 and ultraviolet light give a chlorine atom, which goes to the top of a wheel. On the right side of the wheel ozone goes in and oxygen comes out. At the bottom is a radical with a question mark. On the left side a single oxygen atom goes in and oxygen comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

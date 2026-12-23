@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o1-08-make-it-leave from figs/O1/o1-08-make-it-leave.py, function make_it_leave; fig:sub-make-it-leave -->
-<metadata id="m3-figure">{"name": "o1-08-make-it-leave", "source": "figs/O1/o1-08-make-it-leave.py", "function": "make_it_leave", "labels": ["fig:sub-make-it-leave"], "sha256": "8ebfb285f37e46fbf71bd1c18063a00ec59609b5d6b011fa5f2b4a7cef065903", "kind": "mechanism", "alt": "Above, with a red cross: 2-methylpropan-2-ol to a cation and a hydroxide ion, which does not happen. Below: a pair of the oxygen atom of the alcohol goes to a proton of an oxonium ion. Now the oxygen atom has a plus sign and two hydrogen atoms, and water leaves with the pair of the bond. The flat cation and water are left."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-make-it-leave", "source": "figs/O1/o1-08-make-it-leave.py", "function": "make_it_leave", "labels": ["fig:sub-make-it-leave"], "sha256": "92e5cb6eecf9b95d8af682c90451f01a653d34c02978bdcabb4f5f5aadfdcae9", "kind": "mechanism", "alt": "Above, with a red cross: 2-methylpropan-2-ol to a cation and a hydroxide ion, which does not happen. Below: a pair of the oxygen atom of the alcohol goes to a proton of an oxonium ion. Now the oxygen atom has a plus sign and two hydrogen atoms, and water leaves with the pair of the bond. The flat cation and water are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

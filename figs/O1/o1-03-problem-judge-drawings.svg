@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.51pt" height="90.07pt" viewBox="0 0 351.51 90.07">
 <!-- figure o1-03-problem-judge-drawings from figs/O1/o1-03-problem-judge-drawings.py, function judge; fig:whe-problem-judge -->
-<metadata id="m3-figure">{"name": "o1-03-problem-judge-drawings", "source": "figs/O1/o1-03-problem-judge-drawings.py", "function": "judge", "labels": ["fig:whe-problem-judge"], "sha256": "f5b6a282be457eb90c37d5e01377ab637d9b3362f3cbf34b2ce8ea026e279c6a", "kind": "structure", "alt": "Four drawings with a nitrogen atom in the middle and three oxygen atoms round it, each oxygen with its lone pairs. In A, B and D there is one double bond, at the top, at the lower left and at the lower right, with a plus on nitrogen and a minus on the two other oxygen atoms. C has two double bonds, no plus on nitrogen and one minus."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-problem-judge-drawings", "source": "figs/O1/o1-03-problem-judge-drawings.py", "function": "judge", "labels": ["fig:whe-problem-judge"], "sha256": "b652b7498ac5e194cdf7452f188cc5d550fdcdac4b7c4231317cf36e4a3a967f", "kind": "structure", "alt": "Four drawings with a nitrogen atom in the middle and three oxygen atoms round it, each oxygen with its lone pairs. In A, B and D there is one double bond, at the top, at the lower left and at the lower right, with a plus on nitrogen and a minus on the two other oxygen atoms. C has two double bonds, no plus on nitrogen and one minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -13,7 +13,7 @@ readout:
     label: {en: "Temperature (K)", vi: "Nhiệt độ (K)"}
     digits: 2
   - key: mark
-    label: {en: "Number on the third ruler", vi: "Số trên thước thứ ba"}
+    label: {en: "Number on the third ruler", vi: "Số trên cây thước thứ ba"}
     digits: 3
   - key: step
     label: {en: "How far it falls for 10 °C more", vi: "Số này giảm bao nhiêu khi nóng thêm 10 °C"}
@@ -21,10 +21,10 @@ readout:
 say:
   cold:
     en: "Below 42.3 °C the mark is in the right half of the third ruler. Cold is on the right."
-    vi: "Dưới 42,3 °C, vạch nằm ở nửa bên phải của thước thứ ba. Lạnh nằm bên phải."
+    vi: "Dưới 42,3 °C, vạch nằm ở nửa bên phải của cây thước thứ ba. Lạnh nằm bên phải."
   warm:
     en: "Above 42.3 °C the mark is in the left half of the third ruler. Warm is on the left."
-    vi: "Trên 42,3 °C, vạch nằm ở nửa bên trái của thước thứ ba. Nóng nằm bên trái."
+    vi: "Trên 42,3 °C, vạch nằm ở nửa bên trái của cây thước thứ ba. Nóng nằm bên trái."
 checks:
   - in: {t: 25}
     out: {kelvin: 298.15, mark: 3.354, step: 0.109, say: cold}

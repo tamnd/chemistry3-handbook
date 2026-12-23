@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o1-03-phenoxide-four-places from figs/O1/o1-03-phenoxide-four-places.py, function phenoxide; fig:whe-phenoxide -->
-<metadata id="m3-figure">{"name": "o1-03-phenoxide-four-places", "source": "figs/O1/o1-03-phenoxide-four-places.py", "function": "phenoxide", "labels": ["fig:whe-phenoxide"], "sha256": "46076fc71d6ff75c1917fc102aeed8f1f31bc74420a9e469a5e4af5cb76d6320", "kind": "mechanism", "alt": "Four drawings of the phenoxide ion with a sign with two heads between them and curved arrows. The minus stands on oxygen, then on the ring atom to the right of the first, then at the far corner, then on the ring atom to the left. A red spot marks it each time."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-phenoxide-four-places", "source": "figs/O1/o1-03-phenoxide-four-places.py", "function": "phenoxide", "labels": ["fig:whe-phenoxide"], "sha256": "aabc946269c92e9af348bf29122cea993e78c90b20484f7a82b58b64ef2fbee9", "kind": "mechanism", "alt": "Four drawings of the phenoxide ion with a sign with two heads between them and curved arrows. The minus stands on oxygen, then on the ring atom to the right of the first, then at the far corner, then on the ring atom to the left. A red spot marks it each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -55,7 +55,7 @@ Lay the chord yourself. Move its end along the curve, and compare its slope with
 :::
 
 ::: example ex:rat-start-of-run-26 (The start of run 26)
-The first reading of run 26 is at 3 minutes. By then 72.9 of the 331.3 mmHg of $\ce{N2O5}$ had reacted. What is the rate at the start?
+The first point of run 26 is at 3 minutes. By then 72.9 of the 331.3 mmHg of $\ce{N2O5}$ had reacted. What is the rate at the start?
 
 *Chord.* $72.9/3 = 24.3$ mmHg/min.
 
