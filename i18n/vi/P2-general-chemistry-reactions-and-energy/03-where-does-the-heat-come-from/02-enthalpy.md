@@ -19,7 +19,7 @@ Khí cần chỗ. Trước đó nó không chiếm chỗ nào, vì nó là một
 Nhiệt có phụ thuộc vào công này không? Hãy nghĩ về phản ứng ấy hai lần, và chỉ nghĩ trên giấy thôi, vì khí trong một bình kín có thể làm vỡ bình. Lượng các chất như nhau, và lần nào nhiệt cũng đi vào cho đến khi chất lỏng trở về 25 °C. Lần thứ nhất, bình đậy kín bằng một cái nắp không dịch chuyển được. Lần thứ hai, bình để hở. @fig:hea-piston-work vẽ không khí thành một pit-tông nằm trên khối khí.
 
 ::: figure fig:hea-piston-work {fig=p2-03-piston-work width=1}
-Cùng một phản ứng với 0,200 mol soda, bắt đầu và kết thúc đều ở 25 °C. (a) Nắp cố định, nên không có công, và 5,77 kJ nhiệt đi vào. (b) Khí nâng pit-tông lên và phải trả 0,50 kJ cho việc đó, nên 6,27 kJ nhiệt đi vào. Tính từ [@wagman1968], như thể toàn bộ khí thoát ra khỏi chất lỏng. Đây là hình vẽ: trong một bình kín, áp suất sẽ tăng và có thể làm vỡ bình, vì vậy đừng bao giờ đậy kín.
+Cùng một phản ứng với 0,200 mol soda, bắt đầu và kết thúc đều ở 25 °C. (a) Nắp cố định, nên không có công, và 5,77 kJ nhiệt đi vào. (b) Khí nâng pit-tông lên và phải trả 0,50 kJ cho việc đó, nên 6,27 kJ nhiệt đi vào. Tính từ [@wagman1968], như thể toàn bộ khí thoát ra khỏi chất lỏng. Đây chỉ là hình vẽ: trong một bình kín, áp suất sẽ tăng và có thể làm vỡ bình, vì vậy đừng bao giờ đậy kín.
 :::
 
 Phản ứng thì như nhau mà nhiệt thì không. Vậy nhiệt không phải là một tính chất của các chất. Nó phụ thuộc vào việc bạn làm gì dọc đường. Với một khoa học về nhiệt thì đó có vẻ là tin xấu. Ta cứu nó bằng một điều kiện.
@@ -92,7 +92,7 @@ Một mol $\ce{H2}$ và nửa mol $\ce{O2}$ nằm trên thứ nước mà chúng
 
 Từ hình này bạn đọc được ba điều.
 
-**Phải để ý đến thể của các chất.** Nếu sản phẩm là hơi nước, có 241,82 kJ đi ra. Nếu là nước lỏng, có 285,83 kJ. \qty{44.01}{kJ} nằm giữa hai số ấy đi ra khi hơi nước ngưng tụ. Vậy hãy viết (g) hay (l) trong phương trình, nếu không thì con số chẳng có nghĩa gì.
+**Phải để ý đến thể của các chất.** Nếu sản phẩm là hơi nước, có 241,82 kJ đi ra. Nếu là nước lỏng, có 285,83 kJ. Phần chênh \qty{44.01}{kJ} giữa hai số ấy thoát ra khi hơi nước ngưng tụ. Vậy hãy viết (g) hay (l) trong phương trình, nếu không thì con số chẳng có nghĩa gì.
 
 **Đường về mang dấu ngược lại.** Muốn tách một mol nước lỏng, bạn phải leo đúng bậc ấy, với $+285{,}83$ kJ.
 

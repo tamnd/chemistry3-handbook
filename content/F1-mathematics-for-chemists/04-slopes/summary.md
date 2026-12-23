@@ -31,7 +31,7 @@ Four ways to a slope, and what you have to watch in each of them.
 | error of a slope: $\sqrt{2}\,\sigma/\Delta t$ | @eq:slo-noise | two readings with separate errors of the size $\sigma$, and a good clock |
 | top of a parabola | @eq:slo-parabola | three readings at equal distances, near the top |
 
-The first four lines are mathematics. They hold for each curve that has a slope, and no experiment can change them. The line of Arrhenius is a law of chemistry with a derivative in it, and it is as good as the law. The last two lines help you to work with readings, and each of them leaves something out.
+The first five lines are mathematics. They hold for each curve that has a slope, and no experiment can change them. The line of Arrhenius is a law of chemistry with a derivative in it, and it is as good as the law. The last two lines help you to work with readings, and each of them leaves something out.
 
 ## Symbols
 

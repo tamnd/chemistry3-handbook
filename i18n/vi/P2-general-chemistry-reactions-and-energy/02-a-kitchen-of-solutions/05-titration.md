@@ -66,7 +66,7 @@ Với chai này thì nhãn ghi đúng. Đây là các con số của một chai 
 @fig:sol-titre-chain cho thấy cả con đường trên một dòng. Chỉ có bước ở giữa là có hoá học. Các bước còn lại là định nghĩa nồng độ, dùng ba lần, và một khối lượng mol.
 
 ::: figure fig:sol-titre-chain {fig=p2-02-titre-chain width=1}
-Từ con số đọc trên burette đến nhãn của chai giấm. Màu tím là phần của hydroxide. Màu nâu là điều suy ra về acid.
+Từ số chỉ của burette đến nhãn của chai giấm. Màu tím là phần của hydroxide. Màu nâu là điều suy ra về acid.
 :::
 
 Thế còn 50 mL nước đã vào bình cùng với giấm? Trong phép tính không có nó, và trông như thể ta đã quên. Không phải vậy. Nước làm acid loãng ra, nhưng nó không đem đến phân tử acid nào và cũng không lấy đi phân tử nào. Burette đếm số phân tử, không đếm nồng độ. Đang làm giữa chừng, bạn cứ tráng thành bình bằng bao nhiêu nước tinh khiết cũng được.
@@ -77,7 +77,7 @@ Bình có thể ướt nước. Burette thì không. Nước trong burette làm 
 
 ## Hãy làm năm lần {#sec:sol-five-times}
 
-Một thể tích chuẩn độ là một con số, và bạn không biết nó tốt đến đâu. @fig:sol-titration-error có năm con số, do máy tính tạo ra. Chúng tôi chọn độ tản mát 0,07 mL, hơn một giọt một chút, và năm con số rút ra được có độ lệch chuẩn 0,057 mL. Trung bình của chúng là 41,62 mL. Trung bình của năm lần tốt hơn một lần là $\sqrt{5}$ lần, nên sai số chuẩn của nó là $0{,}057/\sqrt{5} = 0{,}025$ mL.
+Một thể tích chuẩn độ là một con số, và bạn không biết nó tốt đến đâu. @fig:sol-titration-error có năm con số, do máy tính tạo ra. Chúng tôi chọn độ phân tán 0,07 mL, hơn một giọt một chút, và năm con số rút ra được có độ lệch chuẩn 0,057 mL. Trung bình của chúng là 41,62 mL. Trung bình của năm lần tốt hơn một lần là $\sqrt{5}$ lần, nên sai số chuẩn của nó là $0{,}057/\sqrt{5} = 0{,}025$ mL.
 
 ::: figure fig:sol-titration-error {fig=p2-02-titration-error width=1}
 (a) Năm thể tích chuẩn độ mô phỏng, trung bình của chúng, và một sai số chuẩn ở mỗi bên. (b) Cùng một sai số 0,05 mL, tính theo tỉ lệ với từng thể tích.

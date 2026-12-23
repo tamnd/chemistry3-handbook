@@ -1,0 +1,14 @@
+key: gulbiten2018
+type: article
+authors: [Ozgur Gulbiten, John C. Mauro, Xiaoju Guo, Olus N. Boratav]
+title: "Viscous flow of medieval cathedral glass"
+journal: Journal of the American Ceramic Society
+volume: 101
+number: 1
+year: 2018
+pages: "5-11"
+doi: 10.1111/jace.15092
+open: false
+note: A glass with the composition of a window of Westminster Abbey was melted again, and its viscosity was measured and carried down to room temperature. Only the abstract was read, at OpenAlex.
+uses:
+  I1/08: The viscosity at room temperature is 10^24 to 10^25 Pa s. The largest flow is about 1 nm in a billion years.

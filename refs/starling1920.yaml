@@ -1,0 +1,12 @@
+key: starling1920
+type: book
+authors: [Ernest H. Starling]
+title: "Principles of Human Physiology"
+edition: 3
+publisher: Lea and Febiger, Philadelphia
+year: 1920
+url: https://archive.org/details/principlesofhuma1920star
+open: true
+note: "Page 906: the blood of mammals freezes at about -0.56 °C, between -0.54 and -0.60, like a 0.9 per cent solution of sodium chloride. From page 125: plant cells and red cells in strong and weak solutions."
+uses:
+  P3/11: "The freezing point of blood, and what red cells do in weak and strong salt water."

@@ -1,0 +1,13 @@
+key: kramer2012
+type: article
+authors: [Eric M. Kramer, David R. Myers]
+title: "Five popular misconceptions about osmosis"
+journal: American Journal of Physics
+volume: 80
+year: 2012
+doi: 10.1119/1.4722325
+url: https://doi.org/10.1119/1.4722325
+open: false
+note: "We read the abstract only."
+uses:
+  P3/11: "Wrong pictures of osmosis."

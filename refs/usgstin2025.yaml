@@ -1,0 +1,11 @@
+key: usgstin2025
+type: report
+title: "Mineral Commodity Summaries 2025: Tin"
+publisher: U.S. Geological Survey
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-tin.pdf
+accessed: 2026-12-23
+open: true
+note: What tin was used for in the United States in 2024.
+uses:
+  I1/08: Tinplate 23 percent, chemicals 22, solder 11.

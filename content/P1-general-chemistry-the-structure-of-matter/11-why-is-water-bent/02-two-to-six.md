@@ -37,7 +37,7 @@ Each face of the cube has two H, at the two ends of a diagonal. So all pairs of 
 4. *Half of the angle.* The line up cuts the angle $\theta$ between the two bonds in half, so
 $$ \cos\frac{\theta}{2} = \frac{a}{\sqrt3\,a} = \frac{1}{\sqrt3}. $$
 5. *The whole angle.* With $\cos\theta = 2\cos^2\frac{\theta}{2} - 1$ you get
-$$ \cos\theta = -\frac13, \qquad \theta = 109.47°. $$ {#eq:sha-tetrahedron}
+$$ \cos\theta = -\frac13, \qquad \theta = \qty{109.47}{}°. $$ {#eq:sha-tetrahedron}
 :::
 
 There is a second way, and it needs no cube. Four arrows of the length 1 point from the centre to the corners. They pull equally in all directions, so their sum is zero. Take the parts of all four along the first arrow. The first gives 1, and each of the other three gives $\cos\theta$. So $1 + 3\cos\theta = 0$, and here is $-\frac13$ again.
