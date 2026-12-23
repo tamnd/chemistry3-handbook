@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o1-13-why-oh-stays from figs/O1/o1-13-why-oh-stays.py, function why_oh_stays; fig:oxy-why-stays -->
-<metadata id="m3-figure">{"name": "o1-13-why-oh-stays", "source": "figs/O1/o1-13-why-oh-stays.py", "function": "why_oh_stays", "labels": ["fig:oxy-why-stays"], "sha256": "fff567b8a16db149bc2a54af1d0eaa7458a9dcb6b714444b4b2a8a6a259ad756", "kind": "graph", "alt": "A line with the numbers of acids from minus 8 to 18. Over it stand the leaving groups, under it their acids. Chloride stands at minus 7, water at 0, hydroxide at 14 and an alkoxide near 16. An arrow from hydroxide to water says: one proton more, 14 powers of ten."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-why-oh-stays", "source": "figs/O1/o1-13-why-oh-stays.py", "function": "why_oh_stays", "labels": ["fig:oxy-why-stays"], "sha256": "7d18fd87a64d1209b97071cfd03d76ba018cba6e06090b40a4bfd059c1dbfdef", "kind": "graph", "alt": "A line with the numbers of acids from minus 8 to 18. Over it stand the leaving groups, under it their acids. Chloride stands at minus 7, water at 0, hydroxide at 14 and an alkoxide near 16. An arrow from hydroxide to water says: one proton more, 14 powers of ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

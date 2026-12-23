@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o1-10-one-butane-three-butenes from figs/O1/o1-10-one-butane-three-butenes.py, function butenes; fig:alk-three-butenes -->
-<metadata id="m3-figure">{"name": "o1-10-one-butane-three-butenes", "source": "figs/O1/o1-10-one-butane-three-butenes.py", "function": "butenes", "labels": ["fig:alk-three-butenes"], "sha256": "0a3bbd9a166930cacb9c675dab2a1567be28ca79951f90aea7d947a8a589b54e", "kind": "energy-profile", "alt": "Energy in kilojoules per mole over butane, on a scale that begins at 100. But-1-ene stands at 125.0, (Z)-but-2-ene at 117.9 and (E)-but-2-ene at 114.8. A long arrow goes from each of them down to one common line at the bottom, which is butane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-one-butane-three-butenes", "source": "figs/O1/o1-10-one-butane-three-butenes.py", "function": "butenes", "labels": ["fig:alk-three-butenes"], "sha256": "dc38d6ab836fec71e89858161f629753079363f15a713f0f881182686dea09bb", "kind": "energy-profile", "alt": "Energy in kilojoules per mole over butane, on a scale that begins at 100. But-1-ene stands at 125.0, (Z)-but-2-ene at 117.9 and (E)-but-2-ene at 114.8. A long arrow goes from each of them down to one common line at the bottom, which is butane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

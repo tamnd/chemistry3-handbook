@@ -1,0 +1,3 @@
+- Added: S13, the front matter and the back matter: the preface, three ways through the book, the kit with the safety rules for all home labs, a test with ten questions, two pages for teachers and parents, the milestone with germanium under a coin, its solution, five tables, a list of words with their Vietnamese forms, and the credits of the photographs. Seven figures.
+- Fixed: S13, Chapters 11 and 12: the table of Problem 11.16 no longer breaks over a page, and the three clocks for rocks are a list.
+- Fixed: S13, the labs of Chapters 10 and 11: a splash in an eye is rinsed at once and the call comes during the rinsing; gloves without latex for people with an allergy.
