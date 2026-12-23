@@ -47,7 +47,9 @@
   term:
     en: condensation
     vi: sự ngưng tụ
-  home: S2/06-the-crying-can
+  forms:
+    en: [condenses]
+  home: S2/06-the-crying-can/02-out-of-the-air
   prerequisites: [evaporation]
 
 # S3 Mixing and Separating
