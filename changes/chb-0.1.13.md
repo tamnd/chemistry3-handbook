@@ -1,0 +1,2 @@
+- Changed: The books use chb 0.1.13. A figure that does not fit goes to the top of the next page and the text fills the page. Short tables stay whole, the columns follow their text, and headings, lab starts and the last questions of a box no longer stand alone.
+- Added: A record of `refs/` can say under `uses` what each chapter takes from the work. Only that chapter prints it.
