@@ -53,9 +53,9 @@ The whole puzzle as a table. Red: a row that meets one product only. Begin with 
 
 ::: derivation der:bal-long (The last row)
 The oxygen that goes in is $24g + 4m + 4s$. The oxygen that comes out is $7 \times 3.5g + 4m + 2 \times 42g + 3 \times 66g + 4k + (48g + s)$. The $4m$ stands on both sides and goes out. The multiples of $g$ on the right are $24.5 + 84 + 198 + 48 = 354.5$, so
-$$ 24g + 4s = 354.5g + 4k + s. $$
+$$ 24g + 4s = \qty{354.5}{}g + 4k + s. $$
 The sulfur row says $k = s - m$. Put it in, and collect: $4m = 330.5g + s$. Now use $s = 1.5m - 36.5g$:
-$$ 2.5m = 294g, \qquad m = 117.6g. $$
+$$ \qty{2.5}{}m = 294g, \qquad m = \qty{117.6}{}g. $$
 :::
 
 **Whole numbers.** $117.6$ is $588/5$, so $g$ must be a multiple of 5. The $3.5g$ needs an even $g$. The smallest number that is both is 10. That is where the 10 comes from. With it,

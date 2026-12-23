@@ -81,7 +81,7 @@ Một lá của một kim loại chưa biết đứng trong dung dịch ion củ
 :::
 
 ::: figure fig:ele-problem-which-metal {fig=p2-11-problem-which-metal width=1}
-Dùng cho @exr:ele-which-metal. Sức điện động theo logarit của nồng độ, với $c$ tính bằng mol/L. Số đọc mô phỏng, mỗi số có độ không đảm bảo 2 mV.
+Dùng cho @exr:ele-which-metal. Sức điện động theo logarit của nồng độ, với $c$ tính bằng mol/L. Số đo mô phỏng, mỗi số có độ không đảm bảo 2 mV.
 :::
 
 ::: exercise exr:ele-foil-on-a-filling {level=2 kind=context}
@@ -89,7 +89,7 @@ Một người bạn có chiếc răng trám bằng kim loại cắn phải gi�
 :::
 
 ::: exercise exr:ele-ph-from-volts {level=2 kind=computation}
-Máy đo của @fig:ele-ph-meter chỉ +0,178 V trong nước táo ở 25 °C. pH bằng bao nhiêu? Số đọc có thể sai 3 mV. Độ không đảm bảo của pH lớn bao nhiêu, và $[\ce{H+}]$ có thể sai mấy lần? Nếu thật ra nước táo ở 37 °C thì bạn phải ghi pH bao nhiêu?
+Máy đo của @fig:ele-ph-meter chỉ +0,178 V trong nước táo ở 25 °C. pH bằng bao nhiêu? Số đo có thể sai 3 mV. Độ không đảm bảo của pH lớn bao nhiêu, và $[\ce{H+}]$ có thể sai mấy lần? Nếu thật ra nước táo ở 37 °C thì bạn phải ghi pH bao nhiêu?
 :::
 
 ::: exercise exr:ele-lead-battery {level=2 kind=computation}
