@@ -116,7 +116,7 @@ Câu thứ hai là số 5,708 kJ/mol. Trong Tập P2, định luật này đư�
 
 $$ \Delta_\mathrm{r}G^\circ = -RT \ln K. $$
 
-Ở đây $R$ là hằng số khí và $T$ là nhiệt độ. Ở 25 °C, tức là 298,15 K, một bước của $\ln K$ tốn
+Ở đây $R$ là hằng số khí và $T$ là nhiệt độ. Ở 25 °C, tức là 298,15 K, một bước của $\ln K$ ứng với
 $$ RT = \const[5]{R} \times \qty{298.15}{K} = \qty{2.479}{kJ/mol}. $$
 Một bước của $\log_{10} K$ dài gấp 2,3026 lần bước ấy, và $2{,}479 \times 2{,}3026 = 5{,}708$. Vẫn là định luật ấy, đọc ở mép bên kia của cây thước.
 

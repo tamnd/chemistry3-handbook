@@ -252,7 +252,7 @@
     vi: đường chuẩn
   forms:
     en: [calibration lines]
-  home: A1/11-calibration
+  home: A1/11-calibration/01-a-ruler-you-make-yourself
   prerequisites: [standard-solution]
 - id: matrix-effect
   term:
@@ -260,7 +260,7 @@
     vi: ảnh hưởng của nền mẫu
   forms:
     en: [matrix effects]
-  home: A1/11-calibration
+  home: A1/11-calibration/04-when-the-soup-dims-the-light
   prerequisites: [calibration-line, matrix-of-a-sample]
 - id: standard-addition
   term:
@@ -268,7 +268,7 @@
     vi: phương pháp thêm chuẩn
   forms:
     en: [standard additions]
-  home: A1/11-calibration
+  home: A1/11-calibration/05-add-and-read-backwards
   prerequisites: [calibration-line, matrix-effect]
 - id: internal-standard
   term:
@@ -276,7 +276,7 @@
     vi: chất nội chuẩn
   forms:
     en: [internal standards]
-  home: A1/11-calibration
+  home: A1/11-calibration/05-add-and-read-backwards
   prerequisites: [calibration-line]
 - id: detection-limit
   term:
@@ -284,7 +284,7 @@
     vi: giới hạn phát hiện
   forms:
     en: [detection limits]
-  home: A1/11-calibration
+  home: A1/11-calibration/06-how-little-is-something
   prerequisites: [calibration-line, blank]
 - id: reference-electrode
   term:

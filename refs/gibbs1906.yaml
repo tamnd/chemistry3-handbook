@@ -7,3 +7,5 @@ year: 1906
 url: https://archive.org/details/scientificpaper00gibbgoog
 open: true
 note: Pages 55 to 353 are the paper "On the Equilibrium of Heterogeneous Substances" of 1875 to 1878. The quantity G is on pages 87 and 91, with the letter zeta. Page 93 defines the potential of a substance, our chemical potential, and says which other energies give the same number. Only the pages 55, 56, 87 and 91 to 93 were read for this book.
+uses:
+  P3/09: The years of the paper in which the phase rule stands.
