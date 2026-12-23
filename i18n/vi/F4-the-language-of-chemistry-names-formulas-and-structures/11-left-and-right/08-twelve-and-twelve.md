@@ -27,7 +27,7 @@ Hãy dành một giờ. Bạn cần đất nặn năm màu, 8 cây tăm dài 6,5
 - **Tấm gương** ở yên chỗ nó treo hoặc đứng. Đừng dùng một mảnh kính rời, vì cạnh của nó làm đứt tay.
 - **Không phải để ăn:** đất nặn và những cây tăm này không trở lại bếp. Làm xong thì rửa tay.
 - **Đổ bỏ:** tháo các mô hình ra ngay trong ngày. Đếm tăm: phải đủ cả 8 cây, và không cây nào gãy. Gói chúng vào giấy trước khi bỏ vào thùng rác. Ấn dẹt đất nặn và tìm xem còn mẩu gỗ nào không rồi mới cất đi.
-- **Nếu có chuyện không ổn:** vết thương nhỏ thì rửa bằng nước rồi băng lại. Nếu mẩu gỗ còn nằm trong da, hoặc nếu có gì bắn vào mắt, hãy đi khám bác sĩ. Nếu có người không thở được, hãy gọi số cấp cứu ngay lập tức. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số của nước bạn vào đây trước khi bắt đầu: ______.
+- **Nếu có chuyện không ổn:** vết thương nhỏ thì rửa bằng nước rồi băng lại. Nếu dằm gỗ còn nằm trong da, hoặc nếu có gì bắn vào mắt, hãy đi khám bác sĩ. Nếu có người không thở được, hãy gọi số cấp cứu ngay lập tức. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số của nước bạn vào đây trước khi bắt đầu: ______.
 
 :::
 
@@ -61,7 +61,7 @@ Bên trái: hình mẫu nhìn từ trên xuống, với các mảnh giấy đặ
 ## So sánh
 
 - **Bao nhiêu viên khớp?** Lúc nào bạn cũng làm cho hai viên khớp được, và có xoay khéo đến đâu cũng không hơn hai. Hai viên kia đổi chỗ cho nhau. Vì thế chỉ cần một lần đổi chỗ, hai cái tay nào cũng được: sau bước 9, cả bốn viên đều khớp.
-- **Bao nhiêu mô hình là *R*?** Trang giấy dự đoán 12, vì 24 thứ tự của @fig:han-orders chia thành hai ô bằng nhau. Nhưng sự ngẫu nhiên không đếm đến 12 hộ bạn. @fig:han-twenty-four-builds cho thấy chuyện gì xảy ra khi có nhiều bạn đọc cùng làm.
+- **Bao nhiêu mô hình là *R*?** Phép đếm trên giấy dự đoán 12, vì 24 thứ tự của @fig:han-orders chia thành hai ô bằng nhau. Nhưng sự ngẫu nhiên không đếm đến 12 hộ bạn. @fig:han-twenty-four-builds cho thấy chuyện gì xảy ra khi có nhiều bạn đọc cùng làm.
 
 ::: figure fig:han-twenty-four-builds {fig=f4-11-twenty-four-builds width=1}
 Mỗi kết quả ra thường xuyên đến mức nào khi 24 mô hình được dựng ngẫu nhiên.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure s1-02-nine-materials from figs/S1/s1-02-nine-materials.py, function nine_materials; fig:mat-nine-materials -->
-<metadata id="m3-figure">{"name": "s1-02-nine-materials", "source": "figs/S1/s1-02-nine-materials.py", "function": "nine_materials", "labels": ["fig:mat-nine-materials"], "sha256": "9309142a74fab48d0de5cc817e5e4d788ef32813fe28e7ff747c53b320be64e4", "kind": "drawing", "alt": "Nine cards in three rows. Each has a flat piece of a material, a thing of it, and its name. Wood has brown lines: a chair. Metal shines: a pan. Plastic, red with dots: a bucket. Glass is clear: a jar. Pottery has a blue line: a cup. Paper is white with lines: a book. Cloth has a weave: a shirt. Rubber is green: a boot. Stone has speckles: a stone."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-nine-materials", "source": "figs/S1/s1-02-nine-materials.py", "function": "nine_materials", "labels": ["fig:mat-nine-materials"], "sha256": "65a58937da63f2e2ee0a8220d0ca5f1be5d0a671db7673af7012ab0d05f84ba8", "kind": "drawing", "alt": "Nine cards in three rows. Each has a flat piece of a material, a thing of it, and its name. Wood has brown lines: a chair. Metal shines: a pan. Plastic, red with dots: a bucket. Glass is clear: a jar. Pottery has a blue line: a cup. Paper is white with lines: a book. Cloth has a weave: a shirt. Rubber is green: a boot. Stone has speckles: a stone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

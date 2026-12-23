@@ -10,3 +10,5 @@ pages: "1204"
 doi: 10.1021/ed084p1204
 open: false
 note: Tests and interviews with 91 students, and five groups of wrong ideas about entropy. Only the abstract was read.
+uses:
+  P3/05: "The number of students and the group that takes entropy for disorder."
