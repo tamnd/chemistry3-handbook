@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.04pt" height="180.47pt" viewBox="0 0 319.04 180.47">
 <!-- figure p2-08-short-formula-error from figs/P2/p2-08-short-formula-error.py, function short_formula_error; fig:pro-short-formula-error -->
-<metadata id="m3-figure">{"name": "p2-08-short-formula-error", "source": "figs/P2/p2-08-short-formula-error.py", "function": "short_formula_error", "labels": ["fig:pro-short-formula-error"], "sha256": "e315d222edeb064505484aafb18d3e4467597057c1d3d0c4ed6918c40e8a0bdc", "kind": "graph", "sidecar": "a01487eb30c8daa017af95345616b73848d767eafcb68e5c8e64792fe223ff7a", "alt": "The error of the short formula in percent against the ratio of concentration and acid constant, from 10 to 100 000. It falls from 17 percent at 10 over 5 percent at 100 to 0.7 percent at 5800. A dashed line marks 5 percent, and two points mark ethanoic acid of 0.0010 and of 0.10 moles in a litre."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-short-formula-error", "source": "figs/P2/p2-08-short-formula-error.py", "function": "short_formula_error", "labels": ["fig:pro-short-formula-error"], "sha256": "d127e653a35c12952b48cd54b03687d5391746e02aa7d2154e1baba0bf54d0c5", "kind": "graph", "sidecar": "a72a03559ef795d384b15ee888f0d517eeb1fea3ef3ae46f9b2a7f1b4be15e6c", "alt": "The error of the short formula in percent against the ratio of concentration and acid constant, from 10 to 100,000. It falls from 17 percent at 10 over 5 percent at 100 to 0.7 percent at 5800. A dashed line marks 5 percent, and two points mark ethanoic acid of 0.0010 and of 0.10 moles in a litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

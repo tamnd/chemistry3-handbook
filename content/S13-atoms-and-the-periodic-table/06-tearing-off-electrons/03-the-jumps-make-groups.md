@@ -62,7 +62,7 @@ The first leap comes after one electron in sodium, after two in magnesium, after
 
 Suppose that you get a list of prices and no name. @fig:tea-find-the-fence shows such an atom. A fence after the second bar is wrong, because the price only doubles there. After the fourth bar it grows six times. So the atom has four outer electrons.
 
-::: figure fig:tea-find-the-fence {fig=s13-06-find-the-fence width=1}
+::: figure fig:tea-find-the-fence {fig=s13-06-find-the-fence width=1 interactive=find-the-fence}
 The same six prices twice. On the left the fence is a try. On the right it stands at the leap.
 :::
 

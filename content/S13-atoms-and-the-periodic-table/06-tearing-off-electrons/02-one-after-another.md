@@ -4,7 +4,7 @@ title: One after another
 
 Why stop after one electron? The ion $\ce{Na+}$ has ten more. You can take the second one, then the third, until only the bare nucleus is left. Each step has its own price. @fig:tea-peel-sodium shows the atom after three steps.
 
-::: figure fig:tea-peel-sodium {fig=s13-06-peel-sodium width=1}
+::: figure fig:tea-peel-sodium {fig=s13-06-peel-sodium width=1 interactive=strip-sodium}
 Three electrons are taken and paid. What does the fourth one cost? The nucleus is drawn far too large, and the cloud shows only how many electrons are left.
 :::
 
