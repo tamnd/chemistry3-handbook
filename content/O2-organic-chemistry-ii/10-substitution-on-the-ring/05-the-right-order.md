@@ -70,7 +70,7 @@ A benzoyl group sends to *meta*. If a reduction turns its C=O into $\ce{CH2}$, a
 One guest in two coats. With C=O on the ring the arrow goes to *meta*. After the reduction it goes to *ortho* and *para*. The two products have the same formula.
 :::
 
-There is a second trick, and you know its actor already. The sulfonic acid group comes and goes (@sec:dir-both-ways). Suppose that you want toluene with bromine only *beside* the methyl group. Without help, much of the bromine goes opposite. So put a sulfonic acid group on that chair first. It is large, and it likes the *para* place. Now bromine comes. $\ce{CH3}$ wants it beside itself, and the sulfonic acid, seen from its own place, wants it at *meta*. That is the same place. Then take the blocker off again. What stays is 2-bromotoluene. It is three steps in place of one, and no hour goes by in which you must separate two products that are almost alike.
+There is a second trick, and you know its actor already. The sulfonic acid group comes and goes (@sec:dir-both-ways). Suppose that you want toluene with bromine only *beside* the methyl group. Without help, much of the bromine goes opposite. So put a sulfonic acid group on that chair first. It is large, and at *para* there is room for it. Now bromine comes. $\ce{CH3}$ wants it beside itself, and the sulfonic acid, seen from its own place, wants it at *meta*. That is the same place. Then take the blocker off again. What stays is 2-bromotoluene. It is three steps in place of one, and no hour goes by in which you must separate two products that are almost alike.
 
 ::: check chk:dir-plan
 @fig:dir-check-plan has three products. All start from benzene.

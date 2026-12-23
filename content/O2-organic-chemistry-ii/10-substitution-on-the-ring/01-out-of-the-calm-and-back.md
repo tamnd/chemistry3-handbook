@@ -10,7 +10,7 @@ Bromine meets benzene, in three views. On the left, what a chemist sees behind t
 
 All of this happens behind the glass of a fume hood, and not at a kitchen table. Liquid bromine burns the skin, and its vapour hurts the lungs [@njbromine2017]. Benzene can cause cancer [@ncibenzene2024], and its vapour catches fire. In this book both are drawings and numbers.
 
-The two liquids mix and stay orange. Hours later they are still orange. Then somebody adds a little iron or iron bromide, and now the colour fades. A gas leaves the flask, and in moist air it makes a white mist. The gas is hydrogen bromide.
+The two liquids mix and stay orange. Hours later they are still orange. Then somebody adds a little iron or iron bromide, and now the colour fades. A gas leaves the flask, and in moist air it makes a white mist. The gas is hydrogen bromide, and it burns the skin, the eyes and the lungs [@njhydrogenbromide2009].
 
 So the ring can react, and it needs a helper for it, which an alkene does not. And there is a second difference, more important than the first. Look at what comes out:
 $$ \ce{C6H6 + Br2 -> C6H5Br + HBr} $$
@@ -52,7 +52,7 @@ One ion in three drawings. The sign between them is the double-headed arrow, so 
 
 Try to put the plus on number 3. You will need a carbon atom with five bonds, or two single electrons, for it. It does not work, and it is not your fault. This is the most useful fact of the whole chapter: *beside, opposite, beside*. The two places in between stay out of it.
 
-Is it only a rule for drawings? One can ask the ion itself. In an extremely strong acid and in the cold, a benzene ring takes up a hydrogen ion and stays like this for a long time. Then a spectrometer with a magnet can measure how poor each carbon atom is (Chapter 7 of A2 tells how). From such spectra a share of the plus was worked out for each place in 1961. Beside the $\ce{CH2}$ it is 0.22, one further on 0.16, and opposite 0.25 [@taylor1968].
+Is it only a rule for drawings? One can ask the ion itself. In an extremely strong acid and in the cold, a benzene ring takes up a hydrogen ion and stays like this for a long time. Then a spectrometer with a magnet can measure how poor each carbon atom is (Chapter 7 of A2 tells how). In 1961 a share of the plus was worked out from such a spectrum for each place. The ion was not the one of benzene, but one that lives longer, with five methyl groups on its ring. Beside the carbon atom with four partners the share is 0.22, one further on 0.16, and opposite 0.25 [@taylor1968]. We take these numbers for our ion too, as a good guess.
 
 Add them up: $2 \times 0.22 + 2 \times 0.16 + 0.25 = 1.01$. This is one plus, as it must be, up to the rounding. The three places of our drawings are the poorest ones, and the one opposite is the poorest of all. And the places in between are not at zero. They have less of the charge, and still they have some. Our three drawings say where most of it is. They do not say that the rest is nothing. Remember this for later, when one number does not fit.
 

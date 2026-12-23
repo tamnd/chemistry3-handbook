@@ -26,7 +26,7 @@ In the second one every atom has eight electrons. The plus stands on oxygen ther
 
 This newcomer has two good manners. The first: it stays what it is. A simple cation of carbon moves atoms around until it is a better one (@def:alk-rearrangement), and the acylium ion has no reason to. The second: it comes only once. The ketone at the end pulls electrons out of the ring, so the product is a poorer giver than the start, and a second acyl group finds a slow partner [@wikipediafriedelcrafts2026]. You get one product with one group.
 
-It also has a price. The oxygen atom of the new ketone holds on to the aluminium. So each molecule of product keeps one molecule of the helper, and $\ce{AlCl3}$ is no real catalyst here [@wikipediafriedelcrafts2026]. You need as much of it as of the ring. For a factory that is a great deal of waste, and it is one reason why chemists look for other ways.
+It also has a price. The oxygen atom of the new ketone holds on to the aluminium. So each molecule of product keeps one molecule of the helper, and $\ce{AlCl3}$ is no real catalyst here [@wikipediafriedelcrafts2026]. You need as much of it as of the ring. It also burns the skin and can react violently with water [@njaluminumchloride2008]. For a factory that is a great deal of waste, and it is one reason why chemists look for other ways.
 
 ## An alkyl group {#sec:dir-alkyl}
 

@@ -6,7 +6,7 @@ Roger Taylor, "Substitution Reactions in Aromatic Systems", *Chimia* 22 (1968), 
 
 - `extract/factors.csv`: partial rate factors for the exchange of a heavy hydrogen atom of the ring against a light one, from Tables 7, 8 and 9 and formula 20. One place of benzene has the factor 1.
 - `extract/ortho-to-para.csv`: Table 11 of page 5, half of the *ortho* product divided by the *para* product, for reactions that are more and more choosy. One row of the page has no factor for toluene, and its cell is empty here. The third column of rings (biphenyl) and the column of the acids are not copied.
-- `extract/charges.csv`: formula 13 of page 5, the positive charge at three places of the ion, from the shifts of a methylated ion in the nuclear magnetic resonance.
+- `extract/charges.csv`: formula 13 of page 5, the positive charge at three places of the ion, from the shifts of an ion with five methyl groups on its ring in the nuclear magnetic resonance.
 - `extract/speeds-and-shares.csv`: ours. The speed of a ring is the sum of its factors divided by 6, and a share is the factor times the number of its places, divided by the sum. `fetch.py --check` works them out again.
 
 | Column | What it holds |

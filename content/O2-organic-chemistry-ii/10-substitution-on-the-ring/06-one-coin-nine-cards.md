@@ -66,5 +66,5 @@ For *o*-xylene the factors themselves: 1335 for each place beside a methyl group
 
 **What you should find.** Toluene 219, 6.1 and 450. Anisole 73,000, about 3 and 190,000. Chlorobenzene 0.035, 0.001 and 0.16. For *o*-xylene the forecast is 1336 and 2745. So the shares are 33 % and 67 % in the forecast, and 41 % and 59 % in the measurement.
 
-**What it says.** The *meta* share of anisole has one digit only, so its factor is uncertain by about a quarter. A small share is a bad place to look for a sharp number. And multiplying works well for one place and less well for the other. A model that is right within a factor of 1.5 over a range of a hundred million is a good one all the same. You only have to know which of the two you need.
+**What it says.** The *meta* share of anisole has one digit only, so its factor is uncertain by about a quarter. A small share is a bad place to look for a sharp number. And multiplying works well for one place and less well for the other. You tested it here on two places of one ring, and the worse of the two was too high by 45 %. For the question "which place is faster?" this is good enough. For the exact shares it is not. For other rings you do not know yet how good it is.
 :::

@@ -78,6 +78,8 @@ The exchange of hydrogen on toluene was measured in several acids. @fig:dir-prob
 | 4 | 450 | 0.49 |
 | 5 | 3800 | 0.28 |
 
+Acid 4 was measured at 70 °C and the others at 25 °C, so compare acid 4 with care.
+
 1. In which acid is the newcomer the choosiest?
 2. Work out the share of *ortho* among all that go to *ortho* or *para*, for acids 1 and 5. Do not forget that there are two *ortho* places.
 3. A friend says: "In acid 5 there is less *ortho* because the place is too narrow." *tert*-Butylbenzene has 0.95 in acid 1 and 0.45 in acid 4. Does this support him?

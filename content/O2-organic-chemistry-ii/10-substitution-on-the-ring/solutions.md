@@ -171,7 +171,7 @@ For @exr:dir-third-guest: the free places with their factors. The colour shows h
 
 ::: solution exr:dir-pyridine
 1. For place 2 the plus stands on 3, on 5 and on N. For place 4 it stands on 3, on 5 and on N. For place 3 it stands on 2, on 4 and on 6, always on carbon.
-3. In anisole the oxygen atom comes with an extra pair, and with the plus it still has eight electrons and three bonds. In pyridine N is a member of the ring. Its lone pair lies in the plane and cannot reach the π cloud. When the plus stands on N, it has two bonds, one lone pair and six electrons. An atom that pulls harder than carbon does not like that.
+3. In anisole the oxygen atom comes with an extra pair, and with the plus it still has eight electrons and three bonds. In pyridine N is a member of the ring. Its lone pair lies in the plane and cannot reach the π cloud. When the plus stands on N, it has two bonds, one lone pair and six electrons. For an atom that pulls harder than carbon this costs a great deal of energy.
 4. The lone pair is free and takes the hydrogen ion before anything happens to the ring. A second plus then has to come onto a ring that carries one. But without any acid it is slow too, because N pulls electrons out of all places.
 :::
 

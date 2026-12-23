@@ -73,6 +73,8 @@ Shares above and factors below, for three rings. In the lower part the scale goe
 
 And here is a small thing that our nine drawings did not promise. Why does methyl help at *meta* at all, when no drawing puts the plus under it? Remember the shares of the plus in the ion. The places in between had 0.16 each, and not zero. A guest there gives a little help to a little charge.
 
+Anisole has a larger surprise at the same place. Oxygen pulls, and no drawing lets its pair reach the plus from *meta*. From the pull by itself you would expect a factor below 1. But 3.3 was measured. So even there a little of the pair must arrive, more than the pull takes away. This is a guess with a reason, and not a proof.
+
 A factor can be turned into a height. You did it in O1 with two rates (@der:hil-ratio-from-difference). The factors were measured at 70 °C, so the sum needs this temperature. A factor of 450 means a pass that is
 $$ RT \ln 450 = 2.853 \times 6.11 = 17.4 \text{ kJ/mol} $$
 lower than for one place of benzene. For *ortho* it is 15.4, and for *meta* 5.2. For anisole the *para* pass is lower by 34.7 kJ/mol. For chlorobenzene *para* is higher by 5.2 and *meta* by 19.7. These few kilojoules make all the difference between one product and another.
