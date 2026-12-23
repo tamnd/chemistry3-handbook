@@ -46,7 +46,7 @@ $$ \text{mức tiết kiệm nguyên tử} = \frac{\text{khối lượng sản p
 Tất cả những gì phải cho vào để có 100 g sắt. Phần màu xanh, tức là sắt, dài bằng nhau ở cả hai thanh. Phần bên cạnh thì không.
 :::
 
-Các nguyên tắc của hoá học xanh hỏi đến con số này. Cơ quan bảo vệ môi trường của Hoa Kì có một danh sách mười hai điều. Điều thứ hai yêu cầu nhà hoá học lập kế hoạch sao cho sản phẩm giữ được nhiều nhất phần ban đầu, và "bỏ phí ít nguyên tử hoặc không bỏ phí nguyên tử nào" [@epagreen2026].
+Các nguyên tắc của hoá học xanh hỏi đến con số này. Cơ quan bảo vệ môi trường của Hoa Kỳ có một danh sách mười hai điều. Điều thứ hai yêu cầu nhà hoá học lập kế hoạch sao cho sản phẩm giữ được nhiều nhất phần ban đầu, và "bỏ phí ít nguyên tử hoặc không bỏ phí nguyên tử nào" [@epagreen2026].
 
 ## Hai con số, hai câu hỏi {#sec:yld-two-numbers}
 

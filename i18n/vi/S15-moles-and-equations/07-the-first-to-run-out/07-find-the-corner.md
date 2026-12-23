@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Các con số này là tưởng tượng.** Chúng tôi đặt ra chúng cho trang này, với độ tản mát nhỏ như một cái cân thường cho. Chúng tôi đã tìm một bảng số in sẵn của một lần làm như thế, có nguồn mở, và không tìm thấy.
+**Các con số này là tưởng tượng.** Chúng tôi đặt ra chúng cho trang này, với độ phân tán nhỏ như một cái cân thường cho. Chúng tôi đã tìm một bảng số in sẵn của một lần làm như thế, có nguồn mở, và không tìm thấy.
 
 Các điểm thật không nằm trên một đường. Chúng nằm gần đường ấy. Vậy điểm gấp khúc không phải là điểm mà bạn đọc được từ một danh sách. Bạn tìm nó bằng thước.
 
@@ -47,7 +47,7 @@ Vạch thứ nhất đi qua số 0, vì không có baking soda thì không có k
 
 Đó là 0,0333 mol baking soda, và vì vậy là 0,0333 mol acid. Khối lượng của nó là 0,0333 mol × 60,05 g/mol = 2,00 g. Trong 50,2 g giấm, đó là 4,0 phần trăm. Độ cao cũng cho kết quả ấy: 1,47 g CO₂ là 0,0334 mol.
 
-Bạn được điểm gấp khúc ở 2,7 g hay ở 2,9 g? Như thế là tốt. Một vạch kẻ bằng mắt qua các điểm tản mát có thể lệch 0,1 g. Khi ấy giấm của bạn có từ 3,8 đến 4,1 phần trăm acid.
+Bạn được điểm gấp khúc ở 2,7 g hay ở 2,9 g? Như thế là tốt. Một vạch kẻ bằng mắt qua các điểm phân tán có thể lệch 0,1 g. Khi ấy giấm của bạn có từ 3,8 đến 4,1 phần trăm acid.
 
 ## Sao không đọc luôn từ một cốc?
 

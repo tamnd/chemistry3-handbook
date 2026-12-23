@@ -7,10 +7,10 @@ reviewed_by: ""
 ---
 
 ::: figure fig:yld-chocolate {fig=s15-08-chocolate width=1}
-Người đầu bếp làm chảy 100 g sô-cô-la rồi rót vào khuôn. Khuôn nhận được 87 g. Các con số là tưởng tượng.
+Người đầu bếp làm chảy 100 g chocolate rồi rót vào khuôn. Khuôn nhận được 87 g. Các con số là tưởng tượng.
 :::
 
-Người đầu bếp cho 100 g sô-cô-la vào bát và làm cho chảy ra. Rồi người ấy rót nó vào một cái khuôn, và cái khuôn đứng trên cân. Cân chỉ thêm 87 g so với lúc trước.
+Người đầu bếp cho 100 g chocolate vào bát và làm cho chảy ra. Rồi người ấy rót nó vào một cái khuôn, và cái khuôn đứng trên cân. Cân chỉ thêm 87 g so với lúc trước.
 
 13 g kia ở đâu? Căn bếp nhà bạn đã cho bạn câu trả lời. Hãy nhìn cái bát, cái thìa và mấy đầu ngón tay của người đầu bếp trong @fig:yld-chocolate.
 

@@ -44,7 +44,7 @@ Hãy đọc phần này trước. Muối là muối trong bếp, nhưng ăn quá
 **Ngày thứ nhất.**
 
 1. Viết "thí nghiệm, không phải đồ ăn" lên các cốc và lên đĩa.
-2. Cân cái đĩa không, đã khô. Cân tờ giấy lọc khô. Ghi lại cả hai, đến 0,01 g.
+2. Cân cái đĩa rỗng, đã khô. Cân tờ giấy lọc khô. Ghi lại cả hai, đến 0,01 g.
 3. Cân 10,0 g muối vào cốc thứ nhất.
 4. Thêm khoảng 50 mL nước và khuấy cho đến khi không còn thấy hạt nào.
 5. Đặt giấy lọc vào cốc thứ hai, và gập mép giấy qua miệng cốc. Rót nước muối qua giấy, mỗi lần một ít.

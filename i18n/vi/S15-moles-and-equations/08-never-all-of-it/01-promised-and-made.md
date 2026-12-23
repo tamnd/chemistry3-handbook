@@ -79,7 +79,7 @@ Mỗi chất phản ứng đưa ra một lời hứa riêng. Lời hứa nhỏ h
 
 **Hiệu suất.** 0,87 g chia cho 1,00 g là 0,87. Hiệu suất là 87 phần trăm.
 
-**Kiểm tra.** Còn thiếu 13 phần trăm đá phấn, giống như 13 g sô-cô-la.
+**Kiểm tra.** Còn thiếu 13 phần trăm đá phấn, giống như 13 g chocolate.
 :::
 
 ::: figure fig:yld-three-views-yield {fig=s15-08-three-views-yield width=1}

@@ -159,7 +159,7 @@ Trong hình vẽ của bạn phải có 11 phân tử. Lúc đầu trong hộp c
 :::
 
 ::: answer exr:yld-ions-after-the-filter
-Trên giấy lọc có 3 Ca²⁺ và 3 CO₃²⁻. Trong nước có 8 Na⁺, 6 Cl⁻ và 1 CO₃²⁻. Các điện tích cộng lại bằng không.
+Trên giấy lọc có 3 Ca²⁺ và 3 CO₃²⁻. Trong nước có 8 Na⁺, 6 Cl⁻ và 1 CO₃²⁻. Các điện tích cộng lại bằng 0.
 :::
 
 ::: solution exr:yld-ions-after-the-filter
@@ -167,7 +167,7 @@ Trên giấy lọc có 3 Ca²⁺ và 3 CO₃²⁻. Trong nước có 8 Na⁺, 6 
 
 (b) Mỗi Ca²⁺ nhận một CO₃²⁻. Vậy trên giấy lọc có 3 cặp, và còn dư một CO₃²⁻. Nó ở trong nước, cùng với mọi Na⁺ và mọi Cl⁻.
 
-(c) Trong nước: 8 × (+1) + 6 × (−1) + 1 × (−2) = 0. Nó phải bằng không, vì hai giọt không mang điện tích, và các cặp trên giấy lọc cũng không.
+(c) Trong nước: 8 × (+1) + 6 × (−1) + 1 × (−2) = 0. Nó phải bằng 0, vì hai giọt không mang điện tích, và các cặp trên giấy lọc cũng không.
 
 Một giọt thật có nhiều ion hơn thế này rất nhiều, và một vài Ca²⁺ cũng ở lại trong nước.
 :::

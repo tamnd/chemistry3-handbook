@@ -18,7 +18,7 @@ Trong @ex:run-ammonia ta cho vào 28,0 g nitơ và 3,00 g hydrogen. Cuối cùng
 Khối lượng trước và sau. Hai thanh dài bằng nhau. Một phần của thanh thứ hai không phải là sản phẩm, mà là nitơ không tìm được bạn.
 :::
 
-Vậy phần dư không phải là số không. Nó có khối lượng, và phải có người tách nó khỏi sản phẩm. Trong nhà máy, việc ấy tốn năng lượng và tốn tiền.
+Vậy phần dư không phải là không có gì. Nó có khối lượng, và phải có người tách nó khỏi sản phẩm. Trong nhà máy, việc ấy tốn năng lượng và tốn tiền.
 
 Hãy dùng điều này cho một phép kiểm tra chỉ mất mười giây. Tính riêng khối lượng phần dư. Rồi cộng với khối lượng sản phẩm. Tổng phải bằng khối lượng đã đi vào.
 

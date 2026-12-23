@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Các nhà hoá học thu được hiệu suất bao nhiêu? Một cơ sở dữ liệu có hàng nghìn phản ứng lấy từ các bằng sáng chế mà Hoa Kì cấp năm 1976 [@ord1976; @kearnes2021]. Một chương trình đã đọc các bằng sáng chế ấy và ghi lại hiệu suất. Với 2333 sản phẩm, nó tìm được một con số tính theo phần trăm.
+Các nhà hoá học thu được hiệu suất bao nhiêu? Một cơ sở dữ liệu có hàng nghìn phản ứng lấy từ các bằng sáng chế mà Hoa Kỳ cấp năm 1976 [@ord1976; @kearnes2021]. Một chương trình đã đọc các bằng sáng chế ấy và ghi lại hiệu suất. Với 2333 sản phẩm, nó tìm được một con số tính theo phần trăm.
 
 Chưa có ai so các con số này với những trang in. Vì vậy một vài con số có thể sai.
 

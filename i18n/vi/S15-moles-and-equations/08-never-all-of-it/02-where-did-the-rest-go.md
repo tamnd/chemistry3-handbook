@@ -14,7 +14,7 @@ reviewed_by: ""
 Bốn chỗ mà phần còn thiếu có thể nằm. Ở hai chỗ có chính sản phẩm. Ở hai chỗ kia, sản phẩm chưa bao giờ sinh ra.
 :::
 
-**1. Nó còn dính trên đồ dùng.** Bột dính vào cốc, vào thìa và vào giấy lọc. Những hạt mịn lọt qua giấy. Đây là phần sô-cô-la trên các ngón tay.
+**1. Nó còn dính trên đồ dùng.** Bột dính vào cốc, vào thìa và vào giấy lọc. Những hạt mịn lọt qua giấy. Đây là phần chocolate trên các ngón tay.
 
 **2. Nó còn ở trong nước.** Chất rắn nào cũng tan một chút, kể cả đá phấn. Khi bạn đổ nước đi, phần đã tan đi theo nước.
 
