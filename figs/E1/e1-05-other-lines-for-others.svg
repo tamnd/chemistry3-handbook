@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-05-other-lines-for-others from figs/E1/e1-05-other-lines-for-others.py, function other_lines; fig:tea-others -->
-<metadata id="m3-figure">{"name": "e1-05-other-lines-for-others", "source": "figs/E1/e1-05-other-lines-for-others.py", "function": "other_lines", "labels": ["fig:tea-others"], "sha256": "42f7bdb227bfe18e97f27316d4122645f83168bd4578168ffb7eec7b40bd4bb0", "kind": "graph", "alt": "A table. Healthy adults who are not pregnant: up to 400 mg on one day and up to 200 mg at one time. Pregnant or breast-feeding women: up to 200 mg on one day. Children and teenagers: 3 mg for each kilogram of body weight on one day."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-other-lines-for-others", "source": "figs/E1/e1-05-other-lines-for-others.py", "function": "other_lines", "labels": ["fig:tea-others"], "sha256": "1e2807c94f4c1bed28e455232e78f5ccc5508f9711489cb94481090ddbb8bf19", "kind": "graph", "alt": "A table. Healthy adults who are not pregnant: up to 400 mg on one day and up to 200 mg at one time. Pregnant or breast-feeding women: up to 200 mg on one day. Children and teenagers: 3 mg for each kilogram of body weight on one day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

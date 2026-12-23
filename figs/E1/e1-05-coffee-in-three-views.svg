@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure e1-05-coffee-in-three-views from figs/E1/e1-05-coffee-in-three-views.py, function views; fig:tea-three-views -->
-<metadata id="m3-figure">{"name": "e1-05-coffee-in-three-views", "source": "figs/E1/e1-05-coffee-in-three-views.py", "function": "views", "labels": ["fig:tea-three-views"], "sha256": "c8893792c4e6a7aa9d82e7429d06e4b9ac60541b05431d351c6565aa6a16d19b", "kind": "three-views", "alt": "Three views. What you see: a cup of dark coffee. What the particles do: two violet shapes of caffeine, three brown ones of a brown molecule, a blue ion and small pale balls lie among each other. What the symbols say: the drawing of caffeine, C8H10N4O2, and under it chlorogenic acid, C16H18O9."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-coffee-in-three-views", "source": "figs/E1/e1-05-coffee-in-three-views.py", "function": "views", "labels": ["fig:tea-three-views"], "sha256": "128964042cbd4341c3bff6100b3c6a854c07df637f6730521cd51aa608f883b1", "kind": "three-views", "alt": "Three views. What you see: a cup of dark coffee. What the particles do: two violet shapes of caffeine, three brown ones of a brown molecule, a blue ion and small pale balls lie among each other. What the symbols say: the drawing of caffeine, C8H10N4O2, and under it chlorogenic acid, C16H18O9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure e1-05-half-and-half-again from figs/E1/e1-05-half-and-half-again.py, function halves; fig:tea-half -->
-<metadata id="m3-figure">{"name": "e1-05-half-and-half-again", "source": "figs/E1/e1-05-half-and-half-again.py", "function": "halves", "labels": ["fig:tea-half"], "sha256": "b91b87dbda57d90a30fb2b093a96eb107a6a127cc9b63f480540ab2820170d43", "kind": "graph", "alt": "Milligrams of caffeine against the hours after one cup. The curve falls from 90 to 45 after 5 hours, 22.5 after 10, 11 after 15 and 6 after 20 hours."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-half-and-half-again", "source": "figs/E1/e1-05-half-and-half-again.py", "function": "halves", "labels": ["fig:tea-half"], "sha256": "52a64874483d9def1218d94c95c80072c17d6641ff5cde53b806427543362fbb", "kind": "graph", "alt": "Milligrams of caffeine against the hours after one cup. The curve falls from 90 to 45 after 5 hours, 22.5 after 10, 11 after 15 and 6 after 20 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

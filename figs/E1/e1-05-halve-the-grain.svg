@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure e1-05-halve-the-grain from figs/E1/e1-05-halve-the-grain.py, function halve; fig:tea-halve -->
-<metadata id="m3-figure">{"name": "e1-05-halve-the-grain", "source": "figs/E1/e1-05-halve-the-grain.py", "function": "halve", "labels": ["fig:tea-halve"], "sha256": "f9deb211a90693a23be1491069f2436e8714707bc28b3abd66081777d515928e", "kind": "drawing", "alt": "Left one cube with an edge of 0.8 mm and a surface of 3.84 square millimetres. Right eight cubes with an edge of 0.4 mm that together have 7.68 square millimetres. The mass is the same."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-halve-the-grain", "source": "figs/E1/e1-05-halve-the-grain.py", "function": "halve", "labels": ["fig:tea-halve"], "sha256": "0cf1b3e4cc00c39118effca3cbcf766c839e93c0477c8df24442895cd7c2bd24", "kind": "drawing", "alt": "Left one cube with an edge of 0.8 mm and a surface of 3.84 square millimetres. Right eight cubes with an edge of 0.4 mm that together have 7.68 square millimetres. The mass is the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

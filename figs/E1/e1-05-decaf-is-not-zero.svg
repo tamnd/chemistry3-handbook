@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.79pt" height="93.67pt" viewBox="0 0 352.79 93.67">
 <!-- figure e1-05-decaf-is-not-zero from figs/E1/e1-05-decaf-is-not-zero.py, function decaf; fig:tea-decaf -->
-<metadata id="m3-figure">{"name": "e1-05-decaf-is-not-zero", "source": "figs/E1/e1-05-decaf-is-not-zero.py", "function": "decaf", "labels": ["fig:tea-decaf"], "sha256": "5287aca4ab661effb87af4236e0f5cf24544b3794656fb6d5afc4ea5c6bb42e5", "kind": "graph", "alt": "Two lying bars in milligrams of caffeine for a cup of 237 mL. Coffee has 75 to 165 mg. Coffee without caffeine has 2 to 15 mg."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-decaf-is-not-zero", "source": "figs/E1/e1-05-decaf-is-not-zero.py", "function": "decaf", "labels": ["fig:tea-decaf"], "sha256": "ec604d49b24ce9148873eec3cd14e851530c9fc3f67d4601c861bec1798b06de", "kind": "graph", "alt": "Two lying bars in milligrams of caffeine for a cup of 237 mL. Coffee has 75 to 165 mg. Coffee without caffeine has 2 to 15 mg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

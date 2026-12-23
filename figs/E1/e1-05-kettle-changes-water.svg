@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure e1-05-kettle-changes-water from figs/E1/e1-05-kettle-changes-water.py, function boiled; fig:tea-kettle -->
-<metadata id="m3-figure">{"name": "e1-05-kettle-changes-water", "source": "figs/E1/e1-05-kettle-changes-water.py", "function": "boiled", "labels": ["fig:tea-kettle"], "sha256": "b343b0bb0d9f5859a54eae5930acde4f24648a37faad4c8c5bba7591f4d8e1cc", "kind": "drawing", "alt": "Left a jug of hard water with eight calcium balls. In the middle a kettle with a crust of limescale. Right a cup with five calcium balls: a part of the calcium has stayed in the kettle."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-kettle-changes-water", "source": "figs/E1/e1-05-kettle-changes-water.py", "function": "boiled", "labels": ["fig:tea-kettle"], "sha256": "11bb21320f0dee0653c096f1aa02afadc0c7eef398a941957fb041dce01af965", "kind": "drawing", "alt": "Left a jug of hard water with eight calcium balls. In the middle a kettle with a crust of limescale. Right a cup with five calcium balls: a part of the calcium has stayed in the kettle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

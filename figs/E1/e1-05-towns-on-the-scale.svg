@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-05-towns-on-the-scale from figs/E1/e1-05-towns-on-the-scale.py, function towns; fig:tea-towns -->
-<metadata id="m3-figure">{"name": "e1-05-towns-on-the-scale", "source": "figs/E1/e1-05-towns-on-the-scale.py", "function": "towns", "labels": ["fig:tea-towns"], "sha256": "4435fd42c9c359a9e2c3d9e8e89427c72bc36f6cd5687ec933df2c903c2c85de", "kind": "drawing", "alt": "A bar from 0 to 400 milligrams per litre in five classes from soft to hard. Town A at 30 has a clear cup without a skin, town B at 175 a thin skin, and town C at 330 a darker cup with a thick skin."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-towns-on-the-scale", "source": "figs/E1/e1-05-towns-on-the-scale.py", "function": "towns", "labels": ["fig:tea-towns"], "sha256": "4d382c5303b1979527d6def51ddbec60a1bb241fefcf539561f8d176c574b410", "kind": "drawing", "alt": "A bar from 0 to 400 milligrams per litre in five classes from soft to hard. Town A at 30 has a clear cup without a skin, town B at 175 a thin skin, and town C at 330 a darker cup with a thick skin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

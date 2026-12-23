@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure e1-05-a-place-for-two from figs/E1/e1-05-a-place-for-two.py, function place; fig:tea-place -->
-<metadata id="m3-figure">{"name": "e1-05-a-place-for-two", "source": "figs/E1/e1-05-a-place-for-two.py", "function": "place", "labels": ["fig:tea-place"], "sha256": "3dd8700840d55a2f6b9a5082be2e487602a61d9529f1e65bfb17c9829a9c5f0f", "kind": "drawing", "alt": "Two drawings of the edge of a nerve cell with a round place in it. Left adenosine sits in the place, touches the button at its ground, and the message slow down goes into the cell. Right caffeine sits in the place, does not touch the button, and no message goes in. A second adenosine finds the place taken."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-a-place-for-two", "source": "figs/E1/e1-05-a-place-for-two.py", "function": "place", "labels": ["fig:tea-place"], "sha256": "86bde7246f5cbf6a7ce9de274f2fc21ea0ff65c54e2fefedf0df6a2bdc6f0cc6", "kind": "drawing", "alt": "Two drawings of the edge of a nerve cell with a round place in it. Left adenosine sits in the place, touches the button at its ground, and the message slow down goes into the cell. Right caffeine sits in the place, does not touch the button, and no message goes in. A second adenosine finds the place taken."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

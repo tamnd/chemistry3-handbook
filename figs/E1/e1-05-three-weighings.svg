@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure e1-05-three-weighings from figs/E1/e1-05-three-weighings.py, function weighings; fig:tea-weighings -->
-<metadata id="m3-figure">{"name": "e1-05-three-weighings", "source": "figs/E1/e1-05-three-weighings.py", "function": "weighings", "labels": ["fig:tea-weighings"], "sha256": "3d5f407843df40b304d2adf6e8b2d557716e8bbc1a4d70f055dde91ab41eb819", "kind": "drawing", "alt": "Three kitchen scales. On the first is a heap of dry powder, 15.0 g. On the second is a cup with the drink, 250 g. On the third is a dish with a brown crust, 0.63 g, that is left of 50 g of the drink."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-three-weighings", "source": "figs/E1/e1-05-three-weighings.py", "function": "weighings", "labels": ["fig:tea-weighings"], "sha256": "f63ed043465279e88051bf4f159ea3d41f65e832893d853a38a873025eb270fc", "kind": "drawing", "alt": "Three kitchen scales. On the first is a heap of dry powder, 15.0 g. On the second is a cup with the drink, 250 g. On the third is a dish with a brown crust, 0.63 g, that is left of 50 g of the drink."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

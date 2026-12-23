@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure e1-05-grind-and-time from figs/E1/e1-05-grind-and-time.py, function times; fig:tea-grind-time -->
-<metadata id="m3-figure">{"name": "e1-05-grind-and-time", "source": "figs/E1/e1-05-grind-and-time.py", "function": "times", "labels": ["fig:tea-grind-time"], "sha256": "ae82f9952ce7c8a210b701323b44c1608b7c1fbe39ad202af62a4b11fa88aa03", "kind": "graph", "alt": "Percent out of the inside of the grains against minutes. The fine powder is at 76 after one minute and near 100 after four. The coarse one is at 20 after one minute, 59 after four and 89 after ten."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-grind-and-time", "source": "figs/E1/e1-05-grind-and-time.py", "function": "times", "labels": ["fig:tea-grind-time"], "sha256": "111fa5b40b871267390f50354290023eff5bbe5d5c0dcee64edcff6a209e5cda", "kind": "graph", "alt": "Percent out of the inside of the grains against minutes. The fine powder is at 76 after one minute and near 100 after four. The coarse one is at 20 after one minute, 59 after four and 89 after ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

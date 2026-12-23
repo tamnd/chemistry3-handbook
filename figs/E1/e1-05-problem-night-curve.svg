@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure e1-05-problem-night-curve from figs/E1/e1-05-problem-night-curve.py, function night; fig:tea-exr-night -->
-<metadata id="m3-figure">{"name": "e1-05-problem-night-curve", "source": "figs/E1/e1-05-problem-night-curve.py", "function": "night", "labels": ["fig:tea-exr-night"], "sha256": "2806543d4c56c0fab3c19bd325ba9768c37071d4af9272fe327ffdfd1170357a", "kind": "graph", "alt": "Milligrams of caffeine against the hour of the day. At 9 the curve jumps from 0 to 80 and falls to 40 at 13 and 28 at 15. There it jumps to 108, and it falls to 54 at 19 and 27 at 23."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-problem-night-curve", "source": "figs/E1/e1-05-problem-night-curve.py", "function": "night", "labels": ["fig:tea-exr-night"], "sha256": "ca4c4e323d78cc3da49df18a37a0616faa06d105f90c4b2f0877dec4cc522ad6", "kind": "graph", "alt": "Milligrams of caffeine against the hour of the day. At 9 the curve jumps from 0 to 80 and falls to 40 at 13 and 28 at 15. There it jumps to 108, and it falls to 54 at 19 and 27 at 23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

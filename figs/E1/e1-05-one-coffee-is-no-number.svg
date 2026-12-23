@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-05-one-coffee-is-no-number from figs/E1/e1-05-one-coffee-is-no-number.py, function spread; fig:tea-spread -->
-<metadata id="m3-figure">{"name": "e1-05-one-coffee-is-no-number", "source": "figs/E1/e1-05-one-coffee-is-no-number.py", "function": "spread", "labels": ["fig:tea-spread"], "sha256": "7816e86c137bbf6e835eacedb1bb9f0bb458b156be1c3bfacc138d12eb94c886", "kind": "graph", "alt": "Thirteen upright lines, one for each kind of shop, for the caffeine of one espresso in milligrams. The means go from 48 to 143, and the single samples from 33 to 153."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-one-coffee-is-no-number", "source": "figs/E1/e1-05-one-coffee-is-no-number.py", "function": "spread", "labels": ["fig:tea-spread"], "sha256": "532b80ac672b405eb852fc7e038b87a28ce038d7c26cb3493f8c116b564a544b", "kind": "graph", "alt": "Thirteen upright lines, one for each kind of shop, for the caffeine of one espresso in milligrams. The means go from 48 to 143, and the single samples from 33 to 153."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

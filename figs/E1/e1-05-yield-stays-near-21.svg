@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.85pt" height="162.55pt" viewBox="0 0 359.85 162.55">
 <!-- figure e1-05-yield-stays-near-21 from figs/E1/e1-05-yield-stays-near-21.py, function stays; fig:tea-near-21 -->
-<metadata id="m3-figure">{"name": "e1-05-yield-stays-near-21", "source": "figs/E1/e1-05-yield-stays-near-21.py", "function": "stays", "labels": ["fig:tea-near-21"], "sha256": "fbd45b41d06ef8f54a1c998f44b4b9bd9808cbe804badbb2427bc899ab3c9539", "kind": "graph", "alt": "Two graphs against grams of water for one gram of coffee, from 5 to 25. Left the strength falls from 4.1 to 0.8 percent. Right the yield stays between 19 and 21 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-yield-stays-near-21", "source": "figs/E1/e1-05-yield-stays-near-21.py", "function": "stays", "labels": ["fig:tea-near-21"], "sha256": "e232ea91983eefa42dbefb1d64a744c35fecd6aa50ffeb2bb60b0ad928406df9", "kind": "graph", "alt": "Two graphs against grams of water for one gram of coffee, from 5 to 25. Left the strength falls from 4.1 to 0.8 percent. Right the yield stays between 19 and 21 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

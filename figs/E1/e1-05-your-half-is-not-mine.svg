@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-05-your-half-is-not-mine from figs/E1/e1-05-your-half-is-not-mine.py, function halves; fig:tea-your-half -->
-<metadata id="m3-figure">{"name": "e1-05-your-half-is-not-mine", "source": "figs/E1/e1-05-your-half-is-not-mine.py", "function": "halves", "labels": ["fig:tea-your-half"], "sha256": "5c30053aeff52752202fa744070600041f53fa1d44263a4eb5f85f0c48f44e5f", "kind": "graph", "alt": "Mean half-lives in hours: smokers 3.5, people who do not smoke 6.0, healthy adults 3.4 with a range from 2 to 5, pregnant women 8.3 with a range from 3 to 16, the last four weeks of a pregnancy 10.5."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-your-half-is-not-mine", "source": "figs/E1/e1-05-your-half-is-not-mine.py", "function": "halves", "labels": ["fig:tea-your-half"], "sha256": "2bcd3713af0bb6e2bb693fdd7f2228c38049d6c7f610d712546b9c24b785d3e7", "kind": "graph", "alt": "Mean half-lives in hours: smokers 3.5, people who do not smoke 6.0, healthy adults 3.4 with a range from 2 to 5, pregnant women 8.3 with a range from 3 to 16, the last four weeks of a pregnancy 10.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

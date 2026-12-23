@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure e1-05-ask-about-tea from figs/E1/e1-05-ask-about-tea.py, function ask; fig:tea-ask -->
-<metadata id="m3-figure">{"name": "e1-05-ask-about-tea", "source": "figs/E1/e1-05-ask-about-tea.py", "function": "ask", "labels": ["fig:tea-ask"], "sha256": "f91c4cdeb097fd5d5a8b8f5edb65045683c1373e39b088b8a60916f95c273783", "kind": "drawing", "alt": "Four cups of black tea. Cup 1 gets a slice of lemon. Cup 2 is stirred once with a spoon. Cup 3 is made with soft water. On cup 4 a foil lies on the tea."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-ask-about-tea", "source": "figs/E1/e1-05-ask-about-tea.py", "function": "ask", "labels": ["fig:tea-ask"], "sha256": "32aef67ef3d012100bb4f7ae3e894925940e32384a0cf840792965d759d7192d", "kind": "drawing", "alt": "Four cups of black tea. Cup 1 gets a slice of lemon. Cup 2 is stirred once with a spoon. Cup 3 is made with soft water. On cup 4 a foil lies on the tea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

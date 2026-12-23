@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e1-05-label-of-a-can from figs/E1/e1-05-label-of-a-can.py, function can; fig:tea-can -->
-<metadata id="m3-figure">{"name": "e1-05-label-of-a-can", "source": "figs/E1/e1-05-label-of-a-can.py", "function": "can", "labels": ["fig:tea-can"], "sha256": "1ff826b794470eb7d1b8919e4057ca3485f87308fba4607a99974d5040da8afe", "kind": "drawing", "alt": "An invented can of 500 mL with the words: High caffeine content. Not recommended for children or pregnant or breast-feeding women (32 mg/100 mL). A box beside it: 32 mg in 100 mL, five times 100 mL in the can, 160 mg in the can, 320 mg in a litre, and the line is needed above 150 mg in a litre."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-label-of-a-can", "source": "figs/E1/e1-05-label-of-a-can.py", "function": "can", "labels": ["fig:tea-can"], "sha256": "5fe829d619843362d626987022286a0f836bb4ba912dc9a225e99f244d92f164", "kind": "drawing", "alt": "An invented can of 500 mL with the words: High caffeine content. Not recommended for children or pregnant or breast-feeding women (32 mg/100 mL). A box beside it: 32 mg in 100 mL, five times 100 mL in the can, 160 mg in the can, 320 mg in a litre, and the line is needed above 150 mg in a litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

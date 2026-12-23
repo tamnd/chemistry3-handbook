@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.61pt" height="131.32pt" viewBox="0 0 347.61 131.32">
 <!-- figure e1-05-two-cups-one-packet from figs/E1/e1-05-two-cups-one-packet.py, function cups; fig:tea-opening -->
-<metadata id="m3-figure">{"name": "e1-05-two-cups-one-packet", "source": "figs/E1/e1-05-two-cups-one-packet.py", "function": "cups", "labels": ["fig:tea-opening"], "sha256": "896030a1233dc4423569f6b0b90b8c4df54dbc24876f0d10eba7c96906ebd664", "kind": "photograph", "alt": "Two photographs of black tea from above. In soft water the surface is dark and smooth. In hard water a shiny skin with straight cracks lies on the tea."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-two-cups-one-packet", "source": "figs/E1/e1-05-two-cups-one-packet.py", "function": "cups", "labels": ["fig:tea-opening"], "sha256": "6f4a603f58b3a0b11ddbd3dce1613d5f28a8774d78317fd2fbcfe7a9f96f7760", "kind": "photograph", "alt": "Two photographs of black tea from above. In soft water the surface is dark and smooth. In hard water a shiny skin with straight cracks lies on the tea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

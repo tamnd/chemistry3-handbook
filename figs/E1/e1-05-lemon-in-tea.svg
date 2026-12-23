@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure e1-05-lemon-in-tea from figs/E1/e1-05-lemon-in-tea.py, function with_lemon; fig:tea-lemon -->
-<metadata id="m3-figure">{"name": "e1-05-lemon-in-tea", "source": "figs/E1/e1-05-lemon-in-tea.py", "function": "with_lemon", "labels": ["fig:tea-lemon"], "sha256": "dc5b716c61bb3f4d27ee63526ad4c354a0e0ceb0edc4a21357365a0a4410da6a", "kind": "drawing", "alt": "Two cups of tea in hard water. The left cup is dark and has a skin with cracks. In the right cup is a slice of lemon, the tea is lighter, and there is no skin."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-lemon-in-tea", "source": "figs/E1/e1-05-lemon-in-tea.py", "function": "with_lemon", "labels": ["fig:tea-lemon"], "sha256": "e6994936b16e69e52aecb43e0151e15247914a2395ce1e16961b4d73199ca499", "kind": "drawing", "alt": "Two cups of tea in hard water. The left cup is dark and has a skin with cracks. In the right cup is a slice of lemon, the tea is lighter, and there is no skin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

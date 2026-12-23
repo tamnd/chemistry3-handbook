@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure e1-05-strong-means-three-things from figs/E1/e1-05-strong-means-three-things.py, function meanings; fig:tea-three-meanings -->
-<metadata id="m3-figure">{"name": "e1-05-strong-means-three-things", "source": "figs/E1/e1-05-strong-means-three-things.py", "function": "meanings", "labels": ["fig:tea-three-meanings"], "sha256": "320ea00a817a4a104f2cf5252b22ef4df372fb2c2452afbe7a0711c106d899c9", "kind": "graph", "alt": "A table with four cups. Taste: espresso three dots, filter coffee two, black tea one, coffee without caffeine two. Caffeine in one millilitre: 1.33, 0.45, 0.23 and at most 0.06 mg. Caffeine in the serving: 80, 90, 50 and 2 to 15 mg."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-strong-means-three-things", "source": "figs/E1/e1-05-strong-means-three-things.py", "function": "meanings", "labels": ["fig:tea-three-meanings"], "sha256": "0cf282f1b835def607baf087491364e3720c3e3ea453d426430d3bcea84d4ed6", "kind": "graph", "alt": "A table with four cups. Taste: espresso three dots, filter coffee two, black tea one, coffee without caffeine two. Caffeine in one millilitre: 1.33, 0.45, 0.23 and at most 0.06 mg. Caffeine in the serving: 80, 90, 50 and 2 to 15 mg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

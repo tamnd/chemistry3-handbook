@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure e1-05-caffeine-in-your-hand from figs/E1/e1-05-caffeine-in-your-hand.py, function hand; fig:tea-caffeine-hand -->
-<metadata id="m3-figure">{"name": "e1-05-caffeine-in-your-hand", "source": "figs/E1/e1-05-caffeine-in-your-hand.py", "function": "hand", "labels": ["fig:tea-caffeine-hand"], "sha256": "047fb8c61b3c30bdfe916eabf9ca78400e10dce0f40e549aab68a07126caa3fb", "kind": "molecule-3d", "alt": "Caffeine as balls and sticks. From the front the double ring lies open, with two red oxygen atoms and four blue nitrogen atoms. From the edge the same molecule is a flat line, and only hydrogen atoms stand above and below it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-caffeine-in-your-hand", "source": "figs/E1/e1-05-caffeine-in-your-hand.py", "function": "hand", "labels": ["fig:tea-caffeine-hand"], "sha256": "35b44db25516764168e836d08b709c496f76353624b545a148316047865a8af6", "kind": "molecule-3d", "alt": "Caffeine as balls and sticks. From the front the double ring lies open, with two red oxygen atoms and four blue nitrogen atoms. From the edge the same molecule is a flat line, and only hydrogen atoms stand above and below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

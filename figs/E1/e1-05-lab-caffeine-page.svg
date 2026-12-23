@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e1-05-lab-caffeine-page from figs/E1/e1-05-lab-caffeine-page.py, function week; fig:tea-lab-page -->
-<metadata id="m3-figure">{"name": "e1-05-lab-caffeine-page", "source": "figs/E1/e1-05-lab-caffeine-page.py", "function": "week", "labels": ["fig:tea-lab-page"], "sha256": "c3a3cb68480a68d949804de69a4d09ca72f9828b77fd324e9640faaaf27c3ca5", "kind": "drawing", "alt": "A page with eight columns: day, serving, hour, size, low and high content in milligrams, how long until you slept, and how the night was. The first line is filled in: Monday, filter coffee, 7:30, 200 mL, 64, 139. Below is a box with the lines of EFSA from May 2015."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-lab-caffeine-page", "source": "figs/E1/e1-05-lab-caffeine-page.py", "function": "week", "labels": ["fig:tea-lab-page"], "sha256": "15db1d07b4c7a5614e57dfeeb2dd061efeb1da55d515a437115c193a7c500ff0", "kind": "drawing", "alt": "A page with eight columns: day, serving, hour, size, low and high content in milligrams, how long until you slept, and how the night was. The first line is filled in: Monday, filter coffee, 7:30, 200 mL, 64, 139. Below is a box with the lines of EFSA from May 2015."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

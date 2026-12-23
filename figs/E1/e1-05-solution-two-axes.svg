@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.81pt" height="169.27pt" viewBox="0 0 295.81 169.27">
 <!-- figure e1-05-solution-two-axes from figs/E1/e1-05-solution-two-axes.py, function way; fig:tea-sol-axes -->
-<metadata id="m3-figure">{"name": "e1-05-solution-two-axes", "source": "figs/E1/e1-05-solution-two-axes.py", "function": "way", "labels": ["fig:tea-sol-axes"], "sha256": "2bdb51cc46bc8e6b333643062964e9f29407c0496c7900ee08f50e3283425b33", "kind": "graph", "alt": "A plane with the strength in percent across and the yield in percent upward. Three points joined by arrows go up and to the left: 1.50 and 15.0 after 150 g, 1.14 and 19.0 after 250 g, 0.89 and 20.7 after 350 g."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-solution-two-axes", "source": "figs/E1/e1-05-solution-two-axes.py", "function": "way", "labels": ["fig:tea-sol-axes"], "sha256": "9015854c00f59db7e8060fced88ebc9168482720c0f72f5d9e560fd4fb3adcea", "kind": "graph", "alt": "A plane with the strength in percent across and the yield in percent upward. Three points joined by arrows go up and to the left: 1.50 and 15.0 after 150 g, 1.14 and 19.0 after 250 g, 0.89 and 20.7 after 350 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure e1-05-caffeine-and-theobromine from figs/E1/e1-05-caffeine-and-theobromine.py, function pair; fig:tea-caffeine -->
-<metadata id="m3-figure">{"name": "e1-05-caffeine-and-theobromine", "source": "figs/E1/e1-05-caffeine-and-theobromine.py", "function": "pair", "labels": ["fig:tea-caffeine"], "sha256": "fcf8c38753e110af8b5db6d40085d16ca237ee98fd059cccbfcf862be5112839", "kind": "structure", "alt": "The skeletal formulas of caffeine, C8H10N4O2, and of theobromine, C7H8N4O2. Both have the same double ring with two oxygen atoms. Caffeine has a third methyl group, which is marked, and theobromine has a hydrogen atom in its place."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-caffeine-and-theobromine", "source": "figs/E1/e1-05-caffeine-and-theobromine.py", "function": "pair", "labels": ["fig:tea-caffeine"], "sha256": "d6d5e8948eb5dafef966ad6b8c0d4d68b2e7bedd14a9eba10a1b126100069faa", "kind": "structure", "alt": "The skeletal formulas of caffeine, C8H10N4O2, and of theobromine, C7H8N4O2. Both have the same double ring with two oxygen atoms. Caffeine has a third methyl group, which is marked, and theobromine has a hydrogen atom in its place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

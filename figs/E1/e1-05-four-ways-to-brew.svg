@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure e1-05-four-ways-to-brew from figs/E1/e1-05-four-ways-to-brew.py, function ways; fig:tea-four-ways -->
-<metadata id="m3-figure">{"name": "e1-05-four-ways-to-brew", "source": "figs/E1/e1-05-four-ways-to-brew.py", "function": "ways", "labels": ["fig:tea-four-ways"], "sha256": "459a78979facc9ff30ae3af1ec507448f12e2a676de2d15b39bcdb1b90d1f857", "kind": "drawing", "alt": "Four drawings. Pot: powder lies in hot water for four minutes. Filter: hot water runs through powder in a paper cone for some minutes. Espresso: a pump pushes water through a thin cake of fine powder in half a minute. Cold brew: coarse powder stands in cold water for a night."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-four-ways-to-brew", "source": "figs/E1/e1-05-four-ways-to-brew.py", "function": "ways", "labels": ["fig:tea-four-ways"], "sha256": "14dd32fb30b8b8920dd871610a73ac4a9d6991c381856ff159730703ef0e6157", "kind": "drawing", "alt": "Four drawings. Pot: powder lies in hot water for four minutes. Filter: hot water runs through powder in a paper cone for some minutes. Espresso: a pump pushes water through a thin cake of fine powder in half a minute. Cold brew: coarse powder stands in cold water for a night."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

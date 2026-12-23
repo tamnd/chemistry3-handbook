@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-05-sleep-line from figs/E1/e1-05-sleep-line.py, function sleep; fig:tea-sleep -->
-<metadata id="m3-figure">{"name": "e1-05-sleep-line", "source": "figs/E1/e1-05-sleep-line.py", "function": "sleep", "labels": ["fig:tea-sleep"], "sha256": "793e9049e846f9dbc2404b313bb2726e3c3a5dc28e1861bda174fc516730a984", "kind": "graph", "alt": "Four pairs of bars. Each cup has 90 mg. Of the cup at 12 are 20 mg left at eleven at night, of the one at 14 are 26 mg, of the one at 16 are 34 mg and of the one at 18 are 45 mg."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-sleep-line", "source": "figs/E1/e1-05-sleep-line.py", "function": "sleep", "labels": ["fig:tea-sleep"], "sha256": "57b1131199ae52a63bccd760a4a0dd49fa4efaf2d6200c139cabf605b24c779c", "kind": "graph", "alt": "Four pairs of bars. Each cup has 90 mg. Of the cup at 12 are 20 mg left at eleven at night, of the one at 14 are 26 mg, of the one at 16 are 34 mg and of the one at 18 are 45 mg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

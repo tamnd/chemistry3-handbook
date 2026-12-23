@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-05-skin-by-hardness from figs/E1/e1-05-skin-by-hardness.py, function hardness; fig:tea-hardness -->
-<metadata id="m3-figure">{"name": "e1-05-skin-by-hardness", "source": "figs/E1/e1-05-skin-by-hardness.py", "function": "hardness", "labels": ["fig:tea-hardness"], "sha256": "4dd2edb66e12287f6528f4c3aac157c2426b7919fe1abe2db7d73badffabc557", "kind": "graph", "alt": "Stiffness of the skin in pascal metres against the hardness of the water in milligrams per litre. At 0 no skin was measured. At 50 it is 0.02, at 100 it is 0.1 and at 200 it is 0.7."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-skin-by-hardness", "source": "figs/E1/e1-05-skin-by-hardness.py", "function": "hardness", "labels": ["fig:tea-hardness"], "sha256": "b2eb9d71006e90014713d7e55f6cfb80f193b6b2ebcf075fe328d4154c0b4493", "kind": "graph", "alt": "Stiffness of the skin in pascal metres against the hardness of the water in milligrams per litre. At 0 no skin was measured. At 50 it is 0.02, at 100 it is 0.1 and at 200 it is 0.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

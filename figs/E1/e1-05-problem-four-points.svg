@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.81pt" height="169.27pt" viewBox="0 0 295.81 169.27">
 <!-- figure e1-05-problem-four-points from figs/E1/e1-05-problem-four-points.py, function points; fig:tea-exr-points -->
-<metadata id="m3-figure">{"name": "e1-05-problem-four-points", "source": "figs/E1/e1-05-problem-four-points.py", "function": "points", "labels": ["fig:tea-exr-points"], "sha256": "bfbc2ca341180700e818ebcef4093aeddc48ff11fde24ab122abb415c9468fde", "kind": "graph", "alt": "A plane with the strength in percent across and the yield in percent upward. P is at 1.2 and 20, Q at 0.72 and 12, R at 2.0 and 20, S at 1.2 and 12."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-problem-four-points", "source": "figs/E1/e1-05-problem-four-points.py", "function": "points", "labels": ["fig:tea-exr-points"], "sha256": "64f0904d23e198c0b575896b9e86ee372549c5535af54ae9d593197ca2d5dff7", "kind": "graph", "alt": "A plane with the strength in percent across and the yield in percent upward. P is at 1.2 and 20, Q at 0.72 and 12, R at 2.0 and 20, S at 1.2 and 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

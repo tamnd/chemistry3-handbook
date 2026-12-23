@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure e1-05-day-of-cups from figs/E1/e1-05-day-of-cups.py, function day_of_cups; fig:tea-day-of-cups -->
-<metadata id="m3-figure">{"name": "e1-05-day-of-cups", "source": "figs/E1/e1-05-day-of-cups.py", "function": "day_of_cups", "labels": ["fig:tea-day-of-cups"], "sha256": "ba33377ef49258038fae52602bc11a2fa37e2c956490cdb1af578467c68934d0", "kind": "graph", "alt": "Milligrams against the hour of the day with one cup of 90 mg at 8, 12, 16 and 20. The curve jumps at each cup and falls between them. At eleven at night 124 mg are left."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-day-of-cups", "source": "figs/E1/e1-05-day-of-cups.py", "function": "day_of_cups", "labels": ["fig:tea-day-of-cups"], "sha256": "b871a4f78fd69eb74ba1e7775b9c1dabfffe0850aa5a0c933404894a8a1fab77", "kind": "graph", "alt": "Milligrams against the hour of the day with one cup of 90 mg at 8, 12, 16 and 20. The curve jumps at each cup and falls between them. At eleven at night 124 mg are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

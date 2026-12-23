@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure e1-05-warm-and-cold-brew from figs/E1/e1-05-warm-and-cold-brew.py, function brew; fig:tea-warm-cold -->
-<metadata id="m3-figure">{"name": "e1-05-warm-and-cold-brew", "source": "figs/E1/e1-05-warm-and-cold-brew.py", "function": "brew", "labels": ["fig:tea-warm-cold"], "sha256": "652854efd568c7416e43ae7d253f507ea87d42a0bd46e348fb66a849b889bd1e", "kind": "graph", "alt": "Caffeine in milligrams per litre for four coffees, made cold in 24 hours and hot in 6 minutes. Medium roast, medium grind: 1180 and 1040. Medium roast, coarse grind: 1230 and 970. Dark roast, medium grind: 1080 and 1060. Dark roast, coarse grind: 990 and 840."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-warm-and-cold-brew", "source": "figs/E1/e1-05-warm-and-cold-brew.py", "function": "brew", "labels": ["fig:tea-warm-cold"], "sha256": "2112c74462fa47856caaf23bf35a47ea34cd1bf4a29d065d9a880673e6fb8790", "kind": "graph", "alt": "Caffeine in milligrams per litre for four coffees, made cold in 24 hours and hot in 6 minutes. Medium roast, medium grind: 1180 and 1040. Medium roast, coarse grind: 1230 and 970. Dark roast, medium grind: 1080 and 1060. Dark roast, coarse grind: 990 and 840."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

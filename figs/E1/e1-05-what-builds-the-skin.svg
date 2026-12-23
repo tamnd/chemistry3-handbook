@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure e1-05-what-builds-the-skin from figs/E1/e1-05-what-builds-the-skin.py, function builds; fig:tea-builds -->
-<metadata id="m3-figure">{"name": "e1-05-what-builds-the-skin", "source": "figs/E1/e1-05-what-builds-the-skin.py", "function": "builds", "labels": ["fig:tea-builds"], "sha256": "f9284b1eb4ce2db8c72cb7c32e217a59f1f3893abd5f4411238a2aa863ce7486", "kind": "particles", "alt": "The surface of tea in section. Above it is air with pairs of oxygen atoms. In the surface brown molecules lie in a row, and purple calcium balls sit between them and hold them together. Below are single brown molecules, single calcium balls and blue hydrogencarbonate balls."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-what-builds-the-skin", "source": "figs/E1/e1-05-what-builds-the-skin.py", "function": "builds", "labels": ["fig:tea-builds"], "sha256": "ce838dc5200021fa41dc104323dc450b4f4fb2425f4d6b14ca4d3a7a077ac73b", "kind": "particles", "alt": "The surface of tea in section. Above it is air with pairs of oxygen atoms. In the surface brown molecules lie in a row, and purple calcium balls sit between them and hold them together. Below are single brown molecules, single calcium balls and blue hydrogencarbonate balls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

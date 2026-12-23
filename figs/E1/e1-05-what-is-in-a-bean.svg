@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.51pt" height="90.07pt" viewBox="0 0 351.51 90.07">
 <!-- figure e1-05-what-is-in-a-bean from figs/E1/e1-05-what-is-in-a-bean.py, function bean; fig:tea-in-a-bean -->
-<metadata id="m3-figure">{"name": "e1-05-what-is-in-a-bean", "source": "figs/E1/e1-05-what-is-in-a-bean.py", "function": "bean", "labels": ["fig:tea-in-a-bean"], "sha256": "09f43bd3e25bef508ffa9f71f18435435d941e130bd8d9b7596af4eff60c9f6f", "kind": "graph", "alt": "A bar for 100 g of roasted coffee: about 21 g get into the drink, about 9 g could dissolve and stay in the wet powder, and about 70 g do not dissolve."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-what-is-in-a-bean", "source": "figs/E1/e1-05-what-is-in-a-bean.py", "function": "bean", "labels": ["fig:tea-in-a-bean"], "sha256": "835f33ff655dabc466c2b721453cd26ef17b18090a2b296242c19c019d2771f7", "kind": "graph", "alt": "A bar for 100 g of roasted coffee: about 21 g get into the drink, about 9 g could dissolve and stay in the wet powder, and about 70 g do not dissolve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

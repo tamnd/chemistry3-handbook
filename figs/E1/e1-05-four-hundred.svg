@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.99pt" height="204.31pt" viewBox="0 0 362.99 204.31">
 <!-- figure e1-05-four-hundred from figs/E1/e1-05-four-hundred.py, function four_hundred; fig:tea-four-hundred -->
-<metadata id="m3-figure">{"name": "e1-05-four-hundred", "source": "figs/E1/e1-05-four-hundred.py", "function": "four_hundred", "labels": ["fig:tea-four-hundred"], "sha256": "f16cc389781ff30f941e2f1a6e833e4b1d1f195b1993924bb30f5ab6b89ab8e0", "kind": "graph", "alt": "Four rows of cups that each have 400 mg of caffeine together: 4.4 filter coffees of 90 mg, 5 espressos of 80 mg, 8 black teas of 50 mg, 5 cans of 80 mg."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-four-hundred", "source": "figs/E1/e1-05-four-hundred.py", "function": "four_hundred", "labels": ["fig:tea-four-hundred"], "sha256": "fb936c3d8dc9e74bd529c3aed8fbafc1b7a89b96e93908e4bf8b400df6ae2375", "kind": "graph", "alt": "Four rows of cups that each have 400 mg of caffeine together: 4.4 filter coffees of 90 mg, 5 espressos of 80 mg, 8 black teas of 50 mg, 5 cans of 80 mg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

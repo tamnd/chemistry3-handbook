@@ -158,7 +158,7 @@ Roughly 0.6 millionths of a gram in a litre.
 :::
 
 ::: solution exr:tea-river
-The town drinks 200 000 cups with 0.090 g each, 18 kg of caffeine in a day. Three of 100 parts are 0.54 kg. The river carries $10 \times 86400 = 864000$ m³ in a day, and this is $8.64 \times 10^{8}$ L. So a litre has $540/(8.64 \times 10^{8}) = 6 \times 10^{-7}$ g, or 0.6 µg. You would drink more than a hundred thousand litres of the river to get one cup's worth. To find it at all, a laboratory needs a method that sees one part in a thousand million. The largest doubt is the share of 3 in 100, which we supposed, and the water works take a part out as well.
+The town drinks two hundred thousand cups with 0.090 g each, 18 kg of caffeine in a day. Three of 100 parts are 0.54 kg. The river carries $10 \times 86400 = 864000$ m³ in a day, and this is $8.64 \times 10^{8}$ L. So a litre has $540/(8.64 \times 10^{8}) = 6 \times 10^{-7}$ g, or 0.6 µg. You would drink more than a hundred thousand litres of the river to get one cup's worth. To find it at all, a laboratory needs a method that sees one part in a thousand million. The largest doubt is the share of 3 in 100, which we supposed, and the water works take a part out as well.
 :::
 
 ## An evening each
