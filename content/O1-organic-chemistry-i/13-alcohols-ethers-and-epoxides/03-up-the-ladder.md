@@ -102,6 +102,10 @@ Two rungs in the body. Each time a carrier takes two electrons. The middle rung 
 
 The second enzyme matters, because ethanal is a poison. About 8 % of all people, and between 30 and 50 % of the people in East Asia, have a form of this enzyme that works badly [@zhang2026aldh]. In them ethanal piles up between the two rungs after a drink. The face turns red, and that is a sign to drink less or nothing [@ding2018]. Here is a case where it is dangerous to stop in the middle of a ladder.
 
+With two other alcohols the harm is done on the rungs above the start, and both stand in many homes. Methanol is in some fuels for stoves and in some water for car windows. The coolant of a car is mostly ethane-1,2-diol and water. In the body the same enzyme starts the climb. Methanol ends as methanoic acid, which harms the nerve of the eye. The diol ends in part as ethanedioic acid, and its salt with calcium forms crystals in the kidneys [@pubchem2026].
+
+Even a small swallow is dangerous. Methanol can blind, and both can kill. In the first hours the person can feel well, because the climb takes time. So whoever has drunk some, or has perhaps drunk some, calls the emergency number or the poison centre at once and does not wait for signs.
+
 ::: check chk:oxy-where-it-stops
 @fig:oxy-check-stops has four alcohols and a strong oxidant in water. Where does each of them stop? How many electrons has each molecule given away by then?
 :::

@@ -8,6 +8,8 @@ All ethers of the last section need a strong acid before their bonds to carbon b
 An [epoxide]{.idx} is an ether whose oxygen atom sits in a ring with two carbon atoms. The simplest **epoxide** is oxirane.
 :::
 
+Oxirane is a poisonous gas. It burns, and it can cause cancer [@pubchem2026], so it stays in closed plants with trained people.
+
 @fig:oxy-ring-turn puts oxirane beside oxolane, the ring of five. The angles in a flat ring of three are close to 60°. The clouds of the bonds cannot point straight at each other. They meet outside the line between the atoms, like bent bows, and so they overlap badly.
 
 ::: figure fig:oxy-ring-turn {fig=o1-13-ring-of-three-turn width=1 interactive=ring-of-three-turn}
@@ -86,7 +88,7 @@ You can buy a glue in two tubes. Each stays soft for years, and mixed they turn 
 Resin and hardener. Each opened ring ties one more knot. While the net is not finished, there are still free rings, and skin has groups $\ce{NH2}$ as well.
 :::
 
-The proteins of your skin have lone pairs on nitrogen too, and the ring does not know the difference. The immune system can learn to attack what forms there. In a study of 23,969 patients with a skin disease from their work, 3.5 % were allergic to the most common resin [@reissig2026]. Such allergies come from parts of the glue that were not yet hard. So whoever mixes the two tubes needs good fresh air and the gloves that the maker of the glue names, and lets no soft glue touch the skin. The hard glue has no rings left, or hardly any.
+The proteins of your skin have lone pairs on nitrogen too, and the ring does not know the difference. The immune system can learn to attack what forms there. In a study of 23,969 patients with a skin disease from their work, 3.5 % were allergic to the most common resin [@reissig2026]. Such allergies come from parts of the glue that were not yet hard. So whoever mixes the two tubes needs good fresh air, safety glasses and the gloves that the maker of the glue names, and lets no soft glue touch the skin. The hard glue has no rings left, or hardly any.
 
 ::: check chk:oxy-which-side-opens
 In @fig:oxy-check-side you see three products. Each came from an epoxide and an alcohol. Was there an acid or a base in the flask? Draw the epoxide for each.

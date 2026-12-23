@@ -75,7 +75,7 @@ For the alcohol with fluorine $K = 10^{14.0 - 12.4} = 10^{1.6} = 40$. The alkoxi
 :::
 
 ::: answer exr:oxy-old-bottle
-Stay away from it, keep others away, and tell the person who is responsible. Nobody touches it, opens it or carries it away.
+Leave the room, take the others with you, and tell the person who is responsible. Where there is none, call the emergency number. Nobody touches the bottle, turns its cap or carries it to another place.
 :::
 
 ::: solution exr:oxy-old-bottle

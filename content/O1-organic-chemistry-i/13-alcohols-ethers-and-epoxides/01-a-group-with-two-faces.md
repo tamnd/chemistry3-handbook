@@ -2,7 +2,7 @@
 title: A Group with Two Faces
 ---
 
-Hand gel is mostly ethanol and water. A drop of it feels cold on the skin, and after half a minute it is gone. What have the molecules done? Each of them let go of its neighbours and flew off. Nothing inside a molecule broke. The three views in @fig:oxy-three-views belong to the same drop.
+Hand gel is mostly ethanol and water, and until it is dry it can burn, so a wet hand stays away from flames. A drop of it feels cold on the skin, and after half a minute it is gone. What have the molecules done? Each of them let go of its neighbours and flew off. Nothing inside a molecule broke. The three views in @fig:oxy-three-views belong to the same drop.
 
 ::: figure fig:oxy-three-views {fig=o1-13-three-views-alcohol width=1}
 A drop that dries on a hand: what you see, what the molecules do, and how a chemist writes one of them.

@@ -70,7 +70,7 @@ Five rules for a shelf with ethers, and what each of them stops. The testing bel
 
 Makers help as well. They add a trace of a substance that catches radicals before a chain begins. It is used up in time, and then the clock runs faster. You cannot see this from outside.
 
-And a bottle without a date, or one that is years old? Its rule is short, and it is from F2 (@sec:was-old). Do not touch it, do not turn the cap, tell the person who is responsible, and keep others away.
+And a bottle without a date, or one that is years old? Its rule is short, and it is from F2 (@sec:was-old). Do not touch it, do not turn the cap, do not carry it to another place. Leave the room, take the others with you, and tell the person who is responsible. Where there is no such person, call the emergency number.
 
 | The ether meets | What happens |
 | ----------------------- | ------------------------------------------------------------ |
