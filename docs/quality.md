@@ -8,7 +8,7 @@ This file gives how Chemistry 3.0 knows that a chapter and a volume are right, s
 
 ### What chb checks today
 
-These checks are in chb 0.1.10.
+These checks are in chb 0.1.11.
 
 | Check | Codes | What it finds |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ These checks are in chb 0.1.10.
 | Lean | L001 to L006 | A Lean box without a tie; an incomplete proof at school or undergraduate level |
 | Problems | E001 to E007 | A problem without its answer, solution or hint; a `sim=` that names no simulation; a chapter with fewer than two problems that change the view (E007, a warning) |
 | Figures | F001 to F010 | A chapter with fewer figures, moving figures or kinds than its level asks for; a program without a kind; a figure without its program; a picture that its program does not draw now, or whose record only is old (a warning); missing alt text; a label that prints too small; a photograph with no record, or with a record that has a fault |
-| Style | W001 to W008 | A dash of the wrong kind, or two hyphens in prose; a word of the banned list; a long sentence |
+| Style | W001 to W009 | A dash of the wrong kind, or two hyphens in prose; a word of the banned list; a long sentence; a large number of an English page in another form than 14,400, as "14 400" or "1,300" (W009) |
 | Budgets | B001, B002 | A chapter or a volume over its page budget: a warning at 10 percent, a fault at 25 percent |
 | Translations | I001 to I008 | A translation whose structure differs from its English file |
 | Web reader | P001, P002 | A page that the reader cannot make |
