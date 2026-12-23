@@ -32,7 +32,7 @@ No dangerous substance is used here, so there is no pictogram. Read these points
 
 **On the table.**
 
-- Safety glasses for you and for the adult beside you.
+- Safety glasses, one pair for each person at the table.
 - A soft pencil, 2B or softer. An HB works too, with a paler field.
 - Clear sticky tape, about 2 cm wide, in nine pieces of about 6 cm.
 - Three sheets of white paper: one to write on, one for the finished pieces, one under your work.
