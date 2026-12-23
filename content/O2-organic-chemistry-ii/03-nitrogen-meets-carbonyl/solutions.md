@@ -224,7 +224,7 @@ At the top $u = 1$, so the bracket is $2 + s$. Divide the two.
 1. The chain is N, the carbon atom with the acid group, $\ce{CH2}$, $\ce{CH2}$, and the CH=O. These are five atoms in a row.
 2. The free $\ce{NH2}$ attacks atom 5, move A. Protons move. Water leaves from atom 5, move L. A proton leaves nitrogen, and the C=N is between 1 and 5. The atom with the acid group has no part in it.
 3. The formulas count the forms without charge. In the box two chains become two rings and two molecules of water. So there are more particles after than before. With two separate molecules, an amine and an aldehyde, the number would stay the same.
-4. When the ring opens, the amine still hangs on the same chain, three bonds from the aldehyde. It can close again at once. A separate amine swims away and must be met again. A ring of five atoms also has little strain.
+4. When the ring opens, the amine still hangs on the same chain, four bonds from the aldehyde. It can close again at once. A separate amine swims away and must be met again. A ring of five atoms also has little strain.
 5. The hydride goes to the poor carbon atom of the C=N, atom 5. Nitrogen gets its pair back and has one bond to H. Then it is an amine with one H, and by @mod:imi-count-the-hydrogens it can give an enamine but no imine.
 :::
 

@@ -2,7 +2,7 @@
 title: Water Goes Out, Nitrogen Stays
 ---
 
-Chapter 2 let water and alcohols come to C=O. Now the partner is a nitrogen atom. Take ethanal and propan-1-amine, one small molecule of each kind. @fig:imi-three-views has the whole story in three views, with two other partners that are easier to picture.
+Chapter 2 let water and alcohols come to C=O. Now the partner is a nitrogen atom. Take ethanal and propan-1-amine, one small molecule of each kind. @fig:imi-three-views has the whole story in three views, with benzaldehyde in the place of ethanal.
 
 ::: figure fig:imi-three-views {fig=o2-03-three-views-imine width=1}
 Benzaldehyde and propan-1-amine in three views. Both are colourless liquids. Count the oxygen atoms in the field of the particles, before and after. The view of the glass is what we expect from the equation, and it is not a report of a test.
@@ -65,7 +65,7 @@ Two wrong drawings, struck out, and the right one beside each. Above, nitrogen h
 The first one is a fault of counting, and counting finds it. A nitrogen atom brings five electrons. In a drawing it owns its lone pairs in full and one electron of each bond. With three bonds and a lone pair it owns $3 + 2 = 5$, and the charge is zero. With four bonds and no lone pair it owns 4. One is missing, so the charge is $+1$. There is no third case in this chapter. *Four bonds at nitrogen, plus sign. Three bonds and a lone pair, no sign.*
 
 ::: example ex:imi-books
-**Five nitrogen atoms.** *Give the charge of nitrogen in each of the six frames of @fig:imi-frames.*
+**One nitrogen atom, six frames.** *Give the charge of nitrogen in each of the six frames of @fig:imi-frames.*
 
 *Solution.* Frame 1: three bonds and a pair, so 0. Frame 2: four bonds, so $+1$. Frame 3: three bonds and a pair, 0. Frame 4: the same, 0, and here the plus sign is on oxygen. Frame 5: a double bond counts two, and there are two more bonds. That makes four, so $+1$. Frame 6: a double bond, one single bond and a pair. That is three bonds, so 0.
 

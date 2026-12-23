@@ -5,7 +5,7 @@ title: Summary
 A particle of light came from a faint star and met one molecule. You asked which bond holds this molecule in the eye, and why that one. The answer is an imine: it forms by itself, it holds a proton that moves the colour, and water can open it when the work is done. @fig:imi-summary has the three outcomes on one page.
 
 ::: figure fig:imi-summary {fig=o2-03-summary-three-nitrogens width=1}
-The hydrogen atoms on nitrogen decide. Two of them give an imine, one gives an enamine, and none gives nothing that lasts.
+The hydrogen atoms on nitrogen decide. Two of them give an imine and one gives an enamine. With none of them there is no product that lasts.
 :::
 
 - *The way.* An amine adds to C=O, protons move, and water leaves with the pair of its bond. The word is A L (@def:imi-imine). The water has the oxygen atom of the carbonyl group.

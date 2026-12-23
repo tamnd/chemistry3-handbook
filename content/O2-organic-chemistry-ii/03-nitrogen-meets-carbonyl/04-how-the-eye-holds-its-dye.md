@@ -91,7 +91,7 @@ After the light, the ion of the imine loses its proton, and the band jumps back 
 Here is a bond that must hold in the dark, may open after the light, and must close again. An amide would hold for years. A hydrogen bond would not hold for a second. The imine is between them, and what decides is whether water can come near.
 
 ::: example ex:imi-cut-bond
-**Is the bond needed?** *Somebody makes an opsin in which the lysine 296 is exchanged for glycine. Glycine has no side chain. Then a separate small molecule is put in: the imine of 11-*cis*-retinal with an amine that has a short chain. What do you expect to see?*
+**Is the bond needed?** *Somebody makes an opsin in which the lysine 296 is exchanged for glycine. Glycine has no side chain. Then a separate small molecule is put in: the imine of the bent retinal with an amine that has a short chain. What do you expect to see?*
 
 *Solution.* If the dye only has to sit in the pocket with a proton on its C=N, then it should work, even when nothing ties it to the protein. If the tie itself is needed for the push, nothing should happen.
 
