@@ -80,7 +80,7 @@ Số alkane theo số carbon. Mỗi vạch của thang đo gấp mười lần v
 *Nhìn ở cuối dãy.* Từ 19 đến 20 carbon, số lần gấp là $366\,319 / 148\,284 = 2{,}47$. Vậy càng về sau, dãy số tăng càng nhanh hơn một chút.
 :::
 
-Thế là đã rõ dự đoán của bạn ở trang đầu. Nó cũng cho biết vì sao không ai có một cái giá để đủ mọi chất ấy. Phần lớn trong 366 319 chất chưa từng được làm ra, và cũng chẳng ai có lí do gì để làm. Tên của chúng thì đã có sẵn. Hãy viết một cái tên đúng của một trong số đó rồi gửi cho một người lạ ở châu lục khác. Cả hai sẽ vẽ ra cùng một phân tử, dù chưa ai trong hai người từng thấy chất ấy.
+Thế là đã rõ dự đoán của bạn ở trang đầu. Nó cũng cho biết vì sao không kệ hoá chất nào có đủ mọi chất ấy. Phần lớn trong 366 319 chất chưa từng được làm ra, và cũng chẳng ai có lí do gì để làm. Tên của chúng thì đã có sẵn. Hãy viết một cái tên đúng của một trong số đó rồi gửi cho một người lạ ở châu lục khác. Cả hai sẽ vẽ ra cùng một phân tử, dù chưa ai trong hai người từng thấy chất ấy.
 
 Phép đếm này có một giới hạn. Nó đếm các cách nối nguyên tử, và không hỏi có đủ chỗ cho chúng hay không. Nếu quá nhiều nhánh chen chúc quanh một liên kết, phân tử có thể căng đến mức không tồn tại được. Phép đếm không biết gì về chuyện ấy.
 
@@ -108,6 +108,6 @@ Vậy sao một pentane lại là một octane được? Trụ bơm đếm mọi
 1. Để tìm mọi alkane có năm carbon, bạn phải xét những độ dài mạch nào? Hãy gọi tên tất cả.
 2. Có người vẽ được bốn alkane $\ce{C5H12}$. Bạn biết ngay điều gì?
 3. Một alkane có 30 hydrogen. Nó có bao nhiêu carbon? Để trả lời, bạn có cần biết về các nhánh không?
-4. Khi đun ấm từ từ một hỗn hợp cả năm hexane, bạn chờ đợi chất nào sôi trước? Vì sao nghĩ "sôi hết chất ấy rồi mới đến chất khác" là sai?
+4. Khi đun ấm từ từ một hỗn hợp cả năm hexane, theo bạn, chất nào sôi trước? Vì sao nghĩ "sôi hết chất ấy rồi mới đến chất khác" là sai?
 5. Số alkane có 16 carbon là 10 359. Hãy ước lượng số alkane có 17 carbon với số lần gấp là 2,4, và so sánh với 24 894.
 :::

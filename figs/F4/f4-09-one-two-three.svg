@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure f4-09-one-two-three from figs/F4/f4-09-one-two-three.py, function one_two_three; fig:grp-one-two-three -->
-<metadata id="m3-figure">{"name": "f4-09-one-two-three", "source": "figs/F4/f4-09-one-two-three.py", "function": "one_two_three", "labels": ["fig:grp-one-two-three"], "sha256": "93569ff2d4f5e307511b5f1014da9d4dd4a35754219f9385582ef7b38d9fff5f", "kind": "drawing", "alt": "Three skeletons with four carbons and an OH. The carbon with the OH has a large dot, and its carbon neighbours have small dots: one in butan-1-ol, primary; two in butan-2-ol, secondary; three in 2-methylpropan-2-ol, tertiary."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-one-two-three", "source": "figs/F4/f4-09-one-two-three.py", "function": "one_two_three", "labels": ["fig:grp-one-two-three"], "sha256": "d6e7cb52f4f164a069335590aa5c0a30f15ef3728cb1829d53415826c51818b8", "kind": "drawing", "alt": "Three skeletons with four carbons and an OH. The carbon with the OH has a large dot, and its carbon neighbours have small dots: one in butan-1-ol, primary; two in butan-2-ol, secondary; three in 2-methylpropan-2-ol, tertiary."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

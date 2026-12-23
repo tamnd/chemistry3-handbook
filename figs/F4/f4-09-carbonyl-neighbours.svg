@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure f4-09-carbonyl-neighbours from figs/F4/f4-09-carbonyl-neighbours.py, function carbonyl_neighbours; fig:grp-neighbours -->
-<metadata id="m3-figure">{"name": "f4-09-carbonyl-neighbours", "source": "figs/F4/f4-09-carbonyl-neighbours.py", "function": "carbonyl_neighbours", "labels": ["fig:grp-neighbours"], "sha256": "4f38d4575b4b3ffba080ab9ad21e425129f15717dffdef0c8113a4d4141b2d3e", "kind": "structure", "alt": "Five drawings in a row with the same CH3 and C=O on the left. The neighbour on the right is, in turn, H, C, OH, O with a chain, and NH2. Under them stand the names of the groups, aldehyde, ketone, acid, ester and amide, and the names ethanal, propanone, ethanoic acid, methyl ethanoate and ethanamide."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-carbonyl-neighbours", "source": "figs/F4/f4-09-carbonyl-neighbours.py", "function": "carbonyl_neighbours", "labels": ["fig:grp-neighbours"], "sha256": "09680463c0ecb1649066bccf101fc55d4b2be438a1c66e5a568f2b981c41c2f0", "kind": "structure", "alt": "Five drawings in a row with the same CH3 and C=O on the left. The neighbour on the right is, in turn, H, C, OH, O with a chain, and NH2. Under them stand the names of the groups, aldehyde, ketone, acid, ester and amide, and the names ethanal, propanone, ethanoic acid, methyl ethanoate and ethanamide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
