@@ -68,6 +68,8 @@ If the body is full of pockets with a hand, the two hands of a medicine are two 
 Four medicines that are sold as a pair and also as one hand, from the descriptions in their labels in the United States [@openfda2026]. In omeprazole the centre is a sulfur atom, and an electron pair has the fourth place.
 :::
 
+This page explains how the hands differ. It is no reason to stop or change a medicine, which is a question for a doctor or a pharmacist.
+
 It is tempting to say now that one hand is good and the other is bad. Two well-known medicines show that this is too simple. @fig:mir-not-stay has both.
 
 ::: figure fig:mir-not-stay {fig=o1-06-a-hand-that-does-not-stay width=1}

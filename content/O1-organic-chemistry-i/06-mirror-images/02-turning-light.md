@@ -16,7 +16,7 @@ Light is a wave too, and it swings across the direction in which it travels. The
 
 A second film behind the first tells you about the light that comes. With the slots side by side the light passes. With the slots crossed at a right angle, nothing passes, and you see black. Between these two it gets darker step by step.
 
-The screen of a computer or a television with liquid crystals has a film of this kind on its surface [@wikipedialcd2026], so its light is plane light when it leaves the screen. Polarising sunglasses are the second film. That is all you need for the opening of this chapter: black means "the slot of the glasses is across the swing of the light".
+The screen of a computer or a television with liquid crystals has a film of this kind on its surface [@wikipedialcd2026], so its light is plane light when it leaves the screen. Polarising sunglasses are the second film. (Look at a screen or at the sky far from the sun, never at the sun: the glasses do not protect an eye from it.) That is all you need for the opening of this chapter: black means "the slot of the glasses is across the swing of the light".
 
 ## An angle on a scale {#sec:mir-angle}
 
