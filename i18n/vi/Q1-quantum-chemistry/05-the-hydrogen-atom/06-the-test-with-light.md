@@ -52,7 +52,7 @@ Mỗi vạch có năng lượng $13{,}59829\ \mathrm{eV}\times\left(\frac14 - \f
 | 5 | 21/100 | 2,85564 | 434,173 | 434,169 | 0,004 |
 | 6 | 2/9 | 3,02184 | 410,294 | 410,290 | 0,004 |
 
-Các giá trị đo được là trong không gian trống [@kramida2024]. Cả bốn vạch khớp nhau đến 1 phần trong 100 000.
+Các giá trị đo được là trong chân không [@kramida2024]. Cả bốn vạch khớp nhau đến 1 phần trong 100 000.
 :::
 
 ::: figure fig:hat-computed-over-measured {fig=q1-05-computed-over-measured width=1}
@@ -67,8 +67,8 @@ Cũng công thức ấy cho những vạch mà không mắt nào thấy. Các b�
 Ba dãy vạch của hydrogen, tính bằng công thức. Mỗi dãy chen dần về một giới hạn, nơi electron đến từ rìa của nguyên tử: 91,2; 364,7 và 820,6 nm.
 :::
 
-::: pitfall pit:hat-air (Trong không khí hay trong không gian trống?)
-P1 ghi 656,28 nm cho cùng vạch đỏ này. Đó không phải là lỗi. Trong không khí, ánh sáng đi chậm hơn, và sóng của nó ngắn hơn 3 phần trong 10 000. Phép tính cho bước sóng trong không gian trống. Với vạch đỏ, từ không gian trống sang không khí là một bước 0,18 nm. Quên bước ấy, bạn sẽ "tìm ra" một độ dịch lớn bằng độ dịch của mục sau.
+::: pitfall pit:hat-air (Trong không khí hay trong chân không?)
+P1 ghi 656,28 nm cho cùng vạch đỏ này. Đó không phải là lỗi. Trong không khí, ánh sáng đi chậm hơn, và sóng của nó ngắn hơn 3 phần trong 10 000. Phép tính cho bước sóng trong chân không. Với vạch đỏ, từ chân không sang không khí là một bước 0,18 nm. Quên bước ấy, bạn sẽ "tìm ra" một độ dịch lớn bằng độ dịch của mục sau.
 :::
 
 ## Một người anh em nặng hơn {#sec:hat-heavier-brother}

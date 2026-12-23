@@ -85,21 +85,21 @@ $$ \sin\theta\,\mathrm{e}^{\mathrm{i}\varphi} + \sin\theta\,\mathrm{e}^{-\mathrm
 Hai hàm quay, và tổng của chúng. Mũi tên cho biết pha chạy theo chiều nào. Bình phương của cái vòng như nhau theo mọi hướng quanh trục. Tổng thì có lá.
 :::
 
-Vậy với một mức có hai bộ, mỗi bộ ba hàm. Bộ nào là thật? Cả hai. Chúng dựng nên cùng những trạng thái, như hướng bắc và hướng đông dựng nên cùng một tấm bản đồ với hai con đường khác vuông góc với nhau. Bộ quay có $L_z = m_\ell\hbar$ xác định. Bộ đứng yên có hướng cố định, và không cần đến số phức. Một nam châm dọc theo $z$ chọn bộ quay. Một nguyên tử bên cạnh, nằm dọc theo $x$, chọn bộ đứng yên. Nguyên tử của nhà hoá học thì có hàng xóm, nên họ vẽ bộ đứng yên.
+Vậy với một mức có hai bộ, mỗi bộ ba hàm. Bộ nào là thật? Cả hai. Chúng dựng nên cùng những trạng thái, giống như hai hướng bắc và đông, hay hai con đường khác vuông góc với nhau, đều dựng nên cùng một tấm bản đồ. Bộ quay có $L_z = m_\ell\hbar$ xác định. Bộ đứng yên có hướng cố định, và không cần đến số phức. Một nam châm dọc theo $z$ chọn bộ quay. Một nguyên tử bên cạnh, nằm dọc theo $x$, chọn bộ đứng yên. Nguyên tử của nhà hoá học thì có hàng xóm, nên họ vẽ bộ đứng yên.
 
 Với $\mathrm{p}_x$, phép đo $L_z$ cho $+\hbar$ trong một nửa số lần và $-\hbar$ trong nửa còn lại. Trung bình là không, còn từng kết quả riêng thì không bao giờ bằng không.
 
 ## Vì sao có một hàm d khác hẳn? {#sec:hat-five-d}
 
-Bốn hàm d trông như cỏ bốn lá, còn hàm thứ năm là một quả tạ có một cái vòng. Thiên nhiên có thiên vị $z$ không? Không. Với hai chữ, bạn viết được *sáu* cỏ bốn lá: $xy$, $yz$, $zx$, $x^2 - y^2$, $y^2 - z^2$ và $z^2 - x^2$. Nhưng ba cái cuối cộng lại bằng không, nên biết hai cái thì biết luôn cái thứ ba. Chỉ có năm cái là tự do (@fig:hat-five-d-functions).
+Bốn hàm d trông như cỏ bốn lá, còn hàm thứ năm là một quả tạ có một cái vòng. Thiên nhiên có thiên vị $z$ không? Không. Với hai chữ, bạn viết được *sáu* hình cỏ bốn lá: $xy$, $yz$, $zx$, $x^2 - y^2$, $y^2 - z^2$ và $z^2 - x^2$. Nhưng ba cái cuối cộng lại bằng không, nên biết hai cái thì biết luôn cái thứ ba. Chỉ có năm cái là tự do (@fig:hat-five-d-functions).
 
 ::: figure fig:hat-five-d-functions {fig=q1-05-five-d-functions width=1}
-Ba cỏ bốn lá có lá nằm trên các trục. Chúng cộng lại bằng không, nên chỉ có chỗ cho hai hàm. Người ta thường chọn hàm thứ nhất, và hiệu của hai hàm kia.
+Ba hình cỏ bốn lá có lá nằm trên các trục. Chúng cộng lại bằng không, nên chỉ có chỗ cho hai hàm. Người ta thường chọn hàm thứ nhất, và hiệu của hai hàm kia.
 :::
 
-Hai hàm nào? Người ta lấy $x^2 - y^2$. Hàm kia phải có độ xen phủ bằng không với nó, hay nói bằng từ của Chương 3, phải trực giao với nó. Đó là hiệu của hai cỏ bốn lá còn lại:
+Hai hàm nào? Người ta lấy $x^2 - y^2$. Hàm kia phải có độ xen phủ bằng không với nó, hay nói bằng từ của Chương 3, phải trực giao với nó. Đó là hiệu của hai hình cỏ bốn lá còn lại:
 $$ (z^2 - x^2) - (y^2 - z^2) = 2z^2 - x^2 - y^2 = 3z^2 - r^2. $$ {#eq:hat-d-z2}
-Vậy cái hàm khác hẳn kia là hai cỏ bốn lá đặt chồng lên nhau. Hình dạng ấy đến từ việc ta chọn một trục chứ không đến từ nguyên tử.
+Vậy cái hàm khác hẳn kia là hai hình cỏ bốn lá đặt chồng lên nhau. Hình dạng ấy đến từ việc ta chọn một trục chứ không đến từ nguyên tử.
 
 Có một phép thử cho điều này. Hãy cộng bình phương của cả ba hàm p: $x^2/r^2 + y^2/r^2 + z^2/r^2 = 1$. Mọi hướng đều biến mất. Năm bình phương của các hàm d, kèm thừa số đứng trước của chúng, cũng vậy. Một bộ có electron xếp đều vào mọi hàm thì tròn như quả cầu. Các lá thuộc về cách ta sắp xếp, còn một nguyên tử trong không gian trống thì không chìa lá ra hướng nào.
 

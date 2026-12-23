@@ -24,7 +24,7 @@ Một chỗ, cho bằng hai góc và một khoảng cách. Góc $\theta$ tính t
 Hai góc là đủ cho một hướng. Quả địa cầu cũng làm như vậy với vĩ độ và kinh độ, chỉ khác là nó tính góc thứ nhất từ xích đạo. Đổi về các chữ cũ thì được
 $$ x = r\sin\theta\cos\varphi, \qquad y = r\sin\theta\sin\varphi, \qquad z = r\cos\theta. $$ {#eq:hat-angles}
 
-Ta được lợi gì? Hãy cầm nguyên tử trong tay và xoay nó. Không có gì thay đổi: hướng nào trông cũng như hướng nào (@fig:hat-pull-to-one-point). Lực hút kiểu này có một hệ quả lâu đời hơn mọi lí thuyết lượng tử. Nó luôn chỉ về cùng một tâm, nên nó làm được cho electron nhanh lên hay chậm đi, nhưng không xoay được electron nhanh hơn quanh tâm. Electron có bao nhiêu *chuyển động quay* thì giữ nguyên bấy nhiêu. Trái Đất giữ chuyển động quay của nó quanh Mặt Trời cũng vì lí do ấy.
+Ta được lợi gì? Hãy cầm nguyên tử trong tay và xoay nó. Không có gì thay đổi: hướng nào trông cũng như hướng nào (@fig:hat-pull-to-one-point). Lực hút kiểu này có một hệ quả lâu đời hơn mọi lí thuyết lượng tử. Nó luôn chỉ về cùng một tâm, nên nó làm được cho electron nhanh lên hay chậm đi, nhưng không vặn được nó, tức là không cho nó thêm và cũng không lấy bớt của nó chút chuyển động quay nào. Electron có bao nhiêu *chuyển động quay* thì giữ nguyên bấy nhiêu. Trái Đất giữ chuyển động quay của nó quanh Mặt Trời cũng vì lí do ấy.
 
 ::: figure fig:hat-pull-to-one-point {fig=q1-05-pull-to-one-point width=0.8}
 Lực hút của một hạt nhân. Ở mọi chỗ trên một vòng tròn, nó mạnh như nhau và chỉ vào tâm. Xoay hình đi, bạn không thấy gì khác.

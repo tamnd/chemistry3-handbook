@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Một bài thực hành trên giấy.** Bạn cần tám con số, một máy tính bỏ túi có chín chữ số và giấy kẻ ô vuông. Một chương trình đã đọc các con số từ cơ sở dữ liệu. Chưa có người nào so chúng.
+**Một bài thực hành trên giấy.** Bạn cần tám con số, một máy tính bỏ túi có chín chữ số và giấy kẻ ô vuông. Một chương trình đã đọc các con số từ cơ sở dữ liệu. Chưa có người nào so chúng với cơ sở dữ liệu.
 
 ## Câu hỏi
 
@@ -16,7 +16,7 @@ Hạt nhân nằm ở giữa nguyên tử, nhỏ hơn nguyên tử một trăm n
 
 Ở đây bạn chỉ làm việc với các con số. Đừng tự chế một cái đèn cho bài này. Ống chứa hydrogen cần một điện áp có thể giết người.
 
-Đây là bước sóng của bốn vạch trong không gian trống, với hydrogen nhẹ và hydrogen nặng [@kramida2024]. Chữ số cuối không chắc chắn vài đơn vị, riêng vạch đỏ thì đến chín đơn vị.
+Đây là bước sóng của bốn vạch trong chân không, với hydrogen nhẹ và hydrogen nặng [@kramida2024]. Chữ số cuối không chắc chắn vài đơn vị, riêng vạch đỏ thì đến chín đơn vị.
 
 | Mức trên $n$ | 3 | 4 | 5 | 6 |
 | --- | ---: | ---: | ---: | ---: |

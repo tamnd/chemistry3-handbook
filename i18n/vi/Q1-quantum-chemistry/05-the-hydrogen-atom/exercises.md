@@ -46,7 +46,7 @@ Bốn đường cong phân bố xuyên tâm bị rơi mất nhãn. Đường A c
 ## Hai ý cùng một lúc
 
 ::: exercise exr:hat-three-averages {level=2 kind=derivation}
-*Trước khi tính.* Ngọn đồi của 1s ở $a_0$, và khoảng cách trung bình là $1{,}5\,a_0$. Bạn dự đoán căn bậc hai của trung bình của $r^2$ nằm ở đâu: trong ngọn đồi, giữa hai số ấy, hay xa hơn cả hai?
+*Trước khi tính.* Ngọn đồi của 1s ở $a_0$, và khoảng cách trung bình là $1{,}5\,a_0$. Bạn dự đoán căn bậc hai của trung bình của $r^2$ nằm ở đâu: gần hạt nhân hơn ngọn đồi, giữa hai số ấy, hay xa hơn cả hai?
 
 - *(a)* Dùng @eq:hat-areas để chứng tỏ rằng diện tích dưới $4x^2\mathrm{e}^{-2x}$ bằng một.
 - *(b)* Tìm trung bình của $r^2$ với 1s, và căn bậc hai của nó, tính bằng pm.
