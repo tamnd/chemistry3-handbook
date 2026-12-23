@@ -14,7 +14,7 @@ Take helium in its lowest state and find one electron 0.6 bohr above the nucleus
 The chance for the second electron of helium on a line through the nucleus, when the first one is found at the mark. Broken line: one determinant. Full line: all configurations of a large set. Computed.
 :::
 
-The best determinant does not care about the mark. Its curve is as high on the one side of the nucleus as on the other. The better curve is lower on the side of the first electron and higher on the far side. At the mark itself it has a dent. Yet it is the same hill at nearly the same place, and only a part of a tenth or a third has moved.
+The best determinant does not care about the mark. Its curve is as high on the one side of the nucleus as on the other. The better curve is lower on the side of the first electron and higher on the far side. At the mark itself more than a third of the chance is gone. At the same distance on the far side the chance is 14 percent larger. Yet it is the same hill at nearly the same place.
 
 This is dodging. It goes on in each atom and each molecule at every moment, between all pairs. The picture of the determinant is right in outline, and a very large number of tiny changes makes it better. Its cost is what @sec:mis-count-pairs has counted, 1 to 2 eV for each pair.
 
@@ -26,7 +26,7 @@ Now pull a hydrogen molecule apart to 6 bohr, four times its length. You find on
 The same question for $\ce{H2}$ with the nuclei at 6 bohr. One electron is found at the left nucleus. The determinant has the other one here and there with equal chances. In truth it is at the right nucleus.
 :::
 
-You know the answer without any calculation: at the *other* nucleus. The determinant says: half here, half there (@fig:mis-they-must-decide). This is not a dent in a good picture. The picture itself is wrong. In half of all looks it has two electrons at one proton and none at the other, and that costs many electronvolts (@sec:pic-far-away).
+You know the answer without any calculation: at the *other* nucleus. The determinant says: half here, half there (@fig:mis-they-must-decide). This is not a small fault in a good picture. The picture itself is wrong. In half of all looks it has two electrons at one proton and none at the other, and that costs many electronvolts (@sec:pic-far-away).
 
 The cure is another one, too. It needs no large number of small changes. It needs *one* large change, a second determinant with about the same weight as the first. "Left and right" and "right and left" have to stand in the function side by side.
 
@@ -59,7 +59,7 @@ You pull $\ce{H2}$ from 1 to 10 bohr. Three energies: one determinant, two confi
 Follow the three curves.
 
 - *At 1.4 bohr* the first curve is 1.1 eV above the third. The second one takes away about 0.5 eV, not even a half. What is left is dodging of other kinds.
-- *At 3 bohr* the first curve has gone wrong. The gap is 2 eV.
+- *At 3 bohr* the first curve has gone wrong. The gap is 1.8 eV.
 - *At 10 bohr* the second curve and the third are the same, at two atoms. The first one is 6 eV too high.
 
 So two configurations cure the second kind *completely*, and of the first kind they cure a part. The shares say the same (@fig:mis-two-natural-shares). At the length of the bond the second configuration has a share of 1 percent. At 10 bohr both have one half.
@@ -71,9 +71,9 @@ The shares of the two configurations in $\ce{H2}$ against the distance. Below 2 
 ::: example ex:mis-h2-far-apart (Ten bohr)
 *The question.* What do one determinant and two configurations give at 10 bohr, with a large set?
 
-*The numbers.* One determinant gives $-0.7681\ E_\mathrm{h}$, and two configurations give $-1.0000\ E_\mathrm{h}$.
+*The numbers.* One determinant gives $-0.7676\ E_\mathrm{h}$, and two configurations give $-0.9996\ E_\mathrm{h}$. The set is aug-cc-pVTZ.
 
-*Check them.* Two free hydrogen atoms have $2 \times (-\tfrac12) = -1$. The second number is right. The first is wrong by $0.2319\ E_\mathrm{h}$, or 6.3 eV. That is more than the whole bond, 4.75 eV.
+*Check them.* Two free hydrogen atoms have $2 \times (-\tfrac12) = -1$. The second number is right to 0.01 eV, and this rest is the fault of the set. The first is too high by $0.2324\ E_\mathrm{h}$, or 6.3 eV. That is more than the whole bond, 4.75 eV.
 
 *Why is it not as bad as in Chapter 11?* There the clouds of the atoms kept their size, and the end was at $-0.71$. In a large set the orbital may choose its form, and it becomes wider, which helps the ions a little. But no form of one orbital makes the ions go away.
 :::
@@ -106,5 +106,5 @@ And there is a look at the function: ask the program for the largest weight. If 
 :::
 
 ::: figure fig:mis-check-kind {fig=q1-14-check-kind width=1}
-For question 1. The energy against the distance: full line, all configurations; broken line, one determinant. Computed for $\ce{H2}$ and $\ce{HeH+}$ and drawn for two others.
+For question 1. The energy against the distance: full line, all configurations; broken line, one determinant. The zero is the end of the full line far away. Computed for this book.
 :::

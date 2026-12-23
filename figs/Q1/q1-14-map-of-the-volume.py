@@ -4,7 +4,7 @@ from _q1_14 import BETTER, FULL, INK, ONE, POTENTIAL, SQUARE, WALL, page, text, 
 
 from chb.figlib import figure
 
-H = 4.0
+H = 3.6
 STEPS = (("one electron,", "one line", POTENTIAL, ("1  Why atoms do not collapse", "2  Waves in boxes", "3  States and operators", "4  Vibrating and turning")),
          ("one electron,", "one nucleus", POTENTIAL, ("5  The hydrogen atom",)),
          ("two electrons", "and more", SQUARE, ("6  Spin and Pauli", "7  The variational principle", "8  Helium", "9  Small disturbances")),
@@ -12,11 +12,11 @@ STEPS = (("one electron,", "one line", POTENTIAL, ("1  Why atoms do not collapse
          ("all of it,", "by machine", ONE, ("13  The Hartree-Fock method", "14  What is missing")))
 
 
-@figure("q1-14-map-of-the-volume", size=(FULL, H), kind="drawing",
+@figure("q1-14-map-of-the-volume", size=(FULL, H), kind="map",
         alt="Five boxes from top to bottom, joined by arrows: one electron on one line, Chapters 1 to 4; one electron and one nucleus, Chapter 5; two electrons and more, Chapters 6 to 9; two nuclei and more, Chapters 10 to 12; all of it by machine, Chapters 13 and 14.")
 def way(c):
     page(c, FULL, H)
-    y = 9.95
+    y = 9.05
     for i, (a, b, col, names) in enumerate(STEPS):
         lines = (len(names) + 1) // 2
         h = max(0.45 * lines + 0.35, 1.15)
@@ -28,5 +28,5 @@ def way(c):
             text(c, 3.35 + 4.95 * (k % 2), y - h / 2 + 0.46 * ((lines - 1) / 2 - k // 2), t, INK, "right", gap=0)
         y -= h
         if i < 4:
-            c.arrow((1.65, y - 0.02), (1.65, y - 0.85), color=WALL, width=1.6)
-            y -= 0.87
+            c.arrow((1.65, y - 0.02), (1.65, y - 0.6), color=WALL, width=1.6)
+            y -= 0.62

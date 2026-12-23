@@ -7,7 +7,7 @@ from chb.figlib import figure
 H = 2.85
 
 
-@figure("q1-14-two-kinds-table", size=(FULL, H), kind="table",
+@figure("q1-14-two-kinds-table", size=(FULL, H), kind="drawing",
         alt="A table of two columns, electrons dodge and electrons must decide, with five rows: the other name, where it is found, what the curve does, the largest weight, and what repairs it.")
 def kinds(c):
     page(c, FULL, H)

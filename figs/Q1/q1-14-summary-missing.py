@@ -4,7 +4,8 @@ from _q1_14 import BETTER, FULL, INK, KINETIC, ONE, TOTAL, WALL, electron, nucle
 
 from chb.figlib import figure
 
-H = 3.75
+H = 3.6
+K = 3.75 / H                                                     # the drawing is made for 3.75 inches and set a little smaller
 
 
 def card(c, x0, y0, x1, y1, color, title, k=0.93):
@@ -15,7 +16,7 @@ def card(c, x0, y0, x1, y1, color, title, k=0.93):
 @figure("q1-14-summary-missing", size=(FULL, H), kind="drawing",
         alt="Left two levels, one determinant above and the exact energy below, with the rest between them, 1 to 2 electronvolts for each pair. In the middle two cards: electrons dodge, and electrons must decide. Right the volumes: Q3 and Q4 for the first, Q3 for the second, and Q2 where the rest falls out.")
 def summary(c):
-    page(c, FULL, H)
+    page(c, K * FULL, K * H)
     # the two levels
     x, top, low = 1.95, 7.75, 2.35
     c.segment((x - 1.3, top), (x + 1.3, top), color=ONE, width=2.0, dash="dashed")

@@ -4,7 +4,8 @@ from _q1_14 import FULL, INK, MINUS, PLUS, SQUARE, contours, math, np, page, tex
 
 from chb.figlib import figure
 
-H = 3.75
+H = 3.6
+K = 3.75 / H                                                     # the drawing is made for 3.75 inches and set a little smaller
 N, SPAN = 80, 6.0                                                 # points of the table, and half the width of the cut in bohr
 T = np.linspace(-SPAN, SPAN, N + 1)
 Z, X = np.meshgrid(T, T, indexing="ij")
@@ -31,10 +32,10 @@ step = (2 * SPAN / N) ** 2
 assert abs(2 * math.pi * sum(0.5 * abs(X.ravel()) * (P**2).ravel()) * step - 1) < 0.01
 
 
-@figure("q1-14-turn-the-orbitals", size=(FULL, H), kind="graph",
+@figure("q1-14-turn-the-orbitals", size=(FULL, H), kind="orbital",
         alt="Two rows of three pictures. At 0 degrees a round s orbital and a p orbital with two lobes, and their density together. At 45 degrees two equal lopsided orbitals that point in opposite directions, and the same density together.")
 def turn(c):
-    page(c, FULL, H)
+    page(c, K * FULL, K * H)
     w = 3.55
     for j, words in enumerate(("first orbital", "second orbital", "both densities")):
         text(c, 3.35 + 4.2 * j, 9.1, words, INK, size="small")

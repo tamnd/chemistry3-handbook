@@ -7,7 +7,7 @@ from chb.figlib import figure
 H = 1.95
 
 
-@figure("q1-14-check-rest", size=(MOST, H), kind="table",
+@figure("q1-14-check-rest", size=(MOST, H), kind="drawing",
         alt="A table with five questions, a to e: the length of a bond in methane; the minus end of hydrogen chloride; which of two forms of ethane is lower; the strength of the bond of F2; whether two beryllium atoms hold together.")
 def asks(c):
     page(c, MOST, H)

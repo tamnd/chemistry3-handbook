@@ -202,4 +202,47 @@ def two_by_two(e1, e2, k):
 
 
 assert ways(24, 10) == 1806590016 and ways(4, 2) == 16 and ways(8, 4) == 784
-assert abs(two_by_two(-1.1167, 0.4607, 0.1812)[0] + 1.1373) < 5e-5
+assert abs(two_by_two(-1.1167, 0.4607, 0.1812)[0] + 1.1373) < 1e-4
+
+
+# ------------------------------------------------------------------------------------------------ bars and curves of the calculations
+def name(molecule):
+    """The formula of a molecule in math."""
+    return {"H2": r"$\mathrm{H_2}$", "N2": r"$\mathrm{N_2}$", "O2": r"$\mathrm{O_2}$", "F2": r"$\mathrm{F_2}$", "Cl2": r"$\mathrm{Cl_2}$"}.get(molecule, rf"$\mathrm{{{molecule}}}$")
+
+
+def number(v, digits=1):
+    """A number with a true minus sign."""
+    s = f"{abs(v):.{digits}f}"
+    return s if float(s) == 0 or v > 0 else rf"$-{s}$"
+
+
+def bonds():
+    """For each molecule the depth of the valley in eV and the length in pm: one determinant, coupled clusters, measured."""
+    true = {r["molecule"]: r for r in read("measured")}
+    return {r["molecule"]: {"depth": (r["D_one_eV"], r["D_cc_eV"], true[r["molecule"]]["depth_eV"]),
+                            "length": (r["R_one_pm"], r["R_cc_pm"], true[r["molecule"]]["length_pm"])} for r in read("bonds")}
+
+
+def three(c, f, x, w, values, digits=1, which=(0, 1, 2)):
+    """Bars side by side for one determinant (thin lines), a better method and the measurement, each with its number."""
+    for j, i in enumerate(which):
+        p, q = f(x + j * w * 1.12, 0), f(x + j * w * 1.12, values[i])
+        width = w * f.kx
+        if i == 0:
+            hatched(c, *p, width, q[1] - p[1])
+        else:
+            bar(c, *p, width, q[1] - p[1], BETTER if i == 1 else TRUE, 0.45 if i == 1 else 0.35)
+        text(c, *q, number(values[i], digits), INK, "above" if values[i] > 0 else "below", gap=2)
+
+
+def legend(c, x, y, which=(0, 1, 2), gap=0.5):
+    """The names of the three kinds of bars in one line."""
+    words = ("one determinant", "coupled clusters", "measured")
+    for i in which:
+        if i == 0:
+            hatched(c, x + 0.2, y - 0.14, 0.4, 0.28, step=0.1)
+        else:
+            bar(c, x + 0.2, y - 0.14, 0.4, 0.28, BETTER if i == 1 else TRUE, 0.45 if i == 1 else 0.35)
+        text(c, x + 0.5, y, words[i], INK, "right", gap=0)
+        x += 0.5 + (2.75, 2.7, 1.6)[i] + gap

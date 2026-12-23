@@ -5,8 +5,8 @@ from _q1_14 import BETTER, FULL, INK, KINETIC, ONE, WALL, level, math, page, tex
 from chb.figlib import figure
 
 H = 2.75
-E1, E2, K = -1.1167, 0.4607, 0.1812
-LOW, SHARE = two_by_two(E1, E2, K)
+E1, E2, K = -1.1167, 0.4607, 0.1812                               # as the example prints them, from the card
+LOW, SHARE = two_by_two(-1.11671, 0.46058, 0.18126)              # the same with all digits
 HIGH = E1 + E2 - LOW
 assert round(LOW, 4) == -1.1373 and round(E1 - LOW, 4) == 0.0206 and round(SHARE, 3) == 0.013
 
@@ -47,4 +47,4 @@ def table(c):
     text(c, a, 0.4, "without a tie", INK, size="small")
     text(c, b, 0.4, "mixed", INK, size="small")
     text(c, x + 0.5 * s, 0.4, "the table", INK, size="small")
-    assert math.isclose(LOW + HIGH, E1 + E2)
+    assert math.isclose(LOW + HIGH, E1 + E2) and abs(two_by_two(E1, E2, K)[0] - LOW) < 1e-4
