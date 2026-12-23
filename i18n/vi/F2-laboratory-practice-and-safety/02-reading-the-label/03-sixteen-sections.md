@@ -56,7 +56,7 @@ Cô sinh viên muốn biết năm điều ấy về acetone. Các câu trả l�
 | Câu hỏi | Phần | Ở đó ghi gì |
 | ------ | --- | ---------------- |
 | Mắt? | 4 | Rửa bằng thật nhiều nước, tháo kính áp tròng nếu dễ tháo, đi khám |
-| Đổ ra? | 6 | Cất đi mọi thứ có thể làm nó bắt cháy; cho không khí mát vào; phần còn lại thấm bằng cát và giữ lại làm chất thải |
+| Đổ ra? | 6 | Cất đi mọi thứ có thể làm nó bắt cháy; mở cho thoáng khí; phần còn lại thấm bằng cát và giữ lại làm chất thải |
 | Không để cạnh gì? | 7 và 10 | Chỗ chống cháy, xa các chất oxi hoá mạnh; chất lỏng này làm hỏng nhựa |
 | Mặc và đeo gì? | 8 | Găng tay bảo hộ, kính bảo hộ, không khí lưu thông |
 | Có cháy không? | 9 | Điểm chớp cháy −18 °C, vậy là trong phòng nào cũng cháy được |

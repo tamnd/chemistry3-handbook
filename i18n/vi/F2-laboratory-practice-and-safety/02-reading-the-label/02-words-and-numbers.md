@@ -49,7 +49,7 @@ Những câu sau đây bạn sẽ gặp đi gặp lại:
 | Mã | Câu | Có trên nhãn của |
 | --- | --- | --- |
 | H225 | Hơi và chất lỏng rất dễ cháy | acetone, ethanol |
-| H272 | Có thể cháy mạnh; chất oxi hoá | silver nitrate |
+| H272 | Có thể làm lửa mạnh hơn; chất oxi hoá | silver nitrate |
 | H302 | Có hại nếu nuốt phải | copper sulfate, caffeine |
 | H314 | Gây bỏng da nghiêm trọng và hỏng mắt | sodium hydroxide, sulfuric acid |
 | H318 | Gây tổn thương mắt nghiêm trọng | copper sulfate màu xanh |
@@ -84,7 +84,7 @@ Nhãn ghi: silver nitrate, chất rắn. Ba hình: ngọn lửa trên vòng trò
 
 Hãy bắt đầu từ cái tên, đừng bắt đầu từ các hình. Đây là một nitrate, một muối, nên ở nhiệt độ phòng không có gì bay hơi và không phải nghĩ đến hơi. Thứ bay lên được là bụi.
 
-Bây giờ xét các mã theo họ. H272 thuộc họ 2: "Có thể cháy mạnh; chất oxi hoá". Bản thân muối ấy không cháy, nhưng nó giúp giấy và cồn cháy. Vậy nó đứng xa cả hai thứ, và khi muối đổ ra thì không lau bằng giấy rồi vứt vào thùng rác.
+Bây giờ xét các mã theo họ. H272 thuộc họ 2: "Có thể làm lửa mạnh hơn; chất oxi hoá". Bản thân muối ấy không cháy, nhưng nó giúp giấy và cồn cháy. Vậy nó đứng xa cả hai thứ, và khi muối đổ ra thì không lau bằng giấy rồi vứt vào thùng rác.
 
 H314 thuộc họ 3: "Gây bỏng da nghiêm trọng và hỏng mắt". Nghĩa là kính bảo hộ và găng tay, từ trước khi mở nắp, và cả trong lúc dọn dẹp.
 
