@@ -327,7 +327,7 @@ volumes:
     shelf: F
     level: undergraduate
     year: 1
-    budget: 604
+    budget: 756
     prerequisites: [S17]
     math3: [N1, A1]
     phys3: []
