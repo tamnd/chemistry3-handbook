@@ -1,0 +1,14 @@
+key: huber2022
+type: article
+authors: [Marcia L. Huber, Eric W. Lemmon, Ian H. Bell, Mark O. McLinden]
+title: The NIST REFPROP Database for Highly Accurate Properties of Industrially Important Fluids
+journal: Industrial & Engineering Chemistry Research
+volume: 61
+number: 42
+year: 2022
+pages: 15449-15472
+doi: 10.1021/acs.iecr.2c01427
+url: https://europepmc.org/article/PMC/PMC9619405
+accessed: 2026-12-23
+open: true
+note: Says that for a cubic equation such as the one of Peng and Robinson there is a mixing rule for a and b, and a rule for the pair constant with a small number that is fitted for each pair. Read through Europe PMC.
