@@ -1,0 +1,11 @@
+key: atsdrlead2020
+type: report
+title: "Toxicological Profile for Lead"
+publisher: Agency for Toxic Substances and Disease Registry, Atlanta
+year: 2020
+url: https://www.atsdr.cdc.gov/toxprofiles/tp13.pdf
+accessed: 2026-12-23
+open: true
+note: What lead does in the body, how it comes in, how long it stays, and where people met it in the past.
+uses:
+  I1/08: Lead ions pass where calcium ions pass, and bone keeps them for one or two decades. The amounts in petrol and paint, and the solubility in hard and soft water.

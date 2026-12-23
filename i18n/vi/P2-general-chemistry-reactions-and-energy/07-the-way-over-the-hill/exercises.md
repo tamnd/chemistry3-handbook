@@ -39,7 +39,7 @@ Một trò chơi trên giấy: trên đĩa A có 90 hạt đậu, còn đĩa B t
 
 1. Hãy chơi ba lượt. Trò chơi dừng lại ở những con số nào?
 2. Bây giờ mỗi lượt có 1/5 của A và 1/10 của B chuyển đi. Hãy chơi ba lượt. Trò chơi này dừng lại ở đâu?
-3. Một người bạn nói rằng chất xúc tác đổi luật chơi đầu tiên thành luật này: 1/5 của A và 1/20 của B. Trò chơi này dừng lại ở đâu? Bạn nói gì với người bạn ấy?
+3. Một người bạn nói rằng chất xúc tác đổi luật chơi đầu tiên thành luật này: 1/5 số đậu của A và 1/20 số đậu của B. Trò chơi này dừng lại ở đâu? Bạn nói gì với người bạn ấy?
 :::
 
 ::: exercise exr:cat-nearly-full {level=1 kind=computation}

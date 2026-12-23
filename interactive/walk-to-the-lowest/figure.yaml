@@ -1,0 +1,45 @@
+# P4, chapter 3. The reader moves k and c0 of a curve through run 26 (1921, 55 °C) and looks for the lowest sum of squares. The
+# still picture is figs/P4/p4-03-walk-to-the-lowest.py: k 0.080, c0 330.
+inputs:
+  - key: k
+    label: {en: "Rate constant <var>k</var> (1/min)", vi: "Hằng số tốc độ <var>k</var> (1/phút)"}
+    min: 0.07
+    max: 0.11
+    step: 0.0005
+    start: 0.08
+  - key: c0
+    label: {en: "Start of the curve, <var>c</var>₀ (mmHg)", vi: "Điểm đầu của đường cong, <var>c</var>₀ (mmHg)"}
+    min: 310
+    max: 370
+    step: 1
+    start: 330
+readout:
+  - key: q
+    label: {en: "Sum of the squares <var>Q</var> (mmHg²)", vi: "Tổng các bình phương <var>Q</var> (mmHg²)"}
+    digits: 1
+  - key: gap
+    label: {en: "Typical gap (mmHg)", vi: "Khoảng hở điển hình (mmHg)"}
+    digits: 1
+say:
+  high:
+    en: "You are high up. The red gaps are {gap} mmHg in size."
+    vi: "Bạn đang ở trên cao. Các khoảng hở đỏ có cỡ {gap} mmHg."
+  valley:
+    en: "You are in the valley. Now change both numbers, first one and then the other."
+    vi: "Bạn đã vào trong thung lũng. Giờ hãy đổi cả hai số, hết số này đến số kia."
+  near:
+    en: "The curve goes through the dots as far as your eye can tell. The sum still sees a difference."
+    vi: "Mắt thường thấy đường cong đi qua các điểm. Tổng thì vẫn thấy một chỗ lệch."
+  low:
+    en: "This is the bottom. No pair gives a sum much below 2.8 mmHg²."
+    vi: "Đây là đáy. Không cặp số nào cho tổng nhỏ hơn 2,8 mmHg² nhiều."
+# The sums come from numpy with whole arrays.
+checks:
+  - in: {k: 0.08, c0: 330}
+    out: {q: 1557.442071586891, gap: 9.866110149100338, say: high}
+  - in: {k: 0.085, c0: 336}
+    out: {q: 569.8523386413827, gap: 5.967895036366375, say: valley}
+  - in: {k: 0.09, c0: 340}
+    out: {q: 44.992888495381294, gap: 1.6769184628243947, say: near}
+  - in: {k: 0.0915, c0: 340}
+    out: {q: 2.886186800593083, gap: 0.424719525142261, say: low}

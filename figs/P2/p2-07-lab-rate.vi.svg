@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.03pt" height="148.58pt" viewBox="0 0 290.03 148.58">
 <!-- figure p2-07-lab-rate from figs/P2/p2-07-lab-rate.py, function lab_rate; fig:cat-lab-rate -->
-<metadata id="m3-figure">{"name": "p2-07-lab-rate", "source": "figs/P2/p2-07-lab-rate.py", "function": "lab_rate", "labels": ["fig:cat-lab-rate"], "sha256": "5655b7e158b9b82ef6d2b87466325e1400855d845e27389f0194594f1cb1bc1d", "kind": "graph", "sidecar": "99aede0791b6d59cf96217db1ffa7fc8d970e71d864f7458dcfdbb6f30e70f32", "alt": "A graph of one over the time to 1 centimetre of foam against the mass of yeast, simulated. The points for 0.25, 0.5 and 1 gram are at 0.024, 0.053 and 0.11 per second, near a straight line through zero."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-lab-rate", "source": "figs/P2/p2-07-lab-rate.py", "function": "lab_rate", "labels": ["fig:cat-lab-rate"], "sha256": "5655b7e158b9b82ef6d2b87466325e1400855d845e27389f0194594f1cb1bc1d", "kind": "graph", "sidecar": "dcf7934a57f4e7f3ee930123cadc3a2643cdba5601ff49fcf62f15cc26bd5a31", "alt": "A graph of one over the time to 1 centimetre of foam against the mass of yeast, simulated. The points for 0.25, 0.5 and 1 gram are at 0.024, 0.053 and 0.11 per second, near a straight line through zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

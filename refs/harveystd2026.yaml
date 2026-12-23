@@ -1,0 +1,13 @@
+key: harveystd2026
+type: web
+authors:
+  - "David Harvey"
+title: "Analytical Chemistry 2.1, Section 5.3, Determining the Sensitivity"
+publisher: "LibreTexts"
+year: 2026
+url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)/05%3A_Standardizing_Analytical_Methods/5.03%3A_Determining_the_Sensitivity"
+accessed: 2026-12-23
+open: true
+note: "The author is David Harvey. Licence CC BY-NC-SA 4.0: nothing is copied. One standard against several, external standards, standard additions and internal standards."
+uses:
+  A1/11: "Standards, additions and internal standards, among the other books."

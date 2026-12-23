@@ -49,7 +49,7 @@ Cho @exr:lgs-dark-glass. Hai chùm sáng và hai cặp kính.
 ## Hai ý cùng lúc
 
 ::: exercise exr:lgs-thirty {level=2 kind=computation}
-Một phản ứng có $\Delta_\mathrm{r}G^\circ = -30{,}0$ kJ/mol ở 25 °C. $K$ bằng bao nhiêu? Mỗi lần gấp mười tốn \qty{5.708}{kJ/mol}. Giá trị năng lượng của bạn có độ không đảm bảo 1 kJ/mol. Khi đó $K$ có thể lệch bao nhiêu lần?
+Một phản ứng có $\Delta_\mathrm{r}G^\circ = -30{,}0$ kJ/mol ở 25 °C. $K$ bằng bao nhiêu? Mỗi lần gấp mười ứng với \qty{5.708}{kJ/mol}. Giá trị năng lượng của bạn có độ không đảm bảo 1 kJ/mol. Khi đó $K$ có thể lệch bao nhiêu lần?
 :::
 
 ::: exercise exr:lgs-two-in-one {level=2 kind=data}
@@ -93,7 +93,7 @@ Cho @exr:lgs-which-power. Năm điểm trên các trục thường và trên cá
 :::
 
 ::: exercise exr:lgs-best-pair {level=2 kind=estimation}
-Đây là một phép tính trên giấy. Một áp kế đọc được áp suất hơi nước chính xác đến 1 %. Bạn muốn tìm nhiệt hoá hơi ở gần 25 °C từ hai nhiệt độ, như trong @ex:lgs-vapour. Một bạn đề nghị dùng 20 và 25 °C. Bạn thì nghĩ đến 20 và 100 °C. Với mỗi cặp, sai số do áp kế gây ra cho kết quả là bao nhiêu? Hai số đọc có sai số độc lập với nhau, nên sai số của hiệu hai logarit là $\sqrt{2} \times 0{,}01$. Với áp suất đúng tuyệt đối, hai cặp sẽ cho 44,2 và 42,9 kJ/mol. Bạn chọn cặp nào? Khi nào thì bạn kia đúng?
+Đây là một phép tính trên giấy. Một áp kế đọc được áp suất hơi nước chính xác đến 1 %. Bạn muốn tìm nhiệt hoá hơi ở gần 25 °C từ hai nhiệt độ, như trong @ex:lgs-vapour. Một bạn đề nghị dùng 20 và 25 °C. Bạn thì nghĩ đến 20 và 100 °C. Với mỗi cặp, sai số do áp kế gây ra cho kết quả là bao nhiêu? Hai số đo có sai số độc lập với nhau, nên sai số của hiệu hai logarit là $\sqrt{2} \times 0{,}01$. Với áp suất đúng tuyệt đối, hai cặp sẽ cho 44,2 và 42,9 kJ/mol. Bạn chọn cặp nào? Khi nào thì bạn kia đúng?
 :::
 
 ::: exercise exr:lgs-loud {level=2 kind=context}
@@ -129,7 +129,7 @@ Cho @exr:lgs-background. Chín số đếm trên giấy thường và trên gi�
 :::
 
 ::: exercise exr:lgs-hidden-bend {level=3 kind=estimation}
-Các phần dư trong @fig:lgs-vapour-residuals làm thành hình vòm, vì các áp suất lấy từ một công thức chính xác. Một áp kế thật thì có sai số. Giả sử áp suất nào cũng có một sai số ngẫu nhiên với cùng số phần trăm. Sai số ấy phải lớn bao nhiêu thì che mất hình vòm? *Một lối vào:* hãy cộng bình phương của sáu phần dư rồi lấy căn bậc hai. Đó là độ lớn của hình vòm. Hãy so nó với sai số của một số đọc. Muốn khá chắc chắn là có hình vòm, nó phải lớn gấp ba lần sai số.
+Các phần dư trong @fig:lgs-vapour-residuals làm thành hình vòm, vì các áp suất lấy từ một công thức chính xác. Một áp kế thật thì có sai số. Giả sử áp suất nào cũng có một sai số ngẫu nhiên với cùng số phần trăm. Sai số ấy phải lớn bao nhiêu thì che mất hình vòm? *Một lối vào:* hãy cộng bình phương của sáu phần dư rồi lấy căn bậc hai. Đó là độ lớn của hình vòm. Hãy so nó với sai số của một số đo. Muốn khá chắc chắn là có hình vòm, nó phải lớn gấp ba lần sai số.
 :::
 
 ::: exercise exr:lgs-other-solvent {level=3 kind=context}

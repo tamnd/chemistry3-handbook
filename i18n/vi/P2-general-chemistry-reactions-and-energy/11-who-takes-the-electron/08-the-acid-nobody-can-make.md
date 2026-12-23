@@ -55,7 +55,7 @@ Hãy tự làm phần của mình trước.
 
 **Cách dễ.** Đường thẳng của bước 2 có độ dốc −0,113 V chứ không phải −0,118 V, và nó cho 0,238 V. Ở bên trái của @fig:ele-bower-emf trông nó rất đẹp. Không điểm nào cách nó quá 1 mV. Vậy mà nó sai đến 16 mV, vì nó giấu một chỗ cong nhỏ trong một thang dài.
 
-**Phần còn lại.** Khi bỏ logarit, $y$ đi từ 0,22413 V ở dung dịch loãng nhất đến 0,23401 V ở dung dịch đặc nhất. Vậy acid đặc hơn thì xử sự như thể nó có ít ion hơn số người ta đã cân vào. Bên phải của hình cho thấy cái khó của bước 4. Đường cong dốc nhất ở ngay cạnh trục, nơi không có số đo nào.
+**Phần còn lại.** Khi bỏ logarit, $y$ đi từ 0,22413 V ở dung dịch loãng nhất đến 0,23401 V ở dung dịch đặc nhất. Vậy acid đặc hơn thì tỏ ra như thể nó có ít ion hơn số người ta đã cân vào. Bên phải của hình cho thấy cái khó của bước 4. Đường cong dốc nhất ở ngay cạnh trục, nơi không có số đo nào.
 
 ::: figure fig:ele-bower-emf {fig=p2-11-bower-emf width=1}
 Tám pin ở 25 °C. Bên trái: số vôn theo logarit, với một đường thẳng kéo dài đến 1 mol/kg. Bên phải: số vôn đã bỏ phần logarit, trên một thang mịn hơn 25 lần [@bates1954, Table 2].
@@ -69,7 +69,7 @@ Vẫn tám pin ấy, vẽ theo căn bậc hai của nồng độ molan. Bên ph�
 
 Lí thuyết của họ còn cho biết đường ấy cong thế nào: hãy đặt $\sqrt{m}/(1+\sqrt{m})$ lên trục. Bây giờ bốn dung dịch loãng nhất cho 0,22245 V và ba dung dịch loãng nhất cho 0,22240 V, gần như một. Bates và Bower dùng một dạng dài hơn của lí thuyết này và tìm được 0,22234 V.
 
-**Độ không đảm bảo nào là trung thực?** Các đường thẳng của bảng tính hứa hẹn chưa đến 0,1 mV. Nhưng giá trị của bạn đã dịch đi 0,2 mV khi bạn đổi con đường đi tới trục, và không sai số nào của phép khớp đường cho bạn biết điều đó. Những người làm nghề cũng gặp cái khó ấy. Một bộ số liệu cũ hơn đã được ba nhóm xử lí, và họ được 0,22246, 0,22230 và 0,22254 V [@bates1954, Table 7]. Vậy "0,2224 V, sai vài phần mười milivôn" là một câu trả lời tốt. Trên thang ghi 0,222 V, và với mọi việc trong chương này thì thế là đủ.
+**Độ không đảm bảo nào là trung thực?** Các đường thẳng của bảng tính hứa hẹn chưa đến 0,1 mV. Nhưng giá trị của bạn đã dịch đi 0,2 mV khi bạn đổi con đường đi tới trục, và không sai số nào của phép khớp đường cho bạn biết điều đó. Những người làm nghề cũng gặp cái khó ấy. Một bộ số liệu cũ hơn đã được ba nhóm xử lí, và họ được 0,22246; 0,22230 và 0,22254 V [@bates1954, Table 7]. Vậy "0,2224 V, sai vài phần mười milivôn" là một câu trả lời tốt. Trên thang ghi 0,222 V, và với mọi việc trong chương này thì thế là đủ.
 
 **Bạn được gì?** Bây giờ bạn có thể quay lại hỏi từng dung dịch acid thật xem nó trông như có bao nhiêu ion. Ở 0,1 mol/kg, số vôn chỉ hợp với 0,080 mol/kg. Vì vậy @eq:ele-nernst dùng tốt cho dung dịch loãng, và sai một chút với các dung dịch trong phòng thí nghiệm của trường.
 
@@ -77,7 +77,7 @@ Lí thuyết của họ còn cho biết đường ấy cong thế nào: hãy đ�
 
 - Làm lại các bước 3 và 5 ở 0 °C, khi hệ số là 0,10840 V thay cho 0,11832 V. Các tác giả có 0,23655 V.
 - Ở 60 °C hệ số là 0,13221 V, và các tác giả có 0,19649 V. Trong ba nhiệt độ, nhiệt độ nào cho bạn giá trị tốt nhất?
-- Ở 10 °C hệ số là 0,11237 V, và trong bài báo có một số bị in sai. Theo thứ tự của bảng chúng tôi, bài báo ghi 0,57019, 0,53701, 0,49351, 0,46091, 0,42853, 0,38636, 0,37089 và 0,35444 V. Số nào sai, và đáng lẽ nó là bao nhiêu? Gợi ý: lấy giá trị ở 25 °C trừ đi từng số. Hiệu phải thay đổi đều theo $\log m$.
+- Ở 10 °C hệ số là 0,11237 V, và trong bài báo có một số bị in sai. Theo thứ tự của bảng chúng tôi, bài báo ghi 0,57019; 0,53701; 0,49351; 0,46091; 0,42853; 0,38636; 0,37089 và 0,35444 V. Số nào sai, và đáng lẽ nó là bao nhiêu? Gợi ý: lấy giá trị ở 25 °C trừ đi từng số. Hiệu phải thay đổi đều theo $\log m$.
 - Bỏ dung dịch loãng nhất đi. Nó khó đo nhất, vì ở đó một chút chất bẩn cũng gây hại nhiều nhất. Giá trị của bạn dịch đi bao nhiêu?
 
 ## Câu trả lời của chúng tôi
@@ -92,7 +92,7 @@ Lí thuyết của họ còn cho biết đường ấy cong thế nào: hãy đ�
 | $\sqrt{m}/(1+\sqrt{m})$ trên trục, V | 0,23662 | 0,22245 | 0,19666 |
 | Bates và Bower, V | 0,23655 | 0,22234 | 0,19649 |
 
-Giá trị tốt nhất là ở 0 °C, hơn một chút. Với trục thứ nhất, bạn cao hơn 0,2, 0,3 và 0,4 mV, với trục thứ hai là 0,1, 0,1 và 0,2 mV. Trong nước ấm đường cong dốc hơn, nên đoạn cuối cùng đến trục cũng dài hơn.
+Giá trị tốt nhất là ở 0 °C, hơn một chút. Với trục thứ nhất, bạn cao hơn 0,2; 0,3 và 0,4 mV, với trục thứ hai là 0,1; 0,1 và 0,2 mV. Trong nước ấm đường cong dốc hơn, nên đoạn cuối cùng đến trục cũng dài hơn.
 
 **Chỗ in sai ở 10 °C.** Đó là 0,42853 V ở 0,02 mol/kg, và 0,42863 V thì hợp. Số vôn ở 25 °C trừ số vôn ở 10 °C là 3,21 mV ở 0,01 mol/kg và −0,57 mV ở 0,05. Nếu đi đều từ số này đến số kia thì ở giữa phải gần 1,56 mV, còn số in cho 1,66.
 

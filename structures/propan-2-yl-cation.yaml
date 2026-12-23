@@ -1,0 +1,7 @@
+id: propan-2-yl-cation
+name: propan-2-yl cation
+formula: C3H7
+charge: 1
+smiles: "C[CH+]C"
+open: [2]
+layout: {by: hand, xy: [[-0.866, -0.5], [0, 0], [0.866, -0.5]]}
