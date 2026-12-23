@@ -1,0 +1,14 @@
+key: gander2012
+type: article
+authors: [Martin J. Gander, Gerhard Wanner]
+title: "From Euler, Ritz, and Galerkin to Modern Computing"
+journal: SIAM Review
+year: 2012
+volume: 54
+number: 4
+pages: 627-666
+doi: 10.1137/100804036
+url: https://www.vsmp.ch/cmsi/doc/attivita2011b/wanner_article.pdf
+accessed: 2026-12-23
+open: true
+note: We read the text of the authors at the address given, not the printed one. Section 3 has the Prix Vaillant, Section 5 the figures of Chladni, how Ritz computed them, his hand calculation, and the claim of Lord Rayleigh.
