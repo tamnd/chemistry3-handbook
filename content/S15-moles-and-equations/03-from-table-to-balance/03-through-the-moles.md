@@ -112,7 +112,9 @@ Water, salt and sugar with 10 g each. The bars show the moles. The numbers of pa
 Water has 10/18.0 = 0.56 mol, salt has 0.17 mol, and sugar has 0.029 mol. So water is first, then salt, then sugar. One molecule of sugar is 19 times as heavy as one of water. For the same mass you need fewer of the heavy ones.
 
 ::: misconception mis:tbl-heavier-is-more (More grams, more particles)
-*"Both have 10 g, so both have the same number of molecules."* This is right only when the particles are equally heavy. Think of 1 kg of peas and 1 kg of melons, and go back to the three piles of @sec:tbl-ten-grams. @fig:tbl-misconception-heavier-is-more shows it with sugar and water. Teachers meet this idea often. We looked for a study that counts how many learners have it, and we found none.
+*"Both have 10 g, so both have the same number of molecules."* This is right only when the particles are equally heavy. Think of 1 kg of peas and 1 kg of melons, and go back to the three piles of @sec:tbl-ten-grams. @fig:tbl-misconception-heavier-is-more shows it with sugar and water.
+
+It is an easy slip. In 1983 an examination in Singapore asked 342 candidates which gas has the most molecules: 2 g of hydrogen, 2 g of helium, 14 g of nitrogen, 20 g of oxygen or 50 g of chlorine. About half of them were right: it is the hydrogen, H₂, with 1 mol. But 28 in 100 took the chlorine, the largest mass [@goh1987]. Work it out: 50 g of Cl₂, with 70.9 g/mol, are only 0.71 mol.
 :::
 
 ::: figure fig:tbl-misconception-heavier-is-more {fig=s15-03-misconception-heavier-is-more width=1}

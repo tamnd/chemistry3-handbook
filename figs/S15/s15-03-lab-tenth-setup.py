@@ -5,10 +5,10 @@ from _s15 import MARK, STRUT, page, pocket_scale, spoon
 from chb.figlib import FULL, figure
 
 
-@figure("s15-03-lab-tenth-setup", size=(FULL, 2.0), kind="apparatus",
+@figure("s15-03-lab-tenth-setup", size=(FULL, 1.65), kind="apparatus",
         alt="Four equal clear cups in a row with the labels salt, sugar, baking soda and water, all still empty. On the right a pocket scale that shows 0.00 g and a spoon.")
 def f(c):
-    page(c, FULL, 2.0)
+    page(c, FULL, 1.65)
     for x, name in ((1.4, "salt"), (3.9, "sugar"), (6.4, "baking soda"), (8.9, "water")):
         c.path([(x - 0.85, 3.6), (x - 0.7, 1.3), (x + 0.7, 1.3), (x + 0.85, 3.6)], width=1.2)
         c.rounded_rect(x - 1.05, 2.0, x + 1.05, 2.55, 0.05, width=0.7, fill="white")

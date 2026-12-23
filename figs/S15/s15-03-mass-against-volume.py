@@ -5,9 +5,9 @@ from _s15_03 import TEN
 
 from chb.figlib import FULL, figure
 
-SIDES = {"water": "below", "salt": "right", "baking soda": "below", "chalk": "above", "sulfur": "above right", "aluminium": "left", "iron": "right",
+SIDES = {"water": "above right", "salt": "right", "baking soda": "below", "chalk": "above", "sulfur": "above right", "aluminium": "left", "iron": "right",
          "copper": "above right", "gold": "right"}
-X, Y = lambda v: 1.5 + 0.235 * v, lambda m: 1.2 + 0.0285 * m      # cm on the page for mL and for g
+X, Y = lambda v: 1.5 + 0.235 * v, lambda m: 1.2 + 0.0247 * m      # cm on the page for mL and for g
 
 
 def frame(c):
@@ -24,10 +24,10 @@ def frame(c):
     c.text((X(0) - 0.1, Y(226)), "mass of one mole, g", pos="right")
 
 
-@figure("s15-03-mass-against-volume", size=(FULL, 3.3), kind="graph",
+@figure("s15-03-mass-against-volume", size=(FULL, 2.95), kind="graph",
         alt="A graph with the volume of one mole in mL to the right and the mass of one mole in g up. Points: water 18, 18; salt 27, 58; baking soda 38, 84; chalk 37, 100; sulfur 15, 32; aluminium 10, 27; iron 7, 56; copper 7, 64; gold 10, 197. Two dashed lines from the corner are the densities of water and of gold. An arrow at the edge says that sugar lies at 217 mL and 342 g.")
 def f(c):
-    page(c, FULL, 3.3)
+    page(c, FULL, 2.95)
     frame(c)
     c.segment((X(0), Y(0)), (X(45), Y(45 * 0.997)), color=WATER, width=1.0, dash="dashed")
     c.segment((X(0), Y(0)), (X(210 / 19.3), Y(210)), color=ONE, width=1.0, dash="dashed")
