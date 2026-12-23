@@ -28,6 +28,6 @@ def axes(c):
     c.segment(f(0, 0), f(100, 100), color=MARK, width=1.3)
     c.text((8.65, f(0, 100)[1]), "equal", pos="right", size="small", gap=0, color=MARK)
     c.point(f(0, LONG), color="#BE123C", r=3.0)
-    c.label((f(0, LONG)[0] + 0.15, f(0, LONG)[1] + 0.5), r"\text{long bond in }\mathrm{C_8H_8}", pos="right", size="small", color="#BE123C", gap=0)
+    c.label((f(0, LONG)[0] + 0.15, f(0, LONG)[1] + 0.8), r"\text{long bond in }\mathrm{C_8H_8}", pos="right", size="small", color="#BE123C", gap=0)
     c.text((5.15, 0.4), r"way from the count (\%)", size="small")
     c.text((1.95, 8.42), r"way from the ruler (\%)", pos="right", size="small", gap=0)

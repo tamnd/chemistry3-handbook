@@ -1,0 +1,40 @@
+# S14, chapter 7. The two drawings of benzene go over the measured ring, and the ring does not move. The still picture is
+# figs/S14/s14-07-one-ring-two-drawings.py.
+inputs:
+  - key: push
+    label: {en: "Push the drawings to the middle, %", vi: "Đẩy hai hình vẽ vào giữa, %"}
+    min: 0
+    max: 100
+    step: 1
+    start: 0
+readout:
+  - key: short
+    label: {en: "Short sides of a drawing", vi: "Cạnh ngắn của hình vẽ"}
+    unit: "pm"
+    digits: 1
+  - key: long
+    label: {en: "Long sides of a drawing", vi: "Cạnh dài của hình vẽ"}
+    unit: "pm"
+    digits: 1
+  - key: real
+    label: {en: "All six sides of the molecule", vi: "Cả sáu cạnh của phân tử"}
+    unit: "pm"
+    digits: 1
+say:
+  start:
+    en: "The two drawings differ: where one has a short side, the other has a long side. Push them to the middle."
+    vi: "Hai hình vẽ khác nhau: chỗ hình này có cạnh ngắn thì hình kia có cạnh dài. Hãy đẩy chúng vào giữa."
+  way:
+    en: "Only the drawings move. The molecule stands still."
+    vi: "Chỉ hai hình vẽ di chuyển. Phân tử đứng yên."
+  over:
+    en: "Both drawings lie over the molecule, and neither of them fits. Its sides are still equal, and it did not move."
+    vi: "Cả hai hình vẽ nằm chồng lên phân tử, và không hình nào khớp. Các cạnh của phân tử vẫn bằng nhau, và nó không hề di chuyển."
+# The lengths are those of the text (NIST CCCBDB, Release 22): C2H4, C2H6 and C6H6.
+checks:
+  - in: {push: 0}
+    out: {short: 133.9, long: 153.6, real: 139.7, say: start}
+  - in: {push: 50}
+    out: {real: 139.7, say: way}
+  - in: {push: 100}
+    out: {real: 139.7, say: over}

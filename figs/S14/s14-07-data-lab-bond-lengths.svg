@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.95pt" height="240.99pt" viewBox="0 0 299.95 240.99">
 <!-- figure s14-07-data-lab-bond-lengths from figs/S14/s14-07-data-lab-bond-lengths.py, function axes; fig:rng-lab-plot -->
-<metadata id="m3-figure">{"name": "s14-07-data-lab-bond-lengths", "source": "figs/S14/s14-07-data-lab-bond-lengths.py", "function": "axes", "labels": ["fig:rng-lab-plot"], "sha256": "c9eb213acb6bbc1b7eaecb6cf96d53d721860703bb6ef8bb6a613985e4f84460", "kind": "graph", "alt": "Empty axes with a grid. To the right, the way that the count foretells, from 0 to 100 percent. Upward, the way that the ruler finds, from 0 to 120 percent. A line shows where both are equal. One point is drawn at 0 and 34 percent, for the long bond in C8H8."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-data-lab-bond-lengths", "source": "figs/S14/s14-07-data-lab-bond-lengths.py", "function": "axes", "labels": ["fig:rng-lab-plot"], "sha256": "278c27feb0c3f2ed10244d6f5dff044e75b49e3b9e3212f1b5bc2055bc5b3436", "kind": "graph", "alt": "Empty axes with a grid. To the right, the way that the count foretells, from 0 to 100 percent. Upward, the way that the ruler finds, from 0 to 120 percent. A line shows where both are equal. One point is drawn at 0 and 34 percent, for the long bond in C8H8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -195,34 +195,34 @@
 <use xlink:href="#glyph-0-10" x="257.892" y="48.896"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-10" x="56.147" y="138.099"/>
-<use xlink:href="#glyph-0-11" x="58.513" y="138.099"/>
-<use xlink:href="#glyph-0-12" x="63.032" y="138.099"/>
-<use xlink:href="#glyph-0-13" x="67.891" y="138.099"/>
+<use xlink:href="#glyph-0-10" x="56.147" y="129.908"/>
+<use xlink:href="#glyph-0-11" x="58.513" y="129.908"/>
+<use xlink:href="#glyph-0-12" x="63.032" y="129.908"/>
+<use xlink:href="#glyph-0-13" x="67.891" y="129.908"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-14" x="74.614" y="138.099"/>
+<use xlink:href="#glyph-0-14" x="74.614" y="129.908"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-11" x="79.124" y="138.099"/>
-<use xlink:href="#glyph-0-12" x="83.642" y="138.099"/>
-<use xlink:href="#glyph-0-15" x="88.501" y="138.099"/>
+<use xlink:href="#glyph-0-11" x="79.124" y="129.908"/>
+<use xlink:href="#glyph-0-12" x="83.642" y="129.908"/>
+<use xlink:href="#glyph-0-15" x="88.501" y="129.908"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-16" x="95.278" y="138.099"/>
-<use xlink:href="#glyph-0-12" x="97.708" y="138.099"/>
+<use xlink:href="#glyph-0-16" x="95.278" y="129.908"/>
+<use xlink:href="#glyph-0-12" x="97.708" y="129.908"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-17" x="104.808" y="138.099"/>
+<use xlink:href="#glyph-0-17" x="104.808" y="129.908"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-0" x="110.599" y="139.982"/>
+<use xlink:href="#glyph-1-0" x="110.599" y="131.791"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-18" x="113.877" y="138.099"/>
+<use xlink:href="#glyph-0-18" x="113.877" y="129.908"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-0" x="120.421" y="139.982"/>
+<use xlink:href="#glyph-1-0" x="120.421" y="131.791"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-19" x="100.42" y="229.631"/>

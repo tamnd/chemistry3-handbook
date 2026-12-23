@@ -1,0 +1,54 @@
+# S14, chapter 7. Two rings of six carbon atoms, one flat and one like a chair. A tilt of 0 shows them from the side. The still
+# picture is figs/S14/s14-07-flat-or-chair.py.
+uses: space
+inputs:
+  - key: kind
+    label: {en: "Ring: 0 benzene, 1 cyclohexane", vi: "Vòng: 0 benzene, 1 cyclohexane"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 12
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 28
+readout:
+  - key: height
+    label: {en: "Height from the lowest to the highest atom", vi: "Độ cao từ nguyên tử thấp nhất đến cao nhất"}
+    unit: "pm"
+    digits: 0
+  - key: angle
+    label: {en: "Angle in the ring", vi: "Góc trong vòng"}
+    unit: "°"
+    digits: 1
+say:
+  flat:
+    en: "The ring of benzene. Set the tilt to 0 and look at it from the side."
+    vi: "Vòng benzene. Hãy đặt độ nghiêng về 0 và nhìn vòng từ bên cạnh."
+  flatside:
+    en: "From the side the ring of benzene is one line. Turn it: it stays a line."
+    vi: "Nhìn từ bên cạnh, vòng benzene là một đường thẳng. Hãy xoay nó: nó vẫn là một đường thẳng."
+  chair:
+    en: "The ring of cyclohexane. Every second atom stands higher. Set the tilt to 0 and look at it from the side."
+    vi: "Vòng cyclohexane. Cứ cách một nguyên tử lại có một nguyên tử cao hơn. Hãy đặt độ nghiêng về 0 và nhìn vòng từ bên cạnh."
+  chairside:
+    en: "From the side the ring of cyclohexane has two levels, and no turn makes it a line."
+    vi: "Nhìn từ bên cạnh, vòng cyclohexane có hai mức, và không cách xoay nào làm nó thành một đường thẳng."
+# From a second program (figs/S14/_s14_07.py): cyclohexane, side 153.0 pm and angle 111.28 degrees.
+checks:
+  - in: {kind: 0, turn: 12, tilt: 28}
+    out: {height: 0, angle: 120, say: flat}
+  - in: {kind: 0, turn: 40, tilt: 0}
+    out: {height: 0, say: flatside}
+  - in: {kind: 1, turn: 12, tilt: 28}
+    out: {height: 46.25123836881142, angle: 111.28, say: chair}
+  - in: {kind: 1, turn: 40, tilt: 0}
+    out: {say: chairside}
