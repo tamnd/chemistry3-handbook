@@ -47,7 +47,11 @@ In words: the scatter of a point, divided by the width over which the points are
 And $u$, the scatter of a single point? If you have repeated the readings at one $x$, you know it from there. If not, the residuals give it. They show how far the points lie from the line:
 $$ u = \sqrt{\frac{\sum d_i^2}{N - 2}}. $$ {#eq:fit-scatter}
 
-Why $N - 2$? Take two points. The best line goes through both, both residuals are zero, and you learn nothing about the scatter. It would be wrong to say that there is none. With $N - 2$ the formula says $0/0$, and that is honest. The line has two numbers, $A$ and $B$, and it uses up two of the points to fix them. The third point is the first that can disagree. For a mean, which is one number, it was $N - 1$, for the same reason (@sec:sca-one-less). What is left, $N - 2$, is called the degrees of freedom.
+Why $N - 2$? Take two points. The best line goes through both, both residuals are zero, and you learn nothing about the scatter. It would be wrong to say that there is none. With $N - 2$ the formula says $0/0$, and that is honest. The line has two numbers, $A$ and $B$, and it uses up two of the points to fix them. The third point is the first that can disagree. For a mean, which is one number, it was $N - 1$, for the same reason (@sec:sca-one-less). What is left, $N - 2$, is called the degrees of freedom. @fig:fit-third-point-disagrees draws the step from two points to three.
+
+::: figure fig:fit-third-point-disagrees {fig=f3-09-third-point-disagrees width=0.9}
+(a) Two points and their best line. No residual is left, whatever the scatter was. (b) A third point, and the best line of all three. Now there are residuals, and with them the first news about the scatter. The points are made up.
+:::
 
 For the clock the sum of squares is 223, so $u = \sqrt{223/3} = 8.6$ s, and
 $$ u_B = \frac{8.6}{\sqrt{9862.8}} = 0.087. $$
