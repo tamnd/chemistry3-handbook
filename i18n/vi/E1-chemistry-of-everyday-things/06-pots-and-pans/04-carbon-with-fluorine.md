@@ -60,19 +60,19 @@ Một cái chảo chống dính, cắt ra mà nhìn. Các lớp không theo tỉ
 
 Vậy ý nghĩ ở @pit:pan-smooth lại sai thêm một lần nữa ở đây. Dưới nhiều cái chảo ít dính nhất là một mặt kim loại mà người ta cố ý làm cho nhám.
 
-## Cái chảo không {#sec:pan-empty-clock}
+## Cái chảo rỗng {#sec:pan-empty-clock}
 
 Trong bếp, lớp chống dính có một kẻ thù, đó là nhiệt. Các chuỗi PTFE nóng chảy ở 327 °C [@smolyanskii2021], và ngay ở dưới nhiệt độ ấy, những chuỗi đầu tiên đã có thể bắt đầu đứt mà không có dấu hiệu nào cho bạn thấy. Các mảnh đứt ra là những hợp chất nhỏ của fluorine, và chúng đi vào không khí.
 
-Giới hạn ở đâu? Hai cơ quan đưa ra hai con số. Trung tâm chống độc National Capital Poison Center ở Washington nói rằng lớp chống dính bắt đầu phân huỷ khi nóng hơn khoảng 260 °C [@poisoncontrolfumes2026]. Viện đánh giá rủi ro của Đức, BfR, nêu 360 °C cho các khí có hại, và nói thêm rằng chúng thoát ra mà không có khói nhìn thấy được [@bfrptfe2025]. Trong bếp nhà bạn, hãy lấy con số thấp hơn (@fig:pan-ladder). Và về cái chảo thì cả hai nói giống nhau: không bao giờ đun chảo không.
+Giới hạn ở đâu? Hai cơ quan đưa ra hai con số. Trung tâm chống độc National Capital Poison Center ở Washington nói rằng lớp chống dính bắt đầu phân huỷ khi nóng hơn khoảng 260 °C [@poisoncontrolfumes2026]. Viện đánh giá rủi ro của Đức, BfR, nêu 360 °C cho các khí có hại, và nói thêm rằng chúng thoát ra mà không có khói nhìn thấy được [@bfrptfe2025]. Trong bếp nhà bạn, hãy lấy con số thấp hơn (@fig:pan-ladder). Và về cái chảo thì cả hai nói giống nhau: không bao giờ đun chảo rỗng.
 
 ::: figure fig:pan-ladder {fig=e1-06-line-at-260 width=0.95}
-Một cái thang nhiệt độ cho chảo chống dính. Khi có thức ăn bên trong, chảo ở lại những bậc dưới. Chảo không thì leo qua hết các bậc.
+Một cái thang nhiệt độ cho chảo chống dính. Khi có thức ăn bên trong, chảo ở lại những bậc dưới. Chảo rỗng thì leo qua hết các bậc.
 :::
 
-Vì sao chính cái chảo không lại nguy hiểm? Chừng nào trong chảo còn nước, nhiệt còn đi vào việc làm ra hơi nước, và mặt chảo chỉ nóng hơn 100 °C không nhiều. Quả trứng, món xốt và miếng cá phần lớn là nước. Chúng giữ cho nhiệt độ ở thấp. Trong một cái chảo không, nhiệt chỉ còn kim loại để đi vào. Dầu không có cái phanh ấy: một cái chảo chỉ có dầu thì cứ nóng lên mãi, dầu bắt đầu bốc khói, và cuối cùng nó cháy. @sec:pan-hot-first nói phải làm gì khi đó, và nói rằng nước không bao giờ là câu trả lời.
+Vì sao chính cái chảo rỗng lại nguy hiểm? Chừng nào trong chảo còn nước, nhiệt còn đi vào việc làm ra hơi nước, và mặt chảo chỉ nóng hơn 100 °C không nhiều. Quả trứng, món xốt và miếng cá phần lớn là nước. Chúng giữ cho nhiệt độ ở thấp. Trong một cái chảo rỗng, nhiệt chỉ còn kim loại để đi vào. Dầu không có cái phanh ấy: một cái chảo chỉ có dầu thì cứ nóng lên mãi, dầu bắt đầu bốc khói, và cuối cùng nó cháy. @sec:pan-hot-first nói phải làm gì khi đó, và nói rằng nước không bao giờ là câu trả lời.
 
-::: example ex:pan-empty (Đồng hồ của cái chảo không)
+::: example ex:pan-empty (Đồng hồ của cái chảo rỗng)
 Một cái chảo nhôm nặng 0,8 kg. Nó đi từ 20 °C lên 260 °C trong bao lâu, nếu bếp đưa vào kim loại 1 kW? Còn nếu là 2 kW?
 
 Trong khoảng nhiệt độ này, trung bình một kilôgam nhôm nhận \qty{0.958}{kJ} cho mỗi độ [@nistwebbook2026e]. Vậy cái chảo nhận
@@ -86,7 +86,7 @@ Một cái chảo thật mất bớt nhiệt ra không khí. Lấy một giá tr
 @fig:pan-clock vẽ các đường cong. Bạn có thể thay đổi khối lượng, công suất và lượng nước, rồi xem chiếc đồng hồ thay đổi thế nào.
 
 ::: figure fig:pan-clock {fig=e1-06-empty-pan-clock width=1 interactive=empty-pan-clock}
-Nhiệt độ của một cái chảo trên bếp, tính với phần mất đi là 20 W cho mỗi mét vuông và mỗi độ, từ một mặt chảo rộng 24 cm. Hai cái chảo không có gì bên trong. Cái thứ ba có 50 mL nước, và nó chờ ở gần 100 °C cho đến khi giọt nước cuối cùng đi mất.
+Nhiệt độ của một cái chảo trên bếp, tính với phần mất đi là 20 W cho mỗi mét vuông và mỗi độ, từ một mặt chảo rộng 24 cm. Hai cái chảo rỗng. Cái thứ ba có 50 mL nước, và nó chờ ở gần 100 °C cho đến khi giọt nước cuối cùng đi mất.
 :::
 
 Khói ấy gây ra điều gì? Người hít phải nó có thể ốm vài giờ sau, với rét run, sốt, đau đầu và đau nhức chân tay, giống như bị cúm. Bệnh này có tên, *sốt do khói polymer* (polymer fume fever), và phần lớn thì sau một hai ngày là hết. Trong một số ít trường hợp, phổi bị tổn thương. Người bị hen có nguy cơ cao hơn [@poisoncontrolfumes2026]. Carbon monoxide từ một ngọn lửa cháy kém có thể gây ra cảm giác rất giống như thế [@poisoncontrolfumes2026]. Vì vậy, nếu có ai đau đầu ở cạnh bếp gas, mọi người ra ngay chỗ thoáng khí ngoài trời, và từ đó bạn gọi số cấp cứu. Sốt do khói thì hiếm: các trung tâm chống độc ở Hoa Kỳ đếm được vài trăm lần báo trong năm 2023, dù có thể nhiều trường hợp không bao giờ được báo [@poisoncontrolfumes2026].

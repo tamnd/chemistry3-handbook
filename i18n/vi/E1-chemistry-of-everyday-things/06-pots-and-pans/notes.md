@@ -12,7 +12,7 @@ Bề dày lớp da của thép đã được đo ở trong nước, lấy vàng 
 
 Lượng sắt trong canh cà chua là của một nhóm ở Quý Dương [@shi2024]. Về lớp chống dính, chúng tôi dựa vào hai cơ quan, một ở Đức và một ở Washington, và họ không nêu cùng một nhiệt độ [@bfrptfe2025; @poisoncontrolfumes2026]. Chúng tôi in cả hai con số, và cho nhà bếp thì chúng tôi lấy con số thấp hơn. Với thí nghiệm về những con chim, chúng tôi chỉ đọc phần tóm tắt chứ không đọc cả bài báo [@wells1982]. Với chuyện dầu bỏ chỗ giữa chảo, chúng tôi đọc bài mà nhà xuất bản viết cho báo chí [@fedorchenko2021].
 
-Một số con số là của chúng tôi. Nhiệt lan qua bốn cái chảo, đồng hồ của cái chảo không và quả trứng trên chảo nóng là những mô hình, tính với các giá trị hợp lí. Bề rộng các giọt nước trong @lab:pan-drop được tính có kể đến trọng lượng của nước. Chín giọt nước, cái chảo trên cân và cái hộp có chất X là tự nghĩ ra. Chưa có người nào làm thử bài thực hành với các giọt nước.
+Một số con số là của chúng tôi. Nhiệt lan qua bốn cái chảo, đồng hồ của cái chảo rỗng và quả trứng trên chảo nóng là những mô hình, tính với các giá trị hợp lí. Bề rộng các giọt nước trong @lab:pan-drop được tính có kể đến trọng lượng của nước. Chín giọt nước, cái chảo trên cân và cái hộp có chất X là tự nghĩ ra. Chưa có người nào làm thử bài thực hành với các giọt nước.
 
 Chúng tôi đã bỏ lại những gì? Chúng tôi không tìm thấy phép đo nào nói thịt bám vào thép chặt đến đâu ở phút đầu và ở phút thứ năm, và cũng không tìm thấy phép đo nào về góc tiếp xúc của một cái chảo gang cũ. Chúng tôi cũng không tìm thấy một con số đáng tin nào về việc bao nhiêu người nghĩ rằng thép không phản ứng. Chỗ nào bài viết không có nguồn cho một điều như thế, chỗ ấy có nói rõ.
 

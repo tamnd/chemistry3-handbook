@@ -51,4 +51,4 @@ Hãy gấp sách lại, và một ngày sau mới trả lời. Mục ghi trong n
 3. Một giọt nước đứng cao trên một bề mặt. Điều đó có cho bạn biết rằng trứng sẽ không dính vào đó không? (@sec:pan-read-a-drop)
 4. Trên một cái chảo gang cũ, xà phòng lấy đi được phần nào, và không lấy đi được phần nào? (@sec:pan-coat-names)
 5. Không có gì bám được vào lớp chống dính. Vậy cái gì giữ lớp ấy? (@sec:pan-how-it-holds)
-6. Vì sao một cái chảo có súp thì an toàn trên bếp trong một lúc, còn chảo không thì không? (@sec:pan-empty-clock)
+6. Vì sao một cái chảo có súp thì an toàn trên bếp trong một lúc, còn chảo rỗng thì không? (@sec:pan-empty-clock)

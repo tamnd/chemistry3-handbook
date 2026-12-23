@@ -16,7 +16,7 @@ Cả hai cái chảo đều bằng kim loại, và cả hai đều nóng. Thép 
 
 Câu trả lời đầu tiên người ta nghĩ tới là độ nhám: thép thì nhám, và thức ăn móc vào đó. Nhưng hãy nhìn vành thép còn sạch trong ảnh: nó nhẵn và sáng bóng. Còn mặt chảo chống dính thì đầy những nốt nhỏ lồi lên. Vậy hãy tìm một câu trả lời nhỏ hơn một nốt lồi. Thức ăn và cái chảo chạm vào nhau bằng các nguyên tử, và đó là những nguyên tử nào thì rất quan trọng.
 
-Chúng không phải là những nguyên tử bạn đoán. Chưa ai từng rán một quả trứng trên thép trần. Chương này đi xuống tới vài phần triệu milimét ngoài cùng của cái chảo, và tìm thấy ở đó ba thứ khác nhau. Một là lớp da mà kim loại tự mọc ra, một là lớp áo bằng dầu cũ, và một là lớp phân tử dài hầu như không bám vào thứ gì. Một trong ba thứ có giới hạn về nhiệt độ, và một cái chảo không thì chỉ vài phút là tới giới hạn ấy. Vì thế chương này có một câu bạn nên thuộc lòng: *không bao giờ đun chảo chống dính khi trong chảo không có gì.*
+Chúng không phải là những nguyên tử bạn đoán. Chưa ai từng rán một quả trứng trên thép trần. Chương này đi xuống tới vài phần triệu milimét ngoài cùng của cái chảo, và tìm thấy ở đó ba thứ khác nhau. Một là lớp da mà kim loại tự mọc ra, một là lớp áo bằng dầu cũ, và một là lớp phân tử dài hầu như không bám vào thứ gì. Một trong ba thứ có giới hạn về nhiệt độ, và một cái chảo rỗng thì chỉ vài phút là tới giới hạn ấy. Vì thế chương này có một câu bạn nên thuộc lòng: *không bao giờ đun chảo chống dính khi trong chảo không có gì.*
 
 ## Mục tiêu
 

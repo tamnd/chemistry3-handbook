@@ -255,7 +255,7 @@ Với mỗi dòng, hãy hỏi: có ai đo được điều này không, và ph�
 (d) Chẳng hạn:
 
 - *Lớp chống dính: PTFE. Khi quá nóng, nó phân huỷ.*
-- *Không bao giờ đun chảo không. Lửa nhỏ hoặc vừa.*
+- *Không bao giờ đun chảo rỗng. Lửa nhỏ hoặc vừa.*
 - *Dùng đồ gỗ hoặc nhựa, không dùng kim loại.*
 - *Thay chảo khi lớp chống dính bong ra.*
 

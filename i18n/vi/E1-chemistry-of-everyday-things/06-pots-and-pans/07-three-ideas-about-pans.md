@@ -13,7 +13,7 @@ Một cái dĩa đã để lại vết xước dài trên lớp chống dính, v
 
 Mảnh vụn ấy làm bằng những chuỗi dài không tan và không phản ứng. Viện đánh giá rủi ro của Đức cho rằng những mảnh như thế không gây hại: cơ thể không tiêu hoá chúng, và chúng đi ra y như lúc vào [@bfrptfe2025]. Vậy món trứng không phải là chuyện cần đến bác sĩ.
 
-Nhưng cái chảo là chuyện cần quyết định. Trung tâm chống độc ở Washington khuyên thay những cái chảo bị sứt hoặc xước, vì chúng thả ra nhiều khói hơn khi quá nóng [@poisoncontrolfumes2026]. Cả hai điều đều đúng cùng một lúc. Mối nguy của chảo chống dính không nằm trên cái dĩa. Nó nằm ở cái chảo không trên bếp nóng (@sec:pan-empty-clock).
+Nhưng cái chảo là chuyện cần quyết định. Trung tâm chống độc ở Washington khuyên thay những cái chảo bị sứt hoặc xước, vì chúng thả ra nhiều khói hơn khi quá nóng [@poisoncontrolfumes2026]. Cả hai điều đều đúng cùng một lúc. Mối nguy của chảo chống dính không nằm trên cái dĩa. Nó nằm ở cái chảo rỗng trên bếp nóng (@sec:pan-empty-clock).
 :::
 
 ::: misconception mis:pan-steel-inert (Thép không gỉ không phản ứng với không khí)
@@ -25,9 +25,9 @@ Chúng tôi không biết nghiên cứu nào đếm xem bao nhiêu người ngh�
 :::
 
 ::: misconception mis:pan-no-smoke (Không có khói, vậy chảo chưa quá nóng)
-Cái chảo không đứng trên bếp nóng, và chẳng thấy gì cả. Chắc không đến nỗi nào, phải không?
+Cái chảo rỗng đứng trên bếp nóng, và chẳng thấy gì cả. Chắc không đến nỗi nào, phải không?
 
-Khói là từ dầu và từ thức ăn mà ra. Một cái chảo chống dính không có gì bên trong thì chẳng có cả hai. Khí từ lớp chống dính quá nóng thoát ra mà không có khói nhìn thấy được [@bfrptfe2025]. Mắt bạn chờ một dấu hiệu không bao giờ đến, và @ex:pan-empty ở @sec:pan-empty-clock đã cho thấy thời gian ngắn đến đâu. Vì thế quy tắc không nói "cho đến khi bốc khói". Nó nói: không bao giờ đun chảo không.
+Khói là từ dầu và từ thức ăn mà ra. Một cái chảo chống dính không có gì bên trong thì chẳng có cả hai. Khí từ lớp chống dính quá nóng thoát ra mà không có khói nhìn thấy được [@bfrptfe2025]. Mắt bạn chờ một dấu hiệu không bao giờ đến, và @ex:pan-empty ở @sec:pan-empty-clock đã cho thấy thời gian ngắn đến đâu. Vì thế quy tắc không nói "cho đến khi bốc khói". Nó nói: không bao giờ đun chảo rỗng.
 :::
 
 Ba ý nghĩ này mắc cùng một lỗi. Chúng tin vào mắt. Mắt thấy một vết xước, một ánh sáng bóng, hoặc không khí trong lành, còn điều quan trọng trong mỗi trường hợp thì quá nhỏ để thấy, hoặc không có màu.
