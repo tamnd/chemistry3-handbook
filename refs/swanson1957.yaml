@@ -1,0 +1,13 @@
+key: swanson1957
+type: report
+authors: [Howard E. Swanson, Nancy T. Gilfrich, Marlene I. Cook]
+title: "Standard X-ray Diffraction Powder Patterns, Volume 7"
+publisher: National Bureau of Standards, Washington, D.C.
+number: Circular 539, volume 7
+year: 1957
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v7.pdf
+accessed: 2026-12-23
+open: true
+note: Patterns and cells of 53 substances, each measured again by the Bureau.
+uses:
+  I1/02: The cells of rubidium bromide and thallium bromide.

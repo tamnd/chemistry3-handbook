@@ -10,6 +10,7 @@ open: true
 note: The constants of molecules of two atoms by K. P. Huber and G. Herzberg, heats of formation, temperatures and heats of melting and boiling, equations of Antoine, ionization energies and electron affinities, each with its source.
 uses:
   F2/10: Benzoic acid with four values of the triple point from 1951 to 1987 (395.52 K), its heat of melting (18.0 kJ/mol) and the heat capacity of the solid, and the melting temperatures and heats of urea, cinnamic acid, salicylic acid and aspirin. Read on 2026-12-23.
+  I1/02: The electron affinities of six elements.
   O1/02: The boiling points of the alkanes C1 to C12, the alcohols C1 to C10 and the acids C1 to C6, the melting points of the alkanes C5 to C12, of stearic acid and of oleic acid, the boiling points of the molecules of its problems, and the heats of formation of ethanol and methoxymethane as gases. The table is in data/O1/families-nist. Read on 2026-12-23.
   O1/05: The heats of formation of 27 gases from ethane to ethanol and of liquid cyclobutane and cycloheptane, which are in data/O1/gas-heats-o1. Read on 2026-12-23.
   P1/05: The heats of formation of the atoms Cl and O at 298 K.
