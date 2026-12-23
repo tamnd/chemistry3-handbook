@@ -1,0 +1,15 @@
+key: bhandari2019
+type: article
+authors: [Jayanti Bhandari Neupane, Ram P. Neupane, Yuheng Luo, Wesley Y. Yoshida, Rui Sun, Philip G. Williams]
+title: "Characterization of Leptazolines A-D, Polar Oxazolines from the Cyanobacterium Leptolyngbya sp., Reveals a Glitch with the “Willoughby-Hoye” Scripts for Calculating NMR Chemical Shifts"
+journal: Organic Letters
+volume: 21
+number: 20
+year: 2019
+pages: 8449-8453
+doi: 10.1021/acs.orglett.9b03216
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6919963/
+open: true
+note: "The same files gave different computed NMR shifts on different computers, because a script paired two lists of files by their places and the order of the files was not the same everywhere. For carbon 1 the values were 172.4 (Linux), 173.2 (Windows and an older Mac) and 172.7 (a newer Mac). The authors added a line that sorts and a check that the files match. We read the copy in PubMed Central and not the second file with the scripts."
+uses:
+  F5/02: "The first story of wrong numbers: files in another order on another computer."
