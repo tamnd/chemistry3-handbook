@@ -1904,8 +1904,38 @@ entries:
     home: O1
     source: choice of this project
     note: "the carbon skeleton or a hydrogen moves. No textbook was opened for this term yet"
+  - en: alkyne
+    vi: alkyne
+    home: O1
+    source: choice of this project
+    note: "a hydrocarbon with a triple bond. No textbook was opened for this term yet"
+  - en: enol
+    vi: enol
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diene
+    vi: diene
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   - en: conjugation
     vi: sự liên hợp
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: allylic
+    vi: ở vị trí allyl
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: "1,2-addition"
+    vi: "cộng 1,2"
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: "1,4-addition"
+    vi: "cộng 1,4"
     home: O1
     source: choice of this project
     note: "no textbook was opened for this term yet"
