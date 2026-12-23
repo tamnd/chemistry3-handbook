@@ -18,7 +18,7 @@ chbFigure("step-to-colour", (function () {
       out.push('<path d="M56 ' + Y0 + "h86M56 " + t.f2(y) + 'h86" stroke-width="7" ' + ink("stroke", hex) + "/>");
       out.push('<path d="M80 ' + t.f2(y + 6) + "V" + (Y0 - 6) + "M75 " + (Y0 - 13) + "L80 " + (Y0 - 6) + 'l5 -7" fill="none" stroke-width="2" ' + ink("stroke", "#1F2937") + "/>");
       out.push('<circle cx="80" cy="' + t.f2(y) + '" r="7" fill="' + MINUS + '"/><path d="M76 ' + t.f2(y) + 'h8" stroke="#fff" stroke-width="1.5"/>');
-      for (x = 0; x <= 120; x += 1) d += (x ? "L" : "M") + (112 + x) + " " + t.f2(118 + 8 * Math.sin((2 * Math.PI * x) / (m.wave / 20)));
+      for (x = 0; x <= 120; x += 1) d += (x ? "L" : "M") + (112 + x) + " " + t.f2(118 + 8 * Math.min(1, (120 - x) / 14) * Math.sin((2 * Math.PI * x) / (m.wave / 20)));
       out.push('<path d="' + d + '" fill="none" stroke-width="2.4" ' + ink("stroke", hex) + (seen ? "" : ' stroke-dasharray="5 3"') + "/>");
       out.push('<path d="M232 112l10 6l-10 6" fill="none" stroke-width="2.4" ' + ink("stroke", hex) + "/>");
       out.push('<circle cx="312" cy="86" r="42" fill="' + (seen ? hex : "none") + '" fill-opacity="0.75" stroke-width="1.4" ' + ink("stroke", "#374151") + (seen ? "" : ' stroke-dasharray="5 4"') + "/>");
