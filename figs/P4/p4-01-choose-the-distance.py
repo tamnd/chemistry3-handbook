@@ -27,7 +27,7 @@ def choose(c):
     for t in (a, b):
         f.point(t, p(t), color=HIDDEN, r=2.6)
         c.helper(f(t, 0), f(t, p(t)))
-    c.dimension(f(a, 8), f(b, 8), "2h") if hasattr(c, "dimension") else c.label(f(T, 8), "2h", pos="center")
+    c.label(f(T, 8), "2h", pos="center")
     x0, k = 10.3, 0.85
     c.text((x0 - 1.6, 5.2), "error of the slope", pos="right", gap=0)
     for y, v, w, colour in ((3.95, JUMPS, "jumps", HIDDEN), (2.75, BEND, "bend", FORWARD), (1.55, math.hypot(JUMPS, BEND), "both", "ink")):

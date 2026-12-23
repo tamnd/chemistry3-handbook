@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p4-01-choose-the-distance from figs/P4/p4-01-choose-the-distance.py, function choose; fig:rat-choose-the-distance -->
-<metadata id="m3-figure">{"name": "p4-01-choose-the-distance", "source": "figs/P4/p4-01-choose-the-distance.py", "function": "choose", "labels": ["fig:rat-choose-the-distance"], "sha256": "0911fedb977a733cff973f3ba23d7781d33efcbcd081e64aa3862e7156f292ab", "kind": "graph", "alt": "Left, a curve that falls and the line through two of its points, 2.5 minutes before and after minute 10. Right, two bars for the error of the slope: 1.4 percent from the jumps, 1.0 percent from the bend, and a third for both, 1.8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-choose-the-distance", "source": "figs/P4/p4-01-choose-the-distance.py", "function": "choose", "labels": ["fig:rat-choose-the-distance"], "sha256": "e4f3b8308fa8e33a34c977e13d2dc2b19a291de938193e4a48c7be3f6c4676b0", "kind": "graph", "alt": "Left, a curve that falls and the line through two of its points, 2.5 minutes before and after minute 10. Right, two bars for the error of the slope: 1.4 percent from the jumps, 1.0 percent from the bend, and a third for both, 1.8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
