@@ -8,6 +8,7 @@ accessed: 2026-12-22
 open: true
 note: The table of the elements (electronegativity on the scale of Pauling) and properties of single compounds, as sodium chloride (compound 5234), sucrose (5988), octane (356), carbon monoxide (281), sodium bicarbonate (516892), iron (23925), copper (23978), aluminium (5359268), gold (23985), sodium hydroxide (14798), acetic acid (176), acetone (180), hydrogen fluoride (14917), sodium carbonate (10340), citric acid (311), silicon (5461123), ammonium nitrate (22985), calcium chloride (5284359) and Brilliant Blue FCF (19700), aspirin (2244), nitrous oxide (948), and lithium, sodium and potassium with water (3028194, 5360545, 5462222). Each record names the source of each value. The first aid is from the International Chemical Safety Cards of ILO and WHO in the records.
 uses:
+  A1/02: The hazard statements of sodium fluoride (5235) and hydrofluoric acid (14917), and how this acid goes through the skin. Read on 2026-12-23.
   E1/12: The dissociation constant of aspirin, pKa 3.5, and the molar masses of aspirin and ibuprofen. Read on 2026-12-23.
   F2/02: Vapour pressures, flash points and limits of ethanol (702), ethyl acetate (8857), hexane (8058), diethyl ether (3283), salicylic acid (338), glycerol (753) and methanol (887), and the reported classes of ozone (24823), aspirin and sucrose.
   F2/05: The hazards of sulfuric acid (1118) and copper(II) sulfate (24462), and how sodium hydroxide, silver nitrate, hydrogen peroxide (784) and ascorbic acid (54670067) change with time. Read on 2026-12-23.
@@ -34,3 +35,4 @@ uses:
   S13/05: The hazard statements of copper(II) chloride (24014), calcium chloride, lithium chloride (433294), strontium chloride (5362485) and barium chloride (25204). Read on 2026-12-23.
   S13/08: The element pages of 30 elements, read on 2026-12-23, for the look of each element on the cards of the lab.
   S14/11: The temperature of 2600 °C at which silicon carbide (9863) breaks up, as it was read for Chapter 12.
+  S14/12: The melting points, boiling points, densities and solubilities of 40 substances in data/S14/thirty-substances, and the melting points of magnesium chloride, sodium bromide and sodium iodide. Read on 2026-12-23.

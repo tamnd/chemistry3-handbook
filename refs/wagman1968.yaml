@@ -11,5 +11,6 @@ open: true
 note: Enthalpies and Gibbs energies of formation, entropies and heat capacities at 298.15 K. The table of volume P2, thermo/nbs270.yaml, comes from this part and from parts 4, 6 and 8 (1969 to 1981).
 uses:
   I1/02: The heats behind the ladders of the data set salt-ladders, from parts 3, 4, 6 and 8.
+  P3/12: "The Gibbs energies of water vapour and liquid water, for the humidity over copper sulfate."
   S14/01: The heat of formation of methane, for the price of the bond C-H.
   S14/11: "The heat of formation of carbon atoms, 716.68 kJ/mol, and of diamond, 1.895 kJ/mol."
