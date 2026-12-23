@@ -49,7 +49,7 @@ How uncertain $s$ is, as a part of $s$ itself. The curve is @eq:sca-s-of-s. The 
 How uncertain is an $s$ from 3, 5, 10 and 50 readings?
 
 Put them into @eq:sca-s-of-s:
-$$ \frac{1}{\sqrt{2 \times 2}} = 0.50, \qquad \frac{1}{\sqrt{2 \times 4}} = 0.35, \qquad \frac{1}{\sqrt{2 \times 9}} = 0.24, \qquad \frac{1}{\sqrt{2 \times 49}} = 0.10. $$
+$$ \frac{1}{\sqrt{2 \times 2}} = \qty{0.50}{}, \qquad \frac{1}{\sqrt{2 \times 4}} = \qty{0.35}{}, \qquad \frac{1}{\sqrt{2 \times 9}} = \qty{0.24}{}, \qquad \frac{1}{\sqrt{2 \times 49}} = \qty{0.10}{}. $$
 From three readings $s$ is uncertain by half. Even fifty readings leave it uncertain by a tenth.
 :::
 

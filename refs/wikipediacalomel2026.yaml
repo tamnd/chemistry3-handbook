@@ -1,0 +1,11 @@
+key: wikipediacalomel2026
+type: web
+title: Mercury(I) chloride
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Mercury(I)_chloride
+accessed: 2026-12-23
+open: true
+note: "The part on the structure was read: 253 pm between the two mercury atoms, 243 pm from mercury to its chlorine, four more chlorine atoms at 321 pm. The paper behind these numbers was not read. The cell of the Handbook of Mineralogy gives 321 pm for the four too."
+uses:
+  I1/13: "The distance from mercury to chlorine in calomel."

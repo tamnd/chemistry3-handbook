@@ -1,0 +1,14 @@
+key: roediger2006
+type: article
+authors: [Henry L. Roediger III, Jeffrey D. Karpicke]
+title: "Test-enhanced learning: taking memory tests improves long-term retention"
+journal: "Psychological Science"
+volume: 17
+number: 3
+year: 2006
+pages: 249-255
+doi: 10.1111/j.1467-9280.2006.01693.x
+open: false
+note: "Students read a text again or wrote down what they knew of it. After five minutes the readers were better, and after two days and after a week the writers. We read the abstract only."
+uses:
+  O1/00: a test today helps the memory of next week more than reading again
