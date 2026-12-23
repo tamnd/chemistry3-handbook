@@ -8,19 +8,23 @@ A drop of colour falls into still water. It gets wider and paler, until you cann
 
 **Not yet tested by a person.** The numbers further down are invented, and nobody has done this lab yet.
 
-:::: lab lab:pks-drop-on-film (A drop on film) {kind=home kit=kitchen,pharmacy adult=true materials="water 500 mL, food-colour 1 mL"}
+:::: lab lab:pks-drop-on-film (A drop on film) {kind=home kit=kitchen,pharmacy adult=true materials="water 500 mL, food-colour 1 mL, safety-glasses 3 pieces"}
 
-This lab is for everybody from ten years on, best for two. You need a flat white dish, cold water from the tap, one drop of food colour, a tray, two low piles of books, a stiff board, a phone with a camera, and later a program that shows the colour of a pixel. Most programs for drawing have this, under a sign like a small pipette.
+This lab is for everybody from ten years on, best for two. You need a flat white dish, cold water from the tap, one drop of food colour, safety glasses for everyone at the table, a label, dish soap, a tray, two low piles of books, a stiff board, a phone with a camera, and later a program that shows the colour of a pixel. Most programs for drawing have this, under a sign like a small pipette.
 
 ::: safety
 
 - **Water and electricity:** the phone is not on its charger. The computer and every lamp with a cable stand on another table.
 - **Board and phone:** an adult builds it. The two piles are of wide books, equally high, not more than 20 cm, and do not move when you push them. The board lies flat across both. The phone lies on the board, and only the end with the camera is past its edge.
 - **Dish:** it stands on the tray and not at the edge of the table. If it breaks, an adult picks up the pieces with thick gloves or with a brush and a pan. Nobody walks there with bare feet until it is done.
-- **Food colour:** one drop is enough. It stains, so wear old clothes. Nobody drinks from the dish, now or later.
-- **Small child:** no child under six is in the room, except with an adult who watches only the child.
-- **Throw away:** the water goes into the sink, with more water after it.
-- **If something goes wrong:** colour in the eye is rinsed with lukewarm water for 15 minutes, and then you ask a doctor. The emergency number here: ______
+- **Wear:** you and everyone at the table wear safety glasses while the colour is dripped, because a drop can jump when the bottle is pressed. Wear old clothes, because it stains.
+- **Allergy:** a person who does not tolerate food colours does not do this lab.
+- **Label:** write "LAB, do not drink" on the dish, and also on the glass if you make a paler drop. Nobody drinks from them.
+- **Wet floor:** wipe up spilled water at once, because the floor gets slippery.
+- **Small child:** no child under six is in the room, except with an adult who watches only the child. The bottle of colour with its small cap is closed after the drop and stays out of reach of small children.
+- **Throw away:** the water goes into the sink, with more water after it. Wash the dish and the glass with dish soap.
+- **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
+- **Call the poison centre or the emergency number of your country if something goes wrong.** Write the number down before you start: ______
 
 :::
 
@@ -33,7 +37,7 @@ This lab is for everybody from ten years on, best for two. You need a flat white
 **Film.**
 
 4. Take one picture without colour. This is your blank.
-5. Start the film. Let *one* drop fall from just above the water into the middle.
+5. Everyone at the table puts the safety glasses on. Start the film. Let *one* drop fall from just above the water into the middle.
 6. Film for five minutes. Do not touch the table.
 
 **Read.**
@@ -80,6 +84,6 @@ Three bumps at three times, invented. The bump gets wider and lower. The area of
 
 **What we expect.** Your last column will not be the same three times. We name four reasons, and you can test each of them. The *floor*: at 5 min the bump is low, and a small slip of the floor takes much of it. The *camera*: some phones change the exposure when the picture gets darker, and you see it when the white rim of the dish changes its number. The *signal*: twice the colour does not make twice the signal, above all where the drop is dark. And the *water*: warm and cold parts move and carry the colour along, so the drop loses its round shape. For the last reason we do not compute from your film how fast colour spreads in still water. Volume P8 does this with better means.
 
-**It did not work?** If the drop sinks as a ring or a string, it fell from too high up. If the picture is grey everywhere after a minute, the dish was shaken. If the bump is flat at the top, the signal is full there, and a paler drop helps: take one drop from a glass of water with one drop in it.
+**It did not work?** If the drop sinks as a ring or a string, it fell from too high up. If the picture is grey everywhere after a minute, the dish was shaken. If the bump is flat at the top, the signal is full there, and a paler drop helps: take one drop from a glass of water with one drop in it. The glass gets the label too. Everyone wears the safety glasses again while you drip.
 
 **Change one thing.** Put a sheet of white paper beside the window, so that both sides of the dish get the same light. Does the floor get flat? Do you two agree better now?
