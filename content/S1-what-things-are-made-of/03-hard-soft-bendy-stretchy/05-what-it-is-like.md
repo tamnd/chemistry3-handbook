@@ -11,7 +11,7 @@ Many people say that. Soup is the job of the spoon. Now ask: what do you feel? T
 ::: misconception mis:fee-hard-is-not-strong (Hard does not mean strong)
 "A plate is hard," says Sam. "So it cannot break." Is he right?
 
-Many people guess that. But a plate that falls on the floor breaks. A towel that falls does not break, and it is soft. Think of the biscuit in @sec:bendy-and-stretchy. It was hard, and it broke.
+It is easy to think so. But a plate that falls on the floor breaks. A towel that falls does not break, and it is soft. Think of the biscuit in @sec:bendy-and-stretchy. It was hard, and it broke.
 :::
 
 ::: note {for=parents}
