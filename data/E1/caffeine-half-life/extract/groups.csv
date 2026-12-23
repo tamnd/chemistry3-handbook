@@ -1,0 +1,10 @@
+group,half_life_h,low_h,high_h,people,paper,doi
+smokers,3.5,,,13,parsons1978,10.1002/cpt197824140
+people who do not smoke,6.0,,,13,parsons1978,10.1002/cpt197824140
+men and women who are not pregnant,3.4,2,5,25,knutti1981,10.1007/bf00637512
+pregnant women,8.3,3,16,57,knutti1981,10.1007/bf00637512
+the last four weeks before a birth,10.5,,,,knutti1982,10.1007/978-3-642-68511-8_33
+healthy adults,5.7,,,,statland1980,10.1093/ajcp/73.3.390
+one patient with a liver disease,60,,,,statland1980,10.1093/ajcp/73.3.390
+another patient with a liver disease,168,,,,statland1980,10.1093/ajcp/73.3.390
+babies born too early,102.9,,,,aranda1979,10.1016/s0022-3476(79)80047-5
