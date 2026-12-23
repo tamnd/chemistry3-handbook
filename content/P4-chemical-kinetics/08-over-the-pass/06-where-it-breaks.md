@@ -26,10 +26,10 @@ A hydrogen atom is not a ball. It is so light that quantum mechanics spreads it 
 The line of Arrhenius for $\ce{H + H2}$. The count gives a nearly straight line. The quantum line bends and gets flat in the cold, because the tunnel does not need warmth [@lique2014]. Dots: Schulz and Le Roy, measured in 1965, as in @fig:pas-computed-and-measured.
 :::
 
-How do you see a tunnel in a table of constants? By three marks.
+Chapter 5 showed a line that gets flat in the cold (@sec:war-flat). Here you can see how much of it the tunnel makes. In a table of constants it leaves three marks.
 
 - *The line of Arrhenius bends* and gets flat in the cold. From the quantum constants between 200 and 300 K you read $E_\mathrm{a} = \qty{25}{kJ/mol}$. That is 12 *less* than the threshold. Between 1000 and 1500 K it is 39.
-- *The entropy looks strange.* A flat line meets the far axis too low. A step with a tunnel shows a small $\Delta H^\ddagger$ and a very negative $\Delta S^\ddagger$, and the pass is not tight at all.
+- *The entropy looks strange.* A flat line meets the far axis too low. A step with a tunnel shows a small $\Delta H^\ddagger$ and a $\Delta S^\ddagger$ far below zero, although the pass is not tight.
 - *Heavy hydrogen is much slower.* A deuterium atom has twice the mass and goes through far less. @exr:pas-heavy-hydrogen lets you compute how much slower it is without any tunnel. What you find above this is a hint.
 
 The tunnel makes the true constant *larger* than the count. For $\ce{H + H2}$ at 300 K it is a factor of about five.
@@ -40,7 +40,7 @@ The third bet was the balance. High states must be filled again as fast as they 
 
 *A thin gas.* If a molecule meets a partner only rarely, nobody lifts it up again. Those with enough energy leave, and the crowd near the top gets thin (@fig:pas-not-in-balance). Then the constant falls with the pressure. This is the subject of Chapter 9.
 
-*A very low pass.* If a step is as fast as the warmth can be brought, there is no crowd at all, and the word "height" loses its meaning. In water two partners cannot meet faster than they can swim to each other. A constant of $\qty{7.4e9}{L/(mol.s)}$ would have a "height" of 16.7 kJ/mol in @eq:pas-height. It is the height of no pass. It is the slowness of water (Chapter 12).
+*A low pass.* If a step is as fast as the warmth can be brought, there is no crowd at all, and the word "height" loses its meaning. In water two partners cannot meet faster than they can swim to each other. A constant of $\qty{7.4e9}{L/(mol.s)}$ would have a "height" of 16.7 kJ/mol in @eq:pas-height. It is the height of no pass. It is the slowness of water (Chapter 12).
 
 ::: figure fig:pas-not-in-balance {fig=p4-08-not-in-balance width=1}
 The crowd at each height, in the valley and up to the top. Left, in balance. Right, a thin gas: those above the top leave and are not replaced. Drawings.

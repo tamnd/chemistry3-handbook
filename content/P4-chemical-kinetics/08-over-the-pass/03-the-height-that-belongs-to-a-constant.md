@@ -77,7 +77,7 @@ $$ \ln\frac{k}{T} = \underbrace{\ln\frac{k_\mathrm{B}}{h} + \frac{\Delta S^\ddag
 If $\Delta H^\ddagger$ and $\Delta S^\ddagger$ do not change with the temperature, $\ln(k/T)$ against $1/T$ is a straight line. The slope gives the enthalpy. The place where the line meets the axis $1/T = 0$ gives the entropy. The constant $\ln(k_\mathrm{B}/h)$ is 23.760, when $k$ is in 1/s and $T$ in K.
 
 ::: example ex:pas-1921 (The gas of 1921 once more)
-Daniels and Johnston measured the constant of $\ce{N2O5}$, the gas that falls apart by itself, at several temperatures [@daniels1921]. P2 drew the line of Arrhenius through five of them (@der:fas-arrhenius-line). Now we draw the line of Eyring.
+Daniels and Johnston measured the constant of $\ce{N2O5}$, the gas that falls apart by itself, at several temperatures [@daniels1921]. P2 drew the line of Arrhenius through five of them, and Chapter 5 asked how sure it is (@ex:war-n2o5). Now we draw the line of Eyring.
 
 | $T$, K | 298.15 | 308.15 | 318.15 | 328.15 | 338.15 |
 | --- | --- | --- | --- | --- | --- |
@@ -106,7 +106,7 @@ where $T$ is the temperature in the middle of the measurements. For $m$ partners
 :::
 
 ::: derivation der:pas-link (Why the difference is RT) {lean="none: the derivative of a logarithm"}
-The slope of $\ln k$ against $1/T$ is $-E_\mathrm{a}/R$ (@law:fas-arrhenius). A small step of $1/T$ is $-\mathrm{d}T/T^2$, so this is the same as $E_\mathrm{a} = RT^2\,\mathrm{d}\ln k/\mathrm{d}T$. Put in @eq:pas-eyring. The logarithm is
+The activation energy is a measured slope, $E_\mathrm{a} = RT^2\,\mathrm{d}\ln k/\mathrm{d}T$ (@eq:war-measured-slope). Put in @eq:pas-eyring. The logarithm is
 $$ \ln k = \text{constant} + \ln T - \frac{\Delta H^\ddagger}{RT}. $$
 Its slope against $T$ is $1/T + \Delta H^\ddagger/RT^2$. Multiply by $RT^2$ and you have $E_\mathrm{a} = RT + \Delta H^\ddagger$.
 
@@ -122,7 +122,7 @@ One table and two lines. Left, $\ln k$; right, $\ln(k/T)$. Both look straight. T
 :::
 
 ::: example ex:pas-factor (What is a normal factor A?)
-A step has no entropy of activation: the pass is just as roomy as the valley. What is its $A$ at 25 °C?
+A step has no entropy of activation: the pass has as much room as the valley. What is its $A$ at 25 °C?
 $$ A = \mathrm{e}\,\frac{k_\mathrm{B}T}{h} = 2.718 \times \qty{6.21e12}{1/s} = \qty{1.7e13}{1/s}. $$
 This is why so many factors of steps with one molecule are near $10^{13}$ per second. The gas of 1921 has $4.8 \times 10^{13}$. That is 2.7 times as much, so its pass is a little wider than its valley: $R\ln 2.7 = 8$ J/(K mol), as before.
 :::

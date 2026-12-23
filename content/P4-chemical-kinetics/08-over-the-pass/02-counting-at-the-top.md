@@ -71,7 +71,7 @@ A step has a height of 80 kJ/mol at 25 °C, all counts included. How many molecu
 
 Choose the piece so short that it has room for one state of the motion along the way. The share up there is then $\mathrm{e}^{-80/2.479} = 9.6 \times 10^{-15}$. In one mole this is $9.6 \times 10^{-15} \times 6.02 \times 10^{23} = 5.8 \times 10^{9}$ molecules. It is almost nobody: if the mole were all the people on Earth, there would be less than a ten-thousandth of one person on the pass.
 
-By @eq:pas-count the place empties $6.2 \times 10^{12}$ times in a second, so each stays for about 0.16 ps. Light goes 0.05 mm in this time. The flow is $5.8 \times 10^{9} \times 6.2 \times 10^{12} = 3.6 \times 10^{22}$ molecules in a second, 6 percent of the mole. A nearly empty place, with a very fast door, moves a whole mole in a minute.
+By @eq:pas-count the place empties $6.2 \times 10^{12}$ times in a second, so each stays for about 0.16 ps. Light goes 0.05 mm in this time. The flow is $5.8 \times 10^{9} \times 6.2 \times 10^{12} = 3.6 \times 10^{22}$ molecules in a second, 6 percent of the mole. An almost empty place whose door never stays shut empties a whole mole in about a minute.
 :::
 
 ## The formula in the form that you will use {#sec:pas-eyring}

@@ -66,7 +66,7 @@ Left, the best way on the map. Right, the same way pulled straight, with the ene
 :::
 
 ::: figure fig:pas-roll-over-the-pass {fig=p4-08-roll-over-the-pass width=0.9 interactive=roll-over-the-pass}
-The same surface as a landscape in three dimensions, with the way drawn on it. On the web page you can turn it and look along the way and across it.
+The same surface as a model in three dimensions, with the way drawn on it. On the web page you can turn it and look along the way and across it.
 :::
 
 So the lower axis was a way on a map all the time, and "progress" is a length along it. The hill is honest, but it is only one cut. It hides two things. It does not show *how wide* the pass is, and it does not show the ways that miss the pass. For the first question of kinetics, "how high?", the cut is enough. For the second one, "how many?", you need the map.

@@ -6,7 +6,7 @@ title: The line of 1921
 
 ## The question
 
-Five constants give one line. The line gives an enthalpy, an entropy and a Gibbs energy. How sure is each of the three? And why is the sum of two bad numbers so good?
+In Chapter 5 these five constants gave a slope and a factor (@lab:war-five-temperatures). Now the same table must tell about a pass. The line gives an enthalpy, an entropy and a Gibbs energy. How sure is each of the three? And why is the sum of two bad numbers so good?
 
 ::: lab lab:pas-eyring-1921 (Two bad numbers and a good one) {kind=data data=daniels-johnston-1921}
 
@@ -33,6 +33,8 @@ Daniels and Johnston measured how fast the gas $\ce{N2O5}$ falls apart [@daniels
 :::
 
 ## The formulas that you need {#sec:pas-lab-formulas}
+
+They are those of Chapter 5, written for $\ln(k/T)$.
 
 For $n$ points with the means $\bar{x}$ and $\bar{y}$, let $S = \sum(x_i - \bar{x})^2$. The best line $y = a + bx$ has
 $$ b = \frac{\sum(x_i - \bar{x})(y_i - \bar{y})}{S}, \qquad a = \bar{y} - b\,\bar{x}, \qquad s^2 = \frac{1}{n - 2}\sum(y_i - a - bx_i)^2. $$
@@ -65,12 +67,12 @@ The five pairs lie on a line with the slope 316 K. The mean of $1/x$ says 317.5 
 
 - **The test:** the line gives $7.6 \times 10^{-7}$ per second at 0 °C, with a standard error of 7 percent. The run gave $7.9 \times 10^{-7}$. It fits.
 
-Is this now the true error? With five points and a line, only three pieces of information are left for the scatter. If you want a band that catches the truth in 95 of 100 cases, take 3.18 times the standard error (the number of the $t$ table for three). Then the entropy is $8 \pm 10$ J/(K mol). You cannot say from this table that the pass is loose. You can say that it is neither very tight nor very loose.
+Is this now the true error? With five points and a line, only three pieces of information are left for the scatter. If you want a band that catches the truth in 95 of 100 cases, take 3.18 times the standard error (the number of the $t$ table for three). Then the entropy is $8 \pm 10$ J/(K mol). You cannot say from this table that the pass is loose. You can say that it is not far from normal: more than −5 and less than +20.
 
 ::: pitfall pit:pas-too-many-digits (Do not round the parts before you add them)
 Round $\Delta H^\ddagger$ to 101 and $\Delta S^\ddagger$ to 10, as their errors allow. Then $\Delta G^\ddagger = 101 - 2.98 = 98.0$. You have lost half a kJ/mol, and the constant is wrong by 20 percent. When two numbers are tied, give both with more digits than each one deserves, or give $\Delta G^\ddagger$ at the mean temperature beside them.
 :::
 
-**What the data rule out.** A height of 97 or 100 kJ/mol at 25 °C. Also a very tight pass, −30 J/(K mol) or below.
+**What the data rule out.** A height of 97 or 100 kJ/mol at 25 °C. Also a tight pass, −30 J/(K mol) or below.
 
 **What they cannot tell.** The sign of the entropy, if you ask for 95 percent. And they do not tell whether one molecule goes over one pass. A line of Eyring can be drawn for every reaction, also for one with four steps. The heights then belong to no pass at all. For this gas we know that there is more than one step (@mech:fas-n2o5 in P2).

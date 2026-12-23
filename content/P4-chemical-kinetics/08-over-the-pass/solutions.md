@@ -41,7 +41,7 @@ title: Solutions
 
 ::: answer chk:where-it-breaks
 1. Those who come back ($\kappa = 0.5$) can explain it, and so can a crowd that is not refilled. A tunnel cannot: it makes the constant larger. (A height that is wrong by 1.7 kJ/mol explains it as well.)
-2. A very tight pass, with $\Delta S^\ddagger = -138$ J/(K mol). Or a tunnel, which makes the line flat and lets it meet the axis far too low. For a step of a proton you should think of the tunnel first.
+2. A tight pass, with $\Delta S^\ddagger = -138$ J/(K mol). Or a tunnel, which makes the line flat and lets it meet the axis far too low. For a step of a proton you should think of the tunnel first.
 3. Each molecule that arrives must cross the mark at least once. So the number of crossings is at least as large as the number of arrivals.
 4. An error of 6 kJ/mol is a factor of eleven at 25 °C. The question of 0.8 or 0.9 is lost in it.
 :::
@@ -75,7 +75,7 @@ Two years are $6.31 \times 10^{7}$ s. From $0.90 = \mathrm{e}^{-kt}$ follows $k 
 :::
 
 ::: answer exr:pas-one-stair
-Write @eq:pas-height for $k$ and for $10k$ and subtract: $RT\ln\frac{k_\mathrm{B}T}{hk} - RT\ln\frac{k_\mathrm{B}T}{10hk} = RT\ln 10$. The number in front is the same in both and drops out. It is 5.2 kJ/mol at 0 °C, 7.1 at 100 °C and 19.1 at 1000 K. When it is very hot, a stair is high, and a difference of a few kJ/mol is only a small part of one. So in a flame nearly all ways are open at once, and it is hard to choose among them.
+Write @eq:pas-height for $k$ and for $10k$ and subtract: $RT\ln\frac{k_\mathrm{B}T}{hk} - RT\ln\frac{k_\mathrm{B}T}{10hk} = RT\ln 10$. The number in front is the same in both and drops out. It is 5.2 kJ/mol at 0 °C, 7.1 at 100 °C and 19.1 at 1000 K. When it is hot, a stair is high, and a difference of a few kJ/mol is only a small part of one. So in a flame nearly all ways are open at once, and it is hard to choose among them.
 :::
 
 ## Two ideas at once
@@ -132,7 +132,7 @@ The height changed by only 0.6 kJ/mol. What made the factor of 120 is the $RT$ b
 
 *(b)* $T\Delta S = 298 \times 0.051 = \qty{15}{kJ/mol}$.
 
-*(c)* The entropy likes the small ring. The enthalpy does not: in a ring of three the bonds are bent away from their best angles, and this costs energy at the pass too. The rate needs both numbers. A ring of eight also has an energy of its own from atoms that come too close, so the factor of 460 is not the whole story there either.
+*(c)* The entropy is better for the small ring. The enthalpy is worse: in a ring of three the bonds are bent away from their best angles, and this costs energy at the pass too. The rate needs both numbers. A ring of eight also has an energy of its own from atoms that come too close, so the factor of 460 is not the whole story there either.
 :::
 
 ## A long evening
