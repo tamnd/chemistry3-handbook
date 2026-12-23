@@ -1,0 +1,11 @@
+key: epaods2026
+type: web
+title: Ozone-Depleting Substances
+publisher: U.S. Environmental Protection Agency
+year: 2026
+url: https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances
+accessed: 2026-12-23
+open: true
+note: Last updated on 9 April 2026. Lists of the substances of class I and class II. Halon 1211, carbon tetrachloride and methyl bromide are in class I.
+uses:
+  A2/03: "That halon 1211 and tetrachloromethane are on the list of substances that destroy ozone."
