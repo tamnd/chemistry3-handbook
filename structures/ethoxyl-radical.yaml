@@ -1,0 +1,23 @@
+id: ethoxyl-radical
+name: ethoxyl radical
+formula: C2H5O
+charge: 0
+smiles: "CC[O]"
+open: [3]
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.167]
+    - [0, 0.333]
+    - [0.866, -0.167]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [1.206, -0.24, 0]
+    - [-0.109, 0.56, 0]
+    - [-1.097, -0.32, 0]
+    - [1.298, -0.876, 0.889]
+    - [2.059, 0.448, 0]
+    - [1.298, -0.876, -0.889]
+    - [-0.024, 1.253, 0.852]
+    - [-0.024, 1.253, -0.852]

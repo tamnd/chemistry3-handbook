@@ -35,7 +35,7 @@ def explorer(c):
             h, colour = 0.88 * v / top, PUSH if ROW3[i] in marks[k] else LEFT
             if v:
                 c.polygon([(x - 0.4, y), (x + 0.4, y), (x + 0.4, y + h), (x - 0.4, y + h)], fill=tint(colour, 0.35), color=colour, width=0.6)
-            c.label((x, y + h), f"{v:.{digits}f}" if v else r"\mathrm{none}", pos="above", gap=1.5, size="footnotesize", tick=True,
+            c.label((x, y + h), f"{v:.{digits}f}" if v else r"\text{none}", pos="above", gap=1.5, size="footnotesize", tick=True,
                     **({} if v or colour == LEFT else {"color": PUSH}))
         c.segment((2.0, y), (11.6, y), width=0.6)
     for i, s in enumerate(ROW3):

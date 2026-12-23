@@ -60,6 +60,12 @@ $$ x_2 = \frac{107.8682 - 106.90509}{108.90476 - 106.90509} = 0.4816, \qquad u(x
 *Look back.* Of 10,000 silver atoms 4816 are heavy, give or take one. The table lists 0.4816 as well.
 :::
 
+@fig:awt-share-on-a-ruler shows what the formula does: it measures a way, and divides it by the whole way.
+
+::: figure fig:awt-share-on-a-ruler {fig=f3-12-share-on-a-ruler width=1}
+The share of the heavy silver as a part of a way. If all atoms were light, the atomic weight would stand at the left end. If all were heavy, it would stand at the right end.
+:::
+
 An atomic weight with seven digits holds a count that you could not make by hand.
 
 ## One in 6400 {#sec:awt-one-in-6400}
