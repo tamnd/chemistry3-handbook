@@ -39,7 +39,7 @@ For which of the five is your factor the least certain?
 ## Two ideas at once
 
 ::: exercise exr:whe-whose-map {level=2 kind=context}
-@fig:whe-problem-maps shows four molecules as maps, without letters. They are ethanol, dimethyl ether, propene and bromomethane.
+@fig:whe-problem-maps shows four molecules as maps, without letters. They are ethanol, methoxymethane (dimethyl ether), propene and bromomethane. Do this problem before @lab:whe-colour-the-page, or cover the names there.
 
 1. Which map belongs to which molecule? Say for each one the place that told you.
 2. Two of the four have the same formula. What is the largest difference between their maps?
