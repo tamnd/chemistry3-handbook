@@ -1,0 +1,46 @@
+# P3, chapter 3. The readings of 27 January 1913 with the two straight lines before and after the heating, and the time t_m that the reader
+# slides. The still picture is figs/P3/p3-03-bomb-trace.py. Data: Dickinson 1915, page 228, as in data/P3/dickinson-1915/extract/electric.csv,
+# with 10.1035 K for one ohm. The electric work is 72,985 J.
+inputs:
+  - key: tm
+    label: {en: "Time of the step (min)", vi: "Thời điểm của bậc nhảy (phút)"}
+    min: 9
+    max: 14
+    step: 0.05
+    start: 9.5
+readout:
+  - key: one
+    label: {en: "Area 1, before the step", vi: "Diện tích 1, trước bậc nhảy"}
+    unit: "K min"
+    digits: 2
+  - key: two
+    label: {en: "Area 2, after the step", vi: "Diện tích 2, sau bậc nhảy"}
+    unit: "K min"
+    digits: 2
+  - key: rise
+    label: {en: "Corrected rise", vi: "Độ tăng đã hiệu chỉnh"}
+    unit: "K"
+    digits: 4
+  - key: cap
+    label: {en: "Heat for one kelvin", vi: "Nhiệt để ấm lên một kelvin"}
+    unit: "J/K"
+    digits: 0
+say:
+  early:
+    en: "Too early. The second area is larger than the first. The rise changes little, but look at its last digits."
+    vi: "Quá sớm. Diện tích thứ hai lớn hơn diện tích thứ nhất. Độ tăng thay đổi ít, nhưng hãy nhìn các chữ số cuối."
+  equal:
+    en: "The two areas are equal. This is the moment that Dickinson took, 2:55:31 on his clock, and it is the middle of the heating."
+    vi: "Hai diện tích bằng nhau. Đây là thời điểm mà Dickinson đã chọn, 2:55:31 trên đồng hồ của ông, và là chính giữa thời gian đun."
+  late:
+    en: "Too late. The first area is larger than the second. What happens to the heat for one kelvin?"
+    vi: "Quá muộn. Diện tích thứ nhất lớn hơn diện tích thứ hai. Nhiệt để ấm lên một kelvin thay đổi thế nào?"
+# Computed again in Python from the data file, with the areas as sums of 2000 strips: at 11.35 min 3.225 and 3.238 K min, 5.10172 K and
+# 14,305.95 J/K; the paper has 5.1023 K and 14,306 J/K.
+checks:
+  - in: {tm: 11.35}
+    out: {rise: 5.101722726, say: equal}
+  - in: {tm: 9}
+    out: {rise: 5.128877280, say: early}
+  - in: {tm: 14}
+    out: {rise: 5.071101633, say: late}

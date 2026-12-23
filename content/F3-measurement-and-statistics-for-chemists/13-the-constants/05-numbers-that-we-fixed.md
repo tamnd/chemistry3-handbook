@@ -56,7 +56,11 @@ Relative uncertainties. The open rings are constants that became exact. The full
 
 The first two pairs are what you would expect. The Boltzmann constant had been measured with a cell of water at its triple point. Now the constant is exact and the triple point has the same uncertainty as the constant had. The Planck constant and the cylinder changed places in the same way (@fig:usi-kilogram-then-and-now).
 
-But look at the third pair. The Avogadro constant was uncertain by 10 parts in a thousand million, and the molar mass of carbon-12 took over only 0.45. The rest is gone. How can that be? The answer is in @sec:many-roads-one-number. The product $N_\mathrm{A}h$ had long been known far better than either of its factors. Between them they had only *one* large doubt, and it is the doubt of the kilogram. When both were fixed, this doubt went to the cylinder, where it belongs. What was left for carbon-12 is the small doubt of the product.
+But look at the third pair. The Avogadro constant was uncertain by 10 parts in a thousand million, and the molar mass of carbon-12 took over only 0.45. The rest is gone. How can that be? The answer is in @sec:many-roads-one-number. The product $N_\mathrm{A}h$ had long been known far better than either of its factors. Between them they had only *one* large doubt, and it is the doubt of the kilogram. When both were fixed, this doubt went to the cylinder, where it belongs. What was left for carbon-12 is the small doubt of the product. In @fig:con-one-doubt-in-two-constants you see the one doubt as a long cloud, and the small one as its width.
+
+::: figure fig:con-one-doubt-in-two-constants {fig=f3-13-one-doubt-in-two-constants width=0.8}
+What was known of the two constants before 2019. The axes count the distance from the numbers that were fixed, in parts in a thousand million. The dots are drawn at random from the two uncertainties. If one constant was too large, the other was too small by nearly as much.
+:::
 
 The fourth pair is of the same kind. The magnetic constant stands in the formula for the force between two wires with a current. It was exact until 2019, and now it is measured, and its uncertainty is more than 20 times smaller than the one that the charge of the electron had before. @exr:con-epsilon has its twin, the electric constant.
 
