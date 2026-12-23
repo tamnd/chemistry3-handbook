@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.1pt" height="185.95pt" viewBox="0 0 370.1 185.95">
 <!-- figure p1-02-volume-against-time from figs/P1/p1-02-volume-against-time.py, function volume_against_time; fig:mol-volume-against-time -->
-<metadata id="m3-figure">{"name": "p1-02-volume-against-time", "source": "figs/P1/p1-02-volume-against-time.py", "function": "volume_against_time", "labels": ["fig:mol-volume-against-time"], "sha256": "87ab11a09c6ee1b5bd92a7ae8c65cae87c7a9ab1885c5ac06da1a15fe7eabd43", "kind": "graph", "sidecar": "76f209be9a702502db6f943cd09cc2147e6c27420d2fcc82ece1d02bc9711506", "alt": "A graph of the volume of gas in millilitres against the time in minutes, simulated. A dashed line for no loss reaches 4.8 mL after 10 minutes. The curve of a run after a wait of 5 minutes ends a little below it, at 4.6 mL. The curve of a run with no wait is lower from the start and ends at 4.3 mL."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-volume-against-time", "source": "figs/P1/p1-02-volume-against-time.py", "function": "volume_against_time", "labels": ["fig:mol-volume-against-time"], "sha256": "87ab11a09c6ee1b5bd92a7ae8c65cae87c7a9ab1885c5ac06da1a15fe7eabd43", "kind": "graph", "sidecar": "a67f6464becddc90f37716d4627f4fb3a555a0cebdf261ddde6a3c3d576656de", "alt": "A graph of the volume of gas in millilitres against the time in minutes, simulated. A dashed line for no loss reaches 4.8 mL after 10 minutes. The curve of a run after a wait of 5 minutes ends a little below it, at 4.6 mL. The curve of a run with no wait is lower from the start and ends at 4.3 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

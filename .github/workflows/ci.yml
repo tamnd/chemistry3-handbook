@@ -1,9 +1,7 @@
 name: CI
 
+# It runs only when the workflow Release starts it, or by hand. Pull requests are checked on the computer of the writer before the merge.
 on:
-  push:
-    branches: [main]
-  pull_request:
   workflow_dispatch:
 
 permissions:

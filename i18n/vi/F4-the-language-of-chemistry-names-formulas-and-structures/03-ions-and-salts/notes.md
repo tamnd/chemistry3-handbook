@@ -32,7 +32,7 @@ Chương 4 làm tiếp việc này với những ion mang theo cả phân tử b
 
 Nếu muốn luyện tập thêm với các tên, cuốn sách mở của Flowers và các tác giả khác có một mục về hợp chất ion và hợp chất phân tử với nhiều bài tập [@flowers2019]. Chúng tôi không lấy bài nào ở đó. *Chemical Principles* của Atkins, Jones và Laverman nói về các tên ở phần mở đầu, gọi là *Fundamentals* [@atkins2016]. Về số oxi hoá, có một báo cáo của Karen và các tác giả khác chỉ cách tìm số ấy khi bốn quy tắc không đủ [@karen2016]. Báo cáo viết cho nhà hoá học, nhưng các hình trong đó thì ai cũng xem được.
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. "Sodium chloride" và "muối ăn" là cùng một thứ trên hai cái nhãn. Mỗi nhãn dành cho ai? Bạn có tìm được trường hợp nào mà tên thường gọi an toàn hơn không?
 2. Một công ty ghi "có sắt" trên hộp ngũ cốc mà không nói là muối nào. Bạn muốn biết thêm điều gì, và luật ở nước bạn đòi họ phải ghi gì?

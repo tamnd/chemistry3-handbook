@@ -1,0 +1,59 @@
+# O1, chapter 11. Ethane, ethene and ethyne as models that turn, with an egg on each side of the bond for each pi cloud. The places are
+# those of structures/ (ethane.yaml, ethene.yaml, ethyne.yaml). The energies are those of the table in the text. The eggs show where a
+# pi cloud lies and not its true edge. The still picture is figs/O1/o1-11-ethyne-turn.py.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Molecule: 1 ethane, 2 ethene, 3 ethyne", vi: "Phân tử: 1 ethane, 2 ethene, 3 ethyne"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: clouds
+    label: {en: "Pi clouds", vi: "Số đám mây pi"}
+    unit: ""
+    digits: 0
+  - key: length
+    label: {en: "Length of the bond", vi: "Độ dài liên kết"}
+    unit: "pm"
+    digits: 0
+  - key: energy
+    label: {en: "Energy to break all of it", vi: "Năng lượng để phá vỡ hoàn toàn"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  none:
+    en: "Ethane. One pair of electrons holds the two carbon atoms, and there is no pi cloud."
+    vi: "Ethane. Một cặp electron giữ hai nguyên tử carbon, và không có đám mây pi."
+  one:
+    en: "Ethene. One cloud lies above and below the flat molecule. Turn it: there is a front and an edge."
+    vi: "Ethene. Một đám mây nằm phía trên và phía dưới phân tử phẳng. Hãy xoay: có mặt trước và có cạnh."
+  two:
+    en: "Ethyne. Two clouds, one across the other, lie round a straight rod. Turn it until you look along the rod."
+    vi: "Ethyne. Hai đám mây vuông góc với nhau, bao quanh một thanh thẳng. Hãy xoay cho đến khi nhìn dọc theo thanh."
+  end:
+    en: "Now you look along the rod of ethyne. The two clouds close it in on all sides."
+    vi: "Bây giờ bạn nhìn dọc theo thanh ethyne. Hai đám mây bao kín nó ở mọi phía."
+# By hand: the values of the text, 153, 134 and 120 pm and 377, 728 and 965 kJ/mol.
+checks:
+  - in: {pick: 1}
+    out: {clouds: 0, length: 153, energy: 377, say: none}
+  - in: {pick: 2}
+    out: {clouds: 1, length: 134, energy: 728, say: one}
+  - in: {pick: 3, turn: 0, tilt: 0}
+    out: {clouds: 2, length: 120, energy: 965, say: two}
+  - in: {pick: 3, turn: 90, tilt: 0}
+    out: {clouds: 2, length: 120, energy: 965, say: end}

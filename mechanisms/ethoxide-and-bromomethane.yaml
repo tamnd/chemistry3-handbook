@@ -1,0 +1,11 @@
+# The Williamson plan: the pair of the alkoxide comes from behind to carbon, and the bromide ion leaves in the same step.
+id: ethoxide-and-bromomethane
+name: the ethoxide ion and bromomethane
+states:
+  - smiles: "[CH3:1][CH2:2][O-:3].[CH3:4][Br:5]"
+    xy: {1: [-1.866, 0.5], 2: [-0.866, 0], 3: [0, 0.5], 4: [2.1, 0.5], 5: [3.25, 0.5]}
+    arrows:
+      - {from: 3, to: 3-4}
+      - {from: 4-5, to: 5}
+  - smiles: "[CH3:1][CH2:2][O:3][CH3:4].[Br-:5]"
+    xy: {1: [-1.732, 0], 2: [-0.866, 0.5], 3: [0, 0], 4: [0.866, 0.5], 5: [2.4, 0.25]}

@@ -1,0 +1,56 @@
+# E1, chapter 3. One cell of hydroxyapatite to turn, and fluoride in place of hydroxide in its pipes. Places: entries 9001233 (hydroxyapatite, a = 941.66 pm,
+# c = 687.45 pm, P 63/m) and 9001232 (fluorapatite) of the Crystallography Open Database. In the real crystal the hydroxide ions point up in some pipes and down in
+# others; here all point down. The balls are signs and not sizes. The still picture is figs/E1/e1-03-apatite-cell.py.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Places with fluoride, of two", vi: "Số chỗ có fluoride, trong hai chỗ"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 16
+readout:
+  - key: oh
+    label: {en: "Hydroxide ions in one box", vi: "Số ion hydroxide trong một hộp"}
+    digits: 0
+  - key: f
+    label: {en: "Fluoride ions in one box", vi: "Số ion fluoride trong một hộp"}
+    digits: 0
+  - key: heavier
+    label: {en: "Heavier than before, %", vi: "Nặng hơn lúc đầu, %"}
+    digits: 1
+say:
+  above:
+    en: "You look into the pipes. Around each one stand triangles of calcium, one turned against the next."
+    vi: "Bạn đang nhìn dọc theo các ống. Quanh mỗi ống là các tam giác calcium, tam giác sau xoay ngược với tam giác trước."
+  side:
+    en: "Hydroxide ions stand in rows, slightly under the triangles of calcium. Tilt the box to look into the pipes."
+    vi: "Các ion hydroxide xếp thành hàng, hơi thấp hơn các tam giác calcium. Hãy nghiêng hộp để nhìn dọc theo các ống."
+  half:
+    en: "Every second place has fluoride now. Everything else has stayed where it was."
+    vi: "Giờ cứ hai chỗ thì một chỗ có fluoride. Mọi thứ khác vẫn ở nguyên chỗ cũ."
+  full:
+    en: "Fluorapatite. Each fluoride ion sits in the middle of its triangle, and the box is hardly any heavier."
+    vi: "Fluorapatite. Mỗi ion fluoride nằm giữa tam giác của nó, và chiếc hộp hầu như không nặng thêm."
+# By hand: one box has two units of 502.307 g/mol; fluoride for hydroxide adds 18.998 - 17.007 = 1.991 g/mol each, so 0.198 percent for one and 0.396 for two.
+checks:
+  - in: {n: 0, turn: 0, tilt: 16}
+    out: {oh: 2, f: 0, heavier: 0, say: side}
+  - in: {n: 1, turn: 0, tilt: 16}
+    out: {oh: 1, f: 1, heavier: 0.1981855718, say: half}
+  - in: {n: 2, turn: 0, tilt: 16}
+    out: {oh: 0, f: 2, heavier: 0.3963711435, say: full}
+  - in: {n: 0, turn: 0, tilt: 90}
+    out: {oh: 2, say: above}

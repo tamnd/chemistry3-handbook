@@ -30,7 +30,7 @@ Chương 6 thêm chiều thứ ba, bằng nét nêm đậm và nét nêm đứt.
 
 Cuốn sách mở của Flowers và các tác giả khác có một chương về hoá học hữu cơ, với các khung phân tử và bài tập [@flowers2019]. Chúng tôi không lấy bài tập nào ở đó.
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. Khung giấu đi phần lớn các nguyên tử. Với người đọc nào thì đó là một sự giúp đỡ, và với người đọc nào thì đó là một bức tường?
 2. Một nhà sản xuất in caffeine lên cốc mà thiếu một vạch đôi. Bạn có nói với cửa hàng không? Bạn sẽ giải thích thế nào trong hai câu?

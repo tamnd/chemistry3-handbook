@@ -34,7 +34,7 @@ Nitrogen monoxide, $\ce{NO}$, và oxygen tạo thành nitrogen dioxide, $\ce{NO2
 :::
 
 ::: figure fig:lim-problem-box {fig=p1-03-problem-box width=0.5}
-Cho @exr:lim-draw-the-box. Xanh có vạch trắng là nitrogen, đỏ có chấm trắng là oxygen.
+Dùng cho @exr:lim-draw-the-box. Xanh có vạch trắng là nitrogen, đỏ có chấm trắng là oxygen.
 :::
 
 ::: exercise exr:lim-find-the-mistake {level=1 kind=computation}
@@ -46,7 +46,7 @@ Ba học sinh lập bảng cho cùng một đầu đốt: 3 mol methane, $\ce{CH
 :::
 
 ::: figure fig:lim-problem-tables {fig=p1-03-problem-tables width=1}
-Cho @exr:lim-three-tables. Cuối cùng còn những gì, tính bằng mol, theo ba bảng có cùng hàng đầu.
+Dùng cho @exr:lim-three-tables. Cuối cùng còn những gì, tính bằng mol, theo ba bảng có cùng hàng đầu.
 :::
 
 ## Hai ý cùng một lúc
@@ -61,7 +61,7 @@ Trong @fig:lim-problem-lines, bạn thấy lượng của ba chất A, B và C t
 :::
 
 ::: figure fig:lim-problem-lines {fig=p1-03-problem-lines width=0.86}
-Cho @exr:lim-lines. Ba lượng chất trong khi phản ứng xảy ra. Các đường dừng ở chỗ phản ứng dừng.
+Dùng cho @exr:lim-lines. Ba lượng chất trong khi phản ứng xảy ra. Các đường dừng ở chỗ phản ứng dừng.
 :::
 
 ::: exercise exr:lim-bend-formula {level=2 kind=data}
@@ -74,7 +74,7 @@ Một dung dịch có \qty{3.00}{mmol} ion calcium (canxi), $\ce{Ca^2+}$. Ngư�
 :::
 
 ::: figure fig:lim-problem-bend {fig=p1-03-problem-bend width=0.86}
-Cho @exr:lim-bend-formula. Các điểm là mô phỏng: khối lượng tính được, cộng một sai số ngẫu nhiên chừng 3 mg.
+Dùng cho @exr:lim-bend-formula. Các điểm là mô phỏng: khối lượng tính được, cộng một sai số ngẫu nhiên chừng 3 mg.
 :::
 
 ::: exercise exr:lim-silver-waste {level=2 kind=context}
@@ -107,7 +107,7 @@ Một thứ bột trắng là hỗn hợp của baking soda, $\ce{NaHCO3}$, và 
 :::
 
 ::: figure fig:lim-problem-carbonates {fig=p1-03-problem-carbonates width=0.86}
-Cho @exr:lim-two-carbonates. Lượng khí từ 10,00 g hỗn hợp, theo phần của baking soda. Số tính được.
+Dùng cho @exr:lim-two-carbonates. Lượng khí từ 10,00 g hỗn hợp, theo phần của baking soda. Số tính được.
 :::
 
 ::: exercise exr:lim-submarine {level=2 kind=context}
@@ -141,13 +141,13 @@ Một thứ thuốc được làm qua năm bước, hiệu suất lần lượt 
 :::
 
 ::: figure fig:lim-problem-steps {fig=p1-03-problem-steps width=1}
-Cho @exr:lim-five-steps. Mỗi bước để lại bao nhiêu trong những gì nó nhận.
+Dùng cho @exr:lim-five-steps. Mỗi bước để lại bao nhiêu trong những gì nó nhận.
 :::
 
 ::: exercise exr:lim-find-coefficients {level=3 kind=data}
-A và B tạo thành C, và không có gì khác. Trong mỗi lần chạy, hỗn hợp phản ứng đến khi dừng hẳn, rồi người ta đo C. Các con số là do chúng tôi đặt ra và không có sai số.
+A và B tạo thành C, và không có gì khác. Trong mỗi thí nghiệm, hỗn hợp phản ứng đến khi dừng hẳn, rồi người ta đo C. Các con số là do chúng tôi đặt ra và không có sai số.
 
-| Lần chạy | A, mmol | B, mmol | C, mmol |
+| Thí nghiệm | A, mmol | B, mmol | C, mmol |
 | --- | --- | --- | --- |
 | 1 | 10 | 30 | 5 |
 | 2 | 20 | 30 | 10 |
@@ -155,10 +155,10 @@ A và B tạo thành C, và không có gì khác. Trong mỗi lần chạy, hỗ
 | 4 | 30 | 45 | 15 |
 | 5 | 8 | 24 | 4 |
 
-1. Trong những lần chạy nào A hết trước, những lần nào B hết trước, và những lần nào cả hai cùng hết?
+1. Trong những thí nghiệm nào A hết trước, những thí nghiệm nào B hết trước, và những thí nghiệm nào cả hai cùng hết?
 2. Tìm các hệ số.
 3. Một bạn tìm ra các hệ số 4, 6 và 2. Phương trình của bạn ấy có khớp với bảng không? Có phép đo nào về ba lượng chất này cho biết ai đúng không?
-4. Bạn chỉ được làm hai lần chạy thay cho năm. Bạn chọn hai lần nào để tìm ra phương trình?
+4. Bạn chỉ được làm hai thí nghiệm thay cho năm. Bạn chọn hai thí nghiệm nào để tìm ra phương trình?
 :::
 
 ::: exercise exr:lim-chimney-curve {level=3 kind=derivation}

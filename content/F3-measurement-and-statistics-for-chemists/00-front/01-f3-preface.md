@@ -59,6 +59,6 @@ A book about doubt should show its own. One author plans and leads this book. AI
 
 Some things are not done yet. No person has read this volume from its first page to its last. No person has done its home labs: each one says "Not yet tested by a person". So the budgets of the home labs hold our guesses, for example that the mark of a jug may be off by 10 mL. If you do one of the labs, you may be the first. Your numbers are worth more than our guesses, so send them.
 
-Volumes of this series can have boxes that say what the proof checker Lean has checked. This volume has none yet.
+Volumes of this series can have boxes that say what the proof checker Lean has checked. Some derivations of this volume have such a box below them. It says which part Lean has checked, and which part it has not.
 
 The book will have errors, and some of them will be mistakes. Chapter 1 tells you the difference. Please report each one as an issue at github.com/tamnd/chemistry3-handbook. The list of changes names every correction.

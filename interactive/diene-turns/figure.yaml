@@ -1,0 +1,59 @@
+# O1, chapter 11. Buta-1,3-diene, and its middle bond that turns. 180 degrees is the flat zigzag of structures/buta-1-3-diene.yaml and 0
+# degrees the flat hook. Bonds and angles stay as they are. The overlap across the middle bond is taken as the cosine of the angle, the
+# simple rule of the text. The still picture is figs/O1/o1-11-diene-turns.py.
+uses: space
+inputs:
+  - key: angle
+    label: {en: "Turn of the middle bond, degrees", vi: "Góc xoay của liên kết giữa, độ"}
+    min: 0
+    max: 180
+    step: 5
+    start: 180
+  - key: turn
+    label: {en: "Turn the whole molecule, degrees", vi: "Xoay ngang cả phân tử, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -60
+readout:
+  - key: overlap
+    label: {en: "Overlap across the middle bond", vi: "Mức xen phủ qua liên kết giữa"}
+    unit: "%"
+    digits: 0
+  - key: ends
+    label: {en: "Distance of the two end carbons", vi: "Khoảng cách hai carbon ở hai đầu"}
+    unit: "Å"
+    digits: 2
+say:
+  zigzag:
+    en: "The flat zigzag. One long cloud lies over all four carbon atoms."
+    vi: "Dạng zigzag phẳng. Một đám mây dài nằm trên cả bốn nguyên tử carbon."
+  hook:
+    en: "The flat hook. The cloud is long again, and the two ends are near each other."
+    vi: "Dạng móc phẳng. Đám mây lại dài, và hai đầu ở gần nhau."
+  crossed:
+    en: "The two halves stand across each other. The long cloud is broken into two."
+    vi: "Hai nửa vuông góc với nhau. Đám mây dài bị ngắt làm hai."
+  much:
+    en: "On the way from a flat form. Half of the overlap or more is still there."
+    vi: "Đang lệch khỏi dạng phẳng. Một nửa sự xen phủ hoặc hơn vẫn còn."
+  little:
+    en: "Near the crossed form. Less than half of the overlap is left."
+    vi: "Gần dạng vuông góc. Sự xen phủ còn lại chưa đến một nửa."
+# By hand: cos 60 is one half. In the flat zigzag the end atoms are at (1.828, -0.131) and (-1.828, 0.131), so 3.656 along and 0.262
+# across, which gives 3.665. The hook was computed with a second program, in Python.
+checks:
+  - in: {angle: 180}
+    out: {overlap: 100, ends: 3.6653758333900766, say: zigzag}
+  - in: {angle: 90}
+    out: {overlap: 0, ends: 3.3034473601888164, say: crossed}
+  - in: {angle: 60}
+    out: {overlap: 50, ends: 3.106711556019916, say: much}
+  - in: {angle: 0}
+    out: {overlap: 100, ends: 2.896644424688146, say: hook}

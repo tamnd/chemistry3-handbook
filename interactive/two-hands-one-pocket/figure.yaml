@@ -1,0 +1,47 @@
+# O1, chapter 6. One hand of ibuprofen on a pocket with three places, seen from above. The still picture is figs/O1/o1-06-two-hands-one-pocket.py.
+# The pocket is invented. Three groups lie on the places, and the fourth points to the reader.
+inputs:
+  - key: hand
+    label: {en: "The hand: 1 for S, 2 for R", vi: "Tay: 1 là S, 2 là R"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: up
+    label: {en: "The group that points to you: 1 H, 2 CH3, 3 the ring, 4 COOH", vi: "Nhóm hướng về phía bạn: 1 H, 2 CH3, 3 vòng, 4 COOH"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn with the clock, in thirds of a turn", vi: "Xoay theo chiều kim đồng hồ, mỗi nấc một phần ba vòng"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: right
+    label: {en: "Groups on their places, of 3", vi: "Số nhóm đúng chỗ, trên 3"}
+    digits: 0
+say:
+  all:
+    en: "All three groups have come to their places. Only the S hand can do this, and only with its hydrogen atom up."
+    vi: "Cả ba nhóm đều vào đúng chỗ. Chỉ tay S làm được, và chỉ khi nguyên tử hydrogen hướng lên."
+  two:
+    en: "Two of three. For the R hand this is the best of all twelve positions. Try the others."
+    vi: "Đúng hai trên ba. Với tay R, đây là kết quả tốt nhất trong mười hai vị trí. Hãy thử các vị trí khác."
+  few:
+    en: "Not yet. Turn the molecule, or let another group point to you."
+    vi: "Chưa được. Hãy xoay phân tử, hoặc cho nhóm khác hướng về phía bạn."
+# Counted in Python over all 24 positions, apart from the figure: the S hand has at most 3 groups right and the R hand at most 2.
+checks:
+  - in: {hand: 1, up: 1, turn: 0}
+    out: {right: 3, say: all}
+  - in: {hand: 1, up: 1, turn: 1}
+    out: {right: 0, say: few}
+  - in: {hand: 2, up: 1, turn: 0}
+    out: {right: 1, say: few}
+  - in: {hand: 2, up: 2, turn: 0}
+    out: {right: 2, say: two}
+  - in: {hand: 2, up: 3, turn: 1}
+    out: {right: 0, say: few}

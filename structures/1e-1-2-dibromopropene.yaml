@@ -1,0 +1,13 @@
+id: 1e-1-2-dibromopropene
+name: (E)-1,2-dibromopropene
+formula: C3H4Br2
+charge: 0
+smiles: 'C/C(Br)=C\Br'
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.346, 1]
+    - [-0.346, 0]
+    - [-1.212, -0.5]
+    - [0.52, -0.5]
+    - [1.386, 0]
