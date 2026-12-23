@@ -11,6 +11,7 @@ note: The constants of molecules of two atoms by K. P. Huber and G. Herzberg, he
 uses:
   F2/10: Benzoic acid with four values of the triple point from 1951 to 1987 (395.52 K), its heat of melting (18.0 kJ/mol) and the heat capacity of the solid, and the melting temperatures and heats of urea, cinnamic acid, salicylic acid and aspirin. Read on 2026-12-23.
   I1/02: The electron affinities of six elements.
+  I1/05: "The electron affinity of sodium, 0.5480 eV."
   O1/02: The boiling points of the alkanes C1 to C12, the alcohols C1 to C10 and the acids C1 to C6, the melting points of the alkanes C5 to C12, of stearic acid and of oleic acid, the boiling points of the molecules of its problems, and the heats of formation of ethanol and methoxymethane as gases. The table is in data/O1/families-nist. Read on 2026-12-23.
   O1/05: The heats of formation of 27 gases from ethane to ethanol and of liquid cyclobutane and cycloheptane, which are in data/O1/gas-heats-o1. Read on 2026-12-23.
   P1/05: The heats of formation of the atoms Cl and O at 298 K.
@@ -19,9 +20,9 @@ uses:
   P1/11: The boiling temperatures of methane, water, hydrogen sulfide and carbon disulfide, and the equations of Antoine for ammonia (Stull 1947) and solid carbon dioxide (Giauque and Egan 1937).
   P1/12: The bond lengths of O2, H2 and the ion H2+, the energy to break H2 (36118.1 per centimetre) and the ionization energies of H and H2, from which the bond of H2+ follows as 2.65 eV.
   P1/14: The equations of Antoine for bromine and iodine (Stull 1947), which give their boiling points.
+  P3/05: "The melting point of carbon monoxide and the entropy of solid sucrose."
   P3/10: The constants of Henry's law at 298 K for carbon dioxide (0.035 mol for a kilogram and one bar, 2400 K), oxygen (0.0013, 1700 K) and nitrogen (0.00065, 1300 K), and the vapour pressure of water. Read on 2026-12-23.
   S14/01: The length, the depth and the swinging of the chlorine molecule and of the molecules in the problems, and the energy to break the ion H2+, 2.65 eV.
-  P3/05: "The melting point of carbon monoxide and the entropy of solid sucrose."
   S14/02: The temperature at which the table of liquid potassium fluoride starts, 1131 K. Read on 2026-12-23.
   S14/04: The heat of formation of diazene as a gas, 212.97 kJ/mol (Chase 1998, reviewed in 1965). Read on 2026-12-23.
   S14/05: The heats of formation of gaseous HBr, Br, BrCl, Br2 and Cl, for the price of the bonds in the problem on the scale of Pauling, and lengths of molecules of two atoms. Read on 2026-12-23.
