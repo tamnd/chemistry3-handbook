@@ -1,0 +1,37 @@
+# S15, chapter 6. NaHCO3 + CH3COOH -> CH3COONa + H2O + CO2, with plenty of vinegar. 84.01 g/mol for baking soda and 44.01 g/mol for carbon
+# dioxide, one for one. The still picture is figs/S15/s15-06-grams-in-grams-out.py, for 1.0, 5.0 and 8.4 g.
+inputs:
+  - key: m
+    label: {en: "Baking soda", vi: "Muối nở"}
+    unit: "g"
+    min: 0.5
+    max: 10
+    step: 0.1
+    start: 5
+readout:
+  - key: n
+    label: {en: "Moles of soda, and of carbon dioxide", vi: "Số mol muối nở, cũng là số mol cacbon đioxit"}
+    unit: "mol"
+    digits: 4
+  - key: g
+    label: {en: "Grams of carbon dioxide", vi: "Số gam cacbon đioxit"}
+    unit: "g"
+    digits: 2
+say:
+  little:
+    en: "Little soda, few moles, little gas. Before you move on, guess the gas for 5.0 g."
+    vi: "Ít muối nở thì ít mol và ít khí. Trước khi đi tiếp, hãy đoán lượng khí của 5,0 g."
+  cup:
+    en: "The gas is a little more than half of the soda. The moles are equal, because the line says one for one."
+    vi: "Lượng khí hơn một nửa lượng muối nở một chút. Số mol bằng nhau, vì phương trình nói một đổi một."
+  much:
+    en: "On paper you may take more. In the home lab 5 g is the most. The gas is still a little more than half."
+    vi: "Trên giấy thì lấy nhiều hơn cũng được. Trong bài thực hành ở nhà, 5 g là nhiều nhất. Lượng khí vẫn hơn một nửa một chút."
+# By hand: 5/84.01 = 0.05952 mol, times 44.01 this is 2.619 g. 1/84.01 = 0.01190 mol, 0.5239 g. 8.4/84.01 = 0.09999 mol, 4.400 g.
+checks:
+  - in: {m: 5}
+    out: {n: 0.059516724199500055, g: 2.619331032019997, say: cup}
+  - in: {m: 1}
+    out: {n: 0.01190334483990001, g: 0.5238662064039994, say: little}
+  - in: {m: 8.4}
+    out: {n: 0.09998809665516009, g: 4.400476133793595, say: much}
