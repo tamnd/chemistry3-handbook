@@ -3483,6 +3483,121 @@ entries:
     vi: hiệu ứng chelate
     home: I2
     source: university textbooks
+  - en: coordination number
+    vi: số phối trí
+    home: I2
+    source: choice of this project
+    note: "the number of atoms that the metal of a complex holds. No textbook was opened for this term yet"
+  - en: inner sphere
+    vi: cầu nội
+    home: I2
+    source: choice of this project
+    note: "the metal with the ligands that it holds, written in square brackets. No textbook was opened for this term yet"
+  - en: donor atom
+    vi: nguyên tử cho
+    home: I2
+    source: choice of this project
+    note: "the atom of a ligand that gives the pair of electrons to the metal. No textbook was opened for this term yet"
+  - en: denticity
+    vi: dung lượng phối trí
+    home: I2
+    source: choice of this project
+    note: "how many donor atoms of one ligand hold the same metal. No textbook was opened for this term yet"
+  - en: bridging ligand
+    vi: phối tử cầu nối
+    home: I2
+    source: choice of this project
+    note: "a ligand that joins two or more metals. No textbook was opened for this term yet"
+  - en: linkage isomers
+    vi: đồng phân liên kết
+    home: I2
+    source: choice of this project
+    note: "the same ligand holds with one atom or with another one. No textbook was opened for this term yet"
+  - en: complementary colour
+    vi: màu phụ nhau
+    home: I2
+    source: choice of this project
+    note: "the colour that is left when one band is taken out of white light. No textbook was opened for this term yet"
+  - en: charge-transfer band
+    vi: dải chuyển điện tích
+    home: I2
+    source: choice of this project
+    note: "a band in which light moves an electron from the ligand to the metal or back. No textbook was opened for this term yet"
+  - en: pairing energy
+    vi: năng lượng ghép đôi
+    home: I2
+    source: choice of this project
+    note: "the cost of a second electron in the same orbital. No textbook was opened for this term yet"
+  - en: high spin
+    vi: spin cao
+    home: I2
+    source: choice of this project
+    note: "each d orbital gets one electron before one gets two. No textbook was opened for this term yet"
+  - en: low spin
+    vi: spin thấp
+    home: I2
+    source: choice of this project
+    note: "the lower d orbitals are full before an upper one gets an electron. No textbook was opened for this term yet"
+  - en: magnetic susceptibility
+    vi: độ cảm từ
+    home: I2
+    source: choice of this project
+    note: "how strongly a magnet pulls or pushes a substance, for one mole. No textbook was opened for this term yet"
+  - en: crystal field stabilization energy
+    vi: năng lượng bền hoá bởi trường tinh thể
+    home: I2
+    source: choice of this project
+    note: "how much lower the d electrons lie than the mean of the five orbitals. No textbook was opened for this term yet"
+  - en: spinel
+    vi: spinel
+    home: I2
+    source: choice of this project
+    note: "a stone MgAl2O4 and all solids that are built like it. No textbook was opened for this term yet"
+  - en: ligand field
+    vi: trường phối tử
+    home: I2
+    source: choice of this project
+    note: "the splitting of the d orbitals as overlap with the ligands makes it, and not as charges make it. No textbook was opened for this term yet"
+  - en: hard and soft acids and bases
+    vi: acid và base cứng, mềm
+    home: I2
+    source: choice of this project
+    note: "a rule that small ions of high charge hold F and O best, and large ions of low charge hold S and I best. No textbook was opened for this term yet"
+  - en: stepwise constant
+    vi: hằng số bền từng nấc
+    home: I2
+    source: choice of this project
+    note: "the constant for one more ligand. No textbook was opened for this term yet"
+  - en: Irving-Williams series
+    vi: dãy Irving-Williams
+    home: I2
+    source: choice of this project
+    note: "the order Mn, Fe, Co, Ni, Cu, Zn of the constants for one ligand. No textbook was opened for this term yet"
+  - en: macrocyclic effect
+    vi: hiệu ứng vòng lớn
+    home: I2
+    source: choice of this project
+    note: "a closed ring of donor atoms holds a metal more strongly than an open chain with the same atoms. No textbook was opened for this term yet"
+  - en: ligand exchange
+    vi: sự trao đổi phối tử
+    home: I2
+    source: choice of this project
+    note: "one ligand leaves and another of the same or of another kind takes its place. No textbook was opened for this term yet"
+  - en: labile complex
+    vi: phức linh động
+    home: I2
+    source: choice of this project
+    note: "a complex whose ligands change places fast. No textbook was opened for this term yet"
+  - en: inert complex
+    vi: phức trơ
+    home: I2
+    source: choice of this project
+    note: "a complex whose ligands change places slowly. It says nothing about the constant. No textbook was opened for this term yet"
+  - en: crystal field splitting
+    vi: sự tách mức trong trường tinh thể
+    home: I2
+    source: choice of this project
+    note: "the d orbitals of a metal ion do not have one energy when ligands stand round it. No textbook was opened for this term yet"
   # I3 Organometallic Chemistry
   - en: 18-electron rule
     vi: quy tắc 18 electron
@@ -4302,5 +4417,55 @@ entries:
   - en: paired comparison
     vi: so sánh theo cặp
     home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: slag
+    vi: xỉ
+    home: F6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: alchemy
+    vi: giả kim thuật
+    home: F6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: phlogiston
+    vi: phlogiston
+    home: F6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: equivalent weight
+    vi: đương lượng
+    home: F6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: law of Dulong and Petit
+    vi: định luật Dulong-Petit
+    home: F6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: triad
+    vi: bộ ba nguyên tố
+    home: F6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: synthetic dye
+    vi: thuốc nhuộm tổng hợp
+    home: F6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mordant
+    vi: chất cầm màu
+    home: F6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fractional crystallisation
+    vi: kết tinh phân đoạn
+    home: F6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: dual use
+    vi: lưỡng dụng
+    home: F6
     source: choice of this project
     note: No school or university textbook was opened for this term yet
