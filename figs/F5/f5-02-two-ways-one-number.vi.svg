@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure f5-02-two-ways-one-number from figs/F5/f5-02-unknown.py, function two_ways; fig:tst-two-ways -->
-<metadata id="m3-figure">{"name": "f5-02-two-ways-one-number", "source": "figs/F5/f5-02-unknown.py", "function": "two_ways", "labels": ["fig:tst-two-ways"], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "drawing", "sidecar": "04437e95050f459fd8cdad9235b4c525cd2d4b26131aafa7d4f6d45695a17bcd", "alt": "What is left after 12 hours when half goes in 5 hours. The first way: halve 12 divided by 5 times, 0.5 to the power 2.4. The second way: k is ln 2 divided by 5 hours, 0.1386 per hour, and e to the minus k t. Both arrows meet at 0.189465."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-two-ways-one-number", "source": "figs/F5/f5-02-unknown.py", "function": "two_ways", "labels": ["fig:tst-two-ways"], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "drawing", "sidecar": "be4fb2790a6e98b25878df7ae88ad3380135e2317963d9a66552c53cb424dd18", "alt": "What is left after 12 hours when half goes in 5 hours. The first way: halve 12 divided by 5 times, 0.5 to the power 2.4. The second way: k is ln 2 divided by 5 hours, 0.1386 per hour, and e to the minus k t. Both arrows meet at 0.189465."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

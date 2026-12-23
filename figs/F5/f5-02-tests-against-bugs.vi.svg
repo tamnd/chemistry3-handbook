@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure f5-02-tests-against-bugs from figs/F5/f5-02-lamps.py, function tests_against_bugs; fig:tst-against -->
-<metadata id="m3-figure">{"name": "f5-02-tests-against-bugs", "source": "figs/F5/f5-02-lamps.py", "function": "tests_against_bugs", "labels": ["fig:tst-against"], "sha256": "465bb265c8f881379eb38c8c6eabcbff429e06764f0ca0fd126f9ab785390142", "kind": "drawing", "sidecar": "df6374c87c759d58b704595536485e4bb569804a43f13cb94904cf9b13fd639e", "alt": "A table of nine tests and eight mistakes, with a cross where a lamp goes red. H2O has none. NaCl has mistake 1. C12H22O11 has 2. Ca(OH)2 has 1, 3 and 4. CH3COOH has 5. CuSO4 with 5 H2O has 1 and 6. Al2(SO4)3 has 1, 3 and 4. The bad input Water has 7, and Ca(OH2 with an open bracket has 8."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-tests-against-bugs", "source": "figs/F5/f5-02-lamps.py", "function": "tests_against_bugs", "labels": ["fig:tst-against"], "sha256": "465bb265c8f881379eb38c8c6eabcbff429e06764f0ca0fd126f9ab785390142", "kind": "drawing", "sidecar": "80f8693b75bb6502d48d2dca4c942f6bf956b3b74aadb505bae33fb727fa0d16", "alt": "A table of nine tests and eight mistakes, with a cross where a lamp goes red. H2O has none. NaCl has mistake 1. C12H22O11 has 2. Ca(OH)2 has 1, 3 and 4. CH3COOH has 5. CuSO4 with 5 H2O has 1 and 6. Al2(SO4)3 has 1, 3 and 4. The bad input Water has 7, and Ca(OH2 with an open bracket has 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
