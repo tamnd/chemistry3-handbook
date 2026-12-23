@@ -6,8 +6,8 @@ from _o1_05r import COLD, COST, DEAR, formula, outward_share, page, ph
 from chb.figlib import FULL, figure
 
 H = 2.7
-SHOWN = {"F": (0.3, -0.28), "Br": (-0.32, 0.22), "Cl": (0.3, -0.22), "OCH3": (0.6, -0.12), "OH": (0.4, -0.18), "COOH": (0.0, -0.34),
-         "NH2": (-0.05, 0.32), "CH3": (0.18, -0.34), "CH(CH3)2": (0.0, -0.34), "CN": (-0.35, 0.2)}
+SHOWN = {"F": (-0.25, 0.22), "Br": (-0.32, 0.22), "Cl": (0.3, -0.22), "OCH3": (0.6, -0.12), "OH": (0.4, -0.18), "COOH": (0.0, -0.34),
+         "NH2": (-0.05, 0.32), "CH3": (0.18, -0.34), "CH(CH3)2": (0.0, -0.34), "CN": (0.38, -0.2)}
 assert round(100 * outward_share(COST["F"])) == 56 and round(100 * outward_share(COST["CH(CH3)2"])) == 98
 
 

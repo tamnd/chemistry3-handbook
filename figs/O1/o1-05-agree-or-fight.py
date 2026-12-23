@@ -5,8 +5,8 @@ from _o1_05r import GAUCHE, OUTWARD, UPRIGHT, draw_chair, page, words
 from chb.figlib import FULL, figure
 
 H = 3.3
-CHAIRS = (("trans", {1: {"up": "CH3"}, 2: {"down": "CH3"}}, 1), ("trans", {1: {"down": "CH3"}, 2: {"up": "CH3"}}, 4),
-          ("cis", {0: {"down": "CH3"}, 1: {"down": "CH3"}}, 3), ("cis", {0: {"up": "CH3"}, 1: {"up": "CH3"}}, 3))
+TRANS, CIS = {1: {"up": "CH3"}, 2: {"down": "CH3"}}, {0: {"down": "CH3"}, 1: {"down": "CH3"}}
+CHAIRS = (("trans", TRANS, 0, 1), ("trans", TRANS, 1, 4), ("cis", CIS, 0, 3), ("cis", CIS, 1, 3))    # a flip changes the high corners (0 or 1), never a side
 assert [round(n * GAUCHE, 1) for *_, n in CHAIRS] == [3.8, 15.2, 11.4, 11.4]
 
 
@@ -15,9 +15,9 @@ assert [round(n * GAUCHE, 1) for *_, n in CHAIRS] == [3.8, 15.2, 11.4, 11.4]
             "pairs, 15.2. cis: one outward and one upright in both chairs, three pairs, 11.4 each.")
 def agree(c):
     page(c, FULL, H)
-    for k, (name, groups, n) in enumerate(CHAIRS):
+    for k, (name, groups, high, n) in enumerate(CHAIRS):
         x, y = 4.2 + 6.0 * (k % 2), 6.35 - 4.2 * (k // 2)
-        draw_chair(c, (x, y), groups, 1.05, colors=(UPRIGHT, OUTWARD))
+        draw_chair(c, (x, y), groups, 1.05, high, colors=(UPRIGHT, OUTWARD))
         words(c, x, y - 1.7, (f"{n} gauche pair" + ("s" if n > 1 else "")) + rf": ${n * GAUCHE:.1f}$ kJ/mol")
         if k % 2 == 0:
             words(c, 0.9, y, rf"\textit{{{name}}}")

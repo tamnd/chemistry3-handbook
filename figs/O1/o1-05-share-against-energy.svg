@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o1-05-share-against-energy from figs/O1/o1-05-share-against-energy.py, function share_energy; fig:trn-share-energy -->
-<metadata id="m3-figure">{"name": "o1-05-share-against-energy", "source": "figs/O1/o1-05-share-against-energy.py", "function": "share_energy", "labels": ["fig:trn-share-energy"], "sha256": "e24622d00b18f387ff89b0a5ffe665c73201c4b7dfc2658a9dcce48c6229c02d", "kind": "graph", "alt": "A curve that starts at 50 percent for no cost, rises fast to 81 percent at 3.6 kilojoules per mole, and then slowly to 95 percent at 7.1 and 98 percent at 9.2. Ten groups are marked on it: F, CN, Br, Cl, OCH3, OH, COOH, NH2, CH3 and CH(CH3)2."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-share-against-energy", "source": "figs/O1/o1-05-share-against-energy.py", "function": "share_energy", "labels": ["fig:trn-share-energy"], "sha256": "2ef1b848967b190abb32cc368e96c50574e4c0b461874e8ef2cd4a806c0cbb46", "kind": "graph", "alt": "A curve that starts at 50 percent for no cost, rises fast to 81 percent at 3.6 kilojoules per mole, and then slowly to 95 percent at 7.1 and 98 percent at 9.2. Ten groups are marked on it: F, CN, Br, Cl, OCH3, OH, COOH, NH2, CH3 and CH(CH3)2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -313,7 +313,7 @@
 <use xlink:href="#glyph-1-16" x="258.811" y="177.925"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-21" x="71.988" y="147.031"/>
+<use xlink:href="#glyph-1-21" x="56.802" y="133.514"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-22" x="81.995" y="109.609"/>
@@ -376,7 +376,7 @@
 <use xlink:href="#glyph-2-1" x="342.129" y="42.717"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-23" x="52.729" y="131.906"/>
-<use xlink:href="#glyph-1-26" x="58.508" y="131.906"/>
+<use xlink:href="#glyph-1-23" x="72.892" y="142.709"/>
+<use xlink:href="#glyph-1-26" x="78.671" y="142.709"/>
 </g>
 </svg>

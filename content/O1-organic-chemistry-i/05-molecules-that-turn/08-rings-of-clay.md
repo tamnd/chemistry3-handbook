@@ -21,7 +21,7 @@ Take 45 minutes. You need modelling clay, toothpicks that are 6.5 cm long, two s
 - **No small child is in the room, and none under six years.** A small child can choke on a ball of clay or a piece of wood. Keep both away from animals too.
 - **Not for food:** the clay and these toothpicks do not go back to the kitchen. Wash your hands at the end.
 - **Throw away:** count the toothpicks at the end, and look for broken ones. Wrap them in paper before they go into the waste bin. Press the clay flat and look for bits of wood before you keep it.
-- **If something goes wrong:** wash a small wound with water and cover it. If a piece of wood stays in the skin, or if something hits an eye, let a doctor look at it. If somebody cannot breathe, call the emergency number at once. Write the number of your country here before you start: ______.
+- **If something goes wrong:** wash a small wound with water and cover it. If a piece of wood stays in the skin, or if something hits an eye, let a doctor look at it. If a point has gone into an eye, do not rub it and do not pull it out, and call the emergency number at once [@nhseye2026]. If somebody cannot breathe, call the emergency number at once. Write the number of your country here before you start: ______.
 
 :::
 
@@ -33,7 +33,7 @@ Take 45 minutes. You need modelling clay, toothpicks that are 6.5 cm long, two s
 4. **Go round.** Put ball 3 on the corner of the template and add ball 4, so that the chain turns to the same side as before. All balls lie on the table. Measure from 1 to 4. Do the same with ball 5, and measure from 1 to 5.
 5. **The sixth.** Look where ball 6 would have to go, and mark this place on the paper with a circle. Measure from the middle of ball 1 to the middle of the circle. Leave the ball away.
 6. **The chair.** Take the chain apart. On the second sheet draw a triangle with sides of 9.8 cm. Put the balls 1, 3 and 5 on its corners. Ball 2 stands between 1 and 3, a little outside the triangle, and on top of a support. So its middle is 2.0 cm higher than theirs. Join it to both with toothpicks. Do the same with ball 4 between 3 and 5, and then take the supports away.
-7. **Close it.** Hold ball 6 between 5 and 1, as high as 2 and 4. Is it 6.0 cm away from both? Then the last two toothpicks go in without any force.
+7. **Close it.** Hold ball 6 between 5 and 1, as high as 2 and 4. Your fingers hold it at its sides, where no toothpick can come out. Is it 6.0 cm away from both? Then the last two toothpicks go in without any force.
 8. **Measure the chair.** Check two of its angles with the protractor. Measure from 1 to 4, from 2 to 5 and from 3 to 6.
 
 | What you measure | Ends apart, cm | What a bond needs, cm |

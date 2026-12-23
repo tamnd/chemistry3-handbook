@@ -59,7 +59,7 @@ $$ \mathrm{e}^{\frac{\qty{7.3}{kJ/mol}}{\const[4]{R} \times \qty{172}{K}}} = 165
 Twenty molecules of methylcyclohexane at one moment. A dot is the methyl group.
 :::
 
-Now you can answer the question from the start of the chapter. The methyl group stands upright for 5 percent of the time. The ring flips a hundred thousand times a second, but it does not stay equally long in the two chairs. It leaves the bad one 19 times faster. "Half and half" is a natural guess, because each flip has a partner that goes back. But the number of flips in each direction says nothing about the time between them.
+Now you can answer the question from the start of the chapter. The methyl group stands upright for 5 percent of the time. A ring of this kind flips many thousand times a second, but it does not stay equally long in the two chairs. It leaves the bad one 19 times faster. "Half and half" is a natural guess, because each flip has a partner that goes back. But the number of flips in each direction says nothing about the time between them.
 
 ## A price for every group {#sec:trn-a-values}
 

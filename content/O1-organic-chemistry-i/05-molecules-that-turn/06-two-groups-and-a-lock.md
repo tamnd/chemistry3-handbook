@@ -42,7 +42,7 @@ The group C(CH₃)₃, *tert*-butyl, costs 20.5 kJ/mol in the upright place. Suc
 *tert*-Butylcyclohexane. The large group holds the ring in the chair where it is outward.
 :::
 
-People often say that the group "locks" the ring. This is a practical word and not an exact one. The ring still flips. It only falls back at once, before anything else can happen. For a chemist this is a useful tool: he can see how a group behaves that is always upright, because *tert*-butyl on another corner keeps it there.
+People often say that the group "locks" the ring. This is a practical word and not an exact one. The ring still flips. It only falls back at once, before anything else can happen. This is a useful tool. It shows how a group behaves that is always upright, because *tert*-butyl on another corner keeps it there.
 
 What happens if two such groups must fight? In *cis*-1,4-di-*tert*-butylcyclohexane one of them would have to be upright in each chair. The molecule finds a way out: it leaves the chair. At about −150 °C its twist form lies 0.5 kJ/mol below the chair [@wikipediacyclohexaneconformation2026]. No rule says that a ring of six must be a chair. The lowest energy decides, and the chair is usually the lowest.
 

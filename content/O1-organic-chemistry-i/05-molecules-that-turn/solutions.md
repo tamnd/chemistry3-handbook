@@ -21,7 +21,7 @@ title: Answers
 ::: answer chk:trn-shares
 1. One half each, at every temperature.
 2. A is 2.8 kJ/mol and B is 3.8 kJ/mol. A larger distance gives more anti.
-3. He forgot that there are two gauche forms. $1/(1 + 0.216)$ is 0.82, and the right sum has $2 \times 0.216$.
+3. The sum forgets that there are two gauche forms. $1/(1 + 0.216)$ is 0.82, and the right sum has $2 \times 0.216$.
 4. Your words. They should say that the molecules turn again before anybody can sort them.
 :::
 
@@ -90,7 +90,7 @@ Three, at 60°, 180° and 300°, with 28, 63 and 8 percent. The way over 120° i
 ## Two ideas at once
 
 ::: answer exr:trn-methylbutane
-Eclipsed 20.8, 20.8 and 17.8, staggered 7.6, 3.8 and 3.8 kJ/mol. The shares are 10, 45 and 45 percent.
+Eclipsed 20.8, 20.8 and 17.8 (17.7 with the rounded prices), staggered 7.6, 3.8 and 3.8 kJ/mol. The shares are 10, 45 and 45 percent.
 :::
 
 ::: solution exr:trn-methylbutane

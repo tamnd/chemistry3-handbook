@@ -51,7 +51,7 @@ Left, what the flat rings foretell. Right, how the ring of six gets away from it
 
 Nature says no. Cyclohexane is *better* than cyclopentane, and rings of seven and eight are not bad either. The fault is in the word "flat". Hermann Sachse, an assistant in Berlin, saw in 1890 that a ring of six can have 109.5° at each corner if it leaves the plane. He sent folded paper models with his idea, and he died in 1893, when few had understood it. In 1918 Ernst Mohr took it up again, with the pattern of carbon atoms in diamond in front of him [@wikipediacyclohexaneconformation2026].
 
-Three carbon atoms always lie in one plane, for three points do. All larger rings can fold, and all of them do.
+Three carbon atoms always lie in one plane, for three points do. All larger rings with single bonds only can fold, and all of them do.
 
 ## Two bills, and one that you know already {#sec:trn-two-bills}
 

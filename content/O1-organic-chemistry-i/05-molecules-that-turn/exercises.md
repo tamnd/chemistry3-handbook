@@ -127,7 +127,7 @@ A medicine fits into a pocket of a protein only when a methyl group on its ring 
 
 1. Which share of the free molecules has the right shape? Take 7.1 kJ/mol.
 2. The protein takes only molecules with this shape. By which factor does it need more of the medicine than if all molecules had the right shape?
-3. A chemist adds a second methyl group on the corner next to the first, so that the chair with the first group upright becomes one of two equal chairs. Which isomer must he make? What is the factor now?
+3. A chemist adds a second methyl group on the corner next to the first, so that the chair with the first group upright becomes one of two equal chairs. Which isomer is this? What is the factor now?
 4. The mean shape of the free molecule says "outward". Why is it wrong to conclude that the medicine cannot bind?
 :::
 
