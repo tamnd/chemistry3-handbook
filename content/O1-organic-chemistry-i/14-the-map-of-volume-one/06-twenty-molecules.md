@@ -46,7 +46,13 @@ Cards 16 to 20. Card 19 has the working end of vitamin E, without its long chain
 
 ## Compare
 
-Look here only after you have written your five lines. The products are drawn in @fig:map-answers-one and @fig:map-answers-two. The table says which gate decides, and where the matter stands in this volume.
+Look here only after you have written your five lines, and do not look at everything at once. In @fig:map-one-card the answer to one card has three strips. Cover them with your hand and open them one by one: first the gate, then the product, then the reason. If the gate is not yours, draw your product once more before you open the second strip.
+
+::: figure fig:map-one-card {fig=o1-14-card-shuffler width=1 interactive=card-shuffler}
+One card of the twenty, with its answer in three strips.
+:::
+
+The products are drawn in @fig:map-answers-one and @fig:map-answers-two. The table says which gate decides, and where the matter stands in this volume.
 
 ::: figure fig:map-answers-one {fig=o1-14-answer-pictures-one-to-ten width=1}
 The products of cards 1 to 10. Both hands come in equal parts on card 1 for the first chloride, on card 8, on card 9 from (*Z*), and on card 10.

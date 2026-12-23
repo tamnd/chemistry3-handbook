@@ -30,7 +30,7 @@ Mỗi phân tử chỉ có một đuôi, dù nó có nhiều nhóm chức. Các 
 
 ## Mười hai nhóm mà bạn sẽ gặp {#sec:grp-wall}
 
-Các nhà hoá học có tên cho nhiều nhóm chức hơn hẳn số mà một gian bếp cần đến. Với tên của thức ăn, hương liệu và thuốc, một tá nhóm là đi được khá xa, và @fig:grp-wall có đủ mười hai. Chữ R không phải là một nguyên tố. Nó thay cho phần còn lại của phân tử, dù phần ấy là gì.
+Các nhà hoá học có tên cho nhiều nhóm chức hơn hẳn số mà một gian bếp cần đến. Với tên của thức ăn, hương liệu và thuốc, một tá nhóm là đủ cho rất nhiều trường hợp, và @fig:grp-wall có đủ mười hai. Chữ R không phải là một nguyên tố. Nó thay cho phần còn lại của phân tử, dù phần ấy là gì.
 
 ::: figure fig:grp-wall {fig=f4-09-group-wall width=1}
 Mười hai nhóm chức, mỗi nhóm có đuôi của nó và một thứ mà bạn có thể gặp nó. Ether và halogen không bao giờ làm đuôi. Chúng chỉ có tiền tố.
@@ -54,7 +54,7 @@ Acid của giấm có hai tên. *Ethanoic acid* là tên hệ thống, dựng l�
 
 ## Không nguyên tử nào tính hai lần {#sec:grp-circle}
 
-Aspirin có một vòng và bốn nguyên tử oxygen. Vậy có bao nhiêu nhóm chức? @fig:grp-circle đưa ra hai câu trả lời, và câu nào cũng cãi được trong chừng mười giây.
+Aspirin có một vòng và bốn nguyên tử oxygen. Vậy có bao nhiêu nhóm chức? @fig:grp-circle đưa ra hai câu trả lời, và trong chừng mười giây đầu, câu nào nghe cũng có lí.
 
 ::: figure fig:grp-circle {fig=f4-09-circle-the-groups width=1 interactive=group-finder}
 Aspirin vẽ hai lần. Bên trái có hai nhóm chức. Bên phải, có người thấy bốn nhóm, và cả bốn đều là lỗi.

@@ -20,19 +20,19 @@ readout:
 say:
   frozen:
     en: "No gas is left. Iodine was solid all the way down."
-    vi: "Không còn chất khí nào. Iod đã ở thể rắn suốt từ trước đến giờ."
+    vi: "Không còn chất khí nào. Iodine vẫn ở thể rắn suốt từ đầu."
   cold:
     en: "Cold. The lighter halogens at the left stay gases longest."
     vi: "Lạnh. Các halogen nhẹ hơn ở bên trái giữ thể khí lâu nhất."
   three:
     en: "Cold, and still three states: fluorine is a gas, chlorine a liquid, bromine and iodine are solids. This holds from minus 101 to minus 34 °C."
-    vi: "Lạnh mà vẫn có ba trạng thái: fluor là khí, chlor là lỏng, brom và iod là rắn. Điều này đúng từ âm 101 đến âm 34 °C."
+    vi: "Lạnh mà vẫn có ba thể: fluorine là khí, chlorine là lỏng, bromine và iodine là rắn. Điều này đúng từ âm 101 đến âm 34 °C."
   room:
     en: "Two gases, a liquid and a solid: one family in three states. This holds from minus 7 to 59 °C."
-    vi: "Hai chất khí, một chất lỏng và một chất rắn: một họ nguyên tố ở ba trạng thái. Điều này đúng từ âm 7 đến 59 °C."
+    vi: "Hai chất khí, một chất lỏng và một chất rắn: một gia đình ở ba thể. Điều này đúng từ âm 7 đến 59 °C."
   warm:
     en: "Bromine boils at 59 °C. Iodine still holds out."
-    vi: "Brom sôi ở 59 °C. Iod vẫn còn trụ được."
+    vi: "Bromine sôi ở 59 °C. Iodine vẫn còn trụ được."
   hot:
     en: "All four are gases. The order in which they boil is the order in the column."
     vi: "Cả bốn đều là chất khí. Thứ tự sôi chính là thứ tự trong cột."
