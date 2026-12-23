@@ -62,7 +62,7 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và mục giải thích từ
 | Hồi lưu (reflux) | Đun sôi ở dưới một cái ống lạnh, và chất lỏng từ ống ấy chảy trở lại | @sec:bat-cold-tube |
 | Hỗn hợp eutectic (eutectic) | Hỗn hợp nóng chảy hết cùng một lúc, ở nhiệt độ thấp nhất trong các hỗn hợp cùng loại | @sec:mel-first-drop |
 
-## K đến M
+## K đến P
 
 | Từ | Nghĩa của nó | Đọc ở |
 | ---------------- | ------------------------------------------ | -------- |
@@ -79,11 +79,6 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và mục giải thích từ
 | Mép trước (front) | Mép trên của phần đã ướt trên một dải giấy hoặc một bản mỏng | @sec:tlc-water-climbs |
 | Môi trường khí trơ (inert atmosphere) | Chất khí ở quanh một chất mà không phản ứng với chất ấy | @sec:air-inert |
 | Mối nguy hiểm (hazard) | Thứ có thể gây hại | @sec:rsk-two-questions |
-
-## N đến P
-
-| Từ | Nghĩa của nó | Đọc ở |
-| ---------------- | ------------------------------------------ | -------- |
 | Nhũ tương (emulsion) | Những giọt nhỏ của một chất lỏng nằm trong một chất lỏng khác mà nó không tan vào | @sec:dis-emulsion |
 | Nước cái (mother liquor) | Chất lỏng mà các tinh thể đã lớn lên trong đó | @sec:cry-choosy |
 | Ống sinh hàn (condenser) | Ống được làm lạnh, trong đó hơi trở lại thành chất lỏng | @sec:bat-cold-tube |
