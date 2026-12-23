@@ -35,7 +35,7 @@ Now a sum without a balanced equation. In a laboratory, iron(II) is titrated wit
 Three titrations in one line each. The factor is one number of electrons over the other. The balanced equation under each line has the same factor in it.
 :::
 
-The full equation still has its use. It tells you that permanganate needs eight $\ce{H+}$ for each ion, so without acid the reaction goes another way and the number is not five. The account holds for the products that really form, and somebody has to know them.
+The full equation still has its use. It tells you that permanganate needs eight $\ce{H+}$ for each ion, so without acid the reaction goes another way and the number is not five. The account holds for the products that do form, and somebody has to know them.
 
 ## Through many hands {#sec:rdx-many-hands}
 

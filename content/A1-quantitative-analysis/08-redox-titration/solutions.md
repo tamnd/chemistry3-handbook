@@ -91,14 +91,14 @@ The thiosulfate gave $5.60 \times 0.0100 = \qty{0.0560}{mmol}$ of electrons. A q
 ::: solution exr:rdx-two-curves
 @fig:rdx-two-curves-answer has the places where you read.
 
+::: figure fig:rdx-two-curves-answer {fig=a1-08-answer-two-curves width=1}
+The two curves with their marks. Half of the way shows the pair in the flask, and twice the way shows the pair in the burette.
+:::
+
 1. The middle of the steep part is at 20.0 mL for curve 1 and at 35.0 mL for curve 2.
 2. At half of this volume you find the pair of the flask, and at twice the volume the pair of the burette. Curve 1 has 0.77 V at 10 mL and 1.70 V at 40 mL, so Q was in the flask and S came from the burette. Curve 2 has 0.36 V at 17.5 mL and 0.77 V at 70 mL, so P was in the flask and Q in the burette. R does not appear.
 3. Curve 1. Its pairs are 0.93 V apart, and the jump is tall. The pairs of curve 2 are 0.41 V apart, and there is only a short steep piece.
 4. Q is a middleman by its place, as iodine is. In curve 1 its lower form gives electrons to S. In curve 2 its upper form takes electrons from P. If Q is iron, then iron(II) was in the first flask and iron(III) in the second burette.
-:::
-
-::: figure fig:rdx-two-curves-answer {fig=a1-08-answer-two-curves width=1}
-The two curves with their marks. Half of the way shows the pair in the flask, and twice the way shows the pair in the burette.
 :::
 
 ::: answer exr:rdx-half-a-millilitre

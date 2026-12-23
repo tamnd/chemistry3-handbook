@@ -27,7 +27,7 @@ $$ \ce{MnO2 + 3I- + 4H+ -> Mn^2+ + I3- + 2H2O} $$ {#eq:rdx-freed}
 
 **Blue, and clear.** Thiosulfate counts the iodine, as in @sec:rdx-starch.
 
-A chemist will stop you at the brown solid. Is it really $\ce{MnO2}$, with manganese at +4? Some books write $\ce{Mn(OH)3}$, with +3, and the matter is not settled [@wikipediawinklertest2026]. Now see how little it changes. At +3, four manganese atoms carry one electron each. At +4, two of them carry two each. The oxygen took four electrons both times. The account does not care who the porters are!
+A chemist will stop you at the brown solid. Is it $\ce{MnO2}$, with manganese at +4? Some books write $\ce{Mn(OH)3}$, with +3, and the matter is not settled [@wikipediawinklertest2026]. Now see how little it changes. At +3, four manganese atoms carry one electron each. At +4, two of them carry two each. The oxygen took four electrons both times. The account does not care who the porters are!
 
 ::: example ex:rdx-winkler (From a volume to a river)
 The iodine from 200 mL of river water takes 8.00 mL of thiosulfate with 0.0250 mol/L.

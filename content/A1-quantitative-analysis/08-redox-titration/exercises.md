@@ -74,7 +74,7 @@ In a drop from the flask of @ex:rdx-curve somebody counts, in thought, 96 iron(I
 
 1. *Symbols.* What is the potential?
 2. *Symbols.* At which volume was the drop taken?
-3. *Particles.* How many cerium(IV) ions are in the drop? Compute the ratio and say why you would have to draw a very large picture.
+3. *Particles.* How many cerium(IV) ions are in the drop? Compute the ratio and say why you would have to draw a picture far larger than this page.
 4. *What you see.* Ferroin is in the flask. Which colour does it have now?
 :::
 

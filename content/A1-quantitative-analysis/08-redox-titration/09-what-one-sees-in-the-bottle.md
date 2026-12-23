@@ -4,7 +4,7 @@ title: What One Sees in the Bottle
 
 **For a school or university laboratory only.** This page tells what the method of Winkler shows and what one sees. It leaves out the liquids and their amounts, the times and the steps, and it is not enough to do the work. Nobody has done this lab for the book. The readings are invented. The working instructions and the safety plan come from the laboratory.
 
-::: lab lab:rdx-oxygen-in-the-river (Oxygen in the river) {kind=supervised}
+::: lab lab:rdx-oxygen-in-the-river (Oxygen in the river) {kind=supervised data=oxygen-in-water}
 
 **What it shows.** Two bottles of clear water can differ in the thing that a fish lives from, and a titration makes the difference visible and gives it a number.
 
