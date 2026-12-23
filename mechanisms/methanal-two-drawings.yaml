@@ -1,0 +1,11 @@
+# Two drawings of one molecule, and not two states in time. One arrow: the second line of C=O goes to the oxygen atom.
+id: methanal-two-drawings
+name: two drawings of methanal
+states:
+  - smiles: "[H:1][C:2]([H:3])=[O:4]"
+    xy: {1: [-0.5, 0.866], 2: [0, 0], 3: [-0.5, -0.866], 4: [1, 0]}
+    arrows:
+      - {from: 2-4, to: 4}
+    then: "<->"
+  - smiles: "[H:1][C+:2]([H:3])[O-:4]"
+    xy: {1: [-0.5, 0.866], 2: [0, 0], 3: [-0.5, -0.866], 4: [1, 0]}
