@@ -22,7 +22,7 @@ Two peaks with $R_\mathrm{s}$ = 1, the second with a fifth of the height. The li
 
 Now look at your guess from the beginning of the chapter. The line is wrong on both sides. Behind it lies the last foot of the large peak, and the small one gets it as a present. In front of it lies the first foot of the small one, and this is lost to the large peak. Which of the two is larger?
 
-If both peaks are the same, the line stands in the middle, and the two gifts are equal. If the second one is smaller, the valley moves. It goes *towards* the small peak, because the large slope reaches further. So the line cuts more off the small one than the large one gives back. For the peaks of @fig:pks-valley-cut the small one gets 2.8 percent of its own area as a present, and it loses 7.2 percent. It ends with 95.5 percent.
+If both peaks are the same, the line stands in the middle, and the two gifts are equal. If the second one is smaller, the valley moves. It goes *towards* the small peak, because the large slope reaches further. So the line cuts more off the small one than the large one gives back. For the peaks of @fig:pks-valley-cut the small one gets 2.8 percent of its own area as a present, and it loses 7.2 percent. It ends with 95.5 percent. (Each number is rounded from more digits: 2.76, 7.23 and 95.53.)
 
 ::: figure fig:pks-who-gives {fig=f5-06-who-gives-to-whom width=1}
 The account of the small peak: what it gets, what it loses, and what is left.
