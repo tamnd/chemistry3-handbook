@@ -11,7 +11,7 @@ The masses are 30.0 and 48.0 g/mol, and we take one cross section of 0.35 nm² f
 
 The reduced mass is $\frac{30.0 \times 48.0}{78.0} = 18.5$ g/mol, so @eq:hit-relative-speed gives $\bar v_\mathrm{r} = 585$ m/s. All meetings together give
 $$ \sigma\bar v_\mathrm{r} = 0.35 \times 10^{-14}\ \mathrm{cm^2} \times 5.85 \times 10^{4}\ \mathrm{cm/s} = 2.0 \times 10^{-10}\ \mathrm{cm^3\,s^{-1}} $$
-for each pair. The threshold is $10.9 - 1.2 = 9.7$ kJ/mol, and the share is $\mathrm{e}^{-9.7/2.48} = 0.020$. So the model says $4.1 \times 10^{-12}\ \mathrm{cm^3}$ per molecule and second.
+for each pair. The threshold is $10.9 - 1.2 = 9.7$ kJ/mol, and the share is $\mathrm{e}^{-9.7/2.48} = 0.020$. So the model says $4.2 \times 10^{-12}\ \mathrm{cm^3}$ per molecule and second.
 
 Measured are $1.8 \times 10^{-14}$. The model is too fast, by a factor of 230.
 :::
@@ -35,7 +35,7 @@ Six meetings of nitrogen monoxide with ozone. Only the first one can lead to the
 Turn the pair and look along the way of the NO. From how many directions does the nitrogen see an end atom of ozone with nothing in between?
 :::
 
-But now be careful. Guess the number from the picture: about one half for the right end of NO, and perhaps a third for the good directions of ozone. That is 0.17, and measured is 0.004. So the picture explains a part of $P$, and not all of it. The two partners also have to turn, to bend and to give electrons to each other in the short time of a meeting. The steric factor collects *everything* that hard balls do not know. It is a repair factor with a nice name.
+But now be careful. Take the number from the picture. The right end of the NO comes first in about one half of the meetings. We turned a model of ozone into 400,000 directions at random, and in three of four an end atom was touched first. That gives 0.4, and measured is 0.004. So the picture explains a part of $P$, and not all of it. The two partners also have to turn, to bend and to give electrons to each other in the short time of a meeting. The steric factor collects *everything* that hard balls do not know. It is a repair factor with a nice name.
 
 ## Seven pairs {#sec:hit-seven}
 

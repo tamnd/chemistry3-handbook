@@ -11,7 +11,7 @@ Begin with a picture that is too simple. All molecules are hard balls with the d
 That is a tube. Its radius is $d$, and not $d/2$, because both balls have a size.
 
 ::: figure fig:hit-tube {fig=p4-07-tube-that-is-swept width=1}
-One molecule sweeps a tube. Whoever has the centre inside the tube is hit. A molecule that only reaches in with its edge is hit too, and one with its centre outside is missed.
+One molecule sweeps a tube. Whoever has the centre inside the tube is hit. One with its centre outside is missed, even if its edge reaches in.
 :::
 
 ::: definition def:hit-cross-section (The cross section of a meeting) {lean="none: a definition of an area in a model of hard balls"}

@@ -1,0 +1,48 @@
+# P4, chapter 7. Nitrogen monoxide flies with its nitrogen in front toward the middle of a molecule of ozone. The reader turns the ozone. The places
+# of the ozone are those of structures/ozone.yaml, from the middle of the three atoms. The length of NO, 115.077 pm, is the one of Huber and Herzberg
+# in the NIST Chemistry WebBook. Balls touch at 300 pm between the centres, about the sum of two sizes of atoms that do not bond; with 260 or
+# 220 the answer is nearly the same. The still picture is figs/P4/p4-07-turn-the-partner.py: turn 25 and tilt 20.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn the ozone, degrees", vi: "Xoay ozone, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt the ozone, degrees", vi: "Nghiêng ozone, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: end
+    label: {en: "From the middle to the touch of an end atom", vi: "Từ tâm đến chỗ chạm nguyên tử ở đầu"}
+    unit: "pm"
+    digits: 0
+  - key: mid
+    label: {en: "From the middle to the touch of the middle atom", vi: "Từ tâm đến chỗ chạm nguyên tử giữa"}
+    unit: "pm"
+    digits: 0
+say:
+  good:
+    en: "The nitrogen comes in and touches an end atom first. This is a good side."
+    vi: "Nitơ bay vào và chạm một nguyên tử ở đầu trước. Đây là phía tốt."
+  close:
+    en: "An end atom is touched first, but the middle atom is close behind it."
+    vi: "Một nguyên tử ở đầu bị chạm trước, nhưng nguyên tử giữa ở ngay sau nó."
+  bad:
+    en: "The middle atom stands in the way. From this side no new molecule forms at once."
+    vi: "Nguyên tử giữa chắn đường. Từ phía này không thể tạo ngay phân tử mới."
+# By hand at turn 0 and tilt 0: the end atom at (-1.0885, 0.2232, 0) gives the root of 9 - 0.0498, 2.9917, plus 1.0885 = 4.0802, and the middle atom
+# the root of 9 - 0.1994 = 2.9666.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {end: 408.0185438009819, mid: 296.6586885631365, say: good}
+  - in: {turn: 25, tilt: 20}
+    out: {end: 394.26221440289606, mid: 296.6586885631365, say: good}
+  - in: {turn: 90, tilt: 90}
+    out: {end: 278.66376711011424, mid: 296.6586885631365, say: bad}
+  - in: {turn: 180, tilt: 0}
+    out: {end: 408.0185438009819, mid: 296.6586885631365, say: good}
