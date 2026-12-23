@@ -1,0 +1,51 @@
+# P4, chapter 15. Two stories foretell the ratio of two waits: 1, or as many times as there is less peroxide. The bars are two standard
+# errors of the mean long. The still picture is figs/P4/p4-15-plan-the-run.py: 20 percent of the peroxide, a scatter of 10 percent, 4 pairs.
+inputs:
+  - key: keep
+    label: {en: "Peroxide of the thin glass (percent of the strong one)", vi: "Peroxide của cốc loãng (phần trăm của cốc đặc)"}
+    min: 10
+    max: 90
+    step: 5
+    start: 20
+  - key: s
+    label: {en: "Scatter of one time (percent)", vi: "Độ tản của một lần đo (phần trăm)"}
+    min: 2
+    max: 30
+    step: 1
+    start: 10
+  - key: n
+    label: {en: "Pairs of glasses", vi: "Số cặp cốc"}
+    min: 1
+    max: 12
+    step: 1
+    start: 4
+readout:
+  - key: ratio
+    label: {en: "Ratio, if the peroxide counts in full (else 1)", vi: "Tỉ số, nếu peroxide tính đủ (nếu không: 1)"}
+    digits: 2
+  - key: half
+    label: {en: "Each bar reaches up and down by the factor", vi: "Mỗi thanh vươn lên và xuống theo hệ số"}
+    digits: 2
+  - key: g
+    label: {en: "Gap over scatter, <var>g</var>", vi: "Khoảng cách trên độ tản, <var>g</var>"}
+    digits: 1
+say:
+  decides:
+    en: "This plan decides. Wherever the result falls, at least one story goes."
+    vi: "Kế hoạch này phân định được. Dù kết quả rơi vào đâu, ít nhất một câu chuyện phải bị loại."
+  perhaps:
+    en: "Perhaps. A result in the middle would leave both stories alive."
+    vi: "Có thể. Một kết quả ở giữa sẽ để cả hai câu chuyện cùng sống."
+  no:
+    en: "This plan decides nothing. Look for a wider gap before you mix more pairs."
+    vi: "Kế hoạch này không phân định được gì. Hãy tìm khoảng cách rộng hơn trước khi pha thêm cặp."
+# The numbers come from the formula of the chapter, computed in Python.
+checks:
+  - in: {keep: 20, s: 10, n: 4}
+    out: {ratio: 5.0, half: 1.151909910168909, g: 22.76088923561746, say: decides}
+  - in: {keep: 90, s: 10, n: 2}
+    out: {ratio: 1.1111111111111112, half: 1.2214027581601699, g: 1.0536051565782634, say: no}
+  - in: {keep: 50, s: 20, n: 1}
+    out: {ratio: 2.0, half: 1.7606541655241792, g: 2.4506453586713675, say: perhaps}
+  - in: {keep: 20, s: 20, n: 1}
+    out: {ratio: 5.0, half: 1.7606541655241792, g: 5.690222308904365, say: decides}
