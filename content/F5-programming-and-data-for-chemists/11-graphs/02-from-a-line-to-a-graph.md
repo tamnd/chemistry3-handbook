@@ -77,7 +77,7 @@ func join(m *Molecule, a, b, order int) {
 }
 ```
 
-The one who calls this function writes `join(&m, 1, 2, 1)`, and the sign `&` stands for "this very molecule". `append` puts the new row at the end of the list of bonds.
+The one who calls this function writes `join(&m, 1, 2, 1)`, and the sign `&` stands for "the molecule itself". `append` puts the new row at the end of the list of bonds.
 
 Now the card itself. `step` reads what stands at one place and gives the next place. Each `case` is one line of the card, and the last one, `default`, is the letter.
 

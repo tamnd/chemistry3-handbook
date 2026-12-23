@@ -85,7 +85,7 @@ whichever bonds you take away, and in whichever order.
 1. *A bond in a ring can go.* Take away a bond of a ring. Its two atoms are still held together the other way round the ring. So no new piece appears. One bond is gone, and the number of atoms is the same.
 2. *Do this until no ring is left.* Call the number of bonds that you took $R$. Now $E - R$ bonds are left, and still $P$ pieces.
 3. *Now each bond is needed.* Take any of the bonds that are left, between atoms $a$ and $b$. If $a$ and $b$ were still joined without it, there would be a second way from $a$ to $b$, and this way with the bond would be a ring. But there is no ring. So the piece falls into exactly two: what is joined to $a$, and what is joined to $b$.
-4. *Take them all away.* At the start there are $P$ pieces, and each bond adds exactly one. At the end each atom lies alone, and that makes $V$ pieces. So $V - P$ bonds were left.
+4. *Take them all away.* At the start there are $P$ pieces, and each bond adds exactly one. At the end no atom has a partner, and that makes $V$ pieces. So $V - P$ bonds were left.
 5. *Put 2 and 4 together.* $E - R = V - P$, and so $R = E - V + P$.
 
 No step asked which ring you opened first. The right side has only the numbers of the molecule from the start.

@@ -22,7 +22,7 @@ Compare the lists of the first two. In `CCO` the oxygen is atom 3. In `OCC` it i
 
 He can check it without trusting you. Each atom has a partner of the same element. Now take each bond of the first list: 1 and 2 are joined, and their partners 3 and 2 are joined, too. 2 and 3 are joined, and so are 2 and 1. No bond is left over on either side. That is a proof. Two molecular graphs are *the same* when there is such a list of partners.
 
-To check the list is easy. But how do you *find* it? One way always works: try them all. For three atoms there are $3 \times 2 \times 1 = 6$ lists. For ten there are 3,628,800, and that takes a computer a moment. Then it goes wrong very fast.
+To check the list is easy. But how do you *find* it? One way always works: try them all. For three atoms there are $3 \times 2 \times 1 = 6$ lists. For ten there are 3,628,800, and that takes a computer a moment. Then it goes wrong fast.
 
 ::: figure fig:gph-work-grows {fig=f5-11-work-grows width=0.95}
 The number of ways to pair the atoms of two molecules with $n$ atoms each. Each line of the scale on the left is a million million times the line below it.
