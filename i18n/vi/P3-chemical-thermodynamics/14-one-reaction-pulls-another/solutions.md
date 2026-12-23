@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:in-the-cell
 1. A và B. A tốn 10, và tổng là $10 - 31 = -21$ kJ/mol. B tốn 24, và tổng là −7. C tốn 43, và với một ATP thì tổng vẫn là +12. Hai ATP thì đủ, nếu cả hai được dùng trong cùng một quá trình.
-2. $Q_\mathrm{r}$ tăng về phía $K$, nên $\Delta G'$ của bước ATP tiến về không. Mỗi ATP trả ít hơn, đúng vào lúc tế bào có ít ATP hơn.
+2. $Q_\mathrm{r}$ tăng về phía $K$, nên $\Delta G'$ của bước ATP tiến về 0. Mỗi ATP trả ít hơn, đúng vào lúc tế bào có ít ATP hơn.
 3. Ví dụ: "Một enzyme trao tận tay nhóm phosphate của ATP cho phân tử đường, và phản ứng duy nhất này đi xuống dốc."
 :::
 
@@ -53,7 +53,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cou-coupled-or-not
-(a) Cây nến và cái đinh đều lấy oxygen từ cùng một khối không khí, nhưng không bên nào *tạo ra* thứ mà bên kia cần. Cây nến không giúp gì cho gỉ sắt. (b) Kẽm cho electron, sợi dây chuyển chúng đi, và các ion đồng nhận lấy. Mảnh giấy ướt cho ion đi qua, để điện tích không dồn lại ở đâu cả. (c) Ở đây chỉ có một phản ứng hoá học. Cái quạt đứng vào chỗ của một phản ứng thứ hai, phản ứng sẽ dùng hết $\ce{CO2}$. Với $Q_\mathrm{r} = p_{\ce{CO2}}/p^\circ$ dưới $K$ thì hòn đá cứ tiếp tục tách ra. (d) Bàn tay cho nhiệt, và ở 0 °C, nước đá chỉ cần có nhiệt, vì ở nhiệt độ này $\Delta G$ của sự nóng chảy bằng không. Không có chất nào đi từ đường glucose sang nước đá.
+(a) Cây nến và cái đinh đều lấy oxygen từ cùng một khối không khí, nhưng không bên nào *tạo ra* thứ mà bên kia cần. Cây nến không giúp gì cho gỉ sắt. (b) Kẽm cho electron, sợi dây chuyển chúng đi, và các ion đồng nhận lấy. Mảnh giấy ướt cho ion đi qua, để điện tích không dồn lại ở đâu cả. (c) Ở đây chỉ có một phản ứng hoá học. Cái quạt đứng vào chỗ của một phản ứng thứ hai, phản ứng sẽ dùng hết $\ce{CO2}$. Với $Q_\mathrm{r} = p_{\ce{CO2}}/p^\circ$ dưới $K$ thì hòn đá cứ tiếp tục tách ra. (d) Bàn tay cho nhiệt, và ở 0 °C, nước đá chỉ cần có nhiệt, vì ở nhiệt độ này $\Delta G$ của sự nóng chảy bằng 0. Không có chất nào đi từ đường glucose sang nước đá.
 :::
 
 ::: answer exr:cou-unknown-line

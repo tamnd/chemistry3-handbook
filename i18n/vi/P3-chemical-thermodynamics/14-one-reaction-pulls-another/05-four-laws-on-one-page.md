@@ -36,7 +36,7 @@ Tập này có bốn định luật. Đây là một câu cho mỗi định lu�
 | thứ không | Hai vật cùng cân bằng nhiệt với một vật thứ ba thì cân bằng nhiệt với nhau. | hai nhiệt độ trong một vật đang nằm yên |
 | thứ nhất | Năng lượng không tự sinh ra và không mất đi; nó đi qua đường biên dưới dạng nhiệt, công, hoặc cùng với vật chất. | một cái máy chạy mà không lấy gì vào |
 | thứ hai | Entropy của một vật cùng với môi trường của nó không bao giờ giảm. | một cốc nước lạnh sôi lên nhờ lấy nhiệt của căn phòng |
-| thứ ba | Entropy của một tinh thể hoàn hảo tiến về không khi nhiệt độ tiến về 0 K. | đi đến 0 K sau một số bước hữu hạn |
+| thứ ba | Entropy của một tinh thể hoàn hảo tiến về 0 khi nhiệt độ tiến về 0 K. | đi đến 0 K sau một số bước hữu hạn |
 
 Bạn có thể thấy cả bốn cùng làm việc trong một đường của bản đồ các oxide (@fig:cou-four-laws). Trục ở dưới là nhiệt độ, và có được một con số như thế là nhờ định luật thứ không. Đầu bên trái của đường nằm gần $\Delta H^\circ$, nhiệt của việc đốt kim loại. Ta được cộng và trừ những nhiệt như thế là nhờ định luật thứ nhất. *Độ dốc* là $-\Delta S^\circ$, và đường thấp hơn thì thắng: hai điều này đến từ định luật thứ hai. Còn giá trị của độ dốc thì được tìm ra chỉ từ các nhiệt dung, ở @ex:cou-slopes, và đó là món quà của định luật thứ ba.
 

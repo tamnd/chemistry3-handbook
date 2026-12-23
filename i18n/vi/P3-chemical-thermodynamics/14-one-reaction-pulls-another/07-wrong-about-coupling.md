@@ -23,7 +23,7 @@ Quả bom ấy còn sai một điều nữa. Một vụ nổ sẽ đưa năng l�
 ::: misconception mis:cou-atp-fixed (Một ATP có một lượng năng lượng cố định)
 *"Một ATP chứa 31 kJ/mol, vậy tế bào có thể đếm năng lượng của mình bằng ATP."*
 
-Con số 31 kJ/mol là cho 1 mol/L mỗi chất. Trong một tế bào, nó gần 50 hơn, trong một cơ bắp đang nghỉ thì hơn 60, và khi cân bằng thì nó bằng không, vẫn với phân tử ấy (@sec:cou-cell-price). Thứ có giá trị là toàn bộ trạng thái của tế bào, với các nồng độ ở xa cân bằng. Một hồ đầy nước sau con đập không có năng lượng ở trong nước. Năng lượng của nó nằm ở độ cao.
+Con số 31 kJ/mol là cho 1 mol/L mỗi chất. Trong một tế bào, nó gần 50 hơn, trong một cơ bắp đang nghỉ thì hơn 60, và khi cân bằng thì nó bằng 0, vẫn với phân tử ấy (@sec:cou-cell-price). Thứ có giá trị là toàn bộ trạng thái của tế bào, với các nồng độ ở xa cân bằng. Một hồ đầy nước sau con đập không có năng lượng ở trong nước. Năng lượng của nó nằm ở độ cao.
 :::
 
 ::: misconception mis:cou-large-means-fast ($\Delta G$ rất âm nghĩa là phản ứng nhanh)
