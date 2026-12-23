@@ -2,15 +2,15 @@
 title: Words
 ---
 
-Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word that schools in Viet Nam use. Where the cell is empty, we have not found a term yet that we can check in a source.
+Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. Most of them are the words of the schools in Viet Nam. A few are our own choice, such as *tia cathode* and *hạt alpha*, because we have not read a school book for them. Where the cell is empty, no word is fixed yet.
 
 ## What an atom is made of {#sec:s13-words-atom}
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
 | atom | the smallest piece of an element | @sec:smaller-than-an-atom | nguyên tử |
-| neutral | with as much plus as minus | @sec:ray-neutral | |
-| cathode ray | fast electrons in a tube with nearly no air | @sec:ray-shadow | |
+| neutral | with as much plus as minus | @sec:ray-neutral | trung hoà về điện |
+| cathode ray | fast electrons in a tube with nearly no air | @sec:ray-shadow | tia cathode |
 | electron | a light particle with one minus charge; it is in all atoms | @sec:ray-in-all-atoms | electron |
 | alpha particle | two protons and two neutrons together, often thrown out by a nucleus | @sec:foi-a-rock-that-shoots | hạt alpha |
 | atomic nucleus | the small heavy middle of the atom, with all its plus charge | @sec:foi-spread-or-one-place | hạt nhân nguyên tử |
@@ -25,14 +25,14 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | atomic mass unit, u | one twelfth of the mass of an atom of carbon-12 | @sec:iso-against-carbon | |
 | mass spectrum | a graph of how many ions came at each mass | @sec:iso-read-the-peaks | phổ khối lượng |
 | share of an isotope | how many of 100 atoms of an element are this isotope | @sec:iso-one-hundred | phần trăm số nguyên tử của đồng vị |
-| relative atomic mass | the mean mass of the atoms of an element, in u and written without a unit | @sec:iso-relative-atomic-mass | nguyên tử khối |
+| relative atomic mass | the mean mass of the atoms of an element, in u and written without a unit | @sec:iso-relative-atomic-mass | nguyên tử khối (trung bình) |
 
 ## Where the electrons are {#sec:s13-words-electrons}
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
-| wavelength, $\lambda$ | the distance from one crest of a wave to the next | @sec:fla-a-colour-has-a-length | |
-| line spectrum | light with only a few exact wavelengths | @sec:fla-rainbow-band-or-line | quang phổ phát xạ |
+| wavelength, $\lambda$ | the distance from one crest of a wave to the next | @sec:fla-a-colour-has-a-length | bước sóng |
+| line spectrum | light with only a few exact wavelengths | @sec:fla-rainbow-band-or-line | quang phổ vạch |
 | photon | the smallest packet of light of one colour | @sec:fla-light-comes-in-packets | photon |
 | electronvolt, eV | the energy that one electron gains from a push of one volt | @sec:fla-light-comes-in-packets | |
 | energy level, step | one of the energies that an atom can have | @sec:fla-up-first-then-down | mức năng lượng |
@@ -53,7 +53,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | period | a row of the table | @sec:men-rows-and-columns | chu kì |
 | group | a column of the table | @sec:men-rows-and-columns | nhóm |
 | X-rays | light with a wavelength near the size of an atom or below | @sec:mos-ten-strips | tia X |
-| frequency, $f$ | how many waves pass in one second | @sec:mos-from-a-line-to-a-number | |
+| frequency, $f$ | how many waves pass in one second | @sec:mos-from-a-line-to-a-number | tần số |
 | shielding | inner electrons take away a part of the pull of the nucleus | @sec:tre-ten-electrons-between | |
 | atomic radius | half the distance between two atoms of one element that are bound | @sec:tre-half-the-distance | bán kính nguyên tử |
 | electronegativity | how strongly an atom pulls the electrons that it shares with another atom | @sec:from-base-to-acid | độ âm điện |

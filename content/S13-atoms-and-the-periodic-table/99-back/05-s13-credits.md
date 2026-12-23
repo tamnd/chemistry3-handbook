@@ -37,10 +37,15 @@ Many of the measurements are more than a hundred years old, and you can compute 
 | :-------------------------- | :----------------------------------------------------- |
 | `S13/thomson-1897` | the bending of cathode rays in two ways [@thomson1897] |
 | `S13/geiger-marsden-1913` | flashes at many angles behind a thin metal [@geiger1913] |
+| `S13/five-flames` | not measured: made-up readings of five flames, for Chapter 5 |
 | `S13/mendeleev-1871` | eight forecasts, and what was found later [@mendeleev1897] |
 | `P1/moseley-1914` | X-rays of the elements [@moseley1914] |
 | `P1/moore-1958` | the energy to take off each electron [@moore1958] |
 | `S13/covalent-radii` | the radii of the atoms [@cordero2008] |
+| `S13/element-cards` | densities, melting and boiling points, for Chapters 8 to 11 and the milestone, most of them from [@robie1995]; the density of gallium from [@swanson1953] |
+| `F3/rayleigh-1894` | the weight of nitrogen from two origins, for Chapter 11 [@rayleigh1894] |
+| `F1/rutherford-1900` | the current of a radioactive gas that dies away, for Chapter 12 [@rutherford1900] |
+| `F1/rutherford-geiger-1910` | single alpha particles, counted one by one, for Chapter 12 [@rutherford1910] |
 
 No person has compared these files with the papers yet. The number of a cell can be wrong, and then we want to know it.
 

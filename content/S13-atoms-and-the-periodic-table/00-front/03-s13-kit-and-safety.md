@@ -12,9 +12,9 @@ Most of the book needs only paper and a pencil. @fig:s13-kit-matrix shows which 
 What the home labs need. The numbers on top are the chapters, and a large dot says that the lab of this chapter uses the thing. The column on the right is the amount for one time.
 :::
 
-The pharmacy shelf (safety glasses, gloves, iodine tincture 2 %, vitamin C) costs about 15 US dollars. The scale and the syringes cost about 25, the film and a cardboard box about 20, and clay and balloons up to 5. These are our estimates, and prices differ from place to place. All together it is about 60 dollars, and a class can share the scale and the film. The kitchen gives the rest: paper, a ruler, tape, open cups, a bowl, a towel, water, a coffee filter.
+The pharmacy shelf (safety glasses, gloves, iodine tincture 2 %, vitamin C) costs about 15 US dollars. The scale and the syringes cost about 25, the film and a cardboard box about 20, and clay and balloons up to 5. These are our estimates, and prices differ from place to place. All together it is 60 to 65 dollars, and a class can share the scale and the film. The kitchen gives the rest: paper, a ruler, tape, open cups, a bowl, a towel, water, a coffee filter.
 
-- **Dry beans:** two sorts of different size, 100 pieces in all. No kidney beans, because they are poisonous when raw. A person with an allergy to soy or to other beans does not touch them.
+- **Dry beans:** two sorts of different size, 100 pieces in all, which is about 50 g. No kidney beans, because they are poisonous when raw. A person with an allergy to soy or to other beans does not touch them.
 - **Gloves:** buy a kind without latex, for example nitrile, if anybody at the table may have an allergy to latex.
 - **Iodine tincture:** 2 % and no stronger. A person with an allergy to iodine does not do the lab of Chapter 11 and does not sit at its table.
 - **Clay:** some modelling clay has wheat in it. Read the pack if somebody has an allergy.
@@ -49,7 +49,7 @@ Each lab page says what to do with its things. In short:
 - **Into the sink, while the water runs:** the cups of Chapter 10. The cups of Chapter 11 also, after vitamin water has taken the last colour of the iodine away.
 - **Into the bin:** beans, balloons with all their pieces, the ball of damp paper, gloves. The cabbage goes to the food waste.
 - **Keep, out of the reach of small children:** the scale, the film, the syringes with "lab" on them, and the closed bottle of iodine tincture.
-- **Back into use:** the coins, after you have counted them. An old battery goes to a place that collects them, never into the bin.
+- **Back into use:** the coins, after you have counted them. An old battery goes to a place that collects them, never into the bin. Put tape over both sides of a button battery, and keep it where no child can reach it until then.
 
 ## If something goes wrong
 

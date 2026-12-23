@@ -10,6 +10,8 @@ Mendeleev did this in 1871 with masses, densities and formulas. You have one thi
 The place with the number 32 and its four neighbours: silicon above, tin below, gallium on the left and arsenic on the right. Each card has the relative atomic mass, the density in g/cm³, an oxide, a chloride and the shells. The tin is the white form and the arsenic the grey one.
 :::
 
+The densities come from a report of the U.S. Geological Survey of 1995, and that of gallium from a measurement of 1953. @sec:s13-credits names both.
+
 ## Round one: foretell {#sec:s13-foretell}
 
 Copy this table and fill it in. The last column is the one that Mendeleev could not fill.
@@ -24,12 +26,12 @@ Copy this table and fill it in. The last column is the one that Mendeleev could 
 A few hints, if you want them. Whoever does not want them turns the page now.
 
 - **You choose the neighbours.** Two or four, it is your forecast. Write down which ones *before* you compute. If you compute all the ways first and then take the one that you like best, it is not a forecast any more.
-- **The mean of two formulas is nothing.** Gallium makes $\ce{GaCl3}$ and arsenic makes $\ce{AsCl3}$, so left and right say "three" together. Ask above and below too, and then decide whom you believe.
+- **A mean of two formulas can mislead.** Gallium makes $\ce{GaCl3}$ and arsenic makes $\ce{AsCl3}$, so left and right say "three" together. Ask above and below too, and then decide whom you believe.
 - **Not each "why" is about electrons.** Which part of the atom has nearly all the mass? Which part decides what the atom binds to? For the density you need both: how heavy an atom is, and how much room it takes.
 
 ## Round two: ten by lot {#sec:s13-ten-by-lot}
 
-Leave the coin where it is. Cut 36 small pieces of paper, write the numbers 1 to 36 on them, and put them in a cup. No child under six years and no pet is in the room until all 36 pieces are in the bin.
+Leave the coin where it is. Cut 36 small pieces of paper, write the numbers 1 to 36 on them, and put them in a cup. No child under six years and no pet is in the room until all 36 pieces are in the bin and the coin is put away.
 
 Draw ten. For each number write the electron configuration, with no table that shows it. A table with only numbers and symbols is allowed. The way is in @sec:fill-the-house.
 

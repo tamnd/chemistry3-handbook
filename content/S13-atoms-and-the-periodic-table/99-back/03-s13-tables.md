@@ -10,7 +10,7 @@ Five tables to look things up. Each one names the place in the book where you le
 The first 36 elements. Each cell has the proton number, the symbol, the relative atomic mass and the electrons in each shell. The ten elements from scandium to zinc belong between calcium and gallium, and here they stand below. The masses are the short values of [@ciaaw2026].
 :::
 
-The next table has the electron configuration (@sec:roo-write-it-down), the price of the first electron [@moore1958] and the atomic radius [@cordero2008]. The price is the ionization energy of one atom of the gas (@sec:the-price-of-one-electron). The radius is half the distance to a neighbour that the atom is bound to (@sec:tre-half-the-distance), so the values of helium and neon are estimates. Chromium and copper are the two that do not follow the order of filling.
+The next table has the electron configuration (@sec:roo-write-it-down), the price of the first electron [@moore1958] and the atomic radius [@cordero2008]. The price is the ionization energy of one atom of the gas (@sec:the-price-of-one-electron). We turned the values of 1958 to eV with the factor of today, which makes them 0.03 percent larger. The radius is half the distance to a neighbour that the atom is bound to (@sec:tre-half-the-distance), so the values of helium and neon are estimates. Chromium and copper are the two that do not follow the order of filling.
 
 | $Z$ | Symbol | Element | Configuration | Price, eV | Radius, pm |
 | --: | :------- | :------------ | :------------------------------ | -------: | -------: |
@@ -23,7 +23,7 @@ The next table has the electron configuration (@sec:roo-write-it-down), the pric
 | 7 | N | nitrogen | $[\ce{He}]\,2\mathrm{s}^2\,2\mathrm{p}^3$ | 14.53 | 71 |
 | 8 | O | oxygen | $[\ce{He}]\,2\mathrm{s}^2\,2\mathrm{p}^4$ | 13.62 | 66 |
 | 9 | F | fluorine | $[\ce{He}]\,2\mathrm{s}^2\,2\mathrm{p}^5$ | 17.42 | 57 |
-| 10 | Ne | neon | $[\ce{He}]\,2\mathrm{s}^2\,2\mathrm{p}^6$ | 21.57 | 58 |
+| 10 | Ne | neon | $[\ce{He}]\,2\mathrm{s}^2\,2\mathrm{p}^6$ | 21.56 | 58 |
 | 11 | Na | sodium | $[\ce{Ne}]\,3\mathrm{s}^1$ | 5.14 | 166 |
 | 12 | Mg | magnesium | $[\ce{Ne}]\,3\mathrm{s}^2$ | 7.65 | 141 |
 | 13 | Al | aluminium | $[\ce{Ne}]\,3\mathrm{s}^2\,3\mathrm{p}^1$ | 5.99 | 121 |
@@ -41,7 +41,7 @@ The next table has the electron configuration (@sec:roo-write-it-down), the pric
 | 25 | Mn | manganese | $[\ce{Ar}]\,3\mathrm{d}^5\,4\mathrm{s}^2$ | 7.43 | 139 |
 | 26 | Fe | iron | $[\ce{Ar}]\,3\mathrm{d}^6\,4\mathrm{s}^2$ | 7.87 | 132 |
 | 27 | Co | cobalt | $[\ce{Ar}]\,3\mathrm{d}^7\,4\mathrm{s}^2$ | 7.86 | 126 |
-| 28 | Ni | nickel | $[\ce{Ar}]\,3\mathrm{d}^8\,4\mathrm{s}^2$ | 7.63 | 124 |
+| 28 | Ni | nickel | $[\ce{Ar}]\,3\mathrm{d}^8\,4\mathrm{s}^2$ | 7.64 | 124 |
 | 29 | Cu | copper | $[\ce{Ar}]\,3\mathrm{d}^{10}\,4\mathrm{s}^1$ | 7.73 | 132 |
 | 30 | Zn | zinc | $[\ce{Ar}]\,3\mathrm{d}^{10}\,4\mathrm{s}^2$ | 9.39 | 122 |
 | 31 | Ga | gallium | $[\ce{Ar}]\,3\mathrm{d}^{10}\,4\mathrm{s}^2\,4\mathrm{p}^1$ | 6.00 | 122 |

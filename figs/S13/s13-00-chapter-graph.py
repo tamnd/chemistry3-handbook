@@ -19,7 +19,7 @@ COLS = [7.6, 9.7, 11.9]
 
 @figure("s13-00-chapter-graph", size=(FULL, 3.2), aspect="auto", kind="map",
         alt="A list of the twelve chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1, 2, 3, "
-            "4 in a row, 5, 6, 7 in a row, 8, 9, 10, 11 in a row, and also 7 to 10 and 3 to 12. Three columns on the right mark three ways: the whole "
+            "4 in a row, 5, 6, 7 in a row, 8, 9, 10, 11 in a row, and also 3 to 9, 7 to 10 and 3 to 12. Three columns on the right mark three ways: the whole "
             "book, a short way with Chapters 2, 3 and 8 and a part of 6, and the table first with Chapters 3, 4 and 6 to 11.")
 def graph(c):
     for title, _ in PARTS:

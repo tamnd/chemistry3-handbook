@@ -21,7 +21,7 @@ TITLES = {1: "Smaller Than an Atom", 2: "The Shell That Came Back", 3: "The Numb
 assert [n for _, chs in PARTS for n in chs] == list(range(1, 13)) == sorted(TITLES)
 
 # docs/plan/volumes/S13.md, Section 3.1: what a chapter uses.
-USES = {2: [1], 3: [2], 4: [3], 6: [5], 7: [6], 9: [8], 10: [7, 9], 11: [10], 12: [3]}
+USES = {2: [1], 3: [2], 4: [3], 6: [5], 7: [6], 9: [3, 8], 10: [7, 9], 11: [10], 12: [3]}
 PATHS = [("whole book", set(range(1, 13))), ("in short", {2, 3, 8}), ("table first", {3, 4, 6, 7, 8, 9, 10, 11})]
 PART_OF = {"in short": {6}}                                          # Section 6.3 only
 LENT = {"in short": {1}, "table first": {2, 5}}                      # the text of the front matter names them

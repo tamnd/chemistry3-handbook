@@ -14,7 +14,7 @@ The twelve chapters. A line on the left joins a chapter to a later one that need
 
 - **The whole book:** Chapters 1 to 12, in this order. One chapter is about a week of school.
 - **In short**, for grade 7 or for a look back: Chapters 2, 3 and 8, and Section 6.3 on the shells. This way borrows the electron from Chapter 1. If the word is new to you, read the summary there.
-- **The table first:** Chapters 8 and 9, then 3, 4, 6, 7, 10 and 11. You meet the table as Mendeleev did, with no idea of an inside. The reason comes later. This way borrows the nucleus from Chapter 2 and the steps of energy from Chapter 5, and their two summaries are enough.
+- **The table first:** Chapters 8, 3, 4, 9, 6, 7, 10 and 11, in this order. You meet the table as Mendeleev did, with no idea of an inside. The reason comes later. Chapter 9 counts protons, so Chapter 3 stands before it. This way borrows the nucleus from Chapter 2 and the steps of energy from Chapter 5, and their two summaries are enough.
 
 ## How a chapter goes
 
@@ -22,7 +22,7 @@ The twelve chapters. A line on the left joins a chapter to a later one that need
 2. **The sections.** Each one is short and has one new idea. It ends with two or three questions to check yourself.
 3. **The labs.** One is for the hands or for scissors and paper. Another one uses numbers that somebody has measured.
 4. **The summary**, on one page, and your prediction again.
-5. **The problems**, with their solutions, and **the notes** on where the story comes from.
+5. **The problems**, and **the notes** on where the story comes from. The answers to the questions of the sections stand at the end of the chapter.
 
 ## Three views
 
@@ -46,7 +46,7 @@ A word in bold or in italics is new at that place. @sec:s13-words has all of the
 
 ## Problems
 
-The book has 192 problems, 15 to 18 in each chapter. The stars tell you how long the way is. ★ needs one idea of the chapter, and ★★ joins two. ★★★ may take an evening. The solutions stand at the end of each chapter. If your last digit differs from ours, that may be rounding on the way.
+The book has 192 problems, 15 to 18 in each chapter. The stars tell you how long the way is. ★ needs one idea of the chapter, and ★★ joins two. ★★★ may take an evening. The solutions have an appendix of their own at the end of the book. If your last digit differs from ours, that may be rounding on the way.
 
 ## Labs and moving pictures
 
