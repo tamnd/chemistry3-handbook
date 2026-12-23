@@ -9,4 +9,4 @@ accessed: 2026-12-23
 open: true
 note: "Last changed on 25 September 2022, licence CC BY-SA 4.0. The E2 step, its shape, and the factor 6.7 for 2-bromopropane with heavy hydrogen and sodium ethoxide. The page says that (2S,3R)-2-bromo-2,3-diphenylbutane gives the Z alkene. Our own drawing and a program for hands both give E."
 uses:
-  - "O1/09: The factor of the heavy hydrogen."
+  O1/09: The factor of the heavy hydrogen.
