@@ -6,7 +6,7 @@ title: A Lemon on the Scale
 
 How much acid is in the juice of your lemon? You have no burette, no sodium hydroxide and no phenolphthalein. You do not need them. You have a scale, an honest comparison and a cabbage.
 
-The plan has two ideas. First: the titrant is *weighed*. It stands on the scale with its spoon, and what is missing from the cup was used. Second: you do not know how much water is in the washing soda from the shop, and you do not know at which pH your eye will stop. So you titrate a known acid in the same way and to the same colour, and you divide.
+The plan has two ideas. First: the titrant is *weighed*. It stands on the scale with its spoon, and what is missing from the cup was used. Second: you do not know how much water is in the washing soda from the shop, and you do not know at which pH your eye will stop. So you titrate a known acid in the same way and to the same colour, and you divide. @fig:abt-lab-setup shows the table.
 
 ::: figure fig:abt-lab-setup {fig=a1-05-lab-lemon-setup width=1}
 The two solutions, the cup on the scale and the row of six cups in front of white paper. The colours are drawn after real ones.
@@ -16,7 +16,7 @@ Write your prediction down first. A litre of lemon juice has as much acid as ___
 
 ::: lab lab:abt-lemon-by-weight (A lemon on the scale) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 50 g, warm-water 125 mL, fruit 200 g, citric-acid 5 g 5 %, washing-soda 7.5 g 5 %, water, coffee-filter 2 piece, gloves 4 pieces, safety-glasses 2 pieces"}
 
-Take two hours. An adult is there the whole time. You need a scale that shows 0.01 g and carries 200 g. You also need eleven clear, light plastic cups that hold at least 250 mL: six for the row, four for the liquids, and one for later. A cup of glass is too heavy for the scale once it is full. A small light cup for the scale, plastic spoons, white paper, a tray and a clock make the set complete.
+Take two hours. An adult is there the whole time. You need a scale that shows 0.01 g and carries 200 g. You also need thirteen clear, light plastic cups that hold at least 250 mL: six for the row, six for the liquids, and one for later. A cup of glass is too heavy for the scale once it is full. A small light cup for the scale, plastic spoons, white paper, a tray and a clock make the set complete.
 
 ::: safety {ghs=GHS07}
 
@@ -24,26 +24,27 @@ Read this first. The pictogram is the exclamation mark. It stands for two powder
 
 - **The right packets:** the label of the washing soda says "sodium carbonate" and nothing else. Caustic soda is another substance, sodium hydroxide. It burns the skin and the eyes, so it has no place here. Washing powder has no place here either. The label of the other packet says "citric acid" and nothing else. No other descaler takes its place.
 - **Wear:** everybody at the table, the adult too, wears safety glasses the whole time, and gloves from the first powder to the last rinse. The cabbage stains cloth.
-- **An adult** cuts the cabbage and the lemons, and pours the warm water. It is never hotter than 50 °C. No child under six years is in the room.
-- **Open cups:** the acid makes gas with the washing soda. Every cup is wide, holds at least 250 mL and stays open, because a closed vessel with gas can burst. Add the soda solution by the spoon and never all at once, because the foam can run over. Keep your face away from the top of the cup, because the bubbles throw small drops. Look at the colour from the side. The cups stand on a tray, which catches what runs over.
+- **An adult** cuts the cabbage and the lemons, and pours the warm water. It is never hotter than 50 °C. No child under six years and no animal is in the room.
+- **Dust:** the powders irritate the nose and the airways, too. Pour them slowly and low over the cup, so that no dust rises. A person with asthma does not weigh them.
+- **Open cups:** the acid makes gas with the washing soda. Every cup with acid in it is wide, holds at least 250 mL and stays open, because a closed vessel with gas can burst. Add the soda solution by the spoon and never all at once, because the foam can run over. Keep your face away from the top of the cup, because the bubbles throw small drops. Look at the colour from the side. The cups stand on a tray, which catches what runs over.
 - **Never mix with a cleaning product.** No bleach, no drain cleaner, no soap in any cup. You need the materials of the list and nothing else.
-- **Not for food.** Nobody eats, drinks or tastes anything at this table, not the lemon juice either. Every cup has a label, and none is a drinking glass or a bottle, because somebody could drink from it. The cups and the spoons do not go back to the kitchen.
+- **Not for food.** Nobody eats, drinks or tastes anything at this table, not the lemon juice either. Every cup has a label, and none is a drinking glass or a bottle, because somebody could drink from it. The cups and the spoons do not go back to the kitchen. Keep them with your lab things, or put them in the waste.
 - **The scale** runs on its battery and never on a cable, because it stands beside liquids. Some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it with a wet cloth, with the gloves on. Wet floors are slippery, so do it at once.
 - **Throw away:** one cup after another goes into the sink while the water runs. The rest of the citric acid and the rest of the soda foam when they meet, so rinse one away before the other. Do this on the same day, and leave no cup standing. Rinse the cups and the spoons apart from the dishes. Close both packets, and put them where no child can reach them. The cabbage and the lemons go to the food waste.
-- **In an eye:** lemon juice too. Rinse at once with running water, then take out contact lenses, and go on rinsing for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].
+- **In an eye:** lemon juice too. Rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **On the skin:** rinse with running water.
-- **Swallowed:** rinse the mouth, and call the poison centre [@poisoncontrolfirstaid2026].
+- **Swallowed:** rinse the mouth, and call the poison centre. Do not make the person throw up [@poisoncontrolfirstaid2026].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
 
 **The liquids.**
 
-1. The adult cuts 50 g of red cabbage into small pieces and pours 125 mL of warm water on it. Stir, wait for half an hour, and let the juice run through a coffee filter.
-2. Weigh 5.00 g of citric acid into a cup and fill up with tap water to 105.0 g of solution. Stir until it is clear. Write A on the cup. One gram of this solution has $5.00/105.0 = 0.0476$ g of acid.
-3. Dissolve 7.5 g of washing soda in 150 g of tap water in another cup. Write W on it. You do not need its exact strength.
-4. The adult squeezes two lemons. Let the juice run through a new coffee filter. Write L on the cup.
+1. No packet is open yet. The adult squeezes two lemons into a cup and cuts 50 g of red cabbage into small pieces. Then the knife, the board and the press are washed and put away, so that no kitchen tool stands near the powders.
+2. Let the lemon juice run through a coffee filter into a clean cup. Write L on it. The adult pours 125 mL of warm water on the cabbage in another cup. Stir, wait for half an hour, and let this juice run through a new coffee filter.
+3. Weigh 5.00 g of citric acid into a cup and fill up with tap water to 105.0 g of solution. Stir until it is clear. Write A on the cup. One gram of this solution has $5.00/105.0 = 0.0476$ g of acid.
+4. Dissolve 7.5 g of washing soda in 150 g of tap water in another cup. Write W on it. You do not need its exact strength.
 
 **The six cups.** Number them. Each gets 100 mL of tap water and 10 mL of cabbage juice.
 

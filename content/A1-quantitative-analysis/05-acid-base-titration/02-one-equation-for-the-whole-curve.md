@@ -2,13 +2,13 @@
 title: One Equation for the Whole Curve
 ---
 
-P2 used a different rule for each part of the curve: one for the weak acid at the start, one for the buffer, one for the weak base at the end, and one for what comes after. Four rules, and each has borders where it goes wrong. An instrument does not change its mind at a border. Is there one equation for all of it?
+P2 used a different rule for each part of the curve. There was one for the weak acid at the start and one for the buffer. There was one for the weak base at the end, and one for what comes after. These are four rules, and each has borders where it goes wrong. An instrument does not change its mind at a border. Is there one equation for all of it?
 
 ## Ask the question the other way round {#sec:abt-turn-round}
 
 Everybody asks: "I have added 20 mL. What is the pH?" This question is hard. For an acid with one proton you have to solve an equation of the third degree in $h$, and for citric acid it is the fifth. You can halve an interval until you have it, as in Chapter 4, but you have to do it again for each point.
 
-Now ask: "The pH is 5. How much was added?" Suddenly everything in the flask is known. At pH 5 the concentration $h$ of $\ce{H3O+}$ is $10^{-5}$ mol/L. The concentration of $\ce{OH-}$ is $10^{-9}$ mol/L. And the mean charge $\bar{z}$ of the acid is known, because it depends on the pH and on nothing else. Only the volume is left, and it comes out with one division.
+Now ask: "The pH is 5. How much was added?" Suddenly everything in the flask is known. At pH 5 the concentration $h$ of $\ce{H3O+}$ is $10^{-5}$ mol/L. The concentration of $\ce{OH-}$ is $10^{-9}$ mol/L. And the mean charge $\bar{z}$ of the acid is known, because it depends on the pH and on nothing else. Only the volume is left, and it comes out with one division (@fig:abt-turn-question).
 
 ::: figure fig:abt-turn-question {fig=a1-05-turn-the-question width=1}
 Two directions through the same equation. From the volume to the pH the way goes uphill, by halving. From the pH to the volume it is one division.
@@ -37,6 +37,8 @@ An acid with the concentration $c_0$ and the volume $V_0$ is titrated with a str
 
 $$ V = V_0\,\frac{\bar{z}\,c_0 - \Delta}{c_\mathrm{b} + \Delta}, \qquad \Delta = h - \frac{K_\mathrm{w}}{h} . $$ {#eq:abt-volume}
 :::
+
+@fig:abt-account shows the same balance as two pairs of columns.
 
 ::: figure fig:abt-account {fig=a1-05-account-with-sodium width=1}
 The account of the charges at pH 5 and at pH 10, in mmol/L. The titrant enters the book as sodium. At pH 5 the two free ions of the water are too small to be drawn.

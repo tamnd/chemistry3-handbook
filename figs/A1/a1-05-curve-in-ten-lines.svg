@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="216.07pt" viewBox="0 0 378.1 216.07">
 <!-- figure a1-05-curve-in-ten-lines from figs/A1/a1-05-curve-in-ten-lines.py, function ten; fig:abt-ten-lines -->
-<metadata id="m3-figure">{"name": "a1-05-curve-in-ten-lines", "source": "figs/A1/a1-05-curve-in-ten-lines.py", "function": "ten", "labels": ["fig:abt-ten-lines"], "sha256": "f58741396d3ad19313b7f1fe4af9553579e8911eeea6dacbd0b83d3c44065e15", "kind": "graph", "alt": "Four boxes in a column on the left: pH 5, then the surplus 0.00001 mol/L, then the mean charge 0.636, then the volume 15.90 mL. On the right the point for this row lies on the curve with ten other points from pH 3 to pH 12."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-curve-in-ten-lines", "source": "figs/A1/a1-05-curve-in-ten-lines.py", "function": "ten", "labels": ["fig:abt-ten-lines"], "sha256": "8a07e99dcf79015ce18ec2ba470387a3752a75b3efb6e9501e97e733d4f1a222", "kind": "graph", "alt": "Four boxes in a column on the left: pH 5, then the surplus 0.00001 mol/L, then the mean charge 0.636, then the volume 15.90 mL. On the right the point for this row lies on the curve with ten other points from pH 3 to pH 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -208,8 +208,8 @@
 <path fill="#1d4ed8" stroke-width="0.598" stroke="#ffffff" stroke-miterlimit="10" d="M 323.95 -75.57 C 323.95 -74.23 322.83 -73.14 321.45 -73.14 C 320.08 -73.14 318.96 -74.23 318.96 -75.57 C 318.96 -76.92 320.08 -78.01 321.45 -78.01 C 322.83 -78.01 323.95 -76.92 323.95 -75.57 Z M 323.95 -75.57 " transform="matrix(0.996, 0, 0, -0.996, -1.38, 2.545)"/>
 <path fill="#1d4ed8" stroke-width="0.598" stroke="#ffffff" stroke-miterlimit="10" d="M 326.78 -65.17 C 326.78 -63.82 325.67 -62.73 324.29 -62.73 C 322.91 -62.73 321.79 -63.82 321.79 -65.17 C 321.79 -66.52 322.91 -67.61 324.29 -67.61 C 325.67 -67.61 326.78 -66.52 326.78 -65.17 Z M 326.78 -65.17 " transform="matrix(0.996, 0, 0, -0.996, -1.38, 2.545)"/>
 <path fill="#1d4ed8" stroke-width="0.598" stroke="#ffffff" stroke-miterlimit="10" d="M 358.05 -54.77 C 358.05 -53.42 356.93 -52.33 355.56 -52.33 C 354.17 -52.33 353.06 -53.42 353.06 -54.77 C 353.06 -56.11 354.17 -57.2 355.56 -57.2 C 356.93 -57.2 358.05 -56.11 358.05 -54.77 Z M 358.05 -54.77 " transform="matrix(0.996, 0, 0, -0.996, -1.38, 2.545)"/>
-<path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 129.01 -171.47 L 257.43 -132.7 " transform="matrix(0.996, 0, 0, -0.996, -1.38, 2.545)"/>
-<path fill="#b45309" stroke-width="0.889" stroke="#b45309" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.953, -0.288, -0.288, -0.953, 252.959, 135.281)"/>
+<path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 129.01 -163.31 L 257.39 -132 " transform="matrix(0.996, 0, 0, -0.996, -1.38, 2.545)"/>
+<path fill="#b45309" stroke-width="0.889" stroke="#b45309" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.967, -0.236, -0.236, -0.967, 252.885, 134.472)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 166.4 -181.14 L 166.4 -178.16 " transform="matrix(0.996, 0, 0, -0.996, -1.38, 2.545)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 197.35 -181.14 L 197.35 -178.16 " transform="matrix(0.996, 0, 0, -0.996, -1.38, 2.545)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 228.3 -181.14 L 228.3 -178.16 " transform="matrix(0.996, 0, 0, -0.996, -1.38, 2.545)"/>

@@ -46,7 +46,7 @@ This is not a small difference. At the same pH the table needs up to 10 mL more.
 
 **The straight line.** Why should $x \cdot 10^{-\mathrm{pH}}$ give one? Near the end, the ratio of what is left to what is done is $(V_\mathrm{e} - x)/x$, and it is equal to $h/K_2$. So
 $$ x\,h = K_2\,(V_\mathrm{e} - x) . $$ {#eq:abt-gran}
-On the left is something that you can compute from a reading. On the right is a straight line that comes down to zero at $V_\mathrm{e}$, with the slope $-K_2$. Gunnar Gran, a Swedish chemist, made this trick well known [@wikipediagran2026].
+On the left is something that you can compute from a reading. On the right is a straight line that comes down to zero at $V_\mathrm{e}$, with the slope $-K_2$. Gunnar Gran, a Swedish chemist, made this trick well known [@wikipediagran2026]. @fig:abt-gran has the line for the points of 1955.
 
 ::: figure fig:abt-gran {fig=a1-05-lab-1955-gran width=1}
 The last eight points of the table as a straight line. It meets the axis at 50.2 mL, although the last reading is at 43.7 mL. Data: [@bower1955].

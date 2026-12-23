@@ -12,7 +12,7 @@ An indicator is an acid whose two forms have different colours (@eq:buf-indicato
 The two forms of phenolphthalein. On the left the colourless one, on the right the pink ion that has lost two protons.
 :::
 
-A dye does not change at a point. It changes over a window. Around its own $\mathrm{p}K_\mathrm{a}$ both forms are there, and the eye sees a mixture. We take the same three windows as in P2: methyl red from 4.2 to 6.2, bromothymol blue from 6.0 to 7.6, and phenolphthalein from 8.2 to 9.8. Tables differ by a few tenths, because the tables were made with eyes.
+A dye does not change at a point. It changes over a window. Around its own $\mathrm{p}K_\mathrm{a}$ both forms are there, and the eye sees a mixture. We take the same three windows as in P2: methyl red from 4.2 to 6.2, bromothymol blue from 6.0 to 7.6, and phenolphthalein from 8.2 to 9.8. Tables differ by a few tenths, because the tables were made with eyes. @fig:abt-window lays the three windows on two curves.
 
 ::: figure fig:abt-window {fig=a1-05-window-on-the-cliff width=1}
 Three windows on two curves. Follow each band from the left to the right, until it meets the curve. Where the curve is steep, the band is crossed within one drop.
@@ -30,6 +30,8 @@ Here the turned question pays. A window has two borders, each border is a pH, an
 | methyl red | 4.2 to 6.2 | 5.41 to 24.13 | 24.97 to 25.00 |
 | bromothymol blue | 6.0 to 7.6 | 23.65 to 24.96 | 25.00 to 25.00 |
 | phenolphthalein | 8.2 to 9.8 | 24.99 to 25.03 | 25.00 to 25.03 |
+
+@fig:abt-window-ml turns the third column into bars.
 
 ::: figure fig:abt-window-ml {fig=a1-05-window-to-millilitre width=1}
 The same windows as widths in millilitres, for ethanoic acid. The bar of phenolphthalein is so narrow that it is drawn as a line.
@@ -109,6 +111,8 @@ Six readings near the end, computed for the flask of @ex:abt-ethanoic:
 
 The slope is largest between 24.95 and 25.05 mL. That is two drops wide. The last column does better. It is positive at 24.95 mL and negative at 25.05 mL, so between them it is zero. Draw a straight line between the two numbers: it crosses zero at $24.95 + 0.10 \cdot 208/(208+207) = 25.00$ mL.
 :::
+
+@fig:abt-second-slope draws the three columns.
 
 ::: figure fig:abt-second-slope {fig=a1-05-slope-and-second-slope width=1}
 The curve, its slope and the slope of the slope. The third one crosses zero at the steepest place.

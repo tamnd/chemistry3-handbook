@@ -14,7 +14,7 @@ $$ \ce{CO2 + OH- -> HCO3-}, \qquad \ce{HCO3- + OH- -> CO3^2- + H2O} . $$ {#eq:ab
 
 The constants of the acid are $\mathrm{p}K_{\mathrm{a}1} = 6.35$ and $\mathrm{p}K_{\mathrm{a}2} = 10.33$ [@harveyacpka2026]. So at pH 8, where phenolphthalein begins to change, nearly all of the gas has taken its first hydroxide.
 
-How much air does it need to switch the pink off? In our flask, one drop too much means 5 µmol of $\ce{OH-}$. The air in a room holds about 400 to 1000 parts of $\ce{CO2}$ in a million. At 400, a litre of air has 17 µmol. So 0.3 L of air holds enough to use up the last drop. The first lasting pink is what counts, and "lasting" means about half a minute and not ten.
+How much air does it need to switch the pink off? In our flask, one drop too much means 5 µmol of $\ce{OH-}$. The air in a room holds about 400 to 1000 parts of $\ce{CO2}$ in a million. At 400, a litre of air has 17 µmol. So 0.3 L of air holds enough to use up the last drop. The first lasting pink is what counts, and "lasting" means about half a minute and not ten. @fig:abt-gas shows what the gas does.
 
 ::: figure fig:abt-gas {fig=a1-05-gas-stays-and-goes width=1}
 Two flasks after the same drop. On the left, dissolved carbon dioxide waits for the next hydroxide. On the right the gas was driven out, and the hydroxide meets only the analyte.
@@ -39,7 +39,7 @@ The bottle of the titrant has the same guest. Sodium hydroxide takes carbon diox
 
 ## A cliff that spreads out {#sec:abt-lost-gas}
 
-Now the trouble becomes larger, because the titrant itself brings the gas. In a kitchen there is no sodium hydroxide, and there should not be. But there is washing soda, sodium carbonate, and it is a base. With the acid of a lemon it fizzes:
+Now the trouble becomes larger, because the titrant itself brings the gas. A home lab has no sodium hydroxide, because it burns skin and eyes. It is in many drain cleaners, and they stay closed. But there is washing soda, sodium carbonate, and it is a base. With the acid of a lemon it fizzes:
 
 $$ \ce{2 C6H8O7 + 3 CO3^2- -> 2 C6H5O7^3- + 3 CO2 + 3 H2O} . $$ {#eq:abt-lemon}
 
@@ -51,7 +51,7 @@ A cup has 0.50 g of citric acid, $\ce{C6H8O7}$, with the molar mass 192.12 g/mol
 The amount of acid is $0.50/192.12 = 2.60$ mmol. It needs $1.5 \times 2.60 = 3.90$ mmol of carbonate, and this is $3.90 \times 10^{-3} \times 286.14 = 1.12$ g of crystals. If they are dissolved as 5 g in 100 g of water, it is $1.12 \times 105/5 = 23$ g of the solution.
 :::
 
-But where is the end? The colour follows the pH, and the pH now depends on how much gas has left. @fig:abt-lost-gas has the computed end for four cases. If all the gas leaves, there is a good cliff at pH 9. If only 1 mmol/L of the gas stays in the water, the cliff is a slope. Lemonade that has just stopped fizzing holds much more than that.
+But where is the end? The colour follows the pH, and the pH now depends on how much gas has left. @fig:abt-lost-gas has the computed end for four cases. If all the gas leaves, there is a good cliff at pH 9. If only 1 mmol/L of the gas stays in the water, the cliff is a slope. Lemonade that has stopped fizzing holds much more than that.
 
 ::: figure fig:abt-lost-gas {fig=a1-05-lost-carbon-dioxide width=1}
 The end of a lemon titration with washing soda, with different amounts of dissolved $\ce{CO2}$ held in the water. The first 90 percent look alike. Computed for 0.50 g of citric acid in 100 mL.
@@ -66,7 +66,7 @@ This is a general trick, and you will see it again in this volume: *when an erro
 The gas can also be a gift. Take a solution of sodium carbonate, 25.00 mL with 0.050 mol/L, and let hydrochloric acid with 0.100 mol/L run in, slowly enough that no bubble leaves. @fig:abt-carbonate-steps shows two cliffs. The first one, at 12.5 mL and pH 8.3, is low. There each carbonate ion has one proton. The second one, at 25.0 mL and pH 4.0, belongs to the second proton.
 
 ::: figure fig:abt-carbonate-steps {fig=a1-05-two-carbonate-steps width=1}
-Sodium carbonate with hydrochloric acid. Below the curve is the partner that is there. Computed with all the gas kept in the flask. If the gas is boiled out just before the second end, this cliff becomes much higher.
+Sodium carbonate with hydrochloric acid. Below the curve is the partner that is there. Computed with all the gas kept in the flask. If the gas is boiled out shortly before the second end, this cliff becomes much higher.
 :::
 
 The pH at the first step is nearly the mean of the two constants, $(6.35+10.33)/2 = 8.34$. The curve is not steep there. This is because the two constants are only four units apart. The next section comes back to that.
@@ -84,6 +84,8 @@ $$ n(\ce{CO3^2-}) = 5.00 \times 0.100 = 0.50 \text{ mmol}. $$
 
 So the sample had 1.50 mmol of hydroxide and 0.50 mmol of carbonate. The bottle has 0.060 mol/L and 0.020 mol/L. When it was new, it had $0.060 + 2 \times 0.020 = 0.100$ mol/L of hydroxide. Each litre has taken 0.020 mol of $\ce{CO2}$ from the room, and this is the whole gas of 1.2 cubic metres of air.
 :::
+
+@fig:abt-two-accounts shows who is counted by which dye.
 
 ::: figure fig:abt-two-accounts {fig=a1-05-two-dyes-two-answers width=1}
 The two dyes as two accounts. The first dye counts one proton for each particle, the second one counts all protons that they can take.

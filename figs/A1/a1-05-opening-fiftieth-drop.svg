@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-05-opening-fiftieth-drop from figs/A1/a1-05-opening-fiftieth-drop.py, function opening; fig:abt-opening -->
-<metadata id="m3-figure">{"name": "a1-05-opening-fiftieth-drop", "source": "figs/A1/a1-05-opening-fiftieth-drop.py", "function": "opening", "labels": ["fig:abt-opening"], "sha256": "aa12f589fdd04bc81741f126cbe8472d84b487871433e1989e9530643df022fa", "kind": "drawing", "alt": "Two pictures of the same flask under a burette. After drop 49 the liquid is red. One more drop falls, and after drop 50 the whole liquid is blue."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-opening-fiftieth-drop", "source": "figs/A1/a1-05-opening-fiftieth-drop.py", "function": "opening", "labels": ["fig:abt-opening"], "sha256": "de315c458e16a19eb48e914e30f18307c750c4e09388e4a52cf5a43f9b15d890", "kind": "drawing", "alt": "Two pictures of the same flask under a burette. After drop 49 the liquid is red. One more drop falls, and after drop 50 the whole liquid is blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

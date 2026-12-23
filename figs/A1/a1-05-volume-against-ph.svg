@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-05-volume-against-ph from figs/A1/a1-05-volume-against-ph.py, function sideways; fig:abt-sideways -->
-<metadata id="m3-figure">{"name": "a1-05-volume-against-ph", "source": "figs/A1/a1-05-volume-against-ph.py", "function": "sideways", "labels": ["fig:abt-sideways"], "sha256": "c2cd8697459983522a1eb762ff857fc588966977971b23b3142bd845e47d386d", "kind": "graph", "alt": "The volume of base from 0 to 35 mL against the pH from 2 to 13. The blue curve climbs from 0 to 25 mL between pH 3 and 7, is flat until pH 10, and then climbs steeply. A dashed green curve, 25 mL times the mean charge, lies on it up to pH 10 and then stays flat."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-volume-against-ph", "source": "figs/A1/a1-05-volume-against-ph.py", "function": "sideways", "labels": ["fig:abt-sideways"], "sha256": "3c85b6981d1a5a293d6c3774f00351f2f2c8b61f611f67993e51efa65118a0ce", "kind": "graph", "alt": "The volume of base from 0 to 35 mL against the pH from 2 to 13. The blue curve climbs from 0 to 25 mL between pH 3 and 7, is flat until pH 10, and then climbs steeply. A dashed green curve, 25 mL times the mean charge, lies on it up to pH 10 and then stays flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

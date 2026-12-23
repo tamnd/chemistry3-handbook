@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-05-choose-the-window from figs/A1/a1-05-choose-the-window.py, function choose; fig:abt-choose -->
-<metadata id="m3-figure">{"name": "a1-05-choose-the-window", "source": "figs/A1/a1-05-choose-the-window.py", "function": "choose", "labels": ["fig:abt-choose"], "sha256": "f9bbc16c398ab0dc89392a66c88ff42e4744a24b90e71037788a115ef14aa6e5", "kind": "graph", "alt": "The curve of ethanoic acid three times, each with a violet band two units high. With the middle at pH 5 the band is crossed in 19.95 mL, at pH 7 in 1.34 mL, and at pH 9 in 0.06 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-choose-the-window", "source": "figs/A1/a1-05-choose-the-window.py", "function": "choose", "labels": ["fig:abt-choose"], "sha256": "646dc44689c0bacdf81c7134e52fb208818a7bdad8ab37e90aa30322bd6a0d2e", "kind": "graph", "alt": "The curve of ethanoic acid three times, each with a violet band two units high. With the middle at pH 5 the band is crossed in 19.95 mL, at pH 7 in 1.34 mL, and at pH 9 in 0.06 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

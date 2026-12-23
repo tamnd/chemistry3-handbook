@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a1-05-check-which-indicator from figs/A1/a1-05-check-which-indicator.py, function which; fig:abt-check-which -->
-<metadata id="m3-figure">{"name": "a1-05-check-which-indicator", "source": "figs/A1/a1-05-check-which-indicator.py", "function": "which", "labels": ["fig:abt-check-which"], "sha256": "782b98a412f00e276c7dcbf3b6cad0b8fa35720844f968e68ae6b514df6caf09", "kind": "graph", "alt": "The falling curve of ammonia with hydrochloric acid, with its cliff at 25 mL between pH 7 and 3.5, and four violet bands: phenolphthalein 8.2 to 9.8, bromothymol blue 6.0 to 7.6, methyl red 4.2 to 6.2 and methyl orange 3.4 to 4.4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-check-which-indicator", "source": "figs/A1/a1-05-check-which-indicator.py", "function": "which", "labels": ["fig:abt-check-which"], "sha256": "bf0983b7b894c75b74dbd9c1e4fcd6cddebc4f96608fc72b82cb0f8a38808d1c", "kind": "graph", "alt": "The falling curve of ammonia with hydrochloric acid, with its cliff at 25 mL between pH 7 and 3.5, and four violet bands: phenolphthalein 8.2 to 9.8, bromothymol blue 6.0 to 7.6, methyl red 4.2 to 6.2 and methyl orange 3.4 to 4.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

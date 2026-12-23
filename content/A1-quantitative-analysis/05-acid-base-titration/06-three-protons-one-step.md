@@ -56,7 +56,7 @@ $$ \alpha_1 = \frac{1}{1 + 2\sqrt{K_2/K_1}} = \frac{1}{1 + 2 \cdot 10^{-d/2}} . 
 | 4.0 | 9600 | 98 % | carbonic acid |
 | 5.1 | 112,000 | 99.4 % | phosphoric acid |
 
-A share of 92 percent at a distance of 2.7 is where a small step begins to show, and Harvey gives a factor of 500 as the border [@harveyac92]. For a step that you can use for a measurement to 0.1 percent, it should be five units or more. You can slide the constants in @fig:abt-distance.
+A share of 92 percent at a distance of 2.7 is where a small step begins to show, and Harvey gives a factor of 500 as the border [@harveyac92]. To *show* is not enough for a measurement. With a distance of 5, as in phosphoric acid, the pH climbs by 1.1 units within ± 1 percent of the volume, but by only 0.14 units within ± 0.1 percent. So this step is good for a result to about 1 percent. The border for a meter and 0.1 percent was a height of about 0.4 units (@sec:abt-will-it-work), and this takes a distance of 6. An eye with a dye needs two units, and this takes a distance of 8. You can slide the constants in @fig:abt-distance.
 
 ::: figure fig:abt-distance {fig=a1-05-distance-of-constants interactive=distance-of-constants width=1}
 The curve of an acid with two protons. The first constant stays at 3, and the second one moves away. In print you see three distances. In the web edition you move it.

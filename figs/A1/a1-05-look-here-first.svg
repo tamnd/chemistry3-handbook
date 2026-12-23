@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure a1-05-look-here-first from figs/A1/a1-05-look-here-first.py, function look; fig:abt-look-here -->
-<metadata id="m3-figure">{"name": "a1-05-look-here-first", "source": "figs/A1/a1-05-look-here-first.py", "function": "look", "labels": ["fig:abt-look-here"], "sha256": "ad5d9a0bb9cf26197ad56a0724f0cf6078d9a01c8b82e1f5dd8703968edd563b", "kind": "graph", "alt": "Above, the seven verbs of an analysis with measure in colour. Below, a titration curve with a cliff at 25 mL. A violet arrow along the pH axis says that the height is a matter of the dye. An orange arrow along the volume axis says that the place is the result."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-look-here-first", "source": "figs/A1/a1-05-look-here-first.py", "function": "look", "labels": ["fig:abt-look-here"], "sha256": "e7bfa69e2a284d092ba1587392a205b9c3bfdc60194b7435319ecafe163f6a5f", "kind": "graph", "alt": "Above, the seven verbs of an analysis with measure in colour. Below, a titration curve with a cliff at 25 mL. A violet arrow along the pH axis says that the height is a matter of the dye. An orange arrow along the volume axis says that the place is the result."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

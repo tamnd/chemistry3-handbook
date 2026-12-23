@@ -67,7 +67,7 @@ The cliff for an acid of your choice. In print you see three pairs of strength a
 
 ## Will it work? {#sec:abt-will-it-work}
 
-How much height is enough? That depends on who looks. A pH meter that is read carefully can use a jump of 0.2 or 0.3. An eye with a dye needs more, because the colour of a dye takes nearly two units to go over from one side to the other (@sec:buf-which-dye). Many books use a simple border: $K_\mathrm{a}c'$ should be at least $10^{-8}$. What does this buy? The exact curve gives 0.42 units within ± 0.1 percent for this product, whether you reach it with a weak acid in much or with a stronger one in little. So the border is a border for a meter, or for a person who is content with ± 0.3 percent.
+How much height is enough? That depends on who looks. A pH meter that is read carefully can use a jump of 0.2 or 0.3. An eye with a dye needs more, because the colour of a dye takes nearly two units to go over from one side to the other (@sec:buf-which-dye). Many books use a simple border: $K_\mathrm{a}c'$ should be at least $10^{-8}$. What does this buy? The exact curve gives 0.42 units within ± 0.1 percent for this product, whether you reach it with a weak acid in much or with a stronger one in little. So the border is a border for a meter, or for a person who is content with ± 0.3 percent. @fig:abt-will-it-work has the whole map.
 
 ::: figure fig:abt-will-it-work {fig=a1-05-will-it-work width=1}
 Constant and concentration on one map, with the height of the cliff within ± 0.1 % as lines. The upper left corner works with a dye. Between the lines for 2 and for 0.4 you need a meter. In the grey part no titration in water will do.

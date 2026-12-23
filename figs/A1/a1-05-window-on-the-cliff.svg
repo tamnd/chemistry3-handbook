@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure a1-05-window-on-the-cliff from figs/A1/a1-05-window-on-the-cliff.py, function window; fig:abt-window -->
-<metadata id="m3-figure">{"name": "a1-05-window-on-the-cliff", "source": "figs/A1/a1-05-window-on-the-cliff.py", "function": "window", "labels": ["fig:abt-window"], "sha256": "9523eb4b5d3569585988439643bb85828849dbf82354ec25c090c2629d572427", "kind": "graph", "alt": "Two titration curves and three violet bands for methyl red, bromothymol blue and phenolphthalein. The curve of hydrochloric acid crosses all three bands in its cliff. The curve of ethanoic acid runs flat through the band of methyl red and crosses only the band of phenolphthalein in its cliff."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-window-on-the-cliff", "source": "figs/A1/a1-05-window-on-the-cliff.py", "function": "window", "labels": ["fig:abt-window"], "sha256": "87e02048b2c743ebcb88e93210318749f344b4a2f93d89ba5b224276b5b70d57", "kind": "graph", "alt": "Two titration curves and three violet bands for methyl red, bromothymol blue and phenolphthalein. The curve of hydrochloric acid crosses all three bands in its cliff. The curve of ethanoic acid runs flat through the band of methyl red and crosses only the band of phenolphthalein in its cliff."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

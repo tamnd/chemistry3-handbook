@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a1-05-each-drop-the-same-work from figs/A1/a1-05-each-drop-the-same-work.py, function work; fig:abt-same-work -->
-<metadata id="m3-figure">{"name": "a1-05-each-drop-the-same-work", "source": "figs/A1/a1-05-each-drop-the-same-work.py", "function": "work", "labels": ["fig:abt-same-work"], "sha256": "312ae4f3be27e0644ba79cf90f35d81053069ff3dececbdfc87f6f9b14cf66f1", "kind": "graph", "alt": "Two graphs over the number of drops from 0 to 52. Above, 49 bars of the same height, 5 micromoles, and a half bar for drop 50. Below, the pH stays between 2 and 4 for 49 drops and jumps to 10 with drop 50."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-each-drop-the-same-work", "source": "figs/A1/a1-05-each-drop-the-same-work.py", "function": "work", "labels": ["fig:abt-same-work"], "sha256": "c4bba5b00a6496e3d1ec342adc59bee4052cf39214625619408fe61727df7b44", "kind": "graph", "alt": "Two graphs over the number of drops from 0 to 52. Above, 49 bars of the same height, 5 micromoles, and a half bar for drop 50. Below, the pH stays between 2 and 4 for 49 drops and jumps to 10 with drop 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
