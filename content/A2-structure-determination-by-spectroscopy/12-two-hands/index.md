@@ -19,7 +19,7 @@ Left: what you can see and touch, two bottles with one label. Middle: what the m
 :::
 
 ::: figure fig:hnd-look-here {fig=a2-12-look-here-first width=1}
-Look here first. Carvone has one carbon atom with four different neighbours. It has the ring in the colour, and the numbers 1 to 4 stand at the neighbours. All of this chapter hangs on this one atom.
+Look here first. Carvone has one carbon atom with four different neighbours. It is the one with a coloured circle round it, and the numbers 1 to 4 stand at the neighbours. All of this chapter hangs on this one atom.
 :::
 
 ::: figure fig:hnd-field {fig=a2-12-field-which-hand width=1}

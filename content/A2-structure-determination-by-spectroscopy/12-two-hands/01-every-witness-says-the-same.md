@@ -29,7 +29,7 @@ If nothing in an experiment has a hand except the substance, and if its reading 
 :::
 
 ::: derivation der:hnd-mirror (Why the mirror decides) {lean="none: an argument in words with a mirror"}
-1. *The mirror experiment.* Lay a mirror across the end of the tube of a magnet. In it you see a second experiment: a mirror tube, a mirror coil and a mirror screen.
+1. *The mirror experiment.* Lay a mirror across the opening of the magnet. In it you see a second experiment: a mirror tube, a mirror coil and a mirror screen.
 2. *It could be real.* Electric and magnetic forces keep the rule of the mirror [@wikipediaparity2026]. So what you see there could also happen in the next room, with a real tube.
 3. *What is in the mirror tube?* The other hand of the substance. The solvent $\ce{CDCl3}$ has a plane of symmetry, so its mirror image is $\ce{CDCl3}$ again.
 4. *What is the mirror instrument?* The same instrument. The current in its coil goes round in the same sense, so its field points the same way as before. No part of it is left-handed or right-handed.
@@ -53,7 +53,7 @@ Eight experiments with the two hands of one substance. Look at the third column 
 
 *The second hand.* By @law:hnd-no-hand-no-difference its ten lines stand at the same ten places.
 
-*Together.* The lines of both hands lie on each other. The mixture has ten lines, not twenty. It has no extra line either, because no new substance came into being.
+*Together.* The molecules of carvone do not hold on to one another in pairs (@sec:hnd-self says what happens if they do). So the mixture changes no shift, and the lines of both hands lie on each other. The mixture has ten lines, not twenty. It has no extra line either, because no new substance came into being.
 
 *A test in words.* Pour 90 of one hand and 10 of the other together. Again ten lines. So the list says nothing about the shares.
 :::
@@ -75,6 +75,6 @@ There is a real exception, and it is a fine one. Some molecules hold on to one a
 
 Suppose now that the left hand is more common. A left-handed molecule meets mostly left ones, and a right-handed molecule also meets mostly left ones. So the two hands live in different company, and each has its own mean shift. A few substances show two sets of lines in this way, without any helper. The first case was reported in 1969 [@aiello2023].
 
-Does this break the law? No. The law speaks of a substance with *one* hand and of a witness without any. In this tube the majority is a witness with a hand. If you change left and right in the whole tube, you get the same spectrum again. So two pure bottles still have equal spectra, and so has the mixture of one to one, which has only one set of lines.
+Does this break the law? No. The law speaks of a substance with *one* hand and of a witness without any. In this tube the majority is a witness with a hand. If you change left and right in the whole tube, you get the same spectrum again. So two pure bottles still have equal spectra. The mixture of one to one also has only one set of lines, because there both hands live in the same mean company. But this company is not that of a pure bottle, so its lines may stand at other shifts.
 
 Carvone has no OH or NH group, so it cannot give a hydrogen bond of this kind to a second carvone. For the two bottles you may leave the exception aside.

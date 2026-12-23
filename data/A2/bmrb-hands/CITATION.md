@@ -25,7 +25,7 @@ Both records of carvone hold the *same* hand, R. We searched the data bank for a
 The records give no uncertainty for a shift.
 
 - The two records of the same hand differ by up to 0.06 ppm in the carbon list. This is a fair picture of what a second day, a second tube and a second instrument do to a line.
-- The list of the carbon spectrum and the list of the HSQC of record 001202 differ by up to 0.2 ppm in the carbon shift (43.12 against 42.99 ppm). They are two experiments with two references and two widths of a point.
+- The list of the carbon spectrum and the list of the HSQC of record 001202 differ by up to 0.2 ppm in the carbon shift (43.13 against 42.99 ppm). They are two experiments with two references and two widths of a point.
 - One point of the HSQC is wide: 0.29 ppm for carbon and 0.013 ppm for hydrogen in our extract. A spot is no more exact than about one point.
 - The list of record 000500 gives both CH2 groups the same two proton shifts, 2.588 and 2.381 ppm. The two groups lie close together, and the list does not part them. We use record 001202 for the hydrogens.
 - The list of linalool gives one proton shift for each of the CH2 groups of the chain. The two hydrogens of a group may differ and lie too close for this list.

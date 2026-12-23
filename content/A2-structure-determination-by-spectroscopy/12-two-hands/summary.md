@@ -8,7 +8,7 @@ Two bottles, one list of lines. Who is missing among the witnesses? One that has
 Who has a hand? The four witnesses have none and see one substance. Turned light, a helper and a crystal with a heavy atom each bring a hand or a direction, and each of them answers another question.
 :::
 
-- *A mirror keeps* all distances, angles, masses and charges. An experiment without a hand gives one reading for both hands, and also for each mixture of them (@law:hnd-no-hand-no-difference).
+- *A mirror keeps* all distances, angles, masses and charges. An experiment without a hand gives one reading for both hands, and also for each mixture of them, as long as the molecules do not hold on to one another in pairs (@law:hnd-no-hand-no-difference, @sec:hnd-self).
 - *Turned light* has a direction. The angle gives the excess, if the sample is clean and somebody knows the angle of the pure hand (@sec:hnd-shares).
 - *The sign is not the letter.* (*R*)-Carvone turns light to the left (@sec:hnd-sign).
 - *A helper with one hand* makes two diastereomers out of two hands. One line becomes two, and the areas count the molecules (@sec:hnd-two-lines).
@@ -29,7 +29,7 @@ Who has a hand? The four witnesses have none and see one substance. Turned light
 
 | You see | It may be | What helps |
 | --- | --- | --- |
-| one set of lines, no helper | one pure hand, or any mixture of the two | light, or a helper |
+| one set of lines, no helper | one pure hand, the mixture of one to one, or any mixture whose molecules do not hold on to one another | light, or a helper |
 | one set of lines with a helper | one pure hand, or lines that lie on each other, or no reaction | the same reaction with the racemic sample |
 | two sets of lines, no helper | two diastereomers, or two substances | the areas, and the formula of both |
 | an angle that is too small | the other hand, or a rest of solvent | the areas of the proton spectrum |

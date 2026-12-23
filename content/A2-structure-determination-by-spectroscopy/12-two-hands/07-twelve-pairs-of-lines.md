@@ -63,3 +63,5 @@ Do your own work first. These are our numbers, in percent.
 ## One more question {#sec:hnd-paper-change}
 
 The same twelve samples are measured with a helper of 50 % excess. The noise stays the same. What do you read for samples 1 and 5, and what happens to the error after the correction?
+
+*Our answer.* Sample 1 reads $90 \times 0.50$ = 45 %, so its small line is 38 and not 6.9. Sample 5 still reads 0. An error of 0.4 in the small line moves the reading of sample 1 by 0.4 and that of sample 5 by 0.2. The correction divides by 0.50, so the errors of the answer are 0.8 and 0.4. With the good helper they were 0.7 and 0.2. A poor helper costs most where the two lines are nearly equal.
