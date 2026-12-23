@@ -117,7 +117,7 @@ Take the last thing that you measured yourself: the time to school, the height o
 
 (a) Draw the thing as you saw it, with the tool in your hand. Mark what the tool touched.
 
-(b) Below it draw what the tool really feels or counts. A thermometer, for example, takes the warmth of what lies against it.
+(b) Below it draw what the tool itself feels or counts. A thermometer, for example, takes the warmth of what lies against it.
 
 (c) Write the number as it would stand in a file, and beside it the card: what, which sample, tool, unit, when, who, how sure.
 

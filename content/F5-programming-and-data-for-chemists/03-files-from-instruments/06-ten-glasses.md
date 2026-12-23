@@ -28,7 +28,7 @@ You need about an hour, and it is for everybody from ten years on. @fig:fil-lab-
 - **Water and electricity:** no lamp with a cable, no computer and no charger on this table. The phone is not on its charger. Use the light of the day.
 - **The floor:** wipe up each spill at once, because a wet floor is slippery.
 - **Throw away:** the blue water goes into the sink straight after the pictures, with water after it. Wash the glasses with soap twice before anybody drinks from them again. Plastic cups go to the waste.
-- **If something goes wrong:** rinse an eye at once with much running water, and somebody calls the poison centre while you rinse [@poisoncontrol2026]. Press a clean cloth on a cut. If a cut is deep or does not stop bleeding, call the emergency number of your country. Write the number here before you start: ______
+- **If something goes wrong:** rinse an eye at once with much running water, and somebody calls the poison centre while you rinse [@poisoncontrol2026]. Press a clean cloth on a cut. If a cut is large or does not stop bleeding, call the emergency number of your country. Write the number here before you start: ______
 
 :::
 
@@ -44,7 +44,7 @@ You need about an hour, and it is for everybody from ten years on. @fig:fil-lab-
 
 4. Stand the white paper upright behind the row. The light comes from a window, without direct sun. The adult puts the phone on the books, at the height of the water.
 5. Take *one* picture of all ten glasses. The flash is off.
-6. Go nearer. Now take a picture of each glass by itself, so that it fills three quarters of the picture. Let the camera do what it wants. Change nothing.
+6. Go nearer. Now take a picture of each glass by itself, so that it fills three quarters of the picture. Leave the camera free to choose. Change nothing.
 7. Pour everything away as the box above says. The rest is work with files, and it can be done at another table.
 
 **The numbers.**
@@ -85,7 +85,7 @@ The same small square in each picture. Its pixels differ a little, so you take a
 | Computed, one picture | 217 | 204 | 192 | 181 | 170 | 160 | 150 | 141 | 132 | 124 |
 | Computed, single pictures | 217 | 214 | 209 | 205 | 200 | 195 | 190 | 184 | 178 | 172 |
 
-In the one picture the number falls by 93, and in the single ones by 45, not even half. Why? A camera wants every picture to look well lit. It measures how bright the picture is and chooses how long it lets the light in. A dark glass gets more time, so it comes out brighter than it is. In the one picture with all ten this cannot happen. The camera chooses once, and the choice is the same for all glasses. Your numbers will be others, since each camera has its own way to help. The single pictures should still fall less.
+In the one picture the number falls by 93, and in the single ones by 45, not even half. Why? A camera is built to make every picture look well lit. It measures how bright the picture is and chooses how long it lets the light in. A dark glass gets more time, so it comes out brighter than it is. In the one picture with all ten this cannot happen. The camera chooses once, and the choice is the same for all glasses. Your numbers will be others, since each camera has its own way to help. The single pictures should still fall less.
 
 ::: figure fig:fil-lab-camera {fig=f5-03-lab-camera-that-helps width=1 interactive=lab-camera-that-helps}
 Computed values. On the site you choose how much the camera mends each picture, from not at all to completely.

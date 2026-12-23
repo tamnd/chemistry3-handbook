@@ -132,7 +132,7 @@ $$ N = \frac{t_\text{end} - t_\text{start}}{\Delta t} + 1. $$ {#eq:fil-lines}
 Why the 1? Think of a fence. Ten metres with a post at each metre need eleven posts.
 
 ::: figure fig:fil-line-count {fig=f5-03-line-count-tells width=1}
-A run from 0 to 66.0 s with a reading each 0.5 s wants 133 lines. A copy has 132. The lost line is invented, and the two pictures below look alike.
+A run from 0 to 66.0 s with a reading each 0.5 s needs 133 lines. A copy has 132. The lost line is invented, and the two pictures below look alike.
 :::
 
 For our run it is $66.0/0.5 + 1 = 133$, and the file has 133 readings. Good. In the copy of @fig:fil-line-count one line is missing, and a plot does not show it. If a program numbers the readings one after the other and multiplies by half a second, each time behind the gap is too early by 0.5 s.

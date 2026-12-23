@@ -34,7 +34,7 @@ title: Solutions
 
 ::: answer chk:the-raw-file-stays
 1. The third. Two lines are taken out of the raw file by hand. Nobody can see later that they were there, or why they went.
-2. From `12.091.667` it makes 12.091667. That is right for a run that long, and the check of the steps would find out if not. `1.091.667.5` has three points, so the rule leaves it alone. Then the reader refuses it, and no table is written. That is good, because nobody has thought about such a time.
+2. From `12.091.667` it makes 12.091667. That is right for a run that long, and the check of the steps would find out if not. `1.091.667.5` has three points, so the rule does not touch it. Then the reader refuses it, and no table is written. That is good, because nobody has thought about such a time.
 3. If the number is another one some day, you want to know. One empty line is nothing. Forty lines without a number are a broken file.
 4. No. Run the program again. If the friend had deleted the raw files, it would be one, and that is why there should be a second copy of them somewhere else.
 :::
@@ -154,7 +154,7 @@ Many answers are right. Yours is good if somebody who was not there can say what
 :::
 
 ::: solution exr:fil-your-own-card
-An example. (a) A fridge with an open door and a thermometer with a dial on the middle shelf, leaning against a jar. (b) The tool feels the jar and the air around it, and the jar is slower than the air. So the drawing has two arrows, one from the jar and one from the air. (c) In the file: `6.5`. On the card: temperature in °C; fridge in the kitchen, middle shelf, against a glass jar; thermometer with a dial, marks each 1 °C; 2026-03-14, 18:20; measured by M.; read to half a mark. (d) Most people no longer know the time, and whether the door had been open just before.
+An example. (a) A fridge with an open door and a thermometer with a dial on the middle shelf, leaning against a jar. (b) The tool feels the jar and the air around it, and the jar is slower than the air. So the drawing has two arrows, one from the jar and one from the air. (c) In the file: `6.5`. On the card: temperature in °C; fridge in the kitchen, middle shelf, against a glass jar; thermometer with a dial, marks each 1 °C; 2026-03-14, 18:20; measured by M.; read to half a mark. (d) Most people no longer know the time, and whether the door had been open a moment before.
 :::
 
 ::: answer exr:fil-read-a-loop
@@ -164,7 +164,7 @@ An example. (a) A fridge with an open door and a thermometer with a dial on the 
 ::: solution exr:fil-read-a-loop
 (a) The name `largest` begins with 0. No temperature here is larger than 0, so the condition is false three times, and `largest` stays 0.
 
-(b) It prints `0`, a temperature that nobody measured, and it looks quite possible for a freezer that is off.
+(b) It prints `0`, a temperature that nobody measured, and it looks possible for a freezer that is off.
 
 (c) One line is enough: `largest := math.Inf(-1)`. This is a number that lies below every other one, so the first reading is already larger. Another way is to take the first line as the start and to compare from the second on.
 
@@ -206,7 +206,7 @@ For one reading: how many digits, and is there a blank? In (c), let the readings
 
 (c) The values 5, −5, 5 are `EeE` with three characters. The steps are −10 and +10, so the line is `Ej0J0`, with five. When readings jump over zero, a step can be twice as large as any of them.
 
-(d) The readings have four digits and the steps three, so the steps save one character in four. The noise costs the room, and not the spectrum. You could divide all readings by 100 and round them, and put the factor 100 into the head. Then the readings are near 50 and the steps near 3. What you lose are digits that the noise had already made worthless. If the noise is really about 300, a step of 100 is still smaller. Only somebody who wants to take the mean of many such files will miss them.
+(d) The readings have four digits and the steps three, so the steps save one character in four. The noise costs the room, and not the spectrum. You could divide all readings by 100 and round them, and put the factor 100 into the head. Then the readings are near 50 and the steps near 3. What you lose are digits that the noise had already made worthless. With a noise of about 300, a step of 100 is still smaller. Only somebody who takes the mean of many such files will miss them.
 :::
 
 ::: hint exr:fil-three-kinds

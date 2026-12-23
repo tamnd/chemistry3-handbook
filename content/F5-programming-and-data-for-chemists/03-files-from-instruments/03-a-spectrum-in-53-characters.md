@@ -189,7 +189,7 @@ We took one character out of the packed line, the `1` in `K1`. This piece was a 
 One character is lost. Left in the packed line, right in the plain numbers, where a 35 became a 5. In the packed line everything behind the place is wrong.
 :::
 
-Every reading behind this place is now too low by 19. In the plain form a lost digit spoils one reading and leaves all others alone. So this is the price of the packing. The packed line is shorter, and it is easier to hurt.
+Every reading behind this place is now too low by 19. In the plain form a lost digit spoils one reading and no other. So this is the price of the packing. The packed line is shorter, and it is easier to hurt.
 
 At the front of this chapter you were asked for two things, which loss is easier to mend and which one you notice. The first answer is the plain table. And the second? In the plain table a 5 between 35 and 38 stands there in peace, and only a person who looks can find it. The count of the readings is still 53 in both files. The packed file has something that the plain one lacks: the number at its end.
 
@@ -204,7 +204,7 @@ Such a number, which carries nothing new and is there only to be compared, is a 
 ::: misconception mis:fil-packed-is-worse (A form that I can read is safer)
 *The idea:* I can read the plain table with my own eyes, so it is safer than a packed line.
 
-*What is true:* you can read it, and that is a good thing. But you will not read 4000 numbers. What makes a file safe is a check that a program can make each time: a number of points, a last value, a sum. A plain table can have these too, and most have none. If you write files, put the number of rows in the head. It is one line, and it finds the most common fault of all, the end that is missing.
+*What is true:* you can read it, and that is a good thing. But you will not read 4000 numbers. What makes a file safe is a check that a program can make each time: the count of the points, a last value, a sum. A plain table can have these too, and most have none. If you write files, put the number of rows in the head. It is one line, and it finds the most common fault of all, the end that is missing.
 :::
 
 ::: figure fig:fil-check-unpack {fig=f5-03-check-unpack width=1}

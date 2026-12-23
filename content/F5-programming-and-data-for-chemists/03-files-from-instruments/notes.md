@@ -39,5 +39,5 @@ Chapter 4 draws what this chapter has read. Chapter 5 fits a line through it, an
 ## Talk about it
 
 1. A program for tables turns names into dates, and it does so to help. Who should change: the program, the people who use it, or the names?
-2. Your teacher wants a clean table without remarks. You have mended three values. What do you hand in?
+2. Your teacher asks for a clean table without remarks. You have mended three values. What do you hand in?
 3. Should every published paper come with its raw files? Think of a reason for it and of one against it.
