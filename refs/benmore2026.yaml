@@ -1,0 +1,15 @@
+key: benmore2026
+type: article
+authors: [Chris J. Benmore, Maria Bokova, Eugene Bychkov]
+title: S8 ring content in liquid sulfur determined from x-ray diffraction
+journal: "Journal of Physics: Condensed Matter"
+volume: 38
+year: 2026
+pages: "115401"
+doi: 10.1088/1361-648X/ae4e78
+url: https://www.osti.gov/pages/servlets/purl/3375057
+accessed: 2026-12-23
+open: true
+note: Earlier work has at least 94 percent of the atoms in S8 rings below 159 °C. This work finds 67 percent, with an error of 9, near the melting point, and short open chains of about five atoms.
+uses:
+  I1/10: That the share of whole rings in the yellow liquid is not settled.
