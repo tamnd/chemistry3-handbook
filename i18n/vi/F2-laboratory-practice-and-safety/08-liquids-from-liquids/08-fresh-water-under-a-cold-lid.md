@@ -32,7 +32,7 @@ Hãy đọc phần này trước.
 - **Ai ở đó:** không dành cho trẻ dưới sáu tuổi. Bạn nhỏ tuổi thì làm cùng một người lớn.
 - **Đeo:** khi nhỏ phẩm màu, bạn và tất cả những người ở bàn đeo kính bảo hộ. Mặc quần áo cũ, vì phẩm màu dính vào vải thì khó sạch. Ai không hợp với phẩm màu thì không làm bài này.
 - **Dính vào mắt:** rửa ngay dưới vòi nước chảy với thật nhiều nước, gọi số cấp cứu hoặc trung tâm chống độc trong lúc đang rửa, và không ngừng rửa cho đến khi họ bảo ngừng.
-- **Nước đá:** lấy bằng thìa hoặc bằng khăn khô, vì đá vừa lấy từ ngăn đông có thể dính vào da ướt. Trẻ nhỏ có thể bị nghẹn vì một viên đá, nên không để viên nào vương vãi.
+- **Nước đá:** lấy bằng thìa hoặc bằng khăn khô, vì đá vừa lấy từ ngăn đông có thể dính vào da ướt. Trẻ nhỏ có thể bị hóc một viên đá, nên không để viên nào vương vãi.
 - **Nhiều nhất hai ngày.** Sau đó tất cả đổ vào bồn rửa cùng với nước, và bạn rửa bát, cốc, nắp và cái đĩa sẫm màu bằng nước rửa bát.
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Trước khi bắt đầu, hãy viết số cần gọi vào đây: ______
 

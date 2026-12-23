@@ -84,7 +84,7 @@ $$ F = \qty{58.6e3}{Pa} \times \qty{3.1e-4}{m^2} = \qty{18}{N}. $$
 Đó là trọng lượng của 1,9 kg. Một cái nút chỉ nằm trong chỗ nối của nó thì không chịu nổi.
 :::
 
-Với ethyl acetate, hơi chỉ thêm 10 kPa. Tay ấm đặt lên thuỷ tinh thì cả hai số đều tăng. Và có một thứ còn tệ hơn mọi loại hơi: một acid gặp một muối carbonate. Việc ấy tạo ra carbon dioxide, và chừng nào còn acid thì nó còn tiếp tục. Khi đó phễu phải để hở cho đến khi hết bọt, rồi mới ai nghĩ đến cái nút.
+Với ethyl acetate, hơi chỉ thêm 10 kPa. Tay ấm đặt lên thuỷ tinh thì cả hai số đều tăng. Và có một thứ còn tệ hơn mọi loại hơi: một acid gặp một muối carbonate. Việc ấy tạo ra carbon dioxide, và chừng nào còn acid thì nó còn tiếp tục. Khi đó phễu phải để hở cho đến khi hết bọt, rồi mới được nghĩ đến cái nút.
 
 Vậy áp suất phải đi ra, và nó đi qua cuống phễu. Đi cùng khí là những giọt nhỏ, vì trong cuống có đọng một ít chất lỏng. @fig:dis-where-the-stem-points là lí do vì sao người cầm phễu nhìn cái cuống chứ không nhìn hai lớp.
 
