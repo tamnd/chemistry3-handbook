@@ -102,3 +102,8 @@
   dim: 1
   unit: 1
   home: A1/10-colour-and-concentration
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: A1/03-standards
