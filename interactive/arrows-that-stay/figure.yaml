@@ -9,18 +9,18 @@ inputs:
     step: 1
     start: 0
   - key: which
-    label: {en: "Matrix: 1 glucose, 2 rows (2, 1) and (1, 2), 3 a turn by 30°", vi: "Ma trận: 1 glucose, 2 các hàng (2, 1) và (1, 2), 3 phép quay 30°"}
+    label: {en: "Matrix: 1 glucose, 2 rows (2, 1) and (1, 2), 3 a turn by 30°", vi: "Ma trận: 1 glucose, 2 các hàng (2; 1) và (1; 2), 3 phép quay 30°"}
     min: 1
     max: 3
     step: 1
     start: 1
 readout:
   - key: turned
-    label: {en: "The matrix turns it by", vi: "Ma trận quay nó đi"}
+    label: {en: "The matrix turns it by", vi: "Ma trận quay mũi tên đi"}
     unit: "°"
     digits: 1
   - key: factor
-    label: {en: "Its length is multiplied by", vi: "Độ dài được nhân với"}
+    label: {en: "Its length is multiplied by", vi: "Độ dài nhân với"}
     unit: ""
     digits: 2
 say:

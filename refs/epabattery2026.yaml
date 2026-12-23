@@ -7,3 +7,5 @@ url: "https://www.epa.gov/recycle/used-lithium-ion-batteries"
 accessed: 2026-12-23
 open: true
 note: Last updated on 20 March 2026. Not in the household garbage or the recycling bin; tape on the terminals or each battery in its own plastic bag. A used battery can still injure or start a fire.
+uses:
+  I1/14: "Where a used battery goes."

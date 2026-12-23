@@ -10,6 +10,7 @@ doi: 10.1038/ncomms2819
 url: https://doi.org/10.1038/ncomms2819
 open: true
 accessed: 2026-12-23
-note: Only the abstract was read. The first measurement of the ionization energy of astatine, 9.31751(8) eV, with laser light on atoms from an accelerator.
+note: "The first measurement of the ionization energy of astatine, 9.31751(8) eV, with laser light on atoms from an accelerator. The paper estimates 0.07 g of astatine in the crust of the Earth. Chapter 1 used the abstract, and Chapter 11 the paper on the site of the journal."
 uses:
   I1/01: The measured value that the forecast of the chapter meets.
+  I1/11: "The ionization energy of astatine, its amount in the Earth and the mass of the sample of an earlier work."

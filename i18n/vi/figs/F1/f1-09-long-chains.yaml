@@ -1,0 +1,5 @@
+"energy, in units of |β|": "năng lượng, theo đơn vị |β|"
+"orbitals in the chain": "số orbital trong chuỗi"
+"empty": "trống"
+"filled": "có electron"
+"A graph with the number of orbitals to the right, from 1 to 12, and the energy up. Each chain has as many marks as orbitals, all between minus 2 and 2. The lower half is filled, and chains with an odd number have a ring at zero. Arrows at 2, 4, 6 and 12 show the step from the highest filled to the lowest empty level, and it gets shorter.": "Một đồ thị với số orbital sang phải, từ 1 đến 12, và năng lượng lên trên. Mỗi chuỗi có số vạch bằng số orbital, tất cả nằm giữa âm 2 và 2. Nửa dưới đã có electron, và những chuỗi có số lẻ thì có một vòng tròn ở mức không. Các mũi tên ở 2, 4, 6 và 12 cho thấy bước từ mức cao nhất có electron đến mức trống thấp nhất, và bước ấy ngắn dần."

@@ -1,0 +1,14 @@
+id: 2-methylbutanal
+name: 2-methylbutanal
+formula: C5H10O
+charge: 0
+smiles: "O=CC(C)CC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.299, 0.25]
+    - [0.433, 0.75]
+    - [-0.433, 0.25]
+    - [-1.299, 0.75]
+    - [-0.433, -0.75]
+    - [0.433, -1.25]

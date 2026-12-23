@@ -1,0 +1,46 @@
+# I1, chapter 13. The two steps from the lower to the higher chloride, for five metals, and what happens when the bonds pay more or less.
+# Heats of formation: NBS Technical Note 270-3 (refs/wagman1968.yaml), by the data set I1/heavy-ones. SiCl2 is a gas there.
+# The still picture is figs/I1/i1-13-the-pair.py, tin-or-lead.
+inputs:
+  - key: metal
+    label: {en: "0 silicon, 1 tin, 2 lead, 3 indium, 4 thallium", vi: "0 silicon, 1 thiếc, 2 chì, 3 indium, 4 thallium"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: bonds
+    label: {en: "What the new bonds pay, percent of the measured", vi: "Phần các liên kết mới trả lại, phần trăm giá trị đo"}
+    min: 50
+    max: 130
+    step: 5
+    start: 100
+readout:
+  - key: cost
+    label: {en: "Step up: Cl2 into atoms", vi: "Bước lên: tách Cl2 thành nguyên tử"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: pay
+    label: {en: "Step down: two chlorine atoms bind", vi: "Bước xuống: hai nguyên tử chlorine liên kết"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: left
+    label: {en: "Left over", vi: "Còn dư"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  stays:
+    en: "The bonds pay more than the step up costs. The higher chloride lies below the start and is the lower one in energy."
+    vi: "Các liên kết trả lại nhiều hơn giá của bước lên. Chloride cao hơn nằm dưới điểm xuất phát, tức là có năng lượng thấp hơn."
+  breaks:
+    en: "The bonds do not cover the step up. The higher chloride lies above the start, and it falls apart. The metal keeps its pair."
+    vi: "Các liên kết không bù được bước lên. Chloride cao hơn nằm trên điểm xuất phát và bị phân hủy. Kim loại giữ lại cặp electron."
+# By hand for tin: 2 x 121.679 = 243.358; -325.097 + 243.358 + 511.285 = 429.546; the difference is 186.188.
+checks:
+  - in: {metal: 1, bonds: 100}
+    out: {cost: 243.358176, pay: 429.546176, left: 186.188, say: stays}
+  - in: {metal: 2, bonds: 100}
+    out: {cost: 243.358176, pay: 213.233376, left: -30.1248, say: breaks}
+  - in: {metal: 2, bonds: 115}
+    out: {cost: 243.358176, pay: 245.2183824, left: 1.8602064, say: stays}
+  - in: {metal: 4, bonds: 50}
+    out: {cost: 243.358176, pay: 177.138008, left: -66.220168, say: breaks}

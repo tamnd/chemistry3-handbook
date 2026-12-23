@@ -1,0 +1,43 @@
+title: "Tests"
+budget: 40
+concepts: [unit-test, tolerance, rounding-error]
+figures:
+  - f5-02-opening-green-lamps
+  - f5-02-three-views-wrong-mass
+  - f5-02-tests-against-bugs
+  - f5-02-pick-your-tests
+  - f5-02-smallest-input
+  - f5-02-table-of-cases
+  - f5-02-red-lamp-text
+  - f5-02-check-which-test
+  - f5-02-gaps-between-numbers
+  - f5-02-tenth-in-binary
+  - f5-02-add-a-tenth
+  - f5-02-set-the-tolerance
+  - f5-02-share-or-size
+  - f5-02-whole-number-turns-over
+  - f5-02-check-near
+  - f5-02-atoms-in-atoms-out
+  - f5-02-four-questions
+  - f5-02-order-does-not-matter
+  - f5-02-limit-as-a-test
+  - f5-02-two-ways-one-number
+  - f5-02-check-invariant
+  - f5-02-plant-a-bug
+  - f5-02-bug-that-survives
+  - f5-02-worth-of-a-test-set
+  - f5-02-check-survivor
+  - f5-02-order-of-files
+  - f5-02-sign-that-turned
+  - f5-02-where-a-test-would-stand
+  - f5-02-lab-hunt-table
+  - f5-02-lab-one-red-lamp
+  - f5-02-error-it-runs
+  - f5-02-error-more-tests
+  - f5-02-problem-read-test
+  - f5-02-problem-mass-balance
+  - f5-02-answer-matrix
+  - f5-02-summary-tests
+sims: []
+data: []
+sources: [bhandari2019, chen2009, gospec2026, machang2007, panko2016]
