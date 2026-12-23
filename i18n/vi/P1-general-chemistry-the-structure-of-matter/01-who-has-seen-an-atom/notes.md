@@ -14,7 +14,7 @@ Những người nghi ngờ đều là nhà hoá học giỏi. Trong lời tựa
 
 Hãy xem trong chương này ai đã làm gì. Một thầy giáo ở Manchester vẽ những vòng tròn. Một nhà thực vật học quan sát bụi phấn của một bông hoa, và đủ trung thực để thử tiếp với một mẩu đá. Một người Mĩ sang thăm nước Anh đổ dầu xuống ao. Một người thợ dát vàng làm công việc hằng ngày, và một nhà vật lí ghi lại các con số của nghề ấy. Không ai trong số họ đo một nguyên tử. Mỗi người để lại một con số hay một sự kiện mà về sau người khác dùng được.
 
-Có một điều dễ quên. Năm 1808, Dalton có ý tưởng đúng và những khối lượng sai. Năm 1813, Berzelius có những khối lượng tốt hơn và những nỗi ngờ thành thật, và ông viết chúng ra ngay trong bài mà ông dùng thuyết ấy [@berzelius1813]. Bạn có thể đi theo một nỗi ngờ như thế trong @exr:ato-iron-oxides. Phép phân tích một oxide sắt của Gay-Lussac chính xác đến một phần trăm, vậy mà nó dường như chống lại nguyên tử, vì người ta chờ đợi những số nguyên khác.
+Có một điều dễ quên. Năm 1808, Dalton có ý tưởng đúng và những khối lượng sai. Năm 1813, Berzelius có những khối lượng tốt hơn và những nỗi ngờ thành thật, và ông viết chúng ra ngay trong bài mà ông dùng thuyết ấy [@berzelius1813]. Bạn có thể đi theo một nỗi ngờ như thế trong @exr:ato-iron-oxides. Phép phân tích một oxide sắt của Gay-Lussac chính xác đến một phần trăm, vậy mà nó dường như chống lại nguyên tử, vì người ta nghĩ phải ra những số nguyên khác.
 
 Perrin nhận giải Nobel Vật lí năm 1926 [@nobel1926]. Bảng mười ba cách nằm ở trang 289 trong sách của ông, và cả cuốn sách đọc được miễn phí, bằng tiếng Pháp.
 

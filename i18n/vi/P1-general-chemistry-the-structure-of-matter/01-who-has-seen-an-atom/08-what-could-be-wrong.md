@@ -87,13 +87,13 @@ Bên trái là 500 bước **mô phỏng**, vẽ tất cả từ một điểm, 
 
 Người chỉ tin vào độ tản mát sẽ viết $N_\mathrm{A} = (7{,}1 \pm 0{,}1)\times10^{23}$. Con số 1,6 phần trăm được tính đúng, vậy mà giá trị thật nằm ngoài hẳn. Nhìn thêm nhiều lần cũng không cứu được. Với một triệu hạt, bạn sẽ có $7{,}12 \pm 0{,}01$, và sai một cách tự tin hơn.
 
-Có hai loại sai số, và chúng cần hai cách chữa. *Ngẫu nhiên* làm các con số lệch về cả hai phía, và nó nhỏ lại khi bạn đếm nhiều hơn. Sai số *cố định*, chẳng hạn bán kính sai, đẩy mọi kết quả về cùng một phía. Đếm thêm không bao giờ làm lộ nó. Chỉ một cách thứ hai mới làm được, một cách ít dựa hay không dựa vào con số ấy. Ở cách thứ nhất, bán kính đi vào với luỹ thừa bậc ba, ở cách thứ hai chỉ một lần. Nếu bán kính là chỗ yếu, hai cách phải lệch nhau. Của bạn là 7,1 và 6,5.
+Có hai loại sai số, và chúng cần hai cách chữa. *Ngẫu nhiên* làm các con số lệch về cả hai phía, và nó nhỏ lại khi bạn đếm nhiều hơn. Sai số *cố định*, chẳng hạn bán kính sai, đẩy mọi kết quả về cùng một phía. Đếm thêm không bao giờ làm lộ nó. Chỉ một cách thứ hai mới làm được, một cách ít dựa hay không dựa vào con số ấy. Ở cách thứ nhất, bán kính đi vào với luỹ thừa bậc ba, ở cách thứ hai chỉ một lần. Nếu bán kính là chỗ yếu, hai cách phải lệch nhau. Bạn được 7,1 và 6,5.
 
 Như vậy đã chứng minh được là tại bán kính chưa? Chưa. Hạt trong hai thí nghiệm không giống nhau, và chúng tôi phải đoán nhiệt độ. Định luật còn đòi vài điều mà chẳng ai kiểm tra giúp ta. Các hạt có đẩy nhau ra một chút không? Nhựa cây trong nước có cùng khối lượng riêng với nhựa khô không? Cuốn sách không trả lời. Ta chỉ nói được nguyên nhân nào *đủ lớn*, và một bài thực hành trên giấy dừng ở đó.
 
 Vì vậy ông đi tiếp đến mười ba cách. Sai số cố định của một cách không nằm trong mười hai cách kia.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Chỉ dùng mức thấp nhất và mức cao nhất, rồi kẻ đường thẳng qua hai điểm ấy. $N_\mathrm{A}$ thay đổi bao nhiêu?
 - Perrin đếm các hạt mastic bán kính 0,52 µm, ở những mức cách nhau 6 µm: 1880, 940, 530 và 305 [@perrin1913, p. 148]. Hãy tìm độ cao giảm nửa. Căn bậc hai của mỗi số đếm có đủ che khoảng cách từ nó đến đường thẳng của bạn không?

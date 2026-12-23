@@ -95,7 +95,7 @@ Take the line at 154.1 pm. The frequency is $\nu = c/\lambda = 1.945\times10^{18
 
 ::: solution exr:nuc-copper-share
 With @eq:nuc-share the share of the light one is
-$$ x_1 = \frac{64.9278 - 63.546}{64.9278 - 62.9296} = \frac{1.3818}{1.9982} = 0.692. $$
+$$ x_1 = \frac{\qty{64.9278}{} - \qty{63.546}{}}{\qty{64.9278}{} - \qty{62.9296}{}} = \frac{\qty{1.3818}{}}{\qty{1.9982}{}} = \qty{0.692}{}. $$
 On the beam the short arm is on the side of the large heap. From 63.546 to ⁶³Cu there are 0.616 u, and to ⁶⁵Cu there are 1.382 u. The arm of ⁶⁵Cu is 2.24 times as long. The heap of ⁶³Cu is as many times as large: $0.6915/0.3085 = 2.24$.
 :::
 

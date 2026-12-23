@@ -70,9 +70,9 @@ $$ V = \frac{4}{3}\pi r^3 = \frac{4}{3}\pi \times (\qty{2.12e-5}{cm})^3 = \qty{3
 Nước đỡ một phần trọng lượng của hạt, nên chỉ hiệu của hai khối lượng riêng kéo hạt xuống:
 $$ m = V \Delta\rho = \qty{3.99e-14}{cm^3} \times \qty{0.2067}{g/cm^3} = \qty{8.25e-15}{g}. $$
 
-*So sánh.* Không khí còn một nửa sau 5,9 km, tức $5{,}9\times10^9$ µm, còn hạt thì sau 29,3 µm. Độ cao giảm nửa của không khí lớn hơn
+*So sánh.* Không khí còn một nửa sau 5,9 km, tức $5{,}9\times10^9$ µm, còn hạt thì sau 29,3 µm. Tỉ số của hai độ cao giảm nửa là
 $$ \frac{\qty{5.9}{}\times10^9}{\qty{29.3}{}} = \qty{2.01}{}\times10^8, $$
-lần, nên phân tử của nó nhẹ hơn chừng ấy lần. Nó nặng $8{,}25\times10^{-15}\ \text{g} / (2{,}01\times10^8) = 4{,}1\times10^{-23}$ g.
+nên phân tử không khí nhẹ hơn hạt chừng ấy lần. Nó nặng $8{,}25\times10^{-15}\ \text{g} / (2{,}01\times10^8) = 4{,}1\times10^{-23}$ g.
 :::
 
 Hãy đọc lại lần nữa. Một thứ nhựa cây màu vàng, một kính hiển vi có ốc vặn, thật nhiều kiên nhẫn, và ta có khối lượng của một vật không ai nhìn thấy được: $4{,}1\times10^{-23}$ g.
