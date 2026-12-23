@@ -60,7 +60,7 @@ Vậy một bể nước đá tốt là một hỗn hợp đặc. Khi bạn khu�
 
 Với nhà hoá học, không độ chưa phải là lạnh. Có những phản ứng chỉ chạy yên ổn ở −78 °C, và có những cái bẫy lạnh bằng thuỷ tinh treo trong một thứ ở −196 °C. Cái gì giữ được những nhiệt độ như thế?
 
-Vẫn là mẹo ấy: một thứ đang chuyển thể. Đá khô là carbon dioxide ở thể rắn. Ở áp suất thường nó không nóng chảy mà đi thẳng sang thể khí, ở −78,5 °C. Nitrogen lỏng sôi ở −196 °C [@pubchem2026, compounds 280 and 947]. Chừng nào bể thứ nhất còn chất rắn và bể thứ hai còn chất lỏng thì nhiệt độ còn giữ nguyên. Người đã qua đào tạo cho đá khô vào một chất lỏng không đông lại, cũng vì lí do khiến bạn đổ nước vào giữa các cục đá. @fig:bat-cold-ladder đặt chúng lên cùng một thang.
+Vẫn là mẹo ấy: một thứ đang chuyển thể. Đá khô là carbon dioxide ở thể rắn. Ở áp suất thường nó không nóng chảy mà đi thẳng sang thể khí, ở −78,5 °C. Nitơ lỏng sôi ở −196 °C [@pubchem2026, compounds 280 and 947]. Chừng nào bể thứ nhất còn chất rắn và bể thứ hai còn chất lỏng thì nhiệt độ còn giữ nguyên. Người đã qua đào tạo cho đá khô vào một chất lỏng không đông lại, cũng vì lí do khiến bạn đổ nước vào giữa các cục đá. @fig:bat-cold-ladder đặt chúng lên cùng một thang.
 
 ::: figure fig:bat-cold-ladder {fig=f2-06-cold-ladder width=1}
 Ba cái bể tự giữ nhiệt độ của mình, căn phòng, và những thứ mà người đã qua đào tạo dùng với từng bể.

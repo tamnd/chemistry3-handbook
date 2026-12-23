@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.69pt" height="185.77pt" viewBox="0 0 375.69 185.77">
 <!-- figure f2-06-cold-ladder from figs/F2/f2-06-cold-ladder.py, function ladder; fig:bat-cold-ladder -->
-<metadata id="m3-figure">{"name": "f2-06-cold-ladder", "source": "figs/F2/f2-06-cold-ladder.py", "function": "ladder", "labels": ["fig:bat-cold-ladder"], "sha256": "a09cce4ab7fe0fb381b10a3faf9ca7c59f78930026285ce9e9f19f9fee7768e3", "kind": "graph", "sidecar": "3b30c057e57d00d26fd69759bd07155ebcb538560c3e9b41949ccbfa2e08b5c8", "alt": "A scale of temperature that stands upright, from 20 °C down to −200 °C. Marks show the room at 20 °C, ice with water at 0 °C, dry ice at −78.5 °C and liquid nitrogen at −196 °C. Beside dry ice and nitrogen stands what a trained person needs: dry gloves for the cold, covered eyes, and moving air."}</metadata>
+<metadata id="m3-figure">{"name": "f2-06-cold-ladder", "source": "figs/F2/f2-06-cold-ladder.py", "function": "ladder", "labels": ["fig:bat-cold-ladder"], "sha256": "a09cce4ab7fe0fb381b10a3faf9ca7c59f78930026285ce9e9f19f9fee7768e3", "kind": "graph", "sidecar": "97fadb94136526b88da2af365ae0acd6d6e8925dda527e933f713c641ad4db7c", "alt": "A scale of temperature that stands upright, from 20 °C down to −200 °C. Marks show the room at 20 °C, ice with water at 0 °C, dry ice at −78.5 °C and liquid nitrogen at −196 °C. Beside dry ice and nitrogen stands what a trained person needs: dry gloves for the cold, covered eyes, and moving air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -110,7 +110,7 @@
 <path d="M 1.62 -1.09 L 1.62 -2.88 C 1.62 -3.33 1.66 -3.89 1.66 -3.89 C 1.66 -3.94 1.61 -3.95 1.55 -3.95 C 1.3 -3.86 0.94 -3.78 0.31 -3.7 C 0.3 -3.64 0.31 -3.5 0.33 -3.45 C 0.83 -3.41 0.91 -3.34 0.91 -2.84 L 0.91 -1.09 C 0.91 -0.34 0.81 -0.33 0.27 -0.28 C 0.22 -0.22 0.22 -0.03 0.27 0.02 C 0.56 0.02 0.91 0 1.27 0 C 1.62 0 1.97 0.02 2.27 0.02 C 2.31 -0.03 2.31 -0.22 2.27 -0.28 C 1.72 -0.31 1.62 -0.34 1.62 -1.09 Z M 0.81 -5.36 C 0.81 -5.12 1.02 -4.89 1.23 -4.89 C 1.48 -4.89 1.7 -5.14 1.7 -5.33 C 1.7 -5.55 1.52 -5.8 1.27 -5.8 C 1.06 -5.8 0.81 -5.58 0.81 -5.36 Z M 0.81 -5.36 "/>
 </g>
 <g id="glyph-0-35">
-<path d="M 1.58 -3.2 C 1.56 -3.56 1.55 -3.8 1.5 -3.89 C 1.48 -3.94 1.47 -3.95 1.39 -3.95 C 1.14 -3.86 0.91 -3.78 0.3 -3.7 C 0.28 -3.64 0.3 -3.5 0.31 -3.45 C 0.8 -3.41 0.89 -3.36 0.89 -2.84 L 0.89 -1.09 C 0.89 -0.34 0.78 -0.31 0.23 -0.28 C 0.17 -0.22 0.17 -0.03 0.23 0.02 C 0.55 0.02 0.89 0 1.25 0 C 1.61 0 2.02 0.02 2.34 0.02 C 2.39 -0.03 2.39 -0.22 2.34 -0.28 C 1.7 -0.33 1.61 -0.34 1.61 -1.09 L 1.61 -2.34 C 1.61 -2.56 1.7 -2.78 1.81 -2.94 C 1.92 -3.08 2.12 -3.38 2.23 -3.38 C 2.31 -3.38 2.39 -3.36 2.47 -3.27 C 2.53 -3.17 2.62 -3.05 2.78 -3.05 C 3 -3.05 3.2 -3.28 3.2 -3.5 C 3.2 -3.67 3.05 -3.94 2.67 -3.94 C 2.25 -3.94 1.88 -3.53 1.67 -3.19 C 1.62 -3.09 1.58 -3.16 1.58 -3.2 Z M 1.58 -3.2 "/>
+<path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.25 0.09 C 2.81 0.09 3.27 -0.11 3.56 -0.41 C 3.97 -0.81 4.14 -1.38 4.14 -1.92 C 4.14 -2.47 3.97 -3.05 3.55 -3.45 C 3.94 -3.52 4.16 -3.81 4.16 -4.23 C 4.16 -4.66 3.92 -5.02 3.58 -5.02 C 3.33 -5.02 3.17 -4.89 3.17 -4.67 C 3.17 -4.5 3.3 -4.3 3.59 -4.27 C 3.72 -4.25 3.84 -4.19 3.84 -4.06 C 3.84 -3.77 3.47 -3.7 3.38 -3.7 C 3.31 -3.7 3.25 -3.7 3.2 -3.72 C 2.95 -3.84 2.64 -3.94 2.27 -3.94 C 1.67 -3.94 1.19 -3.69 0.86 -3.3 C 0.53 -2.92 0.36 -2.41 0.36 -1.83 Z M 2.12 -3.61 C 2.91 -3.61 3.38 -2.92 3.38 -1.62 C 3.38 -0.5 2.8 -0.22 2.38 -0.22 C 1.44 -0.22 1.14 -1.36 1.14 -2.05 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.12 -3.61 "/>
 </g>
 <g id="glyph-0-36">
 <path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.25 0.09 C 2.81 0.09 3.27 -0.11 3.56 -0.41 C 3.97 -0.81 4.14 -1.38 4.14 -1.92 C 4.14 -2.84 3.64 -3.94 2.27 -3.94 C 1.67 -3.94 1.19 -3.69 0.86 -3.3 C 0.53 -2.92 0.36 -2.41 0.36 -1.83 Z M 2.12 -3.61 C 2.91 -3.61 3.38 -2.92 3.38 -1.62 C 3.38 -0.5 2.8 -0.22 2.38 -0.22 C 1.44 -0.22 1.14 -1.36 1.14 -2.05 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.77 -5.36 C 2.77 -5.52 2.62 -5.88 2.12 -5.88 C 1.75 -5.88 1.45 -5.56 1.45 -5.38 C 1.45 -5.27 1.53 -5.12 1.7 -5.12 C 1.78 -5.12 1.89 -5.22 1.89 -5.31 C 1.89 -5.39 1.88 -5.44 1.86 -5.47 C 1.86 -5.48 1.84 -5.5 1.84 -5.55 C 1.84 -5.59 1.89 -5.64 2.06 -5.64 C 2.25 -5.64 2.31 -5.55 2.31 -5.34 C 2.31 -5.23 2.28 -5.12 2.2 -5.02 C 2.11 -4.88 1.98 -4.67 1.98 -4.38 L 2.23 -4.38 C 2.25 -4.61 2.34 -4.75 2.48 -4.89 C 2.62 -5.05 2.77 -5.19 2.77 -5.36 Z M 2.77 -5.36 "/>
@@ -297,27 +297,21 @@
 <use xlink:href="#glyph-0-35" x="88.471" y="173.098"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-0-32" x="91.74" y="173.098"/>
-<use xlink:href="#glyph-0-13" x="96.253" y="173.098"/>
-<use xlink:href="#glyph-0-29" x="100.731" y="173.098"/>
-<use xlink:href="#glyph-0-9" x="104.734" y="173.098"/>
+<use xlink:href="#glyph-0-27" x="95.196" y="173.098"/>
+<use xlink:href="#glyph-0-36" x="97.561" y="173.098"/>
+<use xlink:href="#glyph-0-9" x="102.074" y="173.098"/>
+<use xlink:href="#glyph-0-13" x="106.928" y="173.098"/>
+<use xlink:href="#glyph-0-14" x="111.405" y="173.098"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-0-27" x="111.817" y="173.098"/>
-<use xlink:href="#glyph-0-36" x="114.182" y="173.098"/>
-<use xlink:href="#glyph-0-9" x="118.695" y="173.098"/>
-<use xlink:href="#glyph-0-13" x="123.549" y="173.098"/>
-<use xlink:href="#glyph-0-14" x="128.027" y="173.098"/>
+<use xlink:href="#glyph-0-1" x="115.614" y="173.098"/>
+<use xlink:href="#glyph-0-3" x="120.54" y="173.098"/>
+<use xlink:href="#glyph-0-37" x="124.704" y="173.098"/>
+<use xlink:href="#glyph-0-38" x="128.868" y="173.098"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-0-1" x="132.235" y="173.098"/>
-<use xlink:href="#glyph-0-3" x="137.161" y="173.098"/>
-<use xlink:href="#glyph-0-37" x="141.325" y="173.098"/>
-<use xlink:href="#glyph-0-38" x="145.489" y="173.098"/>
-</g>
-<g fill="#b3471b">
-<use xlink:href="#glyph-0-5" x="151.892" y="173.098"/>
-<use xlink:href="#glyph-0-6" x="154.283" y="173.098"/>
+<use xlink:href="#glyph-0-5" x="135.271" y="173.098"/>
+<use xlink:href="#glyph-0-6" x="137.662" y="173.098"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-13" x="198.657" y="173.295"/>

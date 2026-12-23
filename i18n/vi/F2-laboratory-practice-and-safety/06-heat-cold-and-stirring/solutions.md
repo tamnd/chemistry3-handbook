@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:stirring-is-seeing
 1. Hai trong số các dấu hiệu này: một chỗ lõm trên mặt, bọt khí hoặc mẩu vụn chạy vòng quanh, chính thanh khuấy khi rọi đèn nhìn từ bên cạnh. Tiếng của động cơ thì không tính, vì không có thanh khuấy động cơ cũng vẫn quay.
-2. Nam châm dưới mặt bếp quay nhanh hơn, và thanh khuấy hoàn toàn không theo kịp. Làm đúng là hạ tốc độ xuống đến không, chờ cho thanh khuấy nằm yên trên nam châm, rồi bắt đầu lại từ từ.
+2. Nam châm dưới mặt bếp quay nhanh hơn, và thanh khuấy hoàn toàn không theo kịp. Làm đúng là hạ tốc độ xuống đến 0, chờ cho thanh khuấy nằm yên trên nam châm, rồi bắt đầu lại từ từ.
 3. Nhà hoá học đưa nhiệt ra và chờ cho đến khi chất lỏng thấp hơn điểm sôi nhiều. Đến lúc đó mới bỏ đá bọt vào.
 4. Bốn lần. Thời gian tăng theo bình phương của quãng đường.
 :::
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:heat-that-comes-late
 1. Phản ứng toả nhiệt và cái bể mang nhiệt đi, hoặc phản ứng chưa bắt đầu và chất phản ứng đang chờ. Hãy ngừng cho chất. Rồi nhà hoá học có thể thử xem trong hỗn hợp còn chất phản ứng không, hoặc hạ bể xuống một chút để xem nhiệt kế thay đổi thế nào, và luôn sẵn sàng đưa bể trở lại ngay khi nhiệt kế nhích lên. Chừng nào còn chưa biết gì thì không cho thêm gì cả.
-2. Sau 1 phút, một nửa phần còn lại đã hết, sau 5 phút là 97 phần trăm, sau 7 phút là 99 phần trăm. Chiếc bình bỏ qua cho một lần dừng rất nhanh. Với chu kì bán rã một giờ thì phải mất cả đêm.
+2. Sau 1 phút, một nửa phần còn lại đã hết, sau 5 phút là 97 phần trăm, sau 7 phút là 99 phần trăm. Với chiếc bình này, ngừng một lát là gần như không còn gì đang chờ. Với chu kì bán rã một giờ thì phải mất cả đêm.
 3. Nhiệt gấp 8 lần, bề mặt gấp 4 lần, và bề mặt tính cho mỗi lít chỉ còn một nửa lúc trước.
 4. Nhiệt thoát ra nhanh gấp ít nhất 2,3 lần. Phần lớn lượng thêm vào không đi vào phần cho từ từ mà vào lần nạp đầu, nên ngay lúc bắt đầu đã có nhiều hơn 45 phần trăm chất tham gia phản ứng, và lại đặc hơn. Nhiều chất hơn trong ít dung môi hơn thì mỗi giây toả nhiều nhiệt hơn, và hỗn hợp ấm hơn lại phản ứng nhanh hơn nữa.
 :::
