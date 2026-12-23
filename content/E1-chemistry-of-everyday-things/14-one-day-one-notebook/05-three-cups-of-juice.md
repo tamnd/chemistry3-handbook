@@ -19,11 +19,12 @@ You count drops of iodine in 13 cups: one blank, three standards and nine cups o
 Do this first: an adult stays at the table from the first bottle to the last rinse. The pictograms are flame (GHS02), exclamation mark (GHS07) and environment (GHS09), all for the iodine tincture.
 
 - **Wear:** everybody at the table, the adult too, wears safety glasses and gloves the whole time, and an old shirt. A person with an allergy to iodine does not do this lab and does not sit at its table, and this holds for the adult too.
-- **Work:** on a tray near an open window. The tincture is about half alcohol, so no flame and no smoking in the room. Close its bottle after each use. All cups stay open. The adult cuts the fruit, before the tincture comes out of its box.
+- **Work:** on a tray near an open window. The tincture is about half alcohol, so no flame and no smoking in the room. Close its bottle after each use. All cups stay open. The adult cuts the fruit, before the tincture comes out of its box. No child under six years is in the room, and animals stay outside. Wash your hands with soap at the end.
 - **Never mix.** The tincture never meets ammonia, bleach or any other cleaning product. No such product stands on the table.
-- **Not for food.** Cups, jars, spoons and syringes of this lab do not go back to the kitchen. Nobody drinks a juice or a mixture from this table. Nobody eats the tablet.
+- **Not for food.** Cups, jars, jug, spoons, strainer and syringes of this lab do not go back to the kitchen. The knife and the press are washed and put away before the tincture comes out of its box. Nobody drinks a juice or a mixture from this table. Nobody eats the tablet.
 - **A spill:** pour strong vitamin C liquid on it until the colour is gone, then wipe it with a wet cloth. The same liquid takes a stain off the skin.
-- **Throw away:** pour the liquid of all cups and the rest of the iodine stock into one open jar. Add strong vitamin C liquid until the liquid has no blue or brown. Pour it into the sink with much water. Put the closed bottle of tincture away where no child can reach it.
+- **A cut:** press a clean cloth on it. That hand does no more work in this lab.
+- **Throw away:** pour the rest of the iodine stock into the open waste jar, where the liquid of all cups is already. Add strong vitamin C liquid until the liquid has no blue or brown. The yellow of the juice stays. Pour it into the sink with much water. Put the closed bottle of tincture away where no child can reach it.
 - **The scale:** if it has a button battery, the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it [@poisoncontrolbattery2026].
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Swallowed:** call at once, and do not make the person throw up [@kasilo1991].
@@ -40,6 +41,7 @@ Do this first: an adult stays at the table from the first bottle to the last rin
 | Oranges of one bag | 2 | the first and the second juice |
 | Orange juice from a carton, new | 30 mL | the third juice |
 | Corn or potato starch | 1 level teaspoon (under 5 g) | the starch water |
+| Waste jar, open, 1 litre | 1 | all that is left in the cups |
 | Syringes with no needle | three of 5 mL, one of 10 mL | one for each job |
 | Safety glasses and gloves | one pair of each for each person | you and the adult |
 
@@ -55,10 +57,10 @@ The table from above. The window is open. What is not there matters as much: no 
 
 1. Write V, J, I and W on the syringes. V (5 mL) is for vitamin C, J (5 mL) for juice, I (5 mL) for iodine, and W (10 mL) for water and for the thin standard. Rinse J with water between two juices.
 2. **Strong vitamin C.** Crush the tablet between two spoons. Stir it into 200 g of water, weighed on the scale. A little white powder stays at the bottom.
-3. **The standard.** Weigh 245 g of water into the jug. Add 5.0 mL of the strong liquid with V and stir. Now 20 mL hold 2.0 mg. Use it within the hour, because air uses up the vitamin C.
+3. **The standard.** Weigh 245 g of water into the jug. Add 5.0 mL of the strong liquid with V and stir. Now 20 mL hold 2.0 mg. Write *vitamin C, lab* on the jug, because it looks like water. Use it within the hour, because air uses up the vitamin C.
 4. **Starch water.** Stir 1 level teaspoon of starch into 40 mL of cool water. Stir again each time before you take some.
-5. Press the second orange. Pour each juice through the strainer.
-6. **Iodine stock.** Put 40.5 mL of water into a jar with a lid. Add 4.5 mL of tincture with I. Put the cap back on the tincture and the lid on the jar.
+5. Press the second orange, and pour its juice through the strainer. For the third juice, pour 30 mL from the carton into a cup in the kitchen. The carton does not come to this table. Now the knife and the press are washed and put away.
+6. **Iodine stock.** Put 40.5 mL of water into a jar with a lid. Add 4.5 mL of tincture with I. Put the cap back on the tincture and the lid on the jar. Write *iodine, do not drink* on the jar, because it looks like tea.
 
 ::: figure fig:day-frames-one {fig=e1-14-lab-frames-one width=1}
 The liquids. (1) The strong vitamin C. (2) The standard. (3) The juice goes through a strainer, because pulp blocks a syringe. (4) The iodine stock.
@@ -74,7 +76,7 @@ The iodine stock is made once and lasts for all 13 cups. It takes 4.5 mL of tinc
 2. Add 10 drops of starch water from the tip of a teaspoon. Put the cup on white paper.
 3. Fill syringe I from the iodine stock. Hold it upright over the cup and let one drop fall. Swirl. Go on, and count.
 4. When the blue takes longer to go, wait after each drop. Stop at the first colour that stays for 20 seconds. In a yellow juice it looks grey or green at first.
-5. Write the count into the table at once. Rinse the cup with water.
+5. Write the count into the table at once. Pour the cup into the waste jar, and rinse it into the same jar with a little water.
 6. Do the cups in the order of the table (@fig:day-results).
 
 ::: figure fig:day-frames-two {fig=e1-14-lab-frames-two width=1}
@@ -127,6 +129,8 @@ These are the causes that we expect, because no reader has sent a result yet.
 
 ## Change one thing
 
+Each of these is a new lab day, with the whole safety box and with a new iodine stock.
+
 - Press two oranges of one bag on the same day. How far apart are they?
-- Put a lid on the cup in the fridge, with juice up to the rim. Does it keep more than the open one?
+- Lay a piece of kitchen film on the juice in the fridge, so that no air touches it. Put no lid on the cup, because juice can ferment, and the gas must get out. Does this juice keep more than the open one?
 - Take a kiwi, or a strawberry through the strainer. Where does it stand beside @fig:day-eight-foods?

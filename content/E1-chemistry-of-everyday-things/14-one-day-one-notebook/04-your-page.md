@@ -29,7 +29,7 @@ Here is a whole page, so that you see how little it needs. It belongs to the tap
 | --- | --- |
 | Thing | The tap in the kitchen. It drips. |
 | Question | How many litres does it lose in one day? |
-| Danger | None of the six signs. Water on the floor: a cloth lies under the scale. |
+| Danger | None of the six signs. Water on the floor: a cloth lies under the scale. The scale may have a button battery: its lid stays closed, and afterwards the scale goes where no small child can reach it [@poisoncontrolbattery2026]. |
 | Method | An empty cup on a kitchen scale, set to zero, under the tap. Clock on. Clock off at 100 g. Cup out, dry, again. Five times, between 9 and 11 in the morning. |
 | Table | 12.3, 12.7, 12.4, 12.9 and 12.2 minutes |
 | Picture | Tap, cup and scale, with an arrow at the drop |
@@ -58,7 +58,7 @@ Some numbers on your page will not be yours. Take the question "How much caffein
 Five voices, and what each one can tell you. Ask of each: who measured it, on what, and what does the speaker gain if you believe it?
 :::
 
-The table does not say that one voice is always right. It says what each of them *can* know. A label knows what is in this can, and nothing about you. An authority has read hundreds of studies and speaks about people in general. The European one says that up to 400 mg of caffeine in a day raise no safety concern for healthy adults, except pregnant women, for whom it says 200 mg [@efsacaffeine2015]. It does not know your heart, your medicines or your sleep. For these you ask a doctor or a pharmacist. A paper knows how twenty or two thousand people were measured, on which days. An advertisement knows what you would like to hear.
+The table does not say that one voice is always right. It says what each of them *can* know. A label knows what is in this can, and nothing about you. An authority has read hundreds of studies and speaks about people in general. The European one says that up to 400 mg of caffeine in a day raise no safety concern for healthy adults, except women who are pregnant or who breastfeed, for whom it says 200 mg [@efsacaffeine2015]. It does not know your heart, your medicines or your sleep. For these you ask a doctor or a pharmacist. A paper knows how twenty or two thousand people were measured, on which days. An advertisement knows what you would like to hear.
 
 So write down who says it, and where you read it, and on which day. And if you read only a summary, write that too. We do it in this book, and you met it twice in the last section.
 
