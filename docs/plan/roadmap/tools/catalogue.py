@@ -354,6 +354,7 @@ PAGES_FROM_DRAFTS = {
  "F2": "14 chapters at the size of the built Chapter 4, with the labs and the solutions in the print (docs/plan/volumes/F2.md, section 2.3).",
  "F3": "counted in the draft of the whole volume: 13 chapters 612, front matter 18, back matter with the index 18, solutions 50 (docs/plan/volumes/F3.md, section 2.3).",
  "O1": "counted in the draft of the whole volume: 14 chapters 650, solutions 78, index 2; front and back matter 30 from the plan (docs/plan/volumes/O1.md, section 2.3).",
+ "P4": "from the drafts of four chapters with 44 pages each: 15 chapters 628, solutions 64 from their words; front and back matter 30 and index 2 from the plan (docs/plan/volumes/P4.md, section 2.3).",
  "S13": "counted in the draft of the whole volume: 12 chapters 438, front matter 16, back matter with the index 22, solutions 38 (docs/plan/volumes/S13.md, section 2.4).",
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "S14": "12 chapters counted from their sections, at 4 pages for each section and 18 for the rest of a chapter, as the written chapters of S13 have it. No draft of S14 exists yet: Chapters 1 and 4 are built first and set the number again (docs/plan/volumes/S14.md, section 2.4).",
