@@ -140,7 +140,7 @@ Ions. The symbols are (s), (l) and (aq). It could be KBr or KCl but not NaCl.
 :::
 
 ::: solution exr:giv-lamp-test
-The solid is dark, and the melt and the solution are bright. That is the sign of ions that can walk only when the lattice is gone. At 780 °C the solid was already melted. KBr melts at 734 and KCl at 770 °C, so both are possible. NaCl melts at 801 °C and would still be solid. Sugar has molecules without a charge, so its lamp stays dark in all three tests.
+The solid is dark, and the melt and the solution are bright. That is the sign of ions that can walk only when the lattice is gone. At 780 °C the solid was already melted. KBr melts at 734 and KCl at 770 °C, so both are possible. NaCl melts at 801 °C and would still be solid. Sugar melts far below this temperature, and at 780 °C it would long be black carbon. Its molecules have no charge, so the lamp stays dark when it is solid, melted or in water.
 :::
 
 ::: answer exr:giv-neighbours-of-chloride

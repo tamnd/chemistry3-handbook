@@ -20,10 +20,12 @@ The rule of eight outer electrons works for the ions of the first two columns, o
 
 The sizes in @fig:giv-ions-to-scale are an agreement. Table salt has 282 pm between its ions, but the radii 99 and 180 pm add up to 279. Real ions are clouds, and a cloud gives way a little. So never mix the radii of two different tables.
 
+Our six radii come from two numbers and four measured distances. Fluoride has 133 pm. Sodium fluoride has 231.7 pm between its ions, so sodium gets 99 pm. Potassium fluoride has 267.4 pm, so potassium gets 134 pm. Then potassium chloride with 314.7 pm leaves 180 pm for chloride. Oxide has 140 pm, and magnesium oxide with 210.7 pm leaves 71 pm for magnesium. Other tables begin with other numbers, so they have 98 pm for sodium and 79 pm for magnesium, for example [@libretexts2026b]. Volume I1 begins with 137 pm for oxide, and there magnesium has 74 pm.
+
 ## For teachers
 
 ::: note {for=teachers}
-Four ideas stand in the way here. The bond is seen as the electron that moves, the salt as a heap of molecules, one neighbour as the true partner, and the shell of eight as the reason. The first three have a box in this chapter, and the last one has a box in volume S13. Interviews with 28 students and a test with 1072 students in the United States found the rule of eight and the look of a drawing among the things that students lean on [@luxford2014]. We read only the abstracts of the studies named in this chapter [@coll2003; @luxford2014; @smith2011; @taber1998; @taber2012].
+Four ideas stand in the way here. The bond is seen as the electron that moves, the salt as a heap of molecules, one neighbour as the true partner, and the shell of eight as the reason. The first three have a box in this chapter, and the last one has a box in volume S13. In the United States, 28 students were interviewed, and 1072 took a test with drawings. Both parts of the study found the rule of eight and the look of a drawing among the things that students lean on [@luxford2014]. We read only the abstracts of the studies named in this chapter [@coll2003; @luxford2014; @smith2011; @taber1998; @taber2012].
 
 Begin with the pull and not with the arrow of the electron. A useful order for one lesson: show a grid of plus and minus, let each pupil choose one ion, and ask for its partner. The pupils will not agree, and this is the point. The electron comes afterwards.
 

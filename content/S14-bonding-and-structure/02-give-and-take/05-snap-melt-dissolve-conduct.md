@@ -28,7 +28,7 @@ Follow the blow in @fig:giv-slide-and-snap. At first each plus stands above a mi
 A layer moves sideways by one ion, and the pull becomes a push. The picture leaves out that a real crack starts at a small fault and runs from there.
 :::
 
-So salt is hard and brittle for the same reason. The strict order of plus and minus makes the hold strong, and the order cannot slide. In Chapter 8 you meet the metals, where a layer can slide.
+So salt is strong and brittle for the same reason. The strict order of plus and minus makes the hold strong, and the order cannot slide in this way. Another way is in @exr:giv-slide-on-the-diagonal. In Chapter 8 you meet the metals, where a layer can slide.
 
 ## Heat {#sec:giv-melt}
 
@@ -71,7 +71,7 @@ The same salt in three states. In each box two plates are joined to a battery an
 
 In the solid each ion shakes in its place and cannot leave it. The lamp stays dark. In the melt and in water the ions walk. The positive ones go to the negative plate, and the negative ones go to the positive plate. The lamp shines.
 
-So the current is the third witness for ions. It shows that they are in the melt and in the water. They were in the solid too, but there they could not walk. Heat and water do not make the ions. They only set them free.
+The flat break was the first witness for ions, and the melting points were the second. The current is the third. It shows that ions are in the melt and in the water. They were in the solid too, but there they could not walk. Heat and water do not make the ions. They only set them free.
 
 ::: pitfall pit:giv-no-cell-at-home (Do not test this with table salt at home)
 A current through salt water or melted salt makes chlorine, and chlorine is a poisonous gas. Your teacher can show the test in a school laboratory. The home lab of this chapter works without electricity.

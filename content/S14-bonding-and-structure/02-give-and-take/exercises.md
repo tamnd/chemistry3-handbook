@@ -61,7 +61,7 @@ In a salt mine a worker puts a blade on a clear block and taps on it once. The b
 :::
 
 ::: exercise exr:giv-lamp-test {level=2 kind=data}
-A teacher reports a test, and you do it only on paper (see @pit:giv-no-cell-at-home). A white solid is tested with a lamp and a battery three times. Cold and dry: dark. Melted at 780 °C: bright. In water at 20 °C: bright. Sugar gives dark, dark and dark. What are the particles of the white solid? Which state symbol belongs to each test? Could the solid be KBr, KCl or NaCl? Use the table of @lab:giv-eight-salts.
+A teacher reports a test, and you do it only on paper (see @pit:giv-no-cell-at-home). A white solid is tested with a lamp and a battery three times. Cold and dry: dark. Melted at 780 °C: bright. In water at 20 °C: bright. The teacher does the same with sugar, but melts it with care at a much lower temperature. The lamp stays dark all three times. What are the particles of the white solid? Which state symbol belongs to each test? Could the solid be KBr, KCl or NaCl? Use the table of @lab:giv-eight-salts.
 :::
 
 ::: exercise exr:giv-neighbours-of-chloride {level=2 kind=derivation}

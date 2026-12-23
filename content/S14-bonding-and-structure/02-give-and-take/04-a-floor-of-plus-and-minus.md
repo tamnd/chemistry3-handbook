@@ -51,7 +51,7 @@ The sticks need a special word. In the drawing of a water molecule, a stick mean
 The balls in our drawings have different sizes, and there is a reason. When sodium loses its outer electron, its outer shell is gone, so the ion is much smaller than the atom. When chlorine takes in one more, the electrons push each other, and the ion swells. @fig:giv-ions-to-scale has six ions side by side.
 
 ::: figure fig:giv-ions-to-scale {fig=s14-02-ions-to-scale width=1}
-Six ions to the same scale, with their radius in pm. The sizes are an agreement and not a measurement: only the distance between two nuclei can be measured. The base is 133 pm for fluoride and 140 pm for oxide [@libretexts2026b].
+Six ions to the same scale, with their radius in pm. The sizes are an agreement and not a measurement: only the distance between two nuclei can be measured. We begin with 133 pm for fluoride and 140 pm for oxide [@libretexts2026b]. The metal ions are what is left of a measured distance in a crystal [@swanson1953a], and chloride is what potassium leaves.
 :::
 
 Compare fluoride, sodium and magnesium. They all have 10 electrons in the shells 2, 8. The nucleus has 9, 11 or 12 plus. More plus pulls the same crowd closer, so the magnesium ion is the smallest.

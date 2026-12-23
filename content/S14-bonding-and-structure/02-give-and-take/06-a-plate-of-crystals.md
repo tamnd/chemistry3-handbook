@@ -28,7 +28,7 @@ You dissolve two salts, let two puddles dry, and count corners. It takes 20 minu
 - **Cleaning:** wash the crust off with water. Do not scrape it, because splinters can fly.
 - **Throw away:** both salts go down the sink with much water. Wash your hands.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
-- **If somebody eats from the plate or drinks from a cup,** call the poison centre of your country, also when the person feels well. Write the number here before you start: ______ If the person is very sleepy, has a seizure or does not breathe well, call the emergency number at once.
+- **If somebody eats from the plate or drinks from a cup,** call the poison centre of your country, also when the person feels well. Write the number here before you start: ______ Call the emergency number at once if the person is hard to wake, has a seizure or cannot breathe well.
 
 :::
 
@@ -36,11 +36,11 @@ You dissolve two salts, let two puddles dry, and count corners. It takes 20 minu
 
 | Thing | Amount | What to look for |
 | --- | --- | --- |
-| Table salt | 5 g, a flat teaspoon | without additives, if you can get it |
-| Epsom salt | 5 g, a flat teaspoon | from the pharmacy: magnesium sulfate |
+| Table salt | about 5 g, a flat teaspoon | without additives, if you can get it |
+| Epsom salt | about 5 g, a flat teaspoon | from the pharmacy: magnesium sulfate |
 | Warm water | 2 times 20 mL | 50 °C at most |
 | Old cups and old spoons | 2 of each | one pair for each salt |
-| Old plate | 1 | flat and dark, so that you can see white crystals |
+| Old plate | 1 | 20 cm wide where it is flat, and dark, so that you can see white crystals |
 | Safety glasses | 1 pair for each person | |
 
 You also need tape, a pen, a ruler and a telephone with a camera. @fig:giv-lab-plate-of-crystals shows how the plate will look.
