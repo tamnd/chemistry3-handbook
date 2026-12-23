@@ -21,5 +21,7 @@ uses:
   Q1/03: "The level 5370.10 1/cm of the ion Kr II, which is the distance between its two lowest levels. Read on 2026-12-23."
   Q1/05: "The first four Balmer lines of hydrogen and of deuterium in vacuum, with their uncertainties, in data/Q1/hydrogen-lines, and the ionization energy of hydrogen, 13.5984 eV. Read on 2026-12-23."
   Q1/06: "The first ionization energies from hydrogen to argon, all of helium, lithium, beryllium and magnesium, and the levels 1s2s of helium, in data/Q1/ionization-energies. Read on 2026-12-23."
+  Q1/08: The ionization energies of nine atoms and ions with two electrons and of the same nuclei with one, and the levels of helium up to 1s4p, in the data set helium-like-ions.
   Q1/09: The ionization energies of ten atoms in the data set soft-atoms, those of He to C4+, and the fine gaps of the second level of hydrogen.
+  Q1/11: "The ionization energies of hydrogen, lithium and fluorine."
   Q1/13: "The total energies of the atoms from hydrogen to neon as sums of all their ionization energies, and nine first ionization energies, in data/Q1/atoms-hf. Read on 2026-12-23."
