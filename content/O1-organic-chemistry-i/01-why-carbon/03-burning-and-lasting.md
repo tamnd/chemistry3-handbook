@@ -41,15 +41,15 @@ If the hill is so high, why does a candle burn at all? Because of the match. It 
 Left, at room temperature, hardly a molecule gets over the hill. In the middle, a flame lifts a few of them. Right, the heat of these few lifts the next ones, and the flame of the match is not needed any more.
 :::
 
-This also tells you how a fire ends. Without heat, no new molecule gets over. Without oxygen, nobody is there to meet, and so a flame under a glass goes out. (Water is for burning wood. On burning oil it is dangerous: it sinks, boils at once and throws the burning oil about. If a pan burns at home, do not move it and do not fight the fire. If it is safe, turn off the heat; then leave the room, close the door, warn the others and call the emergency number [@lfbpanfires2026].) The oil itself is as rich in energy as it was before.
+This also tells you how a fire ends. Without heat, no new molecule gets over. Without oxygen, nobody is there to meet, and so a flame under a glass goes out. (Water is for burning wood. On burning oil it is dangerous: it sinks, boils at once and throws the burning oil about. If a pan burns at home, do not move it and do not fight the fire. If it is safe, turn off the heat. Then leave the room, close the door, warn the others and call the emergency number [@lfbpanfires2026].) The oil itself is as rich in energy as it was before.
 
 How rich is it? Let us take one drop.
 
 ::: example ex:car-drop-of-oil (A drop of oil on the kitchen table)
 *The mass.* A drop has about 0.05 mL, and 1 mL of olive oil weighs about 0.92 g. The drop weighs $0.05 \times 0.92\ \text{g} = 0.046\ \text{g}$, that is 46 mg.
 
-*The number of molecules.* Let us say that it is all triolein, $\ce{C57H104O6}$, with 885.4 g/mol:
-$$ \frac{0.046\ \text{g}}{885.4\ \text{g/mol}} \times \const{N_A} = 3.1 \times 10^{19}. $$
+*The number of molecules.* Let us say that it is all triolein, $\ce{C57H104O6}$, with 885.5 g/mol:
+$$ \frac{0.046\ \text{g}}{885.5\ \text{g/mol}} \times \const{N_A} = 3.1 \times 10^{19}. $$
 
 *What is on their side of the hill?* Each of these 31 million million million molecules could fall into the valley at any moment, and none of the laws of energy forbids it. You can leave the drop there overnight, and in the morning it is still a drop.
 :::
