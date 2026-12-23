@@ -340,7 +340,7 @@ Do not mix the substances that you have chosen. This is a problem for paper, and
 2. The arrow goes from a lone pair of oxygen to a silicon atom. Oxygen gives a pair and goes up to +1. Silicon gets one and goes down to −1. The sum stays 0.
 3. *Second step:* one arrow from the line Si-Si to the other silicon atom. The first silicon atom is back at 0, and the ion $\ce{SiH3-}$ is free. *Third step:* one arrow from the lone pair of $\ce{SiH3-}$ to a hydrogen atom at the oxygen atom with the plus sign, and one from this line O-H to oxygen. *Sum:* $\ce{Si2H6 + H2O -> SiH4 + SiH3OH}$.
 4. The water opens Si-Si and O-H: $199 + 463 = 662$ kJ. New are Si-H and Si-O: $323 + 466 = 789$ kJ. So 127 kJ of heat comes out for one mole.
-5. No. The account says that the drawing has no fault, and the heat says where the lower end is. Neither of them tells how high the hill is, or if the first partner is water or oxygen from the air. We made up these three steps for the exercise. What the comparison does show is a place to begin: silicon has one for a visitor with a lone pair, and carbon in a chain has none.
+5. No. The account says that the drawing has no fault, and the heat says where the lower end is. Neither of them tells how high the hill is, or if the first partner is water or oxygen from the air. We made up these three steps for the exercise. What the comparison does show is a place to begin: silicon has one for a visitor with a lone pair, and carbon in a chain has none. The answer itself comes from the bottle: in air $\ce{Si2H6}$ can catch fire by itself [@wikipediadisilane2026], and people keep it in closed steel lines.
 :::
 
 ::: answer exr:psh-mix-three-glasses
