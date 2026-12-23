@@ -16,10 +16,10 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 - **Water:** a small child can drown in a few centimetres of water. Take cold water, at most 10 cm deep. Fill the bowl from a jug where it stands, and never carry it full. The bath, a pool and a pond are not the place for this test. When the phone or the door rings, empty the bowl first, or take the child along.
 - **The stone:** it is larger than the fist of the child and has no sharp edge. Only you lift it, because it can fall on a foot or a finger. Lower it with your hand to the bottom.
 - **The bottle:** take one that held only drinking water. Screw the lid on and tape it before the child comes, because a lid can stick in a throat.
-- **Things:** each thing is larger than the fist of the child. The bowl and the jug are of plastic. No coin, clip, bead or key goes into the water, no glass, and nothing with a battery or a cable. The board has no paint and no splinters.
-- **Table:** the bowl stands on a towel on the table. The child stands with both feet on the floor, never on a chair, and lifts the things over the table. Dry a wet floor at once, because it is slippery.
+- **Things:** each thing is larger than the fist of the child. The bowl and the jug are of plastic. No coin, clip, bead or key goes into the water, no glass, and nothing with a battery or a cable. The board has no paint and no splinters, and it is light enough for one hand of the child.
+- **Table:** the table stands so close to the sink that you reach the sink, the bowl and the child from one place. The bowl stands on a towel. The child stands with both feet on the floor, never on a chair, and lifts the things over the table. Dry a wet floor at once, because it is slippery.
 - **Safety glasses:** nobody needs them, because the child lays the things on the water and throws nothing.
-- **At the end:** take the water out with the jug at once, and pour it into the sink. Put the bowl away upside down. The apple goes into the waste bin, and nobody bites it. The stone goes back outside. Wash the board and the spoons. Everybody washes the hands.
+- **At the end:** take the water out with the jug at once, and pour it into the sink. The child stands beside you until the bowl is empty. Do not walk away from the bowl with the jug, because a child needs only a moment to fall into the water. Put the bowl away upside down. The apple goes into the waste bin, and nobody bites it. The stone goes back outside. Wash the board and the spoons. Everybody washes the hands.
 - **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here: ______. A child who chokes, or who was with the face under water and coughs, needs the emergency number at once. So does a child who has swallowed a magnet or a battery.
 
 :::
@@ -35,7 +35,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 Steps 1 to 4. A grown-up is with you all the time.
 :::
 
-5. Look from the side and from above. Does it float?
+5. Look from the side. Does it float?
 6. Put a dot for what you saw.
 7. Now guess and test the next thing. The grown-up lowers the stone.
 8. The grown-up takes the water out with the jug.

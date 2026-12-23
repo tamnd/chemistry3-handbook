@@ -25,7 +25,7 @@ So ask: what is it made of? Most wood floats. Most stones sink.
 Mai finds a wooden spoon. What is your guess now?
 
 ::: note {for=parents}
-Ask: What is it made of? Do not say: All wood floats. Some woods sink, and a few stones float.
+Ask: What is it made of? Do not say: All wood floats. Some woods sink, and a few stones float. The little stone stays in the picture, because it fits in a mouth.
 :::
 
 ::: check chk:big-wood-little-wood
