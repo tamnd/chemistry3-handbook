@@ -79,11 +79,11 @@ $$ \tau = \frac{1}{k}. $$ {#eq:are-mean-life}
 :::
 
 You have met it already. The $\tau$ of the current was this $1/k$. After one mean life $\mathrm{e}^{-1}$ is left, 37 percent. And with the half-life, for which $\mathrm{e}^{-k t_{1/2}} = 1/2$, it goes like this:
-$$ t_{1/2} = \frac{\ln 2}{k} = 0.693\,\tau. $$ {#eq:are-half-and-mean}
+$$ t_{1/2} = \frac{\ln 2}{k} = \qty{0.693}{}\,\tau. $$ {#eq:are-half-and-mean}
 
 ::: example ex:are-life (Technetium-99m)
 The half-life is 6.0067 h, so
-$$ \tau = \frac{t_{1/2}}{\ln 2} = \frac{\qty{6.0067}{h}}{0.6931} = \qty{8.67}{h}. $$
+$$ \tau = \frac{t_{1/2}}{\ln 2} = \frac{\qty{6.0067}{h}}{\qty{0.6931}{}} = \qty{8.67}{h}. $$
 The mean life is 44 percent longer than the half-life. The rectangle in @fig:are-mean-life is as wide as the mean life. A few nuclei last far longer than the rest, and they pull the mean up. They do not pull up the half-life, because it only counts how many are gone.
 :::
 
@@ -122,7 +122,7 @@ One more use of an endless area comes from the study of medicines. Suppose that 
 
 ::: example ex:are-drug (The same area by two ways)
 These numbers are invented for a sum on paper. They are no dose. An injection gives a concentration of 12.5 mg/L at once, and it falls with a half-life of 4.0 h. Then $k = \ln 2/\qty{4.0}{h}$, which is 0.173/h, and
-$$ \int_0^\infty c\,\mathrm{d}t = \frac{c_0}{k} = \qty{12.5}{mg/L} \times \frac{\qty{4.0}{h}}{0.693} = \qty{72}{mg.h/L}. $$
+$$ \int_0^\infty c\,\mathrm{d}t = \frac{c_0}{k} = \qty{12.5}{mg/L} \times \frac{\qty{4.0}{h}}{\qty{0.693}{}} = \qty{72}{mg.h/L}. $$
 Now the same amount comes as a tablet that dissolves slowly. The concentration climbs first, reaches a lower top later, and then falls. The curve looks different, and @fig:are-same-amount has it. But if all of the drug gets into the blood, the area is the same, 72 mg h/L.
 :::
 
