@@ -184,7 +184,7 @@ P có một chiếc ghế với cả hai nhóm đứng thẳng và một chiếc
 :::
 
 ::: answer exr:dep-three-on-chair
-A và C chỉ cùng chất ấy. B là ảnh của nó trong gương, còn D là một chất khác.
+A và C biểu diễn đúng chất ấy. B là ảnh của nó trong gương, còn D là một chất khác.
 :::
 
 ::: solution exr:dep-three-on-chair
@@ -211,7 +211,7 @@ Các chữ của vòng phẳng là: $\ce{OH}$ lên ở 1, $\ce{CH3}$ xuống ở
 
 ::: solution exr:dep-package
 1. Ba carbon của vòng có bốn láng giềng khác nhau, và mỗi carbon có thể có hai tay: $2 \times 2 \times 2 = 8$. PubChem mô tả menthol là một trong tám dạng như thế [@pubchem2026].
-2. Ở mỗi đỉnh, chiếc ghế cho thấy nhóm nằm trên vạch phía trên hay vạch phía dưới. Vậy hình vẽ chỉ một chất. Còn câu "cả ba nhóm hướng ra ngoài" khớp với hai chất: menthol, và ảnh của nó trong gương. Trong gương, một nhóm hướng ra vẫn hướng ra.
+2. Ở mỗi đỉnh, chiếc ghế cho thấy nhóm nằm trên vạch phía trên hay vạch phía dưới. Vậy hình vẽ là của đúng một chất. Còn câu "cả ba nhóm hướng ra ngoài" khớp với hai chất: menthol, và ảnh của nó trong gương. Trong gương, một nhóm hướng ra vẫn hướng ra.
 3. Chiếc ghế không để ngỏ câu hỏi nào, vậy người vẽ nó đã cẩn thận hơn. Nhưng hình vẽ trên gói kẹo không phải là một phép đo. Bên trong có gì thì ghi ở danh sách thành phần, và ở đó bạn đọc một cái tên.
 :::
 
@@ -258,8 +258,8 @@ Hãy gọi các nhóm là A, B, C và D rồi làm các bước của @ex:dep-qu
 ::: solution exr:dep-odd-quarter
 1. Các nhóm A, B, C và D đứng ở trên, bên phải, ở dưới và bên trái. Sau khi xoay một phần tư vòng theo chiều kim đồng hồ, thứ tự là D, A, B, C. Đổi chỗ D và A, rồi D và B, rồi D và C, và bạn lại có A, B, C, D. Các chữ ấy có thể thay cho bốn nhóm bất kì, nên theo cách này, xoay một phần tư vòng luôn cần ba lần đổi chỗ. Ba là số lẻ, và theo @der:dep-exchange, chữ thập đã xoay là ảnh trong gương.
 
-   Giả sử có người tìm được một cách có số lần chẵn. Khi ấy, cũng theo suy luận đó, chữ thập đã xoay lại chỉ chính phân tử ban đầu. Nó vừa là phân tử vừa là ảnh của phân tử trong gương. Với bốn nhóm khác nhau thì hai thứ ấy khác nhau, như các mô hình đất nặn đã cho thấy. Vậy không có cách nào có số lần chẵn.
-2. Lật úp thì trái và phải đổi chỗ, tức là một lần đổi chỗ. Cùng với một phần tư vòng thì thành bốn, một số chẵn. Chữ thập chỉ chính phân tử lúc đầu. Hai phép sai gộp lại có thể thành một phép đúng, và bạn thử được điều này bằng một chữ thập làm từ các dải giấy.
+   Giả sử có người tìm được một cách có số lần chẵn. Khi ấy, cũng theo suy luận đó, chữ thập đã xoay lại biểu diễn chính phân tử ban đầu. Nó vừa là phân tử vừa là ảnh của phân tử trong gương. Với bốn nhóm khác nhau thì hai thứ ấy khác nhau, như các mô hình đất nặn đã cho thấy. Vậy không có cách nào có số lần chẵn.
+2. Lật úp thì trái và phải đổi chỗ, tức là một lần đổi chỗ. Cùng với một phần tư vòng thì thành bốn, một số chẵn. Chữ thập biểu diễn chính phân tử lúc đầu. Hai phép sai gộp lại có thể thành một phép đúng, và bạn thử được điều này bằng một chữ thập làm từ các dải giấy.
 3. Ba phần tư vòng theo chiều kim đồng hồ là một phần tư vòng ngược chiều. Kết quả là ảnh trong gương. Đếm thì cũng ra như vậy: nửa vòng và một phần tư vòng là $2 + 3 = 5$ lần đổi chỗ.
 :::
 

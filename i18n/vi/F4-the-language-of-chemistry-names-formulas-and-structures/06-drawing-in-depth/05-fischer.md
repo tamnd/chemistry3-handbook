@@ -58,7 +58,7 @@ Các chữ D và L trong những tên này chỉ nhìn vào một bậc, bậc t
 
 ## Được phép làm gì với chữ thập? {#sec:dep-moves}
 
-Trên giấy, xoay một hình vẽ thật dễ, và với hình vẽ này thì đó là một cái bẫy. Hãy lấy chữ thập của L-alanine và xoay trang giấy 90°, như trong @fig:dep-quarter. Nhóm trước ở trên cùng nay nằm ở bên cạnh. Trước đây nó chỉ ra xa bạn, nhưng ở chỗ mới, theo quy tắc, nó lại chỉ về phía bạn. Cả bốn nhóm đều bị như thế. Vậy chữ thập mới chỉ chất nào?
+Trên giấy, xoay một hình vẽ thật dễ, và với hình vẽ này thì đó là một cái bẫy. Hãy lấy chữ thập của L-alanine và xoay trang giấy 90°, như trong @fig:dep-quarter. Nhóm trước ở trên cùng nay nằm ở bên cạnh. Trước đây nó chỉ ra xa bạn, nhưng ở chỗ mới, theo quy tắc, nó lại chỉ về phía bạn. Cả bốn nhóm đều bị như thế. Vậy chữ thập mới này là của chất nào?
 
 ::: figure fig:dep-quarter {fig=f4-06-quarter-turn-changes-hand width=1}
 Xoay tờ giấy nửa vòng thì vẫn là phân tử ấy. Xoay một phần tư vòng thì được chữ thập của tay kia.
@@ -75,7 +75,7 @@ Ta đếm số lần đổi chỗ, như ở @sec:dep-exchange. Bốn chỗ theo 
 2. Đổi chỗ $\ce{NH2}$ và $\ce{H}$. Thứ tự là $\ce{COOH}$, $\ce{H}$, $\ce{NH2}$, $\ce{CH3}$.
 3. Đổi chỗ $\ce{NH2}$ và $\ce{CH3}$. Ta về đến lúc đầu.
 
-Ba lần đổi chỗ, một số lẻ. Vậy chữ thập đã xoay chỉ ảnh trong gương, tức D-alanine.
+Ba lần đổi chỗ, một số lẻ. Vậy chữ thập đã xoay biểu diễn ảnh trong gương, tức D-alanine.
 
 *Sau khi xoay nửa vòng*, thứ tự là $\ce{CH3}$, $\ce{NH2}$, $\ce{COOH}$, $\ce{H}$. Đổi chỗ nhóm trên và nhóm dưới, rồi đổi chỗ nhóm bên phải và nhóm bên trái. Hai lần đổi chỗ, một số chẵn, và phân tử vẫn là một.
 :::

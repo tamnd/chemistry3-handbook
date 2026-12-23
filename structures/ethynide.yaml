@@ -1,0 +1,10 @@
+id: ethynide
+name: ethynide
+formula: C2H
+charge: -1
+smiles: "C#[C-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.5, 0]
+    - [-0.5, 0]

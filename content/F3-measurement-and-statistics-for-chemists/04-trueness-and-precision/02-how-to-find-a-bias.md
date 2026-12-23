@@ -24,7 +24,7 @@ $$ z = R_1 + R_2 - R_{12}. $$ {#eq:tru-hidden-offset}
 ::: example ex:tru-coin (The coin under the card)
 With the three displays of the story,
 $$ z = \qty{157.5}{g} + \qty{103.8}{g} - \qty{253.8}{g} = \qty{7.5}{g}. $$
-A new coin of one euro has 7.52 g on the average (@sec:the-mean-of-many). Each display is rounded to a tenth of a gram, so the three roundings together can move the result by up to 0.15 g.
+A new coin of one euro has 7.52 g on the average (@sec:what-repeating-cannot-do). Each display is rounded to a tenth of a gram, so the three roundings together can move the result by up to 0.15 g.
 :::
 
 You found a bias without a standard and without lifting the card. One weighing says nothing about $z$, and ten equal weighings of the apple say nothing either. What helped was a second group of readings in which the bias counts differently from the thing itself. All the tests of this section work like that.

@@ -1,0 +1,71 @@
+# The notation of shelf I, Inorganic chemistry (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has the fields latex, macro, meaning, concept, volume and local. notation/P.yaml says what they mean, and its symbols hold here too: I1 stands on P1 and P2.
+#
+# quantities/ gives the dimension and the SI unit of each symbol. I1 begins this file; later volumes of the shelf add their own below.
+
+conventions:
+  - "The symbols of P1 and P2 hold in this shelf (notation/P.yaml). This file has the ones that are new here."
+  - "The lattice enthalpy is positive: it is the energy that takes one mole of the solid apart into ions in the gas. Some books have the other sign, and the text says so once."
+  - "In a ladder of energies the elements stand at zero. A step that costs energy goes up, a step that pays goes down, and an arrow and a word repeat what the colour says."
+  - "The tables of ions for 298.15 K count the electron as a gas with no enthalpy of its own, as the tables of the National Bureau of Standards do. An ionization energy is for 0 K. The difference, 6.197 kJ/mol for each electron, stands in the ladder."
+  - "The standard state is 1 bar and 298.15 K, unless the text says another thing."
+  - "Groups have the numbers 1 to 18."
+  - "An oxidation number stands above the atom in small upright figures with a sign. It is a rule of counting. The word charge is for an ion."
+  - "An electrode potential is a reduction potential. \"Acid\" is pH 0 and \"base\" is pH 14."
+  - "M is any metal, X any halogen and E any other main group element, all upright. D stands beside ²H for hydrogen-2."
+  - "Q⁰ to Q⁴ is a silicate tetrahedron that shares 0 to 4 of its corners. The small figure counts corners and no charge."
+  - "Distances in crystals and molecules are in pm."
+  - "An arrow of a reaction carries a substance or the word heat, light or electricity. It has no amounts, no times and no temperatures of a working procedure."
+  - "Positive and negative ions have the two colours of the ion tiles of P1. The size of a sphere follows a measured distance, or the caption says that it does not."
+
+symbols:
+  # I1 Main Group Chemistry
+  - latex: r_0
+    macro: ""
+    meaning: 'shortest distance between two ions in a crystal, measured'
+    concept: ""
+    volume: I1/02-why-salts-have-their-formulas
+    local: false
+  - latex: \Delta_\mathrm{L}H
+    macro: ""
+    meaning: 'lattice enthalpy, always positive'
+    concept: lattice-enthalpy
+    volume: I1/02-why-salts-have-their-formulas
+    local: false
+  - latex: M_\mathrm{A}
+    macro: ""
+    meaning: 'Madelung constant of a pattern of ions'
+    concept: madelung-constant
+    volume: I1/02-why-salts-have-their-formulas
+    local: false
+  - latex: n
+    macro: ""
+    meaning: 'Born exponent: how steeply two clouds of electrons push each other'
+    concept: ""
+    volume: I1/02-why-salts-have-their-formulas
+    local: true
+  - latex: z
+    macro: ""
+    meaning: 'oxidation number on the axis of a Frost diagram'
+    concept: oxidation-number
+    volume: I1/03-redox-maps-of-an-element
+    local: false
+  - latex: zE^\circ
+    macro: ""
+    meaning: 'height in a Frost diagram, in volts'
+    concept: frost-diagram
+    volume: I1/03-redox-maps-of-an-element
+    local: false
+  - latex: \alpha
+    macro: ""
+    meaning: 'share of the speed of light, v/c'
+    concept: ""
+    volume: I1/13-mercury-and-the-inert-pair
+    local: true
+  - latex: \gamma
+    macro: ""
+    meaning: '1/\sqrt{1-\alpha^2}: how much heavier a fast electron counts'
+    concept: ""
+    volume: I1/13-mercury-and-the-inert-pair
+    local: true

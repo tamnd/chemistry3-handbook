@@ -42,7 +42,7 @@ From the pressure of $\ce{CO2}$ that the doctor reports to the dissolved $\ce{CO
 A person at rest has \qty{24}{mmol/L} of $\ce{HCO3-}$ and a $\ce{CO2}$ pressure of \qty{5.33}{kPa}, which doctors call 40 mmHg.
 
 *At rest.* The dissolved $\ce{CO2}$ is $0.230 \times 5.33 = \qty{1.23}{mmol/L}$. So
-$$ \mathrm{pH} = 6.105 + \log_{10}\frac{24}{1.23} = 6.105 + 1.290 = 7.40. $$
+$$ \mathrm{pH} = \qty{6.105}{} + \log_{10}\frac{24}{\qty{1.23}{}} = \qty{6.105}{} + \qty{1.290}{} = \qty{7.40}{}. $$
 
 *A sick lung lets the pressure climb to* \qty{8.00}{kPa}. Now there are \qty{1.84}{mmol/L}, and the pH is $6.105 + \log_{10}(24/1.84) = 7.22$.
 

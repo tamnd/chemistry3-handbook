@@ -3,54 +3,70 @@
 # got from ammonia. The still picture is figs/F4/f4-07-arrow-chooser.py, with the same lines in the same order.
 inputs:
   - key: claim
-    label: {en: "The line"}
+    label: {en: "The line", vi: "Dòng"}
     min: 1
     max: 8
     step: 1
     start: 1
   - key: arrow
-    label: {en: "The sign: 1 plain, 2 two halves, 3 two heads, 4 curved, 5 with half a head, 6 open and double"}
+    label: {en: "The sign: 1 plain, 2 two halves, 3 two heads, 4 curved, 5 with half a head, 6 open and double", vi: "Dấu: 1 mũi tên thường, 2 hai nửa mũi tên, 3 hai đầu, 4 mũi tên cong, 5 mũi tên nửa đầu, 6 hai nét đầu rỗng"}
     min: 1
     max: 6
     step: 1
     start: 2
 readout:
   - key: fits
-    label: {en: "Lines of the eight for which this sign is good"}
+    label: {en: "Lines of the eight for which this sign is good", vi: "Số dòng, trong tám dòng, mà dấu này dùng được"}
     digits: 0
 say:
   r1:
     en: "Good. Methane burns until one of the two is used up, and the plain arrow says so."
+    vi: "Đúng. Methane cháy cho đến khi một trong hai chất đã hết, và mũi tên thường nói điều đó."
   w1:
     en: "Methane burns with oxygen until one of the two is used up. No way back is open. Which sign says this?"
+    vi: "Methane cháy với oxygen cho đến khi một trong hai chất đã hết. Không có đường quay lại. Dấu nào nói điều này?"
   r2:
     en: "Good. The acid splits and is made again all the time, and the two halves say so."
+    vi: "Đúng. Acid bị tách rồi được tạo lại, lúc nào cũng vậy, và hai nửa mũi tên nói điều đó."
   w2:
     en: "In vinegar the acid splits and is made again, both at the same time. Which sign says this?"
+    vi: "Trong giấm, acid bị tách và được tạo lại, cả hai việc cùng một lúc. Dấu nào nói điều này?"
   r3:
     en: "Good. These are two drawings of one ion, and nothing happens between them."
+    vi: "Đúng. Đây là hai hình vẽ của cùng một ion, và giữa chúng không có gì xảy ra."
   w3:
     en: "The same ion is drawn twice, and no atom has another place. Which sign says that nothing happens?"
+    vi: "Cùng một ion được vẽ hai lần, và không nguyên tử nào đổi chỗ. Dấu nào nói rằng không có gì xảy ra?"
   r4:
     en: "Good. The curved arrow with a full head moves the pair of ammonia to the proton."
+    vi: "Đúng. Mũi tên cong có đầu đầy đủ chuyển cặp electron của ammonia đến proton."
   w4:
     en: "A lone pair of ammonia makes a bond to a proton. Which sign moves two electrons?"
+    vi: "Một cặp tự do của ammonia tạo liên kết với một proton. Dấu nào chuyển hai electron?"
   r5:
     en: "Good. Half a head moves one electron. The other one goes to the left with a hook of its own."
+    vi: "Đúng. Nửa cái đầu chuyển một electron. Electron còn lại đi sang trái theo một mũi tên nửa đầu của riêng nó."
   w5:
     en: "Light parts a chlorine molecule, and one electron of the pair goes to the right atom. Which sign moves one electron?"
+    vi: "Ánh sáng tách một phân tử chlorine, và một electron của cặp đi về nguyên tử bên phải. Dấu nào chuyển một electron?"
   r6:
     en: "Good. This is a question: from what could I make the ester?"
+    vi: "Đúng. Đây là một câu hỏi: tôi có thể điều chế ester này từ những gì?"
   w6:
     en: "Somebody wants to make the ester and asks from what. Nothing has happened yet. Which sign asks this?"
+    vi: "Có người muốn điều chế ester này và hỏi phải đi từ những gì. Chưa có gì xảy ra cả. Dấu nào hỏi điều này?"
   r7:
     en: "Good. The plain arrow goes from the minus end to the plus end. Here it is the arrow of a dipole."
+    vi: "Đúng. Mũi tên thường đi từ đầu âm đến đầu dương. Ở đây nó là mũi tên của lưỡng cực."
   w7:
     en: "The left end of this molecule is a little negative, and the right end a little positive. Which sign goes from one end to the other?"
+    vi: "Đầu bên trái của phân tử này hơi âm, đầu bên phải hơi dương. Dấu nào đi từ đầu này đến đầu kia?"
   r8:
     en: "Good. The plain arrow says here that both electrons of the bond came from ammonia."
+    vi: "Đúng. Ở đây mũi tên thường nói rằng cả hai electron của liên kết là do ammonia cho."
   w8:
     en: "Both electrons of this bond came from ammonia, and now platinum has a share in them. Which sign goes from the giver to the metal?"
+    vi: "Cả hai electron của liên kết này là do ammonia cho, và bây giờ platinum có phần trong đó. Dấu nào đi từ bên cho đến kim loại?"
 checks:
   - in: {claim: 1, arrow: 2}
     out: {fits: 1, say: w1}

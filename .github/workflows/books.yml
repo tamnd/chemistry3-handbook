@@ -2,33 +2,11 @@ name: Books
 
 # The PDF and the EPUB of each volume with a written chapter.
 #   A tag vX.Y.Z:    `chb release` builds the books and makes the release with its notes (docs/releasing.md).
-#   A push to main:  the same books go to the prerelease "draft", so that the newest text always has a PDF and an EPUB.
-#   By hand:         the same as a push to main.
+#   By hand:         the same books of the newest text go to the prerelease "draft".
 
 on:
   push:
     tags: ["v*"]
-    branches: [main]
-    paths:
-      - .github/workflows/books.yml
-      - EDITION
-      - concepts/**
-      - constants/**
-      - content/**
-      - data/**
-      - elements.yaml
-      - figs/**
-      - i18n/**
-      - interactive/**
-      - labs/**
-      - lean/**
-      - mechanisms/**
-      - notation/**
-      - quantities/**
-      - refs/**
-      - structures/**
-      - substances/**
-      - thermo/**
   workflow_dispatch:
 
 permissions: {}

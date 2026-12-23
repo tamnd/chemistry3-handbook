@@ -1,0 +1,3 @@
+- Added: P1 Chapter 5, The Bar Code of Light, in Vietnamese, with its 45 figures.
+- Changed: P1 Chapter 5, four displayed equations in Sections 5.1 and 5.2 write their numbers with `\qty`, so that each language gets its own decimal sign. The values are the same.
+- Changed: Vietnamese P1 Chapters 1 to 3, the marks of the second reading: clearer sentences on errors, "lần đo" for a measurement in place of "lần chạy", and one form for captions and headings.

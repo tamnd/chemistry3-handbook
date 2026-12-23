@@ -79,7 +79,7 @@ Chưa có bạn đọc nào gửi kết quả về. Đây là những nguyên nh
 - **Thêm acid mà cốc 5 sủi bọt mạnh.** Vậy là trong cốc vẫn còn soda. Acid của cốc 5 có đúng 3 g không, và bột đã tan hết chưa?
 - **Khối lượng mất đi ở cốc nào cũng quá nhỏ.** Có thể bạn đã lấy nhầm bột nở. Trong bột nở có soda, nhưng còn có tinh bột và một acid riêng của nó.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Lấy 1,0 g soda cho mỗi cốc. Hãy vẽ lượng khí được hứa trước. Bây giờ chỗ gấp khúc ở đâu, và đoạn nằm ngang cao bao nhiêu?
 - Lấy 100 mL nước. Lượng khí ở lại nhiều hơn bao nhiêu?

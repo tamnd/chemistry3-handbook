@@ -23,7 +23,7 @@ Nitơ và oxygen tạo thành nhiều chất khí. Khí thứ nhất có 36,35 p
 :::
 
 ::: figure fig:ato-problem-melted {fig=p1-01-problem-melted width=1}
-Cho @exr:ato-melted. Mỗi quả cầu là một nguyên tử kim loại. Các ô to bằng nhau.
+Dùng cho @exr:ato-melted. Mỗi quả cầu là một nguyên tử kim loại. Các ô to bằng nhau.
 :::
 
 ::: exercise exr:ato-ladybird {level=1 kind=computation}
@@ -58,7 +58,7 @@ Sắt tạo thành ba oxide. @fig:ato-problem-iron-oxides cho biết lượng ox
 :::
 
 ::: figure fig:ato-problem-iron-oxides {fig=p1-01-problem-iron-oxides width=1}
-Cho @exr:ato-iron-oxides. Lượng oxygen đi với 100 g sắt trong ba oxide.
+Dùng cho @exr:ato-iron-oxides. Lượng oxygen đi với 100 g sắt trong ba oxide.
 :::
 
 ::: exercise exr:ato-full-stop {level=2 kind=estimation}
@@ -76,7 +76,7 @@ Bụi lơ lửng trong không khí hàng giờ, hòn đá thì không. @fig:ato-
 :::
 
 ::: figure fig:ato-problem-dust {fig=p1-01-problem-dust width=0.85}
-Cho @exr:ato-dust. Trong một giây, ở 20 °C, giọt nước rơi bao xa, và nó thường đi được bao xa nhờ các cú va. Trên cả hai trục, những bước bằng nhau ứng với những số lần bằng nhau. Tính theo định luật Stokes và công thức của Einstein.
+Dùng cho @exr:ato-dust. Trong một giây, ở 20 °C, giọt nước rơi bao xa, và nó thường đi được bao xa nhờ các cú va. Trên cả hai trục, những bước bằng nhau ứng với những số lần bằng nhau. Tính theo định luật Stokes và công thức của Einstein.
 :::
 
 ::: exercise exr:ato-five-planes {level=2 kind=data}

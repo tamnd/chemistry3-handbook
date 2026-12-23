@@ -1,0 +1,40 @@
+# E1, chapter 3. Pure hydroxyapatite at 37 degrees C in water with calcium and four times as much phosphate, ionic strength 0.05. The constants are those of
+# mcdowell1977 (solubility product 2.35e-59), and the activities follow Davies. The still picture is figs/E1/e1-03-no-single-wall.py.
+inputs:
+  - key: ca
+    label: {en: "Calcium in the water, mmol/L", vi: "Calcium trong nước, mmol/L"}
+    min: 0.1
+    max: 3
+    step: 0.1
+    start: 1
+  - key: ph
+    label: {en: "pH at the tooth", vi: "pH ở bề mặt răng"}
+    min: 4.4
+    max: 6.6
+    step: 0.1
+    start: 6
+readout:
+  - key: balance
+    label: {en: "The balance lies at pH", vi: "Cân bằng nằm ở pH"}
+    digits: 1
+  - key: far
+    label: {en: "Your point lies above it by", vi: "Điểm của bạn cao hơn nó"}
+    digits: 1
+say:
+  goes:
+    en: "Under the line. More mineral goes than comes. Two ways lead back: a higher pH, or more calcium."
+    vi: "Dưới đường. Khoáng ra nhiều hơn vào. Có hai cách để trở lại: pH cao hơn, hoặc nhiều calcium hơn."
+  comes:
+    en: "Over the line. More mineral comes than goes."
+    vi: "Trên đường. Khoáng vào nhiều hơn ra."
+  still:
+    en: "On the line. As much comes as goes, and the crystal stays as it is."
+    vi: "Ngay trên đường. Vào bao nhiêu thì ra bấy nhiêu, và tinh thể giữ nguyên."
+# The same sum in Python (figs/E1/_e1_03.py, balance) gives 5.687549, 5.337811 and 4.991291 for 0.5, 1 and 2 mmol/L.
+checks:
+  - in: {ca: 0.5, ph: 5.5}
+    out: {balance: 5.6875488074, far: -0.1875488074, say: goes}
+  - in: {ca: 1, ph: 5.5}
+    out: {balance: 5.3378109089, say: comes}
+  - in: {ca: 2, ph: 5}
+    out: {balance: 4.9912911377, far: 0.0087088623, say: still}

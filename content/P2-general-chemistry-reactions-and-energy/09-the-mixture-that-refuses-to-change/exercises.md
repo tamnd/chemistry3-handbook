@@ -30,7 +30,7 @@ Three ethanoate buffers stand side by side. A has \qty{4}{mmol} of acid and \qty
 
 ::: exercise exr:buf-mistake-volume {level=1 kind=computation}
 A friend has 100 mL of a buffer with \qty{0.10}{mol/L} ethanoic acid and \qty{0.10}{mol/L} ethanoate. To it go 50 mL of hydrochloric acid with \qty{0.050}{mol/L}. He writes
-$$ \mathrm{pH} = 4.76 + \log_{10}\frac{0.10 - 0.050}{0.10 + 0.050} = 4.28. $$
+$$ \mathrm{pH} = \qty{4.76}{} + \log_{10}\frac{\qty{0.10}{} - \qty{0.050}{}}{\qty{0.10}{} + \qty{0.050}{}} = \qty{4.28}{}. $$
 Where is the slip? What is the right pH?
 :::
 
