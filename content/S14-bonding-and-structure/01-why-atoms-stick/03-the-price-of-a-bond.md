@@ -52,9 +52,9 @@ $$ \ce{2 H2 + O2 -> 2 H2O}. $$
 How much energy comes out for two molecules of water?
 
 *Solve.* First we pay. Two bonds H-H and one bond O=O must break:
-$$ 2 \times 4.52\ \text{eV} + 5.17\ \text{eV} = 14.2\ \text{eV}. $$
+$$ 2 \times \qty{4.52}{}\ \text{eV} + \qty{5.17}{}\ \text{eV} = \qty{14.2}{}\ \text{eV}. $$
 Then we earn. Each water molecule has two bonds O-H, so four of them are made:
-$$ 4 \times 4.80\ \text{eV} = 19.2\ \text{eV}. $$
+$$ 4 \times \qty{4.80}{}\ \text{eV} = \qty{19.2}{}\ \text{eV}. $$
 The difference is $19.2 - 14.2 = 5.0$ eV. So much comes out.
 
 *Look back.* Both numbers are large, and the heat of the flame is only the small rest. The flame is hot because the new bonds are dearer than the old ones. No bond "had" this heat in it. (The water is steam here. When steam becomes liquid, a little more comes out.)
@@ -88,9 +88,9 @@ One question is left. If burning gives energy, why does a mixture of hydrogen an
 All particles in a warm room shake and hit each other. At 25 °C the size of this shaking is about 0.026 eV for each particle. Compare it with the price of $\ce{H2}$, 4.52 eV, and with the hold of two argon atoms, 0.0123 eV [@patkowski2010].
 
 *Solve.* For hydrogen we divide:
-$$ \frac{4.52}{0.026} = 174. $$
+$$ \frac{\qty{4.52}{}}{\qty{0.026}{}} = 174. $$
 The bond costs more than 170 times the usual shaking. For argon we get
-$$ \frac{0.0123}{0.026} = 0.47. $$
+$$ \frac{\qty{0.0123}{}}{\qty{0.026}{}} = \qty{0.47}{}. $$
 The hold of two argon atoms is less than half of the shaking.
 
 *Look back.* Hydrogen in a steel bottle stays $\ce{H2}$ for years. Two argon atoms that stick together are thrown apart by one of the next hits. This is why argon in a room is a gas of single atoms. In the cold the shaking is smaller, and then even argon holds together. It becomes a liquid at −186 °C [@rossini1952].

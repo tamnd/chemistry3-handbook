@@ -27,10 +27,10 @@ readout:
 say:
   guess:
     en: "Say it before you look: give, share, pool, or no bond?"
-    vi: "Hãy nói trước khi xem: cho nhận, dùng chung, góp chung, hay không có liên kết?"
+    vi: "Hãy nói trước khi xem: cho đi, dùng chung, góp chung, hay không có liên kết?"
   give:
     en: "A metal with a non-metal: give. Electrons move over, and ions with plus and minus hold each other."
-    vi: "Kim loại với phi kim: cho nhận. Electron chuyển sang, và các ion dương và âm giữ nhau."
+    vi: "Kim loại với phi kim: cho đi. Electron chuyển sang, và các ion dương và âm giữ nhau."
   share:
     en: "Two non-metals: share. Two nuclei hold a pair of electrons between them, or more than one."
     vi: "Hai phi kim: dùng chung. Hai hạt nhân cùng giữ một cặp electron ở giữa, hoặc nhiều cặp hơn."
