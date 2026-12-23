@@ -8,7 +8,7 @@ H = 1.75
 YEAR = 365.25 * 86400
 TIMES = ((1e-9, "1 ns"), (1e-6, "1 µs"), (1e-3, "1 ms"), (1, "1 s"), (60, "1 min"), (3600, "1 h"), (86400, "1 day"), (YEAR, "1 year"), (100 * YEAR, "100 years"), (4.54e9 * YEAR, "age of the Earth"))
 G = [round(height(1 / t, 298.15), 1) for t, _ in TIMES]
-assert G == [21.7, 38.8, 55.9, 73.0, 83.2, 93.3, 101.2, 115.8, 127.3, 171.0]
+assert G == [21.7, 38.8, 55.9, 73.0, 83.2, 93.3, 101.2, 115.8, 127.2, 171.0]
 X0, X1 = 0.45, 12.9
 
 
@@ -18,7 +18,7 @@ def x(g):
 
 @figure("p4-08-height-to-time", size=(FULL, H), kind="graph",
         alt="A ruler for 25 degrees Celsius. Above, the height from 0 to 180 kilojoules per mole. Below, the mean wait: 1 nanosecond at 21.7, 1 microsecond at 38.8, 1 millisecond at 55.9, "
-            "1 second at 73.0, 1 hour at 93.3, 1 day at 101.2, 1 year at 115.8, 100 years at 127.3, and the age of the Earth at 171.0.")
+            "1 second at 73.0, 1 hour at 93.3, 1 day at 101.2, 1 year at 115.8, 100 years at 127.2, and the age of the Earth at 171.0.")
 def ruler(c):
     page(c, FULL, H)
     c.rounded_rect(X0 - 0.25, 1.95, X1 + 0.3, 2.65, 0.08, color=INK, fill=tint(FORMED, 0.88), width=0.8, layer=UNDER)

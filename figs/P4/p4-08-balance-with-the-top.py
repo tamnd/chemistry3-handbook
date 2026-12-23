@@ -4,7 +4,7 @@ from _p4_08 import FORWARD, FULL, GREY, INK, PASS, SMALL, USED, boxed, land, lin
 
 from chb.figlib import figure
 
-H = 3.0
+H = 2.6
 FLOOR, STEP = 1.0, 0.86
 FILLED = (24, 12, 6, 3, 1)                             # on the five steps of the ladder: each step has half of the one below
 
@@ -13,8 +13,6 @@ def ground(x):
     """The left valley, the pass at x = 8.3 and the way down."""
     if x < 1.0:
         return FLOOR + 3.9 * (1 - x) ** 2
-    if x < 5.9:
-        return FLOOR
     return FLOOR + 4.05 * math.exp(-((x - 8.3) / 1.25) ** 2) if x < 8.3 else 0.35 + 4.7 * math.exp(-((x - 8.3) / 1.35) ** 2)
 
 
@@ -28,7 +26,7 @@ def ladder(c):
         y = FLOOR + 0.12 + i * STEP
         c.segment((1.1, y), (5.7, y), color="muted", width=0.7)
         for j in range(n):
-            c.circle((1.25 + 0.185 * j, y + 0.13), 0.08, n=26, color=USED, fill=tint(USED, 0.55), width=0.6)
+            c.circle((1.25 + 0.155 * j, y + 0.13), 0.08, n=26, color=USED, fill=tint(USED, 0.55), width=0.6)
     for i in range(4):
         y = FLOOR + 0.12 + i * STEP
         c.arrow((5.15, y + 0.12), (5.15, y + STEP - 0.05), color=FORWARD, width=1.2)

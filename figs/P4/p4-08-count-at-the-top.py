@@ -28,7 +28,7 @@ def count(c):
         k = GREY if back else FORWARD
         walker(c, x, T + 0.03, 0.95, k, back=back)
         s = -1 if back else 1
-        c.arrow((x + 0.18 * s, T + 1.2), (x + 0.75 * s, T + 1.2), color=k, width=1.4)
+        c.arrow((x - 0.32 * s, T + 1.25), (x + 0.36 * s, T + 1.25), color=k, width=1.4)
     for x, back in ((1.2, False), (2.9, False), (2.0, True), (11.3, False), (12.6, True)):
         walker(c, x, ground(x), 0.6, "muted", back=back)
     c.arrow((A, T - 0.35), (B, T - 0.35), color=PASS, width=0.9, both=True)

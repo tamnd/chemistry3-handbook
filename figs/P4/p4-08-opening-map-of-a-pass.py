@@ -69,5 +69,5 @@ def opening(c):
     c.text((P[0], P[1] + 0.33), "the pass", pos="above", color=PASS, halo=True, gap=2)
     text(c, 1.75, 6.9, "left valley", INK, halo=True)
     text(c, 11.8, 6.9, "right valley", INK, halo=True)
-    for x, y, b in ((0.8, 1.2, False), (1.6, 2.3, True), (2.5, 1.0, False), (3.2, 5.0, True), (0.9, 4.9, False), (2.2, 5.4, False)):
+    for x, y, b in ((0.8, 1.2, False), (1.6, 2.3, True), (2.5, 1.0, False), (2.75, 4.1, True), (0.9, 4.9, False), (2.2, 5.4, False)):
         walker(c, x, y, 0.62, INK, back=b)

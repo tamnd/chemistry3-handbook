@@ -4,6 +4,7 @@ The bond that forms is brown and the bond that breaks is blue, as in the whole v
 way back is red. The numbers of the text are checked here and in the programs with an `assert`.
 """
 
+import functools
 import math
 import os
 
@@ -105,6 +106,7 @@ ZA = _bends(GRID, Z)
 ZB, ZAB = _bends(GRID, Z.T).T, _bends(GRID, ZA.T).T
 
 
+@functools.lru_cache(maxsize=None)
 def energy(a, b):
     """The energy of three hydrogen atoms in a row, in kJ/mol above H + H2: a smooth surface through the points of the map."""
     i, u, du = _weights(GRID, a)

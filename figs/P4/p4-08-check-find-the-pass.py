@@ -29,7 +29,7 @@ def find(c):
     for v in (20, 40, 60, 70, 80, 90, 100, 110):
         for q in pl.contour(low, (x0, x1, y0, y1), v, n=120):
             c.path([f(*r) for r in q], color=INK if v < 70 else "muted", width=0.9)
-    for v, near in ((20, (-1.75, 0.0)), (40, (-1.75, 0.4)), (60, (-1.75, 0.8)), (20, (1.75, 1.0)), (40, (1.75, 1.2)), (60, (1.75, 1.6)), (90, (1.75, 2.0)), (90, (-1.75, 1.35)),
+    for v, near in ((20, (-1.75, 0.0)), (40, (-1.75, 0.4)), (60, (-1.75, 0.8)), (40, (1.75, 1.2)), (60, (1.75, 1.6)), (90, (1.75, 2.0)), (90, (-1.75, 1.35)),
                     (110, (1.6, -2.2))):
         q = min((tuple(r) for u in pl.contour(low, (x0, x1, y0, y1), v, n=120) for r in u), key=lambda r: math.dist(r, near))
         c.text(f(*q), str(v), pos="center", size=SMALL, color="muted", halo=True)

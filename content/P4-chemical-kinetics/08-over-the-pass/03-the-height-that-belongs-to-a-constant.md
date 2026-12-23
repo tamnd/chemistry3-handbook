@@ -30,7 +30,7 @@ The others follow in the same way.
 | 1 hour | 93.3 |
 | 1 day | 101.2 |
 | 1 year | 115.8 |
-| 1 century | 127.3 |
+| 1 century | 127.2 |
 | the age of the Earth | 171.0 |
 
 Each factor of a thousand in the time costs 17.1 kJ/mol, three stairs of 5.7 (@sec:hil-factor in O1). If you know the half-life and not the mean wait, then $k = \ln 2/t_{1/2}$, and the height is $RT\ln(1/\ln 2) = 0.9$ kJ/mol larger. For a half-life of one hour it is 94.2 kJ/mol.

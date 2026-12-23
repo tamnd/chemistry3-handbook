@@ -1,13 +1,13 @@
 """P4, Chapter 8, fig:pas-short-strip. A short piece and one three times as long: the same number crosses in a minute."""
 
-from _p4_08 import FORWARD, FULL, INK, LAND, PASS, SMALL, land, np, page, text, walker
+from _p4_08 import FORWARD, FULL, INK, LAND, PASS, SMALL, land, math, np, page, text, walker
 
 from chb.figlib import figure
 
 H = 2.4
 T = 3.6
 PIECES = ((3.3, 1.35, 2, 1), (9.9, 4.05, 6, 3))          # middle, length in cm, how many go right, minutes from stone to stone
-assert len({n / m for _, _, n, m in PIECES}) == 1 and PIECES[1][1] == 3 * PIECES[0][1]
+assert len({n / m for _, _, n, m in PIECES}) == 1 and math.isclose(PIECES[1][1], 3 * PIECES[0][1])
 
 
 @figure("p4-08-short-strip", size=(FULL, H), kind="drawing",

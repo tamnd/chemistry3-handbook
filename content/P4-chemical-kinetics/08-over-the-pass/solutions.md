@@ -57,7 +57,7 @@ Two years are $6.31 \times 10^{7}$ s. From $0.90 = \mathrm{e}^{-kt}$ follows $k 
 :::
 
 ::: solution exr:pas-read-a-map
-*(a)* @@MAPA@@ The bond $b$ was not allowed to give way. At the pass both bonds are 93 pm long, and this is cheaper.
+*(a)* About 64 kJ/mol, between the lines for 50 and 75. This is 22 more than at the pass. The bond $b$ was not allowed to give way. At the pass both bonds are 93 pm long, and this is cheaper.
 
 *(b)* On the diagonal $a = b$, from the wall at the lower left, over the pass, to the plain.
 

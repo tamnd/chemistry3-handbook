@@ -44,4 +44,4 @@ def traffic(c):
         text(c, m, 6.15, head, "ink")
         text(c, m, 5.4, "as many to the right as to the left" if full else "the stream from the left is the same", "muted", size=SMALL)
         text(c, x0 + 1.15, 0.88, "left valley", "ink", size=SMALL)
-        text(c, x0 + W - 1.15, 0.88, "right valley" + ("" if full else ", empty"), "ink", size=SMALL)
+        text(c, x0 + W - 1.15, 0.88, "right valley" if full else "empty", "ink", size=SMALL)

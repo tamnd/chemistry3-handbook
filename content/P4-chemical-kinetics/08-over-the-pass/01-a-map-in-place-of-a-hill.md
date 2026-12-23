@@ -33,7 +33,7 @@ Read the map slowly, as you would read a new city.
 - *At the lower right* $a$ is large and $b$ is 74 pm. This is a free atom and a molecule: the start. The floor of the valley runs to the right without an end, because the energy does not change when an atom far away goes still further.
 - *At the upper left* the letters have changed places: the end. The map is its own mirror image, because all three atoms are alike.
 - *At the lower left* all atoms are squeezed together, and the energy shoots up like a wall.
-- *At the upper right* both distances are large. Three single atoms stand there on a high plain. The plain lies @@PLAIN@@ kJ/mol above the valley: this is what it costs to pull $\ce{H2}$ apart.
+- *At the upper right* both distances are large. Three single atoms stand there on a high plain. The plain lies 453 kJ/mol above the valley: this is what it costs to pull $\ce{H2}$ apart.
 
 The first way that you might think of is the way over the plain: break the bond, and then make the new one. It costs more than 450 kJ/mol. The map has something better.
 
@@ -78,9 +78,16 @@ A point on the way, and the three atoms that belong to it. On the web page you m
 ::: example ex:pas-read-the-way (What happens on the way up?)
 How much does the old bond give way while the atom comes? Read the best way of @fig:pas-stretch-while-you-push at some places.
 
-@@WAYTABLE@@
+| $a$, pm | $b$, pm | energy, kJ/mol |
+| --- | --- | --- |
+| 200 | 74.5 | 4 |
+| 150 | 75.6 | 17 |
+| 120 | 79.2 | 32 |
+| 110 | 82.2 | 37 |
+| 100 | 87.3 | 40.5 |
+| 93 | 93.0 | 41.6 |
 
-@@WAYTEXT@@
+On this map the free molecule has a bond of 74.3 pm. When the atom has come to 150 pm, the bond is only 1 pm longer, and 17 of the 42 kJ/mol are paid. At 120 pm three quarters of the price are paid, and the bond is 5 pm longer. Most of the stretch comes at the end: the last 10 kJ/mol bring 14 pm. So the atom first pushes against a stiff molecule, and only near the top does the old bond give way.
 :::
 
 A last warning. The map belongs to three atoms in a line. Three atoms can also bend, and then there are three distances and no sheet of paper is large enough. For $\ce{H + H2}$ we lose nothing: every bend makes the pass higher, so the straight one is the pass of the full surface as well. A molecule with $N$ atoms has $3N - 6$ of these directions. For ethane this is 18. Nobody can draw such a map. But the definition does not need a drawing: no slope anywhere, a top in one direction, a bottom in all others. A program can test this for any number of atoms, and this is how passes are found today.
