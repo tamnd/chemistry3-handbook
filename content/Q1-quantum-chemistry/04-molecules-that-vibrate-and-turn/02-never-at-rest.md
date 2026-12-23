@@ -69,8 +69,8 @@ This is the answer to the question at the start of the chapter. $\ce{D2}$ needs 
 
 In @fig:vib-swap-the-isotope the masses change step by step. HD lies between the two. A molecule of two infinitely heavy atoms would lie still at the bottom, and only such a molecule would.
 
-::: figure fig:vib-swap-the-isotope {fig=q1-04-swap-the-isotope width=1}
-The lowest levels of $\ce{H2}$, HD, $\ce{D2}$ and $\ce{T2}$ in one valley, and what each one needs to break. The heavier the atoms, the deeper the molecule sits.
+::: figure fig:vib-swap-the-isotope {fig=q1-04-swap-the-isotope interactive=swap-the-isotope width=1}
+The lowest levels of $\ce{H2}$, HD, $\ce{D2}$ and $\ce{T2}$ in one valley, and what each one needs to break. The heavier the atoms, the deeper the molecule sits. In the web edition you can choose each nucleus.
 :::
 
 ## The ratio of two lines {#sec:vib-ratio}

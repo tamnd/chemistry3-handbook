@@ -1,0 +1,55 @@
+# Q1, chapter 4. The square of the functions of a spring, drawn against the place in units of the turning point, so that the curve of the ball stays the same for
+# every level. The still picture is figs/Q1/q1-04-climb-the-ladder.py.
+inputs:
+  - key: n
+    label: {en: "Level, <var>v</var>", vi: "Mức, <var>v</var>"}
+    min: 0
+    max: 30
+    step: 1
+    start: 0
+  - key: avg
+    label: {en: "Average over the small hills (1 = yes)", vi: "Lấy trung bình qua các đỉnh nhỏ (1 = có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: hills
+    label: {en: "Hills", vi: "Số đỉnh"}
+    digits: 0
+  - key: middle
+    label: {en: "In the middle half of the swing (ball: 33.3 %)", vi: "Trong nửa giữa của dao động (quả cầu: 33,3 %)"}
+    unit: "%"
+    digits: 1
+  - key: beyond
+    label: {en: "Beyond the turning points (ball: 0)", vi: "Ngoài hai điểm quay lại (quả cầu: 0)"}
+    unit: "%"
+    digits: 1
+say:
+  bottom:
+    en: "The lowest level has one hill in the middle. There the ball is fastest and is seen least often."
+    vi: "Mức thấp nhất có một đỉnh ở giữa. Ở đó quả cầu chạy nhanh nhất và ít khi được nhìn thấy nhất."
+  low:
+    en: "One hill more for each step. The ball is still a poor picture."
+    vi: "Mỗi bậc thêm một đỉnh. Quả cầu vẫn là một hình ảnh kém chính xác."
+  many:
+    en: "The outer hills are the highest, and all hills lie around the grey curve of the ball. Now average over them."
+    vi: "Các đỉnh ngoài cùng cao nhất, và mọi đỉnh nằm quanh đường xám của quả cầu. Bây giờ hãy lấy trung bình."
+  same:
+    en: "The average follows the ball nearly everywhere. The two differ only near the turning points."
+    vi: "Đường trung bình đi theo quả cầu ở hầu hết mọi chỗ. Hai đường chỉ khác nhau gần hai điểm quay lại."
+  few:
+    en: "Here are too few hills for an average. Climb to level 3 or higher."
+    vi: "Ở đây có quá ít đỉnh để lấy trung bình. Hãy lên mức 3 hoặc cao hơn."
+# From a second program: Hermite polynomials with 400 Gauss points. For level 0 the two numbers are erf(1/2) and 1 - erf(1).
+checks:
+  - in: {n: 0, avg: 0}
+    out: {hills: 1, middle: 52.04998778130465, beyond: 15.729920705028523, say: bottom}
+  - in: {n: 1, avg: 1}
+    out: {hills: 2, middle: 31.772966966377748, beyond: 11.161022509470442, say: few}
+  - in: {n: 1, avg: 0}
+    out: {hills: 2, middle: 31.772966966377748, beyond: 11.161022509470442, say: low}
+  - in: {n: 12, avg: 0}
+    out: {hills: 13, middle: 31.75619262229169, beyond: 5.6844489174, say: many}
+  - in: {n: 30, avg: 1}
+    out: {hills: 31, middle: 34.00281763528327, beyond: 4.2500988261, say: same}
