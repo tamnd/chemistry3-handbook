@@ -1,0 +1,15 @@
+key: cheung2009
+type: article
+authors: [Derek Cheung]
+title: "The Adverse Effects of Le Châtelier's Principle on Teacher Understanding of Chemical Equilibrium"
+journal: Journal of Chemical Education
+volume: 86
+number: 4
+year: 2009
+pages: 514
+doi: 10.1021/ed086p514
+url: https://doi.org/10.1021/ed086p514
+open: false
+note: "Three open questions for 33 teachers in secondary schools in Hong Kong. For this book only the abstract was read."
+uses:
+  P3/13: "Research on trust in the rule of Le Chatelier."
