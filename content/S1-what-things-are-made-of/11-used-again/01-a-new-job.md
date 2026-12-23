@@ -24,7 +24,7 @@ First it is a shirt, and Sam grows. Now the shirt is too small.
 
 Grandfather cuts it. Now it is a cloth for the table.
 
-One day the cloth has many holes. Then grandfather puts it into Teddy's old pillow. Now the pillow is thick and soft again.
+One day the cloth has many holes. Then Grandfather puts it into Teddy's old pillow. Now the pillow is thick and soft again.
 
 The job is new each time. What is the same each time?
 

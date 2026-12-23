@@ -7,3 +7,5 @@ year: 1967
 url: https://www.nobelprize.org/uploads/2018/06/eigen-lecture.pdf
 open: true
 note: How one times reactions that finish in a millionth of a second. The rate constant of H+ with OH- is on page 193.
+uses:
+  P4/12: "The constant of the two fast ions with its distance, and the test with the viscosity."
