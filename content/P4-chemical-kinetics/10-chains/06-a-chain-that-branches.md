@@ -84,9 +84,9 @@ Nobody did at first.
 
 Phosphorus glows in the dark in air. In the eighteenth century people noticed that it does not glow in pure oxygen, and that it stops when the oxygen gets too little [@nobelchemistry1956]. In 1926 Yulii Khariton and Zinaida Valta in Leningrad looked at this again, and found a sharp border. Below it, nothing. Above it, the glow.
 
-Max Bodenstein, now the first man of the subject, wrote that this *must be wrong*. A rate does not jump from nothing to a flame. It was the same Bodenstein whose table of 1907 opened this chapter.
+Max Bodenstein, now the first man of the subject, said that this *must be wrong* [@nobelchemistry1956]. At that time nobody could see how a rate jumps from nothing to a flame. It was the same Bodenstein whose table of 1907 opened this chapter.
 
-Nikolai Semenov, the head of the laboratory in Leningrad, did not give up. He and his people did the work again, and they saw what branching means: the border is the place where $\varphi$ goes through zero. In Oxford, Cyril Hinshelwood found the second border with another pair of gases, hydrogen and oxygen, and the end with a third partner as its reason. Bodenstein saw that he had been wrong and helped to make the new idea known. In 1956 Semenov and Hinshelwood had the Nobel Prize together.
+Nikolai Semenov, the head of the laboratory in Leningrad, did not give up. He did the work again and found the border again, and a second one at high pressure. The reason came from an idea of Christiansen and Hendrik Kramers from 1923, which they had not followed: a step can give two carriers for one. The border is the place where $\varphi$ goes through zero. In Oxford, Cyril Hinshelwood found a second border too, with hydrogen and oxygen, and he saw its reason: the end with a third partner [@semenov1956, page 492]. In 1956 Semenov and Hinshelwood had the Nobel Prize together.
 
 ::: figure fig:whl-limits {fig=p4-10-story-of-the-limits width=1}
 From a glow to a border. Sources: the speech at the Nobel ceremony [@nobelchemistry1956] and the lecture of Semenov [@semenov1956].

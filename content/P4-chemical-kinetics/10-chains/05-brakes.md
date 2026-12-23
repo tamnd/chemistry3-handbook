@@ -22,7 +22,7 @@ An **inhibitor** is a substance that slows a reaction down already in a small am
 
 Why is a trace enough? Because it fights with the carriers and not with the substance. In the gas of 1907 there was one carrier for 860,000 molecules of bromine. And one carrier that is lost is not one molecule of product that is lost. *It is two hundred turns that never happen.* The longer the chain, the stronger the brake.
 
-O1 has oil that goes bad in air (@sec:rad-oil), and vitamin E as its brake (@def:rad-antioxidant). Christiansen saw this in 1924 for reactions in general, and three years later Hans Bäckström tested it in Princeton and later in Stockholm. He used reactions that light starts. If the brake breaks chains, it must also shorten the chains that begin with light, and it did [@semenov1956, page 494].
+O1 has oil that goes bad in air (@sec:rad-oil), and vitamin E as its brake (@def:rad-antioxidant). In 1924 Christiansen said that a trace can work in this way in general, and three years later Bäckström tested it [@semenov1956, page 494]. He took reactions that run in the dark and also with light. With light he could count the turns for each portion, and there were ten thousand and more. So these were chains. If a brake breaks chains, the same brakes must hold the reaction in the dark too, and in the same measure. They did [@hinshelwood1929, pages 170 and 171].
 
 ## Then it waits {#sec:whl-waits}
 
