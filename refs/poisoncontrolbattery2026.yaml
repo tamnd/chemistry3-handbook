@@ -13,6 +13,8 @@ uses:
   A1/10: "The button battery of the scale, in the lab with two depths of tea."
   A1/11: "The battery of the scale, in the labs with food colour."
   A1/14: "The two hours after which a swallowed button battery has done severe damage, for the scale of the home lab."
+  A2/05: "The button battery of the lamp, in the lab with red water."
+  F5/05: "The button battery of the kitchen scale, in the lab with a cup that cools."
   I1/02: "The button battery of the scale, in the lab with salt crystals."
   I1/06: The button battery of the scale, in the lab with an eggshell.
   P3/02: "The button battery of the scale and of the thermometer, in the lab with sand."
@@ -24,6 +26,7 @@ uses:
   S15/02: "The button battery of the pocket scale, in the lab with foil."
   S15/03: What a swallowed button battery does, for the home lab.
   S15/06: "What a swallowed button battery does, for the lab with the scale."
+  S15/07: "What a swallowed button battery does, for the lab with five cups."
   S15/08: "What a swallowed button battery does, for the lab with the scale."
+  S15/12: "The button battery of the pocket scale, in the lab with a hundred drops."
   S2/11: The two hours after which a swallowed button battery has done severe damage, in the note about things for the collection point.
-  A2/05: "The button battery of the lamp, in the lab with red water."

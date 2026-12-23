@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.43pt" height="201.67pt" viewBox="0 0 358.43 201.67">
 <!-- figure a1-06-size-of-the-cloud from figs/A1/a1-06-size-of-the-cloud.py, function size; fig:act-size -->
-<metadata id="m3-figure">{"name": "a1-06-size-of-the-cloud", "source": "figs/A1/a1-06-size-of-the-cloud.py", "function": "size", "labels": ["fig:act-size"], "sha256": "9a1942f567593376fa514a28c658ce1c2459efa8fd13e67bd08dc25e85fe541d", "kind": "graph", "alt": "The thickness of the cloud against the ionic strength on two axes of factors of ten. It falls on a straight line from 9.6 nm at 0.001 mol/L through 0.96 nm at 0.1 to 0.30 nm at 1 mol/L, the size of a water molecule."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-size-of-the-cloud", "source": "figs/A1/a1-06-size-of-the-cloud.py", "function": "size", "labels": ["fig:act-size"], "sha256": "959c40451ee93bf3f2ba1c5def6b1e8be58c6016ffcb6f97e4527954e28ef9b2", "kind": "graph", "alt": "The thickness of the cloud against the ionic strength on two axes of factors of ten. It falls on a straight line from 9.6 nm at 0.001 mol/L through 0.96 nm at 0.1 to 0.30 nm at 1 mol/L, the size of a water molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

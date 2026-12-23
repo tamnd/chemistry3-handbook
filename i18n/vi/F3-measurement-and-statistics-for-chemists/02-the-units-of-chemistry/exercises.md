@@ -77,7 +77,7 @@ Trong một công thức về điện cực có $e^{nFE/(RT)}$, với $F = \qty{
 :::
 
 ::: exercise exr:usi-as-carbonate {level=2 kind=data}
-Các phòng thí nghiệm ở Hoa Kì thích ghi hydrogencarbonate thành "độ kiềm, mg/L tính theo $\ce{CaCO3}$". Họ hỏi: bao nhiêu calcium carbonate thì có cùng điện tích ấy? Với sông Mississippi của chương này, đó là 93 mg/L. Calcium carbonate có 100,09 g/mol, và ion carbonate trong đó có hai điện tích. Hãy tìm hydrogencarbonate theo mg/L, với 61,02 g/mol, và so với 113 mg/L trong bảng. Trong mấy chữ "tính theo $\ce{CaCO3}$", chữ nào nguy hiểm cho một người đọc đang vội?
+Các phòng thí nghiệm ở Hoa Kỳ thích ghi hydrogencarbonate thành "độ kiềm, mg/L tính theo $\ce{CaCO3}$". Họ hỏi: bao nhiêu calcium carbonate thì có cùng điện tích ấy? Với sông Mississippi của chương này, đó là 93 mg/L. Calcium carbonate có 100,09 g/mol, và ion carbonate trong đó có hai điện tích. Hãy tìm hydrogencarbonate theo mg/L, với 61,02 g/mol, và so với 113 mg/L trong bảng. Trong mấy chữ "tính theo $\ce{CaCO3}$", chữ nào nguy hiểm cho một người đọc đang vội?
 :::
 
 ## Cho một buổi tối dài
