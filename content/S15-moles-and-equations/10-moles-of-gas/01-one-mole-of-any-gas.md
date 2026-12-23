@@ -14,7 +14,7 @@ Chapter 4 has the first half of the reason. Equal volumes of gases at the same t
 The *molar volume* $V_\mathrm{m}$ is the volume of one mole of a substance. For a gas at 25 °C and 1 bar it is 24.79 L/mol. Nearly every gas has the same number, and it always comes with its temperature and its pressure.
 :::
 
-The unit *bar* measures pressure. One bar is about the pressure of the air at the sea. In sums we use 24.8 L/mol. The school books of Viet Nam use 25 °C and 1 bar with 24.79 L/mol too.
+The unit *bar* measures pressure. One bar is about the pressure of the air at the sea. In sums we use 24.8 L/mol. Lessons for grade 8 in Viet Nam use 25 °C and 1 bar with 24.79 L/mol too [@zimmol2026].
 
 How large is 24.8 L? A cube with an edge of 29.2 cm holds it, because 29.2 cm × 29.2 cm × 29.2 cm = 24,900 cm³. A cube with whole centimetres, 29 cm, holds 24.4 L. Remember it as "a cube as long as a school ruler", and you are near.
 

@@ -77,7 +77,7 @@ $$ \rho = \frac{\qty{44.01}{g/mol}}{\qty{24.79}{L/mol}} = \qty{1.78}{g/L}. $$
 **The answer.** The air in the room has the mass of a grown child. You do not feel it, because it is on all sides of you.
 :::
 
-::: example ex:lit-magnesium (Gas from a very small piece of metal)
+::: example ex:lit-magnesium (Gas from a tiny piece of metal)
 **What is known.** In a school laboratory 0.050 g of magnesium react with plenty of an acid. The equation is Mg + 2 H⁺ → Mg²⁺ + H₂.
 
 **Go to the moles.** 0.050 g divided by 24.31 g/mol is 0.00206 mol of Mg.
