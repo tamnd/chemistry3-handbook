@@ -4,7 +4,7 @@ title: The path forgets
 
 Two hikers meet in a hut on a mountain. One came up the short steep path, the other took the long way round the lake. Both started in the same village. Ask them how much higher the hut is than the village, and both must say the same, 800 m. Ask them how far they walked, and you get two answers.
 
-::: figure fig:zer-two-hikers {fig=p3-01-two-hikers width=1}
+::: figure fig:zer-two-hikers {fig=p3-01-two-hikers width=0.88}
 Two paths from one village to one hut. The height that they gain is the same. The length of the way is not.
 :::
 
@@ -37,7 +37,7 @@ $$ \qty{2823}{} - \qty{2075}{} = \qty{748}{J} \qquad \text{and} \qquad \qty{2477
 *A look back.* The formula for $U$ gives the change without any way: $\frac{3}{2} \times 8.314 \times (360 - 300) = \qty{748}{J}$.
 :::
 
-::: figure fig:zer-two-ways-one-state {fig=p3-01-two-ways-one-state width=1 interactive=two-ways-one-state}
+::: figure fig:zer-two-ways-one-state {fig=p3-01-two-ways-one-state width=0.9 interactive=two-ways-one-state}
 The two ways of @ex:zer-two-ways-one-state on the map of states. The area under the path is the work that the gas gives. Way 1 runs higher, because the gas is hot while it expands.
 :::
 
@@ -55,7 +55,7 @@ You meet a new quantity. How do you find out if it is a state function? There ar
 
 **The round trip.** Go away from a state and come back to it. A state function has its old value again, so its changes add up to zero on each round trip. Go out on way 1 and come home on way 2. The temperature, the pressure and the energy return (@fig:zer-round-trip). The work does not: the gas has given 2075 J and got back 1729 J. In each round 346 J of heat go in and 346 J of work come out. A machine that does this again and again is an engine, and Chapter 4 looks at it.
 
-::: figure fig:zer-round-trip {fig=p3-01-round-trip width=1}
+::: figure fig:zer-round-trip {fig=p3-01-round-trip width=0.9}
 One round, step by step: out on way 1, home on way 2. Left: what the gas has. Right: what has crossed the border since the start. The left curve closes and the right ones do not.
 :::
 
@@ -69,7 +69,7 @@ $$ \mathrm{d}U = \tfrac{3}{2}nR\,\mathrm{d}T + 0\,\mathrm{d}V, \qquad \text{heat
 4. So the test fails in every state, and no function of $T$ and $V$ has the heat as its change.
 :::
 
-::: figure fig:zer-small-steps {fig=p3-01-small-steps-and-exact width=1}
+::: figure fig:zer-small-steps {fig=p3-01-small-steps-and-exact width=0.9}
 The test for the energy and for the heat of one mole of a gas of single atoms. The second row fails.
 :::
 
@@ -87,7 +87,7 @@ Write $\Delta U$, $\Delta T$, $\Delta V$. But write $q$ and $w$, and not $\Delta
 5. Test the small step $V\,\mathrm{d}T + T\,\mathrm{d}V$. Is there a function?
 :::
 
-::: figure fig:zer-check-state-or-path {fig=p3-01-check-state-or-path width=0.9}
+::: figure fig:zer-check-state-or-path {fig=p3-01-check-state-or-path width=0.8}
 For question 1. Which of the eight can you find out from the system as it is now?
 :::
 

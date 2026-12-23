@@ -45,7 +45,7 @@ All the work here is with numbers. Molten metal and closed bulbs of hot gas are 
 | 0.03 | 0.6814 | 1.2606 |
 | 0.04 | 0.9081 | 1.6813 |
 
-::: figure fig:zer-lab-page {fig=p3-01-lab-page-gas-thermometer width=1}
+::: figure fig:zer-lab-page {fig=p3-01-lab-page-gas-thermometer width=0.9}
 Your page. The four points of carbon dioxide are in place, and the other eight are your work. Where will the three lines meet the left edge?
 :::
 
@@ -76,7 +76,7 @@ Do your own work first. A program did the same steps, and it found the numbers b
 | 0.03 | 1.8500 | 505.4 | 0.17 | +0.41 |
 | 0.04 | 1.8514 | 505.7 | 0.13 | +0.55 |
 
-::: figure fig:zer-lab-gauge {fig=p3-01-lab-gauge-and-line width=0.9}
+::: figure fig:zer-lab-gauge {fig=p3-01-lab-gauge-and-line width=0.78}
 The four simulated readings with nitrogen and their doubt. The thin gas has the long bar, and the dense gas has the short bar in the wrong place. The rule of the thin gas asks you to go to the left edge, and there the line is least sure.
 :::
 

@@ -64,7 +64,7 @@ A pan of soup stands in a room. After 0, 10 and 20 minutes it has 80, 56 and 41.
 3. After how long is it within 0.1 °C of the room? How long, do you think, must a spoon lie on a table before you may use the zeroth law?
 :::
 
-::: figure fig:zer-problem-body-in-a-room {fig=p3-01-problem-body-in-a-room width=0.85}
+::: figure fig:zer-problem-body-in-a-room {fig=p3-01-problem-body-in-a-room width=0.7}
 For @exr:zer-body-in-a-room. Three readings and no room temperature. The numbers are made up.
 :::
 
@@ -78,7 +78,7 @@ A kitchen thermometer has a steel probe of 30 g that dips into the tea. It has 2
 3. How could you use the same thermometer in 50 g of tea and make a much smaller error? Find a way that needs no new instrument.
 :::
 
-::: figure fig:zer-problem-three-baths {fig=p3-01-problem-three-baths width=1}
+::: figure fig:zer-problem-three-baths {fig=p3-01-problem-three-baths width=0.85}
 For @exr:zer-thermometer-disturbs. One thermometer and three portions of tea.
 :::
 
@@ -99,7 +99,7 @@ Use the row of nitrogen in the table of @sec:zer-bulb.
 4. On which step is no work done? On which step is $\Delta U = 0$?
 :::
 
-::: figure fig:zer-problem-map-of-a-gas {fig=p3-01-problem-map-of-a-gas width=0.8}
+::: figure fig:zer-problem-map-of-a-gas {fig=p3-01-problem-map-of-a-gas width=0.7}
 For @exr:zer-map-of-a-gas. The step from C to A runs slowly in a bath.
 :::
 

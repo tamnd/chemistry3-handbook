@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p3-01-constant-volume-thermometer from figs/P3/p3-01-constant-volume-thermometer.py, function thermometer; fig:zer-constant-volume -->
-<metadata id="m3-figure">{"name": "p3-01-constant-volume-thermometer", "source": "figs/P3/p3-01-constant-volume-thermometer.py", "function": "thermometer", "labels": ["fig:zer-constant-volume"], "sha256": "ab8ce00ef762dd8b25f58efa8def5ab903313733e3da6bffca63637d11b1ea96", "kind": "apparatus", "alt": "The same closed bulb of nitrogen in two baths. Left: in a closed cell with water, ice and steam at 273.16 kelvin the gauge shows 0.2271 bar. Right: in boiling water at 373.12 kelvin it shows 0.3103 bar. The bulb has the same number of molecules both times."}</metadata>
+<metadata id="m3-figure">{"name": "p3-01-constant-volume-thermometer", "source": "figs/P3/p3-01-constant-volume-thermometer.py", "function": "thermometer", "labels": ["fig:zer-constant-volume"], "sha256": "4c22e84ba24f185611e862ae1854d2f52f76ed739c1dfa1d787e170c21824654", "kind": "apparatus", "alt": "The same closed bulb of nitrogen in two baths. Left: in a closed cell with water, ice and steam at 273.16 kelvin the gauge shows 0.2271 bar. Right: in boiling water at 373.12 kelvin it shows 0.3103 bar. The bulb has the same number of molecules both times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

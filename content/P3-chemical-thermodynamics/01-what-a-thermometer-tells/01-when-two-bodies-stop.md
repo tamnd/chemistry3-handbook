@@ -27,11 +27,11 @@ The end is not in the middle between 20 and 50. Many people say 35 °C at first,
 
 Now look at the two portions when they have stopped. @fig:zer-what-is-equal puts them side by side. The masses are different, and so are the volumes. The cold side has taken 8.36 kJ and the warm side has given them. Yet the larger portion still holds more. To bring it from 0 °C to 30 °C somebody would need 25 kJ, and for the smaller one 12.5 kJ. So the two do not stop because they have shared the energy in equal parts. They have not.
 
-::: figure fig:zer-what-is-equal {fig=p3-01-what-is-equal width=1}
+What is equal is the thing that you read on a thermometer. We say it the other way round. When two bodies are joined by a wall that lets heat through, and nothing changes in either of them any more, then they have something in common. We *call* it their temperature.
+
+::: figure fig:zer-what-is-equal {fig=p3-01-what-is-equal width=0.9}
 The two portions at the end. Of all the quantities that we can write down, one has the same value on both sides.
 :::
-
-What is equal is the thing that you read on a thermometer. We say it the other way round. When two bodies are joined by a wall that lets heat through, and nothing changes in either of them any more, then they have something in common. We *call* it their temperature.
 
 ::: definition def:zer-thermal-equilibrium (Thermal equilibrium) {lean="none: a definition, with nothing to prove"}
 Two bodies are in **thermal equilibrium** if a wall that lets heat through joins them, and no quantity of either body changes because of the other, for as long as you wait.
@@ -70,19 +70,19 @@ For a human finger a study gives $\beta = 1450$, for soft pine 331, both in $\ma
 
 This is the whole riddle. Both spoons have 20 °C. But the steel pulls your skin down by ten degrees, and the wood by two. The skin reports 22 °C and 30 °C, and it reports its own temperature correctly. We make the mistake afterwards, when we say that this was the temperature of the spoon.
 
-::: figure fig:zer-heat-leaves-the-hand {fig=p3-01-heat-leaves-the-hand width=0.85}
-How fast heat leaves one square centimetre of skin, from the model of @eq:zer-touch. The steel takes 4.5 times as much as the wood, at every moment. A thin spoon warms up and then takes less, so for a real spoon the upper curve holds only for the first seconds.
-:::
-
 And the paper? It is a net of fibres with much air between them, and air is a poor conductor. Its touch factor must be smaller than that of wood. We have no measured number for a paper towel, so none is in the table.
 
 Can the difference be tested? If the model is right, wood that is cold enough must feel like metal at room temperature. The authors of the study asked 32 people to touch an aluminium block at 22.5 °C and a pine block that they had cooled to 6 °C, the temperature that the model asks for. The people confused the two [@bhattacharjee2020]. The hand measures the flow of heat, and it does this well.
 
-::: figure fig:zer-hand-and-thermometer {fig=p3-01-hand-and-thermometer width=1}
-Two instruments on one table. The hand never comes to equilibrium with the things. The thermometer does, if you wait.
+::: figure fig:zer-heat-leaves-the-hand {fig=p3-01-heat-leaves-the-hand width=0.72}
+How fast heat leaves one square centimetre of skin, from the model of @eq:zer-touch. The steel takes 4.5 times as much as the wood, at every moment. A thin spoon warms up and then takes less, so for a real spoon the upper curve holds only for the first seconds.
 :::
 
 @fig:zer-hand-and-thermometer compares the two. A thermometer is a small body too, and at first it does what the hand does: it takes heat or gives it. But nobody keeps it warm. After a minute or two it has the temperature of the thing, and the flow stops. A thermometer that you read at this moment tells you two things: its own temperature, and that nothing changes any more.
+
+::: figure fig:zer-hand-and-thermometer {fig=p3-01-hand-and-thermometer width=1}
+Two instruments on one table. The hand never comes to equilibrium with the things. The thermometer does, if you wait.
+:::
 
 ## A third body speaks for two {#sec:zer-third-body}
 
@@ -96,11 +96,11 @@ For heat, the pattern has never failed. This is a law of nature.
 If two bodies are each in thermal equilibrium with a third body, then they are in thermal equilibrium with each other.
 :::
 
-::: figure fig:zer-third-body {fig=p3-01-third-body width=1}
+Now the thermometer has its right to speak. The law says that all bodies fall into groups. In each group everything is in thermal equilibrium with everything else, and no body is in two groups. So we can put a label on each group, and a label can be a number. This number is the temperature. Without the law, "the temperature of the spoon" would have no meaning, because the answer could change with the thermometer that you use.
+
+::: figure fig:zer-third-body {fig=p3-01-third-body width=0.88}
 The zeroth law. The third body C is small and has a scale on it, and we call it a thermometer. For the nails and the magnet the same conclusion is wrong.
 :::
-
-Now the thermometer has its right to speak. The law says that all bodies fall into groups. In each group everything is in thermal equilibrium with everything else, and no body is in two groups. So we can put a label on each group, and a label can be a number. This number is the temperature. Without the law, "the temperature of the spoon" would have no meaning, because the answer could change with the thermometer that you use.
 
 The law got its name late, when the first and the second law of thermodynamics had long had theirs [@sharp2025]. People saw that both of them use the word temperature and that one step was missing below them. There was no number below one except zero.
 
@@ -117,7 +117,7 @@ Two warnings about real thermometers follow from the same picture.
 5. "A thermometer measures the temperature of the thing on which it lies." What does it measure, and what must be true so that the sentence is right?
 :::
 
-::: figure fig:zer-check-ice {fig=p3-01-check-ice-on-two-boards width=0.9}
+::: figure fig:zer-check-ice {fig=p3-01-check-ice-on-two-boards width=0.7}
 For question 3. Both boards have been in the room since yesterday.
 :::
 
