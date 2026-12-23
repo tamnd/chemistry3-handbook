@@ -38,7 +38,7 @@ Ngón tay để lại mỡ và nước trên thuỷ tinh, và bàn tay làm ấm
 
 Điện tích thì kéo từ xa. Nhựa bị cọ xát trong không khí khô thì dính vào tay áo, và cũng theo cách ấy, một chiếc thuyền cân bằng nhựa tích điện bị hút về những bộ phận của cân ở bên dưới. Số hiện bò dần và không trở lại con số cũ. Cách chữa là không để không khí quá khô: NIST yêu cầu độ ẩm tương đối từ 40 đến 60 phần trăm [@nist2019gmp10]. Nam châm cũng làm như thế với phần thép bên trong, nên đặt một thanh khuấy từ lên đĩa cân là một ý không hay.
 
-Thuỷ tinh ấm còn một trò nữa, và trò này dễ tính.
+Thuỷ tinh ấm còn một trò nữa, và trò này tính ra được dễ dàng.
 
 ::: example ex:wei-warm-flask (Một chiếc bình còn ấm)
 Một chiếc bình khô, để hở, dung tích 100 mL, vừa lấy ra từ một cái tủ ấm 60 °C, như trong @fig:wei-warm-flask. Chiếc thứ hai giống hệt, đã đứng cạnh cân ở 20 °C. Thuỷ tinh thì như nhau. Cái gì khác?
