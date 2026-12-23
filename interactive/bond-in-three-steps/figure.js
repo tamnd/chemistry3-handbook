@@ -1,10 +1,10 @@
 /* Q1, chapter 10: the free atom, share, shrink, settle, at 2 bohr; see figure.yaml. */
 chbFigure("bond-in-three-steps", (function () {
-  var W = 400, H = 240, EH = 27.211386, ZETA = 1.238698, BLUE = "#1D4ED8", MUTED = "#6B7280", COLS = ["#BE123C", "#0F6868", "#374151"];
+  var W = 400, H = 240, EH = 27.211386, ZETA = 1.23869779, BLUE = "#1D4ED8", MUTED = "#6B7280", COLS = ["#BE123C", "#0F6868", "#374151"];
   // the exact function at 2 bohr on the line through the protons, from the middle outwards in steps of 0.1 bohr, and its energies
   var EXACT = [0.3147, 0.316, 0.3198, 0.3263, 0.3355, 0.3476, 0.3626, 0.3809, 0.4027, 0.4282, 0.4579, 0.4018, 0.3522, 0.3085, 0.2701, 0.2362, 0.2065, 0.1805, 0.1576, 0.1376, 0.12,
     0.1047, 0.0913, 0.0796, 0.0693, 0.0604, 0.0526, 0.0458, 0.0398, 0.0346, 0.0301, 0.0262, 0.0228, 0.0198, 0.0172, 0.015, 0.013, 0.0113, 0.0098, 0.0085, 0.0074];
-  var EXACT_K = 0.602058, EXACT_P = -1.204692;
+  var EXACT_K = 0.60205826, EXACT_P = -1.20469247;
 
   function mix(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 80%, var(--ink, #1a1a1a))"'; }
   function text(x, y, s, anchor) { return '<text class="lab" x="' + x + '" y="' + y + '" text-anchor="' + (anchor || "middle") + '">' + s + "</text>"; }

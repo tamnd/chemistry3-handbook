@@ -9,8 +9,8 @@ chbFigure("cut-through-the-map", (function () {
   function half(z, r) { return (Math.exp(-2 * Math.hypot(z + R / 2, r)) + Math.exp(-2 * Math.hypot(z - R / 2, r))) / (2 * Math.PI); }
   // how much of the electron is in a thin slice at z, for one bohr of thickness
   function slice(d, z) {
-    var n = 1200, b = 18, h = b / n, s = 0, i, r;
-    for (i = 0; i <= n; i++) { r = i * h; s += (i === 0 || i === n ? 1 : i % 2 ? 4 : 2) * d(z, r) * r; }
+    var n = 1200, h = 2.7 / n, s = 0, i, u, r;             // r = u^3 puts more rings near the axis, where the density has its point
+    for (i = 0; i <= n; i++) { u = i * h; r = u * u * u; s += (i === 0 || i === n ? 1 : i % 2 ? 4 : 2) * d(z, r) * r * 3 * u * u; }
     return 2 * Math.PI * s * h / 3;
   }
   // the lines of the map: at each place on the axis the density only falls outwards, so halving finds the height of the line

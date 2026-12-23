@@ -39,8 +39,8 @@ checks:
   - in: {step: 0}
     out: {kinetic: 0, potential: 0, sum: 0, say: free}
   - in: {step: 1}
-    out: {kinetic: -3.095090, potential: 1.631893, sum: -1.463197, say: share}
+    out: {kinetic: -3.095089803, potential: 1.631892888, sum: -1.463196915, say: share}
   - in: {step: 2}
-    out: {kinetic: 2.370821, potential: -4.724769, sum: -2.353948, say: shrink}
+    out: {kinetic: 2.370821022, potential: -4.724768962, sum: -2.35394794, say: shrink}
   - in: {step: 3}
-    out: {kinetic: 2.777147, potential: -5.569966, sum: -2.792819, say: settle}
+    out: {kinetic: 2.777146707, potential: -5.569965812, sum: -2.792819105, say: settle}
