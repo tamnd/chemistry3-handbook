@@ -23,6 +23,7 @@ The pictogram is the exclamation mark. It stands for two powders, washing soda a
 - **Work:** all cups stay open. Citric acid, vinegar and lemon juice make gas with both sodas. Never pull an acid and a soda into one syringe, because a closed syringe with gas can burst. Pour the sparkling water into an open cup, and never shake or close it.
 - **Never mix with a cleaning product.** No bleach, no drain cleaner, no soap in any cup, also not as the unknown. You need the materials of the list and nothing else.
 - **Not for food.** Nobody drinks from the row, and nobody tastes the juice. The cups, the jar and the syringes do not go back to the kitchen.
+- **The scale:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it with a wet cloth, with the gloves on.
 - **Throw away:** pour one cup after another into the sink while the water runs. The acid cups foam when they meet the soda cups. The cabbage goes to the food waste, and the paper strips go into the bin.
 - **In an eye:** vinegar and lemon juice too. Take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].

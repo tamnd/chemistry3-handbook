@@ -1,7 +1,7 @@
 ---
 title: Thang bắp cải
 source: content/P2-general-chemistry-reactions-and-energy/08-give-a-proton-take-a-proton/07-the-cabbage-ladder.md
-source_hash: abc525bc
+source_hash: bf4ba179
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,7 @@ Hình đồ cảnh báo là dấu chấm than. Nó dành cho hai thứ bột, so
 - **Khi làm:** mọi cốc đều để hở. Citric acid, giấm và nước chanh sinh ra khí khi gặp baking soda hay soda giặt. Không bao giờ hút một acid và một thứ soda vào cùng một ống tiêm, vì một ống tiêm bịt kín có khí bên trong có thể vỡ. Rót nước có ga vào một cốc hở, và không bao giờ lắc hay đậy kín nó.
 - **Không bao giờ trộn với chất tẩy rửa.** Không cho thuốc tẩy, chất thông cống hay xà phòng vào cốc nào, kể cả cốc chưa biết. Bạn chỉ cần các thứ trong danh sách, ngoài ra không cần gì khác.
 - **Không dùng cho đồ ăn.** Không ai uống nước trong hàng cốc, và không ai nếm nước bắp cải. Cốc, lọ và ống tiêm của bài này không được đem dùng lại trong bếp.
+- **Cái cân:** một số cân bỏ túi có pin cúc áo bên trong, và một em nhỏ nuốt phải pin cúc áo có thể bị thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Vì vậy nắp pin luôn đóng, và làm xong thì cất cân ở nơi trẻ nhỏ không với tới. Nếu một em nhỏ đã nuốt pin, hãy gọi số cấp cứu ngay (ở Việt Nam là 115, nếu không được thì 113), và không gây nôn.
 - **Khi đổ ra ngoài:** lau bằng khăn ướt, tay vẫn đeo găng.
 - **Đổ bỏ:** đổ lần lượt từng cốc vào bồn rửa trong khi vòi nước đang chảy. Các cốc acid sủi bọt khi gặp các cốc soda. Bắp cải bỏ vào rác thực phẩm, các mẩu giấy bỏ vào thùng rác.
 - **Vào mắt:** kể cả giấm và nước chanh. Rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
