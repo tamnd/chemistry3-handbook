@@ -79,16 +79,18 @@ Stirring helps too, but only until each grain has fresh water around it. It carr
 
 ## Four ways to make a cup {#sec:tea-four-ways}
 
-@fig:tea-four-ways shows four machines, and now you can read each of them as an answer to the same question: how do I give the molecules enough time?
+@fig:tea-four-ways shows four ways, and now you can read each of them as an answer to the same question: how do I give the molecules enough time?
 
 ::: figure fig:tea-four-ways {fig=e1-05-four-ways-to-brew width=1}
 Four ways to make coffee. The grain size, the time and the way of the water belong together. The times are common ones and not measurements.
 :::
 
+- *Pot.* Coarse powder stands in hot water for some minutes, and a sieve holds it back.
 - *Filter.* Water falls through a bed of middle powder. The last water meets a powder that has given up most of its part.
-- *Pressure.* Fine powder, little water, half a minute.
-- *Pot with a sieve.* Coarse powder stands in the water for some minutes, and the sieve holds it back.
-- *Boiled in the pot.* Powder as fine as dust. It gives all it can, and it sinks to the ground of the cup.
+- *Espresso.* Fine powder, little water, and a pump. Half a minute is enough.
+- *Cold brew.* Coarse powder in cold water. Here the clock does the work of the heat.
+
+Some people boil a powder as fine as dust in a small pot with a long handle. It gives all it can, and it sinks to the ground of the cup.
 
 A tea bag is the same idea once more. Its leaves are broken small, and the bag is flat, so each piece has water near it.
 
