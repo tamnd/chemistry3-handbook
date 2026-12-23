@@ -476,7 +476,7 @@
     vi: hệ số
   forms:
     en: [coefficients]
-  home: S15/06-reading-an-equation-aloud
+  home: S15/06-reading-an-equation-aloud/02-the-large-and-the-small-number
   prerequisites: [chemical-equation]
 - id: reagent-in-excess
   term:
