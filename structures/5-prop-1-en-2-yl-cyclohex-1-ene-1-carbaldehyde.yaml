@@ -1,0 +1,19 @@
+id: 5-prop-1-en-2-yl-cyclohex-1-ene-1-carbaldehyde
+name: "5-(prop-1-en-2-yl)cyclohex-1-ene-1-carbaldehyde"
+formula: C10H14O
+charge: 0
+smiles: "C=C(C)C1CCC=C(C=O)C1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [2.422, 0.307]
+    - [1.637, -0.313]
+    - [1.781, -1.303]
+    - [0.708, 0.057]
+    - [0.564, 1.047]
+    - [-0.365, 1.417]
+    - [-1.15, 0.797]
+    - [-1.006, -0.192]
+    - [-1.791, -0.812]
+    - [-2.72, -0.442]
+    - [-0.077, -0.562]

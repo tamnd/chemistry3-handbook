@@ -30,7 +30,7 @@ chbFigure("drip-or-pour", (function () {
       }
       for (k = 0; k <= END; k += 30) out.push(text("tick", px(k), Y0 + 15, k));
       out.push(text("lab", (X0 + X1) / 2, Y0 + 34, vi ? "phút" : "minutes"));
-      out.push(text("lab", 4, 15, vi ? "phần trăm còn chờ, vùng xám: đang cho vào" : "percent that waits; grey: the addition", "start"));
+      out.push(text("lab", 4, 15, vi ? "phần trăm còn chờ, vùng xám: đang cho chất" : "percent that waits; grey: the addition", "start"));
       for (k = 0; k <= 360; k++) d += (k ? "L" : "M") + px(k / 2).toFixed(1) + " " + py(waiting(k / 2, v.T, v.h)).toFixed(1);
       out.push('<path fill="none" stroke-width="2.6" ' + ink("stroke", COLD) + ' d="' + d + '"/>');
       out.push('<circle ' + ink("fill", COLD) + ' cx="' + px(v.T).toFixed(1) + '" cy="' + py(m.wait / 100).toFixed(1) + '" r="4.5"/>');

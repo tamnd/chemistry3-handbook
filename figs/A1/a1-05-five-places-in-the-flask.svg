@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.48pt" height="208.87pt" viewBox="0 0 377.48 208.87">
 <!-- figure a1-05-five-places-in-the-flask from figs/A1/a1-05-five-places-in-the-flask.py, function five; fig:abt-five-places -->
-<metadata id="m3-figure">{"name": "a1-05-five-places-in-the-flask", "source": "figs/A1/a1-05-five-places-in-the-flask.py", "function": "five", "labels": ["fig:abt-five-places"], "sha256": "a4815e4fe0bd32f913665491e1b62bc995d14811428fb92a6f009c185c250d17", "kind": "particles", "alt": "Five boxes with 250 circles each; full circles have their proton. At 0 mL 247 are full, at 12.50 mL 125, at 24.90 mL one, at 25.00 mL none. At 25.10 mL none is full, and one dark dot is a hydroxide ion. The pH is 2.88, 4.76, 7.15, 8.73 and 10.30."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-five-places-in-the-flask", "source": "figs/A1/a1-05-five-places-in-the-flask.py", "function": "five", "labels": ["fig:abt-five-places"], "sha256": "445cfef983eeaab33ead6b43ebc04694ad1832514181dfcfb6adc23af98f18cb", "kind": "particles", "alt": "Five boxes with 250 circles each; full circles have their proton. At 0 mL 247 are full, at 12.50 mL 125, at 24.90 mL one, at 25.00 mL none. At 25.10 mL none is full, and one dark dot is a hydroxide ion. The pH is 2.88, 4.76, 7.15, 8.73 and 10.30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

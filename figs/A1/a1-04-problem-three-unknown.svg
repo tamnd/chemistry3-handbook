@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure a1-04-problem-three-unknown from figs/A1/a1-04-problem-three-unknown.py, function three; fig:spc-problem-three -->
-<metadata id="m3-figure">{"name": "a1-04-problem-three-unknown", "source": "figs/A1/a1-04-problem-three-unknown.py", "function": "three", "labels": ["fig:spc-problem-three"], "sha256": "b84286161769812ff7626909764e2152cdc0637051b0a53e41125eb29686f054", "kind": "graph", "alt": "Three diagrams of shares against the pH from 0 to 14. In A there are three curves, with crossings near 3.0 and 4.4. In B there are three curves, with crossings near 6.4 and 10.3. In C there are two curves, which cross near 9.3."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-problem-three-unknown", "source": "figs/A1/a1-04-problem-three-unknown.py", "function": "three", "labels": ["fig:spc-problem-three"], "sha256": "77f30d94d1e1f5edede108e1d204ef995eeea9f82a152889720c48b76eb6c50c", "kind": "graph", "alt": "Three diagrams of shares against the pH from 0 to 14. In A there are three curves, with crossings near 3.0 and 4.4. In B there are three curves, with crossings near 6.4 and 10.3. In C there are two curves, which cross near 9.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
