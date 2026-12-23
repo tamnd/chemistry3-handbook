@@ -130,7 +130,7 @@ Các con số trong ví dụ sau lấy từ một tấm nhãn có thật cho thu
 Hai cột đầu, cột nào cũng ở dưới đường kẻ. Đường kẻ là lượng ghi trong lời cảnh báo trên nhãn [@dailymedacetaminophen2024]. Không ai nên đến gần nó, và vì thế chính tấm nhãn đã dừng ở 3000 mg.
 :::
 
-Nếu có người đã lỡ uống quá mức nhãn cho phép, đừng đợi đến lúc có dấu hiệu. Tấm nhãn nói phải đi khám ngay hoặc gọi ngay cho trung tâm chống độc, kể cả khi chưa ai thấy có gì khác thường [@dailymedacetaminophen2024].
+Nếu có người đã lỡ uống quá mức nhãn cho phép, đừng đợi đến lúc có dấu hiệu. Tấm nhãn nói phải nhờ y tế giúp ngay hoặc gọi ngay cho trung tâm chống độc, kể cả khi chưa ai thấy có gì khác thường [@dailymedacetaminophen2024].
 
 Chuyện này có xảy ra với người thật không? Michael Wolf và các đồng tác giả đưa các gói thuốc cho 500 người lớn ở Chicago và Atlanta, và nhờ họ cho xem họ sẽ uống thế nào trong một ngày. Khi có hai sản phẩm cùng chứa acetaminophen, 45,6 % số người bày ra một ngày uống quá nhiều [@wolf2012]. Họ không hề làm gì ngớ ngẩn. Họ thấy hai gói khác nhau, và nghĩ đến hai thứ khác nhau.
 

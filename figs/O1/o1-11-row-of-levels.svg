@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.02pt" height="205.27pt" viewBox="0 0 370.02 205.27">
 <!-- figure o1-11-row-of-levels from figs/O1/o1-11-row-of-levels.py, function levels; fig:cjg-levels -->
-<metadata id="m3-figure">{"name": "o1-11-row-of-levels", "source": "figs/O1/o1-11-row-of-levels.py", "function": "levels", "labels": ["fig:cjg-levels"], "sha256": "59784bbd0a37c3318b2558544226eeba4da411f7ac29bdbcecc8e94786692cb9", "kind": "graph", "alt": "Four pairs of levels, a full one below and an empty one above. The step is 551 kilojoules per mole for two double bonds, 464 for three, 413 for four and 265 for eleven. A strip from 171 to 299 marks the light that eyes see. Only the last empty level lies in it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-row-of-levels", "source": "figs/O1/o1-11-row-of-levels.py", "function": "levels", "labels": ["fig:cjg-levels"], "sha256": "072a55155afa4c5967b52b76150d96a870346a70e74110aa9332daa1b5f1854d", "kind": "graph", "alt": "Four pairs of levels, a full one below and an empty one above. The step is 551 kilojoules per mole for two double bonds, 464 for three, 413 for four and 265 for eleven. A strip from 171 to 299 marks the light that eyes see. Only the last empty level lies in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

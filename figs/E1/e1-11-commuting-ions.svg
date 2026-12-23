@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.18pt" height="252.27pt" viewBox="0 0 372.18 252.27">
 <!-- figure e1-11-commuting-ions from figs/E1/e1-11-commuting-ions.py, function commuting; fig:led-commuting-ions -->
-<metadata id="m3-figure">{"name": "e1-11-commuting-ions", "source": "figs/E1/e1-11-commuting-ions.py", "function": "commuting", "labels": ["fig:led-commuting-ions"], "sha256": "81f38ca27c8e974254c3f217839e26840611428100cfa604fb0cb1c401da3fff", "kind": "particles", "alt": "Four pictures of one cell with six lithium ions. In use, the ions go from the carbon side at the left through the liquid to the oxide side at the right, and electrons go the same way through the wire and a phone above. On the charger both go back to the left. Each picture has six ions."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-commuting-ions", "source": "figs/E1/e1-11-commuting-ions.py", "function": "commuting", "labels": ["fig:led-commuting-ions"], "sha256": "a3ae8c960263e1a96c4867af4cae6f18f0c859722299ef507b4407ccf84ac561", "kind": "particles", "alt": "Four pictures of one cell with six lithium ions. In use, the ions go from the carbon side at the left through the liquid to the oxide side at the right, and electrons go the same way through the wire and a phone above. On the charger both go back to the left. Each picture has six ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

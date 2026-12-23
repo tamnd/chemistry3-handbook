@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-03-sugar-is-not-the-acid from figs/E1/e1-03-sugar-is-not-the-acid.py, function chain; fig:tee-four-actors -->
-<metadata id="m3-figure">{"name": "e1-03-sugar-is-not-the-acid", "source": "figs/E1/e1-03-sugar-is-not-the-acid.py", "function": "chain", "labels": ["fig:tee-four-actors"], "sha256": "1ec2a65b0752d23554aadc3e61222d9ba4b124ed26e0ac0d741bfc893d597f92", "kind": "map", "alt": "A chain of four boxes: sugar, bacteria in the film, acid, mineral of the tooth. Under the first arrow stands: fewer times a day. Under the second: brush the film away. Under the third: saliva and fluoride."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-sugar-is-not-the-acid", "source": "figs/E1/e1-03-sugar-is-not-the-acid.py", "function": "chain", "labels": ["fig:tee-four-actors"], "sha256": "1c3de9d63f8ecc135cda674c59af86805c58876afbe6ab9b782c3faa086b31cc", "kind": "map", "alt": "A chain of four boxes: sugar, bacteria in the film, acid, mineral of the tooth. Under the first arrow stands: fewer times a day. Under the second: brush the film away. Under the third: saliva and fluoride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

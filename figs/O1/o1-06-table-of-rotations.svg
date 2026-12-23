@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o1-06-table-of-rotations from figs/O1/o1-06-table-of-rotations.py, function ten; fig:mir-rotations -->
-<metadata id="m3-figure">{"name": "o1-06-table-of-rotations", "source": "figs/O1/o1-06-table-of-rotations.py", "function": "ten", "labels": ["fig:mir-rotations"], "sha256": "eec1384cea4922da538d5319c6c46fefa0044732f043e6a58493359c7b4256e5", "kind": "graph", "alt": "Bars for ten specific rotations: maltose in water +138.4, (+)-limonene without a solvent +123.8, sucrose in water +66.5, glucose in water +52.6, L-alanine in strong HCl +13.7, escitalopram in methanol +12.3, L-alanine in water +2.4, fructose in water -89.4, quinine in chloroform -117, quinine in alcohol of 97 percent -169."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-table-of-rotations", "source": "figs/O1/o1-06-table-of-rotations.py", "function": "ten", "labels": ["fig:mir-rotations"], "sha256": "039f6c6acb2e0250dc0dad93889c08d0f51f7f05261234020ad43cba5126f448", "kind": "graph", "alt": "Bars for ten specific rotations: maltose in water +138.4, (+)-limonene without a solvent +123.8, sucrose in water +66.5, glucose in water +52.6, L-alanine in strong HCl +13.7, escitalopram in methanol +12.3, L-alanine in water +2.4, fructose in water -89.4, quinine in chloroform -117, quinine in alcohol of 97 percent -169."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

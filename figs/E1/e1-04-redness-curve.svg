@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-04-redness-curve from figs/E1/e1-04-redness-curve.py, function red; fig:sun-redness -->
-<metadata id="m3-figure">{"name": "e1-04-redness-curve", "source": "figs/E1/e1-04-redness-curve.py", "function": "red", "labels": ["fig:sun-redness"], "sha256": "0fea703e4e1ba24d35111197dd3422e365cf3e2225e79a086c52fad5bfd54582", "kind": "graph", "alt": "How strongly light reddens skin, against the wavelength, on a scale of tens. It is 1 up to 298 nm, falls to one hundredth near 320 nm and to one thousandth near 340 nm. Two bars beside it: UVB is 3 percent of the ultraviolet power on the ground and makes 68 percent of the redness."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-redness-curve", "source": "figs/E1/e1-04-redness-curve.py", "function": "red", "labels": ["fig:sun-redness"], "sha256": "936ea723881b6eefb514aaa0b9533357826954fb8f3dddb0cdc83cf2a69c2be2", "kind": "graph", "alt": "How strongly light reddens skin, against the wavelength, on a scale of tens. It is 1 up to 298 nm, falls to one hundredth near 320 nm and to one thousandth near 340 nm. Two bars beside it: UVB is 3 percent of the ultraviolet power on the ground and makes 68 percent of the redness."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.66pt" height="165.67pt" viewBox="0 0 350.66 165.67">
 <!-- figure e1-03-spit-do-not-rinse from figs/E1/e1-03-spit-do-not-rinse.py, function spit; fig:tee-spit -->
-<metadata id="m3-figure">{"name": "e1-03-spit-do-not-rinse", "source": "figs/E1/e1-03-spit-do-not-rinse.py", "function": "spit", "labels": ["fig:tee-spit"], "sha256": "963d3c709dc7ae94ad97f3eda702b886e5157efe408daade6265a69b11c2bc31", "kind": "graph", "alt": "Bars of fluoride in saliva against time. Before brushing 0.13 milligrams in a litre. In the first quarter of an hour 7.34, after one hour 0.61, after two hours 0.15."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-spit-do-not-rinse", "source": "figs/E1/e1-03-spit-do-not-rinse.py", "function": "spit", "labels": ["fig:tee-spit"], "sha256": "c5c8d88172068c4845411205280b15488f411dbb5c881190f804eddddf6c32b2", "kind": "graph", "alt": "Bars of fluoride in saliva against time. Before brushing 0.13 milligrams in a litre. In the first quarter of an hour 7.34, after one hour 0.61, after two hours 0.15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

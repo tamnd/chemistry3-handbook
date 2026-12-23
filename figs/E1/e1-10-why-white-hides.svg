@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure e1-10-why-white-hides from figs/E1/e1-10-why-white-hides.py, function white; fig:glu-why-white-hides -->
-<metadata id="m3-figure">{"name": "e1-10-why-white-hides", "source": "figs/E1/e1-10-why-white-hides.py", "function": "white", "labels": ["fig:glu-why-white-hides"], "sha256": "a65b3b6428a1a3c43c16b7727adb3efe33432e9e373b80ac023c2c1437ed23cb", "kind": "drawing", "alt": "Two films on a dark wall, cut through, with light that comes from above. In the clear film four rays go straight through and end at the dark wall. In the film with white grains four rays go from grain to grain, and each of them leaves the film at the top again."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-why-white-hides", "source": "figs/E1/e1-10-why-white-hides.py", "function": "white", "labels": ["fig:glu-why-white-hides"], "sha256": "5a7449370d068bcaf09bb8ca9351ba35877ede95f5050861057f7c4824a95aab", "kind": "drawing", "alt": "Two films on a dark wall, cut through, with light that comes from above. In the clear film four rays go straight through and end at the dark wall. In the film with white grains four rays go from grain to grain, and each of them leaves the film at the top again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
