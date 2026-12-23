@@ -24,11 +24,11 @@ Phòng thí nghiệm tìm chất lạ trong nước sông ngày nào cũng gặp
 
 Chương 2 cân một phân tử chính xác đến mức ta có công thức mà không cần ngọn lửa nào. Các chương từ 3 đến 9 cho bạn manh mối từ bốn nhân chứng, mỗi chương một kiểu. Chương nào cũng gặp lại bảng nghi phạm, và trong Chương 14 bảng ấy là hình thức của câu trả lời.
 
-## Các sách khác
+## Những cuốn sách khác
 
 Tập F4 có phép đếm vòng và liên kết đôi với nhiều ví dụ hơn (@sec:ske-costs-two), rồi đi tiếp đến số alkane có đến hai mươi nguyên tử carbon (@sec:chn-growth). Các phổ của chương này lấy từ những trang của PubChem về propanone và propanal, mà ai cũng mở được [@pubchemacetone2026; @pubchempropanal2026].
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. Một thám tử trong tiểu thuyết nhìn một chi tiết rồi gọi tên thủ phạm. Hãy lấy một truyện mà bạn biết. Có bao nhiêu nghi phạm chưa bao giờ được nhắc tới, và bạn sẽ lập danh sách họ thế nào?
 2. Một phòng thí nghiệm viết "một trong hai chất này" vào bản báo cáo, và khách hàng nổi giận. Ông ấy đã trả tiền để có câu trả lời. Bạn nói gì với ông ấy?

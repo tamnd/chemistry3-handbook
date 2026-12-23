@@ -54,7 +54,7 @@ Hãy thêm từng manh mối một, và nhìn bức tường. Đây là vụ án
 
 Một mình manh mối 4 đã làm hết mọi việc. Một vạch proton, và tám nghi phạm biến mất. Vậy còn hỏi ai khác làm gì?
 
-Vì một manh mối có thể bị đọc sai. Một vạch yếu có thể nấp trong nhiễu, hai vạch có thể rơi trùng lên nhau, và một vết của chất lỏng khác có thể đem đến vạch của riêng nó. Nếu cả vụ án dựa vào một manh mối duy nhất, chỉ một lần nhầm như thế là kết tội nhầm người. Trong bảng của ta, chỗ nhầm sẽ tự lộ ra. Giả sử manh mối 4 đã sai. Khi đó manh mối 1 hoặc manh mối 2 sẽ nói một điều không hợp với tấm thẻ cuối cùng.
+Vì một manh mối có thể bị đọc sai. Một vạch yếu có thể nấp trong nhiễu, hai vạch có thể rơi trùng lên nhau, và một chút chất lỏng khác lẫn vào có thể đem đến vạch của riêng nó. Nếu cả vụ án dựa vào một manh mối duy nhất, chỉ một lần nhầm như thế là kết tội nhầm người. Trong bảng của ta, chỗ nhầm sẽ tự lộ ra. Giả sử manh mối 4 đã sai. Khi đó manh mối 1 hoặc manh mối 2 sẽ nói một điều không hợp với tấm thẻ cuối cùng.
 
 Vậy nếu có thể, bạn muốn mỗi nghi phạm bị hai manh mối gạch bỏ, tốt nhất là từ hai nhân chứng khác nhau. Hãy đếm các dấu chéo trong @fig:clu-strike-table. Số 1 có hai dấu, một từ carbon và một từ proton. Không cột nào chỉ có một dấu.
 

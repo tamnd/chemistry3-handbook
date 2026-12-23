@@ -14,8 +14,8 @@ Con đường của mỗi vụ án trong tập này, từ phần trăm đến k�
 
 - *Từ phần trăm đến công thức.* Khối lượng nước và carbon dioxide cho H và C, và oxygen là phần còn lại. Bạn được một tỉ lệ. Khối lượng của một phân tử nói phải lấy tỉ lệ ấy mấy lần.
 - *Vòng và liên kết đôi.* $D = (2C + 2 + N - H - X)/2$. Nó đếm chung vòng và liên kết thêm, và không nói đó là thứ nào. Oxygen không đổi gì. Một nửa có nghĩa là có gì đó khác thường.
-- *Danh sách đến trước.* Tiêu hết $D$, đặt mạch, cho oxygen một chỗ, dời liên kết đôi, gạch những hình trùng nhau. $\ce{C3H6O}$ có chín phân tử, $\ce{C4H10O}$ có bảy, $\ce{C4H8O}$ có 26 và $\ce{C4H8O2}$ có 122.
-- *Bốn nhân chứng.* Phổ khối lượng nói phân tử nặng bao nhiêu và mảnh nào đã gãy ra. Phổ hồng ngoại nói có những liên kết nào. Phổ carbon nói có bao nhiêu loại. Phổ proton nói các hydrogen nằm ở đâu và ai ở sát bên.
+- *Danh sách đến trước.* Tiêu hết $D$, xếp mạch, cho oxygen một chỗ, dời liên kết đôi, gạch những hình trùng nhau. $\ce{C3H6O}$ có chín phân tử, $\ce{C4H10O}$ có bảy, $\ce{C4H8O}$ có 26 và $\ce{C4H8O2}$ có 122.
+- *Bốn nhân chứng.* Phổ khối lượng nói phân tử nặng bao nhiêu và mảnh nào đã vỡ ra. Phổ hồng ngoại nói có những liên kết nào. Phổ carbon nói có bao nhiêu loại. Phổ proton nói các hydrogen nằm ở đâu và ai ở sát bên.
 - *Manh mối thì gạch bỏ.* Nó không bao giờ chỉ mặt thủ phạm. Cùng một câu có thể là manh mối với danh sách này mà không là gì với danh sách khác.
 - *Hai dấu chéo tốt hơn một,* và tốt nhất là từ hai nhân chứng.
 - *Kết luận có ba phần:* ai còn lại, điều gì đã gạch những người kia, và điều gì sẽ phân xử. "Một trong hai chất này" cũng là một câu trả lời.

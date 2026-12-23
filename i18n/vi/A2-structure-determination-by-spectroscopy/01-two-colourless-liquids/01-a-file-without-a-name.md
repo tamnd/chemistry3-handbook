@@ -25,7 +25,7 @@ Bảng còn thiếu một dòng, và chúng tôi nói thẳng điều đó. Có 
 Vậy chất lỏng được chuyển đến những người có thiết bị. Trong tập này bạn sẽ nghe bốn nhân chứng, hết lần này đến lần khác. Nhân chứng nào cũng đã nhìn thấy cùng một phân tử, nhưng mỗi nhân chứng để ý một điều khác (@fig:clu-four).
 
 ::: figure fig:clu-four {fig=a2-01-four-witnesses width=1}
-Bốn nhân chứng, và câu hỏi duy nhất mà mỗi nhân chứng trả lời. Màu và dấu hiệu của họ giữ nguyên trong cả tập.
+Bốn nhân chứng, và câu hỏi duy nhất mà mỗi nhân chứng trả lời. Màu và kí hiệu của họ giữ nguyên trong cả tập.
 :::
 
 - **Khối lượng.** Trong *máy đo phổ khối lượng*, một electron đập vào phân tử và làm một electron khác văng ra. Phần còn lại mang điện tích, nên điện trường và từ trường lái được nó, và cái nhẹ đi đường khác với cái nặng. Thiết bị này cân từng phân tử một. Nhiều phân tử vỡ ra sau cú đập, và nó cân cả các mảnh. *Nặng bao nhiêu, và mảnh nào đã vỡ ra?* (Chương 2 đến 4)
@@ -68,5 +68,5 @@ Muốn cắt liên kết C-C của ethane phải tốn 377 kJ/mol (@exr:rad-four
 :::
 
 ::: figure fig:clu-who-knows {fig=a2-01-check-who-knows width=1}
-Cho phần tự kiểm tra. Năm câu hỏi, và một ô trống để vẽ dấu hiệu của nhân chứng.
+Cho phần tự kiểm tra. Năm câu hỏi, và một ô trống để vẽ kí hiệu của nhân chứng.
 :::

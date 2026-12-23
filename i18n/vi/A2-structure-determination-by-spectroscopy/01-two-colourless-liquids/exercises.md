@@ -50,7 +50,7 @@ Với mỗi câu hỏi sau, bạn chỉ được cử một nhân chứng. Nhân
 4. Một chất rắn là benzene-1,4-diol hoặc cyclohexane-1,4-dione. Cả hai có sáu nguyên tử carbon và hai nguyên tử oxygen.
 :::
 
-## Hai ý cùng lúc
+## Hai ý cùng một lúc
 
 ::: figure fig:clu-ten {fig=a2-01-problem-ten-of-c2h4o2 width=1}
 Cho @exr:clu-ten-of-two. Mười phân tử có công thức $\ce{C2H4O2}$, mỗi phân tử mang một chữ cái.
@@ -60,10 +60,10 @@ Cho @exr:clu-ten-of-two. Mười phân tử có công thức $\ce{C2H4O2}$, mỗ
 @fig:clu-ten có đủ mười nghi phạm của $\ce{C2H4O2}$. Trên giấy, chúng đều đúng. Việc của bạn là nhìn hình vẽ mà thấy điều gì sẽ xảy ra trong một cái chai.
 
 1. Những hình nào có OH gắn vào một liên kết đôi? Các phân tử ấy chuyển thành gì?
-2. Những hình nào có liên kết giữa hai nguyên tử oxygen? Liên kết như thế dễ đứt. Bạn có mong gặp một chai có nhãn đựng chúng trong nhà kho không?
+2. Những hình nào có liên kết giữa hai nguyên tử oxygen? Liên kết như thế dễ đứt. Bạn có nghĩ trong nhà kho sẽ có một chai như thế, có nhãn hẳn hoi, không?
 3. Một hình có vòng ba với OH ở trên. Hãy nhìn nguyên tử carbon có hai láng giềng là oxygen. Nếu vòng mở ra ở đó và một nguyên tử hydrogen chuyển chỗ, bạn được nghi phạm nào khác?
 4. Một hình có vòng bốn, trong đó carbon và oxygen xen kẽ nhau. Nó có thể tách ra thành hai phân tử giống nhau nào?
-5. Còn lại ba nghi phạm mà bạn có thể mong gặp trong một cái chai. Đó là những nghi phạm nào?
+5. Còn lại ba nghi phạm mà bạn có thể gặp trong một cái chai. Đó là những nghi phạm nào?
 :::
 
 ::: figure fig:clu-missing {fig=a2-01-problem-missing-suspect width=1}
@@ -105,7 +105,7 @@ Có người bảo bạn rằng một chất lỏng có công thức $\ce{C4H8O2
 :::
 
 ::: exercise exr:clu-never-half {level=2 kind=derivation}
-Phép đếm $D$ có thể cho ra một nửa. Hãy chứng minh rằng điều đó không bao giờ xảy ra với một phân tử mà mọi electron đều ghép đôi.
+Phép đếm $D$ có thể cho ra một số có nửa, như 0,5 hay 3,5. Hãy chứng minh rằng điều đó không bao giờ xảy ra với một phân tử mà mọi electron đều ghép đôi.
 
 1. Khi nào thì $2C + 2 + N - H - X$ là số lẻ? Những nguyên tử nào có vai trò?
 2. Đếm electron của một phân tử trung hoà: 6 cho mỗi nguyên tử carbon, 7 cho nitơ, 8 cho oxygen, 1 cho hydrogen, 9 hoặc 17 hoặc 35 cho một halogen. Khi nào thì tổng này lẻ?

@@ -2775,14 +2775,14 @@ entries:
     vi: pic cơ sở
     home: A2
     source: choice of this project
-    note: "the tallest peak of a mass spectrum. No textbook was opened for this term yet"
+    note: "the tallest peak of a mass spectrum. A peak is pic in A2 and đỉnh in S13 Chapter 4, because đỉnh is the corner of a skeleton here. No textbook was opened for this term yet"
   - en: exact mass
     vi: khối lượng chính xác
     home: A2
     source: choice of this project
     note: "the mass of a molecule that has one isotope of each element. No textbook was opened for this term yet"
   - en: resolving power of a mass spectrometer
-    vi: năng suất phân giải khối
+    vi: năng suất phân giải
     home: A2
     source: choice of this project
     note: "other than the resolution of a reading and the resolution of a column. No textbook was opened for this term yet"
@@ -2802,10 +2802,10 @@ entries:
     source: choice of this project
     note: "No textbook was opened for this term yet"
   - en: neutral loss
-    vi: phần trung hoà bị mất
+    vi: mảnh trung hoà bị mất
     home: A2
     source: choice of this project
-    note: "the piece without a charge that leaves; the instrument does not see it. No textbook was opened for this term yet"
+    note: "the piece without a charge that leaves; the instrument does not see it. The short form is mảnh trung hoà. No textbook was opened for this term yet"
   - en: McLafferty rearrangement
     vi: chuyển vị McLafferty
     home: A2

@@ -17,12 +17,12 @@ reviewed_by: ""
 ::: answer chk:clu-formula
 1. Trong 100 g có 3,33 mol carbon, 6,65 mol hydrogen và 3,33 mol oxygen. Tỉ lệ là 1 : 2 : 1, nên công thức đơn giản nhất là $\ce{CH2O}$.
 2. Chẳng hạn ethanoic acid, $\ce{C2H4O2}$, và glucose, $\ce{C6H12O6}$. Hãy hỏi khối lượng của một phân tử, và cử máy đo phổ khối lượng.
-3. Bạn ấy có 15,0 mmol nước và viết 15,0 mmol nguyên tử hydrogen, chỉ bằng nửa số đúng. Khi đó oxygen là 0,0951 g, tức 5,94 mmol. Tỉ lệ gần với 5 : 5 : 2, nên bạn ấy viết $\ce{C5H5O2}$. $D$ của nó là 3,5. Phân tử có mọi electron ghép đôi thì không bao giờ cho một nửa, nên lỗi này tự lộ ra.
+3. Bạn ấy có 15,0 mmol nước và viết 15,0 mmol nguyên tử hydrogen, chỉ bằng nửa số đúng. Khi đó oxygen là 0,0951 g, tức 5,94 mmol. Tỉ lệ gần với 5 : 5 : 2, nên bạn ấy viết $\ce{C5H5O2}$. $D$ của nó là 3,5. Phân tử có mọi electron ghép đôi thì không bao giờ cho một số có nửa, nên lỗi này tự lộ ra.
 :::
 
 ::: answer chk:clu-rings
 1. Từ trái sang phải: 2, 2, 5, 4 và 3. Vòng benzene tính là một vòng và ba liên kết thêm.
-2. $\ce{C6H10}$, $\ce{C6H10}$, $\ce{C8H8}$, $\ce{C7H9N}$ và $\ce{C10H16O}$. Công thức tính cho ra đúng những số ấy. Nếu không, hãy đếm lại các nguyên tử hydrogen ở các góc.
+2. $\ce{C6H10}$, $\ce{C6H10}$, $\ce{C8H8}$, $\ce{C7H9N}$ và $\ce{C10H16O}$. Công thức tính cho ra đúng những số ấy. Nếu không, hãy đếm lại các nguyên tử hydrogen ở các đỉnh.
 3. Hai phân tử đầu. Một phân tử có một vòng và một liên kết đôi, phân tử kia có một liên kết ba. Công thức không tách được chúng.
 4. $\ce{C7H9}$ cho $D = 3{,}5$. Người bạn ấy đã quên nguyên tử nitơ.
 :::
@@ -81,13 +81,13 @@ Khối lượng; carbon (hoặc proton); hồng ngoại; hồng ngoại.
 :::
 
 ::: solution exr:clu-whom-to-ask
-1. Máy đo phổ khối lượng. Có nguyên tử chlorine thì phân tử nặng hơn khoảng 34 u. Chlorine còn tự lộ mặt bằng hai pic, như Chương 2 cho thấy.
+1. Máy đo phổ khối lượng. Có nguyên tử chlorine thì phân tử nặng hơn khoảng 34 u. Chlorine còn tự lộ mặt bằng hai pic (trong S13 gọi là hai *đỉnh*), như Chương 2 cho thấy.
 2. Phổ carbon: hai vạch cho propan-2-ol, ba vạch cho propan-1-ol. Phổ proton cũng làm được.
 3. Ánh sáng hồng ngoại. Một dải C=O mạnh hiện ra gần 1715 cm⁻¹, và dải OH rộng yếu đi.
 4. Ánh sáng hồng ngoại. Một chất có dải OH rộng và không có C=O, chất kia có dải C=O và không có OH. *Số* vạch carbon không giúp được, vì cả hai đều có hai loại carbon. Khối lượng cũng giúp được, 110 so với 112.
 :::
 
-## Hai ý cùng lúc
+## Hai ý cùng một lúc
 
 ::: answer exr:clu-ten-of-two
 D và I có OH gắn vào một liên kết đôi. A, G và J có một liên kết O-O. E mở ra thành H, và C tách ra thành hai phân tử methanal. B, F và H có mặt trong những cái chai.
@@ -95,7 +95,7 @@ D và I có OH gắn vào một liên kết đôi. A, G và J có một liên k�
 
 ::: solution exr:clu-ten-of-two
 1. D và I. Chúng chuyển sang dạng có C=O, như prop-1-en-2-ol trong @sec:clu-bottle. Ở D, một đầu thành CHO còn đầu kia vẫn là $\ce{CH2OH}$: đó là H. Ở I, một nhóm OH giữ nguyên chỗ và nhóm kia thành C=O: đó là B, ethanoic acid.
-2. A, G và J. Bạn không mong gặp chúng trên kệ. Liên kết O-O yếu, mà G và J lại còn là những vòng nhỏ có các liên kết bị căng.
+2. A, G và J. Bạn sẽ không gặp chúng trên kệ. Liên kết O-O yếu, mà G và J lại còn là những vòng nhỏ có các liên kết bị căng.
 3. E. Vòng mở ra ở liên kết giữa nguyên tử oxygen của vòng và nguyên tử carbon mang OH. Nguyên tử carbon này thành nhóm CHO, và nguyên tử kia nhận OH. Bạn lại đến H.
 4. C. Nó tách ra thành hai phân tử methanal, $\ce{CH2O}$. Mỗi nửa của vòng là một nguyên tử carbon và một nguyên tử oxygen.
 5. B là ethanoic acid, acid của giấm. F là methyl methanoate, một chất lỏng. H là hydroxyethanal, một chất rắn. Nhưng H có một điều bất ngờ: trong chất rắn, cứ hai phân tử nối với nhau thành một phân tử lớn hơn [@wikipediaglycolaldehyde2026]. Mười hình vẽ đều đúng trên giấy, vậy mà một cái chai lại đem đến hình thứ mười một, với một công thức khác.
@@ -142,13 +142,13 @@ Còn lại ethyl ethanoate.
 :::
 
 ::: answer exr:clu-never-half
-$D$ là một nửa đúng khi số electron là số lẻ.
+$D$ là một số có nửa khi và chỉ khi số electron là số lẻ.
 :::
 
 ::: solution exr:clu-never-half
 1. $2C + 2$ luôn chẵn. Vậy tổng lẻ khi $N - H - X$ lẻ. Dấu cộng hay dấu trừ không biến lẻ thành chẵn, nên điều này cũng là "$N + H + X$ lẻ".
 2. Carbon góp 6 electron và oxygen góp 8, đều chẵn. Nitơ, hydrogen và mỗi halogen góp một số lẻ. Tổng lẻ khi có một số lẻ nguyên tử loại này, tức khi $N + H + X$ lẻ.
-3. Hai câu hỏi có cùng một câu trả lời. Khi $D$ là một nửa, số electron lẻ, và khi đó chúng không thể ghép đôi hết. Lật ngược lại: nếu mọi electron đều ghép đôi thì $D$ là số nguyên.
+3. Hai câu hỏi có cùng một câu trả lời. Khi $D$ là một số có nửa, số electron lẻ, và khi đó chúng không thể ghép đôi hết. Lật ngược lại: nếu mọi electron đều ghép đôi thì $D$ là số nguyên.
 4. NO cho $(2 + 1)/2 = 1{,}5$ và có 15 electron. $\ce{NO2}$ cũng cho 1,5 và có 23 electron. Mỗi phân tử có một electron không ghép đôi.
 :::
 
@@ -173,8 +173,8 @@ Silicon đi cùng carbon, phosphorus đi cùng nitơ. $\ce{SF6}$ có $D = 0$ v�
 1. Viết $S = \sum n_i v_i$ cho tất cả các móc và $A = \sum n_i$ cho tất cả các nguyên tử. Số liên kết là $S/2$, và một mạch không có vòng cần $A - 1$ liên kết. Phần còn lại là $D$. Sau đó gộp tất cả vào một tổng.
 2. Carbon có $v - 2 = 2$. Oxygen, nitơ và hydrogen có bao nhiêu?
 3. Lại nhìn vào $v - 2$.
-4. Một số dưới không có nghĩa là có quá ít móc để nối hết các nguyên tử. Thế mà sáu nguyên tử fluorine vẫn được nối. Vậy con số "hai" sai ở đâu?
-5. $v$ nào làm $v - 2$ bằng không? $v$ nào làm một nửa của nó bằng một?
+4. Một số nhỏ hơn 0 có nghĩa là có quá ít móc để nối hết các nguyên tử. Thế mà sáu nguyên tử fluorine vẫn được nối. Vậy con số "hai" sai ở đâu?
+5. $v$ nào làm $v - 2$ bằng 0? $v$ nào làm một nửa của nó bằng 1?
 :::
 
 ::: answer exr:clu-growth
@@ -211,7 +211,7 @@ Câu thứ ba có lỗi: $D = 1$ cũng có thể là một vòng. Oxolane và 2,
 :::
 
 ::: answer exr:clu-four-without-benzene
-Thường thì không phân tử nào trong ba phân tử còn lại. Một cái lồng gồm sáu góc CH, tên là prismane, có một loại carbon và một loại hydrogen, và không có liên kết đôi nào.
+Thường thì không phân tử nào trong ba phân tử còn lại. Một cái lồng gồm sáu đỉnh CH, tên là prismane, có một loại carbon và một loại hydrogen, và không có liên kết đôi nào.
 :::
 
 ::: hint exr:clu-four-without-benzene

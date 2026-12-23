@@ -48,7 +48,7 @@ Hãy nhìn oxygen ở bước 4. Nó không góp gì. Một nguyên tử oxygen 
 Bạn có thể thử trong @fig:clu-builder. Mỗi lần hãy đổi một con số, và xem số nào làm $D$ thay đổi, số nào không.
 
 ::: figure fig:clu-builder {fig=a2-01-unsaturation-builder interactive=unsaturation-builder width=1}
-Phép đếm đang làm việc. Hãy chọn số nguyên tử. Khi đáp số có một nửa, không có phân tử nào mang công thức ấy mà mọi electron đều ghép đôi.
+Phép đếm đang làm việc. Hãy chọn số nguyên tử. Khi đáp số là một số có nửa, như 3,5, không có phân tử nào mang công thức ấy mà mọi electron đều ghép đôi.
 :::
 
 ::: example ex:clu-five-formulas (Năm công thức)
@@ -75,7 +75,7 @@ Maltol có mùi caramel, và uracil là một trong bốn chữ cái của RNA. 
 
 ## Nửa cái vòng {#sec:clu-half}
 
-Thỉnh thoảng phép đếm cho ra một nửa, chẳng hạn 3,5. Không có nửa cái vòng nào cả, vậy có gì đó không ổn ở công thức hoặc ở số liên kết thường gặp. F4 kể ra ba nguyên nhân (@sec:ske-half): viết nhầm, một ion, hoặc một phân tử có electron không ghép đôi. Trong tập này, trường hợp thứ ba xuất hiện nhiều. Máy đo phổ khối lượng tạo ra những thứ như thế suốt ngày, và Chương 2 cần đến con số có một nửa như một công cụ.
+Thỉnh thoảng phép đếm cho ra một *số có nửa*, chẳng hạn 3,5. Không có nửa cái vòng nào cả, vậy có gì đó không ổn ở công thức hoặc ở số liên kết thường gặp. F4 kể ra ba nguyên nhân (@sec:ske-half): viết nhầm, một ion, hoặc một phân tử có electron không ghép đôi. Trong tập này, trường hợp thứ ba xuất hiện nhiều. Máy đo phổ khối lượng tạo ra những thứ như thế suốt ngày, và Chương 2 cần đến con số có một nửa như một công cụ.
 
 ::: check chk:clu-rings
 @fig:clu-check-rings có năm khung.

@@ -42,7 +42,7 @@ Bảng trên có mọi thứ bạn cần.
 
 **Giống nhau ở cả hai.** Sức căng bề mặt chênh nhau khoảng 1 phần trăm, và chiết suất chênh chưa đến nửa phần trăm. Các phân tử có cùng các nguyên tử và gần như cùng cỡ, nên hai con số này gần nhau.
 
-**Nhiệt độ sôi** là 329,3 − 273,15 = 56,2 °C và 322 − 273,15 = 49 °C. Cả hai đều khớp với dòng 1. Với propanal, khoảng 2 K cho thấy các cuốn sách phân tán ra sao.
+**Nhiệt độ sôi** là 329,3 − 273,15 = 56,2 °C và 322 − 273,15 = 49 °C. Cả hai đều khớp với dòng 1. Với propanal, khoảng 2 K cho thấy số liệu trong các cuốn sách phân tán ra sao.
 
 **Nhiệt cháy** chênh nhau 34 kJ/mol, tức 1,9 phần trăm. Một thí nghiệm ở trường không thấy được chỗ này. Một thiết bị đo nhiệt cháy tốt thì thấy.
 
