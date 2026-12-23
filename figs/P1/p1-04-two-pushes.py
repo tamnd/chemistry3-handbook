@@ -15,7 +15,7 @@ assert f"{MEET:.2f}" == "2.73" and round(TH_FIELD) == 15000 and round(TH_B * 5e7
             "plates is a level line at 15,000 newtons. The push of the coils is a straight line that starts at zero. The "
             "two lines cross at 27,300 kilometres per second. Left of the crossing the plates win, right of it the coils.")
 def two_pushes(c):
-    pl.plot_frame(c, 0, 5, 0, 29, x=r"\text{speed, }10\,000\text{ km/s}", y=r"\text{push on each coulomb, 1000 N}", xticks=(1, 2, 3, 4, 5),
+    pl.plot_frame(c, 0, 5, 0, 29, x=r"\text{speed, }10{,}000\text{ km/s}", y=r"\text{push on each coulomb, 1000 N}", xticks=(1, 2, 3, 4, 5),
                   yticks=(0, 5, 10, 15, 20, 25))
     e = TH_FIELD / 1000
     c.segment((0, e), (5, e), color=POS, width=1.4)

@@ -16,7 +16,7 @@ title: Solutions
 1. 120 cm, 60 cm and 40 cm: twice the length, divided by 1, 2 and 3.
 2. It falls to one ninth. The length stands below the line and is squared.
 3. A level at zero would need an electron at rest. Its wave would be endlessly long and would not fit.
-4. The pull is $-1440/10 = -144$ eV, and the cost is $38\,100/100 = 381$ eV. The sum is $+237$ eV. It falls when $r$ grows, so the electron is driven outward.
+4. The pull is $-1440/10 = -144$ eV, and the cost is $38{,}100/100 = 381$ eV. The sum is $+237$ eV. It falls when $r$ grows, so the electron is driven outward.
 5. Ask him on which line the electron flies when it misses. A thing that flies past has a path. You could also ask why such a flying charge does not send out light and lose its speed.
 :::
 
@@ -200,7 +200,7 @@ The table gives $-5.7$, $-12.2$, $-13.6$, $-13.4$ and $-12.0$ eV. So the lowest 
 
 With $u = 1/r$ the sum is
 $$ Au^2 - Bu = A\left(u - \frac{B}{2A}\right)^2 - \frac{B^2}{4A}. $$
-A square is never negative, so the sum is lowest when the bracket is zero. That is $u = B/(2A)$, or $r = 2A/B = 76\,200/1440 = 53$ pm. What remains is $-B^2/(4A) = -1440^2/152\,400 = -13.6$ eV.
+A square is never negative, so the sum is lowest when the bracket is zero. That is $u = B/(2A)$, or $r = 2A/B = 76{,}200/1440 = 53$ pm. What remains is $-B^2/(4A) = -1440^2/152{,}400 = -13.6$ eV.
 
 In He⁺ the pull is $-2B/r$, and the cost of the room is the same. Write $2B$ for $B$. The radius becomes $A/B$, half as large. The energy becomes four times as low, since $B$ is squared. This agrees with the measured value in @sec:lin-one-electron-two-protons.
 :::
@@ -214,7 +214,7 @@ First compute how often 14 fm goes into 1 nm. An electron whose energy is far ab
 :::
 
 ::: solution exr:orb-electron-in-a-nucleus
-One nanometre is $10^6$ fm, so the room is $10^6/14 = 71\,400$ times as small as the one of 1 nm. The lowest level is $71\,400^2 = 5.1\times10^9$ times as high: $1.9\times10^9$ eV, or 1900 MeV. This is thousands of times $m_\mathrm{e}c^2$. With $\tfrac12m_\mathrm{e}v^2$ the electron would be many times faster than light, so the formula has failed.
+One nanometre is $10^6$ fm, so the room is $10^6/14 = 71{,}400$ times as small as the one of 1 nm. The lowest level is $71{,}400^2 = 5.1\times10^9$ times as high: $1.9\times10^9$ eV, or 1900 MeV. This is thousands of times $m_\mathrm{e}c^2$. With $\tfrac12m_\mathrm{e}v^2$ the electron would be many times faster than light, so the formula has failed.
 
 The wave is still right. One half wave fits, so $\lambda = 28$ fm. For such a fast electron the energy is nearly that of a photon with the same wavelength: $1240\ \text{eV nm}/(28\times10^{-6}\ \text{nm}) = 4.4\times10^7$ eV, or 44 MeV. The pull gives $-24$ MeV. The sum is about $+20$ MeV, so an electron would fly out at once. A room with walls on all sides costs even more than our line.
 

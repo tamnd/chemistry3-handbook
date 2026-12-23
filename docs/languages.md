@@ -139,7 +139,7 @@ The registries hold the names. An element in `elements.yaml` has the fields `nam
 
 1. **Symbols, formulas and equations are the same** in both languages.
 2. **Units use the SI symbols** in both languages.
-3. **The decimal mark follows the language:** a point in English, a comma in Vietnamese (0,10 mol/L). `chb` sets it from `\qty{}` and `\const{}`. Never type it there.
+3. **The decimal mark follows the language:** a point in English, a comma in Vietnamese (0,10 mol/L). `chb` sets it from `\qty{}` and `\const{}`. Never type it there. The sign inside a large number follows it too: English writes a comma from 10,000 on ("14,400"), Vietnamese writes a narrow space ("14 400"), and both write four digits without a sign ("1997"). Long constants have groups of three digits with a narrow space in both languages (299 792 458 m/s). [writing.md](writing.md), section 5, has the whole rule.
 4. **Names of people keep their own spelling.**
 5. **Translate the safety boxes first and read them twice.** A mistake there can hurt someone.
 6. **Hazard statements use the official text of the GHS** in each language, never a new translation.

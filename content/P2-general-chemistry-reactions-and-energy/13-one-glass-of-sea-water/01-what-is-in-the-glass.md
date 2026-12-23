@@ -18,7 +18,7 @@ But where is the other half of the shell, the carbonate? It is in the thin black
 All solutes of the Reference Composition [@ioc2010], in millimoles for one kilogram of sea water. Each line on the scale is ten times the one below. In colour are the solutes that can take a proton or give one: the family of carbon dioxide, and boric acid $\ce{B(OH)3}$ with its ion, borate $\ce{B(OH)4-}$.
 :::
 
-Look at the coloured bars. They stand far down on the scale. For each carbonate ion there are 43 calcium ions and 2,300 chloride ions. For each molecule of dissolved carbon dioxide there are 180 hydrogencarbonate ions, $\ce{HCO3-}$. Remember these three ratios. They come back in the next sections.
+Look at the coloured bars. They stand far down on the scale. For each carbonate ion there are 43 calcium ions and 2300 chloride ions. For each molecule of dissolved carbon dioxide there are 180 hydrogencarbonate ions, $\ce{HCO3-}$. Remember these three ratios. They come back in the next sections.
 
 ## One sea, one recipe {#sec:sea-one-recipe}
 
