@@ -28,4 +28,4 @@ There does not have to be anything. The line is a decision and not a thing. In @
 
 There is a fourth idea, and it stood at the beginning: that one has to understand the machine first. You know now what you can say without it.
 
-We found no study on how learners read flow sheets. These ideas are mistakes that the drawing itself invites, and we met them while we wrote this chapter. If you find a fifth, write it on the last page of your notes.
+We found no study on how learners read flow sheets. These ideas are mistakes that the drawing itself invites. If you find a fifth, write it on the last page of your notes.

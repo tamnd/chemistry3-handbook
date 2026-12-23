@@ -79,7 +79,7 @@ If you had written "in the filter" and "in the air", you had both places right. 
 In a mill, one machine boils the thin juice down until it is a thick syrup. It is called an evaporator. @fig:pla-three-views-evaporator has it three times: as you would see it, as a box, and as a table. Each view has something that the others lack.
 
 ::: figure fig:pla-three-views-evaporator {fig=t1-01-three-views-evaporator width=1}
-Boiling juice down, in three views. What you see: a tall vessel, warm to stand beside. The box: one arrow in, two arrows out, and heat. The table: how much of each substance goes with each arrow, for 1000 kg of juice.
+Boiling juice down, in three views. What you see: a tall closed vessel. It is hot, and nobody touches it. The box: one arrow in, two arrows out, and heat. The table: how much of each substance goes with each arrow, for 1000 kg of juice.
 :::
 
 The first view has the size and the noise. The second has the order: what comes from where. The third has the amounts. In this chapter we stay with the second view most of the time. The third begins in Chapter 2.
