@@ -1,0 +1,44 @@
+# O1, chapter 9. The two forms of 1-bromo-4-tert-butylcyclohexane as ideal chairs (bonds of 1.53 angstroms, all angles 109.47 degrees), to turn.
+# Only the hydrogen atoms next to C-Br are drawn. The still picture is figs/O1/o1-09-upright-or-nothing.py.
+uses: space
+inputs:
+  - key: form
+    label: {en: "Form: 1 cis, 2 trans", vi: "Dạng: 1 cis, 2 trans"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -30
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: best
+    label: {en: "Largest angle between C-Br and a C-H bond next door", vi: "Góc lớn nhất giữa C-Br và một liên kết C-H ở carbon bên cạnh"}
+    unit: "°"
+    digits: 0
+  - key: n
+    label: {en: "Hydrogen atoms opposite to Br", vi: "Số nguyên tử H đối diện Br"}
+    unit: ""
+    digits: 0
+say:
+  cis:
+    en: "Br is upright. Two hydrogen atoms stand opposite to it, one on each side, and E2 is fast."
+    vi: "Br ở vị trí đứng. Có hai nguyên tử H đối diện nó, mỗi bên một nguyên tử, và E2 nhanh."
+  trans:
+    en: "Br is flat. No hydrogen atom stands opposite to it, and the ring cannot flip."
+    vi: "Br ở vị trí hướng ra. Không có nguyên tử H nào đối diện nó, và vòng không lật được."
+# A second program in Python built the same chair and took the four angles with atan2: 180, 60, 180, -60 for cis and 60, -60, -60, 60 for trans.
+checks:
+  - in: {form: 1, turn: 0, tilt: 0}
+    out: {best: 180.0, n: 2, say: cis}
+  - in: {form: 2, turn: 0, tilt: 0}
+    out: {best: 60.0, n: 0, say: trans}

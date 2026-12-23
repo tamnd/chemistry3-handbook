@@ -1,0 +1,55 @@
+# A1, chapter 4. Citric acid turns, and the reader takes its three protons off one after the other. The places of the atoms
+# are those of structures/citric-acid.yaml, a calculated shape; the ions keep the shape of the whole molecule. The still
+# picture is figs/A1/a1-04-citrate-turn.py.
+uses: space
+inputs:
+  - key: gone
+    label: {en: "Protons taken off", vi: "Số proton đã lấy đi"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: z
+    label: {en: "Charge of the particle", vi: "Điện tích của hạt"}
+    unit: ""
+    digits: 0
+  - key: atoms
+    label: {en: "Atoms", vi: "Số nguyên tử"}
+    unit: ""
+    digits: 0
+  - key: g
+    label: {en: "Molar mass", vi: "Khối lượng mol"}
+    unit: "g/mol"
+    digits: 2
+say:
+  whole:
+    en: "The whole molecule. The three protons that can leave are on light blue patches. The fourth OH group, in the middle, keeps its proton in water."
+    vi: "Phân tử nguyên vẹn. Ba proton có thể rời đi nằm trên nền xanh nhạt. Nhóm OH thứ tư, ở giữa, giữ proton của nó trong nước."
+  one:
+    en: "One proton is gone, here from an end. In another molecule it is the one in the middle. The constant counts both together."
+    vi: "Một proton đã rời đi, ở đây là từ một đầu. Ở phân tử khác thì đó là proton ở giữa. Hằng số tính gộp cả hai."
+  two:
+    en: "Two protons are gone, and the ion has two minus charges. It lets the third proton go less easily."
+    vi: "Hai proton đã rời đi, và ion mang hai điện tích âm. Nó nhả proton thứ ba khó hơn."
+  three:
+    en: "All three are gone. This is the citrate ion. The skeleton of carbon and oxygen is the same as at the start."
+    vi: "Cả ba đã rời đi. Đây là ion citrate. Bộ khung carbon và oxygen vẫn như lúc đầu."
+# By hand: C6H8O7 is 72.066 + 8.064 + 111.993 = 192.123 g/mol, and three protons less is 189.099.
+checks:
+  - in: {gone: 0}
+    out: {z: 0, atoms: 21, g: 192.123, say: whole}
+  - in: {gone: 3}
+    out: {z: -3, atoms: 18, g: 189.099, say: three}

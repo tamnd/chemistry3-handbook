@@ -4,13 +4,13 @@
 # figs/F1/f1-02-emanation-1900.py.
 inputs:
   - key: half
-    label: {en: "Half-life of the line, s", vi: "Chu kỳ bán rã của đường, s"}
+    label: {en: "Half-life of the line, s", vi: "Chu kì bán rã của đường, s"}
     min: 40
     max: 80
     step: 0.2
     start: 50
   - key: rest
-    label: {en: "Rest current that does not decay", vi: "Dòng điện dư không phân rã"}
+    label: {en: "Rest current that does not decay", vi: "Dòng điện nền không giảm"}
     min: 0
     max: 0.012
     step: 0.001
@@ -23,13 +23,13 @@ readout:
 say:
   far:
     en: "Change the half-life until the distance is as small as it can be. Look at the paper on the right: it shows a wrong slope at once."
-    vi: "Hãy đổi chu kì bán rã cho đến khi khoảng cách nhỏ nhất có thể. Nhìn giấy bên phải: nó cho thấy ngay độ dốc sai."
+    vi: "Hãy đổi chu kì bán rã cho đến khi khoảng cách nhỏ nhất có thể. Hãy nhìn tờ giấy bên phải: ở đó thấy ngay độ dốc nào sai."
   best:
     en: "Without a rest current you cannot come nearer than this. The value of today is 55.8 s. Now try a small rest current."
-    vi: "Không có dòng điện dư thì không thể gần hơn nữa. Giá trị ngày nay là 55,8 s. Bây giờ hãy thử một dòng điện dư nhỏ."
+    vi: "Khi không có dòng điện nền thì không thể đến gần hơn nữa. Giá trị ngày nay là 55,8 s. Bây giờ hãy thử một dòng điện nền nhỏ."
   rest:
     en: "With a rest current the best half-life is shorter. More than one pair of numbers fits well, so the points cannot decide between them."
-    vi: "Khi có dòng điện dư, chu kì bán rã tốt nhất ngắn hơn. Có nhiều cặp số khớp tốt, nên các điểm không thể quyết định giữa chúng."
+    vi: "Khi có dòng điện nền, chu kì bán rã tốt nhất ngắn hơn. Có nhiều cặp số cùng khớp tốt, nên các điểm này không phân xử được."
 checks:
   - in: {half: 50, rest: 0}
     out: {height: 1.334761433895886, miss: 35.87557436314097, say: far}

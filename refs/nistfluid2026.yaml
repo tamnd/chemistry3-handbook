@@ -11,3 +11,4 @@ uses:
   A1/03: "The density of water at 20 and 27 °C and 1.01325 bar."
   P3/02: "The heat capacities at 25 °C and 1 bar of helium (12.473 and 20.786) and carbon dioxide (28.935 and 37.442), beside nitrogen and water; the volume and the energy of boiling water and of its steam at 100 °C; the volume of water at 0.01 °C; the thermal conductivity of nitrogen at 25 °C."
   P3/04: "Steam at 1 and 2 bar between 140 and 200 °C: volumes, energies, enthalpies and entropies, in data/P3/steam-paths."
+  P3/06: "Water between 1 and 61 °C at 1, 100, 200, 500 and 1000 bar: volumes, entropies and heat capacities, in data/P3/water-squeezed."

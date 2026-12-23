@@ -41,7 +41,7 @@ Stop here until you have a number for step 6.
 $$ \ell = \frac{k_\mathrm{B}T}{\eta\,D}. $$ {#eq:uni-hidden-length}
 
 **The length.** At 25 °C
-$$ \ell = \frac{1.3806\times10^{-23}\,\mathrm{J/K} \times 298.15\,\mathrm{K}}{0.890\times10^{-3}\,\mathrm{Pa\,s} \times 2.296\times10^{-9}\,\mathrm{m^2/s}} = 2.01\times10^{-9}\,\mathrm{m}. $$
+$$ \ell = \frac{\qty{1.3806e-23}{}\,\mathrm{J/K} \times \qty{298.15}{}\,\mathrm{K}}{\qty{0.890e-3}{}\,\mathrm{Pa\,s} \times \qty{2.296e-9}{}\,\mathrm{m^2/s}} = \qty{2.01e-9}{}\,\mathrm{m}. $$
 That is two nanometres, as long as seven molecules of water in a row. No microscope was used for it. One group measured how fast molecules get away, others measured how easily water flows, and nobody measured a length of this size.
 
 **All seven columns.** The results are 1.86, 1.95, 2.01, 2.04, 2.07, 2.09 and 2.12 nm. Look at @fig:uni-up-and-down. $D$ grows by a factor of 7.6, $\eta$ falls by a factor of 6.4, and the length changes by 14 percent.
@@ -59,7 +59,7 @@ Two neighbours in ice, and the two balls that the theory gives for a molecule in
 :::
 
 **A test in the cold.** With $\ell = 2.0$ nm you get
-$$ D = \frac{1.3806\times10^{-23} \times 254.0}{4.18\times10^{-3} \times 2.0\times10^{-9}}\,\frac{\mathrm{m^2}}{\mathrm{s}} = 0.42\times10^{-9}\,\frac{\mathrm{m^2}}{\mathrm{s}}. $$
+$$ D = \frac{\qty{1.3806e-23}{} \times \qty{254.0}{}}{\qty{4.18e-3}{} \times \qty{2.0e-9}{}}\,\frac{\mathrm{m^2}}{\mathrm{s}} = \qty{0.42e-9}{}\,\frac{\mathrm{m^2}}{\mathrm{s}}. $$
 A group measured 0.438 in this unit, with an uncertainty of 5 percent [@dietrich2018]. If you took 1.9 nm, you got 0.44. A length that you found between 0 and 100 °C works 19 degrees below the end of your table. In @fig:uni-hidden-length are all twenty values. Near 0 °C the two groups do not agree well: 1.13 for $D$ at 0 °C, and 1.05 a third of a degree above it. This is more than the errors that they give. When you see such a step, do not explain it with chemistry before you have asked how each group measured.
 
 ::: figure fig:uni-hidden-length {fig=f1-01-hidden-length width=1}

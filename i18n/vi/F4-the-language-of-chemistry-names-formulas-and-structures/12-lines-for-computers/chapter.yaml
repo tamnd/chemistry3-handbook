@@ -1,0 +1,11 @@
+title: Dòng chữ cho máy tính
+budget: 50
+concepts: [molecular-graph, line-notation, inchi, inchikey, cas-number]
+figures: [f4-12-opening-phone, f4-12-drawing-to-dots, f4-12-two-tables, f4-12-same-graph, f4-12-what-a-graph-forgets, f4-12-a-walk-through-ethanol, f4-12-four-lines-one-molecule, f4-12-side-trip, f4-12-two-side-trips, f4-12-bond-signs, f4-12-hidden-hydrogen-rule, f4-12-when-square-brackets, f4-12-cut-the-ring, f4-12-two-rings-two-numbers, f4-12-caffeine-walk, f4-12-small-letters, f4-12-aspirin-many-lines, f4-12-line-breaks, f4-12-look-from-the-first, f4-12-alanine-both, f4-12-strokes-of-a-double-bond, f4-12-who-numbers-the-atoms, f4-12-one-structure-one-inchi, f4-12-inchi-read-ethanol, f4-12-layers-of-an-inchi, f4-12-tautomers-one-key, f4-12-key-anatomy, f4-12-empty-layer, f4-12-collisions, f4-12-platinum-twins, f4-12-salt-with-two-keys, f4-12-prussian-blue-two-keys, f4-12-cas-parts, f4-12-check-digit-wheel, f4-12-which-errors-pass, f4-12-four-codes, f4-12-wrong-cas-in-a-record, f4-12-from-line-to-shelf, f4-12-three-views-line, f4-12-phone-twelve-drawings, f4-12-which-test-finds-it, f4-12-problem-ten-lines, f4-12-problem-six-drawings, f4-12-problem-keys, f4-12-problem-same-molecule-lines, f4-12-problem-broken-lines, f4-12-problem-data-sheet, f4-12-answer-ten-lines, f4-12-answer-same-molecule-lines, f4-12-summary-describe-or-point]
+sources: [cas2026, goodman2021, heller2015, inchifaq2026, kim2025, lowe2011, opensmiles2016, pubchem2026, weininger1988, wikipediacas2026, wikipediaglucoseoxidase2026, wikipediaprussianblue2026, wikipediasmiles2026, wikipediawln2026]
+sims: []
+data: [f4-names]
+source: content/F4-the-language-of-chemistry-names-formulas-and-structures/12-lines-for-computers/chapter.yaml
+source_hash: ac997fff
+translator: agent:vi-2026-12
+reviewed_by: ""

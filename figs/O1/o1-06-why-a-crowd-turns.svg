@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="158.67pt" viewBox="0 0 378.1 158.67">
 <!-- figure o1-06-why-a-crowd-turns from figs/O1/o1-06-why-a-crowd-turns.py, function crowd; fig:mir-crowd -->
-<metadata id="m3-figure">{"name": "o1-06-why-a-crowd-turns", "source": "figs/O1/o1-06-why-a-crowd-turns.py", "function": "crowd", "labels": ["fig:mir-crowd"], "sha256": "f784a3aea0ccfbc4210b79760581b0cee25e0deddbb690ad69e1f5a5e2155ffb", "kind": "particles", "alt": "Two panels with a broken line as mirror in the middle of each. On the left, shapes without a hand: each shape on the one side has a partner in the mirrored position. On the right, shapes with a hand: the mirrored positions are drawn as empty outlines."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-why-a-crowd-turns", "source": "figs/O1/o1-06-why-a-crowd-turns.py", "function": "crowd", "labels": ["fig:mir-crowd"], "sha256": "d1079c271884821abdc25b0631e404ac5f41270a39e213d533ef0bc36abbb710", "kind": "particles", "alt": "Two panels with a broken line as mirror in the middle of each. On the left, shapes without a hand: each shape on the one side has a partner in the mirrored position. On the right, shapes with a hand: the mirrored positions are drawn as empty outlines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

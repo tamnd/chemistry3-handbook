@@ -1,0 +1,49 @@
+# P3, chapter 8. Carbon dioxide as a surface: volume to the right on a scale of powers from 0.046 to 0.42 L/mol, temperature to the back from 13.1 to 48.1 °C,
+# pressure up from 35 to 110 bar. The net comes from the volumes and the boiling line of data/P3/real-gases and is the one of the still picture,
+# figs/P3/p3-08-pvt-surface-3d.py. The red line is the line of one temperature.
+uses: space
+inputs:
+  - key: k
+    label: {en: "Line, from the coldest to the hottest", vi: "Đường, từ lạnh nhất đến nóng nhất"}
+    min: 0
+    max: 9
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -30
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 26
+readout:
+  - key: c
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    digits: 1
+  - key: wide
+    label: {en: "Width of the flat piece", vi: "Độ rộng của đoạn nằm ngang"}
+    unit: "L/mol"
+    digits: 3
+say:
+  flat:
+    en: "The red line crosses the shaded piece and is flat there: liquid and gas lie side by side. From above, with a tilt of 90 degrees, you see only volume and temperature."
+    vi: "Đường đỏ đi qua phần tô màu và nằm ngang ở đó: chất lỏng và khí nằm cạnh nhau. Nhìn từ trên xuống, với độ nghiêng 90 độ, bạn chỉ thấy thể tích và nhiệt độ."
+  top:
+    en: "The line of the critical temperature. The flat piece has shrunk to one point."
+    vi: "Đường của nhiệt độ tới hạn. Đoạn nằm ngang đã co lại thành một điểm."
+  smooth:
+    en: "Warmer than the critical point. The line falls all the way, and there is no border between liquid and gas."
+    vi: "Nóng hơn điểm tới hạn. Đường đi xuống suốt, và không có ranh giới giữa chất lỏng và khí."
+checks:
+  - in: {k: 2, turn: -30, tilt: 26}
+    out: {c: 21.5, wide: 0.15484671022144406, say: flat}
+  - in: {k: 6, turn: -30, tilt: 26}
+    out: {c: 30.978200000000015, wide: 0, say: top}
+  - in: {k: 9, turn: 0, tilt: 90}
+    out: {c: 48.10000000000002, wide: 0, say: smooth}

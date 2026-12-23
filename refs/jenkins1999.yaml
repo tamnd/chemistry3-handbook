@@ -1,0 +1,14 @@
+key: jenkins1999
+type: article
+authors: [H. Donald B. Jenkins, Helen K. Roobottom, Jack Passmore, Leslie Glasser]
+title: "Relationships among Ionic Lattice Energies, Molecular (Formula Unit) Volumes, and Thermochemical Radii"
+journal: Inorganic Chemistry
+volume: 38
+number: 16
+year: 1999
+pages: 3609-3620
+doi: 10.1021/ic9812961
+open: false
+note: Only the abstract was read. The volume of one formula unit takes the place of the distance between the ions in the estimate of a lattice.
+uses:
+  I1/02: The lattice of salts whose ions are no balls.
