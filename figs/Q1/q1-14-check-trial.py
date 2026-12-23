@@ -16,6 +16,6 @@ def bars(c):
     b = bonds()
     for i, m in enumerate(("F2", "H2", "N2")):
         three(c, f, 0.9 + 3 * i, 1.0, b[m]["depth"], which=(0, 2))
-        text(c, *f((1.46 if i else 1.95) + 3 * i, 0), f"molecule {i + 1}", INK, "below", gap=5)
+        text(c, *f((1.46 if i else 2.18) + 3 * i, 0), f"molecule {i + 1}", INK, "below", gap=5)
     text(c, 0.4, 6.2, "eV", INK, "right", gap=0)
     legend(c, 3.2, 6.2, (0, 2))

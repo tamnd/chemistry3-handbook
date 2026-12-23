@@ -82,10 +82,10 @@ Try the same with the others.
 | $\ce{H2}$ | 1 | 1.1 eV | 1.1 eV |
 | $\ce{HF}$ | 1 | 2.0 eV | 2.0 eV |
 | $\ce{CO}$ | 2 | 3.7 eV | 1.9 eV |
-| $\ce{N2}$ | 3 | 5.0 eV | 1.7 eV |
+| $\ce{N2}$ | 3 | 4.9 eV | 1.6 eV |
 | $\ce{F2}$ | 1 | 3.3 eV | 3.3 eV |
 
-The third column is the measured bond minus the one of @ex:mis-four-bonds. (For $\ce{CO}$, count again: the carbon atom has two single electrons, the oxygen atom has two, and this gives two new pairs.) Four of the molecules follow the rule. Fluorine does not. It has one new pair and misses 3 eV. Something else must be going on there, and @sec:mis-fluorine has it.
+The third column is the measured bond minus the one of @ex:mis-four-bonds, computed before the rounding. (For $\ce{CO}$, count again: the carbon atom has two single electrons, the oxygen atom has two, and this gives two new pairs.) Four of the molecules follow the rule. Fluorine does not. It has one new pair and misses 3 eV. Something else must be going on there, and @sec:mis-fluorine has it.
 
 So you can say in advance when one determinant will do well. Compare two states with *equal numbers of pairs* and of similar kinds, and most of the rest goes away. Break a pair, and it stays.
 

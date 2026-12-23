@@ -5,7 +5,7 @@ from _q1_14 import BETTER, FULL, GREY, INK, bar, bonds, frame, hatched, name, nu
 from chb.figlib import figure
 
 H = 2.9
-PAIRS = {"H2": 1, "HCl": 1, "HF": 1, "Cl2": 1, "F2": 1, "O2": 1, "CO": 2, "N2": 3}
+PAIRS = {"H2": 1, "HCl": 1, "Cl2": 1, "HF": 1, "F2": 1, "CO": 2, "O2": 1, "N2": 3}
 
 
 @figure("q1-14-data-lab-errors", size=(FULL, H), kind="graph",
@@ -20,7 +20,7 @@ def errors(c):
         for x, v, k in ((i + 0.3, true - one, 0), (i + 0.7, true - cc, 1)):
             p, q = f(x, 0), f(x, v)
             (hatched if k == 0 else bar)(c, *p, 0.52, q[1] - p[1], *(() if k == 0 else (BETTER, 0.45)))
-            text(c, *q, number(v), INK, "above", gap=2)
+            text(c, *q, number(v + 1e-6) if v > 0.1 else number(v, 2), INK, "above", gap=2)
         text(c, *f(i + 0.5, 0), name(m), INK, "below", gap=5, size="small")
         text(c, f(i + 0.5, 0)[0], 0.45, str(n), INK)
     text(c, 0.95, 0.45, "pairs", INK, "left", gap=0)

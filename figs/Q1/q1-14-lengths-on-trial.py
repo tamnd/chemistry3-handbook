@@ -11,7 +11,7 @@ H = 2.7
         alt="For five molecules the error of the computed length in picometres. One determinant is always too short: hydrogen by 0.7, nitrogen by 3, carbon monoxide by 2.4, hydrogen fluoride by 1.9, fluorine by 8. Coupled clusters lie within one picometre of the zero line.")
 def lengths(c):
     page(c, MOST, H)
-    f = frame(c, (0, 5), (-9.5, 1.5), (1.3, 0.35, 11.7, 5.9))
+    f = frame(c, (0, 5), (-9.5, 2.2), (1.3, 0.35, 11.7, 5.9))
     f.axes("", "", xticks=(), yticks=(-8, -6, -4, -2, 0), yticklabels=["$-8$", "$-6$", "$-4$", "$-2$", "0"], xat=0, over=(0.1, 0.15))
     b = bonds()
     for i, m in enumerate(("H2", "HF", "CO", "N2", "F2")):
@@ -22,7 +22,7 @@ def lengths(c):
         c.path([(p[0] - 0.13, p[1] - 0.13), (p[0] + 0.13, p[1] - 0.13), (p[0] + 0.13, p[1] + 0.13), (p[0] - 0.13, p[1] + 0.13)], closed=True, color=ONE, fill="white", width=1.4)
         c.circle(q, 0.13, n=40, color=BETTER, fill=BETTER)
         text(c, *p, number(one - true), INK, "below", gap=6)
-        text(c, *f(i + 0.52, 0.85), name(m), INK, size="small")
+        text(c, *f(i + 0.52, 1.7), name(m), INK, size="small")
     c.path([(1.9, 1.85), (2.16, 1.85), (2.16, 2.11), (1.9, 2.11)], closed=True, color=ONE, fill="white", width=1.4)
     text(c, 2.3, 1.98, "one determinant", INK, "right", gap=0)
     c.circle((2.03, 1.35), 0.13, n=40, color=BETTER, fill=BETTER)

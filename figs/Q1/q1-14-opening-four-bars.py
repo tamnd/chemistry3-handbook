@@ -18,7 +18,7 @@ def bars(c):
         v = b[m]["depth"]
         assert (v[0] < 0) == (m == "F2")
         three(c, f, 0.8 + 3 * i, 1.0, v, which=(2, 0))
-        text(c, *f(1.36 + 3 * i, 0 if m != "F2" else -2.0), name(m), INK, "below" if m != "F2" else "center", gap=4, size="small")
+        text(c, *f((1.36 if m != "F2" else 0.8 + 0.34) + 3 * i, 0), name(m), INK, "below", gap=4, size="small")
     text(c, 0.15, 6.65, "strength of the bond in eV", INK, "right", gap=0)
     legend(c, 6.6, 6.65, (2,))
     legend(c, 8.9, 6.65, (0,))
