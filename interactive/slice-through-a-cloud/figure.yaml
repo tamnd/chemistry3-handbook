@@ -25,16 +25,16 @@ readout:
 say:
   all:
     en: "The cut meets each round node as a ring. Move the cut away from the nucleus and watch the smallest ring."
-    vi: "Vết cắt gặp mỗi nút cầu thành một vòng tròn. Hãy đưa vết cắt ra xa hạt nhân và nhìn vòng nhỏ nhất."
+    vi: "Vết cắt gặp mỗi nút tròn thành một vòng tròn. Hãy đưa vết cắt ra xa hạt nhân và nhìn vòng nhỏ nhất."
   one-left:
     en: "The inner ball lies wholly on one side of the cut now, so its ring is gone. The outer ring is left."
     vi: "Mặt cầu bên trong nay nằm hẳn về một phía của vết cắt nên vòng của nó đã biến mất. Chỉ còn vòng ngoài."
   gone:
     en: "The cut has left the last round node behind. A straight node, when the state has one, is still here."
-    vi: "Vết cắt đã đi qua khỏi nút cầu cuối cùng. Nút thẳng, nếu trạng thái có, thì vẫn còn đây."
+    vi: "Vết cắt đã đi qua khỏi nút tròn cuối cùng. Nút thẳng, nếu trạng thái có, thì vẫn còn đây."
   lines:
     en: "This state has no round node. Its two planes stay two lines in each cut, and only the colours grow pale."
-    vi: "Trạng thái này không có nút cầu. Hai mặt phẳng nút vẫn là hai đường thẳng trong mọi vết cắt, chỉ có màu là nhạt dần."
+    vi: "Trạng thái này không có nút tròn. Hai mặt phẳng nút vẫn là hai đường thẳng trong mọi vết cắt, chỉ có màu là nhạt dần."
 # The round nodes of 3s lie at (9 - 3 root 3)/2 and (9 + 3 root 3)/2 bohr, and the one of 3p lies at 6 bohr. A cut at the distance d gives a ring of the radius root(r^2 - d^2).
 checks:
   - in: {state: 1, away: 0}
