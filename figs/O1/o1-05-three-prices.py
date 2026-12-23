@@ -10,8 +10,8 @@ HIGH = 1.75
 
 
 @figure("o1-05-three-prices", size=(WIDE, HIGH), aspect="auto", kind="drawing",
-        alt="Three parts of a Newman circle, each with one hidden pair of groups. H behind H costs 4.2 kilojoules per mole, CH3 "
-            "behind H costs 5.9, and CH3 behind CH3 costs 10.7.")
+        alt="Three parts of a Newman circle, each with one hidden pair of groups. H behind H costs 4.2 kilojoules per mole, H "
+            "behind CH3 costs 5.9, and CH3 behind CH3 costs 10.7.")
 def three_prices(c):
     page(c, WIDE, HIGH)
     for k, (one, two, cost) in enumerate(((H, H, HH), (CH3, H, MH), (CH3, CH3, MM))):

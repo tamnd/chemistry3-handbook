@@ -14,8 +14,8 @@ assert abs(butane_prices(0) - BOTH) < 1e-6
 
 
 @figure("o1-05-butane-curve-turning", size=(FULL, H), aspect="auto", kind="energy-profile",
-        alt="Energy against the turn angle of the middle bond of butane, from 0 to 360 degrees. The curve of the prices is 19 "
-            "kilojoules per mole at 0 degrees, 3.8 at 60, 16 at 120, 0 at 180, 16 at 240 and 3.8 at 300. Points measured in the "
+        alt="Energy against the turn angle of the middle bond of butane, from 0 to 360 degrees. The curve through the textbook values is 19 "
+            "kilojoules per mole at 0 degrees, 3.8 at 60, 16 at 120, 0 at 180, 16 at 240 and 3.8 at 300. Points of the curve fitted to the "
             "gas follow it a little lower: 16.6, 2.8 and 15.2. A mark stands in the valley at 300 degrees, and beside the "
             "curve are the model and the circle for this angle.")
 def butane_curve(c):
@@ -27,9 +27,9 @@ def butane_curve(c):
             c.circle(f(a, e), 0.055, color="ink", fill="white", width=0.8)
     c.point(f(MARK, butane_prices(MARK)), color=DEAR, r=3.4)
     c.segment((9.75, 6.3), (10.35, 6.3), color=COLD, width=1.6)
-    c.text((10.5, 6.3), "sum of the prices", pos="right", gap=0, color=COLD)
+    c.text((10.5, 6.3), "textbook values", pos="right", gap=0, color=COLD)
     c.circle((10.05, 5.78), 0.055, color="ink", fill="white", width=0.8)
-    c.text((10.5, 5.78), "measured in the gas", pos="right", gap=0)
+    c.text((10.5, 5.78), "fitted to the gas", pos="right", gap=0)
     xyz = chain([MARK - 360.0])
     models.molecule(c, molecules.structure("structures/butane.yaml"), -20, 15, 0.42, (11.55, 4.15), xyz=xyz - xyz[:4].mean(0))
     c.fixed = 0

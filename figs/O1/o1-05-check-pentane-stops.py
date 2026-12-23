@@ -19,4 +19,4 @@ def check_pentane(c):
     for name, a in MARKS.items():
         p = f(a, butane_prices(a))
         c.point(p, color="ink", r=3)
-        c.text(p + (0.32, 0.27 if a else -0.05), rf"\textbf{{{name}}}")
+        c.text(p + (0.35, 0.27 if a else 0.2), rf"\textbf{{{name}}}")

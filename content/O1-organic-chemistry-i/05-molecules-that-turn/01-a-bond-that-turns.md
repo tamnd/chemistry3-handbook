@@ -8,7 +8,7 @@ Chemists first thought of the door, and they had good reason. Nobody had ever fo
 
 ## One turn of ethane {#sec:trn-ethane}
 
-@fig:trn-ethane-turns shows ethane, $\ce{CH3CH3}$. The left half stands still, and the right half turns with the clock. All bonds keep their lengths, and all angles between bonds keep their size. Only the turn angle $\varphi$ of @sec:dep-staggered changes.
+@fig:trn-ethane-turns shows ethane, $\ce{CH3CH3}$. The left half stands still, and the right half turns with the clock, as you see it from the left end. All bonds keep their lengths, and all angles between bonds keep their size. Only the turn angle $\varphi$ of @sec:dep-staggered changes.
 
 ::: figure fig:trn-ethane-turns {fig=o1-05-ethane-turns width=1}
 Ethane during a third of a turn. Below each model is Newman's drawing of the same moment. Atoms that hide each other are drawn a little to the side, so that you can see both.
@@ -25,7 +25,7 @@ Ethane has endless conformations, one for each angle. It has three valleys, but 
 What does the turn cost? @fig:trn-ethane-curve gives the energy for a full turn.
 
 ::: figure fig:trn-ethane-curve {fig=o1-05-ethane-curve width=0.8}
-The energy of ethane against its turn angle, counted from the lowest shape. The line has the round height 12.5 kJ/mol of the textbooks. The points come from measurements on the gas, and the highest one is at 12.25 kJ/mol [@cccbdbrotation2022].
+The energy of ethane against its turn angle, counted from the lowest shape. The line has the round height 12.5 kJ/mol of the textbooks. The points are from the curve that chemists fitted to measurements on the gas [@cccbdbrotation2022]. They took the same form of curve, so only the height is a test of our line, and it is 12.25 kJ/mol.
 :::
 
 ::: definition def:trn-torsional-strain (Torsional strain) {lean="none: a name for a part of a measured energy"}
@@ -63,17 +63,17 @@ The hills of ethane and the hills that the price list foretells for propane. The
 The energy of an eclipsed shape is the sum of the prices of its three hidden pairs. H over H costs 4.2 kJ/mol, $\ce{CH3}$ over H costs 5.9, and $\ce{CH3}$ over $\ce{CH3}$ costs 10.7. Each pair pays as if the other two were not there.
 :::
 
-It is a model, and the last sentence is its weak place. Pairs do notice each other. Expect errors of one or two kJ/mol, and more when the groups are large.
+It is a model, and the last sentence is its weak place. Pairs do notice each other. The list is made from round textbook numbers, and in @sec:trn-butane you see that the hills of real butane gas lie one or two kJ/mol lower. Expect errors of this size, and larger ones when the groups are large.
 
 ## Why is there a hill at all? {#sec:trn-why}
 
 You may have an answer ready: the hydrogen atoms are in each other's way. For ethane this is less certain than it sounds. @fig:trn-why shows three effects, and each of them is real.
 
 ::: figure fig:trn-why {fig=o1-05-why-a-barrier width=1}
-Three effects that make the hidden shape dearer or the free shape cheaper. The red spheres in the third picture have the radius 1.12 Å, a value between the two that are in use for hydrogen.
+Three effects that make the hidden shape dearer or the free shape cheaper. The red spheres in the third picture have the radius 1.20 Å, and they overlap by 0.14 Å.
 :::
 
-In the first, the electron clouds of two hidden bonds push each other. In the second, the *free* shape gets a discount. There a C-H bond stands opposite to another one, and its cloud can reach a little into the empty level behind that bond. In the third, the atoms themselves have too little space.
+In the first, the electron clouds of two hidden bonds push each other. In the second, the *free* shape gets a discount. There a C-H bond stands opposite to another one, and its cloud can reach a little into the empty level behind that bond. In the third, the atoms themselves have too little space. But look how little is missing: the spheres overlap by 0.14 Å only. That is one reason why the part of the crowding is in doubt.
 
 Nobody can switch off one effect in a real molecule and measure the rest. It can only be done in a computation, and the answer depends on how you cut the energy into parts. One group found in 2001 that the discount decides, and that the crowding does not [@pophristic2001]. Another group cut in a different way in 2007 and found that the crowding makes the largest part [@mo2007]. We read only the short summaries of both papers. For this book the question is open.
 
@@ -82,7 +82,7 @@ Notice what is *not* open. The height of the hill is measured, and no party of t
 ::: check chk:trn-turns
 1. In a full turn, how often does ethane stand on a hill, and how often in a valley?
 2. How many kJ/mol lie between ethane at 120° and ethane at 180°?
-3. @fig:trn-check-price has three circles, A, B and C. The sums are 14.3, 17.8 and 20.8 kJ/mol. Which sum belongs to which circle?
+3. @fig:trn-check-price has three circles, A, B and C. The sums, before rounding, are 14.3, 17.8 and 20.8 kJ/mol. Which sum belongs to which circle?
 4. A friend says: "At 25 °C ethane has no energy for the turn, because 12.5 is more than 2.48." What is wrong?
 :::
 

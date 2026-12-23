@@ -17,7 +17,7 @@ $$ w_i = \mathrm{e}^{-E_i/(RT)}. $$
 $$ x_i = \frac{w_i}{w_1 + w_2 + w_3 + \ldots}. $$ {#eq:trn-share}
 :::
 
-If several conformers have the same energy, each of them stands in the sum by itself. Butane has two gauche forms, a left one and a right one, so 0.216 stands there twice. To forget the second one is the most common mistake in this sum.
+If several conformers have the same energy, each of them stands in the sum by itself. Butane has two gauche forms, a left one and a right one, so the weight of gauche stands there twice. To forget the second one is the most common mistake in this sum.
 
 ::: example ex:trn-seventy-percent (Seventy percent)
 **The shares of butane.** *The gauche forms lie 3.8 kJ/mol above anti. Which part of the molecules is anti at 25 °C?*
@@ -91,7 +91,7 @@ Four conformers of decane. The first is the one that we draw. All four, and hund
 
 The drawing in the book shows the most common *single* conformer, and still 92 percent of the molecules look different. There is no contradiction. There are $3^7 = 2187$ combinations of anti and gauche, and the rare ones win by their number.
 
-Two limits of this sum. A chain cannot pass through itself, and two gauche turns of opposite direction, one after the other, push the ends into each other. So some of the 2187 do not exist. And we used 3.8 kJ/mol from the textbooks. With the 2.8 kJ/mol of the gas, butane has 61 percent anti, and decane even fewer straight molecules.
+Two limits of this sum. First, two gauche turns of opposite direction, one after the other, bring two carbon atoms as near as 2.50 Å. The molecule must open its angles and pay for it, so such shapes are much rarer than our sum says. Of the 2187 combinations 1610 have such a pair somewhere, and in our sum they are 23 percent of the crowd. If we leave them out, one molecule in ten is straight and not one in twelve. Second, we used 3.8 kJ/mol from the textbooks. With the 2.8 kJ/mol of the gas, butane has 61 percent anti, and decane even fewer straight molecules.
 
 This is one reason why an oil flows. A box of straight sticks can lie in order, side by side. A box of chains that change their shape at each moment cannot, until it is cold enough. You can feel the number yourself: in @lab:trn-wire-chain you bend ten such chains with your own hands and measure how long they are.
 

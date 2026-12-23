@@ -14,8 +14,8 @@ assert abs(y.max() - 12.25) < 0.02 and TOP == 12.5
 
 @figure("o1-05-ethane-curve", size=(WIDE, H), aspect="auto", kind="energy-profile",
         alt="A curve of energy against the turn angle of ethane, from 0 to 360 degrees. It has three equal hills of about 12.5 "
-            "kilojoules per mole at 0, 120 and 240 degrees and three valleys of zero at 60, 180 and 300 degrees. Points of a "
-            "measurement lie on the curve. A circle with hidden hydrogen atoms stands over a hill and one with free hydrogen "
+            "kilojoules per mole at 0, 120 and 240 degrees and three valleys of zero at 60, 180 and 300 degrees. Points of the "
+            "curve fitted to measurements lie on it. A circle with hidden hydrogen atoms stands over a hill and one with free hydrogen "
             "atoms over a valley.")
 def ethane_curve(c):
     page(c, WIDE, H)

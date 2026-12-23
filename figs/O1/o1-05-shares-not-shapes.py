@@ -58,5 +58,5 @@ def shares_not_shapes(c):
     for k, a in enumerate(path):
         c.circle(g(k, a), 0.045, n=8, color=None, fill=CENTRE if 120 <= a < 240 else DEAR)
     words(c, 10.5, 0.5, "time")
-    c.text((10.5, 6.75), "one molecule")
+    c.text((10.5, 6.75), "one molecule: turn angle in degrees")
 

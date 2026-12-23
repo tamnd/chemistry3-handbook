@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="122.47pt" viewBox="0 0 302.5 122.47">
 <!-- figure o1-05-three-prices from figs/O1/o1-05-three-prices.py, function three_prices; fig:trn-three-prices -->
-<metadata id="m3-figure">{"name": "o1-05-three-prices", "source": "figs/O1/o1-05-three-prices.py", "function": "three_prices", "labels": ["fig:trn-three-prices"], "sha256": "30b0110953f50b4823ca4ba1a43d4e9e1ea0f0ad96db8d90d009412bfac84330", "kind": "drawing", "alt": "Three parts of a Newman circle, each with one hidden pair of groups. H behind H costs 4.2 kilojoules per mole, CH3 behind H costs 5.9, and CH3 behind CH3 costs 10.7."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-three-prices", "source": "figs/O1/o1-05-three-prices.py", "function": "three_prices", "labels": ["fig:trn-three-prices"], "sha256": "d21159beebee5679923110ba7b2667d3bb4881a662dde2220cd2c8c85ca2bb15", "kind": "drawing", "alt": "Three parts of a Newman circle, each with one hidden pair of groups. H behind H costs 4.2 kilojoules per mole, H behind CH3 costs 5.9, and CH3 behind CH3 costs 10.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

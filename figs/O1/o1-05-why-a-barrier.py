@@ -22,12 +22,12 @@ def lobe(c, p, d, length, width, colour):
 @figure("o1-05-why-a-barrier", size=(FULL, HIGH), aspect="auto", kind="drawing",
         alt="Three drawings of ethane from the side. In the first, two bonds that hide each other push each other away. In the "
             "second, a bond on one side of the staggered shape shares its electrons with the empty place behind the bond "
-            "opposite to it. In the third, two hydrogen atoms that hide each other are too near.")
+            "opposite to it. In the third, the spheres of two hydrogen atoms that hide each other overlap a little.")
 def why_a_barrier(c):
     page(c, FULL, HIGH)
     for k, (first, second) in enumerate((("two hidden bonds", "push each other"), ("two opposite bonds", "share electrons"),
                                          ("two hidden atoms", "have little space"))):
-        x = 2.25 + 4.48 * k
+        x = 2.15 + 4.42 * k
         a, b = np.array([x - 0.75, 2.9]), np.array([x + 0.75, 2.9])
         t = math.radians(109.47)
         up_a, up_b = np.array([math.cos(t), math.sin(t)]), np.array([-math.cos(t), math.sin(t)])
@@ -51,7 +51,7 @@ def why_a_barrier(c):
         for p, d in tips:
             c.segment(p, p + 1.09 * d, color="ink", width=1.4)
             if k == 2:
-                c.circle(p + 1.09 * d, 1.12, color=DEAR, fill=tint(DEAR, 0.8), width=0.8, layer=0)
+                c.circle(p + 1.09 * d, 1.20, color=DEAR, fill=tint(DEAR, 0.8), width=0.8, layer=0)
             c.circle(p + 1.09 * d, 0.17, color="ink", fill="white", width=0.9)
         for p in (a, b):
             c.circle(p, 0.25, color="ink", fill="#41444B", width=0.9)

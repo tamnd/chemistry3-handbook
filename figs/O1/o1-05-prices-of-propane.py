@@ -13,7 +13,7 @@ assert abs(SUM - (2 * HH + MH)) < 1e-9 and round(SUM, 2) == 14.25
 @figure("o1-05-prices-of-propane", size=(WIDE, H), aspect="auto", kind="graph",
         alt="Two curves of energy against the turn angle from 0 to 360 degrees. The curve of ethane has three hills of 12.5 "
             "kilojoules per mole. The curve that the prices foretell for propane has three hills of 14.3 at the same angles. A circle of "
-            "propane shows one pair of CH3 behind H and two pairs of H behind H.")
+            "propane shows one pair of H behind CH3 and two pairs of H behind H.")
 def prices_of_propane(c):
     page(c, WIDE, H)
     f = turn_axes(c, (1.25, 1.35, 7.4, 5.0), 16, (0, 4, 8, 12, 16))

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="183.67pt" viewBox="0 0 302.5 183.67">
 <!-- figure o1-05-ethane-curve from figs/O1/o1-05-ethane-curve.py, function ethane_curve; fig:trn-ethane-curve -->
-<metadata id="m3-figure">{"name": "o1-05-ethane-curve", "source": "figs/O1/o1-05-ethane-curve.py", "function": "ethane_curve", "labels": ["fig:trn-ethane-curve"], "sha256": "bcce144f86b54033f17e533c7c1ebacf007ab873cc55d9028de67b345cfc1da4", "kind": "energy-profile", "alt": "A curve of energy against the turn angle of ethane, from 0 to 360 degrees. It has three equal hills of about 12.5 kilojoules per mole at 0, 120 and 240 degrees and three valleys of zero at 60, 180 and 300 degrees. Points of a measurement lie on the curve. A circle with hidden hydrogen atoms stands over a hill and one with free hydrogen atoms over a valley."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-ethane-curve", "source": "figs/O1/o1-05-ethane-curve.py", "function": "ethane_curve", "labels": ["fig:trn-ethane-curve"], "sha256": "7c00345e9becad1350ea23c7e35d8d1f5be09e852e90b5e351f95fc534978750", "kind": "energy-profile", "alt": "A curve of energy against the turn angle of ethane, from 0 to 360 degrees. It has three equal hills of about 12.5 kilojoules per mole at 0, 120 and 240 degrees and three valleys of zero at 60, 180 and 300 degrees. Points of the curve fitted to measurements lie on it. A circle with hidden hydrogen atoms stands over a hill and one with free hydrogen atoms over a valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o1-05-shares-not-shapes from figs/O1/o1-05-shares-not-shapes.py, function shares_not_shapes; fig:trn-shares -->
-<metadata id="m3-figure">{"name": "o1-05-shares-not-shapes", "source": "figs/O1/o1-05-shares-not-shapes.py", "function": "shares_not_shapes", "labels": ["fig:trn-shares"], "sha256": "5c935b717092a9aa49580ca5957c0cff8d7a5887fa24c2199f886b5783e7b3a8", "kind": "particles", "alt": "Two pictures. On the left the curve of butane with a thousand dots, one for each molecule: most lie in the deep valley at 180 degrees, and about the same smaller number in each of the two valleys at 60 and 300 degrees. On the right the turn angle of one molecule at 240 moments: it stays near 180 degrees, then jumps to 60 or 300 and comes back."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-shares-not-shapes", "source": "figs/O1/o1-05-shares-not-shapes.py", "function": "shares_not_shapes", "labels": ["fig:trn-shares"], "sha256": "d6681cdffe93ed08602bc158525facb7305214ce4829f0158d8094872b86463c", "kind": "particles", "alt": "Two pictures. On the left the curve of butane with a thousand dots, one for each molecule: most lie in the deep valley at 180 degrees, and about the same smaller number in each of the two valleys at 60 and 300 degrees. On the right the turn angle of one molecule at 240 moments: it stays near 180 degrees, then jumps to 60 or 300 and comes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,6 +84,9 @@
 </g>
 <g id="glyph-1-19">
 <path d="M 3.56 -0.81 C 3.52 -0.89 3.45 -0.92 3.38 -0.94 C 3.06 -0.55 2.69 -0.34 2.3 -0.34 C 1.64 -0.34 1.09 -1.02 1.09 -2.06 C 1.09 -3.03 1.53 -3.62 2.12 -3.62 C 2.64 -3.62 2.72 -3.31 2.75 -3 C 2.78 -2.77 2.91 -2.69 3.09 -2.69 C 3.28 -2.69 3.53 -2.8 3.53 -3.08 C 3.53 -3.56 3.02 -3.92 2.16 -3.92 C 1.28 -3.92 0.33 -3.12 0.33 -1.86 C 0.33 -0.7 0.97 0.09 2.09 0.09 C 2.64 0.09 3.11 -0.08 3.56 -0.81 Z M 3.56 -0.81 "/>
+</g>
+<g id="glyph-1-20">
+<path d="M 0.62 -0.53 C 0.62 -0.28 0.84 -0.06 1.09 -0.06 C 1.36 -0.06 1.58 -0.28 1.58 -0.53 C 1.58 -0.8 1.36 -1.02 1.09 -1.02 C 0.84 -1.02 0.62 -0.8 0.62 -0.53 Z M 0.62 -3.2 C 0.62 -2.94 0.84 -2.72 1.09 -2.72 C 1.36 -2.72 1.58 -2.94 1.58 -3.2 C 1.58 -3.45 1.36 -3.67 1.09 -3.67 C 0.84 -3.67 0.62 -3.45 0.62 -3.2 Z M 0.62 -3.2 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -1471,20 +1474,51 @@
 <use xlink:href="#glyph-1-13" x="296.933" y="198.005"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-18" x="268.513" y="29.224"/>
-<use xlink:href="#glyph-1-9" x="273.021" y="29.224"/>
-<use xlink:href="#glyph-1-13" x="277.868" y="29.224"/>
+<use xlink:href="#glyph-1-18" x="227.319" y="28.218"/>
+<use xlink:href="#glyph-1-9" x="231.827" y="28.218"/>
+<use xlink:href="#glyph-1-13" x="236.674" y="28.218"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-17" x="284.102" y="29.224"/>
-<use xlink:href="#glyph-1-18" x="291.168" y="29.224"/>
-<use xlink:href="#glyph-1-12" x="295.676" y="29.224"/>
-<use xlink:href="#glyph-1-13" x="298.037" y="29.224"/>
+<use xlink:href="#glyph-1-17" x="242.908" y="28.218"/>
+<use xlink:href="#glyph-1-18" x="249.974" y="28.218"/>
+<use xlink:href="#glyph-1-12" x="254.482" y="28.218"/>
+<use xlink:href="#glyph-1-13" x="256.843" y="28.218"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-19" x="302.098" y="29.224"/>
-<use xlink:href="#glyph-1-7" x="305.926" y="29.224"/>
-<use xlink:href="#glyph-1-12" x="310.675" y="29.224"/>
-<use xlink:href="#glyph-1-13" x="313.036" y="29.224"/>
+<use xlink:href="#glyph-1-19" x="260.904" y="28.218"/>
+<use xlink:href="#glyph-1-7" x="264.732" y="28.218"/>
+<use xlink:href="#glyph-1-12" x="269.481" y="28.218"/>
+<use xlink:href="#glyph-1-13" x="271.842" y="28.218"/>
+<use xlink:href="#glyph-1-20" x="275.84" y="28.218"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-6" x="280.93" y="28.218"/>
+<use xlink:href="#glyph-1-7" x="283.756" y="28.218"/>
+<use xlink:href="#glyph-1-8" x="288.505" y="28.218"/>
+<use xlink:href="#glyph-1-9" x="291.832" y="28.218"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-10" x="298.916" y="28.218"/>
+<use xlink:href="#glyph-1-9" x="303.003" y="28.218"/>
+<use xlink:href="#glyph-1-11" x="307.851" y="28.218"/>
+<use xlink:href="#glyph-1-12" x="312.323" y="28.218"/>
+<use xlink:href="#glyph-1-13" x="314.684" y="28.218"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-14" x="320.918" y="28.218"/>
+<use xlink:href="#glyph-1-9" x="323.342" y="28.218"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-15" x="330.426" y="28.218"/>
+<use xlink:href="#glyph-1-13" x="334.952" y="28.218"/>
+<use xlink:href="#glyph-1-11" x="338.95" y="28.218"/>
+<use xlink:href="#glyph-1-8" x="343.422" y="28.218"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-13" x="346.686" y="28.218"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-13" x="350.738" y="28.218"/>
+<use xlink:href="#glyph-1-16" x="354.736" y="28.218"/>
 </g>
 </svg>

@@ -20,15 +20,21 @@ assert round(float(np.mean(FAR)), 1) == 11.4
 def wire_chains(c):
     page(c, FULL, H)
     scale = 0.29
-    for k, (p, d) in enumerate(zip(CHAINS, FAR, strict=True)):
-        x = 0.8 + 1.33 * k
+    wires = []
+    for p, d in zip(CHAINS, FAR, strict=True):
         ex = (p[9] - p[0]) / d
         q = p - p[0]
         side = q - np.outer(q @ ex, ex)
         _, _, axes = np.linalg.svd(side - side.mean(0))
-        flat = np.stack([side @ axes[0], -(q @ ex)], axis=1) * scale + (x, 6.3)
-        flat[:, 0] += x - (flat[:, 0].min() + flat[:, 0].max()) / 2
+        flat = np.stack([side @ axes[0], -(q @ ex)], axis=1) * scale + (0, 6.3)
+        wires.append(flat - (flat[:, 0].min(), 0))
+    gap = (2.54 * FULL - 0.4 - sum(w[:, 0].max() for w in wires)) / 9
+    x = 0.2
+    for flat, d in zip(wires, FAR, strict=True):
+        flat[:, 0] += x
+        middle = (x + flat[:, 0].max()) / 2
+        x = flat[:, 0].max() + gap
         c.path(flat, color="ink", width=1.8)
         for end in (flat[0], flat[-1]):
             c.circle(end, 0.12, fill=DEAR, color="ink", width=0.7)
-        words(c, x, 0.4, f"{d:.1f}")
+        words(c, middle, 0.4, f"{d:.1f}")

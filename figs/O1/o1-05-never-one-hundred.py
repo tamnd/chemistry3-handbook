@@ -17,7 +17,7 @@ assert round(one_in(5), 1) == 8.5 and round(one_in(10)) == 57 and round(one_in(2
 
 
 @figure("o1-05-never-one-hundred", size=(WIDE, H), aspect="auto", kind="graph",
-        alt="A straight line on a scale of powers of ten: the number of molecules among which one has the dearer shape, against the "
+        alt="A line that is straight from about 5 kilojoules per mole on, on a scale of powers of ten: the number of molecules among which one has the dearer shape, against the "
             "energy between two shapes, at 25 degrees Celsius. At 0 the number is 2, at 5 kilojoules per mole 8.5, at 10 it is 57 and at "
             "20 it is about 3200.")
 def never_hundred(c):
