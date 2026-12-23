@@ -62,7 +62,7 @@ For @exr:grv-crucible-lost-mass. A page from a notebook. The numbers are invente
 1. How many units of water have left at each step?
 2. Write the formula of the solid on each flat piece.
 3. Somebody dries the salt at 90 °C and calls it "dry". What is in the bottle?
-4. Between which two flat pieces would you *not* want to stop, and why?
+4. Why is 110 °C a bad temperature for an oven here?
 :::
 
 ::: figure fig:grv-heat-steps {fig=a1-09-problem-heat-steps width=1}
@@ -141,7 +141,7 @@ A white powder is a mixture of sodium chloride and potassium chloride and nothin
 1. How much silver chloride would 1 g of each of the two pure salts give?
 2. How much sodium chloride is in the powder?
 3. The mass of the silver chloride is too large by 0.2 mg. By how much does your answer change? And by how much if the mass of the *powder* is too large by 0.2 mg?
-4. Between which two masses must the silver chloride lie, if the powder really is such a mixture? What do you conclude from 640 mg?
+4. Between which two masses must the silver chloride lie, if the powder is such a mixture? What do you conclude from 640 mg?
 :::
 
 ::: exercise exr:grv-ring-is-no-sum {level=3 kind=data views=true}

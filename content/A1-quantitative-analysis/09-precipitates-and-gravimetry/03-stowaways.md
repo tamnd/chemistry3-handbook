@@ -23,7 +23,7 @@ There are three places where such a stowaway can sit (@fig:grv-stowaways).
 *In the crystal itself.* An ion with the same charge and nearly the same size sits down on a place that belongs to another one. Bromide does this in silver chloride. The crystal hardly notices. This is called [inclusion]{.idx}.
 
 ::: figure fig:grv-stowaways {fig=a1-09-three-stowaways width=1}
-Three guests in one crystal: (a) on the surface, (b) in a hole that has closed, together with water, (c) on a place of the crystal. All three crystals would look white.
+Three places for a guest: (a) on the surface, (b) in a hole that has closed, together with water, (c) on a place of the crystal. All three crystals would look white.
 :::
 
 How much can sit on a surface? This depends on the size of the grain, and it is a strong effect. In a cube of silver chloride with an edge of ten micrometres, less than one ion in five thousand is at the surface. In a cube of ten nanometres it is one in six (@fig:grv-surface-share). So the mixing of @sec:grv-slow pays twice. Large crystals stay on the filter, and they have little room for guests.

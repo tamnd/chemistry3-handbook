@@ -57,7 +57,7 @@ $$ \frac{\qty{101.0}{mg}}{\qty{0.2500}{L}} = \qty{404}{mg/L} . $$
 *Look back.* A little less than half of the solid is sulfate, because the barium atom is heavy. That fits.
 :::
 
-@fig:grv-one-gram shows the factor for six solids that laboratories really weigh [@harveyac21grav, Section 8.2]. Look at iron. The solid is $\ce{Fe2O3}$, so there are *two* iron atoms in one unit, and $n = 2$. Whoever forgets this finds half of the iron.
+@fig:grv-one-gram shows the factor for six solids that laboratories weigh every day [@harveyac21grav, Section 8.2]. Look at iron. The solid is $\ce{Fe2O3}$, so there are *two* iron atoms in one unit, and $n = 2$. Whoever forgets this finds half of the iron.
 
 ::: figure fig:grv-one-gram {fig=a1-09-one-gram-of-solid width=1}
 One gram of each of six solids, and how much of it is the thing that was asked for. The nickel and the potassium have a large organic partner.
