@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.12pt" height="140.47pt" viewBox="0 0 296.12 140.47">
 <!-- figure s15-02-card-with-a-gap from figs/S15/s15-02-card-with-a-gap.py, function gap; fig:doz-card-with-a-gap -->
-<metadata id="m3-figure">{"name": "s15-02-card-with-a-gap", "source": "figs/S15/s15-02-card-with-a-gap.py", "function": "gap", "labels": ["fig:doz-card-with-a-gap"], "sha256": "6d37857a3178d58ce7f3fde9993e12fe459db77681da49cd19f27a1e1fc39767", "kind": "drawing", "sidecar": "3fd6e50fc0323e20d159cc3bc49d8a354f8e3460eb24fe5d39c7cd5ad4e7321a", "alt": "At the top a card with the words 1 mol of, and an empty gap with a dashed border. Three arrows lead down to three cards that fit the gap: O atoms, 16.0 g; O2 molecules, 32.0 g; O3 molecules, 48.0 g."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-card-with-a-gap", "source": "figs/S15/s15-02-card-with-a-gap.py", "function": "gap", "labels": ["fig:doz-card-with-a-gap"], "sha256": "6d37857a3178d58ce7f3fde9993e12fe459db77681da49cd19f27a1e1fc39767", "kind": "drawing", "sidecar": "51038abec986226516683d9dbe8ea8664c7b9757cd9aadeee0d842098d3e6929", "alt": "At the top a card with the words 1 mol of, and an empty gap with a dashed border. Three arrows lead down to three cards that fit the gap: O atoms, 16.0 g; O2 molecules, 32.0 g; O3 molecules, 48.0 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
