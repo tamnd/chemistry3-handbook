@@ -24,4 +24,4 @@ def dial(c):
         m = order(x)
         c.segment(f(x - 0.42, f0(x) - 0.42 * m), f(x + 0.42, f0(x) + 0.42 * m), color=HIDDEN, width=1.4)
         c.point(f(x, f0(x)), color="ink", r=2.2)
-        c.text(f(x, f0(x)), f"order {n:g}", pos=pos, gap=7, color=HIDDEN)
+        c.text(f(x, f0(x)), f"order {n:g}", pos=pos, gap=7 if x > -1 else 4, color=HIDDEN)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-11-helper-meter from figs/P4/p4-11-helper-meter.py, function meter; fig:hel-helper-meter -->
-<metadata id="m3-figure">{"name": "p4-11-helper-meter", "source": "figs/P4/p4-11-helper-meter.py", "function": "meter", "labels": ["fig:hel-helper-meter"], "sha256": "70357b26433c0717e0da4d4a4b187dba3a0cd88ce3ee0ee7ab8c8de37d0d1266", "kind": "graph", "alt": "The percent of B against the time from 0 to 250 seconds. Three curves start at zero. With much helper the curve is at 80 percent after 20 seconds, with less after about 80, and without a helper it has 76 percent after 250. A dashed line at 80 percent is the end of all three."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-helper-meter", "source": "figs/P4/p4-11-helper-meter.py", "function": "meter", "labels": ["fig:hel-helper-meter"], "sha256": "1c672f301fd2250f80419fa3f20514f9804a0bfc14e4e88ddc7ce83ab3c1a6ac", "kind": "graph", "alt": "The percent of B against the time from 0 to 250 seconds. Three curves start at zero. With much helper the curve is at 80 percent after 20 seconds, with less after about 80, and without a helper it has 76 percent after 250. A dashed line at 80 percent is the end of all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

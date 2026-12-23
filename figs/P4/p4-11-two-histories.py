@@ -28,6 +28,6 @@ def stories(c):
         way(c, (x + 2.95, y), (x + 3.75, y), color=FORWARD, width=turn)
         c.text((x + 0.2, 3.95), "the constant:", pos="right", gap=0, color="muted")
         c.label((x + 3.2, 3.95), k, pos="center")
-        f = frame(c, (0, 6), (0, 1), (x + 0.6, 0.75, x + 3.6, 2.7))
+        f = frame(c, (0, 6), (0, 1), (x + 0.6, 0.75, x + 3.2, 2.7))
         f.axes("[\\mathrm{S}]", "r_0", "", "", xticks=(), yticks=(), over=0.2)
         f.curve(full, 0, 6, color=FORWARD)

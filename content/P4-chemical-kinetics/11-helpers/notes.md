@@ -10,6 +10,8 @@ C. S. Hudson had a problem of his time in 1907: there was no pH yet. This number
 
 We read the paper of Hudson and the two pages of Briggs and Haldane. What Michaelis and Menten assumed in 1913, and Van Slyke and Cullen in 1914, we tell in the words of Briggs and Haldane [@briggs1925]. The half-lives on the gold and the tungsten come from the book of Hinshelwood, who made some of these measurements himself [@hinshelwood1929]. The picture of a surface as a chequer-board of places is Langmuir's, and Hinshelwood warns that a real metal is less tidy.
 
+One line in @fig:hel-from-one-to-zero needs a word. For ammonia the book gives three readings of a run that starts at 200 mm, and the half-lives of other runs. We took the filling of the tungsten from those half-lives (the one at 200 mm is 3.52 times the one at 50 mm), and only the speed of the line from the readings. So the bend of the line is a test and not a fit.
+
 ## One open question
 
 An enzyme makes a reaction faster by a large factor, and a chemist can often tell where in the pocket each partner sits. But nobody can yet write down a chain of a few hundred links that helps with a *new* reaction as well as an old enzyme helps with its own. People do it by trying many and keeping the best, as nature did. What is missing? Is it the shape of the pocket, its movement, or a feeling for the water around it? And how would you find out which?

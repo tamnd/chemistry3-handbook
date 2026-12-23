@@ -31,6 +31,6 @@ def meter(c):
     for more, _, colour, dash in AMOUNTS:
         f.curve(lambda t, m=more: b(t, m), color=colour, dash=dash, n=400)
     c.text((10.6, f(0, 82)[1]), "the end, for all", pos="right", gap=0)
-    c.text(f(11, 84), "much helper", pos="above right", gap=1, color=NEW)
+    c.text(f(25, 84), "much helper", pos="above", gap=1, color=NEW)
     c.text(f(47, 63), "some helper", pos="right", gap=4, color=NEW)
     c.text(f(100, 49), "no helper", pos="right", gap=4, color=OLD)

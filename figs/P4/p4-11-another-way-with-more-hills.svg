@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure p4-11-another-way-with-more-hills from figs/P4/p4-11-another-way-with-more-hills.py, function ways; fig:hel-more-hills -->
-<metadata id="m3-figure">{"name": "p4-11-another-way-with-more-hills", "source": "figs/P4/p4-11-another-way-with-more-hills.py", "function": "ways", "labels": ["fig:hel-more-hills"], "sha256": "a3368067f5d85f9363f98a0b27e69904aec4e62670864aa89fdc816c55b1ce6a", "kind": "energy-profile", "alt": "Energy along the way from A to B. A grey line goes over one high hill: the old way, still open. A green line goes from the same start to the same end over three low hills with two valleys: the new way. In the valleys A, and then B, sits on the helper C."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-another-way-with-more-hills", "source": "figs/P4/p4-11-another-way-with-more-hills.py", "function": "ways", "labels": ["fig:hel-more-hills"], "sha256": "1ace04b96431cdc1f0aeae7f5c5b3eb937b4826a3ad02d174e6a6af76b43d3f8", "kind": "energy-profile", "alt": "Energy along the way from A to B. A grey line goes over one high hill: the old way, still open. A green line goes from the same start to the same end over three low hills with two valleys: the new way. In the valleys A, and then B, sits on the helper C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

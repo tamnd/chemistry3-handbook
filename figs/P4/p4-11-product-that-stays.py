@@ -18,12 +18,13 @@ assert abs(one(60) - 2830) < 5 and all(abs(law(x) / t - 1) < 0.045 for x, t in z
 def brake(c):
     page(c, FULL, 2.7)
     f = frame(c, (0, 6000), (0, 80), (1.2, 1.05, 11.3, 5.9))
-    f.axes("t", "x", "s", "mm", xticks=range(0, 6001, 1000), yticks=range(0, 81, 20), over=0.3,
-           xticklabels=["0", "1,000", "2,000", "3,000", "4,000", "5,000", "6,000"])
+    f.axes("t", "x", "s", "mm", xticks=range(0, 6001, 2000), yticks=range(0, 81, 20), over=0.3,
+           xticklabels=["0", "2,000", "4,000", "6,000"])
     g = np.linspace(0, 80, 300)
     t1, t2 = np.array([one(x) for x in g]), np.array([law(x) for x in g])
     f.curve((t1[t1 <= 5000], g[t1 <= 5000]), color=OLD, dash="dashed")
     f.curve((t2[t2 <= 6000], g[t2 <= 6000]), color=FORWARD)
     dots(c, f, T, X, USED, 2.0)
-    c.text(f(2350, 60), "order one", pos="above left", gap=3, color=OLD)
-    c.text(f(3600, 46), "with the product on the places", pos="below", gap=6, color=FORWARD)
+    c.text(f(1900, 66), "order one", pos="left", gap=0, color=OLD)
+    c.text(f(4100, 34), "with the product", pos="right", gap=0, color=FORWARD)
+    c.text(f(4100, 27), "on the places", pos="right", gap=0, color=FORWARD)

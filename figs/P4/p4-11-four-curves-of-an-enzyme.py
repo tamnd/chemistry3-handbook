@@ -52,11 +52,11 @@ def four(c):
                 c.label(f(6, 82), "\\mathrm{E}", pos="right", gap=3, color=HIDDEN)
                 c.label(f(6, 22), "\\mathrm{ES}", pos="right", gap=3, color=NEW)
             elif j == 0:
-                c.label(f(75, 88), "\\mathrm{E}", pos="above left", gap=5, color=HIDDEN)
-                c.label(f(75, 12), "\\mathrm{ES}", pos="below left", gap=1, color=NEW)
+                c.label(f(45, 90), "\\mathrm{E}", pos="center", gap=0, color=HIDDEN)
+                c.label(f(75, 24), "\\mathrm{ES}", pos="center", gap=0, color=NEW)
             elif i == 0:
                 c.label(f(20, 98), "\\mathrm{S}", pos="below", gap=4, color=USED)
                 c.label(f(20, 2), "\\mathrm{P}", pos="above", gap=4, color=FORMED)
             else:
-                c.label(f(75, 90), "\\mathrm{P}", pos="above left", gap=2, color=FORMED)
-                c.label(f(75, 10), "\\mathrm{S}", pos="below left", gap=2, color=USED)
+                c.label(f(45, 91), "\\mathrm{P}", pos="center", gap=0, color=FORMED)
+                c.label(f(75, 24), "\\mathrm{S}", pos="center", gap=0, color=USED)

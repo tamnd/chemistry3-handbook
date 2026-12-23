@@ -38,11 +38,11 @@ def three(c):
               left(KN, 200 * B)))
     names = ("\\mathrm{N_2O}\\text{ on gold}", "\\mathrm{SbH_3}\\text{ on antimony}", "\\mathrm{NH_3}\\text{ on tungsten}")
     for i, (words, xr, ticks, unit, xs, ys, (ts, vs)) in enumerate(specs):
-        x = 0.95 + 4.5 * i
-        f = frame(c, xr, (0, 100), (x, 1.0, x + 2.9, 4.3))
+        x = 0.95 + 4.55 * i
+        f = frame(c, xr, (0, 100), (x, 1.0, x + 2.55, 4.3))
         f.axes("t", "\\text{left}" if i == 0 else "", unit, "\\%" if i == 0 else "", xticks=ticks, yticks=(0, 50, 100), over=0.25)
         ok = ts <= xr[1]
         f.curve((ts[ok], vs[ok]), color=FORWARD)
         dots(c, f, xs, ys, USED, 1.5)
-        c.label((x + 1.45, 5.75), names[i], pos="center")
-        c.text((x + 1.45, 5.3), words, pos="center", color="muted")
+        c.label((x + 1.27, 5.75), names[i], pos="center")
+        c.text((x + 1.27, 5.3), words, pos="center", color="muted")

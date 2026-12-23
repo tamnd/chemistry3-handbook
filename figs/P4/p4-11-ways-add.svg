@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p4-11-ways-add from figs/P4/p4-11-ways-add.py, function pipes; fig:hel-ways-add -->
-<metadata id="m3-figure">{"name": "p4-11-ways-add", "source": "figs/P4/p4-11-ways-add.py", "function": "pipes", "labels": ["fig:hel-ways-add"], "sha256": "b003e1caf1a9b3b7c042f6725278594798d0441c39eeda7a36695470ca87d40e", "kind": "drawing", "alt": "Three tanks filled with A. Each has a thin pipe on the left, always the same. The first tank has no second pipe: no helper. The second one has a second pipe that is as thin as the first: some helper. The third one has a wide second pipe: much helper."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-ways-add", "source": "figs/P4/p4-11-ways-add.py", "function": "pipes", "labels": ["fig:hel-ways-add"], "sha256": "43744081b1e95ba8a7fa0abf77f460220755f7e397173a27033264ecdc6d50bc", "kind": "drawing", "alt": "Three tanks filled with A. Each has a thin pipe on the left, always the same. The first tank has no second pipe: no helper. The second one has a second pipe that is as thin as the first: some helper. The third one has a wide second pipe: much helper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

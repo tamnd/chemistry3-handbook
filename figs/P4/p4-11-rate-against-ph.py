@@ -16,5 +16,5 @@ def valley(c):
     f.curve(ph_law, 0.55, 8.74, color=NEW, n=300)
     dots(c, f, PH, K_SEEN, "ink", 2.0)
     c.text(f(1.35, 0.085), "acid added", pos="right", gap=0, color="muted")
-    c.text(f(7.85, 0.12), "weak base added", pos="left", gap=0, color="muted")
-    c.text(f(6.93, 0.0245), "pure water", pos="above left", gap=6, color="muted")
+    c.text(f(7.97, 0.12), "weak base added", pos="left", gap=0, color="muted")
+    c.text(f(6.75, 0.0265), "pure water", pos="above", gap=6, color="muted")

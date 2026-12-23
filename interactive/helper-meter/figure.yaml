@@ -1,0 +1,37 @@
+# P4, chapter 11. The reader adds a helper to A = B with K = 4. The amount is counted by what it does: at 1 the new way is as fast as the
+# old one. The constant forward without a helper is 0.010 in a second. The still picture is figs/P4/p4-11-helper-meter.py. Invented numbers.
+inputs:
+  - key: more
+    label: {en: "Helper (at 1 the new way is as wide as the old one)", vi: "Chất xúc tác (ở mức 1, đường mới rộng bằng đường cũ)"}
+    min: 0
+    max: 20
+    step: 1
+    start: 2
+readout:
+  - key: half
+    label: {en: "Half of the way to the end, in seconds", vi: "Đi được nửa đường tới đích, tính bằng giây"}
+    digits: 1
+  - key: minute
+    label: {en: "B after one minute, percent", vi: "B sau một phút, phần trăm"}
+    digits: 0
+  - key: end
+    label: {en: "B at the end, percent", vi: "B lúc cuối cùng, phần trăm"}
+    digits: 0
+say:
+  none:
+    en: "No helper. The old way is open, and it takes its time."
+    vi: "Không có chất xúc tác. Đường cũ vẫn mở, và nó cần thời gian."
+  some:
+    en: "Now {share} percent go the new way. The curve is steeper, and the end is where it was."
+    vi: "Giờ {share} phần trăm đi theo đường mới. Đường cong dốc hơn, và đích vẫn ở chỗ cũ."
+  much:
+    en: "{share} percent go the new way, and the end comes soon. It is still 80 percent. No helper moves it."
+    vi: "{share} phần trăm đi theo đường mới, và đích đến sớm. Đích vẫn là 80 phần trăm. Không chất xúc tác nào dời được nó."
+# By hand at 0: ln 2 / 0.0125 = 55.5 s, and K/(1 + K) = 80 percent.
+checks:
+  - in: {more: 0}
+    out: {half: 55.45177444479562, minute: 42.21067578071882, end: 80, share: 0.0, say: none}
+  - in: {more: 3}
+    out: {half: 13.862943611198904, minute: 76.01703453057088, end: 80, share: 75.0, say: some}
+  - in: {more: 19}
+    out: {half: 2.772588722239781, minute: 79.99997552781436, end: 80, share: 95.0, say: much}

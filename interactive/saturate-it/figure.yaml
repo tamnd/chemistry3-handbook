@@ -1,0 +1,54 @@
+# P4, chapter 11. The reader sets S, the constant K_M and the amount of enzyme. Twenty pockets stand for all of them. One portion of enzyme has the
+# top speed 10. The still picture is figs/P4/p4-11-saturate-it.py. All numbers are invented.
+inputs:
+  - key: s
+    label: {en: "S, in mmol/L", vi: "S, theo mmol/L"}
+    min: 0
+    max: 20
+    step: 0.5
+    start: 2
+  - key: k
+    label: {en: "<var>K</var><sub>M</sub>, in mmol/L", vi: "<var>K</var><sub>M</sub>, theo mmol/L"}
+    min: 0.5
+    max: 10
+    step: 0.5
+    start: 4
+  - key: e
+    label: {en: "Portions of enzyme", vi: "Số phần enzym"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: full
+    label: {en: "Full pockets, percent", vi: "Số hốc đầy, phần trăm"}
+    digits: 0
+  - key: rate
+    label: {en: "Rate", vi: "Tốc độ"}
+    digits: 1
+  - key: factor
+    label: {en: "Twice as much S would give the rate times", vi: "Gấp đôi S thì tốc độ nhân với"}
+    digits: 2
+say:
+  none:
+    en: "No S, no rate. All pockets are empty and wait."
+    vi: "Không có S thì không có tốc độ. Mọi hốc đều trống và chờ."
+  few:
+    en: "Most pockets are empty. More S helps nearly in proportion."
+    vi: "Phần lớn các hốc còn trống. Thêm S thì tốc độ tăng gần như theo tỉ lệ."
+  half:
+    en: "About as many are full as empty. More S still helps, but less than in proportion."
+    vi: "Số hốc đầy và số hốc trống gần bằng nhau. Thêm S vẫn có ích, nhưng ít hơn theo tỉ lệ."
+  most:
+    en: "Most pockets are full. More S brings little now, and more enzyme brings a lot."
+    vi: "Phần lớn các hốc đã đầy. Giờ thêm S đem lại ít, còn thêm enzym đem lại nhiều."
+# By hand at S = K_M: one half, and the factor is 2 times 2/3 = 1.33.
+checks:
+  - in: {s: 0, k: 4, e: 1}
+    out: {full: 0.0, rate: 0.0, factor: 2.0, pockets: 0, say: none}
+  - in: {s: 1, k: 4, e: 1}
+    out: {full: 20.0, rate: 2.0, factor: 1.6666666666666667, pockets: 4, say: few}
+  - in: {s: 4, k: 4, e: 2}
+    out: {full: 50.0, rate: 10.0, factor: 1.3333333333333333, pockets: 10, say: half}
+  - in: {s: 20, k: 2, e: 3}
+    out: {full: 90.9090909090909, rate: 27.272727272727273, factor: 1.0476190476190477, pockets: 18, say: most}

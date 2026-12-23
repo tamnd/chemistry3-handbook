@@ -18,4 +18,4 @@ def cups(c):
     for x in (9.0, 10.2):
         way(c, (x, 4.45), (x, 5.25), color=FORMED, width=1.3)
     lines(c, 11.75, 4.8, "oxygen", "goes out", pos="right", color=FORMED)
-    lines(c, 0.25, 4.8, "still, today", "and tomorrow", pos="right", color="muted")
+    lines(c, 0.1, 5.35, "still, today", "and tomorrow", pos="right", color="muted")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="194.47pt" viewBox="0 0 297.74 194.47">
 <!-- figure p4-11-both-ways-back from figs/P4/p4-11-both-ways-back.py, function back; fig:hel-both-ways-back -->
-<metadata id="m3-figure">{"name": "p4-11-both-ways-back", "source": "figs/P4/p4-11-both-ways-back.py", "function": "back", "labels": ["fig:hel-both-ways-back"], "sha256": "fb96f621203e55249bce5f06fa13ae924293ceeb873a4c99a018d7bc78fd5d10", "kind": "energy-profile", "alt": "Energy from A on the left to B on the right, a little lower. A grey hill and a green one stand between them. An arrow on the left goes from A to the green top and an arrow on the right from B to the green top. A double arrow between the tops says that both climbs are lower by the same amount."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-both-ways-back", "source": "figs/P4/p4-11-both-ways-back.py", "function": "back", "labels": ["fig:hel-both-ways-back"], "sha256": "e5adf0a913d7ff0c5d1b979e5ca8b787b825738c8630f8822518e2eef0176b32", "kind": "energy-profile", "alt": "Energy from A on the left to B on the right, a little lower. A grey hill and a green one stand between them. An arrow on the left goes from A to the green top and an arrow on the right from B to the green top. A double arrow between the tops says that both climbs are lower by the same amount."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

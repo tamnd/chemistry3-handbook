@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure p4-11-three-views-helper from figs/P4/p4-11-three-views-helper.py, function views; fig:hel-three-views -->
-<metadata id="m3-figure">{"name": "p4-11-three-views-helper", "source": "figs/P4/p4-11-three-views-helper.py", "function": "views", "labels": ["fig:hel-three-views"], "sha256": "4198c319c41f42d063d3f161e9843f1ed963c86edc0a7fd90dbd83d43fd1e92a", "kind": "three-views", "alt": "Three pictures. Left, a cup full of white foam. Middle, a large green body with a pocket, and in the pocket a molecule of hydrogen peroxide with two oxygen and two hydrogen atoms. Right, the oxygen against the time: with the yeast it rises fast and gets flat, and without it the line stays at zero."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-three-views-helper", "source": "figs/P4/p4-11-three-views-helper.py", "function": "views", "labels": ["fig:hel-three-views"], "sha256": "e728757dd8b637cbfb2daf5019f63ab0de1400c1037e9e810d304a77c8a53759", "kind": "three-views", "alt": "Three pictures. Left, a cup full of white foam. Middle, a large green body with a pocket, and in the pocket a molecule of hydrogen peroxide with two oxygen and two hydrogen atoms. Right, the oxygen against the time: with the yeast it rises fast and gets flat, and without it the line stays at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -343,19 +343,19 @@
 <use xlink:href="#glyph-0-19" x="299.605" y="43.221"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="292.335" y="89.14"/>
-<use xlink:href="#glyph-0-11" x="298.998" y="89.14"/>
-<use xlink:href="#glyph-0-3" x="301.415" y="89.14"/>
-<use xlink:href="#glyph-0-1" x="304.234" y="89.14"/>
+<use xlink:href="#glyph-0-0" x="297.919" y="98.813"/>
+<use xlink:href="#glyph-0-11" x="304.582" y="98.813"/>
+<use xlink:href="#glyph-0-3" x="307" y="98.813"/>
+<use xlink:href="#glyph-0-1" x="309.818" y="98.813"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-4" x="311.263" y="89.14"/>
+<use xlink:href="#glyph-0-4" x="316.848" y="98.813"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-8" x="315.795" y="89.14"/>
-<use xlink:href="#glyph-0-2" x="319.782" y="89.14"/>
-<use xlink:href="#glyph-0-7" x="323.859" y="89.14"/>
-<use xlink:href="#glyph-0-3" x="327.338" y="89.14"/>
+<use xlink:href="#glyph-0-8" x="321.379" y="98.813"/>
+<use xlink:href="#glyph-0-2" x="325.367" y="98.813"/>
+<use xlink:href="#glyph-0-7" x="329.443" y="98.813"/>
+<use xlink:href="#glyph-0-3" x="332.922" y="98.813"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-0" x="296.866" y="140.428"/>

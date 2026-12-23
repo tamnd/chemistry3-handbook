@@ -24,7 +24,7 @@ def three(c):
     for x in (LEFT, RIGHT):
         c.helper(f(x, -3), f(x, lg(K0)))
     c.text(f(LEFT, -3), "1.4", pos="above right", gap=2)
-    c.text(f(RIGHT, -3), "7.8", pos="above right", gap=2)
+    c.text(f(RIGHT, -3), "7.8", pos="above left", gap=2)
     c.label(f(0.95, -0.55), "k_\\mathrm{H}[\\mathrm{H^+}]", pos="right", gap=0, color=FORWARD)
-    c.label(f(8.25, -0.55), "k_\\mathrm{OH}[\\mathrm{OH^-}]", pos="left", gap=0, color=BACK)
+    c.label(f(7.95, -0.55), "k_\\mathrm{OH}[\\mathrm{OH^-}]", pos="left", gap=0, color=BACK)
     c.label(f(4.65, lg(K0)), "k_0", pos="above", gap=5, color=GREY)

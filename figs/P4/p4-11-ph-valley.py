@@ -22,5 +22,5 @@ def valley(c):
     dots(c, f, PH, np.log10(K_SEEN), "ink", 2.0)
     c.label(f(0.75, 0.22), "k_\\mathrm{H} \\times 3", pos="right", gap=0, color=FORWARD)
     c.label(f(4.6, LG(3 * K0)), "k_0 \\times 3", pos="above", gap=4, color=HIDDEN)
-    c.label(f(8.15, 0.05), "k_\\mathrm{OH} \\times 3", pos="left", gap=0, color=BACK)
+    c.label(f(7.93, 0.05), "k_\\mathrm{OH} \\times 3", pos="left", gap=0, color=BACK)
     c.text(f(4.6, LG(K0)), "best", pos="below", gap=5)

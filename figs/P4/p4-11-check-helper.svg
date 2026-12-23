@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure p4-11-check-helper from figs/P4/p4-11-check-helper.py, function cards; fig:hel-check-helper -->
-<metadata id="m3-figure">{"name": "p4-11-check-helper", "source": "figs/P4/p4-11-check-helper.py", "function": "cards", "labels": ["fig:hel-check-helper"], "sha256": "1897a550e28ebe3f518e6c63fb1827d4cc69346bf4f87a7ee2c2a1fae9ea6bf3", "kind": "drawing", "alt": "Six cards: the rate forward, the rate back, the half-life, the heat of the reaction, the equilibrium constant, and the constant of the old way. Each card has an empty box to tick."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-check-helper", "source": "figs/P4/p4-11-check-helper.py", "function": "cards", "labels": ["fig:hel-check-helper"], "sha256": "e3e9fd08f4aca8f1f24ab29cfad883e30015b10404563729becdb29b3a5a56c0", "kind": "drawing", "alt": "Six cards: the rate forward, the rate back, the half-life, the heat of the reaction, the equilibrium constant, and the constant of the old way. Each card has an empty box to tick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -154,13 +154,13 @@
 <path fill="#ffffff" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 230.34 -80.39 L 240.35 -80.39 L 240.35 -70.36 L 230.34 -70.36 Z M 230.34 -80.39 " transform="matrix(0.996, 0, 0, -0.996, -8.047, 2.545)"/>
 <path fill="#ffffff" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 348.61 -80.39 L 358.64 -80.39 L 358.64 -70.36 L 348.61 -70.36 Z M 348.61 -80.39 " transform="matrix(0.996, 0, 0, -0.996, -8.047, 2.545)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="27.114" y="25.061"/>
+<use xlink:href="#glyph-0-0" x="11.364" y="25.061"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="35.798" y="25.061"/>
+<use xlink:href="#glyph-1-0" x="20.049" y="25.061"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="46.421" y="25.061"/>
+<use xlink:href="#glyph-0-1" x="30.671" y="25.061"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="11.364" y="47.008"/>
@@ -187,13 +187,13 @@
 <use xlink:href="#glyph-0-10" x="66.386" y="47.008"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="144.895" y="25.061"/>
+<use xlink:href="#glyph-0-1" x="129.117" y="25.061"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="152.624" y="25.061"/>
+<use xlink:href="#glyph-1-0" x="136.847" y="25.061"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="163.247" y="25.061"/>
+<use xlink:href="#glyph-0-0" x="147.469" y="25.061"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="129.117" y="47.013"/>
@@ -213,12 +213,12 @@
 <use xlink:href="#glyph-0-13" x="171.712" y="47.013"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="262.676" y="23.078"/>
+<use xlink:href="#glyph-1-1" x="246.899" y="23.078"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="264.703" y="24.953"/>
-<use xlink:href="#glyph-2-1" x="267.471" y="24.953"/>
-<use xlink:href="#glyph-2-2" x="270.595" y="24.953"/>
+<use xlink:href="#glyph-2-0" x="248.926" y="24.953"/>
+<use xlink:href="#glyph-2-1" x="251.693" y="24.953"/>
+<use xlink:href="#glyph-2-2" x="254.818" y="24.953"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="246.899" y="47.022"/>
@@ -237,8 +237,8 @@
 <use xlink:href="#glyph-0-4" x="285.315" y="47.022"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="27.114" y="80.269"/>
-<use xlink:href="#glyph-1-3" x="32.792" y="80.269"/>
+<use xlink:href="#glyph-1-2" x="11.364" y="80.269"/>
+<use xlink:href="#glyph-1-3" x="17.042" y="80.269"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="11.364" y="102.229"/>
@@ -273,7 +273,7 @@
 <use xlink:href="#glyph-0-17" x="91.375" y="102.229"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="144.895" y="80.22"/>
+<use xlink:href="#glyph-1-4" x="129.117" y="80.22"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="129.117" y="101.23"/>
@@ -306,10 +306,10 @@
 <use xlink:href="#glyph-0-2" x="215.993" y="101.23"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="262.676" y="79.489"/>
+<use xlink:href="#glyph-1-5" x="246.899" y="79.489"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="266.515" y="81.364"/>
+<use xlink:href="#glyph-2-3" x="250.738" y="81.364"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="246.899" y="101.239"/>
