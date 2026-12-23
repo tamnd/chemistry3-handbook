@@ -64,7 +64,7 @@ with one constant $\Omega$, in kJ/mol, for the pair of liquids.
 
 Here is the reason. Pick a pair of neighbours. If the molecules are mixed by chance, the first is A with the chance $x_\mathrm{A}$ and the second is B with the chance $x_\mathrm{B}$, or the other way round. So the share of unlike pairs is $2x_\mathrm{A}x_\mathrm{B}$. To make one mole of unlike pairs you take apart half a mole of AA and half a mole of BB, and the energy for this exchange is the same each time. All constants together, with the number of neighbours, go into $\Omega$. It is negative when the unlike pairs hold harder than the mean of the like ones. It is positive when they hold less, and zero for an ideal solution.
 
-The model has a weak place in its first sentence. If unlike pairs hold much harder, the molecules are not mixed by chance. So we expect it to be good for a small $\Omega$ and rough for a large one. For carbon disulfide and acetone the excess at $x = 0.4933$ is +1.02 kJ/mol, so $\Omega = 1.02/(0.4933 \times 0.5067) = 4.09$ kJ/mol. At $x = 0.0624$ the same step gives 4.5, and at $x = 0.9692$ it gives 5.6. One number is good to about a third over the whole range.
+The model has a weak place in its first sentence. If unlike pairs hold much harder, the molecules are not mixed by chance. So we expect it to be good for a small $\Omega$ and rough for a large one. For carbon disulfide and acetone the excess at $x = 0.4933$ is +1.022 kJ/mol, so $\Omega = 1.022/(0.4933 \times 0.5067) = 4.09$ kJ/mol. At $x = 0.0624$ the same step gives 4.5, and at $x = 0.9692$ it gives 5.6. One number is good to about a third over the whole range.
 
 ## The hump {#sec:mix-hump}
 
@@ -78,7 +78,7 @@ When $\Omega$ is large enough, the curve gets a hump (@fig:mix-two-valleys-two-l
 The curve of $G$ for a pair with $\Omega = 2.5\,RT$. A mixture at M is higher than the straight line below it. It parts into the two compositions where the tangent touches, 0.145 and 0.855.
 :::
 
-Why must it be a tangent, and one for both? The two ends of a tangent to this curve are the two values of $\mu$ (Chapter 7 did it for volumes, and the same drawing works here). One tangent for two layers means that A has the same $\mu$ in both layers, and B too. This is the condition for no net change. If you could only taste $\mu$ and nothing else, you could not tell the layers apart.
+Why must it be a tangent, and one for both? The two ends of a tangent to this curve are the two values of $\mu - \mu^*$, counted from the pure liquids (Chapter 7 did it for volumes, and the same drawing works here). One tangent for two layers means that A has the same $\mu$ in both layers, and B too. This is the condition for no net change. If you could only taste $\mu$ and nothing else, you could not tell the layers apart.
 
 ::: derivation der:mix-parting (When does the hump appear?) {lean="none: a calculation with the second derivative of a function"}
 We want the smallest $\Omega$ that makes two layers. We write $x$ for $x_\mathrm{A}$ and $1 - x$ for $x_\mathrm{B}$.
@@ -100,7 +100,7 @@ $$ T_\mathrm{c} = \frac{\Omega}{2R}. $$ {#eq:mix-critical}
 *Check the sign.* A negative $\Omega$ can never be larger than $2RT$. Liquids that attract each other harder than themselves always mix, and so does an ideal pair.
 :::
 
-The curve is the same on both sides of the middle, so the common tangent is level, and the two layers lie at the bottoms of the two valleys. There the slope of @eq:mix-first-slope is zero. @fig:mix-parting-with-temperature has the result for all temperatures: a region in which one liquid becomes two. Inside it every glass parts, and the two layers have the compositions at the edges of the region. The rule for "how much of each layer" is the lever rule, and Volume P18 uses it on every page.
+The curve is the same on both sides of the middle, so the common tangent is level, and the two layers lie at the bottoms of the two valleys. There the slope of @eq:mix-first-slope is zero. @fig:mix-parting-with-temperature has the result for all temperatures: a region in which one liquid becomes two. Inside it every glass parts in the end, and the two layers have the compositions at the edges of the region. Near an edge a first drop of the new layer must form before anything happens, and that can take long. The rule for "how much of each layer" is the lever rule, and Volume P18 uses it on every page.
 
 ::: figure fig:mix-parting-with-temperature {fig=p3-10-parting-with-temperature width=1}
 Left: the region of two layers in the model, with the temperature divided by $T_\mathrm{c}$. Right: aniline and hexane, measured [@ict1928, page 397], by mass and not by mole fraction. Warm above the curve, one liquid; below it, two.
@@ -130,7 +130,7 @@ Vapour against liquid for two mixtures of 1900 [@zawidzki1900]. Where the curve 
 
 Why does it come at the top of the pressure curve? Left of the top, one more drop of carbon disulfide raises the pressure. The substance that raises the pressure is the one that is richer in the vapour than in the liquid. Right of the top, acetone is that substance. At the top neither of them is, so $x = y$. @exr:mix-azeotrope makes a proof of this. For chloroform and acetone the pressure has a lowest point, 248 mmHg, somewhere between $x = 0.58$ and $0.66$, and there the same thing happens.
 
-This sets a limit to boiling as a way to part liquids. In @fig:mix-richer-vapour each step brought you nearer to a pure liquid. Here the steps end at the azeotrope and cannot pass it. And it is a good test for a word: "it boils at one constant temperature" does *not* tell you that a liquid is pure. Change the pressure, and the azeotrope moves to another composition. A pure substance cannot do that.
+This sets a limit to boiling as a way to part liquids. In @fig:mix-richer-vapour each step brought you nearer to a pure liquid. Here the steps end at the azeotrope and cannot pass it.
 
 ::: check chk:friends-and-strangers
 1. In @fig:mix-check-hump, at which of the three temperatures can the pair stand as two layers? Which temperature is the highest, if the pair follows @mod:mix-regular?

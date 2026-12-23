@@ -21,7 +21,7 @@ assert max(abs(g) for _, g in TWO) < 0.06
 
 @figure("p3-10-excess-of-g", size=(FULL, H), kind="graph",
         alt="Excess Gibbs energy in kilojoules per mole against the mole fraction for three mixtures. Carbon disulfide and acetone make "
-            "an arch above zero with its top near 1.05. The two bromides lie on zero. Chloroform and acetone make an arch below zero with "
+            "an arch above zero with its top near 1.03. The two bromides lie on zero. Chloroform and acetone make an arch below zero with "
             "its lowest point near minus 0.60.")
 def excess_of_g(c):
     page(c, FULL, H)

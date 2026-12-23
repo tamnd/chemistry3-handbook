@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p3-10-excess-of-g from figs/P3/p3-10-excess-of-g.py, function excess_of_g; fig:mix-excess-of-g -->
-<metadata id="m3-figure">{"name": "p3-10-excess-of-g", "source": "figs/P3/p3-10-excess-of-g.py", "function": "excess_of_g", "labels": ["fig:mix-excess-of-g"], "sha256": "e5e0c4175bac3bdea7df85fc6dc0ddf2ce9739e7b4e744e9281d06aa9878099c", "kind": "graph", "alt": "Excess Gibbs energy in kilojoules per mole against the mole fraction for three mixtures. Carbon disulfide and acetone make an arch above zero with its top near 1.05. The two bromides lie on zero. Chloroform and acetone make an arch below zero with its lowest point near minus 0.60."}</metadata>
+<metadata id="m3-figure">{"name": "p3-10-excess-of-g", "source": "figs/P3/p3-10-excess-of-g.py", "function": "excess_of_g", "labels": ["fig:mix-excess-of-g"], "sha256": "59d8efc9bfc2f0803ed78ae271384a8e296a2fcd631c1411243f639ae97d665b", "kind": "graph", "alt": "Excess Gibbs energy in kilojoules per mole against the mole fraction for three mixtures. Carbon disulfide and acetone make an arch above zero with its top near 1.03. The two bromides lie on zero. Chloroform and acetone make an arch below zero with its lowest point near minus 0.60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p3-10-what-ideal-means from figs/P3/p3-10-what-ideal-means.py, function ideal; fig:mix-what-ideal-means -->
-<metadata id="m3-figure">{"name": "p3-10-what-ideal-means", "source": "figs/P3/p3-10-what-ideal-means.py", "function": "ideal", "labels": ["fig:mix-what-ideal-means"], "sha256": "60c54400308ef58da5e72c6c9873e1eeda813e7307945fab2dd20e611e63d8d3", "kind": "particles", "alt": "Three boxes with twelve molecules each, joined to their neighbours by bars. The first box has only A, the second only B, the third six of A and six of B. All bars in all boxes have the same thickness."}</metadata>
+<metadata id="m3-figure">{"name": "p3-10-what-ideal-means", "source": "figs/P3/p3-10-what-ideal-means.py", "function": "ideal", "labels": ["fig:mix-what-ideal-means"], "sha256": "b9f9f78fb5e7a32fdbbc9b4ab01e34ffcb1f4cf897fa021cb95b162019861fde", "kind": "particles", "alt": "Three boxes with twelve molecules each, joined to their neighbours by bars. The first box has only A, the second only B, the third six of A and six of B. All bars in all boxes have the same thickness, which is the simplest case of an ideal mixture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

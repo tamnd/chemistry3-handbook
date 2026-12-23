@@ -49,14 +49,14 @@ Two baths, three open cups and one scale. The bottle is back in the fridge.
 
 | Time, min | C has lost, g | W has lost, g | S has lost, g | W less S, g |
 | --- | --- | --- | --- | --- |
-| 5 | 0.06 | 0.28 | 0.12 | 0.16 |
-| 10 | 0.09 | 0.49 | 0.26 | 0.23 |
-| 15 | 0.12 | 0.64 | 0.40 | 0.24 |
-| 20 | 0.11 | 0.79 | 0.53 | 0.26 |
-| 25 | 0.12 | 0.94 | 0.67 | 0.27 |
-| 30 | 0.14 | 1.08 | 0.79 | 0.29 |
+| 5 | 0.06 | 0.21 | 0.03 | 0.18 |
+| 10 | 0.09 | 0.35 | 0.10 | 0.25 |
+| 15 | 0.12 | 0.45 | 0.17 | 0.28 |
+| 20 | 0.13 | 0.53 | 0.25 | 0.28 |
+| 25 | 0.13 | 0.59 | 0.33 | 0.26 |
+| 30 | 0.14 | 0.67 | 0.40 | 0.27 |
 
-All numbers are simulated. The end values for the gas come from Henry's law. The *speeds* and the loss of water are guesses, and your cups will have others.
+All numbers are simulated, for a cold cup at 5 °C and a warm cup that comes to about 28 °C. The two cold cups cool the bath, so no cup reaches 40 °C. The end values for the gas come from Henry's law. The *speeds* and the loss of water are guesses, and your cups will have others.
 
 :::
 
@@ -66,19 +66,19 @@ All numbers are simulated. The end values for the gas come from Henry's law. The
 
 **The particles:** in W the molecules of water hold the carbon dioxide less well, because heat shakes it loose. So more of it is ready to go into a bubble. In both warm cups molecules of water go into the air as well.
 
-**The symbols:** a bubble in an open cup has a pressure of about 1 bar, and it grows as long as the water holds more gas than belongs to 1 bar. So bubbles stop near $b = k \times \qty{1}{bar}$. In 100 g of water this is 0.27 g of carbon dioxide at 5 °C and 0.12 g at 36 °C, from the constants of @sec:mix-gas-in-water.
+**The symbols:** a bubble in an open cup has a pressure of about 1 bar, and it grows as long as the water holds more gas than belongs to 1 bar. So bubbles stop near $b = k \times \qty{1}{bar}$. In 100 g of water this is 0.27 g of carbon dioxide at 5 °C and 0.14 g at 28 °C, from the constants of @sec:mix-gas-in-water.
 
 ## The analysis
 
 1. **Take the water away.** Compute W less S for each time. This is the gas that W has lost.
-2. **The promise.** Both cups started with the same water. When the bubbles have stopped, W must have lost more than C, by $0.27 - 0.12 = 0.15$ g. Compute (W less S) less C for the last three rows and take the mean. The simulated set gives 0.15 g, because we put this into it. What do yours give?
-3. **Your own temperature.** If your warm cup had 32 °C and not 36 °C, compute the promise again with $k = \qty{0.0291}{mol/(kg bar)}$.
+2. **The promise.** Both cups started with the same water. When the bubbles have stopped, W must have lost more than C, by $0.27 - 0.14 = 0.13$ g. Compute (W less S) less C for the last three rows and take the mean. The simulated set gives 0.14 g. It is near the promise, because we put the promise into it. What do yours give?
+3. **Your own temperatures.** Compute the promise again with what your thermometer showed. In mol/(kg bar), $k$ is 0.0686 at 2 °C, 0.062 at 5 °C, 0.0341 at 26 °C, 0.0323 at 28 °C and 0.0306 at 30 °C. A cup that stands long in ice and water can go down to 2 °C, and then it can hold 0.30 g.
 
 **What your data can rule out.** If warm water held *more* gas than cold water, (W less S) less C would be negative. A scale with 0.01 g sees this at once.
 
 **What they cannot show.** You do not know how much gas went away while you poured. So you can test the difference between the cups and not the amount in one cup. After the bubbles have stopped, gas still leaves through the surface, slowly and without a sign, until the water is in balance with the room. So both losses go on growing, and the difference shrinks in the end.
 
-**The largest error is the water in the air.** In our set S loses more than all the gas together. If W is a little warmer than S, or stands nearer to the window, the correction is wrong. Swap their places at each weighing. As a test, do the whole lab once with still water in both cups, in a fresh bath that again has 40 °C at most: W less S must then be zero, and what you find is your error.
+**The largest error is the water in the air.** In our set S loses more than all the gas together. If W is a little warmer than S, or stands nearer to the window, the correction is wrong. Swap their places at each weighing. As a test, do the whole lab once with still water in both cups, in a fresh bath that again has 40 °C at most. W less S must then be zero, and what you find is your error.
 
 ## Change one thing
 

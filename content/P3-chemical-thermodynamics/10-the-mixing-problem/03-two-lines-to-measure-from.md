@@ -51,7 +51,7 @@ At $x_\mathrm{B} = 0.4934$ and $T = \qty{308.32}{K}$ chloroform in acetone has t
 $$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = \frac{111.6}{293.1} = 0.381, $$
 $$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{x_\mathrm{B}} = \frac{0.381}{0.4934} = 0.77. $$
 
-*From Henry's line:*
+*From Henry's line,* with the index H for "counted from the line of Henry":
 $$ a_\mathrm{H} = \frac{p_\mathrm{B}}{K_\mathrm{H}} = \frac{111.6}{148} = 0.754, $$
 $$ \gamma_\mathrm{H} = \frac{a_\mathrm{H}}{x_\mathrm{B}} = \frac{0.754}{0.4934} = 1.53. $$
 
@@ -118,14 +118,14 @@ $$ \ln a = \frac{V_\mathrm{m}\,(p - p^\circ)}{RT}. $$ {#eq:mix-solid-activity}
 Liquid water has the molar volume $V_\mathrm{m} = \qty{18.07}{cm^3/mol}$ at $T = \qty{298.15}{K}$. How large is its activity at 100 bar, that is $\Delta p = \qty{99}{bar}$ above the standard pressure?
 $$ \ln a = \frac{V_\mathrm{m}\,\Delta p}{\const{R}\,T} = 0.0722, \qquad a = e^{0.0722} = 1.07. $$
 
-*So* a hundred atmospheres move the activity by 7 %. One atmosphere more or less moves it by 0.07 %, and a change by some hundred mmHg by still less. This is why we could forget the pressure over the liquids of Zawidzki, and why a solid in a beaker has the activity 1.
+*So* a hundred atmospheres move the activity of water by 7 %, and one atmosphere moves it by 0.07 %. The liquids of Zawidzki have about four times this molar volume. For them one atmosphere makes 0.3 %, and some hundred mmHg make less than 0.2 %. This is why we could forget the pressure over the liquids of Zawidzki, and why a solid in a beaker has the activity 1.
 :::
 
 This rule holds for a pure solid. When a second substance goes *into* the crystal, as gold goes into silver, the crystal is a mixture. Then it has a mole fraction, a $\gamma$ and an activity below 1, like any liquid in this chapter. A crystal that is only a few hundred molecules wide is another exception, because many of its molecules sit at the surface. Volume P8 has it.
 
 ## The map {#sec:mix-map}
 
-@fig:mix-activity-as-a-map shows the way from what is in the glass to the push. You weigh and get $x$. You choose a line. You measure a pressure, or look up a $\gamma$, and get $a$. The logarithm does the rest. Each step has one question, and the second one, "which line?", is the one that people forget to answer aloud.
+@fig:mix-activity-as-a-map shows the way from what is in the glass to the push. Each step has one question, and the second one, "which line?", is the one that people forget to answer aloud.
 
 ::: figure fig:mix-activity-as-a-map {fig=p3-10-activity-as-a-map width=1}
 From what you weigh to what drives. Only the box in the middle needs a decision, and only the box after it needs an experiment.

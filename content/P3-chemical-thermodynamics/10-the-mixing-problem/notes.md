@@ -8,7 +8,7 @@ title: Notes
 William Henry read his paper on gases in water in 1803 [@henry1803]. He saw his law as a law of volumes: water takes up the same volume of a gas at every pressure. A gas that is pressed to half its volume brings twice the matter into the same space. Raoult's rule came in 1887, from liquids and barometer tubes [@raoult1887]. Raoult did not need a theory. He compared the loss for one molecule in a hundred, in one solvent after another, and saw that it was always nearly the same number. We read his paper in the English translation of 1899.
 :::
 
-What went wrong first? Raoult's exceptions. Some dissolved substances gave half of the expected effect, and he concluded that their molecules go in pairs. In water many salts gave more than they should, and this looked worse. Chapter 11 has the end of that story: a salt is not one particle in water but two or more. @fig:mix-lewis-1907 has the years.
+What went wrong first? Raoult's exceptions. Beside the pairs of @sec:mix-twelve-solvents there were the salts. In water many of them gave more than they should, and this looked worse. Chapter 11 has the end of that story: a salt is not one particle in water but two or more. @fig:mix-lewis-1907 has the years.
 
 ## Why Lewis invented the activity
 
@@ -16,7 +16,7 @@ What went wrong first? Raoult's exceptions. Some dissolved substances gave half 
 From laws with exceptions to one law with a measured number. The steps of this chapter, in the order of their years.
 :::
 
-Around 1900 chemists had a drawer full of formulas for mixtures: for the boiling point, for the freezing point, for the voltage of a cell, for equilibrium. Each of them began with a vapour that is perfect or a solution that is perfect. Gilbert Lewis did not repair them one by one. He asked for one quantity that puts the exact number into the old formulas, so that they keep their form and become true [@lewis1907]. It is a trade. The formulas are simple again, and all the trouble sits in one number that must be measured. You can call this a trick. It is a good one, because the same number serves for the vapour, the freezing point and the voltage. Measure it once in the easiest way, and use it everywhere.
+Around 1900 chemists had a drawer full of formulas for mixtures: for the boiling point, for the freezing point, for the voltage of a cell, for equilibrium. Each of them began with a vapour that is perfect or a solution that is perfect. Gilbert Lewis did not repair them one by one. His activity (@sec:mix-keep-the-form) is a trade. The formulas are simple again, and all the trouble sits in one number that must be measured. You can call this a trick. It is a good one, because the same number serves for the vapour, the freezing point and the voltage. Measure it once in the easiest way, and use it everywhere.
 
 The activity of Lewis in 1907 was not yet ours. It had the unit of a concentration. Later the standard state came in, and the unit went away.
 

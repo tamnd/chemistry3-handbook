@@ -145,7 +145,7 @@ Write $p_\mathrm{A} = y_\mathrm{A}\,p$ and $p_\mathrm{B} = (1 - y_\mathrm{A})\,p
 :::
 
 ::: answer exr:mix-azeotrope
-Put $\ln p_\mathrm{A} = \ln y_\mathrm{A} + \ln p$ and $\ln p_\mathrm{B} = \ln(1 - y_\mathrm{A}) + \ln p$ into $x_\mathrm{A}\,\mathrm{d}\ln p_\mathrm{A} + x_\mathrm{B}\,\mathrm{d}\ln p_\mathrm{B} = 0$. The two terms with $\mathrm{d}\ln p$ add up to one, because $x_\mathrm{A} + x_\mathrm{B} = 1$. What remains is
+Put $\ln p_\mathrm{A} = \ln y_\mathrm{A} + \ln p$ and $\ln p_\mathrm{B} = \ln(1 - y_\mathrm{A}) + \ln p$ into $x_\mathrm{A}\,\mathrm{d}\ln p_\mathrm{A} + x_\mathrm{B}\,\mathrm{d}\ln p_\mathrm{B} = 0$. The two terms with $\mathrm{d}\ln p$ add up to $\mathrm{d}\ln p$, because $x_\mathrm{A} + x_\mathrm{B} = 1$. What remains is
 $$ \mathrm{d}\ln p = \left(\frac{x_\mathrm{B}}{1 - y_\mathrm{A}} - \frac{x_\mathrm{A}}{y_\mathrm{A}}\right)\mathrm{d}y_\mathrm{A} = \frac{y_\mathrm{A} - x_\mathrm{A}}{y_\mathrm{A}(1 - y_\mathrm{A})}\,\mathrm{d}y_\mathrm{A}. $$
 At a highest or lowest pressure $\mathrm{d}\ln p = 0$ while $y_\mathrm{A}$ still changes, so $y_\mathrm{A} = x_\mathrm{A}$. And where $y_\mathrm{A} = x_\mathrm{A}$, the slope of $p$ is zero. The formula says more: as long as the vapour is richer in A than the liquid, more A in the vapour means a higher pressure. The step uses that $y_\mathrm{A}$ rises with $x_\mathrm{A}$, which is so for every mixture that does not part.
 :::

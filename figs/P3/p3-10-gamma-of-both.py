@@ -10,7 +10,7 @@ H = 2.9
 
 @figure("p3-10-gamma-of-both", size=(FULL, H), kind="graph",
         alt="Activity coefficients against the mole fraction of chloroform. The one of chloroform rises from about 0.5 to 1. The "
-            "one of acetone falls from 1 to about 0.45. They cross near 0.8 at a mole fraction of 0.53. All dots lie below 1.")
+            "one of acetone falls from 1 to 0.47 at the last dot, and its line ends at 0.38. They cross near 0.8 at a mole fraction of 0.53. All dots lie below 1.")
 def gamma_of_both(c):
     page(c, FULL, H)
     f = pl.Frame(c, (0, 1), (0.3, 1.1), box=(1.2, 0.9, 9.6, 6.5))

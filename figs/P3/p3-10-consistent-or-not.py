@@ -22,8 +22,8 @@ def fit(dots):
 
 @figure("p3-10-consistent-or-not", size=(FULL, H), kind="graph",
         alt="Two graphs of the logarithm of the ratio of the two activity coefficients against the mole fraction. For chloroform and "
-            "acetone the dots rise from minus 0.7 to plus 0.7 and cross zero near 0.53. For carbon disulfide and acetone they fall "
-            "from plus 1.3 to minus 1.6 and cross zero near 0.54. In each graph the shaded areas above and below zero are alike.")
+            "acetone the dots rise from minus 0.6 to plus 0.7 and cross zero near 0.53. For carbon disulfide and acetone they fall "
+            "from plus 1.2 to minus 1.8 and cross zero near 0.54. In each graph the shaded areas above and below zero are alike.")
 def consistent_or_not(c):
     page(c, FULL, H)
     for k, (dots, top, words, areas) in enumerate(((ONE, 1, "chloroform and acetone", (0.21, 0.20)), (TWO, 2, "carbon disulfide and acetone", (0.39, 0.39)))):
@@ -33,7 +33,7 @@ def consistent_or_not(c):
         xs = np.linspace(0, 1, 201)
         for sign, colour in ((1, FIRST), (-1, SECOND)):
             c.path([f(0, 0), *[f(x, max(0.0, sign * g(x)) * sign) for x in xs], f(1, 0)], color=None, closed=True, fill=tint(colour, 0.8))
-        f.axes("x", "", xticks=(0, 0.5, 1), yticks=(-top, -top / 2, 0, top / 2, top), over=0.15, xat=0, xticklabels=("", "", "1"))
+        f.axes(r"x_{\mathrm{A}}", "", xticks=(0, 0.5, 1), yticks=(-top, -top / 2, 0, top / 2, top), over=0.15, xat=0, xticklabels=("", "", "1"))
         c.points(f.pts(*zip(*dots, strict=True)), r=1.9, color="ink")
         c.text((x0 + 2.5, 0.2), words)
         high, low = (f(0.8, 0), f(0.2, 0)) if k == 0 else (f(0.2, 0), f(0.8, 0))

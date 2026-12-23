@@ -11,7 +11,7 @@ GRIDS = (("AAAA", "AAAA", "AAAA"), ("BBBB", "BBBB", "BBBB"), ("ABBA", "BABA", "A
 
 @figure("p3-10-what-ideal-means", size=(FULL, H), kind="particles",
         alt="Three boxes with twelve molecules each, joined to their neighbours by bars. The first box has only A, the second only B, the third six "
-            "of A and six of B. All bars in all boxes have the same thickness.")
+            "of A and six of B. All bars in all boxes have the same thickness, which is the simplest case of an ideal mixture.")
 def ideal(c):
     page(c, FULL, H)
     for k, rows in enumerate(GRIDS):

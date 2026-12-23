@@ -8,11 +8,11 @@ Jan von Zawidzki put 100 to 120 cm³ of a mixture into a glass vessel in a bath 
 The idea of the measurement, not a picture of the apparatus. Three numbers come out: the total pressure $p$, the composition $x$ of the liquid, and the composition $y$ of the vapour.
 :::
 
-Three numbers are enough. The vapour is nearly ideal, so $p_\mathrm{A} = y_\mathrm{A}\,p$ and $p_\mathrm{B} = y_\mathrm{B}\,p$. Each part divided by the pressure of the pure liquid is an activity, and the activity divided by $x$ is a coefficient. No theory of liquids stands in between.
+Three numbers are enough. The vapour is nearly ideal, so $p_\mathrm{A} = y_\mathrm{A}\,p$ and $p_\mathrm{B} = y_\mathrm{B}\,p$. No theory of liquids stands between them and an activity.
 
 ## Eleven rows {#sec:mix-eleven-rows}
 
-Here is the table for chloroform and acetone at 35.17 °C, where A is chloroform. Each row is the mean of measurements that lie close together [@zawidzki1900, Table 39]. We left out five of the sixteen rows, and @fig:mix-table-of-1900 has the rest as bars. In the row 0.2680 the paper prints 0.2630, but its two runs have 0.2657 and 0.2704, and their mean is 0.2680. It is no slip of the printer: he computed his curve for this row with 0.2630 too. An error of 1900, found by one line of arithmetic.
+Here is the table for chloroform and acetone at 35.17 °C. In the last two sections chloroform was B. From here on it is A. Each row is the mean of measurements that lie close together [@zawidzki1900, Table 39]. We left out five of the sixteen rows, and @fig:mix-table-of-1900 has the rest as bars. In the row 0.2680 the paper prints 0.2630, but its two runs have 0.2657 and 0.2704, and their mean is 0.2680. Each column is a mean of its own, so in two rows the parts miss the total by 0.1. It is no slip of the printer: he computed his curve for this row with 0.2630 too. An error of 1900, found by one line of arithmetic.
 
 | $x_\mathrm{A}$ | $p_\mathrm{A}$, mmHg | $p_\mathrm{B}$, mmHg | $p$, mmHg |
 | --- | --- | --- | --- |
@@ -34,17 +34,15 @@ Here is the table for chloroform and acetone at 35.17 °C, where A is chloroform
 The eleven mixtures as bars. The lower part of each bar is chloroform and the upper part acetone. The step of the dots is what Raoult's law expects for the whole bar.
 :::
 
-::: example ex:mix-activity-of-both (Two activities from one row)
-Take the row with $x_\mathrm{A} = 0.4934$. The parts are $p_\mathrm{A} = \qty{111.6}{mmHg}$ and $p_\mathrm{B} = \qty{143.9}{mmHg}$, and the pure liquids have $p_\mathrm{A}^* = \qty{293.1}{mmHg}$ and $p_\mathrm{B}^* = \qty{344.5}{mmHg}$. We count both from the pure liquid. Then
+::: example ex:mix-activity-of-both (The other half of the row)
+In the row with $x_\mathrm{A} = 0.4934$ chloroform has $a_\mathrm{A} = 0.381$ and $\gamma_\mathrm{A} = 0.77$, counted from the pure liquid (@ex:mix-one-liquid-two-numbers). Now the acetone of the same row. Its part is $p_\mathrm{B} = \qty{143.9}{mmHg}$, and pure acetone has $p_\mathrm{B}^* = \qty{344.5}{mmHg}$. Then
 
-$$ a_\mathrm{A} = \frac{p_\mathrm{A}}{p_\mathrm{A}^*} = \frac{111.6}{293.1} = 0.381, $$
 $$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = \frac{143.9}{344.5} = 0.418, $$
-$$ \gamma_\mathrm{A} = \frac{a_\mathrm{A}}{x_\mathrm{A}} = \frac{0.381}{0.4934} = 0.77, $$
 $$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{1 - x_\mathrm{A}} = \frac{0.418}{0.5066} = 0.82. $$
 
-*In words.* Half of the molecules are chloroform, and it pushes to get out like the 38 % of an ideal mixture. The unit of the pressure drops out, so a table in mmHg does not have to be changed.
+*In words.* Half of the molecules are acetone, and it pushes to get out like the 42 % of an ideal mixture. The unit of the pressure drops out, so a table in mmHg does not have to be changed.
 
-*How sure?* Zawidzki gives ±0.2 mmHg for a pressure, which is 0.2 % of $p_\mathrm{A}$, and an error of about 0.0015 in a composition, which is 0.3 % of $x_\mathrm{A}$. So the second digit of $\gamma$ is safe and the third is not.
+*How sure?* Zawidzki gives ±0.2 mmHg for a pressure, which is 0.1 % of $p_\mathrm{B}$, and an error of about 0.0015 in a composition, which is 0.3 % of $x_\mathrm{B}$. So the second digit of $\gamma$ is safe and the third is not.
 :::
 
 @fig:mix-activity-from-vapour shows the same step as a drawing, and @fig:mix-gamma-of-both has the result for all rows. Each coefficient goes to 1 where its substance is nearly pure. That is Raoult's law at both ends. Where the substance is rare, the coefficient goes to a steady value that is not 1. That is Henry's law. For chloroform it is $148/293 = 0.50$.
@@ -85,7 +83,7 @@ $$ x_\mathrm{A}\,\mathrm{d}\ln\gamma_\mathrm{A} + x_\mathrm{B}\,\mathrm{d}\ln\ga
 
 *Step 2. Look at a function that is zero at both ends.* Take
 $$ g = x_\mathrm{A}\ln\gamma_\mathrm{A} + x_\mathrm{B}\ln\gamma_\mathrm{B}. $$ {#eq:mix-g-reduced}
-For pure A we have $\gamma_\mathrm{A} = 1$ and $x_\mathrm{B} = 0$, so $g = 0$. For pure B the same holds.
+For pure A we have $\gamma_\mathrm{A} = 1$, so the first term is zero. In the second term $x_\mathrm{B} = 0$, and $\ln\gamma_\mathrm{B}$ stays finite, because Henry's law gives $\gamma_\mathrm{B}$ a steady value there. So $g = 0$. For pure B the same holds.
 
 *Step 3. Take its slope.* By the product rule, with $\mathrm{d}x_\mathrm{B} = -\mathrm{d}x_\mathrm{A}$,
 $$ \mathrm{d}g = (\ln\gamma_\mathrm{A} - \ln\gamma_\mathrm{B})\,\mathrm{d}x_\mathrm{A} + x_\mathrm{A}\,\mathrm{d}\ln\gamma_\mathrm{A} + x_\mathrm{B}\,\mathrm{d}\ln\gamma_\mathrm{B}. $$
@@ -97,7 +95,7 @@ $$ \int_0^1 \ln\frac{\gamma_\mathrm{A}}{\gamma_\mathrm{B}}\,\mathrm{d}x_\mathrm{
 So if you draw $\ln(\gamma_\mathrm{A}/\gamma_\mathrm{B})$ against $x_\mathrm{A}$, the area above the axis must be as large as the area below it. If it is not, the measurement has an error.
 :::
 
-@fig:mix-consistent-or-not has the drawing. For chloroform and acetone the areas are 0.20 below and 0.21 above. They differ by 2 % of their sum. For carbon disulfide and acetone they are 0.390 and 0.391. For numbers read from a column of mercury in 1900, that is good work.
+@fig:mix-consistent-or-not has the drawing. For chloroform and acetone the areas are 0.20 below and 0.21 above. They differ by 2 % of their sum. For carbon disulfide and acetone they are 0.390 and 0.391. These areas belong to a smooth curve through the dots, carried on to both edges. Nobody measured the edges, and they add a doubt of about 0.01 to each area. For numbers read from a column of mercury in 1900, that is good work.
 
 ::: figure fig:mix-consistent-or-not {fig=p3-10-consistent-or-not width=1}
 The test of Gibbs and Duhem. In each picture the area above the axis and the area below it must be equal. Dots from [@zawidzki1900].

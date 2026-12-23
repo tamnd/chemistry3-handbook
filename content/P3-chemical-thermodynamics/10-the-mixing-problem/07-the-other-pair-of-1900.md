@@ -68,13 +68,13 @@ Do your own work first.
 
 **Henry.** The line through the two rarest rows gives 1970 mmHg for carbon disulfide in acetone and 2290 mmHg for acetone in carbon disulfide. Take the second and third row in place of the first and second, and you get 1930 and 1950. So the first constant is good to a few percent. The second one is not: the curve still bends there, and all we can say is "about 2300, perhaps 10 or 15 % off". Both are much larger than the pressures of the pure liquids. A rare molecule is about four times and almost seven times as eager to leave as at home, where its own kind holds it.
 
-**The areas.** With trapezoids and straight ends we get 0.387 above the axis and 0.387 below it. The curve crosses the axis near $x_\mathrm{A} = 0.54$. The numbers of the paper pass, and with all 35 mixtures the result is 0.390 and 0.391.
+**The areas.** With trapezoids and straight ends we get 0.387 above the axis and 0.387 below it. The curve crosses the axis near $x_\mathrm{A} = 0.54$. The numbers of the paper pass, and a smooth curve through all 35 mixtures, carried on to both edges, gives 0.390 and 0.391. The edges add a doubt of about 0.01.
 
 **One $\Omega$?** Only roughly. The middle rows give about 4.0 kJ/mol, and the ends go up to 5.7. The arch of the regular solution is a fair sketch in the middle and too flat at the ends. The numbers at the ends are also the least sure ones, because there a small error of $x$ changes $\gamma$ of the rare substance most.
 
 **What your data rule out.** The idea that Raoult's law is a rough law for all mixtures. Nearly half and half, the total is 646 mmHg, where the law gives 427. That is 219 mmHg, a thousand times the error of the gauge.
 
-**What they cannot show.** Why carbon disulfide and acetone hold each other so little. You have pressures and no picture of a molecule. And the test of the areas does not see an error in the total pressure, as @sec:mix-can-it-lie explains.
+**What they cannot show.** Why carbon disulfide and acetone hold each other so little. You have pressures and no picture of a molecule.
 
 ## Change one thing
 

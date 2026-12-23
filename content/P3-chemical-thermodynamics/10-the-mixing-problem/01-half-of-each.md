@@ -80,10 +80,10 @@ $$ x_\mathrm{B} = \frac{n_\mathrm{B}}{n_\mathrm{A} + n_\mathrm{B}} = 0.0104. $$
 Pure water has $p_\mathrm{A}^* = \qty{3.17}{kPa}$ [@linstrom2026]. It falls by
 $$ x_\mathrm{B}\,p_\mathrm{A}^* = \qty{0.033}{kPa}. $$
 
-*Is this much?* A fifth of the weight of the water is sugar, and the pressure falls by one percent. Sugar molecules are heavy, so there are few of them. This one percent is enough to move a freezing point and to push water through the wall of a cell. That is Chapter 11.
+*Is this much?* The sugar weighs a fifth of what the water weighs, and the pressure falls by one percent. Sugar molecules are heavy, so there are few of them. This one percent is enough to move a freezing point and to push water through the wall of a cell. That is Chapter 11.
 :::
 
-François-Marie Raoult found the rule with liquids like these. In 1887 he compared twelve solvents, from water to ether, each with several substances dissolved in it. For each he gave the lost part of the pressure when 1 molecule is dissolved in 100 molecules of the solvent [@raoult1887]. The values go from 0.0096 for ether to 0.0109 for chloroform, and their mean is 0.0105. Our equation says $1/101 = 0.0099$. A molecule of carbon tetrachloride is more than eight times as heavy as a molecule of water, and both stand in this list with nearly the same number, 0.0105 and 0.0102.
+François-Marie Raoult found the rule with liquids like these. In 1887 he compared twelve solvents, from water to ether, each with several substances dissolved in it. For each he gave the lost part of the pressure when 1 molecule is dissolved in 100 molecules of the solvent [@raoult1887]. Each of these values is a mean over several substances, small molecules and large ones, and in one solvent they gave nearly the same number. The values go from 0.0096 for ether to 0.0109 for chloroform, and their mean is 0.0105. Our equation says $1/101 = 0.0099$. A molecule of carbon tetrachloride is more than eight times as heavy as a molecule of water, and both stand in this list with nearly the same number, 0.0105 and 0.0102.
 
 There were exceptions even then. Some substances gave only half of the expected fall. Raoult read this as a sign that their molecules go in pairs, so that there are only half as many. He counted particles with a column of mercury.
 
@@ -121,10 +121,10 @@ The logarithm of a number below 1 is negative. So a substance in an ideal mixtur
 One ideal mixture in three views: what stands on the table, what the molecules do, and how high each substance stands. Both have come down from their pure liquid by the same 1.72 kJ/mol.
 :::
 
-Why do our two bromides obey, and which other pairs will? Look at one molecule and its neighbours (@fig:mix-what-ideal-means). If an A holds a B as hard as A holds A and B holds B, then a molecule cannot tell who stands beside it. It needs the same energy to leave, from the pure liquid and from the mixture. Then only the count of places is left, and that is the law. The molecules must also have about the same size, so that one can take the place of another. Two bromides with one $\ce{CH2}$ of difference come near to that. An ideal gas has no forces at all. An ideal solution has forces everywhere, and they are all alike.
+Why do our two bromides obey, and which other pairs will? Look at one molecule and its neighbours (@fig:mix-what-ideal-means). Take the simplest case first: an A holds a B as hard as A holds A and B holds B. Then a molecule cannot tell who stands beside it, and it needs the same energy to leave, from the pure liquid and from the mixture. The two like pairs need not be equal, and for our bromides they are not. It is enough that an unlike pair holds as hard as the mean of the two like pairs. Then only the count of places is left, and that is the law. The molecules must also have about the same size, so that one can take the place of another. Two bromides with one $\ce{CH2}$ of difference come near to that.
 
 ::: figure fig:mix-what-ideal-means {fig=p3-10-what-ideal-means width=1}
-Ideal does not mean "no forces". Left: pure A. Middle: pure B. Right: the mixture. Every pair holds as hard as every other pair, so a molecule needs the same energy to leave.
+Ideal does not mean "no forces". Left: pure A. Middle: pure B. Right: the mixture. This is the simplest case: all pairs hold with the same strength, so a molecule needs the same energy to leave. In general the unlike pair holds like the mean of the two like ones.
 :::
 
 ## The first test {#sec:mix-first-test}

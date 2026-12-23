@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p3-10-gamma-of-both from figs/P3/p3-10-gamma-of-both.py, function gamma_of_both; fig:mix-gamma-of-both -->
-<metadata id="m3-figure">{"name": "p3-10-gamma-of-both", "source": "figs/P3/p3-10-gamma-of-both.py", "function": "gamma_of_both", "labels": ["fig:mix-gamma-of-both"], "sha256": "d040edb346f1b5cd528be4d15a5b7c4f7f483f81347ff48d58cedcd531909112", "kind": "graph", "alt": "Activity coefficients against the mole fraction of chloroform. The one of chloroform rises from about 0.5 to 1. The one of acetone falls from 1 to about 0.45. They cross near 0.8 at a mole fraction of 0.53. All dots lie below 1."}</metadata>
+<metadata id="m3-figure">{"name": "p3-10-gamma-of-both", "source": "figs/P3/p3-10-gamma-of-both.py", "function": "gamma_of_both", "labels": ["fig:mix-gamma-of-both"], "sha256": "b891c723ccc8effb35f83612a04482b78bbaf9759240d3b0fae8de79620fc540", "kind": "graph", "alt": "Activity coefficients against the mole fraction of chloroform. The one of chloroform rises from about 0.5 to 1. The one of acetone falls from 1 to 0.47 at the last dot, and its line ends at 0.38. They cross near 0.8 at a mole fraction of 0.53. All dots lie below 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,7 +20,7 @@ We have not found out how common this idea is. There is a study of what future t
 It is a good half of the reason. The picture of the surface gave us the right law for two molecules of equal size. But put a large molecule into water, one that covers the places of ten molecules of water. By counting covered places the pressure should fall ten times as much as for a small one. The measurements of Raoult in @sec:mix-twelve-solvents say that it does not. What counts is the number of molecules and not their area.
 :::
 
-What is missing? The covered places also stop the molecules that come back, so the area drops out on both sides, as in the wrong idea of the lid. What remains is a question of ways. A molecule of water in a mixture has more ways to be than in pure water, because the places of the strangers can be in many patterns. If it leaves, some of these ways are lost. So it is a little harder to leave, for any stranger, large or small. This is the term $RT\ln x_\mathrm{A}$, and it comes from counting and not from covering (@fig:mix-misconception-solute-blocks). The surface picture is easy to see and right for equal molecules. The entropy is right for all thin solutions.
+What is missing? The picture of @sec:mix-fewer-leave assumed that one stranger takes one place, and that a molecule on its way back can land on it as well as on any other. For a large stranger both are open questions, and the surface does not answer them. What remains is a question of ways. A molecule of water in a mixture has more ways to be than in pure water, because the places of the strangers can be in many patterns. If it leaves, some of these ways are lost. So it is a little harder to leave, for any stranger, large or small. This is the term $RT\ln x_\mathrm{A}$, and it comes from counting and not from covering (@fig:mix-misconception-solute-blocks). The surface picture is easy to see and right for equal molecules. The entropy is right for all thin solutions.
 
 ::: figure fig:mix-misconception-solute-blocks {fig=p3-10-misconception-solute-blocks width=1}
 Left: the places at the surface. The picture works when both molecules have the same size. Right: the patterns in the whole liquid. This count works for every thin solution.
@@ -31,7 +31,7 @@ Left: the places at the surface. The picture works when both molecules have the 
 ::: misconception mis:mix-ideal-no-forces (In an ideal solution the molecules do not attract each other)
 *"Ideal gas, ideal solution: in both of them there are no forces."*
 
-If there were no forces, there would be no liquid. The molecules of our two bromides hold each other so hard that at 85 °C the vapour reaches only a fifth of the pressure of the air. In an ideal solution the forces are *alike*, between friends and between strangers (@fig:mix-what-ideal-means). In an ideal gas they are absent. The two have the same formula for $\mu$ (@sec:mix-push), because in both cases a neighbour makes no difference.
+If there were no forces, there would be no liquid. The molecules of our two bromides hold each other so hard that at 85 °C the vapour reaches only a fifth of the pressure of the air. In an ideal gas the forces are absent. In an ideal solution they are there, and an unlike pair holds as hard as the mean of the two like pairs (@fig:mix-what-ideal-means). The two have the same formula for $\mu$ (@sec:mix-push), because in both cases a neighbour makes no difference.
 :::
 
 ## Do oil and water push each other away? {#sec:mix-no-enemies}
@@ -49,8 +49,6 @@ Put one drop of oil on clean water. It does not jump off. It sits on the water a
 
 You may have an azeotrope. At 35.17 °C and 655 mmHg, a mixture of two thirds carbon disulfide and one third acetone boils away with no change in its composition (@sec:mix-azeotrope). To find out, boil it at another pressure, or measure something else: how it bends light, its density, or a chromatogram.
 :::
-
-It is easy to take such a mixture for a compound. It has a fixed boiling point and a fixed composition. But the composition moves when the pressure changes, and the numbers are not those of a formula.
 
 ## Check the first page {#sec:mix-back-to-predict}
 

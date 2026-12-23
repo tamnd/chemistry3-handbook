@@ -66,7 +66,7 @@ $$ x_\mathrm{B}\,\mathrm{d}\ln p_\mathrm{B} = \mathrm{d}x_\mathrm{B}, \qquad \ma
 *Step 5. Integrate.* Two logarithms with equal steps differ by a constant. Call this constant $\ln K_\mathrm{H}$. Then $\ln p_\mathrm{B} = \ln x_\mathrm{B} + \ln K_\mathrm{H}$, and so
 $$ p_\mathrm{B} = K_\mathrm{H}\,x_\mathrm{B}. $$
 
-Why is the constant not always $p_\mathrm{B}^*$? We could find it only at $x_\mathrm{B} = 1$, where B is pure. Our range does not reach so far. If it does, A obeys everywhere, then the constant is $p_\mathrm{B}^*$, and B obeys Raoult too. One ideal partner makes the other one ideal.
+Why is the constant not always $p_\mathrm{B}^*$? We could find it only at $x_\mathrm{B} = 1$, where B is pure. Our range does not reach so far. If A obeys Raoult's law everywhere, the range reaches pure B. Then the constant is $p_\mathrm{B}^*$, and B obeys Raoult too. One ideal partner makes the other one ideal.
 :::
 
 Step 1 needs a constant pressure, and the total pressure over the liquid changes a little with the composition. The error is as small as the one in @der:mix-raoult-to-mu, and for the same reason.
@@ -79,7 +79,9 @@ Tables print this constant in many forms. The WebBook of NIST has $k$, the amoun
 
 $$ x_\mathrm{B} \approx \frac{k\,p_\mathrm{B}}{\qty{55.51}{mol/kg}}, \qquad K_\mathrm{H} \approx \frac{\qty{55.51}{mol/kg}}{k}. $$ {#eq:mix-two-constants}
 
-One of the two is large when the other is small. Look which one a table has before you compute, or you will get the wrong gas into the water.
+Other tables write the law with a concentration, $c_\mathrm{B} = k_c\,p_\mathrm{B}$, in mol/L. In cool water 1 L has about 1 kg, so $k_c$ is nearly the same number as $k$.
+
+$K_\mathrm{H}$ is large when $k$ is small. Look which one a table has before you compute, or you will get the wrong gas into the water.
 
 | Gas | $k$ at 25 °C, mol/(kg bar) | $K_\mathrm{H}$ at 25 °C, bar | $k$ at 5 °C, mol/(kg bar) |
 | --- | --- | --- | --- |
@@ -104,13 +106,13 @@ With $k = \qty{0.0013}{mol/(kg bar)}$ the water holds
 $$ b = k\,p_\mathrm{B} = \qty{2.67e-4}{mol/kg}, $$
 and with $M = \qty{32.00}{g/mol}$ this is $b\,M = \qty{8.6}{mg/kg}$.
 
-*Compare.* The formula of the Geological Survey of the United States, which rests on many measurements, gives 8.26 mg/L at 25 °C and 12.77 mg/L at 5 °C [@usgs2011]. We are 4 % too high, about as far as the values in the table of NIST are from each other.
+*Compare.* The formula of the Geological Survey of the United States, which rests on many measurements, gives 8.26 mg/L at 25 °C and 12.77 mg/L at 5 °C [@usgs2011]. A litre of water at 25 °C weighs 0.997 kg, so ours is 8.5 mg/L. We are 3 % too high, less than the values in the table of NIST are from each other.
 :::
 
-A river in summer can hold only two thirds of the oxygen that it can hold in winter (@fig:mix-fish-in-warm-water).
+@fig:mix-fish-in-warm-water draws this formula from 0 to 35 °C.
 
 ::: figure fig:mix-fish-in-warm-water {fig=p3-10-fish-in-warm-water width=1}
-The most oxygen that fresh water holds under air at 1 atm, from the formula of [@usgs2011]. A real river can have less, because living things use oxygen, or for some hours more, because plants make it in the light.
+The most oxygen that fresh water holds under air at 1 atm, from the formula of [@usgs2011]. In summer it is two thirds of the winter value. A real river can have less, because living things use oxygen, or for some hours more, because plants make it in the light.
 :::
 
 ::: misconception mis:mix-warm-holds-more (Warm water holds more gas)
@@ -138,7 +140,7 @@ left, less than one thousandth of a gram. So more than 99.9 % of the gas goes. T
 :::
 
 ::: figure fig:mix-bottle-account {fig=p3-10-bottle-account width=1}
-The account of the bottle. Closed: the same $\mu$ of carbon dioxide above and below the surface. Open: the water is still charged for 3 bar, and the room offers 0.0004 bar.
+The account of the bottle, closed and open. The water is charged for 3 bar, and the room offers 0.0004 bar.
 :::
 
 Why do bubbles come, and why does the gas not leave quietly through the surface? In a bubble inside the water the pressure is at least that of the air, 1 bar. The water is charged for 3 bar. So a bubble of pure carbon dioxide at a little more than 1 bar is a better place for the gas than the water, and the bubble grows. With the cap on, the pressure in a bubble would have to be 3 bar or more, and the bubble gains nothing. A new bubble needs a start, a tiny pocket of gas in a scratch or a fibre. In beer it must have a radius of about 0.7 µm before it can grow [@ligerbelair2021]. This is why the bubbles come in strings from the same points of the wall.
