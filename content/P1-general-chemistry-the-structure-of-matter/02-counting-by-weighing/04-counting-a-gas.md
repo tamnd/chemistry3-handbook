@@ -109,7 +109,7 @@ And how much of it is in you? A quiet breath of an adult is about half a litre. 
 
 ::: example ex:mol-breath (One breath)
 For $V = \qty{0.50}{L}$ the number of molecules is
-$$ N = \frac{V}{V_\mathrm{m}}\,N_\mathrm{A} = \frac{\qty{0.50}{L}}{\qty{24.79}{L/mol}} \times \const[4]{N_A} = 1.2\times10^{22}. $$
+$$ N = \frac{V}{V_\mathrm{m}}\,N_\mathrm{A} = \frac{\qty{0.50}{L}}{\qty{24.79}{L/mol}} \times \const[4]{N_A} = \qty{1.2e22}{}. $$
 In the lungs the air is warmer, so half a litre of it has a few percent less. That changes nothing in what follows.
 :::
 

@@ -1,0 +1,40 @@
+# F1, chapter 10. An arrow of the length 1 and its two shadows: the cosine on the level axis (solid, blue) and the sine on the upright
+# axis (dashed, red-brown). The still picture is figs/F1/f1-10-turning-arrow.py.
+inputs:
+  - key: a
+    label: {en: "Angle of the arrow (°)", vi: "Góc của mũi tên (°)"}
+    min: 0
+    max: 360
+    step: 5
+    start: 60
+readout:
+  - key: level
+    label: {en: "First shadow, on the level axis", vi: "Bóng thứ nhất, trên trục ngang"}
+    unit: ""
+    digits: 3
+  - key: upright
+    label: {en: "Second shadow, on the upright axis", vi: "Bóng thứ hai, trên trục đứng"}
+    unit: ""
+    digits: 3
+say:
+  pair:
+    en: "At {twin}° the first shadow is the same. Only the second one tells the two arrows apart."
+    vi: "Ở {twin}° bóng thứ nhất vẫn như vậy. Chỉ bóng thứ hai phân biệt được hai mũi tên."
+  zero:
+    en: "The first shadow is nothing, and still the arrow is as long as before. It stands upright."
+    vi: "Bóng thứ nhất bằng không, mà mũi tên vẫn dài như trước. Nó đang đứng thẳng."
+  one:
+    en: "The arrow lies on the level axis. Here the first shadow tells everything."
+    vi: "Mũi tên nằm trên trục ngang. Ở đây bóng thứ nhất đã cho biết tất cả."
+# By hand: cos 60 = 1/2 and sin 60 = sqrt(3)/2 = 0.8660254038. At 225 degrees both are -1/sqrt(2) = -0.7071067812.
+checks:
+  - in: {a: 60}
+    out: {level: 0.5, upright: 0.8660254038, twin: 300, say: pair}
+  - in: {a: 225}
+    out: {level: -0.7071067812, upright: -0.7071067812, twin: 135, say: pair}
+  - in: {a: 90}
+    out: {level: 0, upright: 1, say: zero}
+  - in: {a: 180}
+    out: {level: -1, upright: 0, say: one}
+  - in: {a: 360}
+    out: {level: 1, upright: 0, say: one}

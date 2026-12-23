@@ -42,7 +42,7 @@ $$ \left(\frac{\partial Q}{\partial B}\right)_A = -2\sum_i x_i\,(y_i - A - Bx_i)
 $$ \begin{aligned} N A + B\sum_i x_i &= \sum_i y_i, \\ A\sum_i x_i + B\sum_i x_i^2 &= \sum_i x_i y_i. \end{aligned} $$ {#eq:var-normal}
 :::
 
-The first condition says that the distances of the points from the line add up to zero. The second says the same after each distance has been multiplied by its $x$, as in @fig:var-balance. Squares have gone in, and two equations of the simplest kind have come out. This is one good reason to square the distances. With fourth powers you would get cubes, and no pencil finds the line then.
+The first condition says that the distances of the points from the line add up to zero. The second says the same after each distance has been multiplied by its $x$, as in @fig:var-balance. Squares have gone in, and two equations of the simplest kind have come out. This is one good reason to square the distances. With fourth powers you would get cubes, and the two equations would be much harder to solve.
 
 ::: figure fig:var-balance {fig=f1-06-balance width=1}
 The two conditions for the clock. Left: how far each point lies above or below the best line. Right: the same numbers, each multiplied by its $x$. In both graphs the bars add up to zero. Data: [@kerr2019, Table 1], rounded.
@@ -101,6 +101,8 @@ Complete the square with $h$:
 $$ a h^2 + 2b\,hk + c k^2 = a\left(h + \frac{b}{a}k\right)^2 + \frac{ac - b^2}{a}\,k^2. $$
 If $ac > b^2$, both parts are positive or zero, and they are zero together only for $h = k = 0$. So every step goes up. If $ac < b^2$, the step $k = 0$ goes up, but on the way $h = -bk/a$ the first part is zero and the second is negative. This way goes down.
 :::
+
+If $a < 0$, turn the surface upside down. Then $ac > b^2$ gives the top of a hill, and $ac < b^2$ is a pass again. If $ac = b^2$, these three numbers do not decide, and you have to look at the surface itself.
 
 For the sum of squares over $A$ and $B$, step 1 gives $a = 2N = 10$. The others are $c = 2 \times 51999 = 103998$ and $b = 2 \times 459 = 918$. So $ac = 1.040 \times 10^6$ and $b^2 = 0.843 \times 10^6$. It is a bowl, but $b^2$ is not much smaller, and this is the narrow valley. With $C$ in place of $A$ the mixed number is zero.
 
