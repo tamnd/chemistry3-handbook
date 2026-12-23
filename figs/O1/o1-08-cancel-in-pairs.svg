@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure o1-08-cancel-in-pairs from figs/O1/o1-08-cancel-in-pairs.py, function cancel; fig:sub-cancel -->
-<metadata id="m3-figure">{"name": "o1-08-cancel-in-pairs", "source": "figs/O1/o1-08-cancel-in-pairs.py", "function": "cancel", "labels": ["fig:sub-cancel"], "sha256": "7c40e70119b58dd330ca3c484517309d296a3da2a465b09de96b9dfd0ffba144", "kind": "drawing", "alt": "Two rows of ten balls. In the upper row all ten have an arrow to the right: 10 units. In the lower row one ball has an arrow to the left. It stands beside a ball with an arrow to the right, a bracket joins the two, and they count 0. The eight others count 8 units."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-cancel-in-pairs", "source": "figs/O1/o1-08-cancel-in-pairs.py", "function": "cancel", "labels": ["fig:sub-cancel"], "sha256": "e23662158ddf2c9b1517a9597ece41e6a79a36c1c5f9d2ab3424dc3142d80f95", "kind": "drawing", "alt": "Two rows of ten balls. In the upper row all ten have an arrow to the right: 10 units. In the lower row one ball has an arrow to the left. It stands beside a ball with an arrow to the right, a bracket joins the two, and they count 0. The eight others count 8 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

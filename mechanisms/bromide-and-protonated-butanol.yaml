@@ -1,0 +1,11 @@
+# The first helper with a primary alcohol: the OH has taken a proton, bromide comes from behind, and water leaves in the same step.
+id: bromide-and-protonated-butanol
+name: bromide pushes water out of protonated butan-1-ol
+states:
+  - smiles: "[Br-:1].[CH2:2]([CH2:3][CH2:4][CH3:5])[O+:6]([H:7])[H:8]"
+    xy: {1: [0, 0], 2: [2.1, 0], 3: [1.6, 0.866], 4: [2.1, 1.732], 5: [3.1, 1.732], 6: [3.2, 0], 7: [3.7, 0.866], 8: [3.7, -0.866]}
+    arrows:
+      - {from: 1, to: 1-2}
+      - {from: 2-6, to: 6}
+  - smiles: "[Br:1][CH2:2][CH2:3][CH2:4][CH3:5].[O:6]([H:7])[H:8]"
+    xy: {1: [0, 0], 2: [1.1, 0], 3: [1.6, 0.866], 4: [2.6, 0.866], 5: [3.1, 1.732], 6: [3.4, -0.3], 7: [3.9, 0.566], 8: [3.9, -1.166]}
