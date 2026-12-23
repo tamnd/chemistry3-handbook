@@ -1,0 +1,15 @@
+key: plummer1982
+type: article
+authors: [L. Niel Plummer, Eurybiades Busenberg]
+title: "The solubilities of calcite, aragonite and vaterite in CO2-H2O solutions between 0 and 90 °C, and an evaluation of the aqueous model for the system CaCO3-CO2-H2O"
+journal: Geochimica et Cosmochimica Acta
+volume: 46
+number: 6
+pages: "1011-1040"
+year: 1982
+doi: 10.1016/0016-7037(82)90056-4
+accessed: 2026-12-24
+open: false
+note: "We read only the abstract. It has formulas for the constants against the temperature."
+uses:
+  F5/09: "The constant of the pair of calcium and hydrogencarbonate."
