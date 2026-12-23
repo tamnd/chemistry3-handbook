@@ -1,1 +1,1 @@
-- Changed: the first aid line for an eye in seven home labs (F1 Chapter 13, P1 Chapter 14, P2 Chapters 8, 9, 10 and 13, S14 Chapter 9) now begins with the water. Contact lenses come after it. The Vietnamese pages of P2 say the same.
+- Changed: the first aid line for an eye in eight home labs (F1 Chapter 13, P1 Chapter 14, P2 Chapters 8, 9, 10 and 13, P3 Chapter 7, S14 Chapter 9) now begins with the water. Contact lenses come after it. The Vietnamese pages of P2 say the same.
