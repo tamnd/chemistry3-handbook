@@ -1,0 +1,12 @@
+# Two drawings of one ion: the pair of oxygen moves in, and the pair of the second line goes to the far carbon atom.
+id: ethenolate-two-drawings
+name: two drawings of the ethenolate ion
+states:
+  - smiles: "[O-:1][CH:2]=[CH2:3]"
+    xy: {1: [-0.866, 0.5], 2: [0, 0], 3: [0.866, 0.5]}
+    arrows:
+      - {from: 1, to: 1-2}
+      - {from: 2-3, to: 3}
+    then: "<->"
+  - smiles: "[O:1]=[CH:2][CH2-:3]"
+    xy: {1: [-0.866, 0.5], 2: [0, 0], 3: [0.866, 0.5]}
