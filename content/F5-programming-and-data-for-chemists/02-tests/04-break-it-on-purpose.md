@@ -67,7 +67,7 @@ Do not carry the number 16 of 24 away with you, either. We chose the 24 changes.
 ::: misconception mis:tst-all-passed (All tests passed, so there is no mistake)
 *The idea:* the program has a hundred tests, and all are green. So it is free of mistakes. And two hundred tests would be twice as good.
 
-*What is true:* tests show the mistakes that they can see (@law:tst-green-is-weak). A hundred tests of one kind are one test, asked a hundred times (@fig:tst-more). Ask which mistakes your tests have caught, planted or not. If the answer is "none so far", press the button.
+*What is true:* tests show the mistakes that they can see (@law:tst-green-is-weak). A hundred tests of one kind are one test, asked a hundred times (@fig:tst-more). In @sec:tst-worth ten such tests caught no more than one test did. Ask which mistakes your tests have caught, planted or not. If the answer is "none so far", press the button.
 
 We looked for a study that counts how many people hold this idea, and we found none.
 :::

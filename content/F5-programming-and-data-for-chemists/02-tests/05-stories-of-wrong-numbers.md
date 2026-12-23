@@ -67,7 +67,7 @@ And in both stories somebody had looked at the numbers. Looking is good, and it 
 
 *What is true:* people make mistakes in a few of every hundred cells, also people who are careful. Raymond Panko collected the experiments. In 14 of them, with 967 people, 3.9 percent of the cells were wrong. Of 85 spreadsheets that were in use somewhere and were gone through, 94 percent had a mistake. A person who searched a sheet for mistakes found 63 percent of them, and a team of three 83 percent [@panko2016]. And those who made the sheets were too sure of them.
 
-A spreadsheet is a program. Give it an input whose answer you know. (You have met the brother of this idea, "it runs, so it is right", as @mis:hlo-it-runs.)
+A spreadsheet is a program. Give it an input whose answer you know, as in @sec:tst-limit. (You have met the brother of this idea, "it runs, so it is right", as @mis:hlo-it-runs.)
 :::
 
 ::: figure fig:tst-it-runs {fig=f5-02-error-it-runs width=1}
