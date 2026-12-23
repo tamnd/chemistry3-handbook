@@ -9,7 +9,7 @@ The way of the chapter. Start at the top.
 :::
 
 - *The first law allows too much.* Energy may be all there, and still the event never happens.
-- *One law in two sentences.* No process does nothing else than bring heat from cold to warm (Clausius). No engine in rounds does nothing else than turn the heat of one bath into work (Kelvin). If one falls, the other falls.
+- *One law in two sentences.* Heat never goes from cold to warm as the only result (Clausius). No engine in rounds turns the heat of one bath into work as its only result (Kelvin). If one falls, the other falls.
 - *The slowest path* is balanced at each moment, so it can turn round. It gives the most work on the way out and costs the least on the way in. No real event runs on it, and you may compute along it.
 - *Two temperatures set the limit of every engine*: the share is at most $1 - T_\mathrm{c}/T_\mathrm{h}$, whatever is inside.
 - *Heat over temperature comes back to zero* on a reversible round. So there is a function of state, the entropy, with $\Delta S = \int \mathrm{d}q_\mathrm{rev}/T$.

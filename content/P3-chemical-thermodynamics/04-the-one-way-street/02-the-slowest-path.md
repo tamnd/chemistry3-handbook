@@ -23,10 +23,6 @@ $$ \frac{(p_1-p_2)(V_2-V_1)}{N} = \frac{\qty{1240}{J}}{N}. $$ {#eq:one-gap}
 @fig:one-steps-get-finer has the numbers. Both sums run to the same limit, one from below and one from above. The limit is the area under the curve of the gas (Chapter 2),
 $$ RT\ln\frac{V_2}{V_1} = \const[4]{R}\times\qty{298.15}{K}\times\ln 2 = \qty{1718}{J/mol}. $$
 
-::: figure fig:one-steps-get-finer {fig=p3-04-steps-get-finer width=1 interactive=steps-get-finer}
-Work out and work in for one mole at 25 °C between 2 bar and 1 bar. (a) Four steps: the light rectangles are the work out, and the dark rims on top are what the way back costs more. (b) The two sums against the number of steps. The gap is 1240 J divided by the number.
-:::
-
 With a thousand steps the gas gives 1717.7 J, and the way back costs 1718.9 J. Nobody has that much patience, and it does not matter. What counts is that there is a limit, and that both ways have the same one.
 
 ::: definition def:one-reversible-path (Reversible path) {lean="none: a definition in words"}
@@ -34,6 +30,10 @@ A path is reversible when the system is balanced at each moment, up to a differe
 :::
 
 A reversible path is a limit, as a circle is the limit of polygons with more and more sides. No real event runs on it. But you can compute along it, because at each moment the gas has *one* pressure and *one* temperature. In the jump of the piston it has neither: the gas under the piston is thinner than at the bottom, and for a moment no gauge would know what to show.
+
+::: figure fig:one-steps-get-finer {fig=p3-04-steps-get-finer width=1 interactive=steps-get-finer}
+Work out and work in for one mole at 25 °C between 2 bar and 1 bar. (a) Four steps: the light rectangles are the work out, and the dark rims on top are what the way back costs more. (b) The two sums against the number of steps. The gap is 1240 J divided by the number.
+:::
 
 The word is older than this use of it and has other meanings. In volume S4 a reversible change of a substance is one that can be undone somehow, such as melting. Here the word is stricter. Ice that melts in a warm hand can be frozen again, but not on a path that leaves no trace.
 
@@ -46,11 +46,11 @@ $$ \frac{\qty{1000}{J}}{\qty{293.15}{K}}-\frac{\qty{1000}{J}}{\qty{313.15}{K}} =
 
 With a gap of 2 K the total is 0.0231 J/K, and with 0.2 K it is 0.00233 J/K. A gap that is ten times smaller makes about ten times less entropy. It also makes the heat ten times slower, because through the same wall the flow of heat is nearly in proportion to the gap. @fig:one-nearly-balanced has both. So there are two prices, one in entropy and one in time, and you can choose which one you pay.
 
+For a reversible path the gap has to be as small as you like, and the time has no end. This is why nobody has a perfect engine, and why a perfect engine would be useless: it would do its work, and never be ready.
+
 ::: figure fig:one-nearly-balanced {fig=p3-04-nearly-balanced width=1}
 1000 J of heat go into a room at 20 °C. Each step to the right makes the gap ten times smaller. The new entropy gets ten times smaller, and the time ten times longer. The time is given as a multiple of the time at 20 K.
 :::
-
-For a reversible path the gap has to be as small as you like, and the time has no end. This is why nobody has a perfect engine, and why a perfect engine would be useless: it would do its work, and never be ready.
 
 ## How far from the slowest path? {#sec:one-scale}
 
@@ -78,5 +78,5 @@ Between the ends lie all things that happen. You can say of each how far it is f
 :::
 
 ::: figure fig:one-check-can-it-turn {fig=p3-04-check-can-it-turn width=1}
-Five changes for the check above. The last column is for your answer.
+Five changes for the check above. The boxes are for your answer.
 :::

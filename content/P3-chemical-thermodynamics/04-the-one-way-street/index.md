@@ -3,7 +3,7 @@ title: The One-Way Street
 ---
 
 ::: figure fig:one-opening-two-films {fig=p3-04-opening-two-films width=1}
-One glass on a table, photographed again and again for 50 minutes. Read each row from left to right. One row shows the pictures in the order in which they were taken, and the other shows the same pictures in the opposite order. Photographs: Moussa, public domain.
+One glass on a table: five pictures from a series of 50 minutes. Read each row from left to right. One row shows the pictures in the order in which they were taken, and the other shows the same pictures in the opposite order. Photographs: Moussa, public domain.
 :::
 
 Look at the two rows of @fig:one-opening-two-films. You need less than a second to say which row is true. Nobody told you the temperature of the room, and nobody gave you a formula. You have seen many glasses with ice, and never one in which the ice grew back.

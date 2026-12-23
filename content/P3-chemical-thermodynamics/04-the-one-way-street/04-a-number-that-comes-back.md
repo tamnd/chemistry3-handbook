@@ -10,11 +10,11 @@ $$ \frac{q_\mathrm{h}}{T_\mathrm{h}} + \frac{q_\mathrm{c}}{T_\mathrm{c}} = 0. $$
 
 In numbers, $2882/500 = 5.76$ and $1729/300 = 5.76$. Heat divided by the temperature at which it crosses comes in with stroke 1 and goes out with stroke 3, and nothing is left behind. @fig:one-sum-of-q-over-t has the table.
 
+You know this behaviour. The volume does it, the pressure does it, the energy does it: after a round trip all of them are back, because they belong to the state and not to the way. If $q/T$ adds up to zero on *every* reversible round, there is a quantity of state behind it.
+
 ::: figure fig:one-sum-of-q-over-t {fig=p3-04-sum-of-q-over-t width=1}
 The four strokes in three columns. The heats do not add up to zero, and the works do not either. Heat over temperature does.
 :::
-
-You know this behaviour. The volume does it, the pressure does it, the energy does it: after a round trip all of them are back, because they belong to the state and not to the way. If $q/T$ adds up to zero on *every* reversible round, there is a quantity of state behind it.
 
 ::: derivation der:one-entropy-is-a-state-function (There is a function S) {lean="none: it rests on the second law; the last step is the test of an exact differential"}
 **Any round is many small Carnot rounds.** Draw a reversible round of some substance in the plane of $p$ and $V$, and lay a net of isotherms and adiabats over it, as in @fig:one-round-trip-in-squares. Each mesh of the net is a small Carnot round, and @eq:one-sum-zero holds for it, whatever the substance is (@sec:one-no-better).
@@ -27,11 +27,11 @@ The circle on the integral means "once round", and the index says that the path 
 $$ \Delta S = \int_1^2 \frac{\mathrm{d}q_\mathrm{rev}}{T}, \qquad \mathrm{d}S = \frac{\mathrm{d}q_\mathrm{rev}}{T}. $$ {#eq:one-entropy}
 :::
 
+This $S$ is the entropy that you know. In volume P2 a count of ways gave $\Delta S = q/T$ for a little heat, and here two sentences about machines give the same formula. Clausius found it on the way of the machines and gave it its name in 1865 [@clausius1867, p. 357]. The count came later, and @sec:one-double-the-room lets the two ways meet.
+
 ::: figure fig:one-round-trip-in-squares {fig=p3-04-round-trip-in-squares width=1}
 A round trip on a net of isotherms and adiabats. Each mesh is a small Carnot round. On each line inside, two neighbours run against each other and cancel. The edge is left.
 :::
-
-This $S$ is the entropy that you know. In volume P2 a count of ways gave $\Delta S = q/T$ for a little heat, and here two sentences about machines give the same formula. Clausius found it on the way of the machines and gave it its name in 1865 [@clausius1867, p. 357]. The count came later, and @sec:one-double-the-room lets the two ways meet.
 
 There is a second way to see it, and it takes three lines. For an ideal gas a small reversible step takes in $\mathrm{d}q = C_V\,\mathrm{d}T + p\,\mathrm{d}V$. Volume F1 has a test for such small steps (@eq:var-exact-test), and $\mathrm{d}q$ fails it. Now divide by $T$ and put in $p = nRT/V$:
 
@@ -65,11 +65,11 @@ Then the pressure goes up at 200 °C. The area under the curve of $p$ against $V
 **Compare.** The heats are $2139 - 2794 = \qty{-655}{J}$ on one path and $2205 - 2502 = \qty{-297}{J}$ on the other. They differ by more than a factor of 2. The entropies are the same.
 :::
 
+What does this test show? The table is made from one equation that was fitted to the measurements of many laboratories. The people who made the equation knew the second law, so the table obeys it, as it must. The test on nature lies deeper: one equation that obeys the law fits volumes and heats that were measured in different ways and in different places. In the data lab you make this test with your own steps.
+
 ::: figure fig:one-steam-in-numbers {fig=p3-04-steam-in-numbers width=1}
 The example as an account. The last line is what the steam table itself prints for the entropy, 135.26 minus 136.33 J/(mol K).
 :::
-
-What does this test show? The table is made from one equation that was fitted to the measurements of many laboratories. The people who made the equation knew the second law, so the table obeys it, as it must. The test on nature lies deeper: one equation that obeys the law fits volumes and heats that were measured in different ways and in different places. In the data lab you make this test with your own steps.
 
 ## Heat as an area {#sec:one-ts-area}
 

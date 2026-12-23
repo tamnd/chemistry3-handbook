@@ -14,10 +14,6 @@ Say your guess before you start. After one hour the water at the bottom and the 
 
 You need warm water from the tap, cold water, a handful of ice cubes, a pocket scale that can carry 300 g, and a kitchen thermometer that shows 0.1 °C. Lay out a jug, a spoon, a clock and safety glasses for two. For the mixing take two large paper cups, one inside the other, which hold at least 300 mL. The cold water gets a third paper cup. The lab takes an hour and a half, and most of it is waiting. @fig:one-lab-mix-and-count shows the cups.
 
-::: figure fig:one-lab-mix-and-count {fig=p3-04-lab-mix-and-count width=1}
-The lab in three pictures. The cold water comes to the warm water, one stir makes them one, and then nobody touches the cup except with the thermometer.
-:::
-
 ::: safety
 
 - **Warm water, not hot:** 50 °C and never more. An adult takes it from the tap, reads the thermometer and pours. Water from a kettle has no place in this lab.
@@ -38,6 +34,10 @@ The lab in three pictures. The cold water comes to the warm water, one stir make
 4. Read both temperatures, first the cold one, and write them down.
 5. Pour the cold water into the warm water at once. Stir ten times, wait half a minute and read the temperature. Start the clock.
 6. Do not stir again. Every 15 minutes, for an hour, read the temperature near the bottom of the cup and just under the surface. Write down the temperature of the room too.
+
+::: figure fig:one-lab-mix-and-count {fig=p3-04-lab-mix-and-count width=1}
+The lab in three pictures. The cold water comes to the warm water, one stir makes them one, and then nobody touches the cup except with the thermometer.
+:::
 
 | Time | Bottom, °C | Top, °C | Room, °C |
 | ------------------ | ------------ | ------------ | ------------ |
@@ -76,7 +76,7 @@ Your end will be lower, because the cup and the air take some heat. This has a s
 
 One degree less at the end, and the sum for the water has nearly vanished. Did the law nearly fail? No, the border was too small. The heat that is missing is in the cup and in the air, and they gained entropy with it. With them, the sum is always about 3 J/K. If your sum is smaller than 2.95, find the missing heat first: 836 J/K times what is missing to the mean of your two temperatures.
 
-**The hour.** If the water wanted to part, the bottom and the top would drift away from each other. Look at your two columns. Warm water is lighter than cold water, and the surface touches the air, so a difference of a few tenths is possible. It comes from the room, and it does not grow to 50 °C.
+**The hour.** If the water did part, the bottom and the top would drift away from each other. Look at your two columns. Warm water is lighter than cold water, and the surface touches the air, so a difference of a few tenths is possible. It comes from the room, and it does not grow to 50 °C.
 
 How long would you have to wait? An hour is no proof, and a year would not be one. But the sum of @ex:why-coffee-odds in volume P2 can be done with your 2.95 J/K. The chance is a decimal number that begins with about $10^{23}$ zeros.
 

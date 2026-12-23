@@ -36,13 +36,13 @@ Is it always so? @fig:one-coffee-and-room has eight cups. A cup of iced coffee s
 
 ## Ice in warm water {#sec:one-ice}
 
-50 g of ice of 0 °C fall into 200 g of water of 40 °C, as in the kitchen lab of Chapter 3. Melting takes in 333.6 J for each gram, in all 16.68 kJ, and both parts end at 16.0 °C. No room takes part, if the cup is good.
+50 g of ice of 0 °C fall into 200 g of water of 40 °C, as in the kitchen lab of Chapter 3. Melting takes in 333.6 J for each gram, in all 16.68 kJ, and both parts end at 289.188 K, or 16.0 °C. No room takes part, if the cup is good.
 
 The ice melts at 273.15 K, and its water then warms by 16.0 K:
-$$ \frac{\qty{16680}{J}}{\qty{273.15}{K}} + \qty{209}{J/K}\times\ln\frac{\qty{289.19}{K}}{\qty{273.15}{K}} = 61.07 + 11.93 = \qty{+73.0}{J/K}. $$
+$$ \frac{\qty{16680}{J}}{\qty{273.15}{K}} + \qty{209}{J/K}\times\ln\frac{\qty{289.188}{K}}{\qty{273.15}{K}} = 61.07 + 11.92 = \qty{+72.99}{J/K}. $$
 The warm water cools:
-$$ \qty{836}{J/K}\times\ln\frac{\qty{289.19}{K}}{\qty{313.15}{K}} = \qty{-66.5}{J/K}. $$
-Together that is +6.5 J/K. @fig:one-ice-in-water shows the three pieces on one scale.
+$$ \qty{836}{J/K}\times\ln\frac{\qty{289.188}{K}}{\qty{313.15}{K}} = \qty{-66.55}{J/K}. $$
+Together that is +6.44 J/K. @fig:one-ice-in-water shows the three pieces on one scale.
 
 ::: figure fig:one-ice-in-water {fig=p3-04-ice-in-water width=1}
 50 g of ice in 200 g of water of 40 °C. The large pieces nearly cancel, and what is left is above zero.

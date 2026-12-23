@@ -43,10 +43,6 @@ This makes four strokes, and @fig:one-four-strokes shows them.
 3. It touches the cold bath and is pressed slowly from $V_3$ to $V_4$. It gives heat away.
 4. In the sleeve it is pressed on from $V_4$ to $V_1$ and gets warm again, up to $T_\mathrm{h}$.
 
-::: figure fig:one-four-strokes {fig=p3-04-four-strokes width=1}
-The four strokes of the round, with the state at the end of each. One mole of a gas with $C_{V,\mathrm{m}} = \frac52 R$, as in nitrogen, between 500 K and 300 K.
-:::
-
 ::: derivation der:one-carnot (The largest share) {lean="none: two logarithms and a ratio"}
 Take $n$ moles of an ideal gas. In strokes 1 and 3 its temperature stays the same, so its energy stays the same too, and the heat is the work that it does (Chapter 2):
 $$ q_\mathrm{h} = nRT_\mathrm{h}\ln\frac{V_2}{V_1}, \qquad q_\mathrm{c} = nRT_\mathrm{c}\ln\frac{V_4}{V_3}. $$
@@ -58,13 +54,13 @@ With @eq:one-share the share is
 $$ \eta_\mathrm{max} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}}. $$ {#eq:one-carnot}
 :::
 
+::: figure fig:one-four-strokes {fig=p3-04-four-strokes width=1}
+The four strokes of the round, with the state at the end of each. One mole of a gas with $C_{V,\mathrm{m}} = \frac52 R$, as in nitrogen, between 500 K and 300 K.
+:::
+
 The amount of gas is gone, and so are the volumes and the heat capacity. Only two temperatures are left, in kelvin.
 
 @fig:one-carnot-square has a round in numbers. One mole takes $\const[4]{R}\times\qty{500}{K}\times\ln 2 = \qty{2882}{J}$ from the bath at 500 K, gives 1729 J to the bath at 300 K, and does 1153 J of work. That is 40 % of the heat, and $1 - 300/500$ is 40 % too. In the second plane, with $S$ in place of the pressure, the same round is a plain rectangle. @sec:one-round-trip says what this $S$ is.
-
-::: figure fig:one-carnot-square {fig=p3-04-carnot-square width=1 interactive=carnot-square}
-The same round in two planes. (a) Pressure against volume: the area inside is the work of a round, 1153 J. (b) Temperature against entropy: the round is a rectangle, and the area inside is the same 1153 J.
-:::
 
 ::: example ex:one-largest-share (Two steam engines)
 An old steam engine works with steam of 100 °C and cooling water of 20 °C. At best
@@ -74,15 +70,19 @@ $$ \eta_\mathrm{max} = 1 - \frac{\qty{303.15}{K}}{\qty{823.15}{K}} = 0.632. $$
 Do not put in degrees Celsius. $1 - 20/100$ would promise 80 %. And with ice water as the cold bath $1 - 0/100$ would promise everything, which the sentence of Kelvin forbids.
 :::
 
-@fig:one-share-of-work has the largest share for each temperature of the hot bath. The curve starts at zero, because without a gap there is no work, and it never reaches 1. It also says what makes a station better: hotter steam, not more of it.
-
-::: figure fig:one-share-of-work {fig=p3-04-share-of-work width=0.85 interactive=share-of-work}
-The largest share of heat that can become work, for a cold bath of 20 °C. The two points are the engines of the example. The second has a river of 30 °C, so it lies a little below the curve.
+::: figure fig:one-carnot-square {fig=p3-04-carnot-square width=1 interactive=carnot-square}
+The same round in two planes. (a) Pressure against volume: the area inside is the work of a round, 1153 J. (b) Temperature against entropy: the round is a rectangle, and the area inside is the same 1153 J.
 :::
+
+@fig:one-share-of-work has the largest share for each temperature of the hot bath. The curve starts at zero, because without a gap there is no work, and it never reaches 1. It also says what makes a station better: hotter steam, not more of it.
 
 ## Why no engine is better {#sec:one-no-better}
 
 We found the share for one round with one gas. Perhaps steam or a clever round does better? Suppose that somebody offers an engine that makes 50 J of work from 100 J at 500 K, with the cold bath at 300 K. The share of our round is 40 %.
+
+::: figure fig:one-share-of-work {fig=p3-04-share-of-work width=0.85 interactive=share-of-work}
+The largest share of heat that can become work, for a cold bath of 20 °C. The two points are the engines of the example. The second has a river of 30 °C, so it lies a little below the curve.
+:::
 
 Every step of our round is balanced, so it can run backward. Backward it takes heat from the *cold* bath and brings it to the hot one, and it needs work for that. Let the new engine drive it, as in @fig:one-better-than-carnot. We make our round so large that it needs 40 J of work, and it then gives 100 J to the hot bath and takes 60 J from the cold one. Now add up.
 
@@ -90,23 +90,23 @@ Every step of our round is balanced, so it can run backward. Backward it takes h
 - The new engine sends 50 J to the cold bath, and our round takes 60 J out of it. The cold bath loses 10 J.
 - The new engine does 50 J of work, and our round needs 40 J. So 10 J of work are left over.
 
-::: figure fig:one-better-than-carnot {fig=p3-04-better-than-carnot width=1}
-An engine with a share of 50 %, if there were one, drives the best round backward. The hot bath ends as it began. Together the two take 10 J from the cold bath and turn all of it into work. This is the ship.
-:::
-
 Heat from one bath became work, and nothing else happened. The sentence of Kelvin forbids it, so the offer is false. The numbers 50 and 40 do not matter: any share above that of our round leads to the same end. So no engine between two baths has a larger share than @eq:one-carnot, and all engines with a reversible round have the same one, with a gas or steam or alcohol inside. This was the answer to Carnot's second question. In his words, the motive power of heat "is independent of the agents employed to realize it" [@carnot1824, p. 68].
 
 There is more in it than an answer for builders. If the ratio of the two heats is the same for every substance, it is a property of the two temperatures and of nothing else. So @eq:one-heat-ratio can serve as a thermometer that needs no substance. The kelvin rests on this, and the gas thermometer of Chapter 1 agrees with it, because the round above ran with a gas.
+
+::: figure fig:one-better-than-carnot {fig=p3-04-better-than-carnot width=1}
+An engine with a share of 50 %, if there were one, drives the best round backward. The hot bath ends as it began. Together the two take 10 J from the cold bath and turn all of it into work. This is the ship.
+:::
 
 ## Real power stations {#sec:one-real-stations}
 
 How near do people come? @fig:one-real-power-stations has eight stations [@esposito2010]. The best of them turns 40 % of the heat into work, and its limit is 60 %. Most of them reach between 55 and 71 % of what the law allows. Only Calder Hall stays far below, with 39 %.
 
+This is the answer to the question from the start of the chapter. A river that takes 64 % of the heat of a station is not a sign of bad work. With steam of 581 K and a cold side of 288 K, at least half of the heat has to go to the cold side by law. A station has to deliver its work today, and so it cannot take the slowest path.
+
 ::: figure fig:one-real-power-stations {fig=p3-04-real-power-stations width=1}
 The share of heat that became work in eight power stations, and the largest share between their two temperatures. The numbers are observed values that Esposito and others collected.
 :::
-
-This is the answer to the question from the start of the chapter. A river that takes 64 % of the heat of a station is not a sign of bad work. With steam of 581 K and a cold side of 288 K, at least half of the heat has to go to the cold side by law. A station has to deliver its work today, and so it cannot take the slowest path.
 
 ## The engine that runs backward {#sec:one-heat-pump}
 

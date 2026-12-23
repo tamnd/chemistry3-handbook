@@ -57,12 +57,12 @@ For @exr:one-steel-in-oil. The steel runs down its curve from 1073 K to 313 K, a
 Three inventors offer engines for baths of 500 K and 300 K. @fig:one-problem-three-engines has what they promise for one round. One engine breaks the first law, one breaks the second, and one is fine. Judge each offer, and say what you would ask the inventor of the good one.
 :::
 
-::: figure fig:one-problem-three-engines {fig=p3-04-problem-three-engines width=1}
-Three offers for @exr:one-three-engines, in joules for one round.
-:::
-
 ::: exercise exr:one-warm-river {level=2 kind=estimation}
 A power station gives 1000 MW of electric power, and its share is 36 %. All its waste heat goes into a river that carries 100 m³ of water each second. By how much does the river get warmer? The law allows 50 % for this station. How much warmer would the river get then?
+:::
+
+::: figure fig:one-problem-three-engines {fig=p3-04-problem-three-engines width=1}
+Three offers for @exr:one-three-engines, in joules for one round.
 :::
 
 ::: exercise exr:one-steam-other-end {level=2 kind=data}

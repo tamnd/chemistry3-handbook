@@ -32,25 +32,25 @@ One cubic metre of water that cools by 1 K gives 4.18 million joules. A ship tha
 The law that forbids the ship was found twice within a year. Clausius published it in May 1850, and Thomson came to it from another side at the beginning of 1851 [@thomson1882, p. 181]. Each of them has his own sentence.
 
 ::: law law:one-second-law-in-words (The second law in words) {evidence=lab:one-ice-and-water lean="none: a law of nature"}
-**Clausius.** No process does nothing else than bring heat from a colder body to a warmer one.
+**Clausius.** No process has this as its only result: heat goes from a colder body to a warmer one.
 
-**Kelvin.** No engine that works in rounds does nothing else than take heat from one bath and turn it into work.
+**Kelvin.** No engine that works in rounds has this as its only result: it takes heat from one bath and turns all of it into work.
 :::
 
 The words are ours. Rudolf Clausius wrote that heat "can never pass from a colder to a warmer body without some other change, connected therewith, occurring at the same time" [@clausius1867, p. 117]. Thomson said it with the coldest thing around: from a body that is colder than all others nobody gets work by cooling it further. In a footnote he said why he was so strict. Without this rule a machine could get work "by cooling the sea or earth" until all the warmth of the world was lost [@thomson1882, p. 179].
 
 @fig:one-clausius-and-kelvin draws the two forbidden machines. Beside each you see what makes the difference between forbidden and usual.
 
-::: figure fig:one-clausius-and-kelvin {fig=p3-04-clausius-and-kelvin width=1}
-(a) Forbidden: heat goes from cold to warm, and nothing else happens. (b) A fridge: the same heat goes the same way, but work enters. (c) Forbidden: heat becomes work with one bath only. (d) An engine: a part of the heat goes on to a colder bath.
-:::
-
 Small words carry the weight in both sentences.
 
-- *Nothing else.* A fridge brings heat from the cold food to the warm kitchen all day. But it has a plug. Work enters, and this is the "something else".
+- *Only result.* A fridge brings heat from the cold food to the warm kitchen all day. But it has a plug. Work enters, so the heat is not the only result.
 - *In rounds.* A gas that stands in a warm bath and pushes a piston turns heat from the bath into work, every joule of it (Chapter 2). But it does this once. At the end the gas is large, and the machine is not where it was. To push again, somebody has to squeeze the gas first.
 
 Now the words "by itself" get a clear meaning for the whole volume. A change runs *by itself* when it needs no work from outside. Coffee cools by itself. So does water in a freezer, all the way to ice: the heat goes from the water to the colder air, and no work is needed for that. The work goes into the motor that keeps the air cold. The word says nothing about the time. Books call such a change *spontaneous*, which sounds like a sudden idea, and many of these changes take a thousand years. We use the short words.
+
+::: figure fig:one-clausius-and-kelvin {fig=p3-04-clausius-and-kelvin width=1}
+(a) Forbidden: heat goes from cold to warm, and nothing else happens. (b) A fridge: the same heat goes the same way, but work enters. (c) Forbidden: heat becomes work with one bath only. (d) An engine: a part of the heat goes on to a colder bath.
+:::
 
 ## One sentence forbids the other {#sec:one-same-law}
 
