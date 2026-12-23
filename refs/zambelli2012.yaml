@@ -1,0 +1,12 @@
+key: zambelli2012
+type: chapter
+authors: [Stefano Zambelli]
+title: "Chemical Kinetics, an Historical Introduction"
+booktitle: Chemical Kinetics
+publisher: InTech
+year: 2012
+doi: 10.5772/37081
+open: true
+note: "A history of kinetics from Wenzel to the lasers, free to read. We read the page on the theory of radiation."
+uses:
+  P4/09: "The theory of radiation was discussed for nearly ten years, page 20."
