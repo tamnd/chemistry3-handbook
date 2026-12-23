@@ -57,7 +57,7 @@ F16|Research in Chemistry Education|research||340|F13,F14|P2|F17|20
 P1|General Chemistry: The Structure of Matter|undergraduate|1|808|S18|||65,78
 P2|General Chemistry: Reactions and Energy|undergraduate|1|853|P1|N1||65,68,69
 P3|Chemical Thermodynamics|undergraduate|2|772|P2,F1|N2|T1|68,69
-P4|Chemical Kinetics|undergraduate|2|724|P2,F1|N4||67
+P4|Chemical Kinetics|undergraduate|2|751|P2,F1|N4||67
 P5|Molecular Spectroscopy|undergraduate|3|440|Q1,F7||E3|73
 P6|Statistical Thermodynamics|undergraduate|3|420|P3,Q1|P1|T2|69
 P7|Electrochemistry|undergraduate|3|420|P3,P4||E1|72
@@ -357,7 +357,7 @@ PAGES_FROM_DRAFTS = {
  "I1": "counted in the draft of the whole volume: 14 chapters 640, front matter 24, back matter with the index 25, solutions 62 (docs/plan/volumes/I1.md, section 2.3).",
  "O1": "counted in the draft of the whole volume: 14 chapters 650, solutions 78, index 2; front and back matter 30 from the plan (docs/plan/volumes/O1.md, section 2.3).",
  "P3": "from drafts of all chapters: 14 chapters 680, solutions 60 from their words, index 2; front and back matter 30 from the plan (docs/plan/volumes/P3.md, section 2.3).",
- "P4": "from the drafts of four chapters with 44 pages each: 15 chapters 628, solutions 64 from their words; front and back matter 30 and index 2 from the plan (docs/plan/volumes/P4.md, section 2.3).",
+ "P4": "counted in the draft of the whole volume: 15 chapters 652, front matter 18, back matter with the index 23, solutions 58 (docs/plan/volumes/P4.md, section 2.3).",
  "S13": "counted in the draft of the whole volume: 12 chapters 438, front matter 16, back matter with the index 22, solutions 38 (docs/plan/volumes/S13.md, section 2.4).",
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
