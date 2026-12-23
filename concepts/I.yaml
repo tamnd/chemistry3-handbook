@@ -187,7 +187,7 @@
   forms:
     en: [coordination complexes]
   home: I2/01-werner-against-jorgensen
-  prerequisites: [ligand]
+  prerequisites: [oxidation-number]
 - id: ligand
   term:
     en: ligand
@@ -195,10 +195,11 @@
   forms:
     en: [ligands]
   home: I2/02-ligands-and-names
-  prerequisites: [lewis-structure]
+  prerequisites: [coordination-complex, lewis-structure]
 - id: crystal-field-splitting
   term:
     en: crystal field splitting
+    vi: sự tách mức trong trường tinh thể
   home: I2/04-the-crystal-field
   prerequisites: [coordination-complex, orbital]
 - id: spectrochemical-series
@@ -223,6 +224,211 @@
     en: [chelate effects]
   home: I2/11-the-chelate-effect
   prerequisites: [stability-constant]
+- id: coordination-number
+  term:
+    en: coordination number
+    vi: số phối trí
+  forms:
+    en: [coordination numbers]
+  home: I2/01-werner-against-jorgensen
+  prerequisites: [coordination-complex]
+- id: inner-sphere
+  term:
+    en: inner sphere
+    vi: cầu nội
+  forms:
+    en: [inner spheres]
+  home: I2/01-werner-against-jorgensen
+  prerequisites: [coordination-complex]
+- id: donor-atom
+  term:
+    en: donor atom
+    vi: nguyên tử cho
+  forms:
+    en: [donor atoms]
+  home: I2/02-ligands-and-names
+  prerequisites: [ligand]
+- id: denticity
+  term:
+    en: denticity
+    vi: dung lượng phối trí
+  home: I2/02-ligands-and-names
+  prerequisites: [donor-atom]
+- id: bridging-ligand
+  term:
+    en: bridging ligand
+    vi: phối tử cầu nối
+  forms:
+    en: [bridging ligands]
+  home: I2/02-ligands-and-names
+  prerequisites: [ligand]
+- id: linkage-isomers
+  term:
+    en: linkage isomers
+    vi: đồng phân liên kết
+  home: I2/03-isomers
+  prerequisites: [donor-atom]
+- id: propeller-chirality
+  term:
+    en: propeller chirality
+  home: I2/03-isomers
+  prerequisites: [denticity, chirality]
+- id: complementary-colour
+  term:
+    en: complementary colour
+    vi: màu phụ nhau
+  forms:
+    en: [complementary colours]
+  home: I2/05-colour
+  prerequisites: [absorbance]
+- id: selection-rule-d-d
+  term:
+    en: selection rule for a d-d band
+  forms:
+    en: [selection rules for d-d bands]
+  home: I2/05-colour
+  prerequisites: [crystal-field-splitting]
+- id: charge-transfer-band
+  term:
+    en: charge-transfer band
+    vi: dải chuyển điện tích
+  forms:
+    en: [charge-transfer bands]
+  home: I2/05-colour
+  prerequisites: [coordination-complex, molecular-orbital]
+- id: pairing-energy
+  term:
+    en: pairing energy
+    vi: năng lượng ghép đôi
+  forms:
+    en: [pairing energies]
+  home: I2/06-high-spin-and-low-spin
+  prerequisites: [electron-spin]
+- id: high-spin
+  term:
+    en: high spin
+    vi: spin cao
+  home: I2/06-high-spin-and-low-spin
+  prerequisites: [crystal-field-splitting, pairing-energy]
+- id: low-spin
+  term:
+    en: low spin
+    vi: spin thấp
+  home: I2/06-high-spin-and-low-spin
+  prerequisites: [crystal-field-splitting, pairing-energy]
+- id: magnetic-susceptibility
+  term:
+    en: magnetic susceptibility
+    vi: độ cảm từ
+  forms:
+    en: [magnetic susceptibilities]
+  home: I2/06-high-spin-and-low-spin
+  prerequisites: [paramagnetism]
+- id: spin-only-moment
+  term:
+    en: spin-only moment
+  forms:
+    en: [spin-only moments]
+  home: I2/06-high-spin-and-low-spin
+  prerequisites: [magnetic-susceptibility, electron-spin]
+- id: spin-crossover
+  term:
+    en: spin crossover
+  home: I2/06-high-spin-and-low-spin
+  prerequisites: [high-spin, low-spin]
+- id: crystal-field-stabilization
+  term:
+    en: crystal field stabilization energy
+    vi: năng lượng bền hoá bởi trường tinh thể
+  forms:
+    en: [crystal field stabilization energies]
+  home: I2/07-the-energy-colour-leaves
+  prerequisites: [crystal-field-splitting]
+- id: spinel
+  term:
+    en: spinel
+    vi: spinel
+  forms:
+    en: [spinels]
+  home: I2/07-the-energy-colour-leaves
+  prerequisites: [coordination-number]
+- id: pi-donor-ligand
+  term:
+    en: π-donor ligand
+  forms:
+    en: [π-donor ligands]
+  home: I2/08-from-charges-to-orbitals
+  prerequisites: [ligand, pi-bond]
+- id: pi-acceptor-ligand
+  term:
+    en: π-acceptor ligand
+  forms:
+    en: [π-acceptor ligands]
+  home: I2/08-from-charges-to-orbitals
+  prerequisites: [ligand, pi-bond]
+- id: ligand-field
+  term:
+    en: ligand field
+    vi: trường phối tử
+  forms:
+    en: [ligand fields]
+  home: I2/08-from-charges-to-orbitals
+  prerequisites: [crystal-field-splitting, molecular-orbital]
+- id: hard-and-soft
+  term:
+    en: hard and soft acids and bases
+    vi: acid và base cứng, mềm
+  home: I2/09-hard-and-soft
+  prerequisites: [donor-atom]
+- id: stepwise-constant
+  term:
+    en: stepwise constant
+    vi: hằng số bền từng nấc
+  forms:
+    en: [stepwise constants]
+  home: I2/10-stability-constants
+  prerequisites: [stability-constant]
+- id: irving-williams-series
+  term:
+    en: Irving-Williams series
+    vi: dãy Irving-Williams
+  home: I2/10-stability-constants
+  prerequisites: [stability-constant]
+- id: macrocyclic-effect
+  term:
+    en: macrocyclic effect
+    vi: hiệu ứng vòng lớn
+  home: I2/11-the-chelate-effect
+  prerequisites: [chelate-effect]
+- id: ligand-exchange
+  term:
+    en: ligand exchange
+    vi: sự trao đổi phối tử
+  home: I2/12-ligands-that-come-and-go
+  prerequisites: [ligand, rate-constant]
+- id: labile-complex
+  term:
+    en: labile complex
+    vi: phức linh động
+  forms:
+    en: [labile complexes]
+  home: I2/12-ligands-that-come-and-go
+  prerequisites: [ligand-exchange]
+- id: inert-complex
+  term:
+    en: inert complex
+    vi: phức trơ
+  forms:
+    en: [inert complexes]
+  home: I2/12-ligands-that-come-and-go
+  prerequisites: [ligand-exchange]
+- id: aquation
+  term:
+    en: aquation
+  forms:
+    en: [aquations]
+  home: I2/12-ligands-that-come-and-go
+  prerequisites: [ligand-exchange]
 
 # I3 Organometallic Chemistry
 - id: eighteen-electron-rule

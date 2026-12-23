@@ -7,7 +7,7 @@ Each chapter begins with a day. A pot is found, a hall is full of chemists, or a
 ## The path through a chapter
 
 - The **opening** tells a story and asks one question.
-- **Predict** asks for your answer before you have read anything. Write it down. A wrong guess on paper is worth more than a right one that you only remember.
+- **Predict** asks for your answer before you read on. Write it down. A wrong guess on paper is worth more than a right one that you only remember.
 - The **sections** come next, each with check questions.
 - **Who else was in the room** has the people whom the short version of the story leaves out. An empty chair stands at the head of the page.
 - The **labs** use paper, numbers of the time, or things from a kitchen.
