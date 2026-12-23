@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure q1-14-one-percent-is-a-bond from figs/Q1/q1-14-one-percent-is-a-bond.py, function one_percent; fig:mis-one-percent-is-a-bond -->
-<metadata id="m3-figure">{"name": "q1-14-one-percent-is-a-bond", "source": "figs/Q1/q1-14-one-percent-is-a-bond.py", "function": "one_percent", "labels": ["fig:mis-one-percent-is-a-bond"], "sha256": "215d5833abccfbc31d914f41a8888cb4d8cd872d43d608e969e15b91be2481c4", "kind": "graph", "alt": "Left a tall grey bar, the whole energy of nitrogen, 2981 electronvolts, with a hair-thin red strip at its top. Two thin lines lead to the right, where the strip is 200 times as high: the rest, 15 electronvolts. Beside it stands the bond with 9.9 electronvolts, two thirds as high."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-one-percent-is-a-bond", "source": "figs/Q1/q1-14-one-percent-is-a-bond.py", "function": "one_percent", "labels": ["fig:mis-one-percent-is-a-bond"], "sha256": "8e74dd0aab45cf44fa2d48acc6eb4a3817cd398e64d634db4b38f9b8ed0be47c", "kind": "graph", "alt": "Left a tall grey bar, the whole energy of nitrogen, 2981 electronvolts, with a hair-thin red strip at its top. Two thin lines lead to the right, where the strip is 200 times as high: the rest, 15 electronvolts. Beside it stands the bond with 9.9 electronvolts, two thirds as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

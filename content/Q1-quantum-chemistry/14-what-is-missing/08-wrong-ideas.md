@@ -2,7 +2,7 @@
 title: Four wrong ideas about the rest
 ---
 
-Small numbers, big computers and beautiful pictures invite mistakes. In each box, stop after the question and answer it before you read on.
+Small numbers, big computers and colourful pictures invite mistakes. In each box, stop after the question and answer it before you read on.
 
 ::: misconception mis:mis-small-so-unimportant (One percent is not little)
 "The method has 99 percent of the energy. The last percent is for people who love digits." What do you say?

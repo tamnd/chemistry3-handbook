@@ -5,7 +5,7 @@ usage:
   python fetch.py --check           check the numbers that the chapter prints. Only the standard library, no network
   python fetch.py --measured        compute extract/measured.csv from heats.csv and vibrations.csv
   python fetch.py --make TABLE ...  compute tables of extract/ with PySCF. All of them take some hours. The names are the names of the functions
-                                    below: hydrogen, smallest, helium, decide, ions, ethene, bonds, fluorine, dipole, water, beryllium, atoms, molecules, reactions
+                                    below: hydrogen, smallest, helium, decide, ions, ethene, bonds, fluorine, dipole, water, beryllium, atoms, molecules, reactions, configurations
 """
 
 import csv
@@ -189,6 +189,29 @@ def make(names):
             rows.append((z, m.nao, f"{f.e_tot:.6f}", f"{e:.6f}", f"{shares(x)[0]:.5f}"))
         write("two-electron-ions", "Z functions E_one E_all share1", rows)
 
+    def configurations():
+        """Fluorine with two configurations in the pair of its bond, and beryllium with 2s2 and the three 2p2. The best orbitals for each mixture."""
+        open_atom = scf.ROHF(gto.M(atom="F", basis="cc-pVTZ", spin=1, verbose=0)).run(conv_tol=1e-11)
+        f, best = closed(pair("F F", 1.41193, "cc-pVTZ")), None
+        for i in range(4, 9):                                   # which filled orbital is the bond: try each of the upper ones
+            order = [k for k in range(f.mo_coeff.shape[1]) if k != i]
+            order.insert(8, i)
+            q = mcscf.CASSCF(f, 2, 2)
+            q.fcisolver = fci.direct_spin0.FCI(f.mol)
+            q.conv_tol, q.max_cycle_macro = 1e-9, 200
+            q.kernel(f.mo_coeff[:, order])
+            best = q if best is None or q.e_tot < best.e_tot - 1e-9 else best
+        two = np.linalg.svd(best.ci)[1] ** 2
+        g = closed(gto.M(atom="Be", basis="cc-pVTZ", verbose=0))
+        q = mcscf.CASSCF(g, 4, 2)
+        q.fcisolver = fci.direct_spin0.FCI(g.mol)
+        q.conv_tol = 1e-10
+        q.kernel()
+        s = shares(q.ci)
+        write("two-configurations", "molecule E_one E_two E_atoms share1 share2", [
+            ("F2", *(f"{v:.7f}" for v in (f.e_tot, best.e_tot, 2 * open_atom.e_tot)), *(f"{v:.5f}" for v in two)),
+            ("Be", f"{g.e_tot:.7f}", f"{q.e_tot:.7f}", "", f"{s[0]:.5f}", f"{s[1:].sum():.5f}")])
+
     def ethene():
         half, y, x = 1.339 / 2, *bent(1.086, math.radians(180 - 121.2))
         m = gto.M(atom=[("C", (s * half, 0, 0)) for s in (1, -1)] + [("H", (s * (half + x), t * y, 0)) for s in (1, -1) for t in (1, -1)], basis="cc-pVTZ", verbose=0)
@@ -286,13 +309,13 @@ def make(names):
         write("be2", "R_angstrom one_meV all_meV one_cp_meV all_cp_meV", rows)
 
     def atoms():
-        """All electrons take part. The rest is laid from the two largest sets to an endless one, with the third power of 4 and 5."""
+        """All electrons take part. The rest is laid from the two sets to an endless one, with the third power of 3 and 4."""
         rows = []
         for s in ("He", "Li", "Be", "B", "C", "N", "O", "F", "Ne"):
-            e = [atom(s, ("cc-p" if s == "He" else "cc-pC") + size, 0) for size in ("VTZ", "VQZ", "V5Z")]
+            e = [atom(s, ("cc-p" if s == "He" else "cc-pC") + size, 0) for size in ("VTZ", "VQZ")]
             rest = [b - a for a, b in e]
-            rows.append((s, *(f"{v:.7f}" for q in e for v in q), f"{-(125 * rest[2] - 64 * rest[1]) / 61 * EV:.3f}"))
-        write("atoms-rest", "atom one_T cc_T one_Q cc_Q one_5 cc_5 rest_eV", rows)
+            rows.append((s, *(f"{v:.7f}" for q in e for v in q), f"{-(64 * rest[1] - 27 * rest[0]) / 37 * EV:.3f}"))
+        write("atoms-rest", "atom one_T cc_T one_Q cc_Q rest_eV", rows)
 
     def molecules():
         rows = []
@@ -322,7 +345,7 @@ def make(names):
             rows.append((name, f"{f.e_tot:.7f}", f"{clusters(f, core):.7f}"))
         write("reactions", "molecule E_one E_cc", rows)
 
-    known = {f.__name__: f for f in (hydrogen, smallest, helium, decide, ions, ethene, bonds, fluorine, dipole, water, beryllium, atoms, molecules, reactions)}
+    known = {f.__name__: f for f in (hydrogen, smallest, helium, decide, ions, ethene, bonds, fluorine, dipole, water, beryllium, atoms, molecules, reactions, configurations)}
     for name in names or known:
         known[name]()
 
