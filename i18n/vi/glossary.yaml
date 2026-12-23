@@ -488,6 +488,16 @@ entries:
     home: F3
     source: TCVN
     note: "the word of TCVN 6165:2009, as the guide AGL 05 of the accreditation office (2022, in Vietnamese and English) gives it"
+  - en: propagation of uncertainty
+    vi: sự lan truyền độ không đảm bảo
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: correlated uncertainties
+    vi: độ không đảm bảo tương quan
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: base unit
     vi: đơn vị cơ bản
     home: F3
