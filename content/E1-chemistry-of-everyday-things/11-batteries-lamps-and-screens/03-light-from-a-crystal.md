@@ -74,8 +74,8 @@ Is it safe to look into it? Your eye closes by itself before a flame, but the br
 
 Many homes still have a fluorescent tube or a folded one, which was sold as an energy saving lamp. It has up to about 5 mg of mercury in it. An old fever thermometer had about a hundred times as much [@poisoncontrolcfl2026]. As long as the glass is whole, no mercury comes out. An LED lamp has none.
 
-::: warning wrn:led-broken-tube (When a tube or an energy saving lamp breaks)
-A little mercury goes into the air of the room at once. So the poison centre gives this order [@poisoncontrolcfl2026]: everybody leaves the room, the windows are opened, and a heating or cooling that blows air is switched off. After 15 minutes an adult picks up the pieces with stiff paper, sticky tape and damp paper towels. No broom, and no vacuum cleaner at first. Everything goes into a jar or a bag that closes tightly, and out of the house. Then the hands are washed. The waste office of your town knows where the bag goes. The centre calls the danger from one broken lamp very small.
+::: pitfall pit:led-broken-tube (When a tube or an energy saving lamp breaks)
+A little mercury goes into the air of the room at once. So the poison centre gives this order [@poisoncontrolcfl2026]: everybody leaves the room, the windows are opened, and a heating or cooling that blows air is switched off. After 15 minutes an adult picks up the pieces with stiff paper, sticky tape and damp paper towels. No broom, and no vacuum cleaner at first. Everything goes into a jar or a bag that closes tightly, and out of the house. Then the hands are washed. The waste office of your town knows where the bag goes. The centre says that the danger from one broken lamp is small. @fig:led-broken-lamp has the order in pictures.
 :::
 
 ::: figure fig:led-broken-lamp {fig=e1-11-broken-lamp width=1}

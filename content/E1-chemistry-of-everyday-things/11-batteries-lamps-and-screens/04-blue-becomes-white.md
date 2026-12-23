@@ -9,7 +9,7 @@ Now you know the crystal in a lamp, and it is blue. No crystal has a white step,
 @fig:led-lamp-cut-open shows one of the yellow sticks. Many small chips sit on it in a row, and each of them makes blue light. A yellow layer lies over them. It is a powder of a crystal in a clear glue, and it does two things. Most of the blue light hits a grain and is taken in. The rest slips through between the grains and stays blue.
 
 ::: figure fig:led-lamp-cut-open {fig=e1-11-lamp-cut-open width=1}
-Above: one stick of a lamp with a very small current, so that you see the single chips under the yellow layer. Below: a drawing of the layers. Nobody has to cut a lamp open for this.
+Above: one stick of a lamp with about a twentieth of its usual current, so that you see the single chips under the yellow layer. Below: a drawing of the layers. Nobody has to cut a lamp open for this.
 :::
 
 What does a grain do with the blue light? The usual powder is a crystal of yttrium, aluminium and oxygen, $\ce{Y3Al5O12}$ [@hong2022]. Pure, it does nothing at all. But in the factory a few of the yttrium places are given to another atom, cerium. These guests do the work (@fig:led-phosphor-grain). A guest takes in a blue photon, and one of its electrons goes up. The electron loses a little of its height, and this part becomes warmth. Then it falls the rest of the way, and a yellow photon comes out.
@@ -72,11 +72,13 @@ The number for this is in kelvins, K. It says how hot a wire would have to be to
 
 ## What the box tells you {#sec:led-box}
 
+Back to the shelf in the shop. The side of the box has a small table, like the one in @fig:led-box-of-a-lamp.
+
 ::: figure fig:led-box-of-a-lamp {fig=e1-11-box-of-a-lamp width=1}
 The box of a lamp that we made up. Four numbers matter: how bright, how much current it needs, which tint, how long.
 :::
 
-Read the box of @fig:led-box-of-a-lamp in this order.
+Read it in this order.
 
 - *Lumen*, lm, says how bright the lamp is. If you replace an old bulb, compare lumens and not watts. An old bulb of 75 W gave about 1100 lm.
 - *Watt*, W, says how much energy it takes in each second. For the same 1100 lm an LED lamp needs about 9 W [@doelighting2021].
@@ -88,7 +90,7 @@ A lamp is on for three hours each day. How much energy does it need in a year, i
 
 A year has $3 \times 365 = 1095$ such hours. In kilowatt hours the two need
 $$ \frac{75 \times 1095}{1000} = 82.1 \qquad\text{and}\qquad \frac{9 \times 1095}{1000} = 9.9. $$
-The difference is 72 kWh. (A kilowatt hour is 3.6 MJ.) Multiply it by the price on your own bill, and you know what one bulb costs you.
+The difference is 72 kWh. (A kilowatt hour is 3.6 MJ.) Multiply it by the price on your own bill, and you know what one bulb costs you. @fig:led-bill-of-a-year has two more lamps beside these.
 :::
 
 ::: figure fig:led-bill-of-a-year {fig=e1-11-bill-of-a-year width=1}

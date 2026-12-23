@@ -19,7 +19,7 @@ You look through a piece of film at five lights and draw the bands of colour. It
 No chemical is used here, so there is no pictogram. The dangers are strong light and a flame. You need no safety glasses, because nothing here can splash.
 
 - **Never the sun, and never a laser.** Not through the film, and also not for a moment. Such light can harm your eyes for life. Work after sunset, with the curtains closed.
-- **The lamp.** Use a room lamp with a white cover, half a metre away. Do not look from near into a bare LED or into the light of a phone. Nobody opens a lamp or touches its wires. Take no fluorescent tube and no old energy saving lamp, because a broken one lets out mercury.
+- **The lamp.** Use a room lamp with a white cover, half a metre away. Do not look from near into a lamp without a cover or into the light of a phone. Nobody opens a lamp or touches its wires. Take no fluorescent tube and no old energy saving lamp, because a broken one lets out mercury.
 - **The candle.** An adult lights it and stays with it until it is out. It stands on a plate, with a metal lid and a cup of water beside it. You sit one metre away. The card, the paper and the film stay with you, and they never come near the flame. No curtain and no rubbing alcohol are near it. Tie long hair back.
 - **No water on burning wax.** Nobody pours water on it, because the water throws hot wax about [@humberside2019]. If the candle burns too high, the adult puts the metal lid over it, as one does with burning fat in a pan [@fdnypassover2026]. The water is only for paper that burns.
 - **Scissors:** sit down while you cut, and keep the points away from you.
@@ -33,7 +33,7 @@ No chemical is used here, so there is no pictogram. The dangers are strong light
 
 - One piece of diffraction film with 500 lines in each millimetre. The number is on its packet.
 - A piece of dark card as large as your hand, and scissors.
-- A room lamp with an LED and a white cover.
+- A room lamp of the new kind, with a shining crystal inside, and with a white cover. No old bulb and no tube.
 - A phone, a tablet or a computer with a screen. Its brightness is set to the middle.
 - A tea candle on a plate, with a metal lid and a cup of water.
 - Pencils in red, yellow, green and blue, and a copy of @fig:led-lab-film-page.

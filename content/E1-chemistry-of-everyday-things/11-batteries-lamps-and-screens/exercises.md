@@ -63,11 +63,11 @@ A warm white and a cool white lamp have the same blue chip. Make three small pic
 ## Longer ones
 
 ::: exercise exr:led-never-red-to-blue {level=3 kind=derivation}
-Somebody wants to sell you a powder that turns the red light of a cheap LED, 650 nm, into blue light of 450 nm, one photon for one photon. Show that it cannot work. How much energy would be missing for each photon? How many red photons would it take at least to pay for one blue one?
+Somebody offers you a powder that turns the red light of a cheap LED, 650 nm, into blue light of 450 nm, one photon for one photon. Show that it cannot work. How much energy would be missing for each photon? How many red photons would it take at least to pay for one blue one?
 :::
 
 ::: exercise exr:led-three-targets {level=3 kind=computation}
-Light of 450 nm goes into three powders. One gives light of 530 nm, one of 580 nm and one of 630 nm. Every photon is changed. Compute for each powder the share that becomes warmth. Draw it as three bars. A firm wants to use a violet chip of 405 nm in place of the blue one. Does the loss get larger or smaller? What does this say about a very warm lamp?
+Light of 450 nm goes into three powders. One gives light of 530 nm, one of 580 nm and one of 630 nm. Every photon is changed. Compute for each powder the share that becomes warmth. Draw it as three bars. A firm plans to use a violet chip of 405 nm in place of the blue one. Does the loss get larger or smaller? What does this say about a lamp with much red in its light?
 :::
 
 ::: exercise exr:led-batteries-of-a-town {level=3 kind=estimation}

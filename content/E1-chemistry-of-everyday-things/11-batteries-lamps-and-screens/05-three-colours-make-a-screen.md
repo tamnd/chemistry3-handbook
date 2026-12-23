@@ -6,7 +6,7 @@ A lamp needs one white. A screen needs all colours, at a million places, and it 
 
 ## Come near {#sec:led-come-near}
 
-@fig:led-points-of-a-screen has photographs of two screens from very near. The left patch was white and the right one was yellow. Go back to your prediction. In the yellow patch there are red points and green points, and the blue ones are dark. Of yellow there is nothing.
+@fig:led-points-of-a-screen has photographs of two screens from close to the glass. The left patch was white and the right one was yellow. Go back to your prediction. In the yellow patch there are red points and green points, and the blue ones are dark. Of yellow there is nothing.
 
 ::: figure fig:led-points-of-a-screen {fig=e1-11-points-of-a-screen width=1}
 Left: a white place of a screen. Right: a dark yellow place of another screen. The points of the two screens have different forms. A grey place would look like the white one, only with less light in each point.
@@ -38,7 +38,7 @@ There are two ways to make a point brighter and darker. The older one has a whit
 One point with a gate, seen from the side. Without a field the molecules turn the light, and it passes the second film. With a field they stand up, and the light is stopped.
 :::
 
-On such a screen black is never quite black, since the lamp behind it is on. You see it in a dark room.
+On such a screen black is never fully black, since the lamp behind it is on. You see it in a dark room.
 
 The newer way has no lamp behind it. Each point is a small lamp itself (@fig:led-points-that-glow). It is a thin layer of carbon compounds between two electrodes, and it shines when a voltage lies on it. The Nobel Prize in Chemistry of 2000 was for plastics that carry a current, and its papers already foresaw flat screens from such layers [@nobelchemistry2000]. A black point is off and takes no energy. So on such a phone a dark page can save a little of your battery.
 
@@ -60,7 +60,7 @@ You have read that the blue light of a screen is bad for sleep. We looked at wha
 What two public institutes write about light in the evening, and what these pages do not say [@nhlbisleep2022; @nigmscircadian2025].
 :::
 
-Both say that bright light from a screen in the evening can disturb the clock of the body. Neither of the two pages speaks of blue light alone. So the advice is about the *time* and the *brightness*. A dimmer screen or a book is the simple answer. Whether a filter for blue helps you to sleep, these pages do not say, and we leave it open.
+Both say that bright light from a screen in the evening can disturb the clock of the body. Neither of the two pages speaks of blue light by itself. So the advice is about the *time* and the *brightness*. A dimmer screen or a book is the simple answer. Whether a filter for blue helps you to sleep, these pages do not say, and we leave it open.
 
 ::: check chk:three-colours-make-a-screen
 1. Which points of a screen are bright in a white patch, in a grey one, in a yellow one and in a black one?

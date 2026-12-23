@@ -25,14 +25,14 @@ A battery is the pump in such a loop. For each electron that leaves it at the mi
 ::: misconception mis:led-battery-is-a-tank (A battery stores electricity)
 You hear that a full battery is full of electricity, or full of charge, and that the lamp uses it up. This idea has a good reason, for something does come to an end. But the electrons are not used up, and their number in the battery does not change.
 
-What comes to an end is a *difference*. In a full battery the lithium is in a place from which it can still go down to a better one. In an empty battery it has arrived. Think of a clock with weights. Winding it up adds no weights to it. It lifts the ones that are there.
+What comes to an end is a *difference*. In a full battery the lithium is in a place from which it can still go down to a better one. In an empty battery it has arrived. Think of a clock with weights. Winding it up adds no weights to it. It lifts the ones that are there. @sec:led-two-ways shows what is lifted in a phone.
 :::
 
 A picture of a clock helps, but it says nothing about chemistry. What are the weights in a phone?
 
 ## What is inside, so that you need not look {#sec:led-inside}
 
-::: warning wrn:led-never-open (Nobody opens a lithium cell)
+::: pitfall pit:led-never-open (Nobody opens a lithium cell)
 In the cell two layers lie less than a hair apart. If something bends, presses or cuts the cell, they can touch. Then all the energy comes out in one place, and the cell can burn. So nobody opens, bends, crushes or heats a lithium battery, also not an old one or a small one. This chapter shows you what is inside, and that is why it has so many drawings.
 :::
 
@@ -74,7 +74,7 @@ A *battery* is one such cell or several of them in one case. In daily speech the
 ::: misconception mis:led-electrons-swim (The electrons swim through the liquid)
 "The current must flow in a circle, so the electrons also flow through the liquid in the battery." The first half is right. The circle is closed. But inside the battery it is closed by ions, not by electrons. A study with students of the last school years found this belief in several forms [@garnett1992]. We could read only its title and short descriptions of it.
 
-You can check it with the warning above. If electrons could cross inside, they would take the short way and not the way through your phone. The battery would get hot and be empty at once. That is what happens in a cell that was crushed.
+You can check it with the warning above. If electrons could cross inside, they would take the short way and not the way through your phone. The battery would get hot and be empty at once. That is what happens in a cell that was crushed. The two ways are drawn in @sec:led-two-ways.
 :::
 
 @fig:led-battery-in-three-views puts the three views together. The last row has the equations of a cell in use:
@@ -98,11 +98,11 @@ A battery has $4000$ mAh, which is 4 ampere hours, and 3.85 volts. How much ener
 $$ 4.00 \times 3.85 = 15.4. $$
 One watt for one hour is 3600 joules, so 15.4 Wh are $15.4 \times 3600 = 55440$ joules, or 55 kJ.
 
-*Lithium.* One ampere for one hour is 3600 coulombs of charge. So the charge is $4.00 \times 3600 = 14400$ coulombs. One electron has $1.602 \times 10^{-19}$ coulombs:
-$$ \frac{14400}{1.602 \times 10^{-19}} = 8.99 \times 10^{22}. $$
-As many electrons go round, and as many lithium ions cross over. A mole is $6.022 \times 10^{23}$ particles, and a mole of lithium weighs 6.94 g. So this is 0.149 mol, and its mass is $0.149 \times 6.94 = 1.03$ g.
+*Lithium.* One ampere for one hour is 3600 coulombs of charge. So the charge is $4.00 \times 3600 = 14400$ coulombs. One electron has $\const[4]{e}$:
+$$ \frac{\qty{14400}{C}}{\const[4]{e}} = 8.99 \times 10^{22}. $$
+As many electrons go round, and as many lithium ions cross over. The Avogadro constant, $\const[4]{N_A}$, says how many particles are in a mole, and a mole of lithium weighs 6.94 g. So this is 0.149 mol, and its mass is $0.149 \times 6.94 = 1.03$ g.
 
-About *one gram* of lithium goes over in the day and comes back at night.
+About *one gram* of lithium goes over in the day and comes back at night. @fig:led-one-gram-of-lithium puts this gram beside the rooms that it needs.
 :::
 
 ::: figure fig:led-one-gram-of-lithium {fig=e1-11-one-gram-of-lithium width=1}
