@@ -21,9 +21,9 @@ One closed tube at two temperatures. In the cold most molecules are pairs, $\ce{
 A sealed tube with this gas stands in many collections of schools. @fig:pho-warm-and-cold shows what it does in cold and in warm water. The gas is a poison for the lungs, so the tube stays closed for ever, and it belongs in the hands of a teacher. Why does the pair fall apart when it gets warm? The table has the answer in two numbers.
 
 ::: example ex:pho-brown-gas (Where the balance lies)
-$$ \ce{2 NO2(g) <=> N2O4(g)} \qquad \Delta H^\circ = \qty{-57.2}{kJ/mol} \qquad \Delta S^\circ = \qty{-175.7}{J/(mol.K)} $$
+$$ \ce{2 NO2(g) <=> N2O4(g)} \qquad \Delta H = \qty{-57.2}{kJ/mol} \qquad \Delta S = \qty{-175.7}{J/(mol.K)} $$
 A bond is made, so heat comes out. Two molecules become one, so entropy goes down. The two are worth the same at
-$$ T = \frac{\Delta H^\circ}{\Delta S^\circ} = \frac{\qty{57200}{J/mol}}{\qty{175.7}{J/(mol.K)}} = \qty{326}{K}, $$
+$$ T = \frac{\Delta H}{\Delta S} = \frac{\qty{57200}{J/mol}}{\qty{175.7}{J/(mol.K)}} = \qty{326}{K}, $$
 which is 52 °C. Here $K = 1$: the two gases are in balance when *each* of them has a pressure of 1 atm. Below this temperature the bond gains, above it the entropy gains.
 
 The tube has 1 atm for both together, and less pressure helps the single molecules. So at this temperature already 62 percent of its molecules are single, and half and half comes at 42 °C. The share is 12 percent at 0 °C, 31 percent at 25 °C, 70 percent at 60 °C and 94 percent at 100 °C.

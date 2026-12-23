@@ -25,7 +25,7 @@ A ball is an atom, and a toothpick is one shared pair. You need about 40 minutes
 - **Count:** take 20 toothpicks, no more. Do not break them. Count sticks and balls at the start and at the end. None stays on the floor.
 - **Not for food:** nobody eats the clay, and nobody puts a used stick in the mouth. Some modelling clay has wheat in it. Read the pack if one of you has an allergy.
 - **Wear:** nothing special. You do not need safety glasses when nobody bends, breaks or throws a stick.
-- **At the end:** wash your hands. Put the sticks into a closed box or a bag before they go into the bin. The clay goes back into its pack, and the pack goes to a place that a small child cannot reach.
+- **At the end:** wash your hands. Put the sticks into a closed box or a bag before they go into the waste bin. The clay goes back into its pack, and the pack goes to a place that a small child cannot reach.
 - **If something goes wrong:** if a stick goes into an eye, do not pull it out and do not rub. If a person has a piece in the throat and cannot breathe or speak, act at once. If a person has swallowed a stick or a piece of it, do not make them vomit. In all three cases call the emergency number of your country at once. Write the number here before you start: ______
 
 :::

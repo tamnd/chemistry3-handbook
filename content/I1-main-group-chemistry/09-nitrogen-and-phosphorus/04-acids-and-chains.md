@@ -52,7 +52,7 @@ You have done this count already with paper triangles (@lab:sil-paper-silicates)
 In water a chain of phosphates can be cut again. The bridge takes up one molecule of water, and heat comes out. Where does the heat come from? Count the bonds.
 
 ::: example ex:pho-cut (The count that comes to zero)
-$$ \ce{H4P2O7(aq) + H2O(l) -> 2 H3PO4(aq)} \qquad \Delta H^\circ = \qty{-22.3}{kJ/mol} $$
+$$ \ce{H4P2O7(aq) + H2O(l) -> 2 H3PO4(aq)} \qquad \Delta H = \qty{-22.3}{kJ/mol} $$
 *Broken:* one bond $\ce{P-O}$ in the bridge and one bond $\ce{O-H}$ in the water. *Made:* one bond $\ce{P-O}$ to the oxygen of the water and one bond $\ce{O-H}$ on the oxygen that was the bridge.
 
 The same kinds and the same numbers! With one price for each kind of bond, the bill is exactly zero. So the 22.3 kJ is the difference between bonds that have the same name and are not fully equal, and between what the water around holds before and after.

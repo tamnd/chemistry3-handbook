@@ -44,9 +44,9 @@ Write your answers down before you read on.
 
 **The label.** 16 percent N, 16 percent $\ce{P2O5}$ and 8 percent $\ce{K2O}$. Nitrogen is counted as the element. The other two are counted as oxides, and neither oxide is in the sack.
 
-**One sack** has 8.0 kg of $\ce{P2O5}$, so 3.5 kg of phosphorus.
+One sack has 8.0 kg of $\ce{P2O5}$, so 3.5 kg of phosphorus.
 
-**One hectare** gets $400 \times 0.16 = \qty{64}{kg}$ of $\ce{P2O5}$, or 27.9 kg of phosphorus.
+One hectare gets $400 \times 0.16 = \qty{64}{kg}$ of $\ce{P2O5}$, or 27.9 kg of phosphorus.
 
 **The grain.** The share is $0.37/56 = 0.0066$. In 6,000 kg of grain that is 39.6 kg of $\ce{P2O5}$, or 17.3 kg of phosphorus.
 

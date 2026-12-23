@@ -27,7 +27,7 @@ The solid gives off a little vapour, and the vapour reacts with oxygen. On the w
 The reaction gives heat as well. In a small, cold piece the heat runs off. In a larger or warmer one it does not: the piece gets warmer, reacts faster and gets warmer still. So white phosphorus can catch fire by itself in warm air. That is why the piece in @fig:pho-three-views lies under water. Here is what such a fire gives:
 
 ::: example ex:pho-burning (One gram)
-$$ \ce{P4(s) + 5 O2(g) -> P4O10(s)} \qquad \Delta H^\circ = \qty{-2984}{kJ/mol} $$
+$$ \ce{P4(s) + 5 O2(g) -> P4O10(s)} \qquad \Delta H = \qty{-2984}{kJ/mol} $$
 One mole of $\ce{P4}$ has a mass of 123.9 g. So one gram gives $2984/123.9 = \qty{24.1}{kJ}$. One gram of carbon gives $393.5/12.01 = \qty{32.8}{kJ}$.
 
 Coal holds more heat for each gram. What makes phosphorus dangerous is not the amount of heat. It starts by itself, its smoke bites, and its vapour is a poison.
