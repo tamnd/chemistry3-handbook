@@ -14,7 +14,7 @@ Take 2-bromopropane in ethanol with 20 % water at 55 °C. The base in this flask
 
 Each molecule leaves through one pipe or the other. No pipe takes anything from the other one, so the two rates add up. The left pipe needs only the bromide, and its rate is $k\,c_\mathrm{RX}$. The right pipe needs both partners, and its rate is $k_2\,c_\mathrm{Nu}\,c_\mathrm{RX}$.
 
-::: law law:sub-rate-sum (The rates of two streams add up) {lean="none: each molecule leaves by one of the two streams, so the two rates are added"}
+::: law law:sub-rate-sum (The rates of two streams add up) {evidence=lab:sub-line-with-intercept lean="none: each molecule leaves by one of the two streams, so the two rates are added"}
 When a substance RX reacts at the same time without and with the nucleophile, its rate is
 $$ r = (k + k_2\,c_\mathrm{Nu})\,c_\mathrm{RX}. $$ {#eq:sub-rate-sum}
 Here $k$ is the constant of the stream without the nucleophile, in 1/s, and $k_2$ is that of the stream with it, in L/(mol s).

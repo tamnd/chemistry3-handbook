@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o1-11-lab-two-differences from figs/O1/o1-11-lab-two-differences.py, function differences; fig:cjg-lab-differences -->
-<metadata id="m3-figure">{"name": "o1-11-lab-two-differences", "source": "figs/O1/o1-11-lab-two-differences.py", "function": "differences", "labels": ["fig:cjg-lab-differences"], "sha256": "5df972611ed87a4eb44bb5f2ea780d27fe6682e8421c5893b86d320392f1c549", "kind": "graph", "alt": "The share of the near product in percent against the temperature from minus 80 to 80 degrees. The upper line, only the hills count, falls from 78 to 67. The lower line, only the valleys count, rises from 6 to 18. Measured points lie on or near the upper line up to 0 degrees and near the lower one from 40 degrees on. At 40 degrees both books have the same share."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-lab-two-differences", "source": "figs/O1/o1-11-lab-two-differences.py", "function": "differences", "labels": ["fig:cjg-lab-differences"], "sha256": "c39429ed7b820939a91fab656ba7a6541d0c6e7b51ff6ffb8f2ad8d4fee2fa62", "kind": "graph", "alt": "The share of the near product in percent against the temperature from minus 80 to 80 degrees. The upper line, only the hills count, falls from 78 to 67. The lower line, only the valleys count, rises from 6 to 18. Measured points lie on or near the upper line up to 0 degrees and near the lower one from 40 degrees on. At 40 degrees both books have the same share."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

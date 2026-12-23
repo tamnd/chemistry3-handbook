@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-11-charge-in-two-places from figs/O1/o1-11-charge-in-two-places.py, function places; fig:cjg-two-places -->
-<metadata id="m3-figure">{"name": "o1-11-charge-in-two-places", "source": "figs/O1/o1-11-charge-in-two-places.py", "function": "places", "labels": ["fig:cjg-two-places"], "sha256": "d03ccb246a0312eb7b5820869c48e5a551dc169cd1900ca314a78a4afe4952ef", "kind": "mechanism", "alt": "Buta-1,3-diene takes the proton of hydrogen bromide at its end carbon. Then the cation: plus at the second carbon and a double bond between the third and the fourth; a double-headed arrow; the double bond between the second and the third, plus at the fourth."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-charge-in-two-places", "source": "figs/O1/o1-11-charge-in-two-places.py", "function": "places", "labels": ["fig:cjg-two-places"], "sha256": "8a3bd5f730cc4b038720d1ddbc75c87e8ae4934887bdedafc7e0d2df5285cbc9", "kind": "mechanism", "alt": "Buta-1,3-diene takes the proton of hydrogen bromide at its end carbon. Then the cation: plus at the second carbon and a double bond between the third and the fourth; a double-headed arrow; the double bond between the second and the third, plus at the fourth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
