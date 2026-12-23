@@ -4,7 +4,7 @@ Calculated for this book on 2026-12-23 with PySCF 2.15.1: Q. Sun and others, *Re
 
 ## What the numbers are
 
-One charge for each atom of 26 small molecules and ions, for the charge maps of the volume O1. The program calculates the electrons with density functional theory, B3LYP with the functions def2-TZVPD. Then it calculates the electrostatic potential at some thousand points round the molecule, at 1.2 to 2.0 times the van der Waals radius of the atoms. The charges are the point charges at the nuclei that give this potential as well as they can (least squares, with the right sum).
+One charge for each atom of 22 small molecules and ions, for the charge maps of the volume O1. The program calculates the electrons with density functional theory, B3LYP with the functions def2-TZVPD. Then it calculates the electrostatic potential at some thousand points round the molecule, at 1.2 to 2.0 times the van der Waals radius of the atoms. The charges are the point charges at the nuclei that give this potential as well as they can (least squares, with the right sum).
 
 The potential on the skin is the quantity that the maps show. A single charge is only a means to it. It is one of many ways to divide the electrons, and it may even have the other sign than a chemist expects: the carbon atom of chloromethane gets a minus, and the three hydrogen atoms beside it get more than this in plus, so the skin of that end is poor. Do not print a single charge of this table as "the charge of the atom".
 

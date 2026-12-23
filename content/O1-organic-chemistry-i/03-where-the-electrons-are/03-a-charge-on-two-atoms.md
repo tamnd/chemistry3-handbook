@@ -20,7 +20,7 @@ One ion and two drawings of it. The sign with two heads between them is not the 
 
 You know this from ozone in P1, Chapter 10, and P2, Chapter 8, used these two drawings already. No drawing with lines can show a pair that belongs to three atoms, and so we draw two and say that the truth has a share of each. The two drawings are mirror images, so the shares are equal. Two things follow. The two bonds from carbon to oxygen must have the same length, and each oxygen atom must carry about half of the charge.
 
-The calculation behind our charge maps agrees with the pencil. In the molecule of ethanoic acid it gives two different bonds, @@A@@ Å for C=O and @@B@@ Å for C-O. In the ion both bonds are 1.26 Å long, and the two oxygen atoms have the same charge. Take the proton away, and the double bond has no place of its own any more.
+The calculation behind our charge maps agrees with the pencil. In the molecule of ethanoic acid it gives two different bonds, 1.21 Å for C=O and 1.35 Å for C-O. In the ion both bonds are 1.26 Å long, and the charges of the two oxygen atoms differ by less than a hundredth. Take the proton away, and the double bond has no place of its own any more.
 
 A charge at two places costs less than the same charge at one. The parts of a cloud of electrons push each other away, so it takes work to press them together, and less work when there is more room.
 

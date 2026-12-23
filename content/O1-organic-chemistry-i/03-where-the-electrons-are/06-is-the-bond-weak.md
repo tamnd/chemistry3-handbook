@@ -7,7 +7,7 @@ Two wrong ideas about acids are hard to shake off. Both of them sound like commo
 ::: misconception mis:whe-weak-bond (A strong acid has a weak bond)
 *"The proton leaves, so its bond must be weak. The weaker the bond, the stronger the acid."* In interviews, advanced college students who ranked acids often leaned on links of this kind, which sound right and are mistaken [@mcclary2011]. (We read the abstract only.)
 
-Test the idea on the three acids of @sec:whe-orbital. The energy to tear one hydrogen atom off is 439 kJ/mol for methane, 464 for ethene and 556 for ethyne [@blanksby2003; @wikipediabondenergy2026]. So ethyne has the *strongest* bond of the three. By the idea it should be the weakest acid. It is the strongest, 35 powers of ten before methane. In @fig:whe-weak-bond the bars grow and the $\mathrm{p}K_\mathrm{a}$ falls.
+Test the idea on the three acids of @sec:whe-orbital. The energy to tear one hydrogen atom off is 439 kJ/mol for methane, 463 for ethene and 558 for ethyne [@blanksby2003]. So ethyne has the *strongest* bond of the three. By the idea it should be the weakest acid. It is the strongest, 35 powers of ten before methane. In @fig:whe-weak-bond the bars grow and the $\mathrm{p}K_\mathrm{a}$ falls.
 
 Why does the idea fail? There are two ways to break a bond. When a bond is torn, each atom takes one electron of the pair. The energies above are for this way. When an acid gives its proton away, the *whole pair* stays behind. Its price depends on the place where the pair stays (@sec:whe-what-stays). In ethyne that place is good, and this pays for more than the strong bond costs.
 :::
