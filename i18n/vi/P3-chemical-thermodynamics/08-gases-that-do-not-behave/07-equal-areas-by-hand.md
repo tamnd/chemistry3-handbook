@@ -17,17 +17,17 @@ Trước khi bắt đầu, hãy nhìn @fig:fug-squares và đặt ngón tay lên
 ::: lab lab:fug-equal-areas (Tìm áp suất sôi bằng một cái thước) {kind=activity materials=none}
 
 ::: figure fig:fug-squares {fig=p3-08-lab-squares-under-a-loop width=1}
-Đường của van der Waals ở 0,9 lần nhiệt độ tới hạn, tính bằng đơn vị tới hạn. Một ô nhỏ rộng 0,1 và cao 0,02, nên diện tích của nó là 0,002.
+Đồ thị của van der Waals ở 0,9 lần nhiệt độ tới hạn, tính bằng đơn vị tới hạn. Một ô nhỏ rộng 0,1 và cao 0,02, nên diện tích của nó là 0,002.
 :::
 
 **Việc của bạn.**
 
-1. Đặt thước nằm ngang ở mức 0,62. Đánh dấu ba chỗ nó cắt đường cong.
-2. Đếm các ô giữa cái thước và phần đường cong nằm *dưới* nó. Hãy ước lượng bằng mắt mà ghép các mẩu ô thành ô nguyên.
-3. Đếm các ô giữa cái thước và phần đường cong nằm *trên* nó.
+1. Đặt thước nằm ngang ở mức 0,62. Đánh dấu ba chỗ nó cắt đồ thị.
+2. Đếm các ô giữa cái thước và phần đồ thị nằm *dưới* nó. Hãy ước lượng bằng mắt mà ghép các mẩu ô thành ô nguyên.
+3. Đếm các ô giữa cái thước và phần đồ thị nằm *trên* nó.
 4. Làm lại như thế ở mức 0,67.
-5. Với mỗi mức, tính "dưới trừ trên". Vẽ hai kết quả theo mức, rồi nối chúng bằng một đường thẳng.
-6. Nơi đường thẳng đi qua số không chính là áp suất sôi. Hãy thử lại: đặt thước ở đó và đếm một lần nữa.
+5. Với mỗi mức, tính "dưới trừ trên". Vẽ hai kết quả theo mức, rồi nối chúng bằng một vạch thẳng.
+6. Nơi vạch thẳng đi qua số không chính là áp suất sôi. Hãy thử lại: đặt thước ở đó và đếm một lần nữa.
 
 :::
 
