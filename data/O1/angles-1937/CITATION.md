@@ -1,7 +1,7 @@
 # Citation
 
-- E. D. Hughes, C. K. Ingold, S. Masterman, "Reaction Kinetics and the Walden Inversion. Part I. Homogeneous Hydrolysis and Alcoholysis of β-n-Octyl Halides", *Journal of the Chemical Society* 1937, 1196 to 1201, https://doi.org/10.1039/jr9370001196. The book reference is `hughes1937`.
-- E. D. Hughes, C. K. Ingold, A. D. Scott, "Reaction Kinetics and the Walden Inversion. Part II. Homogeneous Hydrolysis, Alcoholysis, and Ammonolysis of α-Phenylethyl Halides", *Journal of the Chemical Society* 1937, 1201 to 1208, https://doi.org/10.1039/jr9370001201. The book reference is `hughesscott1937`.
+- E. D. Hughes, C. K. Ingold, S. Masterman, "Reaction Kinetics and the Walden Inversion. Part I. Homogeneous Hydrolysis and Alcoholysis of β-n-Octyl Halides", *Journal of the Chemical Society* 1937, 1196 to 1201, https://doi.org/10.1039/jr9370001196. The book reference is `hughes1937octyl`.
+- E. D. Hughes, C. K. Ingold, A. D. Scott, "Reaction Kinetics and the Walden Inversion. Part II. Homogeneous Hydrolysis, Alcoholysis, and Ammonolysis of α-Phenylethyl Halides", *Journal of the Chemical Society* 1937, 1201 to 1208, https://doi.org/10.1039/jr9370001201. The book reference is `hughes1937phenyl`.
 
 The numbers come from the scan of the journal at the Internet Archive, https://archive.org/details/sim_journal-of-the-chemical-society_1937_0, read on 2026-12-23. Pages 1197 to 1201 and 1204 to 1206 were read.
 
