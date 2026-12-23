@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure f4-08-triple-bond-straight from figs/F4/f4-08-triple-bond-straight.py, function triple_bond_straight; fig:chn-triple -->
-<metadata id="m3-figure">{"name": "f4-08-triple-bond-straight", "source": "figs/F4/f4-08-triple-bond-straight.py", "function": "triple_bond_straight", "labels": ["fig:chn-triple"], "sha256": "3efd3958d01fdabb0688a2d4874f159b043959c82bf3ba7c660f6c03903704e0", "kind": "structure", "sidecar": "91089a5cf8ba09a5d771a1ecc0f8590e9dc2feaf30672a395ae70229e51d3d65", "alt": "Models and skeletons of ethyne and but-2-yne. In ethyne two hydrogens and two carbons lie on one line. In but-2-yne the four carbons lie on one line. A dashed line runs above each model."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-triple-bond-straight", "source": "figs/F4/f4-08-triple-bond-straight.py", "function": "triple_bond_straight", "labels": ["fig:chn-triple"], "sha256": "3efd3958d01fdabb0688a2d4874f159b043959c82bf3ba7c660f6c03903704e0", "kind": "structure", "sidecar": "743641669279239064801312ba4b0404441a1212a5fbbe6b3bd9054e07d30a87", "alt": "Models and skeletons of ethyne and but-2-yne. In ethyne two hydrogens and two carbons lie on one line. In but-2-yne the four carbons lie on one line. A dashed line runs above each model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

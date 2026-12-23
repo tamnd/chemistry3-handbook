@@ -1,0 +1,14 @@
+key: kauzmann1948
+type: article
+authors: [Walter Kauzmann]
+title: "The Nature of the Glassy State and the Behavior of Liquids at Low Temperatures"
+journal: Chemical Reviews
+volume: 43
+number: 2
+year: 1948
+pages: 219-256
+doi: 10.1021/cr60135a002
+open: false
+note: "The paper after which the puzzle is named that a cooled liquid would get less entropy than its crystal. Only the entry of the paper in the list of Crossref was read."
+uses:
+  P3/05: "The name and the year of the puzzle in a problem on glass."
