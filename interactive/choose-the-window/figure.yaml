@@ -2,7 +2,7 @@
 # changes its colour over two units of pH. The still picture is figs/A1/a1-05-choose-the-window.py.
 inputs:
   - key: middle
-    label: {en: "Middle of the window, pH", vi: "Giữa của khoảng đổi màu, pH"}
+    label: {en: "Middle of the window, pH", vi: "Giữa của cửa sổ, pH"}
     min: 4
     max: 11.5
     step: 0.1
@@ -23,13 +23,13 @@ readout:
 say:
   early:
     en: "The colour has changed before the acid is used up. Your result is too low, and it is the same each time."
-    vi: "Màu đã đổi xong trước khi hết axit. Kết quả của bạn quá thấp, và lần nào cũng vậy."
+    vi: "Màu đã đổi xong trước khi hết acid. Kết quả của bạn quá thấp, và lần nào cũng vậy."
   half:
     en: "The colour begins to change too early and goes on to the cliff. Only its last shade is the right one."
-    vi: "Màu bắt đầu đổi quá sớm và kéo dài đến đoạn dốc đứng. Chỉ sắc màu cuối cùng là đúng."
+    vi: "Màu bắt đầu đổi quá sớm và kéo dài đến vách đứng. Chỉ sắc màu cuối cùng là đúng."
   cliff:
     en: "The whole change is over within about one drop at the equivalence point. This dye fits the acid."
-    vi: "Toàn bộ sự đổi màu nằm trong khoảng một giọt quanh điểm tương đương. Chất chỉ thị này hợp với axit."
+    vi: "Toàn bộ sự đổi màu nằm trong khoảng một giọt quanh điểm tương đương. Chất màu này hợp với acid."
   late:
     en: "The colour goes on changing after the equivalence point. Your result is too high."
     vi: "Màu còn tiếp tục đổi sau điểm tương đương. Kết quả của bạn quá cao."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure a1-05-problem-mixture from figs/A1/a1-05-problem-mixture.py, function mixture; fig:abt-mixture -->
-<metadata id="m3-figure">{"name": "a1-05-problem-mixture", "source": "figs/A1/a1-05-problem-mixture.py", "function": "mixture", "labels": ["fig:abt-mixture"], "sha256": "6e827ed44157d56883c4cd881c73b20786038854ec84443e5d43ffe5ccbb3a6d", "kind": "graph", "alt": "A curve from pH 1.5 at 0 mL with one cliff at 8 mL up to about pH 8. Then it climbs slowly through pH 9.25 at 14 mL to pH 12 at 25 mL, without a second cliff."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-problem-mixture", "source": "figs/A1/a1-05-problem-mixture.py", "function": "mixture", "labels": ["fig:abt-mixture"], "sha256": "4b4e636d0e34f5440f3302a9657054fb617b3eee2ef7e545f84471e5629a4249", "kind": "graph", "alt": "A curve from pH 1.5 at 0 mL with one cliff at 8 mL up to about pH 8. Then it climbs slowly through pH 9.25 at 14 mL to pH 12 at 25 mL, without a second cliff."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

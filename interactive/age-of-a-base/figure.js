@@ -35,7 +35,7 @@ chbFigure("age-of-a-base", (function () {
       out.push(tick(LEFT, TOP - 8, LEFT, LOW), tick(LEFT, LOW, RIGHT + 6, LOW));
       for (k = 60; k <= 100; k += 10) out.push(tick(LEFT - 4, Y(k), LEFT, Y(k)), word(LEFT - 8, Y(k) + 4, String(k), "end"));
       for (k = 0; k <= 60; k += 10) out.push(tick(X(k), LOW, X(k), LOW + 4), word(X(k), LOW + 18, String(k)));
-      out.push(word(LEFT - 26, 16, vi ? "base, % so với ngày đầu" : "base, % of the first day", "start"), word(RIGHT, LOW + 38, vi ? "số ngày không nút" : "days without a stopper", "end"));
+      out.push(word(LEFT - 26, 16, vi ? "base, % so với ngày đầu" : "base, % of the first day", "start"), word(RIGHT, LOW + 38, vi ? "số ngày không đậy nút" : "days without a stopper", "end"));
       out.push(path([[0, 100], [60, 100]], LATE, 2.6), path([[0, 100], [60, found(60, v.size)]], EARLY, 2.6, true));
       out.push(spot(v.days, 100, LATE), spot(v.days, m.early, EARLY));
       out.push(word(LEFT + 10, Y(66), "pH 4: " + t.num(100, 1) + " %", "start", LATE), word(LEFT + 10, Y(62), "pH " + t.num(8.3, 1) + ": " + t.num(m.early, 1) + " %", "start", EARLY));
