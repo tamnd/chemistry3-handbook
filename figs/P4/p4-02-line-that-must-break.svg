@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.7pt" height="168.82pt" viewBox="0 0 375.7 168.82">
 <!-- figure p4-02-line-that-must-break from figs/P4/p4-02-line-that-must-break.py, function broken; fig:fad-line-that-must-break -->
-<metadata id="m3-figure">{"name": "p4-02-line-that-must-break", "source": "figs/P4/p4-02-line-that-must-break.py", "function": "broken", "labels": ["fig:fad-line-that-must-break"], "sha256": "2d604656175ffc8e6dfb4c8aa66b970df1ae30d91ada722bc8a99f84ad7ef3dd", "kind": "graph", "alt": "Units left against minutes. A straight line falls from 100 to zero at 20 minutes. A curve starts beside it, lies above it, and at 20 minutes it still has 11 units. Then it bends and creeps to zero. A small graph on the right has the same curve on an axis of logarithms: it is bent at first and ends as a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-line-that-must-break", "source": "figs/P4/p4-02-line-that-must-break.py", "function": "broken", "labels": ["fig:fad-line-that-must-break"], "sha256": "5f56a4e905a15065c0d6e724738cc5668f3800c0508a1ca2e6ebbe2afb53d558", "kind": "graph", "alt": "Units left against minutes. A straight line falls from 100 to zero at 20 minutes. A curve starts beside it, lies above it, and at 20 minutes it still has 11 units. Then it bends and creeps to zero. A small graph on the right has the same curve on an axis of logarithms: it is bent at first and ends as a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

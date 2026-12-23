@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p4-02-dye-with-hydroxide from figs/P4/p4-02-dye-with-hydroxide.py, function three; fig:fad-dye-with-hydroxide -->
-<metadata id="m3-figure">{"name": "p4-02-dye-with-hydroxide", "source": "figs/P4/p4-02-dye-with-hydroxide.py", "function": "three", "labels": ["fig:fad-dye-with-hydroxide"], "sha256": "70e2d72c24e032b3106ed2c46133aef4f37aff6dbb86c77c006ecaa5d8f364c8", "kind": "graph", "alt": "The constant against the hydroxide from 0 to 0.05 mol/L. Three points at 0.008, 0.016 and 0.024 lie on a straight line with a foot at 0.063 and also close to a curve from zero. Left of the points and on the right of them the two part."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-dye-with-hydroxide", "source": "figs/P4/p4-02-dye-with-hydroxide.py", "function": "three", "labels": ["fig:fad-dye-with-hydroxide"], "sha256": "58ea56bfe7ccf90f7a463660be6f1d4045e57af5ef711c53f9fcd94bc75b8ce1", "kind": "graph", "alt": "The constant against the hydroxide from 0 to 0.05 mol/L. Three points at 0.008, 0.016 and 0.024 lie on a straight line with a foot at 0.063 and also close to a curve from zero. Left of the points and on the right of them the two part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

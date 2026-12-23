@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.7pt" height="135.09pt" viewBox="0 0 375.7 135.09">
 <!-- figure p4-02-check-two-half-lives from figs/P4/p4-02-check-two-half-lives.py, function three; fig:fad-check-two-half-lives -->
-<metadata id="m3-figure">{"name": "p4-02-check-two-half-lives", "source": "figs/P4/p4-02-check-two-half-lives.py", "function": "three", "labels": ["fig:fad-check-two-half-lives"], "sha256": "9552cefc5ebde811207f8ee403b0f86867016ee15334b90354ff05511bdffc1f", "kind": "graph", "alt": "Three graphs of the part that is left against minutes. Run A is at a half after 10 minutes and at a quarter after 30. Run B is at a half after 14 and at a quarter after 24. Run C is at a half after 10 and at a quarter after 20."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-check-two-half-lives", "source": "figs/P4/p4-02-check-two-half-lives.py", "function": "three", "labels": ["fig:fad-check-two-half-lives"], "sha256": "dbe37bdd3b96fc279db1946d946eb8cea1fed5e7636fb373979ef84ae37ea86e", "kind": "graph", "alt": "Three graphs of the part that is left against minutes. Run A is at a half after 10 minutes and at a quarter after 30. Run B is at a half after 14 and at a quarter after 24. Run C is at a half after 10 and at a quarter after 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

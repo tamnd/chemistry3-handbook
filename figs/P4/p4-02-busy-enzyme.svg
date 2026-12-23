@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.48pt" height="165.99pt" viewBox="0 0 375.48 165.99">
 <!-- figure p4-02-busy-enzyme from figs/P4/p4-02-busy-enzyme.py, function enzyme; fig:fad-busy-enzyme -->
-<metadata id="m3-figure">{"name": "p4-02-busy-enzyme", "source": "figs/P4/p4-02-busy-enzyme.py", "function": "enzyme", "labels": ["fig:fad-busy-enzyme"], "sha256": "0fadfa384e7c065d82a2dda338207e5a2e4f673703daf77a386b9bff8de6bce5", "kind": "graph", "alt": "Two graphs of an amount against hours, each with a start at 100 and at 200 units and a dashed line at 10 units. Left, a full enzyme: two nearly parallel lines reach 10 units after 10 and after 20 hours. Right, an enzyme with much room: two curves that fall by halves reach 10 units after 10 and after 13 hours."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-busy-enzyme", "source": "figs/P4/p4-02-busy-enzyme.py", "function": "enzyme", "labels": ["fig:fad-busy-enzyme"], "sha256": "9c72b4e4a1f73f3ae9cd4a64e5e2965b0cd2b9170336f27670a15cbaf491fbcb", "kind": "graph", "alt": "Two graphs of an amount against hours, each with a start at 100 and at 200 units and a dashed line at 10 units. Left, a full enzyme: two nearly parallel lines reach 10 units after 10 and after 20 hours. Right, an enzyme with much room: two curves that fall by halves reach 10 units after 10 and after 13 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

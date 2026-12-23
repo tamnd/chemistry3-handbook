@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p4-02-two-that-both-matter from figs/P4/p4-02-two-that-both-matter.py, function both; fig:fad-two-that-both-matter -->
-<metadata id="m3-figure">{"name": "p4-02-two-that-both-matter", "source": "figs/P4/p4-02-two-that-both-matter.py", "function": "both", "labels": ["fig:fad-two-that-both-matter"], "sha256": "e40c3069a92b8b1a5f912d4b0f8c95de7997ab5c5ccf073c4e5334ef8e10ca3e", "kind": "graph", "alt": "Left, B falls from 30 and A from 20 millimoles per litre in 300 seconds. Two arrows of the same length, 10, stand between the curves. Right, the logarithm of B over A rises on a straight line from 0.41 to 1.91."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-two-that-both-matter", "source": "figs/P4/p4-02-two-that-both-matter.py", "function": "both", "labels": ["fig:fad-two-that-both-matter"], "sha256": "1804fca85994c3ed7578e2279f293bb80581ea88b20c99f176acccebefa85ceb", "kind": "graph", "alt": "Left, B falls from 30 and A from 20 millimoles per litre in 300 seconds. Two arrows of the same length, 10, stand between the curves. Right, the logarithm of B over A rises on a straight line from 0.41 to 1.91."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

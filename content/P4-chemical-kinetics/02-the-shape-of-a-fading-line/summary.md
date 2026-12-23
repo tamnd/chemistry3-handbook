@@ -14,7 +14,7 @@ Five orders, each with its curve, the view that makes it straight, its half-live
 - *Two halves.* The second half-life over the first gives the order. Each percent of error in the times costs 0.02 in the order (@law:fad-half-lives).
 - *Excess.* It makes one partner stand still. The constant that you read is too small by $1/(2m)$, and one run says nothing about the partner in excess (@def:fad-isolation).
 - *Two partners.* Their difference stays, and the logarithm of their quotient runs on a line (@der:fad-two-partners). The rule of the two halves is not fair here.
-- *How far.* A run that stops before the half cannot tell order one from order two. Two half-lives are a good habit.
+- *How far.* With points that jump by 1 percent, a run to 30 percent cannot tell order one from order two. Two half-lives are a good habit.
 - *The labs.* A bottle has an order near one half, and the skin of its jet moves it (@lab:fad-emptying-bottle). Three points cannot choose between a power and a line, and a weak solution would be the better next question (@lab:fad-three-points).
 
 ## The formulas and their limits

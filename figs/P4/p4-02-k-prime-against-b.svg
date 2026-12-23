@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.26pt" height="146.99pt" viewBox="0 0 375.26 146.99">
 <!-- figure p4-02-k-prime-against-b from figs/P4/p4-02-k-prime-against-b.py, function answers; fig:fad-k-prime-against-b -->
-<metadata id="m3-figure">{"name": "p4-02-k-prime-against-b", "source": "figs/P4/p4-02-k-prime-against-b.py", "function": "answers", "labels": ["fig:fad-k-prime-against-b"], "sha256": "2a8e59b9bcf4ed79214b4b542534b9d5303a6b8523299007f41bea7fc2bb4e3b", "kind": "graph", "alt": "Three graphs of the constant k prime against the amount of B, each with six points. In the first the points lie on a line through zero. In the second they lie on a line that starts at 0.012 above zero. In the third they rise fast at first and then bend to the right."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-k-prime-against-b", "source": "figs/P4/p4-02-k-prime-against-b.py", "function": "answers", "labels": ["fig:fad-k-prime-against-b"], "sha256": "8433e047ae5bf92298ed665f7812eacfada62cd3400b349910cdb21661f9dc85", "kind": "graph", "alt": "Three graphs of the constant k prime against the amount of B, each with six points. In the first the points lie on a line through zero. In the second they lie on a line that starts at 0.012 above zero. In the third they rise fast at first and then bend to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

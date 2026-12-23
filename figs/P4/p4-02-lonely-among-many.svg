@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure p4-02-lonely-among-many from figs/P4/p4-02-lonely-among-many.py, function lonely; fig:fad-lonely-among-many -->
-<metadata id="m3-figure">{"name": "p4-02-lonely-among-many", "source": "figs/P4/p4-02-lonely-among-many.py", "function": "lonely", "labels": ["fig:fad-lonely-among-many"], "sha256": "6a27d84fec83ab625ed9716e240183caf0fe689364deef43691551522428ebab", "kind": "particles", "alt": "Two boxes. In the left one lie four blue balls among forty grey ones. In the right one the blue balls are gone, there are four orange pairs, and thirty-six grey balls are left."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-lonely-among-many", "source": "figs/P4/p4-02-lonely-among-many.py", "function": "lonely", "labels": ["fig:fad-lonely-among-many"], "sha256": "4a918aa7842a7540cd5f21f790132e4305a9fffa45809dc3510e79679f388e31", "kind": "particles", "alt": "Two boxes. In the left one lie four blue balls among forty grey ones. In the right one the blue balls are gone, there are four orange pairs, and thirty-six grey balls are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

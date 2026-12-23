@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure p4-02-full-surface from figs/P4/p4-02-full-surface.py, function surface; fig:fad-full-surface -->
-<metadata id="m3-figure">{"name": "p4-02-full-surface", "source": "figs/P4/p4-02-full-surface.py", "function": "surface", "labels": ["fig:fad-full-surface"], "sha256": "33616002ea91a9d27b46678d6eacae9a8f2492a8f32ef81e4845e5124640768d", "kind": "particles", "alt": "Three boxes with a metal surface at the foot and eight places on it. In the first box three molecules are in the gas and two places are taken. In the second box twelve molecules are in the gas and all eight places are taken. In the third box twenty-four molecules are in the gas, and still eight places are taken."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-full-surface", "source": "figs/P4/p4-02-full-surface.py", "function": "surface", "labels": ["fig:fad-full-surface"], "sha256": "248278ff41d93d3ed7b2337a909f54065b990b01d22b9f82821025e1d7fb364b", "kind": "particles", "alt": "Three boxes with a metal surface at the foot and eight places on it. In the first box three molecules are in the gas and two places are taken. In the second box twelve molecules are in the gas and all eight places are taken. In the third box twenty-four molecules are in the gas, and still eight places are taken."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

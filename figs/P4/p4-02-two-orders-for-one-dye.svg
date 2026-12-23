@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure p4-02-two-orders-for-one-dye from figs/P4/p4-02-two-orders-for-one-dye.py, function two; fig:fad-two-orders-for-one-dye -->
-<metadata id="m3-figure">{"name": "p4-02-two-orders-for-one-dye", "source": "figs/P4/p4-02-two-orders-for-one-dye.py", "function": "two", "labels": ["fig:fad-two-orders-for-one-dye"], "sha256": "bb650cc5796688dc82b3583910c99b9c13d5cd8665123986677f6c194431326b", "kind": "graph", "alt": "Left, two curves of the colour from 1 that cross at one half after one half-life. The curve of order 0.24 reaches a quarter after 1.59 and ends at 2.4. The curve of order one reaches a quarter after 2. Right, on an axis of logarithms order one is a straight line, and order 0.24 bends down."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-two-orders-for-one-dye", "source": "figs/P4/p4-02-two-orders-for-one-dye.py", "function": "two", "labels": ["fig:fad-two-orders-for-one-dye"], "sha256": "147a426c364a2b43d41cae93e81495f2e018bc3b67f6754fca48c27f1f1b862e", "kind": "graph", "alt": "Left, two curves of the colour from 1 that cross at one half after one half-life. The curve of order 0.24 reaches a quarter after 1.59 and ends at 2.4. The curve of order one reaches a quarter after 2. Right, on an axis of logarithms order one is a straight line, and order 0.24 bends down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

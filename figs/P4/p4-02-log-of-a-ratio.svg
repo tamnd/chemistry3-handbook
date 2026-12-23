@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure p4-02-log-of-a-ratio from figs/P4/p4-02-log-of-a-ratio.py, function views; fig:fad-log-of-a-ratio -->
-<metadata id="m3-figure">{"name": "p4-02-log-of-a-ratio", "source": "figs/P4/p4-02-log-of-a-ratio.py", "function": "views", "labels": ["fig:fad-log-of-a-ratio"], "sha256": "2b1b6b0079534c659eeade9cb54f05524582a59b37c061967c6f2f6d2d2a249a", "kind": "graph", "alt": "Three graphs of one run, each with a dashed straight line from its first point to its last. The logarithm of A falls and lies below its dashed line. One over A rises and lies below its dashed line, and it gets steeper. The logarithm of B over A lies on its line."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-log-of-a-ratio", "source": "figs/P4/p4-02-log-of-a-ratio.py", "function": "views", "labels": ["fig:fad-log-of-a-ratio"], "sha256": "436653432cd1cc8dc94d7b36721f5e6448c379664f30329deee4fd9d90dd1eef", "kind": "graph", "alt": "Three graphs of one run, each with a dashed straight line from its first point to its last. The logarithm of A falls and lies below its dashed line. One over A rises and lies below its dashed line, and it gets steeper. The logarithm of B over A lies on its line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

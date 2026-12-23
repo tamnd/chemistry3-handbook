@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="140.47pt" viewBox="0 0 292.75 140.47">
 <!-- figure p4-02-check-mixture from figs/P4/p4-02-check-mixture.py, function mixture; fig:fad-check-mixture -->
-<metadata id="m3-figure">{"name": "p4-02-check-mixture", "source": "figs/P4/p4-02-check-mixture.py", "function": "mixture", "labels": ["fig:fad-check-mixture"], "sha256": "9c01019b2b44f4a13c8e522a2ab48b23038cef9cc356f8eec07ae4abcd50a425", "kind": "graph", "alt": "Two curves against time. One starts at 1.0 and comes to rest at 0.4. The other starts at 0.6 and goes to zero."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-check-mixture", "source": "figs/P4/p4-02-check-mixture.py", "function": "mixture", "labels": ["fig:fad-check-mixture"], "sha256": "ba81fe5c65e0e6135219dd3458dec91ebefd0fcc12d0598cd1d51dd278e57af1", "kind": "graph", "alt": "Two curves against time. One starts at 1.0 and comes to rest at 0.4. The other starts at 0.6 and goes to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

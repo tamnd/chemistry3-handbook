@@ -7,7 +7,7 @@ Stop after the question in each box, and answer it before you read on.
 ::: misconception mis:fad-coefficient-is-order (The number in front is the order)
 The equation is $\ce{2N2O5 -> 4NO2 + O2}$. What is the order in $\ce{N2O5}$?
 
-You do not know it from the equation. The gas of 1921 has order one, and its number in front is 2. Write $\ce{N2O5 -> 2NO2 + 1/2 O2}$ and the number is 1, and the molecules have not noticed. A thing that changes with your pen cannot be a property of the molecules (@pit:fas-order-from-the-equation in P2). In two studies, students had to find a rate law from a table of rates, 15 of them in the first and 768 in the second [@becker2017; @brandriet2018]. We read only the abstracts of both, so we give no number for this idea. Only for a single step, one meeting of molecules, does the equation give the order. Chapter 4 begins there. Until then, take the order from a run (@sec:four-ways-to-an-order).
+You do not know it from the equation. The gas of 1921 has order one, and its number in front is 2. Write $\ce{N2O5 -> 2NO2 + 1/2 O2}$ and the number is 1, and the molecules have not noticed. A thing that changes with your pen cannot be a property of the molecules (@pit:fas-order-from-the-equation in P2). In two studies, students had to find a rate law from a table of rates, 15 of them in the first and 768 in the second [@becker2017; @brandriet2018]. The abstract of the first names this idea among the ways of the students. We read only the abstracts of both, so we give no number for it. Only for a single step, one meeting of molecules, does the equation give the order. Chapter 4 begins there. Until then, take the order from a run (@sec:four-ways-to-an-order).
 :::
 
 ::: figure fig:fad-error-coefficient-is-order {fig=p4-02-error-coefficient-is-order width=1}
@@ -17,7 +17,7 @@ Two people write one reaction with other numbers. Each of them reads "the order"
 ::: misconception mis:fad-one-half-life (Every decay has one half-life)
 A label says: "half-life 6 hours". After 12 hours a quarter is left. True?
 
-Only for order one. In that case the half-life belongs to the substance, and you may print it on a label. For each other order it belongs to the *start* as well. For order zero the second half-life is 3 hours, and nothing is left after 12. For order two it takes 12 hours more. So a half-life without an order or a start is half a sentence (@sec:fad-half-lives). A study followed 40 students through problems of the orders zero and two, the two cases in which this habit hurts [@rodriguez2019]. We read its abstract.
+Only for order one. In that case the half-life belongs to the substance, and you may print it on a label. For each other order it belongs to the *start* as well. For order zero the second half-life is 3 hours, and nothing is left after 12. For order two it takes 12 hours more. So a half-life without an order or a start is half a sentence (@sec:fad-half-lives). A study asked 44 students about the half-life of a reaction of order zero. Its abstract says that their view of the half-life "seemed restricted to first-order decay reactions" [@bain2018a]. We read only the abstract.
 :::
 
 ::: misconception mis:fad-bends-so-first (It bends, so it is of order one)

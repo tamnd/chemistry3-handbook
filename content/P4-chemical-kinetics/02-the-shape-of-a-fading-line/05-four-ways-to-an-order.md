@@ -51,7 +51,7 @@ The largest gap between the best curve of order one and the truth, against the p
 :::
 
 ::: figure fig:fad-follow-longer {fig=p4-02-follow-longer width=1 interactive=follow-longer}
-The same invented points with the best curves of order one and order two. Move the end of the run. On the left both curves go through all points. When do you begin to believe one of them?
+The same invented points with the best curves of order one and order two. Move the end of the run. On the left both curves go through all points. The bars show the mean miss, and the table has the largest gap. When do you begin to believe one of them?
 :::
 
 So an answer such as "order one, by a run to 40 percent" is no answer. It is a wish. Before you stop a run, ask which other law you want to rule out, and go on until it *must* show. Two half-lives, or 75 percent, are a good habit. Chapter 3 shows how to look at the points when they do not all lie on the curve.
@@ -83,7 +83,7 @@ $$ m = \frac{\ln(0.313/0.230)}{\ln(0.024/0.016)} = 0.76. $$
 The three constants at 21 °C against the hydroxide [@salahudeen2020], with a straight line and with a power. Both go through the points. They part where nobody has measured.
 :::
 
-And now comes the step to look at. The paper takes the *constant half-life* as a sign that the *whole* reaction has order one. If the sum is one and the hydroxide has 0.76, then the dye gets what is left, $1 - 0.76 = 0.24$.
+And now comes the step to look at. The paper takes the *constant half-life* as a sign that the *whole* reaction has order one. If the sum is one and the hydroxide has 0.76, then the dye gets what is left, $1 - 0.76 = 0.24$. (The abstract of the paper has these two numbers the other way round. We follow its calculation and its rate law.)
 
 Do you see it? A constant half-life in a large excess speaks of the dye only. The hydroxide does not move in a run, so it cannot show itself in the half-life. The straight lines say that the dye has the order one. With this and the 0.76 the sum is about 1.8.
 

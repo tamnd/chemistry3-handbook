@@ -53,7 +53,7 @@ The three constants at 21 °C on two kinds of axes, with both laws. On the left 
 | 0.04 | 0.480 | 0.440 | 1.09 | 1.4 |
 | 0.08 | 0.898 | 0.711 | 1.26 | 0.8 |
 
-Most people reach for the strongest solution first. But look at the last column. At 0.08 mol/L half of the colour is gone in less than a minute, and the authors had two readings in a minute. The *weak* solution is the better question. At 0.002 mol/L the two laws differ by a half, and the run is slow enough to follow. The hydroxide is still 76 times the dye, so the excess costs less than one percent.
+Most people reach for the strongest solution first. But look at the last column. At 0.08 mol/L half of the colour is gone in less than a minute, and the authors had two readings in a minute. The *weak* solution is the better question. At 0.002 mol/L the two laws differ by a half, and the run is slow enough to follow. The hydroxide is still 76 times the dye, so the excess costs less than one percent. The paper names an earlier study on this side, with 0.0007 to 0.0034 mol/L at 25 and 40 °C. We have not read it.
 
 ::: figure fig:fad-the-point-that-decides {fig=p4-02-the-point-that-decides width=1}
 How far the two laws are apart, in percent, against the hydroxide. Between the measured points they agree within 2 percent. On both sides they part. The grey region has half-lives under a minute, too fast for a reading each 30 seconds.

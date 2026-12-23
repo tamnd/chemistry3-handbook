@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.21pt" height="174.97pt" viewBox="0 0 294.21 174.97">
 <!-- figure p4-02-some-curves-end from figs/P4/p4-02-some-curves-end.py, function ends; fig:fad-some-curves-end -->
-<metadata id="m3-figure">{"name": "p4-02-some-curves-end", "source": "figs/P4/p4-02-some-curves-end.py", "function": "ends", "labels": ["fig:fad-some-curves-end"], "sha256": "a2a4932ac2c2e3068d312b59b3f7923f4a478739efbb454aaa0990f7b0da9145", "kind": "graph", "alt": "Six rows for the orders 0, one half, 1, three halves, 2 and 3 on an axis of half-lives with logarithms, from 1 to 100. An open ring marks a tenth and a filled dot a hundredth. Order 0: 1.8 and 1.98, one half: 2.3 and 3.1, one: 3.3 and 6.6, three halves: 5.2 and 21.7, two: 9 and 99, three: 33 and an arrow that leaves the picture. A cross bar marks the end for the first two."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-some-curves-end", "source": "figs/P4/p4-02-some-curves-end.py", "function": "ends", "labels": ["fig:fad-some-curves-end"], "sha256": "6fa3fcce703f11ecada838d0492913ee3c507fcbce7ca74994e8a74b79655405", "kind": "graph", "alt": "Six rows for the orders 0, one half, 1, three halves, 2 and 3 on an axis of half-lives with logarithms, from 1 to 100. An open ring marks a tenth and a filled dot a hundredth. Order 0: 1.8 and 1.98, one half: 2.3 and 3.1, one: 3.3 and 6.6, three halves: 5.2 and 21.7, two: 9 and 99, three: 33 and an arrow that leaves the picture. A cross bar marks the end for the first two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.61pt" height="151.16pt" viewBox="0 0 371.61 151.16">
 <!-- figure p4-02-opening-four-curves from figs/P4/p4-02-opening-four-curves.py, function opening; fig:fad-opening-four-curves -->
-<metadata id="m3-figure">{"name": "p4-02-opening-four-curves", "source": "figs/P4/p4-02-opening-four-curves.py", "function": "opening", "labels": ["fig:fad-opening-four-curves"], "sha256": "738fff7786c22b98944dffff9463788022fb6a7657ad2e1be0b265d77681c116", "kind": "graph", "alt": "What is left against the time in ticks of a clock. Four curves begin at 100 and meet again at 50 after ten ticks. Between these two points they lie close beside each other. A sheet of paper hides everything after ten ticks."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-opening-four-curves", "source": "figs/P4/p4-02-opening-four-curves.py", "function": "opening", "labels": ["fig:fad-opening-four-curves"], "sha256": "ae02330d6cfce14e1e29f8e2407efaad9484ae13404ed3af67d195af3c11c9d0", "kind": "graph", "alt": "What is left against the time in ticks of a clock. Four curves begin at 100 and meet again at 50 after ten ticks. Between these two points they lie close beside each other. A sheet of paper hides everything after ten ticks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

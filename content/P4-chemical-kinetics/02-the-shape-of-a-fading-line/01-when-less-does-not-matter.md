@@ -36,7 +36,7 @@ A substance starts at $c_0 = 100$ units, and an enzyme with $K_\mathrm{M} = 5$ u
 
 *The first half* by @eq:fad-busy-time: $(50 + 5\ln 2)/5 = 53.5/5 = 10.7$ minutes. This is only 7 percent more than the line says.
 
-*After 20 minutes* the right side is 100, so $c = 5\ln(100/c)$. Try $c = 10$: the right side is 11.5. Try 11: it is 11.04. So $c = 11$ units. When the straight line says "empty", 11 percent of the substance is still there. From now on it goes away by halves, and each half takes a little more than $5\ln 2/5 = 0.7$ minutes.
+*After 20 minutes* the right side is 100, so $c = 5\ln(100/c)$. Try $c = 10$: the right side is 11.5. Try 11: it is 11.04. So $c = 11$ units. When the straight line says "empty", 11 percent of the substance is still there. From here the halves get shorter and shorter: 1.8 minutes, then 1.2, then 1.0. They come close to $5\ln 2/5 = 0.7$ minutes, and that is order one.
 :::
 
 ::: figure fig:fad-line-that-must-break {fig=p4-02-line-that-must-break width=1}

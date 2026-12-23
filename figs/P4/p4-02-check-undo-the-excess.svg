@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.66pt" height="147.67pt" viewBox="0 0 293.66 147.67">
 <!-- figure p4-02-check-undo-the-excess from figs/P4/p4-02-check-undo-the-excess.py, function undo; fig:fad-check-undo-the-excess -->
-<metadata id="m3-figure">{"name": "p4-02-check-undo-the-excess", "source": "figs/P4/p4-02-check-undo-the-excess.py", "function": "undo", "labels": ["fig:fad-check-undo-the-excess"], "sha256": "7ae070c519e5409f2834b33b0b8035b4c36e54c42f98f1847f7a046f9052abb9", "kind": "graph", "alt": "The constant k prime against B from 0 to 0.3 for three reactions. Reaction 1 rises on a line from zero. Reaction 2 is a flat line at 0.020. Reaction 3 rises slowly on a line that starts above zero."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-check-undo-the-excess", "source": "figs/P4/p4-02-check-undo-the-excess.py", "function": "undo", "labels": ["fig:fad-check-undo-the-excess"], "sha256": "eb7cc17910a5539ebb2a43e5271c803498b62310110597025dc29a7252c68602", "kind": "graph", "alt": "The constant k prime against B from 0 to 0.3 for three reactions. Reaction 1 rises on a line from zero. Reaction 2 is a flat line at 0.020. Reaction 3 rises slowly on a line that starts above zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

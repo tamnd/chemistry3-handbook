@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.23pt" height="153.12pt" viewBox="0 0 304.23 153.12">
 <!-- figure p4-02-order-is-room from figs/P4/p4-02-order-is-room.py, function room; fig:fad-order-is-room -->
-<metadata id="m3-figure">{"name": "p4-02-order-is-room", "source": "figs/P4/p4-02-order-is-room.py", "function": "room", "labels": ["fig:fad-order-is-room"], "sha256": "b14e210f642befa4cae6fba541fd39834ef4472105deec6b1900fd133efbcb5d", "kind": "graph", "alt": "The order against the concentration in units of K_M, from 0 to 20. The curve starts at 1, is at one half where the concentration is K_M, and creeps down to 0.05 at 19 times K_M."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-order-is-room", "source": "figs/P4/p4-02-order-is-room.py", "function": "room", "labels": ["fig:fad-order-is-room"], "sha256": "f27e1fcd921b86c83a55610c42c4a110711c32a1cf62322977a96b60506b76a8", "kind": "graph", "alt": "The order against the concentration in units of K_M, from 0 to 20. The curve starts at 1, is at one half where the concentration is K_M, and creeps down to 0.05 at 19 times K_M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure p4-02-unit-of-k from figs/P4/p4-02-unit-of-k.py, function units; fig:fad-unit-of-k -->
-<metadata id="m3-figure">{"name": "p4-02-unit-of-k", "source": "figs/P4/p4-02-unit-of-k.py", "function": "units", "labels": ["fig:fad-unit-of-k"], "sha256": "e72de05ca8df66ed2ae29387598152569658600be589ae3a8497b7f2f8fe4bd4", "kind": "graph", "alt": "Five cards with the unit of k. Order 0: mol over litre and second. Order one half: the root of mol over the root of litre, over second. Order 1: one over second. Order three halves: the root of litre over the root of mol, over second. Order 2: litre over mol and second. Between two cards stands an arrow."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-unit-of-k", "source": "figs/P4/p4-02-unit-of-k.py", "function": "units", "labels": ["fig:fad-unit-of-k"], "sha256": "8584dc04df385f3b6f7c019fa0f3fe9c166ef4119003b6988d1fe916dc15ff18", "kind": "graph", "alt": "Five cards with the unit of k. Order 0: mol over litre and second. Order one half: the root of mol over the root of litre, over second. Order 1: one over second. Order three halves: the root of litre over the root of mol, over second. Order 2: litre over mol and second. Between two cards stands an arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

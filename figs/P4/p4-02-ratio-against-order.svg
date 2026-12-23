@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.73pt" height="169.59pt" viewBox="0 0 284.73 169.59">
 <!-- figure p4-02-ratio-against-order from figs/P4/p4-02-ratio-against-order.py, function ratio; fig:fad-ratio-against-order -->
-<metadata id="m3-figure">{"name": "p4-02-ratio-against-order", "source": "figs/P4/p4-02-ratio-against-order.py", "function": "ratio", "labels": ["fig:fad-ratio-against-order"], "sha256": "068abfe4eca83cc325de1a716f332738829002c2f9d626a854ac7b6a0c20bfaa", "kind": "graph", "alt": "The order against the second half-life over the first, from 0.5 to 4. The curve rises from 0 at a ratio of 0.5 to 1 at 1, 1.5 at 1.41, 2 at 2 and 3 at 4. A narrow band around it shows the error, about 0.06 in the order. Dots mark the orders 1, three halves and 2."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-ratio-against-order", "source": "figs/P4/p4-02-ratio-against-order.py", "function": "ratio", "labels": ["fig:fad-ratio-against-order"], "sha256": "a3fd1961c6682494e106db701cf6cd9ab2f60e7a11062b0f9ef16462ba16f8d8", "kind": "graph", "alt": "The order against the second half-life over the first, from 0.5 to 4. The curve rises from 0 at a ratio of 0.5 to 1 at 1, 1.5 at 1.41, 2 at 2 and 3 at 4. A narrow band around it shows the error, about 0.06 in the order. Dots mark the orders 1, three halves and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,7 +10,7 @@ Ludwig Wilhelmy's paper of 1850 has an integrated rate law in it, the first that
 
 ## One open question
 
-What is the foot of the dye? The three runs at 21 °C and the two at 6 °C both point to a constant of 0.063 per minute without any hydroxide [@salahudeen2020]. A true reaction should be slower in the cold. We wrote down four guesses: a slow reaction with water, light, an instrument that drifts, and a curve that only looks like a line. We do not know which one is right. The article says nothing about a run without hydroxide, and such a run would answer half of the question.
+What is the foot of the dye? The three runs at 21 °C and the two at 6 °C both point to a constant of 0.063 per minute without any hydroxide [@salahudeen2020]. A true reaction should be slower in the cold. We wrote down four guesses: a slow reaction with water, light, an instrument that drifts, and a curve that only looks like a line. We do not know which one is right. The article says nothing about a run without hydroxide, and such a run would answer half of the question. It names a study in weaker hydroxide (L. D. Felix, 2018), and we have not read it.
 
 ## Where it goes
 

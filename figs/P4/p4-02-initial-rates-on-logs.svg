@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p4-02-initial-rates-on-logs from figs/P4/p4-02-initial-rates-on-logs.py, function fans; fig:fad-initial-rates-on-logs -->
-<metadata id="m3-figure">{"name": "p4-02-initial-rates-on-logs", "source": "figs/P4/p4-02-initial-rates-on-logs.py", "function": "fans", "labels": ["fig:fad-initial-rates-on-logs"], "sha256": "496550c10e8cc0fc58fd566891c6e5e4dc27f3d04792e4afd90ec89b4100d93f", "kind": "graph", "alt": "Two graphs with logarithms on both axes, from 1 to 10. In the left one the two points lie at 1 and 2 and the fan of possible slopes opens wide. In the right one they lie at 1 and 10 and the fan is narrow. The orders are 1.0 with 0.1, and 1.00 with 0.03."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-initial-rates-on-logs", "source": "figs/P4/p4-02-initial-rates-on-logs.py", "function": "fans", "labels": ["fig:fad-initial-rates-on-logs"], "sha256": "a591d37d279a6524ea01b62d5c94f993e536e974fcfca4d88e1a67641378671c", "kind": "graph", "alt": "Two graphs with logarithms on both axes, from 1 to 10. In the left one the two points lie at 1 and 2 and the fan of possible slopes opens wide. In the right one they lie at 1 and 10 and the fan is narrow. The orders are 1.0 with 0.1, and 1.00 with 0.03."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

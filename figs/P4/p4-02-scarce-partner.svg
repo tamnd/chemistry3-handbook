@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p4-02-scarce-partner from figs/P4/p4-02-scarce-partner.py, function scarce_ones; fig:fad-scarce-partner -->
-<metadata id="m3-figure">{"name": "p4-02-scarce-partner", "source": "figs/P4/p4-02-scarce-partner.py", "function": "scarce_ones", "labels": ["fig:fad-scarce-partner"], "sha256": "d9913d40434eae8b99a925a5c43c59887f1e720ce456a6bc3339c765f0d9c11f", "kind": "graph", "alt": "Four curves of A from 1, against the time from 0 to 6. They begin with one slope. At 6 the curve with equal amounts is at 0.14, with 1.5 times as much B at 0.05, with 3 times at 0.01, and with 100 times at 0.003. On the right the same curves on an axis of logarithms fan out."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-scarce-partner", "source": "figs/P4/p4-02-scarce-partner.py", "function": "scarce_ones", "labels": ["fig:fad-scarce-partner"], "sha256": "a123a228cad380e0187624f2cf3f3306f4b4faa6eef65dde59237a0fc07c75eb", "kind": "graph", "alt": "Four curves of A from 1, against the time from 0 to 6. They begin with one slope. At 6 the curve with equal amounts is at 0.14, with 1.5 times as much B at 0.05, with 3 times at 0.01, and with 100 times at 0.003. On the right the same curves on an axis of logarithms fan out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
