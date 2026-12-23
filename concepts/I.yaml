@@ -48,7 +48,7 @@
     vi: giản đồ Latimer
   forms:
     en: [Latimer diagrams]
-  home: I1/03-redox-maps-of-an-element
+  home: I1/03-redox-maps-of-an-element/02-a-line-of-numbers
   prerequisites: [electrode-potential, oxidation-number]
 - id: frost-diagram
   term:
@@ -56,7 +56,7 @@
     vi: giản đồ Frost
   forms:
     en: [Frost diagrams]
-  home: I1/03-redox-maps-of-an-element
+  home: I1/03-redox-maps-of-an-element/03-a-map-with-valleys
   prerequisites: [latimer-diagram, gibbs-energy]
 - id: disproportionation
   term:
@@ -64,7 +64,7 @@
     vi: sự tự oxi hoá khử
   forms:
     en: [disproportionate, disproportionates]
-  home: I1/03-redox-maps-of-an-element
+  home: I1/03-redox-maps-of-an-element/01-two-things-at-once
   prerequisites: [oxidation-number]
 - id: hydride
   term:

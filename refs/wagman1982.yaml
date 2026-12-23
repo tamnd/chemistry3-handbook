@@ -12,3 +12,4 @@ open: true
 note: The last edition of the tables of the Bureau, in kilojoules at 25 degrees Celsius. It is free to read, but its tables have a copyright notice, so this book cites single values and prints no table from it.
 uses:
   I1/02: The heats of formation of the atoms, of the ions in the gas and in water, and of the salts.
+  I1/03: The Gibbs energies behind the Latimer lines and the Frost maps.
