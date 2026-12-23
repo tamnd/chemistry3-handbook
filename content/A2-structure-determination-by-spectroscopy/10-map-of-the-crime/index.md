@@ -10,7 +10,7 @@ Ten carbon lines and nine proton signals lie on the table. Every line has been r
 
 The substance is linalool, 3,7-dimethylocta-1,6-dien-3-ol. More than 200 species of plants make it, and the scent of lavender is one of its homes [@wikipedialinalool2026]. Forget the name for an hour. We pretend that we have only the lists, and we work like people who do not know the answer. You need no bottle for that, and nobody has to smell at one.
 
-The formula is $\ce{C10H18O}$, so $D = 2$. The carbon list is short. Each line has a letter, from the left:
+The formula is $\ce{C10H18O}$, so $D = 2$ (@eq:clu-count). The carbon list is short. Each line has a letter, from the left:
 
 | A | B | C | D | E | F | G | H | I | J |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

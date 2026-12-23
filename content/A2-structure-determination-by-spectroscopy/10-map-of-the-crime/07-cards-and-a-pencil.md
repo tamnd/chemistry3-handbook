@@ -50,7 +50,7 @@ No person has done this lab yet. We tried it on paper only, by writing down all 
 | only the joint I to C | one: linalool |
 | only the joint E to F | two: linalool and the second molecule of @fig:crs-other-ways |
 
-The joint of the two cards in the middle says least, because both suspects have it. A clue that all suspects can explain strikes out nobody. In Chapter 1 you met the same thing in the table of suspects, as a column in which nobody gets a line.
+The joint of the two cards in the middle says least, because both suspects have it. What all suspects can explain is no clue for this list (@def:clu-clue). In the table of suspects of @sec:clu-strike-table it would be a line without a cross.
 
 ## Where paper is not like a molecule {#sec:crs-string-wrong}
 
