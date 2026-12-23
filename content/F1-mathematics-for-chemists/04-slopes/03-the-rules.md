@@ -190,7 +190,7 @@ Now a formula in which everything comes together. The rate constant of a reactio
 
 $$ k = A\,\mathrm{e}^{-E_\mathrm{a}/RT}, $$
 
-and P2, Chapter 6, tells why. How much faster is a reaction when it gets one kelvin warmer? Take the logarithm first. It turns the product into a sum, $\ln k = \ln A - E_\mathrm{a}/RT$. The first term is fixed. In the second the unknown stands in $1/T$, whose slope is $-1/T^2$. Minus times minus is plus:
+and P2, Chapter 6, tells why. $E_\mathrm{a}$ is the activation energy, an energy for each mole that belongs to the reaction. $A$ is a fixed factor with the same unit as $k$. How much faster is a reaction when it gets one kelvin warmer? Take the logarithm first. It turns the product into a sum, $\ln k = \ln A - E_\mathrm{a}/RT$. The first term is fixed. In the second the unknown stands in $1/T$, whose slope is $-1/T^2$. Minus times minus is plus:
 
 <!-- chb:allow U004 the logarithm takes the pure number of k; the text says why the unit does not matter for the slope -->
 $$ \frac{\mathrm{d}\ln k}{\mathrm{d}T} = \frac{E_\mathrm{a}}{R\,T^2}. $$ {#eq:slo-arrhenius}

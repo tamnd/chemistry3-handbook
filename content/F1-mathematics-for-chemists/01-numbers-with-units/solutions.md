@@ -238,7 +238,7 @@ For part 2 look at @ex:uni-rate. For part 4 ask what doubles and what halves whe
 
 ::: solution exr:uni-fastest-reaction
 1. $k_\mathrm{B}T$ has $\mathrm{kg\,m^2/s^2}$ and $\eta$ has $\mathrm{kg/(m\,s)}$. The quotient has $\mathrm{m^3/s}$. The kilogram must leave, so only a quotient can do it, and a power other than 1 would give another unit.
-2. $1.3807 \times 10^{-23} \times 298.15/(0.890 \times 10^{-3}) = 4.63 \times 10^{-18}\,\mathrm{m^3/s}$. With $6.022 \times 10^{23}$ molecules in a mole and 1000 L in a cubic metre it is $2.8 \times 10^{9}$ L/(mol s).
+2. $1.3806 \times 10^{-23} \times 298.15/(0.890 \times 10^{-3}) = 4.63 \times 10^{-18}\,\mathrm{m^3/s}$. With $6.022 \times 10^{23}$ molecules in a mole and 1000 L in a cubic metre it is $2.8 \times 10^{9}$ L/(mol s).
 3. The third. It is 180,000 times larger than our estimate, and a pure number in front of such a size would be odd. The second is 1.4 times larger, and this is within what an unknown number can do. The first is below the limit: only one meeting in a few hundred leads to a reaction. You can be sure about the third, but not about a constant of $3 \times 10^{10}$. Ions of opposite charge pull at each other, for example, and a pull is not in our list.
 4. A ball with twice the radius is twice as easy to hit from far away. But by $D = k_\mathrm{B}T/(6\pi\eta r)$ it also moves half as fast. The two effects cancel, and this is why the size does not appear.
 :::
