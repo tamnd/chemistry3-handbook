@@ -1,0 +1,56 @@
+# O1, chapter 3. Chloromethane, methanol and ethene with the calculated charge on their skin (B3LYP/def2-TZVPD, the data folder charges-o1). The skin is at 1.2 times
+# the radius of each atom, and the steps of colour are those of the still picture figs/O1/o1-03-rich-and-poor-turn.py. The view at the start is its upper row.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn the molecules, degrees", vi: "Xoay các phân tử, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: chloromethane
+    label: {en: "Red on the skin that you see: chloromethane", vi: "Phần đỏ trên bề mặt nhìn thấy: chloromethane"}
+    unit: "%"
+    digits: 0
+  - key: methanol
+    label: {en: "Methanol", vi: "Methanol"}
+    unit: "%"
+    digits: 0
+  - key: ethene
+    label: {en: "Ethene", vi: "Ethene"}
+    unit: "%"
+    digits: 0
+say:
+  both:
+    en: "You see a rich part and a poor part of chloromethane. Look for the view with no red."
+    vi: "Bạn thấy cả phần giàu và phần nghèo electron của chloromethane. Hãy tìm hướng nhìn không có màu đỏ."
+  carbon:
+    en: "You look at the end of carbon. The chlorine atom is hidden behind it, and the whole end is poor."
+    vi: "Bạn đang nhìn vào đầu carbon. Nguyên tử chlorine bị che phía sau, và cả đầu này đều nghèo electron."
+  chlorine:
+    en: "You look at the end of chlorine. From here nothing tells you that the carbon atom behind it is poor."
+    vi: "Bạn đang nhìn vào đầu chlorine. Từ phía này không có gì cho biết nguyên tử carbon phía sau nghèo electron."
+  hidden:
+    en: "From here methanol shows no red. Its rich side, at the lone pairs, is turned away from you."
+    vi: "Từ phía này methanol không có màu đỏ. Phía giàu electron của nó, nơi có các cặp electron riêng, quay ra xa bạn."
+# The part of the visible skin with a potential on the red side of the middle step, counted on the grid of the program.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {chloromethane: 48.15161441272812, methanol: 33.40436867341502, ethene: 39.138665404637955, say: both}
+  - in: {turn: 0, tilt: -90}
+    out: {chloromethane: 2.4601063829787235, methanol: 52.02440377149196, ethene: 19.79448350459708, say: carbon}
+  - in: {turn: 0, tilt: 90}
+    out: {chloromethane: 92.02127659574468, methanol: 3.660565723793677, ethene: 20.335316387236343, say: chlorine}
+  - in: {turn: 90, tilt: 0}
+    out: {chloromethane: 48.61176470588235, methanol: 55.13767629281397, ethene: 6.866325785244705, say: both}
+  - in: {turn: -90, tilt: 0}
+    out: {chloromethane: 48.61176470588235, methanol: 0, ethene: 6.866325785244705, say: hidden}
+  - in: {turn: 35, tilt: -60}
+    out: {chloromethane: 19.46564885496183, methanol: 60.614525139664806, ethene: 23.234501347708896, say: both}
