@@ -1,0 +1,2 @@
+- Added: Chapter 13 of volume P2 in Vietnamese, "Một cốc nước biển", with its 42 figures, its labs, its problems and its solutions.
+- Changed: decimals in displayed equations of Chapter 13 of volume P2 are written so that each language prints its own decimal sign.
