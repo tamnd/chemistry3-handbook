@@ -38,6 +38,6 @@ checks:
   - in: {p: 100}
     out: {Tm: -0.7335, ice: 194.535, water: 178.398, say: little}
   - in: {p: 200}
-    out: {Tm: -1.4744091, ice: 391.035, water: 358.598, say: more}
+    out: {Tm: -1.4744090909090912, ice: 391.035, water: 358.598, say: more}
   - in: {p: 400}
-    out: {Tm: -2.9562273, ice: 784.035, water: 718.998, say: more}
+    out: {Tm: -2.956227272727273, ice: 784.035, water: 718.998, say: more}

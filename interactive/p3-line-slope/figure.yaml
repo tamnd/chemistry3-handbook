@@ -35,7 +35,7 @@ say:
 # computed again in Python: 0.101325 v/s and 10 v/s
 checks:
   - in: {s: 22, v: -1.6}
-    out: {one: -0.0073690909, ten: -0.72727273, say: left}
+    out: {one: -0.0073690909, ten: -0.7272727272727273, say: left}
   - in: {s: 22, v: 0}
     out: {one: 0.0, ten: 0.0, say: same}
   - in: {s: 50, v: 15}

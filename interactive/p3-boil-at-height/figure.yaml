@@ -33,10 +33,10 @@ say:
 # computed again in Python from the same formula and table
 checks:
   - in: {h: 0}
-    out: {p: 1.0126033, t: 99.956033, say: sea}
+    out: {p: 1.0126033107356192, t: 99.956033, say: sea}
   - in: {h: 2.2}
     out: {p: 0.7871574, t: 93.058753, say: city}
   - in: {h: 5.3}
-    out: {p: 0.53864985, t: 83.191733, say: high}
+    out: {p: 0.53864985, t: 83.19173275741025, say: high}
   - in: {h: 8.8}
-    out: {p: 0.33911329, t: 71.945171, say: top}
+    out: {p: 0.33911328617734954, t: 71.945171, say: top}
