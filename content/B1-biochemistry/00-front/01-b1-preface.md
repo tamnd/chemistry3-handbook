@@ -4,7 +4,7 @@ title: Preface
 
 Break an egg into a pan. The clear part runs like thin syrup. A few minutes later it is white and firm, and no way of cooling makes it clear again. Nobody added anything, and the atoms of the white are the same as before. Each large molecule in it has the same bonds along its chain. What changed is the shape of the chains and what they do to each other.
 
-This is a book about such molecules. Living things are made of them, and so are bread, wool, milk and paper. They look like a subject for people with a very good memory: twenty amino acids, hundreds of enzymes, thousands of names. This volume begins at another end. It asks three questions of each molecule. *Which weak forces hold it? Which charge has it at this pH? How fast does it do its work?* You bring the answers with you, because they are the chemistry of Volumes O1 and P2.
+This is a book about such molecules. Living things are made of them, and so are bread, wool, milk and paper. They look like a subject for people who keep long lists in their heads: twenty amino acids, hundreds of enzymes, thousands of names. This volume begins at another end. It asks three questions of each molecule. *Which weak forces hold it? Which charge has it at this pH? How fast does it do its work?* You bring the answers with you, because they are the chemistry of Volumes O1 and P2.
 
 One habit comes back on many pages: **first count, then name.** How many molecules of water are in a bacterium, and how many proteins? How many free protons? Which part of the seats of haemoglobin is taken? A number shows what a thing is for, and after that its name is easy to keep.
 
