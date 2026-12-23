@@ -1,0 +1,54 @@
+# P4, chapter 12. A salt that takes no part changes the rate constant of a step between two ions. The law of the text, for water at 25 °C and
+# up to 0.1 mol/L. The still picture is figs/P4/p4-12-add-the-salt.py: the products +2, 0 and -2 at 0.05 mol/L.
+inputs:
+  - key: za
+    label: {en: "Charge of A", vi: "Điện tích của A"}
+    min: -3
+    max: 3
+    step: 1
+    start: 2
+  - key: zb
+    label: {en: "Charge of B", vi: "Điện tích của B"}
+    min: -3
+    max: 3
+    step: 1
+    start: 1
+  - key: salt
+    label: {en: "Ionic strength <var>I</var>", vi: "Lực ion <var>I</var>"}
+    unit: "mol/L"
+    min: 0
+    max: 0.1
+    step: 0.005
+    start: 0.05
+readout:
+  - key: product
+    label: {en: "Product of the charges", vi: "Tích của hai điện tích"}
+    digits: 0
+  - key: factor
+    label: {en: "<var>k</var>/<var>k</var><sub>0</sub>", vi: "<var>k</var>/<var>k</var><sub>0</sub>"}
+    digits: 2
+say:
+  pure:
+    en: "No salt yet. Add a little, and look at the first part of the curve: it is the steepest."
+    vi: "Chưa có muối. Hãy thêm một ít và nhìn phần đầu của đường cong: đó là phần dốc nhất."
+  neutral:
+    en: "One partner has no charge. There is nothing that a cloud of ions could weaken, and the salt does nothing."
+    vi: "Một bên không có điện tích. Đám mây ion không có gì để làm yếu đi, và muối không có tác dụng."
+  same:
+    en: "Equal signs. The clouds weaken the push, and the reaction gets faster."
+    vi: "Cùng dấu. Các đám mây ion làm yếu lực đẩy, và phản ứng nhanh hơn."
+  opposite:
+    en: "Opposite signs. The clouds weaken the pull, and the reaction gets slower."
+    vi: "Trái dấu. Các đám mây ion làm yếu lực hút, và phản ứng chậm hơn."
+# From the functions of the figure programs in Python (figs/P4/_p4_12.py).
+checks:
+  - in: {za: 2, zb: 1, salt: 0.05}
+    out: {product: 2, factor: 2.359379247579779, say: same}
+  - in: {za: 2, zb: -1, salt: 0.05}
+    out: {product: -2, factor: 0.423840296563508, say: opposite}
+  - in: {za: 0, zb: 3, salt: 0.1}
+    out: {product: 0, factor: 1.0, say: neutral}
+  - in: {za: -3, zb: 1, salt: 0}
+    out: {product: -3, factor: 1.0, say: pure}
+  - in: {za: -2, zb: -2, salt: 0.1}
+    out: {product: 4, factor: 9.555040655781603, say: same}

@@ -1,0 +1,8 @@
+"second, s": "giây, s"
+"mole, mol": "mol, mol"
+"metre, m": "mét, m"
+"ampere, A": "ampe, A"
+"kilogram, kg": "kilôgam, kg"
+"kelvin, K": "kelvin, K"
+"candela, cd": "candela, cd"
+"Seven boxes, each with a unit and its constant. The second has the caesium frequency, the metre the speed of light c, the kilogram the Planck constant h, the ampere the charge e, the kelvin the Boltzmann constant k, the mole the Avogadro constant, the candela the constant K cd. Arrows go from the second to the metre and the ampere, from the metre to the kilogram, and from the kilogram to the kelvin and the candela. No arrow touches the mole.": "Bảy ô, mỗi ô có một đơn vị và hằng số của nó. Giây có tần số caesium, mét có tốc độ ánh sáng c, kilôgam có hằng số Planck h, ampe có điện tích e, kelvin có hằng số Boltzmann k, mol có hằng số Avogadro, candela có hằng số K cd. Các mũi tên đi từ giây đến mét và ampe, từ mét đến kilôgam, và từ kilôgam đến kelvin và candela. Không mũi tên nào chạm đến mol."

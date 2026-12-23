@@ -1,0 +1,11 @@
+key: nasawebbmirrors2026
+type: web
+title: "Webb's Mirrors"
+publisher: NASA
+year: 2026
+url: https://science.nasa.gov/mission/webb/webbs-mirrors/
+accessed: 2026-12-23
+open: true
+note: "Read for the mass of the beryllium in one segment, about 20 kg, and for why beryllium was chosen."
+uses:
+  I1/06: Why the mirror is made of beryllium, and how heavy a segment is.

@@ -19,19 +19,19 @@ readout:
     unit: "J"
     digits: 0
   - key: gap
-    label: {en: "Gap", vi: "Khoảng cách"}
+    label: {en: "Gap", vi: "Khoảng hở"}
     unit: "J"
     digits: 0
 say:
   few:
     en: "The column at the right is wide. The heat is somewhere between the two sums, and they are far apart."
-    vi: "Cột bên phải còn rộng. Nhiệt lượng nằm giữa hai tổng, và hai tổng còn cách xa nhau."
+    vi: "Cột bên phải còn rộng. Nhiệt nằm ở đâu đó giữa hai tổng, và hai tổng còn cách xa nhau."
   some:
     en: "The column keeps its height and gets thinner. Twice as many strips, half the gap."
-    vi: "Cột giữ nguyên chiều cao và hẹp dần. Số dải gấp đôi thì khoảng cách còn một nửa."
+    vi: "Cột giữ nguyên độ cao và hẹp dần. Số dải gấp đôi thì khoảng hở còn một nửa."
   many:
     en: "The two sums nearly meet. Only one number lies between them for every number of strips: that is the area."
-    vi: "Hai tổng gần gặp nhau. Chỉ có một số nằm giữa hai tổng với mọi số dải: đó là diện tích."
+    vi: "Hai tổng gần gặp nhau. Dù bao nhiêu dải, chỉ có một con số luôn nằm giữa hai tổng: đó là diện tích."
 # By hand for five strips: the heights at 20, 70, 120, 170 and 220 K add up to 86.976 J/K, and 50 K times that is 4348.8 J.
 checks:
   - in: {strips: 5}
