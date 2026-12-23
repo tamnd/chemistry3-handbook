@@ -56,7 +56,7 @@ Bốn học sinh vẽ muối ở thể rắn, và @fig:bon-what-is-salt-votes l�
 :::
 
 ::: figure fig:bon-what-is-salt-votes {fig=p1-09-what-is-salt-votes width=1}
-Dùng cho @exr:bon-what-is-salt. Bốn hình vẽ bên trong một hạt muối. Dấu cộng là ion natri và dấu trừ là ion chloride. Các quả cầu không có dấu là những nguyên tử không mang điện.
+Dùng cho @exr:bon-what-is-salt. Bốn hình vẽ bên trong một hạt muối. Dấu cộng là ion sodium và dấu trừ là ion chloride. Các quả cầu không có dấu là những nguyên tử không mang điện.
 :::
 
 ## Hai ý cùng một lúc

@@ -1,0 +1,73 @@
+# I1, chapter 1. Choose a square of the main groups, rows 2 to 6, and read the five things that the place tells. The rules are those of
+# the section "Five things a place tells", and the price is measured: data/I1/ionization-i1 (refs/kramida2024.yaml). The kinds of the oxides are
+# those of the figure oxide-colours. The still picture is figs/I1/i1-01-five-things-a-place-tells.py, five-things-from-a-place.
+inputs:
+  - key: col
+    label: {en: "Column, 1 to 8 (groups 1, 2, 13 to 18)", vi: "Cột, từ 1 đến 8 (nhóm 1, 2, 13 đến 18)"}
+    min: 1
+    max: 8
+    step: 1
+    start: 6
+  - key: row
+    label: {en: "Row", vi: "Chu kì"}
+    min: 2
+    max: 6
+    step: 1
+    start: 3
+readout:
+  - key: n
+    label: {en: "Outer electrons", vi: "Số electron lớp ngoài"}
+    digits: 0
+  - key: high
+    label: {en: "Highest oxidation number, by the rule", vi: "Số oxi hoá cao nhất, theo quy tắc"}
+    digits: 0
+  - key: low
+    label: {en: "Lowest oxidation number, by the rule", vi: "Số oxi hoá thấp nhất, theo quy tắc"}
+    digits: 0
+  - key: price
+    label: {en: "First electron, measured", vi: "Electron thứ nhất, đo được"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  metal:
+    en: "A metal. It gives electrons and takes none, so 0 is the lowest number here."
+    vi: "Một kim loại. Nó cho electron và không nhận, nên ở đây số thấp nhất là 0."
+  half:
+    en: "A half-metal on the stair. Be careful: the place says that both sides are near."
+    vi: "Một á kim ở trên bậc thang. Hãy cẩn thận: vị trí này cho biết cả hai phía đều ở gần."
+  other:
+    en: "A non-metal. It can share or give all its outer electrons, or fill the shell to eight."
+    vi: "Một phi kim. Nó có thể góp chung hoặc cho hết electron lớp ngoài, hoặc làm đầy lớp đến tám."
+  hole:
+    en: "A hole in the rule for the highest number: oxygen never gets to +6, and fluorine never gets above zero."
+    vi: "Một lỗ hổng của quy tắc về số cao nhất: oxygen không bao giờ đạt +6, và fluorine không bao giờ vượt quá số không."
+  noble:
+    en: "A noble gas with a full shell. The rule names +8, but most of these elements make no such compound."
+    vi: "Một khí hiếm có lớp đầy. Quy tắc cho +8, nhưng phần lớn các nguyên tố này không tạo hợp chất như vậy."
+  unknown:
+    en: "Nobody has seen a piece of astatine. The place still says something, and the price has been measured."
+    vi: "Chưa ai nhìn thấy một mẩu astatine. Vị trí vẫn cho biết đôi điều, và cái giá đã được đo."
+# From a second program (Python). By hand for sulfur in group 16: 16 - 10 = 6 and 6 - 8 = -2.
+checks:
+  - in: {col: 6, row: 3}
+    out: {n: 6, high: 6, low: -2, price: 999.5896520682463, say: other}
+  - in: {col: 1, row: 3}
+    out: {n: 1, high: 1, low: 0, price: 495.8455472758399, say: metal}
+  - in: {col: 3, row: 3}
+    out: {n: 3, high: 3, low: 0, price: 577.5389099586002, say: metal}
+  - in: {col: 4, row: 4}
+    out: {n: 4, high: 4, low: -4, price: 762.1796095353523, say: half}
+  - in: {col: 5, row: 4}
+    out: {n: 5, high: 5, low: -3, price: 944.451497723226, say: half}
+  - in: {col: 6, row: 2}
+    out: {n: 6, high: 6, low: -2, price: 1313.9425595034265, say: hole}
+  - in: {col: 7, row: 2}
+    out: {n: 7, high: 7, low: -1, price: 1681.0465741669784, say: hole}
+  - in: {col: 8, row: 5}
+    out: {n: 8, high: 8, low: 0, price: 1170.3519979581897, say: noble}
+  - in: {col: 7, row: 6}
+    out: {n: 7, high: 7, low: -1, price: 899.0030468814211, say: unknown}
+  - in: {col: 4, row: 6}
+    out: {n: 4, high: 4, low: 0, price: 715.6008233792284, say: metal}
+  - in: {col: 5, row: 5}
+    out: {n: 5, high: 5, low: -3, price: 830.5832716831547, say: half}

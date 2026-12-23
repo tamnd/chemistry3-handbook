@@ -1,0 +1,11 @@
+title: Chuyện gì có thể xảy ra?
+budget: 36
+concepts: [hazard, exposure, risk-assessment, layers-of-protection]
+figures: [f2-01-pan-on-the-stove, f2-01-pan-seen-by-a-chemist, f2-01-look-for-energy, f2-01-drop-under-the-oil, f2-01-one-gram-of-steam, f2-01-three-views-hot-oil, f2-01-how-far-from-the-pan, f2-01-find-eight, f2-01-same-knife-three-places, f2-01-hazard-times-contact, f2-01-four-ways-in, f2-01-strong-in-a-box, f2-01-cut-the-way, f2-01-risk-grid, f2-01-one-deadly-five-small, f2-01-ramp-empty, f2-01-ramp-egg, f2-01-ramp-in-the-margin, f2-01-careful-is-not-a-measure, f2-01-ramp-with-a-hole, f2-01-stop-line, f2-01-ramp-sugar, f2-01-january-2010, f2-01-limit-that-was-spoken, f2-01-hundred-times, f2-01-heat-out-heat-in, f2-01-slices-with-names, f2-01-goggles-last, f2-01-who-knew-what, f2-01-what-changed, f2-01-blame-or-question, f2-01-problem-bench, f2-01-problem-ladder, f2-01-problem-two-sheets, f2-01-lab-two-lists, f2-01-lab-facts-on-slices, f2-01-summary-look-then-act]
+sims: []
+data: [csb-ttu-lessons]
+sources: [usfacooking2026, lfbpanfires2026, nistfluid2026, clp2026, finster2020, poisoncontrolmagnets2026, poisoncontrolbattery2026, csb2011, reason2000, rozin2005, kraus1992, schroeder2016]
+source: content/F2-laboratory-practice-and-safety/01-what-could-go-wrong/chapter.yaml
+source_hash: f3a84e06
+translator: agent:vi-2026-12
+reviewed_by: ""

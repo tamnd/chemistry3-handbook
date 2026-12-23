@@ -31,7 +31,7 @@ assert abs(_by_speed(CUT, COLD) / math.exp(-CUT / COLD) - 1) < 2e-3
 
 @figure("p1-13-energy-shares", size=(FULL, 2.6), kind="graph",
         alt="The share of the meetings against their energy at 298 and at 308 kelvin. Both curves fall from the left and "
-            "nearly cover each other. The part above 10 kilojoule per mole is shaded, and beside it drawn ten times as "
+            "nearly cover each other. The part above 10 kilojoule per mole is shaded, and beside it drawn twenty times as "
             "high: there the curve for 308 kelvin lies above the other one.")
 def energy_shares(c):
     f = ph.Frame(c, (0, 20), (0, 0.42), box=(0, 0, 15, 5.4))
