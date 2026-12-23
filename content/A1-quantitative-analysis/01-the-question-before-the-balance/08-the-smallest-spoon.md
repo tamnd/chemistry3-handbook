@@ -8,10 +8,10 @@ A reference material is a powder or a liquid whose content is known (@def:man-re
 
 ::: lab lab:qst-the-smallest-spoon (The smallest spoon) {kind=data data=srm-certificates}
 
-Here is what the three papers say about the portion [@srm1548b; @srm3233; @srm84l].
+Here is what the three papers say about the portion: the smallest one that is allowed, or the one that the laboratories used [@srm1548b; @srm3233; @srm84l].
 
-| Material | What was measured | Smallest portion, or the portion that was used |
-| ------------------------ | -------------------- | ------------ |
+| Material | What was measured | Portion |
+| --- | --- | --- |
 | SRM 1548b, a mixed diet, dried and ground | nitrogen | 0.1 g |
 | | most elements | 0.5 g |
 | | boron, chlorine, sulfur | 1 g |

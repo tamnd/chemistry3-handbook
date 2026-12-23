@@ -77,7 +77,7 @@ There is a fourth way, and it is the oldest: an old hand goes to the place that 
 A machine spreads fertilizer in stripes. In @fig:qst-stripe a stripe comes every 6 m. Somebody walks along the field and takes a spoon of soil every 6 m, too. The ten samples agree almost perfectly, and their mean is 90 mg/kg. The mean of the field is 50.
 
 ::: figure fig:qst-stripe {fig=a1-01-plan-against-stripe interactive=plan-against-stripe width=1}
-Ten spoons along a field with stripes. In print, the step of the walk is 6 m above and 5 m below. In the web edition you choose the step and watch the mean. The numbers are invented.
+Ten spoons along a field with stripes. In print, the step of the walk is 6 m in the upper row and 5 m in the lower one. In the web edition you choose the step and watch the mean. The numbers are invented.
 :::
 
 Try the step of 5 m, and the trap is gone. So is a trap that you never knew of, if you choose the first place by chance and take a step that fits nothing on the field. The nine o'clock bottle was the same trap, by the way. The stripe there was one day wide.

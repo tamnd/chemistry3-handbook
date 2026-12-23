@@ -55,7 +55,7 @@ The scatter in percent against the number of grains, for three shares. Both scal
 :::
 
 | Share of the rare kind | Grains for a scatter of 10 % | for 5 % | for 1 % |
-| ---------------------- | ----------------- | ------- | --------- |
+| --- | --- | --- | --- |
 | 1 in 2 | 100 | 400 | 10,000 |
 | 1 in 10 | 900 | 3600 | 90,000 |
 | 1 in 100 | 9900 | 39,600 | 990,000 |

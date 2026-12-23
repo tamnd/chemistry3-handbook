@@ -93,7 +93,7 @@ A powder with grains 0.10 mm wide has $K_s = 10.5$ g. Your vessel takes 0.50 g a
 Two powders from Section 7.2 of Harvey's book [@harveyac21]. Each was analysed with five portions.
 
 | Powder | Mean mass | Mean result | $s$ of the five |
-| -------------------- | ------- | ----------- | ---------- |
+| --- | --- | --- | --- |
 | ash in a breakfast cereal | 1.0007 g | 1.298 % | 0.0319 % |
 | a drug in the feed of animals | 0.9579 g | 23.14 mg/kg | 2.20 mg/kg |
 

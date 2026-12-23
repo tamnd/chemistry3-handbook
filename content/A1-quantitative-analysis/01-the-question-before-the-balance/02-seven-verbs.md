@@ -13,7 +13,7 @@ Follow the maize along the strip. You know the *asking* already. To *sample*, an
 The strip also shows how things get smaller. A ship becomes a bag, the bag a spoonful, the spoonful a drop, and the drop a line on a screen. At each step to the right you know more about less.
 
 | Verb | Its question | How it goes wrong | Chapters |
-| ------------ | ---------------------------- | ---------------------------- | -------- |
+| --- | --- | --- | --- |
 | ask | What will be decided? | the wrong substance, no limit | 1 |
 | sample | Which part speaks for the whole? | from the edge, too few, too small | 1 |
 | prepare | Is all of it in the solution? | a rest on the filter, dirt from the vessel | 2 |

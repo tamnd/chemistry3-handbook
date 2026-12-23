@@ -11,7 +11,7 @@ You know the truth this time: in the bag are 80 small beans and 20 large ones, s
 Write your prediction down first. In ten samples of 5 beans, the number of large ones will go from ______ to ______ . In ten samples of 50 beans, it will go from ______ to ______ .
 
 ::: figure fig:qst-lab-setup {fig=a1-01-lab-two-colours-setup width=1}
-The bag, the spoon and the row on the paper. Below, the tray that stands on a book for the last part. A drawing.
+The bag, the spoon and the row on the paper. The lower picture is the tray that stands on a book for the last part. A drawing.
 :::
 
 ::: lab lab:qst-two-colours (Two colours in a bag) {kind=home kit=kitchen adult=true materials="dry-beans 15 g, paper-bag 1 piece, paper 3 pieces"}
@@ -39,16 +39,13 @@ Read this first. The danger is small things in small hands.
 3. Count the soybeans among the 5 and write the number down. Put all beans back, and turn the bag over ten times.
 4. Do this ten times with 5 beans, ten times with 20, and ten times with 50. For 50 you need several spoons.
 
-| Sample | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | mean | $s$ |
-| --- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | ---- | ---- |
-| 5 beans | | | | | | | | | | | | |
-| 20 beans | | | | | | | | | | | | |
-| 50 beans | | | | | | | | | | | | |
+| Beans | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | mean | $s$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 5 | | | | | | | | | | | | |
+| 20 | | | | | | | | | | | | |
+| 50 | | | | | | | | | | | | |
 
-**Part two: a bad instrument.** Now suppose that an instrument counts your beans, and that it makes errors. Here are its ten errors:
-
-| Error | +2 | −1 | −3 | 0 | +2 | +3 | −2 | 0 | +1 | −2 |
-| --- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+**Part two: a bad instrument.** Now suppose that an instrument counts your beans, and that it makes errors. Here are its ten errors, in order: +2, −1, −3, 0, +2, +3, −2, 0, +1, −2.
 
 5. Add them to your ten counts for 20 beans, one to each, in this order. A sum below zero is allowed. Compute the standard deviation of the ten new numbers.
 
@@ -65,7 +62,7 @@ Read this first. The danger is small things in small hands.
 **Part one.** The bag has only 100 beans, and you do not put a bean back before the next one is drawn. So the scatter is a little smaller than in @eq:qst-relative. In a sample of 50 you already hold half of the truth. For $N$ out of 100 the root gets the factor $\sqrt{(100-N)/99}$.
 
 | Sample | Expected soybeans | $R$ of @eq:qst-relative | Factor | Expected scatter | In beans |
-| --- | --- | ---- | ----- | ---- | ---- |
+| --- | --- | --- | --- | --- | --- |
 | 5 beans | 1 | 89 % | 0.980 | 88 % | 0.9 |
 | 20 beans | 4 | 45 % | 0.899 | 40 % | 1.6 |
 | 50 beans | 10 | 28 % | 0.711 | 20 % | 2.0 |

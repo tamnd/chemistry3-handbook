@@ -49,10 +49,10 @@ A report that says "measured five times" does not tell you which of the two repe
 
 ## Back to the ship {#sec:qst-back}
 
-Now you can read @fig:qst-shares again. The three parts of the maize are $214.0$, $56.3$ and $4.6$, in (µg/kg)². They are already squares, so you may add them, and you may change one and see what happens.
+Now you can read @fig:qst-shares again. The three parts of the maize are $214.0$, $56.3$ and $4.6$, in (µg/kg)². The second part, called dividing here, holds the grinding and the choice of the 50 g. The numbers are already squares, so you may add them, and you may change one and see what happens.
 
-| What they could do | Sampling | Grinding and dividing | Analysis | $s$ in µg/kg |
-| ------------------------------- | ---- | ---- | --- | ----- |
+| What they could do | Sampling | Dividing | Analysis | $s$ in µg/kg |
+| --- | --- | --- | --- | --- |
 | today, one sample of 1.13 kg | 214.0 | 56.3 | 4.6 | 16.6 |
 | a perfect instrument | 214.0 | 56.3 | 0 | 16.4 |
 | four samples of 1.13 kg, ground together | 53.5 | 56.3 | 4.6 | 10.7 |

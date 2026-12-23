@@ -22,7 +22,7 @@ Four questions before the balance. Only when all four have an answer does it mak
 ## What goes wrong, and what helps
 
 | You see | It may be | What helps |
-| ------------------ | ------------------ | ------------------ |
+| --- | --- | --- |
 | results that jump from bag to bag | too few rare grains in a bag | larger bags, more bags |
 | results that jump from spoon to spoon of one bag | coarse grains, a sorted powder | a mill, a larger portion |
 | results that jump from reading to reading | the method | a better method, more readings |
