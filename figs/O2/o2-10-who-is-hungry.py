@@ -38,6 +38,6 @@ def hungry(c):
         c.circle((x, y), 0.27, color=POOR, width=0.9, fill=tint(POOR, 0.8), layer=FILL)
         c.label((x, y), atom, pos="center")
         c.label((x + 0.3, y), after, pos="right", gap=0)
-        say(c, 9.2, y, name, pos="right")
+        say(c, 8.7, y, name, pos="right")
         if k < 4:
             c.segment((0.2, y - 0.7), (13.2, y - 0.7), color="light", width=0.7)

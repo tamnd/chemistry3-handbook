@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-10-three-views-bromine-and-ring from figs/O2/o2-10-three-views-bromine-and-ring.py, function views; fig:dir-three-views -->
-<metadata id="m3-figure">{"name": "o2-10-three-views-bromine-and-ring", "source": "figs/O2/o2-10-three-views-bromine-and-ring.py", "function": "views", "labels": ["fig:dir-three-views"], "sha256": "0b10679b0ede4356442564535e559b76b8acd43a344765cd3c5b5f0c5fdc011d", "kind": "three-views", "alt": "Three fields. What you see: two round flasks, the first with an orange liquid and no helper, the second with a pale liquid, a helper and a white mist over its neck. What the molecules do: a ring of six carbon atoms and six hydrogen atoms, and beside it two bromine atoms joined to each other. What we write: the ring and Br2 give the ring with Br and HBr, with FeBr3 over the arrow."}</metadata>
+<metadata id="m3-figure">{"name": "o2-10-three-views-bromine-and-ring", "source": "figs/O2/o2-10-three-views-bromine-and-ring.py", "function": "views", "labels": ["fig:dir-three-views"], "sha256": "aabffc680a83dc8fc3354edb475a255109429a0f68ebc7b31cc0adce9ac5acce", "kind": "three-views", "alt": "Three fields. What you see: two round flasks, the first with an orange liquid and no helper, the second with a pale liquid, a helper and a white mist over its neck. What the molecules do: a ring of six carbon atoms and six hydrogen atoms, and beside it two bromine atoms joined to each other. What we write: the ring and Br2 give the ring with Br and HBr, with FeBr3 over the arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -295,39 +295,39 @@
 <use xlink:href="#glyph-0-8" x="97.33" y="140.305"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="147.845" y="150.543"/>
-<use xlink:href="#glyph-0-14" x="152.255" y="150.543"/>
+<use xlink:href="#glyph-0-20" x="138.173" y="150.543"/>
+<use xlink:href="#glyph-0-14" x="142.583" y="150.543"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="155.52" y="150.543"/>
+<use xlink:href="#glyph-0-5" x="145.848" y="150.543"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="160.019" y="150.543"/>
-<use xlink:href="#glyph-0-15" x="167.086" y="150.543"/>
-<use xlink:href="#glyph-0-16" x="169.51" y="150.543"/>
-<use xlink:href="#glyph-0-8" x="174.358" y="150.543"/>
+<use xlink:href="#glyph-0-9" x="150.347" y="150.543"/>
+<use xlink:href="#glyph-0-15" x="157.414" y="150.543"/>
+<use xlink:href="#glyph-0-16" x="159.838" y="150.543"/>
+<use xlink:href="#glyph-0-8" x="164.686" y="150.543"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="180.593" y="150.543"/>
-<use xlink:href="#glyph-0-5" x="184.421" y="150.543"/>
-<use xlink:href="#glyph-0-9" x="188.93" y="150.543"/>
-<use xlink:href="#glyph-0-8" x="195.996" y="150.543"/>
-<use xlink:href="#glyph-0-7" x="199.995" y="150.543"/>
+<use xlink:href="#glyph-0-11" x="170.921" y="150.543"/>
+<use xlink:href="#glyph-0-5" x="174.75" y="150.543"/>
+<use xlink:href="#glyph-0-9" x="179.258" y="150.543"/>
+<use xlink:href="#glyph-0-8" x="186.324" y="150.543"/>
+<use xlink:href="#glyph-0-7" x="190.323" y="150.543"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="205.72" y="150.543"/>
-<use xlink:href="#glyph-0-5" x="208.546" y="150.543"/>
+<use xlink:href="#glyph-0-3" x="196.048" y="150.543"/>
+<use xlink:href="#glyph-0-5" x="198.874" y="150.543"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="215.291" y="150.543"/>
-<use xlink:href="#glyph-0-1" x="218.118" y="150.543"/>
-<use xlink:href="#glyph-0-8" x="222.93" y="150.543"/>
+<use xlink:href="#glyph-0-3" x="205.619" y="150.543"/>
+<use xlink:href="#glyph-0-1" x="208.446" y="150.543"/>
+<use xlink:href="#glyph-0-8" x="213.258" y="150.543"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="229.165" y="150.543"/>
-<use xlink:href="#glyph-0-15" x="232.492" y="150.543"/>
-<use xlink:href="#glyph-0-16" x="234.916" y="150.543"/>
-<use xlink:href="#glyph-0-19" x="239.765" y="150.543"/>
+<use xlink:href="#glyph-0-14" x="219.493" y="150.543"/>
+<use xlink:href="#glyph-0-15" x="222.82" y="150.543"/>
+<use xlink:href="#glyph-0-16" x="225.245" y="150.543"/>
+<use xlink:href="#glyph-0-19" x="230.093" y="150.543"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="313.359" y="46.84"/>

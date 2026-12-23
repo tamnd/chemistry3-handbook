@@ -22,7 +22,7 @@ def words(f):
     if f < 10000:
         return f"{f:.0f}"
     n = 3 - len(f"{f:.0f}")
-    return f"{round(f, n):,.0f}".replace(",", r"\\,")
+    return f"{round(f, n):,.0f}".replace(",", r"\,")
 
 
 @figure("o2-10-answer-three-guests", size=(FULL, H), aspect="auto", kind="structure",

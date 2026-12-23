@@ -27,7 +27,7 @@ def chooser(c):
     for n, k in enumerate(order):
         x = 1.6 + 3.3 * n
         if k < 3 and ion(4)[k][0] == 1:
-            panel(c, x - 1.15, 1.05, x + 1.55, 4.55, CENTRE, tint(CENTRE, 0.92), 1.2)
+            panel(c, x - 1.15, 1.05, x + 1.3, 4.55, CENTRE, tint(CENTRE, 0.92), 1.2)
         r = arenium(c, x, 2.75, 4, k, "OCH3", B)
         pair(c, r.head, 180)
         if k == 3:
@@ -35,5 +35,5 @@ def chooser(c):
         else:
             pair(c, r.head, 90)
         if n:
-            same(c, x - 1.62, 2.75, 0.4)
+            same(c, x - 1.68, 2.75, 0.36)
     say(c, 6.7, 0.45, "the plus stands under the guest, and the guest helps it")

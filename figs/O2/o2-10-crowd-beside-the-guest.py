@@ -46,11 +46,11 @@ def atoms(large):
 def crowd(c):
     page(c, FULL, H)
     for x, large, words in ((3.4, False, "toluene"), (10.0, True, r"\textit{tert}-butylbenzene")):
-        o = np.array([x, 2.75])
+        o = np.array([x, 2.95])
         for symbol, p, mark in sorted(atoms(large), key=lambda a: (round(a[1][2], 2), a[0])):
             colour = elements.colour(symbol)
             c.circle(o + CM_PER_A * p[:2], CM_PER_A * SIZE[symbol], color=IN if mark else "ink", width=1.6 if mark else 0.6, fill=tint(IN, 0.6) if mark else tint(colour, 0.35) if symbol == "C" else colour)
             if mark:
                 c.text(o + CM_PER_A * p[:2] * 1.12, r"\textit{o}", color="ink")
-        say(c, x, 0.3, words)
-    say(c, 6.7, 0.3, "blue: H at \\textit{ortho}", GREY)
+        say(c, x, 0.25, words)
+    say(c, 6.7, 0.25, "blue: H at \\textit{ortho}", GREY)

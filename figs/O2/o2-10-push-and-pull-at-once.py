@@ -34,7 +34,7 @@ def both(c):
         else:
             pair(c, r.head, 90, gap=0.23)
             pair(c, r.head, 0, gap=0.25)
-            bent(c, r.head + (0.34, -0.02), (r[1] + r.head) / 2 + (0.07, -0.05), -0.32, IN, 1.1)
+            bent(c, r.head + (0.4, -0.12), (r[1] + r.head) / 2 + (0.08, -0.12), 0.3, IN, 1.1)
     c.path([(8.75, 3.0), (9.5, 3.0)], color="ink", width=0.7, arrow="<->")
     say(c, 9.1, 0.9, "the pair: a help where the plus stands under Cl")
     say(c, 9.1, 0.45, r"only \textit{ortho} and \textit{para} fall again", IN)

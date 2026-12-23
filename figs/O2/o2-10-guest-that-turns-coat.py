@@ -22,6 +22,6 @@ def coat(c):
         r = Ring(c, 9.6, y - 0.2, B)
         benzoyl(c, r, 1, ketone=False, colour=CENTRE)
         r.guest(end, "Br", IN)
-        say(c, 11.6, y - 0.2, r"\textit{meta}" if ketone else r"\textit{para}, and \textit{ortho}", pos="right")
+        say(c, 11.3, y - 0.2, r"\textit{meta}" if ketone else r"\textit{para}, and \textit{ortho}", pos="right")
     arrow(c, (3.6, 4.6), (3.6, 3.7), colour=CENTRE, width=1.4)
     say(c, 3.85, 4.15, "a reduction: C=O becomes CH$_2$", CENTRE, "right")

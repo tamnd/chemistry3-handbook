@@ -55,7 +55,7 @@ def views(c):
     c.segment(p, q, color=GREY, width=3.0)
     ball(c, p, "Br", 0.31)
     ball(c, q, "Br", 0.31)
-    say(c, 7.0, 1.2, "bromine comes to the ring")
+    say(c, 6.65, 1.2, "bromine comes to the ring")
     a = Ring(c, 10.15, 5.05, 0.6)
     group(c, (11.35, 5.05), "+")
     group(c, (11.85, 5.05), "Br2", colour=None)

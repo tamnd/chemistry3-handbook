@@ -26,7 +26,7 @@ def hills(c):
             c.curve(smooth([(x, 1.2), (x + 0.15, 1.2), (x + 0.95, top), (x + 1.65, top - 1.1), (x + 1.8, top - 1.1)]), color=colour, width=1.6)
             say(c, x + 0.95, 0.4, r"\textit{" + name + "}")
             if numbers:
-                c.label((x + 0.95, top - 0.62), f"{h:.1f}".replace("-", "-"), pos="center", color=colour)
+                c.label((x + 0.95, top + 0.27), f"{h:.1f}".replace("-", "-"), pos="center", color=colour)
         c.segment((x0, PASS), (x0 + 6.1, PASS), color="ink", width=0.9, dash="dashed")
     say(c, 0.35, PASS + 0.3, "the pass of benzene", pos="right", colour=GREY)
     say(c, 0.35, 6.4, "numbers in kJ/mol", pos="right", colour=GREY)

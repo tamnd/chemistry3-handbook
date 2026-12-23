@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o2-10-two-hills-two-places from figs/O2/o2-10-two-hills-two-places.py, function hills; fig:dir-two-hills -->
-<metadata id="m3-figure">{"name": "o2-10-two-hills-two-places", "source": "figs/O2/o2-10-two-hills-two-places.py", "function": "hills", "labels": ["fig:dir-two-hills"], "sha256": "6a2806505dc53556ab7ca9db043e80fbf7a277850cd2c69bcaf791abcde82fef", "kind": "energy-profile", "alt": "Two fields with three hills each, for ortho, meta and para, and a dashed line for the pass of benzene. Left, a guest that helps: the tops are under the line, by 15.4, 5.2 and 17.4 kJ/mol. Right, a guest that harms: all tops are over the line, meta by the least."}</metadata>
+<metadata id="m3-figure">{"name": "o2-10-two-hills-two-places", "source": "figs/O2/o2-10-two-hills-two-places.py", "function": "hills", "labels": ["fig:dir-two-hills"], "sha256": "d0468ea60d0dfc2ba2a0e59b0e3e1b298ae4d55e6954b2510645b8d05ea75fa7", "kind": "energy-profile", "alt": "Two fields with three hills each, for ortho, meta and para, and a dashed line for the pass of benzene. Left, a guest that helps: the tops are under the line, by 15.4, 5.2 and 17.4 kJ/mol. Right, a guest that harms: all tops are over the line, meta by the least."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -196,11 +196,11 @@
 <use xlink:href="#glyph-2-0" x="45.261" y="193.36"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-0" x="29.947" y="129.596"/>
-<use xlink:href="#glyph-3-1" x="35.737" y="129.596"/>
-<use xlink:href="#glyph-3-2" x="39.892" y="129.596"/>
-<use xlink:href="#glyph-3-3" x="44.046" y="129.596"/>
-<use xlink:href="#glyph-3-4" x="46.012" y="129.596"/>
+<use xlink:href="#glyph-3-0" x="29.947" y="105.502"/>
+<use xlink:href="#glyph-3-1" x="35.737" y="105.502"/>
+<use xlink:href="#glyph-3-2" x="39.892" y="105.502"/>
+<use xlink:href="#glyph-3-3" x="44.046" y="105.502"/>
+<use xlink:href="#glyph-3-4" x="46.012" y="105.502"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="86.42" y="193.36"/>
@@ -209,10 +209,10 @@
 <use xlink:href="#glyph-2-6" x="99.741" y="193.36"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-0" x="87.246" y="106.067"/>
-<use xlink:href="#glyph-3-2" x="93.036" y="106.067"/>
-<use xlink:href="#glyph-3-3" x="97.191" y="106.067"/>
-<use xlink:href="#glyph-3-5" x="99.156" y="106.067"/>
+<use xlink:href="#glyph-3-0" x="87.246" y="81.973"/>
+<use xlink:href="#glyph-3-2" x="93.036" y="81.973"/>
+<use xlink:href="#glyph-3-3" x="97.191" y="81.973"/>
+<use xlink:href="#glyph-3-5" x="99.156" y="81.973"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-7" x="142.324" y="193.36"/>
@@ -221,11 +221,11 @@
 <use xlink:href="#glyph-2-6" x="154.224" y="193.36"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-0" x="140.362" y="134.318"/>
-<use xlink:href="#glyph-3-1" x="146.152" y="134.318"/>
-<use xlink:href="#glyph-3-6" x="150.307" y="134.318"/>
-<use xlink:href="#glyph-3-3" x="154.461" y="134.318"/>
-<use xlink:href="#glyph-3-4" x="156.427" y="134.318"/>
+<use xlink:href="#glyph-3-0" x="140.362" y="110.224"/>
+<use xlink:href="#glyph-3-1" x="146.152" y="110.224"/>
+<use xlink:href="#glyph-3-6" x="150.307" y="110.224"/>
+<use xlink:href="#glyph-3-3" x="154.461" y="110.224"/>
+<use xlink:href="#glyph-3-4" x="156.427" y="110.224"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-0" x="227.077" y="14.645"/>

@@ -20,8 +20,8 @@ def taker(c):
             x = 3.0 + 3.95 * k
             bad = ion(place)[k][0] == 1
             if bad:
-                panel(c, x - 1.4, y - 1.4, x + 1.75, y + 1.42, OUT, tint(OUT, 0.92), 1.2)
-                cross(c, x + 1.45, y - 1.1)
+                panel(c, x - 1.4, y - 1.4, x + 1.6, y + 1.42, OUT, tint(OUT, 0.92), 1.2)
+                cross(c, x + 1.33, y - 1.13)
             r = arenium(c, x, y - 0.26, place, k, None, B, inside=True)
             top = r.out(1, 0.95)
             c.segment(r[1], top, color="ink", width=0.9)
@@ -32,4 +32,4 @@ def taker(c):
             group(c, top + (0.5, 0.29), "OCH3", "right")
             c.label(top + (0.33, -0.1), r"\delta+", pos="center", color=POOR)
             if k:
-                same(c, x - 1.95, y - 0.26)
+                same(c, x - 1.98, y - 0.26, 0.4)

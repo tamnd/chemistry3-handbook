@@ -26,9 +26,9 @@ def ways(c):
     r = Ring(c, 4.4, 1.3, B)
     q = chain(c, r, 1, 1, True, CENTRE, 1.3)
     m = q + B * r.unit(2)
-    for p, n, d in ((q, 1, (0.1, -0.26)), (m, 2, (0.26, -0.18)), (m + B * r.unit(1), 3, (0.0, 0.24)), (m + B * r.unit(3), 4, (0.24, -0.1))):
+    for p, n, d in ((q, 1, (0.1, -0.26)), (m, 2, (0.0, -0.27)), (m + B * r.unit(1), 3, (0.0, 0.24)), (m + B * r.unit(3), 4, (0.24, -0.1))):
         c.text(p + d, str(n), color=IN)
     arrow(c, (6.6, 1.6), (8.4, 1.6), "a reduction")
     r = Ring(c, 9.6, 1.3, B)
     chain(c, r, 1, 1, False, CENTRE, 1.3)
-    say(c, 11.0, 1.3, "the chain is whole", pos="right")
+    say(c, 10.75, 1.3, "the chain is whole", pos="right")
