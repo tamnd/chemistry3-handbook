@@ -33,7 +33,7 @@ So much hangs on the head. Take away the charge, and the soap becomes the solid 
 A drawing with lines hides the thickness of a molecule. @fig:soa-soap-turn has the same ion with its atoms as balls, and on the website you can turn it.
 
 ::: figure fig:soa-soap-turn {fig=e1-01-soap-turn width=1 interactive=soap-turn}
-The soap ion as a solid model, from the side and from the head. Dark: carbon. White: hydrogen. Red: oxygen. The tail is about 2.2 nm long, and some 36,000 of them end to end reach across a hair.
+The soap ion as a solid model, from the side and from the head. Dark: carbon. White: hydrogen. Red: oxygen. The tail is about 2.2 nm long, and some 32,000 of them end to end reach across a hair.
 :::
 
 ## Where will it sit? {#sec:soa-where}

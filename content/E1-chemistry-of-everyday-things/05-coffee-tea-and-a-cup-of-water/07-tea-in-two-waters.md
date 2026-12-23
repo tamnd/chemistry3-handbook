@@ -25,7 +25,7 @@ If your tap water is soft, take a bottle of hard water for glasses 2 and 3. Its 
 - **Wear:** no safety glasses are needed for tea and water. Whoever holds the lemon keeps the fingers away from the eyes, and washes the hands after it.
 - **Not for food.** Nobody drinks or tastes anything in this lab. Tea from a lab table is no drink, whatever is in it. Write "lab, do not drink" on each glass before it is filled.
 - **Throw away:** pour the tea into the sink and let water run after it. The bags and the lemon go into the bin. Rinse the glasses, write "lab" on them, and keep them with the lab things and not in the kitchen. Wipe the table dry, and then everybody washes their hands.
-- **In an eye:** if lemon gets into an eye, rinse at once with a lot of running water, and take out contact lenses. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to.
+- **Lemon in an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::

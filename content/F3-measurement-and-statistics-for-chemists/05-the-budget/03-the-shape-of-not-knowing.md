@@ -11,7 +11,7 @@ You need a typical distance, and it depends on the answer. So draw a picture of 
 You know the two edges and nothing else. Then no place is better than another one, and the picture is a flat block. You have met it before. When a display has steps of width $d$, the true value can be anywhere in the step, and @eq:val-step gave $d/\sqrt{12}$ for the typical distance. Nothing in that derivation spoke of a display. It holds for any flat block of the width $d$.
 
 A limit of ±$a$ is a block of the width $2a$. So
-$$ u = \frac{2a}{\sqrt{12}} = \frac{a}{\sqrt{3}} = 0.58\,a. $$ {#eq:bud-flat}
+$$ u = \frac{2a}{\sqrt{12}} = \frac{a}{\sqrt{3}} = \qty{0.58}{}\,a. $$ {#eq:bud-flat}
 
 For the marks of the syringe that is $4/\sqrt{3} = 2.3$ percent, and for our guess about the scale $2/\sqrt{3} = 1.2$ percent. The temperature takes one step more. Water has 0.99878 g/mL at 17 °C and 0.99754 at 23 °C [@nistfluid2026]. The first is 0.06 percent above the value for 20 °C, and the second 0.07 percent below. So $a$ is 0.06 percent, and $u$ is 0.04 percent.
 
@@ -35,7 +35,7 @@ The 36 ways in which two dice can fall, sorted by their sum. Two flat things, ad
 3. By @eq:bud-flat the square of each flat one is $\frac{1}{3}\left(\frac{a}{2}\right)^2 = \frac{a^2}{12}$.
 4. The two do not know of each other, so their squares add, as in @eq:sca-squares-add: $\frac{a^2}{12} + \frac{a^2}{12} = \frac{a^2}{6}$.
 5. The root is the standard uncertainty of the triangle:
-$$ u = \frac{a}{\sqrt{6}} = 0.41\,a. $$ {#eq:bud-triangle}
+$$ u = \frac{a}{\sqrt{6}} = \qty{0.41}{}\,a. $$ {#eq:bud-triangle}
 :::
 
 Test it with the dice. One die has the mean square distance $\frac{35}{12} = 2.92$ from its mean 3.5. For two dice you can count all 36 cases, and you find 5.83. That is two times as much, as step 4 says. @fig:bud-flat-and-triangle puts the two shapes side by side, with a third one that we need in a moment.

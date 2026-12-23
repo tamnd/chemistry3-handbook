@@ -9,3 +9,5 @@ url: https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph68.pdf
 accessed: 2026-12-23
 open: true
 note: Page 19 has magnesium oxide, with values from 2150 to 2852 degrees Celsius; the preferred one is 2852. Page 11 has calcium oxide, with 2614 as the preferred value. The temperatures are on the scale of 1948.
+uses:
+  S14/12: The melting point of magnesium oxide.
