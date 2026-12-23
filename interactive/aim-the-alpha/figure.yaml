@@ -3,7 +3,7 @@
 # the middle (P1, chapter 4: 29.6 fm, and the nucleus is 14.04 fm wide). The still picture is figs/S13/s13-02-aim-the-alpha.py.
 inputs:
   - key: aim
-    label: {en: "Aimed beside the middle by (nucleus widths)", vi: "Nhắm lệch khỏi tâm (bề rộng hạt nhân)"}
+    label: {en: "Aimed beside the middle by (nucleus widths)", vi: "Ngắm lệch khỏi tâm (bề ngang hạt nhân)"}
     min: 0
     max: 10
     step: 0.25
@@ -13,12 +13,12 @@ readout:
     label: {en: "It turns by (degrees)", vi: "Nó lệch đi (độ)"}
     digits: 0
   - key: near
-    label: {en: "Nearest to the middle (nucleus widths)", vi: "Chỗ gần tâm nhất (bề rộng hạt nhân)"}
+    label: {en: "Nearest to the middle (nucleus widths)", vi: "Chỗ gần tâm nhất (bề ngang hạt nhân)"}
     digits: 1
 say:
   bend:
     en: "The particle goes on and bends a little. The edge of the atom is about 9,000 nucleus widths away."
-    vi: "Hạt đi tiếp và chỉ lệch một ít. Mép của nguyên tử ở xa khoảng 9 000 lần bề rộng hạt nhân."
+    vi: "Hạt đi tiếp và chỉ lệch một ít. Mép của nguyên tử ở xa khoảng 9000 lần bề ngang hạt nhân."
   much:
     en: "Now it turns much. The push grows fast near the nucleus."
     vi: "Bây giờ nó lệch nhiều. Lực đẩy tăng nhanh khi đến gần hạt nhân."
