@@ -1165,7 +1165,7 @@
     vi: tốc độ đầu
   forms:
     en: [initial rates]
-  home: P4/01-what-is-a-rate
+  home: P4/01-what-is-a-rate/04-the-first-minutes
   prerequisites: [rate-of-reaction]
 - id: isolation-method
   term:
