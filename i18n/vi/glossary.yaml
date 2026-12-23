@@ -576,6 +576,16 @@ entries:
     vi: trung vị
     home: F3
     source: GDPT 2018
+  - en: histogram
+    vi: biểu đồ tần số
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard deviation of the mean
+    vi: độ lệch chuẩn của trung bình
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: reproducibility
     vi: độ tái lập
     home: F3
@@ -1191,6 +1201,21 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: energy distribution
     vi: sự phân bố năng lượng
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bond order
+    vi: bậc liên kết
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: antibonding orbital
+    vi: orbital phản liên kết
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: nonbonding orbital
+    vi: orbital không liên kết
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet

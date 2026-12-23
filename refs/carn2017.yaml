@@ -1,0 +1,15 @@
+key: carn2017
+type: article
+authors: [S. A. Carn, V. E. Fioletov, C. A. McLinden, C. Li, N. A. Krotkov]
+title: "A decade of global volcanic SO2 emissions measured from space"
+journal: "Scientific Reports"
+volume: 7
+pages: "44095"
+year: 2017
+doi: 10.1038/srep44095
+url: "https://www.nature.com/articles/srep44095"
+accessed: 2026-12-23
+open: true
+note: "From 2005 to 2015, 23.0 with a doubt of 2.3 million t a year from volcanoes that leak and do not erupt."
+uses:
+  I1/14: "Sulfur dioxide from quiet volcanoes."
