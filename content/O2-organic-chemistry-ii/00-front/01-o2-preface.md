@@ -37,7 +37,7 @@ At the end of Chapter 8 you take one large sheet of paper and draw two dozen rea
 
 ## What this book leaves out
 
-This volume gives no way to a drug under legal control, to a poison made to do harm or to an explosive. A nitro group appears only on a molecule that has it already. A reaction stands on these pages with the name of its reagent, and without amounts, times or temperatures, because the pages teach how to think about it and are no instruction. Anyone who wants to do such a reaction learns it in a laboratory, from a person.
+This volume gives no way to a drug under legal control or to a poison made to do harm. A nitro group appears only on a molecule that has it already. A reaction stands on these pages with the name of its reagent, and without amounts, times or temperatures, because the pages teach how to think about it and are no instruction. Anyone who wants to do such a reaction learns it in a laboratory, from a person.
 
 ## How this book was made and checked
 
