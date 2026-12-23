@@ -50,13 +50,13 @@ Chỗ khác nhau này không nhỏ. Ở cùng một pH, bảng cần nhiều hơ
 
 **Đường thẳng.** Vì sao $x \cdot 10^{-\mathrm{pH}}$ lại cho một đường thẳng? Gần chỗ kết thúc, tỉ số của phần còn lại với phần đã xong là $(V_\mathrm{e} - x)/x$, và nó bằng $h/K_2$. Vậy
 $$ x\,h = K_2\,(V_\mathrm{e} - x) . $$ {#eq:abt-gran}
-Bên trái là thứ bạn tính được từ một số đọc. Bên phải là một đường thẳng đi xuống đến không ở $V_\mathrm{e}$, với độ dốc $-K_2$. Gunnar Gran, một nhà hoá học Thuỵ Điển, đã làm cho mẹo này trở nên nổi tiếng [@wikipediagran2026]. @fig:abt-gran có đường thẳng cho các điểm năm 1955.
+Bên trái là thứ bạn tính được từ một số chỉ. Bên phải là một đường thẳng đi xuống đến không ở $V_\mathrm{e}$, với độ dốc $-K_2$. Gunnar Gran, một nhà hoá học Thuỵ Điển, đã làm cho mẹo này trở nên nổi tiếng [@wikipediagran2026]. @fig:abt-gran có đường thẳng cho các điểm năm 1955.
 
 ::: figure fig:abt-gran {fig=a1-05-lab-1955-gran width=1}
-Tám điểm cuối của bảng dưới dạng một đường thẳng. Nó gặp trục ở 50,2 mL, tuy số đọc cuối cùng ở 43,7 mL. Số liệu: [@bower1955].
+Tám điểm cuối của bảng dưới dạng một đường thẳng. Nó gặp trục ở 50,2 mL, tuy số chỉ cuối cùng ở 43,7 mL. Số liệu: [@bower1955].
 :::
 
-Đường thẳng qua tám điểm cuối gặp trục ở 50,2 mL. Như thế là đúng đến 0,4 phần trăm, mà không có số đọc nào ở gần chỗ kết thúc. Đường cong với vách đứng của nó nói "hãy nhìn vào đây", và nó cần các số đọc ở chỗ pH không yên. Đường thẳng dùng đoạn yên tĩnh và chỉ về chỗ kết thúc như một ngón tay.
+Đường thẳng qua tám điểm cuối gặp trục ở 50,2 mL. Như thế là đúng đến 0,4 phần trăm, mà không có số chỉ nào ở gần chỗ kết thúc. Đường cong với vách đứng của nó nói "hãy nhìn vào đây", và nó cần các số chỉ ở chỗ pH không yên. Đường thẳng dùng đoạn yên tĩnh và chỉ về chỗ kết thúc như một ngón tay.
 
 **Độ dốc.** Nó là $-8{,}5 \times 10^{-6}$ mol/L, nên $\mathrm{p}K_2 = 5{,}07$. Đó không phải là 5,41 của bảng hằng số, mà lại đúng bằng pH ở nửa đường. Vậy các điểm kể cùng một câu chuyện với nhau. Nếu bạn đặt 5,08 vào phương trình thay cho 5,41, thì pH tính ra và bảng khác nhau trung bình 0,014 trên cả mười chín điểm. Con số ấy nhỏ hơn mức 0,02 mà các tác giả hứa.
 

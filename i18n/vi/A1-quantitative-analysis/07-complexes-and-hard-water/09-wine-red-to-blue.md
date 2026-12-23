@@ -39,9 +39,9 @@ Những gì người ta thấy trong bình, từ giọt EDTA đầu tiên đến
 | Chất màu vào nước cùng với dung dịch đệm | Đỏ rượu vang | Magnesium ngồi trên chất màu. |
 | Những mililít EDTA đầu tiên | Không có gì thay đổi. | Các càng lấy những ion tự do. |
 | Gần đến điểm cuối | Màu đỏ ngả tím ở chỗ một giọt rơi xuống. | Các ion tự do gần hết. |
-| Điểm cuối | Trong một hai giọt, chút màu đỏ cuối cùng biến mất. Bình có màu xanh. | Cái càng đã lấy magnesium ra khỏi chất màu. |
+| Điểm cuối | Trong một hai giọt, chút màu đỏ cuối cùng biến mất. Bình có màu xanh lam. | Cái càng đã lấy magnesium ra khỏi chất màu. |
 | Thêm EDTA | Vẫn màu xanh ấy | Có càng tự do, và không ai thấy chúng. |
-| Hai kim loại, cùng số mol | Hai burette chỉ cùng một thể tích, trong phạm vi độ tản mát của cả lớp. | Một cái càng cho một ion. |
+| Hai kim loại, cùng số mol | Hai burette chỉ cùng một thể tích, trong phạm vi độ phân tán của cả lớp. | Một cái càng cho một ion. |
 
 **Việc của bạn.** Bạn trả lời được những câu này trên giấy, dù bạn đã xem thí nghiệm hay chưa.
 

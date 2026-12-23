@@ -157,7 +157,7 @@ Dùng cho @exr:edt-softener. Cứ một ion có hai điện tích đi vào thì 
 
 (c) Hiệu của hai thể tích là 5,15 mL, với $0{,}05 \times \sqrt{2} = 0{,}071$ mL. Đó là 1,4 phần trăm.
 
-(d) Trung bình của bốn lần chạy có độ tản mát bằng một nửa. Hoặc người ta lấy 200 mL nước, hay EDTA loãng một nửa. Khi đó hiệu là 10,3 mL, còn 0,071 mL thì vẫn thế.
+(d) Trung bình của bốn lần chạy có độ phân tán bằng một nửa. Hoặc người ta lấy 200 mL nước, hay EDTA loãng một nửa. Khi đó hiệu là 10,3 mL, còn 0,071 mL thì vẫn thế.
 :::
 
 ::: answer exr:edt-good-enough

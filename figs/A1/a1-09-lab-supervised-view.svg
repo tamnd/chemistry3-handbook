@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure a1-09-lab-supervised-view from figs/A1/a1-09-lab-supervised-view.py, function row; fig:grv-supervised-view -->
-<metadata id="m3-figure">{"name": "a1-09-lab-supervised-view", "source": "figs/A1/a1-09-lab-supervised-view.py", "function": "row", "labels": ["fig:grv-supervised-view"], "sha256": "cf9e767c08c5bd3bd21955b704a9acc003acab872559baa5fca3a534b7a6ef06", "kind": "drawing", "alt": "Five glasses in a row. In the first one a small white cloud hangs under a falling drop. The second one is white from top to bottom. In the third one the upper part is clear and the lower part is cloudy. In the fourth one a white layer lies under a clear liquid. In the fifth one a drop falls into the clear liquid and nothing changes."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-lab-supervised-view", "source": "figs/A1/a1-09-lab-supervised-view.py", "function": "row", "labels": ["fig:grv-supervised-view"], "sha256": "5eaf921a5cc024fd27d3636d7c6a5d98e172ffcfea967d23c56e78d87e30f216", "kind": "drawing", "alt": "Five glasses in a row. In the first one a small white cloud hangs under a falling drop. The second one is white from top to bottom. In the third one the upper part is clear and the lower part is cloudy. In the fourth one a white layer lies under a clear liquid. In the fifth one a drop falls into the clear liquid and nothing changes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

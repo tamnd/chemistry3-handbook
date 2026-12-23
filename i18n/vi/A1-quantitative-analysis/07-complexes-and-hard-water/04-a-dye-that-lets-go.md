@@ -14,7 +14,7 @@ reviewed_by: ""
 **Chất chỉ thị kim loại** là một chất màu liên kết với ion kim loại, có một màu khi mang kim loại và một màu khác khi không mang.
 :::
 
-Calmagite là một chất màu như vậy. Ở pH 10, nó màu xanh. Khi một ion magnesium ngồi trên nó, nó có màu đỏ rượu vang [@harveyedta2026]. Trong bình có một chút calmagite trước khi phép chuẩn độ bắt đầu, và bình có màu đỏ, vì kim loại có thừa. Bây giờ EDTA đến. Trước hết nó lấy các ion tự do, từng ion một, và trong một thời gian dài không có gì thay đổi. Khi các ion tự do đã hết, nó lấy những ion cuối cùng ra khỏi tay chất màu (@fig:edt-dye-lets-go):
+Calmagite là một chất màu như vậy. Ở pH 10, nó màu xanh lam. Khi một ion magnesium ngồi trên nó, nó có màu đỏ rượu vang [@harveyedta2026]. Trong bình có một chút calmagite trước khi phép chuẩn độ bắt đầu, và bình có màu đỏ, vì kim loại có thừa. Bây giờ EDTA đến. Trước hết nó lấy các ion tự do, từng ion một, và trong một thời gian dài không có gì thay đổi. Khi các ion tự do đã hết, nó lấy những ion cuối cùng ra khỏi tay chất màu (@fig:edt-dye-lets-go):
 
 $$ \ce{MgIn- + HY^3- -> MgY^2- + HIn^2-} . $$ {#eq:edt-dye}
 

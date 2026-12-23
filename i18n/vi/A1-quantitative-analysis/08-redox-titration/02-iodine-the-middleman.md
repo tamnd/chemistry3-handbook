@@ -51,7 +51,7 @@ Bây giờ burette đã có một con số, và nó nợ con số ấy của dic
 
 Làm sao bạn thấy điểm cuối? Iodine giúp bằng chính màu của nó (@fig:rdx-straw). Lúc đầu cái bình có màu nâu. Từng giọt một, nó nhạt dần, cho đến khi vàng như rơm. Một lúc sau nó không còn màu, nhưng không ai nói được là ở giọt nào. Một màu vàng nhạt đang biến mất là một tín hiệu tồi.
 
-Vì thế, khi bình có màu vàng rơm, người ta cho tinh bột vào. Chất lỏng lập tức chuyển thành xanh đậm. Vài giọt sau, màu xanh biến mất, từ giọt này sang giọt kế tiếp. Đó là điểm cuối.
+Vì thế, khi bình có màu vàng rơm, người ta cho tinh bột vào. Chất lỏng lập tức chuyển thành xanh lam đậm. Vài giọt sau, màu xanh biến mất, từ giọt này sang giọt kế tiếp. Đó là điểm cuối.
 
 ::: figure fig:rdx-straw {fig=a1-08-straw-yellow-then-starch width=1}
 Cái bình ở năm thời điểm, từ trái sang phải: nâu, vàng rơm, xanh sau khi có tinh bột, vẫn xanh khi còn một giọt nữa là đến điểm cuối, và không màu. Màu thật, trong một hình vẽ.

@@ -31,7 +31,7 @@ Bảng này cho lượng oxygen trong nước ngọt đã tiếp xúc với khô
 Tám điểm, với một đường thẳng qua điểm đầu và điểm cuối, và với một đường cong trơn. Hãy nhìn hình này sau khi bạn đã vẽ hình của mình.
 :::
 
-**So sánh.** Các điểm uốn cong (@fig:rdx-lab-points). Từ 0 đến 5 °C nước mất 1,85 mg/L, còn từ 30 đến 35 °C chỉ mất 0,61. Đường thẳng từ điểm đầu đến điểm cuối giảm 0,219 mg/L cho mỗi độ và về đến không ở 67 °C. Vậy nó sẽ nói rằng nước ở 90 °C chứa ít hơn không có gì. Một đường thẳng tốt ở giữa hai điểm không nói được gì về một chỗ ở xa bên ngoài.
+**So sánh.** Các điểm uốn cong (@fig:rdx-lab-points). Từ 0 đến 5 °C nước mất 1,85 mg/L, còn từ 30 đến 35 °C chỉ mất 0,61. Đường thẳng từ điểm đầu đến điểm cuối giảm 0,219 mg/L cho mỗi độ và về đến 0 ở 67 °C. Vậy nó sẽ nói rằng nước ở 90 °C chứa ít hơn không có gì. Một đường thẳng tốt ở giữa hai điểm không nói được gì về một chỗ ở xa bên ngoài.
 
 Cái chai cần 12,8 mL ở 5 °C và 7,6 mL ở 30 °C. Con sông lạnh đưa qua mang nhiều oxygen hơn 69 phần trăm.
 

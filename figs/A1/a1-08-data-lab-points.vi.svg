@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.42pt" height="183.67pt" viewBox="0 0 374.42 183.67">
 <!-- figure a1-08-data-lab-points from figs/A1/a1-08-data-lab-points.py, function points; fig:rdx-lab-points -->
-<metadata id="m3-figure">{"name": "a1-08-data-lab-points", "source": "figs/A1/a1-08-data-lab-points.py", "function": "points", "labels": ["fig:rdx-lab-points"], "sha256": "3b355d2d98bec174b9e0976753a12851c9be42b84ece97a6a3bbb91cdbc10eae", "kind": "graph", "sidecar": "37272a27aa61901dded833edf0cbdde8b2b63aea73e02477085c28915b5720b6", "alt": "Eight points of oxygen against temperature from 0 to 35 degrees Celsius. A smooth curve goes through all of them. A dashed straight line through the first and the last point runs above the others and reaches zero at 67 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a1-08-data-lab-points", "source": "figs/A1/a1-08-data-lab-points.py", "function": "points", "labels": ["fig:rdx-lab-points"], "sha256": "3b355d2d98bec174b9e0976753a12851c9be42b84ece97a6a3bbb91cdbc10eae", "kind": "graph", "sidecar": "d625a1218917da3bf38b5ad4be07d2c669f803da89d7212f98de3a131e85b9b1", "alt": "Eight points of oxygen against temperature from 0 to 35 degrees Celsius. A smooth curve goes through all of them. A dashed straight line through the first and the last point runs above the others and reaches zero at 67 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

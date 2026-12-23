@@ -85,7 +85,7 @@ Thiosulfate đã nhường $5{,}60 \times 0{,}0100 = \qty{0.0560}{mmol}$ electro
 ::: solution exr:rdx-find-the-lie
 1. Trang ấy nhân lượng dichromate với 2. Người ấy nghĩ đến phương trình cuối cùng, với hai thiosulfate cho một iodine. Nhưng dichromate lấy sáu electron và tạo ra ba iodine.
 2. $6 \times 0{,}8332 = \qty{4.999}{mmol}$, và $4{,}999/49{,}87 = \qty{0.1002}{mol/L}$.
-3. Trang ấy ghi 0,0334 mol/L, còn cái chai ghi "khoảng 0,1". Một hệ số đúng bằng ba không bao giờ là độ tản mát của một burette. Nó là dấu hiệu của một số electron sai. Vì vậy hãy viết con số bạn đoán lên đầu trang trước khi chuẩn độ, và so sánh ở cuối trang.
+3. Trang ấy ghi 0,0334 mol/L, còn cái chai ghi "khoảng 0,1". Một hệ số đúng bằng ba không bao giờ là độ phân tán của một burette. Nó là dấu hiệu của một số electron sai. Vì vậy hãy viết con số bạn đoán lên đầu trang trước khi chuẩn độ, và so sánh ở cuối trang.
 :::
 
 ::: answer exr:rdx-two-curves
@@ -174,7 +174,7 @@ Viết $S$ thay cho 0,05916 V.
 2. Ở điểm tương đương, lượng B đã đổ vào bằng lượng A đã có. Mỗi A đã phản ứng tạo ra một $\text{B}_\text{red}$, nên $[\text{A}_\text{ox}] = [\text{B}_\text{red}]$. Phần còn thừa cũng bằng nhau: $[\text{A}_\text{red}] = [\text{B}_\text{ox}]$.
 3. Cộng hai phương trình:
 $$ 2E = E_\text{A} + E_\text{B} + S \log\frac{[\text{A}_\text{ox}]\,[\text{B}_\text{ox}]}{[\text{A}_\text{red}]\,[\text{B}_\text{red}]}. $$
-Theo câu 2, phân số bằng một, và logarit của nó bằng không.
+Theo câu 2, phân số bằng một, và logarit của nó bằng 0.
 4. Với $z$ electron thì độ dốc là $S/z$. Nhân phương trình thứ nhất với $z_\text{A}$ và phương trình thứ hai với $z_\text{B}$, và cả hai logarit lại có hệ số $S$. Bây giờ $z_\text{A}$ electron từ mỗi A đứng đối với $z_\text{B}$ cho mỗi B, nên $z_\text{A}[\text{A}_\text{ox}] = z_\text{B}[\text{B}_\text{red}]$ và $z_\text{A}[\text{A}_\text{red}] = z_\text{B}[\text{B}_\text{ox}]$. Trong phân số, các số $z$ triệt tiêu, và nó lại bằng một. Vậy
 $$ E = \frac{z_\text{A} E_\text{A} + z_\text{B} E_\text{B}}{z_\text{A} + z_\text{B}}. $$
 Với thiếc và cerium: $(2 \times 0{,}14 + 1{,}28)/3 = \qty{0.52}{V}$. Chính giữa sẽ là 0,71 V. Điểm ấy nằm gần thiếc hơn, cặp có hai electron, và đường cong ở phía trên và phía dưới nó không còn như nhau nữa. Một chất màu cho chính giữa cú nhảy sẽ muộn một bước nhỏ. (Nếu một hạt A tạo ra hai hạt A, như với dichromate, thì các số $z$ không triệt tiêu, và thể tích cũng có vai trò.)

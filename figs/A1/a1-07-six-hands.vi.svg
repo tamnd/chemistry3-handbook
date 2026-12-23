@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure a1-07-six-hands from figs/A1/a1-07-six-hands.py, function hands; fig:edt-six-hands -->
-<metadata id="m3-figure">{"name": "a1-07-six-hands", "source": "figs/A1/a1-07-six-hands.py", "function": "hands", "labels": ["fig:edt-six-hands"], "sha256": "acb59bc2b7ce6bc5eb6e00f994497751d770fe1a94904044af1f5ca001bc1373", "kind": "particles", "sidecar": "213531a5cf8c17df310d2844a1d49737bab7e5fabc125848143b8080d5858d5b", "alt": "Left, four metal ions, each with six neighbours. They hold no, one, two and four amber partners, and waters in the other places. Right, two metal ions, and each has one claw round it that holds it with two nitrogens and four oxygens. Twelve waters swim free."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-six-hands", "source": "figs/A1/a1-07-six-hands.py", "function": "hands", "labels": ["fig:edt-six-hands"], "sha256": "acb59bc2b7ce6bc5eb6e00f994497751d770fe1a94904044af1f5ca001bc1373", "kind": "particles", "sidecar": "49e8b6d1524dd31b43b23781fd29c30b2f7a1fd3488e96e9155243e5a58c0f02", "alt": "Left, four metal ions, each with six neighbours. They hold no, one, two and four amber partners, and waters in the other places. Right, two metal ions, and each has one claw round it that holds it with two nitrogens and four oxygens. Twelve waters swim free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

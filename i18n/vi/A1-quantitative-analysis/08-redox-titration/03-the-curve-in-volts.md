@@ -40,7 +40,7 @@ Vì sao cần một từ mới, khi đã có thế điện cực chuẩn? Vì c�
 Trong bình có 50,0 mL sắt(II) 0,100 mol/L, và trong burette có cerium(IV) 0,100 mol/L. Điểm cuối ở 50,0 mL. Trong tỉ số của @eq:rdx-nernst, thể tích của bình triệt tiêu, nên chỉ cần mililít là đủ.
 
 - **10,0 mL,** một phần năm quãng đường: 10 phần sắt đã phản ứng và 40 phần thì chưa. $E = 0{,}767 + 0{,}05916 \log(10/40) = \qty{0.731}{V}$.
-- **25,0 mL,** nửa đường: tỉ số bằng một, logarit của nó bằng không, và $E = \qty{0.767}{V}$.
+- **25,0 mL,** nửa đường: tỉ số bằng một, logarit của nó bằng 0, và $E = \qty{0.767}{V}$.
 - **49,9 mL:** $E = 0{,}767 + 0{,}05916 \log(49{,}9/0{,}1) = \qty{0.927}{V}$.
 - **50,0 mL,** điểm tương đương: mỗi cặp chỉ còn một vết của một dạng, và không ai biết thẳng được vết ấy. Nhưng khi mỗi bên có một electron thì thế là trung bình của hai thế, $(0{,}767+1{,}70)/2 = \qty{1.234}{V}$. @exr:rdx-equivalence-potential hỏi bạn vì sao.
 - **50,1 mL:** bây giờ thừa 0,1 phần cerium(IV), bên cạnh 50 phần cerium(III). $E = 1{,}70 + 0{,}05916 \log(0{,}1/50) = \qty{1.540}{V}$.
@@ -53,7 +53,7 @@ Từ 49,9 đến 50,1 mL, hai phần mười mililít, thế nhảy 0,61 V. Tron
 Thế của 50,0 mL sắt(II) trong lúc cerium(IV) chảy từ burette xuống, cả hai 0,100 mol/L, trong perchloric acid 1 mol/L. Tính ra, không phải đo. Các đường nét đứt là hai thế điều kiện.
 :::
 
-Bạn biết hình dạng này. Hãy giở lại phép chuẩn độ một acid yếu bằng một base mạnh ở Chương 5. Ở đó, pH tại nửa đường là $\mathrm{p}K_\mathrm{a}$ của acid. Ở đây, thế tại nửa đường là thế điều kiện của chất phân tích (@fig:rdx-half-way). Trong cả hai trường hợp, hai dạng của một thứ đứng một đối một, và một logarit bằng không. Chỉ khác là ở đây cặp thứ hai cũng cho bạn con số của nó, tại thể tích gấp đôi.
+Bạn biết hình dạng này. Hãy giở lại phép chuẩn độ một acid yếu bằng một base mạnh ở Chương 5. Ở đó, pH tại nửa đường là $\mathrm{p}K_\mathrm{a}$ của acid. Ở đây, thế tại nửa đường là thế điều kiện của chất phân tích (@fig:rdx-half-way). Trong cả hai trường hợp, hai dạng của một thứ đứng một đối một, và một logarit bằng 0. Chỉ khác là ở đây cặp thứ hai cũng cho bạn con số của nó, tại thể tích gấp đôi.
 
 ::: figure fig:rdx-half-way {fig=a1-08-same-half-way-point width=1}
 Hai đường cong là một ý tưởng. Bên trái, acetic acid nhường proton, và bên phải, sắt(II) nhường electron. Ở những điểm được đánh dấu, dạng này nhiều bằng dạng kia. Cả hai đều được tính ra.
