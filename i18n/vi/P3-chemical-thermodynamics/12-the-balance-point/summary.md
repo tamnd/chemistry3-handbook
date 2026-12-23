@@ -13,14 +13,14 @@ Từ một bảng số đến một hỗn hợp. Năng lượng Gibbs chuẩn đ
 :::
 
 1. Dọc theo một phản ứng, một hỗn hợp kín chỉ có một con số, độ tiến triển $\xi$. Độ dốc của năng lượng Gibbs của nó là $\Delta G = \sum\nu_\mathrm{B}\mu_\mathrm{B}$ (@der:ext-slope).
-2. Nơi độ dốc âm, phản ứng đi sang phải, và nơi nó dương, phản ứng đi sang trái. Khi cân bằng, nó bằng không, và hai vế có cùng một giá.
+2. Nơi độ dốc âm, phản ứng đi sang phải, và nơi nó dương, phản ứng đi sang trái. Khi cân bằng, nó bằng 0, và hai vế có cùng một giá.
 3. Trong một hỗn hợp khí lí tưởng hay một dung dịch loãng, con đường là một thung lũng có một điểm thấp nhất, vì sự trộn lẫn uốn nó cong lên ở mọi chỗ (@der:ext-one-minimum). Ở hai đầu, con đường dốc đứng vô cùng.
 4. $\Delta G^\circ$ làm thung lũng nghiêng đi. Một giá trị dương dời điểm thấp nhất về phía điểm xuất phát, nhưng không bao giờ dời hết.
 5. $\Delta G = \Delta G^\circ + RT\ln Q_\mathrm{r}$ trong mọi hỗn hợp. Khi cân bằng, $Q_\mathrm{r} = K$ và $\Delta G^\circ = -RT\ln K$ (@der:ext-k-from-g).
 6. Một sai số 1 kJ/mol ở $\Delta G^\circ$ là một hệ số 1,5 ở $K$ khi ở 25 °C, và 1,13 khi ở 1000 K.
 7. Chất rắn tinh khiết và chất lỏng tinh khiết được tính là 1, nhưng chúng phải có mặt. Nơi không có gì trộn lẫn thì không có thung lũng, và phản ứng đi đến một đầu hoặc đứng yên.
 8. Một $\Delta G^\circ$ thuộc về một phương trình, một nhiệt độ và một trạng thái chuẩn. Thiếu chúng, nó chẳng nói lên điều gì.
-9. Hai phản ứng trong một bình có chung một điểm thấp nhất. Ở đó cả hai độ dốc đều bằng không, và mỗi nguyên tố có cùng một giá trong mọi phân tử của nó.
+9. Hai phản ứng trong một bình có chung một điểm thấp nhất. Ở đó cả hai độ dốc đều bằng 0, và mỗi nguyên tố có cùng một giá trong mọi phân tử của nó.
 
 ## Các công thức và giới hạn của chúng
 
