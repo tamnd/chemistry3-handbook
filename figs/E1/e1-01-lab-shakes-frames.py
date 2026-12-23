@@ -33,7 +33,7 @@ def syringe(c, x, y, s=1.0, fill=SOAPY):
 def shakes_frames(c):
     page(c, FULL, 2.6)
     w, base = 3.2, 1.75
-    for k, (one, two) in enumerate((("2 g of flakes in", "200 mL, then cold"), ("50 mL of water", "in each jar"), ("0.5 mL of soap,", "ten shakes"), ("30 seconds:", "does foam stay?"))):
+    for k, (one, two) in enumerate((("2 g in 200 mL of", "soft water; let cool"), ("50 mL of water", "in each jar"), ("0.5 mL of soap,", "ten shakes"), ("30 seconds:", "does foam stay?"))):
         x = 0.1 + 3.36 * k
         c.rounded_rect(x, 1.35, x + w, 6.45, 0.12, color="muted", width=0.7)
         c.text((x + 0.32, 6.1), STRUT + str(k + 1), color="mutedtext")
