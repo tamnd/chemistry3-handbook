@@ -10,3 +10,5 @@ pages: 9672-9679
 doi: 10.1021/acsomega.1c00256
 open: true
 note: "CC BY-NC-ND. Read for the solubility of carbon dioxide in water and beer, for the smallest bubble that can grow (a radius of about 0.7 µm), for the pockets of gas in scratches and in hollow fibres of cellulose, and for the diameter of a rising bubble, which grows in step with the time."
+uses:
+  S15/12: "The 1.45 g of carbon dioxide that a litre of water can hold, for the gas that stays in the cup."
