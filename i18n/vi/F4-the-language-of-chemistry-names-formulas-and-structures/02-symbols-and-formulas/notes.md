@@ -13,7 +13,7 @@ Trong bài viết của Berzelius, một chữ cái không chỉ là cái tên v
 :::
 
 ::: note {for=history}
-Hill đặt ra thứ tự của mình cho các tấm thẻ. Cơ quan sáng chế của Hoa Kì khi đó đang lập một danh mục các bằng sáng chế và bài báo hoá học. Mỗi hợp chất có một tấm thẻ cỡ thường dùng ở thư viện, trên đó ghi công thức [@hill1900]. Một nhân viên chưa từng nghe tên chất ấy vẫn đặt được tấm thẻ vào đúng chỗ. Ngày nay máy tính làm việc sắp xếp, còn quy tắc thì ở lại. Bạn gặp nó mỗi khi một cơ sở dữ liệu cho bạn một công thức.
+Hill đặt ra thứ tự của mình cho các tấm thẻ. Cơ quan sáng chế của Hoa Kỳ khi đó đang lập một danh mục các bằng sáng chế và bài báo hoá học. Mỗi hợp chất có một tấm thẻ cỡ thường dùng ở thư viện, trên đó ghi công thức [@hill1900]. Một nhân viên chưa từng nghe tên chất ấy vẫn đặt được tấm thẻ vào đúng chỗ. Ngày nay máy tính làm việc sắp xếp, còn quy tắc thì ở lại. Bạn gặp nó mỗi khi một cơ sở dữ liệu cho bạn một công thức.
 :::
 
 ## Ngày nay dùng ở đâu

@@ -58,7 +58,7 @@ Bên trái: một hàng túi, với những ô cửa chỉ dành cho bạn. Bên
 - **Ba trở xuống.** Kết quả này nói được ít. Đoán mò được ba trở lên trong 21% số trường hợp. Nó không cho thấy rằng chẳng ai ngửi ra sự khác nhau, vì năm người là quá ít.
 - **Đếm được bao nhiêu thì ghi bấy nhiêu.** Đừng hỏi người thứ sáu chỉ vì bạn không thích kết quả của năm người đầu. Nếu muốn mười người, hãy quyết định trước khi bắt đầu.
 
-Giả sử cả năm người đều đúng. Bạn đã chứng tỏ được rằng chính *tay* của phân tử làm nên mùi chưa? Hãy đọc lại các gói. Ngoài carvone, lá và hạt còn khác nhau ở hàng trăm thứ, và thứ nào cũng có thể có mùi riêng. Bài thử của bạn cho thấy hai loại cây có mùi khác nhau, mà điều đó thì chẳng ai nghi ngờ. Muốn chứng tỏ rằng do cái tay, mọi thứ khác phải như nhau. Vì thế hai nhà hoá học năm 1971 đã biến carvone tinh khiết này thành carvone kia trong phòng thí nghiệm, rồi mới ngửi [@friedman1971].
+Giả sử cả năm người đều đúng. Bạn đã chứng tỏ được rằng chính *tay* của phân tử làm nên mùi chưa? Hãy đọc lại các gói. Ngoài carvone, lá và hạt còn khác nhau ở hàng trăm thứ, và thứ nào cũng có thể có mùi riêng. Bài thử của bạn cho thấy hai loại cây có mùi khác nhau, mà điều đó thì chẳng ai nghi ngờ. Muốn chứng tỏ rằng mùi khác nhau là do cái tay thì mọi thứ khác phải như nhau. Vì thế hai nhà hoá học năm 1971 đã biến carvone tinh khiết này thành carvone kia trong phòng thí nghiệm, rồi mới ngửi [@friedman1971].
 
 Khách của bạn nói gì về hai mùi? Có người không tìm ra từ nào, có người dùng cùng một từ cho cả hai. Điều đó cũng là một phần của kết quả.
 
