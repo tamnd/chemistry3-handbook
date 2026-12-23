@@ -6,13 +6,13 @@ Here is the answer to the guess that you wrote down at the start. Two electrons 
 
 ## Hold one electron {#sec:spi-hold-one}
 
-Take the minus function of @eq:spi-two-kinds and hold electron 1 at one place, at a quarter of the box. What is left is a function of $x_2$ alone. It tells where the *other* electron is found when the first one was found here (@fig:spi-sign-makes-a-hole).
+Take the minus function of @eq:spi-two-kinds and hold electron 1 at one place, at a quarter of the box. What is left is a function of $x_2$ and of nothing else. It tells where the *other* electron is found when the first one was found here (@fig:spi-sign-makes-a-hole).
 
 ::: figure fig:spi-sign-makes-a-hole {fig=q1-06-sign-makes-a-hole width=1}
 Where is the second electron, when the first one was found at $0.25L$? Full line: the minus kind. Broken line: the plus kind. Dotted: a product with names. No charge is in this calculation. Computed.
 :::
 
-With the minus sign there is a hole around the first electron. The chance is zero at its place and small nearby, and the second electron is mostly in the far half. With the plus sign it is the other way round, and the second electron is found close to the first one more often than chance alone would have it. The product with names has neither. In it the second electron does not care where the first one was found.
+With the minus sign there is a hole around the first electron. The chance is zero at its place and small nearby, and the second electron is mostly in the far half. With the plus sign it is the other way round, and the second electron is found close to the first one more often than by chance. The product with names has neither. In it the second electron does not care where the first one was found.
 
 Move the first electron in @fig:spi-hold-one-electron, and the hole moves with it. It is not a place in the box. It belongs to the pair.
 
@@ -35,10 +35,10 @@ The chance that two electrons without charge are nearer than a tenth of the box,
 :::
 
 ::: example ex:spi-average-distance (How far apart on the average)
-The same program gives the average distance: $0.270L$ for the product, $0.157L$ for the plus kind and $0.383L$ for the minus kind. Again the first number is the mean of the other two. In a box of 1 nm the sign alone makes a difference of 0.23 nm, more than the length of a bond between two carbon atoms.
+The same program gives the average distance: $0.270L$ for the product, $0.157L$ for the plus kind and $0.383L$ for the minus kind. Again the first number is the mean of the other two. In a box of 1 nm the sign, and nothing else, makes a difference of 0.23 nm, more than the length of a bond between two carbon atoms.
 :::
 
-The word *force* does not fit here. In the equation there is no term that pushes, and an electron alone in the box behaves as always. The function of the pair is zero on the diagonal, and that is all. Many books speak of a "Pauli repulsion". The word is useful, and you will meet it, but read it as a name for the hole.
+The word *force* does not fit here. In the equation there is no term that pushes, and a single electron in the box behaves as always. The function of the pair is zero on the diagonal, and that is all. Many books speak of a "Pauli repulsion". The word is useful, and you will meet it, but read it as a name for the hole.
 
 ## The spin has its own function {#sec:spi-spin-functions}
 
