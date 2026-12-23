@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure f5-03-lab-ten-glasses from figs/F5/f5-03-lab.py, function ten_glasses; fig:fil-lab-ten-glasses -->
-<metadata id="m3-figure">{"name": "f5-03-lab-ten-glasses", "source": "figs/F5/f5-03-lab.py", "function": "ten_glasses", "labels": ["fig:fil-lab-ten-glasses"], "sha256": "41cafef0a9f77562d8adf66841ac4f90179b6abb724e03e5a9666f1dabf0fe5e", "kind": "drawing", "sidecar": "86dde9f6a162c4ff07f2a07881991af2943c6bae34e0bbd97e6e7cdff14538f4", "alt": "Two views of the table. From the front: ten clear cups in one row on a tray, numbered 1 to 10, with water at the same height that is pale blue in cup 1 and dark blue in cup 10, and a white paper behind them. From the side: the window, a white paper that stands upright, a cup on the tray, and the phone on a pile of books at the height of the water."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-lab-ten-glasses", "source": "figs/F5/f5-03-lab.py", "function": "ten_glasses", "labels": ["fig:fil-lab-ten-glasses"], "sha256": "41cafef0a9f77562d8adf66841ac4f90179b6abb724e03e5a9666f1dabf0fe5e", "kind": "drawing", "sidecar": "a976cde9ccc7033dc28fb0ad13cf215744f51aa6c092c56dc1821b5b38a15801", "alt": "Two views of the table. From the front: ten clear cups in one row on a tray, numbered 1 to 10, with water at the same height that is pale blue in cup 1 and dark blue in cup 10, and a white paper behind them. From the side: the window, a white paper that stands upright, a cup on the tray, and the phone on a pile of books at the height of the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

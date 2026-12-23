@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-03-lab-square-of-pixels from figs/F5/f5-03-lab.py, function square_of_pixels; fig:fil-lab-square -->
-<metadata id="m3-figure">{"name": "f5-03-lab-square-of-pixels", "source": "figs/F5/f5-03-lab.py", "function": "square_of_pixels", "labels": ["fig:fil-lab-square"], "sha256": "41cafef0a9f77562d8adf66841ac4f90179b6abb724e03e5a9666f1dabf0fe5e", "kind": "drawing", "sidecar": "86dde9f6a162c4ff07f2a07881991af2943c6bae34e0bbd97e6e7cdff14538f4", "alt": "Three pictures: all ten glasses, glass 1 by itself and glass 10 by itself. In each a small square lies at the same height in the middle of the water. The square of glass 1 is drawn large on the right, with the red numbers of five points: 216, 218, 217, 219 and 215, and their mean, 217."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-lab-square-of-pixels", "source": "figs/F5/f5-03-lab.py", "function": "square_of_pixels", "labels": ["fig:fil-lab-square"], "sha256": "41cafef0a9f77562d8adf66841ac4f90179b6abb724e03e5a9666f1dabf0fe5e", "kind": "drawing", "sidecar": "a976cde9ccc7033dc28fb0ad13cf215744f51aa6c092c56dc1821b5b38a15801", "alt": "Three pictures: all ten glasses, glass 1 by itself and glass 10 by itself. In each a small square lies at the same height in the middle of the water. The square of glass 1 is drawn large on the right, with the red numbers of five points: 216, 218, 217, 219 and 215, and their mean, 217."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

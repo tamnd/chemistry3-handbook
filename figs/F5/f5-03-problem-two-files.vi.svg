@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.69pt" height="162.07pt" viewBox="0 0 332.69 162.07">
 <!-- figure f5-03-problem-two-files from figs/F5/f5-03-lab.py, function two_files; fig:fil-problem-two-files -->
-<metadata id="m3-figure">{"name": "f5-03-problem-two-files", "source": "figs/F5/f5-03-lab.py", "function": "two_files", "labels": ["fig:fil-problem-two-files"], "sha256": "41cafef0a9f77562d8adf66841ac4f90179b6abb724e03e5a9666f1dabf0fe5e", "kind": "graph", "sidecar": "86dde9f6a162c4ff07f2a07881991af2943c6bae34e0bbd97e6e7cdff14538f4", "alt": "Invented absorbances of one solution from two files, from 500 to 580 nanometres. File A, rings: 0.120, 0.310, 0.460, 0.380, 0.150. File B, squares: 0.080, 0.175, 0.250, 0.210, 0.095. Both are largest at 540."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-problem-two-files", "source": "figs/F5/f5-03-lab.py", "function": "two_files", "labels": ["fig:fil-problem-two-files"], "sha256": "41cafef0a9f77562d8adf66841ac4f90179b6abb724e03e5a9666f1dabf0fe5e", "kind": "graph", "sidecar": "a976cde9ccc7033dc28fb0ad13cf215744f51aa6c092c56dc1821b5b38a15801", "alt": "Invented absorbances of one solution from two files, from 500 to 580 nanometres. File A, rings: 0.120, 0.310, 0.460, 0.380, 0.150. File B, squares: 0.080, 0.175, 0.250, 0.210, 0.095. Both are largest at 540."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
