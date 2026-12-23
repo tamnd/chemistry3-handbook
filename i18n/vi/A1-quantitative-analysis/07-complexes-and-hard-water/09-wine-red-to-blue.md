@@ -23,7 +23,7 @@ reviewed_by: ""
 - **Đồ bảo hộ:** mọi người trong phòng đeo kính bảo hộ che kín chung quanh mắt trong suốt thời gian đó, cả lúc rửa dụng cụ, và mặc áo choàng cùng loại găng tay mà phòng thí nghiệm chỉ định.
 - **Vào mắt hoặc dính vào da:** rửa ngay bằng thật nhiều nước chảy. Nếu dễ tháo kính áp tròng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Chỉ dừng khi họ bảo dừng. Nếu không có ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026].
 - **Khí vào phổi.** Nếu có người hít phải khí mà ho hoặc khó thở: đưa ra chỗ không khí trong lành ngay lập tức, và gọi số cấp cứu.
-- **Nếu có người nuốt phải:** gọi ngay số cấp cứu hoặc trung tâm chống độc, và báo cho người được đào tạo.
+- **Nếu có người nuốt phải:** gọi ngay số cấp cứu hoặc trung tâm chống độc, và báo cho người được đào tạo. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Đổ bỏ:** các bình có kẽm được đổ vào thùng mà phòng thí nghiệm chỉ định, còn dung dịch đệm và chất màu thì theo lời phòng thí nghiệm. Không ai uống từ một cái chai hay cái cốc đã ở trong phòng này, và không mang thứ gì về nhà.
 
 :::
