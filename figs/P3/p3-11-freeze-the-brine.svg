@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p3-11-freeze-the-brine from figs/P3/p3-11-freeze-the-brine.py, function freeze; fig:osm-freeze -->
-<metadata id="m3-figure">{"name": "p3-11-freeze-the-brine", "source": "figs/P3/p3-11-freeze-the-brine.py", "function": "freeze", "labels": ["fig:osm-freeze"], "sha256": "e85c0337feb19d24c249ee72176003882f976d99695c46fef0eb3f09d8e98d87", "kind": "graph", "alt": "Chemical potential of water minus that of ice from minus 14 to 4 degrees. The zero line is ice. Four falling lines are pure water and salt water with 1, 2 and 3 moles of salt in a kilogram. They cut the zero line at 0, minus 3.4, minus 6.9 and minus 10.8 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p3-11-freeze-the-brine", "source": "figs/P3/p3-11-freeze-the-brine.py", "function": "freeze", "labels": ["fig:osm-freeze"], "sha256": "ea347dc96d281fd13bf83803ad75a1e1d54654a2ecb48581c9d5b1077cee849b", "kind": "graph", "alt": "Chemical potential of water minus that of ice from minus 14 to 4 degrees. The zero line is ice. Four falling lines are pure water and salt water with 1, 2 and 3 moles of salt in a kilogram. They cut the zero line at 0, minus 3.4, minus 6.9 and minus 10.8 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -341,14 +341,14 @@
 <use xlink:href="#glyph-1-1" x="325.812" y="106.408"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-17" x="176.321" y="113.761"/>
-<use xlink:href="#glyph-1-18" x="181.24" y="113.761"/>
-<use xlink:href="#glyph-1-19" x="185.4" y="113.761"/>
-<use xlink:href="#glyph-1-20" x="187.368" y="113.761"/>
+<use xlink:href="#glyph-1-17" x="186.347" y="114.242"/>
+<use xlink:href="#glyph-1-18" x="191.267" y="114.242"/>
+<use xlink:href="#glyph-1-19" x="195.427" y="114.242"/>
+<use xlink:href="#glyph-1-20" x="197.395" y="114.242"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-9" x="193.764" y="113.761"/>
-<use xlink:href="#glyph-1-10" x="196.152" y="113.761"/>
+<use xlink:href="#glyph-1-9" x="203.79" y="114.242"/>
+<use xlink:href="#glyph-1-10" x="206.179" y="114.242"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-21" x="319.559" y="146.678"/>
@@ -362,14 +362,14 @@
 <use xlink:href="#glyph-1-23" x="347.361" y="146.678"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-17" x="123.749" y="113.761"/>
-<use xlink:href="#glyph-1-24" x="128.669" y="113.761"/>
-<use xlink:href="#glyph-1-19" x="132.828" y="113.761"/>
-<use xlink:href="#glyph-1-25" x="134.796" y="113.761"/>
+<use xlink:href="#glyph-1-17" x="133.776" y="114.242"/>
+<use xlink:href="#glyph-1-24" x="138.695" y="114.242"/>
+<use xlink:href="#glyph-1-19" x="142.855" y="114.242"/>
+<use xlink:href="#glyph-1-25" x="144.823" y="114.242"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-9" x="141.192" y="113.761"/>
-<use xlink:href="#glyph-1-10" x="143.58" y="113.761"/>
+<use xlink:href="#glyph-1-9" x="151.219" y="114.242"/>
+<use xlink:href="#glyph-1-10" x="153.607" y="114.242"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-26" x="319.559" y="166.078"/>
@@ -383,15 +383,15 @@
 <use xlink:href="#glyph-1-23" x="347.361" y="166.078"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-17" x="61.277" y="113.761"/>
-<use xlink:href="#glyph-1-21" x="66.197" y="113.761"/>
-<use xlink:href="#glyph-1-27" x="70.357" y="113.761"/>
-<use xlink:href="#glyph-1-19" x="74.516" y="113.761"/>
-<use xlink:href="#glyph-1-28" x="76.484" y="113.761"/>
+<use xlink:href="#glyph-1-17" x="73.384" y="114.242"/>
+<use xlink:href="#glyph-1-21" x="78.303" y="114.242"/>
+<use xlink:href="#glyph-1-27" x="82.463" y="114.242"/>
+<use xlink:href="#glyph-1-19" x="86.622" y="114.242"/>
+<use xlink:href="#glyph-1-28" x="88.59" y="114.242"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-9" x="82.88" y="113.761"/>
-<use xlink:href="#glyph-1-10" x="85.268" y="113.761"/>
+<use xlink:href="#glyph-1-9" x="94.986" y="114.242"/>
+<use xlink:href="#glyph-1-10" x="97.374" y="114.242"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-18" x="319.559" y="187.655"/>
@@ -405,11 +405,11 @@
 <use xlink:href="#glyph-1-23" x="347.361" y="187.655"/>
 </g>
 <g fill="#0d7c72">
-<use xlink:href="#glyph-1-27" x="237.564" y="113.761"/>
+<use xlink:href="#glyph-1-27" x="242.802" y="114.242"/>
 </g>
 <g fill="#0d7c72">
-<use xlink:href="#glyph-1-9" x="243.96" y="113.761"/>
-<use xlink:href="#glyph-1-10" x="246.348" y="113.761"/>
+<use xlink:href="#glyph-1-9" x="249.198" y="114.242"/>
+<use xlink:href="#glyph-1-10" x="251.586" y="114.242"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-29" x="51.47" y="170.093"/>

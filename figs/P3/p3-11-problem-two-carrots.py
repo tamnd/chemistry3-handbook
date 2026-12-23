@@ -1,6 +1,6 @@
 """P3, Chapter 11, fig:osm-problem-carrots. Change of the mass of sticks of a fresh and of an old carrot, invented numbers."""
 
-from _p3_11 import STEAM, WATER, dot, draw, graph, page, words
+from _p3_11 import STEAM, dot, draw, graph, page, words
 
 from chb.figlib import WIDE, figure
 
@@ -23,4 +23,3 @@ def carrots(c):
             dot(c, f(*p), col, 0.095, hollow)
     words(c, *f(0.2, 19.5), "old and soft", STEAM, pos="right")
     words(c, *f(0.03, 5.0), "fresh", "#C2410C", pos="right")
-    assert WATER

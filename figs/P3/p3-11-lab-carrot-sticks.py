@@ -1,6 +1,6 @@
 """P3, Chapter 11, fig:osm-lab-sticks. Five cups of sugar water and five portions of carrot."""
 
-from _p3_11 import SUGAR, SWEET, WATER, arrowhead, beaker, page, rect, tint, words
+from _p3_11 import SUGAR, WATER, arrowhead, beaker, page, rect, tint, words
 
 from chb.figlib import FULL, figure
 
@@ -29,4 +29,3 @@ def sticks(c):
         words(c, x, y - 0.45, str(g))
         words(c, x, 0.85, f"{g // 10} g", SUGAR if g else WATER)
     words(c, 6.7, 0.35, "grams of sugar in each cup of 100 mL")
-    assert SWEET

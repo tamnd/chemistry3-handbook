@@ -1,6 +1,6 @@
 """P3, Chapter 11, fig:osm-solution-cooling. Three cooling curves, a sketch with the right temperatures and shares."""
 
-from _p3_11 import BRINE, EDGE, HYDRATE, HYDRATED, ICE, LOWEST, arrowhead, dot, draw, freezes, page, percent, physics, strength, top, words
+from _p3_11 import BRINE, EDGE, HYDRATE, HYDRATED, ICE, LOWEST, dot, draw, freezes, page, percent, physics, strength, top, words
 
 from chb.figlib import FULL, figure
 
@@ -51,12 +51,12 @@ def three(c):
     assert [round(100 * w[2]) for w in ways] == [21, 100, 96], [w[2] for w in ways]
     end = max(w[0][-1][0] for w in ways)
     for k, ((pts, t0, part), name) in enumerate(zip(ways, ("5 percent", "23.3 percent", "25 percent"))):
-        x0 = 1.0 + 4.25 * k
-        f = physics.Frame(c, (0, end * 1.02), (-30, 10), box=(x0, 1.0, x0 + 3.7, 6.5))
+        x0 = 1.0 + 4.35 * k
+        f = physics.Frame(c, (0, end * 1.02), (-30, 10), box=(x0, 1.0, x0 + 3.4, 6.5))
         f.axes("", "", "", "", xticks=[], yticks=[-30, -20, -10, 0, 10], over=0.1)
         if k == 0:
             top(c, 6.95, "°C", 0.35)
-        words(c, x0 + 1.95, 7.5, name, size="normalsize")
+        words(c, x0 + 1.8, 7.5, name, size="normalsize")
         draw(c, f, [(0, LOWEST), (end, LOWEST)], "muted", 0.7, "dotted")
         draw(c, f, pts, "ink", 2.2)
         if t0 != LOWEST:
@@ -65,5 +65,4 @@ def three(c):
         a, b = pts[-3][0] if t0 != LOWEST else pts[1][0], pts[-2][0]
         draw(c, f, [(a, LOWEST), (b, LOWEST)], BRINE, 3.0)
         words(c, *f((a + b) / 2 if k else a - end * 0.02, LOWEST - 3.0 if k else LOWEST - 3.0), f"{round(100 * part)}\\%", BRINE, size="footnotesize")
-        words(c, x0 + 1.85, 0.45, "heat that has left", "mutedtext", size="footnotesize")
-    assert arrowhead
+        words(c, x0 + 1.75, 0.45, "heat that has left", "mutedtext", size="footnotesize")

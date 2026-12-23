@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.8pt" height="154.87pt" viewBox="0 0 296.8 154.87">
 <!-- figure p3-11-fahrenheit-and-brine from figs/P3/p3-11-fahrenheit-and-brine.py, function scales; fig:osm-fahrenheit -->
-<metadata id="m3-figure">{"name": "p3-11-fahrenheit-and-brine", "source": "figs/P3/p3-11-fahrenheit-and-brine.py", "function": "scales", "labels": ["fig:osm-fahrenheit"], "sha256": "19303fde1ba49165f0cd4a5d85d14388a74d105083739c658796b376b252456c", "kind": "graph", "alt": "Two scales one over the other. The upper one is Celsius from minus 25 to 5, the lower one Fahrenheit from minus 10 to 40. Water freezes at 0 degrees Celsius or 32 degrees Fahrenheit. Ice with table salt has its lowest point at minus 21.1 degrees Celsius or minus 6 degrees Fahrenheit. The zero of Fahrenheit is at minus 17.8 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "p3-11-fahrenheit-and-brine", "source": "figs/P3/p3-11-fahrenheit-and-brine.py", "function": "scales", "labels": ["fig:osm-fahrenheit"], "sha256": "d9bcb8d53eef3e3248b705e4fe86dd3d7bacb0a006af8567553ba9623c0d9698", "kind": "graph", "alt": "Two scales one over the other. The upper one is Celsius from minus 25 to 5, the lower one Fahrenheit from minus 10 to 40. Water freezes at 0 degrees Celsius or 32 degrees Fahrenheit. Ice with table salt has its lowest point at minus 21.1 degrees Celsius or minus 6 degrees Fahrenheit. The zero of Fahrenheit is at minus 17.8 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -140,9 +140,6 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="187.007" y="57.963"/>
 <use xlink:href="#glyph-0-2" x="191.934" y="57.963"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="229.972" y="57.963"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="270.474" y="57.963"/>

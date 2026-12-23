@@ -22,16 +22,16 @@ def food(c):
     assert round(cold[10], 2) == 0.91 and round(cold[20], 2) == 0.82
     for k in range(32):                                    # the scale, darker where there is more free water
         a = 0.68 + 0.01 * k
-        rect(c, x - 0.3, y(a), x + 0.3, y(a + 0.01), tint("#0D7C72", 0.95 - 0.02 * k), None)
-    rect(c, x - 0.3, y(0.68), x + 0.3, y(1.0), None, "ink", 1.0)
+        rect(c, x - 0.4, y(a), x + 0.4, y(a + 0.01), tint("#0D7C72", 0.95 - 0.02 * k), None)
+    rect(c, x - 0.4, y(0.68), x + 0.4, y(1.0), None, "ink", 1.0)
     for a in (0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0):
-        c.segment((x - 0.3, y(a)), (x - 0.12, y(a)), color="ink", width=0.8)
-        words(c, x + 0.07, y(a) - (0.17 if a == 1.0 else 0), f"{a:.2f}", size="footnotesize")
+        c.segment((x - 0.4, y(a)), (x - 0.24, y(a)), color="ink", width=0.8)
+        words(c, x + 0.08, y(a) - (0.17 if a == 1.0 else 0), f"{a:.2f}", size="footnotesize")
     def mark(a, side, text, col, shift=0.0, far=1.0):
         s = -1 if side == "left" else 1
-        c.path([(x + 0.3 * s, y(a)), (x + 0.6 * s, y(a) + shift), (x + far * s, y(a) + shift)], color=col, width=1.0)
+        c.path([(x + 0.4 * s, y(a)), (x + 0.6 * s, y(a) + shift), (x + far * s, y(a) + shift)], color=col, width=1.0)
         words(c, x + (far + 0.1) * s, y(a) + shift, text, col, pos=side)
-    rect(c, x - 0.72, y(0.95), x - 0.5, y(1.0), tint(SUGAR, 0.4), SUGAR, 0.8)
+    rect(c, x - 0.78, y(0.95), x - 0.56, y(1.0), tint(SUGAR, 0.4), SUGAR, 0.8)
     words(c, x - 1.1, y(0.98), "most foods, above 0.95", SUGAR, pos="left")
     for a, t, d in ((0.95, "cheese spread, 0.95", 0.0), (0.82, "salami, 0.82", 0.12), (0.80, "soy sauce, 0.80", -0.12), (0.70, "peanut butter, 0.70", 0.0)):
         mark(a, "left", t, SUGAR, d)

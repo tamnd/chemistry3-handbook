@@ -4,8 +4,6 @@ from _p3_11 import SUGAR, WATER, page, places, sugar, tube, words
 
 from chb.figlib import FULL, figure
 
-HALF = ("#F0F0F0", "#F0F0F0")
-
 
 @figure("p3-11-misconception-only-water-in-sugar-out", size=(FULL, 3.0), aspect="auto", kind="apparatus",
         alt="Two U-shaped tubes at the end of the experiment. On the left the wall lets only water pass: all sugar is in the right arm and the right level is higher. On the right the wall lets both pass: there is as much sugar in the left arm as in the right one and the levels are equal.")
@@ -25,4 +23,3 @@ def two(c):
         words(c, x, 6.9, name)
         words(c, x, 6.4, "at the end", "mutedtext", size="footnotesize")
         words(c, x, 0.45, say, SUGAR if same else WATER)
-    assert HALF

@@ -25,10 +25,10 @@ def paper(c):
         words(c, q[0], q[1] + 0.4, name, BRINE, size="footnotesize")
     words(c, 10.6, 8.2, "grams of salt in 100 g of water", BRINE, pos="left", size="footnotesize")
     top(c, 7.8, "°C", 0.35)
-    for x0, x1, y, t, col, pos in ((1.22, 1.98, -2.5, "foreseen", BRINE, "right"), (0.14, 0.93, -5.5, "ions count fully", "ink", "right")):
-        a, b = f(x0, y - 0.36), f(x1, y + 0.36)
+    for x0, x1, y, t, col, pos in ((1.22, 1.55, -2.5, "foreseen", BRINE, "right"), (0.14, 0.72, -5.5, "ions count fully", "ink", "right")):
+        a, b = f(x0, y - 0.33), f(x1, y + 0.33)
         c.path([tuple(a), (b[0], a[1]), tuple(b), (a[0], b[1])], closed=True, fill="white", color=None)
         words(c, a[0] + 0.1, (a[1] + b[1]) / 2, t, col, pos=pos)
     c.segment(tuple(f(1.4, -2.9)), tuple(f(1.3, -lowering("NaCl", 1.3) + 0.12)), color="muted", width=0.8)
-    c.segment(tuple(f(0.93, -5.4)), tuple(f(1.42, -4 * 1.33 - 0.05)), color="muted", width=0.8)
+    c.segment(tuple(f(0.72, -5.45)), tuple(f(1.42, -4 * 1.33 - 0.05)), color="muted", width=0.8)
     words(c, 5.8, 0.3, "moles of salt in 1 kg of water", "mutedtext")

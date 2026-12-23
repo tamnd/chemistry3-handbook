@@ -1,6 +1,6 @@
 """P3, Chapter 11, fig:osm-traffic. The traffic of water through a wall at the start and at the end."""
 
-from _p3_11 import POOL, SUGAR, SWEET, WATER, arrowhead, page, places, rect, sieve, sugar, water, words
+from _p3_11 import POOL, SWEET, WATER, arrowhead, page, places, rect, sieve, sugar, water, words
 
 from chb.figlib import FULL, figure
 
@@ -32,4 +32,3 @@ def traffic(c):
                 water(c, u, v, 0.12, 40 * i)
         words(c, m, 6.5, name, size="normalsize")
         words(c, m, 0.5, say)
-    assert SUGAR

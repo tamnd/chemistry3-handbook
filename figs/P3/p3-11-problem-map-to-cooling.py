@@ -14,4 +14,4 @@ def three(c):
     for k, w in enumerate((5, EDGE, 25)):
         arrowhead(c, tuple(f(w, 9)), tuple(f(w, -29)), "ink", 1.6)
         dot(c, f(w, 9), "ink", 0.09)
-        words(c, f(w, 9)[0] + (-0.27 if k < 2 else 0.27), f(w, 7.2)[1], str(k + 1), size="normalsize")
+        words(c, f(w, 9)[0] + (0, -0.1, 0.1)[k], f(w, 10)[1] + 0.28, str(k + 1), size="normalsize")

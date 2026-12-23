@@ -1,6 +1,6 @@
 """P3, Chapter 11, fig:osm-tube. Water and sugar water in a bent tube with a wall, at the start and at the end."""
 
-from _p3_11 import SUGAR, WATER, arrowhead, page, places, sugar, tube, words
+from _p3_11 import SUGAR, WATER, arrowhead, page, sugar, tube, words
 
 from chb.figlib import WIDE, figure
 
@@ -11,10 +11,10 @@ def wall(c):
     page(c, WIDE, 3.0)
     for x, left, right, name in ((2.75, 3.1, 3.1, "start"), (8.1, 2.2, 4.0, "end")):
         p = tube(c, x, 0.85, 1.0, left, right, 4.9, half=1.25, bore=0.95)
-        n = 9 if right > 3.5 else 7
-        for i, (u, v) in enumerate(places(n, (x + 0.98, 2.35, x + 1.52, p["right"][1] - 0.2), 0.3 if right > 3.5 else 0.24, seed=6)):
-            sugar(c, u, v, 0.09, 50 * i)
-        for i, (u, v) in enumerate(((x + 0.45, 1.25), (x + 0.95, 1.6))):
+        high = p["right"][1] - 0.28
+        for i in range(8):                                 # the same ten molecules, spread over the height of the liquid
+            sugar(c, x + 1.25 + (0.24 if i % 2 else -0.24) + 0.05 * ((i * 3) % 4 - 1.5), 2.2 + (high - 2.2) * i / 7, 0.09, (20, 100, 65, 150, 5, 120, 80, 40)[i])
+        for i, (u, v) in enumerate(((x + 0.42, 1.25), (x + 0.95, 1.6))):
             sugar(c, u, v, 0.09, 60 * i)
         words(c, x, 6.35, name, size="normalsize")
         words(c, x - 1.25, 0.4, "water", WATER)

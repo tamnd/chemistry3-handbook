@@ -25,6 +25,6 @@ def two(c):
         c.circle((x(ice), y), 0.13, n=30, fill=BLUE, color="ink", width=0.6)
         c.path([(x(current) - 0.13, y), (x(current), y + 0.15), (x(current) + 0.13, y), (x(current), y - 0.15)], closed=True, fill="white", color=HEAT, width=1.4)
     c.circle((4.4, 6.85), 0.13, n=30, fill=BLUE, color="ink", width=0.6)
-    words(c, 4.62, 6.85, "from the ice", BLUE, pos="right")
+    words(c, 4.62, 6.85, "from the ice", "ink", pos="right")
     c.path([(7.27, 6.85), (7.4, 7.0), (7.53, 6.85), (7.4, 6.7)], closed=True, fill="white", color=HEAT, width=1.4)
     words(c, 7.65, 6.85, "from the current", HEAT, pos="right")
