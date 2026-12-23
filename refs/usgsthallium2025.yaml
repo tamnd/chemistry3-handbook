@@ -1,0 +1,11 @@
+key: usgsthallium2025
+type: report
+title: "Mineral Commodity Summaries 2025: Thallium"
+publisher: U.S. Geological Survey
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-thallium.pdf
+accessed: 2026-12-23
+open: true
+note: One page. Uses, trade and prices, estimates for 2024.
+uses:
+  I1/07: "Thallium-201 is used to make pictures of the heart."

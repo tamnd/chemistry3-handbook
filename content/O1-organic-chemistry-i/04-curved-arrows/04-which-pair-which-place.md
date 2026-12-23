@@ -62,7 +62,7 @@ The same pair goes to a proton in the first row, and to a carbon atom in the sec
 
 Both rows have two arrows, and both have the same grammar. In the first row the pair goes to a proton, and in the second row to a carbon atom. How different the two are in the laboratory! The first step happens at nearly every meeting. The second one is slower by far, and Chapter 8 shows you how it can be measured. A proton is small and sits on the outside of its molecule. The carbon atom sits behind three hydrogen atoms, and the pair has to come in from the right side.
 
-So you have a rule of thumb for a mixture. When a base can reach an acid proton and a carbon atom, the proton goes first. In Chapter 8 you will use it to answer a question that looks hard: why can you not keep a strong base in alcohol and expect it to stay what it was?
+So you have a rule of thumb for a mixture. When a base can reach an acid proton and a carbon atom, the proton goes first. It answers a question that looks hard: why can you not keep a stronger base in alcohol and expect it to stay what it was? The alcohol has a proton to give, so the base that lasts is the one that the alcohol leaves behind (@sec:whe-solvent). In Chapter 9 that base meets a haloalkane.
 
 ::: example ex:psh-water-both-ways
 **Water has two faces.** *Water meets hydrogen chloride in one flask and ammonia in another. Which part of the water molecule takes part in each step?*

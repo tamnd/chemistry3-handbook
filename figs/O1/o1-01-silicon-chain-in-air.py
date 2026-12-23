@@ -45,7 +45,7 @@ def silicon(c):
             p = mid + k * np.array([u, v])
             c.circle(p, k * R[s], fill=tint(INK[s], 0.55), color=INK[s], width=1.0)
             c.text(p + ([0, 0.06] if s == "O" else [0, 0]), rf"\textbf{{{s}}}")
-        u = -o / d                                         # the free pair looks at the middle atom
+        u = -o / d                                         # the lone pair looks at the middle atom
         n = np.array([-u[1], u[0]])
         for e in (-1, 1):
             c.circle(mid + k * (o + 47 * u) + e * 0.08 * n, 0.045, n=20, fill=WRONG, color=None)

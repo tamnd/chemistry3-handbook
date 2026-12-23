@@ -14,7 +14,7 @@ Five questions for a profile.
 4. *Is there a second way out of the same valley?* Then the difference of the two passes gives the shares. A difference of 5.7 kJ/mol is ten to one at 25 °C (@der:hil-ratio-from-difference).
 5. *Which valley is near the pass?* The pass looks like it (@mod:hil-hammond). So a cheaper cation most often means a lower pass, inside one family of reactions.
 
-And the ladder that you need most often: a tertiary cation costs less than a secondary one, and a secondary one less than a primary one. A neighbour with a π bond helps more than a methyl group. Radicals follow the same order with smaller steps. For carbanions, look at the orbital of the free pair and at a neighbour that can take the charge.
+And the ladder that you need most often: a tertiary cation costs less than a secondary one, and a secondary one less than a primary one. A neighbour with a π bond helps more than a methyl group. Radicals follow the same order with smaller steps. For carbanions, look at the orbital of the lone pair and at a neighbour that can take the charge.
 
 ## Formulas
 

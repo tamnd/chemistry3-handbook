@@ -29,7 +29,7 @@ For acetone we found another value in the same paper: an older measurement by Re
 ## What we left out
 
 - **One $\Omega$ is a caricature.** There are better formulas with two or more numbers for a pair, and they are fitted to tables like this one. Zawidzki himself used a formula with two. A model that computes the numbers from the molecules is the subject of P6.
-- **Ions.** An ion in water feels the others over long distances, so Henry's line is left much earlier. P7 has the reason, and P11 the numbers.
+- **Ions.** An ion in water feels the others over long distances, so Henry's line is left much earlier. P7 has the reason, and Chapter 11 the first numbers.
 - **Large molecules.** A chain with a thousand links takes a thousand places, and then the mole fraction is a bad count. The volumes on polymers start there.
 
 ## Where it goes
