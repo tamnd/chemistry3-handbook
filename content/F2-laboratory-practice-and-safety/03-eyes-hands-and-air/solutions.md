@@ -63,7 +63,7 @@ After 6 minutes. After 12 minutes 13.5 percent is left, and after 18 minutes 5.0
 :::
 ::: solution exr:eha-ten-changes
 One change takes $60/10 = 6$ minutes, and then $1/\mathrm{e} = 0.368$ is left. Twelve minutes are two changes and eighteen are three:
-$$ 0.368^2 = 0.135, \qquad 0.368^3 = 0.050. $$
+$$ \qty{0.368}{}^2 = \qty{0.135}{}, \qquad \qty{0.368}{}^3 = \qty{0.050}{}. $$
 Each change multiplies by the same number. Nobody needs the exponential function for this, only a third, a third of it, and again a third, with a little more each time.
 :::
 
@@ -95,7 +95,7 @@ The simple hood warms the street as before. Its low sash helps the person, becau
 :::
 ::: solution exr:eha-one-in-ten
 After $n$ air changes $At = n$, so $\mathrm{e}^{-n}$ is left. For one part in ten
-$$ \mathrm{e}^{-n} = \frac{1}{10}, \qquad n = \ln 10 = 2.30. $$
+$$ \mathrm{e}^{-n} = \frac{1}{10}, \qquad n = \ln 10 = \qty{2.30}{}. $$
 The start $c_0$ has dropped out, so it does not matter how much there was. And the next factor of ten begins where the last one ended. It costs 2.30 again, and three of them cost $3 \times 2.30 = 6.9$. With 6 changes in an hour this is $6.9/6 = 1.15$ hours, or 69 minutes.
 
 If the puddle is still wet, new vapour comes in all the time. The clock of the model starts only when the last of the liquid has gone. Until then the vapour does not fall at all, it goes towards a level at which as much leaves as comes in.
@@ -106,7 +106,7 @@ $24 \pm 7$ percent and $44 \pm 6$ percent. The gap is $20 \pm 10$ percent, 2.1 t
 :::
 ::: solution exr:eha-taught-or-own
 The shares are $8/34 = 0.235$ and $29/66 = 0.439$. Their uncertainties are
-$$ \sqrt{\frac{0.235 \times 0.765}{34}} = 0.073, \qquad \sqrt{\frac{0.439 \times 0.561}{66}} = 0.061. $$
+$$ \sqrt{\frac{\qty{0.235}{} \times \qty{0.765}{}}{34}} = \qty{0.073}{}, \qquad \sqrt{\frac{\qty{0.439}{} \times \qty{0.561}{}}{66}} = \qty{0.061}{}. $$
 The gap is 0.204, and its uncertainty is $\sqrt{0.073^2 + 0.061^2} = 0.095$. That is 2.1 times. That is no proof, but you may act on it, because the better way costs nothing.
 
 We also tried it with a program. It took 100 people, 37 of them with a spot, and dealt them out by chance into groups of 34 and 66, many thousand times. A gap of this size in this direction came up in 3 or 4 of 100 deals.
@@ -191,7 +191,7 @@ About 6000 kWh, and by a factor of 1.5 it can be wrong on either side. With this
 :::
 ::: solution exr:eha-winter-month
 The hood takes 8.3 kW, all day and all night:
-$$ 8.3 \times 720 \approx 6000 \text{ kilowatt-hours.} $$
+$$ \qty{8.3}{} \times 720 \approx 6000 \text{ kilowatt-hours.} $$
 A litre of water from 20 to 100 °C takes $4.18 \times 80 = 334$ kJ, or 0.093 kWh. So the heat would do for $6000/0.093 \approx 65{,}000$ litres. That is a cup of tea for each person in a city of a quarter of a million.
 
 The weakest number is the 20 K. In a mild winter it is 12 or 15 on the mean, and in a hard one 30. The speed and the opening are good to a tenth. So 4000 or 9000 kWh are possible, and 600 or 60,000 are not.

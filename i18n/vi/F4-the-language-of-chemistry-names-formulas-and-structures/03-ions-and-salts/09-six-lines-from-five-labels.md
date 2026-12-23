@@ -65,7 +65,7 @@ Phần sắt trên sáu dòng nhãn, với khoảng mà việc làm tròn để 
 | E | 32,6 | 32,4 | 32,8 | gần $\ce{FeC4H2O4}$ | 32,87 |
 | F | 20,0 | 19,8 | 20,2 | $\ce{FeSO4*7H2O}$ | 20,09 |
 
-- **Phần nước mà không nhãn nào nói đến.** Hàng B, C và D hợp với muối ngậm nước, không hợp với muối khan. Không chữ nào trên nhãn cho biết điều đó. Quy định về thực phẩm của Hoa Kì thì có: ở đó, ferrous gluconate là tên của muối ngậm hai phân tử nước [@cfr2023, section 184.1308].
+- **Phần nước mà không nhãn nào nói đến.** Hàng B, C và D hợp với muối ngậm nước, không hợp với muối khan. Không chữ nào trên nhãn cho biết điều đó. Quy định về thực phẩm của Hoa Kỳ thì có: ở đó, ferrous gluconate là tên của muối ngậm hai phân tử nước [@cfr2023, section 184.1308].
 - **Hai công thức giống nhau.** $\ce{FeSO4*H2O}$ có 169,916 g/mol và $\ce{FeC4H2O4}$ có 169,901 g/mol. Mỗi chất có một sắt, nên phần sắt của chúng trùng nhau đến bốn chữ số. Không chiếc cân nào phân biệt được chúng theo cách này. Chỉ có cái tên trên nhãn làm được.
 - **Hàng E.** Phần sắt lớn nhất của hàng này là 32,82 phần trăm, kém 32,87 một chút xíu. Trong 325 mg muối nguyên chất bạn sẽ có 106,8 mg sắt, làm tròn thì được 107 chứ không phải 106. Có thể nhãn bỏ chữ số cuối mà không làm tròn, cũng có thể bột không phải chỉ có muối. Các con số không quyết định được.
 - **Chữ "dried" (đã sấy).** Từ phần sắt bạn được $n = 1{,}2$, và việc làm tròn cho phép $n$ chạy từ 1,1 đến 1,3. Không tinh thể nào có 1,2 phân tử nước cho mỗi ion sắt. Một *hỗn hợp* thì có thể. Cũng quy định ấy nói rằng dried ferrous sulfate chủ yếu là muối ngậm một phân tử nước, kèm một lượng thay đổi muối ngậm bốn phân tử [@cfr2023, section 184.1315]. Bảy phần ngậm bốn nước trộn với 93 phần ngậm một nước cho 1,2.

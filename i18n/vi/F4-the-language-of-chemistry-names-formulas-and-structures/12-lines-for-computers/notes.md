@@ -32,7 +32,7 @@ Chương 13 đưa các mã này ra ngoài, đến những cái nhãn, bao gói v
 
 ## Những cuốn sách khác
 
-Bản mô tả mở của SMILES có trên mạng và đọc miễn phí [@opensmiles2016]. Nó viết cho những người làm chương trình, và phần nói về tay có những hình vẽ tốt. Bài báo về InChI của Heller và các đồng tác giả cũng miễn phí [@heller2015]. Bài ấy kể trên đường đi người ta đã phải quyết định những gì, chẳng hạn làm gì với một hydrogen hay chuyển chỗ.
+Bản mô tả mở của SMILES có trên mạng và đọc miễn phí [@opensmiles2016]. Nó viết cho những người làm chương trình, và phần nói về tay có những hình vẽ tốt. Bài báo về InChI của Heller và các đồng tác giả cũng miễn phí [@heller2015]. Bài ấy kể trên đường đi người ta đã phải quyết định những gì, chẳng hạn làm gì với một hydrogen cứ đổi chỗ mãi.
 
 ## Cùng trao đổi
 
