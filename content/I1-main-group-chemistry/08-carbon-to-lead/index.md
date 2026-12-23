@@ -27,7 +27,7 @@ After this chapter you can:
 
 1. What does it mean that the mean energy of the bond $\ce{C=O}$ in carbon dioxide is 804 kJ/mol?
 2. Carbon has four equal single bonds in diamond. Where do they point?
-3. $\ce{C(diamond) -> C(graphite)}$ has $\Delta G^\circ = \qty{-2.90}{kJ/mol}$ at 25 °C. What does this say, and what does it not say?
+3. The step from diamond to graphite has $\Delta G^\circ = \qty{-2.90}{kJ/mol}$ at 25 °C. What does this say, and what does it not say?
 4. Which oxidation number has the metal in $\ce{PbO}$ and in $\ce{PbO2}$?
 
 The answers. In question 1, it costs 1608 kJ to take one mole of the gas apart into atoms, and each of the two bonds has half of the bill (@def:bon-bond-energy and @sec:bon-mean-energies). In question 2 they point to the corners of a tetrahedron, as far apart as four things can be (@mod:sha-domains). In question 3, graphite lies lower, and nothing is said about the speed (@sec:why-diamond). In question 4 it is +2 and +4 (@def:ele-oxidation-number). If question 1 was hard, go back to it first. The next section lives on such bills.

@@ -65,7 +65,7 @@ A chain is strong along its length and has only ions at its sides. So chain mine
 A single chain, a double chain, and a bundle of fibres. The broken frame marks the piece that repeats, with four silicon atoms and eleven oxygen atoms.
 :::
 
-When such a mineral grows as long, thin fibres, it is called **asbestos**. The word does not mean one substance. It covers six silicate minerals. Five have double chains, among them tremolite. The sixth, chrysotile, is a sheet that curls [@atsdrasbestos2001]. The fibres do not burn, some can be woven like cotton, and they keep heat in. So they went into insulation, brakes, ceiling and floor tiles, shingles and cement.
+When such a mineral grows as long, thin fibres, it is called *asbestos*. The word does not mean one substance. It covers six silicate minerals. Five have double chains, among them tremolite. The sixth, chrysotile, is a sheet that curls [@atsdrasbestos2001]. The fibres do not burn, some can be woven like cotton, and they keep heat in. So they went into insulation, brakes, ceiling and floor tiles, shingles and cement.
 
 Their shape is what harms. Whoever breathes the dust gets fibres into the finest parts of the lung. The body sends cells that take up dust and carry it away. A short fibre goes with them. A long one does not fit into the cell. It stays, for years or for good, and the place around it stays inflamed. In rats, fibres below one micrometre were half gone after ten days, and those longer than 16 micrometres needed more than a hundred [@atsdrasbestos2001]. Many years later the result can be scars in the lung or cancer, and for a smoker the risk is much larger [@epaasbestos2026].
 
@@ -105,7 +105,7 @@ For the check: four minerals and their formulas [@handbookzircon; @handbookensta
 1. Read the four formulas in @fig:sil-check-formulas. Which pattern has each?
 2. A ring of three tetrahedra stands by itself. Give the formula of the ion with its charge.
 3. Why is talc so much softer than quartz, although both have the same strong $\ce{Si-O}$ bonds?
-4. In a neighbour's yard lies a broken corrugated roof from 1965. He wants to saw it into pieces to fit into his bin. What do you tell him, and why?
+4. In a neighbour's yard lies a broken corrugated roof from 1965. He plans to saw it into pieces that fit into his bin. What do you tell him, and why?
 :::
 
 In all these patterns the corners meet in the same way again and again, from one end of the crystal to the other. What if they meet, each one properly, but with no plan?

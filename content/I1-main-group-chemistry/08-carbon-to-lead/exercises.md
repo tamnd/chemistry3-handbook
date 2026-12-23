@@ -7,7 +7,7 @@ Prices of bonds are in @sec:sil-four-prices and @sec:sil-own-kind, the rule of t
 ## First steps
 
 ::: exercise exr:sil-what-lets-go {level=1 kind=context}
-@fig:sil-problem-what-lets-go has four solids and the heat that turns one mole of each into a gas. For each one, say what lets go of what. In which solid does no bond break at all? A classmate wants to put a line under the table: "The higher the number, the stronger the molecules hold each other." For how many of the four does this sentence make sense?
+@fig:sil-problem-what-lets-go has four solids and the heat that turns one mole of each into a gas. For each one, say what lets go of what. In which solid does no bond break at all? A classmate has put a line under the table: "The higher the number, the stronger the molecules hold each other." For how many of the four does this sentence make sense?
 :::
 
 ::: figure fig:sil-problem-what-lets-go {fig=i1-08-problem-carbon-dioxide-ice width=0.9}

@@ -220,7 +220,7 @@ Near 32 GPa, twenty times the pressure of @ex:sil-diamond. It would have to be a
 
 ::: solution exr:sil-carbon-as-a-rock
 The frame lies 299 kJ/mol above the free molecules, and dry ice lies 25 below them. So the frame has to win back 324 kJ/mol:
-$$ p = \frac{324\,000}{10\times10^{-6}} = \qty{3.2e10}{Pa} = \qty{32}{GPa}. $$
+$$ p = \frac{324{,}000}{10\times10^{-6}} = \qty{3.2e10}{Pa} = \qty{32}{GPa}. $$
 
 The weak points of this estimate are plain. The price of $\ce{C-O}$ comes from methanol, the 10 cm³ are a guess, and dry ice shrinks under such a pressure, so it will save less than you think at the end. The result is good for one sentence: *some tens of gigapascal, and not one or a hundred thousand.*
 

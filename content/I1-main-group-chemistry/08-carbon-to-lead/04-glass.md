@@ -52,12 +52,12 @@ Lead oxide cuts the frame as well, and it makes the glass heavy and full of spar
 
 Here is a story that guides like to tell in old churches. *"See how the panes are thicker at the bottom? Glass is a liquid. In eight hundred years it has run down."* It sounds like science. It has an observation, a mechanism and a long time. So let us give it numbers.
 
-::: model mod:sil-pane (A pane that hangs in its own weight)
+::: model mod:sil-pane (A pane that hangs in its own weight) {lean="none: a model for an estimate"}
 A pane of glass, 1 m high, stands upright and carries its own weight. Its lowest strip feels the pressure $\varrho g h$. A stiff liquid under such a load gets shorter at the rate
 $$ \frac{\text{change in one second}}{\text{length}} = \frac{\varrho g h}{3\eta}, $$ {#eq:sil-pane}
 where $\eta$ is the viscosity, in Pa s. The three comes from the fact that a strip that gets shorter must also get wider.
 
-**What we leave out.** The frame of the window and the friction at the sides. Both would slow the flow. And we treat glass as a liquid at room temperature, which is what the story wants.
+**What we leave out.** The frame of the window and the friction at the sides. Both would slow the flow. And we treat glass as a liquid at room temperature, which is what the story says.
 :::
 
 Now you need $\eta$ for a church window at room temperature. You cannot measure it in a lifetime. In 2018 a group melted a glass with the composition of a window of Westminster Abbey once more, measured how its viscosity rises on cooling, and worked out the value for a cool church. They found $10^{24}$ to $10^{25}$ Pa s [@gulbiten2018].
@@ -79,7 +79,7 @@ The time that the strip of @mod:sil-pane needs for one percent, for each viscosi
 
 The first sentence has a true core. The *order* of a glass is that of a liquid. But whether something flows is a question about time, and the answer is ten thousand million years and more. Edgar Zanotto did this sum for a journal of physics teachers in 1998 under the title "Do cathedral glasses flow?", and his answer was no [@zanotto1998].
 
-Then what about the thick edge? Glass from an old workshop was uneven from the first day. Whoever set the panes had to put the thick side somewhere. A test is easy to think of. Measure many panes and see how many are thick at the *top*. Flow allows none. If you meet somebody who tells the story, ask for this count.
+Then what about the thick edge? Glass from an old workshop was uneven from the first day. Whoever set the panes had to put the thick side somewhere. A test is easy to think of. Measure many panes and see how many are thick at the *top*. Flow allows none. If you meet somebody who tells the story, ask for this count. @sec:sil-flow has the sum.
 :::
 
 ::: figure fig:sil-wrong-glass {fig=i1-08-misconception-glass-liquid width=1}

@@ -45,12 +45,12 @@ And these are the rules, with the years:
 4. *Compute.* By how many µg/dL did the middle fall from the first survey to the last? Which part of this fall was over at the survey of 1991 to 1994?
 5. *Compute.* If a number falls by the same factor each year, it has a half-time. Find the half-time of the middle from 1978 to 1989.5, and from 1989.5 to 2018.5.
 6. *Judge.* Write "the page shows it", "the page speaks against it" or "the page cannot say" beside each sentence.
-   a. The ban of 1996 brought the lead in the blood down.
-   b. Most of the fall came while the lead in petrol was going down.
-   c. Petrol was the only cause of the fall.
-   d. In 1984 the middle was near 9 µg/dL.
-   e. In 2017 to 2020 no child had more than 3.5 µg/dL.
-   f. From 2014 to 2016 things got worse for the children with the most lead.
+   - *a.* The ban of 1996 brought the lead in the blood down.
+   - *b.* Most of the fall came while the lead in petrol was going down.
+   - *c.* Petrol was the only cause of the fall.
+   - *d.* In 1984 the middle was near 9 µg/dL.
+   - *e.* In 2017 to 2020 no child had more than 3.5 µg/dL.
+   - *f.* From 2014 to 2016 things got worse for the children with the most lead.
 7. *Ask.* Which one further table would you want, if you had to show that the petrol did it?
 
 Write your answers down before you read on.
@@ -68,7 +68,7 @@ The page as you may have drawn it. The six upright lines are the years of the ru
 **The six sentences.**
 
 - *a. Speaks against it.* Six sevenths of the fall lie before 1996. A cause does not come after its effect. The ban closed a door through which almost nobody still walked.
-- *b. The page shows it.* The petrol of 1986 had about one twenty-fifth of the lead of 1973, and the steep part of the curve lies in just these years. But "while" is not "because".
+- *b. The page shows it.* The petrol of 1986 had about one twenty-fifth of the lead of 1973, and the steep part of the curve lies in the same years. But "while" is not "because".
 - *c. Cannot say.* Paint and cans changed in the same years. A list of causes needs other data.
 - *d. Cannot say.* There is no point between 1980 and 1988. Nine lies on the straight line of your ruler, and the ruler has not taken any blood.
 - *e. Cannot say, and it is most likely false.* The table says that 95 of 100 children had less than 2.1. It is silent about the other five.

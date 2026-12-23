@@ -12,7 +12,7 @@ A transit company in the northeast of the United States kept large electric conn
 Pure tin, 99.999 percent. Left, white tin. Right, grey tin, grown from beads like those on the left. The ruler has marks of one millimetre. Photograph: see the list of pictures.
 :::
 
-You know this kind of story from carbon. Tin too has two faces. **White tin** is a metal. Each atom has four neighbours at 302 pm and two more at 318, and the electrons belong to all of them. **Grey tin** is built like diamond. Each atom has four neighbours at 281 pm, at the corners of a tetrahedron, with a pair of electrons for each [@swanson1953; @swanson1953a]. It is no real metal any more but a semiconductor [@calcetinpest2026].
+You know this kind of story from carbon. Tin too has two faces. *White tin* is a metal. Each atom has four neighbours at 302 pm and two more at 318, and the electrons belong to all of them. *Grey tin* is built like diamond. Each atom has four neighbours at 281 pm, at the corners of a tetrahedron, with a pair of electrons for each [@swanson1953; @swanson1953a]. It is no real metal any more but a semiconductor [@calcetinpest2026].
 
 ::: figure fig:sil-two-tins {fig=i1-08-two-tins width=1 interactive=turn-two-tins}
 All the atoms within 500 pm of one atom, the dark one, at one scale. White tin (left) has 23 of them, grey tin (right) 17, and both numbers count the dark atom too. In grey tin the bonds are shorter and there are fewer of them. In between is empty space.

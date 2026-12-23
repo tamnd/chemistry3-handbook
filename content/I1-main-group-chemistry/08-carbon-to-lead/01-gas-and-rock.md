@@ -50,7 +50,7 @@ From the solid to single molecules, for one mole. In dry ice the molecules are t
 ::: misconception mis:sil-sand-molecules (Sand is made of small molecules)
 *"Silicon dioxide is a small molecule like carbon dioxide. Sand is hard because the forces between these molecules are strong."* The formula invites you to think so, for it looks the same. A test for grades 11 and 12 has lattices and forces between molecules among its six topics, and each answer needs a reason there [@peterson1989].
 
-@fig:sil-misconception-molecule has both pictures. Try to mark one molecule $\ce{SiO2}$ in the right one. You can draw a ring around any silicon atom and two of its four oxygens, but nothing in the crystal tells you which two. The formula gives a ratio and not a thing. And if sand were made of molecules, it would cost some tens of kilojoules to free them, as with dry ice, and not 589 (@ex:sil-two-bills).
+@fig:sil-misconception-molecule has both pictures. Try to mark one molecule $\ce{SiO2}$ in the right one. You can draw a ring around any silicon atom and two of its four oxygens, but nothing in the crystal tells you which two. The formula gives a ratio and not a thing. And if sand were made of molecules, it would cost some tens of kilojoules to free them, as with dry ice, and not 589 (@ex:sil-two-bills in @sec:sil-two-bills).
 :::
 
 ::: figure fig:sil-misconception-molecule {fig=i1-08-misconception-sio2-molecule width=1}
@@ -82,7 +82,7 @@ Below silicon the frame keeps winning. For germanium the same bill gives 357 kJ/
 
 You can spend the four electrons in a third way, half and half. In 1901 the chemist F. S. Kipping had a substance whose formula looked like that of a ketone, with silicon in the place of carbon. For $\ce{R2SiO}$ he made a name like that of the ketones $\ce{R2CO}$: *silicone* [@wikipediasilicone2026].
 
-You can foretell what is wrong with the name. In a ketone, carbon has a double bond to oxygen, and the thing is a small molecule. Acetone, $\ce{(CH3)2CO}$, is a thin liquid that smells and boils away. Silicon does not take the double bond. Each oxygen goes to two silicon atoms, and out comes a chain, $\ce{-Si-O-Si-O-}$, with two groups on each silicon. @fig:sil-silicone-and-ketone has the two. Kipping knew that his substance was not a small molecule. The name stayed, and today it stands on tubes for the bathroom, on baking moulds and on hair care (@fig:hai-silicone).
+You can foretell what is wrong with the name. In a ketone, carbon has a double bond to oxygen, and the thing is a small molecule. Acetone, $\ce{(CH3)2CO}$, is a thin liquid that smells and boils away. Silicon does not take the double bond. Each oxygen goes to two silicon atoms, and out comes a long chain in which silicon and oxygen take turns, with two groups on each silicon. @fig:sil-silicone-and-ketone has the two. Kipping knew that his substance was not a small molecule. The name stayed, and today it stands on tubes for the bathroom, on baking moulds and on hair care (@fig:hai-silicone).
 
 ::: figure fig:sil-silicone-and-ketone {fig=i1-08-silicone-and-ketone width=1}
 The same formula with one letter changed. A ketone ends after one oxygen. A silicone goes on and on: this is one piece of a chain with two methyl groups on each silicon atom.
@@ -101,4 +101,4 @@ For the check: four elements that nobody has found, with the prices of their bon
 4. The bond $\ce{Ge-O}$ has 357 kJ/mol. How strong would $\ce{Ge=O}$ have to be if $\ce{GeO2}$ should be a gas of small molecules?
 :::
 
-So carbon likes to be done early, and silicon goes on. But carbon has a frame too, when it has nobody but itself. What does it build then?
+So carbon is finished early, in small molecules, and silicon goes on. But carbon has a frame too, when it has nobody but itself. What does it build then?
