@@ -4,7 +4,7 @@ title: Problems
 
 One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. In each problem ask the same three things first. Who brings the pair? Who goes with a pair? Does the partner have a part in the slow step?
 
-All these problems are for paper. None of them is a plan for the bench.
+All these problems are for paper. None of them is a plan for the bench. Bromomethane, iodomethane and the salts of cyanide are poisons, and here they stand on paper only.
 
 ## First steps
 
@@ -100,7 +100,7 @@ Octan-2-ol and bromide ions stand side by side in water, and nothing happens. In
 A student gives (S)-2-bromobutane first to iodide in propanone, and then gives the product to hydroxide. In both steps each molecule reacts one time, by SN2.
 
 1. Draw the three molecules with their wedges. Which hand has each?
-2. Another student sees only the first and the last bottle and says: "Hydroxide came from the front." What did he not know?
+2. Another student sees only the first and the last bottle and says: "Hydroxide came from the front." What does this student not know?
 3. What would be the product if hydroxide met the bromide directly?
 4. In real life the first step must not run for too long. Remember the flask of 1935. What happens to the hand if it does?
 :::
@@ -136,7 +136,7 @@ Chlorocyclopropane reacts much more slowly than 2-chloropropane, by the SN1 way 
 1. In the middle of an SN2 act the three bonds that stay lie in one plane. Which angle do they have there? Which angle does the small ring force on two of them?
 2. Which angle would a flat cation like to have at its carbon atom? Answer for the ring too.
 3. Draw the view from behind for both molecules. Is the slowness a matter of a crowded door?
-4. What do you expect for bromocyclobutane, compared with both?
+4. Now take the SN2 way only. What do you expect for chlorocyclobutane, compared with the two chlorides of the figure?
 :::
 
 ::: figure fig:sub-problem-ring {fig=o1-08-problem-three-ring width=0.9}

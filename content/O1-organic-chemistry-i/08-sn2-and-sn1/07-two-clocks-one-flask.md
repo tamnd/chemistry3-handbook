@@ -10,6 +10,13 @@ In @sec:sub-two-clocks you read what the two clocks say. Now close those pages a
 
 ::: lab lab:sub-two-clocks (Two clocks, one flask) {kind=data data=hughes-1935}
 
+::: safety
+
+- **Coins never go into the mouth,** and they stay away from small children, who can choke on them. Count them at the start and at the end.
+- **Somebody has swallowed a coin or chokes on one:** call the emergency number at once. Do not make the person throw up [@poisoncontrolfirstaid2026].
+
+:::
+
 **The first clock.** Five runs with radioactive iodide, all brought to 0.1377 mol/L of 2-iodooctane and 0.160 mol/L of iodide at 30.0 °C. The unit is $10^{-5}$ mol of exchanged iodine in each litre and each second. The authors give the mean as 3.00 ± 0.25.
 
 | Run | 1 | 2 | 3 | 4 | 5 |

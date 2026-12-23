@@ -167,7 +167,7 @@ The right drawing for @exr:sub-judge-three. The three groups that stay have fold
 ::: solution exr:sub-twice
 Bromine, iodine and OH are each first in rank at this carbon atom, and the three other groups stay. So each turn changes the letter. Two turns give the first letter back.
 
-The student with the two bottles saw a hand that was kept. From this he inferred one act from the front. Two acts from behind give the same result. So a kept hand says "an even number of turns", and you must know the steps before you say more.
+The student with the two bottles saw a hand that was kept. The student took this for one act from the front. Two acts from behind give the same result. So a kept hand says "an even number of turns", and you must know the steps before you say more.
 
 In the first flask the product is an iodide, and iodide ions are still there. This is the reaction of 1935: iodide exchanges with the iodide compound, and each act turns the molecule. If this goes on for long, half of the molecules are turned, and the hydroxide then gets a mixture of both hands.
 :::
@@ -208,14 +208,14 @@ Set the two brackets of @eq:sub-rate-sum equal. For 2-bromo-2-methylpropane the 
 :::
 
 ::: answer exr:sub-three-ring
-1. 120° between each two of them; the ring forces 60° on two. 2. 120° again. 3. No, the door is as open as in the other molecule. 4. Slower than 2-bromopropane and faster than bromocyclopropane.
+1. 120° between each two of them; the ring forces 60° on two. 2. 120° again. 3. No, the door is as open as in the other molecule. 4. By the SN2 way it should be slower than 2-chloropropane and faster than chlorocyclopropane.
 :::
 
 ::: solution exr:sub-three-ring
 1. In moment 2 of @fig:sub-three-panels the three bonds that stay point to the corners of a triangle, 120° apart. In the ring two of these bonds go to the two other ring atoms, and the angle between them is 60°. It is bent already in the start, where 109.5° would be good. In the middle of the act it is bent more, by 60 degrees in place of 49.5.
 2. A flat cation has three bonds at 120° too (@sec:sub-sn1-hand). So the ring makes the first hill of SN1 higher in the same way.
 3. Seen from behind, both molecules have two carbon atoms and a hydrogen atom round the door. In the ring the two carbon atoms are even pulled back a little. So crowding is not the reason. The hill is higher because of the angle.
-4. A ring of four has angles near 90°. Its lack at the top of the hill is 30 degrees, and in the start it is about 20. So the ring costs something, but less. This is a prediction from the model, and we did not look for a measured number.
+4. A ring of four has angles near 90°. Its lack at the top of the SN2 hill is 30 degrees, and in the start it is about 20. So the ring costs something, but less than a ring of three. This is a prediction from the model, and we did not look for a measured number. It holds for the SN2 way only. In an SN1 reaction the ring of four would be a free cation, and its energy depends on more than one angle.
 :::
 
 ::: answer exr:sub-run-seven

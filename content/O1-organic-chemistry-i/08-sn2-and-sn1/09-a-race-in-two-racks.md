@@ -14,7 +14,7 @@ The other rack has silver nitrate in ethanol. A silver ion takes hold of the bro
 
 ::: safety {ghs=GHS02,GHS03,GHS05,GHS07,GHS08,GHS09}
 
-- **The bromides:** the common European list does not have these four. It has two smaller relatives, and they show why nobody treats this family lightly. Bromoethane is highly flammable, harmful if it is swallowed or breathed in, and suspected of causing cancer. 1-Bromopropane is highly flammable, irritates eyes, skin and airways, may damage fertility and may harm an unborn child [@clp2026, Annex VI]. For the four bromides of the race the labels on their bottles count.
+- **The bromides:** the common European list does not have these four. It has three smaller relatives, and they show why nobody treats this family lightly. Bromoethane is highly flammable, harmful if it is swallowed or breathed in, and suspected of causing cancer. 1-Bromopropane is highly flammable, irritates eyes, skin and airways, and may damage fertility and the unborn child. 2-Bromopropane is highly flammable and may damage fertility too [@clp2026, Annex VI]. For the four bromides of the race the labels on their bottles count.
 - **Propanone and ethanol:** both are highly flammable, and the vapour of propanone irritates the eyes and makes drowsy. No flame and no hot plate is near.
 <!-- chb:allow W002, W006 the fixed wording of the law -->
 - **Silver nitrate,** as the solid: Danger. May intensify fire; oxidiser (H272). Causes severe skin burns and eye damage (H314). "Very toxic to aquatic life with long lasting effects" (H410) [@clp2026, Annex VI]. It leaves dark spots on skin and cloth. The solution has its own label.

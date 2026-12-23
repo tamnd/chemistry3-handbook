@@ -9,7 +9,7 @@ Paul Walden reported in 1896 that one hand of a substance can be turned into the
 
 In the following years the London group asked the same question for one substance after another. In 1937 they compared the hands of the start and of the product [@hughes1937octyl; @hughes1937phenyl]. In 1940 they measured the four bromides that you met at the beginning and at the end of this chapter [@bateman1940]. In 1946 they had the row from bromomethane to its crowded relative [@dostrovsky1946], and in 1948 the effect of water [@cooper1948].
 
-The authors printed their numbers with the doubts beside them. That is why a book can still compute with them. We read these six papers of the group in full or in the parts that we use. Of Walden's paper we know the title only.
+The authors printed their numbers with the doubts beside them. That is why a book can still compute with them. We read these papers of the group in full or in the parts that we use. Of Walden's paper we know the title only.
 :::
 
 ## Where it is used today
