@@ -91,7 +91,7 @@ But look at what is in the great pile. For water in the small set 6-31G there ar
 The weights of all determinants of $\ce{H2O}$ in the set 6-31G, in falling order. Both scales go in factors of ten.
 :::
 
-The first one, the determinant of Chapter 13, has XX percent by itself. The next one has XX percent. With XX determinants you have 99 percent of the function, and with XX of them 99.9 percent. Of the other million and more many are exactly zero, because the symmetry of the molecule forbids them, and the rest are tiny.
+The first one, the determinant of Chapter 13, has 95.5 percent by itself. The next one has 0.3 percent. With 106 determinants you have 99 percent of the function, and with 463 of them 99.9 percent. Of the other million and more many are exactly zero, because the symmetry of the molecule forbids them, and the rest are tiny.
 
 So one could leave most of them out. That is true, and all practical methods live from it. But two warnings go with it.
 

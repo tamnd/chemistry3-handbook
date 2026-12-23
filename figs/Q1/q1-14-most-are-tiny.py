@@ -8,7 +8,7 @@ H = 3.2
 
 
 @figure("q1-14-most-are-tiny", size=(FULL, H), kind="graph",
-        alt="Both scales are logarithmic. The first weight is near 1. The next ones are near one hundredth, the thousandth is near one millionth, and after some hundred thousand the line falls steeply to nothing. Two marks show how many determinants make 99 and 99.9 percent.")
+        alt="Both scales are logarithmic. The first weight is near 1. The next eight lie between three thousandths and seven ten-thousandths, the thousandth is near one half of a millionth, and after a hundred thousand the line falls to nothing. Two dashed lines mark 99 percent at place 106 and 99.9 percent at place 463.")
 def tiny(c):
     page(c, FULL, H)
     r, e = read("water-weights"), read("water-energy")[0]
