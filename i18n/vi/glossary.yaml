@@ -697,6 +697,36 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: ortho, meta and para
+    vi: ortho, meta và para
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: heterocycle
+    vi: dị vòng
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bicyclic name
+    vi: tên bicyclo
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stereodescriptor
+    vi: kí hiệu lập thể
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: E and Z isomers
+    vi: đồng phân E và Z
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: meso form
+    vi: dạng meso
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
@@ -966,6 +996,21 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: electron spin
     vi: spin electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: photoelectron spectrum
+    vi: phổ quang electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: valence electrons
+    vi: electron hoá trị
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: block
+    vi: khối
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -1554,6 +1599,61 @@ entries:
     source: GDPT 2018
   - en: titration curve
     vi: đường cong chuẩn độ
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: half-reaction
+    vi: nửa phản ứng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: salt bridge
+    vi: cầu muối
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: anode
+    vi: anode
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cathode
+    vi: cathode
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: reducing agent
+    vi: chất khử
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: oxidising agent
+    vi: chất oxi hoá
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cell diagram
+    vi: sơ đồ pin
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard hydrogen electrode
+    vi: điện cực hydrogen chuẩn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Faraday constant
+    vi: hằng số Faraday
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: scatter
+    vi: độ phân tán
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: salinity
+    vi: độ muối
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet

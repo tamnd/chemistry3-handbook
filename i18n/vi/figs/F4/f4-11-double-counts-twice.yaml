@@ -1,0 +1,4 @@
+"counts as O, O, H": "tính là O, O, H"
+"counts as C, C, H": "tính là C, C, H"
+"counts as N, N, N": "tính là N, N, N"
+"Three groups, each with the way it is counted. C with a double bond to O and one H counts as O, O, H, where the second O is a copy with a broken edge. C with a double bond to C and one H counts as C, C, H. C with a triple bond to N counts as N, N, N with two copies.": "Ba nhóm, mỗi nhóm kèm cách tính. C có liên kết đôi với O và một H tính là O, O, H, trong đó O thứ hai là bản sao có viền đứt. C có liên kết đôi với C và một H tính là C, C, H. C có liên kết ba với N tính là N, N, N với hai bản sao."

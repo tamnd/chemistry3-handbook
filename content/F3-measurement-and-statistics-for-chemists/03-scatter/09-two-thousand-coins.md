@@ -31,6 +31,12 @@ Each $d$ has the scatter of two means in it, so its square counts double, and th
 6. **Two strange coins.** Two masses lie more than six $s$ from the mean. Leave them out and repeat step 3. Do they explain the packages?
 7. **Shuffle.** Fill a new column with random numbers and sort the whole list by it. Now cut it into eight groups of 250 again. How much do the eight means scatter? Do it five times.
 
+@fig:sca-lab-four-cuts shows where the cuts of steps 3, 4, 5 and 7 go.
+
+::: figure fig:sca-lab-four-cuts {fig=f3-03-lab-four-cuts width=1}
+One list and four ways to cut it. Each shade is a package. The numbers on the left say how many pieces there are, and how many coins each has. The mixed order of step 7 is only an example.
+:::
+
 :::
 
 ## Compare

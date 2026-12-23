@@ -23,6 +23,12 @@ $$ N = 2 \cdot 2.80^2 \left(\frac{s}{\text{gap}}\right)^2 \approx 16 \left(\frac
 $$ N \approx 8 \left(\frac{s_\mathrm{diff}}{\text{gap}}\right)^2 \text{ pairs.} $$ {#eq:two-plan-pairs}
 :::
 
+The first two steps are easier to see than to read. In @fig:two-plan-two-bells one limit cuts both bells, and you must push the lower one so far that only 20 of 100 stay on the wrong side.
+
+::: figure fig:two-plan-two-bells {fig=f3-08-plan-two-bells width=0.95}
+The gap that you find, in a world without a gap (above) and in a world with a gap of $2.80\,u$ (below). The limit cuts 5 of 100 from the upper bell, half of them at each end, and 20 of 100 from the lower one.
+:::
+
 The derivation uses the bell, and you will use $t$. This costs one or two readings more. @fig:two-how-many-readings and the table have the exact numbers for two groups:
 
 | gap divided by $s$ | 2 | 1.5 | 1 | 0.75 | 0.5 | 0.25 |

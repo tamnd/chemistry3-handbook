@@ -67,7 +67,7 @@ $$ \sin\theta = \frac{\lambda}{d} = \frac{167}{215} = \qty{0.777}{}, \qquad \the
 Cái hộp tìm thấy chùm electron ở góc $50^\circ$.
 :::
 
-Trong phép tính này không có con số nào được chỉnh cho khớp. Một bên là điện áp, khối lượng của electron và hằng số $h$, vốn đến từ ánh sáng. Bên kia là một tinh thể và một góc. Hai bên khớp nhau đến khoảng một phần trăm. Đi theo chiều ngược lại, từ góc ta có $215 \times \sin 50^\circ = 165$ pm. Trong bài thực hành với số liệu của chương này, bạn sẽ làm như thế với 35 lần đọc.
+Trong phép tính này không có con số nào được chỉnh cho khớp. Một bên là điện áp, khối lượng của electron và hằng số $h$, vốn đến từ ánh sáng. Bên kia là một tinh thể và một góc. Hai bên khớp nhau đến khoảng một phần trăm. Đi theo chiều ngược lại, từ góc ta có $215 \times \sin 50^\circ = 165$ pm. Trong bài thực hành với số liệu của chương này, bạn sẽ làm như thế với 35 số đo.
 
 Các bước ấy dùng được cho mọi điện áp, nên hãy làm một lần rồi giữ lại một quy tắc ngắn. Tốc độ tăng theo căn bậc hai của điện áp, và bước sóng giảm đi cũng theo cách ấy. *Lấy 1226 chia cho căn bậc hai của số vôn thì được bước sóng tính bằng picômét.* Với 100 V, ta có 1226/10 = 123 pm. Với 600 V trong thí nghiệm hai khe, ta có 50 pm. Hãy so con số này với khoảng cách 280 nm giữa hai khe, lớn hơn năm nghìn lần. Góc từ vân này sang vân kia chỉ là 0,01 độ. Vì vậy nhóm nghiên cứu phải phóng to hình lên thì mới nhìn thấy vân.
 

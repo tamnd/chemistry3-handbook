@@ -1,0 +1,1 @@
+- Fixed: the note of the reference `cooper2010` and the passages of P1 and O1 that use it say what the abstract of the study says: students still have trouble with drawing Lewis structures, and many do not connect the skill with the reasons for learning it.

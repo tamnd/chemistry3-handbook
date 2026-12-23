@@ -36,7 +36,7 @@ A cook rubs half a millilitre of oil on the floor of a pan. The floor is 24 cm w
 *The film.* Half a millilitre is \qty{0.5}{cm^3}. Spread over the floor it has the height
 $$ \frac{\qty{0.5}{cm^3}}{\qty{452}{cm^2}} = \qty{0.0011}{cm} = \qty{0.011}{mm}. $$
 
-*Compare.* Nine such films make one sheet of paper of 0.1 mm. And still the film is more than 2,000 times as thick as the skin on a steel pan, which has about 5 nm.
+*Compare.* Nine such films make one sheet of paper of 0.1 mm. And still the film is more than 2000 times as thick as the skin on a steel pan, which has about 5 nm.
 :::
 
 A thin film is what the cook needs. Oxygen comes only from above, and in a thin film it does not have far to go.

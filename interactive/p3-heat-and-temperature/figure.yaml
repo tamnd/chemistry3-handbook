@@ -1,0 +1,45 @@
+# P3, chapter 3. The heat of N2 + 3 H2 -> 2 NH3 against the temperature, from the JANAF tables, and with the difference of the heat capacities
+# at 298.15 K for the whole way. The still picture is figs/P3/p3-03-heat-with-temperature.py. The numbers are those of
+# data/P3/gas-heats/extract/gases.csv (Chase 1998, tables N-023, H-050 and H-083), with a smooth curve between the lines of the table.
+inputs:
+  - key: T
+    label: {en: "Temperature (K)", vi: "Nhiệt độ (K)"}
+    min: 300
+    max: 800
+    step: 10
+    start: 400
+readout:
+  - key: real
+    label: {en: "From the tables", vi: "Theo các bảng"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: simple
+    label: {en: "With one slope for the whole way", vi: "Với một độ dốc cho cả quãng"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: gap
+    label: {en: "Reactants minus products", vi: "Chất đầu trừ sản phẩm"}
+    unit: "J/K"
+    digits: 1
+say:
+  near:
+    en: "Near 298 K the two lines are the same. One slope is good enough for a hundred kelvin."
+    vi: "Gần 298 K hai đường trùng nhau. Một độ dốc là đủ tốt cho khoảng một trăm kelvin."
+  bends:
+    en: "The lines part. Ammonia costs more for each kelvin the hotter it is, so the gap between the bars shrinks and the curve gets flatter."
+    vi: "Hai đường tách nhau. Càng nóng, ammonia càng tốn nhiều nhiệt cho mỗi kelvin, nên khoảng cách giữa hai thanh hẹp lại và đường cong bớt dốc."
+  factory:
+    en: "The temperature of the ammonia factory. The simple way is wrong by about 5 kJ/mol here."
+    vi: "Nhiệt độ của nhà máy ammonia. Cách tính đơn giản sai khoảng 5 kJ/mol tại đây."
+# By hand at 700 K: 2 x (-45.898 + 16.872) - 11.937 - 3 x 11.749 = -105.236, and 2 x (-45.898) - 0.044328 x 401.85 = -109.6092;
+# at 500 K: 2 x (-45.898 + 7.819) - 5.911 - 3 x 5.882 = -99.715 and -91.796 - 0.044328 x 201.85 = -100.7436.
+# The gap at 500 K: 29.580 + 3 x 29.260 - 2 x 42.048 = 33.264, at 700 K 30.754 + 3 x 29.441 - 2 x 48.354 = 22.369,
+# at 800 K 31.433 + 3 x 29.624 - 2 x 51.235 = 17.835, 2 x (-45.898 + 21.853) - 15.046 - 3 x 14.702 = -107.242 and
+# -91.796 - 0.044328 x 501.85 = -114.0420.
+checks:
+  - in: {T: 500}
+    out: {real: -99.715, simple: -100.7436068, gap: 33.264, say: bends}
+  - in: {T: 700}
+    out: {real: -105.236, simple: -109.6092068, gap: 22.369, say: bends}
+  - in: {T: 800}
+    out: {real: -107.242, simple: -114.0420068, gap: 17.835, say: bends}
