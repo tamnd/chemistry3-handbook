@@ -3,7 +3,7 @@
 # is figs/F2/f2-04-tool-and-share.py.
 inputs:
   - key: want
-    label: {en: "Water that you want, in mL", vi: "Lượng nước cần lấy, theo mL"}
+    label: {en: "Water that you want, in mL", vi: "Lượng nước bạn cần, mL"}
     min: 5
     max: 100
     step: 5
@@ -14,7 +14,7 @@ readout:
     unit: "mL"
     digits: 0
   - key: small
-    label: {en: "Its allowed error", vi: "Sai số cho phép của nó"}
+    label: {en: "Its allowed error", vi: "Mức sai cho phép của ống ấy"}
     unit: "%"
     digits: 1
   - key: large
@@ -24,10 +24,10 @@ readout:
 say:
   full:
     en: "This amount fills its cylinder to the top line. A cylinder is at its best when it is full."
-    vi: "Lượng này đầy đến vạch trên cùng của ống. Ống đong tốt nhất khi được dùng đầy."
+    vi: "Lượng này làm đầy ống đến vạch trên cùng. Ống đong tốt nhất khi đầy."
   part:
     en: "The cylinder is only partly full, but a larger one is worse. Its allowed error in mL is larger, for the same water."
-    vi: "Ống chỉ đầy một phần, nhưng ống lớn hơn còn kém hơn. Với cùng lượng nước, sai số cho phép theo mL của nó lớn hơn."
+    vi: "Ống chỉ đầy một phần, nhưng ống lớn hơn thì còn kém hơn. Cũng lượng nước ấy, mà mức sai cho phép tính bằng mL lại lớn hơn."
 checks:
   - in: {want: 20}
     out: {best: 25, small: 0.7, large: 10, say: part}

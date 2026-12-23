@@ -465,7 +465,7 @@
   term:
     en: shielding of a nucleus
     vi: sự chắn hạt nhân
-  home: A2/07-shielded-proton
+  home: A2/07-shielded-proton/01-electrons-in-the-way
   prerequisites: [chemical-shift, electronegativity]
 - id: ring-current
   term:
@@ -473,7 +473,7 @@
     vi: dòng vòng
   forms:
     en: [ring currents]
-  home: A2/07-shielded-proton
+  home: A2/07-shielded-proton/05-the-ring-current
   prerequisites: [aromaticity, nuclear-shielding]
 - id: spin-spin-coupling
   term:
