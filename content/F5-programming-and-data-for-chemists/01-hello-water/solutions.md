@@ -219,7 +219,7 @@ The water is what lies between the two masses. In (c), take 100 g of the crystal
 
 ::: solution exr:hlo-share-of-water
 (a) Call the program with the whole formula, and then with the part before the dot. Take the difference, divide it by the first number, and multiply by 100. For blue vitriol:
-$$ \frac{249.677 - 159.602}{249.677} \times 100 = 36.08. $$
+$$ \frac{\qty{249.677}{} - \qty{159.602}{}}{\qty{249.677}{}} \times 100 = \qty{36.08}{}. $$
 
 (b) $(246.466 - 120.361)/246.466 = 0.5117$, and $(322.186 - 142.036)/322.186 = 0.5591$. More than half of these crystals is water, and they look dry.
 
