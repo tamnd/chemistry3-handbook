@@ -1,0 +1,47 @@
+# P3, chapter 5. The heat capacity of benzoic acid divided by the temperature, the area under it from 0 K to a temperature that the reader
+# slides, and the entropy that the area gives. The still picture is figs/P3/p3-05-area-from-cold.py. Data: Furukawa, McCoskey and King 1951,
+# as in data/P3/benzoic-acid-1951/extract/heat-capacity.csv. Between two lines of the table the entropy is the cubic curve that has the slope
+# C/T at both of them.
+inputs:
+  - key: T
+    label: {en: "Right edge of the area (K)", vi: "Mép phải của diện tích (K)"}
+    min: 0
+    max: 395
+    step: 1
+    start: 100
+readout:
+  - key: s
+    label: {en: "Entropy, the area", vi: "Entropy, là diện tích"}
+    unit: "J/(mol K)"
+    digits: 2
+  - key: c
+    label: {en: "Heat capacity", vi: "Nhiệt dung"}
+    unit: "J/(mol K)"
+    digits: 1
+  - key: ratio
+    label: {en: "Heat capacity over temperature", vi: "Nhiệt dung chia cho nhiệt độ"}
+    unit: "J/(mol K²)"
+    digits: 3
+say:
+  cold:
+    en: "Below 13 K nobody measured. This part comes from the formula of Debye, and it has less than 1 percent of the entropy at 300 K."
+    vi: "Dưới 13 K không ai đo. Phần này lấy từ công thức của Debye, và chỉ có chưa đến 1 phần trăm entropy ở 300 K."
+  steep:
+    en: "Here each kelvin counts for much. The heat capacity is small, but you divide it by a small temperature."
+    vi: "Ở đây mỗi kelvin đáng giá nhiều. Nhiệt dung nhỏ, nhưng ta chia nó cho một nhiệt độ nhỏ."
+  flat:
+    en: "The heat capacity climbs, and yet each kelvin brings a little less entropy than the one before."
+    vi: "Nhiệt dung tăng lên, vậy mà mỗi kelvin lại đem đến ít entropy hơn kelvin trước một chút."
+  end:
+    en: "From 300 K on you have more than 168 J/(mol K). At 395.52 K the crystal melts, and there comes a jump."
+    vi: "Từ 300 K trở đi ta có hơn 168 J/(mol K). Ở 395,52 K tinh thể nóng chảy, và ở đó có một bước nhảy."
+# The lines of the table at 100 and 300 K are 62.419 and 168.49. The other two states were computed again in Python.
+checks:
+  - in: {T: 100}
+    out: {s: 62.419, say: flat}
+  - in: {T: 300}
+    out: {s: 168.49, say: end}
+  - in: {T: 37}
+    out: {s: 16.341015351, c: 28.98, say: steep}
+  - in: {T: 7}
+    out: {s: 0.22195, c: 0.70575, say: cold}

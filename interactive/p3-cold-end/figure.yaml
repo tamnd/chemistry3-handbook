@@ -1,0 +1,46 @@
+# P3, chapter 5. The heat capacity of benzoic acid from 0 to 16 K on a scale of T^3, and the straight line through zero and through the value
+# at 4 K. The still picture is figs/P3/p3-05-cold-end.py. Data: Furukawa, McCoskey and King 1951, as in
+# data/P3/benzoic-acid-1951/extract/heat-capacity.csv. Between two lines of the table the heat capacity is straight in T^3.
+inputs:
+  - key: T
+    label: {en: "Temperature (K)", vi: "Nhiệt độ (K)"}
+    min: 0
+    max: 16
+    step: 0.5
+    start: 8
+readout:
+  - key: table
+    label: {en: "Heat capacity of the table", vi: "Nhiệt dung trong bảng"}
+    unit: "J/(mol K)"
+    digits: 3
+  - key: line
+    label: {en: "Heat capacity of the line", vi: "Nhiệt dung theo đường thẳng"}
+    unit: "J/(mol K)"
+    digits: 3
+  - key: miss
+    label: {en: "The line is too high by", vi: "Đường thẳng cao hơn"}
+    unit: "%"
+    digits: 1
+say:
+  tiny:
+    en: "Almost nothing. The scale of T³ presses the coldest kelvins together near zero."
+    vi: "Gần như không có gì. Thang T³ dồn những kelvin lạnh nhất lại gần số không."
+  together:
+    en: "The table and the line agree. Twice the temperature gives eight times the heat capacity."
+    vi: "Bảng và đường thẳng khớp nhau. Nhiệt độ gấp đôi cho nhiệt dung gấp tám."
+  leaves:
+    en: "Look at the last digits. The table begins to leave the line."
+    vi: "Hãy nhìn các chữ số cuối. Bảng bắt đầu rời khỏi đường thẳng."
+  far:
+    en: "The law of T³ is over. The heat capacity climbs more slowly than the line says."
+    vi: "Định luật T³ đã hết hiệu lực. Nhiệt dung tăng chậm hơn đường thẳng."
+# The line is 0.1242/64 times T^3. At 14 K the paper has 4.932, and the line gives 5.33. The miss was computed again in Python.
+checks:
+  - in: {T: 3}
+    out: {line: 0.052396875, table: 0.052380357, miss: 0.031534449, say: tiny}
+  - in: {T: 8}
+    out: {line: 0.9936, table: 0.9924, miss: 0.120918984, say: together}
+  - in: {T: 14}
+    out: {line: 5.325075, table: 4.932, miss: 7.969890511, say: far}
+  - in: {T: 16}
+    out: {line: 7.9488, table: 6.824, miss: 16.483001172, say: far}

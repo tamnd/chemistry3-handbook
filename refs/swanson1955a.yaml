@@ -1,0 +1,14 @@
+key: swanson1955a
+type: report
+authors: [Howard E. Swanson, Nancy T. Gilfrich, George M. Ugrinic]
+title: "Standard X-ray Diffraction Powder Patterns, Volume V"
+publisher: National Bureau of Standards, Washington, D.C.
+number: Circular 539, volume V
+year: 1955
+doi: 10.6028/NBS.CIRC.539v5
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v5.pdf
+accessed: 2026-12-23
+open: true
+note: Page 68 has the cell of strontium fluoride, which is a cube with an edge of 5.7996 angstroms at 26 degrees Celsius, and that of strontium oxide, 5.1602 angstroms.
+uses:
+  I1/02: The size of the strontium ion.
