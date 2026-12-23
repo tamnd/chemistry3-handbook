@@ -116,7 +116,7 @@ Both are made of metal. The shape is different.
 :::
 
 ::: solution exr:flo-spoon-and-bowl
-The same material can float or sink. The bowl is wide and hollow, as a boat is. The spoon is thin.
+The same material can float or sink. The bowl is wide, and there is room inside, as in a boat. The spoon is thin.
 :::
 
 ::: answer exr:flo-your-question

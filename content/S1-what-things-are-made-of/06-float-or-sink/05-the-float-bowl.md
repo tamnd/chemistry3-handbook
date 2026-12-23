@@ -24,7 +24,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 
 :::
 
-**You need.** A large plastic bowl, a plastic jug, two towels and a pencil. A large metal spoon, and a wooden board that is heavier than the spoon. A large wooden spoon, an apple and a stone. An empty plastic bottle with its lid. It takes 20 minutes.
+**You need.** A large clear plastic bowl, a plastic jug, two towels and a pencil. A large metal spoon, and a wooden board that is heavier than the spoon. A large wooden spoon, an apple and a stone. An empty plastic bottle with its lid. It takes 20 minutes.
 
 1. The grown-up pours cold water into the bowl.
 2. Take the board in one hand and the metal spoon in the other. Which is heavier?
@@ -35,7 +35,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 Steps 1 to 4. A grown-up is with you all the time.
 :::
 
-5. Look from the side. Does it float?
+5. Look from the side and from above. Does it float?
 6. Put a dot for what you saw.
 7. Now guess and test the next thing. The grown-up lowers the stone.
 8. The grown-up takes the water out with the jug.

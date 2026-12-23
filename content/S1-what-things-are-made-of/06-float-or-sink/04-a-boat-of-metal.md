@@ -10,7 +10,7 @@ A bowl and a spoon. Both are made of metal.
 
 The bowl floats! But the spoon lies on the bottom. What is different?
 
-The shape is different. The bowl is wide and hollow. The spoon is thin. So the shape counts too.
+The shape is different. The bowl is wide and hollow. That means there is room inside. The spoon is thin. So the shape counts too.
 
 A big ship is made of metal. It is much heavier than a pumpkin.
 
