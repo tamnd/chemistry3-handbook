@@ -16,7 +16,7 @@ Nối hai đầu mút của một mạch lại thì không còn đầu mút nào
 Các vòng từ ba đến tám carbon, kèm góc trong hình vẽ. Vòng năm và vòng sáu là hai loại bạn sẽ gặp nhiều nhất.
 :::
 
-Ta vẽ vòng với các cạnh bằng nhau và các góc bằng nhau. Các góc ấy chỉ thuộc về hình vẽ. Tam giác trên giấy có góc 60° vì nó là tam giác đều, và ở đây phân tử cũng chẳng có cách nào khác: ba carbon thì luôn nằm trên một mặt phẳng. Nhưng vòng sáu thì không phẳng. Các carbon của nó hơi nhô lên hạ xuống, và Chương 6 sẽ chỉ cách vẽ điều đó. Trong khung, nó là một hình lục giác phẳng, và chẳng ai hiểu lầm, vì mọi người đã thoả thuận với nhau như thế.
+Ta vẽ vòng với các cạnh bằng nhau và các góc bằng nhau. Các góc ấy chỉ thuộc về hình vẽ. Tam giác trên giấy có góc 60° vì nó là tam giác đều, và ở đây phân tử cũng chẳng có cách nào khác: ba carbon thì luôn nằm trên một mặt phẳng. Nhưng vòng sáu thì không phẳng. Các carbon của nó nằm so le, cái cao cái thấp một chút, và Chương 6 sẽ chỉ cách vẽ điều đó. Trong khung, nó là một hình lục giác phẳng, và chẳng ai hiểu lầm, vì mọi người đã thoả thuận với nhau như thế.
 
 Vòng sáu rất dễ vẽ đẹp khi bạn biết bí quyết: có hai cạnh dựng đứng. Hãy vẽ hai đoạn thẳng đứng dài bằng nhau, cách nhau gần gấp đôi chiều dài ấy. Rồi đặt một mái nhà lên trên, và một mái nữa lộn ngược ở dưới.
 
@@ -53,7 +53,7 @@ Retinol với một chấm ở mỗi carbon, và cứ năm carbon thì ghi một
 Bây giờ hãy vẽ một vòng sáu với vạch đôi và vạch đơn xen kẽ. Đó là benzene (benzen), $\ce{C6H6}$. Bạn có thể bắt đầu bằng một vạch đôi ở phía trên bên phải, hoặc bằng một vạch đơn, và bạn được hai hình trông không giống nhau. @fig:ske-benzene có cả hai. Vậy có hai loại benzene chăng?
 
 ::: figure fig:ske-benzene {fig=f4-05-benzene-two-drawings width=1}
-Hai hình vẽ của benzene, và một phân tử duy nhất mà cả hai cùng chỉ. Độ dài được đo ở thể khí [@nistgeometry2022].
+Hai hình vẽ của benzene, và một phân tử duy nhất mà cả hai cùng biểu diễn. Độ dài được đo ở thể khí [@nistgeometry2022].
 :::
 
 Nếu các hình vẽ là ảnh chụp thì vòng phải có ba cạnh ngắn và ba cạnh dài, vì hai cặp electron dùng chung kéo hai carbon lại gần nhau hơn một cặp. Trong ethane, liên kết dài 153,6 pm, còn trong ethene (eten, hay etilen), với một liên kết đôi, là 133,9 pm. Trong benzene, cả sáu cạnh đều đo được 139,7 pm [@nistgeometry2022]. Chỉ có một độ dài, nằm giữa hai độ dài kia. Vậy chỉ có một benzene, và nếu hiểu theo từng nét vẽ thì cả hai hình đều nói sai một điều về nó.
@@ -94,7 +94,7 @@ Ibuprofen, một loại thuốc giảm đau, trong năm hình vẽ với cùng c
 
 - *Vạch cắt nhau* trông như một đỉnh có bốn vạch. Nếu mạch chạy đè lên vòng, hãy quay mạch ra phía khác.
 - *Nhánh thiếu chỗ* thì dính vào nhau. Hãy toả đều ba vạch ở một đỉnh, cách nhau 120°.
-- *Mất đỉnh* là trường hợp tệ nhất, vì lúc ấy hình vẽ chỉ một phân tử khác. Một đoạn thẳng không có carbon nào ở giữa.
+- *Mất đỉnh* là trường hợp tệ nhất, vì lúc ấy hình vẽ là hình của một phân tử khác. Một đoạn thẳng không có carbon nào ở giữa.
 - *Vòng có cạnh không đều* thì vẫn đọc được, nhưng mất thời gian, và người đọc tự hỏi không biết bạn có ý gì.
 
 Một thứ tự tốt là thế này. Vẽ vòng trước, rồi mạch dài nhất thành đường gấp khúc, rồi các nhánh, và các chữ cái sau cùng. Vạch nào cũng dài bằng nhau. Nếu hai phần lại quá gần nhau, hãy cho mạch bắt đầu ở phía bên kia của vòng, hoặc bẻ nó sang hướng khác. Phân tử không phiền lòng đâu, vì khung chỉ nói ai liên kết với ai, ngoài ra không nói gì.

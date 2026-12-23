@@ -5,7 +5,8 @@ description: >-
 slug: atoms-and-the-periodic-table
 level: high
 grades: [9, 10]
-budget: 514
+budget: 514                      # the pages of the built draft: chapters 438, front matter, back matter and index 38, solutions 38
+status: draft                    # every chapter has its folder now, but no person has tested the labs yet; remove this line for the release
 prerequisites: [S10, S11]
 math3: []
 phys3: [S9]

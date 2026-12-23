@@ -1,0 +1,13 @@
+# Two drawings of one radical: the single electron is at both ends.
+id: allyl-radical-two-drawings
+name: the radical of propene, two drawings
+states:
+  - smiles: "[CH2:1][CH:2]=[CH2:3]"
+    xy: {1: [-0.95, -0.3], 2: [0, 0.25], 3: [0.95, -0.3]}
+    then: "<->"
+    arrows:
+      - {from: 1, to: 1-2, electrons: 1}
+      - {from: 2-3, to: 1-2, electrons: 1}
+      - {from: 2-3, to: 3, electrons: 1}
+  - smiles: "[CH2:1]=[CH:2][CH2:3]"
+    xy: {1: [-0.95, -0.3], 2: [0, 0.25], 3: [0.95, -0.3]}
