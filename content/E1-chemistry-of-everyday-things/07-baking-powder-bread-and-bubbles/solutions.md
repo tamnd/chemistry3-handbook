@@ -157,7 +157,7 @@ A small bottle with 3 g holds 500 mL. Look at a glass: how wide is a bubble at t
 ::: solution exr:bak-cola-bubbles
 In 200 mL there are $3 \times 200 / 500 = 1.2$ g of gas. In one test an open bottle lost 60 percent in a day. A glass is wide, and pouring drives gas out, so half of it in the time of one drink is a guess at the upper end: 0.6 g. This is $0.6 / 44.01 \times 24.47 = 0.33$ L, or 333,000 mm³.
 
-A bubble 1 mm wide has $\frac{\pi}{6} = 0.524$ mm³. Divide 333,000 by 0.524, and you get about 640,000 bubbles. The width decides most: with 0.5 mm the answer is eight times as large. For a glass of champagne people who measure it give about a million bubbles in 100 mL [@ligerbelair2021], so our number has the right size. Some of the gas leaves through the open top without any bubble. That makes the true number smaller.
+A bubble 1 mm wide has $\frac{\pi}{6} = 0.524$ mm³. Divide 333,000 by 0.524, and you get about 640,000 bubbles. The width decides most: with 0.5 mm the answer is eight times as large. For a glass of champagne people who study it reckon with about a million bubbles in 100 mL [@ligerbelair2021], so our number has the right size. Some of the gas leaves through the open top without any bubble. That makes the true number smaller.
 :::
 
 ::: answer exr:bak-one-third-left

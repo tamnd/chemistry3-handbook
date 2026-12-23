@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-In 1792 Amelia Simmons published *American Cookery*, the first cookbook of the United States. Her cooks had three things to lift a dough: baker's yeast, the yeast left over from beer, and pearlash, a clean form of the salt that one washes out of wood ash. Without them it took muscles. A servant might beat a cake for as long as an hour [@wikipediabakingpowder2026]. Pearlash is a carbonate too, and with sour milk it foams for the same reason as baking soda.
+In 1796 Amelia Simmons published *American Cookery*, the first known cookbook written by an American [@wikipediaamericancookery2026]. Her cooks had three things to lift a dough: baker's yeast, the yeast left over from beer, and pearlash, a clean form of the salt that one washes out of wood ash. Without them it took muscles. A servant might beat a cake for as long as an hour [@wikipediabakingpowder2026]. Pearlash is a carbonate too, and with sour milk it foams for the same reason as baking soda.
 :::
 
 ::: note {for=history}
