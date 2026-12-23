@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="65.07pt" viewBox="0 0 378.1 65.07">
 <!-- figure a1-04-problem-amino-acid from figs/A1/a1-04-problem-amino-acid.py, function forms; fig:spc-problem-glycine -->
-<metadata id="m3-figure">{"name": "a1-04-problem-amino-acid", "source": "figs/A1/a1-04-problem-amino-acid.py", "function": "forms", "labels": ["fig:spc-problem-glycine"], "sha256": "759da9f6da8129fba57e94730abcfcf50af6bc658ed18a11720172e17f987d08", "kind": "drawing", "alt": "Three boxes in a row with double arrows between them. First, glycine with a plus charge on nitrogen and a whole acid group. Then, with a plus charge on nitrogen and a minus charge on the acid group. Last, with a free amino group and a minus charge. Over the arrows stand 2.35 and 9.78."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-problem-amino-acid", "source": "figs/A1/a1-04-problem-amino-acid.py", "function": "forms", "labels": ["fig:spc-problem-glycine"], "sha256": "49970e793756a68b8bb2a960f653da91f58aa5a6d8a7e448aeb86142aa2684b7", "kind": "drawing", "alt": "Three boxes in a row with double arrows between them. First, glycine with a plus charge on nitrogen and a whole acid group. Then, with a plus charge on nitrogen and a minus charge on the acid group. Last, with a free amino group and a minus charge. Over the arrows stand 2.35 and 9.78."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

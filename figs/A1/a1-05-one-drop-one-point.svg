@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.05pt" height="205.27pt" viewBox="0 0 359.05 205.27">
 <!-- figure a1-05-one-drop-one-point from figs/A1/a1-05-one-drop-one-point.py, function stops; fig:abt-one-drop -->
-<metadata id="m3-figure">{"name": "a1-05-one-drop-one-point", "source": "figs/A1/a1-05-one-drop-one-point.py", "function": "stops", "labels": ["fig:abt-one-drop"], "sha256": "c340634170df00a1d02dcafdede9b1989d10ee0bfc8889e1b443624ddb33825b", "kind": "graph", "alt": "The curve of ethanoic acid with dots at 12.5, 24.9 and 25.1 mL. On the right a bar for each stop: half acid and half ion with pH 4.76, 0.4 percent acid with pH 7.15, and no acid but free hydroxide with pH 10.30."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-one-drop-one-point", "source": "figs/A1/a1-05-one-drop-one-point.py", "function": "stops", "labels": ["fig:abt-one-drop"], "sha256": "a0b9f465e1af48193a211b6c0cc8e59a98c64dea392d0f3c21f78b5179919dac", "kind": "graph", "alt": "The curve of ethanoic acid with dots at 12.5, 24.9 and 25.1 mL. On the right a bar for each stop: half acid and half ion with pH 4.76, 0.4 percent acid with pH 7.15, and no acid but free hydroxide with pH 10.30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,56 @@
+# F5, chapter 3. A packed line of numbers (JCAMP-DX) is read piece by piece. The still picture is figs/F5/f5-03-packed.py
+# (f5-03-unpack-by-hand), and the start is that picture. Nothing moves by itself.
+inputs:
+  - key: line
+    label: {en: "Line: 1, 2 or 3", vi: "Dòng: 1, 2 hoặc 3"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: step
+    label: {en: "Pieces read", vi: "Số mảnh đã đọc"}
+    min: 1
+    max: 11
+    step: 1
+    start: 4
+readout:
+  - key: value
+    label: {en: "Last reading", vi: "Số đo cuối cùng"}
+    digits: 0
+  - key: count
+    label: {en: "Readings so far", vi: "Số số đo đã có"}
+    digits: 0
+say:
+  value:
+    en: "The first sign holds a sign and a digit. It gives the first reading in full."
+    vi: "Kí tự đầu chứa cả dấu lẫn một chữ số. Nó cho số đo đầu tiên một cách đầy đủ."
+  step:
+    en: "A step. Add it to the last reading."
+    vi: "Một bước nhảy. Cộng nó vào số đo trước đó."
+  count:
+    en: "A count. The last step is made again. The step that is there already counts as one."
+    vi: "Một số lần. Lặp lại bước vừa rồi. Bước đã có sẵn cũng được tính là một lần."
+  done:
+    en: "The line is over. Compare the last reading with the check at the head of the next line."
+    vi: "Đã hết dòng. Hãy so số đo cuối cùng với số kiểm tra ở đầu dòng tiếp theo."
+# By hand: line 1 gives 102 127 139 139 128 117 120, line 2 gives 1 2 3 3 2 1 0 -1 -2 -3, line 3 gives
+# 0 0 0 0 2 4 4 4 7 5 4 4 5. A step behind the last piece counts as the last piece.
+checks:
+  - in: {line: 1, step: 1}
+    out: {value: 102, count: 1, say: value}
+  - in: {line: 1, step: 4}
+    out: {value: 139, count: 4, say: step}
+  - in: {line: 1, step: 6}
+    out: {value: 117, count: 6, say: count}
+  - in: {line: 1, step: 11}
+    out: {value: 120, count: 7, say: done}
+  - in: {line: 2, step: 5}
+    out: {value: 2, count: 5, say: step}
+  - in: {line: 2, step: 6}
+    out: {value: -3, count: 10, say: done}
+  - in: {line: 3, step: 2}
+    out: {value: 0, count: 4, say: count}
+  - in: {line: 3, step: 7}
+    out: {value: 7, count: 9, say: step}
+  - in: {line: 3, step: 11}
+    out: {value: 5, count: 13, say: done}

@@ -1,0 +1,13 @@
+key: saunders2003
+type: article
+authors: [S. M. Saunders, M. E. Jenkin, R. G. Derwent, M. J. Pilling]
+title: "Protocol for the development of the Master Chemical Mechanism, MCM v3 (Part A): tropospheric degradation of non-aromatic volatile organic compounds"
+journal: Atmospheric Chemistry and Physics
+volume: 3
+year: 2003
+pages: 161-180
+doi: 10.5194/acp-3-161-2003
+open: true
+note: Rules by which people write a list of thousands of steps for the air. We read the abstract, the part on light with its Table 2 (165 and 166) and the conditions of the runs (172).
+uses:
+  F5/08: "The five steps with light in Table 2 (166), the sun of 1 July at 45 degrees north (165), and the traces of clean air for the start (172)."

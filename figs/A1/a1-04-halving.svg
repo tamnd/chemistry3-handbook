@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.63pt" height="176.67pt" viewBox="0 0 372.63 176.67">
 <!-- figure a1-04-halving from figs/A1/a1-04-halving.py, function halve; fig:spc-halving -->
-<metadata id="m3-figure">{"name": "a1-04-halving", "source": "figs/A1/a1-04-halving.py", "function": "halve", "labels": ["fig:spc-halving"], "sha256": "afffef95f105722e28c512401669c343d5b3ed64b6c4f18b8a94b34a1dd56cbe", "kind": "graph", "alt": "Left, tries 1 to 5 on a pH scale from 0 to 14: the bar shrinks from the whole scale to a piece from 1.75 to 2.625. Right, tries 6 to 10 on a scale from 2.1 to 2.7: the bar shrinks to the piece from 2.229 to 2.242."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-halving", "source": "figs/A1/a1-04-halving.py", "function": "halve", "labels": ["fig:spc-halving"], "sha256": "2f4cd768a5cc78f276ebfbfcb307e5a67bb47989cfc8318942605a426ed49c98", "kind": "graph", "alt": "Left, tries 1 to 5 on a pH scale from 0 to 14: the bar shrinks from the whole scale to a piece from 1.75 to 2.625. Right, tries 6 to 10 on a scale from 2.1 to 2.7: the bar shrinks to the piece from 2.229 to 2.242."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

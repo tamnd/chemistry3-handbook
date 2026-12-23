@@ -1,0 +1,11 @@
+key: chemotioncases2026
+type: web
+title: "Chemotion Repository, spectra of twelve substances"
+publisher: "Karlsruhe Institute of Technology"
+year: 2026
+url: https://www.chemotion-repository.net/
+accessed: 2026-12-23
+open: true
+note: "The twelve substances, the authors and the DOI of each record stand in data/A2/cold-cases/CITATION.md. Each spectrum has the licence CC BY 4.0. The lists were read from the descriptions that DataCite keeps for each DOI."
+uses:
+  A2/14: "The lists of the two worked cases, of files 5, 9, 12, 13, 19, 21, 26 and 27, and of the two envelopes; and the place where a reader can look for more."
