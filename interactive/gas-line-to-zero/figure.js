@@ -3,9 +3,9 @@
 chbFigure("gas-line-to-zero", (function () {
   var W = 400, H = 240, END = 1.36595, X0 = 60, X1 = 330, Y0 = 200, Y1 = 30, LO = 1.365, HI = 1.371;
   var GAS = [
-    { key: "co2", slope: 0.1076, hex: "#B45309", en: "carbon dioxide", vi: "cacbon đioxit", dash: "7 3" },
+    { key: "co2", slope: 0.1076, hex: "#B45309", en: "carbon dioxide", vi: "carbon dioxide", dash: "7 3" },
     { key: "n2", slope: 0.0226, hex: "#1D4ED8", en: "nitrogen", vi: "nitơ", dash: "" },
-    { key: "he", slope: -0.0006, hex: "#0F6868", en: "helium", vi: "heli", dash: "2 3" }
+    { key: "he", slope: -0.0006, hex: "#0F6868", en: "helium", vi: "helium", dash: "2 3" }
   ];
 
   function X(d) { return X0 + (X1 - X0) * d / 0.05; }

@@ -19,8 +19,8 @@ def section(c):
     vapour(c, (5.95, 2.0), [(0, 0.1), (0.12, 0.3), (-0.06, 0.45), (0.3, 0.62), (0.45, 0.95), (0.2, 1.2), (0.5, 1.6)])
     for y, words, x in ((3.6, "sash", 4.32), (4.6, "baffle", 6.85), (1.42, "lower slot", 6.95), (5.5, "upper slot", 5.98)):
         if words == "sash":
-            c.segment((x, y + 1.0), (3.7, 5.45), color=STEEL, width=0.6)
-            c.text((3.7, 5.45), words, pos="above", gap=2)
+            c.segment((x, y + 1.0), (3.4, 5.45), color=STEEL, width=0.6)
+            c.text((3.4, 5.45), words, pos="above", gap=2)
         else:
             c.segment((x, y - (0.25 if words == "upper slot" else 0)), (7.75, y), color=STEEL, width=0.6)
             c.text((7.8, y), words, pos="right", gap=2)
