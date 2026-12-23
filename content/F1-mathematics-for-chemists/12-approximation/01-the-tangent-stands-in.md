@@ -110,7 +110,7 @@ How far from $x = 0$ the tangent stays within 1 percent of the true value.
 
 ::: example ex:apx-percent (Small percentages add up)
 You dilute a solution. The pipette gives 0.6 percent too much, and the flask was filled 0.3 percent too low. The new concentration is $c\,V_1/V_2$, so it changes by the factor
-$$ \frac{1 + 0.006}{1 - 0.003} \approx (1 + 0.006)(1 + 0.003) \approx 1 + 0.006 + 0.003 = 1.009. $$
+$$ \frac{1 + \qty{0.006}{}}{1 - \qty{0.003}{}} \approx (1 + \qty{0.006}{})(1 + \qty{0.003}{}) \approx 1 + \qty{0.006}{} + \qty{0.003}{} = \qty{1.009}{}. $$
 It is 0.9 percent too high. The exact factor is 1.00903. The first step used the row $1/(1+x)$ of the table with $x = -0.003$. The second left out the product $0.006 \times 0.003 = 0.000018$, the small corner of @fig:slo-square-strips. As long as percentages are small, you add them in your head.
 
 *The pH.* A meter reads 0.01 too high. What does this mean for the concentration $h$ of oxonium ions? The pH is $-\ln h/\ln 10$. When $h$ changes by the part $x$, the pH changes by $-\ln(1+x)/2.303 \approx -x/2.303$. So $x \approx -0.01 \times 2.303 = -0.023$. A hundredth in the pH is 2.3 percent in $h$, and you can remember this for life.
