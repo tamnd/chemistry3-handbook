@@ -1,0 +1,4 @@
+"Two graphs with logarithmic axes for flasks from 1 to 2000 millilitres. Left: the limit of error climbs from 0.01 to 0.5 millilitres. Right: the same limit in percent falls from 1 to 0.025.": "Hai đồ thị có trục logarit cho các bình từ 1 đến 2000 mililít. Bên trái: giới hạn của sai số đi lên từ 0,01 đến 0,5 mililít. Bên phải: cũng giới hạn ấy tính theo phần trăm thì đi xuống từ 1 đến 0,025."
+"mL": "mL"
+"(a)~limit in mL": "(a)~giới hạn, mL"
+"(b)~limit in percent": "(b)~giới hạn, phần trăm"
