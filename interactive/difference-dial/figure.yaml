@@ -1,0 +1,47 @@
+# P4, chapter 10. The reader sets the branches and the ends of one carrier in a unit of time. One carrier is born in each unit of time. The
+# model is dn/dt = 1 + phi n. The still picture is figs/P4/p4-10-difference-dial.py. All numbers are invented and have no unit.
+inputs:
+  - key: branches
+    label: {en: "Branches for each carrier", vi: "Số lần rẽ nhánh của mỗi hạt mang"}
+    min: 0
+    max: 3
+    step: 0.1
+    start: 1
+  - key: ends
+    label: {en: "Ends for each carrier", vi: "Số lần kết thúc của mỗi hạt mang"}
+    min: 1
+    max: 3
+    step: 0.1
+    start: 2
+readout:
+  - key: phi
+    label: {en: "Difference <var>φ</var>", vi: "Hiệu số <var>φ</var>"}
+    digits: 1
+  - key: ten
+    label: {en: "Carriers after 10 units of time", vi: "Số hạt mang sau 10 đơn vị thời gian"}
+    digits: 1
+say:
+  calm:
+    en: "The ends win. The number of carriers settles at {level}."
+    vi: "Các bước kết thúc thắng. Số hạt mang dừng ở mức {level}."
+  near:
+    en: "The ends still win, and the number settles at {level}. But the border is near."
+    vi: "Các bước kết thúc vẫn thắng, và số hạt mang dừng ở mức {level}. Nhưng ranh giới đã gần."
+  border:
+    en: "This is the border. The number grows by one in each unit of time and finds no level."
+    vi: "Đây là ranh giới. Số hạt mang tăng thêm một trong mỗi đơn vị thời gian và không có mức dừng."
+  away:
+    en: "The branches win. There is no level, and the number runs away."
+    vi: "Các nhánh thắng. Không có mức dừng, và số hạt mang tăng vọt."
+# By hand at phi = -0.1: (1 - exp(-1))/0.1 = 6.32 at the time 10, and the level is 10.
+checks:
+  - in: {branches: 1, ends: 2}
+    out: {phi: -1.0, ten: 0.9999546000702375, fifty: 1.0, level: 1.0, say: calm}
+  - in: {branches: 1.9, ends: 2}
+    out: {phi: -0.1, ten: 6.321205588285577, fifty: 9.932620530009144, level: 10.0, say: near}
+  - in: {branches: 2, ends: 2}
+    out: {phi: 0.0, ten: 10, fifty: 50, level: 0, say: border}
+  - in: {branches: 2.1, ends: 2}
+    out: {phi: 0.1, ten: 17.182818284590454, fifty: 1474.1315910257658, level: 0, say: away}
+  - in: {branches: 3, ends: 1}
+    out: {phi: 2.0, ten: 242582597.20489514, fifty: 1.3440585709080678e+43, level: 0, say: away}

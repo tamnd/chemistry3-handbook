@@ -1,0 +1,16 @@
+key: mcgarvey2020
+type: article
+authors: [David J. McGarvey]
+title: "A Data-Pooling Laboratory Activity to Investigate the Influence of Ionic Strength on the Solubility of CaSO4·2H2O(s)"
+journal: Journal of Chemical Education
+volume: "97"
+number: "2"
+year: 2020
+pages: "517-521"
+doi: 10.1021/acs.jchemed.9b00817
+url: https://doi.org/10.1021/acs.jchemed.9b00817
+accessed: 2026-12-23
+open: false
+note: "Only the abstract was read. A class measures the solubility of gypsum at many ionic strengths and pools its results."
+uses:
+  A1/06: "Named under other books."
