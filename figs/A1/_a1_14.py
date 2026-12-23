@@ -7,6 +7,7 @@ The canvas is in centimetres (_a1.page).
 import csv
 import math
 from pathlib import Path
+from statistics import mean, stdev
 
 from _a1_03 import (ANALYTE, GREY, INDICATOR, METAL, PAPER, PRODUCT, RIGHT, RIM, SMALL, STRUT, TITRANT, W, WRONG, balance, bottle, cross, drop, flask, hook, page,
                     paper, strip, tablet, tint, tube)
@@ -122,6 +123,22 @@ def serum():
         return {r["lab"]: r for r in csv.DictReader(f)}
 
 
-__all__ = ["ANALYTE", "Chart", "GREY", "INDICATOR", "LIMIT", "METAL", "PAPER", "PRODUCT", "RIGHT", "RIM", "SMALL", "STRUT", "TITRANT", "W", "WRONG", "balance", "bell",
-           "bottle", "card", "cross", "drop", "flask", "hook", "kilogram", "letter", "lines", "page", "paper", "pill", "serum", "strip", "tablet", "thermometer", "tint",
+NEW_BOTTLE = (50.2, 49.7, 50.4, 49.9, 50.1, 49.5, 50.3, 49.8, 50.0, 50.5, 49.6, 50.0, 51.2, 50.8, 51.5, 50.9, 51.0, 51.6, 50.7, 51.3, 51.1, 50.6, 51.4, 51.1)
+
+
+def new_bottle_chart(c, y0=1.15, y1=5.0):
+    """The chart of the control sample of chloride with its scale. The limits come from the first ten days."""
+    mid, s = mean(NEW_BOTTLE[:10]), stdev(NEW_BOTTLE[:10])
+    g = Chart(c, (1.3, y0, 13.2, y1), 24, mid=mid, s=s, reach=5.8)
+    for v in (mid + 3 * s, mid, mid - 3 * s):
+        words(c, (1.15, g.y(v)), f"{v:.1f}", pos="left", colour="ink" if v == mid else LIMIT)
+    for day in (1, 6, 12, 18, 24):
+        words(c, (g.x(day), y0 - 0.35), str(day))
+    words(c, (1.3, y1 + 0.3), "mg/L", pos="right", colour="mutedtext")
+    words(c, (13.2, y0 - 0.8), "day", pos="left", colour="mutedtext")
+    return g
+
+
+__all__ = ["ANALYTE", "Chart", "GREY", "INDICATOR", "LIMIT", "METAL", "NEW_BOTTLE", "PAPER", "PRODUCT", "RIGHT", "RIM", "SMALL", "STRUT", "TITRANT", "W", "WRONG", "balance", "bell",
+           "bottle", "card", "cross", "drop", "flask", "hook", "kilogram", "letter", "lines", "new_bottle_chart", "page", "paper", "pill", "serum", "strip", "tablet", "thermometer", "tint",
            "tube", "vial", "words"]

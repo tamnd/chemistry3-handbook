@@ -88,7 +88,7 @@ Four signals and a usual cause for each of them. The numbers are invented.
 
 - **One point outside, and peace after it.** A slip on one day: a wrong flask, an air bubble, two samples exchanged.
 - **A jump.** From one day on, all points lie higher or lower. Something was replaced on this day: a new standard, a new bottle, a repaired instrument. Look into the notebook.
-- **A slope.** Each week a little more. Something grows old: a base that takes up carbon dioxide (@sec:std-age), a lamp, a control sample that dries out. Yes, the control sample itself can be the thing that changes.
+- **A slope.** Each week a little more. Something grows old: a base that takes up carbon dioxide (@sec:std-carbon-dioxide), a lamp, a control sample that dries out. Yes, the control sample itself can be the thing that changes.
 - **A wider scatter, with the same middle.** Something has become loose: a dirty tip, a new hand, a room without air conditioning.
 
 ::: check chk:qua-which-signal
