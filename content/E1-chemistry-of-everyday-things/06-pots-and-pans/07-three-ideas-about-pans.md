@@ -15,7 +15,7 @@ But the pan is a case for a decision. The poison centre in Washington advises to
 ::: misconception mis:pan-steel-inert (Stainless steel does not react with air)
 A steel spoon has been in the drawer for twenty years and still shines. Does this prove that steel has nothing to do with oxygen?
 
-It proves the opposite. The chromium in the steel reacted with oxygen in the first moment, and its oxide has covered the metal since then (@law:pan-skin-stops in @sec:pan-stops). Take the oxygen away, and a scratch cannot close. A spoon of gold shines because gold does not react. A spoon of steel shines because it did.
+It proves the opposite. The chromium in the steel reacted with oxygen in the first moment, and its oxide has covered the metal since then (@law:pan-skin-stops in @sec:pan-stops). The water in a kitchen has oxygen in it too. Take all oxygen away, and a scratch cannot close. A spoon of gold shines because gold does not react. A spoon of steel shines because it did.
 
 We know no study that counts how many people hold this idea. The name of the steel invites it.
 :::

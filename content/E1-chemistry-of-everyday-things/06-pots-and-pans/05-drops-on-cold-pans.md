@@ -30,7 +30,7 @@ Two people need about half an hour. The first ten minutes go into counting drops
 - **Wear:** safety glasses, both of you, whenever the syringe is in use, because a syringe that is pushed hard squirts.
 - **The syringe** is new and never had a needle. No child under six is at the table, and the syringe and its small cap stay away from small children, because they can choke on them. Nothing goes into the mouth. After the lab write "lab" on it, and never use it for a medicine or for food.
 - **The floor:** wipe up spilled water at once, because a wet floor is slippery. Both feet stay on the floor when you take a photograph. Nobody climbs on a chair.
-- **Throw away:** the water goes into the sink. Wash the pans and the plate with dish soap, rinse and dry them, and then they go back to the kitchen. The cup and the syringe stay with the things for your labs.
+- **Throw away:** the water goes into the sink. Wash the pans and the plate with dish soap, rinse and dry them, and then they go back to the kitchen. The iron pan needs a thin film of oil after the soap, as in @sec:a-coat-of-old-oil. The cup and the syringe stay with the things for your labs.
 - **If something goes wrong:** when somebody chokes, call the emergency number of your country at once. Write it here before you start: ______
 
 :::
@@ -70,7 +70,7 @@ Left, three drops of 0.05 mL from the side and from above. Right, the curve that
 
 ## What you see, what the particles do, what the symbols say
 
-**You see:** on one surface a wide and flat drop, on another one a small, high bead. On a coated pan we expect a width near 6 mm. On clean china the drop should be wider. This is what we expect, because nobody has done the lab yet.
+**You see:** on one surface a wide and flat drop, on another one a small, high bead. On a coated pan we expect a width between 5 and 6 mm. On clean china the drop should be wider. This is what we expect, because nobody has done the lab yet.
 
 **The particles:** water molecules hold on to each other everywhere in the drop. On an oxide or on glass they also find ions and OH groups to hold on to, so the edge moves outward. On fluorine they find hardly anything, and the drop pulls itself together.
 
@@ -78,7 +78,7 @@ Left, three drops of 0.05 mL from the side and from above. Right, the curve that
 
 ## How sure is your angle?
 
-Read a width of 8.0 mm and you find 55°. What if the drop had a tenth more water or a tenth less? Then the same width means 59° or 50°. So a drop from this syringe tells you the angle to about five degrees in the middle of the curve. At the narrow end it is worse. A width of 5.5 mm can mean anything from 103° to 122°, and half a millimetre more on your screen changes the answer by more than 10°.
+Read a width of 8.0 mm and you find 55°. What if the drop had a tenth more water or a tenth less? Then the same width means about 60° or about 50°. So a drop from this syringe tells you the angle to about five degrees in the middle of the curve. At the narrow end it is worse. A width of 5.5 mm can mean anything from 103° to 122°, and half a millimetre more on your screen changes the answer by more than 10°.
 
 This is why each surface gets three drops. Compare the three widths of one surface with each other first. If those of the steel pan go from 8 to 10 mm and those of the plate from 9 to 11 mm, then your lab has not shown a difference between them, whatever the two means say. If one pan has 6 mm three times and the other one 9 mm three times, it has.
 

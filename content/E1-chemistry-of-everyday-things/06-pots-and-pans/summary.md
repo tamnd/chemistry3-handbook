@@ -8,7 +8,7 @@ The meat holds on to an oxide full of ions, in millions of places, and the butte
 Three layers between the metal and the food: who makes them, what a scratch does, and what each of them needs from you.
 :::
 
-- *Stainless steel and aluminium have a skin.* It is an oxide of a few nanometres, and it forms by itself in air and in water (@def:pan-passive-layer, @ex:pan-oxide).
+- *Stainless steel and aluminium have a skin.* It is an oxide of a few nanometres, and it forms by itself in air, and in water with air in it (@def:pan-passive-layer, @ex:pan-oxide).
 - *A dense layer that stays on stops its own growth.* Rust has gaps, so iron has no such skin (@law:pan-skin-stops).
 - *Chromium helps with a step.* Below about 11 percent of the mass the skin of ordinary steel does not close in water (@sec:pan-one-in-eight).
 - *A drop reads the outermost atoms.* The contact angle is small where water is held well and large where it is not (@def:pan-contact-angle, @ex:pan-angle).
@@ -33,7 +33,7 @@ Three layers between the metal and the food: who makes them, what a scratch does
 | Symbol | Meaning and unit | Where |
 | ------------ | -------------------------------------------- | ------------ |
 | $\theta$ | contact angle, measured through the water, degrees | @sec:pan-read-a-drop |
-| $w$, $h$ | width and height of a drop, mm | @sec:pan-read-a-drop |
+| $w$, $h$ | width of the foot and height of a drop, mm | @sec:pan-read-a-drop |
 | $r$ | radius of the ball that a drop is a piece of, mm | @exr:pan-show-the-cap |
 | $T$, $t$ | temperature, °C, and time, s | @exr:pan-first-layer-again |
 | $\alpha$ | how fast heat spreads in a substance, m²/s | @exr:pan-first-layer-again |

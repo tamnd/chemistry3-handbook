@@ -74,7 +74,7 @@ $\ce{4Cr + 3O2 -> 2Cr2O3}$. The eye sees nothing.
 (a) Each of the four chromium atoms gives three electrons away and becomes a small ion $\ce{Cr^3+}$. The three molecules of oxygen come apart, and the six oxygen atoms take the twelve electrons and become ions $\ce{O^2-}$. @fig:pan-solution-scratch shows one right drawing.
 
 ::: figure fig:pan-solution-scratch {fig=e1-06-solution-scratch width=0.48}
-The scratch is closed. Ions of oxygen cover the row, and ions of chromium sit between them and the metal.
+The scratch is closed. Ions of oxygen cover the row, and ions of chromium sit between them and the metal. The plus stands for three plus, and the minus for two minus.
 :::
 
 (b) Before and after there are four of chromium and six of oxygen. The charges fit as well: four times three plus, and six times two minus.
@@ -125,7 +125,7 @@ The heat pulls water molecules away from each other: $\ce{H2O(l) -> H2O(g)}$.
 :::
 
 ::: answer exr:pan-kitchen-foil
-(a) 405 g. (b) 0.32 g. (c) About one part in 1,900.
+(a) 405 g. (b) 0.32 g. (c) About one part in 1900.
 :::
 
 ::: solution exr:pan-kitchen-foil
@@ -134,7 +134,7 @@ The heat pulls water molecules away from each other: $\ce{H2O(l) -> H2O(g)}$.
 (b) The foil has two sides, so the skin covers 200,000 cm². Its height is \qty{4e-7}{cm}, and
 $$ 200{,}000 \times 4 \times 10^{-7} \times \qty{4}{g} = \qty{0.32}{g}. $$
 
-(c) Two skins make 8 nm, and the foil has 15,000 nm. That is one part in 1,875. In @ex:pan-oxide the floor of the pan was 750,000 times as thick as its one skin. The thinner the metal, the larger the part that is not metal any more.
+(c) Two skins make 8 nm, and the foil has 15,000 nm. That is one part in 1875. In @ex:pan-oxide the floor of the pan was 750,000 times as thick as its one skin. The thinner the metal, the larger the part that is not metal any more.
 :::
 
 ::: answer exr:pan-which-pot
@@ -158,7 +158,7 @@ $$ 200{,}000 \times 4 \times 10^{-7} \times \qty{4}{g} = \qty{0.32}{g}. $$
 
 (b) On A the drops give 43°, 37° and 47°. On B they give 90°, 81° and 95°. On C they give 49°, 62° and 41°.
 
-(c) The angles of B are far above all others. The angles of A lie inside the range of C, so the 8° between the two means can be chance.
+(c) The angles of B are far above all others. The ranges of A and C overlap, so the 8° between the two means can be chance.
 
 (d) Lay more drops, perhaps ten on each, on many places. Look at C first: why do its drops differ so much? Perhaps it was not equally clean everywhere.
 :::
@@ -222,7 +222,7 @@ Divide the mass by the density to get a volume, and the volume by the area to ge
 :::
 
 ::: answer exr:pan-iron-in-a-pot
-(a) 13 nm. (b) 0.27 g, or 0.7 µm. (c) Over 4,000 years.
+(a) 13 nm. (b) 0.27 g, or 0.7 µm. (c) Over 4000 years.
 :::
 
 ::: solution exr:pan-iron-in-a-pot
@@ -230,7 +230,7 @@ Divide the mass by the density to get a volume, and the volume by the area to ge
 
 (b) With 52 soups it is $52 \times \qty{5.23}{mg} = \qty{272}{mg}$, or $52 \times \qty{13.3}{nm} = \qty{690}{nm}$, less than a thousandth of a millimetre.
 
-(c) \qty{3}{mm} are \qty{3000000}{nm}, and $3{,}000{,}000/690$ is about 4,300 years. The number says that soup does not eat a pot. It does not say that the pot lives so long. It takes the acid as evenly spread, it leaves out rust, and pots end by falling, long before any soup is done with them.
+(c) \qty{3}{mm} are \qty{3000000}{nm}, and $3{,}000{,}000/690$ is about 4300 years. The number says that soup does not eat a pot. It does not say that the pot lives so long. It takes the acid as evenly spread, it leaves out rust, and pots end by falling, long before any soup is done with them.
 :::
 
 ::: hint exr:pan-free-of
@@ -267,7 +267,7 @@ Oil that becomes a net takes oxygen in. For (b), divide the mass by the density 
 :::
 
 ::: solution exr:pan-heavier-in-a-year
-(a) From 2,512 g to 2,516 g are 4 g, and each reading can be off by about 1 g. The mass came from the oil of the kitchen, and a smaller part of it from the oxygen of the air, which built the bridges.
+(a) From 2512 g to 2516 g are 4 g, and each reading can be off by about 1 g. The mass came from the oil of the kitchen, and a smaller part of it from the oxygen of the air, which built the bridges.
 
 (b) $\qty{4}{g}/(\qty{1.0}{g/cm^3} \times \qty{700}{cm^2}) = \qty{0.0057}{cm}$, or 0.057 mm. That is half a sheet of paper.
 

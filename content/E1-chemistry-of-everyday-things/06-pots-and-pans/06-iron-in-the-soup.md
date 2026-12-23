@@ -10,7 +10,7 @@ In @sec:pan-sour-food tomato soup took iron out of a pot. Does it take the same 
 
 Before you go on, draw your guess: a line for the iron in the soup from the first minute to the sixtieth. Is it straight?
 
-The team cooked 200 g of tomato in 800 g of water at 97 °C, where water boils in their town, which lies high. The pot was of iron with a surface that had been hardened with nitrogen. They cooked the same soup in a pot of glass, and took its iron away from the result. So the numbers show only what the pot gave [@shi2024].
+The team cooked 200 g of tomato in as much water as gave the soup a pH of 5.50. They cooked it at 97 °C, where water boils in their town, which lies high. The pot was of iron with a surface that had been hardened with nitrogen. They cooked the same soup in a pot of glass, and took its iron away from the result. So the numbers show only what the pot gave [@shi2024].
 
 | Time, minutes | Iron from the pot, mg in 1 kg |
 | ----- | ------ |
@@ -42,7 +42,7 @@ Left, the foretold line and the six measured points. Right, what each ten minute
 :::
 
 - **The line** gives 6.4 mg after an hour. The measured value is 5.23 mg. The line is 22 percent too high there. At 10 minutes it is 17 percent too low, and in between it crosses the points.
-- **The steps** are 1.28, 0.91, 0.88, 0.71, 0.68 and 0.77 mg. The first one is the largest. After that they fall, but not each time: the last one is a little larger than the one before it. Each value is a mean of only three soups, so do not read a story into one step.
+- **The steps** are 1.28, 0.91, 0.88, 0.71, 0.68 and 0.77 mg. The first one is the largest. After that they fall, but not each time: the last one is a little larger than the one before it. Each value is a mean of only three soups, so do not read a story into one step. The team also cooked 200 g of tomato in 800 g of water. That soup had more acid, with a pH of 4.60, and there the steps are 1.05, 1.14, 0.88, 0.78, 0.76 and 0.76 mg. This time the second step is the largest. What both rows share is the half hours: the second one gives less than the first.
 - **A reason.** The authors think that a film grows on the iron while the soup cooks, and that it slows the iron down. That would be a skin that stops itself, though a poor one. They write "may", since they did not look for the film [@shi2024]. If you wrote this, you wrote as a researcher would.
 - **Three hours.** The line gives 19 mg in each kilogram. The last steps, at about 0.72 mg for ten minutes, give $5.23 + 12 \times 0.72 = \qty{13.9}{mg}$. We would defend neither. Nobody measured after the first hour, the film may go on growing, and the soup gets thicker. "Between 5 and 19, probably nearer to 14 than to 19" is an honest answer.
 - **The knobs.** From pH 6 to pH 3 there are 1000 times as many hydrogen ions, and yet only 1.5 times as much iron. So the speed does not follow the number of hydrogen ions, or it would be 1000 times as large. Within this study the step from 50 °C to 97 °C did more than the step from pH 6 to pH 3.
@@ -51,4 +51,4 @@ Left, the foretold line and the six measured points. Right, what each ten minute
 
 It says nothing about health. The body takes up only a part of the iron in a meal, and this study fed nobody. The authors themselves write that studies with people had conflicting results [@shi2024].
 
-It also does not say what your own pan gives. A pan with a good coat of old oil is not this pot, and a thick sauce is not this thin soup. What you can take along is the shape: more time gives more iron, and the first minutes give the most.
+It also does not say what your own pan gives. A pan with a good coat of old oil is not this pot, and a thick sauce is not this thin soup. What you can take along is the shape: more time gives more iron, but the second half hour gives less than the first.

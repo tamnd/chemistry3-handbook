@@ -19,7 +19,7 @@ An aluminium pan has a mass of 1.2 kg. One kilogram of aluminium takes \qty{0.94
 ::: exercise exr:pan-four-drops {level=1 kind=data}
 @fig:pan-problem-four shows four small drops from the side. One square is 0.5 mm wide.
 
-(a) Read the width and the height of each drop.
+(a) Read the width and the height of each drop. Take the width at the foot, where the drop touches the floor.
 
 (b) Calculate the four contact angles.
 
@@ -78,7 +78,7 @@ This is a sum on paper about an accident, and nobody tries it out. An empty alum
 :::
 
 ::: exercise exr:pan-stays-at-hundred {level=2 kind=context views=true}
-A pan with a finger's width of water boils on a stove. The heat goes on and on, and a thermometer in the water still shows 100 °C.
+A finger's width of water boils in a coated pan on a stove. The heat goes on and on, and a thermometer in the water still shows 100 °C.
 
 (a) Where does the heat go? Draw water molecules at the floor of the pan, before and after they leave the liquid.
 

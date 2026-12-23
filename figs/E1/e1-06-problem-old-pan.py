@@ -13,14 +13,14 @@ assert len(WEEKS) == len(MASS)
 
 
 @figure("e1-06-problem-old-pan", size=(WIDE, 2.4), kind="graph",
-        alt="A graph of the mass of a pan against the week. It begins at 2,512 grams, climbs by single grams to 2,516 grams in week 24, falls to 2,513 in week 28, and climbs to 2,516 again until week 52.")
+        alt="A graph of the mass of a pan against the week. It begins at 2512 grams, climbs by single grams to 2516 grams in week 24, falls to 2513 in week 28, and climbs to 2516 again until week 52.")
 def year(c):
     page(c, WIDE, 2.4)
     f = ph.Frame(c, (0, 52), (2511, 2517), box=(1.5, 1.2, 10.6, 5.2))
     f.axes("", "", "", "", xticks=[0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52], yticks=[])
     for g in range(2511, 2518):
         c.segment(f(0, g), f(52, g), color="light", width=0.5, layer=BACK)
-        c.text((1.35, f(0, g)[1]), f"{g:,}", pos="left", gap=0)
+        c.text((1.35, f(0, g)[1]), f"{g}", pos="left", gap=0)
     f.curve((list(WEEKS), list(MASS)), color="mutedtext", dash="dotted")
     for t, g in zip(WEEKS, MASS, strict=True):
         c.circle(f(t, g), 0.09, fill=RUST if t == 28 else CHAIN, color=RUST if t == 28 else CHAIN, width=0.4)
