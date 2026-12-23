@@ -94,7 +94,7 @@ Gases at 25 °C, in kJ/mol, single measurements from the NIST WebBook [@linstrom
 ## Energies of shape
 
 | What | kJ/mol | Read |
-| ------------------------------------ | --- | --- |
+| ------------------------------ | ---------------- | ------------ |
 | hill of ethane, three hidden H/H pairs | 12.5 | @sec:trn-ethane |
 | one hidden pair: H/H, CH₃/H, CH₃/CH₃ | 4.2, 5.9, about 10.7 | @sec:trn-other-prices |
 | gauche butane above anti butane | 3.8 | @sec:trn-butane |
@@ -157,7 +157,7 @@ An order is a summary of measurements. It holds for like cases, and each row nam
 ## Eight additions to a double bond
 
 | Partner | What the two carbon atoms get | Which one gets which | Sides |
-| ------------ | ------------ | ------------------------ | --- |
+| -------------- | ------------ | ------------------ | ---------------- |
 | hydrogen halide HX | H and X | X where the better cation is | both, and the cation may move |
 | water with an acid | H and OH | OH where the better cation is | both, and the cation may move |
 | bromine | Br and Br | the same | opposite |
@@ -182,7 +182,7 @@ Chapter 14 draws these ways as a map (@sec:map-ways). A way is not a recipe. The
 | 5 | alkene | water and an acid | alcohol | @sec:alk-acid-water |
 | 6 | alkene | borane, then a peroxide | alcohol | @sec:alk-boron |
 | 7 | alkene | an oxidant that brings two O atoms | two O-H groups | @sec:alk-two-oh |
-| 8 | alkene | a peroxy acid | epoxide | @sec:oxy-back-door |
+| 8 | alkene | bromine and water, then a base | epoxide | @sec:oxy-back-door |
 | 9 | alkene | hydrogen on a metal | alkane | @sec:alk-hydrogen |
 | 10 | alkene | ozone | two C=O groups | @sec:alk-cut |
 | 11 | haloalkane | a base, or a wait for the cation | alkene | @sec:eli-three-arrows |
@@ -219,7 +219,7 @@ Look for these five in your own drawings, in this order. @sec:psh-refuse shows e
 Many readers come with one of these sentences in their head. Each of them stands here as people say it, so none of them is true. The box in the last column has the evidence against it.
 
 | Chapter | The sentence | Read |
-| --- | ------------------------------------ | --- |
+| -------- | ---------------------------------- | ------------------ |
 | 1 | Natural is safe, and made is dangerous. | @mis:car-natural-safe |
 |  | One formula is one substance. | @mis:car-one-formula |
 |  | What burns well falls apart by itself. | @mis:car-burns-falls |
