@@ -8,7 +8,7 @@ TWO = [("ethanol", ETHANOL, mo.structure("structures/ethanol.yaml"), 2.55), ("di
 assert ETHANOL.brought == ETHER.brought == 20 and ETHANOL.shared == ETHER.shared == 8 and ETHANOL.pairs == ETHER.pairs == 2
 
 
-@figure("s14-04-one-formula-two-molecules", size=(WIDE, 2.5), aspect="auto", kind="drawing",
+@figure("s14-04-one-formula-two-molecules", size=(WIDE, 2.5), kind="drawing",
         alt="Left ethanol: C, C and O in a row, and one H on the O. Right dimethyl ether: C, O and C in a row, and all H on carbon. "
             "Both have eight lines and two lone pairs on O. Below each drawing stands its model of balls and sticks.")
 def two_molecules(c):

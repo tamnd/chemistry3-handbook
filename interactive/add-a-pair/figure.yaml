@@ -1,0 +1,59 @@
+# S14, chapter 4. The reader adds a second and a third pair between two atoms. The nuclei come closer and the bond gets dearer, by the
+# measured lengths of data/P1/bond-lengths-18 and the average bond energies of the chapter. Still picture: figs/S14/s14-04-one-two-three-pairs.py.
+inputs:
+  - key: atoms
+    label: {en: "Atoms: 1 C and C, 2 C and O, 3 O and O", vi: "Hai nguyên tử: 1 C và C, 2 C và O, 3 O và O"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: pairs
+    label: {en: "Shared pairs", vi: "Số cặp electron chung"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: length
+    label: {en: "Length of the bond", vi: "Độ dài liên kết"}
+    unit: pm
+    digits: 1
+  - key: price
+    label: {en: "Price of the bond", vi: "Năng lượng liên kết"}
+    unit: eV
+    digits: 2
+  - key: each
+    label: {en: "Price for one pair", vi: "Năng lượng tính cho một cặp"}
+    unit: eV
+    digits: 2
+say:
+  one:
+    en: "One pair holds the two. Add a second one and look at the ruler."
+    vi: "Một cặp giữ hai nguyên tử. Hãy thêm cặp thứ hai và nhìn thước đo."
+  closer:
+    en: "One more pair: the nuclei are closer, and the bond is dearer. Is it twice the price?"
+    vi: "Thêm một cặp: hai hạt nhân gần nhau hơn và liên kết tốn nhiều năng lượng hơn để phá. Có gấp đôi không?"
+  three:
+    en: "Three pairs: the shortest and the dearest bond of these two atoms."
+    vi: "Ba cặp: liên kết ngắn nhất và khó phá nhất của hai nguyên tử này."
+  stop:
+    en: "Two is the end here. With three shared pairs and a lone pair on each atom, O₂ needs 10 electrons, and with two lone pairs 14. It has 12."
+    vi: "Ở đây hai cặp là hết. Với ba cặp chung và một cặp riêng ở mỗi nguyên tử, O₂ cần 10 electron, với hai cặp riêng thì cần 14. Nó có 12."
+# By hand from the tables of the chapter: 6.11 / 2 = 3.055, 8.40 / 3 = 2.80, 8.34 / 2 = 4.17, 11.16 / 3 = 3.72, 5.17 / 2 = 2.585.
+checks:
+  - in: {atoms: 1, pairs: 1}
+    out: {length: 153.6, price: 3.43, each: 3.43, say: one}
+  - in: {atoms: 1, pairs: 2}
+    out: {length: 133.9, price: 6.11, each: 3.055, say: closer}
+  - in: {atoms: 1, pairs: 3}
+    out: {length: 120.3, price: 8.40, each: 2.80, say: three}
+  - in: {atoms: 2, pairs: 1}
+    out: {length: 142.7, price: 3.39, each: 3.39, say: one}
+  - in: {atoms: 2, pairs: 2}
+    out: {length: 116.2, price: 8.34, each: 4.17, say: closer}
+  - in: {atoms: 2, pairs: 3}
+    out: {length: 112.8, price: 11.16, each: 3.72, say: three}
+  - in: {atoms: 3, pairs: 1}
+    out: {length: 145.2, price: 1.49, each: 1.49, say: one}
+  - in: {atoms: 3, pairs: 3}
+    out: {length: 120.8, price: 5.17, each: 2.585, say: stop}

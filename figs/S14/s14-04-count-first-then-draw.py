@@ -11,7 +11,7 @@ LEFT = [26, 18, 0, 0]
 assert [CHCL3.brought - (d.drawn if d else 0) for _, d in STEPS] == LEFT
 
 
-@figure("s14-04-count-first-then-draw", size=(FULL, 2.1), aspect="auto", kind="drawing",
+@figure("s14-04-count-first-then-draw", size=(FULL, 2.1), kind="drawing",
         alt="Four steps for trichloromethane. 1, count: C 4, H 1 and three times Cl 7 are 26 electrons. 2, join: carbon in the "
             "middle with a line to H and to each Cl, 18 left. 3, fill the outside: three lone pairs on each Cl, 0 left. 4, fill the "
             "middle: carbon has eight already, 0 left.")

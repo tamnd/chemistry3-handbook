@@ -5,12 +5,14 @@ not finished, drawings with a mistake, and molecules that break the rule of eigh
 each program asserts what the text says about it. Colours, dots and lines are those of `_s14`.
 """
 
+import csv
 import math
 from dataclasses import dataclass, field
 
 import numpy as np
 from _s14 import LONE, MARK, SHARED, _gaps, page, pair
 from chb.figlib import FILL, elements, tint
+from chb.figlib import physics as ph
 
 OUTER = {"H": 1, "B": 3, "C": 4, "N": 5, "O": 6, "F": 7, "P": 5, "S": 6, "Cl": 7, "Br": 7, "I": 7, "He": 2}
 BAD = "#B3471B"                                    # what is wrong or missing in a drawing
@@ -118,6 +120,97 @@ def draw(c, d, at=(0.0, 0.0), bond=1.05, shared="line", bad=(), new=(), new_lone
     return place
 
 
+def rings(c, d, at=(0.0, 0.0), big=0.5, small=0.34, over=0.27, count=(), grey=()):
+    """The same drawing with a circle for the outer shell of each atom. Where two circles overlap lies the shared pair, so it
+    is inside both. Only for molecules in which each atom is joined to one before it. count are atoms on a tint. Gives the
+    places and the radii."""
+    r = [small if a[0] == "H" else big for a in d.atoms]
+    place, used = [np.asarray(at, float)], [[] for _ in d.atoms]
+    for j in range(1, len(d.atoms)):
+        i = next(a if b == j else b for a, b in d.bonds if j in (a, b) and min(a, b) < j)
+        v = np.array(d.atoms[j][1:], float) - np.array(d.atoms[i][1:], float)
+        v /= math.hypot(*v)
+        place.append(place[i] + (r[i] + r[j] - over) * v)
+    for i in count:
+        c.circle(place[i], r[i], color=None, fill=tint(MARK, 0.8), layer=FILL)
+    for i, p in enumerate(place):
+        c.circle(p, r[i], color="muted" if i in grey else "ink", width=0.8)
+    for (i, j), n in d.bonds.items():
+        v = place[j] - place[i]
+        turn = math.degrees(math.atan2(v[1], v[0]))
+        used[i].append(turn)
+        used[j].append(turn + 180)
+        v /= math.hypot(*v)
+        for k in range(n):
+            pair(c, place[i] + (r[i] - over / 2 + 0.13 * (k - (n - 1) / 2)) * v, turn, SHARED, gap=0.07)
+    for i, p in enumerate(place):
+        for t in _gaps(used[i], d.lone[i] // 2):
+            a = math.radians(t)
+            pair(c, p + (r[i] - 0.12) * np.array([math.cos(a), math.sin(a)]), t, LONE)
+        q = p
+        if d.atoms[i][0] == "H":                   # the letter stands free of the other circle
+            a = math.radians(used[i][0] + 180)
+            q = p + 0.3 * r[i] * np.array([math.cos(a), math.sin(a)])
+        symbol(c, q, d.atoms[i][0])
+    return place, r
+
+
+def hop(c, p, q, high=0.5, colour=NEW):
+    """The way of a pair from p to q, as a dashed bow that ends in an arrow."""
+    p, q = np.asarray(p, float), np.asarray(q, float)
+    a, b = p + (0, high), q + (0, high)
+    pts = [(1 - t) ** 3 * p + 3 * t * (1 - t) ** 2 * a + 3 * t * t * (1 - t) * b + t ** 3 * q for t in np.linspace(0, 1, 60)]
+    pts = [r for r in pts[:-1] if np.hypot(*(r - q)) > 0.24 or r[0] < (p[0] + q[0]) / 2] if q[0] > p[0] else \
+          [r for r in pts[:-1] if np.hypot(*(r - q)) > 0.24 or r[0] > (p[0] + q[0]) / 2]
+    c.path(pts, color=colour, width=1.1, dash="dashed")
+    c.arrow(pts[-1], q, color=colour, width=1.1)
+
+
+class Inset:
+    """A part of a canvas on which one unit is `k` units, with its lower left corner at `at`. For `draw` in a panel."""
+
+    def __init__(self, c, at, k):
+        self.c, self.o, self.k = c, np.asarray(at, float), k
+
+    def _p(self, p):
+        return self.o + self.k * np.asarray(p, float)
+
+    def segment(self, p, q, **kw):
+        self.c.segment(self._p(p), self._p(q), **kw)
+
+    def circle(self, p, r, **kw):
+        self.c.circle(self._p(p), r * self.k, **kw)
+
+    def label(self, p, *a, **kw):
+        self.c.label(self._p(p), *a, **kw)
+
+
+LEVELS = (10, 40, 160, 640, 2560)                 # electrons in a cubic nanometre, each four times the one before
+CLOUD = "#1D4ED8"
+
+
+def cloud(c, path, nuclei, at, k, box=(345, 245)):
+    """The cloud of a molecule from a table of data/S14/clouds-of-three, as lines of equal density round `at`. nuclei are the
+    places on the line in pm, and k is the size of 1 pm in centimetres."""
+    with open(path, encoding="utf-8") as f:
+        rows = [{a: float(b) for a, b in r.items()} for r in csv.DictReader(f)]
+    zs, xs = sorted({r["z_pm"] for r in rows}), sorted({r["x_pm"] for r in rows})
+    grid = np.log(np.maximum([r["cloud_e_per_nm3"] for r in rows], 1e-3)).reshape(len(xs), len(zs))
+    step = zs[1] - zs[0]
+
+    def f(z, x):
+        i, p = divmod(min(abs(x), xs[-1] - 1e-6) / step, 1)
+        j, q = divmod((min(max(z, zs[0]), zs[-1] - 1e-6) - zs[0]) / step, 1)
+        i, j = int(i), int(j)
+        return float((1 - p) * ((1 - q) * grid[i, j] + q * grid[i, j + 1]) + p * ((1 - q) * grid[i + 1, j] + q * grid[i + 1, j + 1]))
+
+    for n, level in enumerate(LEVELS):
+        for line in ph.contour(f, (-box[0], box[0], -box[1], box[1]), math.log(level), 140):
+            c.polygon([(at[0] + k * z, at[1] + k * x) for z, x in line], fill=tint(CLOUD, 0.92 - 0.15 * n), color=CLOUD, width=0.6)
+    for z in nuclei:
+        c.point((at[0] + k * z, at[1]), r=1.5)
+
+
 def words(c, p, t, colour="ink", size=None, pos="center"):
     c.label(p, r"\strut " + t, pos=pos, math=False, color=colour, size=size)
 
@@ -150,6 +243,6 @@ OZONE = Dots([("O", 0, 0), ("O", V, S), ("O", 2 * V, 0)], {(0, 1): 1, (1, 2): 2}
 for _d in (WATER, AMMONIA, METHANE, HF, CL2, H2, HCL, H2S, CH3CL, CHCL3, O2, N2, CO, CO2, ETHENE, AMMONIUM, OXONIUM, ETHANOL, ETHER, OZONE):
     assert _d.full, _d
 
-__all__ = ["AMMONIA", "AMMONIUM", "BAD", "CH3CL", "CHCL3", "CL2", "CO", "CO2", "ETHANOL", "ETHENE", "ETHER", "H2", "H2S", "HCL", "HF", "LONE",
-           "MARK", "METHANE", "N2", "NEW", "O2", "OUTER", "OXONIUM", "OZONE", "PRICE", "S", "SHARED", "V", "WATER", "Dots", "draw", "page", "symbol",
-           "words"]
+__all__ = ["AMMONIA", "AMMONIUM", "BAD", "CH3CL", "CHCL3", "CL2", "CO", "CO2", "ETHANOL", "ETHENE", "ETHER", "H2", "H2S", "HCL", "HF", "Inset", "LONE",
+           "MARK", "METHANE", "N2", "NEW", "O2", "OUTER", "OXONIUM", "OZONE", "PRICE", "S", "SHARED", "V", "WATER", "Dots", "cloud", "draw", "hop", "page", "rings",
+           "symbol", "words"]

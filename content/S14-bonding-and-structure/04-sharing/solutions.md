@@ -163,11 +163,11 @@ The count tells you that something goes wrong. The energy tells you why no molec
 :::
 
 ::: answer exr:shr-which-cloud
-The upper one is $\ce{O2}$ and the lower one is $\ce{N2}$. The nuclei of $\ce{O2}$ are farther apart.
+A is $\ce{O2}$ and B is $\ce{N2}$. The nuclei of $\ce{O2}$ are farther apart.
 :::
 
 ::: solution exr:shr-which-cloud
-Measure the distance of the two points and the length of the bar. In one picture the points are 1.21 bars apart, that is 121 pm. In the other they are 1.10 bars apart, 110 pm. Oxygen has two shared pairs and nitrogen has three, so nitrogen is the shorter one.
+Measure the distance of the two points and the length of the bar. In A the points are 1.21 bars apart, that is 121 pm. In B they are 1.10 bars apart, 110 pm. Oxygen has two shared pairs and nitrogen has three, so nitrogen is the shorter one.
 
 The lines give a second hint. In nitrogen more of the high lines run around both nuclei together. The cloud between its nuclei is denser.
 :::

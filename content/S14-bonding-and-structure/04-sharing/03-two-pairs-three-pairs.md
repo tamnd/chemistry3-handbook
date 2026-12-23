@@ -47,7 +47,7 @@ In the opening you wrote down a guess about nitrogen. Here are the lengths. We g
 The lengths are measured [@nistgeometry2022]. More pairs pull the nuclei closer together. In @fig:shr-one-two-three-pairs the three molecules with carbon stand under each other at one scale. You can lay a ruler on them.
 
 ::: figure fig:shr-one-two-three-pairs {fig=s14-04-one-two-three-pairs width=1 interactive=add-a-pair}
-Ethane, ethene and ethyne at one scale. The two carbon nuclei come closer with each pair. On the web page you add the pairs yourself, for carbon, nitrogen and oxygen.
+Ethane, ethene and ethyne at one scale. The two carbon nuclei come closer with each pair. On the web page you add the pairs yourself, for carbon and for oxygen.
 :::
 
 ## Which one costs more? {#sec:shr-which-costs-more}

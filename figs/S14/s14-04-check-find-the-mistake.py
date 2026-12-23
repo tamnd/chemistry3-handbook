@@ -9,7 +9,7 @@ TWICE = Dots([("H", 0, 0), ("H", 1, 0), ("O", 2, 0)], {(0, 1): 1, (1, 2): 1}, [0
 assert FEW.drawn == FEW.brought - 2 and MANY.drawn == MANY.brought + 2 and TWICE.drawn == TWICE.brought and TWICE.around(1) == 4
 
 
-@figure("s14-04-check-find-the-mistake", size=(WIDE, 1.35), aspect="auto", kind="drawing",
+@figure("s14-04-check-find-the-mistake", size=(WIDE, 1.35), kind="drawing",
         alt="Three drawings. A: nitrogen with three lines to hydrogen and no dots. B: carbon with four lines, to three H and one F, and "
             "one lone pair on carbon and three on fluorine. C: H, H and O in a row, with a line between each two and two lone pairs on O.")
 def find_the_mistake(c):

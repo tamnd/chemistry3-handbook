@@ -7,7 +7,7 @@ FIVE = [("CH_4", METHANE, 0), ("NH_3", AMMONIA, 0), ("H_2O", WATER, 0), ("HF", H
 assert [(d.shared, d.pairs) for _, d, _ in FIVE] == [(4, 0), (3, 1), (2, 2), (1, 3), (4, 3)]
 
 
-@figure("s14-04-lone-pairs-coloured", size=(FULL, 1.6), aspect="auto", kind="drawing",
+@figure("s14-04-lone-pairs-coloured", size=(FULL, 1.6), kind="drawing",
         alt="Five Lewis structures with shared and lone pairs in two colours. Methane has 4 shared and 0 lone pairs, ammonia 3 and 1, "
             "water 2 and 2, hydrogen fluoride 1 and 3, chloromethane 4 and 3.")
 def lone_pairs(c):

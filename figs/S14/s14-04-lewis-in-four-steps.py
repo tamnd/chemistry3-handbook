@@ -21,7 +21,7 @@ ROWS = [(METHANE, (0, 0), 0.7), (AMMONIA, (0, 0.25), 0.78), (WATER, (0, 0.18), 0
 assert [left(d) for d, _, _ in ROWS] == [[8, 0, 0, 0], [8, 2, 2, 0], [8, 4, 4, 0], [8, 6, 0, 0]]
 
 
-@figure("s14-04-lewis-in-four-steps", size=(FULL, 2.5), aspect="auto", kind="drawing",
+@figure("s14-04-lewis-in-four-steps", size=(FULL, 2.5), kind="drawing",
         alt="A table with four rows. After count, join, fill the outside and fill the middle the electrons left are: methane 8, 0, 0, 0; "
             "ammonia 8, 2, 2, 0; water 8, 4, 4, 0; hydrogen fluoride 8, 6, 0, 0. The last column has the finished drawings.")
 def four_molecules(c):

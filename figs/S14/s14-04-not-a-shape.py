@@ -8,7 +8,7 @@ CORNER = Dots([("O", 0, 0), ("H", 0, -1), ("H", 1, 0)], WATER.bonds, WATER.lone)
 assert LINE.full and CORNER.full
 
 
-@figure("s14-04-not-a-shape", size=(WIDE, 1.05), aspect="auto", kind="drawing",
+@figure("s14-04-not-a-shape", size=(WIDE, 1.05), kind="drawing",
         alt="Water three times: with the two hydrogen atoms in a straight line, at a right angle, and bent downward. Each time oxygen "
             "has two lines and two lone pairs. Between the drawings stands the word same.")
 def not_a_shape(c):

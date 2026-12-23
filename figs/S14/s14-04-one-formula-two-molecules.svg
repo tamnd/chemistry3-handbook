@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="185.12pt" viewBox="0 0 311.12 185.12">
 <!-- figure s14-04-one-formula-two-molecules from figs/S14/s14-04-one-formula-two-molecules.py, function two_molecules; fig:shr-one-formula-two-molecules -->
-<metadata id="m3-figure">{"name": "s14-04-one-formula-two-molecules", "source": "figs/S14/s14-04-one-formula-two-molecules.py", "function": "two_molecules", "labels": ["fig:shr-one-formula-two-molecules"], "sha256": "d1b8575d490fde3d315b4770f440a5cab5f6aef4287dbc22fde48057ec48e0e5", "kind": "drawing", "alt": "Left ethanol: C, C and O in a row, and one H on the O. Right dimethyl ether: C, O and C in a row, and all H on carbon. Both have eight lines and two lone pairs on O. Below each drawing stands its model of balls and sticks."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-one-formula-two-molecules", "source": "figs/S14/s14-04-one-formula-two-molecules.py", "function": "two_molecules", "labels": ["fig:shr-one-formula-two-molecules"], "sha256": "66111628d1ac8631b3267258bb2843eec071973a21df231c38b9dba45bd660f1", "kind": "drawing", "alt": "Left ethanol: C, C and O in a row, and one H on the O. Right dimethyl ether: C, O and C in a row, and all H on carbon. Both have eight lines and two lone pairs on O. Below each drawing stands its model of balls and sticks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
