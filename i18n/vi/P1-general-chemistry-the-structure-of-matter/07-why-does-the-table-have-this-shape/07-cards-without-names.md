@@ -61,7 +61,7 @@ Các số thẻ đi theo nhiệt độ nóng chảy. Chúng không dính gì đ�
 2. Đi dọc hàng thẻ và đọc giá của electron đầu tiên. Nó lên rồi xuống. Hãy tìm những chỗ mà từ một tấm thẻ sang tấm kế tiếp, giá giảm hơn một nửa. Ở mỗi chỗ ấy, bắt đầu một hàng mới.
 3. Có hai chỗ như thế nằm quá gần nhau, và hàng ở giữa chúng chỉ có hai tấm thẻ. Hãy nhìn hai tấm ấy và các tấm bên cạnh. Bạn sẽ đổi chỗ hai tấm nào cho nhau, trái với thứ tự khối lượng? Ghi lí do của bạn ra.
 4. Dịch các tấm thẻ trong mỗi hàng ra xa nhau, cho đến khi các oxide giống nhau đứng thẳng cột. Trong hàng dài nhất, dãy oxide lặp lại hai lần. Hãy quyết định làm gì với điều đó. Có nhiều hơn một câu trả lời hay.
-5. Thiếu ba tấm thẻ. Oxide nhảy qua một bậc ở đâu, và bước khối lượng quá lớn ở đâu? Hãy để một chỗ trống ở đó.
+5. Thiếu ba tấm thẻ. Oxide nhảy qua một bậc ở đâu, và khối lượng tăng quá nhiều ở đâu? Hãy để một chỗ trống ở đó.
 6. Hãy đoán trước ba tấm thẻ bị thiếu, mỗi tấm đủ bốn điều. Với khối lượng, dùng các tấm bên cạnh trong hàng. Với giá của electron, dùng tấm thẻ phía trên nếu có, nếu không thì dùng các tấm bên cạnh. Viết lời đoán bằng bút mực.
 
 :::

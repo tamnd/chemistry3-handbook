@@ -93,6 +93,12 @@ For the second line you do not need a memory full of numbers. Most limits follow
 | the concentration of something in water | below 55 mol/L |
 | the end temperature when hot and cold water are mixed | between the two at the start |
 
+@fig:usi-allowed-zones has the same limits as a picture, with a slip beside each.
+
+::: figure fig:usi-allowed-zones {fig=f3-02-allowed-zones width=1}
+What is possible, and one slip for each line. A result at a cross needs no second look at the sum, because it cannot be right. Each line has its own scale. The slips are made up, except the 1.77 kg/L, which is the fuel of the sum in Montreal.
+:::
+
 Now use the two lines on the flight. The fuel to add was 4917 L. *The unit:* kilograms minus something that has no name. *The size:* the aircraft needs 22,300 kg, and a litre of fuel has less than 1 kg. So it needs *more* than 22,300 L in its tanks. It had 7682 L, and with 5000 L more it had 12,682 L. That is far too little, and you know it without the density, without the pound and without a calculator.
 
 ::: check chk:does-the-size-make-sense

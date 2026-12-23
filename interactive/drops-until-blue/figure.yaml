@@ -1,0 +1,55 @@
+# E1, chapter 14. Drops of iodine fall into a cup of juice until the blue stays. Three cups with an amount that the reader does not know.
+# The still picture is figs/E1/e1-14-count-the-drops.py.
+inputs:
+  - key: cup
+    label: {en: "Cup", vi: "Cốc"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: drops
+    label: {en: "Drops of iodine", vi: "Số giọt i-ốt"}
+    min: 0
+    max: 45
+    step: 1
+    start: 0
+readout:
+  - key: net
+    label: {en: "Drops without the blank", vi: "Số giọt đã trừ mẫu trắng"}
+    digits: 0
+  - key: amount
+    label: {en: "Result if you stop here, mg in 100 mL", vi: "Kết quả nếu dừng ở đây, mg trong 100 mL"}
+    digits: 0
+say:
+  empty:
+    en: "5.0 mL of juice, 15 mL of water and starch. Nobody has told you the amount. Add drops, and stop at the first blue that stays."
+    vi: "5,0 mL nước ép, 15 mL nước và tinh bột. Không ai cho bạn biết lượng vitamin C. Hãy thêm từng giọt, và dừng ở màu xanh đầu tiên không tan đi."
+  gone:
+    en: "The blue is gone at once. Go on."
+    vi: "Màu xanh biến mất ngay. Hãy tiếp tục."
+  slow:
+    en: "The blue takes longer to go. In a real cup you now wait after each drop."
+    vi: "Màu xanh lâu tan hơn. Với cốc thật, lúc này bạn chờ sau mỗi giọt."
+  stay:
+    en: "The blue stays for 20 seconds. Stop: this drop is the last one that counts."
+    vi: "Màu xanh giữ được 20 giây. Dừng lại: đây là giọt cuối cùng được đếm."
+  over:
+    en: "Too far. The blue has stayed since an earlier drop. Here you can go back, and with a real cup you begin again."
+    vi: "Quá rồi. Màu xanh đã không tan từ một giọt trước đó. Ở đây bạn lùi lại được, còn với cốc thật thì phải làm lại từ đầu."
+# The blank is 1 drop. The standard of 2.0 mg takes 29 drops without the blank, so one drop is 2.0/29 mg in 5.0 mL, or 40/29 mg in 100 mL.
+# By hand: cup 1 stays blue at 34 drops: 33 x 40/29 = 45.52. Cup 2 at 27: 26 x 40/29 = 35.86. Cup 3 at 20: 19 x 40/29 = 26.21.
+checks:
+  - in: {cup: 1, drops: 0}
+    out: {net: 0, amount: 0, say: empty}
+  - in: {cup: 1, drops: 10}
+    out: {net: 9, amount: 12.413793103448276, say: gone}
+  - in: {cup: 1, drops: 31}
+    out: {net: 30, amount: 41.37931034482759, say: slow}
+  - in: {cup: 1, drops: 34}
+    out: {net: 33, amount: 45.51724137931034, say: stay}
+  - in: {cup: 2, drops: 27}
+    out: {net: 26, amount: 35.86206896551724, say: stay}
+  - in: {cup: 3, drops: 20}
+    out: {net: 19, amount: 26.20689655172414, say: stay}
+  - in: {cup: 3, drops: 21}
+    out: {net: 20, amount: 27.586206896551722, say: over}

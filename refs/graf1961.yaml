@@ -1,0 +1,11 @@
+key: graf1961
+type: article
+authors: [Donald L. Graf]
+title: "Crystallographic tables for the rhombohedral carbonates"
+journal: American Mineralogist
+volume: 46
+year: 1961
+pages: 1283-1316
+url: https://www.crystallography.net/cod/9000095.html
+open: true
+note: "We read the file of calcite in the Crystallography Open Database, entry 9000095, and not the paper. The cell has a = 4.990 angstroms, and oxygen stands at x = 0.2578, so C-O is a times x, 128.6 pm."

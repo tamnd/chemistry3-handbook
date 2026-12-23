@@ -10,6 +10,13 @@ Nitrogen pentoxide, N2O5, falls apart in a closed glass vessel at a constant tem
 
 This is a data set to analyse. Do not make N2O5: it is a strong oxidizer, and the brown gas that it gives is toxic.
 
+## What was read and what was computed
+
+- The pressures of Table II are not single readings. The authors drew a curve through their readings and took the pressure from it at even times (page 56).
+- The clock started when the bulb went into the warm bath. The authors say that only differences of the times have a meaning (page 56).
+- The start pressure Pi was never read. The authors computed it from the end pressure (pages 58 and 59), with the constant of the balance of N2O4 and NO2 from older work: 0.00123 per mmHg at 55 °C for N2O4 over NO2 squared, or 813 mmHg the other way round. So a constant that is computed from Pi and the end pressure only gives this number back.
+- The pentoxide p that has reacted was read from a second drawn curve, with the same constant (page 60).
+
 ## Files
 
 | File | Page | What it holds |

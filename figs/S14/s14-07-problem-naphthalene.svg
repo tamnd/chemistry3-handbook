@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.2pt" height="79.27pt" viewBox="0 0 279.2 79.27">
+<!-- figure s14-07-problem-naphthalene from figs/S14/s14-07-problem-naphthalene.py, function frame; fig:rng-problem-naphthalene -->
+<metadata id="m3-figure">{"name": "s14-07-problem-naphthalene", "source": "figs/S14/s14-07-problem-naphthalene.py", "function": "frame", "labels": ["fig:rng-problem-naphthalene"], "sha256": "240baf7728af9b0534d974ce9314a0f63da3b4c497fee9da803dd846eae34ec2", "kind": "structure", "alt": "Two rings of six that share one side. All eleven lines are single, and there are no letters."}</metadata>
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 71 33 L 135 33 L 135 76.57 L 71 76.57 Z M 71 33 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 71 1.97 L 135 1.97 L 135 45 L 71 45 Z M 71 1.97 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 95 33 L 159 33 L 159 76.57 L 95 76.57 Z M 95 33 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 95 1.97 L 159 1.97 L 159 45 L 95 45 Z M 95 1.97 "/>
+</clipPath>
+<clipPath id="clip-4">
+<path clip-rule="nonzero" d="M 119 33 L 183 33 L 183 76.57 L 119 76.57 Z M 119 33 "/>
+</clipPath>
+<clipPath id="clip-5">
+<path clip-rule="nonzero" d="M 119 1.97 L 183 1.97 L 183 45 L 119 45 Z M 119 1.97 "/>
+</clipPath>
+<clipPath id="clip-6">
+<path clip-rule="nonzero" d="M 143 33 L 207 33 L 207 76.57 L 143 76.57 Z M 143 33 "/>
+</clipPath>
+<clipPath id="clip-7">
+<path clip-rule="nonzero" d="M 143 1.97 L 207 1.97 L 207 45 L 143 45 Z M 143 1.97 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 104.68 -51.05 L 104.68 -23.13 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 104.68 -51.05 L 128.89 -65.03 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 104.68 -23.13 L 128.89 -9.16 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 128.89 -65.03 L 153.07 -51.05 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+</g>
+<g clip-path="url(#clip-3)">
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 128.89 -9.16 L 153.07 -23.13 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+</g>
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 153.07 -51.05 L 153.07 -23.13 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+<g clip-path="url(#clip-4)">
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 153.07 -51.05 L 177.25 -65.03 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+</g>
+<g clip-path="url(#clip-5)">
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 153.07 -23.13 L 177.25 -9.16 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+</g>
+<g clip-path="url(#clip-6)">
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 177.25 -65.03 L 201.43 -51.05 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+</g>
+<g clip-path="url(#clip-7)">
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 177.25 -9.16 L 201.43 -23.13 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+</g>
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 201.43 -51.05 L 201.43 -23.13 " transform="matrix(0.991, 0, 0, -0.991, -12.4, 2.533)"/>
+</svg>

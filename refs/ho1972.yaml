@@ -1,0 +1,16 @@
+key: ho1972
+type: article
+authors: [C. Y. Ho, R. W. Powell, P. E. Liley]
+title: "Thermal Conductivity of the Elements"
+journal: Journal of Physical and Chemical Reference Data
+volume: 1
+number: 2
+year: 1972
+pages: 279-421
+doi: 10.1063/1.3253100
+url: https://srd.nist.gov/JPCRD/jpcrd7.pdf
+open: true
+accessed: 2026-12-23
+note: Recommended values of how well each element conducts heat, in tables from low temperatures up to the melt, with a page and an estimate of the error for each element. The value for calcium is only provisional.
+uses:
+  S14/08: The values of twenty metals at 298.2 kelvin, in data/S14/twenty-metals.

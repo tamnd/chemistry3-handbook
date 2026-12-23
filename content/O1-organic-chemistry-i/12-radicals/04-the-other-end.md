@@ -75,7 +75,7 @@ A wheel turns fast only if neither step climbs. With HCl the first step goes far
 *Check.* For ethene the numbers were +9, −57 and −125. Each one is now higher by 10, because the secondary radical is 10 lower and so has less to gain. HCl has become still worse, and HBr is still good.
 :::
 
-What does the radical do while it waits? There are many alkene molecules round it, and each has a $\pi$ bond that lies open. The radical can join one of them, as the bromine atom did. That leaves a new and longer radical, which can join the next one. In this way a chain of thousands of carbon atoms grows, and it is a plastic. What is a nuisance here is the work of a whole industry, and the volume on polymers, M5, is about it.
+What does the radical do while it waits? There are many alkene molecules round it, and each has a $\pi$ bond that lies open. The radical can join one of them, as the bromine atom did. That leaves a new and longer radical, which can join the next one. In this way a chain of thousands of carbon atoms grows, and it is a plastic. What is a nuisance here is the work of a whole industry, and the volume on polymers, M1, is about it.
 
 ::: check chk:rad-which-hbr
 1. @fig:rad-check-hbr has four cases. Which halide is the main product in each?

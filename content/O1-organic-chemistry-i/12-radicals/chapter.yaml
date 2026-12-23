@@ -38,6 +38,14 @@ figures:
   - o1-12-quiet-radical
   - o1-12-more-is-not-better
   - o1-12-check-stop-the-chain
+  - o1-12-lab-four-bands
+  - o1-12-lab-two-possible-results
+  - o1-12-error-new-radical-each-time
+  - o1-12-error-full-arrow
+  - o1-12-problem-shares-2-methylbutane
+  - o1-12-problem-chain-of-an-old-refrigerant
+  - o1-12-answer-shares
+  - o1-12-summary-chain
 sims: []
 data: [O1/halogen-shares, O1/halogen-heats]
-sources: [godfrey2017, wikipediarubber2026, blanksby2003, wikipediatrityl2026, gomberg1900, reusch2023, malik2026, liu2021, openstaxhalogenation2024, clark2024, morsch2019, potsdamradicals2026, njchlorine2015, njbromine2017, wikipediachloromethane2026, kharaschmayo1933, lamberson2014, nccih2023, pratt2011, rafsky1922, sahinbodur2025, wikipediadryingoil2026, wikipediakharasch2026, wikipediaphotooxidation2026, wikipediarancidification2026, wikipediasunfloweroil2026, wikipediatocopherol2026]
+sources: [godfrey2017, wikipediarubber2026, blanksby2003, wikipediatrityl2026, gomberg1900, reusch2023, malik2026, liu2021, openstaxhalogenation2024, clark2024, morsch2019, potsdamradicals2026, njchlorine2015, njbromine2017, wikipediachloromethane2026, kharaschmayo1933, lamberson2014, nccih2023, pratt2011, rafsky1922, sahinbodur2025, wikipediadryingoil2026, wikipediakharasch2026, wikipediaphotooxidation2026, wikipediarancidification2026, wikipediasunfloweroil2026, wikipediatocopherol2026, providenceradicals2026, saleh2019, nhsanaphylaxis2026, wikipediabeerbottle2026, wikipediaradicalclock2026, wikipediaozonecracking2026, epaozonelayer2026, nhseye2026, poisoncontrolbattery2026]

@@ -1,0 +1,48 @@
+# P3, chapter 2. One mole of air at 293 K and 1 bar is pushed together, without heat or slowly in a bath of 20 °C. The still picture is
+# figs/P3/p3-02-bicycle-pump.py.
+inputs:
+  - key: p
+    label: {en: "Pressure at the end", vi: "Áp suất cuối"}
+    unit: "bar"
+    min: 1
+    max: 3
+    step: 0.1
+    start: 3
+  - key: way
+    label: {en: "Way (1 no heat, 2 bath)", vi: "Đường (1 không có nhiệt, 2 trong bể)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: kelvin
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "K"
+    digits: 0
+  - key: part
+    label: {en: "Part of the first volume", vi: "Phần của thể tích đầu"}
+    digits: 3
+  - key: work
+    label: {en: "Work on one mole of air", vi: "Công lên một mol không khí"}
+    unit: "J"
+    digits: 0
+say:
+  start:
+    en: "Air of the room, 293 K and 1 bar. Now push."
+    vi: "Không khí trong phòng, 293 K và 1 bar. Bây giờ hãy đẩy."
+  wrapped:
+    en: "No heat can leave. All the work stays in the air as energy, and the air gets hot."
+    vi: "Nhiệt không thoát ra được. Toàn bộ công ở lại trong không khí dưới dạng năng lượng, và không khí nóng lên."
+  bath:
+    en: "The bath takes as much heat as you give work. The air stays at 293 K and gets smaller than without the bath."
+    vi: "Bạn cho bao nhiêu công thì bể lấy đi bấy nhiêu nhiệt. Không khí vẫn ở 293 K và co lại nhỏ hơn so với khi không có bể."
+# By hand: 293 x 3^0.2857 = 401 K and (401/293)/3 = 0.456; 20.8 x 108 = 2.25 kJ; in the bath 8.314 x 293 x ln 3 = 2676 J.
+checks:
+  - in: {p: 3, way: 1}
+    out: {kelvin: 401.04026525, part: 0.4562460355474005, work: 2247.23751712, say: wrapped}
+  - in: {p: 3, way: 2}
+    out: {kelvin: 293, part: 0.3333333333333333, work: 2676.37064610, say: bath}
+  - in: {p: 2, way: 1}
+    out: {kelvin: 357.17100068, part: 0.6095068271022377, work: 1334.75681418, say: wrapped}
+  - in: {p: 1, way: 1}
+    out: {kelvin: 293, part: 1, work: 0, say: start}

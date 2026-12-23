@@ -1,0 +1,7 @@
+id: benzenethiol
+name: benzenethiol
+formula: C6H6S
+charge: 0
+smiles: "Sc1ccccc1"
+pairs: [2, 0, 0, 0, 0, 0, 0]
+layout: {by: hand, xy: [[0, 2], [0.0, 1.0], [0.866, 0.5], [0.866, -0.5], [0.0, -1.0], [-0.866, -0.5], [-0.866, 0.5]]}
