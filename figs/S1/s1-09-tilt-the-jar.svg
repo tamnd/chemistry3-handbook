@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure s1-09-tilt-the-jar from figs/S1/s1-09-tilt-the-jar.py, function tilt_the_jar; fig:grn-tilt-the-jar -->
-<metadata id="m3-figure">{"name": "s1-09-tilt-the-jar", "source": "figs/S1/s1-09-tilt-the-jar.py", "function": "tilt_the_jar", "labels": ["fig:grn-tilt-the-jar"], "sha256": "f6e3a67b3e04cfaa1490f7beff49f259b7de5cdea91e7706bb5124fee9ea8c6c", "kind": "drawing", "alt": "Three pictures of two closed jars, one with water and one with sand. In the middle both jars stand upright, and both tops are flat. On the left and on the right both jars are tilted. The top of the water is still flat. The top of the sand has tilted with its jar."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-tilt-the-jar", "source": "figs/S1/s1-09-tilt-the-jar.py", "function": "tilt_the_jar", "labels": ["fig:grn-tilt-the-jar"], "sha256": "314901c8b3742a7382a908be003e47d2da91ade5306d2af9bcf39d6e3106b22b", "kind": "drawing", "alt": "Three pictures of two closed jars, one with water and one with sand. In the middle both jars stand upright, and both tops are flat. On the left and on the right both jars are tilted. The top of the water is still flat. The top of the sand has tilted with its jar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

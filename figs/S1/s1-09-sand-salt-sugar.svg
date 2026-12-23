@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure s1-09-sand-salt-sugar from figs/S1/s1-09-sand-salt-sugar.py, function sand_salt_sugar; fig:grn-sand-salt-sugar -->
-<metadata id="m3-figure">{"name": "s1-09-sand-salt-sugar", "source": "figs/S1/s1-09-sand-salt-sugar.py", "function": "sand_salt_sugar", "labels": ["fig:grn-sand-salt-sugar"], "sha256": "c1d238356178ea3ffd8aa407cce3aef46f030f01802e8571e020147c6ad91793", "kind": "drawing", "alt": "Three small heaps on dark paper, and above each heap a hand lens shows its grains. The grains of sand are like small round stones. The grains of salt are like small white boxes. The grains of sugar are clear blocks with many corners, larger than the grains of salt."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-sand-salt-sugar", "source": "figs/S1/s1-09-sand-salt-sugar.py", "function": "sand_salt_sugar", "labels": ["fig:grn-sand-salt-sugar"], "sha256": "e64b8822777df88d3e296baf74d8b38670c55bb6b89b689fc8558d78fe749d79", "kind": "drawing", "alt": "Three small heaps on dark paper, and above each heap a hand lens shows its grains. The grains of sand are like small round stones. The grains of salt are like small white boxes. The grains of sugar are clear blocks with many corners, larger than the grains of salt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

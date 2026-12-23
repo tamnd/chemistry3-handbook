@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure s1-04-what-soaks-up from figs/S1/s1-04-what-soaks-up.py, function what_soaks_up; fig:wet-what-soaks-up -->
-<metadata id="m3-figure">{"name": "s1-04-what-soaks-up", "source": "figs/S1/s1-04-what-soaks-up.py", "function": "what_soaks_up", "labels": ["fig:wet-what-soaks-up"], "sha256": "7eb962fa679bb8c761744c8418e492e137441d9c3d84ae0830bbcb75d0eacbc0", "kind": "drawing", "alt": "Four cards: a sponge with holes, a green rubber boot, a violet towel on a rail, and a red umbrella of plastic."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-what-soaks-up", "source": "figs/S1/s1-04-what-soaks-up.py", "function": "what_soaks_up", "labels": ["fig:wet-what-soaks-up"], "sha256": "116c4abdaa400fdc8b4a0f86932ea70e29aca554800586e57b57e2ce3048980d", "kind": "drawing", "alt": "Four cards: a sponge with holes, a green rubber boot, a violet towel on a rail, and a red umbrella of plastic."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

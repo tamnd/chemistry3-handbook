@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure s1-09-problem-in-a-row from figs/S1/s1-09-problem-in-a-row.py, function problem_in_a_row; fig:grn-problem-in-a-row -->
-<metadata id="m3-figure">{"name": "s1-09-problem-in-a-row", "source": "figs/S1/s1-09-problem-in-a-row.py", "function": "problem_in_a_row", "labels": ["fig:grn-problem-in-a-row"], "sha256": "9bf13dcb21246d96256d88f4da59e052d529ba0cfb8da2970a79a6a567b2a702", "kind": "drawing", "alt": "Three cards in the wrong order. A heap of sand, then one big rock, then a heap of round pebbles."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-problem-in-a-row", "source": "figs/S1/s1-09-problem-in-a-row.py", "function": "problem_in_a_row", "labels": ["fig:grn-problem-in-a-row"], "sha256": "a338000523ab655d07499eca16dc03e30c9eb9d133a21bdcfc2f2b356f76328a", "kind": "drawing", "alt": "Three cards in the wrong order. A heap of sand, then one big rock, then a heap of round pebbles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

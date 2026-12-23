@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s1-09-one-pebble-many-pebbles from figs/S1/s1-09-one-pebble-many-pebbles.py, function one_pebble_many_pebbles; fig:grn-one-pebble-many-pebbles -->
-<metadata id="m3-figure">{"name": "s1-09-one-pebble-many-pebbles", "source": "figs/S1/s1-09-one-pebble-many-pebbles.py", "function": "one_pebble_many_pebbles", "labels": ["fig:grn-one-pebble-many-pebbles"], "sha256": "f12141175fc783e0bd6b00ed1fa56956ec455b35d5a9a4625fefde4d920af274", "kind": "drawing", "alt": "Three pictures. One: a single round pebble rolls down a small slope. Two: ten pebbles roll down the slope. Three: pebbles pour out of a bucket and make a heap."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-one-pebble-many-pebbles", "source": "figs/S1/s1-09-one-pebble-many-pebbles.py", "function": "one_pebble_many_pebbles", "labels": ["fig:grn-one-pebble-many-pebbles"], "sha256": "64d960bd4a2ef20487706229c89957d78a1fd1d6ee401a8d798193ae7558f213", "kind": "drawing", "alt": "Three pictures. One: a single round pebble rolls down a small slope. Two: ten pebbles roll down the slope. Three: pebbles pour out of a bucket and make a heap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

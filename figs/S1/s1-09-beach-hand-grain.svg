@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s1-09-beach-hand-grain from figs/S1/s1-09-beach-hand-grain.py, function beach_hand_grain; fig:grn-beach-hand-grain -->
-<metadata id="m3-figure">{"name": "s1-09-beach-hand-grain", "source": "figs/S1/s1-09-beach-hand-grain.py", "function": "beach_hand_grain", "labels": ["fig:grn-beach-hand-grain"], "sha256": "62fb08bc3404451ec0731a95e419ad7349efe7842cdf8aa9d2e4ce9d98cd04ee", "kind": "drawing", "alt": "Three pictures. One: a beach with yellow sand, the blue sea and the sky. Two: a hand with a little heap of sand. Three: a hand lens shows the same sand, and each grain is a small round stone."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-beach-hand-grain", "source": "figs/S1/s1-09-beach-hand-grain.py", "function": "beach_hand_grain", "labels": ["fig:grn-beach-hand-grain"], "sha256": "e3e6676027481199fcaabd1e148abeadb9bd34a08fe71f874deab8450d96675e", "kind": "drawing", "alt": "Three pictures. One: a beach with yellow sand, the blue sea and the sky. Two: a hand with a little heap of sand. Three: a hand lens shows the same sand, and each grain is a small round stone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

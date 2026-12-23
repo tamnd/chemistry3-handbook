@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s1-09-lab-draw-a-grain from figs/S1/s1-09-lab-draw-a-grain.py, function lab_draw_a_grain; fig:grn-lab-draw-a-grain -->
-<metadata id="m3-figure">{"name": "s1-09-lab-draw-a-grain", "source": "figs/S1/s1-09-lab-draw-a-grain.py", "function": "lab_draw_a_grain", "labels": ["fig:grn-lab-draw-a-grain"], "sha256": "f2f8b15318de56adf0d1a17211092a584b7cce9fcb316ba8a9e4ef7b9d61ee28", "kind": "drawing", "alt": "Three empty rings in a row, each as large as a hand lens, with the words salt, sugar and sand. The child draws one grain in each ring."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-lab-draw-a-grain", "source": "figs/S1/s1-09-lab-draw-a-grain.py", "function": "lab_draw_a_grain", "labels": ["fig:grn-lab-draw-a-grain"], "sha256": "c776a19e6adcf7fb8c57011b1c24c6278570ebe2d66f96b91887f0a1984ccc6a", "kind": "drawing", "alt": "Three empty rings in a row, each as large as a hand lens, with the words salt, sugar and sand. The child draws one grain in each ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s1-09-problem-flat-or-heap from figs/S1/s1-09-problem-flat-or-heap.py, function problem_flat_or_heap; fig:grn-problem-flat-or-heap -->
-<metadata id="m3-figure">{"name": "s1-09-problem-flat-or-heap", "source": "figs/S1/s1-09-problem-flat-or-heap.py", "function": "problem_flat_or_heap", "labels": ["fig:grn-problem-flat-or-heap"], "sha256": "25688309dd46c960b9efcaa917ea485d1ee618ba5e17d7f84cca906c3955ac3c", "kind": "drawing", "alt": "Four cards, each with a plate. Orange juice lies flat on the first plate. Rice makes a heap on the second. Milk lies flat on the third. Salt makes a heap on the fourth."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-problem-flat-or-heap", "source": "figs/S1/s1-09-problem-flat-or-heap.py", "function": "problem_flat_or_heap", "labels": ["fig:grn-problem-flat-or-heap"], "sha256": "3152ed76f3eafa920e0cbbe899c9a19e8f09aa2b67c1ab439b4317e8c03570fb", "kind": "drawing", "alt": "Four cards, each with a plate. Orange juice lies flat on the first plate. Rice makes a heap on the second. Milk lies flat on the third. Salt makes a heap on the fourth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

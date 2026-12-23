@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s1-09-stone-to-sand from figs/S1/s1-09-stone-to-sand.py, function stone_to_sand; fig:grn-stone-to-sand -->
-<metadata id="m3-figure">{"name": "s1-09-stone-to-sand", "source": "figs/S1/s1-09-stone-to-sand.py", "function": "stone_to_sand", "labels": ["fig:grn-stone-to-sand"], "sha256": "6dd92479a58131f3e7f8325f4d0a91e2fb0e3b294b3f7831ea5e942d2abddeba", "kind": "drawing", "alt": "Three pictures at the sea. One: a big rock, and pieces that have broken off lie at its foot. Two: waves roll round pebbles. Three: a beach of sand."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-stone-to-sand", "source": "figs/S1/s1-09-stone-to-sand.py", "function": "stone_to_sand", "labels": ["fig:grn-stone-to-sand"], "sha256": "1cfd37eaaf3624c3a10f24a382ac3bed489e7ac1476f9f9857b39bfb23963eb7", "kind": "drawing", "alt": "Three pictures at the sea. One: a big rock, and pieces that have broken off lie at its foot. Two: waves roll round pebbles. Three: a beach of sand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

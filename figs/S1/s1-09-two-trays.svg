@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure s1-09-two-trays from figs/S1/s1-09-two-trays.py, function two_trays; fig:grn-two-trays -->
-<metadata id="m3-figure">{"name": "s1-09-two-trays", "source": "figs/S1/s1-09-two-trays.py", "function": "two_trays", "labels": ["fig:grn-two-trays"], "sha256": "278572bd161a0ea4e9ef3c55dc50780b55f66e64ba8b76b49a801b34f035c495", "kind": "drawing", "alt": "Three people stand behind a table. On the left, in front of Mai, a tray with water that lies flat. On the right, in front of Sam, a tray with a heap of sand. The grandfather stands between them, and two empty jugs are beside him."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-two-trays", "source": "figs/S1/s1-09-two-trays.py", "function": "two_trays", "labels": ["fig:grn-two-trays"], "sha256": "7946507938ddf306b83f853cc2ebf78da1a95112a12711bf59f5dcbb9876389b", "kind": "drawing", "alt": "Three people stand behind a table. On the left, in front of Mai, a tray with water that lies flat. On the right, in front of Sam, a tray with a heap of sand. The grandfather stands between them, and two empty jugs are beside him."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 275 67 L 369.62 67 L 369.62 159 L 275 159 Z M 275 67 "/>

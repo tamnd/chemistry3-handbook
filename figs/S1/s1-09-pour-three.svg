@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s1-09-pour-three from figs/S1/s1-09-pour-three.py, function pour_three; fig:grn-pour-three -->
-<metadata id="m3-figure">{"name": "s1-09-pour-three", "source": "figs/S1/s1-09-pour-three.py", "function": "pour_three", "labels": ["fig:grn-pour-three"], "sha256": "0ad510692af0c67838e775ff11c7398980a30fec490d20cdc89331d2aeaafc68", "kind": "drawing", "alt": "Three pictures. In each one the hand of the grandfather tips a clear jug over a tray. Water runs out and lies flat on the tray. Sand runs out and makes a heap. Sugar runs out and makes a heap."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-pour-three", "source": "figs/S1/s1-09-pour-three.py", "function": "pour_three", "labels": ["fig:grn-pour-three"], "sha256": "5d3ab22d78bc45c1e1a0e2201e382ccca53f09091afb0a373641f06a12175932", "kind": "drawing", "alt": "Three pictures. In each one the hand of the grandfather tips a clear jug over a tray. Water runs out and lies flat on the tray. Sand runs out and makes a heap. Sugar runs out and makes a heap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

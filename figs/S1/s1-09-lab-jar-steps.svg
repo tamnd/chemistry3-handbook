@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.74pt" height="249.92pt" viewBox="0 0 373.74 249.92">
 <!-- figure s1-09-lab-jar-steps from figs/S1/s1-09-lab-jar-steps.py, function lab_jar_steps; fig:grn-lab-jar-steps -->
-<metadata id="m3-figure">{"name": "s1-09-lab-jar-steps", "source": "figs/S1/s1-09-lab-jar-steps.py", "function": "lab_jar_steps", "labels": ["fig:grn-lab-jar-steps"], "sha256": "81bdfb2135105a57b98b35d297b444bdead6c62e0b6c83dce8ddfaaabae48cef", "kind": "apparatus", "alt": "Six numbered pictures. One: three closed jars with water, salt and sand stand on a table, and the grandfather stands beside it. Two: two hands tilt the jar of sand a little. Three: a hand draws the top of the sand on paper. Four: the jar stands upright again, and the top of the sand has a slope. Five: a hand lens over a few grains on dark paper. Six: a hand draws a grain in a ring."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-lab-jar-steps", "source": "figs/S1/s1-09-lab-jar-steps.py", "function": "lab_jar_steps", "labels": ["fig:grn-lab-jar-steps"], "sha256": "d0ff59af8bfa17246e85434df70ce20892cf05edc00acc079efdd77b93370447", "kind": "apparatus", "alt": "Six numbered pictures. One: three closed jars with water, salt and sand stand on a table, and the grandfather stands beside it. Two: two hands tilt the jar of sand a little. Three: a hand draws the top of the sand on paper. Four: the jar stands upright again, and the top of the sand has a slope. Five: a hand lens over a few grains on dark paper. Six: a hand draws a grain in a ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

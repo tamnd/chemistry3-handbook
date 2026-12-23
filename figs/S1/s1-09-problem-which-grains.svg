@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s1-09-problem-which-grains from figs/S1/s1-09-problem-which-grains.py, function problem_which_grains; fig:grn-problem-which-grains -->
-<metadata id="m3-figure">{"name": "s1-09-problem-which-grains", "source": "figs/S1/s1-09-problem-which-grains.py", "function": "problem_which_grains", "labels": ["fig:grn-problem-which-grains"], "sha256": "1b0897d8952e9e0d6d44852b0d7e18894ed4967ac251e82bb8c897a2b8e1dc75", "kind": "drawing", "alt": "Two hand lenses with the numbers 1 and 2. In lens 1 lie small round stones in brown, yellow and grey. In lens 2 lie small white boxes."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-problem-which-grains", "source": "figs/S1/s1-09-problem-which-grains.py", "function": "problem_which_grains", "labels": ["fig:grn-problem-which-grains"], "sha256": "e5e23296ec50dd0bfd458481372675117f14f03b78b990b317ea05951d0e42b5", "kind": "drawing", "alt": "Two hand lenses with the numbers 1 and 2. In lens 1 lie small round stones in brown, yellow and grey. In lens 2 lie small white boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

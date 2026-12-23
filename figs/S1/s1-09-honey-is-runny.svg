@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s1-09-honey-is-runny from figs/S1/s1-09-honey-is-runny.py, function honey_is_runny; fig:grn-honey-is-runny -->
-<metadata id="m3-figure">{"name": "s1-09-honey-is-runny", "source": "figs/S1/s1-09-honey-is-runny.py", "function": "honey_is_runny", "labels": ["fig:grn-honey-is-runny"], "sha256": "ee406348cf315a492c098ca1a93a277db611948521670808aefeec24e35596a2", "kind": "drawing", "alt": "Three pictures of a plate. One: the grandfather lets honey run from a spoon, and the honey stands in a small heap. Two: the heap is lower and wider. Three: the honey lies flat on the plate."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-honey-is-runny", "source": "figs/S1/s1-09-honey-is-runny.py", "function": "honey_is_runny", "labels": ["fig:grn-honey-is-runny"], "sha256": "727be0a2f6370474aea4cb7bbe1e0122cd988952907f63d2aa54825c470fb6d5", "kind": "drawing", "alt": "Three pictures of a plate. One: the grandfather lets honey run from a spoon, and the honey stands in a small heap. Two: the heap is lower and wider. Three: the honey lies flat on the plate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

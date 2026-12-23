@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure s1-09-lump-grains-powder from figs/S1/s1-09-lump-grains-powder.py, function lump_grains_powder; fig:grn-lump-grains-powder -->
-<metadata id="m3-figure">{"name": "s1-09-lump-grains-powder", "source": "figs/S1/s1-09-lump-grains-powder.py", "function": "lump_grains_powder", "labels": ["fig:grn-lump-grains-powder"], "sha256": "4e0685de67ea685e96c1602ff5e03839a29bc7d6273ffafe647aecedba8e0d11", "kind": "drawing", "alt": "Three cards in a row. On the first card one big lump of sugar. On the second card a heap of sugar grains, and one can see each grain. On the third card a heap of sugar powder, white and smooth, in which no grain is to be seen."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-lump-grains-powder", "source": "figs/S1/s1-09-lump-grains-powder.py", "function": "lump_grains_powder", "labels": ["fig:grn-lump-grains-powder"], "sha256": "c52bc309308108d0f3ed69084fbbbed17e2b04d3e593b5ec8f5e9ced71387cb5", "kind": "drawing", "alt": "Three cards in a row. On the first card one big lump of sugar. On the second card a heap of sugar grains, and one can see each grain. On the third card a heap of sugar powder, white and smooth, in which no grain is to be seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure s1-09-what-a-lens-does from figs/S1/s1-09-what-a-lens-does.py, function what_a_lens_does; fig:grn-what-a-lens-does -->
-<metadata id="m3-figure">{"name": "s1-09-what-a-lens-does", "source": "figs/S1/s1-09-what-a-lens-does.py", "function": "what_a_lens_does", "labels": ["fig:grn-what-a-lens-does"], "sha256": "0308485aef33e76d3a6552136040a35646f13c42810dc035ca221f82c9210220", "kind": "drawing", "alt": "Mai holds a hand lens over an open picture book on a table. On the page stand three small flowers. The flower in the lens looks big. The grandfather stands beside her."}</metadata>
+<metadata id="m3-figure">{"name": "s1-09-what-a-lens-does", "source": "figs/S1/s1-09-what-a-lens-does.py", "function": "what_a_lens_does", "labels": ["fig:grn-what-a-lens-does"], "sha256": "b9b3a5db831fe1cb13a038e42d52401d177f581c458806623c0de0453d455fa3", "kind": "drawing", "alt": "Mai holds a hand lens over an open picture book on a table. On the page stand three small flowers. The flower in the lens looks big. The grandfather stands beside her."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 309 58 L 368.21 58 L 368.21 115 L 309 115 Z M 309 58 "/>
