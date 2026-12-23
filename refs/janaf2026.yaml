@@ -1,0 +1,12 @@
+key: janaf2026
+type: web
+authors: [M. W. Chase, NIST]
+title: "NIST-JANAF Thermochemical Tables"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://janaf.nist.gov/
+accessed: 2026-12-23
+open: true
+note: Tables of heats, entropies and Gibbs energies from 0 K up to high temperatures, one page for each substance. The table for crystal and liquid shows the melting temperature. The year is the year of reading.
+uses:
+  I1/02: The melting temperatures of eleven halides of lithium, sodium and potassium.

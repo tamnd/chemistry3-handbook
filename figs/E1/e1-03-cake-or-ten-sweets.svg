@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.18pt" height="219.67pt" viewBox="0 0 373.18 219.67">
 <!-- figure e1-03-cake-or-ten-sweets from figs/E1/e1-03-cake-or-ten-sweets.py, function ten; fig:tee-ten -->
-<metadata id="m3-figure">{"name": "e1-03-cake-or-ten-sweets", "source": "figs/E1/e1-03-cake-or-ten-sweets.py", "function": "ten", "labels": ["fig:tee-ten"], "sha256": "278c815db8c50be7ca7f3ad525983c377fbb798b68ab21580a40cc15b3709cfb", "kind": "graph", "alt": "Two curves of pH against time for three hours. With ten sweets at once there is one fall below 5.5, eight minutes long. With one sweet each quarter of an hour there are ten falls, together 82 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-cake-or-ten-sweets", "source": "figs/E1/e1-03-cake-or-ten-sweets.py", "function": "ten", "labels": ["fig:tee-ten"], "sha256": "a02ec6e07d96882ec51702da4ee483dbc5714ce97a589f4b7d54ae87ae75a7c1", "kind": "graph", "alt": "Two curves of pH against time for three hours. With ten sweets at once there is one fall below 5.5, eight minutes long. With one sweet each quarter of an hour there are ten falls, together 82 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

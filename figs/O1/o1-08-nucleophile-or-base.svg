@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o1-08-nucleophile-or-base from figs/O1/o1-08-nucleophile-or-base.py, function both_jobs; fig:sub-nucleophile-or-base -->
-<metadata id="m3-figure">{"name": "o1-08-nucleophile-or-base", "source": "figs/O1/o1-08-nucleophile-or-base.py", "function": "both_jobs", "labels": ["fig:sub-nucleophile-or-base"], "sha256": "72258511bcb6791273442f08a3baad93dbb222c1cb4982ac0e6b480d5d4874c3", "kind": "drawing", "alt": "Two lines. Above, a pair of the hydroxide ion goes to the hydrogen atom of hydrogen chloride, and the pair of the bond goes to chlorine; this gives water and chloride, and hydroxide is a base. Below, the same pair goes to the carbon atom of chloromethane, and the pair of the bond goes to chlorine; this gives methanol and chloride, and hydroxide is a nucleophile."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-nucleophile-or-base", "source": "figs/O1/o1-08-nucleophile-or-base.py", "function": "both_jobs", "labels": ["fig:sub-nucleophile-or-base"], "sha256": "28d867de738961a2ec4d2f9675b3d0b8fc93329295afdf63cbb6175e30cdc36a", "kind": "drawing", "alt": "Two lines. Above, a pair of the hydroxide ion goes to the hydrogen atom of hydrogen chloride, and the pair of the bond goes to chlorine; this gives water and chloride, and hydroxide is a base. Below, the same pair goes to the carbon atom of chloromethane, and the pair of the bond goes to chlorine; this gives methanol and chloride, and hydroxide is a nucleophile."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.52pt" height="194.5pt" viewBox="0 0 328.52 194.5">
 <!-- figure o1-06-forms-double from figs/O1/o1-06-forms-double.py, function doubles; fig:mir-doubles -->
-<metadata id="m3-figure">{"name": "o1-06-forms-double", "source": "figs/O1/o1-06-forms-double.py", "function": "doubles", "labels": ["fig:mir-doubles"], "sha256": "6cfff837299b3f19493ae737b60ab8d941ea5ff1dd341b3a7e0abb99ed6e7c85", "kind": "graph", "alt": "Points on a straight line, with a scale at the left on which each step is a factor of two. One centre has 2 forms, menthol with three centres 8, the open form of glucose with four 16, cholesterol with eight 256, and table sugar with nine 512."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-forms-double", "source": "figs/O1/o1-06-forms-double.py", "function": "doubles", "labels": ["fig:mir-doubles"], "sha256": "b9594e97c7cb622181c5c659c256da4ff4a078b2164e9e04998318ef75454780", "kind": "graph", "alt": "Points on a straight line, with a scale at the left on which each step is a factor of two. One centre has 2 forms, menthol with three centres 8, the open form of glucose with four 16, cholesterol with eight 256, and table sugar with nine 512."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.2pt" height="94.5pt" viewBox="0 0 338.2 94.5">
 <!-- figure o1-12-check-which-kind-of-step from figs/O1/o1-12-check-which-kind-of-step.py, function check_which_kind; fig:rad-check-kind -->
-<metadata id="m3-figure">{"name": "o1-12-check-which-kind-of-step", "source": "figs/O1/o1-12-check-which-kind-of-step.py", "function": "check_which_kind", "labels": ["fig:rad-check-kind"], "sha256": "c0c5c0188eb262fa923d92f196e7a8e25a8fd3bf603b3bd7ea33b83de5af4f8b", "kind": "drawing", "alt": "Six steps with letters. A: Br2 gives two bromine atoms. B: an ethyl radical and Br2 give bromoethane and a bromine atom. C: two ethyl radicals give butane. D: a bromine atom and ethane give HBr and an ethyl radical. E: an ethyl radical and a bromine atom give bromoethane. F: an ethyl radical and HBr give ethane and a bromine atom."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-check-which-kind-of-step", "source": "figs/O1/o1-12-check-which-kind-of-step.py", "function": "check_which_kind", "labels": ["fig:rad-check-kind"], "sha256": "03abafb4ff641060db17991dc25e55d4604e4b7b643f928e9f249f3965bb990c", "kind": "drawing", "alt": "Six steps with letters. A: Br2 gives two bromine atoms. B: an ethyl radical and Br2 give bromoethane and a bromine atom. C: two ethyl radicals give butane. D: a bromine atom and ethane give HBr and an ethyl radical. E: an ethyl radical and a bromine atom give bromoethane. F: an ethyl radical and HBr give ethane and a bromine atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
