@@ -56,7 +56,7 @@ So there are two reasons. One comes before the electron and one comes after it.
 <!-- chb:allow W006 the wrong idea in the words of the people who hold it -->
 *"Fluorine reacts so strongly because it wants an electron most."* We found no study that counts how many learners say this one sentence. But explaining by wanting and needing is well known from studies of learners [@taber1998; @tan2009].
 
-Look at the step of the electron in the table. In it chlorine is ahead of fluorine by 20 kJ/mol, and bromine is nearly level with it. An atom also has no wishes. What you can measure are prices, and in the bill of fluorine two other lines are special: it is cheap to get single atoms, and it pays much when small ions come together (@ex:hal-who-pays).
+Look at the step of the electron in the table. In it chlorine is ahead of fluorine by 20 kJ/mol, and bromine is nearly level with it. An atom also has no wishes. What you can measure are prices, and in the bill of fluorine two other lines are special: it is cheap to get single atoms, and it pays much when small ions come together (@ex:hal-who-pays, @sec:hal-climb).
 :::
 
 ::: figure fig:hal-misconception-wants-most {fig=i1-11-misconception-wants-most width=0.95}

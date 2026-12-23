@@ -10,14 +10,14 @@ A lab needs a question, numbers and a way to be wrong. It does not need a haloge
 
 You need a pencil and a calculator, and about forty minutes. All numbers are in kJ/mol at 25 °C, for one mole of formula units. They are rounded to one decimal, so your last digit may differ by one or two.
 
-**The halogens,** the same for each partner:
+*The halogens,* the same for each partner:
 
 | | F | Cl |
 | --- | --: | --: |
 | the element, to single atoms X | +79.0 | +121.7 |
 | an electron to X | −334.4 | −354.8 |
 
-**Five metals** and what they cost as ions in the gas, with the heats of formation of ten salts:
+*Five metals* and what they cost as ions in the gas, with the heats of formation of ten salts:
 
 | Metal | to $\ce{M+}$ | heat of MF | heat of MCl | last step, F | last step, Cl |
 | --- | --: | --: | --: | --: | --: |
