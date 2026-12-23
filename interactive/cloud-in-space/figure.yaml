@@ -1,0 +1,60 @@
+# A1, chapter 6. One moment round a plus ion in 0.1 mol/L of salt with single charges: 31 minus ions and 30 plus ions in a ball of 4.95 nm.
+# The places were drawn once by figs/A1/a1-06-cloud-in-space.py with the chances exp(-+0.715/r exp(-r/0.961)), r in nm, and do not change.
+# Simulated. By hand: count the ions of the list with x^2 + y^2 + z^2 <= r^2.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+  - key: ball
+    label: {en: "Radius of the inner ball, nm", vi: "Bán kính hình cầu trong, nm"}
+    min: 0.5
+    max: 5
+    step: 0.1
+    start: 2
+readout:
+  - key: minus
+    label: {en: "Minus ions inside", vi: "Số ion âm bên trong"}
+    unit: ""
+    digits: 0
+  - key: plus
+    label: {en: "Plus ions inside", vi: "Số ion dương bên trong"}
+    unit: ""
+    digits: 0
+  - key: charge
+    label: {en: "Charge of the ball with the ion in the middle", vi: "Điện tích của hình cầu, kể cả ion ở giữa"}
+    unit: ""
+    digits: 0
+say:
+  empty:
+    en: "Only the ion in the middle is in this ball. In 0.1 mol/L there is much room."
+    vi: "Trong hình cầu này chỉ có ion ở giữa. Ở 0,1 mol/L còn rất nhiều chỗ trống."
+  less:
+    en: "In this moment the ions inside do not yet balance the one in the middle."
+    vi: "Ở khoảnh khắc này, các ion bên trong chưa cân bằng được ion ở giữa."
+  even:
+    en: "In this moment the ball has no charge in all. Make it a little larger, and that can change."
+    vi: "Ở khoảnh khắc này, hình cầu không mang điện. Làm nó to hơn một chút, điều đó có thể thay đổi."
+  over:
+    en: "In this moment there are more minus ions than the middle needs. Only the mean of many moments is smooth."
+    vi: "Ở khoảnh khắc này, ion âm nhiều hơn mức ion ở giữa cần. Chỉ trung bình của nhiều khoảnh khắc mới trơn tru."
+checks:
+  - in: {turn: 20, tilt: 15, ball: 1}
+    out: {minus: 0, plus: 0, charge: 1, say: empty}
+  - in: {turn: 20, tilt: 15, ball: 2}
+    out: {minus: 3, plus: 2, charge: 0, say: even}
+  - in: {turn: 110, tilt: 15, ball: 3}
+    out: {minus: 6, plus: 4, charge: -1, say: over}
+  - in: {turn: 0, tilt: 90, ball: 4}
+    out: {minus: 19, plus: 16, charge: -2, say: over}
+  - in: {turn: -45, tilt: 0, ball: 5}
+    out: {minus: 31, plus: 30, charge: 0, say: even}

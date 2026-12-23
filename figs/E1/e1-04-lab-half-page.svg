@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e1-04-lab-half-page from figs/E1/e1-04-lab-half-page.py, function lab; fig:sun-lab-page -->
-<metadata id="m3-figure">{"name": "e1-04-lab-half-page", "source": "figs/E1/e1-04-lab-half-page.py", "function": "lab", "labels": ["fig:sun-lab-page"], "sha256": "08c2d2cc31a05bfeb52535d8fc59599f038d548a6b9852d18714af02b74f5809", "kind": "drawing", "alt": "A page for the data lab. On the left a table with the columns text, people, number on the label and amounts, with the line for Faurschou 2007 filled in and four lines to fill in. On the right empty axes: the number of the film from 0 to 30 against 0 to 2 milligrams on a square centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-lab-half-page", "source": "figs/E1/e1-04-lab-half-page.py", "function": "lab", "labels": ["fig:sun-lab-page"], "sha256": "5cf3a17c97150712d0026c4b20e39e6ffabb7d500a9f6c672fb34ee3034bf47e", "kind": "drawing", "alt": "A page for the data lab. On the left a table with the columns text, people, number on the label and amounts, with the line for Faurschou 2007 filled in and four lines to fill in. On the right empty axes: the number of the film from 0 to 30 against 0 to 2 milligrams on a square centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

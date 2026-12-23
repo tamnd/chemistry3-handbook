@@ -14,7 +14,7 @@ How do you calculate with a speed that changes all the time? Cut the day into pi
 
 Two pieces first. In half a day the share is half of 18.13 %, which is 9.065 %. What stays is $1 - 0.09065 = 0.90935$ of the atoms. The second half of the day begins with fewer atoms, and it leaves the same share of them:
 
-$$ 0.90935 \times 0.90935 = 0.8269. $$
+$$ \qty{0.90935}{} \times \qty{0.90935}{} = \qty{0.8269}{}. $$
 
 So 827 atoms are left. With one single piece there were 819. Go on, with four pieces, with 24 hours, with a thousand:
 
@@ -62,7 +62,7 @@ A power such as $\mathrm{e}^{3\,\mathrm{d}}$ has no meaning, so in $kt$ the unit
 
 But why such an odd number as a base? You could write the same decay with 10 or with 2. Look at the start of the curves in @fig:lgs-slope-one. Each of them goes through 1 at $x = 0$, since any number to the power 0 is 1. How steep are they there? Take a small step, $x = 0.01$:
 
-$$ 2^{0.01} = 1.0070, \qquad \mathrm{e}^{0.01} = 1.0101, \qquad 3^{0.01} = 1.0110. $$
+$$ 2^{\qty{0.01}{}} = \qty{1.0070}{}, \qquad \mathrm{e}^{\qty{0.01}{}} = \qty{1.0101}{}, \qquad 3^{\qty{0.01}{}} = \qty{1.0110}{}. $$
 
 With the base 2 the curve has risen by 0.0070 in a step of 0.01, so its slope is about 0.70. With the base 3 the slope is about 1.10. With $\mathrm{e}$ it is 1, and the small rest goes away when the step gets smaller.
 
@@ -91,13 +91,13 @@ You also have to buy no second ruler. The two kinds of logarithm are the same ru
 
 ::: derivation der:lgs-change-of-base (From one logarithm to the other) {lean="none: the library Mathlib has this rule"}
 How long is one step of ten, measured in steps of $\mathrm{e}$? This is the question "$\mathrm{e}$ to which power is 10?", and a calculator gives
-$$ \ln 10 = 2.302585. $$
+$$ \ln 10 = \qty{2.302585}{}. $$
 
 Take any positive number $x$ and call its decimal logarithm $y$. Then $x = 10^y$. Take $\ln$ of both sides, and use the rule for a power, @eq:lgs-power:
 $$ \ln x = \ln 10^y = y \ln 10. $$
 
 Put $\log_{10} x$ back in the place of $y$:
-$$ \ln x = 2.302585\,\log_{10} x. $$ {#eq:lgs-change}
+$$ \ln x = \qty{2.302585}{}\,\log_{10} x. $$ {#eq:lgs-change}
 
 *Test it.* $\ln 100$ must be $2 \times 2.3026 = 4.605$. And $\mathrm{e}^{4.605}$ is 100, as a calculator says.
 :::
@@ -134,7 +134,7 @@ The time is in the exponent. Take $\ln$ of both sides to bring it down. On the l
 $$ -\ln 2 = -k t_{1/2}. $$
 
 So
-$$ t_{1/2} = \frac{\ln 2}{k} = \frac{0.6931}{k}. $$ {#eq:lgs-half-life}
+$$ t_{1/2} = \frac{\ln 2}{k} = \frac{\qty{0.6931}{}}{k}. $$ {#eq:lgs-half-life}
 
 The amount at the start, $N_0$, is not in the result. Much or little, one half is gone after the same time.
 :::
@@ -143,7 +143,7 @@ With this you can check the table of the opening. For radon $k = 0.6931/(\qty{3.
 
 ::: example ex:lgs-radon (How long does radon last?)
 A closed glass bulb holds radon-222. *What share is left after 10 days?* With $k = \qty{0.1813}{1/d}$ the exponent is $kt = 1.813$, and
-$$ \frac{N}{N_0} = \mathrm{e}^{-1.813} = 0.163. $$
+$$ \frac{N}{N_0} = \mathrm{e}^{-\qty{1.813}{}} = \qty{0.163}{}. $$
 So 16.3 % is left. Count half-lives to see if this can be true: 10 days are $10/3.8232 = 2.6$ half-lives. After two of them a quarter is left, and after three an eighth, which is 12.5 %. The answer lies between.
 
 <!-- chb:allow U003 n is a count of half-lives, a pure number -->

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o1-03-amine-and-anilinium from figs/O1/o1-03-amine-and-anilinium.py, function amines; fig:whe-amines -->
-<metadata id="m3-figure">{"name": "o1-03-amine-and-anilinium", "source": "figs/O1/o1-03-amine-and-anilinium.py", "function": "amines", "labels": ["fig:whe-amines"], "sha256": "83aa97013933cb54b07f3572b4ee81bfd46b2df4ac0c45f3eb9690847ba61d52", "kind": "structure", "alt": "Above, two drawings of aniline with a sign with two heads between them. In the second one nitrogen has a double bond to the ring and a plus, and the neighbouring ring atom has a pair and a minus. Below, the anilinium ion with three hydrogens on nitrogen and 4.60, and the methylammonium ion with 10.66."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-amine-and-anilinium", "source": "figs/O1/o1-03-amine-and-anilinium.py", "function": "amines", "labels": ["fig:whe-amines"], "sha256": "11a4b491e85158b2f20d340f9422e9b70f4b0264050e251b1fd5fcb44c80d162", "kind": "structure", "alt": "Above, two drawings of aniline with a sign with two heads between them. In the second one nitrogen has a double bond to the ring and a plus, and the neighbouring ring atom has a pair and a minus. Below, the anilinium ion with three hydrogens on nitrogen and 4.60, and the methylammonium ion with 10.66."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

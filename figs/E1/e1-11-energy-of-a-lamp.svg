@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e1-11-energy-of-a-lamp from figs/E1/e1-11-energy-of-a-lamp.py, function energy; fig:led-energy-of-a-lamp -->
-<metadata id="m3-figure">{"name": "e1-11-energy-of-a-lamp", "source": "figs/E1/e1-11-energy-of-a-lamp.py", "function": "energy", "labels": ["fig:led-energy-of-a-lamp"], "sha256": "8c9c60a87c031ddb47a99e2d2e4928fa64d8898555f04e0c4a37bff18296b4d5", "kind": "graph", "alt": "Two squares of one hundred small boxes. For the bulb 4 boxes are yellow for light and 96 are grey for warmth. For the white LED 50 boxes are yellow with a dot, and the rest are grey."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-energy-of-a-lamp", "source": "figs/E1/e1-11-energy-of-a-lamp.py", "function": "energy", "labels": ["fig:led-energy-of-a-lamp"], "sha256": "bbf9376392a1e61ad8c62749bfe22a3ac1f8a0971fc4003bb43b1b919fb4309e", "kind": "graph", "alt": "Two squares of one hundred small boxes. For the bulb 4 boxes are yellow for light and 96 are grey for warmth. For the white LED 50 boxes are yellow with a dot, and the rest are grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

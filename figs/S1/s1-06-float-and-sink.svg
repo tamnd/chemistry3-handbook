@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s1-06-float-and-sink from figs/S1/s1-06-float-and-sink.py, function float_and_sink; fig:flo-float-and-sink -->
-<metadata id="m3-figure">{"name": "s1-06-float-and-sink", "source": "figs/S1/s1-06-float-and-sink.py", "function": "float_and_sink", "labels": ["fig:flo-float-and-sink"], "sha256": "1d81dc29e66ac19f756fec1b4f2ffcac541e38ac1a7e9fdcb2c1b45f50c99bca", "kind": "drawing", "alt": "Two clear tubs with water. In the first one an apple lies at the top of the water, and the word under it is floats. In the second one a stone lies on the bottom, and the word under it is sinks."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-float-and-sink", "source": "figs/S1/s1-06-float-and-sink.py", "function": "float_and_sink", "labels": ["fig:flo-float-and-sink"], "sha256": "8519794faf8b90c34715935468b78d44030b1636ececa32f420960df87550cda", "kind": "drawing", "alt": "Two clear tubs with water. In the first one an apple lies at the top of the water, and the word under it is floats. In the second one a stone lies on the bottom, and the word under it is sinks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

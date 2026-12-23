@@ -1,0 +1,64 @@
+# A1, chapter 3. The mass of 5.00 g of four white powders after some days in the open, against the humidity of the room. The limits of 69, 75 and
+# 85 percent and the end at 2.17 g come from the text. The two speeds are invented: washing soda loses 0.00992 g a day for each percent below 69,
+# and salt and sugar gain 0.012 g a day for each percent above their limits. The still picture is figs/A1/a1-03-weather-slider.py.
+inputs:
+  - key: humidity
+    label: {en: "Humidity of the room", vi: "Độ ẩm của phòng"}
+    unit: "%"
+    min: 20
+    max: 95
+    step: 1
+    start: 45
+  - key: days
+    label: {en: "Days in the open", vi: "Số ngày để hở"}
+    unit: ""
+    min: 0
+    max: 14
+    step: 1
+    start: 7
+readout:
+  - key: soda
+    label: {en: "Washing soda", vi: "Soda giặt"}
+    unit: "g"
+    digits: 2
+  - key: salt
+    label: {en: "Table salt", vi: "Muối ăn"}
+    unit: "g"
+    digits: 2
+  - key: sugar
+    label: {en: "Sugar", vi: "Đường"}
+    unit: "g"
+    digits: 2
+say:
+  first:
+    en: "The first day. All four have 5.00 g."
+    vi: "Ngày đầu tiên. Cả bốn chất đều có 5,00 g."
+  gives:
+    en: "Below 69 percent washing soda gives its water to the air. The other three stay."
+    vi: "Dưới 69 phần trăm, soda giặt nhường nước cho không khí. Ba chất kia không đổi."
+  ready:
+    en: "Washing soda has lost nine of its ten waters. In this air it loses no more."
+    vi: "Soda giặt đã mất chín trong mười phân tử nước. Trong không khí này nó không mất thêm nữa."
+  calm:
+    en: "Between 69 and 75 percent all four powders hold still."
+    vi: "Từ 69 đến 75 phần trăm, cả bốn chất bột đều không đổi."
+  one:
+    en: "Above 75 percent table salt drinks. Sugar still waits."
+    vi: "Trên 75 phần trăm, muối ăn hút nước. Đường thì chưa."
+  two:
+    en: "Above 85 percent table salt and sugar both drink."
+    vi: "Trên 85 phần trăm, cả muối ăn và đường đều hút nước."
+# By hand: 5 - 0.00992 * 7 * 24 = 3.33344; 5 * 124.005 / 286.14 = 2.16686; 5 + 0.012 * 7 * 15 = 6.26 and 5 + 0.012 * 7 * 5 = 5.42.
+checks:
+  - in: {humidity: 45, days: 7}
+    out: {soda: 3.33344, salt: 5, sugar: 5, say: gives}
+  - in: {humidity: 20, days: 14}
+    out: {soda: 2.1668588802684, salt: 5, sugar: 5, say: ready}
+  - in: {humidity: 72, days: 7}
+    out: {soda: 5, salt: 5, sugar: 5, say: calm}
+  - in: {humidity: 80, days: 10}
+    out: {soda: 5, salt: 5.6, sugar: 5, say: one}
+  - in: {humidity: 90, days: 7}
+    out: {soda: 5, salt: 6.26, sugar: 5.42, say: two}
+  - in: {humidity: 30, days: 0}
+    out: {soda: 5, salt: 5, sugar: 5, say: first}

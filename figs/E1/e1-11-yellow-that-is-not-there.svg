@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.2pt" height="190.59pt" viewBox="0 0 369.2 190.59">
 <!-- figure e1-11-yellow-that-is-not-there from figs/E1/e1-11-yellow-that-is-not-there.py, function yellow; fig:led-yellow-that-is-not-there -->
-<metadata id="m3-figure">{"name": "e1-11-yellow-that-is-not-there", "source": "figs/E1/e1-11-yellow-that-is-not-there.py", "function": "yellow", "labels": ["fig:led-yellow-that-is-not-there"], "sha256": "64f13b5b0a2eeb7ce61441d670045987536dcfdb5641f6b1053cbcf5002653e3", "kind": "drawing", "alt": "Two rows. Above: one yellow wave goes into an eye. Below: a red wave and a green wave go into an eye. In both rows the bars for the three kinds of cones are the same, long high, middle nearly as high, short almost nothing, and the result is the word yellow."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-yellow-that-is-not-there", "source": "figs/E1/e1-11-yellow-that-is-not-there.py", "function": "yellow", "labels": ["fig:led-yellow-that-is-not-there"], "sha256": "ed537a5e5de15484c09e63def43704f83a7af11af22cb87d2b79760e2d38aaca", "kind": "drawing", "alt": "Two rows. Above: one yellow wave goes into an eye. Below: a red wave and a green wave go into an eye. In both rows the bars for the three kinds of cones are the same, long high, middle nearly as high, short almost nothing, and the result is the word yellow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

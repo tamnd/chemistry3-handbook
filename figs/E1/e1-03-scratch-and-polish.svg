@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure e1-03-scratch-and-polish from figs/E1/e1-03-scratch-and-polish.py, function scratch; fig:tee-scratch -->
-<metadata id="m3-figure">{"name": "e1-03-scratch-and-polish", "source": "figs/E1/e1-03-scratch-and-polish.py", "function": "scratch", "labels": ["fig:tee-scratch"], "sha256": "6a757b7a28df8c859ab870eef86a32e12afc1f9ec6642eb1215333004155afc8", "kind": "drawing", "alt": "Left, a round grain under the tip of a bristle pushes a green film in front of it, and the tooth behind it is clean. Right, a grain with corners has cut a groove into the tooth behind it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-scratch-and-polish", "source": "figs/E1/e1-03-scratch-and-polish.py", "function": "scratch", "labels": ["fig:tee-scratch"], "sha256": "5f5eccae61838c49924a5074b691cefdef69ab3640d0c6a4fc632954601960da", "kind": "drawing", "alt": "Left, a round grain under the tip of a bristle pushes a green film in front of it, and the tooth behind it is clean. Right, a grain with corners has cut a groove into the tooth behind it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

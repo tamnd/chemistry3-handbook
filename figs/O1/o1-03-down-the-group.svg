@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure o1-03-down-the-group from figs/O1/o1-03-down-the-group.py, function down; fig:whe-down -->
-<metadata id="m3-figure">{"name": "o1-03-down-the-group", "source": "figs/O1/o1-03-down-the-group.py", "function": "down", "labels": ["fig:whe-down"], "sha256": "b2f49aa2b8793f83dd29e0b1d60ed0601b560d4c9fc16da8a98b6b8a4db2e148", "kind": "graph", "alt": "Three lines on a pKa scale from -8 to 17. Ethanol 15.9 and ethanethiol 10.6, phenol 10.0 and benzenethiol 6.6, hydrogen fluoride 3.2 and hydrogen chloride -7. Each arrow goes from the acid with oxygen or fluorine to the left, to the acid with sulfur or chlorine."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-down-the-group", "source": "figs/O1/o1-03-down-the-group.py", "function": "down", "labels": ["fig:whe-down"], "sha256": "14fe1bf622fdea3cf0a25455a69297d1bc7984d39bae5bc7e0574ac910933e46", "kind": "graph", "alt": "Three lines on a pKa scale from -8 to 17. Ethanol 15.9 and ethanethiol 10.6, phenol 10.0 and benzenethiol 6.6, hydrogen fluoride 3.2 and hydrogen chloride -7. Each arrow goes from the acid with oxygen or fluorine to the left, to the acid with sulfur or chlorine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

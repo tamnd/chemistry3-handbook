@@ -1,0 +1,3 @@
+"$(0.30, 2)$": "$(0.30;\\ 2)$"
+"$(2, 0.30)$": "$(2;\\ 0.30)$"
+"The curve of ten to the power x rises steeply through (0, 1) and (0.30, 2). The curve of the logarithm of x is its mirror image in the diagonal and goes through (1, 0) and (2, 0.30). A dashed line joins each pair of points across the diagonal.": "Đường cong mười mũ x đi lên dốc qua (0; 1) và (0,30; 2). Đường cong logarit của x là ảnh gương của nó qua đường chéo, và đi qua (1; 0) và (2; 0,30). Một đường nét đứt nối mỗi cặp điểm qua đường chéo."

@@ -8,3 +8,5 @@ year: 2016
 doi: 10.6028/NIST.IR.8154
 open: true
 note: The report of a trial in which NIST sent the same tablets and the same cat food to many laboratories. F3 uses its section on iodine, pages 6 to 9. The data set nist-iodine-2016 is typed from Table 2.
+uses:
+  A1/02: The iodine that eleven laboratories found in the tablets and in the cat food (Table 2), the water in the cat food (page 6), and the warning about hydrogen iodide (page 7).

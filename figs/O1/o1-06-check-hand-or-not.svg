@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o1-06-check-hand-or-not from figs/O1/o1-06-check-hand-or-not.py, function eight; fig:mir-check-hand -->
-<metadata id="m3-figure">{"name": "o1-06-check-hand-or-not", "source": "figs/O1/o1-06-check-hand-or-not.py", "function": "eight", "labels": ["fig:mir-check-hand"], "sha256": "c2d1aeeca3a76c0f22800799c4486758162cedf84e49ff7d10e7d738f7ad1421", "kind": "structure", "alt": "Eight skeletons with the letters A to H: A butan-2-ol, B 3-methylpentane, C 3-methylhexane, D cyclohexanol, E 2-methylbutan-1-ol, F 4-chloro-2-methylphenol, G malic acid and H 2-methylbut-2-ene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-check-hand-or-not", "source": "figs/O1/o1-06-check-hand-or-not.py", "function": "eight", "labels": ["fig:mir-check-hand"], "sha256": "fd302f48f7845dca5d67d149494d5f23a1a5a44df31772b71ac8fa9e4ac69f67", "kind": "structure", "alt": "Eight skeletons with the letters A to H: A butan-2-ol, B 3-methylpentane, C 3-methylhexane, D cyclohexanol, E 2-methylbutan-1-ol, F 4-chloro-2-methylphenol, G malic acid and H 2-methylbut-2-ene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

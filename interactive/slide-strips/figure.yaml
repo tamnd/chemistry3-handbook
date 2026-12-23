@@ -2,20 +2,20 @@
 # second one picks a number on it. Above that number stands the product. The still picture is figs/F1/f1-02-slide-rule.py.
 inputs:
   - key: s
-    label: {en: "Move the lower strip by (cm)", vi: "Dịch thước dưới (cm)"}
+    label: {en: "Move the lower strip by (cm)", vi: "Đẩy dải dưới đi (cm)"}
     min: 0
     max: 10
     step: 0.05
     start: 3
   - key: m
-    label: {en: "Number on the lower strip", vi: "Số trên thước dưới"}
+    label: {en: "Number on the lower strip", vi: "Số trên dải dưới"}
     min: 1
     max: 10
     step: 0.1
     start: 3
 readout:
   - key: factor
-    label: {en: "The 1 of the lower strip stands below", vi: "Số 1 của thước dưới nằm dưới số"}
+    label: {en: "The 1 of the lower strip stands below", vi: "Số 1 của dải dưới nằm dưới số"}
     unit: ""
     digits: 2
   - key: product
@@ -23,19 +23,19 @@ readout:
     unit: ""
     digits: 2
   - key: lengths
-    label: {en: "The two lengths together", vi: "Tổng hai độ dài"}
+    label: {en: "The two lengths together", vi: "Hai độ dài cộng lại"}
     unit: "cm"
     digits: 2
 say:
   same:
     en: "The strips lie side by side, and each number stands below itself. This is times 1."
-    vi: "Hai thước nằm sát nhau, mỗi số nằm dưới chính nó. Đây là phép nhân với 1."
+    vi: "Hai dải giấy nằm khít nhau, và mỗi số nằm dưới chính nó. Đây là phép nhân với 1."
   reads:
     en: "The strips add two lengths. The number above your mark is the product of the two numbers below it and at the 1."
-    vi: "Hai thước cộng hai độ dài. Số phía trên dấu của bạn là tích của hai số."
+    vi: "Hai dải giấy cộng hai độ dài. Số nằm trên vạch của bạn là tích của số bạn chọn với số nằm trên số 1 của dải dưới."
   past:
     en: "The product is more than 10, so the upper strip has ended. A second strip behind it would go from 10 to 100, with the same marks."
-    vi: "Tích lớn hơn 10 nên thước trên đã hết. Một thước thứ hai nối vào sẽ đi từ 10 đến 100, với cùng các dấu."
+    vi: "Tích lớn hơn 10, nên dải trên đã hết. Một dải thứ hai nối vào sau nó sẽ đi từ 10 đến 100, với các vạch y như vậy."
 checks:
   - in: {s: 3, m: 3}
     out: {factor: 1.9952623149688795, product: 5.985786944906638, lengths: 7.771212547196624, say: reads}
