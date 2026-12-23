@@ -42,7 +42,12 @@ Look here only after all twelve.
 The same twelve molecules with calculated charges (B3LYP/def2-TZVPD), in one scale of colours. Each molecule is turned so that you see much of it.
 :::
 
-WHATYOUSEE
+Four things are worth a second look.
+
+- **The oxygen is always red, but not equally.** The strongest red of the first row is at propan-2-one (3). In ethanoic acid (4) the oxygen of the double bond is richer than the oxygen of the O-H, and the hydrogen of the O-H is the poorest place of the molecule.
+- **A hydrogen on nitrogen is a pale one.** In methylamine (5) the lone pair of nitrogen is a strong red place, but its two hydrogens are much paler than the hydrogen on the oxygen of ethanol (1).
+- **Molecules without N, O or a halogen are not white.** Propene (7) and ethyne (8) have a pale red field at the double and the triple bond, and the two hydrogens of ethyne are blue.
+- **Bromine is wide and weak.** Bromomethane (6) has a big pale red field, and its blue is at the end with the carbon atom. In 4-bromobutan-1-ol (12) both ends have a colour, and the chain between them has almost none.
 
 What do your letters tell you?
 

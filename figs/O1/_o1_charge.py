@@ -6,7 +6,7 @@ rich in electrons, blue with a plus is poor, and all maps of the volume have one
 
 The charges are given by the program of the figure, by the number of the atom in the solid record (hydrogens too), and
 its caption says where they come from. `charges(name)` and `places(name)` read them from data/O1/charges-o1, where they are
-calculated for 25 molecules:
+calculated for 26 molecules:
 
     chargemap(c, structure("structures/water.yaml"), charges("water"), at=(3, 3), xyz=places("water"))
 The picture is a model: point charges at the nuclei, and a skin at 1.2 times the

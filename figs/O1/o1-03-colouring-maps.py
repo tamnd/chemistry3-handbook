@@ -15,7 +15,7 @@ TWELVE = [("ethanol", "ethanol", molecules.structure("structures/ethanol.yaml"),
           ("propene", "propene", molecules.structure("structures/propene.yaml"), 0, 0),
           ("ethyne", "ethyne", molecules.structure("structures/ethyne.yaml"), 0, 0),
           ("phenol", "phenol", molecules.structure("structures/phenol.yaml"), 0, 0),
-          ("oxirane", "oxirane", molecules.structure("structures/oxirane.yaml"), 0, 0),
+          ("oxirane", "oxirane", molecules.structure("structures/oxirane.yaml"), 0, 90),
           ("trichloroethanoic acid", "trichloroethanoic-acid", molecules.structure("structures/trichloroethanoic-acid.yaml"), 0, 0),
           ("4-bromobutan-1-ol", "4-bromobutan-1-ol", molecules.structure("structures/4-bromobutan-1-ol.yaml"), 0, 0)]
 
