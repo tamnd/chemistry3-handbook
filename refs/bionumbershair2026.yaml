@@ -9,3 +9,4 @@ open: true
 note: 60 to 80 µm, after a review by Wolfram.
 uses:
   S14/11: "The width of a hair, for the row of sizes."
+  S15/01: "The width of a hair, for the line of lengths."
