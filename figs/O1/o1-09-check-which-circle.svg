@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure o1-09-check-which-circle from figs/O1/o1-09-check-which-circle.py, function which; fig:eli-check-circle -->
-<metadata id="m3-figure">{"name": "o1-09-check-which-circle", "source": "figs/O1/o1-09-check-which-circle.py", "function": "which", "labels": ["fig:eli-check-circle"], "sha256": "a04bd9310cb9370f7a998c2bb2f67a505bad9d2eacc41eaebebc85ec808ac712", "kind": "structure", "alt": "Four Newman circles of 2-bromo-3-methylpentane, A to D, each with Br at the top in front. Behind, the hydrogen atom stands at 60 degrees in A, at 180 degrees in B, close behind Br in C, and at 300 degrees in D."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-check-which-circle", "source": "figs/O1/o1-09-check-which-circle.py", "function": "which", "labels": ["fig:eli-check-circle"], "sha256": "db43b202f102fdc3e07d5c21ee20fb31fbddfc8534a7d7a7d3a8e959f5ae3cb7", "kind": "structure", "alt": "Four Newman circles of 2-bromo-3-methylpentane, A to D, each with Br at the top in front. Behind, the hydrogen atom stands at 60 degrees in A, at 180 degrees in B, close behind Br in C, and at 300 degrees in D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

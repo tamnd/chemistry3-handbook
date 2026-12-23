@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="170.72pt" viewBox="0 0 311.12 170.72">
 <!-- figure o1-06-mirror-onto-itself from figs/O1/o1-06-mirror-onto-itself.py, function onto; fig:mir-onto-itself -->
-<metadata id="m3-figure">{"name": "o1-06-mirror-onto-itself", "source": "figs/O1/o1-06-mirror-onto-itself.py", "function": "onto", "labels": ["fig:mir-onto-itself"], "sha256": "af99f0d467fea6f09449eea8d576f4718d5cb0c657aa340696aa900e359c6401", "kind": "molecule-3d", "alt": "Two pairs of models laid on each other. In 2-bromopropane each small ball of the mirror image sits in a large ball of the molecule. In 2-bromobutane the small balls lie beside the large ones."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-mirror-onto-itself", "source": "figs/O1/o1-06-mirror-onto-itself.py", "function": "onto", "labels": ["fig:mir-onto-itself"], "sha256": "5dd423b4f72b9fe9555f9e3a7d0b390a927585b4d660ca6c767e9b967e071939", "kind": "molecule-3d", "alt": "Two pairs of models laid on each other. In 2-bromopropane each small ball of the mirror image sits in a large ball of the molecule. In 2-bromobutane the small balls lie beside the large ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

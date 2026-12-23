@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure f4-09-amine-row from figs/F4/f4-09-amine-row.py, function amine_row; fig:grp-amines -->
-<metadata id="m3-figure">{"name": "f4-09-amine-row", "source": "figs/F4/f4-09-amine-row.py", "function": "amine_row", "labels": ["fig:grp-amines"], "sha256": "f84a953b158a55a88518ae7974d8dc0d65b8d63753528c69dfb01aeeeac24797", "kind": "structure", "alt": "Four molecules with all atoms as letters. Ammonia has three hydrogens at the nitrogen. In methylamine one of them is replaced by a carbon, in dimethylamine two, in trimethylamine three. The systematic names are methanamine, N-methylmethanamine and N,N-dimethylmethanamine."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-amine-row", "source": "figs/F4/f4-09-amine-row.py", "function": "amine_row", "labels": ["fig:grp-amines"], "sha256": "ba21dd0ce822ac937931d37665557562dc4005035ccc10d43f278b064d458759", "kind": "structure", "alt": "Four molecules with all atoms as letters. Ammonia has three hydrogens at the nitrogen. In methylamine one of them is replaced by a carbon, in dimethylamine two, in trimethylamine three. The systematic names are methanamine, N-methylmethanamine and N,N-dimethylmethanamine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

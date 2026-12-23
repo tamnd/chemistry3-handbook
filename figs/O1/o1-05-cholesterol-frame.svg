@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o1-05-cholesterol-frame from figs/O1/o1-05-cholesterol-frame.py, function frame; fig:trn-cholesterol -->
-<metadata id="m3-figure">{"name": "o1-05-cholesterol-frame", "source": "figs/O1/o1-05-cholesterol-frame.py", "function": "frame", "labels": ["fig:trn-cholesterol"], "sha256": "3ab4498bc480417ea5995d6592a3915840b1ba5032ba7bf95d33a30e08e9413e", "kind": "molecule-3d", "alt": "Two views of a model of cholesterol without its hydrogen atoms. From the edge the four rings make a thin plate with two methyl groups on one side. From the face you see three rings of six, one ring of five, an oxygen atom at one end and a chain of eight carbon atoms at the other."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-cholesterol-frame", "source": "figs/O1/o1-05-cholesterol-frame.py", "function": "frame", "labels": ["fig:trn-cholesterol"], "sha256": "6a892a0f8b48ca3b5f59a8bc545d60681d52337f4a23596e89de93bfa32eb155", "kind": "molecule-3d", "alt": "Two views of a model of cholesterol without its hydrogen atoms. From the edge the four rings make a thin plate with two methyl groups on one side. From the face you see three rings of six, one ring of five, an oxygen atom at one end and a chain of eight carbon atoms at the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

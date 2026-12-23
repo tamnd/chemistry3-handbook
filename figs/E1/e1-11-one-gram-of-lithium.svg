@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-11-one-gram-of-lithium from figs/E1/e1-11-one-gram-of-lithium.py, function one_gram; fig:led-one-gram-of-lithium -->
-<metadata id="m3-figure">{"name": "e1-11-one-gram-of-lithium", "source": "figs/E1/e1-11-one-gram-of-lithium.py", "function": "one_gram", "labels": ["fig:led-one-gram-of-lithium"], "sha256": "b571e18d5c40670fee9c0eab99b5bca216cb47159686d39a29b90bdb7b010c8e", "kind": "drawing", "alt": "Three squares whose areas are masses: a small purple one of 1.0 g for the lithium, a dark one of 10.8 g for the carbon and a teal one of 13.6 g for the cobalt oxide."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-one-gram-of-lithium", "source": "figs/E1/e1-11-one-gram-of-lithium.py", "function": "one_gram", "labels": ["fig:led-one-gram-of-lithium"], "sha256": "c606b6bc0eb42d465a24e7daf98039aa567e0f2837bdd7798f329e2c696a0cbf", "kind": "drawing", "alt": "Three squares whose areas are masses: a small purple one of 1.0 g for the lithium, a dark one of 10.8 g for the carbon and a teal one of 13.6 g for the cobalt oxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
