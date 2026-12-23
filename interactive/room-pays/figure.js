@@ -10,7 +10,7 @@ chbFigure("room-pays", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var room = -1000 * v.h / v.t, sum = v.s + room, g = v.h - v.t * v.s / 1000;
-      return { room: room, sum: sum, g: g, say: Math.abs(g) < 1 ? "level" : g > 0 ? "no" : v.h > 0 ? "cold" : "runs" };
+      return { room: room, sum: sum, g: g, say: Math.abs(g) < 1 ? "level" : g > 0 ? "stays" : v.h > 0 ? "cold" : "runs" };
     },
     draw: function (v, m, t) {
       var w = WORDS[t.lang] || WORDS.en, o = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k, list = [[v.s, SYS], [m.room, HEAT], [m.sum, SUM]];
