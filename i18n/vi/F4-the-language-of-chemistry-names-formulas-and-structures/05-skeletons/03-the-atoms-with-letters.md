@@ -16,7 +16,7 @@ Mọi nguyên tử trừ carbon đều giữ chữ của mình: nitơ, oxygen, l
 Hai phân tử có chữ cái. Hydrogen ở N, O hay S thì viết ra. Hydrogen ở carbon vẫn ẩn như trước.
 :::
 
-Vì sao ta giấu hydrogen ở carbon mà lại viết ra những hydrogen kia? Một lí do là chỗ trống trên giấy. Trong các phân tử của sự sống và của thuốc men, phần lớn hydrogen nằm ở carbon, nên giấu chúng đi thì tiết kiệm được gần hết mực. Lí do kia là việc chúng làm. Hydrogen của nhóm OH dễ sang phân tử khác, chẳng hạn trong một cốc giấm, còn các hydrogen của hexane thì ở yên tại chỗ. Vì thế nhà hoá học tìm loại thứ nhất.
+Vì sao ta giấu hydrogen ở carbon mà lại viết ra những hydrogen kia? Một lí do là chỗ trống trên giấy. Trong các phân tử của sự sống và của thuốc men, phần lớn hydrogen nằm ở carbon, nên giấu chúng đi thì tiết kiệm được gần hết mực. Lí do kia là việc chúng làm. Hydrogen của nhóm OH dễ sang phân tử khác, chẳng hạn trong một cốc giấm, còn các hydrogen của hexane thì ở yên tại chỗ. Vì thế nhà hoá học để mắt đến loại thứ nhất.
 
 ::: example ex:ske-diclofenac (Cộng phần ẩn với phần được viết)
 Hãy đọc công thức của diclofenac từ khung của nó trong @fig:ske-letters.
@@ -95,7 +95,7 @@ Hằng ngày thì một quy tắc ngắn hơn là đủ. *Hơn bảng một liê
 Acetic acid và ion của nó. Hydrogen ra đi mà không mang theo electron của mình, nên điện tích ở lại.
 :::
 
-Nhân tiện, dấu trừ không ở hẳn tại một oxygen. Ion này có hình vẽ thứ hai với dấu trừ ở chữ O kia, và cả hai hình cùng chỉ một ion có hai oxygen như nhau. Đó là sự [[resonance>|cộng hưởng]], và mục sau có trường hợp nổi tiếng nhất của nó.
+Nhân tiện, dấu trừ không ở hẳn tại một oxygen. Ion này có hình vẽ thứ hai với dấu trừ ở chữ O kia, và cả hai đều là hình của cùng một ion, trong đó hai oxygen như nhau. Đó là sự [[resonance>|cộng hưởng]], và mục sau có trường hợp nổi tiếng nhất của nó.
 
 ## Chữ viết tắt {#sec:ske-short}
 

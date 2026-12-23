@@ -662,6 +662,31 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: parent chain
+    vi: mạch chính
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: locant
+    vi: số chỉ vị trí
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: constitutional isomers
+    vi: đồng phân cấu tạo
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: branch
+    vi: nhánh
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stem of a name
+    vi: gốc từ
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
