@@ -1280,7 +1280,7 @@
 - id: jcamp-dx
   term:
     en: JCAMP-DX
-  home: F5/03-files-from-instruments/03-a-spectrum-in-54-characters
+  home: F5/03-files-from-instruments/03-a-spectrum-in-53-characters
   prerequisites: [metadata]
 - id: lightness
   term:

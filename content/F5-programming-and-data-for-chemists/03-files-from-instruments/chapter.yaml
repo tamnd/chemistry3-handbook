@@ -1,0 +1,45 @@
+title: "Files from Instruments"
+budget: 42
+concepts: [metadata, jcamp-dx]
+figures:
+  - f5-03-opening-two-points
+  - f5-03-three-views-file
+  - f5-03-from-light-to-text
+  - f5-03-look-first-list
+  - f5-03-find-the-odd-one
+  - f5-03-line-count-tells
+  - f5-03-check-odd
+  - f5-03-one-line-many-readings
+  - f5-03-comma-or-point
+  - f5-03-reader-stops
+  - f5-03-date-from-a-name
+  - f5-03-empty-is-not-zero
+  - f5-03-columns-in-memory
+  - f5-03-check-separator
+  - f5-03-jcamp-head
+  - f5-03-packed-line
+  - f5-03-unpack-by-hand
+  - f5-03-differences-are-small
+  - f5-03-size-of-four-forms
+  - f5-03-one-lost-character
+  - f5-03-last-value-checks
+  - f5-03-check-unpack
+  - f5-03-number-without-a-name
+  - f5-03-three-settings
+  - f5-03-card-beside-the-data
+  - f5-03-photo-knows
+  - f5-03-error-file-is-data
+  - f5-03-check-missing
+  - f5-03-one-way-street
+  - f5-03-mended-list
+  - f5-03-check-raw
+  - f5-03-lab-ten-glasses
+  - f5-03-lab-square-of-pixels
+  - f5-03-lab-camera-that-helps
+  - f5-03-problem-mass-spectrum
+  - f5-03-problem-two-files
+  - f5-03-answer-unpacked
+  - f5-03-summary-files
+sims: []
+data: [F5/three-spectra, F5/frere-raw]
+sources: [eawagcaffeine, frere2023, horai2010, mcdonald1988, poisoncontrol2026, ziemann2016]
