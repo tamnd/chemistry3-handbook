@@ -1,0 +1,46 @@
+# P3, chapter 13. ln K of N2 + 3 H2 = 2 NH3 from the JANAF tables (1998), a smooth line through the rows, at every 25 °C. The straight
+# line starts at 25 °C with the slope 11 041 K, the heat of reaction at 25 °C over R. The still picture is
+# figs/P3/p3-13-line-of-ln-k.py.
+inputs:
+  - key: t
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 25
+    max: 600
+    step: 25
+    start: 450
+readout:
+  - key: a
+    label: {en: "ln K, heat of each temperature", vi: "ln K, nhiệt ở từng nhiệt độ"}
+    digits: 2
+  - key: b
+    label: {en: "ln K, heat of 25 °C all the way", vi: "ln K, chỉ dùng nhiệt ở 25 °C"}
+    digits: 2
+  - key: f
+    label: {en: "The straight line gives too much by the factor", vi: "Đường thẳng cho giá trị lớn hơn"}
+    unit: {en: "", vi: "lần"}
+    digits: 2
+say:
+  start:
+    en: "Here both begin, with the same value and the same slope."
+    vi: "Cả hai xuất phát ở đây, cùng giá trị và cùng độ dốc."
+  near:
+    en: "A short step. The straight line is good enough for most questions."
+    vi: "Bước đi còn ngắn. Đường thẳng đủ tốt cho phần lớn câu hỏi."
+  apart:
+    en: "The two begin to part. The heat has changed on the way."
+    vi: "Hai đường bắt đầu tách nhau. Trên đường đi, nhiệt phản ứng đã thay đổi."
+  far:
+    en: "The gap on the paper looks small, but it is a logarithm. The constant is wrong by the factor {f}."
+    vi: "Trên giấy, khoảng cách trông nhỏ, nhưng đây là lôgarit. Hằng số sai {f} lần."
+checks:
+  - in: {t: 25}
+    out: {a: 13.203, b: 13.203, f: 1, say: start}
+  - in: {t: 100}
+    out: {a: 5.6404, b: 5.759739583229635, f: 1.1267524795749917, say: apart}
+  - in: {t: 300}
+    out: {a: -5.403, b: -4.5654601876742404, f: 2.3106752834834032, say: far}
+  - in: {t: 450}
+    out: {a: -9.9238, b: -8.561361758419707, f: 3.9057047532045184, say: far}
+  - in: {t: 600}
+    out: {a: -12.9828, b: -11.184337175327187, f: 6.04035523931177, say: far}

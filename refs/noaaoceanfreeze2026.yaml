@@ -1,0 +1,11 @@
+key: noaaoceanfreeze2026
+type: web
+title: "Can the ocean freeze?"
+publisher: NOAA National Ocean Service
+year: 2026
+url: https://oceanservice.noaa.gov/facts/oceanfreeze.html
+accessed: 2026-12-23
+open: true
+note: "Sea water gets denser until it freezes. Fresh water is densest at 39.2 degrees Fahrenheit, which is 4 °C."
+uses: 
+  S14/10: Sea water has no greatest density above its freezing point.

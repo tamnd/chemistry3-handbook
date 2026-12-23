@@ -30,7 +30,7 @@ readout:
 say:
   "yes":
     en: "All lines fit, and no line of the lamp is left. You have found the element."
-    vi: "Mọi vạch đều khớp, và không còn vạch nào của đèn. Bạn đã tìm ra nguyên tố."
+    vi: "Mọi vạch đều khớp, và đèn không còn vạch nào thừa ra. Bạn đã tìm ra nguyên tố."
   more:
     en: "All lines of this element are there. But the lamp has more lines. Which other element is in it?"
     vi: "Mọi vạch của nguyên tố này đều có mặt. Nhưng đèn còn những vạch khác. Trong đèn còn nguyên tố nào nữa?"
