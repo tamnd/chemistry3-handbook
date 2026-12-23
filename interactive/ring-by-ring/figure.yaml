@@ -1,0 +1,38 @@
+# S2, chapter 1. The child looks at the puddle five times, two hours apart. Sam draws a line of chalk at each look. The still picture is
+# figs/S2/s2-01-ring-by-ring.py, at the fourth look.
+inputs:
+  - key: look
+    label: {en: "Look again after two hours", vi: "Hai giờ sau nhìn lại"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: lines
+    label: {en: "Lines of chalk", vi: "Số vòng phấn"}
+    digits: 0
+say:
+  one:
+    en: "It is nine o'clock. Sam draws a line round the puddle. How large will it be at eleven? Guess, then move on."
+    vi: "Bây giờ là chín giờ. Sam vẽ một vòng quanh vũng nước. Lúc mười một giờ nó sẽ to bằng nào? Hãy đoán, rồi đi tiếp."
+  two:
+    en: "It is eleven o'clock. The puddle is smaller than line 1. Sam draws line 2."
+    vi: "Mười một giờ. Vũng nước nhỏ hơn vòng số 1. Sam vẽ vòng số 2."
+  three:
+    en: "It is one o'clock. The puddle is smaller than line 2. Sam draws line 3."
+    vi: "Một giờ chiều. Vũng nước nhỏ hơn vòng số 2. Sam vẽ vòng số 3."
+  four:
+    en: "It is three o'clock. Only a little water is left. Sam draws line 4."
+    vi: "Ba giờ chiều. Chỉ còn một ít nước. Sam vẽ vòng số 4."
+  five:
+    en: "It is five o'clock. The puddle is dry. Its water is in the air now. The four lines are still there."
+    vi: "Năm giờ chiều. Vũng nước đã khô. Bây giờ nước ở trong không khí. Bốn vòng phấn vẫn còn."
+checks:
+  - in: {look: 1}
+    out: {lines: 1, size: 4, hour: 9, say: one}
+  - in: {look: 3}
+    out: {lines: 3, size: 2, hour: 1, say: three}
+  - in: {look: 4}
+    out: {lines: 4, size: 1, hour: 3, say: four}
+  - in: {look: 5}
+    out: {lines: 4, size: 0, hour: 5, say: five}

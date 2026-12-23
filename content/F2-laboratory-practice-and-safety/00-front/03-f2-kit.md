@@ -65,7 +65,7 @@ Eight rules for the table. The text gives the reason for each one. A rule with a
 
 - **Into the sink, with water after it:** water with salt, sugar, Epsom salt or food colour, the crystals, and melted ice.
 - **Into the bin:** sand, filters, strips of paper, gloves and cups. Sand never goes into the sink, because it blocks the pipe.
-- **Oil:** onto kitchen paper and into the bin. It blocks a pipe too. The lab says how to part it from the water.
+- **Oil:** onto kitchen paper, never into the sink, because it blocks a pipe too. Oily paper in a heap can get hot by itself (@sec:air-heap). So make it wet with water, close it in a bag, and put it into the bin away from anything hot. The lab says how to part it from the water.
 - **Keep:** the clips and the magnet, counted, the scales, the thermometer, the safety glasses, and the syringe with "lab" written on it. Nobody gives medicine or food with this syringe any more.
 
 ## If something goes wrong
