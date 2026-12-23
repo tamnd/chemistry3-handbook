@@ -170,7 +170,7 @@ Write the ratio light over heavy for each of the six factors. Most of them are p
 ::: answer exr:pas-heavy-hydrogen
 *(a)* The number in front and the two ways do not change. Flying: $\mu$ is twice as large, so the box is smaller by $2^{3/2} = 2.8$. Turning: the row has twice as many states, 43.1, and the pair 7.2, so the factor is 6.0 in place of 5.7. Swinging: the lower frequencies give 1.11 in place of 1.03.
 
-*(b)* All swings cost less by the root of 2: $E_0 = 40.2 + (23.0 - 26.3)/1.414 = \qty{37.8}{kJ/mol}$. This is 1.0 more than for the light one, because the bond that is lost had more to give.
+*(b)* All swings cost less by the root of 2. Before rounding, the light atoms gain 3.4 kJ/mol from their swings, so the heavy ones gain $3.4/1.414 = 2.4$. This gives $E_0 = 40.2 - 2.4 = \qty{37.8}{kJ/mol}$. This is 1.0 more than for the light one, because the bond that is lost had more to give.
 
 *(c)* At 300 K: $2.8 \times (5.7/6.0) \times (1.03/1.11) \times \mathrm{e}^{1.0/2.494} = 3.7$. At 1000 K the two last factors change, and the full count gives 2.0. (With the rounded numbers here you may get 3.6 to 3.8.)
 

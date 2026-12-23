@@ -19,7 +19,7 @@ def tunnel(c):
     f.curve(lambda x: line(1000 / x), 1 / 1.5, 5, color=WAY, width=2.6)
     dots(c, f, [1000 / t for t in FLASK], [math.log10(k) for k in FLASK.values()], INK, 2.0)
     c.arrow(f(4.7, count(1000 / 4.7)), f(4.7, line(1000 / 4.7) - 0.12), color=BACK, width=1.4)
-    text(c, *f(4.62, -17.75), "tunnel", BACK, "left", gap=0)
+    text(c, *f(4.78, -18.35), "tunnel", BACK, "right", gap=0)
     text(c, *f(3.0, -17.9), "the count", PASS, "left", gap=0)
     text(c, *f(3.45, -15.3), "quantum computation", WAY, "right", gap=0)
     text(c, *f(2.5, -13.4), "measured in 1965", INK, "right", gap=0)

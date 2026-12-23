@@ -14,8 +14,8 @@ assert round(RT, 1) == 2.6 and round(N2O5.e - GAS.dh, 1) == 2.6
             "the enthalpy 101.0. Both show a straight falling line.")
 def two(c):
     page(c, FULL, H)
-    for x0, y, line, k, name, head, val in ((0.95, N2O5.y, N2O5.ln, WAY, r"\ln k", "Arrhenius", rf"E_\mathrm{{a}} = \qty{{{N2O5.e:.1f}}}{{kJ/mol}}"),
-                                            (7.65, GAS.y, GAS.line, PASS, r"\ln(k/T)", "Eyring", rf"\Delta H^\ddagger = \qty{{{GAS.dh:.1f}}}{{kJ/mol}}")):
+    for x0, y, line, k, name, head, val in ((0.95, N2O5.y, N2O5.ln, WAY, r"\ln k", "Arrhenius", rf"E_\mathrm{{a}} = {N2O5.e:.1f}\,\mathrm{{kJ/mol}}"),
+                                            (7.65, GAS.y, GAS.line, PASS, r"\ln(k/T)", "Eyring", rf"\Delta H^\ddagger = {GAS.dh:.1f}\,\mathrm{{kJ/mol}}")):
         top = -4 if y is N2O5.y else -10
         f = frame(c, (2.9, 3.4), (top - 7, top), (x0, 0.95, x0 + 3.8, 5.7))
         f.axes("1000/T", name, r"\mathrm{K}^{-1}", "", xticks=(2.9, 3.0, 3.1, 3.2, 3.3, 3.4), xticklabels=("2.9", "", "3.1", "", "3.3", ""),

@@ -33,7 +33,7 @@ def count(c):
         walker(c, x, ground(x), 0.6, "muted", back=back)
     c.arrow((A, T - 0.35), (B, T - 0.35), color=PASS, width=0.9, both=True)
     text(c, (A + B) / 2, T - 0.72, "one minute", PASS, size=SMALL)
-    for i, (words, k) in enumerate(((("how many are on it?", "4"), PASS), (("how many go right?", "2, one half"), FORWARD), (("how fast?", "1 piece in 1 minute"), INK),
+    for i, (words, k) in enumerate(((("how many on it?", "4"), PASS), (("how many go right?", "2, one half"), FORWARD), (("how fast?", "1 piece a minute"), INK),
                                     (("together", "2 in a minute, 120 in an hour"), FORWARD))):
-        x0, wide = (0.1, 3.2, 6.3, 9.0)[i], (2.95, 2.95, 2.55, 4.35)[i]
+        x0, wide = (0.1, 2.95, 6.2, 9.15)[i], (2.7, 3.1, 2.8, 4.2)[i]
         boxed(c, x0, 0.12, x0 + wide, 1.32, *words, color=k)

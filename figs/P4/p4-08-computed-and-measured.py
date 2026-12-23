@@ -21,5 +21,5 @@ def constant_of_exchange(c):
         f.curve(lambda x, g=g: g(10 ** x), math.log10(200), math.log10(1500), color=k, width=w)
     dots(c, f, [math.log10(t) for t in FLASK], [math.log10(k) for k in FLASK.values()], INK, 2.0)
     text(c, *f(math.log10(285), -18.6), "the count", PASS, "right", gap=0)
-    text(c, *f(math.log10(208), -14.5), "quantum computation", WAY, "right", gap=0)
+    text(c, *f(math.log10(208), -13.6), "quantum computation", WAY, "right", gap=0)
     text(c, *f(math.log10(430), -15.1), "measured in 1965", INK, "right", gap=0)

@@ -16,7 +16,7 @@ def pull(c):
     f = frame(c, (50, 250), (50, 250), (0.75, 0.95, 6.05, 6.25))
     f.axes("", "", "", "", xticks=(100, 150, 200), yticks=(100, 150, 200, 250), grid=False, over=0.15)
     c.label((0.85, 6.7), r"b\;(\mathrm{pm})", pos="center")
-    c.label((6.6, 0.95), r"a\;(\mathrm{pm})", pos="center")
+    c.label((6.72, 0.95), r"a\;(\mathrm{pm})", pos="center")
     the_map(c, f, (10, 25, 40, 60, 100, 200, 300, 400), 60)
     on = (WAY_A < 248) & (WAY_B < 248)
     c.path([f(a, b) for a, b in zip(WAY_A[on], WAY_B[on], strict=True)], color=WAY, width=2.2)
