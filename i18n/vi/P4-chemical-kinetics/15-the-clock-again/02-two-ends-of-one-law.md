@@ -1,7 +1,7 @@
 ---
 title: Hai đầu của một định luật
 source: content/P4-chemical-kinetics/15-the-clock-again/02-two-ends-of-one-law.md
-source_hash: cfc48102
+source_hash: c19497f0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
