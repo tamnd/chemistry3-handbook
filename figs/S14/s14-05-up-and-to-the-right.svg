@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure s14-05-up-and-to-the-right from figs/S14/s14-05-up-and-to-the-right.py, function walks; fig:une-up-and-to-the-right -->
-<metadata id="m3-figure">{"name": "s14-05-up-and-to-the-right", "source": "figs/S14/s14-05-up-and-to-the-right.py", "function": "walks", "labels": ["fig:une-up-and-to-the-right"], "sha256": "144286bfe8778d510ee079ecadc752dce4cc81f81e7cef87c4c1fb3bad8bded1", "kind": "periodic-table", "alt": "The main groups of the periodic table in shades that get darker to the right and upward. Below the table an arrow points to the right, from an atom with 3 protons to an atom with 9 protons, both with two shells. At the right an arrow points up, from an atom with five shells to one with two."}</metadata>
+<metadata id="m3-figure">{"name": "s14-05-up-and-to-the-right", "source": "figs/S14/s14-05-up-and-to-the-right.py", "function": "walks", "labels": ["fig:une-up-and-to-the-right"], "sha256": "93cf8b74a7990a1ce24cd98511e7d90923de6cc92db3491444288fcc664e7633", "kind": "periodic-table", "alt": "The main groups of the periodic table in shades that get darker to the right and upward. Below the table an arrow points to the right, from an atom with 3 protons to an atom with 9 protons, both with two shells. At the right an arrow points up, from an atom with five shells to one with two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -190,7 +190,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="80.483" y="46.152"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="106.831" y="46.166"/>
 </g>
 <g fill="#ffffff">
@@ -221,7 +221,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-15" x="133.881" y="67.353"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="160.739" y="67.344"/>
 </g>
 <g fill="#ffffff">
@@ -247,7 +247,7 @@
 <use xlink:href="#glyph-0-12" x="131.448" y="88.495"/>
 <use xlink:href="#glyph-0-18" x="137.664" y="88.495"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="158.74" y="88.495"/>
 <use xlink:href="#glyph-0-4" x="163.078" y="88.495"/>
 </g>
@@ -283,10 +283,10 @@
 <use xlink:href="#glyph-0-24" x="158.239" y="109.652"/>
 <use xlink:href="#glyph-0-4" x="163.579" y="109.652"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-22" x="188.188" y="109.661"/>
 </g>
-<g fill="#ffffff">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-25" x="211.173" y="109.625"/>
 <use xlink:href="#glyph-0-4" x="217.077" y="109.625"/>
 </g>

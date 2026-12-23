@@ -106,7 +106,7 @@ Say that water bent and oil did not. It is tempting to write: "So water has two 
 
 Both would give the same table. In @sec:une-what-the-stream-shows you read which of the two did the work when chemists tested it. Your lab has not shown it. It has shown that a rubbed balloon treats two liquids differently.
 
-Which test would tell the two reasons apart? You would have to change only one thing. For example, let the stream form where no charge can act on it, and bring the balloon near only later. This is what the metal shield did.
+Which test would tell the two reasons apart? You would have to change only one thing. For example, let the stream form where no charge can act on it, and bring the balloon near only later. This is what the grounded metal shield did.
 
 ## It did not work? {#sec:une-streams-trouble}
 

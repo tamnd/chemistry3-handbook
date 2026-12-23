@@ -35,7 +35,7 @@ def walks(c):
             c.path([(x - w / 2, y - h / 2), (x + w / 2, y - h / 2), (x + w / 2, y + h / 2), (x - w / 2, y + h / 2)], closed=True,
                    fill=tint(MARK, 0.9 - 0.9 * (v - 0.8) / 3.2), color="muted", width=0.6)
             tex = rf"\mathrm{{{s}}}"
-            c.label((x, y), rf"\smash[b]{{{tex}}}" if set(s) & set("gpy") else tex, pos="center", box=(0.4, 0.25), color="white" if v > 2.4 else "ink")
+            c.label((x, y), rf"\smash[b]{{{tex}}}" if set(s) & set("gpy") else tex, pos="center", box=(0.4, 0.25), color="white" if v > 2.8 else "ink")
     # to the right: Li and F have the same shells
     c.arrow((2.25, 1.7), (5.85, 1.7), color=MARK, width=2.6)
     shells(c, 1.35, 1.7, 2, 3)

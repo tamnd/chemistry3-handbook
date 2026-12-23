@@ -67,7 +67,7 @@ What the rule foretells for three substances, and what you find.
 
 What went wrong? A difference tells how *unequal* the two pulls are. It does not tell how *strong* they are together. In $\ce{Cl2}$ both atoms hold their electrons tightly, and in copper both hold them loosely. The difference is 0 in both. Chapter 8 is about the loose ones. The difference also knows nothing about the number of neighbours. Four fluorine atoms can close a molecule of $\ce{SiF4}$ all around, and then there is no lattice.
 
-Gordon Sproul tested such rules with 358 compounds and 14 lists of electronegativity [@sproul2020]. He used the difference and also the mean of the two numbers. Even then ions and shared pairs overlap: on each list 7 to 21 compounds are on the wrong side of the best line.
+Gordon Sproul tested such rules with 358 compounds and 14 lists of electronegativity [@sproul2020]. He did not take the difference. For each compound he plotted the smaller number against the larger one, so no number was lost. Even then ions and shared pairs overlap: on each list 7 to 20 compounds lie in the region of the other kind.
 
 ::: misconception mis:une-a-fence-at-1-7 (There is a fence at 1.7)
 *"Below 1.7 a bond is covalent, and above 1.7 it is ionic."* The number is an agreement, like a minute for the lamps. HF is above it and has molecules. Copper is below it and has no molecules (@sec:une-school-rule).

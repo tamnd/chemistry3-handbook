@@ -102,7 +102,7 @@ A is $\ce{CH3Cl}$, B is $\ce{BF3}$ and C is $\ce{SO2}$. $\ce{BF3}$ has no plus e
 :::
 
 ::: solution exr:une-map-without-names
-Look for the shape first. $\ce{BF3}$ has three equal corners and a red middle, and it looks alike from three sides. $\ce{SO2}$ is bent, with two blue corners at oxygen and a red place at sulfur. $\ce{CH3Cl}$ has one large ball at one end, where the blue is, and small balls with red at the other end.
+Look for the shape first. $\ce{BF3}$ has three equal corners and a red middle, and it looks alike from three sides. $\ce{SO2}$ is bent, with two blue corners at oxygen and a red place at sulfur. $\ce{CH3Cl}$ has two unequal ends. One is the ball of chlorine with the blue, and at the other end the three hydrogen atoms make a red part.
 
 Colour does not yet make a polar molecule. $\ce{BF3}$ has both colours, but as a whole no side has more of one colour than the opposite side.
 :::
@@ -182,7 +182,7 @@ The middle of H-H and Br-Br is 3.26 eV. For the second question you need the dif
 
 *Which sign?* A square root does not tell if a number lies above or below 2.20. You need other knowledge for this: in water, HCl and HBr hydrogen is the one that loses.
 
-*Br-Cl.* The difference is $3.18 - 2.93 = 0.25$. Its square, 0.06 eV, is the surplus. The middle of 2.51 and 2.00 is 2.255 eV, so the price is about 2.32 eV. From its heat of formation [@linstrom2026] you get 2.26 eV. The scale has foretold a bond that was not used to make it. This is its best test.
+*Br-Cl.* The difference is $3.18 - 2.93 = 0.25$. Its square is 0.0625, so the surplus is about 0.06 eV. The middle of 2.51 and 2.00 is 2.255 eV, so the price is about 2.32 eV. From its heat of formation [@linstrom2026] you get 2.26 eV. The scale has foretold a bond that was not used to make it. This is a fair test, because nobody put the answer in before.
 :::
 
 ::: hint exr:une-no-number-for-argon
