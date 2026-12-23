@@ -26,6 +26,8 @@ When ice turns into water, it **melts**. The word for this is **melting**.
 
 It is still water. It is only not hard any more.
 
+Snow is ice too, in small bits. So the snowman melted. The puddle in the yard was the snowman.
+
 ::: figure fig:thw-where-it-melts {fig=s2-02-where-it-melts width=1}
 The block is cut open, so you can look inside.
 :::
@@ -35,7 +37,7 @@ The warm air touches the outside of the ice. So the outside is wet first. The mi
 Point to the ice. Point to the water that was ice.
 
 ::: note {for=parents}
-Ask: What is the puddle made of? Do not say: The ice is broken. On these pages nobody holds the ice. The lab tells how a child touches it safely. Ice never goes into the mouth, because a piece of it can stop the breath.
+Ask: What is the puddle made of? Do not say: The ice is broken. On these pages nobody holds the ice. The lab tells how a child touches it safely. Ice never goes into the mouth, because a piece of it can stop the breath. A lens never goes into the Sun, because it can burn eyes and paper.
 :::
 
 ::: check chk:hard-then-wet

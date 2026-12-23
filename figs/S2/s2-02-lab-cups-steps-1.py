@@ -12,7 +12,7 @@ COLOURS = "real"
 @figure("s2-02-lab-cups-steps-1", size=(FULL, 3.1), kind="drawing",
         alt=("Three pictures at a table. One: the grandfather pours cold water from a clear plastic jug into the last of three wide plastic "
              "cups. The cups are a little more than half full. Two: three equal round blocks of ice lie on a plate, wet on the outside, and "
-             "a clock hangs on the wall. Three: Mai touches one large block with the tip of a finger."))
+             "a clock on the wall shows ten minutes. Three: Mai touches one large block with the tip of a finger."))
 def lab_cups_steps_1(c):
     page(c, FULL, 3.1)
     hold = []
@@ -33,7 +33,7 @@ def lab_cups_steps_1(c):
     reach(hold[0], "grandfather", -1, (x + 0.75, y + 2.0))
     reach(hold[0], "grandfather", 1, (x + 3.1, y + 2.75))
     x, y = two[0], two[1]
-    clock(Art(c, (x + 2.12, y + 5.6), 0.95), 4)
+    clock(Art(c, (x + 2.12, y + 5.6), 0.95), 4, 10, sector=10)
     plate(Art(c, (x + 2.12, y + 1.55)), 1.95)
     for u, v in ((-0.62, 0.35), (0.66, 0.35), (0.02, -0.15)):
         block(Art(c, (x + 2.12 + u, y + 1.4 + v), 0.6), 0.03, "cup", puddle=0, wet=True)

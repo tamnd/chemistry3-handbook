@@ -11,7 +11,7 @@ title: For the adult
 
 **Warm and cold.** Cold is not a thing that comes out of the ice. Warmth goes from the warm room into the cold ice. For your child one sentence is enough: the room is warm, so the ice melts. The sock slows the warmth down in both directions. More about heat stands in Physics 3.0.
 
-**The numbers.** The hours in the row of clocks were not measured. We chose them for the story. A rough calculation gives about four to seven hours for such a block on a table, so our story is at the fast end. The curriculum of England has this subject in Year 4 [@dfescience2013], so your child is early and does not have to know it by heart.
+**The numbers.** The hours in the row of clocks were not measured. We chose them for the story. A rough calculation gives about four to eight hours for such a block on a table, so our story is at the fast end. The curriculum of England has this subject in Year 4 [@dfescience2013], so your child is early and does not have to know it by heart.
 
 **What comes next.** Chapter 3 goes the other way, from water to ice. Chapter 4 lets the ice swim.
 :::

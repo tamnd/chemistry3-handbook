@@ -17,7 +17,7 @@ In the window and on the table lies only a puddle. In the cellar there is still 
 Sam draws one clock for each hour until the ice is all water.
 
 ::: figure fig:thw-hours-graph {fig=s2-02-hours-graph width=1}
-Each clock is one hour. Mai and Sam counted this in the story.
+Each clock is one hour. The arrow says: and still more hours.
 :::
 
 The window is the warmest place. There the ice melts fast. The refrigerator is the coldest of the four. There the ice melts slowly.
@@ -25,7 +25,7 @@ The window is the warmest place. There the ice melts fast. The refrigerator is t
 Put your finger on the longest row. Say the name of the place.
 
 ::: note {for=parents}
-Ask: Why is this row so long? Do not say: The cold came out of it. Nobody measured these hours, and real blocks need other times. The refrigerator and the freezer are yours to open, and no child plays in or near them.
+Ask: Why is this row so long? Do not say: The cold came out of it. This is a story and no test for home. Nobody measured these hours, and real blocks need other times. Small pieces of ice can stop the breath of a child. The only test with ice is the lab in @sec:three-cups. The refrigerator and the freezer are yours to open, and no child plays in or near them.
 :::
 
 ::: check chk:four-places

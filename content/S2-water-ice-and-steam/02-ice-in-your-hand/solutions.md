@@ -55,7 +55,7 @@ Ice, chocolate and butter melt. The candle gets soft. The stone and the spoon st
 :::
 
 ::: solution exr:thw-what-melts
-Many things can melt, but not each thing at the same warmth. A stone and a metal spoon need far more heat than the Sun gives them.
+Many things can melt, but not each thing at the same warmth. A stone and a metal spoon must get far hotter than the Sun makes them.
 :::
 
 ::: answer exr:thw-true-or-silly
@@ -83,7 +83,7 @@ A coat does not make warm. A snowman is cold inside. The coat keeps the Sun and 
 :::
 
 ::: answer exr:thw-what-is-left
-The hat, the scarf, the carrot and a puddle.
+The hat, the scarf, the carrot, the sticks, the stones and a puddle.
 :::
 
 ::: solution exr:thw-what-is-left

@@ -12,7 +12,7 @@ The sock is cut open, so you can look inside.
 
 The foot is warm, and the sock keeps this warmth in. So the warmth comes from Sam.
 
-Now Grandfather pulls the dry sock over a cup with ice. "Take it off!" says Teddy. "The ice will get warm!"
+Now Grandfather pulls another dry sock over a cup with ice. "Take it off!" says Teddy. "The ice will get warm!"
 
 ::: figure fig:thw-sock-round-ice {fig=s2-02-sock-round-ice width=1}
 The sock and the cup are cut open.

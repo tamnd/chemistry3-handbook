@@ -56,11 +56,11 @@ Teddy wants to help the snowman. He puts a thick coat on him. "Stop, he will get
 :::
 
 ::: exercise exr:thw-what-is-left {level=1 kind=context}
-A snowman had a hat, a scarf and a carrot nose. Now he has melted. What still lies in the yard?
+A snowman had a hat, a scarf and a carrot nose. His arms were sticks. His eyes, his mouth and his buttons were small stones. Now he has melted. What still lies in the yard?
 :::
 
 ::: exercise exr:thw-be-the-ice {level=1 kind=context}
-A game for two. One is a block of ice and stands stiff and straight. The other one says a place. In a cold place the ice sinks down slowly. In a warm place it sinks down faster. Then change over.
+First make room around you. This is a game for two. One is a block of ice and stands stiff and straight. The other one says a place. In a cold place the ice sinks down slowly. In a warm place it sinks down faster. Then change over.
 :::
 
 ::: exercise exr:thw-cool-box {level=1 kind=context}

@@ -11,7 +11,8 @@ COLOURS = "real"
 @figure("s2-02-snowman-three-days", size=(FULL, 3.5), kind="story",
         alt=("Three pictures of the same yard. One: snow lies on the ground, and a round snowman with a blue hat, a red scarf and a carrot "
              "nose stands between the grandfather and Sam. Two: the Sun shines, less snow is left, and the snowman is thinner and smaller. "
-             "Three: the snow is not there any more, and the hat, the scarf and the carrot lie in a puddle. Sam is surprised."))
+             "Three: the snow is not there any more, and the hat, the scarf, the carrot, two sticks and small black "
+             "stones lie in a puddle. Sam is surprised."))
 def snowman_three_days(c):
     page(c, FULL, 3.5)
     for n, b in enumerate(strip(c, 3, FULL, 3.5), 1):
@@ -31,6 +32,11 @@ def snowman_three_days(c):
         else:
             p = Art(c, (x + 1.85, y + 1.5), 1.55)
             pool(p, rim(1.0))
+            for (u, v), (s, t) in (((0.35, 1.75), (1.05, 2.05)), ((0.55, 0.62), (1.35, 0.72))):   # the arms and the small stones
+                a.stroke([(x + u, y + v), (x + s, y + t)], "#7A4B22", 2.4)
+                a.stroke([(x + u + 0.62 * (s - u), y + v + 0.62 * (t - v)), (x + s - 0.08, y + t + 0.24)], "#7A4B22", 1.8, soft=False)
+            for u, v, q in ((1.75, 0.98, 0.07), (2.0, 1.12, 0.07), (2.2, 0.92, 0.07), (1.95, 0.78, 0.065), (2.3, 1.25, 0.065), (1.62, 0.78, 0.035), (2.45, 0.85, 0.035), (2.12, 1.3, 0.035), (1.8, 1.25, 0.035)):
+                a.dot((x + u, y + v), q)
             hat(Art(c, (x + 1.55, y + 1.55), 1.0))
             a.stroke([(x + 2.45, y + 1.75), (x + 2.75, y + 1.5), (x + 2.6, y + 1.25), (x + 3.0, y + 1.1)], "#8E241C", 7.4)
             a.stroke([(x + 2.45, y + 1.75), (x + 2.75, y + 1.5), (x + 2.6, y + 1.25), (x + 3.0, y + 1.1)], "#E4483C", 5.4)
