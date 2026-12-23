@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.06pt" height="126.07pt" viewBox="0 0 290.06 126.07">
 <!-- figure i1-05-problem-unknown-chloride from figs/I1/i1-05-problems.py, function chloride; fig:alm-problem-unknown-chloride -->
-<metadata id="m3-figure">{"name": "i1-05-problem-unknown-chloride", "source": "figs/I1/i1-05-problems.py", "function": "chloride", "labels": ["fig:alm-problem-unknown-chloride"], "sha256": "6173e487888f3ba6d0926343be60215d63ed79bf563f4d291d52d0bf7faa38b7", "kind": "drawing", "alt": "A card for an alkali metal M with three numbers. Its chloride has 47.6 percent chlorine by mass. The metal needs 89.2 kilojoule per mole to become single atoms. Its flame has a line at 766.5 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-problem-unknown-chloride", "source": "figs/I1/i1-05-problems.py", "function": "chloride", "labels": ["fig:alm-problem-unknown-chloride"], "sha256": "8e7022536970cce6778d049e30d37c61b19862e58f02e6540bbd60e2c9301718", "kind": "drawing", "alt": "A card for an alkali metal M with three numbers. Its chloride has 47.6 percent chlorine by mass. The metal needs 89.2 kilojoule per mole to become single atoms. Its flame has a line at 766.5 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -94,14 +94,15 @@ def selectivity(c):
 
 @figure("i1-05-summary-alkali", size=(FULL, 3.3), kind="drawing",
         alt="A page with a row for each metal, its ion drawn to scale, and five columns: melting point, first electron, potential in "
-            "water, the oxide of the flame, and how strongly an 18-ring holds the ion in water. In the last line stand the payers: the "
+            "water, what the metal burns to (sodium to Na2O and Na2O2, potassium to K2O2 and KO2, the others to one oxide each), and how "
+            "strongly an 18-ring holds the ion in water. In the last line stand the payers: the "
             "glue of one electron, the distance, the water, the crystal, and the ring against the water.")
 def summary(c):
     page(c, FULL, 3.3)
     xs = (3.0, 5.1, 7.1, 9.45, 12.2)
     heads = (("melts at", r"$^\circ\mathrm{C}$"), ("1st electron", "kJ/mol"), ("potential", "V"), ("burns to", STRUT), ("ring in water", "Li = 1"))
     pays = (("one electron", "as glue"), ("distance to", "the nucleus"), ("water, against", "the atom"), ("the crystal", STRUT), ("ring, against", "the water"))
-    burns = {"Li": "Li2O", "Na": "Na2O Na2O2", "K": "KO2", "Rb": "RbO2", "Cs": "CsO2"}
+    burns = {"Li": "Li2O", "Na": "Na2O Na2O2", "K": "K2O2 KO2", "Rb": "RbO2", "Cs": "CsO2"}
     logs, volt = D.ring(), dict(zip(M, D.PRINTED["volt"], strict=True))
     c.rounded_rect(0.05, 0.1, 13.4, 1.5, 0.14, fill=tint(GOLD, 0.75), color="muted", width=0.8)
     for x, (a, b), (u, v) in zip(xs, heads, pays, strict=True):

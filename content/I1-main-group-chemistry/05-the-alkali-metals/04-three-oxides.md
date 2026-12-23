@@ -76,7 +76,7 @@ A large anion that could turn into a smaller one lasts best in a crystal with a 
 The derivation keeps the charge of the anion, as in the loss of a peroxide. When two superoxide ions become one peroxide ion, the charges change as well. The numbers in @ex:alm-three-oxides show the same trend there, and we take it from them and not from the derivation.
 
 ::: figure fig:alm-large {fig=i1-05-large-with-large width=1}
-The same exchange of anions beside a small and beside a large cation. On the left the ions move much closer, for their size. On the right hardly anything changes.
+The same exchange of anions beside a small and beside a large cation. Both pairs move closer by the same 40 pm. Beside the small cation that is 16 percent of the distance, and beside the large one 11 percent.
 :::
 
 Let us try it with numbers. The peroxide ion is no ball, so give it a rough radius, 40 pm larger than that of the oxide ion (177 and 137 pm). Then the short formula says that the lattice wins 401 kJ/mol for lithium, 326 for sodium, 263 for potassium and 242 for rubidium. Between lithium and potassium that is a difference of 138 kJ/mol. The measured difference in @ex:alm-three-oxides is $132.6 - 36.4 = \qty{96}{kJ/mol}$. The direction is right and the size is about right. For a formula with two radii in it, one of them guessed, this is as much as you can ask.

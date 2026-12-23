@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure i1-05-summary-alkali from figs/I1/i1-05-problems.py, function summary; fig:alm-summary -->
-<metadata id="m3-figure">{"name": "i1-05-summary-alkali", "source": "figs/I1/i1-05-problems.py", "function": "summary", "labels": ["fig:alm-summary"], "sha256": "6173e487888f3ba6d0926343be60215d63ed79bf563f4d291d52d0bf7faa38b7", "kind": "drawing", "alt": "A page with a row for each metal, its ion drawn to scale, and five columns: melting point, first electron, potential in water, the oxide of the flame, and how strongly an 18-ring holds the ion in water. In the last line stand the payers: the glue of one electron, the distance, the water, the crystal, and the ring against the water."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-summary-alkali", "source": "figs/I1/i1-05-problems.py", "function": "summary", "labels": ["fig:alm-summary"], "sha256": "8e7022536970cce6778d049e30d37c61b19862e58f02e6540bbd60e2c9301718", "kind": "drawing", "alt": "A page with a row for each metal, its ion drawn to scale, and five columns: melting point, first electron, potential in water, what the metal burns to (sodium to Na2O and Na2O2, potassium to K2O2 and KO2, the others to one oxide each), and how strongly an 18-ring holds the ion in water. In the last line stand the payers: the glue of one electron, the distance, the water, the crystal, and the ring against the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -554,11 +554,26 @@
 <use xlink:href="#glyph-2-11" x="204.413" y="115.195"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-30" x="252.695" y="114.514"/>
-<use xlink:href="#glyph-0-28" x="258.384" y="114.514"/>
+<use xlink:href="#glyph-0-30" x="240.608" y="114.514"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="264.654" y="116.39"/>
+<use xlink:href="#glyph-3-0" x="246.297" y="116.39"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-28" x="249.562" y="114.514"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-0" x="255.831" y="116.39"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-12" x="259.096" y="114.514"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-30" x="264.782" y="114.514"/>
+<use xlink:href="#glyph-0-28" x="270.471" y="114.514"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-0" x="276.74" y="116.39"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-8" x="330.976" y="115.204"/>
