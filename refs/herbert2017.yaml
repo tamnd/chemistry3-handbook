@@ -1,0 +1,14 @@
+key: herbert2017
+type: article
+authors: [John M. Herbert, Marc P. Coons]
+title: "The Hydrated Electron"
+journal: Annual Review of Physical Chemistry
+volume: 68
+year: 2017
+pages: 447-472
+doi: 10.1146/annurev-physchem-052516-050816
+accessed: 2026-12-23
+open: true
+note: "Read in the copy on the page of the author. For the history (Davy 1808, Weyl 1864, Kraus 1908, the spectrum of 1962), the lifetime of about 300 microseconds in neutral water, the band at 720 nm and the size of 2.45 angstrom from its width."
+uses:
+  I1/05: "The history of the solvated electron, and its band, its size and its lifetime in water."

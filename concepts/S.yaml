@@ -27,19 +27,25 @@
   term:
     en: evaporation
     vi: sự bay hơi
-  home: S2/01-the-lost-puddle
+  forms:
+    en: [evaporates]
+  home: S2/01-the-lost-puddle/02-into-the-air
   prerequisites: []
 - id: melting
   term:
     en: melting
     vi: sự nóng chảy
-  home: S2/02-ice-in-your-hand
+  forms:
+    en: [melts]
+  home: S2/02-ice-in-your-hand/01-hard-then-wet
   prerequisites: []
 - id: freezing
   term:
     en: freezing
     vi: sự đông đặc
-  home: S2/03-back-to-ice
+  forms:
+    en: [freezes]
+  home: S2/03-back-to-ice/02-ice-keeps-its-shape
   prerequisites: [melting]
 - id: condensation
   term:
@@ -47,6 +53,12 @@
     vi: sự ngưng tụ
   home: S2/06-the-crying-can
   prerequisites: [evaporation]
+- id: water-cycle
+  term:
+    en: water cycle
+    vi: vòng tuần hoàn của nước
+  home: S2/11-the-long-journey/01-round-and-round
+  prerequisites: [evaporation, melting, freezing, condensation]
 
 # S3 Mixing and Separating
 - id: mixture

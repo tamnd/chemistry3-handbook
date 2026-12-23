@@ -1,0 +1,5 @@
+"edge: 10 cm": "cạnh: 10 cm"
+"top face: $10\\times10 = 100\\ \\mathrm{cm^2}$": "mặt trên: $10\\times10 = 100\\ \\mathrm{cm^2}$"
+"cube: $10\\times10\\times10 = 1000\\ \\mathrm{cm^3}$": "cả khối: $10\\times10\\times10 = 1000\\ \\mathrm{cm^3}$"
+"one small cube: $1\\ \\mathrm{cm^3}$": "một khối nhỏ: $1\\ \\mathrm{cm^3}$"
+"A cube with lines on its three faces that cut each edge into ten parts. The front edge says 10 centimetres, the top face 100 square centimetres, the whole cube 1000 cubic centimetres. One small cube at a corner is coloured: 1 cubic centimetre.": "Một khối lập phương có các vạch trên ba mặt, chia mỗi cạnh thành mười phần. Cạnh trước ghi 10 xentimét, mặt trên 100 xentimét vuông, cả khối 1000 xentimét khối. Một khối nhỏ ở góc được tô màu: 1 xentimét khối."

@@ -1,0 +1,1 @@
+- Added: five moving figures in A1. Chapter 2: wash a bed of sand in one to six portions, and let four steps lose what you choose. Chapter 9: few large or many small crystals, a crystal of silver chloride with a guest in the middle, and the titration of chloride with silver.

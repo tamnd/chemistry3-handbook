@@ -68,7 +68,7 @@ The products of cards 11 to 20. Two of them have a hand, 3-bromobut-1-ene on car
 | 8 | *trans*-1,2-Dibromocyclohexane, both hands in equal parts. The bridge covers one side, and bromide opens it from the other. | shape | 10 |
 | 9 | From (*E*) the *meso* form, from (*Z*) the pair of two hands. The same step from two sides, on two different shapes. | shape | 10 |
 | 10 | *trans*-2-Methylcyclohexan-1-ol, both hands. Boron goes to the carbon atom with fewer neighbours, and hydrogen comes to the same side. Then the O-H group takes the exact place of boron. | electrons, shape | 10 |
-| 11 | 3-Bromobut-1-ene and 1-bromobut-2-ene: 71 to 29 in the cold, 15 to 85 in the warm. | hill | 11 |
+| 11 | 3-Bromobut-1-ene and 1-bromobut-2-ene: 71 to 29 in the cold by one book and 60 to 40 by another, 15 to 85 in the warm by both. | hill | 11 |
 | 12 | 2-Bromo-2-methylpropane, nearly nothing else. Bromine is choosy, and the tertiary C-H bond is the weakest. | hill | 12 |
 | 13 | With the peroxide 1-bromopropane, without it 2-bromopropane. What arrives first is a bromine *atom* in one flask and a *proton* in the other. | electrons | 12 |
 | 14 | 2-Chloro-2-methylpropane, by a cation. The O-H group leaves as water after it has got a proton. | charges | 13 |
@@ -76,7 +76,7 @@ The products of cards 11 to 20. Two of them have a hand, 3-bromobut-1-ene on car
 | 16 | Two ethers. With acid methanol comes to the crowded carbon atom, which bears most of the plus charge. With methoxide the ion goes to the open one. | charges, shape | 13 |
 | 17 | The same alkene from both, 4-*tert*-butylcyclohexene, and the *cis* bromide is much faster. See below. | shape | 5, 9 |
 | 18 | Butan-1-ol goes to butanoic acid, by way of the aldehyde. Butan-2-ol goes to butan-2-one. 2-Methylpropan-2-ol gives nothing, for its carbon atom has no hydrogen atom to lose. | electrons | 13 |
-| 19 | The hydrogen atom of the O-H group moves to the peroxyl radical. This O-H bond needs 323 kJ/mol, and the new one gives back 372 kJ/mol. The radical that is left is spread out and tame. | hill | 12 |
+| 19 | The hydrogen atom of the O-H group moves to the peroxyl radical. This O-H bond needs 323 kJ/mol, and the new one gives back 356 kJ/mol. The radical that is left is spread out and tame. | hill | 12 |
 | 20 | Oxolane, a ring from one molecule. | places, shape | 14 |
 
 ## One card in full {#sec:map-one-in-full}

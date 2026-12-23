@@ -32,7 +32,7 @@ The last electron of sodium and of potassium. An arrow up to the dashed line is 
 
 ::: example ex:roo-potassium (Where is electron 19?)
 If the last electron sat in 3d, you could take it away for 1.67 eV. In 4s it sits 2.67 eV deeper, so there it costs
-$$ 1.67\ \mathrm{eV} + 2.67\ \mathrm{eV} = 4.34\ \mathrm{eV}. $$
+$$ \qty{1.67}{}\ \mathrm{eV} + \qty{2.67}{}\ \mathrm{eV} = \qty{4.34}{}\ \mathrm{eV}. $$
 The measured first price of potassium is 4.34 eV. So the electron is in 4s. A second witness is sodium. Its last electron is in 3s and costs 5.14 eV. The two prices are close, because each of the two electrons is the only one in a new shell.
 :::
 
