@@ -6,9 +6,9 @@ title: SN2 and SN1
 One reaction and two clocks, London, 1935. The left dial counts the radioactive iodine that goes into the molecules. The right dial counts the molecules that no longer turn the light. Both dials have the same unit, $10^{-5}$ mol in each litre and each second.
 :::
 
-In 1935, five chemists in London watch one reaction with two clocks. In the flask is 2-iodooctane. This is a chain of eight carbon atoms, with an iodine atom on the second one. Beside it there are iodide ions. An iodide ion goes into the molecule, and the iodine atom that was there leaves as an iodide ion. After this act you have the same molecule and the same ion as before. How can anybody see such a reaction?
+In 1935, five chemists in London watch one reaction with two clocks. They have dissolved 2-iodooctane in propanone. This is a chain of eight carbon atoms, with an iodine atom on the second one. Beside it there are iodide ions. An iodide ion goes into the molecule, and the iodine atom that was there leaves as an iodide ion. After this act you have the same two substances as before. How can anybody see such a reaction?
 
-They found two ways. In some of the runs the iodide ions were radioactive, and the chemists counted how much of the radioactivity had moved into the molecules. That is the first clock. In the other runs all molecules had the same hand at the start. Such a solution turns the plane of polarised light. The chemists looked through it and saw how the turn faded. That is the second clock.
+They found two ways. They made the same mixture again and again. In some of the runs the iodide ions were radioactive, and the chemists counted how much of the radioactivity had moved into the molecules. That is the first clock. In the other runs all molecules had the same hand at the start. Such a solution turns the plane of polarised light. The chemists looked through it and saw how the turn faded. That is the second clock.
 
 Now look at the two dials. Both clocks are for the same exchange, at the same temperature and with the same amounts. But the second one runs almost twice as fast as the first one [@hughes1935]. How can a molecule lose its hand faster than it changes its iodine?
 

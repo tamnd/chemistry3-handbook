@@ -41,7 +41,7 @@ def opening(c):
     for px, py, turned in ((-1.05, 0.42, 0), (0.15, 0.5, 1), (-0.75, 1.2, 0), (0.42, 1.38, 0), (-0.35, 2.02, 1)):
         c.path([(x + px + 0.15 + 0.13 * k, y + py + (0.05 if k % 2 else -0.05)) for k in range(5)], color=TURNED if turned else IN, width=1.6)
         ball(c, (x + px, y + py), 0.16, OUT if not turned else "ink")
-    for px, py, new in ((-0.2, 1.02, 0), (1.2, 0.38, 1), (0.75, 0.92, 0), (-1.12, 0.92, 1), (0.6, 2.05, 0)):
+    for px, py, new in ((-0.17, 0.83, 0), (1.2, 0.38, 1), (0.75, 0.92, 0), (-1.12, 0.92, 1), (0.6, 2.05, 0)):
         ball(c, (x + px, y + py), 0.16, "ink" if new else OUT)
     dial(c, 2.0, 4.05, 1.75, FIRST, "ink")
     dial(c, 11.46, 4.05, 1.75, SECOND, TURNED)
@@ -53,4 +53,4 @@ def opening(c):
     words(c, 11.46, 1.28, "for the light", TURNED)
     words(c, 2.0, 0.55, "%.1f" % FIRST, "ink")
     words(c, 11.46, 0.55, "%.1f" % SECOND, TURNED)
-    words(c, x, 0.5, "one flask")
+    words(c, x, 0.5, "one reaction")

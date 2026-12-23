@@ -7,7 +7,7 @@ A strong wind gets under an umbrella. The ribs go flat, and then they stand up o
 Look at @fig:sub-three-panels. It shows one SN2 act in three ways. The numbers 1, 2 and 3 are the same moments in all three rows.
 
 ::: figure fig:sub-three-panels {fig=o1-08-three-panels-sn2 width=1}
-A hydroxide ion and bromomethane: the arrows, the energy and the view in space. For a bromide with the ethoxide ion, a close relative of hydroxide, the hill is 84 kJ/mol high [@dostrovsky1946]. The height of the right end is drawn by eye.
+A hydroxide ion and bromomethane: the arrows, the energy and the view in space. For the same bromide with the ethoxide ion, a close relative of hydroxide, the hill is 84 kJ/mol high [@dostrovsky1946]. The height of the right end is drawn by eye. In the lowest row only the oxygen atom of the hydroxide ion is drawn.
 :::
 
 In moment 1 three hydrogen atoms lean away from the bromine atom, to the left. In moment 3 they lean away from the oxygen atom, to the right. Between the two there is a moment when they stand upright, all in one plane with the carbon atom. This is moment 2, on top of the hill. The new bond is half made and the old one is half broken. You cannot put moment 2 into a bottle. It is a transition state, and it lasts no longer than one swing of a bond.
@@ -22,7 +22,7 @@ The three other bonds fold over while the oxygen atom comes nearer. The places b
 **Walden inversion.** A **Walden inversion** is an exchange at a carbon atom in which the three bonds that stay fold over to the other side. The nucleophile comes from the side away from the leaving group.
 :::
 
-The name reminds of Paul Walden. In 1896 he reported that one hand of a substance can be changed into the other hand and back [@walden1896]. At that time nobody could say in which step the turn happens.
+The name recalls Paul Walden. In 1896 he reported that one hand of a substance can be changed into the other hand and back [@walden1896]. At that time nobody could say in which step the turn happens.
 
 ## Behind or in front? {#sec:sub-turn}
 
@@ -36,11 +36,11 @@ One molecule with one, two and three acts of exchange, if each act turns it insi
 
 After one act the molecule has the other hand. After two acts it is back, though its iodine is now the third one. After an odd number of acts it is turned, and after an even number it is not. In a flask, some molecules have had no act yet, some one, and some two or three. So the hands get mixed, and the turn of the light fades. If the nucleophile came from the front, no molecule would ever change its hand, and the turn would stay for ever.
 
-So the light fades in the first case and not in the second one. In the flask it fades. Is the question answered? Not yet. There is a third idea. Perhaps the molecule opens first, and then the iodide comes from either side, half and half. The light would fade in this case too. We must ask how *fast* it fades, and we must compare it with the number of acts. This is why the chemists needed two clocks.
+So the light fades in the first case and not in the second one. In the flask it fades. Is the question answered? Not yet. There is a third idea. Perhaps the iodide comes from either side, half and half. The light would fade in this case too. We must ask how *fast* it fades, and we must compare it with the number of acts. This is why the chemists needed two clocks.
 
 ## Two clocks {#sec:sub-two-clocks}
 
-Who did this work, and how? @fig:sub-five-people shows the five chemists and their two rooms.
+Who did this work, and how? @fig:sub-five-people shows the five chemists in their two groups.
 
 ::: figure fig:sub-five-people {fig=o1-08-five-people-1935 width=1}
 How the work was shared, and why the first clock was a hurry. After 24 minutes half of the radioactive iodine is gone, and after 72 minutes one eighth is left.
@@ -89,9 +89,9 @@ So the three ideas give three different answers. If each act turns the molecule,
 
 The error of the first clock is $0.25/3.00 = 8.3$ %, and that of the second one is 1 %. Together they give 8.4 % of 1.92, and this is 0.16. So the ratio is $1.92 \pm 0.16$.
 
-The value 2 is inside this range. The value 1 is $0.92/0.16 = 5.8$ errors away, and 0 is much farther. Each act turns the molecule.
+The value 2 is inside this range. The value 1 is $0.92/0.16$, so almost 6 errors away, and 0 is much farther. Each act turns the molecule.
 
-*Check.* Use another way. By @eq:sub-turned the half-life of the rotation comes at $2x = 0.693$, so at $x = 0.35$. In the flask with 0.182 mol/L of iodide the rotation has fallen to one half after 1484 s. The rate of the first clock, $3.00 \times 10^{-5}$, divided by the two concentrations 0.1377 and 0.160 mol/L, gives a constant $k_2$ of 0.00136 L/(mol s). So in 1484 s each molecule has had $x = 1.36 \times 10^{-3} \times 0.182 \times 1484 = 0.37$ acts. This is close to 0.35.
+*Check.* Use another way. By @eq:sub-turned the half-life of the rotation comes at $2x = 0.693$, so at $x = 0.35$. A flask of the second clock had 0.182 mol/L of iodide and only 0.0764 mol/L of 2-iodooctane. There the rotation has fallen to one half after 1484 s. The rate of the first clock, $3.00 \times 10^{-5}$, divided by the two concentrations 0.1377 and 0.160 mol/L, gives a constant $k_2$ of 0.00136 L/(mol s). So in 1484 s each molecule has had $x = 1.36 \times 10^{-3} \times 0.182 \times 1484 = 0.37$ acts. This is close to 0.35. The two flasks had different amounts of both partners, and one constant fits both. So @eq:sub-second-order holds for 2-iodooctane too.
 :::
 
 @fig:sub-three-ideas puts all of this into one graph.
@@ -100,7 +100,7 @@ The value 2 is inside this range. The value 1 is $0.92/0.16 = 5.8$ errors away, 
 Three ideas, three curves, and nine angles from one run of 1935. The acts for each molecule come from the first clock, and the angles from the second one. No number was fitted.
 :::
 
-The nine points follow the lowest curve. The two others miss them by far. No test could be better: two teams, two instruments, and one number that must come out as 2.
+The nine points follow the lowest curve. The two others miss them by far. This is a strong test: two teams, two instruments, and one number that must come out as 2.
 
 ::: example ex:sub-half-act
 **Half an act.** *After 0.5 acts for each molecule, how much of the rotation is left if each act turns the molecule? How much if the acts give half and half?*
@@ -110,10 +110,10 @@ The nine points follow the lowest curve. The two others miss them by far. No tes
 *Check.* A row of 100 coins with heads up gets 50 acts, and each act picks a coin by chance and turns it. If no coin were picked two times, 50 would show heads and 50 tails, and nothing would be left. But some coins are picked two times and turn back. So something is left, and 37 % is possible.
 :::
 
-You can try both rules in @fig:sub-clocks-run. Let the acts happen one after the other, and watch the two dials.
+You can try both rules in @fig:sub-clocks-run. Let the acts happen one after the other, and watch the two bars.
 
 ::: figure fig:sub-clocks-run {fig=o1-08-two-clocks-run width=1 interactive=two-clocks-run}
-Sixty simulated molecules after 30 acts. The iodine is the small ball. It stands on the right of a molecule with the first hand (blue) and on the left of a turned one (red). A filled iodine is a new one. The acts are chosen by chance with a fixed start of the random numbers.
+Sixty simulated molecules after 30 acts. Only 24 of them have a new iodine, for some were hit two times or more. The iodine is the small ball. It stands on the right of a molecule with the first hand (blue) and on the left of a turned one (red). A filled iodine is a new one. The acts are chosen by chance with a fixed start of the random numbers.
 :::
 
 ## What the clocks do not show {#sec:sub-not-shown}

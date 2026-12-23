@@ -53,4 +53,4 @@ def methyl_to_neopentyl(c):
         w = 1.75 if "times" in t else 0.17 * len(t) + 0.12
         c.polygon([(X(k) + 0.22, y - 0.24), (X(k) + 0.22 + w, y - 0.24), (X(k) + 0.22 + w, y + 0.24), (X(k) + 0.22, y + 0.24)], fill="white", color=None)
         c.text((X(k) + 0.28, y), "$%s$" % t, pos="right", gap=0)
-    words(c, x1 + 0.2, 6.75, "slower or faster than bromoethane", "mutedtext", "left")
+    words(c, x1 + 0.2, 6.75, "beside the points: bromoethane = 1", "mutedtext", "left")

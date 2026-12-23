@@ -46,8 +46,8 @@ say:
     en: "1-bromo-2-methylpropane. One turn of the chain in three leaves only a hydrogen atom at the door."
     vi: "1-bromo-2-methylpropane. Cứ ba vị trí xoay của mạch thì có một vị trí chỉ để một nguyên tử hydrogen ở cửa."
   s5:
-    en: "1-bromo-2,2-dimethylpropane. Turn the chain as you like: a methyl group always stands at the door."
-    vi: "1-bromo-2,2-dimethylpropane. Xoay mạch thế nào cũng có một nhóm methyl đứng ở cửa."
+    en: "1-bromo-2,2-dimethylpropane. Turn the chain as you like: the door never opens as far as with the others."
+    vi: "1-bromo-2,2-dimethylpropane. Xoay mạch thế nào thì cửa cũng không mở rộng bằng ở các chất kia."
 # Counted on a grid of 160 by 160 points. figs/O1/_o1_08.py counts the same in Python (the function share): 0.5798, 0.3528, 0.3566, 0.3509 and 0.1858.
 checks:
   - in: {pick: 1, chain: 0, turn: 0, tilt: 0}

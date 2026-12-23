@@ -42,7 +42,7 @@ def model(c, x, y, n, scale=0.52):
 
 @figure("o1-08-three-panels-sn2", size=(FULL, 3.5), kind="drawing",
         alt="Three rows with the moments 1, 2 and 3 side by side. Arrows: hydroxide and bromomethane with two curved arrows, then the state on "
-            "top with two dashed bonds, then methanol and bromide. Energy: a curve that starts at 1, goes over one hill of 84 kJ/mol "
+            "top with two dashed bonds and one minus charge, then methanol and bromide. Energy: a curve that starts at 1, goes over one hill of 84 kJ/mol "
             "at 2, and ends lower at 3. Space: in 1 the three hydrogen atoms lean to the left, toward the oxygen atom that comes; in 2 "
             "they stand upright; in 3 they lean to the right.")
 def three_panels(c):
@@ -65,6 +65,7 @@ def three_panels(c):
     for s in (1, -1):
         c.path([(x + s * 1.75, y + 0.42), (x + s * 1.88, y + 0.42), (x + s * 1.88, y - 0.42), (x + s * 1.75, y - 0.42)], color="ink", width=0.8)
     c.label((x + 2.02, y + 0.42), "\\ddagger", pos="center")
+    c.label((x + 2.02, y + 0.02), "-", pos="center")
     d, at = state(c, M, 2, XS[2] - 1.55, y, letters=(3,))
     for n, colour in ((2, IN), (3, CENTRE), (4, OUT)):
         mark(c, at(n), colour, 0.32)

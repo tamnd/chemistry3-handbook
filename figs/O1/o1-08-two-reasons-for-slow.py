@@ -19,7 +19,7 @@ assert (round(SPLIT[2][0], -3), round(SPLIT[2][1])) == (13000, 313)
 
 @figure("o1-08-two-reasons-for-slow", size=(FULL, 2.6), kind="graph",
         alt="Left: three points on an axis with powers of ten, for bromomethane 0.0214, bromoethane 0.00171 and 2-bromopropane 0.0000475. Right: three pairs "
-            "of numbers. Bromoethane: hill 4.6 times, meetings 3.4 times. 1-bromo-2-methylpropane: 73 and 7.6 times. 1-bromo-2,2-dimethylpropane: 13 000 and 313 times.")
+            "of numbers. Bromoethane: hill 4.6 times, meetings 3.4 times. 1-bromo-2-methylpropane: 73 and 7.6 times. 1-bromo-2,2-dimethylpropane: 13,000 and 313 times.")
 def two_reasons(c):
     page(c, FULL, 2.6)
     words(c, 0.2, 6.2, "branches at the carbon atom", "ink", "right")
@@ -48,7 +48,7 @@ def two_reasons(c):
     for y, (h, a), name in zip((4.6, 3.2, 1.8), SPLIT, ("bromoethane", "1-bromo-2-methylpropane", "1-bromo-2,2-dimethylpropane"), strict=True):
         for p, q, colour, t in ((1, h, OUT, "hill"), (h, h * a, IN, "meetings")):
             c.polygon([(Z(p), y - 0.22), (Z(q), y - 0.22), (Z(q), y + 0.22), (Z(p), y + 0.22)], fill=colour, color="white", width=0.6)
-            num = "%.1f" % (q / p) if q / p < 10 else "%d" % round(q / p) if q / p < 1000 else r"13\,000"
+            num = "%.1f" % (q / p) if q / p < 10 else "%d" % round(q / p) if q / p < 1000 else "13,000"
             c.text(((Z(p) + Z(q)) / 2, y), num, color="white")
         c.polygon([(z0 + 0.02, y + 0.26), (z0 + 0.2 * len(name), y + 0.26), (z0 + 0.2 * len(name), y + 0.66), (z0 + 0.02, y + 0.66)], fill="white", color=None)
         words(c, z0 + 0.05, y + 0.46, name, "ink", "right")

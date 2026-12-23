@@ -21,8 +21,8 @@ title: Solutions
 :::
 
 ::: answer chk:sub-doors
-1. D, E, B, C, A. Bromomethane has no branch. Bromoethane and 1-bromobutane have one branch at the carbon atom with bromine, and the longer chain slows the reaction a little, as with 1-bromopropane. 2-Bromobutane has two branches at this atom. A has three branches at the next atom. That C is faster than A cannot be read from the formulas. It follows from the numbers: two branches made the reaction some 450 times slower than with bromomethane, and the three branches one atom away made it 4 million times slower.
-2. A, which is 1-bromo-2,2-dimethylbutane. Its next carbon atom has three branches, and so one of them always stands in the door, however the chain turns.
+1. D, E, B, C, A. Bromomethane has no branch. Bromoethane and 1-bromobutane have one branch at the carbon atom with bromine, and the longer chain slows the reaction a little, as with 1-bromopropane. 2-Bromobutane has two branches at this atom. A has three branches at the next atom. That C is faster than A cannot be read from the formulas. It follows from the numbers: two branches made the reaction some 450 times slower than with bromomethane, and the three branches one atom away made it 4 million times slower. The partners in the two comparisons are not the same, hydroxide and ethoxide, but the gap is large enough all the same.
+2. A, which is 1-bromo-2,2-dimethylbutane. Its next carbon atom has three branches, and so no turn of the chain opens the door as far as in the others.
 3. The rates of bromoethane, 1-bromopropane and 1-bromo-2-methylpropane fall step by step with the branches at the next atom, though the C-Br bond is of the same kind in all of them. Also, a part of the slowness is in the factor $A$, and a stronger bond would not change that one.
-4. The factor is $\mathrm{e}^{10\,000/(\const{R} \times 328.15)} = \mathrm{e}^{3.67} = 39$. So it is about 40 times slower.
+4. The factor is $\mathrm{e}^{10{,}000/(\const{R} \times 328.15)} = \mathrm{e}^{3.67} = 39$. So it is about 40 times slower.
 :::

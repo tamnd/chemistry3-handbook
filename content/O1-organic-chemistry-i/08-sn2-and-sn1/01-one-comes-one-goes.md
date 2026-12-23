@@ -15,7 +15,7 @@ The equation looks useless, for the same things stand on both sides. But the mar
 @fig:sub-three-roles has five reactions. Cover the last column with your hand. For each line ask two questions. Who brings a pair of electrons? Who goes away with a pair?
 
 ::: figure fig:sub-three-roles {fig=o1-08-three-roles width=1}
-Five exchanges at a carbon atom. The one that comes in is blue and the one that goes is brown. The new bond and the old bond are drawn as lines.
+Five exchanges at a carbon atom. The one that comes in is blue and the one that goes is brown. The new bond and the old bond are drawn as lines. Only the pair that counts is drawn, and the other lone pairs are left out.
 :::
 
 All five lines say the same sentence. A pair comes in, and a pair goes out. The three parts of the sentence have names, and you will need them on every page from here on.
@@ -37,7 +37,7 @@ The exchange of a leaving group for a nucleophile is a **nucleophilic substituti
 Now look at the charges in the figure. In the third line ammonia comes in, and it has no charge. What it has is a lone pair. In the last line the leaving group goes out without a charge, because the molecule had a plus sign before. So the charge does not give the role. The pair does.
 
 ::: misconception mis:sub-needs-a-minus
-"A nucleophile is a negative ion." In interviews, students used the charge most of all to say what a nucleophile is, and thought less about what the particle does [@anzovino2015]. The rule gives the right answer for hydroxide and cyanide, so it feels safe. But it loses ammonia and water, which come in with a lone pair and no charge. It also has a second fault. The ion $\ce{NH4+}$ has a charge and no pair to give, and the ion $\ce{BF4-}$ has a minus sign and almost never gives a pair. Ask for the pair first, as in @sec:sub-roles.
+"A nucleophile is a negative ion." In interviews, students used the charge most of all to say what a nucleophile is, and thought less about what the particle does [@anzovino2015]. The rule gives the right answer for hydroxide and cyanide, so it feels safe. But it loses ammonia and water, which come in with a lone pair and no charge. It also has a second fault: the ion $\ce{BF4-}$ has a minus sign and almost never gives a pair. Ask for the pair first, as in @sec:sub-roles.
 :::
 
 ## Why at carbon, and why from there? {#sec:sub-poor-end}
@@ -74,9 +74,11 @@ The chemists of 1935 ran the reaction with two amounts of iodide.
 Divide each constant by its amount of iodide. This gives $2.57 \times 10^{-3}$ and $2.74 \times 10^{-3}$ L/(mol s). The two numbers should be equal, and they differ by 7 %.
 
 *Check.* Is 7 % much? The five runs of the first clock differ from each other by more than that. And the difference between "it counts" and "it does not count" is 78 %. So the iodide counts.
+
+But the 7 % are not only scatter. From other runs with more salt, the authors knew that this rate grows a little slower than the amount of iodide. The power 0.78 of the amount fits these runs, and it would give $1.78^{0.78} = 1.57$ here. The measured 1.67 lies between this number and 1.78. A salt solution is not ideal, as P2 shows, and we stay with the simple law.
 :::
 
-The turn itself falls in the way of a first-order reaction. In a graph of its logarithm against time, the points of each run lie on a straight line. So the amount of 2-iodooctane counts too. With the letters RX for the molecule with its leaving group and Nu for the nucleophile, the rate is
+And the amount of 2-iodooctane? This is harder to test. Each act makes a new molecule of 2-iodooctane for the old one, so its amount does not fall during a run. You need flasks with different amounts of it. In @sec:sub-two-clocks you will compare two such flasks, and one constant fits both. So 2-iodooctane counts too. With the letters RX for the molecule with its leaving group and Nu for the nucleophile, the rate is
 
 <!-- chb:allow U003 c is an amount in each litre, and the check reads the speed of light -->
 $$ r = k_2\,c_\mathrm{RX}\,c_\mathrm{Nu}. $$ {#eq:sub-second-order}

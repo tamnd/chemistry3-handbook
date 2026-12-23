@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure o1-08-two-reasons-for-slow from figs/O1/o1-08-two-reasons-for-slow.py, function two_reasons; fig:sub-two-reasons -->
-<metadata id="m3-figure">{"name": "o1-08-two-reasons-for-slow", "source": "figs/O1/o1-08-two-reasons-for-slow.py", "function": "two_reasons", "labels": ["fig:sub-two-reasons"], "sha256": "b9e8b2b6c39843dd1545b3481bfdbf48c751c4cdbadd4edbaa49b9d3a2e96691", "kind": "graph", "alt": "Left: three points on an axis with powers of ten, for bromomethane 0.0214, bromoethane 0.00171 and 2-bromopropane 0.0000475. Right: three pairs of numbers. Bromoethane: hill 4.6 times, meetings 3.4 times. 1-bromo-2-methylpropane: 73 and 7.6 times. 1-bromo-2,2-dimethylpropane: 13 000 and 313 times."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-two-reasons-for-slow", "source": "figs/O1/o1-08-two-reasons-for-slow.py", "function": "two_reasons", "labels": ["fig:sub-two-reasons"], "sha256": "5e38d938cacab844b8bc4910fe18dc3e79a5267d7c3753e2c229ab90023d4e02", "kind": "graph", "alt": "Left: three points on an axis with powers of ten, for bromomethane 0.0214, bromoethane 0.00171 and 2-bromopropane 0.0000475. Right: three pairs of numbers. Bromoethane: hill 4.6 times, meetings 3.4 times. 1-bromo-2-methylpropane: 73 and 7.6 times. 1-bromo-2,2-dimethylpropane: 13,000 and 313 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -540,13 +540,12 @@
 <use xlink:href="#glyph-0-6" x="268.314" y="84.2"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-0-29" x="213.837" y="134.86"/>
-<use xlink:href="#glyph-0-27" x="217.997" y="134.86"/>
-</g>
-<g fill="#ffffff">
-<use xlink:href="#glyph-0-30" x="223.64" y="134.86"/>
-<use xlink:href="#glyph-0-30" x="227.8" y="134.86"/>
-<use xlink:href="#glyph-0-30" x="231.959" y="134.86"/>
+<use xlink:href="#glyph-0-29" x="213.599" y="134.31"/>
+<use xlink:href="#glyph-0-27" x="217.758" y="134.31"/>
+<use xlink:href="#glyph-0-17" x="221.917" y="134.31"/>
+<use xlink:href="#glyph-0-30" x="223.885" y="134.31"/>
+<use xlink:href="#glyph-0-30" x="228.044" y="134.31"/>
+<use xlink:href="#glyph-0-30" x="232.203" y="134.31"/>
 </g>
 <g fill="#ffffff">
 <use xlink:href="#glyph-0-27" x="302.98" y="134.86"/>
