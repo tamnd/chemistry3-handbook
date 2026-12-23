@@ -1,0 +1,13 @@
+key: franck1934
+type: article
+authors: [James Franck, Eugene Rabinowitch]
+title: Some remarks about free radicals and the photochemistry of solutions
+journal: Transactions of the Faraday Society
+volume: 30
+year: 1934
+pages: 120-130
+doi: 10.1039/tf9343000120
+open: false
+note: "The idea of the cage, for a molecule that light opens in a liquid. We read the record at Crossref, not the paper."
+uses:
+  P4/12: "The first idea of the cage. We read the record and not the paper."
