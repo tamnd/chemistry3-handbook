@@ -1,0 +1,1 @@
+- Safety: raw carrot is a new material for home labs of the first university year (`style/materials.yaml`), with its limit, the adult at the grater, and the rule that oil or water with carrot is thrown away on the same day.
