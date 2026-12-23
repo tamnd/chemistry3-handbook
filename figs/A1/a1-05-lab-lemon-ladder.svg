@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.88pt" height="212.47pt" viewBox="0 0 369.88 212.47">
 <!-- figure a1-05-lab-lemon-ladder from figs/A1/a1-05-lab-lemon-ladder.py, function ladder; fig:abt-lab-ladder -->
-<metadata id="m3-figure">{"name": "a1-05-lab-lemon-ladder", "source": "figs/A1/a1-05-lab-lemon-ladder.py", "function": "ladder", "labels": ["fig:abt-lab-ladder"], "sha256": "f4c6d0f29c04e0bc4f94bc62124da6f389cc804b042c5dd17dc4bf8e7fdb8df3", "kind": "graph", "alt": "The pH against the part of the way from 0 to 120 percent, before a background with the colours of cabbage juice. Two lines climb together from pH 2.3 to 6.6 at 90 percent. Then the line without gas jumps to pH 11, and the line with 3 mmol/L of gas goes on slowly to 7."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-lab-lemon-ladder", "source": "figs/A1/a1-05-lab-lemon-ladder.py", "function": "ladder", "labels": ["fig:abt-lab-ladder"], "sha256": "5a681c27001b7faaf0db28c2ff6fb4ac445804ea63c94b28efb8e3b100a7e266", "kind": "graph", "alt": "The pH against the part of the way from 0 to 120 percent, before a background with the colours of cabbage juice. Two lines climb together from pH 2.3 to 6.6 at 90 percent. Then the line without gas jumps to pH 11, and the line with 3 mmol/L of gas goes on slowly to 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

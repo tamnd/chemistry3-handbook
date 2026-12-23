@@ -15,27 +15,27 @@ inputs:
     start: 100
 readout:
   - key: wet
-    label: {en: "The wet film", vi: "Màng sơn ướt"}
+    label: {en: "The wet film", vi: "Lớp màng ướt"}
     unit: "µm"
     digits: 0
   - key: dry
-    label: {en: "The dry film", vi: "Màng sơn khô"}
+    label: {en: "The dry film", vi: "Lớp màng khô"}
     unit: "µm"
     digits: 0
   - key: water
-    label: {en: "Water that leaves each square metre", vi: "Lượng nước bay đi từ mỗi mét vuông"}
+    label: {en: "Water that leaves each square metre", vi: "Nước rời khỏi mỗi mét vuông"}
     unit: "g"
     digits: 0
 say:
   thin:
     en: "Thinner than the can promises. The old colour may look through."
-    vi: "Mỏng hơn mức ghi trên thùng. Màu cũ có thể lộ ra."
+    vi: "Mỏng hơn mức thùng sơn hứa. Màu cũ có thể lộ ra."
   right:
     en: "Close to what the can promises, and still thinner than a hair."
-    vi: "Gần đúng mức ghi trên thùng, và vẫn mỏng hơn sợi tóc."
+    vi: "Gần đúng mức thùng sơn hứa, và vẫn mỏng hơn một sợi tóc."
   thick:
     en: "Thicker than the can promises. More water must leave, and the can is soon empty."
-    vi: "Dày hơn mức ghi trên thùng. Nhiều nước hơn phải bay đi, và thùng sơn mau hết."
+    vi: "Dày hơn mức thùng sơn hứa. Nhiều nước hơn phải rời đi, và thùng sơn mau hết."
 # By hand: 10 L on 100 m2 are 0.010 / 100 m = 100 µm wet, 40 percent of it are 40 µm, and 100 cm3 hold 60 g of water.
 checks:
   - in: {l: 10, a: 100}

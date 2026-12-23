@@ -37,13 +37,13 @@ readout:
 say:
   whole:
     en: "The whole molecule. The three protons that can leave are on light blue patches. The fourth OH group, in the middle, keeps its proton in water."
-    vi: "Phân tử nguyên vẹn. Ba proton có thể rời đi nằm trên nền xanh nhạt. Nhóm OH thứ tư, ở giữa, giữ proton của nó trong nước."
+    vi: "Phân tử còn nguyên. Ba proton có thể rời đi nằm trên nền xanh lam nhạt. Nhóm OH thứ tư, ở giữa, giữ proton của nó trong nước."
   one:
     en: "One proton is gone, here from an end. In another molecule it is the one in the middle. The constant counts both together."
     vi: "Một proton đã rời đi, ở đây là từ một đầu. Ở phân tử khác thì đó là proton ở giữa. Hằng số tính gộp cả hai."
   two:
     en: "Two protons are gone, and the ion has two minus charges. It lets the third proton go less easily."
-    vi: "Hai proton đã rời đi, và ion mang hai điện tích âm. Nó nhả proton thứ ba khó hơn."
+    vi: "Hai proton đã rời đi, và ion mang hai điện tích âm. Nó nhường proton thứ ba khó hơn."
   three:
     en: "All three are gone. This is the citrate ion. The skeleton of carbon and oxygen is the same as at the start."
     vi: "Cả ba đã rời đi. Đây là ion citrate. Bộ khung carbon và oxygen vẫn như lúc đầu."

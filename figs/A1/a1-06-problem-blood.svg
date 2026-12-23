@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-06-problem-blood from figs/A1/a1-06-problem-blood.py, function blood; fig:act-blood -->
-<metadata id="m3-figure">{"name": "a1-06-problem-blood", "source": "figs/A1/a1-06-problem-blood.py", "function": "blood", "labels": ["fig:act-blood"], "sha256": "dbccdf6c6cd98f2f18fc318bbd5502c886196448e4855d0493040c09e84b932c", "kind": "graph", "alt": "Three parallel lines of the pH against the ratio of hydrogencarbonate to carbon dioxide from 5 to 50, for the constants 6.35, 6.30 and 6.10. A dot at the ratio 20 and pH 7.40 lies on the lowest line."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-problem-blood", "source": "figs/A1/a1-06-problem-blood.py", "function": "blood", "labels": ["fig:act-blood"], "sha256": "cae4eff3118062d15a86fc26263911ac7e1e6065b6dec7e27d15cfbc41e20347", "kind": "graph", "alt": "Three parallel lines of the pH against the ratio of hydrogencarbonate to carbon dioxide from 5 to 50, for the constants 6.35, 6.30 and 6.10. A dot at the ratio 20 and pH 7.40 lies on the lowest line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
