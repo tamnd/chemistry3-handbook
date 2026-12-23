@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
-<!-- figure f5-04-stretch-the-window from figs/F5/f5-04-place.py, function stretch; no label -->
-<metadata id="m3-figure">{"name": "f5-04-stretch-the-window", "source": "figs/F5/f5-04-place.py", "function": "stretch", "labels": [], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "graph", "alt": "One curve, the fading of a dye from 0.20 to 0.08 in 5 to 60 seconds, in a window from 0 to 0.25. The curve falls over about half of the height."}</metadata>
+<!-- figure f5-04-stretch-the-window from figs/F5/f5-04-place.py, function stretch; fig:plt-window -->
+<metadata id="m3-figure">{"name": "f5-04-stretch-the-window", "source": "figs/F5/f5-04-place.py", "function": "stretch", "labels": ["fig:plt-window"], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "graph", "alt": "One curve, the fading of a dye from 0.20 to 0.08 in 5 to 60 seconds, in a window from 0 to 0.25. The curve falls over about half of the height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

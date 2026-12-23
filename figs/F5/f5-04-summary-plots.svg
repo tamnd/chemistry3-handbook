@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
-<!-- figure f5-04-summary-plots from figs/F5/f5-04-lab.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "f5-04-summary-plots", "source": "figs/F5/f5-04-lab.py", "function": "summary", "labels": [], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "drawing", "alt": "A list to read before you send a plot, with eight boxes. Each axis names its quantity and its unit. The ticks are round numbers. Bars begin at zero. Few readings are shown as points. Each little line has words that say what it is. The lines can be told apart in grey. What was left out is said. Somebody else has read it."}</metadata>
+<!-- figure f5-04-summary-plots from figs/F5/f5-04-lab.py, function summary; fig:plt-summary -->
+<metadata id="m3-figure">{"name": "f5-04-summary-plots", "source": "figs/F5/f5-04-lab.py", "function": "summary", "labels": ["fig:plt-summary"], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "drawing", "alt": "A list to read before you send a plot, with eight boxes. Each axis names its quantity and its unit. The ticks are round numbers. Bars begin at zero. Few readings are shown as points. Each little line has words that say what it is. The lines can be told apart in grey. What was left out is said. Somebody else has read it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
-<!-- figure f5-04-pie-against-points from figs/F5/f5-04-truth.py, function pie; no label -->
-<metadata id="m3-figure">{"name": "f5-04-pie-against-points", "source": "figs/F5/f5-04-truth.py", "function": "pie", "labels": [], "sha256": "16489c658543983b5a1a579a325af764a0e1f35a7a702d18c0671875a1b2eaba", "kind": "graph", "alt": "Five invented shares, 23, 21, 20, 19 and 17 percent, as a pie and as points on a line. In the pie the five pieces look alike. On the line from 0 to 25 percent their order can be read at once."}</metadata>
+<!-- figure f5-04-pie-against-points from figs/F5/f5-04-truth.py, function pie; fig:plt-pie -->
+<metadata id="m3-figure">{"name": "f5-04-pie-against-points", "source": "figs/F5/f5-04-truth.py", "function": "pie", "labels": ["fig:plt-pie"], "sha256": "da9843e1c28b465188098633bde73cd3caaa90f5bc4907e5d7e34eedd67ded00", "kind": "graph", "alt": "Five invented shares, 23, 21, 20, 19 and 17 percent, as a pie and as points on a line. In the pie the five pieces look alike. On the line from 0 to 25 percent their order can be read at once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

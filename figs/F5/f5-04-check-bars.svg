@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
-<!-- figure f5-04-check-bars from figs/F5/f5-04-bars.py, function check_bars; no label -->
-<metadata id="m3-figure">{"name": "f5-04-check-bars", "source": "figs/F5/f5-04-bars.py", "function": "check_bars", "labels": [], "sha256": "1763f9dd996bad28656dd7811c128713dd44db43b3e0477faf63e2f4f7a56625", "kind": "graph", "alt": "Sixteen invented readings from 6.3 to 13.7 with the mean 10. Beside them stands their mean with a line that goes from 9.5 to 10.5 and has no words."}</metadata>
+<!-- figure f5-04-check-bars from figs/F5/f5-04-bars.py, function check_bars; fig:plt-check-bars -->
+<metadata id="m3-figure">{"name": "f5-04-check-bars", "source": "figs/F5/f5-04-bars.py", "function": "check_bars", "labels": ["fig:plt-check-bars"], "sha256": "1763f9dd996bad28656dd7811c128713dd44db43b3e0477faf63e2f4f7a56625", "kind": "graph", "alt": "Sixteen invented readings from 6.3 to 13.7 with the mean 10. Beside them stands their mean with a line that goes from 9.5 to 10.5 and has no words."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

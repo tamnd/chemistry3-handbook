@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
-<!-- figure f5-04-good-ticks from figs/F5/f5-04-ticks.py, function good; no label -->
-<metadata id="m3-figure">{"name": "f5-04-good-ticks", "source": "figs/F5/f5-04-ticks.py", "function": "good", "labels": [], "sha256": "ee0f07d7b317ed71af697a813d0ed91d7910a95dedb420886620ad3bb2e2f659", "kind": "graph", "alt": "The same two readings on two axes. On the left the ticks stand at 0, 7.3, 14.6 and so on, on the right at 0, 10, 20 and so on. Beside both axes the reader is asked for the time of a point at 35 seconds."}</metadata>
+<!-- figure f5-04-good-ticks from figs/F5/f5-04-ticks.py, function good; fig:plt-good-ticks -->
+<metadata id="m3-figure">{"name": "f5-04-good-ticks", "source": "figs/F5/f5-04-ticks.py", "function": "good", "labels": ["fig:plt-good-ticks"], "sha256": "ee0f07d7b317ed71af697a813d0ed91d7910a95dedb420886620ad3bb2e2f659", "kind": "graph", "alt": "The same two readings on two axes. On the left the ticks stand at 0, 7.3, 14.6 and so on, on the right at 0, 10, 20 and so on. Beside both axes the reader is asked for the time of a point at 35 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

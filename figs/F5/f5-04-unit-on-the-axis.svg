@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.15pt" height="126.44pt" viewBox="0 0 364.15 126.44">
-<!-- figure f5-04-unit-on-the-axis from figs/F5/f5-04-ticks.py, function unit; no label -->
-<metadata id="m3-figure">{"name": "f5-04-unit-on-the-axis", "source": "figs/F5/f5-04-ticks.py", "function": "unit", "labels": [], "sha256": "ee0f07d7b317ed71af697a813d0ed91d7910a95dedb420886620ad3bb2e2f659", "kind": "drawing", "alt": "Four ways to write the words at an axis where the tick 2 stands for 0.002 mole per litre. The word concentration alone has no unit. The words c times 10 to the 3, mole per litre, can be read as 0.002 and as 2000. The words c in millimole per litre can be read in only one way. The words c over millimole per litre are right for readers who know the rule."}</metadata>
+<!-- figure f5-04-unit-on-the-axis from figs/F5/f5-04-ticks.py, function unit; fig:plt-unit -->
+<metadata id="m3-figure">{"name": "f5-04-unit-on-the-axis", "source": "figs/F5/f5-04-ticks.py", "function": "unit", "labels": ["fig:plt-unit"], "sha256": "ee0f07d7b317ed71af697a813d0ed91d7910a95dedb420886620ad3bb2e2f659", "kind": "drawing", "alt": "Four ways to write the words at an axis where the tick 2 stands for 0.002 mole per litre. The word concentration alone has no unit. The words c times 10 to the 3, mole per litre, can be read as 0.002 and as 2000. The words c in millimole per litre can be read in only one way. The words c over millimole per litre are right for readers who know the rule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

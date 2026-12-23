@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure f5-04-area-that-shouts from figs/F5/f5-04-truth.py, function area; no label -->
-<metadata id="m3-figure">{"name": "f5-04-area-that-shouts", "source": "figs/F5/f5-04-truth.py", "function": "area", "labels": [], "sha256": "16489c658543983b5a1a579a325af764a0e1f35a7a702d18c0671875a1b2eaba", "kind": "drawing", "alt": "Two drops for 10 and 20 litres. The second drop is twice as wide and twice as high, so its area is four times as large. Beside them stands a drop that is 1.41 times as wide, and its area is twice that of the first."}</metadata>
+<!-- figure f5-04-area-that-shouts from figs/F5/f5-04-truth.py, function area; fig:plt-drops -->
+<metadata id="m3-figure">{"name": "f5-04-area-that-shouts", "source": "figs/F5/f5-04-truth.py", "function": "area", "labels": ["fig:plt-drops"], "sha256": "da9843e1c28b465188098633bde73cd3caaa90f5bc4907e5d7e34eedd67ded00", "kind": "drawing", "alt": "Two drops for 10 and 20 litres. The second drop is twice as wide and twice as high, so its area is four times as large. Beside them stands a drop that is 1.41 times as wide, and its area is twice that of the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

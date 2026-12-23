@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure f5-04-one-bar-three-meanings from figs/F5/f5-04-bars.py, function one_bar; no label -->
-<metadata id="m3-figure">{"name": "f5-04-one-bar-three-meanings", "source": "figs/F5/f5-04-bars.py", "function": "one_bar", "labels": [], "sha256": "1763f9dd996bad28656dd7811c128713dd44db43b3e0477faf63e2f4f7a56625", "kind": "graph", "alt": "Ten invented readings from 7 to 13 with the mean 10. Beside them stand three points at 10 with lines of different length: plus and minus 2.0 for the spread of the readings, 0.63 for the uncertainty of the mean, and 1.4 for the interval of 95 percent."}</metadata>
+<!-- figure f5-04-one-bar-three-meanings from figs/F5/f5-04-bars.py, function one_bar; fig:plt-three-bars -->
+<metadata id="m3-figure">{"name": "f5-04-one-bar-three-meanings", "source": "figs/F5/f5-04-bars.py", "function": "one_bar", "labels": ["fig:plt-three-bars"], "sha256": "1763f9dd996bad28656dd7811c128713dd44db43b3e0477faf63e2f4f7a56625", "kind": "graph", "alt": "Ten invented readings from 7 to 13 with the mean 10. Beside them stand three points at 10 with lines of different length: plus and minus 2.0 for the spread of the readings, 0.63 for the uncertainty of the mean, and 1.4 for the interval of 95 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

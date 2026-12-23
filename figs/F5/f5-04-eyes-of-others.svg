@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
-<!-- figure f5-04-eyes-of-others from figs/F5/f5-04-colour.py, function eyes; no label -->
-<metadata id="m3-figure">{"name": "f5-04-eyes-of-others", "source": "figs/F5/f5-04-colour.py", "function": "eyes", "labels": [], "sha256": "09240f4e157cd6035efb14682ee7ae579c3601ff04982cc7f0350ab31832f082", "kind": "graph", "alt": "One plot with three curves in dark red, dark green and blue, three times. The usual eye sees three colours. An eye without the green cone sees the first two in nearly the same brown. In grey all three look alike."}</metadata>
+<!-- figure f5-04-eyes-of-others from figs/F5/f5-04-colour.py, function eyes; fig:plt-eyes -->
+<metadata id="m3-figure">{"name": "f5-04-eyes-of-others", "source": "figs/F5/f5-04-colour.py", "function": "eyes", "labels": ["fig:plt-eyes"], "sha256": "1554caceef245789cbb2c3c60cef5431c76de7b3c27dbbce142a5cc5dcf82516", "kind": "graph", "alt": "One plot with three curves in dark red, dark green and blue, three times. The usual eye sees three colours. An eye without the green cone sees the first two in nearly the same brown. In grey all three look alike."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

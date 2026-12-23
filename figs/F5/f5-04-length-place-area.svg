@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
-<!-- figure f5-04-length-place-area from figs/F5/f5-04-truth.py, function length_place; no label -->
-<metadata id="m3-figure">{"name": "f5-04-length-place-area", "source": "figs/F5/f5-04-truth.py", "function": "length_place", "labels": [], "sha256": "16489c658543983b5a1a579a325af764a0e1f35a7a702d18c0671875a1b2eaba", "kind": "graph", "alt": "The numbers 1 and 2 shown in four ways. As lengths, one bar is twice as long as the other. As places, two points stand at 1 and at 2 on an axis. As areas, one disc has twice the area of the other. As colours, one square is darker than the other, and nobody can say that it stands for twice as much."}</metadata>
+<!-- figure f5-04-length-place-area from figs/F5/f5-04-truth.py, function length_place; fig:plt-four-ways -->
+<metadata id="m3-figure">{"name": "f5-04-length-place-area", "source": "figs/F5/f5-04-truth.py", "function": "length_place", "labels": ["fig:plt-four-ways"], "sha256": "da9843e1c28b465188098633bde73cd3caaa90f5bc4907e5d7e34eedd67ded00", "kind": "graph", "alt": "The numbers 1 and 2 shown in four ways. As lengths, one bar is twice as long as the other. As places, two points stand at 1 and at 2 on an axis. As areas, one disc has twice the area of the other. As colours, one square is darker than the other, and nobody can say that it stands for twice as much."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

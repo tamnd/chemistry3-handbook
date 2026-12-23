@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure f5-04-two-axes-one-story from figs/F5/f5-04-truth.py, function two_axes; no label -->
-<metadata id="m3-figure">{"name": "f5-04-two-axes-one-story", "source": "figs/F5/f5-04-truth.py", "function": "two_axes", "labels": [], "sha256": "16489c658543983b5a1a579a325af764a0e1f35a7a702d18c0671875a1b2eaba", "kind": "graph", "alt": "Two invented curves over ten years, one from 20 to 24 and one from 300 to 500, each with an axis of its own. On the left the axes are chosen so that the curves lie on each other. On the right the same curves have other axes, and one runs flat below the other."}</metadata>
+<!-- figure f5-04-two-axes-one-story from figs/F5/f5-04-truth.py, function two_axes; fig:plt-two-axes -->
+<metadata id="m3-figure">{"name": "f5-04-two-axes-one-story", "source": "figs/F5/f5-04-truth.py", "function": "two_axes", "labels": ["fig:plt-two-axes"], "sha256": "da9843e1c28b465188098633bde73cd3caaa90f5bc4907e5d7e34eedd67ded00", "kind": "graph", "alt": "Two invented curves over ten years, one from 20 to 24 and one from 300 to 500, each with an axis of its own. On the left the axes are chosen so that the curves lie on each other. On the right the same curves have other axes, and one runs flat below the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

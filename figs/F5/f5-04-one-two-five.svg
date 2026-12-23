@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.82pt" height="93.67pt" viewBox="0 0 352.82 93.67">
-<!-- figure f5-04-one-two-five from figs/F5/f5-04-ticks.py, function one_two_five; no label -->
-<metadata id="m3-figure">{"name": "f5-04-one-two-five", "source": "figs/F5/f5-04-ticks.py", "function": "one_two_five", "labels": [], "sha256": "ee0f07d7b317ed71af697a813d0ed91d7910a95dedb420886620ad3bb2e2f659", "kind": "drawing", "alt": "The steps 1, 2, 5, 10, 20, 50 and 100 on a line where equal distances are equal factors. From one step to the next the factor is 2, 2.5 and 2 again and again, so the steps have almost the same distance."}</metadata>
+<!-- figure f5-04-one-two-five from figs/F5/f5-04-ticks.py, function one_two_five; fig:plt-ladder -->
+<metadata id="m3-figure">{"name": "f5-04-one-two-five", "source": "figs/F5/f5-04-ticks.py", "function": "one_two_five", "labels": ["fig:plt-ladder"], "sha256": "ee0f07d7b317ed71af697a813d0ed91d7910a95dedb420886620ad3bb2e2f659", "kind": "drawing", "alt": "The steps 1, 2, 5, 10, 20, 50 and 100 on a line where equal distances are equal factors. From one step to the next the factor is 2, 2.5 and 2 again and again, so the steps have almost the same distance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

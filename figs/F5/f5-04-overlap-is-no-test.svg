@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure f5-04-overlap-is-no-test from figs/F5/f5-04-bars.py, function overlap; no label -->
-<metadata id="m3-figure">{"name": "f5-04-overlap-is-no-test", "source": "figs/F5/f5-04-bars.py", "function": "overlap", "labels": [], "sha256": "1763f9dd996bad28656dd7811c128713dd44db43b3e0477faf63e2f4f7a56625", "kind": "graph", "alt": "Two pairs of means of ten readings each. On the left the lines are intervals of 95 percent, they overlap, and still the difference of 2.2 with plus and minus 1.9 does not hold zero. On the right the lines are uncertainties of the mean, there is a gap between them, and the difference of 1.5 with plus and minus 1.9 holds zero."}</metadata>
+<!-- figure f5-04-overlap-is-no-test from figs/F5/f5-04-bars.py, function overlap; fig:plt-overlap -->
+<metadata id="m3-figure">{"name": "f5-04-overlap-is-no-test", "source": "figs/F5/f5-04-bars.py", "function": "overlap", "labels": ["fig:plt-overlap"], "sha256": "1763f9dd996bad28656dd7811c128713dd44db43b3e0477faf63e2f4f7a56625", "kind": "graph", "alt": "Two pairs of means of ten readings each. On the left the lines are intervals of 95 percent, they overlap, and still the difference of 2.2 with plus and minus 1.9 does not hold zero. On the right the lines are uncertainties of the mean, there is a gap between them, and the difference of 1.5 with plus and minus 1.9 holds zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

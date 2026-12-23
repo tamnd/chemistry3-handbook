@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
-<!-- figure f5-04-lab-seven-faults from figs/F5/f5-04-lab.py, function faults; no label -->
-<metadata id="m3-figure">{"name": "f5-04-lab-seven-faults", "source": "figs/F5/f5-04-lab.py", "function": "faults", "labels": [], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "drawing", "alt": "A table with the seven faults of the bad plot. No quantity and no unit. The axis runs upside down. Ticks at 2012.3 and 2019.6. A line and no points. Yellow on white paper. Little lines with no words. Fourteen years are missing. Beside each fault stands what it does and its repair."}</metadata>
+<!-- figure f5-04-lab-seven-faults from figs/F5/f5-04-lab.py, function faults; fig:plt-seven -->
+<metadata id="m3-figure">{"name": "f5-04-lab-seven-faults", "source": "figs/F5/f5-04-lab.py", "function": "faults", "labels": ["fig:plt-seven"], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "drawing", "alt": "A table with the seven faults of the bad plot. No quantity and no unit. The axis runs upside down. Ticks at 2012.3 and 2019.6. A line and no points. Yellow on white paper. Little lines with no words. Fourteen years are missing. Beside each fault stands what it does and its repair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

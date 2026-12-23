@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure f5-04-error-plot-is-neutral from figs/F5/f5-04-lab.py, function neutral; no label -->
-<metadata id="m3-figure">{"name": "f5-04-error-plot-is-neutral", "source": "figs/F5/f5-04-lab.py", "function": "neutral", "labels": [], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "graph", "alt": "The same five invented yields, 71, 72, 71, 73 and 74 percent, twice. In a window from 0 to 100 they lie on a flat line under the words: nothing changed. In a window from 70 to 75 they climb steeply under the words: a great step forward."}</metadata>
+<!-- figure f5-04-error-plot-is-neutral from figs/F5/f5-04-lab.py, function neutral; fig:plt-neutral -->
+<metadata id="m3-figure">{"name": "f5-04-error-plot-is-neutral", "source": "figs/F5/f5-04-lab.py", "function": "neutral", "labels": ["fig:plt-neutral"], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "graph", "alt": "The same five invented yields, 71, 72, 71, 73 and 74 percent, twice. In a window from 0 to 100 they lie on a flat line under the words: nothing changed. In a window from 70 to 75 they climb steeply under the words: a great step forward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

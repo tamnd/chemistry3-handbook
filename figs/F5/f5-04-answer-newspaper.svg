@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure f5-04-answer-newspaper from figs/F5/f5-04-lab.py, function answer; no label -->
-<metadata id="m3-figure">{"name": "f5-04-answer-newspaper", "source": "figs/F5/f5-04-lab.py", "function": "answer", "labels": [], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "graph", "alt": "The six invented values of the river as open rings, each at its true year on an axis from 1990 to 2025. The axis on the left says nitrate in milligram per litre and goes from 0 to 30. The rings rise from 24.1 to 24.9."}</metadata>
+<!-- figure f5-04-answer-newspaper from figs/F5/f5-04-lab.py, function answer; fig:plt-newspaper-good -->
+<metadata id="m3-figure">{"name": "f5-04-answer-newspaper", "source": "figs/F5/f5-04-lab.py", "function": "answer", "labels": ["fig:plt-newspaper-good"], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "graph", "alt": "The six invented values of the river as open rings, each at its true year on an axis from 1990 to 2025. The axis on the left says nitrate in milligram per litre and goes from 0 to 30. The rings rise from 24.1 to 24.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

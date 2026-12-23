@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.51pt" height="90.07pt" viewBox="0 0 351.51 90.07">
-<!-- figure f5-04-check-grey from figs/F5/f5-04-colour.py, function check_grey; no label -->
-<metadata id="m3-figure">{"name": "f5-04-check-grey", "source": "figs/F5/f5-04-colour.py", "function": "check_grey", "labels": [], "sha256": "09240f4e157cd6035efb14682ee7ae579c3601ff04982cc7f0350ab31832f082", "kind": "graph", "alt": "Four pairs of colours, named A to D. A is yellow and dark green, B is blue and dark red, C is black and orange, D is dark green and sky blue."}</metadata>
+<!-- figure f5-04-check-grey from figs/F5/f5-04-colour.py, function check_grey; fig:plt-check-grey -->
+<metadata id="m3-figure">{"name": "f5-04-check-grey", "source": "figs/F5/f5-04-colour.py", "function": "check_grey", "labels": ["fig:plt-check-grey"], "sha256": "1554caceef245789cbb2c3c60cef5431c76de7b3c27dbbce142a5cc5dcf82516", "kind": "graph", "alt": "Four pairs of colours, named A to D. A is yellow and dark green, B is blue and dark red, C is black and orange, D is dark green and sky blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

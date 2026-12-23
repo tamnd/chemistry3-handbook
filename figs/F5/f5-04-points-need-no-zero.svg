@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure f5-04-points-need-no-zero from figs/F5/f5-04-truth.py, function points_no_zero; no label -->
-<metadata id="m3-figure">{"name": "f5-04-points-need-no-zero", "source": "figs/F5/f5-04-truth.py", "function": "points_no_zero", "labels": [], "sha256": "16489c658543983b5a1a579a325af764a0e1f35a7a702d18c0671875a1b2eaba", "kind": "graph", "alt": "Thirteen invented readings of the temperature of a room during one day. On an axis from 0 to 300 kelvin they lie on a flat line. On an axis from 18 to 24 degrees Celsius they rise from 19 in the morning to 22.5 in the afternoon and fall again."}</metadata>
+<!-- figure f5-04-points-need-no-zero from figs/F5/f5-04-truth.py, function points_no_zero; fig:plt-room -->
+<metadata id="m3-figure">{"name": "f5-04-points-need-no-zero", "source": "figs/F5/f5-04-truth.py", "function": "points_no_zero", "labels": ["fig:plt-room"], "sha256": "da9843e1c28b465188098633bde73cd3caaa90f5bc4907e5d7e34eedd67ded00", "kind": "graph", "alt": "Thirteen invented readings of the temperature of a room during one day. On an axis from 0 to 300 kelvin they lie on a flat line. On an axis from 18 to 24 degrees Celsius they rise from 19 in the morning to 22.5 in the afternoon and fall again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

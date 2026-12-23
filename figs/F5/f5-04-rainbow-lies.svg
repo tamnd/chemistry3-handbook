@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure f5-04-rainbow-lies from figs/F5/f5-04-colour.py, function lies; no label -->
-<metadata id="m3-figure">{"name": "f5-04-rainbow-lies", "source": "figs/F5/f5-04-colour.py", "function": "lies", "labels": [], "sha256": "1554caceef245789cbb2c3c60cef5431c76de7b3c27dbbce142a5cc5dcf82516", "kind": "graph", "alt": "A smooth computed hill, first as a line, then as strips of colour. In the rainbow from blue over green and yellow to red the strip shows sharp bands, and its grey copy is light in the middle of each slope and dark at the top. In a scale with even steps of lightness the strip and its grey copy grow lighter all the way to the top."}</metadata>
+<!-- figure f5-04-rainbow-lies from figs/F5/f5-04-colour.py, function lies; fig:plt-rainbow -->
+<metadata id="m3-figure">{"name": "f5-04-rainbow-lies", "source": "figs/F5/f5-04-colour.py", "function": "lies", "labels": ["fig:plt-rainbow"], "sha256": "1554caceef245789cbb2c3c60cef5431c76de7b3c27dbbce142a5cc5dcf82516", "kind": "graph", "alt": "A smooth computed hill, first as a line, then as strips of colour. In the rainbow from blue over green and yellow to red the strip shows sharp bands, and its grey copy is light in the middle of each slope and dark at the top. In a scale with even steps of lightness the strip and its grey copy grow lighter all the way to the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

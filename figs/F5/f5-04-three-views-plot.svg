@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.53pt" height="116.58pt" viewBox="0 0 374.53 116.58">
-<!-- figure f5-04-three-views-plot from figs/F5/f5-04-place.py, function three_views; no label -->
-<metadata id="m3-figure">{"name": "f5-04-three-views-plot", "source": "figs/F5/f5-04-place.py", "function": "three_views", "labels": [], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "three-views", "alt": "Three views of a dye that fades. What you see: a lamp shines on a cup with a pale blue liquid. What the particles do: 24 molecules of the dye in water, and 12 of them are changed and have no colour any more. What the symbols say: twelve open rings that fall from 0.21 to 0.08 over 60 seconds."}</metadata>
+<!-- figure f5-04-three-views-plot from figs/F5/f5-04-place.py, function three_views; fig:plt-three-views -->
+<metadata id="m3-figure">{"name": "f5-04-three-views-plot", "source": "figs/F5/f5-04-place.py", "function": "three_views", "labels": ["fig:plt-three-views"], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "three-views", "alt": "Three views of a dye that fades. What you see: a lamp shines on a cup with a pale blue liquid. What the particles do: 24 molecules of the dye in water, and 12 of them are changed and have no colour any more. What the symbols say: twelve open rings that fall from 0.21 to 0.08 over 60 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure f5-04-repaired-plot from figs/F5/f5-04-lab.py, function repaired; no label -->
-<metadata id="m3-figure">{"name": "f5-04-repaired-plot", "source": "figs/F5/f5-04-lab.py", "function": "repaired", "labels": [], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "graph", "alt": "The repaired plot. 35 filled points, the yearly means from 1991 to 2025, fall from minus 109 to minus 846 per meg, a little faster in the later years. The axis on the left says change of O2/N2 in per meg and goes from minus 900 to 0, the axis below has the years 1990, 1995 and so on."}</metadata>
+<!-- figure f5-04-repaired-plot from figs/F5/f5-04-lab.py, function repaired; fig:plt-repaired -->
+<metadata id="m3-figure">{"name": "f5-04-repaired-plot", "source": "figs/F5/f5-04-lab.py", "function": "repaired", "labels": ["fig:plt-repaired"], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "graph", "alt": "The repaired plot. 35 filled points, the yearly means from 1991 to 2025, fall from minus 109 to minus 846 per meg, a little faster in the later years. The axis on the left says change of O2/N2 in per meg and goes from minus 900 to 0, the axis below has the years 1990, 1995 and so on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure f5-04-lift-the-floor from figs/F5/f5-04-truth.py, function lift; no label -->
-<metadata id="m3-figure">{"name": "f5-04-lift-the-floor", "source": "figs/F5/f5-04-truth.py", "function": "lift", "labels": [], "sha256": "16489c658543983b5a1a579a325af764a0e1f35a7a702d18c0671875a1b2eaba", "kind": "graph", "alt": "Two bars for 102 and 100 on an axis that begins at 95. The first bar is 1.4 times as long as the second, but the first number is only 1.02 times the second one."}</metadata>
+<!-- figure f5-04-lift-the-floor from figs/F5/f5-04-truth.py, function lift; fig:plt-lift -->
+<metadata id="m3-figure">{"name": "f5-04-lift-the-floor", "source": "figs/F5/f5-04-truth.py", "function": "lift", "labels": ["fig:plt-lift"], "sha256": "da9843e1c28b465188098633bde73cd3caaa90f5bc4907e5d7e34eedd67ded00", "kind": "graph", "alt": "Two bars for 102 and 100 on an axis that begins at 95. The first bar is 1.4 times as long as the second, but the first number is only 1.02 times the second one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

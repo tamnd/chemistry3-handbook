@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
-<!-- figure f5-04-check-pixel from figs/F5/f5-04-place.py, function check_pixel; no label -->
-<metadata id="m3-figure">{"name": "f5-04-check-pixel", "source": "figs/F5/f5-04-place.py", "function": "check_pixel", "labels": [], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "graph", "alt": "A plot on a sheet of 480 by 370 pixels. The time goes from 0 to 80 minutes between the pixels 60 and 460, the concentration from 0 to 3 millimole per litre between the pixels 320 and 20. One open ring stands at pixel 310 along x and pixel 120 along y."}</metadata>
+<!-- figure f5-04-check-pixel from figs/F5/f5-04-place.py, function check_pixel; fig:plt-check-pixel -->
+<metadata id="m3-figure">{"name": "f5-04-check-pixel", "source": "figs/F5/f5-04-place.py", "function": "check_pixel", "labels": ["fig:plt-check-pixel"], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "graph", "alt": "A plot on a sheet of 480 by 370 pixels. The time goes from 0 to 80 minutes between the pixels 60 and 460, the concentration from 0 to 3 millimole per litre between the pixels 320 and 20. One open ring stands at pixel 310 along x and pixel 120 along y."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

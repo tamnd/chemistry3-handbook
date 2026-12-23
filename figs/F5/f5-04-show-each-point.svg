@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
-<!-- figure f5-04-show-each-point from figs/F5/f5-04-truth.py, function each_point; no label -->
-<metadata id="m3-figure">{"name": "f5-04-show-each-point", "source": "figs/F5/f5-04-truth.py", "function": "each_point", "labels": [], "sha256": "16489c658543983b5a1a579a325af764a0e1f35a7a702d18c0671875a1b2eaba", "kind": "graph", "alt": "Eight readings, 7, 8, 9, 10, 10, 11, 12 and 13, drawn twice. On the left all stand above each other, and only seven rings can be seen, because two readings are equal. On the right the two equal readings stand side by side, and all eight can be counted."}</metadata>
+<!-- figure f5-04-show-each-point from figs/F5/f5-04-truth.py, function each_point; fig:plt-show-each -->
+<metadata id="m3-figure">{"name": "f5-04-show-each-point", "source": "figs/F5/f5-04-truth.py", "function": "each_point", "labels": ["fig:plt-show-each"], "sha256": "da9843e1c28b465188098633bde73cd3caaa90f5bc4907e5d7e34eedd67ded00", "kind": "graph", "alt": "Eight readings, 7, 8, 9, 10, 10, 11, 12 and 13, drawn twice. On the left all stand above each other, and only seven rings can be seen, because two readings are equal. On the right the two equal readings stand side by side, and all eight can be counted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

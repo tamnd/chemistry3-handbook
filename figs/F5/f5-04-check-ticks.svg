@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure f5-04-check-ticks from figs/F5/f5-04-ticks.py, function check_ticks; no label -->
-<metadata id="m3-figure">{"name": "f5-04-check-ticks", "source": "figs/F5/f5-04-ticks.py", "function": "check_ticks", "labels": [], "sha256": "ee0f07d7b317ed71af697a813d0ed91d7910a95dedb420886620ad3bb2e2f659", "kind": "graph", "alt": "A range from 0.4 to 9.7 and three proposals for ticks. A has 0.40, 2.26, 4.12, 5.98, 7.84 and 9.70. B has 2, 4, 6 and 8. C has the nine numbers from 1 to 9."}</metadata>
+<!-- figure f5-04-check-ticks from figs/F5/f5-04-ticks.py, function check_ticks; fig:plt-check-ticks -->
+<metadata id="m3-figure">{"name": "f5-04-check-ticks", "source": "figs/F5/f5-04-ticks.py", "function": "check_ticks", "labels": ["fig:plt-check-ticks"], "sha256": "ee0f07d7b317ed71af697a813d0ed91d7910a95dedb420886620ad3bb2e2f659", "kind": "graph", "alt": "A range from 0.4 to 9.7 and three proposals for ticks. A has 0.40, 2.26, 4.12, 5.98, 7.84 and 9.70. B has 2, 4, 6 and 8. C has the nine numbers from 1 to 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

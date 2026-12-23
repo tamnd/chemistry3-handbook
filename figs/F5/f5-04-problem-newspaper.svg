@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure f5-04-problem-newspaper from figs/F5/f5-04-lab.py, function newspaper; no label -->
-<metadata id="m3-figure">{"name": "f5-04-problem-newspaper", "source": "figs/F5/f5-04-lab.py", "function": "newspaper", "labels": [], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "graph", "alt": "An invented picture from a newspaper with the headline: Our river, nitrate climbs and climbs. Six bars of equal distance for the years 1995, 2005, 2015, 2020, 2022 and 2023 grow from a short stump to nine times its height. The axis begins at 24 and has no unit."}</metadata>
+<!-- figure f5-04-problem-newspaper from figs/F5/f5-04-lab.py, function newspaper; fig:plt-newspaper -->
+<metadata id="m3-figure">{"name": "f5-04-problem-newspaper", "source": "figs/F5/f5-04-lab.py", "function": "newspaper", "labels": ["fig:plt-newspaper"], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "graph", "alt": "An invented picture from a newspaper with the headline: Our river, nitrate climbs and climbs. Six bars of equal distance for the years 1995, 2005, 2015, 2020, 2022 and 2023 grow from a short stump to nine times its height. The axis begins at 24 and has no unit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

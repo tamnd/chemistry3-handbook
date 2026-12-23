@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure f5-04-bar-with-words from figs/F5/f5-04-bars.py, function with_words; no label -->
-<metadata id="m3-figure">{"name": "f5-04-bar-with-words", "source": "figs/F5/f5-04-bars.py", "function": "with_words", "labels": [], "sha256": "1763f9dd996bad28656dd7811c128713dd44db43b3e0477faf63e2f4f7a56625", "kind": "drawing", "alt": "One point with a line, and two captions. The first says: mean with error bar. It is marked as wrong. The second says: mean of 10 readings, the line is plus and minus one standard uncertainty of the mean. It is marked as right."}</metadata>
+<!-- figure f5-04-bar-with-words from figs/F5/f5-04-bars.py, function with_words; fig:plt-bar-words -->
+<metadata id="m3-figure">{"name": "f5-04-bar-with-words", "source": "figs/F5/f5-04-bars.py", "function": "with_words", "labels": ["fig:plt-bar-words"], "sha256": "1763f9dd996bad28656dd7811c128713dd44db43b3e0477faf63e2f4f7a56625", "kind": "drawing", "alt": "One point with a line, and two captions. The first says: mean with error bar. It is marked as wrong. The second says: mean of 10 readings, the line is plus and minus one standard uncertainty of the mean. It is marked as right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure f5-04-opening-two-bars from figs/F5/f5-04-place.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "f5-04-opening-two-bars", "source": "figs/F5/f5-04-place.py", "function": "opening", "labels": [], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "graph", "alt": "One table with two invented numbers, new 102 and old 100. On the left the two are drawn as bars on an axis that begins at 98, and the first bar is twice as high as the second. On the right the axis begins at 0, and the two bars are almost equally high."}</metadata>
+<!-- figure f5-04-opening-two-bars from figs/F5/f5-04-place.py, function opening; fig:plt-opening -->
+<metadata id="m3-figure">{"name": "f5-04-opening-two-bars", "source": "figs/F5/f5-04-place.py", "function": "opening", "labels": ["fig:plt-opening"], "sha256": "e5f89e720e5a19517d9653f9a9872554a512fe320256eced66ebc8633ee99856", "kind": "graph", "alt": "One table with two invented numbers, new 102 and old 100. On the left the two are drawn as bars on an axis that begins at 98, and the first bar is twice as high as the second. On the right the axis begins at 0, and the two bars are almost equally high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

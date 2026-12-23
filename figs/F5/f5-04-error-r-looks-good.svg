@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure f5-04-error-r-looks-good from figs/F5/f5-04-lab.py, function looks_good; no label -->
-<metadata id="m3-figure">{"name": "f5-04-error-r-looks-good", "source": "figs/F5/f5-04-lab.py", "function": "looks_good", "labels": [], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "graph", "alt": "Six invented readings of a dye that fades, twice. On the left a smooth line goes through every point, and it has two hills and two valleys that nobody measured. On the right the computed curve of a steady fading passes near the points and has no hill."}</metadata>
+<!-- figure f5-04-error-r-looks-good from figs/F5/f5-04-lab.py, function looks_good; fig:plt-smooth -->
+<metadata id="m3-figure">{"name": "f5-04-error-r-looks-good", "source": "figs/F5/f5-04-lab.py", "function": "looks_good", "labels": ["fig:plt-smooth"], "sha256": "75f192e74a82dfed6fef391328184d588d32636cddf1e43cde9ee226634bbfd5", "kind": "graph", "alt": "Six invented readings of a dye that fades, twice. On the left a smooth line goes through every point, and it has two hills and two valleys that nobody measured. On the right the computed curve of a steady fading passes near the points and has no hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

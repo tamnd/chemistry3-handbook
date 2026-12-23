@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.88pt" height="161.68pt" viewBox="0 0 365.88 161.68">
-<!-- figure f5-04-more-readings-shorter-bar from figs/F5/f5-04-bars.py, function more; no label -->
-<metadata id="m3-figure">{"name": "f5-04-more-readings-shorter-bar", "source": "figs/F5/f5-04-bars.py", "function": "more", "labels": [], "sha256": "1763f9dd996bad28656dd7811c128713dd44db43b3e0477faf63e2f4f7a56625", "kind": "graph", "alt": "Means of 4, 10, 40 and 160 readings with the standard deviation 2.0. The light line for the spread stays at plus and minus 2.0. The dark line for the uncertainty of the mean gets shorter: 1.0, 0.63, 0.32 and 0.16."}</metadata>
+<!-- figure f5-04-more-readings-shorter-bar from figs/F5/f5-04-bars.py, function more; fig:plt-more -->
+<metadata id="m3-figure">{"name": "f5-04-more-readings-shorter-bar", "source": "figs/F5/f5-04-bars.py", "function": "more", "labels": ["fig:plt-more"], "sha256": "1763f9dd996bad28656dd7811c128713dd44db43b3e0477faf63e2f4f7a56625", "kind": "graph", "alt": "Means of 4, 10, 40 and 160 readings with the standard deviation 2.0. The light line for the spread stays at plus and minus 2.0. The dark line for the uncertainty of the mean gets shorter: 1.0, 0.63, 0.32 and 0.16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
