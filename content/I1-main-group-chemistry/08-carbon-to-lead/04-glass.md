@@ -46,7 +46,7 @@ How stiff three glasses are over the temperature. The viscosity $\eta$ says how 
 
 With soda and nothing else you would get a glass that water dissolves. The sodium ions leave, and the ends of the frame follow. Calcium has two charges and holds two ends at once, so lime goes in too. The recipe of windows and bottles is thus a compromise with three partners: sand for the frame, soda to cut it, and lime to keep the rain out.
 
-Lead oxide cuts the frame as well, and it makes the glass heavy and full of sparkle. A glass with 45 percent $\ce{PbO}$ softens 110 degrees lower [@napolitano1974]. Remember it when you come to Section 8.6.
+Lead oxide cuts the frame as well, and it makes the glass heavy and full of sparkle. A glass with 45 percent $\ce{PbO}$ reaches the same softness more than 110 degrees lower [@napolitano1974]. Remember it when you come to Section 8.6.
 
 ## Is a window a slow liquid? {#sec:sil-flow}
 

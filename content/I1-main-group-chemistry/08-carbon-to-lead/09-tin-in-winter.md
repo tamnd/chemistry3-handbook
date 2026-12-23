@@ -38,6 +38,6 @@ One calorie is 4.184 J.
 
 **Turned round.** With 286.35 K you get 2121 J/mol, or 0.507 kcal/mol. It rounds to 0.51, and the table has 0.50. One unit in the last digit: that is the whole quarrel between 9 and 13 °C. So the table is not bad. We asked it a question that needs three digits, and it has two.
 
-There is a lesson for the laboratory in this. If you want the *temperature* of a balance, do not compute it from heats. Look for the place where neither solid grows. Then use the temperature to make the heat better. Many heats in the tables were found in this way.
+There is a lesson for the laboratory in this. If you want the *temperature* of a balance, do not compute it from heats. Look for the place where neither solid grows. Then use the temperature to make the heat better, as you did in step 5.
 
 **Going down.** You get +29, −69, −291 and −365 J/mol. The push grows and grows as it gets colder. But at −30 to −40 °C the change is fastest, and in still greater cold it becomes slow again. The push does not explain this. The second reason is the hill: fewer and fewer atoms can climb it. @fig:sil-diamond-uphill told you the same about diamond, where the push is 2900 J/mol and nothing moves in your lifetime.

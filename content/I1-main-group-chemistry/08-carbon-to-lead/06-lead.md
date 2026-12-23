@@ -24,7 +24,7 @@ Why two? The two electrons that stay are s electrons, close to a heavy nucleus. 
 
 ## What people liked about it {#sec:sil-lead-use}
 
-Now the other side of the story. Lead is soft enough to bend by hand, and damp air covers it with a skin of oxide and carbonate that protects the rest [@atsdrlead2020]. So it makes pipes that are easy to lay and that last. Its Latin name, *plumbum*, still sits in the word *plumber*. Its carbonate is the white of old paints. Its oxide makes glazes and glasses that melt early: the lead glass of @fig:sil-soften was soft 116 degrees before window glass. And from the early 1920s oil companies mixed a compound with four ethyl groups, tetraethyl lead, into petrol, for engines that knock less [@epa1996].
+Now the other side of the story. Lead is soft enough to bend by hand, and damp air covers it with a skin of oxide and carbonate that protects the rest [@atsdrlead2020]. So it makes pipes that are easy to lay and that last. Its Latin name, *plumbum*, still sits in the word *plumber*. Its carbonate is the white of old paints. Its oxide makes glazes and glasses that melt early: the lead glass of @fig:sil-soften is as soft at 613 °C as window glass at 729. And from the early 1920s oil companies mixed a compound with four ethyl groups, tetraethyl lead, into petrol, for engines that knock less [@epa1996].
 
 ::: figure fig:sil-ways-in {fig=i1-08-lead-in-roman-and-modern width=1}
 Four uses and the way from each into a body. Water and food carry it from pipes and glazes, dust from paint, air and dust from petrol.

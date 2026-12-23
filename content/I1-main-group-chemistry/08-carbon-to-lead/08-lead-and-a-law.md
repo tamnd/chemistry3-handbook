@@ -10,7 +10,7 @@ A law comes, and something gets better. Did the law do it? Newspapers say so in 
 
 You need squared paper, a pencil in two colours, a ruler, a calculator and an hour.
 
-In each survey nurses took blood from children of 1 to 5 years, chosen by lot from the whole United States. The unit is one millionth of a gram of lead in a tenth of a litre of blood, µg/dL. "Middle" is the median: half of the children had less. "High" is the 95th percentile: 95 of 100 children had less [@epaace2026].
+Each survey took blood from children of 1 to 5 years, chosen so that they stand for all children of the United States. The unit is one millionth of a gram of lead in a tenth of a litre of blood, µg/dL. "Middle" is the median: half of the children had less. "High" is the 95th percentile: 95 of 100 children had less [@epaace2026].
 
 | Survey | Middle | High |
 | --- | --: | --: |
