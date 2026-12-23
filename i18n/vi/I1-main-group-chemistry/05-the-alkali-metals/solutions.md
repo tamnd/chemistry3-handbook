@@ -50,7 +50,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:alm-three-burnings
-Các điện tích cộng lại phải bằng không. Hai $\ce{Li+}$ đứng cạnh một $\ce{O^2-}$, hai $\ce{Na+}$ cạnh một $\ce{O2^2-}$, và một $\ce{Rb+}$ cạnh một $\ce{O2-}$. Lấy điện tích của ion chia cho số nguyên tử oxygen trong đó thì được số oxi hoá: $-2$, $-2/2 = -1$ và $-1/2$.
+Các điện tích cộng lại phải bằng 0. Hai $\ce{Li+}$ đứng cạnh một $\ce{O^2-}$, hai $\ce{Na+}$ cạnh một $\ce{O2^2-}$, và một $\ce{Rb+}$ cạnh một $\ce{O2-}$. Lấy điện tích của ion chia cho số nguyên tử oxygen trong đó thì được số oxi hoá: $-2$, $-2/2 = -1$ và $-1/2$.
 
 Với khối lượng, hãy lấy lithium làm mẫu: $16{,}00/(2 \times 6{,}94 + 16{,}00) = 0{,}535$. Rubidium superoxide có hai nguyên tử oxygen cho mỗi nguyên tử kim loại, nhiều hơn hai chất kia. Nhưng một nguyên tử rubidium nặng 85, còn một nguyên tử lithium nặng 7. Phần trăm khối lượng không phải là phép đếm nguyên tử.
 :::

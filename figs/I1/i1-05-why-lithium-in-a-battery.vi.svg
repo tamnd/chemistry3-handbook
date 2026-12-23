@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.71pt" height="162.07pt" viewBox="0 0 348.71 162.07">
 <!-- figure i1-05-why-lithium-in-a-battery from figs/I1/i1-05-a-ring-that-chooses.py, function battery; fig:alm-battery -->
-<metadata id="m3-figure">{"name": "i1-05-why-lithium-in-a-battery", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "battery", "labels": ["fig:alm-battery"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "graph", "sidecar": "a2c48e9c97bae90a54ecae9be812cfd547b5cfb8deb555eb6fe73668381211de", "alt": "Five bars for the charge that one gram of each metal carries: lithium 3862, sodium 1166, potassium 685, rubidium 314 and caesium 202 milliampere-hours."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-why-lithium-in-a-battery", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "battery", "labels": ["fig:alm-battery"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "graph", "sidecar": "e6b505874b32252f74c207033ee03e0dfedeaf22bf3edeb2d7e1cc75e13babc4", "alt": "Five bars for the charge that one gram of each metal carries: lithium 3862, sodium 1166, potassium 685, rubidium 314 and caesium 202 milliampere-hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

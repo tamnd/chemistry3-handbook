@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure i1-05-three-anions-of-oxygen from figs/I1/i1-05-three-oxides.py, function anions; fig:alm-three-anions -->
-<metadata id="m3-figure">{"name": "i1-05-three-anions-of-oxygen", "source": "figs/I1/i1-05-three-oxides.py", "function": "anions", "labels": ["fig:alm-three-anions"], "sha256": "49bc004f19e7d9c8a4714356f2040498d00765aad5dca1364fde2018478959d8", "kind": "particles", "sidecar": "18fb65ebb60ab311843df315934b857903086a59322b1da2a400952768b62c25", "alt": "Four pictures at one scale. The oxygen molecule, two atoms 1.21 angstrom apart. The superoxide ion, one electron more, 1.28. The peroxide ion, two electrons more, 1.49. Two oxide ions, four electrons more, each a large ball for itself."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-three-anions-of-oxygen", "source": "figs/I1/i1-05-three-oxides.py", "function": "anions", "labels": ["fig:alm-three-anions"], "sha256": "49bc004f19e7d9c8a4714356f2040498d00765aad5dca1364fde2018478959d8", "kind": "particles", "sidecar": "de378be23172a0acb475a065a7966af6f03200f6b3b2bfbd54632a936a03b238", "alt": "Four pictures at one scale. The oxygen molecule, two atoms 1.21 angstrom apart. The superoxide ion, one electron more, 1.28. The peroxide ion, two electrons more, 1.49. Two oxide ions, four electrons more, each a large ball for itself."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

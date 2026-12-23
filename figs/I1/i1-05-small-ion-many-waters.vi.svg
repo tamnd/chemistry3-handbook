@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.82pt" height="194.47pt" viewBox="0 0 351.82 194.47">
 <!-- figure i1-05-small-ion-many-waters from figs/I1/i1-05-why-lithium-is-first.py, function crowd; fig:alm-waters -->
-<metadata id="m3-figure">{"name": "i1-05-small-ion-many-waters", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "crowd", "labels": ["fig:alm-waters"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "particles", "sidecar": "629203b02895675dc97201c3224a0d7f09197a9b1a4c77c5ca3663e8cd840eda", "alt": "Two ions among water molecules at one scale. Left, a small lithium ion with four water molecules close around it. Right, a large caesium ion with six water molecules further out, with gaps, and two of them turning away. The oxygen atoms point to the ion, the hydrogen atoms away."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-small-ion-many-waters", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "crowd", "labels": ["fig:alm-waters"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "particles", "sidecar": "c756bdb8d4ebce4ec40b9d87a6d92ac0735750bebcfbb60653d343e31712fbee", "alt": "Two ions among water molecules at one scale. Left, a small lithium ion with four water molecules close around it. Right, a large caesium ion with six water molecules further out, with gaps, and two of them turning away. The oxygen atoms point to the ion, the hydrogen atoms away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

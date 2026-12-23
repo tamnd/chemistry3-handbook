@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.64pt" height="194.67pt" viewBox="0 0 360.64 194.67">
 <!-- figure i1-05-large-with-large from figs/I1/i1-05-three-oxides.py, function large; fig:alm-large -->
-<metadata id="m3-figure">{"name": "i1-05-large-with-large", "source": "figs/I1/i1-05-three-oxides.py", "function": "large", "labels": ["fig:alm-large"], "sha256": "49bc004f19e7d9c8a4714356f2040498d00765aad5dca1364fde2018478959d8", "kind": "particles", "sidecar": "18fb65ebb60ab311843df315934b857903086a59322b1da2a400952768b62c25", "alt": "Two pairs of pictures at one scale. Left, beside a small lithium ion a large anion is exchanged for a smaller one, and the distance shrinks from 245 to 205 picometres, by 16 percent. Right, beside a large caesium ion the same exchange takes the distance from 354 to 314, by 11 percent."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-large-with-large", "source": "figs/I1/i1-05-three-oxides.py", "function": "large", "labels": ["fig:alm-large"], "sha256": "49bc004f19e7d9c8a4714356f2040498d00765aad5dca1364fde2018478959d8", "kind": "particles", "sidecar": "de378be23172a0acb475a065a7966af6f03200f6b3b2bfbd54632a936a03b238", "alt": "Two pairs of pictures at one scale. Left, beside a small lithium ion a large anion is exchanged for a smaller one, and the distance shrinks from 245 to 205 picometres, by 16 percent. Right, beside a large caesium ion the same exchange takes the distance from 354 to 314, by 11 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

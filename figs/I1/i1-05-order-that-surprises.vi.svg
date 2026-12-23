@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.24pt" height="176.47pt" viewBox="0 0 350.24 176.47">
 <!-- figure i1-05-order-that-surprises from figs/I1/i1-05-why-lithium-is-first.py, function order; fig:alm-order -->
-<metadata id="m3-figure">{"name": "i1-05-order-that-surprises", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "order", "labels": ["fig:alm-order"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "graph", "sidecar": "629203b02895675dc97201c3224a0d7f09197a9b1a4c77c5ca3663e8cd840eda", "alt": "Two graphs over lithium, sodium, potassium, rubidium and caesium. Left, the price of the first electron falls all the way, from 520 to 376 kilojoule per mole. Right, the standard potential is -3.040 volts for lithium, rises to -2.714 for sodium, and falls again over -2.936 and -2.943 to -3.027 for caesium."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-order-that-surprises", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "order", "labels": ["fig:alm-order"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "graph", "sidecar": "c756bdb8d4ebce4ec40b9d87a6d92ac0735750bebcfbb60653d343e31712fbee", "alt": "Two graphs over lithium, sodium, potassium, rubidium and caesium. Left, the price of the first electron falls all the way, from 520 to 376 kilojoule per mole. Right, the standard potential is -3.040 volts for lithium, rises to -2.714 for sodium, and falls again over -2.936 and -2.943 to -3.027 for caesium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

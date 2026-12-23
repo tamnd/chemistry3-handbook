@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.1pt" height="165.67pt" viewBox="0 0 349.1 165.67">
 <!-- figure i1-05-check-deep-or-fast from figs/I1/i1-05-why-lithium-is-first.py, function deep_or_fast; fig:alm-deep-or-fast -->
-<metadata id="m3-figure">{"name": "i1-05-check-deep-or-fast", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "deep_or_fast", "labels": ["fig:alm-deep-or-fast"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "drawing", "sidecar": "629203b02895675dc97201c3224a0d7f09197a9b1a4c77c5ca3663e8cd840eda", "alt": "Six numbered cards. 1: Lithium gives 223 kilojoule for a mole. 2: In a moment the water takes the electrons. 3: The potential of sodium is -2.71 volts. 4: Spikes after 0.4 thousandths of a second. 5: The ion is held tightly by its water. 6: A molten metal keeps a fresh surface."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-check-deep-or-fast", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "deep_or_fast", "labels": ["fig:alm-deep-or-fast"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "drawing", "sidecar": "c756bdb8d4ebce4ec40b9d87a6d92ac0735750bebcfbb60653d343e31712fbee", "alt": "Six numbered cards. 1: Lithium gives 223 kilojoule for a mole. 2: In a moment the water takes the electrons. 3: The potential of sodium is -2.71 volts. 4: Spikes after 0.4 thousandths of a second. 5: The ion is held tightly by its water. 6: A molten metal keeps a fresh surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.24pt" height="176.47pt" viewBox="0 0 350.24 176.47">
 <!-- figure i1-05-ring-in-gas-and-water from figs/I1/i1-05-a-ring-that-chooses.py, function gas_and_water; fig:alm-ring-numbers -->
-<metadata id="m3-figure">{"name": "i1-05-ring-in-gas-and-water", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "gas_and_water", "labels": ["fig:alm-ring-numbers"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "graph", "sidecar": "a2c48e9c97bae90a54ecae9be812cfd547b5cfb8deb555eb6fe73668381211de", "alt": "Two groups of five bars. Left, the ring in empty space: 375, 288, 205, 167 and 132 kilojoule per mole, falling from lithium to caesium. Right, in water, with lithium as 1: 1, 14, 47, 12 and 7, with a high top at potassium."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-ring-in-gas-and-water", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "gas_and_water", "labels": ["fig:alm-ring-numbers"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "graph", "sidecar": "e6b505874b32252f74c207033ee03e0dfedeaf22bf3edeb2d7e1cc75e13babc4", "alt": "Two groups of five bars. Left, the ring in empty space: 375, 288, 205, 167 and 132 kilojoule per mole, falling from lithium to caesium. Right, in water, with lithium as 1: 1, 14, 47, 12 and 7, with a high top at potassium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure i1-05-pedersen-by-product from figs/I1/i1-05-a-ring-that-chooses.py, function pedersen; fig:alm-pedersen -->
-<metadata id="m3-figure">{"name": "i1-05-pedersen-by-product", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "pedersen", "labels": ["fig:alm-pedersen"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "story", "sidecar": "a2c48e9c97bae90a54ecae9be812cfd547b5cfb8deb555eb6fe73668381211de", "alt": "Four pictures. One: a dish with a few white threads, 0.4 percent. Two: a glass where the threads lie undissolved, and a glass with a sodium salt, where they are gone. Three: two half rings, and the word twice. Four: a closed ring of eighteen atoms with a sodium ion in its hole."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-pedersen-by-product", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "pedersen", "labels": ["fig:alm-pedersen"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "story", "sidecar": "e6b505874b32252f74c207033ee03e0dfedeaf22bf3edeb2d7e1cc75e13babc4", "alt": "Four pictures. One: a dish with a few white threads, 0.4 percent. Two: a glass where the threads lie undissolved, and a glass with a sodium salt, where they are gone. Three: two half rings, and the word twice. Four: a closed ring of eighteen atoms with a sodium ion in its hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

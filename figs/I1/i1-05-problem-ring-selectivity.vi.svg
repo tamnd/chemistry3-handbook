@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.9pt" height="172.87pt" viewBox="0 0 349.9 172.87">
 <!-- figure i1-05-problem-ring-selectivity from figs/I1/i1-05-problems.py, function selectivity; fig:alm-problem-ring-selectivity -->
-<metadata id="m3-figure">{"name": "i1-05-problem-ring-selectivity", "source": "figs/I1/i1-05-problems.py", "function": "selectivity", "labels": ["fig:alm-problem-ring-selectivity"], "sha256": "8e7022536970cce6778d049e30d37c61b19862e58f02e6540bbd60e2c9301718", "kind": "graph", "sidecar": "7347bcea50c9847a6fad927137e31ce9270b8335bafff0abcf7d9e3611bdbf89", "alt": "For each metal two bars, in kilojoule per mole more than for caesium. The ring gives 242.9 for lithium, 155.9 for sodium, 73.4 for potassium and 34.8 for rubidium. The water gives 248.0, 133.2, 50.4 and 25.0. For caesium both are zero."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-problem-ring-selectivity", "source": "figs/I1/i1-05-problems.py", "function": "selectivity", "labels": ["fig:alm-problem-ring-selectivity"], "sha256": "8e7022536970cce6778d049e30d37c61b19862e58f02e6540bbd60e2c9301718", "kind": "graph", "sidecar": "3fa7ac589ea65deb9aa6b6bcce6ea7e4fcd7b75661d66f7f92410656c4ead7f4", "alt": "For each metal two bars, in kilojoule per mole more than for caesium. The ring gives 242.9 for lithium, 155.9 for sodium, 73.4 for potassium and 34.8 for rubidium. The water gives 248.0, 133.2, 50.4 and 25.0. For caesium both are zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure i1-05-heat-against-haste from figs/I1/i1-05-why-lithium-is-first.py, function haste; fig:alm-heat-haste -->
-<metadata id="m3-figure">{"name": "i1-05-heat-against-haste", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "haste", "labels": ["fig:alm-heat-haste"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "graph", "sidecar": "629203b02895675dc97201c3224a0d7f09197a9b1a4c77c5ca3663e8cd840eda", "alt": "Five bars for the heat of one mole of metal with water: lithium 223, sodium 184, potassium 197, rubidium 195 and caesium 202 kilojoule. Beside the bars stand words: lithium fizzes calmly, sodium melts to a ball, potassium catches fire, rubidium and caesium are violent. An arrow beside the words points down to faster."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-heat-against-haste", "source": "figs/I1/i1-05-why-lithium-is-first.py", "function": "haste", "labels": ["fig:alm-heat-haste"], "sha256": "d5bc7db7c41061c843fa2310dbd89ca8ab3441a21010c41d3e66dca16047d5d3", "kind": "graph", "sidecar": "c756bdb8d4ebce4ec40b9d87a6d92ac0735750bebcfbb60653d343e31712fbee", "alt": "Five bars for the heat of one mole of metal with water: lithium 223, sodium 184, potassium 197, rubidium 195 and caesium 202 kilojoule. Beside the bars stand words: lithium fizzes calmly, sodium melts to a ball, potassium catches fire, rubidium and caesium are violent. An arrow beside the words points down to faster."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
