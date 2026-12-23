@@ -1,0 +1,1 @@
+- Changed: The page budget of P3 comes from the drafts of eleven of its fourteen chapters: 736 pages, of which 640 are the chapters and 64 the solutions. The 30 pages of the front matter and the back matter and the 2 of the index are still those of the plan.
