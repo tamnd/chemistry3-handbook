@@ -15,3 +15,4 @@ uses:
   I1/04: The first ionization energies of hydrogen and of the elements from lithium to fluorine.
   I1/06: The first three ionization energies of magnesium and calcium, and the strong line of radium.
   I1/12: "The first ionization energies of helium, neon, argon, krypton, xenon and radon, which are in data/I1/noble-prices, and the lowest 5d level of the xenon atom, 9.89 eV. Read on 2026-12-23."
+  Q1/11: "The ionization energies of hydrogen, lithium and fluorine."

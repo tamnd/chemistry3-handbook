@@ -10,3 +10,5 @@ pages: "032509"
 doi: 10.1103/PhysRevA.82.032509
 open: true
 note: The energy of two hydrogen atoms at many distances, calculated to more than ten digits. We read the preprint, arXiv:1007.0322. It is the check of the curve in P1, Chapter 9.
+uses:
+  Q1/11: "The known curve of the hydrogen molecule, in the data lab and in the figures."

@@ -268,13 +268,13 @@
   term:
     en: valence bond theory
     vi: thuyết liên kết hoá trị
-  home: Q1/11-two-pictures-of-h2
+  home: Q1/11-two-pictures-of-h2/02-one-at-each-atom
   prerequisites: [antisymmetry]
 - id: configuration-interaction
   term:
     en: configuration interaction
     vi: tương tác cấu hình
-  home: Q1/11-two-pictures-of-h2
+  home: Q1/11-two-pictures-of-h2/04-both-roads-meet
   prerequisites: [molecular-orbital, linear-variation]
 - id: resonance-integral
   term:
