@@ -37,7 +37,7 @@ def grids(name):
         known = ~np.isnan(near)
         mean = np.where(known, near, 0).sum(axis=0) / np.maximum(known.sum(axis=0), 1)
         v = np.where(np.isnan(v) & known.any(axis=0), mean, v)
-    for _ in range(3):                             # the staircase of the grid gets smooth
+    for _ in range(8):                             # the staircase of the grid gets smooth
         mask = (4 * mask + sum(np.roll(mask, s, axis=a) for a in (0, 1) for s in (-1, 1))) / 8
     return n, v, mask
 

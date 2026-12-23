@@ -70,10 +70,10 @@ Carbon dioxide with a plus end and a minus end, as some people draw it, and as i
 @fig:une-map-of-six shows six molecules in the way chemists often draw them. Bring a small plus charge near the molecule. At a blue place it is pulled in, because the minus wins there. At a red place it is pushed away. Most programs for chemists swap the two colours, so read the scale before you read a map.
 
 ::: figure fig:une-map-of-six {fig=s14-05-map-of-six width=1}
-Six molecules in colour. Blue is a little too much minus, red is a little too much plus, and white is neither. All six have the same scale of colour. The maps are computed.
+Six molecules in colour, computed, with one scale for all. Blue is a little too much minus, red is a little too much plus, and white is neither. In HCl hydrogen is at the left. In $\ce{H2O}$ and $\ce{NH3}$ the hydrogen atoms are below.
 :::
 
-Look for two ends. $\ce{HCl}$, $\ce{H2O}$ and $\ce{NH3}$ have a red side and a blue side. $\ce{CO2}$ has colour too, but it is blue at both ends and red around the middle. $\ce{H2}$ and $\ce{CCl4}$ look alike from all sides, or nearly.
+Look for two ends. $\ce{HCl}$, $\ce{H2O}$ and $\ce{NH3}$ have a red side and a blue side. $\ce{CO2}$ has colour too, but it is blue at both ends and red around the middle. $\ce{H2}$ has two equal ends. $\ce{CCl4}$ has pale patches of both colours all around, and no side has more of one colour.
 
 The step from $\ce{CH4}$ to $\ce{CCl4}$ is a good test for the arrows. @fig:une-chlorines-one-by-one changes one H after the other to Cl.
 

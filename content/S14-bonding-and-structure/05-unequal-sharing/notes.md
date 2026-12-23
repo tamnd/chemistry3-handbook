@@ -37,7 +37,7 @@ The share of a charge is the measured dipole moment, divided by the one that a w
 
 The value for NaCl is for one single molecule in a hot gas. In a crystal each ion has six neighbours, and this number does not describe it.
 
-The colour maps are computed with the program PySCF, with the method B3LYP. In this volume plus is red and minus is blue in all pictures, so the maps have these colours too. Most programs paint the minus side red. Tell your class which one is on the wall. The colour shows the electric potential on the surface where the cloud has fallen to a small value. The data set names the value, the scale and the limits.
+The colour maps are computed with the program PySCF, with the method B3LYP. In this volume plus is red and minus is blue in all pictures, so the maps have these colours too. Most programs paint the minus side red. Tell your class which one is on the wall. The colour shows the electric potential on the surface where the cloud has fallen to a small value. The data set names the value, the scale and the limits. A pupil may find the red spot at the far tip of each chlorine atom. The cloud is thin there, and the plus of the nucleus shows through.
 :::
 
 ## For teachers
