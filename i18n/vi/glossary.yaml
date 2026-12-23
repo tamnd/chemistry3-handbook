@@ -457,6 +457,21 @@ entries:
     home: F2
     source: choice of this project
     note: "a series of dilutions is dãy pha loãng. No textbook was opened for this term yet"
+  - en: layers of protection
+    vi: các lớp bảo vệ
+    home: F2
+    source: choice of this project
+    note: "measures that stand one behind another. The text says lớp for one of them. No textbook was opened for this term yet"
+  - en: exposure
+    vi: sự phơi nhiễm
+    home: F2
+    source: choice of this project
+    note: "the way from the hazard to a body. In a sentence the text can say tiếp xúc. No textbook was opened for this term yet"
+  - en: near miss
+    vi: lần suýt gặp nạn
+    home: F2
+    source: choice of this project
+    note: "something went wrong and nobody was hurt. No textbook was opened for this term yet"
   # F3 Measurement and Statistics for Chemists
   - en: measurand
     vi: đại lượng đo
@@ -561,6 +576,11 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994, and the policy AR 07 of the accreditation office"
+  - en: mass fraction
+    vi: phần khối lượng
+    home: F3
+    source: university textbooks
+    note: "the same words as for the quantity w in quantities.yaml. The mole fraction is phần mol"
   # F4 The Language of Chemistry: Names, Formulas and Structures
   - en: skeletal formula
     vi: công thức khung phân tử
@@ -2851,3 +2871,204 @@ entries:
     vi: đánh giá vòng đời
     home: T3
     source: university textbooks
+  # Q1 Quantum Chemistry
+  - en: Schrödinger equation
+    vi: phương trình Schrödinger
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: normalization
+    vi: sự chuẩn hoá
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: particle in a box
+    vi: hạt trong hộp
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: degeneracy
+    vi: sự suy biến
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: operator
+    vi: toán tử
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: expectation value
+    vi: giá trị kì vọng
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: orthogonality
+    vi: tính trực giao
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stationary state
+    vi: trạng thái dừng
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: commutator
+    vi: giao hoán tử
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: uncertainty principle
+    vi: nguyên lí bất định
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: harmonic oscillator
+    vi: dao động tử điều hoà
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: anharmonicity
+    vi: tính phi điều hoà
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: rigid rotor
+    vi: quay tử cứng
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: angular momentum
+    vi: moment động lượng
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Bohr radius
+    vi: bán kính Bohr
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: spherical harmonic
+    vi: hàm cầu điều hoà
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: radial distribution
+    vi: phân bố theo bán kính
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: atomic units
+    vi: đơn vị nguyên tử
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: reduced mass
+    vi: khối lượng rút gọn
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: antisymmetry
+    vi: tính phản đối xứng
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Slater determinant
+    vi: định thức Slater
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: exchange energy
+    vi: năng lượng trao đổi
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: singlet and triplet
+    vi: singlet và triplet
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: trial function
+    vi: hàm thử
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: overlap integral
+    vi: tích phân xen phủ
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: linear variation
+    vi: phép biến phân tuyến tính
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: polarizability
+    vi: độ phân cực hoá
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Born-Oppenheimer approximation
+    vi: gần đúng Born-Oppenheimer
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: potential energy curve
+    vi: đường cong thế năng
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: virial theorem
+    vi: định lí virial
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: valence bond theory
+    vi: thuyết liên kết hoá trị
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: configuration interaction
+    vi: tương tác cấu hình
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: resonance integral
+    vi: tích phân cộng hưởng
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: alternant hydrocarbon
+    vi: hydrocarbon luân phiên
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: self-consistent field
+    vi: trường tự hợp
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: basis set
+    vi: bộ hàm cơ sở
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: density matrix
+    vi: ma trận mật độ
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Koopmans' theorem
+    vi: định lí Koopmans
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: correlation energy
+    vi: năng lượng tương quan
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: static correlation
+    vi: tương quan tĩnh
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
