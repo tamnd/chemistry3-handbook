@@ -29,6 +29,8 @@ which is 52 °C. Here $K = 1$: the two gases are in balance when *each* of them 
 The tube has 1 atm for both together, and less pressure helps the single molecules. So at this temperature already 62 percent of its molecules are single, and half and half comes at 42 °C. The share is 12 percent at 0 °C, 31 percent at 25 °C, 70 percent at 60 °C and 94 percent at 100 °C.
 :::
 
+Both numbers of the example are standard values for 25 °C. In the summary and in the problems a small circle says so: $\Delta H^\circ$, $\Delta S^\circ$.
+
 Look at the size of the bond: 57 kJ/mol. The bond $\ce{N-N}$ in hydrazine has 158. When two radicals join, a bond comes out, but each molecule had spread its odd electron over the oxygens too, and it gives up this advantage. That is why a warm hand is enough to change the colour.
 
 And why does $\ce{NO}$ not join in the same way, with its eleven electrons? Count the bonds. In $\ce{NO}$ the odd electron belongs to both atoms and is worth half a bond, so the bond counts two and a half. Two molecules have five. A pair $\ce{O=N-N=O}$ has two double bonds and one single bond, and that is five again. The pair gains nearly nothing, and it loses entropy. So nitrogen monoxide stays single in the gas at room temperature. It is a radical that you make in your own body, in small amounts, as a signal that widens blood vessels. That story belongs to B4.
