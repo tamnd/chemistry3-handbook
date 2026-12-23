@@ -101,7 +101,7 @@ Tài liệu này cho khối lượng một độ không đảm bảo 0,05 mg. Đ
 Kết quả là $1002{,}7 \pm 0{,}9$ mg/L.
 :::
 
-Cả bảng này nhỏ hơn bảng của ta ba mươi lần, nhưng được dựng theo cùng một cách. Ở đây cũng vậy, một vạch trên cổ thuỷ tinh quyết định tất cả. Ngay cả cái cân tinh nhất cũng không đưa được tổng xuống dưới 0,07 phần trăm.
+Mọi con số trong bảng này chỉ bằng khoảng một phần ba mươi so với bảng của ta, nhưng được dựng theo cùng một cách. Ở đây cũng vậy, một vạch trên cổ thuỷ tinh quyết định tất cả. Ngay cả cái cân tinh nhất cũng không đưa được tổng xuống dưới 0,07 phần trăm.
 
 Thanh kim loại có bảng ngắn nhất. Độ dịch cho 0,0011 phần trăm, độ phân tán cho 0,0003, và gộp lại là $\sqrt{0{,}0011^2 + 0{,}0003^2} = 0{,}0011$. Bao nhiêu cẩn thận của 100 phép phân tích đã biến mất sau một độ dịch mà không ai giải thích được.
 
