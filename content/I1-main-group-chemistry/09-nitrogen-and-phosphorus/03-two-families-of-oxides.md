@@ -33,7 +33,7 @@ Both numbers of the example are standard values for 25 °C. In the summary and i
 
 Look at the size of the bond: 57 kJ/mol. The bond $\ce{N-N}$ in hydrazine has 158. When two radicals join, a bond comes out, but each molecule had spread its odd electron over the oxygens too, and it gives up this advantage. That is why a warm hand is enough to change the colour.
 
-And why does $\ce{NO}$ not join in the same way, with its eleven electrons? Count the bonds. In $\ce{NO}$ the odd electron belongs to both atoms and is worth half a bond, so the bond counts two and a half. Two molecules have five. A pair $\ce{O=N-N=O}$ has two double bonds and one single bond, and that is five again. The pair gains nearly nothing, and it loses entropy. So nitrogen monoxide stays single in the gas at room temperature. It is a radical that you make in your own body, in small amounts, as a signal that widens blood vessels. That story belongs to B4.
+And why does $\ce{NO}$ not join in the same way, with its eleven electrons? Count the bonds. In $\ce{NO}$ the odd electron belongs to both atoms and is worth half a bond, so the bond counts two and a half. Two molecules have five. A pair $\ce{O=N-N=O}$ has two double bonds and one single bond, and that is five again. The pair gains nearly nothing, and it loses entropy. So nitrogen monoxide stays single in the gas at room temperature. It is a radical that you make in your own body, in small amounts, as a signal that widens blood vessels. That story belongs to B13.
 
 ::: figure fig:pho-brown-city {fig=i1-09-brown-over-a-city width=0.85}
 Sunlight and smog over Los Angeles, photographed for the environmental agency of the United States in September 1973. Old colour film changes its colours with the years. So the red of this slide proves nothing about the colour of the air.
@@ -45,8 +45,8 @@ Engines and power stations make both gases from the nitrogen and oxygen of the a
 
 Phosphorus takes the other way. Begin with the molecule $\ce{P4}$ and put one oxygen atom into the middle of each of its six edges. You get $\ce{P4O6}$. Each phosphorus atom has its three bonds as before, now to oxygen, and it still has its lone pair. Then let each lone pair take one more oxygen, one at each corner outside. You get $\ce{P4O10}$.
 
-::: figure fig:pho-cages {fig=i1-09-cages-of-oxide width=1}
-Three cages with one plan. $\ce{P4}$ has six edges. $\ce{P4O6}$ has an oxygen in each edge. $\ce{P4O10}$ has one more at each corner.
+::: figure fig:pho-cages {fig=i1-09-cages-of-oxide width=1 interactive=cages-of-oxide}
+Three cages with one plan. $\ce{P4}$ has six edges. $\ce{P4O6}$ has an oxygen in each edge. $\ce{P4O10}$ has one more at each corner. In the web edition you can turn each cage.
 :::
 
 So the old names *phosphorus trioxide* and *phosphorus pentoxide*, with $\ce{P2O3}$ and $\ce{P2O5}$, tell you the ratio and not the molecule. The name *pentoxide* lives on, and you will meet the formula $\ce{P2O5}$ on every sack of fertilizer, although there is none of it in the sack. @sec:pho-label does that sum.

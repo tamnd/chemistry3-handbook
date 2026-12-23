@@ -1,0 +1,40 @@
+# S15, chapter 6. Hydrogen, oxygen and water: one whole molecule comes in at each step. The four numbers are the atoms of H and O on the left
+# and on the right. The still picture is figs/S15/s15-06-balance-the-boxes.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: hl
+    label: {en: "H on the left", vi: "H ở bên trái"}
+    digits: 0
+  - key: hr
+    label: {en: "H on the right", vi: "H ở bên phải"}
+    digits: 0
+  - key: ol
+    label: {en: "O on the left", vi: "O ở bên trái"}
+    digits: 0
+  - key: or
+    label: {en: "O on the right", vi: "O ở bên phải"}
+    digits: 0
+say:
+  start:
+    en: "The left box has two atoms of O, and the right box has one. Which whole molecule do you bring in?"
+    vi: "Hộp bên trái có hai nguyên tử O, hộp bên phải có một. Bạn sẽ đưa thêm nguyên một phân tử nào vào?"
+  water:
+    en: "Now O fits. But the new molecule has brought two atoms of H with it. What does the left box need?"
+    vi: "Bây giờ O đã khớp. Nhưng phân tử mới mang theo hai nguyên tử H. Hộp bên trái cần thêm gì?"
+  done:
+    en: "Four of H and two of O on both sides. No molecule has changed. Only their number has."
+    vi: "Hai bên đều có bốn H và hai O. Không phân tử nào bị thay đổi. Chỉ có số phân tử thay đổi."
+# By hand: H2 has 2 H, O2 has 2 O, H2O has 2 H and 1 O.
+checks:
+  - in: {step: 0}
+    out: {hl: 2, hr: 2, ol: 2, or: 1, say: start}
+  - in: {step: 1}
+    out: {hl: 2, hr: 4, ol: 2, or: 2, say: water}
+  - in: {step: 2}
+    out: {hl: 4, hr: 4, ol: 2, or: 2, say: done}

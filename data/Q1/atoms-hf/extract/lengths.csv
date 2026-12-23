@@ -1,0 +1,9 @@
+molecule,length_pm,angle_degrees
+H2,73.44,
+HF,89.79,
+N2,106.71,
+CO,110.45,
+F2,132.91,
+LiH,160.79,
+HeH+,77.14,
+H2O,94.06,106.00

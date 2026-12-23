@@ -8,4 +8,6 @@ year: 2020
 pages: 4893
 doi: 10.1038/s41467-020-18670-8
 open: true
-note: "How the kinetic and the potential energy share the work of a bond, and why the answer for H₂ does not hold for all molecules. We read the abstract."
+note: "How the kinetic and the potential energy share the work of a bond, and why the answer for H₂ does not hold for all molecules. We read the paper."
+uses:
+  Q1/10: "The share of sharing in the bond of H2+ and H2, 66 percent, and what happens in bonds between heavier atoms."

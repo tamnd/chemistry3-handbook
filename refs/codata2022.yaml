@@ -9,4 +9,9 @@ open: true
 note: One page for each constant, as the molar mass of carbon-12, the atomic mass constant, the lattice parameter of silicon, the Bohr radius and the charge radius of the proton, each with its uncertainty. For F1, Chapter 11, the proton gyromagnetic ratio in MHz/T, 42.577 478 461.
 uses:
   I1/04: The radius of the proton and that of the hydrogen atom.
+  Q1/05: "The Bohr radius, the hartree in eV, the masses of the proton, the deuteron, the triton, the alpha particle and the muon in electron masses, and the charge radius of the proton. Read on 2026-12-23."
+  Q1/09: The hartree, the Bohr radius, the atomic unit of the electric field and the charge radius of the proton.
+  Q1/10: "The Bohr radius, the hartree and the masses of the proton, the deuteron and the triton in units of the electron."
+  Q1/11: "The hartree, the bohr and the mass of the proton in electron masses."
   S14/11: "The lattice parameter of silicon, 543.102 pm, for the bond of 235 pm."
+  S15/03: How well the mole of carbon-12 and 12 g agree.

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Có người đi tìm caffeine trên nhiều trang web và gom được ít nhất sáu dòng khác nhau [@inchifaq2026]. Không phải vì ai đó mệt mà gõ nhầm. Dòng nào cũng do một chương trình viết ra, và chương trình ấy viết cho mỗi phân tử một dòng duy nhất, dù ai vẽ. Có điều các chương trình là của những hãng khác nhau, và mỗi hãng giữ lời theo cách của mình.
+Có người đi tìm caffeine trên nhiều trang web và gom được ít nhất sáu dòng khác nhau [@inchifaq2026]. Không phải vì ai đó mệt mà gõ nhầm. Dòng nào cũng do một chương trình viết ra, và chương trình ấy viết cho mỗi phân tử một dòng duy nhất, dù ai vẽ. Có điều các chương trình là của những hãng khác nhau, và mỗi hãng làm việc ấy theo cách của mình.
 
 Bạn biết chỗ khó này từ Mục 12.1. Hai người đánh số các nguyên tử của một phân tử theo hai cách, thế là hai danh sách trông khác nhau. Làm sao họ biết được mình có cùng một phân tử? Một cách là so hai danh sách từng nguyên tử một, đến khi mỏi mắt thì thôi. Có một cách hay hơn: để một quy tắc chọn ra một danh sách trong mọi danh sách có thể có. Nếu ai cũng dùng cùng một quy tắc thì ai cũng được cùng một danh sách, và chỉ cần nhìn qua là biết.
 

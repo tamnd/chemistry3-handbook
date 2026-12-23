@@ -62,7 +62,7 @@ Potassium is less dense than sodium. From sodium to potassium the atom gets heav
 
 ::: example ex:fam-melting (Where does francium melt?)
 The metals of group 1 melt at 180.5, 97.8, 63.7, 39.3 and 28.5 °C. The steps between them are
-$$ 82.7, \quad 34.1, \quad 24.4, \quad 10.8. $$
+$$ \qty{82.7}{}, \quad \qty{34.1}{}, \quad \qty{24.4}{}, \quad \qty{10.8}{}. $$
 Each step is smaller than the one before. So the next step should lie between 0 and 10.8, as in @fig:fam-foretell-the-next-one. Francium then melts between $28.5 - 10.8 = 17.7$ and 28.5 °C, so about 18 to 29 °C. On a warm day it would be a liquid.
 
 Can you test it? Nobody can. Francium falls apart so fast that no one has ever seen a piece of it. The value in the lists, near 27 °C, is an estimate [@narayana2024].
