@@ -95,5 +95,5 @@ How large is the surface of all grains in a packet of 500 g of ground coffee? Ta
 :::
 
 ::: exercise exr:tea-hidden-share {level=3 kind=context}
-On an invented packet of coffee without caffeine stands "97 percent of the caffeine removed". One reader says that there is none in it, so he can drink as much as he can. Another one says that 3 percent is nothing. Work out how many cups without caffeine have as much as one cup with 90 mg, first with the 3 percent of the packet and then with the 2 to 15 mg of @fig:tea-decaf. What is right in each sentence, and what is not?
+On an invented packet of coffee without caffeine stands "97 percent of the caffeine removed". One reader says that there is none in it, so he can drink as many cups as he likes. Another one says that 3 percent is nothing. Work out how many cups without caffeine have as much as one cup with 90 mg, first with the 3 percent of the packet and then with the 2 to 15 mg of @fig:tea-decaf. What is right in each sentence, and what is not?
 :::

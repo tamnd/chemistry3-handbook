@@ -4,7 +4,7 @@ title: Your day in milligrams
 
 ## The question
 
-How much caffeine do you take in a normal week, and how much of it is still in you when you go to bed? For this lab you drink nothing. You drink what you always drink, and you write it down.
+How much caffeine do you take in a normal week, and how much of it is still in you when you go to bed? For this lab you drink nothing extra. Your days stay as they are, and you write them down.
 
 Write two predictions first. On a normal day I take about ______ mg. The largest part of it comes from ______.
 
@@ -50,7 +50,7 @@ Cover the next lines until your table is full.
 
 ## What the numbers say
 
-The invented day has 154 mg in the low column, 228 mg in the middle and 355 mg in the high one. So the same day can be more than twice as much as it could be, and nobody made an error. A person who says "I take 228 milligrams" says more than she knows. "Between 150 and 360" is true.
+The invented day has 154 mg in the low column, 228 mg in the middle and 355 mg in the high one. So one day on paper stands for days that differ by more than a factor of two, and nobody made an error. A person who says "I take 228 milligrams" says more than she knows. "Between 150 and 360" is true.
 
 At 23:00 there are 10.5 mg left of the filter coffee, 12.4 mg of the espresso, 16.5 mg of the tea and 8.3 mg of the chocolate. Together this is 48 mg, about half a cup of coffee in the middle of the night. The tea had the fewest milligrams of the three drinks, and at night it leads, because it came last.
 

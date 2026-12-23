@@ -1,0 +1,65 @@
+# E1, chapter 5. Cups of filter coffee at four hours of a day, and the caffeine that is left. Each cup has 90 mg (the page of the European
+# Food Safety Authority), and it is halved in one half-life. The half-life goes from 2 to 16 h, the range of people in the chapter. The
+# figure gives no advice. The still picture is figs/E1/e1-05-day-of-cups.py.
+inputs:
+  - key: a
+    label: {en: "Cups at 8", vi: "Số cốc lúc 8 giờ"}
+    min: 0
+    max: 2
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "Cups at 12", vi: "Số cốc lúc 12 giờ"}
+    min: 0
+    max: 2
+    step: 1
+    start: 1
+  - key: c
+    label: {en: "Cups at 16", vi: "Số cốc lúc 16 giờ"}
+    min: 0
+    max: 2
+    step: 1
+    start: 1
+  - key: d
+    label: {en: "Cups at 20", vi: "Số cốc lúc 20 giờ"}
+    min: 0
+    max: 2
+    step: 1
+    start: 1
+  - key: half
+    label: {en: "Half-life", vi: "Thời gian giảm một nửa"}
+    unit: "h"
+    min: 2
+    max: 16
+    step: 1
+    start: 5
+readout:
+  - key: night
+    label: {en: "Left at 23 h", vi: "Còn lại lúc 23 giờ"}
+    unit: "mg"
+    digits: 0
+  - key: total
+    label: {en: "In all cups", vi: "Trong tất cả các cốc"}
+    unit: "mg"
+    digits: 0
+say:
+  none:
+    en: "A day without coffee. Put a cup on it."
+    vi: "Một ngày không cà phê. Hãy đặt một cốc vào."
+  last:
+    en: "The last coffee makes {share} percent of what is left at eleven at night."
+    vi: "Lần uống cuối cùng chiếm {share} phần trăm lượng còn lại lúc mười một giờ đêm."
+  early:
+    en: "The last coffee makes only {share} percent of what is left at eleven at night. The earlier ones are still there."
+    vi: "Lần uống cuối cùng chỉ chiếm {share} phần trăm lượng còn lại lúc mười một giờ đêm. Những cốc trước vẫn còn đó."
+# By hand, half-life 5 h: 90 x 0.5^3 = 11.25, 90 x 0.5^2.2 = 19.59, 90 x 0.5^1.4 = 34.10, 90 x 0.5^0.6 = 59.38, together 124.32;
+# 59.38 / 124.32 = 48 percent. Half-life 15 h, one cup at 8: 90 x 0.5 = 45.
+checks:
+  - in: {a: 1, b: 1, c: 1, d: 1, half: 5}
+    out: {night: 124.32, total: 360, share: 48, say: early}
+  - in: {a: 1, b: 1, c: 1, d: 0, half: 5}
+    out: {night: 64.94, total: 270, share: 53, say: last}
+  - in: {a: 1, b: 0, c: 0, d: 0, half: 15}
+    out: {night: 45, total: 90, share: 100, say: last}
+  - in: {a: 0, b: 0, c: 0, d: 0, half: 5}
+    out: {night: 0, total: 0, say: none}

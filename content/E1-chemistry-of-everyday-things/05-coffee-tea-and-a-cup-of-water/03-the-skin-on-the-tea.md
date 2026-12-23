@@ -89,5 +89,5 @@ Is the skin bad for you? It is a tenth of a milligram of what is in the tea anyw
 :::
 
 ::: figure fig:tea-ask {fig=e1-05-ask-about-tea width=1}
-For @chk:the-skin-on-the-tea. Four cups of black tea in hard water, and something is done to each.
+For @chk:the-skin-on-the-tea. Four cups of black tea in a town with hard water. Something is different in each.
 :::

@@ -26,4 +26,4 @@ No statement of this chapter has a formal proof in Lean. Its sums are a line of 
 
 1. A café could print the milligrams beside each drink. The cups differ by a factor of four or five. What should it print?
 2. Coffee and tea are free of the warning that a can must have. Is this fair to somebody who does not know much about coffee?
-3. One thing to show: put a cup of black tea on the table when the talk begins, and let it stand. At the end, look at it from the side, against the light.
+3. One thing to show: the three glasses of @lab:tea-two-waters, made two hours before the talk with the safety box of that lab. They stand on a tray that the speaker watches, and each one says "lab, do not drink". Nobody needs safety glasses for them, and nobody drinks or tastes. At the end people look at them from the side, against the light. After the talk the tea goes into the sink, and the glasses go back to the lab things.
