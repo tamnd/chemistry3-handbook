@@ -187,7 +187,7 @@ If the product is the same in each row, which volume belongs to 0.7? For the edg
 
 (b) 24.8/0.7 = 35.4 L, which is 35,400 cm³. The cube with an edge of 32.8 cm has 35,300 cm³, and 32.9 cm gives 35,600 cm³.
 
-(c) 32.8 cm against 29.2 cm. The volume grew by 43 percent, and the edge by only 12 percent. The mountain is colder than 25 °C too, and this makes the real cube smaller again.
+(c) 32.8 cm against 29.2 cm. The volume grew by 43 percent, and the edge by only about an eighth. The mountain is colder than 25 °C too, and this makes the real cube smaller again.
 :::
 
 ::: answer exr:lit-air-of-venus

@@ -8,7 +8,7 @@ How do you measure the litres of a gas, if you cannot see it? In a school labora
 
 A tube full of water stands upside down in a bowl of water. A gas comes in from a hose. It rises in the tube and pushes the water out at the bottom. The tube has a scale, and so the class can read how much gas is in it.
 
-::: figure fig:lit-gas-over-water {fig=s15-10-gas-over-water width=0.8}
+::: figure fig:lit-gas-over-water {fig=s15-10-gas-over-water width=0.95}
 What the class sees at the end. The eye is as high as the water in the tube. Read the scale at the lowest point of the curved surface.
 :::
 

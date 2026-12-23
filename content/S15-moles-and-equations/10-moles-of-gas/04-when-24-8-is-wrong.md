@@ -22,7 +22,7 @@ The same gas at 1 bar and at 2 bar. The number of molecules is equal. This is a 
 A volume of a gas means nothing without its temperature and its pressure. Write both beside the number.
 :::
 
-A room is seldom at 25 °C. Must you worry? At 20 °C and the pressure of the sea, 1.013 bar, one mole fills 24.1 L. This is 3 percent less than 24.8 L. For a cup of gas from the kitchen you can forget the difference. For an exam you can not, because there the state stands in the question.
+A room is seldom at 25 °C. Must you worry? At 20 °C and the pressure of the sea, 1.013 bar, one mole fills 24.1 L. This is 3 percent less than 24.8 L. For a cup of gas from the kitchen you can forget the difference. For an exam you cannot, because there the state stands in the question.
 
 ::: check chk:when-24-8-is-wrong
 1. Which rows in @fig:lit-check-state may use 24.8 L/mol without a second thought?

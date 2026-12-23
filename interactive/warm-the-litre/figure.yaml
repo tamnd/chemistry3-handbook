@@ -1,0 +1,43 @@
+# S15, chapter 10. One mole of a gas at 1 bar under a lid that can move, from 0 to 40 degrees. The volume comes from the gas constant. The still
+# picture is figs/S15/s15-10-warm-the-litre.py. The molecules are too large and too few, as always.
+inputs:
+  - key: celsius
+    label: {en: "Warmth of the gas, °C", vi: "Nhiệt độ của khí, °C"}
+    min: 0
+    max: 40
+    step: 1
+    start: 25
+readout:
+  - key: litres
+    label: {en: "Volume of one mole, L", vi: "Thể tích của một mol, L"}
+    digits: 2
+  - key: more
+    label: {en: "More than at 0 °C, L", vi: "Nhiều hơn ở 0 °C, L"}
+    digits: 2
+say:
+  cold:
+    en: "As cold as melting ice: 22.7 L."
+    vi: "Lạnh như nước đá đang tan: 22,7 L."
+  cool:
+    en: "Cooler than in our tables, so less than 24.79 L."
+    vi: "Lạnh hơn trong các bảng của ta, nên chưa đến 24,79 L."
+  table:
+    en: "The state of our tables: 24.79 L."
+    vi: "Điều kiện của các bảng trong sách này: 24,79 L."
+  warm:
+    en: "Warmer than in our tables, so more than 24.79 L."
+    vi: "Ấm hơn trong các bảng của ta, nên hơn 24,79 L."
+# By hand: 0.08314 times 298.15 is 24.79, and 0.08314 times 273.15 is 22.71. The difference is 2.08.
+checks:
+  - in: {celsius: 0}
+    out: {litres: 22.7109546415, more: 0, say: cold}
+  - in: {celsius: 10}
+    out: {litres: 23.5424009033, more: 0.831446261815, say: cool}
+  - in: {celsius: 20}
+    out: {litres: 24.3738471651, more: 1.66289252363, say: cool}
+  - in: {celsius: 25}
+    out: {litres: 24.789570296, more: 2.07861565454, say: table}
+  - in: {celsius: 37}
+    out: {litres: 25.7873058102, more: 3.07635116872, say: warm}
+  - in: {celsius: 40}
+    out: {litres: 26.0367396887, more: 3.32578504726, say: warm}
