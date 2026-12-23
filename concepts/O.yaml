@@ -50,7 +50,7 @@
     vi: mũi tên cong
   forms:
     en: [curved arrows]
-  home: O1/04-the-curved-arrow
+  home: O1/04-curved-arrows/01-from-a-pair-to-a-place
   prerequisites: [lewis-structure]
 - id: conformation
   term:
