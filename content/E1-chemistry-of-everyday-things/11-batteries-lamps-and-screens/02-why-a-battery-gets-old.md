@@ -84,7 +84,7 @@ The way of an old battery: tape on the ends, one bag for each, and then to the c
 The most dangerous battery in your home is perhaps the smallest. It is round and shines like a coin, and it is in watches, toys, remote controls and cards that sing. @fig:led-button-cell-locked shows where a child must not find it.
 
 ::: pitfall pit:led-button-cell (A swallowed button cell burns from inside)
-If a round battery gets stuck in the gullet, the way from the mouth to the stomach, a current flows through the wet skin there. It makes a strong base, and this burns the skin. Severe damage can be there after two hours. From outside nobody can tell whether it is stuck, so nobody waits for signs. Call the poison centre or the emergency number of your country *at once*, also if you are not sure, and do not make the person vomit. A battery in the nose or the ear is as urgent [@poisoncontrolbattery2026].
+If a round battery gets stuck in the gullet, the way from the mouth to the stomach, a current flows through the wet skin there. It makes a strong base, and this burns the skin. Severe damage can be there after two hours. From outside nobody can tell whether it is stuck, so nobody waits for signs. Call the emergency number of your country *at once*, also if you are not sure, and do not make the person vomit. A battery in the nose or the ear is as urgent [@poisoncontrolbattery2026].
 :::
 
 ::: figure fig:led-button-cell-locked {fig=e1-11-button-cell-locked width=1}

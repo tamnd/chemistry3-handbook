@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure o1-08-down-and-up-again from figs/O1/o1-08-down-and-up-again.py, function down_and_up_again; fig:sub-down-up -->
-<metadata id="m3-figure">{"name": "o1-08-down-and-up-again", "source": "figs/O1/o1-08-down-and-up-again.py", "function": "down_and_up_again", "labels": ["fig:sub-down-up"], "sha256": "a2d83875b553d5b663dd6e35be71a446a6c6fe338958f305cd320d21c5e4c0f8", "kind": "graph", "alt": "Four groups of two bars on an axis with powers of ten. The bars with the base, at 1 mol/L, fall from 2140 through 171 to 4.75, and there is none for 2-bromo-2-methylpropane. The bars without the base are 0.349, 0.139, 0.237 and then 1010. The half-lives over the groups are 32 seconds, 6.8 minutes, 3.9 hours and 69 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-down-and-up-again", "source": "figs/O1/o1-08-down-and-up-again.py", "function": "down_and_up_again", "labels": ["fig:sub-down-up"], "sha256": "5adf079adc88e55007f8b426c4ec2f6c16f8413a0d31fd5557518bd1ebd346df", "kind": "graph", "alt": "Four groups of two bars on an axis with powers of ten. The bars with the base, at 1 mol/L, fall from 2140 through 171 to 4.75, and there is none for 2-bromo-2-methylpropane. The bars without the base are 0.349, 0.139, 0.237 and then 1010. The half-lives over the groups are 32 seconds, 6.8 minutes, 3.9 hours and 69 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

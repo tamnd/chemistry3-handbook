@@ -26,7 +26,7 @@ $$ u_B = \frac{u}{L}\sqrt{\frac{12}{N}}. $$ {#eq:sea-trend-error}
 
 ::: example ex:sea-ph (How sure is the fall?)
 Take $u = 0.0136$, $L = 35.2$ years and $N = 339$. Then
-$$ u_B = \frac{0.0136}{35.2}\sqrt{\frac{12}{339}} = 0.00007. $$
+$$ u_B = \frac{\qty{0.0136}{}}{\qty{35.2}{}}\sqrt{\frac{12}{339}} = \qty{0.00007}{}. $$
 The full sum over the real dates gives 0.00008. The slope is 25 times as large as its error, so chance did not make it.
 
 And when could the first crew have known? Ask for a slope of three errors. The ship sailed 9.6 times a year. So $L^{3/2} = 3 \times 0.0136 \times \sqrt{12/9.6}\,/\,0.00192 = 23.7$, and $L = 8.3$ years. The real dots agree: the first eight years by themselves give $-0.0023 \pm 0.0007$.

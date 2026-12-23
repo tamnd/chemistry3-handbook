@@ -12,7 +12,7 @@ title: Answers
 ::: answer chk:bendy-and-stretchy
 1. Stiff.
 2. For example a paper card.
-3. They get wider.
+3. They get longer.
 :::
 
 ::: answer chk:a-word-for-the-job
@@ -37,7 +37,7 @@ Think of your finger. It goes into the soft things, and it does not go into the 
 :::
 
 ::: answer exr:fee-four-in-a-row
-The pillow, the bread, the boot, the pan.
+The cushion, the bread, the boot, the pan.
 :::
 
 ::: solution exr:fee-four-in-a-row
@@ -113,7 +113,7 @@ For example: "Your plate is hard, but it can break. Hold it with both hands."
 :::
 
 ::: solution exr:fee-tell-teddy
-Hard means that your finger and your nail do not go in. It does not tell you what happens when the plate falls.
+Hard means that your finger does not go in. It does not tell you what happens when the plate falls.
 :::
 
 ::: answer exr:fee-rope
@@ -121,5 +121,5 @@ Bendy and rough. "Stiff" does not fit.
 :::
 
 ::: solution exr:fee-rope
-You can lay a rope in a ring, so it is bendy. Its threads feel rough on your hand. "Smooth" does not fit either.
+You can lay a rope in a ring, so it is bendy. Its threads feel rough on your hand. "Smooth" is a right answer too.
 :::

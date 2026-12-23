@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.2pt" height="187.02pt" viewBox="0 0 362.2 187.02">
 <!-- figure o1-03-four-holders from figs/O1/o1-03-four-holders.py, function holders; fig:whe-four-holders -->
-<metadata id="m3-figure">{"name": "o1-03-four-holders", "source": "figs/O1/o1-03-four-holders.py", "function": "holders", "labels": ["fig:whe-four-holders"], "sha256": "a5495509b4c6ab10d76e8632b245438c77993a72369700655a8352f77738b0d2", "kind": "drawing", "alt": "A table with four rows. Atom: ethanol 15.9 and ethanethiol 10.6. Sharing: ethanol 15.9 and ethanoic acid 4.8. Pull: ethanoic acid 4.8 and trichloroethanoic acid 0.5. Orbital: ethene 44 and ethyne 25."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-four-holders", "source": "figs/O1/o1-03-four-holders.py", "function": "holders", "labels": ["fig:whe-four-holders"], "sha256": "56f8f2c3471db359cceec3fa4a93c0d357c309a2c913eb8f25dafc0e1bf8f008", "kind": "drawing", "alt": "A table with four rows. Atom: ethanol 15.9 and ethanethiol 10.6. Sharing: ethanol 15.9 and ethanoic acid 4.8. Pull: ethanoic acid 4.8 and trichloroethanoic acid 0.5. Orbital: ethene 44 and ethyne 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-11-points-that-glow from figs/E1/e1-11-points-that-glow.py, function glow; fig:led-points-that-glow -->
-<metadata id="m3-figure">{"name": "e1-11-points-that-glow", "source": "figs/E1/e1-11-points-that-glow.py", "function": "glow", "labels": ["fig:led-points-that-glow"], "sha256": "ae40332315c56d75e2408dba4c28b00cbc387c878addb5a4156bffc70c39eee4", "kind": "drawing", "alt": "Four places of a picture, white, red, black and yellow, on two screens. Left: a lamp shines behind the whole screen and each point has a gate that is open or closed. Right: no lamp, each point shines by itself or is off, and at the black place nothing shines."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-points-that-glow", "source": "figs/E1/e1-11-points-that-glow.py", "function": "glow", "labels": ["fig:led-points-that-glow"], "sha256": "5d57414e74fef46c76f299dc73eaf1636f42a742dc5226d4a0e30eb94c4d2147", "kind": "drawing", "alt": "Four places of a picture, white, red, black and yellow, on two screens. Left: a lamp shines behind the whole screen and each point has a gate that is open or closed. Right: no lamp, each point shines by itself or is off, and at the black place nothing shines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

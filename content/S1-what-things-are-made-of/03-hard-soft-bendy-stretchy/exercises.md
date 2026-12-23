@@ -41,7 +41,7 @@ Teddy will knock a nail into wood. His hammer is made of soft rubber. What happe
 :::
 
 ::: exercise exr:fee-pairs {level=1 kind=context}
-Always two things feel alike. Find the three pairs, and say a word for each pair.
+The things go in pairs. The two things of a pair feel alike. Find the three pairs, and say a word for each pair.
 
 ::: figure fig:fee-problem-pairs {fig=s1-03-problem-pairs width=1}
 Six things.
@@ -78,5 +78,5 @@ True or silly?
 :::
 
 ::: exercise exr:fee-rope {level=2 kind=context}
-Think of a thick old rope. Say two words for it. Which word on the cards does not fit?
+Think of a thick old rope. Say two words for it. Then name a word on the cards that does not fit.
 :::

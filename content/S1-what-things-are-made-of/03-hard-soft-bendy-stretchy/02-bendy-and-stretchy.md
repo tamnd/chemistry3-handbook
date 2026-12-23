@@ -10,7 +10,7 @@ Mai bends three things.
 
 The card bends. It is bendy. The spoon does not bend. It is stiff.
 
-The biscuit is stiff too. But crack! It breaks. So a hard thing can break.
+The biscuit is hard and stiff too. But crack! It breaks. So a hard thing can break.
 
 Now Mai pulls a sock.
 
@@ -28,7 +28,7 @@ Why does the sock get longer? Look at it with a hand lens.
 The loops of a sock.
 :::
 
-The sock is made of loops of thread. Pull, and each loop gets wider. Let go, and it goes back.
+The sock is made of loops of thread. Pull, and each loop gets longer. Let go, and it goes back.
 
 Do you now know what Sam has in his box? It is soft, it bends, and it is long. It is a sock!
 

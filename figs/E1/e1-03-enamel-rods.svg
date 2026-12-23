@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e1-03-enamel-rods from figs/E1/e1-03-enamel-rods.py, function rods; fig:tee-rods -->
-<metadata id="m3-figure">{"name": "e1-03-enamel-rods", "source": "figs/E1/e1-03-enamel-rods.py", "function": "rods", "labels": ["fig:tee-rods"], "sha256": "075753bbcf0c0c438e34cde01ee6dad1e7e3c0de15d7e067276799e4fc2f2582", "kind": "drawing", "alt": "Three pictures. First a tooth with a bar of 5 millimetres. Then a cut through enamel with rods like the scales of a fish and a bar of 5 micrometres. Then a few flat crystals side by side with narrow gaps, and a bar of 50 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-enamel-rods", "source": "figs/E1/e1-03-enamel-rods.py", "function": "rods", "labels": ["fig:tee-rods"], "sha256": "7c04f7b6fb30ca2d86e1124268e5a0919f3cafda3c9d5bfba36649ffa8b0af3a", "kind": "drawing", "alt": "Three pictures. First a tooth with a bar of 5 millimetres. Then a cut through enamel with rods like the scales of a fish and a bar of 5 micrometres. Then a few flat crystals side by side with narrow gaps, and a bar of 50 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
