@@ -10,3 +10,5 @@ pages: 53-71
 doi: 10.1021/ja01434a007
 open: false
 note: First-order rate constants from 0 to 65 degrees Celsius, the data of the Arrhenius graph of P2, chapter 6. The pressures of Table II are read from curves through the readings (page 56), and the start pressure is computed from the end pressure with a constant of N2O4 from older work (pages 58 and 59).
+uses:
+  P4/06: The whole constant of N2O5, set beside the constants of its steps.

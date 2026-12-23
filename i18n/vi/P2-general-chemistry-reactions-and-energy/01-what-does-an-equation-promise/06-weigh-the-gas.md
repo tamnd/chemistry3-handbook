@@ -58,7 +58,7 @@ Mọi thứ cho sáu cốc, vẽ cùng một tỉ lệ. Cốc và mảnh giấy 
 | 5 | 9,97 | 132,81 | 129,57 | 3,24 | 3,44 | |
 | 6 | 6,02 | 128,21 | 125,20 | 3,01 | 3,15 | |
 
-Lúc đầu, lúc cuối và độ hao là số mô phỏng. Chương trình lấy lời hứa của phương trình, giữ lại 0,15 g khí trong nước và cộng thêm một độ tản mát ngẫu nhiên 0,04 g. Cốc 6 lặp lại cốc 3, và nó cho bạn biết độ tản mát của chính bạn lớn chừng nào.
+Lúc đầu, lúc cuối và độ hao là số mô phỏng. Chương trình lấy lời hứa của phương trình, giữ lại 0,15 g khí trong nước và cộng thêm một độ phân tán ngẫu nhiên 0,04 g. Cốc 6 lặp lại cốc 3, và nó cho bạn biết độ phân tán của chính bạn lớn chừng nào.
 
 :::
 
@@ -74,7 +74,7 @@ Vậy hãy đọc số một lần trước khi quạt và một lần sau khi q
 
 ## Bạn thấy gì, các hạt làm gì, kí hiệu nói gì
 
-**Bạn thấy:** bọt dâng lên rồi xẹp xuống, và một con số giảm dần. Ở cốc 4 và 5, bọt không kéo dài hơn ở cốc 3, và bột trắng có thể nằm lại dưới đáy cho đến khi bạn lắc xoay cốc.
+**Bạn thấy:** bọt dâng lên rồi xẹp xuống, và một con số giảm dần. Ở cốc 4 và 5, bọt không sủi lâu hơn ở cốc 3, và bột trắng có thể nằm lại dưới đáy cho đến khi bạn lắc xoay cốc.
 
 **Các hạt:** mỗi citric acid nhường được ba ion hydrogen. Mỗi $\ce{NaHCO3}$ nhận một ion và trở thành nước và carbon dioxide. Ở những cốc đầu, baking soda hết trước và còn thừa acid. Ở cốc 4 và 5 thì ngược lại, thêm baking soda cũng không còn acid để phản ứng.
 
@@ -86,16 +86,16 @@ Chừng nào baking soda còn là chất thiếu, mỗi gam của nó lấy đi 
 ## Phân tích
 
 1. **Đồ thị.** Vẽ lời hứa trước. Rồi đặt sáu điểm của bạn lên đó, như trong @fig:eqp-lab-loss-against-soda. Có chỗ gãy không? Ở đâu?
-2. **Khoảng hụt.** Với mỗi cốc, lấy độ hao trừ đi lời hứa, rồi vẽ hiệu ấy theo lượng baking soda. Tính trung bình của các khoảng hụt và độ tản mát của chúng.
+2. **Khoảng hụt.** Với mỗi cốc, lấy độ hao trừ đi lời hứa, rồi vẽ hiệu ấy theo lượng baking soda. Tính trung bình của các khoảng hụt và độ phân tán của chúng.
 3. **Đếm hệ số.** Khớp một đường thẳng với các cốc 1, 2, 3 và 6. Lấy trung bình của cốc 4 và cốc 5. Chỗ đường thẳng lên đến mức trung bình ấy là chỗ baking soda và acid hết cùng lúc. Chia số mol baking soda ở đó cho số mol acid. Bạn được bao nhiêu?
 
 ::: figure fig:eqp-lab-loss-against-soda {fig=p2-01-lab-loss-against-soda width=1}
 Lời hứa và sáu cốc mô phỏng. Hai đường nét đứt cho thấy các cốc sẽ ra sao nếu mỗi citric acid cần hai hoặc bốn $\ce{NaHCO3}$.
 :::
 
-**Bộ số mô phỏng cho gì.** Mọi điểm đều nằm dưới lời hứa, trung bình 0,14 g, và điểm nào cũng cách nó không quá 10 phần trăm. Đường thẳng của những cốc đầu có độ dốc 0,51. Nó lên đến mức 3,25 g khi có 6,5 g baking soda. Như vậy là 2,97 $\ce{NaHCO3}$ cho một citric acid. Chúng tôi tạo thêm 4000 bộ số với cùng độ tản mát, và con số này tản ra 0,04. Vậy các cốc của bạn đếm được số 3 của phương trình, chỉ với một cái cân và một cái thìa.
+**Bộ số mô phỏng cho gì.** Mọi điểm đều nằm dưới lời hứa, trung bình 0,14 g, và điểm nào cũng cách nó không quá 10 phần trăm. Đường thẳng của những cốc đầu có độ dốc 0,51. Nó lên đến mức 3,25 g khi có 6,5 g baking soda. Như vậy là 2,97 $\ce{NaHCO3}$ cho một citric acid. Chúng tôi tạo thêm 4000 bộ số với cùng độ phân tán, và con số này tản ra 0,04. Vậy các cốc của bạn đếm được số 3 của phương trình, chỉ với một cái cân và một cái thìa.
 
-**Dữ liệu của bạn loại bỏ điều gì.** Nếu hệ số là 2, độ hao sẽ dừng ở 2,29 g, còn nếu là 4 thì nó tăng tiếp đến 4,58 g. Độ tản mát 0,04 g không với xa đến thế. Điều mà dữ liệu của bạn không chứng tỏ được là ion hydrogen thứ ba của acid chuyển đi hoàn toàn. Gần chỗ gãy, một phần những ion cuối cùng ở lại với acid, và theo ước tính của chúng tôi, vì lí do này cốc 3 của bạn có thể thấp hơn các cốc khác đến 0,2 g. Chương trình nhỏ của chúng tôi bỏ qua điều đó. Chương 8 giải thích vì sao.
+**Dữ liệu của bạn loại bỏ điều gì.** Nếu hệ số là 2, độ hao sẽ dừng ở 2,29 g, còn nếu là 4 thì nó tăng tiếp đến 4,58 g. Độ phân tán 0,04 g không với xa đến thế. Điều mà dữ liệu của bạn không chứng tỏ được là ion hydrogen thứ ba của acid chuyển đi hoàn toàn. Gần chỗ gãy, một phần những ion cuối cùng ở lại với acid, và theo ước tính của chúng tôi, vì lí do này cốc 3 của bạn có thể thấp hơn các cốc khác đến 0,2 g. Chương trình nhỏ của chúng tôi bỏ qua điều đó. Chương 8 giải thích vì sao.
 
 **Khoảng hụt không phải là thất bại.** @fig:eqp-lab-residuals phóng to nó lên. Một lít nước ở 25 °C giữ được 0,034 mol $\ce{CO2}$ khi khí phía trên là $\ce{CO2}$ tinh khiết ở 1 bar; điều này suy ra từ năng lượng Gibbs trong một bảng số [@wagman1968]. Với 100 mL, đó là 0,15 g. Nếu đây là nguyên nhân của khoảng hụt thì khoảng hụt phải như nhau ở mọi cốc, dù nhiều hay ít baking soda. Nếu baking soda của bạn không tinh khiết thì khoảng hụt phải tăng theo lượng baking soda.
 
@@ -103,7 +103,7 @@ Lời hứa và sáu cốc mô phỏng. Hai đường nét đứt cho thấy cá
 Độ hao trừ đi lời hứa, với các vạch sai số 0,04 g. Số mô phỏng.
 :::
 
-Trong bộ số của chúng tôi, khoảng hụt có vẻ tăng thật, từ 0,09 g đến 0,20 g. Bạn có tin không? Chương trình không hề đưa vào sự tăng nào như thế. Sáu điểm với độ tản mát này có thể tình cờ trông như một đường dốc. Chỉ có thêm cốc mới trả lời được, và cách rẻ nhất là làm thêm một cốc thứ hai với 10 g.
+Trong bộ số của chúng tôi, khoảng hụt có vẻ tăng thật, từ 0,09 g đến 0,20 g. Bạn có tin không? Chương trình không hề đưa vào sự tăng nào như thế. Sáu điểm với độ phân tán này có thể tình cờ trông như một đường dốc. Chỉ có thêm cốc mới trả lời được, và cách rẻ nhất là làm thêm một cốc thứ hai với 10 g.
 
 **Những sai số mà làm lại không phát hiện được.** Một cái cân chỉ thấp một phần trăm thì chỉ thấp ở mọi cốc. Những giọt bắn ra khỏi cốc làm cho mọi độ hao đều quá lớn. Cốc nào cũng có nước bay hơi, và chỉ cốc không có baking soda mới cho biết là bao nhiêu. Điều nào trong số này có thể che bớt một phần khoảng hụt?
 
@@ -115,7 +115,7 @@ Trong bộ số của chúng tôi, khoảng hụt có vẻ tăng thật, từ 0,
 - **Độ hao dừng ở 3,1 g chứ không phải 3,4 g.** Hãy đọc nhãn trên gói acid. "Monohydrate" có nghĩa là mỗi citric acid mang theo một phân tử nước, $\ce{C6H8O7 * H2O}$. Khi đó 5,00 g chứa ít acid hơn, mức ngang là 3,14 g, và chỗ gãy nằm ở 6,0 g baking soda. Cái cân của bạn đã đọc nhãn giúp bạn.
 - **Độ hao quá nhỏ ở mọi cốc.** Có thể bạn đã lấy bột nở. Trong bột nở có baking soda, nhưng còn có tinh bột và một acid của riêng nó.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Lấy 2,5 g acid. Hãy vẽ lời hứa mới trước khi làm cốc này.
 - Lấy nước ấm 40 °C. Khí ở lại có ít hơn không? Nước cũng bay hơi nhanh hơn, nên hãy làm lại cốc không có baking soda.

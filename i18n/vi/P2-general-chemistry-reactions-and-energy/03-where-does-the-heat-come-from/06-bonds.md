@@ -53,7 +53,7 @@ Methane có một C, bốn H và nằm ở $-74{,}81$, nên giá của nó là
 $$ \qty{716.68}{kJ/mol} + 4 \times \qty{217.97}{kJ/mol} + \qty{74.81}{kJ/mol} = \qty{1663.37}{kJ/mol}. $$
 Hai mol oxygen tốn $2 \times 498{,}34 = 996{,}68$ kJ. Cũng tính như thế, \ce{CO2} có giá 1608,53 kJ/mol và hơi nước 926,93 kJ/mol. Phương trình cho biết mỗi thứ cần bao nhiêu:
 $$ \Delta H^\circ = \qty{1663.37}{kJ/mol} + \qty{996.68}{kJ/mol} - \qty{1608.53}{kJ/mol} - 2 \times \qty{926.93}{kJ/mol} = \qty{-802.34}{kJ/mol}. $$
-Tổng qua các đơn chất cho $-393{,}51 - 2 \times 241{,}82 + 74{,}81 = -802{,}34$. Vẫn thế.
+Tổng qua các đơn chất cho $-393{,}51 - 2 \times 241{,}82 + 74{,}81 = -802{,}34$. Vẫn là con số ấy.
 :::
 
 Lên 2660,05 và xuống 3462,39: nhiệt của ngọn lửa là phần còn lại giữa hai con số lớn gấp ba và gấp bốn lần nó. @fig:hea-atoms-route vẽ chúng đúng tỉ lệ. (Trong tập P1, các chữ số cuối khác đi một chút, vì ở đó giá trị của các nguyên tử lấy từ một bảng mới hơn.) Vậy tại sao @sec:formation lại được 890 cho cùng ngọn lửa ấy? Ở đó nước ở thể lỏng. Khi các phân tử của hơi nước tụ lại thành chất lỏng, chúng giữ lấy nhau, và việc đó trả lại thêm 44,01 kJ cho mỗi mol nước.
@@ -114,7 +114,7 @@ Con số này gần bằng túi nóng ở đầu chương. Với mười gam mu�
 
 Trở lại với cuộc bỏ phiếu. Câu trả lời thứ nhất nói rằng muối khô có sẵn nhiệt bên trong. Nhưng sờ vào thì nó cũng như căn phòng, giống hệt muối Epsom. Câu thứ hai đổ cho cú bóp, nhưng tay bạn chỉ sinh một chút công lên đường hàn, thế thôi. Câu thứ ba đúng. Các ion của muối khô và nước khi ấy chưa gặp nhau. Chúng hút nhau, và trước khi gặp, chúng có năng lượng nhờ vị trí của mình, như một hòn đá nằm trên kệ. Khi chúng đến với nhau, năng lượng ấy biến thành chuyển động của tất cả các hạt, và cái túi ấm lên.
 
-Còn túi lạnh? Ở đó các ion giữ nhau chắc, và nước níu chúng không đủ để bù lại cái giá của việc tách chúng ra. 25,69 kJ/mol còn thiếu lấy từ chuyển động của các hạt. Nhiệt không biến mất. Nó đã trả cho việc chia tay.
+Còn túi lạnh? Ở đó các ion giữ nhau chắc, và nước níu chúng không đủ để bù lại cái giá của việc tách chúng ra. 25,69 kJ/mol còn thiếu lấy từ chuyển động của các hạt. Nhiệt không biến mất. Nó đã dùng để tách các ion ra.
 
 ## Một liên kết mà người ta bảo là chứa năng lượng {#sec:hea-atp}
 
@@ -122,7 +122,7 @@ Trong tế bào của bạn có một phân tử cũng cần được xét cẩn
 $$ \mathrm{ATP^{4-}(aq) + H_2O(l) \rightarrow ADP^{3-}(aq) + HPO_4^{2-}(aq) + H^+(aq)}. $$
 Con số này đo được nhờ một enzyme, trong một nhiệt lượng kế nhạy [@gajewski1986]. Bạn có thể gặp cụm từ "liên kết giàu năng lượng", dùng để gọi liên kết bị phá ở đây. Nghe như thể 20,5 kJ kia đã nằm sẵn trong nó.
 
-Hãy đi qua sổ sách. Một liên kết giữa phosphorus và oxygen bị phá, và việc đó tốn năng lượng. Oxygen của nước tạo một liên kết mới với chính nguyên tử phosphorus ấy, và việc đó trả năng lượng lại. Các nguyên tử hydrogen của nước cũng đổi bạn, và nước quanh các ion xếp lại chỗ. @fig:hea-atp cho thấy điều gì đo được và điều gì không.
+Hãy đi qua sổ sách. Một liên kết giữa phosphorus và oxygen bị phá, và việc đó tốn năng lượng. Oxygen của nước tạo một liên kết mới với chính nguyên tử phosphorus ấy, và việc đó trả năng lượng lại. Các nguyên tử hydrogen của nước cũng chuyển sang liên kết với nguyên tử khác, và nước quanh các ion xếp lại chỗ. @fig:hea-atp cho thấy điều gì đo được và điều gì không.
 
 ::: figure fig:hea-atp {fig=p2-03-atp-note width=0.8}
 Nước cắt ATP. Chỉ có bậc nhỏ giữa hai mức nét liền là đo được [@gajewski1986], và nó được vẽ đúng tỉ lệ. Độ cao của mức nét đứt thì ở đây không biết, nên hai mũi tên dài bị ngắt.

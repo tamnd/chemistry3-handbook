@@ -18,7 +18,7 @@ A reading path is an ordered list of volumes for one kind of reader. The reader 
 | --- | --- | --- | --- | --- | --- |
 | 0 | School chemistry, from the kitchen to the last school year | S20, S22, S23 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23 | 23 | 6,105 |
 | 1 | Olympiad student | S25 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25 | 25 | 6,905 |
-| 2 | Curious adult with school chemistry | E1, F4, F6, P2 | F4, P1, P2, E1, F6 | 5 | 1,940 |
+| 2 | Curious adult with school chemistry | E1, F4, F6, P2 | F4, P1, P2, E1, F6 | 5 | 2,331 |
 | 3 | Chemistry degree: the undergraduate core | P5, P6, P7, Q2, A3, I3, O4, B2, F2 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, I1, O2, B1, F7, P7, Q1, P5, P6, A3, I2, O3, B2, Q2, I3, O4 | 27 | 12,718 |
 | 4 | Physical chemist | P11, P13, P14, P16, P17, P18, P22, P23, P24 | F1, F3, P1, P2, F5, P3, P4, F7, P7, Q1, P5, P6, P8, Q2, P11, P13, P14, P16, P17, P18, Q3, Q5, P22, P23, P24 | 25 | 11,202 |
 | 5 | Theoretical and computational chemist | Q9, Q10, Q12, Q13, Q14, Q15, Q16, Q11, Q7 | F1, F3, F4, P1, P2, O1, F5, P3, P4, B1, F7, Q1, P6, Q2, F10, Q3, Q4, Q5, Q6, Q7, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16 | 28 | 12,612 |
