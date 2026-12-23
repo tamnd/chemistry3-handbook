@@ -1,0 +1,53 @@
+# F7, chapter 1. Ammonia that turns about its axis over three rings, which mark the old places of the hydrogen atoms. The still picture is figs/F7/f7-01-spin-ammonia-by-thirds.py.
+# The number is 2 r sin(d/2) with r = 0.9377 angstroms and the angle d to the nearest turn by a multiple of 120 degrees.
+uses: space
+inputs:
+  - key: by
+    label: {en: "Turn the molecule by, degrees", vi: "Quay phân tử một góc, độ"}
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 90
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 40
+readout:
+  - key: gap
+    label: {en: "A hydrogen atom is away from the nearest ring by, Å", vi: "Nguyên tử hydro cách vòng gần nhất, Å"}
+    digits: 2
+say:
+  nothing:
+    en: "This is the start. Nobody can tell a full turn from no turn: it is the move E."
+    vi: "Đây là lúc bắt đầu. Không ai phân biệt được quay trọn một vòng với không quay: đó là phép E."
+  move:
+    en: "All three rings are filled. This turn is a move. The red dot shows that the atoms have changed places."
+    vi: "Cả ba vòng đều có nguyên tử. Phép quay này là một phép đối xứng. Chấm đỏ cho thấy các nguyên tử đã đổi chỗ."
+  wrong:
+    en: "The atoms stand between the rings. Your friend would see it at once: this turn is no move."
+    vi: "Các nguyên tử nằm giữa các vòng. Bạn của bạn sẽ thấy ngay: phép quay này không phải là phép đối xứng."
+checks:
+  - in: {by: 0, turn: 0, tilt: 0}
+    out: {gap: 0, say: nothing}
+  - in: {by: 40, turn: 0, tilt: 0}
+    out: {gap: 0.641424576793, say: wrong}
+  - in: {by: 60, turn: 0, tilt: 0}
+    out: {gap: 0.9377, say: wrong}
+  - in: {by: 100, turn: 0, tilt: 0}
+    out: {gap: 0.325659792397, say: wrong}
+  - in: {by: 120, turn: 0, tilt: 0}
+    out: {gap: 0, say: move}
+  - in: {by: 240, turn: 0, tilt: 0}
+    out: {gap: 0, say: move}
+  - in: {by: 275, turn: 0, tilt: 0}
+    out: {gap: 0.56394365639, say: wrong}
+  - in: {by: 360, turn: 0, tilt: 0}
+    out: {gap: 0, say: nothing}

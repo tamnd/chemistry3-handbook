@@ -1,0 +1,61 @@
+# F7, chapter 1. Boron trifluoride and phosphorus pentafluoride, to turn about the upright axis over rings at the old places. The still picture is figs/F7/f7-01-check-which-order.py.
+# The bonds are drawn with 1.307 angstroms for B-F and 1.534 and 1.577 angstroms for P-F, as in structures/; the count does not depend on them.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Molecule (1 boron trifluoride, 2 phosphorus pentafluoride)", vi: "Phân tử (1 boron trifluoride, 2 phosphorus pentafluoride)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: by
+    label: {en: "Turn the molecule by, degrees", vi: "Quay phân tử một góc, độ"}
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: miss
+    label: {en: "Fluorine atoms outside a ring", vi: "Số nguyên tử flo nằm ngoài vòng"}
+    digits: 0
+say:
+  nothing:
+    en: "This is the start. Look at it from the side and along the axis before you turn it. The red dot follows one atom."
+    vi: "Đây là lúc bắt đầu. Hãy nhìn từ bên và dọc theo trục trước khi quay. Chấm đỏ đi theo một nguyên tử."
+  move:
+    en: "Each ring holds a fluorine atom: a move. What part of a full turn is it?"
+    vi: "Mỗi vòng đều có một nguyên tử flo: một phép đối xứng. Nó bằng mấy phần của một vòng?"
+  wrong:
+    en: "Some rings are empty. This turn is no move."
+    vi: "Có vòng còn trống. Phép quay này không phải là phép đối xứng."
+checks:
+  - in: {pick: 1, by: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: nothing}
+  - in: {pick: 1, by: 60, turn: 0, tilt: 0}
+    out: {miss: 3, say: wrong}
+  - in: {pick: 1, by: 120, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 1, by: 180, turn: 0, tilt: 0}
+    out: {miss: 3, say: wrong}
+  - in: {pick: 1, by: 240, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 2, by: 90, turn: 0, tilt: 0}
+    out: {miss: 3, say: wrong}
+  - in: {pick: 2, by: 120, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 2, by: 60, turn: 0, tilt: 0}
+    out: {miss: 3, say: wrong}
+  - in: {pick: 2, by: 360, turn: 0, tilt: 0}
+    out: {miss: 0, say: nothing}

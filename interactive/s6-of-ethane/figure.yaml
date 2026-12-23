@@ -1,0 +1,71 @@
+# F7, chapter 1. Ethane with its bond upright, with a turn about the bond and a mirror across it that you can switch on. The still picture is figs/F7/f7-01-s6-of-ethane.py.
+# The hydrogen atoms stand 1.0192 angstroms from the axis, three over and three under the middle, at 60 degrees from one another. The number counts those outside the rings.
+uses: space
+inputs:
+  - key: by
+    label: {en: "First step: turn about the bond by, degrees", vi: "Bước một: quay quanh liên kết một góc, độ"}
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+  - key: flat
+    label: {en: "Second step: the mirror across the bond (0 no, 1 yes)", vi: "Bước hai: gương vuông góc với liên kết (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: miss
+    label: {en: "Hydrogen atoms outside a ring", vi: "Số nguyên tử hydro nằm ngoài vòng"}
+    digits: 0
+say:
+  start:
+    en: "The start, and also the end of a full turn. Tilt it by 90° to look along the bond. The red dot follows one atom."
+    vi: "Lúc bắt đầu, và cũng là lúc kết thúc một vòng quay. Hãy nghiêng 90° để nhìn dọc theo liên kết. Chấm đỏ đi theo một nguyên tử."
+  turn:
+    en: "A turn that is a move. The upper three atoms fill the upper rings, and no mirror was needed."
+    vi: "Một phép quay đối xứng. Ba nguyên tử phía trên lấp đầy ba vòng phía trên, không cần đến gương."
+  wrong:
+    en: "The atoms stand over the gaps. The turn by itself is no move. Now try the mirror too."
+    vi: "Các nguyên tử nằm trên các khoảng trống. Chỉ quay thì chưa phải phép đối xứng. Hãy thử thêm gương."
+  both:
+    en: "Now all six are right. Turn and mirror together are one move. With 180° it is the inversion."
+    vi: "Bây giờ cả sáu đều đúng chỗ. Quay và gương cùng nhau là một phép đối xứng. Với 180° đó là phép nghịch đảo."
+  wrongboth:
+    en: "Turn and mirror are done, and the atoms are still outside the rings. Change the angle."
+    vi: "Đã quay và đã soi gương, nhưng các nguyên tử vẫn nằm ngoài vòng. Hãy đổi góc."
+checks:
+  - in: {by: 0, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {by: 60, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 6, say: wrong}
+  - in: {by: 60, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 0, say: both}
+  - in: {by: 120, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: turn}
+  - in: {by: 120, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 6, say: wrongboth}
+  - in: {by: 180, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 0, say: both}
+  - in: {by: 300, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 0, say: both}
+  - in: {by: 0, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 6, say: wrongboth}
+  - in: {by: 30, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 6, say: wrongboth}
+  - in: {by: 240, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: turn}
+  - in: {by: 360, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
