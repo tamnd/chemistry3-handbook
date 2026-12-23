@@ -24,7 +24,7 @@ def chains(c):
         c.text(f(0.4, t), deg(t), pos="left", size="small")
     c.segment(f(0.4, -200), f(10.6, -200), width=0.9)
     c.segment(f(0.4, 20), f(10.6, 20), width=1.3, dash="dashed")
-    c.text(f(10.6, -8), "gas in a room of 20 °C", pos="left", gap=2, size="small")
+    c.text(f(10.6, -22), "gas in a room of 20 °C", pos="left", gap=2, size="small")
     c.text(f(0.55, 48), "liquid in a room of 20 °C", pos="right", gap=0, size="small")
     at = [f(k + 1, celsius(n)) for k, n in enumerate(TEN)]
     c.path(at, color=MARK, width=1.0, smooth=True)

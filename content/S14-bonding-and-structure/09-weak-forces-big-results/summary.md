@@ -17,7 +17,7 @@ You began with a foot on a pane of glass. Now you know what holds it: a weak for
 @fig:gec-summary puts the three reasons for the force in one picture.
 
 ::: figure fig:gec-summary {fig=s14-09-summary-weak-forces width=1}
-What makes the force between molecules strong. The number at each arrow is an example from the chapter.
+What makes the force between molecules strong. The numbers in each frame are examples from the chapter.
 :::
 
 ## Symbols and names
