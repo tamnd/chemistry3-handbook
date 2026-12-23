@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.81pt" height="169.27pt" viewBox="0 0 295.81 169.27">
 <!-- figure p4-11-share-of-the-new-way from figs/P4/p4-11-share-of-the-new-way.py, function share; fig:hel-share-curve -->
-<metadata id="m3-figure">{"name": "p4-11-share-of-the-new-way", "source": "figs/P4/p4-11-share-of-the-new-way.py", "function": "share", "labels": ["fig:hel-share-curve"], "sha256": "bbb4ef669938249a99c599c14d8ac409e03f269cc3e4ce8a18ad2c619c20c0ad", "kind": "graph", "alt": "The share of the reaction that takes the new way, from 0 to 1, against the amount of the helper in powers of ten. The curve is near zero at a millionth of a mole in a litre, one half at 0.0002 and near one at 0.01. Three points are marked: 1, 50 and 91 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-share-of-the-new-way", "source": "figs/P4/p4-11-share-of-the-new-way.py", "function": "share", "labels": ["fig:hel-share-curve"], "sha256": "5548a341c9696d49f005f37f10ccbcb6091f5e8d9a8ebcc6f0cd266bba662404", "kind": "graph", "alt": "The share of the reaction that takes the new way, from 0 to 1, against the amount of the helper in powers of ten. The curve is near zero at a millionth of a mole in a litre, one half at 0.0002 and near one at 0.01. Three points are marked: 1, 50 and 91 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -217,20 +217,20 @@
 <use xlink:href="#glyph-2-5" x="35.569" y="17.745"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-5" x="49.738" y="131.456"/>
+<use xlink:href="#glyph-3-5" x="28.361" y="128.323"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="56.122" y="131.456"/>
+<use xlink:href="#glyph-3-6" x="34.744" y="128.323"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="60.818" y="131.456"/>
-<use xlink:href="#glyph-3-8" x="64.808" y="131.456"/>
+<use xlink:href="#glyph-3-7" x="39.44" y="128.323"/>
+<use xlink:href="#glyph-3-8" x="43.431" y="128.323"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-9" x="68.067" y="131.456"/>
-<use xlink:href="#glyph-3-7" x="71.888" y="131.456"/>
-<use xlink:href="#glyph-3-10" x="75.879" y="131.456"/>
-<use xlink:href="#glyph-3-11" x="80.718" y="131.456"/>
+<use xlink:href="#glyph-3-9" x="46.69" y="128.323"/>
+<use xlink:href="#glyph-3-7" x="50.511" y="128.323"/>
+<use xlink:href="#glyph-3-10" x="54.502" y="128.323"/>
+<use xlink:href="#glyph-3-11" x="59.341" y="128.323"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-12" x="154.764" y="84.618"/>
@@ -239,21 +239,21 @@
 <use xlink:href="#glyph-3-14" x="166.004" y="84.618"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-15" x="203.282" y="45.015"/>
-<use xlink:href="#glyph-3-5" x="207.434" y="45.015"/>
+<use xlink:href="#glyph-3-15" x="179.124" y="47.443"/>
+<use xlink:href="#glyph-3-5" x="183.276" y="47.443"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="213.817" y="45.015"/>
+<use xlink:href="#glyph-3-6" x="189.659" y="47.443"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="218.513" y="45.015"/>
-<use xlink:href="#glyph-3-8" x="222.504" y="45.015"/>
+<use xlink:href="#glyph-3-7" x="194.355" y="47.443"/>
+<use xlink:href="#glyph-3-8" x="198.346" y="47.443"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-9" x="225.763" y="45.015"/>
-<use xlink:href="#glyph-3-7" x="229.584" y="45.015"/>
-<use xlink:href="#glyph-3-10" x="233.575" y="45.015"/>
-<use xlink:href="#glyph-3-11" x="238.413" y="45.015"/>
+<use xlink:href="#glyph-3-9" x="201.605" y="47.443"/>
+<use xlink:href="#glyph-3-7" x="205.426" y="47.443"/>
+<use xlink:href="#glyph-3-10" x="209.417" y="47.443"/>
+<use xlink:href="#glyph-3-11" x="214.255" y="47.443"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-6" x="152.844" y="129.954"/>

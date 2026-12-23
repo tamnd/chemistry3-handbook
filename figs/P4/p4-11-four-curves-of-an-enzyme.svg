@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.82pt" height="252.07pt" viewBox="0 0 373.82 252.07">
 <!-- figure p4-11-four-curves-of-an-enzyme from figs/P4/p4-11-four-curves-of-an-enzyme.py, function four; fig:hel-four-curves -->
-<metadata id="m3-figure">{"name": "p4-11-four-curves-of-an-enzyme", "source": "figs/P4/p4-11-four-curves-of-an-enzyme.py", "function": "four", "labels": ["fig:hel-four-curves"], "sha256": "52201870f2c6e2f7244ecd2f3077683951f0730e8f5c99f7ad23253641392b0a", "kind": "graph", "alt": "Four graphs. Top left, the first 40 milliseconds: the empty enzyme falls from 100 to 50 nanomoles in a litre and the full enzyme rises from 0 to 50, and both are level after 20. Below it S and P hardly change. On the right, two minutes: the full enzyme falls slowly, the empty one rises, S falls and P rises."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-four-curves-of-an-enzyme", "source": "figs/P4/p4-11-four-curves-of-an-enzyme.py", "function": "four", "labels": ["fig:hel-four-curves"], "sha256": "8cbca139c8b77898cbece52a7e20d5b890d2d3ba44f059d015f273b808a596ee", "kind": "graph", "alt": "Four graphs. Top left, the first 40 milliseconds: the empty enzyme falls from 100 to 50 nanomoles in a litre and the full enzyme rises from 0 to 50, and both are level after 20. Below it S and P hardly change. On the right, two minutes: the full enzyme falls slowly, the empty one rises, S falls and P rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -330,11 +330,11 @@
 <use xlink:href="#glyph-2-6" x="241.491" y="20.469"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-2-7" x="284.615" y="30.807"/>
+<use xlink:href="#glyph-2-7" x="260.237" y="37.266"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-7" x="283.106" y="106.505"/>
-<use xlink:href="#glyph-2-8" x="288.082" y="106.505"/>
+<use xlink:href="#glyph-2-7" x="290.126" y="91.299"/>
+<use xlink:href="#glyph-2-8" x="295.102" y="91.299"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="212.782" y="235.866"/>
@@ -389,9 +389,9 @@
 <use xlink:href="#glyph-2-6" x="241.25" y="137.609"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-10" x="286.876" y="149.991"/>
+<use xlink:href="#glyph-2-10" x="260.309" y="155.164"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-8" x="287.377" y="227.552"/>
+<use xlink:href="#glyph-2-8" x="292.614" y="210.003"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.59pt" height="204.71pt" viewBox="0 0 379.59 204.71">
 <!-- figure p4-11-three-constants from figs/P4/p4-11-three-constants.py, function three; fig:hel-three-constants -->
-<metadata id="m3-figure">{"name": "p4-11-three-constants", "source": "figs/P4/p4-11-three-constants.py", "function": "three", "labels": ["fig:hel-three-constants"], "sha256": "7a75740f34b21d1729935180d1b305d2c5874c8e7347fe6fb550573f6df68011", "kind": "graph", "alt": "The rate constant in powers of ten against the pH. A line that falls, a flat line and a line that rises cross at pH 1.4 and at pH 7.8. A thick curve follows the highest of the three and rounds both corners."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-three-constants", "source": "figs/P4/p4-11-three-constants.py", "function": "three", "labels": ["fig:hel-three-constants"], "sha256": "1755470dea9176b203907dbe2311f765fb0165e18bf3553406287198ebb48544", "kind": "graph", "alt": "The rate constant in powers of ten against the pH. A line that falls, a flat line and a line that rises cross at pH 1.4 and at pH 7.8. A thick curve follows the highest of the three and rounds both corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -210,9 +210,9 @@
 <use xlink:href="#glyph-1-7" x="96.525" y="170.279"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="288.34" y="170.253"/>
-<use xlink:href="#glyph-1-6" x="292.504" y="170.253"/>
-<use xlink:href="#glyph-1-9" x="294.474" y="170.253"/>
+<use xlink:href="#glyph-1-8" x="271.83" y="170.253"/>
+<use xlink:href="#glyph-1-6" x="275.994" y="170.253"/>
+<use xlink:href="#glyph-1-9" x="277.963" y="170.253"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-2-0" x="74.2" y="83.814"/>
@@ -233,24 +233,24 @@
 <use xlink:href="#glyph-2-5" x="96.914" y="83.814"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-0" x="259.701" y="83.785"/>
+<use xlink:href="#glyph-2-0" x="250.444" y="83.785"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-4-1" x="263.551" y="85.666"/>
-<use xlink:href="#glyph-4-0" x="267.741" y="85.666"/>
+<use xlink:href="#glyph-4-1" x="254.294" y="85.666"/>
+<use xlink:href="#glyph-4-0" x="258.485" y="85.666"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-4" x="272.596" y="83.785"/>
+<use xlink:href="#glyph-2-4" x="263.339" y="83.785"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-10" x="275.703" y="83.785"/>
-<use xlink:href="#glyph-1-1" x="281.989" y="83.785"/>
+<use xlink:href="#glyph-1-10" x="266.446" y="83.785"/>
+<use xlink:href="#glyph-1-1" x="272.732" y="83.785"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-3-2" x="288.525" y="80.427"/>
+<use xlink:href="#glyph-3-2" x="279.268" y="80.427"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-5" x="292.89" y="83.785"/>
+<use xlink:href="#glyph-2-5" x="283.634" y="83.785"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-2-0" x="183.08" y="114.391"/>

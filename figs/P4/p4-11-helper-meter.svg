@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-11-helper-meter from figs/P4/p4-11-helper-meter.py, function meter; fig:hel-helper-meter -->
-<metadata id="m3-figure">{"name": "p4-11-helper-meter", "source": "figs/P4/p4-11-helper-meter.py", "function": "meter", "labels": ["fig:hel-helper-meter"], "sha256": "1c672f301fd2250f80419fa3f20514f9804a0bfc14e4e88ddc7ce83ab3c1a6ac", "kind": "graph", "alt": "The percent of B against the time from 0 to 250 seconds. Three curves start at zero. With much helper the curve is at 80 percent after 20 seconds, with less after about 80, and without a helper it has 76 percent after 250. A dashed line at 80 percent is the end of all three."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-helper-meter", "source": "figs/P4/p4-11-helper-meter.py", "function": "meter", "labels": ["fig:hel-helper-meter"], "sha256": "bf2935c27091eadf31911a5c61bdbf466fe809944a7629e75854d2e390c300d1", "kind": "graph", "alt": "The percent of B against the time from 0 to 250 seconds. Three curves start at zero. With much helper the curve is at 80 percent after 20 seconds, with less after about 80, and without a helper it has 76 percent after 250. A dashed line at 80 percent is the end of all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -215,20 +215,20 @@
 <use xlink:href="#glyph-2-12" x="341.569" y="56.046"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-13" x="45.771" y="46.317"/>
-<use xlink:href="#glyph-2-14" x="52.835" y="46.317"/>
-<use xlink:href="#glyph-2-15" x="57.583" y="46.317"/>
-<use xlink:href="#glyph-2-3" x="61.41" y="46.317"/>
+<use xlink:href="#glyph-2-13" x="34.512" y="46.035"/>
+<use xlink:href="#glyph-2-14" x="41.577" y="46.035"/>
+<use xlink:href="#glyph-2-15" x="46.325" y="46.035"/>
+<use xlink:href="#glyph-2-3" x="50.152" y="46.035"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-3" x="68.456" y="46.317"/>
-<use xlink:href="#glyph-2-4" x="73.267" y="46.317"/>
-<use xlink:href="#glyph-2-12" x="77.264" y="46.317"/>
-<use xlink:href="#glyph-2-16" x="79.625" y="46.317"/>
+<use xlink:href="#glyph-2-3" x="57.198" y="46.035"/>
+<use xlink:href="#glyph-2-4" x="62.009" y="46.035"/>
+<use xlink:href="#glyph-2-12" x="66.006" y="46.035"/>
+<use xlink:href="#glyph-2-16" x="68.367" y="46.035"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-4" x="84.329" y="46.317"/>
-<use xlink:href="#glyph-2-10" x="88.326" y="46.317"/>
+<use xlink:href="#glyph-2-4" x="73.07" y="46.035"/>
+<use xlink:href="#glyph-2-10" x="77.067" y="46.035"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-2-0" x="85.236" y="81.263"/>

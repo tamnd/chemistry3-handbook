@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.59pt" height="204.71pt" viewBox="0 0 379.59 204.71">
 <!-- figure p4-11-rate-against-ph from figs/P4/p4-11-rate-against-ph.py, function valley; fig:hel-rate-against-ph -->
-<metadata id="m3-figure">{"name": "p4-11-rate-against-ph", "source": "figs/P4/p4-11-rate-against-ph.py", "function": "valley", "labels": ["fig:hel-rate-against-ph"], "sha256": "3211a19fc626bf4058acf87b7f2d356182ba852209655479f810d7c9daa8d08e", "kind": "graph", "alt": "The rate constant against the pH from 0 to 10. Seven points lie on the left and in the middle, six on the right. The curve falls from the left, is flat between pH 3 and pH 6 at about 0.022 per minute, and goes up steeply after pH 7."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-rate-against-ph", "source": "figs/P4/p4-11-rate-against-ph.py", "function": "valley", "labels": ["fig:hel-rate-against-ph"], "sha256": "ab8075920861a3f7bf0e49acb1e8ee6871f8fba18c4c42afed5db9ef04606c33", "kind": "graph", "alt": "The rate constant against the pH from 0 to 10. Seven points lie on the left and in the middle, six on the right. The curve falls from the left, is flat between pH 3 and pH 6 at about 0.022 per minute, and goes up steeply after pH 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -225,43 +225,43 @@
 <use xlink:href="#glyph-1-8" x="120.879" y="112.711"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-10" x="222.134" y="86.414"/>
+<use xlink:href="#glyph-1-10" x="225.842" y="86.414"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-9" x="228.76" y="86.414"/>
+<use xlink:href="#glyph-1-9" x="232.468" y="86.414"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-6" x="232.753" y="86.414"/>
-<use xlink:href="#glyph-1-11" x="236.845" y="86.414"/>
+<use xlink:href="#glyph-1-6" x="236.461" y="86.414"/>
+<use xlink:href="#glyph-1-11" x="240.553" y="86.414"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-12" x="243.668" y="86.414"/>
-<use xlink:href="#glyph-1-6" x="248.082" y="86.414"/>
-<use xlink:href="#glyph-1-13" x="252.174" y="86.414"/>
-<use xlink:href="#glyph-1-9" x="255.666" y="86.414"/>
+<use xlink:href="#glyph-1-12" x="247.376" y="86.414"/>
+<use xlink:href="#glyph-1-6" x="251.79" y="86.414"/>
+<use xlink:href="#glyph-1-13" x="255.882" y="86.414"/>
+<use xlink:href="#glyph-1-9" x="259.374" y="86.414"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-6" x="261.906" y="86.414"/>
-<use xlink:href="#glyph-1-8" x="265.998" y="86.414"/>
-<use xlink:href="#glyph-1-8" x="270.529" y="86.414"/>
-<use xlink:href="#glyph-1-9" x="275.059" y="86.414"/>
+<use xlink:href="#glyph-1-6" x="265.614" y="86.414"/>
+<use xlink:href="#glyph-1-8" x="269.706" y="86.414"/>
+<use xlink:href="#glyph-1-8" x="274.237" y="86.414"/>
+<use xlink:href="#glyph-1-9" x="278.767" y="86.414"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-8" x="279.124" y="86.414"/>
+<use xlink:href="#glyph-1-8" x="282.832" y="86.414"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-0" x="211.23" y="147.044"/>
-<use xlink:href="#glyph-1-14" x="215.877" y="147.044"/>
-<use xlink:href="#glyph-1-15" x="220.632" y="147.044"/>
+<use xlink:href="#glyph-1-0" x="231.513" y="143.816"/>
+<use xlink:href="#glyph-1-14" x="236.16" y="143.816"/>
+<use xlink:href="#glyph-1-15" x="240.915" y="143.816"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-9" x="223.9" y="147.044"/>
+<use xlink:href="#glyph-1-9" x="244.183" y="143.816"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-10" x="230.131" y="147.044"/>
-<use xlink:href="#glyph-1-6" x="236.82" y="147.044"/>
-<use xlink:href="#glyph-1-16" x="240.912" y="147.044"/>
-<use xlink:href="#glyph-1-9" x="243.741" y="147.044"/>
-<use xlink:href="#glyph-1-15" x="247.743" y="147.044"/>
+<use xlink:href="#glyph-1-10" x="250.415" y="143.816"/>
+<use xlink:href="#glyph-1-6" x="257.103" y="143.816"/>
+<use xlink:href="#glyph-1-16" x="261.195" y="143.816"/>
+<use xlink:href="#glyph-1-9" x="264.024" y="143.816"/>
+<use xlink:href="#glyph-1-15" x="268.027" y="143.816"/>
 </g>
 </svg>

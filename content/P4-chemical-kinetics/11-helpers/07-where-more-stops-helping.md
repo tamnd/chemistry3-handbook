@@ -26,7 +26,7 @@ An adult stays at the table from the first cup to the last rinse. No child under
 - **The scale:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit. Water is near, so the scale runs on its battery and never on a cable.
 - **Throw away:** wait until the foam is gone, then pour each cup down the sink with much water. Nothing goes back into the bottle. The rest of the yeast goes down the sink too, never into a closed jar. Wipe up a spill with a wet cloth.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
-- **Swallowed:** call at once, and do not make the person throw up [@poisoncontrolfirstaid2026].
+- **Swallowed:** call the poison centre at once, and do not make the person throw up [@poisoncontrolfirstaid2026].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::

@@ -19,13 +19,13 @@ assert max(abs(law(35.0, 35)(np.array(S)) / FIRST - 1)) < 0.07 and max(abs(law(3
             "stays near 31.")
 def two(c):
     page(c, FULL, 2.75)
-    f = frame(c, (0, 70), (0, 25), (1.2, 1.05, 5.5, 5.7))
-    f.axes("[\\mathrm{S}]_0", "[\\mathrm{P}]/t", "µmol/L", "µmol/L per min", xticks=(0, 20, 40, 60), yticks=(0, 10, 20), over=0.25)
-    for ys, v, k, colour, words, y in ((FIRST, 35.0, 35, FORWARD, "6 s", 21.6), (LAST, 39.1, 55, BACK, "60 s", 15.6)):
+    f = frame(c, (0, 70), (0, 25), (1.2, 1.05, 4.9, 5.7))
+    f.axes("[\\mathrm{S}]_0", "[\\mathrm{P}]/t", "µmol/L", "µmol/(L min)", xticks=(0, 20, 40, 60), yticks=(0, 10, 20), over=0.25)
+    for ys, v, k, colour, words, y in ((FIRST, 35.0, 35, FORWARD, "6 s", 21.6), (LAST, 39.1, 55, BACK, "60 s", 13.2)):
         f.curve(law(v, k), 0, 70, color=colour)
         dots(c, f, S, ys, colour, 1.9)
         c.text(f(47 if k == 35 else 40, y), words, pos="center", color=colour)
-    g = frame(c, (0, 60), (0, 60), (8.0, 1.05, 11.9, 5.7))
+    g = frame(c, (0, 60), (0, 60), (8.4, 1.05, 11.9, 5.7))
     g.axes("t", "K_\\mathrm{M}", "s", "µmol/L", xticks=(0, 20, 40, 60), yticks=(0, 20, 40, 60), over=0.25)
     for ys, colour in ((AS_IF, BACK), (RIGHT, HIDDEN)):
         c.path([g(t, y) for t, y in zip(TIMES, ys, strict=True)], color=colour, width=1.0)

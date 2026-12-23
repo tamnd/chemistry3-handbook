@@ -59,7 +59,7 @@ You have three solutions, and you can do this on paper.
 *A test.* You did not use pure water. There $[\mathrm{OH^-}] = 1.2 \times 10^{-7}$ mol/L, and the law says $0.0219 + 2.3 \times 10^4 \times 1.2 \times 10^{-7} = 0.0247$. The measured value is 0.0244.
 :::
 
-Three points give three constants, and that is no proof of anything. The fourth point is the first one that can say no. Hudson had thirteen, and his formula misses them by 5 percent on average. In @fig:hel-ph-valley you can turn the three constants with your own hand until the curve meets the points. You will notice something useful: each constant has its own piece of the curve, and on the other pieces it does nothing.
+Three points give three constants, and that is no proof of anything. The fourth point is the first one that can say no. Hudson had thirteen, and his formula misses them by about 4 percent on average. In @fig:hel-ph-valley you can turn the three constants with your own hand until the curve meets the points. You will notice something useful: each constant has its own piece of the curve, and on the other pieces it does nothing.
 
 ::: figure fig:hel-ph-valley {fig=p4-11-ph-valley width=1 interactive=ph-valley}
 Three constants and thirteen points. On paper: the best curve, and the same curve with each constant three times as large. In the reader you move the constants, and see how far the points are from the curve.

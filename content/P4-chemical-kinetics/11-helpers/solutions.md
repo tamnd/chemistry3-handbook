@@ -141,7 +141,7 @@ A is fine. In B the enzyme died. In C there was no live enzyme, or no peroxide. 
 :::
 
 ::: solution exr:hel-which-is-dead
-*Cup A* used up its peroxide, and the enzyme waited for more. *Cup B* has a dead enzyme: the peroxide or the heat spoiled it. *Cup C* has two stories, a dead enzyme or an old bottle with hardly any peroxide in it. Give some of the same peroxide to the enzyme of cup A. If it foams, the bottle is good. *Cup D* has a curve with a top. It stood far to the right of it, where too much S blocks the enzyme, and there the order is near minus one. Water made S four times as thin and the reaction four times as fast. A second story fits too: some other substance blocked the enzyme, and water thinned it. More S in a new cup decides. If the reaction gets slower again, S was the brake.
+*Cup A* used up its peroxide, and the enzyme waited for more. *Cup B* has a dead enzyme: the peroxide or the heat spoiled it. *Cup C* has two stories, a dead enzyme or an old bottle with hardly any peroxide in it. Give some of the same peroxide to the enzyme of cup A. If it foams, the bottle is good. *Cup D* has a curve with a top. It stood far to the right of it, where too much S blocks the enzyme, and there the order is near minus one. Water made S four times as thin and the reaction four times as fast. (It makes the enzyme thin too, but the cup still holds the same number of enzymes, and you look at the foam of the whole cup.) A second story fits too: some other substance blocked the enzyme, and water thinned it. More S in a new cup decides. If the reaction gets slower again, S was the brake.
 :::
 
 ::: answer exr:hel-product-in-the-pocket

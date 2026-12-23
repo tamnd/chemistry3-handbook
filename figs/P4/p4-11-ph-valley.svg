@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.59pt" height="211.59pt" viewBox="0 0 379.59 211.59">
 <!-- figure p4-11-ph-valley from figs/P4/p4-11-ph-valley.py, function valley; fig:hel-ph-valley -->
-<metadata id="m3-figure">{"name": "p4-11-ph-valley", "source": "figs/P4/p4-11-ph-valley.py", "function": "valley", "labels": ["fig:hel-ph-valley"], "sha256": "64b4a605203c0fe37fa7e44b49b484d03256c92bbc2356a7d1677fe8f8494e4e", "kind": "graph", "alt": "The rate constant in powers of ten against the pH with thirteen points and the best curve. Three thin curves show what happens with one constant three times as large: the first lifts only the left arm, the second only the floor, the third only the right arm."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-ph-valley", "source": "figs/P4/p4-11-ph-valley.py", "function": "valley", "labels": ["fig:hel-ph-valley"], "sha256": "ad535a4cc9a305cdff3e6612ce72e11349df3df5554c5a6aa9c372b63a0952eb", "kind": "graph", "alt": "The rate constant in powers of ten against the pH with thirteen points and the best curve. Three thin curves show what happens with one constant three times as large: the first lifts only the left arm, the second only the floor, the third only the right arm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -216,17 +216,17 @@
 <use xlink:href="#glyph-2-5" x="190.863" y="120.633"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-0" x="267.266" y="52.658"/>
+<use xlink:href="#glyph-2-0" x="260.476" y="52.658"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-4-1" x="271.114" y="54.538"/>
-<use xlink:href="#glyph-4-0" x="275.303" y="54.538"/>
+<use xlink:href="#glyph-4-1" x="264.325" y="54.538"/>
+<use xlink:href="#glyph-4-0" x="268.513" y="54.538"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-4" x="282.144" y="52.658"/>
+<use xlink:href="#glyph-2-4" x="275.354" y="52.658"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-5" x="288.694" y="52.658"/>
+<use xlink:href="#glyph-2-5" x="281.905" y="52.658"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="177.705" y="171.355"/>

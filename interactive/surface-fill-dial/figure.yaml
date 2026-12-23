@@ -23,7 +23,7 @@ say:
     vi: "Bề mặt gần như trống. Phân tử nào đáp xuống cũng tìm được chỗ, và bậc gần bằng một."
   between:
     en: "In between. A few readings here look like a power law with the order {order}, and it is no law of its own."
-    vi: "Ở khoảng giữa. Vài số đo ở đây trông như định luật lũy thừa với bậc {order}, nhưng đó không phải một định luật riêng."
+    vi: "Ở khoảng giữa. Vài số đo ở đây trông như định luật luỹ thừa với bậc {order}, nhưng đó không phải một định luật riêng."
   full:
     en: "The surface is nearly full. More gas only makes the queue longer, and the order is near zero."
     vi: "Bề mặt gần như đầy. Thêm khí chỉ làm hàng chờ dài hơn, và bậc gần bằng không."

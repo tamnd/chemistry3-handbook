@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="194.47pt" viewBox="0 0 297.74 194.47">
 <!-- figure p4-11-order-in-the-metal from figs/P4/p4-11-order-in-the-metal.py, function slopes; fig:hel-order-in-the-metal -->
-<metadata id="m3-figure">{"name": "p4-11-order-in-the-metal", "source": "figs/P4/p4-11-order-in-the-metal.py", "function": "slopes", "labels": ["fig:hel-order-in-the-metal"], "sha256": "8dee2e49dc200ba7a37f669ea5e54d8646f4e27bfdffdcdc930f995633e49693", "kind": "graph", "alt": "The rate against the amount of the metal, both in powers of ten. A line with the slope one. A steeper line with the slope two. A third curve starts with the slope one and bends to the slope one half."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-order-in-the-metal", "source": "figs/P4/p4-11-order-in-the-metal.py", "function": "slopes", "labels": ["fig:hel-order-in-the-metal"], "sha256": "fbda35f826b868d204602fabc7a503741a0c7af1f115db42fbde3dc07021186a", "kind": "graph", "alt": "The rate against the amount of the metal, both in powers of ten. A line with the slope one. A steeper line with the slope two. A third curve starts with the slope one and bends to the slope one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -151,25 +151,25 @@
 <use xlink:href="#glyph-1-2" x="35.5" y="17.584"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-1" x="200.737" y="31.283"/>
-<use xlink:href="#glyph-2-2" x="203.563" y="31.283"/>
+<use xlink:href="#glyph-2-1" x="223.07" y="31.283"/>
+<use xlink:href="#glyph-2-2" x="225.896" y="31.283"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-3" x="210.18" y="31.283"/>
+<use xlink:href="#glyph-2-3" x="232.513" y="31.283"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-4" x="216.913" y="31.283"/>
-<use xlink:href="#glyph-2-3" x="219.336" y="31.283"/>
-<use xlink:href="#glyph-2-5" x="223.843" y="31.283"/>
-<use xlink:href="#glyph-2-6" x="228.69" y="31.283"/>
+<use xlink:href="#glyph-2-4" x="239.246" y="31.283"/>
+<use xlink:href="#glyph-2-3" x="241.669" y="31.283"/>
+<use xlink:href="#glyph-2-5" x="246.176" y="31.283"/>
+<use xlink:href="#glyph-2-6" x="251.023" y="31.283"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-7" x="234.413" y="31.283"/>
-<use xlink:href="#glyph-2-8" x="241.477" y="31.283"/>
+<use xlink:href="#glyph-2-7" x="256.746" y="31.283"/>
+<use xlink:href="#glyph-2-8" x="263.81" y="31.283"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-8" x="245.536" y="31.283"/>
-<use xlink:href="#glyph-2-1" x="249.534" y="31.283"/>
+<use xlink:href="#glyph-2-8" x="267.869" y="31.283"/>
+<use xlink:href="#glyph-2-1" x="271.866" y="31.283"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-2-3" x="223.07" y="50.035"/>
@@ -200,15 +200,15 @@
 <use xlink:href="#glyph-2-6" x="268.531" y="80.019"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-6" x="103.828" y="128.926"/>
-<use xlink:href="#glyph-2-14" x="107.315" y="128.926"/>
-<use xlink:href="#glyph-2-3" x="109.676" y="128.926"/>
-<use xlink:href="#glyph-2-11" x="114.183" y="128.926"/>
+<use xlink:href="#glyph-2-6" x="82.852" y="154.708"/>
+<use xlink:href="#glyph-2-14" x="86.34" y="154.708"/>
+<use xlink:href="#glyph-2-3" x="88.7" y="154.708"/>
+<use xlink:href="#glyph-2-11" x="93.207" y="154.708"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-8" x="118.886" y="128.926"/>
+<use xlink:href="#glyph-2-8" x="97.91" y="154.708"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-15" x="125.119" y="128.926"/>
+<use xlink:href="#glyph-2-15" x="104.143" y="154.708"/>
 </g>
 </svg>

@@ -39,7 +39,7 @@ Three gases that fall apart on a metal. Left: nitrous oxide on gold, half gone a
 
 **Ammonia on tungsten, 856 °C.** In 500 seconds 59 mm are gone, and in 1,000 seconds 112. It is nearly a straight line down. The half-lives at 50, 100 and 200 mm are as 1 to 1.9 to 3.5. For the order zero they would be as 1 to 2 to 4. The tungsten is nearly full, and the gas above it is only a queue.
 
-**Stibine on antimony, 25 °C.** Stibine is a poisonous gas of antimony and hydrogen, and nobody should want to repeat this one. In 1907 Alfred Stock and Max Bodenstein followed it for 26 minutes. It begins half full and ends nearly empty, so its order changes *while you look*.
+**Stibine on antimony, 25 °C.** Stibine is a poisonous gas of antimony and hydrogen, and nobody should want to repeat this one. In 1907 Alfred Stock and Max Bodenstein followed it for 26 minutes. It begins about two thirds full and ends nearly empty, so its order changes *while you look*.
 
 ::: example ex:hel-surface (How full was the gold?)
 Hydrogen iodide falls apart on gold. When the pressure goes from 100 to 400 mm, the rate goes up by only 45 percent. What does the law say about the places?

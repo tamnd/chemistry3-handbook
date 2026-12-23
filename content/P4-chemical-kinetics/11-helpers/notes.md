@@ -30,4 +30,4 @@ For a second voice take the chapters on kinetics in *Chemical Principles* by Atk
 2. The word "catalyst" is used for people too. Which part of the picture fits, and which part does not?
 3. A helper makes a reaction twice as fast. When is this worth more than twice as much product?
 
-And one thing to show, without any liquid: put ten cups on a table as places, and let one person turn over a cup, count to three and turn it back. Another person holds on to a pile of coins and puts one under each cup that is free. Give more coins to the pile. After a while the coins wait, and more of them change nothing.
+And one thing to show, without any liquid, and with nobody under six because of the coins: put ten cups on a table as places, and let one person turn over a cup, count to three and turn it back. Another person holds on to a pile of coins and puts one under each cup that is free. Give more coins to the pile. After a while the coins wait, and more of them change nothing.

@@ -62,7 +62,7 @@ Nitrous oxide on hot platinum. Points from [@hinshelwood1929], page 208. Dashed:
 
 The first 10 mm take 315 seconds. With the order one, 60 mm would need 2,830 seconds. In truth they need 5,150. Something puts a foot on the brake, more and more. Give the product a share of the places. The nitrous oxide holds on weakly, and the oxygen strongly, so with $x$ for what is gone,
 $$ r = \frac{k(a - x)}{1 + b\,x}. $$ {#eq:hel-product-brake}
-Two constants, $k = \qty{4.15e-4}{s^{-1}}$ and $b$ = 0.033 per mm, put the line through all six points to within 4 percent. Half of the places are blocked when 31 mm are gone. When 60 mm are gone, only a third of the platinum still works. (Here $a$ is the pressure at the start.)
+Two constants, $k = \qty{4.15e-4}{s^{-1}}$ and $b$ = 0.033 per mm, put the line through all six points to within 4 percent. Half of the places are blocked when about 30 mm are gone. When 60 mm are gone, only a third of the platinum still works. (Here $a$ is the pressure at the start.)
 
 You met this brake before. The hydrogen bromide of 1907 slowed its own reaction (@law:whl-1907), and the formula had a sum under the line too. There a product took hydrogen atoms out of the chain. Here it takes places. The formula does not tell you which.
 

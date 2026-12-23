@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p4-11-surface-fill-dial from figs/P4/p4-11-surface-fill-dial.py, function dial; fig:hel-surface-fill-dial -->
-<metadata id="m3-figure">{"name": "p4-11-surface-fill-dial", "source": "figs/P4/p4-11-surface-fill-dial.py", "function": "dial", "labels": ["fig:hel-surface-fill-dial"], "sha256": "8958358f0a43b06929ed4402f330cc7fb603660f82eac34840a8d5060b33a5de", "kind": "graph", "alt": "The share of the full places against K times p, both in powers of ten. The line rises with the slope one on the left, bends round 1 and is flat on the right. Three short straight lines show the slope at three points: 0.97, 0.5 and 0.03."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-surface-fill-dial", "source": "figs/P4/p4-11-surface-fill-dial.py", "function": "dial", "labels": ["fig:hel-surface-fill-dial"], "sha256": "6fc3bc79d1ddecebddaa78e03112766deb0ac4b03ef5d1bb8c1176c9f4a60d91", "kind": "graph", "alt": "The share of the full places against K times p, both in powers of ten. The line rises with the slope one on the left, bends round 1 and is flat on the right. Three short straight lines show the slope at three points: 0.97, 0.5 and 0.03."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -128,19 +128,19 @@
 <use xlink:href="#glyph-1-2" x="49.289" y="27.528"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-2-0" x="85.319" y="151.982"/>
-<use xlink:href="#glyph-2-1" x="89.817" y="151.982"/>
+<use xlink:href="#glyph-2-0" x="83.231" y="149.866"/>
+<use xlink:href="#glyph-2-1" x="87.729" y="149.866"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-2-2" x="93.074" y="151.982"/>
-<use xlink:href="#glyph-2-3" x="97.59" y="151.982"/>
-<use xlink:href="#glyph-2-1" x="101.579" y="151.982"/>
+<use xlink:href="#glyph-2-2" x="90.986" y="149.866"/>
+<use xlink:href="#glyph-2-3" x="95.502" y="149.866"/>
+<use xlink:href="#glyph-2-1" x="99.491" y="149.866"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-2-4" x="107.121" y="151.982"/>
-<use xlink:href="#glyph-2-5" x="111.271" y="151.982"/>
-<use xlink:href="#glyph-2-6" x="113.235" y="151.982"/>
-<use xlink:href="#glyph-2-7" x="117.384" y="151.982"/>
+<use xlink:href="#glyph-2-4" x="105.033" y="149.866"/>
+<use xlink:href="#glyph-2-5" x="109.183" y="149.866"/>
+<use xlink:href="#glyph-2-6" x="111.147" y="149.866"/>
+<use xlink:href="#glyph-2-7" x="115.296" y="149.866"/>
 </g>
 <g fill="#86198f">
 <use xlink:href="#glyph-2-0" x="190.643" y="84.437"/>

@@ -7,7 +7,7 @@ Helpers invite three mistakes. Each has some sense in it. Stop after the questio
 ::: misconception mis:hel-one-hill-sinks (No hill sinks)
 "A catalyst lowers the activation energy." Draw what this sentence says. How many ways are in your drawing?
 
-Most people draw one hill, and then the same hill a bit lower. Teachers and school students give this picture in the same way [@kolomuc2012]. But then the old way would be gone, and it is not: without the helper it is still there, and with the helper it runs beside the new one. Draw *two* ways, and the new one with *more* hills (@fig:hel-error-one-hill-sinks). It is more than a question of taste. With one hill you cannot say what share of the reaction the helper takes. You cannot explain why twice the helper gives twice the rate, or why an enzyme can be full. With two ways all this is easy (@sec:hel-one-sum). A better sentence is: *it opens a way with lower hills.*
+It is easy to draw one hill, and then the same hill a bit lower. We found no count of how many people do. A study of wrong ideas about rates did find that teachers and students of grade 11 have similar ones [@kolomuc2012], so ask your teacher for a drawing too. But then the old way would be gone, and it is not: without the helper it is still there, and with the helper it runs beside the new one. Draw *two* ways, and the new one with *more* hills (@fig:hel-error-one-hill-sinks). It is more than a question of taste. With one hill you cannot say what share of the reaction the helper takes. You cannot explain why twice the helper gives twice the rate, or why an enzyme can be full. With two ways all this is easy (@sec:hel-one-sum). A better sentence is: *it opens a way with lower hills.*
 :::
 
 ::: figure fig:hel-error-one-hill-sinks {fig=p4-11-error-one-hill-sinks width=1}
@@ -17,7 +17,7 @@ Left, the wrong picture: one way, and its hill sinks. Right, what happens: the o
 ::: misconception mis:hel-more-is-always-faster (More is not always faster)
 An enzyme has $K_\mathrm{M}$ = 5 mmol/L. You go from 20 to 40 mmol/L of S. Is it twice as fast? And at 5 mmol/L, is the enzyme full?
 
-Not twice. The rate goes from 80 to 89 percent of the top, a factor of 1.1. And at $K_\mathrm{M}$ the enzyme is *half* full, for that is what $K_\mathrm{M}$ says. In interviews students knew the words "order one" and "order zero", and still had trouble saying what the enzymes *do* in each case [@bain2018; @rodriguez2020]. So do not begin with the formula. Think of twenty pockets and ask how many are empty. Empty pockets are what more S can use. On a surface with two kinds of guests it can even get worse with more (@sec:hel-a-top, and @fig:hel-error-more-is-always-faster).
+Not twice. The rate goes from 80 to 89 percent of the top, a factor of 1.1. And at $K_\mathrm{M}$ the enzyme is *half* full, for that is what $K_\mathrm{M}$ says. In interviews, 14 students of biochemistry knew what the two constants mean and what the plot with a straight line is for. They needed help to connect the pictures with the idea behind them [@rodriguez2019]. So do not begin with the formula. Think of twenty pockets and ask how many are empty. Empty pockets are what more S can use. On a surface with two kinds of guests it can even get worse with more (@sec:hel-a-top, and @fig:hel-error-more-is-always-faster).
 :::
 
 ::: figure fig:hel-error-more-is-always-faster {fig=p4-11-error-more-is-always-faster width=1}

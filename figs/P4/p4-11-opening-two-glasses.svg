@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p4-11-opening-two-glasses from figs/P4/p4-11-opening-two-glasses.py, function cups; fig:hel-opening -->
-<metadata id="m3-figure">{"name": "p4-11-opening-two-glasses", "source": "figs/P4/p4-11-opening-two-glasses.py", "function": "cups", "labels": ["fig:hel-opening"], "sha256": "83080f21a375f2e9bc6481f0cf75d548719f2a2abb5a5f25b2d9996cdaad6f7e", "kind": "apparatus", "alt": "Two wide open cups stand side by side on a table, and each has a label with the words peroxide 3 %. In the left cup the liquid is clear and still. In the right cup white foam stands high over the liquid, and an arrow shows that oxygen goes out."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-opening-two-glasses", "source": "figs/P4/p4-11-opening-two-glasses.py", "function": "cups", "labels": ["fig:hel-opening"], "sha256": "dc281f90f46e9872a59ec3084c8c4a3d63df7c0616f3f1335f4e9524acc865f6", "kind": "apparatus", "alt": "Two wide open cups stand side by side on a table, and each has a label with the words peroxide 3 %. In the left cup the liquid is clear and still. In the right cup white foam stands high over the liquid, and an arrow shows that oxygen goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -367,39 +367,39 @@
 <use xlink:href="#glyph-1-2" x="347.673" y="46.757"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-12" x="10.948" y="36.017"/>
-<use xlink:href="#glyph-1-2" x="14.437" y="36.017"/>
-<use xlink:href="#glyph-1-4" x="17.265" y="36.017"/>
-<use xlink:href="#glyph-1-15" x="19.689" y="36.017"/>
-<use xlink:href="#glyph-1-15" x="22.052" y="36.017"/>
-<use xlink:href="#glyph-1-16" x="24.414" y="36.017"/>
+<use xlink:href="#glyph-1-12" x="6.931" y="21.251"/>
+<use xlink:href="#glyph-1-2" x="10.421" y="21.251"/>
+<use xlink:href="#glyph-1-4" x="13.248" y="21.251"/>
+<use xlink:href="#glyph-1-15" x="15.673" y="21.251"/>
+<use xlink:href="#glyph-1-15" x="18.035" y="21.251"/>
+<use xlink:href="#glyph-1-16" x="20.397" y="21.251"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-2" x="28.619" y="36.017"/>
-<use xlink:href="#glyph-1-1" x="31.446" y="36.017"/>
+<use xlink:href="#glyph-1-2" x="24.602" y="21.251"/>
+<use xlink:href="#glyph-1-1" x="27.43" y="21.251"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-17" x="36.018" y="36.017"/>
-<use xlink:href="#glyph-1-6" x="40.546" y="36.017"/>
-<use xlink:href="#glyph-1-10" x="44.635" y="36.017"/>
+<use xlink:href="#glyph-1-17" x="32.002" y="21.251"/>
+<use xlink:href="#glyph-1-6" x="36.529" y="21.251"/>
+<use xlink:href="#glyph-1-10" x="40.618" y="21.251"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-6" x="10.948" y="48.282"/>
-<use xlink:href="#glyph-1-0" x="15.037" y="48.282"/>
-<use xlink:href="#glyph-1-17" x="19.886" y="48.282"/>
+<use xlink:href="#glyph-1-6" x="6.931" y="33.517"/>
+<use xlink:href="#glyph-1-0" x="11.02" y="33.517"/>
+<use xlink:href="#glyph-1-17" x="15.87" y="33.517"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-2" x="26.65" y="48.282"/>
-<use xlink:href="#glyph-1-1" x="29.478" y="48.282"/>
-<use xlink:href="#glyph-1-18" x="33.987" y="48.282"/>
-<use xlink:href="#glyph-1-1" x="41.056" y="48.282"/>
-<use xlink:href="#glyph-1-19" x="45.565" y="48.282"/>
-<use xlink:href="#glyph-1-19" x="48.894" y="48.282"/>
+<use xlink:href="#glyph-1-2" x="22.634" y="33.517"/>
+<use xlink:href="#glyph-1-1" x="25.461" y="33.517"/>
+<use xlink:href="#glyph-1-18" x="29.971" y="33.517"/>
+<use xlink:href="#glyph-1-1" x="37.039" y="33.517"/>
+<use xlink:href="#glyph-1-19" x="41.549" y="33.517"/>
+<use xlink:href="#glyph-1-19" x="44.877" y="33.517"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-1" x="52.159" y="48.282"/>
+<use xlink:href="#glyph-1-1" x="48.143" y="33.517"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-20" x="56.606" y="48.282"/>
+<use xlink:href="#glyph-1-20" x="52.59" y="33.517"/>
 </g>
 </svg>
