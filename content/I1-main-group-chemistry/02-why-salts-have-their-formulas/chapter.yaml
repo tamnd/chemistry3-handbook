@@ -52,4 +52,4 @@ figures:
   - i1-02-problem-layer-crystal
 sims: []
 data: [I1/salt-ladders]
-sources: [barker2000, decker1965, galley2004, green2007, janaf2026, jenkins1999, kramida2024, libretextsbornlande2026, libretextsionic2026, libretextskapustinskii2026, libretextslattice2026, libretextsradius2026, libretextssilver2026, libretextsursinus2026, linstrom2026, luxford2014, poisoncontrolsalt2026, swanson1953, swanson1953a, swanson1954, swanson1955, swanson1955a, swanson1957, taber1998, taber2003, taber2009, taber2012, wagman1968, wagman1982, zhang2013]
+sources: [barker2000, decker1965, galley2004, green2007, janaf2026, jenkins1999, kramida2024, libretextsbornlande2026, libretextsionic2026, libretextskapustinskii2026, libretextslattice2026, libretextsradius2026, libretextssilver2026, libretextsursinus2026, linstrom2026, luxford2014, poisoncontrol2026, poisoncontrolbattery2026, poisoncontrolsalt2026, swanson1953, swanson1953a, swanson1954, swanson1955, swanson1955a, swanson1957, taber1998, taber2003, taber2009, taber2012, wagman1968, wagman1982, zhang2013]

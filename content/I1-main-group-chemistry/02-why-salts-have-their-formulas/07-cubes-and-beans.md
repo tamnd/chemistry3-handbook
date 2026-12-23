@@ -18,9 +18,9 @@ Write down your guess first: of ten crystals, ______ will fit into a corner of 9
 The dish under its roof of paper, and three paper corners beside a crystal, seen from above. A drawing. Your crystals will be smaller and less even.
 :::
 
-::: lab lab:cyc-salt-cubes (Ten crystals and three corners) {kind=home kit=kitchen,pharmacy,measuring materials="salt 40 g, warm-water 100 mL, water 1 L, paper 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:cyc-salt-cubes (Ten crystals and three corners) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="salt 40 g, warm-water 100 mL, water 1 L, paper 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
-You need 40 g of table salt, 100 mL of warm water from the tap, a cup and a spoon, and a wide flat dish of plastic, best a dark one. You also need two sheets of paper, a ruler and a pencil. A phone that takes pictures is a good help. Work for half an hour, wait for some days, and look for another half an hour.
+You need 40 g of table salt, 100 mL of warm water from the tap, two cups and a spoon, and a wide flat dish of plastic, best a dark one. You also need two sheets of paper, a ruler and a pencil. A pocket scale weighs the salt. A phone that takes pictures is a good help. Work for half an hour, wait for some days, and look for another half an hour.
 
 ::: safety
 
@@ -28,10 +28,11 @@ Read this first. The danger here is salt water that somebody drinks, because it 
 
 - **The salt water:** this cup holds more than 30 g of salt. So much salt makes a person badly ill, and a small child even more easily [@poisoncontrolsalt2026]. So write "salt water, do not drink" on the cup and on the dish. While they stand for days, they are in a place that no child and no animal can reach.
 - **The warm water:** it comes from the tap and is at most 50 °C warm. An adult pours it. Nothing in this lab is heated, on a stove or in any other way.
-- **Eyes and hands:** wear safety glasses while you pour and stir, and when you lift crystals out of the dish. A splash of salt water burns in the eye. Rinse it with plenty of water from the tap. Wash your hands at the end.
-- **Not for food:** nobody tastes the crystals, and the salt does not go back to the kitchen. Wash the cup, the spoon and the dish well.
+- **Eyes and hands:** wear safety glasses while you pour and stir, and when you lift crystals out of the dish. A splash of salt water burns. In an eye: rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026]. Wash your hands at the end.
+- **The scale:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
+- **Not for food:** nobody tastes the crystals, and the salt does not go back to the kitchen. Wash the cups, the spoon and the dish well.
 - **Throw away:** the salt and the salt water go into the sink with plenty of water.
-- **If something goes wrong:** when a child has eaten salt or has drunk salt water, call the poison centre at once, also when the child feels well. Do not make the child vomit. Write the number here before you start: ______
+- **If something goes wrong:** when somebody, and above all a child, has eaten salt or has drunk salt water, call the poison centre at once, also when the person feels well. Do not make the person vomit. Write the number here before you start: ______
 
 :::
 
@@ -42,7 +43,7 @@ Read this first. The danger here is salt water that somebody drinks, because it 
 
 **The dish.**
 
-3. An adult pours 100 mL of warm water into the cup. Stir the salt in, spoon after spoon. Some of it will stay on the bottom.
+3. Weigh 40 g of salt in the dry cup. An adult pours 100 mL of warm water into the other cup. Stir the salt in, spoon after spoon. Some of it will stay on the bottom.
 4. Let the cup stand for ten minutes, until the water above the salt is clear.
 5. Pour the clear part into the dish, slowly, so that the grains stay in the cup.
 6. Lay the second sheet of paper over the dish like a roof. Put the dish in its safe place, and do not move it again.
