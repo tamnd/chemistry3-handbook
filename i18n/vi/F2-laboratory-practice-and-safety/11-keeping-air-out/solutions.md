@@ -124,7 +124,7 @@ Vậy câu "với mẻ lớn thì làm tốt mà" không nói gì về chỗ rò
 :::
 
 ::: answer exr:air-cellar
-(a) 10,9 phần trăm. (b) Khoảng 3,5 L. (c) Khí lạnh lúc đầu nằm trên sàn, thấp hơn máy đo rất nhiều. (d) Người ấy ở lại bên ngoài, báo cho những người khác và gọi số cấp cứu.
+(a) 10,9 phần trăm. (b) Khoảng 3,5 L. (c) Khí lạnh lúc đầu nằm trên sàn, thấp hơn máy đo rất nhiều. (d) Người ấy ở lại bên ngoài, báo cho những người khác và gọi số cấp cứu (ở Việt Nam là 115, hoặc 113).
 :::
 ::: solution exr:air-cellar
 (a) Căn phòng có $5 \times 3 \times 2{,}4 = \qty{36}{m^3}$. Chất lỏng thành ra $25 \times 0{,}692 = \qty{17.3}{m^3}$ khí, gần một nửa căn phòng.
@@ -135,7 +135,7 @@ Nếu nitơ trộn đều ngay thì được 12,9 phần trăm. Ở 14 phần tr
 
 (c) Khí vừa sôi ra thì lạnh và nặng hơn không khí. Nó làm đầy căn phòng từ dưới lên, như nước trong bồn tắm. Người nào quỳ xuống thì đã ở trong khí ấy từ lâu trước khi cái máy đo dưới trần nhà nhận ra. Với một khí lạnh và nặng, máy đo phải treo cao bao nhiêu là câu để hỏi nhà sản xuất.
 
-(d) Không ai đi vào, vì chính không khí ấy đang đợi người thứ hai. Theo con số của uỷ ban an toàn, cứ mười người chết thì có khoảng một người đã đi vào để giúp. Người ở cửa ở lại bên ngoài, báo cho những người khác, gọi số cấp cứu và nói rằng trong phòng có nitơ. Một đội có mang theo không khí để thở sẽ vào.
+(d) Không ai đi vào, vì chính không khí ấy đang đợi người thứ hai. Theo con số của uỷ ban an toàn, cứ mười người chết thì có khoảng một người đã đi vào để giúp. Người ở cửa ở lại bên ngoài, báo cho những người khác, gọi số cấp cứu (ở Việt Nam là 115, hoặc 113) và nói rằng trong phòng có nitơ. Một đội có mang theo không khí để thở sẽ vào.
 :::
 
 ::: answer exr:air-order

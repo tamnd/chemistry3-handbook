@@ -1092,6 +1092,16 @@ entries:
     home: F2
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  - en: incident report
+    vi: báo cáo sự việc
+    home: F2
+    source: choice of this project
+    note: "a short page on what happened and what is repaired. No textbook was opened for this term yet"
+  - en: open apparatus
+    vi: bộ dụng cụ hở
+    home: F2
+    source: choice of this project
+    note: "one with a free way from the inside to the air. No textbook was opened for this term yet"
   # F3 Measurement and Statistics for Chemists
   - en: measurand
     vi: đại lượng đo
