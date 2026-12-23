@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="253.52pt" viewBox="0 0 386.72 253.52">
 <!-- figure f4-03-ten-ions from figs/F4/f4-03-ten-ions.py, function ten_ions; fig:sal-ten-ions -->
-<metadata id="m3-figure">{"name": "f4-03-ten-ions", "source": "figs/F4/f4-03-ten-ions.py", "function": "ten_ions", "labels": ["fig:sal-ten-ions"], "sha256": "dac7af394c0c78b7544c3e48980ca87542da3f4172e497eaa28a98b000cfec9a", "kind": "structure", "sidecar": "34df2710bd95912240d5e1ccd23193504e2f779982122b88b34544eaa7398dc3", "alt": "Ten ions with their Lewis structures, formulas, names and a place where you meet them. Ammonium, one positive charge, fertiliser. Hydroxide, bleach with hypochlorite, nitrate, nitrite, hydrogencarbonate and ethanoate have one negative charge, carbonate and sulfate two, phosphate three."}</metadata>
+<metadata id="m3-figure">{"name": "f4-03-ten-ions", "source": "figs/F4/f4-03-ten-ions.py", "function": "ten_ions", "labels": ["fig:sal-ten-ions"], "sha256": "26c65dabcdec123cfd77f3b8364104051cefaf0aa86824a7d1496cb949b7585a", "kind": "structure", "sidecar": "34df2710bd95912240d5e1ccd23193504e2f779982122b88b34544eaa7398dc3", "alt": "Ten ions with their Lewis structures, formulas, names and a place where you meet them. Ammonium, one positive charge, fertiliser. Hydroxide, bleach with hypochlorite, nitrate, nitrite, hydrogencarbonate and ethanoate have one negative charge, carbonate and sulfate two, phosphate three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

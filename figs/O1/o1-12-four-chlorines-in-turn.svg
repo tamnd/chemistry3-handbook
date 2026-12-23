@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="190.87pt" viewBox="0 0 377.62 190.87">
 <!-- figure o1-12-four-chlorines-in-turn from figs/O1/o1-12-four-chlorines-in-turn.py, function four_chlorines; fig:rad-four-chlorines -->
-<metadata id="m3-figure">{"name": "o1-12-four-chlorines-in-turn", "source": "figs/O1/o1-12-four-chlorines-in-turn.py", "function": "four_chlorines", "labels": ["fig:rad-four-chlorines"], "sha256": "afc31d9e47a39adccd13002e0db2d62f9cca11f2ca822899561efd6afe16ae9d", "kind": "graph", "alt": "Four bars of one length, for 0.5, 1, 2 and 3 chlorine atoms on each carbon atom. Every bar is cut into the shares of the molecules with 0, 1, 2, 3 and 4 chlorine atoms. For 1 chlorine atom on each carbon the shares are 32, 42, 21, 5 and 0 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-four-chlorines-in-turn", "source": "figs/O1/o1-12-four-chlorines-in-turn.py", "function": "four_chlorines", "labels": ["fig:rad-four-chlorines"], "sha256": "e83a611f783aeac6f7eff300ef214adff35b28bc8a7243970bab67b8424d8b18", "kind": "graph", "alt": "Four bars of one length, for 0.5, 1, 2 and 3 chlorine atoms on each carbon atom. Every bar is cut into the shares of the molecules with 0, 1, 2, 3 and 4 chlorine atoms. For 1 chlorine atom on each carbon the shares are 32, 42, 21, 5 and 0 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

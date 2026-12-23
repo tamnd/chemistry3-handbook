@@ -23,7 +23,7 @@
     vi: chu trình Born-Haber
   forms:
     en: [Born-Haber cycles]
-  home: I1/02-why-salts-have-their-formulas
+  home: I1/02-why-salts-have-their-formulas/01-a-ladder-with-numbers
   prerequisites: [hess-law, ionization-energy, electron-affinity]
 - id: lattice-enthalpy
   term:
@@ -31,7 +31,7 @@
     vi: năng lượng mạng lưới
   forms:
     en: [lattice enthalpies]
-  home: I1/02-why-salts-have-their-formulas
+  home: I1/02-why-salts-have-their-formulas/01-a-ladder-with-numbers
   prerequisites: [ionic-bond, enthalpy]
   first_met: S14
 - id: madelung-constant
@@ -40,7 +40,7 @@
     vi: hằng số Madelung
   forms:
     en: [Madelung constants]
-  home: I1/02-why-salts-have-their-formulas
+  home: I1/02-why-salts-have-their-formulas/03-a-sum-without-end
   prerequisites: [lattice-enthalpy]
 - id: latimer-diagram
   term:

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure e1-03-label-for-children from figs/E1/e1-03-label-for-children.py, function label; fig:tee-label -->
-<metadata id="m3-figure">{"name": "e1-03-label-for-children", "source": "figs/E1/e1-03-label-for-children.py", "function": "label", "labels": ["fig:tee-label"], "sha256": "b3696eaf5592836921e00f93bf0cd71ffab0ea61e770a86d5ab476e0076af628", "kind": "drawing", "alt": "Two columns. The rule asks for the name of the fluoride compound, for a line about children of six years and younger when the paste has 0.1 to 0.15 percent, and it sets the limit of 0.15 percent. It does not ask for the number in ppm or for the percent of the compound."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-label-for-children", "source": "figs/E1/e1-03-label-for-children.py", "function": "label", "labels": ["fig:tee-label"], "sha256": "bf5eca933a810f33ffddf840fb12674eac0dd81312db92aa216c639eade979d6", "kind": "drawing", "alt": "Two columns. The rule asks for the name of the fluoride compound, for a line about children of six years and younger when the paste has 0.1 to 0.15 percent, and it sets the limit of 0.15 percent. It does not ask for the number in ppm or for the percent of the compound."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

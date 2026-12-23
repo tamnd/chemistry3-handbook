@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure o1-13-ring-closes-itself from figs/O1/o1-13-ring-closes-itself.py, function ring_closes; fig:oxy-ring-closes -->
-<metadata id="m3-figure">{"name": "o1-13-ring-closes-itself", "source": "figs/O1/o1-13-ring-closes-itself.py", "function": "ring_closes", "labels": ["fig:oxy-ring-closes"], "sha256": "3652f840b6d280e1bf4a9be4b31eafb7edc9b2ab6377c23fc2e7e4212eea1890", "kind": "mechanism", "alt": "Three pictures. 4-Bromobutan-1-ol as a chain. Then its ion, bent round: a lone pair of the oxygen atom goes to the carbon atom with bromine, and the bond to bromine breaks. Then oxolane, a ring of five atoms with one oxygen atom, and a bromide ion."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-ring-closes-itself", "source": "figs/O1/o1-13-ring-closes-itself.py", "function": "ring_closes", "labels": ["fig:oxy-ring-closes"], "sha256": "ce7643d6ebc81ebf838d1d5c8a70d328d7d8f3014ddd065c8c2bd600d42bcea9", "kind": "mechanism", "alt": "Three pictures. 4-Bromobutan-1-ol as a chain. Then its ion, bent round: a lone pair of the oxygen atom goes to the carbon atom with bromine, and the bond to bromine breaks. Then oxolane, a ring of five atoms with one oxygen atom, and a bromide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

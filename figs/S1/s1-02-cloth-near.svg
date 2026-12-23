@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s1-02-cloth-near from figs/S1/s1-02-cloth-near.py, function cloth_near; fig:mat-cloth-near -->
-<metadata id="m3-figure">{"name": "s1-02-cloth-near", "source": "figs/S1/s1-02-cloth-near.py", "function": "cloth_near", "labels": ["fig:mat-cloth-near"], "sha256": "6311ea759906e70f7bec828987c3254667281aaf6e069408f96ad7e1e332a314", "kind": "drawing", "alt": "On the left a violet shirt with a small ring on it. Two dashed lines go to a large hand lens on the right. In the lens are thick threads: each one goes over the next thread, then under the one after it."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-cloth-near", "source": "figs/S1/s1-02-cloth-near.py", "function": "cloth_near", "labels": ["fig:mat-cloth-near"], "sha256": "633caba29401c1204f794772f4ed693ff29f6d8e24ca804953abc9b16f8bb7f1", "kind": "drawing", "alt": "On the left a violet shirt with a small ring on it. Two dashed lines go to a large hand lens on the right. In the lens are thick threads: each one goes over the next thread, then under the one after it."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.94 1.98 L 186 1.98 L 186 159.17 L 2.94 159.17 Z M 2.94 1.98 "/>

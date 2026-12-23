@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="108.07pt" viewBox="0 0 378.1 108.07">
 <!-- figure o1-06-hands-and-not from figs/O1/o1-06-hands-and-not.py, function hands; fig:mir-hands-and-not -->
-<metadata id="m3-figure">{"name": "o1-06-hands-and-not", "source": "figs/O1/o1-06-hands-and-not.py", "function": "hands", "labels": ["fig:mir-hands-and-not"], "sha256": "87a0989c484729a2f49ab0e60530e6062202d044ba0cef9f76b1d658aba0e4c5", "kind": "drawing", "alt": "A glove, a spoon, a screw, a cup with a handle, seen from above, and a pair of scissors. A broken line shows the mirror plane of the spoon and of the cup. The glove, the screw and the scissors have none."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-hands-and-not", "source": "figs/O1/o1-06-hands-and-not.py", "function": "hands", "labels": ["fig:mir-hands-and-not"], "sha256": "ffdfbda714bf7ac0246f1cef5b5e97356064260f82406c27b12f7d9c92ba813b", "kind": "drawing", "alt": "A glove, a spoon, a screw, a cup with a handle, seen from above, and a pair of scissors. A broken line shows the mirror plane of the spoon and of the cup. The glove, the screw and the scissors have none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
