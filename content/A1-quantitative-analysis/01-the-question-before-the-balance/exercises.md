@@ -134,7 +134,7 @@ $$ r = \frac{s_\text{meth}}{s_\text{samp}} \sqrt{\frac{c_s}{c_a}} . $$
 :::
 
 ::: exercise exr:qst-nine-in-a-lake {level=3 kind=data views=true}
-@fig:qst-lake is the map of a small lake. A brook comes in from the fields, and there is a beach, a deep hole and a bay with reeds. Two people have questions.
+@fig:qst-lake is the map of a small lake. A brook comes in from the fields, and there is a beach, a hole in the bottom and a bay with reeds. Two people have questions.
 
 - The biologist: "How much phosphate is in the lake as a whole?"
 - The mayor: "May children swim at the beach on Sunday?"

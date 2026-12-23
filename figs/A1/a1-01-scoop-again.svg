@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="173.07pt" viewBox="0 0 378.1 173.07">
 <!-- figure a1-01-scoop-again from figs/A1/a1-01-scoop-again.py, function again; fig:qst-scoop-again -->
-<metadata id="m3-figure">{"name": "a1-01-scoop-again", "source": "figs/A1/a1-01-scoop-again.py", "function": "again", "labels": ["fig:qst-scoop-again"], "sha256": "4f37e660e0258bbb296bdf03ebfb3ab9c915b6217c2683be9a15b8c0359628d4", "kind": "graph", "alt": "Three clouds of 200 points each, for scoops of 20, 100 and 500 beans. All three lie round the dashed line at 20 percent. The cloud for 20 beans goes from 0 to more than 40 percent, the one for 100 beans from about 10 to 30, and the one for 500 beans from about 15 to 25."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-scoop-again", "source": "figs/A1/a1-01-scoop-again.py", "function": "again", "labels": ["fig:qst-scoop-again"], "sha256": "bd8a7602faeaca7a6d8fa2464a493a3d97338b9e0c43b9e399681b3993f596ac", "kind": "graph", "alt": "Three clouds of 200 points each, for scoops of 20, 100 and 500 beans. All three lie round the dashed line at 20 percent. The cloud for 20 beans goes from 0 to more than 40 percent, the one for 100 beans from about 10 to 30, and the one for 500 beans from about 15 to 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -784,10 +784,10 @@
 <use xlink:href="#glyph-1-0" x="22.718" y="45.805"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="121.212" y="94.187"/>
-<use xlink:href="#glyph-2-1" x="126.991" y="94.187"/>
-<use xlink:href="#glyph-2-2" x="131.138" y="94.187"/>
-<use xlink:href="#glyph-2-3" x="133.1" y="94.187"/>
+<use xlink:href="#glyph-2-0" x="121.212" y="86.179"/>
+<use xlink:href="#glyph-2-1" x="126.991" y="86.179"/>
+<use xlink:href="#glyph-2-2" x="131.138" y="86.179"/>
+<use xlink:href="#glyph-2-3" x="133.1" y="86.179"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="42.468" y="152.072"/>
@@ -817,10 +817,10 @@
 <use xlink:href="#glyph-0-7" x="106.547" y="152.072"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="232.358" y="94.187"/>
-<use xlink:href="#glyph-2-4" x="238.137" y="94.187"/>
-<use xlink:href="#glyph-2-2" x="242.284" y="94.187"/>
-<use xlink:href="#glyph-2-5" x="244.246" y="94.187"/>
+<use xlink:href="#glyph-2-0" x="232.358" y="86.179"/>
+<use xlink:href="#glyph-2-4" x="238.137" y="86.179"/>
+<use xlink:href="#glyph-2-2" x="242.284" y="86.179"/>
+<use xlink:href="#glyph-2-5" x="244.246" y="86.179"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="151.541" y="152.072"/>
@@ -851,10 +851,10 @@
 <use xlink:href="#glyph-0-7" x="219.767" y="152.072"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="343.503" y="94.187"/>
-<use xlink:href="#glyph-2-6" x="349.282" y="94.187"/>
-<use xlink:href="#glyph-2-2" x="353.429" y="94.187"/>
-<use xlink:href="#glyph-2-1" x="355.391" y="94.187"/>
+<use xlink:href="#glyph-2-0" x="343.503" y="86.179"/>
+<use xlink:href="#glyph-2-6" x="349.282" y="86.179"/>
+<use xlink:href="#glyph-2-2" x="353.429" y="86.179"/>
+<use xlink:href="#glyph-2-1" x="355.391" y="86.179"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="262.686" y="152.072"/>

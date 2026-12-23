@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.73pt" height="133.27pt" viewBox="0 0 374.73 133.27">
 <!-- figure a1-01-check-which-plan from figs/A1/a1-01-check-which-plan.py, function places; fig:qst-check-plan -->
-<metadata id="m3-figure">{"name": "a1-01-check-which-plan", "source": "figs/A1/a1-01-check-which-plan.py", "function": "places", "labels": ["fig:qst-check-plan"], "sha256": "15a6055a8a247915406b0e45d83b1c87582eb4198d96cf529d3e2b871eaf8d97", "kind": "drawing", "alt": "Three pictures. A: maize runs on a belt and falls from its end into a ship; how much poison is in the cargo? B: a field with one wet corner; how much nitrate is in the field? C: a wall of 200 equal boxes; do the tablets have the right mass?"}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-check-which-plan", "source": "figs/A1/a1-01-check-which-plan.py", "function": "places", "labels": ["fig:qst-check-plan"], "sha256": "a6133a5694aa3d1856f43419c8f01dfc32475c4890c84147ce4e09db764e4261", "kind": "drawing", "alt": "Three pictures. A: maize runs on a belt and falls from its end into a ship; how much poison is in the cargo? B: a field with one wet corner; how much nitrate is in the field? C: a wall of 200 equal boxes; do the tablets have the right mass?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

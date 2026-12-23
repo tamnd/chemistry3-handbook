@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.6pt" height="194.47pt" viewBox="0 0 373.6 194.47">
 <!-- figure a1-01-scatter-against-count from figs/A1/a1-01-scatter-against-count.py, function lines; fig:qst-against-count -->
-<metadata id="m3-figure">{"name": "a1-01-scatter-against-count", "source": "figs/A1/a1-01-scatter-against-count.py", "function": "lines", "labels": ["fig:qst-against-count"], "sha256": "47fcbcea679c1659bc56b55618ae7070a498555181a8859c5f61de9c7e226c7a", "kind": "graph", "alt": "Three straight falling lines on scales by tens, for shares of 1 in 2, 1 in 10 and 1 in 100. They cross the dashed line of 5 percent at 400, 3600 and 39,600 grains. Each line falls by a factor of ten when the number of grains goes up by a hundred."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-scatter-against-count", "source": "figs/A1/a1-01-scatter-against-count.py", "function": "lines", "labels": ["fig:qst-against-count"], "sha256": "a766876e86cb664c3153a13f1524be693a6d9a2d95044c240c4f6298de4bd063", "kind": "graph", "alt": "Three straight falling lines on scales by tens, for shares of 1 in 2, 1 in 10 and 1 in 100. They cross the dashed line of 5 percent at 400, 3600 and 39,600 grains. Each line falls by a factor of ten when the number of grains goes up by a hundred."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -172,11 +172,10 @@
 <use xlink:href="#glyph-2-1" x="104.331" y="170.762"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="157.287" y="170.762"/>
-<use xlink:href="#glyph-2-2" x="160.983" y="170.762"/>
-<use xlink:href="#glyph-2-1" x="162.731" y="170.762"/>
-<use xlink:href="#glyph-2-1" x="166.427" y="170.762"/>
-<use xlink:href="#glyph-2-1" x="170.123" y="170.762"/>
+<use xlink:href="#glyph-2-0" x="158.161" y="170.762"/>
+<use xlink:href="#glyph-2-1" x="161.857" y="170.762"/>
+<use xlink:href="#glyph-2-1" x="165.553" y="170.762"/>
+<use xlink:href="#glyph-2-1" x="169.249" y="170.762"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="218.48" y="170.762"/>

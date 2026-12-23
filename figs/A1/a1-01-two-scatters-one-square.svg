@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="82.87pt" viewBox="0 0 378.1 82.87">
 <!-- figure a1-01-two-scatters-one-square from figs/A1/a1-01-two-scatters-one-square.py, function two; fig:qst-two-scatters -->
-<metadata id="m3-figure">{"name": "a1-01-two-scatters-one-square", "source": "figs/A1/a1-01-two-scatters-one-square.py", "function": "two", "labels": ["fig:qst-two-scatters"], "sha256": "4bc44cc08190d7203ce8f3d7c2aea7bee11fbabeb3503fb0063c2ea89d80ad6d", "kind": "drawing", "alt": "Two triangles with a square corner. Left: the flat side is the sampling, 5 percent, the standing side is the method, 1 percent, and the long side is 5.10 percent. Right: the standing side is so short, 0.1 percent, that the triangle is nearly a line; the long side is 5.00 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-two-scatters-one-square", "source": "figs/A1/a1-01-two-scatters-one-square.py", "function": "two", "labels": ["fig:qst-two-scatters"], "sha256": "6005b2353708ec170d63f09439b71aa4baefe0d7a27163fbff63a062740b9eeb", "kind": "drawing", "alt": "Two triangles with a square corner. Left: the flat side is the sampling, 5 percent, the standing side is the method, 1 percent, and the long side is 5.10 percent. Right: the standing side is so short, 0.1 percent, that the triangle is nearly a line; the long side is 5.00 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

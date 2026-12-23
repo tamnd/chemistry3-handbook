@@ -185,7 +185,7 @@ The number $n$ follows from the wanted scatter. Put it into the cost, and the co
 :::
 
 ::: answer exr:qst-best-split
-3. $r = 3$, $n = 7$, cost 980. For $r = 1$ it is $n = 13$ and 1,300, for $r = 6$ it is $n = 6$ and 1200. 4. For those with a method that is much better than the sampling, or with dear analyses.
+3. $r = 3$, $n = 7$, cost 980. For $r = 1$ it is $n = 13$ and 1300, for $r = 6$ it is $n = 6$ and 1200. 4. For those with a method that is much better than the sampling, or with dear analyses.
 :::
 
 ::: solution exr:qst-best-split

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="75.67pt" viewBox="0 0 378.1 75.67">
 <!-- figure a1-01-improve-slider from figs/A1/a1-01-improve-slider.py, function steps; fig:qst-improve -->
-<metadata id="m3-figure">{"name": "a1-01-improve-slider", "source": "figs/A1/a1-01-improve-slider.py", "function": "steps", "labels": ["fig:qst-improve"], "sha256": "2fc8190cdc05d313c8f5870a523f8395fe3d7f873256d679bb205972bf753332", "kind": "drawing", "alt": "Three triangles. The method stays at 1 percent. The sampling is 5, 2.5 and 1 percent, and the long side is 5.10, 2.69 and 1.41 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-improve-slider", "source": "figs/A1/a1-01-improve-slider.py", "function": "steps", "labels": ["fig:qst-improve"], "sha256": "6a89a25e012db8650ee6a977aee75b3b7a586efb4d73d6ac71b770237a852b09", "kind": "drawing", "alt": "Three triangles. The method stays at 1 percent. The sampling is 5, 2.5 and 1 percent, and the long side is 5.10, 2.69 and 1.41 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

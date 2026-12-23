@@ -26,7 +26,7 @@ def lines(c):
     page(c, FULL, 2.75)
     f = ph.Frame(c, (1, 6), (-0.5, 2), box=(1.35, 1.1, 13.0, 6.2))
     c.text((1.55, 6.55), STRUT + "scatter $R$, \\%", pos="right", color="mutedtext")
-    f.axes("", "", "", "", xticks=(1, 2, 3, 4, 5, 6), xticklabels=("10", "100", r"1{,}000", r"10{,}000", r"100{,}000", r"1{,}000{,}000"),
+    f.axes("", "", "", "", xticks=(1, 2, 3, 4, 5, 6), xticklabels=("10", "100", "1000", r"10{,}000", r"100{,}000", r"1{,}000{,}000"),
            yticks=(0, 1, 2), yticklabels=("1", "10", "100"), grid=True)
     c.segment(f(1, math.log10(5)), f(6, math.log10(5)), color="muted", width=1.0, dash="dashed")
     c.text(f(1.05, math.log10(5)), STRUT + "5 \\%", pos="above right", color="mutedtext")

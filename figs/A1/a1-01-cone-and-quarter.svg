@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure a1-01-cone-and-quarter from figs/A1/a1-01-cone-and-quarter.py, function quarter; fig:qst-quarter -->
-<metadata id="m3-figure">{"name": "a1-01-cone-and-quarter", "source": "figs/A1/a1-01-cone-and-quarter.py", "function": "quarter", "labels": ["fig:qst-quarter"], "sha256": "28f51d387e992b0df69e00a35f832d81ab41eebc3732934b63cf9a639ebc8069", "kind": "drawing", "alt": "Four steps. A cone of large and small grains from the side, with the large ones at its foot. The cake from above, a disc with the large grains at the edge. The cake with a cross that cuts it into four quarters. Two opposite quarters are left, and two are empty and marked with a cross."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-cone-and-quarter", "source": "figs/A1/a1-01-cone-and-quarter.py", "function": "quarter", "labels": ["fig:qst-quarter"], "sha256": "cedc2b493612069e88794c1c6de6abaf9ce9ba0a17b88f950aea86ddc73b1dff", "kind": "drawing", "alt": "Four steps. A cone of large and small grains from the side, with the large ones at its foot. The cake from above, a disc with the large grains at the edge. The cake with a cross that cuts it into four quarters. Two opposite quarters are left, and two are empty and marked with a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

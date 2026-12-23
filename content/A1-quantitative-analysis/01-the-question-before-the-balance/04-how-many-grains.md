@@ -82,7 +82,7 @@ Now the same bag goes through a mill. Nothing was added and nothing taken away, 
 The same share of dark material in large and in small grains. The ring is a spoon of the same mass. The left spoon has one dark grain or none. The right one has nearly its fair share, wherever you put it. The places are simulated.
 :::
 
-A spoon of 50 g holds 167 whole kernels. With one bad kernel in 2,000, 92 such spoons in a hundred have none, and the other ones shout: one bad kernel among 167 gives 240 µg/kg, twelve times the truth. No spoon of whole kernels *can* give the right answer of 20. A spoon of fine meal can.
+A spoon of 50 g holds 167 whole kernels. With one bad kernel in 2000, 92 such spoons in a hundred have none, and the other ones shout: one bad kernel among 167 gives 240 µg/kg, twelve times the truth. No spoon of whole kernels *can* give the right answer of 20. A spoon of fine meal can.
 
 So the order of the work is not free. The whole bag goes through the mill first, and the spoon comes second. The one who takes 50 g first and grinds them afterwards has a fine powder of the wrong kernels.
 
@@ -116,7 +116,7 @@ The scatter of the sampling against the portion, for one powder in two grinds. O
 ::: example ex:qst-grain (From a grain to the constant)
 The grains of a powder are balls 0.1 mm wide, with a density of 2 g/cm³, and one in 1000 is of the rare kind. What is $K_s$?
 
-The volume of a ball is $\pi d^3/6 = 5.24 \times 10^{-7}$ cm³, so a grain weighs $1.05 \times 10^{-6}$ g, and one gram has 955,000 of them. Of these, 955 are of the rare kind, and the scatter of one gram is $100/\sqrt{955} = 3.2$ percent. So $K_s = 1 \text{ g} \cdot 3.23^2 = 10.5 \text{ g}$.
+The volume of a ball is $\pi d^3/6$. For this grain it is $5.24 \times 10^{-7}$ cm³, so a grain weighs $1.05 \times 10^{-6}$ g, and one gram has 955,000 of them. Of these, 955 are of the rare kind, and the scatter of one gram is $100/\sqrt{955} = 3.2$ percent. So $K_s = 1 \text{ g} \cdot 3.23^2 = 10.5 \text{ g}$.
 
 Grind to 0.05 mm. A gram now has 7.6 million grains, the scatter falls to 1.14 percent, and $K_s$ to 1.3 g. The mill has done the work of eight times the mass.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.43pt" height="122.47pt" viewBox="0 0 376.43 122.47">
 <!-- figure a1-01-check-name-the-analyte from figs/A1/a1-01-check-name-the-analyte.py, function asked; fig:qst-check-analyte -->
-<metadata id="m3-figure">{"name": "a1-01-check-name-the-analyte", "source": "figs/A1/a1-01-check-name-the-analyte.py", "function": "asked", "labels": ["fig:qst-check-analyte"], "sha256": "ee231939a57672ec417c0aea7aef9d5daca50b00e9f4ab63154a07a81e4bf629", "kind": "drawing", "alt": "Three people with a question each. A: Does the well of our village have less than 50 milligrams of nitrate in a litre? B: Is there any peanut in this biscuit? My son has an allergy. C: Did somebody add water to this milk?"}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-check-name-the-analyte", "source": "figs/A1/a1-01-check-name-the-analyte.py", "function": "asked", "labels": ["fig:qst-check-analyte"], "sha256": "af30c3cff2ba87c61ecde4211f80e72c2fcaf6c217e1e9f19ae305580ac0ac54", "kind": "drawing", "alt": "Three people with a question each. A: Does the well of our village have less than 50 milligrams of nitrate in a litre? B: Is there any peanut in this biscuit? My son has an allergy. C: Did somebody add water to this milk?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

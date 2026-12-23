@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="166.87pt" viewBox="0 0 378.1 166.87">
 <!-- figure a1-01-pool-of-four from figs/A1/a1-01-pool-of-four.py, function pool; fig:qst-pool -->
-<metadata id="m3-figure">{"name": "a1-01-pool-of-four", "source": "figs/A1/a1-01-pool-of-four.py", "function": "pool", "labels": ["fig:qst-pool"], "sha256": "20a2a51013e4ae5fa33a47e9543c3785511b3a04fb546b63d20d77ea0333b6f3", "kind": "graph", "alt": "Left: four sacks and four bars, 70, 14, 16 and 12 milligrams in a kilogram. The first one goes over the red line of the limit at 50. Right: arrows bring the four sacks into one pot, and its one bar is 28, below the limit."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-pool-of-four", "source": "figs/A1/a1-01-pool-of-four.py", "function": "pool", "labels": ["fig:qst-pool"], "sha256": "44a9d4545bc6c8b1bd2f4cb3ace4d946cee8057ef4f265a055dcf8c895ba1e80", "kind": "graph", "alt": "Left: four sacks and four bars, 70, 14, 16 and 12 milligrams in a kilogram. The first one goes over the red line of the limit at 50. Right: arrows bring the four sacks into one pot, and its one bar is 28, below the limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

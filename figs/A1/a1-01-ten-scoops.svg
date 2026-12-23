@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.74pt" height="165.67pt" viewBox="0 0 376.74 165.67">
 <!-- figure a1-01-ten-scoops from figs/A1/a1-01-ten-scoops.py, function scoops; fig:qst-ten-scoops -->
-<metadata id="m3-figure">{"name": "a1-01-ten-scoops", "source": "figs/A1/a1-01-ten-scoops.py", "function": "scoops", "labels": ["fig:qst-ten-scoops"], "sha256": "e6b0ae25b47cac79ce10637c1cb59702e14a2dfb9381ec8c07ead4e83fe09184", "kind": "particles", "alt": "Ten rows of twenty beans, with the dark ones in blue. The number of dark beans stands at the end of each row and as a bar: 4, 4, 5, 1, 4, 6, 2, 4, 2, 6. A dashed line marks the expected number, 4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-ten-scoops", "source": "figs/A1/a1-01-ten-scoops.py", "function": "scoops", "labels": ["fig:qst-ten-scoops"], "sha256": "8477ba0f52db87f7754d5edb7ff7fffa4a433cb2d35cb7b7d3e735f04f3f32cb", "kind": "particles", "alt": "Ten rows of twenty beans, with the dark ones in blue. The number of dark beans stands at the end of each row and as a bar: 4, 4, 5, 1, 4, 6, 2, 4, 2, 6. A dashed line marks the expected number, 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

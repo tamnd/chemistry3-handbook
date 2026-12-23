@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-01-why-small-goes-down from figs/A1/a1-01-why-small-goes-down.py, function sift; fig:qst-sift -->
-<metadata id="m3-figure">{"name": "a1-01-why-small-goes-down", "source": "figs/A1/a1-01-why-small-goes-down.py", "function": "sift", "labels": ["fig:qst-sift"], "sha256": "52e20ebf3db13b21e6ceeec416d35fdd8264fab28884ae628fd6b6130f57ea75", "kind": "drawing", "alt": "Three boxes with large yellow grains and one small blue one. First the small one lies on top of two large ones that touch. Then a shake moves the two apart, and the small one is in the hole between them. Last it lies one layer deeper, and a large one lies over the hole."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-why-small-goes-down", "source": "figs/A1/a1-01-why-small-goes-down.py", "function": "sift", "labels": ["fig:qst-sift"], "sha256": "04e04e90aeb02d9e5fd3c3979bd7f0f04f18e9a4f4e6a29082d9aa561a30de9e", "kind": "drawing", "alt": "Three boxes with large yellow grains and one small blue one. First the small one lies on top of two large ones that touch. Then a shake moves the two apart, and the small one is in the hole between them. Last it lies one layer deeper, and a large one lies over the hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

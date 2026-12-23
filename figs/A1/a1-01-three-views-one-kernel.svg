@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure a1-01-three-views-one-kernel from figs/A1/a1-01-three-views-one-kernel.py, function views; fig:qst-three-views -->
-<metadata id="m3-figure">{"name": "a1-01-three-views-one-kernel", "source": "figs/A1/a1-01-three-views-one-kernel.py", "function": "views", "labels": ["fig:qst-three-views"], "sha256": "a1a80e42ed55d7c44cf25f574c1c0193831a0cf005e96977089da372aabf24b8", "kind": "three-views", "alt": "Three views. What you see: yellow kernels of maize, one with a grey-green spot of mould. What the particles do: a crowd of starch, water and oil, and among them two violet molecules of the poison. What the symbols say: the skeleton of aflatoxin B1, C17H12O6, with five rings in a row."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-three-views-one-kernel", "source": "figs/A1/a1-01-three-views-one-kernel.py", "function": "views", "labels": ["fig:qst-three-views"], "sha256": "4a30f34e50d43f2db8f2eb670bd15d1528dfae643b69356bc886b1e6cfce65ba", "kind": "three-views", "alt": "Three views. What you see: yellow kernels of maize, one with a grey-green spot of mould. What the particles do: a crowd of starch, water and oil, and among them two violet molecules of the poison. What the symbols say: the skeleton of aflatoxin B1, C17H12O6, with five rings in a row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

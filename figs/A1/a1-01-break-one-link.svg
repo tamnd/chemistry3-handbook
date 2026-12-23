@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.12pt" height="190.87pt" viewBox="0 0 376.12 190.87">
 <!-- figure a1-01-break-one-link from figs/A1/a1-01-break-one-link.py, function broken; fig:qst-break -->
-<metadata id="m3-figure">{"name": "a1-01-break-one-link", "source": "figs/A1/a1-01-break-one-link.py", "function": "broken", "labels": ["fig:qst-break"], "sha256": "1d36c6c9f4f42f1f6e2e9066bb53a16791d3d1f7e77e3d9b90dcb0f40b526736", "kind": "graph", "alt": "Four small strips with one broken link each, and below them the result beside a dashed line for the truth at 20. Sample broken: 12, with a short bar. Prepare broken: 13, short bar. Measure broken: 22, with a long bar. Compare broken: 25, short bar."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-break-one-link", "source": "figs/A1/a1-01-break-one-link.py", "function": "broken", "labels": ["fig:qst-break"], "sha256": "dd156ae5af2b01e7abd352c39037cd28ac8c3d4c1be71e16d8dd37932015e6f5", "kind": "graph", "alt": "Four small strips with one broken link each, and below them the result beside a dashed line for the truth at 20. Sample broken: 12, with a short bar. Prepare broken: 13, short bar. Measure broken: 22, with a long bar. Compare broken: 25, short bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
