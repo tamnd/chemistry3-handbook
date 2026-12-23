@@ -115,7 +115,7 @@ A gas is 14 times as heavy as hydrogen. A student writes: "Hydrogen has the numb
 :::
 
 ::: figure fig:kar-misconception-half-the-litres {fig=s15-04-misconception-half-the-litres width=0.95}
-Left: what the sentence says, H₂Cl₂ in one litre. Right: what the litres show, HCl in two litres. This picture is wrong about the left side, because nobody has found that molecule.
+First row: what the sentence says, H₂Cl₂ in one litre. Second row: what the litres show, HCl in two litres. This picture is wrong about the first row, because hydrogen chloride is not made of such molecules.
 :::
 
 @fig:kar-three-views-two-bottles puts the section into the three views of this shelf.

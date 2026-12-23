@@ -55,11 +55,11 @@ Finish your own table before you read on.
 | N | 14 | two gases | 14.01 | 0.1 % |
 | O | 16 | five gases | 16.00 | 0.0 % |
 | Cl | 35.5 | hydrogen chloride | 35.45 | 0.1 % |
-| P | 32 | one compound | 30.97 | 3.3 % |
+| P | 32 | phosphorus trichloride | 30.97 | 3.3 % |
 
 The formulas are H₂, Cl₂, HCl, H₂O, NH₃, N₂O, NO, CO, CO₂, C₂H₄, C₂H₄O₂, C₄H₁₀O and PCl₃.
 
-Five of the six numbers agree with today to one percent or better. Phosphorus is the odd one. The page has 32, and the tile has 30.97. The page does not tell how he came to 32, so we do not know what went wrong. Notice that phosphorus stands in one row only. One row is not enough to be sure of a smallest share. It is also no help against a wrong weighing.
+Five of the six numbers agree with today to one percent or better. Phosphorus is the odd one. The page has 32, and the tile has 30.97. Our lab has only one row with phosphorus, and one row is not enough. So look at the full table. It gives phosphorus vapour the number 124, all of it phosphorus. Now divide: 124/31 = 4, and 124/32 = 3.9. The vapour fits 31, and it does not fit his 32. The rows of his own page do not agree here. The page does not tell where the 32 comes from, so we do not know what went wrong. More rows help you to find such a place.
 
 One more thing is worth a look. The numbers fit too well. No scale and no bottle of 1858 gave 8.5 for ammonia, with no rest at all. Cannizzaro says in a note that his densities are approximate, and that he brought them into harmony with the chemical data [@cannizzaro1858]. So this is a table for a class, after the work of cleaning. Real numbers look like those in @fig:kar-against-hydrogen, where ammonia has 8.54.
 
