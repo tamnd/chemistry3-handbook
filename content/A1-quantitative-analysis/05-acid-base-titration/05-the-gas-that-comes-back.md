@@ -35,7 +35,7 @@ And if you stop below pH 6? Then most of the gas is still a gas and no ion, and 
 
 So there are two ways to live with the gas. Stop at a low pH, if the cliff is high enough to allow it. Or drive the gas out: stir, wait, let a stream of clean air or nitrogen run through, or use water that was boiled and cooled. Laboratories do both.
 
-The bottle of the titrant has the same guest. Sodium hydroxide takes carbon dioxide from the air and slowly turns into sodium carbonate. Two hydroxide ions are lost for each molecule of gas. The carbonate can still take two protons, if you titrate down to pH 4, so with methyl orange nothing is lost. But at pH 8.2 it has taken only one. The same old bottle then gives two different concentrations with two dyes. Chapter 3 told you to standardize a base in the way in which you will use it, and here is one more reason.
+The bottle of the titrant has the same guest. Sodium hydroxide takes carbon dioxide from the air and slowly turns into sodium carbonate. Two hydroxide ions are lost for each molecule of gas. The carbonate can still take two protons, if you titrate down to pH 4, so with methyl orange nothing is lost. But at pH 8.2 it has taken only one. The same old bottle then gives two different concentrations with two dyes. Chapter 3 told you to standardise a base in the way in which you will use it, and here is one more reason.
 
 ## A cliff that spreads out {#sec:abt-lost-gas}
 

@@ -10,6 +10,7 @@ url: https://doi.org/10.6028/NBS.TN.270-3
 open: true
 note: Enthalpies and Gibbs energies of formation, entropies and heat capacities at 298.15 K. The table of volume P2, thermo/nbs270.yaml, comes from this part and from parts 4, 6 and 8 (1969 to 1981).
 uses:
+  I1/01: The heats of lithium carbonate, its oxide and carbon dioxide, and the heats behind the prices of single and multiple bonds.
   I1/02: The heats behind the ladders of the data set salt-ladders, from parts 3, 4, 6 and 8.
   I1/03: The Gibbs energies of the data set heats-i1, from parts 3 and 4 with the revisions of part 8.
   I1/07: "Heats and Gibbs energies of the compounds of boron and aluminium."
