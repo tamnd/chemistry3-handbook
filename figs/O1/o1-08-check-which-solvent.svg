@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure o1-08-check-which-solvent from figs/O1/o1-08-check-which-solvent.py, function check_which_solvent; fig:sub-check-solvent -->
-<metadata id="m3-figure">{"name": "o1-08-check-which-solvent", "source": "figs/O1/o1-08-check-which-solvent.py", "function": "check_which_solvent", "labels": ["fig:sub-check-solvent"], "sha256": "a41cc9e2c890fd9d63d93092b92c357ce2194034c1aa188fdb56832f730f4dad", "kind": "drawing", "alt": "A table with three rows. A: 2-bromo-2-methylpropane and the solvent itself, in ethanol with 10 or with 50 percent water. B: bromomethane and cyanide ions, in methanol or in ethanenitrile. C: bromomethane and hydroxide ions, in ethanol with 20 or with 40 percent water."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-check-which-solvent", "source": "figs/O1/o1-08-check-which-solvent.py", "function": "check_which_solvent", "labels": ["fig:sub-check-solvent"], "sha256": "2e9849a4b96aebcad9f15992425ab24a0affc902564ea730c18c8f0ca0a85dcf", "kind": "drawing", "alt": "A table with three rows. A: 2-bromo-2-methylpropane and the solvent itself, in ethanol with 10 or with 50 percent water. B: bromomethane and cyanide ions, in methanol or in ethanenitrile. C: bromomethane and hydroxide ions, in ethanol with 20 or with 40 percent water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -22,7 +22,7 @@ If even hydroxide does not count, then the weaker nucleophile water does not cou
 2-Chloro-2-methylpropane and water: the arrows, the energy and the view in space. For its close relative, the bromide, in ethanol with 20 % water, the first hill is 97 kJ/mol high, computed from the rates at 25 and 55 °C [@cooper1948]. The other heights are drawn by eye.
 :::
 
-In moment 1 the pair of the C-Cl bond begins to move toward chlorine. At 2, on top of the first hill, the bond is half open. In moment 3 chloride has left. The carbon atom has only three bonds now and an empty place, and it has the charge +1. Such a carbon atom with a plus sign is a carbocation, the one that you met in Chapter 7. It stands in a valley between two hills. So it is a real particle with a short life, and not a transition state.
+In moment 1 the pair of the C-Cl bond begins to move toward chlorine. At 2, on top of the first hill, the bond is half open. In moment 3 chloride has left. The carbon atom has only three bonds now and an empty place, and it has the charge +1. Such a carbon atom with a plus sign is a carbocation, the one that you met in @sec:hil-two-measurements. It stands in a valley between two hills. So it is a real particle with a short life, and not a transition state.
 
 Then water comes with a pair of its oxygen atom. The second hill, moment 4, is low, for an ion with an empty place and a neighbour with a pair do not need much energy to meet. In moment 5 the oxygen atom has the plus sign. In a last fast step, which is not drawn, another water molecule takes a proton from it. The product is 2-methylpropan-2-ol.
 
@@ -38,7 +38,7 @@ Compare this with @eq:sub-second-order, which has the nucleophile in it. Here th
 
 Now the answer to the puzzle is near. In an SN2 reaction five partners stand round one carbon atom, and branches are in the way. In the first step of SN1 nobody comes in. One partner goes out, and four become three. There is nothing to crowd.
 
-Branches even help. Chapter 7 shows why: the bonds of the neighbouring CH₃ groups share a little of their electrons with the empty place, and this lowers the energy of the ion. Three neighbours do it better than two. By how much? In ethanol with 20 % water at 55 °C, 2-bromo-2-methylpropane exchanges its bromine with the constant $\qty{0.0101}{1/s}$, and 2-bromopropane with $\qty{0.00000237}{1/s}$ [@bateman1940]. The third branch makes the reaction more than 4000 times faster, where in SN2 each branch made it slower.
+Branches even help. @sec:hil-why-methyl-helps shows why: the bonds of the neighbouring CH₃ groups share a little of their electrons with the empty place, and this lowers the energy of the ion. Three neighbours do it better than two. By how much? In ethanol with 20 % water at 55 °C, 2-bromo-2-methylpropane exchanges its bromine with the constant $\qty{0.0101}{1/s}$, and 2-bromopropane with $\qty{0.00000237}{1/s}$ [@bateman1940]. The third branch makes the reaction more than 4000 times faster, where in SN2 each branch made it slower.
 
 ::: model mod:sub-branches-help (Branches speed up SN1) {lean="none: a summary of measurements"}
 In an SN1 reaction, the more carbon neighbours the plus sign has, the faster the reaction: tertiary before secondary. At a primary or a methyl carbon atom a free cation has too much energy, and the SN1 way is not seen in ordinary solvents.

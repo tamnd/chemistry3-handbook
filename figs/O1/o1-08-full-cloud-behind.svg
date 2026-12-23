@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o1-08-full-cloud-behind from figs/O1/o1-08-full-cloud-behind.py, function full_cloud; fig:sub-full-cloud -->
-<metadata id="m3-figure">{"name": "o1-08-full-cloud-behind", "source": "figs/O1/o1-08-full-cloud-behind.py", "function": "full_cloud", "labels": ["fig:sub-full-cloud"], "sha256": "90420656797b448b901df886e09f72ced76ddccf0a12d02f6e4f8b03cca8d039", "kind": "orbital", "alt": "On the left an oxygen atom with a full lobe that points to the right. In the middle a carbon atom, on the right a bromine atom. The empty cloud of their bond has a large lobe to the left of carbon, two small ones between the atoms and one to the right of bromine. The full lobe points at the large empty one. An arrow from the right to the front of carbon is crossed out: the bromine atom is in the way."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-full-cloud-behind", "source": "figs/O1/o1-08-full-cloud-behind.py", "function": "full_cloud", "labels": ["fig:sub-full-cloud"], "sha256": "f9f02886fd201f1c92b5eef0fec681010aeca937227c70aeb2ba55a5df3536f9", "kind": "orbital", "alt": "On the left an oxygen atom with a full lobe that points to the right. In the middle a carbon atom, on the right a bromine atom. The empty cloud of their bond has a large lobe to the left of carbon, two small ones between the atoms and one to the right of bromine. The full lobe points at the large empty one. An arrow from the right to the front of carbon is crossed out: the bromine atom is in the way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

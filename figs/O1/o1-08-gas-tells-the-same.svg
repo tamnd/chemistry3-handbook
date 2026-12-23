@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.14pt" height="122.47pt" viewBox="0 0 290.14 122.47">
 <!-- figure o1-08-gas-tells-the-same from figs/O1/o1-08-gas-tells-the-same.py, function gas; fig:sub-gas -->
-<metadata id="m3-figure">{"name": "o1-08-gas-tells-the-same", "source": "figs/O1/o1-08-gas-tells-the-same.py", "function": "gas", "labels": ["fig:sub-gas"], "sha256": "4c392a0a05b9524f78afe82fe2bd73d6c3bb9ac048dffce208dfebfdfa6fddf6", "kind": "graph", "alt": "Three bars. Iodomethane 12.8, iodoethane 2.99, and for 2-iodo-2-methylpropane an open bar at less than 0.1, too short to see its length."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-gas-tells-the-same", "source": "figs/O1/o1-08-gas-tells-the-same.py", "function": "gas", "labels": ["fig:sub-gas"], "sha256": "4b5fb1915f33b37ecbf76dd80be9121681c50834e12c4b5f72f1ff1237dbf44e", "kind": "graph", "alt": "Three bars. Iodomethane 12.8, iodoethane 2.99, and for 2-iodo-2-methylpropane an open bar at less than 0.1, too short to see its length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

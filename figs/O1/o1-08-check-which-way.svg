@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.79pt" height="162.07pt" viewBox="0 0 366.79 162.07">
 <!-- figure o1-08-check-which-way from figs/O1/o1-08-check-which-way.py, function check_which_way; fig:sub-check-way -->
-<metadata id="m3-figure">{"name": "o1-08-check-which-way", "source": "figs/O1/o1-08-check-which-way.py", "function": "check_which_way", "labels": ["fig:sub-check-way"], "sha256": "d58f301491318fcb49fcaf7d800bb7b1c70728388aef135e0cce83342c9f324f", "kind": "graph", "alt": "Three small graphs of the constant against the amount of the partner from 0 to 0.3 mol/L. A: four points at the same height, 3. B: a line from 0 to 3. C: a line from 1 to 3. Below: in A 56 of 100 molecules of the product are turned, in B 100, in C 85."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-check-which-way", "source": "figs/O1/o1-08-check-which-way.py", "function": "check_which_way", "labels": ["fig:sub-check-way"], "sha256": "1865f2c02cda2af55284fcc534d5d759c43e241186f4caccfdac1f5c48d6bcd9", "kind": "graph", "alt": "Three small graphs of the constant against the amount of the partner from 0 to 0.3 mol/L. A: four points at the same height, 3. B: a line from 0 to 3. C: a line from 1 to 3. Below: in A 56 of 100 molecules of the product are turned, in B 100, in C 85."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

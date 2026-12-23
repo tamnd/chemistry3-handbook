@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure o1-08-solvent-with-no-h from figs/O1/o1-08-solvent-with-no-h.py, function solvent_with_no_h; fig:sub-no-h -->
-<metadata id="m3-figure">{"name": "o1-08-solvent-with-no-h", "source": "figs/O1/o1-08-solvent-with-no-h.py", "function": "solvent_with_no_h", "labels": ["fig:sub-no-h"], "sha256": "c9ecd7834b7b8e41d4f952407877b551a7071d7be891ae53e755c941673cdcd4", "kind": "particles", "alt": "Left, in methanol: an iodide ion in the middle of six molecules, each with the hydrogen atom of its OH group on a dashed line to the ion. Rate 1. Right, in propanone: an iodide ion with four molecules that turn their CH3 groups to it, no dashed lines. Rate 500, for the reaction with bromoethane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-solvent-with-no-h", "source": "figs/O1/o1-08-solvent-with-no-h.py", "function": "solvent_with_no_h", "labels": ["fig:sub-no-h"], "sha256": "83c2f444fe9d4766b180c0f311055f438a01d0d5a2adc0a30c52496b20797b98", "kind": "particles", "alt": "Left, in methanol: an iodide ion in the middle of six molecules, each with the hydrogen atom of its OH group on a dashed line to the ion. Rate 1. Right, in propanone: an iodide ion with four molecules that turn their CH3 groups to it, no dashed lines. Rate 500, for the reaction with bromoethane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

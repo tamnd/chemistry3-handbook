@@ -72,7 +72,7 @@ More water, faster reaction. The constants of 2-chloro-2-methylpropane and of it
 
 *Solution.* The ratio of the constants is $129.4/0.171 = 757$. The half-life is $0.693/k$. With little water it is $0.693/(0.171 \times 10^{-5})$, and this is $4.05 \times 10^{5}$ s, or 113 hours. With much water it is 536 s, or 8.9 minutes.
 
-For the hill, use the rule from Chapter 7: a hill that is lower by $\Delta E$ gives a rate that is $\mathrm{e}^{\Delta E/\const{R}T}$ times as large. So $\Delta E = \const{R}T \ln 757$. At 25 °C, $\const{R}T$ is 2.48 kJ/mol and $\ln 757 = 6.63$, and $\Delta E = \qty{16.4}{kJ/mol}$.
+For the hill, use the rule of @sec:hil-factor: a hill that is lower by $\Delta E$ gives a rate that is $\mathrm{e}^{\Delta E/\const{R}T}$ times as large. So $\Delta E = \const{R}T \ln 757$. At 25 °C, $\const{R}T$ is 2.48 kJ/mol and $\ln 757 = 6.63$, and $\Delta E = \qty{16.4}{kJ/mol}$.
 
 *Check.* A factor of ten needs 5.7 kJ/mol at 25 °C. The number 757 is a little less than three factors of ten, and three steps are 17.1 kJ/mol. So 16.4 fits.
 :::
