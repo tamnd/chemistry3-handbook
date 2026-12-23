@@ -69,7 +69,7 @@ We read only the abstract of the study named in this chapter [@taber2012]. For t
 
 ## Where it goes
 
-Volume S15 asks what the particles do in a solid, a liquid and a gas. Volume S17 looks closely at what happens when something dissolves. The plastics come back in S22. In P1, Chapter 14, the same question gets numbers and not only an order.
+Volume S16 asks what the particles do in a solid, a liquid and a gas, and it looks closely at what happens when something dissolves. The plastics come back in S22. In P1, Chapter 14, the same question gets numbers and not only an order.
 
 ## Talk about it
 

@@ -1,0 +1,13 @@
+key: burrau1927
+type: article
+authors: [Øyvind Burrau]
+title: "Berechnung des Energiewertes des Wasserstoffmolekel-Ions (H2+) im Normalzustand"
+journal: Die Naturwissenschaften
+volume: 15
+year: 1927
+pages: 16-17
+doi: 10.1007/bf01504875
+open: false
+note: "The first calculation of the energy of the hydrogen molecule ion. We read the title only."
+uses:
+  Q1/10: "The year of the first exact calculation."

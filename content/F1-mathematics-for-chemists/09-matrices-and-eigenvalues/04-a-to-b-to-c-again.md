@@ -58,7 +58,7 @@ The eigenvalues are the rate constants with a minus sign, and a zero for the end
 *The numbers.* The eigenvalues are 0, −0.050 and −0.20 per minute. In step 3 $b = -0.20/0.15 = -4/3$ and $c = 0.050/0.15 = 1/3$. The three arrows are (0, 0, 1), (0, 1, −1) and (3, −4, 1), if you multiply the last one by 3.
 
 *The start.* With 100 units of A
-$$ \begin{pmatrix} 100 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} 100 \\ -133.3 \\ 33.3 \end{pmatrix} + \begin{pmatrix} 0 \\ 133.3 \\ -133.3 \end{pmatrix} + \begin{pmatrix} 0 \\ 0 \\ 100 \end{pmatrix}. $$
+$$ \begin{pmatrix} 100 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} 100 \\ -\qty{133.3}{} \\ \qty{33.3}{} \end{pmatrix} + \begin{pmatrix} 0 \\ \qty{133.3}{} \\ -\qty{133.3}{} \end{pmatrix} + \begin{pmatrix} 0 \\ 0 \\ 100 \end{pmatrix}. $$
 
 *After 10 minutes.* The factors are $\mathrm{e}^{-2.0} = 0.135$, $\mathrm{e}^{-0.50} = 0.607$ and 1. So A is 13.5. B is 80.87 − 18.04 = 62.83. C is 100 − 80.9 + 4.5 = 23.6. The sum is 99.9, and the missing 0.1 is rounding.
 
@@ -100,7 +100,7 @@ You measure the colour of B, fit two exponentials, and find 0.20 and 0.050 per m
 ## Two tables for one flask {#sec:eig-two-tables}
 
 At the beginning of this chapter a table told what a quarter of an hour does to glucose. Can we have such a table for the chain? Yes, and the columns are ready. After 5 minutes 100 A have become 36.8 A, 54.8 B and 8.4 C, by our formulas. Of 100 B there are 77.9 left, and 22.1 are C. So the table for 5 minutes is
-$$ \begin{pmatrix} 0.368 & 0 & 0 \\ 0.548 & 0.779 & 0 \\ 0.084 & 0.221 & 1 \end{pmatrix}. $$ {#eq:eig-five-minutes}
+$$ \begin{pmatrix} \qty{0.368}{} & 0 & 0 \\ \qty{0.548}{} & \qty{0.779}{} & 0 \\ \qty{0.084}{} & \qty{0.221}{} & 1 \end{pmatrix}. $$ {#eq:eig-five-minutes}
 Use it again and again, and you walk along the curve of Chapter 7 in steps of 5 minutes (@fig:eig-same-curve-twice).
 
 ::: figure fig:eig-same-curve-twice {fig=f1-09-same-curve-twice width=0.9}
@@ -112,9 +112,9 @@ The two tables have the same eigenvectors. A part that shrinks like $\mathrm{e}^
 ## Now let B go back {#sec:eig-way-back}
 
 We come to the flask that Chapter 7 could not do. B turns into C with 0.050 per minute as before, but it also turns back into A, with 0.10 per minute. C still does nothing to the others, so two rows are enough:
-$$ \frac{\mathrm{d}}{\mathrm{d}t}\begin{pmatrix} [\mathrm{A}] \\ [\mathrm{B}] \end{pmatrix} = \begin{pmatrix} -0.20 & 0.10 \\ 0.20 & -0.15 \end{pmatrix}\begin{pmatrix} [\mathrm{A}] \\ [\mathrm{B}] \end{pmatrix}. $$ {#eq:eig-way-back}
+$$ \frac{\mathrm{d}}{\mathrm{d}t}\begin{pmatrix} [\mathrm{A}] \\ [\mathrm{B}] \end{pmatrix} = \begin{pmatrix} -\qty{0.20}{} & \qty{0.10}{} \\ \qty{0.20}{} & -\qty{0.15}{} \end{pmatrix}\begin{pmatrix} [\mathrm{A}] \\ [\mathrm{B}] \end{pmatrix}. $$ {#eq:eig-way-back}
 The sum of the diagonal is −0.35, and the determinant is 0.030 − 0.020 = 0.010. The formula of @rem:eig-new gives
-$$ -0.175 \pm \sqrt{0.175^2 - 0.010} = -0.031 \quad\text{and}\quad -0.319 \quad\text{per minute.} $$
+$$ -\qty{0.175}{} \pm \sqrt{\qty{0.175}{}^2 - \qty{0.010}{}} = -\qty{0.031}{} \quad\text{and}\quad -\qty{0.319}{} \quad\text{per minute.} $$
 
 Look for these two numbers in @fig:eig-way-back. There is no arrow with 0.031, and none with 0.319. The constants of the three arrows are 0.20, 0.10 and 0.050. In carbon dioxide neither wavenumber belonged to a bond. Here, too, the eigenvalues belong to the *whole network*. The slow one is even slower than the slowest arrow. Its half-life is 22 minutes and not 14, because two of three molecules of B go back to A and have to start again.
 

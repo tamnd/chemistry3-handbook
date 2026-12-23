@@ -1,0 +1,15 @@
+id: 4-methylpentan-2-one
+name: 4-methylpentan-2-one
+formula: C6H12O
+charge: 0
+smiles: "CC(C)CC(C)=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, 0.571]
+    - [-0.866, 0.071]
+    - [-0.866, -0.929]
+    - [0, 0.571]
+    - [0.866, 0.071]
+    - [1.732, 0.571]
+    - [0.866, -0.929]
