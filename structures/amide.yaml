@@ -1,0 +1,9 @@
+id: amide
+name: amide
+formula: H2N
+charge: -1
+smiles: "[NH2-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0, 0]

@@ -1,0 +1,11 @@
+# The pair on carbon comes from behind, and in the same step the pair of the C-Br bond leaves with bromine.
+id: ethynide-and-bromoethane
+name: the ethynide ion and bromoethane
+states:
+  - smiles: "[CH:1]#[C-:2].[CH3:3][CH2:4][Br:5]"
+    xy: {1: [0, 0], 2: [1.15, 0], 4: [3.2, 0], 3: [3.2, 1.05], 5: [4.45, 0]}
+    arrows:
+      - {from: 2, to: 2-4}
+      - {from: 4-5, to: 5}
+  - smiles: "[CH:1]#[C:2][CH2:4][CH3:3].[Br-:5]"
+    xy: {1: [0, 0], 2: [1.15, 0], 4: [2.25, 0], 3: [2.25, 1.05], 5: [3.9, 0]}
