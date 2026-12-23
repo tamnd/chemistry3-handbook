@@ -117,18 +117,18 @@ $$ 20 \times \qty{2.28}{mg} = \qty{46}{mg}. $$
 Drops on the left scale, milligrams on the right one. The standard ties the two together: 29 drops are 2.0 mg.
 :::
 
-The counts 33 and 29 are not from a real afternoon. No person has done this lab yet, and we chose them so that the sums have something to work on. Raw oranges have 53 mg in 100 g in the food table of the United States, as a mean of many samples [@usdafdc2025]. So a number near 46 would surprise nobody.
+The counts 33 and 29 are not from a real afternoon. No person has done this lab yet, and we chose them so that the sums have something to work on. Raw oranges have 53 mg in 100 g in the food table of the United States, as a mean of many samples [@usdafdc2025]. That is the peeled fruit with its pulp, and not the juice. Still, a number near 46 would surprise nobody.
 
 ## How sure are you? {#sec:day-doubt}
 
-"46 mg" looks as if it had been printed. Did you count 33 drops or 34? Between the blue that goes and the blue that stays there is one drop, and it can fall on either side. This is the first doubt, and there are more.
+"46 mg" looks as if it had been printed. Did you count 33 drops or 34? Between the blue that goes and the blue that stays there is one drop, and it can fall on either side. This is the first doubt, and there are more. (On the report of a laboratory the word for it is *uncertainty*.)
 
 ::: example ex:day-doubt (The doubt in 46)
 *The drops.* One drop is 1/29 or 3.45 percent of the standard, and 1/33 or 3.03 percent of the juice. Doubts that have nothing to do with each other add as squares (@sec:bud-small-lines):
 $$ \sqrt{3.45^2 + 3.03^2} = 4.6 \text{ percent for one run of each.} $$
 With three runs of each you divide by $\sqrt{3}$, and 2.7 percent are left.
 
-*The syringe.* You read it to about 0.1 mL. Three readings go into the result, and together they give about 3 percent.
+*The syringe.* You read it to about 0.1 mL. Three readings go into the result: 5.0 mL of the strong vitamin C (0.1 in 5.0, or 2 percent), 20 mL of the standard (0.5 percent) and 5.0 mL of juice (2 percent again). As squares they add up to about 3 percent.
 
 *The tablet.* Is it 1000 mg to the milligram? We say 2 percent. This is our guess, and we found no open source for it.
 

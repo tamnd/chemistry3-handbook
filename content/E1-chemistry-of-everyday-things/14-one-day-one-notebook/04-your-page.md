@@ -64,7 +64,7 @@ So write down who says it, and where you read it, and on which day. And if you r
 
 ## Give it to somebody {#sec:day-repeat-it}
 
-Now comes the test. You give your page to a friend, and she does what stands there with your tap. In the evening she calls. "I get 14.1 litres." @fig:day-repeat-it has both numbers.
+Now comes the test. You give your page to a friend, and she does what stands there with your tap. The next morning she calls. "I get 14.1 litres." @fig:day-repeat-it has both numbers.
 
 ::: figure fig:day-repeat-it {fig=e1-14-repeat-it width=1}
 One page, two people, two numbers. The bands do not touch, so one of the two did something that the page does not say.

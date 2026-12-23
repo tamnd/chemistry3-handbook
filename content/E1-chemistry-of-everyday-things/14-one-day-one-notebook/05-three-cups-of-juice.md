@@ -24,7 +24,7 @@ Do this first: an adult stays at the table from the first bottle to the last rin
 - **Not for food.** Cups, jars, jug, spoons, strainer and syringes of this lab do not go back to the kitchen. The knife and the press are washed and put away before the tincture comes out of its box. Nobody drinks a juice or a mixture from this table. Nobody eats the tablet.
 - **A spill:** pour strong vitamin C liquid on it until the colour is gone, then wipe it with a wet cloth. The same liquid takes a stain off the skin.
 - **A cut:** press a clean cloth on it. That hand does no more work in this lab.
-- **Throw away:** pour the rest of the iodine stock into the open waste jar, where the liquid of all cups is already. Add strong vitamin C liquid until the liquid has no blue or brown. The yellow of the juice stays. Pour it into the sink with much water. Put the closed bottle of tincture away where no child can reach it.
+- **Throw away:** pour the rest of the iodine stock into the open waste jar, where the liquid of all cups is already. Add strong vitamin C liquid until the liquid has no blue or brown. The yellow of the juice stays. Pour it into the sink with plenty of water. Put the closed bottle of tincture away where no child can reach it.
 - **The scale:** if it has a button battery, the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it [@poisoncontrolbattery2026].
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Swallowed:** call at once, and do not make the person throw up [@kasilo1991].
@@ -96,7 +96,7 @@ The table for the 13 cups. The computed column is for a blank of one drop, for d
 **Clear up.** Do what the safety box says under *throw away* (@fig:day-clean-up). About 25 mL of iodine stock are left. They hold 50 mg of iodine, and 7 mL of the strong vitamin C liquid take their colour away.
 
 ::: figure fig:day-clean-up {fig=e1-14-clean-up width=0.8}
-The last colour goes with vitamin C. Then the sink, with much water, and the bottle behind a closed door.
+The last colour goes with vitamin C. Then the sink, with plenty of water, and the bottle behind a closed door.
 :::
 
 :::
@@ -108,7 +108,7 @@ The last colour goes with vitamin C. Then the sink, with much water, and the bot
 3. For each juice, multiply 2.0 mg by the ratio of the means, as in @eq:day-ratio. This is the vitamin C in 5.0 mL. Multiply by 20 for 100 mL.
 4. **The doubt.** Look at the three counts of one juice. If they differ by one or two drops, use the 4.5 percent of @ex:day-doubt. If they differ by more, compute with your own spread: half the distance from the smallest to the largest count, in percent, in place of the one drop.
 5. **The sentence.** Write one for each juice: thing, number, doubt, unit, day. "The juice of an orange, pressed on ______, had ______ ± ______ mg of vitamin C in 100 mL, and other substances that take iodine are counted in it." Draw it as a band into @fig:day-three-juices.
-6. **The comparison.** Two juices are different on your page if the difference is more than twice the doubt of the difference. For 46 ± 2 and 40 ± 2 the doubt of the difference is $\sqrt{2^2 + 2^2} = 2.8$, and twice this is 5.7. The difference of 6 lies a hair above it.
+6. **The comparison.** Two juices are different on your page if the difference is more than twice the doubt of the difference. For 46 ± 2 and 40 ± 2 the doubt of the difference is $\sqrt{2^2 + 2^2} = 2.8$, and twice this is 5.7. The difference of 6 lies a hair above it. This rule is on the careful side. Both juices were held against the same tablet and the same standard, so an error there moves both numbers the same way and hides no difference.
 
 ::: figure fig:day-three-juices {fig=e1-14-three-juices width=0.8}
 Draw your three bands here. The page is empty, because no person has filled it yet.
@@ -116,7 +116,7 @@ Draw your three bands here. The page is empty, because no person has filled it y
 
 **What others found.** A group compared fresh juices from machines in shops with commercial juices of four countries. On their last day of sale the fresh ones still had one third more vitamin C [@salar2024]. In stored juice the vitamin C falls slowly, and faster when it is warm [@klimczak2007] or when air gets in [@remini2015]. We read only the summaries of these papers. None of them had an open cup in a home fridge for three days. How much is lost there, we do not know. You will.
 
-**Errors that a repeat does not show.** The tablet can have more or less than its label says. The strong liquid can have a rest of powder at the bottom. Which way does each of them push your result? And why does a wrong label on the tincture push it nowhere?
+**Errors that a repeat does not show.** The tablet can have more or less than its label says. The strong liquid can have some powder left at the bottom. Which way does each of them push your result? And why does a wrong label on the tincture push it nowhere?
 
 ## It did not work?
 

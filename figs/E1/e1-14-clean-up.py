@@ -12,7 +12,7 @@ COLOURS = "real"
         alt="Three steps. Syringe V drops strong vitamin C into an open jar with blue liquid. The jar with a pale liquid is poured into a sink under a running tap. The closed bottle of tincture stands high in a cupboard with a door and a lock.")
 def clean_up(c):
     page(c, WIDE, 2.2)
-    for x, a, b in ((1.7, "until the blue is gone", "vitamin C"), (5.4, "with much water", "the sink"), (9.1, "out of reach", "the tincture")):
+    for x, a, b in ((1.7, "until the blue is gone", "vitamin C"), (5.4, "with plenty of water", "the sink"), (9.1, "out of reach", "the tincture")):
         say(c, x, 0.8, b)
         say(c, x, 0.32, a, "muted")
     jar(c, 1.7, 1.3, 1.7, 1.7, 0.6, tint(BLUE, 0.3), lid=False)

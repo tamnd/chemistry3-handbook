@@ -12,7 +12,7 @@ Nothing is the matter with the juice. The question has no end, because each pers
 One wish on its way to a question. On each step somebody asks back, and the answer makes the question smaller. Only the last line can be measured.
 :::
 
-*Good for what?* Say, for its vitamin C. That is a substance now, and no longer a feeling. *Has it much?* Much beside what? So: *how much is in it?* In the glass or in the carton? A large glass has more than a small one, and that says nothing about the juice. So you need an amount of juice that is the same for everybody. And which juice, and when? The one from this orange, pressed today.
+*Good for what?* Say, for its vitamin C. That is a substance now, and no longer a feeling. *Does it have much?* Much beside what? So: *how much is in it?* In the glass or in the carton? A large glass has more than a small one, and that says nothing about the juice. So you need an amount of juice that is the same for everybody. And which juice, and when? The one from this orange, pressed today.
 
 At the bottom stands a question that you could give to a stranger. **How many milligrams of vitamin C are in 100 mL of the juice of this orange, pressed today?** It has four parts: a substance, a unit, a sample and a time. If one of them is missing, two honest people can come back with different numbers. (@sec:val-which-water shows this with a glass of water.)
 
@@ -22,7 +22,7 @@ A concentration tells how much of a substance is in a certain amount of a mixtur
 A milligram is a thousandth of a gram. A grain of table salt weighs about a tenth of one.
 :::
 
-Going down has a price. The question is smaller now, and it no longer says whether the juice is good. A juice can have much vitamin C and taste like metal. But you have one true thing in your hand, and before you had none.
+Going down has a price. The question is smaller now, and it no longer says whether the juice is good. A juice can be rich in vitamin C and taste like metal. But you have one true thing in your hand, and before you had none.
 
 ::: example ex:day-tap (A tap that keeps you awake)
 "Our tap wastes so much water!" That is a wish with an exclamation mark. How would you make it a question? Ask for litres in one day.
@@ -50,12 +50,12 @@ Six stop signs. If your plan meets one of them, there is no lab. The question it
 - **A medicine.** A tablet is measured for a body, and what is left over on the table is a danger for the next small child.
 - **A body.** Nothing goes on skin, into an eye or into a mouth to see what happens. Your own body counts too.
 - **A flame.** Many bottles in a bathroom hold alcohol or a gas that burns.
-- **A closed vessel.** A gas that cannot get out breaks the vessel sooner or later, and the pieces fly.
-- **No label.** If you do not know what it is, you do not know what it does. Nobody opens it, and nobody smells at it. The place that takes old chemicals in your town will tell you what to do.
+- **A closed vessel.** A gas that cannot get out can break the vessel. Nobody sees the moment coming, and the pieces fly.
+- **No label.** If you do not know what it is, you do not know what it does. Nobody opens it, and nobody smells it. The place that takes old chemicals in your town will tell you what to do.
 
 You may have noticed something. The lab of this chapter uses a vitamin tablet and brown iodine from the pharmacy. Does it not run past the second sign? It would, if we had made it up on a Sunday. Its amounts were held against a list of limits, and somebody who did not write it read each line for danger. Your own plan has not had that. So your page uses only water, food, paper and packs that stay closed.
 
-What happens to a question that meets a sign? It changes its tools. You read the label, you compute, or you ask somebody who may do it. @fig:day-with-and-without shows eight questions. Three of them have a lab at home, and none of the others is lost.
+What happens to a question that meets a sign? It changes its tools. You read the label, you compute, or you ask somebody who may do it. @fig:day-with-and-without shows eight questions. Three of them have a lab at home, and none of the others is lost. A stop sign closes the lab and not the question.
 
 ::: figure fig:day-with-and-without {fig=e1-14-questions-with-and-without-a-lab width=1}
 Eight questions from one house. A question on paper is not a smaller question. It gets its number from a label, from a report or from a person who has measured it.
@@ -70,7 +70,7 @@ You want to know what three days in the fridge do to a juice. So you press an or
 You cannot know. The two juices differ in their age, and also in the orange, the factory, the pulp and the water. Whatever you find, five causes can claim it (@fig:day-one-thing).
 
 ::: figure fig:day-one-thing {fig=e1-14-one-thing-at-a-time width=1}
-Two comparisons of an old juice with a new one. Left: one thing is different, and the difference in the drops belongs to it. Right: four things are different, and the drops belong to nobody.
+Two comparisons of an old juice with a new one. Left: one thing is different, and the difference in the drops belongs to it. Right: five things are different, and the drops belong to nobody.
 :::
 
 @fig:day-one-thing has the cure. Take two oranges from the same bag, on the same shelf. Press one today and let its juice stand. Press the other one in three days. Then all is the same but the age. Nearly all, because no two oranges are twins. How would you find out how much two of them differ? Press both on the same day, and compare. This number is your measure for everything else: a difference between old and new that is smaller than the one between two oranges tells you nothing about age.
