@@ -11,16 +11,16 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | core | an atom without its outer electrons | @sec:met-clouds-run-together | |
 | outer electrons | the electrons of the last shell, which make the bonds; other books say *valence electrons* | @sec:tie-first-guess | electron hoá trị |
 | bond length | the distance between two nuclei where the energy is lowest | @sec:tie-two-numbers | độ dài liên kết |
-| bond energy, price | the energy that you put in to part two joined atoms | @sec:tie-breaking-costs | năng lượng liên kết |
-| ionic bond | ions pull on all their neighbours of the other sign | @sec:tie-give-share-pool | liên kết ion |
+| bond energy, price | the energy that you put in to part two joined atoms | @sec:tie-two-numbers | năng lượng liên kết |
+| ionic bond | ions pull on all their neighbours of the other sign | @sec:giv-the-pull-pays | liên kết ion |
 | covalent bond | two nuclei pull on the same electrons, and this holds the atoms together | @sec:a-pair-for-two | liên kết cộng hoá trị |
 | metallic bond | the outer electrons belong to all atoms of a metal together | @sec:met-clouds-run-together | liên kết kim loại |
 | valence | how many bonds an atom has in a molecule, or how large the charge of its ion is | @sec:giv-valence | hoá trị |
 | state symbol | the small letter that says solid, liquid, gas or dissolved | @sec:giv-state-symbols | kí hiệu trạng thái |
 | lattice enthalpy | what it costs to take all ions of a crystal far apart | @sec:who-pays-for-the-gift | năng lượng mạng lưới |
-| octet rule | in many molecules of C, N, O and F each atom has eight electrons around it, its own and the shared ones | @sec:shr-what-is-eight-good-for | quy tắc octet |
+| octet rule | in many molecules of C, N, O and F each atom has eight electrons around it, its own and the shared ones | @sec:count-first-then-draw | quy tắc octet |
 | Lewis structure | a drawing with each outer electron as a dot or as half a line | @sec:shr-the-four-steps | công thức Lewis |
-| lone pair | two outer electrons of one atom that make no bond | @sec:shr-look-for-the-lone-pairs | cặp electron riêng |
+| lone pair | two outer electrons of one atom that make no bond | @sec:shr-six-small-molecules | cặp electron riêng |
 | double bond | two shared pairs between the same two atoms | @sec:two-pairs-three-pairs | liên kết đôi |
 | triple bond | three shared pairs between the same two atoms | @sec:two-pairs-three-pairs | liên kết ba |
 | sigma bond, σ | the first pair, on the line between the two nuclei | @sec:shr-two-kinds-of-pairs | liên kết sigma |
@@ -40,8 +40,8 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | electron-pair repulsion | the groups around an atom settle as far apart as they can | @sec:shp-why-the-pairs-part | sự đẩy nhau giữa các cặp electron |
 | tetrahedron | the shape of four groups: corners of a cube, every second one | @sec:shp-the-cube | dạng tứ diện |
 | wedge | a bond in a drawing that comes out of the paper or goes behind it | @sec:shp-wedges | |
-| resonance | one molecule that needs two or more Lewis structures at once, and does not jump between them | @sec:rng-nothing-jumps | cộng hưởng |
-| delocalization | electrons that belong to more than two atoms | @sec:rng-the-circle | sự giải toả electron |
+| resonance | one molecule that needs two or more Lewis structures at once, and does not jump between them | @sec:rng-one-molecule-two-drawings | cộng hưởng |
+| delocalization | electrons that belong to more than two atoms | @sec:rng-one-molecule-two-drawings | sự giải toả electron |
 | ortho, meta, para | two groups on a ring: neighbours, one place between, opposite | @sec:rng-count-the-forms | |
 
 ## Many particles together {#sec:s14-words-solids}
@@ -49,7 +49,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
 | crystal | a solid in which one pattern repeats in all directions | @sec:brg-what-is-a-crystal | tinh thể |
-| X-ray diffraction | rays that a crystal sends in a few directions, from which you compute its distances | @sec:brg-layers-that-reflect | nhiễu xạ tia X |
+| X-ray diffraction | rays that a crystal sends in a few directions, from which you compute its distances | @sec:spots-on-a-plate | nhiễu xạ tia X |
 | unit cell | the smallest box that builds the crystal when you repeat it | @sec:brg-a-box-that-repeats | ô mạng cơ sở |
 | ionic lattice | the ordered crowd of plus and minus in a salt | @sec:giv-six-the-same | mạng tinh thể ion |
 | close packing | equal balls as near as they can lie, twelve around each one | @sec:met-twelve | |
