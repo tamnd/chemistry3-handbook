@@ -29,7 +29,7 @@ The files of the archive have a decimal comma and a tab. Here they have a decima
 ## What to know before you use it
 
 - The signal has no unit in these files. Another file of the archive calls the unit mAU, thousandths of an absorbance. But then the highest signal, 3.8 million, would be an absorbance of 3800, and this cannot be. So this book calls the numbers counts.
-- The solvent gives a signal so large from about 2.2 to 2.9 min that the top is flat: the detector is full there. The furan comes at 4.92 min, on the long tail of the solvent.
+- The solvent gives a signal so large from about 2.2 to 2.9 min that the top is flat: the detector is full there. The furan comes at 4.93 min, on the long tail of the solvent.
 - The authors did not take the areas from these files with a straight floor. They fitted a bell with a tail to the signal at 250 nm.
 - We took the concentrations from the list of samples in the archive.
 

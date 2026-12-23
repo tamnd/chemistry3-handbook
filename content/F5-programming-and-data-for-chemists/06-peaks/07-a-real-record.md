@@ -2,7 +2,7 @@
 title: A real record
 ---
 
-In Aachen a group followed how a sugar with nitrogen loses water and turns into a ring, a furan. For each sample they ran a chromatogram, and in 2023 they put all files on an open server [@fischer2023]. To know how much a peak means they also ran solutions of the furan with a known concentration. Four of these records and one blank are in the folder `data/F5/liquid-chromatogram`.
+In Aachen a group followed how a sugar with nitrogen loses water and turns into a ring, a furan. For each sample they ran a chromatogram, and in 2023 they put all files on an open server [@fischer2023]. To know how much a peak means they also ran solutions of the furan with a known concentration. Four of these records and one blank are in the folder `data/F5/liquid-chromatogram`. The blank is not pure solvent. It holds the sugar, 1 mg/mL, and no furan.
 
 You know the four concentrations. So you can do what is hardly ever possible: you can test a floor against the truth.
 
@@ -12,7 +12,7 @@ You know the four concentrations. So you can do what is hardly ever possible: yo
 
 *The question.* Which floor makes the area follow the concentration?
 
-*The file.* Two columns, the time in minutes and the signal. There are 1408 readings, one every 0.64 s. The file names no unit for the signal, so we call it *counts*, and an area has the unit counts times minutes. For all four standards the peak of the furan comes at 4.92 min. Before it, from 2.2 min on, the solvent gives a signal that is far too large for the detector, and its tail is still there at 5 min (@fig:pks-without-sample).
+*The file.* Two columns, the time in minutes and the signal. There are 1408 readings, one every 0.64 s. The file names no unit for the signal, so we call it *counts*, and an area has the unit counts times minutes. For all four standards the peak of the furan comes at 4.93 min. Before it, from 2.2 min on, the solvent gives a signal that is far too large for the detector, and its tail is still there at 5 min (@fig:pks-without-sample).
 
 *Before you compute.* Decide on the limits, with the picture before you: 4.7 and 5.2 min. Which of the three floors will be good, a straight line from foot to foot, a level floor at the right foot, or zero? Write down your guess.
 
@@ -66,11 +66,11 @@ The furan at 0.10 mg/mL, with the three floors. Below, the area divided by the c
 
 These are the areas divided by the concentration, in counts min per mg/mL. For the last column we took the area of the blank with the floor at zero, 6743, away from the area of the sample with the floor at zero.
 
-With the floor at zero the weakest solution seems to give half as much again as the strongest one for each milligram. This is the tail of the solvent. It is the same in each run, about 6700 counts min, and it weighs more when the peak is small. With the straight floor the four numbers agree to about 3 percent around their mean, 119 300. The blank gives nearly the same.
+With the floor at zero the weakest solution seems to give about 40 percent more than the strongest one for each milligram. This is the tail of the solvent. It is nearly the same in each run, about 6700 counts min, and it weighs more when the peak is small. With the straight floor the four numbers lie within about 4 percent of their mean, 119 300. The blank gives nearly the same.
 
 So we have two fair floors that come from different ideas, and they differ by 0.4 to 1 percent. This is a number that you can write beside the area. The straight floor is good here, although it was so bad in the opening. The tail of the solvent is long, and over half a minute it is almost straight. A floor is not good or bad by its kind. It is good or bad *here*.
 
-The strongest solution still gives 4 to 6 percent more than the others. Both fair floors say so, and so it is not the floor. It may be the weighing, the diluting or the detector. The record cannot tell which, and we do not know. For the use of such a line see @sec:cal-read-down.
+The strongest solution still gives 4 to 7 percent more than the others. Both fair floors say so, and so it is not the floor. It may be the weighing, the diluting or the detector. The record cannot tell which, and we do not know. For the use of such a line see @sec:cal-read-down.
 
 One more thing. The authors did it in another way. They fitted a bell with a tail to the peak, at another colour of the light. Their method and ours need not give the same areas, and we did not compare them.
 

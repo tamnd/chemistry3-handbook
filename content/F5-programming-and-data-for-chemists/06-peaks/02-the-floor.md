@@ -109,10 +109,10 @@ A straight line from foot to foot touches the curve at both ends and looks tidy.
 The best floor is not drawn. It is measured. Run the same solvent through the same column with everything in it but the substance. That is a blank, as in @def:tru-blank, only that now it is a whole record. Subtract it reading by reading.
 
 ::: figure fig:pks-without-sample {fig=f5-06-run-without-sample width=1}
-Two records from one laboratory, from 3 to 7 min. The upper one has 0.1 mg/mL of a furan, the lower one has none. Both show the same long tail of the solvent. Data: Fischer and others 2023 [@fischer2023].
+Two records from one laboratory, from 3 to 7 min. The upper one has 0.1 mg/mL of a furan. The lower one is the blank: 1 mg/mL of the sugar from which the furan is made, in the same solvent, and no furan. Both stand on nearly the same long tail of the solvent. Data: Fischer and others 2023 [@fischer2023].
 :::
 
-In @fig:pks-without-sample the tail of the solvent is the same in both runs, and the peak at 4.9 min is not. So the blank tells us what lies under the peak. A blank costs time, and it does not know everything: the column may have changed since then, and a sample from a river has more in it than the blank. But it is a floor for which you can give a reason.
+In @fig:pks-without-sample the tail of the solvent is nearly the same in both runs, and the peak at 4.9 min is only in one. So the blank tells us what lies under the peak. The peaks before 4 min are not our concern. They come from other things in the two solutions, and they are over when the furan comes. A blank costs time, and it does not know everything: the column may have changed since then, and a sample from a river has more in it than the blank. But it is a floor for which you can give a reason.
 
 If there is no blank, look for quiet places. Before and after the peaks there are parts of the record where nothing comes. Take the mean of ten or more readings in each, and draw the floor through these means. With two quiet places it is a line. With more it is a chain of lines, or a curve fitted as in Chapter 5.
 

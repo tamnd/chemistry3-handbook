@@ -238,7 +238,7 @@ In (b) the limits are as far from each other as in a pair of ±2 $\sigma$, and t
 
 (c) The true floor bends downwards between the limits, as a rope does. The straight pieces lie above it, so they take a little too much, 0.1 to 0.3 mV min. A curve through all quiet places does better.
 
-(d) The errors are 3.9, 5.7 and 6.3 mV min. They do not differ so much, but the peaks do. The first one loses a quarter of its area, the second nearly all, and the third more than all. The line touches the record at the two ends and nowhere between, and there it is far above the quiet places. One look at the quiet places would have shown it.
+(d) The errors are 3.9, 5.7 and 6.3 mV min. They do not differ so much, but the peaks do. The first one loses a quarter of its area, the second nearly all, and the third more than all. The line meets the true floor at the two ends only. Between them it lies far above the quiet places. One look at the quiet places would have shown it.
 
 @fig:pks-answer-three has the three results side by side.
 :::
