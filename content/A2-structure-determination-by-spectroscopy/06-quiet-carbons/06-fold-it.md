@@ -11,7 +11,7 @@ How many colours does a molecule need, if atoms that fall on each other get the 
 Write a prediction first. Of the ten molecules in the table, number ______ needs the most colours, and number ______ needs only one.
 
 <!-- chb:allow H003 toluene is here only a formula to draw on paper; the lab uses no solvent and no liquid -->
-::: lab lab:cnm-fold (How many colours does a molecule need?) {kind=home kit=models,pharmacy adult=true materials="paper 6 pieces, clay 120 g, toothpicks 11 pieces, safety-glasses 2 pieces"}
+::: lab lab:cnm-fold (How many colours does a molecule need?) {kind=home kit=models,pharmacy,kitchen adult=true materials="paper 6 pieces, clay 120 g, toothpicks 11 pieces, safety-glasses 2 pieces"}
 
 Two people work together, and one of them is an adult. Take about one hour. You need five sheets of baking paper or other thin paper that lets light through, a pencil, colour pencils, modelling clay, 11 toothpicks, a large sheet of paper as a mat, a cup, and safety glasses for each person at the table.
 

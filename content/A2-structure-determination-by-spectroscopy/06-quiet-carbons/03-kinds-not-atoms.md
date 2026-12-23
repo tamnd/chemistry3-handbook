@@ -30,7 +30,7 @@ A carbon spectrum without splitting has at most as many lines as the molecule ha
 3. *Why not "exactly"?* Two different kinds can have the same shift by chance, or so nearly the same that the instrument shows one line. A line can also be too weak to see. So the number of lines can be smaller than $k$. It cannot be larger.
 :::
 
-Look at step 3 again. It makes the clue one-sided. If a file has seven lines, all suspects with fewer than seven kinds are struck out, for certain. A suspect with eight kinds is only in difficulty. Section 6.5 has a molecule to which this happens.
+Look at step 3 again. It makes the clue one-sided. If a file has seven lines, and all seven belong to the substance, then all suspects with fewer than seven kinds are struck out, for certain. A suspect with eight kinds is only in difficulty. Section 6.5 has a molecule to which this happens.
 
 ## Three xylenes {#sec:cnm-three-xylenes}
 
@@ -80,14 +80,14 @@ Left: the ring with a CH(CH₃)₂ group. The drawing puts one CH₃ up and one 
 
 Around a single bond the group turns billions of times in a second. The magnet listens for about a second. So it hears each $\ce{CH3}$ only at the average of all its places, and the average is the same for all three. They are one kind. What happens when a turn is slow is another story, and Chapter 9 tells it.
 
-There is a trap on the other side, too. The *molecule* must have the mirror, and not only one corner of the drawing. In camphor two $\ce{CH3}$ sit on the same carbon atom, and they look like twins. But the bridge to the left has a C=O and the bridge to the right has none, so no mirror brings one of them to the other. They are two kinds. In Chapter 12 you will see pairs that look even more alike and are still two.
+There is a trap on the other side, too. The *molecule* must have the mirror, and not only one corner of the drawing. In camphor two $\ce{CH3}$ sit on the same carbon atom, and they look like twins. But one of the two other bridges has a C=O and the other has none, so no mirror brings one of them to the other. They are two kinds. In Chapter 12 you will see pairs that look even more alike and are still two.
 
 ## Seven and seven {#sec:cnm-ten-and-seven}
 
-Now you can open the envelope with the names. File 1 is 2,4,6-trimethylbenzaldehyde (mesitaldehyde). File 2 is 4-propan-2-ylbenzaldehyde (cuminaldehyde).
+Now you can open the envelope with the names. File 1 is 2,4,6-trimethylbenzaldehyde (mesitaldehyde). File 2 is 4-(propan-2-yl)benzaldehyde (cuminaldehyde).
 
 ::: example ex:cnm-ten-and-seven (Ten atoms, seven kinds, two ways)
-*File 2, 4-propan-2-ylbenzaldehyde.* A ring with two different groups opposite each other: four kinds for six atoms. The CHO is one more, the CH of the side group another, and its two $\ce{CH3}$ are one kind. That is $4 + 1 + 1 + 1 = 7$ kinds, for $6 + 1 + 1 + 2 = 10$ atoms.
+*File 2, 4-(propan-2-yl)benzaldehyde.* A ring with two different groups opposite each other: four kinds for six atoms. The CHO is one more, the CH of the side group another, and its two $\ce{CH3}$ are one kind. That is $4 + 1 + 1 + 1 = 7$ kinds, for $6 + 1 + 1 + 2 = 10$ atoms.
 
 *File 1, 2,4,6-trimethylbenzaldehyde.* The mirror goes through the CHO and through the $\ce{CH3}$ opposite. The ring has four kinds again. The CHO is one more. Two $\ce{CH3}$ beside the CHO are one kind, and the third is a kind of its own: $4 + 1 + 2 = 7$ kinds.
 

@@ -23,7 +23,7 @@ There are two riddles here. One is about carbon atoms that say nothing at all, a
 Look here first. Every dot is the nucleus of a carbon atom. Ninety-nine of them are silent in a magnet, whatever we do, and one answers. It is drawn darker.
 :::
 
-The files are data. They are no reason to buy one of the two substances, and nobody needs to smell at them to close the case. All that you need is a pencil, and now and then a sheet of thin paper that you can fold.
+The files are data. They are no reason to buy one of the two substances, and nobody needs to smell them to close the case. All that you need is a pencil, and now and then a sheet of thin paper that you can fold.
 
 ::: figure fig:cnm-field {fig=a2-06-field-kinds width=1}
 The fourteen questions of this volume. This chapter asks how many kinds of carbon atoms a molecule has.

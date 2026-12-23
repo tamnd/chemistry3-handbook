@@ -37,4 +37,4 @@ The room from above, as a drawing without a scale. The line on the floor marks w
 
 :::
 
-**What you should find.** The coil has no resistance, so its current does not die, and nobody can switch it off with a button on the desk. The field is $\qty{9.40}{T}/\qty{0.0005}{T} = 18,800$ times larger. The pull grows faster than a hand can answer, and the hand is not the only thing in the way. And a hospital asks about implants and keeps metal out, for the same two reasons.
+**What you should find.** The coil has no resistance, so its current does not die, and nobody can switch it off with a button on the desk. The field is $\qty{9.40}{T}/\qty{0.0005}{T} = 18{,}800$ times larger. The pull grows faster than a hand can answer, and the hand is not the only thing in the way. And a hospital asks about implants and keeps metal out, for the same two reasons.

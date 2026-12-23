@@ -16,7 +16,7 @@ Here $B$ is the field in tesla, and $\gamma'$ is a number that belongs to the nu
 Two ways to stand, and the gap between them. The stronger the field, the wider the gap. The arrows are a picture for a spin of one half. Nobody has seen a nucleus as an arrow.
 :::
 
-In a common instrument the field is 9.40 T. There the protons answer at 400.2 MHz, and the carbon nuclei at 100.6 MHz. Both are radio waves. A radio station for music sends at about 100 MHz, and this is why the room of such an instrument is well shielded.
+In a common instrument the field is 9.40 T. There the protons answer at 400.2 MHz, and the carbon nuclei at 100.6 MHz. Both are radio waves. A radio station for music sends at about 100 MHz, and this is why the coil and the cables of such an instrument are shielded.
 
 ::: figure fig:cnm-gap-grows {fig=a2-06-gap-grows width=1}
 The frequency of the gap against the field, for the proton and for carbon. Both lines are straight and go through zero. At each field the carbon has a quarter of the frequency of the proton. Computed from @eq:cnm-gap.
@@ -50,7 +50,7 @@ An **NMR spectrum** shows how strongly the nuclei of a sample in a magnetic fiel
 
 Here is the machine in five sentences. A strong magnet makes a small gap between two ways in which a nucleus can stand. A push of radio waves disturbs all nuclei of one sort at once. A coil hears them ring. A computer takes the sound apart into frequencies. Each kind of nucleus gives a line at its own place.
 
-One push is not enough for carbon. At the same number of molecules, natural carbon answers about ten thousand times more weakly than protons do [@wikipediacarbonnmr2026]. So the instrument pushes and listens again and again and adds up what it hears. The signal grows with the number of times, $n$. The noise is up at one time and down at the next, and it grows only like $\sqrt n$. So the ratio of signal to noise grows like $\sqrt n$, at best [@wikipediasignalaveraging2026]. A hundred pushes make it ten times better. This is why a carbon spectrum can take a whole night.
+One push is not enough for carbon. At the same number of molecules, natural carbon answers several thousand times more weakly than protons do [@wikipediacarbonnmr2026]. So the instrument pushes and listens again and again and adds up what it hears. The signal grows with the number of times, $n$. The noise is up at one time and down at the next, and it grows only like $\sqrt n$. So the ratio of signal to noise grows like $\sqrt n$, at best [@wikipediasignalaveraging2026]. A hundred pushes make it ten times better. This is why a carbon spectrum can take a whole night.
 
 What does the instrument look like, and why is there a line on the floor round it? The page @lab:cnm-magnet takes you into the room.
 
@@ -62,7 +62,7 @@ One in a hundred is a nuisance for the signal. For the reading it is a gift. Nei
 A hundred molecules with two carbon atoms each, with chance as the painter. A dark dot is $\ce{^{13}C}$. You find it in two molecules here, and in none of them twice. Simulated, with 1.07 % for each atom.
 :::
 
-The hydrogen atoms at a carbon would split its line too, because nearly all protons are magnets. For this the instrument has a second sender. While it listens to the carbon, it keeps all protons busy with radio waves of *their* frequency, and the combs fall together into single lines [@wikipediacarbonnmr2026]. All carbon spectra in this chapter were measured like this. So a line in them has one tooth, and you can count.
+The hydrogen atoms at a carbon would split its line too, because nearly all protons are magnets. For this the instrument has a second sender. While it listens to the carbon, it keeps all protons busy with radio waves of *their* frequency, and the combs fall together into single lines [@wikipediacarbonnmr2026]. All carbon spectra in this chapter were measured like this. So a line in them has one tooth, and you can count. One warning belongs to it: the second sender is for protons only. A carbon beside fluorine keeps its comb, and then the count goes wrong.
 
 Does this mean that a molecule with ten carbon atoms gives only one line, that of the single $\ce{^{13}C}$ in it? No, because the tube has not one molecule in it. It has something like $10^{19}$ of them. In one molecule the $\ce{^{13}C}$ sits at the first place, in another at the fifth. Together they speak for all ten places.
 

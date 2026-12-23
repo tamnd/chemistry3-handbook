@@ -8,14 +8,14 @@ from chb.figlib import FULL, figure
 
 H = 2.95
 LINES = (192.1, 169.53, 134.70, 128.92, 98.64, 94.83, 73.51, 20.98)
-ZONES = ((220, 185, ("aldehydes,", "ketones"), 1), (185, 160, ("esters,", "acids"), 1), (160, 100, ("C=C and rings",), 1), (110, 90, ("two O",), 0),
+ZONES = ((220, 185, ("aldehydes,", "ketones"), 1), (185, 160, ("esters,", "acids,", "amides"), 1), (160, 100, ("C=C and rings,", "C$\\equiv$N"), 1), (110, 90, ("two O",), 0),
          (90, 50, ("one single", "bond to O"), 1), (50, 0, ("chains: CH$_3$,", "CH$_2$, CH, C"), 1))
 _zone = lambda v: [k for k, (a, b, _, _) in enumerate(ZONES) if b <= v <= a]
 assert [_zone(v)[0] for v in LINES] == [0, 1, 2, 2, 3, 3, 4, 5]
 
 
 @figure("a2-06-ruler-of-carbons", size=(FULL, H), aspect="auto", kind="graph",
-        alt="A ruler from 220 to 0 ppm with six zones above it: aldehydes and ketones 185 to 220, esters and acids 160 to 185, C=C and rings 100 to 160, two oxygen atoms 90 to 110, one single bond to oxygen "
+        alt="A ruler from 220 to 0 ppm with six zones above it: aldehydes and ketones 185 to 220, esters, acids and amides 160 to 185, C=C, rings and C≡N 100 to 160, two oxygen atoms 90 to 110, one single bond to oxygen "
             "50 to 90, chains 0 to 50. Measured lines stand at 192.1, 169.53, 134.70, 128.92, 98.64, 94.83, 73.51 and 20.98.")
 def ruler(c):
     page(c, FULL, H)

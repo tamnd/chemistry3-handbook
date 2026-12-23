@@ -11,7 +11,7 @@ title: Answers
 :::
 
 ::: answer chk:cnm-zones
-1. 192.1: C=O of an aldehyde or ketone. 169.53: C=O of an ester or acid. 134.70: C=C or a ring. 73.51: a carbon with one single bond to oxygen, or C≡C. 20.98: a piece of a chain or a $\ce{CH3}$ on a ring.
+1. 192.1: C=O of an aldehyde or ketone. 169.53: C=O of an ester, an acid or an amide. 134.70: C=C or a ring. 73.51: a carbon with one single bond to oxygen, or C≡C. 20.98: a piece of a chain or a $\ce{CH3}$ on a ring.
 2. 169.53. The second oxygen atom moves the line to the right, not to the left.
 3. To the left.
 4. "Solvent, $\ce{CDCl3}$." They are no lines of the substance.
@@ -55,7 +55,7 @@ $D = 5$. A C=O of an ester, a ring with an oxygen atom on it, and a $\ce{CH3}$. 
 
 ::: solution exr:cnm-read-a-list
 1. $D = (16 + 2 - 8)/2 = 5$.
-2. 169.53: ester or acid. 150.67, 129.43, 125.84 and 121.57: C=C and rings, the first of them so far left that an oxygen atom may sit on it. 21.16: chain, or $\ce{CH3}$ beside a C=O or a ring.
+2. 169.53: ester or acid; an amide is out, because the formula has no nitrogen. 150.67, 129.43, 125.84 and 121.57: C=C and rings, the first of them so far left that an oxygen atom may sit on it. 21.16: chain, or $\ce{CH3}$ beside a C=O or a ring.
 3. A ring takes 4 of $D$, a C=O takes 1. That is 5. The C=O and the single bond of the ester have both oxygen atoms. The rest is one $\ce{CH3}$.
 4. The ring with one group has four kinds: one atom that carries the group, two beside it, two next to these, and one opposite. The two pairs hide the two missing atoms, and they are $\ce{CH}$.
 5. Methyl benzoate has an $\ce{OCH3}$. This carbon has a single bond to oxygen, so its line should stand between 50 and 90. The file has none there, and 21.16 cannot be it. Struck out. Phenyl ethanoate fits.
@@ -88,7 +88,7 @@ Fewer lines than kinds strike out nobody. More lines than kinds do.
 ::: solution exr:cnm-one-line-less
 1. The theorem says "at most". Nine kinds can give eight lines.
 2. Two kinds have the same shift by chance. Or a line is too low to stand out of the noise, most often that of a carbon atom without hydrogen.
-3. A stronger magnet pulls lines apart that are nearly equal. Another solvent moves lines by different amounts. A longer measurement brings out the weak one. DEPT can show that one line has two sorts of carbon in it.
+3. A stronger magnet pulls lines apart that are nearly equal. Another solvent moves lines by different amounts. A longer measurement brings out the weak one.
 4. Then the suspect is struck out. Nine kinds cannot give ten lines.
 :::
 

@@ -11,7 +11,7 @@ Three readings of a carbon file: how many lines, where they stand, and how many 
 - *Who answers.* Only $\ce{^{13}C}$, one carbon atom in a hundred. The others have no spin. Because it is so rare, two of them are hardly ever neighbours, and each kind gives one clean line.
 - *The machine in five sentences.* A strong magnet makes a small gap. A push of radio waves disturbs all nuclei of one sort. A coil hears them ring. A computer takes the sound apart. Each kind has a line at its own place.
 - *The ruler.* $\delta = 10^6(\nu - \nu_\mathrm{ref})/\nu_\mathrm{ref}$, in ppm. It is the same on each magnet. TMS stands at 0, the solvent $\ce{CDCl3}$ at 77.
-- *The zones.* Below 50 chains, 50 to 90 one oxygen, 90 to 110 two oxygens, 100 to 160 C=C and rings, 160 to 185 esters and acids, 185 to 220 aldehydes and ketones.
+- *The zones.* Below 50 chains, 50 to 90 one oxygen, 90 to 110 two oxygens, 100 to 160 C=C, rings and C≡N, 160 to 185 esters, acids and amides, 185 to 220 aldehydes and ketones.
 - *Kinds.* Atoms that a turn or a mirror brings to each other's place are one kind. There are *at most* as many lines as kinds.
 - *DEPT.* $\ce{CH}$ and $\ce{CH3}$ up, $\ce{CH2}$ down, carbon without hydrogen gone. DEPT-90 keeps only $\ce{CH}$. What the formula has more than this sum sits on O or N.
 - *Heights strike out nobody.*

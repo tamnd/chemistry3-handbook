@@ -54,20 +54,22 @@ The ruler of the carbon atoms, with one measured line or two in each zone. The z
 
 | Zone, ppm | What sits there | A measured line |
 | --- | --- | --- |
-| 0 to 50 | $\ce{CH3}$, $\ce{CH2}$, $\ce{CH}$ and C of chains, no oxygen on them | 20.98, $\ce{CH3}$ of 1,4-dimethylbenzene |
-| 50 to 90 | a carbon with one single bond to oxygen; also C≡C | 73.51, C-OH of linalool |
+| 0 to 50 | $\ce{CH3}$, $\ce{CH2}$, $\ce{CH}$ and C of chains, no oxygen on them; also many carbons with one bond to nitrogen | 20.98, $\ce{CH3}$ of 1,4-dimethylbenzene |
+| 50 to 90 | a carbon with one single bond to oxygen; also C≡C, and some carbons with one bond to nitrogen | 73.51, C-OH of linalool |
 | 90 to 110 | a carbon with *two* single bonds to oxygen, as in sugars | 94.83 and 98.64, the two forms of glucose |
-| 100 to 160 | C=C and rings of benzene; near 160 with oxygen on them | 128.92 and 134.70, 1,4-dimethylbenzene |
-| 160 to 185 | C=O of esters and acids | 169.53, phenyl ethanoate |
+| 100 to 160 | C=C and rings of benzene; near 160 with oxygen on them; also C≡N, near 118 | 128.92 and 134.70, 1,4-dimethylbenzene |
+| 160 to 185 | C=O of esters, acids and amides | 169.53, phenyl ethanoate |
 | 185 to 220 | C=O of aldehydes and ketones | 192.1, file 2 of the opening |
 
 The values are from the records 834, 1138 and 855 of the BMRB [@bmrb2026], from PubChem [@pubchemphenylacetate2026] and from the file. A printed table for students puts C=O of ketones at 205 to 220, of aldehydes at 190 to 200, of acids and esters at 170 to 185, rings at 125 to 150, C=C at 115 to 140 and $\ce{CH2OH}$ at 50 to 65 [@libretextscarbon2026]. It fits into our zones, and ours are wider. We made them wide because a zone should not throw out an honest suspect.
+
+Nitrogen has no zone of its own. A C≡N stands among the C=C: the one of $\ce{CH3CN}$ has its line at 116.86 [@pubchemacetonitrile2026]. The C=O of an amide stands with those of esters and acids. And a carbon with a single bond to nitrogen can stand on both sides of 50. A second table gives 10 to 70 for amines [@rosehulmannmr2011].
 
 You see one simple thing in the map. The more an atom's electrons are pulled to oxygen, the further left it stands. One single bond to oxygen moves it to 50 or 90, two to about 100, and a double bond to 160 or more. There is a second effect for C=C and rings, and it has another reason. We give none here.
 
 Read the opening once more with this map. Both files have a line at 192 or 193: a C=O of an aldehyde or a ketone. Both have four lines between 120 and 160: most likely a ring of benzene. And below 50 there are two lines each: small pieces of chain. That is a ring (4), a C=O (1), and $D = 5$ is used up. You have not even begun to count.
 
-Take care with the word "likely". A line at 130 ppm strikes out all suspects that have no C=C and no ring of this kind. It does not say "benzene".
+Take care with the word "likely". A line at 130 ppm strikes out all suspects that have no C=C and no ring of this kind. (Near 118 a C≡N could stand there too.) It does not say "benzene".
 
 ::: check chk:cnm-zones
 @fig:cnm-check-zone has five lines. Each is from another file.

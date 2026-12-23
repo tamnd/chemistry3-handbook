@@ -4,7 +4,7 @@ Chemotion Repository, Karlsruhe Institute of Technology, <https://www.chemotion-
 
 | Substance | Old name | Formula | Record | Measurement |
 | --- | --- | --- | --- | --- |
-| 4-propan-2-ylbenzaldehyde | cuminaldehyde | C10H12O | <https://doi.org/10.14272/wtwbuqjhjguzcy-uhfffaoysa-n/chmo0000595> | ¹³C, 100 MHz, CDCl3, whose line stands at 77.2 ppm |
+| 4-(propan-2-yl)benzaldehyde | cuminaldehyde | C10H12O | <https://doi.org/10.14272/wtwbuqjhjguzcy-uhfffaoysa-n/chmo0000595> | ¹³C, 100 MHz, CDCl3, whose line stands at 77.2 ppm |
 | 2,4,6-trimethylbenzaldehyde | mesitaldehyde | C10H12O | <https://doi.org/10.14272/hikrjhfhgkzkri-uhfffaoysa-n/chmo0000595> | ¹³C, 100 MHz, CDCl3, whose line stands at 77.2 ppm |
 
 ## Files

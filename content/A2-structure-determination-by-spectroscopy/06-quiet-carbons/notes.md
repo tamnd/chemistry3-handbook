@@ -24,7 +24,7 @@ The shift comes back in Chapter 7, where the electrons that make it are the subj
 
 Two free pages were a help for this chapter: the article on carbon-13 spectra in Wikipedia [@wikipediacarbonnmr2026] and the table of zones in LibreTexts [@libretextscarbon2026]. F4 has the names of the rings with two groups (@def:rin-ortho-meta-para), and F1 shows how a computer takes a sound apart (@sec:wav-read). The safety pages of two laboratories are worth a look, because they are written by people who stand beside such a magnet each day [@standrewsnmr2026; @udelnmr2026].
 
-The two files of the opening are from Chemotion, a collection of the Karlsruhe Institute of Technology, with the licence CC BY 4.0. We took the numbers of the lists on 23 December 2026 and drew them again without heights.
+The two files of the opening are from Chemotion, a collection of the Karlsruhe Institute of Technology, with the licence CC BY 4.0. We took the numbers of the lists on 23 December 2026 and drew them again without heights. The list of file 1 also says which atom has which line. That 130.6 is the pair and 130.1 the single atom was decided by the people who measured it. The two lines are only 0.5 ppm apart, and we did not test it.
 
 ## Talk about it
 

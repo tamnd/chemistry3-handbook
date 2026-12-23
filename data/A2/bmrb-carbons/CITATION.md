@@ -29,4 +29,5 @@ The records give no uncertainty for a shift. Two lists have the same line twice,
 - In record 000554 the list lies 2.68 ppm too high. In its measured curve the lines stand at 137.79, 129.91, 128.16, 126.03 and 21.35, and the three lines of CDCl3 stand at 77.0, where they belong. The list has 140.47, 132.59, 130.84, 128.71, and for the CH3 two entries, 24.039 and 24.024; the book takes their mean, 24.03. The book uses this record as a problem on a shifted ruler.
 - The same curve has two narrow spikes at 94.2 and 67.0 that fit no carbon atom of the substance. We do not know where they come from.
 - The spectrum DEPT90 of 001138 has small lines at 111.7, 42.0 and 22.8, about a fifth as high as those of the CH groups. They belong to CH2 groups, which should be quiet there. The list of the record leaves them out.
+- Record 000855 has no peak list of this kind, so `extract/lines.csv` has no line of it. Its two values in the ruler of the chapter, 94.83 and 98.64, are the shifts that the record assigns to the first carbon atom of the two forms.
 - Heights are no numbers of atoms. This is the subject of Section 6.5 of the chapter.
