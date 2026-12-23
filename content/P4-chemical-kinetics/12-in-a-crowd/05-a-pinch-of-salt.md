@@ -34,7 +34,7 @@ up to about 0.1 mol/L. This is the **kinetic salt effect**. Below 0.001 mol/L th
 
 In @fig:cro-salt-lines you see five lines from one point. Equal signs climb, opposite signs fall, and with a neutral partner the line is flat. The slope is a whole number times 1.02. *So you can read the product of the charges from a graph.* Johannes Brønsted and Niels Bjerrum gave their names to this law, and tables of rate constants still use it to take the salt out of a measurement [@buxton1988, page 521].
 
-::: figure fig:cro-salt-lines {fig=p4-12-salt-lines width=0.95}
+::: figure fig:cro-salt-lines {fig=p4-12-salt-lines width=1}
 The logarithm of $k/k_0$ against the salt in the form of @eq:cro-salt, for five products of charges. The upper axis has the ionic strength. Computed for water at 25 °C.
 :::
 
@@ -70,7 +70,7 @@ The reason is in the cloud. At 0.1 mol/L it is about 1 nm thick, and that is as 
 
 And there is a second trap. A set of points far outside the law can still lie on a straight line. @fig:cro-salt-1979 shows eight points at 0.2 to 1.05 mol/L, for two minus ions with 2 and 1 charges. The line is straight, but its slope is 1.2 and not 2. If you used it to count charges, you would find a product of +1.2. The data lab of this chapter takes these points apart (@sec:the-salt-of-1979).
 
-::: figure fig:cro-salt-1979 {fig=p4-12-salt-data-1979 width=0.95}
+::: figure fig:cro-salt-1979 {fig=p4-12-salt-data-1979 width=1}
 Points of 1979 for persulfate and iodide in water with potassium chloride at 25 °C. Solid: the best straight line through them. Dashed: a line with the slope of the plain law, 2.04, through the first point. Data: [@ahmed1979].
 :::
 
@@ -81,6 +81,6 @@ Points of 1979 for persulfate and iodide in water with potassium chloride at 25 
 4. A friend finds $\lg k$ against $\sqrt I$ as a straight line between 0.5 and 1 mol/L and says: "The law holds up to 1 mol/L." What do you answer?
 :::
 
-::: figure fig:cro-check-salt {fig=p4-12-check-salt width=0.95}
+::: figure fig:cro-check-salt {fig=p4-12-check-salt width=1}
 For check question 1. Three invented reactions between ions in water at 25 °C.
 :::

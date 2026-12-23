@@ -20,7 +20,7 @@ The distance at which the pull of two single charges is as large as $RT$. In wat
 
 @fig:cro-pull-push has the energy as a curve. At the touching distance of two ions with their water, about 0.5 nm, the pull is 3.5 kJ/mol, so it is a little more than $RT$. In water ions feel each other, but only at the last moment.
 
-::: figure fig:cro-pull-push {fig=p4-12-pull-and-push width=0.95}
+::: figure fig:cro-pull-push {fig=p4-12-pull-and-push width=1}
 The energy of two single charges against their distance, in water at 25 °C. Below, opposite signs: a slope towards each other. Above, equal signs: a hill. The shaded band is $\pm RT$. Computed from @eq:cro-coulomb.
 :::
 
@@ -46,7 +46,7 @@ Two ions in water react at a distance of 0.75 nm, with a layer of water still be
 
 @fig:cro-bars has all products from −4 to +4. The two sides are not alike. The pull gives at most a factor of four. The push goes on to divide, and at +4 only a twelfth of the limit is left.
 
-::: figure fig:cro-bars {fig=p4-12-charge-factor-bars width=0.95}
+::: figure fig:cro-bars {fig=p4-12-charge-factor-bars width=1}
 The factor $f$ for the products of charges from −4 to +4, at a distance of 0.75 nm in water at 25 °C. Without charges it is 1. Computed from @eq:cro-charge-factor.
 :::
 

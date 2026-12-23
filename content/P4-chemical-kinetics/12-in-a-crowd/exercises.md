@@ -85,7 +85,7 @@ A chloride ion takes the place of the iodide in iodomethane. A friend finds that
 A glue of two parts gets thick while it hardens. Say that the act has a constant of 10 L/(mol s) and that the glue starts with 10 Pa s, as thick as honey. With each tenth of the glue that has hardened, it gets ten times as thick (@fig:cro-problem-glue, an invented glue). At which share does the way take over from the act? What is left of the rate constant at 70 percent? Why does such a glue never get ready in the cold, and why do some makers warm it at the end? Name one reason why @eq:cro-limit is a poor law for this case.
 :::
 
-::: figure fig:cro-problem-glue {fig=p4-12-problem-glue-that-thickens width=0.95}
+::: figure fig:cro-problem-glue {fig=p4-12-problem-glue-that-thickens width=1}
 For @exr:cro-glue. The rate constant of an invented glue, as a share of its first value, against the share that has hardened.
 :::
 

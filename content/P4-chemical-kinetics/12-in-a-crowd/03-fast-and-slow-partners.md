@@ -48,7 +48,7 @@ The whole constant $k$ against $k_\mathrm{act}$ in water at 25 °C. Dashed: the 
 
 You have measured one rate constant, $2 \times 10^{9}$ L/(mol s). Is it set by the way or by the act? The number does not tell you, because it lies below the limit, and you do not know why. But the example shows a test. *Make the liquid thicker and measure again.* If the rate falls as the viscosity grows, the way sets it. If it stays the same, the act sets it (@fig:cro-thicker). Manfred Eigen named this difference in his Nobel lecture: when the chemical step is slower than the parting of the pair, the rate does not depend on the viscosity [@eigen1967, page 170].
 
-::: figure fig:cro-thicker {fig=p4-12-thicker-liquid width=0.95}
+::: figure fig:cro-thicker {fig=p4-12-thicker-liquid width=1}
 Two reactions in water that is made thicker, each as a share of its constant in water. The one that waits for the way falls with $1/\eta$. The one that waits for the act does not notice. Computed for $k_\mathrm{act}$ = $10^{11}$ and $10^{7}$ L/(mol s).
 :::
 

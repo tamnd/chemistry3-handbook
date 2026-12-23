@@ -93,7 +93,7 @@ By @eq:cro-limit a liquid that is ten times as thick has a tenth of the limit. T
 
 The viscosities are from a collection [@wikipediaviscosities2026] and for water from [@iapws2011]. The one of olive oil was measured at 29 °C, so at 25 °C the oil is a little thicker still. All these limits are computed, and nobody has to believe them to 10 percent.
 
-::: figure fig:cro-liquids {fig=p4-12-limit-against-viscosity width=0.95}
+::: figure fig:cro-liquids {fig=p4-12-limit-against-viscosity width=1}
 The limit against the viscosity at 25 °C. On both axes one step is a factor of ten, so the line falls by one step for each step to the right. Computed from @eq:cro-limit.
 :::
 
