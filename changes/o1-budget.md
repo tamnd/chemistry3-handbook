@@ -1,0 +1,1 @@
+- Changed: The page budget of O1 is counted in the draft of the whole volume: 760 pages, of which 650 are the fourteen chapters, 78 the solutions and 2 the index. The 30 pages of the front matter and the back matter are still those of the plan.

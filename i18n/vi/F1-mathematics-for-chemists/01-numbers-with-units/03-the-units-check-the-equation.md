@@ -146,7 +146,7 @@ Phương trình của khí thực, vẽ thành từng ô. Trong mỗi ngoặc, h
 
 Đơn vị còn nói được nhiều hơn. $a$ chia cho $b$ là gì? Là L bar/mol, mà lít bar là năng lượng. Vậy $a/b$ là năng lượng cho mỗi mol. Với carbon dioxide, $a = 3{,}66$ L² bar/mol² và $b = 0{,}0428$ L/mol, ta có
 $$ \frac{a}{b} = \qty{85.5}{}\,\frac{\mathrm{L\,bar}}{\mathrm{mol}} \times \frac{100\,\mathrm{J}}{1\,\mathrm{L\,bar}} = \qty{8.55}{}\,\frac{\mathrm{kJ}}{\mathrm{mol}}. $$
-Người ta đưa hằng số $a$ vào phương trình vì các phân tử hút nhau. Mà đã hút nhau thì ta chờ đợi một năng lượng cho mỗi mol. Đơn vị vừa nhắc ta hằng số ấy dùng để làm gì.
+Người ta đưa hằng số $a$ vào phương trình vì các phân tử hút nhau. Mà đã hút nhau thì phải có một năng lượng cho mỗi mol. Đơn vị vừa nhắc ta hằng số ấy dùng để làm gì.
 
 ::: check chk:the-units-check-the-equation
 1. Vẫn quãng đường 1 cm, nhưng trong nước ấm 60 °C, với $D = 4{,}772 \times 10^{-9}$ m²/s. Mất khoảng bao lâu?
