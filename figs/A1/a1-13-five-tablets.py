@@ -15,12 +15,12 @@ assert [f"{m:.1f}" for m in (*MASS, MEAN)] == ["491.7", "500.5", "497.6", "490.8
         alt="Five points: 491.7, 500.5, 497.6, 490.8 and 499.4 mg. A sixth point is the mean, 496.0, with a bar of 2.0 mg to each side. A dashed line of the label stands at 500 mg.")
 def five(c):
     page(c, FULL, H)
-    f = graph(c, (0.4, 7.6), (487, 504), (1.3, 0.95, W - 0.2, 5.5), "", "vitamin C in mg", [1, 2, 3, 4, 5, 6.4], range(488, 505, 4), ["1", "2", "3", "4", "5", "mean"])
+    f = graph(c, (0.4, 7.6), (487, 504), (1.3, 0.95, W - 0.2, 5.5), "", "vitamin C in mg", [1, 2, 3, 4, 5, 6.4], range(488, 505, 4), ["1", "2", "3", "4", "5", r"\text{mean}"])
     c.segment(f(0.4, 500), f(7.6, 500), color=WRONG, width=1.3, dash="dashed")
     c.text(f(7.5, 501.4), STRUT + "label 500", pos="left", color=WRONG)
     for k, m in enumerate(MASS, 1):
         dot(c, f(k, m), PRODUCT, 0.13)
-        c.text(f(k, m), STRUT + f"{m:.1f}", pos="below" if k == 2 or k == 5 else "above", gap=6)
+        c.text(f(k, m), STRUT + f"{m:.1f}", pos="below" if k in (2, 3, 5) else "above", gap=6)
     u = S / 5**0.5
     whisker(c, f(6.4, MEAN - u), f(6.4, MEAN + u), "ink", 2.6)
     c.text(f(6.55, MEAN), STRUT + "496.0", pos="right")

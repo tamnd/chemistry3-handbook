@@ -24,12 +24,11 @@ def cancels(c):
             c.rounded_rect(x - 0.9, y - 0.28, x + 0.9, y + 0.28, 0.08, fill=tint(colour, 0.88), color=colour, width=0.8)
             c.text((x, y), STRUT + t)
             c.arrow((x - side * 0.93, y), (r[0] + side * 1.18, 4.05 + 0.2 * (1 - k)), color=colour, width=0.8)
-    ratio = box(c, mid, 1.25, 7.6, 1.5, "", REPEATS)
+    ratio = box(c, mid, 1.25, 8.6, 1.5, "", REPEATS)
     for r in results:
         link(c, r, (r[0], 1.25, 1, 1.5), width=1.2)
     c.text((mid, 1.65), STRUT + "the ratio of A and B")
-    c.text((mid - 2.75, 0.95), STRUT + "iodine", color=IODINE)
-    cross(c, mid - 2.75, 0.95, 0.24)
-    c.text((mid - 1.9, 0.95), STRUT + "two end points, two glasses,", pos="right", size="footnotesize")
-    c.text((mid - 1.9, 0.68 - 0.1), STRUT + "two scatters", pos="right", size="footnotesize")
+    c.text((mid - 3.4, 0.95), STRUT + "iodine", color=IODINE)
+    cross(c, mid - 3.4, 0.95, 0.24)
+    c.text((mid - 2.6, 0.95), STRUT + "two end points, two glasses, two scatters", pos="right", size="footnotesize")
     assert ratio

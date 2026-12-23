@@ -14,7 +14,7 @@ assert [f"{r[3]:.1f}" for r in ROWS] == ["10.0", "8.9"]
         alt="Two bars on an axis of differences in milligrams, with a dashed line at zero. A and B: 9 plus or minus 10, the bar holds zero. A and C: 12 plus or minus 9, the bar ends before zero.")
 def differences(c):
     page(c, FULL, H)
-    f = graph(c, (-4, 24), (0, 3), (2.3, 1.15, W - 0.4, 3.75), "difference in mg", "", range(-4, 25, 4), [1, 2], None, ["A and C", "A and B"])
+    f = graph(c, (-4, 24), (0, 3), (2.3, 1.15, W - 0.4, 3.75), "difference in mg", "", range(-4, 25, 4), [1, 2], None, [r"\text{A and C}", r"\text{A and B}"])
     c.segment(f(0, 0), f(0, 3), color="ink", width=1.4, dash="dashed")
     c.text(f(0, 3), STRUT + "the same", pos="above")
     for y, _, m, u, colour in ROWS:

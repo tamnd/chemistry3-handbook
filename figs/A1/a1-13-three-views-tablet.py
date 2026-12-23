@@ -31,7 +31,7 @@ def views(c):
         iodine(c, 7.95, y, 0.24, 0.6)
     c.text((7.95, 5.4), STRUT + "iodine", size=SMALL, color="mutedtext")
     c.text((7.75, 1.25), STRUT + "vitamin C", size=SMALL, color="mutedtext", pos="left")
-    x, ys = (9.0 + W - 0.1) / 2, (5.6, 4.25, 2.9, 1.55)
+    x, ys = 10.85, (5.6, 4.25, 2.9, 1.55)
     for k, ((f, words), y) in enumerate(zip(CHAIN, ys, strict=True)):
         c.text((x - 0.15, y), ce(f), pos="left")
         c.text((x + 0.05, y), STRUT + words.replace("%", r"\%"), pos="right", size=SMALL)

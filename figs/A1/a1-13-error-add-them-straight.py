@@ -6,7 +6,7 @@ from _a1_13 import RIGHT, SOURCES, STRUT, WRONG, page
 from chb.figlib import FULL, figure
 
 H, K = 2.05, 4.1
-TURN = {"iodine": 100, "end point": 20, "glass": -60, "repeats": 140}
+TURN = {"iodine": 80, "end point": -5, "glass": 70, "repeats": 140}
 
 
 @figure("a1-13-error-add-them-straight", size=(FULL, H), aspect="auto", kind="drawing",

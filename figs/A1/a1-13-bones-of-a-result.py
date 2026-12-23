@@ -13,7 +13,7 @@ def bones(c):
     page(c, FULL, H)
     y = 3.75
     spine(c, 0.3, 10.6, y, ("vitamin C", "in a tablet"))
-    bone(c, 5.0, y, "iodine", IODINE, ("the salt", "scatter of the runs", "glass of the comparison", "the time"), high=2.75, arm=3.05)
+    bone(c, 5.0, y, "iodine", IODINE, ("the salt", "scatter of the runs", "glass of the comparison", "the time"), high=2.75, arm=3.35)
     bone(c, 10.0, y, "end point", END, ("the liquid is cloudy", "the eye of the person"), high=2.75, arm=3.05)
-    bone(c, 5.0, y, "glass", GLASS, ("the flask", "the pipette", "the marks of the burette"), up=False, high=2.75, arm=3.05)
+    bone(c, 5.0, y, "glass", GLASS, ("the flask", "the pipette", "the marks of the burette"), up=False, high=2.75, arm=3.35)
     bone(c, 10.0, y, "repeats", REPEATS, ("the tablets", "the last drop", "the scale"), up=False, high=2.75, arm=3.05)

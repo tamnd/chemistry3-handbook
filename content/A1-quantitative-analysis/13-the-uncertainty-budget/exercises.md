@@ -177,13 +177,13 @@ For @exr:ubg-blood-test. How much a person changes from day to day, and how much
 :::
 
 ::: exercise exr:ubg-squared {level=3 kind=derivation views=true}
-A salt falls apart into two ions of equal amount. In its saturated solution each ion has the concentration $c$, and the constant of the salt is $K_\mathrm{s} = c^2$. The concentration is known to 2 percent.
+A salt falls apart into two ions of equal amount. In its saturated solution each ion has the concentration $c$, and the constant of the salt is $K_\mathrm{sp} = c^2$. The concentration is known to 2 percent.
 
 (a) *Draw* a square with the side $c$, and beside it one with the side $c(1 + \delta)$. Which parts are new? How large are they for $\delta = 0.02$?
 
-(b) *Derive* the relative uncertainty of $K_\mathrm{s}$. A friend says: "Two factors with 2 percent each, so $\sqrt{2^2 + 2^2} = 2.8$ percent." Where is the fault?
+(b) *Derive* the relative uncertainty of $K_\mathrm{sp}$. A friend says: "Two factors with 2 percent each, so $\sqrt{2^2 + 2^2} = 2.8$ percent." Where is the fault?
 
-(c) *Turn it round.* A table has $K_\mathrm{s}$ with 10 percent. How well do you know $c$?
+(c) *Turn it round.* A table has $K_\mathrm{sp}$ with 10 percent. How well do you know $c$?
 
 (d) *Say it in words*, without a formula: when do two factors add their errors straight?
 :::

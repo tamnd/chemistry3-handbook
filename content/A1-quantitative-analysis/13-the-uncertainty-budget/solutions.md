@@ -250,7 +250,7 @@ The two factors are the same number. Do they know of each other?
 
 (b) $c^2(1 + \delta)^2 = c^2(1 + 2\delta + \delta^2)$. The corner is so small that it may go, and the relative change is $2\delta$. This holds for each value that the error may take, so the width doubles too: $2 \times 2 = 4$ percent. The friend's sum is for two factors with two independent errors. Here one and the same error comes in twice, always with the same sign.
 
-(c) $c = \sqrt{K_\mathrm{s}}$, and the rule goes backwards: half of 10 percent, so 5 percent.
+(c) $c = \sqrt{K_\mathrm{sp}}$, and the rule goes backwards: half of 10 percent, so 5 percent.
 
 (d) When one cause moves both, in the same direction and by the same part. Then no dice are thrown the second time.
 :::

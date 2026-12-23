@@ -16,7 +16,7 @@ assert [f"{x:.5f}" for x in (*CONC, MEAN)] == ["0.20010", "0.19992", "0.20027", 
 def runs(c):
     page(c, FULL, H)
     f = graph(c, (0.1996, 0.2006), (0, 4), (1.7, 1.2, W - 0.4, 4.6), "concentration of the thiosulfate, in mol/L", "", [0.1996, 0.1998, 0.2000, 0.2002, 0.2004, 0.2006], [1, 2, 3],
-              ["0.1996", "0.1998", "0.2000", "0.2002", "0.2004", "0.2006"], ["run 3", "run 2", "run 1"], grid=False)
+              ["0.1996", "0.1998", "0.2000", "0.2002", "0.2004", "0.2006"], [r"\text{run 3}", r"\text{run 2}", r"\text{run 1}"], grid=False)
     c.polygon([f(MEAN - S, 0), f(MEAN + S, 0), f(MEAN + S, 4), f(MEAN - S, 4)], fill=tint("#6B7280", 0.8), color=None, layer=0)
     c.segment(f(MEAN, 0), f(MEAN, 4), color="ink", width=1.6)
     c.text(f(MEAN, 4), STRUT + "mean 0.20010", pos="above")

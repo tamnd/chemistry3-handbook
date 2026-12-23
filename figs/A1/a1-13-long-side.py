@@ -24,7 +24,7 @@ def sides(c):
             c.right_angle(a, o, b)
         c.segment(a, b, color=colour, width=3.0)
         m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
-        c.text(m, STRUT + f"{name} {u:.2f}", pos=("below", "right", "above", "left")[k], color=colour, gap=5)
+        c.text(m, STRUT + f"{name} {u:.2f}", pos=("below", "right", "right", "right")[k], color=colour, gap=5)
         if k:
             c.segment(o, b, color="ink" if k == 3 else "muted", width=2.0 if k == 3 else 0.9, dash="solid" if k == 3 else "dashed")
         ways.append(math.hypot(*q))

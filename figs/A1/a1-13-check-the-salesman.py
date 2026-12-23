@@ -3,7 +3,7 @@
 from _a1_13 import END, GLASS, IODINE, REPEATS, STRUT, W, bar, page, square
 from chb.figlib import FULL, figure
 
-H, K = 2.0, 1.1
+H, K = 2.0, 0.9
 ALL = (("the bags of soil", 3.0, IODINE), ("the thinning", 0.5, GLASS), ("the line", 1.0, END), ("the repeats", 1.0, REPEATS))
 
 
