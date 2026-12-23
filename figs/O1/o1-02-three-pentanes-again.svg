@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="152.72pt" viewBox="0 0 386.72 152.72">
 <!-- figure o1-02-three-pentanes-again from figs/O1/o1-02-three-pentanes-again.py, function three_pentanes; fig:drw-pentanes -->
-<metadata id="m3-figure">{"name": "o1-02-three-pentanes-again", "source": "figs/O1/o1-02-three-pentanes-again.py", "function": "three_pentanes", "labels": ["fig:drw-pentanes"], "sha256": "45dd753d530cc07a28f62766afa8e66db54406128838b87fe09006fe1f490515", "kind": "graph", "alt": "Skeletons of pentane, 2-methylbutane and 2,2-dimethylpropane, one under the other, and bars of their boiling points: 36.1, 27.9 and 9.5 degrees Celsius. The rounder the molecule, the shorter the bar."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-three-pentanes-again", "source": "figs/O1/o1-02-three-pentanes-again.py", "function": "three_pentanes", "labels": ["fig:drw-pentanes"], "sha256": "76d406802c49eb24b6bc24458e73f1209b7784a89e54928f716e5485957cbcb5", "kind": "graph", "alt": "Skeletons of pentane, 2-methylbutane and 2,2-dimethylpropane, one under the other, and bars of their boiling points: 36.1, 27.9 and 9.5 degrees Celsius. The rounder the molecule, the shorter the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

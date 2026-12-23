@@ -1,0 +1,24 @@
+id: chlorocyclopropane
+name: chlorocyclopropane
+formula: C3H5Cl
+charge: 0
+smiles: "C1CC1Cl"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.683, -0.5]
+    - [0.683, 0.5]
+    - [-0.183, 0]
+    - [-1.183, 0]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [-0.953, 0.752, 0.151]
+    - [-0.953, -0.752, 0.151]
+    - [0.161, 0, -0.514]
+    - [1.745, 0, 0.212]
+    - [-0.75, 1.259, 1.087]
+    - [-1.667, 1.261, -0.485]
+    - [-0.75, -1.259, 1.087]
+    - [-1.667, -1.261, -0.485]
+    - [0.222, 0, -1.594]
