@@ -64,7 +64,7 @@ The two tallest bars of tellurium stand to the right of iodine. These heavy isot
 
 ::: example ex:mos-tellurium (Why tellurium is so heavy)
 Of 100 atoms of tellurium, 66 are tellurium-128 or tellurium-130. Their mean mass is about 129. The other 34 have a mean mass of about 125. What is the mean of all of them?
-$$ 0.66 \times 129 + 0.34 \times 125 = 127.6. $$
+$$ \qty{0.66}{} \times 129 + \qty{0.34}{} \times 125 = \qty{127.6}{}. $$
 All the atoms of iodine in nature are iodine-127. So the mean of iodine is 126.9, and tellurium comes out heavier. Yet each atom of tellurium has 52 protons, and each atom of iodine has 53.
 :::
 
