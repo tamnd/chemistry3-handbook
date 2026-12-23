@@ -1,0 +1,16 @@
+key: briggs1925
+type: article
+authors: [George Edward Briggs, John Burdon Sanderson Haldane]
+title: A Note on the Kinetics of Enzyme Action
+journal: Biochemical Journal
+volume: 19
+number: 2
+year: 1925
+pages: 338-339
+doi: 10.1042/bj0190338
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1259181/
+accessed: 2026-12-23
+open: true
+note: "The law of an enzyme from the balance of the pair, without the balance of 1913 and without the one-way step of 1914. Both pages read in the scan."
+uses:
+  P4/11: "The derivation, the condition for it, and what the papers of 1913 and 1914 assumed."

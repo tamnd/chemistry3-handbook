@@ -3,7 +3,7 @@
 # figs/F1/f1-05-height-and-area.py.
 inputs:
   - key: width
-    label: {en: "Width σ of peak B (s)", vi: "Độ rộng σ của đỉnh B (s)"}
+    label: {en: "Width σ of peak B (s)", vi: "Bề rộng σ của đỉnh B (s)"}
     min: 1
     max: 8
     step: 0.5
@@ -24,13 +24,13 @@ readout:
 say:
   less:
     en: "B is too narrow. It is half as high as A and less than twice as wide, so its area is smaller."
-    vi: "B còn hẹp quá. Nó cao bằng nửa A và rộng chưa tới hai lần A, nên diện tích của nó nhỏ hơn."
+    vi: "B còn hẹp quá. Đỉnh này cao bằng nửa A và rộng chưa tới hai lần A, nên có diện tích nhỏ hơn."
   same:
     en: "Half as high and twice as wide: the two areas are the same."
-    vi: "Cao bằng nửa và rộng gấp đôi: hai diện tích bằng nhau."
+    vi: "Cao bằng một nửa và rộng gấp đôi: hai diện tích bằng nhau."
   more:
     en: "B is half as high as A but more than twice as wide, so its area is larger."
-    vi: "B cao bằng nửa A nhưng rộng hơn hai lần A, nên diện tích của nó lớn hơn."
+    vi: "B cao bằng nửa A nhưng rộng hơn hai lần A, nên có diện tích lớn hơn."
 # By hand: the square root of 2 pi is 2.50663, times 100 mV times 2 s is 501.33 mV s.
 checks:
   - in: {width: 1}

@@ -1,0 +1,16 @@
+key: hudson1907
+type: article
+authors: [C. S. Hudson]
+title: The Catalysis by Acids and Bases of the Mutarotation of Glucose
+journal: Journal of the American Chemical Society
+volume: 29
+number: 11
+year: 1907
+pages: 1571-1576
+doi: 10.1021/ja01965a004
+url: https://zenodo.org/records/1428870
+accessed: 2026-12-23
+open: true
+note: "Table 2 has the rate in water, in hydrochloric acid and in weak bases. Read in the scan at Zenodo."
+uses:
+  P4/11: "Thirteen rates of glucose in water, acid and weak base, the law with three ways, and the bottom of the valley."

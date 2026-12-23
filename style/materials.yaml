@@ -629,14 +629,14 @@ thermometer:
 # The light kit: high and up
 
 led:
-  name: {en: "LED, white of 3 V or red of 2 V", vi: "đèn LED, loại trắng 3 V hoặc loại đỏ 2 V"}
-  words: {en: ["LED", "LEDs", "white LED", "red LED"], vi: ["đèn LED", "LED", "đèn LED đỏ"]}
+  name: {en: "small indicator LED, white, blue or green of 3 V or red of 2 V", vi: "đèn LED chỉ thị nhỏ, loại trắng, xanh lam hoặc xanh lục 3 V, hoặc loại đỏ 2 V"}
+  words: {en: ["LED", "LEDs", "white LED", "red LED", "green LED", "blue LED"], vi: ["đèn LED", "LED", "đèn LED đỏ", "đèn LED xanh lục", "đèn LED xanh lam"]}
   kit: light
   limits:
     high: {amount: 5 pieces}
   buy: {en: "a shop for electronic parts", vi: "cửa hàng linh kiện điện tử"}
   disposal: {en: "the collection of old electric things", vi: "điểm thu gom đồ điện tử cũ"}
-  note: "Nobody looks into the light from near. A red LED always has a resistor of 100 ohm or more in its circuit, because without it nothing limits the current. A small part: keep it away from small children."
+  note: "Only the ordinary small indicator lamp of low power, as in the front of a radio. Never an ultraviolet LED, never an LED of high power or one out of a lamp or a torch, and never a laser diode, because their light can harm the eye. Nobody looks into the light from near, and the blue one shines on white paper. A red, a green or a blue LED always has a resistor of 100 ohm or more in its circuit, because without it nothing limits the current. The source is at most two 1.5 V cells in a row, or the weak cups with zinc and copper that a lab builds itself, and never a 9 V battery, a button cell, a charger or a socket. A small part that a child can choke on: no child under six years is in the room, and the LEDs are counted before and after the lab."
 diffraction-film:
   name: {en: "diffraction grating film", vi: "phim cách tử nhiễu xạ"}
   words: {en: ["diffraction grating", "diffraction grating film"], vi: ["cách tử nhiễu xạ", "phim cách tử"]}

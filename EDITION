@@ -3,9 +3,11 @@
 
 # The formal source: the commit of chemistry3-lean that lean/book.json comes from.
 # lean/book.json is the asset book.json of the release lean_tag of chemistry3-lean.
+# The tag v0.3.7 stands on the last commit of pull request #25 of chemistry3-lean. This commit is not in the history of main.
+# Its squash commit on main, dac7927e03aa9cecb4f0be1af70f38f29ef5db0d, has exactly the same files. The full scripts/ci.sh ran on 0df2326.
 lean_repo: tamnd/chemistry3-lean
-lean_commit: 5685b29b93194c7ac6890a84196d9d76bc9e03d4   # main of chemistry3-lean at the tag below
-lean_tag: v0.3.6                 # the tag of chemistry3-lean at that commit
+lean_commit: 0df23266f6ca6791d3db41bdf6a20bae64d46a20   # the tag below; see the note above
+lean_tag: v0.3.7                 # the tag of chemistry3-lean at that commit
 mathlib_tag: v4.36.0             # commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842 in the lake-manifest of chemistry3-lean
 physlib_commit: 7d983883c51c3b2519026b9fff4a1d9d6bc44ad2   # Physlib tag v4.36.0, from the lake-manifest of chemistry3-lean
 lean_toolchain: leanprover/lean4:v4.36.0
@@ -20,5 +22,5 @@ physics3_commit: ea406a8ccd5b5e726e0b974725e492da66cb64e7
 
 # The tooling. chb warns when its version differs from agent_version.
 agent_repo: tamnd/chemistry3-agent
-agent_version: v0.1.14           # a release tag of chemistry3-agent
+agent_version: v0.1.15           # a release tag of chemistry3-agent
 python: "3.14"                   # the Python of the figure environment, from chemistry3-agent
