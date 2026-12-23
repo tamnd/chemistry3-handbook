@@ -104,7 +104,7 @@ $$ S_{ab} = \int\phi_a\phi_b\,\mathrm{d}\tau, $$ {#eq:gue-overlap}
 the **overlap integral** or short the overlap. For normalized functions it lies between −1 and 1. One means that the two are the same function. Zero means that they have nothing in common. @fig:gue-overlap shows two functions that move apart.
 
 ::: figure fig:gue-overlap {fig=q1-07-overlap-as-an-area width=1}
-Two equal bells at three distances. The filled area is the product of the two functions, and its size is the overlap. The overlap falls to zero as they move apart, but it is never quite gone.
+Two equal bells at three distances. The filled area is the product of the two functions, and its size is the overlap. The overlap falls to zero as they move apart, but it is never gone completely.
 :::
 
 What does the overlap change? Only the bottom of the fraction. The area under $\phi^2$ is no longer $c_1^2 + c_2^2$. The mixed terms stay:

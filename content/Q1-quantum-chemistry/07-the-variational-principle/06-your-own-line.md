@@ -2,7 +2,7 @@
 title: Your own line
 ---
 
-**A lab on paper.** You need this page, squared paper, a pencil and a calculator, and about half an hour. No person has done the lab yet. The numbers under "Compare" were computed.
+*A lab on paper.* You need this page, squared paper, a pencil and a calculator, and about half an hour. No person has done the lab yet. The numbers under "Compare" were computed.
 
 At the start of the chapter you drew a curve. Now you find out what it is worth. You will not need an integral. Eleven heights and one sum do the work.
 
@@ -12,15 +12,15 @@ How near to the lowest level does a curve come that a person draws by feeling? A
 
 ::: lab lab:gue-your-own-line (Your own line) {kind=activity materials=none}
 
-1. **Draw.** The box is 10 squares wide. Draw any curve from the left wall to the right wall. It is zero at both walls and has no jumps. You may use @fig:gue-lab-grid.
-2. **Read.** Write down the height $y$ at each of the 11 lines, from line 0 to line 10. The first and the last height are 0. Any unit will do.
-3. **Steps.** Write the difference $d$ from each height to the next. There are 10 steps. Test them: with their signs they add up to zero.
-4. **Two sums.** Add the squares of the ten steps, $\sum d^2$. Add the squares of the heights, $\sum y^2$.
-5. **The quick energy.** In units of the lowest level it is
+1. *Draw.* The box is 10 squares wide. Draw any curve from the left wall to the right wall. It is zero at both walls and has no jumps. You may use @fig:gue-lab-grid.
+2. *Read.* Write down the height $y$ at each of the 11 lines, from line 0 to line 10. The first and the last height are 0. Any unit will do.
+3. *Steps.* Write the difference $d$ from each height to the next. There are 10 steps. Test them: with their signs they add up to zero.
+4. *Two sums.* Add the squares of the ten steps, $\sum d^2$. Add the squares of the heights, $\sum y^2$.
+5. *The quick energy.* In units of the lowest level it is
 $$ \frac{E}{E_1} \approx \frac{100\,\sum d^2}{\pi^2\,\sum y^2}. $$ {#eq:gue-lab-quick}
-6. **The strict energy.** Join your points by straight pieces. For *this* curve the energy has no error at all, if you take
+6. *The strict energy.* Join your points by straight pieces. For *this* curve the energy has no error at all, if you take
 $$ \frac{E}{E_1} = \frac{100\,\sum d^2}{\pi^2\left(\sum y^2 - \tfrac16\sum d^2\right)}. $$ {#eq:gue-lab-strict}
-7. **Try to win.** Change one or two heights and compute again. If you are a class, write all results on one line on the board. Who comes nearest to 1?
+7. *Try to win.* Change one or two heights and compute again. If you are a class, write all results on one line on the board. Who comes nearest to 1?
 
 :::
 
@@ -57,6 +57,6 @@ The area under the square of the height is the difficult one. The quick formula 
 
 ## Change one thing
 
-- **A recipe that needs no eye.** Replace each inner height by a quarter of its left neighbour, a half of itself and a quarter of its right neighbour. For the curve of the figure the strict energy goes 1.142, 1.082, 1.059, 1.043. Do three rounds with yours. Why can the energy only fall? (Quick waves average away faster than slow ones, so their shares shrink.)
-- **Another state.** Draw a curve that changes its sign in the middle, with the right half as the exact opposite of the left one. What is the lowest value that you can reach now? (Four, by @sec:gue-higher-levels.)
-- **The step.** Raise the floor of the right half by $2E_1$, as in @sec:gue-mixture. Add twice the share of $\sum y^2$ that lies on the right, and count the middle line half. Which way must you shift your curve?
+- *A recipe that needs no eye.* Replace each inner height by a quarter of its left neighbour, a half of itself and a quarter of its right neighbour. For the curve of the figure the strict energy goes 1.142, 1.082, 1.059, 1.043. Do three rounds with yours. Why can the energy only fall? (Quick waves average away faster than slow ones, so their shares shrink.)
+- *Another state.* Draw a curve that changes its sign in the middle, with the right half as the exact opposite of the left one. What is the lowest value that you can reach now? (Four, by @sec:gue-higher-levels.)
+- *The step.* Raise the floor of the right half by $2E_1$, as in @sec:gue-mixture. Add twice the share of $\sum y^2$ that lies on the right, and count the middle line half. Which way must you shift your curve?
