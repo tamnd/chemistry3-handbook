@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Phần lớn hình vẽ về một dung dịch muối cho thấy một ion với nước ở chung quanh. Đó là một hình tốt cho bước đầu. Nhưng hãy đặt ngón tay lên một ion sodium trong muối ăn 0,1 mol/L và nhìn ra xa hơn lớp nước. Các ion ở đó đứng cách nhau khoảng hai nanomét, bằng bảy phân tử nước xếp hàng. Và quanh ngón tay bạn, số ion dương không bằng số ion âm.
+Phần lớn hình vẽ về một dung dịch muối cho thấy một ion với nước ở chung quanh. Đó là một hình tốt cho bước đầu. Nhưng hãy đặt ngón tay lên một ion sodium trong muối ăn 0,1 mol/L và nhìn ra xa hơn lớp nước. Các ion ở đó đứng cách nhau khoảng hai nanômét, bằng bảy phân tử nước xếp hàng. Và quanh ngón tay bạn, số ion dương không bằng số ion âm.
 
 ## Một trung bình chứ không phải một lớp vỏ {#sec:act-cloud}
 

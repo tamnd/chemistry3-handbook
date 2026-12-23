@@ -162,7 +162,7 @@ Hãy viết các điện tích bình phương của cả hai dạng theo $n$. $n
 :::
 
 ::: hint exr:act-how-many-in-the-cloud
-0,1 mol/L muối ăn là $0{,}1 \times 6{,}02 \times 10^{23}$ ion mỗi loại trong $10^{24}$ nanomét khối.
+0,1 mol/L muối ăn là $0{,}1 \times 6{,}02 \times 10^{23}$ ion mỗi loại trong $10^{24}$ nanômét khối.
 :::
 
 ::: answer exr:act-how-many-in-the-cloud
@@ -170,11 +170,11 @@ Hãy viết các điện tích bình phương của cả hai dạng theo $n$. $n
 :::
 
 ::: solution exr:act-how-many-in-the-cloud
-1. $2 \times 0{,}0602 = 0{,}120$ ion trong mỗi nanomét khối.
+1. $2 \times 0{,}0602 = 0{,}120$ ion trong mỗi nanômét khối.
 2. Hình cầu có $\tfrac{4}{3}\pi \times 0{,}96^3 = 3{,}7$ nm³, nên có 0,45 ion.
 3. Với $x = 3$, tỉ phần là $1 - 4e^{-3} = 0{,}80$. Hình cầu lớn gấp 27 lần và chứa 12 ion, khoảng 6 ion mỗi loại, với một phần dư 0,8 của điện tích trái dấu.
 4. Đám mây không được làm từ vài ion thuộc về ion ở giữa. Nó là một hiệu nhỏ giữa hai đám đông, mỗi bên khoảng sáu ion, và mỗi ion trong mười hai ion ấy cùng lúc cũng là tâm của đám mây riêng của nó.
-5. Bề dày lớn gấp mười lần, nên hình cầu có thể tích gấp 1000 lần, với số ion trong mỗi nanomét khối ít hơn 100 lần: 4,5 ion trong một bề dày, 120 ion trong ba bề dày. Trong một dung dịch loãng, nhiều ion góp vào mỗi đám mây, và mỗi ion chỉ góp một chút. Vì thế mà một lí thuyết chỉ tính các trung bình lại đúng nhất ở đó.
+5. Bề dày lớn gấp mười lần, nên hình cầu có thể tích gấp 1000 lần, với số ion trong mỗi nanômét khối ít hơn 100 lần: 4,5 ion trong một bề dày, 120 ion trong ba bề dày. Trong một dung dịch loãng, nhiều ion góp vào mỗi đám mây, và mỗi ion chỉ góp một chút. Vì thế mà một lí thuyết chỉ tính các trung bình lại đúng nhất ở đó.
 :::
 
 ::: hint exr:act-where-it-turns

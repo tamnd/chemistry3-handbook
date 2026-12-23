@@ -112,7 +112,7 @@ Citric acid mất ba proton. Hãy đánh số các bước $n = 1, 2, 3$. Dạng
 ::: exercise exr:act-how-many-in-the-cloud {level=3 kind=estimation}
 Bao nhiêu ion làm nên đám mây của một ion trong muối ăn 0,1 mol/L?
 
-1. Trong một nanomét khối có bao nhiêu ion, tính cả hai loại?
+1. Trong một nanômét khối có bao nhiêu ion, tính cả hai loại?
 2. Có bao nhiêu ion trong một hình cầu có bán kính bằng bề dày, 0,96 nm?
 3. Lí thuyết đơn giản nói rằng tỉ phần $1 - (1+x)e^{-x}$ của phần dư nằm trong khoảng $x$ lần bề dày. Để được 80 phần trăm thì $x$ phải lớn bao nhiêu? Trong hình cầu ấy có bao nhiêu ion?
 4. Vậy câu "mỗi ion được bao quanh bởi đám mây gồm vài ion chloride của nó" sai ở đâu?
