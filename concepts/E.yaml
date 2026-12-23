@@ -216,3 +216,279 @@
     en: [risks]
   home: E2/14-risk-and-decision
   prerequisites: [hazard]
+- id: box-model
+  term:
+    en: box model
+    vi: mô hình hộp
+  forms:
+    en: [box models]
+  home: E2/01-where-does-it-go
+  prerequisites: [conservation-of-mass]
+- id: residence-time
+  term:
+    en: residence time
+    vi: thời gian lưu
+  forms:
+    en: [residence times]
+  home: E2/01-where-does-it-go
+  prerequisites: [box-model, half-life]
+- id: mixing-ratio
+  term:
+    en: share of molecules in air
+    vi: tỉ lệ mol trong không khí
+  forms:
+    en: [shares of molecules in air, mixing ratio, mixing ratios]
+  home: E2/01-where-does-it-go
+  prerequisites: [mixture, molecule]
+- id: octanol-water-ratio
+  term:
+    en: octanol-water ratio
+    vi: hệ số phân bố octanol-nước
+  forms:
+    en: [octanol-water ratios]
+  home: E2/02-will-it-move-will-it-last
+  prerequisites: [partition-coefficient]
+- id: sorption
+  term:
+    en: sorption
+    vi: sự hấp thu và hấp phụ
+  home: E2/02-will-it-move-will-it-last
+  prerequisites: [partition-coefficient]
+- id: persistence
+  term:
+    en: persistence
+    vi: độ bền vững trong môi trường
+  home: E2/02-will-it-move-will-it-last
+  prerequisites: [half-life]
+- id: scale-height
+  term:
+    en: scale height
+    vi: độ cao đặc trưng
+  forms:
+    en: [scale heights]
+  home: E2/03-the-air-we-have
+  prerequisites: [gas-pressure]
+- id: troposphere
+  term:
+    en: troposphere
+    vi: tầng đối lưu
+  home: E2/03-the-air-we-have
+  prerequisites: [gas-pressure]
+- id: stratosphere
+  term:
+    en: stratosphere
+    vi: tầng bình lưu
+  home: E2/03-the-air-we-have
+  prerequisites: [troposphere]
+- id: dobson-unit
+  term:
+    en: Dobson unit
+    vi: đơn vị Dobson
+  forms:
+    en: [Dobson units]
+  home: E2/04-the-ozone-layer
+  prerequisites: [ozone-layer]
+- id: chapman-cycle
+  term:
+    en: "Chapman's reactions"
+    vi: chu trình Chapman
+  forms:
+    en: [reactions of Chapman]
+  home: E2/04-the-ozone-layer
+  prerequisites: [ozone-layer, rate-of-reaction]
+- id: catalytic-ozone-loss
+  term:
+    en: catalytic loss of ozone
+    vi: sự phân huỷ ozone có xúc tác
+  forms:
+    en: [catalytic ozone loss]
+  home: E2/04-the-ozone-layer
+  prerequisites: [ozone-layer, catalyst]
+- id: ozone-hole
+  term:
+    en: ozone hole
+    vi: lỗ thủng tầng ozone
+  forms:
+    en: [ozone holes, hole in the ozone layer]
+  home: E2/04-the-ozone-layer
+  prerequisites: [ozone-layer, catalytic-ozone-loss, dobson-unit]
+- id: smog
+  term:
+    en: smog
+    vi: khói mù
+  home: E2/05-smog
+  prerequisites: [mixing-ratio]
+- id: temperature-inversion
+  term:
+    en: temperature inversion
+    vi: nghịch nhiệt
+  forms:
+    en: [temperature inversions]
+  home: E2/05-smog
+  prerequisites: [troposphere]
+- id: fine-particles
+  term:
+    en: fine particles
+    vi: bụi mịn
+  forms:
+    en: [fine particle, fine dust]
+  home: E2/05-smog
+  prerequisites: [mixture]
+- id: radiative-forcing
+  term:
+    en: radiative forcing
+    vi: cưỡng bức bức xạ
+  forms:
+    en: [radiative forcings]
+  home: E2/06-greenhouse-gases
+  prerequisites: [greenhouse-effect]
+- id: carbon-budget
+  term:
+    en: carbon budget
+    vi: ngân sách carbon
+  forms:
+    en: [carbon budgets]
+  home: E2/06-greenhouse-gases
+  prerequisites: [box-model]
+- id: climate-sensitivity
+  term:
+    en: climate sensitivity
+    vi: độ nhạy khí hậu
+  home: E2/06-greenhouse-gases
+  prerequisites: [radiative-forcing]
+- id: weathering
+  term:
+    en: weathering
+    vi: phong hoá
+  home: E2/07-natural-water
+  prerequisites: [acid, ion]
+- id: charge-balance
+  term:
+    en: charge balance of a water
+    vi: cân bằng điện tích của nước
+  forms:
+    en: [charge balance]
+  home: E2/07-natural-water
+  prerequisites: [ion]
+- id: acid-rain
+  term:
+    en: acid rain
+    vi: mưa acid
+  home: E2/07-natural-water
+  prerequisites: [ph]
+- id: oxygen-demand
+  term:
+    en: oxygen demand
+    vi: nhu cầu oxygen
+  forms:
+    en: [demand of oxygen]
+  home: E2/08-oxygen-nutrients-and-dead-rivers
+  prerequisites: [oxidation-number]
+- id: oxygen-sag
+  term:
+    en: oxygen sag
+    vi: đường cong suy giảm oxygen
+  forms:
+    en: [oxygen sags]
+  home: E2/08-oxygen-nutrients-and-dead-rivers
+  prerequisites: [oxygen-demand, rate-constant]
+- id: eutrophication
+  term:
+    en: eutrophication
+    vi: phú dưỡng
+  home: E2/08-oxygen-nutrients-and-dead-rivers
+  prerequisites: [oxygen-demand]
+- id: flocculation
+  term:
+    en: flocculation
+    vi: sự tạo bông
+  home: E2/09-clean-water
+  prerequisites: [ion]
+- id: disinfection-by-product
+  term:
+    en: by-product of disinfection
+    vi: sản phẩm phụ của quá trình khử trùng
+  forms:
+    en: [by-products of disinfection, disinfection by-product, disinfection by-products]
+  home: E2/09-clean-water
+  prerequisites: [chemical-reaction]
+- id: metal-speciation
+  term:
+    en: form of a metal in nature
+    vi: dạng tồn tại của kim loại trong tự nhiên
+  forms:
+    en: [forms of a metal in nature]
+  home: E2/10-metals
+  prerequisites: [oxidation-number, speciation]
+- id: methylmercury
+  term:
+    en: methylmercury
+    vi: methylmercury
+  home: E2/10-metals
+  prerequisites: [metal-speciation]
+- id: persistent-organic-pollutant
+  term:
+    en: persistent organic pollutant
+    vi: chất ô nhiễm hữu cơ khó phân huỷ
+  forms:
+    en: [persistent organic pollutants]
+  home: E2/11-pesticides-plastics-and-persistent-molecules
+  prerequisites: [persistence]
+- id: biomagnification
+  term:
+    en: biomagnification
+    vi: khuếch đại sinh học
+  home: E2/11-pesticides-plastics-and-persistent-molecules
+  prerequisites: [octanol-water-ratio, persistence]
+- id: pfas
+  term:
+    en: PFAS
+    vi: PFAS
+  home: E2/11-pesticides-plastics-and-persistent-molecules
+  prerequisites: [persistence]
+- id: microplastic
+  term:
+    en: microplastic
+    vi: vi nhựa
+  forms:
+    en: [microplastics]
+  home: E2/11-pesticides-plastics-and-persistent-molecules
+  prerequisites: [polymer]
+- id: plume
+  term:
+    en: plume
+    vi: vệt ô nhiễm
+  forms:
+    en: [plumes]
+  home: E2/12-waste-and-repair
+  prerequisites: [mixture]
+- id: retardation-factor
+  term:
+    en: retardation factor
+    vi: hệ số trễ
+  forms:
+    en: [retardation factors]
+  home: E2/12-waste-and-repair
+  prerequisites: [plume, sorption]
+- id: reactive-barrier
+  term:
+    en: reactive wall
+    vi: tường phản ứng thấm
+  forms:
+    en: [reactive walls, permeable reactive barrier]
+  home: E2/12-waste-and-repair
+  prerequisites: [plume, oxidation-number]
+- id: censored-data
+  term:
+    en: values below the limit
+    vi: dữ liệu dưới giới hạn phát hiện
+  forms:
+    en: [value below the limit, censored data]
+  home: E2/13-measuring-a-trace
+  prerequisites: [detection-limit]
+- id: precautionary-principle
+  term:
+    en: precautionary principle
+    vi: nguyên tắc phòng ngừa
+  home: E2/14-risk-and-decision
+  prerequisites: [risk]
