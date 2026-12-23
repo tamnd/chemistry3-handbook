@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure a1-12-volt-in-the-middle from figs/A1/a1-12-volt-in-the-middle.py, function stations; fig:elc-stations -->
-<metadata id="m3-figure">{"name": "a1-12-volt-in-the-middle", "source": "figs/A1/a1-12-volt-in-the-middle.py", "function": "stations", "labels": ["fig:elc-stations"], "sha256": "3878b0c797da875e4635cab593fb45529913fc2c821717f55d640f8046ff47fd", "kind": "map", "alt": "Four boxes with arrows. An ion in the sample with the activity 0.0039. A voltage of 242 millivolts. A falling line that turns 242 millivolts into 2.41. A window with pH 2.41. Two bottles of buffer point to the line from below."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-volt-in-the-middle", "source": "figs/A1/a1-12-volt-in-the-middle.py", "function": "stations", "labels": ["fig:elc-stations"], "sha256": "81e068a7983bc8eb80db87dc5541eb3f39633d0334f6f00fdc91b7a04cc5bae5", "kind": "map", "alt": "Four boxes with arrows. An ion in the sample with the activity 0.0039. A voltage of 242 millivolts. A falling line that turns 242 millivolts into 2.41. A window with pH 2.41. Two bottles of buffer point to the line from below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

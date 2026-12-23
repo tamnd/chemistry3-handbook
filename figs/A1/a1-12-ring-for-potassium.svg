@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.28pt" height="169.77pt" viewBox="0 0 355.28 169.77">
 <!-- figure a1-12-ring-for-potassium from figs/A1/a1-12-ring-for-potassium.py, function ring_for; fig:elc-ring -->
-<metadata id="m3-figure">{"name": "a1-12-ring-for-potassium", "source": "figs/A1/a1-12-ring-for-potassium.py", "function": "ring_for", "labels": ["fig:elc-ring"], "sha256": "45cdc6dd1dfdf4442ad8e4f45de7c75a8f464aadfc8b84ffb505980380db0dff", "kind": "molecule-3d", "alt": "A ring of twelve carbon and six oxygen atoms as balls and sticks, from above and from the side. A large orange ball with a plus, the potassium ion, sits in the middle. From above, six dashed lines go from it to the red oxygen atoms. From the side the ring is nearly flat, and the ion lies in its plane."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-ring-for-potassium", "source": "figs/A1/a1-12-ring-for-potassium.py", "function": "ring_for", "labels": ["fig:elc-ring"], "sha256": "b463bb74e032015b0fc63e9e30e1f7f49309433fd1fda5da8eaf9eaacb22ab45", "kind": "molecule-3d", "alt": "A ring of twelve carbon and six oxygen atoms as balls and sticks, from above and from the side. A large orange ball with a plus, the potassium ion, sits in the middle. From above, six dashed lines go from it to the red oxygen atoms. From the side the ring is nearly flat, and the ion lies in its plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

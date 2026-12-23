@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.02pt" height="190.87pt" viewBox="0 0 377.02 190.87">
 <!-- figure a1-12-first-and-second-slope from figs/A1/a1-12-first-and-second-slope.py, function slopes; fig:elc-slopes -->
-<metadata id="m3-figure">{"name": "a1-12-first-and-second-slope", "source": "figs/A1/a1-12-first-and-second-slope.py", "function": "slopes", "labels": ["fig:elc-slopes"], "sha256": "32c303ae6a3fca53be607ad5c71a85c97b9021beb48e0d75cc7bec35c06f65f3", "kind": "graph", "alt": "Three graphs of one titration with the end at 20 mL. First: the slope has a sharp peak at 20 mL. Second: the slope of the slope jumps from far above zero to far below it at 20 mL. Third: the points from 10 to 18 mL lie on a falling line that meets the axis at 20 mL. The dots that a way does not use are open."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-first-and-second-slope", "source": "figs/A1/a1-12-first-and-second-slope.py", "function": "slopes", "labels": ["fig:elc-slopes"], "sha256": "7a02c4eb71a2c4f7ff2803e5b154a691b1439cdc806ae0b7f9132557962ba69d", "kind": "graph", "alt": "Three graphs of one titration with the end at 20 mL. First: the slope has a sharp peak at 20 mL. Second: the slope of the slope jumps from far above zero to far below it at 20 mL. Third: the points from 10 to 18 mL lie on a falling line that meets the axis at 20 mL. The dots that a way does not use are open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

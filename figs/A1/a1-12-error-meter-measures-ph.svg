@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-12-error-meter-measures-ph from figs/A1/a1-12-error-meter-measures-ph.py, function measures; fig:elc-measures -->
-<metadata id="m3-figure">{"name": "a1-12-error-meter-measures-ph", "source": "figs/A1/a1-12-error-meter-measures-ph.py", "function": "measures", "labels": ["fig:elc-measures"], "sha256": "baf0d24aa200665e1d449f6a73896d1caaa0142cb0118e6272f8dd02ca85a0f5", "kind": "map", "alt": "Left: a stick in a glass goes into a dark box with a window that says pH 5.40, and nothing else. Right: the same way with four stations, an ion, a voltage of 91.0 mV, a line and the number 5.40. Two bottles with 4.01 and 6.86 stand outside, and an arrow goes from them to the line."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-error-meter-measures-ph", "source": "figs/A1/a1-12-error-meter-measures-ph.py", "function": "measures", "labels": ["fig:elc-measures"], "sha256": "22bd99141a4f49ff035970c344bc9a1e60abad906fd895ff378f814a78542534", "kind": "map", "alt": "Left: a stick in a glass goes into a dark box with a window that says pH 5.40, and nothing else. Right: the same way with four stations, an ion, a voltage of 91.0 mV, a line and the number 5.40. Two bottles with 4.01 and 6.86 stand outside, and an arrow goes from them to the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

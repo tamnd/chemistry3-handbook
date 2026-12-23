@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-12-activity-not-amount from figs/A1/a1-12-activity-not-amount.py, function activity; fig:elc-activity -->
-<metadata id="m3-figure">{"name": "a1-12-activity-not-amount", "source": "figs/A1/a1-12-activity-not-amount.py", "function": "activity", "labels": ["fig:elc-activity"], "sha256": "137abbd848121a2d38fcd0e74a866b4101a2c742ecc0125791adae200e44389c", "kind": "graph", "alt": "A rising line of the voltage against the activity of calcium on an axis with powers of ten. In water the dot is at 0.00079, in salt water at 0.00037, and the two voltages differ by 9.7 mV. A dashed upright line at 0.00100 is the concentration of both glasses."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-activity-not-amount", "source": "figs/A1/a1-12-activity-not-amount.py", "function": "activity", "labels": ["fig:elc-activity"], "sha256": "d18e391f5246c7074c9e9a348e7d040af897bff553576c7a47d878ded94e8a46", "kind": "graph", "alt": "A rising line of the voltage against the activity of calcium on an axis with powers of ten. In water the dot is at 0.00079, in salt water at 0.00037, and the two voltages differ by 9.7 mV. A dashed upright line at 0.00100 is the concentration of both glasses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

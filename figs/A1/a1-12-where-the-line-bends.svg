@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-12-where-the-line-bends from figs/A1/a1-12-where-the-line-bends.py, function bends; fig:elc-bends -->
-<metadata id="m3-figure">{"name": "a1-12-where-the-line-bends", "source": "figs/A1/a1-12-where-the-line-bends.py", "function": "bends", "labels": ["fig:elc-bends"], "sha256": "5ca64ddd4fb458941afafa3232636326d4b5d2af63eb51bd444ca333f516ea7c", "kind": "graph", "alt": "Twenty-three points from 3.9 to 46.2 mL. The last eight, full dots, lie on a straight line that meets the axis at 50.0 mL. Drawn backwards, this line runs below the first points, open dots. A dashed line through the first eight meets the axis at 35 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-where-the-line-bends", "source": "figs/A1/a1-12-where-the-line-bends.py", "function": "bends", "labels": ["fig:elc-bends"], "sha256": "e98637a48b9e1e5537ec1d9987f69780b790e1d0a3abbdcd788da9bc04b89e83", "kind": "graph", "alt": "Twenty-three points from 3.9 to 46.2 mL. The last eight, full dots, lie on a straight line that meets the axis at 50.0 mL. Drawn backwards, this line runs below the first points, open dots. A dashed line through the first eight meets the axis at 35 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

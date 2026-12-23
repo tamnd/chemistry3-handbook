@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.82pt" height="183.87pt" viewBox="0 0 377.82 183.87">
 <!-- figure a1-12-who-else-answers from figs/A1/a1-12-who-else-answers.py, function rivals; fig:elc-rivals -->
-<metadata id="m3-figure">{"name": "a1-12-who-else-answers", "source": "figs/A1/a1-12-who-else-answers.py", "function": "rivals", "labels": ["fig:elc-rivals"], "sha256": "3685c6ab98ccc56ed1c6bf8f50633fedd8fe57a482f5aeb666795ee949f3705d", "kind": "graph", "alt": "Three rows on an axis in factors of ten. Electrode for potassium: rubidium at 1.9, caesium at 0.38, lithium at 0.0001. Electrode for chloride: iodide at a million, bromide at 100, hydroxide at 0.01. Electrode for fluoride: hydroxide at 0.1. A line stands at 1."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-who-else-answers", "source": "figs/A1/a1-12-who-else-answers.py", "function": "rivals", "labels": ["fig:elc-rivals"], "sha256": "114e70d21e3467ae95b8cd600792cb15bbefa6595fb0855c61b4e7078aef21ab", "kind": "graph", "alt": "Three rows on an axis in factors of ten. Electrode for potassium: rubidium at 1.9, caesium at 0.38, lithium at 0.0001. Electrode for chloride: iodide at a million, bromide at 100, hydroxide at 0.01. Electrode for fluoride: hydroxide at 0.1. A line stands at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

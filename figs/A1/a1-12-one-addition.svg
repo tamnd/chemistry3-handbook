@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-12-one-addition from figs/A1/a1-12-one-addition.py, function addition; fig:elc-addition -->
-<metadata id="m3-figure">{"name": "a1-12-one-addition", "source": "figs/A1/a1-12-one-addition.py", "function": "addition", "labels": ["fig:elc-addition"], "sha256": "b0e8bbc93310d4e69be69da24b70093c2023211740b697c44eac18d9db18c8a2", "kind": "graph", "alt": "A falling line of the voltage against the concentration of fluoride on an axis with powers of ten. The first dot is at 142.0 mV, the second at 102.5 mV. An arrow down shows 39.5 mV, an arrow to the right the factor 4.80. The first dot stands above 0.000026 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-one-addition", "source": "figs/A1/a1-12-one-addition.py", "function": "addition", "labels": ["fig:elc-addition"], "sha256": "5604f6e4172978745ebba3accafb31b30f1d7776db6b79461984ae43289812b2", "kind": "graph", "alt": "A falling line of the voltage against the concentration of fluoride on an axis with powers of ten. The first dot is at 142.0 mV, the second at 102.5 mV. An arrow down shows 39.5 mV, an arrow to the right the factor 4.80. The first dot stands above 0.000026 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

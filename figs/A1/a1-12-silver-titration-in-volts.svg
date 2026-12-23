@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-12-silver-titration-in-volts from figs/A1/a1-12-silver-titration-in-volts.py, function silver; fig:elc-silver-volts -->
-<metadata id="m3-figure">{"name": "a1-12-silver-titration-in-volts", "source": "figs/A1/a1-12-silver-titration-in-volts.py", "function": "silver", "labels": ["fig:elc-silver-volts"], "sha256": "d45c6efa281d67e3240da30192aec7846f0d0b4c63d75ae2c6b72d95b4ad9402", "kind": "graph", "alt": "The voltage of a silver wire against the volume of silver nitrate. It rises slowly from minus 234 mV, jumps at 5 mL to 139 mV, rises slowly again and jumps at 10 mL to above 370 mV. The end of the iodide is at 5 mL, that of the chloride at 10 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-silver-titration-in-volts", "source": "figs/A1/a1-12-silver-titration-in-volts.py", "function": "silver", "labels": ["fig:elc-silver-volts"], "sha256": "dee95bdd9f28e2905311bda9bd77b1aa0129b098ea21e86b9937664bc0990146", "kind": "graph", "alt": "The voltage of a silver wire against the volume of silver nitrate. It rises slowly from minus 234 mV, jumps at 5 mL to 139 mV, rises slowly again and jumps at 10 mL to above 370 mV. The end of the iodide is at 5 mL, that of the chloride at 10 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a1-12-opening-two-readings from figs/A1/a1-12-opening-two-readings.py, function opening; fig:elc-opening -->
-<metadata id="m3-figure">{"name": "a1-12-opening-two-readings", "source": "figs/A1/a1-12-opening-two-readings.py", "function": "opening", "labels": ["fig:elc-opening"], "sha256": "845c37d799338f718805e0a38d322bb7a1a845df787df39473c4029c713ec176", "kind": "drawing", "alt": "Two beakers with the same yellow lemonade and the same meter. The left meter shows pH 2.9. In the right picture two small bottles with 4.01 and 6.86 stand beside the beaker, and the meter shows pH 2.4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-opening-two-readings", "source": "figs/A1/a1-12-opening-two-readings.py", "function": "opening", "labels": ["fig:elc-opening"], "sha256": "da9204ea004b19a98b4d06c8ea59b7560860e4137d42224373a8149d63f2fbdb", "kind": "drawing", "alt": "Two beakers with the same yellow lemonade and the same meter. The left meter shows pH 2.9. In the right picture two small bottles with 4.01 and 6.86 stand beside the beaker, and the meter shows pH 2.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.97pt" height="180.07pt" viewBox="0 0 354.97 180.07">
 <!-- figure a1-12-silver-with-its-chloride from figs/A1/a1-12-silver-with-its-chloride.py, function coat; fig:elc-silver-chloride -->
-<metadata id="m3-figure">{"name": "a1-12-silver-with-its-chloride", "source": "figs/A1/a1-12-silver-with-its-chloride.py", "function": "coat", "labels": ["fig:elc-silver-chloride"], "sha256": "9840e767517f573a0958702ff38d4cfd22d14cedf8e3fb55e7e7511fda673b11", "kind": "particles", "alt": "Two pictures of a silver wire with a coat of silver and chloride ions in much potassium chloride. Left: a silver ion goes away, and an ion from the coat takes its place. Right: a new silver ion comes and goes onto the coat together with a chloride ion."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-silver-with-its-chloride", "source": "figs/A1/a1-12-silver-with-its-chloride.py", "function": "coat", "labels": ["fig:elc-silver-chloride"], "sha256": "d19988f3c17174d398a5705ae673909a6138bc7b0d23b4fc789fb2ac8dda6e6a", "kind": "particles", "alt": "Two pictures of a silver wire with a coat of silver and chloride ions in much potassium chloride. Left: a silver ion goes away, and an ion from the coat takes its place. Right: a new silver ion comes and goes onto the coat together with a chloride ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

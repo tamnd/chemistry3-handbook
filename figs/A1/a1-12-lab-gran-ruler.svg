@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure a1-12-lab-gran-ruler from figs/A1/a1-12-lab-gran-ruler.py, function sheet; fig:elc-ruler-sheet -->
-<metadata id="m3-figure">{"name": "a1-12-lab-gran-ruler", "source": "figs/A1/a1-12-lab-gran-ruler.py", "function": "sheet", "labels": ["fig:elc-ruler-sheet"], "sha256": "feae218bbdb7877fa52e6883276e5af3cce4ee22bf0fad8a4795173267f0400d", "kind": "graph", "alt": "A sheet with squares. The axis of the volume goes from 30 to 56 mL, the other one from 0 to 12. Two dots are drawn in, 10.94 at 34.6 mL and 9.27 at 36.9 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-lab-gran-ruler", "source": "figs/A1/a1-12-lab-gran-ruler.py", "function": "sheet", "labels": ["fig:elc-ruler-sheet"], "sha256": "91044c9c3430d253f964f7062544689302b00ad206746e5d26ea3fc361936411", "kind": "graph", "alt": "A sheet with squares. The axis of the volume goes from 30 to 56 mL, the other one from 0 to 12. Two dots are drawn in, 10.94 at 34.6 mL and 9.27 at 36.9 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

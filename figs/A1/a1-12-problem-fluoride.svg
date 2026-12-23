@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a1-12-problem-fluoride from figs/A1/a1-12-problem-fluoride.py, function fluoride; fig:elc-problem-fluoride -->
-<metadata id="m3-figure">{"name": "a1-12-problem-fluoride", "source": "figs/A1/a1-12-problem-fluoride.py", "function": "fluoride", "labels": ["fig:elc-problem-fluoride"], "sha256": "ffe07834d0a093a5950fe5799fe6cbcd9f81dbbb1e8f1131a48ceb303f349d99", "kind": "graph", "alt": "Four dots on a falling straight line, on an axis with powers of ten: 175.1 mV at 0.00001 mol/L, 117.9 at 0.0001, 60.2 at 0.001 and 2.7 at 0.01. Fine lines stand at 2, 3, 4 up to 9 in each power of ten."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-problem-fluoride", "source": "figs/A1/a1-12-problem-fluoride.py", "function": "fluoride", "labels": ["fig:elc-problem-fluoride"], "sha256": "4b311737c2a5657ec441d1ff43ca925d50501717b7326baf28a56ac9403eb128", "kind": "graph", "alt": "Four dots on a falling straight line, on an axis with powers of ten: 175.1 mV at 0.00001 mol/L, 117.9 at 0.0001, 60.2 at 0.001 and 2.7 at 0.01. Fine lines stand at 2, 3, 4 up to 9 in each power of ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

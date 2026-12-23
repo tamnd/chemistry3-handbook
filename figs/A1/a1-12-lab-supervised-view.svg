@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.72pt" height="205.27pt" viewBox="0 0 371.72 205.27">
 <!-- figure a1-12-lab-supervised-view from figs/A1/a1-12-lab-supervised-view.py, function scenes; fig:elc-supervised -->
-<metadata id="m3-figure">{"name": "a1-12-lab-supervised-view", "source": "figs/A1/a1-12-lab-supervised-view.py", "function": "scenes", "labels": ["fig:elc-supervised"], "sha256": "c367720ac229922248b5368dd4056c23852851604fd6de841426a054aa93b049", "kind": "drawing", "alt": "Four scenes with a stick in a beaker and a meter. In the first buffer the window says 6.86. In the second buffer it says slope 98 percent. In the sample a burette drips from above, a small rod turns at the bottom, and the window says 5.02. In the first buffer again it says 6.88."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-lab-supervised-view", "source": "figs/A1/a1-12-lab-supervised-view.py", "function": "scenes", "labels": ["fig:elc-supervised"], "sha256": "f0fd8e87bc88255998faa9e7b7b01c405b91066e6646e3e583ee3c761388a35d", "kind": "drawing", "alt": "Four scenes with a stick in a beaker and a meter. In the first buffer the window says 6.86. In the second buffer it says slope 98 percent. In the sample a burette drips from above, a small rod turns at the bottom, and the window says 5.02. In the first buffer again it says 6.88."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

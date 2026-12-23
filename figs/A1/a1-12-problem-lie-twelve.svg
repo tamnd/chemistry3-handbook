@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure a1-12-problem-lie-twelve from figs/A1/a1-12-problem-lie-twelve.py, function lie; fig:elc-lie -->
-<metadata id="m3-figure">{"name": "a1-12-problem-lie-twelve", "source": "figs/A1/a1-12-problem-lie-twelve.py", "function": "lie", "labels": ["fig:elc-lie"], "sha256": "7b19b20bef8f621651effb2076344dd791112833ff3bca465145529bc2074602", "kind": "drawing", "alt": "A page of a notebook with six lines. The meter was set with one buffer, 6.86. The slope 59.16 mV is from the book, not measured. The buffer 4.01 reads 4.33, close enough. Juice 3.88 and milk 6.70, each plus or minus 0.01, because the number did not move for a minute."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-problem-lie-twelve", "source": "figs/A1/a1-12-problem-lie-twelve.py", "function": "lie", "labels": ["fig:elc-lie"], "sha256": "39d18802d84fc668e3d01448d0aac3af9fda622578f693539c44b4bfde1f6fe3", "kind": "drawing", "alt": "A page of a notebook with six lines. The meter was set with one buffer, 6.86. The slope 59.16 mV is from the book, not measured. The buffer 4.01 reads 4.33, close enough. Juice 3.88 and milk 6.70, each plus or minus 0.01, because the number did not move for a minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

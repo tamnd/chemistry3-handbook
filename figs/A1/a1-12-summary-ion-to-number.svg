@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.72pt" height="190.87pt" viewBox="0 0 371.72 190.87">
 <!-- figure a1-12-summary-ion-to-number from figs/A1/a1-12-summary-ion-to-number.py, function summary; fig:elc-summary -->
-<metadata id="m3-figure">{"name": "a1-12-summary-ion-to-number", "source": "figs/A1/a1-12-summary-ion-to-number.py", "function": "summary", "labels": ["fig:elc-summary"], "sha256": "3ff736ea9244dacf73176e610c7186b9f2514a8d0f0d4b1b89ce761747e10f0b", "kind": "map", "alt": "Four stations in a row: an ion, a voltage, a line, a number. Under each one its fault: it hides or stands in a crowd, calcium 53 percent less; the plug, a cable, a dry ball, 1 mV is 4 percent; an old line or a cold buffer, 2.9 for 2.4 is 3 times the acid; drift that nobody looked for, 0.07 is 17 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-summary-ion-to-number", "source": "figs/A1/a1-12-summary-ion-to-number.py", "function": "summary", "labels": ["fig:elc-summary"], "sha256": "08d738c0be2b9111f9a534b9ef8217453c805101ce66a19da349a59a803435ee", "kind": "map", "alt": "Four stations in a row: an ion, a voltage, a line, a number. Under each one its fault: it hides or stands in a crowd, calcium 53 percent less; the plug, a cable, a dry ball, 1 mV is 4 percent; an old line or a cold buffer, 2.9 for 2.4 is 3 times the acid; drift that nobody looked for, 0.07 is 17 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

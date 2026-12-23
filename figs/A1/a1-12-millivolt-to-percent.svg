@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-12-millivolt-to-percent from figs/A1/a1-12-millivolt-to-percent.py, function percent; fig:elc-percent -->
-<metadata id="m3-figure">{"name": "a1-12-millivolt-to-percent", "source": "figs/A1/a1-12-millivolt-to-percent.py", "function": "percent", "labels": ["fig:elc-percent"], "sha256": "0b37a70f23fcd1b9f681f5ef18605b6206043e80cad7b74d59d4a739614ea74f", "kind": "graph", "alt": "Two nearly straight rising curves on axes with powers of ten. One charge: 0.4 percent at 0.1 mV, 4.0 at 1 mV, 21.5 at 5 mV. Two charges: 0.8, 8.1 and 47.6 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-millivolt-to-percent", "source": "figs/A1/a1-12-millivolt-to-percent.py", "function": "percent", "labels": ["fig:elc-percent"], "sha256": "622e0496b837781b37deca0d98b83efcc4da4663b326f1e5b40d67de7c7b4728", "kind": "graph", "alt": "Two nearly straight rising curves on axes with powers of ten. One charge: 0.4 percent at 0.1 mV, 4.0 at 1 mV, 21.5 at 5 mV. Two charges: 0.8, 8.1 and 47.6 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

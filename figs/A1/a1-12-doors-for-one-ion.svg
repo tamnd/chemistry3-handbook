@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.38pt" height="190.87pt" viewBox="0 0 371.38 190.87">
 <!-- figure a1-12-doors-for-one-ion from figs/A1/a1-12-doors-for-one-ion.py, function doors; fig:elc-doors -->
-<metadata id="m3-figure">{"name": "a1-12-doors-for-one-ion", "source": "figs/A1/a1-12-doors-for-one-ion.py", "function": "doors", "labels": ["fig:elc-doors"], "sha256": "ab41688296f5417a3add1748c9e9ef745a30e58b24cf787b59ca04217b7360bf", "kind": "drawing", "alt": "Left: a tube with an inner liquid, a silver wire and a thin film across its end. Right: the film up close, between the sample and the inner liquid. Orange plus ions go into the film and sit in large rings there. Grey plus ions of another kind and blue minus ions stay in the sample. The minus ions stand close to the film."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-doors-for-one-ion", "source": "figs/A1/a1-12-doors-for-one-ion.py", "function": "doors", "labels": ["fig:elc-doors"], "sha256": "08a3edf1c1d0aefe550ffaf0e739d28310662e6e9ba22ff376ee40a354b98d84", "kind": "drawing", "alt": "Left: a tube with an inner liquid, a silver wire and a thin film across its end. Right: the film up close, between the sample and the inner liquid. Orange plus ions go into the film and sit in large rings there. Grey plus ions of another kind and blue minus ions stay in the sample. The minus ions stand close to the film."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

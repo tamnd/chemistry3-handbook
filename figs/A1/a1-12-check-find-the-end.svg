@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-12-check-find-the-end from figs/A1/a1-12-check-find-the-end.py, function find; fig:elc-check-end -->
-<metadata id="m3-figure">{"name": "a1-12-check-find-the-end", "source": "figs/A1/a1-12-check-find-the-end.py", "function": "find", "labels": ["fig:elc-check-end"], "sha256": "c8f5c9b19e448ef9a0d1582d271af9eb73ef96502bea465be58a36f14b80d4fe", "kind": "graph", "alt": "Four dots: about 265 at 6 mL, 190 at 8 mL, 126 at 10 mL and 63 at 12 mL. No line is drawn. The axis goes on to 18 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-check-find-the-end", "source": "figs/A1/a1-12-check-find-the-end.py", "function": "find", "labels": ["fig:elc-check-end"], "sha256": "383f4beb5a55f0f7111699316805bb076b0903d9610050078caa9f0c428138f2", "kind": "graph", "alt": "Four dots: about 265 at 6 mL, 190 at 8 mL, 126 at 10 mL and 63 at 12 mL. No line is drawn. The axis goes on to 18 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

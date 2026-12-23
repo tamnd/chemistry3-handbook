@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="194.47pt" viewBox="0 0 368.18 194.47">
 <!-- figure a1-12-look-here-first from figs/A1/a1-12-look-here-first.py, function look; fig:elc-look-here -->
-<metadata id="m3-figure">{"name": "a1-12-look-here-first", "source": "figs/A1/a1-12-look-here-first.py", "function": "look", "labels": ["fig:elc-look-here"], "sha256": "d9c360b5d699688eea21c73ec4295fe22ef4baecb754e8d0cc3a9e4b2b8016a2", "kind": "drawing", "alt": "A beaker with a sample. A glass stick with a wire, an inner acid and a thin ball stands in it, and beside it a reference electrode with its own wire, potassium chloride and plug. Both wires lead to a meter. A red ring lies round the outer skin of the ball: here the sample makes a difference."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-look-here-first", "source": "figs/A1/a1-12-look-here-first.py", "function": "look", "labels": ["fig:elc-look-here"], "sha256": "27d37c5bc56e1cd631e28ac90d550b61c85049ddcca8d24789663483d535d34c", "kind": "drawing", "alt": "A beaker with a sample. A glass stick with a wire, an inner acid and a thin ball stands in it, and beside it a reference electrode with its own wire, potassium chloride and plug. Both wires lead to a meter. A red ring lies round the outer skin of the ball: here the sample makes a difference."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

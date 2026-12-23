@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-12-buffer-with-temperature from figs/A1/a1-12-buffer-with-temperature.py, function buffer; fig:elc-buffer-temperature -->
-<metadata id="m3-figure">{"name": "a1-12-buffer-with-temperature", "source": "figs/A1/a1-12-buffer-with-temperature.py", "function": "buffer", "labels": ["fig:elc-buffer-temperature"], "sha256": "bc778e521edbfc092d5e7a6ece4c7860863771a6285a1db8a2de7f22ae1ccd84", "kind": "graph", "alt": "Eleven dots with bars from 5 to 50 degrees. The pH falls from 6.951 at 5 degrees to 6.864 at 25 degrees and 6.833 at 50 degrees, and the curve gets flat."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-buffer-with-temperature", "source": "figs/A1/a1-12-buffer-with-temperature.py", "function": "buffer", "labels": ["fig:elc-buffer-temperature"], "sha256": "0aa79cfc4d1bc0142297072bdf1d6e83ea5743ae5ea9b443ee443d5aaa54b157", "kind": "graph", "alt": "Eleven dots with bars from 5 to 50 degrees. The pH falls from 6.951 at 5 degrees to 6.864 at 25 degrees and 6.833 at 50 degrees, and the curve gets flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a1-12-why-one-must-stay from figs/A1/a1-12-why-one-must-stay.py, function shore; fig:elc-shore -->
-<metadata id="m3-figure">{"name": "a1-12-why-one-must-stay", "source": "figs/A1/a1-12-why-one-must-stay.py", "function": "shore", "labels": ["fig:elc-shore"], "sha256": "2581b00b246f17c74fdad3a126bd9e580c053cb0dc7b68079e3b0da2d26db5db", "kind": "graph", "alt": "Left: two wavy curves, one rising a little and one falling, and the difference between them grows. Right: a flat line called the shore, and one curve above it that rises. The difference at the start and at the end is the same as at the left."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-why-one-must-stay", "source": "figs/A1/a1-12-why-one-must-stay.py", "function": "shore", "labels": ["fig:elc-shore"], "sha256": "a318a579ab85292cb4a9fc92b806a5a591d4cf9a3e8c88767a6fb3244e16f787", "kind": "graph", "alt": "Left: two wavy curves, one rising a little and one falling, and the difference between them grows. Right: a flat line called the shore, and one curve above it that rises. The difference at the start and at the end is the same as at the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

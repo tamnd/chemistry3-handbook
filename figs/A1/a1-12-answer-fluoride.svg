@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-12-answer-fluoride from figs/A1/a1-12-answer-fluoride.py, function answer; fig:elc-answer-fluoride -->
-<metadata id="m3-figure">{"name": "a1-12-answer-fluoride", "source": "figs/A1/a1-12-answer-fluoride.py", "function": "answer", "labels": ["fig:elc-answer-fluoride"], "sha256": "675c47376776fd1a183648bacbe8d208c276d563362df98bf8ccfdc23aa2d3b2", "kind": "graph", "alt": "A part of the line of the fluoride electrode, from 0.0003 to 0.002 mol/L. A level at 67.0 mV with a shaded strip of 1 mV above and below meets the line, and a way goes down to 0.00076 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-answer-fluoride", "source": "figs/A1/a1-12-answer-fluoride.py", "function": "answer", "labels": ["fig:elc-answer-fluoride"], "sha256": "866b1f1983058aed230cf1287d54d1d1c875679fc32be3e3de66ea3d672c985c", "kind": "graph", "alt": "A part of the line of the fluoride electrode, from 0.0003 to 0.002 mol/L. A level at 67.0 mV with a shaded strip of 1 mV above and below meets the line, and a way goes down to 0.00076 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

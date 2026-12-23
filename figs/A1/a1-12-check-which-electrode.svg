@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.78pt" height="219.67pt" viewBox="0 0 367.78 219.67">
 <!-- figure a1-12-check-which-electrode from figs/A1/a1-12-check-which-electrode.py, function which; fig:elc-check-which -->
-<metadata id="m3-figure">{"name": "a1-12-check-which-electrode", "source": "figs/A1/a1-12-check-which-electrode.py", "function": "which", "labels": ["fig:elc-check-which"], "sha256": "ef89f128183fb76e163146b203e53b394869546db9e030d1e9d351aeda23ed3c", "kind": "drawing", "alt": "Three beakers. A, tap water, with fluoride 0.00005 and hydroxide 0.0000001 mol/L: how much fluoride? B, salt water, with chloride 0.50 and bromide 0.0008 mol/L: how much chloride? C, milk, with 30 mmol/L of calcium of which 2 are free, and 0.8 of free magnesium: how much calcium? Below, four electrodes: glass, lanthanum fluoride, chloride crystal, calcium film."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-check-which-electrode", "source": "figs/A1/a1-12-check-which-electrode.py", "function": "which", "labels": ["fig:elc-check-which"], "sha256": "c2f9846a2f9382eea141bfcc18c3990cec9ab31259c853d34b0b4e83ffa060bd", "kind": "drawing", "alt": "Three beakers. A, tap water, with fluoride 0.00005 and hydroxide 0.0000001 mol/L: how much fluoride? B, salt water, with chloride 0.50 and bromide 0.0008 mol/L: how much chloride? C, milk, with 30 mmol/L of calcium of which 2 are free, and 0.8 of free magnesium: how much calcium? Below, four electrodes: glass, lanthanum fluoride, chloride crystal, calcium film."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.65pt" height="219.67pt" viewBox="0 0 369.65 219.67">
 <!-- figure a1-12-inside-the-probe from figs/A1/a1-12-inside-the-probe.py, function inside; fig:elc-inside -->
-<metadata id="m3-figure">{"name": "a1-12-inside-the-probe", "source": "figs/A1/a1-12-inside-the-probe.py", "function": "inside", "labels": ["fig:elc-inside"], "sha256": "4cc3dde78769f167572cba9b077dc6bb8572e3c256dbf8cdefcae0da1e387b44", "kind": "drawing", "alt": "A cut through a glass stick. In the middle a tube with acid and a silver wire with its coat ends in a ball of thin glass. Round it a wider tube holds potassium chloride and a second wire with a coat, and has a small plug at its side near the bottom. Two leads go up."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-inside-the-probe", "source": "figs/A1/a1-12-inside-the-probe.py", "function": "inside", "labels": ["fig:elc-inside"], "sha256": "86ed55194124c82f0674a0ef95509063bf3d19aeb85f33bbb081449c12a52267", "kind": "drawing", "alt": "A cut through a glass stick. In the middle a tube with acid and a silver wire with its coat ends in a ball of thin glass. Round it a wider tube holds potassium chloride and a second wire with a coat, and has a small plug at its side near the bottom. Two leads go up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

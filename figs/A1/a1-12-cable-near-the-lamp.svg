@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.44pt" height="205.27pt" viewBox="0 0 344.44 205.27">
 <!-- figure a1-12-cable-near-the-lamp from figs/A1/a1-12-cable-near-the-lamp.py, function table; fig:elc-table -->
-<metadata id="m3-figure">{"name": "a1-12-cable-near-the-lamp", "source": "figs/A1/a1-12-cable-near-the-lamp.py", "function": "table", "labels": ["fig:elc-table"], "sha256": "12a16ff66f9ed23a67c69cc095284c6d797a32e5a60a724c0b774930e837f504", "kind": "drawing", "alt": "A table with a beaker, a stick in it, a cable to a meter, and a lamp whose mains cable runs beside the cable of the stick. In red: the mains beside the cable, rubbing, a dry ball. In green: a short still cable with a metal net, a wet ball above the plug, the same gentle stirring, two buffers at the same temperature."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-cable-near-the-lamp", "source": "figs/A1/a1-12-cable-near-the-lamp.py", "function": "table", "labels": ["fig:elc-table"], "sha256": "a514a1913850720faa360dc10112bee4a07857c5e2483e9abc85dbcf2467f4d7", "kind": "drawing", "alt": "A table with a beaker, a stick in it, a cable to a meter, and a lamp whose mains cable runs beside the cable of the stick. In red: the mains beside the cable, rubbing, a dry ball. In green: a short still cable with a metal net, a wet ball above the plug, the same gentle stirring, two buffers at the same temperature."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

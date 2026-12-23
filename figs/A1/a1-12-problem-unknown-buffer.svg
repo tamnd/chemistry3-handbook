@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.1pt" height="198.07pt" viewBox="0 0 371.1 198.07">
 <!-- figure a1-12-problem-unknown-buffer from figs/A1/a1-12-problem-unknown-buffer.py, function label; fig:elc-lost-label -->
-<metadata id="m3-figure">{"name": "a1-12-problem-unknown-buffer", "source": "figs/A1/a1-12-problem-unknown-buffer.py", "function": "label", "labels": ["fig:elc-lost-label"], "sha256": "4921871050d5c279d0da44ef8c1c29157df6b2f9173de8d0773332afe5766ac3", "kind": "graph", "alt": "Three curves that meet at zero at 25 degrees. Borax falls from plus 0.28 at 0 degrees to minus 0.16 at 50 degrees. Two phosphates fall from plus 0.09 at 5 degrees to minus 0.03. Phthalate stays within 0.01 up to 30 degrees and reaches plus 0.05 at 50 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-problem-unknown-buffer", "source": "figs/A1/a1-12-problem-unknown-buffer.py", "function": "label", "labels": ["fig:elc-lost-label"], "sha256": "9a03094e9d06afb138f73a49a67670ed4094040edb3c9ac2ce121b8e1eca8e0b", "kind": "graph", "alt": "Three curves that meet at zero at 25 degrees. Borax falls from plus 0.28 at 0 degrees to minus 0.16 at 50 degrees. Two phosphates fall from plus 0.09 at 5 degrees to minus 0.03. Phthalate stays within 0.01 up to 30 degrees and reaches plus 0.05 at 50 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

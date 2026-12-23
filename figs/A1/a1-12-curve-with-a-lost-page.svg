@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-12-curve-with-a-lost-page from figs/A1/a1-12-curve-with-a-lost-page.py, function lost; fig:elc-lost-page -->
-<metadata id="m3-figure">{"name": "a1-12-curve-with-a-lost-page", "source": "figs/A1/a1-12-curve-with-a-lost-page.py", "function": "lost", "labels": ["fig:elc-lost-page"], "sha256": "a092d3ff1ae47b20255d5e6684e3c6417c8d997fb2f3b1957067ce0f5c6ac17c", "kind": "graph", "alt": "Seven dots of a titration between 3 and 18 mL. The pH goes from 4.0 to 5.7 and bends upwards. From 18.5 mL on the page is torn away along a rough edge with a brown stain, and only a question mark stands there."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-curve-with-a-lost-page", "source": "figs/A1/a1-12-curve-with-a-lost-page.py", "function": "lost", "labels": ["fig:elc-lost-page"], "sha256": "b75be76fafa601a47e16daa85dc7a69fd9fb194fd9326daca018f4765956bbeb", "kind": "graph", "alt": "Seven dots of a titration between 3 and 18 mL. The pH goes from 4.0 to 5.7 and bends upwards. From 18.5 mL on the page is torn away along a rough edge with a brown stain, and only a question mark stands there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

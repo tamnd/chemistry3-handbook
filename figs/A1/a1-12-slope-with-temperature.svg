@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.13pt" height="176.75pt" viewBox="0 0 378.13 176.75">
 <!-- figure a1-12-slope-with-temperature from figs/A1/a1-12-slope-with-temperature.py, function warm; fig:elc-slope-temperature -->
-<metadata id="m3-figure">{"name": "a1-12-slope-with-temperature", "source": "figs/A1/a1-12-slope-with-temperature.py", "function": "warm", "labels": ["fig:elc-slope-temperature"], "sha256": "4b6ae42effa0d78370c610b26a3d33241ad49ef9f213667c6986fbbba403a4d0", "kind": "graph", "alt": "Left: a straight rising line, from 54.2 mV at 0 degrees to 65.1 mV at 55 degrees, with dots at 5, 25 and 55 degrees. Right: three falling lines for 5, 25 and 55 degrees that cross at pH 7 and 0 mV."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-slope-with-temperature", "source": "figs/A1/a1-12-slope-with-temperature.py", "function": "warm", "labels": ["fig:elc-slope-temperature"], "sha256": "3ef6a826c44dbbc346a7a6d28b5fe4bb6d9d297f7d5d799196bbeed4adc249e1", "kind": "graph", "alt": "Left: a straight rising line, from 54.2 mV at 0 degrees to 65.1 mV at 55 degrees, with dots at 5, 25 and 55 degrees. Right: three falling lines for 5, 25 and 55 degrees that cross at pH 7 and 0 mV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

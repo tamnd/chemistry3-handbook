@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-12-drift-in-an-hour from figs/A1/a1-12-drift-in-an-hour.py, function drift; fig:elc-drift -->
-<metadata id="m3-figure">{"name": "a1-12-drift-in-an-hour", "source": "figs/A1/a1-12-drift-in-an-hour.py", "function": "drift", "labels": ["fig:elc-drift"], "sha256": "0752be4bf20c6996eeed20b6100dc7d98d011f1f87a824b2aa925f8f025a2030", "kind": "graph", "alt": "The pH against the time from 0 to 60 minutes. The buffer reads 6.86 at the start and 6.93 at the end, with a dashed line between. Three samples at 20, 35 and 50 minutes have a dot as read and a cross a little lower; the gap grows with the time."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-drift-in-an-hour", "source": "figs/A1/a1-12-drift-in-an-hour.py", "function": "drift", "labels": ["fig:elc-drift"], "sha256": "4953a8fe8c4dadc9abf191e1f38ce357608aa048dfc2929749bcd9f6d53079ad", "kind": "graph", "alt": "The pH against the time from 0 to 60 minutes. The buffer reads 6.86 at the start and 6.93 at the end, with a dashed line between. Three samples at 20, 35 and 50 minutes have a dot as read and a cross a little lower; the gap grows with the time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

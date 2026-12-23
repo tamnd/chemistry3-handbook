@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-12-check-who-moves from figs/A1/a1-12-check-who-moves.py, function cells; fig:elc-check-moves -->
-<metadata id="m3-figure">{"name": "a1-12-check-who-moves", "source": "figs/A1/a1-12-check-who-moves.py", "function": "cells", "labels": ["fig:elc-check-moves"], "sha256": "56fb22169f6c38bd42a0e3c41b4f30f650e709bae50d3f4fe8e41eee2f9b544b", "kind": "drawing", "alt": "Cell A: a bare silver wire and a reference electrode in silver nitrate of 0.001 mol/L; the meter has its plus at the silver wire. Cell B: a glass stick and a reference electrode in a buffer; the meter shows no sign."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-check-who-moves", "source": "figs/A1/a1-12-check-who-moves.py", "function": "cells", "labels": ["fig:elc-check-moves"], "sha256": "d9a8e06b85711530aab11d64bed5ae490b3d44d30fa0b3d2fa5b1652964f2bfd", "kind": "drawing", "alt": "Cell A: a bare silver wire and a reference electrode in silver nitrate of 0.001 mol/L; the meter has its plus at the silver wire. Cell B: a glass stick and a reference electrode in a buffer; the meter shows no sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

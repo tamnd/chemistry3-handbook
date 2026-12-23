@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-12-make-it-straight from figs/A1/a1-12-make-it-straight.py, function straight; fig:elc-make-straight -->
-<metadata id="m3-figure">{"name": "a1-12-make-it-straight", "source": "figs/A1/a1-12-make-it-straight.py", "function": "straight", "labels": ["fig:elc-make-straight"], "sha256": "36c1bb979516b32d256b0fd68f42610f6cd4f48de497937057013ca7f5b509d7", "kind": "mechanism", "alt": "Three small graphs with bars at 5, 10 and 15 mL. First the pH: 4.28, 4.76, 5.24. Then the ratio of acid to its base: 3, 1 and a third, on a bent curve. Then the ratio times the volume: 15, 10, 5, on a straight line that meets the axis at 20 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-make-it-straight", "source": "figs/A1/a1-12-make-it-straight.py", "function": "straight", "labels": ["fig:elc-make-straight"], "sha256": "e85a862e687bd927462ee0b5adbc9dfe875034b9784182557a3eefbe9e644dd6", "kind": "mechanism", "alt": "Three small graphs with bars at 5, 10 and 15 mL. First the pH: 4.28, 4.76, 5.24. Then the ratio of acid to its base: 3, 1 and a third, on a bent curve. Then the ratio times the volume: 15, 10, 5, on a straight line that meets the axis at 20 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

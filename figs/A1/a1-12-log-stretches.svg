@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.87pt" viewBox="0 0 378.1 147.87">
 <!-- figure a1-12-log-stretches from figs/A1/a1-12-log-stretches.py, function stretch; fig:elc-log-stretches -->
-<metadata id="m3-figure">{"name": "a1-12-log-stretches", "source": "figs/A1/a1-12-log-stretches.py", "function": "stretch", "labels": ["fig:elc-log-stretches"], "sha256": "ba702ad8967848a25326eff6f181868dd7568d603c2dfe6d4b50df779d0116a7", "kind": "drawing", "alt": "Two scales. Above, marks at 0, 10, 20 to 60 mV, all equally far apart. Lines go down to a scale of the concentration, where the same marks stand at 1, 1.48, 2.2, 3.2, 4.7, 7.0 and 10.3 and get farther and farther apart."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-log-stretches", "source": "figs/A1/a1-12-log-stretches.py", "function": "stretch", "labels": ["fig:elc-log-stretches"], "sha256": "2fe04d94c98b3115ca8510e63fb1a7abc52c53a3d0e45bf0b1999f6abe2f0c08", "kind": "drawing", "alt": "Two scales. Above, marks at 0, 10, 20 to 60 mV, all equally far apart. Lines go down to a scale of the concentration, where the same marks stand at 1, 1.48, 2.2, 3.2, 4.7, 7.0 and 10.3 and get farther and farther apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

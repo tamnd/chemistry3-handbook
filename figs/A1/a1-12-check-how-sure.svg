@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a1-12-check-how-sure from figs/A1/a1-12-check-how-sure.py, function sure; fig:elc-check-sure -->
-<metadata id="m3-figure">{"name": "a1-12-check-how-sure", "source": "figs/A1/a1-12-check-how-sure.py", "function": "sure", "labels": ["fig:elc-check-sure"], "sha256": "25680c79ae51c33304e1a73cb5d2c0341be9247a385b8cf98359bf6af6380c17", "kind": "graph", "alt": "Two rising curves. For one charge the error is 4.7 percent at 0.02 units and 26 percent at 0.10. For two charges it is 9.6 and 58 percent. A second scale on top has the voltage from 0 to 5 mV."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-check-how-sure", "source": "figs/A1/a1-12-check-how-sure.py", "function": "sure", "labels": ["fig:elc-check-sure"], "sha256": "6aada54cb6ecb0b5284c1067729d9e4964b7689dcf97fb0b4b30214cd2a609a1", "kind": "graph", "alt": "Two rising curves. For one charge the error is 4.7 percent at 0.02 units and 26 percent at 0.10. For two charges it is 9.6 and 58 percent. A second scale on top has the voltage from 0 to 5 mV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

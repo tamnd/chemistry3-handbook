@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="182.85pt" viewBox="0 0 378.1 182.85">
 <!-- figure a1-12-check-old-electrode from figs/A1/a1-12-check-old-electrode.py, function old; fig:elc-check-old -->
-<metadata id="m3-figure">{"name": "a1-12-check-old-electrode", "source": "figs/A1/a1-12-check-old-electrode.py", "function": "old", "labels": ["fig:elc-check-old"], "sha256": "3e7f1c96168122b16038218e9cd8dcc867997f5d063ce83ecd54b6262f6d5699", "kind": "graph", "alt": "Three falling lines. A and B are parallel, B crosses zero at pH 7.0 and A at 7.7. C also crosses zero at 7.0 and is less steep: 188 mV at pH 3, where B has 235 mV."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-check-old-electrode", "source": "figs/A1/a1-12-check-old-electrode.py", "function": "old", "labels": ["fig:elc-check-old"], "sha256": "7ed170cd55a395244b9cdeb09d0bd13c2989ad5179e9d90b9f8d67c5e4fb79de", "kind": "graph", "alt": "Three falling lines. A and B are parallel, B crosses zero at pH 7.0 and A at 7.7. C also crosses zero at 7.0 and is less steep: 188 mV at pH 3, where B has 235 mV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

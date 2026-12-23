@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-12-three-views-glass-ball from figs/A1/a1-12-three-views-glass-ball.py, function views; fig:elc-ball-views -->
-<metadata id="m3-figure">{"name": "a1-12-three-views-glass-ball", "source": "figs/A1/a1-12-three-views-glass-ball.py", "function": "views", "labels": ["fig:elc-ball-views"], "sha256": "27ed90e3a7b66683be73bb807656909ad83bb6e54273d9f621bcb56969d1d721", "kind": "three-views", "alt": "Three views. What you see: a glass stick with a wet ball in a liquid. What the protons do: a wall of glass with ten places on each side; outside eight are taken, inside three. What the symbols say: a line that falls with the pH, E equals S times pH zero minus pH."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-three-views-glass-ball", "source": "figs/A1/a1-12-three-views-glass-ball.py", "function": "views", "labels": ["fig:elc-ball-views"], "sha256": "0c650532fa4417b53c2c906d19cae8640792326122f41ec7e6c235f420cb1e7c", "kind": "three-views", "alt": "Three views. What you see: a glass stick with a wet ball in a liquid. What the protons do: a wall of glass with ten places on each side; outside eight are taken, inside three. What the symbols say: a line that falls with the pH, E equals S times pH zero minus pH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

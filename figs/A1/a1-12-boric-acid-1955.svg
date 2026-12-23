@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="191.15pt" viewBox="0 0 378.1 191.15">
 <!-- figure a1-12-boric-acid-1955 from figs/A1/a1-12-boric-acid-1955.py, function boric; fig:elc-boric -->
-<metadata id="m3-figure">{"name": "a1-12-boric-acid-1955", "source": "figs/A1/a1-12-boric-acid-1955.py", "function": "boric", "labels": ["fig:elc-boric"], "sha256": "4d81ebf4cc136e74dde6e0999e4e568c5688120766cf0083364245cfbaa720a0", "kind": "graph", "alt": "Left: 23 dots of the pH from 8.0 at 3.9 mL to 10.2 at 46.2 mL. They rise slowly, with no cliff. Right: the last eight points after the sum fall on a straight line from 10.9 to 2.9, and the line meets the axis at 50.0 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-boric-acid-1955", "source": "figs/A1/a1-12-boric-acid-1955.py", "function": "boric", "labels": ["fig:elc-boric"], "sha256": "0a0e52fc3bd7145075424c770a2fd314f3351eb548226ae3a86bd0413d7edb7a", "kind": "graph", "alt": "Left: 23 dots of the pH from 8.0 at 3.9 mL to 10.2 at 46.2 mL. They rise slowly, with no cliff. Right: the last eight points after the sum fall on a straight line from 10.9 to 2.9, and the line meets the axis at 50.0 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
