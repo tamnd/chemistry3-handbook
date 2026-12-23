@@ -8,8 +8,8 @@ reviewed_by: ""
 
 Chỗ nước của bạn nặng hơn 1,7 phần trăm, và có năm câu trả lời để chọn. Câu thứ năm đúng: với một ống tiêm và một cái cân nhà bếp, chỗ chênh như thế không có gì lạ. Bạn biết điều đó vì bạn đã lập một danh sách có năm dòng và cho mỗi dòng một độ lớn. Danh sách ấy còn nói cho bạn biết nên làm gì. Mười đồng xu đã dời kết quả đi, và một cốc nước thứ hai đã làm dòng lớn nhất biến mất.
 
-- *Danh sách.* Viết công thức ra, và cho mỗi điều chưa chắc một chỗ trong đó, kể cả những điều bạn không hiệu chỉnh được (@mod:bud-inputs). "Sai số do con người" không có chỗ, vì nó không có độ lớn.
-- *Hai cách để biết.* Bạn quan sát độ phân tán, hoặc bạn hỏi người biết (@def:bud-types). Một dòng không có con số nghĩa là số không, và đó là phỏng đoán táo bạo nhất.
+- *Danh sách.* Viết công thức ra, và cho mỗi điều chưa chắc một chỗ trong đó, kể cả những điều bạn không hiệu chính được (@mod:bud-inputs). "Sai số do con người" không có chỗ, vì nó không có độ lớn.
+- *Hai cách để biết.* Bạn quan sát độ phân tán, hoặc bạn hỏi người biết (@def:bud-types). Một dòng không có con số nghĩa là số không, và đó là phỏng đoán liều nhất.
 - *Hình dạng.* Chỉ có giới hạn mà không biết gì thêm thì là một khối phẳng. Nếu khoảng giữa dễ xảy ra hơn, hãy lấy hình tam giác. Nếu chỉ có thể là giá trị này hoặc giá trị kia, hãy lấy hai gai.
 - *Dòng lớn nhất.* Các bình phương cộng lại, nên một dòng bằng một phần ba dòng lớn nhất hầu như không đáng kể. Hãy sửa dòng lớn nhất, hoặc đổi câu hỏi để nó triệt tiêu.
 - *Điều còn thiếu.* Danh sách chỉ chứa những gì người viết đã nghĩ đến. Một giá trị đã biết, độ phân tán của các lần đo lặp lại và một con đường thứ hai có thể cho thấy chỗ hổng của nó.
