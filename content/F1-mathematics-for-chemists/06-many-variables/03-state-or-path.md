@@ -86,6 +86,10 @@ If they are not equal, there is no $f$. You need not search for it.
 4. So the test fails in every state. There is no quantity of $T$ and $p$ whose change is the work.
 :::
 
+::: lean der:var-work
+**A computer checked this.** Lean took a rectangle of temperatures and pressures, as small as you like, and checked that no quantity on it has the two slopes $nR$ and $-nRT/p$. Its way is a little different from the text. Suppose that there is such a quantity, and warm the gas from one temperature to another. The quantity then changes by $nR$ times the step, at every pressure. So this change does not depend on the pressure. But the two slopes with the pressure are different at the two temperatures, and that does not fit. The ideal gas went in as it is, and so did the outer pressure that is always equal to the pressure of the gas.
+:::
+
 @fig:var-exact-test has the two steps in one table. The volume passes, as it must.
 
 ::: figure fig:var-exact-test {fig=f1-06-exact-test width=1}
