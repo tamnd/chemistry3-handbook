@@ -1,0 +1,11 @@
+# The pair of the amide ion takes the end hydrogen of ethyne as a proton. The pair of the C-H bond stays behind on carbon.
+id: amide-and-ethyne
+name: the amide ion and ethyne
+states:
+  - smiles: "[NH2-:1].[H:2][C:3]#[CH:4]"
+    xy: {1: [0, 0], 2: [1.9, 0], 3: [2.9, 0], 4: [4.05, 0]}
+    arrows:
+      - {from: 1, to: 1-2}
+      - {from: 2-3, to: 3}
+  - smiles: "[NH2:1][H:2].[C-:3]#[CH:4]"
+    xy: {1: [0, 0], 2: [1, 0], 3: [2.5, 0], 4: [3.65, 0]}

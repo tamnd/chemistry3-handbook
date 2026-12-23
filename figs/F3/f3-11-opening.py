@@ -7,7 +7,7 @@ from _f3_11 import IN, IODINE, OUT, bottle, house, mean, tint
 from chb.figlib import FULL, figure
 
 
-@figure("f3-11-opening", size=(FULL, 3.0),
+@figure("f3-11-opening", size=(FULL, 3.0), kind="drawing",
         alt="In the middle a bottle of tablets. Around it stand eleven small houses, each with the code of a laboratory and one number: "
             "105, 136, 124, 141, 131, 204, 103, 140, 148, 131 and 124. The house with 204 has another colour.")
 def opening(c):

@@ -38,7 +38,7 @@ Việc đầu tiên: một người lớn ngồi ở bàn từ lúc mở chai đ
 
 | Thứ cần có | Lượng | Dùng cho |
 | --- | --- | --- |
-| Viên vitamin C, không phải viên sủi | 1 viên 1000 mg | dung dịch vitamin C |
+| Viên vitamin C, không phải loại sủi bọt | 1 viên 1000 mg | dung dịch vitamin C |
 | Cồn iodine màu nâu, 2 phần trăm | 4,5 mL | dung dịch iodine |
 | Nước oxy già mới, 3 phần trăm | 41 mL | cốc B |
 | Tinh bột ngô hoặc khoai tây | 2 thìa cà phê gạt ngang (dưới 10 g) | nước tinh bột |

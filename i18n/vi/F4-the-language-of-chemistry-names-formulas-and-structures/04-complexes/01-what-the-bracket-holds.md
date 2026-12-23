@@ -110,7 +110,7 @@ Hai ý tưởng cho muối có ba phân tử ammonia. Ở hình mạch, vẫn c�
 
 Mạch ngắn lại, nhưng vẫn còn đầu mạch. Vậy phải có một chloride tự do. Trong hình của Werner, ba phân tử ammonia và ba chlorine lấp đầy sáu chỗ, không còn gì ở ngoài, và không có gì tự do. Một ý tưởng nói một, ý tưởng kia nói không.
 
-Hai người bạn đã thử điều này bằng dòng điện. Ion mang dòng điện đi qua nước, và muối cho càng nhiều ion thì dung dịch dẫn điện càng tốt. Họ so sánh các dung dịch có cùng số đơn vị công thức. Với muối có ba phân tử ammonia, họ dùng nitrite, $\ce{NO2-}$, thay cho chloride [@wernermiolati1893]. Muối có một ion ngoài ngoặc cho giá trị gần 100 theo đơn vị của họ, còn muối có hai ion cho khoảng 250. Muối cam, có ba ion, cho 432 [@wernermiolati1894]. Còn $\ce{[Co(NO2)3(NH3)3]}$ cho 7. Gần như không có gì. Cái đầu mạch kia không tồn tại.
+Hai người bạn đã thử điều này bằng dòng điện. Ion mang dòng điện đi qua nước, và muối cho càng nhiều ion thì dung dịch dẫn điện càng tốt. Họ so sánh các dung dịch có cùng số đơn vị công thức. Với muối có ba phân tử ammonia, họ dùng nitrite, $\ce{NO2-}$, thay cho chloride [@wernermiolati1893]. Muối có một ion ngoài ngoặc cho giá trị gần 100 theo đơn vị của họ, còn muối có hai ion cho khoảng 250. Muối cam, có ba ion ở ngoài, cho 432 [@wernermiolati1894]. Còn $\ce{[Co(NO2)3(NH3)3]}$ cho 7. Gần như không có gì. Cái đầu mạch kia không tồn tại.
 
 @fig:cpx-page là hai bảng của họ.
 

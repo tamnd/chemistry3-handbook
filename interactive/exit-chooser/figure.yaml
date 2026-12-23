@@ -1,0 +1,82 @@
+# O1, chapter 13. Three alcohols and five helpers. The program holds the table of the still picture figs/O1/o1-13-exit-chooser.py: the group in the product, the
+# hand, and whether the bond between carbon and oxygen breaks.
+inputs:
+  - key: alcohol
+    label: {en: "Alcohol: 1 primary, 2 secondary, 3 tertiary", vi: "Alcohol: 1 bậc một, 2 bậc hai, 3 bậc ba"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: helper
+    label: {en: "Helper, 1 to 5 from the left", vi: "Chất giúp, 1 đến 5 từ trái sang"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: breaks
+    label: {en: "Bonds C−O that break in the alcohol", vi: "Số liên kết C−O bị cắt trong alcohol"}
+    digits: 0
+say:
+  a1h1:
+    en: "OH⁻ is a poor leaving group, and bromide gets no place."
+    vi: "OH⁻ là nhóm rời kém, nên bromide không có chỗ vào."
+  a2h1:
+    en: "OH⁻ is a poor leaving group, and bromide gets no place."
+    vi: "OH⁻ là nhóm rời kém, nên bromide không có chỗ vào."
+  a3h1:
+    en: "OH⁻ is a poor leaving group, and bromide gets no place."
+    vi: "OH⁻ là nhóm rời kém, nên bromide không có chỗ vào."
+  a1h2:
+    en: "The proton makes water the leaving group, and bromide comes from behind in the same step. It needs heat."
+    vi: "Proton biến nhóm rời thành nước, và bromide vào từ phía sau trong cùng một bước. Cần đun nóng."
+  a2h2:
+    en: "Water leaves, partly before bromide comes. The product is a mixture of both hands."
+    vi: "Nước rời đi, một phần trước khi bromide vào. Sản phẩm là hỗn hợp của cả hai dạng đối quang."
+  a3h2:
+    en: "Fast: water leaves first, and the tertiary cation waits for bromide."
+    vi: "Nhanh: nước rời đi trước, và cation bậc ba chờ bromide."
+  a1h3:
+    en: "The oxygen atom stays on its carbon atom and gets a good exit for the next step."
+    vi: "Nguyên tử oxygen vẫn ở trên nguyên tử carbon và có sẵn lối ra tốt cho bước sau."
+  a2h3:
+    en: "No bond at the middle breaks, so the hand is kept."
+    vi: "Không liên kết nào ở tâm bị cắt, nên cấu hình được giữ."
+  a3h3:
+    en: "There is no room for the large sulfonyl group beside three carbon groups."
+    vi: "Không đủ chỗ cho nhóm sulfonyl lớn bên cạnh ba nhóm carbon."
+  a1h4:
+    en: "Phosphorus takes the oxygen atom, and bromide comes from behind."
+    vi: "Phosphorus giữ nguyên tử oxygen, và bromide vào từ phía sau."
+  a2h4:
+    en: "Bromide comes from behind, so the hand is turned."
+    vi: "Bromide vào từ phía sau, nên cấu hình bị đảo."
+  a3h4:
+    en: "Bromide cannot come from behind here. Take the acid with bromide."
+    vi: "Ở đây bromide không vào được từ phía sau. Hãy chọn acid có bromide."
+  a1h5:
+    en: "The by-products are gases, and the chloride stays in the flask."
+    vi: "Các sản phẩm phụ là khí, còn dẫn xuất chloro ở lại trong bình."
+  a2h5:
+    en: "With a base such as pyridine, chloride comes from behind, and the hand is turned."
+    vi: "Khi có base như pyridine, chloride vào từ phía sau, và cấu hình bị đảo."
+  a3h5:
+    en: "Chloride cannot come from behind here, and a neighbour loses a proton instead."
+    vi: "Ở đây chloride không vào được từ phía sau, và nhóm bên cạnh mất một proton."
+checks:
+  - in: {alcohol: 1, helper: 1}
+    out: {breaks: 0, say: a1h1}
+  - in: {alcohol: 1, helper: 3}
+    out: {breaks: 0, say: a1h3}
+  - in: {alcohol: 2, helper: 2}
+    out: {breaks: 1, say: a2h2}
+  - in: {alcohol: 2, helper: 3}
+    out: {breaks: 0, say: a2h3}
+  - in: {alcohol: 2, helper: 4}
+    out: {breaks: 1, say: a2h4}
+  - in: {alcohol: 3, helper: 2}
+    out: {breaks: 1, say: a3h2}
+  - in: {alcohol: 3, helper: 3}
+    out: {breaks: 0, say: a3h3}
+  - in: {alcohol: 3, helper: 5}
+    out: {breaks: 0, say: a3h5}

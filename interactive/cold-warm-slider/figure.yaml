@@ -1,0 +1,48 @@
+# O1, chapter 11. The shares of the near and the far product of buta-1,3-diene and hydrogen bromide against the time. The two hills
+# differ by RT ln(71/29) at 0 degrees and the two valleys by RT ln(85/15) at 40 degrees, as in the examples of the text. All cations
+# are taken as formed at once. The way back from the near product is 95 kJ/mol high: assumed, not measured. The rate follows from the
+# equation of Eyring. The still picture is figs/O1/o1-11-cold-warm-slider.py.
+inputs:
+  - key: celsius
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: -20
+    max: 60
+    step: 10
+    start: 0
+  - key: power
+    label: {en: "Time: 10 to this power, in seconds", vi: "Thời gian: 10 mũ số này, tính bằng giây"}
+    min: 0
+    max: 8
+    step: 0.25
+    start: 5
+readout:
+  - key: near
+    label: {en: "Near product", vi: "Sản phẩm gần"}
+    unit: "%"
+    digits: 0
+  - key: far
+    label: {en: "Far product", vi: "Sản phẩm xa"}
+    unit: "%"
+    digits: 0
+  - key: lead
+    label: {en: "The near product is the main one for", vi: "Sản phẩm gần là sản phẩm chính trong"}
+    unit: "h"
+    digits: 2
+say:
+  hills:
+    en: "The mixture is still as the hills made it. The lower hill rules: kinetic control."
+    vi: "Hỗn hợp vẫn như lúc các đỉnh năng lượng tạo ra nó. Đỉnh thấp hơn quyết định: kiểm soát động học."
+  between:
+    en: "Molecules go back and over the other hill. The mixture is on its way."
+    vi: "Các phân tử quay lại và vượt qua đỉnh kia. Hỗn hợp đang thay đổi."
+  valleys:
+    en: "The mixture has come to rest. The lower valley rules: thermodynamic control."
+    vi: "Hỗn hợp đã ổn định. Thung lũng thấp hơn quyết định: kiểm soát nhiệt động."
+# Computed with a second program, in Python: at 0 degrees 71 to 29 at the start; at 40 degrees 15 to 85 at the end.
+checks:
+  - in: {celsius: 0, power: 0}
+    out: {near: 70.99992460461392, far: 29.000075395386077, lead: 95.65004354333595, say: hills}
+  - in: {celsius: 20, power: 4.5}
+    out: {near: 38.79350657848383, lead: 4.749865211221602, say: between}
+  - in: {celsius: 40, power: 8}
+    out: {near: 15, far: 85, lead: 0.34430901550516163, say: valleys}

@@ -1,0 +1,2 @@
+- Added: Chapter 7 of F4, "Arrows", in Vietnamese, with the Vietnamese labels of 42 figures and the Vietnamese texts of three interactive figures.
+- Fixed: small repairs in the Vietnamese text of Chapters 4, 5 and 6 of F4 after a second reading, and an alt text of Chapter 7 in English that was cut off.

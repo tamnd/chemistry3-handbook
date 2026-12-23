@@ -20,7 +20,7 @@ For five readings the middle of the crowd is at 1.4, for 24 at 2.2, and for 100 
 
 ## The test of Grubbs {#sec:odd-grubbs-test}
 
-Frank Grubbs, a statistician, worked out such a limit in 1950 [@nistgrubbs]. The idea is this. Suppose that all readings come from one bell. Find the distance that the farthest reading passes in only 5 of 100 such sets. That distance is the limit for this $N$. If your $G$ is larger, then either you have met one of the rare sets, or the far value does not belong to the bell.
+Frank Grubbs, a statistician, worked out such a limit in 1950, and the [test of Grubbs]{.idx} uses it [@nistgrubbs]. The idea is this. Suppose that all readings come from one bell. Find the distance that the farthest reading passes in only 5 of 100 such sets. That distance is the limit for this $N$. If your $G$ is larger, then either you have met one of the rare sets, or the far value does not belong to the bell.
 
 | $N$ | 3 | 4 | 5 | 6 | 7 | 8 | 10 | 15 | 20 | 24 | 30 | 50 | 100 |
 | ------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ The mean is 3.44 and $s = 0.60$, so $G = 2.58$. The limit for nine is 2.22. The 
 Eight readings in a heap, a ninth at 5.0, and a tenth. Above, the tenth is 3.6, and the 5.0 lies beyond the limit. Below, the tenth is 5.0 too, and the limit has moved out past both. The grey zone goes from the mean to the limit on each side. All numbers are made up.
 :::
 
-Each of the two far values pulls the mean towards itself and makes $s$ large, and so it covers the other one. Statisticians call this masking. The test of Grubbs is made for one far value. With two of them on the same side it can go blind. NIST gives the same warning [@nistoutliers].
+Each of the two far values pulls the mean towards itself and makes $s$ large, and so it covers the other one. Statisticians call this [masking]{.idx}. The test of Grubbs is made for one far value. With two of them on the same side it can go blind. NIST gives the same warning [@nistoutliers].
 
 The median and the MAD are not deceived. For the ten readings the median is 3.3 and 1.4826 MAD is 0.22, so both far values lie nearly eight widths out. So this is the better tool for a first look at a new set. Count the distances from the median in units of 1.4826 MAD, and look again at each reading that lies more than 3.5 such units out [@nistoutliers]. In the flour that marks 28.95 and also 5.28, which lies 3.6 units out. The mark is a sign to look for a cause. It has no exact percent, as the limit of Grubbs has.
 

@@ -1,0 +1,11 @@
+# Two chlorine atoms meet and make a bond.
+id: two-chlorine-atoms-meet
+name: two chlorine atoms meet
+states:
+  - smiles: "[Cl:1].[Cl:2]"
+    xy: {1: [0, 0], 2: [1.7, 0]}
+    arrows:
+      - {from: 1, to: 1-2, electrons: 1}
+      - {from: 2, to: 1-2, electrons: 1}
+  - smiles: "[Cl:1][Cl:2]"
+    xy: {1: [0, 0], 2: [1.1, 0]}

@@ -16,7 +16,7 @@ Mọi nguyên tử trừ carbon đều giữ chữ của mình: nitơ, oxygen, l
 Hai phân tử có chữ cái. Hydrogen ở N, O hay S thì viết ra. Hydrogen ở carbon vẫn ẩn như trước.
 :::
 
-Vì sao ta giấu hydrogen ở carbon mà lại viết ra những hydrogen kia? Một lí do là chỗ trống trên giấy. Trong các phân tử của sự sống và của thuốc men, phần lớn hydrogen nằm ở carbon, nên giấu chúng đi thì tiết kiệm được gần hết mực. Lí do kia là việc chúng làm. Hydrogen của nhóm OH dễ sang phân tử khác, chẳng hạn trong một cốc giấm, còn các hydrogen của hexane thì ở yên tại chỗ. Vì thế nhà hoá học tìm loại thứ nhất.
+Vì sao ta giấu hydrogen ở carbon mà lại viết ra những hydrogen kia? Một lí do là chỗ trống trên giấy. Trong các phân tử của sự sống và của thuốc men, phần lớn hydrogen nằm ở carbon, nên giấu chúng đi thì tiết kiệm được gần hết mực. Lí do kia là việc chúng làm. Hydrogen của nhóm OH dễ sang phân tử khác, chẳng hạn trong một cốc giấm, còn các hydrogen của hexane thì ở yên tại chỗ. Vì thế nhà hoá học để mắt đến loại thứ nhất.
 
 ::: example ex:ske-diclofenac (Cộng phần ẩn với phần được viết)
 Hãy đọc công thức của diclofenac từ khung của nó trong @fig:ske-letters.
@@ -49,7 +49,7 @@ Với carbon, con số là bốn. Các nguyên tử có chữ cũng có con số
 | O, S | 2 | 2 |
 | F, Cl, Br, I | 1 | 3 |
 
-Hai con số trong cùng một hàng luôn có tổng bằng bốn. Nguyên tử có lớp vỏ ngoài đủ thì có bốn cặp electron quanh nó, và mỗi cặp là một liên kết hoặc một cặp tự do.
+Hai con số trong cùng một hàng luôn có tổng bằng bốn. Nguyên tử có lớp ngoài cùng đủ thì có bốn cặp electron quanh nó, và mỗi cặp là một liên kết hoặc một cặp tự do.
 
 Bảng này không đúng cho mọi phân tử. Lưu huỳnh trong sulfuric acid có nhiều hơn hai liên kết, và có những hợp chất mà chlorine có nhiều hơn một. Nhưng với hầu hết các phân tử trong bếp hay trong hiệu thuốc thì bảng đúng, và nó tìm ra lỗi chỉ trong một giây.
 
@@ -87,7 +87,7 @@ Oxygen trong ba phân tử. Kém bảng một liên kết thì thêm một cặp
 
 Bạn tính được dấu ấy. Đó là [[formal-charge>|điện tích hình thức]] của nguyên tử, và bạn tìm nó bằng cách so số electron nguyên tử mang tới với số electron nó giữ lại. Nguyên tử oxygen mang tới 6. Trong ion acetate, chữ O có dấu trừ giữ ba cặp tự do của mình, tức 6 electron, và một electron của liên kết. Vậy là 7, nhiều hơn lúc mang tới một, nên điện tích là −1. Với nitơ trong ion ammonium thì mang tới 5 và giữ 4, vậy là +1.
 
-Hằng ngày thì một quy tắc ngắn hơn là đủ. *Hơn bảng một liên kết là dấu cộng, kém bảng một liên kết là dấu trừ.* Quy tắc này đúng cho N, O, S và các halogen, vì lớp vỏ của chúng luôn đủ. Nó không đúng cho carbon: bạn đã thấy ở @sec:ske-charge rằng carbon mang dấu cộng và carbon mang dấu trừ đều có ba liên kết.
+Hằng ngày thì một quy tắc ngắn hơn là đủ. *Hơn bảng một liên kết là dấu cộng, kém bảng một liên kết là dấu trừ.* Quy tắc này đúng cho N, O, S và các halogen, vì lớp ngoài cùng của chúng luôn đủ. Nó không đúng cho carbon: bạn đã thấy ở @sec:ske-charge rằng carbon mang dấu cộng và carbon mang dấu trừ đều có ba liên kết.
 
 @fig:ske-acetate cho thấy chuyện gì xảy ra trong giấm. Một số ít phân tử acetic acid (axit axetic) trao một $\ce{H+}$ cho nước. Khung của ion là khung của acid, bớt một H và thêm một dấu trừ. Nếu bạn chỉ đổi một trong hai, bạn đã vẽ một thứ không có thật.
 
@@ -95,7 +95,7 @@ Hằng ngày thì một quy tắc ngắn hơn là đủ. *Hơn bảng một liê
 Acetic acid và ion của nó. Hydrogen ra đi mà không mang theo electron của mình, nên điện tích ở lại.
 :::
 
-Nhân tiện, dấu trừ không ở hẳn tại một oxygen. Ion này có hình vẽ thứ hai với dấu trừ ở chữ O kia, và cả hai hình cùng chỉ một ion có hai oxygen như nhau. Đó là sự [[resonance>|cộng hưởng]], và mục sau có trường hợp nổi tiếng nhất của nó.
+Nhân tiện, dấu trừ không ở hẳn tại một oxygen. Ion này có hình vẽ thứ hai với dấu trừ ở chữ O kia, và cả hai đều là hình của cùng một ion, trong đó hai oxygen như nhau. Đó là sự [[resonance>|cộng hưởng]], và mục sau có trường hợp nổi tiếng nhất của nó.
 
 ## Chữ viết tắt {#sec:ske-short}
 

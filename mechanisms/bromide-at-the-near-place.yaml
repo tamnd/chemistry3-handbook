@@ -1,0 +1,10 @@
+# The pair of bromide goes to the carbon beside the new hydrogen: 3-bromobut-1-ene.
+id: bromide-at-the-near-place
+name: bromide at the second carbon
+states:
+  - smiles: "[CH3:1][CH+:2][CH:3]=[CH2:4].[Br-:5]"
+    xy: {1: [0, 0], 2: [0.95, 0.5], 3: [1.9, 0], 4: [2.85, 0.5], 5: [0.95, 2.2]}
+    arrows:
+      - {from: 5, to: 2-5}
+  - smiles: "[CH3:1][CH:2]([Br:5])[CH:3]=[CH2:4]"
+    xy: {1: [0, 0], 2: [0.95, 0.5], 3: [1.9, 0], 4: [2.85, 0.5], 5: [0.95, 1.6]}

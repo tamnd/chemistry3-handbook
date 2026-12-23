@@ -14,7 +14,7 @@ The kit of the home labs. A large dot means that the lab of this chapter uses th
 
 | Kit | What it holds for this volume | Our estimate |
 | :--------------- | :----------------------------------------------- | :------------ |
-| Kitchen and desk | a kitchen scale with a battery, a plastic measuring jug, table salt, 20 coins of one kind, tea bags, aluminium foil, paper bags, a large weak fridge magnet, scissors, a ruler | it is there |
+| Kitchen and desk | a kitchen scale with a battery, a plastic measuring jug, table salt, 20 coins (their kinds are named below), tea bags, aluminium foil, paper bags, a large weak fridge magnet, scissors, a ruler | it is there |
 | Measuring | a pocket scale with steps of 0.01 g, two plastic syringes of 10 mL without needles | 15 US dollars |
 | Pharmacy | gloves, safety glasses for everybody at the table | 10 US dollars |
 | Models, for Chapter 13 only | modelling clay, 30 g | 5 US dollars |
@@ -25,7 +25,7 @@ Three notes for the shop:
 
 - **The syringe** is new and in its packet. It has no needle and never had one. Write "lab" on it. It never goes back to medicine or food.
 - **The jug** is of plastic. A glass jug on a wet floor is a cut in waiting.
-- **The coins** are of one kind and from your purse. No lab cuts, files, heats or paints them, so you can spend them afterwards.
+- **The coins** are from your purse. Chapter 4 needs ten of one kind and Chapter 10 needs twenty of one kind. Chapter 12 needs ten of a light kind and ten of a heavy kind. No lab cuts, files, heats or paints them, so you can spend them afterwards.
 
 ## How to choose a scale
 

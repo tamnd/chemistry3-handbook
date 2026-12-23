@@ -32,7 +32,7 @@ Vì sao muối này màu cam mà muối bên cạnh lại màu tía? Vì sao có
 
 Cuốn sách mở của Flowers và các tác giả khác có một chương về các kim loại chuyển tiếp, ở đó nói về phức chất cùng với tên, các dạng và màu của chúng [@flowers2019]. *Chemical Principles* của Atkins, Jones và Laverman cũng nói về những điều ấy trong phần về khối d [@atkins2016]. Chúng tôi không lấy bài tập nào từ hai cuốn này. Bài giảng Nobel của Werner đọc được miễn phí bằng tiếng Anh [@nobel1913]. Sau chương này, bạn theo dõi được một phần lớn bài giảng ấy, và các hình vẽ trong đó trông giống hình trong sách này.
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. Trên gói muối ăn, nhà sản xuất có thể in "E 536", "potassium ferrocyanide" hoặc "potassium hexacyanidoferrate(II)". Với người mua chưa đọc chương này, cách ghi nào trung thực nhất? Với người đã đọc, cách ghi nào có ích nhất?
 2. Werner đã đếm được hai dạng ở hơn hai mươi dãy muối và viết rằng vấn đề đã ngã ngũ. Với bạn, bao nhiêu dãy thì đủ? Bạn còn muốn thấy điều gì nữa?

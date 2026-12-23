@@ -47,7 +47,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. A liquid has a mass of 40.0 g and a volume of 50.0 mL. What is its density? Volume S15 has the density.
+1. A liquid has a mass of 40.0 g and a volume of 50.0 mL. What is its density? Volume physics3:S9 has the density.
 2. Write 0.0775 mm in micrometres. One millimetre has 1000 of them.
 3. Water in a glass cylinder is higher at the wall than in the middle. At which height do you read the volume? Volume S23 has the burette and the pipette.
 4. Between which two tenths does $\sqrt{0.08}$ lie?

@@ -1,0 +1,1 @@
+- Changed: GitHub runs the full check only for a release, and no longer for each pull request.

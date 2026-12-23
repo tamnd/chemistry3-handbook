@@ -10,7 +10,7 @@ Nền một gian bếp rộng có bao nhiêu viên gạch? Bạn không phải �
 
 Viên pin đã cho số hạt trong một mol chính xác đến 3 phần trăm. Cách tốt nhất mà người ta tìm được lại chính là cách đếm gạch. Nền nhà là một tinh thể silicon. Còn viên gạch là một khối lập phương nhỏ đến mức 1,8 triệu khối xếp cạnh nhau mới được một milimét.
 
-Trước khi đọc tiếp, bạn hãy chọn. Muốn chắc chắn tám chữ số thì phải đo cái gì tốt nhất: tinh thể nặng bao nhiêu, tinh thể to bao nhiêu, hay một khối nhỏ to bao nhiêu?
+Trước khi đọc tiếp, bạn hãy chọn. Muốn chắc chắn tám chữ số thì phải đo cái gì chính xác nhất: tinh thể nặng bao nhiêu, tinh thể to bao nhiêu, hay một khối nhỏ to bao nhiêu?
 
 ## Viên gạch làm bằng nguyên tử
 
@@ -113,7 +113,7 @@ Câu hỏi rất đơn giản. Số hạt trong một mol là bao nhiêu, và b�
 4. **Silicon thường.** Lấy $a = 5{,}431\,020\,511\times10^{-8}$ cm, giá trị của silicon tự nhiên [@codata2022]. Khối lượng riêng là 2,33 g/cm³, nên nó có thể nằm bất cứ đâu từ 2,325 đến 2,335. Mấy chữ số của $N_\mathrm{A}$ là chắc? Sau đó giả sử có người cho bạn khối lượng riêng hoàn hảo. Khối lượng mol, với khoảng từ 28,084 đến 28,086 g/mol, làm hỏng chữ số nào?
 5. **Một phần triệu.** Kéo dài cạnh ô mạng của quả thứ nhất thêm một phần triệu rồi tính lại. $N_\mathrm{A}$ xê dịch bao nhiêu? Hãy nói vì sao trước khi xem phần dưới.
 6. **Bảng kê.** Cộng bình phương của sáu sai số rồi lấy căn, như trong @eq:mol-budget. Phần nào chiếm hơn một nửa tổng các bình phương? Nếu phần ấy giảm một nửa thì sai số chung còn bao nhiêu?
-7. **Đây có phải là phép thử không?** Một bảng hằng số cho thể tích một mol silicon tự nhiên là $V_\mathrm{m} = 12{,}058\,831\,99(60)$ cm³/mol [@codata2022]. Đưa nó vào @eq:mol-silicon cùng với cạnh ở bước 4. Kết quả đáng kinh ngạc. Có nên tin nó không? Hãy tìm câu trả lời bằng cách nghĩ xem người ta lấy đâu ra $V_\mathrm{m}$ ấy.
+7. **Đây có phải là phép thử không?** Một bảng hằng số cho thể tích một mol silicon tự nhiên là $V_\mathrm{m} = 12{,}058\,831\,99(60)$ cm³/mol [@codata2022]. Thay nó vào @eq:mol-silicon cùng với cạnh ở bước 4. Kết quả đáng kinh ngạc. Có nên tin nó không? Hãy tìm câu trả lời bằng cách nghĩ xem người ta lấy đâu ra $V_\mathrm{m}$ ấy.
 8. **Trong quả cầu có bao nhiêu?** Tìm số nguyên tử trong quả thứ nhất. Rồi tìm xem có bao nhiêu ô mạng xếp cạnh nhau dọc theo đường kính, từ bên này sang bên kia.
 
 :::

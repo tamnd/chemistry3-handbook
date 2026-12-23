@@ -84,7 +84,7 @@ Một vòng sáu carbon có hai nhóm $\ce{CH3}$, ở đỉnh 1 và đỉnh 3. �
 :::
 
 ::: exercise exr:dep-three-on-chair {level=2 kind=data}
-Vòng phẳng trong @fig:dep-problem-chairs có ba nhóm. Trong các chiếc ghế từ A đến D, những chiếc nào chỉ cùng chất ấy? Với mỗi chiếc ghế sai, hãy nói nó chỉ cái gì và lỗi nào dẫn đến nó.
+Vòng phẳng trong @fig:dep-problem-chairs có ba nhóm. Trong các chiếc ghế từ A đến D, những chiếc nào biểu diễn đúng chất ấy? Với mỗi chiếc ghế sai, hãy nói nó là hình của cái gì và lỗi nào dẫn đến nó.
 :::
 
 ::: figure fig:dep-problem-chairs {fig=f4-06-problem-chairs width=1}
@@ -130,7 +130,7 @@ Tartaric acid (axit tactric) trong quả nho là 2,3-dihydroxybutanedioic acid, 
 Ở @ex:dep-quarter-turn, với bốn nhóm của alanine, xoay một phần tư vòng cần ba lần đổi chỗ.
 
 1. Hãy chứng tỏ rằng xoay chữ thập một phần tư vòng thì luôn được ảnh trong gương, bất kể bốn nhóm khác nhau ấy là gì, và không ai tìm được một cách có số lần đổi chỗ chẵn.
-2. Bạn xoay chữ thập một phần tư vòng *và* lật úp nó. Bây giờ nó chỉ cái gì?
+2. Bạn xoay chữ thập một phần tư vòng *và* lật úp nó. Bây giờ nó là hình của cái gì?
 3. Có người xoay chữ thập ba phần tư vòng. Bạn có cần đếm lại từ đầu không?
 :::
 
@@ -149,7 +149,7 @@ Decane (đecan), $\ce{C10H22}$, là một mạch mười carbon. Ta chỉ vẽ n
 ::: exercise exr:dep-computer {level=3 kind=context views=true}
 Một chương trình đơn giản biết đọc hình vẽ. Nó biết các chữ cái, nét thường và nét nêm. Nơi các vạch gặp nhau mà không có chữ, nó đặt một carbon, và nó thêm những hydrogen còn thiếu. Nó chưa từng nghe nói đến Fischer, Haworth hay dạng ghế. Với nó, một nét thường chẳng cho biết gì về lên hay xuống.
 
-1. Nó hiểu thế nào chữ thập của L-alanine, chiếc thang của D-glucose, vòng Haworth của β-D-glucose và chiếc ghế của menthol? Với mỗi hình, hãy nói đối với chương trình thì hình ấy có thể chỉ bao nhiêu chất.
+1. Nó hiểu thế nào chữ thập của L-alanine, chiếc thang của D-glucose, vòng Haworth của β-D-glucose và chiếc ghế của menthol? Với mỗi hình, hãy nói đối với chương trình thì hình ấy có thể là của bao nhiêu chất.
 2. Vẽ lại bốn hình ấy sao cho chương trình không mất gì.
 3. Chương trình ngốc, hay hình vẽ dở? Hãy viết ba câu cho người đã vẽ.
 :::

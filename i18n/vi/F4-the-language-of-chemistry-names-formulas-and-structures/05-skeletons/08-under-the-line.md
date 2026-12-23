@@ -30,7 +30,7 @@ Một mạch carbon không có vòng và không có vạch đôi chứa được
 | 34 | citric acid | $\ce{C6H8O7}$ | 52 | theobromine | $\ce{C7H8N4O2}$ |
 | 35 | lactic acid | $\ce{C3H6O3}$ | 53 | nicotinic acid | $\ce{C6H5NO2}$ |
 | 36 | stearic acid | $\ce{C18H36O2}$ | 54 | glucose | $\ce{C6H12O6}$ |
-| 37 | ethyl acetate | $\ce{C4H8O2}$ | 55 | đường | $\ce{C12H22O11}$ |
+| 37 | ethyl acetate | $\ce{C4H8O2}$ | 55 | đường ăn (sucrose) | $\ce{C12H22O11}$ |
 | 38 | acetone | $\ce{C3H6O}$ | 56 | vitamin C | $\ce{C6H8O6}$ |
 | 39 | vanillin | $\ce{C8H8O3}$ | 57 | alanine | $\ce{C3H7NO2}$ |
 | 40 | cinnamaldehyde | $\ce{C9H8O}$ | 58 | sodium glutamate | $\ce{NaC5H8NO4}$ |

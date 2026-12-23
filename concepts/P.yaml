@@ -1140,6 +1140,7 @@
 - id: integrated-rate-law
   term:
     en: integrated rate law
+    vi: định luật tốc độ dạng tích phân
   forms:
     en: [integrated rate laws]
   home: P4/02-the-shape-of-a-fading-line
@@ -1147,6 +1148,7 @@
 - id: steady-state-approximation
   term:
     en: steady-state approximation
+    vi: phép gần đúng trạng thái dừng
   home: P4/06-the-ingredient-that-you-never-see
   prerequisites: [reaction-mechanism]
 - id: transition-state
@@ -1157,6 +1159,192 @@
     en: [transition states]
   home: P4/08-over-the-pass
   prerequisites: [activation-energy]
+- id: initial-rate
+  term:
+    en: initial rate
+    vi: tốc độ đầu
+  forms:
+    en: [initial rates]
+  home: P4/01-what-is-a-rate
+  prerequisites: [rate-of-reaction]
+- id: isolation-method
+  term:
+    en: isolation method
+    vi: phương pháp cô lập
+  home: P4/02-the-shape-of-a-fading-line
+  prerequisites: [order-of-reaction]
+- id: molecularity
+  term:
+    en: molecularity
+    vi: phân tử số
+  home: P4/04-one-step-or-many
+  prerequisites: [elementary-step]
+- id: detailed-balance
+  term:
+    en: detailed balance
+    vi: cân bằng chi tiết
+  home: P4/04-one-step-or-many
+  prerequisites: [elementary-step, equilibrium-constant]
+- id: pre-equilibrium
+  term:
+    en: pre-equilibrium
+    vi: cân bằng nhanh ở bước đầu
+  forms:
+    en: [pre-equilibria]
+  home: P4/06-the-ingredient-that-you-never-see
+  prerequisites: [reaction-mechanism, detailed-balance]
+- id: rate-control
+  term:
+    en: rate control
+    vi: mức kiểm soát tốc độ
+  home: P4/06-the-ingredient-that-you-never-see
+  prerequisites: [rate-determining-step]
+- id: collision-frequency
+  term:
+    en: collision frequency
+    vi: tần số va chạm
+  forms:
+    en: [collision frequencies]
+  home: P4/07-counting-collisions
+  prerequisites: [rate-constant]
+- id: steric-factor
+  term:
+    en: steric factor
+    vi: thừa số không gian
+  forms:
+    en: [steric factors]
+  home: P4/07-counting-collisions
+  prerequisites: [collision-frequency, activation-energy]
+- id: eyring-equation
+  term:
+    en: Eyring equation
+    vi: phương trình Eyring
+  home: P4/08-over-the-pass
+  prerequisites: [transition-state]
+- id: gibbs-energy-of-activation
+  term:
+    en: Gibbs energy of activation
+    vi: năng lượng Gibbs hoạt hoá
+  forms:
+    en: [Gibbs energies of activation]
+  home: P4/08-over-the-pass
+  prerequisites: [eyring-equation]
+- id: entropy-of-activation
+  term:
+    en: entropy of activation
+    vi: entropy hoạt hoá
+  forms:
+    en: [entropies of activation]
+  home: P4/08-over-the-pass
+  prerequisites: [eyring-equation]
+- id: unimolecular-reaction
+  term:
+    en: unimolecular reaction
+    vi: phản ứng đơn phân tử
+  forms:
+    en: [unimolecular reactions]
+  home: P4/09-a-molecule-alone
+  prerequisites: [molecularity]
+- id: fall-off
+  term:
+    en: fall-off
+    vi: vùng suy giảm của hằng số tốc độ
+  home: P4/09-a-molecule-alone
+  prerequisites: [unimolecular-reaction]
+- id: third-body
+  term:
+    en: third body
+    vi: hạt thứ ba
+  forms:
+    en: [third bodies]
+  home: P4/09-a-molecule-alone
+  prerequisites: [elementary-step]
+- id: chain-length
+  term:
+    en: chain length
+    vi: độ dài dây chuyền
+  forms:
+    en: [chain lengths]
+  home: P4/10-chains
+  prerequisites: [chain-reaction]
+- id: chain-branching
+  term:
+    en: chain branching
+    vi: phân nhánh dây chuyền
+  home: P4/10-chains
+  prerequisites: [chain-length]
+- id: inhibitor
+  term:
+    en: inhibitor
+    vi: chất ức chế
+  forms:
+    en: [inhibitors]
+  home: P4/10-chains
+  prerequisites: [chain-length]
+- id: cage-effect
+  term:
+    en: cage effect
+    vi: hiệu ứng lồng
+  home: P4/12-in-a-crowd
+  prerequisites: [elementary-step]
+- id: diffusion-controlled-reaction
+  term:
+    en: diffusion-controlled reaction
+    vi: phản ứng do khuếch tán quyết định
+  forms:
+    en: [diffusion-controlled reactions]
+  home: P4/12-in-a-crowd
+  prerequisites: [rate-constant]
+- id: kinetic-salt-effect
+  term:
+    en: kinetic salt effect
+    vi: hiệu ứng muối động học
+  home: P4/12-in-a-crowd
+  prerequisites: [rate-constant]
+- id: relaxation-time
+  term:
+    en: relaxation time
+    vi: thời gian hồi phục
+  forms:
+    en: [relaxation times]
+  home: P4/13-faster-than-mixing
+  prerequisites: [equilibrium-constant, rate-constant]
+- id: stopped-flow
+  term:
+    en: stopped flow
+    vi: phương pháp dòng dừng
+  forms:
+    en: [stopped-flow]
+  home: P4/13-faster-than-mixing
+  prerequisites: [rate-constant]
+- id: flash-photolysis
+  term:
+    en: flash photolysis
+    vi: quang phân bằng chớp sáng
+  home: P4/13-faster-than-mixing
+  prerequisites: [reaction-intermediate]
+- id: autocatalysis
+  term:
+    en: autocatalysis
+    vi: tự xúc tác
+  home: P4/14-back-and-forth
+  prerequisites: [catalyst]
+- id: oscillating-reaction
+  term:
+    en: oscillating reaction
+    vi: phản ứng dao động
+  forms:
+    en: [oscillating reactions]
+  home: P4/14-back-and-forth
+  prerequisites: [autocatalysis, steady-state-approximation]
+- id: limit-cycle
+  term:
+    en: limit cycle
+    vi: chu trình giới hạn
+  forms:
+    en: [limit cycles]
+  home: P4/14-back-and-forth
+  prerequisites: [oscillating-reaction]
 
 # P7 Electrochemistry
 - id: nernst-equation
