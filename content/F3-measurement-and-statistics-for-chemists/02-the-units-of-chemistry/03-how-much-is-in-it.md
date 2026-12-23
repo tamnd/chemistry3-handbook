@@ -47,10 +47,20 @@ $$ c = \frac{w\,\rho}{M}. $$ {#eq:usi-fraction-to-concentration}
 ::: example ex:usi-syrup (The syrup, from the scale to the pipette)
 The syrup weighs 200 g and fills 162 mL, so its density is $\qty{200}{g}/\qty{0.162}{L} = \qty{1235}{g/L}$. Sugar has 342.3 g/mol. Then
 $$ c = \frac{0.500\times\qty{1235}{g/L}}{\qty{342.3}{g/mol}} = \qty{1.80}{mol/L}. $$
+@fig:usi-one-litre-of-syrup goes the same way in steps.
+
 **Test, the direct way.** 100 g of sugar are $100/342.3 = 0.292$ mol. In 0.162 L this gives $0.292/0.162 = 1.80$ mol/L.
 :::
 
-What happens if you put the bottle in the sun? The liquid gets warmer and swells. No sugar leaves and no water leaves, so the mass fraction stays. But one litre now holds a little less sugar, and the two concentrations go down. For a thin solution the water decides how much: from 20 to 40 °C one litre of water becomes 1.006 L [@nistfluid2026]. A solution that was made with 1000 mg in a litre has 994 mg in a litre when it is warm. Whoever writes a concentration should add the temperature, and whoever has to be free of it uses a scale.
+::: figure fig:usi-one-litre-of-syrup {fig=f3-02-one-litre-of-syrup width=1}
+One litre of the syrup, from its volume to its moles of sugar. Each arrow is one factor. The unit below its line is the unit of the box before it.
+:::
+
+What happens if you put the bottle in the sun? The liquid gets warmer and swells. No sugar leaves and no water leaves, so the mass fraction stays. But one litre now holds a little less sugar, and the two concentrations go down. For a thin solution the water decides how much: from 20 to 40 °C one litre of water becomes 1.006 L [@nistfluid2026]. A solution that was made with 1000 mg in a litre has 994 mg in a litre when it is warm (@fig:usi-bottle-in-the-sun). Whoever writes a concentration should add the temperature, and whoever has to be free of it uses a scale.
+
+::: figure fig:usi-bottle-in-the-sun {fig=f3-02-bottle-in-the-sun width=0.8}
+The same solution, cool and warm. Nothing has left the vessel, but the mark for one litre now has less of the solute below it. The swelling is drawn 20 times too large. Data for water: [@nistfluid2026].
+:::
 
 ## Parts in a million {#sec:usi-parts-in-a-million}
 

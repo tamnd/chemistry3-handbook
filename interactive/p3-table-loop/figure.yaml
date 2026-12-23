@@ -1,0 +1,38 @@
+# P3, chapter 3. A loop of three stations: the elements, ammonia, and nitrogen with liquid water. The reader slides the measured heat of
+# burning ammonia. The still picture is figs/P3/p3-03-table-loop.py. The formation value of water, -285.83 kJ/mol, and the one of
+# ammonia, -45.94 with an error of 0.35, are from Cox, Wagman and Medvedev 1989.
+inputs:
+  - key: heat
+    label: {en: "Measured heat of burning, out (kJ/mol)", vi: "Nhiệt cháy đo được, toả ra (kJ/mol)"}
+    min: 376
+    max: 390
+    step: 0.2
+    start: 385
+readout:
+  - key: value
+    label: {en: "Formation value of ammonia", vi: "Enthalpy tạo thành của ammonia"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: away
+    label: {en: "Away from the table", vi: "Lệch so với bảng"}
+    unit: "%"
+    digits: 1
+say:
+  table:
+    en: "Here the loop closes inside the error of the table. How far may you slide before it leaves the band?"
+    vi: "Tại đây vòng khép kín trong phạm vi sai số của bảng. Bạn có thể kéo xa bao nhiêu trước khi ra khỏi dải này?"
+  high:
+    en: "You measured too much heat, so ammonia stands too high. One percent more heat is not one percent in the answer."
+    vi: "Bạn đo được quá nhiều nhiệt nên ammonia nằm quá cao. Nhiệt nhiều hơn một phần trăm không có nghĩa là đáp số chỉ lệch một phần trăm."
+  low:
+    en: "You measured too little heat, so ammonia stands too low. Look at both percentages: which one is larger, that of your error or that of the answer?"
+    vi: "Bạn đo được quá ít nhiệt nên ammonia nằm quá thấp. Hãy so hai tỉ lệ phần trăm: sai số của phép đo hay của đáp số lớn hơn?"
+# By hand: 1.5 x 285.83 = 428.745. 382.8 - 428.745 = -45.945, 390 - 428.745 = -38.745, 376 - 428.745 = -52.745.
+# Away from -45.94: 0.005 / 45.94 = 0.0109 %, 7.195 / 45.94 = 15.6618 %, 6.805 / 45.94 = 14.8128 %.
+checks:
+  - in: {heat: 382.8}
+    out: {value: -45.945, say: table}
+  - in: {heat: 390}
+    out: {value: -38.745, say: high}
+  - in: {heat: 376}
+    out: {value: -52.745, say: low}

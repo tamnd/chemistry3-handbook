@@ -1,0 +1,45 @@
+# S14, chapter 1. Two hydrogen atoms at a distance d of their nuclei: the energy in eV for one pair, and what it costs to part them.
+# The curve is calculated, from data/P1/pachucki-2010/extract/h2-curve.csv. The still picture is
+# figs/S14/s14-01-ball-in-the-valley.py, and the smooth line through the points is the one of figs/S14/_s14_01.py.
+inputs:
+  - key: d
+    label: {en: "Distance of the nuclei, <var>d</var> (pm)", vi: "Khoảng cách hai hạt nhân, <var>d</var> (pm)"}
+    min: 40
+    max: 400
+    step: 2
+    start: 200
+readout:
+  - key: energy
+    label: {en: "Energy <var>E</var>", vi: "Năng lượng <var>E</var>"}
+    unit: "eV"
+    digits: 2
+  - key: part
+    label: {en: "To part them from here", vi: "Để tách chúng từ đây"}
+    unit: "eV"
+    digits: 2
+say:
+  far:
+    en: "At {d} pm the atoms hardly notice each other. Bring them closer."
+    vi: "Ở {d} pm, hai nguyên tử gần như chưa tác dụng lên nhau. Hãy đưa chúng lại gần."
+  pull:
+    en: "At {d} pm the curve goes down to the left: the pulls win. It costs {part} eV to part the atoms from here."
+    vi: "Ở {d} pm, đường cong dốc xuống về bên trái: lực hút thắng. Từ đây phải tốn {part} eV để tách hai nguyên tử."
+  floor:
+    en: "The lowest place. Pulls and pushes balance, and it costs the most to part the atoms: {part} eV."
+    vi: "Chỗ thấp nhất. Lực hút và lực đẩy cân bằng, và tách hai nguyên tử tốn nhiều năng lượng nhất: {part} eV."
+  push:
+    en: "At {d} pm the atoms are too near, and the pushes win. The curve goes down to the right."
+    vi: "Ở {d} pm, hai nguyên tử quá gần, và lực đẩy thắng. Đường cong dốc xuống về bên phải."
+# The values come from a second program (numpy, the same points). They are those of interactive/valley-of-two-atoms in kJ/mol,
+# divided by 96.485: -273.7 and -2.84 at 50 pm, -458.1 and -4.75 at 74 pm.
+checks:
+  - in: {d: 50}
+    out: {energy: -2.837070877832576, part: 2.837070877832576, say: push}
+  - in: {d: 74}
+    out: {energy: -4.747739952697576, part: 4.747739952697576, say: floor}
+  - in: {d: 120}
+    out: {energy: -3.1037168131482624, part: 3.1037168131482624, say: pull}
+  - in: {d: 200}
+    out: {energy: -0.6028623651176773, part: 0.6028623651176773, say: pull}
+  - in: {d: 350}
+    out: {energy: -0.009243129916968976, part: 0.009243129916968976, say: far}

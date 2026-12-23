@@ -51,7 +51,7 @@ Now put a giver and a taker together. You have both price lists, so you can writ
 
 ::: example ex:pul-salt-costs (The bill for one electron)
 A sodium atom gives its electron to a chlorine atom, and both stay far apart. For one mole the giver costs 495.8 kJ, and the taker brings 348.6 kJ. Is this enough?
-$$ 495.8 - 348.6 = \qty{147.2}{kJ/mol} $$
+$$ \qty{495.8}{} - \qty{348.6}{} = \qty{147.2}{kJ/mol} $$
 are missing. With more digits it is $5.1391 - 3.6127 = 1.5264$ eV for each pair of atoms, which is 147.3 kJ/mol.
 
 Perhaps sodium was a bad choice. Take the best. No element has a cheaper electron than caesium, with 3.894 eV, and none brings more for an extra one than chlorine, with 3.613 eV. Still 0.281 eV are missing, or 27 kJ/mol. @fig:pul-bill-for-one-electron shows both bills.

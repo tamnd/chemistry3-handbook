@@ -1,0 +1,37 @@
+# S14, chapter 9. Water from 20 to 3000 degrees Celsius: first the molecules part, and far later the atoms. The still picture is
+# figs/S14/s14-09-heat-until-it-goes.py, and it has the same sum.
+uses: space
+inputs:
+  - key: t
+    label: {en: "Temperature (°C)", vi: "Nhiệt độ (°C)"}
+    min: 20
+    max: 3000
+    step: 20
+    start: 20
+readout:
+  - key: broken
+    label: {en: "Broken, of 1000 molecules", vi: "Số phân tử bị vỡ trong 1000 phân tử"}
+    digits: 1
+say:
+  liquid:
+    en: "A liquid. The molecules touch, and all of them are whole."
+    vi: "Chất lỏng. Các phân tử chạm nhau, và tất cả đều nguyên vẹn."
+  gas:
+    en: "A gas. The molecules are far apart, and they are the same molecules as in the liquid."
+    vi: "Chất khí. Các phân tử ở xa nhau, và chúng vẫn là những phân tử như trong chất lỏng."
+  few:
+    en: "The first molecules break. They are too few for this picture of 24, so read the number."
+    vi: "Những phân tử đầu tiên bị vỡ. Chúng quá ít để thấy trong hình 24 phân tử này, vì vậy hãy đọc con số."
+  broken:
+    en: "Now the bonds inside give way too. Look for the red pairs of oxygen and the small white pairs of hydrogen."
+    vi: "Bây giờ các liên kết bên trong cũng bị phá vỡ. Hãy tìm những cặp oxygen màu đỏ và những cặp hydrogen nhỏ màu trắng."
+# From a second program (chb Python, the same equation solved by halving): 1000 times the share.
+checks:
+  - in: {t: 20}
+    out: {broken: 0, pairs: 0, say: liquid}
+  - in: {t: 1000}
+    out: {broken: 0.018398481037516484, pairs: 0, say: gas}
+  - in: {t: 2000}
+    out: {broken: 18.5690575440616, pairs: 0, say: few}
+  - in: {t: 3000}
+    out: {broken: 239.84353709728617, pairs: 3, say: broken}

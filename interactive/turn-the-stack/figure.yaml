@@ -1,0 +1,63 @@
+# S14, chapter 8. Packed layers of equal balls, one on the other. The third layer goes above the first one (way 1, as in magnesium)
+# or above hollows that are still free (way 2, as in copper). The figure counts the balls that touch the marked one from the
+# places of the balls. The still picture is figs/S14/s14-08-stack-three-layers.py.
+uses: space
+inputs:
+  - key: layers
+    label: {en: "Layers", vi: "Số lớp"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: way
+    label: {en: "Third layer: 1 as in A, 2 as in B", vi: "Lớp thứ ba: 1 như hình A, 2 như hình B"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: small
+    label: {en: "Balls: 0 full size, 1 small", vi: "Quả cầu: 0 đúng cỡ, 1 nhỏ"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: touch
+    label: {en: "Balls that touch the red one", vi: "Số quả cầu chạm quả màu đỏ"}
+    unit: ""
+    digits: 0
+say:
+  one:
+    en: "One packed layer. The red ball touches {touch} others. Add a layer: its balls sit in the hollows."
+    vi: "Một lớp xếp khít. Quả đỏ chạm {touch} quả khác. Hãy thêm một lớp: các quả của nó nằm trong chỗ lõm."
+  two:
+    en: "The red ball is in the upper layer now. It touches 6 beside it and 3 under it, so {touch} in all."
+    vi: "Giờ quả đỏ ở lớp trên. Nó chạm 6 quả bên cạnh và 3 quả ở dưới, tất cả là {touch}."
+  first:
+    en: "The third layer stands above the first. Tilt the stack until you look from straight above: holes go through all the layers."
+    vi: "Lớp thứ ba nằm ngay trên lớp thứ nhất. Hãy nghiêng cho tới khi nhìn thẳng từ trên xuống: có lỗ xuyên qua mọi lớp."
+  second:
+    en: "The third layer stands above hollows that were free. From straight above no hole goes through. The red ball still touches {touch}."
+    vi: "Lớp thứ ba nằm trên những chỗ lõm còn trống. Nhìn thẳng từ trên xuống không có lỗ nào xuyên qua. Quả đỏ vẫn chạm {touch} quả."
+# By hand: 6 in the own layer, 3 in each layer beside it.
+checks:
+  - in: {layers: 1, way: 1, small: 0}
+    out: {touch: 6, say: one}
+  - in: {layers: 2, way: 1, small: 0}
+    out: {touch: 9, say: two}
+  - in: {layers: 3, way: 1, small: 1}
+    out: {touch: 12, say: first}
+  - in: {layers: 3, way: 2, small: 0}
+    out: {touch: 12, say: second}

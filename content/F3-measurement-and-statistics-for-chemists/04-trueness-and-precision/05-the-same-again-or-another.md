@@ -63,7 +63,11 @@ So five days are more than twice as good as one morning, with the same number of
 
 ## Every sample two times {#sec:tru-duplicates}
 
-Many laboratories analyse each sample two times. One such pair, a [duplicate]{.idx}, says little about the scatter. But over a month there are many pairs, and each belongs to another sample. Can we get one $s$ from pairs whose true values all differ?
+Many laboratories analyse each sample two times. One such pair, a [duplicate]{.idx}, says little about the scatter. But over a month there are many pairs, and each belongs to another sample. Can we get one $s$ from pairs whose true values all differ? In @fig:tru-pairs-of-many-samples the way is already visible: look at the differences and not at the results.
+
+::: figure fig:tru-pairs-of-many-samples {fig=f3-04-pairs-of-many-samples width=0.85}
+Twelve simulated samples, each analysed two times. (a) The two results of a sample lie close together, and the samples lie far apart. (b) The first result minus the second, on a scale that is five times as wide. The samples are gone, and what is left is scatter round zero.
+:::
 
 ::: derivation der:tru-duplicates (One standard deviation from many pairs)
 Each single result scatters with the standard deviation $\sigma$. There are $N$ pairs, and $d$ is the first result of a pair minus the second.

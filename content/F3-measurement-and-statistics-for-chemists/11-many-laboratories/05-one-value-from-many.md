@@ -53,6 +53,12 @@ The uncertainty comes from @eq:man-join: $1/0.1^2 + 1/0.2^2 = 125$, and $1/\sqrt
 Does it make sense? The result lies near the better value. Its uncertainty is a little smaller than the better one of the two. The poor value has helped, but not much. And the two do agree: they are 0.4 apart, and the uncertainty of this gap is $\sqrt{0.1^2+0.2^2} = 0.22$ g.
 :::
 
+What if you choose other votes? @fig:man-best-votes has the uncertainty for each choice. Near its lowest point the curve is flat, so votes that are a little wrong do little harm.
+
+::: figure fig:man-best-votes {fig=f3-11-best-votes width=1}
+The two balances of @ex:man-weights with every possible share of the votes. The lowest point lies at 0.8, which is four votes to one.
+:::
+
 ## Six institutes {#sec:man-six-institutes}
 
 Who has honest uncertainties, if not the national institutes for measurement? Some years ago six of them measured the same mud. In it was a trace of an industrial substance with the short name PCB 28. Each institute gave its value and its own standard uncertainty, in µg in 1 kg [@possolo2015, example E10]. The values are in @fig:man-pcb-institutes.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s1-01-thing-or-material from figs/S1/s1-01-thing-or-material.py, function thing_or_material; fig:cho-thing-or-material -->
-<metadata id="m3-figure">{"name": "s1-01-thing-or-material", "source": "figs/S1/s1-01-thing-or-material.py", "function": "thing_or_material", "labels": ["fig:cho-thing-or-material"], "sha256": "5627f1f38342b89cdc5112336acfa9fc414030a5b1fb270a83ecaaf0f067773c", "kind": "drawing", "alt": "Six cards in two rows. A cup, a flat piece of pink wool, a rubber boot, a flat piece of wood, a flat piece of glass, and an umbrella. Each card has its word."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-thing-or-material", "source": "figs/S1/s1-01-thing-or-material.py", "function": "thing_or_material", "labels": ["fig:cho-thing-or-material"], "sha256": "4e1b384678fdcd2e611c9e9a8b73ecfb29ecaca3ddd3b0f19a6c415052b9e26d", "kind": "drawing", "alt": "Six cards in two rows. A cup, a flat piece of pink wool, a rubber boot, a flat piece of wood, a flat piece of glass, and an umbrella. Each card has its word."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
