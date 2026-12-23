@@ -1,0 +1,15 @@
+key: haar1978
+type: article
+authors: [Lester Haar, John S. Gallagher]
+title: "Thermodynamic properties of ammonia"
+journal: Journal of Physical and Chemical Reference Data
+volume: 7
+issue: 3
+year: 1978
+pages: 635-792
+doi: 10.1063/1.555579
+url: https://srd.nist.gov/jpcrdreprint/1.555579.pdf
+open: true
+note: Tables of ammonia as a liquid and as a gas from the melting point on. The part about earlier measurements also gives densities of the solid.
+uses: 
+  S14/10: "The density of solid ammonia at −79 °C, 0.817 g/cm³, and of the liquid at −76 °C, 1/1.36612 g/cm³."
