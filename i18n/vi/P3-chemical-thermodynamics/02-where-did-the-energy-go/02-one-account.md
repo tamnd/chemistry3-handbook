@@ -60,7 +60,7 @@ Bảng có một cái bẫy ở hai dòng đầu. Bếp mang đến *nhiệt*, v
 ## Ba cuốn sổ {#sec:acc-three-accounts}
 
 **Một viên pin.** Trong đèn pin, viên pin đẩy các electron qua bóng đèn. Đó là công, vì lực đẩy có một hướng. Một viên pin AA mới, khi cho dòng 100 mA, dùng được khoảng 25 giờ [@energizer2018]. Với điện áp trung bình 1,2 V, công điện là
-$$ w = -\qty{1.2}{V} \times \qty{0.100}{A} \times \qty{90{,}000}{s} = \qty{-10{,}800}{J}. $$
+$$ w = -\qty{1.2}{V} \times \qty{0.100}{A} \times \qty{90\,000}{s} = \qty{-10\,800}{J}. $$
 Viên pin cũng hơi ấm lên. Giả sử 1,2 kJ rời nó dưới dạng nhiệt. Khi ấy $\Delta U = -10{,}8 - 1{,}2 = \qty{-12.0}{kJ}$, như trong @fig:acc-battery. Phản ứng hoá học trong pin trả cho cả hai khoản.
 
 ::: figure fig:acc-battery {fig=p3-02-battery-account width=0.96}
