@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p3-09-small-start-costs from figs/P3/p3-09-small-start-costs.py, function start; fig:ice-small-start -->
-<metadata id="m3-figure">{"name": "p3-09-small-start-costs", "source": "figs/P3/p3-09-small-start-costs.py", "function": "start", "labels": ["fig:ice-small-start"], "sha256": "469aee8685ddcfe1d35100ce232c46c26961efa270d2bf5969e878229a4da94d", "kind": "graph", "sidecar": "9a9119bf26cdb7cb51d13e202e325deb6d4a256158dac493de41da60e8132c03", "alt": "Left: cubes with 3, 10 and 27 molecules along an edge, cut to show the coloured border. In the smallest nearly all molecules are at the border. Right: the sum of cost and gain climbs to a hill at 18 molecules along the edge and falls from there, and it is below zero at 27."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-small-start-costs", "source": "figs/P3/p3-09-small-start-costs.py", "function": "start", "labels": ["fig:ice-small-start"], "sha256": "469aee8685ddcfe1d35100ce232c46c26961efa270d2bf5969e878229a4da94d", "kind": "graph", "sidecar": "aab1f8889c7314a6f8865e2fe1ac0a84aa22a93c937e6a5d6f55448c4d27d172", "alt": "Left: cubes with 3, 10 and 27 molecules along an edge, cut to show the coloured border. In the smallest nearly all molecules are at the border. Right: the sum of cost and gain climbs to a hill at 18 molecules along the edge and falls from there, and it is below zero at 27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -144,9 +144,6 @@
 </g>
 <g id="glyph-0-46">
 <path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.25 0.09 C 2.81 0.09 3.25 -0.11 3.56 -0.41 C 3.95 -0.8 4.14 -1.38 4.14 -1.91 C 4.14 -2.45 3.97 -3.05 3.55 -3.45 C 3.92 -3.52 4.14 -3.8 4.14 -4.23 C 4.14 -4.64 3.92 -5.02 3.58 -5.02 C 3.31 -5.02 3.16 -4.88 3.16 -4.67 C 3.16 -4.48 3.28 -4.3 3.59 -4.27 C 3.72 -4.25 3.84 -4.17 3.84 -4.06 C 3.84 -3.75 3.47 -3.7 3.38 -3.7 C 3.31 -3.7 3.25 -3.7 3.19 -3.7 C 2.94 -3.84 2.64 -3.92 2.27 -3.92 C 1.67 -3.92 1.19 -3.69 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.38 -2.91 3.38 -1.62 C 3.38 -0.5 2.78 -0.22 2.38 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.47 -6 L 1.8 -4.94 C 1.72 -4.81 1.7 -4.78 1.7 -4.69 C 1.7 -4.62 1.77 -4.56 1.83 -4.56 C 1.89 -4.56 1.95 -4.61 2.09 -4.73 L 3.12 -5.72 L 3.09 -5.81 C 2.89 -6 2.66 -6.02 2.59 -6.02 C 2.56 -6.02 2.5 -6 2.47 -6 Z M 2.47 -6 "/>
-</g>
-<g id="glyph-0-47">
-<path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.25 0.09 C 2.81 0.09 3.25 -0.11 3.56 -0.41 C 3.95 -0.8 4.14 -1.38 4.14 -1.91 C 4.14 -2.84 3.62 -3.92 2.27 -3.92 C 1.67 -3.92 1.19 -3.69 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.38 -2.91 3.38 -1.62 C 3.38 -0.5 2.78 -0.22 2.38 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.39 -5.91 C 2.3 -5.92 2.2 -5.92 2.11 -5.91 C 1.84 -5.48 1.44 -5 1.12 -4.64 C 1.17 -4.56 1.23 -4.52 1.31 -4.5 C 1.66 -4.69 1.95 -4.95 2.25 -5.23 C 2.52 -4.95 2.83 -4.7 3.16 -4.5 C 3.25 -4.52 3.33 -4.58 3.38 -4.64 C 3.05 -5 2.66 -5.48 2.39 -5.91 Z M 2.39 -5.91 "/>
 </g>
 <g id="glyph-1-0">
 <path d="M 1.81 0.08 C 2.42 0.08 3.34 -0.55 3.34 -2.41 C 3.34 -3.19 3.16 -3.86 2.81 -4.33 C 2.61 -4.61 2.27 -4.84 1.84 -4.84 C 1.06 -4.84 0.31 -3.91 0.31 -2.33 C 0.31 -1.48 0.58 -0.69 1.02 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.56 C 1.97 -4.56 2.11 -4.52 2.2 -4.42 C 2.44 -4.22 2.66 -3.62 2.66 -2.56 C 2.66 -1.83 2.64 -1.33 2.53 -0.92 C 2.34 -0.27 1.95 -0.2 1.81 -0.2 C 1.08 -0.2 1 -1.56 1 -2.25 C 1 -4.2 1.48 -4.56 1.84 -4.56 Z M 1.84 -4.56 "/>
@@ -1246,17 +1243,13 @@
 <use xlink:href="#glyph-0-44" x="305.175" y="41.237"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-17" x="291.091" y="129.329"/>
-<use xlink:href="#glyph-0-45" x="295.61" y="129.329"/>
-<use xlink:href="#glyph-0-46" x="300.353" y="129.329"/>
-<use xlink:href="#glyph-0-28" x="304.827" y="129.329"/>
+<use xlink:href="#glyph-0-17" x="310.123" y="129.329"/>
+<use xlink:href="#glyph-0-45" x="314.642" y="129.329"/>
+<use xlink:href="#glyph-0-46" x="319.385" y="129.329"/>
+<use xlink:href="#glyph-0-28" x="323.859" y="129.329"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-37" x="309.48" y="129.329"/>
-<use xlink:href="#glyph-0-12" x="314.053" y="129.329"/>
-<use xlink:href="#glyph-0-47" x="318.857" y="129.329"/>
-<use xlink:href="#glyph-0-14" x="323.359" y="129.329"/>
-<use xlink:href="#glyph-0-25" x="328.199" y="129.329"/>
+<use xlink:href="#glyph-0-5" x="328.512" y="129.329"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-15" x="314.562" y="149.008"/>
