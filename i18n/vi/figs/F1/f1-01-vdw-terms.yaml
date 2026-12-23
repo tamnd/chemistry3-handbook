@@ -1,0 +1,5 @@
+"bar": "bar"
+"L bar": "L bar"
+"$a$: L² bar/mol²": "$a$: L² bar/mol²"
+"$b$: L/mol": "$b$: L/mol"
+"The equation of van der Waals with a box around each term. In the first bracket p and a n squared over V squared both have the bar. In the second bracket V and n b both have the litre. On the right n R T has litre times bar. Below stand the results: a has litre squared bar per mole squared, and b has litre per mole.": "Phương trình van der Waals với một cái khung quanh mỗi số hạng. Trong ngoặc thứ nhất, p và a n bình phương chia cho V bình phương đều có bar. Trong ngoặc thứ hai, V và n b đều có lít. Bên phải, n R T có lít nhân bar. Bên dưới là kết quả: a có lít bình phương bar trên mol bình phương, và b có lít trên mol."

@@ -42,7 +42,7 @@ Alanine without a hand, L-alanine and D-alanine. The first parts agree. The midd
 
 Two different molecules could by accident get the same first part. How probable is it? The 14 letters hold 65 bits, so there are $2^{65} = 3.7 \times 10^{19}$ different ones. The 119 million compounds of PubChem form about $\frac{1}{2} \times (1.19 \times 10^{8})^2 = 7.1 \times 10^{15}$ pairs. So the number of pairs that you expect with the same first part is
 
-$$\frac{7.1 \times 10^{15}}{3.7 \times 10^{19}} = 1.9 \times 10^{-4}$$
+$$\frac{\qty{7.1e15}{}}{\qty{3.7e19}{}} = \qty{1.9e-4}{}$$
 
 That is one accident in about 5000 collections of this size. The people who look after the program give a similar chance, a little above 0.01 percent for the whole collection [@goodman2021]. @fig:smi-collisions shows how much larger a collection must be before you have to worry.
 

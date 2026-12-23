@@ -16,15 +16,15 @@ readout:
     label: {en: "Energy of one photon (eV)", vi: "Năng lượng của một photon (eV)"}
     digits: 2
   - key: waves
-    label: {en: "Waves per centimetre", vi: "Số sóng trên một xentimet"}
+    label: {en: "Waves per centimetre", vi: "Số sóng trên một xentimét"}
     digits: 0
 say:
   less:
     en: "This is less than the energy that breaks a mole of bonds between chlorine atoms."
-    vi: "Mức này nhỏ hơn năng lượng làm đứt một mol liên kết giữa các nguyên tử clo."
+    vi: "Chừng này chưa đủ để cắt đứt một mol liên kết giữa hai nguyên tử chlorine."
   more:
     en: "This is more than the energy that breaks a mole of bonds between chlorine atoms."
-    vi: "Mức này lớn hơn năng lượng làm đứt một mol liên kết giữa các nguyên tử clo."
+    vi: "Chừng này lớn hơn năng lượng cắt đứt một mol liên kết giữa hai nguyên tử chlorine."
 checks:
   - in: {lam: 500}
     out: {mole: 239, ev: 2.48, waves: 20000, say: less}

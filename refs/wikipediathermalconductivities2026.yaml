@@ -1,9 +1,12 @@
 key: wikipediathermalconductivities2026
 type: web
-title: "List of thermal conductivities"
+title: List of thermal conductivities
 publisher: Wikipedia
 year: 2026
-url: "https://en.wikipedia.org/wiki/List_of_thermal_conductivities"
+url: https://en.wikipedia.org/wiki/List_of_thermal_conductivities
 accessed: 2026-12-23
 open: true
-note: "The heat conductivity of many materials in W/(m K), as copper 385 to 401 and pure diamond 2200 at 293 K. The papers that the page cites were not opened."
+note: Measured values of how well many materials conduct heat, with the condition of the sample. Stainless steels have about 16 to 24 watts per metre and kelvin, and different woods with some water in them about 0.1 to 0.4. We did not open the handbooks that the page cites.
+uses:
+  S14/08: Stainless steel against wood for the two spoons.
+  S14/11: Pure diamond, 2200 W/(m K) at 293 K, against copper with 385 to 401.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o1-03-proton-goes-which-way from figs/O1/o1-03-proton-goes-which-way.py, function which_way; fig:whe-which-way -->
-<metadata id="m3-figure">{"name": "o1-03-proton-goes-which-way", "source": "figs/O1/o1-03-proton-goes-which-way.py", "function": "which_way", "labels": ["fig:whe-which-way"], "sha256": "068730cf90c7523deebefc0f45b9e87be69b96af1253542091f4ce0470910459", "kind": "graph", "alt": "A curve in the form of an S. The difference of the two pKa values goes from -6 to 6 and the part of the protons that go over from 0 to 100 percent. The curve passes 50 percent at 0, 91 percent at 2 and 99 percent at 4. Three points lie on it: phenol and soda at -3.6 with 1.5 percent, ethanoic acid and soda at 1.6 with 86 percent, ethanoic acid and ammonia at 4.5 with 99 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-proton-goes-which-way", "source": "figs/O1/o1-03-proton-goes-which-way.py", "function": "which_way", "labels": ["fig:whe-which-way"], "sha256": "5b733d917dabd9aeddfbac1c311231acf8e1394a7663d52c156d0ba3ffe80c02", "kind": "graph", "alt": "A curve in the form of an S. The difference of the two pKa values goes from -6 to 6 and the part of the protons that go over from 0 to 100 percent. The curve passes 50 percent at 0, 91 percent at 2 and 99 percent at 4. Three points lie on it: phenol and soda at -3.6 with 1.5 percent, ethanoic acid and soda at 1.6 with 86 percent, ethanoic acid and ammonia at 4.5 with 99 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
