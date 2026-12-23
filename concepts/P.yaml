@@ -921,7 +921,7 @@
     vi: định luật thứ ba của nhiệt động lực học
   forms:
     en: [third law]
-  home: P3/05-down-to-zero
+  home: P3/05-down-to-zero/02-near-zero
   prerequisites: [entropy, reversible-process]
 - id: standard-entropy
   term:
@@ -929,7 +929,7 @@
     vi: entropy chuẩn
   forms:
     en: [standard entropies]
-  home: P3/05-down-to-zero
+  home: P3/05-down-to-zero/05-the-table-of-entropies
   prerequisites: [third-law-of-thermodynamics, heat-capacity]
 - id: residual-entropy
   term:
@@ -937,7 +937,7 @@
     vi: entropy dư
   forms:
     en: [residual entropies]
-  home: P3/05-down-to-zero
+  home: P3/05-down-to-zero/04-a-rest-that-stays
   prerequisites: [standard-entropy]
 - id: helmholtz-energy
   term:
@@ -945,7 +945,7 @@
     vi: năng lượng Helmholtz
   forms:
     en: [Helmholtz energies]
-  home: P3/06-two-energies
+  home: P3/06-two-energies/01-the-room-pays
   prerequisites: [internal-energy, entropy]
 - id: fundamental-equation
   term:
@@ -953,7 +953,7 @@
     vi: phương trình cơ bản
   forms:
     en: [fundamental equations]
-  home: P3/06-two-energies
+  home: P3/06-two-energies/03-tangents
   prerequisites: [helmholtz-energy, gibbs-energy, partial-derivative]
 - id: maxwell-relation
   term:
@@ -961,7 +961,7 @@
     vi: hệ thức Maxwell
   forms:
     en: [Maxwell relations, relation of Maxwell, relations of Maxwell]
-  home: P3/06-two-energies
+  home: P3/06-two-energies/04-entropy-with-a-ruler
   prerequisites: [fundamental-equation, exact-differential]
 - id: chemical-potential
   term:

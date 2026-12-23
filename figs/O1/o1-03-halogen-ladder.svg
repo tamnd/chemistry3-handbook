@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure o1-03-halogen-ladder from figs/O1/o1-03-halogen-ladder.py, function ladder; fig:whe-halogen-ladder -->
-<metadata id="m3-figure">{"name": "o1-03-halogen-ladder", "source": "figs/O1/o1-03-halogen-ladder.py", "function": "ladder", "labels": ["fig:whe-halogen-ladder"], "sha256": "060b822974c334407f47228398c04171d632dcca92727d57331f564d38afef46", "kind": "graph", "alt": "Two pictures of five acids. On the left a ladder of the pKa with 4.76 for ethanoic acid at the top, then a wide gap, and 3.17 for iodoethanoic, 2.90 for bromoethanoic, 2.87 for chloroethanoic and 2.58 for fluoroethanoic acid. On the right the same values against the electronegativity of the atom in the place of one hydrogen: they fall steeply from hydrogen to iodine and then slowly to fluorine."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-halogen-ladder", "source": "figs/O1/o1-03-halogen-ladder.py", "function": "ladder", "labels": ["fig:whe-halogen-ladder"], "sha256": "968c7f3b45547b5f432a3afe0f6809ec17067cf1c56f54fb127c3e2f08ed8abd", "kind": "graph", "alt": "Two pictures of five acids. On the left a ladder of the pKa with 4.76 for ethanoic acid at the top, then a wide gap, and 3.17 for iodoethanoic, 2.90 for bromoethanoic, 2.87 for chloroethanoic and 2.58 for fluoroethanoic acid. On the right the same values against the electronegativity of the atom in the place of one hydrogen: they fall steeply from hydrogen to iodine and then slowly to fluorine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

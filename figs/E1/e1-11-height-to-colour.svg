@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure e1-11-height-to-colour from figs/E1/e1-11-height-to-colour.py, function heights; fig:led-height-to-colour -->
-<metadata id="m3-figure">{"name": "e1-11-height-to-colour", "source": "figs/E1/e1-11-height-to-colour.py", "function": "heights", "labels": ["fig:led-height-to-colour"], "sha256": "f8f8a124d939613d8a027b92862edc898086c798cf3ca0bb89eb23b7f817183a", "kind": "energy-profile", "alt": "Four steps of different height with an electron that falls down each. 2.76 eV gives 449 nm, blue. 2.34 eV gives 530 nm, green. 1.9 eV gives 653 nm, red. 1.3 eV gives 954 nm, which no eye can see."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-height-to-colour", "source": "figs/E1/e1-11-height-to-colour.py", "function": "heights", "labels": ["fig:led-height-to-colour"], "sha256": "c2466699930374e145ebe2e1c7f9c2488cedae3c24bb84ea4849f7c0e72cfb12", "kind": "energy-profile", "alt": "Four steps of different height with an electron that falls down each. 2.76 eV gives 449 nm, blue. 2.34 eV gives 530 nm, green. 1.9 eV gives 653 nm, red. 1.3 eV gives 954 nm, which no eye can see."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
