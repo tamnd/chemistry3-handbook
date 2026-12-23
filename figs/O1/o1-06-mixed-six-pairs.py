@@ -7,7 +7,7 @@ from _o1_06 import mid, page, turned, words
 
 from chb.figlib import FULL, figure, molecules
 
-H = 3.6
+H = 3.4
 BUTANE = ((CH3, HY, HY), (CH3, HY, HY))
 
 
@@ -23,7 +23,7 @@ def record(name):
 def six_pairs(c):
     page(c, FULL, H)
     for k, letter in enumerate("ABCDEF"):
-        x, y = 0.35 + 6.8 * (k % 2), 7.65 - 3.05 * (k // 2)
+        x, y = 0.35 + 6.8 * (k % 2), 7.2 - 3.0 * (k // 2)
         words(c, x, y + 0.95, letter, "accent")
         one, two = (x + 1.75, y), (x + 4.75, y)
         if letter == "A":

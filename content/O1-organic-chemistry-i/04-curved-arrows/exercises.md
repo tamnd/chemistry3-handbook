@@ -291,8 +291,9 @@ Four bottles have the letters P, Q, R and S. Each one holds another substance wi
 1. How many rings and second lines does the formula ask for? Does a molecule of this kind use them up?
 2. Draw the skeletons of all molecules that fit. There are five.
 3. Which one is in bottle P, and which one is in S?
-4. In Q and R an O-H group sits on the ring. With $\ce{NO2}$ in place of the group CHO, the values are 7.23 for place 2, 8.36 for place 3 and 7.16 for place 4. Use this pattern to find Q. Draw the ion with the charge at its best second home.
-5. A friend uses the same pattern for R and says: "8.37 is nearly 8.36, so the O-H group is at place 3." But the source gives 8.37 for the molecule with place 2. What in this molecule could hold the proton back? What do you learn about a name that comes from one number?
+4. In Q and R an O-H group sits on the ring. With $\ce{NO2}$ in place of the group CHO, the values are 7.23 for place 2, 8.36 for place 3 and 7.16 for place 4. Which places does this pattern leave open for Q? Can it choose between them?
+5. A friend uses the same pattern for R and says: "8.37 is nearly 8.36, so the O-H group is at place 3." But the source gives 8.37 for the molecule with place 2. Which one is Q then? Draw its ion with the charge at its best second home.
+6. What in the molecule of R could hold the proton back? What do you learn about a name that comes from one number?
 :::
 
 ::: exercise exr:psh-mix-long-ion {level=3 kind=derivation}

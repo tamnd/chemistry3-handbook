@@ -6,7 +6,7 @@ from _o1_04 import page, put, state, step, words
 
 from chb.figlib import FULL, figure, molecules
 
-H = 3.1
+H = 2.95
 
 
 def record(name, turned=False):
@@ -25,7 +25,7 @@ PAIRS = (("A", "3-methylhexane", "3-methylhexane"), ("B", "ethanoate-two-drawing
 def six_pairs(c):
     page(c, FULL, H)
     for k, (letter, one, two) in enumerate(PAIRS):
-        x, y = 0.35 + 6.9 * (k % 2), 6.65 - 2.6 * (k // 2)
+        x, y = 0.35 + 6.9 * (k % 2), 6.35 - 2.6 * (k // 2)
         words(c, x, y + 0.75, letter, "accent")
         for j in (0, 1):
             at = x + 0.55 + 3.05 * j

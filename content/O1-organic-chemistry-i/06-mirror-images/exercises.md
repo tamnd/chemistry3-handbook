@@ -127,7 +127,7 @@ Eight problems from the first six chapters, and most of them from the last two. 
 
 1. What must happen to the left molecule, so that it becomes the right one? Choose from these: nothing but a turn of the whole molecule, a turn about a single bond, a flip of the ring, or a bond that breaks and is made again.
 2. For which pairs could you have two bottles with two substances?
-3. Three of the pairs have a hill between them: 16 kJ/mol, 43 kJ/mol, and some hundred kJ/mol. Which hill belongs to which kind of change?
+3. Here are three hills: 16 kJ/mol, 43 kJ/mol, and some hundred kJ/mol. Which hill belongs to which kind of change?
 4. In one pair the two substances have the same boiling point. Which pair is it, and with what do you tell the bottles apart?
 :::
 

@@ -34,7 +34,7 @@ def diol(c):
         left, tail = name.split(")")
         words(c, 1.35, y + 0.2, named(left[1:]), "accent")
         if tail:
-            words(c, 1.35, y - 0.35, "meso", "accent")
+            words(c, 1.35, y - 0.35, r"\emph{meso}", "accent")
         for k, (angle, say) in enumerate(forms):
             x = 4.4 + 3.6 * k
             circle(c, (x, y), one, two, angle, r=0.45, reach=1.0)

@@ -374,11 +374,11 @@ Do not mix the substances that you have chosen. This is a problem for paper, and
 :::
 
 ::: hint exr:psh-mix-four-bottles
-For the last part, draw the molecule with the groups O-H and CHO on neighbour corners. How far is the hydrogen atom of one from the oxygen atom of the other?
+For part 6, draw the molecule with the groups O-H and CHO on neighbour corners. How far is the hydrogen atom of one from the oxygen atom of the other?
 :::
 
 ::: answer exr:psh-mix-four-bottles
-1. Five, and it uses them all. 3. P is benzoic acid, S is phenyl methanoate. 4. Q is 4-hydroxybenzaldehyde. 5. R is 2-hydroxybenzaldehyde. A hydrogen bond inside the molecule could hold its proton.
+1. Five, and it uses them all. 3. P is benzoic acid, S is phenyl methanoate. 4. Places 2 and 4. No, 0.07 is too little to choose. 5. R is 2-hydroxybenzaldehyde, so Q is 4-hydroxybenzaldehyde. 6. A hydrogen bond inside the molecule could hold it.
 :::
 
 ::: solution exr:psh-mix-four-bottles
@@ -390,8 +390,9 @@ The five molecules, with the letters of the bottles and the measured values.
 :::
 
 3. P has the value of a carboxylic acid (ethanoic acid has 4.76), so it is benzoic acid. S has no hydrogen atom at oxygen. It is the ester phenyl methanoate.
-4. The nitro group helps most at place 4, less at place 2 and least at place 3. At places 2 and 4 the charge finds a home at the group itself, and at place 3 it does not. So the strongest of the three acids should have CHO at place 4, and this is Q. Its ion has a drawing with C=O at the ring in place of $\ce{C-O-}$ and with the charge at the oxygen atom that belonged to CHO.
-5. By the pattern, place 2 should be near 7.6 or 7.7 as well. It has 8.37 in fact. In this molecule the hydrogen atom of O-H lies close to the oxygen atom of CHO, and a hydrogen bond closes a ring of six. The acid is held by it, and the ion has lost it. In 2-hydroxybenzoic acid (@exr:whe-medicine) the same kind of bond helps the *ion*, and there the acid gets stronger. This is a picture that fits, and the number does not prove it.
+4. At places 2 and 4 the charge finds a home at the nitro group itself, and at place 3 it does not. So the two first ones are stronger acids by a factor of more than ten. Q is the stronger one of our two, so its group CHO is at place 2 or 4. Between these two the pattern cannot choose: 7.23 and 7.16 are nearly the same, and CHO is not $\ce{NO2}$.
+5. The source puts R at place 2. That leaves place 4 for Q. Its ion has a drawing with C=O at the ring in place of $\ce{C-O-}$ and with the charge at the oxygen atom that belonged to CHO.
+6. By the pattern, place 2 should be about as strong as place 4, near 7.6 or 7.7. It has 8.37 in fact. In this molecule the hydrogen atom of O-H lies close to the oxygen atom of CHO, and a hydrogen bond closes a ring of six. The acid is held by it, and the ion has lost it. In 2-hydroxybenzoic acid (@exr:whe-medicine) the same kind of bond helps the *ion*, and there the acid gets stronger. This is a picture that fits, and the number does not prove it. The picture is not complete either: 2-nitrophenol can close such a ring too, and its value stays low.
 
 A single number near another one is weak evidence. The source has no value for the molecule with place 3, so the friend could not see that two candidates are close. A second measurement of another kind would decide, for example one that tells which corners of the ring have neighbours. The next volume, O2, has methods for this.
 :::
