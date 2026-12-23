@@ -54,16 +54,16 @@ The two conditions for the clock. Left: how far each point lies above or below t
 
 ::: example ex:var-line (Two equations for the clock)
 For the five points $\sum x_i = 459$, $\sum y_i = 626$, $\sum x_i^2 = 51{,}999$ and $\sum x_i y_i = 71{,}704$. The two conditions are
-$$ \begin{aligned} 5A + 459B &= 626, \\ 459A + 51999B &= 71{,}704. \end{aligned} $$
+$$ \begin{aligned} 5A + 459B &= 626, \\ 459A + 51999B &= \qty{71704}{}. \end{aligned} $$
 Multiply the first by $459/5 = 91.8$. It becomes $459A + 42{,}136.2B = 57{,}466.8$. Take this from the second, and $A$ is gone:
-$$ 9862.8\,B = 14{,}237.2, \qquad B = \qty{1.4435}{s/mg}. $$
+$$ \qty{9862.8}{}\,B = \qty{14237.2}{}, \qquad B = \qty{1.4435}{s/mg}. $$
 The first condition then gives $A = (626 - 459 \times 1.4435)/5 = \qty{-7.3}{s}$. It is the line of F3, and even the numbers 9862.8 and 14,237.2 are those of its table.
 :::
 
 ## A valley that lies aslant {#sec:var-aslant}
 
 Now try the walk itself. Start with the line $y = 1.4x$, so $A = 0$ and $B = 1.4$. Your feet say
-$$ \left(\frac{\partial Q}{\partial A}\right)_B = 2(5 \times 0 + 459 \times 1.4 - 626) = \qty{33.2}{s}, \qquad \left(\frac{\partial Q}{\partial B}\right)_A = 2(51{,}999 \times 1.4 - 71{,}704) = \qty{2189}{mg.s}. $$
+$$ \left(\frac{\partial Q}{\partial A}\right)_B = 2(5 \times 0 + 459 \times \qty{1.4}{} - 626) = \qty{33.2}{s}, \qquad \left(\frac{\partial Q}{\partial B}\right)_A = 2(\qty{51999}{} \times \qty{1.4}{} - \qty{71704}{}) = \qty{2189}{mg.s}. $$
 
 Do not compare the two numbers, for their units are not the same. But both are positive. The field rises when $A$ grows, and it rises when $B$ grows. So you should make $A$ smaller and $B$ smaller. Yet the best $B$ is 1.4435, and that is *larger* than 1.4. Do your feet lie? Look at the left map of @fig:var-valley-maps.
 
@@ -80,7 +80,7 @@ Lines of equal yield, in percent, in a model with made-up numbers. One round of 
 :::
 
 The cure for the line is a better pair of inputs. Give the height $C$ of the line at the mean of the $x$, 91.8 mg, in place of the height at $x = 0$. F3 does this too. Then
-$$ \left(\frac{\partial Q}{\partial C}\right)_B = 10\,(C - 125.2), \qquad \left(\frac{\partial Q}{\partial B}\right)_C = 19{,}725.6\,(B - 1.4435). $$
+$$ \left(\frac{\partial Q}{\partial C}\right)_B = 10\,(C - \qty{125.2}{}), \qquad \left(\frac{\partial Q}{\partial B}\right)_C = \qty{19725.6}{}\,(B - \qty{1.4435}{}). $$
 
 In the first there is no $B$, and in the second there is no $C$. Each foot now tells you its own number, and two steps are enough. @fig:var-bowl shows the field over $C$ and $B$.
 
