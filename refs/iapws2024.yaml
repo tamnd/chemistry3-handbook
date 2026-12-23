@@ -6,3 +6,5 @@ year: 2024
 url: https://iapws.org/technical-guidance/release/Ionization.download
 open: true
 note: The ion product of water from 0 to 1000 °C, an equation and a table. Table 3 has 13.99 at 25 °C and 0.1 MPa.
+uses:
+  P4/13: "The ions of water from 0 to 100 °C, for a figure and a problem."

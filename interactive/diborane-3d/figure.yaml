@@ -1,0 +1,53 @@
+# I1, chapter 7. Ball models of ethane and of diborane to turn, at one scale. Diborane: electron diffraction of 1965
+# (refs/bartell1965.yaml), 119.6 pm at the ends, 133.9 pm at the bridges, B to B 177.5 pm, 121.8 degrees between two ends.
+# Ethane with 153.5 and 109 pm. The still picture is figs/I1/i1-07-a-bond-over-three-atoms.py, diborane-3d.
+uses: space
+inputs:
+  - key: molecule
+    label: {en: "Molecule: 0 ethane, 1 diborane", vi: "Phân tử: 0 ethane, 1 diborane"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: 24
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 16
+readout:
+  - key: end
+    label: {en: "Link at an end", vi: "Liên kết ở đầu"}
+    unit: "pm"
+    digits: 1
+  - key: middle
+    label: {en: "Link in the middle", vi: "Liên kết ở giữa"}
+    unit: "pm"
+    digits: 1
+  - key: between
+    label: {en: "From middle atom to middle atom", vi: "Giữa hai nguyên tử trung tâm"}
+    unit: "pm"
+    digits: 1
+say:
+  ethane:
+    en: "Ethane: seven links. The middle one joins the two carbon atoms directly."
+    vi: "Ethane: bảy liên kết. Liên kết ở giữa nối thẳng hai nguyên tử carbon."
+  diborane:
+    en: "Diborane: eight links. No link joins the two boron atoms directly. Two hydrogens stand between them."
+    vi: "Diborane: tám liên kết. Không có liên kết nào nối thẳng hai nguyên tử boron. Đứng giữa chúng là hai hydrogen."
+  along:
+    en: "You look along the line of the two boron atoms. The bridges lie in one plane, the ends in the other, and the planes cross at a right angle."
+    vi: "Bạn đang nhìn dọc theo đường nối hai boron. Cầu nằm trong một mặt phẳng, các đầu nằm trong mặt phẳng kia, và hai mặt phẳng vuông góc."
+checks:
+  - in: {molecule: 1, turn: 24, tilt: 16}
+    out: {end: 119.6, middle: 133.9, between: 177.5, say: diborane}
+  - in: {molecule: 1, turn: 90, tilt: 0}
+    out: {end: 119.6, middle: 133.9, between: 177.5, say: along}
+  - in: {molecule: 0, turn: 24, tilt: 16}
+    out: {end: 109, middle: 153.5, between: 153.5, say: ethane}

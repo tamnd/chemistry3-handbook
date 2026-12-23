@@ -1,0 +1,11 @@
+key: metofficesnow2026
+type: web
+title: Snow
+publisher: Met Office (United Kingdom)
+year: 2026
+url: https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow
+accessed: 2026-12-23
+open: true
+note: Read in part. Snow forms when tiny ice crystals in clouds stick together, and it falls as snow when the air is below 2 °C. The page gives no date of its last change, so the year is the year of reading.
+uses:
+  S2/07: Ice crystals in a cloud stick together and fall as snow when the air is colder than about 2 °C.

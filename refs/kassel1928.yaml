@@ -1,0 +1,14 @@
+key: kassel1928
+type: article
+authors: [Louis S. Kassel]
+title: "Studies in Homogeneous Gas Reactions. I"
+journal: "The Journal of Physical Chemistry"
+volume: 32
+number: 2
+year: 1928
+pages: 225-242
+doi: 10.1021/j150284a007
+open: false
+note: "A theory of the reactions of one molecule. We saw only the title and the record of the publisher, not the paper."
+uses:
+  P4/09: "Named for the thought that the energy must come to one place."

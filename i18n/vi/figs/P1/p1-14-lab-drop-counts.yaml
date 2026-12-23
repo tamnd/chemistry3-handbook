@@ -1,0 +1,7 @@
+"$\\mathrm{drops}$": "$\\text{số giọt}$"
+"liquid A": "chất lỏng A"
+"liquid B": "chất lỏng B"
+"(a)~the count (simulated)": "(a)~số giọt (mô phỏng)"
+"$\\mathrm{mass}\\;(\\mathrm{g})$": "$\\text{khối lượng}\\;(\\mathrm{g})$"
+"(b)~the mass (simulated)": "(b)~khối lượng (mô phỏng)"
+"Two graphs of the same ten simulated runs. Left, the number of drops: liquid A has 21 to 26, mean 23, and liquid B 30 to 39, mean 34. Right, the mass on the coin: A has a mean of 1.19 grams and B of 0.70 grams.": "Hai đồ thị của cùng mười lần đo mô phỏng. Trái, số giọt: chất lỏng A có từ 21 đến 26, trung bình 23, và chất lỏng B từ 30 đến 39, trung bình 34. Phải, khối lượng trên đồng xu: A có trung bình 1,19 gam và B 0,70 gam."
