@@ -51,7 +51,7 @@ A stone in a ring has 0.20 g of diamond. From diamond to graphite $\Delta H$ is 
 :::
 
 ::: exercise exr:sil-diamond-from-its-cell {level=2 kind=computation}
-The cell of diamond is a cube with an edge of 356.7 pm, and it holds eight atoms [@swanson1953a]. Compute the density. Gray tin has the same pattern, with an edge of 648.9 pm. Compute its density too. A jeweller weighs a stone and measures its volume. Could a density of 2.65 g/cm³ belong to a diamond?
+The cell of diamond is a cube with an edge of 356.7 pm, and it holds eight atoms [@swanson1953]. Compute the density. Gray tin has the same pattern, with an edge of 648.9 pm. Compute its density too. A jeweller weighs a stone and measures its volume. Could a density of 2.65 g/cm³ belong to a diamond?
 :::
 
 ::: exercise exr:sil-glass-with-lead {level=2 kind=computation}

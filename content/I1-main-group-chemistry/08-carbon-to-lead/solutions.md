@@ -103,7 +103,7 @@ $\ce{Si4O11^6-}$, and the charges in tremolite add up to zero.
 :::
 
 ::: solution exr:sil-double-chain
-Four triangles are in the frame. Their dots give four oxygens. Of the corners in the plane, five are shared inside the piece or across, and on the two edges of the piece each corner counts one half. A check without the picture is easier: $4N - B$ with $N = 4$. Two tetrahedra share two corners and two share three, that is ten ends of bridges and so five bridges, $B = 5$. Oxygens: $16 - 5 = 11$.
+Four triangles are in the frame. Their dots give four oxygens. In the plane lie seven more: five shared corners and two free ones, with each corner on the frame counted one half. You can check this without the picture, from $4N - B$ with $N = 4$. Two tetrahedra share two corners and two share three, that is ten ends of bridges and so five bridges, $B = 5$. Oxygens: $16 - 5 = 11$.
 
 *Charge.* $4 \times 4 - 11 \times 2 = -6$. With the mean $s = 2.5$ it is $-1.5$ for each silicon, and four times this is $-6$.
 
@@ -272,7 +272,7 @@ Drawing 1 has bonds between the sheets. Drawing 2 has the gap as short as a bond
 ::: solution exr:sil-judge-graphite
 *Drawing 1: bonds from sheet to sheet.* Then graphite would be one frame like diamond. You could not split it with a knife, and it would be hard.
 
-*Drawing 2: a gap as short as a bond.* The true gap is 336 pm and a bond in the sheet about 142. With the short gap one mole would take less than half the room, and the density would be near 5 g/cm³ and not 2.27.
+*Drawing 2: a gap as short as a bond.* The true gap is 336 pm and a bond in the sheet about 142. With the short gap one mole would take less than half the room, and the density would be above 5 g/cm³ and not 2.27.
 
 *Drawing 3: loose atoms between the sheets.* A carbon atom without neighbours would lie some 700 kJ/mol higher, and it would bind to the next thing it meets. The picture is an attempt to explain the sliding. The film of @sec:sil-pencil does that better, and it lies on the outside.
 :::

@@ -38,7 +38,7 @@ The largest use today is the battery, with 86 percent of all lead in the United 
 
 Your body has a great traffic in one ion of charge $2+$: calcium. It builds bones, and it tells nerves when to pass a signal on. Doors in the walls of the cells let it through. How do such doors know calcium? By charge and by size, as in Chapter 2. So let us compare the sizes.
 
-Calcium sulfide and lead sulfide both have the pattern of rock salt. The edge of the cell is 569.5 pm in one [@swanson1957] and 593.6 pm in the other [@swanson1953a]. Half an edge is the way from the metal ion to the sulfide ion: 285 pm and 297 pm. The sulfide is the same, so the whole difference is in the metal ion. It is 12 pm.
+Calcium sulfide and lead sulfide both have the pattern of rock salt. The edge of the cell is 569.5 pm in one [@swanson1957] and 593.6 pm in the other [@swanson1953]. Half an edge is the way from the metal ion to the sulfide ion: 285 pm and 297 pm. The sulfide is the same, so the whole difference is in the metal ion. It is 12 pm.
 
 ::: figure fig:sil-pb-ca {fig=i1-08-why-the-body-takes-lead width=1}
 Calcium sulfide and lead sulfide, one layer of each at one scale. The charge is the same and the distance differs by 4 percent.
