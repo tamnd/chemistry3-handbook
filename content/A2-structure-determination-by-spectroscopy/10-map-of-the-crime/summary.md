@@ -22,6 +22,7 @@ Three maps, what each one joins, and how far it reaches.
 | two HMBC spots at both sides of a proton signal, 120 to 180 Hz apart | the bond H-C itself | compare with HSQC |
 | a weak HMBC spot under a tall $\ce{CH3}$ | four bonds, or a strip | compare the heights in one column; look where the carbon list is empty |
 | no spot where one should be | a small coupling | another proton that sees the same carbon atom; a longer wait |
+| a COSY mark between two tall signals | the feet of the two signals, which cross | the combs in the proton list |
 | a COSY spot without a twin | a strip, or a row at the middle of the spectrum | the other side of the diagonal |
 | a chain that seems too long | two proton signals on each other | HSQC: two carbon lines at one proton shift |
 | all pieces are used up | a molecule, or one of several | write down the other ways to join, and strike them out one by one |
@@ -30,7 +31,7 @@ Three maps, what each one joins, and how far it reaches.
 
 Close the book and answer them a day from now. The section in brackets has the answer.
 
-1. Why does a singlet have no spot in COSY? (@sec:crs-square)
+1. Why does a singlet have no partner in COSY, and why can you find a mark beside it all the same? (@sec:crs-square and @sec:crs-cosy-linalool)
 2. How do you see in HSQC that a carbon atom has no hydrogen? (@sec:crs-hang)
 3. What does HMBC see that COSY cannot? (@sec:crs-hmbc)
 4. Which clue struck out the second molecule from the four cards of linalool? (@sec:crs-three-joints)

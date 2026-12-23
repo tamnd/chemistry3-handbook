@@ -19,7 +19,7 @@ No person has done this lab yet. We tried it on paper only, by writing down all 
 - **An edge of paper** can cut a finger. Then rinse the cut with clean water and put a plaster on it.
 - **Small child:** a child under six years does not get the cards, because a small child can choke on a piece of paper.
 - **Safety glasses:** nobody needs them, because nothing flies and nothing splashes.
-- **If something goes wrong:** call the emergency number of your country. Write it here before you start: ______.
+- **If something goes wrong:** call the emergency number of your country, and call it at once when somebody chokes or cannot breathe. Write it here before you start: ______.
 - **Throw away:** the paper goes into the bin for waste paper.
 
 :::
@@ -60,4 +60,6 @@ The joint of the two cards in the middle says least, because both suspects have 
 
 ## Change one thing {#sec:crs-string-change}
 
-Add a fifth card, $\ce{CH2}$ with two rings, so that the molecule has one carbon atom more. How many molecules can you build now from all five cards? Try to find a system before you count. @exr:crs-pair-the-ends has a formula for it.
+Add a fifth card, $\ce{CH2}$ with two rings, so that the molecule has one carbon atom more. How many different molecules can you build now from all five cards? Try to find a system before you read on.
+
+Three cards stand in the middle, and they have $3! = 6$ orders, as in @exr:crs-pair-the-ends. But $\ce{CH2}$ beside $\ce{CH2-CH2}$ gives three $\ce{CH2}$ in a row, whichever of the two comes first. So two of the orders repeat a molecule that you have, and 4 different ones are left. They differ only in the place of the C-OH in the row.

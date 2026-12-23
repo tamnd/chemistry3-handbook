@@ -17,7 +17,7 @@ An **HMBC** map has the shift of protons across and the shift of carbon down. Mo
 Count the bonds from the hydrogen atom, not from its carbon atom. The bond H-C is the first one. So "two bonds" is the next carbon atom, and "three bonds" is the one after it, or the one behind an oxygen atom.
 
 ::: figure fig:crs-two-and-three {fig=a2-10-two-and-three-bonds width=1 interactive=reach-slider}
-The reach of one $\ce{CH3}$ in linalool. Its own carbon atom is one bond away and belongs to HSQC. The next one is two bonds away, and three more are three bonds away. On the screen you can raise the number of bonds.
+The reach of one $\ce{CH3}$ in linalool. Its own carbon atom is one bond away and belongs to HSQC. The next one is two bonds away, and two more, A and F, are three bonds away. On the screen you can raise the number of bonds.
 :::
 
 The C-OH of linalool is a wall for COSY. For HMBC it is the best place in the molecule, because everything around it can see it.
@@ -33,7 +33,7 @@ This is why people who solve structures like a $\ce{CH3}$. It is tall, because t
 ## The whole map {#sec:crs-hmbc-linalool}
 
 ::: figure fig:crs-hmbc-linalool {fig=a2-10-hmbc-linalool width=1}
-The HMBC map of linalool. Follow the row of E at 73.5: five different protons see the carbon atom with the OH. Measured: record 1138 of the BMRB, by M. Nesterova, L. Clos, C. Stancic, M. Anderson and J. Markley, 500 MHz, in CDCl₃; we drew the lines from the raw file.
+The HMBC map of linalool. Follow the row of E at 73.5: six different protons see the carbon atom with the OH. Measured: record 1138 of the BMRB, by M. Nesterova, L. Clos, C. Stancic, M. Anderson and J. Markley, 500 MHz, in CDCl₃; we drew the lines from the raw file.
 :::
 
 The record has no list for this map either. So we went through the raw file and wrote down the height of each spot, in units of the noise. A spot of 20 is twenty times as high as the grass around it. Here is what we found for the protons that we need:

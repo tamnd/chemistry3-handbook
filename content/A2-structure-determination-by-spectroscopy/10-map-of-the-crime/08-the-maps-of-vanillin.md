@@ -16,7 +16,7 @@ The HMBC map of vanillin. Some of the spots stand as a pair at both sides of a p
 
 **The HSQC map** has five spots: 9.77/191.1, 7.42/126.2, 6.96/115.3, 7.39/110.5 and 3.84/55.7.
 
-**The COSY map** has one pair of partners among the protons of the ring: 7.42 with 6.96.
+**The COSY map** has one pair of partners among the protons of the ring: 7.42 with 6.96. The record has no list for this map, so we read the raw file. Its axis down is stretched, and the signals do not stand on the diagonal. We set the axis again with the signals at 3.84, 6.96 and 9.77, and then the pair is there on both sides.
 
 **The HMBC map.** We read the heights from the raw file, in units of the noise. The record itself lists only two of these spots.
 

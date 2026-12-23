@@ -52,7 +52,7 @@ title: Answers
 | C5, C6 | | | three | two | three, the other $\ce{CH3}$ |
 | C4 | | three | two | own | two |
 
-4. Without the own ones, C3 has three rows: C1, C4, and C5 with C6. So have C2 with C1, C3 and C4, and C4 has only two rows. A good start is the C=O, C2, because no spot of HSQC lies on its line and three kinds of hydrogen atoms look at it. Also look at the row of the two $\ce{CH3}$: they have a spot at their *own* shift. It is no slip of one bond. It is the hydrogen atoms of C5 with the carbon atom C6, over three bonds.
+4. Without the own ones, C3 has three rows: C1, C4, and C5 with C6. So has C2, with C1, C3 and C4. And so has the shared line of C5 and C6, with C3, C4 and the other $\ce{CH3}$. C1 and C4 have fewer: C1 only C3, and C4 has C3 and C5 with C6. A good start is the C=O, C2, because no spot of HSQC lies on its line and three kinds of hydrogen atoms look at it. Also look at the row of the two $\ce{CH3}$: they have a spot at their *own* shift. It is no slip of one bond. It is the hydrogen atoms of C5 with the carbon atom C6, over three bonds.
 :::
 
 ## Two ideas at once
@@ -130,7 +130,7 @@ Look for the only singlet first. Two suspects lose their place by it.
 | B to C | a with c | a to C, a to E, c to B, d to B |
 | C to both E | c with d | d to C, c to E, d to the other E |
 
-4. No. All spots go over one to three bonds in this molecule. The spot of d on its own line E is the way from one $\ce{CH3}$ to the other.
+4. No. All HMBC spots go over two or three bonds in this molecule. The spot of d on its own line E is the way from one $\ce{CH3}$ to the other.
 5. For example: "2-Methylpropyl ethanoate is still on the list, and the other four are excluded by the proton list and by HMBC. We did not think of esters that are not on the list, and we have not compared the file with a measured spectrum of the pure substance."
 :::
 
@@ -151,7 +151,7 @@ Rows times repeats times the time of one round.
 :::
 
 ::: solution exr:crs-time-of-a-map
-1. COSY: $128 \times 8 \times 2.2 = 2250$ s, 38 minutes. HMBC of linalool: $256 \times 4 \times 2.34 = 2400$ s, 40 minutes. HMBC of vanillin: $512 \times 4 \times 5.34 = 10\,900$ s, 3 hours.
+1. COSY: $128 \times 8 \times 2.2 = 2250$ s, 38 minutes. HMBC of linalool: $256 \times 4 \times 2.34 = 2400$ s, 40 minutes. HMBC of vanillin: $512 \times 4 \times 5.34 = 10{,}900$ s, 3 hours.
 2. The number of rows, from 256 to 1024. It takes four times as long, about 2 hours and 40 minutes.
 3. The quality grows with the root of the number of repeats. For ten times less signal you need a hundred times as many: 400 repeats and 67 hours. Nobody does this gladly. A better idea is to dissolve the little you have in less solvent.
 4. Ask whether the spot is missing in the whole row, or only for one proton. If all spots are weak, you need more repeats. If one is missing between strong ones, its coupling may not fit the window, and a longer wait can help. A longer wait also loses signal.
@@ -163,7 +163,7 @@ The most important word in the report is "1.28".
 
 ::: solution exr:crs-weak-thread
 1. The height is right: we read 73 as well. The conclusion does not follow. The spot is a fact of the file, but not every spot is a pair of atoms.
-2. First, the place: it stands exactly under the tallest signal of the spectrum. Second, the neighbours: the same column has spots at 75.98 (93) and at 153.3 (75), where the carbon list is empty as well. Third, the twin: a carbon atom of a double bond would have to show itself to other protons, and in the carbon list. A second measurement is the best test. A true spot comes back at the same place, and a strip changes.
+2. First, the place: it stands exactly under the tallest signal of the spectrum. Second, the neighbours: the same column has a spot at 153.3 (75), where the carbon list is empty as well. There is one more at 75.98 (93), but it is so near to the tall spot of E that it may be the foot of it. Third, the twin: a carbon atom of a double bond would have to show itself to other protons, and in the carbon list. A second measurement is the best test. A true spot comes back at the same place, and a strip changes.
 3. The signal b is small, and its column is clean. There 55 stands over a floor of 1. In the column of i the floor itself has peaks of 70 and more.
 4. Small lines in the proton and carbon spectra that fit no place of linalool, and a set of tall spots that belong to each other and not to linalool.
 :::

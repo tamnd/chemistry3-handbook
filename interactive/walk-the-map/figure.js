@@ -2,7 +2,7 @@
    The still twin is figs/A2/a2-10-cosy-linalool.py. */
 chbFigure("walk-the-map", (function () {
   var NAMES = "abcdefghi", SHIFT = [5.91, 5.22, 5.12, 5.07, 2.03, 1.69, 1.61, 1.57, 1.28], HOME = [10, 11, 4, 11, 5, 1, 3, 6, 8];
-  // the pairs that stand on both sides of the diagonal, the last two of them weak
+  // the pairs that the chapter uses, the last two of them weak; the measured map has more marks beside the tall signals
   var PAIRS = [[0, 1], [0, 3], [2, 4], [4, 7], [2, 5], [2, 6]], WEAK = 4;
   var X0 = 40, Y1 = 276, STEP = 27, SIDE = 9 * STEP, CX = 424, CY = 128, BOND = 38;
   var COSY = "#1D4ED8", GREY = "#6B7280", INK = "#1a1a1a", WRONG = "#BE123C";

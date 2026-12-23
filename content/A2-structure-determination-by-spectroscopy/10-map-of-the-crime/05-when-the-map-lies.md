@@ -14,11 +14,11 @@ Two spots at the level of G, one at each side of the proton signal, and nothing 
 
 There are two spots, at 1.407 and at 1.155, and the proton signal at 1.28 stands in the middle between them, where the map is empty. Multiply the distance by the frequency: $0.252 \times 499.8 = 126$ Hz. So large is only a coupling over one bond. In the HSQC map the machine pushes the carbon atoms while it listens, and the two halves fall together. In HMBC it does not, so the pair stays.
 
-The rule is easy: *a pair to the left and to the right of a signal, 120 to 180 Hz apart, is one bond.* The danger lies in one half of the pair. If it falls near another proton signal, somebody takes it for a spot of that signal.
+The rule is easy: *a pair to the left and to the right of a signal, 120 to 180 Hz apart, is one bond.* Only a hydrogen atom at the end of a triple bond, on $\ce{C#C}$, has a wider pair, about 250 Hz. The danger lies in one half of the pair. If it falls near another proton signal, somebody takes it for a spot of that signal.
 
 ## Four bonds, and more {#sec:crs-four-bonds}
 
-The table of @sec:crs-hmbc-linalool has the spots i with D (259) and i with I (223). In the finished structure both ways are four bonds long: H, C, E, A, D. In COSY c talks to f and to g, also over four bonds. So the words "two or three bonds" are a custom of nature and no law. A coupling over four bonds is most often smaller than 1 Hz or 2 Hz, but a tall signal makes even such a small one visible.
+The table of @sec:crs-hmbc-linalool has the spots i with D (259) and i with I (223). In the finished structure both ways are four bonds long: H, G, E, A, D. In COSY c has weak spots with f and with g, and that is four bonds, too. So the words "two or three bonds" are a custom of nature and no law. A coupling over four bonds is most often smaller than 1 Hz or 2 Hz, but a tall signal makes even such a small one visible.
 
 Compare within one column. The spots of i over two and three bonds have more than 5000, and those over four bonds have less than 300. That is a factor of twenty. This comparison is fair, because all spots of a column come from the same protons. To compare the 259 of i with the 211 of c is not fair.
 
@@ -42,7 +42,7 @@ Take $t = 0.0625$ s and compute the share for couplings of 8, 4, 2 and 1 Hz.
 | 2 Hz | 0.393 | 0.38 |
 | 1 Hz | 0.196 | 0.20 |
 
-A pair with 2 Hz loses two thirds of its signal, and a pair with 1 Hz loses four fifths. The model is kind. In the real tube the signal also dies away while the machine waits, and a small coupling hides more easily under the width of the lines. If the map has much noise, such a spot is gone.
+A pair with 2 Hz loses nearly two thirds of its signal, and a pair with 1 Hz loses four fifths. The model is kind. In the real tube the signal also dies away while the machine waits, and a small coupling hides more easily under the width of the lines. If the map has much noise, such a spot is gone.
 
 And the window has another edge. At $J = 16$ Hz the share is zero, because the signal has gone over and come back.
 :::
@@ -60,7 +60,7 @@ So here is the rule for all maps of this volume: **a spot is a clue, and a missi
 The last trap has nothing to do with bonds. Look at the whole height of the map at 1.28 ppm.
 
 ::: figure fig:crs-strips {fig=a2-10-strips-of-a-tall-line width=1}
-The column at 1.28 ppm, over the whole carbon axis. Between the true spots stands a strip of false ones, up to 93 times the noise. The same range beside it, at 0.95 ppm, is clean. Measured: record 1138 of the BMRB, by M. Nesterova, L. Clos, C. Stancic, M. Anderson and J. Markley, 500 MHz, in CDCl₃; the curves are our cuts through the raw file.
+The column at 1.28 ppm, over the whole carbon axis. Between the true spots stands a strip of false ones. At 136.0 and 153.3 ppm they reach 73 and 75 times the noise. The one at 75.98 has 93, but it stands close to the tall spot of E and may be the foot of it. The same range beside it, at 0.95 ppm, is clean. Measured: record 1138 of the BMRB, by M. Nesterova, L. Clos, C. Stancic, M. Anderson and J. Markley, 500 MHz, in CDCl₃; the curves are our cuts through the raw file.
 :::
 
 When the machine repeats its measurement a few hundred times, the tall signals never come back with exactly the same height. The temperature moves a little, a truck drives by, an amplifier drifts. For a small signal this does not matter. For a tall one it leaves a trace over the whole column. At 153.3 ppm in this column there is a spot with 75 times the noise, and linalool has no carbon atom at all there. By its height it would pass for a clue: the true spot of b with F has only 55.

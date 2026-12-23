@@ -1,5 +1,6 @@
 # A2, chapter 10. The COSY map of linalool, drawn with equal steps between the nine proton signals a to i. The still picture is
-# figs/A2/a2-10-cosy-linalool.py. The pairs are the spots with a twin on the other side of the diagonal (data/A2/bmrb-maps).
+# figs/A2/a2-10-cosy-linalool.py. The pairs are the spots with a twin on the other side of the diagonal that the chapter uses. The measured map
+# has more marks (i with f and g, f with e, e with b), which may be the crossing feet of tall signals (data/A2/bmrb-maps).
 inputs:
   - key: signal
     label: {en: "Signal, 1 for a to 9 for i", vi: "Tín hiệu, từ 1 là a đến 9 là i"}
@@ -34,17 +35,17 @@ say:
     en: "e stands in the middle: c on one side, h on the other. This is the longest walk of the map."
     vi: "e đứng ở giữa: một bên là c, bên kia là h. Đây là đường đi dài nhất trên bản đồ."
   f:
-    en: "f has only a weak spot, with c, over four bonds and the double bond."
-    vi: "f chỉ có một vết yếu với c, qua bốn liên kết, trong đó có liên kết đôi."
+    en: "f has one weak spot that we use, with c, over four bonds and the double bond. The measured map also has marks of f with e and i. We do not trust them."
+    vi: "f có một vết yếu mà ta dùng, với c, qua bốn liên kết, trong đó có liên kết đôi. Bản đồ đo được còn có vết giữa f với e và i. Ta không tin các vết đó."
   g:
-    en: "g has only a weak spot, with c, as f does."
-    vi: "g chỉ có một vết yếu với c, giống như f."
+    en: "g has one weak spot that we use, with c, as f does. A mark of g with i is left out."
+    vi: "g có một vết yếu mà ta dùng, với c, giống như f. Vết giữa g và i được bỏ qua."
   h:
     en: "h talks to e. On its other side stands the C-OH, a wall without hydrogen."
     vi: "h nói chuyện với e. Phía bên kia là nhóm C-OH, một bức tường không có hydrogen."
   i:
-    en: "i has no partner. COSY is silent, and HMBC must help."
-    vi: "i không có bạn cặp nào. COSY im lặng, phải nhờ đến HMBC."
+    en: "i is a singlet and has no partner. The measured map has marks of i with f and g, and we do not use them. HMBC must help."
+    vi: "i là một vạch đơn và không có bạn cặp nào. Bản đồ đo được có vết giữa i với f và g, nhưng ta không dùng. Phải nhờ đến HMBC."
 # Counted by hand in the formula of linalool.
 checks:
   - in: {signal: 1}

@@ -6,7 +6,7 @@ from _a2_10 import COSY, FULL, GREY, PROTONS, WRONG, Axis, figure, frame, lines,
 @figure("a2-10-cosy-linalool", size=(FULL, 3.55), aspect="auto", kind="spectrum",
         alt="The measured COSY map of linalool with the proton spectrum on top and, turned, at the left. Both axes are in two pieces. "
             "Spots away from the diagonal: a with b and with d, c with e, e with h, and weak ones c with f and c with g. Three red "
-            "lines walk from a to b and d, from c to e, and from e to h. At the upper right is a crowd of spots between 1.7 and 1.3 ppm.")
+            "lines walk from a to b and d, from c to e, and from e to h. Marks that no walk uses: i with f and with g, f with e, and a small one of e with b. At the upper right is a crowd of spots between 1.7 and 1.3 ppm.")
 def cosy(c):
     page(c, FULL, 3.55)
     across = Axis([(6.05, 4.95, 1.9, 6.7), (2.2, 1.15, 6.95, 12.5)])

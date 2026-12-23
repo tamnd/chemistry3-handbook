@@ -28,7 +28,7 @@ Three things follow, and they save much time.
 
 *You need one half only.* The other half is its mirror image. If a spot has no twin on the other side, be careful with it.
 
-*A singlet has no spot.* It has no partner, so it stands on the diagonal and nowhere else. For the board this is a clue, too.
+*A singlet has no partner.* Its place is on the diagonal, and it owns no spot elsewhere. For the board this is a clue, too. But a tall singlet can leave false marks beside the diagonal, and you will meet two of them on this page.
 
 *Equal protons stay silent.* The three hydrogen atoms of a $\ce{CH3}$ have the same shift. Whatever one hands to another falls on the diagonal.
 
@@ -71,12 +71,23 @@ $$ \ce{CH2-CH2-CH=C(CH3)2} $$
 
 The clue strikes out every molecule in which the $\ce{CH2-CH2}$ does not hang on the CH of a double bond. Four cards have become three.
 
-*What is left over.* There are two weak spots 1.69/5.12 and 1.61/5.12. They join c with f and g, the two $\ce{CH3}$ on the other side of the double bond. Count the bonds: H, C, C, C, H are four. @sec:crs-four-bonds comes back to it.
+*What is left over.* There are two weak spots 1.69/5.12 and 1.61/5.12. They join c with f and g, the two $\ce{CH3}$ on the other side of the double bond. Count the bonds: H, C, C, C, H are four. Such weak spots are a hint and no more, as the end of this section shows. @sec:crs-four-bonds comes back to it.
 
-And i has no spot, so the $\ce{CH3}$ at 1.28 sits on a carbon atom without hydrogen.
+*And i?* No walk leads to it. In the proton list i is a singlet, so the $\ce{CH3}$ at 1.28 sits on a carbon atom without hydrogen. The map has two marks beside i all the same, and we have to speak about them.
 :::
 
 Before you go on, look at the crowd at the upper right once more. Between 1.3 and 1.7 ppm stand three tall $\ce{CH3}$ signals, up to a hundred times as high as the spots that we want. They throw light around, like a street lamp in a photo of the stars. Where the light of two lamps crosses there is a spot, and it means nothing. Nobody can read a partner between f, g and h in this map.
+
+Now be strict with our own picture. It shows marks that the walks leave out, and they have a twin on the other side, too.
+
+| Mark | Place | Height |
+| --- | --- | --- |
+| i with g | 1.28/1.61 | 1488 |
+| i with f | 1.28/1.69 | 1287 |
+| f with e | 1.69/2.03 | 1430 |
+| e with b | 2.03/5.20 | 547 |
+
+The weak spot of c with f, which we counted as a thread over four bonds, has only 951. So three of these marks are higher than a spot that we used. In the finished molecule f and e are five bonds apart, and the other pairs are still further from each other. The marks may be places where the feet of tall lines cross. We have not proved that, and we do not use them. What tells you that i has no neighbour with hydrogen is its shape in the proton list, a singlet, and not an empty place in this map.
 
 ::: figure fig:crs-check-cosy {fig=a2-10-check-cosy width=1}
 For the question below. A computed COSY map with three signals, and three ketones with the formula $\ce{C5H10O}$. The shifts are written for this page.

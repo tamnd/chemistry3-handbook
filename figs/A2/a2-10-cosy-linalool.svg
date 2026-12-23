@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure a2-10-cosy-linalool from figs/A2/a2-10-cosy-linalool.py, function cosy; fig:crs-cosy-linalool -->
-<metadata id="m3-figure">{"name": "a2-10-cosy-linalool", "source": "figs/A2/a2-10-cosy-linalool.py", "function": "cosy", "labels": ["fig:crs-cosy-linalool"], "sha256": "eb233cf6582377357d84b068796d6e0a169dfba0a87b6b5b28c8ac5ef89bd0e5", "kind": "spectrum", "alt": "The measured COSY map of linalool with the proton spectrum on top and, turned, at the left. Both axes are in two pieces. Spots away from the diagonal: a with b and with d, c with e, e with h, and weak ones c with f and c with g. Three red lines walk from a to b and d, from c to e, and from e to h. At the upper right is a crowd of spots between 1.7 and 1.3 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-cosy-linalool", "source": "figs/A2/a2-10-cosy-linalool.py", "function": "cosy", "labels": ["fig:crs-cosy-linalool"], "sha256": "2f4c4ad8eed4233f1f004ac48bde897d5a3fbca7e0cb2a9c161d4dd16d79a72e", "kind": "spectrum", "alt": "The measured COSY map of linalool with the proton spectrum on top and, turned, at the left. Both axes are in two pieces. Spots away from the diagonal: a with b and with d, c with e, e with h, and weak ones c with f and c with g. Three red lines walk from a to b and d, from c to e, and from e to h. Marks that no walk uses: i with f and with g, f with e, and a small one of e with b. At the upper right is a crowd of spots between 1.7 and 1.3 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

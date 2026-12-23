@@ -45,7 +45,9 @@ Turn the nine spots into a table, and say which carbon atoms stay empty.
 
 Empty are B at 132.01 and E at 73.51. So B is the carbon atom of the double bond that carries the two $\ce{CH3}$, and E is the one with the OH. Its hydrogen atom sits on an oxygen atom and not on carbon, so it cannot have a spot.
 
-The shifts of the map differ from those of the carbon list by up to 0.2 ppm. The rows of this map are 0.16 ppm apart, so a difference of this size is no contradiction.
+The shifts of the map differ from those of the carbon list by about 0.2 ppm at most. The rows of this map are 0.16 ppm apart, so a difference of this size is no contradiction.
+
+The map also has three small marks beside the nine spots: 1.28/18.4, 1.28/37.2 and 5.91/111.6, with 68, 54 and 25 times the noise. The list of the record does not have them, and we do not use them. The first two stand exactly under the tall signal i, and @sec:crs-strips tells where such marks can come from.
 :::
 
 Now the bush at 1.6 ppm is open. In the proton spectrum h lies half under g, and in COSY both were lost in the crowd. In the HSQC map g stands at 17.74 and h at 41.81, far apart. The second axis has pulled them away from each other, as if two people who stand behind each other had been seen from the side.
