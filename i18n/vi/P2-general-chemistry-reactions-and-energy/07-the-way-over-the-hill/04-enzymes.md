@@ -48,7 +48,7 @@ Nhưng có một cái bẫy. Glucose vừa sinh ra còn thay đổi hình dạng
 Đường bị invertase tách ra, Michaelis và Menten năm 1913. Con số cạnh mỗi đường cong là nồng độ lúc đầu, tính bằng mmol/L. Các đường cong là định luật của mục này, tính theo từng bước nhỏ, có thêm một điều: hai sản phẩm cũng chui vào túi.
 :::
 
-Dung dịch 41,6 mmol/L bắt đầu nhanh hơn dung dịch 20,8, nhưng không nhanh gấp đôi. Và từ 83 mmol/L trở lên thì lúc đầu hầu như không thay đổi nữa. Sau khoảng 50 phút, các dung dịch 83; 166,7 và 333 mmol/L đã tách được 29, 33 và 31 mmol/L. Bốn lần đường, mà gần như không được thêm gì! @fig:cat-invertase-rate cho thấy các tốc độ lúc đầu. Cho đến giờ bạn đã gặp những tốc độ tăng theo một nồng độ, và những tốc độ không để ý đến nó. Ở đây, một phản ứng làm cả hai điều ấy.
+Dung dịch 41,6 mmol/L bắt đầu nhanh hơn dung dịch 20,8, nhưng không nhanh gấp đôi. Và từ 83 mmol/L trở lên thì lúc đầu hầu như không thay đổi nữa. Sau khoảng 50 phút, các dung dịch 83; 166,7 và 333 mmol/L đã tách được 29, 33 và 31 mmol/L. Đường nhiều gấp bốn, mà gần như không được thêm gì! @fig:cat-invertase-rate cho thấy các tốc độ lúc đầu. Cho đến giờ bạn đã gặp những tốc độ tăng theo một nồng độ, và những tốc độ không để ý đến nó. Ở đây, một phản ứng làm cả hai điều ấy.
 
 ::: figure fig:cat-invertase-rate {fig=p2-07-invertase-rate width=1}
 Tốc độ lúc đầu của mỗi lần đo theo lượng đường, và phía dưới là khoảng cách từ mỗi điểm đến đường cong. Mỗi tốc độ là độ dốc tại điểm không của một parabol đi qua các điểm của lần đo ấy, cho đến khi 80 phần trăm đường đã tách. Mỗi thanh sai số cho thấy một sai số chuẩn của độ dốc này.
@@ -111,9 +111,9 @@ Hai đầu của @fig:cat-half-at-km thì bạn đã biết từ Chương 6. Khi
 ::: example ex:cat-invertase (Nhiều đường gấp mười sáu lần)
 Với invertase của mình, Michaelis và Menten tìm được $K_\mathrm{M}$ = 16,7 mmol/L và $r_\mathrm{max}$ = 0,76 mmol/(L min) [@johnson2011]. Trong dung dịch loãng nhất của năm dung dịch, có 20,8 mmol/L đường, tốc độ lúc đầu là
 $$ \qty{0.76}{mmol/(L min)} \times \frac{\qty{20.8}{mmol/L}}{\qty{16.7}{mmol/L} + \qty{20.8}{mmol/L}} = \qty{0.42}{mmol/(L min)}. $$
-Cũng cách ấy, 83 mmol/L cho 0,63 và 333 mmol/L cho 0,72 mmol/(L min). Dung dịch cuối có nhiều đường gấp 16 lần dung dịch đầu. Tốc độ của nó chỉ lớn gấp
+Cũng cách ấy, 83 mmol/L cho 0,63 và 333 mmol/L cho 0,72 mmol/(L min). Dung dịch cuối có nhiều đường gấp 16 lần dung dịch đầu. Vậy mà tốc độ của nó chỉ lớn hơn theo hệ số
 $$ \qty{0.724}{} / \qty{0.422}{} = \qty{1.72}{} $$
-lần.
+so với dung dịch đầu.
 :::
 
 Bây giờ hãy khắt khe với định luật này, như ở Chương 6. Đường cong trong @fig:cat-invertase-rate không được vẽ cho khớp với năm điểm của ta. Nó mang hai con số của năm 1913. Hai tác giả lấy $K_\mathrm{M}$ từ các tốc độ lúc đầu mà chính họ đọc, và lấy $r_\mathrm{max}$ từ mọi điểm của năm lần đo, có tính đến các sản phẩm. Không điểm nào lệch quá 0,06. Nhưng các độ lệch có một quy luật: ba điểm bên trái nằm trên đường cong, hai điểm bên phải nằm dưới. Và có những độ lệch lớn gấp ba lần thanh sai số của chính điểm ấy. Sự ngẫu nhiên hiếm khi làm được như vậy.
@@ -160,5 +160,5 @@ Cái túi là ý chính của mục này. Một chỗ cho phân tử ngồi vào
 1. Một enzyme có $K_\mathrm{M}$ = 2 mmol/L. Với 2, 6 và 18 mmol/L cơ chất, nó đạt được bao nhiêu phần của $r_\mathrm{max}$?
 2. Bạn dùng gấp đôi enzyme. $r_\mathrm{max}$, $K_\mathrm{M}$ và lượng sản phẩm lúc cuối thay đổi thế nào?
 3. Một phân tử khác vừa với túi của invertase nhưng không phản ứng ở đó. Hãy nói bằng lời nó làm gì với tốc độ, khi có ít đường và khi có đường gấp một trăm lần $K_\mathrm{M}$.
-4. Một loại bột giặt có enzyme ghi "30 °C". Bạn của bạn giặt ở 60 °C để các enzyme làm việc nhanh hơn. Bạn nói gì với bạn ấy?
+4. Một loại bột giặt có enzyme ghi "30 °C". Một người bạn giặt ở 60 °C để các enzyme làm việc nhanh hơn. Bạn nói gì với người bạn ấy?
 :::

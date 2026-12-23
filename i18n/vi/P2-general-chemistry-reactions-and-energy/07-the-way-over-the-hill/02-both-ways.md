@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Gấp đôi men: gấp đôi oxygen, hay cùng lượng oxygen ấy trong một nửa thời gian? Oxygen sinh ra từ peroxide, mà lượng peroxide thì không thay đổi. Trong 20 mL dung dịch 3 phần trăm có 17,6 mmol peroxide, và chúng cho được 8,8 mmol oxygen, khoảng 210 mL khí ở 20 °C. Không men nào lấy ra được nhiều hơn. Gấp đôi men thì có gấp đôi catalase, nên bọt lên nhanh gấp đôi (@fig:cat-same-end-faster). Nếu bạn đã viết "cùng lượng oxygen ấy trong một nửa thời gian" thì bạn đúng. Trong @lab:cat-yeast, bạn cân oxygen của bốn cốc, có đeo kính bảo hộ và để hở các cốc.
+Gấp đôi men: gấp đôi oxygen, hay cùng lượng oxygen ấy trong một nửa thời gian? Oxygen sinh ra từ peroxide, mà lượng peroxide thì không thay đổi. Trong 20 mL dung dịch 3 phần trăm có 17,6 mmol peroxide, và chúng cho được 8,8 mmol oxygen, khoảng 210 mL khí ở 20 °C. Dùng men nào thì cũng không lấy ra được nhiều hơn thế. Gấp đôi men thì có gấp đôi catalase, nên bọt lên nhanh gấp đôi (@fig:cat-same-end-faster). Nếu bạn đã viết "cùng lượng oxygen ấy trong một nửa thời gian" thì bạn đúng. Trong @lab:cat-yeast, bạn cân oxygen của bốn cốc, có đeo kính bảo hộ và để hở các cốc.
 
 ::: figure fig:cat-same-end-faster {fig=p2-07-same-end-faster width=0.8}
 Oxygen từ 20 mL peroxide 3 phần trăm. Các đường cong được tính, còn các chu kì bán huỷ 20 s và 10 s là do ta chọn. Các chấm đánh dấu lúc peroxide còn một nửa. Bọt còn chứa cả không khí và để mất khí, nên độ cao của nó chỉ là một thước đo thô của các đường cong này.

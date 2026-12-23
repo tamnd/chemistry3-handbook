@@ -83,7 +83,7 @@ Hãy nhìn thứ tự các giai đoạn. Chất xúc tác bị dùng trước r�
 Trong bình cầu thì phép thử là lượng chất. @fig:cat-catalyst-or-intermediate theo dõi một mô hình nhỏ: chất A gắn vào một chất xúc tác và thành X, rồi X cho sản phẩm và trả chất xúc tác về tự do. Trong (b), chất xúc tác lúc đầu ở mức cao, hạ xuống, rồi trở về mức cũ. Chất trung gian bắt đầu từ không, tăng lên, và kết thúc ở không.
 
 ::: figure fig:cat-catalyst-or-intermediate {fig=p2-07-catalyst-or-intermediate width=1}
-Lượng các chất trong một chu trình mẫu, tính từng bước nhỏ với các hằng số tốc độ do ta chọn: 1,00 mmol/L chất A và 0,20 mmol/L chất xúc tác. Ở lúc nào thì chất xúc tác và X cộng lại cũng bằng 0,20.
+Lượng các chất trong một chu trình mẫu, tính từng bước nhỏ với các hằng số tốc độ do ta chọn: 1,00 mmol/L chất A và 0,20 mmol/L chất xúc tác. Lúc nào thì chất xúc tác và X cộng lại cũng bằng 0,20.
 :::
 
 Hãy nhìn chỗ trũng. Lúc 16 s, hơn một nửa chất xúc tác đang gắn với A. Nó không mất đi đâu. Nó đang làm việc. Nếu bạn dừng phản ứng ở đó và đi tìm chất xúc tác, bạn sẽ thấy ít hơn lượng đã cho vào. Định nghĩa thì nói về lúc cuối.

@@ -12,7 +12,7 @@ Vậy còn lại $A$ và năng lượng hoạt hoá. Năng lượng hoạt hoá 
 
 ## Ngọn đồi trong nước tinh khiết {#sec:cat-hill-alone}
 
-Để một phân tử peroxide tự phân huỷ, hai nguyên tử oxygen của nó phải rời nhau. Việc này cần 210 kJ/mol. Các tác giả đưa ra con số ấy rút từ nó một kết luận dứt khoát: dung dịch peroxide tinh khiết phải hoàn toàn bền ở nhiệt độ phòng [@petersson2026]. Bền đến mức nào?
+Để một phân tử peroxide tự phân huỷ, hai nguyên tử oxygen của nó phải rời nhau. Việc này cần 210 kJ/mol. Các tác giả đưa ra con số ấy rút ra từ nó một kết luận dứt khoát: dung dịch peroxide tinh khiết phải hoàn toàn bền ở nhiệt độ phòng [@petersson2026]. Bền đến mức nào?
 
 ::: estimate est:cat-alone (Nó để được bao lâu?)
 Ta cần một thừa số trước hàm mũ. Với một phân tử tự vỡ làm đôi, ta lấy giá trị của $\ce{N2O5}$ ở Chương 6, khoảng $\qty{4e13}{1/s}$. Đây là một phỏng đoán. Ở 25 °C,
