@@ -24,7 +24,7 @@ This is a lab for the eyes and a pencil. The adult opens the door, and nobody op
 
 - **Nothing is opened.** Nobody unscrews, sprays, pours, smells or tastes. When a label has its text on the back, the adult turns that one product on its place, closed and upright.
 - **Nothing is put together,** in a bucket, in a sink or on paper as an idea to try. The table asks what each label says. It does not ask what two products would do.
-- **An adult is beside you the whole time,** looks in first and is the only one who moves something.
+- **An adult is beside you the whole time,** looks in first and is the only one who moves something. Nobody climbs on a chair to see the upper board.
 - **Stop at once:** a bottle that leaks, is sticky or swollen, or has no label ends the lab. Nobody touches it, opens it or smells it. Step back. The adult calls the place in your town that collects hazardous waste and asks what to do with it. If there is a strong smell, or if it stings in the nose or the eyes, go out together, leave the bottles where they are, and call from outside.
 - **Wear:** safety glasses, both of you. Nothing should splash, but a bottle can fall.
 - **Small children:** they stay out of the room while the door is open. Close and lock it whenever you go away, also for a minute.

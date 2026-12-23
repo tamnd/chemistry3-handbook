@@ -25,16 +25,16 @@ You work for ten minutes today and for twenty minutes tomorrow. In between the w
 - **One acid and no cleaner.** The food vinegar is the only acid of this lab. No cleaning product stands on the table, and above all no bleach, because vinegar and bleach make a poisonous gas together. Work at a table and not in a sink or a bathroom where somebody has used a cleaner today.
 - **Wear:** safety glasses, both of you, from the moment when the vinegar comes out until it is away again. Bubbles that burst throw small drops.
 - **An adult** is beside you at the vinegar and handles any glass that breaks.
-- **The rain** falls into a clean cup in the open. Water from a roof or a gutter carries dirt. Nobody goes out for it in a thunderstorm.
+- **The rain** falls into one of the cups in the open. Water from a roof or a gutter carries dirt. Nobody goes out for it in a thunderstorm.
 - **Nothing is drunk or eaten,** not the rain and not the rest of the vinegar in the cup. Nobody licks a ring.
 - **Small children and pets:** the dishes stand for a day where neither can reach them, with a paper beside them that says "not for drinking".
-- **Throw away:** pour the drops down the kitchen sink with plenty of water. The wet paper towels go into the bin. Rinse the dishes and wash them as you wash any dish. Then wash your hands.
+- **Throw away:** pour the drops and the rest of the vinegar down the kitchen sink, if nobody has used a cleaner there today, with plenty of water. The wet paper towels go into the bin. Rinse the dishes, the cups and the spoons and keep them for other labs. They do not go back to the kitchen. Then wash your hands.
 - **Stop at once:** if it smells of chlorine, as in a swimming pool, or stings in the nose, go out together, leave everything as it is, and call from outside.
 - **If something goes wrong:** vinegar in an eye is rinsed out at once with running water, for at least 20 minutes, and somebody calls while you rinse. The call goes to the poison centre or to the emergency number of your country. Write the number here before you start: ______
 
 :::
 
-You also need three shallow dishes of clear glass, a sheet of dark paper, a teaspoon, a clean cup, a small spoon for the drops, paper towels, and a pencil.
+You also need three old shallow dishes of clear glass, a sheet of dark paper, an old teaspoon, two old clean cups, a small old spoon for the drops, paper towels, and a pencil.
 
 **Today.**
 
@@ -47,7 +47,7 @@ You also need three shallow dishes of clear glass, a sheet of dark paper, a teas
 
 1. Lay each dish on the dark paper, near a window. Draw the three large rings and the three small ones. Then put the waters in order, from the thickest ring to the thinnest.
 2. First the test without an acid. Put one drop of bottled water on the edge of each large ring and wait for two minutes. Let the corner of a paper towel drink the drop, and look at the place. What went away with the water was not limescale.
-3. Put on your glasses. Take a little vinegar in a cup. Put one drop on another part of each large ring, and look from the side of the dish, not from above it. Do you see bubbles? After two minutes take up the drop with a clean corner of paper. Is the ring still there?
+3. Put on your glasses. Take a little vinegar in the second cup. Put one drop on another part of each large ring, and look from the side of the dish, not from above it. Do you see bubbles? After two minutes take up the drop with a clean corner of paper. Is the ring still there?
 4. Do the same on the three small rings.
 5. Fill in the last three columns of @fig:scl-lab-table.
 
