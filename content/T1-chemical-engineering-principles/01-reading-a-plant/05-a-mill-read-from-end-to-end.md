@@ -32,10 +32,10 @@ That was the main road: eight boxes, and one sentence for each. Did you notice h
 
 ## Two arrows that do not go straight on {#sec:pla-two-arrows}
 
-**The fibre.** Look at box 9, *burn*. The pressed fibre goes there, and it is the fuel of the mill. It heats the boiler, the boiler makes steam, and the steam heats the evaporator (@fig:pla-fibre-goes-to-the-boiler). In the chemistry of the main road the fibre is waste. For the heat it is the most important thing in the yard.
+**The fibre.** Look at the box *burn*, at the top. The pressed fibre goes there, and it is the fuel of the mill. It heats the boiler, the boiler makes steam, and the steam heats the evaporator (@fig:pla-fibre-goes-to-the-boiler). In the chemistry of the main road the fibre is waste. For the heat it is the most important thing in the yard.
 
 ::: figure fig:pla-fibre-goes-to-the-boiler {fig=t1-01-fibre-goes-to-the-boiler width=0.95}
-What is left of the cane after the press heats the mill. The red wavy arrow is energy, and it goes to the box that needs the most of it.
+What is left of the cane after the press heats the mill, drawn without the water and the mud. The red wavy arrow is energy, and it goes to the box that needs the most of it.
 :::
 
 **The syrup.** Look at the violet arrow that leaves *spin* and goes back. The syrup that was thrown out of the drum still has much sugar in it. It would be a pity to sell it with the waste. So it goes back into the pan, and once more crystals grow. What the drum throws out for the last time is dark and sticky. It still has sugar in it, but the crystals no longer grow well. It leaves the mill as *molasses*, and most of it feeds cattle.
@@ -88,7 +88,7 @@ The idea of Norbert Rillieux: pans in a row, each heated by the steam of the one
 His machine burned much less fuel, and nobody had to carry boiling juice any more. A flow sheet shows both. What came next stands on no flow sheet. Sugar now paid better, and planters bought more people to work in the fields [@parishesrillieux2026]. The boxes were right, and they told only a part of the truth. An engineer has to know what is on the paper and also what is not.
 
 ::: check chk:pla-mill
-1. Read the mill from box 6 to box 8 aloud, one sentence for each box, without looking at the text.
+1. Read the mill from *make crystals* to *dry* aloud, one sentence for each box, without looking at the text.
 2. How much of 100 t of cane leaves the mill as sugar? How much leaves as something else?
 3. The mill burns its fibre. Which arrow is missing in our sheet, without which nothing burns?
 4. Somebody closes the door for the molasses, to lose no sugar. What happens after some days?

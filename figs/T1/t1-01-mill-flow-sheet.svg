@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t1-01-mill-flow-sheet from figs/T1/t1-01-mill-flow-sheet.py, function way; fig:pla-mill-flow-sheet -->
-<metadata id="m3-figure">{"name": "t1-01-mill-flow-sheet", "source": "figs/T1/t1-01-mill-flow-sheet.py", "function": "way", "labels": ["fig:pla-mill-flow-sheet"], "sha256": "688fbcf95612a202f578b5c71c3969a0e4644d7c9b25060586cd68ba3eb83c7e", "kind": "drawing", "alt": "The flow sheet of a sugar mill with nine boxes. A thick line goes from cane through pile up, cut, press, clean and boil down, then back to the left and through make crystals, spin and dry to raw sugar, stream 17. Water goes into the press. Pressed fibre goes up to the box burn, and a red wavy arrow with heat goes from there to boil down. Steam leaves boil down, make crystals and dry. Mud leaves clean, and molasses leaves spin. A violet arrow with two heads carries syrup from spin back to make crystals."}</metadata>
+<metadata id="m3-figure">{"name": "t1-01-mill-flow-sheet", "source": "figs/T1/t1-01-mill-flow-sheet.py", "function": "way", "labels": ["fig:pla-mill-flow-sheet"], "sha256": "39025b5a6a09281ae1eba86773ca017d90f32cf15ad5bde8f38fb6b1bbdfb11a", "kind": "drawing", "alt": "The flow sheet of a sugar mill with nine boxes. A thick line goes from cane through pile up, cut, press, clean and boil down, then back to the left and through make crystals, spin and dry to raw sugar, stream 17. Water goes into the press. Pressed fibre goes up to the box burn, and a red wavy arrow with heat goes from there to boil down. Steam leaves boil down, make crystals and dry. Mud leaves clean, and molasses leaves spin. A violet arrow with two heads carries syrup from spin back to make crystals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -429,11 +429,11 @@
 <use xlink:href="#glyph-0-15" x="343.767" y="41.632"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="191.669" y="154.241"/>
-<use xlink:href="#glyph-0-17" x="195.156" y="154.241"/>
-<use xlink:href="#glyph-0-7" x="199.762" y="154.241"/>
-<use xlink:href="#glyph-0-4" x="203.089" y="154.241"/>
-<use xlink:href="#glyph-0-0" x="207.837" y="154.241"/>
+<use xlink:href="#glyph-0-8" x="292.8" y="154.241"/>
+<use xlink:href="#glyph-0-17" x="296.288" y="154.241"/>
+<use xlink:href="#glyph-0-7" x="300.893" y="154.241"/>
+<use xlink:href="#glyph-0-4" x="304.22" y="154.241"/>
+<use xlink:href="#glyph-0-0" x="308.969" y="154.241"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="77.497" y="241.152"/>
