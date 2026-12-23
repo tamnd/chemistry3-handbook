@@ -18,10 +18,10 @@ def at(x, t):
     return X0 + DX * math.log10(x), Y0 + DY * (3 + math.log10(t))
 
 
-@figure("b1-01-time-against-size", size=(W, 2.85), kind="graph",
+@figure("b1-01-time-against-size", size=(W, 2.5), kind="graph",
         alt="A graph with powers of ten on both axes: time against distance. The line for chance goes from 0.017 seconds at 1 micrometre to 530 years at 1 metre. The dashed line for a carrier rises half as steeply, from 1 second to 12 days. They cross at 60 micrometres and one minute.")
 def f(c):
-    page(c, W, 2.85)
+    page(c, W, 2.5)
     right, top = at(1e6, 1e11)
     for k, words in enumerate(("1 µm", "10 µm", "100 µm", "1 mm", "1 cm", "10 cm", "1 m")):
         x = X0 + DX * k

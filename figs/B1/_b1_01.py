@@ -107,6 +107,28 @@ def crowd(c, x, y, scale, side, proteins, ribosomes=(), dots=True, solid=True, a
     frame(c, x, y, side * scale, side * scale)
 
 
+def cube_30():
+    """The cube of 30 nm: 90 middles of proteins, each whole inside the cube, from its centre. The places are the ones that
+    interactive/inside-in-space/figure.js has as numbers."""
+    rng, out = np.random.default_rng(30), []
+    assert round(COUNT["protein"] / 0.9e9 * 27000) == 90
+    edge = 15 - ACROSS / 2 - 0.05
+    for _ in range(200000):
+        if len(out) == 90:
+            return out
+        p = tuple(round(float(v), 1) for v in rng.uniform(-edge, edge, 3))
+        if all(math.dist(p, q) >= ACROSS for q in out):
+            out.append(p)
+    raise ValueError("no room for 90 balls")
+
+
+def turned(p, turn, tilt):
+    """A point after a turn about the upright axis and a tilt toward the reader, as in chbSpace.view."""
+    a, b = math.radians(turn), math.radians(tilt)
+    x, z = p[0] * math.cos(a) + p[2] * math.sin(a), p[2] * math.cos(a) - p[0] * math.sin(a)
+    return x, p[1] * math.cos(b) - z * math.sin(b), p[1] * math.sin(b) + z * math.cos(b)
+
+
 def protons(n, length, wide, seed=2, edge=0.18):
     """n places inside a rod with round ends, its middle at (0, 0), not too near to each other."""
     rng = np.random.default_rng(seed)

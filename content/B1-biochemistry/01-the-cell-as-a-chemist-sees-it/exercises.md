@@ -39,7 +39,7 @@ A human red blood cell has about 90 fL and contains about 270 million molecules 
 :::
 
 ::: figure fig:cel-problem-red-cell {fig=b1-01-problem-red-cell width=0.95}
-For @exr:cel-red-cell. A red cell from the side, and a small square of its inside with one kind of protein, to scale.
+For @exr:cel-red-cell. A red cell, cut through its middle, and a small square of its inside with one kind of protein, to scale.
 :::
 
 ::: exercise exr:cel-sodium {level=2 kind=computation}

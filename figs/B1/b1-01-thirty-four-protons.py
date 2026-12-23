@@ -23,10 +23,10 @@ def f(c):
     places = protons(34, long, wide)
     for a, b in places:
         c.circle((x + a, y + b), 0.075, fill="ink", color=None)
-    q, m = 0.09, (x + 2.28, y + 0.16)                 # the corner that the right part shows: no free proton in it
-    assert min(np.hypot(m[0] - x - a, m[1] - y - b) for a, b in places) > 0.2
+    q, m = 0.09, (x + 2.6, y - 0.32)                 # the corner that the right part shows: no free proton in it
+    assert min(np.hypot(m[0] - x - a, m[1] - y - b) for a, b in places) > 0.4
     frame(c, m[0] - q, m[1] - q, 2 * q, 2 * q, fill="#FFFFFF", color="accent", width=1.2)
-    x0, y0, side = 8.35, 0.75, 3.95
+    x0, y0, side = 8.35, 0.75, 3.8
     frame(c, x0, y0, side, side, fill="#EEF5FB", color="accent", width=1.2, layer=BACK)
     for s in (-1, 1):
         c.segment((m[0] + q, m[1] + s * q), (x0, y0 + side / 2 + s * side / 2), color="accent", width=0.7, dash="dashed")

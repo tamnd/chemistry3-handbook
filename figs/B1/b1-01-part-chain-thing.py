@@ -35,12 +35,12 @@ def joined(c, x, y, n, step, part, y0=0.0):
         c.circle((x + (k + 0.5 - (n - 1) / 2) * step, y + y0), 0.055, n=16, fill="#BE123C", color=None)
 
 
-@figure("b1-01-part-chain-thing", size=(FULL, 3.65), kind="drawing",
+@figure("b1-01-part-chain-thing", size=(FULL, 3.6), kind="drawing",
         alt="A table of four rows and three columns. Proteins: an amino acid, a chain of six, a folded body. Nucleic acids: a nucleotide, a chain of six with letters, a double helix. Carbohydrates: a sugar ring, a chain of six rings, a grain of starch. Lipids: a head with two tails, a row of lipids side by side, a closed double sheet. In the first three rows a red dot sits between neighbours of a chain.")
 def f(c):
-    page(c, FULL, 3.65)
+    page(c, FULL, 3.6)
     for x, words in zip(X, ("small part", "larger molecule", "finished thing"), strict=True):
-        c.text((x, 9.0), STRUT + words, pos="center", color="mutedtext")
+        c.text((x, 8.92), STRUT + words, pos="center", color="mutedtext")
     for y, name, colour in zip(ROW, ("proteins", "nucleic acids", "carbohydrates", "lipids"), (PROTEIN, DNA, SUGAR, LIPID), strict=True):
         c.segment((0.05, y + 1.0), (13.4, y + 1.0), color="light", width=0.7)
         c.polygon([(0.05, y - 0.75), (0.17, y - 0.75), (0.17, y + 0.7), (0.05, y + 0.7)], fill=colour, color=None)

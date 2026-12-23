@@ -56,7 +56,7 @@ $$ t \approx \frac{x^2}{6D}. $$ {#eq:cel-crossing}
 Here $x$ is the distance and $D$ the *diffusion coefficient*. It is a rule of thumb, good for the size of the answer and not for its second digit.
 
 ::: figure fig:cel-walk {fig=b1-01-random-walk-across width=1 interactive=random-walk}
-The walk of one protein, seen from above, with its start and its end. The three pictures show the same walk after 1, 4 and 16 parts of the time. Simulated. In the reader you take the steps yourself.
+The walk of one protein, seen from above, with its start and its end. The three pictures show the same walk after 1, 4 and 16 parts of the time. The dashed circle is the typical distance: after four times the time it is only twice as wide. Simulated, and chosen among many walks because its ends lie near the circles. In the reader you take the steps yourself.
 :::
 
 What is $D$ in the crowd? For a protein of medium size in pure water it is about 100 µm²/s. In a cell it is about ten times smaller, *10 µm²/s*, and for a large protein it can be 1 µm²/s [@bionumbersdiffusion2026]. Three things slow it down: the liquid itself is a bit thicker, the protein sticks to partners for a while, and it bumps into others and has to go round them. Small molecules feel much less of this. They are about four times slower than in water.
