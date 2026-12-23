@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s1-04-problem-umbrella from figs/S1/s1-04-problem-umbrella.py, function problem_umbrella; fig:wet-problem-umbrella -->
-<metadata id="m3-figure">{"name": "s1-04-problem-umbrella", "source": "figs/S1/s1-04-problem-umbrella.py", "function": "problem_umbrella", "labels": ["fig:wet-problem-umbrella"], "sha256": "235e6b219de1b554d332f154d226b812d4dd582f82a7467a5f861a9409d6f022", "kind": "drawing", "alt": "Four cards with umbrellas: a white one of paper with lines, a grey one of stone, a red one of plastic, and a pink one of wool."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-problem-umbrella", "source": "figs/S1/s1-04-problem-umbrella.py", "function": "problem_umbrella", "labels": ["fig:wet-problem-umbrella"], "sha256": "540a0170a64036ea85750635a0f3da6aac3dca1fd21757c1215b1b51a064cdaa", "kind": "drawing", "alt": "Four cards with umbrellas: a white one of paper with lines, a grey one of stone, a red one of plastic, and a pink one of wool."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

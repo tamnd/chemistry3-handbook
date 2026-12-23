@@ -73,7 +73,7 @@ Each lab has its own safety box. The rules on this page hold in all of them, so 
 
 - **Call the emergency number at once** if somebody has trouble breathing, does not wake up or has a fit. Do the same if somebody may have swallowed a button battery or a magnet, or if a child has swallowed a coin. Do not wait for signs, and do not make the person vomit [@poisoncontrolfirstaid2026].
 - **Somebody has drunk salt water, or has swallowed something else from a lab:** call the poison centre at once. Do not make the person vomit, and never give salt water for that.
-- **Salt water in an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Let somebody call the poison centre while you rinse [@poisoncontrol2026].
+- **Salt water in an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses [@poisoncontrol2026]. Let somebody call the poison centre while you rinse.
 - **Something hits or scratches an eye:** do not rub it, and see a doctor on the same day. If something has gone into the eye, do not pull it out, and call the emergency number at once [@nhseye2026].
 - **A cut:** hold it under running water and put a plaster on it. If it does not stop bleeding, see a doctor.
 - **If you are not sure, call.** The people at the other end of the line would rather have ten calls for nothing than miss one.

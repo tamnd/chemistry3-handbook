@@ -7,3 +7,5 @@ url: https://www.handbookofmineralogy.org/pdfs/diamond.pdf
 accessed: 2026-12-23
 open: true
 note: One page. The computed density is 3.515 g/cm3 and the measured one 3.511 g/cm3. The computed density gives 3.417 cm3 for a mole.
+uses:
+  S14/11: The hardness 10 of Mohs, the perfect splitting along layers, and that diamond is brittle.

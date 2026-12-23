@@ -27,7 +27,7 @@ Read this first. The salt water stands about for two weeks, and that is the main
 - **The thermometer:** use one with a display or with a coloured liquid. Never take an old one with mercury in it, because the vapour is poisonous when the glass breaks. One with a display can have a button battery too, so its lid stays closed and it goes out of reach with the scale.
 - **After each reading:** wash your hands.
 - **Throw away:** at the end both cups go down the sink with plenty of water, and not on plants. The empty cups go to the waste.
-- **If something goes wrong:** if somebody drank from the salt cup, call the poison centre at once, and make nobody throw up. If salt water is in an eye, take out contact lenses, rinse at once with plenty of running water for at least 15 to 20 minutes, and call while you rinse. When a child may have swallowed a battery, call the emergency number of your country at once, and do not make the child vomit. Write both numbers here before you start. Emergency: ______ Poison centre: ______
+- **If something goes wrong:** if somebody drank from the salt cup, call the poison centre at once, and make nobody throw up. If salt water is in an eye, rinse at once with plenty of running water, for at least 15 to 20 minutes, take out contact lenses, and call while you rinse. When a child may have swallowed a battery, call the emergency number of your country at once, and do not make the child vomit. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 
 :::
 

@@ -1,0 +1,13 @@
+key: rhim2001
+type: report
+authors: [Won-Kyu Rhim]
+title: "Measurements of Thermophysical Properties of Molten Silicon and Germanium"
+publisher: National Aeronautics and Space Administration, Marshall Space Flight Center
+number: "NASA/CP-2001-210827, Volume 3, pages 493 to 498"
+year: 2001
+url: https://ntrs.nasa.gov/citations/20010057302
+accessed: 2026-12-23
+open: true
+note: A paper in the proceedings of a conference. Liquid germanium floats between charged plates, and its resistivity is found without touching it. At the melting point the line goes through 60 µΩ cm.
+uses:
+  S14/12: Liquid germanium conducts like a metal, for a card of the data lab.

@@ -47,7 +47,7 @@ $$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{1 - x_\mathrm{A}} = \frac{0.418}{0.50
 
 @fig:mix-activity-from-vapour shows the same step as a drawing, and @fig:mix-gamma-of-both has the result for all rows. Each coefficient goes to 1 where its substance is nearly pure. That is Raoult's law at both ends. Where the substance is rare, the coefficient goes to a steady value that is not 1. That is Henry's law. For chloroform it is $148/293 = 0.50$.
 
-::: figure fig:mix-activity-from-vapour {fig=p3-10-activity-from-vapour width=1}
+::: figure fig:mix-activity-from-vapour {fig=p3-10-activity-from-vapour width=1 interactive=activity-from-vapour}
 Read one row. The height of the dot divided by the height at the right edge is the activity. The height of the dot divided by the height of the line above it is the coefficient.
 :::
 
@@ -67,7 +67,7 @@ The pressures do not prove this picture. They say only that the unlike neighbour
 
 The opposite happens too. Zawidzki mixed carbon disulfide with acetone at almost the same temperature, 35.17 °C. Carbon disulfide is a poison, and its vapour catches fire even on a hot surface. Pure, the two have 512.3 and 343.8 mmHg. Nearly half and half ($x = 0.4933$ of carbon disulfide) the pressure is 646.0 mmHg, more than either pure liquid has [@zawidzki1900, Table 28]. The coefficients are 1.60 and 1.39. A molecule of acetone in much carbon disulfide has lost the acetone neighbours to which its dipole held, and it leaves easily: with 96.9 % carbon disulfide its coefficient is 5.9. @fig:mix-raoult-and-real has the three mixtures of this chapter side by side.
 
-::: figure fig:mix-raoult-and-real {fig=p3-10-raoult-and-real width=1}
+::: figure fig:mix-raoult-and-real {fig=p3-10-raoult-and-real width=1 interactive=raoult-and-real}
 Three mixtures from one paper [@zawidzki1900], each with Raoult's lines. Left: unlike neighbours hold harder, and the pressure is low. Middle: all hold alike. Right: unlike neighbours hold less, and the pressure is high.
 :::
 

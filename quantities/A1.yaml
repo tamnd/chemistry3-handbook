@@ -102,6 +102,11 @@
   dim: 1
   unit: 1
   home: A1
+- symbol: s
+  name: step, minus the logarithm of the activity coefficient of an ion with one charge
+  dim: 1
+  unit: 1
+  home: A1/06-activity
 - symbol: 'K'''
   name: conditional constant
   dim: 1
@@ -137,3 +142,38 @@
   dim: L^-1
   unit: 1/cm
   home: A1/10-colour-and-concentration
+- symbol: c_0
+  name: concentration of the analyte before the titration
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1/05-acid-base-titration
+- symbol: V_0
+  name: volume of the analyte before the titration
+  dim: L^3
+  unit: m^3
+  home: A1/05-acid-base-titration
+- symbol: c_\mathrm{b}
+  name: concentration of the base in the burette
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1/05-acid-base-titration
+- symbol: \Delta
+  name: surplus of oxonium over hydroxide
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1/05-acid-base-titration
+- symbol: \bar{n}
+  name: mean number of protons that a molecule of a base has taken
+  dim: 1
+  unit: 1
+  home: A1/05-acid-base-titration
+- symbol: f
+  name: part of the titrant that is missing or too much
+  dim: 1
+  unit: 1
+  home: A1/05-acid-base-titration
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: A1/03-standards
