@@ -2452,6 +2452,46 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: azeotrope
+    vi: hỗn hợp đẳng phí
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: regular solution
+    vi: dung dịch chính quy
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: excess Gibbs energy
+    vi: năng lượng Gibbs dư
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Henry's constant
+    vi: hằng số Henry
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: common tangent
+    vi: tiếp tuyến chung
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Gibbs energy of mixing
+    vi: năng lượng Gibbs của sự trộn
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: refractometer
+    vi: khúc xạ kế
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: reference state
+    vi: trạng thái quy chiếu
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
