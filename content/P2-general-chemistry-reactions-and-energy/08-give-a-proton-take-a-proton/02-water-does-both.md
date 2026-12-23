@@ -70,7 +70,7 @@ $$ K_\mathrm{w} = [\ce{H3O+}]\,[\ce{OH-}], $$ {#eq:pro-kw}
 where each concentration is divided by \qty{1}{mol/L}, so that $K_\mathrm{w}$ is a pure number.
 
 In pure water the ions come in pairs, so $[\ce{H3O+}] = [\ce{OH-}]$. With \qty{1.0e-7}{mol/L} of each,
-$$ K_\mathrm{w} = (1.0\times10^{-7})^2 = 1.0\times10^{-14} \quad\text{at 25 °C}. $$
+$$ K_\mathrm{w} = (\qty{1.0e-7}{})^2 = \qty{1.0e-14}{} \quad\text{at 25 °C}. $$
 
 Now add an acid or a base. The temperature is the same, so $K_\mathrm{w}$ is the same, and @eq:pro-kw still holds. What changes is only that the two factors are no longer equal.
 :::
@@ -87,7 +87,7 @@ The same rule on two kinds of axes. (a) When one concentration doubles, the othe
 A bottle holds \qty{0.010}{mol/L} of hydrochloric acid, and each molecule of $\ce{HCl}$ has given its proton. How much hydroxide is in the bottle?
 
 The acid gives $[\ce{H3O+}] = 0.010$. The water adds so little that we can forget it: its own share is the same as that of the hydroxide, and this is
-$$ [\ce{OH-}] = \frac{K_\mathrm{w}}{[\ce{H3O+}]} = \frac{1.0\times10^{-14}}{0.010} = 1.0\times10^{-12}, $$
+$$ [\ce{OH-}] = \frac{K_\mathrm{w}}{[\ce{H3O+}]} = \frac{\qty{1.0e-14}{}}{\qty{0.010}{}} = \qty{1.0e-12}{}, $$
 in mol/L. A drop of this acid, 0.05 mL, still has $5\times10^{-17}$ mol of hydroxide in it. That is thirty million ions.
 :::
 

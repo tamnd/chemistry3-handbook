@@ -1,0 +1,44 @@
+# S13, chapter 1. A thing with a mass and a charge flies between two charged plates, always with the same speed. Its bend goes
+# as the charge divided by the mass. The scale is chosen so that mass 1 with the charge -1 bends by 4 steps to the plus plate.
+# The still picture is figs/S13/s13-01-same-push-other-mass.py.
+inputs:
+  - key: mass
+    label: {en: "Mass (steps)", vi: "Khối lượng (đơn vị chọn sẵn)"}
+    min: 1
+    max: 8
+    step: 1
+    start: 2
+  - key: charge
+    label: {en: "Charge", vi: "Điện tích"}
+    min: -2
+    max: 2
+    step: 1
+    start: -1
+readout:
+  - key: bend
+    label: {en: "Bend, up is plus (steps)", vi: "Độ lệch, phía trên là dương (bước)"}
+    unit: ""
+    digits: 2
+say:
+  none:
+    en: "With no charge there is no push. The path is straight, whatever the mass is."
+    vi: "Không có điện tích thì không có lực. Đường bay thẳng, dù khối lượng là bao nhiêu."
+  same:
+    en: "Mass {mass} with charge {q} takes the dashed path, that of mass 1 with charge −1. The path shows only the mass for each unit of charge, and that is 1 for both."
+    vi: "Khối lượng {mass} với điện tích {q} bay theo đường gạch, là đường của khối lượng 1 với điện tích −1. Đường bay chỉ cho biết khối lượng ứng với mỗi đơn vị điện tích, và ở đây cả hai đều bằng 1."
+  up:
+    en: "The path goes to the plus plate, so the charge is minus. The mass for each unit of charge is {ratio}."
+    vi: "Đường bay hướng về bản dương, vậy điện tích là âm. Khối lượng ứng với mỗi đơn vị điện tích là {ratio}."
+  down:
+    en: "The path goes to the minus plate, so the charge is plus. The mass for each unit of charge is {ratio}."
+    vi: "Đường bay hướng về bản âm, vậy điện tích là dương. Khối lượng ứng với mỗi đơn vị điện tích là {ratio}."
+# By hand: 4 x 1/2 = 2, 4 x 2/2 = 4 and 4 x 2/8 = 1.
+checks:
+  - in: {mass: 2, charge: -1}
+    out: {bend: 2, ratio: 2, say: up}
+  - in: {mass: 2, charge: -2}
+    out: {bend: 4, ratio: 1, say: same}
+  - in: {mass: 8, charge: 2}
+    out: {bend: -1, ratio: 4, say: down}
+  - in: {mass: 5, charge: 0}
+    out: {bend: 0, say: none}

@@ -1,0 +1,67 @@
+# S13, chapter 10. The three questions for two atoms with 3 to 20 protons: plus, shells, electrons between, and what comes
+# through (plus less electrons between, a rough sum). The radii are those of data/S13/covalent-radii (Cordero and co-authors
+# 2008). The still picture is figs/S13/s13-10-tug-meter.py.
+inputs:
+  - key: a
+    label: {en: "Protons of atom A", vi: "Số proton của nguyên tử A"}
+    min: 3
+    max: 20
+    step: 1
+    start: 11
+  - key: b
+    label: {en: "Protons of atom B", vi: "Số proton của nguyên tử B"}
+    min: 3
+    max: 20
+    step: 1
+    start: 17
+  - key: look
+    label: {en: "Show the sizes (0 no, 1 yes)", vi: "Hiện kích thước (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: ta
+    label: {en: "Comes through to the outer electrons of A, up to +", vi: "Điện tích lọt tới electron lớp ngoài của A, nhiều nhất +"}
+    digits: 0
+  - key: tb
+    label: {en: "Comes through to the outer electrons of B, up to +", vi: "Điện tích lọt tới electron lớp ngoài của B, nhiều nhất +"}
+    digits: 0
+say:
+  hidden:
+    en: "Which atom is larger? Say your answer and your reason. Then show the sizes."
+    vi: "Nguyên tử nào lớn hơn? Hãy nói câu trả lời và lí do. Sau đó hiện kích thước."
+  same:
+    en: "This is the same element twice. Choose another one."
+    vi: "Đây là cùng một nguyên tố. Hãy chọn nguyên tố khác."
+  plus:
+    en: "The same shell and the same electrons between. The plus decides: {who} is larger."
+    vi: "Cùng lớp ngoài và cùng số electron ở giữa. Điện tích dương quyết định: {who} lớn hơn."
+  shell:
+    en: "The same plus comes through. The distance decides: {who} is larger."
+    vi: "Điện tích lọt qua như nhau. Khoảng cách quyết định: {who} lớn hơn."
+  both:
+    en: "The larger atom has more shells, and less plus comes through to its outer electrons: two reasons for one answer. {who} is larger."
+    vi: "Nguyên tử lớn hơn có nhiều lớp hơn, và ít điện tích dương lọt tới electron lớp ngoài hơn: hai lí do cho một câu trả lời. {who} lớn hơn."
+  open:
+    en: "More shells, but also more plus that comes through. The questions do not decide. The table says: {who} is larger."
+    vi: "Nhiều lớp hơn, nhưng điện tích lọt qua cũng nhiều hơn. Ba câu hỏi không quyết định được. Bảng số liệu cho biết: {who} lớn hơn."
+  few:
+    en: "The questions say one thing and the table another. But the size of this noble gas is hardly known."
+    vi: "Ba câu hỏi nói một đằng, bảng số liệu nói một nẻo. Nhưng kích thước của khí hiếm này hầu như chưa được biết rõ."
+# By hand: Na 11 - 10 = 1, Cl 17 - 10 = 7; Li 3 - 2 = 1, Al 13 - 10 = 3, 128 and 121 pm; K 19 - 18 = 1; F 9 - 2 = 7; Ar 106 over Cl 102.
+checks:
+  - in: {a: 11, b: 17, look: 0}
+    out: {ta: 1, tb: 7, say: hidden}
+  - in: {a: 11, b: 17, look: 1}
+    out: {ta: 1, tb: 7, who: "Na", say: plus}
+  - in: {a: 11, b: 19, look: 1}
+    out: {ta: 1, tb: 1, who: "K", say: shell}
+  - in: {a: 3, b: 13, look: 1}
+    out: {ta: 1, tb: 3, who: "Li", say: open}
+  - in: {a: 9, b: 11, look: 1}
+    out: {ta: 7, tb: 1, who: "Na", say: both}
+  - in: {a: 17, b: 18, look: 1}
+    out: {ta: 7, tb: 8, who: "Ar", say: few}
+  - in: {a: 5, b: 5, look: 1}
+    out: {ta: 3, tb: 3, say: same}
