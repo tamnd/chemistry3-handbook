@@ -30,12 +30,16 @@ Two means of the same two masses. Only the one with weights agrees with the wall
 
 A mean in which each value counts with its share is a *weighted mean*. We state it once in words and once as a formula.
 
-::: law law:iso-weighted-mean (The mean mass of the atoms of an element) {evidence=lab:iso-beans lean="none: the sum of all masses divided by their number, written with shares"}
+::: law law:iso-weighted-mean (The mean mass of the atoms of an element) {evidence=lab:iso-beans}
 Multiply the mass of each isotope by its share, and add up all the products. The sum is the mean mass of an atom.
 
 As a formula, with the masses $m_1$, $m_2$ and so on, and the shares $x_1$, $x_2$ and so on, written as decimal numbers:
 $$ \overline{m} = x_1 m_1 + x_2 m_2 + x_3 m_3 + \dots $$ {#eq:iso-weighted-mean}
 The shares add up to 1.
+:::
+
+::: lean law:iso-weighted-mean
+**A computer checked this.** Lean checked that this mean always lies between the lightest and the heaviest isotope. It did so for any number of isotopes, when each of them has some share and their masses are not all equal.
 :::
 
 The line over the $m$ says "mean". A share of 75.80 percent is written as 0.7580 here.
