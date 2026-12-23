@@ -15,11 +15,11 @@ We could walk until nothing changes any more. But it is also possible to ask the
 ## Two arrows that keep their direction {#sec:eig-stay}
 
 Let a mixture $(x, y)$ stay as it is. The matrix of @eq:eig-sugar takes away 0.20 of its α and brings back 0.11 of its β. If nothing changes, these two amounts are equal:
-$$ 0.20\,x = 0.11\,y, \quad\text{so}\quad x : y = 11 : 20. $$
+$$ \qty{0.20}{}\,x = \qty{0.11}{}\,y, \quad\text{so}\quad x : y = 11 : 20. $$
 The arrow (11, 20) is one such mixture, with 31 molecules. For 100 molecules it is 35.5 of α and 64.5 of β. Every multiple works too, because a glass with twice as much of both is at rest as well. So the answer is not one arrow. It is a *direction*.
 
 There is a second direction, and you find it by taking a difference. Take two glasses with the same number of molecules, one with a little more α and the other with a little more β. Subtract the second arrow from the first. The difference has a plus for α and an equally large minus for β, such as (1, −1). What does the matrix do with it?
-$$ \begin{pmatrix} 0.80 & 0.11 \\ 0.20 & 0.89 \end{pmatrix}\begin{pmatrix} 1 \\ -1 \end{pmatrix} = \begin{pmatrix} 0.80 - 0.11 \\ 0.20 - 0.89 \end{pmatrix} = \begin{pmatrix} 0.69 \\ -0.69 \end{pmatrix} = 0.69\begin{pmatrix} 1 \\ -1 \end{pmatrix}. $$
+$$ \begin{pmatrix} \qty{0.80}{} & \qty{0.11}{} \\ \qty{0.20}{} & \qty{0.89}{} \end{pmatrix}\begin{pmatrix} 1 \\ -1 \end{pmatrix} = \begin{pmatrix} \qty{0.80}{} - \qty{0.11}{} \\ \qty{0.20}{} - \qty{0.89}{} \end{pmatrix} = \begin{pmatrix} \qty{0.69}{} \\ -\qty{0.69}{} \end{pmatrix} = \qty{0.69}{}\begin{pmatrix} 1 \\ -1 \end{pmatrix}. $$
 The arrow gets shorter, and it keeps its direction. No glass can contain (1, −1), since there is no negative amount of β. Read it as a *surplus*: one α too many, and one β too few. After a quarter of an hour 0.69 of the surplus is left. @fig:eig-check-by-hand has both results together.
 
 ::: figure fig:eig-check-by-hand {fig=f1-09-check-by-hand width=1}
@@ -46,9 +46,9 @@ Our letter $\lambda$ was a wavelength up to now, and in this section it is an ei
 ## What the two arrows are good for {#sec:eig-parts}
 
 Pure α, (100, 0), is not an eigenvector. But it is a sum of two:
-$$ \begin{pmatrix} 100 \\ 0 \end{pmatrix} = \begin{pmatrix} 35.5 \\ 64.5 \end{pmatrix} + 64.5\begin{pmatrix} 1 \\ -1 \end{pmatrix}. $$
+$$ \begin{pmatrix} 100 \\ 0 \end{pmatrix} = \begin{pmatrix} \qty{35.5}{} \\ \qty{64.5}{} \end{pmatrix} + \qty{64.5}{}\begin{pmatrix} 1 \\ -1 \end{pmatrix}. $$
 The first part is the mixture at rest, and the second is a surplus of 64.5. The matrix works on each part by itself. It leaves the first one, and it multiplies the second one by 0.69, as in @fig:eig-split. After $n$ quarters of an hour the glass has
-$$ \begin{pmatrix} 35.5 \\ 64.5 \end{pmatrix} + 64.5\cdot 0.69^n\begin{pmatrix} 1 \\ -1 \end{pmatrix}. $$ {#eq:eig-parts}
+$$ \begin{pmatrix} \qty{35.5}{} \\ \qty{64.5}{} \end{pmatrix} + \qty{64.5}{}\cdot \qty{0.69}{}^n\begin{pmatrix} 1 \\ -1 \end{pmatrix}. $$ {#eq:eig-parts}
 
 ::: figure fig:eig-split {fig=f1-09-split width=1}
 The start is split in two. The green arrow stays the same, and the violet one gets shorter by the same factor in each quarter of an hour. The number beside it is the surplus.
