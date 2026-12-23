@@ -1094,6 +1094,7 @@
 - id: stereodescriptor
   term:
     en: stereodescriptor
+    vi: kí hiệu lập thể
   forms:
     en: [stereodescriptors]
   home: F4/11-left-and-right/03-r-and-s
@@ -1101,11 +1102,13 @@
 - id: e-z-isomers
   term:
     en: E and Z isomers
+    vi: đồng phân E và Z
   home: F4/11-left-and-right/04-e-and-z
   prerequisites: [stereodescriptor]
 - id: meso-form
   term:
     en: meso form
+    vi: dạng meso
   forms:
     en: [meso forms]
   home: F4/11-left-and-right/05-many-centres

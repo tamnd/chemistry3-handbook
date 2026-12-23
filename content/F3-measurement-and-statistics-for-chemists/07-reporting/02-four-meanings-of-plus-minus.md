@@ -74,7 +74,11 @@ The sign will not go away, and in this book we use it as well. But we never let 
 2. "The mean is 2.3001(9) g, where the bracket gives the standard uncertainty from four weighings."
 3. "The mean is 2.3001 ± 0.0029 g. The range is meant to hold the mean of endless weighings in 95 of 100 such cases ($N = 4$, $k = 3.18$)."
 
-Read them one after the other. The quarrel is gone. Nobody would think that the second chemist worked better than the first. Each line says what was done, and from each you can compute the other two.
+Read them one after the other. The quarrel is gone. Nobody would think that the second chemist worked better than the first. Each line says what was done, and from each you can compute the other two (@fig:rep-three-lines-one-story).
+
+::: figure fig:rep-three-lines-one-story {fig=f3-07-three-lines-one-story width=1}
+The three numbers behind the ± as lengths, all to one scale, and the steps between them. With $N = 4$ each step goes in both directions.
+:::
 
 If a report has room for only one number, take the standard uncertainty and give $N$. All else follows from these two.
 

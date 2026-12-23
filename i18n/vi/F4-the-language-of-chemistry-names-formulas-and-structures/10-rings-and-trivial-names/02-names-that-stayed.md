@@ -68,7 +68,7 @@ Những cái tên này từ đâu ra? Phần lớn là từ nơi có người t�
 Bốn cái tên và những cái cây đứng sau chúng.
 :::
 
-Hãy lấy tên thứ nhất. Ở Đông Nam Á có những cây cho một thứ nhựa dùng làm hương, người Việt gọi là cánh kiến trắng hay an tức hương. Người Ả Rập gọi nó là *lubān jāwī*, nhũ hương của Java. Ở châu Âu, từ ấy mòn dần qua năm tháng, và ngày nay thứ nhựa này tên là *benzoin* [@wikipediabenzoin2026]. Khi đun nóng nhựa, một acid bay ra, và acid ấy thành benzoic acid. Một âm tiết *benz* ấy bây giờ có trong benzene, benzaldehyde, benzyl và tên của nhiều loại thuốc. Hầu như không ai nói đến nó mà còn nghĩ đến Java.
+Hãy lấy tên thứ nhất. Ở Đông Nam Á có những cây cho một thứ nhựa dùng làm hương, người Việt gọi là cánh kiến trắng hay an tức hương. Người Ả Rập gọi nó là *lubān jāwī*, nhũ hương của Java. Ở châu Âu, từ ấy mòn dần qua năm tháng, và ngày nay thứ nhựa này tên là *benzoin* [@wikipediabenzoin2026]. Khi đun nóng nhựa, một acid bay ra, và người ta gọi nó là benzoic acid. Một âm tiết *benz* ấy bây giờ có trong benzene, benzaldehyde, benzyl và tên của nhiều loại thuốc. Hầu như không ai nói đến nó mà còn nghĩ đến Java.
 
 *Toluene* thì đi đường vòng. Năm 1837, hai nhà hoá học lấy được nó từ dầu thông và gọi nó là rétinnaphte. Bốn năm sau, một người khác tìm thấy nó trong nhựa thơm Tolu, thứ nhựa chở đi từ thị trấn Tolú ở Colombia, và ông gọi nó là benzoène. Năm 1843, Berzelius đề nghị tên toluin, theo thứ nhựa thơm ấy. Năm 1850, Cahours thu được chất lỏng này từ gỗ và viết là toluène, và cái tên ấy thắng [@wikipediatoluene2026; @wikipediatolubalsam2026]. Một chất lỏng có bốn tên trong mười ba năm. Cùng năm đó, Cahours đặt cho một chất lỏng thứ hai lấy từ gỗ cái tên xylène, theo từ Hy Lạp chỉ gỗ [@wikipediaxylene2026].
 

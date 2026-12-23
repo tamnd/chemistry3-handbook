@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/exercises.md
-source_hash: 17606ed3
+source_hash: db1e4282
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Bảng trong @sec:fas-vitamin-c có năm cốc với cùng lượng iodide. Lấ
 :::
 
 ::: exercise exr:fas-run-11 {level=2 kind=data}
-Đây là mười số đo của lần chạy 11 ở 35 °C: lượng $\ce{N2O5}$ còn lại [@daniels1921, Table II].
+Đây là mười điểm của lần chạy 11 ở 35 °C: lượng $\ce{N2O5}$ còn lại [@daniels1921, Table II].
 
 | Thời gian, phút | 10 | 40 | 80 | 120 | 160 | 200 | 240 | 280 | 320 | 360 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

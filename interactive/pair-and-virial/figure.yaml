@@ -1,0 +1,42 @@
+# P3, chapter 8. B = 2 pi N_A times the integral of (1 - exp(-E/kT)) r^2, in steps of 0.001 nm up to 4 nm and with the tail after that. E is the energy of
+# Lennard-Jones with a depth of 97 K and a size of 0.372 nm; we fitted the two numbers to B of nitrogen in data/P3/real-gases (the grey points). The left
+# graph has the function under the integral with the other sign, so that the pull stands above zero. The still picture is figs/P3/p3-08-pair-and-virial.py.
+inputs:
+  - key: t
+    label: {en: "Temperature, <var>T</var> (K)", vi: "Nhiệt độ, <var>T</var> (K)"}
+    min: 120
+    max: 1000
+    step: 10
+    start: 300
+readout:
+  - key: push
+    label: {en: "Part of the push", vi: "Phần của lực đẩy"}
+    unit: "cm³/mol"
+    digits: 1
+  - key: pull
+    label: {en: "Part of the pull", vi: "Phần của lực hút"}
+    unit: "cm³/mol"
+    digits: 1
+  - key: b
+    label: {en: "Sum, <var>B</var>", vi: "Tổng, <var>B</var>"}
+    unit: "cm³/mol"
+    digits: 1
+say:
+  pull:
+    en: "The pull wins, and B is negative. In the cold two molecules stay close for longer than two molecules that ignore each other."
+    vi: "Lực hút thắng và B âm. Khi lạnh, hai phân tử ở gần nhau lâu hơn mức ngẫu nhiên."
+  even:
+    en: "Pull and push are equal here. This is the Boyle temperature of the drawn pair, and measured is 325 K."
+    vi: "Ở đây hút và đẩy bằng nhau. Đây là nhiệt độ Boyle của cặp phân tử trong hình, còn giá trị đo được là 325 K."
+  push:
+    en: "The push wins, and B is positive. The hot molecules fly past each other, and only the room that they need is left."
+    vi: "Lực đẩy thắng và B dương. Các phân tử nóng bay vụt qua nhau, và chỉ còn lại chỗ mà chúng chiếm."
+checks:
+  - in: {t: 120}
+    out: {push: 59.105216098736776, pull: -171.85906357277707, b: -112.7538474740403, say: pull}
+  - in: {t: 300}
+    out: {push: 54.84786012328816, pull: -60.468131988409255, b: -5.620271865121097, say: pull}
+  - in: {t: 330}
+    out: {push: 54.32688000727222, pull: -54.5726940462453, b: -0.24581403897308007, say: even}
+  - in: {t: 1000}
+    out: {push: 47.43931733919147, pull: -17.17638933440681, b: 30.26292800478466, say: push}
