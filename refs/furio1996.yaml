@@ -9,4 +9,6 @@ year: 1996
 pages: "36"
 doi: 10.1021/ed073p36
 open: false
-note: Only the abstract was read. Students have lasting difficulties with the geometry and the polarity of molecules. For S14, Chapter 5.
+note: Only the abstract was read. Students have lasting difficulties with the geometry and the polarity of molecules.
+uses:
+  S14/05: The wrong idea that polar bonds always make a polar molecule.

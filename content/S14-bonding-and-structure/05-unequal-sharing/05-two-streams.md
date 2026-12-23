@@ -30,7 +30,7 @@ You do this with an adult. The adult fills the balloon, makes the holes and pour
 - **Away from electricity.** Sockets, chargers, phones and computers are not on this table and not below it.
 - **Not for food.** Write "lab, not food" on both cups and on the tub. Nothing of it goes back to the kitchen, and nobody tastes anything.
 - **If something goes wrong:** when a person cannot breathe or has trouble breathing, call the emergency number at once. When a piece of rubber hits an eye, get medical help. When oil gets into an eye, rinse with clean water. Write the emergency number of your country here before you start: ______
-- **Throw away:** the adult puts all balloons and all pieces into a bin with a lid. Soak up the oil with paper, close the paper in a bag, and put it into the same bin. No oil goes into the sink. The water goes into the sink.
+- **Throw away:** the adult puts all balloons and all pieces into a bin with a lid. The oil goes from the tub into an old jar with a lid, and the closed jar goes into the same bin. Oily paper in a heap can get hot by itself (@sec:air-heap in volume F2). So make such paper wet with water, close it in a bag, and put it into the bin away from anything hot. No oil goes into the sink. The water goes into the sink.
 
 :::
 
@@ -41,6 +41,8 @@ You do this with an adult. The adult fills the balloon, makes the holes and pour
 - A tray with a rim, at most 40 cm long. In it stands an empty plastic tub that you do not need any more.
 - Two boxes of the same height, at least 25 cm, and a strip of stiff cardboard, about 60 cm long.
 - A ruler, a sheet of white paper, tape, a pencil, paper towels.
+- Cooking oil, 100 mL of sunflower, rapeseed or olive oil. Never take linseed oil, because paper or cloth with it can get hot by itself in a heap [@woolington2018].
+- An old jar with a lid, for the oil afterwards.
 - Safety glasses for everybody.
 
 ::: figure fig:une-lab-two-streams {fig=s14-05-lab-two-streams width=1}
@@ -66,7 +68,7 @@ The setup from the front. The cup hangs in a hole of the cardboard, and the stre
 
 **Then oil.**
 
-1. Move the wet things away and dry the balloon and your hands. Put the paper cup for oil in place, and hold the finger under the hole.
+1. Pour the water from the tub into the sink. Dry the tub, the balloon and your hands. Put the paper cup for oil in place, and hold the finger under the hole.
 2. The adult pours in the oil, 100 mL. Take the finger away.
 3. Read the zero, then the balloon without rubbing, then 10, 6 and 3 cm. You have one round only, so be quick. If the oil runs out, stop there.
 4. Has the balloon touched the oil? Then the adult lets the air out, and it goes into the bin.

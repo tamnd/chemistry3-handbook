@@ -7,4 +7,6 @@ year: 2026
 url: "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/09%3A_Covalent_Bonding/9.16%3A_Bond_Polarity"
 accessed: 2026-12-23
 open: true
-note: The school rule with the differences 0.4 and 1.7. The page calls a bond nonpolar below 0.4, polar between 0.4 and 1.7, and ionic when the difference is larger. The same page shows hydrogen fluoride as a polar covalent bond. The page was last changed in 2025; the year here is the year of reading. For S14, Chapter 5.
+note: The school rule with the differences 0.4 and 1.7. The page calls a bond nonpolar below 0.4, polar between 0.4 and 1.7, and ionic when the difference is larger. The same page shows hydrogen fluoride as a polar covalent bond. The page was last changed in 2025; the year here is the year of reading.
+uses:
+  S14/05: The school rule and its two borders.
