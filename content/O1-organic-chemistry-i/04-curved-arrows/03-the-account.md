@@ -84,6 +84,12 @@ You can now say no to a drawing, and give a reason that another person can check
 2. **Are the electrons the same in number?** Count each pair once, before and after.
 3. **Is the sum of the charges the same?** This takes two seconds, and it catches most forgotten signs.
 
+Before the first question comes a look at the arrow itself, as in @sec:psh-grammar: is there a pair at the tail, and a place at the head? @fig:psh-eight-refused has eight drawings to practise on, and none of them is right. Stop at the first fault of each one, and say it aloud. Four of them fail already at the look at the arrow. Two fail at the limit, one at the number of electrons, and one at the charges.
+
+::: figure fig:psh-eight-refused {fig=o1-04-eight-arrows-to-refuse width=1 interactive=wrong-arrow-doctor}
+Eight drawings to refuse. In drawings 7 and 8 the particles after the step stand under the particles before it.
+:::
+
 What does it mean when a step passes all three? Only that the step is *allowed on paper*. The account can say no, and it can never say yes. Chloromethane and a chloride ion give an account with no fault, and so does methane that hands a proton to water. One of these goes at a rate that you can measure in a laboratory. The other one you will never see. To choose among allowed steps you need more than counting, and that is the next section.
 
 ::: check chk:psh-fault

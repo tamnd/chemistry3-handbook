@@ -8,13 +8,13 @@ Suppose the plan is perfect. Each kernel of the ship has the same chance. What i
 
 Go back to the prediction. One kernel in 10,000 is bad, and you take 1000. The chance that the first one is good is 0.9999. The second one is good as often, and it does not know about the first. So the chance $P_0$ to find no bad one in the whole thousand is
 
-$$ P_0 = 0.9999^{1000} = 0.905. $$ {#eq:qst-none}
+$$ P_0 = \qty{0.9999}{}^{1000} = \qty{0.905}{}. $$ {#eq:qst-none}
 
 Nine times in ten you find nothing. You looked at each kernel, you made no mistake, and your report says "no bad kernel found", which is true. And there are eight million of them in the ship. If you had predicted "almost never", you were thinking of the eight million. The number of bad ones in the ship does not matter. What counts is how many you expect in your bag, and that is $1000/10{,}000 = 0.1$.
 
 How many kernels would you need to find at least one in 95 of 100 cases? Now the chance to find none may be 0.05, so $0.9999^N = 0.05$, and
 
-$$ N = \frac{\ln 0.05}{\ln 0.9999} = 29{,}956. $$ {#eq:qst-ninety-five}
+$$ N = \frac{\ln \qty{0.05}{}}{\ln \qty{0.9999}{}} = \qty{29956}{}. $$ {#eq:qst-ninety-five}
 
 About 30,000, which is three times the 10,000. This holds for each rare thing: to be 95 percent sure that you meet it, take three times as many as the number in which you expect one. (@exr:qst-three-times shows where the three comes from.) With 0.3 g for a kernel [@cheng2021], 30,000 kernels weigh 9 kg. The bag of 5 kg is too small to say "there is none".
 
@@ -67,7 +67,7 @@ A review of studies on single kernels says the same from all sides: most kernels
 
 If each bad kernel has 40,000 µg/kg and the mean is 20, then one kernel in 2000 is bad. A sample of 1.13 kg has $1130/0.3 = 3767$ kernels, and so you expect $Np = 1.88$ bad ones. From @eq:qst-relative
 
-$$ R = \sqrt{\frac{0.9995}{1.88}} = 0.73. $$
+$$ R = \sqrt{\frac{\qty{0.9995}{}}{\qty{1.88}{}}} = \qty{0.73}{}. $$
 
 The scatter of the sampling is 73 percent of the result! And the chance to have no bad kernel at all in more than a kilogram of maize is $0.9995^{3767} = 0.15$. The ship is at the limit, and one time in seven the laboratory finds nothing.
 

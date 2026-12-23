@@ -1,0 +1,66 @@
+# A2, chapter 1. Rings and double bonds from a formula: D = (2C + 2 + N - H - X)/2. The still picture is figs/A2/a2-01-unsaturation-builder.py.
+inputs:
+  - key: c
+    label: {en: "Carbon, C", vi: "Carbon, C"}
+    min: 1
+    max: 12
+    step: 1
+    start: 3
+  - key: h
+    label: {en: "Hydrogen, H", vi: "Hydrogen, H"}
+    min: 0
+    max: 26
+    step: 1
+    start: 6
+  - key: n
+    label: {en: "Nitrogen, N", vi: "Nitrogen, N"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: o
+    label: {en: "Oxygen, O", vi: "Oxygen, O"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: x
+    label: {en: "Halogen, X", vi: "Halogen, X"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: places
+    label: {en: "Places for H and X, 2C + 2 + N", vi: "Số chỗ cho H và X, 2C + 2 + N"}
+    digits: 0
+  - key: d
+    label: {en: "Rings and extra bonds, <var>D</var>", vi: "Số vòng và liên kết thêm, <var>D</var>"}
+    digits: 1
+say:
+  full:
+    en: "Every place is taken. There is no ring and no double bond."
+    vi: "Mọi chỗ đều có nguyên tử. Không có vòng và không có liên kết đôi."
+  pairs:
+    en: "Pairs of places are empty. Each pair is a ring or an extra bond, and the count does not say which."
+    vi: "Có những cặp chỗ trống. Mỗi cặp là một vòng hoặc một liên kết thêm, và phép đếm không cho biết là cái nào."
+  half:
+    en: "One place has no partner. In no molecule with this formula are all electrons in pairs. Did you forget a nitrogen atom?"
+    vi: "Một chỗ trống không có cặp. Không phân tử nào có công thức này mà mọi electron đều ghép đôi. Bạn có quên một nguyên tử nitrogen không?"
+  over:
+    en: "There are more H and X than places. No single molecule has this formula."
+    vi: "Số H và X nhiều hơn số chỗ. Không có một phân tử nào mang công thức này."
+# The first two are the bottles and carvone of the text; the others were computed by hand from the formula.
+checks:
+  - in: {c: 3, h: 6, n: 0, o: 1, x: 0}
+    out: {places: 8, d: 1, say: pairs}
+  - in: {c: 10, h: 14, n: 0, o: 1, x: 0}
+    out: {places: 22, d: 4, say: pairs}
+  - in: {c: 3, h: 8, n: 0, o: 4, x: 0}
+    out: {places: 8, d: 0, say: full}
+  - in: {c: 3, h: 6, n: 1, o: 0, x: 0}
+    out: {places: 9, d: 1.5, say: half}
+  - in: {c: 2, h: 2, n: 0, o: 0, x: 2}
+    out: {places: 6, d: 1, say: pairs}
+  - in: {c: 1, h: 6, n: 0, o: 0, x: 0}
+    out: {places: 4, d: -1, say: over}

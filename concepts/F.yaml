@@ -430,6 +430,7 @@
     en: [dilutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
   prerequisites: [solution]
+  first_met: S15
 - id: standard-solution
   term:
     en: standard solution
@@ -679,6 +680,7 @@
     en: [mass fractions]
   home: F3/02-the-units-of-chemistry/03-how-much-is-in-it
   prerequisites: []
+  first_met: S15
 - id: histogram
   term:
     en: histogram
@@ -799,6 +801,7 @@
     en: [significant digit]
   home: F3/07-reporting/01-digits-follow-the-doubt
   prerequisites: []
+  first_met: S15
 - id: t-test
   term:
     en: t-test

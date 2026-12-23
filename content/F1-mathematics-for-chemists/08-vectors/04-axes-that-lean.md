@@ -60,7 +60,7 @@ $$ d^2 = a^2(x^2 + y^2 - xy) + c^2z^2. $$ {#eq:vec-ice}
 The edges are $a = \qty{4.506}{Å}$ and $c = \qty{7.346}{Å}$. The atom is at (1/3, 2/3, 0.0618).
 
 1. *The first neighbour,* (2/3, 1/3, −0.0618). The differences are $x = \frac13$, $y = -\frac13$, $z = -0.1236$. Then $x^2 + y^2 - xy = \frac19 + \frac19 + \frac19 = \frac13$, and
-$$ d^2 = \frac{4.506^2}{3} + (0.1236 \times 7.346)^2 = 6.768 + 0.824 = 7.592, \qquad d = \qty{2.755}{Å}. $$
+$$ d^2 = \frac{\qty{4.506}{}^2}{3} + (\qty{0.1236}{} \times \qty{7.346}{})^2 = \qty{6.768}{} + \qty{0.824}{} = \qty{7.592}{}, \qquad d = \qty{2.755}{Å}. $$
 2. *The second neighbour,* (−1/3, 1/3, −0.0618). Now $x = -\frac23$, $y = -\frac13$, and $x^2 + y^2 - xy = \frac49 + \frac19 - \frac29 = \frac13$. The rest is the same, so $d = \qty{2.755}{Å}$ again.
 3. *A third one,* (2/3, 4/3, −0.0618), has $x = \frac13$, $y = \frac23$, and $\frac19 + \frac49 - \frac29 = \frac13$. Also 2.755 Å.
 4. *The one straight above,* (1/3, 2/3, 0.4382). Only $z = 0.3764$ is left, and $d = 0.3764 \times 7.346 = \qty{2.765}{Å}$.
@@ -114,7 +114,7 @@ This number is called the triple product of the three arrows. It is negative whe
 
 ::: example ex:vec-ice-density (The density of ice from its box)
 In ice the edge $c$ is upright, so the height is $c$. The floor has the area $a^2 \sin 120° = 4.506^2 \times 0.8660 = \qty{17.58}{Å^2}$. So
-$$ V = 17.584 \times 7.346 = \qty{129.2}{Å^3} = \qty{1.292e-22}{cm^3}. $$
+$$ V = \qty{17.584}{} \times \qty{7.346}{} = \qty{129.2}{Å^3} = \qty{1.292e-22}{cm^3}. $$
 The file says that there are four water molecules in the box. One mole of them has 18.015 g. Four molecules have the mass
 $$ m = 4 \times \frac{\qty{18.015}{g/mol}}{\const[4]{N_A}} = \qty{1.197e-22}{g}. $$
 The density is $1.197/1.292 = \qty{0.926}{g/cm^3}$.

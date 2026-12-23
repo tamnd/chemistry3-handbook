@@ -100,7 +100,7 @@ A spreadsheet has both versions. In LibreOffice Calc and in Excel, `STDEV.S` div
 
 ::: example ex:sca-magnesium (The scatter of the rod)
 Nobody adds 100 squares by hand. A spreadsheet gives, for the 100 results of the rod, the sum of the results as \qty{6.776}{%} and the sum of the squared distances as 912.24 in units of $(0.001\ \%)^2$. So
-$$ \bar{x} = \frac{\qty{6.776}{%}}{100} = \qty{0.06776}{%}, \qquad s = \sqrt{\frac{912.24}{99}} \times \qty{0.001}{%} = \qty{0.00304}{%}. $$
+$$ \bar{x} = \frac{\qty{6.776}{%}}{100} = \qty{0.06776}{%}, \qquad s = \sqrt{\frac{\qty{912.24}{}}{99}} \times \qty{0.001}{%} = \qty{0.00304}{%}. $$
 What does the 0.003 tell you? Go one $s$ to each side of the mean: from 0.0647 to 0.0708 percent. The results 0.065 to 0.070 lie inside, and there are 74 of them. Go two $s$ to each side, from 0.0617 to 0.0738 percent, and 97 results are inside. Outside are only 0.075, 0.076 and 0.082.
 :::
 

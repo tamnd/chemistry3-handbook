@@ -335,7 +335,7 @@ A statement that has no Lean tie on purpose carries the reason, as the rate law 
 - **Each bold term goes to the index and the glossary of the volume.**
 - **Other index entries use a span:** `[rate-determining step]{.idx}` or `[energy]{.idx sub="of activation"}`.
 - **A recall of a concept** uses `[[catalyst]]` or `[[catalyst|catalysts]]`. A forward reference is `[[transition state>]]`.
-- **A concept or theorem of a sister project** is named with its volume code, as `math3:N1` or `physics3:T1`, and linked to its home there (D5).
+- **A concept or theorem of a sister project** is named with the code of its volume, as `math3:N1` or `physics3:T1` (D5). The source keeps the code, and `chb` prints it in words: "Volume N1 of Mathematics 3.0", "Volume T1 of Physics 3.0", and in Vietnamese "tập N1 của Math 3.0". Your own word before the code, as in "the school volume math3:S18" or "Volume math3:N1", is not printed twice, and "of Math 3.0" after the code is not needed. A code in backquotes stays a code, so do not write backquotes round it in the text for the reader.
 
 ## 9. Cross references and citations
 
