@@ -96,7 +96,7 @@ Q13|Relativistic Quantum Chemistry|research||380|Q4||R1|65,70
 Q14|Accurate Thermochemistry and New Functionals|research||380|Q4|||69,65
 Q15|Multiscale Modelling and Enzyme Simulation|research||400|Q4,Q5,B1|||65,7
 Q16|Nuclear Quantum Effects|research||360|Q6|||67,65
-A1|Quantitative Analysis|undergraduate|2|440|P2,F2,F3|||79
+A1|Quantitative Analysis|undergraduate|2|734|P2,F2,F3|||79
 A2|Structure Determination by Spectroscopy|undergraduate|2|440|O1|||73,80
 A3|Instrumental Analysis|undergraduate|3|460|A1,A2||E1|79,80,73
 A4|Separation Science|graduate||440|A3,P3|N9||80,66,64
@@ -360,6 +360,7 @@ PAGES_FROM_DRAFTS = {
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
+ "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
  "S14": "12 chapters counted from their sections, at 4 pages for each section and 18 for the rest of a chapter, as the written chapters of S13 have it. No draft of S14 exists yet: Chapters 1 and 4 are built first and set the number again (docs/plan/volumes/S14.md, section 2.4).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections

@@ -1,0 +1,55 @@
+# Q1, chapter 3. A wave with one energy: exp(i(kx - wt)), its real and its imaginary part, and the square that is one everywhere.
+# By hand, 1 eV: k = square root of 1/0.0381 = 5.123 per nm, wavelength 1.226 nm, one turn in 4.136 fs.
+# The still picture is figs/Q1/q1-03-travelling-wave.py.
+inputs:
+  - key: e
+    label: {en: "Energy of motion, eV", vi: "Động năng, eV"}
+    min: 0.1
+    max: 5
+    step: 0.1
+    start: 1
+  - key: t
+    label: {en: "Time, fs", vi: "Thời gian, fs"}
+    min: 0
+    max: 8
+    step: 0.05
+    start: 0
+  - key: dir
+    label: {en: "Direction (1 right, &minus;1 left)", vi: "Chiều (1 sang phải, &minus;1 sang trái)"}
+    min: -1
+    max: 1
+    step: 2
+    start: 1
+readout:
+  - key: k
+    label: {en: "Turn along the line, <var>k</var>", vi: "Góc quay dọc đường, <var>k</var>"}
+    unit: {en: "per nm", vi: "mỗi nm"}
+    digits: 3
+  - key: lam
+    label: {en: "Wavelength", vi: "Bước sóng"}
+    unit: "nm"
+    digits: 3
+  - key: turn
+    label: {en: "Time of one turn", vi: "Thời gian một vòng"}
+    unit: "fs"
+    digits: 3
+  - key: way
+    label: {en: "Turns made so far", vi: "Số vòng đã quay"}
+    unit: ""
+    digits: 2
+say:
+  right:
+    en: "Both parts run to the right, the dashed one a quarter ahead. The square stays flat."
+    vi: "Cả hai phần chạy sang phải, phần nét đứt đi trước một phần tư bước sóng. Bình phương vẫn phẳng."
+  left:
+    en: "Both parts run to the left. The square is the same: it does not know the direction."
+    vi: "Cả hai phần chạy sang trái. Bình phương vẫn như cũ: nó không biết chiều."
+checks:
+  - in: {e: 1, t: 0, dir: 1}
+    out: {k: 5.123168642440103, lam: 1.2264256255649983, turn: 4.1356677, way: 0, say: right}
+  - in: {e: 1, t: 1, dir: 1}
+    out: {k: 5.123168642440103, lam: 1.2264256255649983, turn: 4.1356677, way: 0.24179892402863992, say: right}
+  - in: {e: 4, t: 2.5, dir: -1}
+    out: {k: 10.246337284880205, lam: 0.6132128127824992, turn: 1.033916925, way: 2.417989240286399, say: left}
+  - in: {e: 0.1, t: 8, dir: 1}
+    out: {k: 1.62008817472635, lam: 3.878298357582224, turn: 41.356677, way: 0.19343913922291195, say: right}
