@@ -6,7 +6,7 @@ title: Radicals
 Two rubber bands from one packet, under a lens. One lay in a drawer for a summer, the other one on the window sill. The drawing shows what such a band often looks like. It is not a photograph of a test.
 :::
 
-Two rubber bands come from one packet. One of them goes into a drawer. The other one stays on the window sill, and there it lies for a whole summer. Nobody pulls it, and nobody spills anything on it. In autumn you pick up both. The one from the drawer stretches as it always did. The one from the window has fine cracks, and at the first pull it breaks.
+Two rubber bands come from one packet. One of them goes into a drawer. The other one stays on the window sill, and there it lies for a whole summer. Nobody pulls it, and nobody spills anything on it. In autumn a woman who repairs old things puts on her glasses and tests both. The one from the drawer stretches as it always did. The one from the window has fine cracks, and at the first pull it breaks. She has the glasses on for this moment, because the ends of an old band snap back and can hit an eye. Nobody should pull one by hand near a face.
 
 People who take care of rubber things in museums know this well. Old rubber gets hard and brittle, or soft and sticky, and cracks run through it. It is kept dark and cool, and the best place for it is a bag without oxygen [@godfrey2017]. So light, warmth and air all have a part in it. But air touched the other band too, and the chains of rubber are held together by strong bonds.
 

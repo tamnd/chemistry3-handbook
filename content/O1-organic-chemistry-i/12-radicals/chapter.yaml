@@ -27,4 +27,4 @@ figures:
   - o1-12-check-main-bromide
 sims: []
 data: [O1/halogen-shares, O1/halogen-heats]
-sources: [godfrey2017, wikipediarubber2026, blanksby2003, wikipediatrityl2026, gomberg1900, reusch2023, malik2026, liu2021, openstaxhalogenation2024, clark2024, morsch2019, potsdamradicals2026]
+sources: [godfrey2017, wikipediarubber2026, blanksby2003, wikipediatrityl2026, gomberg1900, reusch2023, malik2026, liu2021, openstaxhalogenation2024, clark2024, morsch2019, potsdamradicals2026, njchlorine2015, njbromine2017, wikipediachloromethane2026]

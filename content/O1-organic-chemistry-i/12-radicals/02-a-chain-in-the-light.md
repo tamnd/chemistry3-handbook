@@ -5,6 +5,8 @@ title: A Chain in the Light
 Methane burns, and otherwise it does next to nothing. It has no pair to give and no poor place that a pair could go to. But when chlorine is mixed with it and light falls on the two gases, they react. Chloromethane and hydrogen chloride come out:
 $$ \ce{CH4 + Cl2 -> CH3Cl + HCl}. $$
 
+This is a reaction to read about and not one to do. Chlorine is a poisonous gas that harms the lungs [@njchlorine2015]. Bromine, which comes later in this chapter, burns the skin, and its vapour harms the lungs too [@njbromine2017]. A chain that gives off heat at every turn can also run away: the heat makes it faster, and the vessel can burst. So it belongs in a plant, in the hands of trained people.
+
 The strange thing is the account of the light. For each photon that is taken in, *thousands* of molecules react [@reusch2023]. One photon cannot break a thousand bonds. So the light only makes the beginning. What does the rest?
 
 ## One photon, two atoms {#sec:rad-light}
@@ -104,7 +106,7 @@ The figure tells you what a chain needs. No step may climb far, or the radical w
 
 ## Why it does not stop at one {#sec:rad-more}
 
-Chloromethane has three more hydrogen atoms. A chlorine atom does not know that it should spare them. So dichloromethane, trichloromethane and tetrachloromethane come too. How much of each?
+Chloromethane has three more hydrogen atoms. A chlorine atom does not know that it should spare them. So dichloromethane, trichloromethane and tetrachloromethane come too. All four are poisonous, and leaks of chloromethane from refrigerators killed people in 1928 and 1929 [@wikipediachloromethane2026]. How much of each?
 
 Take the simplest model: every C−H bond in the gas has the same chance, no matter which molecule it is in. @fig:rad-four-chlorines shows what comes out for four amounts of chlorine.
 
