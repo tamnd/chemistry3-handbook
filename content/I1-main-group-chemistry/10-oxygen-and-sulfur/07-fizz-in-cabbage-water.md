@@ -28,10 +28,10 @@ You and an adult do this together. It takes an hour in the evening and ten minut
 - **The bottle:** take a fresh bottle of sparkling water that nobody has shaken. The adult opens it slowly and pours gently.
 - **The cups stay open,** the whole evening and the whole night. Nobody screws a lid on them, because a gas comes out.
 - **Only these materials.** Sulfur dioxide is not used here, and nobody tries to get it from anywhere. No other gas either. No powder and no cleaning product comes near the cups.
-- **Not for food.** Nobody drinks or eats any of it: not the cups, not the rest of the juice, not the cabbage from the bowl. Put a mark on each cup that says so. The cups do not go back to the kitchen.
+- **Not for food.** Nobody drinks or eats any of it: not the cups, not the rest of the juice, not the cabbage from the bowl. Put a mark on each cup that says so. The cups do not go back to the kitchen: keep them for labs, or throw them away. Wash the bowl and the spoon.
 - **Over the night:** the cups stand for about twelve hours on a high shelf, where no child and no pet can reach them, with the marks to the front.
 - **A spill:** wipe it up with a wet cloth.
-- **Throw away:** pour the cups and the rest of the juice into the sink while the water runs. The cabbage goes to the food waste.
+- **Throw away:** pour the cups and the rest of the juice into the sink while the water runs. The cabbage goes to the food waste. Wash your hands at the end.
 - **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Call the emergency number or the poison centre while you rinse, and do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Swallowed:** rinse the mouth, and call the poison centre [@pubchem2026].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______

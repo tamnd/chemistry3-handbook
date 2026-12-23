@@ -58,12 +58,12 @@ Pure sulfuric acid is a thick, clear liquid that destroys skin and eyes. It also
 Now you have what the question of the first page asked for. One kilogram of the acid is 10.2 mol, and $10.2 \times 95.3 = \qty{972}{kJ}$. To warm one litre of water from 20 to 100 °C takes 334 kJ. The answer is 2.9 litres, so 3 was the right guess. It is a sum about a well stirred bath that nobody has. In truth the heat is not spread over three litres. It comes out where the two liquids touch, the water at this spot boils, and it throws acid into the face of the person who stands there. No reader mixes the two, not with a small amount either.
 
 ::: figure fig:sul-into-water {fig=i1-10-acid-into-water width=1}
-Told and not advised: what trained people in a laboratory do, and what they never do. Left, a little acid sinks in much cold water, and the heat spreads. Right, a little water stays on top of the heavy acid and boils there.
+Told and not advised: what trained people in a laboratory do, and what they never do. Left, a little acid sinks in much cold water, and the heat spreads. Right, a little water stays on top of the heavy acid and boils there. The brown is only for the picture: the acid has no colour.
 :::
 
 @fig:sul-into-water shows why the order matters to those who have to do it. The acid is nearly twice as heavy as water. A little acid that a chemist gives into much cold water sinks and is spread by the stirring, and each portion warms a large amount of water. The other way round, a little water lies on the acid, and all the heat goes into the little water. So a chemist adds the acid to the water, in small portions and slowly, with a shield before the face, and never the water to the acid.
 
-What can come your way is a battery. Keep a car battery closed. Do not touch one that leaks, and do not lift it with bare hands. If the acid has got on the skin, the first aid is water at once, a lot of it, for at least 15 minutes, and the wet clothes come off [@pubchem2026]. If it has got in an eye, rinse at once with running water. Contact lenses come out if this is easy, and the water does not wait for them. In both cases somebody calls the emergency number while the water runs.
+What can come your way is a battery. Keep a car battery closed. Do not touch one that leaks, and do not lift it with bare hands. If the acid has got on the skin, the first aid is water at once, a lot of it, for at least 15 minutes, and the wet clothes come off [@pubchem2026]. If it has got in an eye, rinse at once with running water. Contact lenses come out if this is easy, and the water does not wait for them. In both cases somebody calls the emergency number while the water runs. For the eye, you do not stop until they say so.
 
 ## The gas that sleeps {#sec:sul-sleeps}
 

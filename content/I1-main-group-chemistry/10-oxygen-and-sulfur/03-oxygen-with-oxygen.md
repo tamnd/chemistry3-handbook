@@ -79,7 +79,7 @@ The way through the enzyme in two steps. The iron atom takes an oxygen atom from
 
 Did the enzyme change how far down water and oxygen lie? No. Both roads begin and end at the same heights. The enzyme only opens a lower pass.
 
-A practical sentence for the cupboard: the 3 percent bottle stays closed with its own cap, in its own bottle, and nothing is mixed into it. If the date is past, take it back to the pharmacy or to the place where your town collects such things.
+A practical sentence for the cupboard: the 3 percent bottle stays closed with its own cap, in its own bottle, and nothing is mixed into it. If the bottle is swollen, do not open it. If the date is past, take it back to the pharmacy or to the place where your town collects such things.
 
 ::: figure fig:sul-check-order {fig=i1-10-check-order-bonds width=0.85}
 For the check: four particles and four lengths that somebody has mixed up.
@@ -92,4 +92,4 @@ For the check: four particles and four lengths that somebody has mixed up.
 4. How large is the angle between the two pages of the book in @fig:sul-peroxide-shape? What would push the pages if the book were closed?
 :::
 
-In oxygen the number −1 is a place between two others, and peroxide leaves it downhill. Sulfur has more such places than any element you have met in this volume. Which of them are hills?
+In oxygen the number −1 is a place between two others, and peroxide leaves it downhill. Sulfur has many such places. Which of them are hills?

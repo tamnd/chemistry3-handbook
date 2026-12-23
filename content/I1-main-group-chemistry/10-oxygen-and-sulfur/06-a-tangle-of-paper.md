@@ -76,4 +76,4 @@ This is @eq:sul-one-more. Count the glued places before and after, and you see w
 - *The rings all come out together.* The box is too small, or it was shaken up and down. Shake from side to side.
 - *The chain comes out as easily as a ring.* It lay on top of the other. Look at the height of your hand too, and not only at the count.
 
-**Change one thing.** Cut each long chain into three. Count again. Which part of @fig:sul-stiffness have you built now?
+**Change one thing.** Cut each long chain into three. Count again. Which part of @fig:sul-stiffness have you built now? (The part above 188 °C, where more and shorter chains slide.)

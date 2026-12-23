@@ -92,7 +92,7 @@ What melting does. Left, the wrong picture: a liquid of single atoms. Right, the
 A word of honesty about the yellow liquid. Older work says that at least 94 percent of its atoms sit in whole rings of eight. In 2026 three physicists read it from X-rays and found about 67 percent near the melting point, with an error of 9, and the rest in open pieces of about five atoms [@benmore2026]. If they are right, our picture of the thin liquid needs a repair. The stiff part stays as it is. Nobody has settled it yet.
 
 ::: figure fig:sul-check-tube {fig=i1-10-check-hold-the-tube width=0.95}
-For the check: four closed tubes, ten seconds after they were turned over in a laboratory. Drawn.
+For the check: four closed tubes, one minute after they were turned over in a laboratory. In two of them the gas is still on its way up through the liquid. Computed for a tube 1 cm wide, and drawn.
 :::
 
 ::: check chk:the-liquid-that-stiffens

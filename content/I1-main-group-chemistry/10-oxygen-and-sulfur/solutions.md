@@ -12,9 +12,9 @@ title: Solutions
 :::
 
 ::: answer chk:the-liquid-that-stiffens
-1. Two liquids have run down already: the yellow one has 130 °C and the red one 310 °C. Of the two that creep, the one that has come further has 170 °C, and the slowest has 188 °C.
+1. Two liquids have run down already: the yellow one has 130 °C and the red one 310 °C. Of the two that creep, the one in which the gas has climbed further has 170 °C, and the slowest has 188 °C.
 2. One bond opens and one closes. The number of bonds stays the same, so you pay only the small difference between a place in a ring and a place in a chain.
-3. It rises by a factor of more than a thousand, for the floor of 432 K lies between the two.
+3. It rises by a factor of more than a thousand, from about 0.007 to more than 10 Pa s, for the floor of 432 K lies between the two.
 4. Thinner. With more ends there are more chains, and each is shorter.
 :::
 
@@ -110,13 +110,13 @@ No molecule has 7.4 atoms. The 7.4 is a mean over $\ce{S8}$ and smaller pieces, 
 :::
 
 ::: answer exr:sul-acid-bath
-Some 12 degrees warmer, so 27 °C. With one tonne of water the heat is more than enough to bring it to the boil.
+Some 12 degrees warmer, so 27 °C. With one tonne of water it would come near the boil, and it does boil where the two liquids meet.
 :::
 
 ::: solution exr:sul-acid-bath
 One tonne of the acid is 10,197 mol, and $10197 \times 95.3 = \qty{9.72e5}{kJ}$. The water takes $20000 \times 4.18 = \qty{83600}{kJ}$ for each degree. That makes 11.6 degrees.
 
-With 1.0 t of water there are 5.4 molecules of water for each molecule of acid. More than 54 kJ/mol come out, so more than $10197 \times 54 = \qty{5.5e5}{kJ}$. To warm this water from 15 to 100 °C takes $1000 \times 4.18 \times 85 = \qty{3.6e5}{kJ}$. The acid takes some of the heat too, but the sum is close enough to say: it can boil, and it throws hot acid about.
+With 1.0 t of water there are 5.4 molecules of water for each molecule of acid. More than 54 kJ/mol come out, so more than $10197 \times 54 = \qty{5.5e5}{kJ}$. To warm this water from 15 to 100 °C takes $1000 \times 4.18 \times 85 = \qty{3.6e5}{kJ}$. The rest, $1.9 \times 10^5$ kJ, goes into the tonne of acid. So the whole tank comes near the boil. And the heat is not spread evenly: where the two liquids meet it boils first, and it throws hot acid about.
 
 The same heat, spread over twenty times the water, is a lukewarm bath. This is the whole reason for *little acid into much water*, and for the coolers. It is also the reason why this is work for a factory.
 :::
@@ -140,7 +140,7 @@ $0.75 \times 120 = 90$ mg, and $90/64.06 = 1.40$ mmol. The same number of millim
 
 If one litre is 1 kg, then 120 mg/L is 120 parts per million, twelve times 10.
 
-The line is there for people who react to sulfites, and those with asthma are the ones who can react [@fdafoodallergies2026]. The missing line takes the choice away from them. To the guest you say: "There is sulfite in it, much more than the limit for the label. Do not try it. Ask your doctor whether you react." A sip as a test at a dinner table is a bad idea, for a reaction can come fast and make breathing hard.
+The line is there for people who react to sulfites, and those with asthma are the ones who can react [@fdafoodallergies2026]. The missing line takes the choice away from them. To the guest you say: "There is sulfite in it, much more than the limit for the label. Do not try it. Ask your doctor whether you react." A sip as a test at a dinner table is a bad idea, for a reaction can come fast and make breathing hard. Then call the emergency number.
 :::
 
 ::: answer exr:sul-drain
@@ -259,7 +259,7 @@ The bond: $156.1 + (138 - 105) = 189$ pm. The neighbours: $156.1 \times \sqrt{2}
 
 *The symbols:* $\ce{SF6}$ and $\ce{TeF6}$ look alike. The formula has no sign for room. You would have to add a length.
 
-This is an estimate from two radii. The real bond can be a few picometres shorter, and there is still a gap then.
+This is an estimate from two radii. The real bond can be several picometres shorter, and there is still a gap then.
 :::
 
 ::: hint exr:sul-four-electrons

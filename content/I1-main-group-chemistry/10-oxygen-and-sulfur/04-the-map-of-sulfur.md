@@ -8,7 +8,7 @@ A rotten egg, a volcano, a glass of wine, a curl of hair and a bag of plaster ha
 
 Two of the points on the map are gases, and you should know what they do before you know their equations.
 
-*Hydrogen sulfide*, $\ce{H2S}$, smells of rotten eggs. It can stop a person's breathing. And it has a trap: after a short time the nose gets tired and no longer reports it [@nioshh2s]. So a smell that goes away is no sign that the gas has gone. The gas comes from volcanoes, from hot springs and from dead plants and animals where air is missing, as in a sewer, and it is heavier than air, so it collects in low places [@atsdrh2s2024]. If a drain, a shaft or a pit smells strongly of rotten eggs, go out into fresh air, take the others with you, and call for help from there. Nobody climbs down to fetch somebody else. Trained people with their own air do that.
+*Hydrogen sulfide*, $\ce{H2S}$, smells of rotten eggs. It can stop a person's breathing. And it has a trap: after a short time the nose gets tired and no longer reports it [@nioshh2s]. So a smell that goes away is no sign that the gas has gone. The gas comes from volcanoes, from hot springs and from dead plants and animals where air is missing, as in a sewer, and it is heavier than air, so it collects in low places [@atsdrh2s2024]. If a drain, a shaft or a pit smells strongly of rotten eggs, go out into fresh air, take the others with you, and call for help from there. The gas also catches fire easily [@pubchem2026], so nobody lights a flame or turns a switch. Nobody climbs down to fetch somebody else. Trained people with their own air do that.
 
 *Sulfur dioxide*, $\ce{SO2}$, has a sharp smell. It harms the lungs and makes breathing hard, and people with asthma are the most sensitive to it, children above all [@epaso22026]. It comes from burning sulfur, from coal and oil with sulfur in them, and from volcanoes.
 
@@ -17,7 +17,7 @@ Two of the points on the map are gases, and you should know what they do before 
 Sulfur can take two electrons from its neighbours and give all six of its own. So its oxidation numbers run from −2 to +6. @fig:sul-map has the most common species in acid and in base, with heights as in Chapter 3.
 
 ::: figure fig:sul-map {fig=i1-10-map-of-sulfur width=1}
-The map of sulfur at pH 0 (red) and at pH 14 (blue). Height is energy, as in @def:fro-frost-diagram. The element is at zero in both. Data: [@wagman1982].
+The map of sulfur at pH 0 (red) and at pH 14 (blue). Height is energy, as in @def:fro-frost-diagram. The element is at zero in both. The dashed lines go straight from −2 to +4. Data: [@wagman1982].
 :::
 
 Read the red line first. Two things strike the eye.
@@ -52,13 +52,13 @@ The sum is rough. It treats sulfur as a solid crystal at a temperature where it 
 
 Not all such gas reaches the air. @fig:sul-vent was taken deep under the Pacific Ocean. Hot water with dissolved sulfide comes out of the ground there, and when it meets the cold sea, dark grains with iron and sulfur fall out. They look like smoke. Whole crowds of animals live beside such chimneys without any light, and their story belongs to the volumes on the Earth and on life.
 
-::: figure fig:sul-vent {fig=i1-10-vent-in-the-dark width=0.6}
+::: figure fig:sul-vent {fig=i1-10-vent-in-the-dark width=0.5}
 A black smoker on the Juan de Fuca Ridge in the Pacific Ocean, with red tubeworms. Photograph: see the list of pictures.
 :::
 
 ## Sulfite in a bottle of wine {#sec:sul-wine}
 
-Between sulfur and sulfate lies the number +4. In water sulfur dioxide becomes *sulfite*. It still has two electrons to give, so it stops things that want to take electrons from the wine.
+Between sulfur and sulfate lies the number +4. In water sulfur dioxide becomes *sulfite*, in a sour wine mostly as the ion $\ce{HSO3-}$. It still has two electrons to give, so it stops things that want to take electrons from the wine.
 
 How does it do that? The obvious answer is that sulfite eats the oxygen that comes through the cork. It is wrong. Sulfite hardly reacts with oxygen itself. Oxygen first reacts with other parts of the wine, and hydrogen peroxide forms. *That* is what sulfite takes away, and it ends as sulfate [@echave2021]. In numbers: sulfur goes from +4 to +6, and the two oxygen atoms of the peroxide go from −1 to −2. It also keeps microbes from growing.
 

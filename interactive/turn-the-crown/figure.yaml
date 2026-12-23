@@ -1,0 +1,45 @@
+# I1, chapter 10. The molecule S8 to turn, built from the bond of 205.9 pm and the angle of 107.9 degrees (refs/nistgeometry2022.yaml).
+# The still picture is figs/I1/i1-10-in-twos-and-in-eights.py, crown-of-eight.
+uses: space
+inputs:
+  - key: show
+    label: {en: "Show: 0 one bond, 1 the four upper atoms, 2 four atoms in a row", vi: "Hiện: 0 một liên kết, 1 bốn nguyên tử phía trên, 2 bốn nguyên tử liên tiếp"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 12
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 20
+readout:
+  - key: d
+    label: {en: "Between the first marked atom and its marked neighbour, or the last in the row", vi: "Khoảng cách từ nguyên tử đánh dấu đầu tiên đến nguyên tử đánh dấu bên cạnh, hoặc đến nguyên tử cuối dãy"}
+    unit: "pm"
+    digits: 1
+say:
+  ring:
+    en: "Each atom has two bonds, and all eight bonds are the same. Turn the ring until you look from above."
+    vi: "Mỗi nguyên tử có hai liên kết, và cả tám liên kết đều như nhau. Hãy xoay vòng cho đến khi bạn nhìn từ trên xuống."
+  squares:
+    en: "The four upper atoms are the corners of a square. The four lower atoms make a second square, turned by 45 degrees."
+    vi: "Bốn nguyên tử phía trên là bốn đỉnh của một hình vuông. Bốn nguyên tử phía dưới tạo thành hình vuông thứ hai, xoay đi 45 độ."
+  twist:
+    en: "Three bonds in a row. Look along the middle one: the first and the third stand at about 99 degrees to each other."
+    vi: "Ba liên kết liên tiếp. Hãy nhìn dọc theo liên kết ở giữa: liên kết thứ nhất và thứ ba tạo với nhau một góc khoảng 99 độ."
+# By hand: 2 x 205.9 x sin 53.95 degrees = 332.9 pm for the side of the square. The third number comes from a second program (Python).
+checks:
+  - in: {show: 0, turn: 12, tilt: 20}
+    out: {d: 205.9, say: ring}
+  - in: {show: 1, turn: 12, tilt: 20}
+    out: {d: 332.9418430112546, say: squares}
+  - in: {show: 2, turn: -64, tilt: 88}
+    out: {d: 446.2743174296586, say: twist}

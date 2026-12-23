@@ -6,7 +6,7 @@ title: Oxygen and Sulfur
 One closed tube of sulfur at four temperatures, each time a moment after it was turned upside down. Drawn from measured viscosities [@theilig1982]. The tube is a thought: nobody turned it for this page.
 :::
 
-In a laboratory with a hood, a chemist looks at a closed tube of sulfur. At 120 °C the yellow powder has become a yellow liquid, and it runs down the glass nearly as oil does. At 188 °C the same liquid is orange. You turn the tube upside down in your mind, and the liquid creeps by about half a millimetre in a second. Then the chemist heats on. At 315 °C the sulfur is red and runs again.
+In a laboratory with a hood, a chemist looks at a closed tube of sulfur. At 120 °C the yellow powder has become a yellow liquid, and it runs down the glass nearly as oil does. At 188 °C the same liquid is orange. You turn the tube upside down in your mind. The liquid hangs in the upper end, and the gas climbs up into it by about a tenth of a millimetre in a second. Then the chemist heats on. At 315 °C the sulfur is red and runs again.
 
 Think of honey, of oil, of the syrup on a pancake. Every liquid in your kitchen runs better when it is hot. This one runs worse, ten thousand times worse, and it changes its mind twice. *What happens in it?*
 

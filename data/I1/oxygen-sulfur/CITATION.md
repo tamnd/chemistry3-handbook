@@ -24,7 +24,7 @@ The first rows of the viscosity table, for liquid below its melting point, are l
 - The source of the heats says that in general the uncertainty of a value is between 2 and 20 units of its last figure. Sulfur hexafluoride is printed as -289 without a decimal, so its bond is good to a few kJ/mol.
 - The viscosity is the table of Bacon and Fanelli of 1943, taken over by Tuller in 1954 and by the report in 1982. We opened the report only. Between 158.9 and 162.8 °C the value jumps by a factor of a thousand, and the table has no point between.
 - The chain lengths are no measurement. They come out of the theory of rings and chains, fitted to what was measured. A paper of 2026 with X-rays finds many more open chains near the melting point than this theory (`benmore2026` in `refs/`).
-- The program reads 16 kJ/mol for one more ring out of two rows of the table of chains. Other pairs of rows give 15 to 18.
+- The program reads 16 kJ/mol for one more ring out of two rows of the table of chains, those of 400 and 428 K. Most other pairs of rows below 432 K give 14 to 18.
 
 ## Who has read the numbers
 
