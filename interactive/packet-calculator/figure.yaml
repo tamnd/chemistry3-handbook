@@ -1,0 +1,45 @@
+# S13, chapter 5. One packet of light: its energy in eV is 1240 divided by its wavelength in nm (law:fla-packet). The borders
+# of the colours are those of figs/S13/s13-05-ruler-of-colours.py.
+inputs:
+  - key: wave
+    label: {en: "Wavelength (nm)", vi: "Bước sóng (nm)"}
+    min: 390
+    max: 720
+    step: 1
+    start: 589
+readout:
+  - key: energy
+    label: {en: "Energy of one packet", vi: "Năng lượng của một gói"}
+    unit: "eV"
+    digits: 2
+say:
+  violet:
+    en: "Violet: the shortest waves that you see, and the packets with the most energy."
+    vi: "Tím: sóng ngắn nhất mà bạn thấy, và gói có nhiều năng lượng nhất."
+  blue:
+    en: "Blue: short waves, large packets."
+    vi: "Xanh lam: sóng ngắn, gói lớn."
+  green:
+    en: "Green: the middle of what you see."
+    vi: "Xanh lục: ở giữa khoảng bạn thấy."
+  yellow:
+    en: "Yellow: the line of sodium is here, at 589 nm."
+    vi: "Vàng: vạch của natri ở đây, tại 589 nm."
+  orange:
+    en: "Orange: long waves, small packets."
+    vi: "Cam: sóng dài, gói nhỏ."
+  red:
+    en: "Red: the longest waves that you see, and the packets with the least energy."
+    vi: "Đỏ: sóng dài nhất mà bạn thấy, và gói có ít năng lượng nhất."
+# By hand: 1240 / 589 = 2.105, 1240 / 671 = 1.848, 1240 / 436 = 2.844, 1240 / 400 = 3.1, 1240 / 620 = 2.
+checks:
+  - in: {wave: 589}
+    out: {energy: 2.1052631579, say: yellow}
+  - in: {wave: 671}
+    out: {energy: 1.8479880775, say: red}
+  - in: {wave: 436}
+    out: {energy: 2.8440366972, say: blue}
+  - in: {wave: 400}
+    out: {energy: 3.1, say: violet}
+  - in: {wave: 620}
+    out: {energy: 2.0, say: orange}
