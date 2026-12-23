@@ -12,7 +12,7 @@ Both labs of this chapter are on paper. That is a decision and not a lack of ide
 
 Write down your guess before you draw: chlorine in acid ______, chlorine in base ______, peroxide in acid ______, nitrogen gas in acid ______.
 
-::: lab lab:fro-thread-on-paper (A thread over the map) {kind=home kit=kitchen adult=true materials="paper 4 pieces, wool-yarn 1 piece"}
+:::: lab lab:fro-thread-on-paper (A thread over the map) {kind=home kit=kitchen adult=true materials="paper 4 pieces, wool-yarn 1 piece"}
 
 You need four sheets of squared paper, a ruler, a pencil in two colours, and one piece of wool yarn 20 cm long. If you have no yarn, take the long edge of a sheet of paper. The lab takes about an hour.
 
@@ -53,7 +53,7 @@ Read this first. There is no substance in this lab. What is left is one piece of
 | $\ce{NO}$ in acid | $\ce{N2O}$ and $\ce{HNO2}$ | | | |
 | $\ce{N2}$ in acid | $\ce{NH4+}$ and $\ce{N2O}$ | | | |
 
-:::
+::::
 
 ::: figure fig:fro-lab-paper {fig=i1-03-lab-paper-frost width=0.9}
 Sheet 1 with its three points, two centimetres for each unit in both directions. A drawing.

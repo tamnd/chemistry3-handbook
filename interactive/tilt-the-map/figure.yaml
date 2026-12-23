@@ -1,0 +1,36 @@
+# I1, chapter 3. The map of chlorine from pH 0 to pH 14. Each species goes down by 0.05916 V for each H+ in its step and each unit of pH.
+# The heights at pH 0 are those of the data set I1/heats-i1: NBS Technical Note 270 (public domain) and single values of the edition of 1982
+# (refs/wagman1982.yaml). Where an acid and its ion exist, the one that stands lower is drawn.
+# Only chlorine itself is marked as hill or valley. For the species above it the figure says nothing about falling apart. This is on purpose.
+# The still picture is figs/I1/i1-03-the-map-tilts-with-ph.py, acid-and-base-maps.
+inputs:
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 0
+    max: 14
+    step: 0.5
+    start: 0
+readout:
+  - key: right
+    label: {en: "Step from +1 down to Cl2", vi: "Bước từ +1 xuống Cl2"}
+    unit: "V"
+    digits: 2
+  - key: left
+    label: {en: "Step from Cl2 down to Cl-", vi: "Bước từ Cl2 xuống Cl-"}
+    unit: "V"
+    digits: 2
+say:
+  valley:
+    en: "Chlorine lies in a valley here: its two neighbours can become chlorine. This is why no acid may ever meet bleach."
+    vi: "Ở đây clo nằm trong thung lũng: hai tiểu phân bên cạnh có thể thành clo. Vì thế không axit nào được gặp nước tẩy."
+  hill:
+    en: "Chlorine stands on a hill here and can fall apart into its two neighbours. The border is for 1 mol/L on paper. It is no safe limit for anything in a bottle."
+    vi: "Ở đây clo đứng trên đồi và có thể tách thành hai tiểu phân bên cạnh. Ranh giới này tính cho 1 mol/L trên giấy. Nó không phải mức an toàn cho bất cứ chai nào."
+# From a second program (Python, over the data set). By hand at pH 14: 2.076 - 2 x 0.05916 x 14 = 0.420.
+checks:
+  - in: {ph: 0}
+    out: {right: 1.6296, left: 1.3601, say: valley}
+  - in: {ph: 14}
+    out: {right: 0.4198, left: 1.3601, say: hill}
+  - in: {ph: 7}
+    out: {right: 1.2155, left: 1.3601, say: hill}

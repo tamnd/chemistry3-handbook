@@ -1,0 +1,53 @@
+# I1, chapter 3. The maps of six elements at pH 0, point by point. The heights are those of the data set I1/heats-i1: NBS Technical Note 270
+# (public domain) and single values of the edition of 1982 (refs/wagman1982.yaml).
+# For the species of chlorine above zero the figure shows the number and says nothing about falling apart. This is on purpose.
+# The still picture is figs/I1/i1-03-what-the-map-does-not-say.py, fish-bones-of-elements.
+inputs:
+  - key: element
+    label: {en: "Element: 0 Cl, 1 N, 2 O, 3 S, 4 P, 5 Mn", vi: "Nguyên tố: 0 Cl, 1 N, 2 O, 3 S, 4 P, 5 Mn"}
+    min: 0
+    max: 5
+    step: 1
+    start: 1
+  - key: point
+    label: {en: "Point, counted from the left", vi: "Điểm, đếm từ bên trái"}
+    min: 1
+    max: 7
+    step: 1
+    start: 3
+readout:
+  - key: z
+    label: {en: "Oxidation number", vi: "Số oxi hoá"}
+    unit: ""
+    digits: 0
+  - key: h
+    label: {en: "Height", vi: "Độ cao"}
+    unit: "V"
+    digits: 2
+say:
+  end:
+    en: "An end of the line. It has a neighbour on one side only, so it cannot fall apart into two on this map."
+    vi: "Đây là một đầu của đường. Nó chỉ có hàng xóm ở một phía, nên trên bản đồ này nó không tách thành hai được."
+  hill:
+    en: "A hill. The point lies above the straight line between its neighbours. It can fall apart into them. The map does not say how fast."
+    vi: "Một ngọn đồi. Điểm nằm trên đoạn thẳng nối hai hàng xóm. Nó có thể tách thành hai chất đó. Bản đồ không nói nhanh hay chậm."
+  valley:
+    en: "A valley. The point lies below the straight line between its neighbours. They can turn into it, and it does not fall apart into them."
+    vi: "Một thung lũng. Điểm nằm dưới đoạn thẳng nối hai hàng xóm. Chúng có thể thành nó, còn nó không tách thành chúng."
+  number:
+    en: "Read the number and the height. For the upper species of chlorine this page says no more."
+    vi: "Hãy đọc số oxi hoá và độ cao. Với các tiểu phân phía trên của clo, trang này không nói thêm."
+# From a second program (Python, over the data set). By hand for N2: the line from -2 to +1 passes 0.43 + 2/3 x (1.77 - 0.43) = 1.32 V at zero, above the point.
+checks:
+  - in: {element: 1, point: 3}
+    out: {z: 0, h: 0, say: valley}
+  - in: {element: 2, point: 2}
+    out: {z: -1, h: -0.6954, say: hill}
+  - in: {element: 4, point: 2}
+    out: {z: 0, h: 0, say: hill}
+  - in: {element: 0, point: 4}
+    out: {z: 3, h: 4.9765, say: number}
+  - in: {element: 5, point: 2}
+    out: {z: 2, h: -2.3642, say: valley}
+  - in: {element: 3, point: 7}
+    out: {z: 6, h: 2.1143, say: end}
