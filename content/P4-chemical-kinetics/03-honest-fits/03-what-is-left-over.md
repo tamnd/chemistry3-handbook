@@ -8,7 +8,7 @@ So a good fit leaves boring residuals. The interesting ones are a message.
 
 ## Three orders on trial {#sec:hon-three-orders}
 
-Chapter 2 has the curves for order zero, one and two. We fit all three to run 26, each with its own best start and its own best constant. Every law gets the best chance that it can have.
+Chapter 2 has the curves for order zero, one and two (@sec:fad-the-power). We fit all three to run 26, each with its own best start and its own best constant. Every law gets the best chance that it can have.
 
 ::: figure fig:hon-residuals-of-three-orders {fig=p4-03-residuals-of-three-orders width=1}
 Run 26 with three laws, and below each what is left over. Order zero stops at nothing and leaves gaps up to 32 mmHg. Order two leaves up to 28. Order one leaves less than 1 mmHg, and its residuals are drawn on the same scale as the others.
@@ -62,7 +62,7 @@ If you played with @fig:hon-residual-reader, you have met the second lesson of t
 Two laws through the same ten points. Within the run nobody can tell them apart. Follow the curves to minute 30, and one reading there decides. Invented readings with a scatter of 1 percent of the start.
 :::
 
-How long is long enough? We let a computer make perfect points of order one, without any error, and fit order two to them as well as it can. The gaps that remain are all that the wrong law can ever show you.
+How long is long enough? Chapter 2 looked at the *largest* gap with a start that is known (@sec:fad-how-far). Now the start is free too, and we take the mean gap. We let a computer make perfect points of order one, without any error, and fit order two to them as well as it can. The gaps that remain are all that the wrong law can ever show you.
 
 | Part that has reacted | Mean gap of the wrong law, % of the start | $r^2$ of the wrong law |
 | --- | --- | --- |
