@@ -52,8 +52,7 @@ assert abs(turn(A0)[0] - 1.52e-16) < 1e-18 and abs(turn(313)[1] - 656) < 1.5 and
 def graph(c, xr, yr, box, xticks, yticks, x, y, zero=False, grid=True):
     """A frame with its numbers, the name of the x axis below it in the middle and that of the y axis above it on the left."""
     f = ph.Frame(c, xr, yr, box=box)
-    names = [f"{t:,}".replace(",", "{,}") for t in yticks] if max(yticks, default=0) >= 10000 else None
-    f.axes("", "", xticks=xticks, yticks=yticks, yticklabels=names, grid=grid)
+    f.axes("", "", xticks=xticks, yticks=yticks, grid=grid)
     c.text(((box[0] + box[2]) / 2, box[1] - 0.45), x, pos="below", gap=3)
     c.text((box[0], box[3] + 0.25), y, pos="above right", gap=3)
     if zero:

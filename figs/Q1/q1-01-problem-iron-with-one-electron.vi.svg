@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="255.67pt" viewBox="0 0 302.5 255.67">
 <!-- figure q1-01-problem-iron-with-one-electron from figs/Q1/q1-01-problem-iron-with-one-electron.py, function iron; fig:col-problem-iron -->
-<metadata id="m3-figure">{"name": "q1-01-problem-iron-with-one-electron", "source": "figs/Q1/q1-01-problem-iron-with-one-electron.py", "function": "iron", "labels": ["fig:col-problem-iron"], "sha256": "f9d9f6851dd359e088b98fb02d3d7b3eae939d9e18de8ff4392291d3a79f6bf1", "kind": "graph", "sidecar": "cd97995aefcd308773b0a69d355ca83adc61cd6c54b9370644894e54c67fe150", "alt": "Two graphs against the square of the charge from 0 to 700. Above, six points up to 9278 electronvolts lie on a line through zero. Below, the difference between the points and the line grows from zero to 80 electronvolts at iron, faster and faster."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-problem-iron-with-one-electron", "source": "figs/Q1/q1-01-problem-iron-with-one-electron.py", "function": "iron", "labels": ["fig:col-problem-iron"], "sha256": "4d75d17f97526288f8ac6e85071dbe5150288b6ceae8732f8d20b8b7c2d3331a", "kind": "graph", "sidecar": "cd97995aefcd308773b0a69d355ca83adc61cd6c54b9370644894e54c67fe150", "alt": "Two graphs against the square of the charge from 0 to 700. Above, six points up to 9278 electronvolts lie on a line through zero. Below, the difference between the points and the line grows from zero to 80 electronvolts at iron, faster and faster."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,6 +106,10 @@
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 114.89 -105.34 L 114.89 -25.85 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.598)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 184.17 -105.34 L 184.17 -25.85 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.598)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 253.42 -105.34 L 253.42 -25.85 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.598)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 45.64 -105.34 L 292.37 -105.34 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.598)"/>
+<path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.93 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0.998, 0, 0, -0.998, 288.588, 107.761)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 45.64 -105.34 L 45.64 -21.6 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.598)"/>
+<path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.998, -0.998, 0, 43.817, 25.715)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 45.64 -105.34 L 288.06 -105.34 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.598)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 45.64 -65.6 L 288.06 -65.6 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.598)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 45.64 -25.85 L 288.06 -25.85 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.598)"/>
@@ -172,24 +176,6 @@
 <use xlink:href="#glyph-0-0" x="253.106" y="116.889"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="35.85" y="110.148"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="24.75" y="70.472"/>
-<use xlink:href="#glyph-0-0" x="28.45" y="70.472"/>
-<use xlink:href="#glyph-0-0" x="32.15" y="70.472"/>
-<use xlink:href="#glyph-0-0" x="35.85" y="70.472"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="19.724" y="30.795"/>
-<use xlink:href="#glyph-0-0" x="23.424" y="30.795"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="28.445" y="30.795"/>
-<use xlink:href="#glyph-0-0" x="32.145" y="30.795"/>
-<use xlink:href="#glyph-0-0" x="35.845" y="30.795"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="47.63" y="15.644"/>
 <use xlink:href="#glyph-1-1" x="52.482" y="15.644"/>
 <use xlink:href="#glyph-1-0" x="56.573" y="15.644"/>
@@ -208,6 +194,24 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="96.801" y="15.644"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="35.85" y="110.148"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-4" x="24.75" y="70.472"/>
+<use xlink:href="#glyph-0-0" x="28.45" y="70.472"/>
+<use xlink:href="#glyph-0-0" x="32.15" y="70.472"/>
+<use xlink:href="#glyph-0-0" x="35.85" y="70.472"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-5" x="19.724" y="30.795"/>
+<use xlink:href="#glyph-0-0" x="23.424" y="30.795"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="28.445" y="30.795"/>
+<use xlink:href="#glyph-0-0" x="32.145" y="30.795"/>
+<use xlink:href="#glyph-0-0" x="35.845" y="30.795"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-9" x="262.615" y="29.542"/>
