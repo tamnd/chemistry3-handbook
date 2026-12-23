@@ -3,7 +3,7 @@ title: Flat Rings
 ---
 
 ::: figure fig:rng-four-drawings {fig=s14-07-four-drawings-one-bottle width=1}
-Four people drew one molecule of $\ce{C6H6}$. Each corner is a carbon atom with one hydrogen atom, and the hydrogen atoms are left out. All four people mean the liquid in this one bottle.
+Four people drew one molecule of $\ce{C6H6}$. Each corner is a carbon atom with one hydrogen atom, and the hydrogen atoms are left out. All four people mean the liquid in this one bottle. This liquid causes cancer, so the bottle is only a drawing.
 :::
 
 Six carbon atoms and six hydrogen atoms make one molecule, $\ce{C6H6}$. The substance is called benzene. It is a clear liquid, and a dangerous one. The first section says why.
