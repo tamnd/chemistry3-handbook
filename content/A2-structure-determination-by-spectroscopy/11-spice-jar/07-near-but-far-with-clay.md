@@ -11,7 +11,7 @@ title: Near, but Far along the Bonds
 Write a prediction first. Of all pairs with four bonds between them, the farthest pair will be ______ times as far apart as the nearest one.
 
 <!-- chb:allow H003 carvacrol and thymol are here names of models of clay; the lab uses no solvent and no liquid -->
-::: lab lab:noe-tape (Near, but far along the bonds) {kind=home kit=models,pharmacy adult=true materials="clay 150 g, paper 2 sheets, toothpicks 15 pieces, safety-glasses 2 pieces"}
+::: lab lab:noe-tape (Near, but far along the bonds) {kind=home kit=models,pharmacy adult=true materials="clay 150 g, paper 2 pieces, toothpicks 15 pieces, safety-glasses 2 pieces"}
 
 Two people work together, and one of them is an adult. Take about one hour. You need modelling clay in four colours, 15 toothpicks of one length, a sheet of baking paper about 40 cm by 40 cm as a mat, a strip of paper about 40 cm long, a cup, a pencil and safety glasses for each person at the table.
 
