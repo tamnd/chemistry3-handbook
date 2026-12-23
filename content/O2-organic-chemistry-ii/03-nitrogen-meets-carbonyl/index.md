@@ -10,7 +10,7 @@ On a dark night, away from the lamps of the town, you can see a star that is so 
 
 What does one of these particles do? It meets one molecule. The molecule is called retinal, and it sits in a protein, in a cell that is a thin rod. The light changes its shape: a bent chain becomes a straight one. The protein feels the push, and a signal goes to your brain. People who sat in the dark could tell a single particle of light from none, a little more often than by chance [@tinsley2016].
 
-The molecule must not swim away, because the push would then push nothing. It hangs in its protein by one single bond. Look at the coloured line in @fig:imi-opening. It is a bond between carbon and nitrogen, and it is a double bond.
+The molecule must not swim away, because the push would then push nothing. It hangs in its protein by one bond only. Look at the coloured line in @fig:imi-opening. It is a bond between carbon and nitrogen, and it is a double bond.
 
 Why this bond? It must hold for as long as the eye waits for light. It must also open again, because the straight molecule has to leave and a new bent one has to come. And there is a third thing: without this bond, retinal takes up light at the outer edge of the violet. The bond, with one proton on it, moves this into the blue and the green.
 

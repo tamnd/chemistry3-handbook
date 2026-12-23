@@ -66,7 +66,7 @@ The protein does not only hold the dye. It chooses the colour. In your own eye t
 
 ## What the light does {#sec:imi-turn}
 
-A particle of light at 498 nm brings 240 kJ/mol. A C=C needs about as much to be turned by half a circle, and you know from O1 that it does not turn in the dark (@sec:eli-e-or-z). While the molecule holds the energy of the light, one of the pairs between atoms 11 and 12 no longer holds them together. The bond turns, and when the energy is gone, it closes again as *trans*.
+A C=C does not turn in the dark (@sec:eli-e-or-z). In ethene the hill for a turn is 272 kJ/mol high (@fig:alk-why-flat). A particle of light at 498 nm brings 240 kJ/mol, and it does not climb this hill. It lifts the whole row of double bonds into a state with more energy. In this state one of the pairs between atoms 11 and 12 no longer holds them together. The bond turns, and when the energy is gone, it closes again as *trans*.
 
 ::: figure fig:imi-retinal-turns {fig=o2-03-retinal-turns width=1 interactive=retinal-turns}
 The chain before and after the light, seen from the side. In the pocket the bent form is twisted, by 41 degrees at the bond 11-12. You can turn the bond in small steps and watch the distance between the two ends.
@@ -75,7 +75,7 @@ The chain before and after the light, seen from the side. In the pocket the bent
 Look at the place of the lysine. The nitrogen atom is fixed at one end of the dye, and the ring sits firmly at the other end. When the chain stretches, one of the two has to give way, and it pushes on the protein. This push is the signal. It is a small thing: from the carbon atom at the ring to the last one of the chain it is 10.0 Å in the bent form of the crystal, and 10.9 Å in the straight one as computed.
 
 ::: misconception mis:imi-light-breaks
-"The light breaks the bond between the dye and the protein." No, not in this step. The light turns the C=C at atoms 11 and 12, and the C=N to the lysine is still closed. It opens later, in the dark, and what opens it is water. The two steps in @sec:imi-turn and @sec:imi-round have different places in the molecule and different causes.
+"The light breaks the bond between the dye and the protein." No, not in this step. The light turns the C=C at atoms 11 and 12, and the C=N to the lysine is still closed. It opens later, in the dark, and what opens it is water. The two steps have different places in the molecule and different causes.
 :::
 
 ## Water opens the bond {#sec:imi-round}

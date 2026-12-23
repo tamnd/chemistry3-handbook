@@ -12,7 +12,7 @@ How fast each of the two steps could go, against the pH, for a weakly basic amin
 
 Follow the dark line in @fig:imi-two-needs from the left to the right. At pH 1 there is acid enough for the OH, but only one amine molecule in 100,000 is free. The attack is slow, and all else has to wait. At pH 9 nearly all of the amine is free. The attack is fast, but there is hardly any acid for the OH. Between the two ends the dark line has a top.
 
-Measurements agree with this picture. In a review of many such reactions, the loss of water is the slow step between about pH 3 and pH 7, and acid speeds it up. Below about pH 3 the attack is slow, because the amine carries a proton. A pH near 4.5 is typically good for the reaction [@kolmel2017].
+Measurements agree with this picture. In a review of many reactions of this family, the loss of water is the slow step between about pH 3 and pH 7, and acid speeds it up. Below about pH 3 the attack is slow, because the amine carries a proton. A pH near 4.5 is typically good for the reaction [@kolmel2017].
 
 ## How much of the amine is free? {#sec:imi-free}
 
