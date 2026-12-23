@@ -1,0 +1,57 @@
+# I1, chapter 12. Xenon hexafluoride: the lone pair walks from the middle of three bonds to the middle of the next three, over the place
+# between two bonds. The two valleys and the 4.5 kJ/mol between them are those of the text (refs/peterson2012.yaml). The smooth curve
+# 4.5 * sin²(pi * way/100) is our own drawing through these points. The share is 100 * exp(-E/RT). The bending is drawn stronger than
+# it is. The still picture is figs/I1/i1-12-lines-and-squares.py, xef6-restless.
+uses: space
+inputs:
+  - key: way
+    label: {en: "Way of the lone pair, from one valley to the next", vi: "Đường đi của cặp electron riêng, từ vùng trũng này sang vùng trũng kế"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 2
+    start: 20
+  - key: temp
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "K"
+    min: 50
+    max: 500
+    step: 10
+    start: 300
+readout:
+  - key: height
+    label: {en: "Height of this shape", vi: "Độ cao của hình dạng này"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: rt
+    label: {en: "RT", vi: "RT"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: share
+    label: {en: "How common, compared with the best shape", vi: "Mức thường gặp so với hình dạng tốt nhất"}
+    unit: "%"
+    digits: 1
+say:
+  valley:
+    en: "In a valley: the lone pair sits in the middle of three bonds and pushes them apart."
+    vi: "Ở vùng trũng: cặp electron riêng nằm giữa ba liên kết và đẩy chúng ra."
+  easy:
+    en: "On the way, and the heat of the surroundings pays for it. The molecule goes through such shapes all the time."
+    vi: "Đang trên đường đi, và nhiệt của môi trường đủ trả. Phân tử đi qua những hình dạng như thế suốt."
+  hard:
+    en: "At this temperature such a shape is rare. The molecule stays longer in one valley."
+    vi: "Ở nhiệt độ này hình dạng như vậy hiếm gặp. Phân tử ở lâu hơn trong một vùng trũng."
+# From a second program (Python). By hand at 300 K in the middle: RT = 2.494, exp(-4.5/2.494) = 0.165.
+checks:
+  - in: {way: 0, temp: 300}
+    out: {height: 0.0, rt: 2.4943387854, share: 100.0, say: valley}
+  - in: {way: 50, temp: 300}
+    out: {height: 4.5, rt: 2.4943387854, share: 16.462496596288776, say: easy}
+  - in: {way: 50, temp: 50}
+    out: {height: 4.5, rt: 0.4157231309, share: 0.0019905550330441193, say: hard}
+  - in: {way: 20, temp: 300}
+    out: {height: 1.5547117626563682, rt: 2.4943387854, share: 53.61742109075046, say: easy}
+  - in: {way: 90, temp: 100}
+    out: {height: 0.42971176265636846, rt: 0.8314462618, share: 59.64114743928791, say: valley}
+  - in: {way: 50, temp: 500}
+    out: {height: 4.5, rt: 4.157231309, share: 33.8764130025932, say: easy}
