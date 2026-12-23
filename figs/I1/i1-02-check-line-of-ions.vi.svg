@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.53pt" height="64.87pt" viewBox="0 0 338.53 64.87">
 <!-- figure i1-02-check-line-of-ions from figs/I1/i1-02-a-sum-without-end.py, function check_line; fig:cyc-check-line-of-ions -->
-<metadata id="m3-figure">{"name": "i1-02-check-line-of-ions", "source": "figs/I1/i1-02-a-sum-without-end.py", "function": "check_line", "labels": ["fig:cyc-check-line-of-ions"], "sha256": "533618db4caaa13cbeb19427d7e956979ff9fa03d1f58379e35d163c66460d1e", "kind": "drawing", "sidecar": "5c21e8e058497212cc22a4ef71c09b7972af2447538c4ca76ddeec4a5de97184", "alt": "A row of eleven ions with charges plus and minus in turn. A bracket goes from the third ion on the left of the middle to the third ion on its right, and it cuts these two ions in half."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-check-line-of-ions", "source": "figs/I1/i1-02-a-sum-without-end.py", "function": "check_line", "labels": ["fig:cyc-check-line-of-ions"], "sha256": "533618db4caaa13cbeb19427d7e956979ff9fa03d1f58379e35d163c66460d1e", "kind": "drawing", "sidecar": "65f41b701273c6a780b941a06fd33c6ca02cb8061af7567f56c82cf6b49a5eaa", "alt": "A row of eleven ions with charges plus and minus in turn. A bracket goes from the third ion on the left of the middle to the third ion on its right, and it cuts these two ions in half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
