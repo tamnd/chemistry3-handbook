@@ -67,7 +67,7 @@ Do not compare the two numbers, for their units are not the same. But both are p
 The same sums of squares on two maps, with lines of equal sum. The walker changes one number until it is flat, and then the other one. Left: with the constant $A$, the height of the line at $x = 0$. Right: with the height $C$ at the mean of the $x$. Data: [@kerr2019, Table 1], rounded.
 :::
 
-They do not. The slope with $B$ tells you what to do with $B$ *while $A$ is held*. But the valley is long, narrow, and lies aslant. A walker who changes only one number at a time comes down fast to the bed of the valley and then creeps along it with tiny steps. After seven rounds his sum of squares is still 127 s² above the best one.
+They do not. The slope with $B$ tells you what to do with $B$ *while $A$ is held*. But the valley is long, narrow, and lies aslant. A walker who changes only one number at a time comes down fast to the bed of the valley and then creeps along it with tiny steps. The walker on the left map started at $A = 38$ s and $B = 1.4$. After seven rounds his sum of squares is still 127 s² above the best one.
 
 This is not only about lines. In @fig:var-one-at-a-time a chemist holds the time at one hour and finds that 65 °C is best. Then she holds 65 °C and finds that two hours are best. She has tested both, so she stops. But 65 °C was the best temperature *for one hour*. For two hours it is 57.5 °C, and the top lies farther on. She has to go round again, or change both together.
 

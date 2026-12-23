@@ -72,7 +72,7 @@ One place takes 0, 1, 2 or 3 packets from a large store. Each packet lowers the 
 $$ P \propto \mathrm{e}^{-E/(k_\mathrm{B}T)}. $$ {#eq:cha-boltzmann}
 :::
 
-This is the [law of Boltzmann]{.idx}. Look at what went into it: a large store with one temperature, and a count. Nothing was said about what the molecule is. It may be an atom in a crystal, a swinging bond or a flying molecule, and the store may be the water around it. That is why one formula stands in so many chapters. You have met it in @eq:gas-tail and in the law of Arrhenius, @eq:fas-arrhenius. Volume P5 is built on it.
+This is the [law of Boltzmann]{.idx}. Look at what went into it: a large store with one temperature, and a count. Nothing was said about what the molecule is. It may be an atom in a crystal, a swinging bond or a flying molecule, and the store may be the water around it. That is why one formula stands in so many chapters. You have met it in @eq:gas-tail and in the law of Arrhenius, @eq:fas-arrhenius. Volume P6 is built on it.
 
 The slope of a crowd now has its name as well. A place with packets of the size $E$ has $x = \mathrm{e}^{-E/(k_\mathrm{B}T)}$, so a rich crowd is a hot one. And if you know the packet and count the places, you can read the temperature. No thermometer has to touch the crowd.
 
