@@ -1,0 +1,11 @@
+id: cyanate
+name: cyanate
+formula: CNO
+charge: -1
+smiles: "[O-]C#N"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1, 0]
+    - [0, 0]
+    - [1, 0]

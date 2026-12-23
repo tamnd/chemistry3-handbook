@@ -11,7 +11,7 @@
     vi: mạch carbon
   forms:
     en: [carbon skeletons]
-  home: O1/01-why-carbon
+  home: O1/01-why-carbon/01-four-bonds-and-a-chain
   prerequisites: [covalent-bond]
 - id: organic-compound
   term:
@@ -19,7 +19,7 @@
     vi: hợp chất hữu cơ
   forms:
     en: [organic compounds]
-  home: O1/01-why-carbon
+  home: O1/01-why-carbon/04-organic-is-not-natural
   prerequisites: [carbon-skeleton]
 - id: functional-group
   term:
