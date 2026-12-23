@@ -58,7 +58,7 @@ Từng túi được làm gì. Người giấu làm bước 1, bước 2 rồi g
 
 :::
 
-Với các túi mô phỏng, chương trình lấy đồng xu một euro. Khối lượng trung bình và độ tản mát của chúng là của 2000 đồng xu thật [@shkedy2006].
+Với các túi mô phỏng, chương trình lấy đồng xu một euro. Khối lượng trung bình và độ phân tán của chúng là của 2000 đồng xu thật [@shkedy2006].
 
 ## Phân tích {#sec:nuc-lab-bags-analysis}
 
@@ -91,7 +91,7 @@ Bạn đạt mục tiêu khi có hai thứ: một khối lượng sai không đ�
 
 **Bạn thấy:** những túi kín và năm con số trên cân. Không túi nào nói cho bạn rằng bên trong là những vật rời nhau, đếm được từng cái.
 
-**Bên trong:** những đồng xu riêng rẽ, đồng nào cũng gần giống nhau. Khối lượng của chúng tản mát chừng nửa phần trăm.
+**Bên trong:** những đồng xu riêng rẽ, đồng nào cũng gần giống nhau. Khối lượng của chúng phân tán chừng nửa phần trăm.
 
 **Các kí hiệu:** $m_i = N_i\,u$, với một đơn vị $u$ chung cho mọi túi và một số nguyên $N_i$ cho mỗi túi. Với các giọt dầu thì đó là $Q_i = N_i\,e$.
 

@@ -1,0 +1,29 @@
+group,table,value_kcal_mol
+F,wikipedia,0.15
+Cl,wikipedia,0.43
+Br,wikipedia,0.38
+I,wikipedia,0.43
+CN,wikipedia,0.17
+OCH3,wikipedia,0.6
+OH,wikipedia,0.87
+SH,wikipedia,0.9
+NH2,wikipedia,1.6
+COOH,wikipedia,1.35
+CH3,wikipedia,1.7
+C2H5,wikipedia,1.75
+CH(CH3)2,wikipedia,3.0
+C(CH3)3,wikipedia,4.9
+F,handout,0.24
+Cl,handout,0.4
+Br,handout,0.2-0.7
+I,handout,0.4
+CN,handout,0.2
+OCH3,handout,0.7
+OH,handout,0.6 (0.9*)
+SH,handout,1.2
+NH2,handout,1.2 (1.8*)
+COOH,handout,1.2
+CH3,handout,1.8
+C2H5,handout,2.0
+CH(CH3)2,handout,2.2
+C(CH3)3,handout,> 4.5
