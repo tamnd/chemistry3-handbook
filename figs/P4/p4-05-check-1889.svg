@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure p4-05-check-1889 from figs/P4/p4-05-check-1889.py, function cards; fig:war-check-1889 -->
-<metadata id="m3-figure">{"name": "p4-05-check-1889", "source": "figs/P4/p4-05-check-1889.py", "function": "cards", "labels": ["fig:war-check-1889"], "sha256": "fb26d5b762bafd77fd4f3a95c7fffa00061b84bfcbc55f9479fab86321d3a0d3", "kind": "drawing", "alt": "Three cards with a number, each with an arrow from 25 to 35 degrees. Card 1: the pressure of a gas in a closed vessel. Card 2: the rate of the sugar reaction. Card 3: the mean speed of a molecule."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-check-1889", "source": "figs/P4/p4-05-check-1889.py", "function": "cards", "labels": ["fig:war-check-1889"], "sha256": "423efaae60ab511011a7b57f1ae56f82eabdd2d1998d48c5b5c171500c59cdad", "kind": "drawing", "alt": "Three cards with a number, each with an arrow from 25 to 35 degrees. Card 1: the pressure of a gas in a closed vessel. Card 2: the rate of the sugar reaction. Card 3: the mean speed of a molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

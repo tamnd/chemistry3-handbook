@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.74pt" height="186.22pt" viewBox="0 0 300.74 186.22">
 <!-- figure p4-05-slope-is-local from figs/P4/p4-05-slope-is-local.py, function local; fig:war-slope-is-local -->
-<metadata id="m3-figure">{"name": "p4-05-slope-is-local", "source": "figs/P4/p4-05-slope-is-local.py", "function": "local", "labels": ["fig:war-slope-is-local"], "sha256": "677a6a36754bc42403076440d3591568d738a1bf290748647905832be8e67c16", "kind": "graph", "alt": "The logarithm of the constant against 1/T from 1.5 to 4.5 per 1000 kelvin. The line bends a little and lies above both tangents. A steeper tangent touches it at 400 kelvin, left, with 73; a flatter one at 300 kelvin, right, with 65 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-slope-is-local", "source": "figs/P4/p4-05-slope-is-local.py", "function": "local", "labels": ["fig:war-slope-is-local"], "sha256": "8545504e5e59ed94ff172df315a7b45e0314dd1f6a724b71c84b138e52c713c7", "kind": "graph", "alt": "The logarithm of the constant against 1/T from 1.5 to 4.5 per 1000 kelvin. The line bends a little and lies above both tangents. A steeper tangent touches it at 400 kelvin, left, with 73; a flatter one at 300 kelvin, right, with 65 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p4-05-forecast-inside-outside from figs/P4/p4-05-forecast-inside-outside.py, function forecast; fig:war-forecast -->
-<metadata id="m3-figure">{"name": "p4-05-forecast-inside-outside", "source": "figs/P4/p4-05-forecast-inside-outside.py", "function": "forecast", "labels": ["fig:war-forecast"], "sha256": "99ba30f5de1c44baf214b6f88c535d800f24a792161a4ee1ea820fbc1edf0dd5", "kind": "graph", "alt": "The ratio of measured to fitted constant against the temperature from minus 10 to 100 degrees. The band around 1 is narrow between 25 and 65 degrees and opens to both sides. The five points scatter by some percent. At 0 degrees an open ring for the solid stands at 1.05, inside the band."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-forecast-inside-outside", "source": "figs/P4/p4-05-forecast-inside-outside.py", "function": "forecast", "labels": ["fig:war-forecast"], "sha256": "d8129f3f03cdd25c6f68be7d7584632f4071d16548df46979a334b7a2aa0115b", "kind": "graph", "alt": "The ratio of measured to fitted constant against the temperature from minus 10 to 100 degrees. The band around 1 is narrow between 25 and 65 degrees and opens to both sides. The five points scatter by some percent. At 0 degrees an open ring for the solid stands at 1.05, inside the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

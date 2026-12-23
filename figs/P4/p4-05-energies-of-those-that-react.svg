@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.36pt" height="198.07pt" viewBox="0 0 370.36 198.07">
 <!-- figure p4-05-energies-of-those-that-react from figs/P4/p4-05-energies-of-those-that-react.py, function two; fig:war-those-that-react -->
-<metadata id="m3-figure">{"name": "p4-05-energies-of-those-that-react", "source": "figs/P4/p4-05-energies-of-those-that-react.py", "function": "two", "labels": ["fig:war-those-that-react"], "sha256": "5727659e612a9214b19519dffc42fd7ddb398142847dcbd4881dcd46e6ab5fe4", "kind": "graph", "alt": "Two falling curves with the same shape on one axis of energy that is cut between 20 and 45 kilojoules per mole. All molecules begin at 0 and have their mean at 2.5. Those that react begin at 50 and have their mean at 52.5. An arrow between the two means is 50 long."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-energies-of-those-that-react", "source": "figs/P4/p4-05-energies-of-those-that-react.py", "function": "two", "labels": ["fig:war-those-that-react"], "sha256": "e9fb82c05e76c1dae3bd45f9a9e26606d023fa25d72a4dd8787019994ebab162", "kind": "graph", "alt": "Two falling curves with the same shape on one axis of energy that is cut between 20 and 45 kilojoules per mole. All molecules begin at 0 and have their mean at 2.5. Those that react begin at 50 and have their mean at 52.5. An arrow between the two means is 50 long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

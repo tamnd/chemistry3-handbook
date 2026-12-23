@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.51pt" height="190.87pt" viewBox="0 0 297.51 190.87">
 <!-- figure p4-05-line-with-a-band from figs/P4/p4-05-line-with-a-band.py, function band; fig:war-line-with-a-band -->
-<metadata id="m3-figure">{"name": "p4-05-line-with-a-band", "source": "figs/P4/p4-05-line-with-a-band.py", "function": "band", "labels": ["fig:war-line-with-a-band"], "sha256": "6c7b5e1eabd6aaeab1b523a1667a2ab52a9ee4078a383e44bb9d8787c19d97b3", "kind": "graph", "alt": "The uncertainty of the line in percent against the temperature from 0 to 100 degrees. The curve is lowest, 1.8 percent, at 44 degrees, inside the range of the five points from 25 to 65. It climbs to 6.6 percent at 0 degrees and to about 6 at 100."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-line-with-a-band", "source": "figs/P4/p4-05-line-with-a-band.py", "function": "band", "labels": ["fig:war-line-with-a-band"], "sha256": "3c18d7764e55e027a7d2ac6c0059ab5e4c3b0d87f9013e97f8fec6be6510469b", "kind": "graph", "alt": "The uncertainty of the line in percent against the temperature from 0 to 100 degrees. The curve is lowest, 1.8 percent, at 44 degrees, inside the range of the five points from 25 to 65. It climbs to 6.6 percent at 0 degrees and to about 6 at 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

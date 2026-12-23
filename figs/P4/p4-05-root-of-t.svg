@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.44pt" height="176.47pt" viewBox="0 0 296.44 176.47">
 <!-- figure p4-05-root-of-t from figs/P4/p4-05-root-of-t.py, function root_of_t; fig:war-root -->
-<metadata id="m3-figure">{"name": "p4-05-root-of-t", "source": "figs/P4/p4-05-root-of-t.py", "function": "root_of_t", "labels": ["fig:war-root"], "sha256": "2ace0b6e5122e217606165b937bbe89a3b4dbe040b162277509f91979652f328", "kind": "graph", "alt": "The difference of the two fitted curves in percent against the temperature from 25 to 65 degrees, on an axis from minus 0.1 to 0.1 percent. The curve is a flat arc that stays within 0.05 percent of zero."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-root-of-t", "source": "figs/P4/p4-05-root-of-t.py", "function": "root_of_t", "labels": ["fig:war-root"], "sha256": "0120848a42b7f08571b959725788784be28b3eed822dffb8d0399d371fe6d1c7", "kind": "graph", "alt": "The difference of the two fitted curves in percent against the temperature from 25 to 65 degrees, on an axis from minus 0.1 to 0.1 percent. The curve is a flat arc that stays within 0.05 percent of zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

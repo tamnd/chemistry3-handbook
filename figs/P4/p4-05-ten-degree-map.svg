@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.48pt" height="205.27pt" viewBox="0 0 298.48 205.27">
 <!-- figure p4-05-ten-degree-map from figs/P4/p4-05-ten-degree-map.py, function curves; fig:war-ten-degree-map -->
-<metadata id="m3-figure">{"name": "p4-05-ten-degree-map", "source": "figs/P4/p4-05-ten-degree-map.py", "function": "curves", "labels": ["fig:war-ten-degree-map"], "sha256": "af5f3e33444bdef704e3185aeba089c3f491b46d054c6d6d21b811c8f21356b8", "kind": "graph", "alt": "The factor for ten degrees more against the activation energy from 0 to 160 kilojoules per mole. Three rising curves: from 0 to 10 degrees the steepest, it reaches 2 at 45; from 25 to 35 degrees at 53; from 200 to 210 degrees the flattest, at 132. A dashed line stands at 2."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-ten-degree-map", "source": "figs/P4/p4-05-ten-degree-map.py", "function": "curves", "labels": ["fig:war-ten-degree-map"], "sha256": "33b59648899048ed47d9b688ebc49e20c23a2c1a2397d29aff9a4cc310d62c60", "kind": "graph", "alt": "The factor for ten degrees more against the activation energy from 0 to 160 kilojoules per mole. Three rising curves: from 0 to 10 degrees the steepest, it reaches 2 at 45; from 25 to 35 degrees at 53; from 200 to 210 degrees the flattest, at 132. A dashed line stands at 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.31pt" height="193.57pt" viewBox="0 0 376.31 193.57">
 <!-- figure p4-05-enzyme-that-dies from figs/P4/p4-05-enzyme-that-dies.py, function enzyme; fig:war-enzyme -->
-<metadata id="m3-figure">{"name": "p4-05-enzyme-that-dies", "source": "figs/P4/p4-05-enzyme-that-dies.py", "function": "enzyme", "labels": ["fig:war-enzyme"], "sha256": "0edc3e38edfa78d1492e678f728fcc0d2ff603b5b2f435683fca5ee5029f5566", "kind": "graph", "alt": "Left, the speed of the enzyme against the temperature: it rises to a top near 40 degrees and then falls to almost nothing at 60. Right, the logarithm of the same speed against 1/T: a straight line in the cold, a rounded top, and a steep fall at the warm end, left."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-enzyme-that-dies", "source": "figs/P4/p4-05-enzyme-that-dies.py", "function": "enzyme", "labels": ["fig:war-enzyme"], "sha256": "78285ec251e9591964d2db7526629df9807d142674d9f6bc357815a8210252ab", "kind": "graph", "alt": "Left, the speed of the enzyme against the temperature: it rises to a top near 40 degrees and then falls to almost nothing at 60. Right, the logarithm of the same speed against 1/T: a straight line in the cold, a rounded top, and a steep fall at the warm end, left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

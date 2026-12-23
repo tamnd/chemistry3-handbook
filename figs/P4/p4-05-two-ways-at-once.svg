@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.71pt" height="201.76pt" viewBox="0 0 300.71 201.76">
 <!-- figure p4-05-two-ways-at-once from figs/P4/p4-05-two-ways-at-once.py, function ways; fig:war-two-ways -->
-<metadata id="m3-figure">{"name": "p4-05-two-ways-at-once", "source": "figs/P4/p4-05-two-ways-at-once.py", "function": "ways", "labels": ["fig:war-two-ways"], "sha256": "46ca56173ca07e70e67b448421d03a3a9e94633b2b02219659c6020de8810a4e", "kind": "graph", "alt": "The logarithm of the constant against 1/T from 2.4 to 3.4 per 1000 kelvin. Two thin straight lines cross in the middle. The thick line of their sum follows the flat one in the cold, right, and the steep one in the warm, left."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-two-ways-at-once", "source": "figs/P4/p4-05-two-ways-at-once.py", "function": "ways", "labels": ["fig:war-two-ways"], "sha256": "a4a83801ee85c92c7f3d7cb113d5f4aa54343fbd76958f74361a9cbe0e959459", "kind": "graph", "alt": "The logarithm of the constant against 1/T from 2.4 to 3.4 per 1000 kelvin. Two thin straight lines cross in the middle. The thick line of their sum follows the flat one in the cold, right, and the steep one in the warm, left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

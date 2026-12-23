@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.68pt" height="188.18pt" viewBox="0 0 300.68 188.18">
 <!-- figure p4-05-tunnel-hint from figs/P4/p4-05-tunnel-hint.py, function tunnel; fig:war-tunnel -->
-<metadata id="m3-figure">{"name": "p4-05-tunnel-hint", "source": "figs/P4/p4-05-tunnel-hint.py", "function": "tunnel", "labels": ["fig:war-tunnel"], "sha256": "cae7f3ab1839656ea6855f7e44ce00b907fa3381ea483e9020ed48e3e56c2fef", "kind": "graph", "alt": "The logarithm of an invented constant against 1/T from 2 to 14 per 1000 kelvin. In the warm, left, it follows a steep dashed straight line. In the cold it leaves this line and runs flat."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-tunnel-hint", "source": "figs/P4/p4-05-tunnel-hint.py", "function": "tunnel", "labels": ["fig:war-tunnel"], "sha256": "5f08946d0bbe0d1da3d8bf060b63bcc8643afa3ffea84907032075816e2440af", "kind": "graph", "alt": "The logarithm of an invented constant against 1/T from 2 to 14 per 1000 kelvin. In the warm, left, it follows a steep dashed straight line. In the cold it leaves this line and runs flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297pt" height="183.67pt" viewBox="0 0 297 183.67">
 <!-- figure p4-05-too-steep-for-speed from figs/P4/p4-05-too-steep-for-speed.py, function steep; fig:war-too-steep -->
-<metadata id="m3-figure">{"name": "p4-05-too-steep-for-speed", "source": "figs/P4/p4-05-too-steep-for-speed.py", "function": "steep", "labels": ["fig:war-too-steep"], "sha256": "dd713b048d3110a534ef19a42295f4398351b44b42d8eae260087d0ff1865003", "kind": "graph", "alt": "The constant of the sugar reaction against the temperature. The measured points climb from 9.67 at 25 degrees to 491 at 55 degrees. A dashed line for the speed of the molecules stays at the bottom, near 10."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-too-steep-for-speed", "source": "figs/P4/p4-05-too-steep-for-speed.py", "function": "steep", "labels": ["fig:war-too-steep"], "sha256": "c6ad736e84b18086287fdd05050e3cb6d3868305f8ed556b2c30afff7d8866a1", "kind": "graph", "alt": "The constant of the sugar reaction against the temperature. The measured points climb from 9.67 at 25 degrees to 491 at 55 degrees. A dashed line for the speed of the molecules stays at the bottom, near 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

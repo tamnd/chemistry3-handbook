@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p4-05-lever-in-your-hand from figs/P4/p4-05-lever-in-your-hand.py, function hand; fig:war-lever -->
-<metadata id="m3-figure">{"name": "p4-05-lever-in-your-hand", "source": "figs/P4/p4-05-lever-in-your-hand.py", "function": "hand", "labels": ["fig:war-lever"], "sha256": "40ec60516b63ae078f1814bed7ce32f375de542dd44123f194833f8cdbf6ba8d", "kind": "graph", "alt": "Left, the five points at the right end of a long axis, with the fitted line and a steeper one through their middle; at the left edge the steeper one lies higher. Right, two statements: at the points 8 percent, at the edge a factor of 3.1."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-lever-in-your-hand", "source": "figs/P4/p4-05-lever-in-your-hand.py", "function": "hand", "labels": ["fig:war-lever"], "sha256": "2863b2e1716cb997a1cf7ff39ef0499012ea9a9a343da6fcee1003b47a31142d", "kind": "graph", "alt": "Left, the five points at the right end of a long axis, with the fitted line and a steeper one through their middle; at the left edge the steeper one lies higher. Right, two statements: at the points 8 percent, at the edge a factor of 3.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

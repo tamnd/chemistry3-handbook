@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.51pt" height="190.87pt" viewBox="0 0 297.51 190.87">
 <!-- figure p4-05-below-zero from figs/P4/p4-05-below-zero.py, function below; fig:war-below-zero -->
-<metadata id="m3-figure">{"name": "p4-05-below-zero", "source": "figs/P4/p4-05-below-zero.py", "function": "below", "labels": ["fig:war-below-zero"], "sha256": "5c9b3a06a468f1b40d31a395affe0bd8f240564378cfe224215f7105f0ccd559", "kind": "graph", "alt": "The constant against the temperature from 270 to 600 kelvin. It falls from 23.5 to 8.0, in units of 10 to the minus 39 centimetres to the sixth per second."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-below-zero", "source": "figs/P4/p4-05-below-zero.py", "function": "below", "labels": ["fig:war-below-zero"], "sha256": "117644d47b5a2cab38413b4ccf75db63fc0cf918d3f88175a597908d4c9a751e", "kind": "graph", "alt": "The constant against the temperature from 270 to 600 kelvin. It falls from 23.5 to 8.0, in units of 10 to the minus 39 centimetres to the sixth per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

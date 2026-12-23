@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-05-three-views-warm from figs/P4/p4-05-three-views-warm.py, function three_views; fig:war-three-views -->
-<metadata id="m3-figure">{"name": "p4-05-three-views-warm", "source": "figs/P4/p4-05-three-views-warm.py", "function": "three_views", "labels": ["fig:war-three-views"], "sha256": "b21cdf06af62f46263fd8f5c0d48cd4c3c9cb82cb33f33af7d33830e20e3783f", "kind": "three-views", "alt": "Three pictures side by side, warm above and cold below. What you see: a bright stick and a dull one. What the particles do: eighteen molecules in each box, five with much energy in the warm one and one in the cold one. What the symbols say: 1000 over T is 3.19 for 40 degrees and 3.66 for 0 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-three-views-warm", "source": "figs/P4/p4-05-three-views-warm.py", "function": "three_views", "labels": ["fig:war-three-views"], "sha256": "07044de0dcd6ae7db06616a76cb20fda7df13989a1cf5e4ed502bbcf8793ec39", "kind": "three-views", "alt": "Three pictures side by side, warm above and cold below. What you see: a bright stick and a dull one. What the particles do: eighteen molecules in each box, five with much energy in the warm one and one in the cold one. What the symbols say: 1000 over T is 3.19 for 40 degrees and 3.66 for 0 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

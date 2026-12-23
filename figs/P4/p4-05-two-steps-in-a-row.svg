@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.71pt" height="201.76pt" viewBox="0 0 300.71 201.76">
 <!-- figure p4-05-two-steps-in-a-row from figs/P4/p4-05-two-steps-in-a-row.py, function steps; fig:war-two-steps -->
-<metadata id="m3-figure">{"name": "p4-05-two-steps-in-a-row", "source": "figs/P4/p4-05-two-steps-in-a-row.py", "function": "steps", "labels": ["fig:war-two-steps"], "sha256": "006a6a6bc93bac12b775c219b415afd09a5cdab97d895a159cc9883d9e542aa6", "kind": "graph", "alt": "The logarithm of the constant against 1/T from 2.5 to 3.6 per 1000 kelvin. Two thin straight lines cross. The thick measured line runs below both: along the steep one in the cold, right, and along the flat one in the warm, left."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-two-steps-in-a-row", "source": "figs/P4/p4-05-two-steps-in-a-row.py", "function": "steps", "labels": ["fig:war-two-steps"], "sha256": "19deca620a2e2f42bad6831f8b1c9a643142c8347528af98150f0b6a90ea6a3a", "kind": "graph", "alt": "The logarithm of the constant against 1/T from 2.5 to 3.6 per 1000 kelvin. Two thin straight lines cross. The thick measured line runs below both: along the steep one in the cold, right, and along the flat one in the warm, left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.48pt" height="205.27pt" viewBox="0 0 298.48 205.27">
 <!-- figure p4-05-error-lower-barrier from figs/P4/p4-05-error-lower-barrier.py, function same; fig:war-error-lower-barrier -->
-<metadata id="m3-figure">{"name": "p4-05-error-lower-barrier", "source": "figs/P4/p4-05-error-lower-barrier.py", "function": "same", "labels": ["fig:war-error-lower-barrier"], "sha256": "cde39f8718bd6b7d65074a6f2174a0ac51c3f207fa6579cdb2f61e68c73089de", "kind": "energy-profile", "alt": "One curve of energy along the path, from the start over a hill to the end. A thick blue curve and a thin red one lie on top of each other: 25 and 35 degrees. Two cards above the hill: 5.2 and 10 in ten billion have enough energy."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-error-lower-barrier", "source": "figs/P4/p4-05-error-lower-barrier.py", "function": "same", "labels": ["fig:war-error-lower-barrier"], "sha256": "ec88ac1f2068790187014141abe94fb2601f9a803218368bfce2c35cb37613a7", "kind": "energy-profile", "alt": "One curve of energy along the path, from the start over a hill to the end. A thick blue curve and a thin red one lie on top of each other: 25 and 35 degrees. Two cards above the hill: 5.2 and 10 in ten billion have enough energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

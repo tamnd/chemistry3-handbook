@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.77pt" height="213.1pt" viewBox="0 0 300.77 213.1">
 <!-- figure p4-05-lab-lines-example from figs/P4/p4-05-lab-lines-example.py, function lab; fig:war-lab-lines -->
-<metadata id="m3-figure">{"name": "p4-05-lab-lines-example", "source": "figs/P4/p4-05-lab-lines-example.py", "function": "lab", "labels": ["fig:war-lab-lines"], "sha256": "0676a11bcfe8ef0a6a98503ec68d05328446df511b331161db7bb7ecba4b4f04", "kind": "graph", "alt": "The logarithm of one over the time against 1/T, with ten open rings in five pairs. A line with a thin band runs through them. A steeper dashed line through the same middle misses the pairs at both ends."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-lab-lines-example", "source": "figs/P4/p4-05-lab-lines-example.py", "function": "lab", "labels": ["fig:war-lab-lines"], "sha256": "efbf1dc3c0fc5e760529a09fef6ee1887f9af5556546470c9228e300c956f55a", "kind": "graph", "alt": "The logarithm of one over the time against 1/T, with ten open rings in five pairs. A line with a thin band runs through them. A steeper dashed line through the same middle misses the pairs at both ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

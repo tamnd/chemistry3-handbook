@@ -65,7 +65,7 @@ Now use it. Each of these is a guess with a barrier that somebody must supply, s
 Three steps on the scale of temperature. The bars are the factors for a barrier of 50 and of 100 kJ/mol. For the same barrier the warm end of the scale is the lazy one.
 :::
 
-You may ask why a refrigerator is worth its price, if it only wins a factor of four to eighteen. Turn it around. A food that keeps for one day outside keeps for four to eighteen days inside.
+You may ask why a refrigerator is worth its price, if it only wins a factor of four to eighteen. Turn it around. A single reaction that needs one day outside needs four to eighteen days inside. This is no rule for food. How long a food keeps in the refrigerator stands on its package, and @sec:war-living shows why no single slope can tell you.
 
 ::: check chk:ten-degrees
 1. A reaction gets 3 times as fast from 25 to 35 °C. Is its barrier larger or smaller than 53 kJ/mol? Then compute it.
