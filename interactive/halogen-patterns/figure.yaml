@@ -1,5 +1,5 @@
 # A2, chapter 3. The pattern of an ion with up to four chlorine and up to four bromine atoms. The bars stand two units apart.
-# Shares of the heavy isotopes from the NIST table (data/A2/halogen-shares). The still picture is figs/A2/a2-03-pattern-builder.py.
+# Shares of the heavy isotopes from the NIST table (data/A2/isotope-patterns). The still picture is figs/A2/a2-03-pattern-builder.py.
 inputs:
   - key: cl
     label: {en: "Chlorine atoms", vi: "Số nguyên tử chlorine"}

@@ -1,5 +1,5 @@
 # A2, chapter 3. The pattern of a molecule with 1 to 120 carbon atoms. Only the two stable isotopes of carbon count here.
-# Share of carbon-13 from the NIST table (data/A2/halogen-shares). The still picture is figs/A2/a2-03-carbon-slider.py.
+# Share of carbon-13 from the NIST table (data/A2/isotope-patterns). The still picture is figs/A2/a2-03-carbon-slider.py.
 inputs:
   - key: atoms
     label: {en: "Carbon atoms", vi: "Số nguyên tử carbon"}

@@ -1,6 +1,6 @@
 # Citation
 
-The shares and the masses of the stable isotopes of H, C, N, O, F, S, Cl, Br and I, and the patterns that chlorine and bromine make. A2, Chapter 3, uses them. The reference of the book is `nistisotopes2015`: J. S. Coursey, D. J. Schwab, J. J. Tsai and R. A. Dragoset, "Atomic Weights and Isotopic Compositions with Relative Atomic Masses", National Institute of Standards and Technology, read on 23 December 2026.
+The shares and the masses of the stable isotopes of H, C, N, O, F, S, Cl, Br and I, and the patterns that chlorine and bromine make. A2, Chapter 3, uses them. The reference of the book is `nistisotopes2015`: J. S. Coursey, D. J. Schwab, J. J. Tsai and R. A. Dragoset, "Atomic Weights and Isotopic Compositions with Relative Atomic Masses", National Institute of Standards and Technology, <https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=&ascii=ascii2&isotype=some>, read on 23 December 2026.
 
 ## Files
 
@@ -8,6 +8,10 @@ The shares and the masses of the stable isotopes of H, C, N, O, F, S, Cl, Br and
 | --- | --- |
 | `extract/isotopes.csv` | 19 isotopes: the mass in u, rounded to six decimals, the share of the atoms from 0 to 1, and the uncertainty of the share as the page prints it in brackets |
 | `extract/patterns.csv` | computed by `fetch.py`: for up to four chlorine and four bromine atoms, and not more than six together, the share of the ions at 0, 2, 4 and more units above the lightest one, and the height in percent of the tallest peak |
+
+## The checksums
+
+`SHA256SUMS` has the checksum of the page of NIST as we saved it on 23 December 2026 (`nist.html`), so that we can see which text we read. The page can change, and the copy is not in this folder.
 
 ## Uncertainty
 
