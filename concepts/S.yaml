@@ -484,7 +484,7 @@
     vi: chất dư
   forms:
     en: [reagents in excess]
-  home: S15/07-who-runs-out-first
+  home: S15/07-the-first-to-run-out/01-bread-and-cheese
   prerequisites: [limiting-reagent]
 - id: theoretical-yield
   term:
@@ -492,7 +492,7 @@
     vi: khối lượng sản phẩm theo lí thuyết
   forms:
     en: [theoretical yields]
-  home: S15/08-never-all-of-it
+  home: S15/08-never-all-of-it/01-promised-and-made
   prerequisites: [limiting-reagent]
 - id: parts-per-million
   term:

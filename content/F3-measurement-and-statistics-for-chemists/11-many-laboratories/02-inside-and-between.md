@@ -47,10 +47,10 @@ We take the nine laboratories with three results each. L152 reported only one re
 *The means.* Their standard deviation is $s_\mathrm{means} = 27.9$ mg/kg, and its square is 776.
 
 *Between.* With @eq:man-between
-$$ s_\mathrm{L} = \sqrt{776 - \frac{41.5}{3}} = \sqrt{762} = 27.6\ \text{mg/kg}. $$
+$$ s_\mathrm{L} = \sqrt{776 - \frac{\qty{41.5}{}}{3}} = \sqrt{762} = \qty{27.6}{mg/kg}. $$
 
 *Both.* With @eq:man-both
-$$ s_\mathrm{R} = \sqrt{762 + 41.5} = 28.4\ \text{mg/kg}. $$
+$$ s_\mathrm{R} = \sqrt{762 + \qty{41.5}{}} = \qty{28.4}{mg/kg}. $$
 
 Does it make sense? The long arrow is four times as long as the short one, as in the picture. Now look at the squares. Of 803 in $s_\mathrm{R}^2$, 762 come from the laboratories. That is 95 percent.
 :::

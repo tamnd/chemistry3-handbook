@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a1-06-why-more-dissolves from figs/A1/a1-06-why-more-dissolves.py, function more; fig:act-why-more -->
-<metadata id="m3-figure">{"name": "a1-06-why-more-dissolves", "source": "figs/A1/a1-06-why-more-dissolves.py", "function": "more", "labels": ["fig:act-why-more"], "sha256": "0549c43c5e4d7bd592d28410c04c3269c2c1a2613877719ce3ac087101837db4", "kind": "particles", "alt": "Two vessels with the same crystal at the bottom. In pure water four dissolved ions stand above it, with four arrows out and four arrows back. In salt water eight ions of the solid stand in a crowd of pale ions of the salt."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-why-more-dissolves", "source": "figs/A1/a1-06-why-more-dissolves.py", "function": "more", "labels": ["fig:act-why-more"], "sha256": "961518bb4b32421f793f64b2f6565c4aa278c5e0a6feae3751a0c1fc612a38e2", "kind": "particles", "alt": "Two vessels with the same crystal at the bottom. In pure water four dissolved ions stand above it, with four arrows out and four arrows back. In salt water eight ions of the solid stand in a crowd of pale ions of the salt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

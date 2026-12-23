@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-05-problem-four-crowds from figs/A1/a1-05-problem-four-crowds.py, function crowds; fig:abt-crowds -->
-<metadata id="m3-figure">{"name": "a1-05-problem-four-crowds", "source": "figs/A1/a1-05-problem-four-crowds.py", "function": "crowds", "labels": ["fig:abt-crowds"], "sha256": "dc78ee128632ad738843e07b012f30041f7511cb1d0901f29f3c2f08fe4a4023", "kind": "particles", "alt": "Four boxes with ten circles each. In A five are full and five open. In B all are open, with two dark dots. In C all are full. In D all are open and there are no dots."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-problem-four-crowds", "source": "figs/A1/a1-05-problem-four-crowds.py", "function": "crowds", "labels": ["fig:abt-crowds"], "sha256": "720697fa85f9953b135edaa703bbf1d8b6b04236ee57553b5266301804c41e23", "kind": "particles", "alt": "Four boxes with ten circles each. In A five are full and five open. In B all are open, with two dark dots. In C all are full. In D all are open and there are no dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

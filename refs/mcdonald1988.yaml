@@ -1,0 +1,15 @@
+key: mcdonald1988
+type: article
+authors: [Robert S. McDonald, Paul A. Wilks]
+title: "JCAMP-DX: A Standard Form for Exchange of Infrared Spectra in Computer Readable Form"
+journal: Applied Spectroscopy
+volume: 42
+number: 1
+pages: "151-162"
+year: 1988
+doi: 10.1366/0003702884428734
+accessed: 2026-12-23
+open: false
+note: "The standard JCAMP-DX. We read parts of it in the copy that the committee JCAMP puts on its site: the labels, the table of the signs for packed lines, and the test example with 53 values, which the book quotes."
+uses:
+  F5/03: "The signs of a packed line, the check value at the end of a line, and the test example with 53 values."

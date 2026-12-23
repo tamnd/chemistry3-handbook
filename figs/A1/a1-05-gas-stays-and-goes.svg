@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a1-05-gas-stays-and-goes from figs/A1/a1-05-gas-stays-and-goes.py, function gas; fig:abt-gas -->
-<metadata id="m3-figure">{"name": "a1-05-gas-stays-and-goes", "source": "figs/A1/a1-05-gas-stays-and-goes.py", "function": "gas", "labels": ["fig:abt-gas"], "sha256": "8a9588e1fbfd8eb2dfb510f8f84fab10700f5555592445114efa3256154d7acf", "kind": "particles", "alt": "Two open flasks. In the left one four molecules of carbon dioxide are in the liquid, and an arrow goes from the hydroxide ion to one of them. In the right one the carbon dioxide leaves through the neck, and the arrow goes from the hydroxide ion to the last molecule of ethanoic acid."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-gas-stays-and-goes", "source": "figs/A1/a1-05-gas-stays-and-goes.py", "function": "gas", "labels": ["fig:abt-gas"], "sha256": "bd79a534ccd1e2cc0a3ac64c62df212e48272236c5ec451d181e654e84963abb", "kind": "particles", "alt": "Two open flasks. In the left one four molecules of carbon dioxide are in the liquid, and an arrow goes from the hydroxide ion to one of them. In the right one the carbon dioxide leaves through the neck, and the arrow goes from the hydroxide ion to the last molecule of ethanoic acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -34,7 +34,7 @@ say:
     vi: "Lệch không quá 6 °C so với giá trị đo được, là vòng tròn rỗng. Con số này do cả gia đình mách cho bạn."
   nobody:
     en: "A good forecast for francium, from 18 to 29 °C. Nobody can test it: there is never enough francium to melt."
-    vi: "Một dự đoán hợp lý cho francium, từ 18 đến 29 °C. Chưa ai kiểm tra được: không bao giờ có đủ francium để làm nóng chảy."
+    vi: "Một dự đoán hợp lí cho francium, từ 18 đến 29 °C. Chưa ai kiểm tra được: không bao giờ có đủ francium để làm nóng chảy."
   odd:
     en: "This would break the row of the steps. For francium expect a step from 0 to 11 °C."
     vi: "Giá trị này phá vỡ dãy các bước. Với francium, hãy chờ đợi một bước từ 0 đến 11 °C."

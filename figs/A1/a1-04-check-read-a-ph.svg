@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a1-04-check-read-a-ph from figs/A1/a1-04-check-read-a-ph.py, function lines; fig:spc-check-read-a-ph -->
-<metadata id="m3-figure">{"name": "a1-04-check-read-a-ph", "source": "figs/A1/a1-04-check-read-a-ph.py", "function": "lines", "labels": ["fig:spc-check-read-a-ph"], "sha256": "5c971b89e31df200c81dfe4ade4136f18dcec8cdd6949141abac5f938ca92d75", "kind": "graph", "alt": "The logarithm of the concentration from -8 to 0 against the pH from 0 to 14, with a line for each unit. HA is level at -2 and falls after a corner at pH 7.5. The ion rises to the same corner and is level after it. The falling line of H3O+ and the rising line of OH- cross at pH 7."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-check-read-a-ph", "source": "figs/A1/a1-04-check-read-a-ph.py", "function": "lines", "labels": ["fig:spc-check-read-a-ph"], "sha256": "3bef845ed3cc4e72dbb4727bc1a393d4043723b4b141f3f673fa3f2d8bf15a3a", "kind": "graph", "alt": "The logarithm of the concentration from -8 to 0 against the pH from 0 to 14, with a line for each unit. HA is level at -2 and falls after a corner at pH 7.5. The ion rises to the same corner and is level after it. The falling line of H3O+ and the rising line of OH- cross at pH 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

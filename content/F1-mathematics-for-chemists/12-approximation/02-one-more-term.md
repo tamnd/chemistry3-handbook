@@ -3,7 +3,7 @@ title: One more term
 ---
 
 The line $1 - kt$ was too low, by a little less than $(kt)^2/2$. So add $(kt)^2/2$. For the polonium after 100 days, with $kt = 0.5009$, the line said 0.4991. The new value is
-$$ 1 - 0.5009 + \frac{0.5009^2}{2} = 0.6245, $$
+$$ 1 - \qty{0.5009}{} + \frac{\qty{0.5009}{}^2}{2} = \qty{0.6245}{}, $$
 and the true one is 0.6060. The line missed by 0.107. The new value misses by 0.019, and now it is too *high*. We have put back a little too much.
 
 You can guess what comes next. If the line needed a repair with the square of $kt$, perhaps the repair needs a repair with the cube. @fig:apx-terms shows how this goes on.
@@ -68,7 +68,7 @@ For a chemist this is worth more than the series itself. You need two sums that 
 
 ::: example ex:apx-series ($\mathrm{e}^{-1}$ by hand)
 After one mean life the share $\mathrm{e}^{-1}$ is left. The terms are $1$, $1$, $\tfrac{1}{2}$, $\tfrac{1}{6}$, $\tfrac{1}{24}$, $\tfrac{1}{120}$ with alternating signs. Add them one by one:
-$$ 1, \quad 0, \quad 0.5, \quad 0.3333, \quad 0.3750, \quad 0.3667. $$
+$$ 1, \quad 0, \quad \qty{0.5}{}, \quad \qty{0.3333}{}, \quad \qty{0.3750}{}, \quad \qty{0.3667}{}. $$
 @fig:apx-zigzag shows them. The true value is between the last two, so it is 0.37 with two good digits. The calculator says 0.3679.
 
 *Half the time.* For $\mathrm{e}^{-0.5}$ the terms are $1$, $0.5$, $0.125$, $0.0208$, $0.0026$, and the sums are 1, 0.5, 0.625, 0.6042, 0.6068. The true value is 0.6065. After five terms you have three good digits, because half the step makes the fifth power of it 32 times smaller.

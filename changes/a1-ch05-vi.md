@@ -1,0 +1,3 @@
+- Added: A1 Chapter 5, "Acid-Base Titration", in Vietnamese, with its 47 figures.
+- Changed: A1 Chapter 5, displayed equations write their decimals with `\qty`. The values are the same.
+- Changed: the Vietnamese words of the four moving figures of A1 Chapter 5 are the words of the chapter.
