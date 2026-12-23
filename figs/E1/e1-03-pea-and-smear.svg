@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.12pt" height="111.67pt" viewBox="0 0 358.12 111.67">
 <!-- figure e1-03-pea-and-smear from figs/E1/e1-03-pea-and-smear.py, function pea; fig:tee-pea -->
-<metadata id="m3-figure">{"name": "e1-03-pea-and-smear", "source": "figs/E1/e1-03-pea-and-smear.py", "function": "pea", "labels": ["fig:tee-pea"], "sha256": "6f9f3546391ab685b8f2ea3f9a6f910ceb1cc881d2eeb46e5bc5d1bff8bf77a5", "kind": "drawing", "alt": "Two heads of brushes from the side. On the left lies a thin smear of paste, 6 millimetres long and 3 millimetres high. On the right lies a ball, 7 millimetres across. A bar shows one centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-pea-and-smear", "source": "figs/E1/e1-03-pea-and-smear.py", "function": "pea", "labels": ["fig:tee-pea"], "sha256": "49cae2f34b88007f5fa6c81e51163da191f5394033ca2b3b39721a0ca53f25d3", "kind": "drawing", "alt": "Two heads of brushes from the side. On the left lies a thin smear of paste, 6 millimetres long and 3 millimetres high. On the right lies a ball, 7 millimetres across. A bar shows one centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

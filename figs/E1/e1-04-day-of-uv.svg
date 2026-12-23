@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-04-day-of-uv from figs/E1/e1-04-day-of-uv.py, function day; fig:sun-day -->
-<metadata id="m3-figure">{"name": "e1-04-day-of-uv", "source": "figs/E1/e1-04-day-of-uv.py", "function": "day", "labels": ["fig:sun-day"], "sha256": "3e4cf0ac9c3408bb9ec465feb58b516cbd9d52ca164e39f4a0d10a178c107ea7", "kind": "graph", "alt": "The UV index against the hour of a clear day in June. It is below 1 at six, 3.7 at eight, 10.5 at noon and falls the same way in the afternoon. The four hours round noon are marked, and they have 55 percent of the whole day. A dashed line stands at an index of 3."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-day-of-uv", "source": "figs/E1/e1-04-day-of-uv.py", "function": "day", "labels": ["fig:sun-day"], "sha256": "c4e24b353a49b5527e4f894e7e4a69c93ced87322d22059fd03097f79200d2fd", "kind": "graph", "alt": "The UV index against the hour of a clear day in June. It is below 1 at six, 3.7 at eight, 10.5 at noon and falls the same way in the afternoon. The four hours round noon are marked, and they have 55 percent of the whole day. A dashed line stands at an index of 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

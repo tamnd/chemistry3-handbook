@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure o1-10-cloud-above-below from figs/O1/o1-10-cloud-above-below.py, function cloud; fig:alk-cloud -->
-<metadata id="m3-figure">{"name": "o1-10-cloud-above-below", "source": "figs/O1/o1-10-cloud-above-below.py", "function": "cloud", "labels": ["fig:alk-cloud"], "sha256": "a9b317bd8e325c9156cfbbad8e8ede1a122ccd53bba2de83f9d5884054b3a3f2", "kind": "orbital", "alt": "Left: a molecule of ethene that lies flat in a grey sheet, seen from the side. One long red cloud lies above the two carbon atoms and one below them. Right: the same molecule seen along the bond between the carbon atoms: one red drop above the sheet and one below it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-cloud-above-below", "source": "figs/O1/o1-10-cloud-above-below.py", "function": "cloud", "labels": ["fig:alk-cloud"], "sha256": "c9d71290adfcdc60354b990dc929afe96452ddae9c35a9e3927eafe63968323e", "kind": "orbital", "alt": "Left: a molecule of ethene that lies flat in a grey sheet, seen from the side. One long red cloud lies above the two carbon atoms and one below them. Right: the same molecule seen along the bond between the carbon atoms: one red drop above the sheet and one below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

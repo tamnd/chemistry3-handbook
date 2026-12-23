@@ -1,0 +1,48 @@
+# P3, chapter 10. The 16 rows of Zawidzki (1900), Table 39, chloroform and acetone at 35.17 °C: from a pressure to an activity and
+# a coefficient. Row 4 has 0.2680 in place of the printed 0.2630 (see data/P3/zawidzki-1900/CITATION.md).
+# The still picture is figs/P3/p3-10-activity-from-vapour.py.
+inputs:
+  - key: row
+    label: {en: "Row of the paper", vi: "Hàng trong bài báo"}
+    min: 1
+    max: 16
+    step: 1
+    start: 9
+readout:
+  - key: x
+    label: {en: "Mole fraction of chloroform", vi: "Phần mol của chloroform"}
+    digits: 4
+  - key: p
+    label: {en: "1: measured pressure of chloroform", vi: "1: áp suất đo được của chloroform"}
+    unit: mmHg
+    digits: 1
+  - key: line
+    label: {en: "2: Raoult's line", vi: "2: đường Raoult"}
+    unit: mmHg
+    digits: 1
+  - key: a
+    label: {en: "Activity, 1 over 3", vi: "Hoạt độ, 1 chia 3"}
+    digits: 3
+  - key: g
+    label: {en: "Coefficient, 1 over 2", vi: "Hệ số hoạt độ, 1 chia 2"}
+    digits: 2
+say:
+  rare:
+    en: "Chloroform is rare, and its neighbours are acetone. The dot stands far below Raoult's line, at little more than half its height."
+    vi: "Chloroform chỉ có ít, và láng giềng của nó là acetone. Chấm nằm thấp hơn nhiều so với đường Raoult, chỉ cao hơn một nửa chiều cao của đường này một chút."
+  middle:
+    en: "Both liquids are there in plenty. The activity is smaller than the mole fraction, and the coefficient is below 1."
+    vi: "Cả hai chất lỏng đều có nhiều. Hoạt độ nhỏ hơn phần mol, và hệ số hoạt độ nhỏ hơn 1."
+  crowd:
+    en: "Most neighbours are chloroform too. The dot comes close to Raoult's line, and the coefficient comes close to 1."
+    vi: "Phần lớn láng giềng cũng là chloroform. Chấm tiến gần đường Raoult, và hệ số hoạt độ tiến gần 1."
+# By hand for row 9: 111.6/293.1 = 0.381, and 293.1 times 0.4934 is 144.6, so the coefficient is 0.77.
+checks:
+  - in: {row: 1}
+    out: {x: 0.0595, p: 9.3, line: 17.43945, a: 0.03172978505629478, g: 0.5332736984251224, say: rare}
+  - in: {row: 4}
+    out: {x: 0.268, p: 50.4, line: 78.55080000000001, a: 0.1719549641760491, g: 0.6416230006568996, say: middle}
+  - in: {row: 9}
+    out: {x: 0.4934, p: 111.6, line: 144.61554, a: 0.3807574206755373, g: 0.7717012984911579, say: middle}
+  - in: {row: 15}
+    out: {x: 0.8022, p: 224.3, line: 235.12482000000003, a: 0.7652678266803139, g: 0.9539613895291871, say: crowd}

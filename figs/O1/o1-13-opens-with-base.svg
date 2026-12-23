@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-13-opens-with-base from figs/O1/o1-13-opens-with-base.py, function opens_with_base; fig:oxy-opens-base -->
-<metadata id="m3-figure">{"name": "o1-13-opens-with-base", "source": "figs/O1/o1-13-opens-with-base.py", "function": "opens_with_base", "labels": ["fig:oxy-opens-base"], "sha256": "f7cffd230cb0a1a553a3febc267b358d637554a9ced3a9f17186d57bdfede234", "kind": "mechanism", "alt": "Three states. 1: a lone pair of a methoxide ion goes to the CH2 of 2,2-dimethyloxirane, and the pair of the bond between this carbon atom and oxygen goes to oxygen. 2: the alkoxide takes a proton from methanol. 3: 1-methoxy-2-methylpropan-2-ol and a new methoxide ion."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-opens-with-base", "source": "figs/O1/o1-13-opens-with-base.py", "function": "opens_with_base", "labels": ["fig:oxy-opens-base"], "sha256": "864a7bcf95a48b1523f67d7d2a76534b4ec0ebea0d353c432c0fab1d2fae3ddd", "kind": "mechanism", "alt": "Three states. 1: a lone pair of a methoxide ion goes to the CH2 of 2,2-dimethyloxirane, and the pair of the bond between this carbon atom and oxygen goes to oxygen. 2: the alkoxide takes a proton from methanol. 3: 1-methoxy-2-methylpropan-2-ol and a new methoxide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

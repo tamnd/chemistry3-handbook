@@ -1,0 +1,13 @@
+key: nsrds1968
+type: report
+authors: [George T. Furukawa, William G. Saba, Martin L. Reilly]
+title: "Critical Analysis of the Heat-Capacity Data of the Literature and Evaluation of Thermodynamic Properties of Copper, Silver, and Gold from 0 to 300 K"
+publisher: National Bureau of Standards
+number: NSRDS-NBS 18
+year: 1968
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds18.pdf
+accessed: 2026-12-23
+open: true
+note: "Tables of the heat capacity, the enthalpy and the entropy of three metals from 1 K up, made from all measurements before 1968. A work of the US government."
+uses:
+  P3/05: "The heat capacity of copper at 1 K, 2 K and a few more temperatures up to 6 K."

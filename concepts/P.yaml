@@ -921,7 +921,7 @@
     vi: định luật thứ ba của nhiệt động lực học
   forms:
     en: [third law]
-  home: P3/05-down-to-zero
+  home: P3/05-down-to-zero/02-near-zero
   prerequisites: [entropy, reversible-process]
 - id: standard-entropy
   term:
@@ -929,7 +929,7 @@
     vi: entropy chuẩn
   forms:
     en: [standard entropies]
-  home: P3/05-down-to-zero
+  home: P3/05-down-to-zero/05-the-table-of-entropies
   prerequisites: [third-law-of-thermodynamics, heat-capacity]
 - id: residual-entropy
   term:
@@ -937,7 +937,7 @@
     vi: entropy dư
   forms:
     en: [residual entropies]
-  home: P3/05-down-to-zero
+  home: P3/05-down-to-zero/04-a-rest-that-stays
   prerequisites: [standard-entropy]
 - id: helmholtz-energy
   term:
@@ -1126,14 +1126,14 @@
     vi: giản đồ Ellingham
   forms:
     en: [Ellingham diagrams, diagram of Ellingham]
-  home: P3/14-one-reaction-pulls-another
+  home: P3/14-one-reaction-pulls-another/02-a-map-of-oxides
   prerequisites: [gibbs-energy, chemical-equilibrium]
 - id: coupled-reactions
   term:
     en: coupled reactions
   forms:
     en: [coupled reaction]
-  home: P3/14-one-reaction-pulls-another
+  home: P3/14-one-reaction-pulls-another/01-add-two-reactions
   prerequisites: [equilibrium-constant]
 
 # P4 Chemical Kinetics
@@ -1143,7 +1143,7 @@
     vi: định luật tốc độ dạng tích phân
   forms:
     en: [integrated rate laws]
-  home: P4/02-the-shape-of-a-fading-line
+  home: P4/02-the-shape-of-a-fading-line/02-one-law-for-every-order
   prerequisites: [order-of-reaction]
 - id: steady-state-approximation
   term:
@@ -1171,7 +1171,7 @@
   term:
     en: isolation method
     vi: phương pháp cô lập
-  home: P4/02-the-shape-of-a-fading-line
+  home: P4/02-the-shape-of-a-fading-line/03-one-partner-in-excess
   prerequisites: [order-of-reaction]
 - id: molecularity
   term:

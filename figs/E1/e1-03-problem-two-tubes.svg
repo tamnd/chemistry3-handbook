@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure e1-03-problem-two-tubes from figs/E1/e1-03-problem-two-tubes.py, function tubes; fig:tee-exr-tubes -->
-<metadata id="m3-figure">{"name": "e1-03-problem-two-tubes", "source": "figs/E1/e1-03-problem-two-tubes.py", "function": "tubes", "labels": ["fig:tee-exr-tubes"], "sha256": "082621aa78705f9a1b5408925927a7c126fbb1850b74998363278ef6e9e07457", "kind": "drawing", "alt": "Two tubes. Tube A says: Contains Sodium Fluoride 0.24 percent. Tube B says: Contains Sodium Monofluorophosphate 0.76 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-problem-two-tubes", "source": "figs/E1/e1-03-problem-two-tubes.py", "function": "tubes", "labels": ["fig:tee-exr-tubes"], "sha256": "c3d131834ebaedaed809c35b811356d29dd8d257f859e3f44218d7c629075334", "kind": "drawing", "alt": "Two tubes. Tube A says: Contains Sodium Fluoride 0.24 percent. Tube B says: Contains Sodium Monofluorophosphate 0.76 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,44 @@
+# I1, chapter 2. The sum over the ions of a cube of rock salt around one sodium ion, with k steps from the middle to the wall. The
+# ions on the border count with the part that lies inside the cube, or whole. The picture has the middle layer of the cube.
+# The still picture is figs/I1/i1-02-a-sum-without-end.py, sum-that-settles.
+inputs:
+  - key: k
+    label: {en: "Steps from the middle to the wall", vi: "Số bước từ giữa tới mặt ngoài"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: cut
+    label: {en: "Ions on the border: 0 whole, 1 cut", vi: "Ion ở biên: 0 để nguyên, 1 cắt"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: sum
+    label: {en: "Sum, in pulls of one neighbour", vi: "Tổng, tính theo lực hút của một ion kề"}
+    digits: 4
+  - key: charge
+    label: {en: "Charge of the cube", vi: "Điện tích của khối"}
+    digits: 0
+say:
+  cut:
+    en: "The cube has no charge, and the sum runs to 1.7476 in a few steps."
+    vi: "Khối không mang điện, và tổng tới gần 1.7476 chỉ sau vài bước."
+  whole:
+    en: "Whole ions on the border leave one charge too many. How far from the dashed line does the sum stay?"
+    vi: "Để nguyên các ion ở biên thì dư một điện tích. Tổng còn cách đường nét đứt bao xa?"
+# From a second program (Python, three loops). By hand for k = 1, cut: 6/2 - (12/4)/1.41421 + (8/8)/1.73205 = 1.4560.
+checks:
+  - in: {k: 1, cut: 1}
+    out: {sum: 1.456029925629983, charge: 0, say: cut}
+  - in: {k: 2, cut: 1}
+    out: {sum: 1.7517691333369385, charge: 0, say: cut}
+  - in: {k: 5, cut: 1}
+    out: {sum: 1.747500502341456, charge: 0, say: cut}
+  - in: {k: 1, cut: 0}
+    out: {sum: 2.1335207792784368, charge: -1, say: whole}
+  - in: {k: 2, cut: 0}
+    out: {sum: 1.516646336266923, charge: 1, say: whole}
+  - in: {k: 8, cut: 0}
+    out: {sum: 1.6796412454744765, charge: 1, say: whole}
