@@ -942,6 +942,66 @@ symbols:
     concept: "ring-count"
     volume: F5/11-graphs
     local: true
+  - latex: A
+    macro: ""
+    meaning: atomic weight on the scale of the chapter
+    concept: "relative-atomic-mass"
+    volume: F6
+    local: true
+  - latex: D
+    macro: ""
+    meaning: density of a gas or vapour on the scale where hydrogen is 2
+    concept: "relative-gas-density"
+    volume: F6
+    local: true
+  - latex: w
+    macro: ""
+    meaning: mass fraction of an element or a mineral
+    concept: "mass-fraction"
+    volume: F6
+    local: true
+  - latex: c
+    macro: ""
+    meaning: specific heat on the scale where water is 1
+    concept: ""
+    volume: F6/06-atoms-with-weights
+    local: true
+  - latex: V_\mathrm{at}
+    macro: ""
+    meaning: atomic volume, the volume of one mole of atoms in a solid element
+    concept: ""
+    volume: F6/09-the-table
+    local: true
+  - latex: \lambda
+    macro: ""
+    meaning: wavelength of an X-ray line
+    concept: "x-ray-line"
+    volume: F6/11-ions-rays-and-bonds
+    local: true
+  - latex: N
+    macro: ""
+    meaning: number of the place of an element, as Moseley wrote it
+    concept: "proton-number"
+    volume: F6/11-ions-rays-and-bonds
+    local: true
+  - latex: Q
+    macro: ""
+    meaning: number that Moseley computed from the frequency of a line
+    concept: ""
+    volume: F6/11-ions-rays-and-bonds
+    local: true
+  - latex: n
+    macro: ""
+    meaning: number of units in a chain
+    concept: "polymer"
+    volume: F6/13-new-matter
+    local: true
+  - latex: \Pi
+    macro: ""
+    meaning: osmotic pressure
+    concept: ""
+    volume: F6/13-new-matter
+    local: true
   # F7 Symmetry and Group Theory in Chemistry
   - latex: 'E'
     macro: ""
