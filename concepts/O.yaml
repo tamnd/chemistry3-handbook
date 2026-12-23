@@ -351,6 +351,7 @@
 - id: retrosynthetic-step
   term:
     en: retrosynthetic step
+    vi: bước tổng hợp ngược
   forms:
     en: [retrosynthetic steps]
   home: O1/14-the-map-of-volume-one/03-think-backwards

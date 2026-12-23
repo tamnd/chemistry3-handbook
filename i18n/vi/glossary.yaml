@@ -1583,6 +1583,11 @@ entries:
     home: O1
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: retrosynthetic step
+    vi: bước tổng hợp ngược
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # O2 Organic Chemistry II
   - en: aromaticity
     vi: tính thơm
