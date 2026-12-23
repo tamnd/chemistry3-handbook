@@ -1,0 +1,32 @@
+code: S13
+title: Nguyên tử và bảng tuần hoàn
+description: >-
+  Năm 1871, một người mô tả một kim loại chưa ai từng thấy: khối lượng, khối lượng riêng và oxide của nó. Mười lăm năm sau, người ta tìm ra nó. Tập này cho thấy vì sao một tấm bảng biết được những điều như thế. Bạn bắt đầu với một quả bóng bay và vài mẩu giấy vụn, nhìn vào nguyên tử, đếm các phần của nó, rồi đọc ánh sáng của một ngọn đèn và giá của từng electron. Cuối sách, bạn che một nguyên tố trong bảng bằng một đồng xu và dự đoán nó từ các ô hàng xóm. Dành cho bạn đọc 14 đến 16 tuổi, ở trường hay ở nhà, với các thí nghiệm làm tại nhà và nhiều hình vẽ, không cần đọc trước cuốn nào khác.
+slug: atoms-and-the-periodic-table
+level: high
+grades: [9, 10]
+budget: 514                      # the pages of the built draft: chapters 438, front matter, back matter and index 38, solutions 38
+status: draft                    # every chapter has its folder now, but no person has tested the labs yet; remove this line for the release
+prerequisites: [S10, S11]
+math3: []
+phys3: [S9]
+cas: []
+units: SI
+lean_lib: S13
+chapters:
+  - 01-smaller-than-an-atom
+  - 02-the-shell-that-came-back
+  - 03-the-number-that-names
+  - 04-atoms-on-a-scale
+  - 05-colours-in-a-flame
+  - 06-tearing-off-electrons
+  - 07-rooms-and-floors
+  - 08-mendeleevs-cards
+  - 09-moseleys-straight-line
+  - 10-trends-you-can-explain
+  - 11-families
+  - 12-unstable-hearts
+source: content/S13-atoms-and-the-periodic-table/volume.yaml
+source_hash: ccaed278
+translator: agent:vi-2026-12
+reviewed_by: ""

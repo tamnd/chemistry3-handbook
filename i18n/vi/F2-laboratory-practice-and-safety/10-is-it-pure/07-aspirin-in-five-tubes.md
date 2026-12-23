@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chỉ dành cho phòng thí nghiệm của trường phổ thông hoặc đại học.** Khối kim loại trong thí nghiệm này nóng đến mức làm bỏng da trong chớp mắt, và các ống thuỷ tinh thì mảnh và dễ vỡ. Một trong hai thứ bột nguy hiểm cho mắt và cho trẻ chưa sinh. Trang này cho bạn biết thí nghiệm cho thấy điều gì, nó hoạt động thế nào, và đọc các con số của nó ra sao. Quy trình làm việc và kế hoạch an toàn là do phòng thí nghiệm của bạn đưa ra. Các số đọc dưới đây là do chúng tôi bịa ra, và không ai đo chúng.
+**Chỉ dành cho phòng thí nghiệm của trường phổ thông hoặc đại học.** Khối kim loại trong thí nghiệm này nóng đến mức làm bỏng da trong chớp mắt, và các ống thuỷ tinh thì mảnh và dễ vỡ. Một trong hai thứ bột nguy hiểm cho mắt và cho thai nhi. Trang này cho bạn biết thí nghiệm cho thấy điều gì, nó hoạt động thế nào, và đọc các con số của nó ra sao. Quy trình làm việc và kế hoạch an toàn là do phòng thí nghiệm của bạn đưa ra. Các số đọc dưới đây là do chúng tôi bịa ra, và không ai đo chúng.
 
 ::: lab lab:mel-aspirin (Có phải aspirin không, và có tinh khiết không?) {kind=supervised data=melting-points}
 
@@ -22,14 +22,14 @@ Năm ống ở khoảng 132 °C, và mỗi ống có mặt ở đó để làm g
 
 Hãy đọc phần này trước.
 
-- **Nguy hiểm, salicylic acid:** có hại nếu nuốt phải (H302), gây tổn thương mắt nghiêm trọng (H318), nghi ngờ là có hại đến trẻ chưa sinh (H361d) [@pubchem2026]. Người đang mang thai hoặc có thể đang mang thai không làm việc với chất này. Không ai phải nói lí do vì sao mình không tham gia.
+- **Nguy hiểm, salicylic acid:** có hại nếu nuốt phải (H302), gây tổn thương mắt nghiêm trọng (H318), nghi ngờ là có hại đến thai nhi (H361d) [@pubchem2026]. Người đang mang thai hoặc có thể đang mang thai không làm việc với chất này. Không ai phải nói lí do vì sao mình không tham gia.
 - **Cảnh báo, aspirin:** danh mục của châu Âu không có cách phân loại nào cho chất này mà mọi công ty đều phải dùng. Phần lớn các công ty có báo cáo thì ghi "Cảnh báo" và H302, có hại nếu nuốt phải, và khoảng một phần năm trong số đó ghi thêm H315, H319 và H335: chất này gây kích ứng da, mắt và đường hô hấp [@pubchem2026]. Người không dùng được thuốc aspirin, hoặc bị hen suyễn, thì tránh xa thứ bột này: Nhật Bản xếp bụi của nó vào loại có thể gây ra hen suyễn hoặc khó thở (H334) [@pubchem2026].
 - **Khối nóng:** lúc nóng và lúc nguội trông nó như nhau, và tắt máy rồi nó còn nóng rất lâu. Không ai chạm vào nó hay vào các ống ở trong đó.
 - **Nếu bị bỏng:** báo ngay cho người đã qua đào tạo, và để chỗ bỏng dưới vòi nước mát đang chảy trong 20 phút. Vết bỏng rộng, hoặc bỏng ở mặt, phải gặp bác sĩ ngay [@nhsburns2026].
 - **Các ống thuỷ tinh:** chúng mảnh như cọng cỏ, và khi vỡ thì đầu của chúng cắt và đâm vào tay. Bị đứt tay thì báo ngay cho người đã qua đào tạo.
 - **Đeo:** kính bảo hộ kín, cho từng người ở bàn và từng người đứng xem, từ thứ bột đầu tiên đến cái ống cuối cùng. Mặc áo choàng, và đeo găng nitrile trong lúc nghiền bột.
 - **Không khí:** nghiền ở trong tủ hút, vì bụi của cả hai thứ bột gây kích ứng đường hô hấp.
-- **Dính vào mắt:** rửa ngay dưới vòi nước chảy với thật nhiều nước, và báo ngay cho người đã qua đào tạo để người ấy gọi số cấp cứu hoặc trung tâm chống độc trong lúc bạn đang rửa. Không ngừng rửa cho đến khi họ bảo ngừng. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.
+- **Dính vào mắt:** rửa ngay dưới vòi nước chảy với thật nhiều nước, và báo ngay cho người đã qua đào tạo để người ấy gọi số cấp cứu hoặc trung tâm chống độc trong lúc bạn đang rửa. Không ngừng rửa cho đến khi họ bảo ngừng. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Dính vào da:** rửa sạch bột bằng nước và xà phòng.
 - **Đổ bỏ:** phòng thí nghiệm gom các ống vào hộp đựng thuỷ tinh sắc nhọn, và gom bột vào lọ đựng chất thải rắn.
 - **Không bao giờ là thuốc.** Không ai nuốt bất cứ thứ gì làm ra trong phòng thí nghiệm, dù nó trắng đến đâu.

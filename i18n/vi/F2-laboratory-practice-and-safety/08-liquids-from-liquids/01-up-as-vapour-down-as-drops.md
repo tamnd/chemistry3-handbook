@@ -101,7 +101,7 @@ Bây giờ đến trường hợp khó. Hai chất lỏng trộn lẫn, một ch
 Gần như ai cũng nói: chất sôi ở 80 °C, và khi nó hết thì đến chất kia. Nghe như một hàng người đứng chờ. Hãy xem Sydney Young đo được gì với 100 g benzene và 100 g toluene, ở bên phải @fig:dis-two-flat-lines. Vào thời ông, benzene là một dung môi thông dụng. Ngày nay người ta biết nó gây ung thư, và không trường nào dùng nó.
 
 ::: figure fig:dis-two-flat-lines {fig=f2-08-two-flat-lines width=1}
-Hai hỗn hợp, mỗi hỗn hợp gồm hai phần bằng nhau. (a) Điểm sôi 60 và 180 °C, tính cho hai chất lỏng cùng một họ. (b) Benzene và toluene, số đo thật [@young1903, Table 36]. Các đường đứt là điểm sôi của từng chất lỏng tinh khiết.
+Hai hỗn hợp, mỗi hỗn hợp gồm hai phần bằng nhau. (a) Điểm sôi 60 và 180 °C, tính cho hai chất lỏng cùng một họ. (b) Benzene và toluene, số đo thật [@young1903, Table 36]. Các đường nét đứt là điểm sôi của từng chất lỏng tinh khiết.
 :::
 
 Ở 80 °C không có đoạn nào nằm ngang. Nhiệt kế không hề chỉ 80 °C lúc nào: nó lên ngay 86 °C, và từ đó cứ lên mãi. Khi một nửa chất lỏng đã đi sang, nó đứng ở gần 97 °C, giữa hai điểm sôi. Vậy trong những giọt đầu tiên có gì?

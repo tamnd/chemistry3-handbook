@@ -22,7 +22,7 @@ reviewed_by: ""
 - **Áp suất:** bộ chưng cất có một đầu hở trong suốt thời gian làm (@sec:dis-never-closed).
 - **Không bao giờ cạn:** nhiệt được lấy đi khi trong bình vẫn còn chất lỏng (@sec:dis-never-dry).
 - **Đeo:** kính bảo hộ và áo choàng, cho tất cả những người đứng gần.
-- **Dính vào mắt hoặc vào da:** rửa ngay dưới vòi nước chảy với thật nhiều nước, gọi số cấp cứu hoặc trung tâm chống độc trong lúc đang rửa, và không ngừng rửa cho đến khi họ bảo ngừng. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.
+- **Dính vào mắt hoặc vào da:** rửa ngay dưới vòi nước chảy với thật nhiều nước, gọi số cấp cứu hoặc trung tâm chống độc trong lúc đang rửa, và không ngừng rửa cho đến khi họ bảo ngừng. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Đổ bỏ:** thứ gì có bạc thì cho vào thùng đựng chất thải bạc, không bao giờ đổ vào bồn rửa. Phần còn lại đi đâu là do phòng thí nghiệm quy định. Không ai uống phần cất, vì đồ thuỷ tinh ấy trước đây đã đựng những thứ khác.
 
 :::

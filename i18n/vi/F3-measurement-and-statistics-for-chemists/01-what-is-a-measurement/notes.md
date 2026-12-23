@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Lớp học 24 nữ sinh đo tờ giấy ấy để lại nhiều hơn một con số trung bình. William Youden, một nhà hoá học ở Cục Tiêu chuẩn Quốc gia Hoa Kì, đã in tất cả 96 kết quả trong một cuốn sách nhỏ cho trường học, và ông không gọt giũa gì cả [@youden1984, Table 2]. Ông nói rằng phần lớn các em không ước lượng phần mười milimét, và hai ba em chỉ đọc số nguyên [@youden1984, page 30]. Ông để số 0,0466 lại trong bảng, với hai dấu sao bên cạnh. Nhờ thế mà ngày nay bạn có thể tự mình làm việc với các con số ấy.
+Lớp học 24 nữ sinh đo tờ giấy ấy để lại nhiều hơn một con số trung bình. William Youden, một nhà hoá học ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ, đã in tất cả 96 kết quả trong một cuốn sách nhỏ cho trường học, và ông không gọt giũa gì cả [@youden1984, Table 2]. Ông nói rằng phần lớn các em không ước lượng phần mười milimét, và hai ba em chỉ đọc số nguyên [@youden1984, page 30]. Ông để số 0,0466 lại trong bảng, với hai dấu sao bên cạnh. Nhờ thế mà ngày nay bạn có thể tự mình làm việc với các con số ấy.
 
 Các từ của chương này trẻ hơn bạn tưởng. Người ta đã tính toán với sai số từ lâu. Còn việc nói độ không đảm bảo bằng một con số thì "còn tương đối mới trong lịch sử đo lường", theo bản hướng dẫn mà phần lớn các phòng thí nghiệm dùng [@jcgm2008, 0.2]. Năm 1977, uỷ ban cao nhất về đo lường thấy rằng các nước chưa thống nhất cách nói ra điều chưa chắc. Một danh sách câu hỏi được gửi đến 32 phòng thí nghiệm quốc gia. Trong 21 nơi trả lời, hầu như nơi nào cũng muốn có một cách chung, và họ không đồng ý với nhau đó là cách nào [@jcgm2008, Foreword]. Bản hướng dẫn đã lớn lên từ đó.
 :::

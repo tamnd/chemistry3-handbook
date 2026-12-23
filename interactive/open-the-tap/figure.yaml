@@ -1,0 +1,42 @@
+# S15, chapter 11. 20.0 mL of hydrochloric acid with 0.0875 mol/L, and NaOH with 0.100 mol/L comes in. A sum, not a measurement.
+# One dot is 0.125 mmol. The still picture is figs/S15/s15-11-open-the-tap.py.
+inputs:
+  - key: v
+    label: {en: "NaOH from the tube", vi: "NaOH chảy từ ống"}
+    unit: "mL"
+    min: 0
+    max: 25
+    step: 0.1
+    start: 0
+readout:
+  - key: acid
+    label: {en: "H⁺ left", vi: "H⁺ còn lại"}
+    unit: "mmol"
+    digits: 2
+  - key: base
+    label: {en: "OH⁻ left over", vi: "OH⁻ còn dư"}
+    unit: "mmol"
+    digits: 2
+say:
+  none:
+    en: "Nothing has run in. All of the acid is there, and the dye has no colour."
+    vi: "Chưa có gì chảy vào. Toàn bộ acid vẫn còn và chất chỉ thị không có màu."
+  acid:
+    en: "Each OH⁻ that comes in takes one H⁺ away. Acid is left, so the liquid has no colour."
+    vi: "Mỗi OH⁻ chảy vào lấy đi một H⁺. Acid vẫn còn nên chất lỏng không có màu."
+  equal:
+    en: "The counts fit: 1.75 mmol have met 1.75 mmol. With the next trace of OH⁻ the pink stays."
+    vi: "Số hạt vừa khớp: 1,75 mmol gặp 1,75 mmol. Thêm một chút OH⁻ nữa thì màu hồng giữ lại."
+  over:
+    en: "Too far. The acid is gone, and OH⁻ is left over. The pink gets stronger."
+    vi: "Quá mức rồi. Acid đã hết và OH⁻ còn dư. Màu hồng đậm lên."
+# By hand: 17.5 mL x 0.100 mol/L = 1.75 mmol of H+ at the start, and each mL takes 0.100 mmol away.
+checks:
+  - in: {v: 0}
+    out: {acid: 1.75, base: 0, say: none}
+  - in: {v: 8.7}
+    out: {acid: 0.88, base: 0, say: acid}
+  - in: {v: 17.5}
+    out: {acid: 0, base: 0, say: equal}
+  - in: {v: 20}
+    out: {acid: 0, base: 0.25, say: over}

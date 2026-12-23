@@ -126,7 +126,7 @@ Các đường tính được cho ba cái cốc. Chúng tôi cho 10 W nhiệt t�
 Đây là những nguyên nhân chúng tôi chờ đợi, vì chưa ai gửi cho chúng tôi kết quả nào.
 
 - **Cốc 0 không về 0 °C.** Lệch trong vòng một độ thì do nhiệt kế. Nếu nó chỉ 3 °C thì bạn chưa khuấy, hoặc có ít nước đá quá.
-- **Cốc 0 chỉ dưới 0 °C.** Nước đá vừa lấy ở ngăn đá ra và lạnh hơn điểm nóng chảy của nó. Hãy chờ đến khi mặt ngoài của nó ướt, rồi khuấy lại.
+- **Cốc 0 cho số dưới 0 °C.** Nước đá vừa lấy ở ngăn đá ra và lạnh hơn điểm nóng chảy của nó. Hãy chờ đến khi mặt ngoài của nó ướt, rồi khuấy lại.
 - **Muối nằm ở đáy.** Hạt to thì mất vài phút. Hãy dùng muối hạt mịn, và khuấy từ đáy lên.
 - **Không lạnh như trong bảng.** Viên đá to nóng chảy chậm, vì có ít bề mặt, và căn phòng nhanh hơn chúng. Viên nhỏ hơn sẽ giúp được.
 - **Hai cốc dừng ở cùng một nhiệt độ.** Cả hai có còn nước đá không? Hết nước đá thì định luật không có gì để nói.

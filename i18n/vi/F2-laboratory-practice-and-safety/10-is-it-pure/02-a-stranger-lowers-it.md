@@ -51,7 +51,7 @@ Một phần trăm là $x = 0{,}01$, và nó lấy đi 0,72 K. Hai phần trăm 
 :::
 
 ::: figure fig:mel-fall {fig=f2-10-fall-with-strangers width=0.8}
-Điểm cuối của khoảng nóng chảy của benzoic acid. Đường liền là định luật có logarit, đường đứt là @eq:mel-lowering.
+Điểm cuối của khoảng nóng chảy của benzoic acid. Đường liền là định luật có logarit, đường nét đứt là @eq:mel-lowering.
 :::
 
 Đó là câu trả lời cho câu hỏi ở đầu chương. Khi cứ một trăm phân tử có hai phân tử lạ thì tinh thể cuối cùng mất ở 121 °C. Phần lớn mọi người đoán nhiều hơn. Một độ rưỡi có vẻ chẳng là bao với một chất rắn mà cứ năm mươi phân tử lại có một phân tử sai, và nó cho bạn biết phải cẩn thận với nhiệt kế đến mức nào.
@@ -104,10 +104,10 @@ Benzoic acid với một chất rắn thứ hai, cinnamic acid, làm chất lạ
 
 Dải nằm giữa hai đường phía trên là thứ bạn gọi là khoảng nóng chảy. Nó khép lại ở bên trái, nơi chất rắn tinh khiết, và mở ra rất nhanh. Vì thế bề rộng của khoảng là một dấu hiệu tinh hơn điểm cuối của nó. Với 2 phần trăm phân tử lạ, điểm cuối mới xê dịch 1,5 K mà khoảng đã rộng 6 K.
 
-Trong hình còn có một đường đứt không quan tâm có bao nhiêu phân tử lạ. Giọt đầu tiên hiện ra ở 86 °C, dù có một phần trăm hay mười phần trăm. Đó là nhiệt độ thấp nhất mà ở đó hai chất rắn có thể cùng lỏng, và nó có tên: nhiệt độ eutectic. @fig:mel-sharp-mixed cho thấy nó từ đâu ra. Khi thêm cinnamic acid, benzoic acid hạ xuống từ bên trái. Khi thêm benzoic acid, cinnamic acid hạ xuống từ bên phải. Hai đường ấy thế nào cũng phải gặp nhau.
+Trong hình còn có một đường nét đứt không quan tâm có bao nhiêu phân tử lạ. Giọt đầu tiên hiện ra ở 86 °C, dù có một phần trăm hay mười phần trăm. Đó là nhiệt độ thấp nhất mà ở đó hai chất rắn có thể cùng lỏng, và nó có tên: nhiệt độ eutectic. @fig:mel-sharp-mixed cho thấy nó từ đâu ra. Khi thêm cinnamic acid, benzoic acid hạ xuống từ bên trái. Khi thêm benzoic acid, cinnamic acid hạ xuống từ bên phải. Hai đường ấy thế nào cũng phải gặp nhau.
 
 ::: figure fig:mel-sharp-mixed {fig=f2-10-sharp-can-be-mixed width=0.8}
-Benzoic acid và cinnamic acid theo mọi tỉ lệ, tính bằng định luật đơn giản nhất. Phía trên các đường liền thì tất cả đều lỏng. Phía dưới đường đứt thì tất cả đều rắn. Ở giữa là tinh thể trong chất lỏng.
+Benzoic acid và cinnamic acid theo mọi tỉ lệ, tính bằng định luật đơn giản nhất. Phía trên các đường liền thì tất cả đều lỏng. Phía dưới đường nét đứt thì tất cả đều rắn. Ở giữa là tinh thể trong chất lỏng.
 :::
 
 Và đây là một cái bẫy. Giả sử hỗn hợp có đúng thành phần của điểm gặp nhau, 42 phần trăm cinnamic acid. Giọt đầu tiên hiện ra ở 86 °C, và tinh thể cuối cùng cũng mất ở 86 °C. Hỗn hợp nóng chảy cùng một lúc, gọn như một chất rắn tinh khiết. Một hỗn hợp như thế gọi là hỗn hợp [eutectic]{.idx}. Vậy khoảng hẹp không chứng minh được chất rắn tinh khiết. Điều gì làm lộ hỗn hợp? Nhà hoá học nghiền một phần của nó với một ít benzoic acid tinh khiết. Thứ bột mới lệch khỏi điểm gặp nhau, và khoảng của nó mở lên phía trên. Một chất rắn tinh khiết thì làm ngược lại, vì chất lạ nào cũng kéo điểm cuối của nó xuống.

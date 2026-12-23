@@ -3,7 +3,7 @@
 # 2 marble, 3 white cloth, 4 dyed cloth, 5 not known. No answer names two products, and no answer gives an amount.
 inputs:
   - key: dirt
-    label: {en: "Dirt, 1 to 5", vi: "Vết bẩn, từ 1 đến 5"}
+    label: {en: "Dirt, 1 to 5", vi: "Chất bẩn, từ 1 đến 5"}
     min: 1
     max: 5
     step: 1
@@ -16,22 +16,22 @@ inputs:
     start: 1
 readout:
   - key: fits
-    label: {en: "Does the special cleaner fit? 1 yes, 0 no", vi: "Chất tẩy chuyên dụng có hợp không? 1 có, 0 không"}
+    label: {en: "Does the special cleaner fit? 1 yes, 0 no", vi: "Sản phẩm riêng cho chất bẩn này có hợp không? 1 có, 0 không"}
     unit: ""
     digits: 0
 say:
   acid:
     en: "An acid takes the stone, and glass and steel can stand a thin one. It is alone, and it never meets bleach."
-    vi: "Acid lấy được đá vôi, còn kính và thép chịu được acid loãng. Chỉ dùng một mình nó, không bao giờ để gặp thuốc tẩy."
+    vi: "Acid lấy được đá, còn thuỷ tinh và thép chịu được acid loãng. Chỉ dùng một mình nó, và nó không bao giờ gặp thuốc tẩy."
   holder:
     en: "A chelator holds the iron, and the water takes it away. Read the back first: is hydrofluoric acid in it? Then leave the pack. It never meets bleach."
-    vi: "Chất tạo chelat giữ lấy sắt và nước cuốn đi. Hãy đọc mặt sau trước: có acid hydrofluoric không? Nếu có thì hãy để gói đó lại. Không bao giờ để nó gặp thuốc tẩy."
+    vi: "Chất tạo chelate giữ lấy sắt, và nước mang nó đi. Hãy đọc mặt sau trước: trong đó có hydrofluoric acid không? Nếu có thì hãy để gói ấy lại. Không bao giờ để nó gặp thuốc tẩy."
   marble:
     en: "No. Marble is made of the same substance as limescale, so what takes the crust or the rust takes the floor too. Water, dish soap and a cloth."
-    vi: "Không. Đá hoa cùng chất với cặn vôi, nên thứ lấy được cặn hay gỉ cũng ăn mòn mặt đá. Chỉ dùng nước, nước rửa bát và khăn."
+    vi: "Không. Đá hoa cùng chất với cặn vôi, nên thứ lấy được cặn hay gỉ cũng lấy luôn mặt đá. Chỉ dùng nước, nước rửa bát và một miếng vải."
   cloth:
     en: "It can fit, but the colour of the cloth is a substance too. The label must name the cloth. No chlorine bleach on rust."
-    vi: "Có thể hợp, nhưng màu vải cũng là một chất. Nhãn phải ghi rõ loại vải. Không dùng thuốc tẩy clo cho vết gỉ."
+    vi: "Có thể hợp, nhưng màu vải cũng là một chất. Nhãn phải ghi rõ loại vải. Không dùng thuốc tẩy chlorine cho vết gỉ."
   crust:
     en: "An acid can fit, but the cloth and its dye are substances too. The label must name the cloth, and the acid never meets bleach."
     vi: "Acid có thể hợp, nhưng vải và màu vải cũng là chất. Nhãn phải ghi rõ loại vải, và acid không bao giờ được gặp thuốc tẩy."
@@ -40,7 +40,7 @@ say:
     vi: "Nước rửa bát có đúng loại phân tử để lấy dầu mỡ và là chai dịu nhất trong nhà. Hãy thử nó trước trên mọi bề mặt."
   ontop:
     en: "On glass or steel the colour lies on top and not in threads. Dish soap and a cloth come first, and no bleach is needed."
-    vi: "Trên kính hay thép, màu nằm ở bên trên chứ không ngấm vào sợi. Hãy dùng nước rửa bát và khăn trước, không cần thuốc tẩy."
+    vi: "Trên thuỷ tinh hay thép, màu nằm ở bên trên chứ không ngấm vào sợi. Hãy dùng nước rửa bát và một miếng vải trước, không cần thuốc tẩy."
   bleach:
     en: "A bleach changes the colour, and the stain is no longer seen. The label of the cloth must allow it. Bleach is used with water and with nothing else."
     vi: "Thuốc tẩy làm đổi màu nên vết bẩn không còn thấy nữa. Nhãn của vải phải cho phép. Chỉ dùng thuốc tẩy với nước, không với thứ gì khác."
@@ -49,16 +49,16 @@ say:
     vi: "Không. Thuốc tẩy không phân biệt được màu của vết bẩn với màu của vải. Nó lấy cả hai."
   germs:
     en: "Clean first, and rinse the cleaner away. Then a disinfectant can reach the germs, for the time that its label gives."
-    vi: "Lau sạch trước, rồi rửa hết chất tẩy rửa bằng nước. Sau đó chất khử khuẩn mới tới được vi khuẩn, trong khoảng thời gian ghi trên nhãn."
+    vi: "Làm sạch trước, rồi xả sạch sản phẩm tẩy rửa đi. Sau đó chất khử khuẩn mới chạm tới được vi trùng, và cần đủ thời gian ghi trên nhãn."
   stone:
     en: "Only if the label names natural stone. Until you have read that, use water, dish soap and a cloth."
-    vi: "Chỉ khi nhãn ghi rõ là dùng được cho đá tự nhiên. Trước khi đọc thấy điều đó, hãy dùng nước, nước rửa bát và khăn."
+    vi: "Chỉ khi nhãn ghi rõ là dùng được cho đá tự nhiên. Trước khi đọc thấy điều đó, hãy dùng nước, nước rửa bát và một miếng vải."
   wash:
     en: "A wash with a detergent takes most germs out with the dirt. A disinfectant for cloth says so on its label."
-    vi: "Giặt với bột giặt cuốn phần lớn vi khuẩn đi cùng chất bẩn. Chất khử khuẩn cho vải phải ghi rõ trên nhãn."
+    vi: "Giặt với bột giặt thì phần lớn vi trùng đi theo chất bẩn. Chất khử khuẩn cho vải phải ghi rõ trên nhãn."
   unknown:
     en: "You do not know what is under the stain. So take what harms least: water, dish soap and a cloth."
-    vi: "Bạn chưa biết bên dưới là gì. Vậy hãy dùng thứ ít gây hại nhất: nước, nước rửa bát và khăn."
+    vi: "Bạn chưa biết bên dưới là gì. Vậy hãy dùng thứ ít gây hại nhất: nước, nước rửa bát và một miếng vải."
 # By hand from the text of Sections 9.1 to 9.4.
 checks:
   - in: {dirt: 1, ground: 1}
