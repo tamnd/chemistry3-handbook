@@ -40,8 +40,8 @@ A household washes four times a week. The machine heats 10 L from 15 °C each ti
 For @exr:lau-two-towns. An invented powder in two towns.
 :::
 
-::: exercise exr:lau-oxygen-in-a-dose {level=2 kind=computation}
-A dose of 75 g of powder has 15 percent of sodium percarbonate. How many grams of hydrogen peroxide does it bring? How many litres of oxygen can come from it at 25 °C, where a mole of a gas fills 24.5 L? On the pack stands: "Close the box well and keep it dry." Give two reasons.
+::: exercise exr:lau-bleach-in-a-dose {level=2 kind=computation}
+A dose of 75 g of powder has 15 percent of sodium percarbonate. How many grams of hydrogen peroxide does it bring? How many grams of washing soda does it bring? On the pack stands: "Close the box well and keep it dry." Give two reasons.
 :::
 
 ::: exercise exr:lau-two-enzymes {level=2 kind=data}

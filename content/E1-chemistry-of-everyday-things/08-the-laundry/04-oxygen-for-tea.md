@@ -37,16 +37,18 @@ The bleach in the three views. Left: the stain is gone, and the thread of cotton
 :::
 
 ::: example ex:lau-percarbonate (What ten grams bring along)
-How much hydrogen peroxide is in 10 g of sodium percarbonate, and how much oxygen gas can it give?
+How much hydrogen peroxide is in 10 g of sodium percarbonate, and how much washing soda?
 
 **The peroxide.** A mole of $\ce{(Na2CO3)2*3H2O2}$ has 314.0 g. In it are 3 mol of peroxide, $3 \times 34.0 = \qty{102}{g}$. The share is $102/314.0 = 0.325$, about a third. So 10 g bring $10 \times 0.325 = \qty{3.25}{g}$.
 
-**The oxygen.** When peroxide falls apart, two molecules give one of oxygen: $\ce{2 H2O2 -> 2 H2O + O2}$. Here 3.25 g are $3.25/34.0 = 0.0956$ mol, and they give 0.0478 mol of oxygen. At 25 °C a mole of a gas fills 24.5 L. That makes $0.0478 \times 24.5 = \qty{1.17}{L}$.
+**The soda.** In the same mole are 2 mol of $\ce{Na2CO3}$, $2 \times 106.0 = \qty{212}{g}$. The share is $212/314.0 = 0.675$, about two thirds. So 10 g bring $10 \times 0.675 = \qty{6.75}{g}$.
 
-More than a litre of gas sits in two spoons of white powder, and warmth and water set it free.
+The two add up to 10 g, as they must. Two thirds of this bleach are a builder.
 :::
 
-That is why such a powder stays dry in its own box. Wet in a closed bottle it makes gas that has nowhere to go, and the bottle can burst. In a machine the drum is not gas-tight, and the oxygen goes out into the room.
+So such a powder stays dry, in its own box. Nobody mixes it with water and keeps it, because it makes gas, and a closed bottle can burst.
+
+Percarbonate is also sold by itself, as a stain remover. In this form it causes serious damage to the eyes, and it is harmful when somebody swallows it [@pubchempercarbonate2026]. The box says so with its pictograms. No lab of this book uses it.
 
 Up to 24 percent of a laundry powder can be percarbonate. The grains have a coat, so that they do not react in the box with the damp air [@herapercarbonate2002].
 
@@ -73,7 +75,7 @@ Under many sinks there is a second kind, a liquid with a sharp smell. It is a so
 ::: pitfall pit:lau-one-bleach (Chlorine bleach stays by itself)
 **Chlorine bleach stays by itself, always.** Never let it meet another cleaner, because with an acid, such as vinegar, a toilet cleaner or a descaler, and with ammonia it sets a poisonous gas free. These pairs are examples, and the list is not complete. So the rule has no list in it: *Use one product at a time, from its own bottle, and rinse it away before the next one. If the label does not say that two products may meet, they do not meet* [@poisoncontrolcleaning2026; @poisoncontrolvinegar2026].
 
-If the air in a room gets bad, go out at once, leave the bottles where they are, and call the poison centre or the emergency number of your country.
+If the air in a room gets bad, go out at once and take the others with you. Leave the bottles where they are, and nobody goes back in. Call the poison centre or the emergency number of your country from outside.
 :::
 
 ::: figure fig:lau-two-bleaches {fig=e1-08-two-bleaches width=1}

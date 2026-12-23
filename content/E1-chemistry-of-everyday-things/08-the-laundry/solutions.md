@@ -90,12 +90,12 @@ The product for wool is not weak, it leaves out what harms wool. A powder for wh
 The first town uses $20\,000 \times 55 = 1\,100\,000$ g, 1.1 t in a week, and the second one $20\,000 \times 100$ g, 2.0 t. The dirt needs 40 g in both. So 15 g of each dose are for the water in the first town, 0.3 t in a week, and 60 g in the second, 1.2 t in a week. When the second town gets water as soft as that of the first, it saves 45 g for each wash. That is 0.9 t in a week and 47 t in a year. The plant needs a softener of its own, so not all of this is won.
 :::
 
-::: answer exr:lau-oxygen-in-a-dose
-3.7 g of hydrogen peroxide and 1.3 L of oxygen. Damp powder loses its oxygen, and the box is closed so that no child gets at it.
+::: answer exr:lau-bleach-in-a-dose
+3.7 g of hydrogen peroxide and 7.6 g of washing soda. Damp powder loses its oxygen, and the box is closed so that no child gets at it.
 :::
 
-::: solution exr:lau-oxygen-in-a-dose
-There are $75 \times 0.15 = \qty{11.25}{g}$ of percarbonate, and $11.25 \times 0.325 = \qty{3.66}{g}$ of peroxide. This is $3.66/34.0 = 0.108$ mol, and half as many moles of oxygen, 0.0538 mol. In litres: $0.0538 \times 24.5 = \qty{1.3}{L}$. One reason for the closed, dry box is that damp powder loses its oxygen, and then it cannot bleach. The other is that a child must not get at it. Damp powder also gets lumps, and its enzymes suffer.
+::: solution exr:lau-bleach-in-a-dose
+There are $75 \times 0.15 = \qty{11.25}{g}$ of percarbonate, and $11.25 \times 0.325 = \qty{3.66}{g}$ of peroxide. The rest is washing soda, $11.25 \times 0.675 = \qty{7.59}{g}$. One reason for the closed, dry box is that damp powder loses its oxygen, and then it cannot bleach. The other is that a child must not get at it. Damp powder also gets lumps, and its enzymes suffer.
 :::
 
 ::: answer exr:lau-two-enzymes

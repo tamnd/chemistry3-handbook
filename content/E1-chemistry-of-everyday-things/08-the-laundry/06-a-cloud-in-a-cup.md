@@ -16,14 +16,15 @@ You need two powders, six clear plastic cups, two plastic spoons and a plastic s
 
 ::: safety {ghs=GHS07}
 
+- **Who is there:** from the first packet to the last rinse no child under six years is in the room, and animals stay outside, because the cups stand open and look like water. An adult stays at the table the whole time.
 - **Read the label first.** The packet of washing soda must say sodium carbonate or $\ce{Na2CO3}$, and nothing else may stand in its list. A washing powder is not for this lab and stays closed. A packet that says caustic soda, sodium hydroxide or $\ce{NaOH}$ stays closed too, because this substance burns skin and eyes badly.
 - **Wear:** safety glasses and gloves for each person at the table, from the first packet to the last rinse, because washing soda irritates the eyes. The exclamation mark (GHS07) on its packet says so.
 - **No cleaning product and no vinegar.** Nothing but the two powders and water goes into the cups. So nothing can come together that must not meet.
-- **Not for food.** Nobody drinks or tastes what is in the cups. Epsom salt is a medicine as well, and washing soda harms the mouth and the stomach. Write "not for drinking" on each cup. While the cups stand for an hour, small children and pets cannot get to them.
+- **Not for food.** Nobody drinks or tastes what is in the cups. Epsom salt is a medicine as well, and washing soda harms the mouth and the stomach. Write "not for drinking" on each cup.
 - **The battery of the scale:** a pocket scale can have a button battery in it, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Throw away:** empty the cups into a clean sink with plenty of water. The gloves, the cups and the spoons go into the bin and not back to the kitchen. Rinse the syringe, write "lab" on it, and use it for nothing else. Wipe the table with a wet cloth, and then everybody washes their hands. Both powders stay in their own packets, away from food and out of the reach of children.
-- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
-- **An adult** stays at the table the whole time.
+- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Somebody calls the poison centre while you rinse [@poisoncontrol2026].
+- **Swallowed:** rinse the mouth, and call the poison centre at once. Do not make the person throw up [@poisoncontrolfirstaid2026].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
@@ -84,6 +85,8 @@ These are the causes that we expect. No reader has sent a result yet.
 - **No cloud at all in any cup.** Read the label again. Baking soda is another substance and gives no cloud in cold water, or nearly none.
 
 ## Change one thing
+
+Each of these is the lab again, so the whole safety box holds from its first line to its last. The adult, the glasses, the gloves and the bin at the end are part of it, and small children and animals stay out of the room.
 
 - Mix half as much Epsom salt into 100 mL of water, 1.00 g. Which cup is now the first with enough? Work it out before you try.
 - Take the water of your tap in place of the hard water of the cup, and nothing else. If your water is hard, you may see a weak cloud after some minutes. Why is it so much weaker? The cup "hard" has 81 mmol of magnesium ions in a litre, and hard tap water has about 2.5 mmol of calcium and magnesium.
