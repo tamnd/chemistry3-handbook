@@ -1,6 +1,6 @@
 # Citation
 
-National Institute of Standards and Technology, *NIST Chemistry WebBook*, Standard Reference Database 69, "Thermophysical Properties of Fluid Systems", <https://webbook.nist.gov/chemistry/fluid/>, read on 2026-12-23: helium, hydrogen, nitrogen, oxygen, argon, methane, carbon dioxide, ammonia and water. The book reference is `nistfluid2026` in `refs/`.
+National Institute of Standards and Technology, *NIST Chemistry WebBook*, Standard Reference Database 69, "Thermophysical Properties of Fluid Systems", <https://webbook.nist.gov/chemistry/fluid/>, read on 2026-12-23: helium, hydrogen, nitrogen, oxygen, argon, methane, carbon dioxide, ammonia and water. The book reference is `nistgas2026` in `refs/`.
 
 These are not readings. The page computes them for each gas from an equation of state that was fitted to the measurements of many laboratories.
 
