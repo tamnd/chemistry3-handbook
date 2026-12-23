@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.77pt" height="119.93pt" viewBox="0 0 378.77 119.93">
 <!-- figure p2-11-lab-lines from figs/P2/p2-11-lab-lines.py, function lab_lines; fig:ele-lab-lines -->
-<metadata id="m3-figure">{"name": "p2-11-lab-lines", "source": "figs/P2/p2-11-lab-lines.py", "function": "lab_lines", "labels": ["fig:ele-lab-lines"], "sha256": "6c92399429498761f9bbe54a43f4e5f69ca2a3d06df10bf16b37808453f63c3c", "kind": "graph", "sidecar": "b2847b65eb63656e928a452d3a2c04185b0cf03ab3efa89f6a687d351c9bb9c6", "alt": "Two graphs. Left: simulated voltages of 0.70, 1.44, 2.18 and 2.88 volts for one to four cups lie on a line through zero, and a dashed line at 1.7 volts marks what a red lamp needs. Right: voltage against pH. Four open circles at pH 2.4, 2.9, 3.4 and 7.0 lie on a line that falls from 0.74 to 0.47 volts. A dashed level line shows a voltage that does not depend on the acid."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-lab-lines", "source": "figs/P2/p2-11-lab-lines.py", "function": "lab_lines", "labels": ["fig:ele-lab-lines"], "sha256": "6c92399429498761f9bbe54a43f4e5f69ca2a3d06df10bf16b37808453f63c3c", "kind": "graph", "sidecar": "f9ed85362d4d796421371c8928e875e7af6efa459a31b2fd1867dd5c48386888", "alt": "Two graphs. Left: simulated voltages of 0.70, 1.44, 2.18 and 2.88 volts for one to four cups lie on a line through zero, and a dashed line at 1.7 volts marks what a red lamp needs. Right: voltage against pH. Four open circles at pH 2.4, 2.9, 3.4 and 7.0 lie on a line that falls from 0.74 to 0.47 volts. A dashed level line shows a voltage that does not depend on the acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

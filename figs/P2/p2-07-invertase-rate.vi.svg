@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.31pt" height="200.85pt" viewBox="0 0 373.31 200.85">
 <!-- figure p2-07-invertase-rate from figs/P2/p2-07-invertase-rate.py, function invertase_rate; fig:cat-invertase-rate -->
-<metadata id="m3-figure">{"name": "p2-07-invertase-rate", "source": "figs/P2/p2-07-invertase-rate.py", "function": "invertase_rate", "labels": ["fig:cat-invertase-rate"], "sha256": "5c154e66e69e5b20cdf77176a0212466ab6a5953890283dafb34b6d5a6554a8d", "kind": "graph", "sidecar": "6f21506ff7cc5d2b931324775bef70dbbaf18b718d7ab49f28acd50fab8fa30c", "alt": "Two graphs one above the other against the sugar in mmol/L. Above: the rate at the start, about 0.45, 0.57, 0.68, 0.66 and 0.67 mmol per litre and minute at 20.8, 41.6, 83, 166.7 and 333, with a curve that rises steeply and levels off below 0.76. Below: the differences from the curve, up to 0.06, positive at the left and negative at the right."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-invertase-rate", "source": "figs/P2/p2-07-invertase-rate.py", "function": "invertase_rate", "labels": ["fig:cat-invertase-rate"], "sha256": "5c154e66e69e5b20cdf77176a0212466ab6a5953890283dafb34b6d5a6554a8d", "kind": "graph", "sidecar": "4a5218f180acbb01e83505783524d9f40864da40c890712f07b531e771f277f8", "alt": "Two graphs one above the other against the sugar in mmol/L. Above: the rate at the start, about 0.45, 0.57, 0.68, 0.66 and 0.67 mmol per litre and minute at 20.8, 41.6, 83, 166.7 and 333, with a curve that rises steeply and levels off below 0.76. Below: the differences from the curve, up to 0.06, positive at the left and negative at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
