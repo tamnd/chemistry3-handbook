@@ -1,0 +1,41 @@
+# A1, chapter 6. A plus ion in a window of 10 nm by 10 nm and a slice of 4 nm, with more and more salt of single charges. The thickness of the cloud is
+# 0.304 nm / sqrt(I). By hand: 10 mmol/L is I = 0.010, the root is 0.1, so 3.04 nm. The number of ions of both kinds in the slice is on the average
+# 0.602214 x 2 x I x 400: 4.8 for 0.010 mol/L, so five are drawn. The places come from the line of numbers s -> 16807 s mod 2147483647 that starts at 20261223,
+# and the sign follows the chances exp(-+0.715/r exp(-r/thickness)), as in figs/A1/a1-06-no-salt-much-salt.py. Simulated.
+inputs:
+  - key: salt
+    label: {en: "Salt, mmol/L", vi: "Muối, mmol/L"}
+    min: 1
+    max: 500
+    step: 1
+    start: 10
+readout:
+  - key: thick
+    label: {en: "Thickness of the cloud", vi: "Bề dày của đám mây"}
+    unit: "nm"
+    digits: 2
+  - key: ions
+    label: {en: "Other ions in the window", vi: "Số ion khác trong khung"}
+    unit: ""
+    digits: 0
+say:
+  wide:
+    en: "The cloud is wider than the window. So little salt has hardly any ion to show here."
+    vi: "Đám mây rộng hơn khung. Muối ít như thế thì ở đây hầu như chưa thấy ion nào."
+  some:
+    en: "Four times as much salt makes the cloud half as thick."
+    vi: "Muối nhiều gấp bốn thì đám mây chỉ còn dày một nửa."
+  thin:
+    en: "The cloud is thinner than two water molecules. A smooth cloud is no good picture any more."
+    vi: "Đám mây mỏng hơn hai phân tử nước. Hình ảnh một đám mây trơn không còn dùng được nữa."
+checks:
+  - in: {salt: 1}
+    out: {thick: 9.613324086911874, ions: 0, say: wide}
+  - in: {salt: 10}
+    out: {thick: 3.04, ions: 5, say: some}
+  - in: {salt: 40}
+    out: {thick: 1.52, ions: 19, say: some}
+  - in: {salt: 100}
+    out: {thick: 0.9613324086911873, ions: 48, say: some}
+  - in: {salt: 500}
+    out: {thick: 0.42992092296142087, ions: 241, say: thin}

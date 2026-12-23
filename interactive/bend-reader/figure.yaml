@@ -1,0 +1,47 @@
+# P4, chapter 5. Two constants with their own slopes, equally fast at 350 K. Side by side the constants add, in a row their reciprocals add.
+# The reader sees which way the measured line bends. The still picture is figs/P4/p4-05-bend-reader.py: 40 and 100 kJ/mol, both cases.
+inputs:
+  - key: row
+    label: {en: "Side by side (0) or in a row (1)", vi: "Song song (0) hay nối tiếp (1)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: a
+    label: {en: "First activation energy (kJ/mol)", vi: "Năng lượng hoạt hoá thứ nhất (kJ/mol)"}
+    min: 10
+    max: 120
+    step: 5
+    start: 40
+  - key: b
+    label: {en: "Second activation energy (kJ/mol)", vi: "Năng lượng hoạt hoá thứ hai (kJ/mol)"}
+    min: 10
+    max: 120
+    step: 5
+    start: 100
+readout:
+  - key: warm
+    label: {en: "Slope in the warm, 400 K (kJ/mol)", vi: "Độ dốc khi nóng, 400 K (kJ/mol)"}
+    digits: 0
+  - key: cold
+    label: {en: "Slope in the cold, 300 K (kJ/mol)", vi: "Độ dốc khi lạnh, 300 K (kJ/mol)"}
+    digits: 0
+say:
+  up:
+    en: "Side by side the faster way rules. Warm is at the left, and there the line is steeper: {warm} against {cold} kJ/mol. It bends up."
+    vi: "Khi song song, đường nhanh hơn quyết định. Phía nóng ở bên trái, và ở đó đường dốc hơn: {warm} so với {cold} kJ/mol. Đường cong lên."
+  down:
+    en: "In a row the slower step rules. Toward the warm end the line gets flatter: {warm} against {cold} kJ/mol. It bends down."
+    vi: "Khi nối tiếp, bước chậm hơn quyết định. Về phía nóng đường thoải hơn: {warm} so với {cold} kJ/mol. Đường cong xuống."
+  straight:
+    en: "Two equal slopes give no bend. From this line nobody can see that there are two."
+    vi: "Hai độ dốc bằng nhau không tạo ra chỗ cong. Nhìn đường này không ai thấy được có hai bước."
+# By hand, side by side at 400 K with 40 and 100: 60000/8.314463 x (1/350 - 1/400) = 2.57727, exp = 13.161, and
+# (40 + 100 x 13.161)/14.161 = 95.76.
+checks:
+  - in: {row: 0, a: 40, b: 100}
+    out: {warm: 95.76303802161274, cold: 41.87070751413651, say: up}
+  - in: {row: 1, a: 40, b: 100}
+    out: {warm: 44.23696197838725, cold: 98.12929248586349, say: down}
+  - in: {row: 0, a: 80, b: 80}
+    out: {warm: 80.0, cold: 80.0, say: straight}

@@ -9,4 +9,5 @@ url: https://pubs.usgs.gov/publication/wsp2254
 open: true
 note: How a water analysis is made, checked and read. Page 9 has four analyses of river water, the data set rivers-hem-1985 of P2, and page 164 the test with the balance of the charges. A1 Chapter 4 takes the analyses of Tables 17 and 18 (pages 102, 103 and 110).
 uses:
+  A1/06: "The ionic strength of the Amazon and the Mississippi, from their lists of ions."
   I1/08: Rocks are 46.6 percent oxygen by weight, and igneous rocks have 28.5 percent silicon.

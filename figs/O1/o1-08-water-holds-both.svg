@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure o1-08-water-holds-both from figs/O1/o1-08-water-holds-both.py, function water_holds_both; fig:sub-water-holds -->
-<metadata id="m3-figure">{"name": "o1-08-water-holds-both", "source": "figs/O1/o1-08-water-holds-both.py", "function": "water_holds_both", "labels": ["fig:sub-water-holds"], "sha256": "4ed746033d95273d4a2a1274ae11cc6dca2a1f86e843c72e13ed86555110de11", "kind": "particles", "alt": "Left: a carbon atom with three CH3 groups and a plus sign, with five water molecules round it that point to it with their red oxygen atoms. Right: a chloride ion with six water molecules round it that each point to it with one white hydrogen atom, along a dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-water-holds-both", "source": "figs/O1/o1-08-water-holds-both.py", "function": "water_holds_both", "labels": ["fig:sub-water-holds"], "sha256": "5071975b9cc248f61c339da5d108669208f5584b9c7c823f5fa498bc51bb731d", "kind": "particles", "alt": "Left: a carbon atom with three CH3 groups and a plus sign, with five water molecules round it that point to it with their red oxygen atoms. Right: a chloride ion with six water molecules round it that each point to it with one white hydrogen atom, along a dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+title: "Những dấu chấm biết đoán trước"
+budget: 40
+concepts: [lewis-structure, octet-rule, formal-charge, resonance, delocalization]
+figures: [p1-10-opening, p1-10-coins-as-electrons, p1-10-three-views-carbon-dioxide, p1-10-wanted-available, p1-10-five-steps, p1-10-gallery, p1-10-not-a-shape, p1-10-formal-charge-count, p1-10-ammonium, p1-10-thiocyanate-three, p1-10-thiocyanate-ruler, p1-10-formal-is-not-real, p1-10-ozone-two-and-one, p1-10-ozone-ruler, p1-10-two-films, p1-10-nitrate-three, p1-10-benzene-equal-sides, p1-10-dinitrogen-monoxide, p1-10-length-and-price, p1-10-where-an-acid-attacks, p1-10-carbon-against-silicon, p1-10-odd-electron, p1-10-too-few, p1-10-too-many, p1-10-oxygen-fails, p1-10-failure-map, p1-10-lab-lengths, p1-10-lab-coins, p1-10-summary-three-views, p1-10-learners-drawings, p1-10-problem-unknown-ion, p1-10-problem-three-models, p1-10-problem-two-rings]
+sources: [atkins2016, awoonorwilliams2016, cooper2010, cox1989, ghosh2004, herberth2021, huang2016, kinoshita2020, kronenberg2024, lewis1916, linstrom2026, nelson1967, nistgeometry2022, nomura2022, paul1972, stephens1970, suidan1995, taber1998, theis2016, wagman1968, xue2020]
+sims: []
+data: [bond-lengths-18]
+source: content/P1-general-chemistry-the-structure-of-matter/10-dots-that-predict/chapter.yaml
+source_hash: 15c4c022
+translator: agent:vi-2026-12
+reviewed_by: ""

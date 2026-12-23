@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
 <!-- figure e1-11-swollen-battery from figs/E1/e1-11-swollen-battery.py, function swollen; fig:led-swollen-battery -->
-<metadata id="m3-figure">{"name": "e1-11-swollen-battery", "source": "figs/E1/e1-11-swollen-battery.py", "function": "swollen", "labels": ["fig:led-swollen-battery"], "sha256": "138dbc488b3eba93dc40292ed8ebdbd91e733a1de16da48e67cd0bb8b179e17b", "kind": "drawing", "alt": "Two batteries on a table, seen from the side. The left one is flat. The right one is thick in the middle and rocks on the table. Below it stand three words, each with a red cross: charge, press, prick."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-swollen-battery", "source": "figs/E1/e1-11-swollen-battery.py", "function": "swollen", "labels": ["fig:led-swollen-battery"], "sha256": "49c306ad7910baba31b47daccac71afb2bb8b2209139fbd4f88b74417f020652", "kind": "drawing", "alt": "Two batteries on a table, seen from the side. The left one is flat. The right one is thick in the middle and rocks on the table. Below it stand three words, each with a red cross: charge, press, prick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

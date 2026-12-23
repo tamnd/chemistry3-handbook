@@ -83,7 +83,7 @@ A laboratory weighs \qty{100.28}{mg} of cadmium metal, dissolves it and fills up
 
 The formula has three inputs:
 <!-- chb:allow U003 the concentration in this example is a mass per volume -->
-$$ c = \frac{m P}{V} = \frac{\qty{100.28}{mg} \times 0.9999}{\qty{0.1000}{L}} = \qty{1002.7}{mg/L}. $$
+$$ c = \frac{m P}{V} = \frac{\qty{100.28}{mg} \times \qty{0.9999}{}}{\qty{0.1000}{L}} = \qty{1002.7}{mg/L}. $$
 
 The guide gives an uncertainty of 0.05 mg for the mass. The purity is good to ±0.0001, flat. For the volume the guide has three twigs, the maker of the flask, the filling to the line and the temperature of the room, and together they give 0.07 mL.
 

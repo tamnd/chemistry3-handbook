@@ -172,3 +172,53 @@
   dim: 1
   unit: 1
   home: P4/14-back-and-forth
+- symbol: n
+  name: order in the substance that fades
+  dim: 1
+  unit: 1
+  home: P4/02-the-shape-of-a-fading-line
+- symbol: m
+  name: order in the partner, or the number of B for each A at the start
+  dim: 1
+  unit: 1
+  home: P4/02-the-shape-of-a-fading-line
+- symbol: r_\mathrm{max}
+  name: highest rate, with all places taken
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: P4
+- symbol: K_\mathrm{M}
+  name: concentration at which half of the places are taken
+  dim: N L^-3
+  unit: mol/m^3
+  home: P4
+- symbol: t_\mathrm{end}
+  name: time at which nothing is left
+  dim: T
+  unit: s
+  home: P4/02-the-shape-of-a-fading-line
+- symbol: D
+  name: difference of the concentrations of two partners
+  dim: N L^-3
+  unit: mol/m^3
+  home: P4/02-the-shape-of-a-fading-line
+- symbol: f
+  name: part of the hole that counts, or a part of the start
+  dim: 1
+  unit: 1
+  home: P4/02-the-shape-of-a-fading-line
+- symbol: a
+  name: area of the hole
+  dim: L^2
+  unit: m^2
+  home: P4/02-the-shape-of-a-fading-line
+- symbol: A
+  name: area of the bottle
+  dim: L^2
+  unit: m^2
+  home: P4/02-the-shape-of-a-fading-line
+- symbol: h
+  name: height of the water above the hole
+  dim: L
+  unit: m
+  home: P4/02-the-shape-of-a-fading-line

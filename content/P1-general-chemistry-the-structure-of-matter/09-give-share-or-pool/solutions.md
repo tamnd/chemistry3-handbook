@@ -192,7 +192,7 @@ The largest slope is 4.48 kJ/mol for each picometre, at about 114 pm. For one mo
 
 :::: solution exr:bon-force-of-a-bond
 Divide each step in the energy by the step in the distance. The six slopes are 4.08, 4.32, 4.45, 4.48, 4.44 and 4.35 kJ/mol for each pm. The largest one belongs to the step from 111.13 to 116.42 pm, with its middle at 114 pm. For one molecule
-$$ \frac{4.48 \times 10^{3}\ \text{J/mol}}{\const[4]{N_A} \times 10^{-12}\ \text{m}} = 7.4 \times 10^{-9}\ \text{N}. $$
+$$ \frac{\qty{4.48}{} \times 10^{3}\ \text{J/mol}}{\const[4]{N_A} \times 10^{-12}\ \text{m}} = \qty{7.4}{} \times 10^{-9}\ \text{N}. $$
 
 A cube of salt with 0.07 mm on each side has a mass of $0.74$ µg, and its weight is $7.3 \times 10^{-9}$ N. So a grain that you can barely see is about as heavy as one bond is strong.
 

@@ -1,0 +1,13 @@
+key: janz1968
+type: report
+authors: [G. J. Janz, F. W. Dampier, G. R. Lakshminarayanan, P. K. Lorenz, R. P. T. Tomkins]
+title: "Molten Salts: Volume 1, Electrical Conductance, Density, and Viscosity Data"
+publisher: National Bureau of Standards, Washington, D.C.
+number: NSRDS-NBS 15
+year: 1968
+url: https://nvlpubs.nist.gov/nistpubs/legacy/NSRDS/nbsnsrds15.pdf
+accessed: 2026-12-23
+open: true
+note: Issued in October 1968. One table for each salt, with the conductance in S/cm, the density and the viscosity at steps of temperature. For aluminium chloride and tin(IV) chloride the tables have no value of the conductance.
+uses:
+  S14/12: The conductance of nine molten salts, in data/S14/thirty-substances.

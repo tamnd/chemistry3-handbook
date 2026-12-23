@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-10-smell-of-new-paint from figs/E1/e1-10-smell-of-new-paint.py, function smell; fig:glu-smell-of-new-paint -->
-<metadata id="m3-figure">{"name": "e1-10-smell-of-new-paint", "source": "figs/E1/e1-10-smell-of-new-paint.py", "function": "smell", "labels": ["fig:glu-smell-of-new-paint"], "sha256": "6e8451d4b41d5c011bb0c9ecdfa2a29a5bb1b26c8aa8801140f9bb6c63b83da3", "kind": "graph", "alt": "Thirteen measured points joined by a line, over fifteen days. The first one, after 25 minutes, is at 2.95 mg in one cubic metre. The points fall steeply in the first day, to 0.27 after 23 hours, and then slowly, to 0.015 after two weeks, where the line cannot be told from zero."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-smell-of-new-paint", "source": "figs/E1/e1-10-smell-of-new-paint.py", "function": "smell", "labels": ["fig:glu-smell-of-new-paint"], "sha256": "9d6ce2d22bc6e56c766ca7c1833ca398599ed516cfae562e62f7dd9615d974d4", "kind": "graph", "alt": "Thirteen measured points joined by a line, over fifteen days. The first one, after 25 minutes, is at 2.95 mg in one cubic metre. The points fall steeply in the first day, to 0.27 after 23 hours, and then slowly, to 0.015 after two weeks, where the line cannot be told from zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

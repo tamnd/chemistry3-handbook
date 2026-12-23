@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-04-band-of-light from figs/E1/e1-04-band-of-light.py, function band; fig:sun-band -->
-<metadata id="m3-figure">{"name": "e1-04-band-of-light", "source": "figs/E1/e1-04-band-of-light.py", "function": "band", "labels": ["fig:sun-band"], "sha256": "049de2119505604bb920c1649d8502e9682450525bf65b2bc50aea46b5975164", "kind": "drawing", "alt": "A band of light by its wavelength. From 290 to 320 nm UVB, from 320 to 400 nm UVA, both without a colour, then the colours from violet at 400 nm to red at 700 nm. An arrow to the left says: shorter wave, more energy in each photon."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-band-of-light", "source": "figs/E1/e1-04-band-of-light.py", "function": "band", "labels": ["fig:sun-band"], "sha256": "a5a6b949d3f4c7ac7f96958ab879c17ed951700d4c817009efcf958ab4a172ff", "kind": "drawing", "alt": "A band of light by its wavelength. From 290 to 320 nm UVB, from 320 to 400 nm UVA, both without a colour, then the colours from violet at 400 nm to red at 700 nm. An arrow to the left says: shorter wave, more energy in each photon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
