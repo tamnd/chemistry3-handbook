@@ -1,0 +1,47 @@
+# S13, chapter 6. A sodium atom loses its eleven electrons one after another. The prices are the measured ionization energies
+# in eV (NIST Atomic Spectra Database), PRICES in figs/S13/_s13_06.py. The still picture is figs/S13/s13-06-peel-sodium.py.
+# The bars stand on a scale of tens. The rings are a count and not a path.
+inputs:
+  - key: n
+    label: {en: "Electrons taken away", vi: "Số electron đã lấy đi"}
+    min: 0
+    max: 11
+    step: 1
+    start: 3
+readout:
+  - key: price
+    label: {en: "Price of the last one", vi: "Giá của electron vừa lấy"}
+    unit: "eV"
+    digits: 1
+  - key: paid
+    label: {en: "Paid for all of them", vi: "Tổng giá đã trả"}
+    unit: "eV"
+    digits: 1
+say:
+  none:
+    en: "The whole atom: 11 plus and 11 minus. Guess the first price before you take an electron."
+    vi: "Nguyên tử còn nguyên: 11 cộng và 11 trừ. Hãy đoán giá đầu tiên trước khi lấy một electron."
+  first:
+    en: "One electron is gone, and the ion has the charge +1. What will the next one cost? About the same, twice as much, or more?"
+    vi: "Một electron đã đi, ion có điện tích +1. Electron tiếp theo giá bao nhiêu? Gần bằng, gấp đôi, hay hơn nữa?"
+  leap:
+    en: "A leap: {times} times the price before. This electron sat much closer to the nucleus."
+    vi: "Giá nhảy vọt: gấp {times} lần giá trước. Electron này ở gần hạt nhân hơn nhiều."
+  climb:
+    en: "The price climbs, but it does not leap. This electron belongs to the same shell as the one before."
+    vi: "Giá tăng nhưng không nhảy vọt. Electron này thuộc cùng lớp với electron trước."
+  bare:
+    en: "The nucleus is bare. The bill for all eleven electrons is complete, and the last two have most of it."
+    vi: "Chỉ còn hạt nhân. Đã trả đủ cho cả mười một electron, và hai electron cuối chiếm phần lớn."
+# By hand: 5.1391 + 47.2864 + 71.62 = 124.0455; 47.2864 / 5.1391 = 9.20; 1465.0992 / 299.856 = 4.89; the sum of all is 4419.969.
+checks:
+  - in: {n: 0}
+    out: {price: 0, paid: 0, say: none}
+  - in: {n: 2}
+    out: {price: 47.2864, paid: 52.4255, times: 9, say: leap}
+  - in: {n: 3}
+    out: {price: 71.62, paid: 124.0455, say: climb}
+  - in: {n: 10}
+    out: {price: 1465.0992, times: 5, say: leap}
+  - in: {n: 11}
+    out: {price: 1648.7023, paid: 4419.969, say: bare}

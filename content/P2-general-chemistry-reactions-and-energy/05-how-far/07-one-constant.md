@@ -75,7 +75,7 @@ Above: $\ln K$ against $1/T$ for 10 atm, with the best straight line. Below: the
 :::
 
 The table for 25 °C says −92.2 kJ/mol. The difference is 15 times the standard error, and nobody made a mistake. The table speaks about 25 °C and the slope about the middle of the measured range, 410 °C. Four moles of gas take up more heat for each kelvin than the two moles of ammonia that come from them. So the hot gases lie higher above the hot ammonia than the cold ones do above the cold. With the heat capacities of the table [@wagman1968] for 25 °C, 35.06 J/(mol K) for ammonia, 29.12 for nitrogen and 28.82 for hydrogen, you get
-$$ \Delta C_p = 2 \times 35.06 - 29.12 - 3 \times 28.82 = -45.5\ \text{J/(mol K)}. $$ {#eq:far-lab-capacity}
+$$ \Delta C_p = 2 \times \qty{35.06}{} - \qty{29.12}{} - 3 \times \qty{28.82}{} = \qty{-45.5}{}\ \text{J/(mol K)}. $$ {#eq:far-lab-capacity}
 Over 385 K this makes 17.5 kJ/mol. That is even more than the 10.8 that we need, because the heat capacity of ammonia grows when it gets hot. The sign and the size fit.
 
 **The forecast.** Without its first row the line gives 10.47 percent at 325 °C, and 10.38 were measured. One step beyond the points works well. The long way to 25 °C does not: the line of all eight rows arrives at $K = 1.8\times10^6$, three times too high. This is the other side of what happened in @sec:far-cold-far, where the way went from the cold to the hot. A straight line knows nothing about the bend outside its own points.
