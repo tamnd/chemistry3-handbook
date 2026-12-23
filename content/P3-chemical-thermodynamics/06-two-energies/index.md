@@ -6,7 +6,7 @@ title: Two Energies for Chemists
 Two shut bags. Left: a hand warmer, front and back. Iron, water, carbon and air make it 55 to 70 °C warm for up to 8 hours, as the print says. Right: an instant cold pack. This one holds urea and a pouch of water. Photographs: Suricata, CC BY-SA 3.0; Donald Trung Quoc Don, CC BY-SA 4.0.
 :::
 
-Two bags lie in the drawer of a pharmacy. One is for cold hands in the pockets of a coat: in air it gets warm, and it stays warm for hours. It is too hot to stay on the skin, and its print says so. The other is for a sore knee. When its inner pouch breaks, it gets as cold as water from a fridge in less than a minute. @fig:gib-opening-two-bags shows them. Both are shut, and in this chapter they stay shut: the print on both says not to open them and to keep them away from children.
+Two bags lie in the drawer of a pharmacy. One is for cold hands in the pockets of a coat: in air it gets warm, and it stays warm for hours. It is too hot to stay on the skin: by its print it is for the hands only, and only for a short time. The other is for a sore knee. When its inner pouch breaks, it gets as cold as water from a fridge in less than a minute. @fig:gib-opening-two-bags shows them. Both are shut, and in this chapter they stay shut. The print of the warm one says not to open the pad, and the print of the cold one says to keep it away from children.
 
 In the warm bag iron rusts. In the cold bag a solid dissolves in water. One change gives heat away and the other takes heat in, and nobody has to push either of them. If you ask only for the heat, the two bags have nothing in common.
 

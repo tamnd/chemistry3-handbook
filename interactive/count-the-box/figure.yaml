@@ -1,0 +1,58 @@
+# S14, chapter 3. The unit cell of rock salt with chloride on the corners. The reader lights one kind of place and turns the box.
+# The shares are 1/8, 1/2, 1/4 and 1. The still picture is figs/S14/s14-03-count-the-box.py.
+uses: space
+inputs:
+  - key: place
+    label: {en: "Light: 1 corners, 2 faces, 3 edges, 4 centre", vi: "Bật sáng: 1 đỉnh, 2 mặt, 3 cạnh, 4 tâm"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 24
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 20
+readout:
+  - key: balls
+    label: {en: "Balls that you see on these places", vi: "Số quả cầu thấy ở các chỗ này"}
+    unit: ""
+    digits: 0
+  - key: boxes
+    label: {en: "Boxes that share each of them", vi: "Số hộp dùng chung mỗi quả"}
+    unit: ""
+    digits: 0
+  - key: own
+    label: {en: "Whole ions for this box", vi: "Số ion trọn vẹn của hộp này"}
+    unit: ""
+    digits: 0
+say:
+  corner:
+    en: "Large balls, chloride. {balls} corners with 1/8 each make {own}."
+    vi: "Quả cầu lớn, ion chloride. {balls} đỉnh, mỗi đỉnh 1/8, thành {own}."
+  face:
+    en: "Large balls, chloride. {balls} faces with 1/2 each make {own}. With the corners that is 4 chloride ions."
+    vi: "Quả cầu lớn, ion chloride. {balls} mặt, mỗi mặt 1/2, thành {own}. Cộng với các đỉnh là 4 ion chloride."
+  edge:
+    en: "Small balls, sodium. {balls} edges with 1/4 each make {own}."
+    vi: "Quả cầu nhỏ, ion natri. {balls} cạnh, mỗi cạnh 1/4, thành {own}."
+  centre:
+    en: "One small ball, sodium, and no other box has a part of it. With the edges that is 4 sodium ions."
+    vi: "Một quả cầu nhỏ, ion natri, và không hộp nào khác có phần ở nó. Cộng với các cạnh là 4 ion natri."
+# By hand: 8/8 = 1, 6/2 = 3, 12/4 = 3, 1/1 = 1.
+checks:
+  - in: {place: 1}
+    out: {balls: 8, boxes: 8, own: 1, say: corner}
+  - in: {place: 2}
+    out: {balls: 6, boxes: 2, own: 3, say: face}
+  - in: {place: 3}
+    out: {balls: 12, boxes: 4, own: 3, say: edge}
+  - in: {place: 4}
+    out: {balls: 1, boxes: 1, own: 1, say: centre}

@@ -1,0 +1,46 @@
+# P3, chapter 7. The chemical potential of an ideal gas, mu - mu° = RT ln(p/1 bar), against p and against log p.
+# mu° belongs to the chosen temperature. The still picture is figs/P3/p3-07-pressure-to-mu.py.
+inputs:
+  - key: s
+    label: {en: "log(<var>p</var>/<var>p</var>°)", vi: "log(<var>p</var>/<var>p</var>°)"}
+    min: -2
+    max: 1
+    step: 0.1
+    start: 0
+  - key: T
+    label: {en: "Temperature (°C)", vi: "Nhiệt độ (°C)"}
+    min: 0
+    max: 200
+    step: 25
+    start: 25
+readout:
+  - key: p
+    label: {en: "Pressure", vi: "Áp suất"}
+    unit: "bar"
+    digits: 2
+  - key: mu
+    label: {en: "<var>μ</var> − <var>μ</var>°", vi: "<var>μ</var> − <var>μ</var>°"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: ten
+    label: {en: "Each factor of ten", vi: "Mỗi lần nhân mười"}
+    unit: "kJ/mol"
+    digits: 2
+say:
+  start:
+    en: "At 1 bar the gas is at its start, and the logarithm is zero."
+    vi: "Ở 1 bar, khí ở mức gốc, và logarit bằng không."
+  low:
+    en: "Under 1 bar the gas lies under its start. On the left the curve falls away, on the right it is the same line as before."
+    vi: "Dưới 1 bar, khí nằm dưới mức gốc. Ở hình trái, đường cong rơi rất dốc; ở hình phải vẫn là đường thẳng cũ."
+  high:
+    en: "Above 1 bar the gas lies above its start. The next bar costs less than the last one, the next factor costs the same."
+    vi: "Trên 1 bar, khí nằm trên mức gốc. Thêm một bar nữa thì tốn ít hơn bar trước; nhân thêm một lần nữa thì tốn như cũ."
+# By hand at 25 °C: 0.008314463 x 298.15 x ln 10 = 2.47896 x 2.302585 = 5.708.
+checks:
+  - in: {s: 0, T: 25}
+    out: {p: 1, mu: 0, ten: 5.708009502430058, say: start}
+  - in: {s: -1, T: 25}
+    out: {p: 0.1, mu: -5.708009502430058, ten: 5.708009502430058, say: low}
+  - in: {s: 1, T: 100}
+    out: {p: 10, mu: 7.143866328464787, ten: 7.143866328464787, say: high}

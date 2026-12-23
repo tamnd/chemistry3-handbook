@@ -1,0 +1,11 @@
+key: wikipediazaitsev2026
+type: web
+title: "Zaytsev's rule"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Zaitsev%27s_rule"
+accessed: 2026-12-23
+open: true
+note: "Read for the history of the rule: Kazan, 1875, and Popov three years before. The papers that the page cites were not opened."
+uses:
+  - "O1/09: The history of the rule."

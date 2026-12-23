@@ -969,7 +969,7 @@
     vi: thế hoá học
   forms:
     en: [chemical potentials]
-  home: P3/07-what-pushes-matter
+  home: P3/07-what-pushes-matter/01-one-more-mole
   prerequisites: [gibbs-energy]
 - id: partial-molar-quantity
   term:
@@ -977,7 +977,7 @@
     vi: đại lượng mol riêng phần
   forms:
     en: [partial molar quantities, partial molar volume, partial molar volumes]
-  home: P3/07-what-pushes-matter
+  home: P3/07-what-pushes-matter/04-whose-millilitres
   prerequisites: [chemical-potential]
 - id: critical-point
   term:
@@ -985,7 +985,7 @@
     vi: điểm tới hạn
   forms:
     en: [critical points]
-  home: P3/08-gases-that-do-not-behave
+  home: P3/08-gases-that-do-not-behave/01-the-map-of-one-gas
   prerequisites: [real-gas]
 - id: virial-coefficient
   term:
@@ -993,14 +993,14 @@
     vi: hệ số virial
   forms:
     en: [virial coefficients]
-  home: P3/08-gases-that-do-not-behave
+  home: P3/08-gases-that-do-not-behave/03-a-series-with-a-meaning
   prerequisites: [real-gas]
 - id: fugacity
   term:
     en: fugacity
   forms:
     en: [fugacities]
-  home: P3/08-gases-that-do-not-behave
+  home: P3/08-gases-that-do-not-behave/04-the-corrected-pressure
   prerequisites: [chemical-potential, real-gas]
 - id: phase
   term:
