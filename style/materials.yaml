@@ -547,9 +547,9 @@ polarising-film:
   kit: light
   limits:
     middle: {amount: 2 pieces}
-  buy: {en: "a shop for teaching materials, or the lens of polarising sunglasses", vi: "cửa hàng thiết bị dạy học, hoặc mắt kính của kính râm phân cực"}
+  buy: {en: "a shop for teaching materials, or whole polarising sunglasses", vi: "cửa hàng thiết bị dạy học, hoặc dùng cả chiếc kính râm phân cực"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
-  note: "Never look at the sun through it, and not through two pieces either: it makes the light darker, but it does not protect an eye from the sun."
+  note: "Never look at the sun through it, and not through two pieces either: it makes the light darker, but it does not protect an eye from the sun. The sunglasses stay whole: nobody breaks or takes out a lens. Sunglasses do not take the place of safety glasses."
 old-disc:
   name: {en: "old disc (CD or DVD)", vi: "đĩa CD hoặc DVD cũ"}
   words: {en: ["old disc", "old discs", "disc", "CD", "DVD"], vi: ["đĩa cũ", "đĩa CD", "đĩa DVD"]}
