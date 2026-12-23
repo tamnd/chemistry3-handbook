@@ -1,0 +1,50 @@
+# A1, chapter 1. One link of the chain breaks, and the result moves away from the truth, or its bar grows. The numbers are invented.
+# The still picture is figs/A1/a1-01-break-one-link.py.
+inputs:
+  - key: link
+    label: {en: "Broken link (0 is none)", vi: "Mắt xích bị đứt (0 là không có)"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: value
+    label: {en: "Result", vi: "Kết quả"}
+    unit: "µg/kg"
+    digits: 1
+  - key: bar
+    label: {en: "Its bar, plus and minus", vi: "Thanh sai số, cộng và trừ"}
+    unit: "µg/kg"
+    digits: 1
+  - key: away
+    label: {en: "Away from the truth by", vi: "Lệch khỏi giá trị thật"}
+    unit: "µg/kg"
+    digits: 1
+say:
+  none:
+    en: "No link is broken. The result lies at the truth, and the bar is honest."
+    vi: "Không mắt xích nào đứt. Kết quả nằm đúng giá trị thật, và thanh sai số nói đúng."
+  sample:
+    en: "Sample: the bag was filled in the driest corner. The bar is as short as before, so nobody sees it."
+    vi: "Lấy mẫu: túi được lấy đầy ở góc khô nhất. Thanh sai số vẫn ngắn như trước, nên không ai thấy."
+  prepare:
+    en: "Prepare: a third of the analyte stays behind in the solid. The bar is as short as before."
+    vi: "Chuẩn bị: một phần ba chất phân tích còn lại trong chất rắn. Thanh sai số vẫn ngắn như trước."
+  measure:
+    en: "Measure: the detector is restless. The bar grows, and it still reaches the truth. This break shows itself."
+    vi: "Đo: đầu dò không ổn định. Thanh sai số dài ra và vẫn chạm tới giá trị thật. Lỗi này tự lộ ra."
+  compare:
+    en: "Compare: the standard is weaker than its label says. Each result is too high, and the bar is as short as before."
+    vi: "So sánh: chất chuẩn loãng hơn nhãn ghi. Mọi kết quả đều quá cao, còn thanh sai số vẫn ngắn như trước."
+# By hand: the truth is 20 and the bar 1.5. A third stays behind: 20 x 2/3 = 13.33. A standard with 0.8 of its label: 20/0.8 = 25.
+checks:
+  - in: {link: 0}
+    out: {value: 20, bar: 1.5, away: 0, say: none}
+  - in: {link: 1}
+    out: {value: 12, bar: 1.5, away: -8, say: sample}
+  - in: {link: 2}
+    out: {value: 13.333333333333334, bar: 1.5, away: -6.666666666666666, say: prepare}
+  - in: {link: 3}
+    out: {value: 22, bar: 6, away: 2, say: measure}
+  - in: {link: 4}
+    out: {value: 25, bar: 1.5, away: 5, say: compare}

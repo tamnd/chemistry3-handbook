@@ -17,7 +17,7 @@ The clock in three views. The glass of the third mixture turns blue after 120 s,
 - *Mechanism.* The elementary steps add up to the equation. A measured rate law can rule a mechanism out. It cannot show that the mechanism is true.
 - *The slowest step.* If one step is much slower than the others, the rate depends on this step and on what comes before it.
 - *Few and many.* The clock of a box with a few molecules shows another time in each run. A glass has so many that you cannot see any chance in it.
-- *The labs.* Your own glasses give the orders of the clock (@lab:fas-clock). The printed readings of 1921 give the half-life and the activation energy of $\ce{N2O5}$ (@lab:fas-n2o5).
+- *The labs.* Your own glasses give the orders of the clock (@lab:fas-clock). The printed numbers of 1921 give the half-life and the activation energy of $\ce{N2O5}$ (@lab:fas-n2o5).
 
 ## The formulas and their limits
 
