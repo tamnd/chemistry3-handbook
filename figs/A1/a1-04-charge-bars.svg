@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-04-charge-bars from figs/A1/a1-04-charge-bars.py, function bars; fig:spc-charge-bars -->
-<metadata id="m3-figure">{"name": "a1-04-charge-bars", "source": "figs/A1/a1-04-charge-bars.py", "function": "bars", "labels": ["fig:spc-charge-bars"], "sha256": "8dd95e6c89b65db743fc4dcbdf186a9996700518b97927a4d81bb710e486006d", "kind": "graph", "alt": "Three pairs of bars. At pH 2.50 plus is 0.023 and minus 0.010. At pH 2.97 both are 0.021. At pH 3.50 plus is 0.020 and minus 0.038. The plus bars are mostly sodium with a small part of oxonium on top."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-charge-bars", "source": "figs/A1/a1-04-charge-bars.py", "function": "bars", "labels": ["fig:spc-charge-bars"], "sha256": "91e984c416c601e20b7bdca4f1e6501f720b848f82e9f4a879e27f13d133e7cc", "kind": "graph", "alt": "Three pairs of bars. At pH 2.50 plus is 0.023 and minus 0.010. At pH 2.97 both are 0.021. At pH 3.50 plus is 0.020 and minus 0.038. The plus bars are mostly sodium with a small part of oxonium on top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

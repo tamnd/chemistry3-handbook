@@ -68,7 +68,7 @@ The United States Geological Survey analyses the water of rivers, wells and spri
 | Lemonade Spring, New Mexico, pH 1.9 | 21.94 | 32.85 | 12.6 plus | 34.54 and 32.85 |
 | spring at Red Mountain, California, pH 11.78 | 4.20 | 0.93 | 3.10 minus | 4.20 and 4.03 |
 
-The river closes to half a percent, with nine different ions in the sums. The two springs seem to break the law, until you put in the ion that the water itself made. Then the first closes to 5 percent and the second to 4 percent.
+The river closes to half a percent, with nine different ions in the sums. The two springs seem to break the law, until you put in the ion that the water itself made. Then the first closes to 5 percent and the second to 4 percent (@fig:spc-three-waters).
 :::
 
 ::: figure fig:spc-three-waters {fig=a1-04-three-waters width=1}
@@ -91,7 +91,7 @@ Who made the charges? Left, ethanoic acid with 0.1 mol/L: practically every oxon
 
 Now the two accounts can work together. The shares of @sec:spc-four-curves turn every form into $\alpha_i\,c_\mathrm{T}$, so the minus charge of the citric acid is
 $$ [\mathrm{H_2Cit^-}] + 2\,[\mathrm{HCit^{2-}}] + 3\,[\mathrm{Cit^{3-}}] = (\alpha_1 + 2\alpha_2 + 3\alpha_3)\,c_\mathrm{T} = \bar{z}\,c_\mathrm{T} . $$ {#eq:spc-charge-of-acid}
-There is the mean charge again. For any pH that you guess, you can compute both sides of the balance. Three guesses for the lemonade with soda are in @fig:spc-charge-bars and in the table.
+There is the mean charge again. For any pH that you guess, you can compute both sides of the balance. Three guesses for the lemonade with soda are in @fig:spc-charge-bars and in the table, and in @fig:spc-bars-match you can make your own.
 
 | Guess pH | plus: $[\ce{Na+}] + h$ | $\bar{z}$ | minus: $\bar{z}\,c_\mathrm{T}$ | what is wrong |
 | --- | --- | --- | --- | --- |
@@ -117,7 +117,7 @@ There is a shorter account for people who like shortcuts. It counts only protons
 A **proton balance** sets two numbers equal, both counted from the particles that were put in and from water: the protons that have been taken up, and the protons that have been given away. A particle that gave two protons counts twice.
 :::
 
-Put citric acid into water. The starting line is $\mathrm{H_3Cit}$ and $\ce{H2O}$. Only the water can take a proton up, and it becomes $\ce{H3O+}$. Protons were given by the acid, once, twice or three times, and by the water that became $\ce{OH-}$:
+Citric acid goes into water. The starting line is $\mathrm{H_3Cit}$ and $\ce{H2O}$. Only the water can take a proton up, and it becomes $\ce{H3O+}$. Protons were given by the acid, once, twice or three times, and by the water that became $\ce{OH-}$:
 $$ [\ce{H3O+}] = [\mathrm{H_2Cit^-}] + 2\,[\mathrm{HCit^{2-}}] + 3\,[\mathrm{Cit^{3-}}] + [\ce{OH-}] . $$ {#eq:spc-proton-citric}
 This is the balance of charge without the sodium. For a salt it saves more.
 

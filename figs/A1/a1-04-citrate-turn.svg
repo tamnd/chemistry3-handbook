@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.1pt" height="122.09pt" viewBox="0 0 325.1 122.09">
 <!-- figure a1-04-citrate-turn from figs/A1/a1-04-citrate-turn.py, function citrate; fig:spc-citrate-turn -->
-<metadata id="m3-figure">{"name": "a1-04-citrate-turn", "source": "figs/A1/a1-04-citrate-turn.py", "function": "citrate", "labels": ["fig:spc-citrate-turn"], "sha256": "0215d4328ba35304446bcc1ac1f0dd1a7062a53a59c602d109411cf824ca693f", "kind": "molecule-3d", "alt": "Citric acid as balls and sticks, from the front and turned by 90 degrees. Three hydrogen atoms, one in each acid group, are on blue patches. The fourth OH group, in the middle of the molecule, has no patch."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-citrate-turn", "source": "figs/A1/a1-04-citrate-turn.py", "function": "citrate", "labels": ["fig:spc-citrate-turn"], "sha256": "d972089b9fb6cac88c6da2f0f6e716cf6529e513e4364f3ea10b64495a0e2e7a", "kind": "molecule-3d", "alt": "Citric acid as balls and sticks, from the front and turned by 90 degrees. Three hydrogen atoms, one in each acid group, are on blue patches. The fourth OH group, in the middle of the molecule, has no patch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

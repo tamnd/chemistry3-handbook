@@ -30,7 +30,7 @@ Bring everything to one side and call it the *surplus*, the plus charge minus th
 $$ S(h) = [\ce{Na+}] + h - \bar{z}(h)\,c_\mathrm{T} - \frac{K_\mathrm{w}}{h} . $$ {#eq:spc-surplus}
 Now walk from pH 0 to pH 14 and watch the pieces. The sodium stays as it is. The oxonium $h$ falls. The hydroxide rises. And the mean charge? On the ladder of @fig:spc-ladder each rung is $K/h$. When $h$ falls, every rung grows, so at every rung the crowd moves on to the form that has lost one proton more. No molecule has a reason to go back. So $\bar{z}$ rises.
 
-All changes push the surplus the same way: down. A line that only falls can pass through zero once. And it does pass, because at pH 0 the surplus is large and positive, and at pH 14 it is negative unless there is a great deal of sodium, and then it passes a little later (@fig:spc-one-crossing).
+All changes push the surplus the same way: down. A line that only falls can pass through zero once. And it does pass. At pH 0 the surplus is large and positive. At pH 14 it is negative, unless there is a great deal of sodium, and then it passes a little later (@fig:spc-one-crossing).
 
 ::: figure fig:spc-one-crossing {fig=a1-04-only-one-crossing width=1}
 The surplus of plus charge in 0.050 mol/L of citric acid, with no sodium, with 0.020 and with 0.100 mol/L. Each curve falls all the way and crosses zero once. The crossing is the pH.
@@ -91,7 +91,7 @@ Ethanoic acid has $\mathrm{p}K_\mathrm{a} = 4.757$ [@harveyacpka2026]. Solve the
 | $10^{-5}$ | 4.88 | 5.15 | 71 % |
 | $10^{-7}$ | 5.88 | 6.79 | 99 % |
 
-The short formula assumes that nearly all molecules are whole. At 0.1 mol/L this is right. At $10^{-5}$ most of them are split, and the formula promises more oxonium ions than there are molecules.
+The short formula assumes that nearly all molecules are whole. At 0.1 mol/L this is right. At $10^{-5}$ most of them are split, and the formula promises more oxonium ions than there are molecules (@fig:spc-short-fails).
 :::
 
 ::: figure fig:spc-short-fails {fig=a1-04-short-formula-fails width=1}
@@ -101,7 +101,7 @@ The pH of ethanoic acid when it gets thinner, to the right. The dashed line is t
 Look at the end of the dashed line in @fig:spc-short-fails. At $10^{-10}$ mol/L the short formula gives pH 7.4. An acid cannot do that. However thin it is, it adds a few protons to the water and takes none away. The real curve comes near 7 and never passes it.
 
 ::: misconception mis:spc-acid-above-seven (A thin acid can have a pH of 8)
-"Hydrochloric acid with $10^{-8}$ mol/L has pH 8." The minus logarithm of $10^{-8}$ is 8, and no step of the sum is wrong. But the sum counts only the protons of the acid, and pure water already has ten times as many. The line of @sec:spc-line counts both: $h = 10^{-8} + K_\mathrm{w}/h$, and the pH is 6.98. We found no study that says how common this answer is, and we do not claim that it is common.
+"Hydrochloric acid with $10^{-8}$ mol/L has pH 8." The minus logarithm of $10^{-8}$ is 8, and no step of the sum is wrong. But the sum counts only the protons of the acid, and pure water already has ten times as many. The line of @sec:spc-line counts both: $h = 10^{-8} + K_\mathrm{w}/h$, and the pH is 6.98. We found no study that says how common this answer is, and we do not claim that it is common. @fig:spc-thinner shows the thinning step by step.
 :::
 
 ::: figure fig:spc-thinner {fig=a1-04-thinner-and-thinner interactive=thinner-and-thinner width=1}

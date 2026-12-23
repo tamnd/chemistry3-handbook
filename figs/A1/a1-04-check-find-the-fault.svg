@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure a1-04-check-find-the-fault from figs/A1/a1-04-check-find-the-fault.py, function rows; fig:spc-check-fault -->
-<metadata id="m3-figure">{"name": "a1-04-check-find-the-fault", "source": "figs/A1/a1-04-check-find-the-fault.py", "function": "rows", "labels": ["fig:spc-check-fault"], "sha256": "8d1d513e2ee945e587d1b277af65922a6f2ba2aacc365479f533c7773eb33844", "kind": "drawing", "alt": "A, citric acid: H3O+ = H2Cit- + HCit2- + 3 Cit3- + OH-. B, baking soda: Na+ + H3O+ = CO2 + HCO3- + 2 CO3(2-) + OH-. C, ammonium chloride: NH4+ + H3O+ = OH-. D, calcium chloride: Ca2+ + H3O+ = 2 Cl- + OH-."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-check-find-the-fault", "source": "figs/A1/a1-04-check-find-the-fault.py", "function": "rows", "labels": ["fig:spc-check-fault"], "sha256": "c7f7134c098b734f68e2f94bff3ae8b760af7f72f532a132e17560298a4beee9", "kind": "drawing", "alt": "A, citric acid: H3O+ = H2Cit- + HCit2- + 3 Cit3- + OH-. B, baking soda: Na+ + H3O+ = CO2 + HCO3- + 2 CO3(2-) + OH-. C, ammonium chloride: NH4+ + H3O+ = OH-. D, calcium chloride: Ca2+ + H3O+ = 2 Cl- + OH-."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

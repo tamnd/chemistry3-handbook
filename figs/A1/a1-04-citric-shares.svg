@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-04-citric-shares from figs/A1/a1-04-citric-shares.py, function curves; fig:spc-citric-shares -->
-<metadata id="m3-figure">{"name": "a1-04-citric-shares", "source": "figs/A1/a1-04-citric-shares.py", "function": "curves", "labels": ["fig:spc-citric-shares"], "sha256": "166c96ffb7ebd51f7229c17abab3bc80e88ee34a19cd9769ef02c3d6cbbb1243", "kind": "graph", "alt": "Four curves against the pH from 0 to 9. The whole molecule falls from 100 percent. The form with one charge has a hill of 77 percent near pH 3.9, the form with two charges one of the same height near 5.6. The last form rises to 100 percent. Neighbours cross at pH 3.13, 4.76 and 6.40."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-citric-shares", "source": "figs/A1/a1-04-citric-shares.py", "function": "curves", "labels": ["fig:spc-citric-shares"], "sha256": "0dbd0f0d99be8937ee64611c2c9bde9336706b0f13a311970e80c0dec9f23272", "kind": "graph", "alt": "Four curves against the pH from 0 to 9. The whole molecule falls from 100 percent. The form with one charge has a hill of 77 percent near pH 3.9, the form with two charges one of the same height near 5.6. The last form rises to 100 percent. Neighbours cross at pH 3.13, 4.76 and 6.40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

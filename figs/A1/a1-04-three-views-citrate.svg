@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-04-three-views-citrate from figs/A1/a1-04-three-views-citrate.py, function views; fig:spc-three-views -->
-<metadata id="m3-figure">{"name": "a1-04-three-views-citrate", "source": "figs/A1/a1-04-three-views-citrate.py", "function": "views", "labels": ["fig:spc-three-views"], "sha256": "adcfa759139e2d61c96cc903b1add0441ff3ac1cbfc8ae60a2b4df0441b58f41", "kind": "three-views", "alt": "Three views. What you see: a glass of yellow lemonade. What the particles do: a crowd of a hundred dots, 39 pale with the digit 0, 59 light blue with the digit 1 and 2 darker with the digit 2. What the symbols say: the formulas of the four forms, with three, two, one and no protons to give."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-three-views-citrate", "source": "figs/A1/a1-04-three-views-citrate.py", "function": "views", "labels": ["fig:spc-three-views"], "sha256": "9bf1f1762b88f868aba1654b38b7f5d691fe94e91fa2d19c1820ade251c9a18d", "kind": "three-views", "alt": "Three views. What you see: a glass of yellow lemonade. What the particles do: a crowd of a hundred dots, 39 pale with the digit 0, 59 light blue with the digit 1 and 2 darker with the digit 2. What the symbols say: the formulas of the four forms, with three, two, one and no protons to give."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

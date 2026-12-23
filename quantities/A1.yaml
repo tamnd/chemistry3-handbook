@@ -57,6 +57,21 @@
   dim: 1
   unit: 1
   home: A1
+- symbol: h
+  name: concentration of the oxonium ion divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: A1
+- symbol: c_\mathrm{T}
+  name: total concentration of all forms of a substance
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1
+- symbol: S
+  name: surplus of plus charge over minus charge
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1/04-speciation
 - symbol: V
   name: volume
   dim: L^3

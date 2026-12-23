@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="229.71pt" viewBox="0 0 378.1 229.71">
 <!-- figure a1-04-ph-slider-crowd from figs/A1/a1-04-ph-slider-crowd.py, function slider; fig:spc-slider -->
-<metadata id="m3-figure">{"name": "a1-04-ph-slider-crowd", "source": "figs/A1/a1-04-ph-slider-crowd.py", "function": "slider", "labels": ["fig:spc-slider"], "sha256": "366532961885cd7af8cc2940a22038e4d2597b390b965cc424d2b501fd6b05a0", "kind": "graph", "alt": "Three crowds of a hundred dots at pH 3, 5 and 7. At pH 3 57 are whole and 42 have lost one proton. At pH 5 36 have lost one and 62 two. At pH 7 20 have lost two and 80 three. Below, the four curves of the shares against the pH with a line at each of the three values."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-ph-slider-crowd", "source": "figs/A1/a1-04-ph-slider-crowd.py", "function": "slider", "labels": ["fig:spc-slider"], "sha256": "e2f3272bd3e189bb76e4f48ca1bb8b2217889e0ee812d47433cfd87ba0d2d5c4", "kind": "graph", "alt": "Three crowds of a hundred dots at pH 3, 5 and 7. At pH 3 57 are whole and 42 have lost one proton. At pH 5 36 have lost one and 62 two. At pH 7 20 have lost two and 80 three. Below, the four curves of the shares against the pH with a line at each of the three values."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

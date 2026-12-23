@@ -32,7 +32,7 @@ $$ \alpha_0 + \alpha_1 + \alpha_2 + \dots = 1. $$ {#eq:spc-sum-one}
 The shares depend on the pH and on the constants. They do not depend on $c_\mathrm{T}$.
 :::
 
-The last sentence is easy to read over, and it is the most useful one. A drop of the drink and a bathtub of syrup have the same four shares if they have the same pH. Whoever knows the pH has the shares, and whoever wants the concentrations multiplies by $c_\mathrm{T}$.
+The last sentence is easy to read over, and it is the most useful one. A drop of the drink and a bathtub of syrup have the same four shares if they have the same pH. Whoever knows the pH has the shares, and whoever needs the concentrations multiplies by $c_\mathrm{T}$.
 
 ::: example ex:spc-shares-at-ph-5 (Four shares at pH 5)
 The constants of citric acid at 25 °C are $\mathrm{p}K_1 = 3.128$, $\mathrm{p}K_2 = 4.761$ and $\mathrm{p}K_3 = 6.396$ [@harveyacpka2026]. The pH is 5, so $h = 10^{-5}$.
@@ -52,7 +52,7 @@ Look at the exponents once more. You never needed $10^{-3.128}$. The rung is ten
 
 ## Four curves with a pencil {#sec:spc-four-curves}
 
-Do the same sum for eight values of the pH, and you have a table that you can draw (@fig:spc-shares-table). It takes a quarter of an hour. Do two of the rows yourself, for example pH 3 and pH 6. The next figure makes more sense afterwards.
+Do the same sum for eight values of the pH, and you have a table that you can draw (@fig:spc-shares-table). It takes a quarter of an hour. Do two of the rows yourself, for example pH 3 and pH 6. The curves of @fig:spc-citric-shares make more sense afterwards.
 
 ::: figure fig:spc-shares-table {fig=a1-04-shares-in-a-table width=1}
 The four shares of citric acid in percent, one row for each pH. The darker a field, the larger the share. The row for pH 5 is the example above.
@@ -64,7 +64,7 @@ The shares of the four forms of citric acid against the pH. Neighbours cross whe
 
 What does @fig:spc-citric-shares say? Follow one curve at a time. The whole molecule only goes down. The last ion only goes up. The two in the middle rise and fall again, because they are made from one side and used up on the other.
 
-Now look at the tops of the two hills. Neither reaches 100. The form $\mathrm{H_2Cit^-}$ is at its best near pH 3.9, half way between the two constants beside it, and even there it is only 77 percent of the acid. There is no pH at which a glass holds this ion alone. A chemist who writes "a solution of dihydrogen citrate" is speaking of what came out of the bottle, and not of the crowd in the glass.
+Now look at the tops of the two hills. Neither reaches 100. The form $\mathrm{H_2Cit^-}$ is at its best near pH 3.9, half way between the two constants beside it, and even there it is only 77 percent of the acid. There is no pH at which a glass holds this ion and no other form. A chemist who writes "a solution of dihydrogen citrate" is speaking of what came out of the bottle, and not of the crowd in the glass.
 
 In @fig:spc-slider the crowd turns over under your hand.
 
@@ -108,7 +108,7 @@ If the form with all its protons has no charge, then $-\bar{z}$ is the mean char
 
 For pH 5 the four shares give $\bar{z} = 0.355 + 2 \times 0.6155 + 3 \times 0.0247 = 1.66$. No molecule has 1.66 charges. The number is a mean, like 1.7 children in a family. But a litre with $c_\mathrm{T} = 0.050$ mol of citric acid carries $1.66 \times 0.050 = 0.083$ mol of minus charge on the acid, and this is a real amount of charge.
 
-Some acids begin with a charge. The ammonium ion $\ce{NH4+}$ has charge +1 when it has all its protons. Then the mean charge of the particle is $1 - \bar{z}$. So write down first what the full form carries, and take away $\bar{z}$.
+Some acids begin with a charge. The ammonium ion $\ce{NH4+}$ has charge +1 when it has all its protons. Then the mean charge of the particle is $1 - \bar{z}$. So write down first what the full form carries, and take away $\bar{z}$. Over the whole pH range the mean charge makes a curve that you can read like a stair (@fig:spc-stairs).
 
 ::: figure fig:spc-stairs {fig=a1-04-mean-charge-stairs width=1}
 The mean charge against the pH. Phosphoric acid climbs stairs, and you can stand on each. Citric acid climbs a ramp. Both end at 3.

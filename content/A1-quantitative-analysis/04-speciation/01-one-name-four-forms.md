@@ -6,7 +6,7 @@ Ten grams of citric acid go into a litre of water. Where is the citric acid now?
 
 The question has two good answers, and they do not fit together. The first is: it is all there. Nothing has left the glass, and a chemist who boils the water away can have the ten grams back. The second is: some of it is gone. If you could look at the particles one by one, you would find molecules of citric acid, but you would also find ions that are no longer citric acid.
 
-Both speakers are right, because they use the name for two different things. The first means the *substance*. The second means the *particle*.
+Both speakers are right, because they use the name for two different things. The first means the *substance*. The second means the *particle* (@fig:spc-three-views).
 
 ::: figure fig:spc-three-views {fig=a1-04-three-views-citrate width=1}
 A lemonade with 0.050 mol/L of citric acid. In the middle are 100 of its molecules at pH 3.3: 39 are whole, 59 have lost one proton and 2 have lost two. The water and the partners with the plus charge are left out.
@@ -20,7 +20,7 @@ The word on the label is the name of what was weighed. Weighing, buying, paying 
 The *forms* of a substance in a solution are the different particles that it becomes there and that change into one another quickly. The **speciation** of the solution is the list of its forms with the share of each. The *total concentration* $c_\mathrm{T}$ counts all forms together, as if nothing had happened to the molecules that were put in.
 :::
 
-For citric acid, the list has four entries: $\mathrm{H_3Cit}$, $\mathrm{H_2Cit^-}$, $\mathrm{HCit^{2-}}$ and $\mathrm{Cit^{3-}}$. "Cit" is no element. It is a short sign for the skeleton with everything that stays on it. All four have the same six carbon atoms and the same fourth OH, and they differ only in three protons.
+For citric acid, the list has four entries: $\mathrm{H_3Cit}$, $\mathrm{H_2Cit^-}$, $\mathrm{HCit^{2-}}$ and $\mathrm{Cit^{3-}}$. "Cit" is no element. It is a short sign for the skeleton with everything that stays on it. All four have the same six carbon atoms and the same fourth OH, and they differ only in three protons (@fig:spc-citrate-turn).
 
 ::: figure fig:spc-citrate-turn {fig=a1-04-citrate-turn interactive=citrate-turn width=1}
 Citric acid in space, with the protons that can leave drawn in blue. In print you see it from two sides. In the web edition you turn it, and you take the protons off and put them back.
@@ -45,12 +45,12 @@ A hundred molecules of citric acid at pH 2, 4, 5.5 and 8. The colour and the num
 At pH 2, the pH of a sour lemon, 93 of them are whole. At pH 4 the largest group has lost one proton, at pH 5.5 two, at pH 8 all three. So the question "Is there citric acid in it?" is one for the label. For the crowd you must ask "At which pH?".
 
 ::: misconception mis:spc-label-is-particle (The name on the label is the particle in the water)
-"The solution contains citric acid, so it contains $\mathrm{H_3Cit}$." A study of how analytical chemistry is learned and taught describes that students mix up the substance that was put in with the form that is there [@domenech2010]. The language helps the mistake, because one name serves for both. A useful habit: when you read a name in a report, ask whether somebody could weigh it. What can be weighed is a substance. @sec:spc-crowd shows the forms.
+"The solution contains citric acid, so it contains $\mathrm{H_3Cit}$." In Valencia, 77 students of chemistry and chemical engineering saw the spectra of one solution at different pH. Not one of them named what the curves showed, an indicator that changes its form. The authors suspect that a deeper confusion lies behind this, between a substance and its species [@domenech2010]. The language helps the mistake, because one name serves for both. A useful habit: when you read a name in a report, ask whether somebody could weigh it. What can be weighed is a substance. @sec:spc-crowd shows the forms.
 :::
 
 ## What each form can do {#sec:spc-what-each-does}
 
-Why should anybody care? Because the forms behave differently, and often only one of them does the thing that you want.
+Why should anybody care? Because the forms behave differently, and often only one of them does the thing that you want (@fig:spc-what-each-does).
 
 ::: figure fig:spc-what-each-does {fig=a1-04-which-form-does-what width=1}
 Four forms, four sets of abilities. A form can give as many protons as it has left, and it can take as many as it has lost.

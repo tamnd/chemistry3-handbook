@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-04-bars-must-match from figs/A1/a1-04-bars-must-match.py, function bars; fig:spc-bars-match -->
-<metadata id="m3-figure">{"name": "a1-04-bars-must-match", "source": "figs/A1/a1-04-bars-must-match.py", "function": "bars", "labels": ["fig:spc-bars-match"], "sha256": "9e5b2cf9bbb48e4e20417fa54eb0058a5cbe170523429a3885c66f8cdabae840", "kind": "graph", "alt": "Three pairs of equal bars. Without sodium, pH 2.24, both are 0.006. With 0.020 mol/L of sodium, pH 2.97, both are 0.021. With 0.100 mol/L, pH 5.58, both are 0.100. The plus bars are sodium and oxonium, the minus bars are the ions of citric acid."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-bars-must-match", "source": "figs/A1/a1-04-bars-must-match.py", "function": "bars", "labels": ["fig:spc-bars-match"], "sha256": "60ef22f42eca58934b7487743df132f680d190795f1ea53ff2467cbb655f9878", "kind": "graph", "alt": "Three pairs of equal bars. Without sodium, pH 2.24, both are 0.006. With 0.020 mol/L of sodium, pH 2.97, both are 0.021. With 0.100 mol/L, pH 5.58, both are 0.100. The plus bars are sodium and oxonium, the minus bars are the ions of citric acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

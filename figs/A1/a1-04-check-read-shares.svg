@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="168.42pt" viewBox="0 0 378.1 168.42">
 <!-- figure a1-04-check-read-shares from figs/A1/a1-04-check-read-shares.py, function curves; fig:spc-check-shares -->
-<metadata id="m3-figure">{"name": "a1-04-check-read-shares", "source": "figs/A1/a1-04-check-read-shares.py", "function": "curves", "labels": ["fig:spc-check-shares"], "sha256": "48bf324322a538fb952fc0a3cf32924d409472f7d0cffed801f97f328628521c", "kind": "graph", "alt": "Three curves against the pH from 0 to 9, named a, b and c. Curve a falls and crosses the rising curve b at pH 2.95. Curve b has a hill and crosses the rising curve c at pH 5.41."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-check-read-shares", "source": "figs/A1/a1-04-check-read-shares.py", "function": "curves", "labels": ["fig:spc-check-shares"], "sha256": "2afe63bb150cdc29cfa917d4bc7bc294c97662f1aaaf83b7049c87c5522fab0e", "kind": "graph", "alt": "Three curves against the pH from 0 to 9, named a, b and c. Curve a falls and crosses the rising curve b at pH 2.95. Curve b has a hill and crosses the rising curve c at pH 5.41."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
