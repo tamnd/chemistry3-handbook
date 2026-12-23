@@ -26,11 +26,11 @@ Take two readings, say those at 15 and at 60 minutes. Ask two questions. How far
 
 We call the angle $\alpha$ (say "alpha") and the time $t$. The change of the angle is written $\Delta\alpha$, "delta alpha". The sign $\Delta$ stands for the words "the change of". It is always the later value minus the earlier one:
 
-$$ \Delta\alpha = 35.75^\circ - 43.75^\circ = -8.00^\circ, \qquad \Delta t = \qty{60}{min} - \qty{15}{min} = \qty{45}{min}. $$
+$$ \Delta\alpha = \qty{35.75}{}^\circ - \qty{43.75}{}^\circ = -\qty{8.00}{}^\circ, \qquad \Delta t = \qty{60}{min} - \qty{15}{min} = \qty{45}{min}. $$
 
 Divide the first by the second, and you know how far the angle goes in one minute:
 
-$$ \frac{\Delta\alpha}{\Delta t} = \frac{-8.00^\circ}{\qty{45}{min}} = -0.178\ \frac{{}^\circ}{\mathrm{min}}. $$ {#eq:slo-mean-rate}
+$$ \frac{\Delta\alpha}{\Delta t} = \frac{-\qty{8.00}{}^\circ}{\qty{45}{min}} = -\qty{0.178}{}\ \frac{{}^\circ}{\mathrm{min}}. $$ {#eq:slo-mean-rate}
 
 Say it aloud: "delta alpha over delta t is minus 0.178 degrees per minute". This is the [mean rate]{.idx} of the change from 15 to 60 minutes. The word average rate means the same. On the graph of @fig:slo-rise-and-run it is the slope of the straight line through the two points: the way up or down, divided by the way to the right. Many books call it rise over run.
 
@@ -66,9 +66,9 @@ Now you can settle the quarrel about the air. Each friend has a slope, and @fig:
 
 ::: example ex:slo-mlo (Falling or rising?)
 From May to September 2025 the clock ran 123 days. That is $123/365 = 0.337$ of a year. The $\ce{CO2}$ changed by $424.11 - 429.66 = -5.55$ ppm, so the mean rate is
-$$ \frac{-5.55\ \mathrm{ppm}}{0.337\ \mathrm{yr}} = -16.5\ \mathrm{ppm/yr}. $$
+$$ \frac{-\qty{5.55}{}\ \mathrm{ppm}}{\qty{0.337}{}\ \mathrm{yr}} = -\qty{16.5}{}\ \mathrm{ppm/yr}. $$
 From May 2024 to May 2025 it changed by $429.66 - 426.62 = +3.04$ ppm in one year:
-$$ \frac{+3.04\ \mathrm{ppm}}{1\ \mathrm{yr}} = +3.04\ \mathrm{ppm/yr}. $$
+$$ \frac{+\qty{3.04}{}\ \mathrm{ppm}}{1\ \mathrm{yr}} = +\qty{3.04}{}\ \mathrm{ppm/yr}. $$
 A longer look gives a similar answer. May 1995 had 363.16 ppm. In 30 years the air gained 66.50 ppm, and $66.50/30 = 2.22$ ppm per year.
 :::
 

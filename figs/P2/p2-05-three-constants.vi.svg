@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure p2-05-three-constants from figs/P2/p2-05-three-constants.py, function three_constants; fig:far-three-constants -->
-<metadata id="m3-figure">{"name": "p2-05-three-constants", "source": "figs/P2/p2-05-three-constants.py", "function": "three_constants", "labels": ["fig:far-three-constants"], "sha256": "7b9d35c52f8355cd809fa9872f20fc18ce52802cdde3b38fee8cd47054c4057d", "kind": "graph", "sidecar": "35a8c8fa0d0a770a4ae54fb87cc7df5195e9d0ceafeb7684e382445a46795493", "alt": "A scale of K from 0.1 to 10 with factors of ten. Three dots, one for each way to write the equation of the same tube: 0.148 for one N2O4 into two NO2, 0.38 for one half N2O4 into one NO2, and 6.8 for two NO2 into one N2O4. The first and the last lie equally far from 1, on its two sides."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-three-constants", "source": "figs/P2/p2-05-three-constants.py", "function": "three_constants", "labels": ["fig:far-three-constants"], "sha256": "7b9d35c52f8355cd809fa9872f20fc18ce52802cdde3b38fee8cd47054c4057d", "kind": "graph", "sidecar": "9ac74c0b59d9e9e92396422fef563d66c05a343fc8da9f7b83c81fbcc5abcd64", "alt": "A scale of K from 0.1 to 10 with factors of ten. Three dots, one for each way to write the equation of the same tube: 0.148 for one N2O4 into two NO2, 0.38 for one half N2O4 into one NO2, and 6.8 for two NO2 into one N2O4. The first and the last lie equally far from 1, on its two sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -30,7 +30,7 @@ Vôi đi vòng giữa hai bình ở hai phía của nhiệt độ đổi chiều
 
 Chỗ khó không nằm ở $\Delta G$. Bình nóng làm các hạt đặc lại và bịt kín các lỗ nhỏ của chúng, và sau 20 đến 30 vòng, vôi chỉ còn hút được khoảng một phần mười những gì nó có thể hút [@erans2016]. Nhiệt động lực học cho bạn biết điều gì làm được, còn nhà hoá học phải tìm ra một vật liệu chịu đựng nổi việc đó.
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. Một đoạn phim về một phản ứng hoá học chạy ngược, và bạn chỉ xem được nó qua một kính hiển vi rất mạnh: năm phân tử, trong một phần triệu giây. Có ai biết được là nó chạy ngược không? Cần bao nhiêu phân tử, và trong bao lâu?
 2. Có người nói: "Sự tiến hoá tạo ra những sinh vật phức tạp từ những sinh vật đơn giản, nên nó vi phạm định luật thứ hai." Bạn trả lời thế nào trong hai câu? Và câu hỏi nào của người ấy vẫn là một câu hỏi hay?

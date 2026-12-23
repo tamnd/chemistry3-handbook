@@ -17,7 +17,7 @@ Một phương trình sai làm lệch cân. Carbon màu sẫm, oxygen có chấm
 :::
 
 ::: exercise exr:eqp-butane {level=1 kind=computation}
-Bật lửa đốt butane (butan), $\ce{C4H10}$, thành carbon dioxide và nước. Hãy cân bằng phương trình bằng cách đặt chữ cho bốn con số, như ta đã làm với ethanol. *Một* phân tử butane lấy bao nhiêu phân tử oxygen?
+Chiếc bật lửa đốt butane (butan), $\ce{C4H10}$, thành carbon dioxide và nước. Hãy cân bằng phương trình bằng cách đặt chữ cho bốn con số, như ta đã làm với ethanol. *Một* phân tử butane lấy bao nhiêu phân tử oxygen?
 :::
 
 ::: exercise exr:eqp-three-grams {level=1 kind=computation}
@@ -57,7 +57,7 @@ Bốn lượng chất theo độ tiến triển. Phản ứng kết thúc ở 1,
 :::
 
 ::: exercise exr:eqp-methane-box {level=2 kind=context}
-Hộp bên trái trong @fig:eqp-problem-methane-box có methane và không đủ oxygen. Hãy vẽ hộp bên phải, khi phần nhiều nhất có thể cháy thành $\ce{CO2}$ và $\ce{H2O}$. Sau đó đếm số phân tử ở hai bên. Số phân tử có được bảo toàn không?
+Hộp bên trái trong @fig:eqp-problem-methane-box có methane và không đủ oxygen. Hãy vẽ hộp bên phải, khi methane cháy được nhiều nhất có thể, thành $\ce{CO2}$ và $\ce{H2O}$. Sau đó đếm số phân tử ở hai bên. Số phân tử có được bảo toàn không?
 
 ::: figure fig:eqp-problem-methane-box {fig=p2-01-problem-methane-box width=0.8}
 Methane và oxygen trước khi có tia lửa. Hộp còn lại dành cho bạn.
@@ -68,7 +68,7 @@ Methane và oxygen trước khi có tia lửa. Hộp còn lại dành cho bạn.
 Trong phòng thí nghiệm, người ta dùng ion permanganate màu tím để tìm xem dung dịch có bao nhiêu sắt. Một người bạn cho bạn xem phương trình của bạn ấy:
 <!-- chb:allow Q003 the problem asks the reader to find the fault in the charge -->
 $$ \ce{MnO4- + Fe^2+ + 8H+ -> Mn^2+ + Fe^3+ + 4H2O} $$
-Bạn ấy đã kiểm tra từng nguyên tử hai lần. Lỗi ở đâu? Hãy sửa nó, và nói bằng lời xem bao nhiêu electron đi từ sắt sang mangan.
+Bạn ấy đã kiểm tra từng nguyên tử hai lần. Lỗi ở đâu? Hãy sửa nó, và nói bằng lời xem bao nhiêu electron đi từ sắt sang manganese (mangan).
 :::
 
 ::: exercise exr:eqp-unknown-gas {level=2 kind=data}

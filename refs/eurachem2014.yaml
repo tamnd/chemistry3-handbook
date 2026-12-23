@@ -1,0 +1,14 @@
+key: eurachem2014
+type: report
+authors: [Bertil Magnusson, Ulf Örnemark]
+title: "Eurachem Guide: The Fitness for Purpose of Analytical Methods, a Laboratory Guide to Method Validation and Related Topics"
+publisher: Eurachem
+edition: 2
+year: 2014
+isbn: 978-91-87461-59-0
+url: https://www.eurachem.org
+accessed: 2026-12-23
+open: true
+note: The two are the editors for a working group of Eurachem. Read are the parts on what validation is, why it is needed, and the table with four kinds of questions and the tests that each of them needs.
+uses:
+  A1/14: "What method validation means, and which tests a question needs."

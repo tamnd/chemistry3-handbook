@@ -1,0 +1,11 @@
+key: livingstone1963
+type: report
+authors: [Daniel A. Livingstone]
+title: "Data of Geochemistry, sixth edition, Chapter G: Chemical Composition of Rivers and Lakes"
+publisher: U.S. Geological Survey
+number: Professional Paper 440-G
+year: 1963
+url: https://pubs.usgs.gov/publication/pp440G
+accessed: 2026-12-23
+open: true
+note: "Analyses of rivers from all continents, taken from older papers. Our data set rivers-1963 has 40 rows of it. Page G8 says what the balance of anions and cations can show and what it cannot. The head of Table 63 (Angola, page G34) says: The agreement of anion and cation equivalent sums suggests that the sodium figures have been obtained by calculation."

@@ -1,0 +1,58 @@
+# P3, chapter 11. A box with a wall of bars: water on the left, sugar water on the right. In each step one molecule of water passes. The steps are
+# a drawing and not a computation: the order of the passages was written by hand so that more go to the right at first and as many go both ways at
+# the end. The still picture is figs/P3/p3-11-osmosis-in-box-3d.py. The sizes are not to scale.
+uses: space
+inputs:
+  - key: k
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 20
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: -28
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: -24
+readout:
+  - key: right
+    label: {en: "Water that went to the sugar", vi: "Số phân tử nước đã sang phía có đường"}
+    unit: ""
+    digits: 0
+  - key: left
+    label: {en: "Water that came back", vi: "Số phân tử nước đã quay lại"}
+    unit: ""
+    digits: 0
+  - key: net
+    label: {en: "More on the sugar side", vi: "Phía có đường nhiều thêm"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "Six large molecules of sugar are on the right. Look at the gaps in the wall. Then go on step by step and count."
+    vi: "Sáu phân tử đường lớn ở bên phải. Hãy nhìn các khe trên vách. Rồi đi từng bước và đếm."
+  more:
+    en: "Water passes in both directions, but more of it goes to the sugar. No sugar has passed."
+    vi: "Nước đi qua theo cả hai chiều, nhưng sang phía có đường nhiều hơn. Không phân tử đường nào đi qua."
+  even:
+    en: "Now as many go to the right as to the left. The traffic goes on, and the numbers on the two sides stay about the same."
+    vi: "Bây giờ số đi sang phải bằng số đi sang trái. Nước vẫn đi qua, còn số phân tử ở hai bên gần như không đổi."
+# counted again in Python from the same order of passages
+checks:
+  - in: {k: 0, turn: -28, tilt: -24}
+    out: {right: 0, left: 0, net: 0, say: start}
+  - in: {k: 3, turn: -28, tilt: -24}
+    out: {right: 2, left: 1, net: 1, say: more}
+  - in: {k: 11, turn: -28, tilt: -24}
+    out: {right: 8, left: 3, net: 5, say: more}
+  - in: {k: 12, turn: -28, tilt: -24}
+    out: {right: 8, left: 4, net: 4, say: even}
+  - in: {k: 20, turn: -28, tilt: -24}
+    out: {right: 12, left: 8, net: 4, say: even}

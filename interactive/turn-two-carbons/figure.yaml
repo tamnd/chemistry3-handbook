@@ -1,0 +1,49 @@
+# I1, chapter 8. A piece of diamond and a piece of graphite to turn, at one scale. The edges of the cells are those of the still
+# picture: diamond a = 356.7 pm (refs/swanson1953.yaml), graphite a = 246.4 pm
+# and c = 671.1 pm, which is two sheets (refs/handbookgraphite.yaml).
+# The still picture is figs/I1/i1-08-one-element-many-faces.py, diamond-and-graphite-3d.
+uses: space
+inputs:
+  - key: solid
+    label: {en: "Solid: 0 diamond, 1 graphite", vi: "Chất rắn: 0 kim cương, 1 than chì"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 16
+readout:
+  - key: near
+    label: {en: "Bonds of the dark atom", vi: "Số liên kết của nguyên tử sẫm màu"}
+    digits: 0
+  - key: d
+    label: {en: "Length of a bond", vi: "Độ dài một liên kết"}
+    unit: "pm"
+    digits: 1
+  - key: room
+    label: {en: "Room for one mole of atoms", vi: "Thể tích của một mol nguyên tử"}
+    unit: "cm³"
+    digits: 2
+say:
+  diamond:
+    en: "Four bonds to the corners of a tetrahedron. Turn it: from no side do you find a plane without bonds across it."
+    vi: "Bốn liên kết hướng tới các đỉnh của một tứ diện. Hãy xoay: từ phía nào cũng không có mặt phẳng nào không có liên kết cắt qua."
+  graphite:
+    en: "Three bonds in the sheet, and none to the next sheet. The gap is more than twice as wide as a bond is long."
+    vi: "Ba liên kết trong lớp, và không có liên kết nào sang lớp bên. Khe giữa hai lớp rộng hơn hai lần độ dài một liên kết."
+# From a second program (Python). By hand for diamond: 3.567^3 = 45.38 cubic angstroms for 8 atoms, times 0.60221 is 3.416 cm3.
+checks:
+  - in: {solid: 0, turn: 20, tilt: 16}
+    out: {near: 4, d: 154.4556307649546, room: 3.4164120375260447, say: diamond}
+  - in: {solid: 1, turn: 20, tilt: 16}
+    out: {near: 3, d: 142.2591063283238, room: 5.312392911751673, say: graphite}

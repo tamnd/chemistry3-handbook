@@ -1,0 +1,1 @@
+- Fixed: E1 Section 10.6, the safety box of the milk glue lab fits on its page again: what to do when a child has swallowed something small stands in it once, for the battery, a coin and a paper clip together.
