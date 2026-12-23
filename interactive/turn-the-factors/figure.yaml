@@ -16,7 +16,7 @@ inputs:
     start: 2
 readout:
   - key: front
-    label: {en: "Number in front of the power of ten", vi: "Số đứng trước lũy thừa của 10"}
+    label: {en: "Number in front of the power of ten", vi: "Số đứng trước luỹ thừa của 10"}
     digits: 1
   - key: power
     label: {en: "Power of ten", vi: "Số mũ của 10"}
@@ -24,16 +24,16 @@ readout:
 say:
   both:
     en: "Both unwanted units have left. The unit is litres per mole and second, and you can stop."
-    vi: "Cả hai đơn vị thừa đã mất. Đơn vị là lít trên mol và giây, và bạn có thể dừng."
+    vi: "Cả hai đơn vị thừa đã ra đi. Đơn vị còn lại là lít trên mol và giây, và bạn dừng được rồi."
   first:
     en: "The molecules have left. The cubic centimetres have not: they stand on top twice."
-    vi: "Phân tử đã mất. Xentimet khối thì chưa: nó đứng hai lần ở trên."
+    vi: "Phân tử đã ra đi. Xentimét khối thì chưa: nó nằm ở tử số hai lần."
   second:
     en: "The cubic centimetres have left. The molecules have not: they stand below twice."
-    vi: "Xentimet khối đã mất. Phân tử thì chưa: nó đứng hai lần ở dưới."
+    vi: "Xentimét khối đã ra đi. Phân tử thì chưa: nó nằm ở mẫu số hai lần."
   none:
     en: "Nothing has left. The result is still the same quantity, but nobody can use this unit."
-    vi: "Chưa đơn vị nào mất. Kết quả vẫn là đại lượng ấy, nhưng không ai dùng được đơn vị này."
+    vi: "Chưa đơn vị nào ra đi. Kết quả vẫn là đại lượng ấy, nhưng chẳng ai dùng được đơn vị này."
 checks:
   - in: {a: 1, b: 1}
     out: {front: 1.1, power: 7, say: both}

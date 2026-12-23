@@ -72,7 +72,7 @@ Michael Faraday did not know what an electron is. Nobody did. He knew only that 
 Faraday melted tin chloride in a glass tube with a knob of platinum wire at its bottom. He let a current go through the melt, and the *same* current through water, where he caught the gas. The wire weighed 20 grains before and 23.2 grains after, so 3.2 grains of tin had come. The gas had a volume of 3.85 cubic inches, which is 0.49742 grain of water [@faraday1849, paragraphs 789 to 791].
 
 He compared the two. If 0.49742 goes with 3.2, then 9 of water goes with
-$$ 9 \times \frac{3.2}{0.49742} = 57.9 $$
+$$ 9 \times \frac{\qty{3.2}{}}{\qty{0.49742}{}} = \qty{57.9}{} $$
 of tin. The books of chemistry of his time had 58 or 57.9 for it. The mean of four such experiments was 58.53.
 :::
 
