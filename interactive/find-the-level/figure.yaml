@@ -1,0 +1,41 @@
+# Q1, chapter 2. An electron in a well of 1 nm with walls of 5 eV. The curve begins in the left wall as a tail and follows the wave equation to the right for the energy that you set.
+# It is a state only when it lies down again in the right wall. The curve is exact, not drawn with the pencil of 0.05 nm. The still picture is figs/Q1/q1-02-find-the-level.py.
+inputs:
+  - key: energy
+    label: {en: "Trial energy, eV", vi: "Năng lượng thử, eV"}
+    min: 0.05
+    max: 4.95
+    step: 0.01
+    start: 0.9
+readout:
+  - key: nodes
+    label: {en: "Places where the curve cuts the axis", vi: "Số chỗ đường cong cắt trục"}
+    digits: 0
+  - key: end
+    label: {en: "Height at the right edge, compared with the hills in the well", vi: "Độ cao ở mép phải, so với các ngọn đồi trong giếng"}
+    digits: 2
+say:
+  near:
+    en: "A level is very close to this energy. The tail sinks down first, and it runs away only farther out."
+    vi: "Có một mức rất gần năng lượng này. Cái đuôi hạ xuống trục trước, và chỉ chạy vọt đi khi ra xa hơn."
+  up:
+    en: "The tail runs away upward. This is no state. Change the energy."
+    vi: "Cái đuôi chạy vọt lên trên. Đây không phải là một trạng thái. Hãy đổi năng lượng."
+  down:
+    en: "The tail runs away downward. This is no state. Change the energy."
+    vi: "Cái đuôi chạy vọt xuống dưới. Đây không phải là một trạng thái. Hãy đổi năng lượng."
+checks:
+  - in: {energy: 0.9}
+    out: {end: -51.3491925623, nodes: 1, say: down}
+  - in: {energy: 0.27}
+    out: {end: 1.41494752465, nodes: 0, say: near}
+  - in: {energy: 0.28}
+    out: {end: -6.33430143333, nodes: 1, say: down}
+  - in: {energy: 1.08}
+    out: {end: 0.68949281985, nodes: 2, say: near}
+  - in: {energy: 2.38}
+    out: {end: -0.0606553721166, nodes: 3, say: near}
+  - in: {energy: 4.06}
+    out: {end: -0.0590185923714, nodes: 4, say: near}
+  - in: {energy: 4.95}
+    out: {end: 6.09086508937, nodes: 4, say: up}

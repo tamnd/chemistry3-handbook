@@ -1,0 +1,48 @@
+# Q1, chapter 7. The states 1 and 2 of a flat box in one mixture, in a box whose right half lies higher by 2 units, and the
+# energy of the mixture against the ratio c2/c1. The still picture is figs/Q1/q1-07-mix-two.py.
+inputs:
+  - key: t
+    label: {en: "Ratio <var>c</var>₂/<var>c</var>₁", vi: "Tỉ số <var>c</var>₂/<var>c</var>₁"}
+    min: -1
+    max: 1.5
+    step: 0.01
+    start: 0.5
+readout:
+  - key: energy
+    label: {en: "Energy, in units of <var>E</var>₁", vi: "Năng lượng, theo đơn vị <var>E</var>₁"}
+    unit: ""
+    digits: 4
+  - key: left
+    label: {en: "Chance to find the electron on the left", vi: "Xác suất gặp electron ở nửa trái"}
+    unit: "%"
+    digits: 1
+say:
+  other:
+    en: "The mixture leans toward the high floor. This costs more than no mixing."
+    vi: "Hỗn hợp nghiêng về phía sàn cao. Như vậy tốn hơn khi không trộn."
+  none:
+    en: "This is state 1 with nothing mixed in. Its energy is 2."
+    vi: "Đây là trạng thái 1, chưa trộn gì. Năng lượng của nó là 2."
+  best:
+    en: "This is the lowest place. A small turn of the knob changes almost nothing."
+    vi: "Đây là chỗ thấp nhất. Xoay nhẹ núm gần như không làm thay đổi gì."
+  good:
+    en: "The mixture leans toward the low floor, and its energy is lower than 2."
+    vi: "Hỗn hợp nghiêng về phía sàn thấp, và năng lượng của nó thấp hơn 2."
+  much:
+    en: "This is too much of state 2. Its waves cost more than the low floor gives."
+    vi: "Trạng thái 2 đã quá nhiều. Các sóng của nó tốn hơn phần mà sàn thấp mang lại."
+# By hand: the energy is (2 + 5 t^2 - 2 t 8/(3 pi)) / (1 + t^2). At t = 0.5 it is (3.25 - 0.848826)/1.25 = 1.920939.
+# The chance on the left is 1/2 + t 8/(3 pi) / (1 + t^2). At t = 0.5 it is 0.5 + 0.424413/1.25 = 0.839530.
+# The checks have more digits than the sums by hand; a program found them by integration, apart from the figure.
+checks:
+  - in: {t: 0.5}
+    out: {energy: 1.92093890947, left: 83.9530545263, say: good}
+  - in: {t: 0}
+    out: {energy: 2, left: 50, say: none}
+  - in: {t: 0.26}
+    out: {energy: 1.77651769498, left: 70.6720545542, say: best}
+  - in: {t: 1}
+    out: {energy: 2.65117363684, left: 92.4413181578, say: much}
+  - in: {t: -0.5}
+    out: {energy: 3.27906109053, left: 16.0469454737, say: other}

@@ -101,7 +101,7 @@ and the distance from there dies away with the constant $k_\mathrm{f} + k_\mathr
 Let $k_\mathrm{f} = 0.020$ and $k_\mathrm{r} = 0.030$ per minute. *Where does it rest, and when is it halfway there?*
 
 At rest the share of B is $0.020/0.050 = 0.40$. So 40 percent are B and 60 percent are A. The way is half done after
-$$ \frac{\ln 2}{0.050}\ \mathrm{min} = \qty{13.9}{min}. $$
+$$ \frac{\ln 2}{\qty{0.050}{}}\ \mathrm{min} = \qty{13.9}{min}. $$
 At this moment 20 percent are B. After 30 minutes it is $40 \times (1 - \mathrm{e}^{-1.5}) = 31$ percent.
 :::
 

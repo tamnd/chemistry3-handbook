@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 COLOURS = "real"
 
-LABELS = [("A", ["Highly flammable", "liquid and vapour."]), ("B", ["Toxic if swallowed."]), ("C", ["May intensify fire;", "oxidiser."]),
+LABELS = [("A", ["Highly flammable", "liquid and vapour."]), ("B", ["Toxic", "if swallowed."]), ("C", ["May intensify fire;", "oxidiser."]),
           ("D", ["Causes skin", "irritation."])]
 
 
