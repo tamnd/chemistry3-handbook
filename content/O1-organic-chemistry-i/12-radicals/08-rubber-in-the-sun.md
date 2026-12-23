@@ -29,7 +29,8 @@ The lab takes eight weeks, but you work on three days only, about 40 minutes eac
 - **The load is soft and hangs low:** a rolled-up towel, tied with string. It hangs a few centimetres above a low table or a stool, and on this lies another towel. While it hangs, no hand, no foot and no face is under it or beside the band.
 - **A band with a crack that you can see without a photograph gets no load.** You write "cracked" in its place in the table. That is a result.
 - **Shoot no bands,** at nobody and at nothing.
-- **In an eye:** if the end of a band has hit an eye, do not rub it. Go to a doctor or to the emergency department on the same day, also when it hurts only a little.
+- **In an eye:** if a band has hit an eye, do not rub it, and get medical help at once, also when it hurts only a little [@nhseye2026].
+- **The battery of the scale:** a kitchen scale can have a button battery in it, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Count:** sixteen bands before you begin, and sixteen at the end of each working day. If one is missing, look for it until it is found.
 - **Throw away:** at the end all bands go into the waste bin, wrapped in the paper sheet and closed with tape. Then wash your hands with soap and water.
 - **If something goes wrong, call the emergency number of your country.** Write the number here before you start: ______
@@ -44,9 +45,11 @@ The lab takes eight weeks, but you work on three days only, about 40 minutes eac
 | A paper bag, cut open to one sheet | it covers four bands and keeps the light away |
 | The lid of a shoe box, lined with white paper | the bands lie flat in it, and none of them is stretched |
 | A plastic jar with a lid | it is empty, clean and dry |
-| Strong tape | it holds the paper, and it holds the spoon |
+| Strong tape | it holds the paper, and it holds the stick |
 | A towel for the load | rolled and tied with string; with the string it has at most 200 g on a kitchen scale |
-| A second towel, a wooden spoon, string and a ruler | the ruler shows millimetres |
+| A broomstick, about one metre long | it is straight, and it reaches over both chairs |
+| Two chairs of the same height, and a low table or a stool | they stand firmly, and the table fits between the chairs |
+| A second towel, string and a ruler | the ruler shows millimetres |
 | Safety glasses | a pair for each person, the adult too |
 
 **The four places.**
@@ -58,9 +61,9 @@ The lab takes eight weeks, but you work on three days only, about 40 minutes eac
 
 **The working day.** Do this at the start, after four weeks and after eight weeks.
 
-5. The adult lays the wooden spoon across the backs of two chairs of the same height. A low table or a stool stands between the chairs, below the spoon. Strong tape holds both ends of the spoon.
+5. The adult lays a broomstick across the backs of two chairs of the same height, about 60 cm apart. A low table or a stool stands between the chairs, below the stick, with the second towel on it. Strong tape holds both ends of the stick. The string of the load is made so long that the load hangs a few centimetres above this towel.
 6. Lay one band flat beside the ruler and write down its length in millimetres. Look at it closely. Take a photograph and make it larger on the screen. Do you see fine lines across the band?
-7. Put on the glasses. The adult hangs the band on the spoon and hangs the load on the band. One hand holds the load from the side until the band carries it, and then lets go slowly.
+7. Put on the glasses. The adult hangs the band on the stick and hangs the load on the band. One hand holds the load from the side until the band carries it, and then lets go slowly.
 8. After 30 seconds read the length of the stretched band from the side. The ruler stands beside the load on the low table, and the face stays an arm's length away.
 9. The adult lifts the load off. Do the same with the other fifteen, and put each group back into its place.
 
@@ -108,8 +111,8 @@ These are the causes that we expect. No reader has sent a result yet.
 
 ## Change one thing
 
-The whole safety box holds again for each of these, from the latex question to the last count.
+The whole safety box holds again for each of these, from the latex question to the last count. There are never more than 20 bands in all.
 
-- Put a sheet of clear yellow plastic over four bands in place of the paper. It takes away the violet and the blue. Is the rest of the light harmless?
+- Put one flat, stiff sheet of clear yellow plastic over four bands in place of the paper, and never a bag. It takes away the violet and the blue. Is the rest of the light harmless for the rubber?
 - Fold the paper so that it covers one half of each band. What do you expect to see at the edge of the shadow?
 - Use bands of another colour. Which part could a dye have in this story, and could it help in both directions?

@@ -125,7 +125,7 @@ Step 5 is a turn by its count: one radical in, one radical out. But the count do
 ::: solution exr:rad-brown-glass
 1. A thing is yellow when it takes blue and violet out of white light (Chapter 11).
 2. It must hold back exactly the light that riboflavin takes up. Brown glass swallows much of the blue. Green glass lets a part of the blue pass, and clear glass lets nearly all of it pass.
-3. In an oil it can. The peroxides are a store of new starts, and warmth breaks some of them also in the dark. For beer the page does not say it, so the honest answer is: test it, with one bottle that is opened at once and one that waits in the dark.
+3. In an oil it can. The peroxides are a store of new starts, and warmth breaks some of them also in the dark. For beer the page does not say it, so the honest answer is that somebody would have to test it, with one bottle that is opened at once and one that waits in the dark.
 4. No. The can keeps the light away. Oxygen that was closed in with the beer is still there. The people who fill the cans must keep it out in another way. Light is a starter, and oxygen is the partner in each turn.
 :::
 

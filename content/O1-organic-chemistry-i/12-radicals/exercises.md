@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. A pencil and a calculator are enough. Every reaction here is a thought on paper. Chlorine and bromine are poisonous, and nobody makes these mixtures to solve a problem. Bond energies that are not given are in @fig:rad-ch-energies and in the text.
+One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. A pencil and a calculator are enough. Every reaction here is a thought on paper. Chlorine and bromine are poisonous, and chlorine with methane can explode in the light. Nobody makes these mixtures to solve a problem. Bond energies that are not given are in @fig:rad-ch-energies and in the text.
 
 ## First steps
 
@@ -150,7 +150,7 @@ An alkane has $n_1$ primary and $n_2$ other hydrogen atoms of one kind. One of t
 :::
 
 ::: exercise exr:rad-ozone-wheel {level=3 kind=derivation}
-Old refrigerators held $\ce{CF2Cl2}$. Near the ground it does nothing. High up in the stratosphere strong ultraviolet light breaks one of its C−Cl bonds evenly. The chlorine atom then turns the wheel of @fig:rad-problem-ozone.
+Old refrigerators held $\ce{CF2Cl2}$. Near the ground it reacts with hardly anything. High up in the stratosphere strong ultraviolet light breaks one of its C−Cl bonds evenly. The chlorine atom then turns the wheel of @fig:rad-problem-ozone.
 
 1. Write the start and the two turning steps, and name the radical behind the question mark.
 2. Derive the equation of the whole by adding the two turning steps. What is the part of the chlorine atom in it?

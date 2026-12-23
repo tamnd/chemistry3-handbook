@@ -13,7 +13,7 @@ Above, a wrong picture: a new photon for each molecule. Below, one photon and a 
 :::
 
 ::: misconception mis:rad-weak-is-choosy (Bromine is choosy because it is weak and slow)
-Bromine is slower than chlorine, and it is choosier. Both are true, and the word "because" is the mistake. Look at what a ratio is made of. By @eq:hil-ratio it needs the *difference* of two passes. Make both passes higher by 50 kJ/mol: the reaction becomes hopelessly slow, and the ratio stays the same. So slowness as such gives no choice. What counts is how much of the finished radical the atom feels on the pass (@sec:rad-hasty). In a climb the pass is late, and there it feels nearly all of it. The slowness and the choice are two children of the same climb. And if you warm the flask, bromine gets faster and a little less choosy, but it is still a late pass.
+Bromine is slower than chlorine, and it is choosier. Both are true, and the word "because" is the mistake. Look at what a ratio is made of. By @eq:hil-ratio it needs the *difference* of two passes. Make both passes higher by 50 kJ/mol: the reaction becomes hopelessly slow, and the ratio stays the same. So slowness as such gives no choice. What counts is how much of the finished radical the atom feels on the pass (@sec:rad-hasty). In a climb the pass is late, and there it feels nearly all of it. The slowness and the choice are two children of the same climb. And in a warmer flask bromine gets faster and a little less choosy, but it is still a late pass.
 :::
 
 ::: misconception mis:rad-always-harmful (Radicals are bad for you, and antioxidants are good for you)
