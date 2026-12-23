@@ -50,7 +50,7 @@ Bên trong $X$ có gì? Hãy mở nó ra ở 1,6 bohr. Nó có ba phần, tính 
 | $S^2/R$ | lực đẩy giữa hai proton | +0,3038 |
 | $X$ | tất cả cộng lại | −0,6427 |
 
-Con số $b$ là diện tích trên $\phi_\mathrm{A}\phi_\mathrm{B}$ với năng lượng của một electron, −0,8735. Nó là $\beta$ của Chương 10 khi không có lực đẩy giữa hai proton. Vậy hãy nhìn các dấu. Lực đẩy giữa các electron, thứ mà Chương 6 gọi là năng lượng trao đổi, mang dấu *dương*. Nó chống lại liên kết. Độ sâu đến từ dòng thứ nhất. Đó là một electron có được hai nguyên tử, và bạn đã biết điều này từ ion.
+Con số $b$ là diện tích trên $\phi_\mathrm{A}\phi_\mathrm{B}$ với năng lượng của một electron, −0,8735. Nó là $\beta$ của Chương 10 khi không có lực đẩy giữa hai proton. Vậy hãy nhìn các dấu. Lực đẩy giữa các electron, thứ mà Chương 6 gọi là năng lượng trao đổi, mang dấu *dương*. Nó chống lại liên kết. Độ sâu đến từ hàng thứ nhất. Đó là một electron có được hai nguyên tử, và bạn đã biết điều này từ ion.
 
 ::: example ex:pic-exchange-by-hand (Trao đổi mang lại bao nhiêu)
 *Câu hỏi.* Ở 1,6 bohr, tích thứ hai làm năng lượng giảm bao nhiêu?
@@ -68,7 +68,7 @@ $$ E_+ - Q = \frac{X - QS^2}{1 + S^2} . $$
 Từ này đã gây nhiều tai hại. Nghe nó, người ta tưởng hai electron chạy từ nguyên tử này sang nguyên tử kia, và sự chạy ấy giữ hai nguyên tử lại với nhau. @fig:pic-what-changes-places tách ba thứ ra khỏi nhau.
 
 ::: figure fig:pic-what-changes-places {fig=q1-11-what-changes-places width=1}
-Ba thứ mang một tên. Đổi chỗ là một bước trên giấy: viết 2 thay cho 1 và 1 thay cho 2. Diện tích trao đổi là một con số của vùng mà cả hai hàm cùng có. Còn cảnh các electron đi lại giữa hai nguyên tử thì không có trong công thức nào trong hai công thức ấy.
+Ba thứ mang một tên. Trao đổi có thể là một bước trên giấy: viết 2 thay cho 1 và 1 thay cho 2. Diện tích trao đổi là một con số của vùng mà cả hai hàm cùng có. Còn cảnh các electron đi lại giữa hai nguyên tử thì không có trong công thức nào trong hai công thức ấy.
 :::
 
 1. *Một bước trên giấy.* Bạn viết 1 thay cho 2 và 2 thay cho 1, rồi nhìn dấu. Không có gì chuyển động cả.
@@ -114,7 +114,7 @@ Cho câu 1 của phần tự kiểm tra. Ba hàm trên mặt phẳng của hai e
 ::: check chk:one-at-each-atom
 1. Trong @fig:pic-check-which, một mặt phẳng thuộc về bức tranh thứ nhất, một thuộc về bức tranh thứ hai, và một thuộc về một hàm mà quy tắc của Chương 6 cấm. Cái nào là cái nào?
 2. Ở 2 bohr, $Q$ là −1,0191, $X$ là −0,4640 và $S$ là 0,5865. Hãy tính $E_+$, rồi tìm độ sâu ở khoảng cách này theo electronvolt.
-3. Lực đẩy giữa các electron nằm ở dòng nào của bảng cho $X$, và nó có giúp liên kết không?
+3. Lực đẩy giữa các electron nằm ở hàng nào của bảng cho $X$, và nó có giúp liên kết không?
 4. Một đoạn phim trên mạng cho thấy hai electron nhảy qua nhảy lại giữa hai proton, càng lúc càng nhanh khi hai nguyên tử lại gần nhau. Bạn sẽ viết gì ở dưới đoạn phim, trong một câu?
 :::
 

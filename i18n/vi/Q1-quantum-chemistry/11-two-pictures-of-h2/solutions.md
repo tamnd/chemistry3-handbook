@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:one-at-each-atom
 1. (a) có bốn ngọn đồi và thuộc về bức tranh thứ nhất. (b) có hai và thuộc về bức tranh thứ hai. (c) có một ngọn đồi, vậy electron 1 ở A và electron 2 ở B. Nó đặt tên cho các electron, và điều đó bị cấm.
 2. $E_+ = (-1{,}0191 - 0{,}4640)/1{,}3440 = -1{,}1035$. Độ sâu là $0{,}1035 \times 27{,}21 = 2{,}82$ eV.
-3. Ở dòng thứ hai, $K$ = +0,2716. Nó không giúp. Nó lấy đi hơn một phần năm những gì dòng thứ nhất mang lại.
+3. Ở hàng thứ hai, $K$ = +0,2716. Nó không giúp. Nó lấy đi hơn một phần năm những gì hàng thứ nhất mang lại.
 4. Ví dụ: "Hàm của trạng thái này không thay đổi theo thời gian, nên không có gì để quay phim."
 :::
 
@@ -50,7 +50,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pic-name-the-terms
-1. $\mathrm{A}(1)\mathrm{A}(2) + 2\,\mathrm{A}(1)\mathrm{B}(2) + 2\,\mathrm{B}(1)\mathrm{A}(2) + 4\,\mathrm{B}(1)\mathrm{B}(2)$. Số hạng đầu và số hạng cuối là ion, với trọng số 1 và 4. Hai số hạng cộng hoá trị có trọng số 2 mỗi số hạng.
+1. $\mathrm{A}(1)\mathrm{A}(2) + 2\,\mathrm{A}(1)\mathrm{B}(2) + 2\,\mathrm{B}(1)\mathrm{A}(2) + 4\,\mathrm{B}(1)\mathrm{B}(2)$. Số hạng đầu và số hạng cuối là ion, với trọng số 1 và 4. Mỗi số hạng cộng hoá trị có trọng số là 2.
 2. Các bình phương là 1, 4, 4 và 16, cộng lại là 25. Cả hai ở B: 16. Cả hai ở A: 1. Mỗi bên một electron: 8.
 3. B. Mỗi electron ở đó trong 20 trên 25 lần nhìn.
 :::
@@ -108,7 +108,7 @@ Theo thứ tự AA, BB, AB, BA:
 ::: solution exr:pic-share-at-three-bohr
 1. Trung bình là −0,7789 và một nửa khoảng chênh là 0,2039. $E = -0{,}7789 - \sqrt{0{,}2039^2 + 0{,}1737^2} = -0{,}7789 - 0{,}2679 = -1{,}0468$. (Với nhiều chữ số hơn thì nó là −1,0467.)
 2. $c = (-1{,}0467 + 0{,}9828)/0{,}1737 = -0{,}368$. $t = 0{,}368 \times 1{,}3485/0{,}6515 = 0{,}76$. $\lambda = 0{,}24/1{,}76 = 0{,}135$.
-3. Bức tranh thứ nhất thừa số hạng ion ở mọi khoảng cách. Hai nguyên tử càng xa nhau thì càng phải lấy bớt đi nhiều, và cấu hình thứ hai là công cụ để làm việc đó. Phần của cấu hình thứ hai lớn là dấu hiệu cho thấy một orbital là một bức tranh tồi.
+3. Bức tranh thứ nhất có quá nhiều số hạng ion ở mọi khoảng cách. Hai nguyên tử càng xa nhau thì càng phải lấy bớt đi nhiều, và cấu hình thứ hai là công cụ để làm việc đó. Phần của cấu hình thứ hai lớn là dấu hiệu cho thấy một orbital là một bức tranh tồi.
 4. $\lambda^2 = 0{,}018$. Ở 1,4 bohr, chính hàm cộng hoá trị cũng hay có cả hai electron ở gần một nguyên tử, vì các đám mây xen phủ nhau. Hệ số đứng trước không nói gì về điều đó. Ở 4 bohr cũng vậy: ở đó $\lambda^2$ là 0,4 phần trăm, còn cả hai electron ở cùng một nửa trong 9 phần trăm số lần nhìn. Hàm cộng hoá trị không có số hạng ion nào đã có sẵn 7 phần trăm. Chừng nào các đám mây còn xen phủ nhau thì hệ số đứng trước không cho biết vị trí. Ở thật xa, cả hai số đều tiến đến 0, nhưng không cùng nhịp.
 :::
 
@@ -142,7 +142,7 @@ Theo thứ tự AA, BB, AB, BA:
 1. $0{,}2183 \times 27{,}21 = 5{,}94$ eV, $0{,}1035 \times 27{,}21 = 2{,}82$ eV, $0{,}0283 \times 27{,}21 = 0{,}77$ eV. Hàm đơn giản có 10,1; 4,19 và 1,02 eV, vậy nó quá cao 4,2; 1,4 và 0,25 eV. Từ "đẩy nhau" vẫn đứng vững, còn các con số của hàm đơn giản thì kém ở khoảng cách ngắn.
 2. $0{,}0283/0{,}00687 = 4{,}1$ và $0{,}00687/0{,}00153 = 4{,}5$.
 3. Ở 5 bohr, độ cao là $0{,}00153 \times 27{,}21 = 0{,}042$ eV, và ở 6 bohr là 0,010 eV. 0,026 eV nằm giữa hai số ấy, ở gần 5,3 bohr. Đó là 280 pm.
-4. Nó dài gần gấp bốn lần phân tử, 74 pm. Hai nguyên tử có spin như nhau không bao giờ đến đủ gần để dùng chung.
+4. Khoảng cách ấy gần gấp bốn lần độ dài của phân tử, 74 pm. Hai nguyên tử có spin như nhau không bao giờ đến đủ gần để dùng chung.
 :::
 
 ::: answer exr:pic-two-kinds-of-hydrogen

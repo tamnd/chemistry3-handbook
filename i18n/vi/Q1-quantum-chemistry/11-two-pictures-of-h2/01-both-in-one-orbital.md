@@ -29,7 +29,7 @@ $$ E = 2 \times (\qty{-1.1385}{}) + \qty{0.6250}{} + \qty{0.5530}{} = -\qty{1.09
 
 *Đáp án.* Hai nguyên tử tự do có −1. Vậy phân tử nằm thấp hơn chúng 0,099 hartree, tức 2,70 eV.
 
-*Có hợp lí không?* Với cùng loại hàm ấy, ion có độ sâu 1,76 eV và khoảng cách tốt nhất là 131,9 pm. Phân tử thì sâu hơn, và khoảng cách tốt nhất của nó là 84,8 pm. Electron thứ hai mang theo một lực đẩy 15 eV và trả được giá cho nó. Lực đẩy giữa hai proton đã có từ trước. Cái giá ấy chỉ phải trả một lần.
+*Có hợp lí không?* Với cùng loại hàm ấy, ion có độ sâu 1,76 eV và khoảng cách tốt nhất là 131,9 pm. Phân tử thì sâu hơn, và khoảng cách tốt nhất của nó là 84,8 pm. Electron thứ hai mang theo một năng lượng đẩy 15 eV và trả nổi giá ấy. Lực đẩy giữa hai proton đã có từ trước. Cái giá ấy chỉ phải trả một lần.
 :::
 
 Đến đây chưa có gì khó. Chỗ khó bắt đầu khi ta hỏi hai electron ở đâu *trong cùng một lúc*.

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Sai lầm của bức tranh thứ nhất có tên: thừa số hạng ion. Bức tranh thứ hai có sai lầm ngược lại: không có số hạng ion nào. Cách sửa ở ngay trong tầm tay. Chương 7 nói phải làm thế nào, vì chương ấy trộn một hàm thứ hai vào hàm thứ nhất.
+Sai lầm của bức tranh thứ nhất có tên: quá nhiều số hạng ion. Bức tranh thứ hai có sai lầm ngược lại: không có số hạng ion nào. Cách sửa ở ngay trong tầm tay. Chương 7 nói phải làm thế nào, vì chương ấy trộn một hàm thứ hai vào hàm thứ nhất.
 
 ## Hàm thứ hai cho bức tranh thứ nhất {#sec:pic-second-function}
 
