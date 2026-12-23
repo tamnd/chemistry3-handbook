@@ -1,6 +1,6 @@
 """P4, Chapter 12, fig:cro-two-in-a-cage. Three moments of one visit on squared paper: game 11 of interactive/two-in-a-cage."""
 
-from _p4_12 import A_COL, B_COL, FULL, HIDDEN, game, math, near, page, partner, squares, touches
+from _p4_12 import A_COL, B_COL, FULL, HIDDEN, UNDER, game, math, near, page, partner, squares, touches
 
 from chb.figlib import figure
 
@@ -21,9 +21,9 @@ def moments(c):
         at = lambda p, x0=x0, y0=y0: (x0 + S * (p[0] + 2.5), y0 + S * (p[1] + 1.5))  # noqa: E731
         for who, colour, d in ((0, A_COL, 0.06), (1, B_COL, -0.06)):
             pts = [at(s[who]) for s in RUN[: turn + 1]]
-            c.path([(x + d, y + d) for x, y in pts], color=colour, width=1.5)
+            c.path([(x + d, y + d) for x, y in pts], color=colour, width=1.5, layer=UNDER)
             if turn:
-                c.point((pts[0][0] + d, pts[0][1] + d), color=colour, r=1.6)
+                c.circle((pts[0][0] + d, pts[0][1] + d), 0.06, color=colour, fill=colour, layer=UNDER)
         partner(c, *at(RUN[turn][0]), "A", 0.25)
         partner(c, *at(RUN[turn][1]), "B", 0.25)
         words = ("the start", f"after {turn} turns", f"parted after {turn} turns")[k]

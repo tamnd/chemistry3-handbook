@@ -71,5 +71,5 @@ def protons(c):
         end = atoms[0][1] if handed == 0 else atoms[N - 1][1]
         x, v = put(end)
         c.label((x - 0.95 if handed == 0 else x + 1.35, v + (0.35 if handed else -0.55)), "+", pos="center", size="Large", color="#BE123C")
-    c.arrow((6.6, 3.85), (6.6, 3.35), color=HIDDEN, width=1.4)
-    c.text((6.85, 3.6), "each violet proton moves over once", pos="right", gap=0, color=HIDDEN)
+    c.arrow((4.75, 3.85), (4.75, 3.35), color=HIDDEN, width=1.4)
+    c.text((5.0, 3.6), "each violet proton moves over once", pos="right", gap=0, color=HIDDEN)

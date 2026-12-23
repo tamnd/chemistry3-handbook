@@ -43,7 +43,7 @@ title: Solutions
 1. A is faster in water, because charge forms. B is faster in hexane, because charge vanishes. C is faster in hexane too, because the charge spreads and water holds the small ion. This is about the hill. That salts hardly dissolve in hexane is another matter.
 2. Nothing. The two holds cancel.
 3. By 11.4 kJ/mol, two factors of ten.
-4. Yes. A solvent with O–H groups holds the small ion by hydrogen bonds, and $\varepsilon$ does not know about that. Methanol and acetonitrile are such a pair.
+4. Yes. A solvent with $\ce{O-H}$ groups holds the small ion by hydrogen bonds, and $\varepsilon$ does not know about that. Methanol and acetonitrile are such a pair.
 :::
 
 ## Problems
@@ -97,7 +97,7 @@ The unit is L/(mol min). In seconds the constant is $5.0 \times 10^{9}$ L/(mol s
 :::
 
 ::: solution exr:cro-too-fast
-As L/(mol s) the number would be 40 times the limit of water, and two neutral dyes have nothing that could do this. The times are in minutes, so divide by 60. $5.0 \times 10^{9}$ is believable. The two other ways are partners that pull at each other (ions of opposite sign) and a partner that walks faster than a ball of its size, as the electron in water or $\ce{H3O+}$ does. Neutral dyes do neither. A very unequal size gives a factor of two or three and not of forty.
+As L/(mol s) the number would be 40 times the limit of water, and two neutral dyes have nothing that could do this. The times are in minutes, so divide by 60. $5.0 \times 10^{9}$ is believable. The two other ways are partners that pull at each other (ions of opposite sign) and a partner that walks faster than a ball of its size, as the electron in water or $\ce{H3O+}$ does. Neutral dyes do neither. Even a great difference in size gives a factor of two or three and not of forty.
 :::
 
 ::: answer exr:cro-two-and-two
@@ -141,7 +141,7 @@ The graph gives only the product. A 3+ ion with a 1− ion and a 3− ion with a
 
 *(b)* $RT\ln 500 = 2.479 \times 6.21 = 15.4$ kJ/mol.
 
-*(c)* Methanol molecules turn their O–H ends to the small ion and hold it by hydrogen bonds. At the pass the charge is spread over two partners, and a spread charge is held less. In the new solvent there is no such hydrogen atom. The ion stands there almost naked, at a higher level.
+*(c)* Methanol molecules turn their $\ce{O-H}$ ends to the small ion and hold it by hydrogen bonds. At the pass the charge is spread over two partners, and a spread charge is held less. In the new solvent there is no such hydrogen atom. The ion stands there almost naked, at a higher level.
 
 *(d)* It has none. Acetonitrile and dimethylformamide in @fig:cro-solvents are of this sort.
 :::

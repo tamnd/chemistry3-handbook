@@ -77,8 +77,8 @@ A chloride ion takes the place of the iodide in iodomethane. A friend finds that
 
 - *(a)* As a sketch: draw both hills into one picture, and put the pass of both at the same height. Where is the start of each?
 - *(b)* As a number: how many kJ/mol are between the two starts, if the solvent changes nothing at the pass?
-- *(c)* As particles: which molecules stand round the chloride ion in methanol, and what do they do with their O–H ends? What is missing in the new solvent?
-- *(d)* Guess: does the new solvent have O–H groups?
+- *(c)* As particles: which molecules stand round the chloride ion in methanol, and what do they do with their $\ce{O-H}$ ends? What is missing in the new solvent?
+- *(d)* Guess: does the new solvent have $\ce{O-H}$ groups?
 :::
 
 ::: exercise exr:cro-glue {level=2 kind=context}

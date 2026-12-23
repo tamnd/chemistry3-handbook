@@ -15,7 +15,7 @@ def share(act, eta):
 def thicker(c):
     page(c, FULL, 2.4)
     f = frame(c, (0, 10), (0, 1.2), (1.7, 1.1, 12.7, 5.4))
-    f.axes(r"\eta", r"k/k(\text{water})", "mPa s", "", xticks=(0, 2, 4, 6, 8, 10), yticks=(0, 0.5, 1), yticklabels=["0", "0.5", "1"])
+    f.axes(r"\eta", r"k/k(\text{water})", r"mPa\,s", "", xticks=(0, 2, 4, 6, 8, 10), yticks=(0, 0.5, 1), yticklabels=["0", "0.5", "1"])
     f.curve(lambda e: share(1e7, e), 1e3 * ETA, 10, color=ACT, width=2.2)
     f.curve(lambda e: share(1e11, e), 1e3 * ETA, 10, color=WAY, width=2.2)
     f.point(1e3 * ETA, 1, color="ink", r=2.8)

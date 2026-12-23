@@ -13,7 +13,7 @@ def which(c):
     f = frame(c, (7, 12), (7, 11), (1.7, 1.1, 12.7, 6.3))
     x, xl = tens(7, 12)
     y, yl = tens(7, 11)
-    f.axes(r"k_\mathrm{act}", "k", "L/(mol s)", "L/(mol s)", xticks=x, xticklabels=xl, yticks=y, yticklabels=yl)
+    f.axes(r"k_\mathrm{act}", "k", r"L/(mol\,s)", r"L/(mol\,s)", xticks=x, xticklabels=xl, yticks=y, yticklabels=yl)
     lim = math.log10(KD)
     f.curve(((7, 11), (7, 11)), color=ACT, width=1.3, dash="dashed")
     f.curve(((7, 12), (lim, lim)), color=WAY, width=1.3, dash="dashed")

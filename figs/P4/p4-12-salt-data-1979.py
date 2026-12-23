@@ -17,7 +17,7 @@ assert len(X) == 8 and abs(B - 1.215) < 0.005
 def data(c):
     page(c, FULL, 2.75)
     f = frame(c, (0.4, 1.1), (0, 1.2), (1.7, 1.1, 12.3, 6.1))
-    f.axes(r"\sqrt{I}", r"\lg k", r"(\mathrm{mol/L})^{1/2}", r"k\ \text{in}\ 10^{-3}\ \mathrm{min^{-1}}", xticks=(0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1),
+    f.axes(r"\sqrt{I}", r"\lg k", r"mol^{1/2}\,L^{-1/2}", r"\mathit{k}\ in\ 10^{-3}\,min^{-1}", xticks=(0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1),
            yticks=(0, 0.4, 0.8, 1.2))
     f.curve(lambda x: A + B * x, 0.42, 1.06, color=USED, width=1.8)
     f.curve(lambda x: Y[0] + 2.04 * (x - X[0]), 0.45, 1.03, color=HIDDEN, width=1.5, dash="dashed")

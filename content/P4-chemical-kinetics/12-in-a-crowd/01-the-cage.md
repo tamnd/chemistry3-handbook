@@ -60,7 +60,7 @@ Problem @exr:cro-chance-to-escape derives it. It holds for neutral partners in a
 The chance to part for ever against the distance at which two partners start, as a multiple of the distance $d$ at which they touch. Computed from @eq:cro-escape.
 :::
 
-There is a trap here for everybody who draws mechanisms. If a molecule falls into two parts A and B in a liquid, and you find A–B again afterwards, you may think that nothing broke. It may have broken and joined in its cage. A trick finds out. You mix two kinds of molecules, A–A and B–B, and let both fall apart. If the parts swim free before they join, you find A–B too. If they join in the cage, you find *none*.
+There is a trap here for everybody who draws mechanisms. If a molecule falls into two parts A and B in a liquid, and you find AB again afterwards, you may think that nothing broke. It may have broken and joined in its cage. A trick finds out. You mix two kinds of molecules, AA and BB, and let both fall apart. If the parts swim free before they join, you find AB too. If they join in the cage, you find *none*.
 
 ::: check chk:the-cage
 1. Look at the two rows of touches in @fig:cro-check-cage. Which one is from a liquid?

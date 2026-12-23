@@ -11,7 +11,7 @@ It does, and in a direction that you can foretell. This is one of the few places
 A1 has the reason (@def:act-ionic-atmosphere). In a salt solution each ion has a little more of the other sign around it than of its own. This cloud is thin and it never rests, but in the mean it is there (@fig:cro-cloud). Seen from a distance, the cloud hides a part of the charge.
 
 ::: figure fig:cro-cloud {fig=p4-12-cloud-round-an-ion width=1}
-One plus ion in a salt solution, and the same ion with twenty moments laid over each other. In one moment you see hardly any order. In the sum there is more minus near the middle. Simulated with the simple theory for 0.1 mol/L.
+One plus ion in a salt solution, and the same ion with a hundred moments laid over each other. In one moment you see hardly any order. In the sum there is more minus near the middle. Simulated with the simple theory for 0.1 mol/L.
 :::
 
 Now think of two ions of the *same* sign. They push each other away. With salt, each of them has a cloud of the other sign, and the push is weaker. They come together more often, and the rate goes *up*. Two ions of *opposite* sign pull at each other. The clouds weaken the pull, and the rate goes *down*. And if one partner has no charge, there is neither push nor pull that a cloud could weaken. Then salt should do nothing.
@@ -68,7 +68,7 @@ Three forms of the law for the product +2, up to 0.1 mol/L. On the left they are
 
 The reason is in the cloud. At 0.1 mol/L it is about 1 nm thick, and that is as large as the pair itself (@eq:act-thickness). Then it matters *which* ions are in it, how large they are, and if one of them stands between the two partners. For two ions with the same sign, one single ion of the other sign can be a bridge. Berta Perlmutter-Hayman and Gabriel Stein looked at reactions between two minus ions, and they found that the ionic strength is no longer the right measure [@perlmutter1964]. We know only the summary of their paper.
 
-And there is a second trap. A set of points far outside the law can still lie on a beautiful straight line. @fig:cro-salt-1979 shows eight points at 0.2 to 1.05 mol/L, for two minus ions with 2 and 1 charges. The line is straight, but its slope is 1.2 and not 2. If you used it to count charges, you would find a product of +1.2. The data lab of this chapter takes these points apart (@sec:the-salt-of-1979).
+And there is a second trap. A set of points far outside the law can still lie on a straight line. @fig:cro-salt-1979 shows eight points at 0.2 to 1.05 mol/L, for two minus ions with 2 and 1 charges. The line is straight, but its slope is 1.2 and not 2. If you used it to count charges, you would find a product of +1.2. The data lab of this chapter takes these points apart (@sec:the-salt-of-1979).
 
 ::: figure fig:cro-salt-1979 {fig=p4-12-salt-data-1979 width=0.95}
 Points of 1979 for persulfate and iodide in water with potassium chloride at 25 °C. Solid: the best straight line through them. Dashed: a line with the slope of the plain law, 2.04, through the first point. Data: [@ahmed1979].

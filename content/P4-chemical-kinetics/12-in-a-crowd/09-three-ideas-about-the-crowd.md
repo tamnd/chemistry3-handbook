@@ -7,7 +7,7 @@ We found no study that counts these three ideas among learners. They come from t
 ::: misconception mis:cro-slow-so-rare (In a liquid, molecules hardly meet)
 Molecules in water get forward slowly. So they meet less often than in a gas, and reactions in water are slow. Where is the mistake?
 
-"They get forward slowly" is right, and "they meet *new* partners less often" is right too. But a molecule in a liquid is always in touch with its neighbours. Partners that have met touch each other about a hundred times (@ex:cro-visits). So for a reaction that needs many bumps, a liquid is as good as a gas or better. Only for the partners that react at the first touch is the crowd a brake (@fig:cro-error-slow).
+"They get forward slowly" is right, and "they meet *new* partners less often" is right too. But a molecule in a liquid is always in touch with its neighbours. Partners that have met touch each other about a hundred times (@sec:the-cage, @ex:cro-visits). So for a reaction that needs many bumps, a liquid is as good as a gas or better. Only for the partners that react at the first touch is the crowd a brake (@fig:cro-error-slow).
 :::
 
 ::: figure fig:cro-error-slow {fig=p4-12-error-slow-so-rare width=1}
@@ -17,7 +17,7 @@ The same number of A and B in the same room. The wrong idea draws a liquid like 
 ::: misconception mis:cro-salt-is-idle (An ion that takes no part changes nothing)
 Potassium nitrate is not in the equation of the reaction, and all of it is there at the end. So you may leave it out of the protocol. May you?
 
-No. If two ions react, the salt makes a cloud round them and changes the constant, for charges of 2 and 1 by 15 percent at a thousandth of a mole in a litre (@ex:cro-salt). What does not stand in the equation can still stand in the rate. You know this from the catalyst, and here it is again, without any step in which the salt takes part (@fig:cro-error-salt).
+No. If two ions react, the salt makes a cloud round them and changes the constant, for charges of 2 and 1 by 15 percent at a thousandth of a mole in a litre (@sec:a-pinch-of-salt, @ex:cro-salt). What does not stand in the equation can still stand in the rate. You know this from the catalyst, and here it is again, without any step in which the salt takes part (@fig:cro-error-salt).
 :::
 
 ::: figure fig:cro-error-salt {fig=p4-12-error-salt-is-idle width=1}

@@ -16,20 +16,20 @@ STEP = 0.43
             "hydrogencarbonate stand far to the left, near ten to the seventh.")
 def real(c):
     page(c, FULL, 3.1)
-    f = frame(c, (6.5, 11), (0, 1), (6.7, 1.05, 12.9, 7.45))
+    f = frame(c, (6.5, 11), (0, 1), (6.95, 1.05, 12.9, 7.45))
     lg = math.log10
     c.polygon([f(lg(KD / 3), 0), f(lg(KD * 3), 0), f(lg(KD * 3), 1), f(lg(KD / 3), 1)], color=None, fill=tint(FORWARD, 0.88), layer=UNDER)
     x, xl = tens(7, 11)
-    f.axes("k", "", "L/(mol s)", "", xticks=x, xticklabels=xl, yticks=())
+    f.axes("k", "", r"L/(mol\,s)", "", xticks=x, xticklabels=xl, yticks=())
     c.segment(f(lg(KD), 0), f(lg(KD), 1), color=FORWARD, width=1.4, dash="dashed")
     c.text(tuple(f(lg(KD), 1)), "the limit", pos="above", gap=2, color=FORWARD)
     y, inside = 7.1, 0
     for name, colour, rows in DATA:
-        c.text((0.15, y - STEP * (len(rows) - 1) / 2), name, pos="right", gap=0, color=colour)
-        c.path([(2.35, y + 0.15), (2.2, y + 0.15), (2.2, y - STEP * (len(rows) - 1) - 0.15), (2.35, y - STEP * (len(rows) - 1) - 0.15)], color=colour, width=0.9)
+        c.text((0.0, y - STEP * (len(rows) - 1) / 2), name, pos="right", gap=0, color=colour)
+        c.path([(1.95, y + 0.15), (1.8, y + 0.15), (1.8, y - STEP * (len(rows) - 1) - 0.15), (1.95, y - STEP * (len(rows) - 1) - 0.15)], color=colour, width=0.9)
         for who, k in rows:
-            c.text((2.5, y), "with " + who, pos="right", gap=0, size="footnotesize")
-            c.segment((6.75, y), (f(lg(k), 0)[0], y), color="light", width=0.7)
+            c.text((2.05, y), "with " + who, pos="right", gap=0, size="footnotesize")
+            c.segment((7.0, y), (f(lg(k), 0)[0], y), color="light", width=0.7)
             c.point((f(lg(k), 0)[0], y), color=colour, r=2.7)
             inside += KD / 3 < k < 3 * KD
             y -= STEP

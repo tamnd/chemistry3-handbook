@@ -28,7 +28,7 @@ The start, the six results of a throw, and the end of a game. Two walkers touch 
 
 1. Play twenty games. For each game write the number of turns and the number of strokes. The start is not a stroke.
 2. Take the mean of the strokes. In how many games was there none?
-3. Draw bars: how many games had 0, 1, 2, 3 … strokes?
+3. Draw bars: how many games had 0, 1, 2, 3 and more strokes?
 4. Take the longest game. Were its strokes spread evenly, or did they come in groups?
 5. Change the rule so that the paper is a *thicker* liquid: a step is made only at 1 to 4 and only if a second throw is even. Before you play it: will there be more strokes in a visit? More turns?
 

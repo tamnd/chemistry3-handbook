@@ -48,7 +48,7 @@ The rule is good for a direction. It is tempting to go further and to draw the r
 Azide ion with 1-bromobutane in five solvents: the rate as a multiple of the one in methanol, against $\varepsilon$. One step upward is a factor of ten. Data: [@wikipediasolventeffects2026], a table without a scatter.
 :::
 
-Do you see a line? There is none. Methanol, dimethylformamide and acetonitrile have nearly the same $\varepsilon$, 33 to 38, and the rates differ by a factor of 5000. What splits them is not in $\varepsilon$ at all. Water and methanol have O–H groups, and these hold the small ion by hydrogen bonds. The other three have none to give. So the ion in acetonitrile is almost naked, and it is quick (@fig:sub-no-h). By the rule of the example, 5000 is 21 kJ/mol, less than one hydrogen bond of ice.
+Do you see a line? There is none. Methanol, dimethylformamide and acetonitrile have nearly the same $\varepsilon$, 33 to 38, and the rates differ by a factor of 5000. What splits them is not in $\varepsilon$ at all. Water and methanol have $\ce{O-H}$ groups, and these hold the small ion by hydrogen bonds. The other three have none to give. So the ion in acetonitrile is almost naked, and it is quick (@fig:sub-no-h). By the rule of the example, 5000 is 21 kJ/mol, less than one hydrogen bond of ice.
 
 So $\varepsilon$ is the answer to one question only: how much does the liquid weaken a charge from *far away*? What happens in the first ring of neighbours is another question, and there you must look at the molecules.
 

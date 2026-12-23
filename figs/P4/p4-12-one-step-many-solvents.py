@@ -12,9 +12,9 @@ DATA = (("methanol", 33, 1, True), ("water", 78, 7, True), ("dimethyl sulfoxide"
             "acetonitrile at 38 and dimethyl sulfoxide at 49 lie at the top, between 1300 and 5000. There is no line through them.")
 def solvents(c):
     page(c, FULL, 2.8)
-    f = frame(c, (20, 90), (-0.5, 4.5), (1.7, 1.1, 12.7, 6.3))
+    f = frame(c, (10, 90), (-0.5, 4.5), (1.7, 1.1, 12.7, 6.3))
     y, yl = tens(0, 4)
-    f.axes(r"\varepsilon", r"k/k(\text{methanol})", "", "", xticks=(20, 30, 40, 50, 60, 70, 80, 90), yticks=y, yticklabels=yl)
+    f.axes(r"\varepsilon", r"k/k(\text{methanol})", "", "", xticks=(10, 20, 30, 40, 50, 60, 70, 80, 90), yticks=y, yticklabels=yl)
     for name, eps, k, holds in DATA:
         colour = HIDDEN if holds else FORWARD
         f.point(eps, math.log10(k), color=colour, r=3.0)

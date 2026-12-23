@@ -22,7 +22,7 @@ def test(c):
         start = 1e10 / act
         c.polygon([f(0, 0), f(5, 0), f(5, start), f(0, start)], color=None, fill=tint(ACT, 0.85), layer=UNDER)
         c.polygon([f(0, start), f(5, start), f(5, start + 5 * SLOPE)], color=None, fill=tint(WAY, 0.85), layer=UNDER)
-        f.axes(r"\eta", r"1/k", "mPa s", "", xticks=(0, 2, 4), yticks=(0, 5, 10, 15, 20), over=0.2)
+        f.axes(r"\eta", r"1/k", "", "", xticks=(0, 2, 4), yticks=(0, 5, 10, 15, 20), over=0.2)
         f.curve(lambda e, s=start: s + SLOPE * e, 0, 5, color="ink", width=1.8)
         y = start + SLOPE * eta + rng.normal(0, 0.28, 5)
         for e, v in zip(eta, y, strict=True):
@@ -31,4 +31,4 @@ def test(c):
         f.point(0, start, color=ACT, r=2.8)
     c.text((1.35, 1.95), "act", pos="right", gap=0, color=ACT)
     c.text((x0 + 2.2, 1.45), "way", pos="right", gap=0, color=WAY)
-    c.label((0.1, 0.2), r"1/k\ \text{in}\ 10^{-10}\ \mathrm{L^{-1}\,mol\,s}", pos="right", gap=0, size="footnotesize", color="muted")
+    c.label((0.1, 0.2), r"1/k\ \text{in}\ 10^{-10}\ \mathrm{L^{-1}\,mol\,s},\quad \eta\ \text{in}\ \mathrm{mPa\,s}", pos="right", gap=0, size="footnotesize", color="muted")

@@ -1,6 +1,6 @@
 """P4, Chapter 12, fig:cro-reach. The distance at which the pull of two single charges is RT, in water and in hexane."""
 
-from _p4_12 import EPS_HEXANE, FULL, RC, UNDER, crowd, ion, page, reach, water
+from _p4_12 import EPS_HEXANE, FULL, RC, UNDER, ion, math, page, reach, water
 
 from chb.figlib import figure
 from chb.figlib import physics as pl
@@ -18,7 +18,9 @@ def heat(c):
     c.text((0.1, 6.65), "in water", pos="right", gap=0)
     y, x0 = 4.75, 4.45
     p, q = (x0, y), (x0 + K * RC, y)
-    for w in crowd((1.4, 3.25, 12.2, 6.3), K * W, fixed=[(*p, 0.62), (*q, 0.62)], seed=2, spread=1.03, shake=0.3):
+    waters = [(x0 - 3.2, y + 0.3), (x0 - 1.45, y - 0.15), (x0 + 1.4, y + 0.35), (x0 + 3.0, y - 0.35), (q[0] + 1.45, y + 0.2), (q[0] + 3.2, y - 0.25)]
+    assert all(math.dist(w, o) > K * W * 0.96 + 0.55 for w in waters for o in (p, q)) and all(math.dist(a, b) > 1.92 * K * W for a in waters for b in waters if a != b)
+    for w in waters:
         water(c, *w, K * W * 0.96, k=0.88)
     ion(c, *p, "+", 0.6)
     ion(c, *q, "-", 0.6)
