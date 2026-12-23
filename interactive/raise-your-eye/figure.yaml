@@ -1,0 +1,47 @@
+# S15, chapter 11. The lowest point of the curve is in the middle of a tube 1.1 cm wide, and the lines are on the front wall.
+# An eye that is too high or too low meets the lines at a wrong place. Geometry with straight lines of sight, no bending of light.
+# The still picture is figs/S15/s15-11-raise-your-eye.py.
+inputs:
+  - key: h
+    label: {en: "Eye above the level", vi: "Mắt cao hơn mặt nước"}
+    unit: "cm"
+    min: -10
+    max: 10
+    step: 1
+    start: 10
+  - key: d
+    label: {en: "Eye to the tube", vi: "Từ mắt đến ống"}
+    unit: "cm"
+    min: 20
+    max: 60
+    step: 5
+    start: 30
+readout:
+  - key: read
+    label: {en: "The eye reads", vi: "Mắt đọc được"}
+    unit: "mL"
+    digits: 2
+  - key: slip
+    label: {en: "Error", vi: "Sai số"}
+    unit: "mL"
+    digits: 2
+say:
+  level:
+    en: "The eye is level with the water. It reads 12.50 mL, and that is right."
+    vi: "Mắt ngang với mặt nước. Mắt đọc 12,50 mL và số đó đúng."
+  high:
+    en: "The eye is too high. It meets a line higher up on the glass, and the number is too small."
+    vi: "Mắt quá cao. Đường nhìn gặp một vạch cao hơn trên ống nên số đọc quá nhỏ."
+  low:
+    en: "The eye is too low. It meets a line lower down on the glass, and the number is too large."
+    vi: "Mắt quá thấp. Đường nhìn gặp một vạch thấp hơn trên ống nên số đọc quá lớn."
+# By hand: 0.55 cm x 10 / 30 = 0.183 cm on the glass, and 1 cm of the tube holds 0.95 mL, so the slip is 0.17 mL.
+checks:
+  - in: {h: 0, d: 30}
+    out: {read: 12.5, slip: 0, say: level}
+  - in: {h: 10, d: 30}
+    out: {read: 12.325772507419666, slip: -0.17422749258033396, say: high}
+  - in: {h: -10, d: 30}
+    out: {read: 12.674227492580334, slip: 0.17422749258033396, say: low}
+  - in: {h: 5, d: 60}
+    out: {read: 12.456443126854916, slip: -0.04355687314508349, say: high}
