@@ -42,20 +42,18 @@ Cards 11 to 15.
 Cards 16 to 20. Card 19 has the working end of vitamin E, without its long chain.
 :::
 
-::: safety
-The cards are cases for paper. Many of the partners burn, poison or explode in the wrong hands. The cards name no amounts and no conditions of work, because they are questions and not instructions.
-:::
+**The cards are cases for paper.** Many of the partners burn, poison or explode in the wrong hands. The cards name no amounts and no conditions of work, because they are questions and not instructions.
 
 ## Compare
 
 Look here only after you have written your five lines. The products are drawn in @fig:map-answers-one and @fig:map-answers-two. The table says which gate decides, and where the matter stands in this volume.
 
 ::: figure fig:map-answers-one {fig=o1-14-answer-pictures-one-to-ten width=1}
-Key drawings for cards 1 to 10. Where a card has two hands in equal parts, both are drawn or named.
+The products of cards 1 to 10. Where a card has two hands in equal parts, both are drawn or named.
 :::
 
 ::: figure fig:map-answers-two {fig=o1-14-answer-pictures-eleven-to-twenty width=1}
-Key drawings for cards 11 to 20.
+The products of cards 11 to 20.
 :::
 
 | Card | What comes out, and why | Gate | Chapter |
@@ -74,7 +72,7 @@ Key drawings for cards 11 to 20.
 | 12 | 2-Bromo-2-methylpropane, nearly nothing else. Bromine is choosy, and the tertiary C-H bond is the weakest. | hill | 12 |
 | 13 | With the peroxide 1-bromopropane, without it 2-bromopropane. What arrives first is a bromine *atom* in one flask and a *proton* in the other. | electrons | 12 |
 | 14 | 2-Chloro-2-methylpropane, by a cation. The O-H group leaves as water after it has got a proton. | charges | 13 |
-| 15 | Phenol gives its proton nearly completely, $K = 1.0 \times 10^{4}$. Ethanol gives very little, $K = 0.012$. In one ion the charge is spread into the ring, and in the other it stays on oxygen. | charges | 3 |
+| 15 | Phenol gives its proton nearly completely, $K = 1.0 \times 10^{4}$. Ethanol gives very little, $K = 0.013$. In one ion the charge is spread into the ring, and in the other it stays on oxygen. | charges | 3 |
 | 16 | Two ethers. With acid methanol comes to the crowded carbon atom, which bears most of the plus charge. With methoxide the ion goes to the open one. | charges, shape | 13 |
 | 17 | The same alkene from both, 4-*tert*-butylcyclohexene, and the *cis* bromide is much faster. See below. | shape | 5, 9 |
 | 18 | Butan-1-ol goes to butanoic acid, by way of the aldehyde. Butan-2-ol goes to butan-2-one. 2-Methylpropan-2-ol gives nothing, for its carbon atom has no hydrogen atom to lose. | electrons | 13 |
@@ -91,7 +89,7 @@ Card 17 is the card on which a person stares longest. Two molecules, the same at
 
 **Charges.** Bromide leaves well. Alike.
 
-**Shape.** Now build both, or look at @fig:map-one-in-full. A *tert*-butyl group is so large that it wants room on all sides, and it has this room only when it lies flat, away from the ring. So it holds the chair fast (Chapter 5). In the *cis* molecule the bromine atom then stands upright. In the *trans* molecule it lies flat.
+**Shape.** Now build both, or look at @fig:map-one-in-full. A *tert*-butyl group is so large that it has room on all sides only when it lies flat, away from the ring. So it holds the chair fast (Chapter 5). In the *cis* molecule the bromine atom then stands upright. In the *trans* molecule it lies flat.
 
 ::: figure fig:map-one-in-full {fig=o1-14-one-solved-in-full width=1}
 Card 17. The upright bromine atom has two hydrogen atoms exactly opposite. The one that lies flat has only bonds of the ring there.
@@ -124,5 +122,5 @@ There is no number here for "passed". A person who gets nine cards right and kno
 ## Change one thing
 
 - Take card 2 and put another bromide in, so that nobody can ask about the hand. Does the pair still come from behind?
-- Take card 5 and take one methyl group away. Go through the gates again. Which gate opens?.
+- Take card 5 and take one methyl group away. Go through the gates again. Which gate opens?
 - Choose five cards and exchange the partners among them. Which of the new pairs do nothing at all, and at which gate do they stop?

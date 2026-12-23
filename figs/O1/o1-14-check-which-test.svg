@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o1-14-check-which-test from figs/O1/o1-14-check-which-test.py, function which_test; fig:map-check-test -->
-<metadata id="m3-figure">{"name": "o1-14-check-which-test", "source": "figs/O1/o1-14-check-which-test.py", "function": "which_test", "labels": ["fig:map-check-test"], "sha256": "2311437d6e2f5dc746503e0e89b329121c488e52622eee792ad9bc50ef09dd53", "kind": "drawing", "alt": "On the left three disputes. 1: does the C-H bond open in the slowest step, or later? 2: does the partner come from behind, or from both sides? 3: does the base take part in the slowest step, or not? On the right four experiments. A: twice as much base, and the clock. B: one hand at the start, and the polarimeter. C: the melting point of the product. D: deuterium in the place of this hydrogen, and the clock."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-check-which-test", "source": "figs/O1/o1-14-check-which-test.py", "function": "which_test", "labels": ["fig:map-check-test"], "sha256": "6653c021c7307ec7f5a2dbc5f3841208e045d58aa4101d36a72febfb86428967", "kind": "drawing", "alt": "On the left three disputes. 1: does the C-H bond open in the slowest step, or later? 2: does the partner come from behind, or from both sides? 3: does the base take part in the slowest step, or not? On the right four experiments. A: twice as much base, and the clock. B: one hand at the start, and the polarimeter. C: the melting point of the product. D: deuterium in the place of this hydrogen, and the clock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o1-14-answer-wrong-plan from figs/O1/o1-14-answer-wrong-plan.py, function answer_plan; fig:map-answer-plan -->
-<metadata id="m3-figure">{"name": "o1-14-answer-wrong-plan", "source": "figs/O1/o1-14-answer-wrong-plan.py", "function": "answer_plan", "labels": ["fig:map-answer-plan"], "sha256": "8465d26c92033b7068a470e2fb9a2f5fb842807778a870ae0a43b8c6e6d1c35a", "kind": "drawing", "alt": "Five rows. A gives 2-methylpropene, and it cannot be mended. B gives 2-bromopropane and then 2-methylpropanenitrile; mended with a radical at the beginning it gives 1-bromopropane and then butanenitrile. C gives nothing; mended with hydrogen chloride it gives 1-chlorobutane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-answer-wrong-plan", "source": "figs/O1/o1-14-answer-wrong-plan.py", "function": "answer_plan", "labels": ["fig:map-answer-plan"], "sha256": "c338e020e7770d83aef49c58b27be210893cb30d2e9466c883caf99c1a5ff6db", "kind": "drawing", "alt": "Five rows. A gives 2-methylpropene, and it cannot be mended. B gives 2-bromopropane and then 2-methylpropanenitrile; mended with a radical at the beginning it gives 1-bromopropane and then butanenitrile. C gives nothing; mended with hydrogen chloride it gives 1-chlorobutane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,8 +91,8 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 87.08 -77.02 L 125.35 -77.02 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.999, 0, 0, -0.999, 125.974, 79.493)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 135.36 -93.06 L 153.04 -82.86 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 153.04 -82.86 L 153.04 -67.07 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 153.04 -82.86 L 170.7 -93.06 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 153.04 -82.86 L 153.04 -67.07 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 177.03 -77.02 L 215.29 -77.02 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.999, 0, 0, -0.999, 215.822, 79.493)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 242.96 -55.87 L 242.96 -76.28 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>

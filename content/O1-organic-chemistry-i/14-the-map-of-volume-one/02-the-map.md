@@ -51,9 +51,7 @@ So there are 26 ways, and "about 25" was the right guess at the start of the cha
 
 You can count more on this sheet. Nine of the 26 ways start at the alkene. Seven end at the haloalkane. These two are the great crossings of the volume, and a plan that is stuck will often come free if you go through one of them. Only one way leaves the alkane, so a plan from an alkane must begin with way 1. And look at the ether and at the C=O box. In this volume no way leaves them. The ether is quiet with nearly all partners, and that is why chemists use it as a solvent. For the C=O group it is the other way round: so much happens there that it fills volume O2.
 
-::: safety
-The map is made for paper. Several partners in the table are dangerous: ozone, peroxy acids, bromine, sodium, cyanide. A number on the map says that a reaction exists. It says nothing about how to do it, and it does not invite you to.
-:::
+**The map is made for paper.** Several partners in the table are dangerous: ozone, peroxy acids, bromine, sodium, cyanide. A number on the map says that a reaction exists. It says nothing about how to do it, and it does not invite you to.
 
 ## Walk from an alkane to an epoxide {#sec:map-walk}
 

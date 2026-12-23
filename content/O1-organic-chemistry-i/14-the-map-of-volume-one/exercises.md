@@ -191,7 +191,7 @@ A program reads "4-bromobutan-1-ol and hydroxide" and answers: "Butane-1,4-diol,
 Make three cards for a friend, with molecules from this volume that you change a little.
 
 1. The first should be plain. The second should look like the first and go another way. The third should have no safe answer.
-2. Write the key for each: five lines, the product or the shares, and the gate.
+2. Write the solution for each: five lines, the product or the shares, and the gate.
 3. For the third card, write which measurement would settle it.
-4. Give the fronts away. When your friend has an answer that is not in your key, go through his five lines before you say "wrong". Who was right?
+4. Give the fronts away. When your friend has an answer that is not in your solution, go through his five lines before you say "wrong". Who was right?
 :::

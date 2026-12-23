@@ -133,7 +133,7 @@ What each plan gives, and how B and C are mended.
 ::: solution exr:map-water-in-the-cell
 1. An alkene and water give an alcohol, so way 5.
 2. From partners without a hand no single hand can come. In the cell the partner is an enzyme, and an enzyme has a hand itself. It holds the flat molecule so that only one side is open for the OH group.
-3. First story: from the second line of C=C to a proton. A plus sign is left at the other carbon atom. Second story: from a pair of water, or of a hydroxide ion that the enzyme has made, to a carbon atom of C=C, and from the second line of C=C to the other carbon atom. There a minus sign is left, and a proton comes later.
+3. First story: from the second line of C=C to a proton. A plus sign is left at the other carbon atom. Second story: from a pair of water, or of a hydroxide ion, to a carbon atom of C=C. Then from the second line of C=C to the other carbon atom. There a minus sign is left, and a proton comes later.
 4. For an alkene with $\ce{CH3}$ groups the first story is good, because these groups help a plus sign. A carbon atom with a carboxylate group beside it has a C=O that pulls electrons away, so it is a poor home for a plus sign. For a minus sign it is the other way round. The pair can go over to the oxygen atoms, as in the ethanoate ion.
 5. Let the enzyme work in heavy water. The new hydrogen atom is then deuterium, and its carbon atom has four different neighbours: H, D, $\ce{COO-}$ and the rest. So it has a hand of its own, and this hand tells the side.
 :::
@@ -247,6 +247,10 @@ Look at gate 2 with the order "proton first".
 
 ::: hint exr:map-your-own-cards
 For the second card, change the shape and leave the group as it is.
+:::
+
+::: answer exr:map-your-own-cards
+There is no single answer. One good set stands in the solution.
 :::
 
 ::: solution exr:map-your-own-cards

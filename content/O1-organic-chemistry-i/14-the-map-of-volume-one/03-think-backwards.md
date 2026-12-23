@@ -94,7 +94,7 @@ No step gives everything. A part goes another way, and a part sticks to the glas
 What is left after one to ten steps, for steps that give 95, 80 and 60 %.
 :::
 
-This is why the shorter plan is nearly always the better one. It is also why people who make plans build the two halves of a molecule side by side and join them late. A plan with ten steps in a row pays ten times. Two halves of five steps each, joined at the end, pay only six times along the longest way.
+This is why the shorter plan is nearly always the better one. It is also why people who make plans build the two halves of a molecule side by side and join them late. A plan with ten steps in a row pays ten times. With two halves of five steps each and a step that joins them, you do eleven steps. But no molecule goes through more than six of them.
 
 ::: check chk:map-plan
 1. In @fig:map-check-plan you see two plans for one ether. Which one do you take, and at which gate does the other one stop?

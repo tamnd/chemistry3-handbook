@@ -18,7 +18,7 @@ You have looked at the map for some minutes, and it seems clear. Is it in your h
 2. Give yourself twenty minutes. When you are stuck, go from box to box and ask two questions. "What can leave here?" and "What can arrive here?"
 3. Under each arrow of which you are sure, write one word for the place or the side, for example "turned" or "other end".
 4. Open the book. Take the second colour. Add each way that you missed, and correct each partner that was wrong.
-5. Count three numbers and write them in a corner with the date: the ways in the first colour that are right, the ways in the second colour, and the arrows that are on your sheet but not in the book.
+5. Count three numbers and write them in a corner with the date. They are the right ways in the first colour, the ways in the second colour, and the arrows that are on your sheet but not in the book.
 6. **In two weeks:** take a new sheet and do it all again. Do not look at the old sheet before you have finished.
 
 :::

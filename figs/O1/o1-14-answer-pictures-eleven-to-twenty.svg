@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o1-14-answer-pictures-eleven-to-twenty from figs/O1/o1-14-answer-pictures-eleven-to-twenty.py, function answers_eleven_to_twenty; fig:map-answers-two -->
-<metadata id="m3-figure">{"name": "o1-14-answer-pictures-eleven-to-twenty", "source": "figs/O1/o1-14-answer-pictures-eleven-to-twenty.py", "function": "answers_eleven_to_twenty", "labels": ["fig:map-answers-two"], "sha256": "51a011477645163476c18290e93f053c89ebb83e14d316557b417a7573480c96", "kind": "drawing", "alt": "Ten answers. 11: 3-bromobut-1-ene and 1-bromobut-2-ene, 71 to 29 when cold and 15 to 85 when warm. 12: 2-bromo-2-methylpropane. 13: 1-bromopropane with a radical and 2-bromopropane without one. 14: 2-chloro-2-methylpropane. 15: phenol is nearly all an ion, and of ethanol about 1 in 80. 16: 2-methoxy-2-methylpropan-1-ol with acid and 1-methoxy-2-methylpropan-2-ol with base. 17: 4-tert-butylcyclohexene; the cis bromide is faster. 18: butanoic acid, butan-2-one, and no reaction. 19: the hydrogen atom of the O-H group moves. 20: oxolane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-answer-pictures-eleven-to-twenty", "source": "figs/O1/o1-14-answer-pictures-eleven-to-twenty.py", "function": "answers_eleven_to_twenty", "labels": ["fig:map-answers-two"], "sha256": "0e66f99d5620b5e560ba93c5330109f58a1c9b79bae24ca29427dbc3c8678c2b", "kind": "drawing", "alt": "Ten answers. 11: 3-bromobut-1-ene and 1-bromobut-2-ene, 71 to 29 when cold and 15 to 85 when warm. 12: 2-bromo-2-methylpropane. 13: 1-bromopropane with a radical and 2-bromopropane without one. 14: 2-chloro-2-methylpropane. 15: phenol is nearly all an ion, and of ethanol about 1 in 80. 16: 2-methoxy-2-methylpropan-1-ol with acid and 1-methoxy-2-methylpropan-2-ol with base. 17: 4-tert-butylcyclohexene; the cis bromide is faster. 18: butanoic acid, butan-2-one, and no reaction. 19: the hydrogen atom of the O-H group moves. 20: oxolane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,8 +146,8 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 35.41 -124.16 L 48.9 -131.95 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 48.9 -131.95 L 56.41 -127.62 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 78.12 -139.75 L 91.62 -131.95 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 91.62 -131.95 L 91.62 -121.01 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 91.62 -131.95 L 105.14 -139.75 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 91.62 -131.95 L 91.62 -121.01 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 2.84 -152.42 L 186.24 -152.42 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 21.91 -187.03 L 37.13 -178.24 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 37.13 -178.24 L 52.36 -169.46 " transform="matrix(0.999, 0, 0, -0.999, 2.624, 2.558)"/>

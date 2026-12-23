@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-14-error-by-likeness from figs/O1/o1-14-error-by-likeness.py, function likeness; fig:map-error-likeness -->
-<metadata id="m3-figure">{"name": "o1-14-error-by-likeness", "source": "figs/O1/o1-14-error-by-likeness.py", "function": "likeness", "labels": ["fig:map-error-likeness"], "sha256": "b3f5895c24f5f22b29aa9bb4978205cff2dda1e8fda024a4901189bf8e5c8aee", "kind": "drawing", "alt": "Four rows. The first two begin with bromides that look alike, each with ethoxide: 1-bromo-3-methylbutane gives the ether, and 1-bromo-2,2-dimethylpropane gives next to nothing. The last two look different: an ion with bromine at the other end closes to a ring of five, and cyanide with 1-bromobutane gives pentanenitrile. In both a pair comes from behind and bromide goes."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-error-by-likeness", "source": "figs/O1/o1-14-error-by-likeness.py", "function": "likeness", "labels": ["fig:map-error-likeness"], "sha256": "42ddce7b8811bb76a172cc8be225f922485463fda0d33c722a64419356057d2f", "kind": "drawing", "alt": "Four rows. The first two begin with bromides that look alike, each with ethoxide: 1-bromo-3-methylbutane gives the ether, and 1-bromo-2,2-dimethylpropane gives next to nothing. The last two look different: an ion with bromine at the other end closes to a ring of five, and cyanide with 1-bromobutane gives pentanenitrile. In both a pair comes from behind and bromide goes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,13 +90,13 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 158.43 -31.01 L 174.45 -40.25 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 209.77 -37.76 L 232.44 -37.76 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.999, 0, 0, -0.999, 232.95, 40.272)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 248.12 -54.03 L 267.76 -42.69 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 267.76 -42.69 L 282.56 -51.25 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 292.23 -51.25 L 307.02 -42.69 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 307.02 -42.69 L 326.7 -54.03 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 326.7 -54.03 L 346.34 -42.69 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 346.34 -42.69 L 365.96 -54.03 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 346.34 -42.69 L 346.34 -20.01 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 248.12 -53.18 L 266.77 -42.41 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 266.77 -42.41 L 280.58 -50.4 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 290.27 -50.4 L 304.08 -42.41 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 304.08 -42.41 L 322.76 -53.18 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 322.76 -53.18 L 341.41 -42.41 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 341.41 -42.41 L 360.06 -53.18 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 341.41 -42.41 L 341.41 -20.86 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.793" stroke="#0f6868" stroke-miterlimit="10" d="M 364.26 -37.76 L 368.51 -42.29 L 375.59 -32.66 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 </g>
@@ -192,7 +192,7 @@
 <use xlink:href="#glyph-2-0" x="185.427" y="40.783"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-13" x="286.545" y="59.413"/>
+<use xlink:href="#glyph-0-13" x="284.591" y="58.563"/>
 </g>
 <g fill="#691310">
 <use xlink:href="#glyph-0-11" x="79.347" y="95.542"/>

@@ -37,7 +37,7 @@ What you would see, what the particles do, and what you write. The page has five
 **Gate 2, places.** Look at @fig:map-unknown-charges for the poor places of the chain. There are two. The hydrogen atom on oxygen can take a pair, because oxygen will keep the old one. The carbon atom beside bromine can take a pair, because bromine will leave with the old one. A third place is hidden: a hydrogen atom one carbon farther in, whose loss would make a double bond.
 
 ::: figure fig:map-unknown-charges {fig=o1-14-gate-one-electrons width=0.9}
-4-Bromobutan-1-ol with its rich and poor places. The sign in each area says the same as the colour.
+4-Bromobutan-1-ol with its rich and poor places, a sketch by hand and not a calculation. The sign beside each area says the same as the colour, and the numbers are the three places of the text.
 :::
 
 **Gate 3, charges.** Which place goes first? A proton on oxygen goes at nearly every meeting, and a carbon atom waits. So first there is a step of a proton, and it gives an alkoxide ion. How much of it? A relative helps. Ethanol has 15.9, and water has 14.0. With 1 mol/L of hydroxide, about $10^{14.0-15.9} \approx 0.013$ of the chains have lost their proton. That is one chain in eighty. Is this enough? Yes, if the ion is used up, for then the balance makes new ones.

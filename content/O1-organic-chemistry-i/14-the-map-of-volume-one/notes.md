@@ -10,7 +10,7 @@ All other numbers of this chapter come from the chapters before it, and their so
 
 ## Where it is used today
 
-Programs now propose plans of ten and more steps for a target, with open arrows, much as you did in Section 14.3. Some of them have learned from millions of reactions. They are fast, and they do not get tired. But they give a list, and somebody must still ask of each plan which group disturbs which, and how one would find out that it is wrong. Problem @exr:map-computer lets you try.
+Programs now propose plans of ten and more steps for a target, with open arrows, much as you did in Section 14.3. Some of them have learned from millions of reactions. They are fast, and they do not get tired. But they give a list, and somebody must still ask of each plan which group disturbs which, and how one would find out that it is wrong. @exr:map-computer lets you try.
 
 ## Where it goes
 
