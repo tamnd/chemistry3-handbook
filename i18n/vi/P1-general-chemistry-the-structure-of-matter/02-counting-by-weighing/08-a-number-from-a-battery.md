@@ -133,7 +133,7 @@ Không có bộ đồ thì bạn vẫn phân tích được. Một chương trì
 $$ V_\mathrm{dry} = \qty{4.5}{mL} \times \frac{\qty{100.0}{} - \qty{2.49}{}}{100} \times \frac{298}{294} = \qty{4.45}{mL}. $$
 Đó là $1{,}794\times10^{-4}$ mol, và thương là $6{,}26\times10^{23}$.
 
-Hãy làm hai lần khác, rồi so với @fig:mol-ten-runs. Mười kết quả của chúng tôi có trung bình $6{,}10\times10^{23}$ và độ tản mát 0,19, tức 3,1 phần trăm. Ba thanh không chạm tới giá trị thật. Chẳng có gì đáng ngại. Một thanh loại này vốn chỉ bắt trúng nó trong khoảng hai trên ba lần đo.
+Hãy làm hai lần khác, rồi so với @fig:mol-ten-runs. Mười kết quả của chúng tôi có trung bình $6{,}10\times10^{23}$ và độ phân tán 0,19, tức 3,1 phần trăm. Ba thanh không chạm tới giá trị thật. Chẳng có gì đáng ngại. Một thanh loại này vốn chỉ bắt trúng nó trong khoảng hai trên ba lần đo.
 
 ::: figure fig:mol-ten-runs {fig=p1-02-ten-runs width=1}
 Mười lần đo mô phỏng và kết quả phân tích của từng lần. Thanh nào cũng rộng 3,3 phần trăm về mỗi phía. Đường nét đứt là con số trong bảng. Lần đo của chính bạn sẽ vào hình này với số 11.

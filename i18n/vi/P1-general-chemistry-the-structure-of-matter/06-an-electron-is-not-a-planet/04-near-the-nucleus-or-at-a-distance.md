@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Đám mây dày nhất ở hạt nhân. Vậy electron thường ở sát hạt nhân nhất. Có đúng không? Hãy đếm các chấm trước khi bạn nói có.
+Đám mây dày nhất ở hạt nhân. Vậy electron thường gặp nhất ở sát hạt nhân. Có đúng không? Hãy đếm các chấm trước khi bạn nói có.
 
 ## Các chấm trong một lớp vỏ {#sec:orb-dots-in-a-shell}
 

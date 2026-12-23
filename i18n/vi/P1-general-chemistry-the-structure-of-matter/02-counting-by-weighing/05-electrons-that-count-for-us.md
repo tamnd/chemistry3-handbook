@@ -124,7 +124,7 @@ Bạn không thể làm thí nghiệm mười nghìn lần. Một chương trìn
 ::: simulation sim:mol-battery-mole (Mười nghìn gian bếp) {sim=battery-mole}
 Chương trình biết con số thật. Trong mỗi gian bếp ảo, nó làm ra lượng khí của lần đo trên, rồi cho mỗi số đo một sai số ngẫu nhiên lớn cỡ trong bảng kê. Sau đó nó tính số hạt trong một mol, như bạn đã làm. Không có người nào làm những lần đo này.
 
-Trung bình là $6{,}03\times10^{23}$ và độ tản mát là 3,3 phần trăm, như trong @eq:mol-budget. Khoảng hai phần ba số gian bếp cách giá trị thật không quá một lần độ tản mát. Trong những gian bếp cẩn thận này, không có khí nào bị mất.
+Trung bình là $6{,}03\times10^{23}$ và độ phân tán là 3,3 phần trăm, như trong @eq:mol-budget. Khoảng hai phần ba số gian bếp cách giá trị thật không quá một lần độ phân tán. Trong những gian bếp cẩn thận này, không có khí nào bị mất.
 :::
 
 ::: figure fig:mol-ten-thousand-tables {fig=p1-02-ten-thousand-tables width=1}

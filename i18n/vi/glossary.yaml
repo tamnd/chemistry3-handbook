@@ -934,6 +934,21 @@ entries:
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: photoelectron spectrum
+    vi: phổ quang electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: valence electrons
+    vi: electron hoá trị
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: block
+    vi: khối
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P2 General Chemistry: Reactions and Energy
   - en: solution
     vi: dung dịch

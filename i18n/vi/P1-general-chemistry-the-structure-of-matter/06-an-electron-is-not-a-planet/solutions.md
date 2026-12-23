@@ -186,13 +186,13 @@ Bức tranh ấy sai ở đâu? Một đường quanh hạt nhân vẫn đặt e
 :::
 
 ::: solution exr:orb-seeing-with-electrons
-Căn bậc hai của 100 000 là 316,2, và $1226/316{,}2 = 3{,}88$ pm. Ánh sáng lục có 500 000 pm, gấp 129 000 lần. Nguyên tử vàng rộng chừng 256 pm. Với ánh sáng lục, một chi tiết như thế nhỏ quá hai nghìn lần. Còn sóng của electron ngắn hơn nguyên tử 66 lần, nên sóng không gây trở ngại. (Trong kính hiển vi thật, giới hạn là do các thấu kính, và chúng kém xa so với sóng.)
+Căn bậc hai của 100 000 là 316,2, và $1226/316{,}2 = 3{,}88$ pm. Bước sóng của ánh sáng lục là 500 000 pm, gấp 129 000 lần. Nguyên tử vàng rộng chừng 256 pm. Với ánh sáng lục, một chi tiết như thế nhỏ quá hai nghìn lần. Còn sóng của electron ngắn hơn nguyên tử 66 lần, nên sóng không gây trở ngại. (Trong kính hiển vi thật, giới hạn là do các thấu kính, và chúng kém xa so với sóng.)
 
 $3{,}88/3{,}70 = 1{,}049$, vậy quy tắc lệch 5 phần trăm. Ở 100 000 V, electron bay nhanh hơn một nửa tốc độ ánh sáng, và ở đó $\tfrac12 m_\mathrm{e}v^2$ không còn đúng nữa.
 :::
 
 ::: answer exr:orb-lowest-point
-Tại $r = 2A/B$, bằng bán kính Bohr 53 pm, với năng lượng $-B^2/(4A) = -13{,}6$ eV. Với He⁺, bán kính bằng một nửa và năng lượng thấp gấp bốn lần: 26,5 pm và $-54{,}4$ eV.
+Tại $r = 2A/B$, bằng bán kính Bohr 53 pm, với năng lượng $-B^2/(4A) = -13{,}6$ eV. Với He⁺, bán kính bằng một nửa và năng lượng âm gấp bốn lần: 26,5 pm và $-54{,}4$ eV.
 :::
 
 ::: hint exr:orb-lowest-point
@@ -206,7 +206,7 @@ Với $u = 1/r$, tổng là
 $$ Au^2 - Bu = A\left(u - \frac{B}{2A}\right)^2 - \frac{B^2}{4A}. $$
 Bình phương không bao giờ âm, nên tổng thấp nhất khi ngoặc bằng không. Khi ấy $u = B/(2A)$, tức $r = 2A/B = 76\,200/1440 = 53$ pm. Phần còn lại là $-B^2/(4A) = -1440^2/152\,400 = -13{,}6$ eV.
 
-Trong He⁺, lực hút cho $-2B/r$, còn cái giá của căn phòng vẫn như cũ. Hãy viết $2B$ thay cho $B$. Bán kính thành $A/B$, bằng một nửa. Năng lượng thấp gấp bốn lần, vì $B$ được bình phương. Kết quả này khớp với giá trị đo được ở @sec:lin-one-electron-two-protons.
+Trong He⁺, lực hút cho $-2B/r$, còn cái giá của căn phòng vẫn như cũ. Hãy viết $2B$ thay cho $B$. Bán kính thành $A/B$, bằng một nửa. Năng lượng âm gấp bốn lần, vì $B$ được bình phương. Kết quả này khớp với giá trị đo được ở @sec:lin-one-electron-two-protons.
 :::
 
 ::: answer exr:orb-electron-in-a-nucleus
