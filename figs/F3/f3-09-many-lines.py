@@ -34,7 +34,7 @@ def many_lines(c, h):
         straight(f, a, b, 0, 183, width=0.5)
     c.segment(f(HAND.xm, -30), f(HAND.xm, 126), color="muted", width=0.7, dash="dashed")
     c.caption = "thirty lines"
-    g = frame(h, (1.15, 1.75), (0, 260), (0, 0, 6.0, 4.6), x="B", y="lines", xticks=(1.2, 1.3, 1.4, 1.5, 1.6, 1.7), yticks=(0, 100, 200))
+    g = frame(h, (1.15, 1.75), (0, 260), (0, 0, 6.0, 4.6), x="B", y=r"\mathrm{lines}", xticks=(1.2, 1.3, 1.4, 1.5, 1.6, 1.7), yticks=(0, 100, 200))
     for k, n in enumerate(COUNT):
         x = 1.15 + k * WIDTH
         if n:

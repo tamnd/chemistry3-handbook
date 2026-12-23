@@ -84,6 +84,7 @@ Each data set has a folder `data/<code>/<name>/`:
 | `LICENSE.md` | The licence, copied from the source, with the date it was read |
 | `CITATION.md` | How to cite the data, and the papers that made them |
 | `extract/` | The part that the lab uses, under 2 MB |
+| `raw/` | In place of `extract/`, or beside it: files of the source byte for byte, when their faults are the lesson |
 
 A table from an old paper is typed twice by two different hands and compared, and `CITATION.md` names the page. Facts are free to use, but the selection and form of a database can be protected, so the licence of the database is read first.
 

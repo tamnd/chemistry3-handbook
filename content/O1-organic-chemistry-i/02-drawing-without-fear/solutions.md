@@ -140,7 +140,7 @@ About $1.6\times10^{13}$ m. That is a hundred times the way to the Sun.
 Treat the oil as pure triolein with 885.5 g/mol. Then 4.5 g are 5.1 mmol. These are $3.1\times10^{21}$ molecules and $9.2\times10^{21}$ chains. From the first to the last carbon atom an oleic chain measures 1.77 nm.
 
 $$
-9.2\times10^{21} \times 1.77\times10^{-9}\ \mathrm{m} = 1.6\times10^{13}\ \mathrm{m}
+\qty{9.2e21}{} \times \qty{1.77e-9}{}\ \mathrm{m} = \qty{1.6e13}{}\ \mathrm{m}
 $$
 
 From the Earth to the Sun it is $1.5\times10^{11}$ m, so the line goes there more than 100 times. A mean value of 2 nm for the chain with its ends gives about 120 times. Nobody guesses this. The chain is short, but the number of molecules is larger than you can feel.
@@ -152,7 +152,7 @@ Take one mole of the fat. How many moles of chains does it have, and how many of
 
 ::: answer exr:drw-iodine-formula
 $$
-\text{iodine number} = \frac{100\times3s\times253.81}{891.50 - 6.048\,s}
+\text{iodine number} = \frac{100\times3s\times\qty{253.81}{}}{\qty{891.50}{} - \qty{6.048}{}\,s}
 $$
 
 The straight line is at most 0.15 too high, near $s = 1/2$. The second fat has a quarter of its chains with two double bonds, and three quarters are straight.
