@@ -1,0 +1,1 @@
+- Safety: polarising film, also as the lens of polarising sunglasses, is a new material for home labs from middle school up (`style/materials.yaml`), with its limit and the rule that nobody looks at the sun through it, because it does not protect an eye.

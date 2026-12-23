@@ -541,6 +541,15 @@ diffraction-film:
   buy: {en: "a shop for teaching materials", vi: "cửa hàng thiết bị dạy học"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
   note: "Never look at the sun through it."
+polarising-film:
+  name: {en: "polarising film", vi: "phim phân cực"}
+  words: {en: ["polarising film", "polarising sunglasses"], vi: ["phim phân cực", "kính râm phân cực"]}
+  kit: light
+  limits:
+    middle: {amount: 2 pieces}
+  buy: {en: "a shop for teaching materials, or the lens of polarising sunglasses", vi: "cửa hàng thiết bị dạy học, hoặc mắt kính của kính râm phân cực"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Never look at the sun through it, and not through two pieces either: it makes the light darker, but it does not protect an eye from the sun."
 old-disc:
   name: {en: "old disc (CD or DVD)", vi: "đĩa CD hoặc DVD cũ"}
   words: {en: ["old disc", "old discs", "disc", "CD", "DVD"], vi: ["đĩa cũ", "đĩa CD", "đĩa DVD"]}
