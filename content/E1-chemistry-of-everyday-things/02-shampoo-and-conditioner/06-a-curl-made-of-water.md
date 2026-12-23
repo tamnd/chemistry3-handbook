@@ -14,7 +14,7 @@ Write down two guesses. In the morning the shortest thread is ______. After an h
 
 ::: lab lab:hai-curl (Three threads on three pencils) {kind=home kit=kitchen adult=true materials="water, wool-yarn 5 pieces"}
 
-You need three pencils without points, tape, a clean box with a lid, a paper towel, squared paper, a glass, a watch, and an adult. Take plain sheep wool of a light colour, without glitter and without a needle. The work takes half an hour in the evening and an hour and a half in the morning.
+You need three pencils without points, tape, a paper towel, squared paper, a watch, and an adult. You also need an old glass and a clean box with a lid, both no longer used for food. Take plain sheep wool of a light colour, without glitter and without a needle. The work takes half an hour in the evening and an hour and a half in the morning.
 
 ::: safety
 
@@ -26,7 +26,7 @@ You need three pencils without points, tape, a clean box with a lid, a paper tow
 - **No heat.** No flame, no iron, no hair dryer, no radiator. The threads dry in the air.
 - **Eyes:** safety glasses are not needed here, because nothing can splash or fly.
 - **Itching.** Somebody whose skin itches from wool does not touch it, and watches or writes.
-- **At the end:** count the threads, put them into the waste bin, pour the water into the sink, and wash your hands with soap.
+- **At the end:** count the threads, put them into the waste bin, pour the water into the sink, and wash your hands with soap. The glass and the box do not go back to the kitchen.
 - **If something goes wrong:** when somebody cannot breathe, or coughs and cannot stop, call the emergency number of your country at once. When somebody has swallowed a piece of yarn, do not make this person vomit, and call the poison centre [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______
 
 :::

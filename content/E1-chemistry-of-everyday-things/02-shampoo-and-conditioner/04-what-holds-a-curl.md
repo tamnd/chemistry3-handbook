@@ -84,7 +84,7 @@ An iron does two things. It drives the water out, so that hydrogen bonds close f
 Dry hair on a scale of temperature. Up to about 180 °C it gives off water. Between 230 and 250 °C its ropes lose their shape for good [@ramos2026]. The marks on the left are for comparison.
 :::
 
-Between 230 and 250 °C the ropes of dry hair come apart, and no cooling puts them back, as no cooling makes an egg raw again [@ramos2026]. With water in the hair this happens at a lower temperature [@marrafa2026]. So a hot iron on wet hair is the worst choice, and the leaflet of the iron is worth its minute. A temperature on its display says nothing about how long it stays on one spot.
+Between 230 and 250 °C the ropes of dry hair come apart, and no cooling puts them back, as no cooling makes an egg raw again [@ramos2026]. With water in the hair this happens at a lower temperature [@marrafa2026]. So a hot iron on wet hair is the worst choice, and the leaflet of the iron is worth its minute. A temperature on its display says nothing about how long it stays on one spot. And skin is far more tender than hair: an iron burns it at a touch, long before it harms a hair, and it stays hot after it is switched off.
 
 There is a lower limit too, and it is about time. In an oven at 60 °C some scales had lifted after 6 hours already. At 40 °C hardly anything had changed after 24 hours [@zi2025]. No dryer blows for a day. But it is good to know that heat is counted in both, degrees and minutes.
 
