@@ -95,7 +95,7 @@ Tỉ số là $17{,}2/12{,}0 = 1{,}43$. Logarit cơ số hai của nó là $\ln 
 
 Hãy giữ lấy quy tắc nhỏ của ví dụ này. *Mỗi phần trăm sai số ở các chu kì bán huỷ làm bậc sai 0,02.* Với những thời gian đúng đến 10 phần trăm, bạn biết bậc đến 0,2. Như thế đủ để phân biệt một với hai, và không đủ để yên tâm phân biệt một với ba phần hai.
 
-::: figure fig:fad-ratio-against-order {fig=p4-02-ratio-against-order width=0.9}
+::: figure fig:fad-ratio-against-order {fig=p4-02-ratio-against-order width=0.92}
 Từ tỉ số của hai chu kì bán huỷ đến bậc. Dải màu cho thấy sai số 3 phần trăm ở mỗi chu kì gây ra điều gì. Ba chấm là những bậc mà người ta hay gặp.
 :::
 
