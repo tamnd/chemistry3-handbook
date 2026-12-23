@@ -68,7 +68,7 @@ A hydrogen on oxygen has a partner with lone pairs, and the bond between O and H
 | C of a chain, a ring or an aldehyde | no |
 | C beside a C=O | not with the drop; slowly with an acid or a base |
 
-Table: What heavy water does to a hydrogen. The words "yes" and "no" are for a sheet that is measured within some minutes. {#tbl:exh-who}
+Table: What heavy water does to a hydrogen. The words "yes" and "no" are for a sheet that is measured within some minutes.
 
 The rows with "hours" and "slowly" are no weak spots of the method. They are more clues. A hydrogen that leaves in an hour is in another place than one that leaves at once.
 

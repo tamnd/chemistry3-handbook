@@ -24,7 +24,7 @@ Chapter 10 turns to the carbon atoms, and there nobody swaps. In Chapter 12 a ma
 
 ## Read on
 
-The paper of Rabinovitz and Pines is short, and its Table I is the source of @tbl:exh-dmf-rates [@rabinovitz1969]. Read how the authors argue about mistakes. That part is as good as the result.
+The paper of Rabinovitz and Pines is short, and its Table I is the source of the table in @sec:exh-height [@rabinovitz1969]. Read how the authors argue about mistakes. That part is as good as the result.
 
 ## Talk about it
 
