@@ -230,7 +230,7 @@ dice:
     middle: {amount: 5 pieces}
   buy: {en: "a toy shop, or out of a board game", vi: "cửa hàng đồ chơi, hoặc lấy từ một bộ cờ"}
   disposal: {en: "keep them for the next lab", vi: "giữ lại cho lần sau"}
-  note: "Ordinary dice with six sides and an edge of 12 mm or more, whole and with no loose parts. A small part that can choke: no child under six years and no animal is in the room, no die goes into the mouth, and the dice are counted before and after. No dice with a magnet or a battery in them. Each lab with dice has a printed list of random digits for a reader who cannot use them."
+  note: "Ordinary dice with six or ten sides, 12 mm or more from face to face, whole and with no loose parts. A small part that can choke: no child under six years and no animal is in the room, no die goes into the mouth, and the dice are counted before and after. No dice with a magnet or a battery in them. Each lab with dice has a printed list of random digits for a reader who cannot use them."
 beads:
   name: {en: "glass or plastic beads of one size, 5 to 8 mm", vi: "hạt cườm thủy tinh hoặc nhựa cùng cỡ, 5 đến 8 mm"}
   words: {en: ["beads", "glass beads", "plastic beads"], vi: ["hạt cườm", "hạt cườm thủy tinh", "hạt cườm nhựa"]}
