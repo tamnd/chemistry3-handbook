@@ -12,7 +12,7 @@ reviewed_by: ""
 Con số mang tên Amedeo Avogadro được đo rất lâu sau bài luận của ông. Năm 1811, ông nói rằng những thể tích khí bằng nhau có số phân tử bằng nhau, và dùng điều đó để tìm xem bao nhiêu nguyên tử kết hợp với nhau [@avogadro1811]. Để làm việc ấy ông chỉ cần các số bằng nhau, chứ không cần chính con số. Trong những phần chúng tôi đã đọc của bài luận, ông không đưa ra con số nào.
 :::
 
-Cái tên đến một trăm năm sau. Jean Perrin gọi số phân tử trong một phân tử gam, tên của mol thời ấy, là một hằng số phổ quát "xứng đáng mang tên Hằng số Avogadro". Ông cũng đo nó. Qua kính hiển vi, ông đếm hàng nghìn hạt nhỏ lơ lửng trong nước và tìm được $7{,}05\times10^{23}$ [@perrin1910]. Con số ấy lớn hơn 17 phần trăm. Nhưng ông rút nó ra từ những hạt nhìn thấy được, và những người khác, đi từ những thứ khác, cũng được gần đúng con số ấy. Chương 1 của tập này kể vì sao điều đó chấm dứt một cuộc tranh cãi lâu đời.
+Một trăm năm sau mới có cái tên. Jean Perrin gọi số phân tử trong một phân tử gam, tên của mol thời ấy, là một hằng số phổ quát "xứng đáng mang tên Hằng số Avogadro". Ông cũng đo nó. Qua kính hiển vi, ông đếm hàng nghìn hạt nhỏ lơ lửng trong nước và tìm được $7{,}05\times10^{23}$ [@perrin1910]. Con số ấy lớn hơn 17 phần trăm. Nhưng ông rút nó ra từ những hạt nhìn thấy được, và những người khác, đi từ những thứ khác, cũng được gần đúng con số ấy. Chương 1 của tập này kể vì sao điều đó chấm dứt một cuộc tranh cãi lâu đời.
 
 Joseph-Louis Proust làm việc trước tất cả những người ấy, với hàng trăm pao đồng và không có công thức nào. Ông tin chắc rằng một hợp chất luôn có cùng các tỉ lệ, trong mỏ cũng như trong cốc thuỷ tinh. Ông viết rằng có một "bàn tay vô hình" cầm cân cho chúng ta [@proust1799]. Trong @exr:mol-proust, bạn có thể ngồi cạnh ông mà xem.
 
@@ -20,7 +20,7 @@ Joseph-Louis Proust làm việc trước tất cả những người ấy, với
 
 Người pha thuốc, người nấu bia và người kiểm tra nước uống đều cân hoặc đong thể tích, và ai cũng cần biết ở đó có bao nhiêu hạt. Họ làm điều bạn đã làm với túi xu. Trong phòng thí nghiệm không ai nói "tôi đã đếm được $10^{21}$ phân tử". Người ta nói "hai milimol", cũng như bạn nói "nửa tá".
 
-Cách dùng dòng điện cũng có chỗ của nó. Số electron chạy qua dây cho biết bao nhiêu kim loại đã được mạ lên cái thìa hay con chip. @exr:mol-silver-coin làm điều đó trên giấy, và Chương 12 của tập P2 làm điều đó trong một bình điện hoá.
+Cách đếm bằng dòng điện cũng có việc của nó. Số electron chạy qua dây cho biết bao nhiêu kim loại đã được mạ lên cái thìa hay con chip. @exr:mol-silver-coin làm điều đó trên giấy, và Chương 12 của tập P2 làm điều đó trong một bình điện hoá.
 
 Thay đổi năm 2019 không chỉ đụng đến mol. Cũng trong ngày hôm ấy, kilôgam thôi không còn là khối lượng của một miếng kim loại cất giữ gần Paris nữa. Bây giờ nó được ấn định bằng một hằng số của tự nhiên, như mol được ấn định bằng một con số [@cgpm2018]. Mol không còn phụ thuộc vào kilôgam nữa.
 

@@ -85,7 +85,7 @@ Bốn là một con số đáng nhớ. Khi công thức cho 4 trở lên, và c�
 Giả sử bạn đếm một khung của paracetamol và ghi ra $\ce{C8H9O2}$. Con số là $(16 + 2 - 9)/2 = 4{,}5$. Làm gì có nửa cái vòng. Chuyện gì đã xảy ra? @fig:ske-half có hai cách sửa.
 
 ::: figure fig:ske-half {fig=f4-05-half-a-number width=1}
-Một công thức cho ra nửa con số, và hai cách sửa. Phân tử có các lớp vỏ đủ thì cho số nguyên.
+Một công thức cho ra nửa con số, và hai cách sửa. Phân tử có lớp ngoài cùng đủ electron thì cho số nguyên.
 :::
 
 Bạn đã quên nitơ, và con số nhận ra điều đó. Số lẻ một nửa có thể do một trong ba nguyên nhân: bạn đếm nhầm, hoặc công thức ấy là của một ion, hoặc phân tử có một electron độc thân. Nitrogen monoxide (nitơ monooxit) thuộc loại thứ ba. Với $N = 1$, không có carbon và không có hydrogen, nó cho $(2 + 1)/2 = 1{,}5$. Những phân tử như thế rất ít, nên hãy tìm chỗ nhầm trước.

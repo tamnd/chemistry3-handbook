@@ -4,36 +4,40 @@
 # the reader mends. The still picture is figs/F4/f4-07-push-the-pair.py, with the same table.
 inputs:
   - key: tail
-    label: {en: "The tail: 1 is the O-H bond, 2 the C-O bond, 3 the second line of C=O"}
+    label: {en: "The tail: 1 is the O-H bond, 2 the C-O bond, 3 the second line of C=O", vi: "Đuôi: 1 là liên kết O-H, 2 là liên kết C-O, 3 là vạch thứ hai của C=O"}
     min: 1
     max: 3
     step: 1
     start: 1
   - key: head
-    label: {en: "The head: 1 is the oxygen atom of the acid, 2 the hydrogen atom, 3 the carbon atom"}
+    label: {en: "The head: 1 is the oxygen atom of the acid, 2 the hydrogen atom, 3 the carbon atom", vi: "Đầu: 1 là nguyên tử oxygen của acid, 2 là nguyên tử hydrogen, 3 là nguyên tử carbon"}
     min: 1
     max: 3
     step: 1
     start: 2
 readout:
   - key: o
-    label: {en: "Electrons around the oxygen atom of the acid (room for 8)"}
+    label: {en: "Electrons around the oxygen atom of the acid (room for 8)", vi: "Số electron quanh nguyên tử oxygen của acid (có chỗ cho 8)"}
     digits: 0
   - key: h
-    label: {en: "Electrons around the hydrogen atom (room for 2)"}
+    label: {en: "Electrons around the hydrogen atom (room for 2)", vi: "Số electron quanh nguyên tử hydrogen (có chỗ cho 2)"}
     digits: 0
   - key: c
-    label: {en: "Electrons around the carbon atom (room for 8)"}
+    label: {en: "Electrons around the carbon atom (room for 8)", vi: "Số electron quanh nguyên tử carbon (có chỗ cho 8)"}
     digits: 0
 say:
   good:
     en: "Now it fits. The old bond gives its pair to the oxygen atom, and each atom has the number of electrons for which it has room."
+    vi: "Bây giờ thì khớp. Liên kết cũ trao cặp electron của nó cho nguyên tử oxygen, và nguyên tử nào cũng có số electron vừa đúng số chỗ của mình."
   back:
     en: "The pair leaves the old bond, but it goes to the hydrogen atom, which has room for 2 electrons. Now it has {h}. Move the head."
+    vi: "Cặp electron rời liên kết cũ, nhưng lại đi đến nguyên tử hydrogen, nơi chỉ có chỗ cho 2 electron. Bây giờ ở đó có {h}. Hãy dời đầu mũi tên."
   carbon:
     en: "The pair leaves the old bond and goes to the carbon atom. That atom had 8 already, and now it has {c}. Move the head."
+    vi: "Cặp electron rời liên kết cũ và đi đến nguyên tử carbon. Nguyên tử ấy đã có đủ 8 electron, và bây giờ có {c}. Hãy dời đầu mũi tên."
   old:
     en: "The hydrogen atom still has its old bond, and it has the new one too. There are {h} electrons around it, and it has room for 2. Which bond must give its pair away?"
+    vi: "Nguyên tử hydrogen vẫn còn liên kết cũ, và có thêm liên kết mới. Quanh nó có {h} electron, mà chỉ có chỗ cho 2. Liên kết nào phải trao cặp electron của mình đi?"
 checks:
   - in: {tail: 1, head: 2}
     out: {o: 6, h: 4, c: 8, say: back}

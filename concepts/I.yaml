@@ -4,6 +4,172 @@
 # A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
+# I1 Main Group Chemistry
+- id: diagonal-relationship
+  term:
+    en: diagonal relationship
+  forms:
+    en: [diagonal relationships]
+  home: I1/01-the-table-as-a-map
+  prerequisites: [electronegativity, atomic-radius]
+- id: secondary-periodicity
+  term:
+    en: alternation down a group
+  home: I1/01-the-table-as-a-map
+  prerequisites: [periodic-law, shielding]
+- id: born-haber-cycle
+  term:
+    en: Born-Haber cycle
+    vi: chu trình Born-Haber
+  forms:
+    en: [Born-Haber cycles]
+  home: I1/02-why-salts-have-their-formulas
+  prerequisites: [hess-law, ionization-energy, electron-affinity]
+- id: lattice-enthalpy
+  term:
+    en: lattice enthalpy
+    vi: năng lượng mạng lưới
+  forms:
+    en: [lattice enthalpies]
+  home: I1/02-why-salts-have-their-formulas
+  prerequisites: [ionic-bond, enthalpy]
+  first_met: S14
+- id: madelung-constant
+  term:
+    en: Madelung constant
+    vi: hằng số Madelung
+  forms:
+    en: [Madelung constants]
+  home: I1/02-why-salts-have-their-formulas
+  prerequisites: [lattice-enthalpy]
+- id: latimer-diagram
+  term:
+    en: Latimer diagram
+    vi: giản đồ Latimer
+  forms:
+    en: [Latimer diagrams]
+  home: I1/03-redox-maps-of-an-element
+  prerequisites: [electrode-potential, oxidation-number]
+- id: frost-diagram
+  term:
+    en: Frost diagram
+    vi: giản đồ Frost
+  forms:
+    en: [Frost diagrams]
+  home: I1/03-redox-maps-of-an-element
+  prerequisites: [latimer-diagram, gibbs-energy]
+- id: disproportionation
+  term:
+    en: disproportionation
+    vi: sự tự oxi hoá khử
+  forms:
+    en: [disproportionate, disproportionates]
+  home: I1/03-redox-maps-of-an-element
+  prerequisites: [oxidation-number]
+- id: hydride
+  term:
+    en: hydride
+    vi: hydride
+  forms:
+    en: [hydrides]
+  home: I1/04-hydrogen
+  prerequisites: [oxidation-number]
+- id: solvated-electron
+  term:
+    en: solvated electron
+    vi: electron solvate hoá
+  forms:
+    en: [solvated electrons]
+  home: I1/05-the-alkali-metals
+  prerequisites: [electron]
+- id: crown-ether
+  term:
+    en: crown ether
+  forms:
+    en: [crown ethers]
+  home: I1/05-the-alkali-metals
+  prerequisites: [ion]
+- id: superoxide
+  term:
+    en: superoxide
+    vi: superoxide
+  forms:
+    en: [superoxides]
+  home: I1/05-the-alkali-metals
+  prerequisites: [oxidation-number, bond-order]
+- id: three-centre-bond
+  term:
+    en: three-centre bond
+    vi: liên kết ba tâm
+  forms:
+    en: [three-centre bonds]
+  home: I1/07-boron-and-aluminium
+  prerequisites: [covalent-bond, molecular-orbital]
+- id: electron-deficient
+  term:
+    en: electron-deficient
+    vi: thiếu electron
+  forms:
+    en: [electron deficiency]
+  home: I1/07-boron-and-aluminium
+  prerequisites: [octet-rule]
+- id: amphoteric
+  term:
+    en: amphoteric
+    vi: lưỡng tính
+  home: I1/07-boron-and-aluminium
+  prerequisites: [acid, base]
+- id: silicate
+  term:
+    en: silicate
+    vi: silicate
+  forms:
+    en: [silicates]
+  home: I1/08-carbon-to-lead
+  prerequisites: [covalent-bond, ion]
+- id: catenation
+  term:
+    en: catenation
+  home: I1/08-carbon-to-lead
+  prerequisites: [bond-energy]
+- id: oxoacid
+  term:
+    en: oxoacid
+  forms:
+    en: [oxoacids]
+  home: I1/11-the-halogens
+  prerequisites: [acid, oxidation-number]
+- id: interhalogen
+  term:
+    en: interhalogen
+  forms:
+    en: [interhalogens]
+  home: I1/11-the-halogens
+  prerequisites: [halogen]
+- id: inert-pair-effect
+  term:
+    en: inert pair effect
+    vi: hiệu ứng cặp electron trơ
+  forms:
+    en: [inert pair]
+  home: I1/13-mercury-and-the-inert-pair
+  prerequisites: [ionization-energy, oxidation-number]
+- id: amalgam
+  term:
+    en: amalgam
+    vi: hỗn hống
+  forms:
+    en: [amalgams]
+  home: I1/13-mercury-and-the-inert-pair
+  prerequisites: [metallic-bond]
+- id: critical-element
+  term:
+    en: critical element
+  forms:
+    en: [critical elements]
+  home: I1/14-elements-in-the-world
+  prerequisites: [element]
+
 # I2 Coordination Chemistry
 - id: coordination-complex
   term:

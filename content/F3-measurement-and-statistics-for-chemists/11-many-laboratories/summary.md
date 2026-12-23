@@ -27,7 +27,7 @@ And the question at the start: whom would you believe, L118 with its three resul
 | $2.8\,s$ | @eq:man-limit | two results, errors from a bell, 95 cases in 100 |
 | $u = \sqrt{s_\mathrm{L}^2 + \frac{s_\mathrm{r}^2}{N}}$ | @eq:man-one-report | the laboratory works like those of the trial |
 | $2^{\,1-0.5\log_{10} C}$ percent | @eq:man-horwitz | a first guess for a trial in which all follow one method |
-| $\overline{x} = \frac{\sum w_ix_i}{\sum w_i},\ w_i = \frac{1}{u_i^2}$ | @eq:man-weighted-mean | each $u_i$ is honest, and no error is shared |
+| $\bar{x} = \frac{\sum w_ix_i}{\sum w_i},\ w_i = \frac{1}{u_i^2}$ | @eq:man-weighted-mean | each $u_i$ is honest, and no error is shared |
 | $R_\mathrm{B} = \sqrt{\frac{\chi^2}{N-1}}$ | @eq:man-birge | always; it is about 1 when the $u_i$ are honest |
 | $\lvert x-x_0\rvert \le 2\sqrt{u^2+u_0^2}$ | @eq:man-known-bottle | $u$ is honest; whoever claims little passes easily |
 | $z = \frac{x-x_0}{\sigma}$ | @eq:man-score | $\sigma$ was fixed before the trial |
@@ -45,7 +45,7 @@ None of the formulas can see an error that all laboratories share.
 | $N$ | number of results of one laboratory, or number of values | @sec:inside-and-between |
 | $C$ | mass fraction as a pure number | @sec:the-trumpet |
 | $w_i$ | weight of value $i$ | @sec:one-value-from-many |
-| $\overline{x}$ | common value | @sec:one-value-from-many |
+| $\bar{x}$ | common value | @sec:one-value-from-many |
 | $\chi^2$, $R_\mathrm{B}$ | chi squared and Birge ratio, no unit | @sec:one-value-from-many |
 | $x_0$, $u_0$ | known value and its standard uncertainty | @sec:a-sample-that-knows-itself |
 | $z$, $\sigma$ | score, no unit, and the width that is allowed | @sec:a-sample-that-knows-itself |

@@ -7,7 +7,7 @@ Problems with one star use one idea of the chapter, and those with two stars joi
 ## First steps
 
 ::: exercise exr:rep-six-results {level=1 kind=computation}
-A spreadsheet gives six values, each with its standard uncertainty. Write them as they should stand in a report. (a) 14.2368 g and 0.0312 g. (b) 0.0051842 mol and 0.0000147 mol. (c) 1536.7 kg/m³ and 28.3 kg/m³. (d) pH 7.0000 and 0.0243. (e) 352 841 J/mol and 4207 J/mol. (f) 0.99624 and 0.00968.
+A spreadsheet gives six values, each with its standard uncertainty. Write them as they should stand in a report. (a) 14.2368 g and 0.0312 g. (b) 0.0051842 mol and 0.0000147 mol. (c) 1536.7 kg/m³ and 28.3 kg/m³. (d) pH 7.0000 and 0.0243. (e) 352,841 J/mol and 4207 J/mol. (f) 0.99624 and 0.00968.
 :::
 
 ::: exercise exr:rep-back-to-u {level=1 kind=computation}

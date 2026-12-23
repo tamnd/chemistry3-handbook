@@ -17,7 +17,7 @@ Vanillin trong bốn lượt. Dòng cuối là phép thử: công thức đòi h
 - *Năm liên kết.* Đỉnh nào có nhiều hơn bốn thì hình vẽ sai. Hãy nhìn trước tiên vào các vòng có vạch đôi và các chữ cái nằm giữa mạch.
 - *Chữ cái.* Mọi nguyên tử khác đều được viết ra, kèm hydrogen của chúng. Vạch phải đi tới nguyên tử có liên kết, nên bên trái là HO và bên phải là OH.
 - *Nitơ và oxygen.* Không mang điện tích thì N có ba liên kết và O có hai. Hơn một liên kết là dấu cộng, kém một liên kết là dấu trừ.
-- *Vòng.* Hình lục giác trống là cyclohexane. Có ba vạch đôi thì là benzene, và cả hai cách vẽ chúng cùng chỉ một phân tử, với sáu cạnh bằng nhau.
+- *Vòng.* Hình lục giác trống là cyclohexane. Có ba vạch đôi thì là benzene, và hai cách đặt ba vạch ấy đều chỉ cùng một phân tử, với sáu cạnh bằng nhau.
 - *Con số.* Công thức cho bạn biết có bao nhiêu vòng và liên kết thêm cộng lại, chứ không nói là những cái nào. Số lẻ một nửa nghĩa là đếm nhầm, là ion, hoặc có một electron độc thân.
 - *Không phải ảnh chụp.* Khung giữ lại các láng giềng, và quên đi các góc, các độ dài và chiều thứ ba.
 
