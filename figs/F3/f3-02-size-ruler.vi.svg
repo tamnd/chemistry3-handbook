@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.4pt" height="94.34pt" viewBox="0 0 367.4 94.34">
 <!-- figure f3-02-size-ruler from figs/F3/f3-02-size-ruler.py, function size_ruler; fig:usi-size-ruler -->
-<metadata id="m3-figure">{"name": "f3-02-size-ruler", "source": "figs/F3/f3-02-size-ruler.py", "function": "size_ruler", "labels": ["fig:usi-size-ruler"], "sha256": "2d0686ac827f6d51db2a3b236473567e018803574a6f7a3471a0715f6da9ec91", "kind": "graph", "sidecar": "eb64b99084a310279afca98e74a108a1d4fd105b74927874178058bea3d5507f", "alt": "A ruler with powers of ten from ten to the minus 24 at the left to 100 moles in a litre at the right. Points: one molecule in a litre at the left end; the limit for arsenic, 0.13 micromole; nitrate in a river, 39 micromoles; glucose in blood, 5.6 millimoles; chloride in the sea, 0.56 mole; and water itself, 55 moles."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-size-ruler", "source": "figs/F3/f3-02-size-ruler.py", "function": "size_ruler", "labels": ["fig:usi-size-ruler"], "sha256": "2d0686ac827f6d51db2a3b236473567e018803574a6f7a3471a0715f6da9ec91", "kind": "graph", "sidecar": "9dabb574d2f88ca761fecc3075150eb840c2aa7c981e2b70f9db4c292640978f", "alt": "A ruler with powers of ten from ten to the minus 24 at the left to 100 moles in a litre at the right. Points: one molecule in a litre at the left end; the limit for arsenic, 0.13 micromole; nitrate in a river, 39 micromoles; glucose in blood, 5.6 millimoles; chloride in the sea, 0.56 mole; and water itself, 55 moles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

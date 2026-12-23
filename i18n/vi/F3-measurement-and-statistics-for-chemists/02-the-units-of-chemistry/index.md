@@ -32,7 +32,7 @@ Trong thùng chưa có đến một nửa số nhiên liệu cần thiết. Cái
 2. Cách tính sai. Không thể từ thể tích mà ra khối lượng.
 3. Trong bảng thiếu một thứ, và thiếu nó thì không ai nói được phép tính đúng hay sai.
 
-Trước khi chọn, hãy nhìn lại bảng một lần nữa. Con số nào trong đó cũng đúng, và bước nào cũng là phép tính bạn đã học ở trường. Nhưng không có chỗ nào trong bảng nói 7682, 13 597 hay 22 300 là 7682, 13 597 hay 22 300 *cái gì*.
+Trước khi chọn, hãy nhìn lại bảng một lần nữa. Con số nào trong đó cũng đúng, và bước nào cũng là phép tính bạn đã học ở trường. Nhưng không có chỗ nào trong bảng nói đó là 7682 *cái gì*, 13 597 cái gì hay 22 300 cái gì.
 
 Hoá học đầy những phép tính như vậy. Dược sĩ đi từ số gam muối đến một túi dịch truyền 0,9 phần trăm. Bác sĩ này đọc lượng đường trong máu theo một đơn vị, bác sĩ kia theo đơn vị khác. Một thị trấn đo nitrate trong nước máy, rồi so với một giới hạn chỉ tính riêng phần nitơ. Trong chương này bạn học cách để cho đơn vị nghĩ giúp mình một phần. Đơn vị cho biết phải chia theo chiều nào, chỉ ra chỗ còn thiếu, và nhiều khi nói ngay rằng một kết quả không thể đúng.
 

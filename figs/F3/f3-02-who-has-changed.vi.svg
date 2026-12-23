@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure f3-02-who-has-changed from figs/F3/f3-02-who-has-changed.py, function who_has_changed; fig:usi-who-has-changed -->
-<metadata id="m3-figure">{"name": "f3-02-who-has-changed", "source": "figs/F3/f3-02-who-has-changed.py", "function": "who_has_changed", "labels": ["fig:usi-who-has-changed"], "sha256": "6daec80797187432ffdac7c4d45f77e82f3a1eea71d954e158b2539ba18db927", "kind": "drawing", "sidecar": "b27dc9e7ab91056d8843eab43cd27496b02f85dc9944b8c156e798e91bbbe7ce", "alt": "Two rows of blocks. In the first story the original kilogram stays as it was and the copy has gained a small piece on top. In the second story the copy stays as it was and the original has lost a piece, drawn with a dashed line. From both rows an arrow leads to one balance. It shows the copy lower by 25 micrograms."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-who-has-changed", "source": "figs/F3/f3-02-who-has-changed.py", "function": "who_has_changed", "labels": ["fig:usi-who-has-changed"], "sha256": "6daec80797187432ffdac7c4d45f77e82f3a1eea71d954e158b2539ba18db927", "kind": "drawing", "sidecar": "1fd6a95fff7984179101a7607408fd7b8aa4d742496feb36d4b47e6a90cbd71c", "alt": "Two rows of blocks. In the first story the original kilogram stays as it was and the copy has gained a small piece on top. In the second story the copy stays as it was and the original has lost a piece, drawn with a dashed line. From both rows an arrow leads to one balance. It shows the copy lower by 25 micrograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

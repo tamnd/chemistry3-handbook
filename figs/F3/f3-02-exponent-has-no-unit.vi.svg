@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="396.11pt" height="75.8pt" viewBox="0 0 396.11 75.8">
 <!-- figure f3-02-exponent-has-no-unit from figs/F3/f3-02-exponent-has-no-unit.py, function exponent_has_no_unit; fig:usi-exponent-has-no-unit -->
-<metadata id="m3-figure">{"name": "f3-02-exponent-has-no-unit", "source": "figs/F3/f3-02-exponent-has-no-unit.py", "function": "exponent_has_no_unit", "labels": ["fig:usi-exponent-has-no-unit"], "sha256": "7710d8c2589a9ac88189228c325f2f6416ebed6fbb615751f3a39799ba16e83b", "kind": "drawing", "sidecar": "b7ddfe4aaec2dd84b561b0d3a8a44bee38df8e2386110765e55db48529776768", "alt": "A fraction made of tiles. On top: 50, kilojoule, per mole, and the factor 1000 joules for a kilojoule. Below: 8.314, joule, per mole, per kelvin, and 298.15 kelvin. The kilojoules, joules, moles and kelvins are struck out in pairs. The result is 20.2 with no unit."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-exponent-has-no-unit", "source": "figs/F3/f3-02-exponent-has-no-unit.py", "function": "exponent_has_no_unit", "labels": ["fig:usi-exponent-has-no-unit"], "sha256": "7710d8c2589a9ac88189228c325f2f6416ebed6fbb615751f3a39799ba16e83b", "kind": "drawing", "sidecar": "159cf3d8263328f1e24c0e24f8ff66f015a05be9db4e3fd5c8b7f2e130b266e0", "alt": "A fraction made of tiles. On top: 50, kilojoule, per mole, and the factor 1000 joules for a kilojoule. Below: 8.314, joule, per mole, per kelvin, and 298.15 kelvin. The kilojoules, joules, moles and kelvins are struck out in pairs. The result is 20.2 with no unit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

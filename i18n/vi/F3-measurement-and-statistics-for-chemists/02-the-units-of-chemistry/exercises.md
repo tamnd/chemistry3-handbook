@@ -73,7 +73,7 @@ Trong một dung dịch, một chất có khối lượng mol $M$ chiếm phần
 :::
 
 ::: exercise exr:usi-volt-exponent {level=2 kind=computation}
-Trong một công thức về điện cực có $e^{nFE/(RT)}$, với $F = \qty{96485}{C/mol}$ và một điện áp $E$. Số electron $n$ không có đơn vị. Một coulomb nhân một volt là một joule. Hãy chứng minh rằng số mũ không có đơn vị. Với một electron, 0,100 V và 25 °C thì số mũ lớn bao nhiêu? Có người quên rằng máy hiện milivolt và đưa vào số 100. Vì sao khi ấy máy tính báo lỗi?
+Trong một công thức về điện cực có $e^{nFE/(RT)}$, với $F = \qty{96485}{C/mol}$ và một điện áp $E$. Số electron $n$ không có đơn vị. Một culông nhân một vôn là một jun. Hãy chứng minh rằng số mũ không có đơn vị. Với một electron, 0,100 V và 25 °C thì số mũ lớn bao nhiêu? Có người quên rằng máy hiện milivôn và đưa vào số 100. Vì sao khi ấy máy tính báo lỗi?
 :::
 
 ::: exercise exr:usi-as-carbonate {level=2 kind=data}

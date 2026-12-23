@@ -18,7 +18,7 @@ Ba lít chất lỏng và khối lượng của chúng. Nhiên liệu thật n�
 
 Bạn muốn tính tốc độ của các phân tử nitơ trong phòng. Từ Tập P1 bạn nhớ có một dấu căn, một số ba, $RT$ và khối lượng mol. Nhưng $M$ nằm ở đâu? Là
 $$ v = \sqrt{\frac{3RT}{M}} \qquad\text{hay}\qquad v = \frac{\sqrt{3RT}}{M}\ ? $$
-Bạn có thể lật lại và dẫn ra từ đầu. Hoặc bạn hỏi các đơn vị, và chúng chỉ cần một dòng. Một joule là một newton nhân một mét, tức là $\unit{kg.m^2/s^2}$. Đơn vị của $RT$ là J/mol. Chia cho kg/mol của khối lượng mol:
+Bạn có thể lật lại và dẫn ra từ đầu. Hoặc bạn hỏi các đơn vị, và chúng chỉ cần một dòng. Một jun là một niutơn nhân một mét, tức là $\unit{kg.m^2/s^2}$. Đơn vị của $RT$ là J/mol. Chia cho kg/mol của khối lượng mol:
 $$ \frac{\unit{J/mol}}{\unit{kg/mol}} = \frac{\unit{kg.m^2/s^2}}{\unit{kg}} = \unit{m^2/s^2}. $$
 Căn bậc hai của nó là m/s, một tốc độ. Vậy công thức thứ nhất có thể đúng. Trong công thức thứ hai, $M$ không nằm dưới dấu căn, kilôgam không rời đi, và cái tính ra không phải là tốc độ. Nó không thể đúng cho bất cứ khí nào ở bất cứ nhiệt độ nào.
 
@@ -46,11 +46,11 @@ Vì sao quy tắc thứ ba đúng? Hãy nhìn $10^3$. Nó bảo: viết số mư
 
 Quy tắc này có ích, vì nó cho biết cái gì phải ở trên và cái gì phải ở dưới. Trong Tập P2, tỉ lệ các va chạm đủ năng lượng vào khoảng $e^{-E_\mathrm{a}/RT}$. Hãy lấy năng lượng hoạt hoá 50 kJ/mol ở 25 °C. Máy tính bấm với các số 50, 8,314 và 298,15 cho
 $$ \frac{50}{\qty{8.314}{}\times\qty{298.15}{}} = \qty{0.0202}{} \qquad\text{và}\qquad e^{-\qty{0.0202}{}} = \qty{0.98}{}. $$
-Như thế thì gần như va chạm nào cũng dẫn đến phản ứng. Hãy để các đơn vị xem lại. Ở trên là kilôjoule, ở dưới là joule. Mol rời đi, kelvin rời đi, còn kJ/J thì ở lại. Đó không phải là "không có đơn vị". Đó là hệ số 1000 mà ai đó phải viết ra, như trong @fig:usi-exponent-has-no-unit:
+Như thế thì gần như va chạm nào cũng dẫn đến phản ứng. Hãy để các đơn vị xem lại. Ở trên là kilôjun, ở dưới là jun. Mol rời đi, kelvin rời đi, còn kJ/J thì ở lại. Đó không phải là "không có đơn vị". Đó là hệ số 1000 mà ai đó phải viết ra, như trong @fig:usi-exponent-has-no-unit:
 $$ \frac{\qty{50000}{J/mol}}{\qty{8.314}{J/(mol K)}\times\qty{298.15}{K}} = \qty{20.2}{} \qquad\text{và}\qquad e^{-\qty{20.2}{}} = \qty{1.7e-9}{}. $$
 
 ::: figure fig:usi-exponent-has-no-unit {fig=f3-02-exponent-has-no-unit width=1}
-Số mũ trong quy tắc Arrhenius, kèm đơn vị. Mỗi màu rời đi thành một cặp. Giữa kilôjoule và joule là hệ số 1000, thiếu nó thì số mũ nhỏ đi một nghìn lần.
+Số mũ trong quy tắc Arrhenius, kèm đơn vị. Mỗi màu rời đi thành một cặp. Giữa kilôjun và jun là hệ số 1000, thiếu nó thì số mũ nhỏ đi một nghìn lần.
 :::
 
 Vậy không phải là 98 trong một trăm, mà là khoảng hai trong một tỉ. Ở ngoài số mũ, quên một chữ "kilô" thì kết quả sai một nghìn lần. Ở trong số mũ, chỗ sai không có giới hạn như thế.

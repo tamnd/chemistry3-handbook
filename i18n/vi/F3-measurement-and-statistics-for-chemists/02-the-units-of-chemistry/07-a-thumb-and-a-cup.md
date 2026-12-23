@@ -97,7 +97,7 @@ Bây giờ hãy nhìn các lần đếm của B trong lần chạy của chúng 
 Cái bàn mô phỏng qua ba chặng. (a) Tính bằng ngón cái, hai người không khớp nhau. (b) Tính bằng xentimét, với đơn vị lấy từ một ngón cái. (c) Tính bằng xentimét, với đơn vị lấy từ mười ngón cái. Vạch đứt là độ dài mà chương trình đã dùng.
 :::
 
-Vậy một đơn vị riêng chỉ tốt bằng mối nối của nó với một đơn vị chung. Mối nối ấy đáng được làm công phu như chính phép đo. Với mọi cái cân trên thế giới, khối kilôgam trong căn hầm đã đứng ở đúng chỗ ấy, và với chiếc máy bay thì số pound trong một lít cũng vậy.
+Vậy một đơn vị riêng chỉ tốt bằng mối nối của nó với một đơn vị chung. Mối nối ấy đáng được làm công phu như chính phép đo. Với mọi cái cân trên thế giới, khối kilôgam trong căn hầm đã giữ đúng vai trò mối nối ấy, và với chiếc máy bay thì số pound trong một lít cũng vậy.
 
 ## Không thành công?
 

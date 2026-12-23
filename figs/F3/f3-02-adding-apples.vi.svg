@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.36pt" height="77.68pt" viewBox="0 0 375.36 77.68">
 <!-- figure f3-02-adding-apples from figs/F3/f3-02-adding-apples.py, function adding_apples; fig:usi-adding-apples -->
-<metadata id="m3-figure">{"name": "f3-02-adding-apples", "source": "figs/F3/f3-02-adding-apples.py", "function": "adding_apples", "labels": ["fig:usi-adding-apples"], "sha256": "162dc9698b2a951e29bd2806331a0eda80493f873010ffcd2a8d22485caed132", "kind": "drawing", "sidecar": "da2173e949107b0f52793d1f0ef9eaed536db09a20bc270d8dfaee542a9dd49b", "alt": "Three rows of tiles. First, 3924 litres plus 3758 litres is 7682 litres: one sort, one unit. Second, 22,300 kilograms minus 13,597 pounds is 16,132 kilograms: one sort, two units, first a factor. Third, 6007 joules for each mole minus 22.0 joules for each mole and kelvin has a question mark: two sorts, never."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-adding-apples", "source": "figs/F3/f3-02-adding-apples.py", "function": "adding_apples", "labels": ["fig:usi-adding-apples"], "sha256": "162dc9698b2a951e29bd2806331a0eda80493f873010ffcd2a8d22485caed132", "kind": "drawing", "sidecar": "f8d22fec0942f08fb38754b4fba1ad75426eb91310e28a45dc7d20585e072e28", "alt": "Three rows of tiles. First, 3924 litres plus 3758 litres is 7682 litres: one sort, one unit. Second, 22,300 kilograms minus 13,597 pounds is 16,132 kilograms: one sort, two units, first a factor. Third, 6007 joules for each mole minus 22.0 joules for each mole and kelvin has a question mark: two sorts, never."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

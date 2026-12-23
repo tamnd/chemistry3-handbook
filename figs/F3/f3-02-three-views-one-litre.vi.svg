@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121.04pt" viewBox="0 0 378.07 121.04">
 <!-- figure f3-02-three-views-one-litre from figs/F3/f3-02-three-views-one-litre.py, function three_views_one_litre; fig:usi-three-views-one-litre -->
-<metadata id="m3-figure">{"name": "f3-02-three-views-one-litre", "source": "figs/F3/f3-02-three-views-one-litre.py", "function": "three_views_one_litre", "labels": ["fig:usi-three-views-one-litre"], "sha256": "c3fba2b63adf49aa3ba72d31dc716a888be81669da309b729cdd17be4a32b515", "kind": "three-views", "sidecar": "4c7962e8f86a9f4747ffb578b37d34b0918b04903ba9efa08b8d387d7f8438db", "alt": "Three pictures. What you see: a jug with one litre of clear water. What the particles do: a cube with an edge of 100 nanometres and 23 nitrate ions in it. What the symbols say: 2.4 milligrams of nitrate, 0.54 milligrams of nitrogen and 0.039 millimoles."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-three-views-one-litre", "source": "figs/F3/f3-02-three-views-one-litre.py", "function": "three_views_one_litre", "labels": ["fig:usi-three-views-one-litre"], "sha256": "c3fba2b63adf49aa3ba72d31dc716a888be81669da309b729cdd17be4a32b515", "kind": "three-views", "sidecar": "57e6472b4b018f32b1f6a58cf154ec5a85c5a8eb8667bdb1900d5c6a8f5ec8ef", "alt": "Three pictures. What you see: a jug with one litre of clear water. What the particles do: a cube with an edge of 100 nanometres and 23 nitrate ions in it. What the symbols say: 2.4 milligrams of nitrate, 0.54 milligrams of nitrogen and 0.039 millimoles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

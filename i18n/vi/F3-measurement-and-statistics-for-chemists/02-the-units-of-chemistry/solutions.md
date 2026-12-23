@@ -163,7 +163,7 @@ Ammonium chỉ chiếm 5 phần trăm khối lượng của ba ion, nhưng có 1
 :::
 
 ::: solution exr:usi-four-formulas
-Một pascal là $\unit{N/m^2}$. Nhân cả trên lẫn dưới với một mét thì được $\unit{J/m^3}$. (a) $\unit{mol}\times\unit{J/(mol K)}\times\unit{K}/\unit{m^3} = \unit{J/m^3}$. Biểu thức này qua được. (b) Ở đây kelvin thành bình phương ở dưới gạch phân số, còn thể tích đứng ở trên. Nó trượt. (c) $\unit{kg/m^3}\times\unit{m^2/s^2}$, và vì $\unit{kg.m^2/s^2}$ là một joule nên đây cũng là $\unit{J/m^3}$. Nó qua được. (d) thiếu một lần m/s nên trượt.
+Một pascal là $\unit{N/m^2}$. Nhân cả trên lẫn dưới với một mét thì được $\unit{J/m^3}$. (a) $\unit{mol}\times\unit{J/(mol K)}\times\unit{K}/\unit{m^3} = \unit{J/m^3}$. Biểu thức này qua được. (b) Ở đây kelvin thành bình phương ở dưới gạch phân số, còn thể tích đứng ở trên. Nó trượt. (c) $\unit{kg/m^3}\times\unit{m^2/s^2}$, và vì $\unit{kg.m^2/s^2}$ là một jun nên đây cũng là $\unit{J/m^3}$. Nó qua được. (d) thiếu một lần m/s nên trượt.
 
 (a) và (c) có phải là hai công thức đối địch không? Hãy đưa tốc độ vào (c). Bình phương của nó là $3RT/M$, còn khối lượng riêng là khối lượng trên thể tích, $\rho = nM/V$:
 $$ \frac{\rho v^2}{3} = \frac{1}{3}\times\frac{nM}{V}\times\frac{3RT}{M} = \frac{nRT}{V}. $$
@@ -189,7 +189,7 @@ Với $w = 0{,}10$: $b = 0{,}10/(0{,}90\times\qty{0.05844}{kg/mol}) = \qty{1.90}
 ::: solution exr:usi-volt-exponent
 Ở trên là C/mol nhân V, tức J/mol. Ở dưới là J/(mol K) nhân K, cũng là J/mol. Không còn lại gì. Độ lớn:
 $$ \frac{\qty{96485}{C/mol}\times\qty{0.100}{V}}{\qty{8.314}{J/(mol K)}\times\qty{298.15}{K}} = \qty{3.89}{} \qquad\text{và}\qquad e^{\qty{3.89}{}} = 49. $$
-Với số 100 thì đơn vị là $\unit{mV.C/J}$, nên trong dòng vẫn còn một hệ số 1000, như với kilôjoule ở @sec:usi-exponent. $e^{3892}$ có 1691 chữ số trước dấu phẩy. Ở đây máy tính phản đối, và bạn gặp may. Với kilôjoule như trong bài đọc, số mũ ra quá *nhỏ*, và máy tính vui vẻ hiện 0,98.
+Với số 100 thì đơn vị là $\unit{mV.C/J}$, nên trong dòng vẫn còn một hệ số 1000, như với kilôjun ở @sec:usi-exponent. $e^{3892}$ có 1691 chữ số trước dấu phẩy. Ở đây máy tính phản đối, và bạn gặp may. Với kilôjun như trong bài đọc, số mũ ra quá *nhỏ*, và máy tính vui vẻ hiện 0,98.
 :::
 
 ::: answer exr:usi-as-carbonate

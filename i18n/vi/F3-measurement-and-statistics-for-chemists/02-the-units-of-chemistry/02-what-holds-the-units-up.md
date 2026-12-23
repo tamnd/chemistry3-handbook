@@ -50,13 +50,13 @@ SI là hệ đơn vị trong đó bảy hằng số này có đúng những giá
 | Hiệu suất sáng của ánh sáng lục $540\times10^{12}$ Hz | 683 lm/W | candela |
 :::
 
-Bảy đơn vị ở cột cuối là các **đơn vị cơ bản**. Đơn vị cơ bản là một trong bảy đơn vị mà từ đó ta dựng nên mọi đơn vị khác, bằng cách nhân và chia. Một newton là một kg m/s², một joule là một newton nhân với một mét, còn một pascal là một newton trên một mét vuông. Bảy cái tên là do thói quen và không thay đổi. Cái thay đổi là thứ nằm bên dưới chúng. @fig:usi-seven-constants cho thấy đơn vị nào đứng trên đơn vị nào.
+Bảy đơn vị ở cột cuối là các **đơn vị cơ bản**. Đơn vị cơ bản là một trong bảy đơn vị mà từ đó ta dựng nên mọi đơn vị khác, bằng cách nhân và chia. Một niutơn là một kg m/s², một jun là một niutơn nhân với một mét, còn một pascal là một niutơn trên một mét vuông. Bảy cái tên là do thói quen và không thay đổi. Cái thay đổi là thứ nằm bên dưới chúng. @fig:usi-seven-constants cho thấy đơn vị nào đứng trên đơn vị nào.
 
 ::: figure fig:usi-seven-constants {fig=f3-02-seven-constants width=1}
 Bảy đơn vị cơ bản, mỗi đơn vị có hằng số riêng. Mũi tên đi từ một đơn vị đến đơn vị cần dùng đến nó. Mol và giây không cần đơn vị nào khác.
 :::
 
-Hãy đi theo các mũi tên trong @fig:usi-seven-constants một lượt. Mét cần giây, vì trong tốc độ có giây. Kilôgam cần cả hai. Kelvin cần joule, nên cần cả ba. Còn mol thì đứng một mình. Mol là một số đếm, và để đếm thì không cần thước, không cần đồng hồ, cũng không cần cân.
+Hãy đi theo các mũi tên trong @fig:usi-seven-constants một lượt. Mét cần giây, vì trong tốc độ có giây. Kilôgam cần cả hai. Kelvin cần jun, nên cần cả ba. Còn mol thì đứng một mình. Mol là một số đếm, và để đếm thì không cần thước, không cần đồng hồ, cũng không cần cân.
 
 ## Mol đã đổi chỗ {#sec:usi-mole}
 
