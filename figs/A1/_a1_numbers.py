@@ -17,7 +17,7 @@ PKA_EDTA = (0.0, 1.5, 2.0, 2.66, 6.16, 10.24)
 LOGK_EDTA = {"Mg": 8.79, "Ca": 10.69, "Ba": 7.86, "Ag": 7.32, "Al": 16.3, "Zn": 16.50, "Pb": 18.04, "Cu": 18.80, "Fe(III)": 25.1}
 
 # Table C: potentials against the hydrogen electrode at 25 °C, in V; the formal ones in perchloric acid of 1 mol/L
-POTENTIAL = {"iodine": 0.54, "tetrathionate": 0.08, "dichromate": 1.36, "iron": 0.77}
+POTENTIAL = {"iodine": 0.534, "tetrathionate": 0.08, "dichromate": 1.36, "iron": 0.769}
 FORMAL = {"iron": 0.767, "cerium": 1.70}
 
 # Table D: solids at 25 °C, and the gravimetric factors

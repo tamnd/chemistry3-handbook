@@ -1,0 +1,14 @@
+key: rounds2020
+type: web
+authors:
+  - "Stewart A. Rounds"
+  - "Franceska D. Wilde"
+  - "George F. Ritz"
+title: "Dissolved oxygen (ver. 3.0)"
+publisher: "U.S. Geological Survey, Techniques and Methods, book 9, chapter A6.2"
+year: 2020
+doi: 10.3133/tm9A6.2
+url: "https://doi.org/10.3133/tm9A6.2"
+accessed: 2026-12-23
+open: true
+note: "Public domain in the United States. Table 6.2-2 has the solubility of oxygen in fresh water, computed with equations of Benson and Krause."

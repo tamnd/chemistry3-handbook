@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.26pt" height="121.43pt" viewBox="0 0 377.26 121.43">
 <!-- figure f1-02-mean-of-ph from figs/F1/f1-02-mean-of-ph.py, function mean_of_ph; fig:lgs-mean-of-ph -->
-<metadata id="m3-figure">{"name": "f1-02-mean-of-ph", "source": "figs/F1/f1-02-mean-of-ph.py", "function": "mean_of_ph", "labels": ["fig:lgs-mean-of-ph"], "sha256": "2ab02a4a82bb435e3d25633ceff6fc307732390b62817ca93d5d072edbfa249f", "kind": "graph", "sidecar": "ba0d73c8e5084ed94cf71f144febb5cd7c933d61df0f642b72ae07c57f796712", "alt": "Two rulers. On the upper one, the hydrogen ions in micromoles per litre from 0 to 1000, pH 5 stands at 10, pH 3 at 1000 and the mixture at 505, in the middle. On the lower ruler, of pH from 5 to 3, the mixture stands at 3.30, near pH 3, and the middle is pH 4."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-mean-of-ph", "source": "figs/F1/f1-02-mean-of-ph.py", "function": "mean_of_ph", "labels": ["fig:lgs-mean-of-ph"], "sha256": "2ab02a4a82bb435e3d25633ceff6fc307732390b62817ca93d5d072edbfa249f", "kind": "graph", "sidecar": "0bf8a8954570f6105cf1410313a34aafb3207a954e5bf4659369cc8d44f1c13c", "alt": "Two rulers. On the upper one, the hydrogen ions in micromoles per litre from 0 to 1000, pH 5 stands at 10, pH 3 at 1000 and the mixture at 505, in the middle. On the lower ruler, of pH from 5 to 3, the mixture stands at 3.30, near pH 3, and the middle is pH 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

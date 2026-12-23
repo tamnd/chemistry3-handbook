@@ -1,0 +1,77 @@
+# S1, chapter 8. The child chooses a sponge, a soft ball, a sheet of paper or a ball of clay, squashes it and lets go.
+# hands: 1 is before, 2 is squash, 3 is let go. The still picture is figs/S1/s1-08-squash-and-let-go.py, with all twelve.
+inputs:
+  - key: thing
+    label: {en: "Choose a thing", vi: "Chọn đồ vật"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: hands
+    label: {en: "Squash it, then let go", vi: "Bóp, rồi buông tay"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+say:
+  sponge-before:
+    en: "This is a dry sponge. Squash it!"
+    vi: "Đây là một miếng bọt biển khô. Hãy bóp nó!"
+  sponge-squash:
+    en: "Two hands squash the sponge. What will it do when they let go?"
+    vi: "Hai bàn tay bóp miếng bọt biển. Khi buông tay, nó sẽ thế nào?"
+  sponge-after:
+    en: "The sponge comes back. It is as big as before."
+    vi: "Miếng bọt biển trở lại như cũ. Nó lại to như trước."
+  ball-before:
+    en: "This is a soft ball. Squash it!"
+    vi: "Đây là một quả bóng mềm. Hãy bóp nó!"
+  ball-squash:
+    en: "Two hands squash the ball. What will it do when they let go?"
+    vi: "Hai bàn tay bóp quả bóng. Khi buông tay, nó sẽ thế nào?"
+  ball-after:
+    en: "The ball comes back. It is round again."
+    vi: "Quả bóng trở lại như cũ. Nó lại tròn."
+  paper-before:
+    en: "This is a sheet of paper. Squash it!"
+    vi: "Đây là một tờ giấy. Hãy vò nó!"
+  paper-squash:
+    en: "Two hands squash the paper. What will it do when they let go?"
+    vi: "Hai bàn tay vò tờ giấy. Khi buông tay, nó sẽ thế nào?"
+  paper-after:
+    en: "The paper opens a little. Then it stays a ball."
+    vi: "Giấy bung ra một chút. Rồi nó vẫn là một cục giấy."
+  clay-before:
+    en: "This is a ball of clay. Squash it!"
+    vi: "Đây là một viên đất nặn. Hãy bóp nó!"
+  clay-squash:
+    en: "Two hands squash the clay. What will it do when they let go?"
+    vi: "Hai bàn tay bóp viên đất nặn. Khi buông tay, nó sẽ thế nào?"
+  clay-after:
+    en: "The clay stays as the hands leave it."
+    vi: "Đất nặn giữ nguyên hình như lúc buông tay."
+checks:
+  - in: {thing: 1, hands: 1}
+    out: {back: 0, say: sponge-before}
+  - in: {thing: 1, hands: 2}
+    out: {back: 0, say: sponge-squash}
+  - in: {thing: 1, hands: 3}
+    out: {back: 1, say: sponge-after}
+  - in: {thing: 2, hands: 1}
+    out: {back: 0, say: ball-before}
+  - in: {thing: 2, hands: 2}
+    out: {back: 0, say: ball-squash}
+  - in: {thing: 2, hands: 3}
+    out: {back: 1, say: ball-after}
+  - in: {thing: 3, hands: 1}
+    out: {back: 0, say: paper-before}
+  - in: {thing: 3, hands: 2}
+    out: {back: 0, say: paper-squash}
+  - in: {thing: 3, hands: 3}
+    out: {back: 0, say: paper-after}
+  - in: {thing: 4, hands: 1}
+    out: {back: 0, say: clay-before}
+  - in: {thing: 4, hands: 2}
+    out: {back: 0, say: clay-squash}
+  - in: {thing: 4, hands: 3}
+    out: {back: 0, say: clay-after}

@@ -8,13 +8,13 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Năm 1900 chưa ai biết một nguyên tử thorium làm gì khi nó phân rã, và chưa ai dùng từ chu kì bán rã theo nghĩa ngày nay. Rutherford đã nhận ra rằng các số đọc của ông nhảy lên nhảy xuống khi có người mở cửa. Ông có thể đóng cửa lại rồi làm tiếp. Nhưng ông lại hỏi luồng không khí đã mang đi cái gì. Trong bài báo có tám điểm ấy, ông viết rằng dòng điện giảm "theo cấp số nhân", và nó còn một nửa sau khoảng một phút [@rutherford1900]. Chúng tôi đọc bài báo ở một bản in lại trên mạng chứ không đọc trong tạp chí.
+Năm 1900 chưa ai biết một nguyên tử thorium làm gì khi nó phân rã, và chưa ai dùng từ chu kì bán rã theo nghĩa ngày nay. Rutherford đã nhận ra rằng các số đo của ông nhảy lên nhảy xuống khi có người mở cửa. Ông có thể đóng cửa lại rồi làm tiếp. Nhưng ông lại hỏi luồng không khí đã mang đi cái gì. Trong bài báo có tám điểm ấy, ông viết rằng dòng điện giảm "theo cấp số nhân", và nó còn một nửa sau khoảng một phút [@rutherford1900]. Chúng tôi đọc bài báo ở một bản in lại trên mạng chứ không đọc trong tạp chí.
 
 Hai dải giấy ở @sec:which-power thì cổ hơn nhiều. Suốt hơn ba trăm năm, bảng logarit và thước loga làm phép nhân thay cho các nhà thiên văn, kĩ sư và người làm hoá học. Máy tính bỏ túi kết thúc việc ấy chỉ trong vài năm. Cái mà nó không thay thế được là công dụng kia của logarit, làm thang đo.
 
 ## Một câu hỏi còn bỏ ngỏ
 
-Chúng tôi không tìm ra được vì sao tám điểm của năm 1900 cho một chu kì bán rã dài hơn giá trị ngày nay. Có thể chỉ riêng sự phân tán đã đủ giải thích. Một dòng điện nhỏ không phân rã cũng giải thích được. Bài báo không có số đọc nào phân biệt được hai khả năng ấy, và chúng tôi không biết có cuốn sổ ghi chép nào của thí nghiệm này. Nếu bạn tìm được một nguồn, hãy viết cho chúng tôi trên trang của cuốn sách.
+Chúng tôi không tìm ra được vì sao tám điểm của năm 1900 cho một chu kì bán rã dài hơn giá trị ngày nay. Có thể chỉ riêng sự phân tán đã đủ giải thích. Một dòng điện nhỏ không phân rã cũng giải thích được. Bài báo không có số đo nào phân biệt được hai khả năng ấy, và chúng tôi không biết có cuốn sổ ghi chép nào của thí nghiệm này. Nếu bạn tìm được một nguồn, hãy viết cho chúng tôi trên trang của cuốn sách.
 
 ## Đi tiếp từ đây
 
