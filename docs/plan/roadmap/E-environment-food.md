@@ -14,7 +14,7 @@ Two rules hold for the disputed subjects. A claim about health, climate or life 
 
 | Code | Title | Level | Year | Prerequisites | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- | --- |
-| E1 | Chemistry of Everyday Things | undergraduate | 1 | S20, S22 | 320 | Eight ingredients on each label explained, and the vitamin C of a juice within 10 percent |
+| E1 | Chemistry of Everyday Things | undergraduate | 1 | S20, S22 | 711 | Eight ingredients on each label explained, and the vitamin C of a juice within 10 percent |
 | E2 | Environmental Chemistry | undergraduate | 2 | P2 | 440 | The ozone layer and the forcing of CO₂ computed from open data |
 | E3 | Food Chemistry | undergraduate | 3 | B1 | 420 | Three predictions of safety and change in food, tested in the kitchen or on paper |
 | E4 | Geochemistry | undergraduate | 4 | I1, P3 | 420 | The age of a meteorite from an isochron, near 4.5 billion years |
@@ -50,7 +50,7 @@ prereqs: [S20, S22]
 math3: []
 phys3: []
 cas: [46, 62]
-pages: 320
+pages: 711
 status: planned
 ```
 

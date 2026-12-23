@@ -41,7 +41,7 @@ $$ \frac{y}{(1-y)^2} = \qty{0.325}{}\,p\,\sqrt{K}. $$ {#eq:far-ammonia-part}
 :::
 
 ::: lean der:far-ammonia
-**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng phần $y$ khớp với hằng số đúng khi nó khớp với @eq:far-ammonia-part, với con số chính xác $\sqrt{27}/16$ ở chỗ của 0,325. Nó cũng kiểm tra rằng vế trái của phương trình này tăng theo $y$. Vậy mỗi áp suất có nhiều nhất một giá trị $y$, và áp suất lớn hơn thì cho nhiều ammonia hơn. Lean coi các khí là lí tưởng, và nó không kiểm tra khí thật khác đến đâu.
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng phần $y$ khớp với hằng số khi và chỉ khi nó khớp với @eq:far-ammonia-part, với con số chính xác $\sqrt{27}/16$ ở chỗ của 0,325. Nó cũng kiểm tra rằng vế trái của phương trình này tăng theo $y$. Vậy mỗi áp suất có nhiều nhất một giá trị $y$, và áp suất lớn hơn thì cho nhiều ammonia hơn. Lean coi các khí là lí tưởng, và nó không kiểm tra khí thật khác đến đâu.
 :::
 
 Đây là một phương trình bậc hai theo $y$. Ở 25 °C và 1 bar, vế phải là 247, và $y = 0{,}94$. Gần như toàn bộ khí sẽ thành ammonia. Ở 450 °C và 1 bar, vế phải là 0,0044, và $y$ là 0,4 phần trăm. Một nhà hoá học đun nóng hai khí này ở áp suất thường thì hầu như không thu được gì.
@@ -61,13 +61,13 @@ Fritz Haber kể lại chuyện này trong bài giảng nhận giải Nobel [@ha
 @fig:far-far-against-fast chỉ ra lối thoát. Có ba cách, và cách nào cũng dựa vào chương này.
 
 ::: figure fig:far-far-against-fast {fig=p2-05-far-against-fast width=1}
-Phần ammonia ở lúc cuối, cho một phần nitơ và ba phần hydrogen. Các dải xám chỉ vùng mà một chất xúc tác đủ nhanh: sắt ở gần 1000 °C trong những lần thử đầu tiên, osmium và uranium giữa 500 °C và 600 °C [@haber1920]. Các đường cong được tính từ đường thẳng đi qua những hằng số đo ở 10 atm [@larson1923].
+Phần ammonia ở lúc cuối, cho một phần nitơ và ba phần hydrogen. Các dải xám đánh dấu vùng mà một chất xúc tác đủ nhanh: sắt ở gần 1000 °C trong những lần thử đầu tiên, osmium và uranium giữa 500 °C và 600 °C [@haber1920]. Các đường cong được tính từ đường thẳng đi qua những hằng số đo ở 10 atm [@larson1923].
 :::
 
 **Nén.** Bốn phân tử trở thành hai, nên áp suất giúp ta. Trong @eq:far-ammonia-part, $p$ là một thừa số. Ở 450 °C, 0,2 phần trăm khi 1 bar trở thành 24 phần trăm khi 200 bar. Haber chọn 200 atm vì máy nén của ông không làm được hơn thế. @fig:far-ammonia-yield là bản đồ của mọi lựa chọn.
 
 ::: figure fig:far-ammonia-yield {fig=p2-05-ammonia-yield width=1 interactive=ammonia-yield}
-Phần trăm ammonia ở lúc cuối, vẽ như độ cao trên bản đồ. Áp suất cao và nhiệt độ thấp dẫn lên dốc. Thanh màu cam chỉ lựa chọn của những nhà máy đầu tiên, 200 bar và 500 °C đến 600 °C. Bản đồ coi các khí là lí tưởng. Ở 100 bar, giá trị đo được cao hơn khoảng một điểm phần trăm, và khoảng cách này lớn dần theo áp suất.
+Phần trăm ammonia ở lúc cuối, vẽ như độ cao trên bản đồ. Áp suất cao và nhiệt độ thấp dẫn lên dốc. Thanh màu cam là lựa chọn của những nhà máy đầu tiên, 200 bar và 500 °C đến 600 °C. Bản đồ coi các khí là lí tưởng. Ở 100 bar, giá trị đo được cao hơn khoảng một điểm phần trăm, và khoảng cách này lớn dần theo áp suất.
 :::
 
 **Tìm chất xúc tác tốt hơn.** Nó không làm thay đổi lúc cuối, nhưng nhờ nó mà một nhiệt độ thấp hơn cũng đủ nhanh. Osmium và uranium làm việc được giữa 500 °C và 600 °C. Về sau các nhà máy dùng sắt có thêm vài chất phụ, và ngày nay sắt vẫn được dùng.

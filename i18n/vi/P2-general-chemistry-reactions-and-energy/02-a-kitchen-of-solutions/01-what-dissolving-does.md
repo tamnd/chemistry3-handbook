@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Đặt một cốc có 100 g nước lên cân nhà bếp. Thêm 5 g muối ăn rồi khuấy đến khi không còn thấy hạt muối nào. Cân chỉ nhiều hơn cốc không 105 g. Vậy là muối đã biến khỏi tầm mắt nhưng vẫn ở trong cốc.
+Đặt một cốc có 100 g nước lên cân nhà bếp. Thêm 5 g muối ăn rồi khuấy đến khi không còn thấy hạt muối nào. Cân chỉ con số lớn hơn cốc không 105 g. Vậy là muối đã biến khỏi tầm mắt nhưng vẫn ở trong cốc.
 
 Bạn cũng có thể lấy lại nó. Để cốc trên bậu cửa sổ vài ngày, nước sẽ bay vào không khí, và một lớp vảy trắng nằm lại dưới đáy. Trong khoảng thời gian không ai nhìn thấy, muối trông như thế nào?
 
@@ -19,7 +19,7 @@ Vậy các mảnh ấy phải nhỏ hơn mọi hạt bụi. Chúng là những m
 Sữa không phải là dung dịch. Trong sữa có những giọt chất béo cỡ một phần nghìn milimét, và mỗi giọt chứa một số phân tử khổng lồ. Vì thế sữa có màu trắng. @fig:sol-size-ruler đặt các kích thước cạnh nhau. Một giọt chất béo lớn cỡ một bước sóng ánh sáng, và nó hắt ánh sáng đi khắp phía. Một ion đang tan, tính cả lớp nước quanh nó, nhỏ hơn khoảng 700 lần, và ánh sáng đi thẳng qua.
 
 ::: figure fig:sol-size-ruler {fig=p2-02-size-ruler width=1}
-Mỗi nấc trên thước là một thừa số mười. Những vật lớn bằng bước sóng ánh sáng trở lên làm nước đục. Các ion và phân tử riêng lẻ thì quá nhỏ để làm được điều đó. Các quả cầu không vẽ theo tỉ lệ.
+Mỗi nấc trên thước lớn gấp mười lần nấc trước. Những vật lớn bằng bước sóng ánh sáng trở lên làm nước đục. Các ion và phân tử riêng lẻ thì quá nhỏ để làm được điều đó. Các quả cầu không vẽ theo tỉ lệ.
 :::
 
 Không khí là một dung dịch, và vàng của chiếc nhẫn cũng vậy, vì dung môi có thể là chất khí hay chất rắn. Trong chương này, dung môi là nước.
@@ -34,7 +34,7 @@ $$
 $$
 :::
 
-Trong @fig:sol-three-views-salt không có gì được tạo ra và không có gì mất đi. Sáu ion sodium và sáu ion chloride của khối tinh thể vẫn còn đủ. Chúng chỉ thôi không làm hàng xóm của nhau nữa.
+Trong @fig:sol-three-views-salt không có gì được tạo ra và không có gì mất đi. Sáu ion sodium và sáu ion chloride của khối tinh thể vẫn còn đủ. Chúng chỉ không còn ở cạnh nhau nữa.
 
 ::: figure fig:sol-three-views-salt {fig=p2-02-three-views-salt width=1}
 Muối trước và sau khi tan. Tinh thể là một khối ion. Trong dung dịch, vẫn mười hai ion ấy tự do đi lại, và không có hai ion nào thuộc về nhau.
@@ -93,7 +93,7 @@ Cho vào sáu đơn vị, rồi sao nữa? Mỗi đơn vị muối cho hai ion. 
 :::
 
 ::: pitfall pit:sol-melts (Đường không chảy ra trong cốc trà)
-Người ta hay nói đường "chảy" ra trong trà. Nóng chảy cần một chất và đủ nhiệt, và cho một chất lỏng tinh khiết. Hoà tan cần hai chất. Thả một viên đường vào nước lạnh, vài phút sau nó đã tan hết, ở nhiệt độ thấp hơn nhiều so với nhiệt độ nóng chảy của đường. Nó cũng không "biến thành nước". Hãy để nước bay hơi hết, và đường lại hiện ra.
+Người ta hay nói đường "chảy" ra trong trà. Khi nóng chảy chỉ có một chất và đủ nhiệt, và ta được một chất lỏng tinh khiết. Hoà tan cần hai chất. Thả một viên đường vào nước lạnh, vài phút sau nó đã tan hết, ở nhiệt độ thấp hơn nhiều so với nhiệt độ nóng chảy của đường. Nó cũng không "biến thành nước". Hãy để nước bay hơi hết, và đường lại hiện ra.
 :::
 
 ## Hãy hỏi một bóng đèn {#sec:sol-ask-a-lamp}
@@ -106,7 +106,7 @@ Có hai chất lỏng trong suốt, và bạn không được nếm. Cốc nào 
 Ba cốc có cùng lượng chất tan trong mỗi lít. Hình vẽ cho một phân tử acid phân li trong tám phân tử, để bạn nhìn thấy được. Trong dung dịch thật, con số là khoảng một trong 75.
 :::
 
-Cốc thứ ba đựng acetic acid (axit axetic, tên hệ thống là ethanoic acid), acid của giấm. Bóng đèn của nó có sáng, nhưng yếu. Hai cách nghĩ có thể giải thích điều này. Có thể mỗi phân tử acid tách ra một chút. Hoặc một ít phân tử tách hẳn thành ion, còn những phân tử khác thì không tách gì cả. Không có thứ gì gọi là một mẩu ion, nên cách thứ hai đúng.
+Cốc thứ ba đựng acetic acid (axit axetic, tên hệ thống là ethanoic acid), acid của giấm. Bóng đèn của nó có sáng, nhưng yếu. Hai cách nghĩ có thể giải thích điều này. Có thể mỗi phân tử acid tách ra một chút. Hoặc một ít phân tử tách hẳn thành ion, còn những phân tử khác thì không tách gì cả. Không có cái gì là một phần của ion, nên cách thứ hai đúng.
 
 ::: reaction rxn:sol-ethanoic (Một ít phân tử acetic acid phân li)
 $$
@@ -120,7 +120,7 @@ Chất phân li hoàn toàn thành ion là [chất điện li mạnh]{.idx key="
 
 ## Chỗ mà hình vẽ không còn đúng {#sec:sol-picture-fails}
 
-Chúng tôi đã vẽ các ion mỗi hạt đi một đường. Trong dung dịch loãng, điều này đúng. Trong nước biển, và hơn nữa trong nước muối đặc, các ion trái dấu có lúc đi sát bên nhau, và khi đó dung dịch cư xử như thể nó có ít hạt hơn. Trong bếp, ta bỏ qua chuyện này. Chương 13 sẽ gặp nó ngoài biển.
+Chúng tôi đã vẽ các ion mỗi hạt đi một đường. Trong dung dịch loãng, điều này đúng. Trong nước biển, và hơn nữa trong nước muối đặc, các ion trái dấu có lúc đi sát bên nhau, và khi đó dung dịch có vẻ như chứa ít hạt hơn. Trong bếp, ta bỏ qua chuyện này. Chương 13 sẽ gặp nó ngoài biển.
 
 Sự hoà tan cũng có điểm dừng. Cứ thêm muối vào 100 g nước ở 25 °C, và sau 36 g thì tinh thể không tan nữa [@pubchem2026]. Không phải nước đã hết chỗ. Các ion vẫn rời tinh thể, nhưng bây giờ có bao nhiêu ion rời đi thì có bấy nhiêu ion quay về. Chương 10 biến điều này thành một định luật.
 
