@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure p4-14-model-against-time from figs/P4/p4-14-model-against-time.py, function model; no label -->
-<metadata id="m3-figure">{"name": "p4-14-model-against-time", "source": "figs/P4/p4-14-model-against-time.py", "function": "model", "labels": [], "sha256": "341505e0497176fc951e6d843dbc376a02d37758a6eebec72c388d69ff3a716b", "kind": "graph", "alt": "Three curves on a scale of powers of ten against the time. The helper sits near 0.001 and jumps up to nearly 1 every 5.76 units. The brake jumps to nearly 200 right after it and then falls along a straight line; when it falls below 1 the next jump of the helper starts. The signal goes up and down by a factor of about 80 between them."}</metadata>
+<!-- figure p4-14-model-against-time from figs/P4/p4-14-model-against-time.py, function model; fig:osc-model-time -->
+<metadata id="m3-figure">{"name": "p4-14-model-against-time", "source": "figs/P4/p4-14-model-against-time.py", "function": "model", "labels": ["fig:osc-model-time"], "sha256": "ca37c3c506e9402b7d0b1db2fecd74d44cf68fcc16621438a9dfb6b3e66d6f72", "kind": "graph", "alt": "Three curves on a scale of powers of ten against the time. The helper sits near 0.001 and jumps up to nearly 1 every 5.76 units. The brake jumps to nearly 200 right after it and then falls along a straight line; when it falls below 1 the next jump of the helper starts. The signal goes up and down by a factor of about 80 between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -171,13 +171,13 @@
 <use xlink:href="#glyph-2-9" x="336.888" y="99.821"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-2-10" x="317.589" y="106.392"/>
-<use xlink:href="#glyph-2-4" x="322.396" y="106.392"/>
-<use xlink:href="#glyph-2-9" x="326.39" y="106.392"/>
-<use xlink:href="#glyph-2-11" x="328.748" y="106.392"/>
+<use xlink:href="#glyph-2-10" x="317.589" y="115.713"/>
+<use xlink:href="#glyph-2-4" x="322.396" y="115.713"/>
+<use xlink:href="#glyph-2-9" x="326.39" y="115.713"/>
+<use xlink:href="#glyph-2-11" x="328.748" y="115.713"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-2-4" x="333.448" y="106.392"/>
-<use xlink:href="#glyph-2-1" x="337.442" y="106.392"/>
+<use xlink:href="#glyph-2-4" x="333.448" y="115.713"/>
+<use xlink:href="#glyph-2-1" x="337.442" y="115.713"/>
 </g>
 </svg>

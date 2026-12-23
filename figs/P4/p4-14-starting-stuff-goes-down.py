@@ -17,7 +17,7 @@ def fuel(c):
     page(c, FULL, 2.3)
     f = frame(c, (0, 120), (0, 1), (1.4, 1.0, 12.6, 5.0))
     f.axes("t", "", "1/k_1", "", xticks=(0, 20, 40, 60, 80, 100, 120), yticks=(0, 0.5, 1), over=0.2)
-    c.text(f(100, 0.42), "fuel A", pos="center", color=USED)
+    c.text(f(60, 0.24), "fuel A", pos="center", color=USED)
     trace(c, f, column(RUN, 0), column(RUN, 1), color=USED, width=1.6)
     for i, r in enumerate(TOPS):
         q = f(r[0], r[1])

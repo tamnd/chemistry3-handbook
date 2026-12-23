@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.23pt" height="176.47pt" viewBox="0 0 371.23 176.47">
-<!-- figure p4-14-data-lab-period from figs/P4/p4-14-data-lab-period.py, function lab; no label -->
-<metadata id="m3-figure">{"name": "p4-14-data-lab-period", "source": "figs/P4/p4-14-data-lab-period.py", "function": "lab", "labels": [], "sha256": "5090ddd54cef8e603f9ebde949febc550afdc6c4981e1343bda6ebf546eced09", "kind": "graph", "alt": "One minute of the voltage of run 5, from 600 to 660 seconds, on a grid with a line for each 5 seconds. Ten sharp peaks stand between 600 and 730 millivolts."}</metadata>
+<!-- figure p4-14-data-lab-period from figs/P4/p4-14-data-lab-period.py, function lab; fig:osc-lab-period -->
+<metadata id="m3-figure">{"name": "p4-14-data-lab-period", "source": "figs/P4/p4-14-data-lab-period.py", "function": "lab", "labels": ["fig:osc-lab-period"], "sha256": "5090ddd54cef8e603f9ebde949febc550afdc6c4981e1343bda6ebf546eced09", "kind": "graph", "alt": "One minute of the voltage of run 5, from 600 to 660 seconds, on a grid with a line for each 5 seconds. Ten sharp peaks stand between 600 and 730 millivolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

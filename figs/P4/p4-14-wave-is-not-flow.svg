@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure p4-14-wave-is-not-flow from figs/P4/p4-14-wave-is-not-flow.py, function wave; no label -->
-<metadata id="m3-figure">{"name": "p4-14-wave-is-not-flow", "source": "figs/P4/p4-14-wave-is-not-flow.py", "function": "wave", "labels": [], "sha256": "af1e35fc57170d03ed3775f50f24960d759f93c6eedab38dfb654f9e92a53172", "kind": "particles", "alt": "Three strips of the same liquid at three times, with the particles at the same places in each strip. A narrow band of coloured particles stands at the left in the first strip, in the middle in the second and at the right in the third. One particle with a ring round it has the same place in all three strips and is coloured only in the second."}</metadata>
+<!-- figure p4-14-wave-is-not-flow from figs/P4/p4-14-wave-is-not-flow.py, function wave; fig:osc-wave -->
+<metadata id="m3-figure">{"name": "p4-14-wave-is-not-flow", "source": "figs/P4/p4-14-wave-is-not-flow.py", "function": "wave", "labels": ["fig:osc-wave"], "sha256": "af1e35fc57170d03ed3775f50f24960d759f93c6eedab38dfb654f9e92a53172", "kind": "particles", "alt": "Three strips of the same liquid at three times, with the particles at the same places in each strip. A narrow band of coloured particles stands at the left in the first strip, in the middle in the second and at the right in the third. One particle with a ring round it has the same place in all three strips and is coloured only in the second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

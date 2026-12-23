@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.5pt" height="169.27pt" viewBox="0 0 370.5 169.27">
-<!-- figure p4-14-record-of-a-cell from figs/P4/p4-14-record-of-a-cell.py, function record; no label -->
-<metadata id="m3-figure">{"name": "p4-14-record-of-a-cell", "source": "figs/P4/p4-14-record-of-a-cell.py", "function": "record", "labels": [], "sha256": "46bde563f99f6ea8397bb00004e4187502097430c209fa59b716574b703fe227", "kind": "graph", "alt": "A voltage in millivolts against the time from 600 to 630 seconds. It rises steeply to about 720, falls fast to about 610, stays there for a moment, falls on to about 590 and rises again. Six such rounds stand side by side."}</metadata>
+<!-- figure p4-14-record-of-a-cell from figs/P4/p4-14-record-of-a-cell.py, function record; fig:osc-record -->
+<metadata id="m3-figure">{"name": "p4-14-record-of-a-cell", "source": "figs/P4/p4-14-record-of-a-cell.py", "function": "record", "labels": ["fig:osc-record"], "sha256": "46bde563f99f6ea8397bb00004e4187502097430c209fa59b716574b703fe227", "kind": "graph", "alt": "A voltage in millivolts against the time from 600 to 630 seconds. It rises steeply to about 720, falls fast to about 610, stays there for a moment, falls on to about 590 and rises again. Six such rounds stand side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

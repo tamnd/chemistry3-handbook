@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.39pt" height="199.15pt" viewBox="0 0 293.39 199.15">
-<!-- figure p4-14-all-ways-reach from figs/P4/p4-14-all-ways-reach.py, function ways; no label -->
-<metadata id="m3-figure">{"name": "p4-14-all-ways-reach", "source": "figs/P4/p4-14-all-ways-reach.py", "function": "ways", "labels": [], "sha256": "510cc686f5edcb79d30f7b2a79550fbb03783a7c3c06f58dccaf4fbe1143ee66", "kind": "graph", "alt": "A map with the signal z to the right and the helper x upwards on a scale of powers of ten. One strong loop with the shape of a flag. Four thin ways start at four marked points, one inside the loop and three outside, and each of them runs into the loop and stays on it."}</metadata>
+<!-- figure p4-14-all-ways-reach from figs/P4/p4-14-all-ways-reach.py, function ways; fig:osc-all-ways -->
+<metadata id="m3-figure">{"name": "p4-14-all-ways-reach", "source": "figs/P4/p4-14-all-ways-reach.py", "function": "ways", "labels": ["fig:osc-all-ways"], "sha256": "510cc686f5edcb79d30f7b2a79550fbb03783a7c3c06f58dccaf4fbe1143ee66", "kind": "graph", "alt": "A map with the signal z to the right and the helper x upwards on a scale of powers of ten. One strong loop with the shape of a flag. Four thin ways start at four marked points, one inside the loop and three outside, and each of them runs into the loop and stays on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

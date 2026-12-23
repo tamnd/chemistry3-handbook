@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure p4-14-one-push-tells from figs/P4/p4-14-one-push-tells.py, function push; no label -->
-<metadata id="m3-figure">{"name": "p4-14-one-push-tells", "source": "figs/P4/p4-14-one-push-tells.py", "function": "push", "labels": [], "sha256": "8e1a3c5f388e746dba13ffb6b5bf5017317d53511ef317151e23c94fa92c6161", "kind": "graph", "alt": "Two graphs against the time, each with a push in the middle, marked with an arrow. Left, the loops of Lotka: small waves before the push and large waves after it to the end. Right, a limit cycle: equal waves before the push, one late wave after it, and then the same waves as before."}</metadata>
+<!-- figure p4-14-one-push-tells from figs/P4/p4-14-one-push-tells.py, function push; fig:osc-one-push -->
+<metadata id="m3-figure">{"name": "p4-14-one-push-tells", "source": "figs/P4/p4-14-one-push-tells.py", "function": "push", "labels": ["fig:osc-one-push"], "sha256": "8e1a3c5f388e746dba13ffb6b5bf5017317d53511ef317151e23c94fa92c6161", "kind": "graph", "alt": "Two graphs against the time, each with a push in the middle, marked with an arrow. Left, the loops of Lotka: small waves before the push and large waves after it to the end. Right, a limit cycle: equal waves before the push, one late wave after it, and then the same waves as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

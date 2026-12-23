@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure p4-14-three-areas-of-the-model from figs/P4/p4-14-three-areas-of-the-model.py, function ring; no label -->
-<metadata id="m3-figure">{"name": "p4-14-three-areas-of-the-model", "source": "figs/P4/p4-14-three-areas-of-the-model.py", "function": "ring", "labels": [], "sha256": "6ce25f19db5c7be05454320c8ad92ce8902afb8e8b0bf5bca9e05c6c5bf8560c", "kind": "drawing", "alt": "Four cards in a ring with arrows from one to the next. 1, the brake is on: the helper is held at a trace. 2, the brake runs down: the signal fades and the brake with it. 3, all at once: the helper makes more of itself and soars. 4, the signal answers: it rises late and makes a new brake. Then the ring starts again."}</metadata>
+<!-- figure p4-14-three-areas-of-the-model from figs/P4/p4-14-three-areas-of-the-model.py, function ring; fig:osc-in-words -->
+<metadata id="m3-figure">{"name": "p4-14-three-areas-of-the-model", "source": "figs/P4/p4-14-three-areas-of-the-model.py", "function": "ring", "labels": ["fig:osc-in-words"], "sha256": "6ce25f19db5c7be05454320c8ad92ce8902afb8e8b0bf5bca9e05c6c5bf8560c", "kind": "drawing", "alt": "Four cards in a ring with arrows from one to the next. 1, the brake is on: the helper is held at a trace. 2, the brake runs down: the signal fades and the brake with it. 3, all at once: the helper makes more of itself and soars. 4, the signal answers: it rises late and makes a new brake. Then the ring starts again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

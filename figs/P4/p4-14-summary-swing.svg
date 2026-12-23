@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure p4-14-summary-swing from figs/P4/p4-14-summary-swing.py, function three; no label -->
-<metadata id="m3-figure">{"name": "p4-14-summary-swing", "source": "figs/P4/p4-14-summary-swing.py", "function": "three", "labels": [], "sha256": "925721326307ca6f4643a4a4bcffc8bd92918a26dc185116878121491a1644ba", "kind": "drawing", "alt": "Three cards. Far from rest: a ball high on a slope. Something helps itself: a ball X with an arrow back to itself. A brake that comes late: a ball B with a line that ends in a bar at X. Under the cards a signal swings with equal peaks."}</metadata>
+<!-- figure p4-14-summary-swing from figs/P4/p4-14-summary-swing.py, function three; fig:osc-summary -->
+<metadata id="m3-figure">{"name": "p4-14-summary-swing", "source": "figs/P4/p4-14-summary-swing.py", "function": "three", "labels": ["fig:osc-summary"], "sha256": "925721326307ca6f4643a4a4bcffc8bd92918a26dc185116878121491a1644ba", "kind": "drawing", "alt": "Three cards. Far from rest: a ball high on a slope. Something helps itself: a ball X with an arrow back to itself. A brake that comes late: a ball B with a line that ends in a bar at X. Under the cards a signal swings with equal peaks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

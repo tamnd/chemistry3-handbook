@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.23pt" height="176.47pt" viewBox="0 0 371.23 176.47">
-<!-- figure p4-14-count-the-rounds from figs/P4/p4-14-count-the-rounds.py, function count; no label -->
-<metadata id="m3-figure">{"name": "p4-14-count-the-rounds", "source": "figs/P4/p4-14-count-the-rounds.py", "function": "count", "labels": [], "sha256": "5d7c047ff6ddf90d496916e6d702b1482575299a74268dd9d037c00d5bf63710", "kind": "graph", "alt": "A voltage against the time from 600 to 660 seconds with a level line at 650 millivolts. Twelve numbered dots mark the places where the curve goes up through the line."}</metadata>
+<!-- figure p4-14-count-the-rounds from figs/P4/p4-14-count-the-rounds.py, function count; fig:osc-count -->
+<metadata id="m3-figure">{"name": "p4-14-count-the-rounds", "source": "figs/P4/p4-14-count-the-rounds.py", "function": "count", "labels": ["fig:osc-count"], "sha256": "5d7c047ff6ddf90d496916e6d702b1482575299a74268dd9d037c00d5bf63710", "kind": "graph", "alt": "A voltage against the time from 600 to 660 seconds with a level line at 650 millivolts. Twelve numbered dots mark the places where the curve goes up through the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure p4-14-problem-two-loops from figs/P4/p4-14-problem-two-loops.py, function two; no label -->
-<metadata id="m3-figure">{"name": "p4-14-problem-two-loops", "source": "figs/P4/p4-14-problem-two-loops.py", "function": "two", "labels": [], "sha256": "98161290d5103dba70639157ea47f356acb30e420d746751a0f05d83164b8feb", "kind": "graph", "alt": "Left, a map with a small loop P and a large loop Q round the point (1, 1). Right, two records of x against the time over 20 units. Record 1 has narrow peaks of height 4 at 0, 8.1 and 16.1 and is near zero between them. Record 2 is a soft wave between 0.6 and 1.5 with its peaks at 0, 6.4, 12.8 and 19.1."}</metadata>
+<!-- figure p4-14-problem-two-loops from figs/P4/p4-14-problem-two-loops.py, function two; fig:osc-problem-loops -->
+<metadata id="m3-figure">{"name": "p4-14-problem-two-loops", "source": "figs/P4/p4-14-problem-two-loops.py", "function": "two", "labels": ["fig:osc-problem-loops"], "sha256": "98161290d5103dba70639157ea47f356acb30e420d746751a0f05d83164b8feb", "kind": "graph", "alt": "Left, a map with a small loop P and a large loop Q round the point (1, 1). Right, two records of x against the time over 20 units. Record 1 has narrow peaks of height 4 at 0, 8.1 and 16.1 and is near zero between them. Record 2 is a soft wave between 0.6 and 1.5 with its peaks at 0, 6.4, 12.8 and 19.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.67pt" height="226.87pt" viewBox="0 0 299.67 226.87">
 <!-- figure p4-14-loops-of-lotka from figs/P4/p4-14-loops-of-lotka.py, function loops; fig:osc-loops -->
-<metadata id="m3-figure">{"name": "p4-14-loops-of-lotka", "source": "figs/P4/p4-14-loops-of-lotka.py", "function": "loops", "labels": ["fig:osc-loops"], "sha256": "3c740f3be6c0f89a213bcff804c2557f2130be6da93d00041f65e7e6a32978bf", "kind": "graph", "alt": "A map with x and y as axes. Four closed loops lie inside each other round the point (1, 1). The smallest is nearly a circle, the largest has the shape of a rounded triangle that hugs both axes. Arrows run against the clock. The loops carry their periods: 6.28, 6.61, 7.26 and 8.06."}</metadata>
+<metadata id="m3-figure">{"name": "p4-14-loops-of-lotka", "source": "figs/P4/p4-14-loops-of-lotka.py", "function": "loops", "labels": ["fig:osc-loops"], "sha256": "65c865a8ef2e81552e4a85470c861f45d3cc35dd57c674bd711695e9aa1e39b0", "kind": "graph", "alt": "A map with x and y as axes. Four closed loops lie inside each other round the point (1, 1). The smallest is nearly a circle, the largest has the shape of a rounded triangle that hugs both axes. Arrows run against the clock. The loops carry their periods: 6.28, 6.61, 7.26 and 8.06."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,7 +112,6 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 45.16 -113.87 L 48.16 -113.87 " transform="matrix(0.999, 0, 0, -0.999, -3.163, 2.613)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 45.16 -73.56 L 48.16 -73.56 " transform="matrix(0.999, 0, 0, -0.999, -3.163, 2.613)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 45.16 -33.25 L 48.16 -33.25 " transform="matrix(0.999, 0, 0, -0.999, -3.163, 2.613)"/>
-<path fill="#86198f" d="M 91.79 156.62 C 91.79 155.52 90.89 154.63 89.8 154.63 C 88.7 154.63 87.81 155.52 87.81 156.62 C 87.81 157.72 88.7 158.61 89.8 158.61 C 90.89 158.61 91.79 157.72 91.79 156.62 Z M 91.79 156.62 "/>
 <path fill="#86198f" d="M 133.75 156.62 C 133.75 155.52 132.86 154.63 131.76 154.63 C 130.66 154.63 129.77 155.52 129.77 156.62 C 129.77 157.72 130.66 158.61 131.76 158.61 C 132.86 158.61 133.75 157.72 133.75 156.62 Z M 133.75 156.62 "/>
 <path fill="#86198f" d="M 177.89 156.62 C 177.89 155.52 177 154.63 175.91 154.63 C 174.8 154.63 173.91 155.52 173.91 156.62 C 173.91 157.72 174.8 158.61 175.91 158.61 C 177 158.61 177.89 157.72 177.89 156.62 Z M 177.89 156.62 "/>
 <path fill="#86198f" d="M 222.04 156.62 C 222.04 155.52 221.15 154.63 220.05 154.63 C 218.95 154.63 218.06 155.52 218.06 156.62 C 218.06 157.72 218.95 158.61 220.05 158.61 C 221.15 158.61 222.04 157.72 222.04 156.62 Z M 222.04 156.62 "/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
-<!-- figure p4-14-story-of-the-swing from figs/P4/p4-14-story-of-the-swing.py, function story; no label -->
-<metadata id="m3-figure">{"name": "p4-14-story-of-the-swing", "source": "figs/P4/p4-14-story-of-the-swing.py", "function": "story", "labels": [], "sha256": "921b531e929b9088fa90aa241a0ce59eb0ddc4fcd660f87665220531821e87b1", "kind": "story", "alt": "A time line with five stops. 1910 and 1920: Lotka writes equations that swing on paper. 1921: Bray sees a swing in one liquid, and few take it up. 1951 and 1959: Belousov is refused twice and then prints his work in a small journal. 1964 and 1970: Zhabotinsky finds the brake and then waves in a dish. 1972 to 1974: Field, Körös and Noyes give the steps and a model."}</metadata>
+<!-- figure p4-14-story-of-the-swing from figs/P4/p4-14-story-of-the-swing.py, function story; fig:osc-story -->
+<metadata id="m3-figure">{"name": "p4-14-story-of-the-swing", "source": "figs/P4/p4-14-story-of-the-swing.py", "function": "story", "labels": ["fig:osc-story"], "sha256": "921b531e929b9088fa90aa241a0ce59eb0ddc4fcd660f87665220531821e87b1", "kind": "story", "alt": "A time line with five stops. 1910 and 1920: Lotka writes equations that swing on paper. 1921: Bray sees a swing in one liquid, and few take it up. 1951 and 1959: Belousov is refused twice and then prints his work in a small journal. 1964 and 1970: Zhabotinsky finds the brake and then waves in a dish. 1972 to 1974: Field, Körös and Noyes give the steps and a model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

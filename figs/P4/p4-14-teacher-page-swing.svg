@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.84pt" height="224.56pt" viewBox="0 0 317.84 224.56">
-<!-- figure p4-14-teacher-page-swing from figs/P4/p4-14-teacher-page-swing.py, function dish; no label -->
-<metadata id="m3-figure">{"name": "p4-14-teacher-page-swing", "source": "figs/P4/p4-14-teacher-page-swing.py", "function": "dish", "labels": [], "sha256": "db0d6fce2c527189da2a2532259122a44be9f0b0fc7e3fc9be5307f5262f017f", "kind": "photograph", "alt": "A photograph of a round glass dish from above. The liquid is red. Pale blue bands run through it, some of them as closed rings, some with sharp corners where two of them have met."}</metadata>
+<!-- figure p4-14-teacher-page-swing from figs/P4/p4-14-teacher-page-swing.py, function dish; fig:osc-teacher -->
+<metadata id="m3-figure">{"name": "p4-14-teacher-page-swing", "source": "figs/P4/p4-14-teacher-page-swing.py", "function": "dish", "labels": ["fig:osc-teacher"], "sha256": "db0d6fce2c527189da2a2532259122a44be9f0b0fc7e3fc9be5307f5262f017f", "kind": "photograph", "alt": "A photograph of a round glass dish from above. The liquid is red. Pale blue bands run through it, some of them as closed rings, some with sharp corners where two of them have met."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

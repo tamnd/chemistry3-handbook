@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure p4-14-error-perpetual from figs/P4/p4-14-error-perpetual.py, function gauge; no label -->
-<metadata id="m3-figure">{"name": "p4-14-error-perpetual", "source": "figs/P4/p4-14-error-perpetual.py", "function": "gauge", "labels": [], "sha256": "6aa50c1201e381a1e582749a9a2d6fde2d96617ff8965a0c18a5c1c44120344e", "kind": "drawing", "alt": "Three cards for the rounds 2, 5 and 9 of the closed vessel. Each has a small wave of the hidden substance and a gauge of the fuel. The waves look much alike. The gauge stands at 83 percent, then at 54 and then at 26."}</metadata>
+<!-- figure p4-14-error-perpetual from figs/P4/p4-14-error-perpetual.py, function gauge; fig:osc-error-perpetual -->
+<metadata id="m3-figure">{"name": "p4-14-error-perpetual", "source": "figs/P4/p4-14-error-perpetual.py", "function": "gauge", "labels": ["fig:osc-error-perpetual"], "sha256": "6e42c2076ef35f01134862fd7acb39aa3bcfebb5a5fdb04a11341d6724a59996", "kind": "drawing", "alt": "Three cards for the rounds 2, 5 and 9 of the closed vessel. Each has a small wave of the hidden substance and a gauge of the fuel. The wave is lower and longer in the last card. The gauge stands at 83 percent, then at 54 and then at 26."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.88pt" height="160.83pt" viewBox="0 0 372.88 160.83">
 <!-- figure p4-14-s-curve from figs/P4/p4-14-s-curve.py, function curve; fig:osc-s-curve -->
-<metadata id="m3-figure">{"name": "p4-14-s-curve", "source": "figs/P4/p4-14-s-curve.py", "function": "curve", "labels": ["fig:osc-s-curve"], "sha256": "bb89be1217242cbcf4a2c17d9db24d166f361e879c6719b1b42b012cf9e4b6a4", "kind": "graph", "alt": "Two curves of the part that has reacted against the time. The grey one is steep at the start and gets flatter. The other one stays near zero for a long time, rises steeply near 6.9 and flattens out at 1: the shape of a long S."}</metadata>
+<metadata id="m3-figure">{"name": "p4-14-s-curve", "source": "figs/P4/p4-14-s-curve.py", "function": "curve", "labels": ["fig:osc-s-curve"], "sha256": "b02dcc9e7fce203469595a315913b975e036f0b8e1932f5e5f14fed506b2af57", "kind": "graph", "alt": "Two curves of the part that has reacted against the time. The grey one is steep at the start and gets flatter. The other one stays near zero for a long time, rises steeply near 6.9 and flattens out at 1: the shape of a long S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -286,19 +286,19 @@
 <use xlink:href="#glyph-2-3" x="150.17" y="80.575"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-10" x="219.292" y="38.204"/>
-<use xlink:href="#glyph-2-15" x="222.785" y="38.204"/>
-<use xlink:href="#glyph-2-6" x="225.149" y="38.204"/>
+<use xlink:href="#glyph-2-10" x="251.374" y="38.204"/>
+<use xlink:href="#glyph-2-15" x="254.868" y="38.204"/>
+<use xlink:href="#glyph-2-6" x="257.232" y="38.204"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-16" x="229.61" y="38.204"/>
+<use xlink:href="#glyph-2-16" x="261.693" y="38.204"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-2" x="238.531" y="38.204"/>
-<use xlink:href="#glyph-2-17" x="242.624" y="38.204"/>
-<use xlink:href="#glyph-2-2" x="247.103" y="38.204"/>
-<use xlink:href="#glyph-2-18" x="251.196" y="38.204"/>
-<use xlink:href="#glyph-2-19" x="253.623" y="38.204"/>
+<use xlink:href="#glyph-2-2" x="270.614" y="38.204"/>
+<use xlink:href="#glyph-2-17" x="274.707" y="38.204"/>
+<use xlink:href="#glyph-2-2" x="279.186" y="38.204"/>
+<use xlink:href="#glyph-2-18" x="283.279" y="38.204"/>
+<use xlink:href="#glyph-2-19" x="285.706" y="38.204"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-0" x="180.658" y="109.563"/>

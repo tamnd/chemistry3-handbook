@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.82pt" height="158.36pt" viewBox="0 0 374.82 158.36">
 <!-- figure p4-14-starting-stuff-goes-down from figs/P4/p4-14-starting-stuff-goes-down.py, function fuel; fig:osc-fuel -->
-<metadata id="m3-figure">{"name": "p4-14-starting-stuff-goes-down", "source": "figs/P4/p4-14-starting-stuff-goes-down.py", "function": "fuel", "labels": ["fig:osc-fuel"], "sha256": "6b0031bbbb2da04d93e20f7fe75f0a7ceda88227bd58557ab001026c4d38f1db", "kind": "graph", "alt": "The amount of the fuel A against the time falls from 0.96 to 0.19 and never rises. Ten marks on the curve show the peaks of the hidden substance X. The curve is a little steeper at each mark, like a stair with worn steps."}</metadata>
+<metadata id="m3-figure">{"name": "p4-14-starting-stuff-goes-down", "source": "figs/P4/p4-14-starting-stuff-goes-down.py", "function": "fuel", "labels": ["fig:osc-fuel"], "sha256": "7c51c797c219d21bee1746597be3e7ecfe2622561e297c52c2407f0b4dc16d52", "kind": "graph", "alt": "The amount of the fuel A against the time falls from 0.96 to 0.19 and never rises. Ten marks on the curve show the peaks of the hidden substance X. The curve is a little steeper at each mark, like a stair with worn steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -189,14 +189,14 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="367.325" y="131.376"/>
 </g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="45.443" y="22.378"/>
-<use xlink:href="#glyph-2-3" x="48.211" y="22.378"/>
-<use xlink:href="#glyph-2-4" x="52.953" y="22.378"/>
-<use xlink:href="#glyph-2-5" x="56.945" y="22.378"/>
+<g fill="#1d4ed8">
+<use xlink:href="#glyph-2-2" x="272.5" y="88.217"/>
+<use xlink:href="#glyph-2-3" x="275.268" y="88.217"/>
+<use xlink:href="#glyph-2-4" x="280.01" y="88.217"/>
+<use xlink:href="#glyph-2-5" x="284.002" y="88.217"/>
 </g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="61.535" y="22.378"/>
+<g fill="#1d4ed8">
+<use xlink:href="#glyph-2-6" x="288.592" y="88.217"/>
 </g>
 <g fill="#86198f">
 <use xlink:href="#glyph-2-0" x="39.477" y="19.851"/>

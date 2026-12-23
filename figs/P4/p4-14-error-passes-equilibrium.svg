@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure p4-14-error-passes-equilibrium from figs/P4/p4-14-error-passes-equilibrium.py, function error; no label -->
-<metadata id="m3-figure">{"name": "p4-14-error-passes-equilibrium", "source": "figs/P4/p4-14-error-passes-equilibrium.py", "function": "error", "labels": [], "sha256": "908e062975b07210be1b7b09d6e5627f32c2b14fdc4c83a8dc5aa87099a1163c", "kind": "graph", "alt": "Two graphs against the time. Left, crossed out: a wave that goes up and down through a dashed line with the word balance. Right, from the model, on a scale of powers of ten: the wave of X lies near 0.01 and the dashed line of its balance lies ten thousand times lower, at 0.000001. They never meet."}</metadata>
+<!-- figure p4-14-error-passes-equilibrium from figs/P4/p4-14-error-passes-equilibrium.py, function error; fig:osc-error-equilibrium -->
+<metadata id="m3-figure">{"name": "p4-14-error-passes-equilibrium", "source": "figs/P4/p4-14-error-passes-equilibrium.py", "function": "error", "labels": ["fig:osc-error-equilibrium"], "sha256": "908e062975b07210be1b7b09d6e5627f32c2b14fdc4c83a8dc5aa87099a1163c", "kind": "graph", "alt": "Two graphs against the time. Left, crossed out: a wave that goes up and down through a dashed line with the word balance. Right, from the model, on a scale of powers of ten: the wave of X lies near 0.01 and the dashed line of its balance lies ten thousand times lower, at 0.000001. They never meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

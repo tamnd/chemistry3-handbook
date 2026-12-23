@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.53pt" height="154.87pt" viewBox="0 0 372.53 154.87">
-<!-- figure p4-14-turn-f from figs/P4/p4-14-turn-f.py, function turn; no label -->
-<metadata id="m3-figure">{"name": "p4-14-turn-f", "source": "figs/P4/p4-14-turn-f.py", "function": "turn", "labels": [], "sha256": "be1be9c46ff727cf771f84a690f412f99504c7fe34ee2d9146103fe887e96823", "kind": "graph", "alt": "Three graphs of the signal against the time. For f of 0.4 it runs to a level line and stays there. For f of 1 it swings with equal sharp waves. For f of 2.5 it runs to a level line near zero."}</metadata>
+<!-- figure p4-14-turn-f from figs/P4/p4-14-turn-f.py, function turn; fig:osc-turn-f -->
+<metadata id="m3-figure">{"name": "p4-14-turn-f", "source": "figs/P4/p4-14-turn-f.py", "function": "turn", "labels": ["fig:osc-turn-f"], "sha256": "be1be9c46ff727cf771f84a690f412f99504c7fe34ee2d9146103fe887e96823", "kind": "graph", "alt": "Three graphs of the signal against the time. For f of 0.4 it runs to a level line and stays there. For f of 1 it swings with equal sharp waves. For f of 2.5 it runs to a level line near zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
