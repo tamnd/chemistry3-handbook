@@ -30,7 +30,7 @@ where $N$ is the number of carbon atoms. In Chapter 7 you learned what to do nex
 2. If $r$ and $s$ are neighbours, $H_{rs}$ is $\beta$. If they are not, it is zero.
 3. The overlaps $S_{rs}$ of different atoms are zero, also those of neighbours.
 
-The third line is false, and he knew it. The overlap of two neighbours is about 0.25. In @sec:huc-what-is-left-out we put it back and look at what changes.
+The third line is false. With simple functions for carbon and the distance of benzene the overlap of two neighbours is 0.25. In @sec:huc-what-is-left-out we put it back and look at what changes.
 
 ::: definition def:huc-resonance-integral (The two letters) {concept=resonance-integral lean="none: names of two numbers"}
 $\alpha$ is the energy of an electron in the 2p function of one carbon atom of the molecule. $\beta$ is the energy integral between two neighbours, and it is called the *resonance integral*. Both are negative. F1 writes $E_0$ for $\alpha$.

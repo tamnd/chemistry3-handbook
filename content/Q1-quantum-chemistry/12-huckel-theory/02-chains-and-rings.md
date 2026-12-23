@@ -84,7 +84,7 @@ Turn the polygon yourself in @fig:huc-turn-the-polygon, or do it with real paper
 Rings of four, five and seven in the circle. On a screen you choose the number of corners from 3 to 12 and see the levels beside the circle.
 :::
 
-@fig:huc-rings-three-to-eight compares the rings. In each of them the lowest level is at $\alpha + 2\beta$, and it is alone. Above it come pairs. A level that sits exactly at $\alpha$ appears only for 4, 8, 12 and so on, where a corner lies at the height of the centre. Remember this. In the next section all the bad luck of the square comes from there.
+@fig:huc-rings-three-to-eight compares the rings. In each of them the lowest level is at $\alpha + 2\beta$, and it has no partner. Above it come pairs. A level that sits exactly at $\alpha$ appears only for 4, 8, 12 and so on, where a corner lies at the height of the centre. Remember this. In the next section all the bad luck of the square comes from there.
 
 ::: figure fig:huc-rings-three-to-eight {fig=q1-12-rings-three-to-eight width=1}
 Levels of the rings with three to eight atoms. Two lines side by side are two levels with the same energy. Computed from @eq:huc-ring.

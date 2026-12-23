@@ -3,12 +3,12 @@ title: Hückel Theory
 ---
 
 ::: figure fig:huc-opening {fig=q1-12-opening-ring-and-ring width=1}
-Two rings of carbon atoms, each with one hydrogen atom at every corner. The left one has been in bottles since the nineteenth century. The right one was seen in a cage of frozen gas.
+Two rings of carbon atoms, each with one hydrogen atom at every corner. The left one is a liquid that keeps for years. The right one was seen in a cage of frozen gas.
 :::
 
 Take six carbon atoms, give each of them one hydrogen atom, and close them to a ring. You have benzene. It lasts for years in a bottle.
 
-Now do the same with four. On paper the ring looks as good as the other one: each atom has its four bonds, and single and double bonds take turns. But this molecule, cyclobutadiene, can be seen only below about 35 K, 35 degrees above the absolute zero, when each molecule sits alone in a block of a frozen gas [@wikipediacyclobutadiene2026]. A single one would last. As soon as two of them meet, they react with each other. A square and a hexagon: what can one side pair more or less do?
+Now do the same with four. On paper the ring looks as good as the other one: each atom has its four bonds, and single and double bonds take turns. But this molecule, cyclobutadiene, can be seen only below about 35 K, 35 degrees above the absolute zero, when each molecule sits by itself in a block of a frozen gas [@wikipediacyclobutadiene2026]. A single one would last. As soon as two of them meet, they react with each other. A square and a hexagon: what can one side pair more or less do?
 
 It is not the corner. Rings with four corners that have only single bonds are found in many bottles. It has something to do with the electrons above and below the ring, six of them in one molecule and four in the other. **Why is six good and four bad?**
 
