@@ -1,0 +1,43 @@
+# O1, chapter 8. The cation C(CH3)3+ with a water molecule on each side. The four carbon atoms lie in one plane, 1.46 angstroms from the middle one to each
+# other one (calculated, see structures/tert-butyl-cation.yaml). The distance of the water molecules, 2.6 angstroms, is chosen for the drawing.
+# The still picture is figs/O1/o1-08-flat-cation-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: angle
+    label: {en: "Between your line of sight and the plane", vi: "Góc giữa hướng nhìn và mặt phẳng"}
+    unit: "°"
+    digits: 0
+say:
+  edge:
+    en: "You look at the edge. The four carbon atoms stand on one line, and a water molecule is on each side of it."
+    vi: "Bạn nhìn vào cạnh. Bốn nguyên tử carbon nằm trên một đường, mỗi bên có một phân tử nước."
+  between:
+    en: "Turn on until you see the edge or the face."
+    vi: "Hãy xoay tiếp cho đến khi bạn thấy cạnh hoặc mặt."
+  face:
+    en: "You look at the face, and one water molecule is in front. From the other side you see the same."
+    vi: "Bạn nhìn vào mặt, và một phân tử nước ở phía trước. Từ phía bên kia bạn cũng thấy như vậy."
+# By hand: the plane has the x axis as its normal, so the angle is asin(|sin turn cos tilt|). At 30 and 0 degrees it is 30, at 90 and 0 it is 90,
+# and at 90 and 60 it is asin(0.5) = 30.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 0, say: edge}
+  - in: {turn: 30, tilt: 0}
+    out: {angle: 30, say: between}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 90, say: face}
+  - in: {turn: 90, tilt: 60}
+    out: {angle: 30, say: between}
