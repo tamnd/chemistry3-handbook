@@ -35,7 +35,7 @@ The two kinds of push for the 1s and the 2s orbital of beryllium, from simple fu
 :::
 
 ::: example ex:scf-three-atoms (Helium, lithium, beryllium)
-*Do these few terms really make the energy of an atom?* The numbers are from one determinant with a large set of functions, in $E_\mathrm{h}$.
+*Do these few terms make the energy of an atom?* The numbers are from one determinant with a large set of functions, in $E_\mathrm{h}$.
 
 *Helium, two electrons.* $h_1 = -1.9437$ and $J_{11} = 1.0258$. There is one pair.
 $$ 2 \cdot (-1.9437) + 1.0258 = -2.8616 $$

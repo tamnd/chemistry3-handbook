@@ -20,7 +20,7 @@ Our set is one of the smallest. Each atom gets one function, and each function i
 
 And for another $\zeta$? Make the function narrower by the factor $\zeta$, and each bell gets narrower by the same factor. So each exponent is multiplied by $\zeta^2$, and the weights stay. One fit serves for all atoms.
 
-In a molecule the best $\zeta$ is a little larger than in the single atom, because the bond pulls the cloud together. For hydrogen in molecules people take $\zeta$ = 1.24 in place of 1. For our helium we take the 1.6875 of Chapter 8, also times 1.24, which is 2.0925. Remember this choice. It is one of two places where a number of ours could have been another one.
+In a molecule the best $\zeta$ is a little larger than in the single atom, because the bond pulls the cloud together. For hydrogen in molecules people take $\zeta$ = 1.24 in place of 1. For our helium we take the 1.6875 of Chapter 8, also times 1.24, which is 2.0925. Remember this choice. It is one of two places where we chose a number and could have chosen another one.
 
 ## Sixteen pushes, six numbers {#sec:scf-six-numbers}
 

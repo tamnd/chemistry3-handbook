@@ -33,7 +33,7 @@ The empty page for one round. The numbers in the grey fields come from the round
 7. *Check.* Put $c_1$, $c_2$ and $\varepsilon$ into the second line of the equation: $F_{12}c_1 + F_{22}c_2$ and $\varepsilon(Sc_1 + c_2)$ must agree to about 0.0001. Step 6 used the first line only, so this is a real test.
 8. Compute the new $P$, and turn the page.
 
-**Stop** when the energy with the nuclei changes by less than 0.0002 $E_\mathrm{h}$.
+Stop when the energy with the nuclei changes by less than 0.0002 $E_\mathrm{h}$.
 
 **Then change one thing.** Begin again with both electrons at the helium: $P_{11} = 2$ and the others zero. Do two rounds. How near are you now?
 

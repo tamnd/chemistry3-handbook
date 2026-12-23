@@ -1,5 +1,5 @@
 ---
-title: The price of an electron
+title: Nine levels and nine prices
 ---
 
 **A lab on paper.** You need squared paper, a ruler and a calculator. A program computed the levels, and the prices are measured. No person has done this lab for us yet.

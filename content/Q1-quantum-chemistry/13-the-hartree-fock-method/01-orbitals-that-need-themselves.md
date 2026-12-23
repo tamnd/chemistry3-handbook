@@ -24,7 +24,7 @@ The decision is wrong in one point, and you should keep it in mind to the end of
 
 ## Round and round {#sec:scf-round-trip}
 
-This decision, taken to its end, is the **method of Hartree and Fock**. With a cloud in place of a point, each electron has an equation of its own, with a fixed push in it. An equation for one electron is something that you can solve. But the push needs the clouds, and the clouds are the squares of the orbitals, and the orbitals are what you want to find. The equation needs its own answer as an input.
+This decision, taken to its end, is the **Hartree-Fock method**. With a cloud in place of a point, each electron has an equation of its own, with a fixed push in it. An equation for one electron is something that you can solve. But the push needs the clouds, and the clouds are the squares of the orbitals, and the orbitals are what you want to find. The equation needs its own answer as an input.
 
 You have met such equations in F1. There you put the answer back in, and what came out was the next guess (@sec:apx-back-in). Here is this idea for electrons.
 
@@ -41,7 +41,7 @@ The circle. A guess makes a push, the push makes new orbitals, and the new orbit
 :::
 
 ::: definition def:scf-self-consistent (Self-consistent) {concept=self-consistent-field lean="none: a word for the end of a circle"}
-A cloud is **self-consistent** if the orbitals that you compute in its push give the same cloud back. The push of such a cloud is the **self-consistent field**.
+A cloud is self-consistent if the orbitals that you compute in its push give the same cloud back. The push of such a cloud is the **self-consistent field**.
 :::
 
 The words are from Douglas Hartree, who went this way for atoms in 1927 [@wikipediahartreefock2026]. "Field" is the push and pull that an electron feels. "Self-consistent" says that the end fits to itself. It does not say that the end is right.

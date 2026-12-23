@@ -1,0 +1,59 @@
+# Q1, chapter 13. The rounds for HeH+ at 1.4632 bohr with the card of data/Q1/integral-cards. The reader puts the two electrons somewhere and walks.
+# The still picture is figs/Q1/q1-13-walk-the-circle.py.
+inputs:
+  - key: start
+    label: {en: "Electrons at the helium at the start", vi: "Số electron ở heli lúc bắt đầu"}
+    min: 0
+    max: 2
+    step: 0.1
+    start: 1
+  - key: rounds
+    label: {en: "Rounds done", vi: "Số vòng đã đi"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: at
+    label: {en: "Electrons at the helium now", vi: "Số electron ở heli lúc này"}
+    digits: 4
+  - key: energy
+    label: {en: "Energy with the nuclei, in <var>E</var><sub>h</sub>", vi: "Năng lượng kể cả hạt nhân, theo <var>E</var><sub>h</sub>"}
+    digits: 5
+say:
+  start:
+    en: "This is only a guess. Take the first round."
+    vi: "Đây mới chỉ là phỏng đoán. Hãy đi vòng đầu tiên."
+  far:
+    en: "The energy still changes by more than 0.0004. Take one more round."
+    vi: "Năng lượng còn thay đổi hơn 0,0004. Hãy đi thêm một vòng."
+  near:
+    en: "The energy is at rest to 0.0004, but the cloud still moves in the third decimal."
+    vi: "Năng lượng đã đứng yên đến mức 0,0004, nhưng đám mây còn thay đổi ở chữ số thập phân thứ ba."
+  rest:
+    en: "The orbital makes the push that makes the orbital. The cloud is self-consistent."
+    vi: "Orbital tạo ra lực đẩy, và lực đẩy ấy lại tạo ra chính orbital đó. Đám mây đã tự hợp."
+# From the rounds of figs/Q1/_q1_13.py in Python.
+checks:
+  - in: {start: 0, rounds: 0}
+    out: {at: 0.0000000000, energy: -1.3221798036, say: start}
+  - in: {start: 0, rounds: 1}
+    out: {at: 1.6098549501, energy: -2.8558102488, say: far}
+  - in: {start: 0, rounds: 3}
+    out: {at: 1.5301439667, energy: -2.8606602770, say: rest}
+  - in: {start: 1, rounds: 0}
+    out: {at: 1.0000000000, energy: -2.6813123411, say: start}
+  - in: {start: 1, rounds: 2}
+    out: {at: 1.5283614520, energy: -2.8606592836, say: near}
+  - in: {start: 1.2, rounds: 5}
+    out: {at: 1.5296347668, energy: -2.8606604657, say: rest}
+  - in: {start: 1.5, rounds: 1}
+    out: {at: 1.5275020690, energy: -2.8606571516, say: near}
+  - in: {start: 2, rounds: 0}
+    out: {at: 2.0000000000, energy: -2.6314683566, say: start}
+  - in: {start: 2, rounds: 1}
+    out: {at: 1.6061993585, energy: -2.8562494903, say: far}
+  - in: {start: 2, rounds: 2}
+    out: {at: 1.5360184801, energy: -2.8606306925, say: near}
+  - in: {start: 2, rounds: 8}
+    out: {at: 1.5296352437, energy: -2.8606604657, say: rest}

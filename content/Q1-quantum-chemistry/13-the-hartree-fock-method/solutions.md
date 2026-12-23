@@ -211,7 +211,7 @@ Count the pairs of lithium first: three $J$, and one $K$. The $K$ must come from
 $$ F^\uparrow_{\mu\nu} = H_{\mu\nu} + \sum_{\lambda\sigma}\left[P_{\lambda\sigma}(\mu\nu|\sigma\lambda) - P^\uparrow_{\lambda\sigma}(\mu\lambda|\sigma\nu)\right]. $$
 4. Make $\mathsf F_\downarrow$ in the same way with $P^\downarrow$. 5. Solve two equations, one for each. Take the *two* lowest orbitals for ↑ and the lowest for ↓.
 
-*(c)* 6. Stop when *both* tables stay the same. They hang together through $P$, so neither can be finished alone.
+*(c)* 6. Stop when *both* tables stay the same. They hang together through $P$, so you cannot finish one before the other.
 
 *(d)* −2.487 belongs to ↑. The 1s electron with spin ↑ has a second electron of its own spin in the atom, the one in 2s, and the exchange with it lowers its level. The one with spin ↓ has none.
 

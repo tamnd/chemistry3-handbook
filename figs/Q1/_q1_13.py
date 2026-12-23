@@ -87,6 +87,13 @@ END = PATH[-1]
 assert [round(x, 4) for x in PATH[0]] == [1.7266, 0.2599, 0.0391] and round(energy(HEH, END) + 2 / R, 4) == -2.8607
 assert round(at_first(HEH, END), 3) == 1.530
 
+# the same with the four figures of the printed card, as the text and the reader do it
+CARD = {k: round(x, 4) for k, x in HEH.items()}
+FIRST = (1.72694, 0.25961, 0.03903)            # the density after round 1 of the lab, where each line is rounded to five decimals
+SECOND = solve(CARD, FIRST)                    # level, c1, c2 and density at the end of round 2
+assert max(abs(x - y) for x, y in zip(FIRST, solve(CARD, (0, 0, 0))[3], strict=True)) < 3e-4
+assert [round(x, 4) for x in fock(CARD, FIRST)] == [-1.3903, -0.9731, -0.7428] and [round(x, 4) for x in SECOND[3]] == [1.3342, 0.5166, 0.2000]
+
 
 # ------------------------------------------------------------------------------- the functions and the clouds
 def phi(which, x, away=0.0):
@@ -113,6 +120,22 @@ def dots(n, seed=13, p=END):
     q, x = np.array([b[0] for b in bells])[pick], np.array([b[2] for b in bells])[pick]
     wide = 1 / np.sqrt(2 * q)
     return np.c_[x + wide * rng.standard_normal(n), wide * rng.standard_normal(n)]
+
+
+def rings(f, level, lo=-3.0, hi=5.0, n=161):
+    """The outlines of the places where f(x, away) is over `level`, seen from the side. f must fall when `away` grows."""
+    out, up = [], []
+    for x in np.linspace(lo, hi, n):
+        if f(x, 0.0) <= level:
+            out, up = [*out, up] if len(up) > 2 else out, []
+            continue
+        a, b = 0.0, 6.0
+        for _ in range(40):
+            m = (a + b) / 2
+            a, b = (m, b) if f(x, m) > level else (a, m)
+        up.append((x, a))
+    out = [*out, up] if len(up) > 2 else out
+    return [[*u, *((x, -y) for x, y in reversed(u))] for u in out]
 
 
 # ------------------------------------------------------------------------------- drawings
@@ -176,7 +199,7 @@ def nucleus(c, p, name, r=0.2, charge=True):
 
 
 __all__ = [
-    "BACK", "BOTH", "DATA", "END", "EV", "FILL", "FULL", "GAIN", "GREY", "H2", "HEH", "KINETIC", "MAIN", "MARK", "MINUS", "ONE", "PATH", "PLUS", "POTENTIAL", "R",
-    "SIX", "SQUARE", "START", "STRUT", "TOTAL", "TWO", "at_first", "bar", "box", "card", "dens", "density", "dots", "electron", "energy", "fock", "frame", "hf",
-    "lines", "math", "np", "nucleus", "num", "page", "phi", "pl", "rows", "solve", "square", "tint", "walk",
+    "BACK", "BOTH", "CARD", "DATA", "END", "EV", "FILL", "FIRST", "FULL", "GAIN", "GREY", "H2", "HEH", "KINETIC", "MAIN", "MARK", "MINUS", "ONE", "PATH", "PLUS", "POTENTIAL", "R",
+    "SECOND", "SIX", "SQUARE", "START", "STRUT", "TOTAL", "TWO", "at_first", "bar", "box", "card", "dens", "density", "dots", "electron", "energy", "fock", "frame", "hf",
+    "lines", "math", "np", "nucleus", "num", "page", "phi", "pl", "rings", "rows", "solve", "square", "tint", "walk",
 ]  # fmt: skip
