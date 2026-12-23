@@ -55,7 +55,7 @@
     vi: hiệu suất chiết
   forms:
     en: [extraction yields]
-  home: E1/05-coffee-tea-and-a-cup-of-water
+  home: E1/05-coffee-tea-and-a-cup-of-water/02-strength-and-yield
   prerequisites: [extraction]
 - id: passive-layer
   term:
