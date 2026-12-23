@@ -54,12 +54,3 @@
     en: close packing
   home: M2/03-stacking-oranges
   prerequisites: [unit-cell]
-- id: lattice-enthalpy
-  term:
-    en: lattice enthalpy
-    vi: năng lượng mạng lưới
-  forms:
-    en: [lattice enthalpies]
-  home: M2/06-what-holds-salt-together
-  prerequisites: [ionic-bond, enthalpy]
-  first_met: S14

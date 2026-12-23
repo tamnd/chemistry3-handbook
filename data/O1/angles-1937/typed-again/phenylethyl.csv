@@ -1,0 +1,17 @@
+page,run,halide,solvent,celsius,added,start_mol_per_L,end_mol_per_L,sn2_percent,sn1_percent,halide_angle,product,product_angle,product_angle_for_standard_halide,purity
+1205,1a,1-phenylethyl chloride,water,20,HCl forms,0.00,0.13,0,100,-11.60,1-phenylethanol,+2.00,-9.3,-17.5 for 1a and 1b
+1205,1b,1-phenylethyl chloride,water,20,HCl forms,0.00,0.13,0,100,-47.12,1-phenylethanol,+5.32,-6.1,-17.5 for 1a and 1b
+1205,2a,1-phenylethyl chloride,water,20,KOH,1.79,1.66,0,100,-39.20,1-phenylethanol,+5.32,-7.3,-16.4 for 2a and 2b
+1205,2b,1-phenylethyl chloride,water,20,KOH,1.79,1.66,0,100,-47.12,1-phenylethanol,+6.24,-7.1,-16.4 for 2a and 2b
+1205,3,1-phenylethyl chloride,60 % acetone,70,HCl forms,0.00,0.04,0,100,-34.00,1-phenylethanol,+1.32,-2.1,-5.4 for 3 and 4
+1205,4,1-phenylethyl chloride,60 % acetone,70,KOH,0.05,0.01,0,100,-34.00,1-phenylethanol,+1.72,-2.7,-5.4 for 3 and 4
+1205,5a,1-phenylethyl chloride,80 % acetone,70,HCl forms,0.00,0.19,0,100,+11.76,1-phenylethanol,-0.12,-0.6,-1.9 for 5a and 5b
+1205,5b,1-phenylethyl chloride,80 % acetone,70,HCl forms,0.00,0.15,0,100,-34.00,1-phenylethanol,+0.72,-1.1,-1.9 for 5a and 5b
+1205,6,1-phenylethyl chloride,methanol,70,HCl forms,0.00,0.14,0,100,+35.52,1-methoxy-1-phenylethane,-10.24,-15.5,Low
+1205,7,1-phenylethyl chloride,methanol,70,NaOMe,3.6,3.5,61,39,+35.52,1-methoxy-1-phenylethane,-32.00,-48.2,High
+1205,8a,1-phenylethyl chloride,ethanol,70,HCl forms,0.00,0.14,0,100,-32.60,1-ethoxy-1-phenylethane,+6.80,-11.2,Low
+1205,8b,1-phenylethyl chloride,ethanol,70,HCl forms,0.00,0.14,0,100,-14.48,1-ethoxy-1-phenylethane,+2.72,-10.1,Low
+1205,9a,1-phenylethyl chloride,ethanol,70,NaOEt,2.85,2.7,92.5,7.5,-32.60,1-ethoxy-1-phenylethane,+22.00,-36.2,High
+1205,9b,1-phenylethyl chloride,ethanol,70,NaOEt,2.85,2.7,92.5,7.5,-10.52,1-ethoxy-1-phenylethane,+7.00,-35.7,High
+1205,10,1-phenylethyl chloride,ammonia,20,NH4Cl forms,0.0,3.0,0 (?),100 (?),+30.80,1-phenylethan-1-amine,-8.40,-14.6,-38.8
+1205,11,1-phenylethyl bromide,water,20,HBr forms,0.00,0.10,0,100,-12.80,1-phenylethanol,+1.12,,Low

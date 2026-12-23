@@ -1,0 +1,52 @@
+# O1, chapter 6. A molecule, and its mirror image as small balls on the same place. The reader turns the image. The still picture is
+# figs/O1/o1-06-mirror-onto-itself.py. The misfit is the root mean square distance between like atoms, without hydrogen, for one shape of
+# the molecule. The two methyl groups of 2-bromopropane are alike, so each may lie on the other.
+uses: space
+inputs:
+  - key: which
+    label: {en: "1 for 2-bromopropane, 2 for 2-bromobutane", vi: "1 là 2-bromopropane, 2 là 2-bromobutane"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn the mirror image, degrees", vi: "Xoay ảnh gương, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: help
+    label: {en: "0 turn it yourself, 1 the best of all turns", vi: "0 tự xoay, 1 cách xoay khớp nhất"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: now
+    label: {en: "Like atoms are apart by", vi: "Khoảng cách giữa các nguyên tử tương ứng"}
+    unit: "Å"
+    digits: 2
+  - key: best
+    label: {en: "Smallest value of all turns", vi: "Giá trị nhỏ nhất của mọi cách xoay"}
+    unit: "Å"
+    digits: 2
+say:
+  search:
+    en: "The small balls are the mirror image. Turn it and watch the number. Can you bring it to zero?"
+    vi: "Các quả cầu nhỏ là ảnh gương. Hãy xoay ảnh và theo dõi con số. Bạn có đưa được nó về không?"
+  match:
+    en: "Each small ball sits in a large one. The mirror image is the molecule itself, so 2-bromopropane has no hand."
+    vi: "Mỗi quả cầu nhỏ nằm trong một quả cầu lớn. Ảnh gương chính là phân tử, nên 2-bromopropane không có tay."
+  never:
+    en: "This is the best that any turn can do. The image does not match, so 2-bromobutane has a hand."
+    vi: "Đây là cách khớp nhất trong mọi cách xoay. Ảnh vẫn không trùng, nên 2-bromobutane có tay."
+# The values come from numpy (the method of Kabsch, and the turn about the upright axis), apart from the figure.
+checks:
+  - in: {which: 1, turn: 0, help: 0}
+    out: {now: 2.741767677977111, say: search}
+  - in: {which: 1, turn: 180, help: 0}
+    out: {now: 1.328496747964904e-16, best: 6.0596201479141e-17, say: match}
+  - in: {which: 2, turn: 60, help: 0}
+    out: {now: 2.4676448775386337, best: 0.49448639544958045, say: search}
+  - in: {which: 2, turn: 0, help: 1}
+    out: {now: 0.49448639544958045, best: 0.49448639544958045, say: never}

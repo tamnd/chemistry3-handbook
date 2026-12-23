@@ -49,7 +49,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:eight-atoms-in-a-cube
-1. Kết quả quá lớn, gấp 18/8 lần, tức $13{,}5\times10^{23}$. Cộng sai số nguyên tử là hỏng ngay chữ số đầu, và không cái cân tốt nào sửa được.
+1. Kết quả quá lớn, gấp 18/8 lần, tức $13{,}5\times10^{23}$. Đếm nhầm số nguyên tử là hỏng ngay chữ số đầu, và không cái cân tốt nào sửa được.
 2. Hai. Tám đỉnh cho $8 \times \frac{1}{8} = 1$, và nguyên tử ở giữa hoàn toàn thuộc về ô mạng.
 3. Thể tích là \qty{1.00}{cm^3}. Đó là $1/(1{,}602\times10^{-22}) = 6{,}24\times10^{21}$ ô mạng, và số nguyên tử gấp tám lần, $4{,}99\times10^{22}$.
 4. Tinh thể nở ra một chút khi ấm lên, và ô mạng nở theo. Thể tích quả cầu và thể tích ô mạng phải ứng với cùng một nhiệt độ. Khi đó tỉ số của chúng là một số đếm, mà số đếm thì không phụ thuộc vào nhiệt độ.
@@ -128,7 +128,7 @@ Hai electron làm ra *một* phân tử hydrogen. Vậy có $3{,}01\times10^{20}
 :::
 
 ::: solution exr:mol-find-the-factor
-Các bước trước câu "Vậy có" đều đúng. @eq:mol-hydrogen có hai electron ở bên trái và một $\ce{H2}$ ở bên phải. Ghi bên lề: "Chia cho 2. Bạn đã dùng phương trình nào?" Còn chỗ rò thì sao? Muốn giải thích một kết quả gấp đôi thì phải mất một nửa toàn bộ khí. Rò mất một nửa thì phải thấy cả dòng bọt bên cạnh ống. Một kết quả sai đúng 2 lần gần như bao giờ cũng là sai ở cách đếm, không phải ở dụng cụ.
+Các bước trước câu "Vậy có" đều đúng. @eq:mol-hydrogen có hai electron ở bên trái và một $\ce{H2}$ ở bên phải. Ghi bên lề: "Chia cho 2. Bạn đã dùng phương trình nào?" Còn chỗ rò thì sao? Muốn giải thích một kết quả gấp đôi thì phải mất một nửa toàn bộ khí. Rò mất một nửa thì phải thấy cả dòng bọt bên cạnh ống. Một kết quả gấp đôi hoặc bằng một nửa đúng y như thế gần như bao giờ cũng là sai ở cách đếm, không phải ở dụng cụ.
 :::
 
 ::: answer exr:mol-three-boxes
@@ -210,8 +210,8 @@ Thể tích nằm dưới dấu gạch. Vậy hãy tìm mọi thứ đưa vào �
 ::: solution exr:mol-three-causes
 $V_\mathrm{dry} = 5{,}4 \times 0{,}9683 = 5{,}23$ mL, tức $2{,}109\times10^{-4}$ mol, và $1{,}123\times10^{20}$ phân tử chia cho số ấy là $5{,}33\times10^{23}$. Đáng lẽ trong ống có 4,8 mL. Vậy là thừa 0,6 mL.
 
-- *Không khí trong ống lúc đầu.* Một cái bọt dưới đầu bịt kín trông như chẳng có gì. Cách thử: đổ đầy ống, không bật dòng điện, và đọc sau mười phút. Hãy đọc thể tích lúc bắt đầu mỗi lần chạy rồi trừ nó đi.
-- *Oxygen từ cây bút chì dương.* Cách thử: đặt hai cây bút chì xa nhau hơn, hoặc dựng một vách ngăn ở giữa, rồi chạy lại. Nếu thể tích giảm xuống 4,8 mL thì đúng là nó.
+- *Không khí trong ống lúc đầu.* Một cái bọt dưới đầu bịt kín trông như chẳng có gì. Cách thử: đổ đầy ống, không bật dòng điện, và đọc sau mười phút. Hãy đọc thể tích lúc bắt đầu mỗi lần đo rồi trừ nó đi.
+- *Oxygen từ cây bút chì dương.* Cách thử: đặt hai cây bút chì xa nhau hơn, hoặc dựng một vách ngăn ở giữa, rồi đo lại. Nếu thể tích giảm xuống 4,8 mL thì đúng là nó.
 - *Đồng hồ đo chỉ dòng điện quá nhỏ.* Khi đó số electron đã đi qua nhiều hơn số bạn đếm. Cách thử: nối thêm đồng hồ thứ hai vào cùng vòng kín. Hai đồng hồ phải chỉ như nhau.
 
 Pin ấm hay bàn tay ấm ở gần ống cũng đẩy về phía này, nhưng 2 K chỉ làm lệch 1,1 phần trăm. Muốn lệch 12 phần trăm thì khí phải ấm hơn chừng 20 K, và bạn sẽ sờ thấy ngay. Sai sót quen thuộc về phía kia là mất khí: bọt nổi bên cạnh ống, hoặc hydrogen tan vào nước. Nó làm kết quả quá *lớn*.

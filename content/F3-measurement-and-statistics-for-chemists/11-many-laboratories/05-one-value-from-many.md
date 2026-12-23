@@ -21,7 +21,7 @@ Suppose now that the uncertainties are honest: each $u$ contains everything that
 ::: derivation der:man-weights (The best votes for two values)
 We have two values $x_1$ and $x_2$ of the same thing, with the standard uncertainties $u_1$ and $u_2$. Their errors do not depend on each other. The first value gets the share $q$ of the votes, and the second gets the rest, $1-q$.
 
-1. The common value is $\overline{x} = q\,x_1 + (1-q)\,x_2$.
+1. The common value is $\bar{x} = q\,x_1 + (1-q)\,x_2$.
 2. Each error comes in with its share, and squares add:
 $$ u^2 = q^2u_1^2 + (1-q)^2u_2^2. $$
 3. Sort by powers of $q$: $u^2 = (u_1^2+u_2^2)\,q^2 - 2u_2^2\,q + u_2^2$. Complete the square:
@@ -33,7 +33,7 @@ $$ \frac{1}{u^2} = \frac{1}{u_1^2}+\frac{1}{u_2^2}. $$ {#eq:man-join}
 :::
 
 For more than two values you join the first two, then the third, and so on. Each value has the weight $w_i = 1/u_i^2$, the same weight that a point of a line has in @eq:fit-weights, and
-$$ \overline{x} = \frac{\sum w_i x_i}{\sum w_i}, \qquad u = \frac{1}{\sqrt{\sum w_i}}. $$ {#eq:man-weighted-mean}
+$$ \bar{x} = \frac{\sum w_i x_i}{\sum w_i}, \qquad u = \frac{1}{\sqrt{\sum w_i}}. $$ {#eq:man-weighted-mean}
 
 ::: definition def:man-weighted-mean (Weighted mean) {lean="none: a definition, with nothing to prove"}
 The **weighted mean** of several values is their mean with unequal votes, $\sum w_ix_i/\sum w_i$. For values with uncertainties the weight is $w_i = 1/u_i^2$. If all weights are equal, it is the plain mean.
@@ -43,7 +43,7 @@ The **weighted mean** of several values is their mean with unequal votes, $\sum 
 One method gives 10.0(1) g and another 10.4(2) g for the same thing. What is the common value?
 
 The second uncertainty is twice the first, so the second value has a quarter of the weight. The votes are 4 and 1:
-$$ \overline{x} = \frac{4\times 10.0 + 1\times 10.4}{5} = \qty{10.08}{g}. $$
+$$ \bar{x} = \frac{4\times 10.0 + 1\times 10.4}{5} = \qty{10.08}{g}. $$
 The uncertainty comes from @eq:man-join: $1/0.1^2 + 1/0.2^2 = 125$, and $1/\sqrt{125} = 0.09$ g. We write 10.08(9) g.
 
 Does it make sense? The result lies near the better value. Its uncertainty is a little smaller than the better one of the two. The poor value has helped, but not much. And the two do agree: they are 0.4 apart, and the uncertainty of this gap is $\sqrt{0.1^2+0.2^2} = 0.22$ g.
@@ -64,11 +64,11 @@ The votes of the six institutes, as widths. Each has a share in proportion to $1
 :::
 
 How do you see such a case when you have only the numbers? Measure each distance from the common value in units of its own $u$. If the $u$ is honest, the square of this number is about 1 for a typical value. So add up the squares of all $N$ values,
-$$ \chi^2 = \sum \left(\frac{x_i-\overline{x}}{u_i}\right)^2, $$ {#eq:man-chi}
-and the sum should be near $N-1$. (It is one less than $N$ for the reason that you know from @sec:sca-one-less. The common value was made from the same numbers.) The sign is the Greek letter chi, and the sum is called *chi squared*.
+$$ \chi^2 = \sum \left(\frac{x_i-\bar{x}}{u_i}\right)^2, $$ {#eq:man-chi}
+and the sum should be near $N-1$. (It is one less than $N$ for the reason that you know from @sec:sca-one-less. The common value was made from the same numbers.) The sign is the Greek letter chi, and the sum is called *[chi squared]{.idx}*.
 
 ::: definition def:man-birge (Birge ratio) {lean="none: a definition, with nothing to prove"}
-The *Birge ratio* of $N$ values with the uncertainties $u_i$ is
+The *[Birge ratio]{.idx}* of $N$ values with the uncertainties $u_i$ is
 $$ R_\mathrm{B} = \sqrt{\frac{\chi^2}{N-1}}. $$ {#eq:man-birge}
 It says how many times the values scatter more than their own uncertainties allow. Near 1 the uncertainties fit the scatter.
 :::
@@ -93,7 +93,7 @@ The values scatter nearly four times as much as their bars allow. So 33.30(18) i
 
 ## What to do when the bars are too short {#sec:man-extra-scatter}
 
-The institutes are careful, and still something is missing in their uncertainties. You know what it looks like: an error that each house has for itself and does not see. In the trial with the tablets it was $s_\mathrm{L}$. Here nobody can say what it is. The guide of NIST calls it *dark uncertainty* [@possolo2015, page 43].
+The institutes are careful, and still something is missing in their uncertainties. You know what it looks like: an error that each house has for itself and does not see. In the trial with the tablets it was $s_\mathrm{L}$. Here nobody can say what it is. The guide of NIST calls it *[dark uncertainty]{.idx}* [@possolo2015, page 43].
 
 If you cannot find it, you can at least give it a size. Add the same extra scatter $s_\mathrm{L}$ to every institute, as squares: $u_i^2 + s_\mathrm{L}^2$ in place of $u_i^2$. Make it larger until the six agree, that is, until $\chi^2$ has come down to $N-1$. @fig:man-extra-scatter lets you do this by hand.
 

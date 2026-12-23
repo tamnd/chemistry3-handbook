@@ -339,3 +339,112 @@
     en: [contamination, irradiation]
   home: S13/12-unstable-hearts/04-near-and-inside
   prerequisites: [radioactive-decay]
+- id: ionic-lattice
+  term:
+    en: ionic lattice
+    vi: mạng tinh thể ion
+  forms:
+    en: [ionic lattices]
+  home: S14/02-give-and-take
+  prerequisites: [ionic-bond]
+- id: state-symbol
+  term:
+    en: state symbol
+    vi: kí hiệu trạng thái
+  forms:
+    en: [state symbols]
+  home: S14/02-give-and-take
+  prerequisites: [chemical-reaction]
+- id: crystal
+  term:
+    en: crystal
+    vi: tinh thể
+  forms:
+    en: [crystals]
+  home: S14/03-the-first-look-inside-a-crystal
+  prerequisites: [atom]
+- id: x-ray-diffraction
+  term:
+    en: X-ray diffraction
+    vi: nhiễu xạ tia X
+  home: S14/03-the-first-look-inside-a-crystal
+  prerequisites: [crystal]
+- id: lone-pair
+  term:
+    en: lone pair
+    vi: cặp electron riêng
+  forms:
+    en: [lone pairs]
+  home: S14/04-sharing
+  prerequisites: [electron]
+- id: double-bond
+  term:
+    en: double bond
+    vi: liên kết đôi
+  forms:
+    en: [double bonds]
+  home: S14/04-sharing
+  prerequisites: [covalent-bond]
+- id: triple-bond
+  term:
+    en: triple bond
+    vi: liên kết ba
+  forms:
+    en: [triple bonds]
+  home: S14/04-sharing
+  prerequisites: [covalent-bond]
+- id: dative-bond
+  term:
+    en: dative bond
+    vi: liên kết cho nhận
+  forms:
+    en: [dative bonds]
+  home: S14/04-sharing
+  prerequisites: [covalent-bond, lone-pair]
+- id: valence
+  term:
+    en: valence
+    vi: hoá trị
+  forms:
+    en: [valences]
+  home: S14/04-sharing
+  prerequisites: [covalent-bond]
+- id: tetrahedral-shape
+  term:
+    en: tetrahedral shape
+    vi: dạng tứ diện
+  forms:
+    en: [tetrahedral shapes]
+  home: S14/06-the-shape-of-a-molecule
+  prerequisites: [electron-pair-repulsion]
+- id: giant-covalent-structure
+  term:
+    en: giant covalent structure
+    vi: tinh thể nguyên tử
+  forms:
+    en: [giant covalent structures]
+  home: S14/11-giants
+  prerequisites: [covalent-bond, crystal]
+- id: allotrope
+  term:
+    en: allotrope
+    vi: dạng thù hình
+  forms:
+    en: [allotropes]
+  home: S14/11-giants
+  prerequisites: [element]
+- id: nanoparticle
+  term:
+    en: nanoparticle
+    vi: hạt nano
+  forms:
+    en: [nanoparticles]
+  home: S14/11-giants
+  prerequisites: [atom]
+- id: structure-property-link
+  term:
+    en: link between structure and property
+  forms:
+    en: [links between structure and property]
+  home: S14/12-from-structure-to-property
+  prerequisites: [intermolecular-force, giant-covalent-structure, ionic-lattice, metallic-bond]
