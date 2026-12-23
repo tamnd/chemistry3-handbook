@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="206.72pt" viewBox="0 0 386.72 206.72">
 <!-- figure o1-02-soda-finds-acid from figs/O1/o1-02-soda-finds-acid.py, function soda_finds_acid; fig:drw-soda -->
-<metadata id="m3-figure">{"name": "o1-02-soda-finds-acid", "source": "figs/O1/o1-02-soda-finds-acid.py", "function": "soda_finds_acid", "labels": ["fig:drw-soda"], "sha256": "76e51bf437da41a00db7153e749f2fde4c2ec0f303f92e79a83e88cb8c36a76f", "kind": "graph", "alt": "A scale of powers of ten for the constant K from ten to the minus 14 to 100, with a line at 1. Ethanoic acid with 39 and cholic acid with 23 lie to the right of the line. Phenol, ethanol and propan-2-one lie far to the left, down to ten to the minus 13."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-soda-finds-acid", "source": "figs/O1/o1-02-soda-finds-acid.py", "function": "soda_finds_acid", "labels": ["fig:drw-soda"], "sha256": "9e0f1ba9c6164975aa733a925df08d2ac3be877c8d143fac584f3962ba1a02d0", "kind": "graph", "alt": "A scale of powers of ten for the constant K from ten to the minus 14 to 100, with a line at 1. Ethanoic acid with 39 and cholic acid with 23 lie to the right of the line. Phenol, ethanol and propan-2-one lie far to the left, down to ten to the minus 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

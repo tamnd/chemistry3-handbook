@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o1-10-hydrogen-on-a-metal from figs/O1/o1-10-hydrogen-on-a-metal.py, function metal; fig:alk-metal -->
-<metadata id="m3-figure">{"name": "o1-10-hydrogen-on-a-metal", "source": "figs/O1/o1-10-hydrogen-on-a-metal.py", "function": "metal", "labels": ["fig:alk-metal"], "sha256": "c756927d592f148b73659bde604621cae5be93f63d59b9047b52a0ef4a001c1c", "kind": "particles", "alt": "Three pictures over a row of metal atoms. First, a hydrogen molecule comes down to the metal, and ethene is above it. Second, two single hydrogen atoms sit on the metal, and ethene lies flat on it with its cloud. Third, ethane leaves the metal, and its two new hydrogen atoms are on the side of the metal."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-hydrogen-on-a-metal", "source": "figs/O1/o1-10-hydrogen-on-a-metal.py", "function": "metal", "labels": ["fig:alk-metal"], "sha256": "f1da8cd954fabe76cb79c7e2b17e089fb4a53749e5a30552345560fe60cda2f7", "kind": "particles", "alt": "Three pictures over a row of metal atoms. First, a hydrogen molecule comes down to the metal, and ethene is above it. Second, two single hydrogen atoms sit on the metal, and ethene lies flat on it with its cloud. Third, ethane leaves the metal, and its two new hydrogen atoms are on the side of the metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

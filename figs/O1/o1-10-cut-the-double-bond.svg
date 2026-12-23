@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="134.72pt" viewBox="0 0 386.72 134.72">
 <!-- figure o1-10-cut-the-double-bond from figs/O1/o1-10-cut-the-double-bond.py, function cut; fig:alk-cut -->
-<metadata id="m3-figure">{"name": "o1-10-cut-the-double-bond", "source": "figs/O1/o1-10-cut-the-double-bond.py", "function": "cut", "labels": ["fig:alk-cut"], "sha256": "7bf1a043b23120f12577cd9e31e8c5acdfaee6843a0ef4513017d8dcde29ca4f", "kind": "structure", "alt": "2-Methylbut-2-ene with a dashed line that cuts through its double bond, an arrow with the word ozone, and the two pieces: propan-2-one and ethanal, each with a double bond to oxygen where the cut was."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-cut-the-double-bond", "source": "figs/O1/o1-10-cut-the-double-bond.py", "function": "cut", "labels": ["fig:alk-cut"], "sha256": "aa92ef9ccab6166dc2726ee5a66104b064896f5fb4e174bc9d54df1e35828333", "kind": "structure", "alt": "2-Methylbut-2-ene with a dashed line that cuts through its double bond, an arrow with the word ozone, and the two pieces: propan-2-one and ethanal, each with a double bond to oxygen where the cut was."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

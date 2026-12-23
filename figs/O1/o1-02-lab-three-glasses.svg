@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o1-02-lab-three-glasses from figs/O1/o1-02-lab-three-glasses.py, function lab_glasses; fig:drw-lab-glasses -->
-<metadata id="m3-figure">{"name": "o1-02-lab-three-glasses", "source": "figs/O1/o1-02-lab-three-glasses.py", "function": "lab_glasses", "labels": ["fig:drw-lab-glasses"], "sha256": "324cc124c5d10fcaf6374ebd76da9f710011824b4cb7771abcaa14f56cab6f45", "kind": "apparatus", "alt": "Left, three small glasses with a little butter, olive oil and sunflower oil. Each has a lid and the words LAB, NOT FOOD. Right, one glass lies against a book on a tray, so that each glass leans at the same angle, and a clock shows 60 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-lab-three-glasses", "source": "figs/O1/o1-02-lab-three-glasses.py", "function": "lab_glasses", "labels": ["fig:drw-lab-glasses"], "sha256": "92c369618fcd2de93e1aa8633754beb8e12403cfe9e4df201d18f3f3138ebf49", "kind": "apparatus", "alt": "Left, three small glasses with a little butter, olive oil and sunflower oil. Each has a lid and the words LAB, NOT FOOD. Right, one glass lies against a book on a tray, so that each glass leans at the same angle, and a clock shows 60 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

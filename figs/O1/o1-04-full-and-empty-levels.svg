@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure o1-04-full-and-empty-levels from figs/O1/o1-04-full-and-empty-levels.py, function full_and_empty_levels; fig:psh-levels -->
-<metadata id="m3-figure">{"name": "o1-04-full-and-empty-levels", "source": "figs/O1/o1-04-full-and-empty-levels.py", "function": "full_and_empty_levels", "labels": ["fig:psh-levels"], "sha256": "8efecc15e3f127a5535f5b3bf59f4d4a61f5b5d784f40df7fec959d96b0c3e1c", "kind": "orbital", "alt": "Two diagrams with energy upward. In each a full level on the left with two electrons and an empty level on the right mix and give a lower and a higher level in the middle, and the two electrons go to the lower one. Left diagram: the two levels are close together and the pair comes down a long way. Right diagram: they are far apart and it comes down only a little."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-full-and-empty-levels", "source": "figs/O1/o1-04-full-and-empty-levels.py", "function": "full_and_empty_levels", "labels": ["fig:psh-levels"], "sha256": "dc2272e5ed4553932b2f4123662dbf740a1e3e55a8fc08d322cc40f04e16dd41", "kind": "orbital", "alt": "Two diagrams with energy upward. In each a full level on the left with two electrons and an empty level on the right mix and give a lower and a higher level in the middle, and the two electrons go to the lower one. Left diagram: the two levels are close together and the pair comes down a long way. Right diagram: they are far apart and it comes down only a little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -66,7 +66,7 @@ What if there is no good partner in the flask? Take an acid whose ion hardly eve
 2-Methylpropan-2-ol loses water. First a proton comes to the oxygen atom, then water leaves, and at last a proton goes from the neighbour carbon atom. The acid comes back at the end.
 :::
 
-You have seen these states before. They are the states of Chapter 10, in the opposite order. There, water joined an alkene, and here it leaves an alcohol. Each step can go both ways, so much water pushes towards the alcohol, and heat and little water push towards the alkene. For a tertiary alcohol 25 to 80 °C are enough. A secondary one needs 100 to 140 °C, and a primary one 170 to 180 °C [@libretextsalcohols2026]. And because there is a cation on the way, the skeleton can change, as in Chapter 10.
+You have seen these states before. They are the states of Chapter 10, in the opposite order. There, water joined an alkene, and here it leaves an alcohol. Each step can go both ways, so much water pushes towards the alcohol, and heat and little water push towards the alkene. A tertiary alcohol loses its water with the least heat, a secondary one needs more, and a primary one needs the most [@libretextsalcohols2026]. And because there is a cation on the way, the skeleton can change, as in Chapter 10.
 
 ## What happens to the hand? {#sec:oxy-hand}
 

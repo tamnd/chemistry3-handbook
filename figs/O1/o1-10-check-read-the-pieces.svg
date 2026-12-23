@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-10-check-read-the-pieces from figs/O1/o1-10-check-read-the-pieces.py, function check; fig:alk-check-pieces -->
-<metadata id="m3-figure">{"name": "o1-10-check-read-the-pieces", "source": "figs/O1/o1-10-check-read-the-pieces.py", "function": "check", "labels": ["fig:alk-check-pieces"], "sha256": "d19aa0cfb669f660f847c23c0f46af7ab0f063730874a8efb87b75cde15be2f0", "kind": "drawing", "alt": "Three lines, each with an empty box, an arrow with the word ozone, and the pieces. First: propan-2-one and methanal. Second: ethanal and ethanal. Third: one single piece, a chain of six carbon atoms with a double bond to oxygen at each end."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-check-read-the-pieces", "source": "figs/O1/o1-10-check-read-the-pieces.py", "function": "check", "labels": ["fig:alk-check-pieces"], "sha256": "a7e994d3959c3e13dbd9c43b07b27b7ae98fa1aeb532f5589b3317b8fb683780", "kind": "drawing", "alt": "Three lines, each with an empty box, an arrow with the word ozone, and the pieces. First: propan-2-one and methanal. Second: ethanal and ethanal. Third: one single piece, a chain of six carbon atoms with a double bond to oxygen at each end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

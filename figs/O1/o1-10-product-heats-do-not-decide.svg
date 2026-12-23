@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o1-10-product-heats-do-not-decide from figs/O1/o1-10-product-heats-do-not-decide.py, function shares; fig:alk-product-heats -->
-<metadata id="m3-figure">{"name": "o1-10-product-heats-do-not-decide", "source": "figs/O1/o1-10-product-heats-do-not-decide.py", "function": "shares", "labels": ["fig:alk-product-heats"], "sha256": "a495689c7584fd0938bdfc28612ffae1ddfec71f62b31c0a220a0b093dd16fdd", "kind": "graph", "alt": "Three bars of the same length, each split between 2-bromopropane and 1-bromopropane. The heats at 25 degrees Celsius would give 14 to 1. The hot tubes had 54.7 and 45.3 per cent. The cold tube had only 2-bromopropane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-product-heats-do-not-decide", "source": "figs/O1/o1-10-product-heats-do-not-decide.py", "function": "shares", "labels": ["fig:alk-product-heats"], "sha256": "2b3bb2ed9a9344ef4156071fe6a48747604ad0b18292676c6a3cbf06a091c3bb", "kind": "graph", "alt": "Three bars of the same length, each split between 2-bromopropane and 1-bromopropane. The heats at 25 degrees Celsius would give 14 to 1. The hot tubes had 54.7 and 45.3 per cent. The cold tube had only 2-bromopropane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

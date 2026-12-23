@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.02pt" height="133.47pt" viewBox="0 0 360.02 133.47">
 <!-- figure o1-08-check-what-if-front from figs/O1/o1-08-check-what-if-front.py, function check_front; fig:sub-check-front -->
-<metadata id="m3-figure">{"name": "o1-08-check-what-if-front", "source": "figs/O1/o1-08-check-what-if-front.py", "function": "check_front", "labels": ["fig:sub-check-front"], "sha256": "174d471bfeaa5fe2104a3e7cbf8e5b7c1fa359ab84160f117d42bc2c95e035d9", "kind": "graph", "alt": "A graph of the part of the rotation that is left against the acts for each molecule. Curve A falls from 1 to 0.30 at 1.2 acts. Curve B stays at 1. Curve C falls faster than A, to 0.09."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-check-what-if-front", "source": "figs/O1/o1-08-check-what-if-front.py", "function": "check_front", "labels": ["fig:sub-check-front"], "sha256": "ace12c39cf80892854bf186064d1ed1607ba7a89edbbafb0a6f9dccfbe32c943", "kind": "graph", "alt": "A graph of the part of the rotation that is left against the acts for each molecule. Curve A falls from 1 to 0.30 at 1.2 acts. Curve B stays at 1. Curve C falls faster than A, to 0.09."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

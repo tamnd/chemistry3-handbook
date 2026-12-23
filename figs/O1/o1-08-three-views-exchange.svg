@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure o1-08-three-views-exchange from figs/O1/o1-08-three-views-exchange.py, function three_views; fig:sub-three-views -->
-<metadata id="m3-figure">{"name": "o1-08-three-views-exchange", "source": "figs/O1/o1-08-three-views-exchange.py", "function": "three_views", "labels": ["fig:sub-three-views"], "sha256": "e7bb11924d00a843ca439578cc0a2613fe5ff8babd5ef8bae12b4f31532ca22c", "kind": "three-views", "alt": "Three views of the exchange. What you see: a clear liquid in a tube. What the particles do: three chains of eight carbon atoms with a ball of iodine on the second one, and three separate iodide ions. One ion is dark and moves to a molecule from below, and the brown iodine of this molecule is about to go up. What the symbols say: R-I and a marked iodide ion give R with the marked iodine and an iodide ion."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-three-views-exchange", "source": "figs/O1/o1-08-three-views-exchange.py", "function": "three_views", "labels": ["fig:sub-three-views"], "sha256": "e97bcbaf21d0135722996aefb1d96771215466e98a13c804cdc1f6945b98fc22", "kind": "three-views", "alt": "Three views of the exchange. What you see: a clear liquid in a tube. What the particles do: three chains of eight carbon atoms with a ball of iodine on the second one, and three separate iodide ions. One ion is dark and moves to a molecule from below, and the brown iodine of this molecule is about to go up. What the symbols say: R-I and a marked iodide ion give R with the marked iodine and an iodide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
