@@ -50,10 +50,10 @@ $$ \pi \times \qty{7.0e-5}{m} \times \qty{0.20}{m} = \qty{4.4e-5}{m^2}. $$
 All the hairs together have $10^5$ times as much, $\qty{4.4}{m^2}$. That is the top of a table for twelve.
 
 Then the molecules. A relative with a tail of 18 carbon atoms takes 0.44 nm² on the surface of water [@lu1993]. We take 0.50 nm², because a hair is rougher than water. One square metre has $10^{18}$ square nanometres, so
-$$ \frac{4.4\times10^{18}\ \text{nm}^2}{\qty{0.50}{nm^2}} = 8.8\times10^{18} \text{ molecules}. $$
+$$ \frac{\qty{4.4e18}{nm^2}}{\qty{0.50}{nm^2}} = \qty{8.8e18}{} \text{ molecules}. $$
 
 Then the mass. One mole of behentrimonium chloride weighs 404.2 g, and the Avogadro constant tells how many molecules this is. So
-$$ \frac{8.8\times10^{18}}{\const{N_A}} \times \qty{404.2}{g/mol} = \qty{0.0059}{g}, $$
+$$ \frac{\qty{8.8e18}{}}{\const{N_A}} \times \qty{404.2}{g/mol} = \qty{0.0059}{g}, $$
 about 6 milligrams.
 :::
 

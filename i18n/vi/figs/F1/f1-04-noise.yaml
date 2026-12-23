@@ -1,0 +1,6 @@
+"(a) 0.5 min apart": "(a) cách nhau 0,5 min"
+"(b) 3 min apart": "(b) cách nhau 3 min"
+"(c) 16 min apart": "(c) cách nhau 16 min"
+"slope from two readings (1/min)": "độ dốc từ hai số đo (1/min)"
+"true slope": "độ dốc thật"
+"Three graphs of the slope of the same simulated readings against the time, each with the true slope as a line. With readings 0.5 minutes apart the points scatter wildly around the line, and some are above zero. With 3 minutes they lie close to it. With 16 minutes they are smooth, but they lie below the line everywhere.": "Ba đồ thị độ dốc theo thời gian, lấy từ cùng những số đo mô phỏng, kèm một đường cho độ dốc thật. Với hai số đo cách nhau 0,5 phút, các điểm tản mát rất rộng quanh đường ấy, và vài điểm nằm trên số không. Với 3 phút, chúng nằm sát đường. Với 16 phút, chúng thành hàng mượt mà, nhưng ở đâu cũng nằm dưới đường."

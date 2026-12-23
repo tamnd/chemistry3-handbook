@@ -1,0 +1,6 @@
+"10 ps": "10 ps"
+"100 ps": "100 ps"
+"1 ns": "1 ns"
+"10 ns": "10 ns"
+"time of one reading": "thời gian của một lần đo"
+"Four groups of 40 simulated readings of the pressure of one box. Read for 10 picoseconds, the readings jump between 0 and more than 2 bar. For 100 picoseconds and 1 nanosecond they jump less. For 10 nanoseconds they lie on a line at 1 bar.": "Bốn nhóm, mỗi nhóm 40 lần đo mô phỏng áp suất của cùng một chiếc hộp. Đo trong 10 picôgiây, các giá trị nhảy từ 0 đến hơn 2 bar. Đo trong 100 picôgiây và 1 nanôgiây, chúng nhảy ít hơn. Đo trong 10 nanôgiây, chúng nằm trên một đường thẳng ở 1 bar."
