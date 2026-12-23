@@ -29,7 +29,7 @@ Where the three columns are equal, or nearly equal, we have only one or two numb
 1. **An invented day.** Somebody has a filter coffee at 7:30, an espresso from a shop at 10:00, a black tea at 15:00, and 25 g of plain chocolate at 20:00. Write the low, the middle and the high content of each into the first table. Add up each column.
 2. **What is left.** Take the middle column and a half-life of 5 h. Work out what is left of each serving at 23:00, and add up.
 3. **Draw it.** Take squared paper, with the hours from 6 to 24 along the bottom and milligrams up the side. Each serving is a jump up. Between two jumps the curve falls, and in 5 hours it falls to the half. Four or five points for each piece are enough.
-4. **Your week.** Copy the page of @fig:tea-lab-page. Write down each serving for seven days, with the hour and the size. Measure your own mug once, with water and a measuring jug, because nobody's mug holds 200 mL. When it holds one and a half times as much, take one and a half times the milligrams.
+4. **Your week.** Copy the page of @fig:tea-lab-page. Write down each serving for seven days, with the hour and the size. Measure your own mug once, with cold tap water and a clean measuring jug from the kitchen, and not with one from a lab, because nobody's mug holds 200 mL. When it holds one and a half times as much, take one and a half times the milligrams.
 5. **Your range.** For each day write the low and the high sum, and not one number. In the last two columns write how long it took until you slept, and how the night was.
 
 ::: figure fig:tea-lab-page {fig=e1-05-lab-caffeine-page width=1}

@@ -25,7 +25,7 @@ If your tap water is soft, take a bottle of hard water for glasses 2 and 3. Its 
 - **Wear:** no safety glasses are needed for tea and water. Whoever holds the lemon keeps the fingers away from the eyes, and washes the hands after it.
 - **Not for food.** Nobody drinks or tastes anything in this lab. Tea from a lab table is no drink, whatever is in it. Write "lab, do not drink" on each glass before it is filled.
 - **Throw away:** pour the tea into the sink and let water run after it. The bags and the lemon go into the bin. Rinse the glasses, write "lab" on them, and keep them with the lab things and not in the kitchen. Wipe the table dry, and then everybody washes their hands.
-- **In an eye:** if lemon gets into an eye, do not rub. Rinse with running water. If it still hurts after that, get help from a doctor or the poison centre.
+- **In an eye:** if lemon gets into an eye, rinse at once with a lot of running water, and take out contact lenses. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
@@ -83,4 +83,4 @@ These are the causes that we expect. No reader has sent a result yet.
 Each of these is the lab again, so the whole safety box holds from its first line to its last. The adult, the notes on the glasses and the bin at the end are part of it, and small children and animals stay out of the room.
 
 - Take green tea in place of black tea, three bags again, and change nothing else. Which of the three glasses shows the largest difference to the black tea?
-- Mix the two waters half and half in one glass, and put it between the two others. Is the colour in the middle too?
+- Leave out the lemon, and use glass 3 for the two waters mixed half and half. There are still three glasses and three bags. Is its colour in the middle too?

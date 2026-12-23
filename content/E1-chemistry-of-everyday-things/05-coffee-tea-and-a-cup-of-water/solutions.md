@@ -96,7 +96,7 @@ After about 3.1 half-lives, at about half past seven in the next morning.
 :::
 
 ::: solution exr:tea-below-thirty
-Halve until you are below 30: 255, 127.5, 63.8, 31.9, 15.9. After three half-lives it is a little too much, so the answer is a little more than three. With a calculator, $255/30 = 8.5$ and $2^{3.09} = 8.5$. So 3.09 half-lives of 5 h are 15.4 h, and from four in the afternoon this goes to 7:26. A real day has its cups spread out, so less is left at that hour.
+Halve until you are below 30: 255, 127.5, 63.8, 31.9, 15.9. After three half-lives it is a little too much, so the answer is a little more than three. With a calculator, $255/30 = 8.5$ and $2^{3.09} = 8.5$. So 3.09 half-lives of 5 h are 15.4 h, and from four in the afternoon this goes to 7:26. A real day has its cups spread out, so less is left at that hour. And 255 mg at one time is only a sum on paper: it is more than the 200 mg at one time that EFSA names for healthy adults.
 :::
 
 ::: answer exr:tea-party
@@ -200,7 +200,7 @@ Same packet, same mass, same time, same warmth, same cups. The taster does not k
 ::: solution exr:tea-fair-test
 Everything but the water is the same: the packet, the mass of the leaves, the time, the warmth and the shape of the cups. The eye must be kept out of it too, because hard water makes the tea darker. So the taster closes the eyes, or the cups have lids. One person pours and writes the order down. This person throws a coin for each round and leaves the room, because a face can give the answer away.
 
-A person who tastes nothing guesses right in one of two rounds. Two rounds right by luck happen in 1 of 4 cases, five right of five in $(1/2)^5 = 1/32$, about 3 percent. So five of five would be a good reason to believe it, and three of five would be none. Decide on the number of rounds before you begin, and not when you like the result.
+A person who tastes nothing guesses right in one of two rounds. Two rounds right by luck happen in 1 of 4 cases, five right of five in $(1/2)^5 = 1/32$, about 3 percent. So five of five would be a good reason to believe it, and three of five would be none. A sip is enough for each round. Children do not take part, because black tea late in the day keeps them awake. Decide on the number of rounds before you begin, and not when you like the result.
 :::
 
 ::: hint exr:tea-packet-surface

@@ -1,7 +1,7 @@
 # Citation
 
 - European Food Safety Authority, "Caffeine", <https://www.efsa.europa.eu/en/topics/topic/caffeine>, read on 2026-12-23. The page explains the scientific opinion of May 2015. The book reference is `efsacaffeine2015` in `refs/efsacaffeine2015.yaml`.
-- Regina Ewa Wierzejska and Iwona Gielecińska, "Evaluation of the Caffeine Content in Servings of Popular Coffees in Terms of Its Safe Intake—Can We Drink 3–5 Cups of Coffee per Day, as Experts Advise?", Nutrients 16 (2024), 2385, <https://doi.org/10.3390/nu16152385>, Tables 1, 2 and 3. The book reference is `wierzejska2024`.
+- Regina Ewa Wierzejska and Iwona Gielecińska, "Evaluation of the Caffeine Content in Servings of Popular Coffees in Terms of Its Safe Intake: Can We Drink 3-5 Cups of Coffee per Day, as Experts Advise?", Nutrients 16 (2024), 2385, <https://doi.org/10.3390/nu16152385>, Tables 1, 2 and 3. The book reference is `wierzejska2024`.
 
 ## Files
 

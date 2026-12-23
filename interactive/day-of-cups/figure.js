@@ -10,10 +10,10 @@ chbFigure("day-of-cups", (function () {
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
-      var n = cups(v), night = left(n, 23, v.half), i, last = -1, share = 0;
+      var n = cups(v), night = left(n, 23, v.half), total = CUP * (v.a + v.b + v.c + v.d), i, last = -1, share = 0;
       for (i = 0; i < 4; i++) if (n[i]) last = i;
       if (last >= 0) share = Math.round((100 * one(n[last], HOURS[last], 23, v.half)) / night);
-      return { night: night, total: CUP * (v.a + v.b + v.c + v.d), share: share, say: last < 0 ? "none" : share >= 50 ? "last" : "early" };
+      return { night: night, total: total, share: share, say: last < 0 ? "none" : total > 400 ? "much" : share >= 50 ? "last" : "early" };
     },
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", n = cups(v), top = 100, i, j, k, h, x, y, d = "";

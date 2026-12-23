@@ -43,6 +43,9 @@ readout:
     unit: "mg"
     digits: 0
 say:
+  much:
+    en: "The cups of this day hold {total} mg. This is more than the 400 mg a day up to which the food authority of the EU saw no safety concern for healthy adults who are not pregnant."
+    vi: "Các cốc của ngày này có {total} mg. Đó là nhiều hơn mức 400 mg một ngày mà cơ quan an toàn thực phẩm của EU không thấy lo ngại cho người lớn khỏe mạnh không mang thai."
   none:
     en: "A day without coffee. Put a cup on it."
     vi: "Một ngày không cà phê. Hãy đặt một cốc vào."
@@ -61,5 +64,7 @@ checks:
     out: {night: 64.94101042064675, total: 270, share: 53, say: last}
   - in: {a: 1, b: 0, c: 0, d: 0, half: 15}
     out: {night: 45, total: 90, share: 100, say: last}
+  - in: {a: 2, b: 2, c: 2, d: 2, half: 5}
+    out: {night: 248.63773281085397, total: 720, share: 48, say: much}
   - in: {a: 0, b: 0, c: 0, d: 0, half: 5}
     out: {night: 0, total: 0, say: none}
