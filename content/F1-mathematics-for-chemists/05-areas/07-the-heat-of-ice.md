@@ -54,7 +54,7 @@ With the last strip of 118.3 J the heat up to the melting point is 5369 J.
 
 **The limit.** Two percent of 5369 J is 107 J. The five wide strips miss by 19 J. So six lines of the table are good enough for this question. Nothing is won by more strips when the heights themselves are not better known. This holds for most areas in a laboratory: first ask what the readings are worth, then choose the rule.
 
-**The entropy.** The second curve gives 35.88 J/K with five strips and 36.75 J/K with 25, and the better value is 36.78 J/K. Now the wide strips miss by 2.5 percent, eight times more than before, with the same six lines of the same table. @fig:are-lab-over-t shows the reason. This curve climbs steeply to a top near 70 K, and one straight line has to do for the whole climb.
+**The entropy.** The second curve gives 35.88 J/K with five strips and 36.75 J/K with 25, and the better value is 36.78 J/K. Now the wide strips miss by 2.5 percent, about seven times as much as before, with the same six lines of the same table. @fig:are-lab-over-t shows the reason. This curve climbs steeply to a top near 70 K, and one straight line has to do for the whole climb.
 
 ::: figure fig:are-lab-over-t {fig=f1-05-ice-over-t width=0.85}
 The heat capacity divided by the temperature. The area is the entropy that the ice gains. The slanted top of the first wide strip cuts off the brown piece. The dashed corner below 20 K is not in the table.
@@ -66,7 +66,7 @@ So the question "how many strips?" has no answer for a table. It has an answer f
 What each of the five wide strips misses against the 25 narrow ones, in percent of the whole area. In the last three strips the bars are close to zero. Some lie below zero, and there the wide strip gives a little too much. For the heat it is little everywhere. For the entropy nearly everything is lost in the first strip.
 :::
 
-**The corner.** With $C_p = a\,T^3$ the height is $C_p/T = a\,T^2$, and the area up to $T$ is $a\,T^3/3 = C_p/3$. At 20 K this is 0.67 J/K. All together you have 36.75 + 0.44 + 0.67 = 37.85 J/K, or 37.89 with the better value for the strips.
+**The corner.** With $C_p = a\,T^3$ the height is $C_p/T = a\,T^2$, and the area up to $T$ is $a\,T^3/3 = C_p/3$. At 20 K this is 0.67 J/K. All together you have 36.75 + 0.44 + 0.67 = 37.86 J/K, or 37.89 with the better value for the strips.
 
 Volume P2 does this sum too, and it prints 37.95 J/K (@lab:why-ice-entropy). Who is right? P2 begins at 0 K and has one more line, at 10 K. The formula itself gives 37.95. We lost 0.05 in the corner, because ice at 20 K is already too warm for the law $T^3$. The other 0.05 is what 25 slanted tops miss under a curve with a steep start. This is a tenth of a unit in 38, and here you can say where it went.
 

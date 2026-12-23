@@ -1,0 +1,3 @@
+- Fixed: F1, a reading of the whole volume as one book. The slope of ln $D$ in Chapter 1 names the natural logarithm, and the signs ΔT, $E_a$ and $A$ are explained where they stand first. Four worked numbers in the solutions of Chapters 1, 5 and 9 agree with their own lines again, and so do two numbers of the ice lab.
+- Fixed: F1 Chapter 4 sends the reader to the right school volumes of Math 3.0 for the slope and the logarithm, and Chapter 11 to volume P6 for the law of Boltzmann.
+- Added: F1 Chapter 10 has the two sentences that Chapter 9 promised, on the slope of the slope of a steady swing.
