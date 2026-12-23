@@ -14,7 +14,7 @@ The authors printed their numbers with the doubts beside them. That is why a boo
 
 ## Where it is used today
 
-The pattern of one in and one out is everywhere in the making of medicines and materials, for it puts a new group at a chosen place and turns the hand in a way that can be foretold. In living cells enzymes hand on methyl groups with it (@exr:sub-methyl-in-the-cell).
+The pattern of one in and one out is everywhere in the making of medicines and materials. It puts a new group at a chosen place and turns the hand in a way that can be foretold. In living cells enzymes hand on methyl groups with it (@exr:sub-methyl-in-the-cell).
 
 The way of asking has lasted as well. A chemist who has a new reaction still changes one amount at a time, looks at the hand of the product and looks for a changed skeleton. The instruments are other ones now. The questions are those of @fig:sub-evidence.
 

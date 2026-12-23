@@ -51,7 +51,7 @@ title: Solutions
 5. Take a good nucleophile that is not a strong base, and much of it, for the stream with the partner grows with its amount. Take a solvent that dissolves the salt but has no O-H group and little water. Then the first step of SN1 gets little help.
 :::
 
-## Problems
+## First steps
 
 ::: answer exr:sub-eight-reactions
 Nucleophiles: $\ce{CN-}$, $\ce{CH3S-}$, $\ce{H2O}$, $\ce{(CH3)3N}$, $\ce{OH-}$, $\ce{Br-}$, $\ce{CH3COO-}$, $\ce{I-}$. Leaving groups: $\ce{I-}$, $\ce{Br-}$, $\ce{Cl-}$, $\ce{Br-}$, $\ce{(CH3)2S}$, $\ce{H2O}$, $\ce{Cl-}$, $\ce{Br-}$. The nucleophile has no charge in 3 and 4. The leaving group has none in 5 and 6. In line 3 water is nucleophile and base.
@@ -69,20 +69,20 @@ In lines 5 and 6 the leaving atom had a plus sign in the molecule. It gets the p
 @fig:sub-answer-six has the products. B gives (R)-2-methylbutanenitrile, C gives (S)-octan-2-ol, D gives the *trans* form, and E gives both hands of 3-methylhexan-3-ol, with a little more of the (R) form. A and F have no hand.
 :::
 
-::: figure fig:sub-answer-six {fig=o1-08-answer-six-exchanges width=1}
-The products for @exr:sub-six-exchanges.
-:::
-
 ::: solution exr:sub-six-exchanges
 In A and F the carbon atom has two or three equal hydrogen atoms, so you cannot see the turn, though it happens.
 
-In B, C and D the new bond stands on the side away from the old one. Draw the new group where the old one was, and change the wedge into a hatched bond, or the other way round. In B the order of the groups by the rules of Chapter 6 is CN, then $\ce{CH2CH3}$, then $\ce{CH3}$, then H. It is the same order as with bromine, so a turned centre also gets the other letter. In C the same holds.
+In B, C and D the new bond stands on the side away from the old one. Draw the new group where the old one was, and change the wedge into a hatched bond, or the other way round. (@fig:sub-answer-six has the wedge of B at the methyl group and not at CN. It says the same thing.) In B the order of the groups by the rules of Chapter 6 is CN, then $\ce{CH2CH3}$, then $\ce{CH3}$, then H. It is the same order as with bromine, so a turned centre also gets the other letter. In C the same holds.
 
 In D nothing has a hand, for the ring has a mirror plane. But the two groups were on the same side of the ring, and now they are on opposite sides.
 
 E goes through a flat cation, and water comes to both sides. The bromide ion covers its side for a moment, so the turned hand, (R), is a little ahead.
 
 The boxes for B: four molecules of the (S) form at the start and four of the (R) form at the end. The light turns one way at the start. The two substances are different ones, so the angle at the end is not the first one with another sign. In between, the angle goes smoothly from the one value to the other.
+
+::: figure fig:sub-answer-six {fig=o1-08-answer-six-exchanges width=1}
+The products for @exr:sub-six-exchanges.
+:::
 :::
 
 ::: answer exr:sub-constant-to-time
@@ -107,12 +107,10 @@ The SN2 rate is $k_2 c_\mathrm{RX} c_\mathrm{Nu}$. More solvent halves both amou
 The SN1 rate is $k c_\mathrm{RX}$. More solvent halves it for each litre, and in the whole flask nothing changes. Each molecule has the same chance to open as before, and it does not care how far away the others are. This holds if you add more of the same solvent.
 :::
 
+## Two ideas at once
+
 ::: answer exr:sub-judge-three
 1. B. 2. A shows a hand that stays, which means attack from the front. The clocks of 1935 are against it. C has only one arrow, so its carbon atom gets a fifth bond. 3. (S).
-:::
-
-::: figure fig:sub-answer-three {fig=o1-08-answer-three-exchanges width=1}
-The right drawing for @exr:sub-judge-three. The three groups that stay have folded over.
 :::
 
 ::: solution exr:sub-judge-three
@@ -123,6 +121,10 @@ The right drawing for @exr:sub-judge-three. The three groups that stay have fold
 *C.* The arrow from the oxygen atom to the carbon atom is good. The arrow from the C-Br bond to bromine is missing. If you do what is drawn, carbon has 10 electrons in its outer shell. Carbon has room for 8.
 
 The order of the groups is OH, then $\ce{CH2CH3}$, then $\ce{CH3}$, then H. Look from the side away from H, and go from OH to $\ce{CH2CH3}$ to $\ce{CH3}$. You go against the clock, so the product is (S). Bromine had the same rank as OH has now, so the change of the letter shows the turn.
+
+::: figure fig:sub-answer-three {fig=o1-08-answer-three-exchanges width=1}
+The right drawing for @exr:sub-judge-three. The three groups that stay have folded over.
+:::
 :::
 
 ::: answer exr:sub-order-five
@@ -176,7 +178,7 @@ In the first flask the product is an iodide, and iodide ions are still there. Th
 
 ::: solution exr:sub-ninety-six
 1. Let $s$ be what a pure SN2 way keeps. Then $0.88\,s + 0.12 \times 66\,\% = 93\,\%$. So $0.88\,s = 85.1\,\%$, and $s = 96.7\,\%$. The paper worked with more digits and prints 96.
-2. The measured angle belongs to a bromide that was not pure. To say what a pure one would give, you multiply with the value for the pure one. If this value is larger by $35.1/33.8 = 1.038$, the alcohol gets $9.50 \times 1.038 = 9.87$. So the missing 4 % can lie in a number that nobody measured. They do not have to be molecules that did not turn.
+2. The measured angle belongs to a bromide that was not pure. To say what a pure one would give, you multiply with the value for the pure one. If this value is larger by $35.1/33.8 = 1.0385$, the alcohol gets $9.50 \times 1.0385 = 9.87$. So the missing 4 % can lie in a number that nobody measured. They do not have to be molecules that did not turn.
 3. Yes. In that flask there was no SN1 stream, and the ether had all of its hand. So here each act from behind turned its molecule.
 
 The lesson goes farther than this paper. When a result is 96 and the theory says 100, look first for the weakest number in the sum.
@@ -262,7 +264,7 @@ In the small step of the derivation, a part $q$ of the molecules has an act. How
 :::
 
 ::: hint exr:sub-how-often
-A rate constant times an amount is a number of events for each molecule in one second. For part 4 use $\mathrm{e}^{-E_\mathrm{a}/\const{R}T}$ as the part of the meetings with enough energy.
+A rate constant times an amount tells how many events each molecule has in one second. For part 4 use $\mathrm{e}^{-E_\mathrm{a}/\const{R}T}$ as the part of the meetings with enough energy.
 :::
 
 ::: answer exr:sub-how-often

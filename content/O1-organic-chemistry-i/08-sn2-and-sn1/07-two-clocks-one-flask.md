@@ -2,7 +2,7 @@
 title: Two Clocks, One Flask
 ---
 
-**A lab on paper.** You need graph paper, a calculator with the key ln, twenty coins, twenty small slips of paper and an evening. No person has tested this page yet. We computed the numbers under "Compare" with a program. The numbers of the two clocks are from the paper of 1935 [@hughes1935]. Nobody repeats that work here, and nobody should at home.
+**A lab on paper.** You need graph paper, a calculator with ln, twenty coins, twenty small slips of paper and an evening. No person has tested this page yet. We computed the numbers under "Compare" with a program. The numbers of the two clocks are from the paper of 1935 [@hughes1935]. Nobody repeats that work here, and nobody should at home.
 
 ## The question
 
@@ -38,6 +38,8 @@ In @sec:sub-two-clocks you read what the two clocks say. Now close those pages a
 ## Compare
 
 Do your own work first.
+
+@fig:sub-lab-run-eight has the line that step 3 asks for.
 
 - **The first clock.** The mean is 3.00. The run with 2.43 is the odd one. The authors kept it, and so should you, for you know no reason against it. It makes the error large, and an honest error is worth more than a pretty mean.
 - **Acts for each second.** The constant is $3.00 \times 10^{-5}/(0.1377 \times 0.160) = 1.36 \times 10^{-3}$ L/(mol s). With 0.182 mol/L of iodide a molecule has $2.48 \times 10^{-4}$ acts in each second, so one act in a little more than an hour.

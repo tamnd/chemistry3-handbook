@@ -4,7 +4,7 @@ title: A Race in Two Racks
 
 **For a school or university laboratory only.** This experiment uses four bromides that harm the body, two solvents that burn easily, and a silver salt that burns the skin. A trained person prepares it and does it in a hood. This page tells what the experiment shows and how to think about its result. It has no amounts, no times and no steps, and nobody can work from it. The working instructions, the safety plan and the plan for accidents come from the laboratory. No person has tested this page yet.
 
-::: lab lab:sub-race (A race in two racks) {kind=supervised level=upper}
+::: lab lab:sub-race (A race in two racks) {kind=supervised data=rates-1946 level=upper}
 
 **What it shows.** Four bromides have the same formula, $\ce{C4H9Br}$: 1-bromobutane, 1-bromo-2-methylpropane, 2-bromobutane and 2-bromo-2-methylpropane. Chapter 1 has their models. All four are raced two times, against two different partners. In both racks a clear liquid turns cloudy when a bromide has reacted. The class watches the order.
 

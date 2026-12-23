@@ -116,7 +116,7 @@ In 1937 the London group let 2-bromooctane of one hand react in ethanol with 40 
 ::: exercise exr:sub-methyl-in-the-cell {level=2 kind=context}
 Bacteria mark their DNA with methyl groups. The methyl group comes from a molecule with the long name S-adenosylmethionine, which has a sulfur atom with three bonds to carbon and a plus sign. An enzyme brings a nitrogen atom of the DNA to this methyl group, and the methyl group goes over [@libretexts2026t].
 
-1. Write the step with $\ce{R2S+-CH3}$ and $\ce{R'NH2}$. Which atom is the nucleophile, which is the electrophile, and what leaves?
+1. Write the step with $\ce{R2S^+-CH3}$ and $\ce{R'NH2}$. Which atom is the nucleophile, which is the electrophile, and what leaves?
 2. Why is the leaving group a good one? Compare it with $\ce{R2S}$ as a base.
 3. Two other carbon atoms are bound to the same sulfur atom. Why does the nitrogen atom not take one of them?
 4. No chemist can see a hand at an ordinary methyl group. What would you have to change in it before you could ask whether the enzyme turns it inside out?

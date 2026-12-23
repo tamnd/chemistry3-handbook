@@ -48,11 +48,11 @@ Do your own work first. @fig:sub-lab-three-lines has the graphs.
 The three sets, and the corner of set C drawn again. The points of A and B are measured, and those of C are simulated.
 :::
 
-- **Set A** rises, and a line through zero fits all three points within 4 %. So nearly everything goes with the iodide.
-- **Set B** is level. The rate does not need the hydroxide.
-- **Set C** rises and starts high. Both streams are there.
+- **Set A.** It rises, and a line through zero fits all three points within 4 %. So nearly everything goes with the iodide.
+- **Set B.** It is level. The rate does not need the hydroxide.
+- **Set C.** It rises and starts high. Both streams are there.
 - **The two graphs of C.** On the first graph the start looks like zero. On the second one the ruler meets the axis at 0.25. The points with much base fix the slope, for there a small fault of a point hardly turns the ruler. The points with little base fix the start.
-- **The constants of C.** The best line starts at 0.247 and has the slope 4.62. So $k = 0.25 \times 10^{-5}$ 1/s and $k_2 = 4.6 \times 10^{-5}$ L/(mol s). The program had put in 0.237 and 4.75. A start between 0.23 and 0.26 and a slope between 4.5 and 4.9 are good.
+- **The constants of C.** Each point is off by about 3 % of its own value, so the small values are known more closely. The program gave them more weight for this reason. Its best line starts at 0.247 and has the slope 4.62. So $k = 0.25 \times 10^{-5}$ 1/s and $k_2 = 4.6 \times 10^{-5}$ L/(mol s). The program had put in 0.237 and 4.75. A start between 0.23 and 0.26 and a slope between 4.5 and 4.9 are good.
 - **The shares.** From the best line they are 16, 48, 65, 90 and 95 %. The numbers that the program had put in give 17, 50, 67, 91 and 95 %. The streams are equal at $0.247/4.62 = \qty{0.053}{mol/L}$, and the true place is 0.050.
 - **The start of set A.** A ruler that may start anywhere meets the axis near 0.4, and not at zero. But three points, two of them close together, cannot fix it. And from @ex:sub-iodide-counts you know that this rate grows a little slower than the amount of iodide. This bends the line and lifts its false start. So the set says "mostly with the iodide" and does not say "only".
 
