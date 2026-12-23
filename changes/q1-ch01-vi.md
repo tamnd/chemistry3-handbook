@@ -1,3 +1,4 @@
 - Added: Q1 Chapter 1, "Why Atoms Do Not Collapse", in Vietnamese, with its 40 figures.
 - Fixed: Q1 Chapter 1, the ionisation energy of argon with one electron left has seven digits and not eight.
 - Changed: Q1 Chapter 1, displayed equations write their numbers with `\qty`. The values are the same.
+- Fixed: Q1 Chapter 3, the lab with dice names the dice in its list of materials, and the dice are counted before and after.
