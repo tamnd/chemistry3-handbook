@@ -20,7 +20,7 @@ Now open the two answers that you wrote down in "Predict".
 How long until half is gone, in water of pH 7 at 25 °C, after the tables of [@mabey1978]. Each large step on the line is a factor of ten. The amides were measured hot, at 75 °C, and their numbers were carried down to 25 °C by calculation.
 :::
 
-Ethyl acetate: two years. Acetamide: almost four thousand years. The two molecules differ in one atom and its hydrogen atoms, and this makes a factor of two thousand. If you wrote "days" and "years", you are in good company. The amide is far beyond what a person can wait for.
+Ethyl acetate: two years. Acetamide: almost four thousand years. The two molecules differ only in the neighbour of the C=O: oxygen with an ethyl group in one, nitrogen with two hydrogen atoms in the other. This makes a factor of two thousand. If you wrote "days" and "years", you are in good company. The amide is far beyond what a person can wait for.
 
 Nobody has waited that long. How does one measure four thousand years? One measures at a higher temperature, where all goes faster, and one does so at several temperatures. Then one extends the line of Arrhenius down to 25 °C (@sec:fas-arrhenius-line). So the number for the amides is an extrapolation. Do not trust its second digit.
 
@@ -52,7 +52,7 @@ A year has \qty{3.16e7}{s}. So this is 2.0 years.
 *What it means.* While half of the ester goes, the amide loses one bond in about 2,900. Two years pass and you would hardly find the loss.
 :::
 
-One atom made a factor of 2,000. Can we also do something on the other side of the C=O?
+One neighbour made a factor of 2,000. Can we also do something on the other side of the C=O?
 
 ::: example ex:acy-chlorine-helps (A pull from the other side)
 *Methyl chloroacetate has one chlorine atom on the carbon atom beside the C=O. Methyl dichloroacetate has two. Their constants at pH 7 are \qty{1.4e-5}{1/s} and \qty{3.0e-4}{1/s}. Compare them with ethyl acetate.*

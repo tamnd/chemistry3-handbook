@@ -15,5 +15,5 @@ def pear_and_pineapple(c):
     p = photo.show(c, photo.read("photos/pears-usda"), w, at=(0.03, top), bar=False, credit=False)
     photo.show(c, photo.read("photos/pineapple-2024"), w, at=(0.03 + w + gap, top), bar=False, credit=False)
     low = top - p.photo.height * p.k
-    for i, t in enumerate(("pears: ethyl acetate, 3-methylbutyl acetate", "pineapples: ethyl butanoate")):
+    for i, t in enumerate(("ethyl acetate, 3-methylbutyl acetate", "ethyl butanoate")):
         words(c, 0.03 + i * (w + gap) + w / 2, low - 0.4, t)

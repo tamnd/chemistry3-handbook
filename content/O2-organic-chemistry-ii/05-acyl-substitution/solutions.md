@@ -103,7 +103,7 @@ The answer to @exr:acy-marked-oxygen. The filled dot is heavy oxygen. After the 
 $$ \frac{x(3+x)}{(1-x)^2} = 4 \quad\text{or}\quad 3x^2 - 11x + 4 = 0 $$
 The solution below 1 is $x = 0.41$. So 41 % of the acid is ester. This is 61 % of the 67 % without water, a clear loss, but not a loss of more than half.
 - *(b)* $K = 0.858^2/(0.142 \times 1.142) = 4.5$. The old numbers scatter around 4, and this one lies a little above.
-- *(c)* With 0.848 you get 4.1, and with 0.868 you get 5.0. So one hundredth in the share makes a tenth in $K$. For eight parts, 0.966 gives 3.9, while 0.956 gives 3.0 and 0.976 gives 5.6. The same small error now makes a quarter to nearly a half. If hardly any acid is left, all depends on how well you know this small rest. The mixture with fewer parts is the better one.
+- *(c)* With 0.848 you get 4.1, and with 0.868 you get 5.0. So one hundredth in the share makes a tenth in $K$. For eight parts, 0.966 gives 3.9, while 0.956 gives 2.9 and 0.976 gives 5.7. The same small error now makes a quarter to nearly a half. If hardly any acid is left, all depends on how well you know this small rest. The mixture with fewer parts is the better one.
 :::
 
 ::: solution exr:acy-why-not

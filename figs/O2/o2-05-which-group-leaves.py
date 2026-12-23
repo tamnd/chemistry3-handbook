@@ -31,5 +31,5 @@ def groups(c):
         mark(c, at(4), OUT, 0.24)
         words(c, at(6)[0] + 0.66, at(6)[1] - 0.12, ta, IN, "right")
         words(c, at(4)[0] + 0.1, at(4)[1] - 0.52, tb, OUT, "right")
-        words(c, x0 + 0.62, 2.45, "near 60", "muted")
+        words(c, x0 + 0.68, 2.45, "near 60", "muted")
     words(c, 6.73, 0.35, "ring: the group with the lowest number leaves most easily", "accent")

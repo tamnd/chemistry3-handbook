@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 
 H = 3.55
 #        record, name in the table, side of the line, words for the time, shift of the drawing
-ITEMS = (("methyl-dichloroacetate", "methyl dichloroacetate", 1, "38 minutes", 0.95), ("methyl-chloroacetate", "methyl chloroacetate", -1, "14 hours", 0.0),
+ITEMS = (("methyl-dichloroacetate", "methyl dichloroacetate", 1, "38 minutes", 1.13), ("methyl-chloroacetate", "methyl chloroacetate", -1, "14 hours", 0.0),
          ("phenyl-acetate", "phenyl acetate", 1, "38 days", 0.0), ("ethyl-acetate", "ethyl acetate", -1, "2 years", 0.0),
          ("propan-2-yl-acetate", "propan-2-yl acetate", 1, "8.4 years", 0.1), ("tert-butyl-acetate", "tert-butyl acetate", -1, "140 years", 0.0),
          ("acetamide", "acetamide", 1, "3,950 years", 0.0), ("n-methylethanamide", "N-methylacetamide", -1, "38,000 years", -0.75))

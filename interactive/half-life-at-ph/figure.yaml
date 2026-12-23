@@ -10,11 +10,11 @@ inputs:
     start: 7
 readout:
   - key: ester
-    label: {en: "Half-life of ethyl acetate", vi: "Chu kỳ bán hủy của ethyl acetate"}
+    label: {en: "Half-life of ethyl acetate", vi: "Chu kì bán huỷ của ethyl acetate"}
     unit: {en: years, vi: năm}
     digits: 2
   - key: amide
-    label: {en: "Half-life of acetamide", vi: "Chu kỳ bán hủy của acetamide"}
+    label: {en: "Half-life of acetamide", vi: "Chu kì bán huỷ của acetamide"}
     unit: {en: years, vi: năm}
     digits: 2
   - key: times
@@ -23,13 +23,13 @@ readout:
 say:
   rest:
     en: "Near neutral water both are at their most patient. The ester has months or years, and the amide has centuries."
-    vi: "Gần môi trường trung tính cả hai đều kiên nhẫn nhất. Ester có nhiều tháng hoặc nhiều năm, còn amide có hàng thế kỷ."
+    vi: "Gần môi trường trung tính cả hai đều kiên nhẫn nhất. Ester có nhiều tháng hoặc nhiều năm, còn amide có hàng thế kỉ."
   acid:
     en: "The acid does the work now. One unit of pH less, and each half-life is about ten times shorter."
-    vi: "Bây giờ acid làm việc. pH giảm một đơn vị thì mỗi chu kỳ bán hủy ngắn đi khoảng mười lần."
+    vi: "Bây giờ acid làm việc. pH giảm một đơn vị thì mỗi chu kì bán huỷ ngắn đi khoảng mười lần."
   base:
     en: "Hydroxide does the work now. One unit of pH more, and each half-life is about ten times shorter."
-    vi: "Bây giờ hydroxide làm việc. pH tăng một đơn vị thì mỗi chu kỳ bán hủy ngắn đi khoảng mười lần."
+    vi: "Bây giờ hydroxide làm việc. pH tăng một đơn vị thì mỗi chu kì bán huỷ ngắn đi khoảng mười lần."
   life:
     en: "At this pH half of the acetamide would be gone within one human life of 80 years."
     vi: "Ở pH này, một nửa lượng acetamide sẽ mất đi trong vòng một đời người 80 năm."

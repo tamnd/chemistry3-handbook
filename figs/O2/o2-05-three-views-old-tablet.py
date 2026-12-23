@@ -2,7 +2,7 @@
 # left out on purpose: the names of the substances from which such an ester is made
 
 import numpy as np
-from _o2_05 import CENTRE, IN, OUT, PLACES, bent, general, mark, page, panel, ring, tablets, words
+from _o2_05 import CENTRE, IN, OUT, PLACES, general, mark, page, panel, ring, tablets, words
 
 from chb.figlib import FULL, figure
 
@@ -11,7 +11,7 @@ H = 2.35
 
 @figure("o2-05-three-views-old-tablet", size=(FULL, H), aspect="auto", kind="three-views",
         alt="Three fields. Left, what you notice: an open bottle of tablets, and three wavy lines go up from it with the words smell of vinegar. Middle, what the molecules "
-            "do: a water molecule stands above the C=O of an ester, and an arrow goes from its oxygen atom to the carbon atom; the group OR at this carbon atom "
+            "do: a water molecule stands above the C=O of an ester, and a straight grey dashed line shows its way to the carbon atom; the group OR at this carbon atom "
             "is marked. Right, what a chemist writes: CH3CO-OR and H2O give CH3CO-OH and HO-R.")
 def three(c):
     page(c, FULL, H)
@@ -29,7 +29,8 @@ def three(c):
     ring(c, at(2), CENTRE, 0.19)
     w, wa = general(c, "[OH2:1]", {1: (0, 0)}, 5.6, 3.85, pairs=(1,), h={1: "left"})
     mark(c, wa(1), IN)
-    bent(c, (wa(1)[0] - 0.02, wa(1)[1] - 0.36), (at(2)[0] - 0.22, at(2)[1] + 0.12), rise=-0.25)
+    # a way in space, straight and grey: this is no curly arrow (reader's request)
+    c.path([(wa(1)[0] + 0.08, wa(1)[1] - 0.42), (at(2)[0] - 0.12, at(2)[1] + 0.42)], color="muted", width=0.9, dash="dashed", arrow="->")
     words(c, 7.35, 4.55, "water comes in", IN)
     x = 9.05 + 2.18
     words(c, x, 3.95, r"$\mathrm{CH_3CO{-}OR\;+\;H_2O}$")

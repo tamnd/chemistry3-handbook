@@ -18,7 +18,7 @@ def base(c):
         _, at = state(c, M, k, x, y, bond=0.72, letters=(3,), arrows=k < 4)
         mark(c, at(2), IN)
         mark(c, at(6), OUT)
-        words(c, x - 0.3, y + 1.1, str(k), "muted")
+        words(c, x - 0.17, y + 1.1, str(k), "muted")
     molecules.reaction_arrow(c, (5.95, 5.2), "<=>", 0.9)
     move(c, "A", 6.4, 5.8)
     molecules.reaction_arrow(c, (12.1, 5.2), "<=>", 0.9)

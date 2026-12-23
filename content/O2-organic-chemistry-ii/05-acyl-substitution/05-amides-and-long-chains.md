@@ -64,7 +64,7 @@ A circle for a polyester: units, chain, bottle, units. The partner that comes in
 
 And sometimes you want a thread that goes away. Some stitches in a wound are made of polyglycolic acid, a polyester with one unit. Water opens its links one by one, and in some weeks the thread is gone, so nobody has to pull it out [@soderbergacyllab2022]. Here the impatience of the ester is the whole point.
 
-Two bonds at a C=O, one atom of difference. One holds a wound for a few weeks, and the other one keeps a sheep warm.
+Two bonds at a C=O, one neighbour of difference. One holds a wound for a few weeks, and the other one keeps a sheep warm.
 
 ::: check chk:acy-mark-the-link
 1. In @fig:acy-check-link mark each acyl link, and draw a box around each unit.

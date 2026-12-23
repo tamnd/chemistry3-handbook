@@ -15,7 +15,7 @@ def stairs(c):
     page(c, FULL, H)
     for x0, x1, t in ((0.05, 3.55, "the start: a thioester"), (4.75, 8.75, "the middle"), (9.95, 13.41, "the end: an ester")):
         panel(c, x0, 1.2, x1, 6.0, "accent" if x0 == 4.75 else "muted", 0.95)
-        words(c, (x0 + x1) / 2, 6.4, t)
+        words(c, max((x0 + x1) / 2, 1.9), 6.4, t)
     short(c, "thioester", 0.65, 3.75, OUT)
     short(c, "ester", 10.55, 3.75, IN)
     d, at = general(c, "[CH3:1][C:2]([O-:3])([CH3:6])[CH3:4]", CROSS, 6.55, 3.75, {1: "R", 4: "SR", 6: "OR"}, {4: OUT, 6: IN}, anchor=2, bond=0.95)

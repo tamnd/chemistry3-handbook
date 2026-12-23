@@ -47,7 +47,7 @@ All the work here is with numbers. Do not prepare any of these mixtures.
 5. **Which reason for the ring?** Phenyl acetate is 19 times faster than ethyl acetate, and benzyl acetate only twice. Both have a benzene ring. What is different?
 6. **The error.** For each amide compute $k_\mathrm{A} \times 10^{-7} + k_\mathrm{B} \times 10^{-7}$, and compare it with the printed $k_\mathrm{h}$. One row does not agree. How large is the factor? Which single digit would repair it?
 
-**What you should see.** In step 6 five rows agree within the last digits. Do not correct the sixth in the table. Write your idea beside it, and what you would look up to test it.
+**What you should see.** In step 6 five rows agree within 3 %. Do not correct the sixth in the table. Write your idea beside it, and what you would look up to test it.
 :::
 
 ::: figure fig:acy-lab-table {fig=o2-05-lab-table-of-1978 width=1}

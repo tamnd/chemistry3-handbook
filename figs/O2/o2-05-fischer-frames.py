@@ -21,7 +21,7 @@ def fischer(c):
         _, at = state(c, M, k, x, y, bond=0.6, letters=(2,), arrows=k < 6)
         mark(c, at(7), IN, 0.23)
         mark(c, at(4), OUT, 0.23)
-        words(c, x - 0.2, y + 1.15, str(k), "muted")
+        words(c, x - 0.07, y + 1.15, str(k), "muted")
         if sign:
             tail = 6.4 if k % 2 else 12.8
             molecules.reaction_arrow(c, (tail - 0.3, y), "<=>", 0.6)
