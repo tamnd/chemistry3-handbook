@@ -6,11 +6,11 @@ One gram of a white solid can be a handful of small crystals that glitter. It ca
 
 ## A crystal needs a beginning {#sec:grv-seeds}
 
-In F2 you met a solution that holds too much and waits (@sec:cry-wait). Why does it wait? Because a crystal cannot begin alone. A few ions have to meet at the same place at the same time and hold together, until the small heap is large enough. Most of these heaps fall apart again. One that is large enough is called a [nucleus]{.idx}, and the birth of such seeds is [nucleation]{.idx}.
+In F2 you met a solution that holds too much and waits (@sec:cry-wait). Why does it wait? Because one ion makes no crystal. A few ions have to meet at the same place at the same time and hold together, until the small heap is large enough. Most of these heaps fall apart again. One that is large enough is called a [nucleus]{.idx}, and the birth of such seeds is [nucleation]{.idx}.
 
 Once a seed is there, everything is easier. An ion that comes along needs no company. It finds a place on the surface and stays. The seed grows.
 
-So each ion that has to leave the solution has two ways: help to start a new crystal, or join an old one (@fig:grv-seeds). If most of them join, you get few large crystals. If most of them start something new, you get very many small ones.
+So each ion that has to leave the solution has two ways: help to start a new crystal, or join an old one (@fig:grv-seeds). If most of them join, you get few large crystals. If most of them start something new, you get a crowd of small ones.
 
 ::: figure fig:grv-seeds {fig=a1-09-seeds-or-growth width=1}
 The same 72 pairs of ions. (a) In a crowded solution many seeds begin at once, and none finds enough ions to get large. (b) In a solution that is hardly too full two seeds begin, and they get everything.
@@ -61,7 +61,7 @@ But wait. If the solid dissolves better, do you not lose some of it? At the begi
 The same amount of a second solution, added in one pour, in some portions, and in slow drops. The crystals are drawn at one scale, and in each picture they have the same total area.
 :::
 
-Now go back to your prediction. The mass of the solid is the same for both chemists. After the fast mixing it is cut into very many small grains, and the smallest of them are smaller than the holes of the paper (@fig:grv-slow-or-fast). So more solid runs through after the *fast* mixing.
+Now go back to your prediction. The mass of the solid is the same for both chemists. After the fast mixing it is cut into a huge number of small grains, and the smallest of them are smaller than the holes of the paper (@fig:grv-slow-or-fast). So more solid runs through after the *fast* mixing.
 
 The best trick of all avoids the drop completely. The partner is not poured in, it is *made* in the solution, slowly and everywhere at the same time (@fig:grv-from-inside). Urea does this. In cold water it does nothing. In hot water it falls apart slowly and gives a base, and the acid in the whole glass gets weaker, evenly and over an hour. A solid that cannot form in acid then falls so slowly that few seeds are born [@harveyac21grav, Section 8.2]. This is [homogeneous precipitation]{.idx}.
 

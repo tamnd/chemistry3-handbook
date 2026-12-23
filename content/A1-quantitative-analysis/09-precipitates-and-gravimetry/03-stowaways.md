@@ -48,11 +48,11 @@ Which cure reaches which guest.
 
 *Washing* reaches the surface. Chapter 2 has the sum for it. Several small portions are better than one large one, and here the solid itself is the analyte, so the washing must not dissolve it.
 
-*Waiting* helps with the holes. In the warm solution the crystal is taken apart and built again, and the drops get out. But not always. Richards and Wells found that a precipitate that was washed at once became clean in six washes, and one that had stood for two or three days did not get clean in twelve. Its holes had closed [@richards1905, pages 32 and 33].
+*Waiting* helps with the holes. In the warm solution the crystal is taken apart and built again, and the drops get out. But not always. Richards and Wells had a precipitate that was washed at once and became clean in six washes. Others had stood for two or three days, and even a dozen washes did not clean them. Their holes had closed [@richards1905, pages 32 and 33].
 
 *Doing it again* is the strongest cure. The solid is dissolved and brought out a second time. Say that a tenth of a guest goes into the solid each time. The first solid holds a tenth of it. The solution from which the second one falls has only this tenth, and the second solid holds a tenth of a tenth, 1 percent. A third time makes it 0.1 percent [@harveyac21grav, Section 8.2].
 
-And *prevention* is better than all of them. Thin solutions hold fewer guests. At Harvard they looked for the limit. With solutions of a third of a mole in a litre the silver chloride was still not quite clean. With a fifth of a mole, and six quick, gentle washes, it was.
+And *prevention* is better than all of them. Thin solutions hold fewer guests. At Harvard they looked for the limit. With solutions of a third of a mole in a litre the silver chloride was still a little dirty. With a fifth of a mole, and six quick, gentle washes, it was.
 
 ## Wash, but with what? {#sec:grv-wash}
 
@@ -66,7 +66,7 @@ $$ 0.200 \times \qty{1.92}{mg} = \qty{0.38}{mg}. $$
 *Look back.* For 500 mg of solid this is less than a part in a thousand. For 50 mg it is nearly one percent, and the balance would see it easily.
 :::
 
-It gets much smaller when the washing water has an ion of the solid in it (@fig:grv-wash-with). With $1 \times 10^{-3}$ mol/L of chloride the same 200 mL take 0.005 mg, and no balance of this chapter sees that. But nothing may stay on the solid. So when silver is the analyte, chemists do not take table salt. They take very thin hydrochloric acid, which leaves in the oven. When chloride is the analyte this way is closed, because nobody adds what he wants to weigh.
+It gets much smaller when the washing water has an ion of the solid in it (@fig:grv-wash-with). With $1 \times 10^{-3}$ mol/L of chloride the same 200 mL take 0.005 mg, and no balance of this chapter sees that. But nothing may stay on the solid. So when silver is the analyte, chemists do not take table salt. They take hydrochloric acid, strongly diluted, which leaves in the oven. When chloride is the analyte this way is closed, because nobody adds the thing that shall be weighed.
 
 ::: figure fig:grv-wash-with {fig=a1-09-wash-with-what width=1}
 How much silver chloride 200 mL of a washing liquid can dissolve, at most, against the chloride in this liquid. In stronger salt water the line would turn up again, because more chloride takes the silver away (@sec:sto-chloride).
