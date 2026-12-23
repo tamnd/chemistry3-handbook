@@ -10,3 +10,5 @@ pages: "174306"
 doi: 10.1063/1.3120443
 open: false
 note: The energy that parts a cold hydrogen molecule, 36118.06962 cm-1 with an uncertainty of 0.00037 cm-1. We read the abstract.
+uses:
+  Q1/04: "The energy that breaks a cold hydrogen molecule, 432.07 kJ/mol."
