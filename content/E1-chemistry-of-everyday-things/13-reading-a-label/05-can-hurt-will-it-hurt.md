@@ -30,7 +30,7 @@ Beside the signs can stand one of two words. *Danger* is the stronger one, and *
 Three invented cleaners for one house: one with "Danger", one with "Warning", and one with no signal word.
 :::
 
-And if there is no word, as on the third bottle in @fig:cla-signal-words? Then the maker has found no hazard that asks for one. It is still a cleaner. It does not belong into an eye, a mouth or another cleaner.
+And if there is no word, as on the third bottle in @fig:cla-signal-words? Then the maker has found no hazard that asks for one. It is still a cleaner. Eyes, mouths and other cleaners are not the place for it.
 
 What about "eco" and "mild" beside a red sign? For products with hazards the law has a list of words that must not stand on the label. "Non-toxic", "non-harmful" and "ecological" are three of them [@clp2008, Article 25]. The reason is the one from @sec:cla-claim-to-question. A friendly word makes people read no further.
 
@@ -48,7 +48,7 @@ This is the sentence that builds the cage, and it is the same in each chapter of
 
 A second sentence belongs to it. *Use one product at a time, from its own bottle, and rinse it away before the next one. If the label does not say that two products may meet, they do not meet.* The label knows what is in its own bottle. It does not know what stands beside it.
 
-If something has gone wrong, call the poison centre or the emergency number of your country, with the pack in your hand. The name, the list and the batch number are what they ask for.
+If something has gone wrong, the call comes first: the poison centre or the emergency number of your country. Somebody else brings the pack to the telephone. Its name and its list help the people at the other end.
 
 ## How much, and by which way {#sec:cla-how-much}
 
@@ -84,7 +84,7 @@ Two things that nobody can live without, each in three amounts. There is no numb
 
 Yes. When somebody drinks large amounts of plain water in a short time, the blood gets too thin, and this can be dangerous. It is rare [@vicwater2026]. And the oxygen of the air is a medicine when it comes from a bottle. Without a doctor who orders it, it can damage the lungs [@nhsoxygen2023]. So "with chemicals" and "without chemicals" was never the question. "How much of which" is the question.
 
-There is a mistake on each side. The first one is "natural, so I can take as much as I like". The second one is "there is a trace of X in it, so it harms me". A good instrument finds a grain of sugar in a swimming pool. That it was *found* does not yet tell you that it is *enough* to do something. For this you need a second number: how much does something. If a headline has only the first number, look for the second one.
+There is a mistake on each side. The first one is "natural, so I can take as much as I like". The second one is "there is a trace of X in it, so it harms me". A good instrument finds one spoon of sugar in a swimming pool. That it was *found* does not yet tell you that it is *enough* to do something. For this you need a second number: how much does something. If a headline has only the first number, look for the second one.
 
 ## No sign does not mean safe {#sec:cla-no-sign}
 
@@ -94,7 +94,7 @@ Look at the back of a shampoo or a lipstick. There is no red sign. Is there noth
 Two invented bottles with nearly the same washing substance, under two laws. The left one shows signs, and the right one has the full list and a warning in words.
 :::
 
-The law about the red signs does not apply to medicines, cosmetics and finished food [@clp2026, Article 1]. They have laws of their own. A cosmetic must be safe for the use that it is made for, and it says in words what to be careful with, for example "keep out of the eyes" [@eucosmetics2026]. So a missing sign on a shampoo tells you which law it falls under. It tells you nothing about your eye.
+The law about the red signs does not apply to medicines, cosmetics and finished food [@clp2026, Article 1]. They have laws of their own. A cosmetic must be safe for the use that it is made for, and it says in words what to be careful with, for example "keep out of the eyes" [@eucosmetics2026]. So a missing sign on a shampoo tells you which law it falls under. It tells you nothing about your eye. Spray cans are the exception. A can under pressure has its own warning, and the sign of the flame when it can burn, also when there is a hair spray in it [@euaerosols2013].
 
 A cream can have another gap that no law can close. An allergy belongs to one person and not to the bottle. The list is there so that this person can look for a name (@sec:cla-aqua).
 
