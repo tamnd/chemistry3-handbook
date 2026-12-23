@@ -1,0 +1,11 @@
+title: So sánh hai trung bình
+budget: 52
+concepts: [p-value, t-test, paired-comparison]
+figures: [f3-08-opening, f3-08-all-fillings, f3-08-gap-in-two-lights, f3-08-squares-of-two-means, f3-08-ten-empty-gaps, f3-08-scatter-of-two-sources, f3-08-three-views-gap, f3-08-argon-from-the-gap, f3-08-cards-with-weights, f3-08-six-ways, f3-08-smallest-chance, f3-08-all-6435-ways, f3-08-one-in-6435, f3-08-fillings-by-date, f3-08-few-samples, f3-08-student-and-bell, f3-08-free-distances, f3-08-map-of-p, f3-08-two-roads, f3-08-test-by-steps, f3-08-two-ranges, f3-08-unequal-scatter, f3-08-one-s-for-all, f3-08-squares-of-scatter, f3-08-sleep-pairs, f3-08-sleep-differences, f3-08-what-a-pair-removes, f3-08-all-signs, f3-08-pair-or-group, f3-08-thousand-dots, f3-08-twenty-tests, f3-08-milk-fat, f3-08-big-n-small-gap, f3-08-interval-and-verdict, f3-08-plan-two-bells, f3-08-how-many-readings, f3-08-until-it-works, f3-08-plan-before, f3-08-question-to-test, f3-08-sixteen-of-a-hundred, f3-08-problem-read-ranges, f3-08-problem-crowds, f3-08-problem-five-readings, f3-08-problem-iron-methods, f3-08-problem-two-studies, f3-08-lab-drops, f3-08-lab-drops-result, f3-08-data-who-is-where, f3-08-data-doubtful-filling, f3-08-data-gap-of-each-choice]
+sims: []
+data: [rayleigh-1894, student-1908, tn1900-milk, youden-sp672]
+sources: [rayleigh1894, youden1984, noaa1976, student1908, nistttable, nistftable, nistttest, senn2017, greenland2016, possolo2015, poisoncontrolbattery2026]
+source: content/F3-measurement-and-statistics-for-chemists/08-comparing-two-means/chapter.yaml
+source_hash: 23d58600
+translator: agent:vi-2026-12
+reviewed_by: ""
