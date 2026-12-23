@@ -1,0 +1,1 @@
+- Added: the front matter and the back matter of F1 in Vietnamese ("Toán học cho người học hoá"): the preface, how to use the book, the kit, constants and notation, the test before the start, the answers, the tables, the symbols, the papers, the word list and the credits, with the words of their seven figures.
