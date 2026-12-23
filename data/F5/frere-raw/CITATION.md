@@ -31,3 +31,9 @@ Three of the 18 files of the runs, as they lie in the archive, byte for byte. Th
 - Two of the files have two empty fields more in each line than in their head.
 
 The extract in `data/P4/frere-enzyme` has the same runs, mended, with each sixth reading.
+
+## Uncertainty
+
+- The absorbance is written with four digits after the point. The files give no uncertainty.
+- Five runs with the same amount of dye differ by about 5 percent in their first slope (`data/P4/frere-enzyme`).
+- The first reading is not the moment of the mixing. A few seconds are lost.

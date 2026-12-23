@@ -3,7 +3,7 @@
 MassBank, records MSBNK-Eawag-EA030303, EA030305 and EA030307, by M. Stravs, E. Schymanski and H. Singer, Eawag, licence CC BY.
 
 usage:
-  python3 -I fetch.py DIR       download the three records to DIR, compare them with records/ byte for byte, then check
+  python3 -I fetch.py DIR       download the three records to DIR, compare them with extract/ byte for byte, then check
   python3 -I fetch.py --check   check the numbers only, without the network
 
 The address has the name of one state of the repository, so that the same bytes come each time. Date of the first download:
@@ -25,7 +25,7 @@ ION = 8 * 12 + 11 * 1.00782503 + 4 * 14.00307401 + 2 * 15.99491462 - 0.00054858
 
 
 def path(name):
-    return os.path.join(HERE, "records", name + ".txt")
+    return os.path.join(HERE, "extract", name + ".txt")
 
 
 def fetch(out):
@@ -40,7 +40,7 @@ def fetch(out):
         with open(path(name), "rb") as f:
             same = f.read() == body
         faults += not same
-        print(f"{name}: records/ and the repository are", "the same" if same else "NOT the same")
+        print(f"{name}: extract/ and the repository are", "the same" if same else "NOT the same")
     return faults
 
 

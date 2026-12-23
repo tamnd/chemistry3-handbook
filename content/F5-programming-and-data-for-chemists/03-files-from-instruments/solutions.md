@@ -69,15 +69,15 @@ title: Solutions
 (a) `B5` value, `K4` step +24, `J1` step +11, `%` step 0, `j3` step −13, `T` count 2, `k` step −2, `N` step +5. (b) 25, 49, 60, 60, 47, 34, 32, 37. (c) 12 against 23.
 :::
 
-::: solution exr:fil-unpack-a-line
+:::: solution exr:fil-unpack-a-line
 Go from the left to the right: 25, then $25 + 24 = 49$, $49 + 11 = 60$, $60 + 0 = 60$, $60 - 13 = 47$. The `T` says that the step −13 was made twice in all, so once more: 34. Then $34 - 2 = 32$ and $32 + 5 = 37$. @fig:fil-answer-unpacked shows the way.
 
 The packed line has 12 characters. The plain numbers have $8 \times 2 = 16$ digits and 7 blanks between them, 23 characters.
-:::
 
 ::: figure fig:fil-answer-unpacked {fig=f5-03-answer-unpacked width=0.9}
 For @exr:fil-unpack-a-line. Each arrow is one step, and the piece that made it stands beside it.
 :::
+::::
 
 ::: answer exr:fil-mean-with-a-gap
 (a) 12.10 mL. (b) 8.64 mL. (c) It is smaller than the smallest reading.

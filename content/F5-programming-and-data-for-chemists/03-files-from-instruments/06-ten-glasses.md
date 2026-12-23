@@ -20,7 +20,7 @@ You need about an hour, and it is for everybody from ten years on. @fig:fil-lab-
 
 - **Small child:** no child under six years is in the room, except with an adult who watches only the child. The bottle of food colour and its cap go to a high place after the lab.
 - **An adult** is there the whole time and builds the pile of books for the phone.
-- **Wear** old clothes and safety glasses. Food colour stains cloth and skin, and a drop can jump when it falls.
+- **Clothes:** wear old clothes and safety glasses. Food colour stains cloth and skin, and a drop can jump when it falls.
 - **Allergy:** a person who does not tolerate food colours does not do this lab.
 - **Not for food.** Write "not for drinking" on each glass. Nobody drinks from them or tastes the water. Do not leave the row standing when you go away.
 - **Only water and food colour,** and not more than 55 drops in the whole lab, which is about 3 mL. No cleaning product comes near the glasses.

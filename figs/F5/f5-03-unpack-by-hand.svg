@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.91pt" height="162.27pt" viewBox="0 0 362.91 162.27">
 <!-- figure f5-03-unpack-by-hand from figs/F5/f5-03-packed.py, function unpack_by_hand; fig:fil-unpack-by-hand -->
-<metadata id="m3-figure">{"name": "f5-03-unpack-by-hand", "source": "figs/F5/f5-03-packed.py", "function": "unpack_by_hand", "labels": ["fig:fil-unpack-by-hand"], "sha256": "440ab5a30f13d51ac54172d20f1143883b3f928eb4ab5d1e1e5f19462a7db388", "kind": "graph", "alt": "The packed line A02K5J2%j1TL in twelve boxes. The first four pieces are read. Below, the readings so far as filled dots: 102, 127, 139 and 139, and three empty places for the rest."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-unpack-by-hand", "source": "figs/F5/f5-03-packed.py", "function": "unpack_by_hand", "labels": ["fig:fil-unpack-by-hand"], "sha256": "1e802ccd4556c619614dc01d7a2c34af7c34cc0c0f5f6a4ffa7e20ef4e9e162a", "kind": "graph", "alt": "The packed line A02K5J2%j1TL in twelve boxes. The first four pieces are read. Below, the readings so far as filled dots: 102, 127, 139 and 139, and three empty places for the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -289,14 +289,14 @@
 <use xlink:href="#glyph-2-13" x="44.378" y="54.79"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="65.805" y="123.747"/>
-<use xlink:href="#glyph-2-15" x="69.956" y="123.747"/>
-<use xlink:href="#glyph-2-16" x="74.107" y="123.747"/>
+<use xlink:href="#glyph-2-14" x="89.623" y="126.371"/>
+<use xlink:href="#glyph-2-15" x="93.774" y="126.371"/>
+<use xlink:href="#glyph-2-16" x="97.924" y="126.371"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="109.575" y="94.234"/>
-<use xlink:href="#glyph-2-16" x="113.725" y="94.234"/>
-<use xlink:href="#glyph-2-17" x="117.876" y="94.234"/>
+<use xlink:href="#glyph-2-14" x="122.273" y="87.348"/>
+<use xlink:href="#glyph-2-16" x="126.424" y="87.348"/>
+<use xlink:href="#glyph-2-17" x="130.575" y="87.348"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-14" x="142.225" y="75.482"/>

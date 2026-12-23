@@ -199,12 +199,12 @@ The last line repeats the last reading as a full value. If the steps do not end 
 
 The standard asks for this. When a line ends with steps, the next line begins with the last reading once more, written as a value and not as a step. A reader compares the two. In our broken file it finds 109 where 128 must be, and it stops with the last line of the output above. It says "line 15", the line that must be wrong. It cannot say which sign.
 
-Such a number, which carries nothing new and is there only to be compared, is a **check value**. You will meet it in many places. The last digit below the black bars on the back of a book is one, and so is the last digit of a CAS number. It costs a few characters, and it turns a silent fault into a loud one.
+Such a number, which carries nothing new and is there only to be compared, is a *check value*. You will meet it in many places. The last digit below the black bars on the back of a book is one, and so is the last digit of a CAS number. It costs a few characters, and it turns a silent fault into a loud one.
 
 ::: misconception mis:fil-packed-is-worse (A form that I can read is safer)
 *The idea:* I can read the plain table with my own eyes, so it is safer than a packed line.
 
-*What is true:* you can read it, and that is a good thing. But you will not read 4000 numbers. What makes a file safe is a check that a program can make each time: the count of the points, a last value, a sum. A plain table can have these too, and most have none. If you write files, put the number of rows in the head. It is one line, and it finds the most common fault of all, the end that is missing.
+*What is true:* you can read it, and that is a good thing. But you will not read 4000 numbers. What makes a file safe is a check that a program can make each time: the count of the points, a last value, a sum (@sec:fil-one-lost). A plain table can have these too, and most have none. If you write files, put the number of rows in the head. It is one line, and it finds the most common fault of all, the end that is missing.
 :::
 
 ::: figure fig:fil-check-unpack {fig=f5-03-check-unpack width=1}

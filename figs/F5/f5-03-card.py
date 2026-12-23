@@ -9,7 +9,7 @@ ENDS = {30: "EA030303", 60: "EA030305", 90: "EA030307"}
 
 def record(energy):
     """The peaks of one record of caffeine as (m/z, relative height), and the lines as they stand in the file."""
-    rows = text_of("data", "F5", "three-spectra", "records", f"MSBNK-Eawag-{ENDS[energy]}.txt")
+    rows = text_of("data", "F5", "three-spectra", "extract", f"MSBNK-Eawag-{ENDS[energy]}.txt")
     assert any("COLLISION_ENERGY" in r and str(energy) in r for r in rows)
     k = next(i for i, r in enumerate(rows) if r.startswith("PK$PEAK"))
     peaks = rows[k + 1:rows.index("//")]

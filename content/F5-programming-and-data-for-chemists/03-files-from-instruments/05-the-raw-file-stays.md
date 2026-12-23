@@ -119,7 +119,7 @@ Now `table.Read` takes the clean file, and the first calculation of our own with
 ::: misconception mis:fil-small-repair (Such a small repair needs no program)
 *The idea:* it is one comma. A program for one comma is silly.
 
-*What is true:* for one comma in one file it may take longer, and you may do it by hand, if you do it in a *copy* and write into its head what you did. But repairs come in families. This one came in three files, with 13, 40 and 23 times. By the third file the hand is tired and the program is not.
+*What is true:* for one comma in one file it may take longer, and you may do it by hand, if you do it in a *copy* and write into its head what you did. But repairs come in families. This one came in three files, with 13, 40 and 23 times. By the third file the hand is tired and the program is not (@sec:fil-mended).
 :::
 
 And sometimes no repair is allowed. When a value looks wrong and nothing in the file says what it should be, it stays as it is, and you write a remark beside it. The structure told us where the point belongs. It would not have told us that a reading of 0.0972 should be 0.0927. "It would lie better on the curve" is no reason. How to deal with such a point is the story of @sec:fil-odd-one and of a whole chapter of statistics later.

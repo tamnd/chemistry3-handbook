@@ -111,7 +111,7 @@ func (t Table) Column(name string) ([]float64, error) {
 }
 ```
 
-The second function has something new in front of its name: `(t Table)`. It is a **method**, a function that belongs to a kind of value. You call it with a dot, `t.Column("absorbance")`, as you would say "the column absorbance *of* the table t". If the name is not there, you get an error with the names that do exist. A map would have given an empty slice, without a word (@sec:hlo-pile-in-go).
+The second function has something new in front of its name: `(t Table)`. It is a *method*, a function that belongs to a kind of value. You call it with a dot, `t.Column("absorbance")`, as you would say "the column absorbance *of* the table t". If the name is not there, you get an error with the names that do exist. A map would have given an empty slice, without a word (@sec:hlo-pile-in-go).
 
 Now the reading. Lines with a `#` in front are the head, the next line has the names, and all others are rows. The first line of names also tells which separator to use:
 
