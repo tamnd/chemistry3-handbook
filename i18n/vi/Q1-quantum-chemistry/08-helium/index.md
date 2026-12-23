@@ -33,7 +33,7 @@ Học xong chương này, bạn có thể:
 
 1. Với hydrogen, bạn thử hàm $\mathrm{e}^{-\zeta r}$. Năng lượng trung bình của nó là $\tfrac12\zeta^2 - \zeta$, tính bằng hartree. $\zeta$ nào là tốt nhất, và năng lượng là bao nhiêu?
 2. Cả hai electron của helium ở trong cùng một orbital 1s. Spin của chúng phải thế nào?
-3. Electron ngoài cùng của sodium (natri) đứng trước một hạt nhân có mười một proton. Vì sao nó lại bị giữ yếu như vậy?
+3. Electron ngoài cùng của natri (sodium) đứng trước một hạt nhân có mười một proton. Vì sao nó lại bị giữ yếu như vậy?
 
 Đáp án như sau. Câu 1: độ dốc $\zeta - 1$ bằng 0 khi $\zeta = 1$, và năng lượng là $-\tfrac12$ hartree. Đó là năng lượng đúng của hydrogen (Chương 7). Câu 2: hai spin tạo thành một singlet: một lên và một xuống, trong cách kết hợp đổi dấu khi bạn đổi chỗ hai electron (Chương 6). Khi ấy phần orbital giữ nguyên lúc bạn đổi chỗ chúng. Câu 3: mười electron khác nằm ở giữa, và chúng che gần hết hạt nhân (@mod:pul-effective-charge trong P1). Nếu câu 1 khó, hãy trở lại Chương 7. Chương này làm lại đúng việc ấy, với thêm một số hạng.
 

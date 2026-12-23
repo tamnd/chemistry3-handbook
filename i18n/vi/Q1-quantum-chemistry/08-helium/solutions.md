@@ -134,9 +134,9 @@ reviewed_by: ""
 
 *(b)* Khoảng 144 pm.
 
-*(c)* Nó đã ép đám mây lỏng lại. Một đám mây hẹp hơn tốn nhiều chuyển động hơn, và lực đẩy giữa hai electron cũng tăng. Lực hút của các ion sodium ở xung quanh trả cho cả hai.
+*(c)* Nó đã ép đám mây lỏng lại. Một đám mây hẹp hơn tốn nhiều chuyển động hơn, và lực đẩy giữa hai electron cũng tăng. Lực hút của các ion natri ở xung quanh trả cho cả hai.
 
-*(d)* 1644 nm, trong vùng hồng ngoại. Trong muối, electron còn phải rời khỏi lực hút của các ion sodium ở quanh nó. Vậy nó cần nhiều năng lượng hơn.
+*(d)* 1644 nm, trong vùng hồng ngoại. Trong muối, electron còn phải rời khỏi lực hút của các ion natri ở quanh nó. Vậy nó cần nhiều năng lượng hơn.
 :::
 
 ## Cho một buổi tối dài

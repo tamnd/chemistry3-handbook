@@ -101,7 +101,7 @@ Một nguyên tử lithium có giữ được electron thứ tư không?
 Có những muối chứa ion H⁻. Trong một tinh thể sodium hydride (natri hiđrua), NaH, hai hạt nhân cạnh nhau cách nhau 244 pm [@cod9008680]. (Đây là một bài tập trên giấy. Muối này phản ứng dữ dội với nước, và không ai cần đến nó để làm một phép tính.)
 
 - *(a)* Ở ion tự do, đám mây lỏng có $b = 0{,}283$. Lớp vỏ chứa nhiều điện tích nhất của nó ở đâu, tính bằng pm?
-- *(b)* Ion sodium chiếm khoảng 100 pm trong 244 pm. Còn lại bao nhiêu chỗ cho H⁻?
+- *(b)* Ion natri chiếm khoảng 100 pm trong 244 pm. Còn lại bao nhiêu chỗ cho H⁻?
 - *(c)* Tinh thể đã làm gì với ion này? Hoá đơn nào trong ba hoá đơn đã tăng, và cái gì trả cho nó?
 - *(d)* Ion tự do mất electron với 0,754 eV. Đó là ánh sáng nào? Vì sao bạn nghĩ rằng ion ở trong muối cần những photon có năng lượng cao hơn?
 :::
