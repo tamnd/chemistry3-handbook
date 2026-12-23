@@ -1,0 +1,40 @@
+# A2, chapter 8. The Karplus curve J = 7.76 cos^2 - 1.10 cos + 1.40 in hertz (eq:cpl-karplus), with the numbers that the chapter takes from koth2006.
+# The carbon atom behind stays still, and the one in front turns. The still picture is figs/A2/a2-08-angle-turner.py.
+inputs:
+  - key: angle
+    label: {en: "Dihedral angle, degrees", vi: "Góc nhị diện, độ"}
+    min: 0
+    max: 180
+    step: 5
+    start: 60
+readout:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    unit: "Hz"
+    digits: 1
+say:
+  same:
+    en: "The two bonds stand nearly behind each other. The step is large."
+    vi: "Hai liên kết gần như che nhau. Bước lớn."
+  middle:
+    en: "A step in the middle tells you little, because more than one angle gives it."
+    vi: "Một bước ở khoảng giữa cho biết ít, vì có hơn một góc cho cùng số đó."
+  small:
+    en: "The step is small. Near a right angle hardly anything gets across."
+    vi: "Bước nhỏ. Gần góc vuông thì hầu như không có gì truyền qua được."
+  opposite:
+    en: "The two bonds point in nearly opposite directions. This is where the step gets largest."
+    vi: "Hai liên kết chỉ về hai phía gần như ngược nhau. Ở đây bước đạt giá trị lớn nhất."
+checks:
+  - in: {angle: 0}
+    out: {step: 8.06, say: same}
+  - in: {angle: 60}
+    out: {step: 2.79, say: small}
+  - in: {angle: 90}
+    out: {step: 1.4, say: small}
+  - in: {angle: 120}
+    out: {step: 3.89, say: middle}
+  - in: {angle: 150}
+    out: {step: 8.17262794416, say: opposite}
+  - in: {angle: 180}
+    out: {step: 10.26, say: opposite}

@@ -1,0 +1,6 @@
+"A graph with logarithmic axes: the allowed error in percent against the volume of the tool, from 2 to 1000 millilitres. The cylinders go from 1 percent at 5 millilitres to 0.2 percent at 1000. The flasks go from 0.4 to 0.03 percent, and the pipettes from 0.3 to 0.05 percent.": "Một đồ thị có trục logarit: mức sai cho phép, tính theo phần trăm, theo thể tích của dụng cụ, từ 2 đến 1000 mililít. Ống đong đi từ 1 phần trăm ở 5 mililít đến 0,2 phần trăm ở 1000. Bình định mức đi từ 0,4 đến 0,03 phần trăm, và pipette từ 0,3 đến 0,05 phần trăm."
+"allowed error, in percent of the volume": "mức sai cho phép, phần trăm thể tích"
+"mL": "mL"
+"cylinders": "ống đong"
+"flasks": "bình định mức"
+"pipettes": "pipette"

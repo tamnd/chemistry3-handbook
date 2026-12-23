@@ -1,0 +1,48 @@
+# S15, chapter 8. Fe2O3 + 3 CO -> 2 Fe + 3 CO2, or Fe2O3 + 3 H2 -> 2 Fe + 3 H2O. In each step one molecule of the gas takes one atom of oxygen.
+# Real ore does not go in three such steps; the figure only sorts the atoms. Fe 55.845, O 15.999, C 12.011, H 1.008 g/mol.
+# Way 1 is CO, way 2 is H2. The still picture is figs/S15/s15-08-two-ways-to-iron.py.
+inputs:
+  - key: way
+    label: {en: "Way, 1 or 2", vi: "Con đường, 1 hoặc 2"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: k
+    label: {en: "Atoms of oxygen taken away", vi: "Số nguyên tử oxi đã lấy đi"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: gas
+    label: {en: "New gas, for one mole of ore", vi: "Khí mới, tính cho một mol quặng"}
+    unit: "g"
+    digits: 1
+  - key: ae
+    label: {en: "Atom economy", vi: "Hiệu suất nguyên tử"}
+    unit: "%"
+    digits: 1
+say:
+  begin:
+    en: "Eleven atoms on each way. Guess before you go on: which way makes the heavier gas?"
+    vi: "Mỗi con đường có mười một nguyên tử. Hãy đoán trước: con đường nào tạo ra khí nặng hơn?"
+  some:
+    en: "One molecule of the gas carries one atom of oxygen away. The iron is not free yet."
+    vi: "Một phân tử khí mang đi một nguyên tử oxi. Sắt vẫn chưa được tự do."
+  carbon:
+    en: "Two atoms are in the metal and nine in the gas. This gas is carbon dioxide. Now try way 2."
+    vi: "Hai nguyên tử nằm trong kim loại, chín nguyên tử nằm trong khí. Khí này là cacbon đioxit. Bây giờ hãy thử con đường 2."
+  water:
+    en: "Again two atoms in the metal and nine in the gas. But hydrogen is light, so much less mass leaves, and it is water."
+    vi: "Vẫn hai nguyên tử trong kim loại và chín trong khí. Nhưng hiđro nhẹ, nên khối lượng rời đi ít hơn nhiều, và đó là nước."
+# By hand: 3 x 44.009 = 132.027 and 3 x 18.015 = 54.045. 111.690/243.717 = 0.458277 and 111.690/165.735 = 0.673907.
+checks:
+  - in: {way: 1, k: 0}
+    out: {gas: 0, ae: 45.82774283287583, say: begin}
+  - in: {way: 1, k: 3}
+    out: {gas: 132.027, ae: 45.82774283287583, say: carbon}
+  - in: {way: 2, k: 1}
+    out: {gas: 18.015, ae: 67.39071409177301, say: some}
+  - in: {way: 2, k: 3}
+    out: {gas: 54.045, ae: 67.39071409177301, say: water}

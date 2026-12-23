@@ -2,37 +2,37 @@
 # is figs/F2/f2-04-share-of-the-step.py.
 inputs:
   - key: mass
-    label: {en: "Mass by difference, in g", vi: "Khối lượng cân theo hiệu, theo g"}
+    label: {en: "Mass by difference, in g", vi: "Khối lượng cân lấy hiệu, g"}
     min: 1
     max: 100
     step: 1
     start: 5
   - key: after
-    label: {en: "Digits after the point on the display", vi: "Số chữ số sau dấu phẩy trên màn hình"}
+    label: {en: "Digits after the point on the display", vi: "Số chữ số sau dấu phẩy của số hiện"}
     min: 0
     max: 2
     step: 1
     start: 0
 readout:
   - key: step
-    label: {en: "Step", vi: "Vạch nhỏ nhất"}
+    label: {en: "Step", vi: "Bước số"}
     unit: "g"
     digits: 2
   - key: hides
-    label: {en: "The step hides", vi: "Vạch che mất"}
+    label: {en: "The step hides", vi: "Bước số giấu đi"}
     unit: "g"
     digits: 3
   - key: share
-    label: {en: "As a share of the mass", vi: "Theo phần của khối lượng"}
+    label: {en: "As a share of the mass", vi: "Tính theo phần của khối lượng"}
     unit: "%"
     digits: 2
 say:
   coarse:
     en: "More than one percent is hidden. Take more of the sample, or a finer scale."
-    vi: "Hơn một phần trăm bị che mất. Hãy lấy nhiều mẫu hơn, hoặc dùng cân mịn hơn."
+    vi: "Bước số giấu đi hơn một phần trăm. Hãy lấy nhiều mẫu hơn, hoặc dùng cân có bước nhỏ hơn."
   fine:
     en: "Less than one percent is hidden. The mass is at least 41 steps of the display."
-    vi: "Chưa đến một phần trăm bị che mất. Khối lượng bằng ít nhất 41 vạch của màn hình."
+    vi: "Bước số giấu đi chưa đến một phần trăm. Khối lượng bằng ít nhất 41 bước số."
 checks:
   - in: {mass: 5, after: 0}
     out: {step: 1, hides: 0.4082482904638631, share: 8.16496580927726, say: coarse}
