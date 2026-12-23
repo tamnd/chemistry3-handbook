@@ -1,0 +1,8 @@
+"$\\text{share of the cases}$": "$\\text{tỉ lệ các trường hợp}$"
+"$\\text{count}$": "$\\text{số đếm}$"
+"mean": "trung bình"
+"(a)~the count of one place": "(a)~số đếm của một chỗ"
+"fair coin": "đồng xu cân đối"
+"as in (a)": "như ở (a)"
+"(b)~square of its spread": "(b)~bình phương độ phân tán"
+"Left: the count of one place over the share of the cases. For three fourths of the cases it is 0, and for the last fourth it is 1. A line at one fourth is the mean. The area between the line and the count is the same below and above it. Right: p times 1 minus p over p. The curve starts at 0, reaches 0.25 at one half, and is 0 again at 1.": "Trái: số đếm của một chỗ theo tỉ lệ các trường hợp. Trong ba phần tư số trường hợp nó là 0, và trong một phần tư cuối nó là 1. Một đường ở một phần tư là trung bình. Diện tích giữa đường ấy và số đếm ở phía dưới và phía trên bằng nhau. Phải: p nhân 1 trừ p theo p. Đường cong bắt đầu ở 0, đạt 0,25 ở một nửa, và lại bằng 0 ở 1."

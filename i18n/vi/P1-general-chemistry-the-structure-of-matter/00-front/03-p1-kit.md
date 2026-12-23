@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và trang an toàn
 source: content/P1-general-chemistry-the-structure-of-matter/00-front/03-p1-kit.md
-source_hash: 96f64b3f
+source_hash: cc3fa452
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Trong lúc làm bài thực hành, trong phòng không có trẻ dưới sáu tu
 ## Đổ bỏ
 
 - **Vào bồn rửa, hết cốc này mới đến cốc khác, cùng với nhiều nước:** các dung dịch của Chương 2, 3 và 9, và cồn y tế của Chương 14. Thứ nào cũng đổ ngay trong ngày làm bài của nó, trước khi bắt đầu bài sau.
-- **Vào thùng rác:** dầu đã thấm bằng giấy, bóng bay và mọi mảnh của chúng, tăm đã gói trong giấy, và vụn bút chì. Giấy ướt cồn y tế thì phải xả dưới vòi nước trước.
+- **Vào thùng rác:** bóng bay và mọi mảnh của chúng, tăm đã gói trong giấy, và vụn bút chì. Giấy dính dầu cũng bỏ vào đó, nhưng phải làm ướt bằng nước và cho vào túi buộc kín trước, vì giấy dính dầu để thành đống có thể tự nóng lên (@sec:air-heap của tập F2). Để nó xa mọi vật nóng. Giấy ướt cồn y tế thì phải xả dưới vòi nước trước.
 - **Đến nơi thu gom pin cũ:** viên pin 9 V, có dán băng dính lên hai cực, vì hai cực của nó ở gần nhau và một đồng xu có thể nối chúng lại. Các viên pin 1,5 V cũng đến đó.
 - **Giữ lại:** đồng xu, đất nặn, lá đồng, phim, cân và đồng hồ đo, ở chỗ khô và ngoài tầm với của trẻ nhỏ.
 
