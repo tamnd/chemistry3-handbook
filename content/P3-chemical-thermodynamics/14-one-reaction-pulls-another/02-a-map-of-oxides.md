@@ -31,7 +31,7 @@ Here are the numbers, computed from a report of the Geological Survey of the Uni
 | 2 $\ce{CO}$ | −274.2 | −328.4 | −364.4 | −399.8 | −434.6 | −469.2 |
 | $\ce{CO2}$ | −394.4 | −395.2 | −395.6 | −395.9 | −396.1 | −396.2 |
 
-All values are in kJ for 1 mol of $\ce{O2}$. The two empty places are above the melting point of $\ce{PbO}$, where the report stops. The odd formula $\ce{Fe_{0.947}O}$ is no mistake. The oxide that holds iron with two charges always has a few empty places in its crystal, about one in twenty. Its name is wüstite, and the report measured the real solid.
+All values are in kJ for 1 mol of $\ce{O2}$. The two empty places are above the melting point of $\ce{PbO}$, where the report stops. The odd formula $\ce{Fe_{0.947}O}$ is no mistake. The oxide that holds iron with two charges always has a few empty places in its crystal, about one in twenty. Its name is wüstite, and the report measured the real solid. The oxides of lead are poisons, and here they are numbers only.
 
 @fig:cou-ellingham-turn is the map. High on the map are the metals that hold oxygen weakly. Far down are those that hold it hard. Copper is at the top and magnesium at the bottom.
 
@@ -106,7 +106,7 @@ Copper oxide is the first of your four, at every temperature, and it is first by
 
 ## Who takes from whom {#sec:cou-who-takes}
 
-Take two lines of the map at one temperature. The metal of the lower line takes the oxygen, and the metal of the upper line loses it. The gap is $\Delta G^\circ$ of the coupled reaction for 1 mol of $\ce{O2}$. No more is needed to answer questions like these:
+Take two lines of the map at one temperature. The metal of the lower line takes the oxygen, and the metal of the upper line loses it. The gap is $\Delta G^\circ$ of the coupled reaction for 1 mol of $\ce{O2}$. All of this stays on paper. Some mixtures of a metal powder with an oxide burn white-hot and throw melted metal. The gap answers questions like these:
 
 | At 1000 K | $\Delta G^\circ$, kJ/mol | Does it go? |
 | --- | --- | --- |
@@ -116,7 +116,7 @@ Take two lines of the map at one temperature. The metal of the lower line takes 
 | lead takes the oxygen of $\ce{Fe_{0.947}O}$ | $-238.0 + 398.0 = +160.0$ | no |
 | copper takes the oxygen of $\ce{ZnO}$ | $-191.0 + 495.4 = +304.4$ | no |
 
-@fig:cou-who-takes-from-whom has the gaps as arrows. All of this stays on paper. When the gap is large, a mixture of a metal powder with an oxide can burn white-hot and throw melted metal, and no water puts it out.
+@fig:cou-who-takes-from-whom has the gaps as arrows.
 
 ::: figure fig:cou-who-takes-from-whom {fig=p3-14-who-takes-from-whom width=1}
 A cut through the map at 1000 K. An arrow goes from the oxide that loses the oxygen down to the one that forms.

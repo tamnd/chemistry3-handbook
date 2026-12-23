@@ -44,6 +44,6 @@ If one of them was hard, here is what you need.
 
 ## Predict
 
-You heat four powders in four closed tubes with nothing else in them: copper oxide, tin oxide, zinc oxide and aluminium oxide. The tubes get hotter and hotter. Which oxide gives some of its oxygen away first?
+Suppose that a laboratory heats four powders in four closed tubes with nothing else in them: copper oxide, tin oxide, zinc oxide and aluminium oxide. The tubes get hotter and hotter. Which oxide gives some of its oxygen away first?
 
 Do this on paper only. Write down the order that you expect, and one reason. @sec:cou-oxygen-scale has the numbers.

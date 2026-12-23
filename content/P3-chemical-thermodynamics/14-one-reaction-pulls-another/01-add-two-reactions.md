@@ -2,7 +2,7 @@
 title: Add two reactions
 ---
 
-Tin ore is a brown stone, $\ce{SnO2}$. Tin melts in a kitchen oven, but no oven gets it out of this stone. Ask the tables at 1000 K, a bright red heat [@robie1995]:
+Tin ore is a brown stone, $\ce{SnO2}$. Tin melts at 505 K, far below a red heat, but even a red heat does not get it out of this stone. Ask the tables at 1000 K, a bright red heat [@robie1995]:
 
 $$ \ce{SnO2(s) -> Sn(l) + O2(g)} \qquad \Delta G^\circ = \qty{+367.3}{kJ/mol}. $$ {#eq:cou-tin}
 
@@ -10,7 +10,9 @@ That is a constant of $K = 6.5 \times 10^{-20}$. The stone does not split. Now l
 
 $$ \ce{2C(s) + O2(g) -> 2CO(g)} \qquad \Delta G^\circ = \qty{-399.8}{kJ/mol}. $$ {#eq:cou-coal}
 
-This one runs. Its constant is $7.6 \times 10^{20}$. One reaction makes $\ce{O2}$, and the other one uses it up. Write one below the other and add them. The oxygen stands on both sides and drops out:
+This one runs. Its constant is $7.6 \times 10^{20}$. Its gas is carbon monoxide. It has no smell, and it kills [@epaco2026]. So charcoal never burns in a house, a garage or a tent, and here it burns on paper only.
+
+One reaction makes $\ce{O2}$, and the other one uses it up. Write one below the other and add them. The oxygen stands on both sides and drops out:
 
 $$ \ce{SnO2(s) + 2C(s) -> Sn(l) + 2CO(g)} \qquad \Delta G^\circ = 367.3 - 399.8 = \qty{-32.5}{kJ/mol}. $$ {#eq:cou-sum}
 

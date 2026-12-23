@@ -113,7 +113,7 @@ Now think of the way out. The vapour comes to a cooler place together with the $
 
 ## The map is not a clock {#sec:cou-not-a-clock}
 
-At 298 K carbon has a lower line than $\ce{Cu2O}$, by 98.8 kJ for 1 mol of $\ce{O2}$. Mix the two powders and wait. In a year they are still two powders. Three pairs like this:
+At 298 K carbon has a lower line than $\ce{Cu2O}$, by 98.8 kJ for 1 mol of $\ce{O2}$. Two such powders that lie mixed in a jar are still two powders after a year. Three pairs like this:
 
 | At 298 K | $\Delta G^\circ$ for 1 mol of $\ce{O2}$, kJ/mol | What we see | Why |
 | --- | --- | --- | --- |
@@ -160,7 +160,7 @@ What leaves the furnace is water. But the hydrogen has to come from somewhere. I
 ::: check chk:line-that-falls
 1. A reaction makes 3 mol of gas from 1 mol of gas. Does its line on the map rise or fall? Is it steeper than the line of $\ce{2C + O2 -> 2CO}$?
 2. @fig:cou-check-carbon has the two lines of an invented metal M and of carbon. From which temperature on can carbon make M? What does a pump change?
-3. At 1000 K a gas has 50 % $\ce{CO}$ and 50 % $\ce{CO2}$. You hold a piece of iron and a piece of $\ce{Fe2O3}$ in it. What happens to each one?
+3. At 1000 K a gas has 50 % $\ce{CO}$ and 50 % $\ce{CO2}$. A piece of iron and a piece of $\ce{Fe2O3}$ lie in it. What happens to each one?
 :::
 
 ::: figure fig:cou-check-carbon {fig=p3-14-check-carbon width=0.8}

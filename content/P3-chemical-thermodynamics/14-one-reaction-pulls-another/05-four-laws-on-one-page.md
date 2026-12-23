@@ -67,7 +67,7 @@ The four laws know no molecules. They would be the same if matter had no atoms, 
 | It goes uphill. Is there a way? | a second reaction that shares a substance | 14 |
 
 ::: check chk:four-laws
-1. A large battery charges the small battery of a phone through a cable. In each of them runs a reaction, and the one in the phone goes uphill. What do the two reactions share? What happens when you cut the cable?
+1. A large battery charges the small battery of a phone through a cable. In each of them runs a reaction, and the one in the phone goes uphill. What do the two reactions share? What happens when you pull the plug?
 2. Which of the four laws does each of these break? A cup heats itself and cools the room. A lamp shines for ever with no supply. A crystal has $S = \qty{-3}{J/(mol.K)}$ at 10 K in its table.
 3. Two reactions in one solution have no substance in common. One has $\Delta G^\circ = \qty{-200}{kJ/mol}$ and the other one $+5$. Does the first one move the balance of the second?
 :::

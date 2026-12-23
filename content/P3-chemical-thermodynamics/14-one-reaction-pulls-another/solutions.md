@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:four-laws
-1. The electrons. One battery gives them off and the other one takes them, and the cable carries them. When you cut it, both reactions stop, and the one in the phone does not run back, because its electrons have no way either.
+1. The electrons. One battery gives them off and the other one takes them, and the cable carries them. When you pull the plug, both reactions stop, and the one in the phone does not run back, because its electrons have no way either.
 2. The second law; the first law; the third law together with the second: from 0 at 0 K the entropy can only rise with the temperature.
 3. No. Each one goes to its own $Q_\mathrm{r} = K$. The first one can warm the solution, and then the $K$ of the second changes a little with the temperature. That is all.
 :::
