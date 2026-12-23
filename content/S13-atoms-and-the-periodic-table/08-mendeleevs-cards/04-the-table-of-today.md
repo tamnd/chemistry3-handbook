@@ -5,7 +5,7 @@ title: The table of today
 @fig:men-table-of-today hangs in schools all over the world. It has 118 cells now and not 63. Still it is the same idea: along a row you count up, and in a column stand things that are alike.
 
 ::: figure fig:men-table-of-today {fig=s13-08-table-of-today width=1}
-The table with its 118 elements. Hydrogen has a colour of its own, because it is a non-metal over a column of metals. The white cells are elements that nobody has ever seen as a piece. They were made only in amounts too small to see.
+The table with its 118 elements. Hydrogen has a colour of its own, because it is a non-metal over a column of metals. The white cells are elements that nobody has ever seen as a piece. There was never enough of them in one place to see.
 :::
 
 ::: definition def:men-periodic-table (Periodic table) {lean="none: a definition, with nothing to prove"}
@@ -30,7 +30,7 @@ A **group** is a column of the periodic table. There are 18 groups, counted from
 
 How do you remember which is which? A group is a family, and the members stand *under* each other as in a family tree. A period is a stretch of time, and you read it from left to right like a line of text.
 
-So germanium stands in period 4 and group 14. Two numbers are enough to find any cell, as on a chessboard or in a cinema.
+So germanium stands in period 4 and group 14. Two numbers are enough to find any cell of the large block, as on a chessboard or in a cinema. The two rows below the block come in @sec:men-what-has-changed.
 
 @fig:men-cell-reader takes the cell of germanium apart. Every table looks a little different, so do this with each new table: look for the whole number first. It goes up by one from cell to cell. In some tables the last elements have a second whole number, in brackets, in place of the mass.
 
@@ -80,13 +80,13 @@ In some books the columns have Roman numbers and a letter. @fig:men-two-ways-to-
 Two ways to number the columns. The numbers from 1 to 18 are the ones that this book uses. The older ones have A for the main groups and B for the metals in the middle. Three columns share VIIIB.
 :::
 
-The older way has one advantage. For the columns with an A, the number is the one of our staircase: phosphorus stands in VA and makes $\ce{P2O5}$, with five oxygen atoms for two atoms of phosphorus. It is the number of outer electrons too, for all but helium (Chapter 6). It has one disadvantage. In some books of other countries the letters A and B are exchanged for some columns. Whoever says "group 13" is understood everywhere.
+The older way has one advantage. For the columns IA to VIIA the number is the one of our staircase of the oxides: phosphorus stands in VA and makes $\ce{P2O5}$, with five oxygen atoms for two atoms of phosphorus. It is the number of outer electrons too (Chapter 6). It has one disadvantage. In some books of other countries the letters A and B are exchanged for some columns. Whoever says "group 13" is understood everywhere.
 
 ## Metal, non-metal, and the border {#sec:men-the-border}
 
 Of the 97 cells with a colour in @fig:men-table-of-today, 74 are metals. That is about three quarters. The metals are on the left and in the middle, the non-metals are at the top right, and between them runs a border like stairs. Boron, silicon, germanium, arsenic, antimony and tellurium stand along it. They are the ones that shine and break.
 
-The border is not sharp. You have seen it with your twelve samples: selenium shines a little, and graphite conducts well. Other books colour some cells along the stairs in another way. That is no mistake of theirs. Nature has made no line there. We have drawn one because it helps.
+The border is not sharp. You have seen it with your twelve samples: selenium shines a little, and graphite conducts and is no metal. Other books colour some cells along the stairs in another way. That is no mistake of theirs. Nature has made no line there. We have drawn one because it helps.
 
 The empty frame of the beginning is full, and you can read the place of the picture: period 4, group 14, on the stairs, a grey thing that shines and breaks. Only one question is left, and it is a large one. *Why* does the beat come back? The table does not say it. It only shows that it does.
 

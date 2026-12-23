@@ -6,14 +6,14 @@ from _s13_08 import no
 from chb.figlib import FULL, figure, tint
 
 THREE = (("ekacadmium", ("mass about 155", "density about 11", "oxide with one O"), "a place under cadmium"),
-         ("gas y", ("lighter than hydrogen,", "mass at most 0.4", "said to be in the sun"), "no place in the table"),
-         ("gas x", ("mass about one millionth", "of hydrogen,", "said to be everywhere"), "no place in the table"))
+         ("gas y", ("lighter than hydrogen,", "mass at most 0.4", "said to be in the sun"), "a new place at the edge"),
+         ("gas x", ("mass about one millionth", "of hydrogen,", "said to be everywhere"), "a new place at the edge"))
 
 
 @figure("s13-08-forecasts-that-failed", size=(FULL, 2.3), kind="drawing",
         alt="Three slips with a cross. Ekacadmium: mass about 155, density about 11, an oxide with one oxygen; a place under cadmium. Gas y: "
-            "lighter than hydrogen, mass at most 0.4, said to be in the sun; no place in the table. Gas x: mass about one millionth of "
-            "hydrogen, said to be everywhere; no place in the table.")
+            "lighter than hydrogen, mass at most 0.4, said to be in the sun; a new place at the edge. Gas x: mass about one millionth of "
+            "hydrogen, said to be everywhere; a new place at the edge.")
 def failed(c):
     page(c, FULL, 2.3)
     for k, (name, lines, place) in enumerate(THREE):
