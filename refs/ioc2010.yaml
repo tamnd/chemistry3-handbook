@@ -7,4 +7,4 @@ number: Intergovernmental Oceanographic Commission, Manuals and Guides 56
 year: 2010
 url: https://www.teos-10.org/pubs/TEOS-10_Manual.pdf
 open: true
-note: Table D.3 on page 144 has the Reference Composition of sea water, 13 ions and 2 molecules, from the paper of Millero and others of 2008, which is not open. The data set sea-water-reference of P2 comes from it.
+note: Table D.3 on page 144 has the Reference Composition of sea water, 13 ions and 2 molecules, from the paper of Millero and others of 2008, which is not open. The data set sea-water-reference of P2 comes from it. A1 Chapter 9 takes the ratio of chloride to bromide from it.

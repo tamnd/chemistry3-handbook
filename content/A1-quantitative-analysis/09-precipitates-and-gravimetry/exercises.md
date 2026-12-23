@@ -172,7 +172,7 @@ The sulfur of a fuel is burned, caught as sulfate and weighed as barium sulfate.
 Part II began with Chapter 4, and it ends here. The mass balance and the equilibrium constant have carried all six chapters. @fig:grv-part-two-map shows which question leads to which chapter.
 
 ::: figure fig:grv-part-two-map {fig=a1-09-part-two-map width=1}
-Six chapters around one flask. Follow the question on the arrow.
+Six chapters around one flask. Each arrow leads to a chapter and its question.
 :::
 
 Six questions stand below, one for each chapter from 4 to 9. For each of them say only *where you would look*, and which single number you would ask for first. The solutions have our choice.

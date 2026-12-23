@@ -20,7 +20,7 @@ def grain(c, x, y, nx, ny, holes=(), turn=0.0):
         return x + p * u - q * v, y + p * v + q * u
     c.polygon([at(-m, -m), at((nx - 1) * A + m, -m), at((nx - 1) * A + m, (ny - 1) * A + m), at(-m, (ny - 1) * A + m)], fill="#F8FAFC", color="#64748B", width=0.9)
     for i, j in holes:
-        c.polygon([at((i + s) * A, (j + t) * A) for s, t in ((-0.5, -0.5), (0.5, -0.5), (0.5, 0.5), (-0.5, 0.5))], fill="#93C5FD", color=None)
+        c.polygon([at((i + s) * A, (j + t) * A) for s, t in ((-0.5, -0.5), (0.5, -0.5), (0.5, 0.5), (-0.5, 0.5))], fill="#93C5FD", color="#93C5FD", width=0.5)
     for i in range(nx):
         for j in range(ny):
             if (i, j) not in holes:
@@ -41,12 +41,12 @@ def three(c):
         c.text(((i + 0.5) * s, 7.0), STRUT + f"\\textbf{{{name}}}")
         n, rng, x0 = {"Cl": 0, "Ag": 0}, np.random.default_rng(3), i * s
         if name == "P":
-            jobs = [(x0 + 0.95 + 1.3 * p + rng.uniform(-0.12, 0.12), 1.95 + 1.28 * q + rng.uniform(-0.12, 0.12), 4, 2, (), rng.uniform(-0.7, 0.7)) for q in range(4) for p in range(3)]
+            jobs = [(x0 + 0.95 + 1.3 * p + rng.uniform(-0.03, 0.03), 1.95 + 1.28 * q + rng.uniform(-0.1, 0.1), 4, 2, (), rng.uniform(-0.28, 0.28)) for q in range(4) for p in range(3)]
         elif name == "Q":
             jobs = [(x0 + 1.75, 2.65, 8, 6, (), 0.12), (x0 + 2.65, 5.1, 8, 6, (), -0.1)]
         else:
             hole = tuple((p, q) for p in (2, 3) for q in (1, 2, 3))
-            jobs = [(x0 + 1.25, 2.4, 6, 5, hole, 0.15), (x0 + 3.25, 2.75, 6, 5, hole, -0.3), (x0 + 1.3, 4.75, 6, 5, hole, -0.18), (x0 + 3.2, 5.15, 6, 5, hole, 0.25)]
+            jobs = [(x0 + 1.17, 2.4, 6, 5, hole, 0.12), (x0 + 3.3, 2.75, 6, 5, hole, -0.2), (x0 + 1.18, 4.75, 6, 5, hole, -0.15), (x0 + 3.3, 5.15, 6, 5, hole, 0.18)]
         for job in jobs:
             got = grain(c, *job)
             assert got["Cl"] == got["Ag"]

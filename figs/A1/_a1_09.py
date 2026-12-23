@@ -37,7 +37,7 @@ def salt(c, x, y, nx, ny, a=0.24, holes=(), guests=(), start=0, anion="Cl"):
     m, count = 0.62 * a, {anion: 0, "Ag": 0}
     c.polygon([(x - m, y - m), (x + (nx - 1) * a + m, y - m), (x + (nx - 1) * a + m, y + (ny - 1) * a + m), (x - m, y + (ny - 1) * a + m)], fill="#F8FAFC", color=RIM, width=0.9)
     for i, j in holes:
-        c.polygon([(x + (i + s) * a, y + (j + t) * a) for s, t in ((-0.5, -0.5), (0.5, -0.5), (0.5, 0.5), (-0.5, 0.5))], fill="#BFDBFE", color=None)
+        c.polygon([(x + (i + s) * a, y + (j + t) * a) for s, t in ((-0.5, -0.5), (0.5, -0.5), (0.5, 0.5), (-0.5, 0.5))], fill="#BFDBFE", color="#BFDBFE", width=0.5)
     for i in range(nx):
         for j in range(ny):
             if (i, j) in holes:

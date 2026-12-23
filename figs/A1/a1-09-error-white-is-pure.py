@@ -19,7 +19,7 @@ def water(c, x, y, r=0.1):
             "two silver ions and three water molecules.")
 def powders(c):
     page(c, FULL, H)
-    s, a = W / 2, 0.4
+    s, a = W / 2, 0.36
     for i in (0, 1):
         x0 = i * s
         x = x0 + 1.75
@@ -35,11 +35,11 @@ def powders(c):
         got = salt(c, ox, oy, nx, ny, a, holes=hole)
         assert got["Cl"] == got["Ag"]
         if i:
-            for u, v in ((-0.55, 0.12), (0.32, -0.52)):
+            for u, v in ((-0.45, 0.15), (0.2, -0.42)):
                 ball(c, cx + u, cy + v, "guest", a)
-            for u, v in ((-0.12, 0.12 + 0.4), (0.55, 0.18)):
+            for u, v in ((-0.1, 0.5), (0.5, 0.1)):
                 ball(c, cx + u, cy + v, "Ag", a)
-            for u, v in ((-0.12, 0.02), (-0.3, -0.45), (0.22, 0.42)):
+            for u, v in ((0.0, 0.03), (-0.3, -0.38), (0.18, 0.4)):
                 water(c, cx + u, cy + v)
     y = 1.45
     c.text((0.5 * s, y), STRUT + "pure")

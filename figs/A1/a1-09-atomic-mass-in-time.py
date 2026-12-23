@@ -16,7 +16,7 @@ ROWS = ((1905, 107.930, None), (1961, 107.870, 0.003), (1967, 107.868, 0.001), (
 def years(c):
     page(c, FULL, H)
     f = ph.Frame(c, (1900, 2030), (107.86, 107.94), box=(1.45, 1.0, 13.0, 6.4))
-    f.axes("", "", "", "", xticks=(1900, 1925, 1950, 1975, 2000, 2025), yticks=(107.86, 107.88, 107.90, 107.92, 107.94), grid=True)
+    f.axes("", "", "", "", xticks=(1900, 1925, 1950, 1975, 2000, 2025), yticks=(107.86, 107.88, 107.90, 107.92, 107.94), yticklabels=("107.86", "107.88", "107.90", "107.92", "107.94"), grid=True)
     c.text((1.5, 6.95), STRUT + "molar mass of silver, g/mol", pos="right", color="mutedtext")
     c.text((7.2, 0.3), STRUT + "year", color="mutedtext")
     way = [f(1961, ROWS[1][1]), f(1967, ROWS[1][1]), f(1967, ROWS[2][1]), f(1981, ROWS[2][1]), f(1981, ROWS[3][1]), f(2026, ROWS[4][1])]

@@ -14,8 +14,8 @@ def error(f):
     return 100 * BALANCE * f / ASKED
 
 
-POINTS = ((0.1091, "$\\mathrm{K}$ in $\\mathrm{KB(C_6H_5)_4}$", "right"), (0.2032, "$\\mathrm{Ni}$, organic partner", "right"), (0.2474, "$\\mathrm{Cl^-}$ in $\\mathrm{AgCl}$", "left"),
-          (0.4116, "$\\mathrm{SO_4^{2-}}$ in $\\mathrm{BaSO_4}$", "right"), (0.6994, "$\\mathrm{Fe}$ in $\\mathrm{Fe_2O_3}$", "right"), (0.7147, "$\\mathrm{Ca}$ in $\\mathrm{CaO}$", "left"))
+POINTS = ((0.1091, "$\\mathrm{K}$ in $\\mathrm{KB(C_6H_5)_4}$", "right"), (0.2032, "$\\mathrm{Ni}$", "left"), (0.2474, "$\\mathrm{Cl^-}$ in $\\mathrm{AgCl}$", "right"),
+          (0.4116, "$\\mathrm{SO_4^{2-}}$ in $\\mathrm{BaSO_4}$", "right"), (0.6994, "$\\mathrm{Fe}$ in $\\mathrm{Fe_2O_3}$", "left"), (0.7147, "$\\mathrm{Ca}$ in $\\mathrm{CaO}$", "right"))
 assert [round(error(f), 1) for f, _, _ in POINTS] == [0.2, 0.4, 0.5, 0.8, 1.4, 1.4]
 
 

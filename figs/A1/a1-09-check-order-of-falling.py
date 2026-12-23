@@ -29,10 +29,10 @@ def three(c):
     page(c, FULL, H)
     for i, (name, mix) in enumerate(FLASKS):
         x0 = 0.75 + 4.3 * i
-        f = ph.Frame(c, (0, 40), (0, 16), box=(x0, 1.1, x0 + 3.7, 5.5))
+        f = ph.Frame(c, (0, 40), (0, 16), box=(x0, 1.1, x0 + 3.45, 5.5))
         f.axes("", "", "", "", xticks=(0, 10, 20, 30, 40), yticks=(0, 4, 8, 12, 16), grid=True)
         vs = sorted({0.3 + 0.1 * k for k in range(398)} | {e + 0.01 * k for e in ENDS[name] for k in range(-40, 41)})
         c.path([f(v, silver_curve(v, V0, 0.1, {k: n / V0 for k, n in mix.items()})) for v in vs], color=TITRANT, width=1.7)
-        c.text((x0 + 1.85, 6.1), STRUT + f"\\textbf{{{name}}}")
+        c.text((x0 + 1.72, 6.1), STRUT + f"\\textbf{{{name}}}")
     c.text((0.75, 6.1), STRUT + "pAg", color="mutedtext")
     c.text((6.9, 0.3), STRUT + "silver nitrate, 0.100 mol/L, in mL", color="mutedtext")

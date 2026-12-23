@@ -27,7 +27,8 @@ def line(c):
     for k in range(25):
         y = 35.26 + 0.01 * k
         c.segment(f(132.70, y), f(132.90, y), color="light", width=0.8 if k % 4 == 0 else 0.35)
-    f.axes("", "", "", "", xticks=(132.70, 132.75, 132.80, 132.85, 132.90), yticks=(35.26, 35.30, 35.34, 35.38, 35.42, 35.46, 35.50), grid=False)
+    f.axes("", "", "", "", xticks=(132.70, 132.75, 132.80, 132.85, 132.90), yticks=(35.26, 35.30, 35.34, 35.38, 35.42, 35.46, 35.50), xticklabels=("132.70", "132.75", "132.80", "132.85", "132.90"),
+           yticklabels=("35.26", "35.30", "35.34", "35.38", "35.42", "35.46", "35.50"), grid=False)
     c.text((1.5, 6.9), STRUT + "molar mass of chlorine, g/mol", pos="right", color="mutedtext")
     c.text((6.15, 0.3), STRUT + "g of silver chloride from 100 g of silver", color="mutedtext")
     f.curve(chlorine, 132.70, 132.90, color=ANALYTE, width=1.9)

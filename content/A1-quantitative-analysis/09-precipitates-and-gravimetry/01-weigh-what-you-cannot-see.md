@@ -70,7 +70,7 @@ You would perhaps like a solid that is nearly all analyte. For the balance it is
 A good balance in a laboratory is sure of a difference to about 0.2 mg. This error sits in the mass of the *solid*. In the mass of the ion it is $F$ times as large, and $F$ is always smaller than one. With a small factor, much solid comes from little analyte, and the same 0.2 mg count for less (@fig:grv-heavy-partner).
 
 ::: figure fig:grv-heavy-partner {fig=a1-09-lighter-share-better width=1}
-What an error of 0.2 mg on the balance does to 10 mg of the analyte, for solids with different factors. The point for potassium is the best of these, with 0.2 percent.
+What an error of 0.2 mg on the balance does to 10 mg of the analyte, for solids with different factors. The nickel is caught by a large organic partner. The point for potassium is the best of these, with 0.2 percent.
 :::
 
 The potassium salt in the figure is a good example. The partner is a boron atom with four rings of carbon and hydrogen round it. From 10 mg of potassium the chemist gets 92 mg of solid, and that is easy to weigh.

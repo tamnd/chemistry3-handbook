@@ -27,5 +27,5 @@ def stairs(c):
     c.text((7.0, 0.3), STRUT + "silver nitrate, 0.100 mol/L, in mL", color="mutedtext")
     vs = sorted({0.3 + 0.25 * k for k in range(399)} | {e + 0.02 * k for e in ENDS for k in range(-50, 51)})
     c.path([f(v, pag(v)) for v in vs], color=TITRANT, width=1.9)
-    for v, y, t in ((12.5, 14.6, "iodide falls"), (37.5, 11.4, "bromide falls"), (62.5, 9.0, "chloride falls"), (88, 3.2, "silver is left over")):
+    for v, y, t in ((14, 15.35, "iodide falls"), (37.5, 11.4, "bromide falls"), (62.5, 9.0, "chloride falls"), (88, 3.2, "silver is left over")):
         c.text(f(v, y), STRUT + t, color=ANALYTE if v < 80 else TITRANT)

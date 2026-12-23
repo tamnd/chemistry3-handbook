@@ -43,4 +43,4 @@ def roads(c):
     q = next(p for p in pts if p[1] > 5.2)
     c.text((q[0] - 0.2, 5.4), STRUT + "birth of seeds", pos="left", color=TITRANT)
     lines(c, x0 + 1.9, 4.2, ("few seeds,", "large crystals"))
-    lines(c, 11.6, 3.0 + 1.9, ("many seeds,", "small grains"))
+    lines(c, 11.2, 2.2, ("many seeds,", "small grains"))
