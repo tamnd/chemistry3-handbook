@@ -24,7 +24,7 @@ Try the next two steps yourself before you read them. The fifth picture has Al 2
 A *stack* is a pile on which you put things only on the top and take them only from the top. What was put down last is taken away first.
 :::
 
-The idea is older than most computers. Alan Turing described it in 1946 and used the words "bury" and "unbury". In 1955 Klaus Samelson and Friedrich Bauer in Munich had the same idea and called the thing a cellar [@wikipediastackdatatype2026]. They all had the problem of the bracket: to finish what is inside before going on with what is outside.
+The idea is older than most computers. Alan Turing described it in 1946 and used the words "bury" and "unbury". In 1955 Klaus Samelson and Friedrich Bauer in Munich had the same idea and called the thing a cellar [@wikipediastackdatatype2026]. None of them thought of chemistry. But each had to finish something inside before he could go on with what was outside, and a bracket asks for the same.
 
 Now the rules. They are for one group, a formula without a dot. Somebody who knows no chemistry can follow them.
 

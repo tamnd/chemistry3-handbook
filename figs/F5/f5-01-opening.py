@@ -27,7 +27,7 @@ def opening(c):
     c.polygon([(a, y - 0.08), (a + w, y - 0.08), (a + w, y + 1.18), (a, y + 1.18)], fill="#FFFDF5", color=CHOSEN, width=2.0)
     c.text((a + w / 2, y + 0.55), tt("H"), size="Large")
     c.text((6.73, 4.68), STRUT + "the strip: seven characters in a row")
-    c.arrow((12.3, y + 0.55), (12.95, y + 0.55), color="muted", width=1.4)
+    c.arrow((12.95, y + 0.55), (12.3, y + 0.55), color="muted", width=1.4)
     c.text((a + w / 2, 0.95), STRUT + "An H. How many of them?", color=CHOSEN)
     c.text((a + w / 2, 0.4), STRUT + "The answer comes two characters later.", color=RAW)
 
