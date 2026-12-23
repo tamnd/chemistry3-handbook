@@ -2,7 +2,7 @@
 # The still picture is figs/A1/a1-05-one-drop-one-point.py.
 inputs:
   - key: v
-    label: {en: "Base added", vi: "Thể tích bazơ thêm vào"}
+    label: {en: "Base added", vi: "Base đã thêm"}
     unit: "mL"
     min: 0
     max: 30
@@ -24,19 +24,19 @@ readout:
 say:
   start:
     en: "No base is in the flask yet. Nearly all of the acid is there as molecules."
-    vi: "Trong bình chưa có bazơ. Hầu hết axit còn ở dạng phân tử."
+    vi: "Trong bình chưa có base. Hầu hết acid còn là phân tử."
   work:
     en: "Each drop turns the same number of molecules into ions, and the pH moves little."
-    vi: "Mỗi giọt biến cùng một số phân tử thành ion, và pH thay đổi ít."
+    vi: "Mỗi giọt biến cùng một số phân tử thành ion, và pH nhúc nhích rất ít."
   near:
     en: "Few molecules are left. A drop takes a larger and larger part of them, so the pH climbs faster and faster."
-    vi: "Phân tử còn rất ít. Mỗi giọt lấy đi một phần càng lúc càng lớn, nên pH tăng càng lúc càng nhanh."
+    vi: "Phân tử còn rất ít. Mỗi giọt lấy đi một phần càng lúc càng lớn trong số ấy, nên pH leo càng lúc càng nhanh."
   equal:
     en: "The equivalence point. The base is as much as the acid was, and nearly everything is ions."
-    vi: "Điểm tương đương. Lượng bazơ bằng lượng axit ban đầu, và hầu như tất cả là ion."
+    vi: "Điểm tương đương. Lượng base bằng lượng acid lúc đầu, và hầu như tất cả là ion."
   after:
     en: "No acid is left to take the new hydroxide. It stays free and sets the pH."
-    vi: "Không còn axit để nhận hydroxide mới. Nó ở dạng tự do và quyết định pH."
+    vi: "Không còn acid để nhận hydroxide mới. Nó vẫn tự do và quyết định pH."
 # By another way: the balance of the charges with the constants, halved 170 times on [H3O+] with 50 digits.
 checks:
   - in: {v: 0}

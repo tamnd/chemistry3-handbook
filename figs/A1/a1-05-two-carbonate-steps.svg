@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure a1-05-two-carbonate-steps from figs/A1/a1-05-two-carbonate-steps.py, function steps; fig:abt-carbonate-steps -->
-<metadata id="m3-figure">{"name": "a1-05-two-carbonate-steps", "source": "figs/A1/a1-05-two-carbonate-steps.py", "function": "steps", "labels": ["fig:abt-carbonate-steps"], "sha256": "203c28129f4dc01c7f00a3f66d2129cf5cfd55d9eab6a27d758871312c72be82", "kind": "graph", "alt": "A falling curve from pH 11.5 with a low step at 12.5 mL and pH 8.3 and a second step at 25 mL and pH 4.0. A strip under the curve names the partners: carbonate and hydrogencarbonate up to 12.5 mL, hydrogencarbonate and carbon dioxide up to 25 mL, then extra acid."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-two-carbonate-steps", "source": "figs/A1/a1-05-two-carbonate-steps.py", "function": "steps", "labels": ["fig:abt-carbonate-steps"], "sha256": "b5388d48fd7c2d673ac3b4911cbb850109a921bb24d03f0e012dc901a3a95c7d", "kind": "graph", "alt": "A falling curve from pH 11.5 with a low step at 12.5 mL and pH 8.3 and a second step at 25 mL and pH 4.0. A strip under the curve names the partners: carbonate and hydrogencarbonate up to 12.5 mL, hydrogencarbonate and carbon dioxide up to 25 mL, then extra acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

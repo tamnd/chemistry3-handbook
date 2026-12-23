@@ -1,0 +1,49 @@
+# A2, chapter 12. The two hands of carvone, to turn one by one. The places of the atoms are those of structures/carvone-r.yaml, turned
+# so that the molecule lies well, with the centre (atom 5) at zero. The (S) form has the other sign in each first coordinate. The six
+# distances are computed again from the turned coordinates at each step. The still picture is figs/A2/a2-12-mirror-keeps-distances.py.
+uses: space
+inputs:
+  - key: turnr
+    label: {en: "Turn R, degrees", vi: "Xoay ngang R, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tiltr
+    label: {en: "Tilt R, degrees", vi: "Nghiêng R, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+  - key: turns
+    label: {en: "Turn S, degrees", vi: "Xoay ngang S, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilts
+    label: {en: "Tilt S, degrees", vi: "Nghiêng S, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: most
+    label: {en: "Largest difference in the table, in Å", vi: "Chênh lệch lớn nhất trong bảng, tính bằng Å"}
+    unit: ""
+    digits: 2
+  - key: apart
+    label: {en: "With one centre on the other: mean way from an atom to its twin, in Å", vi: "Khi đặt hai tâm chồng lên nhau: khoảng cách trung bình từ một nguyên tử đến nguyên tử tương ứng, tính bằng Å"}
+    unit: ""
+    digits: 2
+say:
+  all:
+    en: "The six distances of R and S stay equal. The mean way would be 0 if one molecule lay on the other."
+    vi: "Sáu khoảng cách của R và S luôn bằng nhau. Khoảng cách trung bình sẽ là 0 nếu hai phân tử trùng khít lên nhau."
+checks:
+  - in: {turnr: 0, tiltr: 0, turns: 0, tilts: 0}
+    out: {most: 0, apart: 3.8441818181818, say: all}
+  - in: {turnr: 40, tiltr: -30, turns: -75, tilts: 20}
+    out: {most: 0, apart: 2.4458294694426, say: all}
+  - in: {turnr: 0, tiltr: 0, turns: 180, tilts: 0}
+    out: {most: 0, apart: 1.4978181818182, say: all}

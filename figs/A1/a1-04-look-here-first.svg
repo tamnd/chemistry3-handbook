@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure a1-04-look-here-first from figs/A1/a1-04-look-here-first.py, function look; fig:spc-look-here -->
-<metadata id="m3-figure">{"name": "a1-04-look-here-first", "source": "figs/A1/a1-04-look-here-first.py", "function": "look", "labels": ["fig:spc-look-here"], "sha256": "b84a997278e10d60521097433e4d11c4eaaa072992512f9331db854e6f47cfe7", "kind": "structure", "alt": "The skeleton of citric acid. Three blue patches mark the OH of the three acid groups, each beside a double-bonded oxygen. The fourth OH, on the middle carbon atom, is in a dashed grey ring."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-look-here-first", "source": "figs/A1/a1-04-look-here-first.py", "function": "look", "labels": ["fig:spc-look-here"], "sha256": "016600eb020eb209777918cbc5453ee996ab4b9afdbb99f74cad153e4df7d0fb", "kind": "structure", "alt": "The skeleton of citric acid. Three blue patches mark the OH of the three acid groups, each beside a double-bonded oxygen. The fourth OH, on the middle carbon atom, is in a dashed grey ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

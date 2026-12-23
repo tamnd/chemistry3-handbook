@@ -20,7 +20,7 @@ Two results have the same standard deviation $s$, and each has its own error.
 1. Their difference has the square $s^2 + s^2 = 2s^2$ (@eq:sca-squares-add). So it scatters by $\sqrt{2}\,s$ around zero.
 2. If the errors follow the bell, a value lies within 1.96 standard deviations of the middle in 95 of 100 cases.
 3. So in 95 of 100 pairs the two results lie closer together than
-$$ 1.96\,\sqrt{2}\,s = 2.8\,s. $$ {#eq:man-limit}
+$$ \qty{1.96}{}\,\sqrt{2}\,s = \qty{2.8}{}\,s. $$ {#eq:man-limit}
 4. For two results from one laboratory put $s = s_\mathrm{r}$. For one result from each of two laboratories put $s = s_\mathrm{R}$.
 :::
 

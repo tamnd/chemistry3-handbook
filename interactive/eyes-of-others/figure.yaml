@@ -1,0 +1,50 @@
+# F5, chapter 4. Three computed curves in two sets of colours, as the usual eye sees them, as an eye with a weak or a missing cone sees them, and in grey.
+# The matrices are those of Machado, Oliveira and Fernandes 2009. A distance of colours is the straight distance in CIELAB, white D65. The still picture is
+# figs/F5/f5-04-colour.py (f5-04-eyes-of-others). Nobody with other eyes has looked at this figure.
+inputs:
+  - key: set
+    label: {en: "Colours: 0 red, green and blue, 1 black, orange and blue", vi: "Màu: 0 là đỏ, lục, lam; 1 là đen, cam, lam"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: eyes
+    label: {en: "Eyes: 1 green cone weak, 2 missing, 3 red cone weak, 4 missing", vi: "Mắt: 1 là nón lục yếu, 2 thiếu, 3 là nón đỏ yếu, 4 thiếu"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+readout:
+  - key: other
+    label: {en: "Distance of the two closest colours for these eyes", vi: "Khoảng cách hai màu gần nhau nhất với mắt này"}
+    digits: 0
+  - key: grey
+    label: {en: "Smallest difference of lightness in grey", vi: "Chênh lệch độ sáng nhỏ nhất ở màu xám"}
+    digits: 0
+say:
+  lost:
+    en: "Two curves have almost the same colour for these eyes, and in grey all three are alike."
+    vi: "Với mắt này hai đường gần như cùng màu, và ở màu xám cả ba đường giống nhau."
+  weak:
+    en: "The colours are closer together than for the usual eye, and in grey all three are alike."
+    vi: "Các màu gần nhau hơn so với mắt thường gặp, và ở màu xám cả ba đường giống nhau."
+  clear:
+    en: "The three curves stay apart in all three pictures, because their lightness differs, too."
+    vi: "Ba đường vẫn tách nhau trong cả ba hình, vì độ sáng của chúng cũng khác nhau."
+checks:
+  - in: {set: 0, eyes: 1}
+    out: {other: 36.74281881509, grey: 0.9107317163695, say: weak}
+  - in: {set: 0, eyes: 2}
+    out: {other: 6.962902960027, grey: 0.9107317163695, say: lost}
+  - in: {set: 0, eyes: 3}
+    out: {other: 47.46506343886, grey: 0.9107317163695, say: weak}
+  - in: {set: 0, eyes: 4}
+    out: {other: 24.58543825314, grey: 0.9107317163695, say: weak}
+  - in: {set: 1, eyes: 1}
+    out: {other: 58.66359801939, grey: 24.63428361743, say: clear}
+  - in: {set: 1, eyes: 2}
+    out: {other: 59.43173086318, grey: 24.63428361743, say: clear}
+  - in: {set: 1, eyes: 3}
+    out: {other: 58.19860656242, grey: 24.63428361743, say: clear}
+  - in: {set: 1, eyes: 4}
+    out: {other: 58.42875170856, grey: 24.63428361743, say: clear}
