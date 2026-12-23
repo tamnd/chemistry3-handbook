@@ -1,0 +1,7 @@
+sample,hair,wash,ln_N0,ln_N0_q95,ln_Nend,ln_Nend_q95,ln_alpha,ln_alpha_q95,N0_low,N0_high,Nend_low,Nend_high
+UT,never bleached,plain solution,2.75,0.19,5.89,0.45,7.97,0.32,13,19,230,567
+UTS,never bleached,shampoo with silicones,0.43,0.46,2.89,0.72,7.78,0.75,0,2,9,37
+UTSC,never bleached,"shampoo, then conditioner",-0.40,0.73,2.62,0.56,7.53,0.62,0,1,8,24
+BL,bleached,plain solution,3.33,0.42,6.44,0.35,7.47,0.37,18,43,441,889
+BLS,bleached,shampoo with silicones,1.77,0.26,4.87,0.40,7.78,0.34,5,8,87,194
+BLSC,bleached,"shampoo, then conditioner",0.64,0.34,3.31,0.19,7.5,,1,3,23,33

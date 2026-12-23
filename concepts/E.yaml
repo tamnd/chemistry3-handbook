@@ -13,6 +13,14 @@
     en: [surfactants]
   home: E1/01-soap/02-a-molecule-with-two-ends
   prerequisites: [intermolecular-force]
+- id: cationic-surfactant
+  term:
+    en: cationic surfactant
+    vi: chất hoạt động bề mặt cation
+  forms:
+    en: [cationic surfactants]
+  home: E1/02-shampoo-and-conditioner/03-plus-on-minus
+  prerequisites: [surfactant, ion]
 - id: hard-water
   term:
     en: hard water
