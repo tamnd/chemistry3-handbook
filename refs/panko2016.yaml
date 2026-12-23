@@ -1,0 +1,11 @@
+key: panko2016
+type: preprint
+authors: [Raymond R. Panko]
+title: "What We Don't Know About Spreadsheet Errors Today: The Facts, Why We Don't Believe Them, and What We Need to Do"
+year: 2016
+arxiv: "1602.02601"
+url: https://arxiv.org/abs/1602.02601
+open: true
+note: "A talk at a conference of 2015 on the risks of spreadsheets. Its tables put many studies together: 94 percent of 85 spreadsheets in use had mistakes, and 3.9 percent of the cells were wrong in 14 studies in the laboratory with 967 people. People who inspected a sheet found 63 percent of the mistakes, and teams of three found 83 percent."
+uses:
+  F5/02: "How often spreadsheets are wrong, and how sure their authors are."

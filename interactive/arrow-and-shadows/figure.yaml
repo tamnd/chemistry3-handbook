@@ -9,23 +9,23 @@ inputs:
     start: 60
 readout:
   - key: level
-    label: {en: "First shadow, on the level axis", vi: "Bóng thứ nhất, trên trục ngang"}
+    label: {en: "First shadow, on the level axis", vi: "Cái bóng thứ nhất, trên trục ngang"}
     unit: ""
     digits: 3
   - key: upright
-    label: {en: "Second shadow, on the upright axis", vi: "Bóng thứ hai, trên trục đứng"}
+    label: {en: "Second shadow, on the upright axis", vi: "Cái bóng thứ hai, trên trục đứng"}
     unit: ""
     digits: 3
 say:
   pair:
     en: "At {twin}° the first shadow is the same. Only the second one tells the two arrows apart."
-    vi: "Ở {twin}° bóng thứ nhất vẫn như vậy. Chỉ bóng thứ hai phân biệt được hai mũi tên."
+    vi: "Ở {twin}° cái bóng thứ nhất vẫn như vậy. Chỉ cái bóng thứ hai phân biệt được hai mũi tên."
   zero:
     en: "The first shadow is nothing, and still the arrow is as long as before. It stands upright."
-    vi: "Bóng thứ nhất bằng không, mà mũi tên vẫn dài như trước. Nó đang đứng thẳng."
+    vi: "Cái bóng thứ nhất bằng không, mà mũi tên vẫn dài như trước. Nó đang đứng thẳng."
   one:
     en: "The arrow lies on the level axis. Here the first shadow tells everything."
-    vi: "Mũi tên nằm trên trục ngang. Ở đây bóng thứ nhất đã cho biết tất cả."
+    vi: "Mũi tên nằm trên trục ngang. Ở đây cái bóng thứ nhất đã cho biết tất cả."
 # By hand: cos 60 = 1/2 and sin 60 = sqrt(3)/2 = 0.8660254038. At 225 degrees both are -1/sqrt(2) = -0.7071067812.
 checks:
   - in: {a: 60}

@@ -3,7 +3,7 @@
 # picture is figs/F1/f1-10-wound-up.py.
 inputs:
   - key: k
-    label: {en: "Pace of the runner (Hz)", vi: "Nhịp của người chạy (Hz)"}
+    label: {en: "Pace of the runner (Hz)", vi: "Tần số của người chạy (Hz)"}
     min: 0
     max: 8
     step: 0.25
@@ -22,16 +22,16 @@ readout:
 say:
   slow:
     en: "He runs along with the tone of 3 Hz. Its arrow stands still at 2, and the other one circles around it."
-    vi: "Người này chạy cùng âm 3 Hz. Mũi tên của nó đứng yên ở 2, còn mũi tên kia quay quanh."
+    vi: "Người chạy đi cùng nốt 3 Hz. Mũi tên của nốt ấy đứng yên ở 2, còn mũi tên kia quay quanh nó."
   fast:
     en: "He runs along with the tone of 5 Hz. Its arrow stands still at 1, and the longer one circles around it."
-    vi: "Người này chạy cùng âm 5 Hz. Mũi tên của nó đứng yên ở 1, còn mũi tên dài hơn quay quanh."
+    vi: "Người chạy đi cùng nốt 5 Hz. Mũi tên của nốt ấy đứng yên ở 1, còn mũi tên dài hơn quay quanh nó."
   none:
     en: "Both arrows make whole turns for this runner, and nothing is left. There is no tone at this pace."
-    vi: "Với người chạy này cả hai mũi tên quay trọn số vòng, nên không còn lại gì. Không có âm nào ở nhịp này."
+    vi: "Với người chạy này, cả hai mũi tên quay trọn một số vòng, nên không còn lại gì. Không có nốt nào ở tần số này."
   rest:
     en: "A rest of {size} is left, though no tone has this pace. The arrows have not made whole turns. In a much longer record the rest is small."
-    vi: "Còn dư {size}, dù không âm nào có nhịp này. Các mũi tên chưa quay trọn số vòng. Với một bản ghi dài hơn nhiều thì phần dư nhỏ."
+    vi: "Còn lại {size}, dù không nốt nào có tần số này. Các mũi tên chưa quay trọn một số vòng. Với một bản ghi dài hơn nhiều thì phần còn lại nhỏ."
 # By hand: over whole seconds only the arrow that stands still is left, 2 or 1. At k = 4 and 0.5 s both arrows make half a turn, one with and
 # one against the clock. Half a turn has the mean 2/pi, upright: (1 - 2) 2/pi = -0.6366. At k = 2.5 and 1 s the arrows make 1/2 and 5/2 turns:
 # 2/pi (2 + 1/5) = 1.4006.
