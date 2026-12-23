@@ -28,7 +28,7 @@ A dear reagent and a cheap one, both invented. With too much of the cheap one al
 
 You did this in Chapter 6 yourself. The soda was the thing that you had weighed with care. So there was more vinegar than it needed, and the soda could react to the last grain.
 
-Fire is another case. A gas flame gets more air than it needs. If there is too little oxygen, a part of the carbon becomes carbon monoxide, CO. This gas is poisonous. You cannot see it and you cannot smell it [@epaco2026]. Here the excess of the air keeps people safe.
+Fire is another case. A gas flame gets more air than it needs. If there is too little oxygen, a part of the carbon becomes carbon monoxide, CO. This gas is poisonous. You cannot see it and you cannot smell it [@epaco2026]. The excess of air keeps this small, but only as long as fresh air comes into the room.
 
 ## One step further: start, change, end {#sec:run-start-change-end}
 

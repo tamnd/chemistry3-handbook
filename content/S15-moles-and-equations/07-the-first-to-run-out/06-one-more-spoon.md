@@ -29,7 +29,7 @@ Read this first. The danger is a gas that needs a way out, drops of vinegar in a
 - **Open cups only:** soda and vinegar never go together into a bottle, a jar or a bag that can be closed. The gas can burst it. This holds for every try of your own too.
 - **Air:** a window is open the whole time. Put in the soda in small portions. Your face stays beside the cup, never over it. Nobody smells a cup, because the gas lies in it for minutes and stings in the nose.
 - **Eyes:** everybody at the table wears safety glasses, also for the last spoon. If vinegar gets into an eye, rinse it at once with running water. Take contact lenses out after that, and somebody calls the poison centre while you rinse. Do not stop until the poison centre tells you to. When nobody is near, rinse for at least 15 minutes first and then call [@poisoncontrol2026].
-- **Skin:** rinse vinegar off with water.
+- **Skin and floor:** rinse vinegar off with water. Wipe up a spill at once, because a wet floor is slippery.
 - **Nothing else:** no cleaning product is on the table. Vinegar and a cleaner with bleach make a poisonous gas [@poisoncontrolvinegar2026]. So nothing from this lab meets a cleaner, not in the sink either. There is no flame and no heat.
 - **Not food:** nobody eats or drinks anything from this lab. The cups have the mark "lab, not food", and they do not go back to the kitchen. If somebody has swallowed some of it, rinse the mouth, do not make the person vomit, and call the poison centre [@poisoncontrolfirstaid2026].
 - **The scale:** a pocket scale can have a button battery. One that sticks in the throat of a child can do severe damage in two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
@@ -86,7 +86,7 @@ These are the causes that we expect, because nobody has sent us a result yet.
 - **All points lie much too low.** The gas still lies in the cups. Swirl slowly, wait, and weigh again.
 - **The flat part goes on rising.** Water and acid evaporate while you wait, and this adds to the loss. Give each cup the same time.
 - **The corner lies somewhere else.** Your vinegar may have more or less acid than its label says, or your 50 mL were not 50 mL. Weigh the vinegar next time.
-- **Cup 1 does not fizz with the last soda.** Was it all of the vinegar? A cup with less than 50 mL can run out earlier.
+- **Cup 1 does not fizz with the last soda.** Did all 50 mL of vinegar go in? A cup with less than 50 mL can run out earlier.
 
 ## Change one thing
 

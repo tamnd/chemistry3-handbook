@@ -131,13 +131,13 @@ The aluminium runs out. 18.9 g of Al₂O₃ can form, and 1.1 g of oxygen are le
 :::
 
 ::: answer exr:run-two-corners
-(b) The higher line is the one for NaHCO₃. (c) 3.4 g of NaHCO₃ and 2.0 g of CaCO₃. (d) One CaCO₃ takes two HCl for one CO₂.
+(b) Line A is NaHCO₃ and line B is CaCO₃. (c) 3.4 g of NaHCO₃ and 2.0 g of CaCO₃. (d) One CaCO₃ takes two HCl for one CO₂.
 :::
 
 ::: solution exr:run-two-corners
 (a) NaHCO₃ + HCl → NaCl + H₂O + CO₂. CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂.
 
-(b) and (c) For NaHCO₃ one goes with one. The corner is at 0.040 mol × 84.01 g/mol = 3.4 g, and the flat part at 0.040 mol × 44.01 g/mol = 1.8 g. For CaCO₃ the acid is enough for only 0.020 mol. The corner is at 0.020 mol × 100.1 g/mol = 2.0 g, and the flat part at 0.88 g. So the higher line is baking soda.
+(b) and (c) For NaHCO₃ one goes with one. The corner is at 0.040 mol × 84.01 g/mol = 3.4 g, and the flat part at 0.040 mol × 44.01 g/mol = 1.8 g. For CaCO₃ the acid is enough for only 0.020 mol. The corner is at 0.020 mol × 100.1 g/mol = 2.0 g, and the flat part at 0.88 g. So the higher line A is baking soda, and line B is CaCO₃.
 
 (d) Both cups have 0.040 mol of HCl. With NaHCO₃ each HCl gives one CO₂. With CaCO₃ two HCl are needed for one CO₂. So there is half as much gas.
 :::
@@ -243,7 +243,7 @@ C₃H₈ has a molar mass of 44.09 g/mol. For (b) look at @sec:run-too-much.
 
 (b) No flame waits until the last O₂ is gone. When it gets too little oxygen, a part of the carbon becomes CO. It is poisonous, and it can kill before anybody notices it, because nobody can see, taste or smell it [@epaco2026].
 
-(c) The people breathe the same air. So never use a flame in a tent, in a car or in any other closed place. Who feels dizzy or gets a headache near a flame goes out into the open air at once and calls the emergency number from there.
+(c) The people breathe the same air. So never use a flame in a tent, in a car or in any other closed place. When somebody feels dizzy or gets a headache near a flame, everybody goes out into the open air at once and calls the emergency number from there.
 :::
 
 ::: answer exr:run-draw-what-is-left

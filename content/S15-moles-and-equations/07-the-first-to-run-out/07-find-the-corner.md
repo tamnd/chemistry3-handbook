@@ -39,11 +39,11 @@ The table has the points of @fig:run-data-lab-corner. You need a pencil and a ru
 
 ## What we get
 
-The slope of the first line is 0.525 g of gas for each gram of soda. The sum promises 44.01/84.01 = 0.524. The mean of the last five points is 1.47 g. So the lines meet at 1.47/0.525 = 2.80 g of soda.
+The first line goes through zero, because no soda gives no gas. Its slope is 0.525 g of gas for each gram of soda. The sum promises 44.01/84.01 = 0.524. The mean of the last five points is 1.47 g. So the lines meet at 1.47/0.525 = 2.80 g of soda.
 
 This is 0.0333 mol of soda, and so 0.0333 mol of acid. Its mass is 0.0333 mol × 60.05 g/mol = 2.00 g. In 50.2 g of vinegar this is 4.0 percent. The height gives the same: 1.47 g of CO₂ is 0.0334 mol.
 
-You have got a corner of 2.7 g or of 2.9 g? That is fine. A line that is drawn by eye through points with a spread can be off by 0.1 g. Then your vinegar has between 3.8 and 4.1 percent.
+Did you get a corner at 2.7 g or at 2.9 g? That is fine. A line that is drawn by eye through points with a spread can be off by 0.1 g. Then your vinegar has between 3.8 and 4.1 percent.
 
 ## Why not read it from one cup?
 

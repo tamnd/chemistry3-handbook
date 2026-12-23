@@ -21,7 +21,7 @@ The section on two roads names a slip with a number, from a study in Cameroon [@
 
 Many books begin with the smallest quotient. It is quick, and it hides the question. Here it comes last, as a shorter way for a reader who can already say what is needed and what is there.
 
-@lab:run-five-cups works well when each of five groups does one cup, one group after the other. Please read the safety block to the class, and collect the predicted lines on the board before the first packet is opened. The room needs open windows. @lab:run-find-the-corner needs only paper and a ruler.
+@lab:run-five-cups works well when each of five groups does one cup, one group after the other. Please read the safety block to the class, and collect the predicted lines on the board before the first packet is opened. In a class everybody at the table needs glasses, and the two pairs of the list are only for a reader with a helper. The room needs open windows. @lab:run-find-the-corner needs only paper and a ruler.
 :::
 
 ## Where it goes

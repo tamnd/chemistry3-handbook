@@ -32,7 +32,7 @@ In the first three cups the soda runs out. Each further gram of soda gives 0.52 
 Add soda, and follow the point. The line goes up, and then it is flat. The two bars show what is left in the cup.
 :::
 
-So the line has a corner. It does not bend slowly, because nothing changes slowly here. Up to the corner the soda sets the limit. After it the acid does.
+So the line has a corner. It does not bend slowly, because the limit changes at one point. Up to the corner the soda sets the limit. After it the acid does.
 
 ## Where is the corner? {#sec:run-where-the-corner}
 
@@ -66,7 +66,7 @@ How can you find out which cup is which? Think of one last spoon. A spoon of vin
 The test with a last spoon. What makes the cup fizz again is the reagent that had run out.
 :::
 
-The test works for every such pair. Add a little of a reagent. If it starts again, this reagent had run out. You try it in @lab:run-five-cups, where the safety box comes first.
+The idea holds for every such pair. If a little more of one reagent makes it start again, this reagent had run out. You see it with soda and vinegar in @lab:run-five-cups, where the safety box comes first.
 
 ## All of it stops together {#sec:run-stops-together}
 
