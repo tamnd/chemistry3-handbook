@@ -56,9 +56,9 @@ say:
 # 59.38 / 124.32 = 48 percent. Half-life 15 h, one cup at 8: 90 x 0.5 = 45.
 checks:
   - in: {a: 1, b: 1, c: 1, d: 1, half: 5}
-    out: {night: 124.32, total: 360, share: 48, say: early}
+    out: {night: 124.31886640542699, total: 360, share: 48, say: early}
   - in: {a: 1, b: 1, c: 1, d: 0, half: 5}
-    out: {night: 64.94, total: 270, share: 53, say: last}
+    out: {night: 64.94101042064675, total: 270, share: 53, say: last}
   - in: {a: 1, b: 0, c: 0, d: 0, half: 15}
     out: {night: 45, total: 90, share: 100, say: last}
   - in: {a: 0, b: 0, c: 0, d: 0, half: 5}

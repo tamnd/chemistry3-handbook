@@ -40,10 +40,10 @@ say:
 # 10 g give 2.07 g, and 2.07 / 1002.07 = 0.2066 percent.
 checks:
   - in: {g: 30, w: 500}
-    out: {strength: 1.2267, solved: 6.21, ratio: 16.6667, say: inside}
+    out: {strength: 1.226763596135991, solved: 6.21, ratio: 16.666666666666668, say: inside}
   - in: {g: 60, w: 200}
-    out: {strength: 5.8469, solved: 12.42, ratio: 3.3333, say: outside}
+    out: {strength: 5.846907070897279, solved: 12.42, ratio: 3.3333333333333335, say: outside}
   - in: {g: 10, w: 1000}
-    out: {strength: 0.20657, solved: 2.07, ratio: 100, say: outside}
+    out: {strength: 0.20657239514205591, solved: 2.07, ratio: 100, say: outside}
   - in: {g: 40, w: 200}
-    out: {strength: 3.9754, solved: 8.28, ratio: 5, say: inside}
+    out: {strength: 3.975417706932974, solved: 8.28, ratio: 5, say: inside}
