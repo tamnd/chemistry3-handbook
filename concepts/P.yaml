@@ -889,7 +889,7 @@
     vi: nội năng
   forms:
     en: [internal energies]
-  home: P3/02-where-did-the-energy-go
+  home: P3/02-where-did-the-energy-go/02-one-account
   prerequisites: [state-function]
 - id: heat-capacity
   term:
@@ -897,7 +897,7 @@
     vi: nhiệt dung
   forms:
     en: [heat capacities]
-  home: P3/02-where-did-the-energy-go
+  home: P3/02-where-did-the-energy-go/04-two-heat-capacities
   prerequisites: [internal-energy, enthalpy]
 - id: reversible-process
   term:
@@ -1056,7 +1056,7 @@
     vi: hoạt độ
   forms:
     en: [activities]
-  home: P3/10-the-mixing-problem
+  home: P3/10-the-mixing-problem/03-two-lines-to-measure-from
   prerequisites: [fugacity]
 - id: activity-coefficient
   term:
@@ -1064,7 +1064,7 @@
     vi: hệ số hoạt độ
   forms:
     en: [activity coefficients]
-  home: P3/10-the-mixing-problem
+  home: P3/10-the-mixing-problem/03-two-lines-to-measure-from
   prerequisites: [activity]
 - id: ideal-solution
   term:
@@ -1072,7 +1072,7 @@
     vi: dung dịch lí tưởng
   forms:
     en: [ideal solutions]
-  home: P3/10-the-mixing-problem
+  home: P3/10-the-mixing-problem/01-half-of-each
   prerequisites: [solution, chemical-potential]
 - id: raoult-law
   term:
@@ -1080,7 +1080,7 @@
     vi: định luật Raoult
   forms:
     en: [law of Raoult]
-  home: P3/10-the-mixing-problem
+  home: P3/10-the-mixing-problem/01-half-of-each
   prerequisites: [ideal-solution, vapour-pressure]
 - id: henry-law
   term:
@@ -1088,7 +1088,7 @@
     vi: định luật Henry
   forms:
     en: [law of Henry]
-  home: P3/10-the-mixing-problem
+  home: P3/10-the-mixing-problem/02-a-few-among-many
   prerequisites: [raoult-law]
 - id: molality
   term:
@@ -1165,7 +1165,7 @@
     vi: tốc độ đầu
   forms:
     en: [initial rates]
-  home: P4/01-what-is-a-rate
+  home: P4/01-what-is-a-rate/04-the-first-minutes
   prerequisites: [rate-of-reaction]
 - id: isolation-method
   term:

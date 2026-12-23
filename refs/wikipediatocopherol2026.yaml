@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Tocopherol
 accessed: 2026-12-23
 open: true
 note: "The O-H bond of the tocopherols costs 323 kJ/mol, about 10 percent less than in most other phenols. Vitamin C gives the hydrogen back."
+uses:
+  O1/12: "The O-H bond of vitamin E, 323 kJ/mol, and vitamin C that gives the hydrogen back."
