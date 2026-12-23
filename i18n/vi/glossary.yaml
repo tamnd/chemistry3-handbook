@@ -752,6 +752,16 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: nonproprietary name
+    vi: tên chung
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: systematic element name
+    vi: tên hệ thống của nguyên tố
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
