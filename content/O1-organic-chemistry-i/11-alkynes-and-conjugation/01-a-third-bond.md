@@ -57,7 +57,7 @@ The ion that is left, $\ce{HC#C-}$, is called the ethynide ion. It is a carbon a
 
 ## Two more carbon atoms {#sec:cjg-longer}
 
-What does a particle with a free pair and a minus sign do when it meets a carbon atom that has a bromine on it? It does what any good nucleophile does (@def:sub-sn2). It comes from behind and pushes the bromide ion out, as in @fig:cjg-chain.
+What does a particle with a lone pair and a minus sign do when it meets a carbon atom that has a bromine on it? It does what any good nucleophile does (@def:sub-sn2). It comes from behind and pushes the bromide ion out, as in @fig:cjg-chain.
 
 ::: figure fig:cjg-chain {fig=o1-11-chain-gets-longer width=1}
 The ethynide ion and bromoethane give but-1-yne and a bromide ion.

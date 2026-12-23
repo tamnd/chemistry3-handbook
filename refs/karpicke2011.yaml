@@ -1,0 +1,14 @@
+key: karpicke2011
+type: article
+authors: [Jeffrey D. Karpicke, Janell R. Blunt]
+title: "Retrieval practice produces more learning than elaborative studying with concept mapping"
+journal: "Science"
+volume: 331
+number: 6018
+year: 2011
+pages: 772-775
+doi: 10.1126/science.1199327
+open: false
+note: "Practice in recalling a text of science gave more learning than drawing a map of its concepts with the book open. We read the abstract only."
+uses:
+  O1/00: recalling beats a map that is drawn with the book open

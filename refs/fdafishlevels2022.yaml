@@ -1,0 +1,11 @@
+key: fdafishlevels2022
+type: web
+title: "Mercury Levels in Commercial Fish and Shellfish (1990-2012)"
+publisher: "U.S. Food and Drug Administration"
+year: 2022
+url: https://www.fda.gov/food/environmental-contaminants-food/mercury-levels-commercial-fish-and-shellfish-1990-2012
+accessed: 2026-12-23
+open: true
+note: "A table of means in parts per million."
+uses:
+  I1/13: "The mean amount of mercury in eight kinds of fish."

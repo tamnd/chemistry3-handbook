@@ -1,0 +1,13 @@
+key: theilig1982
+type: report
+authors: [Eilene Theilig]
+title: A Primer on Sulfur for the Planetary Geologist
+publisher: NASA, written at Arizona State University
+number: Contractor Report 3594
+year: 1982
+url: https://ntrs.nasa.gov/citations/19820025583
+accessed: 2026-12-23
+open: true
+note: Table 4 has the viscosity of liquid sulfur, after Tuller 1954, from the measurements of Bacon and Fanelli of 1943. Table 2 has the mean number of S8 units in a chain, after MacKnight and Tobolsky 1965. We did not open the older works.
+uses:
+  I1/10: The viscosity and the chains of liquid sulfur, its melting point, its colours, and plastic sulfur.
