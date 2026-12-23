@@ -1,0 +1,53 @@
+# S2, chapter 6. One of four clear plastic cups: cold red, cold blue, warm red, warm blue. It was wiped dry at step 0. The drops come
+# only on the cold ones, and they are always clear. The number of drops is that of a drawing and was not counted: at first there are many
+# small drops, then they join. The steps have no minutes: in a quarter of an hour a real cup gets only a mist of tiny drops, and a drop
+# runs down only on a damp day. The still picture is figs/S2/s2-06-can-and-air.py, with the four cups side by side.
+inputs:
+  - key: cup
+    label: {en: "Cup", vi: "Cốc số"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: later
+    label: {en: "Later", vi: "Lâu hơn"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: drops
+    label: {en: "Drops on the outside", vi: "Số giọt nước ở mặt ngoài"}
+    digits: 0
+say:
+  coldstart:
+    en: "This cup is cold and wiped dry. Will drops come? What colour will they have? Guess, then let the time go on."
+    vi: "Cốc này lạnh và đã được lau khô. Có giọt nước nào xuất hiện không? Giọt nước sẽ có màu gì? Hãy đoán, rồi cho thời gian trôi."
+  warmstart:
+    en: "This cup is as warm as the room and wiped dry. Will drops come? Guess, then let the time go on."
+    vi: "Cốc này ấm bằng căn phòng và đã được lau khô. Có giọt nước nào xuất hiện không? Hãy đoán, rồi cho thời gian trôi."
+  small:
+    en: "Small drops are on the cold cup. They are clear. The drink inside has a colour."
+    vi: "Có những giọt nước nhỏ trên cốc lạnh. Chúng trong suốt. Còn nước uống bên trong thì có màu."
+  large:
+    en: "The drops join. Now there are fewer drops, and they are larger. They are still clear."
+    vi: "Các giọt nước nhập vào nhau. Bây giờ có ít giọt hơn, và giọt to hơn. Chúng vẫn trong suốt."
+  ring:
+    en: "On a damp day one drop runs down. The cold cup stands in a wet ring, and the ring is clear too."
+    vi: "Vào ngày ẩm, một giọt chảy xuống. Cốc lạnh đứng trong một vòng nước, và vòng nước cũng trong suốt."
+  dry:
+    en: "The warm cup stays dry. Now try a cold cup."
+    vi: "Cốc ấm vẫn khô. Bây giờ hãy thử một cốc lạnh."
+checks:
+  - in: {cup: 1, later: 0}
+    out: {drops: 0, cold: 1, say: coldstart}
+  - in: {cup: 1, later: 1}
+    out: {drops: 20, cold: 1, say: small}
+  - in: {cup: 2, later: 2}
+    out: {drops: 14, cold: 1, say: large}
+  - in: {cup: 2, later: 3}
+    out: {drops: 9, cold: 1, say: ring}
+  - in: {cup: 3, later: 0}
+    out: {drops: 0, cold: 0, say: warmstart}
+  - in: {cup: 4, later: 3}
+    out: {drops: 0, cold: 0, say: dry}

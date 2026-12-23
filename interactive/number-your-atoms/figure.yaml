@@ -1,0 +1,88 @@
+# Q1, chapter 12. The reader switches the lines between four carbon atoms on and off, and sees the table of zeros and ones and the four levels
+# with four electrons. The still picture is figs/Q1/q1-12-number-your-atoms.py with four such molecules.
+inputs:
+  - key: b12
+    label: {en: "Line from 1 to 2 (0 no, 1 yes)", vi: "Nét nối 1 với 2 (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: b13
+    label: {en: "Line from 1 to 3 (0 no, 1 yes)", vi: "Nét nối 1 với 3 (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: b14
+    label: {en: "Line from 1 to 4 (0 no, 1 yes)", vi: "Nét nối 1 với 4 (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: b23
+    label: {en: "Line from 2 to 3 (0 no, 1 yes)", vi: "Nét nối 2 với 3 (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: b24
+    label: {en: "Line from 2 to 4 (0 no, 1 yes)", vi: "Nét nối 2 với 4 (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: b34
+    label: {en: "Line from 3 to 4 (0 no, 1 yes)", vi: "Nét nối 3 với 4 (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: lines
+    label: {en: "Lines", vi: "Số nét nối"}
+    digits: 0
+  - key: first
+    label: {en: "<var>x</var> of the lowest level", vi: "<var>x</var> của mức thấp nhất"}
+    digits: 3
+  - key: sum
+    label: {en: "Sum of <var>x</var> over four electrons", vi: "Tổng <var>x</var> của bốn electron"}
+    digits: 3
+say:
+  none:
+    en: "No atom has a neighbour. The table is empty, and all four electrons stay at α."
+    vi: "Không nguyên tử nào có láng giềng. Bảng toàn số 0, và cả bốn electron ở lại mức α."
+  pieces:
+    en: "The drawing falls into pieces, and so does the table. Each piece has its own levels."
+    vi: "Hình vẽ tách thành nhiều mảnh, và bảng cũng vậy. Mỗi mảnh có các mức riêng."
+  full:
+    en: "Two levels below α are full. No electron is left over."
+    vi: "Hai mức nằm dưới α đã đầy. Không còn electron nào thừa."
+  halves:
+    en: "Two levels lie at α, and two electrons are left for them. They sit one in each, with parallel spins."
+    vi: "Có hai mức nằm đúng ở α, và còn hai electron cho hai mức đó. Mỗi mức nhận một electron, hai spin song song."
+  idle:
+    en: "The second level lies at α. The two electrons in it gain nothing."
+    vi: "Mức thứ hai nằm đúng ở α. Hai electron ở đó không được lợi gì."
+  all:
+    en: "Each atom is a neighbour of all others. No flat molecule has six equal bonds between four atoms, but the table does not object."
+    vi: "Mỗi nguyên tử là láng giềng của mọi nguyên tử khác. Không phân tử phẳng nào có sáu liên kết bằng nhau giữa bốn nguyên tử, nhưng cái bảng không phản đối."
+# From the functions of the figure programs in Python (figs/Q1/_q1_12.py).
+checks:
+  - in: {b12: 1, b13: 0, b14: 0, b23: 1, b24: 0, b34: 1}
+    out: {lines: 3, first: 1.61803398875, sum: 4.472135955, say: full}
+  - in: {b12: 1, b13: 1, b14: 1, b23: 0, b24: 0, b34: 0}
+    out: {lines: 3, first: 1.732050807569, sum: 3.464101615138, say: halves}
+  - in: {b12: 1, b13: 0, b14: 1, b23: 1, b24: 0, b34: 1}
+    out: {lines: 4, first: 2, sum: 4, say: halves}
+  - in: {b12: 1, b13: 1, b14: 1, b23: 1, b24: 0, b34: 0}
+    out: {lines: 4, first: 2.170086486626, sum: 4.962388608184, say: full}
+  - in: {b12: 1, b13: 1, b14: 1, b23: 1, b24: 0, b34: 1}
+    out: {lines: 5, first: 2.561552812809, sum: 5.123105625618, say: idle}
+  - in: {b12: 1, b13: 1, b14: 1, b23: 1, b24: 1, b34: 1}
+    out: {lines: 6, first: 3, sum: 4, say: all}
+  - in: {b12: 0, b13: 0, b14: 0, b23: 0, b24: 0, b34: 0}
+    out: {lines: 0, first: 0, sum: 0, say: none}
+  - in: {b12: 1, b13: 0, b14: 0, b23: 0, b24: 0, b34: 1}
+    out: {lines: 2, first: 1, sum: 4, say: pieces}
+  - in: {b12: 1, b13: 1, b14: 0, b23: 1, b24: 0, b34: 0}
+    out: {lines: 3, first: 2, sum: 4, say: pieces}

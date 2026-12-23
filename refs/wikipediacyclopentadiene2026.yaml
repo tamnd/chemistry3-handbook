@@ -1,0 +1,11 @@
+key: wikipediacyclopentadiene2026
+type: web
+title: "Cyclopentadiene"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Cyclopentadiene"
+accessed: 2026-12-23
+open: true
+note: "Its acid constant. The papers that the page cites were not opened."
+uses:
+  Q1/12: "The acid constant of cyclopentadiene, a pKa of 16."
