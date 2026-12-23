@@ -9,3 +9,5 @@ url: https://pubs.usgs.gov/of/1991/0183/report.pdf
 accessed: 2026-12-22
 open: true
 note: Table 2 has log K and the reaction enthalpy at 25 °C for the solids, ion pairs and complexes, and the coefficients of log K against the temperature for calcite and for carbon dioxide in water. The text has the formula for the activity coefficients.
+uses:
+  A1/06: "The first constant of carbonic acid at 25 °C and at 37 °C."

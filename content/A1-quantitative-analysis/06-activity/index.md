@@ -15,7 +15,7 @@ What happened? Before you read on, vote for one of the four:
 3. The salt pushed the equilibrium, as every added substance does.
 4. The meter is right, and nothing was wrong with the salt.
 
-You can rule out the second answer with a second beaker. Put the same salt into pure water, and the pH does not go down like this. The third one sounds learned. But which equilibrium? Sodium ions and chloride ions stand on neither side of the equation $\ce{H2PO4- + H2O <=> HPO4^2- + H3O+}$, so the rule of Le Chatelier has nothing to say about them. And the first answer has a hard time, because a dye that changes its colour with the pH tells the same story.
+You can rule out the second answer with a second beaker. Put the same salt into pure water, and the pH does not go down like this. The third one sounds learned. But which equilibrium? Sodium ions and chloride ions stand on neither side of the equation $\ce{H2PO4- + H2O <=> HPO4^2- + H3O+}$, so the rule of Le Chatelier has nothing to say about them. The first answer can be tested with a second meter of another make. A broken one would not agree with it.
 
 So it is the fourth. The salt takes no part in the reaction, and still it changes where the reaction stops. It does so by being a crowd. Until now, this book has treated ions as if each one swam alone in the water. In this chapter each ion gets its neighbours back.
 

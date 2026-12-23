@@ -8,3 +8,5 @@ year: 1985
 url: https://pubs.usgs.gov/publication/wsp2254
 open: true
 note: How a water analysis is made, checked and read. Page 9 has four analyses of river water, the data set rivers-hem-1985 of P2, and page 164 the test with the balance of the charges.
+uses:
+  A1/06: "The ionic strength of the Amazon and the Mississippi, from their lists of ions."

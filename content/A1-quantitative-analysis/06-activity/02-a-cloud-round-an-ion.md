@@ -2,11 +2,11 @@
 title: A cloud round an ion
 ---
 
-Most drawings of a salt solution show one ion with water round it. That is a good picture for the first moment. But put your finger on one sodium ion in 0.1 mol/L of table salt and look farther out than the water. The next ion is about two nanometres away, seven water molecules in a row. And it is not the same whether this next ion is a plus or a minus.
+Most drawings of a salt solution show one ion with water round it. That is a good picture for the first moment. But put your finger on one sodium ion in 0.1 mol/L of table salt and look farther out than the water. The ions there stand about two nanometres apart, seven water molecules in a row. And round your finger there are not as many plus ions as minus ions.
 
 ## A mean and not a shell {#sec:act-cloud}
 
-Two things act on the ions. Their charges sort them: a chloride ion likes to be near a sodium ion, in the sense that this costs less energy, and another sodium ion would rather be far away. And the heat mixes them again, all the time. If the charges won, you would have a crystal. If the heat won, each kind would be everywhere in equal numbers. In a solution neither of them wins. Take the place at 0.5 nm from a sodium ion in 0.1 mol/L of table salt. The simple theory of the crowd says that you find a chloride ion there 2.3 times more often than by chance, and another sodium ion only 0.4 times as often. At 2 nm the difference is 5 percent (@fig:act-cloud).
+Two things act on the ions. Their charges sort them: a chloride ion near a sodium ion has less energy than far away, and another sodium ion has more. And the heat mixes them again, all the time. If the charges won, you would have a crystal. If the heat won, each kind would be everywhere in equal numbers. In a solution neither of them wins. Take the place at 0.5 nm from a sodium ion in 0.1 mol/L of table salt. The simple theory of the crowd says that you find a chloride ion there 2.3 times more often than by chance, and another sodium ion only 0.4 times as often. At 2 nm the difference is 5 percent (@fig:act-cloud).
 
 ::: figure fig:act-cloud {fig=a1-06-cloud-round-one-ion width=1}
 Left: the mean of very many moments round one plus ion, as shades of the surplus of minus. Right: the same as two curves for 0.1 mol/L of salt with single charges. A value of 1 means "as often as by chance". Computed with the simplest theory, for ions without a size.
@@ -26,13 +26,12 @@ Ten moments round one plus ion, drawn by a computer with the chances of the simp
 One moment in space, for 0.1 mol/L of salt: one plus ion with its 60 nearest neighbours. Turn it, and count the ions inside the inner ball. Simulated with the chances of the simple theory.
 :::
 
-::: moving {fig=fig:act-space}
-Turn the ball so that you look at it from three sides. From each side the plus ion seems to have another nearest neighbour. Count inside the inner ball: the surplus there is small, and it takes the outer shell as well to make up for the charge of the middle.
-:::
+Turn the ball of @fig:act-space so that you look at it from three sides. From each side the plus ion seems to have another nearest neighbour. Then count inside the inner ball: the surplus there is small, and it takes the outer shell as well to make up for the charge in the middle.
 
 ## How far does the cloud reach? {#sec:act-size}
 
-If you put in more salt, two things happen. There are more ions to choose from, so the charge in the middle is balanced within a shorter distance. And the cloud gets thinner in the sense of narrower, not of weaker. The theory gives one number for its thickness, the distance at which the ring round the ion holds most of the surplus:
+If you put in more salt, there are more ions to choose from, so the charge in the middle is balanced within a shorter distance. The cloud gets narrower, and it does not get weaker. The theory gives one number for its thickness. Cut the cloud into thin shells like an onion: the shell at this distance holds more of the surplus than any other. About a quarter of the surplus lies inside it, and the rest outside.
+
 $$ \text{thickness} = \frac{\qty{0.304}{nm}}{\sqrt{I/(\qty{1}{mol/L})}} \qquad \text{(water, 25 °C)}. $$ {#eq:act-thickness}
 We say in a moment what $I$ is. For table salt it is the concentration. At 0.001 mol/L the cloud is 9.6 nm thick, more than 30 water molecules in a row. At 0.1 mol/L it is 0.96 nm, and at 1 mol/L 0.30 nm, one single water molecule (@fig:act-size). That last number is a warning. A cloud as thin as a molecule is no cloud any more, and a theory that speaks of one will not hold there.
 
@@ -44,9 +43,7 @@ The thickness of the cloud against the ionic strength, and some things of the sa
 The same ion in 0.01 and in 0.1 mol/L of salt with single charges. The dashed ring marks the thickness of the cloud. The surplus inside is drawn by the chances of the simple theory. Simulated.
 :::
 
-::: moving {fig=fig:act-crowd}
-Slide the salt from 0.001 up to 0.5 mol/L. The ring shrinks, and the ion in the middle has its surplus nearer. Before you let go, say where the ring will be when the salt is four times as much.
-:::
+In the web edition you move the salt of @fig:act-crowd from 0.001 up to 0.5 mol/L. The ring shrinks, and the ion in the middle has its surplus nearer. Before you let go, say where the ring will be when the salt is four times as much.
 
 ## A number for the crowd {#sec:act-strength}
 
