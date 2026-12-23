@@ -2,9 +2,11 @@
 title: Nothing gets lost
 ---
 
-Put an open cup with vinegar on a scale. Lay a spoon of baking soda beside it, on the same pan. The scale shows 118.0 g. Now tip the soda into the vinegar. It hisses, and foam climbs up the wall of the cup.
+Think of an open cup with vinegar on a scale. A spoon of baking soda lies beside it, on the same pan. The scale shows 118.0 g. Then the soda goes into the vinegar. It hisses, and foam climbs up the wall of the cup.
 
-Watch the display. It walks down: 117.5 g, 116.8 g, 116.1 g. You took nothing out of the cup. Still it gets lighter.
+The display walks down: 117.5 g, 116.8 g, 116.1 g. Nobody took anything out of the cup. Still it gets lighter.
+
+Do you want to see it yourself? @lab:lou-soda-and-vinegar has the way to do it, with the rules that keep you safe.
 
 ## The cup gets lighter {#sec:lou-cup}
 
@@ -90,5 +92,5 @@ So ask one question before you say that mass is lost or won. Which gas has left 
 :::
 
 ::: figure fig:lou-check-mass {fig=s15-06-check-mass width=1}
-For the first question. The molecules are carbon monoxide, CO, oxygen, O₂, and carbon dioxide, CO₂.
+For the first question. The molecules are carbon monoxide, CO, oxygen, O₂, and carbon dioxide, CO₂. In this chapter CO stands only on paper: it is a poisonous gas, and nobody can see or smell it [@epaco2026].
 :::

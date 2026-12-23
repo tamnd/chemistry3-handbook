@@ -37,7 +37,7 @@ The answers are: two and four; 44.01 g; 0.50 mol, because 9.0 g divided by 18.0 
 
 ## Predict
 
-You stir 5.0 g of baking soda into plenty of vinegar in an open cup. It foams for a while, and then it is quiet. You have weighed the cup before, with the vinegar and with the soda. How much less does the scale show at the end?
+Think of 5.0 g of baking soda in plenty of vinegar, in an open cup. It foams for a while, and then it is quiet. Somebody has weighed the cup before, with the vinegar and with the soda. How much less does the scale show at the end?
 
 - 0 g, because nothing gets lost;
 - about 0.3 g, because a gas has nearly no mass;
