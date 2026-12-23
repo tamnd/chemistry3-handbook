@@ -1,0 +1,4 @@
+# invented: three steps of A, B and C, one slow and two fast; the numbers are those of a known test for programs
+A -> B ; 0.04
+2 B -> B + C ; 3e7
+B + C -> A + C ; 1e4

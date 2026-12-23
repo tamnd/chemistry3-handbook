@@ -1,0 +1,56 @@
+# F5, chapter 9. The program looks for the 15 amounts of the well water. The reader sets the longest step, or takes the rule away.
+# The still picture is figs/F5/f5-09-steps.py (f5-09-cap-the-step), and the start is its blue line.
+inputs:
+  - key: cap
+    label: {en: "Longest step, in powers of ten", vi: "Bước dài nhất, tính bằng bậc luỹ thừa của mười"}
+    min: 0.5
+    max: 6
+    step: 0.5
+    start: 1
+  - key: rule
+    label: {en: "The rule holds (1 yes, 0 no)", vi: "Có áp dụng quy tắc không (1 có, 0 không)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: steps
+    label: {en: "Steps to the end (0: it never arrives)", vi: "Số bước để đến nơi (0: không bao giờ đến)"}
+    digits: 0
+  - key: asked
+    label: {en: "Length of the first step without a rule, in powers of ten", vi: "Độ dài bước đầu nếu không có quy tắc, tính bằng bậc luỹ thừa của mười"}
+    digits: 0
+say:
+  slow:
+    en: "Short steps are safe and slow. It arrives after {steps} steps."
+    vi: "Bước ngắn thì an toàn nhưng chậm. Đến nơi sau {steps} bước."
+  one:
+    en: "This is the rule of our program. It arrives after {steps} steps."
+    vi: "Đây là quy tắc của chương trình trong sách. Đến nơi sau {steps} bước."
+  fast:
+    en: "A little faster here, with {steps} steps. For another bottle it can be the other way round."
+    vi: "Ở đây nhanh hơn một chút, với {steps} bước. Với một chai khác có thể lại ngược lại."
+  far:
+    en: "Longer steps go past the answer and must come back. It takes {steps} steps."
+    vi: "Bước dài đi quá đáp án rồi phải quay lại. Mất {steps} bước."
+  lost:
+    en: "Without the rule the first step is hundreds of powers of ten long. No computer holds such a number, and the walk ends there."
+    vi: "Không có quy tắc, bước đầu tiên dài hàng trăm bậc luỹ thừa của mười. Không máy tính nào chứa nổi con số như vậy, và cuộc đi dừng tại đó."
+# Worked out in Python with another solver; the walk with the longest step 1 is also printed by the program 09-well: 14 steps.
+checks:
+  - in: {cap: 1, rule: 1}
+    out: {steps: 14, asked: 659.770641382, say: one}
+  - in: {cap: 0.5, rule: 1}
+    out: {steps: 17, asked: 659.770641382, say: slow}
+  - in: {cap: 2, rule: 1}
+    out: {steps: 13, asked: 659.770641382, say: fast}
+  - in: {cap: 2.5, rule: 1}
+    out: {steps: 12, asked: 659.770641382, say: fast}
+  - in: {cap: 5, rule: 1}
+    out: {steps: 16, asked: 659.770641382, say: far}
+  - in: {cap: 6, rule: 1}
+    out: {steps: 15, asked: 659.770641382, say: far}
+  - in: {cap: 1, rule: 0}
+    out: {steps: 0, asked: 659.770641382, say: lost}
+  - in: {cap: 4, rule: 0}
+    out: {steps: 0, asked: 659.770641382, say: lost}

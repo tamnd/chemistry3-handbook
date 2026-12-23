@@ -1,0 +1,15 @@
+key: dealbuquerque2024
+type: article
+authors: [Ana Carolina F. de Albuquerque, Lucas H. Martorano, Fernando M. dos Santos Jr.]
+title: "Are we still chasing molecules that were never there? The role of quantum chemical simulations of NMR parameters in structural reassignment of natural products"
+journal: Frontiers in Natural Products
+volume: 2
+pages: 1321043
+year: 2024
+doi: 10.3389/fntpr.2023.1321043
+url: https://doi.org/10.3389/fntpr.2023.1321043
+open: true
+accessed: 2026-12-23
+note: "We read the paper."
+uses:
+  A2/13: "How DP4 works, and how often it was right on 69 substances."

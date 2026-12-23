@@ -3,34 +3,34 @@
 # figs/P4/p4-01-start-by-hand.py: the chord to minute 5.
 inputs:
   - key: t
-    label: {en: "End of the chord, <var>t</var> (min)", vi: "Điểm cuối của dây cung, <var>t</var> (min)"}
+    label: {en: "End of the chord, <var>t</var> (min)", vi: "Điểm cuối của cát tuyến, <var>t</var> (min)"}
     min: 1
     max: 20
     step: 1
     start: 5
 readout:
   - key: chord
-    label: {en: "Slope of the chord", vi: "Độ dốc của dây cung"}
+    label: {en: "Slope of the chord", vi: "Độ dốc của cát tuyến"}
     unit: "mmol/(L min)"
     digits: 1
   - key: begin
-    label: {en: "True slope at the start", vi: "Độ dốc đúng lúc đầu"}
+    label: {en: "True slope at the start", vi: "Độ dốc thật lúc bắt đầu"}
     unit: "mmol/(L min)"
     digits: 1
   - key: middle
-    label: {en: "True slope at the mean concentration", vi: "Độ dốc đúng tại nồng độ trung bình"}
+    label: {en: "True slope at the mean concentration", vi: "Độ dốc thật tại nồng độ trung bình"}
     unit: "mmol/(L min)"
     digits: 1
 say:
   short:
     en: "Only {part} percent have reacted, and the chord is {low} percent too low for the start. With real readings the jumps would now be large."
-    vi: "Mới có {part} phần trăm đã phản ứng, và dây cung thấp hơn độ dốc lúc đầu {low} phần trăm. Với số đo thật, lúc này số nhảy sẽ lớn."
+    vi: "Mới có {part} phần trăm đã phản ứng, và cát tuyến thấp hơn độ dốc lúc đầu {low} phần trăm. Với số đo thật, lúc này các bước nhảy sẽ gây sai số lớn."
   some:
     en: "For the start the chord is {low} percent too low. For its own middle it is wrong by only {miss} percent."
-    vi: "So với lúc đầu, dây cung thấp hơn {low} phần trăm. So với điểm giữa của chính nó, nó chỉ sai {miss} phần trăm."
+    vi: "So với độ dốc lúc bắt đầu, cát tuyến thấp hơn {low} phần trăm. So với chỗ chính giữa của chính nó, nó chỉ sai {miss} phần trăm."
   long:
     en: "Now {part} percent have reacted. The chord is {low} percent too low for the start, and even for its middle it is {miss} percent too low."
-    vi: "Bây giờ {part} phần trăm đã phản ứng. Dây cung thấp hơn lúc đầu {low} phần trăm, và ngay cả so với điểm giữa nó cũng thấp hơn {miss} phần trăm."
+    vi: "Bây giờ {part} phần trăm đã phản ứng. Cát tuyến thấp hơn độ dốc lúc bắt đầu {low} phần trăm, và ngay cả so với chỗ chính giữa, nó cũng thấp hơn {miss} phần trăm."
 # By hand at t = 5: exp(-0.5) = 0.606531, so the end is at 48.5225, the chord is 31.4775/5 = 6.29551, the mean is 64.2612.
 checks:
   - in: {t: 5}
