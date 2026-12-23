@@ -8,7 +8,7 @@ title: Two Strips of Paper
 
 How well can a ruler compute a pH? You will read five values from a drawing like the one in @fig:spc-lab-strips, and then you compare them with the values from the halving.
 
-::: lab lab:spc-sliding-strips (Two sliding strips) {kind=activity materials=none}
+::: lab lab:spc-sliding-strips (Two sliding strips) {kind=activity kit=kitchen materials="paper 3 pieces"}
 
 ::: figure fig:spc-lab-strips {fig=a1-04-lab-strips width=1}
 What you draw. Left, the sheet with the two lines of $\ce{H3O+}$ and $\ce{OH-}$. Right, the strip with one corner and four arms. One unit is one centimetre in both.
@@ -21,7 +21,7 @@ What you draw. Left, the sheet with the two lines of $\ce{H3O+}$ and $\ce{OH-}$.
 
 **The strip.**
 
-3. Mark a corner in the middle of the clear sheet. From it, draw a level line of 7 cm to each side. From the same corner, draw two lines down at 45 degrees, one to each side.
+3. Mark a corner in the middle of a piece of baking paper, which lets the lines below it show through. From it, draw a level line of 7 cm to each side. From the same corner, draw two lines down at 45 degrees, one to each side.
 4. Write HA at the level arm on the left and at the falling arm on the right. Write A at the other two arms. Use two colours.
 5. Mark the point 0.3 cm below the corner. Round off both lines so that they go through it, and let them join the arms about one centimetre from the corner.
 6. Make a second strip in the same way, or trace the first one.
