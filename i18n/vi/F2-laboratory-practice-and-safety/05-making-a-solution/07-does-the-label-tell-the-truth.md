@@ -23,7 +23,7 @@ trong đó $m_\text{dd}$ là khối lượng của một phần dung dịch và 
 Hãy đọc phần này trước.
 
 - **Chất:** sodium chloride. Chín trong mười báo cáo gửi cơ quan quản lí hoá chất của châu Âu không xếp nó vào nhóm nguy hiểm nào, còn những báo cáo khác nói nó gây kích ứng mắt [@pubchem2026]. Hình cảnh báo cho điều này là dấu chấm than. Nếu dung dịch dính vào mắt, hãy rửa ngay dưới vòi nước chảy với thật nhiều nước, gọi số cấp cứu hoặc trung tâm chống độc trong lúc đang rửa, và không ngừng rửa cho đến khi họ bảo ngừng. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Không ai nếm dung dịch, vì đồ thuỷ tinh của phòng thí nghiệm trước đó đã đựng những thứ khác.
-- **Mối nguy hiểm:** thuỷ tinh mỏng. Một pipette hay cổ một chiếc bình có thể gãy trong tay và cứa rất sâu. Người đã qua huấn luyện chỉ cách gắn quả bóp, với bàn tay cầm sát đầu pipette. Bị đứt tay thì báo ngay cho người ấy.
+- **Mối nguy hiểm:** thuỷ tinh mỏng. Một pipette hay cổ một chiếc bình có thể gãy trong tay và cứa rất sâu. Người đã qua huấn luyện chỉ cách gắn quả bóp, với bàn tay cầm pipette sát ngay đầu gắn quả bóp. Bị đứt tay thì báo ngay cho người ấy.
 - **Không bao giờ dùng miệng.** Hút pipette thì dùng quả bóp, kể cả khi trong đó chỉ có nước muối (@sec:wei-pipette).
 - **Đeo:** kính bảo hộ suốt buổi, vì trong phòng còn có người khác đang làm việc.
 - **Đổ bỏ:** phòng thí nghiệm cho biết dung dịch phải bỏ vào đâu. Thuỷ tinh vỡ có thùng riêng.
