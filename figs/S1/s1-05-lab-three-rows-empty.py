@@ -10,7 +10,7 @@ ROWS = ("baking paper", "kitchen paper", "writing paper", "cotton", "card", "pla
 
 
 @figure("s1-05-lab-three-rows-empty", size=(FULL, 3.5), kind="drawing",
-        alt="An empty table. Its six rows are baking paper, kitchen paper, writing paper, cotton, card and plastic. Its three columns are clear, cloudy and dark, each with a small picture of a cat: bright, pale, and none.")
+        alt="An empty list. Its six rows are baking paper, kitchen paper, writing paper, cotton, card and plastic. Its three columns are clear, cloudy and dark, each with a small picture of a cat: bright, pale, and none.")
 def lab_three_rows_empty(c):
     page(c, FULL, 3.5)
     a = Art(c)

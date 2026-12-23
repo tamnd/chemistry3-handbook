@@ -36,7 +36,7 @@ def book(a, animal=True):
 
 
 @figure("s1-05-lab-picture-steps", size=(FULL, 2 * H), kind="story",
-        alt="Six pictures. One: a book lies open on the table with a picture of a cat; Mai and the grandfather are behind the table. Two: baking paper lies on the picture, and the cat is pale. Three: Mai makes a mark in the table with a pencil. Four: kitchen paper, writing paper, cotton and card lie side by side. Five: the hand of the grandfather lays the clear sheet on the picture. Six: Mai lifts the baking paper off the picture, and the cat is a soft grey shape.")
+        alt="Six pictures. One: a book lies open on the table with a picture of a cat; Mai and the grandfather are behind the table. Two: baking paper lies on the picture, and the cat is pale. Three: Mai makes a mark on her list with a pencil. Four: kitchen paper, writing paper, cotton and card lie side by side. Five: the hand of the grandfather lays the clear sheet on the picture. Six: Mai lifts the baking paper off the picture, and the cat is a soft grey shape.")
 def lab_picture_steps(c):
     page(c, FULL, 2 * H)
     boxes = strip(c, 3, FULL, H, y0=2.54 * H, wall=TOP, behind=lambda k, b: behind(k, b, c)) + strip(c, 3, FULL, H, first=4, wall=TOP)

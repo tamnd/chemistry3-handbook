@@ -57,7 +57,7 @@ Cloudy glass.
 :::
 
 ::: solution exr:clr-bathroom
-The glass lets the light in, and nobody can see you. Through clear glass people can look in. Through the board comes no light.
+The glass lets the light in, and nobody can see you. Through clear glass people can look in. No light comes through the board.
 :::
 
 ::: answer exr:clr-stone-place
@@ -121,5 +121,5 @@ The wooden chair goes in the middle. The wooden spoon goes in the hoop "made of 
 :::
 
 ::: solution exr:clr-own-hoops
-Ask two questions for each thing. The chair is made of wood, and you can sit on it. The spoon is only made of wood. You can only sit on the cushion. For the sock, both answers are no.
+Ask two questions for each thing. The chair is made of wood, and you can sit on it. The spoon is made of wood, but you do not sit on it. You can sit on the cushion, but it is not made of wood. For the sock, both answers are no.
 :::

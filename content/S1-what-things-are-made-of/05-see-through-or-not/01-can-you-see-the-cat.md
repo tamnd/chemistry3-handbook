@@ -16,7 +16,7 @@ The third sheet is thick card. You see no cat. We say: dark.
 
 "But the card is white!" says Teddy. That is true. In this book, "dark" means that you see nothing through it.
 
-Now try five sheets. Which ones are cloudy?
+Now look at five sheets. Which ones are cloudy?
 
 ::: figure fig:clr-slide-a-sheet {fig=s1-05-slide-a-sheet interactive=slide-a-sheet width=1}
 Five sheets, one after the other, on the same picture.
@@ -39,7 +39,7 @@ Clear, cloudy and dark.
 :::
 
 ::: note {for=parents}
-Ask: What can you still see? Do not say: Dark means black. A white card is dark too.
+Ask: What can you still see? Do not say: Dark means black. A white card is dark too. The clear plastic is only for the lab, and there you lay it yourself. A plastic bag or cling film is never for play, because it can close a nose and a mouth.
 :::
 
 ::: check chk:can-you-see-the-cat

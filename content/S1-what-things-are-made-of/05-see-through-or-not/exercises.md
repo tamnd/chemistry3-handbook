@@ -47,7 +47,7 @@ You lay four sheets of baking paper on a picture, one after the other. What do y
 :::
 
 ::: exercise exr:clr-i-spy {level=1 kind=context}
-A game for two. Look round the kitchen, and touch nothing. Take turns: find a clear thing, then a cloudy one, then a dark one. Which kind is easy to find?
+A game for you and a grown-up. Look round the kitchen when nobody cooks, and touch nothing. Take turns: find a clear thing, then a cloudy one, then a dark one. Which kind is easy to find?
 :::
 
 ::: exercise exr:clr-true-or-silly {level=1 kind=context}

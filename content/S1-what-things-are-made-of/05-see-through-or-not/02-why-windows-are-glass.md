@@ -26,7 +26,7 @@ Teddy sees the cat, and the rain stays out.
 
 Glass is clear, so Teddy sees the cat. Glass is waterproof, so the rain stays out.
 
-Now go back to the three windows and the cat. The first window is clear glass. The second is glass too, but cloudy glass. The third is closed with a board of wood.
+Now go back to the three windows and the cat. The first window is clear glass. The second is glass too, but cloudy glass. The third is closed with boards of wood.
 
 Where is a cloudy window better?
 
@@ -37,7 +37,7 @@ A bathroom window and a lampshade.
 In a bathroom you want light. But nobody should look in. The lampshade is cloudy too. Light comes through, and you do not see the bright lamp in it.
 
 ::: note {for=parents}
-Ask: Where do we want no clear window? Do not say: All glass is clear. Glass can break, so look at windows and do not knock on them. Lamps are only for looking.
+Ask: Where do we want no clear window? Do not say: All glass is clear. Glass can break, so look at windows and do not knock on them. Look out of a window with both feet on the floor. No chair and no box stands under a window. Lamps are only for looking. Nobody lays paper or cloth on a lamp, because it can get hot and start a fire.
 :::
 
 ::: check chk:why-windows-are-glass
