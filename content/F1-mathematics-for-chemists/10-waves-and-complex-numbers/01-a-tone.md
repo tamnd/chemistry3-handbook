@@ -28,7 +28,7 @@ Read the bracket from the inside. The product $\nu t$ is hertz times seconds, a 
 A tone has the amplitude 2.0 mV, the frequency 422 Hz and the phase zero. What does the instrument read 1.0 ms after the start?
 
 The swings since the start are $\qty{422}{Hz} \times \qty{0.0010}{s} = 0.422$, a bit less than half a swing. The angle is $2\pi \times 0.422 = 2.65$ in radians, and
-$$ s = \qty{2.0}{mV} \times \cos 2.65 = \qty{-1.8}{mV}. $$
+$$ s = \qty{2.0}{mV} \times \cos \qty{2.65}{} = \qty{-1.8}{mV}. $$
 The sign makes sense. After half a swing the tone is at the bottom, at $-2.0$ mV.
 :::
 

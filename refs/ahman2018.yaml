@@ -1,0 +1,12 @@
+key: ahman2018
+type: report
+authors: [Max Åhman, Olle Olsson, Valentin Vogl, Björn Nyqvist, Aaron Maltais, Lars J Nilsson, Karl Hallding, Kristian Skånberg, Måns Nilsson]
+title: Hydrogen steelmaking for a low-carbon economy
+publisher: Lund University and Stockholm Environment Institute, SEI working paper WP 2018-07
+year: 2018
+url: https://www.sei.org/wp-content/uploads/2018/09/hydrogen-steelmaking-for-a-low-carbon-economy.pdf
+accessed: 2026-12-24
+open: true
+note: "Read: Section 4.1 on hydrogen in place of coal, with water as the exhaust, and the footnote that takes 2 tonnes of carbon dioxide for each tonne of steel."
+uses:
+  S15/08: "Water leaves in place of carbon dioxide when hydrogen takes the oxygen from iron ore."

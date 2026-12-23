@@ -50,7 +50,7 @@ They would cancel if they were at the same distance. @fig:ray-paper-neutral show
 A neutral bit of paper under a balloon with minus charge. The charges in the paper shift, and the near pull wins over the far push. The shift is drawn much too large. In paper each charge stays within its own atom or molecule.
 :::
 
-So a charged balloon can pull any neutral thing: paper, dust, a wall, a thin stream of water. The home lab, @sec:paper-that-jumps, counts the bits of paper that jump. It has its own safety box.
+So a charged balloon can pull any neutral thing: paper, dust, a wall. The home lab, @sec:paper-that-jumps, counts the bits of paper that jump. It has its own safety box.
 
 ## How many went over? {#sec:ray-how-many}
 

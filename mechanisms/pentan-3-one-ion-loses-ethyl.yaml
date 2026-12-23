@@ -1,0 +1,12 @@
+# The ion of pentan-3-one with its single electron at the oxygen atom. The bond beside the carbon atom of the C=O breaks evenly.
+id: pentan-3-one-ion-loses-ethyl
+name: the ion of pentan-3-one loses an ethyl radical
+states:
+  - smiles: "[CH3:1][CH2:2][C:3](=[O+:6])[CH2:4][CH3:5]"
+    xy: {1: [-2, 0], 2: [-1, 0], 3: [0, 0], 4: [1, 0], 5: [2, 0], 6: [0, 1]}
+    arrows:
+      - {from: 6, to: 3-6, electrons: 1}
+      - {from: 3-4, to: 3-6, electrons: 1}
+      - {from: 3-4, to: 4, electrons: 1}
+  - smiles: "[CH3:1][CH2:2][C:3]#[O+:6].[CH2:4][CH3:5]"
+    xy: {1: [-2, 0], 2: [-1, 0], 3: [0, 0], 4: [1.7, 0], 5: [2.7, 0], 6: [0, 1]}
