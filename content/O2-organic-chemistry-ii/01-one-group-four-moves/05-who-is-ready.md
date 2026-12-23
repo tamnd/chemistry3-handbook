@@ -11,7 +11,7 @@ What do we put in order? We ask how *ready* a compound is for move A: how low th
 The first reason is space. @fig:mov-crowd has three molecules with C=O, drawn to one scale.
 
 ::: figure fig:mov-crowd {fig=o2-01-crowd-at-the-carbon width=1}
-Methanal, ethanal and acetone from above, with the size of each atom. The cross marks the carbon atom of C=O. See how much of its surroundings is covered.
+Methanal, ethanal and acetone from above, with the size of each atom: carbon is grey, oxygen red and hydrogen white. The cross marks the carbon atom of C=O. See how much of its surroundings is covered.
 :::
 
 In methanal two H atoms stand beside C=O, and an H atom is small. In ethanal one of them is a methyl group. In acetone there are two. A partner that comes from above still has room, because the molecule is flat. But after the addition the groups are pressed together: in @ex:mov-planar-to-tetrahedral the two methyl groups came closer by 0.10 Å, with the new partner beside them. The product is crowded, and so is the way to it. The larger the groups, the higher the hill.

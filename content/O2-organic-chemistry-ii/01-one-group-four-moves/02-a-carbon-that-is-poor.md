@@ -27,7 +27,7 @@ $$ \frac{q}{e} = \frac{\mu/\mathrm{D}}{4.80 \times d/\text{Å}}. $$ {#eq:mov-cha
 @fig:mov-two-points shows the picture behind it, and the example does the arithmetic.
 
 ::: figure fig:mov-two-points {fig=o2-01-two-points-and-a-length width=1}
-The model with two points. Above, a whole charge at each end would give 5.79 D. Below, the measured 2.33 D needs only 0.40 of it.
+The model with two points. Above, a whole charge at each end would give 5.78 D. Below, the measured 2.33 D needs only 0.40 of it.
 :::
 
 ::: example ex:mov-charge
@@ -35,9 +35,9 @@ The model with two points. Above, a whole charge at each end would give 5.79 D. 
 
 *Solution.* With @eq:mov-charge-in-e,
 $$ \frac{q}{e} = \frac{2.33}{4.80 \times 1.205} = 0.40. $$
-A whole charge at each end would give $4.80 \times 1.205 = 5.79$ D.
+A whole charge at each end would give $4.80 \times 1.205 = 5.78$ D.
 
-*Check.* The number must lie between 0, which is the case of ethene, and 1. It does. And $0.40 \times 5.79 = 2.32$ D, which is the measured value up to rounding.
+*Check.* The number must lie between 0, which is the case of ethene, and 1. It does. And $0.40 \times 5.78 = 2.31$ D, which is the measured value up to rounding.
 :::
 
 So the carbon atom of C=O has lost something like 0.4 of an electron. In O1 a map of the same kind had the charge 0.19 for chloromethane (@fig:sub-poor-end). C=O is about twice as one-sided.
@@ -50,7 +50,7 @@ There is a second way to say the same thing, and it needs no number. Take the us
 Two drawings of methanal. The double-headed arrow says that both describe one molecule. The first counts more, because each atom has eight electrons in it. The second shows where the molecule is poor.
 :::
 
-In the second drawing the carbon atom has only six electrons around it. By the rules of @sec:lew-two-drawings the first drawing counts more. But the second is not nothing. If it were nothing, the molecule would have almost no π part in its dipole. If it were everything, the dipole moment would be near 5.79 D. The measured value lies between the two.
+In the second drawing the carbon atom has only six electrons around it. By the rules of @sec:lew-two-drawings the first drawing counts more. But the second is not nothing. If it were nothing, the molecule would have almost no π part in its dipole. If it were everything, the dipole moment would be near 5.78 D. The measured value lies between the two.
 
 Take care not to go too far with this. It is tempting to say "40 % of the second drawing". The σ bond is pulled toward oxygen too, and the lone pairs of oxygen and the two C−H bonds have their own part in the dipole. So 0.40 is not the share of a drawing. It is a size for a map, and no more than that.
 
@@ -77,7 +77,7 @@ And still a hydroxide ion adds to the C=O of an aldehyde or a ketone, and it lea
 This is a point where a good student goes wrong. "Reactive" is not a property of a bond on its own. It is a property of a bond *and* a partner. C=C is ready for a proton or for bromine. C=O is ready for a pair.
 
 ::: check chk:mov-which-end
-1. @fig:mov-check-end shows a molecule of methanal between a sodium ion and a chloride ion. To which end of methanal does each ion go?
+1. @fig:mov-check-end shows a sodium ion, a chloride ion and a molecule of methanal with two empty places. To which end of methanal does each ion go?
 2. The dipole moment of a molecule AB is 1.2 D and its length is 1.25 Å. How large is $q/e$ in the model with two points?
 3. In a table you find that a certain molecule with a C=O group has no dipole moment at all, though each C=O in it is poor at carbon. How is this possible? Carbon dioxide helps.
 4. A friend says: "The second drawing of methanal is what the molecule looks like for 40 % of the time." Name two faults in this sentence.
