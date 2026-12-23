@@ -88,7 +88,7 @@ Bên trái là lượng calcite nhiều nhất mà 100 mL mỗi chất lỏng l�
 3. **Vì sao là đường thẳng?** Một mảnh phẳng tan từ hai mặt của nó. Nó mỏng dần đi, còn hai mặt thì giữ nguyên độ lớn cho đến gần cuối. Vậy hòn đá lúc nào cũng đưa ra cho acid cùng một diện tích. Nếu mỗi giờ mỗi milimét vuông mất cùng một khối lượng, thì khối lượng giảm theo một đường thẳng.
 4. **Tốc độ.** Đọc trên đường thẳng của bạn xem lúc nào khối lượng về không. Các điểm mô phỏng cho 10,5 giờ, còn giá trị thật trong chương trình là 10 giờ. Lấy bề dày ở bước 2. Với 0,35 mm và 10 giờ, mỗi mặt lùi vào 0,175 mm trong 36 000 s, tức là 4,9 nm mỗi giây.
 5. **Tốc độ tính bằng nguyên tử.** Trong calcite một cặp lớp cao 0,284 nm (@fig:sto-calcite). Vậy mỗi giây có 17 cặp lớp rời khỏi mỗi mặt. Trong hang ở Gibraltar, mười giây mới có một cặp đến. Cốc giấm của bạn sẽ phá công trình của cái hang nhanh hơn 170 lần so với lúc xây.
-6. **Acid có đủ không?** 0,25 g vỏ trứng cần 4,7 mmol proton, và 20 mL giấm có 17 mmol. Vậy chỉ dùng hết hơn một phần tư một chút. Dọc đường acid loãng dần, và đường thẳng của bạn có thể hơi cong ở cuối.
+6. **Acid có đủ không?** 0,25 g vỏ trứng cần 4,7 mmol proton, và 20 mL giấm có 17 mmol. Vậy chỉ dùng hết hơn một phần tư một chút. Trong lúc ấy acid loãng dần, và đường thẳng của bạn có thể hơi cong ở cuối.
 7. **Sau 24 giờ còn lại gì?** Không phải cả vỏ trứng đều là calcite. Hãy xem mẩu cuối cùng qua kính lúp. Nếu nó mềm thì đó không phải là đá.
 
 **Bài này không tìm ra điều gì.** Nó cho một tốc độ, của giấm nhà bạn, vỏ trứng của bạn và căn phòng của bạn. Nó không nói điều gì quyết định tốc độ ấy. Là quãng bơi của acid đến hòn đá, hay là bước phản ứng ngay trên mặt đá? Nếu khuấy làm mọi thứ nhanh hơn hẳn, thì quãng bơi có vai trò.

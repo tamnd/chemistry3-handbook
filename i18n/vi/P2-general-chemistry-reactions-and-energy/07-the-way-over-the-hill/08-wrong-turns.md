@@ -17,7 +17,7 @@ Không thêm chút nào. Toàn bộ nhiệt đến từ peroxide, mỗi mol 94,6
 ::: misconception mis:cat-can-start-anything (Chậm là một chuyện, lên dốc là chuyện khác)
 Ba chất lỏng đứng yên trong cốc: đường mía trong nước, peroxide 3 phần trăm, và nước tinh khiết. Một chất xúc tác có thể làm cho cốc thứ nhất tách đường, cốc thứ hai cho oxygen, và cốc thứ ba cho hydrogen và oxygen, tất cả trong bóng tối và ở nhiệt độ phòng, được không?
 
-Hai cốc đầu thì được. Chúng đi xuống dốc, và chúng chỉ chậm thôi. Nước thì khác. Tách một mol nước tốn 237 kJ năng lượng Gibbs, mà chất xúc tác thì không có năng lượng để cho (@sec:cat-one-side). Nhìn từ ngoài, ba cốc giống hệt nhau: chẳng có gì xảy ra. Dấu của $\Delta G$ phân biệt chúng. Một viên pin có thể trả giá cho cốc thứ ba, và ngay cả khi ấy, chất xúc tác trên mặt kim loại cũng chỉ làm cho nó nhanh hơn.
+Hai cốc đầu thì được. Chúng đi xuống dốc, và chúng chỉ chậm thôi. Nước thì khác. Tách một mol nước tốn 237 kJ năng lượng Gibbs, mà chất xúc tác thì không có năng lượng để cho (@sec:cat-one-side). Nhìn từ ngoài, ba cốc giống hệt nhau: chẳng có gì xảy ra. Dấu của $\Delta G$ phân biệt chúng. Một viên pin có thể cấp năng lượng cho cốc thứ ba, và ngay cả khi ấy, chất xúc tác trên mặt kim loại cũng chỉ làm cho nó nhanh hơn.
 :::
 
 ::: misconception mis:cat-a-trace-is-enough (Không bị tiêu thụ không có nghĩa là nhiều ít cũng như nhau)

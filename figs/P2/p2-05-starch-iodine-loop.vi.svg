@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.93pt" height="191.13pt" viewBox="0 0 371.93 191.13">
 <!-- figure p2-05-starch-iodine-loop from figs/P2/p2-05-starch-iodine-loop.py, function loop; fig:far-starch-iodine-loop -->
-<metadata id="m3-figure">{"name": "p2-05-starch-iodine-loop", "source": "figs/P2/p2-05-starch-iodine-loop.py", "function": "loop", "labels": ["fig:far-starch-iodine-loop"], "sha256": "ea7d294df4909e8e6e8ebd24218b0cb61ce63289e58a55dfe318d75e4ba1c542", "kind": "graph", "sidecar": "a3203195417e5a625404f0d091699c24440f0c533a1acaeaa3aeeabebc6916d6", "alt": "Two graphs with simulated values. Left: the absorbance falls from 0.47 at 8 degrees Celsius to 0.20 at 40 degrees on the way up, and rises again to 0.44 at 8 degrees on the way down. The two ways lie close together. Right: down less up at five temperatures. All five lie below zero, between minus 0.01 and minus 0.05, with a mean of minus 0.026."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-starch-iodine-loop", "source": "figs/P2/p2-05-starch-iodine-loop.py", "function": "loop", "labels": ["fig:far-starch-iodine-loop"], "sha256": "ea7d294df4909e8e6e8ebd24218b0cb61ce63289e58a55dfe318d75e4ba1c542", "kind": "graph", "sidecar": "03c0e3db6e91db23ad4443e7f632c80e826954ccf5efa1b67b93f08107ab854d", "alt": "Two graphs with simulated values. Left: the absorbance falls from 0.47 at 8 degrees Celsius to 0.20 at 40 degrees on the way up, and rises again to 0.44 at 8 degrees on the way down. The two ways lie close together. Right: down less up at five temperatures. All five lie below zero, between minus 0.01 and minus 0.05, with a mean of minus 0.026."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -98,7 +98,7 @@
 <path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.23 0.09 C 2.81 0.09 3.25 -0.11 3.55 -0.41 C 3.95 -0.8 4.12 -1.36 4.12 -1.91 C 4.12 -2.84 3.62 -3.92 2.25 -3.92 C 1.67 -3.92 1.19 -3.67 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.36 -2.91 3.36 -1.62 C 3.36 -0.5 2.78 -0.22 2.36 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.39 -5.89 C 2.3 -5.92 2.2 -5.91 2.11 -5.89 C 1.84 -5.48 1.44 -5 1.11 -4.64 C 1.17 -4.56 1.23 -4.5 1.31 -4.48 C 1.66 -4.69 1.95 -4.94 2.23 -5.23 C 2.5 -4.95 2.81 -4.7 3.16 -4.48 C 3.23 -4.5 3.31 -4.58 3.36 -4.64 C 3.05 -5 2.66 -5.47 2.39 -5.89 Z M 3.59 -6.36 L 3.12 -5.52 C 3.06 -5.42 3.05 -5.39 3.05 -5.31 C 3.05 -5.27 3.09 -5.22 3.14 -5.22 C 3.17 -5.22 3.23 -5.25 3.33 -5.36 L 4.05 -6.14 L 4.03 -6.22 C 3.88 -6.38 3.72 -6.38 3.67 -6.38 C 3.66 -6.38 3.61 -6.38 3.59 -6.36 Z M 3.59 -6.36 "/>
 </g>
 <g id="glyph-2-17">
-<path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.23 0.09 C 2.81 0.09 3.25 -0.11 3.55 -0.41 C 3.95 -0.8 4.12 -1.36 4.12 -1.91 C 4.12 -2.84 3.62 -3.92 2.25 -3.92 C 1.67 -3.92 1.19 -3.67 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.36 -2.91 3.36 -1.62 C 3.36 -0.5 2.78 -0.22 2.36 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 1.73 1.39 C 1.73 1.62 1.94 1.86 2.16 1.86 C 2.41 1.86 2.62 1.61 2.62 1.42 C 2.62 1.22 2.44 0.97 2.19 0.97 C 1.98 0.97 1.73 1.17 1.73 1.39 Z M 1.73 1.39 "/>
+<path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.23 0.09 C 2.81 0.09 3.25 -0.11 3.55 -0.41 C 3.95 -0.8 4.12 -1.36 4.12 -1.91 C 4.12 -2.84 3.62 -3.92 2.25 -3.92 C 1.67 -3.92 1.19 -3.67 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.36 -2.91 3.36 -1.62 C 3.36 -0.5 2.78 -0.22 2.36 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.12 -3.61 "/>
 </g>
 <g id="glyph-2-18">
 <path d="M 0.92 -0.84 C 0.66 -0.84 0.45 -0.66 0.45 -0.41 C 0.45 -0.14 0.69 -0.05 0.84 -0.02 C 1.02 0 1.17 0.05 1.17 0.27 C 1.17 0.45 0.84 0.86 0.39 0.97 C 0.39 1.06 0.41 1.12 0.47 1.19 C 1 1.09 1.52 0.66 1.52 0.03 C 1.52 -0.5 1.28 -0.84 0.92 -0.84 Z M 0.92 -0.84 "/>
@@ -243,37 +243,38 @@
 <use xlink:href="#glyph-2-9" x="47.358" y="74.622"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-10" x="41.955" y="182.853"/>
+<use xlink:href="#glyph-2-10" x="43.909" y="182.853"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="44.516" y="182.853"/>
-<use xlink:href="#glyph-2-12" x="48.595" y="182.853"/>
+<use xlink:href="#glyph-2-11" x="46.471" y="182.853"/>
+<use xlink:href="#glyph-2-12" x="50.55" y="182.853"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="53.478" y="182.853"/>
-<use xlink:href="#glyph-2-14" x="57.298" y="182.853"/>
-<use xlink:href="#glyph-2-13" x="61.377" y="182.853"/>
+<use xlink:href="#glyph-2-13" x="55.433" y="182.853"/>
+<use xlink:href="#glyph-2-14" x="59.253" y="182.853"/>
+<use xlink:href="#glyph-2-13" x="63.332" y="182.853"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="67.429" y="182.853"/>
-<use xlink:href="#glyph-2-16" x="70.91" y="182.853"/>
+<use xlink:href="#glyph-2-15" x="69.384" y="182.853"/>
+<use xlink:href="#glyph-2-16" x="72.865" y="182.853"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="77.64" y="182.853"/>
-<use xlink:href="#glyph-2-17" x="82.156" y="182.853"/>
-<use xlink:href="#glyph-2-13" x="86.655" y="182.853"/>
-<use xlink:href="#glyph-2-18" x="90.475" y="182.853"/>
+<use xlink:href="#glyph-2-8" x="79.595" y="182.853"/>
+<use xlink:href="#glyph-2-17" x="84.111" y="182.853"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="94.67" y="182.853"/>
-<use xlink:href="#glyph-2-19" x="101.721" y="182.853"/>
+<use xlink:href="#glyph-2-18" x="88.529" y="182.853"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-20" x="108.451" y="182.853"/>
-<use xlink:href="#glyph-2-7" x="113.084" y="182.853"/>
-<use xlink:href="#glyph-2-21" x="117.886" y="182.853"/>
-<use xlink:href="#glyph-2-5" x="122.385" y="182.853"/>
-<use xlink:href="#glyph-2-22" x="127.222" y="182.853"/>
+<use xlink:href="#glyph-2-2" x="92.715" y="182.853"/>
+<use xlink:href="#glyph-2-19" x="99.767" y="182.853"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-20" x="106.497" y="182.853"/>
+<use xlink:href="#glyph-2-7" x="111.129" y="182.853"/>
+<use xlink:href="#glyph-2-21" x="115.931" y="182.853"/>
+<use xlink:href="#glyph-2-5" x="120.43" y="182.853"/>
+<use xlink:href="#glyph-2-22" x="125.268" y="182.853"/>
 </g>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 228.62 -154.55 L 228.62 -8.76 " transform="matrix(0.995, 0, 0, -0.995, -4.551, 2.227)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 253.65 -154.55 L 253.65 -8.76 " transform="matrix(0.995, 0, 0, -0.995, -4.551, 2.227)"/>

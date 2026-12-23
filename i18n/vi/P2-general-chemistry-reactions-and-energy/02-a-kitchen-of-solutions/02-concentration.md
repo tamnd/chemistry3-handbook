@@ -1,7 +1,7 @@
 ---
 title: Nồng độ
 source: content/P2-general-chemistry-reactions-and-energy/02-a-kitchen-of-solutions/02-concentration.md
-source_hash: 88710c92
+source_hash: b7fa0b02
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Một mol trong một lít thì đông đúc đến đâu? Một lít là $10^{2
 Các dung dịch của chương này nằm rất xa nhau trên thang ấy, và @fig:sol-concentration-ruler có vài dung dịch trong số đó. Bản thân nước nằm ở đầu bên phải: một lít nước có 55 mol phân tử nước. Phẩm màu ở đầu chương kết thúc ở phía trái, thấp hơn 14 bậc luỹ thừa của mười.
 
 ::: figure fig:sol-concentration-ruler {fig=p2-02-concentration-ruler width=1}
-Vài nồng độ trong chương. Mỗi nấc trên trục là một thừa số 1000. Các điểm nằm ở độ cao khác nhau chỉ để có chỗ cho chữ.
+Vài nồng độ trong chương. Mỗi nấc trên trục lớn gấp 1000 lần nấc trước. Các điểm nằm ở độ cao khác nhau chỉ để có chỗ cho chữ.
 :::
 
 ## Đọc nhãn chai {#sec:sol-read-the-bottle}

@@ -1,7 +1,7 @@
 ---
 title: Đếm
 source: content/P2-general-chemistry-reactions-and-energy/04-why-does-anything-happen/02-counting.md
-source_hash: 5db6f77f
+source_hash: cd436c72
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Hãy so với điều bạn đoán ở đầu chương. Có thể bạn đã vi�
 Bốn mươi hạt sau khi vách ngăn bị bỏ đi. Con số dưới mỗi nửa cho biết ở đó có bao nhiêu hạt. Tính bằng máy: mỗi hạt giữ nguyên tốc độ và không gặp các hạt khác.
 :::
 
-Không có lực nào kéo chúng sang phải. Chỗ của chúng lúc đầu là một cách sắp xếp vào hai nửa, còn bây giờ có $2^{40}$ cách mở ra cho chúng, khoảng một nghìn tỉ. Trong khi bay, chúng đi từ cách sắp xếp này sang cách sắp xếp khác, và gần như mọi cách đều có chừng 20 hạt ở mỗi bên.
+Không có lực nào kéo chúng sang phải. Lúc đầu, cả 40 hạt ở bên trái, và đó chỉ là một cách sắp xếp. Bây giờ có $2^{40}$ cách mở ra cho chúng, khoảng một nghìn tỉ. Trong khi bay, chúng đi từ cách sắp xếp này sang cách sắp xếp khác, và gần như mọi cách đều có chừng 20 hạt ở mỗi bên.
 
 Còn đoạn phim chạy ngược thì sao? Nó không phá quy tắc chuyển động nào. Hãy quay ngược vận tốc của từng hạt ở hình cuối, và cả 40 hạt bay về bên trái. Nhưng bạn phải quay tất cả, và quay thật chính xác. Nếu không ai giúp, khí có xác suất 1 trên $2^{40}$ để ở bên trái tại một thời điểm đã cho. Với bốn hạt thì xác suất là 1 trên 16, và bạn sớm được thấy đoạn phim giả. Với 40 hạt, bạn có thể nhìn một triệu lần mỗi giây và đợi chừng 13 ngày. Với $10^{22}$ hạt thì đợi cũng vô ích.
 
