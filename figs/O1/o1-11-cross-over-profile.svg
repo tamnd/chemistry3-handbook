@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o1-11-cross-over-profile from figs/O1/o1-11-cross-over-profile.py, function crossing; fig:cjg-crossing -->
-<metadata id="m3-figure">{"name": "o1-11-cross-over-profile", "source": "figs/O1/o1-11-cross-over-profile.py", "function": "crossing", "labels": ["fig:cjg-crossing"], "sha256": "74a548079fe9dcb991625bdc1897b15fc11ef03d20ec6b4575d77d68aeb87426", "kind": "energy-profile", "alt": "A valley high in the middle, the cation. To the left the way goes over a lower hill into a higher valley, the near product. To the right it goes over a higher hill into a lower valley, the far product. The drawing is not to scale."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-cross-over-profile", "source": "figs/O1/o1-11-cross-over-profile.py", "function": "crossing", "labels": ["fig:cjg-crossing"], "sha256": "54ca425984aa2ef5527b88a45e9933f562589157966d39497d28d0655c833a79", "kind": "energy-profile", "alt": "A valley high in the middle, the cation. To the left the way goes over a lower hill into a higher valley, the near product. To the right it goes over a higher hill into a lower valley, the far product. The drawing is not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

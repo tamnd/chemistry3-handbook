@@ -1,0 +1,60 @@
+# E1, chapter 9. The iron ion of fig:scl-held as a model to turn. The reader puts oxalate ions on it one by one, and each takes the
+# place of two water molecules. The still picture is figs/E1/e1-09-iron-is-held.py. It is an ideal shape: the six atoms round the iron
+# stand on the corners of an octahedron by drawing, and the lengths are rounded, so no length or angle is read from it.
+uses: space
+inputs:
+  - key: claws
+    label: {en: "Oxalate ions on the iron", vi: "Số ion oxalate giữ sắt"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: held
+    label: {en: "Places taken by oxalate", vi: "Số vị trí do oxalate chiếm"}
+    unit: ""
+    digits: 0
+  - key: free
+    label: {en: "Places with water", vi: "Số vị trí có nước"}
+    unit: ""
+    digits: 0
+say:
+  water:
+    en: "Six water molecules stand round the iron. Each one holds with one atom, and it can leave. Then a piece of rust can join there."
+    vi: "Sáu phân tử nước đứng quanh sắt. Mỗi phân tử giữ sắt bằng một nguyên tử và có thể rời đi. Khi đó một mẩu gỉ có thể gắn vào chỗ ấy."
+  some:
+    en: "Each oxalate holds with two atoms and takes the places of two water molecules. {free} places still have water, and rust can join there."
+    vi: "Mỗi oxalate giữ sắt bằng hai nguyên tử và thay chỗ hai phân tử nước. Còn {free} vị trí có nước, và gỉ có thể gắn vào đó."
+  closed:
+    en: "Three oxalates hold with six atoms. Turn the model as you like: no side of the iron has a place for rust."
+    vi: "Ba oxalate giữ sắt bằng sáu nguyên tử. Hãy xoay mô hình tùy ý: không phía nào của sắt còn chỗ cho gỉ."
+  flat:
+    en: "This is the view of the flat drawing, with three claws round the iron. Turn on, and you see that they stand one before the other."
+    vi: "Đây là góc nhìn của hình vẽ phẳng, với ba càng quanh sắt. Xoay tiếp, bạn sẽ thấy chúng đứng trước sau khác nhau."
+# By hand: each oxalate takes 2 of 6 places. The line of sight goes through the middle of the three claws at the turn -45 and the tilt
+# -35.26 degrees, where the axis (1, -1, 1) points at the reader.
+checks:
+  - in: {claws: 0, turn: 20, tilt: 15}
+    out: {held: 0, free: 6, say: water}
+  - in: {claws: 1, turn: 20, tilt: 15}
+    out: {held: 2, free: 4, say: some}
+  - in: {claws: 2, turn: 20, tilt: 15}
+    out: {held: 4, free: 2, say: some}
+  - in: {claws: 3, turn: 20, tilt: 15}
+    out: {held: 6, free: 0, say: closed}
+  - in: {claws: 3, turn: -45, tilt: -35}
+    out: {held: 6, free: 0, say: flat}
+  - in: {claws: 3, turn: 135, tilt: 35}
+    out: {held: 6, free: 0, say: flat}
