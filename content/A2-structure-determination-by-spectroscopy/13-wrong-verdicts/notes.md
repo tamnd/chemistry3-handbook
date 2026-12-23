@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The first page of the hexacyclinol paper begins in a forest. The fungus *Panus rudis* sat on dead birch wood near Irkutsk, and a culture of it went to Jena. The search was for substances that stop cells from growing. The authors isolated 25 milligrams, wrote down the melting point, the infrared bands and the lines, and put them in two tables [@schlegel2002]. Everything that later people needed to doubt the structure stood in this paper. That deserves a word of praise.
+The first page of the hexacyclinol paper begins in a forest. The fungus *Panus rudis* sat on dead birch wood near Irkutsk, and a culture of it went to Jena. The search was for substances that stop cells from growing. The authors isolated 25 milligrams, wrote down the infrared bands and the lines, and put them in two tables [@schlegel2002]. Everything that later people needed to doubt the structure stood in this paper. That deserves a word of praise.
 :::
 
 ::: note {for=history}
