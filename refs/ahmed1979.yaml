@@ -7,5 +7,9 @@ volume: 22
 number: 3
 year: 1979
 pages: 128-130
-open: false
-note: Table 2 has the constant at eight ionic strengths and four temperatures. Read in the text of a scan; the numbers were not compared with the image of the page, and we saw no licence.
+url: https://pjsir.org/multidisciplinary-archive/Volume%2022%201979/Issue%203/Article%203%20Vol%2022%20Issue%203%201978.pdf
+accessed: 2026-12-23
+open: true
+note: Table 2 has the constant at eight ionic strengths and four temperatures. We read the whole paper on the site of the journal. A program compared the numbers of Table 2 with the picture of page 129. We saw no licence.
+uses:
+  P4/12: "The table of the data lab, and the claim of the paper about its straight line."

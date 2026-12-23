@@ -65,9 +65,9 @@ ARROWS = [("alkane", "haloalkane", (1,), 0), ("alkene", "haloalkane", (2, 3, 4),
           ("diene", "haloalkane", (21,), 0), ("alcohol", "haloalkane", (22,), 0.2), ("alcohol", "alkene", (23,), -0.2),
           ("alcohol", "carbonyl", (24,), 0), ("alcohol", "ether", (25,), 0), ("epoxide", "alcohol", (26,), 0)]
 # Six kinds of steps, and the ways of each kind.
-KINDS = (("a pair comes and a group goes", (12, 13, 14, 15, 20, 22, 25, 26)), ("a hydrogen and a group go", (11, 23, 24)),
+KINDS = (("a pair comes and a group goes", (8, 12, 13, 14, 15, 20, 22, 25, 26)), ("a hydrogen and a group go", (11, 23, 24)),
          ("a cloud takes a proton or bromine", (2, 4, 5, 19, 21)), ("one electron at a time", (1, 3, 17)),
-         ("one partner makes both bonds", (6, 7, 8, 10)), ("on a metal", (9, 16, 18)))
+         ("one partner makes both bonds", (6, 7, 10)), ("on a metal", (9, 16, 18)))
 PALE = "#B6BCC6"
 
 

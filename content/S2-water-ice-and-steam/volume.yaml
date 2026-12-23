@@ -1,0 +1,26 @@
+code: S2
+title: Water, Ice and Steam
+description: >-
+  After breakfast there was a puddle in the yard. After lunch it is not there. Who took it? In this book you follow one drop of water: up into the air, down onto a cold can, into an ice block and back again. You paint stars of water, make a cloud on a spoon and count drops. For children of six to eight. An adult reads it aloud and finds one line of help on each spread.
+slug: water-ice-and-steam
+level: elementary
+grades: [1, 2]
+budget: 200
+status: draft
+prerequisites: []
+math3: []
+phys3: []
+cas: []
+units: SI
+chapters:
+  - 01-the-lost-puddle
+  - 02-ice-in-your-hand
+  - 03-back-to-ice
+  - 04-ice-boats
+  - 05-steam-and-clouds
+  - 06-the-crying-can
+  - 07-rain-in-a-box
+  - 08-six-arms
+  - 09-drops-and-skins
+  - 10-water-everywhere
+  - 11-the-long-journey

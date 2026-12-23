@@ -1,0 +1,47 @@
+# P4, chapter 13. A + B <=> C with the invented constants of ex:jum-two-constants, 1.0e6 L/(mol s) and 1.0e3 1/s, and as much A as B. The reader chooses
+# the sum of A and B at rest and the size of the push in percent of A. The curve is exact, with the square; the dashed line is the exponential of
+# the law. The still picture is figs/P4/p4-13-push-the-mixture.py.
+inputs:
+  - key: sum
+    label: {en: "[A] + [B] at rest, mmol/L", vi: "[A] + [B] khi cân bằng, mmol/L"}
+    min: 0.1
+    max: 4
+    step: 0.1
+    start: 1
+  - key: size
+    label: {en: "Size of the push, percent of A", vi: "Độ lớn của cú đẩy, phần trăm của A"}
+    min: -60
+    max: 60
+    step: 5
+    start: 5
+readout:
+  - key: law
+    label: {en: "The time from the law, µs", vi: "Thời gian theo định luật, µs"}
+    digits: 0
+  - key: curve
+    label: {en: "The time from the curve, µs", vi: "Thời gian đọc từ đường cong, µs"}
+    digits: 0
+say:
+  none:
+    en: "Without a push nothing changes, and there is no curve to read."
+    vi: "Không có cú đẩy thì không có gì thay đổi, và không có đường cong để đọc."
+  small:
+    en: "The push is small enough. Curve and law agree to 3 percent or better, with too much or too little of A."
+    vi: "Cú đẩy đủ nhỏ. Đường cong và định luật khớp nhau trong khoảng 3 phần trăm hoặc tốt hơn, dù dư hay thiếu A."
+  more:
+    en: "Too much of A and B, and by a large push: they meet more often, and the curve is faster than the law."
+    vi: "Dư A và B sau một cú đẩy lớn: chúng gặp nhau thường xuyên hơn, và đường cong nhanh hơn định luật."
+  less:
+    en: "Too little of A and B, and by a large push: they meet less often, and the curve is slower than the law."
+    vi: "Thiếu A và B sau một cú đẩy lớn: chúng gặp nhau ít hơn, và đường cong chậm hơn định luật."
+checks:
+  - in: {sum: 1, size: 5}
+    out: {law: 500.0, curve: 496.08271612457946, diff: -0.7834567750841126, say: small}
+  - in: {sum: 4, size: 50}
+    out: {law: 200.0, curve: 177.7346942781913, diff: -11.132652860904347, say: more}
+  - in: {sum: 2, size: -60}
+    out: {law: 333.3333333333333, curve: 382.240135397682, diff: 14.672040619304628, say: less}
+  - in: {sum: 0.1, size: 30}
+    out: {law: 909.0909090909091, curve: 901.3270652947863, diff: -0.8540228175735187, say: small}
+  - in: {sum: 1, size: 0}
+    out: {law: 500.0, curve: 500.0, diff: 0.0, say: none}

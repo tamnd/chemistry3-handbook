@@ -34,8 +34,8 @@ Which share of the ions of a cube of silver chloride is at its surface. Both axe
 
 The third guest is different. Look at @fig:grv-crystal-guest. It is not dirt *on* the crystal, it is a part *of* it.
 
-::: figure fig:grv-crystal-guest {fig=a1-09-crystal-with-guest width=0.8}
-Silver chloride with a guest. Silver ions and chloride ions take turns in all three directions. On one of the places for chloride sits a bromide ion, a little larger, with the same charge.
+::: figure fig:grv-crystal-guest {fig=a1-09-crystal-with-guest interactive=crystal-with-guest width=0.8}
+Silver chloride with a guest. Silver ions and chloride ions take turns in all three directions. On one of the places for chloride sits a bromide ion, a little larger, with the same charge. In the web edition you can turn the crystal and take layers away.
 :::
 
 ## A cure for each {#sec:grv-cures}
