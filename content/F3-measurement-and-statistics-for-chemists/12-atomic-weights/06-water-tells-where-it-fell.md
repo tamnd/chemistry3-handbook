@@ -18,7 +18,7 @@ One cloud and four rains, computed. Above each cloud: the part of the water that
 
 ::: derivation der:awt-rain (What one rain does to a cloud) {lean="none: a balance of heavy atoms with one division; the content is the model"}
 Let the cloud have the ratio $R$ of heavy to light atoms before the rain. A part $f$ of its water stays as vapour, with the new ratio $R'$. The rest falls. The vapour is lighter than the rain by 100 ‰, so the rain has $R'/0.9$. Heavy atoms are so few that we may count water by its light atoms. No heavy atom gets lost, and so
-$$ R = f R' + (1 - f)\,\frac{R'}{0.9}, \qquad \frac{R'}{R} = \frac{1}{f + (1-f)/0.9}. $$ {#eq:awt-rain}
+$$ R = f R' + (1 - f)\,\frac{R'}{\qty{0.9}{}}, \qquad \frac{R'}{R} = \frac{1}{f + (1-f)/\qty{0.9}{}}. $$ {#eq:awt-rain}
 With $f = 0.8$ this is 0.9783. Each such rain multiplies the ratio by 0.9783, both in the cloud and in the rain that follows.
 :::
 
