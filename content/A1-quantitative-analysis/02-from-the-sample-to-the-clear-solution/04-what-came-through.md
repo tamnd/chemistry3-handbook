@@ -38,7 +38,7 @@ Two equal portions on the same way. One gets a known addition at the start. What
 
 ::: definition def:sep-recovery (Recovery) {lean="none: a definition, with nothing to prove"}
 The **recovery** $R$ of a method is the share of a known amount of the analyte that is found at the end, when this amount has gone through all steps:
-$$ R = \frac{\text{found with the addition} - \text{found without it}}{\text{amount that was added}} \times \qty{100}{\percent}. $$ {#eq:sep-recovery}
+$$ R = \frac{\text{found with the addition} - \text{found without it}}{\text{amount that was added}} \times 100\,\%. $$ {#eq:sep-recovery}
 :::
 
 In @eq:qst-relative the letter $R$ was a relative scatter. From here on it is the recovery.
@@ -47,7 +47,7 @@ In @eq:qst-relative the letter $R$ was a relative scatter. From here on it is th
 A portion of a sample gives 4.10 mg. An equal portion with 5.00 mg added gives 8.60 mg. (Invented numbers.) What is the recovery, and how much was in the portion?
 
 The addition has raised the result by $8.60 - 4.10 = \qty{4.50}{mg}$, so
-$$ R = \frac{4.50}{5.00} = \qty{90}{\percent}. $$
+$$ R = \frac{4.50}{5.00} = 90\,\%. $$
 If the sample's own analyte was lost in the same way, then 4.10 mg are 90 percent of what was there, and the portion held
 $$ \frac{\qty{4.10}{mg}}{0.90} = \qty{4.56}{mg}. $$
 :::
@@ -81,7 +81,7 @@ An empty vessel goes through each step and collects its own iron, with invented 
 ::: example ex:sep-blank (Take off what came in)
 A portion of 0.50 g of a powder gives 12.4 µg of iron. The blank of all steps gives 1.6 µg. (Invented numbers.) What is the content?
 
-$$ \frac{\qty{12.4}{\micro\gram} - \qty{1.6}{\micro\gram}}{\qty{0.50}{g}} = \qty{21.6}{\micro\gram/g}. $$
+$$ \frac{\qty{12.4}{µg} - \qty{1.6}{µg}}{\qty{0.50}{g}} = \qty{21.6}{µg/g}. $$
 Without the blank it would be 24.8 µg/g, which is 15 percent too much.
 :::
 
