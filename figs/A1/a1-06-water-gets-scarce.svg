@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a1-06-water-gets-scarce from figs/A1/a1-06-water-gets-scarce.py, function scarce; fig:act-scarce -->
-<metadata id="m3-figure">{"name": "a1-06-water-gets-scarce", "source": "figs/A1/a1-06-water-gets-scarce.py", "function": "scarce", "labels": ["fig:act-scarce"], "sha256": "172f5abdcf633faa207c1299cbf9a1ba4dfe358875575de265e8ae457c3c00e2", "kind": "particles", "alt": "Three fields, each with one plus ion and one minus ion. At 0.1 mol/kg fifty-six large spots of ten water molecules each fill the field, at 1 mol/kg fifty-six single molecules, at 6.1 mol/kg only nine."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-water-gets-scarce", "source": "figs/A1/a1-06-water-gets-scarce.py", "function": "scarce", "labels": ["fig:act-scarce"], "sha256": "a14c30bda70908ca624c2751a51088f908b55cc198bec019375dc41c2584c21d", "kind": "particles", "alt": "Three fields, each with one plus ion and one minus ion. At 0.1 mol/kg fifty-six large spots of ten water molecules each fill the field, at 1 mol/kg fifty-six single molecules, at 6.1 mol/kg only nine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

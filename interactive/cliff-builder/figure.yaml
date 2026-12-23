@@ -2,7 +2,7 @@
 # 0.1 percent before the equivalence point to 0.1 percent after it. The still picture is figs/A1/a1-05-cliff-builder.py.
 inputs:
   - key: pka
-    label: {en: "p<var>K</var><sub>a</sub> of the acid", vi: "p<var>K</var><sub>a</sub> của axit"}
+    label: {en: "p<var>K</var><sub>a</sub> of the acid", vi: "p<var>K</var><sub>a</sub> của acid"}
     min: 2
     max: 11
     step: 0.1
@@ -15,7 +15,7 @@ inputs:
     start: -1
 readout:
   - key: height
-    label: {en: "Height within ± 0.1 %", vi: "Chiều cao trong ± 0,1 %"}
+    label: {en: "Height within ± 0.1 %", vi: "Độ cao trong ± 0,1 %"}
     unit: ""
     digits: 2
   - key: conc
@@ -29,13 +29,13 @@ readout:
 say:
   eye:
     en: "Two units or more. A dye that changes here shows the end point within 0.1 percent."
-    vi: "Hai đơn vị trở lên. Một chất chỉ thị đổi màu ở đây cho điểm cuối trong khoảng 0,1 phần trăm."
+    vi: "Hai đơn vị trở lên. Một chất màu đổi ở đây cho điểm cuối trong khoảng 0,1 phần trăm."
   meter:
     en: "Too low for an eye with a dye, if you want 0.1 percent. A pH meter can still use it."
-    vi: "Quá thấp đối với mắt và chất chỉ thị, nếu bạn cần 0,1 phần trăm. Máy đo pH vẫn dùng được."
+    vi: "Quá thấp cho con mắt với một chất màu, nếu bạn cần 0,1 phần trăm. Máy đo pH vẫn dùng được."
   none:
     en: "Less than 0.4 units. The end point is lost in the slope, for an eye and nearly for a meter."
-    vi: "Dưới 0,4 đơn vị. Điểm cuối chìm trong đoạn dốc, với mắt và gần như với cả máy đo."
+    vi: "Dưới 0,4 đơn vị. Điểm cuối chìm mất trong con dốc, với con mắt và gần như với cả máy đo."
 # By another way: the balance of the charges with the constants, halved 170 times on [H3O+] with 50 digits.
 checks:
   - in: {pka: 4, power: -1}
