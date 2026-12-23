@@ -1,0 +1,14 @@
+key: gran1952
+type: article
+authors: [Gunnar Gran]
+title: "Determination of the equivalence point in potentiometric titrations. Part II"
+journal: The Analyst
+volume: 77
+number: 920
+year: 1952
+pages: "661"
+doi: 10.1039/an9527700661
+open: false
+note: Only the title was read, at Crossref.
+uses:
+  A1/12: "The title of the paper with the plots."
