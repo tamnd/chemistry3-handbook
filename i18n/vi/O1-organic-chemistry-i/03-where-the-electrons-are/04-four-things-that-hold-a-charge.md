@@ -26,7 +26,7 @@ Hãy đọc hai lần mấy chữ "tính từ chính acid ấy". Quy tắc này 
 
 - Hai acid không giống nhau. Liên kết của HF mạnh hơn của HI nhiều, và Tập P2, Chương 8, đã cho thấy điều này quyết định giữa hai chất.
 - Dung môi thay đổi. Nước giữ chặt các ion nhỏ, còn chất lỏng khác thì không.
-- Số proton như nhau thì khác nhau. Có ba proton như nhau thì khả năng mất một proton lớn gấp ba so với khi chỉ có một, và điều đó dời giá trị đi nửa đơn vị. Vậy đừng giải thích những khác biệt nhỏ bằng những lí do lớn.
+- Số proton tương đương ở các acid thì khác nhau. Có ba proton tương đương thì khả năng mất một proton lớn gấp ba so với khi chỉ có một, và điều đó dời giá trị đi nửa đơn vị. Vậy đừng giải thích những khác biệt nhỏ bằng những lí do lớn.
 
 Điều gì làm một ion có năng lượng thấp? Có bốn thứ giữ được điện tích, và @fig:whe-four-holders có một ví dụ cho mỗi thứ.
 

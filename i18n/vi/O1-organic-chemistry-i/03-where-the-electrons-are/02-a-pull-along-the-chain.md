@@ -90,7 +90,7 @@ Nước quanh hai ion, vẽ theo ý chính. Quanh một điện tích dồn đ�
 
 Nhiệt giúp ta tách hai lí do ấy. Nếu chloroethanoic acid mạnh hơn chỉ vì ion của nó có năng lượng thấp hơn, thì phần năng lượng ấy phải hiện ra thành nhiệt. Ta tính được nhiệt này từ $\mathrm{p}K_\mathrm{a}$ ở ba nhiệt độ: 2,845 ở 15 °C, 2,866 ở 25 °C và 2,900 ở 35 °C. Kết quả là $\Delta H^\circ = -4{,}7$ kJ/mol. Với ethanoic acid, giá trị hầu như không đổi, từ 4,76 ở 25 °C đến 4,79 ở 50 °C, nên nhiệt của nó vào khoảng −2 kJ/mol hoặc gần không hơn nữa. Hai giá trị nhiệt chênh nhau chưa đến 5 kJ/mol. Hai năng lượng Gibbs, 27,2 và 16,4 kJ/mol, chênh nhau 10,8. Vậy hơn một nửa lợi thế của chloroethanoic acid không phải là chuyện năng lượng. Đó là chuyện trật tự, và nhiều sách giáo khoa tìm trật tự ấy ở lớp nước quanh các ion [@johnson2025].
 
-Thứ hai là thể khí. Không có nước, người ta cũng đo được một phân tử cho proton đi dễ đến đâu. Ở đó dichloroethanoic acid làm việc này tốt hơn difluoroethanoic acid, hơn 13 kJ/mol. Trong nước, hai chất mạnh như nhau, 1,35 và 1,34. Theo thang Pauling thì ở cả hai nơi fluorine đều phải kéo mạnh hơn.
+Thứ hai là thể khí. Không có nước, người ta cũng đo được một phân tử cho proton đi dễ đến đâu. Ở đó dichloroethanoic acid làm việc này tốt hơn difluoroethanoic acid, chênh nhau 13 kJ/mol. Trong nước, hai chất mạnh như nhau, 1,35 và 1,34. Theo thang Pauling thì ở cả hai nơi fluorine đều phải kéo mạnh hơn.
 
 Thứ ba là phép tính. Một nghiên cứu năm 2025 đã tính điện tích trên các nguyên tử của những ion như thế. Ba nguyên tử chlorine làm nhóm $\ce{COO-}$ nghèo electron đi, đúng như câu chuyện kể. Ba nguyên tử fluorine lại làm nó giàu hơn. Ngay trong tên bài, các tác giả hỏi có phải sách giáo khoa của chúng ta sai không [@johnson2025].
 

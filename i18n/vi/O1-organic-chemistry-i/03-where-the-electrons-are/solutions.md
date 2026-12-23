@@ -67,7 +67,7 @@ reviewed_by: ""
 2. Tất cả là hai.
 3. Tất cả là ba: hai hình có dấu trừ ở carbon, và một hình có dấu trừ ấy ở oxygen.
 4. Hình có dấu trừ ở cả hai nguyên tử oxygen và không có dấu nào ở carbon.
-5. Một độ dài. Người ấy không có hai loại ion, và cũng không có ion nào lắc qua lắc lại. Mọi ion đều như nhau.
+5. Một độ dài. Trước mặt người ấy không có hai loại ion, và cũng không có ion nào lắc qua lắc lại. Mọi ion đều như nhau.
 :::
 
 ::: solution exr:whe-missing-drawings
