@@ -181,6 +181,16 @@ entries:
     vi: số hiệu nguyên tử
     home: S13
     source: GDPT 2018
+  - en: proton number
+    vi: số proton
+    home: S13
+    source: choice of this project
+    note: "the plain word for the atomic number in the first chapters"
+  - en: heavy water
+    vi: nước nặng
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: electron shell
     vi: lớp electron
     home: S13
@@ -1111,6 +1121,16 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: delocalization
     vi: sự giải toả electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electron domain
+    vi: miền electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electron-pair repulsion
+    vi: sự đẩy nhau giữa các cặp electron
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
