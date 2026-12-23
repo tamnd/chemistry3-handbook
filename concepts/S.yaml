@@ -468,7 +468,7 @@
     vi: tỉ khối của chất khí
   forms:
     en: [relative gas densities]
-  home: S15/04-the-quarrel-at-karlsruhe
+  home: S15/04-the-quarrel-at-karlsruhe/02-equal-volumes-equal-numbers
   prerequisites: [relative-atomic-mass]
 - id: stoichiometric-coefficient
   term:

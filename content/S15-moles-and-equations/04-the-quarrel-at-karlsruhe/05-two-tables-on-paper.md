@@ -10,7 +10,6 @@ You are a judge in 1860. Two lists of numbers lie before you, and each one has g
 
 Guess first: after how many cards will you know? ______
 
-<!-- chb:allow H004 water is only a word on the cards, and nobody uses it in this lab -->
 ::: lab lab:kar-two-tables (Two tables on paper) {kind=home kit=kitchen materials="paper 2 pieces"}
 
 You need two sheets of paper, a pencil, and scissors if you like. The lab takes about 30 minutes.
@@ -24,7 +23,7 @@ This lab uses paper only. No gas and no other substance is needed.
 - **Eyes:** you need no safety glasses, because nothing here can splash or break.
 - **Scissors:** cut away from your fingers, and lay the scissors flat on the table when you are done.
 - **Afterwards:** keep the cards for a friend, or throw them away with the paper.
-- **If something goes wrong:** a small cut goes under clean running water, and then a plaster goes on it. A deep cut needs an adult at once. The emergency number of your country is ______, and the number of the poison centre is ______ .
+- **If something goes wrong:** hold a small cut under a clean running tap, and then put a plaster on it. A deep cut needs an adult at once. The emergency number of your country is ______, and the number of the poison centre is ______ .
 
 :::
 
