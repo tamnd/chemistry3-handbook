@@ -1036,6 +1036,7 @@
 - id: parent-chain
   term:
     en: parent chain
+    vi: mạch chính
   forms:
     en: [parent chains]
   home: F4/08-chains-and-branches/02-the-longest-chain
@@ -1043,6 +1044,7 @@
 - id: locant
   term:
     en: locant
+    vi: số chỉ vị trí
   forms:
     en: [locants]
   home: F4/08-chains-and-branches/03-count-from-the-right-end
@@ -1050,6 +1052,7 @@
 - id: constitutional-isomers
   term:
     en: constitutional isomers
+    vi: đồng phân cấu tạo
   home: F4/08-chains-and-branches/02-the-longest-chain
   prerequisites: [molecular-formula]
 - id: suffix-of-a-name

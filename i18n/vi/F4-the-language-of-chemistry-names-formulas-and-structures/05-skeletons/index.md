@@ -12,7 +12,7 @@ Cùng một phân tử, vẽ hai lần: như người ta in trên một chiếc 
 
 Có lẽ bạn đã từng uống nước bằng một chiếc cốc như trong @fig:ske-opening. Trên cốc in một hình vẽ: một vòng sáu đỉnh, một vòng năm đỉnh, vài vạch có một đầu để ngỏ, và sáu chữ cái. Một người bạn hỏi đó là gì. Bạn biết câu trả lời, vì dưới đáy cốc có ghi "caffeine".
 
-Bây giờ hãy tìm carbon. Mỗi phân tử caffeine có tám nguyên tử carbon, mà trên cốc không có chữ C nào. Nó cũng có mười nguyên tử hydrogen, mà không thấy chữ H. Hãy đếm những gì được in: bốn chữ N và hai chữ O. Vậy là 6 nguyên tử trong số 24.
+Bây giờ hãy tìm carbon. Mỗi phân tử caffeine có tám nguyên tử carbon, mà trên cốc không có chữ C nào. Phân tử cũng có mười nguyên tử hydrogen, mà không thấy chữ H nào. Hãy đếm những gì được in: bốn chữ N và hai chữ O. Vậy là 6 nguyên tử trong số 24.
 
 Người in cốc đã bỏ sót ba phần tư phân tử chăng? Những người mua loại cốc này chẳng bao giờ phàn nàn, và các nhà hoá học cũng vẽ caffeine đúng như thế trong sách, trong bằng sáng chế và trên mặt sau phong bì. Hỏi họ mà xem: từ sáu chữ cái và những cái vạch, họ đọc ra đủ 24 nguyên tử. Họ nói được nguyên tử nào có ba hydrogen, nguyên tử nào không có hydrogen nào.
 

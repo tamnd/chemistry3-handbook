@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.28pt" height="128.74pt" viewBox="0 0 359.28 128.74">
 <!-- figure e1-06-scratch-mends from figs/E1/e1-06-scratch-mends.py, function mends; fig:pan-scratch -->
-<metadata id="m3-figure">{"name": "e1-06-scratch-mends", "source": "figs/E1/e1-06-scratch-mends.py", "function": "mends", "labels": ["fig:pan-scratch"], "sha256": "a258456979e8d7e638ee587ae48398607a08bde981ca7692b1f0c369ad61ce5e", "kind": "drawing", "alt": "Four cuts through the same piece of steel, side by side. First a purple skin covers it. Then the tip of a fork cuts a groove through the skin into the metal. Then molecules of oxygen come to the bare groove. Last the skin also covers the groove."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-scratch-mends", "source": "figs/E1/e1-06-scratch-mends.py", "function": "mends", "labels": ["fig:pan-scratch"], "sha256": "01bd0adc4b66b42fe69e16c87b82dedd293c02e08c6eda10383721c1691a7348", "kind": "drawing", "alt": "Four cuts through the same piece of steel, side by side. First a purple skin covers it. Then the tip of a fork cuts a groove through the skin into the metal. Then molecules of oxygen come to the bare groove. Last the skin also covers the groove."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

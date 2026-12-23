@@ -1,0 +1,18 @@
+gas,heat_kj_per_mol,plus_minus,webbook_id,from,other_values
+methane,-74.6,0.3,C74828,Manion 2002,-74.87; -74.5; -74.85
+fluoromethane,-234.3,,C593533,Chase 1998,-247
+chloromethane,-81.9,1.5,C74873,Manion 2002,-83.68; -81.96; -85.90
+bromomethane,-37.5,1.5,C74839,Fowell and Lacher 1965,-34.3; -38
+iodomethane,14.6,1.0,C74884,Goy and Pritchard 1965,14.3; 16
+hydrogen fluoride,-273.3,0.7,C7664393,CODATA 1984,-272.55
+hydrogen chloride,-92.31,0.1,C7647010,CODATA 1984,-92.31
+hydrogen bromide,-36.29,0.16,C10035106,CODATA 1984,-36.44
+hydrogen iodide,26.5,0.1,C10034852,CODATA 1984,26.36
+fluorine,0,0,,the element,
+chlorine,0,0,,the element,
+bromine,30.91,0.11,C7726956,CODATA 1984,30.91
+iodine,62.42,0.08,C7553562,CODATA 1984,62.42
+ethene,52.4,0.5,C74851,Manion 2002,52.47
+chloroethane,-109,8,C75003,the mean of six values,
+bromoethane,-61.9,1.0,C74964,Fowell and Lacher 1965,-63.6; -65.3; -64.6
+iodoethane,-7.2,0.8,C75036,Carson and Laye 1994,-8.4; -8.8; -5.4

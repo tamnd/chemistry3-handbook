@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-06-angle-read-three-times from figs/E1/e1-06-angle-read-three-times.py, function angles; fig:pan-angle -->
-<metadata id="m3-figure">{"name": "e1-06-angle-read-three-times", "source": "figs/E1/e1-06-angle-read-three-times.py", "function": "angles", "labels": ["fig:pan-angle"], "sha256": "896f4f0f0409ede2c1397c09ab9269adeb82701af6ada1c0e8704e6fe8152d0a", "kind": "drawing", "alt": "Three drops of the same amount of water from the side. At the right edge of each a line touches the drop, and an arc through the water marks the angle with the floor. The first drop is flat with 30 degrees, the second is half a ball with 90 degrees, the third leans over its edge with 125 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-angle-read-three-times", "source": "figs/E1/e1-06-angle-read-three-times.py", "function": "angles", "labels": ["fig:pan-angle"], "sha256": "66a9c1f83258d5151e92d8b2333c42aa0e88c79c2c05ce5e2d85692bea5e40f4", "kind": "drawing", "alt": "Three drops of the same amount of water from the side. At the right edge of each a line touches the drop, and an arc through the water marks the angle with the floor. The first drop is flat with 30 degrees, the second is half a ball with 90 degrees, the third leans over its edge with 125 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

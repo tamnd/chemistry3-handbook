@@ -1,0 +1,3 @@
+- Added: Chapter 8 of F4, "Chains and Branches", in Vietnamese, with the Vietnamese labels of 54 figures and the Vietnamese texts of four interactive figures.
+- Fixed: the names of the branches in the Vietnamese texts of the interactive figures of that chapter follow the English spelling, and the numbers of an equation in its solutions are set as quantities.
+- Fixed: small repairs in the Vietnamese text of Chapter 5 of F4 after a second reading.
