@@ -31,14 +31,14 @@ Where is the gas before the water comes? Many people think of a sponge: the powd
 ::: misconception mis:bak-gas-in-powder (The gas is in the powder)
 *"Baking powder is full of gas, and the water lets it out."*
 
-In one test, 100 g of a baking powder gave 15.6 g of carbon dioxide [@lubasch2018]. In a warm room this gas fills 8.6 L. But a teaspoon of baking powder has a volume of 5 mL and a mass of about 5 g, so the 100 g fill only 100 mL. Gas for a big cooking pot would sit in a small coffee cup, 86 times squeezed. Such a tin would be a pressure bottle, and it would hiss when the lid comes off. It does not. There is no gas in the powder. It is made in the moment when the parts meet, as @sec:bak-two-powders shows. We found no study that says how many people have this thought.
+In one test, 100 g of a baking powder gave 15.6 g of carbon dioxide [@lubasch2018]. In a warm room this gas fills 8.7 L. But a teaspoon of baking powder has a volume of 5 mL and a mass of about 5 g, so the 100 g fill only 100 mL. Gas for a big cooking pot would sit in a small coffee cup, 87 times squeezed. Such a tin would be a pressure bottle, and it would hiss when the lid comes off. It does not. There is no gas in the powder. It is made in the moment when the parts meet, as @sec:bak-two-powders shows. We found no study that says how many people have this thought.
 :::
+
+@fig:bak-no-gas-in-the-tin shows why the tin waits and the cup does not. In a dry grain each ion sits in its place, held by its neighbours. The acid and the baking soda touch only where two grains touch, and that is almost nowhere. Water takes the grains apart. Now the ions swim, and in a drop of water they meet each other many times in a second.
 
 ::: figure fig:bak-no-gas-in-the-tin {fig=e1-07-no-gas-in-the-tin width=1}
 The same powder with a strong magnifier, as a model. (a) In the tin the grains lie side by side, and nothing can move from one to the other. (b) In water the grains fall apart into ions. They swim, and they meet.
 :::
-
-@fig:bak-no-gas-in-the-tin shows why the tin waits and the cup does not. In a dry grain each ion sits in its place, held by its neighbours. The acid and the baking soda touch only where two grains touch, and that is almost nowhere. Water takes the grains apart. Now the ions swim, and in a drop of water they meet each other many times in a second.
 
 What happens when they meet is one small step, drawn in @fig:bak-acid-meets-carbonate. Baking soda falls apart into sodium ions and hydrogencarbonate ions, $\ce{HCO3-}$. The acid gives hydrogen ions. A hydrogen ion joins a hydrogencarbonate ion, and the pair falls apart into a molecule of water and a molecule of carbon dioxide:
 
@@ -86,22 +86,22 @@ Why not only slow acids, if early gas is lost? Because a gas goes into bubbles t
 
 At the back of the shelf stands a tin that somebody opened two winters ago. Is it still good? The air in a kitchen is damp, above all near the stove. Each time the lid comes off, some water gets in, and a few grains react. The gas is lost, and nobody sees it.
 
+In the test of @fig:bak-old-tin-test, sachets with 10 g of powder stood in a store for 90 days and had lost nearly nothing. Others stood at 40 °C in damp air. They had lost a third. Another mixture in the same test, with an acid that is quicker and not protected, kept only 4 percent of its gas. So damp and warmth decide, and the date on the tin is a guess about your shelf.
+
 ::: figure fig:bak-old-tin-test {fig=e1-07-old-tin-test width=0.85}
 Carbon dioxide from 100 g of a baking powder, in paper sachets, before and after storage [@lubasch2018]. Two bars stand for 90 days: one sachet lay in the store, the other in warm and damp air.
 :::
 
-In the test of @fig:bak-old-tin-test, sachets with 10 g of powder stood in a store for 90 days and had lost nearly nothing. Others stood at 40 °C in damp air. They had lost a third. Another mixture in the same test, with an acid that is quicker and not protected, kept only 4 percent of its gas. So damp and warmth decide, and the date on the tin is a guess about your shelf.
-
 The simple test is the one in @fig:bak-foam-in-hot-water. Cooks stir a little of the powder into a cup of hot water. A good powder foams at once.
-
-::: figure fig:bak-foam-in-hot-water {fig=e1-07-foam-in-hot-water width=0.8}
-Baking powder a moment after it fell into hot water. Every bubble in the glass was made in the last seconds.
-:::
 
 ::: misconception mis:bak-one-powder (Baking soda and baking powder are the same)
 *"The recipe says baking powder, I have baking soda. White is white."*
 
 Compare the lists in @sec:bak-two-powders. A spoon of baking powder holds less than a third of a spoon of baking soda, and it has its acid with it. A full spoon of baking soda in its place brings three times too much of the base and no acid at all. The cake turns out yellow, it tastes of soap, and it can even be flatter. We found no study that counts this mistake.
+:::
+
+::: figure fig:bak-foam-in-hot-water {fig=e1-07-foam-in-hot-water width=0.8}
+Baking powder a moment after it fell into hot water. Every bubble in the glass was made in the last seconds.
 :::
 
 ::: check chk:bak-two-powders

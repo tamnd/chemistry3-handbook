@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.73pt" height="194.75pt" viewBox="0 0 367.73 194.75">
 <!-- figure e1-07-no-gas-in-the-tin from figs/E1/e1-07-no-gas-in-the-tin.py, function no_gas; fig:bak-no-gas-in-the-tin -->
-<metadata id="m3-figure">{"name": "e1-07-no-gas-in-the-tin", "source": "figs/E1/e1-07-no-gas-in-the-tin.py", "function": "no_gas", "labels": ["fig:bak-no-gas-in-the-tin"], "sha256": "dfd82f742ac58ce1ff8f028d97e295baa005d400e7f29ca1ce9f120b0f5803ab", "kind": "particles", "alt": "Two boxes. Dry: grains of baking soda, of a dry acid and of starch lie beside each other, and the ions sit in rows. In water: sodium ions, hydrogencarbonate ions and hydrogen ions swim, and two molecules of carbon dioxide are there."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-no-gas-in-the-tin", "source": "figs/E1/e1-07-no-gas-in-the-tin.py", "function": "no_gas", "labels": ["fig:bak-no-gas-in-the-tin"], "sha256": "fdac68eb878ba6a444674d66e85ecac0d9359e2d7dbb91c9fcdfaf93b4681e20", "kind": "particles", "alt": "Two boxes. Dry: grains of baking soda, of a dry acid and of starch lie beside each other, and the ions sit in rows. In water: sodium ions, hydrogencarbonate ions and hydrogen ions swim, and two molecules of carbon dioxide are there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

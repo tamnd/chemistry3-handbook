@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.87pt" height="212.47pt" viewBox="0 0 298.87 212.47">
 <!-- figure e1-07-dough-against-time from figs/E1/e1-07-dough-against-time.py, function dough_against_time; fig:bak-dough-against-time -->
-<metadata id="m3-figure">{"name": "e1-07-dough-against-time", "source": "figs/E1/e1-07-dough-against-time.py", "function": "dough_against_time", "labels": ["fig:bak-dough-against-time"], "sha256": "f0fce7dd109f7d2af214c3eb057c37516e72a58f206110428cb12ffd63585bf1", "kind": "graph", "alt": "A graph of the rise in centimetres against the time in hours, with three curves. After one hour the dough at 40 degrees has risen by 5 cm, the one at 30 degrees by 4 cm and the one at 20 degrees by 2 cm. The cool dough reaches 4 cm after a bit more than two hours."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-dough-against-time", "source": "figs/E1/e1-07-dough-against-time.py", "function": "dough_against_time", "labels": ["fig:bak-dough-against-time"], "sha256": "c7f65d5ac423bd6c55bba022f603bdb01599e777f63cd68f4563e279a181f010", "kind": "graph", "alt": "A graph of the rise in centimetres against the time in hours, with three curves. After one hour the dough at 40 degrees has risen by 5 cm, the one at 30 degrees by 4 cm and the one at 20 degrees by 2 cm. The cool dough reaches 4 cm after a bit more than two hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

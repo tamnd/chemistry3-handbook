@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.48pt" height="204.48pt" viewBox="0 0 369.48 204.48">
 <!-- figure e1-07-spoon-to-litres from figs/E1/e1-07-spoon-to-litres.py, function spoon_to_litres; fig:bak-spoon-to-litres -->
-<metadata id="m3-figure">{"name": "e1-07-spoon-to-litres", "source": "figs/E1/e1-07-spoon-to-litres.py", "function": "spoon_to_litres", "labels": ["fig:bak-spoon-to-litres"], "sha256": "af57891916826facf1b67f2f9591f91bf7469527edd190afc210d0532d9763e6", "kind": "drawing", "alt": "A small cube with the edge 1.7 cm for a teaspoon of baking soda, a large cube with the edge 11.3 cm for its 1.46 L of gas, and a carton of one litre beside them, all on one scale."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-spoon-to-litres", "source": "figs/E1/e1-07-spoon-to-litres.py", "function": "spoon_to_litres", "labels": ["fig:bak-spoon-to-litres"], "sha256": "32b727fc6d7db9b59f32fd81b53472c72efa74cfb085dd38f6fb6557341e0e9e", "kind": "drawing", "alt": "A small cube with the edge 1.7 cm for a teaspoon of baking soda, a large cube with the edge 11.3 cm for its 1.46 L of gas, and a carton of one litre beside them, all on one scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

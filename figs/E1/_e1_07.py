@@ -8,7 +8,7 @@ solids are grey. Gas is white. Dough and batter are pale brown.
 import math
 import random
 
-from _e1 import MINUS, PLUS, SOLID, WATER, page
+from _e1 import MINUS, PLUS, SOLID, WATER
 
 from chb.figlib import BACK, FILL, tint
 from chb.figlib import chem as ch
@@ -114,6 +114,11 @@ def chain(c, x, y, n, r=0.3, colour=STARCH):
 
 
 # --------------------------------------------------------------------------------------------------- the kitchen
+def page(c, width, height, foot=0.0):
+    """The canvas in centimetres, with x from 0 and y from `foot`. The sizes are those of the figure in inches."""
+    c.view(0, 2.54 * width, foot, foot + 2.54 * height)
+
+
 def pointer(c, at, end, words, pos="right"):
     """A line from a place in a photograph to its words. A white line under it keeps it to be seen on a dark ground."""
     c.segment(at, end, color="white", width=2.0, layer=MARK)

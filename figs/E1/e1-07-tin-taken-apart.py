@@ -4,7 +4,7 @@ from _e1_07 import ACID, BASE, STARCH, heap, page
 
 from chb.figlib import FULL, figure
 
-H = 2.75
+H = 1.88
 SODA, QUICK, SLOW = 30, (5, 12), (21, 26)                         # percent of the powder
 REST = (100 - SODA - QUICK[1] - SLOW[1], 100 - SODA - QUICK[0] - SLOW[0])
 assert REST == (32, 44) and (QUICK[0] + SLOW[0], QUICK[1] + SLOW[1]) == (26, 38)
@@ -14,7 +14,7 @@ assert REST == (32, 44) and (QUICK[0] + SLOW[0], QUICK[1] + SLOW[1]) == (26, 38)
         alt="A tin of baking powder at the left, and three heaps: baking soda, about 30 percent, which gives the gas; dry acids, 26 to 38 percent, which start it; "
             "starch, the rest, which keeps the others dry.")
 def tin_taken_apart(c):
-    page(c, FULL, H)
+    page(c, FULL, H, 1.07)
     c.rounded_rect(0.35, 1.2, 2.75, 5.0, 0.15, color="ink", width=1.2, fill="white")
     c.rounded_rect(0.25, 5.0, 2.85, 5.45, 0.1, color="ink", width=1.2, fill="light")
     c.text((1.55, 3.75), "baking")

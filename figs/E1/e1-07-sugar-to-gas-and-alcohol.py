@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 from chb.figlib import chem as ch
 from chb.figlib import molecules as mo
 
-H = 2.55
+H = 2.36
 ch.conserved({"C6H12O6": 1}, {"C2H6O": 2, "CO2": 2})
 
 
@@ -14,7 +14,7 @@ ch.conserved({"C6H12O6": 1}, {"C2H6O": 2, "CO2": 2})
         alt="Structures. On the left the ring of glucose with its six carbon atoms. An arrow with the word yeast leads to two molecules of ethanol, each with two carbon "
             "atoms, and two molecules of carbon dioxide, each with one.")
 def sugar_to_gas(c):
-    page(c, FULL, H)
+    page(c, FULL, H, 0.08)
     mo.skeletal(c, mo.structure("structures/alpha-d-glucose.yaml"), at=(1.45, 2.6), bond=0.9, letters="all")
     mo.reaction_arrow(c, (5.9, 3.5), "->", length=1.3, above="yeast")
     for y in (5.0, 3.5):

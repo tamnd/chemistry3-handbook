@@ -15,9 +15,9 @@ The mass is $m = \qty{5.00}{g}$, and one mole has $M = \qty{84.01}{g/mol}$. So t
 
 $$ n = \frac{m}{M} = \qty{0.0595}{mol}. $$
 
-With enough acid, each hydrogencarbonate ion gives one molecule of carbon dioxide. The amount of gas is the same number. At 25 °C, or $T = \qty{298.15}{K}$, and at the pressure of the air at sea level, $p = \qty{101.325}{kPa}$, the gas fills
+With enough acid, each hydrogencarbonate ion gives one molecule of carbon dioxide. The amount of gas is the same number. At 25 °C and at the pressure of the air at sea level one mole of gas fills $V_\mathrm{m} = \qty{24.47}{L/mol}$, so the gas fills
 
-$$ V = \frac{n \const{R} T}{p} = \qty{1.46}{L}. $$
+$$ V = n V_\mathrm{m} = \qty{1.46}{L}. $$
 
 That is a milk carton and a half. The gas has a mass too. With $M_\mathrm{g} = \qty{44.01}{g/mol}$ it is $m_\mathrm{g} = n M_\mathrm{g} = \qty{2.62}{g}$, a little more than half of the powder.
 :::
@@ -60,6 +60,8 @@ Two acids, two masses, the same gas. Now you can check the table in @fig:bak-aci
 
 What if the cook gets it wrong? @fig:bak-who-is-left-over counts particles in three spoons. In the first there is too little acid, and hydrogencarbonate is left over. In the last there is too much, and the acid is left over. The gas is the same in the last two boxes. A second spoon of acid makes no more gas, only a sour cake.
 
+@fig:bak-gas-chooser is the same story in grams. Up to the bend each gram of acid pays. After it, none does. A baker aims for the corner, and the maker of a baking powder has aimed for you.
+
 ::: figure fig:bak-who-is-left-over {fig=e1-07-who-is-left-over width=1}
 Four hydrogencarbonate ions with two, four and six hydrogen ions, after the reaction. The smaller number decides how many molecules of gas there are. The sodium ions and the rest of the acid are not drawn.
 :::
@@ -67,8 +69,6 @@ Four hydrogencarbonate ions with two, four and six hydrogen ions, after the reac
 ::: figure fig:bak-gas-chooser {fig=e1-07-gas-chooser width=1}
 The gas from 5 g of baking soda with more and more cream of tartar, at 25 °C. The line bends at 11.2 g. After the bend, only the acid that is left over grows.
 :::
-
-@fig:bak-gas-chooser is the same story in grams. Up to the bend each gram of acid pays. After it, none does. A baker aims for the corner, and the maker of a baking powder has aimed for you.
 
 ::: example ex:bak-half-spoon (Half of the acid is missing)
 A cook takes 5 g of baking soda and only 5.6 g of cream of tartar, half of what is needed. What happens in the oven?
@@ -88,11 +88,11 @@ $$ m = \frac{n_2 M}{2} = \qty{1.58}{g}. $$
 A cake that rises to three quarters still looks fine on the plate. The first bite tells the difference.
 :::
 
+The colour in @fig:bak-cake-too-brown comes from the base as well. A crust gets brown when proteins and sugars react in the heat, and in a batter with more base this starts at a lower temperature [@wikipediasodiumcarbonate2026]. Some breads and noodles use the effect on purpose. In a sponge cake it is a sign that the spoon was wrong.
+
 ::: figure fig:bak-cake-too-brown {fig=e1-07-cake-too-brown width=1}
 Three cakes from the same bowl of flour, as a scheme. With too much baking soda the crumb turns yellow, the crust darker and the taste soapy. The colours are drawn from a description and not from a photograph.
 :::
-
-The colour in @fig:bak-cake-too-brown comes from the base as well. A crust gets brown when proteins and sugars react in the heat, and in a batter with more base this starts at a lower temperature [@wikipediasodiumcarbonate2026]. Some breads and noodles use the effect on purpose. In a sponge cake it is a sign that the spoon was wrong.
 
 A spoon of baking powder makes much less gas than a spoon of baking soda with its acid. Only 30 of 100 g in it are baking soda. So 5 g of the powder hold 1.5 g of baking soda, and they give about 0.44 L. If you compare two recipes, compare the baking soda in them, not the spoons.
 
@@ -108,7 +108,7 @@ How one litre of gas in wet dough would grow on the way through the oven, if no 
 
 At 70 °C the litre has grown to 1.6 L, and at 95 °C it would be 7.3 L. No cake grows sevenfold. By then its walls are stiff, and many have torn, so the steam finds a way out. But the curve shows why a batter still climbs when all the powder is used up, and why it climbs most in the last minutes before it sets. Yorkshire puddings and cream puffs go up with steam and nearly nothing else [@wikipedialeavening2026].
 
-How does the spoon in a real recipe compare with this? A group in France baked pound cakes with 100 g of flour in about 340 g of batter and changed only the baking powder [@asamoah2023]. The best cake had 2.75 g. This gives 0.34 L of gas at 25 °C, about as much as the batter itself takes up. With 4.52 g there was more gas, and the cake was *smaller*. The bubbles grew too large for their walls and broke. So more powder is not more cake, and @sec:bak-walls is about the walls.
+How does the spoon in a real recipe compare with this? A group in France baked pound cakes with 100 g of flour in about 340 g of batter and changed only the baking powder [@asamoah2023]. Their powder held 42 percent baking soda, more than the one above. The best cake had 2.75 g of it. This gives 0.34 L of gas at 25 °C, about as much as the batter itself takes up. With 4.52 g there was more gas, and the cake was *smaller*. The bubbles grew too large for their walls and broke. So more powder is not more cake, and @sec:bak-walls is about the walls.
 
 ::: check chk:bak-spoon
 1. How many litres of gas do 10 g of baking soda give with enough acid, and how many with heat and no acid?

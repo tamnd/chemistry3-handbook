@@ -69,7 +69,7 @@
   term:
     en: leavening
     vi: sự làm nở bột
-  home: E1/07-baking-powder-bread-and-bubbles
+  home: E1/07-baking-powder-bread-and-bubbles/01-two-powders-and-water
   prerequisites: [chemical-reaction]
 - id: detergent-builder
   term:

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.52pt" height="165.95pt" viewBox="0 0 372.52 165.95">
 <!-- figure e1-07-bubble-needs-a-place from figs/E1/e1-07-bubble-needs-a-place.py, function bubble_needs_a_place; fig:bak-bubble-needs-a-place -->
-<metadata id="m3-figure">{"name": "e1-07-bubble-needs-a-place", "source": "figs/E1/e1-07-bubble-needs-a-place.py", "function": "bubble_needs_a_place", "labels": ["fig:bak-bubble-needs-a-place"], "sha256": "298bb53d8641c1ceb15e50d26d6eeaa9065245d280a5618a8cfe6a85da974163", "kind": "drawing", "alt": "Three pictures. In a hollow fibre lies a pocket of gas, and bubbles leave its open end. A scratch in the glass holds a pocket of gas, and a string of bubbles climbs from it. Between the grains of a lump of sugar are many pockets, and many small bubbles climb."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-bubble-needs-a-place", "source": "figs/E1/e1-07-bubble-needs-a-place.py", "function": "bubble_needs_a_place", "labels": ["fig:bak-bubble-needs-a-place"], "sha256": "2e00b7270f22ab314f8a6fc751585c8913500013de45aa37570edb47f748f9fc", "kind": "drawing", "alt": "Three pictures. In a hollow fibre lies a pocket of gas, and bubbles leave its open end. A scratch in the glass holds a pocket of gas, and a string of bubbles climbs from it. Between the grains of a lump of sugar are many pockets, and many small bubbles climb."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

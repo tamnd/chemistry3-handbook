@@ -62,7 +62,7 @@ The bubbles in cola are carbon dioxide with a little water vapour. Air was only 
 
 ## Why it goes flat
 
-An open bottle loses its gas until the drink holds no more than the thin carbon dioxide of the room air can press in. That is nearly nothing. How fast it goes shows in a test with cola at 23 °C: after 24 hours in the open bottle about 40 percent of the gas was left [@taylor2014].
+An open bottle loses its gas until the drink holds no more than the thin carbon dioxide of the room air can press in. That is nearly nothing. How fast it goes shows in a test with cola at 23 °C: after 24 hours in the open bottle about 40 percent of the gas was left [@taylor2014]. @fig:bak-cola-loses-mass has the curve.
 
 ::: figure fig:bak-cola-loses-mass {fig=e1-07-cola-loses-mass width=0.85}
 How much gas an open half-litre bottle still holds, if it starts with 3 g. The line for 23 °C goes through the value of the test after one day, with the same share lost in each hour. The dashed line for the fridge only shows the direction; we have no measured number for it.
@@ -72,13 +72,13 @@ In the warm it goes faster, for two reasons. A warm drink holds less gas. Under 
 
 A flat cola tastes different, and not only because nothing prickles. @fig:bak-where-does-the-sour-go sorts what is in the glass.
 
-::: figure fig:bak-where-does-the-sour-go {fig=e1-07-where-does-the-sour-go width=1}
-What a cola keeps and what it loses. The gas and the acid that it makes in water are gone. The acid of the recipe and the sugar are still there.
-:::
-
 A small part of the dissolved carbon dioxide, less than two in a thousand molecules, joins with water to carbonic acid, and it makes the water a little sour [@wikipediacarbonatedwater2026]. When the gas goes, this acid goes with it. The phosphoric acid of a cola or the citric acid of a lemonade stays [@wikipediasoftdrink2026], and all the sugar stays too. So the balance moves to the sweet side, although nobody put sugar in.
 
 One more thing follows from this section, and it matters for every kitchen and every experiment. A gas that is being made needs a way out.
+
+::: figure fig:bak-where-does-the-sour-go {fig=e1-07-where-does-the-sour-go width=1}
+What a cola keeps and what it loses. The gas and the acid that it makes in water are gone. The acid of the recipe and the sugar are still there.
+:::
 
 ::: pitfall pit:bak-no-lid (No gas behind a lid)
 A bottle for cola is built for a pressure that would break a jam jar. Baking powder in water, or a dough with yeast, goes on making gas behind a lid, and the pressure climbs until something gives way. Then glass flies. @fig:bak-gas-needs-a-way-out shows the difference. For this reason each vessel in the labs of this chapter stays open, and there is no lab with dry ice in this book.

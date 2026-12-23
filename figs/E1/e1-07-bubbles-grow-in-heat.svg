@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.48pt" height="205.27pt" viewBox="0 0 298.48 205.27">
 <!-- figure e1-07-bubbles-grow-in-heat from figs/E1/e1-07-bubbles-grow-in-heat.py, function bubbles_grow; fig:bak-bubbles-grow-in-heat -->
-<metadata id="m3-figure">{"name": "e1-07-bubbles-grow-in-heat", "source": "figs/E1/e1-07-bubbles-grow-in-heat.py", "function": "bubbles_grow", "labels": ["fig:bak-bubbles-grow-in-heat"], "sha256": "866befa22ad88c8b5d21f24a349df3a66022681eb568d8485b6b5d141f6aeee6", "kind": "graph", "alt": "A graph of the volume against the temperature. One litre at 25 degrees grows to 1.6 L at 70 degrees, to 2.2 L at 80, to 3.8 L at 90 and to 7.3 L at 95 degrees. The dry gas alone grows only to 1.2 L; the rest is steam."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-bubbles-grow-in-heat", "source": "figs/E1/e1-07-bubbles-grow-in-heat.py", "function": "bubbles_grow", "labels": ["fig:bak-bubbles-grow-in-heat"], "sha256": "166d4e3251d4c4bfd7d21967f013861b6b799c8d8eec2e0e92de35c41efa6346", "kind": "graph", "alt": "A graph of the volume against the temperature. One litre at 25 degrees grows to 1.6 L at 70 degrees, to 2.2 L at 80, to 3.8 L at 90 and to 7.3 L at 95 degrees. The dry gas alone grows only to 1.2 L; the rest is steam."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure e1-07-gas-chooser from figs/E1/e1-07-gas-chooser.py, function gas_chooser; fig:bak-gas-chooser -->
-<metadata id="m3-figure">{"name": "e1-07-gas-chooser", "source": "figs/E1/e1-07-gas-chooser.py", "function": "gas_chooser", "labels": ["fig:bak-gas-chooser"], "sha256": "6454195edbef5ebdc7c389c05a3d08a158e56b2fa833cd813aa147f82527fc6c", "kind": "graph", "alt": "A graph of the gas in litres against the grams of cream of tartar for 5 g of baking soda. The line rises from zero to 1.46 L at 11.2 g and is flat after that. Left of the bend baking soda is left over, right of it acid."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-gas-chooser", "source": "figs/E1/e1-07-gas-chooser.py", "function": "gas_chooser", "labels": ["fig:bak-gas-chooser"], "sha256": "020c3b6432da76ca19ed0df89532a21bace4df0a4df417cc1d908c6f3b1a3ef1", "kind": "graph", "alt": "A graph of the gas in litres against the grams of cream of tartar for 5 g of baking soda. The line rises from zero to 1.46 L at 11.2 g and is flat after that. Left of the bend baking soda is left over, right of it acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

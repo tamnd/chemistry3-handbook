@@ -6,7 +6,7 @@ from _e1_07 import WATER, page
 
 from chb.figlib import BACK, FILL, WIDE, figure, tint
 
-H = 3.3
+H = 3.12
 R0, GROW, STEPS, DEEP = 0.05, 0.085, 5, 6.4                          # cm on the page, cm for one step
 
 
@@ -28,7 +28,7 @@ assert abs((radius(4) / radius(2)) - 0.39 / 0.22) < 0.01
         alt="A glass with one bubble drawn at five moments. At the bottom the bubble is a point. Higher up it is wider each time by the same amount, and the distances between "
             "the pictures grow. The last one is near the surface.")
 def watch_one_bubble(c):
-    page(c, WIDE, H)
+    page(c, WIDE, H, 0.36)
     c.path([(3.4, 0.4), (7.4, 0.4), (7.4, 7.7), (3.4, 7.7)], closed=True, color=None, fill=tint(WATER, 0.88), layer=BACK)
     c.segment((3.4, 7.7), (7.4, 7.7), color=WATER, width=0.9)
     c.path([(3.4, 8.2), (3.4, 0.4), (7.4, 0.4), (7.4, 8.2)], color="ink", width=1.4)

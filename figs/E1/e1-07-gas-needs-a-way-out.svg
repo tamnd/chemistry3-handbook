@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.23pt" height="191.15pt" viewBox="0 0 362.23 191.15">
 <!-- figure e1-07-gas-needs-a-way-out from figs/E1/e1-07-gas-needs-a-way-out.py, function gas_needs_a_way_out; fig:bak-gas-needs-a-way-out -->
-<metadata id="m3-figure">{"name": "e1-07-gas-needs-a-way-out", "source": "figs/E1/e1-07-gas-needs-a-way-out.py", "function": "gas_needs_a_way_out", "labels": ["fig:bak-gas-needs-a-way-out"], "sha256": "20b97d8d19617d26bac4a61a0dc89147569a15a30a643bd47fb8f05aeae492bb", "kind": "drawing", "alt": "Two glasses with the same dough. Over the open one two blue arrows go up into the air. The other one has a lid, and red arrows press from the inside against the lid and the walls."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-gas-needs-a-way-out", "source": "figs/E1/e1-07-gas-needs-a-way-out.py", "function": "gas_needs_a_way_out", "labels": ["fig:bak-gas-needs-a-way-out"], "sha256": "af887d1bfe80fddc456fd7db7750e5a9fa761a3a1a955eb2e015e5b6deacff19", "kind": "drawing", "alt": "Two glasses with the same dough. Over the open one two blue arrows go up into the air. The other one has a lid, and red arrows press from the inside against the lid and the walls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

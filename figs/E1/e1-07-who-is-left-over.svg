@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="196.99pt" viewBox="0 0 378.07 196.99">
 <!-- figure e1-07-who-is-left-over from figs/E1/e1-07-who-is-left-over.py, function who_is_left_over; fig:bak-who-is-left-over -->
-<metadata id="m3-figure">{"name": "e1-07-who-is-left-over", "source": "figs/E1/e1-07-who-is-left-over.py", "function": "who_is_left_over", "labels": ["fig:bak-who-is-left-over"], "sha256": "867808564af228a3ff0c82f262469340a6c25aa47521cec9c1d7f7d82ad2d15e", "kind": "particles", "alt": "Three vessels after the reaction. Too little acid: two hydrogencarbonate ions are left and two carbon dioxide molecules are above the water. Right: four carbon dioxide molecules and nothing left. Too much acid: four carbon dioxide molecules and two hydrogen ions left."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-who-is-left-over", "source": "figs/E1/e1-07-who-is-left-over.py", "function": "who_is_left_over", "labels": ["fig:bak-who-is-left-over"], "sha256": "0ad07989f37ffaa0ad3d68ebf5f65d80c28307fec87f5af281600d91dd9a041f", "kind": "particles", "alt": "Three vessels after the reaction. Too little acid: two hydrogencarbonate ions are left and two carbon dioxide molecules are above the water. Right: four carbon dioxide molecules and nothing left. Too much acid: four carbon dioxide molecules and two hydrogen ions left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,7 +4,7 @@ from _e1_07 import CRUST, DOUGH, page, slice_of_cake, swollen
 
 from chb.figlib import BACK, FULL, figure, tint
 
-H = 2.1
+H = 1.96
 HOT, COOL = "#B45309", "#1D4ED8"
 LOSS = 1 - swollen(70)[0] / swollen(80)[0]
 assert round(LOSS, 2) == 0.25
@@ -15,7 +15,7 @@ FRAMES = (("in the oven", "80 °C, soft", 1.0, 0.0), ("the door opens", "cool ai
         alt="Four pictures of a cake cut through. In the oven it is high and round. Then the door opens and blue arrows of cool air come in. In the third picture the top is "
             "a bit lower in the middle. In the last one the cake has a deep hollow in the middle.")
 def cake_that_fell(c):
-    page(c, FULL, H)
+    page(c, FULL, H, 0.23)
     for i, (a, b, k, dent) in enumerate(FRAMES):
         x = 0.1 + 3.36 * i
         ground = COOL if i else HOT

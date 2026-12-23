@@ -5,7 +5,7 @@ from _e1_07 import M, page
 from chb.figlib import FULL, figure
 from chb.figlib.table import Table
 
-H = 2.95
+H = 2.67
 citric, tartar = 100 * 3 * M["NaHCO3"] / M["citric acid"], 100 * M["NaHCO3"] / M["KC4H5O6"]
 lactic = 100 * M["NaHCO3"] / (3 * 12.011 + 6 * 1.008 + 3 * 15.999)    # C3H6O3, one hydrogen ion for each molecule
 assert round(lactic) == 93
@@ -22,6 +22,6 @@ ROWS = [["lactic acid", "sour milk, yogurt", f"{lactic:.0f} g", "at once"],
         alt="A table of six acids. For each one: where it is found, how many grams of baking soda 100 g of it use up, and when it makes gas. Lactic acid 93 g, citric "
             "acid 131 g, cream of tartar 45 g, monocalcium phosphate 80 g, sodium pyrophosphate 72 g, sodium aluminium sulfate 104 g.")
 def acids(c):
-    page(c, FULL, H)
+    page(c, FULL, H, 0.26)
     Table(c, ROWS, head=["acid", "where", "100 g use up", "gas comes"], widths=(4.0, 4.15, 2.3, 2.75), height=0.8, at=(0.03, 6.75), align=("left", "left", "right", "left"), pad=0.12)
     c.text((0.15, 0.55), "In sour milk nobody knows how much acid there is. In a powder somebody has weighed it.", pos="right", gap=0, color="mutedtext")

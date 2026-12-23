@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.27pt" height="172.08pt" viewBox="0 0 264.27 172.08">
 <!-- figure e1-07-gluten-strands from figs/E1/e1-07-gluten-strands.py, function gluten_strands; fig:bak-gluten-strands -->
-<metadata id="m3-figure">{"name": "e1-07-gluten-strands", "source": "figs/E1/e1-07-gluten-strands.py", "function": "gluten_strands", "labels": ["fig:bak-gluten-strands"], "sha256": "9bb47b00a4534048f6e58d3321b8eaf3c325dbbcb8fa26411f366ff62c6f679d", "kind": "photograph", "alt": "Photograph of a pale, wet dough. Many thin threads run from the piece at the top to the dough at the bottom, and at their feet they join to a net with holes."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-gluten-strands", "source": "figs/E1/e1-07-gluten-strands.py", "function": "gluten_strands", "labels": ["fig:bak-gluten-strands"], "sha256": "fae72b0a99058a76cbd66a2b125d2415e1a4ead75835665c930ee33e3fcfa04b", "kind": "photograph", "alt": "Photograph of a pale, wet dough. Many thin threads run from the piece at the top to the dough at the bottom, and at their feet they join to a net with holes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

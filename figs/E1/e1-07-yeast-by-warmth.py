@@ -4,7 +4,7 @@ from _e1_07 import BEST, COLD, END, page, ph, speed
 
 from chb.figlib import BACK, WIDE, figure, tint
 
-H = 2.9
+H = 2.5
 AT = [COLD + (END - COLD) * i / 200 for i in range(201)]
 assert round(speed(30), 2) == 0.76 and round(speed(20), 2) == 0.36 and max(AT, key=speed) - BEST < 0.3
 
@@ -14,9 +14,9 @@ assert round(speed(30), 2) == 0.76 and round(speed(20), 2) == 0.36 and max(AT, k
             "degrees and falls steeply to zero at 52 degrees.")
 def yeast_by_warmth(c):
     page(c, WIDE, H)
-    f = ph.Frame(c, (0, 70), (0, 1.0), box=(0.9, 1.0, 10.0, 6.0))
+    f = ph.Frame(c, (0, 70), (0, 1.0), box=(0.9, 1.0, 10.0, 5.0))
     f.axes("", "", xticks=(0, 10, 20, 30, 40, 50, 60, 70), yticks=(0, 0.5, 1.0), yticklabels=("0", r"50\,\%", r"100\,\%"), over=(0.2, 0.35))
-    c.text((0.9, 6.85), "speed", pos="right", gap=2)
+    c.text((0.9, 5.85), "speed", pos="right", gap=2)
     c.text((10.0, 0.35), "temperature (°C)", pos="left", gap=0)
     c.path([tuple(f(50, 0)), tuple(f(70, 0)), tuple(f(70, 1)), tuple(f(50, 1))], closed=True, color=None, fill=tint("#BE123C", 0.9), layer=BACK)
     c.path([tuple(p) for p in f.pts(AT, [speed(t) for t in AT])], color="ink", width=1.8)

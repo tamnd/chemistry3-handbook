@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="247.74pt" height="223.01pt" viewBox="0 0 247.74 223.01">
 <!-- figure e1-07-foam-in-hot-water from figs/E1/e1-07-foam-in-hot-water.py, function foam_in_hot_water; fig:bak-foam-in-hot-water -->
-<metadata id="m3-figure">{"name": "e1-07-foam-in-hot-water", "source": "figs/E1/e1-07-foam-in-hot-water.py", "function": "foam_in_hot_water", "labels": ["fig:bak-foam-in-hot-water"], "sha256": "452182f8ed0e11fd85c81d26b648a19fb26b638e52a3338caadc917dad928626", "kind": "photograph", "alt": "Photograph of a glass on a wooden table. White foam with large bubbles stands over its rim. Below the foam the water is white, and some foam has run down to the table."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-foam-in-hot-water", "source": "figs/E1/e1-07-foam-in-hot-water.py", "function": "foam_in_hot_water", "labels": ["fig:bak-foam-in-hot-water"], "sha256": "6508d22b019141ac7d123c729e7d7a4927f8f92cba9075ed5c02e6f81d4b01bd", "kind": "photograph", "alt": "Photograph of a glass on a wooden table. White foam with large bubbles stands over its rim. Below the foam the water is white, and some foam has run down to the table."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

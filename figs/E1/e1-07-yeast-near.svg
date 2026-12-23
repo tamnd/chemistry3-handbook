@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.97pt" height="174.87pt" viewBox="0 0 258.97 174.87">
 <!-- figure e1-07-yeast-near from figs/E1/e1-07-yeast-near.py, function yeast_near; fig:bak-yeast-near -->
-<metadata id="m3-figure">{"name": "e1-07-yeast-near", "source": "figs/E1/e1-07-yeast-near.py", "function": "yeast_near", "labels": ["fig:bak-yeast-near"], "sha256": "69bc3cc89bb5d5141a15dadc993ede1fb80f1580447c48273358af6646707f01", "kind": "photograph", "alt": "Photograph through a light microscope, in grey. Four oval cells lie on a flat ground. On one of them sits a smaller round cell that is still joined to it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-yeast-near", "source": "figs/E1/e1-07-yeast-near.py", "function": "yeast_near", "labels": ["fig:bak-yeast-near"], "sha256": "086b8d60990ebda493105123f32352fc522b9ddc79db97d78688788f779c0c1a", "kind": "photograph", "alt": "Photograph through a light microscope, in grey. Four oval cells lie on a flat ground. On one of them sits a smaller round cell that is still joined to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

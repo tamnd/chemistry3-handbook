@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.65pt" height="212.75pt" viewBox="0 0 363.65 212.75">
 <!-- figure e1-07-bottle-opens from figs/E1/e1-07-bottle-opens.py, function bottle_opens; fig:bak-bottle-opens -->
-<metadata id="m3-figure">{"name": "e1-07-bottle-opens", "source": "figs/E1/e1-07-bottle-opens.py", "function": "bottle_opens", "labels": ["fig:bak-bottle-opens"], "sha256": "1c7ea588bb066a9e66aab7b81180a6a3087229dfe1c84b3ca94012ed1c7c4de2", "kind": "particles", "alt": "Two bottles with a brown drink. In the closed one molecules of carbon dioxide are in the drink and three are under the cap, and one arrow goes up and one goes down at the surface. In the open one there are two arrows up and none down, and molecules fly out of the neck."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-bottle-opens", "source": "figs/E1/e1-07-bottle-opens.py", "function": "bottle_opens", "labels": ["fig:bak-bottle-opens"], "sha256": "d353410e11e870f966d31b10249625f41a4f3b051e37c64dfe4a01cae1c44cb0", "kind": "particles", "alt": "Two bottles with a brown drink. In the closed one molecules of carbon dioxide are in the drink and three are under the cap, and one arrow goes up and one goes down at the surface. In the open one there are two arrows up and none down, and molecules fly out of the neck."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

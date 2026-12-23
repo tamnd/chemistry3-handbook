@@ -7,7 +7,7 @@ from _e1_07 import CRUST, DOUGH, STARCH, oval, page
 from chb.figlib import BACK, FILL, FULL, figure, tint
 from chb.figlib import chem as ch
 
-H = 2.75
+H = 2.54
 CELL = "#0F6868"
 BUBBLE, R = (10.3, 3.5), 2.35
 
@@ -16,7 +16,7 @@ BUBBLE, R = (10.3, 3.5), 2.35
         alt="A brown field of dough with grey grains of starch. On the left lies a yeast cell. Molecules of carbon dioxide go from it along a crooked line to a large white "
             "bubble on the right, which already holds nitrogen, oxygen and some carbon dioxide.")
 def bubble_in_dough(c):
-    page(c, FULL, H)
+    page(c, FULL, H, 0.38)
     c.path([(0.1, 0.4), (13.35, 0.4), (13.35, 6.75), (0.1, 6.75)], closed=True, color=None, fill=tint(DOUGH, 0.72), layer=BACK)
     c.circle(BUBBLE, R, color=CRUST, width=1.4, fill="white", layer=FILL)
     c.path(oval(2.2, 3.2, 1.25, 0.95), closed=True, color=CELL, width=1.4, fill=tint(CELL, 0.8), layer=FILL)

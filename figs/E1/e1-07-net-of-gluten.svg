@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.32pt" height="183.95pt" viewBox="0 0 361.32 183.95">
 <!-- figure e1-07-net-of-gluten from figs/E1/e1-07-net-of-gluten.py, function net_of_gluten; fig:bak-net-of-gluten -->
-<metadata id="m3-figure">{"name": "e1-07-net-of-gluten", "source": "figs/E1/e1-07-net-of-gluten.py", "function": "net_of_gluten", "labels": ["fig:bak-net-of-gluten"], "sha256": "b849f30509b48aa76ed2ffd3866970add10dd5693086ad59c935d3b6bc0ba147", "kind": "particles", "alt": "Two nets of five blue chains with orange joints and small brown balls in the holes. At rest the chains lie in high loops. In the stretched net the loops are flat, the net is one and a half times as wide, and all joints still hold."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-net-of-gluten", "source": "figs/E1/e1-07-net-of-gluten.py", "function": "net_of_gluten", "labels": ["fig:bak-net-of-gluten"], "sha256": "bb910cea94fd7e4806a710020273c01876f4a6ba05bb4d482186aa373150574b", "kind": "particles", "alt": "Two nets of five blue chains with orange joints and small brown balls in the holes. At rest the chains lie in high loops. In the stretched net the loops are flat, the net is one and a half times as wide, and all joints still hold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

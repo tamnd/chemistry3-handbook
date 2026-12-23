@@ -4,7 +4,7 @@ from _e1_07 import page
 
 from chb.figlib import BACK, FULL, figure, tint
 
-H = 2.8
+H = 2.56
 BARS = ((50, 58, "#BE123C", "yeast dies"), (60, 88, "#6B7280", "starch grains drink and swell"), (62, 75, "#1D4ED8", "gluten gets new joints"))
 MARKS = ((65, "half of the stretch is gone"), (90, "nearly all of it"))
 
@@ -13,7 +13,7 @@ MARKS = ((65, "half of the stretch is gone"), (90, "nearly all of it"))
         alt="A line of temperature from 20 to 100 degrees with bars. Yeast dies between 50 and 58 degrees. Starch grains swell from 60 degrees on. Gluten gets new joints "
             "between 62 and 75 degrees. Points mark 65 degrees, where half of the stretch is gone, and 90 degrees, where nearly all of it is gone.")
 def wall_sets(c):
-    page(c, FULL, H)
+    page(c, FULL, H, 0.08)
 
     def f(t, y):
         return 0.4 + 12.5 * (t - 20) / 80, 1.05 + 1.11 * y

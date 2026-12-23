@@ -8,14 +8,14 @@ A bread dough has no baking powder in it. It has flour, water, salt and a few gr
 
 Yeast is alive. Each grain in the packet holds a great number of cells of a fungus, dried and at rest. One cell is round, and most are only 3 to 4 µm wide [@wikipediayeast2026]. Three hundred of them in a row are one millimetre. In warm water they wake up within minutes, and then they do what every living thing does: they eat.
 
-::: figure fig:bak-yeast-near {fig=e1-07-yeast-near width=0.8}
-Yeast cells in a light microscope. A small cell grows out of the side of a large one, and that is how yeast has children. The page of the photograph gives no scale, so the label has the usual size of a cell.
-:::
-
 @fig:bak-yeast-near shows the whole cook. It has no mouth and no hands. Sugar goes in through its skin, and carbon dioxide and alcohol come out. For a cell this is a way to get energy without oxygen. For us it is bread and beer.
 
 ::: definition def:bak-fermentation (Fermentation) {lean="none: a definition in words"}
 In a fermentation small living cells take sugar apart without using oxygen and live on the energy that this gives; yeast leaves carbon dioxide and alcohol.
+:::
+
+::: figure fig:bak-yeast-near {fig=e1-07-yeast-near width=0.8}
+Yeast cells in a light microscope. A small cell grows out of the side of a large one, and that is how yeast has children. The page of the photograph gives no scale, so the label has the usual size of a cell.
 :::
 
 The sugar that a cell uses first is glucose, $\ce{C6H12O6}$. One molecule of it becomes two of alcohol and two of carbon dioxide, as @fig:bak-sugar-to-gas-and-alcohol shows:
@@ -54,41 +54,41 @@ A protein is a long chain of amino acids that is folded in one shape. Egg white 
 A catalyst makes a reaction faster and is still there at the end; an enzyme is a protein that does this. An enzyme has a hollow in which one kind of molecule fits. It works on this molecule, lets go of the pieces, and is ready for the next one.
 :::
 
-::: figure fig:bak-starch-is-cut {fig=e1-07-starch-is-cut width=1}
-From the chain to the sugar. An enzyme of the flour cuts off pieces of two glucose units. An enzyme of the yeast cuts the pair in the middle. The chain has eight units here, and a real one has hundreds and more.
-:::
-
 When flour gets wet, the enzymes start to cut. The pieces in @fig:bak-starch-is-cut are maltose, a sugar of two glucose units, and the yeast splits them in two [@wikipediaproofing2026]. A dough therefore makes its own sugar while it stands. A pinch of sugar in a recipe only helps the cells over the first minutes.
 
 ## Warm is quick, hot is the end
 
 Now to the two glasses of the prediction. @fig:bak-dough-against-time has three curves, for 20, 30 and 40 °C.
 
+After one hour the warm dough has risen by 4 cm, and the cool one by 2 cm. If you wrote "about 2 cm", you were right. Ten degrees less make the cells about half as fast. The cool dough has not failed. It is late, and after a bit more than two hours it is where the warm one was after one.
+
+::: figure fig:bak-starch-is-cut {fig=e1-07-starch-is-cut width=1}
+From the chain to the sugar. An enzyme of the flour cuts off pieces of two glucose units. An enzyme of the yeast cuts the pair in the middle. The chain has eight units here, and a real one has hundreds and more.
+:::
+
 ::: figure fig:bak-dough-against-time {fig=e1-07-dough-against-time width=0.85}
 How far one dough rises at three temperatures. The curves are a model with simple numbers and no measurement: a slow start, a quicker stage and an end, as in real doughs [@romano2007]. The dots mark one hour.
 :::
 
-After one hour the warm dough has risen by 4 cm, and the cool one by 2 cm. If you wrote "about 2 cm", you were right. Ten degrees less make the cells about half as fast. The cool dough has not failed. It is late, and after a bit more than two hours it is where the warm one was after one.
-
 So why not make it hotter still? @fig:bak-yeast-by-warmth has the answer. The curve climbs, and then it falls off a cliff.
 
 ::: figure fig:bak-yeast-by-warmth {fig=e1-07-yeast-by-warmth width=0.85}
-How fast yeast makes gas in a dough, compared with its best speed. The line is a smooth curve through three measured facts: yeasts of this family stop between 1 and 4 °C [@salvado2011], the gas comes fastest at 40 °C [@chiotellis2003], and above 50 °C the cells die within minutes [@channaiah2016].
+How fast yeast makes gas in a dough, compared with its best speed. The line is a smooth curve through three measured facts. Yeasts of this family stop between 1 and 4 °C [@salvado2011]. The gas comes fastest at 40 °C [@chiotellis2003]. Above 50 °C the cells die within minutes [@channaiah2016].
 :::
 
 Two things happen at once in the heat. All reactions get faster when it is warmer, because the molecules hit each other harder and more often. That is the climb. But an enzyme works only as long as it keeps its shape, and heat shakes it. Above some temperature the folds come undone, the hollow is gone, and the tool is a loose thread. A boiled egg shows the same on a larger scale. It does not become liquid again when it cools, and a cell whose proteins have come undone does not wake up again.
 
 How quick is the end? In a dough at 52 °C it takes 19 minutes until nine of ten yeast cells are dead. At 55 °C it takes 6 minutes, and at 58 °C one minute [@channaiah2016]. Six degrees more, and the yeast dies eighteen times faster. This is why cooks stir yeast into water that feels warm and not hot. It is also why no yeast lives in a baked loaf.
 
-::: figure fig:bak-warm-the-dough {fig=e1-07-warm-the-dough width=0.85}
-How far the model dough has risen after one, two and three hours, at each temperature from 5 to 50 °C. The model does not count the cells that die on the way, so at the right edge a true dough stands lower.
-:::
-
 In @fig:bak-warm-the-dough you can read what a baker knows by hand. On the left side of the hill nothing is lost, the dough is only slower. On the right side there is no way back.
 
 ## A night in the cold
 
 The slow side has a use. In a fridge yeast almost stops, but it does not stop completely, and the enzymes of the flour go on cutting. A dough that is made in the evening is ready in the morning, as in @fig:bak-cold-night-dough, and bakers do this for the taste [@wikipediaproofing2026].
+
+::: figure fig:bak-warm-the-dough {fig=e1-07-warm-the-dough width=0.85}
+How far the model dough has risen after one, two and three hours, at each temperature from 5 to 50 °C. The model does not count the cells that die on the way, so at the right edge a true dough stands lower.
+:::
 
 ::: figure fig:bak-cold-night-dough {fig=e1-07-cold-night-dough width=1}
 One dough on two ways, as a scheme. Above, it stands in a warm kitchen and is ready after two hours. Below, it spends the night in the fridge and has its last hour in the kitchen.

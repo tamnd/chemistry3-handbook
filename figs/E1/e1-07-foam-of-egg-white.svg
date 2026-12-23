@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.89pt" height="165.95pt" viewBox="0 0 368.89 165.95">
 <!-- figure e1-07-foam-of-egg-white from figs/E1/e1-07-foam-of-egg-white.py, function foam_of_egg_white; fig:bak-foam-of-egg-white -->
-<metadata id="m3-figure">{"name": "e1-07-foam-of-egg-white", "source": "figs/E1/e1-07-foam-of-egg-white.py", "function": "foam_of_egg_white", "labels": ["fig:bak-foam-of-egg-white"], "sha256": "2f5b03bec0530248698d2fd1623cf5555c3edff705836231f09f3400b69b7b2d", "kind": "particles", "alt": "Three pictures of protein in water. First the chains are wound to balls. Then they are open and lie loose in the water. In the third picture they lie around a white bubble of air, with blue parts in the water and orange parts in the air."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-foam-of-egg-white", "source": "figs/E1/e1-07-foam-of-egg-white.py", "function": "foam_of_egg_white", "labels": ["fig:bak-foam-of-egg-white"], "sha256": "7fb4a9bc8e21a1eba0220157c62986c6bf7bab3c6148dcc4a7e975b541ae5bd3", "kind": "particles", "alt": "Three pictures of protein in water. First the chains are wound to balls. Then they are open and lie loose in the water. In the third picture they lie around a white bubble of air, with blue parts in the water and orange parts in the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

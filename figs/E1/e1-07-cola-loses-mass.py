@@ -6,7 +6,7 @@ from _e1_07 import page, ph
 
 from chb.figlib import WIDE, figure
 
-H = 2.9
+H = 2.5
 START, LEFT = 3.0, 0.40                                              # g (kuntzleman2021), and the share after 24 h (taylor2014)
 HOURS = [i / 4 for i in range(193)]
 
@@ -23,9 +23,9 @@ assert round(warm(24), 1) == 1.2 and round(warm(48), 2) == 0.48 and round(24 * m
             "line for the fridge falls more slowly, and it has no numbers.")
 def cola_loses_mass(c):
     page(c, WIDE, H)
-    f = ph.Frame(c, (0, 48), (0, 3), box=(0.9, 1.0, 8.9, 6.2))
+    f = ph.Frame(c, (0, 48), (0, 3), box=(0.9, 1.0, 8.9, 5.2))
     f.axes("", "", xticks=(0, 12, 24, 36, 48), yticks=(0, 1, 2, 3), over=(0.2, 0.25))
-    c.text((0.9, 6.85), "gas in the drink (g)", pos="right", gap=2)
+    c.text((0.9, 5.85), "gas in the drink (g)", pos="right", gap=2)
     c.text((8.9, 0.35), "time (h)", pos="left", gap=0)
     c.path([tuple(p) for p in f.pts(HOURS, [warm(h) for h in HOURS])], color="#BE123C", width=1.7)
     c.path([tuple(p) for p in f.pts(HOURS, [START * LEFT ** (h / 60) for h in HOURS])], color="#1D4ED8", width=1.2, dash="dashed")

@@ -22,11 +22,11 @@ When wheat flour gets wet and is kneaded, two of its proteins find each other. T
 Gluten as a scheme. (a) At rest the long chains lie in loops, joined at a few points. (b) When a bubble grows, the loops open and the joints hold. The small round proteins let the chains slide.
 :::
 
+You can see the net with your own eyes, first as threads in @fig:bak-gluten-strands and then as a skin. Bakers pull a piece of dough thin and hold it against the light. If it tears at once, the net is not ready. If it becomes a window that lets the light through, as in @fig:bak-window-test, it can hold a bubble.
+
 ::: figure fig:bak-gluten-strands {fig=e1-07-gluten-strands width=0.8}
 A wet dough that is pulled apart. The threads between the two sides are gluten with starch in it.
 :::
-
-You can see the net with your own eyes, first as threads in @fig:bak-gluten-strands and then as a skin. Bakers pull a piece of dough thin and hold it against the light. If it tears at once, the net is not ready. If it becomes a window that lets the light through, as in @fig:bak-window-test, it can hold a bubble.
 
 ::: figure fig:bak-window-test {fig=e1-07-window-test width=0.85}
 The window of the bakers. The skin of dough is so thin that light comes through, and it does not tear.
@@ -56,17 +56,17 @@ The curve of @fig:bak-bubbles-grow-in-heat gives the size of this accident. At 8
 
 Beaten egg white needs no yeast and no powder. The gas is the air of the kitchen, and the wall is protein again. Egg white is nine tenths water and one tenth protein [@wikipediaeggwhite2026]. In the bowl the balls of protein swim around, folded. The whisk pulls them open, and an open chain has parts that avoid water. At the skin of an air bubble these parts can stick out into the air. So the chains gather there, side by side, and join to a thin coat (@fig:bak-foam-of-egg-white).
 
+This explains two rules of the kitchen. No yolk may get in, because yolk has fat, and fat takes the places at the skin of the bubble. And nobody beats for too long, because the chains then join so tightly that they press the water out and the foam falls together. In the oven the heat makes the coat stiff, and the air in the bubbles swells. A sponge cake can rise from this and nothing else [@wikipediaspongecake2026].
+
 ::: figure fig:bak-foam-of-egg-white {fig=e1-07-foam-of-egg-white width=1}
 From the egg to the foam. (a) Folded balls of protein in water. (b) The whisk has opened them. (c) The chains lie in the skin of a bubble, with one side in the water and one in the air.
 :::
 
-This explains two rules of the kitchen. No yolk may get in, because yolk has fat, and fat takes the places at the skin of the bubble. And nobody beats for too long, because the chains then join so tightly that they press the water out and the foam falls together. In the oven the heat makes the coat stiff, and the air in the bubbles swells. A sponge cake can rise from this and nothing else [@wikipediaspongecake2026].
+The rows of @fig:bak-three-ways-to-lift are not free to mix. Yeast is slow, so it needs a wall that holds for hours, and that is gluten. Baking powder is quick, so a soft batter is good enough, if it goes to the oven soon. A cake batter that is kneaded like bread gets a net too, and the cake is tough. A bread dough that is as soft as a batter runs flat before the yeast is ready.
 
 ::: figure fig:bak-three-ways-to-lift {fig=e1-07-three-ways-to-lift width=1}
 Three ways to lift a dough or a batter. Each one needs a gas and a wall, and the time decides which wall fits.
 :::
-
-The rows of @fig:bak-three-ways-to-lift are not free to mix. Yeast is slow, so it needs a wall that holds for hours, and that is gluten. Baking powder is quick, so a soft batter is good enough, if it goes to the oven soon. A cake batter that is kneaded like bread gets a net too, and the cake is tough. A bread dough that is as soft as a batter runs flat before the yeast is ready.
 
 ::: check chk:bak-walls
 1. Where do the bubbles come from that the yeast blows up?

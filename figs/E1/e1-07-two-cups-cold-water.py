@@ -5,7 +5,7 @@ from _e1_07 import WATER, glass, page
 
 from chb.figlib import FILL, FULL, figure
 
-H = 2.6
+H = 2.41
 
 
 def settled(c, x, y, w):
@@ -18,7 +18,7 @@ def settled(c, x, y, w):
         alt="Two equal glasses with the same water. In the left one white powder lies at the bottom, and the water is clear and still. In the right one the water is "
             "full of small bubbles, and a layer of foam stands on it.")
 def two_cups(c):
-    page(c, FULL, H)
+    page(c, FULL, H, 0.20)
     c.segment((0.6, 0.95), (12.9, 0.95), color="muted", width=1.2)
     glass(c, 3.7, 1.0, 3.0, 4.6, 2.6, WATER)
     settled(c, 3.7, 1.0, 3.0)

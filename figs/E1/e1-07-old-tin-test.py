@@ -4,7 +4,7 @@ from _e1_07 import page
 
 from chb.figlib import FILL, WIDE, figure, tint
 
-H = 2.6
+H = 2.38
 FRESH, STORE, DAMP30, DAMP90 = 15.96, 15.43, 12.84, 10.19             # g of CO2 from 100 g of powder
 assert round(100 * STORE / FRESH) == 97 and round(100 * DAMP90 / FRESH) == 64 and round(100 * DAMP30 / FRESH) == 80
 
@@ -13,7 +13,7 @@ assert round(100 * STORE / FRESH) == 97 and round(100 * DAMP90 / FRESH) == 64 an
         alt="Four bars: 16.0 g of carbon dioxide from the fresh powder, 15.4 g after 90 days in the store, 12.8 g after 30 days and 10.2 g after 90 days at 40 degrees "
             "in damp air.")
 def old_tin_test(c):
-    page(c, WIDE, H)
+    page(c, WIDE, H, 0.15)
     x0, k = 4.6, 0.32
     for y, name, more, v, colour in ((5.5, "fresh", "", FRESH, "muted"), (4.15, "90 days", "in the store", STORE, "muted"), (2.8, "30 days", "40 °C, damp", DAMP30, "accent"),
                                      (1.45, "90 days", "40 °C, damp", DAMP90, "accent")):

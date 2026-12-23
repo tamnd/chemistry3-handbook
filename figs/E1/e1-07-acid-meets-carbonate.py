@@ -5,7 +5,7 @@ from _e1_07 import ACID, BASE, SHAPES, page
 from chb.figlib import FULL, figure
 from chb.figlib import chem as ch
 
-H = 1.75
+H = 1.45
 ch.conserved({"H+": 1, "HCO3-": 1}, {"H2O": 1, "CO2": 1})
 
 
@@ -13,7 +13,7 @@ ch.conserved({"H+": 1, "HCO3-": 1}, {"H2O": 1, "CO2": 1})
         alt="From left to right: a hydrogen ion from the acid, plus a hydrogencarbonate ion from the baking soda, an arrow, a water molecule, plus a carbon dioxide "
             "molecule. The atoms are the same on both sides.")
 def acid_meets(c):
-    page(c, FULL, H)
+    page(c, FULL, H, 0.25)
     y = 2.7
     ch.molecule(c, (1.1, y), "H+", r=0.62, show="symbol")
     ch.molecule(c, (4.3, y), "HCO3-", r=0.52, shapes=SHAPES)

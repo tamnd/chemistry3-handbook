@@ -4,7 +4,7 @@ from _e1_07 import page
 
 from chb.figlib import FILL, FULL, figure, tint
 
-H = 2.6
+H = 2.34
 BARS = (("SAPP 10", 10), ("SAPP 28", 28), ("SAPP 40", 40), ("monocalcium phosphate", 67))       # percent during mixing: asamoah2023, wikipediabakingpowder2026
 COLD, HOT = "#1D4ED8", "#B45309"
 
@@ -13,7 +13,7 @@ COLD, HOT = "#1D4ED8", "#B45309"
         alt="Four bars of equal length, split into the gas in the bowl and the gas in the oven. SAPP 10: 10 and 90 percent. SAPP 28: 28 and 72. SAPP 40: 40 and 60. "
             "Monocalcium phosphate: about 67 and 33.")
 def now_and_in_the_oven(c):
-    page(c, FULL, H)
+    page(c, FULL, H, 0.25)
     x0, k = 4.2, 0.088
     for i, (name, cold) in enumerate(BARS):
         y = 5.0 - 1.15 * i

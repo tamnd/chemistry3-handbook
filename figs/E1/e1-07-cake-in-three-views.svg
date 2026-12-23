@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.82pt" height="131.75pt" viewBox="0 0 377.82 131.75">
 <!-- figure e1-07-cake-in-three-views from figs/E1/e1-07-cake-in-three-views.py, function three_views; fig:bak-cake-in-three-views -->
-<metadata id="m3-figure">{"name": "e1-07-cake-in-three-views", "source": "figs/E1/e1-07-cake-in-three-views.py", "function": "three_views", "labels": ["fig:bak-cake-in-three-views"], "sha256": "b3289da71ee22c7de3c06cd07a6fd85aa3056f583f9fa0cbab92d3a14319ccd3", "kind": "three-views", "alt": "Three panels. What you see: a slice of cake with many holes in the crumb. What the particles do: hydrogen ions, hydrogencarbonate ions and sodium ions in wet batter, and carbon dioxide molecules in a bubble. What the symbols say: HCO3 minus and H plus give H2O and CO2, and 5 g give 1.46 L."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-cake-in-three-views", "source": "figs/E1/e1-07-cake-in-three-views.py", "function": "three_views", "labels": ["fig:bak-cake-in-three-views"], "sha256": "cd1e0228eb1016d981e4fed513517aa1fd05de48231ab786204b69fd2f1fb1b9", "kind": "three-views", "alt": "Three panels. What you see: a slice of cake with many holes in the crumb. What the particles do: hydrogen ions, hydrogencarbonate ions and sodium ions in wet batter, and carbon dioxide molecules in a bubble. What the symbols say: HCO3 minus and H plus give H2O and CO2, and 5 g give 1.46 L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
