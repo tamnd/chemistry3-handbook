@@ -19,7 +19,7 @@ The same liquid in three boxes. Twice the way gives twice the resistance. Twice 
 :::
 
 ::: definition def:mob-conductivity (Conductivity) {lean="none: a definition"}
-A liquid with the resistance $R$ between two flat plates of the area $A$ at the distance $l$ has the **conductivity**
+A liquid with the resistance $R$ between two flat plates of the area $A$ at the distance $l$ has the *conductivity*
 $$ \kappa = \frac{1}{R}\cdot\frac{l}{A}. $$ {#eq:mob-kappa}
 Its unit is $\mathrm{ohm^{-1}\,m^{-1}}$. One over an ohm is called a siemens, S, so the unit is S/m.
 :::
@@ -66,7 +66,7 @@ There is a second way, and our home lab uses it. One pair of metals sends the cu
 
 ## Divide by the amount {#sec:mob-per-mole}
 
-The box is out of the number. What about the salt? Take hydrochloric acid, for which Walter Hamer and Harold DeWane collected the measurements of many laboratories and drew one curve through them [@hamer1970, page 24]. With 0.1 mol/L the conductivity is 3.91 S/m, and with 1 mol/L it is 33.2 S/m. More acid, more carriers, more current. The left part of @fig:mob-per-mole looks as one would expect, up to 5 mol/L or so. There something odd happens. The curve bends and comes down. The strongest acid is not the best conductor.
+The box is out of the number. What about the salt? Take hydrochloric acid, for which Walter Hamer and Harold DeWane collected the measurements of many laboratories and drew one curve through them [@hamer1970, page 24]. With 0.1 mol/L the conductivity is 3.91 S/m, and with 1 mol/L it is 33.2 S/m. More acid, more carriers, more current. The left part of @fig:mob-per-mole looks as one would expect, up to 5 mol/L or so. There something odd happens. The curve bends and comes down. The most acid does not make the best conductor.
 
 ::: figure fig:mob-per-mole {fig=p7-01-per-mole width=1}
 Hydrochloric acid at 25 °C. Left: the conductivity rises, bends near 5.5 mol/L and falls. Right: the share of one mole falls from the start. Points computed from Table 11 of [@hamer1970], a work of the United States government.

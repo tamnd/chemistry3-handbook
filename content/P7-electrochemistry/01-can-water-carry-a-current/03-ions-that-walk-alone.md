@@ -1,5 +1,5 @@
 ---
-title: Ions that walk alone
+title: Each ion for itself
 ---
 
 One mole of hydrochloric acid carries less when it has less water around it. Why? And does it stop to grow when there is enough water? The second question is the easier one. You make the acid thinner and thinner and watch $\Lambda$.
@@ -21,12 +21,12 @@ The molar conductivity of hydrochloric acid at 25 °C against the square root of
 ::: law law:mob-root-line (The line of the square root) {lean="none: a law of measurement; Chapter 3 gives its reason"}
 In a thin solution of a substance that falls apart completely into ions, the molar conductivity falls in a straight line with the root of the concentration:
 $$ \Lambda = \Lambda^\circ - S\sqrt{c}. $$ {#eq:mob-root}
-$\Lambda^\circ$ is the **limiting molar conductivity**. $S$ is a positive number for each salt, each solvent and each temperature.
+$\Lambda^\circ$ is the *limiting molar conductivity*. $S$ is a positive number for each salt, each solvent and each temperature.
 :::
 
 Friedrich Kohlrausch found this law with patient measurements in the last decades of the 19th century [@wikipediamolarconductivity2026]. He had no reason for the root. Neither do we, yet. We can say what kind of reason to look for. In salty water each ion has others near it, and on average the near ones have the opposite charge. They hold it back. The more salt, the closer they are. Chapter 3 computes how close, and there the root comes out by itself.
 
-Until then the line is a tool to get rid of the crowd. At $c = 0$ each ion is alone with the water. What it carries there, it carries for itself.
+Until then the line is a tool to get rid of the crowd. At $c = 0$ each ion has nothing but water around it. What it carries there, it carries for itself.
 
 ::: pitfall pit:mob-all-points (All points are not better than three)
 You have twenty rows of numbers, so why not lay the line through all of them? Because the law is a law for thin solutions. With the first nine rows, up to 1 mol/L, the best line starts at 422.7 and not at 426.0. More points made the answer worse. The rows above 0.01 mol/L do not scatter about the line, they leave it. @lab:mob-hcl-of-1970 lets you find the place.
@@ -56,7 +56,7 @@ But the test needs $\Lambda^\circ$ of ethanoic acid, 347.0 at 18 °C, and we sai
 
 ## A wall of bricks {#sec:mob-bricks}
 
-Make a guess: at the limit each ion is alone with the water. Then it cannot know which partner it came with. A chloride ion from potassium chloride and one from hydrochloric acid are the same chloride ion in the same water. So $\Lambda^\circ$ of a salt must be a sum of two parts, one for each ion, and the parts can be used again.
+Make a guess: at the limit each ion has only water around it. Then it cannot know which partner it came with. A chloride ion from potassium chloride and one from hydrochloric acid are the same chloride ion in the same water. So $\Lambda^\circ$ of a salt must be a sum of two parts, one for each ion, and the parts can be used again.
 
 A guess like this can be tested, and @fig:mob-bricks-of-ions shows how. Exchange $\ce{K+}$ for $\ce{Na+}$ in chloride salts. By the table for 18 °C the limit falls from 130.1 to 109.0, by 21.1. If the bricks are real, each other exchange must fit as well. The next table has five sums, with the bricks of page 352 and the limits of pages 349 and 350 of the same book.
 
@@ -74,7 +74,7 @@ The largest gap is 1.3 in 377. That is how good the numbers of that time are, an
 ::: law law:mob-independent-ions (Independent ions) {lean="none: a law of measurement"}
 In an endlessly thin solution each kind of ion adds its own part to the molar conductivity, and this part does not depend on the partner:
 $$ \Lambda^\circ = \sum_\mathrm{B} \nu_\mathrm{B}\,\lambda^\circ_\mathrm{B}. $$ {#eq:mob-sum}
-$\nu_\mathrm{B}$ is the number of ions of the kind B in the formula, and $\lambda^\circ_\mathrm{B}$ is the **limiting molar conductivity of the ion**.
+$\nu_\mathrm{B}$ is the number of ions of the kind B in the formula, and $\lambda^\circ_\mathrm{B}$ is the *limiting molar conductivity of the ion*.
 :::
 
 This law is Kohlrausch's as well, from the years 1875 to 1879 [@wikipediamolarconductivity2026]. These are the bricks that we need, at 25 °C, all from page 352 of [@fowle1920]:

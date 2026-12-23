@@ -1356,7 +1356,7 @@
     vi: độ linh động của ion
   forms:
     en: [ionic mobilities, mobility of an ion]
-  home: P7/01-can-water-carry-a-current
+  home: P7/01-can-water-carry-a-current/04-how-fast-and-how-large
   prerequisites: [ion]
 - id: molar-conductivity
   term:
@@ -1364,7 +1364,7 @@
     vi: độ dẫn điện mol
   forms:
     en: [molar conductivities]
-  home: P7/01-can-water-carry-a-current
+  home: P7/01-can-water-carry-a-current/02-from-a-resistance-to-one-mole
   prerequisites: [ion]
 - id: transport-number
   term:
@@ -1372,7 +1372,7 @@
     vi: số tải của ion
   forms:
     en: [transport numbers]
-  home: P7/01-can-water-carry-a-current
+  home: P7/01-can-water-carry-a-current/05-why-the-proton-wins
   prerequisites: [ionic-mobility]
 - id: electrochemical-potential
   term:
