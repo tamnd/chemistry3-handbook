@@ -14,7 +14,7 @@ How large is $\ce{He+}$, and what does it cost to take its last electron?
 $Z = 2$, so the size is $52.9/2 = 26.5$ pm, and the energy is $4 \times 13.6 = 54.4$ eV. P1 found the same number from the rule of Bohr (@ex:lin-helium-ion). The exact theory of today gives 54.418 eV [@kramida2024].
 :::
 
-::: figure fig:col-charges {fig=q1-01-charge-two-three-four width=0.9}
+::: figure fig:col-charges {fig=q1-01-charge-two-three-four width=1}
 The sum of two costs for three charges. The lowest place moves inward as $1/Z$ and downward as $Z^2$.
 :::
 

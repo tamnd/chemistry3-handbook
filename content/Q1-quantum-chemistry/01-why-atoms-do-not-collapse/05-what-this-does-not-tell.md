@@ -17,7 +17,7 @@ Go through @der:col-best-size once more with $CA$ in place of $A$. The size is $
 | half a wave from side to side, $\lambda = 4r$ | $\pi^2/4$ = 2.47 | 130.6 | −5.5 |
 | half a wave from the nucleus to the edge, $\lambda = 2r$ | $\pi^2$ = 9.87 | 522 | −1.4 |
 
-::: figure fig:col-guess-of-the-room {fig=q1-01-guess-of-the-room width=0.9}
+::: figure fig:col-guess-of-the-room {fig=q1-01-guess-of-the-room width=1}
 The four choices. The lowest place is somewhere else each time. That there is one, and only one, does not change.
 :::
 
