@@ -42,7 +42,7 @@ The fall is over when $r = 0$:
 $$ T = \frac{r_0^3}{4\,r_\mathrm{e}^2\,c}. $$ {#eq:col-fall-time}
 :::
 
-The length $r_\mathrm{e}$ is a handy group with the value 2.82 fm. Nothing in the atom has this size, and you can take it as a number.
+The length $r_\mathrm{e}$ is a handy group with the value 2.82 fm. Nothing in the hydrogen atom has this size, and you can take it as a number.
 
 ::: example ex:col-fall-time (Sixteen millionths of a millionth of a second)
 An electron starts at 52.9 pm. How long does it live, and how many turns does it make?
@@ -57,7 +57,7 @@ An electron starts at 52.9 pm. How long does it live, and how many turns does it
 Two hundred thousand turns sound like a long life. For an electron it is a slow and steady loss: at the start each turn takes only about 0.17 fm off the distance. For us it is nothing. In the time of the whole fall light itself gets no farther than 5 mm.
 
 ::: figure fig:col-spiral {fig=q1-01-spiral-in-200000-turns width=0.85}
-The distance of the falling electron against the time, from @eq:col-cube-falls. For the first half of its life hardly anything happens. The end is steep.
+The distance of the falling electron against the time, from @eq:col-cube-falls. In the first half of its life it loses only a fifth of its distance. The end is steep.
 :::
 
 ::: figure fig:col-fall-frames {fig=q1-01-fall-frame-by-frame width=1 interactive=fall-frame-by-frame}

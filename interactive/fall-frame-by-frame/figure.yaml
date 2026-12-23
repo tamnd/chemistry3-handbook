@@ -27,7 +27,7 @@ readout:
 say:
   start:
     en: "The fall begins at the size of a real hydrogen atom. The light is far in the ultraviolet."
-    vi: "Cú rơi bắt đầu ở kích thước của nguyên tử hiđro thật. Ánh sáng nằm sâu trong vùng tử ngoại."
+    vi: "Cú rơi bắt đầu ở kích thước của nguyên tử hydrogen thật. Ánh sáng nằm sâu trong vùng tử ngoại."
   slow:
     en: "Half of the time is over, or less, and the electron has lost only a fifth of its distance."
     vi: "Mới qua nửa thời gian trở lại, và electron chỉ mất một phần năm khoảng cách."

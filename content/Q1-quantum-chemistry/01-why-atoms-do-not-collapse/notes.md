@@ -9,7 +9,7 @@ Here are the five lines that Section 5 promised. Chapter 2 and Chapter 5 explain
 ::: derivation der:col-floor (Each part of the wave pays at least a quarter) {lean="none: an integral over an open set of functions; a formal proof is planned nowhere yet"}
 A square is never negative:
 $$ 0 \le \int_0^\infty \left(u' - \frac{u}{2r}\right)^2 \mathrm{d}r = \int_0^\infty u'^2\,\mathrm{d}r - \int_0^\infty \frac{u u'}{r}\,\mathrm{d}r + \frac14\int_0^\infty \frac{u^2}{r^2}\,\mathrm{d}r. $$
-In the middle term $uu'$ is half the slope of $u^2$. Integrate by parts. The ends give nothing, because $u$ goes to zero there at least as fast as $r$. What is left is $\tfrac12\int u^2/r^2\,\mathrm{d}r$. So
+In the middle term $uu'$ is half the slope of $u^2$. Integrate by parts. The ends give nothing. Near the nucleus $u$ goes to zero at least as fast as $r$, and far away it goes to zero too. What is left is $\tfrac12\int u^2/r^2\,\mathrm{d}r$. So
 $$ \int_0^\infty u'^2\,\mathrm{d}r \ge \frac14\int_0^\infty \frac{u^2}{r^2}\,\mathrm{d}r. $$ {#eq:col-hardy}
 Each piece of the wave pays at least $\tfrac14 A/r^2$ for its own $r$. The whole energy is then
 $$ E \ge \int_0^\infty u^2\left(\frac{A}{4r^2} - \frac{B}{r}\right)\mathrm{d}r \ge -\frac{B^2}{A} = -\qty{54.4}{eV}, $$

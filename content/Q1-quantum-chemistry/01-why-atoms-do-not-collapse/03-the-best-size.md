@@ -33,7 +33,7 @@ Each time the room is halved, the pull doubles and the price goes up four times.
 The two costs and their sum for hydrogen. The sum has one lowest place, at 52.9 pm and −13.6 eV.
 :::
 
-Here is the answer to the riddle of the chapter. The electron does not stop because something pushes it back. It stops because every step from the best place, in or out, would need energy, and nobody gives it. For the same reason it sends out no light: a photon needs energy, and there is no lower place from which to take it. In @fig:col-ball you can push the size away from its best place.
+Here is the answer to the riddle of the chapter. The electron does not stop because something pushes it back. It stops because every step from the best place, in or out, would need energy, and nobody gives it. For the same reason it sends out no light: a photon needs energy, and there is no lower place to fall to. In @fig:col-ball you can push the size away from its best place.
 
 ::: figure fig:col-ball {fig=q1-01-ball-in-the-cost-valley width=1 interactive=ball-in-the-cost-valley}
 Push the size away from the best place. Inside, the price grows faster than the pull. Outside, the pull is lost faster than the price falls.
@@ -70,7 +70,7 @@ At the lowest place of @eq:col-sum the energy of motion is $+13.6$ eV, the energ
 The three energies at the lowest place. The sum is half of the pull, and it is the energy of motion with a minus sign.
 :::
 
-This comes from the powers and not from the numbers. When a price goes with $1/r^2$ and a pull with $1/r$, the lowest place always has these shares. The exact theory keeps them, for each atom and each molecule at rest. This is the *virial theorem*, and Chapter 10 needs it to say what a bond is made of. Keep one thing in mind until then: when an electron is bound more strongly, its energy of motion goes *up*.
+This comes from the powers and not from the numbers. When a price goes with $1/r^2$ and a pull with $1/r$, the lowest place always has these shares. The exact theory keeps them, for each atom, and for each molecule in its best shape. This is the *virial theorem*, and Chapter 10 needs it to say what a bond is made of. Keep one thing in mind until then: when an electron is bound more strongly, its energy of motion goes *up*.
 
 ::: figure fig:col-constants {fig=q1-01-constants-in-the-size width=0.85}
 Which constant makes the atom larger, and which makes it smaller. Each stands in @eq:col-a-zero.

@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:the-atom-that-should-not-be
 1. The energy of motion goes up, from 13.6 to 27.2 eV. The sum goes down, from −13.6 to −27.2 eV. The difference went out as light.
 2. After seven eighths of its life. At half the distance the cube is one eighth of its first value, and the cube falls evenly.
-3. The argument with the speed. A fast charge on a circle has a large acceleration, and so it sends out *more* light.
+3. The argument with the speed. A fast charge on a circle has a large acceleration, and so it sends out *more* light. The light always has time to leave, because it goes with its own speed, whatever the electron does.
 4. The speed is right for the Moon, which has no charge. For a charge the light takes the energy away at any speed, and the circle shrinks.
 :::
 
@@ -214,7 +214,7 @@ $Z^2 = 676$, and it stands in the formula twice.
 ::: solution exr:col-iron-line
 $E/Z^2 = 10.2013 + 1.682 \times 10^{-4} \times 676 = 10.3150$ eV, so $E = 676 \times 10.3150 = 6973.0$ eV and $\lambda = 1239.842/6973.0 = 0.17781$ nm. The theory has 6973.2 eV. Without the second term you get $676 \times 10.2013 = 6896$ eV, which is 77 eV too low.
 
-For $Z$ = 92 you should not trust the line. There $(v/c)^2$ is 0.45, and it is not small. After the term with $Z^2$ come others with $Z^4$ and more, which nobody saw up to argon. A line that fits well inside its points has no right to go five times farther.
+For $Z$ = 92 you should not trust the line. There $(v/c)^2$ is 0.45, and it is not small. After the term with $Z^2$ come others with $Z^4$ and more, which nobody saw up to argon. A line that fits well inside its points has no right to go five times farther in $Z$. On its own axis, $Z^2$, that is even 26 times farther.
 :::
 
 ::: answer exr:col-muon-in-lead

@@ -5,15 +5,15 @@ from _q1 import GREY, KINETIC, POTENTIAL, STRUT, page, tint
 from chb.figlib import FULL, figure
 
 ROWS = (("two partners, plus and minus, hold each other", "yes", "yes", True),
-        ("bound twice as strongly means half as far apart", "yes", "yes", True),
+        ("one nucleus: bound twice as strongly, half as far", "yes", "yes", True),
         ("the atom lasts", "no, 16 ps", "yes", False),
         ("its light has sharp lines", "no, all colours", "yes", False),
         ("all atoms of hydrogen are alike", "no, any size", "yes", False))
 
 
 @figure("q1-01-what-the-old-laws-get-right", size=(FULL, 2.2), kind="drawing", aspect="auto",
-        alt="A table with five rows. The planet picture agrees with nature in two of them: two partners hold each other, and bound twice "
-            "as strongly means half as far apart. It fails in three: that the atom lasts, that its light has sharp lines, and that "
+        alt="A table with five rows. The planet picture agrees with nature in two of them: two partners hold each other, and at one "
+            "nucleus an electron that is bound twice as strongly is half as far away. It fails in three: that the atom lasts, that its light has sharp lines, and that "
             "all atoms of hydrogen are alike.")
 def works(c):
     page(c, FULL, 2.2)

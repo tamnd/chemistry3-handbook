@@ -33,7 +33,7 @@ chbFigure("scale-any-atom", (function () {
       });
       out.push(line("axis", 60, Y(1), 400, Y(1)), line("axis", 60, Y(1), 60, 30));
       out.push('<line x1="' + t.f2(X(A0)) + '" y1="' + t.f2(Y(RY)) + '" x2="' + t.f2(X(A0 / 20)) + '" y2="' + t.f2(Y(400 * RY)) + '" stroke-width="1.6" ' + ink("stroke", GREY) + "/>");
-      [[A0, RY, "H", 7, -4], [2 * A0, RY / 2, vi ? "pozitroni" : "positronium", -2, 15], [A0 / 185.84, RY * 185.84, vi ? "proton, muon" : "proton, muon", 7, 13]].forEach(function (p) {
+      [[A0, RY, "H", 7, -4], [2 * A0, RY / 2, "positronium", -2, 15], [A0 / 185.84, RY * 185.84, "proton, muon", 7, 13]].forEach(function (p) {
         out.push(dot(X(p[0]), Y(p[1]), 3, GREY), text("lab", X(p[0]) + p[3], Y(p[1]) + p[4], p[2], p[3] < 0 ? "middle" : "start"));
       });
       out.push(dot(X(m.size), Y(m.hold), 6, BLUE));

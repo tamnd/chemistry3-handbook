@@ -34,19 +34,19 @@ readout:
 say:
   hydrogen:
     en: "Hydrogen, the atom from which all others are scaled."
-    vi: "Hiđro, nguyên tử làm chuẩn để suy ra mọi nguyên tử khác."
+    vi: "Hydrogen, nguyên tử làm chuẩn để suy ra mọi nguyên tử khác."
   ion:
     en: "An ion with one electron. It is Z times smaller than hydrogen and holds its electron Z squared times as strongly."
-    vi: "Một ion còn một electron. Nó nhỏ hơn hiđro Z lần và giữ electron mạnh gấp Z bình phương lần."
+    vi: "Một ion còn một electron. Nó nhỏ hơn hydrogen Z lần và giữ electron mạnh gấp Z bình phương lần."
   muon:
     en: "A muon and a nucleus. The mass makes the atom small, and here the motion of the nucleus counts."
     vi: "Một muon và một hạt nhân. Khối lượng làm nguyên tử nhỏ đi, và ở đây chuyển động của hạt nhân cũng đáng kể."
   positronium:
     en: "Positronium. Both partners pay the same price, so the atom is twice as large and is held half as strongly."
-    vi: "Pozitroni. Hai hạt trả cùng một giá, nên nguyên tử lớn gấp đôi và được giữ yếu bằng một nửa."
+    vi: "Positronium. Hai hạt trả cùng một giá, nên nguyên tử lớn gấp đôi và được giữ yếu bằng một nửa."
   light:
     en: "A positron and a muon. Now the muon is the heavy partner, and the atom is nearly as large as hydrogen."
-    vi: "Một positron và một muon. Bây giờ muon là hạt nặng, và nguyên tử gần lớn bằng hiđro."
+    vi: "Một positron và một muon. Bây giờ muon là hạt nặng, và nguyên tử gần lớn bằng hydrogen."
   none:
     en: "A positron has the charge 1 and no other. The formula gives a number, but there is no such atom."
     vi: "Positron chỉ có điện tích 1. Công thức vẫn cho một con số, nhưng không có nguyên tử như vậy."

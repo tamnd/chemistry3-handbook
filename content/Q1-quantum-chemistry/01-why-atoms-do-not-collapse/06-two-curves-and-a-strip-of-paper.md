@@ -18,17 +18,17 @@ You need squared paper, a pencil in two colours, a ruler, and a strip of paper a
 
 1. Give the sheet an axis for $r$ from 0 to 200 pm, with 1 cm for 20 pm. Give it an axis for the energy from −50 to +50 eV, with 1 cm for 10 eV, as in @fig:col-lab-sheet.
 2. Fill in the empty column of the table below: compute the sum of each line.
-3. Draw the price in one colour and the pull in the other. The price at 20 pm does not fit on the sheet. Let the curve leave it at the top.
+3. Draw the price in one colour and the pull in the other. At 20 pm neither of the two fits on the sheet. Let the price leave it at the top and the pull at the bottom.
 
 **Add them with the strip.**
 
 4. Lay the edge of the strip upright at 30 pm, with its end on the zero line. Mark the depth of the pull on it.
 5. Move the strip up, until its end is at the point of the price. The mark now shows the sum. Put a dot there.
-6. Do the same at the other places, and draw a smooth curve through the dots. Where is it lowest? Write down the place and the energy, and how far you could be wrong.
+6. Do the same at the other places. For 20 pm take the sum from your table. Put a dot for each, and draw a smooth curve through the dots. Where is it lowest? Write down the place and the energy, and how far you could be wrong.
 
 **Double the charge.**
 
-7. Do it once more for $\ce{He+}$ on a second sheet, with 1 cm for 10 pm and 1 cm for 20 eV. The price is the same as before. Only the pull is twice as large.
+7. Do it once more for $\ce{He+}$ on a second sheet, with 1 cm for 10 pm from 0 to 100 pm, and 1 cm for 20 eV from −120 to +120 eV. At 12, 15 and 20 pm the price or the pull leaves the sheet, so take these three sums from your table. The price is the same as before. Only the pull is twice as large.
 
 | H: $r$, pm | price, eV | pull, eV | your sum | $\ce{He+}$: $r$, pm | price, eV | pull, eV | your sum |
 | ---: | ---: | ---: | --- | ---: | ---: | ---: | --- |
