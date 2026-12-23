@@ -22,7 +22,7 @@ Khung này dành cho người lớn. Chưa có người nào làm thử bài nà
 - **Ngăn đá** chỉ dành cho bạn. Không cho đồ thuỷ tinh hay đồ đóng kín vào đó, vì chúng có thể nứt vỡ.
 - **Các khối nước đá:** mỗi cốc một khối to, không bao giờ dùng viên đá nhỏ, vì một mẩu nhỏ có thể bịt kín khí quản. Nước để làm khối nước đá phải sâu ít nhất 3 cm trong cốc, vì lớp mỏng thì dễ vỡ. Khối nào bị dính: đặt cốc vào nước lạnh cho đến khi khối nước đá trượt ra. Không ai gõ hay đập nó. Không cho nước đá vào miệng.
 - **Trước khi có bàn tay chạm vào nước đá,** khối nước đá nằm trên đĩa cho đến khi ướt, vì nước đá vừa lấy ra khỏi ngăn đá có thể dính vào da. Rồi trẻ chạm vào nó một lần, bằng ngón tay khô. Trẻ nào có bệnh ở da nặng lên khi lạnh, hoặc có ngón tay hay bị trắng bệch, thì chỉ nhìn thôi.
-- **Ngón tay:** ngón tay lạnh thì ngâm vào nước ấm. Không dùng nước nóng, máy sưởi hay túi chườm nóng, và không ai chà xát ngón tay. Da cứng, trắng hoặc xanh tái, bị sưng, phồng rộp, hoặc mất cảm giác: hãy gọi số cấp cứu [@nhsfrostbite2026].
+- **Ngón tay:** ngón tay lạnh thì ngâm vào nước ấm. Không dùng nước nóng, máy sưởi hay túi chườm nóng, và không ai chà xát ngón tay. Da cứng, trắng hoặc tím tái, bị sưng, phồng rộp, hoặc mất cảm giác: hãy gọi số cấp cứu [@nhsfrostbite2026].
 - **Trong một giờ chờ:** bạn ở lại trong phòng, và hai chiếc cốc đứng ở chỗ cao, sâu phía trong, không trẻ nào với tới. Sau một giờ, tất cả nước đá bỏ vào bồn rửa. Khối nào bị vỡ hoặc nhỏ hơn một nửa thì bỏ sớm hơn. Chỉ bạn chạm vào các mẩu nước đá.
 - **Chỗ làm** ở xa ổ cắm điện, đèn, điện thoại và máy sưởi. Nước trên sàn thì lau ngay, vì sàn ướt rất trơn.
 - **Kính bảo hộ:** không ai cần đeo, vì không ai đập nước đá và không có gì bắn ra.

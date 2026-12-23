@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s2-01-four-wet-things from figs/S2/s2-01-four-wet-things.py, function four_wet_things; fig:pud-four-wet-things -->
-<metadata id="m3-figure">{"name": "s2-01-four-wet-things", "source": "figs/S2/s2-01-four-wet-things.py", "function": "four_wet_things", "labels": ["fig:pud-four-wet-things"], "sha256": "1a1db7359c16db19830dca134008d4c7b57e2ec4c250bcfa90d595738b621895", "kind": "drawing", "sidecar": "456944b7049192364580b927ced560e807481e504dc97f61133d322d07585d2a", "alt": "Two rows of four cards. The top row is wet: Mai with drops on her hair, a floor with a puddle, a leaf with drops, a yellow towel with drops. The row under it shows the same four things without water."}</metadata>
+<metadata id="m3-figure">{"name": "s2-01-four-wet-things", "source": "figs/S2/s2-01-four-wet-things.py", "function": "four_wet_things", "labels": ["fig:pud-four-wet-things"], "sha256": "1a1db7359c16db19830dca134008d4c7b57e2ec4c250bcfa90d595738b621895", "kind": "drawing", "sidecar": "5886cb5a24a4d355cd00ff7d74981acc96d5c9b63223af839d817d6a1a643f07", "alt": "Two rows of four cards. The top row is wet: Mai with drops on her hair, a floor with a puddle, a leaf with drops, a yellow towel with drops. The row under it shows the same four things without water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
