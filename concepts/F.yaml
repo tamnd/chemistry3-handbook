@@ -402,6 +402,7 @@
 - id: quantitative-transfer
   term:
     en: quantitative transfer
+    vi: chuyển định lượng
   forms:
     en: [quantitative transfers]
   home: F2/05-making-a-solution/01-weigh-dissolve-rinse-fill
