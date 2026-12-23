@@ -1,0 +1,1 @@
+- Changed: The check of a pull request takes the results of main for the volumes that did not change, so it needs less time. The check of main still tests everything.

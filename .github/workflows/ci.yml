@@ -34,6 +34,7 @@ jobs:
           python-version: "3.14"
           enable-cache: true
           cache-dependency-glob: EDITION
+          save-cache: ${{ github.event_name != 'pull_request' }} # a pull request reads the packages of main and keeps no copy of its own
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         # the Go tests of sims/ and examples/ (scripts/ci.sh); the modules have no dependencies yet, so there is no go.sum to cache
         with:
@@ -46,8 +47,30 @@ jobs:
           curl -fsSL -o /tmp/pandoc.tar.gz "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz"
           sudo tar -xzf /tmp/pandoc.tar.gz -C /usr/local --strip-components 1
           pandoc --version | head -1
+      - name: Get the store of main
+        # The dry runs of the web reader that passed on main, by a hash of all that the pages of a volume come from, and the drawings of the pictures
+        # with an old record. So a pull request runs the reader only for the volumes that are different. Main reads no store: it tests everything.
+        if: github.event_name == 'pull_request'
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cache/chb/web
+            ~/.cache/chb/pandoc
+            ~/.cache/chb/figs
+          key: chb-store-pandoc-${{ env.PANDOC_VERSION }}-${{ github.run_id }}
+          restore-keys: chb-store-pandoc-${{ env.PANDOC_VERSION }}-
       - name: Run the checks
         run: scripts/ci.sh
         env:
           # A pull request adds a change note to changes/; an update of dependabot does not.
           CHANGES_BASE: ${{ github.event_name == 'pull_request' && !startsWith(github.head_ref, 'dependabot/') && 'HEAD^1' || '' }}
+      - name: Keep the store of main
+        # also after a fault: only what passed is in the store
+        if: ${{ !cancelled() && github.event_name == 'push' }}
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cache/chb/web
+            ~/.cache/chb/pandoc
+            ~/.cache/chb/figs
+          key: chb-store-pandoc-${{ env.PANDOC_VERSION }}-${{ github.run_id }}
