@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="91.52pt" viewBox="0 0 311.12 91.52">
 <!-- figure s14-06-straight-carbon-dioxide from figs/S14/s14-06-straight-carbon-dioxide.py, function co2; fig:shp-straight-carbon-dioxide -->
-<metadata id="m3-figure">{"name": "s14-06-straight-carbon-dioxide", "source": "figs/S14/s14-06-straight-carbon-dioxide.py", "function": "co2", "labels": ["fig:shp-straight-carbon-dioxide"], "sha256": "8290ab701de46487b08a18a83e2ffd450ed4fa79ed5973e7d5ed056f647dde09", "kind": "molecule-3d", "alt": "Left, the Lewis structure of carbon dioxide: two double bonds at C, each in a pale band, and two lone pairs at each O. Right, the model: O, C and O on one line, with two sticks for each double bond, and 180 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-straight-carbon-dioxide", "source": "figs/S14/s14-06-straight-carbon-dioxide.py", "function": "co2", "labels": ["fig:shp-straight-carbon-dioxide"], "sha256": "e33e1e8a13afc82dc015b27b3eaa8910d52ca31ef0891a8dab2a8740daf3a57c", "kind": "molecule-3d", "alt": "Left, the Lewis structure of carbon dioxide: two double bonds at C, each in a pale band, and two lone pairs at each O. Right, the model: O, C and O on one line, with two sticks for each double bond, and 180 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure s14-06-three-views-methane-shape from figs/S14/s14-06-three-views-methane-shape.py, function views; fig:shp-three-views-methane-shape -->
-<metadata id="m3-figure">{"name": "s14-06-three-views-methane-shape", "source": "figs/S14/s14-06-three-views-methane-shape.py", "function": "views", "labels": ["fig:shp-three-views-methane-shape"], "sha256": "2889ec78536822113f04f91cbf0e104ae6426680680ffa113fc3ecae334c532d", "kind": "three-views", "alt": "Three views of methane. What you see: a ring of small blue flames under a pan. What the particles do: seven molecules of methane, each turned in another way, with much room between them. What the symbols say: C with two plain lines, a wedge and a row of dashes to four H, and the formula of methane."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-three-views-methane-shape", "source": "figs/S14/s14-06-three-views-methane-shape.py", "function": "views", "labels": ["fig:shp-three-views-methane-shape"], "sha256": "98488c903884851daf2b15dd8769afa94a94fc5aadc5a8caaee119a0b04f80c6", "kind": "three-views", "alt": "Three views of methane. What you see: a ring of small blue flames under a pan. What the particles do: seven molecules of methane, each turned in another way, with much room between them. What the symbols say: C with two plain lines, a wedge and a row of dashes to four H, and the formula of methane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

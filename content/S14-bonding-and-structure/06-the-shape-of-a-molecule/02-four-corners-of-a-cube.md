@@ -60,7 +60,7 @@ So half the angle is 54.7°, and the whole angle is $\theta = 109.5°$.
 Left, the cube with edge 1, with C in the middle and two of the four H. Right, the triangle of C and two H, taken out of the cube.
 :::
 
-The size of the cube does not matter. Make it twice as large, and all three lengths double. The angle stays. So each molecule with four equal atoms around one atom has this angle: $\ce{CH4}$, $\ce{CCl4}$, $\ce{SiH4}$. The measured angle in these three is 109.5° [@nistgeometry2022].
+The size of the cube does not matter. Make it twice as large, and all three lengths double. The angle stays. So each molecule with four equal atoms, and no lone pair, around one atom has this angle: $\ce{CH4}$, $\ce{CCl4}$, $\ce{SiH4}$. The measured angle in these three is 109.5° [@nistgeometry2022].
 
 ## How to draw depth {#sec:shp-wedges}
 
@@ -95,7 +95,7 @@ Put C in the middle of the cube. Choose any two of the four marked corners for t
 
 On a cross there are two kinds of pairs: neighbours, 90° apart, and opposites, 180° apart. So there would be two molecules.
 
-On a tetrahedron there are six pairs of corners. Each pair is across a face from each other, and each has the same angle at C. No pair is special. So wherever you put the two Cl, you can turn the molecule until it lies on any other one. There is one molecule, one substance and one bottle.
+On a tetrahedron there are six pairs of corners. Each pair is across a face from each other, and each has the same angle at C. No pair is special. So wherever you put the two Cl, you can turn the molecule until it lies on any other of the six. There is one molecule, one substance and one bottle.
 :::
 
 ::: figure fig:shp-one-bottle {fig=s14-06-one-bottle width=1}
@@ -105,7 +105,7 @@ One molecule of dichloromethane, seen from two sides. Flattened on paper, the fi
 A Dutch chemist, Jacobus van 't Hoff, used this argument in the 1870s. Nobody could see a molecule or measure an angle then. He counted substances, and he took the corners of a tetrahedron as the way out [@vanthoff1891, pages 22 and 23]. A bottle that is not there told him the shape.
 
 ::: misconception mis:shp-the-drawing-is-the-shape (The Lewis structure shows the shape)
-*"In the drawing the angle is 90°, so it is 90° in the molecule."* The drawing on the left of @fig:shp-misconception-flat-cross is a good Lewis structure. It says that C shares a pair with each H. It says nothing about angles, as a map of the underground railway says nothing about the distances. Studies have shown that many students can draw such structures, and still cannot tell from them what a substance is like [@cooper2010]. So after each Lewis structure take one more step: count the groups, and let them part (@sec:shp-count-groups).
+*"In the drawing the angle is 90°, so it is 90° in the molecule."* The drawing on the left of @fig:shp-misconception-flat-cross is a good Lewis structure. It says that C shares a pair with each H. It says nothing about angles, as a map of the underground railway says nothing about the distances. A study at a university found that students still have trouble with these drawings, and that many do not see what the drawings are for [@cooper2010]. They are for this: to tell what a substance is like. So after each Lewis structure take one more step: count the groups, and let them part (@sec:shp-count-groups).
 :::
 
 ::: figure fig:shp-misconception-flat-cross {fig=s14-06-misconception-flat-cross width=1}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure s14-06-water-with-two-pairs from figs/S14/s14-06-water-with-two-pairs.py, function water; fig:shp-water-with-two-pairs -->
-<metadata id="m3-figure">{"name": "s14-06-water-with-two-pairs", "source": "figs/S14/s14-06-water-with-two-pairs.py", "function": "water", "labels": ["fig:shp-water-with-two-pairs"], "sha256": "fdfcb2763b3cddfc3f5b2ec6e63ae14435f71306144073fbfb9f3de3a424f66d", "kind": "molecule-3d", "alt": "Left, the Lewis structure of water with two single bonds and two lone pairs at O. Middle, the four groups in space: two orange drops above, one toward the reader and one away, and two H below. Right, the same atoms without the drops: a bent molecule with 104.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-water-with-two-pairs", "source": "figs/S14/s14-06-water-with-two-pairs.py", "function": "water", "labels": ["fig:shp-water-with-two-pairs"], "sha256": "6763645e0a8de21fc26c48ebff77cdfe97f1a55abb152aca574aa2d5f1248fda", "kind": "molecule-3d", "alt": "Left, the Lewis structure of water with two single bonds and two lone pairs at O. Middle, the four groups in space: two orange drops above, one toward the reader and one away, and two H below. Right, the same atoms without the drops: a bent molecule with 104.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

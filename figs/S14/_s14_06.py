@@ -357,7 +357,7 @@ def filled(c, places, symbols, turn, tilt, k, at=(0.0, 0.0), n=60):
 
 
 # The eight shapes of @exr:shp-match-eight: groups, lone pairs, middle, ends, places, turn, tilt, and a shift upward.
-EIGHT = [(4, 0, "Si", "Cl", domains.directions(4)[0], 36, 12, -0.15), (2, 0, "C", "S", domains.directions(2)[0], 0, 0, 0.0),
-         (4, 1, "P", "H", pyramid(ANGLE["PH3"], start=25), 0, 12, 0.1), (6, 0, "S", "F", domains.directions(6)[0], 28, 18, 0.0),
+EIGHT = [(4, 0, "Si", "Cl", domains.directions(4)[0], 24, 12, -0.15), (2, 0, "C", "S", domains.directions(2)[0], 0, 0, 0.0),
+         (4, 1, "P", "H", pyramid(ANGLE["PH3"], start=0), 0, 16, 0.1), (6, 0, "S", "F", domains.directions(6)[0], 32, 22, 0.0),
          (3, 1, "S", "O", bent(ANGLE["SO2"], 1), 0, 0, 0.1), (3, 0, "B", "F", domains.directions(3)[0], 0, 0, -0.15),
-         (5, 0, "P", "F", domains.directions(5)[0], 12, 18, 0.0), (4, 2, "O", "F", bent(103), 0, 0, 0.1)]
+         (5, 0, "P", "F", domains.directions(5)[0], 20, 20, 0.0), (4, 2, "O", "F", bent(103), 0, 0, 0.1)]

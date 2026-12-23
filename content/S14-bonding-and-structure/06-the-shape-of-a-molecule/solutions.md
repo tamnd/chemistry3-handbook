@@ -205,7 +205,7 @@ Much of the room in ice is empty. When ice melts, some molecules can move into t
 ::: solution exr:shp-open-ice
 An orange has twelve neighbours, and the box is still not full. A water molecule in ice has four neighbours. So ice has much more empty room than a box of oranges, if you give each molecule its size.
 
-When ice melts, the order breaks. Then a molecule can have a fifth neighbour, or its neighbours can bend in. Some of the empty room gets used. So the same water should take less room as a liquid. Then a piece of ice is lighter than the water that it pushes away, and it floats. You know that it does.
+When ice melts, the order breaks. Then a molecule can have a fifth neighbour, or its neighbours can bend in. Some of the empty room gets used. So the same water should take less room as a liquid. Then a piece of ice is lighter than the same volume of water, and it floats. You know that it does.
 
 This is a first guess from a shape. Chapter 10 has the numbers.
 :::

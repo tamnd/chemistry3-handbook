@@ -27,7 +27,7 @@ def poles(c):
     tetra = domains.directions(4)[0]
     zero = [shape(c, 2, 0, turn=0, tilt=0, at=(2.3, 6.55), centre="C", ends="O", orders=[2, 2], arrows=[-1, -1], **k),
             shape(c, 3, 0, turn=0, tilt=0, at=(6.8, 6.3), centre="B", ends="F", arrows=[-1] * 3, **k),
-            shape(c, 4, 0, places=tetra, turn=36, tilt=12, at=(11.3, 6.3), centre="C", ends="Cl", arrows=[-1] * 4, **k)]
+            shape(c, 4, 0, places=tetra, turn=22, tilt=12, at=(11.3, 6.3), centre="C", ends="Cl", arrows=[-1] * 4, **k)]
     assert all(np.linalg.norm(z) < 1e-9 for z in zero)
 
     def one(x, y, key, foot, **more):
@@ -37,7 +37,7 @@ def poles(c):
 
     one(2.3, 2.55, "H2O", (0.75, 2.75), lone=2, places=bent(ANGLE["H2O"]), turn=0, tilt=0, centre="O", ends="H", arrows=[1, 1], hide=True)
     one(6.8, 2.7, "NH3", (5.2, 2.75), lone=1, places=pyramid(ANGLE["NH3"], start=0), turn=0, tilt=20, centre="N", ends="H", arrows=[1, 1, 1], hide=True)
-    one(11.3, 2.2, "CHCl3", (9.75, 1.95), places=tetra, turn=36, tilt=12, centre="C", ends=["H", "Cl", "Cl", "Cl"], arrows=[1, -1, -1, -1])
+    one(11.3, 2.2, "CHCl3", (9.75, 1.95), places=tetra, turn=22, tilt=12, centre="C", ends=["H", "Cl", "Cl", "Cl"], arrows=[1, -1, -1, -1])
     for x, y, t in ((2.3, 4.6, "CO_2"), (6.8, 4.6, "BF_3"), (11.3, 4.6, "CCl_4"), (2.3, 0.3, "H_2O"), (6.8, 0.3, "NH_3"), (11.3, 0.3, "CHCl_3")):
         key = t.replace("_", "")
         c.text((x, y), f"$\\mathrm{{{t}}}$: {MU[key]:.2f} D" if MU[key] else f"$\\mathrm{{{t}}}$: 0 D", size="small")

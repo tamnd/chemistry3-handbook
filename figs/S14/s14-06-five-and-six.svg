@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="149.12pt" viewBox="0 0 311.12 149.12">
 <!-- figure s14-06-five-and-six from figs/S14/s14-06-five-and-six.py, function five_six; fig:shp-five-and-six -->
-<metadata id="m3-figure">{"name": "s14-06-five-and-six", "source": "figs/S14/s14-06-five-and-six.py", "function": "five_six", "labels": ["fig:shp-five-and-six"], "sha256": "a5ec76f07db4d79ff0176dd8f969dfeb50adb5bc3d3b463109f778fec53a529f", "kind": "molecule-3d", "alt": "Left, phosphorus pentafluoride: three F in a pale flat triangle round P with 120 degrees, one F above and one below with 90 degrees to it. Right, sulfur hexafluoride: four F in a pale square round S, one above and one below, 90 degrees everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-five-and-six", "source": "figs/S14/s14-06-five-and-six.py", "function": "five_six", "labels": ["fig:shp-five-and-six"], "sha256": "26a7dc34ab425cd4339947eda8a2c7028b32fe3f3a68e823bec9677ca551b8a6", "kind": "molecule-3d", "alt": "Left, phosphorus pentafluoride: three F in a pale flat triangle round P with 120 degrees, one F above and one below with 90 degrees to it. Right, sulfur hexafluoride: four F in a pale square round S, one above and one below, 90 degrees everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -108,7 +108,7 @@
 <path fill="#b9df8d" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 86.31 -25.17 C 86.31 -20.55 82.57 -16.81 77.95 -16.81 C 73.34 -16.81 69.59 -20.55 69.59 -25.17 C 69.59 -29.79 73.34 -33.53 77.95 -33.53 C 82.57 -33.53 86.31 -29.79 86.31 -25.17 Z M 86.31 -25.17 " transform="matrix(0.994, 0, 0, -0.994, 3.02, 2.545)"/>
 <path fill="none" stroke-width="1.594" stroke="#1f2328" stroke-miterlimit="10" d="M 72.74 -65.51 L 56.72 -72.51 " transform="matrix(0.994, 0, 0, -0.994, 3.02, 2.545)"/>
 <path fill="#b9df8d" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 60.66 -74.61 C 60.66 -69.77 56.74 -65.85 51.9 -65.85 C 47.06 -65.85 43.14 -69.77 43.14 -74.61 C 43.14 -79.45 47.06 -83.37 51.9 -83.37 C 56.74 -83.37 60.66 -79.45 60.66 -74.61 Z M 60.66 -74.61 " transform="matrix(0.994, 0, 0, -0.994, 3.02, 2.545)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 94.59 -64.01 L 94.65 -63.53 L 94.62 -63.02 L 94.45 -62.53 L 94.14 -62.02 L 93.71 -61.57 L 93.2 -61.12 L 92.55 -60.66 L 91.82 -60.27 L 90.96 -59.87 L 90.03 -59.5 L 89.01 -59.16 L 87.9 -58.85 L 86.74 -58.59 L 85.52 -58.34 L 84.25 -58.14 L 82.92 -58 L 81.55 -57.86 L 80.19 -57.77 L 78.81 -57.74 L 77.39 -57.74 L 76 -57.77 L 74.61 -57.86 L 73.25 -57.97 L 71.95 -58.11 " transform="matrix(0.994, 0, 0, -0.994, 3.02, 2.545)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 94.59 -64.01 L 94.37 -64.52 L 94.03 -65 L 93.57 -65.48 L 92.98 -65.94 L 92.27 -66.39 L 91.45 -66.81 L 90.51 -67.21 L 89.49 -67.58 L 88.36 -67.92 L 87.14 -68.23 L 85.84 -68.49 L 84.44 -68.71 L 83.03 -68.91 L 81.58 -69.02 L 80.08 -69.14 L 78.55 -69.17 L 77.05 -69.17 L 75.54 -69.11 L 74.04 -69.02 L 72.57 -68.85 L 71.18 -68.69 L 69.82 -68.46 L 68.54 -68.17 L 67.32 -67.86 " transform="matrix(0.994, 0, 0, -0.994, 3.02, 2.545)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 77.95 -43.88 L 79.29 -43.97 L 80.62 -44.16 L 81.92 -44.42 L 83.23 -44.76 L 84.5 -45.18 L 85.75 -45.7 L 86.97 -46.29 L 88.16 -46.94 L 89.29 -47.68 L 90.37 -48.47 L 91.39 -49.32 L 92.35 -50.23 L 93.26 -51.22 L 94.08 -52.24 L 94.85 -53.32 L 95.53 -54.43 L 96.15 -55.56 L 96.69 -56.75 L 97.14 -57.97 L 97.49 -59.19 L 97.77 -60.43 L 97.97 -61.68 L 98.08 -62.93 L 98.11 -64.18 " transform="matrix(0.994, 0, 0, -0.994, 3.02, 2.545)"/>
 <path fill="#ddeaea" stroke-width="0.598" stroke="#0f6868" stroke-miterlimit="10" d="M 248.23 -76.11 L 261.16 -57.2 L 211.3 -52.36 L 192.08 -69.79 Z M 248.23 -76.11 " transform="matrix(0.994, 0, 0, -0.994, 3.02, 2.545)"/>
 <path fill="#b9df8d" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 218.72 -52.36 C 218.72 -48.25 215.4 -44.93 211.3 -44.93 C 207.2 -44.93 203.87 -48.25 203.87 -52.36 C 203.87 -56.46 207.2 -59.78 211.3 -59.78 C 215.4 -59.78 218.72 -56.46 218.72 -52.36 Z M 218.72 -52.36 " transform="matrix(0.994, 0, 0, -0.994, 3.02, 2.545)"/>
@@ -144,12 +144,12 @@
 <use xlink:href="#glyph-0-0" x="52.697" y="79.28"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="94.599" y="58.176"/>
-<use xlink:href="#glyph-1-1" x="98.744" y="58.176"/>
-<use xlink:href="#glyph-1-2" x="102.889" y="58.176"/>
+<use xlink:href="#glyph-1-0" x="90.767" y="79.945"/>
+<use xlink:href="#glyph-1-1" x="94.912" y="79.945"/>
+<use xlink:href="#glyph-1-2" x="99.057" y="79.945"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="107.034" y="54.833"/>
+<use xlink:href="#glyph-2-0" x="103.201" y="76.602"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="98.545" y="48.859"/>

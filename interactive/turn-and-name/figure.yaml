@@ -1,0 +1,76 @@
+# S14, chapter 6. Seven grey shapes without a name. In the first view each of them can be taken for another one, so the reader has
+# to turn it. The still picture is figs/S14/s14-06-turn-and-name.py, shape 1 from three sides.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Shape", vi: "Hình số"}
+    min: 1
+    max: 7
+    step: 1
+    start: 1
+  - key: show
+    label: {en: "Show the name (0 or 1)", vi: "Hiện tên (0 hoặc 1)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 0
+readout:
+  - key: atoms
+    label: {en: "Atoms around the middle", vi: "Số nguyên tử quanh nguyên tử giữa"}
+    unit: ""
+    digits: 0
+say:
+  hidden:
+    en: "This is the view from the front. Turn it. Which shape is it? Say the name, and then set the name to 1."
+    vi: "Đây là hình nhìn từ phía trước. Hãy xoay nó. Đó là hình gì? Hãy nói tên, rồi đặt tên thành 1."
+  tetrahedron:
+    en: "A tetrahedron. From the front it looks like a flat cross, but two atoms are near to you and two are far."
+    vi: "Tứ diện. Nhìn từ phía trước nó giống một chữ thập phẳng, nhưng hai nguyên tử ở gần bạn và hai nguyên tử ở xa."
+  pyramid:
+    en: "A low pyramid, as ammonia. From the front it looks like the flat triangle. From the side you see that the middle atom is not in the plane."
+    vi: "Hình tháp thấp, như ammonia. Nhìn từ phía trước nó giống tam giác phẳng. Nhìn từ bên cạnh, bạn thấy nguyên tử giữa không nằm trong mặt phẳng."
+  bent:
+    en: "A bent molecule, as water. You looked at it along its plane, so it seemed straight."
+    vi: "Phân tử gấp khúc, như nước. Bạn đã nhìn dọc theo mặt phẳng của nó, nên nó có vẻ thẳng."
+  octahedron:
+    en: "An octahedron, as sulfur hexafluoride. One atom hides behind the middle atom, and one stands in front of it."
+    vi: "Bát diện, như sulfur hexafluoride. Một nguyên tử nấp sau nguyên tử giữa, và một nguyên tử đứng trước nó."
+  triangle:
+    en: "A flat triangle, as boron trifluoride. From its edge all four atoms lie on one line."
+    vi: "Tam giác phẳng, như boron trifluoride. Nhìn từ cạnh, cả bốn nguyên tử nằm trên một đường."
+  straight:
+    en: "A straight molecule, as carbon dioxide. It stays straight from each side."
+    vi: "Phân tử thẳng, như carbon dioxide. Nhìn từ phía nào nó cũng thẳng."
+  double:
+    en: "A double pyramid, as phosphorus pentafluoride. Three atoms make a triangle, one stands on top and one below."
+    vi: "Lưỡng tháp, như phosphorus pentafluoride. Ba nguyên tử tạo thành tam giác, một ở trên và một ở dưới."
+# Counted by hand.
+checks:
+  - in: {n: 1, show: 0}
+    out: {atoms: 4, say: hidden}
+  - in: {n: 1, show: 1}
+    out: {atoms: 4, say: tetrahedron}
+  - in: {n: 2, show: 1}
+    out: {atoms: 3, say: pyramid}
+  - in: {n: 3, show: 1}
+    out: {atoms: 2, say: bent}
+  - in: {n: 4, show: 1}
+    out: {atoms: 6, say: octahedron}
+  - in: {n: 5, show: 1}
+    out: {atoms: 3, say: triangle}
+  - in: {n: 6, show: 1}
+    out: {atoms: 2, say: straight}
+  - in: {n: 7, show: 1}
+    out: {atoms: 5, say: double}

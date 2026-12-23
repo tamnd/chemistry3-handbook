@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure s14-06-centre-by-centre from figs/S14/s14-06-centre-by-centre.py, function ethanol; fig:shp-centre-by-centre -->
-<metadata id="m3-figure">{"name": "s14-06-centre-by-centre", "source": "figs/S14/s14-06-centre-by-centre.py", "function": "ethanol", "labels": ["fig:shp-centre-by-centre"], "sha256": "05d59e2ef83de6ac2ccb8ac257cc855dfd4bf256eecfbaedd886ff7eac1d7fa6", "kind": "molecule-3d", "alt": "Left, the Lewis structure of ethanol: C, C and O in a row, a ring round each of the three, H at the free places and two lone pairs at O. Right, the model: the chain C, C, O is bent, and each of the three has its bonds in the directions of a tetrahedron."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-centre-by-centre", "source": "figs/S14/s14-06-centre-by-centre.py", "function": "ethanol", "labels": ["fig:shp-centre-by-centre"], "sha256": "12c0a3a3b8fc7152cfdbf2d00e79f8e99d79d9c4fe822736a693f1192d456788", "kind": "molecule-3d", "alt": "Left, the Lewis structure of ethanol: C, C and O in a row, a ring round each of the three, H at the free places and two lone pairs at O. Right, the model: the chain C, C, O is bent, and each of the three has its bonds in the directions of a tetrahedron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

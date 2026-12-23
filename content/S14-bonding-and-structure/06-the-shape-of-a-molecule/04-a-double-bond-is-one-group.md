@@ -12,7 +12,7 @@ Carbon has four outer electrons, and each O has six. In the Lewis structure C sh
 Carbon dioxide. Left, the Lewis structure, with one band for each of the two groups at C. Right, the model. The lone pairs of the two O do not count here, because they are not at C.
 :::
 
-Now replace carbon by sulfur. Sulfur dioxide, $\ce{SO2}$, looks like a twin on paper. Sulfur stands two groups to the right of carbon in the periodic table, so it brings two electrons more. Where do they go?
+Now replace carbon by sulfur. Sulfur dioxide, $\ce{SO2}$, looks like a twin on paper. In the periodic table sulfur stands two columns to the right of carbon and one row down. So it brings two outer electrons more. Where do they go?
 
 ::: example ex:shp-sulfur-dioxide (The angle in sulfur dioxide)
 *Draw.* Three atoms with six outer electrons each make 18, or nine pairs. Join S to each O, and fill the outside. One pair is left, and it goes to S. There are two good ways to draw the bonds: one double and one single, or two double bonds.

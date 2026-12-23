@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="134.72pt" viewBox="0 0 386.72 134.72">
 <!-- figure s14-06-ammonia-with-its-pair from figs/S14/s14-06-ammonia-with-its-pair.py, function ammonia; fig:shp-ammonia-with-its-pair -->
-<metadata id="m3-figure">{"name": "s14-06-ammonia-with-its-pair", "source": "figs/S14/s14-06-ammonia-with-its-pair.py", "function": "ammonia", "labels": ["fig:shp-ammonia-with-its-pair"], "sha256": "57c76e38bc5772c1b192ce5e101577fa26aaeb9da6b1708532a182e2e7f42eee", "kind": "molecule-3d", "alt": "Left, the Lewis structure of ammonia with three single bonds and a lone pair at N. Middle, the four groups in space: an orange drop with two dots on top and three H below. Right, the same atoms without the drop: N on top of three H, a low pyramid with 106.7 degrees between two bonds."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-ammonia-with-its-pair", "source": "figs/S14/s14-06-ammonia-with-its-pair.py", "function": "ammonia", "labels": ["fig:shp-ammonia-with-its-pair"], "sha256": "9bef6e0d501885ee83aa274eedad73179ed4c9ea54c1c79e8feeb97ffd789092", "kind": "molecule-3d", "alt": "Left, the Lewis structure of ammonia with three single bonds and a lone pair at N. Middle, the four groups in space: an orange drop with two dots on top and three H below. Right, the same atoms without the drop: N on top of three H, a low pyramid with 106.7 degrees between two bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -160,14 +160,14 @@
 <use xlink:href="#glyph-1-0" x="335.55" y="91.879"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="289.513" y="92.272"/>
-<use xlink:href="#glyph-2-1" x="293.674" y="92.272"/>
-<use xlink:href="#glyph-2-2" x="297.834" y="92.272"/>
-<use xlink:href="#glyph-2-3" x="301.995" y="92.272"/>
-<use xlink:href="#glyph-2-4" x="303.964" y="92.272"/>
+<use xlink:href="#glyph-2-0" x="302.82" y="94.487"/>
+<use xlink:href="#glyph-2-1" x="306.98" y="94.487"/>
+<use xlink:href="#glyph-2-2" x="311.141" y="94.487"/>
+<use xlink:href="#glyph-2-3" x="315.302" y="94.487"/>
+<use xlink:href="#glyph-2-4" x="317.27" y="94.487"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="308.124" y="88.917"/>
+<use xlink:href="#glyph-3-0" x="321.431" y="91.131"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="27.87" y="123.651"/>

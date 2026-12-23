@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.44pt" height="176.47pt" viewBox="0 0 296.44 176.47">
 <!-- figure s14-06-angles-shrink from figs/S14/s14-06-angles-shrink.py, function shrink; fig:shp-angles-shrink -->
-<metadata id="m3-figure">{"name": "s14-06-angles-shrink", "source": "figs/S14/s14-06-angles-shrink.py", "function": "shrink", "labels": ["fig:shp-angles-shrink"], "sha256": "34c2938d044ddc90fec495a22246084b7ddc855ca1aba46d8aaf19b2d0991af0", "kind": "graph", "alt": "A graph with the angle between two bonds upward, from 85 to 115 degrees. Points: methane 109.5, ammonia 106.7, water 104.5 and hydrogen sulfide 92.1 degrees. A dashed line at 109.5 degrees is the ideal angle. The last point is far below the others."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-angles-shrink", "source": "figs/S14/s14-06-angles-shrink.py", "function": "shrink", "labels": ["fig:shp-angles-shrink"], "sha256": "5619c5132a549c303a23afd0cc1206c21ea4d1e7f6a8d60ec2954ad52736324d", "kind": "graph", "alt": "A graph with the angle between two bonds upward, from 85 to 115 degrees. Points: methane 109.5, ammonia 106.7, water 104.5 and hydrogen sulfide 92.1 degrees. A dashed line at 109.5 degrees is the ideal angle. The last point is far below the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

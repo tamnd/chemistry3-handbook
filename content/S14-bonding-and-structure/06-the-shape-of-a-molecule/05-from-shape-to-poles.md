@@ -2,7 +2,7 @@
 title: From shape to poles
 ---
 
-Most molecules have no single atom in the middle. The liquid in the bottle of a chemist, the sugar in your tea and the paper of this page have chains and rings. Do we need a new rule for each of them?
+Most molecules have no single atom in the middle. The oil in your kitchen, the sugar in your tea and the paper of this page have chains and rings. Do we need a new rule for each of them?
 
 ## One centre at a time {#sec:shp-one-centre-at-a-time}
 
@@ -79,7 +79,7 @@ Let us do an experiment on paper. Suppose that water had no lone pairs at O, and
 Left, water as it is. Right, water as it is not. The bonds are the same, and so are their arrows. Only the angle is different.
 :::
 
-The two arrows would cancel, and the dipole moment would be zero. Molecules of water would not turn their plus sides to the minus sides of others. Look at $\ce{CO2}$, which is straight and much heavier. It is a gas at room temperature. Straight water would probably be a gas too, on a warm day and on a cold one. There would be no rain and no sea, and salt would not dissolve. We cannot test this, because nobody can make such water. But each step of the thought uses something that you can test.
+The two arrows would cancel, and the dipole moment would be zero. The molecules would still have two plus ends and a minus middle, but they would hold on to each other much less. Look at $\ce{CO2}$, which is straight and much heavier. It is a gas at room temperature. Straight water would probably be a gas too, on a warm day and on a cold one. Then there would probably be no rain and no sea, and salt would hardly dissolve. We cannot test this, because nobody can make such water. But most steps of the thought use something that chemists have measured.
 
 So a bend of a few billionths of a centimetre decides what a planet looks like. Chapters 9 and 10 follow this thread.
 

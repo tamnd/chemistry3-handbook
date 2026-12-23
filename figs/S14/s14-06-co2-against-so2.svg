@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="120.32pt" viewBox="0 0 311.12 120.32">
 <!-- figure s14-06-co2-against-so2 from figs/S14/s14-06-co2-against-so2.py, function twins; fig:shp-co2-against-so2 -->
-<metadata id="m3-figure">{"name": "s14-06-co2-against-so2", "source": "figs/S14/s14-06-co2-against-so2.py", "function": "twins", "labels": ["fig:shp-co2-against-so2"], "sha256": "4e034470a28c0486f46b48c10bdca936a44a70ec10d2ec9989fc918603f47055", "kind": "molecule-3d", "alt": "Left, carbon dioxide: C with two O on one line, 180 degrees. Right, sulfur dioxide: S with two O below and an orange drop, its lone pair, on top, 119.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-co2-against-so2", "source": "figs/S14/s14-06-co2-against-so2.py", "function": "twins", "labels": ["fig:shp-co2-against-so2"], "sha256": "5c6a179a3de71802bb14aa050fbb12a67ab99a29db18bbfbaeb3dadea3f89dff", "kind": "molecule-3d", "alt": "Left, carbon dioxide: C with two O on one line, 180 degrees. Right, sulfur dioxide: S with two O below and an orange drop, its lone pair, on top, 119.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

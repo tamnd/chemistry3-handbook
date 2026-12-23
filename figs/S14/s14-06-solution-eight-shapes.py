@@ -17,6 +17,6 @@ def eight(c):
     page(c, FULL, 3.1)
     for k, (n, lone, a, b, way, turn, tilt, up) in enumerate(EIGHT):
         x, y = 1.75 + 3.35 * (k % 4), 6.0 - 3.9 * (k // 4)
-        shape(c, n, lone, places=way, turn=30 if NAMES[k] == "OF2" else turn, tilt=tilt, scale=0.88, at=(x, y + up), centre=a, ends=b, bond=1.35)
+        shape(c, n, lone, places=way, turn=30 if NAMES[k] == "OF2" else turn, tilt=tilt, scale=0.98, at=(x, y + up), centre=a, ends=b, bond=1.35)
         c.text((x - 1.45, y + 1.4), rf"\textbf{{{'ABCDEFGH'[k]}}}")
-        c.label((x, y - 1.75), r"\mathrm{" + re.sub(r"(\d)", r"_\1", NAMES[k]) + "}", pos="center", size="small")
+        c.label((x, y - 1.85), r"\mathrm{" + re.sub(r"(\d)", r"_\1", NAMES[k]) + "}", pos="center", size="small")

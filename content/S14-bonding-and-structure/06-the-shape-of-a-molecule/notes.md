@@ -27,7 +27,7 @@ Some school books explain the tetrahedron with *hybrid orbitals*. In Viet Nam th
 ::: note {for=teachers}
 Three ideas stand in the way, and each one has a box.
 
-*The drawing is the shape* (@mis:shp-the-drawing-is-the-shape). Students can learn to draw Lewis structures and still not see what they are for [@cooper2010]. So never stop at the drawing. Ask "and how many groups?" each time, until the class says it before you do.
+*The drawing is the shape* (@mis:shp-the-drawing-is-the-shape). Students at a university still have trouble with Lewis structures, and many do not connect the skill with the reason for learning it [@cooper2010]. So never stop at the drawing. Ask "and how many groups?" each time, until the class says it before you do.
 
 *Only the bonds count, or only the lone pairs* (@mis:shp-half-of-the-groups). The test of @peterson1989 has two parts in each question: first the answer, then the reason. Try this form with $\ce{BF3}$ and $\ce{NH3}$. The reasons tell you more than the answers. We read only the abstract of this study, so we do not give its numbers for single questions. In the Turkish study the students were at a university, and the subject had been taught [@uyulgan2016].
 
