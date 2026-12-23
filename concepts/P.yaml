@@ -969,7 +969,7 @@
     vi: thế hoá học
   forms:
     en: [chemical potentials]
-  home: P3/07-what-pushes-matter
+  home: P3/07-what-pushes-matter/01-one-more-mole
   prerequisites: [gibbs-energy]
 - id: partial-molar-quantity
   term:
@@ -977,7 +977,7 @@
     vi: đại lượng mol riêng phần
   forms:
     en: [partial molar quantities, partial molar volume, partial molar volumes]
-  home: P3/07-what-pushes-matter
+  home: P3/07-what-pushes-matter/04-whose-millilitres
   prerequisites: [chemical-potential]
 - id: critical-point
   term:
