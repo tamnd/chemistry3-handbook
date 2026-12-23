@@ -1,0 +1,44 @@
+# S13, chapter 8. A forecast for germanium from four neighbours. The reader chooses the neighbour on the left and how much the two
+# neighbours above and below count. The numbers are those of the card set (data/S13/element-cards), and the measured values for
+# germanium are 72.63 and 5.327 g/cm3. The still picture is figs/S13/s13-08-guess-from-neighbours.py.
+inputs:
+  - key: left
+    label: {en: "Left neighbour: 1 zinc, 2 gallium", vi: "Hàng xóm bên trái: 1 kẽm, 2 gallium"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: w
+    label: {en: "Weight of silicon and tin, percent", vi: "Phần của silicon và thiếc, phần trăm"}
+    min: 0
+    max: 100
+    step: 10
+    start: 50
+readout:
+  - key: em
+    label: {en: "Mass is off by", vi: "Khối lượng lệch"}
+    unit: "%"
+    digits: 1
+  - key: ed
+    label: {en: "Density is off by", vi: "Khối lượng riêng lệch"}
+    unit: "%"
+    digits: 1
+say:
+  close:
+    en: "Both numbers are off by less than 1 percent. But only a person who knows the answer can choose the weights like this."
+    vi: "Cả hai số lệch chưa tới 1 phần trăm. Nhưng chỉ người đã biết đáp án mới chọn được các phần như thế này."
+  equal:
+    en: "Four neighbours count equally. This is the way of 1871."
+    vi: "Bốn hàng xóm có phần bằng nhau. Đây là cách làm năm 1871."
+  other:
+    en: "The mass is hardly off, and the density is off by more. Which weights make both good?"
+    vi: "Khối lượng lệch rất ít, khối lượng riêng lệch nhiều hơn. Chọn các phần thế nào để cả hai đều tốt?"
+# By hand, with zinc and 50: (28.085 + 118.71 + 65.38 + 74.922) / 4 = 71.774, and 71.774 / 72.63 - 1 = -1.18 percent.
+# (2.33 + 7.287 + 7.137 + 5.78) / 4 = 5.6335, which is 5.75 percent more than 5.327.
+checks:
+  - in: {left: 1, w: 50}
+    out: {mass: 71.77425, density: 5.6335, em: -1.1782321354812069, ed: 5.7537075276891265, say: equal}
+  - in: {left: 2, w: 50}
+    out: {mass: 72.86, density: 5.326, say: close}
+  - in: {left: 1, w: 100}
+    out: {mass: 73.3975, density: 4.8085, say: other}
