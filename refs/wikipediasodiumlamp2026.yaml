@@ -1,0 +1,11 @@
+key: wikipediasodiumlamp2026
+type: web
+title: "Sodium-vapor lamp"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Sodium-vapor_lamp"
+accessed: 2026-12-23
+open: true
+note: "The nearly single wavelength of the lamp with low pressure, and its use near observatories."
+uses:
+  I1/05: "The light of the lamp, and why observatories like it."

@@ -21,7 +21,7 @@ Hãy lấy toluene, một chất lỏng trong suốt có thể nhuộm màu đ�
 
 Trong một bể nước 50 °C, nhiệt kế này nói 46, nhiệt kế kia nói 28. Cả hai đều đúng ở 0 và ở 100, vì ta đã làm cho chúng như thế. Ở khoảng giữa, mỗi chất lỏng đi một kiểu (@fig:zer-two-liquids-disagree).
 
-::: figure fig:zer-two-liquids-disagree {fig=p3-01-two-liquids-disagree width=0.77}
+::: figure fig:zer-two-liquids-disagree {fig=p3-01-two-liquids-disagree width=0.81}
 Nhiệt kế toluene và nhiệt kế nước sẽ chỉ bao nhiêu, tính từ các bảng thể tích của hai chất lỏng [@nistfluid2026]. Đường gạch đứt là nhiệt độ của bể nước.
 :::
 

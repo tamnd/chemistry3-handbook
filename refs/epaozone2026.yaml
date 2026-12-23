@@ -7,3 +7,5 @@ url: https://www.epa.gov/indoor-air-quality-iaq/ozone-generators-are-sold-air-cl
 accessed: 2026-12-23
 open: true
 note: Last updated on 19 February 2026. Ozone that is breathed in can damage the lungs. Relatively low amounts can cause chest pain, coughing, shortness of breath and throat irritation. Some machines that are sold as air cleaners make ozone on purpose.
+uses:
+  I1/10: "What ozone does to the lungs."
