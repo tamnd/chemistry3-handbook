@@ -1,0 +1,11 @@
+key: wikipediaester2026
+type: web
+title: "Ester"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ester
+accessed: 2026-12-24
+open: true
+note: "The general article on esters, with their usual shape (the Z form)."
+uses:
+  O2/01: "The usual shape of an ester."
