@@ -27,8 +27,8 @@ Read this first. The danger is a coin, a small battery and a small cap in the re
 - **The scale:** it can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed for the whole lab. If a child has swallowed a battery, call the emergency number of your country at once, and do not make the child vomit.
 - **Your number:** write the emergency number and the number of the poison centre here before you start: ______ and ______.
 - **The bottle:** its cap is small enough to choke on. After each weighing the bottle goes to the same high place as the scale and the coin. Write "Lab, not a drink" and the date on its label before the water goes in. Dry the bottle and your hands before the bottle comes near the scale. Use a scale with a battery and none with a plug.
-- **Water only.** Nothing else goes into the bottle.
-- **Nobody drinks it.** Water that has stood for three weeks in a warm room is no drink. At the end it goes into the sink, the bottle into the waste for plastic, and the paper into the waste paper. The coin is washed and goes back.
+- **Water only.** Nothing else goes into the bottle. Safety glasses are not needed, because nothing is thrown, heated or mixed.
+- **Nobody drinks it.** Water that has stood for three weeks in a warm room is no drink. At the end pour the water down the sink. The bottle goes into the waste for plastic, and the paper into the waste paper. The coin is washed and goes back.
 
 :::
 

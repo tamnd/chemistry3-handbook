@@ -41,7 +41,7 @@ A bell on its side becomes a chart. Between the dotted lines lie 95.4 percent of
 
 Which $s$ is it? It is not the scatter of five readings in a row. The control sample of tomorrow will meet another temperature, another solution and perhaps another hand. So $s$ must come from results of different days (@def:tru-conditions). If you take the small scatter of one morning, the limits are too narrow and the chart rings all the time.
 
-And how many days do you need? David Harvey names 7 to 15 results as the least, and says that 30 are not unusual [@harveyac21]. A standard deviation from 20 results is itself uncertain by about 16 percent, and one from 10 results by 24 percent. So start with 20, and compute the lines. Then *leave them alone*. This is the point where people go wrong (@fig:qua-limits-first). If you compute the limits again each week with the new points in them, a drift pulls the lines along, and the chart never rings.
+And how many days do you need? David Harvey names 7 to 15 results as the least, and says that 30 are not unusual [@harveyac21]. A standard deviation from 20 results is itself uncertain by about 16 percent, and one from 10 results by 24 percent. So start with 20, and compute the lines. Then *do not touch them again*. This is the point where people go wrong (@fig:qua-limits-first). If you compute the limits again each week with the new points in them, a drift pulls the lines along, and the chart never rings.
 
 ::: figure fig:qua-limits-first {fig=a1-14-limits-before-points width=1}
 First twenty results, then the lines, then the watch begins. The lines stay where they are until something in the method has changed for a known reason.

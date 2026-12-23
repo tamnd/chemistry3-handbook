@@ -80,7 +80,7 @@ Put the nine numbers in order first.
 ::: solution exr:qua-third-sample
 1. In order: 28.3, 29.4, 30.1, 30.2, 31.1, 31.2, 35.5, 37.3, 38.3. The one in the middle is 31.1. The sum is 291.4, so the mean is 32.4.
 2. Of the seven that remain, the middle one is 30.2, which is 0.9 lower. The mean is 30.8, which is 1.5 lower. The median cares less about the far ones, and for this reason the report uses it.
-3. No. The report wants to show what laboratories really do. If the far ones go, the scatter looks better than it is. And the far ones learn most from the report.
+3. No. The report is there to show how laboratories measure on a usual day. If the far ones go, the scatter looks better than it is. And the far ones learn most from the report.
 4. With $a = -7.5$ and $b = 1.435$ you get $(38.3 + 7.5)/1.435 = 31.9$. The farthest of all has come to 0.8 from the middle.
 :::
 
@@ -115,7 +115,7 @@ The sample is 41.6 above the lower control, and the two controls are 30.8 apart.
 :::
 
 ::: hint exr:qua-draw-the-story
-Write down first what is really in the bottle on days 41, 60, 70 and 75.
+Write down first what is in the bottle on days 41, 60, 70 and 75.
 :::
 
 ::: answer exr:qua-draw-the-story
@@ -136,15 +136,15 @@ More millilitres for the same amount make a larger result.
 1. On day 13; a jump. 2. $50.00 \pm 0.09$ and $51.10 \pm 0.09$; the step is $1.10 \pm 0.13$ mg/L. 3. It is weaker than its label by 2.2 percent. 4. No. See the solution.
 :::
 
-::: figure fig:qua-new-bottle-answer {fig=a1-14-answer-new-bottle width=1}
-The same chart with the two means and the note of the day.
-:::
-
 ::: solution exr:qua-new-bottle
 1. The first twelve points lie around 50.0, and the next twelve are all above 50.5. This is a jump on day 13 (@fig:qua-new-bottle-answer).
 2. Both groups have the standard deviation 0.32, and with twelve values each mean has $0.32/\sqrt{12} = 0.09$. The step has $\sqrt{0.09^2 + 0.09^2} = 0.13$. It is more than eight times as large as its uncertainty.
 3. The factor is $51.10/50.00 = 1.022$. With a weaker solution you need more millilitres for the same chloride, and you calculate with the number on the label. So the result is too high by the factor by which the solution is too weak: 2.2 percent.
 4. No. The old bottle could have been the wrong one all the time, and the limits were made with it. The chart knows only "the same as before". Weigh out a primary standard, here dry sodium chloride with a certificate, and measure it with both bottles on one day. The bottle that finds the weighed amount is the right one.
+
+::: figure fig:qua-new-bottle-answer {fig=a1-14-answer-new-bottle width=1}
+The same chart with the two means and the note of the day.
+:::
 :::
 
 ::: hint exr:qua-good-for-whom
@@ -250,6 +250,6 @@ Ask for each line of the chart where it came from.
 ::: solution exr:qua-house-and-street
 1. The middle and the limits come from the first twenty results, and they were 15 percent too high already. A chart compares today with yesterday. An error that is the same on all days is no news for it.
 2. For example: a standard that is 13 percent weaker than its label; a loss of the standard, but not of the sample, in one step; a blank that nobody subtracts; a wrong factor in the calculation sheet; another substance in the sample that gives the same signal.
-3. It does not find an error of the kit, because all have the same one. The median of all is then wrong too. A reference material with a certified value finds it, or a laboratory with a quite different method.
+3. It does not find an error of the kit, because all have the same one. The median of all is then wrong too. A reference material with a certified value finds it, or a laboratory with another method.
 4. An amount that is the same for a small and for a large content points to something that comes in from outside, like a blank. So the first look goes to "prepare" and to the zero of "measure". A wrong standard would have made a tilt. We do not know what it was in the true laboratory MJ.
 :::

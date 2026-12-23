@@ -45,7 +45,7 @@ The same result for a chemist, for a judge and for a mother. Each of them needs 
 :::
 
 ::: pitfall pit:qua-sure (Do not hide the doubt to be kind)
-It is tempting to leave out the second sentence when the person is no chemist. "They will not understand it." But people understand "between 34 and 42" very well, much better than ± 2. If you leave it out, they believe that the number is exact. And on the day when somebody else finds 41, they believe that one of you has lied.
+It is tempting to leave out the second sentence when the person is no chemist. "They will not understand it." But people understand "between 34 and 42" well, much better than ± 2. If you leave it out, they believe that the number is exact. And on the day when somebody else finds 41, they believe that one of you has lied.
 :::
 
 ## Hands on the way {#sec:qua-hands}
