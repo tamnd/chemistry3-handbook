@@ -42,8 +42,8 @@ Vậy có hai sai số, và chúng kéo về hai phía ngược nhau. Cái thứ
 ::: derivation der:rat-two-errors (Hai sai số của một độ dốc) {lean="none: một chuỗi Taylor, cắt sau số hạng thứ ba"}
 Lấy hai điểm ở $t - h$ và $t + h$. Độ dốc của đường thẳng qua chúng là $\big(S(t+h) - S(t-h)\big)/2h$.
 
-*Các bước nhảy.* Mỗi số đọc có độ không đảm bảo đo $u$, và hai số đọc không biết gì về nhau. Hiệu của chúng có $\sqrt{2}\,u$ (F3, Chương 4). Chia cho $2h$:
-$$ u_\text{nhảy} = \frac{u}{\sqrt{2}\,h}. $$ {#eq:rat-noise-of-slope}
+*Các bước nhảy.* Mỗi số đọc có độ không đảm bảo đo $u$, và hai số đọc không biết gì về nhau. Hiệu của chúng có $\sqrt{2}\,u$ (F3, Chương 4). Chia cho $2h$ (chữ nhỏ *jumps* nghĩa là "các bước nhảy"):
+$$ u_\mathrm{jumps} = \frac{u}{\sqrt{2}\,h}. $$ {#eq:rat-noise-of-slope}
 
 *Chỗ uốn.* Viết đường cong ở gần $t$ thành một chuỗi, với độ dốc $S'$, độ uốn $S''$ và đạo hàm bậc ba $S'''$:
 $$ S(t \pm h) = S \pm h\,S' + \tfrac{1}{2}h^2 S'' \pm \tfrac{1}{6}h^3 S''' + \dots $$
