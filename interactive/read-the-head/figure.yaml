@@ -3,20 +3,20 @@
 # picture is figs/F1/f1-01-three-heads.py.
 inputs:
   - key: n
-    label: {en: "Power of ten in the head", vi: "Lũy thừa của 10 ở đầu cột"}
+    label: {en: "Power of ten in the head", vi: "Luỹ thừa của 10 trong tiêu đề"}
     min: -12
     max: 12
     step: 1
     start: 9
   - key: side
-    label: {en: "It stands with: 1 the quantity, 2 the unit", vi: "Đứng cùng: 1 đại lượng, 2 đơn vị"}
+    label: {en: "It stands with: 1 the quantity, 2 the unit", vi: "Nó đi với: 1 đại lượng, 2 đơn vị"}
     min: 1
     max: 2
     step: 1
     start: 1
 readout:
   - key: power
-    label: {en: "The number in the cell is 2.296 times ten to the power", vi: "Số trong ô là 2,296 nhân 10 mũ"}
+    label: {en: "The number in the cell is 2.296 times ten to the power", vi: "Số trong ô là 2,296 nhân với 10 mũ"}
     digits: 0
 say:
   neat:
@@ -24,7 +24,7 @@ say:
     vi: "Số trong ô dễ đọc. Đại lượng vẫn là 2,296 × 10⁻⁹ m²/s."
   small:
     en: "The number in the cell is small and has many zeros. The quantity is still 2.296 × 10⁻⁹ m²/s."
-    vi: "Số trong ô nhỏ và có nhiều số không. Đại lượng vẫn là 2,296 × 10⁻⁹ m²/s."
+    vi: "Số trong ô nhỏ và có nhiều số 0. Đại lượng vẫn là 2,296 × 10⁻⁹ m²/s."
   large:
     en: "The number in the cell is large. The quantity is still 2.296 × 10⁻⁹ m²/s."
     vi: "Số trong ô lớn. Đại lượng vẫn là 2,296 × 10⁻⁹ m²/s."

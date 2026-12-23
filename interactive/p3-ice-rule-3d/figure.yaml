@@ -1,0 +1,59 @@
+# P3, chapter 5. A piece of ice Ih of 27 oxygen atoms around a blue one, with twelve patterns of hydrogen atoms that keep the rule: one
+# hydrogen atom on each line, two near to each oxygen atom. The still picture, figs/P3/p3-05-ice-rule-3d.py, is pattern 1. The places of the
+# oxygen atoms are those of data/F1/cod-1538173-ice, made rounder: a = 4.506 and c = 7.346 angstrom. The patterns were found by a search with a
+# fixed seed. A near hydrogen atom stands 0.96 angstrom from its oxygen atom.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Pattern", vi: "Kiểu sắp xếp"}
+    min: 1
+    max: 12
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: -6
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: -32
+readout:
+  - key: near
+    label: {en: "Hydrogen atoms near to the blue atom", vi: "Số nguyên tử hydro ở gần nguyên tử xanh"}
+    unit: ""
+    digits: 0
+  - key: far
+    label: {en: "Hydrogen atoms on its lines that are far", vi: "Số nguyên tử hydro ở xa trên các đường của nó"}
+    unit: ""
+    digits: 0
+  - key: way
+    label: {en: "Which of the six ways", vi: "Cách thứ mấy trong sáu cách"}
+    unit: ""
+    digits: 0
+say:
+  first:
+    en: "Look at the two yellow hydrogen atoms. They belong to the blue oxygen atom. Now pick another pattern."
+    vi: "Hãy nhìn hai nguyên tử hydro màu vàng. Chúng thuộc về nguyên tử oxy màu xanh. Giờ hãy chọn kiểu khác."
+  other:
+    en: "The oxygen atoms did not move. Again two are near and two are far, but not the same ones."
+    vi: "Các nguyên tử oxy không đổi chỗ. Vẫn hai nguyên tử ở gần và hai ở xa, nhưng không phải vẫn những nguyên tử ấy."
+  again:
+    en: "The blue atom has a way that you have seen before. Look at its neighbours: the pattern as a whole is new."
+    vi: "Nguyên tử xanh có cách mà ta đã gặp. Hãy nhìn các nguyên tử lân cận: cả kiểu sắp xếp thì vẫn mới."
+# The rule was checked for all 27 atoms in all twelve patterns by the search in Python.
+checks:
+  - in: {pattern: 1, turn: -6, tilt: -32}
+    out: {near: 2, far: 2, way: 1, say: first}
+  - in: {pattern: 2, turn: -6, tilt: -32}
+    out: {near: 2, far: 2, way: 4, say: other}
+  - in: {pattern: 5, turn: -6, tilt: -32}
+    out: {near: 2, far: 2, way: 5, say: other}
+  - in: {pattern: 9, turn: -6, tilt: -32}
+    out: {near: 2, far: 2, way: 3, say: again}
+  - in: {pattern: 12, turn: -6, tilt: -32}
+    out: {near: 2, far: 2, way: 5, say: again}

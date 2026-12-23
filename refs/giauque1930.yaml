@@ -1,0 +1,14 @@
+key: giauque1930
+type: article
+authors: [William F. Giauque]
+title: "The Entropy of Hydrogen and the Third Law of Thermodynamics. The Free Energy and Dissociation of Hydrogen"
+journal: Journal of the American Chemical Society
+volume: 52
+number: 12
+year: 1930
+pages: 4816-4831
+doi: 10.1021/ja01375a023
+open: false
+note: "Heat capacities of solid and liquid hydrogen give 29.74 cal/(mol K) at 25 degrees Celsius, and the spectrum gives 31.23 without the spin of the nuclei. The difference is counted from the two kinds of hydrogen molecules. We read a copy of the paper on a page of a course at the University of Rochester."
+uses:
+  P3/05: "The entropy of hydrogen from heats (Table V, page 4823) and from light (pages 4825 and 4831), and the reason of the gap."
