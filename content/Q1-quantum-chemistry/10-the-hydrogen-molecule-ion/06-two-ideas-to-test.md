@@ -25,7 +25,7 @@ A better sentence is: "The electron belongs to both, and that costs it less than
 One sentence and two curves. If a bond were a store, the molecule would lie above its parts. The exact curve lies below them. From its lowest place the way up is 2.79 eV, and the ion shakes a little, so 2.65 eV are left to bring.
 :::
 
-Look at the curve in @fig:ion-error-potential. The molecule lies *below* the separate parts. The 2.65 eV are missing in it, and you must bring them if you want to break it. A bond is like a hole in the ground and not like a full tank.
+Look at the curve in @fig:ion-error-potential. The molecule lies *below* the separate parts. The 2.65 eV are missing in it (@sec:ion-one-curve), and you must bring them if you want to break it. A bond is like a hole in the ground and not like a full tank.
 
 Many learners think of the tank. Volume S14 tells of a study with 48 students, and 23 of them thought that a bond gives energy when it breaks (@mis:tie-breaking-gives). The thought has a good root: fuels do give energy when they burn. They do so because the *new* bonds, those of water and carbon dioxide, are deeper holes than the old ones.
 :::
