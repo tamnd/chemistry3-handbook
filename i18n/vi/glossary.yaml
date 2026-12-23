@@ -383,6 +383,61 @@ entries:
     source: choice of this project
     note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
+  - en: complex number
+    vi: số phức
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: real part
+    vi: phần thực
+    home: F1
+    source: choice of this project
+    note: "of a complex number. No textbook was opened for this term yet"
+  - en: imaginary part
+    vi: phần ảo
+    home: F1
+    source: choice of this project
+    note: "of a complex number, the number that stands with i. No textbook was opened for this term yet"
+  - en: amplitude
+    vi: biên độ
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: beat
+    vi: phách
+    home: F1
+    source: choice of this project
+    note: "the sum of two tones that swells and fades. No textbook was opened for this term yet"
+  - en: superposition
+    vi: sự chồng chập
+    home: F1
+    source: choice of this project
+    note: "of waves. No textbook was opened for this term yet"
+  - en: square wave
+    vi: sóng vuông
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: splitting
+    vi: sự tách
+    home: F1
+    source: choice of this project
+    note: "of a line of a spectrum into several. No textbook was opened for this term yet"
+  - en: aliasing
+    vi: sự chồng phổ
+    home: F1
+    source: choice of this project
+    note: "a tone outside the window appears at a false place inside it. No textbook was opened for this term yet"
+  - en: Nyquist frequency
+    vi: tần số Nyquist
+    home: F1
+    source: choice of this project
+    note: "half the number of readings in a second. No textbook was opened for this term yet"
+  - en: Lorentzian line
+    vi: vạch Lorentz
+    home: F1
+    source: choice of this project
+    note: "the shape of the line of a tone that fades. No textbook was opened for this term yet"
   - en: slope
     vi: độ dốc
     home: F1
