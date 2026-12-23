@@ -11,7 +11,7 @@ Fifty years from a cannon to a number, as Joule tells it in his paper [@joule185
 ::: note {for=history}
 Joule begins his paper of 1850 with the people before him (@fig:acc-time-line). In 1798 Count Rumford wrote about the boring of cannons. A blunt borer made so much heat that in two and a half hours it could have brought more than 26 pounds of water from freezing to boiling. The metal gave this heat without end, as long as the horses turned. A substance cannot come out of a thing without end, and Rumford could think of nothing that behaves so "except it be motion". Humphry Davy rubbed ice in a cold place, and it melted. In 1842 Robert Mayer wrote that he had warmed water from 12 °C to 13 °C by shaking.
 
-Joule measured the number again and again. In 1843 he had 838 foot-pounds for one pound of water and one degree Fahrenheit, with an electric machine, and 770 with water in narrow tubes. In 1845 and 1847 came the paddle wheel, and the numbers lay between 781 and 788. In 1850 he ended at 772, and this is 4.15 J/(g K).
+Joule measured the number again and again. In 1843 he had 838 foot-pounds for one pound of water and one degree Fahrenheit, with an electric machine, and 770 with water in narrow tubes. In 1845 came the paddle wheel. Its first number was 890, and for a time he took 817, the mean of three ways. In 1847 a better wheel gave 781 to 788 with water, oil and mercury. In 1850 he had 772.7 with water, which is 4.16 J/(g K), and he ended at the round number 772.
 
 At the end of the paper he wanted to add a third sentence: that friction consists in the conversion of mechanical power into heat. The Committee to whom the paper was referred wished it to be left out, and he left it out. The numbers were printed, and the reason was not.
 :::

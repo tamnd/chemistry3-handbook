@@ -49,11 +49,12 @@ Do your own work first. A program did the same steps.
 | 2 | 0.657 | 0.085 | 0.572 | 0.318 | 8195 | 4.08 |
 | 3 | 0.645 | 0.072 | 0.573 | 0.318 | 8185 | 4.07 |
 | 4 | 0.599 | 0.049 | 0.550 | 0.305 | 8179 | 4.24 |
-| 5 | 0.575 | 0.018 | 0.557 | 0.310 | 8173 | 4.18 |
+| 5 | 0.575 | 0.018 | 0.557 | 0.309 | 8173 | 4.18 |
 | 6 | 0.562 | −0.009 | 0.571 | 0.317 | 8192 | 4.09 |
 
 - The mean of the six is 4.15 J/(g K), the standard deviation is 0.08, and the uncertainty of the mean is 0.03. The value 4.19 is a little more than one uncertainty away. So the six agree with it.
 - All forty give 4.17 with an uncertainty of 0.01. Joule took a slightly different way through the numbers and found 4.16.
+- These are three numbers for one thing: 4.15 are the first six, 4.17 are all forty on our way, and 4.16 is what Joule printed.
 - Without the room the first experiment gives 3.57 and the sixth gives 4.15. The first looks as if water were easier to warm. But the cellar was more than 2 °F warmer than the water, and it helped.
 
 Look at the first column of the results again. The raw rises fall from 0.656 to 0.562, and one could think that the paddle got tired. After the correction they jump up and down with no direction (@fig:acc-room). This is how it should be when only chance is left.

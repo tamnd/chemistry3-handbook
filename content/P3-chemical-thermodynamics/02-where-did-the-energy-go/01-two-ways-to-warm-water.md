@@ -6,7 +6,7 @@ Two pieces of lead hang on a string in a cellar in England. Each has a mass of 1
 
 ## A fall that you can count {#sec:acc-fall}
 
-Why would a man do that? Because everything in this machine can be counted. The lead has a mass, the fall has a height, and the water has a mass and two temperatures. Nothing burns, and nothing is hot. If the water gets warm, only the falling lead can be the reason.
+Why would a man do that? Because everything in this machine can be counted. The lead has a mass, the fall has a height, and the water has a mass and two temperatures. Nothing burns, and nothing is hot. If the water gets warm, the falling lead is the reason, or the air of the cellar. Joule could measure the part of the air on its own.
 
 ::: figure fig:acc-joule-apparatus {fig=p3-02-joule-apparatus width=1}
 The machine of Joule, simplified from his description [@joule1850]. The vanes on the wall of the pot stop the water from turning with the wheel.

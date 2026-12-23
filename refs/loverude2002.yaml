@@ -9,3 +9,5 @@ pages: 137-148
 doi: 10.1119/1.1417532
 open: false
 note: "Only the abstract was read. Few students saw that the first law of thermodynamics applies to a gas that is pushed together without heat. Many used the ideal gas law in a wrong way, and many had difficulty with the idea of work."
+uses:
+  P3/02: "What learners say about a gas that is squeezed: the first page and the section on misconceptions."

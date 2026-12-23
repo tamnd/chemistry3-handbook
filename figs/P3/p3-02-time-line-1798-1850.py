@@ -6,13 +6,13 @@ from chb.figlib import FULL, figure
 
 W, H = FULL, 2.75
 EVENTS = ((1798, 1, 1.55, HEAT, ("1798", "Rumford: the cannon", "makes heat without end")), (1799, -1, 1.9, HEAT, ("then", "Davy rubs ice,", "and it melts")),
-          (1842, 1, 8.0, GREY, ("1842", "Mayer shakes water:", "12 to 13 °C")), (1843, -1, 8.0, WORK, ("1843", "Joule, two ways:", "838 and 770")),
-          (1846, 1, 11.5, WORK, ("1845, 1847", "Joule, the paddle:", "781 to 788")), (1850, -1, 11.6, WORK, ("1850", "forty experiments:", "772")))
+          (1842, 1, 7.5, GREY, ("1842", "Mayer shakes water:", "12 to 13 °C")), (1843, -1, 8.0, WORK, ("1843", "Joule, two ways:", "838 and 770")),
+          (1845, 1, 10.35, WORK, ("1845", "first paddle:", "890")), (1847, 1, 12.35, WORK, ("1847", "better paddle:", "781 to 788")), (1850, -1, 11.6, WORK, ("1850", "forty experiments:", "772")))
 
 
 @figure("p3-02-time-line-1798-1850", size=(W, H), kind="map",
-        alt="A time line from 1795 to 1852. 1798: Rumford, the cannon makes heat without end. Then Davy rubs ice and it melts. 1842: Mayer shakes water from 12 to 13 degrees Celsius. 1843: Joule in two ways, 838 and 770. 1845 and 1847: Joule "
-            "with the paddle, 781 to 788. 1850: forty experiments, 772.")
+        alt="A time line from 1795 to 1852. 1798: Rumford, the cannon makes heat without end. Then Davy rubs ice and it melts. 1842: Mayer shakes water from 12 to 13 degrees Celsius. 1843: Joule in two ways, 838 and 770. 1845: "
+            "his first paddle wheel, 890. 1847: a better wheel, 781 to 788. 1850: forty experiments, 772.")
 def line(c):
     page(c, W, H)
 

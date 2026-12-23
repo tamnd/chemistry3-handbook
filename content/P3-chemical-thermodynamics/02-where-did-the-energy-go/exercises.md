@@ -47,7 +47,7 @@ A gas in a cylinder grows in three steps. The pressure outside and the volume at
 In a letter of 1845 Joule looked for his effect in nature.
 
 1. By how much is water warmer after a fall of 100 m, if nothing is lost?
-2. He wrote that a fall of 817 feet will "generate one degree of heat", in Fahrenheit [@joule1850, reprint]. Which value in J/(g K) stands behind this sentence? One foot is 0.3048 m.
+2. He wrote that a fall of 817 feet will "generate one degree of heat", in Fahrenheit [@joule1850, reprint page 204]. Which value in J/(g K) stands behind this sentence? One foot is 0.3048 m.
 3. In 1850 he had 772 feet. By how many percent had the number moved in five years?
 4. Why is it nearly hopeless to measure this at a real waterfall? Name two other payments that go through the border of the water.
 :::
@@ -57,7 +57,7 @@ A label says that 100 g of chocolate have 2200 kJ. How many stairs could a perso
 :::
 
 ::: exercise exr:acc-mercury {level=2 kind=data}
-In one series of 1850 Joule stirred mercury in an iron vessel. The lead that pulled had 8.831 kg after the friction was taken off. It fell by 32.85 m in all. The strings added 2 J. The vessel with the mercury needed as much heat as 1430 g of water, and it got warmer by 0.8580 °F.
+In one series of 1850 Joule stirred mercury in an iron vessel. The vapour of mercury is poisonous, so this is no experiment for home. The lead that pulled had 8.831 kg after the friction was taken off. It fell by 32.85 m in all. The strings added 2 J. The vessel with the mercury needed as much heat as 1430 g of water, and it got warmer by 0.8580 °F.
 
 1. Find the work, and then the number in J/(g K).
 2. This lead weighed only a third of the lead for the water, but the rise was larger. Why?

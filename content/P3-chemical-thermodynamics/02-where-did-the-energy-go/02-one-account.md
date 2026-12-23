@@ -85,13 +85,13 @@ The same unit now measures sugar, batteries, hot water and climbing. That is the
 Five amounts of energy on a logarithmic scale. Each step to the right is a factor of ten. The sugar is burnt or eaten [@nistsucrose2026], and the cell is the one of @fig:acc-battery.
 :::
 
-A spoon of sugar, 4 g, gives 66 kJ when it reacts with oxygen. This would lift a person of 60 kg by 112 m if all of it became work, and by 28 m if a quarter does. A book that you lift onto a shelf costs ten joules. A spoon of hot water that cools by 40 °C gives eighty times as much. Chemistry and warmth are large sums, and lifting is a small one. So it is no wonder that people needed until the 1840s to see that all three can be counted in one unit.
+A spoon of sugar, 4 g, gives 66 kJ when it reacts with oxygen. This would lift a person of 60 kg by 112 m if all of it became work, and by 28 m if a quarter does. A book that you lift onto a shelf costs ten joules. A small spoon of hot water, 5 g, that cools by 40 °C gives eighty times as much. Chemistry and warmth are large sums, and lifting is a small one. So it is no wonder that people needed until the 1840s to see that all three can be counted in one unit.
 
 ::: check chk:one-account
 1. A gas takes in 500 J of heat and pushes its piston with 200 J of work. Find $q$, $w$ and $\Delta U$.
 2. A second gas has $\Delta U = \qty{+300}{J}$ as well. May you conclude that it took in 500 J of heat?
 3. Which door was used in each row of the table below, and with which sign?
-4. A thermos bottle with tea is shaken hard for a while. Give the signs of $q$, $w$ and $\Delta U$.
+4. A thermos bottle with cold tea is shaken hard for a while. Give the signs of $q$, $w$ and $\Delta U$.
 5. "The fridge makes cold." Rewrite this sentence so that the account is right.
 6. A phone is charged, and it gets warm. Which signs do $w$ and $q$ have for the phone, and which of the two is larger?
 :::

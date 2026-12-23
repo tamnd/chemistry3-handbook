@@ -19,18 +19,19 @@ You close 50 g of dry sand into a tube of cardboard, read its temperature, turn 
 An adult stays in the room the whole time and makes the hole in the tube.
 
 - **Wear:** safety glasses, one pair for each person in the room, from the filling until the sand is in the bin. A grain of sand can scratch an eye. No child under six is in the room.
+- **In an eye:** do not rub. Rinse at once with running water for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre or a doctor [@poisoncontrol2026; @nhseye2026].
 - **The sand:** washed sand with grains that one can see, from a shop for toys or for aquariums. Never a fine powder of quartz, because its dust harms the lungs. It is poured slowly, near the bowl, and nobody blows at it.
 - **Closing the tube:** each end gets a disc of card and two layers of tape. Hold the tube over a tray and tip it once to each side before you begin. If grains come out, close it again.
 - **Turning:** two hands hold the tube, and it is turned slowly and not thrown or swung. Nobody stands within its reach. Rest when the wrists are tired. The number of turns counts, and not the time.
-- **Sand on the floor is slippery.** Sweep it up with a damp cloth at once.
+- **Sand on the floor is slippery.** Sweep it up with a damp cloth at once, and shake the cloth out into the bin, never into the sink.
 - **The scale and the thermometer:** one with a display can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, the scale runs on its battery and never on a cable, and after the lab both go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **No thermometer of glass.** Its tip can break in the sand.
-- **Throw away:** open the tube slowly over a bowl. The sand goes into the waste bin and never into the sink, because it blocks the pipe. Wash your hands. The bowl and the spoon are washed before they go back to the kitchen.
+- **Throw away:** open the tube slowly over a bowl. The sand goes into the waste bin and never into the sink, because it blocks the pipe. Wash your hands. The bowl, the spoon and the probe of the thermometer are washed before they go back to the kitchen.
 - **If something goes wrong, call the emergency number of your country.** Write the number here before you start: ______
 
 :::
 
-**The tube.** It is 50 cm long and about 4 cm wide, as for posters. Two short tubes that are joined with tape do as well. The adult makes a small hole with a pencil in its side, 1.5 cm from one end, exactly wide enough for the thermometer, and closes it with a piece of tape. @fig:acc-lab-tube shows it.
+**The tube.** It is 50 cm long and about 4 cm wide, as for posters. Two short tubes that are joined with tape do as well. The adult makes a small hole with a pencil in its side, 1.5 cm from one end, exactly wide enough for the thermometer, and closes it with a piece of tape. The tube lies flat on the table for this, and no hand is behind the point of the pencil. @fig:acc-lab-tube shows it.
 
 ::: figure fig:acc-lab-tube {fig=p3-02-lab-sand-tube width=1}
 The tube during the turning and while you read. The hands hold it 10 cm from the ends, on folded cloth, so that they do not warm the sand.
@@ -42,7 +43,7 @@ The tube during the turning and while you read. The hands hold it 10 cm from the
 2. Close the lower end of the tube. Weigh 50 g of sand and pour it in slowly with a spoon. Close the upper end. Test the tube over the tray.
 3. Read the first temperature. Let the sand run to the end with the hole. Hold the tube at a slant, with the hole on its upper side, and take off the tape. Push the probe about 3 cm into the sand. Wait until the number has stayed the same for 20 seconds. Then take the probe out and close the hole.
 4. **Rest trial.** Hold the tube level for five minutes, with the cloth and the hands in the same places. Read again. This shows what your hands and the room do without any falling. Joule did the same with his wheel at rest.
-5. Turn the tube upside down, wait until all the sand has fallen, and turn it again. Count aloud. After 100 turns read the temperature at once.
+5. Turn the tube upside down, wait until all the sand has fallen, and turn it again. Count aloud. Each time the sand falls counts as one. After 100 turns read the temperature at once.
 6. Do another 100 turns and read again.
 
 | Reading | Simulated, °C | Yours, °C |
@@ -97,6 +98,8 @@ These are the causes that we expect. No reader has sent a result yet.
 - **The number goes up and down.** The sand is not everywhere equally warm. Turn the tube twice to mix it, and read again.
 
 ## Change one thing
+
+For each new trial the whole safety box holds again.
 
 - **Half the length.** Close the tube in the middle with a third disc, or take a short tube. What must happen to the rise after 100 turns?
 - **Twice as slow.** Take six seconds for each turn. The work is the same. What changes, and in which direction?

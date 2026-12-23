@@ -2,7 +2,7 @@
 title: Work is an area
 ---
 
-A chemist drops a tablet into water, and it makes 5 litres of gas. The gas needs room. But the room is not empty: the air is there already, and it presses on everything with the force of a kilogram on each square centimetre. So the new gas must push the old air away. That costs energy, even if nobody sees a piston.
+A chemist drops a tablet into water, and it makes 5 litres of gas. The gas needs room. But the room is not empty: the air is there already, and it presses on each square centimetre like a mass of one kilogram that stands on it. So the new gas must push the old air away. That costs energy, even if nobody sees a piston.
 
 ## Pushing back the air {#sec:acc-pushing-back}
 
@@ -85,7 +85,7 @@ For a real gas there is a small change. Its molecules pull on each other, and to
 One mole of nitrogen, treated as an ideal gas, grows from 8.31 L to 24.9 L. Upper curve: slowly in a bath of 300 K. Lower curve: without heat. The areas are 2.74 kJ and 2.22 kJ.
 :::
 
-The lower curve needs a formula that you do not have yet. The last section of this chapter derives it.
+The lower curve needs a formula that you do not have yet. @der:acc-adiabat has it.
 
 Pressure and volume are not the only pair that gives work. Each kind of work is a push times a way, and each has its own two letters.
 

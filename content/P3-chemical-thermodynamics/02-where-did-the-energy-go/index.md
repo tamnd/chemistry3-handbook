@@ -6,7 +6,7 @@ title: Where Did the Energy Go?
 A hand pump on the valve of a tyre, before and after thirty strokes. A drawing. The two temperatures at the foot of the pump are made up.
 :::
 
-The back tyre of your bicycle is soft. You take the pump, and after thirty strokes the tyre is hard again. Then your hand touches the lower end of the pump, and it is warm (@fig:acc-opening). No stove was near, and the sun does not shine into the shed. Where did the heat come from?
+The back tyre of your bicycle is soft. You take the pump, and after thirty strokes the tyre is hard again. Then your hand touches the lower end of the pump, and it is warm (@fig:acc-opening). (Touch it with care: after long pumping it can be hot.) No stove was near, and the sun does not shine into the shed. Where did the heat come from?
 
 Take a vote before you read on:
 

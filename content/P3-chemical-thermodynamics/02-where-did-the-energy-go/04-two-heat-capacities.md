@@ -96,4 +96,4 @@ Four moles of gas become two. The air pushes the piston in, and this work leaves
 5. A friend warms the air of a room of 50 m³ in winter. Which heat capacity should be used, and does all the warm air stay in the room?
 :::
 
-The stove, the ice and the tablet all work with one door for heat and one for work. In the last section we close the first door. Then the pump gets warm.
+The stove, the ice and the tablet all work with one door for heat and one for work. In the next section we close the door for heat. Then the pump gets warm.
