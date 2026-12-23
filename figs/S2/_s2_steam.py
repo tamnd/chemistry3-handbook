@@ -53,8 +53,8 @@ def ring(c, p, r, color="#B3261E", width=3.6):
     Art(c).stroke(list(oval(p, r, r, n=60)) + [(p[0] + r, p[1])], color, width, soft=False)
 
 
-def tag(a, p, words, least=0.0):
-    """A word on a white label with its middle at p; half of the label is at least `least` wide."""
-    w = max(0.155 * len(words) + 0.3, least)
+def tag(a, p, words):
+    """A word on a white label with its middle at p."""
+    w = 0.155 * len(words) + 0.3
     a.shape(box(p[0] - w, p[1] - 0.34, p[0] + w, p[1] + 0.34, 0.14), "#FFFFFF", "#C9B99C", 1.0)
     a.word(p, words, color=INK)

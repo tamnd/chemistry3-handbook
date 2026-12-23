@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure s2-05-spout-large from figs/S2/s2-05-spout-large.py, function spout_large; fig:stm-spout-large -->
-<metadata id="m3-figure">{"name": "s2-05-spout-large", "source": "figs/S2/s2-05-spout-large.py", "function": "spout_large", "labels": ["fig:stm-spout-large"], "sha256": "725be42a3206e2eda156d92a1076ceaab6b4859491ed3124e97848170351c4d0", "kind": "drawing", "alt": "A large kettle. Ring one lies on the gap at the end of the spout, where nothing can be seen, and its word is steam. Ring two lies on the white cloud after the gap, and its word is white cloud. Ring three lies after the end of the cloud, where nothing can be seen, and its word is air."}</metadata>
+<metadata id="m3-figure">{"name": "s2-05-spout-large", "source": "figs/S2/s2-05-spout-large.py", "function": "spout_large", "labels": ["fig:stm-spout-large"], "sha256": "0b69ed561706d0c00d347e66e087eaa2db984f72add6abd57e1ba9619ecc21f0", "kind": "drawing", "alt": "A large kettle. Ring one lies on the gap at the end of the spout, where nothing can be seen, and its word is steam. Ring two lies on the white cloud after the gap, and its word is white cloud. Ring three lies after the end of the cloud, where nothing can be seen, and its word is air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

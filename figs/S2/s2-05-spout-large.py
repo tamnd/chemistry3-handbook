@@ -2,8 +2,8 @@
 
 The moving figure way-of-the-steam has the same places: one unit there is 1/40 cm, and y goes down."""
 
-from _s2 import INK, TABLE, Art, ground, page
-from _s2_steam import DRIFT, kettle, ring, tag, whitecloud
+from _s2 import INK, TABLE, Art, box, ground, page
+from _s2_steam import DRIFT, kettle, ring, whitecloud
 
 from chb.figlib import FULL, figure
 
@@ -25,5 +25,7 @@ def spout_large(c):
         ring(c, (x, y), r)
         d = ((t[0] - x) ** 2 + (t[1] - y) ** 2) ** 0.5
         Art(c).stroke([(x + (t[0] - x) * r / d, y + (t[1] - y) * r / d), t], INK, 1.4, soft=False)
-        tag(Art(c), t, words, 1.25)                    # room for the longer words of a translation
+        w = max(0.155 * len(words) + 0.3, 1.25)        # room for the longer words of a translation
+        Art(c).shape(box(t[0] - w, t[1] - 0.34, t[0] + w, t[1] + 0.34, 0.14), "#FFFFFF", "#C9B99C", 1.0)
+        Art(c).word(t, words, color=INK)
 
