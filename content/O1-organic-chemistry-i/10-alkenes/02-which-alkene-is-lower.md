@@ -25,7 +25,7 @@ $$ \Delta H_\mathrm{hyd} = \Delta H_\mathrm{f}(\text{alkane}) - \Delta H_\mathrm
 :::
 
 ::: example ex:alk-heats (Six heats)
-*The heats of formation of the gases at 25 °C are, in kJ/mol, ethane −84.0, propane −104.7, butane −125.6, 2-methylpropane −134.2, ethene +52.4, propene +20.4, but-1-ene −0.6, (Z)-but-2-ene −7.7, (E)-but-2-ene −10.8 and 2-methylpropene −17.9 [@linstrom2026]. Compute six heats of hydrogenation.*
+*The heats of formation of the gases at 25 °C are given in kJ/mol. The alkanes: ethane −84.0, propane −104.7, butane −125.6 and 2-methylpropane −134.2. The alkenes: ethene +52.4, propene +20.4, but-1-ene −0.6, (Z)-but-2-ene −7.7, (E)-but-2-ene −10.8 and 2-methylpropene −17.9 [@linstrom2026]. Compute six heats of hydrogenation.*
 
 *Solution.* For ethene @eq:alk-heat gives $-84.0 - 52.4 = -136.4$ kJ/mol. For propene it is $-104.7 - 20.4 = -125.1$. The three straight butenes all go to butane. They give $-125.6 + 0.6 = -125.0$, then $-125.6 + 7.7 = -117.9$, and $-125.6 + 10.8 = -114.8$. The branched one goes to 2-methylpropane: $-134.2 + 17.9 = -116.3$ kJ/mol.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o1-10-check-which-hand from figs/O1/o1-10-check-which-hand.py, function check; fig:alk-check-hand -->
-<metadata id="m3-figure">{"name": "o1-10-check-which-hand", "source": "figs/O1/o1-10-check-which-hand.py", "function": "check", "labels": ["fig:alk-check-hand"], "sha256": "a0c717422db104062fb5debd550f238d31e13b4819382955f5543ed040353c66", "kind": "drawing", "alt": "Three lines. First: an empty box and Br2 give the meso form of 2,3-dibromobutane. Second: cyclopentene and Br2 give an empty box. Third: (Z)-but-2-ene and Br2 give an empty box."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-check-which-hand", "source": "figs/O1/o1-10-check-which-hand.py", "function": "check", "labels": ["fig:alk-check-hand"], "sha256": "2f3e9510c6c647f03b84afcc66ed31f7334a4526684ca5bf103cd3bfafb37e5a", "kind": "drawing", "alt": "Three lines. First: an empty box and Br2 give the meso form of 2,3-dibromobutane. Second: cyclopentene and Br2 give an empty box. Third: (Z)-but-2-ene and Br2 give an empty box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

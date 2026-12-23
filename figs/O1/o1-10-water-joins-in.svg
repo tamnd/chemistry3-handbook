@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="249.92pt" viewBox="0 0 386.72 249.92">
 <!-- figure o1-10-water-joins-in from figs/O1/o1-10-water-joins-in.py, function water; fig:alk-water-joins -->
-<metadata id="m3-figure">{"name": "o1-10-water-joins-in", "source": "figs/O1/o1-10-water-joins-in.py", "function": "water", "labels": ["fig:alk-water-joins"], "sha256": "df3aa846ead068670ec5bcaceca4b340197486b54ba5cf3486e6243494c9a2ce", "kind": "mechanism", "alt": "Three states. First, the ring of two carbon atoms and bromine with a plus sign; the bond to the carbon atom with two groups CH3 is marked as longer. Water comes from below to this carbon atom, and the pair of the marked bond goes to bromine. Second, the group OH2 with a plus sign gives a proton to another molecule of water. Third, bromine at the end of the chain and OH on the branched carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-water-joins-in", "source": "figs/O1/o1-10-water-joins-in.py", "function": "water", "labels": ["fig:alk-water-joins"], "sha256": "2f125898cdf68491e89b361e562978be14cdbefa4073a26434bab1457f70d879", "kind": "mechanism", "alt": "Three states. First, the ring of two carbon atoms and bromine with a plus sign; the bond to the carbon atom with two groups CH3 is marked as longer. Water comes from below to this carbon atom, and the pair of the marked bond goes to bromine. Second, the group OH2 with a plus sign gives a proton to another molecule of water. Third, bromine at the end of the chain and OH on the branched carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

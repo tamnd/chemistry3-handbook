@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 Vladimir Markovnikov wrote his sentence in 1870, at the end of a long paper on acids with four carbon atoms [@markownikoff1870]. Was it a guess with good luck? This was asked in print in 2006 [@hughes2006]. In 2020 David Lewis answered with no. The rule grew over years of work in Kazan. It was printed first in Russian and a year later in German, and it spoke of the negative part of the partner [@lewis2020]. We have read the summary of his paper and not the letters and theses behind it.
 
-For decades the rule had cases that did not fit. The same propene gave now the one bromide and now the other. In 1922 Helen Rafsky, in a dissertation at Bryn Mawr College, kept both bromides hot until they were the same mixture, and she showed that this mixture is not what comes out in the cold [@rafsky1922]. So the heat of the products was not the answer. In 1933 Morris Kharasch and two others found a second way to the other bromide, over traces of peroxide [@kharasch1933]. That way has no cation in it, and it belongs to Chapter 12.
+For decades the rule had cases that did not fit. The same propene gave now the one bromide and now the other. In 1922 Helen Rafsky, in a dissertation at Bryn Mawr College, kept both bromides hot until they were the same mixture. She showed that this mixture is not what comes out in the cold [@rafsky1922]. So the heat of the products was not the answer. In 1933 Morris Kharasch and two others found a second way to the other bromide, over traces of peroxide [@kharasch1933]. That way has no cation in it, and it belongs to Chapter 12.
 :::
 
 ## For teachers

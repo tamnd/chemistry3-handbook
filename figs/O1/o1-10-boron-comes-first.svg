@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure o1-10-boron-comes-first from figs/O1/o1-10-boron-comes-first.py, function boron; fig:alk-boron-first -->
-<metadata id="m3-figure">{"name": "o1-10-boron-comes-first", "source": "figs/O1/o1-10-boron-comes-first.py", "function": "boron", "labels": ["fig:alk-boron-first"], "sha256": "7d375a1b46a7f45fbf59c9fd3b1d1f1ed9a311f1e57781bfa6d3f3148a011793", "kind": "mechanism", "alt": "2-Methylpropene under borane, with two curved arrows: from the double bond to boron, and from a bond between boron and hydrogen to the other carbon atom. After it, boron sits at the end and hydrogen on the branched carbon atom. A second arrow, hydrogen peroxide in alkaline water, leads to 2-methylpropan-1-ol."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-boron-comes-first", "source": "figs/O1/o1-10-boron-comes-first.py", "function": "boron", "labels": ["fig:alk-boron-first"], "sha256": "c5f5cb793f0af2578eb6db88da76f892b20f0517370b58e3cda021cc15264d02", "kind": "mechanism", "alt": "2-Methylpropene under borane, with two curved arrows: from the double bond to boron, and from a bond between boron and hydrogen to the other carbon atom. After it, boron sits at the end and hydrogen on the branched carbon atom. A second arrow, hydrogen peroxide in alkaline water, leads to 2-methylpropan-1-ol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

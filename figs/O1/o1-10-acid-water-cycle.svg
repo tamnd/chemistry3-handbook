@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o1-10-acid-water-cycle from figs/O1/o1-10-acid-water-cycle.py, function cycle; fig:alk-acid-cycle -->
-<metadata id="m3-figure">{"name": "o1-10-acid-water-cycle", "source": "figs/O1/o1-10-acid-water-cycle.py", "function": "cycle", "labels": ["fig:alk-acid-cycle"], "sha256": "c61a4c330c437d8afe53d168acc0dfd9e973f849bbc514b67139769f2cad9c43", "kind": "mechanism", "alt": "Four states. First, 2-methylpropene with an oxonium ion and a molecule of water; an arrow from the double bond to a proton. Second, the tertiary cation; an arrow from a lone pair of water to the poor carbon atom. Third, the group OH2 with a plus sign; an arrow from a lone pair of the second water to a proton. Fourth, 2-methylpropan-2-ol and a new oxonium ion."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-acid-water-cycle", "source": "figs/O1/o1-10-acid-water-cycle.py", "function": "cycle", "labels": ["fig:alk-acid-cycle"], "sha256": "76d3a6ea8e74bdaac075fa14d4ba7f7b3568b2d451a94ff74e98d842d04c3176", "kind": "mechanism", "alt": "Four states. First, 2-methylpropene with an oxonium ion and a molecule of water; an arrow from the double bond to a proton. Second, the tertiary cation; an arrow from a lone pair of water to the poor carbon atom. Third, the group OH2 with a plus sign; an arrow from a lone pair of the second water to a proton. Fourth, 2-methylpropan-2-ol and a new oxonium ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

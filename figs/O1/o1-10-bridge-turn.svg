@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-10-bridge-turn from figs/O1/o1-10-bridge-turn.py, function turn; fig:alk-bridge-turn -->
-<metadata id="m3-figure">{"name": "o1-10-bridge-turn", "source": "figs/O1/o1-10-bridge-turn.py", "function": "turn", "labels": ["fig:alk-bridge-turn"], "sha256": "2c1b9196a1b4a38a2bbecb744e2c4069774dc8c28e61c886f77a88b995263538", "kind": "molecule-3d", "alt": "Three ball models of the same ion with a bromide ion. From the side: bromine sits above the middle of the two carbon atoms, and the bromide ion comes from below. From the front, along the bond: one carbon atom hides the other, with bromine above. From above: the large bromine atom covers the bond between the carbon atoms."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-bridge-turn", "source": "figs/O1/o1-10-bridge-turn.py", "function": "turn", "labels": ["fig:alk-bridge-turn"], "sha256": "d79b8cb9afcc022316179589f7a1df93aaa6df932c2c1de37f3be0c01fddd2aa", "kind": "molecule-3d", "alt": "Three ball models of the same ion with a bromide ion. From the side: bromine sits above the middle of the two carbon atoms, and the bromide ion comes from below. From the front, along the bond: one carbon atom hides the other, with bromine above. From above: the large bromine atom covers the bond between the carbon atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

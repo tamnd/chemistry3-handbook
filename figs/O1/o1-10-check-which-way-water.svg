@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-10-check-which-way-water from figs/O1/o1-10-check-which-way-water.py, function check; fig:alk-check-water -->
-<metadata id="m3-figure">{"name": "o1-10-check-which-way-water", "source": "figs/O1/o1-10-check-which-way-water.py", "function": "check", "labels": ["fig:alk-check-water"], "sha256": "b4a9c9146a4e765e745f5e48ae5dc7fea9fead614a9312493015efa5d6ecb5f8", "kind": "drawing", "alt": "Three lines, each with an alkene, an arrow with a question mark and an alcohol: 2-methylpropene to 2-methylpropan-2-ol, 2-methylpropene to 2-methylpropan-1-ol, and (E)-but-2-ene to butan-2-ol."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-check-which-way-water", "source": "figs/O1/o1-10-check-which-way-water.py", "function": "check", "labels": ["fig:alk-check-water"], "sha256": "a8b959187ccc3960a0dd6fa257f2a3770d4bf1495303cb1455c2725c25d04ef3", "kind": "drawing", "alt": "Three lines, each with an alkene, an arrow with a question mark and an alcohol: 2-methylpropene to 2-methylpropan-2-ol, 2-methylpropene to 2-methylpropan-1-ol, and (E)-but-2-ene to butan-2-ol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
