@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The name *correlation energy* was in use long before anybody could compute it for a molecule. A paper by Löwdin from 1955 on the correlation problem is often cited for the definition of @def:mis-correlation-energy [@lowdin1955]. We know its title and have not read it.
+Wigner thought about this energy in 1934, for the electrons in a metal. The name *correlation energy* came later, with Löwdin in 1955 [@wikipediaelectroniccorrelation2026]. We know Löwdin's paper by its title only [@lowdin1955].
 :::
 
 ::: note {for=history}

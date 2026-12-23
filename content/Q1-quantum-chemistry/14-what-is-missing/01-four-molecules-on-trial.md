@@ -46,10 +46,10 @@ To find the strength you compare the molecule with two atoms. There a pair is br
 
 ## On which side {#sec:mis-which-side}
 
-Carbon monoxide has a small surprise. Its dipole is only 0.11 D, and the minus end is at the *carbon* [@nistwebbookco2026]. Oxygen pulls electrons more strongly, so many people guess the other way. One determinant guesses the other way, too (@fig:mis-small-dipole-wrong-sign).
+Carbon monoxide has a small surprise. Its dipole is only 0.11 D, or 0.12 D if the nuclei stood still at their best distance. And the minus end is at the *carbon* [@nistwebbookco2026]. Oxygen pulls electrons more strongly, so many people guess the other way. One determinant guesses the other way, too (@fig:mis-small-dipole-wrong-sign).
 
 ::: figure fig:mis-small-dipole-wrong-sign {fig=q1-14-small-dipole-wrong-sign width=0.95}
-The dipole of $\ce{CO}$ against the distance of the nuclei, by one determinant and by coupled clusters, with the set aug-cc-pVTZ. Above the zero line the minus end is at the carbon. The dot is the measurement.
+The dipole of $\ce{CO}$ against the distance of the nuclei, by one determinant and by coupled clusters, with the set aug-cc-pVTZ. Above the zero line the minus end is at the carbon. The dot is the measured value at the length of the bond, 0.12 D.
 :::
 
 Is that a bad failure? In numbers it is not. The error is about 0.4 D, and for a molecule such as $\ce{HF}$ with 1.8 D nobody would mind it. Here the true value is close to zero, and a small error turns the sign. So the size of the *answer* counts, too. A method with an error of 0.4 D can tell you which end of $\ce{HF}$ is negative. It cannot tell you that for $\ce{CO}$.

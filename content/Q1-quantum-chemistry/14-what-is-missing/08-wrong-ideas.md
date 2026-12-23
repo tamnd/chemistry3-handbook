@@ -36,4 +36,4 @@ A measured function that belongs to *two* states: the molecule before an electro
 The wrong picture, crossed out: a camera in front of one orbital of a molecule. Right: two states with an electron between them.
 :::
 
-We looked for studies on these four ideas. For the last one there is a study of what students think an orbital is, and we know only its title. For the others we found none. They are mistakes that the words and the numbers of this chapter invite.
+We found no study on the first three ideas. For the last one there is a study from 2008 of what pupils learn about the ideas of quantum chemistry, and we know only its title [@papaphotis2008]. All four are mistakes that the words and the numbers of this chapter invite.

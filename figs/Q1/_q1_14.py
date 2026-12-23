@@ -182,6 +182,14 @@ def cloud(c, x, y, r, color=SQUARE, n=9, deep=0.45, flat=1.0):
                fill=tint(color, 0.95 - (0.95 - deep) * i / (n - 1)), layer=BACK)
 
 
+def contours(c, z, box, color, deep=(0.8, 0.62, 0.42), levels=(0.12, 0.3, 0.6), edge=0.8):
+    """Filled closed lines of a table of numbers that is zero at its edge, in the box (x0, y0, width, height); the levels are shares of the table's scale 1."""
+    x0, y0, w, h = box
+    for k, v in zip(deep, levels):
+        for way in loops(z, v):
+            c.path([(x0 + w * a, y0 + h * b) for a, b in way], closed=True, color=color if v == levels[0] else None, fill=tint(color, k), width=edge, layer=FILL)
+
+
 def ways(m, n):
     """The number of determinants of n electrons, half up and half down, in m orbitals."""
     return math.comb(m, n // 2) ** 2

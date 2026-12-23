@@ -23,3 +23,4 @@ uses:
   Q1/06: "The first ionization energies from hydrogen to argon, all of helium, lithium, beryllium and magnesium, and the levels 1s2s of helium, in data/Q1/ionization-energies. Read on 2026-12-23."
   Q1/09: The ionization energies of ten atoms in the data set soft-atoms, those of He to C4+, and the fine gaps of the second level of hydrogen.
   Q1/13: "The total energies of the atoms from hydrogen to neon as sums of all their ionization energies, and nine first ionization energies, in data/Q1/atoms-hf. Read on 2026-12-23."
+  Q1/14: "The three ionization energies of lithium, for a problem."
