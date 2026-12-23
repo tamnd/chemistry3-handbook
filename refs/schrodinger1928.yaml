@@ -1,0 +1,12 @@
+key: schrodinger1928
+type: book
+authors: [Erwin Schrödinger]
+title: Collected Papers on Wave Mechanics
+publisher: Blackie and Son, London and Glasgow
+year: 1928
+url: https://archive.org/details/in.ernet.dli.2015.211600
+accessed: 2026-12-23
+open: true
+note: English translation of the second German edition, by J. F. Shearer and W. M. Deans. We read the third part of "Quantisation as a Problem of Proper Values", with the perturbation theory and the Stark effect, in the text of the scan. The sentence about the first order is on page 67.
+uses:
+  Q1/09: The first order as an average over the unperturbed motion, the case of equal levels, and the agreement with the formula of Epstein.

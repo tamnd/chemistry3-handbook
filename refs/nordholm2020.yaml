@@ -1,0 +1,13 @@
+key: nordholm2020
+type: article
+authors: [Sture Nordholm, George B. Bacskay]
+title: "The Basics of Covalent Bonding in Terms of Energy and Dynamics"
+journal: Molecules
+volume: 25
+year: 2020
+pages: 2667
+doi: 10.3390/molecules25112667
+open: true
+note: "The two stories of the bond, by the pull and by the motion, with the history from Hellmann to Ruedenberg, and the numbers of the hydrogen ion with unchanged functions and with functions of the best size. We read the parts on the hydrogen ion and on the history."
+uses:
+  Q1/10: "What Hellmann proposed in 1933 and Ruedenberg worked out from 1962 on, and the scaling of unchanged functions to the best size, 1.238."

@@ -251,7 +251,7 @@ Giả sử còn lại thể tích $V$ nước muối, với $\Pi = \Pi_0 V_0/V$.
 1. Với $V$ đi từ $V_0$ xuống đến $(1 - r)V_0$,
 $$ w = \int_{(1 - r)V_0}^{V_0} \frac{\Pi_0 V_0}{V}\,\mathrm{d}V = \Pi_0 V_0 \ln\frac{1}{1 - r}. $$
 Nước uống có thể tích $rV_0$. Chia cho nó là có công thức.
-2. Khi $r$ nhỏ, $-\ln(1 - r) \approx r$, và công là $\Pi_0$ cho mỗi đơn vị thể tích, như ở @ex:osm-sea. Khi $r \to 1$, lôgarit tăng mãi không có giới hạn. Những giọt cuối cùng tốn nhiều nhất. Nhưng quy tắc cho dung dịch loãng đã hỏng trước đó rất lâu.
+2. Khi $r$ nhỏ, $-\ln(1 - r) \approx r$, và công là $\Pi_0$ cho mỗi đơn vị thể tích, như ở @ex:osm-sea. Khi $r \to 1$, logarit tăng mãi không có giới hạn. Những giọt cuối cùng tốn nhiều nhất. Nhưng quy tắc cho dung dịch loãng đã hỏng trước đó rất lâu.
 3. $\Pi_0 = \qty{2.56e6}{J/m^3}$, tức là 0,711 kWh cho một mét khối. Các thừa số là 1,19; 1,39 và 2,01, vậy ta được 0,85; 0,99 và 1,43 kWh. (Nếu không làm tròn, số ở giữa là 0,986.)
 4. Lúc cuối, áp suất phải là $\Pi_0/(1 - r) = 2\,\Pi_0$. Ép suốt thời gian bằng áp suất ấy tốn $2 \times 0{,}711 = 1{,}42$ kWh cho một mét khối, nhiều hơn mức nhỏ nhất 44 phần trăm. @fig:osm-solution-half vẽ cả hai dưới dạng diện tích. Nếu bạn ép hai nấc, trước bằng một áp suất thấp hơn rồi mới đến áp suất đầy đủ, bạn tiết kiệm được một phần độ chênh.
 

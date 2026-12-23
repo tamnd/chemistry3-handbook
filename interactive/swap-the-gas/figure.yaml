@@ -1,0 +1,44 @@
+# S15, chapter 4. Two bottles of one litre at 25 degrees and 1 bar: the left one has hydrogen, the right one has one of eight gases. The masses in
+# grams are the molar mass over the volume of one mole (NIST Chemistry WebBook), rounded as in the text. The still picture is
+# figs/S15/s15-04-swap-the-gas.py. Gas 1 hydrogen, 2 helium, 3 methane, 4 ammonia, 5 nitrogen, 6 air, 7 oxygen, 8 carbon dioxide.
+inputs:
+  - key: gas
+    label: {en: "Gas in the right bottle, 1 to 8", vi: "Khí trong bình bên phải, 1 đến 8"}
+    min: 1
+    max: 8
+    step: 1
+    start: 7
+readout:
+  - key: times
+    label: {en: "Times as heavy as hydrogen", vi: "Nặng gấp mấy lần hydrogen"}
+    digits: 1
+  - key: molar
+    label: {en: "Molar mass, g/mol", vi: "Khối lượng mol, g/mol"}
+    digits: 1
+say:
+  same:
+    en: "The same gas on both sides. Swap the right one."
+    vi: "Hai bên cùng một khí. Hãy đổi khí bên phải."
+  light:
+    en: "Each molecule is heavier than H₂. The number of molecules is the same."
+    vi: "Mỗi phân tử nặng hơn H₂. Số phân tử thì vẫn bằng nhau."
+  mix:
+    en: "Air is a mixture. The number is the mean of its molecules."
+    vi: "Không khí là một hỗn hợp. Con số này là trung bình của các phân tử trong đó."
+  heavy:
+    en: "The heaviest of the eight, and still the same number of molecules."
+    vi: "Nặng nhất trong tám khí, mà số phân tử vẫn bằng nhau."
+# By hand: 1.292/0.0813 is 15.89, and times 2.016 it is 32.0. 1.784/0.0813 is 21.94, and times 2.016 it is 44.2.
+checks:
+  - in: {gas: 1}
+    out: {times: 1, molar: 2.016, say: same}
+  - in: {gas: 2}
+    out: {times: 1.9803198032, molar: 3.99232472325, say: light}
+  - in: {gas: 3}
+    out: {times: 7.9704797048, molar: 16.0684870849, say: light}
+  - in: {gas: 6}
+    out: {times: 14.3788437884, molar: 28.9877490775, say: mix}
+  - in: {gas: 7}
+    out: {times: 15.8917589176, molar: 32.0377859779, say: light}
+  - in: {gas: 8}
+    out: {times: 21.9434194342, molar: 44.2379335793, say: heavy}

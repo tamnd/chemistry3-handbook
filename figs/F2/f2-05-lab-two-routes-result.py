@@ -40,7 +40,7 @@ def counts(values, low=84, bins=32):
 def result(a, b):
     a.caption = "two routes, 2000 runs each"
     f = ph.Frame(a, (84, 116), (0, 27), box=(0, 0, 7.0, 4.6))
-    f.axes("", "runs", "", "\\%", xticks=(90, 100, 110), yticks=(0, 10, 20))
+    f.axes("", r"\text{runs (\%)}", "", "", xticks=(90, 100, 110), yticks=(0, 10, 20))
     a.text((3.5, -0.75), "strength, \\% of the plan", pos="below")
     for values, colour in ((TWO, GOOD), (ONE, PUSH)):
         pts = []
@@ -52,7 +52,7 @@ def result(a, b):
     b.caption = "a person who only guesses"
     f = ph.Frame(b, (-0.7, 10.7), (0, 27), box=(0, 0, 7.0, 4.6))
     b.text((3.5, -0.75), "right answers of ten", pos="below")
-    f.axes("", "chance", "", "\\%", xticks=tuple(range(11)), yticks=(0, 10, 20))
+    f.axes("", r"\text{chance (\%)}", "", "", xticks=tuple(range(11)), yticks=(0, 10, 20))
     for k, p in enumerate(LUCK):
         dark = k > 8
         b.path([f(k - 0.38, 0), f(k + 0.38, 0), f(k + 0.38, 100 * p), f(k - 0.38, 100 * p)], closed=True, width=0.8,
