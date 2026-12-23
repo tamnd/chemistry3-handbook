@@ -1,0 +1,2 @@
+- Fixed: Four labs that use dice now have the dice in their list of materials, and the lab with models of complexes says that a small child can choke on the die.
+- Fixed: The moving figure on the tolerance of a program gives the same number on each computer, and one picture of Chapter 12 of O1 is drawn again.
