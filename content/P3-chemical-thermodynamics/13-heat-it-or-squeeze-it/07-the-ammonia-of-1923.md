@@ -35,7 +35,7 @@ The $\phi$ are from the equation of Peng and Robinson, computed for the mixture 
 4. **Real gases.** Compute $K_\phi$ for each row and solve again.
 5. **Plot.** Take a copy of the empty sheet in @fig:sqz-milestone-page. Draw the misses of both theories against the pressure. Which row of points is steady, and which one walks? (Your misses are a little larger than those of @fig:sqz-enthalpy-that-fits. That figure uses the gas of 1923, with its argon.)
 6. **Turn it round.** From each measured share compute $q$ with @eq:sqz-one-equation, and from it $K$, with your $K_\phi$. Take the mean of the four constants. Which shift of $\Delta_\mathrm{f}H^\circ$ of ammonia brings the table to this $K$?
-7. **Compare** your heat with $-45.94 \pm \qty{0.35}{kJ/mol}$ of CODATA [@cox1989], and write one sentence that you could defend.
+7. **Compare.** Set your heat beside $-45.94 \pm \qty{0.35}{kJ/mol}$ of CODATA [@cox1989], and write one sentence that you could defend.
 :::
 
 ::: figure fig:sqz-milestone-page {fig=p3-13-milestone-page width=1}

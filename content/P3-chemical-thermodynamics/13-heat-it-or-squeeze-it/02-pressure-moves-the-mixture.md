@@ -59,7 +59,7 @@ $$ Q_\mathrm{r} = K\,g^{\Delta\nu}. $$ {#eq:sqz-inert}
 This is @eq:sqz-pressure with $g$ in the place of $f$. For the reaction it is the same as if somebody had *lowered* the pressure.
 :::
 
-So the answer to the question of the opening is **C**, it stays. The gauge went up, because it counts all molecules that hit its wall. The nitrogen, the hydrogen and the ammonia are exactly as crowded as before. What the reaction feels is the crowd of its own partners. In @fig:sqz-argon-two-ways you can press argon in on both ways.
+So the answer to the question of the opening is C, it stays. The gauge went up, because it counts all molecules that hit its wall. The nitrogen, the hydrogen and the ammonia are exactly as crowded as before. What the reaction feels is the crowd of its own partners. In @fig:sqz-argon-two-ways you can press argon in on both ways.
 
 ::: example ex:sqz-inert-gas (One mole of argon, twice)
 The system is one mole of $\ce{N2}$ and three moles of $\ce{H2}$, in balance at 450 °C and 100 atmospheres (101.325 bar), ideal gases with $K = 4.90 \times 10^{-5}$. The extent is 0.279 mol: 0.721 mol of $\ce{N2}$, 2.164 of $\ce{H2}$ and 0.557 of $\ce{NH3}$. One mole of argon comes in. What happens at constant volume, and what at constant pressure?
