@@ -13,9 +13,9 @@ The list of an invented toothpaste, with the job of each name. Real tubes have o
 :::
 
 - Water (*Aqua*) makes the paste soft, and the fluoride dissolves in it.
-- An abrasive (*Hydrated Silica*, or on other tubes *Calcium Carbonate*) rubs. These are the small, hard grains.
+- An abrasive (*Hydrated Silica*, or on other tubes *Calcium Carbonate*) rubs. Silica is the substance of sand, here as a fine, soft powder.
 - Holders of water (*Sorbitol*, *Glycerin*) keep the paste from drying in the open tube. Their molecules have many OH groups, and water holds on to these. They taste sweet, too, and the bacteria can hardly live on them.
-- A surfactant (*Sodium Lauryl Sulfate*) makes the foam. It spreads the paste and carries off loose dirt, as a soap does in Chapter 1.
+- A surfactant (*Sodium Lauryl Sulfate*) makes the foam. It spreads the paste and carries off loose dirt, as a soap does in @sec:soa-off-the-plate.
 - A thickener (*Cellulose Gum*) makes a net of long molecules through the water. So the paste stands on the brush and does not run off.
 - Fluoride (*Sodium Fluoride*). On other tubes it is *Sodium Monofluorophosphate*. There the fluorine is bound to a phosphorus atom, and in the mouth fluoride ions split off.
 - Taste (*Aroma*, *Sodium Saccharin*). The sweetness comes from a sweetener and not from sugar, for a reason that you know by now.
@@ -46,7 +46,7 @@ What the European rule asks for on a tube, and what it does not ask for. The num
 It is the law, then, that sets the upper end, 0.15 %, and that asks for the *name* of the fluoride compound. The number in ppm is a service of the maker.
 
 ::: pitfall pit:tee-sweet-tube (The tube is not a sweet)
-Children like toothpaste because it is sweet. In the United States more than 10,000 calls a year reach the poison centres because a child under six has eaten some [@poisoncontroltoothpaste2026]. What a child swallows while brushing is unlikely to harm it. A larger amount can give stomach ache, and a large amount of fluoride is poisonous. If a child has eaten from the tube, do not make it throw up; call the poison centre of your country and read them the number on the tube.
+Children like toothpaste because it is sweet. In the United States somebody asks the poison centres more than 10,000 times a year, by phone or on the web, because a child under six has eaten some [@poisoncontroltoothpaste2026]. What a child swallows while brushing is unlikely to harm it. A larger amount can give stomach ache, and a large amount of fluoride is poisonous. If a child has eaten from the tube, do not make it throw up; call the poison centre of your country and read them the number on the tube. If the child cannot be woken or has trouble breathing, call the emergency number.
 
 *The product stays in its first bottle with its label, locked away or out of sight and reach of children, and never in a cup or a drink bottle.*
 :::

@@ -44,7 +44,7 @@ A smear and a pea of paste on two brushes. The small bar is one centimetre long.
 Milligrams of fluoride on the brush, for a smear of 0.04 g and a pea of 0.25 g and for two strengths of paste.
 :::
 
-In the same study 61 parents put paste on a brush as they did at home. On average it was about 0.27 g. The children were small, and for them a smear would have been the right amount, so it was six to seven times too much [@sudradjat2024]. Nobody had told them how small a smear is.
+In the same study 61 parents put paste on a brush as they did at home. On average it was about 0.27 g. The children were small, and for them a smear would have been the right amount, so it was six to seven times too much [@sudradjat2024]. Four in ten did not know that the pack has lines about it.
 
 ## Into the pipe {#sec:tee-into-the-pipe}
 
@@ -64,7 +64,7 @@ The new solid is called [fluorapatite]{.idx}. In the measured crystals its box i
 Three solids of calcium that matter in this chapter. The last column has the share of fluoride by mass.
 :::
 
-For a long time books told the story like this: fluoride turns the tooth into fluorapatite, fluorapatite does not dissolve, end of story. It is a good story and it is not what is seen. The teeth of sharks are made of fluorapatite. In a test under the acid of decay they lost mineral, almost as fast as human teeth [@enax2026]. The armour by itself does not save them.
+For a long time books told the story like this: fluoride turns the tooth into fluorapatite, fluorapatite does not dissolve, end of story. It is a good story and it is not what is seen. The teeth of sharks are made of fluorapatite. For a test, six children carried small pieces of shark and of human enamel in the mouth for a month, under a film of bacteria. The shark enamel lost mineral, too, more than half as much as the human enamel [@ogaard1988]. The armour helps somewhat, and it does not save the tooth.
 
 What does more, as far as we know, is fluoride in the *water* at the tooth. It is there when the pH comes back up, and it makes the crystals grow again faster [@enax2026]. The new mineral on them has some fluoride in it. So fluoride is less a coat of armour and more a helper in the repair. From this follow three things:
 
@@ -80,7 +80,7 @@ If fluoride in the water at the tooth does the work, it should stay there for a 
 Fluoride in the saliva of 14 adults before brushing and after it, when nobody rinsed. Means over a quarter of an hour each [@opydo2022]. After two hours it is nearly as before.
 :::
 
-In the first quarter of an hour there was over 50 times as much as before, 7.3 mg/L against 0.13 mg/L. One hour later it was less than a tenth of that, and after two hours it was nearly gone. A mouthful of water after brushing takes away most of it at once. That is why the health service of England writes: spit out what is left, and do not rinse straight after [@nhsteeth2025].
+In the first quarter of an hour there was over 50 times as much as before, 7.3 mg/L against 0.13 mg/L. One hour later it was less than a tenth of that, and after two hours it was nearly gone. A mouthful of water after brushing washes much of it away. That is why the health service of England writes: spit out what is left, and do not rinse straight after [@nhsteeth2025].
 
 ## What trials saw {#sec:tee-trials}
 

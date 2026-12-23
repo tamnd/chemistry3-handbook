@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:what-fluoride-does
 1. $0.22\ \%$ are 2200 ppm of sodium fluoride, and $2200 \times 0.4525 = 995$, so about 1000 ppm of fluoride.
-2. It lost mineral almost as fast as human teeth. So the idea that fluorapatite does not dissolve in acid is wrong. Fluoride must help in another way.
+2. It lost mineral, too, more than half as much as human enamel. So the idea that fluorapatite does not dissolve in acid is wrong. Fluoride must help in another way.
 3. The fluoride in the water at the tooth helps the mineral back. Water takes it away before it has done its work.
 :::
 
@@ -59,11 +59,11 @@ $97.5/0.25 = 390$ brushings. With two a day this is a little more than half a ye
 :::
 
 ::: answer exr:tee-read-the-curve
-(a) Minute 7. (b) About 6.0. (c) By a factor of 10. (d) Only three points were measured.
+(a) Minute 7. (b) About 6.0. (c) By a factor of 10. (d) Only three points come from the study.
 :::
 
 ::: solution exr:tee-read-the-curve
-(a) The lowest point is at 7 minutes, with pH 5.1. (b) The line passes pH 6.0 a little after minute 18. (c) $6.1 - 5.1 = 1$ step, and a step is a factor of ten. (d) The points at 0, 7 and 12 minutes are measured means. The line between them is a drawing that goes through them and keeps the pH below the start after 30 minutes, as the study says. Another line could go through the same points. So the times that you read from it are rough.
+(a) The lowest point is at 7 minutes, with pH 5.1. (b) The line passes pH 6.0 a little after minute 18. (c) $6.1 - 5.1 = 1$ step, and a step is a factor of ten. (d) The study gives in words the pH at the start and after 7 minutes, and that the pH crosses 5.5 at minute 12. The line between these points is our drawing. It keeps the pH below the start after 30 minutes, as the study says. Another line could go through the same points. So the times that you read from it are rough.
 :::
 
 ::: answer exr:tee-acid-on-the-box
@@ -169,7 +169,7 @@ stays constant. The mineral gives five calcium for three phosphate, so $[\ce{H2P
 
 One step of pH is ten times the hydrogen ions, and $10^{7/8} = 7.5$. The table has 7.4 on the right side of the graph, but 9.7 in the middle and 12.1 on the left.
 
-What is left out: the ions shield each other, so that in a water with many ions more of them stay dissolved. The team also used phosphoric acid, so there was somewhat more phosphate than three for five calcium. And near pH 6 and above, part of the phosphate is $\ce{HPO4^2-}$, which takes one hydrogen ion less.
+What is left out: the ions shield each other, so that in a water with many ions more of them stay dissolved. The team also used phosphoric acid, so there was about three times as much phosphate as the mineral itself gives. This moves all the numbers of the table, but it hardly changes the 7/8, because the ratio of phosphate to calcium is nearly the same in all rows. And near pH 6 and above, part of the phosphate is $\ce{HPO4^2-}$, which takes one hydrogen ion less.
 :::
 
 ::: hint exr:tee-litres-for-a-milligram

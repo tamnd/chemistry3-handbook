@@ -5,11 +5,11 @@ from _e1_03 import STRUT
 
 from chb.figlib import FULL, figure
 
-ROWS = (("Sugar can lead to decay.", 76.6), ("Bacteria are the main cause of decay.", 41.5), ("Plaque can lead to decay.", 5.3), ("Paste with fluoride helps against decay.", 3.7))
+ROWS = (("Sugar can lead to decay.", 76.6), ("Bacteria are the main cause of decay.", 41.5), ("Plaque is made of bacteria on the tooth.", 5.3), ("Paste with fluoride helps against decay.", 3.7))
 
 
 @figure("e1-03-survey", size=(FULL, 2.15), kind="graph",
-        alt="Four bars. Sugar can lead to decay: 76.6 percent agreed. Bacteria are the main cause: 41.5 percent. Plaque can lead to decay: 5.3 percent. Paste with fluoride helps: "
+        alt="Four bars. Sugar can lead to decay: 76.6 percent agreed. Bacteria are the main cause: 41.5 percent. Plaque is made of bacteria on the tooth: 5.3 percent. Paste with fluoride helps: "
             "3.7 percent.")
 def survey(c):
     page(c, FULL, 2.15)

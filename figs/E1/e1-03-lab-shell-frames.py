@@ -18,7 +18,7 @@ def shell(c, x, y, w=0.55):
 
 @figure("e1-03-lab-shell-frames", size=(FULL, 3.6), kind="apparatus",
         alt="Four pictures. The evening: three lids, on the first two pieces of shell under paste, on the second two pieces under wet paper, on the third one piece under wet paper. "
-            "The morning: all pieces are wiped and rinsed. The cups: A1, A2, B1 and B2 hold vinegar, C holds water. The look: the same bubbles are drawn on A and on B, "
+            "The morning: all pieces are wiped and rinsed. The cups: A1, A2, B1 and B2 hold vinegar, C holds water, and each cup is marked not for drinking. The look: the same bubbles are drawn on A and on B, "
             "none on C.")
 def frames(c):
     page(c, FULL, 3.6)
@@ -49,12 +49,13 @@ def frames(c):
     for k, x0 in ((2, 0.2), (3, 6.85)):
         for i, name in enumerate(("A1", "A2", "B1", "B2", "C")):
             x = x0 + 0.72 + 1.24 * i
-            cup(c, x - 0.5, 1.45, 1.0, 1.35, 0.72, tint("#0284C7" if name == "C" else "#CA8A04", 0.72))
-            shell(c, x, 1.58, 0.5)
-            c.text((x, 1.05), STRUT + name)
+            cup(c, x - 0.5, 1.8, 1.0, 1.35, 0.72, tint("#0284C7" if name == "C" else "#CA8A04", 0.72))
+            shell(c, x, 1.93, 0.5)
+            c.text((x, 1.4), STRUT + name)
             if k == 3 and name != "C":
                 for u, v in dots:
-                    c.circle((x + 0.9 * u, 1.76 + v * 0.75), 0.045, color="ink", width=0.5, fill="white")
-    c.text((2.78, 0.55), STRUT + "20 mL vinegar each", color="mutedtext")
-    c.text((5.88, 0.55), STRUT + "water", color="mutedtext")
-    c.text((10.05, 0.55), STRUT + "count on a photo", color="mutedtext")
+                    c.circle((x + 0.9 * u, 2.11 + v * 0.75), 0.045, color="ink", width=0.5, fill="white")
+    c.text((2.78, 0.95), STRUT + "20 mL vinegar each", color="mutedtext")
+    c.text((5.88, 0.95), STRUT + "water", color="mutedtext")
+    c.text((3.4, 0.48), STRUT + "on each cup: not for drinking")
+    c.text((10.05, 0.7), STRUT + "count on a photo", color="mutedtext")

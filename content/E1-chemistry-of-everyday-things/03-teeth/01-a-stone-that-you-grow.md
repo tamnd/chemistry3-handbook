@@ -54,9 +54,9 @@ Three times as heavy as water, and somewhat heavier than glass in a window. By m
 
 The mineral in a real tooth is not that pure. A few of the phosphate ions are replaced by carbonate, and there is some magnesium and some hydrogen phosphate, too [@enax2026]. The places where a wrong ion sits do not fit well, so enamel dissolves somewhat more easily than the pure crystal. When this chapter uses numbers for the pure mineral, it says so.
 
-## Forty thousand crystals in a rod {#sec:tee-rods}
+## Thousands of crystals in a rod {#sec:tee-rods}
 
-So a tooth is one large crystal? No. It is millions and millions of small ones. A crystal of enamel is about 50 nm wide and 25 nm thick, a thousand times thinner than a hair. About 40,000 of them lie side by side in a bundle, the enamel rod. A rod is 3 to 5 µm across, and in a cut through the enamel the rods look like the scales of a fish [@wang2021].
+So a tooth is one large crystal? No. It is millions and millions of small ones. A crystal of enamel is about 50 nm wide and 25 nm thick, a thousand times thinner than a hair. Some thousands of them lie side by side in a bundle, the enamel rod. A rod is 3 to 5 µm across, and a square micrometre has about 550 crystals in it, so there are about 4000 to 11,000 in one rod. In a cut through the enamel the rods look like the scales of a fish [@wang2021].
 
 ::: figure fig:tee-rods {fig=e1-03-enamel-rods width=1}
 From the tooth to the crystal in three steps, each with its own scale bar. The picture is a drawing, and the sizes come from a review of what microscopes have shown [@wang2021].

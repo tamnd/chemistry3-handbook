@@ -1,5 +1,5 @@
-# E1, chapter 3. The pH in the film on a tooth for a number of sweets and a gap between them. One sweet: 7.0 at the start, 5.1 after 7 minutes, 5.5 after 12
-# minutes (means of mankar2024); the line between is ours. The still picture is figs/E1/e1-03-cake-or-ten-sweets.py.
+# E1, chapter 3. The pH in the film on a tooth for a number of sweets and a gap between them. One sweet: 7.0 at the start, 5.1 after 7 minutes, 5.5 crossed at
+# minute 12 (mankar2024, in words); the line between is ours. The still picture is figs/E1/e1-03-cake-or-ten-sweets.py.
 inputs:
   - key: n
     label: {en: "Number of sweets", vi: "Số viên kẹo"}

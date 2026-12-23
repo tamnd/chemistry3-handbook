@@ -72,7 +72,7 @@ In the *Predict* box the pH fell from 5.4 to 4.4. The table has two rows close t
 
 **The step.** It is $5.411 - 4.365 = 1.046$, slightly more than one. For one full step the factor is $10.75^{1/1.046} = 9.7$.
 
-So "ten times as much" was the right guess in the *Predict* box.
+So "ten times as much" was the right guess in the *Predict* box. The acid of this team brought phosphate with it. With another acid the water would hold about one and a half times as much calcium, and the factor for a step stays nearly the same.
 
 **What it means for a tooth.** In a litre of water with pH 5.41 the amount of mineral that dissolves is $0.718/5 = 0.1436$ mmol, because there are five calcium ions in a unit. With 502.3 g/mol these are 72 mg. At pH 4.365 it is $7.72/5 \times 502.3 = 776$ mg. For the 270 mg on a canine, a third of a litre would be enough, if the acid had weeks and nothing ran back.
 :::
@@ -84,7 +84,7 @@ The end of the example has an *if* in it, and that is where the tooth is saved. 
 In many texts about teeth stands: "Below pH 5.5 a tooth dissolves." This is a useful number and a wrong picture. It sounds as if a switch sat at 5.5. But @eq:tee-dissolve has calcium and phosphate on one side. A water that is already rich in them can stand more acid before the mineral begins to go.
 
 ::: example ex:tee-no-single-number (Three people, three numbers)
-At which pH does the mineral neither gain nor lose? We ask it for three kinds of saliva. In each one we take four times as much phosphate as calcium. The solubility is that of the table of 1977.
+At which pH does the mineral neither gain nor lose? We ask it for three kinds of saliva. In each one we take four times as much phosphate as calcium. The solubility is that of the table of 1977, for the pure mineral.
 
 | calcium in the saliva | the balance lies at |
 | ------------------------ | ------------------------ |
@@ -92,7 +92,7 @@ At which pH does the mineral neither gain nor lose? We ask it for three kinds of
 | 1 mmol/L | pH 5.3 |
 | 2 mmol/L | pH 5.0 |
 
-The first person loses mineral at pH 5.5, and the other two still gain some. The difference between the first and the last is 0.7 steps of pH. We computed the numbers, and the notes at the end of the chapter tell how.
+The first person loses mineral at pH 5.5, and the other two still gain some. For a real tooth all three numbers lie somewhat higher. The difference between the first and the last is 0.7 steps of pH. We computed the numbers, and the notes at the end of the chapter tell how.
 :::
 
 ::: figure fig:tee-wall {fig=e1-03-no-single-wall width=1 interactive=slide-the-mineral}
@@ -111,7 +111,7 @@ A white spot in a cut. The outermost layer, about 70 µm, is still closed. Under
 
 It is odd that the damage is *under* the skin. Why the outermost layer lasts so long is not fully known. Proteins that hold to the surface may protect it [@enax2026], and the ions that dissolve below have to pass through it on their way out, so some of them can settle there.
 
-And here is the good news: a white spot can go back. As long as the crystals are there, ions can settle on them, and with less acid, more time and some fluoride the spot can get harder again [@enax2026]. When the surface breaks in, this is over. A hole is a place with no crystals, and ions cannot build a new tooth into the air. Then a dentist has to fill it.
+And here is the good news: a white spot can go back. As long as the crystals are there, ions can settle on them, and with less acid, more time and some fluoride the spot can get harder again [@enax2026]. When the surface breaks in, this is over. A hole is a place with no crystals, and ions cannot build a new tooth into the air. Then a dentist has to fill it. Nobody can tell from this page what a white spot in a mouth is. Only a dentist can say that, so the dentist is the one to show it to.
 
 ::: figure fig:tee-hole {fig=e1-03-hole-story width=1}
 From sound enamel to a hole in the dentine, in four pictures. Between the second and the third lies the border: before it the mineral can come back, after it a dentist is needed.
@@ -131,7 +131,7 @@ The same tooth with two different enemies. (a) Acid from bacteria works under th
 The pH of ten drinks. Data: [@zimmer2015] for the full points and [@sato2021] for the open ones. The grey band is where many teeth begin to lose mineral. A lower pH does not always mean a greater loss, as the text says.
 :::
 
-Do not read @fig:tee-drinks as a table of danger. Pieces of cattle enamel lay in some of these drinks for seven days. In a cola with pH 2.47 they lost 7.5 mg. In orange juice with pH 3.87 they lost 24.3 mg, three times as much, although the juice is less acid [@zimmer2015]. What else counts? The juice has more acid in store. When its hydrogen ions are used up, its citric acid gives new ones. Citrate also holds calcium. And no one keeps a drink in the mouth for a week. In another test, the pH on the enamel was back near 7 some six to eight minutes after a mouthful of cola [@sato2021].
+Do not read @fig:tee-drinks as a table of danger. Pieces of cattle enamel lay in some of these drinks for seven days. In a cola with pH 2.47 they lost 7.5 mg. In orange juice with pH 3.87 they lost 24.3 mg, three times as much, although the juice is less acid [@zimmer2015]. What else counts? The juice has more acid in store. When its hydrogen ions are used up, its citric acid gives new ones. Citrate also holds calcium. And no one keeps a drink in the mouth for a week. In another test, with five people, the pH on a tooth was back near 7 some six to eight minutes after a mouthful of cola [@sato2021].
 
 ::: check chk:the-mineral-goes-both-ways
 1. Two hydrogen ions sit on a phosphate ion. Why can it not go back into the crystal?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.69pt" height="172.87pt" viewBox="0 0 357.69 172.87">
 <!-- figure e1-03-the-curve-after-sugar from figs/E1/e1-03-the-curve-after-sugar.py, function curve; fig:tee-curve -->
-<metadata id="m3-figure">{"name": "e1-03-the-curve-after-sugar", "source": "figs/E1/e1-03-the-curve-after-sugar.py", "function": "curve", "labels": ["fig:tee-curve"], "sha256": "eb8eadcf206431c36c8dc2eabf7772f811ee872f5209c390573633e9493cebb7", "kind": "graph", "alt": "A curve of pH against minutes. It falls from 7.0 to 5.1 within 7 minutes, is back at 5.5 after 12 minutes, and rises slowly to 6.5 at half an hour and 6.8 at one hour. The part below 5.5 is grey."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-the-curve-after-sugar", "source": "figs/E1/e1-03-the-curve-after-sugar.py", "function": "curve", "labels": ["fig:tee-curve"], "sha256": "aec5b15fa5862bc8e986bba5ccf99655cdc53d6bc0f6384d6a0c8736e788c0e3", "kind": "graph", "alt": "A curve of pH against minutes. It falls from 7.0 to 5.1 within 7 minutes, is back at 5.5 after 12 minutes, and rises slowly to 6.5 at half an hour and 6.8 at one hour. The part below 5.5 is grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

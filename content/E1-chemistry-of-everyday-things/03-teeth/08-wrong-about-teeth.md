@@ -2,7 +2,7 @@
 title: Wrong about teeth
 ---
 
-Everybody has teeth, and everybody has heard something about them. In western China a team asked 564 pupils from villages, 12 to 15 years old, what they knew [@gao2014]. @fig:tee-survey has four of their answers. The pupils knew the first actor of @sec:tee-actors well, and the others less and less.
+Everybody has teeth, and everybody has heard something about them. In western China a team asked 564 pupils from villages, 12 to 15 years old, what they knew [@gao2014]. @fig:tee-survey has four of their answers. The pupils knew the sugar well, the bacteria less, and the film and the fluoride hardly at all.
 
 ::: figure fig:tee-survey {fig=e1-03-survey width=1}
 Answers of 564 pupils of 12 to 15 years in villages in Shaanxi, China [@gao2014]. The coloured part agreed with the sentence. Most of the others said that they had no idea. It is one region and one age, and your class may answer in another way.
@@ -19,7 +19,7 @@ Only the second one. Sugar is no acid. Of the pupils, 77 percent knew that sugar
 ::: misconception mis:tee-wall (5.5 is not a switch)
 The water on a tooth has pH 5.6. Is the tooth safe?
 
-You cannot know from this number. If the water has little calcium, the mineral already goes. If it has plenty, the mineral still comes at 5.2. "5.5" is a middle value for many mouths [@dawes2003]. The number stands in many texts about teeth, and we found no study of how many readers take it as a wall. @sec:tee-no-wall has the numbers.
+You cannot know from this number. If the water has little calcium, the mineral already goes. If it has plenty, the mineral still comes at 5.2. A review puts the border between 5 and 5.5, depending on the person [@enax2026]. The number stands in many texts about teeth, and we found no study of how many readers take it as a wall. @sec:tee-no-wall has the numbers.
 :::
 
 ::: misconception mis:tee-poison (Poison is not a yes or a no)

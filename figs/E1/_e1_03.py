@@ -1,7 +1,7 @@
 """Shared by the figures of E1 Chapter 3, Teeth: the outline of a tooth, the ions of its mineral, the cell of apatite from
 measured crystals, and the drawn curve of the pH after sugar.
 
-The curve goes through three measured means (mankar2024): 7.0 at the start, 5.1 after 7 minutes, 5.5 again after 12. The form
+The curve goes through three points that a study gives in words (mankar2024): 7.0 at the start, 5.1 after 7 minutes, 5.5 crossed at minute 12. The form
 between them is ours: a half parabola down, and then a slow way back.
 """
 

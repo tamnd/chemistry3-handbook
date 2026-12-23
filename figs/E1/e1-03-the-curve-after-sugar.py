@@ -1,4 +1,4 @@
-"""E1, Chapter 3, fig:tee-curve. The pH in the film after one minute with sugar water: three measured means and our line."""
+"""E1, Chapter 3, fig:tee-curve. The pH in the film after one minute with sugar water: three points of a study and our line."""
 
 from _e1 import tint
 from _e1_03 import ACID, STRUT, film_ph

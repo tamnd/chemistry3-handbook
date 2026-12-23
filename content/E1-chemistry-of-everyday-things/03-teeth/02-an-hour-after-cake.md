@@ -40,10 +40,10 @@ The loss of mineral from a tooth or a bone, ion by ion, into the water around it
 
 ## Reading the curve {#sec:tee-curve}
 
-How far does the pH fall, and for how long? Dentists call the answer the Stephan curve, after the author of a paper of 1940 [@bowen2013]. @fig:tee-curve shows newer points. Sixteen adults rinsed their mouths for one minute with 15 mL of a sugar solution, 10 % sugar. Every few minutes a little of the film was taken from the teeth and its pH was measured [@mankar2024].
+How far does the pH fall, and for how long? Dentists call the answer the Stephan curve, after an author of the 1940s [@enax2026]. @fig:tee-curve shows newer points. Sixteen adults rinsed their mouths for one minute with 15 mL of a sugar solution, 10 % sugar. Every few minutes a little of the film was taken from the teeth and its pH was measured [@mankar2024].
 
 ::: figure fig:tee-curve {fig=e1-03-the-curve-after-sugar width=1}
-The pH of the film on the teeth after one minute with sugar water. The three points are measured means of 16 adults [@mankar2024], and the line between them is drawn by us. In the grey band, below 5.5, a tooth usually loses mineral. It is a band and no wall, and @sec:the-mineral-goes-both-ways says why.
+The pH of the film on the teeth after one minute with sugar water. The three points are what a study of 16 adults gives in words: 7.0 at the start, 5.1 after 7 minutes, and 5.5 crossed at minute 12 [@mankar2024]. The line between them is ours. In the grey band, below 5.5, a tooth usually loses mineral. It is a band and no wall, and @sec:the-mineral-goes-both-ways says why.
 :::
 
 Read it in three steps.
@@ -52,9 +52,9 @@ Read it in three steps.
 
 **The turn.** By then the sugar is used up or washed away. The bacteria go on, but slower than the saliva takes the acid away.
 
-**The way back.** After 12 minutes the mean was over 5.5 again. After 30 minutes it had still not reached the value of the start.
+**The way back.** At minute 12 the mean crossed 5.5 again. After 30 minutes it had still not reached the value of the start.
 
-In our line the film is below 5.5 from about minute 4 to minute 12. This is about eight minutes. Mind what it is: a rinse with water that has sugar in it, over after a minute. Cake sticks. A computer model with sugar in the mouth for two minutes has the pH below 5.5 for about forty minutes [@enax2026]. The shape is the same, the times are not.
+In our line the film is below 5.5 from about minute 4 to minute 12. This is about eight minutes. Another line through the same points gives six to nine. Mind what it is: a rinse with water that has sugar in it, over after a minute. Cake sticks. A computer model with sugar in the mouth for two minutes has the pH below 5.5 for about forty minutes [@enax2026]. The shape is the same, the times are not.
 
 ## One cake or ten sweets {#sec:tee-ten-sweets}
 
@@ -63,11 +63,11 @@ Now a question for a birthday. Anna eats ten sweets at once. Ben eats the same t
 The amount of sugar is the same. So it looks like a tie. But bacteria do not need ten sweets to make the pH fall. One is enough. Ten at once give one fall. Ten in a row give ten.
 
 ::: example ex:tee-ten-sweets (Minutes below the line)
-We take the curve of the sugar rinse for each sweet, with 8.2 minutes below 5.5. That is a model. Real sweets last longer, and that makes all the times longer.
+We take the curve of the sugar rinse for each sweet, with 8.2 minutes below 5.5. That is a model. The time of one fall may be six to nine minutes, and we keep the tenth only so that you can check the sums. Real sweets last longer, and that makes all the times longer.
 
 **Anna.** One fall: 8.2 minutes.
 
-**Ben.** Fifteen minutes are longer than 8.2 minutes, so each fall is over before the next one begins. Ten falls: $10 \times 8.2 = 82$ minutes.
+**Ben.** Fifteen minutes are longer than 8.2 minutes, so the pH is back over 5.5 before the next fall begins. It is not back at 7 yet, so the next fall starts lower. Our model leaves that out. Ten falls: $10 \times 8.2 = 82$ minutes.
 
 **One each minute.** What about ten sweets with one minute between them? The falls run into each other. The first begins, and the tenth begins nine minutes later: $9 \times 1 + 8.2 \approx 17$ minutes.
 
@@ -98,7 +98,7 @@ And it brings calcium and phosphate, the ions of the mineral itself. The first t
 Three jobs of saliva: it washes, it takes up acid, and it brings the ions that the mineral is made of.
 :::
 
-People whose mouth stays dry, for example because of a medicine, get more holes [@enax2026]. They eat no more sugar than others. What they lack is the way back.
+People whose mouth stays dry, for example because of a medicine, get more holes [@enax2026]. They need not eat more sugar than others. What they lack is the way back. This is no reason to stop a medicine. The one to ask is the doctor or the dentist.
 
 ::: check chk:an-hour-after-cake
 1. Which of the four actors in @fig:tee-four-actors takes the mineral?
