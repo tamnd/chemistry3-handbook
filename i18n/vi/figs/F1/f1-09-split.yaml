@@ -1,0 +1,7 @@
+"(100, 0)": "(100; 0)"
+"(80, 20)": "(80; 20)"
+"(50.1, 49.9)": "(50,1; 49,9)"
+"(a)~at the start": "(a)~lúc đầu"
+"(b)~after 15 min": "(b)~sau 15 phút"
+"(c)~after 1 h": "(c)~sau 1 giờ"
+"Three graphs with alpha to the right and beta up. In each a green arrow goes from zero to 35.5, 64.5. From its tip a violet arrow goes down to the right, to 100, 0 at the start, to 80, 20 after 15 minutes and to 50, 50 after an hour. The green arrow is always the same and the violet one shrinks.": "Ba đồ thị với alpha sang phải và beta lên trên. Trong mỗi đồ thị, một mũi tên màu lục đi từ không đến 35,5; 64,5. Từ ngọn của nó, một mũi tên màu tím đi xuống phía phải, đến 100; 0 lúc đầu, đến 80; 20 sau 15 phút và đến 50; 50 sau một giờ. Mũi tên màu lục lúc nào cũng như nhau, còn mũi tên màu tím ngắn dần."

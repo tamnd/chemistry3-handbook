@@ -84,7 +84,7 @@ Các phân tử là ethyl acetate, benzaldehyde, thymol, eugenol, geraniol và e
 ::: solution exr:smi-formula
 - *a.* Mỗi oxygen có một liên kết và nhận một hydrogen: hydrogen peroxide (nước oxi già).
 - *b.* Carbon có bốn liên kết và mỗi oxygen có hai. Không thiếu gì cả.
-- *c.* Hai carbon ở ngoài có hai liên kết và nhận hai hydrogen mỗi carbon. Hai carbon ở trong có ba liên kết và nhận một mỗi carbon: buta-1,3-diene.
+- *c.* Hai carbon ở ngoài có hai liên kết và mỗi carbon nhận hai hydrogen. Hai carbon ở trong có ba liên kết và mỗi carbon nhận một hydrogen: buta-1,3-diene.
 - *d.* Lưu huỳnh có hai liên kết nên không nhận gì, và mỗi carbon nhận ba.
 - *e.* Một nitơ không có láng giềng thì nhận ba hydrogen: ammonia.
 - *f.* Hai oxygen mang điện tích nằm trong ngoặc vuông, nên không có gì được thêm vào. Đây là muối có trong đá phấn.
@@ -172,7 +172,7 @@ Năm phân tử có chung một công thức, và số của các dòng.
 
 *Các liên kết.* Bắt đầu từ nguyên tử 1. Nó nối với 3. Từ 3 có hai lối đi tiếp, đến 2 và đến 4. Lối thứ nhất là một lối rẽ: `c1-3(2)4`.
 
-*Các hydrogen.* Nguyên tử 3 mang một, và oxygen, nguyên tử 4, cũng mang một: `3-4H`. Nguyên tử 1 và 2 mang ba mỗi nguyên tử: `1-2H3`. Ghép lại là `h3-4H,1-2H3`.
+*Các hydrogen.* Nguyên tử 3 mang một, và oxygen, nguyên tử 4, cũng mang một: `3-4H`. Nguyên tử 1 và nguyên tử 2, mỗi nguyên tử mang ba: `1-2H3`. Ghép lại là `h3-4H,1-2H3`.
 
 Tổng là $1 + 1 + 3 + 3 = 8$, đúng như trong công thức. Không có liên kết đôi và không có tay, nên không có lớp nào khác.
 :::

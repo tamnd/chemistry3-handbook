@@ -1,0 +1,12 @@
+# The ion of butan-2-ol with its single electron at the oxygen atom. The bond beside the carbon atom with oxygen breaks evenly.
+id: butan-2-ol-ion-loses-ethyl
+name: the ion of butan-2-ol loses an ethyl radical
+states:
+  - smiles: "[CH3:1][CH:2]([OH+:5])[CH2:3][CH3:4]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [1, 0], 4: [2, 0], 5: [0, 1]}
+    arrows:
+      - {from: 5, to: 2-5, electrons: 1}
+      - {from: 2-3, to: 2-5, electrons: 1}
+      - {from: 2-3, to: 3, electrons: 1}
+  - smiles: "[CH3:1][CH:2]=[OH+:5].[CH2:3][CH3:4]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [1.7, 0], 4: [2.7, 0], 5: [0, 1]}
