@@ -10,7 +10,7 @@ So "much" and "little" are the wrong words. @sec:pot-same-price-in-u gave us a c
 
 ## Two rooms with a door {#sec:pot-downhill}
 
-::: derivation der:pot-downhill (Matter goes to the lower chemical potential)
+::: derivation der:pot-downhill (Matter goes to the lower chemical potential) {lean="none: physics, the second law applied to a step between two parts"}
 The system has two parts, left and right, at the same temperature $T$ and the same pressure $p$. The parts may be two solutions, or a liquid and the air, or a crystal and a melt. A door joins them. It lets the substance B pass and nothing else. The border runs around both parts together, and no matter crosses it. No work comes from outside, except that the air pushes on the walls.
 
 A small amount $\mathrm{d}n$ of B goes from left to right. The left part loses it and the right part gains it:
@@ -22,7 +22,7 @@ $$ (\mu_\mathrm{right} - \mu_\mathrm{left})\,\mathrm{d}n < 0. $$
 If B goes to the right, $\mathrm{d}n$ is positive, and then $\mu_\mathrm{right}$ must be smaller than $\mu_\mathrm{left}$. If B goes to the left, $\mathrm{d}n$ is negative, and $\mu_\mathrm{left}$ must be the smaller one. When the two are equal, no step in either direction lowers $G$. The two parts are in balance.
 :::
 
-::: law law:pot-downhill (Which way matter goes) {lean="none: a law of nature; the derivation starts from the second law"}
+::: law law:pot-downhill (Which way matter goes) {lean="none: a law of nature; the derivation starts from the second law" evidence=lab:pot-two-cups-one-box}
 At constant temperature and pressure and without work from outside, a substance goes from the place where its chemical potential is higher to the place where it is lower. It does so until the chemical potential is the same in all places that it can reach.
 :::
 
@@ -32,11 +32,13 @@ Look once more at what the law does *not* say. It says nothing about time. A dia
 
 The words "by itself" mean "without work from outside". A pump can push a substance up the slope, and @sec:pot-ions has a pump that does it in your body all day.
 
+@fig:pot-downhill-to-equal shows a case that every fish lives on.
+
 ::: figure fig:pot-downhill-to-equal {fig=p3-07-downhill-to-equal width=1 interactive=downhill-to-equal}
 Oxygen in a litre of air above a litre of water without oxygen, at 25 °C, computed from the Gibbs energies of the tables [@wagman1968]. On the left the concentrations. On the right the chemical potentials, with an arrow that shows the direction. At the end the levels on the right are equal, and the air still has 30 times as much oxygen in each litre.
 :::
 
-@fig:pot-downhill-to-equal shows a case that every fish lives on. Air has 8.5 mmol of oxygen in a litre. Water that has stood in this air holds 0.28 mmol in a litre, and then it takes no more. By the rule of the school, the oxygen should go on until both have the same. It stops far earlier. A mole of oxygen has a higher price in water than in air, at the same concentration. So the water must have less of it before the two prices agree.
+Air has 8.5 mmol of oxygen in a litre. Water that has stood in this air holds 0.28 mmol in a litre, and then it takes no more. By the rule of the school, the oxygen should go on until both have the same. It stops far earlier. A mole of oxygen has a higher price in water than in air, at the same concentration. So the water must have less of it before the two prices agree.
 
 ## Four times the wrong way {#sec:pot-four-times}
 

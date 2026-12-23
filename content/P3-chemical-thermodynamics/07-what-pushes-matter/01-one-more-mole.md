@@ -58,9 +58,9 @@ In front stands a quantity that does not depend on the size of the system: $T$, 
 
 ## The sum with no correction {#sec:pot-plain-sum}
 
-How large is the whole Gibbs energy of a mixture, if you know the two prices? You might fear a difficult integral, because the prices move while you mix. There is a way around it, and it needs no calculus beyond a constant slope.
+How large is the whole Gibbs energy of a mixture, if you know the two prices? You might fear a difficult integral, because the prices move while you mix. There is a way around it, and it needs no calculus beyond a constant slope. @fig:pot-add-in-one-ratio has the idea.
 
-::: derivation der:pot-plain-sum (The Gibbs energy is a plain sum)
+::: derivation der:pot-plain-sum (The Gibbs energy is a plain sum) {lean="none: a small change with a constant slope, added up"}
 Build the mixture in one ratio. Start with an empty glass at the temperature $T$ and the pressure $p$. Add drops, and let each drop have the composition of the finished mixture, with the mole fractions $x_\mathrm{A}$ and $x_\mathrm{B}$. If the total amount grows by $\mathrm{d}n$, then $\mathrm{d}n_\mathrm{A} = x_\mathrm{A}\,\mathrm{d}n$ and $\mathrm{d}n_\mathrm{B} = x_\mathrm{B}\,\mathrm{d}n$.
 
 What are the prices along this way? $\mu_\mathrm{B}$ does not depend on how much mixture there is. To see this, take two equal glasses and pour them together. $G$ is twice as large, and so are all amounts. A slope is a change of $G$ divided by a change of $n$, and the factor 2 cancels. So $\mu_\mathrm{B}$ depends on the temperature, the pressure and the ratio of the substances, and on nothing else. All three are constant while we build. By @eq:pot-dg, with $\mathrm{d}T = 0$ and $\mathrm{d}p = 0$,
