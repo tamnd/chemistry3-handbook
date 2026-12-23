@@ -27,7 +27,9 @@
   term:
     en: evaporation
     vi: sự bay hơi
-  home: S2/01-the-lost-puddle
+  forms:
+    en: [evaporates]
+  home: S2/01-the-lost-puddle/02-into-the-air
   prerequisites: []
 - id: melting
   term:
