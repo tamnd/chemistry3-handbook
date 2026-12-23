@@ -63,7 +63,7 @@ Bạn làm cùng một người lớn. Một người nhỏ giọt, người kia
 - Giấy để lau.
 
 ::: figure fig:sti-drops-on-a-coin {fig=p1-14-drops-on-a-coin width=1}
-(a) Đồng xu nằm trong một cái nắp, để không có gì chảy ra bàn. Ống tiêm dựng thẳng, đầu hướng xuống, cách đồng xu một centimét. (b) Hai cái vòm trên một đồng xu rộng 24 mm, vẽ đúng tỉ lệ và nhìn từ bên cạnh. Cả hai hình cong đều do tính mà có, một cho nước với mép dựng đứng, và một cho chất lỏng biết bò lan.
+(a) Đồng xu nằm trong một cái nắp, để không có gì chảy ra bàn. Ống tiêm dựng thẳng, đầu hướng xuống, cách đồng xu một xentimét. (b) Hai cái vòm trên một đồng xu rộng 24 mm, vẽ đúng tỉ lệ và nhìn từ bên cạnh. Cả hai hình cong đều do tính mà có, một cho nước với mép dựng đứng, và một cho chất lỏng biết bò lan.
 :::
 
 **Khối lượng của một giọt.**
@@ -75,7 +75,7 @@ Bạn làm cùng một người lớn. Một người nhỏ giọt, người kia
 
 **Đồng xu.**
 
-1. Đặt đồng xu nằm phẳng trong một cái nắp khô. Cầm ống tiêm thẳng đứng, đầu hướng xuống, cách giữa đồng xu một centimét.
+1. Đặt đồng xu nằm phẳng trong một cái nắp khô. Cầm ống tiêm thẳng đứng, đầu hướng xuống, cách giữa đồng xu một xentimét.
 2. Cho rơi từng giọt một và đếm. Hãy nhìn từ bên cạnh. Dừng lại khi chất lỏng tràn qua mép lần đầu tiên. Giọt làm tràn thì không tính.
 3. Ghi số giọt. Lau khô đồng xu và cái nắp.
 4. Làm năm lần với mỗi chất lỏng, trước hết là nước, rồi đến cồn y tế, và cuối cùng là dầu. Luôn dùng đồng xu và ống tiêm của chính chất lỏng ấy.

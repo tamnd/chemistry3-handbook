@@ -101,7 +101,7 @@ Từ ngón chân của con tắc kè đến những phân tử chạm vào tư�
 
 Năm 2002, một nhóm quanh Kellar Autumn đã đo lực hút của một sợi lông [@autumn2002]. Nó vào khoảng 40 µN, bằng trọng lượng của 4 mg. Họ cũng hỏi lực hút ấy từ đâu ra. Nếu nhờ một màng nước mỏng, thì lông phải bám tốt hơn trên bề mặt mà nước làm ướt được. Nhưng lông bám trên một bề mặt đẩy nước cũng tốt như thế. Vậy còn lại lực phân tán. Một sợi lông riêng lẻ gần như chẳng giữ được gì, nhưng con vật có rất nhiều sợi.
 
-Thế thì tại sao xếp chồng hai cái cốc lên nhau, chúng không dính vào nhau? Vì chúng chỉ chạm nhau ở vài điểm. Dưới kính hiển vi, bề mặt nào cũng có đồi và thung lũng, và ở chỗ khe hở rộng vài nanomét thì lực hút gần như không còn gì. Lông của con tắc kè thì uốn mình vào các thung lũng.
+Thế thì tại sao xếp chồng hai cái cốc lên nhau, chúng không dính vào nhau? Vì chúng chỉ chạm nhau ở vài điểm. Dưới kính hiển vi, bề mặt nào cũng có đồi và thung lũng, và ở chỗ khe hở rộng vài nanômét thì lực hút gần như không còn gì. Lông của con tắc kè thì uốn mình vào các thung lũng.
 
 ::: model mod:sti-dispersion (Những đám mây cùng nghiêng) {lean="none: a model in words, tested by boiling points"}
 Hai phân tử nào cũng hút nhau, vì các đám mây electron của chúng cùng xê dịch. Năng lượng của lực hút này giảm theo luỹ thừa sáu của khoảng cách. Nó lớn hơn khi các phân tử có nhiều electron hơn, khi các electron ấy bị giữ lỏng, và khi các phân tử chạm nhau trên một bề mặt lớn hơn. Hình ảnh một đám mây nghiêng chỉ giúp ta suy nghĩ. Lực hút mạnh đến đâu thì phải đo hoặc tính.

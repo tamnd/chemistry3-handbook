@@ -13,16 +13,16 @@ Một cái cốc đã đầy đến miệng, vậy mà vẫn còn chỗ. Từng 
 Một phân tử nằm sâu dưới mặt nước có láng giềng ở mọi phía, và chúng kéo nó về mọi hướng. Một phân tử ở trên cùng chỉ có láng giềng bên cạnh và bên dưới. Phía trên nó là đám đông thưa thớt của không khí. Hãy nhìn hai phân tử được đánh dấu trong @fig:sti-skin-of-water.
 
 ::: figure fig:sti-skin-of-water {fig=p1-14-skin-of-water width=1}
-Trái: một phân tử ở trong nước và một phân tử ở bề mặt, cùng lực hút của những láng giềng gần nhất. Phải: một centimét khối làm thành khối lập phương và làm thành quả cầu. Quả cầu có bề mặt nhỏ hơn 19 phần trăm.
+Trái: một phân tử ở trong nước và một phân tử ở bề mặt, cùng lực hút của những láng giềng gần nhất. Phải: một xentimét khối làm thành khối lập phương và làm thành quả cầu. Quả cầu có bề mặt nhỏ hơn 19 phần trăm.
 :::
 
-Phân tử ở trên cùng thiếu một số láng giềng, nên nó chưa có được một phần năng lượng mà các phân tử khác đã được lợi. Muốn tạo thêm bề mặt, bạn phải đưa phân tử từ bên trong lên, và phân tử nào cũng phải bỏ lại một số láng giềng. Việc đó tốn năng lượng. Ở yên trên đó thì không tốn. Lớp màng không phải là một chất khác. Nó là năng lượng phải trả cho mỗi centimét vuông.
+Phân tử ở trên cùng thiếu một số láng giềng, nên nó chưa có được một phần năng lượng mà các phân tử khác đã được lợi. Muốn tạo thêm bề mặt, bạn phải đưa phân tử từ bên trong lên, và phân tử nào cũng phải bỏ lại một số láng giềng. Việc đó tốn năng lượng. Ở yên trên đó thì không tốn. Lớp màng không phải là một chất khác. Nó là năng lượng phải trả cho mỗi xentimét vuông.
 
 ::: definition def:sti-surface-tension (Sức căng bề mặt) {lean="none: a definition of a measured quantity"}
 **Sức căng bề mặt** của một chất lỏng là năng lượng cần để làm bề mặt của nó lớn thêm, chia cho phần diện tích tăng thêm. Nhiệt độ được giữ nguyên. Đơn vị là \qty{1}{J/m^2} = \qty{1}{N/m}.
 :::
 
-Dạng thứ hai của đơn vị nói cùng điều ấy theo cách khác. Bề mặt kéo mỗi mét mép của nó với chừng ấy newton.
+Dạng thứ hai của đơn vị nói cùng điều ấy theo cách khác. Bề mặt kéo mỗi mét mép của nó với chừng ấy niutơn.
 
 | Chất lỏng ở 25 °C | Sức căng bề mặt, mJ/m² | Cái gì giữ các phân tử |
 | --- | --- | --- |

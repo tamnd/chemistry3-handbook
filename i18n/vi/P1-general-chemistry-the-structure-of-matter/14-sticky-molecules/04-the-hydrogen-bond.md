@@ -105,7 +105,7 @@ Hãy nhìn hai phần của tổng ấy. Làm tan cần 6,01 trong số 51,06 kJ
 Bây giờ đến chuyện nổi. Bốn láng giềng là ít. Một nguyên tử trong argon rắn có mười hai. Nếu các phân tử chỉ được đứng ở nơi mà bốn hướng cho phép, thì giữa chúng phải có lỗ trống. Bạn thấy chúng ở bên phải của @fig:sti-ice-lattice, ở giữa mỗi vòng.
 
 ::: example ex:sti-ice (Nước đá bỏ phí bao nhiêu chỗ?)
-Ở 0 °C và áp suất thường, một centimét khối nước đá nặng 0,9167 g [@iapws2009, Table 6], còn một centimét khối nước nặng 0,9998 g [@webbook2026, water]. Một mol, 18,015 g, chiếm
+Ở 0 °C và áp suất thường, một xentimét khối nước đá nặng 0,9167 g [@iapws2009, Table 6], còn một xentimét khối nước nặng 0,9998 g [@webbook2026, water]. Một mol, 18,015 g, chiếm
 $$ \text{nước đá: } \frac{\qty{18.015}{g}}{\qty{0.9167}{g/cm^3}} = \qty{19.65}{cm^3}, \qquad \text{nước: } \frac{\qty{18.015}{g}}{\qty{0.9998}{g/cm^3}} = \qty{18.02}{cm^3}. $$
 Nước khi đông lại cần thêm 9 phần trăm chỗ, như @fig:sti-ice-floats cho thấy. Vì thế một chai đầy nước có thể nứt vỡ trong ngăn đá. Còn nước đá đang nổi thì có $0{,}9167/0{,}9998 = 0{,}917$ thể tích nằm dưới nước. Một phần mười hai nhô lên.
 
