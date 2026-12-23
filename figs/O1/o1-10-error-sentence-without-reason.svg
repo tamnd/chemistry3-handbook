@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o1-10-error-sentence-without-reason from figs/O1/o1-10-error-sentence-without-reason.py, function error; fig:alk-error-sentence -->
-<metadata id="m3-figure">{"name": "o1-10-error-sentence-without-reason", "source": "figs/O1/o1-10-error-sentence-without-reason.py", "function": "error", "labels": ["fig:alk-error-sentence"], "sha256": "6955ff9adf1bc59b5a7f108504ec4fea9af612f4390d03f4fd126065f41a557d", "kind": "drawing", "alt": "Left: 1-phenylprop-1-ene, with the words: one hydrogen atom on each carbon atom. Right, above: the cation with the plus sign beside the ring of benzene, better. Right, below: the cation with the plus sign one place further away."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-error-sentence-without-reason", "source": "figs/O1/o1-10-error-sentence-without-reason.py", "function": "error", "labels": ["fig:alk-error-sentence"], "sha256": "a7eb80e6f592313ae1438d57074cd6665df6dff7b48f7c0ec6b28a9ed49fbcbe", "kind": "drawing", "alt": "Left: 1-phenylprop-1-ene, with the words: one hydrogen atom on each carbon atom. Right, above: the cation with the plus sign beside the ring of benzene, better. Right, below: the cation with the plus sign one place further away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -83,7 +83,7 @@ Compare it with the way to the Moon: $10^7/385{,}000 = 26$.
 
 A solution has \qty{3}{mol/L} of salt. Where does it go on the second ruler? Somewhere between 1 and 10. You might put 5 in the middle of this step, because 5 is half of 10. Test it. The middle is the place that you reach with *half* a step. Two half steps make a full step, so two equal factors must give 10. Is it 5? No, $5 \times 5 = 25$. Is it 3? Nearly, $3 \times 3 = 9$. Try 3.2, and you get 10.24. The number is 3.16, the square root of 10:
 
-$$ 3.16 \times 3.16 = 9.99, \qquad\text{so}\qquad 10^{0.5} = \sqrt{10} = 3.16. $$
+$$ \qty{3.16}{} \times \qty{3.16}{} = \qty{9.99}{}, \qquad\text{so}\qquad 10^{\qty{0.5}{}} = \sqrt{10} = \qty{3.16}{}. $$
 
 An exponent does not have to be a whole number. It says how far you go, and you can go half a step.
 

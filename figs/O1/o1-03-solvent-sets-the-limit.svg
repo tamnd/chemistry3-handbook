@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure o1-03-solvent-sets-the-limit from figs/O1/o1-03-solvent-sets-the-limit.py, function limits; fig:whe-solvent -->
-<metadata id="m3-figure">{"name": "o1-03-solvent-sets-the-limit", "source": "figs/O1/o1-03-solvent-sets-the-limit.py", "function": "limits", "labels": ["fig:whe-solvent"], "sha256": "e9444214df3478a36937269a169f08d12af45bb83b0e7a2cbd586b12cc3e4af0", "kind": "drawing", "alt": "A pKa scale from -10 to 38. The part between 0 and 14 is a tank of water. On its left stands HCl at -7 with an arrow to H3O+ at 0. On its right stand the base ethoxide at 15.9 and the amide ion at 35, with arrows to OH- at 14. In the tank stand ethanoic acid at 4.76 and ammonia at 9.25."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-solvent-sets-the-limit", "source": "figs/O1/o1-03-solvent-sets-the-limit.py", "function": "limits", "labels": ["fig:whe-solvent"], "sha256": "9d6dbf826ac1893bdbe5c60a34ed717c510d060f49ec43b20092a81f3482b950", "kind": "drawing", "alt": "A pKa scale from -10 to 38. The part between 0 and 14 is a tank of water. On its left stands HCl at -7 with an arrow to H3O+ at 0. On its right stand the base ethoxide at 15.9 and the amide ion at 35, with arrows to OH- at 14. In the tank stand ethanoic acid at 4.76 and ammonia at 9.25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

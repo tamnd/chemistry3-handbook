@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e1-11-quantum-dot-sizes from figs/E1/e1-11-quantum-dot-sizes.py, function dots; fig:led-quantum-dot-sizes -->
-<metadata id="m3-figure">{"name": "e1-11-quantum-dot-sizes", "source": "figs/E1/e1-11-quantum-dot-sizes.py", "function": "dots", "labels": ["fig:led-quantum-dot-sizes"], "sha256": "b21da24cf945f8b6672465e4887c70f6e93688081f2334a1f9ef7d6f38189721", "kind": "energy-profile", "alt": "Three dots of the same substance, small, middle and large. Beside each stands its step: high for the small dot, lower for the middle one, lowest for the large one. They give blue, green and red light."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-quantum-dot-sizes", "source": "figs/E1/e1-11-quantum-dot-sizes.py", "function": "dots", "labels": ["fig:led-quantum-dot-sizes"], "sha256": "71da85bed84622e723f9f5cb897924bd4573502896d42479ca6a7821340e39a9", "kind": "energy-profile", "alt": "Three dots of the same substance, small, middle and large. Beside each stands its step: high for the small dot, lower for the middle one, lowest for the large one. They give blue, green and red light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
