@@ -25,7 +25,7 @@ Hydrogen at 100 atmospheres in a hot tube is work for a laboratory that is built
 After this chapter you can:
 
 - compute $K$ at any temperature from a table for 25 °C and the heat capacities, and say what a constant $\Delta H$ costs;
-- say what pressure changes in a mixture and what it leaves alone;
+- say what pressure changes in a mixture and what it leaves as it is;
 - foresee what an inert gas does at constant volume and at constant pressure, without a rule of thumb;
 - compute the ammonia in a mixture for ideal and for real gases;
 - say how sure such an answer is, and use a measured mixture to test a heat.

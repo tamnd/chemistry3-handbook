@@ -55,7 +55,7 @@ Do your own work first.
 
 **At balance** the order is B, A, D, G, H, J, F, C, I, E. The works in the cold win. B is 50 degrees hotter than A, and it needs three times the pressure to beat it by a little.
 
-**With the old catalyst** it is J, H, G, I, F, D, E, C, B, A. The two best are now the two worst. They hold a beautiful balance that nobody reaches. J wins with brute force, 550 °C and 300 atmospheres.
+**With the old catalyst** it is J, H, G, I, F, D, E, C, B, A. The two best are now the two worst. They hold a rich balance that nobody reaches. J wins with brute force, 550 °C and 300 atmospheres.
 
 **With the new catalyst** D and G share the first place, and D is 50 degrees colder at two thirds of the pressure. The powder did not change one number in the column of the balance. It opened the door to a part of the map where these numbers are high. A and B are still too cold.
 

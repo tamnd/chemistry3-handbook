@@ -35,8 +35,8 @@ title: Solutions
 ::: answer chk:how-sure
 1. Repair the first one: its miss changes with the pressure, so look at the part that depends on pressure, the gas. The second has a steady miss, and one constant can be the cause.
 2. $\mathrm{e}^{0.70/2.479} = 1.33$, so 33 percent, against 12 at 450 °C. The same energy is divided by a smaller $RT$.
-3. Plan 1, very low pressure, where $\phi$ has no say. Plan 2 changes the pressure only, and it tests $\phi$. Plan 3, a wide range of temperatures, tells a heat from an entropy, because an entropy moves $\ln K$ equally at all temperatures. Plan 1 has been done: two of the tubes in @fig:sqz-three-values-of-one-heat stood at 1 atmosphere, and their heats lie beside ours. Plan 4 repeats a known point and tells neither.
-4. A fit with one free number always finds a best value, and that alone proves nothing. But this fit could have failed: one shift had to serve 28 points at eight temperatures and four pressures, and with ideal gases it did fail.
+3. Plan 1, low pressure, where $\phi$ has no say. Plan 2 changes the pressure only, and it tests $\phi$. Plan 3, a wide range of temperatures, tells a heat from an entropy, because an entropy moves $\ln K$ equally at all temperatures. Plan 1 has been done: two of the tubes in @fig:sqz-three-values-of-one-heat stood at 1 atmosphere, and their heats lie beside ours. Plan 4 repeats a known point and tells neither.
+4. A fit with one free number always finds a best value, and that by itself proves nothing. But this fit could have failed: one shift had to serve 28 points at eight temperatures and four pressures, and with ideal gases it did fail.
 :::
 
 ## Problems
@@ -46,7 +46,7 @@ It gives off heat, and there are fewer molecules at the end. Hotter: less. Doubl
 :::
 
 ::: solution exr:sqz-four-changes
-Each line falls with the temperature, so $K$ falls, and the reaction gives off heat. At one temperature the share grows with the pressure, so $\Delta\nu$ is negative. Argon at constant volume leaves the partial pressures alone. At constant pressure it thins the reacting gases, as a lower pressure would, and the share falls. The torn equation was $\ce{2SO2 + O2 <=> 2SO3}$, with X as $\ce{SO2}$. The map was computed from the JANAF tables for two parts of $\ce{SO2}$ to one of $\ce{O2}$ [@janaf1998].
+Each line falls with the temperature, so $K$ falls, and the reaction gives off heat. At one temperature the share grows with the pressure, so $\Delta\nu$ is negative. Argon at constant volume leaves the partial pressures as they are. At constant pressure it thins the reacting gases, as a lower pressure would, and the share falls. The torn equation was $\ce{2SO2 + O2 <=> 2SO3}$, with X as $\ce{SO2}$. The map was computed from the JANAF tables for two parts of $\ce{SO2}$ to one of $\ce{O2}$ [@janaf1998].
 :::
 
 ::: answer exr:sqz-k-from-area
@@ -162,8 +162,7 @@ Write $\Delta H^\circ(T) = \Delta H^\circ_1 + \Delta C_p\,(T - T_1)$, put it int
 :::
 
 ::: solution exr:sqz-constant-dcp
-$$ \ln\frac{K_2}{K_1} = \int_{T_1}^{T_2}\frac{\Delta H^\circ_1 - \Delta C_p T_1}{RT^2}\,\mathrm{d}T + \int_{T_1}^{T_2}\frac{\Delta C_p}{RT}\,\mathrm{d}T
-= -\frac{\Delta H^\circ_1 - \Delta C_p T_1}{R}\left(\frac1{T_2}-\frac1{T_1}\right) + \frac{\Delta C_p}{R}\ln\frac{T_2}{T_1}. $$
+$$ \ln\frac{K_2}{K_1} = \int_{T_1}^{T_2}\frac{\Delta H^\circ_1 - \Delta C_p T_1}{RT^2}\,\mathrm{d}T + \int_{T_1}^{T_2}\frac{\Delta C_p}{RT}\,\mathrm{d}T = -\frac{\Delta H^\circ_1 - \Delta C_p T_1}{R}\left(\frac1{T_2}-\frac1{T_1}\right) + \frac{\Delta C_p}{R}\ln\frac{T_2}{T_1}. $$
 The part with $\Delta C_p T_1$ is $(\Delta C_p/R)(T_1/T_2 - 1)$, and the formula is there. For our temperatures the bracket is $0.8860 + 0.4123 - 1 = 0.2983$. With −44.3 the second term is −1.59, so $\ln K = 13.20 - 21.76 - 1.59 = -10.15$ and $K = 3.9 \times 10^{-5}$. With −32.8 it is −1.18, and $K = 5.9 \times 10^{-5}$.
 
 Both are far better than the constant heat with $1.92 \times 10^{-4}$, and they lie on both sides of $4.90 \times 10^{-5}$. The mean over the way does not hit, because what happens at the cold end of the way acts on the heat at all later temperatures. An early $\Delta C_p$ counts more.

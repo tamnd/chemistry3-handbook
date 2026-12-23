@@ -6,7 +6,7 @@ title: The ammonia of 1923
 
 ## The question
 
-Take the tables of heat. Compute the ammonia in the tube of 1923. Then say how sure you are, and what the tube can tell the tables. All that you learned in Chapters 3, 5, 8, 12 and 13 comes together on this page. You have seen our way through it in this chapter. Now walk it alone, with four points at once.
+Take the tables of heat. Compute the ammonia in the tube of 1923. Then say how sure you are, and what the tube can tell the tables. All that you learned in Chapters 3, 5, 8, 12 and 13 comes together on this page. You have seen our way through it in this chapter. Now walk it without us, with four points at once.
 
 In 1923 a gas went slowly over a catalyst in a tube of iron. It had 76.2 percent of hydrogen, 23.5 percent of nitrogen and 0.3 percent of argon (@fig:sqz-gas-of-1923). The authors let it flow more and more slowly, until its share of ammonia no longer changed. They also came from the other side, with too much ammonia at the start [@larson1923].
 
