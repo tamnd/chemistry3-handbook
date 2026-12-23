@@ -1,0 +1,41 @@
+# P4, chapter 6. The reader moves the way back of the first step. The first step has 1 per second and the way on has 10 per second. The
+# numbers are invented. The still picture is figs/P4/p4-06-balance-or-steady.py, for a way back of 10 per second.
+inputs:
+  - key: x
+    label: {en: "Way back, <var>k</var>₋₁, as a power of ten in 1/s", vi: "Đường về, <var>k</var>₋₁, viết theo số mũ của 10, đơn vị 1/s"}
+    min: -1
+    max: 3
+    step: 0.1
+    start: 1
+readout:
+  - key: back
+    label: {en: "Of 100 molecules of B go back", vi: "Trong 100 phân tử B, số quay về là"}
+    digits: 0
+  - key: whole
+    label: {en: "Constant of the whole", vi: "Hằng số chung"}
+    unit: "1/s"
+    digits: 4
+  - key: short
+    label: {en: "Short way, <var>K</var><var>k</var>₂", vi: "Cách tính tắt, <var>K</var><var>k</var>₂"}
+    unit: "1/s"
+    digits: 4
+say:
+  first:
+    en: "Nearly every B goes on. The whole runs as fast as the first step, and the short way is far too high."
+    vi: "Gần như mọi B đều đi tiếp. Cả phản ứng nhanh bằng bước đầu, còn cách tính tắt cho kết quả quá lớn."
+  between:
+    en: "Some B go back and some go on. Keep both constants below the line."
+    vi: "Một phần B quay về, một phần đi tiếp. Phải giữ cả hai hằng số ở mẫu số."
+  balance:
+    en: "Nearly every B goes back. This is the pre-equilibrium, and the short way is good to 5 percent."
+    vi: "Gần như mọi B đều quay về. Đây là tiền cân bằng, và cách tính tắt đúng trong khoảng 5 phần trăm."
+# By hand for 10 per second: half go back, 1 × 10/20 = 0.5, and the short way gives 10/10 = 1.
+checks:
+  - in: {x: 1}
+    out: {back: 50.0, whole: 0.5, short: 1.0, say: between}
+  - in: {x: -1}
+    out: {back: 0.9900990099009901, whole: 0.9900990099009901, short: 100.0, say: first}
+  - in: {x: 3}
+    out: {back: 99.00990099009901, whole: 0.009900990099009901, short: 0.01, say: balance}
+  - in: {x: 2}
+    out: {back: 90.9090909090909, whole: 0.09090909090909091, short: 0.1, say: between}

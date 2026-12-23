@@ -1,0 +1,46 @@
+# P3, chapter 13. Ammonia at balance for one part of nitrogen to three of hydrogen, ideal gases. K comes from the JANAF tables
+# (1998), and the share is the root of y/(1 - y)^2 = q of the text. The still picture is figs/P3/p3-13-press-ammonia.py.
+inputs:
+  - key: t
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 300
+    max: 550
+    step: 25
+    start: 450
+  - key: p
+    label: {en: "Pressure", vi: "Áp suất"}
+    unit: atm
+    min: 5
+    max: 300
+    step: 5
+    start: 100
+readout:
+  - key: y
+    label: {en: "Ammonia at balance", vi: "Ammonia khi cân bằng"}
+    unit: "%"
+    digits: 1
+  - key: k
+    label: {en: "K in units of 10⁻⁵", vi: "K, tính theo 10⁻⁵"}
+    digits: 2
+say:
+  little:
+    en: "Little ammonia. Squeeze or cool. Watch K: only the temperature moves it."
+    vi: "Ít ammonia. Hãy nén hoặc làm nguội. Để ý K: chỉ nhiệt độ làm nó thay đổi."
+  some:
+    en: "A part of the gas. The other {left} percent can go round again."
+    vi: "Một phần lượng khí. {left} phần trăm còn lại có thể đi thêm một vòng."
+  much:
+    en: "Much ammonia at balance. How long the gas needs to get there, this figure does not say."
+    vi: "Nhiều ammonia khi cân bằng. Khí cần bao lâu để tới đó thì hình này không nói."
+checks:
+  - in: {t: 450, p: 100}
+    out: {y: 16.181868629753826, k: 4.8994623027868975, left: 83.81813137024618, say: some}
+  - in: {t: 450, p: 10}
+    out: {y: 2.202948016449161, k: 4.8994623027868975, left: 97.79705198355084, say: little}
+  - in: {t: 300, p: 300}
+    out: {y: 67.96850273024974, k: 450.3051504089694, left: 32.03149726975026, say: much}
+  - in: {t: 550, p: 200}
+    out: {y: 12.117885433681352, k: 0.5683746202160391, left: 87.88211456631865, say: some}
+  - in: {t: 350, p: 300}
+    out: {y: 55.43009531166979, k: 79.89597411604873, left: 44.56990468833021, say: much}

@@ -1,0 +1,3 @@
+- Added: P1 Chapter 11, Why Is Water Bent?, in Vietnamese, with its 49 figures.
+- Changed: P1 Chapter 11, displayed equations in four files write their decimals with `\qty`. The values are the same.
+- Changed: P1 Chapter 11, the gallery of shapes writes each name on one line, so that the names of a translation fit too.
