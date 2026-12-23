@@ -13,8 +13,16 @@ func main() {
 	// region sides
 	left := []equation.Part{{N: 1, Text: "C3H8"}, {N: 4, Text: "O2"}}
 	right := []equation.Part{{N: 3, Text: "CO2"}, {N: 4, Text: "H2O"}}
-	before, _ := equation.Atoms(left)
-	after, _ := equation.Atoms(right)
+	before, err := equation.Atoms(left)
+	if err != nil {
+		fmt.Println(err)
+		return
+	}
+	after, err := equation.Atoms(right)
+	if err != nil {
+		fmt.Println(err)
+		return
+	}
 	fmt.Println("before", before)
 	fmt.Println("after ", after)
 	// endregion

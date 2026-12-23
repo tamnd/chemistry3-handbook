@@ -112,7 +112,7 @@ def tolerance(c):
     c.text((ax(-10, 0)[0], 5.9), STRUT + "near", color=GOOD)
     c.text((ax(-2.2, 0)[0], 5.9), STRUT + "not near", color=BAD)
     for k, ((words, _, good), d) in enumerate(zip(ANSWERS, dist, strict=True)):
-        x, y = ax(max(math.log10(d), -15.7), 4.4 - 0.95 * k)
+        x, y = ax(max(math.log10(d), -15.4), 4.4 - 0.95 * k)
         assert (d <= 1e-4) == good
         (tick if good else cross)(c, x, y)
         c.segment((5.6, y), (x - 0.3, y), color=RAW, width=0.6)

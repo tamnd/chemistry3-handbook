@@ -52,7 +52,7 @@ func main() {
 	fmt.Println("one large number and ten small ones, in two orders")
 	big, small := 1e16, 1.0
 	large, late := big, 0.0
-	for i := 0; i < 10; i++ {
+	for i := 0; i < 10; i = i + 1 {
 		large, late = large+small, late+small
 	}
 	late = late + big

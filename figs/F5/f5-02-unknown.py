@@ -37,7 +37,7 @@ def atoms_in(c):
                     c.circle((x, y), 0.31, color=BAD, width=1.8)
             c.text((x0 - 0.3, y), STRUT + name, pos="left", gap=0)
             c.text((x0 - 0.23, y - 0.55), STRUT + str(atoms[name]), pos="right", gap=0, size=FINE, color=BAD if atoms[name] != other[name] else GOOD)
-    c.text((9.5, 0.8), STRUT + "two atoms from nowhere", size=FINE, color=BAD)
+    c.text((10.9, 0.8), STRUT + "two atoms from nowhere", size=FINE, color=BAD)
 
 
 @figure("f5-02-four-questions", size=(FULL, 2.55), kind="drawing",
@@ -94,11 +94,11 @@ def limit(c):
     page(c, FULL, 2.6)
     ax = Axes(c, (1.2, 1.2, 12.8, 5.8), (0, 10), (0, 1.1), xt=[(v, str(v)) for v in range(0, 11, 2)], yt=[(0, "0"), (0.5, "1/2"), (1, "1")], xlabel="pH", ylabel="the share that still has its proton")
     ax.line([(v / 20, share(v / 20)) for v in range(201)])
-    for v, words, dx, dy in ((0.3, "1, far on the acid side", 0.1, -0.5), (4.76, "1/2, where pH is equal to p$K$", 0.3, 0.12), (5.76, "1/11, one unit further on", 0.3, 0.2), (9.7, "0, far on the other side", -0.1, 0.5)):
+    for v, words, dx, dy in ((0.3, "1, far on the acid side", 0.1, -0.5), (4.76, "1/2, where pH is equal to p$K$", 0.3, 0.12), (5.76, "1/11, one unit further on", 0.2, 0.75), (9.7, "0, far on the other side", 0.1, 0.35)):
         x, y = ax(v, share(v))
         c.circle((x, y), 0.14, color=BAD, width=1.6)
         words = words.replace("p$K$", r"p$K_\mathrm{a}$")
-        c.text((x + dx, y + dy), STRUT + words, pos="left" if dx < 0 else "right", gap=0, size=FINE)
+        c.text((x + dx, y + dy), STRUT + words, pos="left" if v > 9 else "right", gap=0, size=FINE)
     assert abs(share(5.76) - 1 / 11) < 1e-12 and share(0.3) > 0.9999 and share(9.7) < 2e-5
 
 
