@@ -85,10 +85,10 @@ How much $\ce{CO}$ do the steps before need? The same sum with $\ce{Fe3O4}$, −
 | $\ce{Fe3O4}$ to $\ce{Fe_{0.947}O}$ | 38 % |
 | $\ce{Fe_{0.947}O}$ to iron | 59 % |
 
-So the first oxygen goes easily, and the last one is hard. A blast furnace makes use of this. The ore sinks from the top and the gas rises from the bottom. The rich gas meets the wüstite first. When it leaves with 59 % of $\ce{CO}$ it is useless for the last step and still rich enough for the two steps before it, higher up in the furnace. The rising curve of what wüstite needs is in @fig:cou-gas-in-a-furnace.
+So the first oxygen goes easily, and the last one is hard. A blast furnace makes use of this. The ore sinks from the top and the gas rises from the bottom. The rich gas meets the wüstite first. When it leaves with 59 % of $\ce{CO}$ it is useless for the last step and still rich enough for the two steps before it, higher up in the furnace. The slowly rising curve of what wüstite needs is in @fig:cou-gas-in-a-furnace.
 
 ::: figure fig:cou-gas-in-a-furnace {fig=p3-14-gas-in-a-furnace width=1}
-The share of $\ce{CO}$ in a gas of $\ce{CO}$ and $\ce{CO2}$, 1 bar together. The nearly flat curve is what wüstite needs. The steep curve is what hot coal supplies. Both curves meet at 964 K.
+The share of $\ce{CO}$ in a gas of $\ce{CO}$ and $\ce{CO2}$, 1 bar together. The slowly rising curve is what wüstite needs. The steep curve is what hot coal supplies. Both curves meet at 964 K.
 :::
 
 The figure also has the other side. Hot coal turns $\ce{CO2}$ back into $\ce{CO}$, and this makes the gas rich again:

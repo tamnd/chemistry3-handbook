@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure p3-14-add-two-lines from figs/P3/p3-14-add-two-lines.py, function two_lines; fig:cou-add-two-lines -->
-<metadata id="m3-figure">{"name": "p3-14-add-two-lines", "source": "figs/P3/p3-14-add-two-lines.py", "function": "two_lines", "labels": ["fig:cou-add-two-lines"], "sha256": "2c594b2fffa60e89a46a1fede5b1ce84c16325d93bae6732318ed56daf8d5404", "kind": "graph", "alt": "A graph of the standard Gibbs energy against the temperature from 298 to 1400 K. The brown line of splitting tin ore falls from plus 516 to plus 285. The blue line of burning carbon to carbon monoxide falls from minus 274 to minus 469. The green line of the sum falls from plus 242 to minus 184 and crosses zero at 916 K."}</metadata>
+<metadata id="m3-figure">{"name": "p3-14-add-two-lines", "source": "figs/P3/p3-14-add-two-lines.py", "function": "two_lines", "labels": ["fig:cou-add-two-lines"], "sha256": "0b532157f8ad8f87f30d2f62bf3134309b03ccae65719fb45222a7014844a6ae", "kind": "graph", "alt": "A graph of the standard Gibbs energy against the temperature from 298 to 1400 K. The brown line of splitting tin ore falls from plus 516 to plus 285. The blue line of burning carbon to carbon monoxide falls from minus 274 to minus 469. The green line of the sum falls from plus 242 to minus 184 and crosses zero at 916 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -394,34 +394,34 @@
 <use xlink:href="#glyph-2-3" x="294.573" y="159.698"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-13" x="73.936" y="141.66"/>
-<use xlink:href="#glyph-2-9" x="77.423" y="141.66"/>
-<use xlink:href="#glyph-2-20" x="80.249" y="141.66"/>
-<use xlink:href="#glyph-2-24" x="84.336" y="141.66"/>
-<use xlink:href="#glyph-2-13" x="88.942" y="141.66"/>
+<use xlink:href="#glyph-2-13" x="88.524" y="121.983"/>
+<use xlink:href="#glyph-2-9" x="92.012" y="121.983"/>
+<use xlink:href="#glyph-2-20" x="94.838" y="121.983"/>
+<use xlink:href="#glyph-2-24" x="98.925" y="121.983"/>
+<use xlink:href="#glyph-2-13" x="103.531" y="121.983"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-20" x="94.665" y="141.66"/>
+<use xlink:href="#glyph-2-20" x="109.254" y="121.983"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-13" x="100.988" y="141.66"/>
-<use xlink:href="#glyph-2-9" x="104.476" y="141.66"/>
-<use xlink:href="#glyph-2-4" x="107.302" y="141.66"/>
-<use xlink:href="#glyph-2-17" x="111.809" y="141.66"/>
-<use xlink:href="#glyph-2-11" x="116.656" y="141.66"/>
+<use xlink:href="#glyph-2-13" x="115.577" y="121.983"/>
+<use xlink:href="#glyph-2-9" x="119.065" y="121.983"/>
+<use xlink:href="#glyph-2-4" x="121.891" y="121.983"/>
+<use xlink:href="#glyph-2-17" x="126.398" y="121.983"/>
+<use xlink:href="#glyph-2-11" x="131.245" y="121.983"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-25" x="218.422" y="121.983"/>
-<use xlink:href="#glyph-2-15" x="222.894" y="121.983"/>
-<use xlink:href="#glyph-2-26" x="225.317" y="121.983"/>
+<use xlink:href="#glyph-2-25" x="230.269" y="140.021"/>
+<use xlink:href="#glyph-2-15" x="234.74" y="140.021"/>
+<use xlink:href="#glyph-2-26" x="237.164" y="140.021"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-11" x="229.699" y="121.983"/>
-<use xlink:href="#glyph-2-13" x="233.697" y="121.983"/>
+<use xlink:href="#glyph-2-11" x="241.546" y="140.021"/>
+<use xlink:href="#glyph-2-13" x="245.543" y="140.021"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-9" x="239.411" y="121.983"/>
-<use xlink:href="#glyph-2-15" x="242.237" y="121.983"/>
-<use xlink:href="#glyph-2-17" x="244.661" y="121.983"/>
+<use xlink:href="#glyph-2-9" x="251.258" y="140.021"/>
+<use xlink:href="#glyph-2-15" x="254.084" y="140.021"/>
+<use xlink:href="#glyph-2-17" x="256.507" y="140.021"/>
 </g>
 </svg>

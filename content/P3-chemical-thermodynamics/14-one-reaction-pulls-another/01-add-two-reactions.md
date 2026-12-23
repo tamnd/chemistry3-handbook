@@ -56,13 +56,13 @@ Three pairs at 1000 K. Each bar has the length of $\log K$, to the left for a sm
 
 Steps 4 and 5 are arithmetic, and they work for any two reactions in the world. You may add tin ore in Peru to charcoal in Finland, and the sum is still −32.5 kJ/mol. But the stone in Peru stays a stone. So the arithmetic does not make the coupling.
 
-Look at step 3 again. It needs one price for the oxygen in both reactions, and this means one place, or two places between which oxygen can move. Close the tin ore into its own flask at 1000 K. It splits until the pressure of $\ce{O2}$ is $6.5 \times 10^{-20}$ bar, and then nothing more happens. In a flask of 1 L this is about 470 molecules. In a second flask the charcoal eats oxygen until only $1.3 \times 10^{-21}$ bar is left. Each flask has come to its own rest, and neither helps the other (@fig:cou-two-flasks-no-coupling).
+Look at step 3 again. It needs one price for the oxygen in both reactions, and this means one place, or two places between which oxygen can move. Close the tin ore into its own flask at 1000 K. It splits until the pressure of $\ce{O2}$ is $6.5 \times 10^{-20}$ bar, and then nothing more happens. In a flask of 1 L this is about 470 molecules. In a second flask, with $\ce{CO}$ at 1 bar above it, the charcoal eats oxygen until only $1.3 \times 10^{-21}$ bar is left. Each flask has come to its own rest, and neither helps the other (@fig:cou-two-flasks-no-coupling).
 
 ::: figure fig:cou-two-flasks-no-coupling {fig=p3-14-two-flasks-no-coupling width=1}
-Left: two closed flasks at 1000 K, each at rest with its own pressure of oxygen. Right: one flask. Now the oxygen of the ore stands at a pressure 50 times too high for the carbon, and it never comes to rest until one of the solids is gone.
+Left: two closed flasks at 1000 K, each at rest with its own pressure of oxygen, the one with coal under 1 bar of $\ce{CO}$. Right: one flask, also with 1 bar of $\ce{CO}$. Now the oxygen of the ore stands at a pressure 50 times too high for the carbon, and it never comes to rest until one of the solids is gone.
 :::
 
-Put both into *one* flask. The ore lets oxygen go until the pressure is $6.5 \times 10^{-20}$ bar. For the carbon this is 50 times too much, so it takes the oxygen away. Now there is too little for the ore, and it lets more go. This goes on as long as both solids are there and the $\ce{CO}$ can leave. The carbon does not push the ore. It keeps the oxygen so rare that the ore must go on splitting. The factor 50 is the $K$ of @eq:cou-sum, found a second time.
+Put both into *one* flask. The ore lets oxygen go until the pressure is $6.5 \times 10^{-20}$ bar. For the carbon under 1 bar of $\ce{CO}$ this is 50 times too much, so it takes the oxygen away. Now there is too little for the ore, and it lets more go. This goes on as long as both solids are there and the $\ce{CO}$ can leave. The carbon does not push the ore. It keeps the oxygen so rare that the ore must go on splitting. The factor 50 is the $K$ of @eq:cou-sum, found a second time.
 
 ::: definition def:cou-coupled (Coupled reactions) {lean="none: a definition, with nothing to prove"}
 Two reactions are **coupled reactions** when they share a substance that one of them makes and the other one uses, and this substance can get from the one to the other. Then they are together one new reaction, with $\Delta G_3 = \Delta G_1 + \Delta G_2$, and the sign of the sum says which way it goes.
@@ -83,7 +83,7 @@ With $\ce{CO2}$ the sum is $\ce{SnO2 + C -> Sn + CO2}$ and
 $$ \Delta G^\circ = 367.3 - 395.9 = \qty{-28.6}{kJ/mol}, \qquad K = 31. $$
 With $\ce{CO}$ it was −32.5 kJ/mol and 50. For 1 mol of oxygen the two are near to each other, and both are below zero. So both gases will be there.
 
-*How sure?* The report gives the uncertainty of $\Delta G^\circ$ at 298 K with values around 0.2 to 1 kJ/mol. One kilojoule is a factor of 1.13 in $K$ at 1000 K. So the signs are safe, and the third digit of a constant is not.
+*How sure?* The report gives the uncertainty of $\Delta G^\circ$ at 298 K, between 0.1 and 1.3 kJ/mol for 1 mol of an oxide. One kilojoule is a factor of 1.13 in $K$ at 1000 K. So the signs are safe, and the third digit of a constant is not.
 :::
 
 In a real fire the oxygen does not fly through the gas as $\ce{O2}$. There is almost none of it, 470 molecules in a litre. A molecule of $\ce{CO}$ takes an oxygen atom at the surface of the ore and leaves as $\ce{CO2}$. At the surface of the coal the $\ce{CO2}$ picks up a carbon atom and becomes two $\ce{CO}$. The energies do not see this detour, because $G$ forgets the path (@fig:cou-three-views-reduction). The speed does see it.
@@ -92,10 +92,10 @@ In a real fire the oxygen does not fly through the gas as $\ce{O2}$. There is al
 One coupling in three views: what you would see in the fire, how an oxygen atom gets from the ore to the coal, and how the energies add.
 :::
 
-@fig:cou-add-two-lines has the same sum for each temperature. The line of the ore falls, the line of the carbon falls too, and what counts is their sum. For tin it crosses zero at 916 K. Below it the ore stays a stone, and above it the metal can come out.
+@fig:cou-add-two-lines has the same sum for each temperature. The line of the ore falls, the line of the carbon falls too, and what counts is their sum. For tin, with carbon on the way to $\ce{CO}$, it crosses zero at 916 K. Below this temperature the sum goes uphill, and above it the metal can come out. Carbon can also burn to $\ce{CO2}$, and then the crossing is a little lower (@sec:cou-who-first).
 
 ::: figure fig:cou-add-two-lines {fig=p3-14-add-two-lines width=1}
-$\Delta G^\circ$ against the temperature, for 1 mol of $\ce{O2}$. Splitting the ore, burning carbon to $\ce{CO}$, and the sum of both, for tin. The sum is zero at 916 K.
+$\Delta G^\circ$ against the temperature, for 1 mol of $\ce{O2}$. Splitting the ore, burning carbon to $\ce{CO}$, and the sum of both, for tin. On this way, to $\ce{CO}$ at 1 bar, the sum is zero at 916 K.
 :::
 
 @fig:cou-check-coupled has four pairs of reactions, and the second question asks about them.

@@ -35,7 +35,7 @@ The step of the sugar goes up, the step of ATP goes down by more, and the sum go
 
 ## Handed over, never let go {#sec:cou-handed-over}
 
-Remember the condition. What do these two reactions share? On paper it is the phosphate: @eq:cou-atp makes it and @eq:cou-sugar uses it. But suppose that a cell let water split its ATP, and left it to the sugar to pick up the free phosphate. The free phosphate in the cell stands at 10 mM before and after, so the sugar would notice nothing. The ratio would stay at $8 \times 10^{-5}$, and the 31 kJ/mol would be gone as heat.
+Remember the condition. What do these two reactions share? On paper it is the phosphate: @eq:cou-atp makes it and @eq:cou-sugar uses it. But suppose that a cell let water split its ATP, and left it to the sugar to pick up the free phosphate. The free phosphate in the cell stands at 10 mM before and after, so the sugar would notice nothing. The ratio would stay at $8 \times 10^{-5}$, and the 31 kJ/mol would be lost, with nothing pulled.
 
 So the cell does not do that. The enzyme hexokinase holds the ATP and the sugar side by side, and the phosphate group goes from the one to the other directly (@fig:cou-transfer-not-burst). It is never free. @eq:cou-hexokinase is what happens, and @eq:cou-sugar and @eq:cou-atp are two lines of bookkeeping. The enzyme does not change any energy. It makes one road easy, and it leaves the wasteful road, ATP with water, as slow as before.
 

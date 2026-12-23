@@ -13,7 +13,7 @@ People did this with copper about 7000 years ago, at Belovode in Serbia [@radivo
 
 So the order is not the order of what is common. Were the people of the Bronze Age less clever than the ones after them? They had fire, charcoal and patience, and with these three they made copper and tin. With the same three we know of nobody who made aluminium. Something in the ore itself says no.
 
-None of these oxides falls apart by itself, not even copper oxide. If you ask the tables of Chapter 3 whether tin ore splits into tin and oxygen at 1000 K, the answer is a large positive number. And yet a fire with charcoal turned this ore into metal. The charcoal has a reaction of its own that runs downhill, and somehow this reaction pulls the other one along.
+None of these oxides falls apart by itself, not even the red oxide of copper. If you ask the tables of Chapter 3 whether tin ore splits into tin and oxygen at 1000 K, the answer is a large positive number. And yet a fire with charcoal turned this ore into metal. The charcoal has a reaction of its own that runs downhill, and somehow this reaction pulls the other one along.
 
 How does one reaction pull another? That is the last question of this volume. The answer needs one line of algebra and one condition, and people forget the condition. With it you can draw a map on which you read the order of the metals. The same algebra tells you how a cell in your body pays for its sugar. And at the end you will put the four laws of the volume on one page.
 
@@ -44,6 +44,6 @@ If one of them was hard, here is what you need.
 
 ## Predict
 
-Suppose that a laboratory heats four powders in four closed tubes with nothing else in them: copper oxide, tin oxide, zinc oxide and aluminium oxide. The tubes get hotter and hotter. Which oxide gives some of its oxygen away first?
+Suppose that a laboratory heats four powders in four closed tubes with nothing else in them: red copper oxide, tin oxide, zinc oxide and aluminium oxide. The tubes get hotter and hotter. Which oxide gives some of its oxygen away first?
 
 Do this on paper only. Write down the order that you expect, and one reason. @sec:cou-oxygen-scale has the numbers.

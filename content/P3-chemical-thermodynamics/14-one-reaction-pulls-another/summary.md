@@ -47,7 +47,7 @@ Eight sentences hold it together.
 Take a sheet of paper and answer without looking. Do it again in a week.
 
 1. Draw a map with the lines of a metal, of $\ce{2C + O2 -> 2CO}$ and of $\ce{C + O2 -> CO2}$. Say for each slope where it comes from.
-2. A furnace gas has 50 % $\ce{CO}$ at 1000 K. Is the metal iron safe in it?
+2. A furnace gas has 50 % $\ce{CO}$ and 50 % $\ce{CO2}$ at 1000 K. Is the metal iron safe in it?
 3. What would ATP pay in a cell that has come to balance?
 4. What do you ask before you add the $\Delta G$ of two reactions?
 

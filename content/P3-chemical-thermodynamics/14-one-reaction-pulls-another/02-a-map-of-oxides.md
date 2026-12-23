@@ -16,7 +16,7 @@ The fractions look odd, but they do one good thing. Take any two of these equati
 An **Ellingham diagram** shows $\Delta G^\circ$ against the temperature for reactions that each take 1 mol of $\ce{O2}$. Every element has its line. All gases have the pressure \const{p_std}, which is 1 bar.
 :::
 
-Here are the numbers, computed from a report of the Geological Survey of the United States [@robie1995].
+Here are the numbers, computed from a report of the Geological Survey of the United States [@robie1995]. The copper oxide of this chapter is the red one, $\ce{Cu2O}$. The black one, $\ce{CuO}$, has twice as much oxygen for each copper atom, and it turns into the red one when it gets hot enough.
 
 | 1 mol of $\ce{O2}$ goes into | 298 K | 600 K | 800 K | 1000 K | 1200 K | 1400 K |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -102,7 +102,7 @@ The map with its scale of oxygen. Each thin line has one pressure of $\ce{O2}$ i
 | $\ce{ZnO}$ | $1.3 \times 10^{-26}$ |
 | $\ce{Al2O3}$ | $3.9 \times 10^{-48}$ |
 
-Copper oxide is the first of your four, at every temperature, and it is first by a factor of a billion. Then come tin, zinc and aluminium. Compare with the air, where oxygen has 0.21 bar. No oxide of this map splits in air at a temperature that the map reaches. Heat is not enough, and something must take the oxygen away. For aluminium oxide the number $10^{-48}$ bar has no picture any more: in a room of 30 m³ there would be less than one molecule. It is a height of $\mu$ and not a gas that you could collect.
+Copper oxide is the first of your four, at every temperature. At 1000 K it is first by a factor of a billion. Then come tin, zinc and aluminium. Compare with the air, where oxygen has 0.21 bar. No oxide of this map splits in air at a temperature that the map reaches. Heat is not enough, and something must take the oxygen away. For aluminium oxide the number $10^{-48}$ bar has no picture any more: in a room of 30 m³ there would be less than one molecule. It is a height of $\mu$ and not a gas that you could collect.
 
 ## Who takes from whom {#sec:cou-who-takes}
 

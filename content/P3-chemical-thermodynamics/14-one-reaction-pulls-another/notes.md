@@ -14,7 +14,7 @@ The dates on the first page are the dates of finds. A find says "not later than"
 
 ## How good are the numbers?
 
-All lines come from one report, and that is a strength: its values fit together [@robie1995]. The report gives an error for each oxide at 298 K, between 0.1 and 1.3 kJ/mol. At 1000 K the errors are larger, and it does not say by how much. As a test we compared the value of $\ce{Fe_{0.947}O}$ with the one for an ideal $\ce{FeO}$ in the same report. They differ by 7 kJ/mol. The choice of the solid matters more than all errors of measurement.
+All lines come from one report, and that is a strength: its values fit together [@robie1995]. The report gives an error for each oxide at 298 K, between 0.1 and 1.3 kJ/mol for 1 mol of the oxide. At 1000 K the errors are larger, and it does not say by how much. As a test we compared the value of $\ce{Fe_{0.947}O}$ with the one for an ideal $\ce{FeO}$ in the same report. They differ by 7 kJ/mol. The choice of the solid matters more than all errors of measurement.
 
 The numbers of the cell are less sure. A measured concentration tells how much ATP is in the cell, and a part of it is bound to proteins and does not count in $Q_\mathrm{r}$. The standard value moves by several kJ/mol with magnesium and salt [@milo2015a]. So each $\Delta G'$ of this chapter is good to about 5 kJ/mol.
 

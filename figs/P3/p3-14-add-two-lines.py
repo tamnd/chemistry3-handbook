@@ -29,5 +29,5 @@ def two_lines(c):
     words(c, f(1420, 285), ["the ore splits", r"$\ce{SnO2 -> Sn + O2}$"], pos="right", colour=UP)
     words(c, f(1420, -469), ["carbon burns", r"$\ce{2C + O2 -> 2CO}$"], pos="right", colour=PAY)
     words(c, f(1420, -170), "the sum", pos="right", colour=SUM)
-    words(c, f(480, -60), "stays a stone", colour="mutedtext", size="footnotesize")
-    words(c, f(1230, 60), "gives tin", colour="mutedtext", size="footnotesize")
+    words(c, f(560, 60), "stays a stone", colour="mutedtext", size="footnotesize")
+    words(c, f(1295, -50), "gives tin", colour="mutedtext", size="footnotesize")

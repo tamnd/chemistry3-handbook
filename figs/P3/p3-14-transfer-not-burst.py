@@ -33,12 +33,12 @@ def sugar(c, x, y, oxygen=True):
 
 @figure("p3-14-transfer-not-burst", size=(FULL, H), kind="mechanism",
         alt="Top row, three pictures: ATP with three phosphate groups stands beside a sugar with an oxygen atom; then the last group stands between ADP and the sugar with dashed bonds to both sides; then the sugar carries the group. The energy change is minus 19. "
-            "Bottom row: ATP meets water, the group swims away into a pool of other phosphate groups, minus 31 kilojoules go off, and the sugar stays as it was.")
+            "Bottom row: ATP meets water, the group swims away into a pool of other phosphate groups, minus 31 kilojoules are lost, and the sugar stays as it was.")
 def transfer(c):
     page(c, FULL, H)
     words(c, (0.1, 8.5), "In hexokinase: the group is handed over", pos="right", colour=GIBBS)
     y = 7.1
-    for x0, x1 in ((0.15, 4.2), (4.95, 8.9), (9.65, 13.3)):
+    for x0, x1 in ((0.15, 4.2), (4.95, 8.9), (9.6, 13.4)):
         c.rounded_rect(x0, y - 0.85, x1, y + 0.85, 0.5, color=GREY, fill=tint(GREY, 0.95), width=0.8, dash="dashed")
     nucleotide(c, 0.3, y, 3)
     sugar(c, 3.65, y)
@@ -48,9 +48,9 @@ def transfer(c):
     c.segment((end + 0.21, y), (end + 0.41, y), width=1.0, dash="dashed")
     sugar(c, 8.35, y)
     c.segment((end + 0.83, y), (7.54, y), width=1.0, dash="dashed")
-    nucleotide(c, 9.8, y, 2)
-    group(c, (11.75, y))
-    sugar(c, 12.75, y)
+    nucleotide(c, 9.68, y, 2)
+    group(c, (11.92, y))
+    sugar(c, 12.92, y)
     for x in (4.3, 9.0):
         c.arrow((x, y), (x + 0.55, y), width=1.2)
     for x, t in ((2.2, "both are held side by side"), (6.95, "one bond opens as one forms"), (11.5, "ADP, and sugar with P")):
@@ -71,4 +71,4 @@ def transfer(c):
         group(c, p)
     c.arrow((7.1, y), (8.35, 2.88), color=UP, width=1.2)
     words(c, (10.5, 0.65), "one more among many", size="footnotesize")
-    words(c, (4.7, 0.35), "$-31$ kJ/mol go off as heat, and the sugar stays as it was", colour=UP, size="footnotesize")
+    words(c, (4.7, 0.35), "$-31$ kJ/mol are lost, and the sugar stays as it was", colour=UP, size="footnotesize")

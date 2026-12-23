@@ -10,7 +10,7 @@ Coupling is one of the most misused words of chemistry. It sounds as if energy f
 | --- | --- | --- |
 | A strongly downhill reaction in the same pot drives an uphill one. | no | Without a shared substance there are two reactions, and each goes to its own balance. |
 | A wire can couple two reactions in two vessels. | yes | One gives off electrons and the other one takes them, and the wire carries them. |
-| ATP splits, and the energy then goes to the sugar. | no | Once the phosphate is free, the payment is gone as heat. The group has to be handed over. |
+| ATP splits, and the energy then goes to the sugar. | no | Once the phosphate is free, the payment is lost. The group has to be handed over. |
 | If one reaction uses up the product of another, it pulls it. | yes | The product stays rare, so $Q_\mathrm{r}$ of the first one stays below $K$. |
 | A catalyst can couple an uphill reaction to nothing at all. | no | It changes the speed in both directions and no $\Delta G$. |
 | The heat of one reaction makes another one go, whatever its $\Delta G$. | no | Heat raises the temperature. Then the sign of $\Delta G$ at the new temperature counts. |
@@ -57,6 +57,7 @@ The four laws know no molecules. They would be the same if matter had no atoms, 
 | Where did the energy go? | a border and an account of heat and work | 2 |
 | How much heat does this reaction give? | enthalpies of formation, added with their signs | 3 |
 | Can this happen by itself at all? | the entropy of everything together | 4 |
+| Where does the entropy in a table come from? | heat capacities, added up from the cold | 5 |
 | Can this happen at constant $T$ and $p$? | $\Delta G$ | 6 |
 | How does it shift with $T$ or with $p$? | slopes: $-S$ and $V$ | 6, 13 |
 | Which way does a substance move? | its $\mu$ on both sides | 7 |
