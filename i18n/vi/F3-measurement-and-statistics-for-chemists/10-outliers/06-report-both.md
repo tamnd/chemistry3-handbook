@@ -61,7 +61,7 @@ Mười túi từ một con sông, mọi con số đều do chúng tôi đặt r
 
 Người đãi vàng không hỏi một túi tiêu biểu trông thế nào. Ông hỏi một nghìn túi cho ông bao nhiêu vàng. Với câu hỏi ấy, trung bình của cả mười túi là con số đúng: 0,03 g mỗi túi, kèm một độ không đảm bảo lớn, vì nó phụ thuộc vào đúng một hạt. Ai để túi thứ mười ra ngoài thì báo cáo một con sông không có vàng.
 
-Chuyện ấy cũng xảy ra với cái giếng duy nhất trong làng có quá nhiều asen, hay với viên thuốc duy nhất trong hộp chứa liều gấp đôi. Trung vị mô tả những cái khác. Với người uống nước giếng ấy, giá trị nằm xa mới là giá trị đáng kể. Vậy trước khi chọn giữa trung bình và trung vị, hãy hỏi con số dùng để làm gì. @fig:odd-what-to-do xếp mọi bước của chương này theo đúng thứ tự.
+Chuyện ấy cũng xảy ra với cái giếng duy nhất trong làng có quá nhiều arsenic, hay với viên thuốc duy nhất trong hộp chứa liều gấp đôi. Trung vị mô tả những cái khác. Với người uống nước giếng ấy, giá trị nằm xa mới là giá trị đáng kể. Vậy trước khi chọn giữa trung bình và trung vị, hãy hỏi con số dùng để làm gì. @fig:odd-what-to-do xếp mọi bước của chương này theo đúng thứ tự.
 
 ::: figure fig:odd-what-to-do {fig=f3-10-what-to-do width=1}
 Phải làm gì với một giá trị nằm xa, theo thứ tự. Tính toán đứng ở bước thứ ba. Trường hợp nào giá trị ấy cũng ở lại trong bảng.
